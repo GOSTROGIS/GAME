@@ -1,0 +1,13 @@
+{
+  "joint": "sleeve.west.elbow",
+  "bones": 15,
+  "skinnedMeshes": 1,
+  "sampledVertices": 514,
+  "movedVertices": 116,
+  "peakTravelInModelDiagonals": 0.030976607485581963,
+  "changedPixels": 9310,
+  "modelPixels": 56658,
+  "animationClips": 0,
+  "model": "sleeve-crawler-authored.glb",
+  "sha256": "d240edb785f42c77ace002aa17cfad4791cf94bec951d5ba03449eefdb1ba11f"
+}

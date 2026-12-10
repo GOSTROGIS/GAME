@@ -1,0 +1,185 @@
+{
+  "northwest.body": {
+    "northwest": 0.10609659645221428,
+    "northeast": 0.0,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northwest.digit.1": {
+    "northwest": 0.11558516903323401,
+    "northeast": 0.0,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northwest.digit.2": {
+    "northwest": 0.1243768291774397,
+    "northeast": 0.0,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northwest.digit.3": {
+    "northwest": 0.04069132632536428,
+    "northeast": 0.0,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northwest.tail": {
+    "northwest": 0.06332009728310081,
+    "northeast": 0.0,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northeast.body": {
+    "northwest": 0.0,
+    "northeast": 0.13739490410195945,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northeast.digit.1": {
+    "northwest": 0.0,
+    "northeast": 0.1419598215177887,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northeast.digit.2": {
+    "northwest": 0.0,
+    "northeast": 0.1082488285660866,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northeast.digit.3": {
+    "northwest": 0.0,
+    "northeast": 0.03241001307729775,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "northeast.tail": {
+    "northwest": 0.0,
+    "northeast": 0.08169974077942638,
+    "west": 0.0,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "west.body": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 0.10968986230624775,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "west.digit.1": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 0.11015368438740049,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "west.digit.2": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 0.07147531719622015,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "west.digit.3": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 0.0316993380314463,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "west.tail": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 0.054532369140856574,
+    "southeast": 0.0,
+    "south": 0.0
+  },
+  "southeast.body": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 0.14116737446814837,
+    "south": 0.0
+  },
+  "southeast.digit.1": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 0.14001349272961544,
+    "south": 0.0
+  },
+  "southeast.digit.2": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 0.10941403635096153,
+    "south": 0.0
+  },
+  "southeast.digit.3": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 0.038865916587331094,
+    "south": 0.0
+  },
+  "southeast.tail": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 0.0679943933959487,
+    "south": 0.0
+  },
+  "south.body": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 8.462232866585662e-08,
+    "south": 0.0912882248941733
+  },
+  "south.digit.1": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 8.462232866585662e-08,
+    "south": 0.10335684599152146
+  },
+  "south.digit.2": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 8.462232866585662e-08,
+    "south": 0.07515955979277555
+  },
+  "south.digit.3": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 8.462232866585662e-08,
+    "south": 0.04008710383517788
+  },
+  "south.tail": {
+    "northwest": 0.0,
+    "northeast": 0.0,
+    "west": 6.302790461364624e-08,
+    "southeast": 8.462232866585662e-08,
+    "south": 0.06314664968174889
+  },
+  "west.upper.jaw": {
+    "jawTravel": 0.038735307672338334,
+    "oppositeJawTravel": 3.1828894262453654e-08
+  },
+  "west.lower.jaw": {
+    "jawTravel": 0.03723134293619826,
+    "oppositeJawTravel": 3.0719530773294423e-08
+  }
+}

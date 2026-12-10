@@ -9,6 +9,10 @@ slug=sys.argv[sys.argv.index('--')+1];d=w/'actor-drafts/bestiary'/slug
 # Front-view pixel coordinates from the actor's own 480px orthographic render.
 # Each chain contains its hip, knee, ankle, and toe.
 specs={
+'sleeve_crawler':((30,89,449,390),[
+ ('sleeve.west',[(258,241),(202,219),(174,284),(126,258),(85,325),(43,357)]),
+ ('sleeve.east',[(294,247),(315,281),(346,240),(432,274),(362,326),(436,373)]),
+ ('breath',[(262,226),(246,177),(195,153),(144,116),(68,92)])],21),
 'tally_corpse':((116,30,363,449),[
  ('arm.left',[(172,119),(151,192),(131,243),(135,295)]),
  ('arm.right',[(258,112),(348,114),(345,215),(334,339)]),
@@ -60,7 +64,7 @@ specs={
  ('rear.right',[(391,218),(415,232),(435,268),(447,317)])],14)
 }
 bounds,chains,radius=specs[slug]
-src=d/('lynx-rebuilt-painted.glb' if slug=='sapmirror_lynx' else 'recovered-paint.glb' if slug in ('signal_mate','tally_corpse','dusk_toll_collector') else 'textured.glb')
+src=d/('lynx-rebuilt-painted.glb' if slug=='sapmirror_lynx' else 'recovered-paint.glb' if slug in ('signal_mate','tally_corpse','dusk_toll_collector','sleeve_crawler') else 'textured.glb')
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(src))
 mesh=next(o for o in bpy.context.scene.objects if o.type=='MESH')
 def points(obj):
@@ -77,11 +81,14 @@ def bone(name,a,b,parent=None):
     ob=rig.data.edit_bones.new(name);ob.head=a;ob.tail=b
     if parent:ob.parent=rig.data.edit_bones[parent]
 core_name='trunk' if slug in ('sapmirror_lynx','signal_mate','tally_corpse','dusk_toll_collector') else 'shell'
-core=p.mean(0);bone(core_name,core,core+[0,0,.12*span[0]])
+if slug=='sleeve_crawler':core_name='copper.cuff'
+core=locate((276,244)) if slug=='sleeve_crawler' else p.mean(0);bone(core_name,core,core+[0,0,.12*span[0]])
 parts=[];tips={};paths=[];joints={}
 for name,coords in chains:
     path=np.array([locate(uv) for uv in coords]);paths.append(path)
     suffixes={'neck':['base','atlas','muzzle'],'tail':['base','mid','tip']}.get(name,['hip','knee','toe'])
+    if name.startswith('sleeve.'):suffixes=['root','upper.fold','outer.fold','elbow','hem']
+    if name=='breath':suffixes=['source','rise','curl','wisp']
     if name.startswith('flag.'):suffixes=['pivot','spar','panel']
     if name.startswith('arm.'):suffixes=['shoulder','elbow','hand']
     if name=='bell':suffixes=['loop','hinge','cup']
@@ -106,8 +113,9 @@ for path in paths:
     s=np.array(arc).T[np.arange(len(p)),idx]
     dist.append(distances.min(1))
     progress.append(smooth(s/(1.2*radius*scale)))
-    h1=smooth(.5+(s-cum[1])/(1.25*radius*scale));h2=smooth(.5+(s-cum[2])/(1.25*radius*scale))
-    chain_weights.append(np.column_stack((1-h1,h1-h2,h2)))
+    transitions=[np.ones(len(p))]+[smooth(.5+(s-c)/(1.25*radius*scale)) for c in cum[1:-1]]+[np.zeros(len(p))]
+    chain_weights.append(np.column_stack([a-b for a,b in zip(transitions,transitions[1:])]))
+offsets=np.cumsum([0]+[len(joints[n]) for n,_ in chains])
 dist=np.column_stack(dist)
 rank=np.argsort(dist,axis=1)[:,:2]
 groups=[mesh.vertex_groups.new(name=n) for n in [core_name,*parts]]
@@ -119,7 +127,7 @@ for i,(first,second) in enumerate(rank):
     for k,mix in [(first,1-share),(second,share)]:
         limb=float(mix*progress[k][i]*smooth((3-dist[i,k]/(radius*scale))/2))
         for j,val in enumerate(chain_weights[k][i]):
-            if val*limb>0:weights[1+3*k+j]=val*limb
+            if val*limb>0:weights[1+offsets[k]+j]=val*limb
     weights[0]=max(0,1-sum(weights.values()))
     kept=sorted(weights.items(),key=lambda it:-it[1])[:4]
     total=sum(val for idx,val in kept)
@@ -155,6 +163,11 @@ with tempfile.TemporaryDirectory(dir=d) as tmp:
         dense*=1-palm[:,None];dense[:,1+parts.index('arm.right.hand')]+=palm
         amount=smooth((sx-308)/12)*smooth((sy-286)/18)
         dense*=1-amount[:,None];dense[:,1+parts.index('bell.cup')]+=amount
+    if slug=='sleeve_crawler':
+        dx=screen[:,0]-274;dy=screen[:,1]-245
+        along=(-.55*dx+.835*dy)/37;across=(.835*dx+.55*dy)/15
+        cuff=smooth((1.24-np.sqrt(along*along+across*across))/.30)
+        dense*=1-cuff[:,None];dense[:,0]+=cuff
     selected=np.argsort(-dense,axis=1)[:,:4];kept=np.take_along_axis(dense,selected,axis=1);kept/=kept.sum(1,keepdims=True)
     for i,(indices,values) in enumerate(zip(selected,kept)):
         for j,val in zip(indices,values):
@@ -178,15 +191,22 @@ def attached(name):
 anchors={name:attached(joints[name][-1]) for name,_ in chains}
 shell=attached(core_name);report={}
 for name,_ in chains:
-    for label in joints[name][:2]:
+    for label in (joints[name][:-1] if slug=='sleeve_crawler' else joints[name][:2]):
         bone=rig.pose.bones[label];bone.rotation_mode='XYZ';bone.rotation_euler.x=.32
         v=posed();travel=np.linalg.norm(v-rest,axis=1)/span[0]
         measure=lambda ids:float(np.median(travel[ids])) if ids else 0
         record={'tipVertices':len(anchors[name]),'tipTravel':measure(anchors[name]),'shellTravel':measure(shell),'otherTipTravel':max(measure(ids) for n,ids in anchors.items() if n!=name and not (name=='arm.right' and n=='bell')),'stretch99':float(np.quantile(edge_len(v)[valid]/base[valid],.99))}
         assert record['tipVertices']>=6 and record['tipTravel']>.005 and record['otherTipTravel']<.001 and record['shellTravel']<.001 and record['stretch99']<1.65,(label,record)
+        if slug=='sleeve_crawler':
+            sx=xmin+(rest[:,0]-lo[0])/span[0]*(xmax-xmin)-274
+            sy=ymax-(rest[:,2]-lo[2])/span[2]*(ymax-ymin)-245
+            inside=((-0.55*sx+.835*sy)/37)**2+((.835*sx+.55*sy)/15)**2<.70
+            record['cuffVertices']=int(inside.sum());record['cuffMaxTravel']=float(travel[inside].max())
+            assert inside.sum()>30 and record['cuffMaxTravel']<.0002,(label,record)
         report[label]=record;bone.rotation_euler.x=0
 (d/'leg-pose-review.json').write_text(json.dumps(report,indent=2))
 print(slug,len(report),'isolated leg bends passed')
+
 
 
 

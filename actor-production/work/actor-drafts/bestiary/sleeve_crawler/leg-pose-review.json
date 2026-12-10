@@ -1,0 +1,101 @@
+{
+  "sleeve.west.root": {
+    "tipVertices": 2355,
+    "tipTravel": 0.11136512574160912,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.247137445988456,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "sleeve.west.upper.fold": {
+    "tipVertices": 2355,
+    "tipTravel": 0.1499285793485671,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.1907165352789575,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "sleeve.west.outer.fold": {
+    "tipVertices": 2355,
+    "tipTravel": 0.07474072090287921,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.1069420102255245,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "sleeve.west.elbow": {
+    "tipVertices": 2355,
+    "tipTravel": 0.08812271008786278,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0997841018368943,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "sleeve.east.root": {
+    "tipVertices": 3140,
+    "tipTravel": 0.09235797126223781,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.3044223553215214e-08,
+    "stretch99": 1.1515943509359436,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "sleeve.east.upper.fold": {
+    "tipVertices": 3140,
+    "tipTravel": 0.031817267524437975,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.3044223553215214e-08,
+    "stretch99": 1.0410164541161973,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "sleeve.east.outer.fold": {
+    "tipVertices": 3140,
+    "tipTravel": 0.1043699117628059,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.3044223553215214e-08,
+    "stretch99": 1.1042619745738351,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "sleeve.east.elbow": {
+    "tipVertices": 3140,
+    "tipTravel": 0.08182639750433432,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.3044223553215214e-08,
+    "stretch99": 1.053057628945822,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "breath.source": {
+    "tipVertices": 1653,
+    "tipTravel": 0.11570140112841419,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.1798003975976904e-08,
+    "stretch99": 1.17289085400609,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "breath.rise": {
+    "tipVertices": 1653,
+    "tipTravel": 0.11858250024405584,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.1798003975976904e-08,
+    "stretch99": 1.119429768377005,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  },
+  "breath.curl": {
+    "tipVertices": 1653,
+    "tipTravel": 0.07740049630361176,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.1798003975976904e-08,
+    "stretch99": 1.073175076271359,
+    "cuffVertices": 811,
+    "cuffMaxTravel": 0.0
+  }
+}
