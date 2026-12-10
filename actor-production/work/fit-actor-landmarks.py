@@ -18,6 +18,7 @@ edges=[(11,12),(11,13),(13,15),(12,14),(14,16),(11,23),(12,24),(23,24),
 with mp.tasks.vision.PoseLandmarker.create_from_options(options) as detector:
     for row in rows:
         if row['family']: continue
+        if len(sys.argv)>1 and row['key'] not in sys.argv[1:]: continue
         directory=work/'actor-drafts'/row['key']
         path=repo/row['cutout'] if row['cutout'] else directory/'mask-draft.png'
         if not path.exists(): continue
