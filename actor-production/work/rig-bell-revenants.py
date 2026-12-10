@@ -19,6 +19,9 @@ yy,xx=np.where(alpha>.5)
 left,right=xx.min()*200/ref.size[0],xx.max()*200/ref.size[0]
 top,bottom=yy.min()*300/ref.size[1],yy.max()*300/ref.size[1]
 def joint(pt):
+    if len(pt)==3:
+        x,h,depth=pt
+        return np.array([lo[0]+x*(hi[0]-lo[0]),hi[1]-depth*(hi[1]-lo[1]),lo[2]+h*height])
     u,v=pt
     x=lo[0]+(hi[0]-lo[0])*(u-left)/(right-left)
     z=hi[2]-height*(v-top)/(bottom-top)
@@ -36,8 +39,8 @@ else:
     trunk=[(93,151),(93,77),(90,17)]
     chains={'arm.port':[(76,79),(66,124),(40,151),(29,178)],
             'arm.starboard':[(115,80),(146,110),(151,147),(153,176)],
-            'leg.port':[(80,151),(72,200),(92,239),(90,253)],
-            'leg.starboard':[(112,152),(94,199),(98,253),(88,280)]}
+            'leg.port':[(.44,.47,.39),(.39,.31,.40),(.59,.12,.08),(.57,.035,.16)],
+            'leg.starboard':[(.65,.47,.58),(.54,.33,.79),(.53,.13,.84),(.48,.034,.97)]}
     bell=[(91,85),(91,127)]
 rig=bpy.data.objects.new(name,bpy.data.armatures.new('Bell revenant skeleton'))
 bpy.context.collection.objects.link(rig);bpy.context.view_layer.objects.active=rig
