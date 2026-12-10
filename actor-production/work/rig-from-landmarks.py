@@ -7,7 +7,11 @@ import numpy as np
 
 work=Path(__file__).resolve().parent
 folder=work/'actor-drafts'/sys.argv[sys.argv.index('--')+1]
-landmarks=np.array(json.loads((folder/'landmarks.json').read_text()))
+if '--traced' in sys.argv:
+    traced=json.loads((folder/'traced-joints.json').read_text())['points']
+    landmarks=np.array([traced.get(str(i),[np.nan,np.nan]) for i in range(33)])
+else:
+    landmarks=np.array(json.loads((folder/'landmarks.json').read_text()))
 src=folder/('mantle-draft.glb' if (folder/'mantle-draft.glb').exists() else 'textured.glb')
 if '--rebuilt-body' in sys.argv:
     src=folder/'body-textured.glb'
@@ -24,7 +28,7 @@ p=coords(mesh)
 lo,hi=p.min(0),p.max(0)
 height=hi[2]-lo[2]
 def joint(i):
-    u,v,_=landmarks[i]
+    u,v=landmarks[i,:2]
     x=lo[0]+u*(hi[0]-lo[0])
     z=hi[2]-v*height
     error=(p[:,0]-x)**2+(p[:,2]-z)**2
@@ -149,6 +153,7 @@ for obj in objects:
     obj.matrix_world=mat
 mesh.modifiers.new('Skin','ARMATURE').object=rig
 variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
+if '--traced' in sys.argv:variant+='-traced'
 if '--distal-emphasis' in sys.argv:variant+='-distal'
 if '--torso-residual' in sys.argv:variant+='-torso'
 if '--root-residual' in sys.argv:variant+='-residual'
@@ -200,6 +205,7 @@ for name,distal in [('upper_arm.L','hand.L'),('upper_arm.R','hand.R'),('thigh.L'
 (folder/(variant+'-strain-map.json' if '--map' in sys.argv else
          'deformation-review.json' if variant=='landmark' else variant+'-deformation.json')).write_text(json.dumps(stats,indent=2))
 print({name:record['maxStretch'] for name,record in stats.items()})
+
 
 
 
