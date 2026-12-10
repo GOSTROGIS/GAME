@@ -3,7 +3,7 @@ import sys
 from mathutils import Vector
 from pathlib import Path
 
-model, folder = sys.argv[sys.argv.index("--") + 1:]
+model, folder, *options = sys.argv[sys.argv.index("--") + 1:]
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(Path(model).resolve()))
 scene = bpy.context.scene
@@ -12,6 +12,13 @@ low = Vector([min(p[i] for p in points) for i in range(3)])
 high = Vector([max(p[i] for p in points) for i in range(3)])
 center = (low + high) / 2
 span = max(high - low)
+if '--step' in options:
+    armature = next(ob for ob in scene.objects if ob.type == 'ARMATURE')
+    for name,angle in [('upper_arm.L',.4),('upper_arm.R',-.4),('thigh.L',-.4),('thigh.R',.4)]:
+        bone = armature.pose.bones[name]
+        bone.rotation_mode = 'XYZ'
+        bone.rotation_euler.x = angle
+    bpy.context.view_layer.update()
 scene.render.engine = 'CYCLES'
 scene.cycles.samples = 4
 scene.world = bpy.data.worlds.new('Studio')
