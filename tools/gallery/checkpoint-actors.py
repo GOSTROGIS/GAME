@@ -47,7 +47,7 @@ for src in sorted((work/'triposr-cpu').rglob('*')):
     if src.is_file() and (src.suffix in {'.py','.txt','.json'} or src.name=='LICENSE'):
         save(src,Path('work')/src.relative_to(work))
 for src in sorted((work.parent/'outputs').rglob('*')):
-    if src.is_file() and src.suffix in {'.png','.glb','.csv','.json','.html'}:
+    if src.is_file() and src.suffix in {'.png','.jpg','.glb','.csv','.json','.html'}:
         save(src,Path('outputs')/src.relative_to(work.parent/'outputs'))
 summary={'schema':1,'quality':'Production drafts. Pose results apply only to the tested exports.','files':dict(sorted(records.items()))}
 tmp=manifest.with_suffix('.tmp')
