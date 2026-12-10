@@ -1,0 +1,113 @@
+"""Fit a draft skeleton to a humanoid and assess the exported skin in Blender."""
+import bpy
+import json
+import sys
+from pathlib import Path
+import numpy as np
+
+work=Path(__file__).resolve().parent
+folder=work/'actor-drafts'/sys.argv[sys.argv.index('--')+1]
+landmarks=np.array(json.loads((folder/'landmarks.json').read_text()))
+src=folder/('mantle-draft.glb' if (folder/'mantle-draft.glb').exists() else 'textured.glb')
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.import_scene.gltf(filepath=str(src))
+objects=[o for o in bpy.context.scene.objects if o.type=='MESH']
+mesh=max(objects,key=lambda o:len(o.data.vertices))
+def coords(obj):
+    return np.array([tuple(obj.matrix_world@v.co) for v in obj.data.vertices])
+p=coords(mesh)
+lo,hi=p.min(0),p.max(0)
+height=hi[2]-lo[2]
+def joint(i):
+    u,v,_=landmarks[i]
+    x=lo[0]+u*(hi[0]-lo[0])
+    z=hi[2]-v*height
+    error=(p[:,0]-x)**2+(p[:,2]-z)**2
+    near=p[np.argpartition(error,96)[:96],1]
+    return np.array([x,np.median(near),z])
+hip=(joint(23)+joint(24))/2
+shoulder=(joint(11)+joint(12))/2
+ear=(joint(7)+joint(8))/2
+neck=ear*.40+shoulder*.60
+axis=(ear-shoulder)/np.linalg.norm(ear-shoulder)
+rig=bpy.data.objects.new(folder.name+' skeleton',bpy.data.armatures.new('Humanoid joints'))
+bpy.context.collection.objects.link(rig)
+bpy.context.view_layer.objects.active=rig
+bpy.ops.object.mode_set(mode='EDIT')
+parts=[]
+def bone(name,a,b,parent=None):
+    part=rig.data.edit_bones.new(name)
+    part.head=a
+    part.tail=b
+    if parent: part.parent=rig.data.edit_bones[parent]
+    parts.append((name,a,b))
+mid=hip+(shoulder-hip)*.27
+chest=hip+(shoulder-hip)*.62
+bone('pelvis',hip,mid)
+bone('spine',mid,chest,'pelvis')
+bone('chest',chest,shoulder,'spine')
+bone('neck',shoulder,neck,'chest')
+bone('head',neck,ear+axis*height*.065,'neck')
+for side,offset in [('L',0),('R',1)]:
+    def j(i):return joint(i+offset)
+    bone('clavicle.'+side,shoulder,j(11),'chest')
+    bone('upper_arm.'+side,j(11),j(13),'clavicle.'+side)
+    bone('forearm.'+side,j(13),j(15),'upper_arm.'+side)
+    bone('hand.'+side,j(15),j(19),'forearm.'+side)
+    bone('thigh.'+side,j(23),j(25),'pelvis')
+    bone('shin.'+side,j(25),j(27),'thigh.'+side)
+    bone('foot.'+side,j(27),j(31),'shin.'+side)
+bpy.ops.object.mode_set(mode='OBJECT')
+groups=[]
+distances=[]
+for name,a,b in parts:
+    d=b-a
+    frac=np.clip((p-a)@d/max(d@d,1e-9),0,1)
+    distances.append(np.linalg.norm(p-a-frac[:,None]*d,axis=1))
+    groups.append(mesh.vertex_groups.new(name=name))
+distances=np.array(distances).T
+field=(distances**2+(height*.047)**2)**-1.65
+indices=np.argsort(-field,axis=1)[:,:5]
+ordered=np.take_along_axis(field,indices,axis=1)
+weights=np.maximum(ordered[:,:4]-ordered[:,4:],1e-9)
+indices=indices[:,:4]
+weights/=weights.sum(1,keepdims=True)
+for i in range(len(p)):
+    for n,w in zip(indices[i],weights[i]):groups[n].add([i],float(w),'REPLACE')
+for obj in objects:
+    mat=obj.matrix_world.copy()
+    obj.parent=rig
+    if obj!=mesh:
+        obj.parent_type='BONE'
+        obj.parent_bone='chest'
+    obj.matrix_world=mat
+mesh.modifiers.new('Skin','ARMATURE').object=rig
+dest=folder/'landmark-rig.glb'
+bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.import_scene.gltf(filepath=str(dest))
+rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE')
+mesh=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.vertex_groups.get('pelvis'))
+def evaluated():
+    bpy.context.view_layer.update()
+    return coords(mesh.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+rest=evaluated()
+edges=np.array([e.vertices[:] for e in mesh.data.edges])
+def lengths(p):return np.linalg.norm(p[edges[:,0]]-p[edges[:,1]],axis=1)
+initial=lengths(rest)
+stats={}
+for name,distal in [('upper_arm.L','hand.L'),('upper_arm.R','hand.R'),('thigh.L','foot.L'),('thigh.R','foot.R')]:
+    part=rig.pose.bones[name]
+    part.rotation_mode='XYZ'
+    part.rotation_euler.x=.40
+    posed=evaluated()
+    group=mesh.vertex_groups[distal].index
+    ids=[v.index for v in mesh.data.vertices if any(g.group==group and g.weight>.65 for g in v.groups)]
+    ratios=lengths(posed)[initial>1e-5]/initial[initial>1e-5]
+    travel=np.linalg.norm(posed-rest,axis=1)/height
+    stats[name]=dict(distalVertices=len(ids),medianTravel=float(np.median(travel[ids])) if ids else None,
+                     edgesStretchedDouble=int(np.sum(ratios>2)),maxStretch=float(ratios.max()))
+    part.rotation_euler.x=0
+(folder/'deformation-review.json').write_text(json.dumps(stats,indent=2))
+print(json.dumps(stats))
+

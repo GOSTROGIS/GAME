@@ -1,0 +1,41 @@
+import bpy
+import sys
+from mathutils import Vector
+from pathlib import Path
+
+model, folder = sys.argv[sys.argv.index("--") + 1:]
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.import_scene.gltf(filepath=str(Path(model).resolve()))
+scene = bpy.context.scene
+points = [ob.matrix_world @ Vector(p) for ob in scene.objects if ob.type == 'MESH' for p in ob.bound_box]
+low = Vector([min(p[i] for p in points) for i in range(3)])
+high = Vector([max(p[i] for p in points) for i in range(3)])
+center = (low + high) / 2
+span = max(high - low)
+scene.render.engine = 'CYCLES'
+scene.cycles.samples = 4
+scene.world = bpy.data.worlds.new('Studio')
+scene.world.use_nodes = True
+scene.world.node_tree.nodes['Background'].inputs['Color'].default_value=(.45,.45,.45,1)
+for direction,power in [((-1,-2,3),65),((2,1,2),40)]:
+    bpy.ops.object.light_add(type='AREA',location=center+Vector(direction)*span)
+    light=bpy.context.object
+    light.data.energy=power*span**2
+    light.data.size=span*2
+    light.rotation_euler=(center-light.location).to_track_quat('-Z','Y').to_euler()
+scene.display.shading.color_type = 'VERTEX'
+scene.display.shading.light = 'STUDIO'
+scene.display.shading.background_type = 'WORLD'
+scene.render.resolution_x = scene.render.resolution_y = 480
+scene.render.resolution_percentage = 100
+bpy.ops.object.camera_add()
+camera = bpy.context.object
+scene.camera = camera
+camera.data.type = 'ORTHO'
+camera.data.ortho_scale = span * 1.14
+Path(folder).mkdir(exist_ok=True, parents=True)
+for view, direction in [('front',(0,-1,0)), ('side',(1,0,0)), ('rear',(0,1,0)), ('combat',(0.6,-1,0.62))]:
+    camera.location = center + Vector(direction).normalized() * span * 3
+    camera.rotation_euler = (center-camera.location).to_track_quat('-Z','Y').to_euler()
+    scene.render.filepath = str((Path(folder) / (view + '.png')).resolve())
+    bpy.ops.render.render(write_still=True)

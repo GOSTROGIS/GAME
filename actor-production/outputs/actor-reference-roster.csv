@@ -1,0 +1,299 @@
+"key","name","family","concept","cutout"
+"origins/gloamfarer","Gloamfarer",,"assets/characters/gloamfarer-v3.png","assets/characters/gloamfarer-v2-cutout.png"
+"origins/bell_warden","Bell Warden",,"assets/characters/bell-warden-v2.png","assets/characters/bell-warden-v2-cutout.png"
+"origins/grave_tithe_runner","Grave-Tithe Runner",,"assets/characters/grave-tithe-runner-v2.png","assets/characters/grave-tithe-runner-v2-cutout.png"
+"origins/mire_physicker","Mire Physicker",,"assets/characters/mire-physicker-v2.png","assets/characters/mire-physicker-v2-cutout.png"
+"origins/oathless_scion","Oathless Scion",,"assets/characters/oathless-scion-v2.png","assets/characters/oathless-scion-v2-cutout.png"
+"origins/cinder_mason","Cinder Mason",,"assets/characters/cinder-mason-v2.png","assets/characters/cinder-mason-v2-cutout.png"
+"origins/starved_seer","Starved Seer",,"assets/characters/starved-seer-v2.png","assets/characters/starved-seer-v2-cutout.png"
+"origins/thorn_poacher","Thorn Poacher",,"assets/characters/thorn-poacher-v2.png","assets/characters/thorn-poacher-v2-cutout.png"
+"cast/maela_voss","Maela Voss",,"assets/characters/npcs/ember-ledger/maela-voss-v1.png","assets/characters/npcs/ember-ledger/maela-voss-v1-cutout.png"
+"cast/avren_doss","Avren Doss",,"assets/characters/npcs/ember-ledger/avren-doss-v1.png","assets/characters/npcs/ember-ledger/avren-doss-v1-cutout.png"
+"cast/bera_claymother","Bera Claymother",,"assets/characters/npcs/ember-ledger/bera-claymother-v1.png","assets/characters/npcs/ember-ledger/bera-claymother-v1-cutout.png"
+"cast/fenn_joryn","Fenn Joryn",,"assets/characters/npcs/ember-ledger/fenn-joryn-v1.png","assets/characters/npcs/ember-ledger/fenn-joryn-v1-cutout.png"
+"cast/dessa_mirel","Dessa Mirel",,"assets/characters/npcs/ember-ledger/dessa-mirel-v1.png","assets/characters/npcs/ember-ledger/dessa-mirel-v1-cutout.png"
+"cast/kett_sable","Kett Sable",,"assets/characters/npcs/ember-ledger/kett-sable-v1.png","assets/characters/npcs/ember-ledger/kett-sable-v1-cutout.png"
+"cast/torren_vale","Torren Vale",,"assets/characters/npcs/bell-wardens/torren-vale-v1.png","assets/characters/npcs/bell-wardens/torren-vale-v1-cutout.png"
+"cast/alda_rime","Alda Rime",,"assets/characters/npcs/bell-wardens/alda-rime-v1.png","assets/characters/npcs/bell-wardens/alda-rime-v1-cutout.png"
+"cast/neris_thorn","Neris Thorn",,"assets/characters/npcs/bell-wardens/neris-thorn-v1.png","assets/characters/npcs/bell-wardens/neris-thorn-v1-cutout.png"
+"cast/edda_quill","Edda Quill",,"assets/characters/npcs/bell-wardens/edda-quill-v1.png","assets/characters/npcs/bell-wardens/edda-quill-v1-cutout.png"
+"cast/bram_caul","Bram Caul",,"assets/characters/npcs/bell-wardens/bram-caul-v1.png","assets/characters/npcs/bell-wardens/bram-caul-v1-cutout.png"
+"cast/olan_vey","Olan Vey",,"assets/characters/npcs/bell-wardens/olan-vey-v1.png","assets/characters/npcs/bell-wardens/olan-vey-v1-cutout.png"
+"cast/ysra_pell","Ysra Pell",,"assets/characters/npcs/reed-sisters/ysra-pell-v1.png","assets/characters/npcs/reed-sisters/ysra-pell-v1-cutout.png"
+"cast/nima_reed","Nima Reed",,"assets/characters/npcs/reed-sisters/nima-reed-v1.png","assets/characters/npcs/reed-sisters/nima-reed-v1-cutout.png"
+"cast/cal_harrow","Cal Harrow",,"assets/characters/npcs/reed-sisters/cal-harrow-v1.png","assets/characters/npcs/reed-sisters/cal-harrow-v1-cutout.png"
+"cast/iva_pell","Iva Pell",,"assets/characters/npcs/reed-sisters/iva-pell-v1.png","assets/characters/npcs/reed-sisters/iva-pell-v1-cutout.png"
+"cast/tess_fen","Tess Fen",,"assets/characters/npcs/reed-sisters/tess-fen-v1.png","assets/characters/npcs/reed-sisters/tess-fen-v1-cutout.png"
+"cast/roan_drel","Roan Drel",,"assets/characters/npcs/reed-sisters/roan-drel-v1.png","assets/characters/npcs/reed-sisters/roan-drel-v1-cutout.png"
+"cast/orik_senn","Orik Senn",,"assets/characters/npcs/cinder-compact/orik-senn-v1.png","assets/characters/npcs/cinder-compact/orik-senn-v1-cutout.png"
+"cast/sava_quench","Sava Quench",,"assets/characters/npcs/cinder-compact/sava-quench-v1.png","assets/characters/npcs/cinder-compact/sava-quench-v1-cutout.png"
+"cast/tarn_widow","Tarn Widow",,"assets/characters/npcs/cinder-compact/tarn-widow-v1.png","assets/characters/npcs/cinder-compact/tarn-widow-v1-cutout.png"
+"cast/mera_bolt","Mera Bolt",,"assets/characters/npcs/cinder-compact/mera-bolt-v1.png","assets/characters/npcs/cinder-compact/mera-bolt-v1-cutout.png"
+"cast/dain_coal","Dain Coal",,"assets/characters/npcs/cinder-compact/dain-coal-v1.png","assets/characters/npcs/cinder-compact/dain-coal-v1-cutout.png"
+"cast/pritch_glass","Pritch Glass",,"assets/characters/npcs/cinder-compact/pritch-glass-v1.png","assets/characters/npcs/cinder-compact/pritch-glass-v1-cutout.png"
+"cast/gatewarden_nhal","Nhal Without Shadow",,"assets/characters/npcs/exact-word/nhal-without-shadow-v1.png","assets/characters/npcs/exact-word/nhal-without-shadow-v1-cutout.png"
+"cast/moira_quiet","Moira Quiet",,"assets/characters/npcs/exact-word/moira-quiet-v1.png","assets/characters/npcs/exact-word/moira-quiet-v1-cutout.png"
+"cast/seln_clause","Seln Clause",,"assets/characters/npcs/exact-word/seln-clause-v1.png","assets/characters/npcs/exact-word/seln-clause-v1-cutout.png"
+"cast/brother_iven","Brother Iven",,"assets/characters/npcs/exact-word/brother-iven-v1.png","assets/characters/npcs/exact-word/brother-iven-v1-cutout.png"
+"cast/aven_tongueless","Aven Tongueless",,"assets/characters/npcs/exact-word/aven-tongueless-v1.png","assets/characters/npcs/exact-word/aven-tongueless-v1-cutout.png"
+"cast/teth_varo","Teth Varo",,"assets/characters/npcs/exact-word/teth-varo-v1.png","assets/characters/npcs/exact-word/teth-varo-v1-cutout.png"
+"cast/vellin_the_unwritten","Vellin the Unwritten",,"assets/characters/npcs/unwritten-roads/vellin-the-unwritten-v1.png","assets/characters/npcs/unwritten-roads/vellin-the-unwritten-v1-cutout.png"
+"cast/kora_path","Kora Path",,"assets/characters/npcs/unwritten-roads/kora-path-v1.png","assets/characters/npcs/unwritten-roads/kora-path-v1-cutout.png"
+"cast/marn_upland","Marn Upland",,"assets/characters/npcs/unwritten-roads/marn-upland-v1.png","assets/characters/npcs/unwritten-roads/marn-upland-v1-cutout.png"
+"cast/iri_north","Iri North",,"assets/characters/npcs/unwritten-roads/iri-north-v1.png","assets/characters/npcs/unwritten-roads/iri-north-v1-cutout.png"
+"cast/rin_waymark","Rin Waymark",,"assets/characters/npcs/unwritten-roads/rin-waymark-v1.png","assets/characters/npcs/unwritten-roads/rin-waymark-v1-cutout.png"
+"cast/elo_veer","Elo Veer",,"assets/characters/npcs/unwritten-roads/elo-veer-v1.png","assets/characters/npcs/unwritten-roads/elo-veer-v1-cutout.png"
+"cast/sera_dusk","Sera Dusk",,"assets/characters/npcs/grave-tithe/sera-dusk-v1.png","assets/characters/npcs/grave-tithe/sera-dusk-v1-cutout.png"
+"cast/mott_vane","Mott Vane",,"assets/characters/npcs/grave-tithe/mott-vane-v1.png","assets/characters/npcs/grave-tithe/mott-vane-v1-cutout.png"
+"cast/ilse_crow","Ilse Crow",,"assets/characters/npcs/grave-tithe/ilse-crow-v1.png","assets/characters/npcs/grave-tithe/ilse-crow-v1-cutout.png"
+"cast/garran_low","Garran Low",,"assets/characters/npcs/grave-tithe/garran-low-v1.png","assets/characters/npcs/grave-tithe/garran-low-v1-cutout.png"
+"cast/netta_aster","Netta Aster",,"assets/characters/npcs/grave-tithe/netta-aster-v1.png","assets/characters/npcs/grave-tithe/netta-aster-v1-cutout.png"
+"cast/orris_pale","Orris Pale",,"assets/characters/npcs/grave-tithe/orris-pale-v1.png","assets/characters/npcs/grave-tithe/orris-pale-v1-cutout.png"
+"cast/arch_lumen_seraphel_orr","Arch-Lumen Seraphel Orr",,"assets/characters/npcs/lucent-synod/arch-lumen-seraphel-orr-v1.png",
+"cast/canoness_vael_kindly_knife","Canoness Vael",,"assets/characters/npcs/lucent-synod/canoness-vael-kindly-knife-v2.png",
+"cast/deacon_halix_bell_of_noon","Deacon Halix",,"assets/characters/npcs/lucent-synod/deacon-halix-bell-of-noon-v2.png",
+"cast/saint_vespera_second_shadow","Saint Vespera",,"assets/characters/npcs/lucent-synod/saint-vespera-second-shadow-v3.png",
+"cast/mother_nacre_open_rib","Mother Nacre",,"assets/characters/npcs/charnel-princes/mother-nacre-open-rib-v1.png",
+"cast/prince_thirteen_throats","The Prince of Thirteen Throats",,"assets/characters/npcs/charnel-princes/prince-thirteen-throats-v1.png",
+"cast/wound_scribe_keth","Wound-Scribe Keth",,"assets/characters/npcs/charnel-princes/wound-scribe-keth-v1.png",
+"cast/maw_behind_mercy","The Maw Behind Mercy",,"assets/characters/npcs/charnel-princes/maw-behind-mercy-v1.png",
+"cast/enoch_last_lamplighter","Enoch Vale",,"assets/characters/npcs/remaining-hands/enoch-last-lamplighter-v1.png",
+"cast/sister_calve_unlit_hospice","Sister Calve",,"assets/characters/npcs/remaining-hands/sister-calve-unlit-hospice-v1.png",
+"cast/tor_vannic_defector_of_dawn","Tor Vannic",,"assets/characters/npcs/remaining-hands/tor-vannic-defector-of-dawn-v1.png",
+"cast/king_ash_without_country","The King of Ash Without a Country",,"assets/characters/npcs/remaining-hands/king-ash-without-country-v1.png",
+"cast/nima_sorn_keeper_of_one_shadow","Nima Sorn",,"assets/characters/npcs/remaining-hands/nima-sorn-keeper-of-one-shadow-v1.png",
+"cast/ilar_rook_unhoused_shadow","Ilar Rook",,"assets/characters/npcs/charnel-households/ilar-rook-unhoused-shadow-v1.png",
+"cast/oren_lusk_last_calendarer","Oren Lusk",,"assets/characters/npcs/remaining-hands/oren-lusk-last-calendarer-v1.png",
+"cast/ilyen_doorborn_outer_age","Ilyen Doorborn",,"assets/characters/npcs/charnel-households/ilyen-doorborn-outer-age-v1.png",
+"cast/sava_quiet_thirteenth_auditor","Sava Quiet",,,
+"cast/mira_drel_bearer_of_margin_four","Mira Drel",,,
+"cast/fenn_vargo_counter_of_teeth","Fenn Vargo",,,
+"cast/pella_vein_keeper_of_last_failure","Pella Vein",,,
+"cast/solenne_marrow_child_of_both_skies","Solenne Marrow",,,
+"cast/davren_holt_widower_of_unrecorded_wife","Davren Holt",,,
+"cast/roa_nullstreet_seventh_tenant","Roa Nullstreet",,,
+"cast/bek_tallow_patient_zero_of_policy","Bek Tallow",,,
+"cast/eri_cinderglass_descendant_in_dispute","Eri Cinderglass",,,
+"cast/mara_quoin_counter_deed","Mara Quoin",,"assets/characters/npcs/remaining-hands/mara-quoin-counter-deed-v1.png",
+"cast/kessa_pale_absence_clerk","Kessa Pale",,"assets/characters/npcs/remaining-hands/kessa-pale-absence-clerk-v1.png",
+"cast/roen_fitch_dusk_gardener","Roen Fitch",,,
+"cast/hobb_marr_shade_driver","Hobb Marr",,"assets/characters/npcs/remaining-hands/hobb-marr-shade-driver-v1.png",
+"cast/tima_vale_twice_born","Tima Vale Twice-Born",,"assets/characters/npcs/charnel-households/tima-vale-twice-born-v1.png",
+"cast/parn_exit_law","Parn Exit-Law",,"assets/characters/npcs/charnel-households/parn-exit-law-v1.png",
+"cast/orra_rain_in_ribs","Orra Rain-in-Ribs",,"assets/characters/npcs/charnel-households/orra-rain-in-ribs-v1.png",
+"cast/pell_nacreyear_road_witness","Pell Nacreyear",,"assets/characters/npcs/remaining-hands/pell-nacreyear-road-witness-v1.png",
+"cast/gannet_triune_veto_clerk","Gannet Triune",,"assets/characters/npcs/remaining-hands/gannet-triune-veto-clerk-v1.png",
+"cast/meret_spall_night_engineer","Meret Spall",,,
+"cast/jorem_mortality_bearer","Jorem Mortality-Bearer",,"assets/characters/npcs/remaining-hands/jorem-mortality-bearer-v1.png",
+"cast/della_quorum_unseated_cost","Della Quorum",,"assets/characters/npcs/remaining-hands/della-quorum-unseated-cost-v1.png",
+"cast/tesse_amble_shadow_midwife","Tesse Amble",,,
+"cast/bessa_vein_weather_bailiff","Bessa Vein",,,
+"cast/nell_orrery_minute_widow","Nell Orrery",,,
+"cast/subcanon_liora_seventh_apology","Subcanon Liora",,,
+"cast/vekh_tallowmouth_appetite_assessor","Vekh Tallowmouth",,,
+"cast/cera_invi_probate_advocate","Cera Invi",,,
+"cast/iro_pennant_without_wind","Iro",,,
+"cast/dara_kest_heat_mourner","Dara Kest",,,
+"cast/moth_winn_surname_ferryman","Moth Winn",,,
+"cast/mayor_sile_rusk_chimney_elected","Mayor Sile Rusk",,,
+"cast/ader_coil_deaf_bellwright","Ader Coil",,,
+"cast/elian_brine_mirror_husband","Elian Brine",,,
+"cast/latch_vey_counterfactual_lamplighter","Latch Vey",,,
+"cast/leto_fain_custodian_unclaimed_symptoms","Leto Fain",,,
+"cast/cail_orren_executor_face_without_body","Cail Orren",,,
+"cast/drom_hesh_boundary_host","Drom Hesh",,,
+"cast/sorel_vane_pilot_dry_anchors","Sorel Vane",,,
+"cast/mera_wold_keeper_borrowed_sight","Mera Wold",,,
+"cast/arden_pike_orchard_sexton","Arden Pike",,,
+"cast/pera_knell_architect_word_before","Pera Knell",,,
+"cast/kell_argo_steward_shared_exhale","Kell Argo",,,
+"cast/nerin_quay_diver_missing_toll","Nerin Quay",,,
+"cast/vela_shale_surveyor_owns_no_ground","Vela Shale",,,
+"cast/vara_oss_stiller_last_returns","Vara Oss",,,
+"cast/minn_ash_public_route_witness","Minn Ash",,,
+"cast/senn_avir_residue_orderly","Senn Avir",,,
+"cast/tava_orr_weight_clerk","Tava Orr",,,
+"cast/orra_dell_night_invitations","Orra Dell",,,
+"cast/tesk_marrow_ebb_counter","Tesk Marrow",,,
+"cast/pel_reed_safe_cell_keeper","Pel Reed",,,
+"cast/iress_pike_thaw_witness","Iress Pike",,,
+"cast/mora_quay_dry_berth_steward","Mora Quay",,,
+"cast/brin_oss_return_water_carrier","Brin Oss",,,
+"bestiary/ash_husk","Ash Husk","ashbound","assets/bestiary/forms/ashbound/ash-husk-v1.png",
+"bestiary/ledger_crawler","Ledger Crawler","ashbound","assets/bestiary/forms/ashbound/ledger-crawler-v1.png",
+"bestiary/cinder_mourner","Cinder Mourner","ashbound","assets/bestiary/forms/ashbound/cinder-mourner-v1.png",
+"bestiary/tagless_stalker","Tagless Stalker","ashbound","assets/bestiary/forms/ashbound/tagless-stalker-v1.png",
+"bestiary/pyre_bailiff","Pyre Bailiff","ashbound","assets/bestiary/forms/ashbound/pyre-bailiff-v1.png",
+"bestiary/the_unentered","The Unentered","ashbound","assets/bestiary/forms/ashbound/the-unentered-v1.png",
+"bestiary/cairn_hound","Cairn Hound","cairn_beasts","assets/bestiary/forms/cairn-beasts/cairn-hound-v1.png",
+"bestiary/lichen_back","Lichen-Back Grazer","cairn_beasts","assets/bestiary/forms/cairn-beasts/lichen-back-v1.png",
+"bestiary/stonejaw_vixen","Stonejaw Vixen","cairn_beasts","assets/bestiary/forms/cairn-beasts/stonejaw-vixen-v1.png",
+"bestiary/warm_cairn_ram","Warm-Cairn Ram","cairn_beasts","assets/bestiary/forms/cairn-beasts/warm-cairn-ram-v1.png",
+"bestiary/graveheat_matron","Graveheat Matron","cairn_beasts","assets/bestiary/forms/cairn-beasts/graveheat-matron-v1.png",
+"bestiary/antlered_cairn","The Antlered Cairn","cairn_beasts","assets/bestiary/forms/cairn-beasts/antlered-cairn-v1.png",
+"bestiary/orderless_pikeman","Orderless Pikeman","march_deserters","assets/bestiary/forms/march-deserters/orderless-pikeman-v6.png",
+"bestiary/wax_seal_archer","Wax-Seal Archer","march_deserters","assets/bestiary/forms/march-deserters/wax-seal-archer-v5.png",
+"bestiary/bannerless_scout","Bannerless Scout","march_deserters","assets/bestiary/forms/march-deserters/bannerless-scout-v4.png",
+"bestiary/sealed_sapper","Sealed Sapper","march_deserters","assets/bestiary/forms/march-deserters/sealed-sapper-v7.png",
+"bestiary/captain_ninth_blank","Captain of the Ninth Blank","march_deserters","assets/bestiary/forms/march-deserters/captain-ninth-blank-v7.png",
+"bestiary/marshal_vesk_unreported","Marshal Vesk, Unreported","march_deserters","assets/bestiary/forms/march-deserters/marshal-vesk-unreported-v4.png",
+"bestiary/mirebound","Mirebound Parishioner","drowned_parish","assets/bestiary/forms/drowned-parish/mirebound-v2.png",
+"bestiary/vestry_drifter","Vestry Drifter","drowned_parish","assets/bestiary/forms/drowned-parish/vestry-drifter-v1.png",
+"bestiary/drowned_deacon","Drowned Deacon","drowned_parish","assets/bestiary/forms/drowned-parish/drowned-deacon-v2.png",
+"bestiary/font_bearer","Sunken Font-Bearer","drowned_parish","assets/bestiary/forms/drowned-parish/font-bearer-v1.png",
+"bestiary/sexton_below","The Sexton Below","drowned_parish","assets/bestiary/forms/drowned-parish/sexton-below-v6.png",
+"bestiary/parish_that_walks","The Parish That Walks","drowned_parish","assets/bestiary/forms/drowned-parish/parish-that-walks-v1.png",
+"bestiary/reed_witch","Reed Witch","reed_coven","assets/bestiary/forms/reed-coven/reed-witch-v1.png",
+"bestiary/bog_charm_tender","Bog-Charm Tender","reed_coven","assets/bestiary/forms/reed-coven/bog-charm-tender-v3.png",
+"bestiary/marshlight_midwife","Marshlight Midwife","reed_coven","assets/bestiary/forms/reed-coven/marshlight-midwife-v1.png",
+"bestiary/pale_salt_diviner","Pale-Salt Diviner","reed_coven","assets/bestiary/forms/reed-coven/pale-salt-diviner-v2.png",
+"bestiary/mother_of_reeds","Mother of Reeds","reed_coven","assets/bestiary/forms/reed-coven/mother-of-reeds-v3.png",
+"bestiary/veksa_nine_masks","Veksa of the Nine Masks","reed_coven","assets/bestiary/forms/reed-coven/veksa-nine-masks-v2.png",
+"bestiary/kiln_thrall","Kiln Thrall","kilnforged","assets/bestiary/forms/kilnforged/kiln-thrall-v5.png",
+"bestiary/chain_stoker","Chain Stoker","kilnforged","assets/bestiary/forms/kilnforged/chain-stoker-v1.png",
+"bestiary/quenchless_smith","Quenchless Smith","kilnforged","assets/bestiary/forms/kilnforged/quenchless-smith-v5.png",
+"bestiary/furnace_shield_guard","Furnace-Shield Guard","kilnforged","assets/bestiary/forms/kilnforged/furnace-shield-guard-v5.png",
+"bestiary/slag_foreman","Slag Foreman","kilnforged","assets/bestiary/forms/kilnforged/slag-foreman-v1.png",
+"bestiary/kiln_knight_rusk","Rusk, the Kiln Knight","kilnforged","assets/bestiary/forms/kilnforged/kiln-knight-rusk-v2.png",
+"bestiary/shard_tick","Shard Tick","glasswood","assets/bestiary/forms/glasswood/shard-tick-v1.png",
+"bestiary/glasswood_hart","Glasswood Hart","glasswood","assets/bestiary/forms/glasswood/glasswood-hart-v1.png",
+"bestiary/razorwing_moth","Razorwing Moth","glasswood","assets/bestiary/forms/glasswood/razorwing-moth-v1.png",
+"bestiary/sapmirror_lynx","Sap-Mirror Lynx","glasswood","assets/bestiary/forms/glasswood/sapmirror-lynx-v4.png",
+"bestiary/ironroot_auroch","Ironroot Auroch","glasswood","assets/bestiary/forms/glasswood/ironroot-auroch-v5.png",
+"bestiary/widow_in_the_glass","Widow in the Glass","glasswood","assets/bestiary/forms/glasswood/widow-in-the-glass-v2.png",
+"bestiary/hush_monk","Hush Monk","hush_order","assets/bestiary/forms/hush-order/hush-monk-v1.png",
+"bestiary/vow_sweeper","Vow Sweeper","hush_order","assets/bestiary/forms/hush-order/vow-sweeper-v1.png",
+"bestiary/exact_word_adept","Exact-Word Adept","hush_order","assets/bestiary/forms/hush-order/exact-word-adept-v1.png",
+"bestiary/inkless_lector","Inkless Lector","hush_order","assets/bestiary/forms/hush-order/inkless-lector-v1.png",
+"bestiary/prior_cord","Prior Cord","hush_order","assets/bestiary/forms/hush-order/prior-cord-v1.png",
+"bestiary/abbot_of_exact_words","Abbot of Exact Words","hush_order","assets/bestiary/forms/hush-order/abbot-of-exact-words-v1.png",
+"bestiary/urn_whisper","Urn Whisper","echo_choir","assets/bestiary/forms/echo-choir/urn-whisper-v2.png",
+"bestiary/wall_canticle","Wall Canticle","echo_choir","assets/bestiary/forms/echo-choir/wall-canticle-v1.png",
+"bestiary/resonance_beadle","Resonance Beadle","echo_choir","assets/bestiary/forms/echo-choir/resonance-beadle-v1.png",
+"bestiary/stone_soprano","Stone Soprano","echo_choir","assets/bestiary/forms/echo-choir/stone-soprano-v1.png",
+"bestiary/choirmaster_without_lungs","Choirmaster Without Lungs","echo_choir","assets/bestiary/forms/echo-choir/choirmaster-without-lungs-v1.png",
+"bestiary/cantor_oss","Cantor Oss, Voice Beneath Stone","echo_choir","assets/bestiary/forms/echo-choir/cantor-oss-v1.png",
+"bestiary/finger_mice","Finger-Mice Colony","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/finger-mice-v1.png",
+"bestiary/ribcage_screecher","Ribcage Screecher","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/ribcage-screecher-v1.png",
+"bestiary/borrowed_spine","Borrowed Spine","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/borrowed-spine-v1.png",
+"bestiary/reliquary_millipede","Reliquary Millipede","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/reliquary-millipede-v1.png",
+"bestiary/crypt_assembler","Crypt Assembler","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/crypt-assembler-v1.png",
+"bestiary/the_borrowed_saint","The Borrowed Saint","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/the-borrowed-saint-v1.png",
+"bestiary/ropewalker","Ropewalker Revenant","bell_revenants","assets/bestiary/forms/bell-revenants/ropewalker-v2.png",
+"bestiary/clapper_squire","Clapper Squire","bell_revenants","assets/bestiary/forms/bell-revenants/clapper-squire-v1.png",
+"bestiary/verdigris_ringer","Verdigris Ringer","bell_revenants","assets/bestiary/forms/bell-revenants/verdigris-ringer-v2.png",
+"bestiary/memory_carillonneur","Memory Carillonneur","bell_revenants","assets/bestiary/forms/bell-revenants/memory-carillonneur-v2.png",
+"bestiary/dusk_toll_collector","Dusk-Toll Collector","bell_revenants","assets/bestiary/forms/bell-revenants/dusk-toll-collector-v2.png",
+"bestiary/bell_without_tower","The Bell Without a Tower","bell_revenants","assets/bestiary/forms/bell-revenants/bell-without-tower-v1.png",
+"bestiary/salt_veil_strider","Salt-Veil Strider","salt_waste","assets/bestiary/forms/salt-waste/salt-veil-strider-v2.png",
+"bestiary/mirror_beetle","Mirror Beetle","salt_waste","assets/bestiary/forms/salt-waste/mirror-beetle-v1.png",
+"bestiary/sealed_mirror_bearer","Sealed Mirror-Bearer","salt_waste","assets/bestiary/forms/salt-waste/sealed-mirror-bearer-v3.png",
+"bestiary/brine_oracle","Brine Oracle","salt_waste","assets/bestiary/forms/salt-waste/brine-oracle-v2.png",
+"bestiary/caravan_of_one","The Caravan of One","salt_waste","assets/bestiary/forms/salt-waste/caravan-of-one-v4.png",
+"bestiary/saint_of_closed_mirrors","Saint of Closed Mirrors","salt_waste","assets/bestiary/forms/salt-waste/saint-of-closed-mirrors-v1.png",
+"bestiary/coral_knuckle","Coral Knuckle","veil_coast","assets/bestiary/forms/veil-coast/coral-knuckle-v1.png",
+"bestiary/moonless_netling","Moonless Netling","veil_coast","assets/bestiary/forms/veil-coast/moonless-netling-v1.png",
+"bestiary/lantern_gilled_raider","Lantern-Gilled Raider","veil_coast","assets/bestiary/forms/veil-coast/lantern-gilled-raider-v1.png",
+"bestiary/undertow_harpooner","Undertow Harpooner","veil_coast","assets/bestiary/forms/veil-coast/undertow-harpooner-v1.png",
+"bestiary/reefwife_karra","Reefwife Karra","veil_coast","assets/bestiary/forms/veil-coast/reefwife-karra-v1.png",
+"bestiary/admiral_of_the_inland_tide","Admiral of the Inland Tide","veil_coast","assets/bestiary/forms/veil-coast/admiral-of-the-inland-tide-v1.png",
+"bestiary/ash_tenant","Ash Tenant","ashbound","assets/bestiary/forms/ashbound/ash-tenant-v1.png","assets/bestiary/forms/ashbound/ash-tenant-v1-cutout.png"
+"bestiary/wicket_eater","Wicket Eater","ashbound","assets/bestiary/forms/ashbound/wicket-eater-v1.png",
+"bestiary/smoke_notary","Smoke Notary","ashbound","assets/bestiary/forms/ashbound/smoke-notary-v1.png",
+"bestiary/redaction_warden","Redaction Warden","ashbound","assets/bestiary/forms/ashbound/redaction-warden-v1.png",
+"bestiary/cairn_maggot","Cairn Maggot","cairn_beasts","assets/bestiary/forms/cairn-beasts/cairn-maggot-v1.png","assets/bestiary/forms/cairn-beasts/cairn-maggot-v1-cutout.png"
+"bestiary/flint_pelt","Flint-Pelt Prowler","cairn_beasts","assets/bestiary/forms/cairn-beasts/flint-pelt-v1.png","assets/bestiary/forms/cairn-beasts/flint-pelt-v1-cutout.png"
+"bestiary/barrow_listener","Barrow Listener","cairn_beasts","assets/bestiary/forms/cairn-beasts/barrow-listener-v1.png","assets/bestiary/forms/cairn-beasts/barrow-listener-v1-cutout.png"
+"bestiary/oathstone_boar","Oathstone Boar","cairn_beasts","assets/bestiary/forms/cairn-beasts/oathstone-boar-v1.png","assets/bestiary/forms/cairn-beasts/oathstone-boar-v1-cutout.png"
+"bestiary/receipt_soldier","Receipt Soldier","march_deserters","assets/bestiary/forms/march-deserters/receipt-soldier-v1.png","assets/bestiary/forms/march-deserters/receipt-soldier-v1-cutout.png"
+"bestiary/trench_waif","Trench Waif","march_deserters","assets/bestiary/forms/march-deserters/trench-waif-v1.png","assets/bestiary/forms/march-deserters/trench-waif-v1-cutout.png"
+"bestiary/command_leech","Command Leech","march_deserters","assets/bestiary/forms/march-deserters/command-leech-v1.png","assets/bestiary/forms/march-deserters/command-leech-v1-cutout.png"
+"bestiary/armistice_giant","Armistice Giant","march_deserters","assets/bestiary/forms/march-deserters/armistice-giant-v1.png","assets/bestiary/forms/march-deserters/armistice-giant-v1-cutout.png"
+"bestiary/aisle_floater","Aisle Floater","drowned_parish","assets/bestiary/forms/drowned-parish/aisle-floater-v1.png",
+"bestiary/hymn_eel","Hymn Eel","drowned_parish","assets/bestiary/forms/drowned-parish/hymn-eel-v1.png",
+"bestiary/tide_sacristan","Tide Sacristan","drowned_parish","assets/bestiary/forms/drowned-parish/tide-sacristan-v5.png",
+"bestiary/drowned_nave","Drowned Nave","drowned_parish","assets/bestiary/forms/drowned-parish/drowned-nave-v5.png",
+"bestiary/charm_mite","Charm Mite","reed_coven","assets/bestiary/forms/reed-coven/charm-mite-v2.png",
+"bestiary/wicker_child","Wicker Child","reed_coven","assets/bestiary/forms/reed-coven/wicker-child-v1.png",
+"bestiary/fog_loaner","Fog Loaner","reed_coven","assets/bestiary/forms/reed-coven/fog-loaner-v1.png",
+"bestiary/knot_leg_magus","Knot-Leg Magus","reed_coven","assets/bestiary/forms/reed-coven/knot-leg-magus-v1.png",
+"bestiary/furnace_louse","Furnace Louse","kilnforged","assets/bestiary/forms/kilnforged/furnace-louse-v1.png",
+"bestiary/clinker_page","Clinker Page","kilnforged","assets/bestiary/forms/kilnforged/clinker-page-v6.png",
+"bestiary/draft_taster","Draft Taster","kilnforged","assets/bestiary/forms/kilnforged/draft-taster-v1.png",
+"bestiary/crucible_centurion","Crucible Centurion","kilnforged","assets/bestiary/forms/kilnforged/crucible-centurion-v1.png",
+"bestiary/prism_larva","Prism Larva","glasswood","assets/bestiary/forms/glasswood/prism-larva-v7.png",
+"bestiary/splinter_doe","Splinter Doe","glasswood","assets/bestiary/forms/glasswood/splinter-doe-v4.png",
+"bestiary/reflection_finch","Reflection Finch","glasswood","assets/bestiary/forms/glasswood/reflection-finch-v3.png",
+"bestiary/cathedral_stag","Cathedral Stag","glasswood","assets/bestiary/forms/glasswood/cathedral-stag-v4.png",
+"bestiary/dust_novice","Dust Novice","hush_order","assets/bestiary/forms/hush-order/dust-novice-v1.png",
+"bestiary/mute_porter","Mute Porter","hush_order","assets/bestiary/forms/hush-order/mute-porter-v1.png",
+"bestiary/pause_inquisitor","Pause Inquisitor","hush_order","assets/bestiary/forms/hush-order/pause-inquisitor-v1.png",
+"bestiary/comma_blade","Comma-Blade Ascetic","hush_order","assets/bestiary/forms/hush-order/comma-blade-v1.png",
+"bestiary/breathless_note","Breathless Note","echo_choir","assets/bestiary/forms/echo-choir/breathless-note-v2.png",
+"bestiary/urn_moth","Urn Moth","echo_choir","assets/bestiary/forms/echo-choir/urn-moth-v2.png",
+"bestiary/interval_thief","Interval Thief","echo_choir","assets/bestiary/forms/echo-choir/interval-thief-v1.png",
+"bestiary/nave_resonator","Nave Resonator","echo_choir","assets/bestiary/forms/echo-choir/nave-resonator-v1.png",
+"bestiary/tooth_rook","Tooth Rook","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/tooth-rook-v1.png",
+"bestiary/heel_crab","Heel Crab","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/heel-crab-v1.png",
+"bestiary/marrow_factor","Marrow Factor","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/marrow-factor-v1.png",
+"bestiary/pelvis_paladin","Pelvis Paladin","ossuary_vermin","assets/bestiary/forms/ossuary-vermin/pelvis-paladin-v1.png",
+"bestiary/rope_larva","Rope Larva","bell_revenants","assets/bestiary/forms/bell-revenants/rope-larva-v3.png",
+"bestiary/cracked_acolyte","Cracked Acolyte","bell_revenants","assets/bestiary/forms/bell-revenants/cracked-acolyte-v2.png",
+"bestiary/echo_sutler","Echo Sutler","bell_revenants","assets/bestiary/forms/bell-revenants/echo-sutler-v1.png",
+"bestiary/vesper_engine","Vesper Engine","bell_revenants","assets/bestiary/forms/bell-revenants/vesper-engine-v2.png",
+"bestiary/needle_pilgrim","Needle Pilgrim","salt_waste","assets/bestiary/forms/salt-waste/needle-pilgrim-v3.png",
+"bestiary/compass_slug","Compass Slug","salt_waste","assets/bestiary/forms/salt-waste/compass-slug-v3.png",
+"bestiary/eastward_witness","Eastward Witness","salt_waste","assets/bestiary/forms/salt-waste/eastward-witness-v4.png",
+"bestiary/latitude_abductor","Latitude Abductor","salt_waste","assets/bestiary/forms/salt-waste/latitude-abductor-v3.png",
+"bestiary/pearl_lamprey","Pearl Lamprey","veil_coast","assets/bestiary/forms/veil-coast/pearl-lamprey-v1.png",
+"bestiary/keel_crawler","Keel Crawler","veil_coast","assets/bestiary/forms/veil-coast/keel-crawler-v1.png",
+"bestiary/brackish_mimic","Brackish Mimic","veil_coast","assets/bestiary/forms/veil-coast/brackish-mimic-v1.png",
+"bestiary/coral_reeve","Coral Reeve","veil_coast","assets/bestiary/forms/veil-coast/coral-reeve-v1.png",
+"bestiary/sheet_orderly","Sheet Orderly","shuttered_ward","assets/bestiary/forms/shuttered-ward/sheet-orderly-v2.png",
+"bestiary/wax_nurse","Wax Nurse","shuttered_ward","assets/bestiary/forms/shuttered-ward/wax-nurse-v3.png",
+"bestiary/curtain_listener","Curtain Listener","shuttered_ward","assets/bestiary/forms/shuttered-ward/curtain-listener-v1.png",
+"bestiary/night_physician","Night Physician","shuttered_ward","assets/bestiary/forms/shuttered-ward/night-physician-v3.png",
+"bestiary/matron_empty_beds","Matron of Empty Beds","shuttered_ward","assets/bestiary/forms/shuttered-ward/matron-empty-beds-v3.png",
+"bestiary/house_that_cares","The House That Cares","shuttered_ward","assets/bestiary/forms/shuttered-ward/house-that-cares-v2.png",
+"bestiary/drawerling","Drawerling","charnel_measures","assets/bestiary/forms/charnel-measures/drawerling-v1.png",
+"bestiary/tally_corpse","Tally Corpse","charnel_measures","assets/bestiary/forms/charnel-measures/tally-corpse-v2.png",
+"bestiary/plumb_line_butcher","Plumb-Line Butcher","charnel_measures","assets/bestiary/forms/charnel-measures/plumb-line-butcher-v2.png",
+"bestiary/folded_registrar","Folded Registrar","charnel_measures","assets/bestiary/forms/charnel-measures/folded-registrar-v4.png",
+"bestiary/master_cubit","Master Cubit","charnel_measures","assets/bestiary/forms/charnel-measures/master-cubit-v1.png",
+"bestiary/warehouse_one_body","Warehouse of One Body","charnel_measures","assets/bestiary/forms/charnel-measures/warehouse-one-body-v1.png",
+"bestiary/gutter_double","Gutter Double","black_sluice","assets/bestiary/forms/black-sluice/gutter-double-v3.png",
+"bestiary/puddle_face","Puddle Face","black_sluice","assets/bestiary/forms/black-sluice/puddle-face-v1.png",
+"bestiary/upstream_widow","Upstream Widow","black_sluice","assets/bestiary/forms/black-sluice/upstream-widow-v2.png",
+"bestiary/culvert_bishop","Culvert Bishop","black_sluice","assets/bestiary/forms/black-sluice/culvert-bishop-v1.png",
+"bestiary/keeper_beneath_grate","Keeper Beneath the Grate","black_sluice","assets/bestiary/forms/black-sluice/keeper-beneath-grate-v1.png",
+"bestiary/river_remembers_backward","The River That Remembers Backward","black_sluice","assets/bestiary/forms/black-sluice/river-remembers-backward-v2.png",
+"bestiary/wheel_porter","Wheel Porter","last_pest_cart","assets/bestiary/forms/last-pest-cart/wheel-porter-v3.png",
+"bestiary/wax_driver","Wax Driver","last_pest_cart","assets/bestiary/forms/last-pest-cart/wax-driver-v2.png",
+"bestiary/route_surgeon","Route Surgeon","last_pest_cart","assets/bestiary/forms/last-pest-cart/route-surgeon-v2.png",
+"bestiary/last_outrider","Last Outrider","last_pest_cart","assets/bestiary/forms/last-pest-cart/last-outrider-v1.png",
+"bestiary/empty_caravan","The Empty Caravan","last_pest_cart","assets/bestiary/forms/last-pest-cart/empty-caravan-v4.png",
+"bestiary/destination_erased","Destination Erased","last_pest_cart","assets/bestiary/forms/last-pest-cart/destination-erased-v1.png",
+"bestiary/sleeve_crawler","Sleeve Crawler","breath_tithe","assets/bestiary/forms/breath-tithe/sleeve-crawler-v2.png",
+"bestiary/exhale_rag","Exhale Rag","breath_tithe","assets/bestiary/forms/breath-tithe/exhale-rag-v1.png",
+"bestiary/voice_assessor","Voice Assessor","breath_tithe","assets/bestiary/forms/breath-tithe/voice-assessor-v2.png",
+"bestiary/hollow_smelter","Hollow Smelter","breath_tithe","assets/bestiary/forms/breath-tithe/hollow-smelter-v2.png",
+"bestiary/ninth_breath_collector","Collector of the Ninth Breath","breath_tithe","assets/bestiary/forms/breath-tithe/ninth-breath-collector-v1.png",
+"bestiary/lung_tax_office","The Lung-Tax Office","breath_tithe","assets/bestiary/forms/breath-tithe/lung-tax-office-v1.png",
+"bestiary/salt_compass","Salt Compass","white_ague","assets/bestiary/forms/white-ague/salt-compass-v1.png",
+"bestiary/horizon_kneeler","Horizon Kneeler","white_ague","assets/bestiary/forms/white-ague/horizon-kneeler-v2.png",
+"bestiary/direction_eater","Direction Eater","white_ague","assets/bestiary/forms/white-ague/direction-eater-v1.png",
+"bestiary/meridian_widow","Meridian Widow","white_ague","assets/bestiary/forms/white-ague/meridian-widow-v3.png",
+"bestiary/eastmost_penitent","Eastmost Penitent","white_ague","assets/bestiary/forms/white-ague/eastmost-penitent-v3.png",
+"bestiary/destination_without_land","Destination Without Land","white_ague","assets/bestiary/forms/white-ague/destination-without-land-v3.png",
+"bestiary/root_fingerling","Root Fingerling","pallid_root_communion","assets/bestiary/forms/pallid-root-communion/root-fingerling-v4.png",
+"bestiary/grave_cap","Grave Cap","pallid_root_communion","assets/bestiary/forms/pallid-root-communion/grave-cap-v2.png",
+"bestiary/nerve_gardener","Nerve Gardener","pallid_root_communion","assets/bestiary/forms/pallid-root-communion/nerve-gardener-v3.png",
+"bestiary/communion_walker","Communion Walker","pallid_root_communion","assets/bestiary/forms/pallid-root-communion/communion-walker-v1.png",
+"bestiary/pallid_sexton","Pallid Sexton","pallid_root_communion","assets/bestiary/forms/pallid-root-communion/pallid-sexton-v3.png",
+"bestiary/orchard_below","The Orchard Below","pallid_root_communion","assets/bestiary/forms/pallid-root-communion/orchard-below-v4.png",
+"bestiary/hawser_hand","Hawser Hand","anchored_quarantine","assets/bestiary/forms/anchored-quarantine/hawser-hand-v1.png","assets/bestiary/forms/anchored-quarantine/hawser-hand-v1-cutout.png"
+"bestiary/buoy_corpse","Buoy Corpse","anchored_quarantine","assets/bestiary/forms/anchored-quarantine/buoy-corpse-v1.png","assets/bestiary/forms/anchored-quarantine/buoy-corpse-v1-cutout.png"
+"bestiary/signal_mate","Signal Mate","anchored_quarantine","assets/bestiary/forms/anchored-quarantine/signal-mate-v1.png",
+"bestiary/quarantine_bosun","Quarantine Bosun","anchored_quarantine","assets/bestiary/forms/anchored-quarantine/quarantine-bosun-v1.png",
+"bestiary/captain_under_keel","Captain Under the Keel","anchored_quarantine","assets/bestiary/forms/anchored-quarantine/captain-under-keel-v1.png",
+"bestiary/fleet_one_shadow","The Fleet in One Shadow","anchored_quarantine","assets/bestiary/forms/anchored-quarantine/fleet-one-shadow-v1.png",

@@ -1,0 +1,38 @@
+{
+  "hush_monk": {
+    "arm.L": {
+      "medianTipTravelInBodyHeights": 0.041,
+      "maximumOppositeTravel": 0.0
+    },
+    "arm.R": {
+      "medianTipTravelInBodyHeights": 0.0408,
+      "maximumOppositeTravel": 0.0
+    },
+    "thigh.L": {
+      "medianTipTravelInBodyHeights": 0.1613,
+      "maximumOppositeTravel": 0.0
+    },
+    "thigh.R": {
+      "medianTipTravelInBodyHeights": 0.1621,
+      "maximumOppositeTravel": 0.0
+    }
+  },
+  "dust_novice": {
+    "arm.L": {
+      "medianTipTravelInBodyHeights": 0.0685,
+      "maximumOppositeTravel": 0.0
+    },
+    "arm.R": {
+      "medianTipTravelInBodyHeights": 0.0856,
+      "maximumOppositeTravel": 0.0
+    },
+    "thigh.L": {
+      "medianTipTravelInBodyHeights": 0.1559,
+      "maximumOppositeTravel": 0.0
+    },
+    "thigh.R": {
+      "medianTipTravelInBodyHeights": 0.1287,
+      "maximumOppositeTravel": 0.0
+    }
+  }
+}

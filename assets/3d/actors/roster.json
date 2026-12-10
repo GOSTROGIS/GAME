@@ -1,0 +1,2088 @@
+[
+  {
+    "key": "origins/gloamfarer",
+    "name": "Gloamfarer",
+    "family": null,
+    "concept": "assets/characters/gloamfarer-v3.png",
+    "cutout": "assets/characters/gloamfarer-v2-cutout.png"
+  },
+  {
+    "key": "origins/bell_warden",
+    "name": "Bell Warden",
+    "family": null,
+    "concept": "assets/characters/bell-warden-v2.png",
+    "cutout": "assets/characters/bell-warden-v2-cutout.png"
+  },
+  {
+    "key": "origins/grave_tithe_runner",
+    "name": "Grave-Tithe Runner",
+    "family": null,
+    "concept": "assets/characters/grave-tithe-runner-v2.png",
+    "cutout": "assets/characters/grave-tithe-runner-v2-cutout.png"
+  },
+  {
+    "key": "origins/mire_physicker",
+    "name": "Mire Physicker",
+    "family": null,
+    "concept": "assets/characters/mire-physicker-v2.png",
+    "cutout": "assets/characters/mire-physicker-v2-cutout.png"
+  },
+  {
+    "key": "origins/oathless_scion",
+    "name": "Oathless Scion",
+    "family": null,
+    "concept": "assets/characters/oathless-scion-v2.png",
+    "cutout": "assets/characters/oathless-scion-v2-cutout.png"
+  },
+  {
+    "key": "origins/cinder_mason",
+    "name": "Cinder Mason",
+    "family": null,
+    "concept": "assets/characters/cinder-mason-v2.png",
+    "cutout": "assets/characters/cinder-mason-v2-cutout.png"
+  },
+  {
+    "key": "origins/starved_seer",
+    "name": "Starved Seer",
+    "family": null,
+    "concept": "assets/characters/starved-seer-v2.png",
+    "cutout": "assets/characters/starved-seer-v2-cutout.png"
+  },
+  {
+    "key": "origins/thorn_poacher",
+    "name": "Thorn Poacher",
+    "family": null,
+    "concept": "assets/characters/thorn-poacher-v2.png",
+    "cutout": "assets/characters/thorn-poacher-v2-cutout.png"
+  },
+  {
+    "key": "cast/maela_voss",
+    "name": "Maela Voss",
+    "family": null,
+    "concept": "assets/characters/npcs/ember-ledger/maela-voss-v1.png",
+    "cutout": "assets/characters/npcs/ember-ledger/maela-voss-v1-cutout.png"
+  },
+  {
+    "key": "cast/avren_doss",
+    "name": "Avren Doss",
+    "family": null,
+    "concept": "assets/characters/npcs/ember-ledger/avren-doss-v1.png",
+    "cutout": "assets/characters/npcs/ember-ledger/avren-doss-v1-cutout.png"
+  },
+  {
+    "key": "cast/bera_claymother",
+    "name": "Bera Claymother",
+    "family": null,
+    "concept": "assets/characters/npcs/ember-ledger/bera-claymother-v1.png",
+    "cutout": "assets/characters/npcs/ember-ledger/bera-claymother-v1-cutout.png"
+  },
+  {
+    "key": "cast/fenn_joryn",
+    "name": "Fenn Joryn",
+    "family": null,
+    "concept": "assets/characters/npcs/ember-ledger/fenn-joryn-v1.png",
+    "cutout": "assets/characters/npcs/ember-ledger/fenn-joryn-v1-cutout.png"
+  },
+  {
+    "key": "cast/dessa_mirel",
+    "name": "Dessa Mirel",
+    "family": null,
+    "concept": "assets/characters/npcs/ember-ledger/dessa-mirel-v1.png",
+    "cutout": "assets/characters/npcs/ember-ledger/dessa-mirel-v1-cutout.png"
+  },
+  {
+    "key": "cast/kett_sable",
+    "name": "Kett Sable",
+    "family": null,
+    "concept": "assets/characters/npcs/ember-ledger/kett-sable-v1.png",
+    "cutout": "assets/characters/npcs/ember-ledger/kett-sable-v1-cutout.png"
+  },
+  {
+    "key": "cast/torren_vale",
+    "name": "Torren Vale",
+    "family": null,
+    "concept": "assets/characters/npcs/bell-wardens/torren-vale-v1.png",
+    "cutout": "assets/characters/npcs/bell-wardens/torren-vale-v1-cutout.png"
+  },
+  {
+    "key": "cast/alda_rime",
+    "name": "Alda Rime",
+    "family": null,
+    "concept": "assets/characters/npcs/bell-wardens/alda-rime-v1.png",
+    "cutout": "assets/characters/npcs/bell-wardens/alda-rime-v1-cutout.png"
+  },
+  {
+    "key": "cast/neris_thorn",
+    "name": "Neris Thorn",
+    "family": null,
+    "concept": "assets/characters/npcs/bell-wardens/neris-thorn-v1.png",
+    "cutout": "assets/characters/npcs/bell-wardens/neris-thorn-v1-cutout.png"
+  },
+  {
+    "key": "cast/edda_quill",
+    "name": "Edda Quill",
+    "family": null,
+    "concept": "assets/characters/npcs/bell-wardens/edda-quill-v1.png",
+    "cutout": "assets/characters/npcs/bell-wardens/edda-quill-v1-cutout.png"
+  },
+  {
+    "key": "cast/bram_caul",
+    "name": "Bram Caul",
+    "family": null,
+    "concept": "assets/characters/npcs/bell-wardens/bram-caul-v1.png",
+    "cutout": "assets/characters/npcs/bell-wardens/bram-caul-v1-cutout.png"
+  },
+  {
+    "key": "cast/olan_vey",
+    "name": "Olan Vey",
+    "family": null,
+    "concept": "assets/characters/npcs/bell-wardens/olan-vey-v1.png",
+    "cutout": "assets/characters/npcs/bell-wardens/olan-vey-v1-cutout.png"
+  },
+  {
+    "key": "cast/ysra_pell",
+    "name": "Ysra Pell",
+    "family": null,
+    "concept": "assets/characters/npcs/reed-sisters/ysra-pell-v1.png",
+    "cutout": "assets/characters/npcs/reed-sisters/ysra-pell-v1-cutout.png"
+  },
+  {
+    "key": "cast/nima_reed",
+    "name": "Nima Reed",
+    "family": null,
+    "concept": "assets/characters/npcs/reed-sisters/nima-reed-v1.png",
+    "cutout": "assets/characters/npcs/reed-sisters/nima-reed-v1-cutout.png"
+  },
+  {
+    "key": "cast/cal_harrow",
+    "name": "Cal Harrow",
+    "family": null,
+    "concept": "assets/characters/npcs/reed-sisters/cal-harrow-v1.png",
+    "cutout": "assets/characters/npcs/reed-sisters/cal-harrow-v1-cutout.png"
+  },
+  {
+    "key": "cast/iva_pell",
+    "name": "Iva Pell",
+    "family": null,
+    "concept": "assets/characters/npcs/reed-sisters/iva-pell-v1.png",
+    "cutout": "assets/characters/npcs/reed-sisters/iva-pell-v1-cutout.png"
+  },
+  {
+    "key": "cast/tess_fen",
+    "name": "Tess Fen",
+    "family": null,
+    "concept": "assets/characters/npcs/reed-sisters/tess-fen-v1.png",
+    "cutout": "assets/characters/npcs/reed-sisters/tess-fen-v1-cutout.png"
+  },
+  {
+    "key": "cast/roan_drel",
+    "name": "Roan Drel",
+    "family": null,
+    "concept": "assets/characters/npcs/reed-sisters/roan-drel-v1.png",
+    "cutout": "assets/characters/npcs/reed-sisters/roan-drel-v1-cutout.png"
+  },
+  {
+    "key": "cast/orik_senn",
+    "name": "Orik Senn",
+    "family": null,
+    "concept": "assets/characters/npcs/cinder-compact/orik-senn-v1.png",
+    "cutout": "assets/characters/npcs/cinder-compact/orik-senn-v1-cutout.png"
+  },
+  {
+    "key": "cast/sava_quench",
+    "name": "Sava Quench",
+    "family": null,
+    "concept": "assets/characters/npcs/cinder-compact/sava-quench-v1.png",
+    "cutout": "assets/characters/npcs/cinder-compact/sava-quench-v1-cutout.png"
+  },
+  {
+    "key": "cast/tarn_widow",
+    "name": "Tarn Widow",
+    "family": null,
+    "concept": "assets/characters/npcs/cinder-compact/tarn-widow-v1.png",
+    "cutout": "assets/characters/npcs/cinder-compact/tarn-widow-v1-cutout.png"
+  },
+  {
+    "key": "cast/mera_bolt",
+    "name": "Mera Bolt",
+    "family": null,
+    "concept": "assets/characters/npcs/cinder-compact/mera-bolt-v1.png",
+    "cutout": "assets/characters/npcs/cinder-compact/mera-bolt-v1-cutout.png"
+  },
+  {
+    "key": "cast/dain_coal",
+    "name": "Dain Coal",
+    "family": null,
+    "concept": "assets/characters/npcs/cinder-compact/dain-coal-v1.png",
+    "cutout": "assets/characters/npcs/cinder-compact/dain-coal-v1-cutout.png"
+  },
+  {
+    "key": "cast/pritch_glass",
+    "name": "Pritch Glass",
+    "family": null,
+    "concept": "assets/characters/npcs/cinder-compact/pritch-glass-v1.png",
+    "cutout": "assets/characters/npcs/cinder-compact/pritch-glass-v1-cutout.png"
+  },
+  {
+    "key": "cast/gatewarden_nhal",
+    "name": "Nhal Without Shadow",
+    "family": null,
+    "concept": "assets/characters/npcs/exact-word/nhal-without-shadow-v1.png",
+    "cutout": "assets/characters/npcs/exact-word/nhal-without-shadow-v1-cutout.png"
+  },
+  {
+    "key": "cast/moira_quiet",
+    "name": "Moira Quiet",
+    "family": null,
+    "concept": "assets/characters/npcs/exact-word/moira-quiet-v1.png",
+    "cutout": "assets/characters/npcs/exact-word/moira-quiet-v1-cutout.png"
+  },
+  {
+    "key": "cast/seln_clause",
+    "name": "Seln Clause",
+    "family": null,
+    "concept": "assets/characters/npcs/exact-word/seln-clause-v1.png",
+    "cutout": "assets/characters/npcs/exact-word/seln-clause-v1-cutout.png"
+  },
+  {
+    "key": "cast/brother_iven",
+    "name": "Brother Iven",
+    "family": null,
+    "concept": "assets/characters/npcs/exact-word/brother-iven-v1.png",
+    "cutout": "assets/characters/npcs/exact-word/brother-iven-v1-cutout.png"
+  },
+  {
+    "key": "cast/aven_tongueless",
+    "name": "Aven Tongueless",
+    "family": null,
+    "concept": "assets/characters/npcs/exact-word/aven-tongueless-v1.png",
+    "cutout": "assets/characters/npcs/exact-word/aven-tongueless-v1-cutout.png"
+  },
+  {
+    "key": "cast/teth_varo",
+    "name": "Teth Varo",
+    "family": null,
+    "concept": "assets/characters/npcs/exact-word/teth-varo-v1.png",
+    "cutout": "assets/characters/npcs/exact-word/teth-varo-v1-cutout.png"
+  },
+  {
+    "key": "cast/vellin_the_unwritten",
+    "name": "Vellin the Unwritten",
+    "family": null,
+    "concept": "assets/characters/npcs/unwritten-roads/vellin-the-unwritten-v1.png",
+    "cutout": "assets/characters/npcs/unwritten-roads/vellin-the-unwritten-v1-cutout.png"
+  },
+  {
+    "key": "cast/kora_path",
+    "name": "Kora Path",
+    "family": null,
+    "concept": "assets/characters/npcs/unwritten-roads/kora-path-v1.png",
+    "cutout": "assets/characters/npcs/unwritten-roads/kora-path-v1-cutout.png"
+  },
+  {
+    "key": "cast/marn_upland",
+    "name": "Marn Upland",
+    "family": null,
+    "concept": "assets/characters/npcs/unwritten-roads/marn-upland-v1.png",
+    "cutout": "assets/characters/npcs/unwritten-roads/marn-upland-v1-cutout.png"
+  },
+  {
+    "key": "cast/iri_north",
+    "name": "Iri North",
+    "family": null,
+    "concept": "assets/characters/npcs/unwritten-roads/iri-north-v1.png",
+    "cutout": "assets/characters/npcs/unwritten-roads/iri-north-v1-cutout.png"
+  },
+  {
+    "key": "cast/rin_waymark",
+    "name": "Rin Waymark",
+    "family": null,
+    "concept": "assets/characters/npcs/unwritten-roads/rin-waymark-v1.png",
+    "cutout": "assets/characters/npcs/unwritten-roads/rin-waymark-v1-cutout.png"
+  },
+  {
+    "key": "cast/elo_veer",
+    "name": "Elo Veer",
+    "family": null,
+    "concept": "assets/characters/npcs/unwritten-roads/elo-veer-v1.png",
+    "cutout": "assets/characters/npcs/unwritten-roads/elo-veer-v1-cutout.png"
+  },
+  {
+    "key": "cast/sera_dusk",
+    "name": "Sera Dusk",
+    "family": null,
+    "concept": "assets/characters/npcs/grave-tithe/sera-dusk-v1.png",
+    "cutout": "assets/characters/npcs/grave-tithe/sera-dusk-v1-cutout.png"
+  },
+  {
+    "key": "cast/mott_vane",
+    "name": "Mott Vane",
+    "family": null,
+    "concept": "assets/characters/npcs/grave-tithe/mott-vane-v1.png",
+    "cutout": "assets/characters/npcs/grave-tithe/mott-vane-v1-cutout.png"
+  },
+  {
+    "key": "cast/ilse_crow",
+    "name": "Ilse Crow",
+    "family": null,
+    "concept": "assets/characters/npcs/grave-tithe/ilse-crow-v1.png",
+    "cutout": "assets/characters/npcs/grave-tithe/ilse-crow-v1-cutout.png"
+  },
+  {
+    "key": "cast/garran_low",
+    "name": "Garran Low",
+    "family": null,
+    "concept": "assets/characters/npcs/grave-tithe/garran-low-v1.png",
+    "cutout": "assets/characters/npcs/grave-tithe/garran-low-v1-cutout.png"
+  },
+  {
+    "key": "cast/netta_aster",
+    "name": "Netta Aster",
+    "family": null,
+    "concept": "assets/characters/npcs/grave-tithe/netta-aster-v1.png",
+    "cutout": "assets/characters/npcs/grave-tithe/netta-aster-v1-cutout.png"
+  },
+  {
+    "key": "cast/orris_pale",
+    "name": "Orris Pale",
+    "family": null,
+    "concept": "assets/characters/npcs/grave-tithe/orris-pale-v1.png",
+    "cutout": "assets/characters/npcs/grave-tithe/orris-pale-v1-cutout.png"
+  },
+  {
+    "key": "cast/arch_lumen_seraphel_orr",
+    "name": "Arch-Lumen Seraphel Orr",
+    "family": null,
+    "concept": "assets/characters/npcs/lucent-synod/arch-lumen-seraphel-orr-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/canoness_vael_kindly_knife",
+    "name": "Canoness Vael",
+    "family": null,
+    "concept": "assets/characters/npcs/lucent-synod/canoness-vael-kindly-knife-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/deacon_halix_bell_of_noon",
+    "name": "Deacon Halix",
+    "family": null,
+    "concept": "assets/characters/npcs/lucent-synod/deacon-halix-bell-of-noon-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/saint_vespera_second_shadow",
+    "name": "Saint Vespera",
+    "family": null,
+    "concept": "assets/characters/npcs/lucent-synod/saint-vespera-second-shadow-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/mother_nacre_open_rib",
+    "name": "Mother Nacre",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-princes/mother-nacre-open-rib-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/prince_thirteen_throats",
+    "name": "The Prince of Thirteen Throats",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-princes/prince-thirteen-throats-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/wound_scribe_keth",
+    "name": "Wound-Scribe Keth",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-princes/wound-scribe-keth-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/maw_behind_mercy",
+    "name": "The Maw Behind Mercy",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-princes/maw-behind-mercy-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/enoch_last_lamplighter",
+    "name": "Enoch Vale",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/enoch-last-lamplighter-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/sister_calve_unlit_hospice",
+    "name": "Sister Calve",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/sister-calve-unlit-hospice-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/tor_vannic_defector_of_dawn",
+    "name": "Tor Vannic",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/tor-vannic-defector-of-dawn-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/king_ash_without_country",
+    "name": "The King of Ash Without a Country",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/king-ash-without-country-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/nima_sorn_keeper_of_one_shadow",
+    "name": "Nima Sorn",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/nima-sorn-keeper-of-one-shadow-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/ilar_rook_unhoused_shadow",
+    "name": "Ilar Rook",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-households/ilar-rook-unhoused-shadow-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/oren_lusk_last_calendarer",
+    "name": "Oren Lusk",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/oren-lusk-last-calendarer-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/ilyen_doorborn_outer_age",
+    "name": "Ilyen Doorborn",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-households/ilyen-doorborn-outer-age-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/sava_quiet_thirteenth_auditor",
+    "name": "Sava Quiet",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/mira_drel_bearer_of_margin_four",
+    "name": "Mira Drel",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/fenn_vargo_counter_of_teeth",
+    "name": "Fenn Vargo",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/pella_vein_keeper_of_last_failure",
+    "name": "Pella Vein",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/solenne_marrow_child_of_both_skies",
+    "name": "Solenne Marrow",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/davren_holt_widower_of_unrecorded_wife",
+    "name": "Davren Holt",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/roa_nullstreet_seventh_tenant",
+    "name": "Roa Nullstreet",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/bek_tallow_patient_zero_of_policy",
+    "name": "Bek Tallow",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/eri_cinderglass_descendant_in_dispute",
+    "name": "Eri Cinderglass",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/mara_quoin_counter_deed",
+    "name": "Mara Quoin",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/mara-quoin-counter-deed-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/kessa_pale_absence_clerk",
+    "name": "Kessa Pale",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/kessa-pale-absence-clerk-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/roen_fitch_dusk_gardener",
+    "name": "Roen Fitch",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/hobb_marr_shade_driver",
+    "name": "Hobb Marr",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/hobb-marr-shade-driver-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/tima_vale_twice_born",
+    "name": "Tima Vale Twice-Born",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-households/tima-vale-twice-born-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/parn_exit_law",
+    "name": "Parn Exit-Law",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-households/parn-exit-law-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/orra_rain_in_ribs",
+    "name": "Orra Rain-in-Ribs",
+    "family": null,
+    "concept": "assets/characters/npcs/charnel-households/orra-rain-in-ribs-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/pell_nacreyear_road_witness",
+    "name": "Pell Nacreyear",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/pell-nacreyear-road-witness-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/gannet_triune_veto_clerk",
+    "name": "Gannet Triune",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/gannet-triune-veto-clerk-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/meret_spall_night_engineer",
+    "name": "Meret Spall",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/jorem_mortality_bearer",
+    "name": "Jorem Mortality-Bearer",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/jorem-mortality-bearer-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/della_quorum_unseated_cost",
+    "name": "Della Quorum",
+    "family": null,
+    "concept": "assets/characters/npcs/remaining-hands/della-quorum-unseated-cost-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "cast/tesse_amble_shadow_midwife",
+    "name": "Tesse Amble",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/bessa_vein_weather_bailiff",
+    "name": "Bessa Vein",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/nell_orrery_minute_widow",
+    "name": "Nell Orrery",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/subcanon_liora_seventh_apology",
+    "name": "Subcanon Liora",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/vekh_tallowmouth_appetite_assessor",
+    "name": "Vekh Tallowmouth",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/cera_invi_probate_advocate",
+    "name": "Cera Invi",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/iro_pennant_without_wind",
+    "name": "Iro",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/dara_kest_heat_mourner",
+    "name": "Dara Kest",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/moth_winn_surname_ferryman",
+    "name": "Moth Winn",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/mayor_sile_rusk_chimney_elected",
+    "name": "Mayor Sile Rusk",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/ader_coil_deaf_bellwright",
+    "name": "Ader Coil",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/elian_brine_mirror_husband",
+    "name": "Elian Brine",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/latch_vey_counterfactual_lamplighter",
+    "name": "Latch Vey",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/leto_fain_custodian_unclaimed_symptoms",
+    "name": "Leto Fain",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/cail_orren_executor_face_without_body",
+    "name": "Cail Orren",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/drom_hesh_boundary_host",
+    "name": "Drom Hesh",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/sorel_vane_pilot_dry_anchors",
+    "name": "Sorel Vane",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/mera_wold_keeper_borrowed_sight",
+    "name": "Mera Wold",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/arden_pike_orchard_sexton",
+    "name": "Arden Pike",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/pera_knell_architect_word_before",
+    "name": "Pera Knell",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/kell_argo_steward_shared_exhale",
+    "name": "Kell Argo",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/nerin_quay_diver_missing_toll",
+    "name": "Nerin Quay",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/vela_shale_surveyor_owns_no_ground",
+    "name": "Vela Shale",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/vara_oss_stiller_last_returns",
+    "name": "Vara Oss",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/minn_ash_public_route_witness",
+    "name": "Minn Ash",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/senn_avir_residue_orderly",
+    "name": "Senn Avir",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/tava_orr_weight_clerk",
+    "name": "Tava Orr",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/orra_dell_night_invitations",
+    "name": "Orra Dell",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/tesk_marrow_ebb_counter",
+    "name": "Tesk Marrow",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/pel_reed_safe_cell_keeper",
+    "name": "Pel Reed",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/iress_pike_thaw_witness",
+    "name": "Iress Pike",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/mora_quay_dry_berth_steward",
+    "name": "Mora Quay",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "cast/brin_oss_return_water_carrier",
+    "name": "Brin Oss",
+    "family": null,
+    "concept": null,
+    "cutout": null
+  },
+  {
+    "key": "bestiary/ash_husk",
+    "name": "Ash Husk",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/ash-husk-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/ledger_crawler",
+    "name": "Ledger Crawler",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/ledger-crawler-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/cinder_mourner",
+    "name": "Cinder Mourner",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/cinder-mourner-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/tagless_stalker",
+    "name": "Tagless Stalker",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/tagless-stalker-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/pyre_bailiff",
+    "name": "Pyre Bailiff",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/pyre-bailiff-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/the_unentered",
+    "name": "The Unentered",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/the-unentered-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/cairn_hound",
+    "name": "Cairn Hound",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/cairn-hound-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/lichen_back",
+    "name": "Lichen-Back Grazer",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/lichen-back-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/stonejaw_vixen",
+    "name": "Stonejaw Vixen",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/stonejaw-vixen-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/warm_cairn_ram",
+    "name": "Warm-Cairn Ram",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/warm-cairn-ram-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/graveheat_matron",
+    "name": "Graveheat Matron",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/graveheat-matron-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/antlered_cairn",
+    "name": "The Antlered Cairn",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/antlered-cairn-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/orderless_pikeman",
+    "name": "Orderless Pikeman",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/orderless-pikeman-v6.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/wax_seal_archer",
+    "name": "Wax-Seal Archer",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/wax-seal-archer-v5.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/bannerless_scout",
+    "name": "Bannerless Scout",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/bannerless-scout-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/sealed_sapper",
+    "name": "Sealed Sapper",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/sealed-sapper-v7.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/captain_ninth_blank",
+    "name": "Captain of the Ninth Blank",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/captain-ninth-blank-v7.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/marshal_vesk_unreported",
+    "name": "Marshal Vesk, Unreported",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/marshal-vesk-unreported-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/mirebound",
+    "name": "Mirebound Parishioner",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/mirebound-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/vestry_drifter",
+    "name": "Vestry Drifter",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/vestry-drifter-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/drowned_deacon",
+    "name": "Drowned Deacon",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/drowned-deacon-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/font_bearer",
+    "name": "Sunken Font-Bearer",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/font-bearer-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/sexton_below",
+    "name": "The Sexton Below",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/sexton-below-v6.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/parish_that_walks",
+    "name": "The Parish That Walks",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/parish-that-walks-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/reed_witch",
+    "name": "Reed Witch",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/reed-witch-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/bog_charm_tender",
+    "name": "Bog-Charm Tender",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/bog-charm-tender-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/marshlight_midwife",
+    "name": "Marshlight Midwife",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/marshlight-midwife-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/pale_salt_diviner",
+    "name": "Pale-Salt Diviner",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/pale-salt-diviner-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/mother_of_reeds",
+    "name": "Mother of Reeds",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/mother-of-reeds-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/veksa_nine_masks",
+    "name": "Veksa of the Nine Masks",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/veksa-nine-masks-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/kiln_thrall",
+    "name": "Kiln Thrall",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/kiln-thrall-v5.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/chain_stoker",
+    "name": "Chain Stoker",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/chain-stoker-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/quenchless_smith",
+    "name": "Quenchless Smith",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/quenchless-smith-v5.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/furnace_shield_guard",
+    "name": "Furnace-Shield Guard",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/furnace-shield-guard-v5.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/slag_foreman",
+    "name": "Slag Foreman",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/slag-foreman-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/kiln_knight_rusk",
+    "name": "Rusk, the Kiln Knight",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/kiln-knight-rusk-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/shard_tick",
+    "name": "Shard Tick",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/shard-tick-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/glasswood_hart",
+    "name": "Glasswood Hart",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/glasswood-hart-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/razorwing_moth",
+    "name": "Razorwing Moth",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/razorwing-moth-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/sapmirror_lynx",
+    "name": "Sap-Mirror Lynx",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/sapmirror-lynx-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/ironroot_auroch",
+    "name": "Ironroot Auroch",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/ironroot-auroch-v5.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/widow_in_the_glass",
+    "name": "Widow in the Glass",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/widow-in-the-glass-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/hush_monk",
+    "name": "Hush Monk",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/hush-monk-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/vow_sweeper",
+    "name": "Vow Sweeper",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/vow-sweeper-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/exact_word_adept",
+    "name": "Exact-Word Adept",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/exact-word-adept-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/inkless_lector",
+    "name": "Inkless Lector",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/inkless-lector-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/prior_cord",
+    "name": "Prior Cord",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/prior-cord-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/abbot_of_exact_words",
+    "name": "Abbot of Exact Words",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/abbot-of-exact-words-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/urn_whisper",
+    "name": "Urn Whisper",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/urn-whisper-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/wall_canticle",
+    "name": "Wall Canticle",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/wall-canticle-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/resonance_beadle",
+    "name": "Resonance Beadle",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/resonance-beadle-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/stone_soprano",
+    "name": "Stone Soprano",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/stone-soprano-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/choirmaster_without_lungs",
+    "name": "Choirmaster Without Lungs",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/choirmaster-without-lungs-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/cantor_oss",
+    "name": "Cantor Oss, Voice Beneath Stone",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/cantor-oss-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/finger_mice",
+    "name": "Finger-Mice Colony",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/finger-mice-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/ribcage_screecher",
+    "name": "Ribcage Screecher",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/ribcage-screecher-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/borrowed_spine",
+    "name": "Borrowed Spine",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/borrowed-spine-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/reliquary_millipede",
+    "name": "Reliquary Millipede",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/reliquary-millipede-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/crypt_assembler",
+    "name": "Crypt Assembler",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/crypt-assembler-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/the_borrowed_saint",
+    "name": "The Borrowed Saint",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/the-borrowed-saint-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/ropewalker",
+    "name": "Ropewalker Revenant",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/ropewalker-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/clapper_squire",
+    "name": "Clapper Squire",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/clapper-squire-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/verdigris_ringer",
+    "name": "Verdigris Ringer",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/verdigris-ringer-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/memory_carillonneur",
+    "name": "Memory Carillonneur",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/memory-carillonneur-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/dusk_toll_collector",
+    "name": "Dusk-Toll Collector",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/dusk-toll-collector-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/bell_without_tower",
+    "name": "The Bell Without a Tower",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/bell-without-tower-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/salt_veil_strider",
+    "name": "Salt-Veil Strider",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/salt-veil-strider-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/mirror_beetle",
+    "name": "Mirror Beetle",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/mirror-beetle-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/sealed_mirror_bearer",
+    "name": "Sealed Mirror-Bearer",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/sealed-mirror-bearer-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/brine_oracle",
+    "name": "Brine Oracle",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/brine-oracle-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/caravan_of_one",
+    "name": "The Caravan of One",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/caravan-of-one-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/saint_of_closed_mirrors",
+    "name": "Saint of Closed Mirrors",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/saint-of-closed-mirrors-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/coral_knuckle",
+    "name": "Coral Knuckle",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/coral-knuckle-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/moonless_netling",
+    "name": "Moonless Netling",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/moonless-netling-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/lantern_gilled_raider",
+    "name": "Lantern-Gilled Raider",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/lantern-gilled-raider-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/undertow_harpooner",
+    "name": "Undertow Harpooner",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/undertow-harpooner-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/reefwife_karra",
+    "name": "Reefwife Karra",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/reefwife-karra-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/admiral_of_the_inland_tide",
+    "name": "Admiral of the Inland Tide",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/admiral-of-the-inland-tide-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/ash_tenant",
+    "name": "Ash Tenant",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/ash-tenant-v1.png",
+    "cutout": "assets/bestiary/forms/ashbound/ash-tenant-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/wicket_eater",
+    "name": "Wicket Eater",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/wicket-eater-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/smoke_notary",
+    "name": "Smoke Notary",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/smoke-notary-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/redaction_warden",
+    "name": "Redaction Warden",
+    "family": "ashbound",
+    "concept": "assets/bestiary/forms/ashbound/redaction-warden-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/cairn_maggot",
+    "name": "Cairn Maggot",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/cairn-maggot-v1.png",
+    "cutout": "assets/bestiary/forms/cairn-beasts/cairn-maggot-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/flint_pelt",
+    "name": "Flint-Pelt Prowler",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/flint-pelt-v1.png",
+    "cutout": "assets/bestiary/forms/cairn-beasts/flint-pelt-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/barrow_listener",
+    "name": "Barrow Listener",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/barrow-listener-v1.png",
+    "cutout": "assets/bestiary/forms/cairn-beasts/barrow-listener-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/oathstone_boar",
+    "name": "Oathstone Boar",
+    "family": "cairn_beasts",
+    "concept": "assets/bestiary/forms/cairn-beasts/oathstone-boar-v1.png",
+    "cutout": "assets/bestiary/forms/cairn-beasts/oathstone-boar-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/receipt_soldier",
+    "name": "Receipt Soldier",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/receipt-soldier-v1.png",
+    "cutout": "assets/bestiary/forms/march-deserters/receipt-soldier-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/trench_waif",
+    "name": "Trench Waif",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/trench-waif-v1.png",
+    "cutout": "assets/bestiary/forms/march-deserters/trench-waif-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/command_leech",
+    "name": "Command Leech",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/command-leech-v1.png",
+    "cutout": "assets/bestiary/forms/march-deserters/command-leech-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/armistice_giant",
+    "name": "Armistice Giant",
+    "family": "march_deserters",
+    "concept": "assets/bestiary/forms/march-deserters/armistice-giant-v1.png",
+    "cutout": "assets/bestiary/forms/march-deserters/armistice-giant-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/aisle_floater",
+    "name": "Aisle Floater",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/aisle-floater-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/hymn_eel",
+    "name": "Hymn Eel",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/hymn-eel-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/tide_sacristan",
+    "name": "Tide Sacristan",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/tide-sacristan-v5.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/drowned_nave",
+    "name": "Drowned Nave",
+    "family": "drowned_parish",
+    "concept": "assets/bestiary/forms/drowned-parish/drowned-nave-v5.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/charm_mite",
+    "name": "Charm Mite",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/charm-mite-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/wicker_child",
+    "name": "Wicker Child",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/wicker-child-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/fog_loaner",
+    "name": "Fog Loaner",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/fog-loaner-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/knot_leg_magus",
+    "name": "Knot-Leg Magus",
+    "family": "reed_coven",
+    "concept": "assets/bestiary/forms/reed-coven/knot-leg-magus-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/furnace_louse",
+    "name": "Furnace Louse",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/furnace-louse-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/clinker_page",
+    "name": "Clinker Page",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/clinker-page-v6.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/draft_taster",
+    "name": "Draft Taster",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/draft-taster-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/crucible_centurion",
+    "name": "Crucible Centurion",
+    "family": "kilnforged",
+    "concept": "assets/bestiary/forms/kilnforged/crucible-centurion-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/prism_larva",
+    "name": "Prism Larva",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/prism-larva-v7.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/splinter_doe",
+    "name": "Splinter Doe",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/splinter-doe-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/reflection_finch",
+    "name": "Reflection Finch",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/reflection-finch-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/cathedral_stag",
+    "name": "Cathedral Stag",
+    "family": "glasswood",
+    "concept": "assets/bestiary/forms/glasswood/cathedral-stag-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/dust_novice",
+    "name": "Dust Novice",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/dust-novice-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/mute_porter",
+    "name": "Mute Porter",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/mute-porter-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/pause_inquisitor",
+    "name": "Pause Inquisitor",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/pause-inquisitor-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/comma_blade",
+    "name": "Comma-Blade Ascetic",
+    "family": "hush_order",
+    "concept": "assets/bestiary/forms/hush-order/comma-blade-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/breathless_note",
+    "name": "Breathless Note",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/breathless-note-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/urn_moth",
+    "name": "Urn Moth",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/urn-moth-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/interval_thief",
+    "name": "Interval Thief",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/interval-thief-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/nave_resonator",
+    "name": "Nave Resonator",
+    "family": "echo_choir",
+    "concept": "assets/bestiary/forms/echo-choir/nave-resonator-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/tooth_rook",
+    "name": "Tooth Rook",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/tooth-rook-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/heel_crab",
+    "name": "Heel Crab",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/heel-crab-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/marrow_factor",
+    "name": "Marrow Factor",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/marrow-factor-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/pelvis_paladin",
+    "name": "Pelvis Paladin",
+    "family": "ossuary_vermin",
+    "concept": "assets/bestiary/forms/ossuary-vermin/pelvis-paladin-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/rope_larva",
+    "name": "Rope Larva",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/rope-larva-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/cracked_acolyte",
+    "name": "Cracked Acolyte",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/cracked-acolyte-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/echo_sutler",
+    "name": "Echo Sutler",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/echo-sutler-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/vesper_engine",
+    "name": "Vesper Engine",
+    "family": "bell_revenants",
+    "concept": "assets/bestiary/forms/bell-revenants/vesper-engine-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/needle_pilgrim",
+    "name": "Needle Pilgrim",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/needle-pilgrim-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/compass_slug",
+    "name": "Compass Slug",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/compass-slug-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/eastward_witness",
+    "name": "Eastward Witness",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/eastward-witness-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/latitude_abductor",
+    "name": "Latitude Abductor",
+    "family": "salt_waste",
+    "concept": "assets/bestiary/forms/salt-waste/latitude-abductor-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/pearl_lamprey",
+    "name": "Pearl Lamprey",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/pearl-lamprey-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/keel_crawler",
+    "name": "Keel Crawler",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/keel-crawler-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/brackish_mimic",
+    "name": "Brackish Mimic",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/brackish-mimic-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/coral_reeve",
+    "name": "Coral Reeve",
+    "family": "veil_coast",
+    "concept": "assets/bestiary/forms/veil-coast/coral-reeve-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/sheet_orderly",
+    "name": "Sheet Orderly",
+    "family": "shuttered_ward",
+    "concept": "assets/bestiary/forms/shuttered-ward/sheet-orderly-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/wax_nurse",
+    "name": "Wax Nurse",
+    "family": "shuttered_ward",
+    "concept": "assets/bestiary/forms/shuttered-ward/wax-nurse-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/curtain_listener",
+    "name": "Curtain Listener",
+    "family": "shuttered_ward",
+    "concept": "assets/bestiary/forms/shuttered-ward/curtain-listener-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/night_physician",
+    "name": "Night Physician",
+    "family": "shuttered_ward",
+    "concept": "assets/bestiary/forms/shuttered-ward/night-physician-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/matron_empty_beds",
+    "name": "Matron of Empty Beds",
+    "family": "shuttered_ward",
+    "concept": "assets/bestiary/forms/shuttered-ward/matron-empty-beds-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/house_that_cares",
+    "name": "The House That Cares",
+    "family": "shuttered_ward",
+    "concept": "assets/bestiary/forms/shuttered-ward/house-that-cares-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/drawerling",
+    "name": "Drawerling",
+    "family": "charnel_measures",
+    "concept": "assets/bestiary/forms/charnel-measures/drawerling-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/tally_corpse",
+    "name": "Tally Corpse",
+    "family": "charnel_measures",
+    "concept": "assets/bestiary/forms/charnel-measures/tally-corpse-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/plumb_line_butcher",
+    "name": "Plumb-Line Butcher",
+    "family": "charnel_measures",
+    "concept": "assets/bestiary/forms/charnel-measures/plumb-line-butcher-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/folded_registrar",
+    "name": "Folded Registrar",
+    "family": "charnel_measures",
+    "concept": "assets/bestiary/forms/charnel-measures/folded-registrar-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/master_cubit",
+    "name": "Master Cubit",
+    "family": "charnel_measures",
+    "concept": "assets/bestiary/forms/charnel-measures/master-cubit-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/warehouse_one_body",
+    "name": "Warehouse of One Body",
+    "family": "charnel_measures",
+    "concept": "assets/bestiary/forms/charnel-measures/warehouse-one-body-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/gutter_double",
+    "name": "Gutter Double",
+    "family": "black_sluice",
+    "concept": "assets/bestiary/forms/black-sluice/gutter-double-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/puddle_face",
+    "name": "Puddle Face",
+    "family": "black_sluice",
+    "concept": "assets/bestiary/forms/black-sluice/puddle-face-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/upstream_widow",
+    "name": "Upstream Widow",
+    "family": "black_sluice",
+    "concept": "assets/bestiary/forms/black-sluice/upstream-widow-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/culvert_bishop",
+    "name": "Culvert Bishop",
+    "family": "black_sluice",
+    "concept": "assets/bestiary/forms/black-sluice/culvert-bishop-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/keeper_beneath_grate",
+    "name": "Keeper Beneath the Grate",
+    "family": "black_sluice",
+    "concept": "assets/bestiary/forms/black-sluice/keeper-beneath-grate-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/river_remembers_backward",
+    "name": "The River That Remembers Backward",
+    "family": "black_sluice",
+    "concept": "assets/bestiary/forms/black-sluice/river-remembers-backward-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/wheel_porter",
+    "name": "Wheel Porter",
+    "family": "last_pest_cart",
+    "concept": "assets/bestiary/forms/last-pest-cart/wheel-porter-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/wax_driver",
+    "name": "Wax Driver",
+    "family": "last_pest_cart",
+    "concept": "assets/bestiary/forms/last-pest-cart/wax-driver-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/route_surgeon",
+    "name": "Route Surgeon",
+    "family": "last_pest_cart",
+    "concept": "assets/bestiary/forms/last-pest-cart/route-surgeon-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/last_outrider",
+    "name": "Last Outrider",
+    "family": "last_pest_cart",
+    "concept": "assets/bestiary/forms/last-pest-cart/last-outrider-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/empty_caravan",
+    "name": "The Empty Caravan",
+    "family": "last_pest_cart",
+    "concept": "assets/bestiary/forms/last-pest-cart/empty-caravan-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/destination_erased",
+    "name": "Destination Erased",
+    "family": "last_pest_cart",
+    "concept": "assets/bestiary/forms/last-pest-cart/destination-erased-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/sleeve_crawler",
+    "name": "Sleeve Crawler",
+    "family": "breath_tithe",
+    "concept": "assets/bestiary/forms/breath-tithe/sleeve-crawler-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/exhale_rag",
+    "name": "Exhale Rag",
+    "family": "breath_tithe",
+    "concept": "assets/bestiary/forms/breath-tithe/exhale-rag-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/voice_assessor",
+    "name": "Voice Assessor",
+    "family": "breath_tithe",
+    "concept": "assets/bestiary/forms/breath-tithe/voice-assessor-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/hollow_smelter",
+    "name": "Hollow Smelter",
+    "family": "breath_tithe",
+    "concept": "assets/bestiary/forms/breath-tithe/hollow-smelter-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/ninth_breath_collector",
+    "name": "Collector of the Ninth Breath",
+    "family": "breath_tithe",
+    "concept": "assets/bestiary/forms/breath-tithe/ninth-breath-collector-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/lung_tax_office",
+    "name": "The Lung-Tax Office",
+    "family": "breath_tithe",
+    "concept": "assets/bestiary/forms/breath-tithe/lung-tax-office-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/salt_compass",
+    "name": "Salt Compass",
+    "family": "white_ague",
+    "concept": "assets/bestiary/forms/white-ague/salt-compass-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/horizon_kneeler",
+    "name": "Horizon Kneeler",
+    "family": "white_ague",
+    "concept": "assets/bestiary/forms/white-ague/horizon-kneeler-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/direction_eater",
+    "name": "Direction Eater",
+    "family": "white_ague",
+    "concept": "assets/bestiary/forms/white-ague/direction-eater-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/meridian_widow",
+    "name": "Meridian Widow",
+    "family": "white_ague",
+    "concept": "assets/bestiary/forms/white-ague/meridian-widow-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/eastmost_penitent",
+    "name": "Eastmost Penitent",
+    "family": "white_ague",
+    "concept": "assets/bestiary/forms/white-ague/eastmost-penitent-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/destination_without_land",
+    "name": "Destination Without Land",
+    "family": "white_ague",
+    "concept": "assets/bestiary/forms/white-ague/destination-without-land-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/root_fingerling",
+    "name": "Root Fingerling",
+    "family": "pallid_root_communion",
+    "concept": "assets/bestiary/forms/pallid-root-communion/root-fingerling-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/grave_cap",
+    "name": "Grave Cap",
+    "family": "pallid_root_communion",
+    "concept": "assets/bestiary/forms/pallid-root-communion/grave-cap-v2.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/nerve_gardener",
+    "name": "Nerve Gardener",
+    "family": "pallid_root_communion",
+    "concept": "assets/bestiary/forms/pallid-root-communion/nerve-gardener-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/communion_walker",
+    "name": "Communion Walker",
+    "family": "pallid_root_communion",
+    "concept": "assets/bestiary/forms/pallid-root-communion/communion-walker-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/pallid_sexton",
+    "name": "Pallid Sexton",
+    "family": "pallid_root_communion",
+    "concept": "assets/bestiary/forms/pallid-root-communion/pallid-sexton-v3.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/orchard_below",
+    "name": "The Orchard Below",
+    "family": "pallid_root_communion",
+    "concept": "assets/bestiary/forms/pallid-root-communion/orchard-below-v4.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/hawser_hand",
+    "name": "Hawser Hand",
+    "family": "anchored_quarantine",
+    "concept": "assets/bestiary/forms/anchored-quarantine/hawser-hand-v1.png",
+    "cutout": "assets/bestiary/forms/anchored-quarantine/hawser-hand-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/buoy_corpse",
+    "name": "Buoy Corpse",
+    "family": "anchored_quarantine",
+    "concept": "assets/bestiary/forms/anchored-quarantine/buoy-corpse-v1.png",
+    "cutout": "assets/bestiary/forms/anchored-quarantine/buoy-corpse-v1-cutout.png"
+  },
+  {
+    "key": "bestiary/signal_mate",
+    "name": "Signal Mate",
+    "family": "anchored_quarantine",
+    "concept": "assets/bestiary/forms/anchored-quarantine/signal-mate-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/quarantine_bosun",
+    "name": "Quarantine Bosun",
+    "family": "anchored_quarantine",
+    "concept": "assets/bestiary/forms/anchored-quarantine/quarantine-bosun-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/captain_under_keel",
+    "name": "Captain Under the Keel",
+    "family": "anchored_quarantine",
+    "concept": "assets/bestiary/forms/anchored-quarantine/captain-under-keel-v1.png",
+    "cutout": null
+  },
+  {
+    "key": "bestiary/fleet_one_shadow",
+    "name": "The Fleet in One Shadow",
+    "family": "anchored_quarantine",
+    "concept": "assets/bestiary/forms/anchored-quarantine/fleet-one-shadow-v1.png",
+    "cutout": null
+  }
+]
