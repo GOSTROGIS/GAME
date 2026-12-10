@@ -1,12 +1,12 @@
 {
-  "joint": "front.left.hip",
+  "joint": "back.left.hip",
   "bones": 13,
   "skinnedMeshes": 1,
   "sampledVertices": 513,
-  "movedVertices": 63,
-  "peakTravelInModelDiagonals": 0.05480019846960595,
-  "changedPixels": 6467,
-  "modelPixels": 79195,
+  "movedVertices": 40,
+  "peakTravelInModelDiagonals": 0.02177741502845154,
+  "changedPixels": 2533,
+  "modelPixels": 79321,
   "animationClips": 0,
   "model": "ledger-crawler-authored.glb",
   "sha256": "06a83feb88af81e35e522b9752863ef86d23dec2191ef99b4ad4c60036738dc9"

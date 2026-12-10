@@ -1,0 +1,37 @@
+{
+  "fore.far.hip": {
+    "vertices": 3780,
+    "peakTravel": 0.07482906615717974,
+    "edgeError999": 0.00016752346612069723
+  },
+  "fore.near.hip": {
+    "vertices": 2660,
+    "peakTravel": 0.08167125567218166,
+    "edgeError999": 0.00015885308324966788
+  },
+  "hind.near.hip": {
+    "vertices": 3920,
+    "peakTravel": 0.07917436798023188,
+    "edgeError999": 6.530344873190153e-05
+  },
+  "hind.far.hip": {
+    "vertices": 5740,
+    "peakTravel": 0.10063686873590401,
+    "edgeError999": 0.00013549556002623309
+  },
+  "neck": {
+    "vertices": 16100,
+    "peakTravel": 0.049313700435777374,
+    "edgeError999": 0.0001523389209717637
+  },
+  "tail.root": {
+    "vertices": 21840,
+    "peakTravel": 0.07900227724008982,
+    "edgeError999": 0.00027286430680817375
+  },
+  "shadow.arc": {
+    "vertices": 48544,
+    "peakTravel": 0.07544986761440912,
+    "edgeError999": 0.00025697945808516665
+  }
+}

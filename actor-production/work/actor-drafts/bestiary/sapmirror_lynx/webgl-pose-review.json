@@ -1,12 +1,12 @@
 {
-  "joint": "fore.near.hip",
+  "joint": "fore.far.hip",
   "bones": 19,
   "skinnedMeshes": 1,
   "sampledVertices": 516,
-  "movedVertices": 87,
-  "peakTravelInModelDiagonals": 0.08399652402608557,
-  "changedPixels": 10412,
-  "modelPixels": 54119,
+  "movedVertices": 52,
+  "peakTravelInModelDiagonals": 0.028012982480787135,
+  "changedPixels": 2682,
+  "modelPixels": 54502,
   "animationClips": 0,
   "model": "sapmirror-lynx-authored.glb",
   "sha256": "7bab416370e438d5e46ece10d2d811c717eab57168a67d56b761f2b9885d2929"

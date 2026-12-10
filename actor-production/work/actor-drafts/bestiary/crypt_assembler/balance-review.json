@@ -1,0 +1,50 @@
+{
+  "west.link": {
+    "samples": 4028,
+    "tipMedian": 0.08875737036333223,
+    "otherMaxMedian": 0.0,
+    "rigidError99": 6.154383139009951e-08
+  },
+  "west.pan": {
+    "samples": 4028,
+    "tipMedian": 0.04281096055935714,
+    "otherMaxMedian": 0.0,
+    "rigidError99": 6.787235686309278e-08
+  },
+  "east.link": {
+    "samples": 3472,
+    "tipMedian": 0.10356159279356741,
+    "otherMaxMedian": 3.3595060411543924e-08,
+    "rigidError99": 6.183519346524332e-08
+  },
+  "east.pan": {
+    "samples": 3472,
+    "tipMedian": 0.04670324834017187,
+    "otherMaxMedian": 3.3595060411543924e-08,
+    "rigidError99": 5.9364561801853955e-08
+  },
+  "fore.link": {
+    "samples": 7464,
+    "tipMedian": 0.0704719892150199,
+    "otherMaxMedian": 3.3595060411543924e-08,
+    "rigidError99": 0.00023118027859229996
+  },
+  "fore.pan": {
+    "samples": 7464,
+    "tipMedian": 0.041035195673636636,
+    "otherMaxMedian": 3.3595060411543924e-08,
+    "rigidError99": 0.001140783646291161
+  },
+  "west.probe": {
+    "samples": 987,
+    "tipMedian": 0.09039700460098944,
+    "otherMaxMedian": 3.3595060411543924e-08,
+    "rigidError99": 0.0005532066915922909
+  },
+  "east.probe": {
+    "samples": 856,
+    "tipMedian": 0.10306744730519829,
+    "otherMaxMedian": 3.3595060411543924e-08,
+    "rigidError99": 4.960546876512816e-08
+  }
+}
