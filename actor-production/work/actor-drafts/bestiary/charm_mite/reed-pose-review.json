@@ -1,0 +1,52 @@
+{
+  "port.thigh": {
+    "weightedVertices": 802,
+    "maximumTravelInBodyHeights": 0.16114105295487616,
+    "medianSeedTravel": 0.0
+  },
+  "rear.thigh": {
+    "weightedVertices": 714,
+    "maximumTravelInBodyHeights": 0.15993487806734064,
+    "medianSeedTravel": 0.0
+  },
+  "starboard.thigh": {
+    "weightedVertices": 807,
+    "maximumTravelInBodyHeights": 0.16346075466416057,
+    "medianSeedTravel": 0.0
+  },
+  "mask": {
+    "weightedVertices": 12602,
+    "maximumTravelInBodyHeights": 0.12991913903953212,
+    "medianSeedTravel": 0.0
+  },
+  "charm.port.outer": {
+    "weightedVertices": 460,
+    "maximumTravelInBodyHeights": 0.013531740820281343,
+    "medianSeedTravel": 0.0
+  },
+  "charm.port.mid": {
+    "weightedVertices": 460,
+    "maximumTravelInBodyHeights": 0.015102386984515492,
+    "medianSeedTravel": 0.0
+  },
+  "charm.port.inner": {
+    "weightedVertices": 460,
+    "maximumTravelInBodyHeights": 0.01353173738798528,
+    "medianSeedTravel": 0.0
+  },
+  "charm.starboard.inner": {
+    "weightedVertices": 460,
+    "maximumTravelInBodyHeights": 0.013531732520274096,
+    "medianSeedTravel": 0.0
+  },
+  "charm.starboard.mid": {
+    "weightedVertices": 460,
+    "maximumTravelInBodyHeights": 0.015102396795869973,
+    "medianSeedTravel": 0.0
+  },
+  "charm.starboard.outer": {
+    "weightedVertices": 460,
+    "maximumTravelInBodyHeights": 0.013531765889469319,
+    "medianSeedTravel": 0.0
+  }
+}

@@ -12,7 +12,7 @@ low = Vector([min(p[i] for p in points) for i in range(3)])
 high = Vector([max(p[i] for p in points) for i in range(3)])
 center = (low + high) / 2
 span = max(high - low)
-if any(v in options for v in ['--step','--tripod-step','--mooring-step','--bell-step']):
+if any(v in options for v in ['--step','--tripod-step','--mooring-step','--bell-step','--reed-step']):
     armature = next(ob for ob in scene.objects if ob.type == 'ARMATURE')
     rotations=[('upper_arm.L',.4),('upper_arm.R',-.4),('thigh.L',-.4),('thigh.R',.4)]
     if '--tripod-step' in options:
@@ -25,10 +25,19 @@ if any(v in options for v in ['--step','--tripod-step','--mooring-step','--bell-
     if '--bell-step' in options:
         rotations=[('arm.port.upper',.26),('arm.starboard.upper',-.22),
                    ('leg.port.upper',-.24),('leg.starboard.upper',.28),('toll.bell',.38)]
+    if '--reed-step' in options:
+        rotations=[]
     for name,angle in rotations:
         bone = armature.pose.bones[name]
         bone.rotation_mode = 'XYZ'
         bone.rotation_euler.x = angle
+    if '--reed-step' in options:
+        for label,angle in [('port.thigh',.25),('rear.thigh',-.25),('starboard.thigh',.13),('mask',-.12)]:
+            bone=armature.pose.bones[label];bone.rotation_mode='XYZ';bone.rotation_euler.x=angle
+        for side,sign in [('port',-1),('starboard',1)]:
+            for which in ['inner','mid','outer']:
+                bone=armature.pose.bones['charm.'+side+'.'+which]
+                bone.rotation_mode='XYZ';bone.rotation_euler.y=sign*.90
     bpy.context.view_layer.update()
 scene.render.engine = 'CYCLES'
 scene.cycles.samples = 4
