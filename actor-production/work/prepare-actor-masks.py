@@ -14,14 +14,18 @@ session = ort.InferenceSession(str(work/'u2net.onnx'),opts,providers=['CPUExecut
 input_name=session.get_inputs()[0].name
 output_name=session.get_outputs()[0].name
 for row in json.loads((repo/'assets/3d/actors/roster.json').read_text()):
-    if row['cutout'] or not row['concept']:
+    if row['cutout']:
         continue
     folder=work/'actor-drafts'/row['key']
+    plate=repo/row['concept'] if row['concept'] else folder/'concept-candidate.png'
+    if not plate.is_file():
+        continue
     folder.mkdir(parents=True,exist_ok=True)
     output=folder/'mask-draft.png'
     if output.exists():
         continue
-    with Image.open(repo/row['concept']) as source:
+    with Image.open(plate) as source:
+        original_alpha=source.convert('RGBA').getchannel('A')
         image=source.convert('RGB')
     small=np.asarray(image.resize((320,320),Image.Resampling.LANCZOS),dtype=np.float32)
     small/=max(small.max(),1.0)
@@ -29,6 +33,7 @@ for row in json.loads((repo/'assets/3d/actors/roster.json').read_text()):
     mask=session.run([output_name],{input_name:small.transpose(2,0,1)[None]})[0].squeeze()
     mask=(mask-mask.min())/max(np.ptp(mask),1e-6)
     alpha=Image.fromarray(np.uint8(255*mask)).resize(image.size,Image.Resampling.BILINEAR)
+    alpha=Image.fromarray(np.minimum(np.asarray(alpha),np.asarray(original_alpha)))
     image.thumbnail((1400,1400),Image.Resampling.LANCZOS)
     image.putalpha(alpha.resize(image.size,Image.Resampling.LANCZOS))
     tmp=output.with_suffix('.tmp')
