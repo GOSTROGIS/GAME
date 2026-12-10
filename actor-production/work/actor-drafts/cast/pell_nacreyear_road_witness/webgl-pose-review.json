@@ -3,11 +3,11 @@
   "bones": 19,
   "skinnedMeshes": 1,
   "sampledVertices": 513,
-  "movedVertices": 118,
-  "peakTravelInModelDiagonals": 0.05189637375107225,
-  "changedPixels": 17259,
-  "modelPixels": 62331,
+  "movedVertices": 90,
+  "peakTravelInModelDiagonals": 0.04126888581494153,
+  "changedPixels": 11935,
+  "modelPixels": 62151,
   "animationClips": 0,
-  "model": "landmark-rig.glb",
-  "sha256": "785e23640165016dca0965b7425c8429e3538462957e80800e7ca092363858bd"
+  "model": "landmark-torso-inset-rig.glb",
+  "sha256": "5d7af44415ca9d448d6695e35f1f28fed32a7149adebd3c12671e43beab0b01d"
 }
