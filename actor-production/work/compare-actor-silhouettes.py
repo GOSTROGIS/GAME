@@ -1,4 +1,4 @@
-"""Compare each completed front render with its source silhouette at equal height."""
+"""Compare each completed front render with its source silhouette at equal maximum dimension."""
 from pathlib import Path
 import csv,json
 import numpy as np
@@ -18,7 +18,8 @@ def cropped(image,mask):
 def frame(image):
     tile=Image.new('RGBA',(240,240))
     image=image.copy()
-    image.thumbnail((228,228))
+    scale=228/max(image.size)
+    image=image.resize(tuple(max(1,round(n*scale)) for n in image.size),Image.Resampling.LANCZOS)
     tile.paste(image,((240-image.width)//2,(240-image.height)//2))
     return tile
 records=[]

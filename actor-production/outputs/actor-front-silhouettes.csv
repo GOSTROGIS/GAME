@@ -1,126 +1,136 @@
 silhouette_iou,name,actor,model
 0.1956,Dust Novice,bestiary/dust_novice,dust-novice-authored.glb
 0.3184,Hush Monk,bestiary/hush_monk,hush-monk-authored.glb
-0.4263,Nima Sorn,cast/nima_sorn_keeper_of_one_shadow,textured.glb
-0.4539,Verdigris Ringer,bestiary/verdigris_ringer,textured.glb
-0.469,Dusk-Toll Collector,bestiary/dusk_toll_collector,textured.glb
-0.4775,Receipt Soldier,bestiary/receipt_soldier,textured.glb
-0.5902,Command Leech,bestiary/command_leech,textured.glb
-0.6406,Oathstone Boar,bestiary/oathstone_boar,rig-draft.glb
-0.6549,Oathless Scion,origins/oathless_scion,textured.glb
-0.663,Vellin the Unwritten,cast/vellin_the_unwritten,textured.glb
-0.6815,Armistice Giant,bestiary/armistice_giant,textured.glb
+0.4264,Nima Sorn,cast/nima_sorn_keeper_of_one_shadow,textured.glb
+0.4541,Verdigris Ringer,bestiary/verdigris_ringer,textured.glb
+0.4688,Dusk-Toll Collector,bestiary/dusk_toll_collector,textured.glb
+0.4778,Receipt Soldier,bestiary/receipt_soldier,textured.glb
+0.5135,Splinter Doe,bestiary/splinter_doe,textured.glb
+0.59,Command Leech,bestiary/command_leech,textured.glb
+0.655,Oathless Scion,origins/oathless_scion,textured.glb
+0.6631,Vellin the Unwritten,cast/vellin_the_unwritten,textured.glb
+0.682,Armistice Giant,bestiary/armistice_giant,textured.glb
 0.6896,Stonejaw Vixen,bestiary/stonejaw_vixen,textured.glb
-0.7078,Hawser Hand,bestiary/hawser_hand,textured.glb
-0.711,Clapper Squire,bestiary/clapper_squire,textured.glb
-0.7194,Memory Carillonneur,bestiary/memory_carillonneur,textured.glb
-0.7323,Deacon Halix,cast/deacon_halix_bell_of_noon,textured.glb
+0.7077,Hawser Hand,bestiary/hawser_hand,textured.glb
+0.7085,Oathstone Boar,bestiary/oathstone_boar,rig-draft.glb
+0.7109,Clapper Squire,bestiary/clapper_squire,textured.glb
+0.7121,Razorwing Moth,bestiary/razorwing_moth,textured.glb
+0.7187,Memory Carillonneur,bestiary/memory_carillonneur,textured.glb
+0.7321,Deacon Halix,cast/deacon_halix_bell_of_noon,textured.glb
 0.7374,Ledger Crawler,bestiary/ledger_crawler,textured.glb
-0.7416,Nhal Without Shadow,cast/gatewarden_nhal,textured.glb
-0.764,Neris Thorn,cast/neris_thorn,textured.glb
-0.7643,Brother Iven,cast/brother_iven,textured.glb
-0.7646,Enoch Vale,cast/enoch_last_lamplighter,textured.glb
-0.7648,Bell Warden,origins/bell_warden,textured.glb
-0.7669,Thorn Poacher,origins/thorn_poacher,textured.glb
+0.7413,Nhal Without Shadow,cast/gatewarden_nhal,textured.glb
+0.7494,Sap-Mirror Lynx,bestiary/sapmirror_lynx,textured.glb
+0.7634,Neris Thorn,cast/neris_thorn,textured.glb
+0.7645,Brother Iven,cast/brother_iven,textured.glb
+0.7647,Bell Warden,origins/bell_warden,textured.glb
+0.7647,Enoch Vale,cast/enoch_last_lamplighter,textured.glb
+0.7674,Thorn Poacher,origins/thorn_poacher,textured.glb
 0.773,The Prince of Thirteen Throats,cast/prince_thirteen_throats,textured.glb
-0.7737,Kett Sable,cast/kett_sable,textured.glb
-0.7753,Trench Waif,bestiary/trench_waif,textured.glb
-0.7806,Mire Physicker,origins/mire_physicker,textured.glb
-0.7821,The Antlered Cairn,bestiary/antlered_cairn,textured.glb
-0.785,Pella Vein,cast/pella_vein_keeper_of_last_failure,textured.glb
+0.773,Kett Sable,cast/kett_sable,textured.glb
+0.7754,Trench Waif,bestiary/trench_waif,textured.glb
+0.781,Mire Physicker,origins/mire_physicker,textured.glb
+0.7818,The Antlered Cairn,bestiary/antlered_cairn,textured.glb
+0.7848,Pella Vein,cast/pella_vein_keeper_of_last_failure,textured.glb
 0.7862,Tide Sacristan,bestiary/tide_sacristan,textured.glb
 0.7875,Lichen-Back Grazer,bestiary/lichen_back,textured.glb
-0.791,Cairn Hound,bestiary/cairn_hound,textured.glb
-0.7939,Ilse Crow,cast/ilse_crow,textured.glb
-0.7941,Ilar Rook,cast/ilar_rook_unhoused_shadow,textured.glb
-0.7963,The Bell Without a Tower,bestiary/bell_without_tower,textured.glb
-0.7969,Rin Waymark,cast/rin_waymark,textured.glb
-0.7973,Ysra Pell,cast/ysra_pell,textured.glb
-0.8007,Bram Caul,cast/bram_caul,textured.glb
-0.804,Netta Aster,cast/netta_aster,textured.glb
-0.8046,Olan Vey,cast/olan_vey,textured.glb
-0.8047,Arch-Lumen Seraphel Orr,cast/arch_lumen_seraphel_orr,textured.glb
-0.8068,The Unentered,bestiary/the_unentered,textured.glb
-0.8077,Pell Nacreyear,cast/pell_nacreyear_road_witness,textured.glb
+0.7909,Cairn Hound,bestiary/cairn_hound,textured.glb
+0.7936,Ilse Crow,cast/ilse_crow,textured.glb
+0.7939,Ilar Rook,cast/ilar_rook_unhoused_shadow,textured.glb
+0.7959,The Bell Without a Tower,bestiary/bell_without_tower,textured.glb
+0.7961,Rin Waymark,cast/rin_waymark,textured.glb
+0.7975,Ysra Pell,cast/ysra_pell,textured.glb
+0.8001,Bram Caul,cast/bram_caul,textured.glb
+0.8038,Netta Aster,cast/netta_aster,textured.glb
+0.8042,Olan Vey,cast/olan_vey,textured.glb
+0.805,Arch-Lumen Seraphel Orr,cast/arch_lumen_seraphel_orr,textured.glb
+0.8069,The Unentered,bestiary/the_unentered,textured.glb
+0.8076,Pell Nacreyear,cast/pell_nacreyear_road_witness,textured.glb
 0.8083,Graveheat Matron,bestiary/graveheat_matron,textured.glb
-0.8085,Sava Quench,cast/sava_quench,textured.glb
-0.8099,Tarn Widow,cast/tarn_widow,textured.glb
-0.8141,Pritch Glass,cast/pritch_glass,textured.glb
-0.8148,Iri North,cast/iri_north,textured.glb
+0.809,Sava Quench,cast/sava_quench,textured.glb
+0.809,Shard Tick,bestiary/shard_tick,textured.glb
+0.8096,Tarn Widow,cast/tarn_widow,textured.glb
+0.8145,Pritch Glass,cast/pritch_glass,textured.glb
 0.8149,Ash Tenant,bestiary/ash_tenant,textured.glb
-0.8179,Mirebound Parishioner,bestiary/mirebound,textured.glb
-0.8188,Canoness Vael,cast/canoness_vael_kindly_knife,textured.glb
-0.8191,Flint-Pelt Prowler,bestiary/flint_pelt,textured.glb
-0.8201,The King of Ash Without a Country,cast/king_ash_without_country,textured.glb
-0.8229,Tor Vannic,cast/tor_vannic_defector_of_dawn,textured.glb
-0.8244,Marn Upland,cast/marn_upland,textured.glb
-0.8246,Pyre Bailiff,bestiary/pyre_bailiff,textured.glb
-0.8276,Seln Clause,cast/seln_clause,textured.glb
-0.8313,Cal Harrow,cast/cal_harrow,textured.glb
+0.8151,Iri North,cast/iri_north,textured.glb
+0.8176,Canoness Vael,cast/canoness_vael_kindly_knife,textured.glb
+0.818,Mirebound Parishioner,bestiary/mirebound,textured.glb
+0.8194,Flint-Pelt Prowler,bestiary/flint_pelt,textured.glb
+0.8198,The King of Ash Without a Country,cast/king_ash_without_country,textured.glb
+0.8227,Prism Larva,bestiary/prism_larva,textured.glb
+0.823,Tor Vannic,cast/tor_vannic_defector_of_dawn,textured.glb
+0.8241,Marn Upland,cast/marn_upland,textured.glb
+0.8245,Pyre Bailiff,bestiary/pyre_bailiff,textured.glb
+0.8245,Glasswood Hart,bestiary/glasswood_hart,textured.glb
+0.8253,Ironroot Auroch,bestiary/ironroot_auroch,textured.glb
+0.8272,Seln Clause,cast/seln_clause,textured.glb
+0.8317,Cal Harrow,cast/cal_harrow,textured.glb
 0.8325,Kora Path,cast/kora_path,textured.glb
 0.8327,Fenn Joryn,cast/fenn_joryn,textured.glb
-0.835,Choirmaster Without Lungs,bestiary/choirmaster_without_lungs,textured.glb
-0.8365,Elo Veer,cast/elo_veer,textured.glb
-0.84,Cinder Mason,origins/cinder_mason,textured.glb
-0.8418,Alda Rime,cast/alda_rime,textured.glb
-0.8442,Grave-Tithe Runner,origins/grave_tithe_runner,textured.glb
-0.8483,Barrow Listener,bestiary/barrow_listener,textured.glb
+0.8349,Choirmaster Without Lungs,bestiary/choirmaster_without_lungs,textured.glb
+0.8364,Elo Veer,cast/elo_veer,textured.glb
+0.8403,Cinder Mason,origins/cinder_mason,textured.glb
+0.8427,Alda Rime,cast/alda_rime,textured.glb
+0.8437,Grave-Tithe Runner,origins/grave_tithe_runner,textured.glb
+0.848,Barrow Listener,bestiary/barrow_listener,textured.glb
 0.8491,Tagless Stalker,bestiary/tagless_stalker,textured.glb
-0.8503,Cairn Maggot,bestiary/cairn_maggot,rig-draft.glb
 0.8506,Buoy Corpse,bestiary/buoy_corpse,textured.glb
-0.853,Aven Tongueless,cast/aven_tongueless,textured.glb
-0.8531,Torren Vale,cast/torren_vale,textured.glb
-0.8552,Saint Vespera,cast/saint_vespera_second_shadow,textured.glb
-0.8555,Avren Doss,cast/avren_doss,textured.glb
+0.8524,Torren Vale,cast/torren_vale,textured.glb
+0.8524,Aven Tongueless,cast/aven_tongueless,textured.glb
+0.8547,Saint Vespera,cast/saint_vespera_second_shadow,textured.glb
+0.8553,Avren Doss,cast/avren_doss,textured.glb
 0.857,Wall Canticle,bestiary/wall_canticle,textured.glb
-0.8592,Teth Varo,cast/teth_varo,textured.glb
-0.8605,Mother Nacre,cast/mother_nacre_open_rib,textured.glb
+0.8593,Teth Varo,cast/teth_varo,textured.glb
+0.8607,Mother Nacre,cast/mother_nacre_open_rib,textured.glb
 0.8679,Gannet Triune,cast/gannet_triune_veto_clerk,textured.glb
-0.8699,Della Quorum,cast/della_quorum_unseated_cost,textured.glb
-0.872,The Sexton Below,bestiary/sexton_below,textured.glb
-0.8722,Maela Voss,cast/maela_voss,textured.glb
-0.873,Parn Exit-Law,cast/parn_exit_law,textured.glb
-0.8749,Dain Coal,cast/dain_coal,textured.glb
-0.8749,Nima Reed,cast/nima_reed,textured.glb
-0.875,Tess Fen,cast/tess_fen,textured.glb
-0.8753,Ash Husk,bestiary/ash_husk,textured.glb
-0.8761,Sera Dusk,cast/sera_dusk,textured.glb
-0.8795,Wound-Scribe Keth,cast/wound_scribe_keth,textured.glb
-0.8797,Jorem Mortality-Bearer,cast/jorem_mortality_bearer,textured.glb
-0.8801,Orra Rain-in-Ribs,cast/orra_rain_in_ribs,textured.glb
-0.8817,Solenne Marrow,cast/solenne_marrow_child_of_both_skies,textured.glb
-0.8828,Mera Bolt,cast/mera_bolt,textured.glb
-0.8828,Garran Low,cast/garran_low,textured.glb
-0.8847,The Parish That Walks,bestiary/parish_that_walks,textured.glb
-0.8872,Ropewalker Revenant,bestiary/ropewalker,textured.glb
-0.8874,Gloamfarer,origins/gloamfarer,mantle-draft.glb
-0.8883,Mott Vane,cast/mott_vane,textured.glb
-0.8893,Warm-Cairn Ram,bestiary/warm_cairn_ram,textured.glb
-0.8912,Orik Senn,cast/orik_senn,textured.glb
-0.8912,Hobb Marr,cast/hobb_marr_shade_driver,textured.glb
+0.8696,Della Quorum,cast/della_quorum_unseated_cost,textured.glb
+0.8713,The Sexton Below,bestiary/sexton_below,textured.glb
+0.8717,Maela Voss,cast/maela_voss,textured.glb
+0.8725,Parn Exit-Law,cast/parn_exit_law,textured.glb
+0.8735,Nima Reed,cast/nima_reed,textured.glb
+0.8743,Cairn Maggot,bestiary/cairn_maggot,rig-draft.glb
+0.8747,Tess Fen,cast/tess_fen,textured.glb
+0.8748,Dain Coal,cast/dain_coal,textured.glb
+0.8752,Ash Husk,bestiary/ash_husk,textured.glb
+0.8762,Sera Dusk,cast/sera_dusk,textured.glb
+0.879,Wound-Scribe Keth,cast/wound_scribe_keth,textured.glb
+0.8793,Jorem Mortality-Bearer,cast/jorem_mortality_bearer,textured.glb
+0.8802,Orra Rain-in-Ribs,cast/orra_rain_in_ribs,textured.glb
+0.881,Solenne Marrow,cast/solenne_marrow_child_of_both_skies,textured.glb
+0.8825,Garran Low,cast/garran_low,textured.glb
+0.8829,Mera Bolt,cast/mera_bolt,textured.glb
+0.8851,The Parish That Walks,bestiary/parish_that_walks,textured.glb
+0.8872,Gloamfarer,origins/gloamfarer,mantle-draft.glb
+0.8878,Ropewalker Revenant,bestiary/ropewalker,textured.glb
+0.8879,Mott Vane,cast/mott_vane,textured.glb
+0.8892,Warm-Cairn Ram,bestiary/warm_cairn_ram,textured.glb
+0.8911,Orik Senn,cast/orik_senn,textured.glb
+0.8911,Hobb Marr,cast/hobb_marr_shade_driver,textured.glb
 0.8966,Sister Calve,cast/sister_calve_unlit_hospice,textured.glb
-0.9009,Orris Pale,cast/orris_pale,textured.glb
-0.9024,The Maw Behind Mercy,cast/maw_behind_mercy,textured.glb
-0.903,Iva Pell,cast/iva_pell,textured.glb
-0.9037,Sunken Font-Bearer,bestiary/font_bearer,textured.glb
-0.9047,Dessa Mirel,cast/dessa_mirel,textured.glb
-0.9054,Moira Quiet,cast/moira_quiet,textured.glb
-0.9066,Kessa Pale,cast/kessa_pale_absence_clerk,textured.glb
-0.9067,Vestry Drifter,bestiary/vestry_drifter,textured.glb
-0.9071,Starved Seer,origins/starved_seer,textured.glb
+0.9007,Orris Pale,cast/orris_pale,textured.glb
+0.9023,The Maw Behind Mercy,cast/maw_behind_mercy,textured.glb
+0.9024,Widow in the Glass,bestiary/widow_in_the_glass,textured.glb
+0.9027,Iva Pell,cast/iva_pell,textured.glb
+0.9038,Sunken Font-Bearer,bestiary/font_bearer,textured.glb
+0.9042,Dessa Mirel,cast/dessa_mirel,textured.glb
+0.9046,Moira Quiet,cast/moira_quiet,textured.glb
+0.9063,Kessa Pale,cast/kessa_pale_absence_clerk,textured.glb
+0.9065,Vestry Drifter,bestiary/vestry_drifter,textured.glb
+0.9067,Starved Seer,origins/starved_seer,textured.glb
+0.9082,Edda Quill,cast/edda_quill,textured.glb
 0.9083,Roan Drel,cast/roan_drel,textured.glb
-0.9085,Edda Quill,cast/edda_quill,textured.glb
-0.9097,Stone Soprano,bestiary/stone_soprano,textured.glb
-0.9098,Bera Claymother,cast/bera_claymother,textured.glb
+0.9096,Stone Soprano,bestiary/stone_soprano,textured.glb
+0.9107,Bera Claymother,cast/bera_claymother,textured.glb
 0.9107,Resonance Beadle,bestiary/resonance_beadle,textured.glb
-0.914,Ilyen Doorborn,cast/ilyen_doorborn_outer_age,textured.glb
-0.9164,Mara Quoin,cast/mara_quoin_counter_deed,textured.glb
-0.9165,Mira Drel,cast/mira_drel_bearer_of_margin_four,textured.glb
-0.9169,Oren Lusk,cast/oren_lusk_last_calendarer,textured.glb
-0.917,Tima Vale Twice-Born,cast/tima_vale_twice_born,textured.glb
+0.9144,Ilyen Doorborn,cast/ilyen_doorborn_outer_age,textured.glb
+0.9161,Mira Drel,cast/mira_drel_bearer_of_margin_four,textured.glb
+0.9162,Mara Quoin,cast/mara_quoin_counter_deed,textured.glb
+0.9164,Oren Lusk,cast/oren_lusk_last_calendarer,textured.glb
+0.9166,Tima Vale Twice-Born,cast/tima_vale_twice_born,textured.glb
 0.9191,Sava Quiet,cast/sava_quiet_thirteenth_auditor,textured.glb
-0.9208,Fenn Vargo,cast/fenn_vargo_counter_of_teeth,textured.glb
-0.9209,Cinder Mourner,bestiary/cinder_mourner,textured.glb
-0.9228,Drowned Deacon,bestiary/drowned_deacon,textured.glb
-0.9417,"Cantor Oss, Voice Beneath Stone",bestiary/cantor_oss,textured.glb
-0.942,Urn Whisper,bestiary/urn_whisper,textured.glb
+0.9206,Cinder Mourner,bestiary/cinder_mourner,textured.glb
+0.921,Fenn Vargo,cast/fenn_vargo_counter_of_teeth,textured.glb
+0.9224,Drowned Deacon,bestiary/drowned_deacon,textured.glb
+0.9374,Reflection Finch,bestiary/reflection_finch,textured.glb
+0.9415,"Cantor Oss, Voice Beneath Stone",bestiary/cantor_oss,textured.glb
+0.9417,Urn Whisper,bestiary/urn_whisper,textured.glb
+0.9583,Abbot of Exact Words,bestiary/abbot_of_exact_words,textured.glb
