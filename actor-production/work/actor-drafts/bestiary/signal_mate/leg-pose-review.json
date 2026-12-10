@@ -1,0 +1,128 @@
+{
+  "leg.left.hip": {
+    "tipVertices": 775,
+    "tipTravel": 0.17191101623031688,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.1304537565045853
+  },
+  "leg.left.knee": {
+    "tipVertices": 775,
+    "tipTravel": 0.12940317585116703,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0873578162580444
+  },
+  "leg.right.hip": {
+    "tipVertices": 1572,
+    "tipTravel": 0.1748088087378093,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.209054247389788
+  },
+  "leg.right.knee": {
+    "tipVertices": 1572,
+    "tipTravel": 0.10568974446903784,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.04811471548559
+  },
+  "arm.left.shoulder": {
+    "tipVertices": 483,
+    "tipTravel": 0.13914886838975785,
+    "shellTravel": 0.0,
+    "otherTipTravel": 7.688421271011959e-08,
+    "stretch99": 1.1921957718748413
+  },
+  "arm.left.elbow": {
+    "tipVertices": 483,
+    "tipTravel": 0.06925724458127473,
+    "shellTravel": 0.0,
+    "otherTipTravel": 7.688421271011959e-08,
+    "stretch99": 1.0655388118321025
+  },
+  "arm.right.shoulder": {
+    "tipVertices": 282,
+    "tipTravel": 0.13188015505387946,
+    "shellTravel": 0.0,
+    "otherTipTravel": 7.688421271011959e-08,
+    "stretch99": 1.0914568683188879
+  },
+  "arm.right.elbow": {
+    "tipVertices": 282,
+    "tipTravel": 0.06182742294860502,
+    "shellTravel": 0.0,
+    "otherTipTravel": 7.688421271011959e-08,
+    "stretch99": 1.0179945203340106
+  },
+  "flag.upper.left.pivot": {
+    "tipVertices": 3197,
+    "tipTravel": 0.07843939118404593,
+    "shellTravel": 0.0,
+    "otherTipTravel": 7.688421271011959e-08,
+    "stretch99": 1.0103520622993527
+  },
+  "flag.upper.left.spar": {
+    "tipVertices": 3197,
+    "tipTravel": 0.046768232058680935,
+    "shellTravel": 0.0,
+    "otherTipTravel": 7.688421271011959e-08,
+    "stretch99": 1.0017426834558358
+  },
+  "flag.upper.right.pivot": {
+    "tipVertices": 3250,
+    "tipTravel": 0.07779880294971539,
+    "shellTravel": 0.0,
+    "otherTipTravel": 8.792046090246901e-08,
+    "stretch99": 1.0164498173725198
+  },
+  "flag.upper.right.spar": {
+    "tipVertices": 3250,
+    "tipTravel": 0.05434689043336511,
+    "shellTravel": 0.0,
+    "otherTipTravel": 8.792046090246901e-08,
+    "stretch99": 1.0086167051497346
+  },
+  "flag.lower.left.pivot": {
+    "tipVertices": 2517,
+    "tipTravel": 0.11293959233151031,
+    "shellTravel": 0.0,
+    "otherTipTravel": 8.792046090246901e-08,
+    "stretch99": 1.1108345524935044
+  },
+  "flag.lower.left.spar": {
+    "tipVertices": 2517,
+    "tipTravel": 0.06406030827180988,
+    "shellTravel": 0.0,
+    "otherTipTravel": 8.792046090246901e-08,
+    "stretch99": 1.021211417950674
+  },
+  "flag.lower.right.pivot": {
+    "tipVertices": 3092,
+    "tipTravel": 0.09112027566746847,
+    "shellTravel": 0.0,
+    "otherTipTravel": 8.066103204036883e-06,
+    "stretch99": 1.0357275580672392
+  },
+  "flag.lower.right.spar": {
+    "tipVertices": 3092,
+    "tipTravel": 0.0676180495502534,
+    "shellTravel": 0.0,
+    "otherTipTravel": 9.496562485996196e-06,
+    "stretch99": 1.0023524124627827
+  },
+  "neck.base": {
+    "tipVertices": 427,
+    "tipTravel": 0.07768046981033061,
+    "shellTravel": 0.0,
+    "otherTipTravel": 8.792046090246901e-08,
+    "stretch99": 1.0186519275382857
+  },
+  "neck.nape": {
+    "tipVertices": 427,
+    "tipTravel": 0.06714290959848813,
+    "shellTravel": 0.0,
+    "otherTipTravel": 8.792046090246901e-08,
+    "stretch99": 1.0725357514898912
+  }
+}

@@ -70,7 +70,9 @@ for y in range(4,ih-4,3):
     for x in range(4,iw-4,3):
         xx=x+int(rng.integers(-1,2));yy=y+int(rng.integers(-1,2))
         if not active[yy,xx]:continue
-        name=region(xx,yy);a,b=seg[name];vec=b-a;t=np.clip((np.array([xx,yy])-a[:2])@vec[:2]/(vec[:2]@vec[:2]),0,1)
+        name=region(xx,yy)
+        if name.startswith('shadow'):continue
+        a,b=seg[name];vec=b-a;t=np.clip((np.array([xx,yy])-a[:2])@vec[:2]/(vec[:2]@vec[:2]),0,1)
         z=a[2]+vec[2]*t
         # Pair flakes on either side of the empty rib cage and head. The limbs
         # follow separate depth curves even where their silhouettes cross.
@@ -128,3 +130,4 @@ for n,target in [(n+'.hip',n+'.hoof') for n in routes]+[('neck','head'),('tail.r
     report[n]=dict(vertices=len(ids),peakTravel=travel,edgeError999=strain);joint.rotation_euler.x=0
 (d/'splinter-pose-review.json').write_text(json.dumps(report,indent=2))
 print(len(verts),'vertices;',len(report),'rigid-fragment pose checks')
+

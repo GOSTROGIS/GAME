@@ -1,0 +1,13 @@
+{
+  "joint": "flag.upper.right.pivot",
+  "bones": 28,
+  "skinnedMeshes": 1,
+  "sampledVertices": 514,
+  "movedVertices": 42,
+  "peakTravelInModelDiagonals": 0.06660538059116158,
+  "changedPixels": 7528,
+  "modelPixels": 77941,
+  "animationClips": 0,
+  "model": "signal-mate-authored.glb",
+  "sha256": "b03fd9ab216e760e3913423ba8b28c7b17f084705de816c8edee4a0590c04203"
+}

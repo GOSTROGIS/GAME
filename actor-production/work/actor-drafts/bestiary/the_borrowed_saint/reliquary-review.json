@@ -1,0 +1,98 @@
+{
+  "west.crown.arm": {
+    "vertices": 56,
+    "rigidError": 4.2785040390190606e-08,
+    "medianTravel": 0.08569330695441549,
+    "otherTokenTravel": 0.0
+  },
+  "west.crown.token": {
+    "vertices": 56,
+    "rigidError": 4.4843753374415395e-08,
+    "medianTravel": 0.03270790532749246,
+    "otherTokenTravel": 0.0
+  },
+  "west.shield.arm": {
+    "vertices": 87,
+    "rigidError": 3.4234142302737456e-08,
+    "medianTravel": 0.08858512592716665,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "west.shield.token": {
+    "vertices": 87,
+    "rigidError": 4.6038072607127e-08,
+    "medianTravel": 0.03395917999137453,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "west.seal.arm": {
+    "vertices": 47,
+    "rigidError": 5.009955415435104e-08,
+    "medianTravel": 0.08385529745486812,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "west.seal.token": {
+    "vertices": 47,
+    "rigidError": 1.0936929798702092e-08,
+    "medianTravel": 0.029412207333694346,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "west.coin.arm": {
+    "vertices": 55,
+    "rigidError": 4.178162762519777e-08,
+    "medianTravel": 0.08629830866124982,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "west.coin.token": {
+    "vertices": 55,
+    "rigidError": 3.7461878035704995e-08,
+    "medianTravel": 0.026417044934514668,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "east.crown.arm": {
+    "vertices": 68,
+    "rigidError": 2.9705070164187744e-08,
+    "medianTravel": 0.07789815715961038,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "east.crown.token": {
+    "vertices": 68,
+    "rigidError": 2.473453801130858e-08,
+    "medianTravel": 0.03607911132974305,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "east.tablet.arm": {
+    "vertices": 64,
+    "rigidError": 2.7568549429191242e-08,
+    "medianTravel": 0.08679787354505726,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "east.tablet.token": {
+    "vertices": 64,
+    "rigidError": 2.5608141687655508e-08,
+    "medianTravel": 0.027710854073022984,
+    "otherTokenTravel": 3.564694833137961e-08
+  },
+  "east.stone.arm": {
+    "vertices": 103,
+    "rigidError": 5.288762525387214e-08,
+    "medianTravel": 0.09768628993300213,
+    "otherTokenTravel": 5.242041015718832e-08
+  },
+  "east.stone.token": {
+    "vertices": 103,
+    "rigidError": 2.8233637416371023e-08,
+    "medianTravel": 0.02872474630227491,
+    "otherTokenTravel": 5.242041015718832e-08
+  },
+  "east.bell.arm": {
+    "vertices": 88,
+    "rigidError": 4.506615246445707e-08,
+    "medianTravel": 0.08174092197528991,
+    "otherTokenTravel": 5.242041015718832e-08
+  },
+  "east.bell.token": {
+    "vertices": 88,
+    "rigidError": 4.708375749641685e-08,
+    "medianTravel": 0.028452909832077114,
+    "otherTokenTravel": 5.242041015718832e-08
+  }
+}

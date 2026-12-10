@@ -1,0 +1,13 @@
+{
+  "joint": "fore.near.hip",
+  "bones": 26,
+  "skinnedMeshes": 1,
+  "sampledVertices": 513,
+  "movedVertices": 51,
+  "peakTravelInModelDiagonals": 0.07367178850341462,
+  "changedPixels": 4473,
+  "modelPixels": 35902,
+  "animationClips": 0,
+  "model": "splinter-doe-authored.glb",
+  "sha256": "1b2164a5fe36bd3fd1b4cdc73c610f1fe21ee8e0e3d5b9a6f7d79ff78b06c383"
+}

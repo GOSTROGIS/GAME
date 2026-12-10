@@ -1,0 +1,13 @@
+{
+  "joint": "east.crown.arm",
+  "bones": 26,
+  "skinnedMeshes": 1,
+  "sampledVertices": 513,
+  "movedVertices": 88,
+  "peakTravelInModelDiagonals": 0.06569809046655382,
+  "changedPixels": 15477,
+  "modelPixels": 86271,
+  "animationClips": 0,
+  "model": "the-borrowed-saint-authored.glb",
+  "sha256": "c3c77e230de600ddcf3c63397b56aca9510c37d82fe7b447912af0b55a836f41"
+}

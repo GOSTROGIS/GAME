@@ -6,9 +6,13 @@ w=Path(__file__).resolve().parent
 root=Path(sys.argv[1]);revision=sys.argv[2]
 manifest=json.loads(subprocess.check_output(['git','-C',str(w/'GAME'),'show',revision+':actor-production/manifest.json']))['files']
 out=root/'site/model-catalog/views';out.mkdir(exist_ok=True)
+prior_ref=sys.argv[3] if len(sys.argv)>3 else None
+previous=json.loads(subprocess.check_output(['git','-C',str(w/'GAME'),'show',prior_ref+':actor-production/manifest.json']))['files'] if prior_ref else {}
 font=ImageFont.truetype('C:/Windows/Fonts/georgia.ttf',20)
 for actor in json.loads((w/'GAME/assets/3d/actors/roster.json').read_text()):
     key=actor['key'];d=w/'actor-drafts'/key/'individual-design-views'
+    keys=[(d/(v+'.png')).relative_to(w.parent).as_posix() for v in ['front','side','rear','combat']]
+    if (out/(key.replace('/','-')+'.webp')).is_file() and all(manifest[k]==previous.get(k) for k in keys):continue
     sheet=Image.new('RGB',(960,1048),'#202427')
     draw=ImageDraw.Draw(sheet)
     for i,(view,label) in enumerate([('front','Front'),('side','Side'),('rear','Rear'),('combat','Combat camera')]):

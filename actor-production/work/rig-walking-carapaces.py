@@ -9,6 +9,16 @@ slug=sys.argv[sys.argv.index('--')+1];d=w/'actor-drafts/bestiary'/slug
 # Front-view pixel coordinates from the actor's own 480px orthographic render.
 # Each chain contains its hip, knee, ankle, and toe.
 specs={
+'signal_mate':((89,30,391,449),[
+ ('leg.left',[(216,228),(204,287),(185,365),(174,407)]),
+ ('leg.right',[(250,232),(257,293),(256,361),(273,406)]),
+ ('arm.left',[(199,132),(174,199),(166,237),(169,264)]),
+ ('arm.right',[(271,137),(279,205),(296,241),(294,269)]),
+ ('flag.upper.left',[(203,111),(185,104),(164,92),(124,72)]),
+ ('flag.upper.right',[(273,120),(291,107),(315,104),(370,90)]),
+ ('flag.lower.left',[(211,290),(183,289),(155,293),(99,302)]),
+ ('flag.lower.right',[(256,314),(284,310),(319,305),(381,293)]),
+ ('neck',[(239,120),(241,102),(243,77),(245,36)])],15),
 'sapmirror_lynx':((30,113,449,367),[
  ('fore.far',[(123,238),(102,263),(60,279),(32,315)]),
  ('fore.near',[(154,245),(148,273),(100,295),(58,334)]),
@@ -37,7 +47,7 @@ specs={
  ('rear.right',[(391,218),(415,232),(435,268),(447,317)])],14)
 }
 bounds,chains,radius=specs[slug]
-src=d/('lynx-rebuilt-painted.glb' if slug=='sapmirror_lynx' else 'textured.glb')
+src=d/('lynx-rebuilt-painted.glb' if slug=='sapmirror_lynx' else 'recovered-paint.glb' if slug=='signal_mate' else 'textured.glb')
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(src))
 mesh=next(o for o in bpy.context.scene.objects if o.type=='MESH')
 def points(obj):
@@ -53,12 +63,15 @@ bpy.context.view_layer.objects.active=rig;bpy.ops.object.mode_set(mode='EDIT')
 def bone(name,a,b,parent=None):
     ob=rig.data.edit_bones.new(name);ob.head=a;ob.tail=b
     if parent:ob.parent=rig.data.edit_bones[parent]
-core_name='trunk' if slug=='sapmirror_lynx' else 'shell'
+core_name='trunk' if slug in ('sapmirror_lynx','signal_mate') else 'shell'
 core=p.mean(0);bone(core_name,core,core+[0,0,.12*span[0]])
 parts=[];tips={};paths=[];joints={}
 for name,coords in chains:
     path=np.array([locate(uv) for uv in coords]);paths.append(path)
     suffixes={'neck':['base','atlas','muzzle'],'tail':['base','mid','tip']}.get(name,['hip','knee','toe'])
+    if name.startswith('flag.'):suffixes=['pivot','spar','panel']
+    if name.startswith('arm.'):suffixes=['shoulder','elbow','hand']
+    if name=='neck' and slug=='signal_mate':suffixes=['base','nape','crown']
     names=[name+'.'+s for s in suffixes];joints[name]=names
     for j,(a,b) in enumerate(zip(path,path[1:])):
         bone(names[j],a,b,names[j-1] if j else core_name);parts.append(names[j])
@@ -97,13 +110,32 @@ for i,(first,second) in enumerate(rank):
     total=sum(val for idx,val in kept)
     for index,val in kept:
         field[i,index]=val/total
+if slug=='signal_mate':
+    sx,sy=screen.T
+    for prefix,sign,edge,lo_y,hi_y in [('flag.upper.left',-1,190,0,134),('flag.upper.right',1,294,0,157),('flag.lower.left',-1,177,267,335),('flag.lower.right',1,289,263,339)]:
+        side=smooth((sign*(sx-edge))/15)
+        zone=smooth((sy-lo_y)/6)*smooth((hi_y-sy)/6)
+        strength=side*zone
+        field*=1-strength[:,None];field[:,1+parts.index(prefix+'.panel')]+=strength
 with tempfile.TemporaryDirectory(dir=d) as tmp:
     source=Path(tmp)/'input.npz';out=Path(tmp)/'weights.npz'
     mesh.data.calc_loop_triangles()
     np.savez(source,positions=p,weights=field,triangles=np.array([t.vertices[:] for t in mesh.data.loop_triangles]))
     subprocess.run([w/'reconstruction-env/Scripts/python.exe',w/'smooth-actor-skin.py',source,out,'.035'],check=True)
     fix=np.load(out)
-    for i,(indices,values) in enumerate(zip(fix['indices'],fix['weights'])):
+    dense=np.zeros_like(field)
+    np.put_along_axis(dense,fix['indices'],fix['weights'],axis=1)
+    if slug=='signal_mate':
+        # Preserve the hands and the hard panel frames after surface smoothing.
+        for prefix,tip in [('arm.left',(169,262)),('arm.right',(295,265))]:
+            distance=np.linalg.norm(screen-tip,axis=1)
+            wt=smooth((18-distance)/10)
+            dense*=1-wt[:,None];dense[:,1+parts.index(prefix+'.hand')]+=wt
+        for prefix,sign,edge,lo_y,hi_y in [('flag.upper.left',-1,181,0,140),('flag.upper.right',1,304,0,162),('flag.lower.left',-1,174,262,330),('flag.lower.right',1,298,259,345)]:
+            wt=smooth(sign*(screen[:,0]-edge)/12)*smooth((screen[:,1]-lo_y)/7)*smooth((hi_y-screen[:,1])/7)
+            dense*=1-wt[:,None];dense[:,1+parts.index(prefix+'.panel')]+=wt
+    selected=np.argsort(-dense,axis=1)[:,:4];kept=np.take_along_axis(dense,selected,axis=1);kept/=kept.sum(1,keepdims=True)
+    for i,(indices,values) in enumerate(zip(selected,kept)):
         for j,val in zip(indices,values):
             if val>1e-7:groups[j].add([i],float(val),'REPLACE')
     fix.close()
@@ -134,5 +166,6 @@ for name,_ in chains:
         report[label]=record;bone.rotation_euler.x=0
 (d/'leg-pose-review.json').write_text(json.dumps(report,indent=2))
 print(slug,len(report),'isolated leg bends passed')
+
 
 

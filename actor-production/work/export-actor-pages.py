@@ -6,6 +6,9 @@ import base64,hashlib,json,subprocess,sys
 from PIL import Image
 w=Path(__file__).resolve().parent;repo=w/'GAME';target=Path(sys.argv[1])/'site/model-catalog';rev=sys.argv[2]
 refs=json.loads(subprocess.check_output(['git','show',rev+':actor-production/manifest.json'],cwd=repo))['files']
+prior_file=target/'catalog.json'
+prior=json.loads(prior_file.read_text()) if prior_file.exists() else {}
+prior_refs=json.loads(subprocess.check_output(['git','show',prior['revision']+':actor-production/manifest.json'],cwd=repo))['files'] if prior else {}
 roster=json.loads((repo/'assets/3d/actors/roster.json').read_text());items=[]
 class Reader(HTMLParser):
     def handle_starttag(self,tag,attrs):
@@ -27,8 +30,11 @@ for row,item in zip(roster,items):
     if not row['concept']:
         p=w/'actor-drafts'/key/'concept-candidate.png'
         assert hashlib.sha256(p.read_bytes()).hexdigest()==refs[p.relative_to(w.parent).as_posix()]['sha256']
-        img=Image.open(p).convert('RGBA');img=img.crop(img.getbbox());img.thumbnail((820,1000),Image.Resampling.LANCZOS)
-        img.save(target/'portraits'/(slug+'.webp'),quality=87,method=6)
+        portrait=target/'portraits'/(slug+'.webp')
+        key_path=p.relative_to(w.parent).as_posix()
+        if not portrait.is_file() or refs[key_path]!=prior_refs.get(key_path):
+            img=Image.open(p).convert('RGBA');img=img.crop(img.getbbox());img.thumbnail((820,1000),Image.Resampling.LANCZOS)
+            img.save(portrait,quality=87,method=6)
         entry['candidatePortrait']=True
     data[key]=entry
 (target/'catalog.json').write_text(json.dumps({'revision':rev,'actors':data},indent=2)+'\n')
