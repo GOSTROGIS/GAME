@@ -36,25 +36,50 @@ def joint(i):
     return np.array([x,y,np.median(pos[nearest,2])])
 pale=Image.new('L',(size,size))
 pen=ImageDraw.Draw(pale)
-def trace(points,width):
+def trace(points,width,opacity=120):
     pts=project(np.array(points),-.77)
-    pen.line([tuple(v) for v in pts],fill=133,width=width,joint='curve')
+    pen.line([tuple(v) for v in pts],fill=opacity,width=width,joint='curve')
+def long_bone(a,b,w):
+    # Widen the ends and narrow the shaft of each limb bone.
+    ap,bp=project(np.array([a,b]),-.77)
+    d=bp-ap
+    n=np.array([-d[1],d[0]])/max(np.linalg.norm(d),.001)
+    ts=np.array([.025,.055,.13,.33,.73,.89,.955,.98])
+    profile=np.array([.58,.95,.64,.34,.30,.64,1,.50])*w
+    axis=ap+d*ts[:,None]
+    outline=np.vstack([axis+profile[:,None]*n,(axis-profile[:,None]*n)[::-1]])
+    pen.polygon([tuple(v) for v in outline],fill=121)
 for side in (0,1):
-    for chain,w in [([11,13,15,19],4),([23,25,27,31],6)]:
-        trace([joint(i+side) for i in chain],w)
+    for start,end,w in [(11,13,5),(13,15,3.5),(15,19,3),(23,25,7),(25,27,5),(27,31,5)]:
+        a,b=joint(start+side),joint(end+side)
+        long_bone(a,b,w)
+        if start in [13,25]:
+            shift=np.array([.009*height,0,0])*(1 if side==0 else -1)
+            long_bone(a+shift,b+shift,2)
 pelvis=(joint(23)+joint(24))/2
 shoulders=(joint(11)+joint(12))/2
 ears=(joint(7)+joint(8))/2
-trace([pelvis,shoulders,ears],5)
+for t in np.linspace(.035,.98,19):
+    a=pelvis*(1-t)+shoulders*t
+    b=a+(shoulders-pelvis)*.035
+    long_bone(a,b,3.4)
+trace([shoulders,ears],4)
 trace([joint(23),pelvis+[0,-.04*height,0],joint(24),joint(23)],5)
 trace([joint(11),shoulders,joint(12)],4)
-for n in range(7):
+for n in range(8):
     point=shoulders*(1-n*.066)+pelvis*(n*.066)
     spread=(joint(11)-joint(12))*(.45-.018*n)
-    trace([point-spread,point+[0,-.025*height,0],point+spread],3)
+    for sign in [-1,1]:
+        theta=np.linspace(0,np.pi,13)
+        curve=[point+sign*spread*np.sin(t)+[0,-.022*height*(1-np.cos(t)),.033*height*np.sin(t)] for t in theta]
+        trace(curve,3,112)
 cx,cy=project(np.array([ears]),-.77)[0]
-pen.ellipse((cx-11,cy-13,cx+11,cy+12),fill=125)
-pale=pale.filter(ImageFilter.GaussianBlur(1.5))
+pen.ellipse((cx-14,cy-17,cx+14,cy+8),fill=128)
+pen.polygon([(cx-11,cy+3),(cx+12,cy+3),(cx+8,cy+17),(cx-6,cy+18)],fill=114)
+for xoff in [-6,6]:
+    pen.ellipse((cx+xoff-3,cy-1,cx+xoff+3,cy+4),fill=31)
+pen.polygon([(cx,cy+4),(cx+2,cy+9),(cx-2,cy+9)],fill=42)
+pale=pale.filter(ImageFilter.GaussianBlur(2))
 rgba=Image.new('RGBA',(size,size),(20,18,26,0))
 rgba.putalpha(dark)
 overlay=Image.new('RGBA',(size,size),(218,219,210,0));overlay.putalpha(pale)
