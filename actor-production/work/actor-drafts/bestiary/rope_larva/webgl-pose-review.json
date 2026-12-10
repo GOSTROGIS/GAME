@@ -1,0 +1,13 @@
+{
+  "joint": "twist.3",
+  "bones": 7,
+  "skinnedMeshes": 1,
+  "sampledVertices": 516,
+  "movedVertices": 490,
+  "peakTravelInModelDiagonals": 0.12660159870210164,
+  "changedPixels": 55968,
+  "modelPixels": 59716,
+  "animationClips": 0,
+  "model": "rope-larva-authored.glb",
+  "sha256": "2c618e2d85bc7182f67d7af71b86253d9ce0fa7e3c78fe45311688fb343f32d3"
+}

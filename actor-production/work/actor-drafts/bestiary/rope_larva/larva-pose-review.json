@@ -1,0 +1,38 @@
+{
+  "twist.1": {
+    "vertices": 172,
+    "peakTravel": 0.21906110009709318,
+    "fixedRootTravel": 0.0001319523151539736,
+    "stretch99": 1.0000330799532906
+  },
+  "twist.2": {
+    "vertices": 226,
+    "peakTravel": 0.1921302658101251,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.0000400732115997
+  },
+  "twist.3": {
+    "vertices": 268,
+    "peakTravel": 0.16203624944848347,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.0012539218410945
+  },
+  "twist.4": {
+    "vertices": 427,
+    "peakTravel": 0.14724802603757403,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.0521795173299773
+  },
+  "neck": {
+    "vertices": 440,
+    "peakTravel": 0.12832947882978848,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.11518819070105
+  },
+  "rib.cage": {
+    "vertices": 15136,
+    "peakTravel": 0.11358850121769401,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.3497800672195834
+  }
+}

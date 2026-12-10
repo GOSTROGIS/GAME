@@ -1,0 +1,38 @@
+{
+  "indigo.plate": {
+    "vertices": 1621,
+    "peakTravel": 0.17853207649355934,
+    "fixedRootTravel": 0.0008845279604189412,
+    "stretch99": 1.1914267726224597
+  },
+  "cyan.plate": {
+    "vertices": 1812,
+    "peakTravel": 0.18789572043876795,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.1752127325299224
+  },
+  "ochre.plate": {
+    "vertices": 1083,
+    "peakTravel": 0.1552897313292953,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.2415544819552204
+  },
+  "amber.plate": {
+    "vertices": 1727,
+    "peakTravel": 0.13046283860646343,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.2477162313048473
+  },
+  "charcoal.plate": {
+    "vertices": 1643,
+    "peakTravel": 0.09173603491743017,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.1084193788868177
+  },
+  "red.plate": {
+    "vertices": 2571,
+    "peakTravel": 0.06813814682692926,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.1414880082321028
+  }
+}

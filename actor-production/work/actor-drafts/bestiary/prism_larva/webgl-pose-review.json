@@ -1,0 +1,13 @@
+{
+  "joint": "cyan.plate",
+  "bones": 7,
+  "skinnedMeshes": 1,
+  "sampledVertices": 517,
+  "movedVertices": 375,
+  "peakTravelInModelDiagonals": 0.1351549898715232,
+  "changedPixels": 71128,
+  "modelPixels": 79568,
+  "animationClips": 0,
+  "model": "prism-larva-authored.glb",
+  "sha256": "eed8d207e2489950a9805f2b4529c3733cc25f9d9510a46c58c2c519254d1f20"
+}
