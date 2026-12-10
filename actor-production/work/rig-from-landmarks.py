@@ -79,7 +79,13 @@ if '--surface' in sys.argv:
         surface=np.load(output)
         # Small detached components may have no bone sample.
         connected=np.isfinite(surface).any(axis=1)
-        distances[connected]=np.minimum(surface[connected],3*height)
+        updated=np.minimum(surface[connected],3*height)
+        if '--tunic' in sys.argv:
+            # Retain the leg fit below the tunic, with a smooth transition at the hips.
+            mix=np.clip((p[connected,2]-hip[2]+height*.08)/(height*.14),0,1)
+            mix=(mix*mix*(3-2*mix))[:,None]
+            updated=(1-mix)*distances[connected]+mix*updated
+        distances[connected]=updated
 spread=float(sys.argv[sys.argv.index('--spread')+1]) if '--spread' in sys.argv else .047
 field=(distances**2+(height*spread)**2)**-1.65
 indices=np.argsort(-field,axis=1)[:,:5]
@@ -113,6 +119,8 @@ mesh.modifiers.new('Skin','ARMATURE').object=rig
 variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
 if '--surface' in sys.argv:
     variant+='-surface'
+if '--tunic' in sys.argv:
+    variant+='-tunic'
 if '--spread' in sys.argv:
     variant+='-spread-'+str(spread)
 dest=folder/(variant+'-rig.glb')
