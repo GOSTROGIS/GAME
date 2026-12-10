@@ -18,7 +18,7 @@ def components(mask):
 results=[]
 for r in roster:
     d=w/'actor-drafts'/r['key']
-    choices=[d/'lynx-recovered-cutout.png',d/'recovered-cutout.png',w/'GAME'/r['cutout'] if r['cutout'] else d/'mask-draft.png']
+    choices=[d/'full-reference-mask.png',d/'lynx-recovered-cutout.png',d/'recovered-cutout.png',w/'GAME'/r['cutout'] if r['cutout'] else d/'mask-draft.png']
     ref=next((p for p in choices if p.is_file()),None)
     if ref is None:
         ref=w/'GAME'/r['concept'] if r['concept'] else d/'concept-candidate.png'
@@ -37,3 +37,4 @@ out=w.parent/'outputs/actor-frontal-review.csv'
 with out.open('w',newline='') as f:
     writer=csv.writer(f);writer.writerow(['actor','normalizedSilhouetteIoU','referenceLargeIslands','frontLargeIslands','matteSource','matteMethod']);writer.writerows(results)
 print(len(results),'frontal comparisons;',[(r[0],r[1]) for r in results[:8]])
+

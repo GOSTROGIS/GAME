@@ -7,8 +7,8 @@
    "sha256": "47991ff78b87c73db988d6d692d2ea7139f1d13d9c7894128c87a8e521834909"
   },
   "outputs/actor-frontal-review.csv": {
-   "bytes": 31397,
-   "sha256": "c4b495f0bb6db7aed6797c988a8906f28c453cb14683542d5e33026ce3b8a043"
+   "bytes": 31445,
+   "sha256": "1b817197c0b97d5d8359508fffe80bbed2b53b4e007d262a6ad5d95fd66949cf"
   },
   "outputs/actor-mesh-inventory.csv": {
    "bytes": 51577,
@@ -33,6 +33,10 @@
   "outputs/anchored-quarantine-movement.png": {
    "bytes": 250873,
    "sha256": "8c03d70f2fff0e12405580759ad3dd887a292f6e461b60ed4dff238b50e33e94"
+  },
+  "outputs/armored-bestiary-pose-study.jpg": {
+   "bytes": 105219,
+   "sha256": "61ca5c0feeca6aa374322affeb7ccbdfd6d20dbb9daab82feab44ddae971c4d7"
   },
   "outputs/bell-revenants-rebuild.png": {
    "bytes": 399849,
@@ -6993,6 +6997,22 @@
   "work/actor-drafts/bestiary/trench_waif/traced-motion.json": {
    "bytes": 547,
    "sha256": "fdfb950cc41b8615091091f1b84540b535c7b9456484c47180e5876b9d3e67c5"
+  },
+  "work/actor-drafts/bestiary/trench_waif/traced-step-views/combat.png": {
+   "bytes": 305436,
+   "sha256": "a80359904f23cb318b5e40e4e1eb8b1c7e999eeb90f9e8ef278357faff3ae504"
+  },
+  "work/actor-drafts/bestiary/trench_waif/traced-step-views/front.png": {
+   "bytes": 312072,
+   "sha256": "0a871f1874d40de8495b03989da0b4e8523316db74b4330e15a4352884affb51"
+  },
+  "work/actor-drafts/bestiary/trench_waif/traced-step-views/rear.png": {
+   "bytes": 270809,
+   "sha256": "ab0e919e3fd23f339a558d8da2c39f668a7b2c97b411291702017728bc5ba389"
+  },
+  "work/actor-drafts/bestiary/trench_waif/traced-step-views/side.png": {
+   "bytes": 276707,
+   "sha256": "cf65975a20ab045dd550311caf345588e1791346b8782eff8070ea7719d6813d"
   },
   "work/actor-drafts/bestiary/trench_waif/traced-trial-review.json": {
    "bytes": 313,
@@ -17111,8 +17131,8 @@
    "sha256": "39439565b1665fa92a51434ebcfbb8834069f8a773ef6ff487aee794ce4756bf"
   },
   "work/audit-roster-silhouettes.py": {
-   "bytes": 2164,
-   "sha256": "0c392c3eca56f8010300116831fc18036245938173d404a46e046a6a84179f3f"
+   "bytes": 2194,
+   "sha256": "04df6ec884193f434bbec70f5f115b2abf7435fd150e5907a89d76b0a9e5f822"
   },
   "work/bake-actor-concept.py": {
    "bytes": 4383,
