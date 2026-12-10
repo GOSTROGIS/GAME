@@ -13,7 +13,7 @@ class Models(HTMLParser):
   if t=='a' and url.startswith('../work/') and url.endswith('.glb'):self.paths.append(unquote(url[3:]))
 parser=Models();parser.feed((w.parent/'outputs/actor-production-gallery.html').read_text(encoding='utf-8'))
 def verify(path):
- url=f'https://media.githubusercontent.com/media/GOSTROGIS/GAME/{rev}/actor-production/'+quote(path)
+ url=f'https://media.githubusercontent.com/media/GOSTROGIS/GAME/{rev}/actor-production/'+quote(path)+'?review=2'
  for trial in range(3):
   try:
    with urlopen(Request(url,headers={'Range':'bytes=0-11','User-Agent':'Hollow-March-model-verification'}),timeout=25) as res:
@@ -28,4 +28,5 @@ with ThreadPoolExecutor(max_workers=6) as pool:rows=list(pool.map(verify,parser.
 with (w.parent/'outputs/public-model-download-check.csv').open('w',newline='') as fp:
  writer=csv.writer(fp);writer.writerow(['productionFile','httpStatus','glbDeclaredBytes']);writer.writerows(rows)
 print('Verified 298 public GLB headers and declared sizes at',rev)
+
 
