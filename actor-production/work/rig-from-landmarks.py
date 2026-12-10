@@ -67,7 +67,9 @@ groups=[]
 distances=[]
 for name,a,b in parts:
     d=b-a
-    frac=np.clip((p-a)@d/max(d@d,1e-9),0,1)
+    # Interior samples keep adjoining bones distinguishable at a shared hinge.
+    inset=.22 if '--inset' in sys.argv else 0
+    frac=np.clip((p-a)@d/max(d@d,1e-9),inset,1-inset)
     distances.append(np.linalg.norm(p-a-frac[:,None]*d,axis=1))
     groups.append(mesh.vertex_groups.new(name=name))
 distances=np.array(distances).T
@@ -98,6 +100,15 @@ ordered=np.take_along_axis(field,indices,axis=1)
 weights=np.maximum(ordered[:,:4]-ordered[:,4:],1e-9)
 indices=indices[:,:4]
 weights/=weights.sum(1,keepdims=True)
+if '--root-residual' in sys.argv:
+    # Near equidistant groups, carry discarded influence on the root so
+    # normalizing tiny differences cannot send adjacent vertices apart.
+    scores=field/field.sum(1,keepdims=True)
+    rank=np.argsort(-scores[:,1:],axis=1)[:,:4]+1
+    top=np.take_along_axis(scores,rank,axis=1)
+    kept=top[:,:3]-top[:,3:4]
+    indices=np.column_stack([np.zeros(len(p),dtype=int),rank[:,:3]])
+    weights=np.column_stack([1-kept.sum(1),kept])
 if '--diffuse' in sys.argv:
     import subprocess
     import tempfile
@@ -122,6 +133,8 @@ for obj in objects:
     obj.matrix_world=mat
 mesh.modifiers.new('Skin','ARMATURE').object=rig
 variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
+if '--root-residual' in sys.argv:variant+='-residual'
+if '--inset' in sys.argv:variant+='-inset'
 if '--rebuilt-body' in sys.argv:
     variant+='-body'
 if '--surface' in sys.argv:
@@ -169,4 +182,6 @@ for name,distal in [('upper_arm.L','hand.L'),('upper_arm.R','hand.R'),('thigh.L'
 (folder/(variant+'-strain-map.json' if '--map' in sys.argv else
          'deformation-review.json' if variant=='landmark' else variant+'-deformation.json')).write_text(json.dumps(stats,indent=2))
 print({name:record['maxStretch'] for name,record in stats.items()})
+
+
 
