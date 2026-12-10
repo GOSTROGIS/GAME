@@ -1,0 +1,13 @@
+{
+  "joint": "hawser.4",
+  "bones": 22,
+  "skinnedMeshes": 5,
+  "sampledVertices": 1853,
+  "movedVertices": 54,
+  "peakTravelInModelDiagonals": 0.08465909873431514,
+  "changedPixels": 8044,
+  "modelPixels": 56674,
+  "animationClips": 0,
+  "model": "hawser-hand-authored.glb",
+  "sha256": "12dbd46a42d5f58efe84951471c2c1ab12c9bc5bfe38b7c0f75be33d7713923a"
+}

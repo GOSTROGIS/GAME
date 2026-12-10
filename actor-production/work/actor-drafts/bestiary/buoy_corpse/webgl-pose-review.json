@@ -1,0 +1,13 @@
+{
+  "joint": "port.strut",
+  "bones": 9,
+  "skinnedMeshes": 2,
+  "sampledVertices": 971,
+  "movedVertices": 26,
+  "peakTravelInModelDiagonals": 0.01602556853962231,
+  "changedPixels": 2939,
+  "modelPixels": 65276,
+  "animationClips": 0,
+  "model": "buoy-corpse-authored.glb",
+  "sha256": "b980eb8f43323449e0b8564724e3a458bb37b2ef10b7292752b3c057b281c0b6"
+}

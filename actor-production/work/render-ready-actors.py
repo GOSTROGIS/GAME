@@ -1,5 +1,6 @@
 """Render and texture each available mesh once. Sleep only while the producer is live."""
 import ctypes
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -7,6 +8,7 @@ import runpy
 import subprocess
 import sys
 import time
+import traceback
 
 work=Path(__file__).resolve().parent
 repo=work/'GAME'
@@ -17,6 +19,11 @@ bake=runpy.run_path(str(work/'bake-actor-concept.py'))['bake']
 os.environ['OPENBLAS_NUM_THREADS']='1'
 producer=int(sys.argv[1])
 kernel=ctypes.windll.kernel32
+kernel.CreateMutexW.restype=ctypes.c_void_p
+mutex_name='Local\\HollowMarchRender'+hashlib.sha256(str(work).encode()).hexdigest()[:20]
+render_lock=kernel.CreateMutexW(None,False,mutex_name)
+if not render_lock or kernel.WaitForSingleObject(ctypes.c_void_p(render_lock),0xffffffff) not in (0,128):
+    raise OSError('Could not acquire the actor render lock')
 kernel.OpenProcess.restype=ctypes.c_void_p
 handle=kernel.OpenProcess(0x100000,False,producer)
 def running():
@@ -47,9 +54,20 @@ def process(row):
     print(row['key'],preferred.name,flush=True)
     return True
 
-while True:
-    live_at_start=running()
-    changed=0
-    for row in rows:changed+=process(row)
-    if not live_at_start:break
-    if not changed:time.sleep(15)
+try:
+    while True:
+        live_at_start=running()
+        changed=0
+        failures=[]
+        for row in rows:
+            try:
+                changed+=process(row)
+            except Exception:
+                failures.append(row['key'])
+                print(row['key'],traceback.format_exc(),file=sys.stderr,flush=True)
+        if not live_at_start:break
+        if not changed:time.sleep(15)
+    if failures:raise SystemExit('Failed to render: '+', '.join(failures))
+finally:
+    kernel.ReleaseMutex(ctypes.c_void_p(render_lock))
+    kernel.CloseHandle(ctypes.c_void_p(render_lock))

@@ -1,0 +1,13 @@
+{
+  "joint": "toll.bell",
+  "bones": 16,
+  "skinnedMeshes": 15,
+  "sampledVertices": 4626,
+  "movedVertices": 4095,
+  "peakTravelInModelDiagonals": 0.015059670823082353,
+  "changedPixels": 926,
+  "modelPixels": 37766,
+  "animationClips": 0,
+  "model": "verdigris-ringer-authored.glb",
+  "sha256": "ea5c257853c0de620d6a894663f747046a42d9532ce1e16146378ebcdf7939dc"
+}

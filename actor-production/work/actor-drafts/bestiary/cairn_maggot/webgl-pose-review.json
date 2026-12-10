@@ -1,0 +1,13 @@
+{
+  "joint": "tail.2",
+  "bones": 9,
+  "skinnedMeshes": 1,
+  "sampledVertices": 519,
+  "movedVertices": 160,
+  "peakTravelInModelDiagonals": 0.08773019048719895,
+  "changedPixels": 36383,
+  "modelPixels": 97345,
+  "animationClips": 0,
+  "model": "rig-draft.glb",
+  "sha256": "57f485e8eb3c7e4099dba70b0982348607cd0f7d9d46a763e17d15bea372f99f"
+}

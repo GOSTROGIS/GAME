@@ -9,19 +9,24 @@ import xatlas
 
 def bake(source, concept, target):
     mesh=next(iter(trimesh.load(source).geometry.values()))
-    valid_faces=mesh.nondegenerate_faces()
-    if not np.all(valid_faces):
-        mesh.update_faces(valid_faces)
-        mesh.remove_unreferenced_vertices()
     positions=np.asarray(mesh.vertices,dtype=np.float32)
     normals=np.array(mesh.vertex_normals,dtype=np.float32,copy=True)
     invalid=~np.isfinite(normals).all(axis=1)|(np.linalg.norm(normals,axis=1)<1.e-7)
     if invalid.any():
         # Opposite incident faces can cancel at a thin two-sided feature.
         # Use the largest incident face's normal for those vertices.
-        for face in np.argsort(mesh.area_faces):
-            ids=mesh.faces[face]
-            normals[ids[invalid[ids]]]=mesh.face_normals[face]
+        incident=np.flatnonzero(invalid[mesh.faces].any(axis=1))
+        for face in incident[np.argsort(mesh.area_faces[incident])]:
+            if mesh.area_faces[face]>0:
+                ids=mesh.faces[face]
+                normals[ids[invalid[ids]]]=mesh.face_normals[face]
+        invalid=~np.isfinite(normals).all(axis=1)|(np.linalg.norm(normals,axis=1)<1.e-7)
+        if invalid.any():
+            from scipy.spatial import cKDTree
+            valid=np.flatnonzero(~invalid)
+            if len(valid):
+                nearest=cKDTree(positions[valid]).query(positions[invalid])[1]
+                normals[invalid]=normals[valid[nearest]]
     if not np.isfinite(normals).all() or np.min(np.linalg.norm(normals,axis=1))<1.e-7:
         raise ValueError('Mesh contains an unresolved vertex normal')
     colors=mesh.visual.vertex_colors[:,:3].astype(np.float32)

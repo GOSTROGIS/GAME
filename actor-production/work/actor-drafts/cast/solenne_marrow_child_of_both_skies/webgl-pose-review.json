@@ -1,0 +1,13 @@
+{
+  "joint": "upper_arm.L",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 520,
+  "movedVertices": 156,
+  "peakTravelInModelDiagonals": 0.03488878660252683,
+  "changedPixels": 18015,
+  "modelPixels": 70518,
+  "animationClips": 0,
+  "model": "landmark-surface-tunic-rig.glb",
+  "sha256": "66edf29674857458d93b5b48cfe6ee4536674b4cbd5babcaa4a043479546f96b"
+}

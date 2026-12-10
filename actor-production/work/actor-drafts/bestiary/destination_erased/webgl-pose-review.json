@@ -1,0 +1,13 @@
+{
+  "joint": "axle.01",
+  "bones": 20,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2073,
+  "movedVertices": 67,
+  "peakTravelInModelDiagonals": 0.012157147118292787,
+  "changedPixels": 403,
+  "modelPixels": 53889,
+  "animationClips": 0,
+  "model": "destination-erased-authored.glb",
+  "sha256": "9c9d5c292f46a0fffa919e618aad9346b556adda697d29e22547c180825fc845"
+}

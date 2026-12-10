@@ -1,0 +1,13 @@
+{
+  "joint": "arm.L",
+  "bones": 15,
+  "skinnedMeshes": 49,
+  "sampledVertices": 19059,
+  "movedVertices": 2508,
+  "peakTravelInModelDiagonals": 0.05475864344245115,
+  "changedPixels": 4630,
+  "modelPixels": 40021,
+  "animationClips": 0,
+  "model": "hush-monk-authored.glb",
+  "sha256": "f6b1eeb03569c650247e149af9b1364cbcf4265e6b949cb8c8e26d330044f44e"
+}

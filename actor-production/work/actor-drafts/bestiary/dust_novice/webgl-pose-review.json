@@ -1,0 +1,13 @@
+{
+  "joint": "arm.L",
+  "bones": 15,
+  "skinnedMeshes": 53,
+  "sampledVertices": 20673,
+  "movedVertices": 3300,
+  "peakTravelInModelDiagonals": 0.06872030328002025,
+  "changedPixels": 2812,
+  "modelPixels": 26419,
+  "animationClips": 0,
+  "model": "dust-novice-authored.glb",
+  "sha256": "2b37177db8720096e708a56ad6a35e8bd356dc67c1bc9612aed19759ab8c18bb"
+}
