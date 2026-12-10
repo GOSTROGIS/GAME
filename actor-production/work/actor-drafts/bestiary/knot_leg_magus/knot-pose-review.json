@@ -1,0 +1,34 @@
+{
+  "port.thigh": {
+    "maximumTipTravel": 0.16288551364139853,
+    "oppositeFootTravel": 0.0
+  },
+  "port.return": {
+    "maximumTipTravel": 0.1313524309451454,
+    "oppositeFootTravel": 0.0
+  },
+  "port.shin": {
+    "maximumTipTravel": 0.11426345611500019,
+    "oppositeFootTravel": 0.0
+  },
+  "balance.port": {
+    "maximumTipTravel": 0.07282427495530454,
+    "oppositeFootTravel": 0.0
+  },
+  "starboard.thigh": {
+    "maximumTipTravel": 0.19472828147914287,
+    "oppositeFootTravel": 8.987501511986949e-08
+  },
+  "starboard.return": {
+    "maximumTipTravel": 0.14431177320302932,
+    "oppositeFootTravel": 8.987501511986949e-08
+  },
+  "starboard.shin": {
+    "maximumTipTravel": 0.1284176459724546,
+    "oppositeFootTravel": 8.987501511986949e-08
+  },
+  "balance.starboard": {
+    "maximumTipTravel": 0.08533356973252124,
+    "oppositeFootTravel": 8.987501511986949e-08
+  }
+}
