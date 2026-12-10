@@ -1,27 +1,27 @@
 {
   "arm.port.upper": {
     "tipVertices": 879,
-    "medianTravel": 0.143091746042605,
+    "medianTravel": 0.14327376179540827,
     "medianCrownTravel": 0.00011402771367889416
   },
   "arm.starboard.upper": {
-    "tipVertices": 859,
-    "medianTravel": 0.13203142661920608,
+    "tipVertices": 862,
+    "medianTravel": 0.13209573919962667,
     "medianCrownTravel": 0.00010386772655711802
   },
   "leg.port.upper": {
-    "tipVertices": 49,
-    "medianTravel": 0.15921651346153162,
+    "tipVertices": 719,
+    "medianTravel": 0.16664470138828363,
     "medianCrownTravel": 0.0
   },
   "leg.starboard.upper": {
-    "tipVertices": 748,
-    "medianTravel": 0.1782739601400668,
+    "tipVertices": 652,
+    "medianTravel": 0.17170938685347673,
     "medianCrownTravel": 0.0
   },
   "toll.bell": {
     "tipVertices": 1685,
-    "medianTravel": 0.038682229054782864,
+    "medianTravel": 0.038682222735191715,
     "medianCrownTravel": 0.0
   }
 }
