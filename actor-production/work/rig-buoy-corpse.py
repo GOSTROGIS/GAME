@@ -71,12 +71,35 @@ matrix=mesh.matrix_world.copy()
 mesh.parent=rig
 mesh.matrix_world=matrix
 mesh.modifiers.new('Articulated ironwork','ARMATURE').object=rig
+# The reference's lifting eye has a clear aperture which the reconstruction filled.
+# Mount a real iron ring on the crown, just above the reconstructed socket.
+crown=p[p[:,2]>p[:,2].max()-.012*span[1]].mean(axis=0)
+radius=.021*span[1]
+bpy.ops.mesh.primitive_torus_add(major_segments=40,minor_segments=10,
+    major_radius=radius,minor_radius=.0048*span[1],
+    location=(crown[0],crown[1],p[:,2].max()+radius*.69),
+    rotation=(np.pi/2,.05,.27))
+ring=bpy.context.object
+ring.name='Crown lifting eye'
+iron=bpy.data.materials.new('Weathered bronze ironwork')
+iron.use_nodes=True
+shader=iron.node_tree.nodes.get('Principled BSDF')
+shader.inputs['Base Color'].default_value=(.17,.105,.054,1)
+shader.inputs['Metallic'].default_value=.77
+shader.inputs['Roughness'].default_value=.55
+ring.data.materials.append(iron)
+for face in ring.data.polygons:face.use_smooth=True
+world=ring.matrix_world.copy()
+ring.parent=rig
+ring.matrix_world=world
+ring.vertex_groups.new(name='shell').add(list(range(len(ring.data.vertices))),1.,'REPLACE')
+ring.modifiers.new('Shell attachment','ARMATURE').object=rig
 dest=folder/'buoy-corpse-authored.glb'
 bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(dest))
 rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE')
-mesh=next(o for o in bpy.context.scene.objects if o.type=='MESH')
+mesh=max((o for o in bpy.context.scene.objects if o.type=='MESH'),key=lambda o:len(o.data.vertices))
 def evaluated():
     bpy.context.view_layer.update()
     return coords(mesh.evaluated_get(bpy.context.evaluated_depsgraph_get()))
