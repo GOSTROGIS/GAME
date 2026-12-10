@@ -1,0 +1,56 @@
+name: Gallery Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'tools/gallery/**'
+      - 'assets/characters/**'
+      - 'assets/bestiary/**'
+      - 'assets/3d/renders/**'
+      - 'assets/art-index.json'
+      - 'src/data/**'
+      - 'packages/content/src/**'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/gallery-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: gallery-pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Hydrate gallery art
+        run: git lfs pull --include='assets/characters/**,assets/bestiary/**' --exclude=''
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.19.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build:gallery
+      - run: pnpm test:gallery
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/gallery
+      - id: deployment
+        uses: actions/deploy-pages@v4

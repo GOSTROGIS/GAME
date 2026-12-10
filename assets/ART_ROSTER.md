@@ -1,6 +1,6 @@
 # Art roster and completion ledger
 
-Last audited: 2026-08-26 against `main`.
+Last audited: 2026-12-10 against `main`, with Git LFS payloads hydrated.
 
 This ledger turns the hand-off into countable deliverables. Canonical IDs, names, regions, factions, ranks, and ordering stay in the game-data modules; this file records art coverage without duplicating those sources. File paths are indexed in `art-index.json`.
 
@@ -9,9 +9,9 @@ This ledger turns the hand-off into countable deliverables. Canonical IDs, names
 | Subject group | Canonical source | Subjects | Concept masters | Transparent cutouts | Status |
 |---|---|---:|---:|---:|---|
 | Playable origins | `src/data/character.js` (`ORIGINS`) | 8 | 8 / 8 | 8 / 8 | Complete |
-| Named NPCs and special-region characters | `src/data/characters.js` (`CHARACTERS`) | 42 | 24 / 42 | 24 / 42 | In progress |
-| Individual bestiary forms | `packages/content/src/bestiary.data.js` (`BESTIARY`) | 178 | 0 / 178 | 0 / 178 | Pending |
-| **Total** | Canonical modules above | **228** | **32 / 228** | **32 / 228** | **392 subject images remain** |
+| Named NPCs and special-region characters | `src/data/characters.js` (`CHARACTERS`) | 42 | 42 / 42 | 42 / 42 | Concept roster complete |
+| Individual bestiary forms | `packages/content/src/bestiary.data.js` (`BESTIARY`) | 178 | 178 / 178 | 11 / 178 | Cutouts in progress |
+| **Total** | Canonical modules above | **228** | **228 / 228** | **61 / 228** | **167 creature cutouts remain** |
 
 ## Supplementary family coverage
 
@@ -30,6 +30,6 @@ Family plates establish visual grammar for groups; they do not replace the 178 i
 
 ## Next production order
 
-1. Produce the remaining 18 named NPC and special-region character masters in faction-sized batches, followed by matching cutouts.
-2. Produce the 178 individual bestiary forms family by family, followed by matching cutouts.
-3. Continue strict provenance backfill for legacy plates and confirm Git LFS capacity before larger raster commits.
+1. Produce the remaining 167 individual bestiary transparent cutouts family by family.
+2. Author original production 3D models separately from these concept images and prototype billboards.
+3. Continue strict provenance and rights review before larger art batches.

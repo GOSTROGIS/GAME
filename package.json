@@ -9,6 +9,9 @@
     "packages/*"
   ],
   "scripts": {
+    "build:gallery": "node tools/gallery/build.mjs",
+    "test:gallery": "node tools/gallery/check.mjs",
+    "preview:gallery": "node tools/gallery/preview.mjs",
     "start": "node serve.mjs",
     "dev:client": "pnpm --filter @hollow-march/shared build && pnpm --filter @hearthmere/content build && pnpm --filter @hollow-march/client dev",
     "dev:server": "pnpm --filter @hollow-march/server dev",
@@ -51,6 +54,7 @@
     "test:raster-art:changed": "node tools/assets/validate-raster-art.mjs --strict-provenance --changed-since"
   },
   "devDependencies": {
+    "sharp": "^0.34.5",
     "playwright": "1.62.1",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3",

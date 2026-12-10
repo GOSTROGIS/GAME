@@ -7,3 +7,4 @@ allowBuilds:
   esbuild: true
   # Optional native acceleration only; Colyseus works with msgpackr's JS path.
   msgpackr-extract: false
+  sharp: false

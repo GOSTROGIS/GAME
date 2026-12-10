@@ -1,6 +1,6 @@
 {
   "schema": "SableReachArtIndexV1",
-  "auditedOn": "2026-08-29",
+  "auditedOn": "2026-12-10",
   "playableOrigins": [
     {
       "id": "gloamfarer",
@@ -252,7 +252,7 @@
       "factionId": "exact_word",
       "regionId": "cinderward",
       "conceptMaster": "assets/characters/npcs/exact-word/teth-varo-v1.png",
-      "transparentCutout": null
+      "transparentCutout": "assets/characters/npcs/exact-word/teth-varo-v1-cutout.png"
     },
     {
       "id": "vellin_the_unwritten",
@@ -1677,7 +1677,7 @@
     "namedCharacters": {
       "subjects": 42,
       "conceptMasters": 42,
-      "transparentCutouts": 41
+      "transparentCutouts": 42
     },
     "individualBestiaryForms": {
       "subjects": 178,

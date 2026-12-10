@@ -1,0 +1,33 @@
+{
+  "schema": "SableReachPublishedArtProvenanceV1",
+  "batchId": "teth-varo-cutout-01",
+  "recordedOn": "2026-12-10",
+  "rightsDeclaration": "owner-authorized project-original derivative of the accepted Teth Varo concept master; prototype billboard use",
+  "records": [
+    {
+      "id": "transparent_cutout.teth_varo",
+      "subjectId": "teth_varo",
+      "factionId": "exact_word",
+      "role": "transparent_cutout",
+      "path": "assets/characters/npcs/exact-word/teth-varo-v1-cutout.png",
+      "sha256": "709e4ccd3a22458a30aa74913abac1ff28ee26036ca38498a518ba10eb59bfe0",
+      "bytes": 2562458,
+      "dimensions": {"width": 1024, "height": 1536},
+      "colorSpace": "sRGB",
+      "alphaPolicy": "transparent",
+      "promptAvailability": "published direction: remove the black studio background and floor while retaining Teth Varo's full-body silhouette and equipment",
+      "generation": {
+        "tool": {"name": "built-in image generation"},
+        "mode": "reference edit",
+        "outputSha256": "709e4ccd3a22458a30aa74913abac1ff28ee26036ca38498a518ba10eb59bfe0"
+      },
+      "sourceReferences": ["assets/characters/npcs/exact-word/teth-varo-v1.png"],
+      "maturity": {
+        "concept_master": false,
+        "prototype_billboard": "alpha_validated_concept_reference",
+        "runtime_integrated": false,
+        "production_asset": false
+      }
+    }
+  ]
+}

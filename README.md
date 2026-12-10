@@ -2,6 +2,20 @@
 
 An original dark-fantasy shared-world action-RPG under active production. The repository contains the retained Canvas vertical slice, the first WebGL2 Hearthmere implementation, a canon-authored 178-creature bestiary, and a deterministic GIS-valid 16,384×12,288-meter Sable Reach atlas. The browser runtime uses a TypeScript/Three.js client, authoritative Colyseus server, shared protocol/save contracts, and manifest-driven world pipelines.
 
+## Illustrated gallery and GitHub Pages
+
+The public archive is built separately from the game client. It uses the canonical cast, bestiary, quest, and narrative modules plus `assets/art-index.json`. Git LFS artwork must be hydrated before building; unresolved pointers fail the gallery build.
+
+```powershell
+git lfs pull --include="assets/characters/**,assets/bestiary/**" --exclude=""
+pnpm install --frozen-lockfile
+pnpm build:gallery
+pnpm test:gallery
+pnpm preview:gallery
+```
+
+Preview at `http://127.0.0.1:4174/GAME/`. The `Gallery Pages` workflow deploys `dist/gallery` from `main` to GitHub Pages. It publishes optimized WebP derivatives while keeping source concept art and provenance in the repository. The three prototype environment studies in `assets/3d/renders` can be reproduced from hydrated bridge GLBs with portable Blender 4.5 using `blender -b -t 4 --python tools/gallery/render_scenes.py -- --scene hearthmere` (or `hollow-abbey` / `gloamharbor`). These studies are not production character or creature models.
+
 ## Play
 
 Install workspace dependencies with `pnpm install`. On Windows, use `start-game-3d.ps1` for the Vite/WebGL slice or `start-game.ps1` for the retained Canvas baseline.

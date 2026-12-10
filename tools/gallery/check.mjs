@@ -1,0 +1,39 @@
+import { readFile, readdir, stat } from 'node:fs/promises';
+import { resolve, dirname } from 'node:path';
+import sharp from 'sharp';
+import { ORIGINS } from '../../src/data/character.js';
+import { CHARACTERS } from '../../src/data/characters.js';
+import { BESTIARY, ENEMY_FAMILIES } from '../../packages/content/src/bestiary.data.js';
+import { EXPANSION_CHARACTERS } from '../../packages/content/src/narrative.data.js';
+
+const root = resolve(import.meta.dirname, '../..');
+const out = resolve(root, 'dist/gallery');
+const manifest = JSON.parse(await readFile(resolve(out,'manifest.json'),'utf8'));
+const base = manifest.base;
+const uniqueCast = new Set([...CHARACTERS,...EXPANSION_CHARACTERS].map(x=>x.id));
+const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:uniqueCast.size-CHARACTERS.length,creatures:BESTIARY.length,families:ENEMY_FAMILIES.length};
+for (const [key,value] of Object.entries(expected)) if(manifest[key]!==value) throw Error(`${key}: expected ${value}, found ${manifest[key]}`);
+const paths = ['index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...BESTIARY.map(x=>`bestiary/forms/${x.id}/index.html`),...ENEMY_FAMILIES.map(x=>`bestiary/families/${x.id}/index.html`)];
+let links=0;
+for(const path of paths){
+  const html=await readFile(resolve(out,path),'utf8');
+  if(!html.includes('<main>') || !html.includes('<h1>') || !html.includes('lang="en"')) throw Error(`Incomplete page: ${path}`);
+  for(const match of html.matchAll(/(?:href|src)="(\/GAME\/[^"#?]*)"/g)){
+    const relative=match[1].slice('/GAME/'.length);
+    const target=resolve(out,relative.endsWith('/')?relative+'index.html':relative);
+    try{await stat(target)}catch{throw Error(`Broken ${path} → ${match[1]}`)}
+    links++;
+  }
+  if(html.includes('git-lfs.github.com/spec/v1')) throw Error(`LFS pointer leaked into ${path}`);
+}
+const source=JSON.parse(await readFile(resolve(root,'assets/art-index.json'),'utf8'));
+for(const item of [...source.playableOrigins,...source.namedCharacters,...source.individualBestiaryForms]){
+  if(!item.conceptMaster) throw Error(`Missing concept master for ${item.id}`);
+  const path=resolve(root,item.conceptMaster);
+  if((await stat(path)).size<200) throw Error(`Unhydrated concept master for ${item.id}`);
+}
+const images=await readdir(resolve(out,'images'));
+for(const site of ['hearthmere','hollow-abbey','gloamharbor']) if((await stat(resolve(root,`assets/3d/renders/${site}.png`))).size<1000) throw Error(`Missing Blender render: ${site}`);
+for(const name of images){const m=await sharp(resolve(out,'images',name)).metadata();if(!m.width||!m.height)throw Error(`Unreadable image ${name}`)}
+if(images.length!==manifest.images)throw Error(`Image count mismatch: ${images.length} vs ${manifest.images}`);
+console.log(`Gallery check passed: ${paths.length} pages, ${links} local links, ${images.length} verified images`);
