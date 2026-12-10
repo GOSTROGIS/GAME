@@ -66,7 +66,8 @@ for name,a,b in parts:
     distances.append(np.linalg.norm(p-a-frac[:,None]*d,axis=1))
     groups.append(mesh.vertex_groups.new(name=name))
 distances=np.array(distances).T
-field=(distances**2+(height*.047)**2)**-1.65
+spread=float(sys.argv[sys.argv.index('--spread')+1]) if '--spread' in sys.argv else .047
+field=(distances**2+(height*spread)**2)**-1.65
 indices=np.argsort(-field,axis=1)[:,:5]
 ordered=np.take_along_axis(field,indices,axis=1)
 weights=np.maximum(ordered[:,:4]-ordered[:,4:],1e-9)
@@ -96,6 +97,8 @@ for obj in objects:
     obj.matrix_world=mat
 mesh.modifiers.new('Skin','ARMATURE').object=rig
 variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
+if '--spread' in sys.argv:
+    variant+='-spread-'+str(spread)
 dest=folder/(variant+'-rig.glb')
 bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
 bpy.ops.wm.read_factory_settings(use_empty=True)
