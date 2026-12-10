@@ -1,0 +1,17 @@
+{
+  "upper_arm.L": {
+    "staffSamples": 542,
+    "maxRigidFitError": 6.184534730186527e-08,
+    "peakTravel": 0.3204171074278538
+  },
+  "forearm.L": {
+    "staffSamples": 542,
+    "maxRigidFitError": 7.223203473377412e-08,
+    "peakTravel": 0.21215413982214018
+  },
+  "hand.L": {
+    "staffSamples": 542,
+    "maxRigidFitError": 8.201167980033799e-08,
+    "peakTravel": 0.24409481099130825
+  }
+}

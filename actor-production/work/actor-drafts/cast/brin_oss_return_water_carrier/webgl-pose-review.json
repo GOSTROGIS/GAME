@@ -1,13 +1,13 @@
 {
-  "joint": "upper_arm.L",
+  "joint": "hand.L",
   "bones": 19,
   "skinnedMeshes": 1,
-  "sampledVertices": 513,
-  "movedVertices": 184,
-  "peakTravelInModelDiagonals": 0.1919201273639918,
-  "changedPixels": 45419,
-  "modelPixels": 85986,
+  "sampledVertices": 514,
+  "movedVertices": 54,
+  "peakTravelInModelDiagonals": 0.19820228607738022,
+  "changedPixels": 25324,
+  "modelPixels": 89759,
   "animationClips": 0,
-  "model": "landmark-surface-rig.glb",
-  "sha256": "794e2580b25c21ab867785238b8c3ad78859556a8c82ddd527503eaf51c2acd5"
+  "model": "brin-oss-return-water-carrier-authored.glb",
+  "sha256": "1d2e4b29374b9e67494e6b0f17e7cd00a61218ce1092ea68b810e15a9a4c53e2"
 }

@@ -21,8 +21,8 @@ x,y=projection(rest)
 wrist=max(('hand.L','hand.R'),key=lambda n:(rig.matrix_world@rig.data.bones[n].head_local).x)
 side=wrist[-1]
 # The shaft and head lie beyond the sleeve silhouette. Blend only in the grip.
-border=np.interp(y,[30,150,177,184,205,218,447],[287,290,305,308,306,301,300])
-influence=np.clip((x-border)/9,0,1)
+border=np.interp(y,[30,150,177,184,205,218,447],[281,283,290,305,303,293,291])
+influence=np.clip((x-border)/7,0,1)
 influence=influence**2*(3-2*influence)
 hand=mesh.vertex_groups[wrist]
 for idx in np.flatnonzero(influence):
@@ -55,7 +55,10 @@ for joint in ['upper_arm.'+side,'forearm.'+side,'hand.'+side]:
     residual=np.linalg.norm(ac@rotation-bc,axis=1)/height
     travel=np.linalg.norm(b-a,axis=1)/height
     report[joint]={'staffSamples':len(ids),'maxRigidFitError':float(residual.max()),'peakTravel':float(travel.max())}
+    worst=ids[np.argmax(residual)];print('Worst point',x[worst],y[worst],[(mesh.vertex_groups[g.group].name,g.weight) for g in mesh.data.vertices[int(worst)].groups])
     assert residual.max()<.001 and travel.max()>.03,(joint,report[joint])
     bone.rotation_euler.x=0
 (d/'staff-grip-review.json').write_text(json.dumps(report,indent=2))
 print(report)
+
+

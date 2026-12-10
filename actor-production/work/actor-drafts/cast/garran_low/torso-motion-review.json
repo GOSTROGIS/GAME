@@ -1,0 +1,25 @@
+{
+  "preserved": false,
+  "regions": {
+    "hand.L": {
+      "previous": null,
+      "trial": null
+    },
+    "hand.R": {
+      "previous": 0.13083366954074918,
+      "trial": 0.07658069092334416
+    },
+    "foot.L": {
+      "previous": 0.19858013334054664,
+      "trial": 0.17976308112644437
+    },
+    "foot.R": {
+      "previous": 0.18897426229483696,
+      "trial": 0.16958845243613135
+    },
+    "head": {
+      "previous": 0.09900502632957309,
+      "trial": 0.09900501770368249
+    }
+  }
+}
