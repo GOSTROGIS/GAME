@@ -6,6 +6,10 @@
    "bytes": 8160,
    "sha256": "47991ff78b87c73db988d6d692d2ea7139f1d13d9c7894128c87a8e521834909"
   },
+  "outputs/actor-frontal-review.csv": {
+   "bytes": 31397,
+   "sha256": "c4b495f0bb6db7aed6797c988a8906f28c453cb14683542d5e33026ce3b8a043"
+  },
   "outputs/actor-mesh-inventory.csv": {
    "bytes": 51577,
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
@@ -1370,9 +1374,17 @@
    "bytes": 546,
    "sha256": "9a8da10768f7f69e9431aabc11a0615b925bedbd14bc64704cc2073f0747bfda"
   },
+  "work/actor-drafts/bestiary/chain_stoker/traced-step-views/combat.png": {
+   "bytes": 279760,
+   "sha256": "d2af105104eafaf15fe587c89ab182c9859e9b89cdbe8624419f481715f05db8"
+  },
   "work/actor-drafts/bestiary/chain_stoker/traced-step-views/front.png": {
    "bytes": 280574,
    "sha256": "35dc1170d7dd7c53237f2986b1c976f3ced840e4868dc86fa1904ede338573b8"
+  },
+  "work/actor-drafts/bestiary/chain_stoker/traced-step-views/rear.png": {
+   "bytes": 239050,
+   "sha256": "7b771b452694a36df5dd3283c13b9ea4c08c288420b7f6eebbef123412ae6f4f"
   },
   "work/actor-drafts/bestiary/chain_stoker/traced-step-views/side.png": {
    "bytes": 250477,
@@ -1606,6 +1618,22 @@
    "bytes": 217828,
    "sha256": "bbbda4116f8dc80c4dda396ca0e33dda562cbbc1808f623b7557bfb14f42919e"
   },
+  "work/actor-drafts/bestiary/clinker_page/landmark-traced-distal-torso-inset-deformation.json": {
+   "bytes": 665,
+   "sha256": "090bd382e76ccec359f9a6b6d424113cfe95520228afd711b606bdcc0aecfee7"
+  },
+  "work/actor-drafts/bestiary/clinker_page/landmark-traced-distal-torso-inset-rig.glb": {
+   "bytes": 3659776,
+   "sha256": "e45df0fe6a0f34a7a7d1edc866f13f557f896435e1b5867d60ad80c1647af33f"
+  },
+  "work/actor-drafts/bestiary/clinker_page/landmark-traced-inset-deformation.json": {
+   "bytes": 665,
+   "sha256": "31b943dfb5b410a08385b2ac57894bc330775fb69219405d70944de5c5303130"
+  },
+  "work/actor-drafts/bestiary/clinker_page/landmark-traced-inset-rig.glb": {
+   "bytes": 3659776,
+   "sha256": "914b564b00fdc2ff33cf50ce8ce2b84140f5c0b341303199e138b6a0ee70a6c5"
+  },
   "work/actor-drafts/bestiary/clinker_page/landmarks-review.png": {
    "bytes": 59640,
    "sha256": "5c74c58b60c5461eae90303583759eb5b9d572010afc61f0c07566e61da7dba3"
@@ -1629,6 +1657,30 @@
   "work/actor-drafts/bestiary/clinker_page/traced-joints.json": {
    "bytes": 1401,
    "sha256": "65229cf369a9d1132a994aa206d024b1332f783c6b8de68d47cf235d36c9755f"
+  },
+  "work/actor-drafts/bestiary/clinker_page/traced-motion.json": {
+   "bytes": 547,
+   "sha256": "f01939a665802aae368fe96caeca2c6d8095ce218b277d167b6d190909641b06"
+  },
+  "work/actor-drafts/bestiary/clinker_page/traced-step-views/combat.png": {
+   "bytes": 255626,
+   "sha256": "9fa3be270cb38145788493433e93c755fc93cabc3d76718748a2503b8e9ad269"
+  },
+  "work/actor-drafts/bestiary/clinker_page/traced-step-views/front.png": {
+   "bytes": 265288,
+   "sha256": "7aca32c16b9033c620216f7c4c85beff696af9e9d751cc59c118b90ae0ee60e5"
+  },
+  "work/actor-drafts/bestiary/clinker_page/traced-step-views/rear.png": {
+   "bytes": 231977,
+   "sha256": "85823c1704bf8295d119fb268bbb17882b01d3ee17f77524f06ccd2faf0d4593"
+  },
+  "work/actor-drafts/bestiary/clinker_page/traced-step-views/side.png": {
+   "bytes": 226309,
+   "sha256": "54af5b6a2bd9fbfa6b7496c1ca0c7fe617a3e73fd7c19754f5eee32c5768a807"
+  },
+  "work/actor-drafts/bestiary/clinker_page/traced-trial-review.json": {
+   "bytes": 298,
+   "sha256": "9edffb4818f865e10e831825533fefa88e43200eba03caf40655e4a7971ba8c9"
   },
   "work/actor-drafts/bestiary/comma_blade/individual-design-views/combat.png": {
    "bytes": 248070,
@@ -1818,6 +1870,22 @@
    "bytes": 245377,
    "sha256": "8b980cd0a73f942ce6b8cb3ce0b3aabdb93cc7782ee1f55885864f34d55a687f"
   },
+  "work/actor-drafts/bestiary/coral_knuckle/landmark-traced-distal-torso-inset-deformation.json": {
+   "bytes": 665,
+   "sha256": "ff8399637cb5d35572fa17e29eb6bdcb5c613a906d77c414c1148dd0f72d16c4"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/landmark-traced-distal-torso-inset-rig.glb": {
+   "bytes": 4707084,
+   "sha256": "9c18478fa315cf229ebe960979ad0a0425b904614485e0f6b4ac599100914916"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/landmark-traced-inset-deformation.json": {
+   "bytes": 663,
+   "sha256": "5c1e03b0f61acbd545ab455a8b799249e7633afd37009ee363dd67ae098a03ee"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/landmark-traced-inset-rig.glb": {
+   "bytes": 4707084,
+   "sha256": "12274cffeace787d43d1d3c146d027e301e3e7aa407d644da85cf51cc7161b3b"
+  },
   "work/actor-drafts/bestiary/coral_knuckle/mask-draft.png": {
    "bytes": 1647649,
    "sha256": "941002fdf945f2f78e30e8b838ac59d45020553e443bebb1934619c109f4f8d1"
@@ -1833,6 +1901,30 @@
   "work/actor-drafts/bestiary/coral_knuckle/traced-joints.json": {
    "bytes": 1406,
    "sha256": "e0b80d0295bfedbc00b03d0febd5c3e2a6f98fd31983278fdbe901945f25813b"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/traced-motion.json": {
+   "bytes": 547,
+   "sha256": "7c9b64b6c82eab15b7a86c774d05237fc4d2bfb8068121e5ca5ca9ae77173237"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/traced-step-views/combat.png": {
+   "bytes": 266398,
+   "sha256": "00c2a31b7027a1f416c659141c3d95cd671e7cf1671fc8c2c8b24e730b12a700"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/traced-step-views/front.png": {
+   "bytes": 275963,
+   "sha256": "2427ed4864650bb69125cb00b18a434f8e47574134cbf7009ac6a4068f71bd36"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/traced-step-views/rear.png": {
+   "bytes": 236706,
+   "sha256": "982375107db45b10c3994837c4ec912814ee64ec71b861a47c517c85fa8a80e4"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/traced-step-views/side.png": {
+   "bytes": 239075,
+   "sha256": "722c80305a882b091fb6c959015a794c1ba90fd417238679eaa395a422dd84d3"
+  },
+  "work/actor-drafts/bestiary/coral_knuckle/traced-trial-review.json": {
+   "bytes": 310,
+   "sha256": "0ded936325ede3d2627c243997f2c5f0fb2cd92261b1d4870cd41f5200fb7fc5"
   },
   "work/actor-drafts/bestiary/coral_reeve/individual-design-views/combat.png": {
    "bytes": 307342,
@@ -3690,6 +3782,22 @@
    "bytes": 222567,
    "sha256": "e2921d33eeb242c0c55daa671160e4bf57fc54a444809dd41578ac01483dabe3"
   },
+  "work/actor-drafts/bestiary/kiln_thrall/landmark-traced-distal-torso-inset-deformation.json": {
+   "bytes": 660,
+   "sha256": "ff8078182e794725abb7f28e7b5c2e91457b0fa2b2a9d1220daeb8f3a649cb5f"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/landmark-traced-distal-torso-inset-rig.glb": {
+   "bytes": 3766860,
+   "sha256": "b7d4a8a91d9388f8e33740e4e1fa8927b7a6cb5e682878ff8771b2045284ea3c"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/landmark-traced-inset-deformation.json": {
+   "bytes": 660,
+   "sha256": "9628ef80f103e02025f94d25ea556da02b81d1f7ccaaae97738b8ea410a5db96"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/landmark-traced-inset-rig.glb": {
+   "bytes": 3766860,
+   "sha256": "8db31725ed53113ce0e6ab23a178d1a1b78678474d91e44c02e7baae69fdb3ee"
+  },
   "work/actor-drafts/bestiary/kiln_thrall/mask-draft.png": {
    "bytes": 1593041,
    "sha256": "241a1d468cc98330dbe793e9ad9ebc2434865e331ff9a0daf80c3a6874012b80"
@@ -3705,6 +3813,30 @@
   "work/actor-drafts/bestiary/kiln_thrall/traced-joints.json": {
    "bytes": 1403,
    "sha256": "adcd9bed23711fa65c6e2968e76f42ff72b786c77c23104a328d2f6ce3c2c297"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/traced-motion.json": {
+   "bytes": 549,
+   "sha256": "5e98f979398a35003a0daf3026e7a7ad2c999dbaa8e7d60555ed414b7e5b5a19"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/traced-step-views/combat.png": {
+   "bytes": 262639,
+   "sha256": "aa752fb155847963a02fb50d6f2a0fd8bfcc45601657f5f2761ff10ae05992c3"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/traced-step-views/front.png": {
+   "bytes": 275283,
+   "sha256": "6790c139c413ad27afc6e1f15589fb1e4952343a6b928fb6fbb005fddb634e21"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/traced-step-views/rear.png": {
+   "bytes": 233504,
+   "sha256": "17dbd0ba403700900d1efab396911b7ca7a0ba79aabe15740732de14929cdf50"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/traced-step-views/side.png": {
+   "bytes": 232667,
+   "sha256": "1a84c533cfd35689eaf46ed381d55f45da411c0cc02e4a2152660e01ef96d0d3"
+  },
+  "work/actor-drafts/bestiary/kiln_thrall/traced-trial-review.json": {
+   "bytes": 311,
+   "sha256": "f872b4babda856f662ead9eb72a0a93d1d1b1ed55a7d922aac796618b3acaec7"
   },
   "work/actor-drafts/bestiary/knot_leg_magus/full-reference-mask.png": {
    "bytes": 1790434,
@@ -4202,6 +4334,22 @@
    "bytes": 217770,
    "sha256": "3318c0905e90c91f7e5b4f732ec8dc293d2cc7dbbe2df8ed3552d93e1c0846b2"
   },
+  "work/actor-drafts/bestiary/memory_carillonneur/landmark-traced-distal-torso-inset-deformation.json": {
+   "bytes": 658,
+   "sha256": "7a55f053e6433a3e50d30d4c0f8885340577469e7d0f5c380fd1422fd54a6363"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/landmark-traced-distal-torso-inset-rig.glb": {
+   "bytes": 2949904,
+   "sha256": "77e83e32b97c7a6cfaef027149de9897320b1f2edc0c3edf240275fb1327bfab"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/landmark-traced-inset-deformation.json": {
+   "bytes": 658,
+   "sha256": "efb6ed418064647bf4fbc3b48ebff893cae0bf8b2a1fc4780ac0489c26fc26d5"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/landmark-traced-inset-rig.glb": {
+   "bytes": 2949904,
+   "sha256": "ebaa5f2a91f171ac4c66171f3670235ffaa3f4336baa0c9477f3e19a4a8a882a"
+  },
   "work/actor-drafts/bestiary/memory_carillonneur/mask-draft.png": {
    "bytes": 1553329,
    "sha256": "0d69366389b70cf5adc13ccae69afe877b7bac190903843e1236c6c752949666"
@@ -4217,6 +4365,30 @@
   "work/actor-drafts/bestiary/memory_carillonneur/traced-joints.json": {
    "bytes": 1392,
    "sha256": "1288f3515b4ba196d3d355972c025c6c19958005778c7e2184ae04c4c177fbcf"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/traced-motion.json": {
+   "bytes": 543,
+   "sha256": "6fc9a8cd5207fe2bd663428dccdbf788c3745a1ac2c7db0a3a9142f54cf46996"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/traced-step-views/combat.png": {
+   "bytes": 229977,
+   "sha256": "2e43a56e50ee82a22ec19fc7b15b0f3eb1b90872b6faccfa8ea047856d7aaa06"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/traced-step-views/front.png": {
+   "bytes": 233087,
+   "sha256": "dc6c428ca24713ab46de3fea8fab3742851f2750ab80d10ae9a061f4b7f45a71"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/traced-step-views/rear.png": {
+   "bytes": 210826,
+   "sha256": "0f1ed2ab5abe135a781ada6813cd38b8ae7937a203052d51f72902f29a9f2a2d"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/traced-step-views/side.png": {
+   "bytes": 220078,
+   "sha256": "f337924ecca8625d2d4c65b224996e0ae66d9fb73017766a72db1d36d1184b02"
+  },
+  "work/actor-drafts/bestiary/memory_carillonneur/traced-trial-review.json": {
+   "bytes": 299,
+   "sha256": "064f9c494121186320b103bc765f928ddac68f59ed91e44958805d96edefa215"
   },
   "work/actor-drafts/bestiary/meridian_widow/individual-design-views/combat.png": {
    "bytes": 213665,
@@ -6182,6 +6354,22 @@
    "bytes": 223881,
    "sha256": "6ae9e80af6d3c236de3346e11aa0d2c5323ab88e7b0b490431e1e1282b447098"
   },
+  "work/actor-drafts/bestiary/slag_foreman/landmark-traced-distal-torso-inset-deformation.json": {
+   "bytes": 667,
+   "sha256": "c8228145fe29ed50d46deec251fbf78ea8aa846ac567f73d834005806202a815"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/landmark-traced-distal-torso-inset-rig.glb": {
+   "bytes": 4909708,
+   "sha256": "1ea599350f346bec9187aa88c30013f14b718c445472bebbffb2fa850d91d841"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/landmark-traced-inset-deformation.json": {
+   "bytes": 663,
+   "sha256": "b499f9f0c7a8cca4763af1b85eb46ad7fc81bf82246e89dc6968cbda5176ccea"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/landmark-traced-inset-rig.glb": {
+   "bytes": 4909708,
+   "sha256": "235b32fa5e6f48fda35885f0f93e1f20f80ccffbcb25e01e2cb1e7f7aca8015a"
+  },
   "work/actor-drafts/bestiary/slag_foreman/mask-draft.png": {
    "bytes": 2393580,
    "sha256": "efcda67675df9b37ced000c6f165059ff591d3d1c19d11439c0a451d0f9cb6d7"
@@ -6197,6 +6385,30 @@
   "work/actor-drafts/bestiary/slag_foreman/traced-joints.json": {
    "bytes": 1404,
    "sha256": "cf6cf07e26479069f9db385d97ab9a4550309fd20fc5f623a7f31e4088d2e974"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/traced-motion.json": {
+   "bytes": 548,
+   "sha256": "11bbd244bc525ea0cef74f660a5b8b1bd9c2bce6ca28ec7c1fabbc07c1910f27"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/traced-step-views/combat.png": {
+   "bytes": 275371,
+   "sha256": "ab1639df1223fd27cfeb9adb253c6b2049e348e8903fb50bcc9572c7a2a3112f"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/traced-step-views/front.png": {
+   "bytes": 294002,
+   "sha256": "0cb1c0187928aa31c9d9f5c0ada431f714b27cf5be7f4fe840b34a2841326b22"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/traced-step-views/rear.png": {
+   "bytes": 257198,
+   "sha256": "a7025d4ad590c87e6d382dfb600cd0395838759b4668a4999a94824055baab7a"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/traced-step-views/side.png": {
+   "bytes": 238748,
+   "sha256": "de90e5ab5091c30e52eca8bbcfae84c17afeef9797cc5be0d32cb31c61ee95ec"
+  },
+  "work/actor-drafts/bestiary/slag_foreman/traced-trial-review.json": {
+   "bytes": 299,
+   "sha256": "eb4727334e205ceacb6900963f0c2c021edb1d3e16a8b8c4a8ba06593c3ff8b4"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/combat.png": {
    "bytes": 231487,
@@ -6750,6 +6962,22 @@
    "bytes": 265829,
    "sha256": "08622e6d480fdd81a4df77315240aab5361f666dbaf95debc8cad8a6cea4162a"
   },
+  "work/actor-drafts/bestiary/trench_waif/landmark-traced-distal-torso-inset-deformation.json": {
+   "bytes": 667,
+   "sha256": "3dab5a1bf673b6e9c12cc015d85e65eeb40b1bb9ac4d9fbd39dc860fa68dba7d"
+  },
+  "work/actor-drafts/bestiary/trench_waif/landmark-traced-distal-torso-inset-rig.glb": {
+   "bytes": 6862312,
+   "sha256": "fc205153de5602e60f92c80ae15e2a4803e4c173f70e61b9cdd71f5c4d0d8c71"
+  },
+  "work/actor-drafts/bestiary/trench_waif/landmark-traced-inset-deformation.json": {
+   "bytes": 665,
+   "sha256": "0d6ba04488566660c45150af688e1056465f462e5840fe470af0115673527f87"
+  },
+  "work/actor-drafts/bestiary/trench_waif/landmark-traced-inset-rig.glb": {
+   "bytes": 6862312,
+   "sha256": "b9ae2c00f9f8a4362f3e6c5681ac5da1fe4ce56d73e13f7d23d9b01a72d4b11b"
+  },
   "work/actor-drafts/bestiary/trench_waif/mesh.glb": {
    "bytes": 1609420,
    "sha256": "2a6a0b4b4878f7d8c8ae61bbb17cb1a42165e4a3c90a86adb6fd6ca12557bb0d"
@@ -6761,6 +6989,14 @@
   "work/actor-drafts/bestiary/trench_waif/traced-joints.json": {
    "bytes": 1407,
    "sha256": "d593d53b1aafc0ca803c8f8808a9d69098d05ce504c6bc7cd9340b7edc965fd4"
+  },
+  "work/actor-drafts/bestiary/trench_waif/traced-motion.json": {
+   "bytes": 547,
+   "sha256": "fdfb950cc41b8615091091f1b84540b535c7b9456484c47180e5876b9d3e67c5"
+  },
+  "work/actor-drafts/bestiary/trench_waif/traced-trial-review.json": {
+   "bytes": 313,
+   "sha256": "c171312c0dfb2f3939c3f03c3fea732d2f18824362f1d4d699efa9905a1c1f8c"
   },
   "work/actor-drafts/bestiary/trench_waif/views/combat.png": {
    "bytes": 291375,
@@ -16873,6 +17109,10 @@
   "work/audit-dark-creature-masks.py": {
    "bytes": 1231,
    "sha256": "39439565b1665fa92a51434ebcfbb8834069f8a773ef6ff487aee794ce4756bf"
+  },
+  "work/audit-roster-silhouettes.py": {
+   "bytes": 2164,
+   "sha256": "0c392c3eca56f8010300116831fc18036245938173d404a46e046a6a84179f3f"
   },
   "work/bake-actor-concept.py": {
    "bytes": 4383,
