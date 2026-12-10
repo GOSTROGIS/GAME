@@ -13,7 +13,7 @@ const base = manifest.base;
 const uniqueCast = new Set([...CHARACTERS,...EXPANSION_CHARACTERS].map(x=>x.id));
 const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:uniqueCast.size-CHARACTERS.length,creatures:BESTIARY.length,families:ENEMY_FAMILIES.length};
 for (const [key,value] of Object.entries(expected)) if(manifest[key]!==value) throw Error(`${key}: expected ${value}, found ${manifest[key]}`);
-const paths = ['index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...BESTIARY.map(x=>`bestiary/forms/${x.id}/index.html`),...ENEMY_FAMILIES.map(x=>`bestiary/families/${x.id}/index.html`)];
+const paths = ['index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...BESTIARY.map(x=>`bestiary/forms/${x.id}/index.html`),...ENEMY_FAMILIES.map(x=>`bestiary/families/${x.id}/index.html`)];
 let links=0;
 for(const path of paths){
   const html=await readFile(resolve(out,path),'utf8');

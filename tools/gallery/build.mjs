@@ -2,6 +2,7 @@ import { readFile, writeFile, mkdir, copyFile, stat } from 'node:fs/promises';
 import { resolve, dirname, extname } from 'node:path';
 import { createHash } from 'node:crypto';
 import sharp from 'sharp';
+import { loadModelCatalog, publishModelCatalog } from './model-catalog.mjs';
 import { ORIGINS } from '../../src/data/character.js';
 import { CHARACTERS, FACTIONS, CHARACTER_RELATIONSHIPS } from '../../src/data/characters.js';
 import { QUESTS } from '../../src/data/quests.js';
@@ -19,6 +20,7 @@ const characterArt = byId(art.namedCharacters);
 const creatureArt = byId(art.individualBestiaryForms);
 const familyArt = byId(art.bestiaryFamilies);
 const families = byId(ENEMY_FAMILIES);
+const modelCatalog = await loadModelCatalog(root);
 const cast = [...CHARACTERS, ...EXPANSION_CHARACTERS.filter(x => !CHARACTERS.some(y => y.id === x.id))];
 const factions = [...FACTIONS, ...COSMIC_FACTIONS.filter(x => !FACTIONS.some(y => y.id === x.id))];
 if (ORIGINS.length !== 8 || CHARACTERS.length !== 42 || BESTIARY.length !== 178 || ENEMY_FAMILIES.length !== 21) throw Error('Canonical roster counts changed; review gallery coverage');
@@ -45,7 +47,7 @@ async function image(source, required = false) {
   return images.get(source);
 }
 const picture = (src, alt, lazy=true) => src ? `<img src="${e(src)}" alt="${e(alt)}" ${lazy?'loading="lazy"':''} width="1000">` : `<div class="art-absent" role="img" aria-label="No accepted portrait available">Portrait pending</div>`;
-const shell = (title, body, active='', description='An illustrated archive of The Hollow March') => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a0d10"><meta name="description" content="${e(description)}"><title>${e(title)} · The Hollow March</title><link rel="stylesheet" href="${link('site.css')}"><script src="${link('site.js')}" defer></script></head><body><header class="top"><div class="shell"><a class="brand" href="${base}">THE HOLLOW MARCH</a><nav class="nav" aria-label="Main navigation">${[['characters/','Characters'],['bestiary/','Bestiary'],['storyboard/','Storyboard'],['factions/','Factions']].map(([p,n])=>`<a href="${link(p)}" ${active===n?'aria-current="page"':''}>${n}</a>`).join('')}</nav></div></header><main>${body}</main><footer class="footer"><div class="shell">The Hollow March · An original world in production. Concept art and prototype renders are labeled by maturity. <a href="https://github.com/GOSTROGIS/GAME">Source repository</a></div></footer></body></html>`;
+const shell = (title, body, active='', description='An illustrated archive of The Hollow March') => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a0d10"><meta name="description" content="${e(description)}"><title>${e(title)} · The Hollow March</title><link rel="stylesheet" href="${link('site.css')}"><script src="${link('site.js')}" defer></script></head><body><header class="top"><div class="shell"><a class="brand" href="${base}">THE HOLLOW MARCH</a><nav class="nav" aria-label="Main navigation">${[['characters/','Characters'],['bestiary/','Bestiary'],['storyboard/','Storyboard'],['factions/','Factions'],['models/','3D models']].map(([p,n])=>`<a href="${link(p)}" ${active===n?'aria-current="page"':''}>${n}</a>`).join('')}</nav></div></header><main>${body}</main><footer class="footer"><div class="shell">The Hollow March · An original world in production. Concept art and prototype renders are labeled by maturity. <a href="https://github.com/GOSTROGIS/GAME">Source repository</a></div></footer></body></html>`;
 const card = ({name, path, img, sub, group, search}) => `<a class="card" data-card data-group="${e(group||'all')}" data-search="${e((search||name+' '+sub).toLocaleLowerCase())}" href="${link(path)}">${picture(img,name)}<div class="card-body"><span class="eyebrow">${e(group||'Archive')}</span><h3>${e(name)}</h3><p>${e(sub||'')}</p></div></a>`;
 const tools = (groups=[]) => `<div class="tools"><label><span class="sr-only">Search</span><input data-search type="search" placeholder="Search the archive…" aria-label="Search entries"></label>${groups.length?`<select data-filter aria-label="Filter entries"><option value="all">All</option>${groups.map(x=>`<option value="${e(x)}">${e(x)}</option>`).join('')}</select>`:''}<span data-result-count aria-live="polite"></span></div>`;
 const section = (heading, content, intro='') => `<section class="section shell"><div class="section-head"><div><span class="eyebrow">The archive</span><h2>${e(heading)}</h2></div>${intro?`<p>${e(intro)}</p>`:''}</div>${content}</section>`;
@@ -54,19 +56,21 @@ const profile = (name, subtitle, img, body, meta) => `<div class="shell profile"
 
 await mkdir(out,{recursive:true});
 await Promise.all(['site.css','site.js'].map(x=>copyFile(resolve(root,'site',x),resolve(out,x))));
+const modelLink = key => '<p><a href="'+link('models/?entry='+encodeURIComponent(key))+'">Open 3D model study →</a></p>';
 const originCards=[];
 for(const item of ORIGINS){
   const a=originArt.get(item.id); if(!a) throw Error(`Origin missing in art index: ${item.id}`);
   const img=await image(a.conceptMaster,true);
   const path=`characters/origins/${item.id}/`;
   originCards.push(card({name:item.label,path,img,sub:item.epithet,group:'Origin'}));
-  await file(path+'index.html',shell(item.label,profile(item.label,item.epithet,img,para(item.lore)+facts([['Starting weapon',item.equipment?.weapon?.join(', ')],['Origin','Playable']]),'Approved concept art · not a 3D production model'),'Characters',item.lore));
+  await file(path+'index.html',shell(item.label,profile(item.label,item.epithet,img,para(item.lore)+modelLink('origins/'+item.id)+facts([['Starting weapon',item.equipment?.weapon?.join(', ')],['Origin','Playable']]),'Approved concept art · not a 3D production model'),'Characters',item.lore));
 }
 const castCards=[];
 for(const item of cast){
   const a=characterArt.get(item.id);
   const source=a?.conceptMaster || item.pipeline?.conceptMaster;
-  const img=await image(source,!!a);
+  const candidate=modelCatalog.actors['cast/'+item.id]?.candidatePortrait;
+  const img=candidate?link('models/portraits/cast-'+item.id+'.webp'):await image(source,!!a);
   const faction=factions.find(x=>x.id===item.factionId)?.name || item.factionId || 'Unaffiliated';
   const group=a?'Named cast':'Expanded cast';
   const path=`characters/cast/${item.id}/`;
@@ -74,7 +78,7 @@ for(const item of cast){
   const connections=CHARACTER_RELATIONSHIPS.filter(x=>x.sourceId===item.id||x.targetId===item.id).map(x=>{const other=cast.find(c=>c.id===(x.sourceId===item.id?x.targetId:x.sourceId));return other?`<li><a href="${link(`characters/cast/${other.id}/`)}">${e(other.name)}</a> · ${e(x.summary)}</li>`:''}).join('');
   const open=para(item.desire||item.motivations?.[0])+facts([['Faction',faction],['Role',item.role],['Region',item.region||item.regionId],['Epithet',item.epithet]])+(connections?`<h2>Connections</h2><ul>${connections}</ul>`:'');
   const hidden=para(item.secret||item.secrets?.join(' '))+para(item.contradiction)+para(item.fear)+list(item.questArcs?.map(x=>x.title));
-  await file(path+'index.html',shell(item.name,profile(item.name,item.role||item.epithet||faction,img,open+detail('Character log',hidden),img?'Accepted concept art · not a 3D production model':'Portrait pending'),'Characters',item.role||item.epithet||''));
+  await file(path+'index.html',shell(item.name,profile(item.name,item.role||item.epithet||faction,img,open+modelLink('cast/'+item.id)+detail('Character log',hidden),candidate?'Expansion character concept study':img?'Accepted concept art · not a 3D production model':'Portrait pending'),'Characters',item.role||item.epithet||''));
 }
 const familyCards=[];
 const familyImages=new Map();
@@ -93,7 +97,7 @@ for(const item of BESTIARY){
   const family=families.get(item.familyId);
   const path=`bestiary/forms/${item.id}/`;
   creatureCards.push(card({name:item.name,path,img,sub:`${family?.name||item.familyId} · ${item.rank}`,group:item.rank,search:`${item.name} ${family?.name||''} ${item.rank} ${(item.regions||[]).join(' ')}`}));
-  const body=para(item.lore)+facts([['Family',family?.name],['Rank',item.rank],['Habitats',item.regions?.join(', ')],['Combat role',item.combatRole]])+`<p><a href="${link(`bestiary/families/${item.familyId}/`)}">Explore the ${e(family?.name||'family')} family →</a></p>`+detail('Encounter notes',`<h3>Moves</h3>${list(item.moves?.map(x=>`${x.name}: ${x.counterplay}`))}`);
+  const body=para(item.lore)+modelLink('bestiary/'+item.id)+facts([['Family',family?.name],['Rank',item.rank],['Habitats',item.regions?.join(', ')],['Combat role',item.combatRole]])+`<p><a href="${link(`bestiary/families/${item.familyId}/`)}">Explore the ${e(family?.name||'family')} family →</a></p>`+detail('Encounter notes',`<h3>Moves</h3>${list(item.moves?.map(x=>`${x.name}: ${x.counterplay}`))}`);
   await file(path+'index.html',shell(item.name,profile(item.name,`${family?.name||'Unknown family'} · ${item.rank}`,img,body,a.conceptMaster?'Individual concept master · not a 3D production model':'Family plate used as fallback'),'Bestiary',item.lore));
 }
 const scenePaths=[['hearthmere','Hearthmere'],['hollow-abbey','Hollow Abbey'],['gloamharbor','Gloamharbor']];
@@ -107,6 +111,12 @@ const questList=xs=>`<ol class="timeline">${xs.map(q=>`<li><span class="eyebrow"
 await file('storyboard/index.html',shell('Storyboard',`<section class="hero"><div class="shell"><span class="eyebrow">The story so far</span><h1>Storyboard</h1><p class="lead">${e(WORLD_PREMISE.publicTruth)}</p></div></section>`+section('The opening chapters',questList(QUESTS))+section('The returning light · spoilers',detail('Reveal the expansion storyboard',`<p>${e(WORLD_PREMISE.hiddenTruth)}</p>${questList(EXPANSION_QUESTS)}`)),'Storyboard'));
 await file('factions/index.html',shell('Factions',`<section class="hero"><div class="shell"><span class="eyebrow">Allegiances and tensions</span><h1>Factions</h1></div></section>`+section('Powers of the Reach',factions.map(f=>`<article class="spoiler"><h2>${e(f.name)}</h2>${para(f.ethos||f.publicDoctrine)}${para(f.publicGoal||f.indispensableTruth)}${detail('Hidden conflict',para(f.hiddenConflict||f.unforgivableMethod))}<p>${cast.filter(x=>x.factionId===f.id).map(x=>`<a class="tag" href="${link(`characters/cast/${x.id}/`)}">${e(x.name)}</a>`).join('')}</p></article>`).join('')),'Factions'));
 await file('404.html',shell('Page not found',`<section class="section shell"><h1>Road lost</h1><p>The road no longer leads here. <a href="${base}">Return to the archive</a>.</p></section>`));
+const namedCastIds=new Set(CHARACTERS.map(item=>item.id));
+await publishModelCatalog({root,out,base,catalog:modelCatalog,link,e,file,shell,entries:[
+  ...ORIGINS.map(x=>({key:'origins/'+x.id,name:x.label,profile:'characters/origins/'+x.id+'/',spoiler:false})),
+  ...cast.map(x=>({key:'cast/'+x.id,name:x.name,profile:'characters/cast/'+x.id+'/',spoiler:!namedCastIds.has(x.id)})),
+  ...BESTIARY.map(x=>({key:'bestiary/'+x.id,name:x.name,family:x.familyId,familyName:families.get(x.familyId)?.name,profile:'bestiary/forms/'+x.id+'/',spoiler:x.rank==='boss'}))
+]});
 await file('.nojekyll','');
 await file('manifest.json',JSON.stringify({origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:cast.length-CHARACTERS.length,creatures:BESTIARY.length,families:ENEMY_FAMILIES.length,quests:allQuests.length,images:images.size,base},null,2));
 console.log(`Gallery built: ${cast.length} characters, ${BESTIARY.length} forms, ${images.size} optimized images`);
