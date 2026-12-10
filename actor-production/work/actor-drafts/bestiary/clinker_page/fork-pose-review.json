@@ -1,0 +1,27 @@
+{
+  "upper_arm.L": {
+    "forkRigidError": 6.609055790662884e-08,
+    "forkTravel": 0.25349492065362644,
+    "greaveTravel": 0.0
+  },
+  "forearm.L": {
+    "forkRigidError": 5.984795555035241e-08,
+    "forkTravel": 0.2028353079779161,
+    "greaveTravel": 0.0
+  },
+  "hand.L": {
+    "forkRigidError": 7.05911444908505e-08,
+    "forkTravel": 0.11309584617048002,
+    "greaveTravel": 0.0
+  },
+  "thigh.L": {
+    "forkRigidError": 5.6770131027659805e-08,
+    "forkTravel": 9.406704120399793e-08,
+    "greaveTravel": 0.15382661922963597
+  },
+  "shin.L": {
+    "forkRigidError": 5.6770131027659805e-08,
+    "forkTravel": 9.406704120399793e-08,
+    "greaveTravel": 0.1426362061669919
+  }
+}

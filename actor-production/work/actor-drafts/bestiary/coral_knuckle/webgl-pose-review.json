@@ -1,0 +1,13 @@
+{
+  "joint": "upper_arm.L",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 516,
+  "movedVertices": 121,
+  "peakTravelInModelDiagonals": 0.07341308147009455,
+  "changedPixels": 32015,
+  "modelPixels": 70588,
+  "animationClips": 0,
+  "model": "landmark-traced-distal-torso-inset-rig.glb",
+  "sha256": "9c18478fa315cf229ebe960979ad0a0425b904614485e0f6b4ac599100914916"
+}
