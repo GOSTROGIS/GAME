@@ -66,6 +66,20 @@ for name,a,b in parts:
     distances.append(np.linalg.norm(p-a-frac[:,None]*d,axis=1))
     groups.append(mesh.vertex_groups.new(name=name))
 distances=np.array(distances).T
+if '--surface' in sys.argv:
+    import subprocess
+    import tempfile
+    with tempfile.TemporaryDirectory(dir=folder) as scratch:
+        source=Path(scratch)/'bones.npz'
+        output=Path(scratch)/'distances.npy'
+        np.savez(source,positions=p,edges=np.array([e.vertices[:] for e in mesh.data.edges]),
+                 bones=np.array([(a,b) for _,a,b in parts]))
+        subprocess.run([str(work/'reconstruction-env/Scripts/python.exe'),
+                        str(work/'surface-bone-distances.py'),str(source),str(output)],check=True)
+        surface=np.load(output)
+        # Small detached components may have no bone sample.
+        connected=np.isfinite(surface).any(axis=1)
+        distances[connected]=np.minimum(surface[connected],3*height)
 spread=float(sys.argv[sys.argv.index('--spread')+1]) if '--spread' in sys.argv else .047
 field=(distances**2+(height*spread)**2)**-1.65
 indices=np.argsort(-field,axis=1)[:,:5]
@@ -97,6 +111,8 @@ for obj in objects:
     obj.matrix_world=mat
 mesh.modifiers.new('Skin','ARMATURE').object=rig
 variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
+if '--surface' in sys.argv:
+    variant+='-surface'
 if '--spread' in sys.argv:
     variant+='-spread-'+str(spread)
 dest=folder/(variant+'-rig.glb')
