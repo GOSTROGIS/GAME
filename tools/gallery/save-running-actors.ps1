@@ -1,6 +1,7 @@
 param(
     [Parameter(Mandatory=$true)][string]$WorkPath,
-    [Parameter(Mandatory=$true)][int[]]$WorkerIds
+    [Parameter(Mandatory=$true)][int[]]$WorkerIds,
+    [int]$PreviousSaver
 )
 $ErrorActionPreference = 'Stop'
 $workRoot = (Resolve-Path -LiteralPath $WorkPath).Path
@@ -8,6 +9,10 @@ $repo = Join-Path $workRoot 'GAME'
 $python = Join-Path $workRoot 'reconstruction-env/Scripts/python.exe'
 $snapshot = Join-Path $repo 'tools/gallery/checkpoint-actors.py'
 $lockPath = Join-Path $workRoot 'actor-checkpoint.lock'
+if ($PreviousSaver) {
+    $previous = Get-Process -Id $PreviousSaver -ErrorAction SilentlyContinue
+    if ($previous) {$previous.WaitForExit()}
+}
 $lock = [IO.File]::Open($lockPath,'OpenOrCreate','ReadWrite','None')
 try {
     $workers = @($WorkerIds | ForEach-Object {Get-Process -Id $_ -ErrorAction SilentlyContinue})
