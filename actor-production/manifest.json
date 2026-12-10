@@ -6814,6 +6814,14 @@
    "bytes": 4474028,
    "sha256": "dc06d6a844d411813ef80c11fe21b2abb1fb6bef81432c2efe63e3c4d29b85a0"
   },
+  "work/actor-drafts/cast/ader_coil_deaf_bellwright/landmark-torso-inset-deformation.json": {
+   "bytes": 662,
+   "sha256": "5f059ec89e85d36e90f011c051eb512ca42e03f4c963f8e2af8765b9eb83c686"
+  },
+  "work/actor-drafts/cast/ader_coil_deaf_bellwright/landmark-torso-inset-rig.glb": {
+   "bytes": 4474028,
+   "sha256": "ab48a5e42c73b39d99fee0789ee57a6b4e8907f30c4c83abe13e7619c67a9928"
+  },
   "work/actor-drafts/cast/ader_coil_deaf_bellwright/landmarks-review.png": {
    "bytes": 76602,
    "sha256": "714b9c6a8f7921be1c4a534ecc351fbf367853a737da17b2a2d0d0df95f89add"
@@ -6834,9 +6842,17 @@
    "bytes": 415,
    "sha256": "5437bec50320ac1412b4fe0c0f9f62f12b0bfd3357b4f66319b16362e9f9978c"
   },
+  "work/actor-drafts/cast/ader_coil_deaf_bellwright/supported-skin-draft.json": {
+   "bytes": 431,
+   "sha256": "2023f2c8feba64628a9cac79da1e11f2f321a61be506e94c8b3476e24cce3b6e"
+  },
   "work/actor-drafts/cast/ader_coil_deaf_bellwright/textured.glb": {
    "bytes": 4055500,
    "sha256": "6dae258d31ec54cb6426c8749bb65c9dde437851f93fb5f74b9d38fddb48db84"
+  },
+  "work/actor-drafts/cast/ader_coil_deaf_bellwright/torso-motion-review.json": {
+   "bytes": 547,
+   "sha256": "c4813a7994f48ece6530d1318186c8f2d26c8c982bfc8da4845cee99e75b1ded"
   },
   "work/actor-drafts/cast/ader_coil_deaf_bellwright/webgl-pose-review.json": {
    "bytes": 371,
@@ -7382,6 +7398,14 @@
    "bytes": 4136112,
    "sha256": "faf5e4bd9f006ae2e262a66c21820a2d48038dd606f83dae8946e843d50c1b97"
   },
+  "work/actor-drafts/cast/bessa_vein_weather_bailiff/landmark-torso-inset-deformation.json": {
+   "bytes": 662,
+   "sha256": "f3edc1c3dba620242d913d33c0c0fc42d23fa36f57b2b73c3a4fdf7f8de004be"
+  },
+  "work/actor-drafts/cast/bessa_vein_weather_bailiff/landmark-torso-inset-rig.glb": {
+   "bytes": 4136112,
+   "sha256": "a789d1a1650cacd5bb66bfbd6507cded3742389d8509735d1ac72faab0b50eca"
+  },
   "work/actor-drafts/cast/bessa_vein_weather_bailiff/landmarks-review.png": {
    "bytes": 62128,
    "sha256": "7cb02f9dd5bf1cbaef6db89a84f6a8894814030d398482001e6ded93b553f48a"
@@ -7402,9 +7426,17 @@
    "bytes": 414,
    "sha256": "b7f45efc7db4d80d2701e138975ac6665faceee1133abff196c2e0949b614e14"
   },
+  "work/actor-drafts/cast/bessa_vein_weather_bailiff/supported-skin-draft.json": {
+   "bytes": 430,
+   "sha256": "1dead8ad7bbfc5fb8e32781d5bf5554d3f470fe046389522198ad4c6bc9d6e6d"
+  },
   "work/actor-drafts/cast/bessa_vein_weather_bailiff/textured.glb": {
    "bytes": 3710716,
    "sha256": "a2680097a776948284fa6a8439cdbf04d41423a6abac5f88935b07152f4f9101"
+  },
+  "work/actor-drafts/cast/bessa_vein_weather_bailiff/torso-motion-review.json": {
+   "bytes": 548,
+   "sha256": "3e6ea1c9c79b6cb3afde27ff7c39a349f64d770762aa7f80471652b7fb6e7565"
   },
   "work/actor-drafts/cast/bessa_vein_weather_bailiff/webgl-pose-review.json": {
    "bytes": 371,
@@ -7974,6 +8006,14 @@
    "bytes": 4357784,
    "sha256": "56d3468924d08b5cb6275edb234b4e907781b041ba28e835e7c0853f423c873f"
   },
+  "work/actor-drafts/cast/dara_kest_heat_mourner/landmark-torso-inset-deformation.json": {
+   "bytes": 659,
+   "sha256": "4aadbc4a8fb180431458f93036a8834b4f24d5d0b986c463cfeac43af66a114b"
+  },
+  "work/actor-drafts/cast/dara_kest_heat_mourner/landmark-torso-inset-rig.glb": {
+   "bytes": 4357784,
+   "sha256": "b9d2ee0c1145a31a40db3ea9fc38e7b2f2f707b1f9b6578c96f3672386ff7e1a"
+  },
   "work/actor-drafts/cast/dara_kest_heat_mourner/landmarks-review.png": {
    "bytes": 70761,
    "sha256": "df4633629b544477e97dacc0f90920f1ba9ffd487b0d9816b073fed7d3800184"
@@ -7994,9 +8034,17 @@
    "bytes": 405,
    "sha256": "1669707919beb1fad6297281cfd02577bcd2cdc3be8b76d9673fc51435d0443b"
   },
+  "work/actor-drafts/cast/dara_kest_heat_mourner/supported-skin-draft.json": {
+   "bytes": 424,
+   "sha256": "c846adf48a256cf3d8965e1f7c910b962aa28f6c2f5d5a268c0446ed56e1f0b5"
+  },
   "work/actor-drafts/cast/dara_kest_heat_mourner/textured.glb": {
    "bytes": 3932544,
    "sha256": "ad5f30e9397ced6a1af6333ae246d90ab5378b8961827ca079f3d569e89895fa"
+  },
+  "work/actor-drafts/cast/dara_kest_heat_mourner/torso-motion-review.json": {
+   "bytes": 545,
+   "sha256": "747c52037422599720777d79a6287796f756dbc4a47ab95eedc63b2a32f5016b"
   },
   "work/actor-drafts/cast/dara_kest_heat_mourner/webgl-pose-review.json": {
    "bytes": 364,
@@ -8154,6 +8202,14 @@
    "bytes": 3131544,
    "sha256": "7e4391a30afe5ab6db6722df74a33577729b1553cf719e35d06b8f1cde65ab1d"
   },
+  "work/actor-drafts/cast/della_quorum_unseated_cost/landmark-torso-inset-deformation.json": {
+   "bytes": 657,
+   "sha256": "654d198c4f572e1c698f4616270e1430769ebc82440e553485113dcc70fd5eb2"
+  },
+  "work/actor-drafts/cast/della_quorum_unseated_cost/landmark-torso-inset-rig.glb": {
+   "bytes": 3131544,
+   "sha256": "a4b61f6a2a06ffc811efd150ea0eae7ba65b59228bc3097ab64fbb95f2268a93"
+  },
   "work/actor-drafts/cast/della_quorum_unseated_cost/landmarks-review.png": {
    "bytes": 44894,
    "sha256": "0308dbfe20c748f955e915477846a9abc1ba0371394154d07fd18558dbd53d59"
@@ -8174,9 +8230,17 @@
    "bytes": 404,
    "sha256": "c9687912b25ce4db4bb9edd7c628de2397a8e8cef35f54bc9cdf32f11eb4f205"
   },
+  "work/actor-drafts/cast/della_quorum_unseated_cost/supported-skin-draft.json": {
+   "bytes": 423,
+   "sha256": "e2c209e423817512fb2e06af322e07646a5d4af896e98b595daf2a447d4477a5"
+  },
   "work/actor-drafts/cast/della_quorum_unseated_cost/textured.glb": {
    "bytes": 2887400,
    "sha256": "1d3100c67a10fc76be663a8d1a52d2186324cdc26a573b067391ae8b5080fab1"
+  },
+  "work/actor-drafts/cast/della_quorum_unseated_cost/torso-motion-review.json": {
+   "bytes": 546,
+   "sha256": "a98aa2d1267882c5b1115dcfb1289f5b69b307ef0daddf3561d4d65e36cdc31b"
   },
   "work/actor-drafts/cast/della_quorum_unseated_cost/webgl-pose-review.json": {
    "bytes": 365,
@@ -8361,6 +8425,14 @@
   "work/actor-drafts/cast/elian_brine_mirror_husband/landmark-surface-rig.glb": {
    "bytes": 5188356,
    "sha256": "fcfa5f4ab6d094e8c0e7fa93478053bb8e5178b2d5198f7ee3abcabc973710fd"
+  },
+  "work/actor-drafts/cast/elian_brine_mirror_husband/landmark-torso-inset-deformation.json": {
+   "bytes": 659,
+   "sha256": "54303847e745e5a2d0edc0d8cd5dd30507b5f9506fdec5e053f740ff34cb6208"
+  },
+  "work/actor-drafts/cast/elian_brine_mirror_husband/landmark-torso-inset-rig.glb": {
+   "bytes": 5188356,
+   "sha256": "212fc27161cb65f2bbc1bf59359497a3bd21c38732287e2017a2621d4a5fd665"
   },
   "work/actor-drafts/cast/elian_brine_mirror_husband/landmarks-review.png": {
    "bytes": 91697,
@@ -8826,6 +8898,14 @@
    "bytes": 3247596,
    "sha256": "cceff16c050309de76ba547b8f47ad6bd2578eb6df4e0acab02bdbdf4e9f4283"
   },
+  "work/actor-drafts/cast/gannet_triune_veto_clerk/landmark-torso-inset-deformation.json": {
+   "bytes": 660,
+   "sha256": "4bbae8ad4ab1e9f0b7085e5316a4e78b3a9e2864f2156872f25ff9bd987e3a40"
+  },
+  "work/actor-drafts/cast/gannet_triune_veto_clerk/landmark-torso-inset-rig.glb": {
+   "bytes": 3247596,
+   "sha256": "072579645df2da747d79d1be2253c80eca4422d5244b2db2429d9194a5afbe20"
+  },
   "work/actor-drafts/cast/gannet_triune_veto_clerk/landmarks-review.png": {
    "bytes": 47581,
    "sha256": "bf8664a9f020b3e0e3095ab4f9314f1dfb878e4b5c549e0981807e5d02a5316c"
@@ -8846,9 +8926,17 @@
    "bytes": 406,
    "sha256": "b2882c37c1efed6849fa10ffe1d3cc790f8102127ddfe86089d4f23dc07b3a36"
   },
+  "work/actor-drafts/cast/gannet_triune_veto_clerk/supported-skin-draft.json": {
+   "bytes": 424,
+   "sha256": "ed4c9f0420549ef43524888eb7a30c535876bf55e25e009d281a1c4e9cb5dc25"
+  },
   "work/actor-drafts/cast/gannet_triune_veto_clerk/textured.glb": {
    "bytes": 2957980,
    "sha256": "6589571c9ea6f3351682a5b196d7efacd5ba6f19f4432ed5cb3272f04ae9e405"
+  },
+  "work/actor-drafts/cast/gannet_triune_veto_clerk/torso-motion-review.json": {
+   "bytes": 550,
+   "sha256": "3c206e1e3f5db336c0e3539320b57f4f30d74944551d16181b2fe2e82b60c4f4"
   },
   "work/actor-drafts/cast/gannet_triune_veto_clerk/webgl-pose-review.json": {
    "bytes": 364,
@@ -9250,6 +9338,14 @@
    "bytes": 4608444,
    "sha256": "72ccce2605f52282bc61a179e3cde635861259d022b247abb6701be432e6d02d"
   },
+  "work/actor-drafts/cast/iro_pennant_without_wind/landmark-torso-inset-deformation.json": {
+   "bytes": 648,
+   "sha256": "7fdc9d6512a2e061d2e3af7ea04a1120e8b1229adcc0017b751a9fbab02137db"
+  },
+  "work/actor-drafts/cast/iro_pennant_without_wind/landmark-torso-inset-rig.glb": {
+   "bytes": 4608444,
+   "sha256": "ced46dd7912c89dc0b4f736cf4b17609f2769d74d41022e950e1a9da304d63b0"
+  },
   "work/actor-drafts/cast/iro_pennant_without_wind/landmarks-review.png": {
    "bytes": 77844,
    "sha256": "9b96e55466d744b532ad22e3af19434399bffdd2ca4c9540eae15d3921f3dc33"
@@ -9270,9 +9366,17 @@
    "bytes": 406,
    "sha256": "4100c04440ead7549e72aea59274f60b270613d76d7a26edd2a1fe383dbe2e6c"
   },
+  "work/actor-drafts/cast/iro_pennant_without_wind/supported-skin-draft.json": {
+   "bytes": 425,
+   "sha256": "3f27193a0df3414f712c52b3aa47e9582044968d3e91b22c1008abdf6d2adb26"
+  },
   "work/actor-drafts/cast/iro_pennant_without_wind/textured.glb": {
    "bytes": 4132852,
    "sha256": "e79ab614ed511bdbe1061a7b909222e966dd9977944d5c7e16c9b570a8973b0b"
+  },
+  "work/actor-drafts/cast/iro_pennant_without_wind/torso-motion-review.json": {
+   "bytes": 548,
+   "sha256": "676ae9d7b618b511a5da976d822f2a7f2dd5daa7613449a003c5150259ae319a"
   },
   "work/actor-drafts/cast/iro_pennant_without_wind/webgl-pose-review.json": {
    "bytes": 365,
@@ -9350,6 +9454,14 @@
    "bytes": 2983356,
    "sha256": "490b54fe844c8c9b40e34b8fa106cef9fbb5f68e6a07ff9f6736f56b5d521176"
   },
+  "work/actor-drafts/cast/jorem_mortality_bearer/landmark-torso-inset-deformation.json": {
+   "bytes": 653,
+   "sha256": "0d4262faf7f87aad4ab0c6df6ff08b6d4da351123131c73652369aab81316bd2"
+  },
+  "work/actor-drafts/cast/jorem_mortality_bearer/landmark-torso-inset-rig.glb": {
+   "bytes": 2983356,
+   "sha256": "956a4fb8cdfdd9a528a092a8f2dfbdeac52f3c422c0368bb54f9fc09c7b950ec"
+  },
   "work/actor-drafts/cast/jorem_mortality_bearer/landmarks-review.png": {
    "bytes": 42318,
    "sha256": "832520e7a854f6ee571b21621aadc3b4071a3cfa68888445e87360fb8bd8498b"
@@ -9370,9 +9482,17 @@
    "bytes": 404,
    "sha256": "74c988640d8ed96248685b16512ddda0f25c3e7d71f14daf684ec81314fdac5d"
   },
+  "work/actor-drafts/cast/jorem_mortality_bearer/supported-skin-draft.json": {
+   "bytes": 423,
+   "sha256": "b5e201c36cad70e56245df9f7cf0ca424a1918a76669485293c2bda0de9eb16c"
+  },
   "work/actor-drafts/cast/jorem_mortality_bearer/textured.glb": {
    "bytes": 2722932,
    "sha256": "1fd0ad95302dfc98f1d453330ed7ea275c1a442d9001fba57f4ab37e59cf1aeb"
+  },
+  "work/actor-drafts/cast/jorem_mortality_bearer/torso-motion-review.json": {
+   "bytes": 545,
+   "sha256": "88876752a433b74be0e3ce0f215a7460f3a6cbb9a4c7e12f5763d080a7d4b382"
   },
   "work/actor-drafts/cast/jorem_mortality_bearer/webgl-pose-review.json": {
    "bytes": 364,
@@ -10078,6 +10198,14 @@
    "bytes": 5136936,
    "sha256": "4d36463fa3f9d32e4beefee55f954d1fe8b791eb326b8a38de9f49958d8a2221"
   },
+  "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/landmark-torso-inset-deformation.json": {
+   "bytes": 663,
+   "sha256": "2e0157311fa516ff1452135a1a355137f257fa2d3bfbf12c7b3dd7dd4d0640fc"
+  },
+  "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/landmark-torso-inset-rig.glb": {
+   "bytes": 5136936,
+   "sha256": "6aeb3851f7cdc4fbede77bea84eec347903e48c0c634883af0de7ef6d4188f08"
+  },
   "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/landmarks-review.png": {
    "bytes": 81151,
    "sha256": "65afcf2b0e1908d835a7574583cf55897066b3c2d455b11997db3d58fb983cc6"
@@ -10098,9 +10226,17 @@
    "bytes": 415,
    "sha256": "180eb9a78e3cb9239aabef30c0fb5ee76beb5c9ff5e9c33be6d2035348004f0a"
   },
+  "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/supported-skin-draft.json": {
+   "bytes": 433,
+   "sha256": "bf92090c8763e986886ad764ed30ec3dd744db2779ab4f4049f7f7ab6ce7edf9"
+  },
   "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/textured.glb": {
    "bytes": 4539156,
    "sha256": "21f18a34f6e998936af12b693b76949769f11cf49a82b4250c0fb5455cf1747e"
+  },
+  "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/torso-motion-review.json": {
+   "bytes": 545,
+   "sha256": "8798104458d0b9250d8f7de99519b3a6c206bb6b440848f01477a2cf323f14ed"
   },
   "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/webgl-pose-review.json": {
    "bytes": 372,
@@ -10250,6 +10386,14 @@
    "bytes": 4679580,
    "sha256": "f14f2d82ae6476c34436dfe6ffa9b51e53e656b270636b058d7351fa01d7b726"
   },
+  "work/actor-drafts/cast/meret_spall_night_engineer/landmark-torso-inset-deformation.json": {
+   "bytes": 661,
+   "sha256": "a0a02536f9bfb153f34129bbbfbc597167d857cf6adb7b00925e8ddac416f200"
+  },
+  "work/actor-drafts/cast/meret_spall_night_engineer/landmark-torso-inset-rig.glb": {
+   "bytes": 4679580,
+   "sha256": "c4301ec1773ef003fe11d8f55a3e4a44c596c0bbb798df67fabc672acb88916c"
+  },
   "work/actor-drafts/cast/meret_spall_night_engineer/landmarks-review.png": {
    "bytes": 67755,
    "sha256": "3fd55bfbc56ece54c7603d23fe2b23d11156bb988a63a803d26a91274687a212"
@@ -10270,9 +10414,17 @@
    "bytes": 415,
    "sha256": "e266d9ed335dfc324ad9e5446d3e04d17b8949f01a1b15eeee0ca6997bf8aff2"
   },
+  "work/actor-drafts/cast/meret_spall_night_engineer/supported-skin-draft.json": {
+   "bytes": 433,
+   "sha256": "a9b4d44de78873c3f51b9710c9470a56d922f1cccd043cbe3344c92c90de9adc"
+  },
   "work/actor-drafts/cast/meret_spall_night_engineer/textured.glb": {
    "bytes": 4159520,
    "sha256": "4287dbef44a88aedd3d7bbdb12614ad9682ae437f7b8ada803808dc1fc375094"
+  },
+  "work/actor-drafts/cast/meret_spall_night_engineer/torso-motion-review.json": {
+   "bytes": 545,
+   "sha256": "6d91b3c7bb35db041b5de1a93c4f9ead5a6008e59aa2aff4e02357b5f214fb82"
   },
   "work/actor-drafts/cast/meret_spall_night_engineer/webgl-pose-review.json": {
    "bytes": 372,
@@ -10614,6 +10766,14 @@
    "bytes": 4539692,
    "sha256": "79b41877245ab9c3225200a5e005aa529813d07f63297c4620c434e08cd7ac63"
   },
+  "work/actor-drafts/cast/moth_winn_surname_ferryman/landmark-torso-inset-deformation.json": {
+   "bytes": 660,
+   "sha256": "d088cf31ed0fa55d44e8915cdc0845fb201c41ed6e3412e567bec3b1778049ac"
+  },
+  "work/actor-drafts/cast/moth_winn_surname_ferryman/landmark-torso-inset-rig.glb": {
+   "bytes": 4539692,
+   "sha256": "6c8bb45382192e9f93077186e288389f782b23ac325ca0325e074d34a6d53cc7"
+  },
   "work/actor-drafts/cast/moth_winn_surname_ferryman/landmarks-review.png": {
    "bytes": 75395,
    "sha256": "4a25e1fa067ca5c51331264a0e27bda5d30d323642935c77e68f7e59f80f9e73"
@@ -10634,9 +10794,17 @@
    "bytes": 415,
    "sha256": "e8f1d5f6c59910f7dc554472512014918670ee3e8521cdf108e0453a18812726"
   },
+  "work/actor-drafts/cast/moth_winn_surname_ferryman/supported-skin-draft.json": {
+   "bytes": 433,
+   "sha256": "eed1234e45a4388d51427a3521842882ed1ea6b583b1f4ef2dd5dbed17ca63d5"
+  },
   "work/actor-drafts/cast/moth_winn_surname_ferryman/textured.glb": {
    "bytes": 4055324,
    "sha256": "bfd28f34140390818d25a3e9385ebfcdf079caa624cc7ce970f1e465092bb083"
+  },
+  "work/actor-drafts/cast/moth_winn_surname_ferryman/torso-motion-review.json": {
+   "bytes": 547,
+   "sha256": "75b2643a3fb662df34d1febab810207ae51575936b01b33ad5a8961955b4eb3c"
   },
   "work/actor-drafts/cast/moth_winn_surname_ferryman/webgl-pose-review.json": {
    "bytes": 372,
@@ -10790,6 +10958,14 @@
    "bytes": 4152600,
    "sha256": "d3dee24af71f78f1fd8dc829d736c3db3ffbe8853564946b012d99623955923b"
   },
+  "work/actor-drafts/cast/nell_orrery_minute_widow/landmark-torso-inset-deformation.json": {
+   "bytes": 662,
+   "sha256": "3b57e84d4b0ffce3ba60536e8025fa979a04259c0f9f3edb3692aa2fc98f710e"
+  },
+  "work/actor-drafts/cast/nell_orrery_minute_widow/landmark-torso-inset-rig.glb": {
+   "bytes": 4152600,
+   "sha256": "263fb3c5034f14fef388c9b33b4bb058058c8bde48b0ea8d0d3d8257eb8e7b0c"
+  },
   "work/actor-drafts/cast/nell_orrery_minute_widow/landmarks-review.png": {
    "bytes": 67084,
    "sha256": "9d27d4406f4204b754ec0ea81396127726fb88c59c27a094c1cd0198b251b501"
@@ -10810,9 +10986,17 @@
    "bytes": 416,
    "sha256": "6ac3a7d33bf8aa15ca80b08100299e41583d48c22660f7bced32c87f4b6bc407"
   },
+  "work/actor-drafts/cast/nell_orrery_minute_widow/supported-skin-draft.json": {
+   "bytes": 433,
+   "sha256": "de9373cb9c0ae37c5b4bb54c50ef2ebb3c1fc7e25e3f19f0ea8732768dba6a1f"
+  },
   "work/actor-drafts/cast/nell_orrery_minute_widow/textured.glb": {
    "bytes": 3755628,
    "sha256": "a36d44133e71c83fa45011f4341b5bf617ff5f6948050f2bd8ac7e354042c055"
+  },
+  "work/actor-drafts/cast/nell_orrery_minute_widow/torso-motion-review.json": {
+   "bytes": 547,
+   "sha256": "64339590bc5d74ddd608bfaa194233ceddbf4eb7cec71e671f651932908749fb"
   },
   "work/actor-drafts/cast/nell_orrery_minute_widow/webgl-pose-review.json": {
    "bytes": 372,
@@ -11486,6 +11670,14 @@
    "bytes": 3629364,
    "sha256": "8754ee63fdc396c19dacabb2f3692da5b74048322f103467a5e15c24fd6c72d9"
   },
+  "work/actor-drafts/cast/orra_rain_in_ribs/landmark-torso-inset-deformation.json": {
+   "bytes": 659,
+   "sha256": "27e77d07d474fa165ce8fbe9b1ac39aebf220db5665ad36ec67973bc9d4c6da8"
+  },
+  "work/actor-drafts/cast/orra_rain_in_ribs/landmark-torso-inset-rig.glb": {
+   "bytes": 3629364,
+   "sha256": "102a637852be0c19258df9dac81af4d17b7ea54b973c39d799d728a37899f1f1"
+  },
   "work/actor-drafts/cast/orra_rain_in_ribs/landmarks-review.png": {
    "bytes": 48912,
    "sha256": "144db59178c8c60c3aa58a789ff28485067bfb81308b265dfb421b1091031223"
@@ -11506,9 +11698,17 @@
    "bytes": 406,
    "sha256": "c6072598b847d98799a0633230fd63c6d54ed72fb10a473e5462081552ead883"
   },
+  "work/actor-drafts/cast/orra_rain_in_ribs/supported-skin-draft.json": {
+   "bytes": 424,
+   "sha256": "53a8475596767118d8d144a04bc008f918437cc86d725d94330ba7410be7f7fc"
+  },
   "work/actor-drafts/cast/orra_rain_in_ribs/textured.glb": {
    "bytes": 3246244,
    "sha256": "e501b02655f14f9e109d19325706a9585882619247a5e415725cb82cdd8195a0"
+  },
+  "work/actor-drafts/cast/orra_rain_in_ribs/torso-motion-review.json": {
+   "bytes": 548,
+   "sha256": "76d26f88836752d63ab917f13bc757493b4640056e6b8191125e6e62ded2c401"
   },
   "work/actor-drafts/cast/orra_rain_in_ribs/webgl-pose-review.json": {
    "bytes": 364,
@@ -11654,9 +11854,17 @@
    "bytes": 406,
    "sha256": "604e911a3b44b1d2e9989d6a41f05a067b82749f1fac0da6511935bddbbd2cd8"
   },
+  "work/actor-drafts/cast/parn_exit_law/supported-skin-draft.json": {
+   "bytes": 423,
+   "sha256": "1bbfd96b7adbbc6184b7e7e027fc207ccc7d37a5bad9c5017d69ef9e11b065f5"
+  },
   "work/actor-drafts/cast/parn_exit_law/textured.glb": {
    "bytes": 2821092,
    "sha256": "738f9c6e77418fbbdb2999e826d230126f754a3648a7e8a1b4ed9e7616c6d719"
+  },
+  "work/actor-drafts/cast/parn_exit_law/torso-motion-review.json": {
+   "bytes": 548,
+   "sha256": "8136fd29a5eea164904ae618fe5d6b8b26a70314c922f75fed15ec2443d11b9b"
   },
   "work/actor-drafts/cast/parn_exit_law/webgl-pose-review.json": {
    "bytes": 364,
@@ -11830,6 +12038,14 @@
    "bytes": 2925756,
    "sha256": "6392663e1b7bd42501bd65381ea55dd123f42c5b73bd9e5a40b6440250fbea76"
   },
+  "work/actor-drafts/cast/pell_nacreyear_road_witness/landmark-torso-inset-deformation.json": {
+   "bytes": 656,
+   "sha256": "10b90a5b12e6e53a18a60886d12907dc1aa723a7c7541fd867f9bb3a409734bf"
+  },
+  "work/actor-drafts/cast/pell_nacreyear_road_witness/landmark-torso-inset-rig.glb": {
+   "bytes": 2925756,
+   "sha256": "5d7af44415ca9d448d6695e35f1f28fed32a7149adebd3c12671e43beab0b01d"
+  },
   "work/actor-drafts/cast/pell_nacreyear_road_witness/landmarks-review.png": {
    "bytes": 44304,
    "sha256": "ac7cc9812e3d2cde493149132348f76706f909837b05bd49fb83637b9e429c0c"
@@ -11850,9 +12066,17 @@
    "bytes": 406,
    "sha256": "78d4c21a68f7eb26fb9a41961c7ee2465acf341ade853393938f9ce992b87805"
   },
+  "work/actor-drafts/cast/pell_nacreyear_road_witness/supported-skin-draft.json": {
+   "bytes": 422,
+   "sha256": "f56fec6c893b9880b9cf4ab292fe471b51496ecfc250a888585704478453dc1f"
+  },
   "work/actor-drafts/cast/pell_nacreyear_road_witness/textured.glb": {
    "bytes": 2694520,
    "sha256": "c20f994e888379871d37b585604610ee95fc0d382736efd4d3309e21336d7446"
+  },
+  "work/actor-drafts/cast/pell_nacreyear_road_witness/torso-motion-review.json": {
+   "bytes": 548,
+   "sha256": "631932b95cff2be9530bb0cd3aa50c30ae517338dbe60622479f70420364399c"
   },
   "work/actor-drafts/cast/pell_nacreyear_road_witness/webgl-pose-review.json": {
    "bytes": 364,
@@ -13426,6 +13650,14 @@
    "bytes": 4606524,
    "sha256": "4c81830295b3c4f84d5a402244dfa633ce4df47333a9d25ecf9c89dc3ed1bede"
   },
+  "work/actor-drafts/cast/tesse_amble_shadow_midwife/landmark-torso-inset-deformation.json": {
+   "bytes": 663,
+   "sha256": "6cfaaef7351f690727ccf219fa7b8a49d4fe1a8ccbff046796eefddbdc2a36e7"
+  },
+  "work/actor-drafts/cast/tesse_amble_shadow_midwife/landmark-torso-inset-rig.glb": {
+   "bytes": 4606524,
+   "sha256": "7a4f1355b0f2ec861c3016c997526fd4ed2b43353b15de20541fcfc98259ac1f"
+  },
   "work/actor-drafts/cast/tesse_amble_shadow_midwife/landmarks-review.png": {
    "bytes": 76706,
    "sha256": "14f109659dac623fb69b10d0b64cb33e41ea660a6fbabb408ef1cefc264e5715"
@@ -13446,9 +13678,17 @@
    "bytes": 407,
    "sha256": "e24d872977e6c5112db25106b88228f777fc4c1b9f70117ba744202ae17bb8d7"
   },
+  "work/actor-drafts/cast/tesse_amble_shadow_midwife/supported-skin-draft.json": {
+   "bytes": 425,
+   "sha256": "f38da1a1c0ec16f886d3c572825ab8d74c5fb65ece5e1bbaf526c7ba8634874b"
+  },
   "work/actor-drafts/cast/tesse_amble_shadow_midwife/textured.glb": {
    "bytes": 4103376,
    "sha256": "235f5547001465193ee238d73c2c73cf4da1e010f7681ea9eaf7d95a68d7495b"
+  },
+  "work/actor-drafts/cast/tesse_amble_shadow_midwife/torso-motion-review.json": {
+   "bytes": 548,
+   "sha256": "4d0add746b1fbe2788c15e91d0ee01fb37f78a2287a653c4f79de49d1ede25f6"
   },
   "work/actor-drafts/cast/tesse_amble_shadow_midwife/webgl-pose-review.json": {
    "bytes": 364,
@@ -13794,6 +14034,14 @@
    "bytes": 4405948,
    "sha256": "9337f4484fcd8267bd9d3dc36ab0c6900ab7ad2336051116b4dfd8538ba90092"
   },
+  "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/landmark-torso-inset-deformation.json": {
+   "bytes": 663,
+   "sha256": "09ab3c00c21ab4135341e9ad345fa09e94709c6b46531dbdb929c85e44b2f12d"
+  },
+  "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/landmark-torso-inset-rig.glb": {
+   "bytes": 4405948,
+   "sha256": "ec53758c77fd2a2f8bcaae8c150947fc1d8de86a4014c92f4ed13aceedd8dc56"
+  },
   "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/landmarks-review.png": {
    "bytes": 80075,
    "sha256": "9f346aa1a45d28c37897e696dc8374729139d155593bc1f6efc35453e06d3cf4"
@@ -13814,9 +14062,17 @@
    "bytes": 407,
    "sha256": "7c3a2ef0cdee594646178350bbb4c53f2f0a51dabd9b41adab67ee8c1076c304"
   },
+  "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/supported-skin-draft.json": {
+   "bytes": 424,
+   "sha256": "6b7ba5a4db3099ef4a3b33d3ba479b7896deaa4d65c5d630e51e3fb8c86274f9"
+  },
   "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/textured.glb": {
    "bytes": 3943556,
    "sha256": "529f2be02748b9f2841625a2da0bc4cc7b3ee2aad2f5c72ba926efe9170b6746"
+  },
+  "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/torso-motion-review.json": {
+   "bytes": 544,
+   "sha256": "355b430a757b3da4213caa88e2f702ebeb97dc022f8d486382f7b9eb9063534b"
   },
   "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/webgl-pose-review.json": {
    "bytes": 363,
@@ -14767,8 +15023,8 @@
    "sha256": "b73bdd56eb58ebda07b7298bb4fe70918f903ea1749addc0ad7abcd4af35ecdd"
   },
   "work/compare-torso-weights.py": {
-   "bytes": 2253,
-   "sha256": "773c3e8ad64e790c238532b2d167230f78cde0bb929521a0b7c615d85a0f6359"
+   "bytes": 2487,
+   "sha256": "ab0496ef89b3ee4fdfdeb8c2d851dbb07f83d473f1d195e16dbb8379ace2b131"
   },
   "work/export-actor-pages.py": {
    "bytes": 2405,
