@@ -9,6 +9,19 @@ slug=sys.argv[sys.argv.index('--')+1];d=w/'actor-drafts/bestiary'/slug
 # Front-view pixel coordinates from the actor's own 480px orthographic render.
 # Each chain contains its hip, knee, ankle, and toe.
 specs={
+'tally_corpse':((116,30,363,449),[
+ ('arm.left',[(172,119),(151,192),(131,243),(135,295)]),
+ ('arm.right',[(258,112),(348,114),(345,215),(334,339)]),
+ ('leg.near',[(230,237),(211,310),(203,402),(176,431)]),
+ ('leg.far',[(191,241),(214,316),(258,391),(259,440)]),
+ ('neck',[(206,142),(206,103),(205,76),(204,34)])],13),
+'dusk_toll_collector':((114,30,365,449),[
+ ('arm.left',[(182,126),(141,178),(133,236),(122,297)]),
+ ('arm.right',[(269,126),(301,192),(327,235),(340,281)]),
+ ('leg.left',[(207,230),(190,306),(168,402),(161,437)]),
+ ('leg.right',[(252,232),(252,307),(251,409),(285,443)]),
+ ('neck',[(224,122),(222,98),(225,78),(229,38)]),
+ ('bell',[(340,265),(341,296),(341,329),(342,362)])],13),
 'signal_mate':((89,30,391,449),[
  ('leg.left',[(216,228),(204,287),(185,365),(174,407)]),
  ('leg.right',[(250,232),(257,293),(256,361),(273,406)]),
@@ -47,7 +60,7 @@ specs={
  ('rear.right',[(391,218),(415,232),(435,268),(447,317)])],14)
 }
 bounds,chains,radius=specs[slug]
-src=d/('lynx-rebuilt-painted.glb' if slug=='sapmirror_lynx' else 'recovered-paint.glb' if slug=='signal_mate' else 'textured.glb')
+src=d/('lynx-rebuilt-painted.glb' if slug=='sapmirror_lynx' else 'recovered-paint.glb' if slug in ('signal_mate','tally_corpse','dusk_toll_collector') else 'textured.glb')
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(src))
 mesh=next(o for o in bpy.context.scene.objects if o.type=='MESH')
 def points(obj):
@@ -63,7 +76,7 @@ bpy.context.view_layer.objects.active=rig;bpy.ops.object.mode_set(mode='EDIT')
 def bone(name,a,b,parent=None):
     ob=rig.data.edit_bones.new(name);ob.head=a;ob.tail=b
     if parent:ob.parent=rig.data.edit_bones[parent]
-core_name='trunk' if slug in ('sapmirror_lynx','signal_mate') else 'shell'
+core_name='trunk' if slug in ('sapmirror_lynx','signal_mate','tally_corpse','dusk_toll_collector') else 'shell'
 core=p.mean(0);bone(core_name,core,core+[0,0,.12*span[0]])
 parts=[];tips={};paths=[];joints={}
 for name,coords in chains:
@@ -71,10 +84,12 @@ for name,coords in chains:
     suffixes={'neck':['base','atlas','muzzle'],'tail':['base','mid','tip']}.get(name,['hip','knee','toe'])
     if name.startswith('flag.'):suffixes=['pivot','spar','panel']
     if name.startswith('arm.'):suffixes=['shoulder','elbow','hand']
-    if name=='neck' and slug=='signal_mate':suffixes=['base','nape','crown']
+    if name=='bell':suffixes=['loop','hinge','cup']
+    if name=='neck' and slug!='sapmirror_lynx':suffixes=['base','nape','crown']
     names=[name+'.'+s for s in suffixes];joints[name]=names
     for j,(a,b) in enumerate(zip(path,path[1:])):
-        bone(names[j],a,b,names[j-1] if j else core_name);parts.append(names[j])
+        parent=names[j-1] if j else ('arm.right.hand' if name=='bell' else core_name)
+        bone(names[j],a,b,parent);parts.append(names[j])
     tips[name]=path[-1]
 bpy.ops.object.mode_set(mode='OBJECT')
 def smooth(x):
@@ -134,6 +149,12 @@ with tempfile.TemporaryDirectory(dir=d) as tmp:
         for prefix,sign,edge,lo_y,hi_y in [('flag.upper.left',-1,181,0,140),('flag.upper.right',1,304,0,162),('flag.lower.left',-1,174,262,330),('flag.lower.right',1,298,259,345)]:
             wt=smooth(sign*(screen[:,0]-edge)/12)*smooth((screen[:,1]-lo_y)/7)*smooth((hi_y-screen[:,1])/7)
             dense*=1-wt[:,None];dense[:,1+parts.index(prefix+'.panel')]+=wt
+    if slug=='dusk_toll_collector':
+        sx,sy=screen.T
+        palm=smooth((18-np.linalg.norm(screen-[330,250],axis=1))/10)
+        dense*=1-palm[:,None];dense[:,1+parts.index('arm.right.hand')]+=palm
+        amount=smooth((sx-308)/12)*smooth((sy-286)/18)
+        dense*=1-amount[:,None];dense[:,1+parts.index('bell.cup')]+=amount
     selected=np.argsort(-dense,axis=1)[:,:4];kept=np.take_along_axis(dense,selected,axis=1);kept/=kept.sum(1,keepdims=True)
     for i,(indices,values) in enumerate(zip(selected,kept)):
         for j,val in zip(indices,values):
@@ -161,11 +182,12 @@ for name,_ in chains:
         bone=rig.pose.bones[label];bone.rotation_mode='XYZ';bone.rotation_euler.x=.32
         v=posed();travel=np.linalg.norm(v-rest,axis=1)/span[0]
         measure=lambda ids:float(np.median(travel[ids])) if ids else 0
-        record={'tipVertices':len(anchors[name]),'tipTravel':measure(anchors[name]),'shellTravel':measure(shell),'otherTipTravel':max(measure(ids) for n,ids in anchors.items() if n!=name),'stretch99':float(np.quantile(edge_len(v)[valid]/base[valid],.99))}
+        record={'tipVertices':len(anchors[name]),'tipTravel':measure(anchors[name]),'shellTravel':measure(shell),'otherTipTravel':max(measure(ids) for n,ids in anchors.items() if n!=name and not (name=='arm.right' and n=='bell')),'stretch99':float(np.quantile(edge_len(v)[valid]/base[valid],.99))}
         assert record['tipVertices']>=6 and record['tipTravel']>.005 and record['otherTipTravel']<.001 and record['shellTravel']<.001 and record['stretch99']<1.65,(label,record)
         report[label]=record;bone.rotation_euler.x=0
 (d/'leg-pose-review.json').write_text(json.dumps(report,indent=2))
 print(slug,len(report),'isolated leg bends passed')
+
 
 
 

@@ -1,0 +1,72 @@
+{
+  "arm.left.shoulder": {
+    "tipVertices": 901,
+    "tipTravel": 0.185002569978352,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.1066323287778248
+  },
+  "arm.left.elbow": {
+    "tipVertices": 901,
+    "tipTravel": 0.1322800647673189,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0495599139329346
+  },
+  "arm.right.shoulder": {
+    "tipVertices": 1591,
+    "tipTravel": 0.2530617212642022,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.2978808614828025e-05,
+    "stretch99": 1.0604857258208673
+  },
+  "arm.right.elbow": {
+    "tipVertices": 1591,
+    "tipTravel": 0.22156691040183105,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.061102558760954e-07,
+    "stretch99": 1.0126928176895846
+  },
+  "leg.near.hip": {
+    "tipVertices": 149,
+    "tipTravel": 0.2381074973134252,
+    "shellTravel": 0.00014560605486638365,
+    "otherTipTravel": 1.061102558760954e-07,
+    "stretch99": 1.3479986065912155
+  },
+  "leg.near.knee": {
+    "tipVertices": 149,
+    "tipTravel": 0.17728008753364347,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.061102558760954e-07,
+    "stretch99": 1.2455452344027214
+  },
+  "leg.far.hip": {
+    "tipVertices": 61,
+    "tipTravel": 0.23777663026391696,
+    "shellTravel": 3.5481344604656125e-05,
+    "otherTipTravel": 1.061102558760954e-07,
+    "stretch99": 1.3397349011705677
+  },
+  "leg.far.knee": {
+    "tipVertices": 61,
+    "tipTravel": 0.18974423672611065,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.061102558760954e-07,
+    "stretch99": 1.2674443112947484
+  },
+  "neck.base": {
+    "tipVertices": 420,
+    "tipTravel": 0.14760821677549027,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.061102558760954e-07,
+    "stretch99": 1.036313629480452
+  },
+  "neck.nape": {
+    "tipVertices": 420,
+    "tipTravel": 0.11546673068940919,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.061102558760954e-07,
+    "stretch99": 1.0099086037601703
+  }
+}

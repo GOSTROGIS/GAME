@@ -1,13 +1,13 @@
 {
-  "joint": "toll.bell",
-  "bones": 16,
-  "skinnedMeshes": 7,
-  "sampledVertices": 2819,
-  "movedVertices": 2306,
-  "peakTravelInModelDiagonals": 0.019432689393833965,
-  "changedPixels": 959,
-  "modelPixels": 51395,
+  "joint": "bell.loop",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 515,
+  "movedVertices": 48,
+  "peakTravelInModelDiagonals": 0.04631937953822453,
+  "changedPixels": 6255,
+  "modelPixels": 58312,
   "animationClips": 0,
   "model": "dusk-toll-collector-authored.glb",
-  "sha256": "6bece5baead3a8ed9af2f4c0aa8fdba40bec43708da71dd4a18125e7053702e0"
+  "sha256": "8a3059ea759767f3e6b6eb2c9f1a724fcdbe400e121901b7c7149e17d4f8fec1"
 }

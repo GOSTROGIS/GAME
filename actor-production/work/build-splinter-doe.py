@@ -57,14 +57,19 @@ def region(x,y):
 verts=[];faces=[];colors=[];members={}
 def shard(center,u,v,n,length,width,depth,color,bone):
     start=len(verts);ids=[]
-    for k,(a,rad) in enumerate([(-1,.06),(-.52,.88),(.25,1),(1,.04)]):
-        for j in range(5):
-            theta=2*math.pi*j/5+.19*k
-            offset=u*length*a+v*width*rad*math.cos(theta)+n*depth*rad*math.sin(theta)
-            point=center+offset;ids.append(len(verts));verts.append(world(*point))
-            colors.append([*np.clip(color*(.67+.27*math.cos(theta-.2)+.15*k/3),0,1),1])
-            if k:faces.append((start+(k-1)*5+j,start+(k-1)*5+(j+1)%5,start+k*5+(j+1)%5,start+k*5+j))
-    faces.append(tuple(ids[:5][::-1]));faces.append(tuple(ids[-5:]));members.setdefault(bone,[]).extend(ids)
+    def vertex(offset,shade):
+        ids.append(len(verts));verts.append(world(*(center+offset)))
+        colors.append([*np.clip(color*shade,0,1),1])
+    vertex(-u*length,.68)
+    for k,(along,rad) in enumerate([(-.47,.82),(.26,1)]):
+        for j in range(3):
+            theta=2*math.pi*j/3+.20*k
+            vertex(u*length*along+v*width*rad*math.cos(theta)+n*depth*rad*math.sin(theta),.77+.22*math.cos(theta-.2)+.08*k)
+    vertex(u*length,.87)
+    for j in range(3):
+        nxt=(j+1)%3
+        faces.extend([(start,start+1+nxt,start+1+j),(start+1+j,start+1+nxt,start+4+nxt,start+4+j),(start+4+j,start+4+nxt,start+7)])
+    members.setdefault(bone,[]).extend(ids)
 active=alpha>.4
 for y in range(4,ih-4,3):
     for x in range(4,iw-4,3):

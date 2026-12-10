@@ -1,0 +1,13 @@
+{
+  "joint": "jaw",
+  "bones": 9,
+  "skinnedMeshes": 8,
+  "sampledVertices": 4136,
+  "movedVertices": 444,
+  "peakTravelInModelDiagonals": 0.034273164404896375,
+  "changedPixels": 1216,
+  "modelPixels": 38116,
+  "animationClips": 0,
+  "model": "urn-whisper-authored.glb",
+  "sha256": "f8e2a6812221c6f31d25d8710555f7df7ad62d39c83924783958309cc8b00697"
+}

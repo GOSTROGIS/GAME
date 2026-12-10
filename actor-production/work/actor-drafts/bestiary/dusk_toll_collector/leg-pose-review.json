@@ -1,0 +1,86 @@
+{
+  "arm.left.shoulder": {
+    "tipVertices": 832,
+    "tipTravel": 0.22826503373355259,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.094936125848881
+  },
+  "arm.left.elbow": {
+    "tipVertices": 832,
+    "tipTravel": 0.1378784801065313,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.015338516132203
+  },
+  "arm.right.shoulder": {
+    "tipVertices": 773,
+    "tipTravel": 0.17465222423826313,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.3133893916713084
+  },
+  "arm.right.elbow": {
+    "tipVertices": 773,
+    "tipTravel": 0.08332081682976063,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.1131778596821111
+  },
+  "leg.left.hip": {
+    "tipVertices": 308,
+    "tipTravel": 0.23828435504475054,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.4867061233674619
+  },
+  "leg.left.knee": {
+    "tipVertices": 308,
+    "tipTravel": 0.14745912619546864,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.2793688102774956
+  },
+  "leg.right.hip": {
+    "tipVertices": 1074,
+    "tipTravel": 0.24948918055245534,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.086480574484685
+  },
+  "leg.right.knee": {
+    "tipVertices": 1074,
+    "tipTravel": 0.1591860721645783,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.0477178679883699
+  },
+  "neck.base": {
+    "tipVertices": 694,
+    "tipTravel": 0.13088250650568972,
+    "shellTravel": 0.00010978940690661157,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.0756181855468674
+  },
+  "neck.nape": {
+    "tipVertices": 694,
+    "tipTravel": 0.05674610160494658,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.0725811354022659
+  },
+  "bell.loop": {
+    "tipVertices": 3231,
+    "tipTravel": 0.09494253043806436,
+    "shellTravel": 0.0,
+    "otherTipTravel": 9.413855885437423e-06,
+    "stretch99": 1.0072430034921434
+  },
+  "bell.hinge": {
+    "tipVertices": 3231,
+    "tipTravel": 0.05776933062544001,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.2246577889753955e-08,
+    "stretch99": 1.0000116094572327
+  }
+}

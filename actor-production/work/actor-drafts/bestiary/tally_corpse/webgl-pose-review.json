@@ -1,0 +1,13 @@
+{
+  "joint": "arm.right.shoulder",
+  "bones": 16,
+  "skinnedMeshes": 1,
+  "sampledVertices": 515,
+  "movedVertices": 121,
+  "peakTravelInModelDiagonals": 0.1779978732606749,
+  "changedPixels": 16898,
+  "modelPixels": 55332,
+  "animationClips": 0,
+  "model": "tally-corpse-authored.glb",
+  "sha256": "2207644e2de5fa932be3fa5060f0e81a1da8301be7f46f5ebfc36ad12711ee3b"
+}

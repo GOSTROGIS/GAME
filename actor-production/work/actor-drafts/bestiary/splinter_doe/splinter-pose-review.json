@@ -1,37 +1,37 @@
 {
   "fore.far.hip": {
-    "vertices": 4480,
-    "peakTravel": 0.07434360905494149,
-    "edgeError999": 0.0001715553614929366
+    "vertices": 1920,
+    "peakTravel": 0.0743357779790518,
+    "edgeError999": 9.332645054709266e-06
   },
   "fore.near.hip": {
-    "vertices": 2520,
-    "peakTravel": 0.08214232274520293,
-    "edgeError999": 0.00015851323807858364
+    "vertices": 1080,
+    "peakTravel": 0.0821226650014715,
+    "edgeError999": 9.466816733638694e-06
   },
   "hind.near.hip": {
-    "vertices": 4200,
-    "peakTravel": 0.0797210273202989,
-    "edgeError999": 6.910296201302704e-05
+    "vertices": 1800,
+    "peakTravel": 0.07971184660348966,
+    "edgeError999": 4.0341965716894634e-06
   },
   "hind.far.hip": {
-    "vertices": 6580,
-    "peakTravel": 0.10152981962765777,
-    "edgeError999": 0.00015051132661847433
+    "vertices": 2820,
+    "peakTravel": 0.10152818152829714,
+    "edgeError999": 7.459700152465989e-06
   },
   "neck": {
-    "vertices": 15400,
-    "peakTravel": 0.04907861087950834,
-    "edgeError999": 0.0001570720518135893
+    "vertices": 6600,
+    "peakTravel": 0.04907330110843009,
+    "edgeError999": 8.058458833965639e-06
   },
   "tail.root": {
-    "vertices": 21840,
-    "peakTravel": 0.07924107109785843,
-    "edgeError999": 0.00012292705485863318
+    "vertices": 9360,
+    "peakTravel": 0.07901017745011071,
+    "edgeError999": 7.555821669855591e-06
   },
   "shadow.arc": {
     "vertices": 384,
-    "peakTravel": 0.07436815624919456,
-    "edgeError999": 4.423170842240943e-05
+    "peakTravel": 0.07437314988612806,
+    "edgeError999": 2.567313835164053e-06
   }
 }

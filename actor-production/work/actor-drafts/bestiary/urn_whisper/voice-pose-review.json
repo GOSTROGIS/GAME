@@ -1,0 +1,62 @@
+{
+  "lid": {
+    "Bronze urn lid": 0.09559134543051737,
+    "Cracked burial vessel": 0.0,
+    "Lower singing lip": 0.0,
+    "note.high": 0.0,
+    "note.low": 0.0,
+    "note.middle": 0.0,
+    "note.return": 0.0,
+    "Upper singing lip": 0.0
+  },
+  "jaw": {
+    "Bronze urn lid": 0.0,
+    "Cracked burial vessel": 0.0,
+    "Lower singing lip": 0.0816044601870912,
+    "note.high": 0.0,
+    "note.low": 0.0,
+    "note.middle": 0.0,
+    "note.return": 0.0,
+    "Upper singing lip": 0.0
+  },
+  "note.high": {
+    "Bronze urn lid": 0.0,
+    "Cracked burial vessel": 0.0,
+    "Lower singing lip": 6.705522537231445e-08,
+    "note.high": 0.08717309061867762,
+    "note.low": 0.0,
+    "note.middle": 0.0,
+    "note.return": 0.0,
+    "Upper singing lip": 0.0
+  },
+  "note.middle": {
+    "Bronze urn lid": 0.0,
+    "Cracked burial vessel": 0.0,
+    "Lower singing lip": 6.705522537231445e-08,
+    "note.high": 0.0,
+    "note.low": 0.0,
+    "note.middle": 0.07777945139502423,
+    "note.return": 0.0,
+    "Upper singing lip": 0.0
+  },
+  "note.low": {
+    "Bronze urn lid": 0.0,
+    "Cracked burial vessel": 0.0,
+    "Lower singing lip": 6.705522537231445e-08,
+    "note.high": 0.0,
+    "note.low": 0.08444759504046177,
+    "note.middle": 1.0745380149674383e-07,
+    "note.return": 0.0,
+    "Upper singing lip": 0.0
+  },
+  "note.return": {
+    "Bronze urn lid": 0.0,
+    "Cracked burial vessel": 0.0,
+    "Lower singing lip": 6.705522537231445e-08,
+    "note.high": 0.0,
+    "note.low": 8.429369702178807e-08,
+    "note.middle": 1.0745380149674383e-07,
+    "note.return": 0.06760164118382637,
+    "Upper singing lip": 0.0
+  }
+}
