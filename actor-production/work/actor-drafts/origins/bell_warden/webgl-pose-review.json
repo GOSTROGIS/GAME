@@ -1,0 +1,13 @@
+{
+  "joint": "upper_arm.L",
+  "bones": 19,
+  "skinnedMeshes": 2,
+  "sampledVertices": 1031,
+  "movedVertices": 251,
+  "peakTravelInModelDiagonals": 0.036775696555597266,
+  "changedPixels": 24500,
+  "modelPixels": 70967,
+  "animationClips": 0,
+  "model": "bell-warden-rig-draft.glb",
+  "sha256": "706b15131c5ac20ef8bc6defdad89a493568d3f914a42d5ed634f78b85706ada"
+}
