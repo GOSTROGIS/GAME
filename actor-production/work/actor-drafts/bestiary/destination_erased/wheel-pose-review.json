@@ -1,0 +1,77 @@
+{
+  "axle.01": {
+    "travelInRadii": 0.6390248609081304,
+    "radiusDrift": 1.956610732339155e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.02": {
+    "travelInRadii": 0.6390241399360457,
+    "radiusDrift": 1.937199747251098e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.03": {
+    "travelInRadii": 0.6390249691333426,
+    "radiusDrift": 1.698585918581532e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.04": {
+    "travelInRadii": 0.6390250434788916,
+    "radiusDrift": 1.0443091594531025e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.05": {
+    "travelInRadii": 0.6390228270513069,
+    "radiusDrift": 3.022349768088307e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.06": {
+    "travelInRadii": 0.639024136717237,
+    "radiusDrift": 2.120640410305777e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.07": {
+    "travelInRadii": 0.6390231503236751,
+    "radiusDrift": 2.0782353533160785e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.08": {
+    "travelInRadii": 0.6390244966633326,
+    "radiusDrift": 1.8006029226624896e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.09": {
+    "travelInRadii": 0.6390252699899889,
+    "radiusDrift": 1.4255084577530564e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.10": {
+    "travelInRadii": 0.6390239959262652,
+    "radiusDrift": 1.0996325322353912e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.11": {
+    "travelInRadii": 0.6390239865476195,
+    "radiusDrift": 1.912617524696846e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.12": {
+    "travelInRadii": 0.6390238252909334,
+    "radiusDrift": 1.391992247018682e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.13": {
+    "travelInRadii": 0.6390235626642293,
+    "radiusDrift": 2.5981018940366173e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.14": {
+    "travelInRadii": 0.6390256152458704,
+    "radiusDrift": 3.7951959806166336e-06,
+    "adjacentAndCarrierTravel": 0.0
+  },
+  "axle.15": {
+    "travelInRadii": 0.6390243002806311,
+    "radiusDrift": 1.4357219926568927e-06,
+    "adjacentAndCarrierTravel": 0.0
+  }
+}
