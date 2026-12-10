@@ -19,6 +19,7 @@ export async function publishModelCatalog({root,out,base,catalog,entries,link,e,
   await mkdir(dir,{recursive:true});
   await cp(resolve(root,'site/model-catalog/thumbs'),resolve(dir,'thumbs'),{recursive:true});
   await cp(resolve(root,'site/model-catalog/portraits'),resolve(dir,'portraits'),{recursive:true});
+  await cp(resolve(root,'site/model-catalog/views'),resolve(dir,'views'),{recursive:true});
   await copyFile(resolve(root,'site/model-catalog.js'),resolve(dir,'catalog.js'));
   const clientRequire=createRequire(resolve(root,'apps/client/package.json'));
   const threeBuild=dirname(clientRequire.resolve('three'));
@@ -37,7 +38,7 @@ export async function publishModelCatalog({root,out,base,catalog,entries,link,e,
     return `<article class="card model-card" data-model-card data-key="${e(key)}" data-name="${e(name.toLocaleLowerCase())}" data-roster="${group}" data-family="${e(family||'')}" data-tested="${+item.webgl}" data-rendered="${+(item.view==='render')}" data-spoiler="${+spoiler}" ${spoiler?'hidden':''}>
     <figure><img src="${link('models/thumbs/'+id+'.webp')}" alt="${e(name)}" width="222" height="188" loading="lazy"><figcaption>${item.view==='render'?'Blender combat view':'Concept reference'}</figcaption></figure>
     <div class="card-body"><span class="eyebrow">${e(type)}</span><h2>${e(name)}</h2><p>${item.webgl?'WebGL joint checked':'First-pass 3D draft'}</p>
-    <button type="button" data-open-model>View in 3D</button><p class="model-links"><a data-model-file href="${url}" data-bytes="${item.bytes}" data-sha256="${item.sha256}">Download GLB</a> <a href="${link(profile)}">Profile</a></p></div></article>`;
+    <button type="button" data-open-model>View in 3D</button><p class="model-links"><a href="${link('models/views/'+id+'.webp')}">Four Blender views</a> <a data-model-file href="${url}" data-bytes="${item.bytes}" data-sha256="${item.sha256}">Download GLB</a> <a href="${link(profile)}">Profile</a></p></div></article>`;
   }).join('');
   const options=[...families].sort((a,b)=>a[1].localeCompare(b[1])).map(([id,name])=>`<option value="${e(id)}">${e(name)}</option>`).join('');
   const content=`<section class="section shell"><h1>3D production gallery</h1><p class="lead">${entries.length} character and creature drafts. Open a model to orbit it, or download its GLB.</p>
@@ -47,3 +48,4 @@ export async function publishModelCatalog({root,out,base,catalog,entries,link,e,
   <script type="module" src="${base}models/catalog.js"></script>`;
   await file('models/index.html',shell('3D production gallery',content,'3D models'));
 }
+

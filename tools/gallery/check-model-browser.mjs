@@ -16,6 +16,11 @@ try{
   const card=page.locator('[data-model-card]:visible');
   assert.equal(await card.count(),1);
   await card.getByRole('img').evaluate(im=>im.decode());
+  const sheetUrl=await card.getByRole('link',{name:'Four Blender views'}).getAttribute('href');
+  assert(await page.evaluate(async path=>{
+    const image=new Image();image.src=path;await image.decode();
+    return image.naturalWidth===960 && image.naturalHeight===1048;
+  },sheetUrl),'Four Blender views must load at inspection resolution');
   const button=card.getByRole('button',{name:'View in 3D'});
   await button.focus();await page.keyboard.press('Enter');
   const dialog=page.getByRole('dialog');
@@ -31,3 +36,4 @@ try{
   await page.getByText('0 of 298 models').waitFor();
   console.log('298 cards, spoiler control, 10 Reed Coven members, search, thumbnail decode, verified GLB loading, WebGL rotation, Escape focus restoration and 390px layout passed');
 }finally{await browser.close();}
+

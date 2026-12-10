@@ -37,3 +37,14 @@ for(const site of ['hearthmere','hollow-abbey','gloamharbor']) if((await stat(re
 for(const name of images){const m=await sharp(resolve(out,'images',name)).metadata();if(!m.width||!m.height)throw Error(`Unreadable image ${name}`)}
 if(images.length!==manifest.images)throw Error(`Image count mismatch: ${images.length} vs ${manifest.images}`);
 console.log(`Gallery check passed: ${paths.length} pages, ${links} local links, ${images.length} verified images`);
+const modelPage=await readFile(resolve(out,'models/index.html'),'utf8');
+const sheetLinks=[...modelPage.matchAll(/href="\/GAME\/models\/views\/([a-z0-9_-]+\.webp)"/g)].map(match=>match[1]);
+const viewsRoot=resolve(out,'models/views');
+const sheets=await readdir(viewsRoot);
+const linkedSheets=new Set(sheetLinks);
+if(sheetLinks.length!==298 || linkedSheets.size!==298 || sheets.length!==298 || sheets.some(name=>!linkedSheets.has(name)))throw Error('Expected one four-view sheet per actor');
+for(const name of sheets){
+  const {info}=await sharp(resolve(viewsRoot,name)).raw().toBuffer({resolveWithObject:true});
+  if(info.width!==960 || info.height!==1048)throw Error('Unexpected Blender sheet dimensions for '+name);
+}
+console.log('Decoded 298 linked four-view sheets');
