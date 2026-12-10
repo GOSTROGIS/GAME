@@ -1,0 +1,13 @@
+{
+  "joint": "charm.port.outer",
+  "bones": 14,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1962,
+  "movedVertices": 238,
+  "peakTravelInModelDiagonals": 0.007239842948305362,
+  "changedPixels": 568,
+  "modelPixels": 44774,
+  "animationClips": 0,
+  "model": "charm-mite-authored.glb",
+  "sha256": "2eb31407ed8235005c05480ac4ff90077888158f16bb9a140443d15342d735c1"
+}

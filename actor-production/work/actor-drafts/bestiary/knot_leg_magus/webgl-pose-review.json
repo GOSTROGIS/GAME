@@ -1,0 +1,13 @@
+{
+  "joint": "port.return",
+  "bones": 16,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3355,
+  "movedVertices": 586,
+  "peakTravelInModelDiagonals": 0.11083096520479088,
+  "changedPixels": 6042,
+  "modelPixels": 42569,
+  "animationClips": 0,
+  "model": "knot-leg-magus-authored.glb",
+  "sha256": "05e00bd9bfcb2a459a19d6dd785178d2e3a7ad0d8e1557c23e95da5d093aa4a6"
+}
