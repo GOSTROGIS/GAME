@@ -12,7 +12,7 @@ low = Vector([min(p[i] for p in points) for i in range(3)])
 high = Vector([max(p[i] for p in points) for i in range(3)])
 center = (low + high) / 2
 span = max(high - low)
-if any(v in options for v in ['--step','--tripod-step','--mooring-step','--bell-step','--reed-step']):
+if any(v in options for v in ['--step','--tripod-step','--mooring-step','--bell-step','--reed-step','--knot-step']):
     armature = next(ob for ob in scene.objects if ob.type == 'ARMATURE')
     rotations=[('upper_arm.L',.4),('upper_arm.R',-.4),('thigh.L',-.4),('thigh.R',.4)]
     if '--tripod-step' in options:
@@ -27,6 +27,10 @@ if any(v in options for v in ['--step','--tripod-step','--mooring-step','--bell-
                    ('leg.port.upper',-.24),('leg.starboard.upper',.28),('toll.bell',.38)]
     if '--reed-step' in options:
         rotations=[]
+    if '--knot-step' in options:
+        rotations=[('port.thigh',.23),('port.return',-.31),('port.shin',.19),
+                   ('starboard.thigh',-.22),('starboard.return',.23),
+                   ('balance.port',.23),('balance.starboard',-.19)]
     for name,angle in rotations:
         bone = armature.pose.bones[name]
         bone.rotation_mode = 'XYZ'
