@@ -13466,6 +13466,14 @@
    "bytes": 9301796,
    "sha256": "fd5e2bc01497d37b41ff45b63a31d6e9acc08d45e7f305ced567cc63c81f1800"
   },
+  "work/actor-drafts/origins/gloamfarer/landmark-torso-inset-deformation.json": {
+   "bytes": 666,
+   "sha256": "540fa7b3b0d9cfcca4549e04814c4dfbf3dc5011bfdeac0bee04c0dcb0b069aa"
+  },
+  "work/actor-drafts/origins/gloamfarer/landmark-torso-inset-rig.glb": {
+   "bytes": 9301796,
+   "sha256": "5a99e582918e8efedb0ba0445bbf1233530cdac83a95c2d6463fe1b3daeee2ed"
+  },
   "work/actor-drafts/origins/gloamfarer/landmarks-review.png": {
    "bytes": 66745,
    "sha256": "aebbe3cc1754235455519947882811a7fe17e40c63eed121110b6093a9562981"
@@ -13486,6 +13494,10 @@
    "bytes": 406,
    "sha256": "20e9bcc1f6746aa8d90cc5e7b46a277a58f4dd64412bcab6d452c162eb7f08f7"
   },
+  "work/actor-drafts/origins/gloamfarer/supported-skin-draft.json": {
+   "bytes": 425,
+   "sha256": "8252025217bcdf6cec697cf81033b3a22c76a7271048dd0ded42243b315a5997"
+  },
   "work/actor-drafts/origins/gloamfarer/textured-views/combat.png": {
    "bytes": 244324,
    "sha256": "0c9a376d77991dbabb7489f933a07fb4d6813f72e423bef8611c0a796cb5797b"
@@ -13505,6 +13517,10 @@
   "work/actor-drafts/origins/gloamfarer/textured.glb": {
    "bytes": 3835156,
    "sha256": "6ccb033ef991e776e4aeada4672213055e89f8e997d78733f6f2dfb5180ef0d2"
+  },
+  "work/actor-drafts/origins/gloamfarer/torso-motion-review.json": {
+   "bytes": 549,
+   "sha256": "2197a3fd9ae7a974c2964e9f289080047f4539d43c873b6b0c32633c80da102b"
   },
   "work/actor-drafts/origins/gloamfarer/webgl-pose-review.json": {
    "bytes": 364,
