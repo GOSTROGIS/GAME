@@ -9,8 +9,21 @@ import xatlas
 
 def bake(source, concept, target):
     mesh=next(iter(trimesh.load(source).geometry.values()))
+    valid_faces=mesh.nondegenerate_faces()
+    if not np.all(valid_faces):
+        mesh.update_faces(valid_faces)
+        mesh.remove_unreferenced_vertices()
     positions=np.asarray(mesh.vertices,dtype=np.float32)
-    normals=np.asarray(mesh.vertex_normals,dtype=np.float32)
+    normals=np.array(mesh.vertex_normals,dtype=np.float32,copy=True)
+    invalid=~np.isfinite(normals).all(axis=1)|(np.linalg.norm(normals,axis=1)<1.e-7)
+    if invalid.any():
+        # Opposite incident faces can cancel at a thin two-sided feature.
+        # Use the largest incident face's normal for those vertices.
+        for face in np.argsort(mesh.area_faces):
+            ids=mesh.faces[face]
+            normals[ids[invalid[ids]]]=mesh.face_normals[face]
+    if not np.isfinite(normals).all() or np.min(np.linalg.norm(normals,axis=1))<1.e-7:
+        raise ValueError('Mesh contains an unresolved vertex normal')
     colors=mesh.visual.vertex_colors[:,:3].astype(np.float32)
     with Image.open(concept) as artwork:
         reference=np.asarray(artwork.convert('RGBA'))

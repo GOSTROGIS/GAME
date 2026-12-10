@@ -5718,6 +5718,10 @@
    "bytes": 3331712,
    "sha256": "1ce56e3349f35b6c8a0b958ccd08965a906e45f5264500d42e437cabdbc89569"
   },
+  "work/actor-drafts/cast/enoch_last_lamplighter/webgl-pose-review.json": {
+   "bytes": 364,
+   "sha256": "d95569d71a20d926c7000d02fc75b0bff49fc7d19ef698646123493d1469f960"
+  },
   "work/actor-drafts/cast/eri_cinderglass_descendant_in_dispute/concept-candidate.png": {
    "bytes": 2325711,
    "sha256": "dd4c0af317f4195703145cc3fa7a07c60c64f183c1b822ecead2e8104aade7c8"
@@ -5833,6 +5837,10 @@
   "work/actor-drafts/cast/fenn_vargo_counter_of_teeth/textured.glb": {
    "bytes": 3363704,
    "sha256": "35f73ab88177ea25e89e88099a9ac95391437b6d7bbf7d8e64b6d93d3fe1ab18"
+  },
+  "work/actor-drafts/cast/fenn_vargo_counter_of_teeth/webgl-pose-review.json": {
+   "bytes": 365,
+   "sha256": "67bac755bd7f7f724218b5dd176ce05abaa927af7610be31d51fefcda4523282"
   },
   "work/actor-drafts/cast/gannet_triune_veto_clerk/deformation-review.json": {
    "bytes": 659,
@@ -6798,6 +6806,10 @@
    "bytes": 3181276,
    "sha256": "b11b6e194ecfee2afe7449ab15ed2c717d7f1d0c2d50285e78fcda89d71d2d58"
   },
+  "work/actor-drafts/cast/mira_drel_bearer_of_margin_four/webgl-pose-review.json": {
+   "bytes": 364,
+   "sha256": "392b5f13b6355760c5b6376541fa5338745c750f643411033384b58494e809a4"
+  },
   "work/actor-drafts/cast/moira_quiet/deformation-review.json": {
    "bytes": 663,
    "sha256": "9b55d74dae6e7d17690398459ebfe5cf6c6b4860709146167932f6d015d175cc"
@@ -7214,6 +7226,10 @@
    "bytes": 2848412,
    "sha256": "005db157e8824738b543ea97012aa859af1ed21fd4f9cd82269cc4668296bebc"
   },
+  "work/actor-drafts/cast/nima_sorn_keeper_of_one_shadow/webgl-pose-review.json": {
+   "bytes": 395,
+   "sha256": "af62b886f2988e8fe2a9624733597f16072725d39a8822c1f2831048c43d45dd"
+  },
   "work/actor-drafts/cast/olan_vey/deformation-review.json": {
    "bytes": 665,
    "sha256": "2da131ce7b790219624fff95bfdd0b3cb24a818a59207319aaca31425aa659aa"
@@ -7317,6 +7333,10 @@
   "work/actor-drafts/cast/oren_lusk_last_calendarer/textured.glb": {
    "bytes": 3750872,
    "sha256": "f41d9a560494a40582e72d00371e932875cffb743212f5ef6cf68036cd16004b"
+  },
+  "work/actor-drafts/cast/oren_lusk_last_calendarer/webgl-pose-review.json": {
+   "bytes": 364,
+   "sha256": "40f2964e4254dedc3232c16dc42eaee91f98b99f95be7d42ba358d0591e8223c"
   },
   "work/actor-drafts/cast/orik_senn/deformation-review.json": {
    "bytes": 666,
@@ -7473,6 +7493,10 @@
   "work/actor-drafts/cast/orris_pale/textured.glb": {
    "bytes": 3165204,
    "sha256": "a2ac184c53e5fb39a080fc8ec1e60752f451840aebdb33228657472c1598eebc"
+  },
+  "work/actor-drafts/cast/orris_pale/webgl-pose-review.json": {
+   "bytes": 364,
+   "sha256": "7729be94dce46d96aefa95f499e246585e738a3dc36b536c9be93d3138399b6f"
   },
   "work/actor-drafts/cast/parn_exit_law/deformation-review.json": {
    "bytes": 661,
@@ -9147,8 +9171,8 @@
    "sha256": "e6a5518e08205dcbf2f49822608b9d329129864f6bd852e349be3302e6c1d8ff"
   },
   "work/bake-actor-concept.py": {
-   "bytes": 3323,
-   "sha256": "fd30edf6f2103172e3e937b9eb457c90cf9e1d508027a70895a8526f57c16f35"
+   "bytes": 4041,
+   "sha256": "51f7069eb5d1bdd36e5f2ac043e917d73c6953c4ee92a2dbc328d59b5a9027f8"
   },
   "work/bell-warden-pilot.glb": {
    "bytes": 561836,

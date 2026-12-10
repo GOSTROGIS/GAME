@@ -1,0 +1,13 @@
+{
+  "joint": "screen.hinge",
+  "bones": 20,
+  "skinnedMeshes": 36,
+  "sampledVertices": 5511,
+  "movedVertices": 1194,
+  "peakTravelInModelDiagonals": 0.11595604573492552,
+  "changedPixels": 15613,
+  "modelPixels": 80636,
+  "animationClips": 0,
+  "model": "nima-sorn-keeper-of-one-shadow-authored.glb",
+  "sha256": "081e64611f858afb433e45ee6c608294c3cb2cd9afa7dcfa6d46a7e42af9621c"
+}
