@@ -1,0 +1,86 @@
+{
+  "mid.left.hip": {
+    "tipVertices": 415,
+    "tipTravel": 0.06337646260576986,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0617240682977707
+  },
+  "mid.left.knee": {
+    "tipVertices": 415,
+    "tipTravel": 0.05418057968551884,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0296210895015945
+  },
+  "front.left.hip": {
+    "tipVertices": 274,
+    "tipTravel": 0.08603442396002335,
+    "shellTravel": 0.0,
+    "otherTipTravel": 9.898330813721327e-09,
+    "stretch99": 1.0357882302484387
+  },
+  "front.left.knee": {
+    "tipVertices": 274,
+    "tipTravel": 0.06284575567652424,
+    "shellTravel": 0.0,
+    "otherTipTravel": 9.898330813721327e-09,
+    "stretch99": 1.015572903655407
+  },
+  "fang.left.hip": {
+    "tipVertices": 261,
+    "tipTravel": 0.09704705011660969,
+    "shellTravel": 0.0,
+    "otherTipTravel": 9.898330813721327e-09,
+    "stretch99": 1.132635646331876
+  },
+  "fang.left.knee": {
+    "tipVertices": 261,
+    "tipTravel": 0.08569315672327771,
+    "shellTravel": 0.0,
+    "otherTipTravel": 9.898330813721327e-09,
+    "stretch99": 1.1049698051283707
+  },
+  "fang.right.hip": {
+    "tipVertices": 164,
+    "tipTravel": 0.14542623370065247,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.9593323254885306e-08,
+    "stretch99": 1.2732539997005003
+  },
+  "fang.right.knee": {
+    "tipVertices": 164,
+    "tipTravel": 0.05120674426655304,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.9593323254885306e-08,
+    "stretch99": 1.0082875634702015
+  },
+  "front.right.hip": {
+    "tipVertices": 197,
+    "tipTravel": 0.07728797021293393,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.1995061044860634e-08,
+    "stretch99": 1.0113961274267358
+  },
+  "front.right.knee": {
+    "tipVertices": 197,
+    "tipTravel": 0.05654950706597855,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.1995061044860634e-08,
+    "stretch99": 1.0015303249353806
+  },
+  "rear.right.hip": {
+    "tipVertices": 240,
+    "tipTravel": 0.07109747645784058,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.1995061044860634e-08,
+    "stretch99": 1.0222651758595485
+  },
+  "rear.right.knee": {
+    "tipVertices": 240,
+    "tipTravel": 0.0541138544828788,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.1995061044860634e-08,
+    "stretch99": 1.0107573264287402
+  }
+}

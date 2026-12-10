@@ -1,0 +1,13 @@
+{
+  "joint": "front.left.hip",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 525,
+  "movedVertices": 60,
+  "peakTravelInModelDiagonals": 0.04723133190969889,
+  "changedPixels": 4537,
+  "modelPixels": 57444,
+  "animationClips": 0,
+  "model": "mirror-beetle-authored.glb",
+  "sha256": "619bec011b52eef7aeb19f5ba921e312e3ed1617419bb7b877a5b7de21b99cd9"
+}

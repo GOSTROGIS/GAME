@@ -1,0 +1,58 @@
+{
+  "back.left.hip": {
+    "tipVertices": 685,
+    "tipTravel": 0.09254057064389155,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0162004455074156
+  },
+  "back.left.knee": {
+    "tipVertices": 685,
+    "tipTravel": 0.05956437175969035,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0120489563233284
+  },
+  "front.left.hip": {
+    "tipVertices": 473,
+    "tipTravel": 0.09648596540521766,
+    "shellTravel": 0.0,
+    "otherTipTravel": 5.106537937330483e-08,
+    "stretch99": 1.083641924284191
+  },
+  "front.left.knee": {
+    "tipVertices": 473,
+    "tipTravel": 0.06617910154124404,
+    "shellTravel": 0.0,
+    "otherTipTravel": 5.106537937330483e-08,
+    "stretch99": 1.014174647654325
+  },
+  "front.right.hip": {
+    "tipVertices": 600,
+    "tipTravel": 0.10136157990491362,
+    "shellTravel": 0.0,
+    "otherTipTravel": 5.106537937330483e-08,
+    "stretch99": 1.0640804163556066
+  },
+  "front.right.knee": {
+    "tipVertices": 600,
+    "tipTravel": 0.06493043117892147,
+    "shellTravel": 0.0,
+    "otherTipTravel": 5.106537937330483e-08,
+    "stretch99": 1.010193751026894
+  },
+  "back.right.hip": {
+    "tipVertices": 919,
+    "tipTravel": 0.120999452289018,
+    "shellTravel": 0.0,
+    "otherTipTravel": 5.106537937330483e-08,
+    "stretch99": 1.2881457826677354
+  },
+  "back.right.knee": {
+    "tipVertices": 919,
+    "tipTravel": 0.06372909201928272,
+    "shellTravel": 0.0,
+    "otherTipTravel": 5.106537937330483e-08,
+    "stretch99": 1.0095894641689744
+  }
+}

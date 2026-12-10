@@ -13,9 +13,14 @@ low = Vector([min(p[i] for p in points) for i in range(3)])
 high = Vector([max(p[i] for p in points) for i in range(3)])
 center = (low + high) / 2
 span = max(high - low)
-if any(v in options for v in ['--step','--tripod-step','--mooring-step','--bell-step','--reed-step','--knot-step']):
+if any(v in options for v in ['--step','--tripod-step','--mooring-step','--bell-step','--reed-step','--knot-step','--carapace-step']):
     armature = next(ob for ob in scene.objects if ob.type == 'ARMATURE')
     rotations=[('upper_arm.L',.4),('upper_arm.R',-.4),('thigh.L',-.4),('thigh.R',.4)]
+    if '--carapace-step' in options:
+        rotations=[]
+        for i,hip in enumerate(b for b in armature.pose.bones if b.name.endswith('.hip')):
+            sign=1 if i%2==0 else -1
+            rotations.extend([(hip.name,.27*sign),(hip.name[:-3]+'knee',-.19*sign)])
     if '--tripod-step' in options:
         rotations=[('port.strut',.36),('port.spike',-.22),('aft.strut',-.28),
                    ('starboard.strut',.12),('ballast.port',-.30),('ballast.starboard',.25)]
@@ -71,4 +76,5 @@ for view, direction in [('front',(0,-1,0)), ('side',(1,0,0)), ('rear',(0,1,0)), 
     camera.rotation_euler = (center-camera.location).to_track_quat('-Z','Y').to_euler()
     scene.render.filepath = str((Path(folder) / (view + '.png')).resolve())
     bpy.ops.render.render(write_still=True)
+
 

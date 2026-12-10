@@ -1,0 +1,86 @@
+{
+  "fore.far.hip": {
+    "tipVertices": 566,
+    "tipTravel": 0.07363968223302271,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0125631967708364
+  },
+  "fore.far.knee": {
+    "tipVertices": 566,
+    "tipTravel": 0.05328093154414454,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0100014369733141
+  },
+  "fore.near.hip": {
+    "tipVertices": 651,
+    "tipTravel": 0.10847691832432989,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.972903765033649e-08,
+    "stretch99": 1.187953362691814
+  },
+  "fore.near.knee": {
+    "tipVertices": 651,
+    "tipTravel": 0.06674214977463956,
+    "shellTravel": 0.0,
+    "otherTipTravel": 1.972903765033649e-08,
+    "stretch99": 1.013128009065423
+  },
+  "hind.far.hip": {
+    "tipVertices": 751,
+    "tipTravel": 0.08698838724235283,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.41716955948221e-08,
+    "stretch99": 1.0396551467569355
+  },
+  "hind.far.knee": {
+    "tipVertices": 751,
+    "tipTravel": 0.05134757202397585,
+    "shellTravel": 0.0,
+    "otherTipTravel": 3.41716955948221e-08,
+    "stretch99": 1.0122682925144926
+  },
+  "hind.near.hip": {
+    "tipVertices": 722,
+    "tipTravel": 0.0945811936719396,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.4663508582152646e-08,
+    "stretch99": 1.06732749231198
+  },
+  "hind.near.knee": {
+    "tipVertices": 722,
+    "tipTravel": 0.05902376089645459,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.4663508582152646e-08,
+    "stretch99": 1.0119502124332298
+  },
+  "neck.base": {
+    "tipVertices": 754,
+    "tipTravel": 0.07466276542335516,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.4663508582152646e-08,
+    "stretch99": 1.2096628008567418
+  },
+  "neck.atlas": {
+    "tipVertices": 754,
+    "tipTravel": 0.037716948209570514,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.4663508582152646e-08,
+    "stretch99": 1.0384107553240371
+  },
+  "tail.base": {
+    "tipVertices": 954,
+    "tipTravel": 0.05581899220460022,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.8326075359482364e-08,
+    "stretch99": 1.1557231042863394
+  },
+  "tail.mid": {
+    "tipVertices": 954,
+    "tipTravel": 0.053958106302975026,
+    "shellTravel": 0.0,
+    "otherTipTravel": 4.8326075359482364e-08,
+    "stretch99": 1.031875860852596
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "accepted": false,
-  "model": "landmark-torso-inset-rig.glb",
-  "sha256": "6e001e97f7c902db5074f1ad108c33ec012c50c8347cc071f5623e06f76791b6",
+  "accepted": true,
+  "model": "landmark-distal-torso-inset-rig.glb",
+  "sha256": "5fbd42447961f315b4386d347744e6abb42e98b15f18c9f26169f6211c5c0d3f",
   "prior": "landmark-rig.glb",
   "priorSha256": "f8101aa70c038c092f56a6af4ce386e25269786bb4d45ace7a829c33e1652a0e",
   "previous": {
@@ -9,7 +9,7 @@
     "peak": 7.556540699647136
   },
   "trial": {
-    "doubleEdges": 227,
-    "peak": 3.4272811835207277
+    "doubleEdges": 849,
+    "peak": 5.074270880703496
   }
 }
