@@ -1,0 +1,50 @@
+{
+  "west.stalk.1": {
+    "west compass lens": 0.12551253835728637,
+    "north compass lens": 0.0,
+    "east compass lens": 0.0,
+    "south compass lens": 0.0
+  },
+  "west.lens": {
+    "west compass lens": 0.048539869952783074,
+    "north compass lens": 0.0,
+    "east compass lens": 0.0,
+    "south compass lens": 0.0
+  },
+  "north.stalk.1": {
+    "west compass lens": 6.668059215396038e-08,
+    "north compass lens": 0.16034465357584435,
+    "east compass lens": 0.0,
+    "south compass lens": 0.0
+  },
+  "north.lens": {
+    "west compass lens": 6.668059215396038e-08,
+    "north compass lens": 0.04991387345038951,
+    "east compass lens": 0.0,
+    "south compass lens": 0.0
+  },
+  "east.stalk.1": {
+    "west compass lens": 6.668059215396038e-08,
+    "north compass lens": 3.073823419010265e-08,
+    "east compass lens": 0.15759436184810408,
+    "south compass lens": 0.0
+  },
+  "east.lens": {
+    "west compass lens": 6.668059215396038e-08,
+    "north compass lens": 3.073823419010265e-08,
+    "east compass lens": 0.04415258346265829,
+    "south compass lens": 0.0
+  },
+  "south.stalk.1": {
+    "west compass lens": 6.668059215396038e-08,
+    "north compass lens": 3.073823419010265e-08,
+    "east compass lens": 4.014703284958947e-08,
+    "south compass lens": 0.11873569382438755
+  },
+  "south.lens": {
+    "west compass lens": 6.668059215396038e-08,
+    "north compass lens": 3.073823419010265e-08,
+    "east compass lens": 4.014703284958947e-08,
+    "south compass lens": 0.031492359207980936
+  }
+}
