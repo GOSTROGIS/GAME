@@ -72,6 +72,19 @@ ordered=np.take_along_axis(field,indices,axis=1)
 weights=np.maximum(ordered[:,:4]-ordered[:,4:],1e-9)
 indices=indices[:,:4]
 weights/=weights.sum(1,keepdims=True)
+if '--diffuse' in sys.argv:
+    import subprocess
+    import tempfile
+    with tempfile.TemporaryDirectory(dir=folder) as scratch:
+        inputs=Path(scratch)/'source.npz'
+        result=Path(scratch)/'solution.npz'
+        mesh.data.calc_loop_triangles()
+        triangles=np.array([t.vertices[:] for t in mesh.data.loop_triangles])
+        np.savez(inputs,positions=p,weights=field/field.sum(1,keepdims=True),triangles=triangles)
+        radius=sys.argv[sys.argv.index('--diffuse')+1]
+        subprocess.run([str(work/'reconstruction-env/Scripts/python.exe'),str(work/'smooth-actor-skin.py'),str(inputs),str(result),radius],check=True)
+        with np.load(result) as data:
+            indices,weights=data['indices'],data['weights']
 for i in range(len(p)):
     for n,w in zip(indices[i],weights[i]):groups[n].add([i],float(w),'REPLACE')
 for obj in objects:
@@ -82,7 +95,8 @@ for obj in objects:
         obj.parent_bone='chest'
     obj.matrix_world=mat
 mesh.modifiers.new('Skin','ARMATURE').object=rig
-dest=folder/'landmark-rig.glb'
+variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
+dest=folder/(variant+'-rig.glb')
 bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(dest))
@@ -108,6 +122,6 @@ for name,distal in [('upper_arm.L','hand.L'),('upper_arm.R','hand.R'),('thigh.L'
     stats[name]=dict(distalVertices=len(ids),medianTravel=float(np.median(travel[ids])) if ids else None,
                      edgesStretchedDouble=int(np.sum(ratios>2)),maxStretch=float(ratios.max()))
     part.rotation_euler.x=0
-(folder/'deformation-review.json').write_text(json.dumps(stats,indent=2))
+(folder/('deformation-review.json' if variant=='landmark' else variant+'-deformation.json')).write_text(json.dumps(stats,indent=2))
 print(json.dumps(stats))
 
