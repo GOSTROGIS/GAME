@@ -1,0 +1,15 @@
+{
+  "accepted": false,
+  "model": "landmark-torso-inset-rig.glb",
+  "sha256": "0a4a989ea0c5086962b68b2517320fe521734f38dec2e8153d5b57af8fb16636",
+  "prior": "landmark-surface-rig.glb",
+  "priorSha256": "0828321e439ae0ec528a38dbc28221eeba694c7721b0b0891bccff92f04f72ec",
+  "previous": {
+    "doubleEdges": 1308,
+    "peak": 7.70772326734194
+  },
+  "trial": {
+    "doubleEdges": 538,
+    "peak": 4.507738247800881
+  }
+}
