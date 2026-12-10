@@ -7,7 +7,8 @@ model, folder, *options = sys.argv[sys.argv.index("--") + 1:]
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(Path(model).resolve()))
 scene = bpy.context.scene
-points = [ob.matrix_world @ Vector(p) for ob in scene.objects if ob.type == 'MESH' for p in ob.bound_box]
+bpy.context.view_layer.update()
+points = [ob.matrix_world @ Vector(p) for source in scene.objects if source.type == 'MESH' and source.visible_get() and not source.hide_render for ob in [source.evaluated_get(bpy.context.evaluated_depsgraph_get())] for p in ob.bound_box]
 low = Vector([min(p[i] for p in points) for i in range(3)])
 high = Vector([max(p[i] for p in points) for i in range(3)])
 center = (low + high) / 2
@@ -70,3 +71,4 @@ for view, direction in [('front',(0,-1,0)), ('side',(1,0,0)), ('rear',(0,1,0)), 
     camera.rotation_euler = (center-camera.location).to_track_quat('-Z','Y').to_euler()
     scene.render.filepath = str((Path(folder) / (view + '.png')).resolve())
     bpy.ops.render.render(write_still=True)
+

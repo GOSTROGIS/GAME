@@ -3,8 +3,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote,quote
 from urllib.request import Request,urlopen
-import csv,json,struct,subprocess,time
-w=Path(__file__).resolve().parent;rev='9c5b936de1e4877d630ab5d653a70cff05783008'
+import csv,json,struct,subprocess,sys,time
+w=Path(__file__).resolve().parent;rev=sys.argv[1]
 files=json.loads(subprocess.check_output(['git','-C',str(w/'GAME'),'show',rev+':actor-production/manifest.json']))['files']
 class Models(HTMLParser):
  def __init__(self):super().__init__();self.paths=[]
@@ -28,3 +28,4 @@ with ThreadPoolExecutor(max_workers=6) as pool:rows=list(pool.map(verify,parser.
 with (w.parent/'outputs/public-model-download-check.csv').open('w',newline='') as fp:
  writer=csv.writer(fp);writer.writerow(['productionFile','httpStatus','glbDeclaredBytes']);writer.writerows(rows)
 print('Verified 298 public GLB headers and declared sizes at',rev)
+

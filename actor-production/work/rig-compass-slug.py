@@ -44,18 +44,29 @@ def bone(name,a,b,parent=None):
     joint=rig.data.edit_bones.new(name);joint.head=a;joint.tail=b
     if parent:joint.parent=rig.data.edit_bones[parent]
 bone('mantle',pixel(160,340),pixel(220,280))
+bone('tail.base',pixel(268,291),pixel(349,325),'mantle')
+bone('tail.tip',pixel(349,325),pixel(444,360),'tail.base')
 bpy.ops.object.mode_set(mode='OBJECT')
 def bind(obj,joints):
     groups={n:obj.vertex_groups.new(name=n) for n in dict.fromkeys(joints)}
     for i,name in enumerate(joints):groups[name].add([i],1,'REPLACE')
     obj.parent=rig;obj.modifiers.new('Slug movement','ARMATURE').object=rig
-bind(body,['mantle']*len(body.data.vertices))
+body.parent=rig
+body.modifiers.new('Gliding mantle','ARMATURE').object=rig
+bg=[body.vertex_groups.new(name=n) for n in ('mantle','tail.base','tail.tip')]
+for v in body.data.vertices:
+    x=(v.co.x-low[0])/span[0]
+    a=np.clip((x-.52)/.15,0,1);b=np.clip((x-.70)/.12,0,1)
+    for g,wt in zip(bg,[1-a,a-b,b]):
+        if wt>0:g.add([v.index],float(wt),'REPLACE')
 def mat(name,color,metal):
     m=bpy.data.materials.new(name);m.diffuse_color=(*color,1);m.use_nodes=True
     bs=m.node_tree.nodes.get('Principled BSDF');bs.inputs['Base Color'].default_value=(*color,1);bs.inputs['Metallic'].default_value=metal;bs.inputs['Roughness'].default_value=.55
     return m
 hide=mat('Dark pleated dermis',(.093,.072,.048),.12)
 ridge=mat('Ochre stalk ridges',(.16,.124,.083),.18)
+brass=mat('Worn compass bezel',(.40,.23,.075),.65)
+glass=mat('Convex compass glass',(.15,.22,.21),.44)
 specs=[('west',70,124,180,[(144,249),(137,219),(119,194),(100,173)],.50),
        ('north',123,180,158,[(225,251),(204,214),(178,179),(151,149)],.34),
        ('east',195,253,159,[(151,251),(172,220),(200,184),(220,150)],.73),
@@ -80,7 +91,10 @@ for label,x0,x1,ycut,route,depth in specs:
     bm.to_mesh(eye.data);bm.free()
     ep=np.array([tuple(v.co) for v in eye.data.vertices])
     path=np.array([pixel(x,y) for x,y in route])
-    path[:,1]=np.linspace(low[1]+span[1]*depth,np.median(ep[:,1]),len(path))
+    root_depth={'west':-.077,'east':-.095,'north':-.032,'south':-.076}[label]*span[0]
+    path[:,1]=np.linspace(root_depth,np.median(ep[:,1]),len(path))
+    if label in ('east','north'):
+        path[:,1]+=np.sin(np.linspace(0,math.pi,len(path)))*span[0]*(.033 if label=='east' else -.033)
     lens=ep.mean(0)
     bpy.context.view_layer.objects.active=rig;bpy.ops.object.mode_set(mode='EDIT')
     names=[]
@@ -89,13 +103,30 @@ for label,x0,x1,ycut,route,depth in specs:
         bone(name,a,b,names[-1] if names else 'mantle');names.append(name)
     eyejoint=label+'.lens';bone(eyejoint,path[-1],lens,names[-1])
     bpy.ops.object.mode_set(mode='OBJECT');bind(eye,[eyejoint]*len(ep))
+    # Set a convex compass behind its narrow brass rim, flush to the painted lens face.
+    x,y={'west':(104,144),'north':(156,122),'east':(226,128),'south':(291,166)}[label]
+    c=np.array(pixel(x,y))
+    near=ep[np.linalg.norm((ep-c)[:,[0,2]],axis=1)<.027*span[0]]
+    c[1]=np.min(near[:,1]) if len(near) else ep[:,1].min()
+    for n,r,offset,material in [('rim',.020,.001,brass),('glass',.016,.004,glass)]:
+        at=c.copy();at[1]-=offset*span[0]
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=24,ring_count=12,location=at)
+        disc=bpy.context.object;disc.name=label+' '+n
+        disc.scale=span[0]*np.array([r,r*.35,r*1.18])
+        bpy.ops.object.transform_apply(location=False,rotation=False,scale=True)
+        disc.data.materials.append(material)
+        for face in disc.data.polygons:face.use_smooth=True
+        bind(disc,[eyejoint]*len(disc.data.vertices))
     # Overlapping ring rows use blended joints so bends do not open seams.
     rings=6;steps=20;verts=[];faces=[];influences=[]
     for k in range((len(path)-1)*rings+1):
         i=min(k//rings,len(path)-2);t=k/rings-i
-        a,b=path[i:i+2];center=a*(1-t)+b*t
+        a,b=path[i:i+2]
         last=path[max(0,i-1)];nxt=path[min(i+2,len(path)-1)]
-        tangent=(b-last)*(1-t)+(nxt-a)*t;tangent/=np.linalg.norm(tangent)
+        m0=(b-last)*.5;m1=(nxt-a)*.5
+        center=(2*t**3-3*t*t+1)*a+(t**3-2*t*t+t)*m0+(-2*t**3+3*t*t)*b+(t**3-t*t)*m1
+        tangent=(6*t*t-6*t)*a+(3*t*t-4*t+1)*m0+(-6*t*t+6*t)*b+(3*t*t-2*t)*m1
+        tangent/=np.linalg.norm(tangent)
         u=np.cross(tangent,[0,1,0]);u/=np.linalg.norm(u);v=np.cross(tangent,u)
         radius=span[0]*(.022-.007*k/((len(path)-1)*rings))*(1+.045*math.cos(k*1.6))
         for j in range(steps):
@@ -133,6 +164,15 @@ for label,base,lens,o in attachments:
         assert movement[o]>.005 and all(movement[n]<.0001 for n in movement if n!=o),(name,movement)
         report[name]=movement
         joint.rotation_euler.x=0
+bodyname='Compass shell and mantle'
+base=xyz(bodyname)
+for name in ('tail.base','tail.tip'):
+    joint=rig.pose.bones[name];joint.rotation_mode='XYZ';joint.rotation_euler.x=.38
+    delta=np.linalg.norm(xyz(bodyname)-base,axis=1)/span[0]
+    still=float(delta[base[:,0]<low[0]+.45*span[0]].max())
+    assert delta.max()>.012 and still<.0001,(name,delta.max(),still)
+    report[name]={'peak':float(delta.max()),'front':still}
+    joint.rotation_euler.x=0
 (d/'compass-pose-review.json').write_text(json.dumps(report,indent=2))
-print('Eight independent eye and stalk tests passed')
+print('Ten stalk, lens and tail isolation checks passed')
 
