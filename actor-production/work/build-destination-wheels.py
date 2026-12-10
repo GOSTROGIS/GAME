@@ -44,7 +44,9 @@ base=rig.data.edit_bones.new('chassis');base.head=point(280,280);base.tail=point
 horizontal=Vector((.57,.82,0)).normalized()
 up=Vector((.12,-.085,1)).normalized();axis=horizontal.cross(up).normalized()
 groups=[]
-remove=v>306
+# The old wheel fragments extend behind the visible side of the cart.
+# Cut across the entire undercarriage at deck level before fitting the axles.
+remove=v>(255+np.clip((u-210)/300,0,1)*17)
 bells=[]
 for i,(x,y,r,h) in enumerate([(151,120,11,22),(151,171,10,22),(416,79,13,25),(484,162,9,22)]):
     lip=point(x,y+h);c=point(x,y,lip.y)
@@ -113,6 +115,13 @@ def finish(name,data,joint):
     for f,idx in zip(m.polygons,mats):f.material_index=idx
     bind(o,joint)
 mounts=([],[],[])
+for side in [-1,1]:
+    beam=[]
+    for x,y in [(73,253),(142,253),(218,254),(313,248),(404,258),(487,267),(527,271)]:
+        pos=point(x,y);pos.y+=side*span[1]*.14
+        beam.append(pos)
+    for a,b in zip(beam,beam[1:]):
+        rod(*mounts,a,b,float(sz)*6,float(sz)*6,2,8)
 for label,c,r,anchor,i in groups:
     data=([],[],[]);spokes=8 if i%3 else 10
     ring(*data,c,r,[(.80,-.10),(.98,-.10),(1,-.075),(1,.075),(.98,.10),(.80,.10)],0)
@@ -173,3 +182,38 @@ for label,c,r,h in bells:
     bone.rotation_euler.x=0
 (folder/'arrival-bell-review.json').write_text(json.dumps(bell_report,indent=2))
 print('Verified',len(report),'axles with fixed carriers and adjacent wheels')
+# Batch the rigid hardware by material for the browser, retaining each joint's weights.
+# Keep the separated Blender test above for independent axle and bell assertions.
+bpy.ops.object.select_all(action='DESELECT')
+hardware=[o for o in bpy.context.scene.objects if o.type=='MESH' and o.name!='Processional gate']
+for o in hardware:o.select_set(True)
+bpy.context.view_layer.objects.active=max(hardware,key=lambda o:len(o.data.vertices))
+bpy.ops.object.join()
+bpy.context.object.name='Carriage hardware'
+for b in rig.pose.bones:b.matrix_basis.identity()
+bpy.context.view_layer.update()
+bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.import_scene.gltf(filepath=str(dest))
+rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE')
+hardware=next(o for o in bpy.context.scene.objects if o.name=='Carriage hardware')
+meshname=hardware.name
+rest=coords(meshname)
+def owned(label):
+    idx=hardware.vertex_groups[label].index
+    return [v.index for v in hardware.data.vertices if any(g.group==idx and g.weight>.99 for g in v.groups)]
+after={}
+for label,_,_,_,_ in groups:
+    ids=owned(label);other=owned('chassis')
+    bone=rig.pose.bones[label];bone.rotation_mode='XYZ';bone.rotation_euler.y=.65
+    travel=np.linalg.norm(coords(meshname)-rest,axis=1)
+    assert len(ids)>20 and travel[ids].max()>.005 and travel[other].max()<1.e-5
+    after[label]=float(travel[ids].max())
+    bone.rotation_euler.y=0
+for label,*_ in bells:
+    ids=owned(label);bone=rig.pose.bones[label];bone.rotation_mode='XYZ';bone.rotation_euler.x=.4
+    travel=np.linalg.norm(coords(meshname)-rest,axis=1)
+    assert len(ids)>20 and travel[ids].max()>.003 and travel[owned('chassis')].max()<1.e-5
+    after[label]=float(travel[ids].max());bone.rotation_euler.x=0
+(folder/'merged-hardware-pose-review.json').write_text(json.dumps(after,indent=2))
+print('Reimported packed game model and verified',len(after),'moving hardware joints')
