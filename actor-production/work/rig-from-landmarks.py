@@ -113,6 +113,9 @@ if '--torso-residual' in sys.argv:
     # Use chest support above the shoulders and pelvis support below the belt.
     # Keep both anchors through the transition so neighboring faces stay continuous.
     scores=field/field.sum(1,keepdims=True)
+    if '--distal-emphasis' in sys.argv:
+        scores=scores**1.5
+        scores/=scores.sum(1,keepdims=True)
     allowed=np.array([j for j in range(scores.shape[1]) if j not in (0,2)])
     rank=allowed[np.argsort(-scores[:,allowed],axis=1)[:,:3]]
     top=np.take_along_axis(scores,rank,axis=1)
@@ -146,6 +149,7 @@ for obj in objects:
     obj.matrix_world=mat
 mesh.modifiers.new('Skin','ARMATURE').object=rig
 variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
+if '--distal-emphasis' in sys.argv:variant+='-distal'
 if '--torso-residual' in sys.argv:variant+='-torso'
 if '--root-residual' in sys.argv:variant+='-residual'
 if '--inset' in sys.argv:variant+='-inset'
@@ -196,6 +200,7 @@ for name,distal in [('upper_arm.L','hand.L'),('upper_arm.R','hand.R'),('thigh.L'
 (folder/(variant+'-strain-map.json' if '--map' in sys.argv else
          'deformation-review.json' if variant=='landmark' else variant+'-deformation.json')).write_text(json.dumps(stats,indent=2))
 print({name:record['maxStretch'] for name,record in stats.items()})
+
 
 
 
