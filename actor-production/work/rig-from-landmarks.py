@@ -124,7 +124,18 @@ for name,distal in [('upper_arm.L','hand.L'),('upper_arm.R','hand.R'),('thigh.L'
     travel=np.linalg.norm(posed-rest,axis=1)/height
     stats[name]=dict(distalVertices=len(ids),medianTravel=float(np.median(travel[ids])) if ids else None,
                      edgesStretchedDouble=int(np.sum(ratios>2)),maxStretch=float(ratios.max()))
+    if '--map' in sys.argv:
+        eligible=edges[initial>1e-5]
+        # Use the same frontal projection as the landmark fitter.
+        centers=rest[eligible].mean(axis=1)
+        uv=(centers[:,[0,2]]-lo[[0,2]])/(hi-lo)[[0,2]]
+        uv[:,1]=1-uv[:,1]
+        affected=np.flatnonzero(ratios>2)
+        stats[name]['stretchedEdgesUV']=[
+            [round(float(uv[i,0]),4),round(float(uv[i,1]),4),round(float(ratios[i]),2)]
+            for i in affected]
     part.rotation_euler.x=0
-(folder/('deformation-review.json' if variant=='landmark' else variant+'-deformation.json')).write_text(json.dumps(stats,indent=2))
-print(json.dumps(stats))
+(folder/(variant+'-strain-map.json' if '--map' in sys.argv else
+         'deformation-review.json' if variant=='landmark' else variant+'-deformation.json')).write_text(json.dumps(stats,indent=2))
+print({name:record['maxStretch'] for name,record in stats.items()})
 
