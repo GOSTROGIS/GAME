@@ -1,13 +1,13 @@
 {
-  "joint": "cyan.plate",
-  "bones": 7,
+  "joint": "claw.5",
+  "bones": 15,
   "skinnedMeshes": 1,
   "sampledVertices": 517,
-  "movedVertices": 375,
-  "peakTravelInModelDiagonals": 0.1351549898715232,
-  "changedPixels": 71128,
-  "modelPixels": 79568,
+  "movedVertices": 14,
+  "peakTravelInModelDiagonals": 0.020430724306088194,
+  "changedPixels": 1704,
+  "modelPixels": 77201,
   "animationClips": 0,
-  "model": "prism-larva-authored.glb",
-  "sha256": "eed8d207e2489950a9805f2b4529c3733cc25f9d9510a46c58c2c519254d1f20"
+  "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598",
+  "model": "prism-larva-authored.glb"
 }

@@ -1,0 +1,13 @@
+{
+  "joint": "upper_arm.L",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 513,
+  "movedVertices": 184,
+  "peakTravelInModelDiagonals": 0.1919201273639918,
+  "changedPixels": 45419,
+  "modelPixels": 85986,
+  "animationClips": 0,
+  "model": "landmark-surface-rig.glb",
+  "sha256": "794e2580b25c21ab867785238b8c3ad78859556a8c82ddd527503eaf51c2acd5"
+}

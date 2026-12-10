@@ -1,38 +1,86 @@
 {
   "indigo.plate": {
-    "vertices": 1621,
-    "peakTravel": 0.17853207649355934,
-    "fixedRootTravel": 0.0008845279604189412,
-    "stretch99": 1.1914267726224597
+    "vertices": 1044,
+    "peakTravel": 0.17853205562852187,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.1558981378706084
   },
   "cyan.plate": {
-    "vertices": 1812,
-    "peakTravel": 0.18789572043876795,
+    "vertices": 1026,
+    "peakTravel": 0.1878956826043069,
     "fixedRootTravel": 0.0,
-    "stretch99": 1.1752127325299224
+    "stretch99": 1.1745179635197005
   },
   "ochre.plate": {
-    "vertices": 1083,
-    "peakTravel": 0.1552897313292953,
+    "vertices": 980,
+    "peakTravel": 0.15528972328207338,
     "fixedRootTravel": 0.0,
-    "stretch99": 1.2415544819552204
+    "stretch99": 1.2429815710282157
   },
   "amber.plate": {
-    "vertices": 1727,
-    "peakTravel": 0.13046283860646343,
+    "vertices": 1543,
+    "peakTravel": 0.13046281644798108,
     "fixedRootTravel": 0.0,
-    "stretch99": 1.2477162313048473
+    "stretch99": 1.1697175791962544
   },
   "charcoal.plate": {
-    "vertices": 1643,
-    "peakTravel": 0.09173603491743017,
+    "vertices": 1054,
+    "peakTravel": 0.09173603537137862,
     "fixedRootTravel": 0.0,
-    "stretch99": 1.1084193788868177
+    "stretch99": 1.0841038004175365
   },
   "red.plate": {
-    "vertices": 2571,
-    "peakTravel": 0.06813814682692926,
+    "vertices": 2027,
+    "peakTravel": 0.06813812434033123,
     "fixedRootTravel": 0.0,
-    "stretch99": 1.1414880082321028
+    "stretch99": 1.0590736005992212
+  },
+  "claw.1": {
+    "vertices": 62,
+    "peakTravel": 0.0557210392981874,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.0725557968260022
+  },
+  "claw.2": {
+    "vertices": 399,
+    "peakTravel": 0.03543058579066179,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.0116727083698167
+  },
+  "claw.3": {
+    "vertices": 379,
+    "peakTravel": 0.08128433476903853,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.040353265233327
+  },
+  "claw.4": {
+    "vertices": 539,
+    "peakTravel": 0.11054949592984635,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.1778081609302393
+  },
+  "claw.5": {
+    "vertices": 251,
+    "peakTravel": 0.0350077197711416,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.0002012937736517
+  },
+  "claw.6": {
+    "vertices": 207,
+    "peakTravel": 0.03318330915501965,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.0000032650320863
+  },
+  "claw.7": {
+    "vertices": 328,
+    "peakTravel": 0.09145221747375085,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.0034592617667533
+  },
+  "claw.8": {
+    "vertices": 273,
+    "peakTravel": 0.03420462253632193,
+    "fixedRootTravel": 0.0,
+    "stretch99": 1.000003268176107
   }
 }
