@@ -109,6 +109,19 @@ if '--root-residual' in sys.argv:
     kept=top[:,:3]-top[:,3:4]
     indices=np.column_stack([np.zeros(len(p),dtype=int),rank[:,:3]])
     weights=np.column_stack([1-kept.sum(1),kept])
+if '--torso-residual' in sys.argv:
+    # Use chest support above the shoulders and pelvis support below the belt.
+    # Keep both anchors through the transition so neighboring faces stay continuous.
+    scores=field/field.sum(1,keepdims=True)
+    allowed=np.array([j for j in range(scores.shape[1]) if j not in (0,2)])
+    rank=allowed[np.argsort(-scores[:,allowed],axis=1)[:,:3]]
+    top=np.take_along_axis(scores,rank,axis=1)
+    kept=top[:,:2]-top[:,2:3]
+    support=1-kept.sum(1)
+    chest_share=np.clip((p[:,2]-hip[2])/(shoulder[2]-hip[2]),0,1)
+    chest_share=chest_share*chest_share*(3-2*chest_share)
+    indices=np.column_stack([np.zeros(len(p),dtype=int),np.full(len(p),2),rank[:,:2]])
+    weights=np.column_stack([support*(1-chest_share),support*chest_share,kept])
 if '--diffuse' in sys.argv:
     import subprocess
     import tempfile
@@ -133,6 +146,7 @@ for obj in objects:
     obj.matrix_world=mat
 mesh.modifiers.new('Skin','ARMATURE').object=rig
 variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
+if '--torso-residual' in sys.argv:variant+='-torso'
 if '--root-residual' in sys.argv:variant+='-residual'
 if '--inset' in sys.argv:variant+='-inset'
 if '--rebuilt-body' in sys.argv:
@@ -182,6 +196,7 @@ for name,distal in [('upper_arm.L','hand.L'),('upper_arm.R','hand.R'),('thigh.L'
 (folder/(variant+'-strain-map.json' if '--map' in sys.argv else
          'deformation-review.json' if variant=='landmark' else variant+'-deformation.json')).write_text(json.dumps(stats,indent=2))
 print({name:record['maxStretch'] for name,record in stats.items()})
+
 
 
 
