@@ -1,13 +1,13 @@
 {
-  "joint": "west.stalk.1",
+  "joint": "tail.base",
   "bones": 22,
   "skinnedMeshes": 25,
   "sampledVertices": 9982,
-  "movedVertices": 2178,
-  "peakTravelInModelDiagonals": 0.039147577894699755,
-  "changedPixels": 4837,
-  "modelPixels": 69622,
+  "movedVertices": 257,
+  "peakTravelInModelDiagonals": 0.07738042360634034,
+  "changedPixels": 22320,
+  "modelPixels": 68766,
   "animationClips": 0,
-  "sha256": "30c4fc85c1e8ea35b5fc9d379babcc91176f945172c3aba83335467fd9c86063",
-  "model": "compass-slug-authored.glb"
+  "model": "compass-slug-authored.glb",
+  "sha256": "30c4fc85c1e8ea35b5fc9d379babcc91176f945172c3aba83335467fd9c86063"
 }

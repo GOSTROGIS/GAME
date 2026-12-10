@@ -17,6 +17,12 @@ for row in rows:
   candidate=d/selected['model']
   if candidate.is_file() and hashlib.sha256(candidate.read_bytes()).hexdigest()==selected['sha256']:
    models.insert(3,candidate)
+ supported=d/'supported-skin-draft.json'
+ if supported.exists():
+  trial=json.loads(supported.read_text())
+  candidate=d/trial['model']
+  if trial['accepted'] and candidate.is_file() and hashlib.sha256(candidate.read_bytes()).hexdigest()==trial['sha256']:
+   models.insert(3,candidate)
  if row['key']=='origins/bell_warden':models.insert(0,w/'bell-warden-rig-draft.glb')
  model=next((g for g in models if g.is_file()),None)
  if model is None:continue
@@ -37,3 +43,4 @@ for row in rows:
  success+=1;print(row['key'],joint,record['changedPixels'],flush=True)
 print('Passed',success,'failed',failures,flush=True)
 if failures:raise SystemExit(1)
+
