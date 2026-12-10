@@ -9,6 +9,11 @@ work=Path(__file__).resolve().parent
 folder=work/'actor-drafts'/sys.argv[sys.argv.index('--')+1]
 landmarks=np.array(json.loads((folder/'landmarks.json').read_text()))
 src=folder/('mantle-draft.glb' if (folder/'mantle-draft.glb').exists() else 'textured.glb')
+if '--rebuilt-body' in sys.argv:
+    src=folder/'body-textured.glb'
+    boxes=json.loads((folder/'body-reference-bounds.json').read_text())
+    old,new=np.asarray(boxes['original']),np.asarray(boxes['body'])
+    landmarks[:,:2]=(old[:2]+landmarks[:,:2]*(old[2:]-old[:2])-new[:2])/(new[2:]-new[:2])
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(src))
 objects=[o for o in bpy.context.scene.objects if o.type=='MESH']
@@ -117,6 +122,8 @@ for obj in objects:
     obj.matrix_world=mat
 mesh.modifiers.new('Skin','ARMATURE').object=rig
 variant='diffused-'+radius if '--diffuse' in sys.argv else 'landmark'
+if '--rebuilt-body' in sys.argv:
+    variant+='-body'
 if '--surface' in sys.argv:
     variant+='-surface'
 if '--tunic' in sys.argv:
