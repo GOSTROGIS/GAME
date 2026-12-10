@@ -6,11 +6,17 @@ runner=w/'GAME/tools/gallery/test-actor-runtime.mjs'
 browser=os.getenv('ACTOR_REVIEW_BROWSER') or shutil.which('chrome') or 'C:/Program Files/Google/Chrome/Application/chrome.exe'
 env=dict(os.environ,ACTOR_REVIEW_BROWSER=browser)
 rows=json.loads((w/'GAME/assets/3d/actors/roster.json').read_text())
-preferred=['screen.hinge','axle.01','port.strut','hawser.4','toll.bell','upper_arm.L','arm.L','fore.near.upper','tail.2']
+preferred=['screen.hinge','axle.01','port.strut','charm.port.outer','port.return','hawser.4','toll.bell','upper_arm.L','arm.L','fore.near.upper','tail.2']
 success=0;failures=[]
 for row in rows:
  d=w/'actor-drafts'/row['key'];name=d.name.replace('_','-')
  models=[d/(name+'-authored.glb'),d/'landmark-surface-tunic-rig.glb',d/'rig-draft.glb',d/'landmark-rig.glb']
+ selection=d/'selected-skin-draft.json'
+ if selection.exists():
+  selected=json.loads(selection.read_text())
+  candidate=d/selected['model']
+  if candidate.is_file() and hashlib.sha256(candidate.read_bytes()).hexdigest()==selected['sha256']:
+   models.insert(3,candidate)
  if row['key']=='origins/bell_warden':models.insert(0,w/'bell-warden-rig-draft.glb')
  model=next((g for g in models if g.is_file()),None)
  if model is None:continue
