@@ -74,7 +74,7 @@ for i in range(len(p)):
     for ind,wt in zip(idx[i],value[i]):groups[ind].add([i],float(wt),'REPLACE')
 mat=mesh.matrix_world.copy();mesh.parent=rig;mesh.matrix_world=mat
 mesh.modifiers.new('Fitted joints','ARMATURE').object=rig
-dest=d/(name.replace('_','-')+'-authored.glb')
+dest=d/'bell-base-rig.glb'
 bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(dest))
 mesh=next(o for o in bpy.context.scene.objects if o.type=='MESH')
