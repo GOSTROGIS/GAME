@@ -12,9 +12,13 @@ low = Vector([min(p[i] for p in points) for i in range(3)])
 high = Vector([max(p[i] for p in points) for i in range(3)])
 center = (low + high) / 2
 span = max(high - low)
-if '--step' in options:
+if '--step' in options or '--tripod-step' in options:
     armature = next(ob for ob in scene.objects if ob.type == 'ARMATURE')
-    for name,angle in [('upper_arm.L',.4),('upper_arm.R',-.4),('thigh.L',-.4),('thigh.R',.4)]:
+    rotations=[('upper_arm.L',.4),('upper_arm.R',-.4),('thigh.L',-.4),('thigh.R',.4)]
+    if '--tripod-step' in options:
+        rotations=[('port.strut',.36),('port.spike',-.22),('aft.strut',-.28),
+                   ('starboard.strut',.12),('ballast.port',-.30),('ballast.starboard',.25)]
+    for name,angle in rotations:
         bone = armature.pose.bones[name]
         bone.rotation_mode = 'XYZ'
         bone.rotation_euler.x = angle

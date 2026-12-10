@@ -1,0 +1,27 @@
+{
+  "port.strut": {
+    "tipVertices": 272,
+    "medianTravel": 0.10437000242857415,
+    "maximumShellTravel": 0.00027336866596991747
+  },
+  "aft.strut": {
+    "tipVertices": 513,
+    "medianTravel": 0.10430365338510544,
+    "maximumShellTravel": 0.0004581975783933751
+  },
+  "starboard.strut": {
+    "tipVertices": 147,
+    "medianTravel": 0.09686178570403615,
+    "maximumShellTravel": 0.00014400254987917467
+  },
+  "ballast.port": {
+    "tipVertices": 776,
+    "medianTravel": 0.07016305783312861,
+    "maximumShellTravel": 7.938173261396369e-06
+  },
+  "ballast.starboard": {
+    "tipVertices": 821,
+    "medianTravel": 0.0696117769984561,
+    "maximumShellTravel": 0.0004570633827830827
+  }
+}
