@@ -11,8 +11,8 @@
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
   },
   "outputs/actor-production-gallery.html": {
-   "bytes": 1242097,
-   "sha256": "74f3545acc337b2e03b9bc7de0e632a47e10921e3efbd024cf7aedf333d1cce2"
+   "bytes": 1240256,
+   "sha256": "d98237b0a16f33ad61c4cf09ee82e7ea0e3f3054ef11792d56b0049c9bb32e75"
   },
   "outputs/actor-reference-roster.csv": {
    "bytes": 35394,
@@ -23,8 +23,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 14717,
-   "sha256": "1e352a2bc8f1e72012cac0546c277f8e5b0c9ec2c64817b724635330687e8f77"
+   "bytes": 14838,
+   "sha256": "ecb3bf3e8bfd738a27001bd725e564668f54442a7036eb40aa33bfb534644ce2"
   },
   "outputs/anchored-quarantine-movement.png": {
    "bytes": 250873,
@@ -641,6 +641,14 @@
   "work/actor-drafts/bestiary/ash_husk/individual-design-views/side.png": {
    "bytes": 205911,
    "sha256": "ea4d19d888c5d5e0570f5aaed819f9b64e4987355573be4708ae4bdb925adaf2"
+  },
+  "work/actor-drafts/bestiary/ash_husk/landmarks-review.png": {
+   "bytes": 50959,
+   "sha256": "f83f95d2851bdc8e67e4dd5cb83201ee0e08ca0026e671f9ef0c2330b8d9744d"
+  },
+  "work/actor-drafts/bestiary/ash_husk/landmarks.json": {
+   "bytes": 2065,
+   "sha256": "d71b0f157f84a7b99b89a9eabed1fce64a57283357abd00d57b0c0a448365856"
   },
   "work/actor-drafts/bestiary/ash_husk/mask-draft.png": {
    "bytes": 1807684,
@@ -1541,6 +1549,14 @@
   "work/actor-drafts/bestiary/clinker_page/individual-design-views/side.png": {
    "bytes": 217828,
    "sha256": "bbbda4116f8dc80c4dda396ca0e33dda562cbbc1808f623b7557bfb14f42919e"
+  },
+  "work/actor-drafts/bestiary/clinker_page/landmarks-review.png": {
+   "bytes": 59640,
+   "sha256": "5c74c58b60c5461eae90303583759eb5b9d572010afc61f0c07566e61da7dba3"
+  },
+  "work/actor-drafts/bestiary/clinker_page/landmarks.json": {
+   "bytes": 2068,
+   "sha256": "739373cdf4bae27ee3617c540145ad5dcbc5e29a7775df0070c4d994dea5c1eb"
   },
   "work/actor-drafts/bestiary/clinker_page/mask-draft.png": {
    "bytes": 1678163,
@@ -5030,6 +5046,14 @@
    "bytes": 232169,
    "sha256": "995e41e85a114e52f7e7a2ac73c0d9e4cd29744668a62033f1ccd3ad926e4b86"
   },
+  "work/actor-drafts/bestiary/pyre_bailiff/landmarks-review.png": {
+   "bytes": 58329,
+   "sha256": "9ebbe998a7dc02ddb89dd06718ee18f1beadb268c0677d303ca37474fc8a951a"
+  },
+  "work/actor-drafts/bestiary/pyre_bailiff/landmarks.json": {
+   "bytes": 2063,
+   "sha256": "1a57911fb57755720c477be875defcaf42a11fd32ee0b4a7689961278d3b5979"
+  },
   "work/actor-drafts/bestiary/pyre_bailiff/mask-draft.png": {
    "bytes": 1798452,
    "sha256": "1adec3551994cfb0587142071ce58940ed932f3464bbefe25eb90ccefe03cd5b"
@@ -5093,6 +5117,14 @@
   "work/actor-drafts/bestiary/quenchless_smith/individual-design-views/side.png": {
    "bytes": 219417,
    "sha256": "8f0f587075a94cdf3b06608f3807c42ab434ebf5390591e59cb61e18db08189a"
+  },
+  "work/actor-drafts/bestiary/quenchless_smith/landmarks-review.png": {
+   "bytes": 59044,
+   "sha256": "52ea1b1e9502ba04c9f4d8fa632ab1e6aa4a4c1eccf9da20925d7485afa2c51d"
+  },
+  "work/actor-drafts/bestiary/quenchless_smith/landmarks.json": {
+   "bytes": 2067,
+   "sha256": "b62aaae43c0b2d4487cebd8212a6343649a44636717e7de5d252b551e354e12e"
   },
   "work/actor-drafts/bestiary/quenchless_smith/mask-draft.png": {
    "bytes": 1427976,
@@ -16883,8 +16915,8 @@
    "sha256": "3ef2bf02d5bc9ed162b61ccb04f066cd5512b49c0c8e7e6973485f7af69e958e"
   },
   "work/fit-actor-landmarks.py": {
-   "bytes": 2231,
-   "sha256": "7e5c73276f8e5ab622e05d48030366a2bd865028f07ccf9b174a78a4381e96fb"
+   "bytes": 2268,
+   "sha256": "2dc094b73bdf33cd1c5d00dcc87e07c16b9082ea9a95b143b19b985b585877bf"
   },
   "work/measure-bell-step.py": {
    "bytes": 1529,

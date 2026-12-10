@@ -17,7 +17,7 @@ edges=[(11,12),(11,13),(13,15),(12,14),(14,16),(11,23),(12,24),(23,24),
        (23,25),(25,27),(27,31),(24,26),(26,28),(28,32)]
 with mp.tasks.vision.PoseLandmarker.create_from_options(options) as detector:
     for row in rows:
-        if row['family']: continue
+        if row['family'] and row['key'] not in sys.argv[1:]: continue
         if len(sys.argv)>1 and row['key'] not in sys.argv[1:]: continue
         directory=work/'actor-drafts'/row['key']
         path=repo/row['cutout'] if row['cutout'] else directory/'mask-draft.png'
@@ -42,3 +42,4 @@ with mp.tasks.vision.PoseLandmarker.create_from_options(options) as detector:
         rgb.thumbnail((260,320))
         rgb.save(directory/'landmarks-review.png')
         print(row['key'],round(min(pose[i].visibility for i in [11,12,13,14,15,16,23,24,25,26,27,28]),2),flush=True)
+
