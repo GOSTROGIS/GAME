@@ -29,6 +29,7 @@ for row in rows:
     marker=render.parent/'review-source.json'
     if not marker.exists() or not render.exists():continue
     source=repo/row['cutout'] if row['cutout'] else folder/'mask-draft.png'
+    if (folder/'full-reference-mask.png').exists():source=folder/'full-reference-mask.png'
     if not source.exists():continue
     with Image.open(source) as im: a=frame(cropped(im,np.asarray(im.convert('RGBA'))[:,:,3]>127))
     with Image.open(render) as im:

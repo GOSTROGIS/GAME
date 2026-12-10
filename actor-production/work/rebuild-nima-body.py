@@ -25,4 +25,6 @@ runpy.run_path(str(w/'bake-actor-concept.py'))['bake'](d/'body-rebuilt.glb',d/'b
 art=Image.open(source).convert('RGB')
 corners=[(127,94),(139,192),(182,191),(178,94)]
 quad=tuple(c*sz/base for pt in corners for c,sz,base in zip(pt,art.size,(240,360)))
-art.transform((320,560),Image.Transform.QUAD,quad,Image.Resampling.BICUBIC).save(d/'shadow-screen.png')
+panel=art.transform((320,560),Image.Transform.QUAD,quad,Image.Resampling.BICUBIC)
+# Lift the linen midtones so the painted figure stays legible at combat distance.
+panel.point([min(255,round(v + 42*min(1,max(0,(v-12)/22)))) for v in range(256)]*3).save(d/'shadow-screen.png')

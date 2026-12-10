@@ -1,6 +1,6 @@
 """Build Nima Sorn's brass field canopy and hanging shadow screen from the concept."""
 from pathlib import Path
-import json
+import json,math
 import bpy
 from mathutils import Vector
 work=Path(__file__).resolve().parent
@@ -54,7 +54,20 @@ hub=pt(108,10,.015)
 for i,a in enumerate(corners):
     b=corners[(i+1)%4]
     mid=(a+b)*.5;mid.z-=.009*height
-    surface('Waxed canvas gore '+str(i),[a,mid,b,hub],[(0,1,3),(1,2,3)],linen,'chest')
+    verts=[hub];faces=[]
+    for row in range(1,15):
+        t=row/14
+        for col in range(row+1):
+            s=col/row
+            v=hub.lerp(a.lerp(b,s),t)
+            v.z-=height*(.019*math.sin(math.pi*s)*t+
+                         .009*math.sin(math.pi*s)*math.sin(math.pi*t)+
+                         .0028*math.sin(7*math.pi*s)*math.sin(math.pi*t))
+            verts.append(v)
+            k=len(verts)-1
+            if col:faces.append((k-row-1,k,k-1))
+            if 0<col<row:faces.append((k-row-1,k-row,k))
+    surface('Waxed canvas gore '+str(i),verts,faces,linen,'chest')
     rod('Eave binding',a,mid,.0035,cord);rod('Eave binding',mid,b,.0035,cord)
     rod('Canopy rib',hub,a,.003)
 base=pt(58,141,.08);fork=pt(60,88,.085)
@@ -75,7 +88,6 @@ inv=rig.matrix_world.inverted();bone.head=inv@railA;bone.tail=inv@railB
 bone.parent=rig.data.edit_bones['chest']
 bpy.ops.object.mode_set(mode='OBJECT')
 verts=[];uv=[];faces=[]
-import math
 for j in range(13):
     t=j/12
     for i in range(11):

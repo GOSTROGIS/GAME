@@ -1,7 +1,6 @@
 silhouette_iou,name,actor,model
 0.1956,Dust Novice,bestiary/dust_novice,dust-novice-authored.glb
 0.3184,Hush Monk,bestiary/hush_monk,hush-monk-authored.glb
-0.4264,Nima Sorn,cast/nima_sorn_keeper_of_one_shadow,textured.glb
 0.4541,Verdigris Ringer,bestiary/verdigris_ringer,textured.glb
 0.4688,Dusk-Toll Collector,bestiary/dusk_toll_collector,textured.glb
 0.4778,Receipt Soldier,bestiary/receipt_soldier,textured.glb
@@ -63,6 +62,7 @@ silhouette_iou,name,actor,model
 0.8245,Glasswood Hart,bestiary/glasswood_hart,textured.glb
 0.8253,Ironroot Auroch,bestiary/ironroot_auroch,textured.glb
 0.8272,Seln Clause,cast/seln_clause,textured.glb
+0.8312,Nima Sorn,cast/nima_sorn_keeper_of_one_shadow,nima-sorn-keeper-of-one-shadow-authored.glb
 0.8317,Cal Harrow,cast/cal_harrow,textured.glb
 0.8325,Kora Path,cast/kora_path,textured.glb
 0.8327,Fenn Joryn,cast/fenn_joryn,textured.glb
@@ -105,11 +105,13 @@ silhouette_iou,name,actor,model
 0.8892,Warm-Cairn Ram,bestiary/warm_cairn_ram,textured.glb
 0.8911,Orik Senn,cast/orik_senn,textured.glb
 0.8911,Hobb Marr,cast/hobb_marr_shade_driver,textured.glb
+0.8926,Comma-Blade Ascetic,bestiary/comma_blade,textured.glb
 0.8966,Sister Calve,cast/sister_calve_unlit_hospice,textured.glb
 0.9007,Orris Pale,cast/orris_pale,textured.glb
 0.9023,The Maw Behind Mercy,cast/maw_behind_mercy,textured.glb
 0.9024,Widow in the Glass,bestiary/widow_in_the_glass,textured.glb
 0.9027,Iva Pell,cast/iva_pell,textured.glb
+0.9034,Exact-Word Adept,bestiary/exact_word_adept,textured.glb
 0.9038,Sunken Font-Bearer,bestiary/font_bearer,textured.glb
 0.9042,Dessa Mirel,cast/dessa_mirel,textured.glb
 0.9046,Moira Quiet,cast/moira_quiet,textured.glb
@@ -130,7 +132,9 @@ silhouette_iou,name,actor,model
 0.9206,Cinder Mourner,bestiary/cinder_mourner,textured.glb
 0.921,Fenn Vargo,cast/fenn_vargo_counter_of_teeth,textured.glb
 0.9224,Drowned Deacon,bestiary/drowned_deacon,textured.glb
+0.9304,Mute Porter,bestiary/mute_porter,textured.glb
 0.9374,Reflection Finch,bestiary/reflection_finch,textured.glb
 0.9415,"Cantor Oss, Voice Beneath Stone",bestiary/cantor_oss,textured.glb
 0.9417,Urn Whisper,bestiary/urn_whisper,textured.glb
+0.9418,Inkless Lector,bestiary/inkless_lector,textured.glb
 0.9583,Abbot of Exact Words,bestiary/abbot_of_exact_words,textured.glb
