@@ -44,3 +44,5 @@ for row in rows:
 print('Passed',success,'failed',failures,flush=True)
 if failures:raise SystemExit(1)
 
+import sys
+subprocess.run([sys.executable,w/'export-pose-checks.py'],check=True)
