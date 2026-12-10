@@ -1,0 +1,26 @@
+{
+  "upper_arm.L": {
+    "distalVertices": 812,
+    "medianTravel": 0.1606583606606966,
+    "edgesStretchedDouble": 771,
+    "maxStretch": 13.736081999888961
+  },
+  "upper_arm.R": {
+    "distalVertices": 248,
+    "medianTravel": 0.078254495984994,
+    "edgesStretchedDouble": 267,
+    "maxStretch": 20.819796160422392
+  },
+  "thigh.L": {
+    "distalVertices": 424,
+    "medianTravel": 0.2061021215769467,
+    "edgesStretchedDouble": 440,
+    "maxStretch": 5.432196810350587
+  },
+  "thigh.R": {
+    "distalVertices": 746,
+    "medianTravel": 0.1966402272418318,
+    "edgesStretchedDouble": 186,
+    "maxStretch": 5.093959462207037
+  }
+}

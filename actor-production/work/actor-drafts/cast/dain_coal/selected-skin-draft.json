@@ -1,0 +1,15 @@
+{
+  "model": "landmark-rig.glb",
+  "sha256": "ac600da77f57a648b2fb3ee1599ea6798b45918b7ff64d5210aec1a9cb789a77",
+  "base": {
+    "doubleEdges": 2043,
+    "peak": 11.534493722567777,
+    "mobile": true
+  },
+  "surface": {
+    "doubleEdges": 1664,
+    "peak": 20.819796160422392,
+    "mobile": true
+  },
+  "quality": "Draft selected from four isolated limb tests; visual review still required."
+}

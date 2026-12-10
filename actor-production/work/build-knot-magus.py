@@ -37,13 +37,19 @@ for side,coords in legs.items():
     for label,a,b in zip(['thigh','return','shin','foot'],xyz,xyz[1:]):
         name=side+'.'+label;bone(name,a,b,parent);chains[name]=(a,b);parent=name
 panpoints={}
+arms={}
 for side,(hand,pan) in pans.items():
     a=at(*hand);b=at(*pan,a.y+span[1]*.015);panpoints[side]=(a,b)
-    bone('balance.'+side,a,b,'root')
+    shoulder,elbow=((101,65),(82,87)) if side=='port' else ((133,64),(156,79))
+    s=at(*shoulder);e=at(*elbow,(s.y+a.y)*.5)
+    arms[side]=(s,e,a)
+    bone('arm.'+side,s,e,'root');bone('wrist.'+side,e,a,'arm.'+side)
+    bone('balance.'+side,a,b,'wrist.'+side)
 bpy.ops.object.mode_set(mode='OBJECT')
 # Remove the reconstructed leg and pan fragments but retain the distinctive waist knot.
 remove=(v>175)|((v>154)&(u<75))|((v>155)&(u>155))|((v>163)&((u<100)|(u>131)))
 remove|=((u<58)&(v>106))|((u>172)&(v>101))
+remove|=((u<82)&(v>77)&(v<115))|((u>164)&(v>72)&(v<113))
 xs=np.clip(np.rint(u/230*im.size[0]).astype(int),0,im.size[0]-1)
 ys=np.clip(np.rint(v/345*im.size[1]).astype(int),0,im.size[1]-1)
 remove|=(alpha[ys,xs]<.08)&(v>86)&(v<153)&((u<82)|(u>156))
@@ -63,7 +69,7 @@ mats=[]
 for name,color,metal in [('Split reed',(.14,.091,.042),.06),('Dry reed edge',(.22,.153,.071),.08),('Dark rush',(.073,.053,.031),.05),('Waxed binding',(.10,.078,.041),.09),('Tarnished brass',(.119,.081,.042),.59)]:
     m=bpy.data.materials.new(name);m.use_nodes=True;s=m.node_tree.nodes.get('Principled BSDF')
     s.inputs['Base Color'].default_value=(*color,1);s.inputs['Roughness'].default_value=.73;s.inputs['Metallic'].default_value=metal;mats.append(m)
-verts=[];faces=[];slots=[];owners=[]
+verts=[];faces=[];slots=[];owners=[];uvs=[]
 def tube(path,radii,group,material,n=7):
     path=list(map(Vector,path));start=len(verts)
     for k,a in enumerate(path):
@@ -75,6 +81,7 @@ def tube(path,radii,group,material,n=7):
         r=radii if isinstance(radii,float) else radii[k]
         for j in range(n):
             angle=2*pi*j/n;verts.append(a+r*(cos(angle)*axis+sin(angle)*other));owners.append(group)
+            uvs.append((j/n,k/(len(path)-1)))
         if k:
             for j in range(n):
                 b=start+k*n;faces.append((b-n+j,b-n+(j+1)%n,b+(j+1)%n,b+j));slots.append(material)
@@ -82,6 +89,27 @@ def tube(path,radii,group,material,n=7):
 def basis(direction):
     side=direction.cross(Vector((0,1,0)) if abs(direction.y)<.88 else Vector((1,0,0))).normalized()
     return side,direction.cross(side).normalized()
+fiber=bpy.data.images.load(str(d/'reed-fiber.png'));fiber.pack()
+for m in mats[:4]:
+    node=m.node_tree.nodes.new('ShaderNodeTexImage');node.image=fiber
+    m.node_tree.links.new(node.outputs['Color'],m.node_tree.nodes.get('Principled BSDF').inputs['Base Color'])
+for side,(s,e,a) in arms.items():
+    for group,start,end,radius in [('arm.'+side,s,e,3.1),('wrist.'+side,e,a,2.2)]:
+        sidevec,frontvec=basis((end-start).normalized())
+        for j in range(6):
+            ang=j*pi/3
+            path=[start.lerp(end,k/12)+float(sx*radius)*(sidevec*cos(ang+k*.055)+frontvec*sin(ang+k*.055)) for k in range(13)]
+            tube(path,float(sx*radius*.37),group,j%3)
+    for j in range(3):
+        offset=(j-1)*sx*1.9
+        tube([a,a+Vector((offset,-sx*3,-sz*3)),a+Vector((offset*1.3,-sx*1.4,-sz*7))],
+             [float(sx*1.1),float(sx*.8),float(sx*.30)],'wrist.'+side,1)
+    # Delicate strips of skirt reed conceal the reconstructed back at combat distance.
+    for j in range(9):
+        t=j/8;shoulder=s.lerp(at(116,57),t);sign=-1 if side=='port' else 1
+        length=float(sz*(30+23*sin(pi*t)))
+        path=[shoulder+Vector((sign*sx*(5+8*t)*sin(pi*k/16),sx*(4+5*t)*sin(pi*k/24),-length*k/12)) for k in range(13)]
+        tube(path,[float(sx*(1.45-.94*k/12)) for k in range(13)],'root',j%3)
 for idx,(joint,(a,b)) in enumerate(chains.items()):
     unit=(b-a).normalized();e,f=basis(unit);radius=float(sx*[6.3,5.5,4.6,3.6][idx%4])
     for j in range(9):
@@ -110,12 +138,14 @@ for side,(a,c) in panpoints.items():
     profile=[(.03,-.40),(.46,-.32),(.90,-.13),(1,0),(.96,.035),(.84,-.085),(.43,-.24),(.03,-.31)]
     for rad,h in profile:
         for k in range(n):
-            ang=2*pi*k/n;verts.append(c+Vector((r*rad*cos(ang),r*rad*sin(ang),r*h)));owners.append(joint)
+            ang=2*pi*k/n;verts.append(c+Vector((r*rad*cos(ang),r*rad*sin(ang),r*h)));owners.append(joint);uvs.append((k/n,h))
     for k in range(len(profile)-1):
         for j in range(n):
             faces.append(tuple(start+a*n+b for a,b in [(k,j),(k,(j+1)%n),(k+1,(j+1)%n),(k+1,j)]));slots.append(4)
     tube([c-Vector((0,0,r*.24)),c+Vector((r*.07,0,r*.76))],[r*.18,r*.21],joint,0,9)
 mesh=bpy.data.meshes.new('Lashed legs and balances');mesh.from_pydata(verts,[],faces);mesh.update()
+layer=mesh.uv_layers.new()
+for loop in mesh.loops:layer.data[loop.index].uv=uvs[loop.vertex_index]
 parts=bpy.data.objects.new('Lashed legs and balances',mesh);bpy.context.collection.objects.link(parts)
 for m in mats:mesh.materials.append(m)
 for face,mat in zip(mesh.polygons,slots):face.material_index=mat;face.use_smooth=True
