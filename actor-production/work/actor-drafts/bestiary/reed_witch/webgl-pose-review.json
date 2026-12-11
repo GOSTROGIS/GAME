@@ -1,0 +1,13 @@
+{
+  "joint": "silence.1",
+  "bones": 21,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2438,
+  "movedVertices": 425,
+  "peakTravelInModelDiagonals": 0.03852794671721538,
+  "changedPixels": 3938,
+  "modelPixels": 50625,
+  "animationClips": 0,
+  "model": "reed-witch-authored.glb",
+  "sha256": "8391c02a450fa223e4c000962606809a2fd21630df30573f7d89ce9336039a1b"
+}

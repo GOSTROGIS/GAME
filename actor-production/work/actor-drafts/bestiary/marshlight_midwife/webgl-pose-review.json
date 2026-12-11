@@ -1,0 +1,13 @@
+{
+  "joint": "mask.left",
+  "bones": 26,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3575,
+  "movedVertices": 167,
+  "peakTravelInModelDiagonals": 0.04513537222053407,
+  "changedPixels": 3224,
+  "modelPixels": 67690,
+  "animationClips": 0,
+  "model": "marshlight-midwife-authored.glb",
+  "sha256": "2df0f3d570b4b68d4255e997aae2ac5f198eca88bed38c3a94ea32676bbacc3e"
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "prediction",
+  "bones": 22,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2098,
+  "movedVertices": 474,
+  "peakTravelInModelDiagonals": 0.05553778249222333,
+  "changedPixels": 7325,
+  "modelPixels": 38526,
+  "animationClips": 0,
+  "model": "pale-salt-diviner-authored.glb",
+  "sha256": "e7e40d4b784be7365649b33f1419e4fc6cf4445cddcbb36b564268482f16084f"
+}

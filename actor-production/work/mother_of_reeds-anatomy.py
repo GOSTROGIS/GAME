@@ -41,6 +41,17 @@ for i,pp in enumerate(knots):
   ix=mid+j-2;ring=[pts[ix]+(u[ix]*np.cos(t)+v[ix]*np.sin(t))*(rr[ix]+1.25) for t in np.linspace(0,math.tau,23)];fib('Cuttable pale binding',ring,[1.1]*len(ring),cinch,cordmat,7,2)
  for j in range(2):
   root=pts[mid]+[1,3,1];fib('Loose knot end',[root,root+[2,12+j*5,1],root+[j*3,21+j*3,0]],[1.2,.92,.11],cinch,reed,6,4)
+# The lower two thirds of the robe break into dense coarse stalks, with an open central slit hanging from a looped sash.
+for j in range(17):
+ t=j/16;sg=-1 if j%2==0 else 1;f=(j//2)/8;d=3+20*f
+ pp=[(215+sg*(12+15*f),241+5*f,d),(213+sg*(26+9*f),282,d-4),(213+sg*(28+12*f),331,d-3),(214+sg*(34+25*f),427,d),(215+sg*(54+37*f),539+14*f,d+2),(217+sg*(64+63*f),590+17*f,d+6),(220+sg*(70+70*f),613-11*f,d+12)]
+ ribbon(pp,[4.8,7.1,6.3,5.7,6.4,4.8,.17],'hem.7' if sg<0 else 'hem.1',paint,j)
+for j in range(9):
+ p=[(240+j*.6,235+j*.8,2+j*.6),(220+j*.4,250+j*.85,-15),(190+j*.31,279+j*.72,-18),(169+j*.49,285+j*.6,-4)];fib('Draped braid sash',p,[1.6,1.65,1.7,1.3],'chest',paint if j%3 else reed,7,4)
+for j in range(14):
+ f=j/13;p=[(206+10*f,122+9*f,4+11*f),(215+26*f,142+11*f,2+14*f),(244+18*f,143+16*f,3+14*f),(261+17*f,156+13*f,6+14*f)];ribbon(p,[3.8,5.7,3.7,.18],'chest',paint,j)
+for j in range(9):
+ x=198+3*j;pendant((x,280+j*.7,-6),(x-2,316+(j%3)*14,-7),2.8 if j!=5 else 5.1,'pelvis')
 finish_meshes();tests=[('hood','hood','pelvis'),('staff','staff','chest'),('staff.pod','staff.pod','staff')]+[(f'{key}.{i}',f'{key}.{i}','pelvis') for key in ('knot','cinch') for i in range(1,4)]+[(n,n,'chest') for line in aa+ll for n in line]
 def inspect():
  result={}
@@ -49,3 +60,4 @@ def inspect():
   key2=f'cinch.{i}';b=rig.pose.bones[key2];b.scale=(.002,)*3;pp=coords();ss=gs==key2;ratio=float(np.linalg.norm(np.ptp(pp[ss],axis=0))/np.linalg.norm(np.ptp(rest[ss],axis=0)));assert ratio<.0021;b.scale=(1,1,1);result[key]=dict(knotTightens=move,neighborDrift=still,cutCinchRatio=ratio)
  rays=[first(x,y) for x,y in [(163,101),(179,124),(181,107),(171,115),(186,101)]];assert rays.count(None)>=2
  return evidence(dict(threeShadowKnots=result,emptyHoodRays=rays.count(None)))
+

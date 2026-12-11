@@ -1,0 +1,107 @@
+{
+  "cloak": {
+    "travel": 0.1131521321211898,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 27037
+  },
+  "mask": {
+    "travel": 0.07789996348998168,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6457
+  },
+  "prediction": {
+    "travel": 0.11153800648688188,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 492
+  },
+  "arm.0.0": {
+    "travel": 0.026637841247902784,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 335
+  },
+  "arm.0.1": {
+    "travel": 0.019878028456320196,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 445
+  },
+  "arm.0.2": {
+    "travel": 0.09600820435960576,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 802
+  },
+  "arm.1.0": {
+    "travel": 0.031697558569247615,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 350
+  },
+  "arm.1.1": {
+    "travel": 0.016026132778713648,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 415
+  },
+  "arm.1.2": {
+    "travel": 0.0748652433170928,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 471
+  },
+  "leg.0.0": {
+    "travel": 0.030050738589999265,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 375
+  },
+  "leg.0.1": {
+    "travel": 0.02328408751890272,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 430
+  },
+  "leg.0.2": {
+    "travel": 0.11986561882873516,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 444
+  },
+  "leg.1.0": {
+    "travel": 0.029858403627752023,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 350
+  },
+  "leg.1.1": {
+    "travel": 0.03264856009294236,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 420
+  },
+  "leg.1.2": {
+    "travel": 0.07557044189216283,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 514
+  },
+  "wand": {
+    "travel": 0.09333899823841649,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 28
+  },
+  "salt.line.0": {
+    "travel": 0.005905341930072261,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6
+  },
+  "salt.line.1": {
+    "travel": 0.01422552022895308,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6
+  },
+  "salt.line.2": {
+    "travel": 0.026837357311273707,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6
+  },
+  "salt.line.3": {
+    "travel": 0.06497376113599626,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6
+  },
+  "salt.line.4": {
+    "travel": 0.1114063487398158,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6
+  }
+}

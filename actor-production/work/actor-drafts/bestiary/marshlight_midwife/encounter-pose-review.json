@@ -1,0 +1,104 @@
+{
+  "sha256": "2df0f3d570b4b68d4255e997aae2ac5f198eca88bed38c3a94ea32676bbacc3e",
+  "geometry": {
+    "openMaskTravel": 0.08999993507322493,
+    "otherHalfDrift": 0.0,
+    "marshlights": {
+      "wisp.1": [
+        0.19000324022420273,
+        2.963430383176939e-06
+      ],
+      "wisp.2": [
+        0.19000260535287336,
+        2.2746123492494614e-06
+      ],
+      "wisp.3": [
+        0.19000236644812318,
+        3.1160978939248443e-06
+      ]
+    },
+    "extinguishedPoolSpan": 0.0029999046593846093
+  },
+  "articulation": {
+    "mask.left": {
+      "travel": 0.03680157736182229,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3234
+    },
+    "mask.right": {
+      "travel": 0.037206433976530784,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3234
+    },
+    "pool": {
+      "travel": 0.030697321951775637,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3869
+    },
+    "wisp.1": {
+      "travel": 0.030648278887091714,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1099
+    },
+    "wisp.2": {
+      "travel": 0.03064829390129827,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1099
+    },
+    "wisp.3": {
+      "travel": 0.03064823293548355,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1099
+    },
+    "arm.0.0": {
+      "travel": 0.06332080900675119,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5224
+    },
+    "arm.0.1": {
+      "travel": 0.05757034922955595,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4067
+    },
+    "arm.1.0": {
+      "travel": 0.04406512457296206,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5224
+    },
+    "arm.1.1": {
+      "travel": 0.06530731539915319,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4959
+    },
+    "leg.0.0": {
+      "travel": 0.07342846116212658,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3109
+    },
+    "leg.0.1": {
+      "travel": 0.05968267484294337,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3109
+    },
+    "leg.0.2": {
+      "travel": 0.03263063593657848,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3525
+    },
+    "leg.1.0": {
+      "travel": 0.06656923158869323,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3109
+    },
+    "leg.1.1": {
+      "travel": 0.06449256821336569,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3109
+    },
+    "leg.1.2": {
+      "travel": 0.03635535856000834,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3525
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "limb.3.1",
+  "bones": 24,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3197,
+  "movedVertices": 90,
+  "peakTravelInModelDiagonals": 0.016308235126330603,
+  "changedPixels": 3422,
+  "modelPixels": 34548,
+  "animationClips": 0,
+  "model": "wicker-child-authored.glb",
+  "sha256": "1400022b416ebee750e9414c4493491c7437548ee40f972174ec42c052c6d993"
+}

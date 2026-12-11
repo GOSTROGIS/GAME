@@ -1,0 +1,112 @@
+{
+  "cage": {
+    "travel": 0.10323633702418988,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 17963
+  },
+  "hood": {
+    "travel": 0.07521890380770975,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3909
+  },
+  "arm.0.0": {
+    "travel": 0.04251528045323178,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 295
+  },
+  "arm.0.1": {
+    "travel": 0.014998985019775172,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 365
+  },
+  "arm.0.2": {
+    "travel": 0.03417289886729782,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 416
+  },
+  "arm.1.0": {
+    "travel": 0.03721292499414434,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 295
+  },
+  "arm.1.1": {
+    "travel": 0.024615602066683482,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 375
+  },
+  "arm.1.2": {
+    "travel": 0.05224831757923559,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 386
+  },
+  "leg.0.0": {
+    "travel": 0.022898920760984716,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 305
+  },
+  "leg.0.1": {
+    "travel": 0.031054852007701327,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 365
+  },
+  "leg.0.2": {
+    "travel": 0.10866168516927648,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 458
+  },
+  "leg.1.0": {
+    "travel": 0.022624240129607676,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 325
+  },
+  "leg.1.1": {
+    "travel": 0.04432955429128518,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 355
+  },
+  "leg.1.2": {
+    "travel": 0.10488065743126984,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 468
+  },
+  "borrower.0": {
+    "travel": 0.05279245178080581,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 184
+  },
+  "borrower.1": {
+    "travel": 0.05197542646474951,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 184
+  },
+  "borrower.2": {
+    "travel": 0.04353567281095679,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 184
+  },
+  "debt.0": {
+    "travel": 0.05921049734113075,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 326
+  },
+  "debt.1": {
+    "travel": 0.1009759571939327,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 326
+  },
+  "debt.2": {
+    "travel": 0.0657742749440916,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 326
+  },
+  "debt.3": {
+    "travel": 0.10518282874338189,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 326
+  },
+  "debt.4": {
+    "travel": 0.11946283628699982,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 326
+  }
+}

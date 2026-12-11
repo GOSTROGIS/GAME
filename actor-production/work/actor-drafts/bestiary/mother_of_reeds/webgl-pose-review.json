@@ -1,0 +1,13 @@
+{
+  "joint": "knot.1",
+  "bones": 29,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2063,
+  "movedVertices": 158,
+  "peakTravelInModelDiagonals": 0.06485379358086354,
+  "changedPixels": 3048,
+  "modelPixels": 68384,
+  "animationClips": 0,
+  "model": "mother-of-reeds-authored.glb",
+  "sha256": "76d7cda6ddc151d284a0b7bfe2d62699719153a1f138bceae3976749e08f8d80"
+}

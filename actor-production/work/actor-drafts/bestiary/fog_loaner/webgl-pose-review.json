@@ -1,0 +1,13 @@
+{
+  "joint": "borrower.1",
+  "bones": 23,
+  "skinnedMeshes": 8,
+  "sampledVertices": 3494,
+  "movedVertices": 184,
+  "peakTravelInModelDiagonals": 0.011089051701649573,
+  "changedPixels": 1377,
+  "modelPixels": 49388,
+  "animationClips": 0,
+  "model": "fog-loaner-authored.glb",
+  "sha256": "441f2205c47549b481d718962667ecd475ceb829808b160c3ee717ad862a8564"
+}

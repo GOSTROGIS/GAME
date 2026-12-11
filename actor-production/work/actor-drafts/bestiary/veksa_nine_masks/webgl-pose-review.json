@@ -1,0 +1,13 @@
+{
+  "joint": "jaw.3",
+  "bones": 40,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2793,
+  "movedVertices": 72,
+  "peakTravelInModelDiagonals": 0.011203510860368842,
+  "changedPixels": 683,
+  "modelPixels": 64100,
+  "animationClips": 0,
+  "model": "veksa-nine-masks-authored.glb",
+  "sha256": "a1110bb8f4428681f021d7d96bad1ed92e66d918449a57764d9687e527d915c0"
+}

@@ -11,16 +11,17 @@ for path in [[(115,92,8),(148,80,9),(194,74,13),(239,76,15),(271,78,13),(307,88,
 for x,y,d in [(139,90,6),(304,90,8),(92,171,7),(158,172,-2),(274,171,-2),(346,172,14),(134,264,5),(303,263,8)]:
  fib('Mask leather tether',[(x,y+5,d+8),(x,y+27,d+10),(x+(216-x)*.16,y+42,d+12)], [2.2,1.6,.9],'chest',cordmat,7)
 def face(i,dat):
- x,y,sg,d,sc=dat;key=f'mask.{i}';jaw=f'jaw.{i}';N=36
+ x,y,sg,d,sc=dat;sc*=1.09;key=f'mask.{i}';jaw=f'jaw.{i}';N=36
  # Split-shell mask. Upper bill and lower chin are two solids; their open seam remains visible from the front and the side.
  def vertex(k,ang,part):
   sn=np.sin(ang);cs=np.cos(ang);front=max(0.,-sn);outer=max(0.,cs*sg) if sg else 1-abs(cs);point=front*(.48+.52*outer)
   if part=='crown':
    h,rx,rz,shift=[(-28,2,2,-4),(-25,11,8,-3),(-18,17,13,-2),(-9,21,15,-1),(1,21,16,0),(6,19,15,2)][k]
-   if k==5:h+=sc*(15*point+3*np.sin(2*ang+.2));shift+=7*point;rz+=3*point
+   if k==5:h+=sc*(15*point+3*np.sin(2*ang+.2));shift+=11*point;rz+=3*point
   else:
    h,rx,rz,shift=[(7,14,11,0),(13,16,12,2),(24,11,9,5),(38,5,5,11),(45,.8,1,16)][k]
-   if k<2:h+=6.8*point;rz-=3.5*point
+   if k<2:h+=8.2*point;rz-=4.1*point
+   if k>=3 and sg:h+=2.1;shift+=2.3
   if sg==0:
    if part=='crown' and k==5:h+=8*front
    if part!='crown' and k>=2:h+=3;rz+=3*front
@@ -53,6 +54,16 @@ for j in range(10):
  a=j*math.tau/10;pp=[(76+5*np.cos(a),429,-9+5*np.sin(a)),(58+14*np.cos(a),453,-10+10*np.sin(a)),(38+10*np.cos(a),483,-12+8*np.sin(a)),(14,534,-15)];fib('Auger rib',pp,[1,2.15,1.6,.18],'lance',paint,7,3)
 pendant((332,363,-6),(338,389,-9),11,'bargain.pod')
 for j,(x,yy,end,rad) in enumerate([(60,274,315,3),(72,272,302,3.6),(94,274,351,4.1),(137,278,391,3.2),(219,307,450,4.9),(342,280,344,4.0),(361,283,321,5),(378,284,348,3.4),(351,412,461,5.0)]):pendant((x,yy,3),(x-1,end,0),rad,'chest' if j!=8 else 'bargain.pod')
+# Open, flared reed feet match the multiple struts that bear the weight of the nine-mask rack.
+for i,ps in enumerate(config[4]):
+ c=np.array(ps[-1]);sg=(-1,1)[i];key=ll[i][-1]
+ for j in range(12):
+  t=math.tau*j/12;v0=np.array((np.cos(t),0,np.sin(t)*.71));start=c+[0,-79,0]+v0*5;ankle=c+[0,-17,0]+v0*6;mid=c+[sg*5,12,-2]+v0*14;end=c+[sg*12,27,-6]+v0*25
+  fib('Flared shank', [start,ankle,mid,end],[2.4,2.4,2.0,.25],key,reed if j%5==0 else paint,7,5)
+for j in range(15):
+ t=j/14;xx=185+61*t;side=-1 if t<.5 else 1;xx1=xx+side*(4+8*abs(t-.5));q=[(xx,286,-13+2*np.sin(j)),(xx1,312+5*np.cos(j),-16),(xx1+side*4,335+6*np.cos(j*3),-17),(xx1+side*7,348+j%3*6,-14)]
+ ribbon(q,[3.5,5.5,3.8,.2],'pelvis',paint,j)
+fib('Pod knuckle',[(312,354,-6),(322,357,-6),(333,366,-7)],[4.3,3.4,1.3],aa[1][-1],paint,8,4)
 finish_meshes();tests=[(f'mask.{i}',f'mask.{i}','pelvis') for i in range(1,10)]+[(f'jaw.{i}',f'jaw.{i}','mask.9' if i!=9 else 'pelvis') for i in range(1,10)]+[(n,n,'chest') for line in aa+ll for n in line]+[('lance','lance','chest'),('bargain.pod','bargain.pod','chest')]
 def inspect():
  from mathutils import Quaternion,Vector
@@ -62,3 +73,4 @@ def inspect():
  for i in range(1,9):rig.pose.bones[f'jaw.{i}'].rotation_quaternion=Quaternion()
  b=rig.pose.bones['mask.9'];b.rotation_mode='QUATERNION';axis=b.bone.matrix_local.to_3x3().inverted()@Vector((0,0,1));b.rotation_quaternion=Quaternion(axis,.6);pp=coords();watch=float(np.max(np.linalg.norm(pp[gs=='mask.9']-rest[gs=='mask.9'],axis=1)));still=float(np.max(np.linalg.norm(pp[gs=='mask.3']-rest[gs=='mask.3'],axis=1)));assert watch>.01 and still<1e-5
  return evidence(dict(maskCount=9,jawTravelWhileArguing=argue,ninthSilentJawDrift=silent,ninthWatchTurn=watch,otherMaskDrift=still))
+

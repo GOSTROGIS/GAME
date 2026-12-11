@@ -43,8 +43,22 @@ for side in (-1,1):
   a=np.array((191+side*9,154+j%3,1+(j-5)*2));b=np.array((197+side*(27+j*.9),184+j,-3+(j-5)*2));c=np.array((204+side*(42+j),242+j*2,2+(j-5)*1.6));e=np.array((207+side*(46+j*1.3),301+j*7,3+(j-5)*2));ribbon([a,b,c,e],[2.9,4.5,3.1,.12],'chest',paint,j)
  for j in range(8):
   a=np.array((197+side*14,47+j*7,5+(j%3)*3));e=a+[side*(9+j%3*3),-8-(j%4)*3,3];fib('Frayed mask fiber',[a,.5*a+.5*e+[0,-2,1],e],[1.0,.75,.10], 'mask.left' if side<0 else 'mask.right',reed,6,3)
+# Ragged robe panels follow the distinct lateral outline and drape around the bowl while leaving both legs visible.
+for side in (-1,1):
+ for k in range(13):
+  f=k/12
+  pp=[(198+side*12,145,5+13*f),(196+side*(30+14*f),162+8*f,-6+25*f),(203+side*(41+9*f),218+24*f,-9+32*f),(210+side*(42+19*f),290+20*f,-7+36*f),(205+side*(64+25*f),385+30*f,-4+37*f),(202+side*(85+48*f),468+81*f,2+42*f),(201+side*(97+37*f),504+62*f,9+39*f)]
+  ribbon(pp,[2,5.7,5.6,5.2,5.1,3.9,.18],'hem.7' if side<0 else 'hem.1',paint,k)
+ for j in range(12):
+  sx=141 if side<0 else 235;sy=149 if side<0 else 165;dd=(j-6)*1.38
+  ribbon([(sx-side*7,sy-3,dd),(sx+side*(5+j*.4),sy-8,dd),(sx+side*(19+j*.63),sy-2,dd+2),(sx+side*(27+j*.47),sy+4+j*.64,dd+3)],[2.4,4,3.5,.12],aa[0 if side<0 else 1][0],paint,j)
 finish_meshes();tests=[('mask.left','mask.left','mask.right'),('mask.right','mask.right','mask.left'),('pool','pool','chest')]+[(f'wisp.{i}',f'wisp.{i}','chest') for i in range(1,4)]+[(n,n,'chest') for line in aa+ll for n in line]
 def inspect():
  b=rig.pose.bones['mask.left'];b.location.x=.09;pos=coords();l=gs=='mask.left';r=gs=='mask.right';travel=float(np.median(np.linalg.norm(pos[l]-rest[l],axis=1)));still=float(np.max(np.linalg.norm(pos[r]-rest[r],axis=1)));assert travel>.08 and still<1e-5;b.location.x=0
- return evidence(dict(openMaskTravel=travel,otherHalfDrift=still,marshlights=3,independentPool=True))
+ bl=rig.pose.bones['pool'];bl.scale=(.003,)*3;pp=coords();ss=gs=='pool';ratio=float(np.linalg.norm(np.ptp(pp[ss],axis=0))/np.linalg.norm(np.ptp(rest[ss],axis=0)));assert ratio<.0031;bl.scale=(1,1,1)
+ homing={}
+ for i in range(1,4):
+  key=f'wisp.{i}';b=rig.pose.bones[key];b.location.y=.19;pp=coords();delta=float(np.median(np.linalg.norm(pp[gs==key]-rest[gs==key],axis=1)));drift=float(np.max(np.linalg.norm(pp[gs==f'wisp.{i%3+1}']-rest[gs==f'wisp.{i%3+1}'],axis=1)));assert delta>.18 and drift<1e-5;homing[key]=[delta,drift];b.location.y=0
+ return evidence(dict(openMaskTravel=travel,otherHalfDrift=still,marshlights=homing,extinguishedPoolSpan=ratio))
+
 
