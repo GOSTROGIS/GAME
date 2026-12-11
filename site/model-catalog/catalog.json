@@ -1,5 +1,5 @@
 {
-  "revision": "3b617ef7c6c7ec6d07b1dff9f0b6a58c43ff740f",
+  "revision": "3a239f582a8f128753897c2f2867600377f9b017",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1707,58 +1707,58 @@
       }
     },
     "bestiary/chain_stoker": {
-      "model": "work/actor-drafts/bestiary/chain_stoker/textured.glb",
-      "sha256": "6cd33e6e2982813479fd3220a87e05f5998724e21aeb72ec521b45edc339386f",
-      "bytes": 4202572,
+      "model": "work/actor-drafts/bestiary/chain_stoker/chain-stoker-authored.glb",
+      "sha256": "e60ba68066b4c7baf30a25264be3b71c0625cbaac0e221075765cf691072082d",
+      "bytes": 3745744,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796973253,
+        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
       }
     },
     "bestiary/quenchless_smith": {
-      "model": "work/actor-drafts/bestiary/quenchless_smith/textured.glb",
-      "sha256": "5cb54c44c26d3d6dedbd6384945d177118321ffd206db6b4d64c4b263c9d6ce9",
-      "bytes": 3196000,
+      "model": "work/actor-drafts/bestiary/quenchless_smith/quenchless-smith-authored.glb",
+      "sha256": "b649f8d7b1933da01db2c141733e1f08414f34ef543675f44a2e387c483388e8",
+      "bytes": 4161040,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796973253,
+        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
       }
     },
     "bestiary/furnace_shield_guard": {
-      "model": "work/actor-drafts/bestiary/furnace_shield_guard/textured.glb",
-      "sha256": "7edd0ac8518d0e7212c38e08af8d805f935618d71ec85769a50a729f34538d3f",
-      "bytes": 5295324,
+      "model": "work/actor-drafts/bestiary/furnace_shield_guard/furnace-shield-guard-authored.glb",
+      "sha256": "b673d69fcba99b8149c96c111ea85c2421318790a541eae530fe8536d18ffbca",
+      "bytes": 2841044,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796973253,
+        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
       }
     },
     "bestiary/slag_foreman": {
-      "model": "work/actor-drafts/bestiary/slag_foreman/textured.glb",
-      "sha256": "e7d4525445523331024d5634a5b9ed1f10e512e3e19562a38a5b48d1a370c63b",
-      "bytes": 4358112,
+      "model": "work/actor-drafts/bestiary/slag_foreman/slag-foreman-authored.glb",
+      "sha256": "3d237095ce1c01e6a2679f882de21e464bca288bea1ec11cc743dafabff76ca3",
+      "bytes": 3701336,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796973253,
+        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
       }
     },
     "bestiary/kiln_knight_rusk": {
-      "model": "work/actor-drafts/bestiary/kiln_knight_rusk/textured.glb",
-      "sha256": "086f6852448d44a8c57afae4412bb9dc7e58bfa1057191081ca4ebebb30dd990",
-      "bytes": 5039132,
+      "model": "work/actor-drafts/bestiary/kiln_knight_rusk/kiln-knight-rusk-authored.glb",
+      "sha256": "77512941094382e7718369c04226143807c225becc254c916dc49ef55a7f19c6",
+      "bytes": 3770008,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796973253,
+        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
       }
     },
     "bestiary/shard_tick": {
@@ -2444,14 +2444,14 @@
       }
     },
     "bestiary/furnace_louse": {
-      "model": "work/actor-drafts/bestiary/furnace_louse/textured.glb",
-      "sha256": "3a87f2184a386f80f12eb394fe423713a546e0c1b69067a822acb6594d58201b",
-      "bytes": 4739084,
+      "model": "work/actor-drafts/bestiary/furnace_louse/furnace-louse-authored.glb",
+      "sha256": "0a75ae8cbacc5b891fc6580cc82e23294bd29c5df0981bcaa43ad7ba5feaf266",
+      "bytes": 4088916,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796973253,
+        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
       }
     },
     "bestiary/clinker_page": {
@@ -2466,25 +2466,25 @@
       }
     },
     "bestiary/draft_taster": {
-      "model": "work/actor-drafts/bestiary/draft_taster/textured.glb",
-      "sha256": "4ad293c8f6d5ceb0715b6e70a2fa8d21f2f49ed99f8239bb3fa847a03bf26eb6",
-      "bytes": 4193132,
+      "model": "work/actor-drafts/bestiary/draft_taster/draft-taster-authored.glb",
+      "sha256": "d0303ce6b04e7c567656f0be762bd2f2ac51c2331fd8e61e97e70eb8b4efec53",
+      "bytes": 4029200,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796973253,
+        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
       }
     },
     "bestiary/crucible_centurion": {
-      "model": "work/actor-drafts/bestiary/crucible_centurion/textured.glb",
-      "sha256": "260e58ee5b95742013f2248a23bc9eae5e234eee67c105f749137d480bb17b93",
-      "bytes": 4636336,
+      "model": "work/actor-drafts/bestiary/crucible_centurion/crucible-centurion-authored.glb",
+      "sha256": "a4a4c714460e08856ff3b32b0b1a0019e89a0997a990dc01a921356370ee087a",
+      "bytes": 3583504,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796973253,
+        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
       }
     },
     "bestiary/prism_larva": {
