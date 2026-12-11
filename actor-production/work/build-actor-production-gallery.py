@@ -16,7 +16,7 @@ for r in roster:
     if family:families.add(family)
     posed=d/'webgl-pose-review.json';test=json.loads(posed.read_text()) if posed.exists() else {}
     selected=d/test.get('model','absent')
-    if key=='origins/bell_warden':selected=w/'bell-warden-rig-draft.glb'
+    if key=='origins/bell_warden' and not selected.is_file():selected=w/'bell-warden-rig-draft.glb'
     verified=selected.is_file() and hashlib.sha256(selected.read_bytes()).hexdigest()==test.get('sha256') and test.get('changedPixels',0)>0
     if not verified:
         selected=next(p for p in [d/(slug.replace('_','-')+'-authored.glb'),d/'rig-draft.glb',d/'landmark-rig.glb',d/'textured.glb',d/'mesh.glb',w/'bell-warden-rig-draft.glb' if key=='origins/bell_warden' else d/'absent'] if p.is_file())
@@ -54,3 +54,4 @@ byId('results').textContent=n+' of '+cards.length+' actors';}document.querySelec
 </script></html>'''
 (out/'actor-production-gallery.html').write_text(head+header+form+''.join(cards)+script,encoding='utf-8')
 print('Gallery:',len(cards),'actors,',len(families),'families,',counts)
+

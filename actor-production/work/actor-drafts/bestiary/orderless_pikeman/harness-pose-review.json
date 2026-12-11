@@ -1,0 +1,57 @@
+{
+  "upper_arm.R": {
+    "travel": 0.17512697010253608,
+    "stationaryMax": 0.0,
+    "rigidError": 9.088978224119151e-08
+  },
+  "forearm.R": {
+    "travel": 0.20159224865068828,
+    "stationaryMax": 0.0,
+    "rigidError": 7.05417124884931e-08
+  },
+  "hand.R": {
+    "travel": 0.2239633673012995,
+    "stationaryMax": 0.0,
+    "rigidError": 7.123678060324472e-08
+  },
+  "upper_arm.L": {
+    "travel": 0.1877586041111029,
+    "stationaryMax": 7.151356067292598e-08,
+    "rigidError": 1.3463767261420838e-07
+  },
+  "hand.L": {
+    "travel": 0.11901455245582022,
+    "stationaryMax": 0.0,
+    "rigidError": 1.5089745149758829e-07
+  },
+  "thigh.R": {
+    "travel": 0.21964553739588363,
+    "stationaryMax": 0.0,
+    "rigidError": 3.2230425817554524e-08
+  },
+  "shin.R": {
+    "travel": 0.13980425057877247,
+    "stationaryMax": 7.151356067292598e-08,
+    "rigidError": 4.419686728778166e-08
+  },
+  "thigh.L": {
+    "travel": 0.1835065001127379,
+    "stationaryMax": 3.4005916288105157e-09,
+    "rigidError": 3.621755884705819e-08
+  },
+  "shin.L": {
+    "travel": 0.13178804155392188,
+    "stationaryMax": 7.151356067292598e-08,
+    "rigidError": 2.883009745206798e-08
+  },
+  "banner": {
+    "travel": 0.05539422982287475,
+    "stationaryMax": 0.0,
+    "rigidError": 1.7741059087478653e-07
+  },
+  "head": {
+    "travel": 0.028103669242731628,
+    "stationaryMax": 7.151356067292598e-08,
+    "rigidError": 5.67023679938219e-08
+  }
+}

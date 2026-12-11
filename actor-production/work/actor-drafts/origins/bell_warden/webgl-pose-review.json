@@ -1,13 +1,13 @@
 {
   "joint": "upper_arm.L",
   "bones": 19,
-  "skinnedMeshes": 2,
-  "sampledVertices": 1031,
-  "movedVertices": 251,
-  "peakTravelInModelDiagonals": 0.036775696555597266,
-  "changedPixels": 24500,
-  "modelPixels": 70967,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2110,
+  "movedVertices": 264,
+  "peakTravelInModelDiagonals": 0.0341274191972308,
+  "changedPixels": 24919,
+  "modelPixels": 75658,
   "animationClips": 0,
-  "model": "bell-warden-rig-draft.glb",
-  "sha256": "706b15131c5ac20ef8bc6defdad89a493568d3f914a42d5ed634f78b85706ada"
+  "model": "bell-warden-authored.glb",
+  "sha256": "60b570b2e5086821fe89f31423671025329e6c0f7d97ef23e211fee4325a1bbf"
 }

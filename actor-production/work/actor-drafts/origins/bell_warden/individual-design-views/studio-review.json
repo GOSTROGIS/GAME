@@ -1,6 +1,6 @@
 {
-  "model": "bell-warden-rig-draft.glb",
-  "sha256": "706b15131c5ac20ef8bc6defdad89a493568d3f914a42d5ed634f78b85706ada",
+  "model": "bell-warden-authored.glb",
+  "sha256": "60b570b2e5086821fe89f31423671025329e6c0f7d97ef23e211fee4325a1bbf",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

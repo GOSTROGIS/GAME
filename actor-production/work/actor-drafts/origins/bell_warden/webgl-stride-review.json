@@ -1,0 +1,13 @@
+{
+  "joint": "thigh.R",
+  "bones": 19,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2110,
+  "movedVertices": 584,
+  "peakTravelInModelDiagonals": 0.10120817277747582,
+  "changedPixels": 24226,
+  "modelPixels": 76393,
+  "animationClips": 0,
+  "model": "bell-warden-authored.glb",
+  "sha256": "60b570b2e5086821fe89f31423671025329e6c0f7d97ef23e211fee4325a1bbf"
+}

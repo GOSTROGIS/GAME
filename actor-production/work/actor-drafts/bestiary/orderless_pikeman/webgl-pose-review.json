@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 18,
+  "skinnedMeshes": 8,
+  "sampledVertices": 3859,
+  "movedVertices": 276,
+  "peakTravelInModelDiagonals": 0.1121005702603197,
+  "changedPixels": 5213,
+  "modelPixels": 38249,
+  "animationClips": 0,
+  "model": "orderless-pikeman-authored.glb",
+  "sha256": "07eb7d7ee05430cba0fbcac43a10e409461f547f37d6a6605916c0ce2ced01f5"
+}

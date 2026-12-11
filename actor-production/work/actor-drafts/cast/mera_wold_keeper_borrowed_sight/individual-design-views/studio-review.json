@@ -1,0 +1,14 @@
+{
+  "model": "landmark-distal-torso-inset-rig.glb",
+  "sha256": "9f106c55f498cc385292c592c1d1a353090fd6bea4c48920b0660853d20ef6e0",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ],
+  "rendererSha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
+}

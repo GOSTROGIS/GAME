@@ -7,24 +7,34 @@ from mathutils import Vector
 w=Path(__file__).resolve().parent
 key=sys.argv[sys.argv.index('--')+1]
 group='cast';d=w/'actor-drafts'/group/key;out=w/'polished-renders'/key;out.mkdir(parents=True,exist_ok=True)
-source_model,source_digest={
+sources={
  'seln_clause':('landmark-rig.glb','f6008dd889e1f1514be74cd3266c7472dd3adebdae6170c4f5cdd219a72222ca'),
  'dain_coal':('landmark-distal-torso-inset-rig.glb','568049dd4d9d895fed3ac8eb03aee4940af34370c9751d23de7b9c87ac715b8a'),
  'avren_doss':('landmark-distal-torso-inset-rig.glb','d055a37902447eb203bda14b396669b3612462aefc6da968d985a397cc23d85f')
-}[key]
-source=d/source_model
-assert hashlib.sha256(source.read_bytes()).hexdigest()==source_digest,key
-configs={'seln_clause':('L',(318,205),'Seln Clause measuring staff'),'dain_coal':('R',(152,154),'Dain Coal hook staff'),'avren_doss':('R',(180,164),'Avren Doss assayer balance')}
+}
+if key=='gatewarden_nhal':
+ source=next((out/'rig-source').glob('landmark-traced-distal-torso-inset-spread-*-rig.glb'))
+else:
+ source_model,source_digest=sources[key];source=d/source_model
+ assert hashlib.sha256(source.read_bytes()).hexdigest()==source_digest,key
+configs={'gatewarden_nhal':('R',(211,169),'Nhal Without Shadow ward key'),'seln_clause':('L',(318,205),'Seln Clause measuring staff'),'dain_coal':('R',(152,154),'Dain Coal hook staff'),'avren_doss':('R',(180,164),'Avren Doss assayer balance')}
 side,grip_xy,propname=configs[key]
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(source));bpy.context.view_layer.update()
 rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE')
 body=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.vertex_groups.get('pelvis'))
 def points(obj):return np.array([tuple(obj.matrix_world@v.co) for v in obj.data.vertices])
 p=points(body);lo=p.min(0);hi=p.max(0);center=(lo+hi)/2;unit=float(max((hi-lo)[[0,2]])*1.16/480)
+if key=='gatewarden_nhal':
+ center,unit=json.loads((out/'rig-source/original-frame.json').read_text());center=np.array(center)
 def project(v):return (240+(v[0]-center[0])/unit,240-(v[2]-center[2])/unit)
 xy=np.array([project(v) for v in p]);ids=np.argpartition(np.linalg.norm(xy-grip_xy,axis=1),60)[:60];depth=float(np.median(p[ids,1]))
+if key=='gatewarden_nhal':
+ # Both gloves project over the deep cape. The frontmost depth cluster belongs
+ # to the fingers, and a small inset seats the shaft inside the upper grip.
+ depth=float(np.quantile(p[ids,1],.05)+4.5*unit)
 def at(x,y,z=0):return Vector((center[0]+(x-240)*unit,depth+z*unit,center[2]-(y-240)*unit))
 def remove(x,y):
+ if key=='gatewarden_nhal':return False
  if key=='seln_clause':
   gap=[(164,194,194),(171,191.7,194.7),(181,190,197.3),(192,187.9,197.4),(205,184.5,194.7),(218,181.7,192.4),(230,180,190.1),(239,179.8,188.8),(245,181.7,188.3),(251,183,187),(258,183,185.5),(262,183,184)]
   yy,left,right=zip(*gap)
@@ -64,7 +74,63 @@ def ring(name,x,y,z,rad,wire,material):
  tube(name,pts,[wire]*len(pts),material)
 def orb(name,x,y,z,rad,material,scale=(1,1,1)):
  bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=rad*unit,location=at(x,y,z));obj=bpy.context.object;obj.name=name;obj.scale=scale;obj.data.materials.append(material);parts.append(obj)
-if key=='seln_clause':
+if key=='gatewarden_nhal':
+ # A slotted forged helmet with actual depth, angular panels and a barred neck opening.
+ # Match the top and bottom of the existing neck in the original model's front framing.
+ helmet_mid=np.median(p[abs(xy[:,1]-119)<4,1]);offset=(helmet_mid-depth)/unit
+ silhouette=[(33,1,1),(37,5,4),(46,11,8),(57,16,12),(71,16.2,12.8),(94,15.8,13.6),(105,16.8,13.8),(110,19.6,14.4)]
+ verts=[];faces=[];slots=[]
+ for y,rx,rz in silhouette:
+  for i in range(24):
+   a=i*math.tau/24;verts.append(at(245+rx*math.cos(a),y,offset+rz*math.sin(a)))
+ helmet_material=mat('Hammered iron visor',(.070,.069,.067),.52,.59)
+ tex=helmet_material.node_tree.nodes.new('ShaderNodeTexImage')
+ src=w/'GAME/assets/characters/npcs/exact-word/nhal-without-shadow-v1.png'
+ tex.image=bpy.data.images.load(str(src));tex.image.pack()
+ helmet_material.node_tree.links.new(tex.outputs['Color'],helmet_material.node_tree.nodes.get('Principled BSDF').inputs['Base Color'])
+ for row in range(len(silhouette)-1):
+  for j in range(24):
+   faces.append((row*24+j,(row+1)*24+j,(row+1)*24+(j+1)%24,row*24+(j+1)%24))
+   slots.append(0 if math.sin((j+.5)*math.tau/24)<.4 else 1)
+ helmet=shape('Faceted closed visor',verts,faces,helmet_material);helmet.data.materials.append(iron)
+ uv=helmet.data.uv_layers.new(name='Helmet painting')
+ for poly,slot in zip(helmet.data.polygons,slots):
+  poly.material_index=slot
+  for lp in poly.loop_indices:
+   vertex=helmet.data.vertices[helmet.data.loops[lp].vertex_index].co
+   sx,sy=project(vertex)
+   uv.data[lp].uv=((sx-108)/(.58*493),1-(25+(sy-33)/.60)/740)
+ for y,rx,rz in [(55,15.6,12),(69,16.4,13),(109,19,14)]:
+  path=[at(245+rx*math.cos(a),y+.75*abs(math.cos(a)),offset+rz*math.sin(a)) for a in np.linspace(0,math.tau,40)]
+  tube('Visor perimeter seam',path,[.62]*len(path),iron)
+ for ang in [-1.70,-1.24,-.65,.5,1.27,2.1,3.05]:
+  path=[at(245+rx*math.cos(ang),y,offset+rz*math.sin(ang)) for y,rx,rz in silhouette]
+  tube('Raised helm rib',path,[.65]*len(path),edge)
+ for x0 in [-13,-8,-3,2,7,12]:
+  stick('Barred throat',[(245+x0,106,offset-8),(245+x0,118,offset-7)],[.84,1.15],iron)
+ bpy.ops.object.select_all(action='DESELECT')
+ for o in parts:o.select_set(True)
+ bpy.context.view_layer.objects.active=parts[0];bpy.ops.object.join();helm=bpy.context.object;helm.name='Nhal barred helmet';q=helm.matrix_world.copy();helm.parent=rig;helm.matrix_world=q
+ helm.vertex_groups.new(name='head').add(list(range(len(helm.data.vertices))),1,'REPLACE');helm.modifiers.new('Head articulation','ARMATURE').object=rig
+ parts.clear()
+ # Iron key and pendent wards. The long front shaft spans both gloves at rest.
+ def line(y):return (211+(y-169)*.157,y,-1-(y-169)*.105)
+ tube('Ward key shaft',[at(*line(y)) for y in (35,62,94,134,169,205,266,339,392,430,443)],[1.9,2.0,2.7,2.7,2.6,2.6,2.3,2.2,2.2,2.1,1],iron,12)
+ for y,r,h in [(40,2.9,3),(60,2.7,2),(83,3.8,3.1),(98,3.9,3.6),(103,4.1,2.5),(138,3.0,2),(202,3.1,2),(334,3.0,2),(425,3,3)]:
+  tube('Key collar',[at(*line(y-h/2)),at(*line(y+h/2))],[r,r],edge)
+ stick('Spear finial',[line(40),line(33),line(23)],[3.7,2.15,.1],edge,6)
+ bar('Cross-key bit',(158,76,0),(194,81,1),2.8,3.0,edge)
+ bar('Ward tooth bar',(162,85,0),(183,87,0),3.9,2.4,iron)
+ for x,dy in [(162,3),(167,5),(174,3.5),(181,6)]:
+  bar('Bit tooth',(x,79+(x-160)*.12,0),(x,85+dy,0),2.2,2.5,edge)
+ ring('Key bow',209,88,0,5.6,1.08,edge)
+ bar('Key bow mounting',(193,81,0),(207,82,0),2.6,2.7,iron)
+ for i in range(18):
+  x=185-.9*i/17;y=84+i*3.5;rx=.82 if i%2==0 else .40;step=math.pi/8
+  chain=[at(x+rx*math.cos(j*step),y+2.15*math.sin(j*step),-.7+.33*math.cos(j*step)) for j in range(17)]
+  tube('Warded chain link',chain,[.32]*len(chain),edge,6)
+ stick('Plumb weight',[(184,144,-.6),(184,146,-.7),(184,151,-.7)],[.8,2.25,.14],edge,6)
+elif key=='seln_clause':
  def line(y):return (318-(y-205)*.025,y,(y-205)*.008)
  tube('Cold iron staff',[at(*line(y)) for y in [130,154,190,218,388,427,434]],[2.5,2.0,2.3,2,1.8,2.35,2.35],iron)
  for y,r,h in [(133,3,4),(146,2.5,1.5),(190,2.55,1.5),(216,2.5,1.5),(390,2.65,1.7),(429,3.2,5.8)]:
