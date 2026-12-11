@@ -1,0 +1,13 @@
+{
+  "model": "writ-stag-authored.glb",
+  "sha256": "bd500e592148e7c5312debbdd358da935f7571e6c7ea9011e276c5566dc0d4fc",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

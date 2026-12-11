@@ -1,0 +1,13 @@
+{
+  "model": "ridgecock-authored.glb",
+  "sha256": "4e24d2ff0ae3c3d450fce1f5903f9461fc69e9139eec01ce7ab5225fb84a6429",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

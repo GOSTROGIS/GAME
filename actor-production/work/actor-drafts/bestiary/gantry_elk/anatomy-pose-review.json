@@ -1,0 +1,139 @@
+{
+  "controls": {
+    "neck": {
+      "travel": 0.10351629586073992,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1200
+    },
+    "head": {
+      "travel": 0.04158909044459721,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1092
+    },
+    "leg.0.0": {
+      "travel": 0.03650234755565156,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.03289613769345533,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.0.2": {
+      "travel": 0.08019148876284485,
+      "otherControlP90": 0.0,
+      "sampledVertices": 586
+    },
+    "leg.1.0": {
+      "travel": 0.03430943997773756,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.038850787090506295,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.1.2": {
+      "travel": 0.06495000147106023,
+      "otherControlP90": 0.0,
+      "sampledVertices": 586
+    },
+    "leg.2.0": {
+      "travel": 0.033956252750839196,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.1": {
+      "travel": 0.039259678679773376,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.2.2": {
+      "travel": 0.07572958395091775,
+      "otherControlP90": 0.0,
+      "sampledVertices": 586
+    },
+    "leg.3.0": {
+      "travel": 0.0382867498301502,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.1": {
+      "travel": 0.03950508237531692,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.3.2": {
+      "travel": 0.07499129526646245,
+      "otherControlP90": 0.0,
+      "sampledVertices": 586
+    },
+    "mane": {
+      "travel": 0.09908638014796012,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3990
+    },
+    "antler.0.0": {
+      "travel": 0.03716056555776041,
+      "otherControlP90": 0.0,
+      "sampledVertices": 344
+    },
+    "antler.0.1": {
+      "travel": 0.043405719435324196,
+      "otherControlP90": 0.0,
+      "sampledVertices": 266
+    },
+    "antler.0.2": {
+      "travel": 0.046906193941730845,
+      "otherControlP90": 0.0,
+      "sampledVertices": 292
+    },
+    "antler.0.3": {
+      "travel": 0.03755690809182298,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "antler.1.0": {
+      "travel": 0.04005688853369646,
+      "otherControlP90": 0.0,
+      "sampledVertices": 344
+    },
+    "antler.1.1": {
+      "travel": 0.04583696160629036,
+      "otherControlP90": 0.0,
+      "sampledVertices": 266
+    },
+    "antler.1.2": {
+      "travel": 0.04891799342192008,
+      "otherControlP90": 0.0,
+      "sampledVertices": 292
+    },
+    "antler.1.3": {
+      "travel": 0.03693483611283604,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "keel": {
+      "travel": 0.14576893252152365,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3140
+    }
+  },
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.05236,
+      "leg.1.1": 0.06091,
+      "leg.2.1": 0.06153,
+      "leg.3.1": 0.06182
+    },
+    "Keel lists before antlers rake": {
+      "keel": 0.28306
+    },
+    "Separate antler rake": {
+      "antler.0.0": 0.06168,
+      "antler.1.0": 0.0708
+    }
+  }
+}

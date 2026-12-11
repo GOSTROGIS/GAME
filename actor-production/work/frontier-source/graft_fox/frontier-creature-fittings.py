@@ -1,0 +1,76 @@
+frost=mat('Glacier-blue mineral',(.19,.39,.48),.32,.21)
+brass=mat('Weathered warm brass',(.22,.14,.060),.67,.38)
+hide=mat('Oiled leather',(.091,.058,.039),.12,.72)
+if slug=='rime_ferret':
+    k='meltwater';a=origin(8.74,4.53)
+    bead('Clear meltwater drop',a,(.010,.009,.016),k,frost)
+    bead('Bright meniscus',a+[0,-.007*size,.006*size],(.005,.003,.003),k,mat('Pale reflection',(.57,.74,.81),.18,.16))
+elif slug=='sleet_tusker':
+    for k,pts in [('tusk.near',[(7.23,5.33),(6.72,5.52),(6.07,5.12),(5.78,4.65)]),('tusk.far',[(8.8,5.13),(9.23,4.84),(9.48,4.27)])]:
+        wire('Meltwater channel inside the tusk',[origin(*v) for v in pts],[.0045]*len(pts),k,frost)
+elif slug=='pace_ox':
+    for j,(x,y) in enumerate([(7.18,1.6),(8,.99),(8.75,.71),(9.43,.53)]):
+        for h in range(j+1):
+            xx=x-.13+.08*h;wire('Cut distance notation',[origin(xx,y),origin(xx+.035,y+.19)],[.0022,.0015],'marker.'+str(j+1),brass)
+elif slug=='yardling':
+    pts=[origin(x,y) for x,y in [(1.2,7.7),(4.6,6.7),(8.5,5.55),(9.45,5.23)]]
+    wire('Engraved survey shaft',pts,[.001,.008,.013,.004],'survey.pin',brass)
+elif slug=='clasp_burr':
+    for j in range(26):
+        a=j*math.tau/26;x=7.36+.86*math.cos(a);y=1.96+.76*math.sin(a);q=origin(x,y)
+        tip=q+size*np.array([.02*math.cos(a),-.008,.035+.016*math.sin(a)])
+        wire('Purple hooked thistle barb',[q,(q+tip)*.5+size*np.array([.002,0,.004]),tip],[.0028,.0018,.0004],'burr',mat('Thistle violet',(.19,.051,.166)) if j==0 else bpy.data.materials.get('Thistle violet'))
+elif slug=='pikeflower':
+    for k,pts in [('central.pike',[(7.55,2.7),(7.9,2.1),(8.4,1.32)]),('low.petal',[(6.3,3.65),(5.84,4.65),(5.55,5.47)])]:
+        wire('Oxidized lance rib',[origin(*v) for v in pts],[.008,.005,.0009],k,brass)
+elif slug=='bootlace_leveret':
+    for k,pts in [('lace.high',[(3.1,2.25),(4.22,1.5),(5.3,1.23)]),('lace.low',[(4.9,2.30),(6.5,1.81),(7.6,1.80)])]:
+        for j in range(2):wire('Raised stitched lace edge',[origin(x,y+.04*j) for x,y in pts],[.0017]*len(pts),k,hide)
+elif slug=='satchel_jack':
+    for x in [6.12,7.53,8.12]:
+        q=origin(x,.83);bead('Crimp on the dispatch tube',q,(.005,.006,.012),'dispatch',brass)
+# Reconstruct the self-occluded hind paw from its rig landmarks.
+if slug=='rime_ferret':
+    coat=mat('Winter undercoat',(.077,.057,.045),0,.92)
+    pad=mat('Slate paw pads',(.062,.076,.086),0,.82)
+    limb=[(k,a,b) for k,a,b in parts if k.startswith('leg.3.')]
+    for j,(k,a,b) in enumerate(limb):
+        mid=.45*a+.55*b+size*np.array([-.007,0,0])
+        wire('Far hock and instep',[a,mid,b],[(.034,.025,.020)[j],(.030,.023,.019)[j],(.025,.021,.015)[j]],k,coat)
+        ob=bpy.data.objects.get('Far hock and instep'+('' if j==0 else '.'+str(j).zfill(3)))
+        for face in ob.data.polygons:face.use_smooth=True
+        import random
+        rng=random.Random(70+j)
+        axis=(b-a)/np.linalg.norm(b-a);normal=np.cross(axis,[0,1,0]);normal/=np.linalg.norm(normal);side=np.cross(axis,normal)
+        fur_colors=[mat('Guard hairs '+str(j)+' '+str(i),c,0,.94) for i,c in enumerate([(.13,.097,.068),(.084,.068,.055),(.22,.18,.15)])]
+        for h in range(30):
+            t=rng.uniform(.03,.96);angle=rng.uniform(0,math.tau);out=math.cos(angle)*normal+math.sin(angle)*side
+            base=(1-t)*a+t*b+out*size*(.030,.022,.017)[j]
+            end=base+.012*size*out+axis*size*rng.uniform(.016,.038)
+            wire('Directional guard hair',[base,(base+end)/2+.002*size*out,end],[.004,.003,.0003],k,fur_colors[h%3])
+    k,a,b=limb[-1]
+    for j in [-1,0,1]:bead('Furred toe and dark claw',b+size*np.array([.010,j*.009,-.004]),(.016,.006,.009),k,pad)
+if spec.get('bird'):
+    for j,limb in enumerate(spec['legs']):
+        k=f'leg.{j+1}.3'
+        _,a,b=next(v for v in parts if v[0]==k)
+        direction=(b-a)/np.linalg.norm(b-a)
+        metal=mat('Horn sheaths '+str(j),(.085,.060,.045),.12,.6)
+        for toe in [-1,0,1]:
+            tip=b+size*(np.array([direction[0]*.038,toe*.022,-.01]))
+            wire('Curved talon',[b,tip+[0,0,.006*size],tip],[.005,.003,.0006],k,metal)
+if slug=='rain_gable':
+    water=mat('Steel-blue raindrops',(.13,.22,.28),.50,.14)
+    for x,y in [(1.25,6.36),(2.66,5.94),(4.02,5.30),(6.5,4.55),(8.8,5.67)]:
+        bead('Drop beneath tile',origin(x,y),(.004,.004,.012),'gable',water)
+if slug=='ridgecock':
+    wire('Weather vane spindle',[origin(7.03,2.6),origin(7.10,.58)],[.0045,.003],'vane',brass)
+if spec.get('field'):
+    # Add curved keratin tips and small jointed digits where the painted pose hides the far paw.
+    keratin=mat('Claws and distal pads',(.059,.044,.037),0,.74)
+    for i,limb in enumerate(spec['legs']):
+        n=f'leg.{i+1}.3';_,a,b=next(seg for seg in parts if seg[0]==n)
+        direction=(b-a)/np.linalg.norm(b-a)
+        for j in (-1,0,1):
+            end=b+size*np.array([.021*direction[0],.011*j,-.003])
+            wire('Distal toe',[b-.011*size*direction,(b+end)/2+[0,0,.003*size],end],[.008,.006,.0014],n,keratin)

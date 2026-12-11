@@ -1,0 +1,13 @@
+{
+  "joint": "wing.1",
+  "bones": 33,
+  "skinnedMeshes": 9,
+  "sampledVertices": 3354,
+  "movedVertices": 691,
+  "peakTravelInModelDiagonals": 0.03222120510710883,
+  "changedPixels": 14860,
+  "modelPixels": 46349,
+  "animationClips": 0,
+  "model": "quench-dancer-authored.glb",
+  "sha256": "8e1af4476454331b903b48ae9a3c4e1743d90823f8f0f800c40e16521d8a4f7b"
+}

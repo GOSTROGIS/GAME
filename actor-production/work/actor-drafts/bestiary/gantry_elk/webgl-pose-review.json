@@ -1,0 +1,13 @@
+{
+  "joint": "keel",
+  "bones": 25,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1485,
+  "movedVertices": 350,
+  "peakTravelInModelDiagonals": 0.07569845210611764,
+  "changedPixels": 13875,
+  "modelPixels": 53707,
+  "animationClips": 0,
+  "model": "gantry-elk-authored.glb",
+  "sha256": "a23270de573e96e4de5b922559b66aaa7ef21684a8baa8704a6e8ea1a9cdd846"
+}

@@ -25667,8 +25667,8 @@
    "sha256": "f2063317a7ff076b1842f5634f182889094700afd8a2aa8be73585bbc36e1bfa"
   },
   "work/checkpoint-frontier-release.py": {
-   "bytes": 5471,
-   "sha256": "ef38a03989223730a6e07522e077a353d0a11447516130453221cdb73de6b78a"
+   "bytes": 5820,
+   "sha256": "2337da4dd471c358b22f907f5a0a49d999c38b3b294443053a408fdd14f0fd04"
   },
   "work/reconstruct-frontier-art.py": {
    "bytes": 3246,
@@ -27713,6 +27713,1310 @@
   "work/frontier-source/chimney_ram/threshold-crab-parts.py": {
    "bytes": 1910,
    "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/rain_gable/rain-gable-authored.glb": {
+   "bytes": 7531240,
+   "sha256": "5cd3a91bee9ce5bb9cad531c2a280da7cdd501ef0cbe632a8f85d4548034d626"
+  },
+  "work/actor-drafts/bestiary/rain_gable/encounter-pose-review.json": {
+   "bytes": 566,
+   "sha256": "0ea518c393706659af9abd45b55487c09a37dd0cc63815bcf1a4dff288c32c46"
+  },
+  "work/actor-drafts/bestiary/rain_gable/webgl-pose-review.json": {
+   "bytes": 368,
+   "sha256": "3a7f84d5857c5e713e4e3bd79c80ca5fdd4d63df775cc10ec20f1b2d2ea9275e"
+  },
+  "work/actor-drafts/bestiary/rain_gable/individual-design-views/front.png": {
+   "bytes": 264514,
+   "sha256": "61a3ba03ea300fc4ff3ab082a42ee3fd329db6b865dc1ce1872aabc29f2eb273"
+  },
+  "work/actor-drafts/bestiary/rain_gable/individual-design-views/side.png": {
+   "bytes": 263682,
+   "sha256": "c29930aefebcdbaa6cd1f5eb743de02285d1939c9eb1b1eee4ca45dbc8cf058a"
+  },
+  "work/actor-drafts/bestiary/rain_gable/individual-design-views/rear.png": {
+   "bytes": 260375,
+   "sha256": "94eecbb0bd026bd4424f0dd90d8b8a186677722ffb2b950e6823122a60ae5da2"
+  },
+  "work/actor-drafts/bestiary/rain_gable/individual-design-views/combat.png": {
+   "bytes": 255506,
+   "sha256": "3bd43280c765290bea3ebdbbb1e6901ad53b3990bee29295a2316e30c2ce3fa1"
+  },
+  "work/actor-drafts/bestiary/rain_gable/individual-design-views/studio-review.json": {
+   "bytes": 282,
+   "sha256": "53423a71b15bfb09aa6b481ce24f0f315d472fd55ed18332ca11c952e0006c76"
+  },
+  "work/frontier-source/rain_gable/bake-actor-concept.py": {
+   "bytes": 4562,
+   "sha256": "832adef7a3a65fdf7a018dcd8fd7e8e97d69ee5e397cf2c3faa14de2d9094ccd"
+  },
+  "work/frontier-source/rain_gable/build-frontier-rigs.py": {
+   "bytes": 6000,
+   "sha256": "0d24b6035cee15c7e517a23861749da2113c42906d1e3c20057eedeefe9f0b7a"
+  },
+  "work/frontier-source/rain_gable/check-frontier-renders.py": {
+   "bytes": 1334,
+   "sha256": "8115dedf4f7e39cbd32ba746edf2cec63e193bc675846a456cc7b1860ab0a1f3"
+  },
+  "work/frontier-source/rain_gable/frontier-creature-fittings.py": {
+   "bytes": 4416,
+   "sha256": "e157c935ff143e8611dd3cfc44660f217c3772bf697d0d3d5364fce359d56cfe"
+  },
+  "work/frontier-source/rain_gable/frontier-joint-maps.py": {
+   "bytes": 4847,
+   "sha256": "1a7fbaef45a1ebe73b584bb3de85f4ea2e23918d73919bbc1eebf9af67778e9d"
+  },
+  "work/frontier-source/rain_gable/reconstruct-frontier-art.py": {
+   "bytes": 3246,
+   "sha256": "484e211269ac9dfecb601da60e8d06bc48a4316b71684a9631e034693d156b3e"
+  },
+  "work/frontier-source/rain_gable/reconstruction.json": {
+   "bytes": 214,
+   "sha256": "a26b10ac3f20a13c231dcd794b06cbc4732c059034080086a408aa40805966e3"
+  },
+  "work/frontier-source/rain_gable/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/rain_gable/run-frontier-studio.ps1": {
+   "bytes": 1549,
+   "sha256": "823c886771f4c5fc3ff817ab96833b626a3b1a1af0be796a9d3e7a1dc194e655"
+  },
+  "work/frontier-source/rain_gable/test-frontier-gait.py": {
+   "bytes": 2497,
+   "sha256": "ad83c0ecd3a36c7c4e19f285d6ab39347c97fe0d858ff2b405d388932dc761bd"
+  },
+  "work/actor-drafts/bestiary/ridgecock/ridgecock-authored.glb": {
+   "bytes": 5021848,
+   "sha256": "4e24d2ff0ae3c3d450fce1f5903f9461fc69e9139eec01ce7ab5225fb84a6429"
+  },
+  "work/actor-drafts/bestiary/ridgecock/encounter-pose-review.json": {
+   "bytes": 675,
+   "sha256": "1d5ad63893d05b2a3ddba1630735d5a4936ee3cc28c9f9c19dc0888ba5634795"
+  },
+  "work/actor-drafts/bestiary/ridgecock/webgl-pose-review.json": {
+   "bytes": 362,
+   "sha256": "4203e4e69c19d92fdd582c7a969c28bbb600263b83d57572c778e7dd45641938"
+  },
+  "work/actor-drafts/bestiary/ridgecock/individual-design-views/front.png": {
+   "bytes": 283622,
+   "sha256": "ac6d7848c5f92d224e10b4c02fbb495d1d29a1349ea7adb2a50a439e7e564eb2"
+  },
+  "work/actor-drafts/bestiary/ridgecock/individual-design-views/side.png": {
+   "bytes": 267113,
+   "sha256": "89f1ec700cb4eda07c99fbea8804c397e3120e19647320e8fc2b6b2c581647a6"
+  },
+  "work/actor-drafts/bestiary/ridgecock/individual-design-views/rear.png": {
+   "bytes": 264420,
+   "sha256": "64ff367c4c4a45fb4c12429f0d96066452dbededb98037d6c57d55d82df93e0e"
+  },
+  "work/actor-drafts/bestiary/ridgecock/individual-design-views/combat.png": {
+   "bytes": 291018,
+   "sha256": "70f65b8d75b68e060889aeeea4a33f57a3429ff67f34902727bb2c3ef8a17e65"
+  },
+  "work/actor-drafts/bestiary/ridgecock/individual-design-views/studio-review.json": {
+   "bytes": 281,
+   "sha256": "fe85d6e6517c47e15610016d44adfa0e43c09cf41c8dfdf3e08665a32214701f"
+  },
+  "work/frontier-source/ridgecock/bake-actor-concept.py": {
+   "bytes": 4562,
+   "sha256": "832adef7a3a65fdf7a018dcd8fd7e8e97d69ee5e397cf2c3faa14de2d9094ccd"
+  },
+  "work/frontier-source/ridgecock/build-frontier-rigs.py": {
+   "bytes": 6000,
+   "sha256": "0d24b6035cee15c7e517a23861749da2113c42906d1e3c20057eedeefe9f0b7a"
+  },
+  "work/frontier-source/ridgecock/check-frontier-renders.py": {
+   "bytes": 1334,
+   "sha256": "8115dedf4f7e39cbd32ba746edf2cec63e193bc675846a456cc7b1860ab0a1f3"
+  },
+  "work/frontier-source/ridgecock/frontier-creature-fittings.py": {
+   "bytes": 4416,
+   "sha256": "e157c935ff143e8611dd3cfc44660f217c3772bf697d0d3d5364fce359d56cfe"
+  },
+  "work/frontier-source/ridgecock/frontier-joint-maps.py": {
+   "bytes": 4847,
+   "sha256": "1a7fbaef45a1ebe73b584bb3de85f4ea2e23918d73919bbc1eebf9af67778e9d"
+  },
+  "work/frontier-source/ridgecock/reconstruct-frontier-art.py": {
+   "bytes": 3246,
+   "sha256": "484e211269ac9dfecb601da60e8d06bc48a4316b71684a9631e034693d156b3e"
+  },
+  "work/frontier-source/ridgecock/reconstruction.json": {
+   "bytes": 214,
+   "sha256": "cc71113325d6d2e946dde445be3c1e8828f8505419adce0eb74ed20529bdf60a"
+  },
+  "work/frontier-source/ridgecock/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/ridgecock/run-frontier-studio.ps1": {
+   "bytes": 1549,
+   "sha256": "823c886771f4c5fc3ff817ab96833b626a3b1a1af0be796a9d3e7a1dc194e655"
+  },
+  "work/frontier-source/ridgecock/test-frontier-gait.py": {
+   "bytes": 2497,
+   "sha256": "ad83c0ecd3a36c7c4e19f285d6ab39347c97fe0d858ff2b405d388932dc761bd"
+  },
+  "work/actor-drafts/bestiary/graft_fox/graft-fox-authored.glb": {
+   "bytes": 4053064,
+   "sha256": "c6aa8365b282619031050eb0b2a77b3a245b6f6b183182cf273ef8286be3cb27"
+  },
+  "work/actor-drafts/bestiary/graft_fox/encounter-pose-review.json": {
+   "bytes": 803,
+   "sha256": "4cd526be75e2588547e35c36e4faa7201f9a21a32f4da7d710fb64b9226a5455"
+  },
+  "work/actor-drafts/bestiary/graft_fox/webgl-pose-review.json": {
+   "bytes": 365,
+   "sha256": "afcb368f4909de32b8577dec8194f6cb1bf1cfe1aad020b9bb9a110654914a84"
+  },
+  "work/actor-drafts/bestiary/graft_fox/individual-design-views/front.png": {
+   "bytes": 262795,
+   "sha256": "f5742b1d728fa2d05e227e207d7d6721b8935429bb6beb4081eeedf67243b755"
+  },
+  "work/actor-drafts/bestiary/graft_fox/individual-design-views/side.png": {
+   "bytes": 278112,
+   "sha256": "8ff82d268299d0f5d847b809014bc49e418a57d21dd02574326b50315a5b99c3"
+  },
+  "work/actor-drafts/bestiary/graft_fox/individual-design-views/rear.png": {
+   "bytes": 245454,
+   "sha256": "220396cfdbe158e966f2e5bf17e96f7015f4d40259655deb3f331cf69220a6fe"
+  },
+  "work/actor-drafts/bestiary/graft_fox/individual-design-views/combat.png": {
+   "bytes": 276688,
+   "sha256": "a4ba8f97bd88a12a7d2b0f08b19e104bb05087916b5ad70a810200dd980a8814"
+  },
+  "work/actor-drafts/bestiary/graft_fox/individual-design-views/studio-review.json": {
+   "bytes": 281,
+   "sha256": "ae5fa16867c77c64b1cd54eeeb338b5e851a1a6a2084c7e1d7479f05fe98c2cc"
+  },
+  "work/frontier-source/graft_fox/bake-actor-concept.py": {
+   "bytes": 4562,
+   "sha256": "832adef7a3a65fdf7a018dcd8fd7e8e97d69ee5e397cf2c3faa14de2d9094ccd"
+  },
+  "work/frontier-source/graft_fox/build-frontier-rigs.py": {
+   "bytes": 6000,
+   "sha256": "0d24b6035cee15c7e517a23861749da2113c42906d1e3c20057eedeefe9f0b7a"
+  },
+  "work/frontier-source/graft_fox/check-frontier-renders.py": {
+   "bytes": 1334,
+   "sha256": "8115dedf4f7e39cbd32ba746edf2cec63e193bc675846a456cc7b1860ab0a1f3"
+  },
+  "work/frontier-source/graft_fox/frontier-creature-fittings.py": {
+   "bytes": 4963,
+   "sha256": "1512c657300b08b221dfa845eafc13f34134a771c63f5c53853029de80a84147"
+  },
+  "work/frontier-source/graft_fox/frontier-joint-maps.py": {
+   "bytes": 7950,
+   "sha256": "a681731c2a22f64333f780d68950d59930da1ad9cf2784f95b3661f00b753b8e"
+  },
+  "work/frontier-source/graft_fox/reconstruct-frontier-art.py": {
+   "bytes": 3246,
+   "sha256": "484e211269ac9dfecb601da60e8d06bc48a4316b71684a9631e034693d156b3e"
+  },
+  "work/frontier-source/graft_fox/reconstruction.json": {
+   "bytes": 214,
+   "sha256": "fdc71b715bbfa33c2f6db5c50abf583efc7e654569f48a649c44b8b3d633d857"
+  },
+  "work/frontier-source/graft_fox/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/graft_fox/run-frontier-studio.ps1": {
+   "bytes": 1549,
+   "sha256": "823c886771f4c5fc3ff817ab96833b626a3b1a1af0be796a9d3e7a1dc194e655"
+  },
+  "work/frontier-source/graft_fox/test-frontier-gait.py": {
+   "bytes": 2497,
+   "sha256": "ad83c0ecd3a36c7c4e19f285d6ab39347c97fe0d858ff2b405d388932dc761bd"
+  },
+  "work/actor-drafts/bestiary/writ_stag/writ-stag-authored.glb": {
+   "bytes": 4949440,
+   "sha256": "bd500e592148e7c5312debbdd358da935f7571e6c7ea9011e276c5566dc0d4fc"
+  },
+  "work/actor-drafts/bestiary/writ_stag/encounter-pose-review.json": {
+   "bytes": 933,
+   "sha256": "08842a14d4579def6eccf6464c7c9b7eb560adf94ba5ad6de29c3cefacc4cccb"
+  },
+  "work/actor-drafts/bestiary/writ_stag/webgl-pose-review.json": {
+   "bytes": 370,
+   "sha256": "59f87b7d15dbb4202dd9603fa5dc371b93586a1186276f84f2d217b7b1a8d1f6"
+  },
+  "work/actor-drafts/bestiary/writ_stag/individual-design-views/front.png": {
+   "bytes": 282903,
+   "sha256": "59259a5e968e47c63a7ad9c674b98258a0e940cc4cfbfcd617de84577ffc9a40"
+  },
+  "work/actor-drafts/bestiary/writ_stag/individual-design-views/side.png": {
+   "bytes": 242433,
+   "sha256": "74656d93264a1adf5a8c48d1630b8b1325af5d7d7c08b400bc0140511459cce0"
+  },
+  "work/actor-drafts/bestiary/writ_stag/individual-design-views/rear.png": {
+   "bytes": 258738,
+   "sha256": "27e1b66214e9da931b29a84609e75b71fbaad113af1fe77dab818875d14f9462"
+  },
+  "work/actor-drafts/bestiary/writ_stag/individual-design-views/combat.png": {
+   "bytes": 266639,
+   "sha256": "6b53c4d6aa38a0dda28ee6bcda7c1806e19b1400cc5f23cc27804e5760eceba4"
+  },
+  "work/actor-drafts/bestiary/writ_stag/individual-design-views/studio-review.json": {
+   "bytes": 281,
+   "sha256": "f50c297e272e2a0742107cce254cafb6eaa07158f2798dc23875615a67b8212e"
+  },
+  "work/frontier-source/writ_stag/bake-actor-concept.py": {
+   "bytes": 4562,
+   "sha256": "832adef7a3a65fdf7a018dcd8fd7e8e97d69ee5e397cf2c3faa14de2d9094ccd"
+  },
+  "work/frontier-source/writ_stag/build-frontier-rigs.py": {
+   "bytes": 6000,
+   "sha256": "0d24b6035cee15c7e517a23861749da2113c42906d1e3c20057eedeefe9f0b7a"
+  },
+  "work/frontier-source/writ_stag/check-frontier-renders.py": {
+   "bytes": 1334,
+   "sha256": "8115dedf4f7e39cbd32ba746edf2cec63e193bc675846a456cc7b1860ab0a1f3"
+  },
+  "work/frontier-source/writ_stag/frontier-creature-fittings.py": {
+   "bytes": 7359,
+   "sha256": "7e5992f3928e4a26ef985a26bcedacf1910380796c5095fb3abf4499c7faab8a"
+  },
+  "work/frontier-source/writ_stag/frontier-joint-maps.py": {
+   "bytes": 10478,
+   "sha256": "7fd8a94fd3f5bd111493c5441d6b8c652bf78394d48509d22201d2838ba3f8f6"
+  },
+  "work/frontier-source/writ_stag/reconstruct-frontier-art.py": {
+   "bytes": 3246,
+   "sha256": "484e211269ac9dfecb601da60e8d06bc48a4316b71684a9631e034693d156b3e"
+  },
+  "work/frontier-source/writ_stag/reconstruction.json": {
+   "bytes": 214,
+   "sha256": "e3785c875f39e8f72c536e5c4932a5731cbeca0e0397e8f1b187dae014d65bec"
+  },
+  "work/frontier-source/writ_stag/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/writ_stag/run-frontier-studio.ps1": {
+   "bytes": 1549,
+   "sha256": "823c886771f4c5fc3ff817ab96833b626a3b1a1af0be796a9d3e7a1dc194e655"
+  },
+  "work/frontier-source/writ_stag/test-frontier-gait.py": {
+   "bytes": 2497,
+   "sha256": "ad83c0ecd3a36c7c4e19f285d6ab39347c97fe0d858ff2b405d388932dc761bd"
+  },
+  "work/actor-drafts/bestiary/pew_auger/pew-auger-authored.glb": {
+   "bytes": 3544516,
+   "sha256": "ec80d99bcac345631e4d656d01febe9a7c6c6aaa69484d72f0fab64e54dd28e1"
+  },
+  "work/actor-drafts/bestiary/pew_auger/anatomy-pose-review.json": {
+   "bytes": 3273,
+   "sha256": "f60114b281c1181c394ed8fd716de0183df47d685d8732cd4e67ddae3f6ca50e"
+  },
+  "work/actor-drafts/bestiary/pew_auger/encounter-pose-review.json": {
+   "bytes": 3358,
+   "sha256": "c4b03adc58014b497eff1e00d60d236ba04c1881c6ec67f455755ef382725681"
+  },
+  "work/actor-drafts/bestiary/pew_auger/webgl-pose-review.json": {
+   "bytes": 365,
+   "sha256": "a9a5f218fecc9383e4fe82f6f66234c347de7a0fe183b2168598e2f7b8b350a6"
+  },
+  "work/actor-drafts/bestiary/pew_auger/individual-design-views/front.png": {
+   "bytes": 233421,
+   "sha256": "a66e984b1b571255904934c38d73ead1b17a407b31c74b7fd2421b492af75108"
+  },
+  "work/actor-drafts/bestiary/pew_auger/individual-design-views/side.png": {
+   "bytes": 246751,
+   "sha256": "155a5726e5a36d8cec7a18f1d022a30d3618014f3561b54aac6eb2fac2da043b"
+  },
+  "work/actor-drafts/bestiary/pew_auger/individual-design-views/rear.png": {
+   "bytes": 232423,
+   "sha256": "ad917569f6fa9d721789101c0b5e3e8d28ea0a8ebadab0930a678f44ad0ad6b0"
+  },
+  "work/actor-drafts/bestiary/pew_auger/individual-design-views/combat.png": {
+   "bytes": 247426,
+   "sha256": "ca4fd4b5861dfa8ce16b9330e622ff0bf91771e51d4168b8ffc7fde186e0e65d"
+  },
+  "work/actor-drafts/bestiary/pew_auger/individual-design-views/studio-review.json": {
+   "bytes": 281,
+   "sha256": "c55acfa6c7e780ab6e827077290b28b2770c2727e3fa29b3b63b2b07b4ae84a1"
+  },
+  "work/frontier-source/pew_auger/abbey-sculpt.py": {
+   "bytes": 3409,
+   "sha256": "ec46a47222c83060e96e972cbdc641cfc2ff82cea3341b1597b4bb82210e84c8"
+  },
+  "work/frontier-source/pew_auger/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/pew_auger/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/pew_auger/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/pew_auger/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/pew_auger/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/pew_auger/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/pew_auger/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/pew_auger/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/pew_auger/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/pew_auger/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/pew_auger/measure-abbey-art.py": {
+   "bytes": 338,
+   "sha256": "6fcfaa9ee2dbcd7e94c80a0e0ab6c50baa33308460fab0022ab5b685acb859ea"
+  },
+  "work/frontier-source/pew_auger/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/pew_auger/pew_auger-anatomy.py": {
+   "bytes": 1647,
+   "sha256": "39094da3ae140d2e8d9352563043381fd6985bebbb832e7e8874544e1907c942"
+  },
+  "work/frontier-source/pew_auger/pew_auger-concept-box.json": {
+   "bytes": 51,
+   "sha256": "f8b23af8196e5c5b7a30f15db63afe6d9c6d1d55e9ff0607561a138395990e0c"
+  },
+  "work/frontier-source/pew_auger/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/pew_auger/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/cantor-in-oak-authored.glb": {
+   "bytes": 2997292,
+   "sha256": "821d242315b9d8dd69230749a2c98fbd8903b4ba268fbfbf4f3ed17135fb6bc8"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/anatomy-pose-review.json": {
+   "bytes": 3009,
+   "sha256": "1ede62e305a34ac3647e67b1167d1e389f14322f539b13d6f072429452348ae2"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/encounter-pose-review.json": {
+   "bytes": 3094,
+   "sha256": "42726d78610dd89e30ed718fea508cabfe60a1afb7720776c8ebfe33400ffb48"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/webgl-pose-review.json": {
+   "bytes": 374,
+   "sha256": "eda62a6c3072d42bc64fa7b3714eb9e8e3c2375fb6ea09378212e06a4be04d6d"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/individual-design-views/front.png": {
+   "bytes": 274821,
+   "sha256": "fbf86ba37de95e8d8d37e0b4cfe0813af362a52deef231cc1d4e3236fdbd80cb"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/individual-design-views/side.png": {
+   "bytes": 222215,
+   "sha256": "9344f21fadbe1bd7d84ea4a169335c154479f9f149fc25b55b6fe2abb6922d79"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/individual-design-views/rear.png": {
+   "bytes": 269934,
+   "sha256": "2db4a3c9a9d2f885dbef04193d8f4c6870e77dd2d83ee08a24e75f60ba84973b"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/individual-design-views/combat.png": {
+   "bytes": 263930,
+   "sha256": "6932f86fab89268fba7c2cdbe055be5a5ef0f5f191faf925a1d4d0be85afeba1"
+  },
+  "work/actor-drafts/bestiary/cantor_in_oak/individual-design-views/studio-review.json": {
+   "bytes": 285,
+   "sha256": "17fbfa196e7708e5fa4f5741cf13327e96f1a1932f7795896e0588d05523a8b0"
+  },
+  "work/frontier-source/cantor_in_oak/abbey-sculpt.py": {
+   "bytes": 3409,
+   "sha256": "ec46a47222c83060e96e972cbdc641cfc2ff82cea3341b1597b4bb82210e84c8"
+  },
+  "work/frontier-source/cantor_in_oak/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/cantor_in_oak/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/cantor_in_oak/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/cantor_in_oak/cantor_in_oak-anatomy.py": {
+   "bytes": 1485,
+   "sha256": "92c54fe2f435ca5ad9a356d46d814794a644f61a4d5e5440af7e1df79180beff"
+  },
+  "work/frontier-source/cantor_in_oak/cantor_in_oak-concept-box.json": {
+   "bytes": 52,
+   "sha256": "2bb6b73142f1800e068b7fac74d205bcd7739b5d17d8fdf8d9a82466dbe100f4"
+  },
+  "work/frontier-source/cantor_in_oak/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/cantor_in_oak/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/cantor_in_oak/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/cantor_in_oak/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/cantor_in_oak/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/cantor_in_oak/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/cantor_in_oak/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/cantor_in_oak/measure-abbey-art.py": {
+   "bytes": 338,
+   "sha256": "6fcfaa9ee2dbcd7e94c80a0e0ab6c50baa33308460fab0022ab5b685acb859ea"
+  },
+  "work/frontier-source/cantor_in_oak/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/cantor_in_oak/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/cantor_in_oak/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/grainshell/grainshell-authored.glb": {
+   "bytes": 4009068,
+   "sha256": "011e46e6c5a48c8e28709248b515a63b028d5640948d29c7d2c1109032811ce9"
+  },
+  "work/actor-drafts/bestiary/grainshell/anatomy-pose-review.json": {
+   "bytes": 840,
+   "sha256": "1f9241da87ed8294bbab0b183be00e9aebaf4045926fa125cf1cf1302fc20c9e"
+  },
+  "work/actor-drafts/bestiary/grainshell/encounter-pose-review.json": {
+   "bytes": 925,
+   "sha256": "6464ffa305dab819ffc6cbbcbdd5bfd624ea6adc700c04afb15622ff571685a1"
+  },
+  "work/actor-drafts/bestiary/grainshell/webgl-pose-review.json": {
+   "bytes": 366,
+   "sha256": "0d33dea2b7e009e7212d97e12450c57cdf98daed95dc33a96adb100a41f4c54b"
+  },
+  "work/actor-drafts/bestiary/grainshell/individual-design-views/front.png": {
+   "bytes": 241209,
+   "sha256": "e641b83193ec4d130290df92ebdf7e8c49e314cd90ea6e2233df637d7e2c4f2f"
+  },
+  "work/actor-drafts/bestiary/grainshell/individual-design-views/side.png": {
+   "bytes": 242872,
+   "sha256": "5eff3fbb18614c428e0052e07fcd2d368c1fb8c688314a96cf2f401e2b3a389d"
+  },
+  "work/actor-drafts/bestiary/grainshell/individual-design-views/rear.png": {
+   "bytes": 239060,
+   "sha256": "fbdc8378a657ef23057ad01cd07bc396c1d2e6c2d056b154381d6232ad1c2639"
+  },
+  "work/actor-drafts/bestiary/grainshell/individual-design-views/combat.png": {
+   "bytes": 245284,
+   "sha256": "f3a1e163ad5c36b5845632a7523cd953833fbce13c5092d7222ef7f589c9adc9"
+  },
+  "work/actor-drafts/bestiary/grainshell/individual-design-views/studio-review.json": {
+   "bytes": 282,
+   "sha256": "445e32c758314422d958c6912b7aeaa08b9b037bc8d0508f535872b21370fde1"
+  },
+  "work/frontier-source/grainshell/abbey-sculpt.py": {
+   "bytes": 3572,
+   "sha256": "8c65b484c1dae1ccb31728291c654af20516e0c0910dad4b1780691f1bcc4cd1"
+  },
+  "work/frontier-source/grainshell/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/grainshell/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/grainshell/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/grainshell/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/grainshell/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/grainshell/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/grainshell/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/grainshell/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/grainshell/grainshell-anatomy.py": {
+   "bytes": 1778,
+   "sha256": "b95864e25d7a4a0c83f6ef36893d0e4f052442863d3396b1d1ff487fec1cc75f"
+  },
+  "work/frontier-source/grainshell/grainshell-concept-box.json": {
+   "bytes": 52,
+   "sha256": "267aff5bcb9a49157b2594fdc1169b0a8b6e5077a9b29f2b233a82924b26fc61"
+  },
+  "work/frontier-source/grainshell/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/grainshell/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/grainshell/measure-abbey-art.py": {
+   "bytes": 338,
+   "sha256": "6fcfaa9ee2dbcd7e94c80a0e0ab6c50baa33308460fab0022ab5b685acb859ea"
+  },
+  "work/frontier-source/grainshell/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/grainshell/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/grainshell/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/escapement-nautilus-authored.glb": {
+   "bytes": 5163048,
+   "sha256": "d31d0997a9cb5a3f5b643acd3e6f7e2bb55dbf2c172a0b92ffe805f224696932"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/anatomy-pose-review.json": {
+   "bytes": 7367,
+   "sha256": "3bd0875baff31e9c93a47f1eae14fab1fa80f4b33c8188c2b38056eb37841865"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/encounter-pose-review.json": {
+   "bytes": 7452,
+   "sha256": "786e609263b626893021dee47817bd66d592fc90a122e0d41b044c2b598cae5e"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/webgl-pose-review.json": {
+   "bytes": 376,
+   "sha256": "bd4a5902df1d95251d502a96f8f3525d730317b36073cf657a1f20063b8974f9"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/individual-design-views/front.png": {
+   "bytes": 289328,
+   "sha256": "ff4193382972ec496ba216c124672a1a5914d351ec5d7399eba9740dd8463cb0"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/individual-design-views/side.png": {
+   "bytes": 251055,
+   "sha256": "97ddd8d762725c38afbdc34040304e76ede3797047743d357e39028aec9de1b8"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/individual-design-views/rear.png": {
+   "bytes": 287784,
+   "sha256": "d88b6b437e65404d6686d63f3fef2b612d2a3a341c26b208b38625d70b947293"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/individual-design-views/combat.png": {
+   "bytes": 285450,
+   "sha256": "69b314f7c7428bfe15ebf07f5fe8cc97879f6bd96112f533bd105552d1b0699e"
+  },
+  "work/actor-drafts/bestiary/escapement_nautilus/individual-design-views/studio-review.json": {
+   "bytes": 291,
+   "sha256": "cbc356a4de39125008b26c9451d906e012eac14970e7e94dd01cb06ff98d99da"
+  },
+  "work/frontier-source/escapement_nautilus/abbey-sculpt.py": {
+   "bytes": 3572,
+   "sha256": "8c65b484c1dae1ccb31728291c654af20516e0c0910dad4b1780691f1bcc4cd1"
+  },
+  "work/frontier-source/escapement_nautilus/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/escapement_nautilus/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/escapement_nautilus/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/escapement_nautilus/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/escapement_nautilus/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/escapement_nautilus/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/escapement_nautilus/escapement_nautilus-anatomy.py": {
+   "bytes": 2449,
+   "sha256": "3abf7a3bc9f443339e17e1a589a3879ab7ca4091fb1bad08ee63afda17d7682f"
+  },
+  "work/frontier-source/escapement_nautilus/escapement_nautilus-concept-box.json": {
+   "bytes": 51,
+   "sha256": "b99a336b415ae0e1521ad803d47af15f837364d4f1ed2d544ecee6998a1fa2fa"
+  },
+  "work/frontier-source/escapement_nautilus/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/escapement_nautilus/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/escapement_nautilus/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/escapement_nautilus/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/escapement_nautilus/measure-abbey-art.py": {
+   "bytes": 338,
+   "sha256": "6fcfaa9ee2dbcd7e94c80a0e0ab6c50baa33308460fab0022ab5b685acb859ea"
+  },
+  "work/frontier-source/escapement_nautilus/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/escapement_nautilus/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/escapement_nautilus/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/snuffcap/snuffcap-authored.glb": {
+   "bytes": 3032956,
+   "sha256": "4024fbd761c6ad84ab0c2a783b49ababa23abf871dc9fe1ec97b0a72048dce0d"
+  },
+  "work/actor-drafts/bestiary/snuffcap/anatomy-pose-review.json": {
+   "bytes": 1704,
+   "sha256": "5f25f07f6eff5c7bed82a17c33a3fff00d94f7375cdd063eb0f1485a768243ba"
+  },
+  "work/actor-drafts/bestiary/snuffcap/encounter-pose-review.json": {
+   "bytes": 1789,
+   "sha256": "dbef9ecb21a41f99814a31da677c051965ce56fb9fdb6bdc4c69ca52cd8fa402"
+  },
+  "work/actor-drafts/bestiary/snuffcap/webgl-pose-review.json": {
+   "bytes": 366,
+   "sha256": "35b28ee2d03899034c46e104a901d18a448bb2aa37a4407f8a6057e1bd064e1a"
+  },
+  "work/actor-drafts/bestiary/snuffcap/individual-design-views/front.png": {
+   "bytes": 254339,
+   "sha256": "0fc09e2c62fc81be293459f29adbdfe85aa3f8d359b8f1cd95b497c1352de394"
+  },
+  "work/actor-drafts/bestiary/snuffcap/individual-design-views/side.png": {
+   "bytes": 236772,
+   "sha256": "6b610792396517b8305f95a7b8a1cbe222ea9b5d49b24d4c86b4f4432b116d95"
+  },
+  "work/actor-drafts/bestiary/snuffcap/individual-design-views/rear.png": {
+   "bytes": 251818,
+   "sha256": "c411b20fa0e29bb08931172c64e4b44ffbf94de569f3416a9e732fd5a0b87f63"
+  },
+  "work/actor-drafts/bestiary/snuffcap/individual-design-views/combat.png": {
+   "bytes": 267939,
+   "sha256": "7af5ba0c8eceb7467d310ee561f697c1ff2ff527e83c7a6198f09527e71fec4b"
+  },
+  "work/actor-drafts/bestiary/snuffcap/individual-design-views/studio-review.json": {
+   "bytes": 280,
+   "sha256": "c309235fc82c7092d30fdac858d5b147bffdeb063f4b71d65256b81629ed8837"
+  },
+  "work/frontier-source/snuffcap/abbey-sculpt.py": {
+   "bytes": 3502,
+   "sha256": "c24f90289e08a8b5b83b1d7981b76e2f47b124391c640981e41503edf9c775cc"
+  },
+  "work/frontier-source/snuffcap/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/snuffcap/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/snuffcap/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/snuffcap/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/snuffcap/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/snuffcap/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/snuffcap/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/snuffcap/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/snuffcap/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/snuffcap/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/snuffcap/measure-abbey-art.py": {
+   "bytes": 338,
+   "sha256": "6fcfaa9ee2dbcd7e94c80a0e0ab6c50baa33308460fab0022ab5b685acb859ea"
+  },
+  "work/frontier-source/snuffcap/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/snuffcap/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/snuffcap/snuffcap-anatomy.py": {
+   "bytes": 1825,
+   "sha256": "9822cc1833ec86f8120f674bf05c0d94d1e38fb0ea1ae49a2d9678b743d5d766"
+  },
+  "work/frontier-source/snuffcap/snuffcap-concept-box.json": {
+   "bytes": 52,
+   "sha256": "e0760a57f1946456d712922859710fc21d9d0d95e6f52e069a281a2618cf796e"
+  },
+  "work/frontier-source/snuffcap/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/candlewake-crane-authored.glb": {
+   "bytes": 2735384,
+   "sha256": "b6c8376274e5ea2021ab84039b5a5098da1a24a67b8b6ce1b3e7efedf8ee7466"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/anatomy-pose-review.json": {
+   "bytes": 2986,
+   "sha256": "adb98f53b72ef47f72626dac3d1fbbc781b2d519649dcc501dbdc638b718837a"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/encounter-pose-review.json": {
+   "bytes": 3071,
+   "sha256": "c733a031caceb4708dc0f7a464e25f2a85e174225be21e9172cb31c91459665d"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/webgl-pose-review.json": {
+   "bytes": 372,
+   "sha256": "1efb2fc15b2336fe9381f58b9d3e612bd041160be990b23466cbf2f1c2200773"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/individual-design-views/front.png": {
+   "bytes": 248913,
+   "sha256": "1a52a6e734a4f07bdc8506e7918322ad1ba73db80170d3c31287748e674c9fd2"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/individual-design-views/side.png": {
+   "bytes": 214319,
+   "sha256": "b5de876e8fd3abade3fc005564964311f93e512d2725295858dd4bdebd364976"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/individual-design-views/rear.png": {
+   "bytes": 241748,
+   "sha256": "9de387f77ce7bb210a624fb2d3b8bd71ca4ffcba9aaaa6fd58d6d29e6543fdd8"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/individual-design-views/combat.png": {
+   "bytes": 254388,
+   "sha256": "bd9305c1a79291d7b20f845babe9df1b5869da5115a67ccef76d24410b9bac1e"
+  },
+  "work/actor-drafts/bestiary/candlewake_crane/individual-design-views/studio-review.json": {
+   "bytes": 288,
+   "sha256": "9bfde657929b72609d1ff7eb45c72f38959751a8de33337dbbbb612970a2db23"
+  },
+  "work/frontier-source/candlewake_crane/abbey-sculpt.py": {
+   "bytes": 3572,
+   "sha256": "8c65b484c1dae1ccb31728291c654af20516e0c0910dad4b1780691f1bcc4cd1"
+  },
+  "work/frontier-source/candlewake_crane/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/candlewake_crane/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/candlewake_crane/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/candlewake_crane/candlewake_crane-anatomy.py": {
+   "bytes": 1566,
+   "sha256": "2e89f41db75234ad51784e6681085d766db92dcf349d5bbd167ca932fe0bbea1"
+  },
+  "work/frontier-source/candlewake_crane/candlewake_crane-concept-box.json": {
+   "bytes": 53,
+   "sha256": "d61df7c5696aeef0f53108fd3beaa4f4137242d49ad7962c81f7561e70244f3f"
+  },
+  "work/frontier-source/candlewake_crane/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/candlewake_crane/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/candlewake_crane/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/candlewake_crane/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/candlewake_crane/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/candlewake_crane/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/candlewake_crane/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/candlewake_crane/measure-abbey-art.py": {
+   "bytes": 338,
+   "sha256": "6fcfaa9ee2dbcd7e94c80a0e0ab6c50baa33308460fab0022ab5b685acb859ea"
+  },
+  "work/frontier-source/candlewake_crane/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/candlewake_crane/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/candlewake_crane/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/keelseed/keelseed-authored.glb": {
+   "bytes": 3783904,
+   "sha256": "0953504efaeb89303cc25ef70a4715a17ed676f3fd0eea75df30dd965d8a9072"
+  },
+  "work/actor-drafts/bestiary/keelseed/anatomy-pose-review.json": {
+   "bytes": 2591,
+   "sha256": "c564bb7152413c8bd6c5c21ca3dc21d9a7d5eebe14d6c52dcfb4144c5be3668b"
+  },
+  "work/actor-drafts/bestiary/keelseed/encounter-pose-review.json": {
+   "bytes": 2676,
+   "sha256": "64eebb5ab0cb940fddef637ce7dc0b7867fef8507ac1f63b9dc80dd38dfdc865"
+  },
+  "work/actor-drafts/bestiary/keelseed/webgl-pose-review.json": {
+   "bytes": 365,
+   "sha256": "4ea3d4eb6b0f45d7e5344ef2909da89fb4f292f684abf7c16dbfdfeecb80e5d9"
+  },
+  "work/actor-drafts/bestiary/keelseed/individual-design-views/front.png": {
+   "bytes": 262119,
+   "sha256": "13044759b533e22f98cd07b1fa02cf410be913b61c79aeb4a894f22ac361db86"
+  },
+  "work/actor-drafts/bestiary/keelseed/individual-design-views/side.png": {
+   "bytes": 245390,
+   "sha256": "b37b776b018f263ad73aee074a0c042581da5830a50d9acdab57f289761b4490"
+  },
+  "work/actor-drafts/bestiary/keelseed/individual-design-views/rear.png": {
+   "bytes": 261406,
+   "sha256": "dc08ebac303b6060460c39a48dfdb4e7f3d15f2f69e22ca8b08a0e58cd8bc00b"
+  },
+  "work/actor-drafts/bestiary/keelseed/individual-design-views/combat.png": {
+   "bytes": 259208,
+   "sha256": "41e2a9b7d0797579f01ea8c6a2ce246627a874aafa6de0c357007e3f2c8bc131"
+  },
+  "work/actor-drafts/bestiary/keelseed/individual-design-views/studio-review.json": {
+   "bytes": 280,
+   "sha256": "f113b8f1e780b70199f8eee0f6ecc9c02cdde8b7e49a050bf90947ba40d5c2b8"
+  },
+  "work/frontier-source/keelseed/abbey-sculpt.py": {
+   "bytes": 3572,
+   "sha256": "8c65b484c1dae1ccb31728291c654af20516e0c0910dad4b1780691f1bcc4cd1"
+  },
+  "work/frontier-source/keelseed/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/keelseed/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/keelseed/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/keelseed/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/keelseed/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/keelseed/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/keelseed/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/keelseed/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/keelseed/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/keelseed/keelseed-anatomy.py": {
+   "bytes": 1646,
+   "sha256": "04adb522863300fb0ef617130090b79d8cd7113292b1e77724fc79ff301d21b1"
+  },
+  "work/frontier-source/keelseed/keelseed-concept-box.json": {
+   "bytes": 52,
+   "sha256": "851f58f31bbb4808b2fe7cccf42de94b647b6e94201942cce9f32f4b59936ef9"
+  },
+  "work/frontier-source/keelseed/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/keelseed/measure-abbey-art.py": {
+   "bytes": 338,
+   "sha256": "6fcfaa9ee2dbcd7e94c80a0e0ab6c50baa33308460fab0022ab5b685acb859ea"
+  },
+  "work/frontier-source/keelseed/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/keelseed/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/keelseed/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/gantry-elk-authored.glb": {
+   "bytes": 3256228,
+   "sha256": "a23270de573e96e4de5b922559b66aaa7ef21684a8baa8704a6e8ea1a9cdd846"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/anatomy-pose-review.json": {
+   "bytes": 3386,
+   "sha256": "0facbe335e0900f4c4e88f7d132eb9289a9ef21742ee3edf287a60395d408431"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/encounter-pose-review.json": {
+   "bytes": 3471,
+   "sha256": "f0cc5950e51d0abcac7dec59cdc24ee8549b2e2d6f493ccaf53969d8450bcfcd"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/webgl-pose-review.json": {
+   "bytes": 365,
+   "sha256": "7dd7baff921ab99729bb5a3e7606eba1673e0bce81182228c9c0c34aca3ad82a"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/individual-design-views/front.png": {
+   "bytes": 267819,
+   "sha256": "19be018466390eb3dbfb4ca8aa49103d631c1fb8531bc1d4cb4b7d98ad7896ac"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/individual-design-views/side.png": {
+   "bytes": 232822,
+   "sha256": "762e6ffc5ae1f126708ff2ab402cef9550c1bbbe5123a152d161f4f92c153f6a"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/individual-design-views/rear.png": {
+   "bytes": 262184,
+   "sha256": "d9937c5a1965d4ecc40d0ccd0f1ef0d0b44829cca2a14a22338d85338a999354"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/individual-design-views/combat.png": {
+   "bytes": 262376,
+   "sha256": "6206589139fbc91b104826ac533648662aac2fd1b64baf7c4fb95effa6d30faf"
+  },
+  "work/actor-drafts/bestiary/gantry_elk/individual-design-views/studio-review.json": {
+   "bytes": 282,
+   "sha256": "3905711cffece8ef0690ea9443e54f1c62bf1afd0a737a4054f75113cdf7acf1"
+  },
+  "work/frontier-source/gantry_elk/abbey-sculpt.py": {
+   "bytes": 3572,
+   "sha256": "8c65b484c1dae1ccb31728291c654af20516e0c0910dad4b1780691f1bcc4cd1"
+  },
+  "work/frontier-source/gantry_elk/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/gantry_elk/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/gantry_elk/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/gantry_elk/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/gantry_elk/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/gantry_elk/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/gantry_elk/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/gantry_elk/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/gantry_elk/gantry_elk-anatomy.py": {
+   "bytes": 1917,
+   "sha256": "f2bd62c5da93f16a43401b4af33673400819c537ce9012c1b169ab737916b151"
+  },
+  "work/frontier-source/gantry_elk/gantry_elk-concept-box.json": {
+   "bytes": 52,
+   "sha256": "18699386a6ad9805811906e392d7263fd84da94fbf5f0118a79062f8541415d2"
+  },
+  "work/frontier-source/gantry_elk/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/gantry_elk/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/gantry_elk/measure-abbey-art.py": {
+   "bytes": 338,
+   "sha256": "6fcfaa9ee2dbcd7e94c80a0e0ab6c50baa33308460fab0022ab5b685acb859ea"
+  },
+  "work/frontier-source/gantry_elk/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/gantry_elk/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/gantry_elk/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/quench-dancer-authored.glb": {
+   "bytes": 5561248,
+   "sha256": "8e1af4476454331b903b48ae9a3c4e1743d90823f8f0f800c40e16521d8a4f7b"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/anatomy-pose-review.json": {
+   "bytes": 4451,
+   "sha256": "21e88417b9ef6c30edb52ea6eda2ac9d9e641ae1e0455ab6634571810ec98126"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/encounter-pose-review.json": {
+   "bytes": 4536,
+   "sha256": "f2f4f35428a02c220194d7f8fa3e53bf7ef923eb30fb0e82657123d8bcfbf28b"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/webgl-pose-review.json": {
+   "bytes": 370,
+   "sha256": "6563c77d71e3868e9e9eef78da828a1341b751cf04db35e78f253550d751745d"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/individual-design-views/front.png": {
+   "bytes": 256633,
+   "sha256": "226fca617de5c148da4fefaa8e4df0582e053d5797f85f56bd36b87833023f9a"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/individual-design-views/side.png": {
+   "bytes": 261051,
+   "sha256": "fe6a420acc73d4ee47cb5992943e74850fa228f44b05a9ea9baf6f3198d845c9"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/individual-design-views/rear.png": {
+   "bytes": 253587,
+   "sha256": "c431c7744515cf63aaa51627380a04e2dd64082300a5cf3e238cc972ce7fb0f7"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/individual-design-views/combat.png": {
+   "bytes": 268557,
+   "sha256": "fa6ac31ce1f47ac72c2dc3804537a42590ae9360570edb635922641dc0448a6c"
+  },
+  "work/actor-drafts/bestiary/quench_dancer/individual-design-views/studio-review.json": {
+   "bytes": 285,
+   "sha256": "3f59a3be560ac1292719998182e260ef6b0d90d8568e3b23acee3961d5b18c71"
+  },
+  "work/frontier-source/quench_dancer/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/quench_dancer/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/quench_dancer/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/quench_dancer/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/quench_dancer/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/quench_dancer/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/quench_dancer/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/quench_dancer/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/quench_dancer/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/quench_dancer/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/quench_dancer/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/quench_dancer/quench_dancer-anatomy.py": {
+   "bytes": 2950,
+   "sha256": "556686a1e25ae57f56b16d771b717c05fb1bb6466a93ce26c305f2b98ad86616"
+  },
+  "work/frontier-source/quench_dancer/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/quench_dancer/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/actor-drafts/bestiary/vitrifier/vitrifier-authored.glb": {
+   "bytes": 5594916,
+   "sha256": "2ae1e1bde8824edc13b8e584cc431ee0185bcf4fdc6cba9505d6fa22851cc075"
+  },
+  "work/actor-drafts/bestiary/vitrifier/anatomy-pose-review.json": {
+   "bytes": 5115,
+   "sha256": "adb4f2ad012f13f8b952a7e565ad4ce3c59f5c9d9d990092e578ecce0782298a"
+  },
+  "work/actor-drafts/bestiary/vitrifier/encounter-pose-review.json": {
+   "bytes": 5200,
+   "sha256": "72a1b49c489798ea799c5d0bb0f8292777ebcc797a1907bb7f3b0de6ffaa4cc6"
+  },
+  "work/actor-drafts/bestiary/vitrifier/webgl-pose-review.json": {
+   "bytes": 366,
+   "sha256": "4578bd5b4b9f853bc111ed992d73a701afae05242a87ea1e741d0e29456ae5e1"
+  },
+  "work/actor-drafts/bestiary/vitrifier/individual-design-views/front.png": {
+   "bytes": 302878,
+   "sha256": "1afaf1f890abd9351036590a9f845e709af90639e73253c7e383337d7cc41880"
+  },
+  "work/actor-drafts/bestiary/vitrifier/individual-design-views/side.png": {
+   "bytes": 245719,
+   "sha256": "d4d51ce18b876ed3aa7081af811b8034ea0a29a892ea95e31d6244f7799a3196"
+  },
+  "work/actor-drafts/bestiary/vitrifier/individual-design-views/rear.png": {
+   "bytes": 301428,
+   "sha256": "48055f60dc6c8cd48beb21756b135ddacd86336bfd97f233dbe7dd0a9766a9d3"
+  },
+  "work/actor-drafts/bestiary/vitrifier/individual-design-views/combat.png": {
+   "bytes": 294126,
+   "sha256": "6facbd9ae29dc05aedcfbee273d34bf34069594099d3ac5a6ae71f07638e37b1"
+  },
+  "work/actor-drafts/bestiary/vitrifier/individual-design-views/studio-review.json": {
+   "bytes": 281,
+   "sha256": "c25d7bda9bfa4146c60795f0d793194362b04dbcab3e43e589e27b36e838e622"
+  },
+  "work/frontier-source/vitrifier/build-charnel.py": {
+   "bytes": 3466,
+   "sha256": "19e12cfc2197a8b59d2a55dd6e48afcee5e576e900ce6f4afbdbacb9bc21cf2c"
+  },
+  "work/frontier-source/vitrifier/build-expansion-sculpt.py": {
+   "bytes": 1925,
+   "sha256": "121a2c4417267928ea2325af3007d9d32e57887d35a2a482b7c6423d613b89e1"
+  },
+  "work/frontier-source/vitrifier/build-glasswood.py": {
+   "bytes": 2208,
+   "sha256": "620b742dd3a366096045785b185873463856d24688d0db477a4e86ee619641a4"
+  },
+  "work/frontier-source/vitrifier/charnel-base.py": {
+   "bytes": 4991,
+   "sha256": "bfa87c9f60329408825c26634fa998608b1f5808ec02eacdd2c5e86031366d83"
+  },
+  "work/frontier-source/vitrifier/check-expansion-sculpt.py": {
+   "bytes": 1842,
+   "sha256": "e0e523907871d08a859c1883c3a582d403c9d8dfa6cd650118e99b8a11090688"
+  },
+  "work/frontier-source/vitrifier/dunmire-geometry.py": {
+   "bytes": 3191,
+   "sha256": "658e8696cf63a905ad9ab8b8398fd8173f9fe3b38bf35d2c2e3e0934f7fc75e6"
+  },
+  "work/frontier-source/vitrifier/expansion-animal-sculpt.py": {
+   "bytes": 3141,
+   "sha256": "d1397180f56a19f6bf38693f9c111f740b126b4546c03b09ba4422d73a44ceab"
+  },
+  "work/frontier-source/vitrifier/finish-expansion-sculpt.ps1": {
+   "bytes": 855,
+   "sha256": "7f24208085fb321d048de76ace9eccd53cb9018d1ce03d86e6c5624250ab79cd"
+  },
+  "work/frontier-source/vitrifier/grave-grove-kit.py": {
+   "bytes": 3648,
+   "sha256": "9f7a751e1351d635776bfd7de15e9f4daa50314f8543176eb194fea75004b58a"
+  },
+  "work/frontier-source/vitrifier/kiln-metalwork.py": {
+   "bytes": 3041,
+   "sha256": "75810016d4f3cd4d6bb768a6f36b1c6a3c99c4e56e694bb28b3fc92f57834b54"
+  },
+  "work/frontier-source/vitrifier/measures-kit.py": {
+   "bytes": 1044,
+   "sha256": "22905ea87dd319968f18c3f99df621b8c0398d9337b61f83352e0d79e01cab8c"
+  },
+  "work/frontier-source/vitrifier/render-actor-studio.py": {
+   "bytes": 4597,
+   "sha256": "26a6cc543c3b31d25294c980ae9be1fb884f84ff934a76a821845802562031a6"
+  },
+  "work/frontier-source/vitrifier/threshold-crab-parts.py": {
+   "bytes": 1910,
+   "sha256": "89f8274d38964e58ecdaa1bb640e291e1eea9e4e059dea6ff3bed9fd6a5b83a3"
+  },
+  "work/frontier-source/vitrifier/vitrifier-anatomy.py": {
+   "bytes": 3614,
+   "sha256": "93b6cf308031542cc2b01fa0f1c99a6c87e541155818fb2bdb18e2d90f7172ff"
   }
  }
 }

@@ -1,0 +1,13 @@
+{
+  "model": "pew-auger-authored.glb",
+  "sha256": "ec80d99bcac345631e4d656d01febe9a7c6c6aaa69484d72f0fab64e54dd28e1",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

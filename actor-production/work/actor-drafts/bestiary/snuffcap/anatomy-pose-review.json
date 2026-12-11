@@ -1,0 +1,73 @@
+{
+  "controls": {
+    "snout": {
+      "travel": 0.12955000213779921,
+      "otherControlP90": 0.0,
+      "sampledVertices": 944
+    },
+    "leg.0.0": {
+      "travel": 0.04436306009507963,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.07087977731079215,
+      "otherControlP90": 0.0,
+      "sampledVertices": 538
+    },
+    "leg.1.0": {
+      "travel": 0.038577087790104284,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.05320509174996853,
+      "otherControlP90": 0.0,
+      "sampledVertices": 538
+    },
+    "leg.2.0": {
+      "travel": 0.054239022384460524,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.1": {
+      "travel": 0.07726331623740557,
+      "otherControlP90": 0.0,
+      "sampledVertices": 538
+    },
+    "leg.3.0": {
+      "travel": 0.03939838345889864,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.1": {
+      "travel": 0.09416195296294966,
+      "otherControlP90": 0.0,
+      "sampledVertices": 538
+    },
+    "tail": {
+      "travel": 0.10700919210332412,
+      "otherControlP90": 0.0,
+      "sampledVertices": 480
+    },
+    "snuffer": {
+      "travel": 0.11707748086583832,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4534
+    }
+  },
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.09863,
+      "leg.1.1": 0.07276,
+      "leg.2.1": 0.11158,
+      "leg.3.1": 0.13299
+    },
+    "Tilt snuffer over opposite rim": {
+      "snuffer": 0.22068
+    },
+    "Blind nose probes": {
+      "snout": 0.1775
+    }
+  }
+}

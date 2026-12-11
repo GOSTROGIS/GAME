@@ -1,0 +1,108 @@
+{
+  "sha256": "0953504efaeb89303cc25ef70a4715a17ed676f3fd0eea75df30dd965d8a9072",
+  "geometry": {
+    "Independent root movement": {
+      "root.0.1": 0.07452,
+      "root.1.1": 0.07219,
+      "root.2.1": 0.06981,
+      "root.3.1": 0.07456,
+      "root.4.1": 0.06094
+    },
+    "Both clinker valves close": {
+      "hull.0": 0.56855,
+      "hull.1": 0.49321
+    }
+  },
+  "articulation": {
+    "hull.0": {
+      "travel": 0.37190175580806356,
+      "otherControlP90": 0.0,
+      "sampledVertices": 7434
+    },
+    "hull.1": {
+      "travel": 0.3192286260837776,
+      "otherControlP90": 0.0,
+      "sampledVertices": 7434
+    },
+    "pearl": {
+      "travel": 0.06107993565049173,
+      "otherControlP90": 0.0,
+      "sampledVertices": 330
+    },
+    "root.0.0": {
+      "travel": 0.038544384902180866,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.0.1": {
+      "travel": 0.04405194507678065,
+      "otherControlP90": 0.0,
+      "sampledVertices": 596
+    },
+    "root.0.2": {
+      "travel": 0.07458711671887883,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.1.0": {
+      "travel": 0.03585015146899951,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.1.1": {
+      "travel": 0.04208829591911972,
+      "otherControlP90": 0.0,
+      "sampledVertices": 596
+    },
+    "root.1.2": {
+      "travel": 0.06256964866254405,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.2.0": {
+      "travel": 0.043135560361790615,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.2.1": {
+      "travel": 0.045057066933004944,
+      "otherControlP90": 0.0,
+      "sampledVertices": 596
+    },
+    "root.2.2": {
+      "travel": 0.07776665679062134,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.3.0": {
+      "travel": 0.03427412658883482,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.3.1": {
+      "travel": 0.04772726877772785,
+      "otherControlP90": 0.0,
+      "sampledVertices": 596
+    },
+    "root.3.2": {
+      "travel": 0.09185673862679583,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.4.0": {
+      "travel": 0.029944576302912123,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "root.4.1": {
+      "travel": 0.03547434257236551,
+      "otherControlP90": 0.0,
+      "sampledVertices": 596
+    },
+    "root.4.2": {
+      "travel": 0.04862469645606718,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    }
+  }
+}

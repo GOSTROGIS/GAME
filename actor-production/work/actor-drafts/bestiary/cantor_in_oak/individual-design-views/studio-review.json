@@ -1,0 +1,13 @@
+{
+  "model": "cantor-in-oak-authored.glb",
+  "sha256": "821d242315b9d8dd69230749a2c98fbd8903b4ba268fbfbf4f3ed17135fb6bc8",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

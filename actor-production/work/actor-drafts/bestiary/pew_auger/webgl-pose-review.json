@@ -1,0 +1,13 @@
+{
+  "joint": "auger",
+  "bones": 24,
+  "skinnedMeshes": 3,
+  "sampledVertices": 2055,
+  "movedVertices": 268,
+  "peakTravelInModelDiagonals": 0.017001515199962788,
+  "changedPixels": 4954,
+  "modelPixels": 41141,
+  "animationClips": 0,
+  "model": "pew-auger-authored.glb",
+  "sha256": "ec80d99bcac345631e4d656d01febe9a7c6c6aaa69484d72f0fab64e54dd28e1"
+}

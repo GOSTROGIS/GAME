@@ -1,0 +1,13 @@
+{
+  "joint": "hull.0",
+  "bones": 19,
+  "skinnedMeshes": 3,
+  "sampledVertices": 1602,
+  "movedVertices": 318,
+  "peakTravelInModelDiagonals": 0.07383293788977838,
+  "changedPixels": 28846,
+  "modelPixels": 69633,
+  "animationClips": 0,
+  "model": "keelseed-authored.glb",
+  "sha256": "0953504efaeb89303cc25ef70a4715a17ed676f3fd0eea75df30dd965d8a9072"
+}

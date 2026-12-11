@@ -1,0 +1,13 @@
+{
+  "model": "quench-dancer-authored.glb",
+  "sha256": "8e1af4476454331b903b48ae9a3c4e1743d90823f8f0f800c40e16521d8a4f7b",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

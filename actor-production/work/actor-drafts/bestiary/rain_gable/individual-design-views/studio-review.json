@@ -1,0 +1,13 @@
+{
+  "model": "rain-gable-authored.glb",
+  "sha256": "5cd3a91bee9ce5bb9cad531c2a280da7cdd501ef0cbe632a8f85d4548034d626",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

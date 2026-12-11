@@ -64,8 +64,14 @@ for k,f in forms.items():
     with Image.open(source) as im:im.verify()
     dest=Path('assets/bestiary/forms')/f/(k.replace('_','-')+'-v1.png')
     dst=pages/dest;dst.parent.mkdir(exist_ok=True,parents=True)
-    sha=digest(source)
-    if k not in art or art[k]['sha256']!=sha or not dst.exists():shutil.copy2(source,dst)
+    raw=source.read_bytes()
+    clean=bytearray(raw[:8]);offset=8
+    while offset<len(raw):
+        end=offset+12+int.from_bytes(raw[offset:offset+4],'big')
+        if raw[offset+4:offset+8] not in {b'caBX',b'eXIf',b'iTXt',b'tEXt',b'zTXt'}:clean.extend(raw[offset:end])
+        offset=end
+    sha=hashlib.sha256(clean).hexdigest()
+    if not dst.exists() or digest(dst)!=sha:dst.write_bytes(clean)
     art[k]={'path':dest.as_posix(),'sha256':sha}
 index.write_text(json.dumps(art,indent=2,sort_keys=True)+'\n')
 print(len(art),'individual expansion illustrations,',len(catalog['actors']),'models at',rev,flush=True)
@@ -73,6 +79,6 @@ provenance=[]
 for key,item in sorted(art.items()):
     png=pages/item['path']
     with Image.open(png) as im:width,height=im.size
-    provenance.append(dict(id='frontier.'+key, familyId=forms[key],role='concept_master',path=item['path'],sha256=item['sha256'],bytes=png.stat().st_size,dimensions=dict(width=width,height=height),colorSpace='sRGB',alphaPolicy='opaque',generation=dict(outputSha256=item['sha256'],tool=dict(name='built-in image generation')),promptSource='packages/content/src/frontier-bestiary.json',maturity=dict(concept_master='authored',runtime_integrated=False)))
+    provenance.append(dict(id='frontier.'+key, familyId=forms[key],role='concept_master',path=item['path'],sha256=item['sha256'],bytes=png.stat().st_size,dimensions=dict(width=width,height=height),colorSpace='sRGB',alphaPolicy='opaque',generation=dict(sourceSha256=digest(w/'expansion-art'/forms[key]/(key+'.png')),outputSha256=item['sha256'],tool=dict(name='built-in image generation')),promptSource='packages/content/src/frontier-bestiary.json',maturity=dict(concept_master='authored',runtime_integrated=False)))
 (index.parent/'frontier.provenance.json').write_text(json.dumps(dict(schema='FrontierConceptProvenanceV1',tool='built-in image generation',rightsDeclaration='Owner-directed original project concept artwork generated for The Hollow March.',records=provenance),indent=2)+'\n')
 

@@ -1,0 +1,13 @@
+{
+  "model": "grainshell-authored.glb",
+  "sha256": "011e46e6c5a48c8e28709248b515a63b028d5640948d29c7d2c1109032811ce9",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

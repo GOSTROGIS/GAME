@@ -1,0 +1,13 @@
+{
+  "model": "snuffcap-authored.glb",
+  "sha256": "4024fbd761c6ad84ab0c2a783b49ababa23abf871dc9fe1ec97b0a72048dce0d",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

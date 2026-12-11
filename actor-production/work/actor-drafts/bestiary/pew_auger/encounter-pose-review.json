@@ -1,0 +1,137 @@
+{
+  "sha256": "ec80d99bcac345631e4d656d01febe9a7c6c6aaa69484d72f0fab64e54dd28e1",
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.0829,
+      "leg.1.1": 0.09296,
+      "leg.2.1": 0.06725,
+      "leg.3.1": 0.05829,
+      "leg.4.1": 0.05036,
+      "leg.5.1": 0.09564
+    },
+    "Spiral drills with mandibles still": {
+      "auger": 0.32414
+    },
+    "Both oak jaws": {
+      "jaw.0": 0.12531,
+      "jaw.1": 0.12315
+    }
+  },
+  "articulation": {
+    "thorax": {
+      "travel": 0.14041539212223209,
+      "otherControlP90": 0.0,
+      "sampledVertices": 330
+    },
+    "mask": {
+      "travel": 0.09725251599020948,
+      "otherControlP90": 0.0,
+      "sampledVertices": 330
+    },
+    "leg.0.0": {
+      "travel": 0.06946926699010639,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.04502635606918952,
+      "otherControlP90": 0.0,
+      "sampledVertices": 796
+    },
+    "leg.0.2": {
+      "travel": 0.0809665655775226,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.0": {
+      "travel": 0.06089513107214353,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.04866021900929564,
+      "otherControlP90": 0.0,
+      "sampledVertices": 796
+    },
+    "leg.1.2": {
+      "travel": 0.11192438880710479,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.0": {
+      "travel": 0.08036300202533095,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.1": {
+      "travel": 0.0543674593595765,
+      "otherControlP90": 0.0,
+      "sampledVertices": 796
+    },
+    "leg.2.2": {
+      "travel": 0.12740655757393224,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.0": {
+      "travel": 0.05371683189557803,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.1": {
+      "travel": 0.032336389904453075,
+      "otherControlP90": 0.0,
+      "sampledVertices": 796
+    },
+    "leg.3.2": {
+      "travel": 0.06247865142644373,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.4.0": {
+      "travel": 0.06631046437786922,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.4.1": {
+      "travel": 0.02862486439985107,
+      "otherControlP90": 0.0,
+      "sampledVertices": 796
+    },
+    "leg.4.2": {
+      "travel": 0.08370103890709375,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.5.0": {
+      "travel": 0.05950874556324027,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.5.1": {
+      "travel": 0.05667354827777724,
+      "otherControlP90": 0.0,
+      "sampledVertices": 796
+    },
+    "leg.5.2": {
+      "travel": 0.05626003456051367,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "auger": {
+      "travel": 0.24511876735889257,
+      "otherControlP90": 0.0,
+      "sampledVertices": 7500
+    },
+    "jaw.0": {
+      "travel": 0.10432941185397263,
+      "otherControlP90": 0.0,
+      "sampledVertices": 480
+    },
+    "jaw.1": {
+      "travel": 0.10433553591927786,
+      "otherControlP90": 0.0,
+      "sampledVertices": 480
+    }
+  }
+}

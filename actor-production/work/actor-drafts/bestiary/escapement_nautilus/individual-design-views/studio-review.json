@@ -1,0 +1,13 @@
+{
+  "model": "escapement-nautilus-authored.glb",
+  "sha256": "d31d0997a9cb5a3f5b643acd3e6f7e2bb55dbf2c172a0b92ffe805f224696932",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

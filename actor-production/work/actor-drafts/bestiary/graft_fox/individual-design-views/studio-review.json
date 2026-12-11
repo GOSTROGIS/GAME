@@ -1,0 +1,13 @@
+{
+  "model": "graft-fox-authored.glb",
+  "sha256": "c6aa8365b282619031050eb0b2a77b3a245b6f6b183182cf273ef8286be3cb27",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

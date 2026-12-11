@@ -1,0 +1,38 @@
+{
+  "controls": {
+    "head": {
+      "travel": 0.12264448368365641,
+      "otherControlP90": 0.0,
+      "sampledVertices": 480
+    },
+    "feeler.0": {
+      "travel": 0.1278633385469049,
+      "otherControlP90": 0.0,
+      "sampledVertices": 656
+    },
+    "feeler.1": {
+      "travel": 0.14031583284188592,
+      "otherControlP90": 0.0,
+      "sampledVertices": 656
+    },
+    "shell": {
+      "travel": 0.2399730379135807,
+      "otherControlP90": 0.0,
+      "sampledVertices": 22844
+    },
+    "grain": {
+      "travel": 0.013178575880718107,
+      "otherControlP90": 0.0,
+      "sampledVertices": 176
+    }
+  },
+  "geometry": {
+    "Single grain falls before foot moves": {
+      "grain": 0.01729
+    },
+    "Feeler-guided crawl": {
+      "feeler.0": 0.15894,
+      "feeler.1": 0.17457
+    }
+  }
+}

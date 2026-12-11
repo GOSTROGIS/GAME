@@ -1,0 +1,13 @@
+{
+  "joint": "snuffer",
+  "bones": 12,
+  "skinnedMeshes": 2,
+  "sampledVertices": 1096,
+  "movedVertices": 665,
+  "peakTravelInModelDiagonals": 0.23217426016754075,
+  "changedPixels": 26111,
+  "modelPixels": 67768,
+  "animationClips": 0,
+  "model": "snuffcap-authored.glb",
+  "sha256": "4024fbd761c6ad84ab0c2a783b49ababa23abf871dc9fe1ec97b0a72048dce0d"
+}

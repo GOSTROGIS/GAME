@@ -1,0 +1,13 @@
+{
+  "joint": "pendulum",
+  "bones": 53,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2672,
+  "movedVertices": 7,
+  "peakTravelInModelDiagonals": 0.012672661552339232,
+  "changedPixels": 1037,
+  "modelPixels": 88567,
+  "animationClips": 0,
+  "model": "escapement-nautilus-authored.glb",
+  "sha256": "d31d0997a9cb5a3f5b643acd3e6f7e2bb55dbf2c172a0b92ffe805f224696932"
+}

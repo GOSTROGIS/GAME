@@ -1,0 +1,13 @@
+{
+  "model": "vitrifier-authored.glb",
+  "sha256": "2ae1e1bde8824edc13b8e584cc431ee0185bcf4fdc6cba9505d6fa22851cc075",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

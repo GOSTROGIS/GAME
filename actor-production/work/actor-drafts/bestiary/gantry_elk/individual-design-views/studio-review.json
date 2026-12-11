@@ -1,0 +1,13 @@
+{
+  "model": "gantry-elk-authored.glb",
+  "sha256": "a23270de573e96e4de5b922559b66aaa7ef21684a8baa8704a6e8ea1a9cdd846",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

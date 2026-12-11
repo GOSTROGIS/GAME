@@ -1,0 +1,13 @@
+{
+  "joint": "scion",
+  "bones": 20,
+  "skinnedMeshes": 13,
+  "sampledVertices": 1475,
+  "movedVertices": 19,
+  "peakTravelInModelDiagonals": 0.025980202156204783,
+  "changedPixels": 3228,
+  "modelPixels": 55753,
+  "animationClips": 0,
+  "model": "graft-fox-authored.glb",
+  "sha256": "c6aa8365b282619031050eb0b2a77b3a245b6f6b183182cf273ef8286be3cb27"
+}

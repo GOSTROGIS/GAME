@@ -1,0 +1,125 @@
+{
+  "sha256": "821d242315b9d8dd69230749a2c98fbd8903b4ba268fbfbf4f3ed17135fb6bc8",
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.12389,
+      "leg.1.1": 0.10989,
+      "leg.2.1": 0.1412,
+      "leg.3.1": 0.12778
+    },
+    "Alternate chisels strike": {
+      "chisel.0.1": 0.07752,
+      "chisel.1.1": 0.13682
+    },
+    "Sway of unfinished faces": {
+      "canopy": 0.50427
+    }
+  },
+  "articulation": {
+    "neck": {
+      "travel": 0.10942588196476487,
+      "otherControlP90": 0.0,
+      "sampledVertices": 480
+    },
+    "head": {
+      "travel": 0.031921023794686094,
+      "otherControlP90": 0.0,
+      "sampledVertices": 330
+    },
+    "leg.0.0": {
+      "travel": 0.05547226773004151,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.060494633532357914,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.0.2": {
+      "travel": 0.09413102745115715,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.0": {
+      "travel": 0.05983028959054078,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.053554214499404895,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.1.2": {
+      "travel": 0.06942144937049774,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.0": {
+      "travel": 0.049598608179285845,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.1": {
+      "travel": 0.0692055049198875,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.2.2": {
+      "travel": 0.05761832513174288,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.0": {
+      "travel": 0.054703820355823184,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.1": {
+      "travel": 0.06199744267882513,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.3.2": {
+      "travel": 0.08197503740208449,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "chisel.0.0": {
+      "travel": 0.052570047501130396,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "chisel.0.1": {
+      "travel": 0.033169884118815246,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "chisel.0.2": {
+      "travel": 0.09945042998553798,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "chisel.1.0": {
+      "travel": 0.036969801883485816,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "chisel.1.1": {
+      "travel": 0.06697003137763473,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "chisel.1.2": {
+      "travel": 0.0938864672578359,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "canopy": {
+      "travel": 0.20931667798721887,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6394
+    }
+  }
+}

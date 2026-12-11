@@ -1,0 +1,13 @@
+{
+  "joint": "shell",
+  "bones": 6,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2856,
+  "movedVertices": 1892,
+  "peakTravelInModelDiagonals": 0.12512645873944447,
+  "changedPixels": 46688,
+  "modelPixels": 72499,
+  "animationClips": 0,
+  "model": "grainshell-authored.glb",
+  "sha256": "011e46e6c5a48c8e28709248b515a63b028d5640948d29c7d2c1109032811ce9"
+}
