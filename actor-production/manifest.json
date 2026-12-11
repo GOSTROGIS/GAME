@@ -159,8 +159,8 @@
    "sha256": "0b889a361573528d8a65e2f1f67d550be6fc189d0747b47feca2ab5184bba8c6"
   },
   "outputs/bestiary-production-status.csv": {
-   "bytes": 39138,
-   "sha256": "37dafd253b2f8ec9648f9d72818d04934b83ef780b04764c42acb1472f7896e4"
+   "bytes": 39088,
+   "sha256": "25d7ac160d9280726ed4efb397b124b98f45e472f0c45d831e31ed2d1acf2702"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -446,6 +446,18 @@
    "bytes": 77401,
    "sha256": "9386d0d16ea7c78d72a9ca0ea8fd312ca287bb0097e3c6b0d94cefa317b097fc"
   },
+  "outputs/destination-erased-procession-comparison.jpg": {
+   "bytes": 127118,
+   "sha256": "41dd5508a98041aac606a76f9919a5e3f76a61afd8f321ebc7a4f8afdd8e36f5"
+  },
+  "outputs/destination-erased-procession-pose.png": {
+   "bytes": 121380,
+   "sha256": "eed84ae885c50331e521b7b680694fa8ea4277658e5328d0326c20e51c2a5cc5"
+  },
+  "outputs/destination-erased-rebuild.jpg": {
+   "bytes": 74195,
+   "sha256": "07400ba217d427ae77d51235e86232d037478ce2f2767dad97f492d4f694214f"
+  },
   "outputs/destination-erased-rig.glb": {
    "bytes": 8123388,
    "sha256": "9c9d5c292f46a0fffa919e618aad9346b556adda697d29e22547c180825fc845"
@@ -639,8 +651,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34648,
-   "sha256": "c0ac2818e43cdb46846748c0101f41c50a049f35271e92361287688dba9169bb"
+   "bytes": 34657,
+   "sha256": "a0c1d1d1677364c01bbf51ee27cbe2d1ef5ef128a93080b8341cad1d180a507d"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -1078,6 +1090,10 @@
    "bytes": 134631,
    "sha256": "9639b05eb08afb6718b59120199c8c7e8cae48cc76c2eda53d2b17d01a36c0a1"
   },
+  "outputs/pallid-root-communion-field-sheet.jpg": {
+   "bytes": 183199,
+   "sha256": "940c8df4b468f985c89d59ba92ce9bb2695f88662ec0b3f846bd87c65cd70482"
+  },
   "outputs/parish-that-walks-pose.png": {
    "bytes": 186665,
    "sha256": "2f589455c9a0af6c684aea87dbf3f681646d2d7bf7a606a2368370b08017d2de"
@@ -1123,8 +1139,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24354,
-   "sha256": "caf0493ee05b98aecd07ca6e11be811f51dadfb81c8b512edd1e8fbc3e793a40"
+   "bytes": 24420,
+   "sha256": "c09d87ca53e17f8921998b3c5ab1f8a38d81c5b183c5221a52dd5bbbe081d262"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -21954,6 +21970,10 @@
    "bytes": 6652,
    "sha256": "1ca789f9c298f6cd498e5222c2646c7ecb5fa1acb649aa8a0d474ab5ce3a083d"
   },
+  "work/build-destination-procession.py": {
+   "bytes": 9154,
+   "sha256": "9ce310990c8fe1f1f6b28925e2d92b322a81ee7114f9b340a8c440ca07e24413"
+  },
   "work/build-destination-wheels.py": {
    "bytes": 12606,
    "sha256": "7ad6da98d2075ec191ebc4eaaf2abdbd4716713dbfeb1c53faeacc52c9dd460e"
@@ -22234,6 +22254,10 @@
    "bytes": 2436,
    "sha256": "1552858f8d8cc4dbe378dc23017b4298194796aa884d5a4c3b5003828dfe4b13"
   },
+  "work/compare-destination-procession.py": {
+   "bytes": 1077,
+   "sha256": "dfff4998823de8244b5397939e9f4208152f0acebc101be290670ef8844fc516"
+  },
   "work/compare-exported-motion.py": {
    "bytes": 2327,
    "sha256": "b73bdd56eb58ebda07b7298bb4fe70918f903ea1749addc0ad7abcd4af35ecdd"
@@ -22269,6 +22293,10 @@
   "work/culvert_bishop-anatomy.py": {
    "bytes": 5238,
    "sha256": "ec272449250e9ef4bca94f2cc2e80091e6f59463bdb48a5652e7cb1d155330d3"
+  },
+  "work/destination-space.py": {
+   "bytes": 1327,
+   "sha256": "b67d971c52012bdfbc9416dfdc644df0253c7357329f508f79138556291a8732"
   },
   "work/destination_without_land-salt.py": {
    "bytes": 4701,
@@ -22798,6 +22826,10 @@
    "bytes": 868,
    "sha256": "fe41abd1a7f8be23a90fdd8df606b9de3f85066ad7c9cf8de4acd261fc0897cf"
   },
+  "work/run-destination-procession.ps1": {
+   "bytes": 1089,
+   "sha256": "9b034ed31323f43162b08e540e8ee27d9a5895203e8139426175c1a22d23964b"
+  },
   "work/run-fleet.ps1": {
    "bytes": 924,
    "sha256": "478bde8c78e9bbfc8a668ab9cb99568e1e502600c6ddf8078872cb30a6f5256d"
@@ -23029,6 +23061,10 @@
   "work/test-convoy-forms.py": {
    "bytes": 6412,
    "sha256": "fe5297e59d1d468db50c7531fd567aeba9f6e0bf7479bcd1bfa364d97cf0ed7f"
+  },
+  "work/test-destination-procession.py": {
+   "bytes": 3299,
+   "sha256": "663023e649339c57b0119d4dc2283002d5f59f9cb15594d14221e4f8c8bc433b"
   },
   "work/test-glasswood-diagonal-gait.py": {
    "bytes": 2637,
