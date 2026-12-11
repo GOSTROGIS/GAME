@@ -1,0 +1,13 @@
+{
+  "joint": "vertebrae.upper.05",
+  "bones": 23,
+  "skinnedMeshes": 1,
+  "sampledVertices": 524,
+  "movedVertices": 211,
+  "peakTravelInModelDiagonals": 0.18182779341514824,
+  "changedPixels": 25521,
+  "modelPixels": 40630,
+  "animationClips": 0,
+  "model": "borrowed-spine-authored.glb",
+  "sha256": "4314ea15a2190954c19c1a9741c7bdb32994b084644e03e54acf40e5292217f8"
+}

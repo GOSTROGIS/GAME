@@ -1,0 +1,142 @@
+{
+  "vertebrae.upper.01": {
+    "tipVertices": 704,
+    "tipTravel": 0.12949280372565022,
+    "shellTravel": 0.00028470507444936465,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0482362851105118
+  },
+  "vertebrae.upper.02": {
+    "tipVertices": 704,
+    "tipTravel": 0.15082751787942808,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0418971112971445
+  },
+  "vertebrae.upper.03": {
+    "tipVertices": 704,
+    "tipTravel": 0.13387354131985096,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0713671544578114
+  },
+  "vertebrae.upper.04": {
+    "tipVertices": 704,
+    "tipTravel": 0.16744491481850393,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.058747979545853
+  },
+  "vertebrae.upper.05": {
+    "tipVertices": 704,
+    "tipTravel": 0.14783301198668025,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.021403550953886
+  },
+  "vertebrae.upper.06": {
+    "tipVertices": 704,
+    "tipTravel": 0.1776970482077117,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0216586616669128
+  },
+  "vertebrae.upper.07": {
+    "tipVertices": 704,
+    "tipTravel": 0.127352861868428,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.034485558258118
+  },
+  "vertebrae.upper.08": {
+    "tipVertices": 704,
+    "tipTravel": 0.1225697782167595,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0274494519575847
+  },
+  "vertebrae.upper.09": {
+    "tipVertices": 704,
+    "tipTravel": 0.0850404230107425,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0436025729399274
+  },
+  "vertebrae.upper.10": {
+    "tipVertices": 704,
+    "tipTravel": 0.052854148228823616,
+    "shellTravel": 0.0,
+    "otherTipTravel": 0.0,
+    "stretch99": 1.0165368775095442
+  },
+  "vertebrae.lower.01": {
+    "tipVertices": 105,
+    "tipTravel": 0.05052236621385625,
+    "shellTravel": 0.00036027128132654085,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.088134450532722
+  },
+  "vertebrae.lower.02": {
+    "tipVertices": 105,
+    "tipTravel": 0.26894427019661116,
+    "shellTravel": 0.0001168758238035279,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0389807000908053
+  },
+  "vertebrae.lower.03": {
+    "tipVertices": 105,
+    "tipTravel": 0.227482055194101,
+    "shellTravel": 0.0,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0329939709119813
+  },
+  "vertebrae.lower.04": {
+    "tipVertices": 105,
+    "tipTravel": 0.22682181454101918,
+    "shellTravel": 0.0,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0261398787302478
+  },
+  "vertebrae.lower.05": {
+    "tipVertices": 105,
+    "tipTravel": 0.19749784614138352,
+    "shellTravel": 0.0,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0212793611108033
+  },
+  "vertebrae.lower.06": {
+    "tipVertices": 105,
+    "tipTravel": 0.15917403422151272,
+    "shellTravel": 0.0,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0160983861089932
+  },
+  "vertebrae.lower.07": {
+    "tipVertices": 105,
+    "tipTravel": 0.1404883296530912,
+    "shellTravel": 0.0,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0298828142892438
+  },
+  "vertebrae.lower.08": {
+    "tipVertices": 105,
+    "tipTravel": 0.11279455141497478,
+    "shellTravel": 0.0,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0346596873663838
+  },
+  "vertebrae.lower.09": {
+    "tipVertices": 105,
+    "tipTravel": 0.07900040644816662,
+    "shellTravel": 0.0,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0200168957231222
+  },
+  "vertebrae.lower.10": {
+    "tipVertices": 105,
+    "tipTravel": 0.042795748663711435,
+    "shellTravel": 0.0,
+    "otherTipTravel": 2.302312133767518e-07,
+    "stretch99": 1.0058003916516594
+  }
+}

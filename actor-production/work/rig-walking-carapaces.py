@@ -9,6 +9,9 @@ slug=sys.argv[sys.argv.index('--')+1];d=w/'actor-drafts/bestiary'/slug
 # Front-view pixel coordinates from the actor's own 480px orthographic render.
 # Each chain contains its hip, knee, ankle, and toe.
 specs={
+'borrowed_spine':((30,103,449,377),[
+ ('vertebrae.upper',[(85,287),(114,249),(163,228),(208,215),(255,196),(260,166),(240,144),(199,128),(160,124),(122,125),(80,135),(38,155)]),
+ ('vertebrae.lower',[(85,287),(90,321),(122,345),(158,355),(199,358),(239,358),(278,350),(316,340),(357,322),(397,298),(426,277),(446,258)])],27),
 'sleeve_crawler':((30,89,449,390),[
  ('sleeve.west',[(258,241),(202,219),(174,284),(126,258),(85,325),(43,357)]),
  ('sleeve.east',[(294,247),(315,281),(346,240),(432,274),(362,326),(436,373)]),
@@ -82,11 +85,13 @@ def bone(name,a,b,parent=None):
     if parent:ob.parent=rig.data.edit_bones[parent]
 core_name='trunk' if slug in ('sapmirror_lynx','signal_mate','tally_corpse','dusk_toll_collector') else 'shell'
 if slug=='sleeve_crawler':core_name='copper.cuff'
-core=locate((276,244)) if slug=='sleeve_crawler' else p.mean(0);bone(core_name,core,core+[0,0,.12*span[0]])
+if slug=='borrowed_spine':core_name='central.vertebra'
+core=locate((85,287)) if slug=='borrowed_spine' else locate((276,244)) if slug=='sleeve_crawler' else p.mean(0);bone(core_name,core,core+[0,0,.12*span[0]])
 parts=[];tips={};paths=[];joints={}
 for name,coords in chains:
     path=np.array([locate(uv) for uv in coords]);paths.append(path)
     suffixes={'neck':['base','atlas','muzzle'],'tail':['base','mid','tip']}.get(name,['hip','knee','toe'])
+    if name.startswith('vertebrae.'):suffixes=[f'{i+1:02d}' for i in range(len(coords)-1)]
     if name.startswith('sleeve.'):suffixes=['root','upper.fold','outer.fold','elbow','hem']
     if name=='breath':suffixes=['source','rise','curl','wisp']
     if name.startswith('flag.'):suffixes=['pivot','spar','panel']
@@ -191,7 +196,7 @@ def attached(name):
 anchors={name:attached(joints[name][-1]) for name,_ in chains}
 shell=attached(core_name);report={}
 for name,_ in chains:
-    for label in (joints[name][:-1] if slug=='sleeve_crawler' else joints[name][:2]):
+    for label in (joints[name][:-1] if slug in ('sleeve_crawler','borrowed_spine') else joints[name][:2]):
         bone=rig.pose.bones[label];bone.rotation_mode='XYZ';bone.rotation_euler.x=.32
         v=posed();travel=np.linalg.norm(v-rest,axis=1)/span[0]
         measure=lambda ids:float(np.median(travel[ids])) if ids else 0

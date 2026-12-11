@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 15634,
-   "sha256": "e9db233deef9e0d63be3174cf84be66df38f9b0f84024890ac9a61db0501aeeb"
+   "bytes": 15774,
+   "sha256": "629f59b900933f37dd450f200d5297d801cf350a203944d1fbe57f0a1f7f2f9a"
   },
   "outputs/anchored-quarantine-movement.png": {
    "bytes": 250873,
@@ -113,6 +113,14 @@
   "outputs/borrowed-saint-rig.glb": {
    "bytes": 5724588,
    "sha256": "c3c77e230de600ddcf3c63397b56aca9510c37d82fe7b447912af0b55a836f41"
+  },
+  "outputs/borrowed-spine-pose.png": {
+   "bytes": 95150,
+   "sha256": "bd2071f61ff1b036b86d58345c8adccc0bd327363943c25ef9d65afd2ec50ba7"
+  },
+  "outputs/borrowed-spine-rig.glb": {
+   "bytes": 3509180,
+   "sha256": "4314ea15a2190954c19c1a9741c7bdb32994b084644e03e54acf40e5292217f8"
   },
   "outputs/brin-grip-rig.glb": {
    "bytes": 5759488,
@@ -239,8 +247,8 @@
    "sha256": "e88bf1065fdf051cadb9783d1bdb08e1a8a8c8cb6f8883d182c2205ccc7e4cd4"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34464,
-   "sha256": "21f25448a26955f765829ba8561d902c29ae6eb69e3dffeb656f8d4f8057f82e"
+   "bytes": 34470,
+   "sha256": "c8d19582558d6c0ed51bf4d4df502f86acfe53fad3942b7ce270c36607cadb9e"
   },
   "outputs/gloamfarer-deformation-review.json": {
    "bytes": 670,
@@ -379,8 +387,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 22389,
-   "sha256": "11d56f2456bfac7a896c1c15a8c5c8f1693089c33aec1ae83797600e2056a6ae"
+   "bytes": 22506,
+   "sha256": "51c21c9367037064f68657e4eb64978b7fb5b8cb8f83788910d4baedb637dafb"
   },
   "outputs/rebuilt-creature-comparisons.jpg": {
    "bytes": 182017,
@@ -914,25 +922,33 @@
    "bytes": 3381892,
    "sha256": "937a9af7b639fcd53a2b63034a584a28b8ba79e3b3cd1aa9a805ce36326b610e"
   },
+  "work/actor-drafts/bestiary/borrowed_spine/borrowed-spine-authored.glb": {
+   "bytes": 3509180,
+   "sha256": "4314ea15a2190954c19c1a9741c7bdb32994b084644e03e54acf40e5292217f8"
+  },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/combat.png": {
-   "bytes": 236445,
-   "sha256": "2ae8b05bcc8bb0ed202539e80b092ea6ffd442ca81ed5a3aa68d1bca237a5410"
+   "bytes": 236437,
+   "sha256": "76d531e4bc9fab9c0e8c72b08360dbbe8fa151f7df60c08daeafa88277aeabd4"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/front.png": {
-   "bytes": 239625,
-   "sha256": "29144fa97c03ac5ba855465a84f80cda764934dc8d84f788fb5f070600b97f4b"
+   "bytes": 239740,
+   "sha256": "3e226184418ce6c7912ac54432eb112eca48c06afdb8b7011812c7fabf44d269"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/rear.png": {
-   "bytes": 219894,
-   "sha256": "337029b1e3b6269262e141d3b5ae3479b6246c694aed89fe8a0e450a2a428b99"
+   "bytes": 219729,
+   "sha256": "528f3de90d01cf4b8e03ba6666ad356a5286547e56a3dffdb3dd1d35be64b938"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "6b7ea7e1a1683863cb4575a1f3df7b2553e3f4bc355bdfab2591d1bdcdab28e9"
+   "bytes": 61,
+   "sha256": "68a1c5a4bb34cd46b4195dd1db01d5b6c36eda2ed64dece3a366d5bf732ec1c3"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/side.png": {
-   "bytes": 214310,
-   "sha256": "67cd67c37752c3345450e729c6d0f90ef8a12acc6d786ee0ab0d5c442513d2cf"
+   "bytes": 214373,
+   "sha256": "59b0ec5f78d197234777aed8d1503f668633b4713eebe20955824ff9170aff76"
+  },
+  "work/actor-drafts/bestiary/borrowed_spine/leg-pose-review.json": {
+   "bytes": 3969,
+   "sha256": "9ffa24ae037b71aca64d6b12af946f0e5ee87cb895b4498de3505c8d4f42d264"
   },
   "work/actor-drafts/bestiary/borrowed_spine/mask-draft.png": {
    "bytes": 1673650,
@@ -945,6 +961,10 @@
   "work/actor-drafts/bestiary/borrowed_spine/textured.glb": {
    "bytes": 3222004,
    "sha256": "57116478d40b814a672ce6be2a3b7fbbcc19435432ba5f5a6797bb5e48581aed"
+  },
+  "work/actor-drafts/bestiary/borrowed_spine/webgl-pose-review.json": {
+   "bytes": 382,
+   "sha256": "67eeaf4b01d0479eed1187cb836a7e33c9d6e04ab28e49ff9fc368f4df9f1e85"
   },
   "work/actor-drafts/bestiary/brackish_mimic/individual-design-views/combat.png": {
    "bytes": 252533,
@@ -17495,8 +17515,8 @@
    "sha256": "e040e3c7057ca4b064d5c939fbfeed3db59fafd855adf1fc3c8df78f721293c0"
   },
   "work/rig-walking-carapaces.py": {
-   "bytes": 12824,
-   "sha256": "0619d08825437695de23fcff8b8e141764b3cc5ad0ad2475b2ac8bae4c7f7864"
+   "bytes": 13375,
+   "sha256": "af4703b4d46df0ce7c81d39d5b82f3c06ca7ca5d5b0c5584dd499212edcee4eb"
   },
   "work/rig-warden.py": {
    "bytes": 6880,
