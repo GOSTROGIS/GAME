@@ -243,8 +243,8 @@
    "sha256": "2d026817875d1d38851aeaa88e37df727026702f86f4a7e5a26cd89c43faa366"
   },
   "outputs/bestiary-production-status.csv": {
-   "bytes": 38628,
-   "sha256": "43eab097a442e2597abf3e69d6629fc90acb2b5bec4a793ea75acb0364b84504"
+   "bytes": 38457,
+   "sha256": "528d58086958960fc143e6b290f25338f1fca20a1a473ffa5864af0e41a87313"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -887,8 +887,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34723,
-   "sha256": "ec27fd91410b8a7f6b8503906da8bf17f6c3d0685c16a6f967355959af5f5971"
+   "bytes": 34740,
+   "sha256": "8f9df97c17934808ce8b31b4e958651d6157e639b6e8ca0c1ffa031c9deffec7"
   },
   "outputs/furnace-louse-pose.png": {
    "bytes": 128943,
@@ -989,6 +989,14 @@
   "outputs/heel-crab-rebuild.jpg": {
    "bytes": 73911,
    "sha256": "6a7f5923687c19ab694ad5786c15cf820b4ae9a6048cae972706e138d708f172"
+  },
+  "outputs/hinge-widow-pose.png": {
+   "bytes": 94892,
+   "sha256": "05e78d8d8f2006b49f26b5f592029e136c198a52a5342216060864a81de56762"
+  },
+  "outputs/hinge-widow-studio-review.jpg": {
+   "bytes": 74679,
+   "sha256": "d4d31673c1dc5f0ff715ec66bae8d3a0196c3ec69af385be5d6921ba226c5c14"
   },
   "outputs/hobb_marr_shade_driver-special-pose.png": {
    "bytes": 128700,
@@ -1141,6 +1149,14 @@
   "outputs/knot-magus-webgl.png": {
    "bytes": 105471,
    "sha256": "bfc67259076a95f94d53863068ab61c922d684ba4c24c74004ff171f8c1d7bb7"
+  },
+  "outputs/knucklelatch-pose.png": {
+   "bytes": 167442,
+   "sha256": "5c06ececc8b75ded31f501c4e19222a9bb2758ead13f79f6a145247cd9506e8b"
+  },
+  "outputs/knucklelatch-studio-review.jpg": {
+   "bytes": 74397,
+   "sha256": "7a18f987a5f72ffbee1fc0d77adf24c85fd36fc8986a29d947f8326f22ab048d"
   },
   "outputs/lantern-gilled-raider-pose.png": {
    "bytes": 107193,
@@ -1583,8 +1599,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 25120,
-   "sha256": "7daacdb68c6328cef606db256fe733efd81d0014c2fee4e21e6050c39e78bc54"
+   "bytes": 25410,
+   "sha256": "30ac1ebce058b01767b4429bdfb6b3a7efa4dd7dad3d9737fb159cb31363eb90"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -23910,6 +23926,10 @@
    "bytes": 3865,
    "sha256": "2e175b8a41629e875b452a2349762ba4c94205d2a34abfd637aedf2ae0ce52cd"
   },
+  "work/build-threshold-crab.py": {
+   "bytes": 2043,
+   "sha256": "34be092f08c05106793072ac6daea3c1b4a58cce63ef18b0b1b7a8ab9690fe7a"
+  },
   "work/build-urn-moth.py": {
    "bytes": 10452,
    "sha256": "2b06176acbbfd899a5b630f3713f405500c6ab58211ab0012ac0159e1b9198d4"
@@ -24045,6 +24065,10 @@
   "work/check-shade-geometry.py": {
    "bytes": 2779,
    "sha256": "94d78cdb142bb9c7f2d2d27d8d9c618c8cf52c09249702f3f9c681c958487310"
+  },
+  "work/check-threshold-crab.py": {
+   "bytes": 1333,
+   "sha256": "671c61237b829b249cda5a05d89c47ec3d97fd97d74fdf004cd021789b9ac603"
   },
   "work/check-witness-windows.py": {
    "bytes": 2731,
@@ -24318,6 +24342,10 @@
    "bytes": 4713,
    "sha256": "ea9704c7b1a4bb70bb952c1b6782f075824c6106e8ccce9204f783d26365f294"
   },
+  "work/hinge_widow-anatomy.py": {
+   "bytes": 6922,
+   "sha256": "1a1a1059b85bf97e3ac0d4a1a40db49ffac612cc61f07672a825f3c90643caf7"
+  },
   "work/hollow_smelter-breath.py": {
    "bytes": 5638,
    "sha256": "6241c9232950884c518c0ca22d124b5515a966fe86813af2efdd55e4dab27711"
@@ -24361,6 +24389,10 @@
   "work/king-back.py": {
    "bytes": 1801,
    "sha256": "e9136c910eaeaa2a553b709120738627315cdd1e615654779abc4b5cbf6c2ace"
+  },
+  "work/knucklelatch-anatomy.py": {
+   "bytes": 8367,
+   "sha256": "fdb30ba0ba96e7aabe41c13d02d8a5dcff3355089e52a464fa06c39a3cd11af6"
   },
   "work/lantern_gilled_raider-tide.py": {
    "bytes": 4472,
@@ -25297,6 +25329,10 @@
   "work/the_unentered-anatomy.py": {
    "bytes": 3940,
    "sha256": "2cfac1198250acdfc3c1941ef09054ff881b13686ff4f6b2d6d6effff872a4fb"
+  },
+  "work/threshold-crab-parts.py": {
+   "bytes": 1911,
+   "sha256": "f2063317a7ff076b1842f5634f182889094700afd8a2aa8be73585bbc36e1bfa"
   },
   "work/tide-skin.py": {
    "bytes": 5491,
