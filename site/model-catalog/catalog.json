@@ -1,5 +1,5 @@
 {
-  "revision": "e5616dac3df22563a7e55043d18a1c7fa1043a0b",
+  "revision": "d195d670d95bb6fe1e1ab08ae090864db184a06b",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4425,13 +4425,13 @@
     },
     "bestiary/cinder_snout": {
       "model": "work/actor-drafts/bestiary/cinder_snout/cinder-snout.glb",
-      "bytes": 607920,
-      "sha256": "4dec46a3779cf82ab83717b8c4278db5cf7399090497735ef482559f2192bd85",
+      "bytes": 5346264,
+      "sha256": "a7bb33646af6c0eb95ee25f0a0137265f95da4455a272c37b30b7d8d65e2c192",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "timestamp": 1796999932,
+        "commit": "d195d670d95bb6fe1e1ab08ae090864db184a06b"
       }
     },
     "bestiary/shutter_gnawer": {
