@@ -34,7 +34,7 @@ jobs:
         with:
           lfs: false
       - name: Hydrate gallery art
-        run: git lfs pull --include='assets/characters/**,assets/bestiary/**,site/fight/assets/**' --exclude=''
+        run: git lfs pull --include='assets/characters/**,assets/bestiary/**,site/fight/assets/**,site/infirmary/saints/**' --exclude=''
       - uses: pnpm/action-setup@v4
         with:
           version: 11.19.0

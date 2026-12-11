@@ -1,21 +1,32 @@
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { encounter,step } from './encounter.mjs';
+import { encounter,step,opponents } from './encounter.mjs';
 
 const find=id=>document.getElementById(id);
 const stage=find('stage'), banner=find('banner'), start=find('start'), pause=find('pause'), reset=find('reset');
 const keys=new Set(),held=new Map(),queued={attack:false,dodge:false};
-let world=encounter(), ready=false, shown='';
+const chooser=find('opponent');
+const request=new URLSearchParams(location.search).get('opponent');
+if(Object.hasOwn(opponents,request))chooser.value=request;
+const fresh=()=>encounter(chooser.value);
+function describe(){find('foe-name').textContent=world.enemy.stats.name;find('brief').textContent=world.enemy.stats.brief;find('crab').max=world.enemy.stats.hp;}
+let world=fresh(), ready=false, shown='';
+describe();
+chooser.onchange=()=>{
+  world=fresh();describe();clearInput();pause.hidden=true;
+  const url=new URL(location.href);url.searchParams.set('opponent',chooser.value);history.replaceState(null,'',url);
+  dialog('Hold the yard',world.enemy.stats.brief,ready?'Enter the yard':'Loading fighters…');
+};
 function clearInput(){keys.clear();held.clear();queued.attack=queued.dodge=false;}
 function dialog(title,brief,action){banner.hidden=false;find('title').textContent=title;find('brief').textContent=brief;start.textContent=action;start.focus();}
-function play(){if(!ready)return;if(world.phase!=='paused')world=encounter();world.phase='playing';clearInput();banner.hidden=true;pause.hidden=false;stage.focus();shown='';}
+function play(){if(!ready)return;if(world.phase!=='paused')world=fresh();world.phase='playing';clearInput();banner.hidden=true;pause.hidden=false;stage.focus();shown='';}
 function stop(){if(world.phase!=='playing')return;world.phase='paused';clearInput();pause.hidden=true;dialog('A moment’s rest','The fight is paused.','Resume fight');}
-start.onclick=play;reset.onclick=()=>{world=encounter();play();};pause.onclick=stop;
+start.onclick=play;reset.onclick=()=>{world=fresh();play();};pause.onclick=stop;
 const inputs={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down'};
 window.addEventListener('keydown',e=>{
   if(e.code==='KeyP'&&!e.repeat&&['playing','paused'].includes(world.phase)){e.preventDefault();world.phase==='paused'?play():stop();return;}
-  if(world.phase!=='playing'||!(e.code in inputs||['Space','ShiftLeft','ShiftRight'].includes(e.code)))return;
+  if(e.target===chooser||world.phase!=='playing'||!(e.code in inputs||['Space','ShiftLeft','ShiftRight'].includes(e.code)))return;
   if(e.target.tagName==='BUTTON'&&e.code==='Space')return;
   e.preventDefault();if(inputs[e.code])keys.add(e.code);
   else if(!e.repeat)queued[e.code==='Space'?'attack':'dodge']=true;
@@ -55,18 +66,33 @@ async function boot(){
   }
   const arc=new T.Mesh(new T.RingGeometry(.55,2.29,42,1,-.83,1.66),new T.MeshBasicMaterial({color:0xe99e4a,transparent:true,opacity:.54,depthWrite:false,side:T.DoubleSide}));
   arc.geometry.rotateZ(-Math.PI/2);arc.geometry.rotateX(-Math.PI/2);scene.add(arc);
+  const saint=opponents['vesper-cant'];
+  const lane=new T.Group();
+  const stripe=(width,length,color,opacity,x,z)=>{
+    const mesh=new T.Mesh(new T.PlaneGeometry(width,length),new T.MeshBasicMaterial({color,transparent:true,opacity,depthWrite:false}));
+    mesh.rotation.x=-Math.PI/2;mesh.position.set(x,.035,z);lane.add(mesh);return mesh;
+  };
+  const fill=stripe(saint.halfWidth*2,saint.reach,0xffd17c,.30,0,saint.reach/2);
+  for(const side of [-1,1])stripe(.045,saint.reach,0xffefac,.98,side*saint.halfWidth,saint.reach/2);
+  scene.add(lane);
   const loader=new GLTFLoader();
   async function load(name,id){
     const g=await loader.loadAsync('assets/'+name+'.glb');const root=new T.Group(),model=g.scene;
     const box=new T.Box3().setFromObject(model),size=box.getSize(new T.Vector3()),center=box.getCenter(new T.Vector3());
-    const scale=id==='player'?2.25/size.y:2.15/Math.max(size.x,size.z);
+    const scale=id==='player'?2.25/size.y:name==='vesper-cant'?2.75/size.y:2.15/Math.max(size.x,size.z);
     model.scale.multiplyScalar(scale);model.position.set(-center.x*scale,-box.min.y*scale,-center.z*scale);root.add(model);scene.add(root);
     model.traverse(n=>{if(n.isMesh){n.castShadow=true;n.receiveShadow=false;n.frustumCulled=false;}});
     const mixer=new T.AnimationMixer(model),actions={};for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
     for(const n of ['Idle','Move','Attack','Hit'])if(!actions[n])throw Error('Missing '+n+' clip for '+name);
     const marker=new T.Mesh(new T.RingGeometry(.49,.52,48),new T.MeshBasicMaterial({color:id==='player'?0xaacfc3:0xc58d68,side:T.DoubleSide}));marker.rotation.x=-Math.PI/2;marker.position.y=.018;root.add(marker);
     return {root,mixer,actions,previous:null,version:-1,actor:null};}
-  const [hero,foe]=await Promise.all([load('bell-warden','player'),load('knucklelatch','enemy')]);
+  const [hero,crab,vesper]=await Promise.all([load('bell-warden','player'),load('knucklelatch','enemy'),load('vesper-cant','enemy')]);
+  const witnesses=await Promise.all(['sister-sile','orrin-wake'].map(async(name,index)=>{
+    const {scene:model}=await loader.loadAsync('assets/'+name+'.glb');
+    const bounds=new T.Box3().setFromObject(model),scale=2.05/(bounds.max.y-bounds.min.y),center=bounds.getCenter(new T.Vector3());
+    model.scale.multiplyScalar(scale);model.position.set((index?2.8:-2.8)-center.x*scale,-bounds.min.y*scale,-3.68-center.z*scale);
+    scene.add(model);model.visible=false;return model;
+  }));
   function pose(view,a,dt){
     view.root.position.set(a.x,0,a.z);view.root.rotation.y=a.angle;
     if(view.actor!==a||view.version!==a.version){const act=view.actions[a.clip];view.previous?.fadeOut(.075);act.reset();
@@ -82,18 +108,22 @@ async function boot(){
     if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);queued.attack=queued.dodge=false;acc-=1/60;}}
     else acc=0;
     const p=world.player,e=world.enemy,paused=world.phase==='paused';
-    pose(hero,p,paused?0:dt);pose(foe,e,paused?0:dt);
+    const holy=world.opponent==='vesper-cant';
+    for(const witness of witnesses)witness.visible=holy;
+    crab.root.visible=!holy;vesper.root.visible=holy;
+    pose(hero,p,paused?0:dt);pose(holy?vesper:crab,e,paused?0:dt);
     const midX=(p.x+e.x)*.5,midZ=(p.z+e.z)*.5;
     const half=Math.max(2.7, (Math.abs(p.x-e.x)*.5+1.6)/aspect,Math.abs(p.z-e.z)*.34+1.9);
     camera.left=-half*aspect;camera.right=half*aspect;camera.top=half;camera.bottom=-half;camera.updateProjectionMatrix();
     camera.position.set(midX,7.2,midZ+8.9);camera.lookAt(midX,.63,midZ);
-    arc.visible=e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
-    for(const [id,a,max] of [['warden',p,100],['crab',e,115]])if(find(id).value!==a.hp){find(id).value=a.hp;find(id+'-v').textContent=a.hp+' / '+max;}
-    const cue=world.phase==='playing'?(arc.visible?'Claw winding up':world.flash>0?world.message:''):'';
+    lane.visible=holy&&e.clip==='Attack'&&e.age<saint.impact+.19&&world.phase==='playing';lane.position.set(e.x,0,e.z);lane.rotation.y=e.angle;fill.material.opacity=e.hitDone?.86:.19+.25*Math.min(1,e.age/saint.impact);
+    arc.visible=!holy&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
+    for(const [id,a,max] of [['warden',p,100],['crab',e,e.stats.hp]])if(find(id).value!==a.hp){find(id).value=a.hp;find(id+'-v').textContent=a.hp+' / '+max;}
+    const cue=world.phase==='playing'?(lane.visible?'Last Absolution · leave the gold lane':arc.visible?'Claw winding up':world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
     if(['won','lost'].includes(world.phase)&&shown!==world.phase){shown=world.phase;pause.hidden=true;clearInput();
-      dialog(world.phase==='won'?'The yard is yours':'The hinge closes',world.phase==='won'?'Knucklelatch yields. Change your timing and try another bout.':'Try moving across the claw as its amber arc appears.','Fight again');}
-    stage.dataset.phase=world.phase;stage.dataset.warden=p.clip;stage.dataset.knucklelatch=e.clip;
+      dialog(world.phase==='won'?'The yard is yours':(holy?'The last light falls':'The hinge closes'),world.phase==='won'?e.stats.name+' yields. Change your timing and try another bout.':e.stats.brief,'Fight again');}
+    stage.dataset.phase=world.phase;stage.dataset.warden=p.clip;stage.dataset.opponent=world.opponent;stage.dataset.enemy=e.clip;stage.dataset.knucklelatch=holy?'':e.clip;
     renderer.render(scene,camera);requestAnimationFrame(frame);
   }requestAnimationFrame(frame);
 }

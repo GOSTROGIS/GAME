@@ -6,14 +6,22 @@ import { build } from 'vite';
 export async function publishFight(root,out){
   const src=resolve(root,'site/fight'),dest=resolve(out,'fight');
   await mkdir(resolve(dest,'assets'),{recursive:true});
-  for(const name of ['index.html','fight.css','assets/sill-yard.webp','assets/bell-warden.glb','assets/knucklelatch.glb']){
+  for(const name of ['index.html','fight.css','assets/sill-yard.webp','assets/bell-warden.glb','assets/knucklelatch.glb','assets/vesper-cant.glb']){
     if(name.endsWith('.glb')){
       const bytes=await readFile(resolve(src,name));
       if(bytes.toString('ascii',0,4)!=='glTF'||bytes.readUInt32LE(8)!==bytes.length)throw Error('Unresolved fight model: '+name);
       const doc=JSON.parse(bytes.toString('utf8',20,20+bytes.readUInt32LE(12)));
       if(!doc.skins?.length||doc.animations?.map(a=>a.name).sort().join()!=='Attack,Hit,Idle,Move'||doc.animations.some(a=>!a.channels.length))throw Error('Fight rig or clips missing: '+name);
+      if(name.endsWith('vesper-cant.glb')){
+        const attack=doc.animations.find(a=>a.name==='Attack');
+        const moving=new Set(attack.channels.filter(c=>c.target.path==='rotation').map(c=>doc.nodes[c.target.node].name));
+        if(!['wing.L','wing.R','wingtip.L','wingtip.R'].every(n=>moving.has(n)))throw Error('Vesper attack lacks independently animated wings');
+      }
     }
     await copyFile(resolve(src,name),resolve(dest,name));
+  }
+  for(const name of ['sister-sile','orrin-wake']){
+    await copyFile(resolve(root,'site/infirmary/saints',name+'.glb'),resolve(dest,'assets',name+'.glb'));
   }
   const clientRequire=createRequire(resolve(root,'apps/client/package.json'));
   const three=dirname(clientRequire.resolve('three'));

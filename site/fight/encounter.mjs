@@ -4,7 +4,7 @@ const moves = {
 };
 export const opponents={
   knucklelatch:{...moves.enemy,name:'Knucklelatch',engage:1.7,brief:'Watch the hinge claw. Step aside when the ground turns amber, then close in during recovery.'},
-  'vesper-cant':{name:'Vesper Cant',hp:138,speed:1.45,reach:4.15,halfWidth:.63,engage:3.3,damage:32,attack:1.8,impact:1,hit:.45,brief:'Vesper opens her wings before Last Absolution. Leave the gold lane or evade as her wings close. Strike during her recovery.'}
+  'vesper-cant':{name:'Vesper Cant',hp:138,speed:1.45,reach:4.15,halfWidth:.63,engage:3.3,damage:32,attack:1.8,impact:1,hit:17/30,brief:'Vesper opens her wings before Last Absolution. Leave the gold lane or evade as her wings close. Strike during her recovery.'}
 };
 function actor(kind,x,z,stats) {
   return {kind,x,z,angle:kind==='player'?Math.PI/2:-Math.PI/2,stats,hp:stats.hp,

@@ -30,11 +30,13 @@ Family plates establish visual grammar for groups; they do not replace the 178 i
 | Additional cast with distinct profiles | 70 | 280 |
 | Founding creatures in 21 families | 178 | 712 |
 | Expansion creatures in 29 new families | 58 | 232 |
-| **Total** | **356** | **1,424** |
+| Saints of the Last Bed | 20 | 80 |
+| Saint beasts | 20 | 80 |
+| **Total** | **396** | **1,584** |
 
-Each profile pairs flat artwork with a pose-tested 3D prototype and offers the front, side, rear and combat-camera views. The 58 expansion creatures have individual concept PNGs, subcategories, encounter notes and links to 29 existing quests. The gallery covers 236 creatures across 50 families.
+Each modeled profile pairs flat artwork with a Blender prototype and offers the front, side, rear and combat-camera views. The 58 expansion creatures have individual concept PNGs, subcategories, encounter notes and links to 29 existing quests. The gallery covers 256 creatures across 50 families.
 
-The [expansion field guide](../packages/content/src/frontier-bestiary.json) owns the new records. The [model catalog](../site/model-catalog/catalog.json) pins each GLB by revision and SHA-256 on the `actor-production` branch. The Sill Yard uses separate animated copies of Bell Warden and Knucklelatch. Both have idle, movement, attack and hit clips. The remaining 354 actors retain their pose-tested rigs. The Last Infirmary adds 13 illustrated narrative profiles to the character log, bringing it to 125 characters. Its source records are in [the narrative chapter](../packages/content/src/last-infirmary.data.js).
+The [expansion field guide](../packages/content/src/frontier-bestiary.json) owns the new records. The [model catalog](../site/model-catalog/catalog.json) pins each GLB by revision and SHA-256 on the `actor-production` branch. The Sill Yard pits Bell Warden against Knucklelatch or Vesper Cant. All three combatants have idle, movement, attack and hit clips. Sister Sile and Orrin Wake attend Vesper in the yard. The character log contains 142 characters. The Order has 20 saints and 20 associated beasts. The original three saints retain their concept portraits. The other 37 profiles pair an engraved field plate derived from their Blender model with studio views of the same sculpture. Their models are static studies. Membership, ward offices and keeper relationships are recorded in [the procession roster](../packages/content/src/saint-procession.json).
 
 ## Acceptance rules
 

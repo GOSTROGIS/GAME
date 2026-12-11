@@ -1,3 +1,4 @@
+import {processionCast,saintBeasts,saintIds,saintBeastLink} from './procession.mjs';
 import {FACTIONS} from '../../src/data/characters.js';
 import {COSMIC_FACTIONS} from '../../packages/content/src/narrative.data.js';
 import {order} from './infirmary.mjs';
@@ -18,9 +19,9 @@ const manifest = JSON.parse(await readFile(resolve(out,'manifest.json'),'utf8'))
 const base = manifest.base;
 const uniqueCast = new Set([...CHARACTERS,...EXPANSION_CHARACTERS].map(x=>x.id));
 const frontierForms=frontierFamilies.flatMap(f=>f.forms);
-const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:wardCast.length+uniqueCast.size-CHARACTERS.length,creatures:BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
+const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:processionCast.length+wardCast.length+uniqueCast.size-CHARACTERS.length,creatures:saintBeasts.length+BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
 for (const [key,value] of Object.entries(expected)) if(manifest[key]!==value) throw Error(`${key}: expected ${value}, found ${manifest[key]}`);
-const paths = ['fight/index.html','factions/order_of_the_last_bed/index.html',...wardCast.map(x=>'characters/cast/'+x.id+'/index.html'),'index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
+const paths = ['fight/index.html','factions/order_of_the_last_bed/index.html',...[...wardCast,...processionCast].map(x=>'characters/cast/'+x.id+'/index.html'),'index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms,...saintBeasts].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
 let links=0;
 for(const path of paths){
   const html=await readFile(resolve(out,path),'utf8');
@@ -80,8 +81,8 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
 }
 const expectedActors = [
   ...ORIGINS.map(x=>'origins/'+x.id),
-  ...[...uniqueCast].map(id=>'cast/'+id),
-  ...[...BESTIARY,...frontierForms].map(x=>'bestiary/'+x.id)
+  ...[...uniqueCast,...saintIds].map(id=>'cast/'+id),
+  ...[...BESTIARY,...frontierForms,...saintBeasts].map(x=>'bestiary/'+x.id)
 ];
 if (visiblePairs.size!==manifest.models || visiblePairs.size!==expectedActors.length) throw Error('Incomplete art comparisons');
 for (const key of expectedActors) if (!visiblePairs.has(key)) throw Error('Missing concept and Blender render for '+key);
@@ -97,3 +98,12 @@ for(const faction of [...FACTIONS,...COSMIC_FACTIONS,order]){
   }
 }
 console.log('All 11 factions have illustrated recruits and reciprocal character scenes.');
+
+const orderPage=await readFile(resolve(out,'factions',order.id,'index.html'),'utf8');
+const pagesFor=(section,id)=>readFile(resolve(out,section,id,'index.html'),'utf8');
+for(const beast of saintBeasts){
+  const [keeper,creature,family]=await Promise.all([pagesFor('characters/cast',beast.keeper),pagesFor('bestiary/forms',beast.id),pagesFor('bestiary/families',beast.familyId)]);
+  const beastPath=base+'bestiary/forms/'+beast.id+'/',saintPath=base+'characters/cast/'+beast.keeper+'/';
+  if(![orderPage,keeper,family].every(page=>page.includes(beastPath))||![orderPage,creature].every(page=>page.includes(saintPath)))throw Error('Broken Order links for '+beast.id);
+}
+console.log('Verified 20 Order saints, 20 distinct beasts, and all keeper, faction and family links.');

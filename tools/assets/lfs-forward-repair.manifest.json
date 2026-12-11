@@ -3,15 +3,16 @@
   "auditedOn": "2026-12-11",
   "scope": "current tracked historical LFS pointer claims and verified repair state",
   "summary": {
-    "pointerClaims": 127,
-    "exactPayloadsRecovered": 127,
+    "pointerClaims": 130,
+    "exactPayloadsRecovered": 130,
     "unresolved": 0,
-    "expectedBytes": 77809667,
+    "expectedBytes": 93102383,
     "byClass": {
       "bridge_runtime": 96,
       "bridge_seed": 24,
       "worldgen_source": 5,
-      "fight_pilot": 2
+      "fight_pilot": 2,
+      "infirmary_cast": 3
     }
   },
   "sourceAudits": [
@@ -1070,6 +1071,30 @@
       "assetClass": "fight_pilot",
       "status": "recovered_exact_payload",
       "forwardAction": "Verify this authored animation export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/vesper-cant.glb",
+      "oidSha256": "3cedea4788bb9b6eef5518bf9e9e42eed7ed65a5d584b80b7cda00e66b8efe06",
+      "bytes": 5662628,
+      "assetClass": "infirmary_cast",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/infirmary/saints/orrin-wake.glb",
+      "oidSha256": "8d57f3a9d25b92094400afc1f8bce8eb935ff842c647fb2900a34805d5324443",
+      "bytes": 4835952,
+      "assetClass": "infirmary_cast",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/infirmary/saints/sister-sile.glb",
+      "oidSha256": "24bf618b0876657fae9da7dd5819eb53c263386954bb86d2b70d2f72da096fa2",
+      "bytes": 4794136,
+      "assetClass": "infirmary_cast",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
     }
   ]
 }

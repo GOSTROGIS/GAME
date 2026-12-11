@@ -27,6 +27,12 @@ try{
     await page.waitForFunction(()=>document.querySelector('#warden').value<100,{},{timeout:90000});
     await page.getByRole('button',{name:'Restart fight'}).click();
     await page.waitForFunction(()=>document.querySelector('#warden').value===100&&document.querySelector('#crab').value===115);
+    await page.selectOption('#opponent','vesper-cant');await page.getByRole('button',{name:'Enter the yard'}).click();
+    await page.waitForFunction(()=>document.querySelector('#stage').dataset.opponent==='vesper-cant'&&document.querySelector('#crab').max===138);
+    await page.waitForFunction(()=>document.querySelector('#cue').textContent.includes('Last Absolution'),{},{timeout:90000});
+    await page.waitForFunction(()=>document.querySelector('#warden').value===68,{},{timeout:90000});
+    await page.selectOption('#opponent','knucklelatch');
+    await page.waitForFunction(()=>document.querySelector('#crab').value===115&&document.querySelector('#stage').dataset.phase==='ready');
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));assert.deepEqual(errors,[]);await page.close();
   }
   console.log('Desktop keyboard and mobile touch passed model loading, motion, attack, live damage, pause, resume, restart and layout.');
