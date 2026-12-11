@@ -1,0 +1,35 @@
+{
+  "upper grip": {
+    "minimumInReferencePixels": 1.5569809375857606,
+    "verticesTouching": 3
+  },
+  "lower grip": {
+    "minimumInReferencePixels": 1.1429411381187353,
+    "verticesTouching": 11
+  },
+  "thigh.R": {
+    "targetVertices": 526,
+    "targetTravelInBodyHeights": 0.16573561101194914,
+    "staffMaxTravel": 0.0
+  },
+  "thigh.L": {
+    "targetVertices": 538,
+    "targetTravelInBodyHeights": 0.16606247445511746,
+    "staffMaxTravel": 0.0
+  },
+  "upper_arm.L": {
+    "targetVertices": 193,
+    "targetTravelInBodyHeights": 0.046215958818890485,
+    "staffMaxTravel": 0.0
+  },
+  "upper_arm.R": {
+    "targetVertices": 58,
+    "targetTravelInBodyHeights": 0.028411684129959845,
+    "staffMaxTravel": 0.27305685742986835
+  },
+  "head": {
+    "targetVertices": 2720,
+    "targetTravelInBodyHeights": 0.04448061651617185,
+    "staffMaxTravel": 2.0188166860366505e-07
+  }
+}

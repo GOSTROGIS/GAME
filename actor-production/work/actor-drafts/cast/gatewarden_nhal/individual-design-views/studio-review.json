@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "9f3347e846d69a7eeb80f2574da9291916654a3e362aac9732d17e67425ca34d",
+  "model": "gatewarden-nhal-authored.glb",
+  "sha256": "c022496040197bf9a53d84c649744218021afa1c5f2887c00fd2bad2108e2de8",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

@@ -1,0 +1,14 @@
+{
+  "model": "hush-monk-authored.glb",
+  "sha256": "f6b1eeb03569c650247e149af9b1364cbcf4265e6b949cb8c8e26d330044f44e",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ],
+  "rendererSha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
+}

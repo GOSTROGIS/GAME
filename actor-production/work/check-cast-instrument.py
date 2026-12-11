@@ -14,7 +14,7 @@ assert len(json.loads((art/'prop-pose-review.json').read_text()))==6 and r['chan
 for v in ['front','side','rear','combat']:
  im=Image.open(art/(v+'.png'));im.load();assert im.size==(480,480)
 sheet=Image.new('RGB',(1200,345),'#141516');dr=ImageDraw.Draw(sheet);font=ImageFont.truetype('C:/Windows/Fonts/georgia.ttf',18)
-for i,(title,path) in enumerate([('Original concept',w/(key+'-reference.png')),('Previous render',w/'studio-queue/cast'/key/'front.png'),('Repaired instrument',art/'front.png'),('Combat camera',art/'combat.png')]):
+for i,(title,path) in enumerate([('Original concept',w/(key+'-reference.png')),('Previous render',w/'studio-queue'/('origins' if key=='starved_seer' else 'cast')/key/'front.png'),('Repaired instrument',art/'front.png'),('Combat camera',art/'combat.png')]):
  dr.text((i*300+8,6),title,font=font);im=Image.open(path);im.thumbnail((296,306));sheet.paste(im,(i*300+(300-im.width)//2,31+(306-im.height)//2))
 sheet.save(w.parent/'outputs'/(stem+'-prop-comparison.jpg'),quality=93)
 print(key,s,r['changedPixels'],'changed pixels; six reimported pose checks; zero clips; four matching studio renders')

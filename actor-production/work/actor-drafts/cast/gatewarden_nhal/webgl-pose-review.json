@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2793,
+  "movedVertices": 712,
+  "peakTravelInModelDiagonals": 0.2475971178665098,
+  "changedPixels": 9688,
+  "modelPixels": 60806,
+  "animationClips": 0,
+  "model": "gatewarden-nhal-authored.glb",
+  "sha256": "c022496040197bf9a53d84c649744218021afa1c5f2887c00fd2bad2108e2de8"
+}

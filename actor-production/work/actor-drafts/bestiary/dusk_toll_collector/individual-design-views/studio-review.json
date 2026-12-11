@@ -1,0 +1,14 @@
+{
+  "model": "dusk-toll-collector-authored.glb",
+  "sha256": "8a3059ea759767f3e6b6eb2c9f1a724fcdbe400e121901b7c7149e17d4f8fec1",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ],
+  "rendererSha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
+}
