@@ -1,0 +1,13 @@
+{
+  "joint": "neck.2.1",
+  "bones": 29,
+  "skinnedMeshes": 2,
+  "sampledVertices": 1098,
+  "movedVertices": 193,
+  "peakTravelInModelDiagonals": 0.020310661516318513,
+  "changedPixels": 7200,
+  "modelPixels": 58481,
+  "animationClips": 0,
+  "model": "knotjaw-authored.glb",
+  "sha256": "c58376d3b2193e54966752ce2624597b5105b50c091934c3537913873d7d7434"
+}

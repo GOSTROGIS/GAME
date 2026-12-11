@@ -1,0 +1,13 @@
+{
+  "joint": "pod.4",
+  "bones": 30,
+  "skinnedMeshes": 3,
+  "sampledVertices": 1639,
+  "movedVertices": 200,
+  "peakTravelInModelDiagonals": 0.042120176589090084,
+  "changedPixels": 2124,
+  "modelPixels": 53125,
+  "animationClips": 0,
+  "model": "ladle-bough-authored.glb",
+  "sha256": "d39171e3c0b18bd55c2ad62fb0e3151e957781177222ba1e19a5385723af434a"
+}

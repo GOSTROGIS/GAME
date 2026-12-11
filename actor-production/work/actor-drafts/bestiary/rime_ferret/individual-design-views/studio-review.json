@@ -1,0 +1,13 @@
+{
+  "model": "rime-ferret-authored.glb",
+  "sha256": "55fe074a24ebb7842c7424139b80b6e1e25a1d1fbea79e0aee457a575afe7c5d",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

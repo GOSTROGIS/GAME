@@ -1,0 +1,13 @@
+{
+  "joint": "flower.0",
+  "bones": 23,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1787,
+  "movedVertices": 20,
+  "peakTravelInModelDiagonals": 0.013221125771212459,
+  "changedPixels": 2672,
+  "modelPixels": 70586,
+  "animationClips": 0,
+  "model": "anther-barge-authored.glb",
+  "sha256": "edbbe1fa8bdad6cbf25793476db6e25936fdf808ab50ff52574bae143874ac54"
+}

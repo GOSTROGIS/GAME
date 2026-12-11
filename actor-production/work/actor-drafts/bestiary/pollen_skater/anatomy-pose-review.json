@@ -1,0 +1,171 @@
+{
+  "controls": {
+    "sack": {
+      "travel": 0.0958235676120958,
+      "otherControlP90": 0.0,
+      "sampledVertices": 31966
+    },
+    "head": {
+      "travel": 0.15896405017487622,
+      "otherControlP90": 0.0,
+      "sampledVertices": 672
+    },
+    "wing.0": {
+      "travel": 0.2039967963126567,
+      "otherControlP90": 0.0,
+      "sampledVertices": 90
+    },
+    "wing.1": {
+      "travel": 0.20355058653823618,
+      "otherControlP90": 0.0,
+      "sampledVertices": 90
+    },
+    "pole.0": {
+      "travel": 0.20477966693424243,
+      "otherControlP90": 0.0,
+      "sampledVertices": 110
+    },
+    "pole.1": {
+      "travel": 0.17145784725835844,
+      "otherControlP90": 0.0,
+      "sampledVertices": 110
+    },
+    "limb.0.0": {
+      "travel": 0.06291535701785957,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.0.1": {
+      "travel": 0.10085936033853082,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.0.2": {
+      "travel": 0.08241048755368367,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.0.3": {
+      "travel": 0.06361333685615514,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.1.0": {
+      "travel": 0.03765410251879136,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.1.1": {
+      "travel": 0.08456414511547988,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.1.2": {
+      "travel": 0.09885631404836313,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.1.3": {
+      "travel": 0.06463191610873496,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.2.0": {
+      "travel": 0.10388527942318415,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.2.1": {
+      "travel": 0.08071981674592885,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.2.2": {
+      "travel": 0.03149129700050784,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.2.3": {
+      "travel": 0.03281251906480428,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.3.0": {
+      "travel": 0.062957380687276,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.3.1": {
+      "travel": 0.0230029854075448,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.3.2": {
+      "travel": 0.027012928343446388,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.3.3": {
+      "travel": 0.019095914496209124,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.4.0": {
+      "travel": 0.03704515383946636,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.4.1": {
+      "travel": 0.03604245759897568,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.4.2": {
+      "travel": 0.04988315410657108,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.4.3": {
+      "travel": 0.018869284759981696,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.5.0": {
+      "travel": 0.03363454884983432,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.5.1": {
+      "travel": 0.05094054769359915,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.5.2": {
+      "travel": 0.02862331204090154,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    },
+    "limb.5.3": {
+      "travel": 0.020959537892172333,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    }
+  },
+  "geometry": {
+    "sackBeforeShove": {
+      "sack": 0.14618
+    },
+    "twoPoleShoves": {
+      "pole.0": 0.34685,
+      "pole.1": 0.29018
+    },
+    "waterStriding": {
+      "limb.0.1": 0.1558,
+      "limb.1.1": 0.13064,
+      "limb.2.1": 0.12471,
+      "limb.3.1": 0.0356,
+      "limb.4.1": 0.05572,
+      "limb.5.1": 0.07871
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "controls": {
+    "tail.0": {
+      "travel": 0.07597139760819853,
+      "otherControlP90": 0.0,
+      "sampledVertices": 288
+    },
+    "tail.1": {
+      "travel": 0.06410243721338585,
+      "otherControlP90": 0.0,
+      "sampledVertices": 192
+    },
+    "tail.2": {
+      "travel": 0.06483823317062173,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "tail.3": {
+      "travel": 0.03894175384572376,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "tail.4": {
+      "travel": 0.035633731725961654,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "tail.5": {
+      "travel": 0.05377051921449272,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "tail.6": {
+      "travel": 0.03191214710975265,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "tail.7": {
+      "travel": 0.058073566758854736,
+      "otherControlP90": 0.0,
+      "sampledVertices": 288
+    },
+    "neck.0.0": {
+      "travel": 0.05380062311807879,
+      "otherControlP90": 0.0,
+      "sampledVertices": 288
+    },
+    "neck.0.1": {
+      "travel": 0.04253521275871498,
+      "otherControlP90": 0.0,
+      "sampledVertices": 192
+    },
+    "neck.0.2": {
+      "travel": 0.029997041905373382,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "neck.0.3": {
+      "travel": 0.032184360524549344,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "neck.0.4": {
+      "travel": 0.08036691924444225,
+      "otherControlP90": 0.0,
+      "sampledVertices": 420
+    },
+    "neck.1.0": {
+      "travel": 0.04270521803769727,
+      "otherControlP90": 0.0,
+      "sampledVertices": 288
+    },
+    "neck.1.1": {
+      "travel": 0.05337759419376397,
+      "otherControlP90": 0.0,
+      "sampledVertices": 192
+    },
+    "neck.1.2": {
+      "travel": 0.029930215033420898,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "neck.1.3": {
+      "travel": 0.03314111405557725,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "neck.1.4": {
+      "travel": 0.03413177553111838,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "neck.1.5": {
+      "travel": 0.05695381186705008,
+      "otherControlP90": 0.0,
+      "sampledVertices": 288
+    },
+    "neck.2.0": {
+      "travel": 0.03493978643178757,
+      "otherControlP90": 0.0,
+      "sampledVertices": 288
+    },
+    "neck.2.1": {
+      "travel": 0.043143899689992396,
+      "otherControlP90": 0.0,
+      "sampledVertices": 192
+    },
+    "neck.2.2": {
+      "travel": 0.041968499163160054,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "neck.2.3": {
+      "travel": 0.036026240052619396,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "neck.2.4": {
+      "travel": 0.031662341054860973,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "neck.2.5": {
+      "travel": 0.0886187627022146,
+      "otherControlP90": 0.0,
+      "sampledVertices": 420
+    },
+    "jaw.0": {
+      "travel": 0.022043133180299008,
+      "otherControlP90": 0.0,
+      "sampledVertices": 732
+    },
+    "jaw.1": {
+      "travel": 0.021358581637919385,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1427
+    },
+    "jaw.2": {
+      "travel": 0.02286636777345492,
+      "otherControlP90": 0.0,
+      "sampledVertices": 732
+    }
+  },
+  "geometry": {
+    "firstTwoJawsOpen": {
+      "jaw.0": 0.03034,
+      "jaw.1": 0.03462
+    },
+    "thirdClosesRing": {
+      "jaw.2": 0.03098
+    },
+    "threeDistinctNecks": {
+      "neck.0.1": 0.05932,
+      "neck.1.1": 0.0715,
+      "neck.2.1": 0.06217
+    },
+    "coilTail": {
+      "tail.0": 0.10544,
+      "tail.2": 0.09437,
+      "tail.4": 0.05293,
+      "tail.6": 0.047
+    }
+  }
+}

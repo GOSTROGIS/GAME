@@ -1,0 +1,33 @@
+{
+  "sha256": "f9c42805aca30eaabb3faa8b3a89ed5bd25f8e220d7bf2ef4a1470ee68234b14",
+  "poseChecks": {
+    "leg.1.1": {
+      "distalMovement": 0.16493531702793626,
+      "otherFootDrift": 0.0
+    },
+    "leg.2.1": {
+      "distalMovement": 0.11520385754917793,
+      "otherFootDrift": 1.64926013994469e-07
+    },
+    "leg.3.1": {
+      "distalMovement": 0.11269974768810706,
+      "otherFootDrift": 1.64926013994469e-07
+    },
+    "leg.4.1": {
+      "distalMovement": 0.1100729442553745,
+      "otherFootDrift": 1.64926013994469e-07
+    },
+    "leg.5.1": {
+      "distalMovement": 0.15535954907169722,
+      "otherFootDrift": 1.64926013994469e-07
+    },
+    "leg.6.1": {
+      "distalMovement": 0.18109343291783103,
+      "otherFootDrift": 1.64926013994469e-07
+    },
+    "burr": {
+      "distalMovement": 0.06982758484035677,
+      "otherFootDrift": 1.64926013994469e-07
+    }
+  }
+}

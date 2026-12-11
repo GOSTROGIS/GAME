@@ -1,0 +1,13 @@
+{
+  "model": "pace-ox-authored.glb",
+  "sha256": "e254fdea7a938c23709bc8d5451bb5c190378cb05c91291d81a81934694d398f",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

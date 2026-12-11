@@ -1,0 +1,13 @@
+{
+  "model": "crucible-pear-authored.glb",
+  "sha256": "ca526794c6b8e874e5ea13b5be9ed81a3adbd0a971db572be2b0f23613395e55",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

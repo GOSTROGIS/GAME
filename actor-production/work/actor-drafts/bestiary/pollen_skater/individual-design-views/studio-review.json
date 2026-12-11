@@ -1,0 +1,13 @@
+{
+  "model": "pollen-skater-authored.glb",
+  "sha256": "fffd5bb0e200fe921901d08aa734c6ebf3c1e9144144e8e95586c401b84fa890",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

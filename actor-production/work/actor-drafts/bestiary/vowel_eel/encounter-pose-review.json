@@ -1,0 +1,166 @@
+{
+  "sha256": "4e24423084e3bbdd73be50723e3841e46cc861a4670ab50f2cd8bdb6226c17ef",
+  "geometry": {
+    "bubbleChainInSequence": {
+      "bubble.0": 0.01727,
+      "bubble.1": 0.0136,
+      "bubble.2": 0.00775,
+      "bubble.3": 0.005,
+      "bubble.4": 0.22983,
+      "bubble.5": 0.06238,
+      "bubble.6": 0.40674,
+      "bubble.7": 0.01176
+    },
+    "serpentineWave": {
+      "swim.0": 0.07775,
+      "swim.2": 0.07874,
+      "swim.4": 0.08483,
+      "swim.6": 0.05274,
+      "swim.8": 0.07128,
+      "swim.10": 0.06404,
+      "swim.12": 0.03956,
+      "swim.14": 0.0676,
+      "swim.16": 0.06114
+    },
+    "throatInflates": {
+      "throat": 0.15212
+    }
+  },
+  "articulation": {
+    "swim.0": {
+      "travel": 0.04418653611564785,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "swim.1": {
+      "travel": 0.052272325508269685,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "swim.2": {
+      "travel": 0.051894803095640464,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "swim.3": {
+      "travel": 0.05322668096577537,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "swim.4": {
+      "travel": 0.05383776852267437,
+      "otherControlP90": 0.0,
+      "sampledVertices": 224
+    },
+    "swim.5": {
+      "travel": 0.041395446760818265,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.6": {
+      "travel": 0.029943757706365346,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.7": {
+      "travel": 0.041984549833748774,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.8": {
+      "travel": 0.045503221338778155,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.9": {
+      "travel": 0.04560719279030644,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.10": {
+      "travel": 0.04314103112860998,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.11": {
+      "travel": 0.038075228232010275,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.12": {
+      "travel": 0.02540028755096761,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.13": {
+      "travel": 0.032401962863181456,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.14": {
+      "travel": 0.04514040395232212,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.15": {
+      "travel": 0.045813090789851234,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.16": {
+      "travel": 0.042385113525197686,
+      "otherControlP90": 0.0,
+      "sampledVertices": 160
+    },
+    "swim.17": {
+      "travel": 0.055603662876842,
+      "otherControlP90": 0.0,
+      "sampledVertices": 256
+    },
+    "throat": {
+      "travel": 0.09513456474422355,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2064
+    },
+    "bubble.0": {
+      "travel": 0.012063657729808596,
+      "otherControlP90": 0.0,
+      "sampledVertices": 365
+    },
+    "bubble.1": {
+      "travel": 0.00938284300679275,
+      "otherControlP90": 0.0,
+      "sampledVertices": 365
+    },
+    "bubble.2": {
+      "travel": 0.005361632795508316,
+      "otherControlP90": 0.0,
+      "sampledVertices": 365
+    },
+    "bubble.3": {
+      "travel": 0.003351034270775246,
+      "otherControlP90": 0.0,
+      "sampledVertices": 365
+    },
+    "bubble.4": {
+      "travel": 0.1617561142319471,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2829
+    },
+    "bubble.5": {
+      "travel": 0.04007790465583449,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2829
+    },
+    "bubble.6": {
+      "travel": 0.2912622338848455,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2829
+    },
+    "bubble.7": {
+      "travel": 0.008042446387382746,
+      "otherControlP90": 0.0,
+      "sampledVertices": 365
+    }
+  }
+}

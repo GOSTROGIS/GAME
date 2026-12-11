@@ -1,0 +1,13 @@
+{
+  "model": "castfin-authored.glb",
+  "sha256": "df78a2914367e0a9dfd1946ee65f2363ea15ce1f2865ed9ca07bc0405055984d",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

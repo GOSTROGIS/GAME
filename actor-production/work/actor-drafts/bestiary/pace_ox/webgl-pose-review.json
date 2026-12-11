@@ -1,0 +1,13 @@
+{
+  "joint": "marker.1",
+  "bones": 22,
+  "skinnedMeshes": 11,
+  "sampledVertices": 996,
+  "movedVertices": 59,
+  "peakTravelInModelDiagonals": 0.03266137429625079,
+  "changedPixels": 2088,
+  "modelPixels": 80828,
+  "animationClips": 0,
+  "model": "pace-ox-authored.glb",
+  "sha256": "e254fdea7a938c23709bc8d5451bb5c190378cb05c91291d81a81934694d398f"
+}

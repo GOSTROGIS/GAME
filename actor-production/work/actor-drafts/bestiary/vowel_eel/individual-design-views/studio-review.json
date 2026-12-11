@@ -1,0 +1,13 @@
+{
+  "model": "vowel-eel-authored.glb",
+  "sha256": "4e24423084e3bbdd73be50723e3841e46cc861a4670ab50f2cd8bdb6226c17ef",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

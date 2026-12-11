@@ -1,0 +1,13 @@
+{
+  "joint": "sack",
+  "bones": 31,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1783,
+  "movedVertices": 1055,
+  "peakTravelInModelDiagonals": 0.029028162081132347,
+  "changedPixels": 4245,
+  "modelPixels": 25059,
+  "animationClips": 0,
+  "model": "pollen-skater-authored.glb",
+  "sha256": "fffd5bb0e200fe921901d08aa734c6ebf3c1e9144144e8e95586c401b84fa890"
+}

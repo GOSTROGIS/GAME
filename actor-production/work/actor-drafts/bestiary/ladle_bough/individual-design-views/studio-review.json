@@ -1,0 +1,13 @@
+{
+  "model": "ladle-bough-authored.glb",
+  "sha256": "d39171e3c0b18bd55c2ad62fb0e3151e957781177222ba1e19a5385723af434a",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

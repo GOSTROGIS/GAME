@@ -13,6 +13,9 @@ manifest=json.loads((release/'manifest.json').read_text())
 records=manifest['files']
 def save(src,relative):
     dst=release/relative;dst.parent.mkdir(exist_ok=True,parents=True);shutil.copy2(src,dst)
+    if relative.suffix in ('.py','.mjs','.ps1'):
+        data=dst.read_bytes()
+        dst.write_bytes(bytes([10]).join(line.rstrip() for line in data.splitlines())+bytes([10]))
     records[relative.as_posix()]={'bytes':dst.stat().st_size,'sha256':digest(dst)}
 models={}
 for k in keys:
@@ -66,3 +69,10 @@ for k,f in forms.items():
     art[k]={'path':dest.as_posix(),'sha256':sha}
 index.write_text(json.dumps(art,indent=2,sort_keys=True)+'\n')
 print(len(art),'individual expansion illustrations,',len(catalog['actors']),'models at',rev,flush=True)
+provenance=[]
+for key,item in sorted(art.items()):
+    png=pages/item['path']
+    with Image.open(png) as im:width,height=im.size
+    provenance.append(dict(id='frontier.'+key, familyId=forms[key],role='concept_master',path=item['path'],sha256=item['sha256'],bytes=png.stat().st_size,dimensions=dict(width=width,height=height),colorSpace='sRGB',alphaPolicy='opaque',generation=dict(outputSha256=item['sha256'],tool=dict(name='built-in image generation')),promptSource='packages/content/src/frontier-bestiary.json',maturity=dict(concept_master='authored',runtime_integrated=False)))
+(index.parent/'frontier.provenance.json').write_text(json.dumps(dict(schema='FrontierConceptProvenanceV1',tool='built-in image generation',rightsDeclaration='Owner-directed original project concept artwork generated for The Hollow March.',records=provenance),indent=2)+'\n')
+

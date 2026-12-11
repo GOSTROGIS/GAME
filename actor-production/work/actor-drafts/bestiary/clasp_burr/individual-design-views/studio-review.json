@@ -1,0 +1,13 @@
+{
+  "model": "clasp-burr-authored.glb",
+  "sha256": "f9c42805aca30eaabb3faa8b3a89ed5bd25f8e220d7bf2ef4a1470ee68234b14",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

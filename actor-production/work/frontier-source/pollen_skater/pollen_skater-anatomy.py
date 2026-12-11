@@ -1,0 +1,15 @@
+exec(compile((w/'dunmire-geometry.py').read_text(),'Dunmire workshop','exec'))
+bone('body',(133,104,0),(295,68,1));bone('head',(294,68,2),(336,56,-2),'body');bone('sack',(145,109,5),(155,171,1),'body')
+legs=[[(154,101,6),(103,94,16),(115,177,23),(58,215,29),(21,252,38)],[(183,100,-8),(182,130,-17),(229,182,-25),(175,243,-38),(144,286,-48)],[(194,105,17),(238,179,27),(296,212,36),(310,234,39),(335,244,44)],[(268,80,-4),(236,121,-11),(253,128,-16),(274,135,-20),(279,120,-22)],[(306,70,9),(320,97,14),(342,117,18),(383,116,25),(393,104,27)],[(162,102,-6),(136,100,-16),(113,135,-23),(115,158,-29),(126,171,-33)]];L=chainlimbs(legs)
+for i,p in enumerate([[(279,124,-19),(225,303,-32)],[(391,106,27),(343,255,18)]]):bone(f'pole.{i}',*p,L[3+i][-1])
+for i in range(2):bone(f'wing.{i}',(275,71,i*12-6),(116,59,i*17-8),'body')
+setup();vol('Strider thorax and abdomen',[(116,105,0),(145,102,1),(183,100,1),(229,90,0),(266,78,0),(287,68,1),(306,64,1)],[(2,3),(6,6),(9,8),(10,9),(10,10),(12,10),(6,6)],'body');vol('Strider head',[(300,62,1),(320,54,0),(335,57,-2),(351,77,-4)],[7,8,5,.3],'head');legsegments(legs,L,[3.9,3.2,2.7,1.7,.23])
+for j,p in enumerate([[(280,120,-22),(225,303,-32)],[(393,104,27),(343,255,18)]]):a,b=map(at,p);strand('Reed punt pole',[a-(b-a)*.25,a,b],[.27,2.4,.27],f'pole.{j}',blackIron)
+for i in range(2):leaf('Long folded hemelytron',(280,66,i*12-6),(105,53+4*i,i*20-10),13+2*i,f'wing.{i}',-7)
+for a,dx in [(0,0),(1,21)]:
+ strand('Long tactile antenna',[(327,54+a*4,-3+a*8),(355,31+a*9,-3+a*9),(390,11+a*14,-6+a*20),(419+dx,13+a*25,-7+a*31)],[1.1,.8,.5,.1],'head')
+ball((154,159,1),(35,28,28),'sack');strand('Pollen sack neck',[(145,108,5),(145,127,1),(155,143,0)],[3,3.5,5],'sack')
+for j in range(180):
+ z=rng.uniform(-1,1);a=rng.uniform(0,math.tau);p=at((154,159,1))+[34*np.sqrt(1-z*z)*np.cos(a),27*z,27*np.sqrt(1-z*z)*np.sin(a)];ball(p,[rng.uniform(.4,.9)]*3,'sack',ochre if j%4 else brassPatina)
+tests=suite(['sack','head','wing.0','wing.1','pole.0','pole.1']+sum(L,[]))
+def inspect():return proof([('sackBeforeShove',['sack'],'pole.0'),('twoPoleShoves',['pole.0','pole.1'],'sack'),('waterStriding',[ks[1] for ks in L],'body')])

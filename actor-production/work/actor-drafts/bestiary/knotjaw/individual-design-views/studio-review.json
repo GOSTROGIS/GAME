@@ -1,0 +1,13 @@
+{
+  "model": "knotjaw-authored.glb",
+  "sha256": "c58376d3b2193e54966752ce2624597b5105b50c091934c3537913873d7d7434",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "burr",
+  "bones": 17,
+  "skinnedMeshes": 27,
+  "sampledVertices": 2593,
+  "movedVertices": 2187,
+  "peakTravelInModelDiagonals": 0.05787250939693985,
+  "changedPixels": 11865,
+  "modelPixels": 53637,
+  "animationClips": 0,
+  "model": "clasp-burr-authored.glb",
+  "sha256": "f9c42805aca30eaabb3faa8b3a89ed5bd25f8e220d7bf2ef4a1470ee68234b14"
+}

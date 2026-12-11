@@ -1,0 +1,13 @@
+{
+  "model": "anther-barge-authored.glb",
+  "sha256": "edbbe1fa8bdad6cbf25793476db6e25936fdf808ab50ff52574bae143874ac54",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

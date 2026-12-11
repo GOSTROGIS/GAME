@@ -1,0 +1,13 @@
+{
+  "joint": "split",
+  "bones": 20,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1749,
+  "movedVertices": 102,
+  "peakTravelInModelDiagonals": 0.055625088231838836,
+  "changedPixels": 15149,
+  "modelPixels": 63764,
+  "animationClips": 0,
+  "model": "crucible-pear-authored.glb",
+  "sha256": "ca526794c6b8e874e5ea13b5be9ed81a3adbd0a971db572be2b0f23613395e55"
+}

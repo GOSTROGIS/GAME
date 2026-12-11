@@ -1,0 +1,13 @@
+{
+  "model": "weir-mother-authored.glb",
+  "sha256": "d7b24f5fd80e35d5726158d5251c714e3fcf581dd383c0d3e9820318e0da734d",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

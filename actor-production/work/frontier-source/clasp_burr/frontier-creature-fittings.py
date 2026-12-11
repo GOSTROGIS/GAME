@@ -1,0 +1,31 @@
+frost=mat('Glacier-blue mineral',(.19,.39,.48),.32,.21)
+brass=mat('Weathered warm brass',(.22,.14,.060),.67,.38)
+hide=mat('Oiled leather',(.091,.058,.039),.12,.72)
+if slug=='rime_ferret':
+    k='meltwater';a=origin(8.74,4.53)
+    bead('Clear meltwater drop',a,(.010,.009,.016),k,frost)
+    bead('Bright meniscus',a+[0,-.007*size,.006*size],(.005,.003,.003),k,mat('Pale reflection',(.57,.74,.81),.18,.16))
+elif slug=='sleet_tusker':
+    for k,pts in [('tusk.near',[(7.23,5.33),(6.72,5.52),(6.07,5.12),(5.78,4.65)]),('tusk.far',[(8.8,5.13),(9.23,4.84),(9.48,4.27)])]:
+        wire('Meltwater channel inside the tusk',[origin(*v) for v in pts],[.0045]*len(pts),k,frost)
+elif slug=='pace_ox':
+    for j,(x,y) in enumerate([(7.18,1.6),(8,.99),(8.75,.71),(9.43,.53)]):
+        for h in range(j+1):
+            xx=x-.13+.08*h;wire('Cut distance notation',[origin(xx,y),origin(xx+.035,y+.19)],[.0022,.0015],'marker.'+str(j+1),brass)
+elif slug=='yardling':
+    pts=[origin(x,y) for x,y in [(1.2,7.7),(4.6,6.7),(8.5,5.55),(9.45,5.23)]]
+    wire('Engraved survey shaft',pts,[.001,.008,.013,.004],'survey.pin',brass)
+elif slug=='clasp_burr':
+    for j in range(26):
+        a=j*math.tau/26;x=7.36+.86*math.cos(a);y=1.96+.76*math.sin(a);q=origin(x,y)
+        tip=q+size*np.array([.02*math.cos(a),-.008,.035+.016*math.sin(a)])
+        wire('Purple hooked thistle barb',[q,(q+tip)*.5+size*np.array([.002,0,.004]),tip],[.0028,.0018,.0004],'burr',mat('Thistle violet',(.19,.051,.166)) if j==0 else bpy.data.materials.get('Thistle violet'))
+elif slug=='pikeflower':
+    for k,pts in [('central.pike',[(7.55,2.7),(7.9,2.1),(8.4,1.32)]),('low.petal',[(6.3,3.65),(5.84,4.65),(5.55,5.47)])]:
+        wire('Oxidized lance rib',[origin(*v) for v in pts],[.008,.005,.0009],k,brass)
+elif slug=='bootlace_leveret':
+    for k,pts in [('lace.high',[(3.1,2.25),(4.22,1.5),(5.3,1.23)]),('lace.low',[(4.9,2.30),(6.5,1.81),(7.6,1.80)])]:
+        for j in range(2):wire('Raised stitched lace edge',[origin(x,y+.04*j) for x,y in pts],[.0017]*len(pts),k,hide)
+elif slug=='satchel_jack':
+    for x in [6.12,7.53,8.12]:
+        q=origin(x,.83);bead('Crimp on the dispatch tube',q,(.005,.006,.012),'dispatch',brass)

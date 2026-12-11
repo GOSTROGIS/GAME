@@ -1,0 +1,13 @@
+{
+  "joint": "weir",
+  "bones": 20,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2080,
+  "movedVertices": 1171,
+  "peakTravelInModelDiagonals": 0.09195111754903476,
+  "changedPixels": 22171,
+  "modelPixels": 69883,
+  "animationClips": 0,
+  "model": "weir-mother-authored.glb",
+  "sha256": "d7b24f5fd80e35d5726158d5251c714e3fcf581dd383c0d3e9820318e0da734d"
+}

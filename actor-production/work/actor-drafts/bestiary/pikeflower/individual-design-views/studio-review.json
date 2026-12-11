@@ -1,0 +1,13 @@
+{
+  "model": "pikeflower-authored.glb",
+  "sha256": "ae181829365f73b018b109f8ff4716328e857162883dcb765a5e3d18e615eb0b",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "meltwater",
+  "bones": 19,
+  "skinnedMeshes": 99,
+  "sampledVertices": 8721,
+  "movedVertices": 375,
+  "peakTravelInModelDiagonals": 0.0247011411148791,
+  "changedPixels": 631,
+  "modelPixels": 61182,
+  "animationClips": 0,
+  "model": "rime-ferret-authored.glb",
+  "sha256": "55fe074a24ebb7842c7424139b80b6e1e25a1d1fbea79e0aee457a575afe7c5d"
+}

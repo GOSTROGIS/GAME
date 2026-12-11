@@ -1,0 +1,13 @@
+{
+  "model": "mortar-lung-authored.glb",
+  "sha256": "8a441d3451e66df5f7cd7f3ea946c1315a40def44a29d77fa913855917355982",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

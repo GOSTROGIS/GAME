@@ -1,0 +1,13 @@
+{
+  "joint": "dispatch",
+  "bones": 19,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1069,
+  "movedVertices": 567,
+  "peakTravelInModelDiagonals": 0.022188724444527238,
+  "changedPixels": 2974,
+  "modelPixels": 55992,
+  "animationClips": 0,
+  "model": "satchel-jack-authored.glb",
+  "sha256": "12ecf4f6fcb167df453adddf77266edaa05ff48d7982e45d84b8e3a5c877425e"
+}

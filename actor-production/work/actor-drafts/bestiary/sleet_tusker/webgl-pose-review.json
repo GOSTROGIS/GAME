@@ -1,0 +1,13 @@
+{
+  "joint": "tusk.near",
+  "bones": 20,
+  "skinnedMeshes": 3,
+  "sampledVertices": 708,
+  "movedVertices": 169,
+  "peakTravelInModelDiagonals": 0.12923734898637218,
+  "changedPixels": 6258,
+  "modelPixels": 68509,
+  "animationClips": 0,
+  "model": "sleet-tusker-authored.glb",
+  "sha256": "947af165bccb1340dca1b4d361b7903ca8c9652c4a113707d396c3d533e8683c"
+}

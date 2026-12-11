@@ -1,0 +1,13 @@
+{
+  "joint": "central.pike",
+  "bones": 12,
+  "skinnedMeshes": 3,
+  "sampledVertices": 674,
+  "movedVertices": 96,
+  "peakTravelInModelDiagonals": 0.05542383450207226,
+  "changedPixels": 4997,
+  "modelPixels": 71025,
+  "animationClips": 0,
+  "model": "pikeflower-authored.glb",
+  "sha256": "ae181829365f73b018b109f8ff4716328e857162883dcb765a5e3d18e615eb0b"
+}

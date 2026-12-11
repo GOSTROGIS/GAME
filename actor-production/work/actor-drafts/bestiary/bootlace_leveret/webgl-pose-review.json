@@ -1,0 +1,13 @@
+{
+  "joint": "lace.high",
+  "bones": 20,
+  "skinnedMeshes": 5,
+  "sampledVertices": 840,
+  "movedVertices": 172,
+  "peakTravelInModelDiagonals": 0.02792346026054735,
+  "changedPixels": 5483,
+  "modelPixels": 86146,
+  "animationClips": 0,
+  "model": "bootlace-leveret-authored.glb",
+  "sha256": "c1c85cc9199cfd9888f4541a3ac85df816d59b601bd38caa0f4990e77f1d639d"
+}

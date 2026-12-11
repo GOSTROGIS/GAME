@@ -1,0 +1,13 @@
+{
+  "joint": "survey.pin",
+  "bones": 17,
+  "skinnedMeshes": 2,
+  "sampledVertices": 625,
+  "movedVertices": 158,
+  "peakTravelInModelDiagonals": 0.13653013854504414,
+  "changedPixels": 10023,
+  "modelPixels": 72167,
+  "animationClips": 0,
+  "model": "yardling-authored.glb",
+  "sha256": "e2ba45490288be52ba5dea2bd7d6b6768677705bd612749ea7ec1368dc5ff2e4"
+}

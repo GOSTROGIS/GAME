@@ -1,0 +1,13 @@
+{
+  "model": "yardling-authored.glb",
+  "sha256": "e2ba45490288be52ba5dea2bd7d6b6768677705bd612749ea7ec1368dc5ff2e4",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

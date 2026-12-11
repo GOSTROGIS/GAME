@@ -1,0 +1,13 @@
+{
+  "model": "chimney-ram-authored.glb",
+  "sha256": "015850f6ce88ba159ff7b9740306b80010ebf03c16bffda391a00a32208eb201",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}
