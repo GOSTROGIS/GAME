@@ -1,16 +1,17 @@
 {
   "schema": "LfsForwardRepairManifestV1",
-  "auditedOn": "2026-08-29",
+  "auditedOn": "2026-12-11",
   "scope": "current tracked historical LFS pointer claims and verified repair state",
   "summary": {
-    "pointerClaims": 125,
-    "exactPayloadsRecovered": 125,
+    "pointerClaims": 127,
+    "exactPayloadsRecovered": 127,
     "unresolved": 0,
-    "expectedBytes": 69461419,
+    "expectedBytes": 77809667,
     "byClass": {
       "bridge_runtime": 96,
       "bridge_seed": 24,
-      "worldgen_source": 5
+      "worldgen_source": 5,
+      "fight_pilot": 2
     }
   },
   "sourceAudits": [
@@ -1053,6 +1054,22 @@
       "assetClass": "worldgen_source",
       "status": "recovered_exact_payload",
       "forwardAction": "preserve the verified exact payload and require authenticated upload plus clean-clone checkout before release"
+    },
+    {
+      "path": "site/fight/assets/bell-warden.glb",
+      "oidSha256": "fd6522b172a8cba922d883cf0815ea4c949840ab7c350ee5b65b20a6ab645fdc",
+      "bytes": 3449424,
+      "assetClass": "fight_pilot",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify this authored animation export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/knucklelatch.glb",
+      "oidSha256": "90ef409c588ada4ac3b9313b31d4c5febdf1092c366fa599ef46088317be2ac7",
+      "bytes": 4898824,
+      "assetClass": "fight_pilot",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify this authored animation export against its published Git LFS payload in acceptance."
     }
   ]
 }
