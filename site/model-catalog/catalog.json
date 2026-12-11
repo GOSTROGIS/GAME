@@ -1,5 +1,5 @@
 {
-  "revision": "2f0065cbaad909717f867daea1cb3f1bb345d6cc",
+  "revision": "107fcf661c5e522e561f4565b1d86529fe452dfc",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3214,14 +3214,14 @@
       }
     },
     "bestiary/nerve_gardener": {
-      "model": "work/actor-drafts/bestiary/nerve_gardener/textured.glb",
-      "sha256": "91e282fef3fa40797e92e2b39b0f74ef2649a4849be1a947696d4b71c4e6d328",
-      "bytes": 4844860,
+      "model": "work/actor-drafts/bestiary/nerve_gardener/nerve-gardener-authored.glb",
+      "sha256": "4799159f808ecb2edbae462e2280ed2d2d6d3e6814b545b2a0daac46fbbc7d4f",
+      "bytes": 8848128,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796953978,
+        "commit": "107fcf661c5e522e561f4565b1d86529fe452dfc"
       }
     },
     "bestiary/communion_walker": {
@@ -3291,14 +3291,14 @@
       }
     },
     "bestiary/quarantine_bosun": {
-      "model": "work/actor-drafts/bestiary/quarantine_bosun/textured.glb",
-      "sha256": "05fbfe2831cfbfdc733ac2d9785b4eeaf9e9bd16f761b6aae050eb94af8912a3",
-      "bytes": 4498264,
+      "model": "work/actor-drafts/bestiary/quarantine_bosun/quarantine-bosun-authored.glb",
+      "sha256": "4cf218fa12b09193254cfc2a9cec6ee1b2af98aa445a27cc1a536a4b85995e6c",
+      "bytes": 7219944,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796953978,
+        "commit": "107fcf661c5e522e561f4565b1d86529fe452dfc"
       }
     },
     "bestiary/captain_under_keel": {
