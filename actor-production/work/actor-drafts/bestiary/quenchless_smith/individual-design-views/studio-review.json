@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "5cb54c44c26d3d6dedbd6384945d177118321ffd206db6b4d64c4b263c9d6ce9",
+  "model": "quenchless-smith-authored.glb",
+  "sha256": "b649f8d7b1933da01db2c141733e1f08414f34ef543675f44a2e387c483388e8",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

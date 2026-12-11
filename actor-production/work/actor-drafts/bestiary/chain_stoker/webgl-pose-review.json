@@ -1,0 +1,13 @@
+{
+  "joint": "whip.09",
+  "bones": 34,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2691,
+  "movedVertices": 247,
+  "peakTravelInModelDiagonals": 0.03171749103023566,
+  "changedPixels": 2827,
+  "modelPixels": 58538,
+  "animationClips": 0,
+  "model": "chain-stoker-authored.glb",
+  "sha256": "e60ba68066b4c7baf30a25264be3b71c0625cbaac0e221075765cf691072082d"
+}

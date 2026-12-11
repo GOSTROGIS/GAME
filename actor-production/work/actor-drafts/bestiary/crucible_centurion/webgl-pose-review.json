@@ -1,0 +1,13 @@
+{
+  "joint": "crucible.tilt",
+  "bones": 16,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3326,
+  "movedVertices": 2134,
+  "peakTravelInModelDiagonals": 0.07824121000928756,
+  "changedPixels": 25379,
+  "modelPixels": 71357,
+  "animationClips": 0,
+  "model": "crucible-centurion-authored.glb",
+  "sha256": "a4a4c714460e08856ff3b32b0b1a0019e89a0997a990dc01a921356370ee087a"
+}

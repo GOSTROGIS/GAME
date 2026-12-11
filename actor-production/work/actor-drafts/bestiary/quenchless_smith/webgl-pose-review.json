@@ -1,0 +1,13 @@
+{
+  "joint": "blade",
+  "bones": 27,
+  "skinnedMeshes": 7,
+  "sampledVertices": 2652,
+  "movedVertices": 458,
+  "peakTravelInModelDiagonals": 0.014064919087607182,
+  "changedPixels": 2285,
+  "modelPixels": 60188,
+  "animationClips": 0,
+  "model": "quenchless-smith-authored.glb",
+  "sha256": "b649f8d7b1933da01db2c141733e1f08414f34ef543675f44a2e387c483388e8"
+}

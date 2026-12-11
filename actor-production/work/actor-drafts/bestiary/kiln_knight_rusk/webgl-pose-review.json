@@ -1,0 +1,13 @@
+{
+  "joint": "hammer",
+  "bones": 22,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3331,
+  "movedVertices": 612,
+  "peakTravelInModelDiagonals": 0.0352986590983375,
+  "changedPixels": 7708,
+  "modelPixels": 86515,
+  "animationClips": 0,
+  "model": "kiln-knight-rusk-authored.glb",
+  "sha256": "77512941094382e7718369c04226143807c225becc254c916dc49ef55a7f19c6"
+}

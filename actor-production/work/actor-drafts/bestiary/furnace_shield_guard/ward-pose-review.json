@@ -1,0 +1,102 @@
+{
+  "furnace": {
+    "travel": 0.08604266173699925,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 550
+  },
+  "helmet": {
+    "travel": 0.033244042712130745,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 604
+  },
+  "arm.L": {
+    "travel": 0.0472262333643053,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 749
+  },
+  "bracer.L": {
+    "travel": 0.0769470724478924,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "hand.L": {
+    "travel": 0.0344482868672494,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 360
+  },
+  "hip.L": {
+    "travel": 0.02747579030345128,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 880
+  },
+  "shin.L": {
+    "travel": 0.056439492218935405,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "boot.L": {
+    "travel": 0.03345660034769873,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 648
+  },
+  "arm.R": {
+    "travel": 0.04510167110949411,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 749
+  },
+  "bracer.R": {
+    "travel": 0.04680483360279579,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "hand.R": {
+    "travel": 0.03666173505857123,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 360
+  },
+  "hip.R": {
+    "travel": 0.029407839650024255,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 880
+  },
+  "shin.R": {
+    "travel": 0.05996708950750516,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "boot.R": {
+    "travel": 0.03121412531819793,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 648
+  },
+  "doorframe": {
+    "travel": 0.1272621620351059,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 552
+  },
+  "shield.door": {
+    "travel": 0.15144694162770894,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1350
+  },
+  "latch.0": {
+    "travel": 0.024752648677025604,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 60
+  },
+  "latch.1": {
+    "travel": 0.024752633549012144,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 60
+  },
+  "latch.2": {
+    "travel": 0.024752559760656698,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 60
+  },
+  "firebox": {
+    "travel": 0.09393127597870463,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1062
+  }
+}

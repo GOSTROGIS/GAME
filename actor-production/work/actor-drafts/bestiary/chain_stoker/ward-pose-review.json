@@ -1,0 +1,167 @@
+{
+  "furnace": {
+    "travel": 0.06692287022970159,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2314
+  },
+  "helmet": {
+    "travel": 0.0264734029330765,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 604
+  },
+  "arm.L": {
+    "travel": 0.05279671264558873,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 692
+  },
+  "bracer.L": {
+    "travel": 0.06760705602761609,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "hand.L": {
+    "travel": 0.030358891843975444,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 592
+  },
+  "hip.L": {
+    "travel": 0.04223268325028701,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "shin.L": {
+    "travel": 0.056706975777112124,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "boot.L": {
+    "travel": 0.028394056588782485,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 648
+  },
+  "arm.R": {
+    "travel": 0.04433206760732784,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 692
+  },
+  "bracer.R": {
+    "travel": 0.07466121196362438,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "hand.R": {
+    "travel": 0.02031527449896232,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 528
+  },
+  "hip.R": {
+    "travel": 0.04892100786667124,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "shin.R": {
+    "travel": 0.06286817644857715,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "boot.R": {
+    "travel": 0.03315437673266036,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 648
+  },
+  "whip.00": {
+    "travel": 0.028603065000784744,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 882
+  },
+  "whip.01": {
+    "travel": 0.01006235640951003,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 252
+  },
+  "whip.02": {
+    "travel": 0.0290670446082952,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 882
+  },
+  "whip.03": {
+    "travel": 0.03207626567801455,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 882
+  },
+  "whip.04": {
+    "travel": 0.030080762604649994,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 882
+  },
+  "whip.05": {
+    "travel": 0.03089337439997819,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 882
+  },
+  "whip.06": {
+    "travel": 0.027375410140738233,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 756
+  },
+  "whip.07": {
+    "travel": 0.023886873624289495,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 756
+  },
+  "whip.08": {
+    "travel": 0.019381617338301363,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 630
+  },
+  "whip.09": {
+    "travel": 0.02236046632602249,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 630
+  },
+  "whip.10": {
+    "travel": 0.026727942216457464,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 756
+  },
+  "whip.11": {
+    "travel": 0.0244054610213605,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 630
+  },
+  "whip.12": {
+    "travel": 0.021782645089243612,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 630
+  },
+  "whip.13": {
+    "travel": 0.016818687230242806,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 504
+  },
+  "whip.14": {
+    "travel": 0.01543068755984428,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 504
+  },
+  "whip.15": {
+    "travel": 0.020284384172338504,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 630
+  },
+  "barb": {
+    "travel": 0.014602835651251393,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 90
+  },
+  "tail.drive": {
+    "travel": 0.0620427038914776,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3594
+  },
+  "fork": {
+    "travel": 0.10124159563115998,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 352
+  }
+}

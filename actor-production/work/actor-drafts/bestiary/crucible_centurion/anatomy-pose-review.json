@@ -1,0 +1,82 @@
+{
+  "controls": {
+    "leg.0.0": {
+      "travel": 0.04689650613629653,
+      "otherControlP90": 0.0,
+      "sampledVertices": 430
+    },
+    "leg.0.1": {
+      "travel": 0.078702313261198,
+      "otherControlP90": 0.0,
+      "sampledVertices": 430
+    },
+    "leg.0.2": {
+      "travel": 0.0792878292993521,
+      "otherControlP90": 0.0,
+      "sampledVertices": 462
+    },
+    "leg.1.0": {
+      "travel": 0.048385079122188195,
+      "otherControlP90": 0.0,
+      "sampledVertices": 430
+    },
+    "leg.1.1": {
+      "travel": 0.07932116444814635,
+      "otherControlP90": 0.0,
+      "sampledVertices": 430
+    },
+    "leg.1.2": {
+      "travel": 0.08872677667609431,
+      "otherControlP90": 0.0,
+      "sampledVertices": 462
+    },
+    "leg.2.0": {
+      "travel": 0.039421059341463824,
+      "otherControlP90": 0.0,
+      "sampledVertices": 430
+    },
+    "leg.2.1": {
+      "travel": 0.0551655016070168,
+      "otherControlP90": 0.0,
+      "sampledVertices": 430
+    },
+    "leg.2.2": {
+      "travel": 0.04800091561024324,
+      "otherControlP90": 0.0,
+      "sampledVertices": 462
+    },
+    "leg.3.0": {
+      "travel": 0.05956465112309226,
+      "otherControlP90": 0.0,
+      "sampledVertices": 430
+    },
+    "leg.3.1": {
+      "travel": 0.09237448757825867,
+      "otherControlP90": 0.0,
+      "sampledVertices": 610
+    },
+    "leg.3.2": {
+      "travel": 0.11441161801986567,
+      "otherControlP90": 0.0,
+      "sampledVertices": 462
+    },
+    "crucible.tilt": {
+      "travel": 0.1507112833776933,
+      "otherControlP90": 0.0,
+      "sampledVertices": 12933
+    },
+    "pool.level": {
+      "travel": 0.08056010274710171,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1994
+    }
+  },
+  "geometry": {
+    "rimTiltTravel": 0.2575412047813041,
+    "fourFixedFeet": 1.884864366154897e-07,
+    "poolRecessPixels": 35,
+    "independentGaugeTravel": 0.05499994215446909,
+    "liquidDrift": 1.3657139822709083e-07,
+    "fourHipKneeAnkleChains": 4
+  }
+}

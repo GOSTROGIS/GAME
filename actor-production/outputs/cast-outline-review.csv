@@ -1,5 +1,5 @@
 actor,family,reference mask,front outline overlap,model SHA-256
-cast/ilyen_doorborn_outer_age,,dark background estimate,0.299,dc40c8587119d6ca355f86d530fd7a7f60ad77a952255ca062214c2ef44938a7
+cast/ilyen_doorborn_outer_age,,dark background estimate,0.319,4c3dcaab84ef4a49401eaac0689ae67b8e46580b0d4b16c03b7b95d4080a76ea
 cast/mother_nacre_open_rib,,dark background estimate,0.333,db350129986382abc5059dc7a66f66965c0714fa6041dba7124ea4446f078197
 cast/prince_thirteen_throats,,dark background estimate,0.346,2e798f5675ac4ade150dd7c77eaf7a69e0b63df3c650d218b230a7ac1d264a23
 cast/king_ash_without_country,,dark background estimate,0.432,0511cd4701e7d7262d7ff31224c09a620abe8096db3860cf96f824ba85aa70d8
@@ -39,6 +39,7 @@ cast/ilse_crow,,source alpha,0.797,38ed77b2c663c443f0885f83309e621fb3746ceac418e
 cast/moth_winn_surname_ferryman,,"candidate portrait, source alpha",0.799,860fb88f2b10b146dde0b5c8054db3025ad9cb44adc1b787eef8120c221808a7
 cast/pella_vein_keeper_of_last_failure,,"candidate portrait, source alpha",0.799,c490d814c59a46da316a96dcae0a4a59d5239cb6102504588417c4284490ade8
 cast/neris_thorn,,source alpha,0.804,603e803519af11544f1784ed95d8e78af05a7eece2b322277dbb0e627b23b64f
+cast/teth_varo,,source alpha,0.806,1902d33f03e2f2eeff0fe24f38fa38f7c12e4cb3a805e6364e95810c7eac8f40
 cast/iri_north,,source alpha,0.812,728f8853d24c2dc3b80e165871b2727b1e4b969de07209d5ad17c0776f0a15eb
 origins/bell_warden,,source alpha,0.813,60b570b2e5086821fe89f31423671025329e6c0f7d97ef23e211fee4325a1bbf
 cast/netta_aster,,source alpha,0.816,87a788c41ffb26ca5a3c579612e0dc0d495ae9c5b2877a76fb254db82aba90de
@@ -73,7 +74,6 @@ cast/mera_wold_keeper_borrowed_sight,,"candidate portrait, source alpha",0.858,9
 cast/seln_clause,,source alpha,0.86,1ec02587459e5a044e6c11a9839141bf14c288548dee8eba038dad8f748cb2d7
 cast/maela_voss,,source alpha,0.861,a1476192e6c2dd66711823c6289c1ad86d45d1c1742d1da2cc3fe980882e594c
 cast/tess_fen,,source alpha,0.862,9f27224f0e07e9efbe68e327d9a02732b109ad804068b6f048836eaf73307a64
-cast/teth_varo,,source alpha,0.862,1aa983853a012543d2136b7474dd82823e2571f2a44aee4e72a1c14b15db34ba
 cast/iro_pennant_without_wind,,"candidate portrait, source alpha",0.863,23174698725b15f090a8bda123e14e55a247e289fb620ef8dea00bf0b1386176
 cast/sera_dusk,,source alpha,0.863,bf8e8d29ee582726b68b8f08707eb560e4a5dc5ef6c323a9fb7b82d4cc6edc98
 cast/aven_tongueless,,source alpha,0.867,7558aaaaffc7e1ad126cfeb17a22062760877a59f8d339cdc649edce1c474017

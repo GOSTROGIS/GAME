@@ -1,0 +1,13 @@
+{
+  "joint": "shield.door",
+  "bones": 21,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3617,
+  "movedVertices": 415,
+  "peakTravelInModelDiagonals": 0.07298494289496088,
+  "changedPixels": 19550,
+  "modelPixels": 94574,
+  "animationClips": 0,
+  "model": "furnace-shield-guard-authored.glb",
+  "sha256": "b673d69fcba99b8149c96c111ea85c2421318790a541eae530fe8536d18ffbca"
+}

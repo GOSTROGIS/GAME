@@ -1,0 +1,9 @@
+{
+  "articulatedChainSegments": 16,
+  "freeWhipTipTravel": 0.29079923099407945,
+  "plantedFeetForkAndProximalLinksDrift": 0.0,
+  "maximumPinnedBarbDrift": 1.1920928955078125e-07,
+  "pinnedChainEndpointError": 1.1681978179526113e-06,
+  "pullTravel": 0.07149722898359866,
+  "sha256": "e60ba68066b4c7baf30a25264be3b71c0625cbaac0e221075765cf691072082d"
+}

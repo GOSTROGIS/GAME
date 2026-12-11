@@ -1,0 +1,107 @@
+{
+  "furnace": {
+    "travel": 0.04042830425348112,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2190
+  },
+  "helmet": {
+    "travel": 0.035825831276365225,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 604
+  },
+  "arm.L": {
+    "travel": 0.024777094254422146,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 812
+  },
+  "bracer.L": {
+    "travel": 0.1301027340899888,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3596
+  },
+  "hand.L": {
+    "travel": 0.022097031945974656,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 424
+  },
+  "hip.L": {
+    "travel": 0.0612123505731663,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "shin.L": {
+    "travel": 0.05635664248536173,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 872
+  },
+  "boot.L": {
+    "travel": 0.03527349194791309,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 648
+  },
+  "arm.R": {
+    "travel": 0.04359597162548236,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 812
+  },
+  "bracer.R": {
+    "travel": 0.057791628637456835,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 754
+  },
+  "hand.R": {
+    "travel": 0.03789689123251826,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 424
+  },
+  "hip.R": {
+    "travel": 0.06066321651513218,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 572
+  },
+  "shin.R": {
+    "travel": 0.06696867009181136,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 872
+  },
+  "boot.R": {
+    "travel": 0.03311264698425322,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 648
+  },
+  "hammer": {
+    "travel": 0.10768828753047083,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4416
+  },
+  "seal": {
+    "travel": 0.011465513648837663,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 596
+  },
+  "vent.L": {
+    "travel": 0.02692462722163865,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 64
+  },
+  "vent.R": {
+    "travel": 0.026924618688811474,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 64
+  },
+  "buckler": {
+    "travel": 0.053124582258125115,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3384
+  },
+  "skirt.L": {
+    "travel": 0.09970892423785756,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 603
+  },
+  "skirt.R": {
+    "travel": 0.10318137767636254,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 603
+  }
+}

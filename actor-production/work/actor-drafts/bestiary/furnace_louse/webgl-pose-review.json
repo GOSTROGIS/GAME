@@ -1,0 +1,13 @@
+{
+  "joint": "fin.4",
+  "bones": 60,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3548,
+  "movedVertices": 54,
+  "peakTravelInModelDiagonals": 0.08768769923448762,
+  "changedPixels": 545,
+  "modelPixels": 66686,
+  "animationClips": 0,
+  "model": "furnace-louse-authored.glb",
+  "sha256": "0a75ae8cbacc5b891fc6580cc82e23294bd29c5df0981bcaa43ad7ba5feaf266"
+}

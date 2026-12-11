@@ -1,0 +1,293 @@
+{
+  "controls": {
+    "fin.1": {
+      "travel": 0.13846454946951195,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.2": {
+      "travel": 0.15038632294506776,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.3": {
+      "travel": 0.16046133223104836,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.4": {
+      "travel": 0.16595353675675914,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.5": {
+      "travel": 0.1688627421920245,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.6": {
+      "travel": 0.16995995140467626,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.7": {
+      "travel": 0.16529553581752765,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.8": {
+      "travel": 0.15999831132483117,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.9": {
+      "travel": 0.15356639862745203,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.10": {
+      "travel": 0.14521557429543397,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.11": {
+      "travel": 0.13009744105769394,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.12": {
+      "travel": 0.11528441982149268,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "fin.13": {
+      "travel": 0.09492774479597704,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "leg.1.0": {
+      "travel": 0.08061999322091368,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.1.1": {
+      "travel": 0.04243369098727039,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.1.2": {
+      "travel": 0.07576937582675836,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "leg.2.0": {
+      "travel": 0.05250166035348673,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.2.1": {
+      "travel": 0.06967958425416798,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.2.2": {
+      "travel": 0.07180795887935366,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "leg.3.0": {
+      "travel": 0.044068336104492165,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.3.1": {
+      "travel": 0.05332776500842319,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.3.2": {
+      "travel": 0.08997961366636428,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "leg.4.0": {
+      "travel": 0.04705112444796031,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.4.1": {
+      "travel": 0.06370460703360534,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.4.2": {
+      "travel": 0.08489092763604042,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "leg.5.0": {
+      "travel": 0.0519509617900032,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.5.1": {
+      "travel": 0.07120817417451594,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.5.2": {
+      "travel": 0.07327507057792401,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "leg.6.0": {
+      "travel": 0.054147669506695306,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.6.1": {
+      "travel": 0.03694184926105319,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.6.2": {
+      "travel": 0.048960815772038,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "leg.7.0": {
+      "travel": 0.04261768968716705,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.7.1": {
+      "travel": 0.05521346495826329,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.7.2": {
+      "travel": 0.04484456455048108,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "leg.8.0": {
+      "travel": 0.051146371598557255,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.8.1": {
+      "travel": 0.052870247031725916,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.8.2": {
+      "travel": 0.054733995376500685,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "leg.9.0": {
+      "travel": 0.03415849383101302,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.9.1": {
+      "travel": 0.0340758309046843,
+      "otherControlP90": 0.0,
+      "sampledVertices": 356
+    },
+    "leg.9.2": {
+      "travel": 0.04044779323835907,
+      "otherControlP90": 0.0,
+      "sampledVertices": 345
+    },
+    "jaw.0": {
+      "travel": 0.06262537963425112,
+      "otherControlP90": 0.0,
+      "sampledVertices": 352
+    },
+    "jaw.1": {
+      "travel": 0.06262531437145612,
+      "otherControlP90": 0.0,
+      "sampledVertices": 352
+    },
+    "jaw.2": {
+      "travel": 0.06262535461588029,
+      "otherControlP90": 0.0,
+      "sampledVertices": 352
+    }
+  },
+  "geometry": {
+    "independentEmberTravel": [
+      0.08000007004862625,
+      0.07999982656458725,
+      0.07999985575399614,
+      0.08000004152002362,
+      0.08000006837949758,
+      0.08000000727211845,
+      0.08000032941952098,
+      0.08000017083982754,
+      0.07999991365014529,
+      0.07999984909090126,
+      0.08000021232156838,
+      0.0800001312369328,
+      0.08000002515778415
+    ],
+    "frontToBackFinControls": 13,
+    "separateFinTests": [
+      [
+        0.25868518649546846,
+        0.0
+      ],
+      [
+        0.28082413519225485,
+        0.0
+      ],
+      [
+        0.2996851148848858,
+        0.0
+      ],
+      [
+        0.309795388853957,
+        1.3075715880680267e-07
+      ],
+      [
+        0.3154401824139403,
+        1.2377834115800373e-07
+      ],
+      [
+        0.3174196893131199,
+        2.4755668231600746e-07
+      ],
+      [
+        0.3083876558572924,
+        0.0
+      ],
+      [
+        0.2981855529872421,
+        0.0
+      ],
+      [
+        0.28607206952781045,
+        0.0
+      ],
+      [
+        0.2702244073818431,
+        1.228781230931777e-07
+      ],
+      [
+        0.24214075162351434,
+        6.664001874625056e-08
+      ],
+      [
+        0.21461992795929394,
+        0.0
+      ],
+      [
+        0.17718129083773218,
+        5.960464477539063e-08
+      ]
+    ],
+    "legChains": 9,
+    "mouthHooks": 3
+  }
+}
