@@ -1,5 +1,5 @@
 {
-  "revision": "89386093898bdc5b2c84c8a6136c948ea76b7063",
+  "revision": "0084ae8a7fa12c33484cd9daf902a44850d5a23c",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -24,25 +24,25 @@
       }
     },
     "origins/grave_tithe_runner": {
-      "model": "work/actor-drafts/origins/grave_tithe_runner/textured.glb",
-      "sha256": "eb18d3040b061f2512c92fb3d1d4193cf4bad30e265ddf647bb91fdf1049d280",
-      "bytes": 3901892,
+      "model": "work/actor-drafts/origins/grave_tithe_runner/grave-tithe-runner-authored.glb",
+      "sha256": "def51f8bf58f5bdf3d8369466710a49080c0a05c954d0a8d9f8c064dea18e7ee",
+      "bytes": 4368532,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796948496,
-        "commit": "5b74e5624f208d0d6660700b7867312c26dc2469"
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
       }
     },
     "origins/mire_physicker": {
-      "model": "work/actor-drafts/origins/mire_physicker/textured.glb",
-      "sha256": "5659b0a40974d1a915ef3dd8bfe0af1362ec5f6ed16e8bdc44a850dd6b5fccc2",
-      "bytes": 3894656,
+      "model": "work/actor-drafts/origins/mire_physicker/mire-physicker-authored.glb",
+      "sha256": "70cf3bf1b8c3999e91e3c747f3a8561b7ca76ca556867373233da366ed914bad",
+      "bytes": 4215552,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796948496,
-        "commit": "5b74e5624f208d0d6660700b7867312c26dc2469"
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
       }
     },
     "origins/oathless_scion": {
@@ -1938,14 +1938,14 @@
       }
     },
     "bestiary/choirmaster_without_lungs": {
-      "model": "work/actor-drafts/bestiary/choirmaster_without_lungs/textured.glb",
-      "sha256": "a7ed657fea4793d289bdee2614d9d6d4dd396157db09d353983009f3a298bd21",
-      "bytes": 4542760,
+      "model": "work/actor-drafts/bestiary/choirmaster_without_lungs/choirmaster-without-lungs-authored.glb",
+      "sha256": "cf7ba3488849ef4b281ba86ebceae3e426a975bebe75630e48d0efe8f4a56b9c",
+      "bytes": 3486540,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
       }
     },
     "bestiary/cantor_oss": {
@@ -2580,7 +2580,11 @@
       "sha256": "d23753a041c78dd5111bc621753717ffca2674c84a52e370dadefe52dc039216",
       "bytes": 3608328,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/urn_moth": {
       "model": "work/actor-drafts/bestiary/urn_moth/urn-moth-authored.glb",
@@ -2598,294 +2602,462 @@
       "sha256": "bb41c38e95627c509310c1600bde7b83c134378ca93a92924f569649b7b9a209",
       "bytes": 2993956,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/nave_resonator": {
       "model": "work/actor-drafts/bestiary/nave_resonator/textured.glb",
       "sha256": "86e6c29f33df6f0dfbefd1b1af623c365c1856482cbdd33a02f67f6fb50865ed",
       "bytes": 4566800,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/tooth_rook": {
       "model": "work/actor-drafts/bestiary/tooth_rook/textured.glb",
       "sha256": "24caf175b6ee9ee29cb1d19566f5a30233af6c163709daf92628f0c97ecd42ee",
       "bytes": 5342624,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/heel_crab": {
       "model": "work/actor-drafts/bestiary/heel_crab/textured.glb",
       "sha256": "cf5fc7b83889036495f699131107468d3cd008b64ff9207b67b78c56195687e0",
       "bytes": 3494068,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/marrow_factor": {
       "model": "work/actor-drafts/bestiary/marrow_factor/textured.glb",
       "sha256": "70070caf768fc66275457237cb6a17828e32feef718fe19d8c7b3f142c3e01c5",
       "bytes": 3765868,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/pelvis_paladin": {
       "model": "work/actor-drafts/bestiary/pelvis_paladin/textured.glb",
       "sha256": "4c4e993431912bf60fd7bf00350a522f34470af386b8a6d12f18f9680f99eac5",
       "bytes": 4450660,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/rope_larva": {
       "model": "work/actor-drafts/bestiary/rope_larva/rope-larva-authored.glb",
       "sha256": "2c618e2d85bc7182f67d7af71b86253d9ce0fa7e3c78fe45311688fb343f32d3",
       "bytes": 3590960,
       "view": "render",
-      "webgl": true
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/cracked_acolyte": {
       "model": "work/actor-drafts/bestiary/cracked_acolyte/textured.glb",
       "sha256": "237c31ed09b6d5a82c250a60adaf262dc9226bcd9278ae8f42cc31f2f1d21527",
       "bytes": 3551080,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/echo_sutler": {
       "model": "work/actor-drafts/bestiary/echo_sutler/textured.glb",
       "sha256": "ea7ff148a54f214893c30a42976f87468bc1d91f1f6f86bf58750183750f3e64",
       "bytes": 3207028,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/vesper_engine": {
       "model": "work/actor-drafts/bestiary/vesper_engine/textured.glb",
       "sha256": "2d715fdd85cd92757735feeb78ceaf467e28aa3e47d5cc86f3bfc0704bb0a6a3",
       "bytes": 3882376,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/needle_pilgrim": {
       "model": "work/actor-drafts/bestiary/needle_pilgrim/textured.glb",
       "sha256": "23e1105112b4eac6ef01318955aea4e605fc3eb3508de4377ea4313a9a8e8032",
       "bytes": 5636744,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/compass_slug": {
       "model": "work/actor-drafts/bestiary/compass_slug/compass-slug-authored.glb",
       "sha256": "30c4fc85c1e8ea35b5fc9d379babcc91176f945172c3aba83335467fd9c86063",
       "bytes": 4589520,
       "view": "render",
-      "webgl": true
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/eastward_witness": {
       "model": "work/actor-drafts/bestiary/eastward_witness/textured.glb",
       "sha256": "54f74fbc3643cc17aceaf238ae04b774ea9121045effac2eb57b955cb92afe77",
       "bytes": 4955456,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/latitude_abductor": {
       "model": "work/actor-drafts/bestiary/latitude_abductor/textured.glb",
       "sha256": "28eee632179843012f1beed83545612a384d253c0b59af43ec9f704a99f8a846",
       "bytes": 3539664,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/pearl_lamprey": {
       "model": "work/actor-drafts/bestiary/pearl_lamprey/textured.glb",
       "sha256": "b6f09f213e37a2234248ae83691622319669ecc386d52e167e7edd1fef1880cb",
       "bytes": 4110192,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/keel_crawler": {
       "model": "work/actor-drafts/bestiary/keel_crawler/textured.glb",
       "sha256": "cc146593daa5cef1dcaca9ce1e9299d1a81ca0ac9ae19342d6cc4333e1646784",
       "bytes": 4261284,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/brackish_mimic": {
       "model": "work/actor-drafts/bestiary/brackish_mimic/textured.glb",
       "sha256": "334180f4d127c5bd0fed9feccd7afd83427fa70353caadb4f1173110f74b6265",
       "bytes": 2972228,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/coral_reeve": {
       "model": "work/actor-drafts/bestiary/coral_reeve/textured.glb",
       "sha256": "d140b0474fda9024303fbb17c32dd5b5c27c1325ecd7343a4917cc47bbd75d52",
       "bytes": 5732460,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/sheet_orderly": {
       "model": "work/actor-drafts/bestiary/sheet_orderly/textured.glb",
       "sha256": "ceff61502a5e5dc974e0a2040db8f777e75caa5c9ba5d11ef4e75c4fc354341c",
       "bytes": 3631556,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/wax_nurse": {
       "model": "work/actor-drafts/bestiary/wax_nurse/textured.glb",
       "sha256": "d67832fca9451d089155a0514c2825750615935af30a7cc57a874be0aa8ddc5f",
       "bytes": 4366248,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/curtain_listener": {
       "model": "work/actor-drafts/bestiary/curtain_listener/textured.glb",
       "sha256": "bc530ddacde8b023eafe96c175dc2d7e3333ea30b5d4fe53df5853207fcf3256",
       "bytes": 3924692,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/night_physician": {
       "model": "work/actor-drafts/bestiary/night_physician/textured.glb",
       "sha256": "f3851354c2293fde6e0822e6c68d8bd8b4f24fcb19b9e0447ab6752c642edc8d",
       "bytes": 4639476,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/matron_empty_beds": {
       "model": "work/actor-drafts/bestiary/matron_empty_beds/textured.glb",
       "sha256": "53bba87b3c01b3f631e36afbd629f0b93c1f24483488eda26cf0d3fafa672a63",
       "bytes": 4133468,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/house_that_cares": {
       "model": "work/actor-drafts/bestiary/house_that_cares/textured.glb",
       "sha256": "ee887fe8ba352ee814eda6523351aeda0265d7f244482b362582f0f9412954a4",
       "bytes": 7990788,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/drawerling": {
       "model": "work/actor-drafts/bestiary/drawerling/textured.glb",
       "sha256": "c847af35e079b130dd38b4e832a877c771b009f304f58ee45b05d5978ca24b4d",
       "bytes": 5224756,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/tally_corpse": {
       "model": "work/actor-drafts/bestiary/tally_corpse/tally-corpse-authored.glb",
       "sha256": "2207644e2de5fa932be3fa5060f0e81a1da8301be7f46f5ebfc36ad12711ee3b",
       "bytes": 5104108,
       "view": "render",
-      "webgl": true
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/plumb_line_butcher": {
       "model": "work/actor-drafts/bestiary/plumb_line_butcher/textured.glb",
       "sha256": "e70f31dd99dc983cc59e36d4d8aba2d4aad6a73d5759ee4f0b62d361cfb7b52b",
       "bytes": 2619512,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/folded_registrar": {
       "model": "work/actor-drafts/bestiary/folded_registrar/textured.glb",
       "sha256": "394aa8d9263c2a00d5f9475429f0cffb2355cd51e9e29a13f5f6b72318283ff4",
       "bytes": 5068424,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/master_cubit": {
       "model": "work/actor-drafts/bestiary/master_cubit/textured.glb",
       "sha256": "aaaed430218be65e3f827bd57e59018b4e7bba437193399c426557b913f6e82c",
       "bytes": 4350640,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/warehouse_one_body": {
       "model": "work/actor-drafts/bestiary/warehouse_one_body/textured.glb",
       "sha256": "5214ba2e77024e9d674c45cc962c0975bc1358870657641cd787a6577640ede8",
       "bytes": 3222432,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/gutter_double": {
       "model": "work/actor-drafts/bestiary/gutter_double/textured.glb",
       "sha256": "10b0b1c048b4db0e436694aa6ef8a7a7b39a5ba25c2d904629a629a35becec13",
       "bytes": 4058976,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/puddle_face": {
       "model": "work/actor-drafts/bestiary/puddle_face/textured.glb",
       "sha256": "2dc0c87b0bb62bef2d19be9813af9ae175d67f84d64b8c34881272ca7f44ba4d",
       "bytes": 4307504,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/upstream_widow": {
       "model": "work/actor-drafts/bestiary/upstream_widow/textured.glb",
       "sha256": "853c03e77a102e67b5ee8bad91ce575a97aabfc6ad02e39795640404dd73c0d0",
       "bytes": 4103016,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/culvert_bishop": {
       "model": "work/actor-drafts/bestiary/culvert_bishop/textured.glb",
       "sha256": "4a889918ecc9f3e701cf95c0dd0995ce79d140045f669f5eb792af304a6611e4",
       "bytes": 3986184,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/keeper_beneath_grate": {
       "model": "work/actor-drafts/bestiary/keeper_beneath_grate/textured.glb",
       "sha256": "ee63acfb41f181cc83f38a086ddcec93a73fecaeb2f320f6b298017e8d16e350",
       "bytes": 3973636,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/river_remembers_backward": {
       "model": "work/actor-drafts/bestiary/river_remembers_backward/textured.glb",
       "sha256": "ab00c0056d3a32d8d0d9d9e4dfcf2f60148717d4c890e282fb294d1a75b7e01d",
       "bytes": 3910584,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/wheel_porter": {
       "model": "work/actor-drafts/bestiary/wheel_porter/textured.glb",
       "sha256": "16c935bb077303aaeefacaa5f9ba06fc144c600f10d410324bec143b0940478f",
       "bytes": 4901288,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/wax_driver": {
       "model": "work/actor-drafts/bestiary/wax_driver/textured.glb",
       "sha256": "287f6dd8e033b821331db729fbd5a8a8e67e7cd51050b0cb2aab69911067818b",
       "bytes": 3445688,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/route_surgeon": {
       "model": "work/actor-drafts/bestiary/route_surgeon/textured.glb",
       "sha256": "112f7d4d08962576973660ea42ef22d14eee7047d1ab97624b5a114156cca2ea",
       "bytes": 3000140,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/last_outrider": {
       "model": "work/actor-drafts/bestiary/last_outrider/textured.glb",
       "sha256": "e75ac6fa2867c157046f46f3cc46288f9702ff118b2033da7bbbf2980eb3bc57",
       "bytes": 3831144,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/empty_caravan": {
       "model": "work/actor-drafts/bestiary/empty_caravan/textured.glb",
       "sha256": "0fa508abe1d3f0d553a7fd5f9e7dda5a68c8c5901f4bc588a91ef3d290442b39",
       "bytes": 4491888,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/destination_erased": {
       "model": "work/actor-drafts/bestiary/destination_erased/destination-erased-authored.glb",
       "sha256": "9c9d5c292f46a0fffa919e618aad9346b556adda697d29e22547c180825fc845",
       "bytes": 8123388,
       "view": "render",
-      "webgl": true
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/sleeve_crawler": {
       "model": "work/actor-drafts/bestiary/sleeve_crawler/sleeve-crawler-authored.glb",
@@ -2903,77 +3075,121 @@
       "sha256": "a6a988648bb3f06e2f0e4172f6cb29fa195805051a6edc88d1cfaef4259d7c7e",
       "bytes": 4052464,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/voice_assessor": {
       "model": "work/actor-drafts/bestiary/voice_assessor/textured.glb",
       "sha256": "fddbb47aba77ac9fd073e481d74afd909009664aeb04f3c850e3bb0458ddf102",
       "bytes": 3940624,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/hollow_smelter": {
       "model": "work/actor-drafts/bestiary/hollow_smelter/textured.glb",
       "sha256": "ef14498b53e19bd3e562880a4ffdc6536d78deec552666de9949efa1eae731b6",
       "bytes": 3560040,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/ninth_breath_collector": {
       "model": "work/actor-drafts/bestiary/ninth_breath_collector/textured.glb",
       "sha256": "9ff174db6aeffa3ef25780b6e79511410b75106bc6fde0c247ce73b5d95efd65",
       "bytes": 5464696,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/lung_tax_office": {
       "model": "work/actor-drafts/bestiary/lung_tax_office/textured.glb",
       "sha256": "fa36626ae51535d29b3769e6e25338643fc283f4d4721a9fa8cbb2e5d36e53fb",
       "bytes": 6252160,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/salt_compass": {
       "model": "work/actor-drafts/bestiary/salt_compass/textured.glb",
       "sha256": "582b1cbb1e6ea62d9bc0a9cb381cc75acca9b111b359b93514edd20a7313add9",
       "bytes": 3156984,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/horizon_kneeler": {
       "model": "work/actor-drafts/bestiary/horizon_kneeler/textured.glb",
       "sha256": "846275b2fcb0f4a9f2dac41a53a37134d05afbfcd74e06adf462240ba8309374",
       "bytes": 4907688,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/direction_eater": {
       "model": "work/actor-drafts/bestiary/direction_eater/textured.glb",
       "sha256": "15367d6b92d19645b8e400cbfd455302e7cf1a7f5cefbd99329f78f12c792cce",
       "bytes": 4384912,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/meridian_widow": {
       "model": "work/actor-drafts/bestiary/meridian_widow/textured.glb",
       "sha256": "fc28e6bdfaf73a552c246efd955ceff08d49e8241aa6971338bd274833b251c5",
       "bytes": 2221944,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/eastmost_penitent": {
       "model": "work/actor-drafts/bestiary/eastmost_penitent/textured.glb",
       "sha256": "040a86520473e2fd8c108e09833b7763123cc4508d090886606b2abfa10c2596",
       "bytes": 2831904,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/destination_without_land": {
       "model": "work/actor-drafts/bestiary/destination_without_land/textured.glb",
       "sha256": "1aff60b23e72cd9a6531ca59b897ee7e29fdd8af1080cf42bb4d731acdfe6343",
       "bytes": 4604028,
       "view": "render",
-      "webgl": false
+      "webgl": false,
+      "studio": {
+        "timestamp": 1796952117,
+        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+      }
     },
     "bestiary/root_fingerling": {
       "model": "work/actor-drafts/bestiary/root_fingerling/textured.glb",
