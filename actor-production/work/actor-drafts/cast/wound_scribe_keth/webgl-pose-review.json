@@ -1,0 +1,13 @@
+{
+  "joint": "flap.2",
+  "bones": 27,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2639,
+  "movedVertices": 375,
+  "peakTravelInModelDiagonals": 0.07645261824502876,
+  "changedPixels": 5756,
+  "modelPixels": 71039,
+  "animationClips": 0,
+  "model": "wound-scribe-keth-authored.glb",
+  "sha256": "e9d58cb688acb54b6a710f099641d2f5b52079d4e387f3ad03c81cd4373132b8"
+}

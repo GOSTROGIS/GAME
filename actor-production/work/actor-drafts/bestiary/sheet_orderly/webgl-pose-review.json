@@ -1,0 +1,13 @@
+{
+  "joint": "fore.near.L",
+  "bones": 16,
+  "skinnedMeshes": 83,
+  "sampledVertices": 4805,
+  "movedVertices": 921,
+  "peakTravelInModelDiagonals": 0.02840868596656925,
+  "changedPixels": 3585,
+  "modelPixels": 52069,
+  "animationClips": 0,
+  "model": "sheet-orderly-authored.glb",
+  "sha256": "7ad20fb9d28bf49f6760b46df7d69f3215badcafaa2b9b0d78d07ea749b011d2"
+}

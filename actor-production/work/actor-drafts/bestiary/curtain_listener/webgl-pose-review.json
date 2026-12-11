@@ -1,0 +1,13 @@
+{
+  "joint": "cloth.hem",
+  "bones": 9,
+  "skinnedMeshes": 100,
+  "sampledVertices": 8571,
+  "movedVertices": 940,
+  "peakTravelInModelDiagonals": 0.08936162137287595,
+  "changedPixels": 21123,
+  "modelPixels": 71878,
+  "animationClips": 0,
+  "model": "curtain-listener-authored.glb",
+  "sha256": "01afbf6225634d5b6801842b83451303a459dbef9173872b1f97712a6f2e3cd9"
+}

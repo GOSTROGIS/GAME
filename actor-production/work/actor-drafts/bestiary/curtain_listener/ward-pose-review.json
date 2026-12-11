@@ -1,0 +1,42 @@
+{
+  "side.ear": {
+    "travel": 0.025095118382665507,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 598
+  },
+  "cloth.upper": {
+    "travel": 0.28344792115755496,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6960
+  },
+  "cloth.lower": {
+    "travel": 0.17960945454888588,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6960
+  },
+  "cloth.hem": {
+    "travel": 0.06949746290487303,
+    "stationaryMedian": 5.7793084819200385e-08,
+    "sampledVertices": 6960
+  },
+  "wheel.near.R": {
+    "travel": 0.02166687759718346,
+    "stationaryMedian": 5.7793084819200385e-08,
+    "sampledVertices": 900
+  },
+  "wheel.near.L": {
+    "travel": 0.027999866905574586,
+    "stationaryMedian": 5.7793084819200385e-08,
+    "sampledVertices": 900
+  },
+  "wheel.far.R": {
+    "travel": 0.018048050680614443,
+    "stationaryMedian": 5.7793084819200385e-08,
+    "sampledVertices": 900
+  },
+  "wheel.far.L": {
+    "travel": 0.021666879990374234,
+    "stationaryMedian": 5.7793084819200385e-08,
+    "sampledVertices": 900
+  }
+}

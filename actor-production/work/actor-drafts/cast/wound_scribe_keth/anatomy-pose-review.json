@@ -1,0 +1,82 @@
+{
+  "controls": {
+    "flap.1": {
+      "travel": 0.06788317359552733,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2002
+    },
+    "relief.1": {
+      "travel": 0.017887133512360435,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2002
+    },
+    "flap.2": {
+      "travel": 0.06667174309770928,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2510
+    },
+    "relief.2": {
+      "travel": 0.016898502860920827,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2510
+    },
+    "flap.3": {
+      "travel": 0.06177663666983277,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1883
+    },
+    "relief.3": {
+      "travel": 0.01709575011863169,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1883
+    },
+    "flap.4": {
+      "travel": 0.07025878290640851,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2649
+    },
+    "relief.4": {
+      "travel": 0.017232424605258534,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2649
+    },
+    "crawl.1.joint": {
+      "travel": 0.13648371596904985,
+      "otherControlP90": 0.0,
+      "sampledVertices": 447
+    },
+    "crawl.2.joint": {
+      "travel": 0.056557780635097504,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1814
+    },
+    "crawl.3.joint": {
+      "travel": 0.07736736897642088,
+      "otherControlP90": 0.0,
+      "sampledVertices": 761
+    },
+    "crawl.4.joint": {
+      "travel": 0.14386897539670931,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1910
+    },
+    "tail.joint": {
+      "travel": 0.11184679468763484,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1313
+    },
+    "beak": {
+      "travel": 0.14736233798291337,
+      "otherControlP90": 1.3482796054757342e-08,
+      "sampledVertices": 252
+    },
+    "far.arch": {
+      "travel": 0.1102002502563102,
+      "otherControlP90": 1.3482796054757342e-08,
+      "sampledVertices": 4067
+    }
+  },
+  "openScaffoldRays": 4,
+  "separateHingedMargins": 4,
+  "separateReliefs": 4
+}

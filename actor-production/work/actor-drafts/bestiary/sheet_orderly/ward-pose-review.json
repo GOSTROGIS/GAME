@@ -1,0 +1,77 @@
+{
+  "arm.near.R": {
+    "travel": 0.25324741787605826,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 347
+  },
+  "fore.near.R": {
+    "travel": 0.15367598453006318,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 347
+  },
+  "palm.near.R": {
+    "travel": 0.07607587840756502,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 347
+  },
+  "arm.far.R": {
+    "travel": 0.14797747558780697,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 340
+  },
+  "fore.far.R": {
+    "travel": 0.09226579919291614,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 340
+  },
+  "palm.far.R": {
+    "travel": 0.04545166547468741,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 340
+  },
+  "arm.near.L": {
+    "travel": 0.3575883552661271,
+    "stationaryMedian": 3.10555757841175e-08,
+    "sampledVertices": 340
+  },
+  "fore.near.L": {
+    "travel": 0.1521465970384721,
+    "stationaryMedian": 3.10555757841175e-08,
+    "sampledVertices": 340
+  },
+  "palm.near.L": {
+    "travel": 0.07296643639673926,
+    "stationaryMedian": 3.10555757841175e-08,
+    "sampledVertices": 340
+  },
+  "arm.far.L": {
+    "travel": 0.21391843637425703,
+    "stationaryMedian": 3.10555757841175e-08,
+    "sampledVertices": 356
+  },
+  "fore.far.L": {
+    "travel": 0.12821496827842194,
+    "stationaryMedian": 3.10555757841175e-08,
+    "sampledVertices": 356
+  },
+  "palm.far.L": {
+    "travel": 0.05276972498332311,
+    "stationaryMedian": 3.10555757841175e-08,
+    "sampledVertices": 356
+  },
+  "light.0": {
+    "travel": 0.06446237068740086,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 230
+  },
+  "light.1": {
+    "travel": 0.06281698485517458,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 230
+  },
+  "light.2": {
+    "travel": 0.07134376951681023,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 230
+  }
+}
