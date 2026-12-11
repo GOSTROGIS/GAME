@@ -1,0 +1,15 @@
+{
+  "bestiary/cinder_snout": {
+    "sha256": "a7bb33646af6c0eb95ee25f0a0137265f95da4455a272c37b30b7d8d65e2c192",
+    "portraitSha256": "754e0cd1ecd0484ec57f56681296404f759ffd26e38a86cee89991ecc7d0b05b",
+    "silhouette": "Restores the squat head-forward charge, bristled shoulders, scorched face, true tusks and individual weight-bearing hooves.",
+    "rear": "The rear coat is inferred from the front painting. Individual hair clumps sit on the full back volume; painted banding remains visible in the rear angle.",
+    "views": {
+      "study": "ed24bbbf82fab01ebbccb1a35548117294a68d07d8f88773dfd232c2d8e64bee",
+      "side": "b02cccd82cb3de42afccb8af956c0fdd9898e6ffe24d80b5aed4f092ed80e2ee",
+      "rear": "1ac50231d554ff59c5aca0ea38a0772c4f05441b66a75b1ba41ec0f1c04210e8",
+      "combat": "a5f0261de3dc4ba0dc7449eb2ec4fedd22ca963aee515be479b16f4ffdd5f016"
+    },
+    "sheetSha256": "df6f1b9117ebe17488932dc3e6aeac53c427123871b019323875b46958ebdf14"
+  }
+}

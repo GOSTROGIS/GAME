@@ -6,7 +6,7 @@
     "pointerClaims": 130,
     "exactPayloadsRecovered": 130,
     "unresolved": 0,
-    "expectedBytes": 93102383,
+    "expectedBytes": 103977399,
     "byClass": {
       "bridge_runtime": 96,
       "bridge_seed": 24,
@@ -1074,24 +1074,24 @@
     },
     {
       "path": "site/fight/assets/vesper-cant.glb",
-      "oidSha256": "3cedea4788bb9b6eef5518bf9e9e42eed7ed65a5d584b80b7cda00e66b8efe06",
-      "bytes": 5662628,
+      "oidSha256": "8e6236db3252d363aab5197962a169ff88ecc122163778e78bb5fdb331740753",
+      "bytes": 8891240,
       "assetClass": "infirmary_cast",
       "status": "recovered_exact_payload",
       "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
     },
     {
       "path": "site/infirmary/saints/orrin-wake.glb",
-      "oidSha256": "8d57f3a9d25b92094400afc1f8bce8eb935ff842c647fb2900a34805d5324443",
-      "bytes": 4835952,
+      "oidSha256": "ed47c15636c820174be4b94dddf642232375d8bc9140044bd9a942adcdee654d",
+      "bytes": 8570328,
       "assetClass": "infirmary_cast",
       "status": "recovered_exact_payload",
       "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
     },
     {
       "path": "site/infirmary/saints/sister-sile.glb",
-      "oidSha256": "24bf618b0876657fae9da7dd5819eb53c263386954bb86d2b70d2f72da096fa2",
-      "bytes": 4794136,
+      "oidSha256": "91bd63c3970e460f4e579acf9f3393a643cf4e5ba97873489b345ad7a4c2c7a8",
+      "bytes": 8706164,
       "assetClass": "infirmary_cast",
       "status": "recovered_exact_payload",
       "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."

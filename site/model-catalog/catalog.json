@@ -1,5 +1,5 @@
 {
-  "revision": "d195d670d95bb6fe1e1ab08ae090864db184a06b",
+  "revision": "a571d10618a7e18e09e7d1413bec9dd183037ee8",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3963,442 +3963,442 @@
     },
     "cast/mara_wick": {
       "model": "work/actor-drafts/cast/mara_wick/mara-wick.glb",
-      "sha256": "9f1ec9fbc7836eeeb99b3070998363ffc00c4aeeaa0de84b2cdfa99b0b674526",
-      "bytes": 1336664,
+      "sha256": "4196ec7b33195e8064fc9222bc65bdb21d59ff1d8edbd79655f6183991d49ea2",
+      "bytes": 5822964,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/iolan_reed": {
       "model": "work/actor-drafts/cast/iolan_reed/iolan-reed.glb",
-      "sha256": "20dc6fd4670fffedf0214e8a556f12b56902c54b502f83ad498cdab99b5c0a01",
-      "bytes": 1099840,
+      "sha256": "d72b386aa86754a0224d57e9e9525148904e136611b544b561109d3967823781",
+      "bytes": 5049176,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/ada_quill": {
       "model": "work/actor-drafts/cast/ada_quill/ada-quill.glb",
-      "sha256": "3a0dfec4f9d7768915c9ee4331198e5e5f4e4035a99469d32f4946de90909bb0",
-      "bytes": 1128748,
+      "sha256": "a27ed6ae1e8e2eb0bd36e6caeb2cb5aab6fcc85631f325d68ef9f9539f51e83e",
+      "bytes": 5757024,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/nerin_veil": {
       "model": "work/actor-drafts/cast/nerin_veil/nerin-veil.glb",
-      "sha256": "470910d55750c9877ebc4cea79a5e99ff1dcaa62ae83a20153eb3b88eac2994c",
-      "bytes": 1094600,
+      "sha256": "4c9ee78d8356f4179aa98cc8a524b3117f05428bb3ef10a928a8b2ccea7d7f27",
+      "bytes": 5663088,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/elian_toll": {
       "model": "work/actor-drafts/cast/elian_toll/elian-toll.glb",
-      "sha256": "b57a808d671ddcf35b002328528f0d57ac9fc5c11a7a807a0c15b8a4541db5c8",
-      "bytes": 1100588,
+      "sha256": "cc477a890f47845d42d391bf9493f68931f98992f707394031e5897f44d8d2ca",
+      "bytes": 5016296,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/mother_tallow": {
       "model": "work/actor-drafts/cast/mother_tallow/mother-tallow.glb",
-      "sha256": "8d21a4992106bea7b71b7f5ab9870aa565e4a98c090252e21bfdd9d8a487d517",
-      "bytes": 1046052,
+      "sha256": "f39f25c53621352bbe8ae9e08fc8573281d0eb3423ba69dca234ef5fa6f14d7b",
+      "bytes": 4978332,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/cera_loom": {
       "model": "work/actor-drafts/cast/cera_loom/cera-loom.glb",
-      "sha256": "28076acb7a085ceb9caa8ff70481aa985a22002bef77ae30a9a62ac64a58d80d",
-      "bytes": 1262904,
+      "sha256": "88d10b06239abdb92e82f2e5112a1b209aad0801d3ce9c7cd45d7efbcf00cab7",
+      "bytes": 5001568,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/tomas_vane": {
       "model": "work/actor-drafts/cast/tomas_vane/tomas-vane.glb",
-      "sha256": "d4286a2b25faae4799cebd1b0437f35822988337406fbee0a25c6bbee8865c4f",
-      "bytes": 1147656,
+      "sha256": "891c66f117e49fbd7719ad4149a3df571416883a1bca486d74b9e673633df72d",
+      "bytes": 5840544,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/iria_lens": {
       "model": "work/actor-drafts/cast/iria_lens/iria-lens.glb",
-      "sha256": "9c65802a2a7f76c4f02a778cdc48253805fc671856141c14e1b9c0ad9ef16ea8",
-      "bytes": 1124048,
+      "sha256": "36342c0e993362a7014bf88898620c5fee8ae74c5abeeb80d7316538d6229423",
+      "bytes": 5244844,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/dane_crook": {
       "model": "work/actor-drafts/cast/dane_crook/dane-crook.glb",
-      "sha256": "fef5648b186cbff75b26a6e81fc9f967f00d06acdcde54feed241d615fc46797",
-      "bytes": 1026664,
+      "sha256": "7027a4b2a6ecc0edab915fb994a494faecc6b44292ffb25b7e4840adf588941f",
+      "bytes": 4996984,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/edda_key": {
       "model": "work/actor-drafts/cast/edda_key/edda-key.glb",
-      "sha256": "04abeac1766c8f4e71747d06b40db496e5614cfa3d18a50b1dbfbdb29d2b0ab3",
-      "bytes": 1200420,
+      "sha256": "7da0c0194629c19d562fe05b98838437cb36585039714a75c52c25671836ea51",
+      "bytes": 5279204,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/aurel_seam": {
       "model": "work/actor-drafts/cast/aurel_seam/aurel-seam.glb",
-      "sha256": "0e6cef2b7eb0405a3b372ba7b2c0e0a8133a5442b24accecdbc81be5591338ef",
-      "bytes": 1072944,
+      "sha256": "9ca6665fd9d359f4b38d4d9712d21559f56c05eeec25a74621927ab41d12eb3d",
+      "bytes": 5172980,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/pella_salt": {
       "model": "work/actor-drafts/cast/pella_salt/pella-salt.glb",
-      "sha256": "c16b21f170e44277bfc12d4ee66149fdcde38b2948fbcfabfd9cb5bc1b05d0af",
-      "bytes": 1145608,
+      "sha256": "816dc73def9a98c4df9dd9c96ffee4366058eda30852e61d1b506287bd8d5708",
+      "bytes": 5442524,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/cyr_dial": {
       "model": "work/actor-drafts/cast/cyr_dial/cyr-dial.glb",
-      "sha256": "5a8ab7d7fe3d42d52bfd8c46541b4cfb34816b57a158c735be6722d3b9ccc5cc",
-      "bytes": 1073920,
+      "sha256": "6f106ae72edb25551499bbe1aef9912be2f5dd2fdcb04ca81ae9e98c081f1bff",
+      "bytes": 5156176,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/linn_spoke": {
       "model": "work/actor-drafts/cast/linn_spoke/linn-spoke.glb",
-      "sha256": "4ce5b9c3e0902408f436140a92084dd9fa9e46748552cb5cec3d169ae0f68bb0",
-      "bytes": 1157052,
+      "sha256": "0472092d4749b655dded534bec967c5965deff841e549f7d72ac2e3fc9b5a4cf",
+      "bytes": 6355864,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/orel_thorn": {
       "model": "work/actor-drafts/cast/orel_thorn/orel-thorn.glb",
-      "sha256": "ca63864ec8169416f6429f5049b2d7851381abc13d4421be2eea45b9182b0867",
-      "bytes": 1097932,
+      "sha256": "1d3191bd4d3e3f15d95757a5ae2ef7a183d7b16950d75c95e8bc5cf7b379e331",
+      "bytes": 5418912,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/ansa_fan": {
       "model": "work/actor-drafts/cast/ansa_fan/ansa-fan.glb",
-      "sha256": "fe6291f61798ddeb27799df60d69bed93e5d5eb3c03512e390b957acda027d3a",
-      "bytes": 1146132,
+      "sha256": "9b6959e1b0b41038a76e7c1d6adcc4f7a89d7d55d473f762658e7ed36934ddc5",
+      "bytes": 5164360,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/pall_courser": {
       "model": "work/actor-drafts/bestiary/pall_courser/pall-courser.glb",
-      "sha256": "d6968c55db48ff4cba1d72f5060cfad937bddc3d54e3fab2d412d26088741c5a",
-      "bytes": 709688,
+      "sha256": "262796f0f4b476cfca500da6ee98c683073ec7d6948a9237d2e4d5930d0f197b",
+      "bytes": 3632288,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/vigil_stag": {
       "model": "work/actor-drafts/bestiary/vigil_stag/vigil-stag.glb",
-      "sha256": "ca8b0bafe5d9c1d29a4a2ac963313053d2f82828c23abcc961ddffaa6ca6de07",
-      "bytes": 784524,
+      "sha256": "9b044ea2985479a21621a648ff3ad20a238e4295a286558c895705100e8f00b4",
+      "bytes": 3965228,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/linen_moth": {
       "model": "work/actor-drafts/bestiary/linen_moth/linen-moth.glb",
-      "sha256": "11d319bf1f5f65c0e067908682223371697586cf4797b63766c87e05e2151c31",
-      "bytes": 724332,
+      "sha256": "8b49fd1703ed6693cc28c37f34c60c2e74bf284feea4f629deab893203b7d008",
+      "bytes": 2260204,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/basin_skate": {
       "model": "work/actor-drafts/bestiary/basin_skate/basin-skate.glb",
-      "sha256": "900f0bbeebbbb7869ae8906a4ae544cc06109317a80da848d0b0dce79dfd13b2",
-      "bytes": 330720,
+      "sha256": "6af12d165c7e9589e375eeb650e7a75f06ef54f01f059bde1b560eb717c83f6b",
+      "bytes": 1603544,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/votive_hound": {
       "model": "work/actor-drafts/bestiary/votive_hound/votive-hound.glb",
-      "sha256": "85c2c41e11cb82de460228ebaa48095890200314eb9b89b8b70e44f1d57e7d2d",
-      "bytes": 820068,
+      "sha256": "42ceaa6cb7a6eddb51b6758a57615e5fdb56b89494bdf4e1cf2de8632c608f04",
+      "bytes": 2955404,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/reliquary_beetle": {
       "model": "work/actor-drafts/bestiary/reliquary_beetle/reliquary-beetle.glb",
-      "sha256": "2b1b863fdbb291d4bccbb55a9983db8b686c80f8eb9877878e9bc07e79b8aafd",
-      "bytes": 480640,
+      "sha256": "9542716e6b9814c948d38b71ad5f77f86310879fc45e70f15d74bff0c7e715e9",
+      "bytes": 2029796,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/mercy_heron": {
       "model": "work/actor-drafts/bestiary/mercy_heron/mercy-heron.glb",
-      "sha256": "253941ae692b815a69170a10ccad7e60ea765496fd13e911706257fdf08500d4",
-      "bytes": 543176,
+      "sha256": "dc0a0c588372e4f2e5a1163ccb653ebffae36433f56a295ca124bf9800b0ce7d",
+      "bytes": 2921276,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/chalice_adder": {
       "model": "work/actor-drafts/bestiary/chalice_adder/chalice-adder.glb",
-      "sha256": "65895809dda300214c4d3f2bd0b1d3b0b1e226fca6dd5dc86c66937e388d2700",
-      "bytes": 370312,
+      "sha256": "5f09953d7fb533623e59446445f76c1d6d0d25a4b23dcc43fb61e3c393110236",
+      "bytes": 1672712,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/winding_hare": {
       "model": "work/actor-drafts/bestiary/winding_hare/winding-hare.glb",
-      "sha256": "52578a979e299b19a202027b27121138577e7d92786849decf8fa92264d226d2",
-      "bytes": 654340,
+      "sha256": "d3758db4faf32418e72a1f418445bb1d179922e739bacf4463710870cc944575",
+      "bytes": 2320616,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/paten_tortoise": {
       "model": "work/actor-drafts/bestiary/paten_tortoise/paten-tortoise.glb",
-      "sha256": "9270bebabb2a8ae88980c7df1588b70b7ff5b870fb1688e3c5e77601b80ad596",
-      "bytes": 892472,
+      "sha256": "d15802a8f45f1b048e632f7021b21901a2e086a13fae728d465a5f3f0ed9993e",
+      "bytes": 1988312,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/censer_bat": {
       "model": "work/actor-drafts/bestiary/censer_bat/censer-bat.glb",
-      "sha256": "9da5946bde2a3bea108b1223a612aa11f51c6049fff5ae501d3e72fac7120bcd",
-      "bytes": 661892,
+      "sha256": "9ed92d96a69c3650a01a09e3cdd273be2eb3063a24bb6fe2c4a803e47bef5b36",
+      "bytes": 1806112,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/gilt_lamprey": {
       "model": "work/actor-drafts/bestiary/gilt_lamprey/gilt-lamprey.glb",
-      "sha256": "81aae7e490e0c05420b87ef6618495880c75c61dc36e50e0161527e7b4bdd430",
-      "bytes": 512608,
+      "sha256": "6073a31573eea74c4c1e733dd76223ee4d8d0f6fb118ffe5c5242e215e3576d7",
+      "bytes": 1944620,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/processional_ram": {
       "model": "work/actor-drafts/bestiary/processional_ram/processional-ram.glb",
-      "sha256": "d38af111c93161263d0b9fe4185da0f0578e93cdfb76a865d34271d08b1699d8",
-      "bytes": 738124,
+      "sha256": "b918fe75edce560446ba87503a5bf2782b66dc271f537a8d45d0f33b9ffaecda",
+      "bytes": 3600796,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/lacquer_centipede": {
       "model": "work/actor-drafts/bestiary/lacquer_centipede/lacquer-centipede.glb",
-      "sha256": "c47da1bb0955dbbbefcb32ed322c0fecaa2b007db240cdbec926af9ceebdc2ec",
-      "bytes": 1176036,
+      "sha256": "faf013589f9c0559bd2bd971e04ea82e4bad83f14732a62956b58dce1bd50491",
+      "bytes": 3307052,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/cradle_spider": {
       "model": "work/actor-drafts/bestiary/cradle_spider/cradle-spider.glb",
-      "sha256": "938ef63067eb5a9c1db0f11f4d9e385605c02b0420599e79cb78f34a7e792aa3",
-      "bytes": 651224,
+      "sha256": "aa2a686d06d39ea9ccdba05fe957ce356efa9bb5b05be76cb4d290dcdbc340a9",
+      "bytes": 1895008,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/pearl_nautilus": {
       "model": "work/actor-drafts/bestiary/pearl_nautilus/pearl-nautilus.glb",
-      "sha256": "a9063925d7f18f72641f48aad75a9c513468378aedd92b52e58eba513dd3b705",
-      "bytes": 520292,
+      "sha256": "a31033b25c8ffec1b0f0e71dbddcd5de2347c6787460a11c5fc7a3cc016e153a",
+      "bytes": 2568092,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/testament_crane": {
       "model": "work/actor-drafts/bestiary/testament_crane/testament-crane.glb",
-      "sha256": "f7ac9448202fb0193b12f56e99f81897b613619819dd5be9d39423d9b426c2cd",
-      "bytes": 565404,
+      "sha256": "8b96393951c9f6cf6d5b6f50da6817ad74d82180d1ba998a6bec57bfa49f1a49",
+      "bytes": 2905352,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/wick_fox": {
       "model": "work/actor-drafts/bestiary/wick_fox/wick-fox.glb",
-      "sha256": "6a25e7892d16300a75c965c1a61d20ad0c1a26ff60995dac0b35f7a57e62c179",
-      "bytes": 801888,
+      "sha256": "4ca4eeb7a142c6d4f33320616ab30ca4a801bd9182faa0b0b790923e5f1bc45e",
+      "bytes": 2958028,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/suture_scorpion": {
       "model": "work/actor-drafts/bestiary/suture_scorpion/suture-scorpion.glb",
-      "sha256": "ca43e4c31f75225062b561d9e7531bfe1fd94f7d82a52a25fcf7173d717d9512",
-      "bytes": 464148,
+      "sha256": "cd2d6413f2528c6011cb071c397cde3ea7a91e1e6e7540c87947f7eb3b9fb751",
+      "bytes": 2698004,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "bestiary/shrine_bison": {
       "model": "work/actor-drafts/bestiary/shrine_bison/shrine-bison.glb",
-      "sha256": "ede86f1886ffcb179a2d6f61708f2f997489b533b87efc3bb8b729404853f628",
-      "bytes": 859276,
+      "sha256": "350dc213e75db8eaf7cc7675b67ec9f42280a51db0e9783d1768e298b46df415",
+      "bytes": 4607048,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796994911,
-        "commit": "4c6c546c7930eb5a88ba29f559364de48235f265"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/vesper_cant": {
       "model": "work/actor-drafts/cast/vesper_cant/vesper-cant.glb",
-      "sha256": "3cedea4788bb9b6eef5518bf9e9e42eed7ed65a5d584b80b7cda00e66b8efe06",
-      "bytes": 5662628,
+      "sha256": "8e6236db3252d363aab5197962a169ff88ecc122163778e78bb5fdb331740753",
+      "bytes": 8891240,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796993595,
-        "commit": "7139eb2906ff3948ab97c7eb6635fa3d15e6d035"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/sister_sile": {
       "model": "work/actor-drafts/cast/sister_sile/sister-sile.glb",
-      "sha256": "24bf618b0876657fae9da7dd5819eb53c263386954bb86d2b70d2f72da096fa2",
-      "bytes": 4794136,
+      "sha256": "91bd63c3970e460f4e579acf9f3393a643cf4e5ba97873489b345ad7a4c2c7a8",
+      "bytes": 8706164,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796993595,
-        "commit": "7139eb2906ff3948ab97c7eb6635fa3d15e6d035"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/orrin_wake": {
       "model": "work/actor-drafts/cast/orrin_wake/orrin-wake.glb",
-      "sha256": "8d57f3a9d25b92094400afc1f8bce8eb935ff842c647fb2900a34805d5324443",
-      "bytes": 4835952,
+      "sha256": "ed47c15636c820174be4b94dddf642232375d8bc9140044bd9a942adcdee654d",
+      "bytes": 8570328,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796993595,
-        "commit": "7139eb2906ff3948ab97c7eb6635fa3d15e6d035"
+        "timestamp": 1797001478,
+        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
       }
     },
     "cast/alma_tern": {

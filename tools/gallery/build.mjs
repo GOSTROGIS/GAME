@@ -1,3 +1,4 @@
+import {marchModelCaption,verifyMarchReviewImages} from './march-model-review.mjs';
 import {after,marchCast,marchPeople,marchEnemies,marchMutants,marchArt,marchPath,marchGroup,publishMarch} from './march-roster.mjs';
 import {processionCast,saintBeasts,saintIds,saintBeastLink} from './procession.mjs';
 import {publishFight} from './fight.mjs';
@@ -26,6 +27,7 @@ const creatureArt = byId(art.individualBestiaryForms);
 const familyArt = byId(art.bestiaryFamilies);
 const families = byId(ENEMY_FAMILIES);
 const modelCatalog = await loadModelCatalog(root);
+await verifyMarchReviewImages(root);
 const riggedCast = [...CHARACTERS, ...EXPANSION_CHARACTERS.filter(x => !CHARACTERS.some(y => y.id === x.id))];
 const cast = [...riggedCast,...wardCast,...processionCast,...marchCast];
 if(new Set(cast.map(c=>c.id)).size!==cast.length)throw Error("Duplicate character");
@@ -64,7 +66,7 @@ function actorComparison(key, name, concept, label) {
   if (!concept || modelCatalog.actors[key]?.view !== 'render') throw Error('Missing concept or Blender render for '+key);
   const render = link('models/front/'+key.replace('/','-')+'.webp');
   const panel = (src, caption) => `<figure><figcaption>${e(caption)}</figcaption><img src="${e(src)}" alt="${e(name+' — '+caption)}" width="480" height="480" loading="lazy"></figure>`;
-  const pair = `<div class="actor-comparison">${panel(concept,label)}${panel(render,'Blender front view')}</div>`;
+  const pair = `<div class="actor-comparison">${panel(concept,label)}${panel(render,marchModelCaption(key,modelCatalog.actors[key]) || 'Blender front view')}</div>`;
   comparisons.set(key,pair);
   return pair;
 }
