@@ -1,0 +1,13 @@
+{
+  "joint": "flank.4",
+  "bones": 48,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3864,
+  "movedVertices": 386,
+  "peakTravelInModelDiagonals": 0.03546614977366997,
+  "changedPixels": 9823,
+  "modelPixels": 34495,
+  "animationClips": 0,
+  "model": "hymn-eel-authored.glb",
+  "sha256": "8bd76fb663a91251078d39db33b534d2553b23bfaf642a659a6d8e6a04ce7286"
+}

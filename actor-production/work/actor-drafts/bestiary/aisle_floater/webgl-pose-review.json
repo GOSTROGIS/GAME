@@ -1,0 +1,13 @@
+{
+  "joint": "pew.0",
+  "bones": 44,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3000,
+  "movedVertices": 217,
+  "peakTravelInModelDiagonals": 0.016367026617390062,
+  "changedPixels": 11831,
+  "modelPixels": 52366,
+  "animationClips": 0,
+  "model": "aisle-floater-authored.glb",
+  "sha256": "7367a3c466700a97bad4695fed91b7fdd4e331aa4d925f768b7f4efa72a2567c"
+}

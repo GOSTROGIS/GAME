@@ -79,6 +79,7 @@ class Ward:
             bpy.context.view_layer.update();dg=bpy.context.evaluated_depsgraph_get();return np.vstack([self.coords(o.evaluated_get(dg)) for o in objs])
         rest=positions();h=np.ptp(rest[:,2]);report={}
         for joint,target,still,axis in tests:
+            assert (labels==target).any() and (labels==still).any(),(joint,'missing independently weighted geometry',target,still)
             p=rig.pose.bones[joint];p.rotation_mode='XYZ';p.rotation_euler[axis]=.39
             dist=np.linalg.norm(positions()-rest,axis=1)/h;travel=float(np.quantile(dist[labels==target],.85));drift=float(np.median(dist[labels==still]))
             assert travel>.002 and drift<.002,(joint,travel,drift)

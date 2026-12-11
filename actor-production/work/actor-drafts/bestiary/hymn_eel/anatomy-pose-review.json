@@ -1,0 +1,191 @@
+{
+  "independentControls": {
+    "flank.0": {
+      "travel": 0.03964115611399721,
+      "otherControlP90": 0.0,
+      "sampledVertices": 476
+    },
+    "flank.1": {
+      "travel": 0.04509909930947029,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2004
+    },
+    "flank.2": {
+      "travel": 0.04722256670313574,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2888
+    },
+    "flank.3": {
+      "travel": 0.05344609154618331,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2832
+    },
+    "flank.4": {
+      "travel": 0.0521152864707774,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2832
+    },
+    "flank.5": {
+      "travel": 0.04518403523006398,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2832
+    },
+    "flank.6": {
+      "travel": 0.05174311474217776,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2944
+    },
+    "flank.7": {
+      "travel": 0.030387505031937146,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3000
+    },
+    "flank.8": {
+      "travel": 0.0727896456382903,
+      "otherControlP90": 0.0,
+      "sampledVertices": 532
+    },
+    "note": {
+      "travel": 0.3939338982882396,
+      "otherControlP90": 0.0,
+      "sampledVertices": 12663
+    },
+    "arm.0.0": {
+      "travel": 0.13891673093470405,
+      "otherControlP90": 0.0,
+      "sampledVertices": 396
+    },
+    "arm.0.1": {
+      "travel": 0.08570965108624115,
+      "otherControlP90": 0.0,
+      "sampledVertices": 396
+    },
+    "arm.0.2": {
+      "travel": 0.020861497856115983,
+      "otherControlP90": 0.0,
+      "sampledVertices": 396
+    },
+    "talon.0.0": {
+      "travel": 0.03633525408518316,
+      "otherControlP90": 0.0,
+      "sampledVertices": 336
+    },
+    "talon.0.1": {
+      "travel": 0.027651176344436267,
+      "otherControlP90": 0.0,
+      "sampledVertices": 336
+    },
+    "talon.0.2": {
+      "travel": 0.03034603062489699,
+      "otherControlP90": 0.0,
+      "sampledVertices": 336
+    },
+    "talon.0.3": {
+      "travel": 0.04180149692867403,
+      "otherControlP90": 0.0,
+      "sampledVertices": 336
+    },
+    "arm.1.0": {
+      "travel": 0.159452833952677,
+      "otherControlP90": 0.0,
+      "sampledVertices": 396
+    },
+    "arm.1.1": {
+      "travel": 0.09397568275207785,
+      "otherControlP90": 0.0,
+      "sampledVertices": 396
+    },
+    "arm.1.2": {
+      "travel": 0.026593541557663393,
+      "otherControlP90": 0.0,
+      "sampledVertices": 396
+    },
+    "talon.1.0": {
+      "travel": 0.03633510080282662,
+      "otherControlP90": 0.0,
+      "sampledVertices": 336
+    },
+    "talon.1.1": {
+      "travel": 0.027651126436545943,
+      "otherControlP90": 0.0,
+      "sampledVertices": 336
+    },
+    "talon.1.2": {
+      "travel": 0.030345987988824805,
+      "otherControlP90": 0.0,
+      "sampledVertices": 336
+    },
+    "talon.1.3": {
+      "travel": 0.04180145640771112,
+      "otherControlP90": 0.0,
+      "sampledVertices": 336
+    },
+    "veil.0.0": {
+      "travel": 0.13245561477957074,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.1.0": {
+      "travel": 0.16462951545975768,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.2.0": {
+      "travel": 0.14996220017243742,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.3.0": {
+      "travel": 0.11992064361004745,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.4.0": {
+      "travel": 0.20142891416266545,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.5.0": {
+      "travel": 0.13629705967061595,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.6.0": {
+      "travel": 0.16097390621714983,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.7.0": {
+      "travel": 0.17829060967319585,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.8.0": {
+      "travel": 0.16505610019320568,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "veil.9.0": {
+      "travel": 0.10125639303392515,
+      "otherControlP90": 0.0,
+      "sampledVertices": 105
+    },
+    "mask": {
+      "travel": 0.03885996692046138,
+      "otherControlP90": 0.0,
+      "sampledVertices": 880
+    },
+    "halo": {
+      "travel": 0.041091589946681016,
+      "otherControlP90": 0.0,
+      "sampledVertices": 35856
+    }
+  },
+  "emptyRibRays": 98,
+  "mechanics": {
+    "swimmingSections": 9,
+    "flankToothRows": 3,
+    "continuousPressureRibbon": 1,
+    "veilTrains": 10
+  }
+}
