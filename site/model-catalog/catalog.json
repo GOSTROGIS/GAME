@@ -1,5 +1,5 @@
 {
-  "revision": "4bf809d68aba95aa58561130cd230cd97e01056e",
+  "revision": "2398ed229ac0c43937afa36dab4d43a81d056383",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -2356,25 +2356,25 @@
       }
     },
     "bestiary/aisle_floater": {
-      "model": "work/actor-drafts/bestiary/aisle_floater/textured.glb",
-      "sha256": "4d7f97e73df018d5979692fe5870ac333f2f364c9f4ecfb7305631ff69c61338",
-      "bytes": 3521456,
+      "model": "work/actor-drafts/bestiary/aisle_floater/aisle-floater-authored.glb",
+      "sha256": "7367a3c466700a97bad4695fed91b7fdd4e331aa4d925f768b7f4efa72a2567c",
+      "bytes": 7013328,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796959161,
+        "commit": "2398ed229ac0c43937afa36dab4d43a81d056383"
       }
     },
     "bestiary/hymn_eel": {
-      "model": "work/actor-drafts/bestiary/hymn_eel/textured.glb",
-      "sha256": "6cb5a38c386ace3b97c2912eafdfbd57cc1068b1097390989bd5a7f6feab4f07",
-      "bytes": 3746996,
+      "model": "work/actor-drafts/bestiary/hymn_eel/hymn-eel-authored.glb",
+      "sha256": "8bd76fb663a91251078d39db33b534d2553b23bfaf642a659a6d8e6a04ce7286",
+      "bytes": 8092684,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796959161,
+        "commit": "2398ed229ac0c43937afa36dab4d43a81d056383"
       }
     },
     "bestiary/tide_sacristan": {
