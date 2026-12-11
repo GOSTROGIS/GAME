@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { assertSelfContainedGlb } from '../apps/client/src/world/AssetResidencyManager.ts';
 
@@ -21,37 +22,74 @@ export async function showModel(stage, asset, signal) {
       for (const v of Object.values(m)) if (v?.isTexture) textures.add(v);
     }
   });
-  let renderer,controls,observer;
+  let renderer,controls,observer,reflections;
   const dispose=()=>{
     observer?.disconnect(); controls?.dispose();
     for(const t of textures){t.dispose();t.source?.data?.close?.();}
     for(const m of materials)m.dispose();
     for(const g of geometries)g.dispose();
+    reflections?.dispose();
     if(renderer){renderer.dispose();renderer.forceContextLoss();renderer.domElement.remove();}
   };
   if(signal.aborted){dispose();signal.throwIfAborted();}
   signal.addEventListener('abort',dispose,{once:true});
   try {
-    renderer=new THREE.WebGLRenderer({antialias:true,alpha:false});
+    renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
     renderer.setPixelRatio(Math.min(devicePixelRatio,2));
     renderer.toneMapping=THREE.ACESFilmicToneMapping;
     stage.append(renderer.domElement);
     const scene=new THREE.Scene();
-    scene.background=new THREE.Color(0x29292c);
-    const bounds=new THREE.Box3().setFromObject(model,true);
+    const studio=new RoomEnvironment();
+    const generator=new THREE.PMREMGenerator(renderer);
+    try {
+      reflections=generator.fromScene(studio,.035);
+      scene.environment=reflections.texture;
+      scene.environmentIntensity=.39;
+    } finally {studio.dispose();generator.dispose();}
+    const bounds=new THREE.Box3();
+    model.updateMatrixWorld(true);
+    model.traverseVisible(o=>{
+      if(!o.isMesh)return;
+      const source=o.isSkinnedMesh?o:o.geometry;
+      if(!source.boundingBox)source.computeBoundingBox();
+      bounds.union(source.boundingBox.clone().applyMatrix4(o.matrixWorld));
+    });
     const center=bounds.getCenter(new THREE.Vector3());
     const span=bounds.getSize(new THREE.Vector3()).length()||1;
     const camera=new THREE.PerspectiveCamera(32,1,span*.008,span*30);
-    camera.position.copy(center).add(new THREE.Vector3(.24,.17,1).normalize().multiplyScalar(span*1.85));
-    scene.add(model,new THREE.HemisphereLight(0xfff4de,0x83818b,2));
-    const light=new THREE.DirectionalLight(0xffe7bc,2.8);
-    light.position.set(-2,3,4);scene.add(light);
+    const startDirection=new THREE.Vector3(.24,.13,1).normalize();
+    camera.position.copy(center).addScaledVector(startDirection,span*1.6);
+    camera.lookAt(center);
+    const horizontal=new THREE.Vector3(1,0,0).applyQuaternion(camera.quaternion);
+    const vertical=new THREE.Vector3(0,1,0).applyQuaternion(camera.quaternion);
+    const corners=[];
+    for(const x of [bounds.min.x,bounds.max.x])
+      for(const y of [bounds.min.y,bounds.max.y])
+        for(const z of [bounds.min.z,bounds.max.z])corners.push(new THREE.Vector3(x,y,z).sub(center));
+    scene.add(model,new THREE.HemisphereLight(0xe0ebff,0x51443a,.62));
+    const softbox=(color,intensity,x,y,z)=>{
+      const light=new THREE.DirectionalLight(color,intensity);
+      light.position.set(x,y,z);scene.add(light);
+    };
+    softbox(0xffdfb7,2.7,-2,3,4);
+    softbox(0xa6caed,1.8,3,2,-2);
+    softbox(0xeab291,.65,-2,.2,-3);
     controls=new OrbitControls(camera,renderer.domElement);
-    controls.target.copy(center);controls.enablePan=false;controls.minDistance=span*.35;controls.maxDistance=span*5;
+    controls.target.copy(center);controls.enablePan=false;controls.minDistance=span*.35;controls.maxDistance=span*10;
     const draw=()=>renderer.render(scene,camera);
+    let lastFit;
     const resize=()=>{
       const width=stage.clientWidth,height=stage.clientHeight;
-      renderer.setSize(width,height,false);camera.aspect=width/Math.max(1,height);camera.updateProjectionMatrix();draw();
+      if(!width || !height)return;
+      renderer.setSize(width,height,false);camera.aspect=width/height;
+      const tan=Math.tan(THREE.MathUtils.degToRad(camera.fov*.5));
+      const fit=Math.max(...corners.map(p=>p.dot(startDirection)+1.12*Math.max(
+        Math.abs(p.dot(horizontal))/(tan*camera.aspect),Math.abs(p.dot(vertical))/tan)));
+      if(lastFit)camera.position.sub(center).multiplyScalar(fit/lastFit).add(center);
+      else camera.position.copy(center).addScaledVector(startDirection,fit);
+      lastFit=fit;
+      controls.position0.copy(center).addScaledVector(startDirection,fit);
+      camera.updateProjectionMatrix();controls.update();draw();
     };
     controls.addEventListener('change',draw);controls.update();controls.saveState();
     observer=new ResizeObserver(resize);observer.observe(stage);resize();

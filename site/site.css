@@ -9,3 +9,4 @@
 .actor-comparison figure img { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:contain; box-shadow:none; }
 .actor-comparison figure figcaption { position:static; color:#e8e1d2; background:#242629; padding:.4rem .55rem; font-size:.78rem; }
 @media(min-width:850px){.profile:has(.actor-comparison){grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);}}
+.model-stage { background:radial-gradient(ellipse at 44% 42%,#252a2b 0%,#141919 52%,#090d0e 100%); }
