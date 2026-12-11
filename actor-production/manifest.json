@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 15898,
-   "sha256": "72925938afa605cfdd9eed0316da6cf50f4567446ea7f27ed85dd33cea685ae0"
+   "bytes": 15899,
+   "sha256": "b0a1239fb4e1a8533ad06d80c85ceb5b9212da71655aacdd6fca02b9206b60c5"
   },
   "outputs/anchored-quarantine-movement.png": {
    "bytes": 250873,
@@ -490,6 +490,10 @@
    "bytes": 8795064,
    "sha256": "a79940855bf9b661ca25f03e395453f8b456e9f74f069d1c630309cc7e450434"
   },
+  "outputs/studio-creature-comparison.jpg": {
+   "bytes": 182231,
+   "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
+  },
   "outputs/tally-corpse-pose.png": {
    "bytes": 119530,
    "sha256": "21aa67343eb57673fc6785c263f46b7df7c127f529759acc63947a4b7bdf097c"
@@ -503,12 +507,12 @@
    "sha256": "f46c2ca3a7c6a300ec206cc59dd88a113f1f74d26824ba4c56cd080f99c8f532"
   },
   "outputs/urn-moth-pose.png": {
-   "bytes": 106278,
-   "sha256": "42b50b895c683a50aa9d658f13a89e2da0c7e2152da63d6757044c22d9fc4860"
+   "bytes": 91009,
+   "sha256": "348d89fff162f818ecbd3e65f988651664e4d74dbb26d75f71ef43873838316a"
   },
   "outputs/urn-moth-rig.glb": {
-   "bytes": 5236512,
-   "sha256": "bb668a6bf07e869cb48bf2c79201acc8a4bac17512a9b39dbc47b0cea166501e"
+   "bytes": 6113108,
+   "sha256": "f08c60c8d255e3ba47361c331dd27f2b2d25e5ee356d4100a1235e91765e62bc"
   },
   "outputs/urn-whisper-pose.png": {
    "bytes": 79102,
@@ -943,24 +947,28 @@
    "sha256": "4314ea15a2190954c19c1a9741c7bdb32994b084644e03e54acf40e5292217f8"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/combat.png": {
-   "bytes": 236437,
-   "sha256": "76d531e4bc9fab9c0e8c72b08360dbbe8fa151f7df60c08daeafa88277aeabd4"
+   "bytes": 249516,
+   "sha256": "4bfa289b8ac52d98d7a994d435b31f740371b53d33d9d42fd3ee9ceb20e5008f"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/front.png": {
-   "bytes": 239740,
-   "sha256": "3e226184418ce6c7912ac54432eb112eca48c06afdb8b7011812c7fabf44d269"
+   "bytes": 241017,
+   "sha256": "5f1fe72eb2430dc412e019a127748e879155238274199bb4c4e5f6a24e32b3c5"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/rear.png": {
-   "bytes": 219729,
-   "sha256": "528f3de90d01cf4b8e03ba6666ad356a5286547e56a3dffdb3dd1d35be64b938"
+   "bytes": 226491,
+   "sha256": "c84e1a1f8915c144061f08d7653d258530356f95d92c989a62b72e52e205d973"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/review-source.json": {
    "bytes": 61,
    "sha256": "68a1c5a4bb34cd46b4195dd1db01d5b6c36eda2ed64dece3a366d5bf732ec1c3"
   },
   "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/side.png": {
-   "bytes": 214373,
-   "sha256": "59b0ec5f78d197234777aed8d1503f668633b4713eebe20955824ff9170aff76"
+   "bytes": 255999,
+   "sha256": "40f21e26b1085a992457b8aec9818b3eb5b47887334470bb9474471b86a6384f"
+  },
+  "work/actor-drafts/bestiary/borrowed_spine/individual-design-views/studio-review.json": {
+   "bytes": 375,
+   "sha256": "7243916e81fcaec8809e59b4a9c6c672fc4612a9f2402432201d4dda66b73253"
   },
   "work/actor-drafts/bestiary/borrowed_spine/leg-pose-review.json": {
    "bytes": 3969,
@@ -2991,24 +2999,28 @@
    "sha256": "e88bf1065fdf051cadb9783d1bdb08e1a8a8c8cb6f8883d182c2205ccc7e4cd4"
   },
   "work/actor-drafts/bestiary/finger_mice/individual-design-views/combat.png": {
-   "bytes": 222805,
-   "sha256": "2c9b8c596cc38a0251a0ffc591110ed488f62b6dfcd1357268d7af1958e0d563"
+   "bytes": 243705,
+   "sha256": "e4f942ca2fea09b96257327e9d2ede728186c4ce9d62116cedd49302041d55e0"
   },
   "work/actor-drafts/bestiary/finger_mice/individual-design-views/front.png": {
-   "bytes": 226369,
-   "sha256": "f01fd201a2f637869cc286d8ae2dd4675f45c88d777e28a6bb3560e4a5a537c2"
+   "bytes": 232429,
+   "sha256": "65f983df729db0e0f6d879499f82b1a437ec11b098c147150f39dae8c0f950e2"
   },
   "work/actor-drafts/bestiary/finger_mice/individual-design-views/rear.png": {
-   "bytes": 231792,
-   "sha256": "7a8aebb85dcaba7b9e0f2722e427e86108130dec65e0d296d35890009cc684d6"
+   "bytes": 235392,
+   "sha256": "2ea05be66561c6e2a3949ed04ec92fe944beb223a4a27c754eb1996cfc912892"
   },
   "work/actor-drafts/bestiary/finger_mice/individual-design-views/review-source.json": {
    "bytes": 58,
    "sha256": "b86699daf22f4455e017bf0c08e105810c8e7812f4f8713f39b2517d3d9749a3"
   },
   "work/actor-drafts/bestiary/finger_mice/individual-design-views/side.png": {
-   "bytes": 201111,
-   "sha256": "85aaef9907fb19bdb9631aa83cd1c735f2138c7b77c3d5cdcd3dfe011e824213"
+   "bytes": 227646,
+   "sha256": "a242c46e2e4115ed274848233a74b8ea875735e563e1efb7ffb5b2e57d4c9cf5"
+  },
+  "work/actor-drafts/bestiary/finger_mice/individual-design-views/studio-review.json": {
+   "bytes": 372,
+   "sha256": "b4c17155cc2e1287b1f48da785bdcc62245526f007188b71c1d19fa294181671"
   },
   "work/actor-drafts/bestiary/finger_mice/mask-draft.png": {
    "bytes": 1599724,
@@ -6555,24 +6567,28 @@
    "sha256": "eb4727334e205ceacb6900963f0c2c021edb1d3e16a8b8c4a8ba06593c3ff8b4"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/combat.png": {
-   "bytes": 242178,
-   "sha256": "09f3bdf8df07ee86f2c77ab0d477598a61fdb45133bd877d6c313c97de2cddf4"
+   "bytes": 244760,
+   "sha256": "eb1cc2d7aa7372d662a70662576c384ab10f8d1ab9392f576cb991b77ef31112"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/front.png": {
-   "bytes": 235150,
-   "sha256": "91774f3d14c71fd98bcb0062ed92fb8613cc0f4efe2639ea4dfe6f51a9026c94"
+   "bytes": 238433,
+   "sha256": "da4f44c60dc00a96dd74c6f2b09f44700034f28aa01f018909e6beecc65bf34c"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/rear.png": {
-   "bytes": 219646,
-   "sha256": "7b17c6c19fce24ff11b23c97d1416ee5085251e060b838c4af9bd8eda23dee04"
+   "bytes": 224044,
+   "sha256": "69aad6fe9fd40de595ab773c70289bde039d262d6b9c61a460dfe6daf4360205"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/review-source.json": {
    "bytes": 61,
    "sha256": "d1c64ebcac54c6db73834e0baa5ce0bca3f7aec95097243dadca06f7bbfc61d9"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/side.png": {
-   "bytes": 201584,
-   "sha256": "1a2d9dc1839a6c2888761a717f4beaebd560773c74187be87856080ad8d3ad55"
+   "bytes": 231392,
+   "sha256": "6a6d76b63e8ca0a15ef4127ba7a964c6d7ce03efa14fdf13ca3d2f0bf8d61a84"
+  },
+  "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/studio-review.json": {
+   "bytes": 375,
+   "sha256": "08a9b43ea58a9f709633700833e949a1a75281fe3486547f08de1a9c9f20fa66"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/leg-pose-review.json": {
    "bytes": 2771,
@@ -7251,24 +7267,28 @@
    "sha256": "853c03e77a102e67b5ee8bad91ce575a97aabfc6ad02e39795640404dd73c0d0"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/combat.png": {
-   "bytes": 218222,
-   "sha256": "0e04054f9171fdb2a7e3abccc6be5cfd8606dbeae2a2a7df3bf1e9f27bbd3fe2"
+   "bytes": 231600,
+   "sha256": "2f86ac5bd8367c9e356d93af927184756313dcadf02c6befcb9df4badf8104e5"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/front.png": {
-   "bytes": 222821,
-   "sha256": "268eadfc8c28a6550ff9e8d33d5c7a629f1265fcf0bba4e8197d5dbe63428a64"
+   "bytes": 227572,
+   "sha256": "a172fa74993fccd0fc1d82c7895248542ea4ec86a535d07d2078883d307e2fb8"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/rear.png": {
-   "bytes": 212432,
-   "sha256": "663f672f7ab9d256650de4686d62cd2dea15fb2823a81735487aefda45b6d305"
+   "bytes": 226610,
+   "sha256": "4bbc5dd582799caafba620d53d53d882247cf8c98dd1d188594d46ffe916140c"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/review-source.json": {
    "bytes": 55,
-   "sha256": "923fae8a8a827a89344e12f93eba0a5982f844487fa8db209ae9c5f837cc890d"
+   "sha256": "609b90bd5b85ca06e33ea8f760b4163f9dfb6802f40aeb8db82eaf6cb3d1c167"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/side.png": {
-   "bytes": 190067,
-   "sha256": "38fa5d0ef88de28a15cecc3a0e3bb8b71ba61a8d779095a0275fe10819f56f70"
+   "bytes": 263821,
+   "sha256": "b0aa43166e0dd8abf2f3e56b2e2e8ebdeefb53f53a2c9acc4db24de5135e0eef"
+  },
+  "work/actor-drafts/bestiary/urn_moth/individual-design-views/studio-review.json": {
+   "bytes": 369,
+   "sha256": "da49c0f4ee080288185690378f5ad01bfd881e8c4c14a740cfd15255c270fbea"
   },
   "work/actor-drafts/bestiary/urn_moth/mask-draft.png": {
    "bytes": 1754602,
@@ -7315,16 +7335,16 @@
    "sha256": "6204413bfa44b146e73b8ecf083fe28f2ac9a760c2213e1a7bc63a944ec38446"
   },
   "work/actor-drafts/bestiary/urn_moth/urn-moth-authored.glb": {
-   "bytes": 5236512,
-   "sha256": "bb668a6bf07e869cb48bf2c79201acc8a4bac17512a9b39dbc47b0cea166501e"
+   "bytes": 6113108,
+   "sha256": "f08c60c8d255e3ba47361c331dd27f2b2d25e5ee356d4100a1235e91765e62bc"
   },
   "work/actor-drafts/bestiary/urn_moth/webgl-pose-review.json": {
-   "bytes": 367,
-   "sha256": "3a8256be9cf1061c4dfd8ce7cc3d792cdfefb66901a0c58b7ad1c16965a077ef"
+   "bytes": 369,
+   "sha256": "4d86c6986796da29896ef965cde86712ea1acd1491520d743c3feb3e87fa86dd"
   },
   "work/actor-drafts/bestiary/urn_moth/wing-pose-review.json": {
-   "bytes": 227,
-   "sha256": "9ba38290c0fcc5f73135ab2cfb7365d0b74ba718e6852c82ef91bdafcb716317"
+   "bytes": 228,
+   "sha256": "b133b624fb6a02d63157e44df54f1c671752cfa07fc7a647baf7638a1849fc34"
   },
   "work/actor-drafts/bestiary/urn_whisper/individual-design-views/combat.png": {
    "bytes": 221002,
@@ -16651,24 +16671,28 @@
    "sha256": "5f8e7f550cd8fd5d01a1070f574004312b7a6321782e0e8b621f833d1ebfa757"
   },
   "work/actor-drafts/origins/bell_warden/individual-design-views/combat.png": {
-   "bytes": 236268,
-   "sha256": "b66ed6dde93cdac7ff70524391bc98892fab2c837beb79ea836351b22c43fcc9"
+   "bytes": 248792,
+   "sha256": "87922945a0809ab2f32f6f17439a22bb9db7f29cac0b334b4efffaacdec83b8f"
   },
   "work/actor-drafts/origins/bell_warden/individual-design-views/front.png": {
-   "bytes": 256766,
-   "sha256": "38a89bd44b45bc133bf4f9fd54c3566c003b85e8a9af5aa9001c86f82ff12742"
+   "bytes": 254328,
+   "sha256": "0940d2267fe27135127ff15e21ab3c39836f9623c1825bcde398f93eabedf1b2"
   },
   "work/actor-drafts/origins/bell_warden/individual-design-views/rear.png": {
-   "bytes": 217523,
-   "sha256": "e79a6d2df3623052f873f9e03f0a56167d86a2376171c24216adcaf88a12f9e7"
+   "bytes": 259226,
+   "sha256": "aa5cc405cd39675bd4b590408a7ceb8a89ce9e91486fed48b39fdef05040f25c"
   },
   "work/actor-drafts/origins/bell_warden/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "072b0489a6131bbc023830a10968ed95da8c3389a6011b9d9f6f99b04debd1be"
+   "bytes": 59,
+   "sha256": "c4f490deed547c709e0248dfe086c926e7e06b01cf69595c72246e343a4a0acc"
   },
   "work/actor-drafts/origins/bell_warden/individual-design-views/side.png": {
-   "bytes": 219188,
-   "sha256": "1542a78df4fe54aaae69317fa2c94931fefa8e6253d74e06ed5647398795c205"
+   "bytes": 244143,
+   "sha256": "9acc46cc2a5f0f45fc7e987516cfa68a8e267c98e1272eb339447251d5424c89"
+  },
+  "work/actor-drafts/origins/bell_warden/individual-design-views/studio-review.json": {
+   "bytes": 373,
+   "sha256": "6aaca74ac361cc50713fd6bf0ff1fb2ab55b18abf4fb4cf8defc144f0234287d"
   },
   "work/actor-drafts/origins/bell_warden/landmarks-review.png": {
    "bytes": 56923,
@@ -16711,24 +16735,28 @@
    "sha256": "1ee6d25fc96fd54cfceada732a5b6a0baef537ac6e7652b2bfe9eba2c6408d51"
   },
   "work/actor-drafts/origins/cinder_mason/individual-design-views/combat.png": {
-   "bytes": 244561,
-   "sha256": "b6d45a8678b018aed9d8ab3bbaa09efdc78d2813f356a845da41c5e91a975dee"
+   "bytes": 256394,
+   "sha256": "4ba0df720ed49a27b211ca81300319899add3d1f406430b7a1669500956f3a46"
   },
   "work/actor-drafts/origins/cinder_mason/individual-design-views/front.png": {
-   "bytes": 257730,
-   "sha256": "84bd56186f7392422424991320f1045477b80b0b3264e951d75f15fced429081"
+   "bytes": 264612,
+   "sha256": "ee176629a81e54c950aabf9bc6cb4e788d00f6a5be6f81dfc4969c470be087b4"
   },
   "work/actor-drafts/origins/cinder_mason/individual-design-views/rear.png": {
-   "bytes": 246914,
-   "sha256": "ed9fef3dfeb287de952f893b1b807896a53ccd42526832924f4a6988ca9d427c"
+   "bytes": 255318,
+   "sha256": "35b9a53e5ae16252841177966d2ba2624dd066735873710d8425d24770240d25"
   },
   "work/actor-drafts/origins/cinder_mason/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "649272329584691a3f89f25562c228d369e39fd0f72ec49348462b441a4d1225"
+   "bytes": 58,
+   "sha256": "c8eea60a32abbcd6c7a3e1bb9bb5630433fb9d9eb782d96747857aca49b79c24"
   },
   "work/actor-drafts/origins/cinder_mason/individual-design-views/side.png": {
-   "bytes": 241256,
-   "sha256": "4a0425ffd1fc453473a194f6bf5d7200ffb81f8aa3ccef4219a77e5517d8ba60"
+   "bytes": 249078,
+   "sha256": "9de3781a538bb449ce3607eb39a2b306cb7d7ca9428f4550dd9ccd9295ba6db4"
+  },
+  "work/actor-drafts/origins/cinder_mason/individual-design-views/studio-review.json": {
+   "bytes": 372,
+   "sha256": "46488085524cedb13b21074acfec21286019c63468bbac64072e0308dba3d498"
   },
   "work/actor-drafts/origins/cinder_mason/landmark-distal-torso-inset-deformation.json": {
    "bytes": 662,
@@ -16819,24 +16847,28 @@
    "sha256": "46e791e34b6929c0d08b188274e25a4a49749aa4b6b949f01ef3c725d74d9a36"
   },
   "work/actor-drafts/origins/gloamfarer/individual-design-views/combat.png": {
-   "bytes": 247256,
-   "sha256": "5cb265f81cddf8b2feb1dfe525e2dccea1e24934509df4a1632f37e9c6dc951d"
+   "bytes": 264883,
+   "sha256": "0e34869f9d9897effea16e0baa9689d770757abfa78573706096461413d6af68"
   },
   "work/actor-drafts/origins/gloamfarer/individual-design-views/front.png": {
-   "bytes": 263510,
-   "sha256": "71f91714635b591d5096f5b8a841097cbd6e381e4e2eef0f7a88afc00d3cd3fe"
+   "bytes": 274713,
+   "sha256": "8ef11833884e72ad689df1d5647b73d052691c6abefa8c85eebdf52f3c8f6cae"
   },
   "work/actor-drafts/origins/gloamfarer/individual-design-views/rear.png": {
-   "bytes": 213512,
-   "sha256": "3165f35a3ccb7b58d547340ebf15fa67967f1351d08e7bfee80c3a6db02f9e9e"
+   "bytes": 223786,
+   "sha256": "de8798e8c10fcb81b8b1c196221a76a1f317db1949319f1321a149c02bbf6012"
   },
   "work/actor-drafts/origins/gloamfarer/individual-design-views/review-source.json": {
-   "bytes": 50,
-   "sha256": "9becafd2fe63a047ced3d095cf915ec775ddc4fba3b82df6243ffd625a0051f7"
+   "bytes": 69,
+   "sha256": "6fa250355aeca1e5d22660488aedf5f06def951892ee92d3160aad196499d467"
   },
   "work/actor-drafts/origins/gloamfarer/individual-design-views/side.png": {
-   "bytes": 227609,
-   "sha256": "1e043df864f33893131d5291fbdcf295b42a9f84cadca9f30ba4e3f0c55aaf3e"
+   "bytes": 242451,
+   "sha256": "d9b34614d9cfca0877ca4d9f9cdb8599e9c9e847e8a856c3d6db71ea3e48df9a"
+  },
+  "work/actor-drafts/origins/gloamfarer/individual-design-views/studio-review.json": {
+   "bytes": 383,
+   "sha256": "9fb8b6b8d9dcf3e45066b1e2c8e728e0c484c821c6dc7e68f456150bdb801dcb"
   },
   "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-deformation.json": {
    "bytes": 666,
@@ -16919,24 +16951,28 @@
    "sha256": "67914ce5545fc097abe8ec271df851ab63baf3e3d7210a4d7258952da9ff08b2"
   },
   "work/actor-drafts/origins/grave_tithe_runner/individual-design-views/combat.png": {
-   "bytes": 236070,
-   "sha256": "94f9b532ba0aece62576e82dd6a7d305c691c4e5f9bea51a6bb9ccbd8e1d77a8"
+   "bytes": 251974,
+   "sha256": "56f2c33aa1e6ef01023acc45d5704ffa4b55bfdbebba2e8711ff60f9f2b2f3d7"
   },
   "work/actor-drafts/origins/grave_tithe_runner/individual-design-views/front.png": {
-   "bytes": 251067,
-   "sha256": "8192f683f397c70a0f559ef8e1bc433f2298d5b09ee2b7aebf9196c5e4cecad3"
+   "bytes": 258690,
+   "sha256": "c00e7dd84b672b6dac93f147ef01b8338e7a9ebfde8ea9d409240aa7eeed1cf2"
   },
   "work/actor-drafts/origins/grave_tithe_runner/individual-design-views/rear.png": {
-   "bytes": 229676,
-   "sha256": "e9e73056d4a7db565cd2e5c409a681c8e186fd6693f800f7c6ead74504c6f57d"
+   "bytes": 243191,
+   "sha256": "c144b548c5a5623f9423225932735fcc61c846b1b24b37516e045192944366ae"
   },
   "work/actor-drafts/origins/grave_tithe_runner/individual-design-views/review-source.json": {
    "bytes": 46,
    "sha256": "525f655de7b80658cd98d4fe8e0d3b890c29b97986d56ed2ef8f55e7ba1977f5"
   },
   "work/actor-drafts/origins/grave_tithe_runner/individual-design-views/side.png": {
-   "bytes": 234449,
-   "sha256": "17a6ce6ff093619ce3edffc4f00cf5822e41607cf25b5365e7d29a0c65c5d2fd"
+   "bytes": 244063,
+   "sha256": "90fca7ae5c1f617ec9fcd4cd5f6a78e838b0b4f3f9ac290949c37c3887b81ce9"
+  },
+  "work/actor-drafts/origins/grave_tithe_runner/individual-design-views/studio-review.json": {
+   "bytes": 360,
+   "sha256": "425998cfcbb1d9d20d2902b0a1cf198620067106f2602e4573531788951c476c"
   },
   "work/actor-drafts/origins/grave_tithe_runner/landmarks-review.png": {
    "bytes": 49941,
@@ -16971,24 +17007,28 @@
    "sha256": "eb18d3040b061f2512c92fb3d1d4193cf4bad30e265ddf647bb91fdf1049d280"
   },
   "work/actor-drafts/origins/mire_physicker/individual-design-views/combat.png": {
-   "bytes": 257689,
-   "sha256": "280e76cbd4fbfb7a908166fddfa03a739079111bb04e00f2db4f9f8870f0298e"
+   "bytes": 268078,
+   "sha256": "c0370a6454b10e13cc59a53e6d7960c79fd80fd83893fd649d37f35580970e25"
   },
   "work/actor-drafts/origins/mire_physicker/individual-design-views/front.png": {
-   "bytes": 273976,
-   "sha256": "2d44da3f9ebe74d56f539bf8e3eb9437986e45116fc3c9f4386bcbc25712e5a2"
+   "bytes": 272425,
+   "sha256": "c35cf5e78df3c8439c498ed10050b4ba89f05ee7720273c95f55f33249303029"
   },
   "work/actor-drafts/origins/mire_physicker/individual-design-views/rear.png": {
-   "bytes": 228838,
-   "sha256": "7997436444e8d9eccaf207c5a1ed5579361a05b71776e18c62352ed27bb3480d"
+   "bytes": 241261,
+   "sha256": "fd535c1bd77aed2053a44c48b9a675b84200d8112c638c45e03560f8f3b4e9c4"
   },
   "work/actor-drafts/origins/mire_physicker/individual-design-views/review-source.json": {
    "bytes": 46,
    "sha256": "385fde02f8ac973a57a4892a6794d9d5b8f8a65a929914c16ed01b7463812888"
   },
   "work/actor-drafts/origins/mire_physicker/individual-design-views/side.png": {
-   "bytes": 241192,
-   "sha256": "1cd9bcef3d78eabe64c739218ae565f4c19784b039532901bf69f8dd4cfc2df0"
+   "bytes": 249965,
+   "sha256": "35c2b8e9bbac34136d493e3e198c7e97334ddb9b84b9d6aa318378e48b02786b"
+  },
+  "work/actor-drafts/origins/mire_physicker/individual-design-views/studio-review.json": {
+   "bytes": 360,
+   "sha256": "877446eaeb5c2df92415b53f3a6502076bd1e4218397b99eb364ccdcc26a6931"
   },
   "work/actor-drafts/origins/mire_physicker/landmarks-review.png": {
    "bytes": 58772,
@@ -17023,24 +17063,28 @@
    "sha256": "5659b0a40974d1a915ef3dd8bfe0af1362ec5f6ed16e8bdc44a850dd6b5fccc2"
   },
   "work/actor-drafts/origins/oathless_scion/individual-design-views/combat.png": {
-   "bytes": 219872,
-   "sha256": "f60ba1ab672ee74c5b77c6b5a4ff1a43275d7761d83bdf4b15df50a6d276d54e"
+   "bytes": 235296,
+   "sha256": "3262f0856ee7fe3f1a64488dacb93e823d63ad91ddb50b12f0c406b1d2a4cd8f"
   },
   "work/actor-drafts/origins/oathless_scion/individual-design-views/front.png": {
-   "bytes": 231858,
-   "sha256": "c9dbb6f8ef1a62f5ed7ec52534504f8b52efe29d8376e4c2d89cbdae7caa50f6"
+   "bytes": 243961,
+   "sha256": "88658e681e0180c25323a062fe7192790442eb0ad0b99d27d25a6033fbba0fca"
   },
   "work/actor-drafts/origins/oathless_scion/individual-design-views/rear.png": {
-   "bytes": 205494,
-   "sha256": "c9250fdde509f8b4cf91921836e505b1c3cd4729e026f3e79f902c31e2601856"
+   "bytes": 220518,
+   "sha256": "e451a8c003dddd2d257ce568b5460b2e6236ceabc251c393ed0d5e3bd6c712cd"
   },
   "work/actor-drafts/origins/oathless_scion/individual-design-views/review-source.json": {
    "bytes": 46,
    "sha256": "917f49479f53f977748d10eed7f99c5dd58848823ceefd8c262f4a5e527fdb9e"
   },
   "work/actor-drafts/origins/oathless_scion/individual-design-views/side.png": {
-   "bytes": 215877,
-   "sha256": "c57d3e49414e4fc2b8e3b4ad6c0140418dbe0b6ad5bd04375ea5016e3f19e55f"
+   "bytes": 232909,
+   "sha256": "62bf449e8595ffe77d89d2b2778f6a117573f3b0f9e4b8a41f7be43c4c6208ae"
+  },
+  "work/actor-drafts/origins/oathless_scion/individual-design-views/studio-review.json": {
+   "bytes": 360,
+   "sha256": "ae4b36d6e5532fb81634b949720ba3086b914bc69e42c612a09f950b43b833b8"
   },
   "work/actor-drafts/origins/oathless_scion/landmarks-review.png": {
    "bytes": 45975,
@@ -17083,24 +17127,28 @@
    "sha256": "9f4fae4d32534cb52cacc089d03b4ac4f475ac3501bbd8c49f05cd7913d4d2de"
   },
   "work/actor-drafts/origins/starved_seer/individual-design-views/combat.png": {
-   "bytes": 247680,
-   "sha256": "641a0fa4d060f7a9a8d49f1cfea99f9c5ab8e824ed77813993ee8eb8bb488b06"
+   "bytes": 260242,
+   "sha256": "db3c719833aa4cbdd4d2a5c8ce907d49c2b216012ae3854883ef2e12de534a0f"
   },
   "work/actor-drafts/origins/starved_seer/individual-design-views/front.png": {
-   "bytes": 252780,
-   "sha256": "cc3e4ad83593560c4179afd1029fe10f1172bb4b0d2340bdcc334db2462b3ac2"
+   "bytes": 262457,
+   "sha256": "229ffe0de0fb2c67ff965766b2dee27f28bbdd0a8dafbf5fb4c00e85b195d2d2"
   },
   "work/actor-drafts/origins/starved_seer/individual-design-views/rear.png": {
-   "bytes": 216110,
-   "sha256": "76167e4f7462b329c78dec326ef6e7d06542cda32b4931fd861476acf8530118"
+   "bytes": 228875,
+   "sha256": "37a0fdf8696335dc8391c461b58ce34ed5bbd81583e9089a97ff2533ebf13efc"
   },
   "work/actor-drafts/origins/starved_seer/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "728d862f5a6f3475dab437c5d604addb59dd04bf62194dfdac9e1b0c1a239d77"
+   "bytes": 50,
+   "sha256": "6be5ac596506e803fde3f1f8fb55a7a040c9121fcecd3234f28ddfcd7966bdea"
   },
   "work/actor-drafts/origins/starved_seer/individual-design-views/side.png": {
-   "bytes": 226869,
-   "sha256": "82132e67853565662d6ff7e164ee73eec40565e2cd8e362bce0c18ad17208fe7"
+   "bytes": 241954,
+   "sha256": "d664f5f766732a8cd0a0727c2ade22ee6f174cceb60d44a03d871da7b99d3ecb"
+  },
+  "work/actor-drafts/origins/starved_seer/individual-design-views/studio-review.json": {
+   "bytes": 364,
+   "sha256": "affabe52f3a1e2f01dbe71b16cd793e72c65e6789dde1324046b2f28cd504b38"
   },
   "work/actor-drafts/origins/starved_seer/landmark-distal-torso-inset-deformation.json": {
    "bytes": 661,
@@ -17187,24 +17235,28 @@
    "sha256": "310b531aa4bd9af5bcc4ed4ef20229c0b348883b44d5195cf6ea9d401e9dab0a"
   },
   "work/actor-drafts/origins/thorn_poacher/individual-design-views/combat.png": {
-   "bytes": 252464,
-   "sha256": "256f77713edebd737d50d4957c09da4023353cbfe9828cc3fd6d03b4d241e905"
+   "bytes": 264138,
+   "sha256": "a7dd7db4e4507de29c5b4d57a3fd32e0b65b12f1871498d5d59a3bbda7500366"
   },
   "work/actor-drafts/origins/thorn_poacher/individual-design-views/front.png": {
-   "bytes": 261467,
-   "sha256": "c114d236d52c0a4a430060e91b813fba7a7fab0197d700d1b534c305b9e615db"
+   "bytes": 267926,
+   "sha256": "d2368076430549d6b037ec8f62a54e6fd41a510572d26a067a2d3933c52f6670"
   },
   "work/actor-drafts/origins/thorn_poacher/individual-design-views/rear.png": {
-   "bytes": 239698,
-   "sha256": "4423f8acdef14f61c260c223fad78016d9fdc09d5601cb88ee249fc96f282bf1"
+   "bytes": 259058,
+   "sha256": "8b57698c05825eba51a2a14ad00549230c2e1e801db1cf0bbd48aff60cd97951"
   },
   "work/actor-drafts/origins/thorn_poacher/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "10631e0fa191fc096cef72e10a4c40c705fb02d9b0b08377feab1385a513ec22"
+   "bytes": 69,
+   "sha256": "c3b47ca62799dcd0c024bba77e2ef3ffbc35b64b2771c7e95f33efeed09daace"
   },
   "work/actor-drafts/origins/thorn_poacher/individual-design-views/side.png": {
-   "bytes": 240906,
-   "sha256": "5601ef6e825f5eb150e91979ef6700cc4f4d2fe56d905a5251bc9fa7b09d9734"
+   "bytes": 248936,
+   "sha256": "3fac21dba4f31a6aefd29996bcbb53ca42d57acde10ce94e71d5111179d1a1a1"
+  },
+  "work/actor-drafts/origins/thorn_poacher/individual-design-views/studio-review.json": {
+   "bytes": 383,
+   "sha256": "2ce1f527bdabc6422ae98c33a9db66cdc4d9c74ed6d304aeaaa57e157dc5e13f"
   },
   "work/actor-drafts/origins/thorn_poacher/landmark-distal-torso-inset-deformation.json": {
    "bytes": 666,
@@ -17351,8 +17403,8 @@
    "sha256": "0bfe851203d426de4a2eb2ac33f5a7e5e7379e96d89687fced75b585bcdb34ed"
   },
   "work/build-urn-moth.py": {
-   "bytes": 5815,
-   "sha256": "9dadd8f4ed9b82d3f292db5ebdd8407cf47a6e6bf825a5145d968706e9689740"
+   "bytes": 10452,
+   "sha256": "2b06176acbbfd899a5b630f3713f405500c6ab58211ab0012ac0159e1b9198d4"
   },
   "work/build-urn-whisper.py": {
    "bytes": 6526,
@@ -17479,8 +17531,8 @@
    "sha256": "faf319d782cac18c77ccb5242d5e1ab16bedd1487dfb8332a4cde441f84d912e"
   },
   "work/render-actor-studio.py": {
-   "bytes": 4733,
-   "sha256": "8e63a3452b264bfbd8164a9b1d908e3b6ab05da7f10987f8272912968eb5ddc7"
+   "bytes": 4699,
+   "sha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
   },
   "work/render-ready-actors.py": {
    "bytes": 3142,
@@ -17565,6 +17617,14 @@
   "work/solenne-shadow-study.py": {
    "bytes": 4162,
    "sha256": "f6c4f4a2dc2b137122a31e92d06426b67b2ce1d85762ec14fb0954ab692f8b64"
+  },
+  "work/studio-contact-sheet.py": {
+   "bytes": 1441,
+   "sha256": "b59c82a73f9866a3d858992c6da458ae465f29caf1d552cbbbeb6eacca97b249"
+  },
+  "work/studio-roster.py": {
+   "bytes": 3549,
+   "sha256": "05975a6562d3f4c25c7b3aee00ebf8444d53bb6216f9d63ef464f5fbf88d3b7c"
   },
   "work/surface-bone-distances.py": {
    "bytes": 1098,

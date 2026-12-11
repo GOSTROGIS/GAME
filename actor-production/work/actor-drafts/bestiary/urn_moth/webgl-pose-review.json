@@ -1,13 +1,13 @@
 {
   "joint": "wing.left",
   "bones": 6,
-  "skinnedMeshes": 4,
-  "sampledVertices": 2182,
-  "movedVertices": 788,
-  "peakTravelInModelDiagonals": 0.08423546480446997,
-  "changedPixels": 24557,
-  "modelPixels": 48158,
+  "skinnedMeshes": 14,
+  "sampledVertices": 5556,
+  "movedVertices": 2349,
+  "peakTravelInModelDiagonals": 0.07678089099606043,
+  "changedPixels": 21894,
+  "modelPixels": 42054,
   "animationClips": 0,
   "model": "urn-moth-authored.glb",
-  "sha256": "bb668a6bf07e869cb48bf2c79201acc8a4bac17512a9b39dbc47b0cea166501e"
+  "sha256": "f08c60c8d255e3ba47361c331dd27f2b2d25e5ee356d4100a1235e91765e62bc"
 }
