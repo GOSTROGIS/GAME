@@ -1,5 +1,5 @@
 {
-  "revision": "9e27c0b69d21d6b643c48e2edd6400f64ecb59d8",
+  "revision": "5bc7b0092758fa2d43779e7d08af45b495a077d5",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1630,14 +1630,14 @@
       }
     },
     "bestiary/reed_witch": {
-      "model": "work/actor-drafts/bestiary/reed_witch/textured.glb",
-      "sha256": "f9b7ff944b10ac98a57b68f3467aa305e0ccdfcab83e2baea2dfbd0d0d93701d",
-      "bytes": 4236716,
+      "model": "work/actor-drafts/bestiary/reed_witch/reed-witch-authored.glb",
+      "sha256": "8391c02a450fa223e4c000962606809a2fd21630df30573f7d89ce9336039a1b",
+      "bytes": 5497524,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "timestamp": 1796970918,
+        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
       }
     },
     "bestiary/bog_charm_tender": {
@@ -1652,47 +1652,47 @@
       }
     },
     "bestiary/marshlight_midwife": {
-      "model": "work/actor-drafts/bestiary/marshlight_midwife/textured.glb",
-      "sha256": "346702f08e41f4f941026513c3c51a61d76b87d3df34efc16dde23b9367cab3e",
-      "bytes": 4918776,
+      "model": "work/actor-drafts/bestiary/marshlight_midwife/marshlight-midwife-authored.glb",
+      "sha256": "2df0f3d570b4b68d4255e997aae2ac5f198eca88bed38c3a94ea32676bbacc3e",
+      "bytes": 6700184,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "timestamp": 1796970918,
+        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
       }
     },
     "bestiary/pale_salt_diviner": {
-      "model": "work/actor-drafts/bestiary/pale_salt_diviner/textured.glb",
-      "sha256": "a0e552c00da97bd00cbae18283fbdf25ef10fe294251f240a6c22becc8a4e6f4",
-      "bytes": 3833548,
+      "model": "work/actor-drafts/bestiary/pale_salt_diviner/pale-salt-diviner-authored.glb",
+      "sha256": "e7e40d4b784be7365649b33f1419e4fc6cf4445cddcbb36b564268482f16084f",
+      "bytes": 4879496,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "timestamp": 1796970918,
+        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
       }
     },
     "bestiary/mother_of_reeds": {
-      "model": "work/actor-drafts/bestiary/mother_of_reeds/textured.glb",
-      "sha256": "c027f4a76d2f6aa5a4ed91eb7d300b34e10662bf82bd97b4f3b0d6d40642e462",
-      "bytes": 4531464,
+      "model": "work/actor-drafts/bestiary/mother_of_reeds/mother-of-reeds-authored.glb",
+      "sha256": "76d7cda6ddc151d284a0b7bfe2d62699719153a1f138bceae3976749e08f8d80",
+      "bytes": 7613484,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796970918,
+        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
       }
     },
     "bestiary/veksa_nine_masks": {
-      "model": "work/actor-drafts/bestiary/veksa_nine_masks/textured.glb",
-      "sha256": "0790a142b4934b220c20ef8f4ce92e53c217503a02a6594737e07210989f22d5",
-      "bytes": 5085756,
+      "model": "work/actor-drafts/bestiary/veksa_nine_masks/veksa-nine-masks-authored.glb",
+      "sha256": "a1110bb8f4428681f021d7d96bad1ed92e66d918449a57764d9687e527d915c0",
+      "bytes": 9616028,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796970918,
+        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
       }
     },
     "bestiary/kiln_thrall": {
@@ -2411,25 +2411,25 @@
       }
     },
     "bestiary/wicker_child": {
-      "model": "work/actor-drafts/bestiary/wicker_child/textured.glb",
-      "sha256": "0d78fadfd588d703d2088004c7a386e5c111ad2927b921e04b7ce56cf68978ef",
-      "bytes": 4070748,
+      "model": "work/actor-drafts/bestiary/wicker_child/wicker-child-authored.glb",
+      "sha256": "1400022b416ebee750e9414c4493491c7437548ee40f972174ec42c052c6d993",
+      "bytes": 6953096,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796970918,
+        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
       }
     },
     "bestiary/fog_loaner": {
-      "model": "work/actor-drafts/bestiary/fog_loaner/textured.glb",
-      "sha256": "663a09acf7a5ff5a632d80e22cdcae23d3320a6093863114e476f0ee2198e588",
-      "bytes": 4183248,
+      "model": "work/actor-drafts/bestiary/fog_loaner/fog-loaner-authored.glb",
+      "sha256": "441f2205c47549b481d718962667ecd475ceb829808b160c3ee717ad862a8564",
+      "bytes": 4463156,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796970918,
+        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
       }
     },
     "bestiary/knot_leg_magus": {
