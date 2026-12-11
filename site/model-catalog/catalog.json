@@ -1,5 +1,5 @@
 {
-  "revision": "501a1801ce118989fbec445c726ef7c03dab137d",
+  "revision": "a1a0e497848493735c45558857ca5088f3a63e23",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -44,9 +44,9 @@
       "webgl": true
     },
     "origins/starved_seer": {
-      "model": "work/actor-drafts/origins/starved_seer/landmark-rig.glb",
-      "sha256": "4ec9388ab95cc1daa059bcadb40f3b66b588b6f6671645a32aabd20fc2826c95",
-      "bytes": 3831036,
+      "model": "work/actor-drafts/origins/starved_seer/starved-seer-authored.glb",
+      "sha256": "59a9b6e08ccf6bc0496f4b5b6d71f54ea791249dfd47445f658301875a684897",
+      "bytes": 3796364,
       "view": "render",
       "webgl": true
     },
@@ -226,11 +226,11 @@
       "webgl": false
     },
     "cast/gatewarden_nhal": {
-      "model": "work/actor-drafts/cast/gatewarden_nhal/textured.glb",
-      "sha256": "9f3347e846d69a7eeb80f2574da9291916654a3e362aac9732d17e67425ca34d",
-      "bytes": 3448556,
+      "model": "work/actor-drafts/cast/gatewarden_nhal/gatewarden-nhal-authored.glb",
+      "sha256": "c022496040197bf9a53d84c649744218021afa1c5f2887c00fd2bad2108e2de8",
+      "bytes": 6115372,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "cast/moira_quiet": {
       "model": "work/actor-drafts/cast/moira_quiet/landmark-surface-rig.glb",
@@ -1061,11 +1061,11 @@
       "webgl": false
     },
     "bestiary/bog_charm_tender": {
-      "model": "work/actor-drafts/bestiary/bog_charm_tender/textured.glb",
-      "sha256": "937a9af7b639fcd53a2b63034a584a28b8ba79e3b3cd1aa9a805ce36326b610e",
-      "bytes": 3381892,
+      "model": "work/actor-drafts/bestiary/bog_charm_tender/bog-charm-tender-authored.glb",
+      "sha256": "ae42b27b6c1aa9f569565b320181ce203447bc723a2a804003b9e68566d23933",
+      "bytes": 4959972,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/marshlight_midwife": {
       "model": "work/actor-drafts/bestiary/marshlight_midwife/textured.glb",
