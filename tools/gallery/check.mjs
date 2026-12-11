@@ -1,3 +1,7 @@
+import {FACTIONS} from '../../src/data/characters.js';
+import {COSMIC_FACTIONS} from '../../packages/content/src/narrative.data.js';
+import {order} from './infirmary.mjs';
+import {wardCast} from './infirmary.mjs';
 import { createHash } from 'node:crypto';
 import { frontierFamilies } from './frontier-guide.mjs';
 import { readFile, readdir, stat } from 'node:fs/promises';
@@ -14,9 +18,9 @@ const manifest = JSON.parse(await readFile(resolve(out,'manifest.json'),'utf8'))
 const base = manifest.base;
 const uniqueCast = new Set([...CHARACTERS,...EXPANSION_CHARACTERS].map(x=>x.id));
 const frontierForms=frontierFamilies.flatMap(f=>f.forms);
-const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:uniqueCast.size-CHARACTERS.length,creatures:BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
+const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:wardCast.length+uniqueCast.size-CHARACTERS.length,creatures:BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
 for (const [key,value] of Object.entries(expected)) if(manifest[key]!==value) throw Error(`${key}: expected ${value}, found ${manifest[key]}`);
-const paths = ['index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
+const paths = ['fight/index.html','factions/order_of_the_last_bed/index.html',...wardCast.map(x=>'characters/cast/'+x.id+'/index.html'),'index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
 let links=0;
 for(const path of paths){
   const html=await readFile(resolve(out,path),'utf8');
@@ -82,3 +86,14 @@ const expectedActors = [
 if (visiblePairs.size!==manifest.models || visiblePairs.size!==expectedActors.length) throw Error('Incomplete art comparisons');
 for (const key of expectedActors) if (!visiblePairs.has(key)) throw Error('Missing concept and Blender render for '+key);
 console.log(visiblePairs.size+' matching concept/render pairs verified on gallery cards and profiles');
+const factionPage=await readFile(resolve(out,'factions/index.html'),'utf8');
+for(const faction of [...FACTIONS,...COSMIC_FACTIONS,order]){
+  const recruits=wardCast.filter(c=>c.factionId===faction.id);
+  if(!recruits.length||!factionPage.includes(faction.name))throw Error('Missing faction expansion '+faction.id);
+  for(const recruit of recruits){
+    const pageFor=id=>readFile(resolve(out,'characters/cast',id,'index.html'),'utf8');
+    const [personal,other]=await Promise.all([pageFor(recruit.id),pageFor(recruit.trustedId)]);
+    if(!personal.includes(recruit.tie)||!other.includes(recruit.reverseTie)||!personal.includes('Character concept'))throw Error('Incomplete chapter profile '+recruit.id);
+  }
+}
+console.log('All 11 factions have illustrated recruits and reciprocal character scenes.');

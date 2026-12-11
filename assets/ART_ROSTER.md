@@ -34,7 +34,7 @@ Family plates establish visual grammar for groups; they do not replace the 178 i
 
 Each profile pairs flat artwork with a pose-tested 3D prototype and offers the front, side, rear and combat-camera views. The 58 expansion creatures have individual concept PNGs, subcategories, encounter notes and links to 29 existing quests. The gallery covers 236 creatures across 50 families.
 
-The [expansion field guide](../packages/content/src/frontier-bestiary.json) owns the new records. The [model catalog](../site/model-catalog/catalog.json) pins each GLB by revision and SHA-256 on the `actor-production` branch. Animation clips, spawn placement for the 58 expansion creatures and in-game combat integration are later production work.
+The [expansion field guide](../packages/content/src/frontier-bestiary.json) owns the new records. The [model catalog](../site/model-catalog/catalog.json) pins each GLB by revision and SHA-256 on the `actor-production` branch. The Sill Yard uses separate animated copies of Bell Warden and Knucklelatch. Both have idle, movement, attack and hit clips. The remaining 354 actors retain their pose-tested rigs. The Last Infirmary adds 13 illustrated narrative profiles to the character log, bringing it to 125 characters. Its source records are in [the narrative chapter](../packages/content/src/last-infirmary.data.js).
 
 ## Acceptance rules
 

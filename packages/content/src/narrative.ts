@@ -404,3 +404,5 @@ export function validateNarrativeExpansion(input?: {
 }): NarrativeValidationResult {
   return validateData(input) as NarrativeValidationResult;
 }
+
+export { INFIRMARY_FACTION, INFIRMARY_CAST, INFIRMARY_STORY } from "./last-infirmary.data.js";
