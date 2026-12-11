@@ -1,0 +1,79 @@
+{
+  "clearThresholdAndLegRays": 6,
+  "threshold": {
+    "moved": 0.32245970092047177,
+    "stationary": 0.0,
+    "vertices": 24
+  },
+  "head": {
+    "moved": 0.054654794624735076,
+    "stationary": 0.0,
+    "vertices": 4314
+  },
+  "seal": {
+    "moved": 0.024401518402406223,
+    "stationary": 0.0,
+    "vertices": 1087
+  },
+  "upper.L": {
+    "moved": 0.14408088704089472,
+    "stationary": 0.0,
+    "vertices": 486
+  },
+  "fore.L": {
+    "moved": 0.08540444617075307,
+    "stationary": 0.0,
+    "vertices": 486
+  },
+  "fingers.L": {
+    "moved": 0.03012509859688816,
+    "stationary": 0.0,
+    "vertices": 486
+  },
+  "thigh.L": {
+    "moved": 0.18484627869129036,
+    "stationary": 0.0,
+    "vertices": 399
+  },
+  "shin.L": {
+    "moved": 0.09555422254192614,
+    "stationary": 0.0,
+    "vertices": 399
+  },
+  "toes.L": {
+    "moved": 0.020653543902490922,
+    "stationary": 0.0,
+    "vertices": 399
+  },
+  "upper.R": {
+    "moved": 0.14497961502668127,
+    "stationary": 3.4930886146010335e-09,
+    "vertices": 348
+  },
+  "fore.R": {
+    "moved": 0.08276534348508272,
+    "stationary": 3.4930886146010335e-09,
+    "vertices": 348
+  },
+  "fingers.R": {
+    "moved": 0.029204957759350135,
+    "stationary": 3.4930886146010335e-09,
+    "vertices": 348
+  },
+  "thigh.R": {
+    "moved": 0.18467107746315695,
+    "stationary": 0.0,
+    "vertices": 391
+  },
+  "shin.R": {
+    "moved": 0.09674278637024986,
+    "stationary": 0.0,
+    "vertices": 391
+  },
+  "toes.R": {
+    "moved": 0.01910008540687085,
+    "stationary": 0.0,
+    "vertices": 391
+  },
+  "sha256": "497325c1d48e70603a20141f89658f827c7542f9fcec0e425a65235087db8504"
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 20,
+  "skinnedMeshes": 8,
+  "sampledVertices": 1237,
+  "movedVertices": 84,
+  "peakTravelInModelDiagonals": 0.021640699493689457,
+  "changedPixels": 3492,
+  "modelPixels": 83289,
+  "animationClips": 0,
+  "model": "ilyen-doorborn-outer-age-cast-rig.glb",
+  "sha256": "dc40c8587119d6ca355f86d530fd7a7f60ad77a952255ca062214c2ef44938a7"
+}

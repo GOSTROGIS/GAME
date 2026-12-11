@@ -123,7 +123,15 @@ if slug in ('iva_pell','pritch_glass','mera_bolt'):
 if slug in ('pritch_glass','mera_bolt'):
     import runpy
     runpy.run_path(str(w/'close-tool-garments.py'))['restore'](w,slug,m,rig,at,view,u)
+if slug in ('hobb_marr_shade_driver','ilyen_doorborn_outer_age'):
+    import runpy
+    runpy.run_path(str(w/'restore-shade-actors.py'))['restore'](slug,m,rig,at,view,u,tube,iron,wood,brass)
+if slug in ('subcanon_liora_seventh_apology','kessa_pale_absence_clerk'):
+    import runpy
+    runpy.run_path(str(w/'restore-painted-panels.py'))['restore'](w,slug,m,rig,at,view,u,tube,brass,wood,trim,depth)
 dest=out/(slug.replace('_','-')+'-cast-rig.glb');bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
+
+
 
 
 

@@ -1,0 +1,68 @@
+{
+  "controls": {
+    "helm": {
+      "travel": 0.03639577699943695,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1138
+    },
+    "spine": {
+      "travel": 0.12765017472375823,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1138
+    },
+    "upper.L": {
+      "travel": 0.11528609850635213,
+      "otherControlP90": 0.0,
+      "sampledVertices": 659
+    },
+    "upper.R": {
+      "travel": 0.11537110359173644,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1252
+    },
+    "forearm.L": {
+      "travel": 0.0758007109700851,
+      "otherControlP90": 3.4846628193735724e-09,
+      "sampledVertices": 659
+    },
+    "forearm.R": {
+      "travel": 0.08062941869961382,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1252
+    },
+    "thigh.L": {
+      "travel": 0.16657590137711567,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1162
+    },
+    "thigh.R": {
+      "travel": 0.17979559766492278,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1303
+    },
+    "shin.L": {
+      "travel": 0.09840851478190978,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1162
+    },
+    "shin.R": {
+      "travel": 0.11467255954833788,
+      "otherControlP90": 3.4846628193735724e-09,
+      "sampledVertices": 1303
+    },
+    "halo": {
+      "travel": 0.056834383737929164,
+      "otherControlP90": 0.0,
+      "sampledVertices": 27658
+    },
+    "tabard": {
+      "travel": 0.1085132283189998,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2364
+    }
+  },
+  "clearance": {
+    "installedRosePanes": 10,
+    "deliberatelyMissingPanes": 1
+  }
+}

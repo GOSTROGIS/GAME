@@ -1,0 +1,13 @@
+{
+  "joint": "upper.R",
+  "bones": 25,
+  "skinnedMeshes": 25,
+  "sampledVertices": 4977,
+  "movedVertices": 708,
+  "peakTravelInModelDiagonals": 0.012626055263290675,
+  "changedPixels": 2519,
+  "modelPixels": 87993,
+  "animationClips": 0,
+  "model": "subcanon-liora-seventh-apology-cast-rig.glb",
+  "sha256": "d908269337ac66711f9cb7d7764366259460054530e81b7841b8e2e89d761112"
+}

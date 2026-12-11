@@ -22,15 +22,15 @@ work/actor-drafts/cast/olan_vey/landmark-distal-torso-inset-rig.glb,206,3906392
 work/actor-drafts/cast/ysra_pell/landmark-distal-torso-inset-rig.glb,206,3905828
 work/actor-drafts/cast/nima_reed/landmark-rig.glb,206,3610516
 work/actor-drafts/cast/cal_harrow/cal-harrow-cast-rig.glb,206,4330908
-work/actor-drafts/cast/iva_pell/textured.glb,206,3359808
+work/actor-drafts/cast/iva_pell/iva-pell-cast-rig.glb,206,3725440
 work/actor-drafts/cast/tess_fen/landmark-distal-torso-inset-rig.glb,206,4126624
 work/actor-drafts/cast/roan_drel/landmark-rig.glb,206,3983288
 work/actor-drafts/cast/orik_senn/landmark-distal-torso-inset-rig.glb,206,3753984
 work/actor-drafts/cast/sava_quench/landmark-distal-torso-inset-rig.glb,206,3942644
 work/actor-drafts/cast/tarn_widow/landmark-distal-torso-inset-rig.glb,206,4076560
-work/actor-drafts/cast/mera_bolt/textured.glb,206,3808428
+work/actor-drafts/cast/mera_bolt/mera-bolt-cast-rig.glb,206,4891684
 work/actor-drafts/cast/dain_coal/dain-coal-authored.glb,206,3430452
-work/actor-drafts/cast/pritch_glass/textured.glb,206,3714332
+work/actor-drafts/cast/pritch_glass/pritch-glass-cast-rig.glb,206,4703352
 work/actor-drafts/cast/gatewarden_nhal/gatewarden-nhal-authored.glb,206,6115372
 work/actor-drafts/cast/moira_quiet/landmark-surface-rig.glb,206,3423752
 work/actor-drafts/cast/seln_clause/seln-clause-authored.glb,206,3098408
@@ -52,11 +52,11 @@ work/actor-drafts/cast/orris_pale/landmark-distal-torso-inset-rig.glb,206,348010
 work/actor-drafts/cast/arch_lumen_seraphel_orr/textured.glb,206,3640436
 work/actor-drafts/cast/canoness_vael_kindly_knife/textured.glb,206,3205168
 work/actor-drafts/cast/deacon_halix_bell_of_noon/textured.glb,206,3630424
-work/actor-drafts/cast/saint_vespera_second_shadow/textured.glb,206,4161884
+work/actor-drafts/cast/saint_vespera_second_shadow/saint-vespera-second-shadow-authored.glb,206,4784772
 work/actor-drafts/cast/mother_nacre_open_rib/mother-nacre-open-rib-authored.glb,206,5267972
-work/actor-drafts/cast/prince_thirteen_throats/textured.glb,206,3490632
+work/actor-drafts/cast/prince_thirteen_throats/prince-thirteen-throats-authored.glb,206,5438284
 work/actor-drafts/cast/wound_scribe_keth/textured.glb,206,4041928
-work/actor-drafts/cast/maw_behind_mercy/textured.glb,206,4284904
+work/actor-drafts/cast/maw_behind_mercy/maw-behind-mercy-authored.glb,206,7654980
 work/actor-drafts/cast/enoch_last_lamplighter/landmark-surface-rig.glb,206,3693796
 work/actor-drafts/cast/sister_calve_unlit_hospice/landmark-distal-torso-inset-rig.glb,206,3478164
 work/actor-drafts/cast/tor_vannic_defector_of_dawn/landmark-distal-torso-inset-rig.glb,206,3818304
@@ -78,7 +78,7 @@ work/actor-drafts/cast/mara_quoin_counter_deed/landmark-torso-inset-rig.glb,206,
 work/actor-drafts/cast/kessa_pale_absence_clerk/textured.glb,206,3313000
 work/actor-drafts/cast/roen_fitch_dusk_gardener/landmark-distal-torso-inset-rig.glb,206,4212296
 work/actor-drafts/cast/hobb_marr_shade_driver/textured.glb,206,4937772
-work/actor-drafts/cast/tima_vale_twice_born/textured.glb,206,3076596
+work/actor-drafts/cast/tima_vale_twice_born/tima-vale-twice-born-cast-rig.glb,206,3352328
 work/actor-drafts/cast/parn_exit_law/landmark-distal-torso-inset-rig.glb,206,3133896
 work/actor-drafts/cast/orra_rain_in_ribs/landmark-distal-torso-inset-rig.glb,206,3629364
 work/actor-drafts/cast/pell_nacreyear_road_witness/landmark-torso-inset-rig.glb,206,2925756
@@ -91,7 +91,7 @@ work/actor-drafts/cast/bessa_vein_weather_bailiff/landmark-torso-inset-rig.glb,2
 work/actor-drafts/cast/nell_orrery_minute_widow/landmark-torso-inset-rig.glb,206,4152600
 work/actor-drafts/cast/subcanon_liora_seventh_apology/textured.glb,206,5848256
 work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/landmark-torso-inset-rig.glb,206,4405948
-work/actor-drafts/cast/cera_invi_probate_advocate/textured.glb,206,3978180
+work/actor-drafts/cast/cera_invi_probate_advocate/cera-invi-probate-advocate-cast-rig.glb,206,4427800
 work/actor-drafts/cast/iro_pennant_without_wind/landmark-distal-torso-inset-rig.glb,206,4608444
 work/actor-drafts/cast/dara_kest_heat_mourner/landmark-rig.glb,206,4357784
 work/actor-drafts/cast/moth_winn_surname_ferryman/landmark-distal-torso-inset-rig.glb,206,4539692
@@ -105,7 +105,7 @@ work/actor-drafts/cast/drom_hesh_boundary_host/landmark-distal-torso-inset-rig.g
 work/actor-drafts/cast/sorel_vane_pilot_dry_anchors/landmark-torso-inset-rig.glb,206,4792860
 work/actor-drafts/cast/mera_wold_keeper_borrowed_sight/landmark-distal-torso-inset-rig.glb,206,4790192
 work/actor-drafts/cast/arden_pike_orchard_sexton/landmark-distal-torso-inset-rig.glb,206,4001064
-work/actor-drafts/cast/pera_knell_architect_word_before/textured.glb,206,4116824
+work/actor-drafts/cast/pera_knell_architect_word_before/pera-knell-architect-word-before-cast-rig.glb,206,4553860
 work/actor-drafts/cast/kell_argo_steward_shared_exhale/landmark-distal-torso-inset-rig.glb,206,4895240
 work/actor-drafts/cast/nerin_quay_diver_missing_toll/landmark-distal-torso-inset-rig.glb,206,4327856
 work/actor-drafts/cast/vela_shale_surveyor_owns_no_ground/landmark-surface-rig.glb,206,4501784
@@ -295,5 +295,5 @@ work/actor-drafts/bestiary/hawser_hand/hawser-hand-authored.glb,206,3694452
 work/actor-drafts/bestiary/buoy_corpse/buoy-corpse-authored.glb,206,3799364
 work/actor-drafts/bestiary/signal_mate/signal-mate-authored.glb,206,5491268
 work/actor-drafts/bestiary/quarantine_bosun/quarantine-bosun-authored.glb,206,7219944
-work/actor-drafts/bestiary/captain_under_keel/textured.glb,206,2513152
+work/actor-drafts/bestiary/captain_under_keel/captain-under-keel-authored.glb,206,16194796
 work/actor-drafts/bestiary/fleet_one_shadow/fleet-one-shadow-authored.glb,206,6641856

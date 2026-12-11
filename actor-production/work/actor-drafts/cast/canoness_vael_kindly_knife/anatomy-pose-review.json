@@ -1,0 +1,118 @@
+{
+  "controls": {
+    "helm": {
+      "travel": 0.041545721777502945,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1375
+    },
+    "spine": {
+      "travel": 0.10779129056103659,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1375
+    },
+    "upper.L": {
+      "travel": 0.12014054664978223,
+      "otherControlP90": 0.0,
+      "sampledVertices": 548
+    },
+    "upper.R": {
+      "travel": 0.11960973253646803,
+      "otherControlP90": 5.13484986074538e-08,
+      "sampledVertices": 547
+    },
+    "forearm.L": {
+      "travel": 0.08326602700176997,
+      "otherControlP90": 0.0,
+      "sampledVertices": 548
+    },
+    "forearm.R": {
+      "travel": 0.08107673368738796,
+      "otherControlP90": 5.704721597658095e-08,
+      "sampledVertices": 547
+    },
+    "thigh.L": {
+      "travel": 0.19157092805429968,
+      "otherControlP90": 0.0,
+      "sampledVertices": 772
+    },
+    "thigh.R": {
+      "travel": 0.1876536241407254,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1069
+    },
+    "shin.L": {
+      "travel": 0.11280247775211479,
+      "otherControlP90": 5.704721597658095e-08,
+      "sampledVertices": 772
+    },
+    "shin.R": {
+      "travel": 0.11040779227821128,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1069
+    },
+    "wing.L.1.hinge": {
+      "travel": 0.17019652507766184,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.L.1.leaf": {
+      "travel": 0.17396658460676234,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.L.2.hinge": {
+      "travel": 0.1533010819541902,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.L.2.leaf": {
+      "travel": 0.1332706910103662,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.L.3.hinge": {
+      "travel": 0.16814483830181157,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.L.3.leaf": {
+      "travel": 0.08829877226249744,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.R.1.hinge": {
+      "travel": 0.1702132051594403,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.R.1.leaf": {
+      "travel": 0.173968094211453,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.R.2.hinge": {
+      "travel": 0.15334115062947087,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.R.2.leaf": {
+      "travel": 0.13326216023503437,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.R.3.hinge": {
+      "travel": 0.168117720954401,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    },
+    "wing.R.3.leaf": {
+      "travel": 0.08829191805053109,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4584
+    }
+  },
+  "clearance": {
+    "independentWingLeaves": 6,
+    "sealedGlassPanelsSampled": 6
+  }
+}

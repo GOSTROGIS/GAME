@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "3ce246a248e499104ac8168fb18be8bdefb8f66247b53ff50a56ad1ce7d1b4b5",
+  "model": "hobb-marr-shade-driver-cast-rig.glb",
+  "sha256": "d7cc05ce8e5b05517e191967b3a63d6bfb15f2dc4a8fad997a2bb42310dc6d99",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

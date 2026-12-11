@@ -1,0 +1,119 @@
+{
+  "controls": {
+    "helm": {
+      "travel": 0.05884566343068782,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2497
+    },
+    "spine": {
+      "travel": 0.14976657137018243,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2497
+    },
+    "upper.L": {
+      "travel": 0.14343842819709868,
+      "otherControlP90": 0.0,
+      "sampledVertices": 676
+    },
+    "upper.R": {
+      "travel": 0.13818057398103656,
+      "otherControlP90": 0.0,
+      "sampledVertices": 948
+    },
+    "forearm.L": {
+      "travel": 0.09293371830932105,
+      "otherControlP90": 0.0,
+      "sampledVertices": 676
+    },
+    "forearm.R": {
+      "travel": 0.0927013171027206,
+      "otherControlP90": 0.0,
+      "sampledVertices": 948
+    },
+    "thigh.L": {
+      "travel": 0.1863064844159575,
+      "otherControlP90": 0.0,
+      "sampledVertices": 545
+    },
+    "thigh.R": {
+      "travel": 0.15163586206147886,
+      "otherControlP90": 0.0,
+      "sampledVertices": 282
+    },
+    "shin.L": {
+      "travel": 0.11476033188175747,
+      "otherControlP90": 0.0,
+      "sampledVertices": 545
+    },
+    "shin.R": {
+      "travel": 0.08253324547018118,
+      "otherControlP90": 1.0606555000087913e-08,
+      "sampledVertices": 282
+    },
+    "fork.L.1.tines": {
+      "travel": 0.05560316156800089,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.L.2.tines": {
+      "travel": 0.06633620329516098,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.L.3.tines": {
+      "travel": 0.09156328012679578,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.L.4.tines": {
+      "travel": 0.1287653858219146,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.L.5.tines": {
+      "travel": 0.08062711346888585,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.R.1.tines": {
+      "travel": 0.04914151059462717,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.R.2.tines": {
+      "travel": 0.060887168591331794,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.R.3.tines": {
+      "travel": 0.08680753596357609,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.R.4.tines": {
+      "travel": 0.12453822111993212,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "fork.R.5.tines": {
+      "travel": 0.0778042393380724,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    },
+    "wing.L": {
+      "travel": 0.12175642871628654,
+      "otherControlP90": 1.0606555000087913e-08,
+      "sampledVertices": 618
+    },
+    "wing.R": {
+      "travel": 0.132560469648145,
+      "otherControlP90": 0.0,
+      "sampledVertices": 618
+    }
+  },
+  "clearance": {
+    "wingCount": 2,
+    "openTuningForkGaps": 10,
+    "lightSlitThroughRays": 6
+  }
+}

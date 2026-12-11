@@ -1,0 +1,13 @@
+{
+  "joint": "wheel.spin",
+  "bones": 20,
+  "skinnedMeshes": 19,
+  "sampledVertices": 6657,
+  "movedVertices": 5344,
+  "peakTravelInModelDiagonals": 0.08660534029714446,
+  "changedPixels": 17919,
+  "modelPixels": 70473,
+  "animationClips": 0,
+  "model": "hobb-marr-shade-driver-cast-rig.glb",
+  "sha256": "d7cc05ce8e5b05517e191967b3a63d6bfb15f2dc4a8fad997a2bb42310dc6d99"
+}

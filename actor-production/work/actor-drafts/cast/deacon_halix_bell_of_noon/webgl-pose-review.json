@@ -1,0 +1,13 @@
+{
+  "joint": "wing.R",
+  "bones": 38,
+  "skinnedMeshes": 8,
+  "sampledVertices": 4899,
+  "movedVertices": 1161,
+  "peakTravelInModelDiagonals": 0.09633465217561948,
+  "changedPixels": 11514,
+  "modelPixels": 48055,
+  "animationClips": 0,
+  "model": "deacon-halix-bell-of-noon-authored.glb",
+  "sha256": "e110d3ffe68b11af0533858151792e4e56468673284b8f19bb16cfa5d804cda3"
+}

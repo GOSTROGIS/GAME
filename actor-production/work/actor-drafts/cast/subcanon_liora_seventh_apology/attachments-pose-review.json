@@ -1,0 +1,33 @@
+{
+  "upper.L": {
+    "moved": 0.0821865975388918,
+    "stationary": 0.0,
+    "vertices": 714
+  },
+  "mid.L": {
+    "moved": 0.07534799184777585,
+    "stationary": 0.0,
+    "vertices": 714
+  },
+  "lower.L": {
+    "moved": 0.08062011923339372,
+    "stationary": 0.0,
+    "vertices": 714
+  },
+  "upper.R": {
+    "moved": 0.0797472688193394,
+    "stationary": 0.0,
+    "vertices": 714
+  },
+  "mid.R": {
+    "moved": 0.07269655497565174,
+    "stationary": 0.0,
+    "vertices": 714
+  },
+  "lower.R": {
+    "moved": 0.08173512990970978,
+    "stationary": 6.120970778045955e-08,
+    "vertices": 714
+  },
+  "sha256": "d908269337ac66711f9cb7d7764366259460054530e81b7841b8e2e89d761112"
+}

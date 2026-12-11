@@ -1,0 +1,13 @@
+{
+  "joint": "halo",
+  "bones": 18,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3407,
+  "movedVertices": 2327,
+  "peakTravelInModelDiagonals": 0.06661906997167627,
+  "changedPixels": 17866,
+  "modelPixels": 72050,
+  "animationClips": 0,
+  "model": "arch-lumen-seraphel-orr-authored.glb",
+  "sha256": "f9842525dfedbb5e3bad642204b601279f73407da15812d1d824814d0867bfff"
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "fore.R",
+  "bones": 17,
+  "skinnedMeshes": 20,
+  "sampledVertices": 2300,
+  "movedVertices": 238,
+  "peakTravelInModelDiagonals": 0.01576969064250631,
+  "changedPixels": 1789,
+  "modelPixels": 65248,
+  "animationClips": 0,
+  "model": "ilar-rook-unhoused-shadow-authored.glb",
+  "sha256": "497325c1d48e70603a20141f89658f827c7542f9fcec0e425a65235087db8504"
+}

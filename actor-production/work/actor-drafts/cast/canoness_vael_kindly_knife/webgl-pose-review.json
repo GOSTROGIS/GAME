@@ -1,0 +1,13 @@
+{
+  "joint": "wing.L.3.hinge",
+  "bones": 28,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3704,
+  "movedVertices": 471,
+  "peakTravelInModelDiagonals": 0.05886618069561626,
+  "changedPixels": 6271,
+  "modelPixels": 67826,
+  "animationClips": 0,
+  "model": "canoness-vael-kindly-knife-authored.glb",
+  "sha256": "903f9d798708e9f90ad94e06fdfc9c3ed14ebbaf3c3a1ca39e3b54460fc7f891"
+}
