@@ -1,13 +1,13 @@
 {
-  "joint": "upper_arm.L",
+  "joint": "hand.L",
   "bones": 19,
-  "skinnedMeshes": 1,
-  "sampledVertices": 516,
-  "movedVertices": 141,
-  "peakTravelInModelDiagonals": 0.046568976162275684,
-  "changedPixels": 22445,
-  "modelPixels": 73826,
+  "skinnedMeshes": 7,
+  "sampledVertices": 1815,
+  "movedVertices": 1345,
+  "peakTravelInModelDiagonals": 0.08564510635130827,
+  "changedPixels": 10251,
+  "modelPixels": 71837,
   "animationClips": 0,
-  "model": "landmark-distal-torso-inset-rig.glb",
-  "sha256": "5fbd42447961f315b4386d347744e6abb42e98b15f18c9f26169f6211c5c0d3f"
+  "model": "thorn-poacher-authored.glb",
+  "sha256": "344ac251fe327ace9fc9a08c9bce06c663f6431c26d4ad0f16b18c14c5f51b44"
 }

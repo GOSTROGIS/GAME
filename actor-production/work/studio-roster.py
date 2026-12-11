@@ -38,7 +38,9 @@ def validate(path,key):
     return receipt
 def run(key):
     src=lookup[key]
-    if key in hand:
+    custom=w/'polished-renders'/key.split('/')[1]
+    manual=key in hand or (args.action=='promote' and (custom/'polish-source.json').exists() and json.loads((custom/'polish-source.json').read_text())['sha256']==digest(src))
+    if manual:
         path=w/'polished-renders'/key.split('/')[1]
     else:
         path=w/'studio-queue'/key
@@ -58,7 +60,7 @@ def run(key):
             for file in trial.iterdir():file.replace(path/file.name)
         stamp.write_text(version)
     else:
-        assert key in hand or stamp.read_text()==version,key
+        assert manual or stamp.read_text()==version,key
         receipt=validate(path,key)
         dest=w/'actor-drafts'/key/'individual-design-views'
         for angle in angles:shutil.copy2(path/(angle+'.png'),dest/(angle+'.png'))

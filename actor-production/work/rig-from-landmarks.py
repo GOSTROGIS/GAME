@@ -13,6 +13,8 @@ if '--traced' in sys.argv:
 else:
     landmarks=np.array(json.loads((folder/'landmarks.json').read_text()))
 src=folder/('mantle-draft.glb' if (folder/'mantle-draft.glb').exists() else 'textured.glb')
+if '--registered' in sys.argv:
+    src=folder/'registered.glb'
 if '--rebuilt-body' in sys.argv:
     src=folder/'body-textured.glb'
     boxes=json.loads((folder/'body-reference-bounds.json').read_text())

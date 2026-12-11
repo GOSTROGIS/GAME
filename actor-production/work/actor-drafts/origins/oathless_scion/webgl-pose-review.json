@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 20,
+  "skinnedMeshes": 5,
+  "sampledVertices": 1246,
+  "movedVertices": 802,
+  "peakTravelInModelDiagonals": 0.014058304050187948,
+  "changedPixels": 3482,
+  "modelPixels": 48214,
+  "animationClips": 0,
+  "model": "oathless-scion-authored.glb",
+  "sha256": "2b274b1b00b813588412bf1b3dc426575fc4c97f613b89b3f6c5fcaefc44e8ba"
+}

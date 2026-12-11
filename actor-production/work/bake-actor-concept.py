@@ -7,7 +7,7 @@ from scipy.ndimage import distance_transform_edt, maximum_filter
 import trimesh
 import xatlas
 
-def bake(source, concept, target):
+def bake(source, concept, target, project=None):
     mesh=next(iter(trimesh.load(source).geometry.values()))
     positions=np.asarray(mesh.vertices,dtype=np.float32)
     normals=np.array(mesh.vertex_normals,dtype=np.float32,copy=True)
@@ -40,6 +40,9 @@ def bake(source, concept, target):
     np.maximum.at(depth,(screen[:,1],screen[:,0]),positions[:,2])
     depth=maximum_filter(depth,size=5)
     uv_source=xy*[np.ptp(cols),np.ptp(rows)]+[cols.min(),rows.min()]
+    if project is not None:
+        uv_source=project(xy,reference.shape[:2])
+        uv_source=np.clip(uv_source,[0,0],[reference.shape[1]-1,reference.shape[0]-1])
     atlas=xatlas.Atlas()
     atlas.add_mesh(positions,mesh.faces.astype(np.uint32))
     pack=xatlas.PackOptions()
