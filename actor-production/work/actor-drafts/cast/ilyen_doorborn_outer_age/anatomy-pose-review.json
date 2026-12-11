@@ -1,0 +1,99 @@
+{
+  "sha256": "4c3dcaab84ef4a49401eaac0689ae67b8e46580b0d4b16c03b7b95d4080a76ea",
+  "controls": {
+    "head": {
+      "travel": 0.04353733109679412,
+      "otherControlP90": 0.0,
+      "sampledVertices": 36682
+    },
+    "rib.door": {
+      "travel": 0.01671394067983981,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8
+    },
+    "arm.0.0": {
+      "travel": 0.04601993632557976,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1014
+    },
+    "arm.0.1": {
+      "travel": 0.055965218243475334,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1968
+    },
+    "arm.0.2": {
+      "travel": 0.03131387161396517,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2554
+    },
+    "arm.1.0": {
+      "travel": 0.04251679012552635,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1006
+    },
+    "arm.1.1": {
+      "travel": 0.05992166474058478,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1988
+    },
+    "arm.1.2": {
+      "travel": 0.031090624095442592,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2554
+    },
+    "leg.0.0": {
+      "travel": 0.08546285511452661,
+      "otherControlP90": 0.0,
+      "sampledVertices": 624
+    },
+    "leg.0.1": {
+      "travel": 0.07307637738768377,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "leg.0.2": {
+      "travel": 0.03786874011335369,
+      "otherControlP90": 0.0,
+      "sampledVertices": 788
+    },
+    "leg.1.0": {
+      "travel": 0.08267397620066688,
+      "otherControlP90": 0.0,
+      "sampledVertices": 624
+    },
+    "leg.1.1": {
+      "travel": 0.06750898641505161,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "leg.1.2": {
+      "travel": 0.036715910042369695,
+      "otherControlP90": 0.0,
+      "sampledVertices": 788
+    },
+    "coat.left": {
+      "travel": 0.20555015176440972,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3048
+    },
+    "coat.right": {
+      "travel": 0.2056685265286932,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3047
+    },
+    "coat.back": {
+      "travel": 0.20569775623830805,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6145
+    }
+  },
+  "geometry": {
+    "doorOpenRaysReachingBackYoke": 12,
+    "openDepthVsClosedMin": 36.7943000793457,
+    "doorClosedRays": 12,
+    "jambDrift": 0.0,
+    "doorTravel": 0.06757787494610112,
+    "innerLintelAndJambScratches": 54,
+    "sourceAlignedFacialLandmarks": 1830
+  }
+}

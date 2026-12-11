@@ -30,7 +30,7 @@ def make(n,nr,na,point,control,m=leather,cyclic=True):
             p,x,y=point(t,a);vs.append(p);uv.append((x/320,1-y/480));key=control(t,a) if callable(control) else control;ws.append({key:1} if isinstance(key,str) else key)
             if i and (j<na-1 or cyclic):
                 k=(i-1)*na+j;l=(i-1)*na+(j+1)%na;fs.append((k,l,l+na,k+na))
-    return put(n,vs,fs,m,ws,uv)
+    return put(n,vs,[face[::-1] for face in fs],m,ws,uv)
 def interpolate(rows,t):
     tt=np.linspace(0,1,len(rows));return np.array([np.interp(t,tt,col) for col in np.array(rows).T])
 def roundcloth(n,rows,key,patch,split=False):
@@ -45,7 +45,7 @@ def roundcloth(n,rows,key,patch,split=False):
         if math.sin(ang)>.25:
             cx,cy,wx,hy=patch;u=cx+wx*math.cos(ang);v=cy+hy*(t-.5)*2
         return p,u,v
-    make(n,49,72,point,key,cyclic=not split)
+    make(n,24,40 if split else 32,point,key,cyclic=not split)
     if split:
         for a in (0,math.tau):
             ps=[point(t,a)[0] for t in np.linspace(0,1,41)];side='coat.R' if a==0 else 'coat.L'
@@ -91,7 +91,7 @@ def head(t,a):
     z+=front*(2.5*gauss(x,y,157,54,4,2.1)+2*gauss(x,y,171,54,2.5,2.0)-6.2*gauss(x,y,167,59,2.8,7)-5.8*gauss(x,y,167.3,63,3.2,2)-2.5*gauss(x,y,158,61,5,4)-3.4*gauss(x,y,164,70,6,2)-3.0*gauss(x,y,164,77,7,3))
     if math.sin(a)>.08:return (x,y,z),143+2.7*math.cos(a),42+4*math.sin(a)
     return (x,y,z),x,y
-make('Teth Varo sculpted portrait',76,112,head,'head')
+make('Teth Varo sculpted portrait',48,76,head,'head')
 roundcloth('Delegate neck',[(155,75,3,9,8),(156,85,4,9,8),(158,94,5,10,9)],'neck',(146,77,2,3))
 ell('Ear and lobe',(141.3,62.3,-1.8),(3.3,5.8,2.9),leather,'head',(141,62,1.8,3))
 # Three prohibition plaques and their rivets lie on the chest, with four separate scroll cases hung at the waist.
@@ -160,21 +160,39 @@ def scalp(t,a):
 def scalpUV(t,a):
     q=scalp(t,a)
     return q,142.9+1.8*math.sin(3*a+.9*t),42+4.0*math.sin(2.9*t+.32*a)
-make('Swept-back gray hair',45,88,scalpUV,'head')
+make('Swept-back gray hair',27,58,scalpUV,'head')
 gray=b.mat('Ash-gray hair highlights',(.130,.119,.108),.0,.81)
 deep=b.mat('Deep hair parting',(.047,.042,.037),0,.92)
-for j in range(212):
-    a=j*math.tau/212+rng.normal(0,.012);start=rng.uniform(.06,.35);stop=rng.uniform(.84,.998)
+for j in range(160):
+    a=j*math.tau/160+rng.normal(0,.012);start=rng.uniform(.06,.35);stop=rng.uniform(.84,.998)
     pts=[]
-    for t in np.linspace(start,stop,18):
+    for t in np.linspace(start,stop,13):
         aa=a+.44*(1-t)+.095*math.sin(4*t+a)
         q=scalp(t,aa);q+=np.array([math.cos(aa),0,math.sin(aa)])*.22
         pts.append(q)
     col=deep if j%4!=0 else gray
-    tube('Combed gray strands',pts,[.055]+[rng.uniform(.10,.18)]*16+[.045],col,'head',5)
+    tube('Combed gray strands',pts,[.055]+[rng.uniform(.10,.18)]*11+[.045],col,'head',5)
 face=next(o for o in bpy.context.scene.objects if o.name.startswith('Teth Varo sculpted'))
 skin=leather.copy();skin.name='Weathered portrait skin';face.data.materials[0]=skin
 nodes=skin.node_tree.nodes;links=skin.node_tree.links;shader=nodes.get('Principled BSDF')
 shader.inputs['Metallic'].default_value=0;shader.inputs['Specular IOR Level'].default_value=.23
 mul=nodes.new('ShaderNodeMixRGB');mul.blend_type='MULTIPLY';mul.inputs[0].default_value=1;mul.inputs[2].default_value=(.85,.77,.72,1)
-links.new(next(n for n in nodes if n.type=='TEX_IMAGE').outputs[0],mul.inputs[1]);links.new(mul.outputs[0],shader.inputs['Base Color'])
+links.new(next(n for n in nodes if n.type=='TEX_IMAGE').outputs[0],mul.inputs[1]);links.new(mul.outputs[0],shader.inputs['Base Color'])# Portrait film covers the front. The back uses actual repeating cloth and fitted yoke seams.
+weave=b.mat('Worn charcoal twill on coat back',(.08,.055,.052),0,.9)
+tex=weave.node_tree.nodes.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(b.out/'coat-weave.jpg'));tex.image.pack()
+weave.node_tree.links.new(tex.outputs[0],weave.node_tree.nodes.get('Principled BSDF').inputs['Base Color'])
+for ob in list(bpy.context.scene.objects):
+    if ob.type!='MESH' or not ob.name.startswith(('Open skirts','Fitted high','Tailored sleeve','Stitched sleeve cap')):continue
+    xyz=b.coords(ob);xy=b.xy(xyz);ob.data.materials.append(weave);uv=ob.data.uv_layers.active
+    for face in ob.data.polygons:
+        if face.normal.y<.26:continue
+        face.material_index=len(ob.data.materials)-1
+        for idx in face.loop_indices:
+            j=ob.data.loops[idx].vertex_index;x,y=xy[j]
+            uv.data[idx].uv=(x/43+.07*math.sin(y*.024),y/70+.03*math.sin(x*.09))
+yoke=[(119,107,12),(128,113,21),(141,119,26),(157,122,29),(174,117,26),(188,111,20),(198,107,14)]
+for dy in [0,.9]:
+    tube('Double stitched back yoke',[(x,y+dy,z) for x,y,z in yoke],[.39]*len(yoke),calf,'back',6)
+for side in [-1,1]:
+    ps=[coat(t,math.pi+side*(.03+.045*t))[0] for t in np.linspace(.12,.99,40)]
+    tube('Back pleat in the tailored skirt',ps,[.73]*len(ps),calf,'coat.rear',7)

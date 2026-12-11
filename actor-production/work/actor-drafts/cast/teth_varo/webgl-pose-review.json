@@ -1,13 +1,13 @@
 {
-  "joint": "upper_arm.L",
-  "bones": 19,
-  "skinnedMeshes": 1,
-  "sampledVertices": 522,
-  "movedVertices": 114,
-  "peakTravelInModelDiagonals": 0.07329886269989908,
-  "changedPixels": 19074,
-  "modelPixels": 84739,
+  "joint": "staff",
+  "bones": 30,
+  "skinnedMeshes": 22,
+  "sampledVertices": 11254,
+  "movedVertices": 639,
+  "peakTravelInModelDiagonals": 0.014915334880137172,
+  "changedPixels": 5073,
+  "modelPixels": 75308,
   "animationClips": 0,
-  "model": "landmark-rig.glb",
-  "sha256": "1aa983853a012543d2136b7474dd82823e2571f2a44aee4e72a1c14b15db34ba"
+  "model": "teth-varo-authored.glb",
+  "sha256": "1902d33f03e2f2eeff0fe24f38fa38f7c12e4cb3a805e6364e95810c7eac8f40"
 }

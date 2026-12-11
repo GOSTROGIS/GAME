@@ -15,8 +15,8 @@
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
   },
   "outputs/actor-production-gallery.html": {
-   "bytes": 1607439,
-   "sha256": "3105f15f6bc4b7f28b5910a90d7364f4958139544662e1b8e99d6b4871079dfc"
+   "bytes": 1606825,
+   "sha256": "4009f1538b0d4bb92ce6eb3635e15e818675e0e32d9ac956a3b078c5f7ea1051"
   },
   "outputs/actor-reference-roster.csv": {
    "bytes": 35394,
@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 32687,
-   "sha256": "50fc9042f2ca97fe3db47b0dcfedebb850d2fc5915c4eb8abccb677dee4152af"
+   "bytes": 32684,
+   "sha256": "dbcfc19f7381b518753deccee67042ca3c69b3622339f80c28772610a0d219af"
   },
   "outputs/aisle-floater-pose.png": {
    "bytes": 129920,
@@ -802,6 +802,22 @@
    "bytes": 100270,
    "sha256": "5fe6e57a0832b7a36c204f997c593dfc60da5af75105028b47985466f7acbe39"
   },
+  "outputs/ilyen-delegate-face-review.jpg": {
+   "bytes": 71220,
+   "sha256": "77efafb8e581a39daf9c754c48099cec38a0661a19e3b34f35552f39259555b9"
+  },
+  "outputs/ilyen-delegate-studio-review.jpg": {
+   "bytes": 61391,
+   "sha256": "a1b089e68472f266b9446372d0eba94001adc293c6546423a552b7df0e21faf0"
+  },
+  "outputs/ilyen-doorborn-outer-age-pose.png": {
+   "bytes": 87939,
+   "sha256": "051d2b876f4a1a85fb3a70551d15fadb425e5cfaa000ce155348f8ea5896485b"
+  },
+  "outputs/ilyen-doorborn-outer-age-rebuild.jpg": {
+   "bytes": 49623,
+   "sha256": "62490c56c322c836e95164dc5696a362d87b0909aa34b518502b197c7f7f3008"
+  },
   "outputs/interval-thief-pose.png": {
    "bytes": 110419,
    "sha256": "5660587beaf2dfd1c10c192bbb6fec54bab91dd07532885fae38545fca211d79"
@@ -1507,8 +1523,8 @@
    "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
   },
   "outputs/studio-model-repair-log.csv": {
-   "bytes": 17855,
-   "sha256": "cbccd3deeb85b143d42ebbedcbd5edc57675b7b1f98b816ce550f2031cc85721"
+   "bytes": 18186,
+   "sha256": "385084a1d75fcd155936644fc9abde47a7dd5742354dc193f8be43f1d6474026"
   },
   "outputs/subcanon_liora_seventh_apology-special-pose.png": {
    "bytes": 205222,
@@ -1523,12 +1539,12 @@
    "sha256": "2207644e2de5fa932be3fa5060f0e81a1da8301be7f46f5ebfc36ad12711ee3b"
   },
   "outputs/teth-varo-pose.png": {
-   "bytes": 121463,
-   "sha256": "b0c074f7139f3bc8163017b8d4c57664c124d8e35f757df11b07754cf9a8cd41"
+   "bytes": 120335,
+   "sha256": "a237edfbb14aa78e6effb1770c65334e9ea86388363d8e3a5bcf80d7b9097f38"
   },
   "outputs/teth-varo-rebuild.jpg": {
-   "bytes": 58802,
-   "sha256": "4f5a68a87ad72ac690bfeecfefb0a1c7c796707eaf9ef174a980d1403d105949"
+   "bytes": 59015,
+   "sha256": "612be646a806f3c976976b3c306c8d4a0d7e129562ef6492fbdde57f040fc8f4"
   },
   "outputs/thorn-poacher-bow-comparison.jpg": {
    "bytes": 62776,
@@ -14518,6 +14534,10 @@
    "bytes": 364,
    "sha256": "e22a1c6481954d589e8b82352f9dff75eac4e6ce3d696eb82e90f8e5de74dea1"
   },
+  "work/actor-drafts/cast/ilyen_doorborn_outer_age/anatomy-pose-review.json": {
+   "bytes": 2532,
+   "sha256": "a53aa8d11de4a8ca9cb8772438e42d7e0b8fe3e418673f8a15ef82658ae517af"
+  },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/cast-correspondences.json": {
    "bytes": 4685,
    "sha256": "a82385d94bb43f0926bda5089225365d63b7d3257efd54a7922c18334a1c2926"
@@ -14526,37 +14546,45 @@
    "bytes": 1089,
    "sha256": "4205bdc5fc285789ce0d12139ecceb510d0415ec04376e9c8783d45e46c29b89"
   },
+  "work/actor-drafts/cast/ilyen_doorborn_outer_age/encounter-pose-review.json": {
+   "bytes": 2532,
+   "sha256": "a53aa8d11de4a8ca9cb8772438e42d7e0b8fe3e418673f8a15ef82658ae517af"
+  },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/geometry-review.json": {
    "bytes": 76,
    "sha256": "35ae220336cbef81384cc1477dd3cbde74bdde2171870d6b3d0886b303d10c6e"
+  },
+  "work/actor-drafts/cast/ilyen_doorborn_outer_age/ilyen-doorborn-outer-age-authored.glb": {
+   "bytes": 6325672,
+   "sha256": "4c3dcaab84ef4a49401eaac0689ae67b8e46580b0d4b16c03b7b95d4080a76ea"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/ilyen-doorborn-outer-age-cast-rig.glb": {
    "bytes": 4366592,
    "sha256": "dc40c8587119d6ca355f86d530fd7a7f60ad77a952255ca062214c2ef44938a7"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/individual-design-views/combat.png": {
-   "bytes": 219806,
-   "sha256": "a5b2f594e72201d7bbceb89d888a6695353c13382ddb2b861c83ac9e38b99a53"
+   "bytes": 221645,
+   "sha256": "4f48b4b550225a5f110bcaa398bdd2471f534809c6d5db72ac237c2fb3744a12"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/individual-design-views/front.png": {
-   "bytes": 221799,
-   "sha256": "b87c84094f4a49ed1afabdd220e07877d68b640273caff92c94598c723f91764"
+   "bytes": 218631,
+   "sha256": "090e8516d97c49d99ed4be034f5e363bd267f816a0efa78c39b41acca1ef015e"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/individual-design-views/rear.png": {
-   "bytes": 214314,
-   "sha256": "c368b30c8e24912592d1270913212f5de963c36e236bee94d8043da0b1a8d86e"
+   "bytes": 212769,
+   "sha256": "2ae4ed5c0c37c2a2dbdb6964a45a95f06fb76ef78f519aecfdc992a1b0f11773"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/individual-design-views/review-source.json": {
    "bytes": 71,
-   "sha256": "976f7d6e88e446baa485702282f6069f49810fb56f21df970618f8531b628eac"
+   "sha256": "e068094329255e391802b572d55e1855d798ec16f009c340bf3debf48b3d8501"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/individual-design-views/side.png": {
-   "bytes": 210301,
-   "sha256": "2850f232f9b7198cd5007f71de1a96e5990a76761a98c5e60504fa6e3d5a32fa"
+   "bytes": 202326,
+   "sha256": "c8ef2fa339df101bfb118ad9de9875e7ab3daec0c13f9f28bffb94091f6ac3d9"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/individual-design-views/studio-review.json": {
    "bytes": 385,
-   "sha256": "d6441cd8e3cf912d059a67e8c3e4efbae9c814a92796b71ef0cda35120e2f33c"
+   "sha256": "07250369e03d7ab32e2420de1baa79ee83f1f983153f6518cb704316b4edcb31"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/landmark-traced-distal-torso-inset-spread-0.085-deformation.json": {
    "bytes": 643,
@@ -14595,8 +14623,8 @@
    "sha256": "6f2452ce9979f867249d3688ffab8bc2bd3c89b36afb47a896322f452e222f99"
   },
   "work/actor-drafts/cast/ilyen_doorborn_outer_age/webgl-pose-review.json": {
-   "bytes": 380,
-   "sha256": "ad1b0a238418a89b4b56b44d9e7e737895c35fb98f11d45de1d2acd2aafcce65"
+   "bytes": 381,
+   "sha256": "942139d18d484a4198f4c0cdd5be73a47db9f7755fc4e6cc3a4b9296f45e2fa0"
   },
   "work/actor-drafts/cast/iress_pike_thaw_witness/concept-candidate.png": {
    "bytes": 2574203,
@@ -20510,29 +20538,33 @@
    "bytes": 547,
    "sha256": "9066c5db53e157b123e983148104b48e0dcd6d4d6e189ca3dd590331528e3f0c"
   },
+  "work/actor-drafts/cast/teth_varo/encounter-pose-review.json": {
+   "bytes": 360,
+   "sha256": "f75643d5ffb33a1f94109b9acf9488c113bc9ef43b7c7bd2d3f1c61a51e50ecd"
+  },
   "work/actor-drafts/cast/teth_varo/individual-design-views/combat.png": {
-   "bytes": 253296,
-   "sha256": "9fba8b469a9a338fe3c1440481a1dd2b27021151020024910592d845cd41a494"
+   "bytes": 239749,
+   "sha256": "2777ac00c748ae1890798e5df945e17eecc5cdf0de1a8888ee142cecf9b577da"
   },
   "work/actor-drafts/cast/teth_varo/individual-design-views/front.png": {
-   "bytes": 258212,
-   "sha256": "2d51642d0f6d7928259a2498952f80943a29542a174d928c8c1200f6d9d2302c"
+   "bytes": 239504,
+   "sha256": "9a186da97bad2501621c3a6f499e52eb147d31615d8d79f89379a116e935893b"
   },
   "work/actor-drafts/cast/teth_varo/individual-design-views/rear.png": {
-   "bytes": 234302,
-   "sha256": "961e123aeef1685fc98095a6d02a01d849893c7022319b2479f162ece14f8e50"
+   "bytes": 226672,
+   "sha256": "69a42aedfaa41b7a7c12c8dd465160abcd55369c969f091a0131da56efcaedb0"
   },
   "work/actor-drafts/cast/teth_varo/individual-design-views/review-source.json": {
-   "bytes": 50,
-   "sha256": "ad85e9fcfdc51824fd31a6354948263720f0403e0ecbcaf933438c794896c3de"
+   "bytes": 56,
+   "sha256": "3c8fd13aae990ff23789fb84a5a9d1255ec657d2c84d2ee6c2ef12eb344f0994"
   },
   "work/actor-drafts/cast/teth_varo/individual-design-views/side.png": {
-   "bytes": 231547,
-   "sha256": "c496d61196d42a6076b7b3820f06fb1adfb3dff58305f539057dabdbf4d4a5db"
+   "bytes": 214125,
+   "sha256": "bef1284a5127ce7be282e1affb880b1c7a24b0750550777222478eed800421aa"
   },
   "work/actor-drafts/cast/teth_varo/individual-design-views/studio-review.json": {
-   "bytes": 364,
-   "sha256": "a357f7881f5834b8e4a7cfe2ce3691f20f94d5201b14c4b41554dba9a0e5f953"
+   "bytes": 370,
+   "sha256": "f40f1211ad2504a70ae368e3a30a694387ffc492b2ff45954f108268864b2b56"
   },
   "work/actor-drafts/cast/teth_varo/landmark-distal-torso-inset-deformation.json": {
    "bytes": 662,
@@ -20582,6 +20614,10 @@
    "bytes": 432,
    "sha256": "65886d93e625282224621859695d19120c0ec86615a9245185af3796a5c6218d"
   },
+  "work/actor-drafts/cast/teth_varo/teth-varo-authored.glb": {
+   "bytes": 4311400,
+   "sha256": "1902d33f03e2f2eeff0fe24f38fa38f7c12e4cb3a805e6364e95810c7eac8f40"
+  },
   "work/actor-drafts/cast/teth_varo/textured.glb": {
    "bytes": 3415408,
    "sha256": "ebb51a3845af5c561334571301cf571437f8ff0f1c162ab85bf8342b2e6c6002"
@@ -20590,9 +20626,13 @@
    "bytes": 548,
    "sha256": "a8f73bb0e8e9a527b6547b8f36d64a2e58fdeafc00f65fc11f9f942153751512"
   },
+  "work/actor-drafts/cast/teth_varo/ward-pose-review.json": {
+   "bytes": 3365,
+   "sha256": "d9877143331864d49c8d3eaca139047e9bc41944ca8b9875b9cdbfc8e8bf6b08"
+  },
   "work/actor-drafts/cast/teth_varo/webgl-pose-review.json": {
-   "bytes": 364,
-   "sha256": "0885667b5a1916f0f7ea72463c437c59ae6e0c86e24d10535a5526deef5393cb"
+   "bytes": 367,
+   "sha256": "74b1e88f0fd57ef81506ca3729c9a8740746ec97b22711f4fb3e0c3c610ceda3"
   },
   "work/actor-drafts/cast/tima_vale_twice_born/cast-correspondences.json": {
    "bytes": 4683,
@@ -22214,6 +22254,10 @@
    "bytes": 1046,
    "sha256": "2bdd7541f46a43b7c5d29df3ee52ec77e29a76c221fe765bcc3b556cabf126ef"
   },
+  "work/bake-teth-tailoring.py": {
+   "bytes": 730,
+   "sha256": "a390bf8f424e5da9bac191d5705c4bccc8e0acc8cdce54b1aff7b9ceda4d7991"
+  },
   "work/basket-work.py": {
    "bytes": 3726,
    "sha256": "02212b4feeeab9e244e11a6cce237b8af15cf42236a987566557c857f0be3721"
@@ -22363,8 +22407,8 @@
    "sha256": "0d173d87b5a0c3422a529e4e305ab33705381b8f7a9d8463f011b29cbbc88cc1"
   },
   "work/build-ilyen-delegate.py": {
-   "bytes": 8557,
-   "sha256": "09bdf068b6f5bcc22f464bdff7abd5e848d945fdc947a6e8458126acd6064400"
+   "bytes": 22052,
+   "sha256": "3cb8583d62d24d27cc7c03fc7e6f950605f94336594d7b310d97ce3cbb864512"
   },
   "work/build-keeper.py": {
    "bytes": 8785,
@@ -22614,6 +22658,10 @@
    "bytes": 2327,
    "sha256": "b73bdd56eb58ebda07b7298bb4fe70918f903ea1749addc0ad7abcd4af35ecdd"
   },
+  "work/compare-ilyen-delegate.py": {
+   "bytes": 1697,
+   "sha256": "6288226d44f03f8270dd2b3e61dc20ba62b35ca1e5445a0e7a2572ca7d9682f7"
+  },
   "work/compare-measures.py": {
    "bytes": 797,
    "sha256": "04e52aff3fecdce19f1cd439fd8ef99818e4c1e5a6f42783297207b55f624dc4"
@@ -22755,8 +22803,12 @@
    "sha256": "2dc094b73bdf33cd1c5d00dcc87e07c16b9082ea9a95b143b19b985b585877bf"
   },
   "work/fit-ilyen-likeness.py": {
-   "bytes": 3808,
-   "sha256": "a8c9af3687047311adfd84db88932ae4e9f57e066bbb6271b4546b22f4c4577f"
+   "bytes": 5410,
+   "sha256": "a93f1f9b591b2d032928f88d375b25f7bb26a346a25f08aa243d7a2191830cf1"
+  },
+  "work/fit-ilyen-wool.py": {
+   "bytes": 1056,
+   "sha256": "8c9a574cba9b1b71adcd73be991c5709cd8ff661601af2918284ef90e9f61e5a"
   },
   "work/fog_loaner-rushes.py": {
    "bytes": 5601,
@@ -23054,6 +23106,10 @@
    "bytes": 4699,
    "sha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
   },
+  "work/render-ilyen-face.py": {
+   "bytes": 4901,
+   "sha256": "85a0cfe9df80a4870b077978f8b7be2f7acb4ce59a12c726acd2f2b07492067d"
+  },
   "work/render-ready-actors.py": {
    "bytes": 3142,
    "sha256": "5c747607a35f107ee7d150224685f96ce804f5518fb637bd4a8f135985e99492"
@@ -23211,8 +23267,8 @@
    "sha256": "18a21dff79411eb42e001e08fe2befca442780665800e9335977903c1ca83a50"
   },
   "work/run-breath-garment.ps1": {
-   "bytes": 926,
-   "sha256": "d9bf5316f2613005f3d4e8dabab5534f97c149f5ec686ade3033b3cfb524ea70"
+   "bytes": 1390,
+   "sha256": "54d92c8a12041d4bd4b16b3ea972d8bf6a7416de4623911df501f214f1219d0f"
   },
   "work/run-breath.ps1": {
    "bytes": 878,
@@ -23241,6 +23297,10 @@
   "work/run-gutter.ps1": {
    "bytes": 910,
    "sha256": "ecf6866ccb8f8074b9b1a900cc7014c690837a401930e96e41850c5e195d98ff"
+  },
+  "work/run-ilyen-delegate.ps1": {
+   "bytes": 933,
+   "sha256": "b15119350a1afbeb24ccc40869e598dc191a703f2faafe5d3d86d5a555524c77"
   },
   "work/run-keeper.ps1": {
    "bytes": 874,
@@ -23579,8 +23639,8 @@
    "sha256": "13bfbea3504e13019814cf910e7b9792f3ec108437b545f898863e2c7545f9d9"
   },
   "work/teth-legate.py": {
-   "bytes": 12401,
-   "sha256": "cd6960746a00ac20c1805cee4768dbd9edc12ce02987c9573e0f6c62785b069b"
+   "bytes": 13804,
+   "sha256": "9f5d1668c9ca2cf587664bb174ff535ab9d952fef65c674dceba3d52a5b1bd43"
   },
   "work/texture-drawerling.py": {
    "bytes": 1131,

@@ -1,13 +1,13 @@
 {
-  "joint": "hand.R",
-  "bones": 20,
-  "skinnedMeshes": 8,
-  "sampledVertices": 1237,
-  "movedVertices": 84,
-  "peakTravelInModelDiagonals": 0.021640699493689457,
-  "changedPixels": 3492,
-  "modelPixels": 83289,
+  "joint": "rib.door",
+  "bones": 21,
+  "skinnedMeshes": 20,
+  "sampledVertices": 8884,
+  "movedVertices": 8,
+  "peakTravelInModelDiagonals": 0.010776198666286627,
+  "changedPixels": 202,
+  "modelPixels": 64483,
   "animationClips": 0,
-  "model": "ilyen-doorborn-outer-age-cast-rig.glb",
-  "sha256": "dc40c8587119d6ca355f86d530fd7a7f60ad77a952255ca062214c2ef44938a7"
+  "model": "ilyen-doorborn-outer-age-authored.glb",
+  "sha256": "4c3dcaab84ef4a49401eaac0689ae67b8e46580b0d4b16c03b7b95d4080a76ea"
 }

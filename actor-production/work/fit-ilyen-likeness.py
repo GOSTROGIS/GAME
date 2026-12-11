@@ -24,14 +24,33 @@ anchors=[(153,170,3),(162,145,-9),(188,116,-23),(208,110,-27),(237,107,-24),(251
  (224,247,-30),(238,249,-34),(249,247,-31),(240,258,-39),(228,263,-37),(211,258,-29),(195,249,-20),(182,235,-17),(156,211,1)]
 land=np.array(rim+anchors,float);interp=RBFInterpolator(land[:,:2],land[:,2],kernel='thin_plate_spline',smoothing=.15)
 gx,gy=np.meshgrid(np.arange(139,280,3.5),np.arange(89,282,3.5));q=np.column_stack((gx.ravel(),gy.ravel()));mask=Mask(np.array(rim)[:,:2]);p=np.unique(np.vstack((land[:,:2],q[mask.contains_points(q)])),axis=0);tri=Delaunay(p).simplices;tri=tri[mask.contains_points(p[tri].mean(axis=1),radius=.01)]
-np.savez(w/'ilyen-likeness.npz',xy=p,z=interp(p),tri=tri,rim=np.array(rim))
+from scipy.ndimage import gaussian_filter,map_coordinates
+yyg,xxg=np.indices((374,340));cz=interp(np.column_stack((xxg.ravel(),yyg.ravel()))).reshape(374,340);cz=gaussian_filter(cz,3.6)
+# Soften solver overshoot across the orbit and nasolabial hollow, while retaining the measured nose-tip projection.
+z=map_coordinates(cz,[p[:,1],p[:,0]],order=1);np.savez(w/'ilyen-likeness.npz',xy=p,z=z,tri=tri,rim=np.array(rim),depth_map=cz)
 # A matte, warm-brown diffuse study retains facial blush, brows and lips while compressing the hard silver highlights of the original render.
+raw=Image.open(next((w/'GAME/assets/characters/npcs/charnel-households').glob('ilyen-doorborn-outer*.png')));sw,sh=raw.size
+raw.crop((int(106*sw/320),0,int(185*sw/320),int(87*sh/480))).resize((340,374)).convert('RGB').save(w/'ilyen-face-study.jpg')
 src=Image.open(w/'ilyen-face-study.jpg').convert('RGB');arr=np.array(src)/255.;v=arr@np.array([.2126,.7152,.0722]);from scipy.ndimage import gaussian_filter
 micro=v-gaussian_filter(v,2.1);illum=np.clip(gaussian_filter(v,3.6),0,.49);base=.18+.37*illum+.12*np.tanh(micro*3)
 rgb=np.stack((base*1.05,base*.69,base*.51),axis=2)
 # Quiet dark-brown brows and mouth line, without baking a metallic reflection across cheeks or forehead.
 for xa,ya,xb,yb,amount in [(178,127,225,146,.28),(246,132,274,150,.25),(218,223,262,237,.14)]:
  yy,xx=np.indices(v.shape);env=np.exp(-((xx-(xa+xb)*.5)/((xb-xa)*.55))**4-((yy-(ya+yb)*.5)/((yb-ya)*.45))**4);rgb*=1-(amount*env*(1-np.clip(v*2,0,.9)))[:,:,None]
+yy,xx=np.indices(v.shape)
+# Preserve the delegate's exact eyelid shape, iris size, nostrils and closed-mouth expression from the portrait.
+# Suppress baked chrome highlights over skin; the studio supplies the light on the sculpted cheeks and brow.
+base=.185+.21*np.minimum(.42,gaussian_filter(v,6))+.065*np.tanh(micro*2.4)
+rgb=np.stack((base*1.12,base*.77,base*.63),axis=2)
+for xc,yc,rx,ry,kind in [(201,157,22,10,'eye'),(261,160,14,8.3,'eye'),(201,137,25,8,'brow'),(259,141,17,8,'brow'),(239,232,23,10,'mouth'),(246,195,19,7,'nose')]:
+ env=np.exp(-((xx-xc)/rx)**4-((yy-yc)/ry)**4)[:,:,None];detail=np.clip(v,0,.57)
+ if kind=='eye':local=np.stack((.055+.90*detail,.042+.77*detail,.041+.69*detail),axis=2)
+ elif kind=='mouth':local=np.stack((.135+.68*detail,.071+.50*detail,.076+.45*detail),axis=2)
+ elif kind=='brow':local=np.stack((.070+.38*detail,.053+.29*detail,.044+.25*detail),axis=2)
+ else:local=np.stack((.105+.49*detail,.071+.36*detail,.059+.30*detail),axis=2)
+ rgb=(1-env)*rgb+env*local
 Image.fromarray(np.uint8(np.clip(rgb,0,1)*255)).save(w/'ilyen-skin-albedo.png')
 print('Fitted',len(p),'portrait vertices,',len(tri),'facial triangles')
+
+
 

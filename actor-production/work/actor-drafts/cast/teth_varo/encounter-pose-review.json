@@ -1,0 +1,10 @@
+{
+  "sha256": "1902d33f03e2f2eeff0fe24f38fa38f7c12e4cb3a805e6364e95810c7eac8f40",
+  "sealedCaseSamples": 12,
+  "parchmentSamplesAfterOpening": 12,
+  "caseOpeningOtherMotion": 0.0,
+  "independentStepTravel": 0.3172470577669081,
+  "staffAndOtherFootMotionDuringStep": 0.0,
+  "staffArcTravel": 0.4538819563005223,
+  "maxOtherMotionWhenScrollDrawn": 0.0
+}
