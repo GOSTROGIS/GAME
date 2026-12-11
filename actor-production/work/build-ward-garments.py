@@ -28,7 +28,7 @@ def ell(c,rr,base,material,patch=None,N=12,L=8):
  add(points,fs,base,material,patch)
 def flush():
  for m,(V,F,G,U) in buffers.items():
-  o=obj(m.name,[pt(*p) for p in V],F,m);layer=o.data.uv_layers.new(name='Ward source');groups={}
+  o=obj(m.name,[pt(*p) for p in V],F,m);layer=o.data.uv_layers.new(name='Paint' if actor=='night_physician' else 'Ward source');groups={}
   for i,n in enumerate(G):
    if n not in groups:groups[n]=[]
    groups[n].append(i)
@@ -42,4 +42,5 @@ exec(compile((w/(actor+'-ward.py')).read_text(encoding='utf-8-sig'),'ward form',
 flush()
 s=(w/'build-charnel.py').read_text(encoding='utf-8-sig');exec(s[s.index('meshes=[o for o'):s.index("if actor.startswith('mother'):")])
 proof=inspect();(out/'anatomy-pose-review.json').write_text(json.dumps({'isolatedControls':report,'geometry':proof},indent=2));print(len(report),'isolated control checks;',proof)
+
 

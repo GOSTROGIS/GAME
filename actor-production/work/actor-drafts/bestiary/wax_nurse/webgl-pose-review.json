@@ -1,0 +1,13 @@
+{
+  "joint": "flame",
+  "bones": 16,
+  "skinnedMeshes": 11,
+  "sampledVertices": 2335,
+  "movedVertices": 178,
+  "peakTravelInModelDiagonals": 0.006796363574907343,
+  "changedPixels": 145,
+  "modelPixels": 89360,
+  "animationClips": 0,
+  "model": "wax-nurse-authored.glb",
+  "sha256": "5469d93281e57973a0d6fdb447808d321ad7e410e0394cd6b7a2a1979dd70550"
+}

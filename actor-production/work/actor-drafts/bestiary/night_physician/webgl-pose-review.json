@@ -1,0 +1,13 @@
+{
+  "joint": "cord.draw",
+  "bones": 23,
+  "skinnedMeshes": 10,
+  "sampledVertices": 5103,
+  "movedVertices": 1260,
+  "peakTravelInModelDiagonals": 0.016752228461932375,
+  "changedPixels": 739,
+  "modelPixels": 82749,
+  "animationClips": 0,
+  "model": "night-physician-authored.glb",
+  "sha256": "95d6d12ac9510725a559836a385263c5626bbb2cd9eca17e4bf06c83753657ea"
+}

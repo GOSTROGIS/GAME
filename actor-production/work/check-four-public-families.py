@@ -8,6 +8,8 @@ pages = Path(sys.argv[1]).resolve()
 catalog = json.loads((pages/'site/model-catalog/catalog.json').read_text())
 actors = catalog['actors']
 families = {'black_sluice','echo_choir','glasswood','ossuary_vermin'}
+if '--ward' in sys.argv[2:]:
+    families.add('shuttered_ward')
 roster = json.loads((work/'GAME/assets/3d/actors/roster.json').read_text())
 selected = [row for row in roster if row['family'] in families]
 base = 'https://gostrogis.github.io/GAME/'
@@ -29,11 +31,11 @@ def check(row):
         path = 'models/'+section+'/'+key.replace('/','-')+'.webp'
         assert hashlib.sha256(live(path)).digest() == hashlib.sha256((pages/'dist/gallery'/path).read_bytes()).digest()
 assert len(actors) == len({a['sha256'] for a in actors.values()}) == 298
-assert len(selected) == 36, [(f,len([r for r in selected if r['family']==f])) for f in families]
+assert len(selected) == (42 if len(families) == 5 else 36), [(f,len([r for r in selected if r['family']==f])) for f in families]
 for f in families:
     index = live('bestiary/families/'+f+'/')
     for row in selected:
         if row['family'] == f: assert ('/forms/'+row['key'].split('/')[1]+'/').encode() in index
 with concurrent.futures.ThreadPoolExecutor(8) as pool: list(pool.map(check,selected))
-print('4 family indexes, 36 linked profiles, 72 exact public images, 298 distinct GLBs')
+print(f'{len(families)} family indexes, {len(selected)} linked profiles, {2*len(selected)} exact public images, {len(actors)} distinct GLBs')
 print('Tested rigs by section', {s:sum(v['webgl'] for k,v in actors.items() if k.startswith(s+'/')) for s in {k.split('/')[0] for k in actors}})

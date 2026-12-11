@@ -1,0 +1,92 @@
+{
+  "isolatedControls": {
+    "candle": {
+      "travel": 0.030222837467765086,
+      "otherControlP90": 0.0,
+      "sampledVertices": 816
+    },
+    "flame": {
+      "travel": 0.018208699276061384,
+      "otherControlP90": 0.0,
+      "sampledVertices": 178
+    },
+    "collar": {
+      "travel": 0.05187386313754748,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1176
+    },
+    "sleeve.0.0": {
+      "travel": 0.04019895767209422,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1368
+    },
+    "sleeve.0.1": {
+      "travel": 0.027621896013409322,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "sleeve.0.2": {
+      "travel": 0.024244770375560252,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1260
+    },
+    "sleeve.1.0": {
+      "travel": 0.04717921541011888,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1368
+    },
+    "sleeve.1.1": {
+      "travel": 0.02748522517893503,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "sleeve.1.2": {
+      "travel": 0.0265741791885646,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1260
+    },
+    "skirt.0": {
+      "travel": 0.23150465568331505,
+      "otherControlP90": 0.0,
+      "sampledVertices": 286
+    },
+    "skirt.1": {
+      "travel": 0.18278814515406142,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1018
+    },
+    "skirt.2": {
+      "travel": 0.18670787433856217,
+      "otherControlP90": 0.0,
+      "sampledVertices": 604
+    },
+    "skirt.3": {
+      "travel": 0.18223107246098127,
+      "otherControlP90": 0.0,
+      "sampledVertices": 803
+    },
+    "skirt.4": {
+      "travel": 0.2154460883282798,
+      "otherControlP90": 0.0,
+      "sampledVertices": 567
+    },
+    "skirt.5": {
+      "travel": 0.23478768111521506,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    }
+  },
+  "geometry": {
+    "emptyApronProbeDepth": [
+      22.22583770751953,
+      22.31175422668457,
+      23.687992095947266,
+      23.9461612701416,
+      22.268848419189453,
+      23.68809700012207
+    ],
+    "candleFrontDepth": -21.072416305541992,
+    "waxToBackClearance": 43.29825401306152,
+    "suspendedSleeves": 2
+  }
+}

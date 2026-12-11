@@ -13,7 +13,17 @@ def linenpanel(name,sections,n,keyfun,cut,phase=.0):
    a=math.tau*(i+.5)/n;vs=[rows[j][i],rows[j][i+1],rows[j+1][i+1],rows[j+1][i]];q=np.mean(vs,axis=0)
    if cut(q,a,j):continue
    back=np.cos(a)<-.25;g=[keyfun(*v,a) for v in vs]
-   add(vs,[(0,1,2,3)],g,cloth,((227+15*np.sin(a*2),365+j*3,6.4,9) if back else None))
+   add(vs,[(0,1,2,3)],g,cloth)
+   if back:
+    # A continuous grain direction on the rear prevents identical tiles appearing between cloth folds.
+    rearuv=[]
+    for x,y,z in vs:
+     if actor=='wax_nurse':
+      u=199+(x-212)*.24;v=319+(y-98)*.32
+     else:
+      u=244+(x-211)*.09;v=314+(y-76)*.34
+     rearuv.append((u/W,1-v/H))
+    buffers[cloth][3][-4:]=rearuv
 def sewn_strip(p,q,ws,key,matl=cloth,jag=.0,patch=None):
  p=np.array(p);q=np.array(q);axis=q-p;perp=np.array([axis[1],-axis[0],0.]);perp/=max(np.linalg.norm(perp),.1);points=[];fs=[]
  for j,t in enumerate(np.linspace(0,1,25)):
@@ -50,3 +60,4 @@ def collar(rings,key,patch):
  for k in range(N):
   i=(k+1)%N;quad([last[k],last[i],inner[i],inner[k]],key,cloth,patch);quad([inner[k],inner[i],far[i],far[k]],key,lining,patch)
  add(far,[tuple(range(N))],key,pitch)
+

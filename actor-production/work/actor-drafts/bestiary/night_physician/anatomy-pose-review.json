@@ -1,0 +1,120 @@
+{
+  "isolatedControls": {
+    "collar": {
+      "travel": 0.05527127662648589,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1176
+    },
+    "cord.draw": {
+      "travel": 0.0034626675504288214,
+      "otherControlP90": 0.0,
+      "sampledVertices": 468
+    },
+    "sleeve.0.0": {
+      "travel": 0.036645351605928335,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1368
+    },
+    "sleeve.0.1": {
+      "travel": 0.024932748789273835,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "sleeve.0.2": {
+      "travel": 0.02007999746229605,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1260
+    },
+    "sleeve.1.0": {
+      "travel": 0.03391331962204625,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1368
+    },
+    "sleeve.1.1": {
+      "travel": 0.025196841857585948,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "sleeve.1.2": {
+      "travel": 0.020029758877914836,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1260
+    },
+    "inward_arm.0.0": {
+      "travel": 0.05259035233909561,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "inward_arm.0.1": {
+      "travel": 0.03593407488319362,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "inward_arm.1.0": {
+      "travel": 0.05490361140690909,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    },
+    "inward_arm.1.1": {
+      "travel": 0.03810532957155599,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "light.0": {
+      "travel": 0.03349745848292374,
+      "otherControlP90": 0.0,
+      "sampledVertices": 448
+    },
+    "light.1": {
+      "travel": 0.033497471479170315,
+      "otherControlP90": 0.0,
+      "sampledVertices": 448
+    },
+    "light.2": {
+      "travel": 0.030747297352378928,
+      "otherControlP90": 0.0,
+      "sampledVertices": 448
+    },
+    "light.3": {
+      "travel": 0.03074723030274984,
+      "otherControlP90": 0.0,
+      "sampledVertices": 448
+    },
+    "hem.0": {
+      "travel": 0.21013203912489356,
+      "otherControlP90": 0.0,
+      "sampledVertices": 519
+    },
+    "hem.1": {
+      "travel": 0.18338682520110064,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1246
+    },
+    "hem.2": {
+      "travel": 0.1800160389106406,
+      "otherControlP90": 0.0,
+      "sampledVertices": 315
+    },
+    "hem.3": {
+      "travel": 0.18570804855534895,
+      "otherControlP90": 0.0,
+      "sampledVertices": 561
+    },
+    "hem.4": {
+      "travel": 0.18527257331238267,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1230
+    },
+    "hem.5": {
+      "travel": 0.21267789380685814,
+      "otherControlP90": 0.0,
+      "sampledVertices": 591
+    }
+  },
+  "geometry": {
+    "vacantCollarDepthToLining": 16.36921215057373,
+    "cuffOriginArmPairs": 2,
+    "cordSagReferenceUnits": 46,
+    "separateCordAnchors": 2
+  }
+}

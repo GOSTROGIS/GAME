@@ -15,8 +15,8 @@
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
   },
   "outputs/actor-production-gallery.html": {
-   "bytes": 1621792,
-   "sha256": "a39230278337c2e196e7c062b04e17e4a192f33e2220db583c5bb9aae85866be"
+   "bytes": 1621036,
+   "sha256": "3c5be2e1ecabc4e6794805048d26523fa7130946e9343f8d4b8838cd2e01c8e3"
   },
   "outputs/actor-reference-roster.csv": {
    "bytes": 35394,
@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 28552,
-   "sha256": "6b5f647a19f4a4e9483fd598e038f00e301d48d957cb94c9515ecd93a60c67cd"
+   "bytes": 28806,
+   "sha256": "88243f4e539b5c6c22d16d1327e31aded582b9fc6f21a48bb604e017ae4e2ac1"
   },
   "outputs/aisle-floater-pose.png": {
    "bytes": 129920,
@@ -155,8 +155,8 @@
    "sha256": "1d00edbe017f4832aeb2eb54ce8d4719d0c5924f494d877bfa4c2c75a74953ba"
   },
   "outputs/bestiary-outline-review.csv": {
-   "bytes": 23799,
-   "sha256": "21bf22dc82c7f0d2e228acf0b9227b60f9eba9b48dc36b7b8eefff0425a5b755"
+   "bytes": 23800,
+   "sha256": "fa37feab60a94e95d893dbd36e16ada94419cbf5887bc2bc3d8c5881542bf11e"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -257,6 +257,10 @@
   "outputs/cast-restored-tools.jpg": {
    "bytes": 60228,
    "sha256": "aec7c87fb43ba7ea851119ddf972a7d0e08ef2fee41bcd5d8b14bc78152a827c"
+  },
+  "outputs/cast-silhouette-triage.jpg": {
+   "bytes": 173684,
+   "sha256": "b9140de6cba045d8978e8f1efe3d73cba9460acc05498d0539e0140259c786ec"
   },
   "outputs/cast-studio-review-2.jpg": {
    "bytes": 209312,
@@ -551,8 +555,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34623,
-   "sha256": "9f904466bbfe42b19607b7c7816380854ca0d96f92b582e154cf2a7288c1d8cb"
+   "bytes": 34626,
+   "sha256": "d22320c2e4c6070200273219800ac2e877dfefae88dc23e74ef7f1722e6730e0"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -822,6 +826,18 @@
    "bytes": 140258,
    "sha256": "9ab7c7de0075c6ad558bd4023999f9a12010973652f5b2697c9b1cfef036b56f"
   },
+  "outputs/night-physician-pose.png": {
+   "bytes": 163288,
+   "sha256": "e7f9ad56c625f317921bdb377d11c90dd91fa62f237a5fc28e238ed53bc31a25"
+  },
+  "outputs/night-physician-rebuild.jpg": {
+   "bytes": 80577,
+   "sha256": "7f59ba2b42a64e1497164e52e55ab4477adfe2a91c65be64076e0162f3a6f16a"
+  },
+  "outputs/night-physician-studio-review.jpg": {
+   "bytes": 77353,
+   "sha256": "bf12c5ec7c10679d85f33ea006a69f39586cc5b247990d0144c21afac7d92d2e"
+  },
   "outputs/nima-sorn-canopy-rig.glb": {
    "bytes": 3716832,
    "sha256": "081e64611f858afb433e45ee6c608294c3cb2cd9afa7dcfa6d46a7e42af9621c"
@@ -943,8 +959,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24083,
-   "sha256": "cedf5ec2f30961c7fd89f3b8e57a0791e6d7586ff9d980d89895df8748ff8e99"
+   "bytes": 24118,
+   "sha256": "8e3355f05dbb379aa4b9aa965140a3fa70ea517b7656af8c2aa375997c68d078"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1102,6 +1118,10 @@
    "bytes": 44502,
    "sha256": "59640eb0e516bdcfa6d5544430aae010e89321f86aa24c6539dfc52dae53ef93"
   },
+  "outputs/shuttered-ward-field-sheet.jpg": {
+   "bytes": 181781,
+   "sha256": "b5b2fe67e2f9fc1af9a5d14eec9a2529ce9b521f6aeab91193a98cfc169d09c2"
+  },
   "outputs/shuttered-ward-triage.jpg": {
    "bytes": 167733,
    "sha256": "19ccd14b3f85bc03094a10ce9e70fca54651dc41eda41891241d57b794da81cc"
@@ -1187,8 +1207,8 @@
    "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
   },
   "outputs/studio-model-repair-log.csv": {
-   "bytes": 13068,
-   "sha256": "485455741902747658ddea8ac66bdb2eec9fd4b9bc0606563143d68610999492"
+   "bytes": 13337,
+   "sha256": "3f095b30240848e4eb7bd5aef42edc7d01be0d7fe53459be9d9b6d7568399c02"
   },
   "outputs/subcanon_liora_seventh_apology-special-pose.png": {
    "bytes": 205222,
@@ -1289,6 +1309,18 @@
   "outputs/warehouse-lantern-pose.png": {
    "bytes": 136934,
    "sha256": "a4f4872f4fd713602c67b0d1ec02129a3546d9fa0cdad3e0ed15adada39e44f5"
+  },
+  "outputs/wax-nurse-pose.png": {
+   "bytes": 183267,
+   "sha256": "f4553abf87941b76da7b2c255c569ff651200a59ee3fde4227b95f80873e6482"
+  },
+  "outputs/wax-nurse-rebuild.jpg": {
+   "bytes": 74919,
+   "sha256": "6b5dde6c8896d7bc660270524b3c095db07ab9c9a46dc57a253cbb0866956204"
+  },
+  "outputs/wax-nurse-studio-review.jpg": {
+   "bytes": 74899,
+   "sha256": "9961671655c9f047fc6d989200d07d81daa1b04f372c0e6656c741f7f5cafb53"
   },
   "outputs/widow-in-the-glass-pose.png": {
    "bytes": 79762,
@@ -6626,29 +6658,37 @@
    "bytes": 372,
    "sha256": "cc474140cde2acc1c12d64bf2598c92d1a29bf057e81a2b537497843fcee73b6"
   },
+  "work/actor-drafts/bestiary/night_physician/anatomy-pose-review.json": {
+   "bytes": 3004,
+   "sha256": "a8bb17452db205aef4ef2330ec1975ebafdde2d019a73c8c12e1f3101bbc945b"
+  },
+  "work/actor-drafts/bestiary/night_physician/encounter-pose-review.json": {
+   "bytes": 278,
+   "sha256": "a11631ba74254fba417f59e84a9af055b0b48acab565e8c004f215b0f833a01f"
+  },
   "work/actor-drafts/bestiary/night_physician/individual-design-views/combat.png": {
-   "bytes": 285801,
-   "sha256": "bc91e1d5f70e78fa43d2b14bbcacd9f2b1386c4ff1dfce82012d35b4ca350937"
+   "bytes": 265822,
+   "sha256": "1a299c47f553d40130ba5fdf2999dd780751d80e5f207193b7bdad8960657a65"
   },
   "work/actor-drafts/bestiary/night_physician/individual-design-views/front.png": {
-   "bytes": 292891,
-   "sha256": "614e2943bb4a9bb6b63b35dd925bb13faf3f29fa2f6a684cc01406d6da459372"
+   "bytes": 265519,
+   "sha256": "28b0ce0766de6000238b201fb924a2ff0dd528c1203d74ca460c8f380c78a9e3"
   },
   "work/actor-drafts/bestiary/night_physician/individual-design-views/rear.png": {
-   "bytes": 241858,
-   "sha256": "085b238f2550d836cdacb9c12555eecc36d9412e50e33c4e411345b648a89fce"
+   "bytes": 268386,
+   "sha256": "94d854543e53038eafde70d8739a613eabcc1c6dec8ecb7ed788c178b2d1a507"
   },
   "work/actor-drafts/bestiary/night_physician/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "3c790a1a0a76f93ed61edc6b459b9646a476d238b499fad6bc21d07130501208"
+   "bytes": 62,
+   "sha256": "8a39c7423a6c5b3054e4b8f02e2e627ff74fd7571c4fdd5a05134b90b251ee1b"
   },
   "work/actor-drafts/bestiary/night_physician/individual-design-views/side.png": {
-   "bytes": 245004,
-   "sha256": "19487a4386bcb03bab34e22385840d3ca899e0ae7616843ee46a5067685cf541"
+   "bytes": 231124,
+   "sha256": "67cb4b62d5bbf1901cbbc3e69cdff9ec35d5877675b6c8fd4d9a2a5f8379e24f"
   },
   "work/actor-drafts/bestiary/night_physician/individual-design-views/studio-review.json": {
-   "bytes": 360,
-   "sha256": "aaf7a5ec6cd182835e297cade3160f4cee8f0a2860ab92df7280ccf1e52c5ea6"
+   "bytes": 376,
+   "sha256": "4c9d2d25522c1b4afacfba0cbfc76895d1f81bad6921b8d4f1516bd4245036b9"
   },
   "work/actor-drafts/bestiary/night_physician/mask-draft.png": {
    "bytes": 1404876,
@@ -6657,6 +6697,10 @@
   "work/actor-drafts/bestiary/night_physician/mesh.glb": {
    "bytes": 1340700,
    "sha256": "70cb0328316354bf1ea9161d482eb69201feacd97a2c6cc5b5b83610207f9122"
+  },
+  "work/actor-drafts/bestiary/night_physician/night-physician-authored.glb": {
+   "bytes": 2810556,
+   "sha256": "95d6d12ac9510725a559836a385263c5626bbb2cd9eca17e4bf06c83753657ea"
   },
   "work/actor-drafts/bestiary/night_physician/normal-repair-views/combat.png": {
    "bytes": 288157,
@@ -6681,6 +6725,10 @@
   "work/actor-drafts/bestiary/night_physician/textured.glb": {
    "bytes": 4639476,
    "sha256": "f3851354c2293fde6e0822e6c68d8bd8b4f24fcb19b9e0447ab6752c642edc8d"
+  },
+  "work/actor-drafts/bestiary/night_physician/webgl-pose-review.json": {
+   "bytes": 376,
+   "sha256": "0a01609e69c5a548df6073920bdc1e57282155d06c7200abc139ce567f14913c"
   },
   "work/actor-drafts/bestiary/ninth_breath_collector/individual-design-views/combat.png": {
    "bytes": 304270,
@@ -10242,29 +10290,37 @@
    "bytes": 3445688,
    "sha256": "287f6dd8e033b821331db729fbd5a8a8e67e7cd51050b0cb2aab69911067818b"
   },
+  "work/actor-drafts/bestiary/wax_nurse/anatomy-pose-review.json": {
+   "bytes": 2269,
+   "sha256": "72e2fe5766785739856cefbcaf978ef5e7a68e84e7d8df58443b0d6dfad0afa7"
+  },
+  "work/actor-drafts/bestiary/wax_nurse/encounter-pose-review.json": {
+   "bytes": 595,
+   "sha256": "47db232590abbfe3b121bd289bbbea448b9e1cd9a36b983214fb8a4e80ec0b6a"
+  },
   "work/actor-drafts/bestiary/wax_nurse/individual-design-views/combat.png": {
-   "bytes": 280224,
-   "sha256": "2f1ebb03727d4957e6e41194be968655d713ce8f95b033c0136bc86ebd89c5ab"
+   "bytes": 274785,
+   "sha256": "a3733c46c1ed707e2a4c3630cecf1c1b023c76be4dbcd99123fe287c0eab52e2"
   },
   "work/actor-drafts/bestiary/wax_nurse/individual-design-views/front.png": {
-   "bytes": 280810,
-   "sha256": "1dd63d70508e17651c15cb701a9546ff5aaf7fc491a8122e351c25ba272418bb"
+   "bytes": 272605,
+   "sha256": "e7ea3520474782b6d7327bc51f5e2ed388e0dd3c50612323eda2400fdabfd0c9"
   },
   "work/actor-drafts/bestiary/wax_nurse/individual-design-views/rear.png": {
-   "bytes": 246856,
-   "sha256": "9d0de90878295afc1a21c7dad60492f8c43b3a415021a70dc814b4248d9d7536"
+   "bytes": 266753,
+   "sha256": "219035fd21b0298647fa3c0b3503e539a1731436b2a9ab584280f403de0912db"
   },
   "work/actor-drafts/bestiary/wax_nurse/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "96155963d6d8d36b5dd3844f2c98a4f63de9211839838cc6680bc2bafbc0a3a5"
+   "bytes": 56,
+   "sha256": "2f993cc234ef17e2d86547e578614f1fd093e23596222f7de99face117271a10"
   },
   "work/actor-drafts/bestiary/wax_nurse/individual-design-views/side.png": {
-   "bytes": 255415,
-   "sha256": "c1825fb55f5e454c109302d6f3b3c862615de91caeb527f2980edc032543ce53"
+   "bytes": 237725,
+   "sha256": "a193f543b334c78b190d1de6d1207051afa85a8f3eb1cf0dba954cd9a5f0e9f4"
   },
   "work/actor-drafts/bestiary/wax_nurse/individual-design-views/studio-review.json": {
-   "bytes": 360,
-   "sha256": "022fb09c84ef7dd3e04a676831a2ee6fca97f8733d9cdf7d5f88966bd626f66a"
+   "bytes": 370,
+   "sha256": "453498a50400bc9f6d8953a3ce3a741ed392580fe0307ab57d92e6ac5e656b3e"
   },
   "work/actor-drafts/bestiary/wax_nurse/mask-draft.png": {
    "bytes": 1662523,
@@ -10277,6 +10333,14 @@
   "work/actor-drafts/bestiary/wax_nurse/textured.glb": {
    "bytes": 4366248,
    "sha256": "d67832fca9451d089155a0514c2825750615935af30a7cc57a874be0aa8ddc5f"
+  },
+  "work/actor-drafts/bestiary/wax_nurse/wax-nurse-authored.glb": {
+   "bytes": 2818148,
+   "sha256": "5469d93281e57973a0d6fdb447808d321ad7e410e0394cd6b7a2a1979dd70550"
+  },
+  "work/actor-drafts/bestiary/wax_nurse/webgl-pose-review.json": {
+   "bytes": 365,
+   "sha256": "6457f33f4a8e6f02dd32285cbec7d46381d9223e8d23911e3f2d037b2fe2a843"
   },
   "work/actor-drafts/bestiary/wax_seal_archer/individual-design-views/combat.png": {
    "bytes": 260508,
@@ -21487,8 +21551,8 @@
    "sha256": "f47067ec83c3b21e2d350283028e971178856e0c002f5f5e3efaa3ec778211c9"
   },
   "work/build-ward-garments.py": {
-   "bytes": 3900,
-   "sha256": "b268f26986f589c7c9cc7af2db9ecb32e04efb6551b41e6a2d433e10dfb90f3e"
+   "bytes": 3943,
+   "sha256": "ff841c3ccc8396426d90bc9da10d8bb14689150b92e6552debdb99bac02f74a6"
   },
   "work/build-widow.py": {
    "bytes": 8537,
@@ -21527,8 +21591,8 @@
    "sha256": "f7c3386cf74841586be8836cbf8e0dca68968509aa4aa68fc2e532f8f816a014"
   },
   "work/check-four-public-families.py": {
-   "bytes": 2060,
-   "sha256": "deff6bf2fbcb0739e6a3b021ff87f024661e9df3a80d042e825de62541ce3d0f"
+   "bytes": 2209,
+   "sha256": "4429999783861f798e12046949c1ce42bc7512e6cc4151ed45b19962bea67e3f"
   },
   "work/check-horizon-arcs.py": {
    "bytes": 1381,
@@ -21617,6 +21681,10 @@
   "work/compare-ward-all-angles.py": {
    "bytes": 809,
    "sha256": "6bc252f40c3e1891619def8b2ac15a66286b9fd533bdf3cc17f9b269ab48543b"
+  },
+  "work/compare-ward-garments.py": {
+   "bytes": 802,
+   "sha256": "9296d3e5c00a3d47d2478472d8a24c8337f31504c2cffe1f5e4451f180c93745"
   },
   "work/culvert_bishop-anatomy.py": {
    "bytes": 5238,
@@ -21782,6 +21850,10 @@
    "bytes": 4346,
    "sha256": "5f31856a45312d5ff1dafacdd5da8fd55c1bd3ab924cf5857d6dd804a7dd79e9"
   },
+  "work/night_physician-ward.py": {
+   "bytes": 6541,
+   "sha256": "4a421c9b8646aa4aa2d008afb8be82146e21ede5389f36aa50c2f3c19ad91df6"
+  },
   "work/orr-model.py": {
    "bytes": 2609,
    "sha256": "d0d8ee73442def727030a09fb909a7fca1d57f6431bdbecc13e3fd52513e750f"
@@ -21909,6 +21981,10 @@
   "work/release-actor-repairs.py": {
    "bytes": 2277,
    "sha256": "e3be03a2a63dd9df40ebfb1cde1e1b3f3f6e29c494ddce993f47944e0412acbe"
+  },
+  "work/release-finished-ward.py": {
+   "bytes": 2667,
+   "sha256": "83a33155b22e8cbedffe1e012978216f6d71f64262e9f6825e8de8ac040d41cf"
   },
   "work/render-actor-studio.py": {
    "bytes": 4699,
@@ -22314,6 +22390,10 @@
    "bytes": 3132,
    "sha256": "2cf319f457b859ee8ef38b5b40cac5567ac5cc358fdabf1ac58b8552c741a67d"
   },
+  "work/test-ward-garments.py": {
+   "bytes": 3229,
+   "sha256": "1aad77c8cad1a847a4fa16342ef1d57feb51a4f06fccc766114e5a7b7a861869"
+  },
   "work/test-widow-mirror-exchange.py": {
    "bytes": 2345,
    "sha256": "13bfbea3504e13019814cf910e7b9792f3ec108437b545f898863e2c7545f9d9"
@@ -22329,6 +22409,10 @@
   "work/trace-armored-poses.py": {
    "bytes": 2351,
    "sha256": "b6532e82c6151dddeb139f64a080f0377fd21f2134ed2ceb99e315f04c285c2c"
+  },
+  "work/triage-cast-frames.py": {
+   "bytes": 1543,
+   "sha256": "18045d613d10a4b676dd8d41ef65a195f80f7f88280d0e09054458a5b2cdce2d"
   },
   "work/triposr-config.yaml": {
    "bytes": 987,
@@ -22415,12 +22499,16 @@
    "sha256": "0d335f824060ed41a74064fc073aeb15484bf8b108cdaf789f4303be6df734ed"
   },
   "work/ward-garment-tools.py": {
-   "bytes": 3394,
-   "sha256": "273e8a1ae1ab5b55bc91d53e7a93984a553a0aaa35699b24831b2b3cc5163a27"
+   "bytes": 3678,
+   "sha256": "3e1e5f9b444671d7940721226f94bab6474ade81bbf505283096150d7d851521"
   },
   "work/ward-prop-base.py": {
    "bytes": 6337,
    "sha256": "83f19f0040bee9e71ff15ee946b732d402112e56315e020847e57dce118452c7"
+  },
+  "work/wax_nurse-ward.py": {
+   "bytes": 4999,
+   "sha256": "f26cfd6f9eada73fb58e217a48818cf337402272d1203ec12a151e3f51e6c144"
   }
  }
 }
