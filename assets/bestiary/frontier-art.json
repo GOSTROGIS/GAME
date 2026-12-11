@@ -1,194 +1,234 @@
 {
   "anther_barge": {
     "path": "assets/bestiary/forms/pollen_ferrymen/anther-barge-v1.png",
-    "sha256": "47ea68983f1fd2fc9092b758413a6aa0633577cfd9790481f4f79e2e46b55b96"
+    "sha256": "1c1172171d2de7d9e4a9b6f2888fdbef1564bed7a82e1077ea146ea4eec0485a"
   },
   "bootlace_leveret": {
     "path": "assets/bestiary/forms/furlough_hares/bootlace-leveret-v1.png",
-    "sha256": "3ca0ec913a2bed55371ae1c7088864fa2ef6470a7f699951ece3a7ebb54552c9"
+    "sha256": "88c69df17ce793bed30a3671ac1152cfe6fe73bd8378c3661047c7df13253a78"
   },
   "candlewake_crane": {
     "path": "assets/bestiary/forms/votive_snuffers/candlewake-crane-v1.png",
-    "sha256": "9b037728879c0279060eb9606e66f42d8223c4fcc76f0023f713f109e56e71d0"
+    "sha256": "a9af2230287a41b03d69fa741dd7a98bc80545c4d90be126c240fcfd7efae2aa"
   },
   "cantor_in_oak": {
     "path": "assets/bestiary/forms/choirstall_carvers/cantor-in-oak-v1.png",
-    "sha256": "bb9d34a1da595366ab3ac3e6f44573fbea7b5c9fd834150c9e29cbe72da21def"
+    "sha256": "5ef0406f1dd8f83d2f348cd2201b59ef97a461eaadfc9035fc429a71cd1fb7d6"
   },
   "capstan_octopus": {
     "path": "assets/bestiary/forms/sounding_chains/capstan-octopus-v1.png",
-    "sha256": "49cabb41a7b9c3fff0d1c90bf51d07221bd11ce7535918f62337bf633eb4ad56"
+    "sha256": "a345b9f561ea4db4a6d15dd341f900fc6d8103eab7499c90708bd3d2fc02766f"
   },
   "castfin": {
     "path": "assets/bestiary/forms/tarn_netters/castfin-v1.png",
-    "sha256": "33efc7b565186672d528122ff9c13eb66743074cb9c012f6ad0fa01182e9e919"
+    "sha256": "4039d2e713682fcacb0a2ac73e857fce2fa8f2ae0e47b5c054f2e14bb71907f1"
   },
   "chimney_ram": {
     "path": "assets/bestiary/forms/breathing_brick/chimney-ram-v1.png",
-    "sha256": "bc8b341638600682e1ad7fe5925e1049c864bc3751616b351c28629941cb02c4"
+    "sha256": "c97d9bf893b90ec0bc2685b2c773a85892c9068152391efcde8e5f822ef9cc30"
   },
   "clasp_burr": {
     "path": "assets/bestiary/forms/muster_thistles/clasp-burr-v1.png",
-    "sha256": "3c7e9b1fe4a58b17942af318d8cf10c8121c7b8e0d660a757affd3a509f7b0d4"
+    "sha256": "69698bf0c1dc596da46bce59695d3d3b8d0999ae022e8c19b3970422bd2247b2"
+  },
+  "counterpoise_frog": {
+    "path": "assets/bestiary/forms/wellward_brood/counterpoise-frog-v1.png",
+    "sha256": "6b9c383d61663c5295c9ab5bf8538861b4fa32c87130978b56a40de2538ed68f"
   },
   "crucible_pear": {
     "path": "assets/bestiary/forms/dross_orchard/crucible-pear-v1.png",
-    "sha256": "193e4502fbefe5b38c09ad6089cc264d723a97970691a494eaed1ba9b79867e8"
+    "sha256": "700fcf7c5a9d2f107600bf0129e96870568af65804a613aa79dd71c508dac603"
   },
   "escapement_nautilus": {
     "path": "assets/bestiary/forms/hourglass_limpets/escapement-nautilus-v1.png",
-    "sha256": "33eae0af0371955b9bc0586764292ec934cdfd82e3ae57fea98a5d0346251e02"
+    "sha256": "9f56e7231ce8b83487a4e59ea7f278834851aecc98fd15786ec06f36d462abc2"
   },
   "falsewater_camel": {
     "path": "assets/bestiary/forms/mirage_carriers/falsewater-camel-v1.png",
-    "sha256": "556be5869b8fcaedf50c4e67d6822ce41abfb70e937e74c8b4ff0e7503be826f"
+    "sha256": "03c6100ad5ea887d0d7f78c48c744a0dbd75492368e9bc1d02a41f54fb57fbf5"
   },
   "folio_heron": {
     "path": "assets/bestiary/forms/census_birds/folio-heron-v1.png",
-    "sha256": "14646306563ac392eb09696e6d4afe085e233926d25d11b51d9cc43aeb5d9ee4"
+    "sha256": "689d54555ada99538d887171a56303a10647106425c880ae4654368c774bf653"
   },
   "gantry_elk": {
     "path": "assets/bestiary/forms/keel_orchard/gantry-elk-v1.png",
-    "sha256": "d5f178418338cf42d011abdfeb78721ff87f3c3803d2bef8df64949dba0c0a25"
+    "sha256": "f00d9bf238bbd61d577fbdf8d6bc0d46b35743334588c7e1e1a61644b083836d"
+  },
+  "gloam_cricket": {
+    "path": "assets/bestiary/forms/sunseed_keepers/gloam-cricket-v1.png",
+    "sha256": "88df3c860baba89ae51ed59ef06d82bf5ae84109f2dbf3f48c7bda2f05e9971e"
   },
   "graft_fox": {
     "path": "assets/bestiary/forms/orchard_witnesses/graft-fox-v1.png",
-    "sha256": "7aa5f9b6c4b15d5d162f04aed4b15896917d1d449f06658786e2bfbc794708ce"
+    "sha256": "bc78115cf67cc4f9d57b337520de33e91882ee150db3bbe51fe2e097bb4428ee"
   },
   "grainshell": {
     "path": "assets/bestiary/forms/hourglass_limpets/grainshell-v1.png",
-    "sha256": "34a34d4950a36504a708f50aa6998a2cfd12430ba5c43bfacbaa5d1ef3858ae8"
+    "sha256": "7e1e39afa04df96f4e0c442f9736dc0ff8a07c9ac662f53ff8d0be9d7daa23bf"
   },
   "gutter_shuttle": {
     "path": "assets/bestiary/forms/gutter_weavers/gutter-shuttle-v1.png",
-    "sha256": "21f8d470bbb5d315ba0bbdcdb6aa6e219fc830685cb21257c33c63b7ccb261c3"
+    "sha256": "aea44683f4ec8554467e7591e86e997ac60d84e325431ae9ad768e7163e7201c"
+  },
+  "halo_mole": {
+    "path": "assets/bestiary/forms/sunseed_keepers/halo-mole-v1.png",
+    "sha256": "42fea086327ca17c5c459c46453d5d597d1793070738a23f0f60fa5e351824f4"
   },
   "hinge_widow": {
     "path": "assets/bestiary/forms/threshold_crabs/hinge-widow-v1.png",
-    "sha256": "72c8cfa792eb78074aae660f23cfb1ae54ebc524c495b153b569c7f21926fb16"
+    "sha256": "5ecac19366e0d7870d29980c440a2c1762140ac0473df55853fdfde12bd6635d"
   },
   "keelseed": {
     "path": "assets/bestiary/forms/keel_orchard/keelseed-v1.png",
-    "sha256": "885a683833ff90fcb9689e8a8f24da2f8f4d544e5894a028a186aea09d979e99"
+    "sha256": "0f53be27f5fec4e5bf959daf8111ee2f564183416609576eaf7c2071805a3571"
   },
   "knotjaw": {
     "path": "assets/bestiary/forms/namewater_eels/knotjaw-v1.png",
-    "sha256": "59ffee425a7cb153ef814fd8ecfb8d8192b9ad19438d4ec55034e6a9eeb51db3"
+    "sha256": "e18d6b17a4803681710398da18efed0143a0a7e81de04eea29c75ae28ff9da7f"
   },
   "knucklelatch": {
     "path": "assets/bestiary/forms/threshold_crabs/knucklelatch-v1.png",
-    "sha256": "a259599ad96cf4ca35bb3d71b66ac7b06b56d9a984e40dcbfd23b16edd572aab"
+    "sha256": "ea96f993878071bcbed8df7f0d5ee877c395ae0ba5a688b2a98fcfc6243db8a2"
   },
   "ladle_bough": {
     "path": "assets/bestiary/forms/dross_orchard/ladle-bough-v1.png",
-    "sha256": "270f9da6ba03caee2ef50093c233d4a86a50230b8527b6c5214b794287604c10"
+    "sha256": "06f504b1d1e8fa30e031307fb68585a9231417dec2512b7ff8ee7a676333450f"
   },
   "lanternhind": {
     "path": "assets/bestiary/forms/rushlight_browsers/lanternhind-v1.png",
-    "sha256": "80251ae66794a5ffb8160f3e6127482ff5b3b347b852ef71903f83125f7f5ab1"
+    "sha256": "042030134b7a159f702f7193cd04e2a0bc208aa63e21da3d1608e377bb1a6b3e"
+  },
+  "lintel_sow": {
+    "path": "assets/bestiary/forms/ribdoor_tenants/lintel-sow-v1.png",
+    "sha256": "f3ebc955cbd6429a768405df8bbfe8ac023f72b5f03a97fc0bf961ad6097cb1a"
+  },
+  "marrow_mouse": {
+    "path": "assets/bestiary/forms/ribdoor_tenants/marrow-mouse-v1.png",
+    "sha256": "958dd3d68c3d57d430d36ecb3a70fadf420410d7fb7ec82fbb376ab6a4209b6e"
   },
   "mist_hare": {
     "path": "assets/bestiary/forms/fog_imprinters/mist-hare-v1.png",
-    "sha256": "61b044f083abc2c0645ebd31312532d3703974e008fc5e1363ec0a3aaccc1f03"
+    "sha256": "4d232a5dd7e05b19c8eb5723e1f5c53ac9967d4225ae712cacf683ee3aa0872b"
   },
   "mortar_lung": {
     "path": "assets/bestiary/forms/breathing_brick/mortar-lung-v1.png",
-    "sha256": "37b89d425cc96ba9fb04b7892f13b2257396766895cfc64eddd0a3c09faff254"
+    "sha256": "a7f1ae1a3a3e887552b4523d522d0b460b863125dd891f303ff3060359bdc76d"
   },
   "notchbill": {
     "path": "assets/bestiary/forms/census_birds/notchbill-v1.png",
-    "sha256": "abdcd3692942d1a5872c7f7e8341527d37cbec305ab0323ee12d0f783fb266d6"
+    "sha256": "a4684d2fea78caf55b61936f53b8c6793c92fc9b7b845de5c978d0366240bf60"
   },
   "pace_ox": {
     "path": "assets/bestiary/forms/milestone_sleeper_colony/pace-ox-v1.png",
-    "sha256": "34cfb4d84b5826cfa907c3dde8ab33bc6b34cc149a99fda61005a1fd73b22c6a"
+    "sha256": "f13e44d2bbbe843f036469fb544f67c1dc2f33159c39c9c86da563dd352a345e"
+  },
+  "pail_newt": {
+    "path": "assets/bestiary/forms/wellward_brood/pail-newt-v1.png",
+    "sha256": "104303a89f38a73db45b58f22a3911de712ca5dc1d26e93bef1bfd736c7a560a"
   },
   "pew_auger": {
     "path": "assets/bestiary/forms/choirstall_carvers/pew-auger-v1.png",
-    "sha256": "46a42c19499a064fff3cfc096a02244a64919d6438914a68d71caf6b3279ece7"
+    "sha256": "0c8db1322d16092f5bafdb00d8adc9cd46cdec5edaa299421acfd830b2fe74cd"
   },
   "pikeflower": {
     "path": "assets/bestiary/forms/muster_thistles/pikeflower-v1.png",
-    "sha256": "dcd291bee7f03e3b4808a7268f06111db87aad931b2cc5dfaa77d9ba57432863"
+    "sha256": "8895bde698169568999f7a4fde98780fa85517e8566259c61465890680366aba"
+  },
+  "plaster_finch": {
+    "path": "assets/bestiary/forms/appeal_masons/plaster-finch-v1.png",
+    "sha256": "cd477935064c3a980655400c0f66a8b0b213dead584a360d898fc721ba0a3e90"
   },
   "plummet_ray": {
     "path": "assets/bestiary/forms/sounding_chains/plummet-ray-v1.png",
-    "sha256": "3fe7eb58f84b2da8406380e04a2ee9de99c7dfe926c74d8e497dc29c6487867d"
+    "sha256": "3dd927b32d866232199b77312866ff763ee2098caef88b86f70a444350633595"
   },
   "pollen_skater": {
     "path": "assets/bestiary/forms/pollen_ferrymen/pollen-skater-v1.png",
-    "sha256": "d26d1d0c6be46f1f8c37329f517c2d71694b496a5899c4e032a7d019b893d661"
+    "sha256": "c793282c0b93e6a56da5f06ee4dca6159af921fa06955b95e2316265f6cca0ef"
   },
   "quench_dancer": {
     "path": "assets/bestiary/forms/annealing_lacewings/quench-dancer-v1.png",
-    "sha256": "dae862ae645ef16fcbc18a9b029145dfa1c8155fa7dd052edf67ee28962dbf0c"
+    "sha256": "8f5077ff167edf68ab264a1571e2a6545bdf61ba1d9a45f57b6e8a43ce60ecec"
   },
   "rain_gable": {
     "path": "assets/bestiary/forms/roof_weather/rain-gable-v1.png",
-    "sha256": "5998178030fdedad5f96fe50a44c88763f41d5a0399167ce119a6e230167bf5e"
+    "sha256": "024a22d214c75250ed30e03ed844900f7352064127ca14698636a80485b2b3fa"
+  },
+  "recess_hound": {
+    "path": "assets/bestiary/forms/ash_clockmakers/recess-hound-v1.png",
+    "sha256": "5335361ce327bab7d14e2e12cf55c37abfdb2469f36b331c66c875dad0542f0c"
   },
   "ridgecock": {
     "path": "assets/bestiary/forms/roof_weather/ridgecock-v1.png",
-    "sha256": "c0e76b35ab7c898c96abbc9875ad5c0d99dda88928176159fd67fd0fb1c87ef4"
+    "sha256": "41e26cbc4771a4c56f04e2d84accffedb4f92c8999301a928f7932cf4bf56d10"
   },
   "rime_ferret": {
     "path": "assets/bestiary/forms/winter_marrow/rime-ferret-v1.png",
-    "sha256": "0831fcf6abd8ad7060b7f41d7c3a8f49154bb48797685fd6ea6553edbcad1af6"
+    "sha256": "727d58682f25b4c909581a4c1172f1b67701354f2a6642438ffc9c924f7f9974"
   },
   "satchel_jack": {
     "path": "assets/bestiary/forms/furlough_hares/satchel-jack-v1.png",
-    "sha256": "3bf0bccbd2f0374a5b8a3eb7cde42d2e3440b61b98ee05d4e7011237e698a7e0"
+    "sha256": "55d241a43ee2c9ff72e256df13484e9f436cd9821b7102adaf3de0dce7f54120"
   },
   "shade_kite": {
     "path": "assets/bestiary/forms/mirage_carriers/shade-kite-v1.png",
-    "sha256": "d924665f94d32ced0654b2867816a2255ffe01e1c88cc0ffbef9383be94b49cc"
+    "sha256": "b458052fd7a8157bd1bac2712805e7f2c1fc25cb52c090b34aefe1309131bece"
   },
   "shuttleback": {
     "path": "assets/bestiary/forms/salt_looms/shuttleback-v1.png",
-    "sha256": "8e5268c17a26c0c7d69fe1543fa637137cfc1fcb388073e5894f1ce26b53054c"
+    "sha256": "739e1f3cef4de4843da29c2adf33cc026e30c0d64d8ee9297b994b0171c01e02"
   },
   "silhouette_press": {
     "path": "assets/bestiary/forms/fog_imprinters/silhouette-press-v1.png",
-    "sha256": "1c74129ea05ec85a0b1c11dccfbb461b3633e1bdf49bb231ee82cf6ab51f1bbc"
+    "sha256": "cfeee2c60baaa1b12c11cca19de607d81fb21d3ae53e20a3c8a3b90e3966aad0"
   },
   "sleet_tusker": {
     "path": "assets/bestiary/forms/winter_marrow/sleet-tusker-v1.png",
-    "sha256": "44739ff0104ba1077b018a08f16ce64ce56fcae0b1e458bb4378636a94b0c0a3"
+    "sha256": "b5bd515d3b91280cdc1cfeb13fc8e100999b980f8674fb474f717000fac024a8"
   },
   "snuffcap": {
     "path": "assets/bestiary/forms/votive_snuffers/snuffcap-v1.png",
-    "sha256": "9962026cf651e38a26d2871243cf5e6a873fc64996fbd5e6cb2be4e70dd95236"
+    "sha256": "08338077bcf45ff7d914ea6065d401a1ba05e31ffa9bdfa1e4a0863047c5325f"
   },
   "spoutback": {
     "path": "assets/bestiary/forms/gutter_weavers/spoutback-v1.png",
-    "sha256": "de367d33ab59a2c5a2cb73befa8f5f684f06f2fb66e751c25e6eabe22d5f8f3a"
+    "sha256": "17f1cf613f541138de6b3b1318a722466482df2119bea03d0e37c0c6bd54a05c"
   },
   "tallow_kid": {
     "path": "assets/bestiary/forms/rushlight_browsers/tallow-kid-v1.png",
-    "sha256": "9056a5f7b39afc00fdaab03028dc28bf7a3e6d07940e8f3cb4232bdf61b08a5d"
+    "sha256": "149bee72a964d792713cf0e0d165be39b17371943bca6c27283341372c3bd7a5"
+  },
+  "tick_wren": {
+    "path": "assets/bestiary/forms/ash_clockmakers/tick-wren-v1.png",
+    "sha256": "67b7890642857bc50324fc1a94fa863d1d6208fa480db92e3880515053bff4a1"
+  },
+  "vellum_tortoise": {
+    "path": "assets/bestiary/forms/appeal_masons/vellum-tortoise-v1.png",
+    "sha256": "b3beef26af97851f2dc17aa360c9fe6cb9359838ba5de766c6ab612e89f1a7d3"
   },
   "vitrifier": {
     "path": "assets/bestiary/forms/annealing_lacewings/vitrifier-v1.png",
-    "sha256": "91077cb441bdaece6cd94eaa406e2035714cbc0e29307a1ceadfd853816b9656"
+    "sha256": "30bba5c83bafdb4b13a29f128dd4d47c07417eca695280cdf761e9cded160d67"
   },
   "vowel_eel": {
     "path": "assets/bestiary/forms/namewater_eels/vowel-eel-v1.png",
-    "sha256": "bcaf11cd0b2291c79859a58502e4fa2adfaf6e9e3a2f26967ba57ec92d889769"
+    "sha256": "5cb7f49831ea383a28fa2afa2c4ce14e8a8f2f08c8c4e57e37c650da6b5ce8e5"
   },
   "warp_shrew": {
     "path": "assets/bestiary/forms/salt_looms/warp-shrew-v1.png",
-    "sha256": "dcc7ca28f784885058f95dfe8e41689a30f4abe0a25fefc5ee3f532893b6bf79"
+    "sha256": "afac533b81be72e4e467cc60fdad5e115fcb835372a175799d59b403354df72e"
   },
   "weir_mother": {
     "path": "assets/bestiary/forms/tarn_netters/weir-mother-v1.png",
-    "sha256": "1c93093bc99f649fdac9f74e475d24e081bca9a7a7bbf75e5bdfb948ad87509a"
+    "sha256": "f5cd6fd4578f5c59a0ceb16a21af42291195b1d26b8694946a912338f12a412b"
   },
   "writ_stag": {
     "path": "assets/bestiary/forms/orchard_witnesses/writ-stag-v1.png",
-    "sha256": "c203cf4163a020b2d2733e47d3897bef60e82b53f85e33c88a65b1a4d71f4066"
+    "sha256": "a9c54190f7d4f362729dddeecfea855045f402becfded8f8e99983b87f60ae3f"
   },
   "yardling": {
     "path": "assets/bestiary/forms/milestone_sleeper_colony/yardling-v1.png",
-    "sha256": "506aa63c1fd76ed1d8ae03f08bc9985d3d9775f29e98ec9fc2eb804db2263faf"
+    "sha256": "180b4822d26bc932dbbaae2f047b0a282ac90403579aaec3d72ef2a4963bd3c5"
   }
 }

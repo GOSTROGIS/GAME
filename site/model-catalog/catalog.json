@@ -1,5 +1,5 @@
 {
-  "revision": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608",
+  "revision": "0e8c05b3d90fa0c0db66342c1dad1550651805a6",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3607,6 +3607,160 @@
       "studio": {
         "timestamp": 1796977739,
         "commit": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608"
+      }
+    },
+    "bestiary/rain_gable": {
+      "model": "work/actor-drafts/bestiary/rain_gable/rain-gable-authored.glb",
+      "sha256": "5cd3a91bee9ce5bb9cad531c2a280da7cdd501ef0cbe632a8f85d4548034d626",
+      "bytes": 7531240,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/ridgecock": {
+      "model": "work/actor-drafts/bestiary/ridgecock/ridgecock-authored.glb",
+      "sha256": "4e24d2ff0ae3c3d450fce1f5903f9461fc69e9139eec01ce7ab5225fb84a6429",
+      "bytes": 5021848,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/graft_fox": {
+      "model": "work/actor-drafts/bestiary/graft_fox/graft-fox-authored.glb",
+      "sha256": "c6aa8365b282619031050eb0b2a77b3a245b6f6b183182cf273ef8286be3cb27",
+      "bytes": 4053064,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/writ_stag": {
+      "model": "work/actor-drafts/bestiary/writ_stag/writ-stag-authored.glb",
+      "sha256": "bd500e592148e7c5312debbdd358da935f7571e6c7ea9011e276c5566dc0d4fc",
+      "bytes": 4949440,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/pew_auger": {
+      "model": "work/actor-drafts/bestiary/pew_auger/pew-auger-authored.glb",
+      "sha256": "ec80d99bcac345631e4d656d01febe9a7c6c6aaa69484d72f0fab64e54dd28e1",
+      "bytes": 3544516,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/cantor_in_oak": {
+      "model": "work/actor-drafts/bestiary/cantor_in_oak/cantor-in-oak-authored.glb",
+      "sha256": "821d242315b9d8dd69230749a2c98fbd8903b4ba268fbfbf4f3ed17135fb6bc8",
+      "bytes": 2997292,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/grainshell": {
+      "model": "work/actor-drafts/bestiary/grainshell/grainshell-authored.glb",
+      "sha256": "011e46e6c5a48c8e28709248b515a63b028d5640948d29c7d2c1109032811ce9",
+      "bytes": 4009068,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/escapement_nautilus": {
+      "model": "work/actor-drafts/bestiary/escapement_nautilus/escapement-nautilus-authored.glb",
+      "sha256": "d31d0997a9cb5a3f5b643acd3e6f7e2bb55dbf2c172a0b92ffe805f224696932",
+      "bytes": 5163048,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/snuffcap": {
+      "model": "work/actor-drafts/bestiary/snuffcap/snuffcap-authored.glb",
+      "sha256": "4024fbd761c6ad84ab0c2a783b49ababa23abf871dc9fe1ec97b0a72048dce0d",
+      "bytes": 3032956,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/candlewake_crane": {
+      "model": "work/actor-drafts/bestiary/candlewake_crane/candlewake-crane-authored.glb",
+      "sha256": "b6c8376274e5ea2021ab84039b5a5098da1a24a67b8b6ce1b3e7efedf8ee7466",
+      "bytes": 2735384,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/keelseed": {
+      "model": "work/actor-drafts/bestiary/keelseed/keelseed-authored.glb",
+      "sha256": "0953504efaeb89303cc25ef70a4715a17ed676f3fd0eea75df30dd965d8a9072",
+      "bytes": 3783904,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/gantry_elk": {
+      "model": "work/actor-drafts/bestiary/gantry_elk/gantry-elk-authored.glb",
+      "sha256": "a23270de573e96e4de5b922559b66aaa7ef21684a8baa8704a6e8ea1a9cdd846",
+      "bytes": 3256228,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/quench_dancer": {
+      "model": "work/actor-drafts/bestiary/quench_dancer/quench-dancer-authored.glb",
+      "sha256": "8e1af4476454331b903b48ae9a3c4e1743d90823f8f0f800c40e16521d8a4f7b",
+      "bytes": 5561248,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+      }
+    },
+    "bestiary/vitrifier": {
+      "model": "work/actor-drafts/bestiary/vitrifier/vitrifier-authored.glb",
+      "sha256": "2ae1e1bde8824edc13b8e584cc431ee0185bcf4fdc6cba9505d6fa22851cc075",
+      "bytes": 5594916,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796978331,
+        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
       }
     }
   }
