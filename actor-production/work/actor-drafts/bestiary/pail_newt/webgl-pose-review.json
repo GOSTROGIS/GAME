@@ -1,0 +1,13 @@
+{
+  "joint": "key",
+  "bones": 20,
+  "skinnedMeshes": 14,
+  "sampledVertices": 1553,
+  "movedVertices": 94,
+  "peakTravelInModelDiagonals": 0.01990192596744033,
+  "changedPixels": 3011,
+  "modelPixels": 64321,
+  "animationClips": 0,
+  "model": "pail-newt-authored.glb",
+  "sha256": "f4ca72db6685802ee1fbb38cf218f8caa2873ec97eb6c83c2ec60e582778003d"
+}

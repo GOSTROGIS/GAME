@@ -1,0 +1,13 @@
+{
+  "model": "tick-wren-authored.glb",
+  "sha256": "20fbfca23c6140a5a7d70b1106c99e42f1ad7a2d9b965dc305c177a01aaef5ff",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "controls": {
+    "head": {
+      "travel": 0.12446396887129726,
+      "otherControlP90": 0.0,
+      "sampledVertices": 832
+    },
+    "arm.0.0": {
+      "travel": 0.062097528188399545,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.0.1": {
+      "travel": 0.05470557692759541,
+      "otherControlP90": 0.0,
+      "sampledVertices": 478
+    },
+    "arm.0.2": {
+      "travel": 0.049274516192584626,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.0.3": {
+      "travel": 0.06413552465459577,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.1.0": {
+      "travel": 0.06286556488236655,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.1.1": {
+      "travel": 0.05963608441733216,
+      "otherControlP90": 0.0,
+      "sampledVertices": 478
+    },
+    "arm.1.2": {
+      "travel": 0.06192827133774557,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.1.3": {
+      "travel": 0.04604918329730795,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.2.0": {
+      "travel": 0.05026326714375104,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.2.1": {
+      "travel": 0.047922071790077576,
+      "otherControlP90": 0.0,
+      "sampledVertices": 478
+    },
+    "arm.2.2": {
+      "travel": 0.0575686832957505,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.2.3": {
+      "travel": 0.1076531134979109,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.3.0": {
+      "travel": 0.046743953692772996,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.3.1": {
+      "travel": 0.044983350792286596,
+      "otherControlP90": 0.0,
+      "sampledVertices": 478
+    },
+    "arm.3.2": {
+      "travel": 0.03983002675281594,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.3.3": {
+      "travel": 0.0509078620015946,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.4.0": {
+      "travel": 0.04567521434583035,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.4.1": {
+      "travel": 0.03859171191824639,
+      "otherControlP90": 0.0,
+      "sampledVertices": 478
+    },
+    "arm.4.2": {
+      "travel": 0.04996849780179433,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.4.3": {
+      "travel": 0.0497764624128309,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.4.4": {
+      "travel": 0.048315875840564425,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.4.5": {
+      "travel": 0.041407557531711645,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.5.0": {
+      "travel": 0.041941769178627374,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "arm.5.1": {
+      "travel": 0.048649579291718016,
+      "otherControlP90": 0.0,
+      "sampledVertices": 478
+    },
+    "arm.5.2": {
+      "travel": 0.06353771266593965,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.5.3": {
+      "travel": 0.05616344859252635,
+      "otherControlP90": 0.0,
+      "sampledVertices": 504
+    },
+    "arm.5.4": {
+      "travel": 0.03693697456892752,
+      "otherControlP90": 0.0,
+      "sampledVertices": 556
+    },
+    "plate.0": {
+      "travel": 0.18472866827952183,
+      "otherControlP90": 0.0,
+      "sampledVertices": 994
+    },
+    "plate.1": {
+      "travel": 0.18149169492592654,
+      "otherControlP90": 0.0,
+      "sampledVertices": 994
+    },
+    "mist": {
+      "travel": 0.16491377139340416,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1969
+    }
+  },
+  "geometry": {
+    "Cuttlefish arm 1": {
+      "arm.0.1": 0.08073
+    },
+    "Cuttlefish arm 2": {
+      "arm.1.1": 0.08806
+    },
+    "Cuttlefish arm 3": {
+      "arm.2.1": 0.07346
+    },
+    "Cuttlefish arm 4": {
+      "arm.3.1": 0.06674
+    },
+    "Cuttlefish arm 5": {
+      "arm.4.1": 0.06078
+    },
+    "Cuttlefish arm 6": {
+      "arm.5.1": 0.07571
+    },
+    "Opposed engraving plates": {
+      "plate.0": 0.25996,
+      "plate.1": 0.25663
+    },
+    "Mist passes between plates": {
+      "mist": 0.27819
+    }
+  }
+}

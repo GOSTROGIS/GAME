@@ -1,0 +1,13 @@
+{
+  "model": "recess-hound-authored.glb",
+  "sha256": "2c374546c4332f8c8dd44c940c98af87770dcaaea896c0ea063bbd1872ac4251",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

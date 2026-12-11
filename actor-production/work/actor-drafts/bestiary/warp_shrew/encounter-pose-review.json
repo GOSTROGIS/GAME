@@ -1,0 +1,125 @@
+{
+  "sha256": "30bacfac7499aa46c8a3d1829eed8917cc3f7911b966bf350a776ec9d62955bb",
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.04447,
+      "leg.1.1": 0.06178,
+      "leg.2.1": 0.08903,
+      "leg.3.1": 0.06397
+    },
+    "Thread tension and two separate spindles": {
+      "threads": 0.27298
+    },
+    "Upright salt spindles": {
+      "spindle.0": 0.29,
+      "spindle.1": 0.25543
+    }
+  },
+  "articulation": {
+    "head": {
+      "travel": 0.14338401782846152,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1702
+    },
+    "leg.0.0": {
+      "travel": 0.04394361436899208,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.03285470435811734,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.0.2": {
+      "travel": 0.09677675525571097,
+      "otherControlP90": 0.0,
+      "sampledVertices": 564
+    },
+    "leg.1.0": {
+      "travel": 0.04627615228232456,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.045579728544996895,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.1.2": {
+      "travel": 0.04487863398452437,
+      "otherControlP90": 0.0,
+      "sampledVertices": 564
+    },
+    "leg.2.0": {
+      "travel": 0.02906420153533621,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.1": {
+      "travel": 0.0668067979296582,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.2.2": {
+      "travel": 0.08617869827657453,
+      "otherControlP90": 0.0,
+      "sampledVertices": 564
+    },
+    "leg.3.0": {
+      "travel": 0.023981221877707605,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.1": {
+      "travel": 0.04760568132706502,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.3.2": {
+      "travel": 0.05842882750442544,
+      "otherControlP90": 0.0,
+      "sampledVertices": 564
+    },
+    "tail.0": {
+      "travel": 0.05514805467618733,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "tail.1": {
+      "travel": 0.037613448948594544,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "tail.2": {
+      "travel": 0.04217159228772534,
+      "otherControlP90": 0.0,
+      "sampledVertices": 182
+    },
+    "tail.3": {
+      "travel": 0.039289729579971025,
+      "otherControlP90": 0.0,
+      "sampledVertices": 182
+    },
+    "tail.4": {
+      "travel": 0.04769865222784999,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "spindle.0": {
+      "travel": 0.17565829684966422,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6006
+    },
+    "spindle.1": {
+      "travel": 0.15502211235480784,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6006
+    },
+    "threads": {
+      "travel": 0.1756229301595742,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1760
+    }
+  }
+}

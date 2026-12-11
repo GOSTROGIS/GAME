@@ -1,0 +1,13 @@
+{
+  "joint": "trowel",
+  "bones": 14,
+  "skinnedMeshes": 14,
+  "sampledVertices": 1559,
+  "movedVertices": 117,
+  "peakTravelInModelDiagonals": 0.032065500039130584,
+  "changedPixels": 6066,
+  "modelPixels": 59082,
+  "animationClips": 0,
+  "model": "plaster-finch-authored.glb",
+  "sha256": "b70906bcc2b522c83cecf3396cefbe75de45b94b7f1308d561e0406641613fbf"
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "shadow",
+  "bones": 18,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2145,
+  "movedVertices": 379,
+  "peakTravelInModelDiagonals": 0.049046278882273246,
+  "changedPixels": 7717,
+  "modelPixels": 57636,
+  "animationClips": 0,
+  "model": "mist-hare-authored.glb",
+  "sha256": "bea3ad99576bddebdb4b09f0e740215fd5b90fa4f3155496bc3380f4175e3362"
+}

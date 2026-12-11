@@ -1,0 +1,13 @@
+{
+  "joint": "spindle.0",
+  "bones": 22,
+  "skinnedMeshes": 5,
+  "sampledVertices": 1940,
+  "movedVertices": 501,
+  "peakTravelInModelDiagonals": 0.01073419985859581,
+  "changedPixels": 3049,
+  "modelPixels": 31085,
+  "animationClips": 0,
+  "model": "warp-shrew-authored.glb",
+  "sha256": "30bacfac7499aa46c8a3d1829eed8917cc3f7911b966bf350a776ec9d62955bb"
+}

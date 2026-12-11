@@ -1,0 +1,29 @@
+{
+  "sha256": "cd74dc62afc696097131e4a8855291d87e0befd0f40469fffe6567ee77752779",
+  "poseChecks": {
+    "leg.1.1": {
+      "distalMovement": 0.08884298010994104,
+      "otherFootDrift": 0.0
+    },
+    "leg.2.1": {
+      "distalMovement": 0.1281014969185255,
+      "otherFootDrift": 9.060416306011666e-08
+    },
+    "leg.3.1": {
+      "distalMovement": 0.10070485554642168,
+      "otherFootDrift": 9.060416306011666e-08
+    },
+    "leg.4.1": {
+      "distalMovement": 0.12721475995105003,
+      "otherFootDrift": 1.0751790781362719e-07
+    },
+    "plaque": {
+      "distalMovement": 0.051451216764438666,
+      "otherFootDrift": 1.0751790781362719e-07
+    },
+    "petition": {
+      "distalMovement": 0.03629689611433174,
+      "otherFootDrift": 1.0751790781362719e-07
+    }
+  }
+}

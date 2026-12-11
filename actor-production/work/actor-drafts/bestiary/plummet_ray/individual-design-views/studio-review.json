@@ -1,0 +1,13 @@
+{
+  "model": "plummet-ray-authored.glb",
+  "sha256": "f23348c87c7ed352fec2c6a7d7cd0ddf8e4ec0af50897dab93b49058a311ee0c",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

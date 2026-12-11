@@ -1,0 +1,29 @@
+{
+  "sha256": "2c374546c4332f8c8dd44c940c98af87770dcaaea896c0ea063bbd1872ac4251",
+  "poseChecks": {
+    "leg.1.1": {
+      "distalMovement": 0.18244464196716453,
+      "otherFootDrift": 0.0
+    },
+    "leg.2.1": {
+      "distalMovement": 0.20459082220526803,
+      "otherFootDrift": 1.484247817413233e-07
+    },
+    "leg.3.1": {
+      "distalMovement": 0.18386411882082643,
+      "otherFootDrift": 2.0709162859084745e-07
+    },
+    "leg.4.1": {
+      "distalMovement": 0.18109643462910957,
+      "otherFootDrift": 2.0709162859084745e-07
+    },
+    "dial": {
+      "distalMovement": 0.04253860639655825,
+      "otherFootDrift": 2.0709162859084745e-07
+    },
+    "whistle": {
+      "distalMovement": 0.05616843046065135,
+      "otherFootDrift": 2.0709162859084745e-07
+    }
+  }
+}

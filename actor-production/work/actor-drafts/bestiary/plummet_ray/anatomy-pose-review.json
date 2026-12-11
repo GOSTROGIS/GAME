@@ -1,0 +1,69 @@
+{
+  "controls": {
+    "disc.0": {
+      "travel": 0.23128578452615678,
+      "otherControlP90": 0.0,
+      "sampledVertices": 228
+    },
+    "disc.1": {
+      "travel": 0.3538039738766216,
+      "otherControlP90": 0.0,
+      "sampledVertices": 209
+    },
+    "sounding.0": {
+      "travel": 0.08148342344088702,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "sounding.1": {
+      "travel": 0.08603473825857752,
+      "otherControlP90": 0.0,
+      "sampledVertices": 332
+    },
+    "sounding.2": {
+      "travel": 0.054534077783817116,
+      "otherControlP90": 0.0,
+      "sampledVertices": 358
+    },
+    "sounding.3": {
+      "travel": 0.02683297380135315,
+      "otherControlP90": 0.0,
+      "sampledVertices": 358
+    },
+    "sounding.4": {
+      "travel": 0.05277170572068526,
+      "otherControlP90": 0.0,
+      "sampledVertices": 358
+    },
+    "sounding.5": {
+      "travel": 0.06735755650061194,
+      "otherControlP90": 0.0,
+      "sampledVertices": 358
+    },
+    "sounding.6": {
+      "travel": 0.11281175845449638,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "lead": {
+      "travel": 0.16272672305081592,
+      "otherControlP90": 0.0,
+      "sampledVertices": 320
+    }
+  },
+  "geometry": {
+    "Lead drops before sounding tail lashes": {
+      "lead": 0.18541
+    },
+    "Sequential sounding tail": {
+      "sounding.0": 0.0916,
+      "sounding.2": 0.06837,
+      "sounding.4": 0.06907,
+      "sounding.6": 0.1257
+    },
+    "Skate fin strokes": {
+      "disc.0": 0.34601,
+      "disc.1": 0.44932
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "counterweight",
+  "bones": 20,
+  "skinnedMeshes": 14,
+  "sampledVertices": 1553,
+  "movedVertices": 44,
+  "peakTravelInModelDiagonals": 0.0823019743032518,
+  "changedPixels": 9798,
+  "modelPixels": 57790,
+  "animationClips": 0,
+  "model": "counterpoise-frog-authored.glb",
+  "sha256": "b207a1f858ae87559bded2513494df9eb3288b3188b158f6cbd0bf876028bcc2"
+}

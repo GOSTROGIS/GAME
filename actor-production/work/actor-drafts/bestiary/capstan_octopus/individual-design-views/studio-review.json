@@ -1,0 +1,13 @@
+{
+  "model": "capstan-octopus-authored.glb",
+  "sha256": "5de7b05fdb67c06ebdab1a751c634200f0d304aeaa67f281ecb17a718d915181",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

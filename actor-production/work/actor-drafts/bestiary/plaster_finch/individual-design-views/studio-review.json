@@ -1,0 +1,13 @@
+{
+  "model": "plaster-finch-authored.glb",
+  "sha256": "b70906bcc2b522c83cecf3396cefbe75de45b94b7f1308d561e0406641613fbf",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "model": "counterpoise-frog-authored.glb",
+  "sha256": "b207a1f858ae87559bded2513494df9eb3288b3188b158f6cbd0bf876028bcc2",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

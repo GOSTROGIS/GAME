@@ -1,0 +1,13 @@
+{
+  "joint": "loom",
+  "bones": 22,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2904,
+  "movedVertices": 1543,
+  "peakTravelInModelDiagonals": 0.05092537827156236,
+  "changedPixels": 11462,
+  "modelPixels": 36122,
+  "animationClips": 0,
+  "model": "shuttleback-authored.glb",
+  "sha256": "3da76c59328477a6f1a71bf709d70b514d41474466fbdf3abe568bf2707bab3c"
+}

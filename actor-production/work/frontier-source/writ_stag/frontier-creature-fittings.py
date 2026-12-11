@@ -96,13 +96,26 @@ if slug=='writ_stag':
     leaf=mat('Waxed bronze-green leaf',(.107,.119,.049),0,.7)
     fruit=mat('Windfall russet',(.24,.067,.038),0,.55)
     for k,sign in [('bough.leaf',-1),('bough.apple',1)]:
-        base=origin(6.28,2.72);end=point((.7 if sign<0 else 9.55,.65,5.8))
-        pts=[base,base*.69+end*.31+[0,0,.032*size],base*.32+end*.68+[0,.015*size,.017*size],end]
-        wire('Curved apple bough',pts,[.015,.009,.006,.002],k,twig)
-        for j in range(1,8):
-            t=j/9;v=base*(1-t)+end*t
-            for tipSign in [-1,1]:
-                tip=v+size*np.array([sign*(.018+.011*(j%3)),.022*tipSign,tipSign*.048])
-                wire('Forked fruiting spur',[v,(v+tip)*.5,tip],[.005,.003,.001],k,twig)
-                bead('Apple leaf',tip,(.015,.005,.008),k,leaf)
-                if sign>0 and tipSign<0 and j%2:bead('Small russet apple',tip-[0,0,.012*size],(.012,.011,.013),k,fruit)
+        import random
+        rng=random.Random(83+sign)
+        base=point((7.1 if sign<0 else 7.65,.7,5.7 if sign<0 else 4),.76)
+        distance=.67 if sign<0 else .48
+        def branch_point(t):
+            return base+size*np.array([sign*distance*t,.042*sign*math.sin(t*2.3),.25*math.sqrt(t)+.035*math.sin(5*t)])
+        pts=[branch_point(t) for t in (0,.08,.26,.5,.78,1)]
+        wire('Knotted apple bough',pts,[.021,.017,.013,.009,.005,.0008],k,twig)
+        for j in range(1,11):
+            t=(j+rng.uniform(-.22,.22))/12;v=branch_point(t)
+            sweep=rng.uniform(.038,.13);rise=rng.uniform(.04,.14)*(-.68 if j%4==0 else 1)
+            tip=v+size*np.array([sign*sweep, rng.uniform(-.075,.078),rise])
+            bend=(v+tip)/2+size*np.array([-.015*sign,rng.uniform(-.018,.018),.016])
+            wire('Crooked fruiting spur',[v,bend,tip],[.007,.004,.0008],k,twig)
+            for idx in range(3):
+                start=bend*(1-idx/3)+tip*idx/3
+                finish=start+size*np.array([rng.uniform(-.031,.05),rng.uniform(-.027,.034),rng.uniform(-.04,.05)])
+                wire('Slender orchard twig',[start,finish],[.003,.0006],k,twig)
+                bead('Apple leaf',finish,(rng.uniform(.008,.016),.005,rng.uniform(.006,.012)),k,leaf)
+                if sign>0 and (idx+j)%3==0:
+                    hanging=finish-[0,0,.014*size]
+                    wire('Fruit stalk',[finish,hanging],[.0014,.001],k,twig)
+                    bead('Small russet apple',hanging-[0,0,.009*size],(.012,.011,.012),k,fruit)

@@ -1,0 +1,13 @@
+{
+  "joint": "plaque",
+  "bones": 20,
+  "skinnedMeshes": 14,
+  "sampledVertices": 1553,
+  "movedVertices": 22,
+  "peakTravelInModelDiagonals": 0.15408541313705731,
+  "changedPixels": 5231,
+  "modelPixels": 81118,
+  "animationClips": 0,
+  "model": "vellum-tortoise-authored.glb",
+  "sha256": "cd74dc62afc696097131e4a8855291d87e0befd0f40469fffe6567ee77752779"
+}

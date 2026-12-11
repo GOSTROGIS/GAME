@@ -1,0 +1,13 @@
+{
+  "model": "vellum-tortoise-authored.glb",
+  "sha256": "cd74dc62afc696097131e4a8855291d87e0befd0f40469fffe6567ee77752779",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "controls": {
+    "neck": {
+      "travel": 0.06136355842231511,
+      "otherControlP90": 0.0,
+      "sampledVertices": 330
+    },
+    "head": {
+      "travel": 0.06867372188970126,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1152
+    },
+    "fold.0": {
+      "travel": 0.13147362401366638,
+      "otherControlP90": 0.0,
+      "sampledVertices": 205
+    },
+    "fold.1": {
+      "travel": 0.12734265421905622,
+      "otherControlP90": 0.0,
+      "sampledVertices": 205
+    },
+    "leg.0.0": {
+      "travel": 0.03266645570470584,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.04902241676038647,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.0.2": {
+      "travel": 0.07418118925566478,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "leg.1.0": {
+      "travel": 0.03716874210661884,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.046859727427056776,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.1.2": {
+      "travel": 0.03931651200393469,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "leg.2.0": {
+      "travel": 0.05959422700827628,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.1": {
+      "travel": 0.08286648776863659,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.2.2": {
+      "travel": 0.06236126023884767,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "leg.3.0": {
+      "travel": 0.038747144429750836,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.1": {
+      "travel": 0.041241899600586066,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.3.2": {
+      "travel": 0.043256067933895796,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "shadow": {
+      "travel": 0.12246104209904897,
+      "otherControlP90": 0.0,
+      "sampledVertices": 380
+    }
+  },
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.07032,
+      "leg.1.1": 0.06708,
+      "leg.2.1": 0.11839,
+      "leg.3.1": 0.05923
+    },
+    "Dark outline lands first": {
+      "shadow": 0.23435
+    },
+    "Paper ears fold": {
+      "fold.0": 0.19453,
+      "fold.1": 0.22507
+    }
+  }
+}

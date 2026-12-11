@@ -1,0 +1,13 @@
+{
+  "model": "silhouette-press-authored.glb",
+  "sha256": "8e79e56a0a0a9758148c55a7ab54b3ef3442be157c61ffb22d905c9013cb401d",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

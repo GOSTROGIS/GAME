@@ -1,0 +1,13 @@
+{
+  "model": "shuttleback-authored.glb",
+  "sha256": "3da76c59328477a6f1a71bf709d70b514d41474466fbdf3abe568bf2707bab3c",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

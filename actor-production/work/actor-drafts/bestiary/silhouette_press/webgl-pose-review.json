@@ -1,0 +1,13 @@
+{
+  "joint": "plate.0",
+  "bones": 32,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2688,
+  "movedVertices": 408,
+  "peakTravelInModelDiagonals": 0.018683599173216405,
+  "changedPixels": 2334,
+  "modelPixels": 53528,
+  "animationClips": 0,
+  "model": "silhouette-press-authored.glb",
+  "sha256": "8e79e56a0a0a9758148c55a7ab54b3ef3442be157c61ffb22d905c9013cb401d"
+}

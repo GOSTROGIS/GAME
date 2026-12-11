@@ -1,0 +1,125 @@
+{
+  "sha256": "3da76c59328477a6f1a71bf709d70b514d41474466fbdf3abe568bf2707bab3c",
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.04905,
+      "leg.1.1": 0.04352,
+      "leg.2.1": 0.09217,
+      "leg.3.1": 0.08118
+    },
+    "Blue mouth shuttle passes over loom": {
+      "shuttle": 0.12524
+    },
+    "Loom and tail sweep independently": {
+      "loom": 0.18161,
+      "tail.1": 0.08238
+    }
+  },
+  "articulation": {
+    "neck": {
+      "travel": 0.12004767164217393,
+      "otherControlP90": 0.0,
+      "sampledVertices": 840
+    },
+    "head": {
+      "travel": 0.11753962993054905,
+      "otherControlP90": 0.0,
+      "sampledVertices": 982
+    },
+    "leg.0.0": {
+      "travel": 0.06897236140963436,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.034227333094656254,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.0.2": {
+      "travel": 0.10716596976022028,
+      "otherControlP90": 0.0,
+      "sampledVertices": 564
+    },
+    "leg.1.0": {
+      "travel": 0.048653256782012495,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.029868875448341548,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.1.2": {
+      "travel": 0.06951973922375014,
+      "otherControlP90": 0.0,
+      "sampledVertices": 564
+    },
+    "leg.2.0": {
+      "travel": 0.04923488944391359,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.1": {
+      "travel": 0.06480245647689467,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.2.2": {
+      "travel": 0.08659175227497969,
+      "otherControlP90": 0.0,
+      "sampledVertices": 564
+    },
+    "leg.3.0": {
+      "travel": 0.05210774907587167,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.1": {
+      "travel": 0.057471797570325306,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.3.2": {
+      "travel": 0.09265564665726725,
+      "otherControlP90": 0.0,
+      "sampledVertices": 564
+    },
+    "tail.0": {
+      "travel": 0.05424621948170475,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "tail.1": {
+      "travel": 0.05652863120361733,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "tail.2": {
+      "travel": 0.04425664927226939,
+      "otherControlP90": 0.0,
+      "sampledVertices": 182
+    },
+    "tail.3": {
+      "travel": 0.029428452040540003,
+      "otherControlP90": 0.0,
+      "sampledVertices": 182
+    },
+    "tail.4": {
+      "travel": 0.057807702790643,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "loom": {
+      "travel": 0.09836452149413324,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1544
+    },
+    "shuttle": {
+      "travel": 0.0840362312963149,
+      "otherControlP90": 0.0,
+      "sampledVertices": 480
+    }
+  }
+}
