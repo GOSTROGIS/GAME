@@ -1,0 +1,13 @@
+{
+  "joint": "panel.door",
+  "bones": 14,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1646,
+  "movedVertices": 234,
+  "peakTravelInModelDiagonals": 0.045887094859587425,
+  "changedPixels": 10208,
+  "modelPixels": 105981,
+  "animationClips": 0,
+  "model": "folded-registrar-authored.glb",
+  "sha256": "8efda251cf7e06369db96fac5f3ce6b7a73b04768c2a3069591f5131faf41d19"
+}

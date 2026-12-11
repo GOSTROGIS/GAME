@@ -1,0 +1,13 @@
+{
+  "joint": "spine.1",
+  "bones": 30,
+  "skinnedMeshes": 5,
+  "sampledVertices": 1530,
+  "movedVertices": 273,
+  "peakTravelInModelDiagonals": 0.035076536914861324,
+  "changedPixels": 9793,
+  "modelPixels": 53348,
+  "animationClips": 0,
+  "model": "master-cubit-authored.glb",
+  "sha256": "12e87beb0bc9860d747727683d81d673d1faab5a22a37c2babe887fd28517cb1"
+}

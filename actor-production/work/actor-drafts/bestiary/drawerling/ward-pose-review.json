@@ -1,0 +1,62 @@
+{
+  "drawer": {
+    "travel": 0.18881118325091917,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 294
+  },
+  "wheel.0": {
+    "travel": 0.05047657160506821,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4244
+  },
+  "wheel.1": {
+    "travel": 0.050476388093224266,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4244
+  },
+  "wheel.2": {
+    "travel": 0.046078997459167145,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4244
+  },
+  "wheel.3": {
+    "travel": 0.04607901342581466,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4244
+  },
+  "label.0": {
+    "travel": 0.08631762939510855,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 24
+  },
+  "label.1": {
+    "travel": 0.08624586696068767,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 24
+  },
+  "label.2": {
+    "travel": 0.08500634547663703,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 24
+  },
+  "axis.0": {
+    "travel": 0.005323898051989623,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 20
+  },
+  "axis.1": {
+    "travel": 0.0052471975393869625,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 20
+  },
+  "axis.2": {
+    "travel": 0.007787482274768352,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 20
+  },
+  "axis.3": {
+    "travel": 0.007759450020106089,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 20
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "c847af35e079b130dd38b4e832a877c771b009f304f58ee45b05d5978ca24b4d",
+  "model": "drawerling-authored.glb",
+  "sha256": "ec799e43fd73275e7f0cdb97f8fd61bc803c73f92802457cf039384a587173c7",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

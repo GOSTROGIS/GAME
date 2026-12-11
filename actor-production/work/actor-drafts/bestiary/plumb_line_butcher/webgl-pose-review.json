@@ -1,0 +1,13 @@
+{
+  "joint": "plumb",
+  "bones": 18,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1502,
+  "movedVertices": 21,
+  "peakTravelInModelDiagonals": 0.008954960725151643,
+  "changedPixels": 1281,
+  "modelPixels": 32023,
+  "animationClips": 0,
+  "model": "plumb-line-butcher-authored.glb",
+  "sha256": "cccd9da1316e83a8c18ba302bb601c3d4bdc4d02007540fc7d59a8ac79c2038f"
+}

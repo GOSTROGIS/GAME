@@ -1,0 +1,12 @@
+{
+  "gravityTurnDegrees": 90,
+  "weightedBobDisplacement": [
+    -1.581299940943718,
+    -4.3427207856439055e-08,
+    1.5817997807450592
+  ],
+  "maxOriginalFrameMotion": 0.0,
+  "isolatedBobTapTravel": 0.06487181378545812,
+  "ropeMotionDuringTap": 0.0,
+  "sha256": "cccd9da1316e83a8c18ba302bb601c3d4bdc4d02007540fc7d59a8ac79c2038f"
+}

@@ -1,0 +1,87 @@
+{
+  "vertebrae": {
+    "travel": 0.08142240742937486,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6888
+  },
+  "skull": {
+    "travel": 0.032636369352151744,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1548
+  },
+  "plumb": {
+    "travel": 0.05168009403191992,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 220
+  },
+  "weight": {
+    "travel": 0.013061970861063907,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 200
+  },
+  "arm.L.0": {
+    "travel": 0.030145897084561342,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 514
+  },
+  "arm.L.1": {
+    "travel": 0.08475153231960536,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 514
+  },
+  "arm.L.2": {
+    "travel": 0.029011977665601183,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 202
+  },
+  "arm.R.0": {
+    "travel": 0.042999001456232255,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 514
+  },
+  "arm.R.1": {
+    "travel": 0.02991746586006465,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 514
+  },
+  "arm.R.2": {
+    "travel": 0.06462437006606135,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 514
+  },
+  "arm.R.3": {
+    "travel": 0.01626811293382652,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 202
+  },
+  "leg.L.0": {
+    "travel": 0.043247643013204086,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 514
+  },
+  "leg.L.1": {
+    "travel": 0.07133086983889143,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 668
+  },
+  "leg.R.0": {
+    "travel": 0.06842993821905274,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 514
+  },
+  "leg.R.1": {
+    "travel": 0.055984258095809966,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 668
+  },
+  "rib.L": {
+    "travel": 0.061767932378545436,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1576
+  },
+  "rib.R": {
+    "travel": 0.06153750741863155,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1576
+  }
+}

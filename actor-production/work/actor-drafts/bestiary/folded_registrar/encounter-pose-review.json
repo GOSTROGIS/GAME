@@ -1,0 +1,109 @@
+{
+  "sha256": "8efda251cf7e06369db96fac5f3ce6b7a73b04768c2a3069591f5131faf41d19",
+  "geometry": {
+    "carvedFaces": 6,
+    "independentMouths": 6,
+    "emptyFrameRays": 4,
+    "rearPanelDepth": 62.51701354980469,
+    "frontDoorDepth": -61.14612579345703
+  },
+  "articulation": {
+    "panel.left": {
+      "travel": 0.1659869532860465,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9625
+    },
+    "mouth.left": {
+      "travel": 0.010387555104853275,
+      "otherControlP90": 0.0,
+      "sampledVertices": 18
+    },
+    "panel.right": {
+      "travel": 0.1519535679747238,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9623
+    },
+    "mouth.right": {
+      "travel": 0.011505087645356604,
+      "otherControlP90": 0.0,
+      "sampledVertices": 17
+    },
+    "panel.ceiling": {
+      "travel": 0.10502123190653774,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9511
+    },
+    "mouth.ceiling": {
+      "travel": 0.01593629071045668,
+      "otherControlP90": 0.0,
+      "sampledVertices": 36
+    },
+    "panel.floor": {
+      "travel": 0.08409265344432976,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9601
+    },
+    "mouth.floor": {
+      "travel": 0.02159747090877207,
+      "otherControlP90": 0.0,
+      "sampledVertices": 24
+    },
+    "panel.rear": {
+      "travel": 0.10779791646988374,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9625
+    },
+    "mouth.rear": {
+      "travel": 0.010895691121497401,
+      "otherControlP90": 0.0,
+      "sampledVertices": 19
+    },
+    "panel.door": {
+      "travel": 0.09601958324041727,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9563
+    },
+    "mouth.door": {
+      "travel": 0.00875512687643218,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28
+    },
+    "void.square": {
+      "travel": 0.05408457646789331,
+      "otherControlP90": 0.0,
+      "sampledVertices": 80
+    }
+  },
+  "roomFoldHingesAt43Degrees": {
+    "left": {
+      "hingeTravel": 0.3944024963131872,
+      "radialError": 2.360320089170309e-07,
+      "frameDrift": 0.0
+    },
+    "right": {
+      "hingeTravel": 0.380273098642011,
+      "radialError": 1.0460692290159557e-07,
+      "frameDrift": 0.0
+    },
+    "ceiling": {
+      "hingeTravel": 0.4057267209397778,
+      "radialError": 3.2902461745420997e-07,
+      "frameDrift": 0.0
+    },
+    "floor": {
+      "hingeTravel": 0.38182798728512396,
+      "radialError": 1.0993699650369698e-07,
+      "frameDrift": 0.0
+    },
+    "rear": {
+      "hingeTravel": 0.34535826421089894,
+      "radialError": 7.674728352835558e-08,
+      "frameDrift": 0.0
+    },
+    "door": {
+      "hingeTravel": 0.2314242967080693,
+      "radialError": 5.806597347390863e-08,
+      "frameDrift": 0.0
+    }
+  }
+}

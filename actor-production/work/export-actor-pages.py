@@ -1,4 +1,5 @@
 """Export Pages thumbnails, candidate portraits and pinned LFS metadata from a verified local catalog."""
+import runpy
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import unquote
@@ -56,3 +57,4 @@ for row,item in zip(roster,items):
     data[key]=entry
 (target/'catalog.json').write_text(json.dumps({'revision':rev,'actors':data},indent=2)+'\n')
 print(len(data),'models,',sum(x['view']=='render' for x in data.values()),'render previews,',sum(x['webgl'] for x in data.values()),'tested rigs,',sum(x.get('candidatePortrait',False) for x in data.values()),'candidate portraits')
+runpy.run_path(str(w/'export-bestiary-worklist.py'))['export'](target/'catalog.json')

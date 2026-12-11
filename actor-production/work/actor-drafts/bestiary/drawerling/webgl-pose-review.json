@@ -1,0 +1,13 @@
+{
+  "joint": "drawer",
+  "bones": 13,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2102,
+  "movedVertices": 350,
+  "peakTravelInModelDiagonals": 0.0796016139295255,
+  "changedPixels": 19929,
+  "modelPixels": 90654,
+  "animationClips": 0,
+  "model": "drawerling-authored.glb",
+  "sha256": "ec799e43fd73275e7f0cdb97f8fd61bc803c73f92802457cf039384a587173c7"
+}

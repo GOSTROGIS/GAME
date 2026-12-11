@@ -1,0 +1,134 @@
+{
+  "sha256": "12e87beb0bc9860d747727683d81d673d1faab5a22a37c2babe887fd28517cb1",
+  "geometry": {
+    "equalUnitsThenPartial": [
+      15.0,
+      15.0,
+      15.0,
+      15.0,
+      15.0,
+      15.0,
+      8.0
+    ],
+    "layDownNormalizedHeightDrop": 0.4502907815127842,
+    "soleDrift": 0.0,
+    "independentDigits": 5
+  },
+  "articulation": {
+    "spine.0": {
+      "travel": 0.09744897293627801,
+      "otherControlP90": 0.0,
+      "sampledVertices": 312
+    },
+    "spine.1": {
+      "travel": 0.09703170107633444,
+      "otherControlP90": 0.0,
+      "sampledVertices": 354
+    },
+    "spine.2": {
+      "travel": 0.03588371798487712,
+      "otherControlP90": 0.0,
+      "sampledVertices": 150
+    },
+    "caliper.0": {
+      "travel": 0.02878947569769853,
+      "otherControlP90": 0.0,
+      "sampledVertices": 988
+    },
+    "caliper.1": {
+      "travel": 0.03322378980030643,
+      "otherControlP90": 0.0,
+      "sampledVertices": 988
+    },
+    "caliper.2": {
+      "travel": 0.028628249900583286,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1008
+    },
+    "gaff.0": {
+      "travel": 0.02631460372627565,
+      "otherControlP90": 0.0,
+      "sampledVertices": 988
+    },
+    "gaff.1": {
+      "travel": 0.023181814753633588,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1008
+    },
+    "support.near.0": {
+      "travel": 0.028420226861422315,
+      "otherControlP90": 0.0,
+      "sampledVertices": 988
+    },
+    "support.near.1": {
+      "travel": 0.03768524944501718,
+      "otherControlP90": 0.0,
+      "sampledVertices": 988
+    },
+    "support.near.2": {
+      "travel": 0.05757965540686992,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "support.far.0": {
+      "travel": 0.035284992646175135,
+      "otherControlP90": 0.0,
+      "sampledVertices": 988
+    },
+    "support.far.1": {
+      "travel": 0.035650698631636855,
+      "otherControlP90": 0.0,
+      "sampledVertices": 988
+    },
+    "support.far.2": {
+      "travel": 0.03434651713043417,
+      "otherControlP90": 0.0,
+      "sampledVertices": 988
+    },
+    "plumb": {
+      "travel": 0.10281091362076264,
+      "otherControlP90": 0.0,
+      "sampledVertices": 56
+    },
+    "pincer.0": {
+      "travel": 0.035746627009635684,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "pincer.1": {
+      "travel": 0.03574665112594387,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "digit.0.1": {
+      "travel": 0.013266415031366689,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1608
+    },
+    "digit.1.1": {
+      "travel": 0.01467389861672172,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1608
+    },
+    "digit.2.1": {
+      "travel": 0.01548229294032583,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1608
+    },
+    "digit.3.1": {
+      "travel": 0.014886653877731828,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1608
+    },
+    "digit.4.2": {
+      "travel": 0.021276852098505567,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1608
+    },
+    "measure.tilt": {
+      "travel": 0.2583107041275905,
+      "otherControlP90": 0.0,
+      "sampledVertices": 312
+    }
+  }
+}
