@@ -159,8 +159,8 @@
    "sha256": "d94c9ebaac7577a414ff1ce3ce85568b0893f9d9786c108da1110e41e0554af8"
   },
   "outputs/bestiary-production-status.csv": {
-   "bytes": 39189,
-   "sha256": "0764caf19ed64d7b018c8e8c1633b100504b2eff1ee9db078c7b2e0a49307910"
+   "bytes": 39138,
+   "sha256": "37dafd253b2f8ec9648f9d72818d04934b83ef780b04764c42acb1472f7896e4"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -559,12 +559,16 @@
    "sha256": "64d865dcfb7e8204d52b57de892e462836f4e6c4aa6cc519e7ea3163dc6eb9f7"
   },
   "outputs/empty-caravan-pose.png": {
-   "bytes": 101391,
-   "sha256": "a0ab612851566e4057e4a08b62bb7d762b3f462d3aaac257e75464e2d1dd6ffd"
+   "bytes": 111332,
+   "sha256": "aaa9f9a21bc72490fe0d358ccba27f23394a783fce69e2d46b0c79a7ed876ae6"
   },
   "outputs/empty-caravan-rebuild.jpg": {
-   "bytes": 64635,
-   "sha256": "ca7a42c1b072aaa2c1062f52a99355a8f099032d61fe52a05faa0f97d0f8192d"
+   "bytes": 65710,
+   "sha256": "f9ba52953fc90ffb1af89eb1f77ed0df6a7136dd8466df41534992eb86ac625e"
+  },
+  "outputs/empty-caravan-studio-review.jpg": {
+   "bytes": 76301,
+   "sha256": "aee8a5eb8921a140196ed49745425efcfebdc5d6a5c2d87b88d6294ca868210f"
   },
   "outputs/exact-word-form-comparison.jpg": {
    "bytes": 198234,
@@ -635,8 +639,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34641,
-   "sha256": "b285f80e0fd5f6980ac7b05f6fcc16068445b9948e1b47d25827ac9429bea6cd"
+   "bytes": 34648,
+   "sha256": "c0ac2818e43cdb46846748c0101f41c50a049f35271e92361287688dba9169bb"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -817,6 +821,18 @@
   "outputs/larva-pose-review.jpg": {
    "bytes": 57588,
    "sha256": "50dbe7a549b1836a71b0c446f5e0a9d6287b19e7f39755761fedaef466bc2329"
+  },
+  "outputs/last-outrider-pose.png": {
+   "bytes": 56797,
+   "sha256": "d0179db08c222a4d40ae5252182c9b4a34b042a192b185054ddf1ba85698ae3c"
+  },
+  "outputs/last-outrider-rebuild.jpg": {
+   "bytes": 55995,
+   "sha256": "3f9b74653a702487c41492286f1f562df0ed8d0dfac1039f6e35670de4986c91"
+  },
+  "outputs/last-outrider-studio-review.jpg": {
+   "bytes": 61028,
+   "sha256": "2461496b36df94c6115b3c19580301f9ea6328aba46b09f069ed5dbb4037746f"
   },
   "outputs/late-cast-mobility-review.jpg": {
    "bytes": 73934,
@@ -1103,8 +1119,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24273,
-   "sha256": "44123ee561e1635b67bc7e47174d87b36151efa4a57705c3599247e8f4381b42"
+   "bytes": 24354,
+   "sha256": "caf0493ee05b98aecd07ca6e11be811f51dadfb81c8b512edd1e8fbc3e793a40"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1205,6 +1221,14 @@
   "outputs/ropewalker-rebuild.jpg": {
    "bytes": 45521,
    "sha256": "a152f81cf6124621d473aca2a4964fc15bfc0b754f4e60d259b4ca3479261014"
+  },
+  "outputs/route-surgeon-pose.png": {
+   "bytes": 105817,
+   "sha256": "787cd31489ee2aed1ba60a9e6c038b630d5a95cc9428638c51705ace306fd1e0"
+  },
+  "outputs/route-surgeon-rebuild.jpg": {
+   "bytes": 66276,
+   "sha256": "21d244166c812f3ee9c38759368c132578c3558fd05fd5c100af05140b41cc6b"
   },
   "outputs/saint-vespera-second-shadow-pose.png": {
    "bytes": 174252,
@@ -1470,6 +1494,14 @@
    "bytes": 136934,
    "sha256": "a4f4872f4fd713602c67b0d1ec02129a3546d9fa0cdad3e0ed15adada39e44f5"
   },
+  "outputs/wax-driver-pose.png": {
+   "bytes": 137515,
+   "sha256": "64f673c1e5fb2001fb3f6a923166af28c9079e185db8285020676266e2b5dff9"
+  },
+  "outputs/wax-driver-rebuild.jpg": {
+   "bytes": 70720,
+   "sha256": "c68374d173bb1cb2ccf03f3bec652ffcf42f06a2eebda0ebc9b898f722e70e14"
+  },
   "outputs/wax-nurse-pose.png": {
    "bytes": 183267,
    "sha256": "f4553abf87941b76da7b2c255c569ff651200a59ee3fde4227b95f80873e6482"
@@ -1481,6 +1513,14 @@
   "outputs/wax-nurse-studio-review.jpg": {
    "bytes": 74899,
    "sha256": "9961671655c9f047fc6d989200d07d81daa1b04f372c0e6656c741f7f5cafb53"
+  },
+  "outputs/wheel-porter-pose.png": {
+   "bytes": 134423,
+   "sha256": "186d8ff9063c6401842cc15382e3eafe2a031eccab1cbcd5663904e78355ba1a"
+  },
+  "outputs/wheel-porter-rebuild.jpg": {
+   "bytes": 85251,
+   "sha256": "95591ea8a547debd99231bcd0145d2a5b59bb8d07ea62bd51c320c97c4724c93"
   },
   "outputs/white-ague-field-sheet.jpg": {
    "bytes": 138239,
@@ -21730,6 +21770,10 @@
    "bytes": 3124,
    "sha256": "7335f71b9345d91ae979db4fceeed22d534afadb3d5c32bdbe7b2670a13c2fbd"
   },
+  "work/bake-porter-grain.py": {
+   "bytes": 1046,
+   "sha256": "2bdd7541f46a43b7c5d29df3ee52ec77e29a76c221fe765bcc3b556cabf126ef"
+  },
   "work/bell-warden-pilot.glb": {
    "bytes": 561836,
    "sha256": "a6b289fa71cb18874d46b55636bc2915a25b73c53a8c5316080915c2cf40f508"
@@ -21783,8 +21827,8 @@
    "sha256": "7c8d19fee41b6b154f6d1acefedac349455e98c140a65e8bdb2d430cad53edf4"
   },
   "work/build-breath-garments.py": {
-   "bytes": 5134,
-   "sha256": "d18142d27886a2c2e172294d1f21decb773dc7d6e497f63aa53d272846815682"
+   "bytes": 5444,
+   "sha256": "e271b93be521e895ea7dd10428f6b4d3ccbf40f57778ec91a44844e59a2b6302"
   },
   "work/build-breath.py": {
    "bytes": 2513,
@@ -22130,6 +22174,10 @@
    "bytes": 802,
    "sha256": "9296d3e5c00a3d47d2478472d8a24c8337f31504c2cffe1f5e4451f180c93745"
   },
+  "work/convoy-model-parts.py": {
+   "bytes": 1503,
+   "sha256": "b575d6fd57c717c2efe0edadd01b8180015275bff9ff543511020732ed700497"
+  },
   "work/culvert_bishop-anatomy.py": {
    "bytes": 5238,
    "sha256": "ec272449250e9ef4bca94f2cc2e80091e6f59463bdb48a5652e7cb1d155330d3"
@@ -22151,8 +22199,8 @@
    "sha256": "a4ab869d60fa0d886a1f36c9adb9c11e5e17abd0f0c9d00c8e9971b02710f341"
   },
   "work/empty_caravan-anatomy.py": {
-   "bytes": 5845,
-   "sha256": "698265284f14f775af2cc4b0c9a95092cccc95bd85bfbf1c70fc2829aaee7e0c"
+   "bytes": 6582,
+   "sha256": "2959a45074e7fc212aa158a568f9a647785716df0de745038d00c447024e0af6"
   },
   "work/equip-scion-rapier.py": {
    "bytes": 5879,
@@ -22285,6 +22333,10 @@
   "work/king-back.py": {
    "bytes": 1801,
    "sha256": "e9136c910eaeaa2a553b709120738627315cdd1e615654779abc4b5cbf6c2ace"
+  },
+  "work/last_outrider-anatomy.py": {
+   "bytes": 7755,
+   "sha256": "fc3ea7937df7c724d781f00735c24964ad7f482b8f3c37898107975074143a6d"
   },
   "work/lung_tax_office-anatomy.py": {
    "bytes": 9245,
@@ -22625,6 +22677,10 @@
   "work/river_remembers_backward-anatomy.py": {
    "bytes": 5567,
    "sha256": "56a87da3fc0bbfc706621260a6b348025b332aa2586026b0b37d010efb6fc101"
+  },
+  "work/route_surgeon-convoy.py": {
+   "bytes": 6943,
+   "sha256": "92a69a13f3e6d234a546223312eb993cac858671d24286de169036ec50ed13f5"
   },
   "work/run-ague-bearings.ps1": {
    "bytes": 885,
@@ -23090,9 +23146,17 @@
    "bytes": 6337,
    "sha256": "83f19f0040bee9e71ff15ee946b732d402112e56315e020847e57dce118452c7"
   },
+  "work/wax_driver-convoy.py": {
+   "bytes": 4435,
+   "sha256": "438d55573e9ee3b866ce437809e5bebfdf88e034ee01fd0eeda6cf86220c2310"
+  },
   "work/wax_nurse-ward.py": {
    "bytes": 4999,
    "sha256": "f26cfd6f9eada73fb58e217a48818cf337402272d1203ec12a151e3f51e6c144"
+  },
+  "work/wheel_porter-convoy.py": {
+   "bytes": 6133,
+   "sha256": "30bbd8f85ead40ecc536213cf7490e2d95fd84d2a4e82950691a5732ca17c720"
   }
  }
 }

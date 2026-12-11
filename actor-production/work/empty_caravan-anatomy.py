@@ -16,13 +16,13 @@ for i,car in enumerate(cars):
  for j in range(nlong+1):
   l=-ll+L*j/nlong
   for k in range(narc+1):
-   a=np.pi*k/narc;ripple=1.3*np.cos(4*np.pi*j/nlong)+.5*np.sin(3*a+j*.7);vs.append(loc(i,l,7+(R+1+ripple)*np.sin(a), (R+ripple)*np.cos(a)))
+   a=np.pi*k/narc;ripple=1.3*np.cos(4*np.pi*j/nlong)+.5*np.sin(3*a+j*.7);vs.append(loc(i,l,8+(R+9+ripple)*np.sin(a), (R+ripple)*np.cos(a)))
  for j in range(nlong):
   for k in range(narc):
    q=j*(narc+1)+k;fs.append((q,q+1,q+narc+2,q+narc+1))
  o=polybody('Open canvas roof '+str(i+1),vs,fs,hood);mod=o.modifiers.new('Canvas inside','SOLIDIFY');mod.thickness=.006;bpy.context.view_layer.objects.active=o;bpy.ops.object.modifier_apply(modifier=mod.name)
  for l in (-ll,-ll*.5,ll*.35,ll):
-  ps=[loc(i,l,7+(R+1)*np.sin(a),R*np.cos(a)) for a in np.linspace(0,np.pi,29)];line('Canvas welt',ps,1.65,hood,iron)
+  ps=[loc(i,l,8+(R+9)*np.sin(a),R*np.cos(a)) for a in np.linspace(0,np.pi,29)];line('Canvas welt',ps,1.65,hood,iron)
   for sg in (-1,1):line('Iron eave hook',[loc(i,l,8,sg*R),loc(i,l,-5,sg*(R+1))],1.2,base,brass)
  for sg in (-1,1):
   for hh in (-4,0,6):timber('Wagon wainscot',loc(i,-ll,hh,sg*(R-2)),loc(i,ll,hh,sg*(R-2)),2.5,base)
@@ -37,6 +37,15 @@ for i,car in enumerate(cars):
   link('Axle fitting',loc(i,0,-24,0),a,2.8,base,iron)
  for end in (-1,1):
   for side in (-1,1):link('Cart post',loc(i,end*ll,-12,side*R),loc(i,end*ll,9,side*R),2.2,base,brass)
+ # Patched valances, brass lamps and split tassels shadow the open benches. Gradual variations distinguish the six wagons.
+ for sg in (-1,1):
+  for k in range(13):
+   l=(-.98+1.96*k/12)*ll;wide=L*.039;edge=-5-5*np.cos(k*.9+i*.7);p=[loc(i,l-wide,8,sg*(R+.6)),loc(i,l+wide,8,sg*(R+.6)),loc(i,l+wide*.86,edge+2,sg*(R+1.3)),loc(i,l-wide*.23,edge-2,sg*(R+1.7)),loc(i,l-wide,edge+3,sg*(R+.9))]
+   polybody('Weathered canvas valance',p,[(0,1,2,3,4)],hood,paint)
+   if k%3==0:
+    a=loc(i,l,edge,sg*R);b=loc(i,l-1,edge-5-(k+i)%7,sg*(R+1));link('Hanging tally',a,b,1.1,hood,brass)
+  for end in (-1,1):
+   a=loc(i,end*ll,0,sg*R);b=loc(i,end*ll,-15,sg*R);link('Corner pendant',a,b,1.4,base,iron);sphere('Pendant knob',b,(2.2,3.2,2.2),base,brass)
  # A strip in every wagon can be erased separately. One unfurled vellum strip is visible at rest.
  end=-1 if i==4 else 1;xc=loc(i,end*(ll+1),2,0);length=46 if i==4 else 8;bind=f'line.{i+1}'
  def ticket(v,t):
@@ -66,3 +75,4 @@ def inspect():
  for i in range(1,7):
   k=f'canopy.{i}';b=rig.pose.bones[k];b.scale.y=1.40;posed=coords();select=gs==k;vv=float(np.ptp(posed[select,2])/np.ptp(rest[select,2]));other=gs==f'canopy.{i%6+1}';d=float(np.max(np.linalg.norm(posed[other]-rest[other],axis=1)));assert vv>1.38 and d<1e-5;(metrics.update({k:[vv,d]}));b.scale.y=1
  return evidence(dict(carts=6,vacantBenches=12,ledgerLines=6,processionalCenterOpenRays=area.count(None),individualBulges=metrics))
+
