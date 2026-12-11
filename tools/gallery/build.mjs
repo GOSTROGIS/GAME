@@ -98,8 +98,16 @@ for(const f of ENEMY_FAMILIES){
   const path=`bestiary/families/${f.id}/`;
   familyCards.push(card({name:f.name,path,img,sub:f.ecology,group:'Family'}));
   const forms=BESTIARY.filter(x=>x.familyId===f.id);
-  const memberCards=await Promise.all(forms.map(async x=>card({name:x.name,path:`bestiary/forms/${x.id}/`,img:await image(creatureArt.get(x.id).conceptMaster,true),sub:x.rank,group:'Form'})));
-  await file(path+'index.html',shell(f.name,profile(f.name,f.ecology,img,facts([['Habitats',f.regions?.join(', ')],['Known forms',String(forms.length)]])+`<h2>Known forms</h2><div class="grid">${memberCards.join('')}</div>`,'Family concept plate · not an individual creature model'),'Bestiary',f.ecology));
+  const ranks = new Map();
+  for (const form of forms) {
+    if (!ranks.has(form.rank)) ranks.set(form.rank, []);
+    ranks.get(form.rank).push(card({
+      name:form.name, path:`bestiary/forms/${form.id}/`, img:await image(creatureArt.get(form.id).conceptMaster,true),
+      sub:form.combatRole, group:form.rank
+    }));
+  }
+  const members = Array.from(ranks, ([rank,cards]) => `<h3>${e(rank)}</h3><div class="grid">${cards.join('')}</div>`).join('');
+  await file(path+'index.html',shell(f.name,profile(f.name,f.ecology,img,facts([['Habitats',f.regions?.join(', ')],['Known forms',String(forms.length)]])+`<h2>Forms by encounter rank</h2>${members}`,'Family concept plate · not an individual creature model'),'Bestiary',f.ecology));
 }
 const creatureCards=[];
 for(const item of BESTIARY){
