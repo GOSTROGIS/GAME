@@ -159,8 +159,8 @@
    "sha256": "16ea827328082930c460d526d39dfd1e8672c40d2cfa5653ffe53b46356e217f"
   },
   "outputs/bestiary-production-status.csv": {
-   "bytes": 39068,
-   "sha256": "3ecfeb3958838407ac4eee549395df5d602af04f184d1af3d98d84c156f2e1f9"
+   "bytes": 39038,
+   "sha256": "eca5c8c301308191b0be898646ecbbd6e759c33535bad1eed4cef4642172a360"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -671,8 +671,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34661,
-   "sha256": "dd0730bca2e4d4654a90c4947d9b7f847037c17cd8aa7a8f22e4bfc8331aec42"
+   "bytes": 34664,
+   "sha256": "ff6d559e2266613b020300cad0c2e6e1d1f9213adbb220e8ccc6b18525a34529"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -914,6 +914,18 @@
    "bytes": 67946,
    "sha256": "53a59a7b59e4e1cd148c5b50a8123f5752913f66c868affbc384f0a8763dfa49"
   },
+  "outputs/marshlight-midwife-pose.png": {
+   "bytes": 139210,
+   "sha256": "ca265a31b02ed16b31e92be42bcefa1b7d033445ac5e13f212cde0f1f87d3264"
+  },
+  "outputs/marshlight-midwife-rebuild.jpg": {
+   "bytes": 75114,
+   "sha256": "747aa406ed83bfee0b434463d241673b7fa6eae52a05cb0532f4011636a044d1"
+  },
+  "outputs/marshlight-midwife-studio-review.jpg": {
+   "bytes": 71220,
+   "sha256": "c50d05b8dbb91e529a2872bbf29900ba5688c2706d6af4ecd56f3cea299786ad"
+  },
   "outputs/master-cubit-pose.png": {
    "bytes": 128571,
    "sha256": "e1edd58e5dfebc336cf1a7499eefc5d05d58f8300f840c4ce7f8db389b8e6c97"
@@ -981,6 +993,18 @@
   "outputs/mother-nacre-open-rib-rebuild.jpg": {
    "bytes": 79040,
    "sha256": "f89500261c58fee16c7efb2f5cfa831ccc058ba95a489027450a2ead21353eb0"
+  },
+  "outputs/mother-of-reeds-pose.png": {
+   "bytes": 151311,
+   "sha256": "91025a7893c395cc97f87e752ac00c773d67f7a5f003bad54d99c67b9131e7e8"
+  },
+  "outputs/mother-of-reeds-rebuild.jpg": {
+   "bytes": 83616,
+   "sha256": "773a7e9c7869db9cbf3b7b8f5956cb378d99d9e7cdf486d961d2c2c7ebf2f9c2"
+  },
+  "outputs/mother-of-reeds-studio-review.jpg": {
+   "bytes": 78383,
+   "sha256": "ce37555c0c51bdab52114fc28779b704fc7061d14b3f4bb005dc07b2e21467b7"
   },
   "outputs/nave-resonator-pose.png": {
    "bytes": 138590,
@@ -1187,8 +1211,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24447,
-   "sha256": "f6abe58b45bbe92ae1bc720e0a6682610324c3c9a1c28676de2c242c69b6d415"
+   "bytes": 24494,
+   "sha256": "b8481ed6f6a91a2b719cde520f3c5334a4e9a74630ef2793aa7cc3f1064a14b4"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1611,12 +1635,12 @@
    "sha256": "879675760b0575f4e5324ca2b36994845f5eab8201584a0a1cb5d4ec0b950ce3"
   },
   "outputs/wicker-child-pose.png": {
-   "bytes": 100239,
-   "sha256": "b04e26fabe8df577a27a7b6c26b79bce3e47d3d4e985edb2ffd3629374ecccef"
+   "bytes": 99780,
+   "sha256": "5d1f54813c528eb5447fe89d9932dd1fb3ff9aba4935c3ae962e82dd0aa5febb"
   },
   "outputs/wicker-child-rebuild.jpg": {
-   "bytes": 67177,
-   "sha256": "7416f59e1f848e798e4d41db958231a51cfcb84dc935af11e45847e7792432b9"
+   "bytes": 67365,
+   "sha256": "1af106176eb848d191734c8ab8cea025a95ba2df1f6751abdaf493f3e9a6d34b"
   },
   "outputs/widow-in-the-glass-pose.png": {
    "bytes": 79762,
@@ -22030,6 +22054,10 @@
    "bytes": 3124,
    "sha256": "7335f71b9345d91ae979db4fceeed22d534afadb3d5c32bdbe7b2670a13c2fbd"
   },
+  "work/bake-debtor-mist.py": {
+   "bytes": 728,
+   "sha256": "8d7441558b32aa7ac8d546195ce7f71c75c0120e06876a6e96d5224addb60657"
+  },
   "work/bake-driver-weave.py": {
    "bytes": 1058,
    "sha256": "930745ef2b23b5adf1cce2325ccf007cd4498fa3a206ba4de560efc71877e8ec"
@@ -22039,8 +22067,8 @@
    "sha256": "2bdd7541f46a43b7c5d29df3ee52ec77e29a76c221fe765bcc3b556cabf126ef"
   },
   "work/basket-work.py": {
-   "bytes": 2960,
-   "sha256": "c6a1f622be423dce005fbde8046a17b1a355865a20895c0c8ffdf52f63a0893d"
+   "bytes": 3726,
+   "sha256": "02212b4feeeab9e244e11a6cce237b8af15cf42236a987566557c857f0be3721"
   },
   "work/bell-warden-pilot.glb": {
    "bytes": 561836,
@@ -22575,8 +22603,8 @@
    "sha256": "2dc094b73bdf33cd1c5d00dcc87e07c16b9082ea9a95b143b19b985b585877bf"
   },
   "work/fog_loaner-rushes.py": {
-   "bytes": 3747,
-   "sha256": "e17700fefbfe35d798a9146d7071ab080eb464d48ec30dbea5cf5d40976c8480"
+   "bytes": 5601,
+   "sha256": "33a330511fb0a3ca55cef17c7d6f065774f44d26eb3a9e3768713eef7787e069"
   },
   "work/folded_registrar-anatomy.py": {
    "bytes": 5335,
@@ -22646,6 +22674,10 @@
    "bytes": 4097,
    "sha256": "332571335db8e1a12e80642d2188bffd51c370eaf806855a4b91e61938be0398"
   },
+  "work/marshlight_midwife-anatomy.py": {
+   "bytes": 4424,
+   "sha256": "07378cbd9e2149a6c7c27744f831f6f6d695dd7bd12a17d36357a0b81f299b80"
+  },
   "work/master_cubit-anatomy.py": {
    "bytes": 8432,
    "sha256": "c3b4d3e111784c686bac4ba0b14b1a3ec7d1ac25aebe7200aa3a92b53894cb60"
@@ -22686,6 +22718,10 @@
    "bytes": 8369,
    "sha256": "7e40a0c661a5a5296beffdb8f28f2eef22d5f47095c82e389efbef3a7188f3b9"
   },
+  "work/mother_of_reeds-anatomy.py": {
+   "bytes": 5266,
+   "sha256": "64a1897277bcf3c77cca142592f254db6534dd981ee99a96306b49d615957f37"
+  },
   "work/nacre-model.py": {
    "bytes": 4346,
    "sha256": "5f31856a45312d5ff1dafacdd5da8fd55c1bd3ab924cf5857d6dd804a7dd79e9"
@@ -22717,6 +22753,10 @@
   "work/ossuary-tooth-rook.py": {
    "bytes": 9674,
    "sha256": "2d2b96c0319b1e0006eb1808da758b055d9c1b476d966c941640947ea7e1766c"
+  },
+  "work/pale_salt_diviner-rushes.py": {
+   "bytes": 4160,
+   "sha256": "653d9f48ff157ab082fb8b0cd4ee4027d1b7a3481dbb8e2a05d9031a5dd99972"
   },
   "work/pallid-sexton-mycelium.py": {
    "bytes": 8141,
@@ -22813,6 +22853,14 @@
   "work/recover-lynx.py": {
    "bytes": 1163,
    "sha256": "85fee07f48ae243f35575e04b25fa7734a4e787d9aeb3497cef283efdd6e5539"
+  },
+  "work/reed-workshop.py": {
+   "bytes": 6038,
+   "sha256": "a0a84b987e8d2464d84089e48823aaf0100d4cf620ccc8130e0cd932278e07d1"
+  },
+  "work/reed_witch-rushes.py": {
+   "bytes": 3486,
+   "sha256": "4dedf0a0b128253e4de12ce51db2521194e296e7f72342451724978390bf5b4e"
   },
   "work/refine-bosun.py": {
    "bytes": 2366,
@@ -23338,6 +23386,10 @@
    "bytes": 2044,
    "sha256": "a72846e69e7fc38d497b70542ce652ab540423512f69116e4dca263eb20d093f"
   },
+  "work/test-reed-spells.py": {
+   "bytes": 5287,
+   "sha256": "f2fd5310b884ee0c9500a36a20592092e73cbb74d2ba2f135b9a93c2458e7feb"
+  },
   "work/test-river-outlet.py": {
    "bytes": 1382,
    "sha256": "e17c731184af0e6f6accfd6972e030c5123851311bca5d1dc027ca063ba2adb9"
@@ -23458,6 +23510,10 @@
    "bytes": 4533,
    "sha256": "aed0a8930c2ff404622c5ebcd6a1f9d00fa51143acb9a82f8222308d7ac28272"
   },
+  "work/veksa_nine_masks-anatomy.py": {
+   "bytes": 6315,
+   "sha256": "c052d5dd242340c733ad496e500ff1ca7670413de1d4b06a007779d290aa9af3"
+  },
   "work/verify-authored-replacement.py": {
    "bytes": 1294,
    "sha256": "66f03f1fe9e3e6a7570827e68ee708134e82c4fe20a3c8186c4f466e620e95b8"
@@ -23495,8 +23551,8 @@
    "sha256": "30bbd8f85ead40ecc536213cf7490e2d95fd84d2a4e82950691a5732ca17c720"
   },
   "work/wicker_child-rushes.py": {
-   "bytes": 3214,
-   "sha256": "8fc6ea03e21caaf5901cdee0c38e35ef11a63dc55d16a08440818099b9e4d462"
+   "bytes": 3806,
+   "sha256": "036895718d0b66e98c65036c4dc3fd287a59ab41514624e64bd098cd10c5db3e"
   }
  }
 }

@@ -47,3 +47,11 @@ for j in range(8):
     p=np.array((281,249+j,20));q=np.array([(165,202,0),(167,214,2),(161,229,-3),(145,242,0),(146,276,0),(125,312,2),(105,361,-1),(94,408,-8)][j])
     pts=[p*(1-t)+q*t+[0,(j+3)*1.4*math.sin(math.pi*t),2*math.sin(t*math.pi)] for t in np.linspace(0,1,20)]
     strand('Reed shadow fixed to mud',pts,.48,peat,f'shadow.{j}')
+# Deep moss forms a concave bed; retain the luminous hollow opening above it.
+for j in range(120):
+    a=rng.uniform(0,math.tau);r0=math.sqrt(rng.random())
+    q=np.array([132+19*r0*math.cos(a),208+7*r0*math.sin(a),-13+29*r0*math.sin(a)])
+    ell('Bioluminescent moss on the inside sill',q,(rng.uniform(.75,1.8),rng.uniform(.5,1.2),1.5),lit if j%3 else moss,'shell')
+for j in range(52):
+    a=rng.uniform(0,math.tau);t=rng.uniform(.06,.91);p=wall(t,a);h=rng.uniform(5,16)
+    tube('Frayed ends of the basket binding',[p,p+[1,h*.45,0],p+[rng.uniform(-3,3),h,2]],[.62,.38,.09],rush,'shell',5)

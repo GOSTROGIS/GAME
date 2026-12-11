@@ -50,3 +50,16 @@ def hanging(n,start,end,key,r=3):
     ell(n+' woven pod',q+[0,1.5*r,0],(r,1.65*r,.74*r),leather,key)
 def strand(n,points,size,m,key,closed=False):
     b.tube(n,points,[size]*len(points),m,key,closed,6)
+def reed_coat(path,widths,key,count=25):
+    bundled('Willow tunic',path,widths,key,23)
+    for j in range(count):
+        a=j*math.tau/count;top=np.array(path[-2]);bottom=np.array(path[-1]);R=widths[-2]
+        p=top+[R*.87*math.cos(a),0,R*.64*math.sin(a)]
+        h=rng.uniform(80,174);s=math.cos(a)
+        q=bottom+[s*(widths[-1]+rng.uniform(3,17)),h,rng.uniform(-6,9)+R*.74*math.sin(a)]
+        center=[p,.72*p+.28*q+[s*4,0,1],.4*p+.6*q+[s*13,4,1],q]
+        bundled('Weathered skirt of long split reeds',center,[2.4,3.5,2.25,.14],key,0)
+def knots(path,key,n=7):
+    for j in range(n):
+        p=spline(path,.12+.76*j/max(1,n-1));v=np.array([rng.uniform(-4,6),rng.uniform(12,26),rng.uniform(-3,2)])
+        hanging('Tied charm',p,p+v,key,rng.uniform(1.8,2.8))
