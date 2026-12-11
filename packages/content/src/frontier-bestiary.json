@@ -1,0 +1,669 @@
+[
+  {
+    "id": "threshold_crabs",
+    "name": "Threshold Crabs",
+    "region": "Hearthmere",
+    "questId": "main_embers_at_dusk",
+    "story": "After the first bell fails, whole cottage sills walk into the gutter. A trail of loose hinge pins leads the watch to the last house with a fire.",
+    "forms": [
+      {
+        "id": "knucklelatch",
+        "name": "Knucklelatch",
+        "subcategory": "Pavement pickers",
+        "description": "A low six-legged slate crab carries a splintered oak sill. One knuckled iron claw folds like a pair of door hinges; the small claw picks mortar from between cobbles.",
+        "encounter": "It plants the little claw before the great one closes. Step across the small claw to make it catch the cobblestone instead."
+      },
+      {
+        "id": "hinge_widow",
+        "name": "Hinge Widow",
+        "subcategory": "Brood gates",
+        "description": "Two open oak and copper arches rise from a stilt crab's back. Seven spent keys hang beneath its belly like eggs. The crossed gate braces guard them.",
+        "encounter": "It lowers both front braces before dropping the keys. Pass beneath the rear arch while the braces interlock."
+      }
+    ]
+  },
+  {
+    "id": "rushlight_browsers",
+    "name": "Rushlight Browsers",
+    "region": "Hearthmere",
+    "questId": "side_seven_lamps_for_six_streets",
+    "story": "On the seventh street the wick goes missing before the oil does. A lamplighter sets out two unlit rushes to discover what has been grazing.",
+    "forms": [
+      {
+        "id": "tallow_kid",
+        "name": "Tallow Kid",
+        "subcategory": "Wick grazers",
+        "description": "A soot-black goat with a single forked candlewick horn and soft, folded ears nibbles rushlight pith.",
+        "encounter": "The horn smokes from its ends inward. Circle the trailing hoof before the wick flares."
+      },
+      {
+        "id": "lanternhind",
+        "name": "Lanternhind",
+        "subcategory": "Lantern herders",
+        "description": "A tall white doe carries six swaying rushlights in a wicker coronet. Melted tallow clings to its dark hocks.",
+        "encounter": "Its ears turn first, then its lamps. Cross its sightline when the last lamp swings away."
+      }
+    ]
+  },
+  {
+    "id": "gutter_weavers",
+    "name": "Gutter Weavers",
+    "region": "Hearthmere",
+    "questId": "aftermath_house_outlived_tenants",
+    "story": "Rain stays suspended above an abandoned roof. Cut a single clogged downspout and the water draws a web showing the tenants' last route home.",
+    "forms": [
+      {
+        "id": "gutter_shuttle",
+        "name": "Gutter Shuttle",
+        "subcategory": "Eaves spinners",
+        "description": "A grey spider with a copper bobbin abdomen anchors triangular sheets of rainwater under the eaves.",
+        "encounter": "A lifted foreleg draws the sheet taut. Pass beside its anchor before the water falls."
+      },
+      {
+        "id": "spoutback",
+        "name": "Spoutback",
+        "subcategory": "Spillway keepers",
+        "description": "A broad eight-legged cistern spider carries a crooked lead spout and a heavy bladder of rain.",
+        "encounter": "Its spout gurgles twice before it turns. Use the pause to break the closest silk anchor."
+      }
+    ]
+  },
+  {
+    "id": "census_birds",
+    "name": "Census Birds",
+    "region": "Hearthmere",
+    "questId": "aftermath_census_of_absences",
+    "story": "The clerk counts two more households every dawn. The tracks under the counting table are talons; each bird is nesting on an unreturned name slip.",
+    "forms": [
+      {
+        "id": "notchbill",
+        "name": "Notchbill",
+        "subcategory": "Tally peckers",
+        "description": "A rust-brown snipe with a notched brass bill and black ink on its throat stamps a short mark at each step.",
+        "encounter": "It strikes on every third footprint. Leave the line just after its second step."
+      },
+      {
+        "id": "folio_heron",
+        "name": "Folio Heron",
+        "subcategory": "Ledger roosts",
+        "description": "A tall heron fans overlapping vellum wings. Its long legs end in ink-stained seals and its eye is pale green.",
+        "encounter": "Its wing folds cover alternate lanes. Move through the lane the visible eye cannot see."
+      }
+    ]
+  },
+  {
+    "id": "winter_marrow",
+    "name": "Winter Marrow",
+    "region": "Graven March",
+    "questId": "regional_cairns_keep_winter",
+    "story": "The cairns have stayed cold through summer. Lifting a warm stone reveals a white trail leading to a den where the last thaw is being stored.",
+    "forms": [
+      {
+        "id": "rime_ferret",
+        "name": "Rime Ferret",
+        "subcategory": "Frost burrowers",
+        "description": "A long pale mustelid with a blue bone ridge carries a clear bead of meltwater in its jaws.",
+        "encounter": "The bead rattles while it backs into a burrow. Follow the dry tunnel to intercept its exit."
+      },
+      {
+        "id": "sleet_tusker",
+        "name": "Sleet Tusker",
+        "subcategory": "Thaw carriers",
+        "description": "A shaggy dark boar bears hollow icy tusks, each holding a line of moving meltwater.",
+        "encounter": "When the water stops in one tusk it swings that side. Step toward the flowing tusk."
+      }
+    ]
+  },
+  {
+    "id": "milestone_sleeper_colony",
+    "name": "Milestone Sleeper Colony",
+    "region": "Graven March",
+    "questId": "side_the_map_that_forgets",
+    "story": "A missing mile appears on the wrong road after dusk. Turn the misplaced marker and the creatures underneath begin a slow migration toward yesterday's map.",
+    "forms": [
+      {
+        "id": "yardling",
+        "name": "Yardling",
+        "subcategory": "Distance rollers",
+        "description": "A round woodlouse of layered limestone curls around a brass survey pin longer than its body.",
+        "encounter": "The pin tilts into the turn before the body rolls. Cut across the inside of its arc."
+      },
+      {
+        "id": "pace_ox",
+        "name": "Pace Ox",
+        "subcategory": "Waypost movers",
+        "description": "A square-shouldered ox with four numbered milestone slabs instead of horns plods with perfectly spaced hoofprints.",
+        "encounter": "Its four stones strike together before a charge. Step between the second and third prints."
+      }
+    ]
+  },
+  {
+    "id": "muster_thistles",
+    "name": "Muster Thistles",
+    "region": "Graven March",
+    "questId": "side_a_smiths_debt",
+    "story": "A smith's unpaid iron has rusted into a field of thistles. Every discarded buckle rings when its original owner passes the field.",
+    "forms": [
+      {
+        "id": "clasp_burr",
+        "name": "Clasp Burr",
+        "subcategory": "Buckle burrs",
+        "description": "A purple burr beetle with six bronze buckle legs carries a thistle head large enough to hide its eyes.",
+        "encounter": "Its buckles spring open before it leaps. Let it close on a fence post."
+      },
+      {
+        "id": "pikeflower",
+        "name": "Pikeflower",
+        "subcategory": "Rally crowns",
+        "description": "A walking thorn crown on three root legs presents long rust-red petals like the heads of abandoned pikes.",
+        "encounter": "It raises the central petal first. Circle underneath the drooping outer petals."
+      }
+    ]
+  },
+  {
+    "id": "furlough_hares",
+    "name": "Furlough Hares",
+    "region": "Graven March",
+    "questId": "aftermath_village_arrives_before_dead",
+    "story": "At the deserted village a bootlace twitches inside an empty uniform. Following it reveals how small travelers carried the muster rolls ahead of the column.",
+    "forms": [
+      {
+        "id": "bootlace_leveret",
+        "name": "Bootlace Leveret",
+        "subcategory": "Runner litters",
+        "description": "A small dun hare with long leather-lace ears wears a single iron eyelet on its chest.",
+        "encounter": "Its ears knot before a sideways bound. Keep moving toward the knot."
+      },
+      {
+        "id": "satchel_jack",
+        "name": "Satchel Jack",
+        "subcategory": "Dispatch does",
+        "description": "A lean long-legged jackrabbit balances a rolled dispatch tube between two antlerlike ears. Its hind legs are wrapped in faded wool.",
+        "encounter": "The tube points to its landing place. Cross behind its raised forefeet."
+      }
+    ]
+  },
+  {
+    "id": "tarn_netters",
+    "name": "Tarn Netters",
+    "region": "Dunmire",
+    "questId": "main_bells_below",
+    "story": "Three fishing nets come back sewn together around a bell clapper. A colony has learned to fish with the rhythm of the drowned service.",
+    "forms": [
+      {
+        "id": "castfin",
+        "name": "Castfin",
+        "subcategory": "Shallow casters",
+        "description": "A broad mottled skate drags a round net of living translucent fin rays over the mud.",
+        "encounter": "The fin rays spread into a circle. Leave by the last ray to touch the mud."
+      },
+      {
+        "id": "weir_mother",
+        "name": "Weir Mother",
+        "subcategory": "Deep haulers",
+        "description": "A heavy green catfish on four fleshy walking fins carries a wicker fish weir full of small reflected lights.",
+        "encounter": "Its whiskers converge before the weir tips. Step toward the whisker that stays slack."
+      }
+    ]
+  },
+  {
+    "id": "pollen_ferrymen",
+    "name": "Pollen Ferrymen",
+    "region": "Dunmire",
+    "questId": "side_mercy_in_the_reeds",
+    "story": "The ferryman's empty skiff returns dusted yellow. Releasing its mooring frees a flotilla carrying reed pollen to the last patch of unflooded ground.",
+    "forms": [
+      {
+        "id": "pollen_skater",
+        "name": "Pollen Skater",
+        "subcategory": "Punt crews",
+        "description": "A slender water strider balances a yellow pollen sack between its hind legs and poles itself on black reed spikes.",
+        "encounter": "The pollen sack swings opposite its next shove. Cross the wake on the sack side."
+      },
+      {
+        "id": "anther_barge",
+        "name": "Anther Barge",
+        "subcategory": "Flower barges",
+        "description": "A low tortoise with a hollow sedge-shell carries open golden anthers and rows of tiny paddling limbs.",
+        "encounter": "Its flowers close before the paddles sweep. Stand level with a flower that is still open."
+      }
+    ]
+  },
+  {
+    "id": "namewater_eels",
+    "name": "Namewater Eels",
+    "region": "Dunmire",
+    "questId": "regional_flood_learned_last_name",
+    "story": "A drowned lintel calls a ferryman by his childhood name. Two knots of eels beneath it pass the syllables upstream in bubbles.",
+    "forms": [
+      {
+        "id": "vowel_eel",
+        "name": "Vowel Eel",
+        "subcategory": "Bubble scribes",
+        "description": "An ink-blue ribbon eel with a translucent throat sails through a chain of silver bubbles.",
+        "encounter": "The bubbles lose their shine in order. Cross behind the dullest one."
+      },
+      {
+        "id": "knotjaw",
+        "name": "Knotjaw",
+        "subcategory": "Surname knots",
+        "description": "Three short eel necks rise from one braided body; their teeth fold into a white ring when the borrowed word is complete.",
+        "encounter": "The third jaw finishes the ring. Pass between the first two as they open."
+      }
+    ]
+  },
+  {
+    "id": "dross_orchard",
+    "name": "Dross Orchard",
+    "region": "Cinderward",
+    "questId": "main_the_cinder_seal",
+    "story": "A fruit clinks instead of falling soft. Breaking it releases the stamped batch number of the furnace that fed this orchard.",
+    "forms": [
+      {
+        "id": "crucible_pear",
+        "name": "Crucible Pear",
+        "subcategory": "Slag windfalls",
+        "description": "A walking cast-iron pear on four spindly roots, split down one side to reveal a red-hot seed.",
+        "encounter": "The split narrows before it spits the seed. Move toward the uncracked side."
+      },
+      {
+        "id": "ladle_bough",
+        "name": "Ladle Bough",
+        "subcategory": "Pouring trees",
+        "description": "A stooped bronze-limbed orchard beast carries ladle-shaped pods that rock on independent stalks.",
+        "encounter": "One pod empties to balance the next. Stand in the shadow of the just-emptied ladle."
+      }
+    ]
+  },
+  {
+    "id": "breathing_brick",
+    "name": "Breathing Brick",
+    "region": "Cinderward",
+    "questId": "profession_the_furnace_inhaled_our_names",
+    "story": "The sealed kiln exhales clean mortar. An apprentice taps a loose brick and the wall answers with the breathing pattern of its night shift.",
+    "forms": [
+      {
+        "id": "mortar_lung",
+        "name": "Mortar Lung",
+        "subcategory": "Mortar crawlers",
+        "description": "A squat red brick salamander expands cream mortar seams along its ribs to breathe.",
+        "encounter": "Three pale seams widen before the hot breath. Wait for the center seam to collapse."
+      },
+      {
+        "id": "chimney_ram",
+        "name": "Chimney Ram",
+        "subcategory": "Flue sentries",
+        "description": "A black clinker ram carries a pair of tall hollow flues over its shoulders. Soot drifts from their broken rims.",
+        "encounter": "One flue coughs and the other draws. Pass the drawing flue before the pressure changes."
+      }
+    ]
+  },
+  {
+    "id": "annealing_lacewings",
+    "name": "Annealing Lacewings",
+    "region": "Cinderward",
+    "questId": "main_the_engine_with_an_off_switch",
+    "story": "The engine stops, but its quench trays keep chiming. Glass insects use the fading heat to temper their young, making shutdown a question of timing.",
+    "forms": [
+      {
+        "id": "quench_dancer",
+        "name": "Quench Dancer",
+        "subcategory": "Cooling dancers",
+        "description": "A pale green lacewing has four glass wings divided into cooling blue and glowing amber veins.",
+        "encounter": "Blue veins stiffen before a dive. Dodge beneath the wing that is still amber."
+      },
+      {
+        "id": "vitrifier",
+        "name": "Vitrifier",
+        "subcategory": "Kiln spinners",
+        "description": "An upright furnace moth carries a bundle of glass cocoons in a black cradle beneath its abdomen.",
+        "encounter": "Its legs release one cradle clasp at a time. Interrupt the final clasp to keep the brood suspended."
+      }
+    ]
+  },
+  {
+    "id": "choirstall_carvers",
+    "name": "Choirstall Carvers",
+    "region": "Hollow Abbey",
+    "questId": "main_a_litany_unspoken",
+    "story": "The abbey's empty choir stalls are acquiring new faces. Shavings point to a nighttime congregation that sings entirely with its teeth.",
+    "forms": [
+      {
+        "id": "pew_auger",
+        "name": "Pew Auger",
+        "subcategory": "Bench borers",
+        "description": "A dark oak stag beetle bears a spiral auger horn and has pale curls of wood caught between its joints.",
+        "encounter": "The spiral glints once before it drills. Step sideways until both mandibles are visible."
+      },
+      {
+        "id": "cantor_in_oak",
+        "name": "Cantor in Oak",
+        "subcategory": "Canopy carvers",
+        "description": "A tall mantis of carved choir-stall wood has long chisel forearms and a canopy of tiny unfinished faces.",
+        "encounter": "Its two chisels meet to sound a note. Move beneath the higher blade."
+      }
+    ]
+  },
+  {
+    "id": "hourglass_limpets",
+    "name": "Hourglass Limpets",
+    "region": "Hollow Abbey",
+    "questId": "reaction_machine_widowed_minute",
+    "story": "A missing minute rattles inside the abbey's timepiece. Tiny shells have fixed themselves to both sides of the escapement.",
+    "forms": [
+      {
+        "id": "grainshell",
+        "name": "Grainshell",
+        "subcategory": "Minute shells",
+        "description": "A thumb-sized amber limpet creeps under a clear shell shaped like a tilted hourglass.",
+        "encounter": "A single dark grain reaches the neck before it darts. Cross behind the empty chamber."
+      },
+      {
+        "id": "escapement_nautilus",
+        "name": "Escapement Nautilus",
+        "subcategory": "Hour keepers",
+        "description": "A floating brass and pearl nautilus carries radial sand chambers and a swinging pendulum beneath its shell.",
+        "encounter": "Only the full chamber drives its lunge. Follow the pendulum away from that chamber."
+      }
+    ]
+  },
+  {
+    "id": "votive_snuffers",
+    "name": "Votive Snuffers",
+    "region": "Hollow Abbey",
+    "questId": "profession_bell_paid_in_silence",
+    "story": "A bell payment vanishes candle by candle from the sanctuary. Following the cold smoke reveals the little keepers who accepted it in silence.",
+    "forms": [
+      {
+        "id": "snuffcap",
+        "name": "Snuffcap",
+        "subcategory": "Wick thieves",
+        "description": "A blind mole beneath a dented copper candle snuffer pushes a small pink nose below its rim.",
+        "encounter": "Its rim lifts on the side it will charge. Keep to the opposite edge."
+      },
+      {
+        "id": "candlewake_crane",
+        "name": "Candlewake Crane",
+        "subcategory": "Processional dowsers",
+        "description": "A white crane with a black taper for a beak carries a row of extinguished votives on a curved spine.",
+        "encounter": "Its neck folds until the taper touches wax. Circle the last candle as the neck unfolds."
+      }
+    ]
+  },
+  {
+    "id": "keel_orchard",
+    "name": "Keel Orchard",
+    "region": "Veil Coast",
+    "questId": "regional_the_tide_refused_harbor",
+    "story": "Boats beach themselves beyond the tide line. Split hulls have taken root there, sheltering creatures that remember which harbor each keel belonged to.",
+    "forms": [
+      {
+        "id": "keelseed",
+        "name": "Keelseed",
+        "subcategory": "Hull seedlings",
+        "description": "A mussel-shaped sprout wears two miniature clinker-built hulls for valves and walks on white root hairs.",
+        "encounter": "Both hulls close before it rolls downhill. Follow the trail of root hairs across the slope."
+      },
+      {
+        "id": "gantry_elk",
+        "name": "Gantry Elk",
+        "subcategory": "Dry-dock grazers",
+        "description": "A seaweed-maned elk bears curved wooden ribs like an upturned skiff between its antlers.",
+        "encounter": "The keel lists before its antlers rake. Pass along the high side."
+      }
+    ]
+  },
+  {
+    "id": "sounding_chains",
+    "name": "Sounding Chains",
+    "region": "Veil Coast",
+    "questId": "settlement_the_harbor_rang_below_tide",
+    "story": "The harbor bell rings from below the keel. Lowering an old sounding lead draws up a link that beats once against the stone for every fathom.",
+    "forms": [
+      {
+        "id": "plummet_ray",
+        "name": "Plummet Ray",
+        "subcategory": "Lead swimmers",
+        "description": "A slate-grey ray carries a teardrop lead weight under its mouth and a knotted brass sounding tail.",
+        "encounter": "The weight drops before the tail lashes. Cross above the weight's swing."
+      },
+      {
+        "id": "capstan_octopus",
+        "name": "Capstan Octopus",
+        "subcategory": "Abyssal winders",
+        "description": "A compact violet octopus winds iron sounding chain over a salt-whitened capstan shell.",
+        "encounter": "Its arms wind in opposite pairs. Move between two arms that have just unwound."
+      }
+    ]
+  },
+  {
+    "id": "fog_imprinters",
+    "name": "Fog Imprinters",
+    "region": "Veil Coast",
+    "questId": "regional_the_fog_came_to_collect_our_outlines",
+    "story": "Two different footprints emerge from the same bank of fog. Holding an unlit lantern behind the mist reveals the press that copies each outline.",
+    "forms": [
+      {
+        "id": "mist_hare",
+        "name": "Mist Hare",
+        "subcategory": "Blank impressions",
+        "description": "A translucent blue hare with folded-paper ears leaves a second dark silhouette behind its feet.",
+        "encounter": "The dark outline lands first. Step through the pale body after the outline settles."
+      },
+      {
+        "id": "silhouette_press",
+        "name": "Silhouette Press",
+        "subcategory": "Plate carriers",
+        "description": "A broad walking cuttlefish lifts two bronze engraving plates around a living sheet of mist.",
+        "encounter": "The plates drip condensed ink before they clap. Escape through their open hinge."
+      }
+    ]
+  },
+  {
+    "id": "salt_looms",
+    "name": "Salt Looms",
+    "region": "Salt Waste",
+    "questId": "character_thirteen_pilgrims_one_feet",
+    "story": "Pilgrims leave a single shared footprint until a salt thread snaps. Follow the loose end to the creatures that have been weaving the journeys together.",
+    "forms": [
+      {
+        "id": "warp_shrew",
+        "name": "Warp Shrew",
+        "subcategory": "Warp walkers",
+        "description": "A narrow white shrew runs between two upright salt spindles that grow from its shoulders.",
+        "encounter": "Its whiskers tighten into parallel threads. Move between the spindles before it turns."
+      },
+      {
+        "id": "shuttleback",
+        "name": "Shuttleback",
+        "subcategory": "Weft bearers",
+        "description": "A tall desert lizard wears an oval loom across its ribs and carries a blue glass shuttle in its mouth.",
+        "encounter": "The shuttle crosses its chest before a sweep. Pass through the row it has just woven."
+      }
+    ]
+  },
+  {
+    "id": "mirage_carriers",
+    "name": "Mirage Carriers",
+    "region": "Salt Waste",
+    "questId": "relic_mirror_gave_birth_elsewhere",
+    "story": "A mirror's reflection appears one dune ahead of its owner. Its bearer follows a chain of creatures that trade reflections for shade.",
+    "forms": [
+      {
+        "id": "shade_kite",
+        "name": "Shade Kite",
+        "subcategory": "Shade traders",
+        "description": "A black-winged kite bird has a mirror-bright belly and a forked tail woven from pale suncloth.",
+        "encounter": "Its belly flashes the ground before the dive. Leave the reflected patch on foot."
+      },
+      {
+        "id": "falsewater_camel",
+        "name": "Falsewater Camel",
+        "subcategory": "Horizon beasts",
+        "description": "A long-legged blue-grey camel carries a shallow reflecting pool between two translucent mineral humps.",
+        "encounter": "The pool tips to one side before the mirage spills. Circle the dry flank."
+      }
+    ]
+  },
+  {
+    "id": "roof_weather",
+    "name": "Roof Weather",
+    "region": "Hearthmere",
+    "questId": "aftermath_roof_made_of_weather",
+    "story": "The first roof to survive a storm grows legs at dawn. Its nesting creatures bring back scraps of the old weather in their plumage.",
+    "forms": [
+      {
+        "id": "rain_gable",
+        "name": "Rain Gable",
+        "subcategory": "Slate fledglings",
+        "description": "A hunched slate-blue fledgling wears a steep gabled shell; drops hang from its long eaves like teeth.",
+        "encounter": "The droplets fall from one eave first. Step beneath the dry eave."
+      },
+      {
+        "id": "ridgecock",
+        "name": "Ridgecock",
+        "subcategory": "Storm roosters",
+        "description": "A copper rooster has a weather-vane tail, a lightning-scarred comb and tile-shaped wing feathers.",
+        "encounter": "The arrow tail settles before the comb sparks. Move against its final bearing."
+      }
+    ]
+  },
+  {
+    "id": "orchard_witnesses",
+    "name": "Orchard Witnesses",
+    "region": "Graven March",
+    "questId": "reaction_orchard_casts_legal_shadow",
+    "story": "A boundary hearing stops when the orchard's shadow moves across the witness stone. Its tenders graft lost survey marks onto growing wood.",
+    "forms": [
+      {
+        "id": "graft_fox",
+        "name": "Graft Fox",
+        "subcategory": "Graft runners",
+        "description": "A pale-barked fox with a red graft seam on one shoulder carries a living pear scion between its teeth.",
+        "encounter": "The graft seam reddens before it doubles back. Stay on the bark-white side."
+      },
+      {
+        "id": "writ_stag",
+        "name": "Writ Stag",
+        "subcategory": "Boundary stock",
+        "description": "A dark stag bears two differently leafed apple boughs and a bronze boundary ring trapped in its chest.",
+        "encounter": "One bough drops a leaf to mark its turn. Cross its track behind the fallen leaf."
+      }
+    ]
+  },
+  {
+    "id": "wellward_brood",
+    "name": "Wellward Brood",
+    "region": "Dunmire",
+    "questId": "profession_the_well_drank_the_way_home",
+    "story": "A well returns every thrown pebble from the wrong village. Its brood sorts the stones into tiny doorways along the shaft.",
+    "forms": [
+      {
+        "id": "pail_newt",
+        "name": "Pail Newt",
+        "subcategory": "Bucket riders",
+        "description": "A pearl-bellied newt rides a broken well bucket like a shell, with one key-shaped tail curled around its handle.",
+        "encounter": "The handle creaks before it swings. Move inside the handle's arc."
+      },
+      {
+        "id": "counterpoise_frog",
+        "name": "Counterpoise Frog",
+        "subcategory": "Shaft keepers",
+        "description": "A broad dark frog balances a stone counterweight on a rope looped through its back ridges.",
+        "encounter": "The counterweight rises while it crouches. Step away from the rope's shadow."
+      }
+    ]
+  },
+  {
+    "id": "ash_clockmakers",
+    "name": "Ash Clockmakers",
+    "region": "Cinderward",
+    "questId": "aftermath_maintenance_window_miracle",
+    "story": "The factory whistle sounds during the maintenance hour. A flock of clockwork scavengers is fitting discarded seconds back into the silent line.",
+    "forms": [
+      {
+        "id": "tick_wren",
+        "name": "Tick Wren",
+        "subcategory": "Second hands",
+        "description": "A tiny soot wren has a winding key in its breast and two bright copper escapement wings.",
+        "encounter": "Its wings pause on alternate beats. Move on the silent beat."
+      },
+      {
+        "id": "recess_hound",
+        "name": "Recess Hound",
+        "subcategory": "Shift tenders",
+        "description": "A lean black hound carries a brass shift dial in its rib cage and an iron whistle at the throat.",
+        "encounter": "The dial passes an empty notch before the whistle blows. Cross behind the blank tooth."
+      }
+    ]
+  },
+  {
+    "id": "appeal_masons",
+    "name": "Appeal Masons",
+    "region": "Hearthmere",
+    "questId": "faction_living_appeal_aftercare",
+    "story": "Names are disappearing from the petition wall. A fragment of new plaster bears the print of a creature that carries unfinished pleas to dry ground.",
+    "forms": [
+      {
+        "id": "plaster_finch",
+        "name": "Plaster Finch",
+        "subcategory": "Petition layers",
+        "description": "A chalk-white finch uses a trowel-shaped lower beak to build its nest from folded petitions.",
+        "encounter": "The beak scrapes a white line before it cuts across. Step beyond the far end of the line."
+      },
+      {
+        "id": "vellum_tortoise",
+        "name": "Vellum Tortoise",
+        "subcategory": "Wall walkers",
+        "description": "A low tortoise has a shell of overlapping plaster plaques, each shielding a curled sheet of blue vellum.",
+        "encounter": "The loosest plaque rattles before a shield slam. Approach beneath the quiet plates."
+      }
+    ]
+  },
+  {
+    "id": "sunseed_keepers",
+    "name": "Sunseed Keepers",
+    "region": "Hollow Abbey",
+    "questId": "main_a_sun_small_enough",
+    "story": "A seed of noon rolls from the altar without casting light. Two small orders of animals bury and retrieve it to keep the abbey from burning.",
+    "forms": [
+      {
+        "id": "gloam_cricket",
+        "name": "Gloam Cricket",
+        "subcategory": "Dusk sowers",
+        "description": "A charcoal cricket carries a glowing amber seed in a translucent pocket beneath one wing.",
+        "encounter": "The seed rolls forward before its jump. Move toward the folded wing."
+      },
+      {
+        "id": "halo_mole",
+        "name": "Halo Mole",
+        "subcategory": "Dawn custodians",
+        "description": "A velvet-black mole carries a broken gold halo above its head on three whisker-thin struts.",
+        "encounter": "The halo tips as the mole digs. Follow the raised end to find its open tunnel."
+      }
+    ]
+  },
+  {
+    "id": "ribdoor_tenants",
+    "name": "Ribdoor Tenants",
+    "region": "Graven March",
+    "questId": "main_the_door_in_mothers_rib",
+    "story": "Beyond the rib door, the party finds a second latch too small for any hand. The things that live here inherited it from the house's first occupant.",
+    "forms": [
+      {
+        "id": "marrow_mouse",
+        "name": "Marrow Mouse",
+        "subcategory": "Latch tenants",
+        "description": "A grey field mouse has one ivory rib curled forward into a key. Its ears carry scraps of faded wallpaper.",
+        "encounter": "The ivory key turns before the mouse changes burrows. Follow the ear that stays upright."
+      },
+      {
+        "id": "lintel_sow",
+        "name": "Lintel Sow",
+        "subcategory": "Door wardens",
+        "description": "A dark wild sow has an arch of pale ribs over her litter and iron hinges at both shoulders.",
+        "encounter": "The hinge pins rise before the shoulders fold. Pass under the empty arch after the litter runs."
+      }
+    ]
+  }
+]

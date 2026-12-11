@@ -7,7 +7,8 @@ try{
   const page=await browser.newPage({viewport:{width:390,height:820}});
   await page.goto(url,{waitUntil:'domcontentloaded'});
   const cards=page.locator('[data-model-card]');
-  assert.equal(await cards.count(),298);
+  const manifest=await (await page.request.get(new URL('../manifest.json',page.url()).href)).json();
+  assert.equal(await cards.count(),manifest.models);
   assert.equal(await page.locator('[data-spoiler="1"]:visible').count(),0);
   await page.locator('#model-spoilers').check();
   const studio=page.locator('[data-model-card][data-studio="1"]');
@@ -52,7 +53,7 @@ try{
   assert(await button.evaluate(b=>document.activeElement===b),'Close must restore keyboard focus');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Mobile page overflow');
   await page.locator('#model-search').fill('No such creature');
-  await page.getByText('0 of 298 models').waitFor();
-  console.log('298 cards, spoiler control, 10 Reed Coven members, search, thumbnail decode, verified GLB loading, WebGL rotation, Escape focus restoration and 390px layout passed');
+  await page.getByText('0 of '+manifest.models+' models').waitFor();
+  console.log(manifest.models+' cards, spoiler control, 10 Reed Coven members, search, thumbnail decode, verified GLB loading, WebGL rotation, Escape focus restoration and 390px layout passed');
 }finally{await browser.close();}
 

@@ -1,5 +1,5 @@
 {
-  "revision": "efa3df0c3bbb3230b63271f9e0fb3371be892cef",
+  "revision": "2ce5d5f12d0cb07b80251fefca0a9eeeeda53ed2",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3321,6 +3321,28 @@
       "studio": {
         "timestamp": 1796952776,
         "commit": "2f0065cbaad909717f867daea1cb3f1bb345d6cc"
+      }
+    },
+    "bestiary/knucklelatch": {
+      "model": "work/actor-drafts/bestiary/knucklelatch/knucklelatch-authored.glb",
+      "sha256": "bd903d4d1c920a1afeaa2a9103b5a527c1c4f15da1aec68e5abcaffa4851a436",
+      "bytes": 4709904,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796976593,
+        "commit": "2ce5d5f12d0cb07b80251fefca0a9eeeeda53ed2"
+      }
+    },
+    "bestiary/hinge_widow": {
+      "model": "work/actor-drafts/bestiary/hinge_widow/hinge-widow-authored.glb",
+      "sha256": "4fbfb6edd064cf42d3710119116bb12da7c39d290ee428de9e906eee56a1d438",
+      "bytes": 4614268,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796976593,
+        "commit": "2ce5d5f12d0cb07b80251fefca0a9eeeeda53ed2"
       }
     }
   }

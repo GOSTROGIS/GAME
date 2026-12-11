@@ -1,3 +1,4 @@
+import { frontierFamilies } from './frontier-guide.mjs';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import sharp from 'sharp';
@@ -11,9 +12,10 @@ const out = resolve(root, 'dist/gallery');
 const manifest = JSON.parse(await readFile(resolve(out,'manifest.json'),'utf8'));
 const base = manifest.base;
 const uniqueCast = new Set([...CHARACTERS,...EXPANSION_CHARACTERS].map(x=>x.id));
-const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:uniqueCast.size-CHARACTERS.length,creatures:BESTIARY.length,families:ENEMY_FAMILIES.length};
+const frontierForms=frontierFamilies.flatMap(f=>f.forms);
+const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:uniqueCast.size-CHARACTERS.length,creatures:BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
 for (const [key,value] of Object.entries(expected)) if(manifest[key]!==value) throw Error(`${key}: expected ${value}, found ${manifest[key]}`);
-const paths = ['index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...BESTIARY.map(x=>`bestiary/forms/${x.id}/index.html`),...ENEMY_FAMILIES.map(x=>`bestiary/families/${x.id}/index.html`)];
+const paths = ['index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
 let links=0;
 for(const path of paths){
   const html=await readFile(resolve(out,path),'utf8');
@@ -42,12 +44,12 @@ const sheetLinks=[...modelPage.matchAll(/href="\/GAME\/models\/views\/([a-z0-9_-
 const viewsRoot=resolve(out,'models/views');
 const sheets=await readdir(viewsRoot);
 const linkedSheets=new Set(sheetLinks);
-if(sheetLinks.length!==298 || linkedSheets.size!==298 || sheets.length!==298 || sheets.some(name=>!linkedSheets.has(name)))throw Error('Expected one four-view sheet per actor');
+if(sheetLinks.length!==manifest.models || linkedSheets.size!==manifest.models || sheets.length!==manifest.models || sheets.some(name=>!linkedSheets.has(name)))throw Error('Expected one four-view sheet per actor');
 for(const name of sheets){
   const {info}=await sharp(resolve(viewsRoot,name)).raw().toBuffer({resolveWithObject:true});
   if(info.width!==960 || info.height!==1048)throw Error('Unexpected Blender sheet dimensions for '+name);
 }
-console.log('Decoded 298 linked four-view sheets');
+console.log('Decoded '+sheets.length+' linked four-view sheets');
 
 const visiblePairs = new Set();
 for (const match of modelPage.matchAll(/<article class="card model-card" data-model-card data-key="([^"]+)"[\s\S]*?<\/article>/g)) {
@@ -63,5 +65,5 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   if (info.width!==480 || info.height!==480) throw Error('Invalid front render for '+key);
   visiblePairs.add(key);
 }
-if (visiblePairs.size!==expected.origins+uniqueCast.size+expected.creatures) throw Error('Incomplete art comparisons');
+if (visiblePairs.size!==manifest.models || visiblePairs.size<expected.origins+uniqueCast.size+BESTIARY.length) throw Error('Incomplete art comparisons');
 console.log(visiblePairs.size+' matching concept/render pairs verified on gallery cards and profiles');

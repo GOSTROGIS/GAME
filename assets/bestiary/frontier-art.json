@@ -1,0 +1,66 @@
+{
+  "bootlace_leveret": {
+    "path": "assets/bestiary/forms/furlough_hares/bootlace-leveret-v1.png",
+    "sha256": "3ca0ec913a2bed55371ae1c7088864fa2ef6470a7f699951ece3a7ebb54552c9"
+  },
+  "clasp_burr": {
+    "path": "assets/bestiary/forms/muster_thistles/clasp-burr-v1.png",
+    "sha256": "3c7e9b1fe4a58b17942af318d8cf10c8121c7b8e0d660a757affd3a509f7b0d4"
+  },
+  "folio_heron": {
+    "path": "assets/bestiary/forms/census_birds/folio-heron-v1.png",
+    "sha256": "14646306563ac392eb09696e6d4afe085e233926d25d11b51d9cc43aeb5d9ee4"
+  },
+  "gutter_shuttle": {
+    "path": "assets/bestiary/forms/gutter_weavers/gutter-shuttle-v1.png",
+    "sha256": "21f8d470bbb5d315ba0bbdcdb6aa6e219fc830685cb21257c33c63b7ccb261c3"
+  },
+  "hinge_widow": {
+    "path": "assets/bestiary/forms/threshold_crabs/hinge-widow-v1.png",
+    "sha256": "72c8cfa792eb78074aae660f23cfb1ae54ebc524c495b153b569c7f21926fb16"
+  },
+  "knucklelatch": {
+    "path": "assets/bestiary/forms/threshold_crabs/knucklelatch-v1.png",
+    "sha256": "a259599ad96cf4ca35bb3d71b66ac7b06b56d9a984e40dcbfd23b16edd572aab"
+  },
+  "lanternhind": {
+    "path": "assets/bestiary/forms/rushlight_browsers/lanternhind-v1.png",
+    "sha256": "80251ae66794a5ffb8160f3e6127482ff5b3b347b852ef71903f83125f7f5ab1"
+  },
+  "notchbill": {
+    "path": "assets/bestiary/forms/census_birds/notchbill-v1.png",
+    "sha256": "abdcd3692942d1a5872c7f7e8341527d37cbec305ab0323ee12d0f783fb266d6"
+  },
+  "pace_ox": {
+    "path": "assets/bestiary/forms/milestone_sleeper_colony/pace-ox-v1.png",
+    "sha256": "34cfb4d84b5826cfa907c3dde8ab33bc6b34cc149a99fda61005a1fd73b22c6a"
+  },
+  "pikeflower": {
+    "path": "assets/bestiary/forms/muster_thistles/pikeflower-v1.png",
+    "sha256": "dcd291bee7f03e3b4808a7268f06111db87aad931b2cc5dfaa77d9ba57432863"
+  },
+  "rime_ferret": {
+    "path": "assets/bestiary/forms/winter_marrow/rime-ferret-v1.png",
+    "sha256": "0831fcf6abd8ad7060b7f41d7c3a8f49154bb48797685fd6ea6553edbcad1af6"
+  },
+  "satchel_jack": {
+    "path": "assets/bestiary/forms/furlough_hares/satchel-jack-v1.png",
+    "sha256": "3bf0bccbd2f0374a5b8a3eb7cde42d2e3440b61b98ee05d4e7011237e698a7e0"
+  },
+  "sleet_tusker": {
+    "path": "assets/bestiary/forms/winter_marrow/sleet-tusker-v1.png",
+    "sha256": "44739ff0104ba1077b018a08f16ce64ce56fcae0b1e458bb4378636a94b0c0a3"
+  },
+  "spoutback": {
+    "path": "assets/bestiary/forms/gutter_weavers/spoutback-v1.png",
+    "sha256": "de367d33ab59a2c5a2cb73befa8f5f684f06f2fb66e751c25e6eabe22d5f8f3a"
+  },
+  "tallow_kid": {
+    "path": "assets/bestiary/forms/rushlight_browsers/tallow-kid-v1.png",
+    "sha256": "9056a5f7b39afc00fdaab03028dc28bf7a3e6d07940e8f3cb4232bdf61b08a5d"
+  },
+  "yardling": {
+    "path": "assets/bestiary/forms/milestone_sleeper_colony/yardling-v1.png",
+    "sha256": "506aa63c1fd76ed1d8ae03f08bc9985d3d9775f29e98ec9fc2eb804db2263faf"
+  }
+}

@@ -10,3 +10,4 @@
 .actor-comparison figure figcaption { position:static; color:#e8e1d2; background:#242629; padding:.4rem .55rem; font-size:.78rem; }
 @media(min-width:850px){.profile:has(.actor-comparison){grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);}}
 .model-stage { background:radial-gradient(ellipse at 44% 42%,#252a2b 0%,#141919 52%,#090d0e 100%); }
+.field-note{min-height:9rem;padding:1.4rem;border:1px solid #555043;background:#202421;color:#e3dccb}.field-note span{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase}.card .field-note{min-height:4rem}.frontier-plate{display:grid;gap:.8rem}.frontier-plate figure{margin:0}.frontier-plate img{display:block;width:100%;max-height:430px;object-fit:contain;background:#151515}.frontier-plate figcaption{padding:.45rem 0;color:#ccbea8}

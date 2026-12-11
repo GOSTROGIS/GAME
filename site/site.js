@@ -16,3 +16,14 @@ function update() {
 search?.addEventListener('input', update);
 filter?.addEventListener('change', update);
 update();
+
+function revealQuestAnchor() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (!target || !target.closest('.timeline')) return;
+  for (let parent=target.parentElement; parent; parent=parent.parentElement) {
+    if (parent.tagName === 'DETAILS') parent.open = true;
+  }
+  target.scrollIntoView();
+}
+window.addEventListener('hashchange', revealQuestAnchor);
+revealQuestAnchor();
