@@ -1,5 +1,5 @@
 {
-  "revision": "811be72c9101fe18ebd4984d14e2d51cd9a8550c",
+  "revision": "6462422abba2b0a25854629770d5c822c03aa0da",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1096,11 +1096,11 @@
       "webgl": false
     },
     "bestiary/kiln_thrall": {
-      "model": "work/actor-drafts/bestiary/kiln_thrall/textured.glb",
-      "sha256": "42800b40f53f2cc89cf3a25db2ffd18ceb617bddb10aa95bb3be184343e02351",
-      "bytes": 3430652,
+      "model": "work/actor-drafts/bestiary/kiln_thrall/landmark-traced-distal-torso-inset-rig.glb",
+      "sha256": "b7d4a8a91d9388f8e33740e4e1fa8927b7a6cb5e682878ff8771b2045284ea3c",
+      "bytes": 3766860,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/chain_stoker": {
       "model": "work/actor-drafts/bestiary/chain_stoker/textured.glb",
@@ -1264,11 +1264,11 @@
       "webgl": false
     },
     "bestiary/finger_mice": {
-      "model": "work/actor-drafts/bestiary/finger_mice/textured.glb",
-      "sha256": "89bc4d2f3c10f8ca8bf2011cf49ea2db45039ccd256d4e18ecbc2d67e9af8bc8",
-      "bytes": 2464328,
+      "model": "work/actor-drafts/bestiary/finger_mice/finger-mice-authored.glb",
+      "sha256": "e88bf1065fdf051cadb9783d1bdb08e1a8a8c8cb6f8883d182c2205ccc7e4cd4",
+      "bytes": 2843724,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/ribcage_screecher": {
       "model": "work/actor-drafts/bestiary/ribcage_screecher/textured.glb",
@@ -1278,11 +1278,11 @@
       "webgl": false
     },
     "bestiary/borrowed_spine": {
-      "model": "work/actor-drafts/bestiary/borrowed_spine/textured.glb",
-      "sha256": "57116478d40b814a672ce6be2a3b7fbbcc19435432ba5f5a6797bb5e48581aed",
-      "bytes": 3222004,
+      "model": "work/actor-drafts/bestiary/borrowed_spine/borrowed-spine-authored.glb",
+      "sha256": "4314ea15a2190954c19c1a9741c7bdb32994b084644e03e54acf40e5292217f8",
+      "bytes": 3509180,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/reliquary_millipede": {
       "model": "work/actor-drafts/bestiary/reliquary_millipede/textured.glb",
@@ -1327,11 +1327,11 @@
       "webgl": true
     },
     "bestiary/memory_carillonneur": {
-      "model": "work/actor-drafts/bestiary/memory_carillonneur/textured.glb",
-      "sha256": "025a8868126840cabf980d7fe46c9e0f7ee7de28807f71404c78e7507a137aee",
-      "bytes": 2713092,
+      "model": "work/actor-drafts/bestiary/memory_carillonneur/landmark-traced-inset-rig.glb",
+      "sha256": "ebaa5f2a91f171ac4c66171f3670235ffaa3f4336baa0c9477f3e19a4a8a882a",
+      "bytes": 2949904,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/dusk_toll_collector": {
       "model": "work/actor-drafts/bestiary/dusk_toll_collector/dusk-toll-collector-authored.glb",
@@ -1390,11 +1390,11 @@
       "webgl": false
     },
     "bestiary/coral_knuckle": {
-      "model": "work/actor-drafts/bestiary/coral_knuckle/textured.glb",
-      "sha256": "94a213b022612b7aa64446af256c8445c2896d23bc35ab1b526f784b68c058f5",
-      "bytes": 4149888,
+      "model": "work/actor-drafts/bestiary/coral_knuckle/landmark-traced-distal-torso-inset-rig.glb",
+      "sha256": "9c18478fa315cf229ebe960979ad0a0425b904614485e0f6b4ac599100914916",
+      "bytes": 4707084,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/moonless_netling": {
       "model": "work/actor-drafts/bestiary/moonless_netling/textured.glb",
@@ -1579,11 +1579,11 @@
       "webgl": false
     },
     "bestiary/clinker_page": {
-      "model": "work/actor-drafts/bestiary/clinker_page/textured.glb",
-      "sha256": "bdf373743189988238f9ffc342bac4d8eaa7565fb9aec545247edc011dd9d181",
-      "bytes": 3326912,
+      "model": "work/actor-drafts/bestiary/clinker_page/clinker-page-authored.glb",
+      "sha256": "3c117e9cdcfb8a00019a68a56c97dbc0e082e585f3840718844f86187dbda0bb",
+      "bytes": 3552716,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/draft_taster": {
       "model": "work/actor-drafts/bestiary/draft_taster/textured.glb",
@@ -1964,11 +1964,11 @@
       "webgl": true
     },
     "bestiary/sleeve_crawler": {
-      "model": "work/actor-drafts/bestiary/sleeve_crawler/textured.glb",
-      "sha256": "b615c459a9cf5732906d4c87a2ae30ee7c1e248db20cf34dbfc5017048ee52a8",
-      "bytes": 2890576,
+      "model": "work/actor-drafts/bestiary/sleeve_crawler/sleeve-crawler-authored.glb",
+      "sha256": "d240edb785f42c77ace002aa17cfad4791cf94bec951d5ba03449eefdb1ba11f",
+      "bytes": 4629596,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/exhale_rag": {
       "model": "work/actor-drafts/bestiary/exhale_rag/textured.glb",
