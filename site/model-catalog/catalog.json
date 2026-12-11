@@ -1,5 +1,5 @@
 {
-  "revision": "bd78626358fb51601b627ac2948727cc6158f0e6",
+  "revision": "e165a58601156071456a4b051681b7704855d395",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -903,14 +903,14 @@
       }
     },
     "cast/orra_rain_in_ribs": {
-      "model": "work/actor-drafts/cast/orra_rain_in_ribs/landmark-distal-torso-inset-rig.glb",
-      "sha256": "54fe83c2a52df74451b3184d4e9036088d4d7e9e7703800d8c8c022dbe94c42d",
-      "bytes": 3629364,
+      "model": "work/actor-drafts/cast/orra_rain_in_ribs/orra-rain-in-ribs-authored.glb",
+      "sha256": "f933b03403dd856b9474a110cbd3a975c27af9c39313501b0dd1dafe8ca3a32e",
+      "bytes": 18165512,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "timestamp": 1796965153,
+        "commit": "e165a58601156071456a4b051681b7704855d395"
       }
     },
     "cast/pell_nacreyear_road_witness": {
