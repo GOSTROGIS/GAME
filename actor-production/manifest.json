@@ -70,6 +70,30 @@
    "bytes": 127503,
    "sha256": "90c504d245ca16346737cf6e8f791a44c37c707e54b3cba195316496a8168a4d"
   },
+  "outputs/ash-husk-pose.png": {
+   "bytes": 137666,
+   "sha256": "0aa9e24cb863af8d749117bf87069fe48db0b55e412b2b36e2345808a35ed68c"
+  },
+  "outputs/ash-husk-rebuild.jpg": {
+   "bytes": 57856,
+   "sha256": "48068b97fc2ee3ce7f936ab256c2d69493b6e9de9dbdbc24d65a49eadb8d59c8"
+  },
+  "outputs/ash-husk-studio-review.jpg": {
+   "bytes": 57400,
+   "sha256": "63d32a76f453e6f854ba56d66b234f3006b010d81d66773dc0fa95739161f1e6"
+  },
+  "outputs/ash-tenant-pose.png": {
+   "bytes": 97884,
+   "sha256": "2d26d4951388aa530fd5653159a3a34234414f8d02cb5733a9acc1267fa4c6c6"
+  },
+  "outputs/ash-tenant-rebuild.jpg": {
+   "bytes": 58540,
+   "sha256": "6d9437c6d6e7a5b1c321acf6d03a5e9e6389822be254fac6e8ebf117a9d0c86a"
+  },
+  "outputs/ash-tenant-studio-review.jpg": {
+   "bytes": 57548,
+   "sha256": "094ec38b827a2d07a6d5aef45c45ba5cc2e14e4be624cdc8c648bdb5865650db"
+  },
   "outputs/avren-doss-prop-comparison.jpg": {
    "bytes": 66172,
    "sha256": "e6825435d9745b181a9cc13bfecf63fca4ab9ce22e81ecc0cf4d2ab804584d41"
@@ -171,8 +195,8 @@
    "sha256": "2fd810f519b46b7fd12234291857482e59f4b6d40a760479da99298f5b79b81b"
   },
   "outputs/bestiary-production-status.csv": {
-   "bytes": 38888,
-   "sha256": "4ec2c090bfaf28de5b39a38a9c41b2dc351320ff95354d3083c1fa12e2e96588"
+   "bytes": 38798,
+   "sha256": "fb0ebbedba91faa24b9dc30509777288511967b747b240f0677495c67bda38b5"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -349,6 +373,18 @@
   "outputs/cinder-mason-surface-pose.png": {
    "bytes": 144115,
    "sha256": "b3db7d533b22139c01fe298f1ce6fe80cd0653089ea9d9402844020444fd2964"
+  },
+  "outputs/cinder-mourner-pose.png": {
+   "bytes": 128489,
+   "sha256": "b414a1188ecd42bf5ef4e915af628a80d556981b899bb2210e3d64bce7946c66"
+  },
+  "outputs/cinder-mourner-rebuild.jpg": {
+   "bytes": 54678,
+   "sha256": "b27b45b4c1172586ad36081fbcbebff0071ccfa8d7c7c3e5c983ba84b2421043"
+  },
+  "outputs/cinder-mourner-studio-review.jpg": {
+   "bytes": 55027,
+   "sha256": "a56b70275b2ee2f97893846e91823e528681b9a8a59c594803e9786640f297e0"
   },
   "outputs/clapper-squire-pose.png": {
    "bytes": 117280,
@@ -735,8 +771,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34689,
-   "sha256": "72e96ed63187cd26009bd77740a207caac36d4089d49fd386c0be2941aeca9b9"
+   "bytes": 34700,
+   "sha256": "ee2982d9079917ce0eb5072dfd7684d44eff0d43cb1043c8b0f61a397017afe7"
   },
   "outputs/furnace-louse-pose.png": {
    "bytes": 128943,
@@ -1379,8 +1415,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24732,
-   "sha256": "5a7889bb302d44172227308a511b7c036955e0dc4e6956bf126488164eaaaf64"
+   "bytes": 24886,
+   "sha256": "09cf8d2aa11938724503f54bf7683316b21761589a9b33d77921f41b991350d6"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1697,6 +1733,14 @@
   "outputs/stone-soprano-rebuild.jpg": {
    "bytes": 82138,
    "sha256": "81b874814ef55a61512b3397acff3c2e2a870fa894ebf0af7c62399b28b46378"
+  },
+  "outputs/stonejaw-vixen-pose.png": {
+   "bytes": 125530,
+   "sha256": "bcfef53e37082a77022c5737a52a3884bcbb20193c3773e940690719b4422c58"
+  },
+  "outputs/stonejaw-vixen-rebuild.jpg": {
+   "bytes": 62734,
+   "sha256": "c5fc2f1fb4711c6e795ba1b912ab732d3adc0cd52adc88a0539b2dee065179d9"
   },
   "outputs/studio-creature-comparison.jpg": {
    "bytes": 182231,
@@ -22694,6 +22738,18 @@
    "bytes": 968,
    "sha256": "6e1966e77315cbaf77ef2aaa1def45996becd8ae52a3eb79acd3bcb0af828821"
   },
+  "work/ash_husk-anatomy.py": {
+   "bytes": 2119,
+   "sha256": "fd2439f1b383441e6ec8eeb0d0c12cb9987024d64568524c7be0a232c421537a"
+  },
+  "work/ash_tenant-anatomy.py": {
+   "bytes": 3163,
+   "sha256": "03ac36cacdb8e753004abf49a1a73def2cb0fc74591192ae691503e192408e16"
+  },
+  "work/ashbound-tailor.py": {
+   "bytes": 4241,
+   "sha256": "b71f9badfe77d80b57d17190fef557452b19b7824acc4bf56e33c96b2fa36109"
+  },
   "work/audit-dark-creature-masks.py": {
    "bytes": 1231,
    "sha256": "39439565b1665fa92a51434ebcfbb8834069f8a773ef6ff487aee794ce4756bf"
@@ -22705,6 +22761,10 @@
   "work/bake-actor-concept.py": {
    "bytes": 4655,
    "sha256": "6f3a139ef0e856abc832a31ed4627ed2450fb5ac21bb33db15d6f6f62ca6775f"
+  },
+  "work/bake-ashbound-weave.py": {
+   "bytes": 486,
+   "sha256": "bb421c6ba68e9d2424917c507a1e1299ec9fbb3d404193e0567a8db08039080c"
   },
   "work/bake-breath-combustion.py": {
    "bytes": 866,
@@ -23117,6 +23177,10 @@
   "work/choir-stone-soprano.py": {
    "bytes": 1763,
    "sha256": "d9c088acacc72fa1e5c790731c6287c6d6e260b36a6a48bd0152e3bd0114b237"
+  },
+  "work/cinder_mourner-anatomy.py": {
+   "bytes": 2457,
+   "sha256": "9fce5adc1888aadc4bf3ee3c901592b6603b752992b52d691ed65234bd4b91a5"
   },
   "work/clean-dusk-metal.py": {
    "bytes": 619,
@@ -23914,6 +23978,10 @@
    "bytes": 876,
    "sha256": "eeb8747bf120fc9db63d35f9d27d55fb24a3a196a4cd32899cca15203bc0f739"
   },
+  "work/run-stonejaw-review.ps1": {
+   "bytes": 849,
+   "sha256": "e6472de8190fcaea28abe8d914d5d9942a194115734ae3595be9f6a7c05adda4"
+  },
   "work/run-synod.ps1": {
    "bytes": 868,
    "sha256": "4aad2af6483efcdb8f85244b785434e8145d749c2bdd5c04df85a7e43f498c6d"
@@ -23937,6 +24005,10 @@
   "work/screecher-model.py": {
    "bytes": 7254,
    "sha256": "b58b4cc2646ec5eeeab1a69c978fa3fcbad209f20ff7ae19a120879970f1cb5f"
+  },
+  "work/sculpt-stonejaw-vixen.py": {
+   "bytes": 8094,
+   "sha256": "2cefa1a1efef655550bae38757607d0ddf170d10e36568137321100d05ffd26e"
   },
   "work/shape-ague-bearings.py": {
    "bytes": 3834,
@@ -24193,6 +24265,10 @@
   "work/test-screecher-sweep.py": {
    "bytes": 2044,
    "sha256": "f42825d880e01f45f143a74db48c88014c729f5dfa2600d8b0b179cec59a9a74"
+  },
+  "work/test-stonejaw-vixen.py": {
+   "bytes": 2325,
+   "sha256": "49a5962a15bb2f63353d527e5f935d8b7b112b06a8b8a2a344b92e88274d899c"
   },
   "work/test-teth-keeper.py": {
    "bytes": 3200,
