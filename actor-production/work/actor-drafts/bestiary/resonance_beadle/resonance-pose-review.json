@@ -1,0 +1,122 @@
+{
+  "key.treble": {
+    "movedVertices": 406,
+    "relativeTravel": 0.009984965571853705,
+    "otherMaxTravel": 0.0
+  },
+  "key.third": {
+    "movedVertices": 1710,
+    "relativeTravel": 0.022403284285154264,
+    "otherMaxTravel": 0.0
+  },
+  "key.fifth": {
+    "movedVertices": 1710,
+    "relativeTravel": 0.017742740291947397,
+    "otherMaxTravel": 5.062871437612463e-08
+  },
+  "key.seventh": {
+    "movedVertices": 1710,
+    "relativeTravel": 0.02794284843658473,
+    "otherMaxTravel": 5.877416451799537e-08
+  },
+  "key.bass": {
+    "movedVertices": 1710,
+    "relativeTravel": 0.019424589571888414,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "key.pedal": {
+    "movedVertices": 1710,
+    "relativeTravel": 0.016894412178116554,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "key.broken": {
+    "movedVertices": 406,
+    "relativeTravel": 0.009975425439557442,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.1": {
+    "movedVertices": 2613,
+    "relativeTravel": 0.0620312733278445,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.2": {
+    "movedVertices": 2016,
+    "relativeTravel": 0.0417205304724243,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.3": {
+    "movedVertices": 1592,
+    "relativeTravel": 0.06862455365458622,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.4": {
+    "movedVertices": 1309,
+    "relativeTravel": 0.043918095007917664,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.5": {
+    "movedVertices": 2901,
+    "relativeTravel": 0.05779986042090787,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.6": {
+    "movedVertices": 1269,
+    "relativeTravel": 0.05732317856193505,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.7": {
+    "movedVertices": 2137,
+    "relativeTravel": 0.056909523529038414,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.8": {
+    "movedVertices": 461,
+    "relativeTravel": 0.036734915217659585,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.9": {
+    "movedVertices": 1414,
+    "relativeTravel": 0.06329230628606161,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.10": {
+    "movedVertices": 781,
+    "relativeTravel": 0.03874948585181835,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.11": {
+    "movedVertices": 2174,
+    "relativeTravel": 0.06961395214630406,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "moon.12": {
+    "movedVertices": 1857,
+    "relativeTravel": 0.06922406877904878,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "bell.1": {
+    "movedVertices": 2390,
+    "relativeTravel": 0.047724433152163154,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "bell.2": {
+    "movedVertices": 1614,
+    "relativeTravel": 0.03983137685568481,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "bell.3": {
+    "movedVertices": 2252,
+    "relativeTravel": 0.04679669795543429,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "bell.4": {
+    "movedVertices": 2199,
+    "relativeTravel": 0.04680300609694288,
+    "otherMaxTravel": 6.200725827730824e-08
+  },
+  "bell.5": {
+    "movedVertices": 1996,
+    "relativeTravel": 0.04291632259777266,
+    "otherMaxTravel": 6.200725827730824e-08
+  }
+}

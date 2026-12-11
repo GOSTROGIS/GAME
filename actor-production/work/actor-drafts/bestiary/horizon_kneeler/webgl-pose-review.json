@@ -1,0 +1,13 @@
+{
+  "joint": "orbit",
+  "bones": 7,
+  "skinnedMeshes": 28,
+  "sampledVertices": 1891,
+  "movedVertices": 1376,
+  "peakTravelInModelDiagonals": 0.08795445086850108,
+  "changedPixels": 11461,
+  "modelPixels": 63685,
+  "animationClips": 0,
+  "model": "horizon-kneeler-authored.glb",
+  "sha256": "10f818da815e62f37141a5e92f7bfd555e60ecc841280a2ae5097a7e2ecf693d"
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "lantern.swing",
+  "bones": 14,
+  "skinnedMeshes": 39,
+  "sampledVertices": 3134,
+  "movedVertices": 1032,
+  "peakTravelInModelDiagonals": 0.011526482370268466,
+  "changedPixels": 1583,
+  "modelPixels": 75798,
+  "animationClips": 0,
+  "model": "warehouse-one-body-authored.glb",
+  "sha256": "19509e70b989df62241e2f97d834bd5b115d9c9c44d9b991ab0627b2a09ca6b7"
+}

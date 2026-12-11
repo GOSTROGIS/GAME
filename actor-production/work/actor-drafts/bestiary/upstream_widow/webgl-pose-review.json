@@ -1,0 +1,13 @@
+{
+  "joint": "veil.inner",
+  "bones": 22,
+  "skinnedMeshes": 13,
+  "sampledVertices": 3813,
+  "movedVertices": 3137,
+  "peakTravelInModelDiagonals": 0.07589436574055876,
+  "changedPixels": 11630,
+  "modelPixels": 63735,
+  "animationClips": 0,
+  "model": "upstream-widow-authored.glb",
+  "sha256": "ce1e322dac954fb2526341bd640d19bccb9a6b59d50dea2e0ea15428e3480e08"
+}

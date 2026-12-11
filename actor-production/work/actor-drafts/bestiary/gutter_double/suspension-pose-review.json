@@ -1,0 +1,47 @@
+{
+  "warp.L": {
+    "relativeTravel": 0.04600603148836198,
+    "otherControlMax": 0.0,
+    "testedVertices": 70
+  },
+  "warp.R": {
+    "relativeTravel": 0.04600603906546504,
+    "otherControlMax": 0.0,
+    "testedVertices": 70
+  },
+  "wrist.L": {
+    "relativeTravel": 0.046006050470027475,
+    "otherControlMax": 0.0,
+    "testedVertices": 70
+  },
+  "wrist.R": {
+    "relativeTravel": 0.04600594940557885,
+    "otherControlMax": 0.0,
+    "testedVertices": 70
+  },
+  "shoulder.L": {
+    "relativeTravel": 0.11334033528500784,
+    "otherControlMax": 0.0,
+    "testedVertices": 984
+  },
+  "shoulder.R": {
+    "relativeTravel": 0.1153170475414522,
+    "otherControlMax": 3.752289085208952e-08,
+    "testedVertices": 1030
+  },
+  "thigh.L": {
+    "relativeTravel": 0.15706997061718983,
+    "otherControlMax": 0.0,
+    "testedVertices": 988
+  },
+  "thigh.R": {
+    "relativeTravel": 0.14249272494214077,
+    "otherControlMax": 1.9475665476945523e-08,
+    "testedVertices": 1065
+  },
+  "head": {
+    "relativeTravel": 0.047324846758359004,
+    "otherControlMax": 3.99056338097805e-08,
+    "testedVertices": 1080
+  }
+}

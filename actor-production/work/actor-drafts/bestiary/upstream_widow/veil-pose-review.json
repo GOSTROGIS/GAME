@@ -1,0 +1,47 @@
+{
+  "veil.inner": {
+    "relativeTravel": 0.11713940778655078,
+    "otherControlP90": 0.0,
+    "testedVertices": 1580
+  },
+  "veil.outer": {
+    "relativeTravel": 0.07364562775436681,
+    "otherControlP90": 3.62344364326788e-10,
+    "testedVertices": 1580
+  },
+  "mouth.loop": {
+    "relativeTravel": 0.09492323527774559,
+    "otherControlP90": 2.3190039316914433e-08,
+    "testedVertices": 1652
+  },
+  "mask": {
+    "relativeTravel": 0.028223568611621147,
+    "otherControlP90": 0.0,
+    "testedVertices": 1652
+  },
+  "upper.L": {
+    "relativeTravel": 0.1423194049541188,
+    "otherControlP90": 0.0,
+    "testedVertices": 573
+  },
+  "upper.R": {
+    "relativeTravel": 0.11830723132476055,
+    "otherControlP90": 2.3370509270767674e-08,
+    "testedVertices": 1695
+  },
+  "mantle.L": {
+    "relativeTravel": 0.1884900884350884,
+    "otherControlP90": 0.0,
+    "testedVertices": 950
+  },
+  "mantle.R": {
+    "relativeTravel": 0.19989083255974152,
+    "otherControlP90": 0.002724937940339372,
+    "testedVertices": 1077
+  },
+  "mantle.train": {
+    "relativeTravel": 0.17899482211158302,
+    "otherControlP90": 2.3192869959502567e-08,
+    "testedVertices": 1174
+  }
+}

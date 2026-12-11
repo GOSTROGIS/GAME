@@ -1,0 +1,13 @@
+{
+  "joint": "arc.L",
+  "bones": 5,
+  "skinnedMeshes": 3,
+  "sampledVertices": 1554,
+  "movedVertices": 520,
+  "peakTravelInModelDiagonals": 0.06950908340557092,
+  "changedPixels": 2535,
+  "modelPixels": 40390,
+  "animationClips": 0,
+  "model": "meridian-widow-authored.glb",
+  "sha256": "54da2830d1effad918fee4d26f4c346e6624691ecb4b61154d46fb362191cdda"
+}

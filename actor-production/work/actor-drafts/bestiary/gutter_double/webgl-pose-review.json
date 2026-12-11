@@ -1,0 +1,13 @@
+{
+  "joint": "shoulder.L",
+  "bones": 20,
+  "skinnedMeshes": 23,
+  "sampledVertices": 3674,
+  "movedVertices": 476,
+  "peakTravelInModelDiagonals": 0.07122153539712112,
+  "changedPixels": 7369,
+  "modelPixels": 34594,
+  "animationClips": 0,
+  "model": "gutter-double-authored.glb",
+  "sha256": "b54c3c0bb69aec2deacf97b81cf12f1ed6fe1abe38e7bd839926fb8434bc0e47"
+}
