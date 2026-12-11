@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "6505c045c58df57c87f48400fcf08d423bb4dd832858205e3b14cd77f1ab487c",
+  "model": "clapper-squire-authored.glb",
+  "sha256": "8f8b37057065d75477f1709082a4b8f288951af4fcdf338819448840bc41cdb1",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

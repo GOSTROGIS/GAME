@@ -1,0 +1,13 @@
+{
+  "joint": "hammer",
+  "bones": 17,
+  "skinnedMeshes": 30,
+  "sampledVertices": 6340,
+  "movedVertices": 4352,
+  "peakTravelInModelDiagonals": 0.04711140510999366,
+  "changedPixels": 4356,
+  "modelPixels": 59498,
+  "animationClips": 0,
+  "model": "clapper-squire-authored.glb",
+  "sha256": "8f8b37057065d75477f1709082a4b8f288951af4fcdf338819448840bc41cdb1"
+}
