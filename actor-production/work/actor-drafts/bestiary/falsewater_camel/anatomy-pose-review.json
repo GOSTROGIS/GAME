@@ -1,0 +1,124 @@
+{
+  "controls": {
+    "neck": {
+      "travel": 0.13794633740975937,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1420
+    },
+    "head": {
+      "travel": 0.06489618587327993,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1242
+    },
+    "leg.0.0": {
+      "travel": 0.04900252941119047,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.055538157529546814,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.0.2": {
+      "travel": 0.09379488252962394,
+      "otherControlP90": 0.0,
+      "sampledVertices": 586
+    },
+    "leg.1.0": {
+      "travel": 0.04599216954297285,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.06499439653460033,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.1.2": {
+      "travel": 0.08368638239487652,
+      "otherControlP90": 0.0,
+      "sampledVertices": 586
+    },
+    "leg.2.0": {
+      "travel": 0.04569190624686125,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.2.1": {
+      "travel": 0.04990507581693343,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.2.2": {
+      "travel": 0.10422544195563357,
+      "otherControlP90": 0.0,
+      "sampledVertices": 586
+    },
+    "leg.3.0": {
+      "travel": 0.05224556940972909,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.3.1": {
+      "travel": 0.0549440288966713,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "leg.3.2": {
+      "travel": 0.10281435505147372,
+      "otherControlP90": 0.0,
+      "sampledVertices": 586
+    },
+    "tail.0": {
+      "travel": 0.03502876872687643,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "tail.1": {
+      "travel": 0.034838985997066654,
+      "otherControlP90": 0.0,
+      "sampledVertices": 156
+    },
+    "tail.2": {
+      "travel": 0.025436822183417078,
+      "otherControlP90": 0.0,
+      "sampledVertices": 182
+    },
+    "tail.3": {
+      "travel": 0.032696867824991975,
+      "otherControlP90": 0.0,
+      "sampledVertices": 784
+    },
+    "hump.0": {
+      "travel": 0.0635928066268124,
+      "otherControlP90": 0.0,
+      "sampledVertices": 240
+    },
+    "hump.1": {
+      "travel": 0.06349021166568528,
+      "otherControlP90": 0.0,
+      "sampledVertices": 240
+    },
+    "pool": {
+      "travel": 0.05362981467474628,
+      "otherControlP90": 0.0,
+      "sampledVertices": 498
+    }
+  },
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.09038,
+      "leg.1.1": 0.10604,
+      "leg.2.1": 0.08134,
+      "leg.3.1": 0.09002
+    },
+    "Pool tips toward either dry flank": {
+      "pool": 0.09427
+    },
+    "Two mineral humps independently weighted": {
+      "hump.0": 0.11876,
+      "hump.1": 0.11877
+    }
+  }
+}

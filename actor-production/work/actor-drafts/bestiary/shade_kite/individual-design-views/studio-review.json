@@ -1,0 +1,13 @@
+{
+  "model": "shade-kite-authored.glb",
+  "sha256": "fed6372c3d1b3eaed0861044673619a1fde03b2e5f1e7ec5e6007e141b216376",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

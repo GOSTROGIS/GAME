@@ -43,7 +43,8 @@ if diff:
 rev=git('rev-parse','HEAD');stamp=int(git('show','-s','--format=%ct',rev))
 target=pages/'site/model-catalog';catalog=json.loads((target/'catalog.json').read_text())
 for key,item in catalog['actors'].items():
-    assert records[item['model']]['sha256']==item['sha256'],key
+    expected=models.get(key.removeprefix('bestiary/'),item) if key.startswith('bestiary/') else item
+    assert records[expected['model']]['sha256']==expected['sha256'],key
 catalog['revision']=rev
 font=ImageFont.truetype('C:/Windows/Fonts/georgia.ttf',20)
 for k,item in models.items():
@@ -81,4 +82,5 @@ for key,item in sorted(art.items()):
     with Image.open(png) as im:width,height=im.size
     provenance.append(dict(id='frontier.'+key, familyId=forms[key],role='concept_master',path=item['path'],sha256=item['sha256'],bytes=png.stat().st_size,dimensions=dict(width=width,height=height),colorSpace='sRGB',alphaPolicy='opaque',generation=dict(sourceSha256=digest(w/'expansion-art'/forms[key]/(key+'.png')),outputSha256=item['sha256'],tool=dict(name='built-in image generation')),promptSource='packages/content/src/frontier-bestiary.json',maturity=dict(concept_master='authored',runtime_integrated=False)))
 (index.parent/'frontier.provenance.json').write_text(json.dumps(dict(schema='FrontierConceptProvenanceV1',tool='built-in image generation',rightsDeclaration='Owner-directed original project concept artwork generated for The Hollow March.',records=provenance),indent=2)+'\n')
+
 

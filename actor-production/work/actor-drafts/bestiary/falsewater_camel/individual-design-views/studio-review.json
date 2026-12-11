@@ -1,0 +1,13 @@
+{
+  "model": "falsewater-camel-authored.glb",
+  "sha256": "84ed3bb430c50212f7853e65e56165b19edfff28dc4d6afa3bfc69fe4bbc922d",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

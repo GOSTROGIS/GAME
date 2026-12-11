@@ -1,0 +1,13 @@
+{
+  "model": "gloam-cricket-authored.glb",
+  "sha256": "cfa38cc4810e0cbe6be4ba657abe7976b053bb6407fa3d7df09ffcc4647a69a7",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

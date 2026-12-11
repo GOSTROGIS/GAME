@@ -1,0 +1,97 @@
+{
+  "sha256": "fed6372c3d1b3eaed0861044673619a1fde03b2e5f1e7ec5e6007e141b216376",
+  "geometry": {
+    "Independent leg movement": {
+      "leg.0.1": 0.11749,
+      "leg.1.1": 0.10583
+    },
+    "Belly flashes ahead of wing dive": {
+      "mirror": 0.09189
+    },
+    "Separate banking wings": {
+      "wing.0.0": 0.32777,
+      "wing.1.0": 0.18919
+    },
+    "Forked cloth streamers": {
+      "cloth.0": 0.46475,
+      "cloth.1": 0.4752
+    }
+  },
+  "articulation": {
+    "neck": {
+      "travel": 0.11015282559468241,
+      "otherControlP90": 0.0,
+      "sampledVertices": 480
+    },
+    "head": {
+      "travel": 0.0431558164823534,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1212
+    },
+    "wing.0.0": {
+      "travel": 0.1737746102552818,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1944
+    },
+    "wing.0.1": {
+      "travel": 0.18789375219346727,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1686
+    },
+    "wing.0.2": {
+      "travel": 0.19957062311932727,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1944
+    },
+    "wing.1.0": {
+      "travel": 0.09884499404732223,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1944
+    },
+    "wing.1.1": {
+      "travel": 0.08244659961948239,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1686
+    },
+    "wing.1.2": {
+      "travel": 0.07311665710811267,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1944
+    },
+    "cloth.0": {
+      "travel": 0.2895724283126283,
+      "otherControlP90": 0.0,
+      "sampledVertices": 540
+    },
+    "cloth.1": {
+      "travel": 0.2957793977335937,
+      "otherControlP90": 0.0,
+      "sampledVertices": 540
+    },
+    "mirror": {
+      "travel": 0.04834203941006477,
+      "otherControlP90": 0.0,
+      "sampledVertices": 152
+    },
+    "leg.0.0": {
+      "travel": 0.05311852925078049,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.0.1": {
+      "travel": 0.08160859565309597,
+      "otherControlP90": 0.0,
+      "sampledVertices": 538
+    },
+    "leg.1.0": {
+      "travel": 0.05477605593142774,
+      "otherControlP90": 0.0,
+      "sampledVertices": 234
+    },
+    "leg.1.1": {
+      "travel": 0.07341358879224709,
+      "otherControlP90": 0.0,
+      "sampledVertices": 538
+    }
+  }
+}

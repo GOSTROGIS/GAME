@@ -1,0 +1,13 @@
+{
+  "joint": "wing.0.1",
+  "bones": 16,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1182,
+  "movedVertices": 120,
+  "peakTravelInModelDiagonals": 0.08916380502253174,
+  "changedPixels": 17968,
+  "modelPixels": 62684,
+  "animationClips": 0,
+  "model": "shade-kite-authored.glb",
+  "sha256": "fed6372c3d1b3eaed0861044673619a1fde03b2e5f1e7ec5e6007e141b216376"
+}

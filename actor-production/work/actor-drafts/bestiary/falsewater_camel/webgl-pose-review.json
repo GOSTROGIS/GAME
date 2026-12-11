@@ -1,0 +1,13 @@
+{
+  "joint": "pool",
+  "bones": 22,
+  "skinnedMeshes": 5,
+  "sampledVertices": 1491,
+  "movedVertices": 498,
+  "peakTravelInModelDiagonals": 0.02398781422637318,
+  "changedPixels": 2340,
+  "modelPixels": 50923,
+  "animationClips": 0,
+  "model": "falsewater-camel-authored.glb",
+  "sha256": "84ed3bb430c50212f7853e65e56165b19edfff28dc4d6afa3bfc69fe4bbc922d"
+}
