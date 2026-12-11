@@ -15,8 +15,8 @@
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
   },
   "outputs/actor-production-gallery.html": {
-   "bytes": 1619964,
-   "sha256": "0bbee68de57b739a84d0d14fd147b0a5803560a426b4c60be9f3f2be7f1d30fc"
+   "bytes": 1620183,
+   "sha256": "1c903b239c8177e8e690d5abdfc13a9b937408df30413b6127da77944176a5c3"
   },
   "outputs/actor-reference-roster.csv": {
    "bytes": 35394,
@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 29349,
-   "sha256": "7ff9d5dea1584e39a20111f5cf3e811d32a3ae27844c6d40e8df04fd8b921005"
+   "bytes": 29346,
+   "sha256": "857f4eeae73f587561bfd1356f3f6b943f0331a5ef3262b0f70d89c18335bff1"
   },
   "outputs/aisle-floater-pose.png": {
    "bytes": 129920,
@@ -466,6 +466,14 @@
    "bytes": 80441,
    "sha256": "03e1c8254f5c46814b878ddeb0d537665e41f816efb8048f3b9017bb7acba7fd"
   },
+  "outputs/drawerling-pose.png": {
+   "bytes": 145635,
+   "sha256": "733d4bf79335e267a7f89b43c9f5388231f990e6844a9ce30155d2862ba7569c"
+  },
+  "outputs/drawerling-rebuild.jpg": {
+   "bytes": 65392,
+   "sha256": "d44336db7036166361977b1e12ecbb8efe16e73acab5d62478265f685b6be763"
+  },
   "outputs/drowned-deacon-pose.png": {
    "bytes": 166568,
    "sha256": "026ffd3d20ac9952b931e6b8425cce2a3638d14e350f958d714d01039695036b"
@@ -577,6 +585,18 @@
   "outputs/fleet-studio-review.jpg": {
    "bytes": 14254,
    "sha256": "10e3f557dd05e26d2171fcc6f8a7136af3907b53906d4b38798dae3f9edaf3e4"
+  },
+  "outputs/folded-registrar-pose.png": {
+   "bytes": 202214,
+   "sha256": "6bf3021ad687ef2855b698ce5b5a0bdd4a320493db42c848c52b724c2a0e3dc9"
+  },
+  "outputs/folded-registrar-rebuild.jpg": {
+   "bytes": 102657,
+   "sha256": "7efe8a819dace1f0d97aa90d91b798e09170dd701294aea9d46d501b51b61bdb"
+  },
+  "outputs/folded-registrar-studio-review.jpg": {
+   "bytes": 100223,
+   "sha256": "1847a875249974eeae36191efe75b9fecc7311b448c2b63cdef5857091e40c9a"
   },
   "outputs/font-bearer-pose.png": {
    "bytes": 155979,
@@ -786,6 +806,10 @@
    "bytes": 67946,
    "sha256": "53a59a7b59e4e1cd148c5b50a8123f5752913f66c868affbc384f0a8763dfa49"
   },
+  "outputs/master-cubit-pose.png": {
+   "bytes": 123617,
+   "sha256": "f69de58ef48d8bcf7804eb043c7f1c9d68009f0ff1be9256977c90eb7028e94f"
+  },
   "outputs/matron-empty-beds-pose.png": {
    "bytes": 195110,
    "sha256": "d56d00d29cf7ffa0ee11d6837bd4db0d62327e29de0e58201a56ada7e471432e"
@@ -981,6 +1005,14 @@
   "outputs/pelvis-paladin-rebuild.jpg": {
    "bytes": 112295,
    "sha256": "b3a7cbf390d5391ce2d781bf3a3e75022d396e76800b8175a1958dc187daec4b"
+  },
+  "outputs/plumb-line-butcher-pose.png": {
+   "bytes": 80035,
+   "sha256": "1efcc1c7ce8f4f9cd88f59623f96a7f3e5b309cf50c07f7b14a4f180bc8a17e0"
+  },
+  "outputs/plumb-line-butcher-rebuild.jpg": {
+   "bytes": 56875,
+   "sha256": "898ef4a4f2d6895a8f4aeb661564c31b8a9b9030ddef8e58a0e3bd3d9ca465c9"
   },
   "outputs/prince-thirteen-throats-pose.png": {
    "bytes": 130242,
@@ -17158,29 +17190,33 @@
    "bytes": 548,
    "sha256": "34382876db579d09db878a54245f49312eac7fad1876c8ac17220d70247b03c5"
   },
+  "work/actor-drafts/cast/orra_rain_in_ribs/encounter-pose-review.json": {
+   "bytes": 249,
+   "sha256": "8832e25fcf7f6fad72814ab9d9647ef594fd528ed264aeb1c4282a7d6bca532e"
+  },
   "work/actor-drafts/cast/orra_rain_in_ribs/individual-design-views/combat.png": {
-   "bytes": 245441,
-   "sha256": "021e92a216b772b6cac127b2e3896f815a82bc84e879b2164c51a6a1d61f5fad"
+   "bytes": 245041,
+   "sha256": "d9b2deb0bf4421154538a759282f38610c879571fb2c76aad8fb9a8d9676c8b9"
   },
   "work/actor-drafts/cast/orra_rain_in_ribs/individual-design-views/front.png": {
-   "bytes": 238078,
-   "sha256": "35cde22bf900c582014f089b011ddf08d1f1a0f270122c108b92d518e71d1aed"
+   "bytes": 238288,
+   "sha256": "c7271fbf98591873a4e78ece92dc0eb60256ae3c513e5f17818d4ff8dbc60748"
   },
   "work/actor-drafts/cast/orra_rain_in_ribs/individual-design-views/rear.png": {
-   "bytes": 230987,
-   "sha256": "f8155c4dbec4ac44f8c629e857060a0dda69cef6f0fdc2629eabd9fa687797ed"
+   "bytes": 232975,
+   "sha256": "442c52aeab141e1b9c235fcb8d803c839dc7ab2e01947dd24f6e21b4e4575346"
   },
   "work/actor-drafts/cast/orra_rain_in_ribs/individual-design-views/review-source.json": {
-   "bytes": 69,
-   "sha256": "ef2c24bc1e4e10f086dae2836d3ad1c00582d4d79c016c81512196e6fcab11d6"
+   "bytes": 65,
+   "sha256": "437002d93306050374cff1cb99885f166e79f15b390665984afeac73d28dd036"
   },
   "work/actor-drafts/cast/orra_rain_in_ribs/individual-design-views/side.png": {
-   "bytes": 229833,
-   "sha256": "e9696e3a583060363ed23d5f03a09b6a99c7aec76596d40474d3e2faf29ea408"
+   "bytes": 223595,
+   "sha256": "354e979634071b9c220e964ed0fa0f7bd792ad58c996ca2b88633365e04cd12f"
   },
   "work/actor-drafts/cast/orra_rain_in_ribs/individual-design-views/studio-review.json": {
-   "bytes": 383,
-   "sha256": "0afc2e153851cd66316879d76cf76abff6126f7aa3c1f04584f540923347d23b"
+   "bytes": 378,
+   "sha256": "c5a61d7b110bc51469f7d797091dee7a532e5c2ce988726a40a07e8b6a0141b4"
   },
   "work/actor-drafts/cast/orra_rain_in_ribs/landmark-distal-torso-inset-deformation.json": {
    "bytes": 662,
@@ -17226,6 +17262,10 @@
    "bytes": 730932,
    "sha256": "4fd3ba2fc96607b98c448c24a407bac762824ab4a5915c7a6734b5567d15f9a2"
   },
+  "work/actor-drafts/cast/orra_rain_in_ribs/orra-rain-in-ribs-authored.glb": {
+   "bytes": 18165512,
+   "sha256": "f933b03403dd856b9474a110cbd3a975c27af9c39313501b0dd1dafe8ca3a32e"
+  },
   "work/actor-drafts/cast/orra_rain_in_ribs/selected-skin-draft.json": {
    "bytes": 406,
    "sha256": "c6072598b847d98799a0633230fd63c6d54ed72fb10a473e5462081552ead883"
@@ -17242,9 +17282,13 @@
    "bytes": 548,
    "sha256": "76d26f88836752d63ab917f13bc757493b4640056e6b8191125e6e62ded2c401"
   },
+  "work/actor-drafts/cast/orra_rain_in_ribs/ward-pose-review.json": {
+   "bytes": 2822,
+   "sha256": "ec80b3be444b637b105f794b7fbab3f31a8b5d949b5c148a27bf1ab51969c52e"
+  },
   "work/actor-drafts/cast/orra_rain_in_ribs/webgl-pose-review.json": {
-   "bytes": 384,
-   "sha256": "ddcc85aa46462b83714bfab3760d5e8462943d1e041ec5644c094e956ff723d8"
+   "bytes": 377,
+   "sha256": "bc1900696a9b9a016e059d065683508afd4c997ed7e18694323aceaf7c9e3f30"
   },
   "work/actor-drafts/cast/orris_pale/deformation-review.json": {
    "bytes": 663,
@@ -21598,9 +21642,13 @@
    "bytes": 10491,
    "sha256": "a8a3feadb1ec68fdafee579b307fdd67b54e7280744bf4718ca445fd40788f02"
   },
+  "work/build-measures.py": {
+   "bytes": 2459,
+   "sha256": "c069220d18a8b3c54efaa945d7763a1d518807cd0935da7ebb7ee55584495dd4"
+  },
   "work/build-mortuary-measures.py": {
-   "bytes": 2572,
-   "sha256": "8f001d3e16b1289aeea3aeff9637d648d05b7ea18f64a9df3993bc57d7049761"
+   "bytes": 2669,
+   "sha256": "13de640c7bb57c5edfc4c572ca92854e8f8054aebdfec82957a51471fe4de030"
   },
   "work/build-nerve-gardener.py": {
    "bytes": 7673,
@@ -21810,6 +21858,10 @@
    "bytes": 2327,
    "sha256": "b73bdd56eb58ebda07b7298bb4fe70918f903ea1749addc0ad7abcd4af35ecdd"
   },
+  "work/compare-measures.py": {
+   "bytes": 797,
+   "sha256": "04e52aff3fecdce19f1cd439fd8ef99818e4c1e5a6f42783297207b55f624dc4"
+  },
   "work/compare-orra-art.py": {
    "bytes": 1242,
    "sha256": "43d252d08eba86812dcc37c513b8240ed77e6d58485976e672887fd857cfda58"
@@ -21839,8 +21891,8 @@
    "sha256": "2d608551f00d344e8d06080ef71b0ea1ef88678a8424caf0ba7ac3cebb998050"
   },
   "work/drawerling-measure.py": {
-   "bytes": 3639,
-   "sha256": "44ddca2e5b60e39fbcb73a875dbc67a5401836828e157b4737c3c61272d37b4a"
+   "bytes": 4650,
+   "sha256": "474ead029303a7dee30dd705ee94bde19a0d41160b3c4c0e55c987de24512adc"
   },
   "work/drowned-parish-props.py": {
    "bytes": 8600,
@@ -21926,6 +21978,10 @@
    "bytes": 2268,
    "sha256": "2dc094b73bdf33cd1c5d00dcc87e07c16b9082ea9a95b143b19b985b585877bf"
   },
+  "work/folded_registrar-anatomy.py": {
+   "bytes": 5335,
+   "sha256": "ea1313b0c18b877093e1826ec8d71031aba3d012e510c1bb3ef257c1f2253983"
+  },
   "work/glasswood-hart-model.py": {
    "bytes": 5994,
    "sha256": "49fd0c93d284f02b2cd45205a2e2a8be88756610181a11ca2e2b1e83aacdeed6"
@@ -21970,6 +22026,10 @@
    "bytes": 4097,
    "sha256": "332571335db8e1a12e80642d2188bffd51c370eaf806855a4b91e61938be0398"
   },
+  "work/master_cubit-anatomy.py": {
+   "bytes": 7748,
+   "sha256": "ed873a5221b96605ace1d67f3e14f1d4b21cf2b8359027a54a523e58c6e132d4"
+  },
   "work/matron_empty_beds-ward.py": {
    "bytes": 7501,
    "sha256": "c1d1a5ad8e8f58bc262eaa10409f3aa9f9a05bc61cb96278e2283f7dd76f79e5"
@@ -21993,6 +22053,10 @@
   "work/measure-subcanon.py": {
    "bytes": 1541,
    "sha256": "d99640d601de324d647cca6491be9b96c3f552c7d37cbec3b9d8f3981fc5bda9"
+  },
+  "work/measures-kit.py": {
+   "bytes": 1045,
+   "sha256": "cf7ce3cbf5ecaaabad7725e98207a82526b8c3378d92633088ae4cfd029d7451"
   },
   "work/millipede-model.py": {
    "bytes": 7719,
@@ -22037,6 +22101,10 @@
   "work/pelvis_paladin-anatomy.py": {
    "bytes": 4408,
    "sha256": "196181ddf967d8839865c7ad987794f180a2b583fe3f8d168638fef40f66f99e"
+  },
+  "work/plumb_line_butcher-measure.py": {
+   "bytes": 5639,
+   "sha256": "a21e03b5b40b7607831525a842ac165373e39e6e910b2e8da48b4c573fae6b00"
   },
   "work/prepare-actor-masks.py": {
    "bytes": 1841,
@@ -22326,6 +22394,10 @@
    "bytes": 869,
    "sha256": "204530c52144af9fbe5f7dc77efde1ce7cb31e58957436494f739cc534db57c9"
   },
+  "work/run-measures.ps1": {
+   "bytes": 878,
+   "sha256": "9a197616052528b083aa97c3573bdbe8a4a8ebaa403ef188f3114eddf9a38b7d"
+  },
   "work/run-mortuary-measures.ps1": {
    "bytes": 889,
    "sha256": "c4f4272f743964d753672d20d6cd9f87eb70493b9c397a57256d27f9e00fccb9"
@@ -22538,6 +22610,10 @@
    "bytes": 2192,
    "sha256": "ea0c0584f2b50532286d3d19afb8d8a2b3dcd7f604308dd4a73f4bc8f9609cad"
   },
+  "work/test-mortuary-measures.py": {
+   "bytes": 3781,
+   "sha256": "4f11a274edf23557ceca551304059d3c26ed56cb7c18045562de9b53d86dc867"
+  },
   "work/test-nima-screen.py": {
    "bytes": 1460,
    "sha256": "4967022a40c9ab099af974f2a10073cc259875d157d27c2a2fe13ce6229fa2f7"
@@ -22601,6 +22677,10 @@
   "work/test-widow-mirror-exchange.py": {
    "bytes": 2345,
    "sha256": "13bfbea3504e13019814cf910e7b9792f3ec108437b545f898863e2c7545f9d9"
+  },
+  "work/texture-drawerling.py": {
+   "bytes": 1131,
+   "sha256": "dd2b822c43ba03bb3b7dc9975ee65eed527bff05cf41003d5e707ee8f8743abc"
   },
   "work/texture-ready-actors.py": {
    "bytes": 916,

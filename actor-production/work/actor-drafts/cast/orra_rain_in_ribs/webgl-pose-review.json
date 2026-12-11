@@ -1,13 +1,13 @@
 {
-  "joint": "upper_arm.L",
-  "bones": 19,
-  "skinnedMeshes": 1,
-  "sampledVertices": 516,
-  "movedVertices": 101,
-  "peakTravelInModelDiagonals": 0.026397157075655053,
-  "changedPixels": 12763,
-  "modelPixels": 82824,
+  "joint": "forearm.L",
+  "bones": 25,
+  "skinnedMeshes": 8,
+  "sampledVertices": 2893,
+  "movedVertices": 201,
+  "peakTravelInModelDiagonals": 0.014138164059817528,
+  "changedPixels": 2156,
+  "modelPixels": 79414,
   "animationClips": 0,
-  "model": "landmark-distal-torso-inset-rig.glb",
-  "sha256": "54fe83c2a52df74451b3184d4e9036088d4d7e9e7703800d8c8c022dbe94c42d"
+  "model": "orra-rain-in-ribs-authored.glb",
+  "sha256": "f933b03403dd856b9474a110cbd3a975c27af9c39313501b0dd1dafe8ca3a32e"
 }

@@ -21,8 +21,18 @@ for i,(u,v) in enumerate([(0,0),(1,0),(0,1),(1,1)]):
 b.addbones(bones)
 for name,e in [('Rear wall',(0,1,.93,1,.05,.92)),('Left wall',(0,.08,0,1,.05,.95)),('Right wall',(.93,1,0,1,.05,.95)),('Carcass floor',(0,1,0,1,0,.105))]:
     box(name,e,paint,'cabinet',(119,132,38,23) if name in ['Rear wall','Right wall'] else None)
+lid=b.mat('Mortuary oak top',(.21,.15,.1),.04,.84)
+node=lid.node_tree.nodes.new('ShaderNodeTexImage');node.image=bpy.data.images.load(str(b.out/'lid-wood.jpg'));node.image.pack()
+lid.node_tree.links.new(node.outputs[0],lid.node_tree.nodes.get('Principled BSDF').inputs['Base Color'])
+shader=paint.node_tree.nodes.get('Principled BSDF')
+shader.inputs['Metallic'].default_value=.05
+shader.inputs['Specular IOR Level'].default_value=.18
 for i in range(8):
-    box('Capped oak top board',(i/8+.001,(i+1)/8-.001,0,1,.91,1),paint,'cabinet')
+    l=i/8+.001;r=(i+1)/8-.001
+    ob=box('Capped oak top board',(l,r,0,1,.91,1),lid,'cabinet')
+    layer=ob.data.uv_layers.new(name='Top plank grain')
+    coords=[(l,0),(r,0),(r,1),(l,1)]*2
+    for lp in ob.data.loops:layer.data[lp.index].uv=coords[lp.vertex_index]
 for v in [.0,.95]:
     for z in [0,.84]:box('Iron bound edge',(0,1,v,v+.052,z,z+.13),paint,'cabinet',(283,103,54,4) if v else None)
 for u in [0,.945]:
@@ -45,16 +55,21 @@ for i,(u,v) in enumerate(wheelspots):
     # The roller axle runs along the cabinet width. Three rings of phalanges surround it.
     axial=np.array([.83,-.1,.55]);fore=np.cross(axial,[0,1,0]);fore/=np.linalg.norm(fore)
     vert=np.cross(fore,axial);vert/=np.linalg.norm(vert)
-    R=19 if i<2 else 17
+    R=25 if i<2 else 22
     rod('Axle', [c-axial*18,c+axial*18],[5.1,5.1],iron,key)
-    for j in range(7):
-        t=math.tau*j/7
-        for h in range(3):
-            a=t+.21*h;v1=R*(fore*np.cos(a)+vert*np.sin(a))
-            v2=R*(fore*np.cos(a+.24)+vert*np.sin(a+.24))
-            p=c+v1+axial*(-13+8*h);q=c+v2+axial*(-4+8*h)
-            rod('Finger bone roller',[p,p*.70+q*.30,p*.30+q*.70,q],[3.8,3.0,3.1,4.1],paint,key,(182,238,3,11),9)
-            ball('Condyle',q,(4.2,3.9,4),paint,key,(210,235,3,5))
+    rod('Roller hub',[c-axial*12,c+axial*13],[R*.64,R*.69],iron,key,N=18)
+    for j in range(5):
+        offset=(j-2)*7.5
+        def finger(angle):
+            angle+=2.0
+            return c+axial*offset+R*(fore*math.cos(angle)+vert*math.sin(angle))
+        for q0,q1 in [(-.86,-.17),(-.17,.55),(.55,1.22),(1.22,1.80)]:
+            # Each wheel wears five parallel, articulated-looking knuckle chains.
+            p0=finger(q0);p1=finger(q1);r0=4.25+.24*math.cos(j)
+            rod('Roller phalanx',[p0,p0*.70+p1*.30,p0*.24+p1*.76,p1],[r0,r0*.79,r0*.82,r0*.98],bonewhite,key,N=10)
+            ball('Finger condyle',p1,(r0*1.08,r0,r0*.97),bonewhite,key)
+    for axoff in [-14,14]:
+        ball('Axle cap',c+axial*axoff,(4.9,4.7,4.9),iron,key)
 for i,(u,v) in enumerate([(0,0),(1,0),(0,1),(1,1)]):
     p=pt(u,v,.015);axis=np.array([1 if u else -1,-.14,.25 if v else -.4])
     rod('Chalk axis inset',[p,p+axis*4.0],[1.35,.92],chalk,'axis.'+str(i))
