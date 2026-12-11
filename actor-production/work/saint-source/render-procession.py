@@ -4,7 +4,8 @@ from mathutils import Vector
 from pathlib import Path
 from math import sin, cos, pi
 root = Path(__file__).resolve().parents[2]
-out = Path(sys.argv[-1])
+arguments = sys.argv[sys.argv.index('--') + 1:]
+out = Path(arguments[0])
 out.mkdir(parents=True, exist_ok=True)
 roster = json.loads((root/'packages/content/src/saint-procession.json').read_text())
 colors = {'pearl':(.85,.78,.66), 'bone':(.58,.44,.30), 'gold':(.82,.46,.12), 'shade':(.105,.076,.085), 'opal':(.53,.71,.70)}
@@ -128,6 +129,49 @@ def beast(i,r):
             if f=='ram':ring((s*.28,-length+.05,head+.05),.18,.065)
         if f in ('scorpion','spider','beetle'):
             spike((s*.13,-length,head),(s*.38,-length-.42,head+.07),.09,'gold')
+    if f=='bat':
+        for side in [-1,1]:
+            # Four thin wing fingers carry a folded, scalloped membrane.
+            wrist=(side*.91,-.44,z+.89)
+            tips=[(side*1.88,-.06,z+.30),(side*1.51,.47,z+.15),(side*1.05,.64,z+.04),(side*.49,.62,z+.12)]
+            for a,b in zip(tips,tips[1:]):
+                notch=((a[0]+b[0])*.50,(a[1]+b[1])*.48,(a[2]+b[2])*.5+.15)
+                mesh=bpy.data.meshes.new('Wing membrane');mesh.from_pydata([wrist,a,notch,b],[],[(0,1,2),(0,2,3)])
+                panel=bpy.data.objects.new('Scalloped membrane',mesh);bpy.context.collection.objects.link(panel);surface(panel,'Scalloped membrane','shade')
+            for tip in tips:spike(wrist,tip,.031,'gold')
+            feather((side*.14,-length,head+.12),(side*.29,-length-.04,head+.57),.10,'shade')
+        ring((0,-length*.68,z-.04),.18,.029)
+        oval((0,-length*.68,z-.27),(.15,.13,.19),'gold','Smoke chamber')
+    if f=='moth':
+        for side in [-1,1]:
+            feather((side*.11,-length,head+.11),(side*.49,-length,head+.72),.065,'gold')
+            for j in range(5):
+                spike((side*(.16+j*.054),-length,head+.24+j*.077),(side*(.28+j*.074),-length,head+.30+j*.087),.021)
+            for j in range(3):
+                x=side*(.66+j*.24)
+                oval((x,.06+j*.03,z+.66),(.125,.14,.025),'shade','Eyespot')
+                oval((x,.06+j*.03,z+.683),(.074,.095,.016),'gold','Eyespot iris')
+    if f=='crane':
+        for j in range(7):feather(((j-3)*.054,.48,z+.13),((j-3)*.13,1.36+.32*cos(j),z+.59),.087,'gold')
+        oval((0,-length+.05,head+.17),(.12,.15,.085),'shade','Crown')
+    if f=='heron':
+        for side in [-1,1]:
+            feather((side*.08,-length+.07,head+.11),(side*.13,-length+.65,head+.32),.05,'opal')
+    if f=='adder':
+        for side in [-1,1]:feather((side*.11,-length+.08,head+.03),(side*.54,-length+.22,head+.34),.18,'opal')
+    if f=='lamprey':
+        for j in range(8):
+            angle=j*pi/4
+            spike((.16*cos(angle),-length-.255,head+.16*sin(angle)),(.08*cos(angle),-length-.33,head+.08*sin(angle)),.027)
+        ring((0,-length-.251,head),.145,.031,'shade')
+    if f=='spider':
+        for j in range(4):oval(((j-1.5)*.088,-length-.24,head+.09),(.029,.031,.04),'gold','Median eye')
+    if f=='tortoise':
+        for j in range(3):
+            for side in [-1,1]:oval((side*.24,j*.30-.22,z+.56),(.17,.16,.05),'gold','Offering dish')
+    if f=='bison':
+        oval((0,-.38,z+.42),(.57,.56,.54),'pearl','Petition shrine')
+        for j in range(6):feather(((j-2.5)*.11,-.58,z+.62),((j-2.5)*.15,-.71,z+.15),.046,'gold')
     if f in ('heron','crane'):spike((0,-length-.16,head),(0,-length-.83,head-.05),.102)
     if f in ('beetle','tortoise','nautilus'):
         oval((0,.15,z+.24),(width*1.18,.67,.45 if f!='nautilus' else .7),'pearl')
@@ -168,4 +212,4 @@ def make(i,r,is_saint):
         sc.render.filepath=str(out/(r['id']+'-'+view+'.webp'));bpy.ops.render.render(write_still=True)
 for group in ['saints','beasts']:
     for i,r in enumerate(roster[group]):
-        make(i,r,group=='saints')
+        if len(arguments)==1 or r['form' if group=='beasts' else 'emblem'] in arguments[1:]:make(i,r,group=='saints')
