@@ -1,0 +1,63 @@
+const moves = {
+  player: { hp:100, speed:3.45, reach:2.05, damage:23, attack:1, impact:13/24, hit:11/24 },
+  enemy: { hp:115, speed:1.65, reach:2.32, damage:24, attack:20/24, impact:11/24, hit:10/24 }
+};
+function actor(kind,x,z) {
+  return {kind,x,z,angle:kind==='player'?Math.PI/2:-Math.PI/2,hp:moves[kind].hp,
+    clip:'Idle',age:0,version:0,hitDone:false,cooldown:0,evade:0,evadeCooldown:0,dx:0,dz:0};
+}
+export function encounter() {
+  return {player:actor('player',-2.4,.35),enemy:actor('enemy',2.4,-.35),phase:'ready',message:'',flash:0};
+}
+function change(a,clip,force=false) {
+  if(a.clip===clip&&!force)return;
+  a.clip=clip;a.age=0;a.version++;a.hitDone=false;
+}
+const distance=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
+function face(a,b){a.angle=Math.atan2(b.x-a.x,b.z-a.z);}
+function walk(a,x,z,speed,dt){
+  a.x=Math.max(-4.6,Math.min(4.6,a.x+x*speed*dt));
+  a.z=Math.max(-2.8,Math.min(2.8,a.z+z*speed*dt));
+}
+function attack(a,b){
+  face(a,b);change(a,'Attack',true);
+}
+function impact(world,a,b){
+  a.hitDone=true;
+  const d=distance(a,b),alignment=((b.x-a.x)*Math.sin(a.angle)+(b.z-a.z)*Math.cos(a.angle))/Math.max(.001,d);
+  if(d>moves[a.kind].reach||alignment<.3||b.evade>0)return;
+  b.hp=Math.max(0,b.hp-moves[a.kind].damage);
+  change(b,'Hit',true);b.cooldown=b.kind==='enemy'?.46:.12;
+  world.flash=.18;world.message=b.kind==='enemy'?'Claw guard broken':'The hinge catches you';
+  if(!b.hp){world.phase=b.kind==='enemy'?'won':'lost';}
+}
+function tick(a,dt){
+  a.age+=dt;for(const k of ['cooldown','evadeCooldown','evade'])a[k]=Math.max(0,a[k]-dt);
+  if(a.clip==='Attack'&&a.age>=moves[a.kind].attack){change(a,'Idle');a.cooldown=a.kind==='enemy'?.7:.1;}
+  if(a.clip==='Hit'&&a.age>=moves[a.kind].hit&&a.hp>0)change(a,'Idle');
+}
+export function step(world,input,dt){
+  if(world.phase!=='playing')return;
+  const p=world.player,e=world.enemy;
+  tick(p,dt);tick(e,dt);world.flash=Math.max(0,world.flash-dt);
+  const len=Math.hypot(input.x,input.z),x=len?input.x/len:0,z=len?input.z/len:0;
+  if(p.clip!=='Hit'&&p.clip!=='Attack'){
+    if(input.dodge&&!p.evadeCooldown){p.evade=.25;p.evadeCooldown=.95;p.dx=len?x:-Math.sin(p.angle);p.dz=len?z:-Math.cos(p.angle);}
+    if(p.evade){p.angle=Math.atan2(p.dx,p.dz);walk(p,p.dx,p.dz,7,dt);change(p,'Move');}
+    else if(input.attack&&!p.cooldown)attack(p,e);
+    else if(len){p.angle=Math.atan2(x,z);walk(p,x,z,moves.player.speed,dt);change(p,'Move');}
+    else change(p,'Idle');
+  }
+  const d=distance(p,e);
+  if(e.clip!=='Attack'&&e.clip!=='Hit'){
+    face(e,p);
+    if(d>1.7){walk(e,Math.sin(e.angle),Math.cos(e.angle),moves.enemy.speed,dt);change(e,'Move');}
+    else if(!e.cooldown)attack(e,p);else change(e,'Idle');
+  }
+  const gap=distance(p,e);
+  if(gap<.93){const nx=gap>.001?(p.x-e.x)/gap:1,nz=gap>.001?(p.z-e.z)/gap:0;
+    walk(p,nx,nz,(.93-gap)*.5,1);walk(e,-nx,-nz,(.93-gap)*.5,1);}
+  for(const [a,b] of [[p,e],[e,p]]){
+    if(world.phase==='playing'&&a.clip==='Attack'&&!a.hitDone&&a.age>=moves[a.kind].impact)impact(world,a,b);
+  }
+}
