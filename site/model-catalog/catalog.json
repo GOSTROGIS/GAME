@@ -1,5 +1,5 @@
 {
-  "revision": "6462422abba2b0a25854629770d5c822c03aa0da",
+  "revision": "cadaa3e04d1fd049207795f700e41718ce6d1caf",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1965,8 +1965,8 @@
     },
     "bestiary/sleeve_crawler": {
       "model": "work/actor-drafts/bestiary/sleeve_crawler/sleeve-crawler-authored.glb",
-      "sha256": "d240edb785f42c77ace002aa17cfad4791cf94bec951d5ba03449eefdb1ba11f",
-      "bytes": 4629596,
+      "sha256": "92af4e29c3405d61055eb6bc76e056b71695117ba9d343ee481f19b1281a669a",
+      "bytes": 5117196,
       "view": "render",
       "webgl": true
     },

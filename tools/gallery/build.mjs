@@ -52,7 +52,16 @@ const card = ({name, path, img, sub, group, search}) => `<a class="card" data-ca
 const tools = (groups=[]) => `<div class="tools"><label><span class="sr-only">Search</span><input data-search type="search" placeholder="Search the archive…" aria-label="Search entries"></label>${groups.length?`<select data-filter aria-label="Filter entries"><option value="all">All</option>${groups.map(x=>`<option value="${e(x)}">${e(x)}</option>`).join('')}</select>`:''}<span data-result-count aria-live="polite"></span></div>`;
 const section = (heading, content, intro='') => `<section class="section shell"><div class="section-head"><div><span class="eyebrow">The archive</span><h2>${e(heading)}</h2></div>${intro?`<p>${e(intro)}</p>`:''}</div>${content}</section>`;
 const facts = items => `<div class="facts">${items.filter(x=>x[1]).map(([k,v])=>`<div class="fact"><strong>${e(k)}</strong>${e(v)}</div>`).join('')}</div>`;
-const profile = (name, subtitle, img, body, meta) => `<div class="shell profile"><div>${picture(img,`${name} concept art`,false)}<p class="meta">${e(meta)}</p></div><div class="profile-copy"><span class="eyebrow">The Hollow March archive</span><h1>${e(name)}</h1><p class="lead">${e(subtitle)}</p><div class="prose">${body}</div></div></div>`;
+const comparisons = new Map();
+function actorComparison(key, name, concept, label) {
+  if (!concept || modelCatalog.actors[key]?.view !== 'render') throw Error('Missing concept or Blender render for '+key);
+  const render = link('models/front/'+key.replace('/','-')+'.webp');
+  const panel = (src, caption) => `<figure><figcaption>${e(caption)}</figcaption><img src="${e(src)}" alt="${e(name+' � '+caption)}" width="480" height="480" loading="lazy"></figure>`;
+  const pair = `<div class="actor-comparison">${panel(concept,label)}${panel(render,'Blender front view')}</div>`;
+  comparisons.set(key,pair);
+  return pair;
+}
+const profile = (name, subtitle, img, body, meta, pair) => `<div class="shell profile"><div>${pair || picture(img,`${name} concept art`,false)}${meta ? `<p class="meta">${e(meta)}</p>` : ''}</div><div class="profile-copy"><span class="eyebrow">The Hollow March archive</span><h1>${e(name)}</h1><p class="lead">${e(subtitle)}</p><div class="prose">${body}</div></div></div>`;
 
 await mkdir(out,{recursive:true});
 await Promise.all(['site.css','site.js'].map(x=>copyFile(resolve(root,'site',x),resolve(out,x))));
@@ -63,7 +72,7 @@ for(const item of ORIGINS){
   const img=await image(a.conceptMaster,true);
   const path=`characters/origins/${item.id}/`;
   originCards.push(card({name:item.label,path,img,sub:item.epithet,group:'Origin'}));
-  await file(path+'index.html',shell(item.label,profile(item.label,item.epithet,img,para(item.lore)+modelLink('origins/'+item.id)+facts([['Starting weapon',item.equipment?.weapon?.join(', ')],['Origin','Playable']]),'Approved concept art · not a 3D production model'),'Characters',item.lore));
+  await file(path+'index.html',shell(item.label,profile(item.label,item.epithet,img,para(item.lore)+modelLink('origins/'+item.id)+facts([['Starting weapon',item.equipment?.weapon?.join(', ')],['Origin','Playable']]),null,actorComparison('origins/'+item.id,item.label,img,'Origin concept')),'Characters',item.lore));
 }
 const castCards=[];
 for(const item of cast){
@@ -78,7 +87,7 @@ for(const item of cast){
   const connections=CHARACTER_RELATIONSHIPS.filter(x=>x.sourceId===item.id||x.targetId===item.id).map(x=>{const other=cast.find(c=>c.id===(x.sourceId===item.id?x.targetId:x.sourceId));return other?`<li><a href="${link(`characters/cast/${other.id}/`)}">${e(other.name)}</a> · ${e(x.summary)}</li>`:''}).join('');
   const open=para(item.desire||item.motivations?.[0])+facts([['Faction',faction],['Role',item.role],['Region',item.region||item.regionId],['Epithet',item.epithet]])+(connections?`<h2>Connections</h2><ul>${connections}</ul>`:'');
   const hidden=para(item.secret||item.secrets?.join(' '))+para(item.contradiction)+para(item.fear)+list(item.questArcs?.map(x=>x.title));
-  await file(path+'index.html',shell(item.name,profile(item.name,item.role||item.epithet||faction,img,open+modelLink('cast/'+item.id)+detail('Character log',hidden),candidate?'Expansion character concept study':img?'Accepted concept art · not a 3D production model':'Portrait pending'),'Characters',item.role||item.epithet||''));
+  await file(path+'index.html',shell(item.name,profile(item.name,item.role||item.epithet||faction,img,open+modelLink('cast/'+item.id)+detail('Character log',hidden),null,actorComparison('cast/'+item.id,item.name,img,candidate?'Expansion concept study':'Character concept')),'Characters',item.role||item.epithet||''));
 }
 const familyCards=[];
 const familyImages=new Map();
@@ -88,7 +97,8 @@ for(const f of ENEMY_FAMILIES){
   const path=`bestiary/families/${f.id}/`;
   familyCards.push(card({name:f.name,path,img,sub:f.ecology,group:'Family'}));
   const forms=BESTIARY.filter(x=>x.familyId===f.id);
-  await file(path+'index.html',shell(f.name,profile(f.name,f.ecology,img,facts([['Habitats',f.regions?.join(', ')],['Known forms',String(forms.length)]])+`<h2>Known forms</h2><div class="grid">${forms.map(x=>card({name:x.name,path:`bestiary/forms/${x.id}/`,img:img,sub:x.rank,group:'Form'})).join('')}</div>`,'Family concept plate · not an individual creature model'),'Bestiary',f.ecology));
+  const memberCards=await Promise.all(forms.map(async x=>card({name:x.name,path:`bestiary/forms/${x.id}/`,img:await image(creatureArt.get(x.id).conceptMaster,true),sub:x.rank,group:'Form'})));
+  await file(path+'index.html',shell(f.name,profile(f.name,f.ecology,img,facts([['Habitats',f.regions?.join(', ')],['Known forms',String(forms.length)]])+`<h2>Known forms</h2><div class="grid">${memberCards.join('')}</div>`,'Family concept plate · not an individual creature model'),'Bestiary',f.ecology));
 }
 const creatureCards=[];
 for(const item of BESTIARY){
@@ -98,7 +108,7 @@ for(const item of BESTIARY){
   const path=`bestiary/forms/${item.id}/`;
   creatureCards.push(card({name:item.name,path,img,sub:`${family?.name||item.familyId} · ${item.rank}`,group:item.rank,search:`${item.name} ${family?.name||''} ${item.rank} ${(item.regions||[]).join(' ')}`}));
   const body=para(item.lore)+modelLink('bestiary/'+item.id)+facts([['Family',family?.name],['Rank',item.rank],['Habitats',item.regions?.join(', ')],['Combat role',item.combatRole]])+`<p><a href="${link(`bestiary/families/${item.familyId}/`)}">Explore the ${e(family?.name||'family')} family →</a></p>`+detail('Encounter notes',`<h3>Moves</h3>${list(item.moves?.map(x=>`${x.name}: ${x.counterplay}`))}`);
-  await file(path+'index.html',shell(item.name,profile(item.name,`${family?.name||'Unknown family'} · ${item.rank}`,img,body,a.conceptMaster?'Individual concept master · not a 3D production model':'Family plate used as fallback'),'Bestiary',item.lore));
+  await file(path+'index.html',shell(item.name,profile(item.name,`${family?.name||'Unknown family'} · ${item.rank}`,img,body,null,actorComparison('bestiary/'+item.id,item.name,img,a.conceptMaster?'Creature concept':'Family concept plate')),'Bestiary',item.lore));
 }
 const scenePaths=[['hearthmere','Hearthmere'],['hollow-abbey','Hollow Abbey'],['gloamharbor','Gloamharbor']];
 const sceneCards=[];
@@ -112,7 +122,7 @@ await file('storyboard/index.html',shell('Storyboard',`<section class="hero"><di
 await file('factions/index.html',shell('Factions',`<section class="hero"><div class="shell"><span class="eyebrow">Allegiances and tensions</span><h1>Factions</h1></div></section>`+section('Powers of the Reach',factions.map(f=>`<article class="spoiler"><h2>${e(f.name)}</h2>${para(f.ethos||f.publicDoctrine)}${para(f.publicGoal||f.indispensableTruth)}${detail('Hidden conflict',para(f.hiddenConflict||f.unforgivableMethod))}<p>${cast.filter(x=>x.factionId===f.id).map(x=>`<a class="tag" href="${link(`characters/cast/${x.id}/`)}">${e(x.name)}</a>`).join('')}</p></article>`).join('')),'Factions'));
 await file('404.html',shell('Page not found',`<section class="section shell"><h1>Road lost</h1><p>The road no longer leads here. <a href="${base}">Return to the archive</a>.</p></section>`));
 const namedCastIds=new Set(CHARACTERS.map(item=>item.id));
-await publishModelCatalog({root,out,base,catalog:modelCatalog,link,e,file,shell,entries:[
+await publishModelCatalog({root,out,base,catalog:modelCatalog,comparisons,link,e,file,shell,entries:[
   ...ORIGINS.map(x=>({key:'origins/'+x.id,name:x.label,profile:'characters/origins/'+x.id+'/',spoiler:false})),
   ...cast.map(x=>({key:'cast/'+x.id,name:x.name,profile:'characters/cast/'+x.id+'/',spoiler:!namedCastIds.has(x.id)})),
   ...BESTIARY.map(x=>({key:'bestiary/'+x.id,name:x.name,family:x.familyId,familyName:families.get(x.familyId)?.name,profile:'bestiary/forms/'+x.id+'/',spoiler:x.rank==='boss'}))

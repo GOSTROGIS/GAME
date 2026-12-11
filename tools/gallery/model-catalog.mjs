@@ -1,6 +1,7 @@
 import { cp,copyFile,mkdir,readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { dirname,resolve } from 'node:path';
+import sharp from 'sharp';
 import { build } from 'vite';
 
 export async function loadModelCatalog(root) {
@@ -14,7 +15,7 @@ export async function loadModelCatalog(root) {
   return data;
 }
 
-export async function publishModelCatalog({root,out,base,catalog,entries,link,e,file,shell}){
+export async function publishModelCatalog({root,out,base,catalog,comparisons,entries,link,e,file,shell}){
   const dir=resolve(out,'models');
   await mkdir(dir,{recursive:true});
   await cp(resolve(root,'site/model-catalog/thumbs'),resolve(dir,'thumbs'),{recursive:true});
@@ -27,6 +28,14 @@ export async function publishModelCatalog({root,out,base,catalog,entries,link,e,
     {find:/^three$/,replacement:resolve(threeBuild,'three.module.js')},
     {find:/^three\/addons\//,replacement:resolve(threeBuild,'../examples/jsm')+'/'}
   ]},build:{outDir:dir,emptyOutDir:false,lib:{entry:resolve(root,'site/model-viewer.js'),formats:['es'],fileName:()=> 'viewer.js'}}});
+  const fronts=resolve(dir,'front');
+  await mkdir(fronts,{recursive:true});
+  for(const {key} of entries){
+    const fileName=key.replace('/','-')+'.webp';
+    // The first tile in the pinned four-view sheet is the uncropped front render.
+    await sharp(resolve(dir,'views',fileName)).extract({left:0,top:0,width:480,height:480}).webp({quality:88}).toFile(resolve(fronts,fileName));
+    if(!comparisons.has(key)) throw Error('Missing art comparison for '+key);
+  }
   const keys=new Set(entries.map(x=>x.key));
   if(keys.size!==entries.length||keys.size!==Object.keys(catalog.actors).length||entries.some(x=>!catalog.actors[x.key]))throw Error('3D catalog coverage differs from canonical roster');
   const families=new Map();
@@ -36,14 +45,14 @@ export async function publishModelCatalog({root,out,base,catalog,entries,link,e,
     const type=familyName||(group==='origins'?'Playable origin':'Character');
     const url='https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+catalog.revision+'/actor-production/'+item.model;
     return `<article class="card model-card" data-model-card data-key="${e(key)}" data-name="${e(name.toLocaleLowerCase())}" data-roster="${group}" data-family="${e(family||'')}" data-tested="${+item.webgl}" data-rendered="${+(item.view==='render')}" data-spoiler="${+spoiler}" ${spoiler?'hidden':''}>
-    <figure><img src="${link('models/thumbs/'+id+'.webp')}" alt="${e(name)}" width="222" height="188" loading="lazy"><figcaption>${item.view==='render'?'Blender combat view':'Concept reference'}</figcaption></figure>
+    ${comparisons.get(key)}
     <div class="card-body"><span class="eyebrow">${e(type)}</span><h2>${e(name)}</h2><p>${item.webgl?'WebGL joint checked':'First-pass 3D draft'}</p>
     <button type="button" data-open-model>View in 3D</button><p class="model-links"><a href="${link('models/views/'+id+'.webp')}">Four Blender views</a> <a data-model-file href="${url}" data-bytes="${item.bytes}" data-sha256="${item.sha256}">Download GLB</a> <a href="${link(profile)}">Profile</a></p></div></article>`;
   }).join('');
   const options=[...families].sort((a,b)=>a[1].localeCompare(b[1])).map(([id,name])=>`<option value="${e(id)}">${e(name)}</option>`).join('');
   const content=`<section class="section shell"><h1>3D production gallery</h1><p class="lead">${entries.length} character and creature drafts. Open a model to orbit it, or download its GLB.</p>
   <div class="model-tools"><label>Find an actor<input id="model-search" type="search"></label><label>Roster<select id="model-roster"><option value="">All actors</option><option value="origins">Origins</option><option value="cast">Cast</option><option value="bestiary">Bestiary</option></select></label><label>Creature family<select id="model-family"><option value="">All families</option>${options}</select></label><label>Review<select id="model-review"><option value="">All stages</option><option value="tested">WebGL joint checked</option><option value="rendered">Blender view available</option></select></label></div>
-  <label class="model-spoilers"><input id="model-spoilers" type="checkbox"> Show expansion cast and bosses (spoilers)</label><p aria-live="polite" id="model-results"></p><div class="grid">${cards}</div></section>
+  <label class="model-spoilers"><input id="model-spoilers" type="checkbox"> Show expansion cast and bosses (spoilers)</label><p aria-live="polite" id="model-results"></p><div class="grid model-grid">${cards}</div></section>
   <dialog id="model-dialog" aria-labelledby="model-title"><header><h2 id="model-title"></h2><button type="button" data-close>Close</button></header><div class="model-stage"></div><p role="status"></p><div class="model-controls"><button data-camera="left">Rotate left</button><button data-camera="right">Rotate right</button><button data-camera="reset">Reset view</button><a data-download>Download GLB</a></div></dialog>
   <script type="module" src="${base}models/catalog.js"></script>`;
   await file('models/index.html',shell('3D production gallery',content,'3D models'));

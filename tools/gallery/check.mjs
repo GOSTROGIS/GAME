@@ -48,3 +48,20 @@ for(const name of sheets){
   if(info.width!==960 || info.height!==1048)throw Error('Unexpected Blender sheet dimensions for '+name);
 }
 console.log('Decoded 298 linked four-view sheets');
+
+const visiblePairs = new Set();
+for (const match of modelPage.matchAll(/<article class="card model-card" data-model-card data-key="([^"]+)"[\s\S]*?<\/article>/g)) {
+  const [card,key] = match;
+  const pair = card.match(/<div class="actor-comparison">([\s\S]*?)<\/div>/)?.[0];
+  const sources = [...(pair || '').matchAll(/<img src="([^"]+)"/g)].map(x=>x[1]);
+  const profilePath = card.match(/<a href="([^"]+)">Profile<\/a>/)?.[1];
+  const front = 'models/front/'+key.replace('/','-')+'.webp';
+  if (sources.length!==2 || sources[0]===sources[1] || sources[1]!==base+front || !profilePath?.startsWith(base)) throw Error('Invalid art pair for '+key);
+  const profileHtml = await readFile(resolve(out,profilePath.slice(base.length),'index.html'),'utf8');
+  if (!profileHtml.includes(pair)) throw Error('Gallery and profile art differ for '+key);
+  const {info} = await sharp(resolve(out,front)).raw().toBuffer({resolveWithObject:true});
+  if (info.width!==480 || info.height!==480) throw Error('Invalid front render for '+key);
+  visiblePairs.add(key);
+}
+if (visiblePairs.size!==expected.origins+uniqueCast.size+expected.creatures) throw Error('Incomplete art comparisons');
+console.log(visiblePairs.size+' matching concept/render pairs verified on gallery cards and profiles');

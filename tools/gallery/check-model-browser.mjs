@@ -15,7 +15,18 @@ try{
   await page.locator('#model-search').fill('charm mite');
   const card=page.locator('[data-model-card]:visible');
   assert.equal(await card.count(),1);
-  await card.getByRole('img').evaluate(im=>im.decode());
+  const pair=card.locator('.actor-comparison img');
+  assert.equal(await pair.count(),2);
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:820});
+    const [left,right]=await pair.evaluateAll(async images=>Promise.all(images.map(async im=>{
+      await im.decode();
+      const {x,y,right,width}=im.getBoundingClientRect();
+      return {x,y,right,width,src:im.currentSrc};
+    })));
+    assert(left.width>120 && right.width>120 && left.right<=right.x && Math.abs(left.y-right.y)<2 && left.src!==right.src,'Concept and 3D render must be distinct, visible and beside one another');
+  }
+  await page.setViewportSize({width:390,height:820});
   const sheetUrl=await card.getByRole('link',{name:'Four Blender views'}).getAttribute('href');
   assert(await page.evaluate(async path=>{
     const image=new Image();image.src=path;await image.decode();
