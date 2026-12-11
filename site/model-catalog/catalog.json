@@ -1,5 +1,5 @@
 {
-  "revision": "9cfa43fd7c881bddb9a6cbfccb2ac30e10d8bd9c",
+  "revision": "db75038bbe66656cb166758dfc034606add7f7bb",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -2840,25 +2840,25 @@
       }
     },
     "bestiary/matron_empty_beds": {
-      "model": "work/actor-drafts/bestiary/matron_empty_beds/textured.glb",
-      "sha256": "53bba87b3c01b3f631e36afbd629f0b93c1f24483488eda26cf0d3fafa672a63",
-      "bytes": 4133468,
+      "model": "work/actor-drafts/bestiary/matron_empty_beds/matron-empty-beds-authored.glb",
+      "sha256": "9bdea63cc3d913037992bbbbd109c48e32b40145f42dfba0944e98ae73dd0197",
+      "bytes": 3620676,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796962403,
+        "commit": "db75038bbe66656cb166758dfc034606add7f7bb"
       }
     },
     "bestiary/house_that_cares": {
-      "model": "work/actor-drafts/bestiary/house_that_cares/textured.glb",
-      "sha256": "ee887fe8ba352ee814eda6523351aeda0265d7f244482b362582f0f9412954a4",
-      "bytes": 7990788,
+      "model": "work/actor-drafts/bestiary/house_that_cares/house-that-cares-authored.glb",
+      "sha256": "b607ee5eb15fea8ec5852e2a4302c15ce8e11ec430dedd3a732109bb36d003c2",
+      "bytes": 5962680,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796962403,
+        "commit": "db75038bbe66656cb166758dfc034606add7f7bb"
       }
     },
     "bestiary/drawerling": {
