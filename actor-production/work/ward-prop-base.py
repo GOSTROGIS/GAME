@@ -54,6 +54,19 @@ class Ward:
                 A=i*sides;B=(i+1)%len(pts)*sides;k=(j+1)%sides;fs.append((A+j,A+k,B+k,B+j))
         if not closed:fs.extend([tuple(reversed(range(sides))),tuple((len(pts)-1)*sides+j for j in range(sides))])
         return self.mesh(name,vs,fs,mat,bone)
+    def combine_fittings(self):
+        """Batch rigid and weighted fittings sharing one material and the same armature."""
+        sets={}
+        for ob in bpy.context.scene.objects:
+            if ob.type=='MESH' and ob.parent==self.rig and len(ob.data.materials)==1:
+                sets.setdefault(ob.data.materials[0],[]).append(ob)
+        for material,items in sets.items():
+            if len(items)<2:continue
+            bpy.ops.object.select_all(action='DESELECT')
+            for ob in items:ob.select_set(True)
+            bpy.context.view_layer.objects.active=items[0]
+            bpy.ops.object.join()
+            bpy.context.object.name=material.name+' fittings'
     def export(self,tests,probe=None):
         name=self.slug.replace('_','-')+'-authored.glb';dest=self.out/name;bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
         bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(dest));rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE');objs=[o for o in bpy.context.scene.objects if o.type=='MESH' and o.vertex_groups]

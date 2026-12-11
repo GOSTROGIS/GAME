@@ -8,13 +8,17 @@ slug='bell_without_tower'
 row=next(r for r in json.loads((work/'GAME/assets/3d/actors/roster.json').read_text()) if r['key']=='bestiary/'+slug)
 picture=bpy.data.images.load(str(work/'GAME'/row['concept']));picture.pack()
 bronze=actor.mat('Engraved dark Abbey bronze',(.136,.101,.055),.52,.60)
-gilt=actor.mat('Worn golden edges',(.235,.163,.077),.71,.46)
+gilt=actor.mat('Worn golden edges',(.148,.097,.045),.70,.57)
 iron=actor.mat('Charcoal cast interior',(.047,.040,.028),.61,.67)
 hide=actor.mat('Old leather at knuckles',(.085,.063,.036),.28,.73)
 verd=actor.mat('Verdigris seams',(.079,.094,.064),.51,.66)
 paint=actor.mat('Illustrated weathered casting',(.23,.19,.14),.35,.65)
 tex=paint.node_tree.nodes.new('ShaderNodeTexImage');tex.image=picture
 paint.node_tree.links.new(tex.outputs['Color'],paint.node_tree.nodes.get('Principled BSDF').inputs['Base Color'])
+arm_mat=actor.mat('Pitted ringer armour',(.13,.11,.07),.48,.63)
+atlas=arm_mat.node_tree.nodes.new('ShaderNodeTexImage')
+atlas.image=bpy.data.images.load(str(actor.out/'arm-bronze-atlas.png'));atlas.image.pack()
+arm_mat.node_tree.links.new(atlas.outputs['Color'],arm_mat.node_tree.nodes.get('Principled BSDF').inputs['Base Color'])
 def textured(ob,uv):
     layer=ob.data.uv_layers.new(name='Cast reference relief')
     for loop in ob.data.loops:
@@ -95,6 +99,33 @@ def smallbell(i,x,y,z,s):
     actor.mesh('Remembered ringer bell',v,f,gilt,bone)
     actor.tube('Tongue',[(x,y+s*.55,z),(x,y+s,z),(x,y+s*1.1,z)],[.55,1.1,.8],bronze,bone)
 for i,info in enumerate(bells):smallbell(i,*info)
+def chain_links(name,path):
+    points=np.asarray(path,float)
+    lengths=np.r_[0,np.cumsum(np.linalg.norm(np.diff(points,axis=0),axis=1))]
+    vertices=[];faces=[]
+    for i,offset in enumerate(np.arange(2,lengths[-1]-1,3.4)):
+        center=np.array([np.interp(offset,lengths,points[:,k]) for k in range(3)])
+        local=min(len(points)-2,np.searchsorted(lengths[1:],offset))
+        forward=points[local+1]-points[local];forward/=np.linalg.norm(forward)
+        right=np.cross(forward,[0,0,1.]);right/=np.linalg.norm(right)
+        alternate=np.cross(forward,right)
+        minor=right*.91+alternate*.42 if i%2 else right*.35+alternate*.94
+        plane=np.cross(forward,minor);start=len(vertices)
+        for j in range(12):
+            t=math.tau*j/12
+            centerline=center+2.6*math.cos(t)*forward+1.55*math.sin(t)*minor
+            radial=math.cos(t)*forward+math.sin(t)*minor
+            for k in range(6):
+                a=math.tau*k/6
+                vertices.append(actor.at(*(centerline+.46*(math.cos(a)*radial+math.sin(a)*plane))))
+        for j in range(12):
+            for k in range(6):
+                a=start+6*j;b=start+6*((j+1)%12)
+                faces.append((a+k,a+(k+1)%6,b+(k+1)%6,b+k))
+    actor.mesh(name,vertices,faces,gilt,'bell')
+for side in [-1,1]:
+    chain_links('Crown suspension chain',[(155,124,-2),(155+side*14,133,-15),(155+side*27,139,-19),(155+side*36,153,-18),(155+side*42,166,-9),(155+side*45,193,-8)])
+    chain_links('Lower hanging chain',[(155+side*43,185,-7),(155+side*46,207,-8),(155+side*50,230,-10),(155+side*57,250,-11)])
 for key,chain in arms.items():
     near=key.startswith('front');far=key.startswith('far') or key=='inner.L';width=1 if near else .67 if far else .82
     for i,(a,b) in enumerate(zip(chain,chain[1:])):
@@ -102,7 +133,16 @@ for key,chain in arms.items():
         size=[10,8,6.5,5][i]*width
         ts=[-.03,.06,.15,.26,.54,.81,.88,.94,1.]
         radii=[.72,1.05,1.04,.94,.85,.67,.92,.91,.60]
-        actor.tube('Tapered ringer vambrace',[a+t*v for t in ts],[r*size for r in radii],bronze,bone,sides=14)
+        sleeve=actor.tube('Tapered ringer vambrace',[a+t*v for t in ts],[r*size for r in radii],arm_mat,bone,sides=14)
+        layer=sleeve.data.uv_layers.new(name='Wrapped bronze grain')
+        for poly in sleeve.data.polygons:
+            indices=list(poly.vertices)
+            wrap=any(index%14==13 for index in indices)
+            for loop in poly.loop_indices:
+                index=sleeve.data.loops[loop].vertex_index
+                u=index%14/14
+                if wrap and u==0:u=1
+                layer.data[loop].uv=(u+i*.21,ts[index//14]*1.15+i*.38)
         direction=v/np.linalg.norm(v);A=np.cross(direction,[0,0,1]);A/=np.linalg.norm(A);B=np.cross(direction,A)
         for t in [.12,.22,.87]:
             cen=a+v*t;r=size*np.interp(t,ts,radii)
@@ -113,11 +153,22 @@ for key,chain in arms.items():
             actor.tube('Raised longitudinal sinew',[a+v*t+offset*r for t,r in [(.21,.96),(.47,.91),(.68,.77),(.83,.70)]],[.48,.8,.65,.3],verd,bone,sides=6)
     palm=np.array(chain[-1],float);wrist=np.array(chain[-2],float);v=palm-wrist;v/=np.linalg.norm(v);normal=np.array([v[1],-v[0],0]);normal/=np.linalg.norm(normal)
     for j in range(5):
-        side=(j-2)*1.7*width
+        side=(j-2)*2.0*width
         root=palm+normal*side-v*abs(j-2)*2
-        tip=root+v*(14-abs(j-2)*2.5)*width+normal*side*1.25+[0,0,-4]
+        tip=root+v*(17-abs(j-2)*2.5)*width+normal*side*1.45+[0,0,-4]
         bend=(root+tip)/2+[0,-1,-2]
         actor.tube('Segmented ringer finger',[root,bend,tip,tip+v*2+[0,0,-1]],[1.66*width,1.5*width,1.09*width,.23],hide,f'{key}.3',sides=8)
 tests=[(f'{k}.{i}',f'{k}.{i}','bell',0) for k in arms for i in [0,2,3]]
 tests += [(f'ringer.{i}',f'ringer.{i}','bell',0) for i in range(len(bells))]
-actor.export(tests)
+def check_cracks():
+    from mathutils import Vector
+    casting=next(o for o in bpy.context.scene.objects if o.name.startswith('Hollow bell with two'))
+    checks={}
+    for x,y,label,open_front in [(177,207,'right window',True),(125,223,'left window',True),(151,207,'central web',False),(149,223,'lower web',False)]:
+        origin=actor.at(x,y,-110)
+        hit,point,_,_=casting.ray_cast(origin,Vector((0,1,0)))
+        assert hit and ((point.y>actor.center[1])==open_front),(label,hit,point)
+        checks[label]=round((point.y-origin.y)/actor.unit,2)
+    return checks
+actor.combine_fittings()
+actor.export(tests,check_cracks)

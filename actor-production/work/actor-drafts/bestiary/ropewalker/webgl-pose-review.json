@@ -1,0 +1,13 @@
+{
+  "joint": "rope.outer",
+  "bones": 15,
+  "skinnedMeshes": 9,
+  "sampledVertices": 4938,
+  "movedVertices": 1070,
+  "peakTravelInModelDiagonals": 0.08984539212512602,
+  "changedPixels": 9656,
+  "modelPixels": 25677,
+  "animationClips": 0,
+  "model": "ropewalker-authored.glb",
+  "sha256": "c4f14ebbbb4af3229639ff7e83e1a3a62b4d22aa0874d0f09410aa86f03b2bf4"
+}

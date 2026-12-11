@@ -1,0 +1,13 @@
+{
+  "joint": "step.near.12.socket",
+  "bones": 202,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3164,
+  "movedVertices": 32,
+  "peakTravelInModelDiagonals": 0.03796666922513388,
+  "changedPixels": 626,
+  "modelPixels": 39899,
+  "animationClips": 0,
+  "model": "reliquary-millipede-authored.glb",
+  "sha256": "b712ca1ac7586a61f68b101a4605fab6dbdd8620dcb273e44205d3a2d5cb0a46"
+}

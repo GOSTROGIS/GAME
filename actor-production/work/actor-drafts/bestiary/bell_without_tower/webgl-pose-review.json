@@ -1,0 +1,13 @@
+{
+  "joint": "front.R.0",
+  "bones": 42,
+  "skinnedMeshes": 8,
+  "sampledVertices": 4278,
+  "movedVertices": 249,
+  "peakTravelInModelDiagonals": 0.028915305809686702,
+  "changedPixels": 5350,
+  "modelPixels": 55059,
+  "animationClips": 0,
+  "model": "bell-without-tower-authored.glb",
+  "sha256": "c398bbe7838e200af68fd56aa653ea4ee1bcf7a1f0946255821907beecf9e0e5"
+}

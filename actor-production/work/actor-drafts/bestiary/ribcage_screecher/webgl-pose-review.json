@@ -1,0 +1,13 @@
+{
+  "joint": "wing.play",
+  "bones": 35,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2655,
+  "movedVertices": 432,
+  "peakTravelInModelDiagonals": 0.07034052369866142,
+  "changedPixels": 6536,
+  "modelPixels": 44750,
+  "animationClips": 0,
+  "model": "ribcage-screecher-authored.glb",
+  "sha256": "5f939a106b03ea4177147629d1288638daf9635cc644be66b3a34a63afb37f68"
+}

@@ -1,0 +1,101 @@
+{
+  "controls": {
+    "rib.1": {
+      "travel": 0.13937463683613574,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4043
+    },
+    "rib.2": {
+      "travel": 0.1468804607970015,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4039
+    },
+    "rib.3": {
+      "travel": 0.15431556084890785,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4032
+    },
+    "rib.4": {
+      "travel": 0.16157588006104173,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4047
+    },
+    "rib.5": {
+      "travel": 0.16879445241120863,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4102
+    },
+    "rib.6": {
+      "travel": 0.17610502190100427,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4009
+    },
+    "rib.7": {
+      "travel": 0.1833833699170298,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4051
+    },
+    "limb.1.knuckle": {
+      "travel": 0.16129435192738084,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1278
+    },
+    "limb.2.knuckle": {
+      "travel": 0.12495967108479633,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1241
+    },
+    "limb.3.knuckle": {
+      "travel": 0.06860223650275182,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1243
+    },
+    "limb.4.knuckle": {
+      "travel": 0.1261094588557703,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1262
+    },
+    "limb.5.knuckle": {
+      "travel": 0.1351098833585912,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1225
+    },
+    "bird": {
+      "travel": 0.08687223894565545,
+      "otherControlP90": 9.634071965016089e-08,
+      "sampledVertices": 1313
+    },
+    "head": {
+      "travel": 0.0372864910348135,
+      "otherControlP90": 9.012472855279992e-09,
+      "sampledVertices": 1313
+    },
+    "wing.play": {
+      "travel": 0.10678706623237061,
+      "otherControlP90": 9.012472855279992e-09,
+      "sampledVertices": 1092
+    },
+    "primaries": {
+      "travel": 0.05617849307833387,
+      "otherControlP90": 6.838670974946962e-08,
+      "sampledVertices": 1092
+    },
+    "wing.folded": {
+      "travel": 0.06105745222217929,
+      "otherControlP90": 0.0,
+      "sampledVertices": 858
+    },
+    "resonance": {
+      "travel": 0.08366819693884743,
+      "otherControlP90": 0.0,
+      "sampledVertices": 819
+    }
+  },
+  "geometry": {
+    "individualRibs": 7,
+    "clearCageSamples": 6,
+    "nestedBirds": 1,
+    "extendedPlayingWings": 1,
+    "articulatedJawSupports": 5
+  }
+}

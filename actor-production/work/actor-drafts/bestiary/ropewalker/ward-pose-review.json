@@ -1,0 +1,75 @@
+{
+  "tether.mid": {
+    "travel": 0.07288613012340674,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1524
+  },
+  "knot": {
+    "travel": 0.023654318701740184,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3600
+  },
+  "rope.shoulder": {
+    "travel": 0.04465015032654051,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1680
+  },
+  "rope.outer": {
+    "travel": 0.04712814461655131,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1536
+  },
+  "rope.turn": {
+    "travel": 0.03906170790265281,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1656
+  },
+  "rope.tip": {
+    "travel": 0.047601957869343355,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2652
+  },
+  "grip.R": {
+    "travel": 0.04492263029100274,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2497
+  },
+  "grip.L": {
+    "travel": 0.05188790591892572,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1556
+  },
+  "cup": {
+    "travel": 0.053449511460486404,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1000
+  },
+  "tongue": {
+    "travel": 0.023667988417600126,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 240
+  },
+  "tassel.0": {
+    "travel": 0.038876213899074266,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 344
+  },
+  "tassel.1": {
+    "travel": 0.036036101252052664,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 344
+  },
+  "tassel.2": {
+    "travel": 0.04550422507840458,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 344
+  },
+  "tassel.3": {
+    "travel": 0.04645121763334107,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 344
+  },
+  "geometry": {
+    "clear central rays": 3
+  }
+}

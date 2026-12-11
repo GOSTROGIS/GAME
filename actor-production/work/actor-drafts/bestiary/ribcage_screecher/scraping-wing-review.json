@@ -1,0 +1,34 @@
+{
+  "rotationAxis": [
+    0.2,
+    0.55,
+    0.82
+  ],
+  "ribs": {
+    "7": {
+      "rotationDegrees": 35,
+      "distanceReferencePx": 1.63638424128294
+    },
+    "6": {
+      "rotationDegrees": 40,
+      "distanceReferencePx": 2.18160443007946
+    },
+    "5": {
+      "rotationDegrees": 45,
+      "distanceReferencePx": 2.1427620202302933
+    },
+    "4": {
+      "rotationDegrees": 60,
+      "distanceReferencePx": 1.266685537993908
+    },
+    "3": {
+      "rotationDegrees": 85,
+      "distanceReferencePx": 0.5702899303287268
+    },
+    "2": {
+      "rotationDegrees": 110,
+      "distanceReferencePx": 1.763397790491581
+    }
+  },
+  "sha256": "5f939a106b03ea4177147629d1288638daf9635cc644be66b3a34a63afb37f68"
+}
