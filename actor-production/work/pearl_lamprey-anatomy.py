@@ -15,7 +15,9 @@ for i,(a,b) in enumerate(zip(path,path[1:])):
  if i in (2,3,4):
   q=(a+b)*.5-v*(rr+rs)*.48
   ball(q,(6,8,4),bind,glint);ring('Bright flank scale',q,(1,0,0),(0,1,0),7,9,1.7,bind,weed)
+tail=np.array(path[-1]);fib('Fine taper',[tail-[4,-2,0],tail,tail+[4,-3,2],tail+[6,-6,2]],[10.2,9,5,.25],B[-1],paint,16,4,.94,.05)
 c=np.array((112,227,-68));U=norm((.65,-.13,-.75));V=norm((.04,.986,-.15));ax=norm(np.cross(U,V))
+angles=np.arange(48)*math.tau/48;vs=[c+ax*(rr-40)*.45+rr*(.94*U*np.cos(t)+V*np.sin(t)) for rr in (18,30,40,53,61) for t in angles];section_geom(vs,[(k*48+j,k*48+(j+1)%48,(k+1)*48+(j+1)%48,(k+1)*48+j) for k in range(4) for j in range(48)],'mouth',weed)
 for rr in (19,30,40,53,61):
  ring('Concentric lip',c+ax*((rr-40)*.45),U,V,rr*.94,rr,3.2 if rr>35 else 2.3,'mouth',paint,45)
 for rad,N in ((31,24),(42,31),(54,35)):
@@ -31,3 +33,4 @@ for i in range(4):fib('Wet surface edge',[corners[i],corners[(i+1)%4]],[1.05,.78
 finish_meshes();tests=[(n,n,'water') for n in B+['mouth','pearl']]
 def inspect():
  d=independent(B[1:]+['mouth','pearl'],'water');b=rig.pose.bones['water'];b.location.y=.18;dd=np.linalg.norm(coords()-rest,axis=1);st=float(max(dd[gs=='pearl']));assert max(dd[gs=='water'])>.17 and st<1e-5;b.location.y=0;return evidence(dict(swimAndPearlControls=d,independentMembraneTravel=.18,pearldrift=st,inwardDenticles=90,openMembraneAperture=True))
+

@@ -88,7 +88,15 @@ def blend(a,c,t):
 def ember(n,path,m,k,width=1):
     pts=[spline(path,t) for t in np.linspace(0,1,35)]
     tube(n,pts,[max(.08,width*math.sin(math.pi*(i+.5)/35)**.68) for i in range(35)],m,k,7)
-if slug=='teth_varo':
+if r['family']=='veil_coast' and (w/(slug+'-tide.py')).is_file():
+    exec(compile((w/'convoy-model-parts.py').read_text(),'Organic fittings','exec'))
+    exec(compile((w/'tide-skin.py').read_text(),'Veil Coast skin','exec'))
+    exec(compile((w/(slug+'-tide.py')).read_text(),'Individual Veil Coast anatomy','exec'))
+elif r['family']=='kilnforged' and (w/(slug+'-foundry.py')).is_file():
+    exec(compile((w/'convoy-model-parts.py').read_text(),'Mesh fittings','exec'))
+    exec(compile((w/'kiln-armor.py').read_text(),'Kiln armor','exec'))
+    exec(compile((w/(slug+'-foundry.py')).read_text(),'Kilnforged anatomy','exec'))
+elif slug=='teth_varo':
     exec(compile((w/'convoy-model-parts.py').read_text(),'Solid fittings','exec'))
     exec(compile((w/'teth-legate.py').read_text(),'Teth Varo portrait','exec'))
 elif r['family']=='reed_coven' and (w/(slug+'-rushes.py')).is_file():
