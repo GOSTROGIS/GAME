@@ -1,5 +1,5 @@
 {
-  "revision": "b07b88cd2a5abb9a404a85a9d56b56019f303d17",
+  "revision": "501a1801ce118989fbec445c726ef7c03dab137d",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -9,9 +9,9 @@
       "webgl": true
     },
     "origins/bell_warden": {
-      "model": "work/bell-warden-rig-draft.glb",
-      "sha256": "706b15131c5ac20ef8bc6defdad89a493568d3f914a42d5ed634f78b85706ada",
-      "bytes": 6984868,
+      "model": "work/actor-drafts/origins/bell_warden/bell-warden-authored.glb",
+      "sha256": "60b570b2e5086821fe89f31423671025329e6c0f7d97ef23e211fee4325a1bbf",
+      "bytes": 3316580,
       "view": "render",
       "webgl": true
     },
@@ -970,11 +970,11 @@
       "webgl": false
     },
     "bestiary/orderless_pikeman": {
-      "model": "work/actor-drafts/bestiary/orderless_pikeman/textured.glb",
-      "sha256": "951b801b9b2b62331c11eba7aafb5c7c1985e1c74ea7a927d741ac8e857b4943",
-      "bytes": 3245044,
+      "model": "work/actor-drafts/bestiary/orderless_pikeman/orderless-pikeman-authored.glb",
+      "sha256": "07eb7d7ee05430cba0fbcac43a10e409461f547f37d6a6605916c0ce2ced01f5",
+      "bytes": 1642052,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "bestiary/wax_seal_archer": {
       "model": "work/actor-drafts/bestiary/wax_seal_archer/textured.glb",
