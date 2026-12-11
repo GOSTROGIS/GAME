@@ -1,0 +1,155 @@
+{
+  "isolatedControls": {
+    "hood": {
+      "travel": 0.048969559111913294,
+      "otherControlP90": 0.0,
+      "sampledVertices": 624
+    },
+    "bed.L.0": {
+      "travel": 0.07569391038384243,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.L.1": {
+      "travel": 0.08782787272681715,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.L.2": {
+      "travel": 0.09625674094027971,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.L.3": {
+      "travel": 0.11407212536202407,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.L.4": {
+      "travel": 0.12527269697477897,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.L.5": {
+      "travel": 0.12351518417866408,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.R.0": {
+      "travel": 0.07284574663334764,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.R.1": {
+      "travel": 0.08839165809183074,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.R.2": {
+      "travel": 0.09847714480539067,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.R.3": {
+      "travel": 0.11609551390457772,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.R.4": {
+      "travel": 0.12133140379043868,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.R.5": {
+      "travel": 0.12613957477424578,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.L.0": {
+      "travel": 0.13609599938204153,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.L.1": {
+      "travel": 0.1756182668516497,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.L.2": {
+      "travel": 0.21194493347011784,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.L.3": {
+      "travel": 0.24177016607753551,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.L.4": {
+      "travel": 0.25163854124237034,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.L.5": {
+      "travel": 0.2254541428018464,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.R.0": {
+      "travel": 0.14326024538964116,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.R.1": {
+      "travel": 0.18539661357665504,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.R.2": {
+      "travel": 0.22404093134891123,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.R.3": {
+      "travel": 0.2539163233442439,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.R.4": {
+      "travel": 0.25974444817176695,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "strut.R.5": {
+      "travel": 0.2381734949388987,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1314
+    },
+    "bed.L.0.pillow": {
+      "travel": 0.022944143911550852,
+      "otherControlP90": 0.0,
+      "sampledVertices": 112
+    },
+    "bed.L.4.pillow": {
+      "travel": 0.02568727264137444,
+      "otherControlP90": 0.0,
+      "sampledVertices": 112
+    },
+    "bed.R.0.pillow": {
+      "travel": 0.020081865748216708,
+      "otherControlP90": 0.0,
+      "sampledVertices": 112
+    },
+    "bed.R.4.pillow": {
+      "travel": 0.025968833839800125,
+      "otherControlP90": 0.0,
+      "sampledVertices": 112
+    }
+  },
+  "geometry": {
+    "distinctBeds": 12,
+    "pillows": 12,
+    "separateHinges": 12,
+    "hoodDepthToLining": 18.999998092651367
+  }
+}

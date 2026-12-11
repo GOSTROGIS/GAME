@@ -1,0 +1,97 @@
+{
+  "isolatedControls": {
+    "door": {
+      "travel": 0.07134001970768386,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.front.0.0": {
+      "travel": 0.03877793834433044,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.front.0.17": {
+      "travel": 0.02986072378997325,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.front.1.16": {
+      "travel": 0.043202305260989185,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.front.2.15": {
+      "travel": 0.05730705182047424,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.near.1.0": {
+      "travel": 0.04621388889797073,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.near.2.3": {
+      "travel": 0.04687418497894458,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.back.0.6": {
+      "travel": 0.030852751377274848,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.back.1.5": {
+      "travel": 0.04412882650509629,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.back.2.4": {
+      "travel": 0.05889792710308041,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.far.0.3": {
+      "travel": 0.030394104499439356,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.far.1.6": {
+      "travel": 0.03851040938815462,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "palm.far.2.9": {
+      "travel": 0.03806513878420396,
+      "otherControlP90": 0.0,
+      "sampledVertices": 124
+    },
+    "lamp.0": {
+      "travel": 0.03547043660966501,
+      "otherControlP90": 0.0,
+      "sampledVertices": 368
+    },
+    "lamp.3": {
+      "travel": 0.03547045122696923,
+      "otherControlP90": 0.0,
+      "sampledVertices": 368
+    },
+    "lamp.5": {
+      "travel": 0.03547046584432681,
+      "otherControlP90": 0.0,
+      "sampledVertices": 368
+    }
+  },
+  "geometry": {
+    "independentWrists": 204,
+    "independentFingerGroups": 204,
+    "inwardDoorRecess": [
+      35.64397254943847,
+      35.64386764526367,
+      35.64384231567382,
+      35.64384231567382,
+      35.64392189025879,
+      35.64392189025879
+    ],
+    "articulatedLanterns": 8
+  }
+}

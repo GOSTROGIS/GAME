@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "ee887fe8ba352ee814eda6523351aeda0265d7f244482b362582f0f9412954a4",
+  "model": "house-that-cares-authored.glb",
+  "sha256": "b607ee5eb15fea8ec5852e2a4302c15ce8e11ec430dedd3a732109bb36d003c2",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

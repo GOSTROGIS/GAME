@@ -1,0 +1,13 @@
+{
+  "joint": "bed.L.3",
+  "bones": 49,
+  "skinnedMeshes": 8,
+  "sampledVertices": 3515,
+  "movedVertices": 229,
+  "peakTravelInModelDiagonals": 0.022280736740753752,
+  "changedPixels": 3536,
+  "modelPixels": 78153,
+  "animationClips": 0,
+  "model": "matron-empty-beds-authored.glb",
+  "sha256": "9bdea63cc3d913037992bbbbd109c48e32b40145f42dfba0944e98ae73dd0197"
+}

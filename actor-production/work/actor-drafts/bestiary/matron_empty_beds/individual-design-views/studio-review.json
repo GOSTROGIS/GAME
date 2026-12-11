@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "53bba87b3c01b3f631e36afbd629f0b93c1f24483488eda26cf0d3fafa672a63",
+  "model": "matron-empty-beds-authored.glb",
+  "sha256": "9bdea63cc3d913037992bbbbd109c48e32b40145f42dfba0944e98ae73dd0197",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

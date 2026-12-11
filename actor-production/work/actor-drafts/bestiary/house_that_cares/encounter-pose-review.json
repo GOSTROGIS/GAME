@@ -1,0 +1,25 @@
+{
+  "sha256": "b607ee5eb15fea8ec5852e2a4302c15ce8e11ec430dedd3a732109bb36d003c2",
+  "independentHandsInFourPhases": 204,
+  "medianFingertipTravelRange": [
+    20.097880081781955,
+    43.4914208024498
+  ],
+  "stationaryHandsMaxMotion": 5.6401239596288736e-05,
+  "doorOpenSixSightlines": [
+    "Black inner ward",
+    "Black inner ward",
+    "Black inner ward",
+    "Black inner ward",
+    "Black inner ward",
+    "Black inner ward"
+  ],
+  "doorShutSixSightlines": [
+    "Blackened oak",
+    "Blackened oak",
+    "Blackened oak",
+    "Blackened oak",
+    "Blackened oak",
+    "Blackened oak"
+  ]
+}

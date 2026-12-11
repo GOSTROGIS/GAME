@@ -1,4 +1,4 @@
-O=np.array([310,337,-58.]);U=np.array([269,27,-31.]);V=np.array([-209,17,151.])
+O=np.array([310,337,-58.]);U=np.array([269,27,152.]);V=np.array([-209,17,292.])
 def P(u,v,h):return O+u*U+v*V+[0,-h,0]
 tim=(409,274,2.7,21);lim=(462,221,5.5,7);sl=(368,87,9,5);sk=(292,395,4.4,5.1)
 bone('house',P(.5,.5,-2),P(.5,.5,140))
@@ -10,15 +10,17 @@ for side,count in [('front',18),('near',14),('back',18),('far',14)]:
   for col in range(count):
    frac=(col+.46+.12*np.sin(col*2.6+row))/count;ins=.024+.072*row
    u,v={'front':(frac,ins),'near':(ins,frac),'back':(1-frac,1-ins),'far':(1-ins,1-frac)}[side]
-   wrist=P(u,v,-5-row*1.3);reach=(.5+.5*np.sin(col*1.76+row*.57))*16+23+row*6;wrist[0]+=2*np.sin(col*2.1+row)
+   wrist=P(u,v,-5-row*1.3);reach=(.5+.5*np.sin(col*1.76+row*.57))*21+36+row*7;wrist[0]+=2*np.sin(col*2.1+row)
    xdir=np.sin(col*2.2+row)*.67+(-.24 if side=='near' else .05);d=-.46 if side=='front' else .37 if side=='back' else -.13
    knuckle=wrist+[xdir*reach*.48,reach*.55,d*reach*.40];fingertip=knuckle+[xdir*reach*.32,reach*.53,d*reach*.63]
    key=f'palm.{side}.{row}.{col}';bone(key,wrist,knuckle,'house');finger=key.replace('palm','curl');bone(finger,knuckle,fingertip,key)
-   hands.append((key,finger,wrist,knuckle,fingertip,4.3+.53*np.sin(col*1.25+row),side))
+   hands.append((key,finger,wrist,knuckle,fingertip,(6.55 if row==0 else 4.75)+.85*np.sin(col*1.25+row),side))
 # Extra inner weight-bearing rows add hands under the middle of the building.
 for i in range(12):
  a=P(.25+(i%4)*.16,.26+(i//4)*.21,-8);b0=a+[3*np.sin(i),24,-1];c=b0+[3,21,-4];k='palm.inner.'+str(i);f0='curl.inner.'+str(i);bone(k,a,b0,'house');bone(f0,b0,c,k);hands.append((k,f0,a,b0,c,4.3,'inner'))
 lamps=[(111,248,79),(205,102,38),(271,272,-32),(514,112,-61),(552,295,-84),(607,403,-80),(86,383,95),(636,322,-66)]
+anchors=[P(.04,.86,129),P(.18,.65,244),P(0,.16,129),P(.72,0,215),P(.91,0,119),P(1,0,15),P(0,.95,42),P(1,.08,99)]
+lamps=[(x,y,anchor[2]-12) for (x,y,z),anchor in zip(lamps,anchors)]
 for i,(x,y,z) in enumerate(lamps):bone('lamp.'+str(i),(x,y-31,z),(x,y,z),'house')
 setup()
 def panel(front,v0,v1,h0,h1,m,patch=None):
@@ -74,12 +76,13 @@ for x in [.45,.65,.87]:
 # Weathered shingles laid on both the near and far pitches. Rows offset, with slight color and thickness variation.
 def slope(s,v,eave):
  u=eave+(.477-eave)*s;h=149+s*((324-39*v)-149);return P(u,v,h)
+slates=[mat('Rain-dark slate '+str(j),(.022+.005*j,.024+.0042*j,.023+.0035*j),.035,.83) for j in range(6)]
 for eave in [-.028,1.022]:
  for row in range(12):
   s0=row/12;s1=(row+1.11)/12;cuts=sorted(set([-.023,1.025]+[i/19+(.024 if row%2 else 0) for i in range(20) if -.023<i/19+(.024 if row%2 else 0)<1.025]))
   for i,(v0,v1) in enumerate(zip(cuts,cuts[1:])):
    offset=np.array([0,-.75-1.25*rng.random(),0]);points=[slope(s0,v0,eave)+offset,slope(s0,v1-.002,eave)+offset,slope(s1,v1-.002,eave),slope(s1,v0,eave)]
-   quad(points,'house',roof,None if eave<0 else sl);quad([points[0],points[1],points[1]+[0,1,0],points[0]+[0,1,0]],'house',grime)
+   quad(points,'house',roof if eave<0 else slates[(row*19+i*7+i//3)%6]);quad([points[0],points[1],points[1]+[0,1,0],points[0]+[0,1,0]],'house',grime)
  beam(slope(0,0,eave),slope(0,1,eave),3.8,3.8,'house',wood,tim)
 beam(slope(1,0,0),slope(1,1,0),3.7,3.7,'house',wood,tim)
 # The source's weatherboard dormer and its square masonry flue emerge from the roof.
@@ -89,14 +92,16 @@ for v in [.49,.58]:quad([P(.31,v,242),P(.38,v,242),P(.38,v,317),P(.31,v,317)],'h
 for h in [300,311,317]:
  for a0,b0 in [((.302,.48),(.386,.48)),((.386,.48),(.386,.59)),((.386,.59),(.302,.59)),((.302,.59),(.302,.48))]:
   beam(P(*a0,h),P(*b0,h),2.3,2.3,'house',wood,tim,4)
-for z in [14,29]:
+dormerDepth=P(.18,.55,255)[2]
+for z in [dormerDepth,dormerDepth+22]:
  pp=[(238,99,z),(251,64,z),(288,100,z),(283,133,z),(244,139,z)];add(pp,[(0,1,2,3,4)],'house',wood,tim)
 for i in range(8):
  t=i/8;t1=(i+1)/8
  for low,hi in [((231,106),(251,61)),((290,103),(251,61))]:
-  a0=np.array(low);b0=np.array(hi);p=a0*(1-t)+b0*t;q=a0*(1-t1)+b0*t1;quad([(*p,13),(*p,45),(*q,45),(*q,13)],'house',roof,sl)
+  a0=np.array(low);b0=np.array(hi);p=a0*(1-t)+b0*t;q=a0*(1-t1)+b0*t1;quad([(*p,dormerDepth-2),(*p,dormerDepth+26),(*q,dormerDepth+26),(*q,dormerDepth-2)],'house',roof,sl)
 # Folded linen crosses the beams and has a separate back surface and a torn hem.
-for x,y,wide,drop,d in [(445,49,53,92,-52),(525,146,67,68,-76),(203,169,52,69,42),(143,166,26,53,78)]:
+for x,y,wide,drop,anchor in [(445,49,53,92,P(.49,0,286)),(525,146,67,68,P(.83,0,185)),(203,169,52,69,P(0,.53,145)),(143,166,26,53,P(0,.80,126))]:
+ d=anchor[2]-9;beam(anchor,(x,y,d),2.15,2.0,'house',wood,tim);beam(anchor+[0,17,0],(x+wide*.29,y,d),1.46,1.3,'house',wood,tim)
  pts=[];fs=[];N=17;L=10
  for j,t in enumerate(np.linspace(0,1,L)):
   for k,s in enumerate(np.linspace(0,1,N)):
@@ -107,12 +112,23 @@ for x,y,wide,drop,d in [(445,49,53,92,-52),(525,146,67,68,-76),(203,169,52,69,42
  add(pts,fs,'house',cloth);beam((x-wide/2-4,y,d),(x+wide/2+5,y,d),2,2,'house',wood,tim)
 for i,(x,y,z) in enumerate(lamps):
  n='lamp.'+str(i);sg=-1 if i%2 else 1
- beam((x,y-24,z),(x,y-67,z),.72,.72,n,metal);beam((x,y-64,z),(x+sg*23,y-64,z+9),1.5,1.8,'house',wood,tim)
+ anchor=anchors[i];tip=np.array([x,y-56,z]);beam((x,y-7,z),tip,.76,.76,n,metal);beam(anchor,tip,2.15,1.65,'house',wood,tim);beam(anchor+[0,15,0],tip*.79+anchor*.21,1.27,1.17,'house',wood,tim)
  for t in [-1,1]:
   ell((x,y+t*9,z),(5.6,2.5,5.6),n,brass,N=8,L=4)
  ell((x,y,z),(2.65,6.4,2.65),n,light,N=8,L=5)
  for a0 in np.arange(4)*np.pi/2:
   px=x+4.2*np.cos(a0);pz=z+4.2*np.sin(a0);beam((px,y-9,pz),(px,y+9,pz),.55,.55,n,metal)
+# Shuttered upper rooms repeat on the rear walls; timber sill brackets have real depth.
+for face in ['back','far']:
+ for t0 in [.20,.48,.76]:
+  fn=(lambda q,h:P(q,1.014,h)) if face=='back' else (lambda q,h:P(1.012,q,h))
+  aa=t0-.052;bb=t0+.052
+  quad([fn(aa,38),fn(bb,38),fn(bb,103),fn(aa,103)],'house',grime)
+  for k in range(6):beam(fn(aa+(bb-aa)*(k+.5)/6,41),fn(aa+(bb-aa)*(k+.5)/6,96+4*np.sin(k/5*np.pi)),1.58,1.42,'house',wood,tim,4)
+  for h in [38,62,92]:beam(fn(aa,h),fn(bb,h),2.2,2.2,'house',wood,tim,4)
+for side in [0,1]:
+ for t in np.linspace(.08,.92,8):
+  a=P(side,t,134);q=P(side+(-.026 if side==0 else .026),t,151);beam(a,q,1.65,1.4,'house',wood,tim)
 for j,(key,fing,a,k,tip,r,side) in enumerate(hands):
  mids=a*.46+k*.54
  beam(a,mids,r*.73,r*.97,key,skinpaint,sk,9);beam(mids,k,r*.97,r*1.10,key,skinpaint,sk,9)
@@ -128,3 +144,5 @@ def inspect():
  pts=[P(u,0,h) for u in [.17,.20,.23] for h in [35,72]]
  depths=[first(p[0],p[1])*220/240-p[2] for p in pts];assert min(depths)>29,(depths,pts)
  return {'independentWrists':len(hands),'independentFingerGroups':len(hands),'inwardDoorRecess':depths,'articulatedLanterns':len(lamps)}
+
+

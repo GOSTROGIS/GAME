@@ -1,0 +1,13 @@
+{
+  "joint": "door",
+  "bones": 418,
+  "skinnedMeshes": 16,
+  "sampledVertices": 5574,
+  "movedVertices": 25,
+  "peakTravelInModelDiagonals": 0.022739259559537112,
+  "changedPixels": 861,
+  "modelPixels": 76789,
+  "animationClips": 0,
+  "model": "house-that-cares-authored.glb",
+  "sha256": "b607ee5eb15fea8ec5852e2a4302c15ce8e11ec430dedd3a732109bb36d003c2"
+}

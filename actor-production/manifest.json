@@ -15,8 +15,8 @@
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
   },
   "outputs/actor-production-gallery.html": {
-   "bytes": 1622023,
-   "sha256": "688feb413167c4a2339f98320e8c9a9099309d7d4d82035d123a60c0199a7586"
+   "bytes": 1621792,
+   "sha256": "a39230278337c2e196e7c062b04e17e4a192f33e2220db583c5bb9aae85866be"
   },
   "outputs/actor-reference-roster.csv": {
    "bytes": 35394,
@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 28291,
-   "sha256": "f703db479e26127c4de02fc0c291663c2676b087326aa1af509ac006fb98b423"
+   "bytes": 28552,
+   "sha256": "6b5f647a19f4a4e9483fd598e038f00e301d48d957cb94c9515ecd93a60c67cd"
   },
   "outputs/aisle-floater-pose.png": {
    "bytes": 129920,
@@ -155,8 +155,8 @@
    "sha256": "1d00edbe017f4832aeb2eb54ce8d4719d0c5924f494d877bfa4c2c75a74953ba"
   },
   "outputs/bestiary-outline-review.csv": {
-   "bytes": 23798,
-   "sha256": "d64f6c8cd02db114ec089d935390423798d84b6e49f214d232f936fcb4539f35"
+   "bytes": 23799,
+   "sha256": "21bf22dc82c7f0d2e228acf0b9227b60f9eba9b48dc36b7b8eefff0425a5b755"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -631,12 +631,16 @@
    "sha256": "4fdd87ff0aea185236550a187dc26875a11a2d8d9bac60c188c91d8f04cc71b7"
   },
   "outputs/house-that-cares-pose.png": {
-   "bytes": 181948,
-   "sha256": "b0f733fcb41db25c8cea8bff8309c7475a411d3310dfeed8067fc779c8a2ed9e"
+   "bytes": 154254,
+   "sha256": "d082e215544472554dfeeefb5bf4e215bb58f7188b73fda06e4597e0b272777e"
   },
   "outputs/house-that-cares-rebuild.jpg": {
-   "bytes": 87269,
-   "sha256": "00e218f56664cc0b255895dec1d3bc8ed48f07dac33b9579fd8f9d436527abfb"
+   "bytes": 88427,
+   "sha256": "d557a30bf21ec8ddc7eda796a7cdcffa044211d82b131f2243e210c5d7d9b59c"
+  },
+  "outputs/house-that-cares-studio-review.jpg": {
+   "bytes": 105348,
+   "sha256": "80a0844190bb2f028da8586f9bd9d2611feed77c3fba038bcc88627a6b9f778c"
   },
   "outputs/hush-monk-and-dust-novice.png": {
    "bytes": 119980,
@@ -745,6 +749,18 @@
   "outputs/marrow-factor-rebuild.jpg": {
    "bytes": 67946,
    "sha256": "53a59a7b59e4e1cd148c5b50a8123f5752913f66c868affbc384f0a8763dfa49"
+  },
+  "outputs/matron-empty-beds-pose.png": {
+   "bytes": 195110,
+   "sha256": "d56d00d29cf7ffa0ee11d6837bd4db0d62327e29de0e58201a56ada7e471432e"
+  },
+  "outputs/matron-empty-beds-rebuild.jpg": {
+   "bytes": 88030,
+   "sha256": "317f767e88a6918b213c98b756b18f1cca00e59169dfd13c83cc1f60710368a1"
+  },
+  "outputs/matron-empty-beds-studio-review.jpg": {
+   "bytes": 95282,
+   "sha256": "f41eabb39995d58c6ef08127b754127f0b314f6f0d13c51e9c5bb7eac724f20b"
   },
   "outputs/maw-behind-mercy-pose.png": {
    "bytes": 171576,
@@ -1171,8 +1187,8 @@
    "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
   },
   "outputs/studio-model-repair-log.csv": {
-   "bytes": 12794,
-   "sha256": "b0e3c49b97fa73fc8223d33107d85e655d5d0cd674714f233d445b169a03f980"
+   "bytes": 13068,
+   "sha256": "485455741902747658ddea8ac66bdb2eec9fd4b9bc0606563143d68610999492"
   },
   "outputs/subcanon_liora_seventh_apology-special-pose.png": {
    "bytes": 205222,
@@ -4998,29 +5014,41 @@
    "bytes": 372,
    "sha256": "4d7e05d3e967223063962c4db1f527a84dc07128e5df005086eba992f33249e4"
   },
+  "work/actor-drafts/bestiary/house_that_cares/anatomy-pose-review.json": {
+   "bytes": 2417,
+   "sha256": "5316c53716c7140d61e538b9e3cfafbfd73e2a0aef441419034e18482e871f45"
+  },
+  "work/actor-drafts/bestiary/house_that_cares/encounter-pose-review.json": {
+   "bytes": 619,
+   "sha256": "367a4c66d9c67e5147b5f7ec56399bd859dd3292728dbcbcfda37b1006e1d209"
+  },
+  "work/actor-drafts/bestiary/house_that_cares/house-that-cares-authored.glb": {
+   "bytes": 5962680,
+   "sha256": "b607ee5eb15fea8ec5852e2a4302c15ce8e11ec430dedd3a732109bb36d003c2"
+  },
   "work/actor-drafts/bestiary/house_that_cares/individual-design-views/combat.png": {
-   "bytes": 327809,
-   "sha256": "6dcac1a880eea3113759c00956ea2a111af18a9acf01adfffd544ca97f04810d"
+   "bytes": 318272,
+   "sha256": "b10ce402693772eba878157338ab00454b2e835fed01c096944d6cafa2bac1b0"
   },
   "work/actor-drafts/bestiary/house_that_cares/individual-design-views/front.png": {
-   "bytes": 307566,
-   "sha256": "f069d9022d11ce17d98c6919b3a61e407863d6907510fb2fd74c9bd03f362d22"
+   "bytes": 306856,
+   "sha256": "18a81f9e5fd5767fa3c4788844aa3c4374c4590ee8e3dca28700129cd8c2967b"
   },
   "work/actor-drafts/bestiary/house_that_cares/individual-design-views/rear.png": {
-   "bytes": 270493,
-   "sha256": "a211a176682b8bcf45f37871f1168fbb85012ec53489fabff7b7554108343880"
+   "bytes": 273425,
+   "sha256": "e417e7c312bfb65e36085ff84149c67d191f5c9ea14efa021dae6fa7f7da944c"
   },
   "work/actor-drafts/bestiary/house_that_cares/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "6129c7b1659749b93c08cf4c5beb980103bab9c1621fea9bd1e73d7768e10f93"
+   "bytes": 63,
+   "sha256": "c43914c5192063637549c70aba5d39ad032c57b2192f586a6c335b94a512d3d3"
   },
   "work/actor-drafts/bestiary/house_that_cares/individual-design-views/side.png": {
-   "bytes": 298282,
-   "sha256": "c0bed4c7f837477eb03adf9bc243f2810793d13738ba3d1222523bde7a4d8503"
+   "bytes": 320949,
+   "sha256": "87007c4046256a38293d87135829425483fd45cd988042ac22b82db834f7543f"
   },
   "work/actor-drafts/bestiary/house_that_cares/individual-design-views/studio-review.json": {
-   "bytes": 360,
-   "sha256": "cf55b3e8cbc3cda4c6c36bf251d2648889e798c841bc1502ca7f3526465c960f"
+   "bytes": 377,
+   "sha256": "d4afd59781ffc6d7f2d282d0abaafbf2a92a98fe1001c13da9a6bc074dcb8715"
   },
   "work/actor-drafts/bestiary/house_that_cares/mask-draft.png": {
    "bytes": 1638070,
@@ -5033,6 +5061,10 @@
   "work/actor-drafts/bestiary/house_that_cares/textured.glb": {
    "bytes": 7990788,
    "sha256": "ee887fe8ba352ee814eda6523351aeda0265d7f244482b362582f0f9412954a4"
+  },
+  "work/actor-drafts/bestiary/house_that_cares/webgl-pose-review.json": {
+   "bytes": 371,
+   "sha256": "ab9847266a3660fd530b19c0c720b04ce573a2fcb532bcf399b9ee997b47e763"
   },
   "work/actor-drafts/bestiary/hush_monk/cord-articulation-review.json": {
    "bytes": 237,
@@ -6030,33 +6062,45 @@
    "bytes": 4350640,
    "sha256": "aaaed430218be65e3f827bd57e59018b4e7bba437193399c426557b913f6e82c"
   },
+  "work/actor-drafts/bestiary/matron_empty_beds/anatomy-pose-review.json": {
+   "bytes": 3871,
+   "sha256": "be32442a5b53f86a54f2d03b332c2c7ef3f0b4a73036be5529f701c36595e103"
+  },
+  "work/actor-drafts/bestiary/matron_empty_beds/encounter-pose-review.json": {
+   "bytes": 244,
+   "sha256": "98e9dcc881176c1270a75daaadfdfc5a47079130c56c2a24c7c2eb9016bf6264"
+  },
   "work/actor-drafts/bestiary/matron_empty_beds/individual-design-views/combat.png": {
-   "bytes": 311017,
-   "sha256": "4fed8ac6a2cb25d3585c12a09ed83b4c13732228eef3a8290552d9593a0cf0f3"
+   "bytes": 318213,
+   "sha256": "b30ca21cbcd663583d315b772fa205ae8ceb1f54e9225e4ee689767a9e791448"
   },
   "work/actor-drafts/bestiary/matron_empty_beds/individual-design-views/front.png": {
-   "bytes": 290242,
-   "sha256": "e5c4f75d93eea43def16556721786ff792ee2ceb5d5f5fd10afa5728152744f0"
+   "bytes": 287035,
+   "sha256": "26622817eff3c4b4059e39ecdd71f90cab2b8f9bc49ec94b4028b52abd8eb300"
   },
   "work/actor-drafts/bestiary/matron_empty_beds/individual-design-views/rear.png": {
-   "bytes": 237992,
-   "sha256": "840a27d069f6145c2836a591496e22d487b19ed90388b2b9d7d144a83a104562"
+   "bytes": 287541,
+   "sha256": "2b44ad64c70895c4f7e5e0b209a387811b72f4448978f7257d2b48453fa864fd"
   },
   "work/actor-drafts/bestiary/matron_empty_beds/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "f4d9c5c4d670e376ba5663560991e015e1b4064160ac4c6cd75f63c3e641d99c"
+   "bytes": 64,
+   "sha256": "03c289a36fcebc728134177f03cc8fde8d44ba15e54b3467d90a24ca6388366b"
   },
   "work/actor-drafts/bestiary/matron_empty_beds/individual-design-views/side.png": {
-   "bytes": 246320,
-   "sha256": "d6324a4de4decf7e60e60c5cfa562cac1d2fbf6b3b857c7a58aca02058d42489"
+   "bytes": 256540,
+   "sha256": "a0386bbaf342219f3586aa0d2a595f8888351fe863d350e1ef5b2c887fb62872"
   },
   "work/actor-drafts/bestiary/matron_empty_beds/individual-design-views/studio-review.json": {
-   "bytes": 360,
-   "sha256": "cbcb48784fa38628a2d1cb95f24735e0a4f63b3dae96e8aef95636e46821f886"
+   "bytes": 378,
+   "sha256": "e2e368413624b731a1dbb8fba9eb36f85233095c0a9051ed62831cd2554db550"
   },
   "work/actor-drafts/bestiary/matron_empty_beds/mask-draft.png": {
    "bytes": 2109856,
    "sha256": "fd05e93318906d5f3c231bc62d74c827fbab4a80a9323467d53451d2f23f96a7"
+  },
+  "work/actor-drafts/bestiary/matron_empty_beds/matron-empty-beds-authored.glb": {
+   "bytes": 3620676,
+   "sha256": "9bdea63cc3d913037992bbbbd109c48e32b40145f42dfba0944e98ae73dd0197"
   },
   "work/actor-drafts/bestiary/matron_empty_beds/mesh.glb": {
    "bytes": 939512,
@@ -6065,6 +6109,10 @@
   "work/actor-drafts/bestiary/matron_empty_beds/textured.glb": {
    "bytes": 4133468,
    "sha256": "53bba87b3c01b3f631e36afbd629f0b93c1f24483488eda26cf0d3fafa672a63"
+  },
+  "work/actor-drafts/bestiary/matron_empty_beds/webgl-pose-review.json": {
+   "bytes": 375,
+   "sha256": "a45eb47a0dbaac18061105725f55e8e2fde682af4386265c14e71eebea6087c1"
   },
   "work/actor-drafts/bestiary/memory_carillonneur/individual-design-views/combat.png": {
    "bytes": 250684,
@@ -21438,6 +21486,10 @@
    "bytes": 7985,
    "sha256": "f47067ec83c3b21e2d350283028e971178856e0c002f5f5e3efaa3ec778211c9"
   },
+  "work/build-ward-garments.py": {
+   "bytes": 3900,
+   "sha256": "b268f26986f589c7c9cc7af2db9ecb32e04efb6551b41e6a2d433e10dfb90f3e"
+  },
   "work/build-widow.py": {
    "bytes": 8537,
    "sha256": "71598a1ae46430852a274ba19473aa5d166c409618b1d797ffc2eb5b564f804f"
@@ -21562,6 +21614,10 @@
    "bytes": 2487,
    "sha256": "ab0496ef89b3ee4fdfdeb8c2d851dbb07f83d473f1d195e16dbb8379ace2b131"
   },
+  "work/compare-ward-all-angles.py": {
+   "bytes": 809,
+   "sha256": "6bc252f40c3e1891619def8b2ac15a66286b9fd533bdf3cc17f9b269ab48543b"
+  },
   "work/culvert_bishop-anatomy.py": {
    "bytes": 5238,
    "sha256": "ec272449250e9ef4bca94f2cc2e80091e6f59463bdb48a5652e7cb1d155330d3"
@@ -21663,8 +21719,8 @@
    "sha256": "ea9704c7b1a4bb70bb952c1b6782f075824c6106e8ccce9204f783d26365f294"
   },
   "work/house_that_cares-ward.py": {
-   "bytes": 8797,
-   "sha256": "e905119023c38d70d6c0cec178aab2b253fe5a820a374550db8589280bc1aaf8"
+   "bytes": 10155,
+   "sha256": "1b5e3cdb5e2eeb0ac345d98c2b73839d03e953b6d245b3ca74f31ace3f9a00ac"
   },
   "work/hymn-eel-geometry.py": {
    "bytes": 1897,
@@ -21689,6 +21745,10 @@
   "work/marrow_factor-anatomy.py": {
    "bytes": 4097,
    "sha256": "332571335db8e1a12e80642d2188bffd51c370eaf806855a4b91e61938be0398"
+  },
+  "work/matron_empty_beds-ward.py": {
+   "bytes": 7501,
+   "sha256": "c1d1a5ad8e8f58bc262eaa10409f3aa9f9a05bc61cb96278e2283f7dd76f79e5"
   },
   "work/maw-model.py": {
    "bytes": 4768,
@@ -22054,6 +22114,10 @@
    "bytes": 882,
    "sha256": "b56dbb7aa957c27c739fb65195ee6e897cbc520d09d70dccaaac7e653eb6d451"
   },
+  "work/run-ward-garments.ps1": {
+   "bytes": 883,
+   "sha256": "3d35d999d45d787fa095802ead0858976704a7d113554aa3327ebca7b56c80cc"
+  },
   "work/run-widow.ps1": {
    "bytes": 914,
    "sha256": "c2093790a02887526bbe5b46d50cc9e4641430df4be868da7324dcc6754fbb08"
@@ -22246,6 +22310,10 @@
    "bytes": 2264,
    "sha256": "1d0551c5748ad3bf5769f6633f2ab3aa0573105d1f7610905adcdedbaf298b49"
   },
+  "work/test-ward-encounters.py": {
+   "bytes": 3132,
+   "sha256": "2cf319f457b859ee8ef38b5b40cac5567ac5cc358fdabf1ac58b8552c741a67d"
+  },
   "work/test-widow-mirror-exchange.py": {
    "bytes": 2345,
    "sha256": "13bfbea3504e13019814cf910e7b9792f3ec108437b545f898863e2c7545f9d9"
@@ -22345,6 +22413,10 @@
   "work/vespera-model.py": {
    "bytes": 6712,
    "sha256": "0d335f824060ed41a74064fc073aeb15484bf8b108cdaf789f4303be6df734ed"
+  },
+  "work/ward-garment-tools.py": {
+   "bytes": 3394,
+   "sha256": "273e8a1ae1ab5b55bc91d53e7a93984a553a0aaa35699b24831b2b3cc5163a27"
   },
   "work/ward-prop-base.py": {
    "bytes": 6337,
