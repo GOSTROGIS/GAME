@@ -28,7 +28,7 @@
   },
   "outputs/actor-webgl-joint-checks.csv": {
    "bytes": 15774,
-   "sha256": "629f59b900933f37dd450f200d5297d801cf350a203944d1fbe57f0a1f7f2f9a"
+   "sha256": "880bde71c428feb59404be6b8794e6f182a851b530b3ea201c9ddaf1b6bc0bd2"
   },
   "outputs/anchored-quarantine-movement.png": {
    "bytes": 250873,
@@ -248,7 +248,7 @@
   },
   "outputs/full-roster-webgl.csv": {
    "bytes": 34471,
-   "sha256": "d76423c9ee43e8bae991c9ac7f6496fac2ea473caafa27a43c5b66caf149df3f"
+   "sha256": "74f6f658a08e2db9f76fa2091d7ef8cd8254bb0cf172fa0539d10315390771e3"
   },
   "outputs/gloamfarer-deformation-review.json": {
    "bytes": 670,
@@ -388,7 +388,7 @@
   },
   "outputs/public-model-download-check.csv": {
    "bytes": 22521,
-   "sha256": "e564ec50cfb8d6dc7e4b6bd241769d2c11820774e33206cdc2ac56ec1607e5ce"
+   "sha256": "bbae3692ae2f6ae8b485582b8bd589b0372fe0b9752065f46c74039e7197cfb0"
   },
   "outputs/rebuilt-creature-comparisons.jpg": {
    "bytes": 182017,
@@ -441,6 +441,10 @@
   "outputs/sleeve-crawler-pose.png": {
    "bytes": 108989,
    "sha256": "13c26cb395c6a213421e925fbcc403aafca04aa866d9f7992cebd50967d2f312"
+  },
+  "outputs/sleeve-crawler-profile.png": {
+   "bytes": 248005,
+   "sha256": "25e0970fa00b12e1b7343c4b0d3a0789cb23f81c2452edc2df29487557507110"
   },
   "outputs/sleeve-crawler-rig.glb": {
    "bytes": 5117196,
