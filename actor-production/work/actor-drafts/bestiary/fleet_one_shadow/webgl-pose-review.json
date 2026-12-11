@@ -1,0 +1,13 @@
+{
+  "joint": "keel.R",
+  "bones": 27,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3259,
+  "movedVertices": 510,
+  "peakTravelInModelDiagonals": 0.09619594704156469,
+  "changedPixels": 12646,
+  "modelPixels": 53714,
+  "animationClips": 0,
+  "model": "fleet-one-shadow-authored.glb",
+  "sha256": "448540b6802578bea871a40b1f64447ae31ee1602edfa17ef84fbbe7928e59c7"
+}

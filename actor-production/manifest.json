@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 18750,
-   "sha256": "6699c621d1e1baf9b4c7fc8918a2c10216aba581430917feba3f8f75111c43ae"
+   "bytes": 18880,
+   "sha256": "b5f0dc9d663f8ba2928ff269e687b0ca570506fec8e5cea09c3cc954a3995b5f"
   },
   "outputs/anchored-quarantine-movement.png": {
    "bytes": 250873,
@@ -362,13 +362,21 @@
    "bytes": 2843724,
    "sha256": "e88bf1065fdf051cadb9783d1bdb08e1a8a8c8cb6f8883d182c2205ccc7e4cd4"
   },
+  "outputs/fleet-one-shadow-keel-pose.png": {
+   "bytes": 156728,
+   "sha256": "513343ae58fb3c79b424693af12431c6c9d7f5e98a57c60376c0e472642d96b1"
+  },
+  "outputs/fleet-one-shadow-rebuild.jpg": {
+   "bytes": 77171,
+   "sha256": "7f6c2bc5ca49728f40cfb42df6d83e6b090059216f8b0389d282fc94978a68ca"
+  },
   "outputs/fleet-studio-review.jpg": {
    "bytes": 14254,
    "sha256": "10e3f557dd05e26d2171fcc6f8a7136af3907b53906d4b38798dae3f9edaf3e4"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34488,
-   "sha256": "8d8a8253f3d7987804fa4c3d7dbed01fd3de091b40e0fb149c69c6e6528fcd57"
+   "bytes": 34498,
+   "sha256": "e9db9b493326ed147ae99129689afcb5c8015050e28c25ef97c794d92d8a0c68"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -567,8 +575,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 22754,
-   "sha256": "7f4cc8dafa700fafd5ebaa25548cb4385350c6bed087c6c4cdb93adaf4c694ea"
+   "bytes": 22850,
+   "sha256": "bc9e0c6a9104f782c8b122a45588c5e2246ddb740fb5f310c3667d453b8a4e22"
   },
   "outputs/rebuilt-creature-comparisons.jpg": {
    "bytes": 182017,
@@ -699,8 +707,8 @@
    "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
   },
   "outputs/studio-model-repair-log.csv": {
-   "bytes": 2421,
-   "sha256": "766b88cb2cc0b1c48995c987576288e31cd04c1414eda0359923ecfc8161f55f"
+   "bytes": 2818,
+   "sha256": "56a58073fb202ff5f080415af2b20c381579fbb611174ee1beab01b05a30f0ec"
   },
   "outputs/tally-corpse-pose.png": {
    "bytes": 119530,
@@ -3642,29 +3650,37 @@
    "bytes": 374,
    "sha256": "1545c5c264fbd100542b407ebd4d814f9273fa426231150d1e6f70af2a514ee3"
   },
+  "work/actor-drafts/bestiary/fleet_one_shadow/fleet-one-shadow-authored.glb": {
+   "bytes": 6641856,
+   "sha256": "448540b6802578bea871a40b1f64447ae31ee1602edfa17ef84fbbe7928e59c7"
+  },
+  "work/actor-drafts/bestiary/fleet_one_shadow/fleet-pose-review.json": {
+   "bytes": 3718,
+   "sha256": "8264b3ae112075db11ba35eeec3f8e3dd4faa6bc4871de6a203ff5cf8fca693f"
+  },
   "work/actor-drafts/bestiary/fleet_one_shadow/individual-design-views/combat.png": {
-   "bytes": 296733,
-   "sha256": "9bb17d5bc40ba4a7bc11e97d2531d970cfdcf98cede8f62c9bcd3f1f5bc20fd4"
+   "bytes": 295786,
+   "sha256": "53b805191369a217341c083f5ac2f6fd92b4f3211f10f47d5c48fbb667c5113a"
   },
   "work/actor-drafts/bestiary/fleet_one_shadow/individual-design-views/front.png": {
-   "bytes": 274492,
-   "sha256": "c6532b851845b80bb6e612f75d11c16de05e957a50fd3781612e68b961805727"
+   "bytes": 274628,
+   "sha256": "bee0771b6e96855d53f96d41184e2dd88d8e034e8ec8cf8b680f965de1522ef1"
   },
   "work/actor-drafts/bestiary/fleet_one_shadow/individual-design-views/rear.png": {
-   "bytes": 233100,
-   "sha256": "f6d1d020f67211684f61840b9eb68e5ba119edade136fc860e5db3dbd57c9737"
+   "bytes": 272891,
+   "sha256": "68ba9356c4cf673e03f095693b437384e72e8f515cdb66b17a2b2b58ae6a5e77"
   },
   "work/actor-drafts/bestiary/fleet_one_shadow/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "2b91a37bac952c6e67bbfb036a43b9e3408183d33064a5752d8054784bbf3d98"
+   "bytes": 63,
+   "sha256": "3f74745eee58f3e3659e2e4b9a94b867098858a10e879dde8a216dbe834c64d0"
   },
   "work/actor-drafts/bestiary/fleet_one_shadow/individual-design-views/side.png": {
-   "bytes": 242389,
-   "sha256": "2bd4fb0e0cef7157f042b7a672ad013173f778683ca3841f35cecf3bd1112ec1"
+   "bytes": 240817,
+   "sha256": "55213a27dae062a4ef29fb1fa6e64ca460dc586b86bc6c0e5995bf25fd6599bb"
   },
   "work/actor-drafts/bestiary/fleet_one_shadow/individual-design-views/studio-review.json": {
-   "bytes": 360,
-   "sha256": "a0e5d993ff2e61036d2fef7e68a0121102c609dfbd3f28aaeb2816118faaeb43"
+   "bytes": 377,
+   "sha256": "0190191a8c27c5c192a232460ce9bbe25e8ea2c134635f9feeaa3435c1fc46db"
   },
   "work/actor-drafts/bestiary/fleet_one_shadow/mask-draft.png": {
    "bytes": 1543857,
@@ -3677,6 +3693,10 @@
   "work/actor-drafts/bestiary/fleet_one_shadow/textured.glb": {
    "bytes": 4175768,
    "sha256": "209ecc7ff74075b40785822563b4ada47559ee477b1120d75a926705a30b11db"
+  },
+  "work/actor-drafts/bestiary/fleet_one_shadow/webgl-pose-review.json": {
+   "bytes": 373,
+   "sha256": "256a5065366cd0cb6aebb1a2e02aba4dc73d5bd6ede63bc9de379c4db53db6bc"
   },
   "work/actor-drafts/bestiary/flint_pelt/individual-design-views/combat.png": {
    "bytes": 271205,
@@ -19338,6 +19358,10 @@
    "bytes": 8995,
    "sha256": "d9812f29cebe95bdedf9add7e9e02d1c76a7c1aff4586ef6eac51c76b4b4ac61"
   },
+  "work/build-fleet.py": {
+   "bytes": 11556,
+   "sha256": "82ec3efb3534ede0e544505ee7f3f153c805968d2410ac42bcae74681eb25528"
+  },
   "work/build-gutter.py": {
    "bytes": 8042,
    "sha256": "576b0e12a13db11f3b2ae8e765c3ae78d75690befa4cf2c7c929b1135eb8a47a"
@@ -19685,6 +19709,10 @@
   "work/shape-choirmaster.py": {
    "bytes": 3696,
    "sha256": "d3f3fad9aee690e7aacc5f0ccb9d43f60f2c43035df2b7e82a1c7021b21d0298"
+  },
+  "work/shape-fleet.py": {
+   "bytes": 1918,
+   "sha256": "fa47b3405171834cd1223400eb8d0a6817842475d4e7d977a2b9d24b09ea5630"
   },
   "work/shape-gutter.py": {
    "bytes": 1489,

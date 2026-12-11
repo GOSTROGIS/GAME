@@ -1,0 +1,139 @@
+{
+  "controls": {
+    "keel.L": {
+      "travel": 0.24145955621282228,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 8711
+    },
+    "keel.R": {
+      "travel": 0.24273992059169028,
+      "stationaryControlP98": 5.301899825195154e-06,
+      "testedVertices": 7634
+    },
+    "spar.L": {
+      "travel": 0.13940488394745706,
+      "stationaryControlP98": 7.106319258003292e-08,
+      "testedVertices": 4647
+    },
+    "spar.R": {
+      "travel": 0.13546927684865182,
+      "stationaryControlP98": 4.5166426579450374e-08,
+      "testedVertices": 4771
+    },
+    "deck.L": {
+      "travel": 0.10793313846224915,
+      "stationaryControlP98": 7.106319258003292e-08,
+      "testedVertices": 3381
+    },
+    "deck.R": {
+      "travel": 0.09766105944377648,
+      "stationaryControlP98": 4.5166426579450374e-08,
+      "testedVertices": 2812
+    },
+    "gallery.L": {
+      "travel": 0.08043914655625603,
+      "stationaryControlP98": 7.106319258003292e-08,
+      "testedVertices": 3238
+    },
+    "gallery.R": {
+      "travel": 0.06764599939853701,
+      "stationaryControlP98": 4.5166426579450374e-08,
+      "testedVertices": 2790
+    },
+    "yard.L": {
+      "travel": 0.07717820134732627,
+      "stationaryControlP98": 7.106319258003292e-08,
+      "testedVertices": 2943
+    },
+    "yard.R": {
+      "travel": 0.08416831791639016,
+      "stationaryControlP98": 4.5166426579450374e-08,
+      "testedVertices": 2591
+    },
+    "eye": {
+      "travel": 0.04521227687518623,
+      "stationaryControlP98": 4.5166426579450374e-08,
+      "testedVertices": 4968
+    },
+    "sounding.1": {
+      "travel": 0.011370924130932181,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.2": {
+      "travel": 0.011382102242381658,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.3": {
+      "travel": 0.016921865421859573,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.4": {
+      "travel": 0.015087836798268466,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.5": {
+      "travel": 0.013314575580325923,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.6": {
+      "travel": 0.011538416549640816,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.7": {
+      "travel": 0.011418042166048295,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.8": {
+      "travel": 0.013186831646580402,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.9": {
+      "travel": 0.011538088855633536,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.10": {
+      "travel": 0.017261326396094626,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.11": {
+      "travel": 0.015164037012459802,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.12": {
+      "travel": 0.019149484263819506,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.13": {
+      "travel": 0.011420197315250558,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.14": {
+      "travel": 0.011547617754107349,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    },
+    "sounding.15": {
+      "travel": 0.007643387563522278,
+      "stationaryControlP98": 0.0,
+      "testedVertices": 870
+    }
+  },
+  "raysThroughOpenings": {
+    "eye": 3,
+    "port": 2,
+    "starboard": 3
+  }
+}
