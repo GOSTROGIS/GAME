@@ -1,5 +1,5 @@
 {
-  "revision": "db75038bbe66656cb166758dfc034606add7f7bb",
+  "revision": "a5843bbf718909e3d1ffc5d54533933f9daacc8e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -2807,14 +2807,14 @@
       }
     },
     "bestiary/wax_nurse": {
-      "model": "work/actor-drafts/bestiary/wax_nurse/textured.glb",
-      "sha256": "d67832fca9451d089155a0514c2825750615935af30a7cc57a874be0aa8ddc5f",
-      "bytes": 4366248,
+      "model": "work/actor-drafts/bestiary/wax_nurse/wax-nurse-authored.glb",
+      "sha256": "5469d93281e57973a0d6fdb447808d321ad7e410e0394cd6b7a2a1979dd70550",
+      "bytes": 2818148,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796962842,
+        "commit": "a5843bbf718909e3d1ffc5d54533933f9daacc8e"
       }
     },
     "bestiary/curtain_listener": {
@@ -2829,14 +2829,14 @@
       }
     },
     "bestiary/night_physician": {
-      "model": "work/actor-drafts/bestiary/night_physician/textured.glb",
-      "sha256": "f3851354c2293fde6e0822e6c68d8bd8b4f24fcb19b9e0447ab6752c642edc8d",
-      "bytes": 4639476,
+      "model": "work/actor-drafts/bestiary/night_physician/night-physician-authored.glb",
+      "sha256": "95d6d12ac9510725a559836a385263c5626bbb2cd9eca17e4bf06c83753657ea",
+      "bytes": 2810556,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796962842,
+        "commit": "a5843bbf718909e3d1ffc5d54533933f9daacc8e"
       }
     },
     "bestiary/matron_empty_beds": {
