@@ -1,0 +1,15 @@
+{
+  "sha256": "c77003d890201310df6e6501a78b4279c6d1c8dbb67b230d82e5e7da99082dcd",
+  "independentEyeLidTravel": [
+    0.009000182152633252,
+    0.009000301361195003
+  ],
+  "capCompressionTravel": 0.16360047387593696,
+  "plantedFootMotion": 0.0,
+  "wholeBodyHopOffset": [
+    0.0,
+    -0.12,
+    0.18
+  ],
+  "maxHopError": 2.650282845238558e-07
+}

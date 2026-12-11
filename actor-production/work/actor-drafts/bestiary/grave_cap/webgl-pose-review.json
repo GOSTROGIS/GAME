@@ -1,0 +1,13 @@
+{
+  "joint": "root.1.1",
+  "bones": 16,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2226,
+  "movedVertices": 181,
+  "peakTravelInModelDiagonals": 0.05725425165350018,
+  "changedPixels": 7303,
+  "modelPixels": 54885,
+  "animationClips": 0,
+  "model": "grave-cap-authored.glb",
+  "sha256": "c77003d890201310df6e6501a78b4279c6d1c8dbb67b230d82e5e7da99082dcd"
+}

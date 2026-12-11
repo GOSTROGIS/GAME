@@ -1,0 +1,77 @@
+{
+  "stalk": {
+    "travel": 0.0850073781038823,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2764
+  },
+  "pileus": {
+    "travel": 0.07702347445901433,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 11444
+  },
+  "veil": {
+    "travel": 0.0750096972853474,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3980
+  },
+  "lid.left": {
+    "travel": 0.009781948707619916,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 27
+  },
+  "lid.right": {
+    "travel": 0.007871804298006055,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 27
+  },
+  "root.0.0": {
+    "travel": 0.036361188638482145,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 703
+  },
+  "root.0.1": {
+    "travel": 0.09450935721145119,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1045
+  },
+  "root.0.2": {
+    "travel": 0.07232590276914858,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1272
+  },
+  "root.1.0": {
+    "travel": 0.0273305899962781,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 878
+  },
+  "root.1.1": {
+    "travel": 0.0870702552539464,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 871
+  },
+  "root.1.2": {
+    "travel": 0.08468676112422224,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1271
+  },
+  "root.2.0": {
+    "travel": 0.03690349545865108,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 607
+  },
+  "root.2.1": {
+    "travel": 0.04614274253146303,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 568
+  },
+  "root.2.2": {
+    "travel": 0.057917388204892575,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1972
+  },
+  "root.2.3": {
+    "travel": 0.0791103164749086,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1001
+  }
+}

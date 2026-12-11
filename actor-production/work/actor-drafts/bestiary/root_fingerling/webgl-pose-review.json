@@ -1,0 +1,13 @@
+{
+  "joint": "root.3.3",
+  "bones": 24,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3412,
+  "movedVertices": 59,
+  "peakTravelInModelDiagonals": 0.004101231220104983,
+  "changedPixels": 850,
+  "modelPixels": 70074,
+  "animationClips": 0,
+  "model": "root-fingerling-authored.glb",
+  "sha256": "dc452cea72384e3235c3d38d6fa58c17220d5dfaea7043812c41191af15c68a1"
+}
