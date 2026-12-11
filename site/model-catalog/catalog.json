@@ -1,5 +1,5 @@
 {
-  "revision": "35a69bff3c18517cca870a3a617fdc77f8dab588",
+  "revision": "8b7d377124f22610ab6595fa24594ca120a3972d",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -618,14 +618,14 @@
       }
     },
     "cast/wound_scribe_keth": {
-      "model": "work/actor-drafts/cast/wound_scribe_keth/textured.glb",
-      "sha256": "7093472f0626c3d1e468cb97b4cd7f8fd14167e1416105e3c7d709b2735a727c",
-      "bytes": 4041928,
+      "model": "work/actor-drafts/cast/wound_scribe_keth/wound-scribe-keth-authored.glb",
+      "sha256": "e9d58cb688acb54b6a710f099641d2f5b52079d4e387f3ad03c81cd4373132b8",
+      "bytes": 10261588,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796956375,
+        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
       }
     },
     "cast/maw_behind_mercy": {
@@ -673,14 +673,14 @@
       }
     },
     "cast/king_ash_without_country": {
-      "model": "work/actor-drafts/cast/king_ash_without_country/textured.glb",
-      "sha256": "e822596292cde5424ae37cac8007be80d1c1b3b0340d8b8bac661cebfd770de1",
-      "bytes": 3399308,
+      "model": "work/actor-drafts/cast/king_ash_without_country/king-ash-without-country-authored.glb",
+      "sha256": "0511cd4701e7d7262d7ff31224c09a620abe8096db3860cf96f824ba85aa70d8",
+      "bytes": 6471884,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796956375,
+        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
       }
     },
     "cast/nima_sorn_keeper_of_one_shadow": {
@@ -847,14 +847,14 @@
       }
     },
     "cast/kessa_pale_absence_clerk": {
-      "model": "work/actor-drafts/cast/kessa_pale_absence_clerk/textured.glb",
-      "sha256": "14fbe77fb21d3a1779c1f5d006736557b3fefb47453a1300b2a0aadd5438fd17",
-      "bytes": 3313000,
+      "model": "work/actor-drafts/cast/kessa_pale_absence_clerk/kessa-pale-absence-clerk-cast-rig.glb",
+      "sha256": "3c2c9320edae9a36ccfcdcef475b559f6a81f39310e08d56d0f32cda2022edcf",
+      "bytes": 5568668,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "timestamp": 1796956375,
+        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
       }
     },
     "cast/roen_fitch_dusk_gardener": {
@@ -2796,14 +2796,14 @@
       }
     },
     "bestiary/sheet_orderly": {
-      "model": "work/actor-drafts/bestiary/sheet_orderly/textured.glb",
-      "sha256": "ceff61502a5e5dc974e0a2040db8f777e75caa5c9ba5d11ef4e75c4fc354341c",
-      "bytes": 3631556,
+      "model": "work/actor-drafts/bestiary/sheet_orderly/sheet-orderly-authored.glb",
+      "sha256": "7ad20fb9d28bf49f6760b46df7d69f3215badcafaa2b9b0d78d07ea749b011d2",
+      "bytes": 4015628,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796956375,
+        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
       }
     },
     "bestiary/wax_nurse": {
@@ -2818,14 +2818,14 @@
       }
     },
     "bestiary/curtain_listener": {
-      "model": "work/actor-drafts/bestiary/curtain_listener/textured.glb",
-      "sha256": "bc530ddacde8b023eafe96c175dc2d7e3333ea30b5d4fe53df5853207fcf3256",
-      "bytes": 3924692,
+      "model": "work/actor-drafts/bestiary/curtain_listener/curtain-listener-authored.glb",
+      "sha256": "01afbf6225634d5b6801842b83451303a459dbef9173872b1f97712a6f2e3cd9",
+      "bytes": 4792608,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796956375,
+        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
       }
     },
     "bestiary/night_physician": {
