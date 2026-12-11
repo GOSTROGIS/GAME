@@ -1,0 +1,13 @@
+{
+  "joint": "wheel",
+  "bones": 23,
+  "skinnedMeshes": 7,
+  "sampledVertices": 4066,
+  "movedVertices": 1602,
+  "peakTravelInModelDiagonals": 0.08045778567325321,
+  "changedPixels": 8001,
+  "modelPixels": 58356,
+  "animationClips": 0,
+  "model": "quarantine-bosun-authored.glb",
+  "sha256": "4cf218fa12b09193254cfc2a9cec6ee1b2af98aa445a27cc1a536a4b85995e6c"
+}

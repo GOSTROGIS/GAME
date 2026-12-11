@@ -1,0 +1,57 @@
+{
+  "wheel": {
+    "travel": 0.0742609103638379,
+    "otherP95": 0.0,
+    "testedVertices": 7589
+  },
+  "hoop": {
+    "travel": 0.17416316784788455,
+    "otherP95": 2.6071067498317034e-08,
+    "testedVertices": 160
+  },
+  "gaff": {
+    "travel": 0.10734206676656449,
+    "otherP95": 2.6071067498317034e-08,
+    "testedVertices": 4593
+  },
+  "anchor": {
+    "travel": 0.04009054068375649,
+    "otherP95": 0.0,
+    "testedVertices": 160
+  },
+  "hand.L": {
+    "travel": 0.10713920380300848,
+    "otherP95": 0.0,
+    "testedVertices": 4593
+  },
+  "upper.L": {
+    "travel": 0.09106241061184907,
+    "otherP95": 0.0,
+    "testedVertices": 4593
+  },
+  "upper.R": {
+    "travel": 0.12458251529890067,
+    "otherP95": 3.546048557096103e-08,
+    "testedVertices": 220
+  },
+  "upper.lower": {
+    "travel": 0.08221444360325923,
+    "otherP95": 2.6071067498317034e-08,
+    "testedVertices": 136
+  },
+  "thigh.L": {
+    "travel": 0.16622197709800102,
+    "otherP95": 0.0,
+    "testedVertices": 599
+  },
+  "thigh.R": {
+    "travel": 0.13932455736634733,
+    "otherP95": 0.0,
+    "testedVertices": 455
+  },
+  "helmet": {
+    "travel": 0.0632572852934491,
+    "otherP95": 2.6071067498317034e-08,
+    "testedVertices": 2366
+  }
+}

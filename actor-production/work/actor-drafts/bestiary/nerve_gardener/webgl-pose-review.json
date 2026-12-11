@@ -1,0 +1,13 @@
+{
+  "joint": "palm.L",
+  "bones": 23,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2655,
+  "movedVertices": 571,
+  "peakTravelInModelDiagonals": 0.07491239605600561,
+  "changedPixels": 8865,
+  "modelPixels": 47763,
+  "animationClips": 0,
+  "model": "nerve-gardener-authored.glb",
+  "sha256": "4799159f808ecb2edbae462e2280ed2d2d6d3e6814b545b2a0daac46fbbc7d4f"
+}

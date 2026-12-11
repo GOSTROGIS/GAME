@@ -1,0 +1,134 @@
+{
+  "crown": {
+    "distal": "crown",
+    "movingDistance": 0.043161819191570513,
+    "stationary": "brush.R",
+    "medianDrift": 0.0
+  },
+  "chest": {
+    "distal": "crown",
+    "movingDistance": 0.0836191948174903,
+    "stationary": "brush.R",
+    "medianDrift": 0.0
+  },
+  "arm.L": {
+    "distal": "palm.L",
+    "movingDistance": 0.1402931091059999,
+    "stationary": "palm.R",
+    "medianDrift": 0.0
+  },
+  "forearm.L": {
+    "distal": "palm.L",
+    "movingDistance": 0.10146248208207152,
+    "stationary": "palm.R",
+    "medianDrift": 0.0
+  },
+  "palm.L": {
+    "distal": "palm.L",
+    "movingDistance": 0.06521295386704683,
+    "stationary": "palm.R",
+    "medianDrift": 0.0
+  },
+  "hip.L": {
+    "distal": "brush.L",
+    "movingDistance": 0.13680597373385323,
+    "stationary": "brush.R",
+    "medianDrift": 0.0
+  },
+  "brush.L": {
+    "distal": "brush.L",
+    "movingDistance": 0.08367631938985755,
+    "stationary": "brush.R",
+    "medianDrift": 0.0
+  },
+  "arm.R": {
+    "distal": "palm.R",
+    "movingDistance": 0.14266074072058932,
+    "stationary": "palm.L",
+    "medianDrift": 0.0
+  },
+  "forearm.R": {
+    "distal": "palm.R",
+    "movingDistance": 0.10486175684238892,
+    "stationary": "palm.L",
+    "medianDrift": 0.0
+  },
+  "palm.R": {
+    "distal": "palm.R",
+    "movingDistance": 0.0730027151562911,
+    "stationary": "palm.L",
+    "medianDrift": 0.0
+  },
+  "hip.R": {
+    "distal": "brush.R",
+    "movingDistance": 0.14297791982753102,
+    "stationary": "brush.L",
+    "medianDrift": 0.0
+  },
+  "brush.R": {
+    "distal": "brush.R",
+    "movingDistance": 0.09229749270609051,
+    "stationary": "brush.L",
+    "medianDrift": 0.0
+  },
+  "root.0": {
+    "distal": "tip.0",
+    "movingDistance": 0.2079237625252595,
+    "stationary": "tip.1",
+    "medianDrift": 0.0
+  },
+  "tip.0": {
+    "distal": "tip.0",
+    "movingDistance": 0.1030718181420215,
+    "stationary": "tip.1",
+    "medianDrift": 0.0
+  },
+  "root.1": {
+    "distal": "tip.1",
+    "movingDistance": 0.21622954978888542,
+    "stationary": "tip.2",
+    "medianDrift": 0.0
+  },
+  "tip.1": {
+    "distal": "tip.1",
+    "movingDistance": 0.0950966726080045,
+    "stationary": "tip.2",
+    "medianDrift": 0.0
+  },
+  "root.2": {
+    "distal": "tip.2",
+    "movingDistance": 0.11017419470884243,
+    "stationary": "tip.3",
+    "medianDrift": 0.0
+  },
+  "tip.2": {
+    "distal": "tip.2",
+    "movingDistance": 0.04439746973728128,
+    "stationary": "tip.3",
+    "medianDrift": 0.0
+  },
+  "root.3": {
+    "distal": "tip.3",
+    "movingDistance": 0.19597924181958007,
+    "stationary": "tip.4",
+    "medianDrift": 0.0
+  },
+  "tip.3": {
+    "distal": "tip.3",
+    "movingDistance": 0.12742653555821412,
+    "stationary": "tip.4",
+    "medianDrift": 0.0
+  },
+  "root.4": {
+    "distal": "tip.4",
+    "movingDistance": 0.19838549741361716,
+    "stationary": "tip.0",
+    "medianDrift": 2.898011066374499e-08
+  },
+  "tip.4": {
+    "distal": "tip.4",
+    "movingDistance": 0.12745336726883666,
+    "stationary": "tip.0",
+    "medianDrift": 2.898011066374499e-08
+  }
+}
