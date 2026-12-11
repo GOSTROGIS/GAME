@@ -1,5 +1,5 @@
 {
-  "revision": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb",
+  "revision": "4bf809d68aba95aa58561130cd230cd97e01056e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -2675,36 +2675,36 @@
       }
     },
     "bestiary/cracked_acolyte": {
-      "model": "work/actor-drafts/bestiary/cracked_acolyte/textured.glb",
-      "sha256": "237c31ed09b6d5a82c250a60adaf262dc9226bcd9278ae8f42cc31f2f1d21527",
-      "bytes": 3551080,
+      "model": "work/actor-drafts/bestiary/cracked_acolyte/cracked-acolyte-authored.glb",
+      "sha256": "c5669242fcc816b15804ffc01f5ec4f89e31d4ee0cf0a5abf187bdbed724af45",
+      "bytes": 4074244,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796958468,
+        "commit": "4bf809d68aba95aa58561130cd230cd97e01056e"
       }
     },
     "bestiary/echo_sutler": {
-      "model": "work/actor-drafts/bestiary/echo_sutler/textured.glb",
-      "sha256": "ea7ff148a54f214893c30a42976f87468bc1d91f1f6f86bf58750183750f3e64",
-      "bytes": 3207028,
+      "model": "work/actor-drafts/bestiary/echo_sutler/echo-sutler-authored.glb",
+      "sha256": "fd7ccb1b49f6ab795eed7e54afedc00d345cddde58881e0b2421f8423e371370",
+      "bytes": 5455592,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796958468,
+        "commit": "4bf809d68aba95aa58561130cd230cd97e01056e"
       }
     },
     "bestiary/vesper_engine": {
-      "model": "work/actor-drafts/bestiary/vesper_engine/textured.glb",
-      "sha256": "2d715fdd85cd92757735feeb78ceaf467e28aa3e47d5cc86f3bfc0704bb0a6a3",
-      "bytes": 3882376,
+      "model": "work/actor-drafts/bestiary/vesper_engine/vesper-engine-authored.glb",
+      "sha256": "1b6e63a098f2a72ab00856d5e4bb6f9e7d2797d8477c8172ba15224de665e251",
+      "bytes": 5344832,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796958468,
+        "commit": "4bf809d68aba95aa58561130cd230cd97e01056e"
       }
     },
     "bestiary/needle_pilgrim": {
