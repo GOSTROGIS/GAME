@@ -1,5 +1,5 @@
 {
-  "revision": "5b74e5624f208d0d6660700b7867312c26dc2469",
+  "revision": "2120090380e605a77a7cc91ebdf509e4356bce53",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -30,11 +30,11 @@
       "webgl": false
     },
     "origins/oathless_scion": {
-      "model": "work/actor-drafts/origins/oathless_scion/textured.glb",
-      "sha256": "679b61d54706f2ad0cc1ba710d3289c325a28caa64270953111c3184b846db2a",
-      "bytes": 2953284,
+      "model": "work/actor-drafts/origins/oathless_scion/oathless-scion-authored.glb",
+      "sha256": "eb703538c9f2a3cbed3d782991a70b1828b926ed217c4e491f26903f1ddd2f0a",
+      "bytes": 3487280,
       "view": "render",
-      "webgl": false
+      "webgl": true
     },
     "origins/cinder_mason": {
       "model": "work/actor-drafts/origins/cinder_mason/landmark-surface-rig.glb",
@@ -51,9 +51,9 @@
       "webgl": true
     },
     "origins/thorn_poacher": {
-      "model": "work/actor-drafts/origins/thorn_poacher/landmark-distal-torso-inset-rig.glb",
-      "sha256": "5fbd42447961f315b4386d347744e6abb42e98b15f18c9f26169f6211c5c0d3f",
-      "bytes": 4777372,
+      "model": "work/actor-drafts/origins/thorn_poacher/thorn-poacher-authored.glb",
+      "sha256": "344ac251fe327ace9fc9a08c9bce06c663f6431c26d4ad0f16b18c14c5f51b44",
+      "bytes": 4624556,
       "view": "render",
       "webgl": true
     },
@@ -128,9 +128,9 @@
       "webgl": false
     },
     "cast/bram_caul": {
-      "model": "work/actor-drafts/cast/bram_caul/landmark-distal-torso-inset-rig.glb",
-      "sha256": "7fc4e1d1f52465e2ea29be6fd5d0547219cd74a3790d1f2da024e968bfaebc0f",
-      "bytes": 4154236,
+      "model": "work/actor-drafts/cast/bram_caul/bram-caul-authored.glb",
+      "sha256": "8ae6b2214e03bf335df23310185696b868cd0234c415358822979b3b250bf39c",
+      "bytes": 3986052,
       "view": "render",
       "webgl": true
     },
