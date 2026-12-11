@@ -107,3 +107,13 @@ for(const beast of saintBeasts){
   if(![orderPage,keeper,family].every(page=>page.includes(beastPath))||![orderPage,creature].every(page=>page.includes(saintPath)))throw Error('Broken Order links for '+beast.id);
 }
 console.log('Verified 20 Order saints, 20 distinct beasts, and all keeper, faction and family links.');
+
+const paintings=JSON.parse(await readFile(resolve(root,'site/infirmary/procession-art.json'),'utf8'));
+const paintedIds=[...processionCast,...saintBeasts].map(actor=>actor.id);
+if(Object.keys(paintings).length!==paintedIds.length)throw Error('Unexpected number of Order paintings');
+for(const id of paintedIds){
+  const rec=paintings[id],path=resolve(root,'site/infirmary/procession',id+'.webp');
+  const sha=createHash('sha256').update(await readFile(path)).digest('hex');
+  if(sha!==rec?.sha256||!rec.prompt||!/^[a-f0-9]{64}$/.test(rec.sourceSha256)||Math.min(rec.width,rec.height)<400)throw Error('Invalid Order painting '+id);
+}
+console.log('Verified 37 original Order paintings against illustration records.');

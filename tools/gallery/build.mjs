@@ -98,7 +98,7 @@ for(const item of cast){
   const hasModel=!!modelCatalog.actors['cast/'+item.id];
   const yard=item.id==='vesper_cant'?'<p><a href="'+link('fight/?opponent=vesper-cant')+'">Challenge Vesper in the Sill Yard →</a></p>':'';
   const hidden=wardConnections(item,cast,{link,e,para})+para(item.secret||item.secrets?.join(' '))+para(item.contradiction)+para(item.fear)+list(item.questArcs?.map(x=>x.title));
-  await file(path+'index.html',shell(item.name,profile(item.name,item.role||item.epithet||faction,img,open+companion+yard+(hasModel?modelLink('cast/'+item.id):'')+detail('Character log',hidden),item.trustedId?'Character concept · The Last Infirmary':null,!hasModel?null:actorComparison('cast/'+item.id,item.name,img,item.emblem?'Field plate · from Blender study':candidate?'Expansion concept study':'Character concept')),'Characters',item.role||item.epithet||''));
+  await file(path+'index.html',shell(item.name,profile(item.name,item.role||item.epithet||faction,img,open+companion+yard+(hasModel?modelLink('cast/'+item.id):'')+detail('Character log',hidden),item.trustedId?'Character concept · The Last Infirmary':null,!hasModel?null:actorComparison('cast/'+item.id,item.name,img,item.emblem?'Saint concept painting':candidate?'Expansion concept study':'Character concept')),'Characters',item.role||item.epithet||''));
 }
 const familyCards=[];
 const familyImages=new Map();
@@ -138,7 +138,7 @@ for(const beast of saintBeasts){
   if(!family||!keeper||BESTIARY.some(b=>b.id===beast.id)||frontierFamilies.some(f=>f.forms.some(b=>b.id===beast.id)))throw Error('Invalid saint beast '+beast.id);
   const img=await image('site/infirmary/procession/'+beast.id+'.webp',true);
   const body=para(beast.story)+facts([['Ward office',beast.office]])+'<p>Keeper · <a href="'+link('characters/cast/'+keeper.id+'/')+'">'+e(keeper.name)+'</a></p><p>Family · <a href="'+link('bestiary/families/'+family.id+'/')+'">'+e(family.name)+'</a></p>'+modelLink(key);
-  await file(path+'index.html',shell(beast.name,profile(beast.name,'Saint beast · '+family.name,img,body,null,actorComparison(key,beast.name,img,'Field plate · from Blender study')),'Bestiary'));
+  await file(path+'index.html',shell(beast.name,profile(beast.name,'Saint beast · '+family.name,img,body,null,actorComparison(key,beast.name,img,'Beast concept painting')),'Bestiary'));
   creatureCards.push(card({name:beast.name,path,img,sub:beast.office+' · '+family.name,group:'Saint beast'}));
   saintModels.push({key,name:beast.name,family:family.id,familyName:family.name,profile:path,spoiler:false});
 }
