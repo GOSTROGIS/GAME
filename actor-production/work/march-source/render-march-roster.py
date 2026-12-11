@@ -1398,7 +1398,7 @@ def enemy_design(record,i):
                 block('Stacked stone armour',pos,(.219-.025*j,.187,.094),'slate' if stack else 'oak' if record['id'] in ('ash_ladle_golem','thirst_wicker') else 'iron')
             current_joint='Hand.'+str(side);hand=bones[current_joint][0]
             block('Block fist',hand,(.164,.16,.125),'slate' if stack else 'iron')
-        current_joint='Head' 
+        current_joint='Head'
         head=bones['Head'][1]
         if stack:
             for j in range(3):

@@ -1,12 +1,12 @@
 {
-  "sha256": "4dec46a3779cf82ab83717b8c4278db5cf7399090497735ef482559f2192bd85",
+  "sha256": "a7bb33646af6c0eb95ee25f0a0137265f95da4455a272c37b30b7d8d65e2c192",
   "joint": "Head",
-  "bones": 16,
-  "meshes": 7,
-  "sampledVertices": 3819,
-  "movedVertices": 1831,
-  "peakTravelInModelDiagonals": 0.06549377961734401,
-  "changedPixels": 2105,
-  "modelPixels": 10365,
+  "bones": 18,
+  "meshes": 48,
+  "sampledVertices": 8177,
+  "movedVertices": 2000,
+  "peakTravelInModelDiagonals": 0.13618100192994906,
+  "changedPixels": 9947,
+  "modelPixels": 14340,
   "animationClips": 0
 }

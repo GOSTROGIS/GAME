@@ -1,0 +1,19 @@
+{
+  "id": "cinder_snout",
+  "sha256": "754e0cd1ecd0484ec57f56681296404f759ffd26e38a86cee89991ecc7d0b05b",
+  "group": "enemies",
+  "size": [
+    627,
+    627
+  ],
+  "bounds": [
+    40,
+    0,
+    576,
+    559
+  ],
+  "foregroundFraction": 0.4906659137331512,
+  "pose2d": null,
+  "triangles": 70436,
+  "meshSha256": "c13ccea344b309cd458c9af7da43776f939bd61c39f64aaa62fdc47b12558de8"
+}
