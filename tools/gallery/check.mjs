@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { frontierFamilies } from './frontier-guide.mjs';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
@@ -52,6 +53,7 @@ for(const name of sheets){
 console.log('Decoded '+sheets.length+' linked four-view sheets');
 
 const visiblePairs = new Set();
+const creatureIllustrations = new Map();
 for (const match of modelPage.matchAll(/<article class="card model-card" data-model-card data-key="([^"]+)"[\s\S]*?<\/article>/g)) {
   const [card,key] = match;
   const pair = card.match(/<div class="actor-comparison">([\s\S]*?)<\/div>/)?.[0];
@@ -63,7 +65,20 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   if (!profileHtml.includes(pair)) throw Error('Gallery and profile art differ for '+key);
   const {info} = await sharp(resolve(out,front)).raw().toBuffer({resolveWithObject:true});
   if (info.width!==480 || info.height!==480) throw Error('Invalid front render for '+key);
+  if (key.startsWith('bestiary/')) {
+    const imagePath = resolve(out,sources[0].slice(base.length));
+    const pixels = await sharp(imagePath).removeAlpha().raw().toBuffer();
+    const digest = createHash('sha256').update(pixels).digest('hex');
+    if (creatureIllustrations.has(digest)) throw Error('Reused illustration for '+key+' and '+creatureIllustrations.get(digest));
+    creatureIllustrations.set(digest,key);
+  }
   visiblePairs.add(key);
 }
-if (visiblePairs.size!==manifest.models || visiblePairs.size<expected.origins+uniqueCast.size+BESTIARY.length) throw Error('Incomplete art comparisons');
+const expectedActors = [
+  ...ORIGINS.map(x=>'origins/'+x.id),
+  ...[...uniqueCast].map(id=>'cast/'+id),
+  ...[...BESTIARY,...frontierForms].map(x=>'bestiary/'+x.id)
+];
+if (visiblePairs.size!==manifest.models || visiblePairs.size!==expectedActors.length) throw Error('Incomplete art comparisons');
+for (const key of expectedActors) if (!visiblePairs.has(key)) throw Error('Missing concept and Blender render for '+key);
 console.log(visiblePairs.size+' matching concept/render pairs verified on gallery cards and profiles');

@@ -60,7 +60,7 @@ export async function buildFrontierGuide(context) {
         models.push({key,name:form.name,family:family.id,familyName:family.name,profile:path,spoiler:false});
       }
       const caption = comparison?'Pose-tested prototype':art?'Creature concept · 3D study in production':'Illustration in production';
-      const fieldNote = '<div class="field-note"><span>Field notes</span><p>'+e(form.description)+'</p></div>';
+      const fieldNote = '<div class="field-note"><span>Illustration in production</span></div>';
       await file(path+'index.html',shell(form.name,profile(form.name,form.description,art,information+(comparison?modelLink(key):''),caption,comparison||(!art?fieldNote:null)),'Bestiary',form.description));
       const item = card({name:form.name,path,img:art,sub:form.subcategory,group:'Frontier form',search:[form.name,family.name,form.subcategory,family.region].join(' ')});
       members.push(item);
