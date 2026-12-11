@@ -1,0 +1,41 @@
+{
+  "shaft.1": {
+    "travel": 0.11960097077903072,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 520
+  },
+  "shaft.2": {
+    "travel": 0.14655556763507618,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 494
+  },
+  "shaft.3": {
+    "travel": 0.19866181655511578,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1336
+  },
+  "vane.0": {
+    "travel": 0.10139329081722835,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1392
+  },
+  "vane.1": {
+    "travel": 0.12041187700604844,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1868
+  },
+  "vane.2": {
+    "travel": 0.0860219890746089,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1082
+  },
+  "vane.3": {
+    "travel": 0.08837248202276855,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1374
+  },
+  "geometry": {
+    "opposedEyeRays": 2,
+    "glassThicknessAtEye": 3.146
+  }
+}

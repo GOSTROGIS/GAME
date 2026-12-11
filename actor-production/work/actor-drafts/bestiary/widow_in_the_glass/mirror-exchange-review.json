@@ -1,0 +1,16 @@
+{
+  "sha256": "8330481b145d6ba11d9a9f476200439e74243e72717c2d6f4085e89b4bf0875b",
+  "exchange": {
+    "image.0": {
+      "destination": "image.4",
+      "centroidError": 1.117343875946098e-07,
+      "vertices": 8842
+    },
+    "image.4": {
+      "destination": "image.0",
+      "centroidError": 1.3176410704919835e-07,
+      "vertices": 4888
+    }
+  },
+  "maxOtherMirrorOrImageMotion": 0.0
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "leg.2.0",
+  "bones": 40,
+  "skinnedMeshes": 21,
+  "sampledVertices": 4188,
+  "movedVertices": 150,
+  "peakTravelInModelDiagonals": 0.05030885779770996,
+  "changedPixels": 572,
+  "modelPixels": 46600,
+  "animationClips": 0,
+  "model": "widow-in-the-glass-authored.glb",
+  "sha256": "8330481b145d6ba11d9a9f476200439e74243e72717c2d6f4085e89b4bf0875b"
+}

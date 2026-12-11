@@ -1,0 +1,13 @@
+{
+  "joint": "vane.1",
+  "bones": 8,
+  "skinnedMeshes": 5,
+  "sampledVertices": 3142,
+  "movedVertices": 674,
+  "peakTravelInModelDiagonals": 0.12153560789946916,
+  "changedPixels": 15374,
+  "modelPixels": 67164,
+  "animationClips": 0,
+  "model": "reflection-finch-authored.glb",
+  "sha256": "b8f52aaab7b0180a9eb36b07512b5588e93b72eb5b6d57ce0b871be51fe9c921"
+}

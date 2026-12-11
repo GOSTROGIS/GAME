@@ -1,0 +1,37 @@
+{
+  "sha256": "a45b5cdf85d3014d90958bf721a49cca8873922814a7667283d27bc061eaabaf",
+  "diagonalGait": [
+    {
+      "raisedDiagonal": [
+        0,
+        3
+      ],
+      "hoofRiseReferenceUnits": [
+        58.856205344200134,
+        0.0,
+        0.0,
+        17.250560522079468
+      ],
+      "plantedMaxTravel": 0.0
+    },
+    {
+      "raisedDiagonal": [
+        1,
+        2
+      ],
+      "hoofRiseReferenceUnits": [
+        6.556510925292969e-06,
+        42.904020845890045,
+        36.10721051692963,
+        -9.834766387939453e-06
+      ],
+      "plantedMaxTravel": 6.664001874625056e-08
+    }
+  ],
+  "weightedHoofToRootSpanVertices": [
+    364,
+    364,
+    364,
+    364
+  ]
+}

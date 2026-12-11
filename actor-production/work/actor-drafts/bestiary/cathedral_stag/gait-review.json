@@ -1,0 +1,47 @@
+{
+  "sha256": "539c855f2e7836c5715d072ff536994587593de4d7f66ff5e084084dae8e0ca8",
+  "diagonalGait": [
+    {
+      "raisedDiagonal": [
+        0,
+        3
+      ],
+      "hoofRiseReferenceUnits": [
+        31.500664949417114,
+        0.0,
+        0.0,
+        27.595954947173595
+      ],
+      "plantedMaxTravel": 0.0
+    },
+    {
+      "raisedDiagonal": [
+        1,
+        2
+      ],
+      "hoofRiseReferenceUnits": [
+        0.0,
+        30.76452448964119,
+        35.11244848370552,
+        1.2293457984924316e-05
+      ],
+      "plantedMaxTravel": 1.0777619586504573e-07
+    }
+  ],
+  "paneStationsBeforeBreak": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+  ],
+  "paneStationsAfterBreak": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true
+  ]
+}

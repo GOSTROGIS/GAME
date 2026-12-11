@@ -1,0 +1,13 @@
+{
+  "joint": "root.1",
+  "bones": 27,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2833,
+  "movedVertices": 172,
+  "peakTravelInModelDiagonals": 0.07687314331182647,
+  "changedPixels": 805,
+  "modelPixels": 52465,
+  "animationClips": 0,
+  "model": "ironroot-auroch-authored.glb",
+  "sha256": "a45b5cdf85d3014d90958bf721a49cca8873922814a7667283d27bc061eaabaf"
+}
