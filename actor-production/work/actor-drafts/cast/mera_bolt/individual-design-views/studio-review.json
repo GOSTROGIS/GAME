@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "8022eec5d3287f3c3da49daebc7dee4449537b4dcf05abf4d3ad7b412429fa10",
+  "model": "mera-bolt-cast-rig.glb",
+  "sha256": "7d95f0e013db481b32a644031e4f94a6f5da9ec978b61023a4e325a3b72cbf78",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 32,
+  "sampledVertices": 3113,
+  "movedVertices": 129,
+  "peakTravelInModelDiagonals": 0.06785576435930518,
+  "changedPixels": 3400,
+  "modelPixels": 74103,
+  "animationClips": 0,
+  "model": "pritch-glass-cast-rig.glb",
+  "sha256": "5d65d944ade2b905edc0ec98dc3537fea459441734d9782487448bdf955861df"
+}

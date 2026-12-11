@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "3387379dcbe80dee693a7a0a51caa1d6094cc1db1371a5623094525dffd9f899",
+  "model": "iva-pell-cast-rig.glb",
+  "sha256": "85bec4bd761cca61817c31e95a332233f293f5a6a0030b97653e306eda89bab6",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

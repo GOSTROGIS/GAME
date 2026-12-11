@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 36,
+  "sampledVertices": 1486,
+  "movedVertices": 847,
+  "peakTravelInModelDiagonals": 0.11223856223925018,
+  "changedPixels": 9932,
+  "modelPixels": 85014,
+  "animationClips": 0,
+  "model": "mera-bolt-cast-rig.glb",
+  "sha256": "7d95f0e013db481b32a644031e4f94a6f5da9ec978b61023a4e325a3b72cbf78"
+}

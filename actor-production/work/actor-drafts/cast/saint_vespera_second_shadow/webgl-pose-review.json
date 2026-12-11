@@ -1,0 +1,13 @@
+{
+  "joint": "shadow.arm.lead",
+  "bones": 31,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2751,
+  "movedVertices": 215,
+  "peakTravelInModelDiagonals": 0.024722254434654596,
+  "changedPixels": 3589,
+  "modelPixels": 78713,
+  "animationClips": 0,
+  "model": "saint-vespera-second-shadow-authored.glb",
+  "sha256": "b160ec60fbb38202bd8ad42e118712f54ab0b6944a3e198a55ca518351cedb36"
+}

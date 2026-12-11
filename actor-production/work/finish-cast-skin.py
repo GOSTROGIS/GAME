@@ -117,6 +117,14 @@ for vert in m.data.vertices:
 if slug in ('torren_vale','neris_thorn'):
     import runpy
     runpy.run_path(str(w/'restore-held-side-boot.py'))['restore'](m,rig,slug,view,at,u)
+if slug in ('iva_pell','pritch_glass','mera_bolt'):
+    import runpy
+    runpy.run_path(str(w/'restore-cast-equipment.py'))['restore'](slug,trim,tube,handtool,at,depth,u,wood,iron,brass,leather,m,view)
+if slug in ('pritch_glass','mera_bolt'):
+    import runpy
+    runpy.run_path(str(w/'close-tool-garments.py'))['restore'](w,slug,m,rig,at,view,u)
 dest=out/(slug.replace('_','-')+'-cast-rig.glb');bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
+
+
 
 

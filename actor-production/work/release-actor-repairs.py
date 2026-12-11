@@ -11,7 +11,7 @@ for key in a.keys:
     r=json.loads((src/'webgl-pose-review.json').read_text(encoding='utf-8-sig'));model=src/r['model']
     assert hashlib.sha256(model.read_bytes()).hexdigest()==r['sha256']==json.loads((src/'polish-source.json').read_text())['sha256']
     assert r['animationClips']==0 and min(r['changedPixels'],r['movedVertices'])>0
-    for f in [model,*src.glob('*pose-review.json')]:shutil.copy2(f,dest/f.name)
+    for f in [model,*src.glob('*-review.json')]:shutil.copy2(f,dest/f.name)
 script('export-pose-checks.py');script('build-actor-production-gallery.py');script('studio-roster.py','promote',*a.keys)
 script('build-actor-production-gallery.py')
 # The checkpoint skips files still being written by running Blender workers.
@@ -27,3 +27,4 @@ run('git','-c','core.whitespace=cr-at-eol,-blank-at-eof','diff','--cached','--ch
 run('git','commit','-qm',a.message,cwd=repo);run('git','push','origin','actor-production',cwd=repo)
 rev=subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo,text=True).strip()
 script('publish-studio-gallery.py',a.pages.resolve(),rev,a.message,*a.keys)
+

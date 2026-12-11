@@ -1,0 +1,13 @@
+{
+  "joint": "keel.L",
+  "bones": 19,
+  "skinnedMeshes": 35,
+  "sampledVertices": 3845,
+  "movedVertices": 717,
+  "peakTravelInModelDiagonals": 0.03970480029332401,
+  "changedPixels": 4435,
+  "modelPixels": 39285,
+  "animationClips": 0,
+  "model": "captain-under-keel-authored.glb",
+  "sha256": "1655a9b2218d5e9825e472ed71042fc2933b2c8ee08a345428253a89581e570e"
+}

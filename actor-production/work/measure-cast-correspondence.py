@@ -13,7 +13,7 @@ options=mp.tasks.vision.PoseLandmarkerOptions(base_options=mp.tasks.BaseOptions(
 edges=[(7,8),(11,12),(11,13),(13,15),(15,19),(12,14),(14,16),(16,20),(11,23),(12,24),(23,24),(23,25),(25,27),(27,31),(24,26),(26,28),(28,32)]
 with mp.tasks.vision.PoseLandmarker.create_from_options(options) as det:
     for slug in sys.argv[1:]:
-        key='cast/'+slug;d=w/'actor-drafts'/key;ref=w/'GAME'/roster[key]['cutout']
+        key='cast/'+slug;d=w/'actor-drafts'/key;ref=w/'GAME'/roster[key]['cutout'] if roster[key]['cutout'] else d/'mask-draft.png'
         cut=Image.open(ref).convert('RGBA');cut.thumbnail((700,700));master=Image.new('RGB',cut.size,(107,107,107));master.paste(cut,mask=cut.getchannel('A'))
         front=Image.open(w/'studio-queue'/key/'front.png').convert('RGB')
         bound=np.ptp(trimesh.load(d/'mesh.glb',force='mesh').vertices,axis=0)[:2];span=bound/max(bound)*480/1.16
@@ -37,3 +37,4 @@ if checks:
     for i,im in enumerate(checks):sheet.paste(im,((i%3)*280,(i//3)*218))
     sheet.save(w/'cast-joint-overlay.jpg')
 print('paired detections',len(checks))
+

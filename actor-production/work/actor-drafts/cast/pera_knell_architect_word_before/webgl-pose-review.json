@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 515,
+  "movedVertices": 47,
+  "peakTravelInModelDiagonals": 0.015774821001989472,
+  "changedPixels": 10381,
+  "modelPixels": 94691,
+  "animationClips": 0,
+  "model": "pera-knell-architect-word-before-cast-rig.glb",
+  "sha256": "90a0407cf47a7dea840ab0ec16457bec3032be34ab5be192a59dd6c28257fb1f"
+}

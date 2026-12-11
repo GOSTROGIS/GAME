@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 515,
+  "movedVertices": 58,
+  "peakTravelInModelDiagonals": 0.0754220048999535,
+  "changedPixels": 2969,
+  "modelPixels": 99894,
+  "animationClips": 0,
+  "model": "cera-invi-probate-advocate-cast-rig.glb",
+  "sha256": "8902dbc021cf8aa75cd54bb24ce47a68db820d0fc592abe4aaf44e0e5d51d4b2"
+}

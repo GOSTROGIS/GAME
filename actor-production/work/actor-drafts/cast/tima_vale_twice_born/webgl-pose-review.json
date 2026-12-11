@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 518,
+  "movedVertices": 38,
+  "peakTravelInModelDiagonals": 0.010840192392864798,
+  "changedPixels": 1267,
+  "modelPixels": 68458,
+  "animationClips": 0,
+  "model": "tima-vale-twice-born-cast-rig.glb",
+  "sha256": "2670b7fd0dc3857fad70479117a14375929b578fa17d96927ee0195a8448c219"
+}

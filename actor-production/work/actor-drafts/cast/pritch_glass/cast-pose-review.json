@@ -1,0 +1,50 @@
+{
+  "upper_arm.R": {
+    "distal": "hand.R",
+    "vertices": 247,
+    "travel": 0.2579637748785005,
+    "oppositeDrift": 0.0
+  },
+  "hand.R": {
+    "distal": "hand.R",
+    "vertices": 247,
+    "travel": 0.15617975051242922,
+    "oppositeDrift": 0.0
+  },
+  "thigh.R": {
+    "distal": "foot.R",
+    "vertices": 678,
+    "travel": 0.1741678529834805,
+    "oppositeDrift": 0.0
+  },
+  "shin.R": {
+    "distal": "foot.R",
+    "vertices": 678,
+    "travel": 0.10733027871242716,
+    "oppositeDrift": 0.0
+  },
+  "upper_arm.L": {
+    "distal": "hand.L",
+    "vertices": 272,
+    "travel": 0.046663291886721754,
+    "oppositeDrift": 5.297333266568229e-08
+  },
+  "hand.L": {
+    "distal": "hand.L",
+    "vertices": 272,
+    "travel": 0.047457639649007094,
+    "oppositeDrift": 5.297333266568229e-08
+  },
+  "thigh.L": {
+    "distal": "foot.L",
+    "vertices": 649,
+    "travel": 0.17374287469030714,
+    "oppositeDrift": 6.57053325749375e-08
+  },
+  "shin.L": {
+    "distal": "foot.L",
+    "vertices": 649,
+    "travel": 0.12678536211336455,
+    "oppositeDrift": 6.57053325749375e-08
+  }
+}

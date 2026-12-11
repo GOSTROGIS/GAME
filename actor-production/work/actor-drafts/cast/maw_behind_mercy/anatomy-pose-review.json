@@ -1,0 +1,74 @@
+{
+  "controls": {
+    "L.high.clasp": {
+      "travel": 0.014651514447857707,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "R.high.clasp": {
+      "travel": 0.017666568339696705,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "L.mid.clasp": {
+      "travel": 0.02180127309641399,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "R.mid.clasp": {
+      "travel": 0.021772885737819606,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "R.low.clasp": {
+      "travel": 0.02497852940515973,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "L.low.clasp": {
+      "travel": 0.028251424157940047,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "R.base.clasp": {
+      "travel": 0.01934699668989138,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "sheath.L": {
+      "travel": 0.02275143594997083,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "hem.L": {
+      "travel": 0.12478680649193376,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1070
+    },
+    "sheath.R": {
+      "travel": 0.02786170008141047,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2016
+    },
+    "hem.R": {
+      "travel": 0.12546323334038773,
+      "otherControlP90": 0.0,
+      "sampledVertices": 885
+    },
+    "crown": {
+      "travel": 0.06682122301334331,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9187
+    },
+    "keel": {
+      "travel": 0.11761479432512166,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8522
+    }
+  },
+  "clearance": {
+    "singleMouthSeamDepth": 40.00007629394531,
+    "adjacentSheathDepth": 1.5604019165039062,
+    "claspControls": 7
+  }
+}

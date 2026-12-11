@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 10,
+  "sampledVertices": 1743,
+  "movedVertices": 48,
+  "peakTravelInModelDiagonals": 0.018650572295776807,
+  "changedPixels": 13675,
+  "modelPixels": 89259,
+  "animationClips": 0,
+  "model": "iva-pell-cast-rig.glb",
+  "sha256": "85bec4bd761cca61817c31e95a332233f293f5a6a0030b97653e306eda89bab6"
+}

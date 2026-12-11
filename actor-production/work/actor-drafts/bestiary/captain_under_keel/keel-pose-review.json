@@ -1,0 +1,87 @@
+{
+  "head": {
+    "travel": 0.048399958067607295,
+    "stationaryMedian": 0.0,
+    "vertices": 19146
+  },
+  "wake": {
+    "travel": 0.06783550381622488,
+    "stationaryMedian": 0.0,
+    "vertices": 12669
+  },
+  "wake.tail": {
+    "travel": 0.052306065872873904,
+    "stationaryMedian": 0.0,
+    "vertices": 12669
+  },
+  "arm.R": {
+    "travel": 0.07610049592857912,
+    "stationaryMedian": 0.0,
+    "vertices": 1589
+  },
+  "forearm.R": {
+    "travel": 0.04636543519494776,
+    "stationaryMedian": 0.0,
+    "vertices": 1589
+  },
+  "hand.R": {
+    "travel": 0.014655579075176691,
+    "stationaryMedian": 0.0,
+    "vertices": 1589
+  },
+  "thigh.R": {
+    "travel": 0.1046362336817042,
+    "stationaryMedian": 0.00010592147086315392,
+    "vertices": 7728
+  },
+  "boot.R": {
+    "travel": 0.054442413579432844,
+    "stationaryMedian": 3.7915209775042184e-05,
+    "vertices": 7728
+  },
+  "keel.R": {
+    "travel": 0.07780342013175415,
+    "stationaryMedian": 0.0,
+    "vertices": 4256
+  },
+  "barb.R": {
+    "travel": 0.033416826448055346,
+    "stationaryMedian": 0.0,
+    "vertices": 4256
+  },
+  "arm.L": {
+    "travel": 0.08402409367995695,
+    "stationaryMedian": 0.0,
+    "vertices": 2121
+  },
+  "forearm.L": {
+    "travel": 0.05576507642200528,
+    "stationaryMedian": 0.0,
+    "vertices": 2121
+  },
+  "hand.L": {
+    "travel": 0.01767727545510838,
+    "stationaryMedian": 0.0,
+    "vertices": 2121
+  },
+  "thigh.L": {
+    "travel": 0.10661712346776363,
+    "stationaryMedian": 0.0002455811553254304,
+    "vertices": 12785
+  },
+  "boot.L": {
+    "travel": 0.05857299661396138,
+    "stationaryMedian": 9.431369585380821e-05,
+    "vertices": 12785
+  },
+  "keel.L": {
+    "travel": 0.0941189231613462,
+    "stationaryMedian": 0.0,
+    "vertices": 5992
+  },
+  "barb.L": {
+    "travel": 0.04132308196577861,
+    "stationaryMedian": 0.0,
+    "vertices": 5992
+  }
+}

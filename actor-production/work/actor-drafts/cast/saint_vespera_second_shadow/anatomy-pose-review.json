@@ -1,0 +1,72 @@
+{
+  "controls": {
+    "veil": {
+      "travel": 0.054360021853935056,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2438
+    },
+    "halo": {
+      "travel": 0.06224228070012544,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2106
+    },
+    "arm.L": {
+      "travel": 0.024991596509083214,
+      "otherControlP90": 0.0,
+      "sampledVertices": 207
+    },
+    "arm.R": {
+      "travel": 0.1056816301888068,
+      "otherControlP90": 0.0,
+      "sampledVertices": 418
+    },
+    "robe.L": {
+      "travel": 0.1913663030901736,
+      "otherControlP90": 0.0,
+      "sampledVertices": 555
+    },
+    "robe.R": {
+      "travel": 0.19533897585916635,
+      "otherControlP90": 0.0,
+      "sampledVertices": 611
+    },
+    "robe.train": {
+      "travel": 0.24298793904659674,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2473
+    },
+    "shadow.body": {
+      "travel": 0.1937549809096393,
+      "otherControlP90": 6.182832910603773e-09,
+      "sampledVertices": 1774
+    },
+    "shadow.head": {
+      "travel": 0.05384247980185645,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1774
+    },
+    "shadow.arm.lead": {
+      "travel": 0.06260996156476438,
+      "otherControlP90": 0.0,
+      "sampledVertices": 370
+    },
+    "shadow.arm.joint": {
+      "travel": 0.041367495892210164,
+      "otherControlP90": 6.182832910603773e-09,
+      "sampledVertices": 370
+    },
+    "shadow.step.lead": {
+      "travel": 0.11616173350360164,
+      "otherControlP90": 0.0,
+      "sampledVertices": 725
+    },
+    "shadow.far.lead": {
+      "travel": 0.08617171383066638,
+      "otherControlP90": 0.0,
+      "sampledVertices": 176
+    }
+  },
+  "clearance": {
+    "openHaloSamples": 2
+  }
+}

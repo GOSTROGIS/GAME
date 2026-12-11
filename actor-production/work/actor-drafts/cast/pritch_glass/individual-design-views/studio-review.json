@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "b9d034a7e3175abb415219d8a7eae53660e94e848f7ba024afb0edde28cbc4fc",
+  "model": "pritch-glass-cast-rig.glb",
+  "sha256": "5d65d944ade2b905edc0ec98dc3537fea459441734d9782487448bdf955861df",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

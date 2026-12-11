@@ -1,0 +1,17 @@
+{
+  "sha256": "b160ec60fbb38202bd8ad42e118712f54ab0b6944a3e198a55ca518351cedb36",
+  "shadowThicknessInReferencePixels": [
+    3.2032012939453125,
+    3.661479949951172,
+    2.955150604248047
+  ],
+  "saintThicknessInReferencePixels": [
+    49.808406829833984,
+    37.872676849365234,
+    24.421119689941406
+  ],
+  "posedLocalAttachmentSampleGap": {
+    "saint": 2.7319986017890985,
+    "shade": 2.270883411827298
+  }
+}
