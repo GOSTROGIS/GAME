@@ -25,14 +25,14 @@ for i,s in enumerate(['L','R']):
         fin('Horned shoulder scale',q+[0,j*1.7,j],q+[sg*(24+j*1.4),-7+j*4,j+4],5.1,3.2,'upper.'+s)
 membrane('Web below folded left leg',legs[0][-1],[(98,308,-25),(113,303,-31),(126,316,-30),(142,290,-20)],'foot.L')
 membrane('Web below folded right leg',legs[1][-1],[(172,322,-26),(191,323,-31),(202,338,-26),(217,302,-18)],'foot.R')
-for j,(x,y,r,k) in enumerate([(150,161,8,'back'),(171,124,4,'back'),(205,194,7,'thigh.R')]):
+for j,(x,y,r,k) in enumerate([(150,161,8,'back'),(171,124,4,'back'),(174,187,6,'thigh.R')]):
     ell('Moonlit shell node',(x,y,-14),(r,r*1.05,r*.49),aqua,k)
     for a in [0,1.3,2.6]:filament('Veined shell over node',[(x+r*math.cos(a)*t,y+r*math.sin(a)*t,-17-.37*r*(1-abs(t))) for t in np.linspace(-1,1,9)],.56,k,horn)
 mantle((161,147,8),28,15,50,'back',16)
 def netpoint(u,v):
     top=np.array([44+211*u,217+92*(math.sin(math.pi*u)**.86),-18-6*math.sin(math.pi*u)])
     end=np.array([51+203*u,395+27*math.sin(math.pi*u)+5*u,-25-5*math.sin(math.pi*u)])
-    pos=(1-v)*top+v*end;pos[0]+=2.6*math.sin(math.pi*v)*math.sin(u*7);pos[2]-=3*math.sin(math.pi*v)*math.sin(2*math.pi*u)
+    pos=(1-v)*top+v*end;pos[0]+=2.6*math.sin(math.pi*v)*math.sin(u*7);pos[1]+=4.4*math.sin(2*math.pi*u+v*3)*math.sin(math.pi*v);pos[2]-=3*math.sin(math.pi*v)*math.sin(2*math.pi*u)
     return pos
 def net_weights(u,v):
     mid=math.sin(u*math.pi)**1.4*(1-v)**2
@@ -60,10 +60,11 @@ for j in range(6):
         link=[p+[.95*math.cos(a),1.15*math.sin(a),-.35*math.cos(a)] for a in np.arange(10)*math.tau/10]
         ring('Hand-tied fishing knot',link,.43,kelp,k)
 for j in range(12):
-    a=j*math.tau/12;p=np.array([153,319,-25]);filament('Central binding',[p+[2*math.cos(a),2*math.sin(a),0],p+[5*math.cos(a),5*math.sin(a),-1],p+[8*math.cos(a),8*math.sin(a),0]],.66,'net.knot',horn)
+    a=j*math.tau/12;p=netpoint(.5,0);filament('Central binding',[p+[2*math.cos(a),2*math.sin(a),0],p+[5*math.cos(a),5*math.sin(a),-1],p+[5.5*math.cos(a),5.5*math.sin(a),0]],.66,'net.knot',horn)
 for j in range(18):
     u=j/17;p=netpoint(u,1);key='net.C' if u<.5 else 'net.D'
-    tip=p+[(u-.5)*22,8+14*(.5+.5*math.cos(22*u)),.9]
-    fin('Tattered shadow caught at the hem',p,tip,5,1.2,key,(49,398,3,5))
+    tip=p+[(u-.5)*22,6+24*(.5+.5*math.cos(22*u)),.9]
+    fin('Tattered shadow caught at the hem',p,tip,8.3,1.2,key,(49,398,3,5))
 # Ring on the net frame provides a grip for throwing the entire assembly.
-ell('Casting knot at the waist',(155,322,-23),(2.1,2.9,1.6),kelp,'cast.net')
+ell('Casting knot at the waist',netpoint(.5,0),(2.1,2.9,1.6),kelp,'cast.net')
+

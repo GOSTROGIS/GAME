@@ -38,6 +38,7 @@ run([python,work/'release-actor-repairs.py',pages,message,*keys])
 sha = subprocess.check_output(['git','rev-parse','HEAD'],cwd=pages,text=True).strip()
 if category == 'bestiary':
     run([python,work/'check-four-public-families.py',pages,'--family',family,*(['--forms',*slugs] if partial else [])])
+    run([python,work/'sync-open-art-review.py',pages])
 else:
     for key in keys:
         url='https://gostrogis.github.io/GAME/characters/'+key+'/?verify='+sha

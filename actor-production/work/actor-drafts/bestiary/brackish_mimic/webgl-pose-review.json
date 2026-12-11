@@ -1,0 +1,13 @@
+{
+  "joint": "skin.tide",
+  "bones": 18,
+  "skinnedMeshes": 7,
+  "sampledVertices": 4189,
+  "movedVertices": 720,
+  "peakTravelInModelDiagonals": 0.019284193663183402,
+  "changedPixels": 421,
+  "modelPixels": 44925,
+  "animationClips": 0,
+  "model": "brackish-mimic-authored.glb",
+  "sha256": "b6830ae3190e8f7cbdb41dfd9d629e7d806984613b548a3e239b058a34041f55"
+}

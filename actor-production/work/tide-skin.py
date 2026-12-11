@@ -73,8 +73,8 @@ def membrane(n,p,tips,k):
         d=q-p;mid=p+d*.62+[0,0,-2.5]
         tube('Webbed digit',[p,p+d*.32+[0,0,-1.4],mid,q],[2.1,1.62,1.03,.23],scale,k,7)
         if j:
-            previous=tips[j-1];c=.5*(previous+q);cleft=p+.70*(c-p)+[0,-2,1.4]
-            i=len(vs);vs.extend([p,previous,cleft,q,mid*.53+(p+previous*.0)*.47]);fs.extend([(i,i+1,i+2),(i,i+2,i+3)])
+            previous=tips[j-1];c=.5*(previous+q);cleft=p+.82*(c-p)+[0,-2,1.4]
+            i=len(vs);vs.extend([p,previous,cleft,q]);fs.extend([(i,i+1,i+2),(i,i+2,i+3)])
     if vs:
         for v in vs:uv.append((v[0]/320,1-v[1]/480))
         put(n,vs,fs,scale,k,uv)
@@ -91,7 +91,7 @@ def mantle(p,rx,ry,down,k,n=20):
     for j in range(n):
         a=j*math.tau/n;c=p+[rx*math.cos(a),3.1*math.sin(2*a),ry*math.sin(a)]
         q=c+[math.cos(a)*rng.uniform(6,20),down*rng.uniform(.52,1.13),math.sin(a)*rng.uniform(5,12)]
-        fin('Shingle of dried kelp',c,q,rng.uniform(2,5.2),rng.uniform(1.4,3.4),k)
+        fin('Shingle of dried kelp',c,q,rng.uniform(3.8,7.1),rng.uniform(1.4,3.4),k)
 def shell_studs(p,k):
     p=np.array(p);ell('Encrusted pearl button',p,(3.7,3.4,2),shell,k)
     ell('Shadowed pearl center',p+[0,-.2,-1.8],(1.8,1.7,.7),horn,k)

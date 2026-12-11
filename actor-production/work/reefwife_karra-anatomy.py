@@ -33,13 +33,23 @@ def house(x,y,d,r,b,light):
  front+=[c+[-r,r*.63,0],c+[r,r*.63,0]];outer=[c+(q-c)*1.26 for q in front];back=[q+[0,0,ds] for q in front];n=len(front);section_geom(outer+front+back,[(j,(j+1)%n,n+(j+1)%n,n+j) for j in range(n)]+[(n+j,n+(j+1)%n,2*n+(j+1)%n,2*n+j) for j in range(n)]+[tuple(range(2*n,3*n))],b,paint)
  for j in range(8):fib('Calcified arch voussoir',[front[j],front[j+1]],[1.4,1.4],b,reef,6,1)
  ball(c+[0,-.10*r,ds-1.7],(r*.54,r*.77,2.6),light,glint);fib('Window mullion',[c+[0,-r*.81,ds-4.5],c+[0,r*.6,ds-4.5]],[.76,.8],b,weed,6,1)
-for x,y,d,r,row in rooms:house(x,y,d,r,'village',f'lights.{row}')
+for x,y,d,r,row in rooms:
+ bind='village';house(x,y,d,r,bind,f'lights.{row}')
+ for sign in (-1,1):
+  base=np.array((x+sign*r*1.05,y+r*.62,d+1));fib('Branching jamb',[base,base+[sign*r*.16,-r*.93,-1],base+[-sign*r*.40,-r*1.75,2],base+[-sign*r*.93,-r*2.08,4]],[1.6,2.0,1.8,.4],bind,paint,8,4)
+ # Vaulted roofs extend back over the shoulder and climb in depth.
+ length=26+(5-row)*3
+ for j in range(6):
+  t0=j*np.pi/6;t1=(j+1)*np.pi/6;verts=[(x+r*1.21*np.cos(t),y-r*1.35*np.sin(t)+dy,d+dz) for dz,dy in [(2,0),(length*.55,-4),(length,-1)] for t in (t0,t1)];section_geom(verts,[(0,1,3,2),(2,3,5,4)],bind,paint)
+ if row in (0,2,4):shoot([(x,y-8,d+length),(x+2,y-18,d+length+2),(x+4,y-25,d+length+4)],1.4,bind,reef,2)
+for j in range(8):
+ x=158+j*12;shoot([(x,257,25),(x-1,207,45),(x-5,161,47),(x-4,139+6*np.sin(j),41)],4,'village',paint,4)
 for row in range(6):
  rr=[q for q in rooms if q[-1]==row];p=np.array(rr[0][:3]);q=np.array(rr[-1][:3]);p[0]-=12;q[0]+=12;fib('Independent terrace sill',[p+[0,8,1],(p+q)*.5+[0,12,0],q+[0,8,1]],[2.3,3.3,2.3],'village',paint,10,5)
 for i in range(12):
  side=(-1)**i;x=210+side*(40+i*2);y=217+i*2;shoot([(x,y,10),(x+side*6,y-24,17),(x+side*4,y-62,22),(x+side*(2+i%4),y-99,28)],4.3,'village',paint,7)
 for i,(x,y,r) in enumerate(((155,318,15),(206,333,11),(256,333,12),(301,347,12),(227,370,17),(276,370,15),(247,405,13),(290,405,11))):
- b='pelvis';house(x,y,-24+(i%2)*7,r,b,b)
+ b='pelvis';q=np.array((x,y,-19+(i%2)*7));ball(q+[0,1,10],(r*1.4,r*1.58,r*1.4),b,paint);house(x,y,-27+(i%2)*7,r,b,b)
 for j in range(21):
  x=142+j*7.4;y=345+39*np.sin((j/21)*np.pi);q=np.array((x,y,12*np.sin(j*.7)));fib('Hanging reef skirt',[q,q+[2,18,-1],q+[5*np.sin(j),42+9*j%21,0],q+[3*np.sin(j*.65),48+26*np.cos(j*1.3)**2+20*np.sin(j*.15),2]],[4.1,4,2.1,.12],'pelvis',paint,9,5)
 finish_meshes();tests=[(n,n,'pelvis') for n in ['skull','village']+[f'lights.{i}' for i in range(6)]+[n for bs in A+L for n in bs]+[f'claw.{i}.{j}' for i in range(2) for j in range(4)]]
@@ -48,3 +58,4 @@ def inspect():
  for i in range(6):
   k=f'lights.{i}';b=rig.pose.bones[k];b.location.z=.076;d=np.linalg.norm(coords()-rest,axis=1);mv=float(max(d[gs==k]));st=float(max(d[gs==f'lights.{(i+1)%6}']));assert mv>.07 and st<1e-5;levels.append(mv);b.location.z=0
  return evidence(dict(reefWindows=len(rooms),sixWindowCues=levels,freeShoulderMotion=independent([A[0][0],A[1][0]],'village'),gait=independent([L[0][1],L[1][1]],'pelvis')))
+

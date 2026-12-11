@@ -1,0 +1,13 @@
+{
+  "joint": "swim.2",
+  "bones": 10,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3064,
+  "movedVertices": 1223,
+  "peakTravelInModelDiagonals": 0.04545576852411632,
+  "changedPixels": 25635,
+  "modelPixels": 48946,
+  "animationClips": 0,
+  "model": "pearl-lamprey-authored.glb",
+  "sha256": "1646c3bdf79de74de30cdce63f1bd3ccc1211491b53feeffa8a905116965cb8a"
+}

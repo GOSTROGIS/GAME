@@ -1,0 +1,13 @@
+{
+  "joint": "current",
+  "bones": 19,
+  "skinnedMeshes": 9,
+  "sampledVertices": 4700,
+  "movedVertices": 1096,
+  "peakTravelInModelDiagonals": 0.06500030390320394,
+  "changedPixels": 8557,
+  "modelPixels": 28599,
+  "animationClips": 0,
+  "model": "undertow-harpooner-authored.glb",
+  "sha256": "0c41c1d47fb82b822c4471cd1bc2bc905bad3e53d8bc51fbd0932a23482fcfbd"
+}

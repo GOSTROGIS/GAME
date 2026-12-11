@@ -1,0 +1,13 @@
+{
+  "joint": "arm.0.0",
+  "bones": 31,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2245,
+  "movedVertices": 31,
+  "peakTravelInModelDiagonals": 0.013908512580355926,
+  "changedPixels": 5363,
+  "modelPixels": 55112,
+  "animationClips": 0,
+  "model": "reefwife-karra-authored.glb",
+  "sha256": "a735574da6ae03bb1bcbb6eb5601084706a5a10661655beaf5f4abda5145a292"
+}

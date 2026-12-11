@@ -1,0 +1,92 @@
+{
+  "hips": {
+    "travel": 0.03510376184920835,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2637
+  },
+  "back": {
+    "travel": 0.039410069897080305,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1910
+  },
+  "skull": {
+    "travel": 0.04719514214690422,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2819
+  },
+  "upper.L": {
+    "travel": 0.018197077559494425,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 957
+  },
+  "fore.L": {
+    "travel": 0.008392291102651541,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "palm.L": {
+    "travel": 0.023270895064750642,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 692
+  },
+  "thigh.L": {
+    "travel": 0.025380511797199138,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1231
+  },
+  "calf.L": {
+    "travel": 0.02600487036040065,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "foot.L": {
+    "travel": 0.07325201801024873,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 364
+  },
+  "upper.R": {
+    "travel": 0.01927270847918821,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 957
+  },
+  "fore.R": {
+    "travel": 0.01717286821301949,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "palm.R": {
+    "travel": 0.026503398025673894,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 692
+  },
+  "thigh.R": {
+    "travel": 0.02887297452177033,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1231
+  },
+  "calf.R": {
+    "travel": 0.03724482276709083,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "foot.R": {
+    "travel": 0.08065754901517186,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 396
+  },
+  "harpoon": {
+    "travel": 0.12729945339334353,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 402
+  },
+  "current": {
+    "travel": 0.08856416173960124,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1980
+  },
+  "tether.cut": {
+    "travel": 0.03812936637459288,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 455
+  }
+}

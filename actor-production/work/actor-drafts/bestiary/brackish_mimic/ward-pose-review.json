@@ -1,0 +1,87 @@
+{
+  "hips": {
+    "travel": 0.051920890674802954,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4548
+  },
+  "back": {
+    "travel": 0.062012088592613306,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 986
+  },
+  "skull": {
+    "travel": 0.04811179427531162,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2358
+  },
+  "upper.L": {
+    "travel": 0.019137546464824493,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1847
+  },
+  "fore.L": {
+    "travel": 0.027117447454040444,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1403
+  },
+  "palm.L": {
+    "travel": 0.06739628338059524,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 704
+  },
+  "thigh.L": {
+    "travel": 0.03379579775725133,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 272
+  },
+  "calf.L": {
+    "travel": 0.024939635320620365,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "foot.L": {
+    "travel": 0.1174607411739712,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 428
+  },
+  "upper.R": {
+    "travel": 0.019616961190055696,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1847
+  },
+  "fore.R": {
+    "travel": 0.02625993088855692,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1403
+  },
+  "palm.R": {
+    "travel": 0.0645866027590443,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 704
+  },
+  "thigh.R": {
+    "travel": 0.02913041271715114,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 272
+  },
+  "calf.R": {
+    "travel": 0.03552185700034234,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "foot.R": {
+    "travel": 0.07115810530975925,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 396
+  },
+  "false.shore": {
+    "travel": 0.06539647094733209,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 126
+  },
+  "skin.tide": {
+    "travel": 0.04390306246743296,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 720
+  }
+}

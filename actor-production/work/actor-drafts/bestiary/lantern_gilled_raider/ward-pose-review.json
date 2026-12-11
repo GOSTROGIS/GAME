@@ -1,0 +1,107 @@
+{
+  "hips": {
+    "travel": 0.06622708726248909,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4274
+  },
+  "back": {
+    "travel": 0.046569637862411715,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 7364
+  },
+  "skull": {
+    "travel": 0.05424104983242779,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3358
+  },
+  "upper.L": {
+    "travel": 0.02050669454173422,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1710
+  },
+  "fore.L": {
+    "travel": 0.028475629912993062,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "palm.L": {
+    "travel": 0.06696791184399185,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 704
+  },
+  "thigh.L": {
+    "travel": 0.03248653771435092,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 272
+  },
+  "calf.L": {
+    "travel": 0.03992885675593044,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "foot.L": {
+    "travel": 0.05669242560455958,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 396
+  },
+  "upper.R": {
+    "travel": 0.023716032757241382,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1710
+  },
+  "fore.R": {
+    "travel": 0.030330110882084843,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "palm.R": {
+    "travel": 0.06726220062813856,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 704
+  },
+  "thigh.R": {
+    "travel": 0.02930940810511118,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 272
+  },
+  "calf.R": {
+    "travel": 0.03759090537843301,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "foot.R": {
+    "travel": 0.09577467608277133,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 428
+  },
+  "gill.0": {
+    "travel": 0.00900492074132797,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1392
+  },
+  "gill.1": {
+    "travel": 0.008297678510276255,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1392
+  },
+  "gill.2": {
+    "travel": 0.007143358359744731,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1392
+  },
+  "pool.0": {
+    "travel": 0.029103122187800864,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 308
+  },
+  "pool.1": {
+    "travel": 0.0308149282197537,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 308
+  },
+  "pool.2": {
+    "travel": 0.029103110354655314,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 308
+  }
+}

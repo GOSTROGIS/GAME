@@ -1,0 +1,13 @@
+{
+  "joint": "port",
+  "bones": 24,
+  "skinnedMeshes": 7,
+  "sampledVertices": 4254,
+  "movedVertices": 1508,
+  "peakTravelInModelDiagonals": 0.07427781356186312,
+  "changedPixels": 23298,
+  "modelPixels": 63086,
+  "animationClips": 0,
+  "model": "keel-crawler-authored.glb",
+  "sha256": "41fc466e594334811b63d944bb43ff363b1cf17e19cc9a2f739e85e88ea116de"
+}

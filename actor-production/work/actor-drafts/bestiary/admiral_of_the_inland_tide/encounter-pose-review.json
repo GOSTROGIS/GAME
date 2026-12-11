@@ -1,0 +1,51 @@
+{
+  "sha256": "fcfb611c0c0bb08d581969e89885de36c14bce2e54b1c27964a033b11eb9b1b5",
+  "geometry": {
+    "independentCurrentTravel": 0.2500002185477976,
+    "riggingDrift": 0.0,
+    "hullFrames": 40,
+    "riggingLines": 80,
+    "officer": {
+      "helm": 0.14524,
+      "arm.0.1": 0.11153,
+      "arm.1.1": 0.10412
+    }
+  },
+  "articulation": {
+    "keel.ripple": {
+      "travel": 0.1737362633398034,
+      "otherControlP90": 0.0,
+      "sampledVertices": 21296
+    },
+    "commander": {
+      "travel": 0.07546795553648156,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1342
+    },
+    "helm": {
+      "travel": 0.06507305484107721,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1256
+    },
+    "prow": {
+      "travel": 0.1435701877390339,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1056
+    },
+    "stern": {
+      "travel": 0.10308053734336536,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1290
+    },
+    "arm.0.1": {
+      "travel": 0.05607074092648525,
+      "otherControlP90": 0.0,
+      "sampledVertices": 534
+    },
+    "arm.1.1": {
+      "travel": 0.04982862486962119,
+      "otherControlP90": 0.0,
+      "sampledVertices": 534
+    }
+  }
+}

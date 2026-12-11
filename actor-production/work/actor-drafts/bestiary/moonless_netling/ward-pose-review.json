@@ -1,0 +1,102 @@
+{
+  "back": {
+    "travel": 0.03806411875176676,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4118
+  },
+  "skull": {
+    "travel": 0.05066369670356572,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3388
+  },
+  "upper.L": {
+    "travel": 0.02317395711940182,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1094
+  },
+  "fore.L": {
+    "travel": 0.028019179901853493,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "palm.L": {
+    "travel": 0.04807239622906901,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 704
+  },
+  "thigh.L": {
+    "travel": 0.023957157390038595,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 272
+  },
+  "calf.L": {
+    "travel": 0.0219225488871579,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "foot.L": {
+    "travel": 0.05850890670629154,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 396
+  },
+  "upper.R": {
+    "travel": 0.01996693081498645,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1094
+  },
+  "fore.R": {
+    "travel": 0.02763328237431975,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "palm.R": {
+    "travel": 0.043055641584305436,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 704
+  },
+  "thigh.R": {
+    "travel": 0.03422655662182665,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 742
+  },
+  "calf.R": {
+    "travel": 0.022395902869619216,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 170
+  },
+  "foot.R": {
+    "travel": 0.07097184654814734,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 396
+  },
+  "cast.net": {
+    "travel": 0.013538451703113524,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 308
+  },
+  "net.knot": {
+    "travel": 0.021482045427062845,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1326
+  },
+  "net.A": {
+    "travel": 0.0973596495866963,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 650
+  },
+  "net.B": {
+    "travel": 0.09818235450326791,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 810
+  },
+  "net.C": {
+    "travel": 0.03225856218922709,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2009
+  },
+  "net.D": {
+    "travel": 0.03191079487971622,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2009
+  }
+}

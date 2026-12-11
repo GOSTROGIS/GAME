@@ -18,6 +18,16 @@ for s in (-1,1):
  for i in range(4):shoot([(215+s*(122+i*6),443+i*30,18),(215+s*(151+i*5),413+i*26,13),(215+s*(153+i*7),381+i*31,6)],4,'court',paint,5)
 for i in range(70):
  t=i*math.tau/70;c=(215+154*np.cos(t),486+101*np.sin(t),11+9*np.sin(t*3));ball(c,(12+3*np.sin(t),12,14),'court',paint)
+# The reef has a broad supporting foot and banks of barnacles behind each voting mouth.
+for i in range(40):
+ a=i*math.tau/40;r=1+.06*np.sin(i*2.3)
+ p=np.array((214+120*r*np.cos(a),486+80*r*np.sin(a),15+16*np.sin(a*2.1)))
+ ball(p,(26+6*np.cos(a*3),24,28),'court',paint)
+ for j in range(3):
+  q=p+[11*np.cos(j*2+i),-12+8*j,-25-3*np.cos(j+i)];ring('Calcified barnacle',q,(1,0,0),(0,1,.15),3.9+j*.8,4+j*.6,1.0,'court',shell,12)
+for s in (-1,1):
+ for i in range(5):
+  base=np.array((215+s*(57+i*13),433+i*8,48));shoot([base,base+[s*11,-70,5],base+[s*6,-148,9],base+[-s*21,-247+i*12,2]],6.5,'court',paint,8)
 for i,(x,y,r) in enumerate(P):
  bind=f'cup.{i}';bb=f'valve.{i}';c=np.array((x,y,-34));u=np.array((1,0,0));v=norm((0,.90,-.43));ax=norm(np.cross(u,v));N=30;rows=[(.31,18),(.8,13),(1.08,2),(.95,-11),(.75,-14),(.60,0),(.22,11)]
  vs=[c+r*rr*(u*np.cos(t)+v*np.sin(t))+ax*d for rr,d in rows for t in np.arange(N)*math.tau/N];section_geom(vs,[(h*N+j,h*N+(j+1)%N,(h+1)*N+(j+1)%N,(h+1)*N+j) for h in range(len(rows)-1) for j in range(N)],bind,paint)
@@ -39,10 +49,11 @@ for i,(p,bs) in enumerate(zip(arms,L)):
  limb(p,bs,[12,8,6]);q=np.array(p[-1]);ball(q,(7,8,5),bs[-1])
  for j in range(5):
   x=(j-2)*2.6;fib('Clerk finger',[q+[x,2,0],q+[x*1.25,9,-3],q+[x*1.32,13-abs(j-2),-2]],[1.6,1.2,.25],bs[-1],paint,6,4)
-ball((214,495,-34),(21,23,17),'charge',brine);ball((214,494,-47),(9,10,6),'charge',glint)
+fib('Charge stem',[(215,530,10),(215,514,-8),(214,495,-29)],[12,8,9],'charge',paint,12,5);ball((214,495,-34),(21,23,17),'charge',brine);ball((214,494,-47),(9,10,6),'charge',glint)
 finish_meshes();tests=[(n,n,'court') for n in ['judge','mask','charge']+[f'valve.{i}' for i in range(8)]+[n for bs in L for n in bs]]
 def inspect():
  aperture=[]
  for i in range(8):
   key=f'valve.{i}';b=rig.pose.bones[key];b.scale=(.43,.55,.43);d=np.linalg.norm(coords()-rest,axis=1);mv=float(max(d[gs==key]));other=float(max(d[gs==f'valve.{(i+1)%8}']));assert mv>.025 and other<1e-5;aperture.append(round(mv,5));b.scale=(1,1,1)
  return evidence(dict(clockwiseOpeningStrokes=aperture,independentJudgeAndCharge=independent(['judge','mask','charge'],'court'),countOfValves=8))
+

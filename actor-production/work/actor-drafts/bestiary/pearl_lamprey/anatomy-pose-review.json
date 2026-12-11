@@ -1,0 +1,65 @@
+{
+  "controls": {
+    "swim.0": {
+      "travel": 0.08525191092623842,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1204
+    },
+    "swim.1": {
+      "travel": 0.09320403361089821,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1204
+    },
+    "swim.2": {
+      "travel": 0.08421552782891664,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1667
+    },
+    "swim.3": {
+      "travel": 0.07367499523385798,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1667
+    },
+    "swim.4": {
+      "travel": 0.0663458815939516,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1667
+    },
+    "swim.5": {
+      "travel": 0.06317817894381038,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1204
+    },
+    "swim.6": {
+      "travel": 0.060454811764563764,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1412
+    },
+    "mouth": {
+      "travel": 0.06194766598254729,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6260
+    },
+    "pearl": {
+      "travel": 0.0237052430804523,
+      "otherControlP90": 0.0,
+      "sampledVertices": 528
+    }
+  },
+  "geometry": {
+    "swimAndPearlControls": {
+      "swim.1": 0.18172,
+      "swim.2": 0.17516,
+      "swim.3": 0.15839,
+      "swim.4": 0.148,
+      "swim.5": 0.12892,
+      "swim.6": 0.1153,
+      "mouth": 0.13922,
+      "pearl": 0.04776
+    },
+    "independentMembraneTravel": 0.18,
+    "pearldrift": 0.0,
+    "inwardDenticles": 90,
+    "openMembraneAperture": true
+  }
+}

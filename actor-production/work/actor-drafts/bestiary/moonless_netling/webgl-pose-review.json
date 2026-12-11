@@ -1,0 +1,13 @@
+{
+  "joint": "net.knot",
+  "bones": 21,
+  "skinnedMeshes": 7,
+  "sampledVertices": 4053,
+  "movedVertices": 206,
+  "peakTravelInModelDiagonals": 0.04599551426185226,
+  "changedPixels": 6222,
+  "modelPixels": 42713,
+  "animationClips": 0,
+  "model": "moonless-netling-authored.glb",
+  "sha256": "794d804e4e419b849ef75c94084b81f4e6a7cbb323a1625f1805aff06eb6fbdd"
+}

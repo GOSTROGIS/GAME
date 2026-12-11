@@ -1,0 +1,98 @@
+{
+  "sha256": "ccabc7b7807cd84e7dae8397d61ec80e8aa04c7eb5e926477523c418b244c586",
+  "geometry": {
+    "clockwiseOpeningStrokes": [
+      0.04468,
+      0.08092,
+      0.07735,
+      0.08092,
+      0.06498,
+      0.07202,
+      0.06849,
+      0.07557
+    ],
+    "independentJudgeAndCharge": {
+      "judge": 0.22443,
+      "mask": 0.13788,
+      "charge": 0.13143
+    },
+    "countOfValves": 8
+  },
+  "articulation": {
+    "judge": {
+      "travel": 0.05025811944750858,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1166
+    },
+    "mask": {
+      "travel": 0.03306098475821876,
+      "otherControlP90": 0.0,
+      "sampledVertices": 784
+    },
+    "charge": {
+      "travel": 0.03194148013252326,
+      "otherControlP90": 0.0,
+      "sampledVertices": 484
+    },
+    "valve.0": {
+      "travel": 0.010980830361957449,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "valve.1": {
+      "travel": 0.018989569575056566,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "valve.2": {
+      "travel": 0.01817833037984891,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "valve.3": {
+      "travel": 0.018989538308113445,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "valve.4": {
+      "travel": 0.015395086917576845,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "valve.5": {
+      "travel": 0.016973539894098052,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "valve.6": {
+      "travel": 0.016179868849209765,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "valve.7": {
+      "travel": 0.017775002760480586,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "hand.0.0": {
+      "travel": 0.01925616178205565,
+      "otherControlP90": 0.0,
+      "sampledVertices": 358
+    },
+    "hand.0.1": {
+      "travel": 0.026932490335190323,
+      "otherControlP90": 0.0,
+      "sampledVertices": 804
+    },
+    "hand.1.0": {
+      "travel": 0.019259180318164846,
+      "otherControlP90": 0.0,
+      "sampledVertices": 358
+    },
+    "hand.1.1": {
+      "travel": 0.02698049332029926,
+      "otherControlP90": 0.0,
+      "sampledVertices": 804
+    }
+  }
+}

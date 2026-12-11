@@ -1,0 +1,27 @@
+{
+  "gillCutoff": [
+    {
+      "key": "gill.0",
+      "litSamples": 181,
+      "extinguishedSamples": 0,
+      "otherGillAndBodyTravel": 0.0
+    },
+    {
+      "key": "gill.1",
+      "litSamples": 236,
+      "extinguishedSamples": 0,
+      "otherGillAndBodyTravel": 0.0
+    },
+    {
+      "key": "gill.2",
+      "litSamples": 262,
+      "extinguishedSamples": 0,
+      "otherGillAndBodyTravel": 5.009649835233164e-07
+    }
+  ],
+  "hideTexture": [
+    "raider-unlit-hide"
+  ],
+  "poolControls": 3,
+  "sha256": "d5e59ac4f13297f059f1b22feb1abde2e2b2c0b120f5e3008d7ae46c9cbabdad"
+}

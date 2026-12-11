@@ -41,3 +41,9 @@ for j in range(4):
     points=[(145+47*t+.9*math.sin(17*t+j),104+93*t+1.5*j,-11-10*math.sin(t*math.pi)) for t in np.linspace(0,1,30)]
     filament('Traveling tide line',points,.22+.06*j,'skin.tide',coast)
 ell('Stationary silt under the cast shadow',(165,442,27),(35,1.1,17),deepcoast,'true.shadow')
+
+# Overlapping shell plates protect the upper arm while leaving the elbow free.
+for i,s in enumerate(['L','R']):
+    q=np.array(arms[i][0]);sg=1 if i else -1
+    for j in range(6):
+        fin('Barnacled mantle scale',q+[sg*(2+j),-8+j*2,-3-j],q+[sg*(14+2*j),14+3*j,-5+j],9.0-.55*j,4.5,'upper.'+s,(104,117,8,15))

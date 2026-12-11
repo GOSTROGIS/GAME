@@ -1,0 +1,13 @@
+{
+  "joint": "valve.3",
+  "bones": 24,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2258,
+  "movedVertices": 1,
+  "peakTravelInModelDiagonals": 0.014704128678857072,
+  "changedPixels": 1304,
+  "modelPixels": 86354,
+  "animationClips": 0,
+  "model": "coral-reeve-authored.glb",
+  "sha256": "ccabc7b7807cd84e7dae8397d61ec80e8aa04c7eb5e926477523c418b244c586"
+}

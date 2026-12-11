@@ -3,6 +3,7 @@ $bl=(Get-ChildItem work/portable-blender/*/blender.exe).FullName
 $dir="work/polished-renders/$Actor";$file=$Actor.Replace('_','-');$model="$dir/$file-authored.glb"
 if(Test-Path "work/$Actor-foundry.py"){& work/reconstruction-env/Scripts/python.exe work/bake-forged-armor.py $Actor;if($LASTEXITCODE){exit $LASTEXITCODE}}
 $textureBake=@{
+    undertow_harpooner="bake-undertow-current.py"
     teth_varo="bake-teth-tailoring.py"
     fog_loaner="bake-debtor-mist.py"
     wax_driver="bake-driver-weave.py"

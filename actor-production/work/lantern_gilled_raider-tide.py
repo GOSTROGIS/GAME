@@ -1,3 +1,8 @@
+# The illustration remains the reference. The skinned mesh uses an unlit copy to remove baked gill highlights.
+unlit=bpy.data.images.load(str(b.out/'raider-unlit-hide.png'));unlit.pack()
+for material in (leather,plate):
+    for nd in material.node_tree.nodes:
+        if nd.type=='TEX_IMAGE':nd.image=unlit
 arms=[[(122,106,3),(116,136,2),(101,176,0),(80,224,-8)],[(168,100,5),(198,133,6),(211,176,2),(221,227,-6)]]
 legs=[[(136,203,5),(123,256,5),(120,313,4),(117,360,-2)],[(163,202,9),(181,247,11),(191,302,6),(194,370,-7)]]
 skeleton((147,202,6),(148,171,4),(146,105,0),arms,legs,'puddle.bank')
@@ -34,11 +39,22 @@ for j,(x,y,z,w,h) in enumerate(gills):
     # Three separate emitting ribbons sit on raised black gill beds. Each ribbon slides under a stationary lip.
     par='skull' if j==0 else 'back';key=f'gill.{j}'
     pts=[np.array([x+w*t,y+h*t+1.4*t*t,z-.8*math.cos(t)]) for t in np.linspace(-1,1,20)]
-    tube('Black gill bed',pts,[3.1]*20,horn,par,9)
+    tube('Black gill bed',pts,[3.1]*20,horn,par,12)
     emit=[p+[0,0,-2.9] for p in pts]
     tube('Lantern gill filament',emit,[.33+1.25*math.sin(math.pi*i/19)**.68 for i in range(20)],aqua,key,8)
     for k in range(4,17,4):ell('Bright gill photophore',emit[k]+[0,-.1,-.4],(1.15,.92,.82),aqua,key)
+# Receding dorsal scales catch light on the back while the separate gill strips remain the only lit tissue.
+for row in range(6):
+    for col in range(7):
+        a=(col-3)*.38;rz=16 if row<4 else 12;rx=25 if row<4 else 20
+        p=np.array((148+rx*math.sin(a),111+row*12+2*math.sin(col),4+rz*math.cos(a)))
+        q=p+[2.9*math.sin(a),15+3*math.cos(a),2+2*np.cos(a)]
+        fin('Overlapping shingle of dorsal armor',p,q,4.9,2.6,'back',(160+(col-3)*1.1,124+row*4,2.2,4.3))
+puddle_water=b.mat('Depth of pale water',(.003,.012,.016),.06,.28)
+pb=puddle_water.node_tree.nodes.get('Principled BSDF');pb.inputs['Alpha'].default_value=.38;puddle_water.surface_render_method='DITHERED'
 for j,(x,y,z,rx,ry) in enumerate(pool):
     pts=[(x+rx*math.cos(a)*(.77+.23*abs(math.cos(a))),y+ry*math.sin(a),z+2*math.cos(a)) for a in np.arange(50)*math.tau/50]
     ring('Slender boundary of brackish puddle',pts,.45,horn,'puddle.bank')
-    ell('Deepening pool viewed edge-on',(x,y,z),(rx*.83,ry*.92,1.1),web,f'pool.{j}')
+    ell('Deepening pool viewed edge-on',(x,y,z),(rx*.83,ry*.92,1.1),puddle_water,f'pool.{j}')
+
+
