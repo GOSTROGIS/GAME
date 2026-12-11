@@ -1,5 +1,5 @@
 {
-  "revision": "a5843bbf718909e3d1ffc5d54533933f9daacc8e",
+  "revision": "d1488da2733a525cba2ff3ba3ad5bab0292dbe28",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3126,14 +3126,14 @@
       }
     },
     "bestiary/salt_compass": {
-      "model": "work/actor-drafts/bestiary/salt_compass/textured.glb",
-      "sha256": "582b1cbb1e6ea62d9bc0a9cb381cc75acca9b111b359b93514edd20a7313add9",
-      "bytes": 3156984,
+      "model": "work/actor-drafts/bestiary/salt_compass/salt-compass-authored.glb",
+      "sha256": "c5033d8bc007076bcf48e17450d4b31ec83c18c328aea6ecc43a11169eff24bf",
+      "bytes": 2918160,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796964105,
+        "commit": "d1488da2733a525cba2ff3ba3ad5bab0292dbe28"
       }
     },
     "bestiary/horizon_kneeler": {
@@ -3148,14 +3148,14 @@
       }
     },
     "bestiary/direction_eater": {
-      "model": "work/actor-drafts/bestiary/direction_eater/textured.glb",
-      "sha256": "15367d6b92d19645b8e400cbfd455302e7cf1a7f5cefbd99329f78f12c792cce",
-      "bytes": 4384912,
+      "model": "work/actor-drafts/bestiary/direction_eater/direction-eater-authored.glb",
+      "sha256": "14235862e7c8af1024ecc24a26572da213a340202d1fac020ee505a60bd56b68",
+      "bytes": 5680120,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796964105,
+        "commit": "d1488da2733a525cba2ff3ba3ad5bab0292dbe28"
       }
     },
     "bestiary/meridian_widow": {
