@@ -587,8 +587,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34633,
-   "sha256": "2bc4297cdae7ab96ab087011701c09b5a549b2b4c0b52b8a69a7d6af3024601c"
+   "bytes": 34638,
+   "sha256": "b9e0c635efddec4d90ce68c32072f355b8ed44526da93c346abd9adafa871018"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -947,16 +947,16 @@
    "sha256": "978a52a080e8f7bdfd82009f995e4cd82cef195789304b813189d2fab5b66a66"
   },
   "outputs/orra-rain-in-ribs-art-review.jpg": {
-   "bytes": 163142,
-   "sha256": "fd37f4ac3091d2813b4d2ab3878a71c547a0db2d840556853d0d9e7bab595fe2"
+   "bytes": 163307,
+   "sha256": "91f9f689addf0bc38536e01c44a218f0f2ea7a0764bb910b8db6b97c6ea0e785"
   },
   "outputs/orra-rain-in-ribs-pose.png": {
-   "bytes": 129382,
-   "sha256": "03a93a0f429f23a50f02019b363628bf1c074314aed855382295b62dc3484cbe"
+   "bytes": 129434,
+   "sha256": "4dd8ea6d906b7cdc2ea94407aba1a56a129a423f2a31b203e7962d6228270dd3"
   },
   "outputs/orra-rain-in-ribs-rebuild.jpg": {
-   "bytes": 57380,
-   "sha256": "a29448e4f644404069821dec6f665a09d76525ce78096bc66a77358dad06e18c"
+   "bytes": 57367,
+   "sha256": "4c89d2cb4be0eb3111bfbbe129339cbc1a40ba8bb0cd00edbcada2804328709d"
   },
   "outputs/ossuary-vermin-field-sheet.jpg": {
    "bytes": 288227,
@@ -1003,8 +1003,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24173,
-   "sha256": "260e53d20c3171e439ce72ab6a191c449a750fba692c62fce0b855527bfb5973"
+   "bytes": 24217,
+   "sha256": "ada296886dc85ad7e2b0d4fae7d05f460d6bc05e66493bb8ab75d146502a0bc2"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1259,8 +1259,8 @@
    "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
   },
   "outputs/studio-model-repair-log.csv": {
-   "bytes": 13927,
-   "sha256": "a34688eacd8669b034331566c98927f28025634078613eabf5c1abcc13ef9ed8"
+   "bytes": 14094,
+   "sha256": "b9d162f7cba9fb8569bcce2a78d4d37343b301ddb7227b5b09494a544dacf655"
   },
   "outputs/subcanon_liora_seventh_apology-special-pose.png": {
    "bytes": 205222,
@@ -21598,6 +21598,10 @@
    "bytes": 10491,
    "sha256": "a8a3feadb1ec68fdafee579b307fdd67b54e7280744bf4718ca445fd40788f02"
   },
+  "work/build-mortuary-measures.py": {
+   "bytes": 2572,
+   "sha256": "8f001d3e16b1289aeea3aeff9637d648d05b7ea18f64a9df3993bc57d7049761"
+  },
   "work/build-nerve-gardener.py": {
    "bytes": 7673,
    "sha256": "e104e7f0b9ab3a1a083035614bd1f730f475fe601ad9576e4095f286d0b01022"
@@ -21834,6 +21838,10 @@
    "bytes": 4701,
    "sha256": "2d608551f00d344e8d06080ef71b0ea1ef88678a8424caf0ba7ac3cebb998050"
   },
+  "work/drawerling-measure.py": {
+   "bytes": 3639,
+   "sha256": "44ddca2e5b60e39fbcb73a875dbc67a5401836828e157b4737c3c61272d37b4a"
+  },
   "work/drowned-parish-props.py": {
    "bytes": 8600,
    "sha256": "7778d27cf1f44a5231edc32e6b8a20b63ccaf078b16caaa898d98d6a2ed3fd82"
@@ -22007,8 +22015,8 @@
    "sha256": "d0d8ee73442def727030a09fb909a7fca1d57f6431bdbecc13e3fd52513e750f"
   },
   "work/orra-reverse-tailoring.py": {
-   "bytes": 4811,
-   "sha256": "e79a822f202ae1838cb072933dadddba26ad5e8dae81611d805e0fb2865f3c95"
+   "bytes": 5723,
+   "sha256": "80d705b631a240123dd80f3a66b9fe801cb7032520494a4b0f325a8e61677159"
   },
   "work/ossuary-heel-crab.py": {
    "bytes": 4261,
@@ -22317,6 +22325,10 @@
   "work/run-king.ps1": {
    "bytes": 869,
    "sha256": "204530c52144af9fbe5f7dc77efde1ce7cb31e58957436494f739cc534db57c9"
+  },
+  "work/run-mortuary-measures.ps1": {
+   "bytes": 889,
+   "sha256": "c4f4272f743964d753672d20d6cd9f87eb70493b9c397a57256d27f9e00fccb9"
   },
   "work/run-note.ps1": {
    "bytes": 909,
