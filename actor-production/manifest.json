@@ -33005,6 +33005,250 @@
     "work/march-source/march-roster.json": {
       "bytes": 81285,
       "sha256": "4f3f1308c7aa5b4a286d225f7eb518e292ddc85ecd70cb560738123706c2bd3c"
+    },
+    "work/march-source/plates/06.png": {
+      "sha256": "686f04e61b8e53b39d570b12e459e5e511264c88602db8432ab3a355abcfce3e",
+      "bytes": 3593548
+    },
+    "work/march-source/plates/06.txt": {
+      "sha256": "1e7f596c8b90cd0436a25d69e5c02e4afa184cccd2844ba63385710389efbd57",
+      "bytes": 1345
+    },
+    "work/march-source/plates/07.png": {
+      "sha256": "47d54bd9718883f5b32b18f7ae973f127157effdf489c8c8c7b1a4671f82cfd9",
+      "bytes": 3440452
+    },
+    "work/march-source/plates/07.txt": {
+      "sha256": "cbe19059de8e2c933c141f67c88f5dbc0aad1b8db33a0162ddcc356a7d9dde5d",
+      "bytes": 1334
+    },
+    "work/march-source/plates/08.png": {
+      "sha256": "ae0032a1473fa6114ff5ae63f3f3dcec7db337d8f74ce8ad2b0aff8dd8f7a257",
+      "bytes": 3616596
+    },
+    "work/march-source/plates/08.txt": {
+      "sha256": "eaa49359143758a45c6d160832939f2d186b57269762d51a6617cfe8881bdc97",
+      "bytes": 1341
+    },
+    "work/march-source/plates/09.png": {
+      "sha256": "436310e4b1d3579fbbd2015b0ef6eec1a84f22e50139cd41220d3bd55de70c84",
+      "bytes": 3479058
+    },
+    "work/march-source/plates/09.txt": {
+      "sha256": "41ad77c98da199f8cfd280228b92cee02662d5e657befcfda248d0ba540d2490",
+      "bytes": 1343
+    },
+    "work/march-source/plates/10.png": {
+      "sha256": "3db1be6d598dff5ee9809a372615bfe69f6c73110e5183b8a9bf138a1f4ce828",
+      "bytes": 3251543
+    },
+    "work/march-source/plates/10.txt": {
+      "sha256": "42c27980042087af6a03426bde89c049f7e48e4db21794a11f05d501c9845aa3",
+      "bytes": 1369
+    },
+    "work/march-source/plates/11.png": {
+      "sha256": "d1de824ef2cd2d7396875486adfad42dc0e32477932c37037b1fa2c2943a224f",
+      "bytes": 3227129
+    },
+    "work/march-source/plates/11.txt": {
+      "sha256": "f4df5eb4e58ae89933f45542c6c98305470c6029aa16eb4c2a3b1a456acb051f",
+      "bytes": 1325
+    },
+    "work/march-source/plates/12.png": {
+      "sha256": "e469bebd0fd8b480f2c61c12094bd4e464add5f7e6a49ee3aaab7e7e4db3ce0c",
+      "bytes": 3276737
+    },
+    "work/march-source/plates/12.txt": {
+      "sha256": "01c33a93f8d182a57ba3bac96669ff0cff0ee900009059a139d8ced6a3388f68",
+      "bytes": 1320
+    },
+    "work/march-source/plates/13.png": {
+      "sha256": "5f8711229a6782d33786718ed85092221053a825d502b1b560805869aaa5a914",
+      "bytes": 3610029
+    },
+    "work/march-source/plates/13.txt": {
+      "sha256": "d4e81c5a5b6ed48125d976286cf36354acdc7374ad1c94a2b4a98ca5b84b6f76",
+      "bytes": 1310
+    },
+    "work/march-source/plates/14.png": {
+      "sha256": "11b54c6abedcb0941506e7bbbc8ba63764d9e52fba9866cdbd9145810d92f379",
+      "bytes": 2939972
+    },
+    "work/march-source/plates/14.txt": {
+      "sha256": "3333a76dc55b46f470c281f7cd8b62b50fb6ffbab3de6251111d474c297278c3",
+      "bytes": 1326
+    },
+    "work/march-source/plates/15.png": {
+      "sha256": "d9e9ae80126c2cc9838143217e666d3e1066a64869de7bfa3869f3a79a096b93",
+      "bytes": 3404823
+    },
+    "work/march-source/plates/15.txt": {
+      "sha256": "bac6daa53adc2a4dc31b4d442d5622f9d416bdcc150499e8f049413604ecf602",
+      "bytes": 1338
+    },
+    "work/march-source/plates/16.png": {
+      "sha256": "01f2832fe98958fa721ff1f7e99efce0fddb519ebdd5f27b894569c1dd3ed5d9",
+      "bytes": 3341583
+    },
+    "work/march-source/plates/16.txt": {
+      "sha256": "97a4147863b20efa2a1dbe32c2b14bf53d4889fefa10f1809182c6664fa9ada9",
+      "bytes": 1321
+    },
+    "work/march-source/plates/17.png": {
+      "sha256": "4cadfd665d58fbf4834e8c89f7e343ef75f5a813c143937164bd78270ed034dc",
+      "bytes": 3224686
+    },
+    "work/march-source/plates/17.txt": {
+      "sha256": "f0af9e0f0913efcb30def104e933cf5447f877b84773fcbbe9a6c95724f90931",
+      "bytes": 1311
+    },
+    "work/march-source/plates/18.png": {
+      "sha256": "157b93283fce66aa56425a6e8d9d273a1e2efba0c033af147843004072e4419b",
+      "bytes": 3349624
+    },
+    "work/march-source/plates/18.txt": {
+      "sha256": "0ad511bc32a1e9eab4556b143008cfe2f0690e748a938f542ee1b87a01f36b30",
+      "bytes": 1329
+    },
+    "work/march-source/plates/19.png": {
+      "sha256": "a08a9f7b235bf7337db229f3000a467acdec049d9bffe57c31a81dd5fff90c9e",
+      "bytes": 3201192
+    },
+    "work/march-source/plates/19.txt": {
+      "sha256": "27c06231a1ed071382ea6c0913b4366be0004c0bc529b656a59c75d9aa197d51",
+      "bytes": 1353
+    },
+    "work/march-source/plates/20.png": {
+      "sha256": "cf2d15369a35be2f8a843cda3bf5c88b1d4c044e9f88948a2e53be7cf4e0a025",
+      "bytes": 3430080
+    },
+    "work/march-source/plates/20.txt": {
+      "sha256": "f643c4a459c987199a145f71d5df4c546b526a3b9d40281afc47e9bd704cbaea",
+      "bytes": 1340
+    },
+    "work/march-source/plates/21.png": {
+      "sha256": "b915fc2e3507b9c3c1099b68b0146493258de0de1e549616b7eedcd971bebfb4",
+      "bytes": 3213353
+    },
+    "work/march-source/plates/21.txt": {
+      "sha256": "5d5385155ad20e7848569b787b23dd65a8569480aa278a9459a8dcfe4c359fb5",
+      "bytes": 1335
+    },
+    "work/march-source/plates/22.png": {
+      "sha256": "f5192e2604d60085a70efb19611ba4da4791bf59d75136dbc4410698c0267aea",
+      "bytes": 3126349
+    },
+    "work/march-source/plates/22.txt": {
+      "sha256": "59a1c62ea03a31e52c436079e898482c0ed1a26696d1d8fa05070c045d9b6ae9",
+      "bytes": 1336
+    },
+    "work/march-source/plates/23.png": {
+      "sha256": "ba3d112757fa977bb34fedf912bb859ac0fc1199fed04e603aa912978ea34fd2",
+      "bytes": 3362422
+    },
+    "work/march-source/plates/23.txt": {
+      "sha256": "120fdc72c194e9f86620fa47ec437d658f0184fb8cd808f0f17de3afafb4fa5e",
+      "bytes": 1344
+    },
+    "work/march-source/plates/24.png": {
+      "sha256": "e57f9753ba9f98bf80a199be5557af861549ef65f28310fddaafbd74a3bd643c",
+      "bytes": 3182769
+    },
+    "work/march-source/plates/24.txt": {
+      "sha256": "97c68470fdbd25371b456e0f4518be9fdb6f46e226a2b98212aaf475b3915f71",
+      "bytes": 1342
+    },
+    "work/march-source/plates/25.png": {
+      "sha256": "dce71be56c20af504b2d5d5ae5b0d3c470171d9276bce8957d7395f75793f307",
+      "bytes": 3181480
+    },
+    "work/march-source/plates/25.txt": {
+      "sha256": "446e22e0fc936147781d06d5ae218066bc2b44ee60e9f7426035d152bda5f2c4",
+      "bytes": 1351
+    },
+    "work/march-source/plates/28.png": {
+      "sha256": "9c89868673a26561de68571e47c9fde19a6e69272505fea37a533b267a64508e",
+      "bytes": 3698992
+    },
+    "work/march-source/plates/28.txt": {
+      "sha256": "7017b0b5c8125256b32ce2ea4dd5b835654e8afd1850fcb1c744fb3fe126a865",
+      "bytes": 1367
+    },
+    "work/march-source/plates/31.png": {
+      "sha256": "a04cf2c5cf432120f45da7b784c4d7fb5c67c8c2ac3fe7fb98660c4525cb0390",
+      "bytes": 3422020
+    },
+    "work/march-source/plates/31.txt": {
+      "sha256": "b11195de168597b283b3a784cc3445ef000f529f5bd73d4bd67a5c362124ffec",
+      "bytes": 1383
+    },
+    "work/saint-source/turnarounds/ada_quill-rear.webp": {
+      "sha256": "6cd568ee7f260a647a47469fe8c022a5327f1b6ac0811823ec7d1263c56a3ffd",
+      "bytes": 106362
+    },
+    "work/saint-source/turnarounds/basin_skate-rear.webp": {
+      "sha256": "a4d60207bce3717a8159161f87388d6f8d596b07e86844aed9e026945af33468",
+      "bytes": 77014
+    },
+    "work/saint-source/turnarounds/chalice_adder-rear.webp": {
+      "sha256": "44f27947f0bbb62626f64ee8544d5a50d291b0113c267b320caa456adcc255bf",
+      "bytes": 92366
+    },
+    "work/saint-source/turnarounds/elian_toll-rear.webp": {
+      "sha256": "c1a2e3a65986527aa7cbcd46ea1074a3f4a8fd6eb19cdecb11fe67c47e4737fd",
+      "bytes": 115430
+    },
+    "work/saint-source/turnarounds/iolan_reed-rear.webp": {
+      "sha256": "131f97276f64979b57d23957ff0dc429534dae89d158ef7ac73343fc27bd7c34",
+      "bytes": 118208
+    },
+    "work/saint-source/turnarounds/linen_moth-rear.webp": {
+      "sha256": "7f9337339b73483042350a95822adad4fea721164decc10f8b1eb21409667270",
+      "bytes": 93728
+    },
+    "work/saint-source/turnarounds/mara_wick-rear.webp": {
+      "sha256": "af76e962cf27962dc38acaba834e2a304d4fedf1cb1ec0473bdbfea7ed8d4c52",
+      "bytes": 76388
+    },
+    "work/saint-source/turnarounds/mercy_heron-rear.webp": {
+      "sha256": "6c759619a3f59082d916cc39ce78094419ff6d67f50c267dc8e0d1a93a5589a1",
+      "bytes": 84210
+    },
+    "work/saint-source/turnarounds/nerin_veil-rear.webp": {
+      "sha256": "34be01e43053d1e94461bdeb9fd7e6be3be2f4899ead37fec8e8286925c4862d",
+      "bytes": 164436
+    },
+    "work/saint-source/turnarounds/orrin_wake-rear.webp": {
+      "sha256": "00b9dd05ae4f60ab27ef4783b57cd38147869ab3e93ebd1268b9aebef90a22a1",
+      "bytes": 75710
+    },
+    "work/saint-source/turnarounds/pall_courser-rear.webp": {
+      "sha256": "aff923442d11032b939c258da812c3c6fe0d72e5a55f643bc77b153cb6f5c2ac",
+      "bytes": 82908
+    },
+    "work/saint-source/turnarounds/reliquary_beetle-rear.webp": {
+      "sha256": "db155a5208397069b9ba9ccd816d47ceb7987335a76c2ba1ba2f9dd0fe10c38b",
+      "bytes": 84508
+    },
+    "work/saint-source/turnarounds/sister_sile-rear.webp": {
+      "sha256": "d1419a91a2ba3170d6845f3014f3183004e1e035cb8b9eeeff779f3e81bea6e5",
+      "bytes": 79752
+    },
+    "work/saint-source/turnarounds/vesper_cant-rear.webp": {
+      "sha256": "caa240e5e572780a605c2226d9e3e61b9c553c963f53676f211cbdfcf15e3821",
+      "bytes": 118890
+    },
+    "work/saint-source/turnarounds/vigil_stag-rear.webp": {
+      "sha256": "ad3289dd0a7ed71b4978556cf82ecf121b59ee82b4a0a6c0108ae52f985353d4",
+      "bytes": 75550
+    },
+    "work/saint-source/turnarounds/votive_hound-rear.webp": {
+      "sha256": "dfb002f5374bf0fc6d8c90f9e6b29ec30ac3fe53c5a021551e0d5b2cedb65416",
+      "bytes": 90618
+    },
+    "work/saint-source/turnarounds/index.json": {
+      "sha256": "fbff32a31fa477de0f7689bc0d3305023f7545c0152025b08002e14617a42939",
+      "bytes": 608
     }
   }
 }
