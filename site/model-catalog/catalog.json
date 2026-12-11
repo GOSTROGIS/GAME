@@ -1,5 +1,5 @@
 {
-  "revision": "6279c6093ffe17ce54e2cc4d17de42dfa21dfe20",
+  "revision": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -2994,58 +2994,58 @@
       }
     },
     "bestiary/wheel_porter": {
-      "model": "work/actor-drafts/bestiary/wheel_porter/textured.glb",
-      "sha256": "16c935bb077303aaeefacaa5f9ba06fc144c600f10d410324bec143b0940478f",
-      "bytes": 4901288,
+      "model": "work/actor-drafts/bestiary/wheel_porter/wheel-porter-authored.glb",
+      "sha256": "9628f947a8eb7d8b631325598405309d8e0b987f184782dd2bb3bd3476e9849d",
+      "bytes": 4911364,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796968329,
+        "commit": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c"
       }
     },
     "bestiary/wax_driver": {
-      "model": "work/actor-drafts/bestiary/wax_driver/textured.glb",
-      "sha256": "287f6dd8e033b821331db729fbd5a8a8e67e7cd51050b0cb2aab69911067818b",
-      "bytes": 3445688,
+      "model": "work/actor-drafts/bestiary/wax_driver/wax-driver-authored.glb",
+      "sha256": "7e5a86f00389aa8a941ec6519e4ccbd02b3409fead021821d217c1c9807db6fb",
+      "bytes": 3715580,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796968329,
+        "commit": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c"
       }
     },
     "bestiary/route_surgeon": {
-      "model": "work/actor-drafts/bestiary/route_surgeon/textured.glb",
-      "sha256": "112f7d4d08962576973660ea42ef22d14eee7047d1ab97624b5a114156cca2ea",
-      "bytes": 3000140,
+      "model": "work/actor-drafts/bestiary/route_surgeon/route-surgeon-authored.glb",
+      "sha256": "e49807af3ff91f44425a6048863f3befc824ac9de3c5a57d88e308cfb0d8fad2",
+      "bytes": 4279736,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796968329,
+        "commit": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c"
       }
     },
     "bestiary/last_outrider": {
-      "model": "work/actor-drafts/bestiary/last_outrider/textured.glb",
-      "sha256": "e75ac6fa2867c157046f46f3cc46288f9702ff118b2033da7bbbf2980eb3bc57",
-      "bytes": 3831144,
+      "model": "work/actor-drafts/bestiary/last_outrider/last-outrider-authored.glb",
+      "sha256": "39a940dd7aaf83cd973238a8009e603f3e6db33ac646fe298ff2b090f587d9c0",
+      "bytes": 5915488,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796968329,
+        "commit": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c"
       }
     },
     "bestiary/empty_caravan": {
-      "model": "work/actor-drafts/bestiary/empty_caravan/textured.glb",
-      "sha256": "0fa508abe1d3f0d553a7fd5f9e7dda5a68c8c5901f4bc588a91ef3d290442b39",
-      "bytes": 4491888,
+      "model": "work/actor-drafts/bestiary/empty_caravan/empty-caravan-authored.glb",
+      "sha256": "a16ca9db6ad372f08b680db3eebb8a92b149b942eedbe2931c86f7a44a352324",
+      "bytes": 5928632,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796968329,
+        "commit": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c"
       }
     },
     "bestiary/destination_erased": {
