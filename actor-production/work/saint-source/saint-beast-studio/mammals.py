@@ -40,9 +40,6 @@ def courser():
     for j in range(11):
         o=j*.57
         ribbon('swept tail',[(28-o*.65,34+o,4+.17*j),(19-o*.45,50+o,5+.16*j),(13+o*.34,63+o,5.6+.19*j),(8+o*.34,77+o*.5,7+.15*j),(3+o*.33,85.5+o*.55,7.8+.21*j)],[.55,1.15,.72,.45,.02],'fur','Tail')
-    for j in range(8):
-        x=36+j*3.4;y=31+3*sin(j*.86);le=8+6*sin(j*1.29)**2
-        ribbon('funerary saddle fringe',[(x,y,-4),(x+1,y+le*.52,-5.9),(x-2,y+le,-6.1)],[1.05,1.55,.03],'cloth','Body')
     bridle((70,8,-5),(76,14,-5.1),(78,21,-4.7),h);bell(64.8,45,-5,1.35,'Body')
     return ['Long equine bridge and downward muzzle were fitted to the painted head; the two nostrils and ears have real separation.','Three planted legs and one high flexed foreleg follow four separately modelled chains.','Layered wind-torn mane, ragged saddlecloth and long tail locks extend behind the haunch.']
 def stag():
@@ -107,6 +104,7 @@ def ram():
     for j in range(6):
         x=28+j*6.1;y=37.3-1.4*j
         ribbon('procession harness',[(x,y,-2),(x+1,y+6,-6),(x,y+15,-7.2),(x-1,y+23,-7.)],[.82,1.5,1,.5],'cloth','Body');bell(x-.8,y+24.4,-7.3,.72,'Body')
+    chain((73,17,-4),(77,36,-4),1.0,'Neck',10)
     bell(77,39,-4,3.1,'Neck')
     return ['Two asymmetrically foreshortened pearl horns curve around the head in real spirals, each with gilded growth ridges.','One foreleg is folded below the chest while the planted leg has a split hoof.','The wool bib, hanging procession bells and separate linen straps reproduce the painted load.']
 def fox():

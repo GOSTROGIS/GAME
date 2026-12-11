@@ -1,0 +1,97 @@
+{
+  "model": "model.glb",
+  "sha256": "ed47c15636c820174be4b94dddf642232375d8bc9140044bd9a942adcdee654d",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.22234135829916407,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.212692638721969,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "wingtip.L": {
+      "travel": 0.24815222821701488,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wingtip.R": {
+      "travel": 0.23810138766172212,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "vessel": {
+      "travel": 0.1634447934753724,
+      "fixed": "head",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.07053049201868238,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.07045025910672918,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "orrin_wake",
+  "referenceSha256": "052393b3219261e277552cd9c9e7f60c5d91bb611fca796961821145af8979e2",
+  "rearReferenceSha256": "00b9dd05ae4f60ab27ef4783b57cd38147869ab3e93ebd1268b9aebef90a22a1",
+  "views": {
+    "front": "9b381ebfcb09d607ca4e95d28368d457f449ec054e8dbb929cf3d18cb06bad91",
+    "side": "3240b6beeafe1aa6f6f678da95e4ac799eb6ae324f95a5a3f0bade3970c119e1",
+    "rear": "53b22e1b2a1e34a4361c38dea41b56a2cfeeb1e543f4af528a31d66a8c3cee82",
+    "combat": "d32196c01ddcb781b56e41551e601cfe1c6d3ce320b4f2df079c2a0e5c60dd12"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.22234135829916407,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.212692638721969,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      },
+      "wingtip.L": {
+        "travel": 0.24815222821701488,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "wingtip.R": {
+        "travel": 0.23810138766172212,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      },
+      "vessel": {
+        "travel": 0.1634447934753724,
+        "fixed": "head",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.07053049201868238,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.07045025910672918,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 130255,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "A narrower tailored back and layered cloth pockets keep his wire hamper visible between his hands."
+  ],
+  "embeddedImages": 3
+}

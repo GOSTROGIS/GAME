@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "4c9ee78d8356f4179aa98cc8a524b3117f05428bb3ef10a928a8b2ccea7d7f27",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.19501128165607304,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2604432058733072,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.17937784343318552,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.3366598157832452,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.13253500902326817,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.03591518189650145,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.03679300256728593,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.07339121495622904,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "nerin_veil",
+  "referenceSha256": "76eda4dee4ebb67362654b8755b8d441e8e1414a4979e018904ce59bf1a916f8",
+  "rearReferenceSha256": "34be01e43053d1e94461bdeb9fd7e6be3be2f4899ead37fec8e8286925c4862d",
+  "views": {
+    "front": "333ec6861e8d44d329125707117c20d383483148e77ce36158223cca92ae799f",
+    "side": "fb5c46d0ddadf6ba0e7bd19f243e6b6c99481d3b8494038aa4eec19334487733",
+    "rear": "49d1d55dfdf212337a88392a6d1f54b17e7206def68f9903729837671640a003",
+    "combat": "f8b7e2ece47d01ca0be87852433461144b05be02398e4f9662ec8833bbcd3e90"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.19501128165607304,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2604432058733072,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.17937784343318552,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.3366598157832452,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.13253500902326817,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.03591518189650145,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.03679300256728593,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.07339121495622904,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 84939,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Seated mask maker, inclined chin, broad sleeves and raised knees. He threads a folded breathing mask between his fingers."
+  ],
+  "embeddedImages": 2
+}

@@ -101,5 +101,6 @@ for view in selected:
         fixture.rotation_euler=(center-fixture.location).to_track_quat('-Z','Y').to_euler()
     scene.render.filepath=str((folder/(view+'.webp')).resolve())
     bpy.ops.render.render(write_still=True)
-(folder/'polish-source.json').write_text(json.dumps({'model':model.name,'sha256':hashlib.sha256(model.read_bytes()).hexdigest(),'blender':bpy.app.version_string,'size':480,'renderer':'render-actor-studio.py','views':selected},indent=2))
+(folder/'polish-source.json').write_text(json.dumps({'model':model.name,'sha256':hashlib.sha256(model.read_bytes()).hexdigest(),'blender':bpy.app.version_string,'size':scene.render.resolution_y,'renderer':'saint-studio/studio.py','views':selected},indent=2))
+
 

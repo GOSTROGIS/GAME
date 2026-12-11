@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "d72b386aa86754a0224d57e9e9525148904e136611b544b561109d3967823781",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.17523723630583313,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2902164110932095,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.33635407654648614,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.20403496703409274,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.08825256832149238,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.023073980641510592,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.023074000276025092,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.04753735524807861,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "iolan_reed",
+  "referenceSha256": "0abceef36f58a6ccd3ee4a904b538dbc02f6e62da8e24c7e54145d8cc8f95889",
+  "rearReferenceSha256": "131f97276f64979b57d23957ff0dc429534dae89d158ef7ac73343fc27bd7c34",
+  "views": {
+    "front": "4807e61081e1e0d7bee0ccb2387e01d8f216dcb579b467ac159933e31f15b43c",
+    "side": "6cc32767dfeb730354cddea3b2a20ca2e4189084b7394b127a27b48d3be2d224",
+    "rear": "b925cd59a9d21b3c34b5c17efbdac9e6d3172b1780bbc0a615f1d4be85565480",
+    "combat": "6fb3e10aea8b6f533f3fe8691eac03a56b149cbfc2f7dea492c05737b2435956"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.17523723630583313,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2902164110932095,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.33635407654648614,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.20403496703409274,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.08825256832149238,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.023073980641510592,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.023074000276025092,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.04753735524807861,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 75569,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Boatman with an outstretched offering hand and slanting pole. Split red-lined robes expose a forward bare foot."
+  ],
+  "embeddedImages": 2
+}

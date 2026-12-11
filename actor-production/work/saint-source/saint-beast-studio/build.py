@@ -244,8 +244,8 @@ for record in records['beasts']:
     aspect=atlas.size[0]/atlas.size[1]
     if abs(aspect-1)>.07:
         v=[(x*aspect,y,z) for x,y,z in v]
-        for b,(head,tail,parent) in bones.items():
-            head.x*=aspect;tail.x*=aspect
+        for b,(bone_head,bone_tail,parent) in bones.items():
+            bone_head.x*=aspect;bone_tail.x*=aspect
     decisions.append('Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh.')
     arm,ob=make_skin();modelfile=folder/'model.glb'
     bpy.ops.export_scene.gltf(filepath=str(modelfile),export_format='GLB',export_animations=False,export_materials='EXPORT',export_yup=True)

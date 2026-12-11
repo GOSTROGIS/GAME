@@ -23,8 +23,15 @@ def mammal_trim(form):
         halo(71.8,9.3,-.2,6.1,8.1,'Head',.32)
         locks('crest and mane',[(67.5,9,-1.5,2.8,3.8,12),(63,18,-1,4,4.5,15),(60,27,-1,4,4.8,16),(55,34,-1,3,5.5,13)],68,w='Neck')
         locks('tail hair',[(28,34,4,1.8,1.8,13),(22,46,5,2.3,1.8,20),(16,60,6,1.5,1.5,18),(10,73,7,1.3,1,12)],70,w='Tail')
-        for j in range(10):
-            x=36+j*2.55;y=32+4*sin(pi*j/10);cloak_strip((x,y,0),(x-1.2,y+7,-5.3),(x-4,y+17+3*sin(j),-6.6),1.03)
+        for j in range(24):
+            t=j/23;x=37+j*1.07;y=34+3*sin(pi*t)-3*t
+            lengths=10+5.4*sin(j*.83)**2
+            pts=[(x,y,0),(x-1.12,y+5,-5.2),(x-2.9,y+lengths*.73,-6.25),(x-4.1+sin(j),y+lengths,-5.98)]
+            tube('worn shroud fringe',[(*p,r,r*.47) for p,r in zip(pts,[.11,.49,.32,.037])],'brocade','Body',n=7,steps=3)
+        for j in range(23):
+            t=j/22;x=69.2-12.8*t;y=9.8+22.6*t;ll=4+6*sin(t*pi)
+            pts=[(x,y,-2.7),(x-ll*.33,y-3,-3.1),(x-ll*.72,y-3.7-t*2,-3.6),(x-ll,y-1+t*2,-3.3)]
+            tube('wind-torn mane crest',[(*p,r,r*.53) for p,r in zip(pts,[.4,.32,.23,.022])],'guard','Neck',n=6,steps=2)
         for s in [-1,1]:
             chain((70,9,-2+s*3.1),(74,18,-2+s*2.6),.5,'Head')
             chain((74,18,-2+s*2.6),(69,29,-2+s*4.6),2.1,'Neck')

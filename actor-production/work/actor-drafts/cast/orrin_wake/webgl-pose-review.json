@@ -1,12 +1,12 @@
 {
-  "sha256": "8d57f3a9d25b92094400afc1f8bce8eb935ff842c647fb2900a34805d5324443",
-  "joint": "wing.L",
+  "sha256": "ed47c15636c820174be4b94dddf642232375d8bc9140044bd9a942adcdee654d",
+  "joint": "wingL",
   "bones": 21,
-  "skinnedMeshes": 9,
-  "sampledVertices": 5143,
-  "movedVertices": 606,
-  "peakTravelInModelDiagonals": 0.1559686697273568,
-  "changedPixels": 15229,
-  "modelPixels": 69574,
+  "meshes": 15,
+  "sampledVertices": 8170,
+  "movedVertices": 383,
+  "peakTravelInModelDiagonals": 0.14426122056851318,
+  "changedPixels": 3244,
+  "modelPixels": 14551,
   "animationClips": 0
 }
