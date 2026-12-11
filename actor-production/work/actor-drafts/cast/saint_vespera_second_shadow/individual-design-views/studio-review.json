@@ -1,0 +1,14 @@
+{
+  "model": "textured.glb",
+  "sha256": "87e7c2b5970a1c8c43fcbece1442e1dd79364bf9e36b893c2231ed681974425d",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ],
+  "rendererSha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
+}

@@ -1,0 +1,38 @@
+{
+  "hand.R": {
+    "spearTravel": 0.2054676520319593,
+    "rigidError": 1.0649050013191287e-07,
+    "shinTravel": 0.0,
+    "shinSamples": 845
+  },
+  "forearm.R": {
+    "spearTravel": 0.22972515891849069,
+    "rigidError": 1.111394639807521e-07,
+    "shinTravel": 0.0,
+    "shinSamples": 845
+  },
+  "upper_arm.R": {
+    "spearTravel": 0.3020682775972005,
+    "rigidError": 8.055085029556503e-08,
+    "shinTravel": 0.0,
+    "shinSamples": 845
+  },
+  "hand.L": {
+    "spearTravel": 1.004916078987235e-07,
+    "rigidError": 8.140963758377597e-08,
+    "shinTravel": 0.0,
+    "shinSamples": 845
+  },
+  "shin.R": {
+    "spearTravel": 1.004916078987235e-07,
+    "rigidError": 8.140963758377597e-08,
+    "shinTravel": 0.03897778000495125,
+    "shinSamples": 845
+  },
+  "thigh.R": {
+    "spearTravel": 1.004916078987235e-07,
+    "rigidError": 8.140963758377597e-08,
+    "shinTravel": 0.11550248361467771,
+    "shinSamples": 845
+  }
+}

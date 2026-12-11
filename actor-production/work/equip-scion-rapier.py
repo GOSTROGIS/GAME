@@ -4,12 +4,25 @@ import bpy,math,numpy as np,json
 from mathutils import Vector
 w=Path(__file__).resolve().parent;d=w/'actor-drafts/origins/oathless_scion'
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.import_scene.gltf(filepath=str(d/'diffused-.035-traced-rig.glb'))
+bpy.ops.import_scene.gltf(filepath=str(d/'landmark-traced-distal-torso-inset-spread-0.1-rig.glb'))
 rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE')
 m=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.vertex_groups.get('pelvis'))
 p=np.array([tuple(m.matrix_world@v.co) for v in m.data.vertices]);h=float(np.ptp(p[:,2]))
 b=rig.data.bones['hand.R']
 hand=rig.matrix_world@b.tail_local
+# Keep glove vertices at the grip fixed to the same pivot as the weapon.
+palm=m.vertex_groups['hand.R']
+for v,world in zip(m.data.vertices,p):
+    distance=np.linalg.norm(world-np.array(hand))/h
+    if distance>=.042:continue
+    blend=float(np.clip((.042-distance)/.025,0,1));blend=blend*blend*(3-2*blend)
+    original={g.group:g.weight for g in v.groups}
+    adjusted={i:val*(1-blend) for i,val in original.items()}
+    adjusted[palm.index]=adjusted.get(palm.index,0)+blend
+    kept=sorted(adjusted,key=adjusted.get,reverse=True)[:4];total=sum(adjusted[i] for i in kept)
+    for i in original:m.vertex_groups[i].remove([v.index])
+    for i in kept:
+        if adjusted[i]>0:m.vertex_groups[i].add([v.index],adjusted[i]/total,'REPLACE')
 axis=Vector((-.26,-.045,-1)).normalized();right=Vector((1,0,-.26)).normalized();depth=axis.cross(right).normalized()
 def xyz(u,v,z):return hand+h*(right*u+depth*v+axis*z)
 def mat(name,color,rough,metal):
