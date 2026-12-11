@@ -1,5 +1,5 @@
 {
-  "revision": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3",
+  "revision": "35a69bff3c18517cca870a3a617fdc77f8dab588",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -552,36 +552,36 @@
       }
     },
     "cast/arch_lumen_seraphel_orr": {
-      "model": "work/actor-drafts/cast/arch_lumen_seraphel_orr/textured.glb",
-      "sha256": "4552f4740f6c8f9282575930ca663392a41ac09d0e1c82bb54d2c9c76eb853a4",
-      "bytes": 3640436,
+      "model": "work/actor-drafts/cast/arch_lumen_seraphel_orr/arch-lumen-seraphel-orr-authored.glb",
+      "sha256": "f9842525dfedbb5e3bad642204b601279f73407da15812d1d824814d0867bfff",
+      "bytes": 6767032,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796955848,
+        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
       }
     },
     "cast/canoness_vael_kindly_knife": {
-      "model": "work/actor-drafts/cast/canoness_vael_kindly_knife/textured.glb",
-      "sha256": "c4e2cfb7f5ce8710bf871212c4f45e50e18ce0545e7cfd412794743f9077267b",
-      "bytes": 3205168,
+      "model": "work/actor-drafts/cast/canoness_vael_kindly_knife/canoness-vael-kindly-knife-authored.glb",
+      "sha256": "903f9d798708e9f90ad94e06fdfc9c3ed14ebbaf3c3a1ca39e3b54460fc7f891",
+      "bytes": 5917348,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796955848,
+        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
       }
     },
     "cast/deacon_halix_bell_of_noon": {
-      "model": "work/actor-drafts/cast/deacon_halix_bell_of_noon/textured.glb",
-      "sha256": "71432040eb3b73f4cf4b6130723e0cae667d342e60fd3fed5b057933d4e26ecc",
-      "bytes": 3630424,
+      "model": "work/actor-drafts/cast/deacon_halix_bell_of_noon/deacon-halix-bell-of-noon-authored.glb",
+      "sha256": "e110d3ffe68b11af0533858151792e4e56468673284b8f19bb16cfa5d804cda3",
+      "bytes": 4610308,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796955848,
+        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
       }
     },
     "cast/saint_vespera_second_shadow": {
@@ -695,14 +695,14 @@
       }
     },
     "cast/ilar_rook_unhoused_shadow": {
-      "model": "work/actor-drafts/cast/ilar_rook_unhoused_shadow/textured.glb",
-      "sha256": "42a7770582b17d168d6df30a374b682c9f2da609dfbad2602dbb98f7cbb9a2f3",
-      "bytes": 2673688,
+      "model": "work/actor-drafts/cast/ilar_rook_unhoused_shadow/ilar-rook-unhoused-shadow-authored.glb",
+      "sha256": "497325c1d48e70603a20141f89658f827c7542f9fcec0e425a65235087db8504",
+      "bytes": 3853524,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796955848,
+        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
       }
     },
     "cast/oren_lusk_last_calendarer": {
@@ -717,14 +717,14 @@
       }
     },
     "cast/ilyen_doorborn_outer_age": {
-      "model": "work/actor-drafts/cast/ilyen_doorborn_outer_age/textured.glb",
-      "sha256": "281af80d22f5e80eabddba09e92f7ad06053dfe17bf866f59598fa1c301e683c",
-      "bytes": 2605228,
+      "model": "work/actor-drafts/cast/ilyen_doorborn_outer_age/ilyen-doorborn-outer-age-cast-rig.glb",
+      "sha256": "dc40c8587119d6ca355f86d530fd7a7f60ad77a952255ca062214c2ef44938a7",
+      "bytes": 4366592,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796955848,
+        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
       }
     },
     "cast/sava_quiet_thirteenth_auditor": {
@@ -870,14 +870,14 @@
       "candidatePortrait": true
     },
     "cast/hobb_marr_shade_driver": {
-      "model": "work/actor-drafts/cast/hobb_marr_shade_driver/textured.glb",
-      "sha256": "3ce246a248e499104ac8168fb18be8bdefb8f66247b53ff50a56ad1ce7d1b4b5",
-      "bytes": 4937772,
+      "model": "work/actor-drafts/cast/hobb_marr_shade_driver/hobb-marr-shade-driver-cast-rig.glb",
+      "sha256": "d7cc05ce8e5b05517e191967b3a63d6bfb15f2dc4a8fad997a2bb42310dc6d99",
+      "bytes": 6032540,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "timestamp": 1796955848,
+        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
       }
     },
     "cast/tima_vale_twice_born": {
@@ -1006,14 +1006,14 @@
       "candidatePortrait": true
     },
     "cast/subcanon_liora_seventh_apology": {
-      "model": "work/actor-drafts/cast/subcanon_liora_seventh_apology/textured.glb",
-      "sha256": "03d89011247a9df9b676815339cf5dccc790957c88d999e90b0bc301afa66745",
-      "bytes": 5848256,
+      "model": "work/actor-drafts/cast/subcanon_liora_seventh_apology/subcanon-liora-seventh-apology-cast-rig.glb",
+      "sha256": "d908269337ac66711f9cb7d7764366259460054530e81b7841b8e2e89d761112",
+      "bytes": 9579592,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "timestamp": 1796955848,
+        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
       },
       "candidatePortrait": true
     },
