@@ -1,5 +1,5 @@
 {
-  "revision": "b83a26703712cad9e2c4f916d9b46cab96542b33",
+  "revision": "3a4bf66d0cde84d5c127c958d6f80d42f5a80ede",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3192,25 +3192,25 @@
       }
     },
     "bestiary/root_fingerling": {
-      "model": "work/actor-drafts/bestiary/root_fingerling/textured.glb",
-      "sha256": "39a5ff49f84d7de426c812f7834b4f55feeabba42f5203414798c2b2851f4dfc",
-      "bytes": 5220544,
+      "model": "work/actor-drafts/bestiary/root_fingerling/root-fingerling-authored.glb",
+      "sha256": "dc452cea72384e3235c3d38d6fa58c17220d5dfaea7043812c41191af15c68a1",
+      "bytes": 6563804,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796969246,
+        "commit": "3a4bf66d0cde84d5c127c958d6f80d42f5a80ede"
       }
     },
     "bestiary/grave_cap": {
-      "model": "work/actor-drafts/bestiary/grave_cap/textured.glb",
-      "sha256": "adc294efcf1d901bdb260719dbbbb8422ab5dd036cd380d0b1953abe7737f391",
-      "bytes": 5133180,
+      "model": "work/actor-drafts/bestiary/grave_cap/grave-cap-authored.glb",
+      "sha256": "c77003d890201310df6e6501a78b4279c6d1c8dbb67b230d82e5e7da99082dcd",
+      "bytes": 3645272,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796969246,
+        "commit": "3a4bf66d0cde84d5c127c958d6f80d42f5a80ede"
       }
     },
     "bestiary/nerve_gardener": {
