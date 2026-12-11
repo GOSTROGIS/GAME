@@ -1,5 +1,5 @@
 {
-  "revision": "3a4bf66d0cde84d5c127c958d6f80d42f5a80ede",
+  "revision": "9e27c0b69d21d6b643c48e2edd6400f64ecb59d8",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3225,36 +3225,36 @@
       }
     },
     "bestiary/communion_walker": {
-      "model": "work/actor-drafts/bestiary/communion_walker/textured.glb",
-      "sha256": "331cbc6dddc21c627af3e867695b39ef8a41cf24b10b7b0d2ba54c6a5622cf95",
-      "bytes": 7067964,
+      "model": "work/actor-drafts/bestiary/communion_walker/communion-walker-authored.glb",
+      "sha256": "a83079b202120c6e127845eec028600a9e4f8c684334d46d58b36ec51a7dab43",
+      "bytes": 19103264,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796970346,
+        "commit": "9e27c0b69d21d6b643c48e2edd6400f64ecb59d8"
       }
     },
     "bestiary/pallid_sexton": {
-      "model": "work/actor-drafts/bestiary/pallid_sexton/textured.glb",
-      "sha256": "91ee5922d74069c3bd3435d9f382da44acbd233117f661d74994ec9a9506e1d6",
-      "bytes": 4496988,
+      "model": "work/actor-drafts/bestiary/pallid_sexton/pallid-sexton-authored.glb",
+      "sha256": "8884257191633c0a50869b980118b3bb6227eb28fd165a0bf3566226a315f470",
+      "bytes": 4044520,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796970346,
+        "commit": "9e27c0b69d21d6b643c48e2edd6400f64ecb59d8"
       }
     },
     "bestiary/orchard_below": {
-      "model": "work/actor-drafts/bestiary/orchard_below/textured.glb",
-      "sha256": "b0c0271e3fb052bc05463d9cab62125002ba7aee38625fd387ec69b92893a3fb",
-      "bytes": 8442580,
+      "model": "work/actor-drafts/bestiary/orchard_below/orchard-below-authored.glb",
+      "sha256": "af4f982c68b7a30029c61932ce7952b0db9892de44dad119eb110e4c033522b6",
+      "bytes": 16062512,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796970346,
+        "commit": "9e27c0b69d21d6b643c48e2edd6400f64ecb59d8"
       }
     },
     "bestiary/hawser_hand": {
