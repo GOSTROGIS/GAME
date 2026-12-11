@@ -10,6 +10,14 @@ try{
   assert.equal(await cards.count(),298);
   assert.equal(await page.locator('[data-spoiler="1"]:visible').count(),0);
   await page.locator('#model-spoilers').check();
+  const studio=page.locator('[data-model-card][data-studio="1"]');
+  if(await studio.count()){
+    await page.locator('#model-review').selectOption('studio');
+    assert.equal(await page.locator('[data-model-card]:visible').count(),await studio.count());
+    assert.equal(new URL(page.url()).searchParams.get('review'),'studio');
+    assert.match(await studio.first().getByRole('link',{name:'Render commit'}).getAttribute('href'),/github\.com\/GOSTROGIS\/GAME\/commit\/[0-9a-f]{40}$/);
+    await page.locator('#model-review').selectOption('');
+  }
   await page.locator('#model-family').selectOption('reed_coven');
   assert.equal(await page.locator('[data-model-card]:visible').count(),10);
   await page.locator('#model-search').fill('charm mite');

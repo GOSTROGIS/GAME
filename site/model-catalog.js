@@ -41,7 +41,15 @@ function update(){
   result.textContent=visible+' of '+cards.length+' models';
 }
 for(const el of [search,roster,family,review,spoilers])el.addEventListener('input',update);
-const entry=new URLSearchParams(location.search).get('entry');
+const params=new URLSearchParams(location.search);
+if(params.get('review')==='studio')review.value='studio';
+review.addEventListener('change',()=>{
+  const url=new URL(location.href);
+  if(review.value==='studio')url.searchParams.set('review','studio');
+  else url.searchParams.delete('review');
+  history.replaceState(null,'',url);
+});
+const entry=params.get('entry');
 const selected=entry&&cards.find(c=>c.dataset.key===entry);
 if(selected)search.value=selected.querySelector('h2').textContent;
 update();
