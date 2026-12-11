@@ -1,4 +1,4 @@
-"""Build the three bell revenants and verify the same models in Blender and Chrome."""
+"""Build the bell revenants and verify the same models in Blender and Chrome."""
 import os
 import subprocess
 import sys
@@ -7,7 +7,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 work = Path(__file__).resolve().parent
 blender = next((work/'portable-blender').glob('*/blender.exe'))
-joints = {'bell_without_tower':'front.R.0','ropewalker':'rope.outer','clapper_squire':'hammer'}
+joints = {'bell_without_tower':'front.R.0','ropewalker':'rope.outer','clapper_squire':'hammer',
+          'cracked_acolyte':'half.R','echo_sutler':'price.7'}
 
 def finish(actor):
     slug = actor.replace('_','-')

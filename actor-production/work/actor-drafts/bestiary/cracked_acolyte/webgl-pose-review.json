@@ -1,0 +1,13 @@
+{
+  "joint": "half.R",
+  "bones": 17,
+  "skinnedMeshes": 3,
+  "sampledVertices": 1741,
+  "movedVertices": 872,
+  "peakTravelInModelDiagonals": 0.09553003156510968,
+  "changedPixels": 44747,
+  "modelPixels": 91073,
+  "animationClips": 0,
+  "model": "cracked-acolyte-authored.glb",
+  "sha256": "c5669242fcc816b15804ffc01f5ec4f89e31d4ee0cf0a5abf187bdbed724af45"
+}

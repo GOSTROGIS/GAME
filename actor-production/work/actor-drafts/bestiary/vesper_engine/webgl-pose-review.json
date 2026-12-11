@@ -1,0 +1,13 @@
+{
+  "joint": "torso.inner",
+  "bones": 31,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2895,
+  "movedVertices": 337,
+  "peakTravelInModelDiagonals": 0.03030114253822979,
+  "changedPixels": 7313,
+  "modelPixels": 43533,
+  "animationClips": 0,
+  "model": "vesper-engine-authored.glb",
+  "sha256": "1b6e63a098f2a72ab00856d5e4bb6f9e7d2797d8477c8172ba15224de665e251"
+}

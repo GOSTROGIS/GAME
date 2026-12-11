@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "2d715fdd85cd92757735feeb78ceaf467e28aa3e47d5cc86f3bfc0704bb0a6a3",
+  "model": "vesper-engine-authored.glb",
+  "sha256": "1b6e63a098f2a72ab00856d5e4bb6f9e7d2797d8477c8172ba15224de665e251",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

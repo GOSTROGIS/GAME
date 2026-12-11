@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "ea7ff148a54f214893c30a42976f87468bc1d91f1f6f86bf58750183750f3e64",
+  "model": "echo-sutler-authored.glb",
+  "sha256": "fd7ccb1b49f6ab795eed7e54afedc00d345cddde58881e0b2421f8423e371370",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

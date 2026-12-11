@@ -1,0 +1,24 @@
+{
+  "sha256": "1b6e63a098f2a72ab00856d5e4bb6f9e7d2797d8477c8172ba15224de665e251",
+  "markerTranslation": 0.2,
+  "results": [
+    {
+      "marker": "shadow.0",
+      "adjacentMovingWireVertices": 400,
+      "stationaryOppositeVertices": 200,
+      "maxInterpolationError": 3.576278673200761e-08
+    },
+    {
+      "marker": "shadow.1",
+      "adjacentMovingWireVertices": 400,
+      "stationaryOppositeVertices": 200,
+      "maxInterpolationError": 4.1723251298364517e-08
+    },
+    {
+      "marker": "shadow.2",
+      "adjacentMovingWireVertices": 400,
+      "stationaryOppositeVertices": 200,
+      "maxInterpolationError": 3.576278681527434e-08
+    }
+  ]
+}

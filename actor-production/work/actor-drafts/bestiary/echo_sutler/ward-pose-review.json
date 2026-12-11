@@ -1,0 +1,147 @@
+{
+  "hood": {
+    "travel": 0.0681694686466688,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1366
+  },
+  "arm.R.0": {
+    "travel": 0.04615185244334003,
+    "stationaryMedian": 3.858226967328893e-06,
+    "sampledVertices": 910
+  },
+  "arm.R.1": {
+    "travel": 0.030626943981413902,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 494
+  },
+  "arm.R.2": {
+    "travel": 0.05104565229054384,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 200
+  },
+  "arm.L.0": {
+    "travel": 0.06273901711798582,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 689
+  },
+  "arm.L.1": {
+    "travel": 0.025566853968692467,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 258
+  },
+  "arm.L.2": {
+    "travel": 0.03696547047136177,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 397
+  },
+  "leg.R.0": {
+    "travel": 0.04986029709409095,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1110
+  },
+  "leg.R.1": {
+    "travel": 0.05249066049881604,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 617
+  },
+  "leg.R.2": {
+    "travel": 0.04164588381244653,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 463
+  },
+  "leg.L.0": {
+    "travel": 0.042759489291070145,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 948
+  },
+  "leg.L.1": {
+    "travel": 0.03816220940386004,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 856
+  },
+  "leg.L.2": {
+    "travel": 0.037955681950607265,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 433
+  },
+  "price.0": {
+    "travel": 0.028772215840687607,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 938
+  },
+  "price.1": {
+    "travel": 0.027811614812599948,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 938
+  },
+  "price.2": {
+    "travel": 0.02589040007929554,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 938
+  },
+  "price.3": {
+    "travel": 0.03357529621120357,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 938
+  },
+  "price.4": {
+    "travel": 0.03261201423006003,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 938
+  },
+  "price.5": {
+    "travel": 0.037428270053997736,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 938
+  },
+  "price.6": {
+    "travel": 0.036463276378715,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 938
+  },
+  "price.7": {
+    "travel": 0.03638860596564308,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 898
+  },
+  "memory": {
+    "travel": 0.029983840841712274,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 190
+  },
+  "chain.0": {
+    "travel": 0.07436808592862797,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 48
+  },
+  "chain.1": {
+    "travel": 0.049085182905547586,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 48
+  },
+  "chain.2": {
+    "travel": 0.051894226477037834,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 48
+  },
+  "chain.3": {
+    "travel": 0.07905040399623095,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 48
+  },
+  "chain.4": {
+    "travel": 0.06687659734297065,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 48
+  },
+  "chain.5": {
+    "travel": 0.05938526983505783,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 48
+  },
+  "geometry": {
+    "open shelf bays": 7,
+    "price bells": 8,
+    "empty price bell": "price.7"
+  }
+}
