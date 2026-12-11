@@ -467,12 +467,12 @@
    "sha256": "03e1c8254f5c46814b878ddeb0d537665e41f816efb8048f3b9017bb7acba7fd"
   },
   "outputs/drawerling-pose.png": {
-   "bytes": 145635,
-   "sha256": "733d4bf79335e267a7f89b43c9f5388231f990e6844a9ce30155d2862ba7569c"
+   "bytes": 149910,
+   "sha256": "dec34713301aae9ff040453e90d577158e9ce204996165f866126b7e7ff7abee"
   },
   "outputs/drawerling-rebuild.jpg": {
-   "bytes": 65392,
-   "sha256": "d44336db7036166361977b1e12ecbb8efe16e73acab5d62478265f685b6be763"
+   "bytes": 66800,
+   "sha256": "cb392e0346a78e8d899db08da7e42b283449df57ec72d15b6d89ba3460a33b75"
   },
   "outputs/drowned-deacon-pose.png": {
    "bytes": 166568,
@@ -587,16 +587,16 @@
    "sha256": "10e3f557dd05e26d2171fcc6f8a7136af3907b53906d4b38798dae3f9edaf3e4"
   },
   "outputs/folded-registrar-pose.png": {
-   "bytes": 202214,
-   "sha256": "6bf3021ad687ef2855b698ce5b5a0bdd4a320493db42c848c52b724c2a0e3dc9"
+   "bytes": 212198,
+   "sha256": "b0321623f7fe1307828a123acc871524514d9258a844981ae262f71e6571c3b8"
   },
   "outputs/folded-registrar-rebuild.jpg": {
-   "bytes": 102657,
-   "sha256": "7efe8a819dace1f0d97aa90d91b798e09170dd701294aea9d46d501b51b61bdb"
+   "bytes": 101181,
+   "sha256": "a2ff17669888fc10fb8f32e0fa3f00f80bfc0b703a75990bed687bc685946920"
   },
   "outputs/folded-registrar-studio-review.jpg": {
-   "bytes": 100223,
-   "sha256": "1847a875249974eeae36191efe75b9fecc7311b448c2b63cdef5857091e40c9a"
+   "bytes": 98010,
+   "sha256": "82f61b8eb39eaf8904748237356eb6517d45332635b9ef65cd3703fb82f06373"
   },
   "outputs/font-bearer-pose.png": {
    "bytes": 155979,
@@ -607,8 +607,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34638,
-   "sha256": "b9e0c635efddec4d90ce68c32072f355b8ed44526da93c346abd9adafa871018"
+   "bytes": 34639,
+   "sha256": "8ec76dcdb0623dccaac151bce49831ae0be46b392c266b0bfb518e88b261425f"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -807,8 +807,16 @@
    "sha256": "53a59a7b59e4e1cd148c5b50a8123f5752913f66c868affbc384f0a8763dfa49"
   },
   "outputs/master-cubit-pose.png": {
-   "bytes": 123617,
-   "sha256": "f69de58ef48d8bcf7804eb043c7f1c9d68009f0ff1be9256977c90eb7028e94f"
+   "bytes": 128571,
+   "sha256": "e1edd58e5dfebc336cf1a7499eefc5d05d58f8300f840c4ce7f8db389b8e6c97"
+  },
+  "outputs/master-cubit-rebuild.jpg": {
+   "bytes": 77222,
+   "sha256": "381dddb824cb0895d43cbcf76af862605d2d79735eda928e3e1222c0ce5da933"
+  },
+  "outputs/master-cubit-studio-review.jpg": {
+   "bytes": 76289,
+   "sha256": "0c18596f68daf28cc809613816ae7b47b4db8f44da99c916debebb3ae982a6a1"
   },
   "outputs/matron-empty-beds-pose.png": {
    "bytes": 195110,
@@ -1007,12 +1015,12 @@
    "sha256": "b3a7cbf390d5391ce2d781bf3a3e75022d396e76800b8175a1958dc187daec4b"
   },
   "outputs/plumb-line-butcher-pose.png": {
-   "bytes": 80035,
-   "sha256": "1efcc1c7ce8f4f9cd88f59623f96a7f3e5b309cf50c07f7b14a4f180bc8a17e0"
+   "bytes": 80182,
+   "sha256": "9ee1a93847bb6829ef70050bee5971d71c688c28d8a1eb912dc6d46ba13bd249"
   },
   "outputs/plumb-line-butcher-rebuild.jpg": {
-   "bytes": 56875,
-   "sha256": "898ef4a4f2d6895a8f4aeb661564c31b8a9b9030ddef8e58a0e3bd3d9ca465c9"
+   "bytes": 56915,
+   "sha256": "bf5c05e0ae31c2c22e3aeed7460c529ef38913aba458f5ba20a836cf109b1655"
   },
   "outputs/prince-thirteen-throats-pose.png": {
    "bytes": 130242,
@@ -1035,8 +1043,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24217,
-   "sha256": "ada296886dc85ad7e2b0d4fae7d05f460d6bc05e66493bb8ab75d146502a0bc2"
+   "bytes": 24213,
+   "sha256": "94be082d8b612842f74eae4074d981f1fb9042e77de0657662981aa90f1547ff"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1291,8 +1299,8 @@
    "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
   },
   "outputs/studio-model-repair-log.csv": {
-   "bytes": 14094,
-   "sha256": "b9d162f7cba9fb8569bcce2a78d4d37343b301ddb7227b5b09494a544dacf655"
+   "bytes": 14659,
+   "sha256": "fdbd599d8d4bf8e312667fce7b37c6ce35631842f5fa4b1cc094edc92e5ca834"
   },
   "outputs/subcanon_liora_seventh_apology-special-pose.png": {
    "bytes": 205222,
@@ -21891,8 +21899,8 @@
    "sha256": "2d608551f00d344e8d06080ef71b0ea1ef88678a8424caf0ba7ac3cebb998050"
   },
   "work/drawerling-measure.py": {
-   "bytes": 4650,
-   "sha256": "474ead029303a7dee30dd705ee94bde19a0d41160b3c4c0e55c987de24512adc"
+   "bytes": 5466,
+   "sha256": "52f78e368d12e82fbed50868d24c50e2a469acf8829fe9b6fba48700f211a51c"
   },
   "work/drowned-parish-props.py": {
    "bytes": 8600,
@@ -22027,8 +22035,8 @@
    "sha256": "332571335db8e1a12e80642d2188bffd51c370eaf806855a4b91e61938be0398"
   },
   "work/master_cubit-anatomy.py": {
-   "bytes": 7748,
-   "sha256": "ed873a5221b96605ace1d67f3e14f1d4b21cf2b8359027a54a523e58c6e132d4"
+   "bytes": 8432,
+   "sha256": "c3b4d3e111784c686bac4ba0b14b1a3ec7d1ac25aebe7200aa3a92b53894cb60"
   },
   "work/matron_empty_beds-ward.py": {
    "bytes": 7501,
@@ -22605,6 +22613,10 @@
   "work/test-keeper-swap.py": {
    "bytes": 2094,
    "sha256": "c409029c9fa5390ee58781e5131f3b3f5cc3281de9ba2b7073d91eecd19bd99e"
+  },
+  "work/test-measures-fold.py": {
+   "bytes": 1886,
+   "sha256": "129ef855fb97968b4ccef8605bcb66c986c1a160aede2a23e1e566ef29295076"
   },
   "work/test-millipede-wave.py": {
    "bytes": 2192,

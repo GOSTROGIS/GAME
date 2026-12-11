@@ -46,6 +46,17 @@ for cx,ybase,high,rr,dd in [(189,162,141,19,18),(153,160,87,10,24),(222,160,78,1
  for frac,sz in [(0,1.1),(.13,1),(.60,.92),(.68,1),(.72,.85)]:
   hh=ybase-high*frac;link('Gilt gallery',(cx,hh,dd),(cx,hh-3,dd),rr*sz,key,paint,steps=20)
  tube('Needle spire',[(cx,ybase-high*.68,dd),(cx,ybase-high*.77,dd),(cx,ybase-high*.83,dd),(cx,ybase-high,dd)],[rr,rr*.60,rr*.21,.5],paint,key,16,1,True)
+# Arched neck bearing ties the organ tower visibly into the arm socket and both shoulder trunnions.
+for dd in (-19,22):
+ ps=[(145,210,dd),(145,183,dd),(153,159,dd),(170,149,dd),(193,148,dd),(210,157,dd),(224,181,dd),(226,209,dd)]
+ tube('Arched gilt neck race',ps,[7,7,7,8,8,7,7,7],paint,'measure.tilt',12,.9,True)
+for xx in (149,223):
+ for yy in (159,203):
+  bandbeam('Through bearing',(xx,yy,-21),(xx,yy,29),7,'measure.tilt')
+for x,ywid in ((154,8),(189,15),(221,8)):
+ bandbeam('Gothic organ pedestal',(x,151,20),(x,171,20),ywid,'measure.tilt')
+for dd in (13,38):
+ section('Deep iron apron',[(194,312,dd,56,5),(194,318,dd,60,6),(194,338,dd,59,6),(194,343,dd,54,4)],'measure.tilt')
 def machine(n,ps,bs,rad):
  for j,(aa,bb) in enumerate(zip(ps,ps[1:])):
   a=np.array(aa);b=np.array(bb);v=b-a;ort=np.array([v[1],-v[0],0]);ort=ort/np.linalg.norm(ort)
@@ -93,3 +104,4 @@ def inspect():
  knots=[float(np.mean(ss)) for ss in split];assert len(knots)==14,knots
  units=[round(knots[2*i+1]-knots[2*i],2) for i in range(7)];assert max(units[:6])-min(units[:6])<.09 and 7.8<units[-1]<8.2,units
  return evidence(dict(equalUnitsThenPartial=units,layDownNormalizedHeightDrop=drop,soleDrift=drift,independentDigits=5))
+

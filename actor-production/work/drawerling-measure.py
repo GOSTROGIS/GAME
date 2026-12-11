@@ -73,3 +73,15 @@ for i,(u,v) in enumerate(wheelspots):
 for i,(u,v) in enumerate([(0,0),(1,0),(0,1),(1,1)]):
     p=pt(u,v,.015);axis=np.array([1 if u else -1,-.14,.25 if v else -.4])
     rod('Chalk axis inset',[p,p+axis*4.0],[1.35,.92],chalk,'axis.'+str(i))
+# Axle carriers bolt the wheels to the case even when seen from beneath.
+bonewhite.node_tree.nodes.get('Principled BSDF').inputs['Base Color'].default_value=(.18,.132,.093,1)
+grain=bonewhite.node_tree.nodes.new('ShaderNodeTexNoise');grain.inputs['Scale'].default_value=68
+rough=bonewhite.node_tree.nodes.new('ShaderNodeBump');rough.inputs['Strength'].default_value=.22;rough.inputs['Distance'].default_value=.011
+bonewhite.node_tree.links.new(grain.outputs['Fac'],rough.inputs['Height'])
+bonewhite.node_tree.links.new(rough.outputs['Normal'],bonewhite.node_tree.nodes.get('Principled BSDF').inputs['Normal'])
+for u,v in wheelspots:
+    c=pt(u,v,-.27)
+    for sign in [-1,1]:
+        p=pt(u,v,.015)+axial*sign*15
+        q=c+axial*sign*16
+        rod('Axle carrier',[p,p+[0,7,0],q],[3.9,3.5,3.1],iron,'cabinet',N=7)
