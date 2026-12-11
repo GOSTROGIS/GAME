@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "4c4e993431912bf60fd7bf00350a522f34470af386b8a6d12f18f9680f99eac5",
+  "model": "pelvis-paladin-authored.glb",
+  "sha256": "d314bb76461d58162450d4fef879b796300a6b68dd2454bd92326df8dfe31494",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

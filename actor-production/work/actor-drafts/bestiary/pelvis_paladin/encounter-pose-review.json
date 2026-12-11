@@ -1,0 +1,21 @@
+{
+  "sha256": "d314bb76461d58162450d4fef879b796300a6b68dd2454bd92326df8dfe31494",
+  "openRaysPerSocket": [
+    9,
+    9
+  ],
+  "blockedRaysInRollingStance": [
+    9,
+    9
+  ],
+  "independentGirdleTurnsDegrees": [
+    27.6,
+    -55.2,
+    82.8,
+    -110.4,
+    138.0,
+    -165.6,
+    193.20000000000002
+  ],
+  "restoredAfterRealignment": true
+}

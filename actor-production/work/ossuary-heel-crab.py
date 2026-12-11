@@ -13,7 +13,7 @@ for side in [-1,1]:
         knee=pos(82,44 if t<0 else 55,7+4*math.cos(i))
         mid=pos(123 if side<0 else 117,48 if t<0 else 90,-2+4*math.sin(t))
         end=pos(153 if side<0 else 139,44 if t<0 else 116,13+6*math.sin(t))
-        end[1]+=9 if t<0 else 0;end[0]-=8*math.sin(t);end[1]+=4*np.cos(i*.63)
+        knee[1]-=9; mid[1]-=8; end[0]-=side*(7+3*math.cos(t)); end[1]+=11 if t<0 else 6;end[0]-=8*math.sin(t);end[1]+=4*np.cos(i*.63)
         legs.append((tag,[a,knee,mid,end]))
         for j,(p,q) in enumerate(zip([a,knee,mid],[knee,mid,end])):bone(f'toe.{tag}.{j}',p,q,'carapace' if j==0 else f'toe.{tag}.{j-1}')
 tracks=[(177,108,30,.86,-.45),(153,70,35,1.,.31),(176,32,41,.83,-.48),(235,79,39,.75,.82)]
@@ -25,13 +25,14 @@ for k in ['heel.right','heel.left']:
     mod=ob.modifiers.new('Preserve cortical ridges','DECIMATE');mod.ratio=.36;bpy.ops.object.modifier_apply(modifier=mod.name)
     for f in me.polygons:f.use_smooth=True
     uv(ob);b.bind(ob,k)
-tooth('Central tarsal arch',(249,208,10),(241,140,10),39,12,'knuckle',root,'carapace')
+for i,(x,y) in enumerate([(228,160),(251,163),(268,168),(222,181),(246,184),(266,188),(237,198),(256,198)]):
+    tooth('Ventral tarsal plate',(x,y+11,19),(x+2,y-12,19),12,8,'knuckle',enamel,'carapace')
 for tag,path in legs:
     for j,(p,q) in enumerate(zip(path,path[1:])):
         key=f'toe.{tag}.{j}';v=q-p
         for k in range(3):
             start=p+v*(k/3);end=p+v*((k+1)/3)+norm(v)*.34
-            radius=(4.15-j*.86)*(1-k*.095)
+            radius=(5.7-j*1.12)*(1-k*.095)
             end[2]-=1.4*math.sin((k+1)*math.pi/3)
             tooth('Toe phalanx',start,end,radius,radius*.77,'fang' if j==2 and k==2 else 'knuckle',paint,key,.52)
             if k!=2 or j!=2:tooth('Knuckle cap',start-norm(v)*.68,start+norm(v)*1.0,radius*.84,radius*.70,'molar',enamel,key)

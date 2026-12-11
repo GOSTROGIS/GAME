@@ -40,8 +40,8 @@ for y in np.arange(93,294,12):
 # Both dental rows can advance into the space of a stolen bite pattern.
 for k in range(11):
     t=k/10;x=92+80*t;arc=4*math.sin(t*math.pi);z=-22-13*math.sin(t*math.pi)
-    tooth('Upper incisor of borrowed bite',(x,206+arc,z+1),(x+1,221+arc,z-1.5),4.45,4.2,'incisor',paint,'bite.upper')
-    tooth('Lower incisor of borrowed bite',(x+2,240+arc,z+.9),(x+1.6,229+arc,z-2),4.35,4,'incisor',paint,'bite.lower')
+    tooth('Upper incisor of borrowed bite',(x,206+arc,z+1),(x+1,223.7+arc,z-1.5),4.45,4.2,'incisor',paint,'bite.upper')
+    tooth('Lower incisor of borrowed bite',(x+2,240+arc,z+.9),(x+1.6,226.8+arc,z-2),4.35,4,'incisor',paint,'bite.lower')
 # Build broad cranial molars around the skull without masking the curved beak.
 tooth('Occipital tooth roots',(132,46,0),(140,111,3),30,21,'molar',jointmat,'head')
 for j,(y,cx,rad,depth) in enumerate([(46,139,15,14),(52,136,28,18),(62,132,35,22),(74,130,37,24),(87,132,35,22),(99,137,27,20)]):
@@ -62,44 +62,86 @@ for j,(a,c) in enumerate(zip(beak,beak[1:])):
     for k in [-1,0,1]:
         p=np.array(a)+[0,k*3.9,k*1.4];q=np.array(c)+[-.9,k*2.5,-.8]
         tooth('Curved beak built from incisors',p,q,r*.73,r*.64,'fang' if j>=3 else 'incisor',paint,'beak')
-# Layered enamel coverts step down to long, separate primary teeth.
-for side,path in wings.items():
-    direction=-1 if side=='R' else 1
-    for j,(a,c) in enumerate(zip(path,path[1:])):
-        a=np.array(a);c=np.array(c);bn=f'wing.{side}.{j}'
-        rod('Interlocked wing roots',[a,(a+c)*.5,c],[6,5,3.1],root,bn)
-        for k in range(6 if j<2 else 4):
-            t=k/(6 if j<2 else 4)
-            for row in [0,1]:
-                p=a*(1-t)+c*t+[direction*(row*4.5-2),0,row*3.2]
-                if j==0:vec=[direction*(9+9*t),16+t*13,3+t*4]
-                elif j==1:vec=[direction*(11+8*t),24+t*20,6+t*4]
-                else:vec=[direction*(4+8*t),24-t*3,3]
-                if side=='R' and j>=1:vec[0]*=.59
-                q=p+np.array(vec)*(1+row*.12)
-                tooth('Tapered enamel flight primary',p,q,5.1 if j<2 else 3.7,3.1,'fang',paint if row==0 else enamel,bn,1.3)
-    # Pointed distal spread is different on the two wings in the plate.
-    for j in range(6):
-        p=np.array(path[2])+[direction*(j-2)*2,0,j*.9]
-        target=(np.array([29+j*6,259+j*15,19+j*1.2]) if side=='R' else np.array([300-j*3.0,354-j*8,10+j*2.4]))
-        tooth('Separated trailing primary',p,target,4.4,3.4,'fang',paint,f'wing.{side}.2',2)
+# Coverts fold over long conical flight quills. Each feather is an individual tapered tooth.
+flight={
+ 'R':{
+  'joint':[(101,172,7),(76,178,11),(62,206,11)],
+  'primary':[((47,197),(27,248),4.0),((54,199),(34,281),5.2),((63,205),(48,308),5.6),((69,209),(64,346),6.8),((77,210),(78,333),6),((82,210),(88,309),5.1),((90,205),(94,286),4.8)],
+  'secondary':[((64,176),(34,228),4.8),((69,174),(40,251),5.4),((76,174),(49,263),5.5),((83,174),(60,276),6.0),((89,179),(73,270),5.8),((93,178),(86,250),4.7)],
+  'cover':[((69,160),(46,183),5.0),((73,161),(46,199),5.2),((76,160),(51,202),5.3),((80,165),(59,209),5.5),((86,163),(70,207),5.1),((87,170),(80,209),5.3)]
+ },
+ 'L':{
+  'joint':[(175,161,-5),(197,149,-10),(218,162,-13)],
+  'primary':[((204,183),(233,267),6.2),((209,178),(254,302),7.7),((215,180),(259,312),7.8),((219,175),(280,325),8.0),((225,177),(302,358),9.0),((229,177),(302,326),7.8),((231,176),(294,287),6.9)],
+  'secondary':[((198,161),(214,218),6.5),((204,162),(224,242),7.8),((209,162),(236,249),7.2),((217,163),(249,246),7.8),((222,166),(266,246),7.0),((225,167),(277,243),6.7)],
+  'cover':[((192,145),(199,177),5.8),((197,143),(207,184),6.7),((202,143),(217,191),6.9),((208,147),(226,195),6.8),((213,149),(241,202),6.6),((219,152),(252,202),5.5)]
+ }}
+for side,desc in flight.items():
+ path=desc['joint'];near=side=='L';s=1 if near else -1
+ rod('Shoulder and leading edge',path,[8.8,11.6,6.0],paint,f'wing.{side}.0',16)
+ for layer,group,joint,depth in [('primary',2,2,2.8),('secondary',1,1,3.7),('cover',0,0,4.8)]:
+  row=desc[layer];n=f'wing.{side}.{joint}'
+  for j,(a,q,width) in enumerate(row):
+   z=(-7 if near else 12)+group*5+(j%3)*.91
+   a=np.array([*a,z]);q=np.array([*q,z+6+group*1.7])
+   tooth('Overlapping enamel '+layer,a,q,width,depth,'fang',paint,n,-1.3)
+   # Rounded crown at each shoulder; the long central enamel ridge narrows to the point.
+   if layer=='cover':
+    c=a+.41*(q-a)
+    tooth('Polished wing covert crown',a-[0,2,1],c+[0,1,-1],width*.90,depth*.79,'molar',paint,n)
+   else:
+    pp=[a*.83+q*.17+[0,0,-depth*.82],a*.60+q*.40+[0,0,-depth*.80],a*.25+q*.75+[0,0,-depth*.43],a*.07+q*.93]
+    rod('Natural ridge of a quill',pp,[.81,.64,.44,.12],enamel,n,6)
+ # A second layer on the back of the wing gives the upper limb volume in combat and reverse views.
+ n=f'wing.{side}.1'
+ for j,(aa,qq,width) in enumerate(desc['secondary']):
+  a=np.array([*aa,12 if near else 29]);q=np.array([*qq,16 if near else 33]);a[:2]+=[-s*3,1];q[:2]+=[-s*5,0]
+  tooth('Dorsal wing facing',a,q,width*.97,3.6,'fang',enamel,n,1.1)
+for y,cx,r,d in [(93,135,24,18),(102,137,24,19),(111,140,24,19),(121,140,26,21),(132,139,29,22),(143,138,29,23)]:
+ key='head' if y<103 else 'neck'
+ for j in range(12):
+  a=j*math.tau/12+.025*y;pt=np.array([cx+r*np.sin(a),y,-d*np.cos(a)])
+  tooth('Overlapping hackle tooth',pt,pt+[2.6*np.sin(a),18.6,-2.1*np.cos(a)],4.8,4.3,'fang',paint,key,-.6)
+# Close the undersurface of the beak and cheek at the lifted lower jaw.
+for k in range(4):
+ z=-9+4*k
+ pts=[(124,70,z),(102,76,z),(80,88,z),(64,105,z),(57,124,z)]
+ for j,(a,q) in enumerate(zip(pts,pts[1:])):
+  tooth('Curving inner beak lamella',a,q,[7.4,6.2,4.8,2.6][j],[2.8,2.6,2,1][j],'fang',paint,'beak')
+# Roots of broad overlapping plumes share the shoulder; the flexible distal shafts follow the wrist.
+for ob in list(bpy.context.scene.objects):
+    if ob.type!='MESH' or not ob.name.startswith(('Overlapping enamel','Natural ridge of','Dorsal wing facing')):continue
+    old=next(iter(ob.vertex_groups));side=old.name.split('.')[1]
+    coords=b.xy(b.coords(ob));ob.vertex_groups.remove(old)
+    groups=[ob.vertex_groups.new(name=f'wing.{side}.{j}') for j in range(3)]
+    for v,(x,y) in zip(ob.data.vertices,coords):
+        mid=196 if side=='R' else 189;far=239 if side=='R' else 237
+        between=float(np.interp(y,[mid-13,mid+11,far-13,far+11],[0,1,1,2]));lo=int(between);f0=between-lo
+        groups[lo].add([v.index],1-f0,'REPLACE')
+        if f0>.00001:groups[lo+1].add([v.index],f0,'REPLACE')
 for side,path in legs.items():
     for j,(a,c) in enumerate(zip(path,path[1:])):
         a=np.array(a);c=np.array(c);v=c-a;bn=f'leg.{side}.{j}'
         for k in range(3):
             center=a+(k/3)*v;end=a+((k+1)/3)*v
-            for offset in [-2.1,2.1]:
-                tooth('Interlocking ankle tooth',center+[offset,0,0],end+[offset*1.4,.8,-.8],3.7,3.05,'knuckle',paint,bn)
+            for offset in [-3.8,0,3.8]:
+                tooth('Interlocking ankle tooth',center+[offset,0,0],end+[offset*1.4,.8,-.8],4.8,4.0,'knuckle',paint,bn)
     end=np.array(path[-1]);key=f'leg.{side}.2'
-    for j in range(4):
-        x=(j-1.5)*6.1
-        # Weighted molars give each landing foot a broad, grooved cluster.
-        a=end+[x,-8+abs(x)*.1,-3];c=end+[x*1.09,9-abs(x)*.10,-9+abs(x)*.22]
-        tooth('Load-bearing molar',a,c,6.2,6.8,'molar',paint,key,-1.1)
-        rod('Molar fissure',[c+[-2.2,-.6,-1.1],c+[-.3,0,-2.1],c+[1.9,-.5,-1.4]],[.29,.37,.22],root,key,6)
+    for row in (0,1):
+        for j in range(4 if row==0 else 3):
+            x=(j-(1.5 if row==0 else 1))*8.7
+            a=end+[x,-14+row*1.1+abs(x)*.13,-6+row*9]
+            c=end+[x*1.10,12-row*2.6-abs(x)*.12,-13+row*12+abs(x)*.18]
+            tooth('Load-bearing molar crown',a,c,7.2 if row==0 else 6.6,7.5,'molar',paint,key,-1.2)
+            rod('Occlusal molar fissure',[c+[-2.5,-.8,-1.2],c+[0,-.1,-2.0],c+[2,0,-1.5]],[.35,.49,.24],root,key,6)
+    for m in range(3):
+        x=end[0]+(m-1)*4.8;z=end[2]+2*m
+        tooth('Lower fetlock crown',(x,end[1]-33,z),(x+1.5,end[1]-16,z-1.7),5.6,4.4,'incisor',paint,key)
 for i in range(9):
     x=159+i*3;z=19+i*2.5;p=(x,246+i*1.5,z);q=(205+i*8,328+i*3.1,z+13)
     tooth('Tail tooth',p,q,5.4,4,'fang',paint,'tail',1.7)
 tests=[(n,n,'pelvis' if n!='pelvis' else 'leg.L.2',0) for n in ['breast','neck','head','beak','bite.upper','bite.lower','tail',*[f'{kind}.{s}.{j}' for kind in ['wing','leg'] for s in ['R','L'] for j in range(3)]]]
 def verify():
     return {'clearSpaceBetweenMolarFeet':clear([(x,y) for x in range(118,187,7) for y in range(381,410,5)],56),'independentBreastRows':2}
+
+

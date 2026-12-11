@@ -1,0 +1,92 @@
+{
+  "controls": {
+    "girdle.0": {
+      "travel": 0.18265925719936357,
+      "otherControlP90": 0.0,
+      "sampledVertices": 38066
+    },
+    "girdle.1": {
+      "travel": 0.15363573441601885,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28588
+    },
+    "girdle.2": {
+      "travel": 0.14957135387203485,
+      "otherControlP90": 0.0,
+      "sampledVertices": 23230
+    },
+    "girdle.3": {
+      "travel": 0.14868342986693306,
+      "otherControlP90": 0.0,
+      "sampledVertices": 20438
+    },
+    "girdle.4": {
+      "travel": 0.14933143486310435,
+      "otherControlP90": 0.0,
+      "sampledVertices": 17375
+    },
+    "girdle.5": {
+      "travel": 0.15004569836266762,
+      "otherControlP90": 0.0,
+      "sampledVertices": 14884
+    },
+    "girdle.6": {
+      "travel": 0.14910024974175437,
+      "otherControlP90": 0.0,
+      "sampledVertices": 13164
+    },
+    "tail.0": {
+      "travel": 0.018768426468413587,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    },
+    "tail.1": {
+      "travel": 0.017555491108922194,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    },
+    "tail.2": {
+      "travel": 0.019943112929820657,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    },
+    "tail.3": {
+      "travel": 0.024622275634419377,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    },
+    "tail.4": {
+      "travel": 0.024746857047645367,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    },
+    "tail.5": {
+      "travel": 0.021641064724704038,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    },
+    "tail.6": {
+      "travel": 0.01943927808160484,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    },
+    "tail.7": {
+      "travel": 0.022310645600133693,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    },
+    "tail.8": {
+      "travel": 0.021584323761193833,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1692
+    }
+  },
+  "geometry": {
+    "separatePelvicHoops": 7,
+    "alignedSocketClearRays": {
+      "left": 9,
+      "right": 9
+    },
+    "segmentedCounterbalanceTail": 9
+  }
+}

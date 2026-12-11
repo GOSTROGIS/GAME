@@ -1,0 +1,13 @@
+{
+  "joint": "wing.R.0",
+  "bones": 20,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2261,
+  "movedVertices": 74,
+  "peakTravelInModelDiagonals": 0.06920627287976126,
+  "changedPixels": 9221,
+  "modelPixels": 75010,
+  "animationClips": 0,
+  "model": "tooth-rook-authored.glb",
+  "sha256": "253f0e68608d31dae8e93144dde1f1734abb0cc876199787b4b550907ffa34e7"
+}

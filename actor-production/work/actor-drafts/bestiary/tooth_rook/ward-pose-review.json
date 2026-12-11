@@ -1,0 +1,101 @@
+{
+  "breast": {
+    "travel": 0.10274897539851338,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 18024
+  },
+  "neck": {
+    "travel": 0.046273943688955155,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 8436
+  },
+  "head": {
+    "travel": 0.05218646110990183,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 11340
+  },
+  "beak": {
+    "travel": 0.053813383971341555,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2604
+  },
+  "bite.upper": {
+    "travel": 0.019388078477018907,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 924
+  },
+  "bite.lower": {
+    "travel": 0.012259383694002078,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 924
+  },
+  "tail": {
+    "travel": 0.09679211340916381,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 756
+  },
+  "wing.R.0": {
+    "travel": 0.03784464023993811,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1212
+  },
+  "wing.R.1": {
+    "travel": 0.03595591117339439,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 666
+  },
+  "wing.R.2": {
+    "travel": 0.062227766605488524,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 693
+  },
+  "wing.L.0": {
+    "travel": 0.03475032776935476,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1388
+  },
+  "wing.L.1": {
+    "travel": 0.041780336743136526,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 615
+  },
+  "wing.L.2": {
+    "travel": 0.08359709724858413,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 515
+  },
+  "leg.R.0": {
+    "travel": 0.03824197305255878,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 864
+  },
+  "leg.R.1": {
+    "travel": 0.04502735460747406,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 864
+  },
+  "leg.R.2": {
+    "travel": 0.055288203645604724,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1830
+  },
+  "leg.L.0": {
+    "travel": 0.0529365934446628,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 864
+  },
+  "leg.L.1": {
+    "travel": 0.043251895503724685,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 864
+  },
+  "leg.L.2": {
+    "travel": 0.04968332894996634,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1830
+  },
+  "geometry": {
+    "clearSpaceBetweenMolarFeet": 60,
+    "independentBreastRows": 2
+  }
+}

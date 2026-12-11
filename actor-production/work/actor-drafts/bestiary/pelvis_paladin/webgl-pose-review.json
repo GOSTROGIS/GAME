@@ -1,0 +1,13 @@
+{
+  "joint": "girdle.0",
+  "bones": 17,
+  "skinnedMeshes": 3,
+  "sampledVertices": 1562,
+  "movedVertices": 253,
+  "peakTravelInModelDiagonals": 0.14119289347133163,
+  "changedPixels": 72845,
+  "modelPixels": 134674,
+  "animationClips": 0,
+  "model": "pelvis-paladin-authored.glb",
+  "sha256": "d314bb76461d58162450d4fef879b796300a6b68dd2454bd92326df8dfe31494"
+}
