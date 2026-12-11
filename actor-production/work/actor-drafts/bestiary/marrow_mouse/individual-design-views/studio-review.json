@@ -1,0 +1,13 @@
+{
+  "model": "marrow-mouse-authored.glb",
+  "sha256": "eb382c6e9cb528a7f7305c817d34edefab2e1dcec93576d5293d3320fb306864",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

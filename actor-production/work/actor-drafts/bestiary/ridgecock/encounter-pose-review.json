@@ -1,25 +1,45 @@
 {
-  "sha256": "4e24d2ff0ae3c3d450fce1f5903f9461fc69e9139eec01ce7ab5225fb84a6429",
-  "poseChecks": {
-    "leg.1.1": {
-      "distalMovement": 0.1425174751590399,
-      "otherFootDrift": 0.0
-    },
-    "leg.2.1": {
-      "distalMovement": 0.17123100994474286,
-      "otherFootDrift": 9.225838298317686e-08
-    },
-    "vane": {
-      "distalMovement": 0.07840704799902994,
-      "otherFootDrift": 2.404583997602178e-07
-    },
-    "comb": {
-      "distalMovement": 0.04644460691626646,
-      "otherFootDrift": 2.404583997602178e-07
-    },
-    "wing": {
-      "distalMovement": 0.13251010541218264,
-      "otherFootDrift": 2.404583997602178e-07
-    }
+  "sha256": "b2776102651ea5b96fd399044fd2f79654e9c38e5ee8d1e5780e7d6b89fa0b9b",
+  "axis": "Z",
+  "degrees": 30,
+  "fixtureTravel": 0.10884954483055194,
+  "footDrift": 1.564069201420882e-07,
+  "restingConnections": {
+    "shaftToArrowhead": 0.01946260695672304,
+    "shaftToPivot": 0.010519932474238623,
+    "spindleToSocket": 0.00201800462936248,
+    "shaftToFletching": 0.04058318375777848
+  },
+  "posedConnections": {
+    "shaftToArrowhead": 0.019462608197894176,
+    "shaftToPivot": 0.010519933810523078,
+    "spindleToSocket": 0.00201792900623083,
+    "shaftToFletching": 0.04058319392692729
+  },
+  "independentLocomotion": {
+    "leg.1.1": [
+      0.1330093284910344,
+      0.0
+    ],
+    "leg.2.1": [
+      0.15898059550052135,
+      1.564069201420882e-07
+    ]
+  },
+  "restingTriangleIntersections": {
+    "Continuous copper arrow shaft / Forged direction arrowhead": 27,
+    "Continuous copper arrow shaft / Bearing collar": 66,
+    "Continuous copper arrow shaft / Split vane fletching 0": 30,
+    "Continuous copper arrow shaft / Split vane fletching 1": 26,
+    "Copper bearing spindle / Socket anchored in tail": 42,
+    "Socket anchored in tail / geometry_0": 30
+  },
+  "posedTriangleIntersections": {
+    "Continuous copper arrow shaft / Forged direction arrowhead": 27,
+    "Continuous copper arrow shaft / Bearing collar": 68,
+    "Continuous copper arrow shaft / Split vane fletching 0": 30,
+    "Continuous copper arrow shaft / Split vane fletching 1": 26,
+    "Copper bearing spindle / Socket anchored in tail": 42,
+    "Socket anchored in tail / geometry_0": 30
   }
 }

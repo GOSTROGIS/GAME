@@ -1,13 +1,13 @@
 {
-  "joint": "sunseed",
-  "bones": 18,
-  "skinnedMeshes": 2,
-  "sampledVertices": 595,
-  "movedVertices": 106,
-  "peakTravelInModelDiagonals": 0.13600205625515177,
-  "changedPixels": 2543,
-  "modelPixels": 47719,
+  "joint": "feeler.near",
+  "bones": 20,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1395,
+  "movedVertices": 400,
+  "peakTravelInModelDiagonals": 0.03524595201343553,
+  "changedPixels": 1257,
+  "modelPixels": 43613,
   "animationClips": 0,
   "model": "gloam-cricket-authored.glb",
-  "sha256": "cfa38cc4810e0cbe6be4ba657abe7976b053bb6407fa3d7df09ffcc4647a69a7"
+  "sha256": "50599aa573b5834a15865220963a9be221667ff183ae772122f9bcbd0c93d8f1"
 }

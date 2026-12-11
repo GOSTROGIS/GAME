@@ -1,0 +1,13 @@
+{
+  "model": "lintel-sow-authored.glb",
+  "sha256": "115c4c74f261a4e353eae1e7339a629cafc0a3b6aa74db999a3e183d89be716e",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

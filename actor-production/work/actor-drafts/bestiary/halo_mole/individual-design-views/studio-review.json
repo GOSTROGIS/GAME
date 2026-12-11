@@ -1,0 +1,13 @@
+{
+  "model": "halo-mole-authored.glb",
+  "sha256": "a2fae075d5bc74501ec5b57eba0b66c94d471b6df7c08ecce99607e2bb2aa64d",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

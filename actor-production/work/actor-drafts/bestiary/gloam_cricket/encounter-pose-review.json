@@ -1,5 +1,5 @@
 {
-  "sha256": "cfa38cc4810e0cbe6be4ba657abe7976b053bb6407fa3d7df09ffcc4647a69a7",
+  "sha256": "50599aa573b5834a15865220963a9be221667ff183ae772122f9bcbd0c93d8f1",
   "poseChecks": {
     "leg.1.1": {
       "distalMovement": 0.13556692622999802,
@@ -31,6 +31,14 @@
     },
     "tegmen": {
       "distalMovement": 0.11287012243408699,
+      "otherFootDrift": 1.2802906330688184e-07
+    },
+    "feeler.near": {
+      "distalMovement": 0.14155628858764008,
+      "otherFootDrift": 1.2802906330688184e-07
+    },
+    "feeler.far": {
+      "distalMovement": 0.14155621979017974,
       "otherFootDrift": 1.2802906330688184e-07
     }
   }

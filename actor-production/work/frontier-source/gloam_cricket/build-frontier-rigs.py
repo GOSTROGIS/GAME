@@ -60,7 +60,7 @@ for i,(ids,ws) in enumerate(zip(ns,wt)):
     if dominant.startswith('leg.') and not dominant.endswith('.1'):
         same=dominant.rsplit('.',1)[0]+'.';ws=ws*np.array([names[j].startswith(same) for j in ids]);ws/=ws.sum()
     feat=int(np.argmax([f[i] for f in influences]));alpha=influences[feat][i]
-    if dominant.startswith('leg.') and not dominant.endswith('.1') and slug=='pail_newt':alpha=0
+    if dominant.startswith('leg.') and not dominant.endswith('.1') and slug in ('pail_newt','marrow_mouse'):alpha=0
     weights={int(n):float(v*(1-alpha)) for n,v in zip(ids,ws) if v>1e-5}
     if alpha>1e-5:weights[len(parts)+feat]=float(alpha)
     top=sorted(weights.items(),key=lambda item:-item[1])[:4];total=sum(v for _,v in top)
@@ -96,4 +96,5 @@ exec((w/'frontier-creature-fittings.py').read_text(encoding='utf-8-sig'))
 target=folder/(slug.replace('_','-')+'-authored.glb')
 bpy.ops.export_scene.gltf(filepath=str(target),export_animations=False)
 print(slug,len(arm.bones),'fitted joints',hashlib.sha256(target.read_bytes()).hexdigest())
+
 

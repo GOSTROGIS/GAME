@@ -119,3 +119,22 @@ if slug=='writ_stag':
                     hanging=finish-[0,0,.014*size]
                     wire('Fruit stalk',[finish,hanging],[.0014,.001],k,twig)
                     bead('Small russet apple',hanging-[0,0,.009*size],(.012,.011,.012),k,fruit)
+if slug=='marrow_mouse':
+    ivory=mat('Worn ivory rib key',(.42,.33,.21),.08,.42)
+    eye=origin(4.85,6.16);plane=np.array([1,0,0]);up=np.array([0,0,1])
+    loop=[eye+size*(.024*math.cos(j*math.tau/20)*plane+.037*math.sin(j*math.tau/20)*up) for j in range(21)]
+    wire('Open ivory bow',loop,[.005]*len(loop),'ivory.key',ivory)
+    shaft=[loop[15],origin(4.95,6.92),origin(5.15,7.57)]
+    wire('Rib key shaft',shaft,[.007,.006,.005],'ivory.key',ivory)
+    tip=shaft[-1]
+    for j in range(2):
+        q=tip+size*np.array([-.002,0,j*.013])
+        wire('Ivory ward',[q,q+size*np.array([.014,0,.002])],[.005,.004],'ivory.key',ivory)
+if slug=='gloam_cricket':
+    chitin=mat('Fine bronze chitin',(.13,.094,.059),.22,.53)
+    for name,x,y,side in [('feeler.near',7.82,3.65,1),('feeler.far',7.4,3.55,-1)]:
+        root=origin(x,y,.001)
+        arc=[]
+        for j in range(13):
+            t=j/12;arc.append(root+size*np.array([side*(.035*t+.14*t*t),.05*t*side,.32*t+.06*math.sin(math.pi*t)]))
+        wire('Tapered sensory antenna',arc,[.0045*(1-t/15) for t in range(13)],name,chitin)

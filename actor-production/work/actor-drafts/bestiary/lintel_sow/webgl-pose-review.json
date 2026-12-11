@@ -1,0 +1,13 @@
+{
+  "joint": "hinge",
+  "bones": 20,
+  "skinnedMeshes": 14,
+  "sampledVertices": 1555,
+  "movedVertices": 92,
+  "peakTravelInModelDiagonals": 0.12016837982277184,
+  "changedPixels": 4037,
+  "modelPixels": 88680,
+  "animationClips": 0,
+  "model": "lintel-sow-authored.glb",
+  "sha256": "115c4c74f261a4e353eae1e7339a629cafc0a3b6aa74db999a3e183d89be716e"
+}

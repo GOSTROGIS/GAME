@@ -1,0 +1,13 @@
+{
+  "joint": "halo",
+  "bones": 20,
+  "skinnedMeshes": 19,
+  "sampledVertices": 3685,
+  "movedVertices": 2097,
+  "peakTravelInModelDiagonals": 0.05450443735183176,
+  "changedPixels": 4515,
+  "modelPixels": 54146,
+  "animationClips": 0,
+  "model": "halo-mole-authored.glb",
+  "sha256": "a2fae075d5bc74501ec5b57eba0b66c94d471b6df7c08ecce99607e2bb2aa64d"
+}

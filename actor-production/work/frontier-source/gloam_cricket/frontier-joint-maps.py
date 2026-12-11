@@ -96,3 +96,6 @@ if 'writ_stag' in forms:
         a=(7.1 if j==0 else 7.65,.7,5.7 if j==0 else 4)
         b=(2.5 if j==0 else 10.9,-1.65,5.6 if j==0 else 3.6)
         stag['features'][j]=(n,a,b,parent,(a[0],a[1],.23,.25))
+forms['gloam_cricket']['features'].extend([
+    ('feeler.near',(7.82,3.65,6.6),(9.08,.65,6.7),'skull',(7.82,3.65,.15,.2)),
+    ('feeler.far',(7.4,3.55,4.9),(5.72,.5,4.5),'skull',(7.4,3.55,.14,.18))])

@@ -1,13 +1,13 @@
 {
   "joint": "vane",
   "bones": 15,
-  "skinnedMeshes": 8,
-  "sampledVertices": 1041,
-  "movedVertices": 83,
-  "peakTravelInModelDiagonals": 0.04428403321526452,
-  "changedPixels": 6999,
-  "modelPixels": 73862,
+  "skinnedMeshes": 14,
+  "sampledVertices": 1270,
+  "movedVertices": 210,
+  "peakTravelInModelDiagonals": 0.06835014989977313,
+  "changedPixels": 3432,
+  "modelPixels": 73066,
   "animationClips": 0,
   "model": "ridgecock-authored.glb",
-  "sha256": "4e24d2ff0ae3c3d450fce1f5903f9461fc69e9139eec01ce7ab5225fb84a6429"
+  "sha256": "b2776102651ea5b96fd399044fd2f79654e9c38e5ee8d1e5780e7d6b89fa0b9b"
 }

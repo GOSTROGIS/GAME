@@ -1,0 +1,59 @@
+{
+  "sha256": "a2fae075d5bc74501ec5b57eba0b66c94d471b6df7c08ecce99607e2bb2aa64d",
+  "axis": "X",
+  "degrees": 24,
+  "fixtureTravel": 0.05817585836871336,
+  "footDrift": 1.1880113720224779e-07,
+  "restingConnections": {
+    "centerClearRadius": 0.1137921996814313,
+    "maxStrutToRim": 0.009166907232014477,
+    "threeStruts": [
+      0.008898354536038535,
+      0.007561632050041653,
+      0.009166907232014477
+    ]
+  },
+  "posedConnections": {
+    "centerClearRadius": 0.11379219262872498,
+    "maxStrutToRim": 0.009166910659760493,
+    "threeStruts": [
+      0.008898355688575724,
+      0.007561633856891799,
+      0.009166910659760493
+    ]
+  },
+  "independentLocomotion": {
+    "leg.1.1": [
+      0.10910948505961647,
+      0.0
+    ],
+    "leg.2.1": [
+      0.14835565004963389,
+      8.940696716308594e-08
+    ],
+    "leg.3.1": [
+      0.12553887075392814,
+      8.940696716308594e-08
+    ],
+    "leg.4.1": [
+      0.11243725411143396,
+      1.0975390570354636e-07
+    ]
+  },
+  "restingTriangleIntersections": {
+    "Broken gold halo with open center / Whisker strut 1": 30,
+    "Broken gold halo with open center / Whisker strut 2": 24,
+    "Broken gold halo with open center / Whisker strut 3": 22,
+    "Whisker strut 1 / geometry_0": 26,
+    "Whisker strut 2 / geometry_0": 26,
+    "Whisker strut 3 / geometry_0": 31
+  },
+  "posedTriangleIntersections": {
+    "Broken gold halo with open center / Whisker strut 1": 28,
+    "Broken gold halo with open center / Whisker strut 2": 24,
+    "Broken gold halo with open center / Whisker strut 3": 22,
+    "Whisker strut 1 / geometry_0": 26,
+    "Whisker strut 2 / geometry_0": 22,
+    "Whisker strut 3 / geometry_0": 22
+  }
+}
