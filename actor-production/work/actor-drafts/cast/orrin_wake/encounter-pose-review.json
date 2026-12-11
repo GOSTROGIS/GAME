@@ -1,0 +1,43 @@
+{
+  "model": "orrin-wake.glb",
+  "sha256": "8d57f3a9d25b92094400afc1f8bce8eb935ff842c647fb2900a34805d5324443",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.30630742097331004,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.30628442050754934,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "wingtip.L": {
+      "travel": 0.31980597242746006,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wingtip.R": {
+      "travel": 0.31993857259354497,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "vessel": {
+      "travel": 0.11969738579081775,
+      "fixed": "head",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.07053049201868238,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.07045025910672918,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {}
+}

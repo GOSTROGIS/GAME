@@ -1,0 +1,43 @@
+{
+  "model": "sister-sile.glb",
+  "sha256": "24bf618b0876657fae9da7dd5819eb53c263386954bb86d2b70d2f72da096fa2",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.33204354137626574,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.3319920542136717,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "wingtip.L": {
+      "travel": 0.28834513991931676,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wingtip.R": {
+      "travel": 0.28848588713122625,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "vessel": {
+      "travel": 0.15824330143620685,
+      "fixed": "head",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.07053134724628107,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.07045072701259501,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {}
+}

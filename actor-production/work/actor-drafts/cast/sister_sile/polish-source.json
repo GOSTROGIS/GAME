@@ -1,0 +1,13 @@
+{
+  "model": "sister-sile.glb",
+  "sha256": "24bf618b0876657fae9da7dd5819eb53c263386954bb86d2b70d2f72da096fa2",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

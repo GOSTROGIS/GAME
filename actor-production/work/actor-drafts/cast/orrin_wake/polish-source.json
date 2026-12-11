@@ -1,0 +1,13 @@
+{
+  "model": "orrin-wake.glb",
+  "sha256": "8d57f3a9d25b92094400afc1f8bce8eb935ff842c647fb2900a34805d5324443",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

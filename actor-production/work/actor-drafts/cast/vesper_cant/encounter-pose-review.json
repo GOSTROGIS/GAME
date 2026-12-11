@@ -1,0 +1,81 @@
+{
+  "model": "vesper-cant.glb",
+  "sha256": "3cedea4788bb9b6eef5518bf9e9e42eed7ed65a5d584b80b7cda00e66b8efe06",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.3709967999825092,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.3710040910316281,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "wingtip.L": {
+      "travel": 0.5156128392493063,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wingtip.R": {
+      "travel": 0.5157784233240617,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "halo": {
+      "travel": 0.13468690062103233,
+      "fixed": "head",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.036069008367247336,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.036063218601057025,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {
+    "Idle": {
+      "duration": 2.8,
+      "sampleTravel": 0.10997708474155769,
+      "returnError": 0.0
+    },
+    "Move": {
+      "duration": 1.0666666666666667,
+      "sampleTravel": 0.2349451667617169,
+      "returnError": 0.0
+    },
+    "Attack": {
+      "duration": 1.8,
+      "sampleTravel": 1.5139993261577371,
+      "returnError": 0.0
+    },
+    "Hit": {
+      "duration": 0.5666666666666667,
+      "sampleTravel": 1.297340904443359,
+      "returnError": 0.0
+    }
+  },
+  "wingSweep": {
+    "0": {
+      "span": 3.219999074935913,
+      "forwardTip": -0.1064414456486702
+    },
+    "18": {
+      "span": 1.6452105045318604,
+      "forwardTip": -0.4407299757003784
+    },
+    "30": {
+      "span": 2.6724486351013184,
+      "forwardTip": 1.0445971488952637
+    },
+    "54": {
+      "span": 3.219999074935913,
+      "forwardTip": -0.1064414456486702
+    }
+  }
+}
