@@ -113,9 +113,12 @@ async function boot(){
     crab.root.visible=!holy;vesper.root.visible=holy;
     pose(hero,p,paused?0:dt);pose(holy?vesper:crab,e,paused?0:dt);
     const midX=(p.x+e.x)*.5,midZ=(p.z+e.z)*.5;
-    const half=Math.max(2.7, (Math.abs(p.x-e.x)*.5+1.6)/aspect,Math.abs(p.z-e.z)*.34+1.9);
+    // Keep the back of the ward in frame while preserving a close view of the duel.
+    const focusZ=holy?Math.min(-.7,midZ):midZ;
+    const eyeHeight=holy?.85:.63;
+    const half=Math.max(holy?3.35:2.7, (Math.abs(p.x-e.x)*.5+1.6)/aspect,Math.abs(p.z-e.z)*.34+1.9);
     camera.left=-half*aspect;camera.right=half*aspect;camera.top=half;camera.bottom=-half;camera.updateProjectionMatrix();
-    camera.position.set(midX,7.2,midZ+8.9);camera.lookAt(midX,.63,midZ);
+    camera.position.set(midX,7.2,focusZ+8.9);camera.lookAt(midX,eyeHeight,focusZ);
     lane.visible=holy&&e.clip==='Attack'&&e.age<saint.impact+.19&&world.phase==='playing';lane.position.set(e.x,0,e.z);lane.rotation.y=e.angle;fill.material.opacity=e.hitDone?.86:.19+.25*Math.min(1,e.age/saint.impact);
     arc.visible=!holy&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
     for(const [id,a,max] of [['warden',p,100],['crab',e,e.stats.hp]])if(find(id).value!==a.hp){find(id).value=a.hp;find(id+'-v').textContent=a.hp+' / '+max;}
