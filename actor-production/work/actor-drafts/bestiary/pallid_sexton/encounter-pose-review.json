@@ -1,0 +1,44 @@
+{
+  "sha256": "8884257191633c0a50869b980118b3bb6227eb28fd165a0bf3566226a315f470",
+  "orderedMemoryCues": [
+    {
+      "order": 1,
+      "hiddenClearance": 0.003899969160556793,
+      "visibleClearance": 0.0036998987197875977,
+      "otherDrift": 0.0
+    },
+    {
+      "order": 2,
+      "hiddenClearance": 0.003900035023689269,
+      "visibleClearance": 0.0036997807025909435,
+      "otherDrift": 0.0
+    },
+    {
+      "order": 3,
+      "hiddenClearance": 0.0039001882076263317,
+      "visibleClearance": 0.0036996573209762684,
+      "otherDrift": 0.0
+    },
+    {
+      "order": 4,
+      "hiddenClearance": 0.00390037119388581,
+      "visibleClearance": 0.0036994445323944025,
+      "otherDrift": 0.0
+    },
+    {
+      "order": 5,
+      "hiddenClearance": 0.0039004349708557096,
+      "visibleClearance": 0.003699365854263309,
+      "otherDrift": 0.0
+    }
+  ],
+  "foldingRootTravel": 0.20897580872918406,
+  "plantedRootDrift": 0.0,
+  "burialDepth": 2.3099982127547265,
+  "graveToGraveTravel": [
+    0.52,
+    -0.22,
+    0.0
+  ],
+  "maximumResurfacingError": 4.4782667916202393e-07
+}

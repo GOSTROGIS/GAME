@@ -1,0 +1,13 @@
+{
+  "joint": "gaze.3",
+  "bones": 50,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3016,
+  "movedVertices": 39,
+  "peakTravelInModelDiagonals": 0.006568616156133809,
+  "changedPixels": 423,
+  "modelPixels": 68934,
+  "animationClips": 0,
+  "model": "communion-walker-authored.glb",
+  "sha256": "a83079b202120c6e127845eec028600a9e4f8c684334d46d58b36ec51a7dab43"
+}

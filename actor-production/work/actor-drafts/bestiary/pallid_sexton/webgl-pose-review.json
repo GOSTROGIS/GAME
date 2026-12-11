@@ -1,0 +1,13 @@
+{
+  "joint": "coffin.2.2",
+  "bones": 39,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3121,
+  "movedVertices": 651,
+  "peakTravelInModelDiagonals": 0.030272979575388364,
+  "changedPixels": 10208,
+  "modelPixels": 54638,
+  "animationClips": 0,
+  "model": "pallid-sexton-authored.glb",
+  "sha256": "8884257191633c0a50869b980118b3bb6227eb28fd165a0bf3566226a315f470"
+}

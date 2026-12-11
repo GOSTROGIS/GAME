@@ -1,0 +1,264 @@
+{
+  "controls": {
+    "leading.leg.0": {
+      "travel": 0.06857741198359014,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2569
+    },
+    "leading.leg.1": {
+      "travel": 0.08502249219266161,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2281
+    },
+    "leading.leg.2": {
+      "travel": 0.08913245006615324,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1921
+    },
+    "leading.leg.3": {
+      "travel": 0.06841905710355049,
+      "otherControlP90": 0.0,
+      "sampledVertices": 15802
+    },
+    "bud.1": {
+      "travel": 0.045565683716253295,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "bud.2": {
+      "travel": 0.04933873295814229,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "bud.3": {
+      "travel": 0.042838093044596244,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "bud.4": {
+      "travel": 0.04661019744229814,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "bud.5": {
+      "travel": 0.046167003114682297,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "bud.6": {
+      "travel": 0.04307698314172047,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "bud.7": {
+      "travel": 0.04611677954540908,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "bud.8": {
+      "travel": 0.046606782767466284,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "bud.9": {
+      "travel": 0.04728612325956787,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5248
+    },
+    "gaze.1": {
+      "travel": 0.017840959854564596,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "gaze.2": {
+      "travel": 0.014484648770707844,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "gaze.3": {
+      "travel": 0.021020488125379745,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "gaze.4": {
+      "travel": 0.014837920427873134,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "gaze.5": {
+      "travel": 0.015014652750502058,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "gaze.6": {
+      "travel": 0.01907741939964474,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "gaze.7": {
+      "travel": 0.015191283097542859,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "gaze.8": {
+      "travel": 0.0155445370544395,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "gaze.9": {
+      "travel": 0.01907739903287807,
+      "otherControlP90": 0.0,
+      "sampledVertices": 421
+    },
+    "jaw.1": {
+      "travel": 0.004415638377849957,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "jaw.2": {
+      "travel": 0.0035850544654301227,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "jaw.3": {
+      "travel": 0.005202684189175419,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "jaw.4": {
+      "travel": 0.00367239758343017,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "jaw.5": {
+      "travel": 0.0037161303405412725,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "jaw.6": {
+      "travel": 0.0047216918468313725,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "jaw.7": {
+      "travel": 0.0037598805875830787,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "jaw.8": {
+      "travel": 0.0038472957441659933,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "jaw.9": {
+      "travel": 0.0047217057384564805,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70
+    },
+    "rootstep.1": {
+      "travel": 0.07614710710583948,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    },
+    "rootstep.2": {
+      "travel": 0.06381212457917819,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    },
+    "rootstep.3": {
+      "travel": 0.08963233435351035,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    },
+    "rootstep.4": {
+      "travel": 0.06555505236766053,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    },
+    "rootstep.5": {
+      "travel": 0.06495032963269128,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    },
+    "rootstep.6": {
+      "travel": 0.08169184955714881,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    },
+    "rootstep.7": {
+      "travel": 0.06615658271669962,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    },
+    "rootstep.8": {
+      "travel": 0.06927020602713879,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    },
+    "rootstep.9": {
+      "travel": 0.08530265869423612,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8670
+    }
+  },
+  "geometry": {
+    "hangingBodies": 9,
+    "gazes": {
+      "gaze.1": {
+        "gazeTurn": 0.0233753468425714,
+        "neighborDrift": 0.0,
+        "budExpansion": 0.04824206994589324,
+        "rootPlantDrop": 0.1298251450061798
+      },
+      "gaze.2": {
+        "gazeTurn": 0.01897786252856392,
+        "neighborDrift": 7.450580596923828e-09,
+        "budExpansion": 0.0778931092768637,
+        "rootPlantDrop": 0.12973618507385254
+      },
+      "gaze.3": {
+        "gazeTurn": 0.027541153535328287,
+        "neighborDrift": 0.0,
+        "budExpansion": 0.07043538016415786,
+        "rootPlantDrop": 0.1298741102218628
+      },
+      "gaze.4": {
+        "gazeTurn": 0.019440748718109316,
+        "neighborDrift": 0.0,
+        "budExpansion": 0.07097249887401506,
+        "rootPlantDrop": 0.1297481656074524
+      },
+      "gaze.5": {
+        "gazeTurn": 0.019672212692093998,
+        "neighborDrift": 3.725290298461914e-09,
+        "budExpansion": 0.06337303807834821,
+        "rootPlantDrop": 0.1297539472579956
+      },
+      "gaze.6": {
+        "gazeTurn": 0.02499527105408664,
+        "neighborDrift": 0.0,
+        "budExpansion": 0.05896718348138884,
+        "rootPlantDrop": 0.1298477053642273
+      },
+      "gaze.7": {
+        "gazeTurn": 0.019903631063494274,
+        "neighborDrift": 0.0,
+        "budExpansion": 0.0672578116432622,
+        "rootPlantDrop": 0.12975934147834778
+      },
+      "gaze.8": {
+        "gazeTurn": 0.020366495689694196,
+        "neighborDrift": 5.972094663188382e-08,
+        "budExpansion": 0.07961241595498599,
+        "rootPlantDrop": 0.12977004051208496
+      },
+      "gaze.9": {
+        "gazeTurn": 0.024995337161275534,
+        "neighborDrift": 2.6941473545784677e-07,
+        "budExpansion": 0.039314920423004815,
+        "rootPlantDrop": 0.12984740734100342
+      }
+    },
+    "walkingForelimbSegments": 4
+  }
+}

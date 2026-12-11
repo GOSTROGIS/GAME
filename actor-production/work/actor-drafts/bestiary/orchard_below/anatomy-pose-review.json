@@ -1,0 +1,121 @@
+{
+  "controls": {
+    "plant.1.0": {
+      "travel": 0.08933121225370717,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9425
+    },
+    "plant.1.1": {
+      "travel": 0.10389626797679692,
+      "otherControlP90": 0.0,
+      "sampledVertices": 7121
+    },
+    "plant.2.0": {
+      "travel": 0.08650469035340483,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9353
+    },
+    "plant.2.1": {
+      "travel": 0.12443736438529307,
+      "otherControlP90": 0.0,
+      "sampledVertices": 7193
+    },
+    "plant.3.0": {
+      "travel": 0.0729295925411887,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1385
+    },
+    "plant.3.1": {
+      "travel": 0.06705307226105037,
+      "otherControlP90": 0.0,
+      "sampledVertices": 7337
+    },
+    "plant.4.0": {
+      "travel": 0.09626957353143381,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9353
+    },
+    "plant.4.1": {
+      "travel": 0.1180588956724201,
+      "otherControlP90": 0.0,
+      "sampledVertices": 7193
+    },
+    "plant.5.0": {
+      "travel": 0.10100313057857832,
+      "otherControlP90": 0.0,
+      "sampledVertices": 9425
+    },
+    "plant.5.1": {
+      "travel": 0.09887720856486994,
+      "otherControlP90": 0.0,
+      "sampledVertices": 7121
+    },
+    "grave.1": {
+      "travel": 0.07236858775321858,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3637
+    },
+    "grave.2": {
+      "travel": 0.114315618692085,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3637
+    },
+    "grave.3": {
+      "travel": 0.10436235022374639,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3637
+    },
+    "grave.4": {
+      "travel": 0.0682498665612109,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3637
+    },
+    "grave.5": {
+      "travel": 0.07001514223945556,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3598
+    },
+    "graft.1": {
+      "travel": 0.03179999744115969,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2343
+    },
+    "graft.2": {
+      "travel": 0.03175528106193763,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2343
+    },
+    "graft.3": {
+      "travel": 0.03251147951236812,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2343
+    }
+  },
+  "geometry": {
+    "articulatedPlots": 5,
+    "independentGrafts": 3,
+    "plotLifts": {
+      "grave.1": [
+        0.10000002384185791,
+        0.0
+      ],
+      "grave.2": [
+        0.10000002384185791,
+        0.0
+      ],
+      "grave.3": [
+        0.10000002384185791,
+        0.0
+      ],
+      "grave.4": [
+        0.10000002384185791,
+        0.0
+      ],
+      "grave.5": [
+        0.10000002384185791,
+        0.0
+      ]
+    },
+    "openCanopyWindows": 6
+  }
+}

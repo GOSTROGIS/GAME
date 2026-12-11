@@ -88,7 +88,14 @@ def blend(a,c,t):
 def ember(n,path,m,k,width=1):
     pts=[spline(path,t) for t in np.linspace(0,1,35)]
     tube(n,pts,[max(.08,width*math.sin(math.pi*(i+.5)/35)**.68) for i in range(35)],m,k,7)
-if slug=='grave_cap':
+if r['family']=='reed_coven' and (w/(slug+'-rushes.py')).is_file():
+    exec(compile((w/'convoy-model-parts.py').read_text(),'Mesh primitives','exec'))
+    exec(compile((w/'basket-work.py').read_text(),'Basket construction','exec'))
+    exec(compile((w/(slug+'-rushes.py')).read_text(),'Reed Coven anatomy','exec'))
+elif slug=='pallid_sexton':
+    exec(compile((w/'convoy-model-parts.py').read_text(),'Mesh primitives','exec'))
+    exec(compile((w/'pallid-sexton-mycelium.py').read_text(),'Pallid Sexton anatomy','exec'))
+elif slug=='grave_cap':
     exec(compile((w/'grave-cap-mycelium.py').read_text(),'Grave Cap anatomy','exec'))
 elif r['family']=='last_pest_cart':
     exec(compile((w/'convoy-model-parts.py').read_text(),'Convoy hardware','exec'))
