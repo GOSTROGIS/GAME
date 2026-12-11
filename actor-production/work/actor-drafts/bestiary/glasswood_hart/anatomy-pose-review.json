@@ -1,0 +1,95 @@
+{
+  "controls": {
+    "stilt.1.upper": {
+      "travel": 0.1335768327726574,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.1.shaft": {
+      "travel": 0.12474073755556075,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.2.upper": {
+      "travel": 0.17596593136213526,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.2.shaft": {
+      "travel": 0.08133477556854153,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.3.upper": {
+      "travel": 0.1419928313568054,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.3.shaft": {
+      "travel": 0.10870771009838683,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.4.upper": {
+      "travel": 0.17253709663679745,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.4.shaft": {
+      "travel": 0.09095189980252855,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.5.upper": {
+      "travel": 0.1917991943411703,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "stilt.5.shaft": {
+      "travel": 0.13105632548001322,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "prism.1": {
+      "travel": 0.14753274238452352,
+      "otherControlP90": 0.0,
+      "sampledVertices": 620
+    },
+    "prism.2": {
+      "travel": 0.13374550863756984,
+      "otherControlP90": 0.0,
+      "sampledVertices": 620
+    },
+    "prism.3": {
+      "travel": 0.11128294337850822,
+      "otherControlP90": 0.0,
+      "sampledVertices": 620
+    },
+    "antler.left": {
+      "travel": 0.14257008788852074,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4779
+    },
+    "antler.right": {
+      "travel": 0.1183744557533753,
+      "otherControlP90": 3.973442137576217e-09,
+      "sampledVertices": 620
+    },
+    "head": {
+      "travel": 0.14394812556809347,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4779
+    },
+    "neck": {
+      "travel": 0.07110650588225823,
+      "otherControlP90": 6.307839393402244e-08,
+      "sampledVertices": 2930
+    }
+  },
+  "clearance": {
+    "stiltChains": 5,
+    "dividedLightLines": 3,
+    "openChestRays": 6,
+    "darkPrismGapRays": 4
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "09b05c9ded46a254726bc05916bb849600d2849fd70fab2338dccab2c11db6d5",
+  "model": "glasswood-hart-authored.glb",
+  "sha256": "169b323563f81faeee42347e1cb5c849dd3a15fb01c03b6d574a7d0fc637d50f",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

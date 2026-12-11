@@ -1,0 +1,13 @@
+{
+  "joint": "wing.R",
+  "bones": 31,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3772,
+  "movedVertices": 781,
+  "peakTravelInModelDiagonals": 0.0999294264814101,
+  "changedPixels": 30514,
+  "modelPixels": 57796,
+  "animationClips": 0,
+  "model": "razorwing-moth-authored.glb",
+  "sha256": "52c7c654b164cbb007d0a6a837d9b4a427959be71d82bbc4cc4e53413ecb2379"
+}

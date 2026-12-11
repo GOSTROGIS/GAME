@@ -1,0 +1,80 @@
+{
+  "controls": {
+    "wing.L": {
+      "travel": 0.19447192019036272,
+      "otherControlP90": 0.0,
+      "sampledVertices": 14639
+    },
+    "wing.R": {
+      "travel": 0.19110116704856195,
+      "otherControlP90": 0.0,
+      "sampledVertices": 18434
+    },
+    "leg.1.tibia": {
+      "travel": 0.06530729826041373,
+      "otherControlP90": 0.0,
+      "sampledVertices": 316
+    },
+    "leg.2.tibia": {
+      "travel": 0.06711651874419475,
+      "otherControlP90": 0.0,
+      "sampledVertices": 316
+    },
+    "leg.3.tibia": {
+      "travel": 0.10016085853785268,
+      "otherControlP90": 0.0,
+      "sampledVertices": 316
+    },
+    "leg.4.tibia": {
+      "travel": 0.04850939245305669,
+      "otherControlP90": 0.0,
+      "sampledVertices": 316
+    },
+    "leg.5.tibia": {
+      "travel": 0.08157289046397358,
+      "otherControlP90": 0.0,
+      "sampledVertices": 316
+    },
+    "leg.6.tibia": {
+      "travel": 0.08584064142856251,
+      "otherControlP90": 0.0,
+      "sampledVertices": 316
+    },
+    "filament.1.base": {
+      "travel": 0.09760412453481,
+      "otherControlP90": 0.0,
+      "sampledVertices": 361
+    },
+    "filament.2.base": {
+      "travel": 0.11504599232505558,
+      "otherControlP90": 0.0,
+      "sampledVertices": 361
+    },
+    "filament.3.base": {
+      "travel": 0.09676082615318807,
+      "otherControlP90": 0.0,
+      "sampledVertices": 361
+    },
+    "filament.4.base": {
+      "travel": 0.1178820382291414,
+      "otherControlP90": 0.0,
+      "sampledVertices": 361
+    },
+    "head": {
+      "travel": 0.026142886356919953,
+      "otherControlP90": 5.223259704297264e-06,
+      "sampledVertices": 1412
+    },
+    "abdomen": {
+      "travel": 0.07119344669363854,
+      "otherControlP90": 5.7575686918701354e-05,
+      "sampledVertices": 2928
+    }
+  },
+  "clearance": {
+    "overheadWingPair": 2,
+    "openWingGapRays": 4,
+    "independentLegChains": 6,
+    "freeSensoryFilaments": 4
+  }
+}
