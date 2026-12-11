@@ -1,0 +1,97 @@
+{
+  "model": "model.glb",
+  "sha256": "91bd63c3970e460f4e579acf9f3393a643cf4e5ba97873489b345ad7a4c2c7a8",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.2571154624638083,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.24742108072696653,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "wingtip.L": {
+      "travel": 0.28596779306612935,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wingtip.R": {
+      "travel": 0.275526691605214,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "vessel": {
+      "travel": 0.17472312607828278,
+      "fixed": "head",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.07053134724628107,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.07045072701259501,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "sister_sile",
+  "referenceSha256": "e410202b9ca823816ab805249010457d89fdf1b786aceb03afd2d9844d2d24e2",
+  "rearReferenceSha256": "d1419a91a2ba3170d6845f3014f3183004e1e035cb8b9eeeff779f3e81bea6e5",
+  "views": {
+    "front": "e28d6a2e4631b90a223a1bb05dc74e5b1f0865beb694ab0920cd5be1eb051734",
+    "side": "8fe6b720f698d9f4a9dc760694be1dded27f3e900be228b6e875a52d056b2f37",
+    "rear": "706f21be04a1e0bad4ff569a6f7890bcdc54e518b609c77a49626c5bc7a66197",
+    "combat": "7d63dc6f7a42ca7d9b754042a5096d74658c82db5cc2bcb1194a7e4191ca78d1"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.2571154624638083,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.24742108072696653,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      },
+      "wingtip.L": {
+        "travel": 0.28596779306612935,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "wingtip.R": {
+        "travel": 0.275526691605214,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      },
+      "vessel": {
+        "travel": 0.17472312607828278,
+        "fixed": "head",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.07053134724628107,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.07045072701259501,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 132347,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Broad gathered hospice mantle, scalloped narrow shoulder plates and a pearl-inlaid foot to the washing basin."
+  ],
+  "embeddedImages": 3
+}

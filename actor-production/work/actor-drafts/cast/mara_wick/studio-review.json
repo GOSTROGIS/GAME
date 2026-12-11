@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "4196ec7b33195e8064fc9222bc65bdb21d59ff1d8edbd79655f6183991d49ea2",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.24493623818965699,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2311909384499135,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.12805174024820967,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.1482550267466599,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.07829299790603665,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.021785879705773576,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.02178600469732664,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.06377285177539742,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "mara_wick",
+  "referenceSha256": "99569a2720d058d42aafb8c445c7cfae99e88d5b1cb01891523653c238ff68ad",
+  "rearReferenceSha256": "af76e962cf27962dc38acaba834e2a304d4fedf1cb1ec0473bdbfea7ed8d4c52",
+  "views": {
+    "front": "34e6bfa87b2a7d5ac4c30e16a5caaccbb1b0ed4bd81b6087b271a4cd9a609c27",
+    "side": "f53e42d4034f0edea1d8a3c499d0c4913c4a68a8860a24198645bffe249c0319",
+    "rear": "3da692b63b40157f70fab6e2cd4d6cd63f576bf59c2b75dfa93b284730518bcc",
+    "combat": "e3db8ffea506dad9444438d17542e680489a2ab749f33bc4ada86950af57ed3e"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.24493623818965699,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2311909384499135,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.12805174024820967,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.1482550267466599,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.07829299790603665,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.021785879705773576,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.02178600469732664,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.06377285177539742,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 87860,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "High-collared lamp keeper; her elbows frame a single memorial candle. The outer mantle twists into a trailing left hem."
+  ],
+  "embeddedImages": 2
+}

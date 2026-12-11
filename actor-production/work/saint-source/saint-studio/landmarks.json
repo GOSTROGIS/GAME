@@ -1,0 +1,1090 @@
+{
+  "mara_wick": {
+    "head": [
+      152,
+      27,
+      11,
+      17
+    ],
+    "body": [
+      151,
+      64,
+      151,
+      126,
+      140,
+      270
+    ],
+    "arms": [
+      [
+        132,
+        66,
+        122,
+        104,
+        157,
+        111
+      ],
+      [
+        170,
+        67,
+        182,
+        95,
+        169,
+        105
+      ]
+    ],
+    "wings": [
+      [
+        103,
+        34,
+        65,
+        149,
+        86,
+        228
+      ],
+      [
+        196,
+        49,
+        222,
+        142,
+        209,
+        227
+      ]
+    ],
+    "hem": [
+      72,
+      192
+    ],
+    "type": "candle",
+    "tool": [
+      171,
+      52,
+      170,
+      111
+    ],
+    "decision": "High-collared lamp keeper; her elbows frame a single memorial candle. The outer mantle twists into a trailing left hem."
+  },
+  "iolan_reed": {
+    "head": [
+      138,
+      27,
+      12,
+      18
+    ],
+    "body": [
+      139,
+      64,
+      140,
+      121,
+      143,
+      268
+    ],
+    "arms": [
+      [
+        119,
+        66,
+        112,
+        99,
+        85,
+        104
+      ],
+      [
+        156,
+        66,
+        185,
+        109,
+        211,
+        96
+      ]
+    ],
+    "wings": [
+      [
+        85,
+        9,
+        17,
+        112,
+        27,
+        243
+      ],
+      [
+        243,
+        5,
+        262,
+        102,
+        270,
+        180
+      ]
+    ],
+    "hem": [
+      59,
+      179
+    ],
+    "type": "oar",
+    "tool": [
+      231,
+      0,
+      183,
+      289
+    ],
+    "decision": "Boatman with an outstretched offering hand and slanting pole. Split red-lined robes expose a forward bare foot."
+  },
+  "ada_quill": {
+    "head": [
+      159,
+      27,
+      10,
+      17
+    ],
+    "body": [
+      159,
+      62,
+      155,
+      128,
+      158,
+      268
+    ],
+    "arms": [
+      [
+        141,
+        63,
+        121,
+        89,
+        123,
+        55
+      ],
+      [
+        174,
+        64,
+        195,
+        107,
+        215,
+        100
+      ]
+    ],
+    "wings": [
+      [
+        90,
+        35,
+        75,
+        114,
+        108,
+        213
+      ],
+      [
+        218,
+        42,
+        262,
+        98,
+        282,
+        186
+      ]
+    ],
+    "hem": [
+      63,
+      213
+    ],
+    "type": "book",
+    "tool": [
+      191,
+      67,
+      233,
+      109
+    ],
+    "decision": "Left hand writes with a lifted quill, right arm supports an open scar register. Her knees interrupt the front sash."
+  },
+  "nerin_veil": {
+    "head": [
+      159,
+      38,
+      21,
+      29
+    ],
+    "body": [
+      152,
+      99,
+      142,
+      183,
+      158,
+      260
+    ],
+    "arms": [
+      [
+        120,
+        104,
+        98,
+        183,
+        183,
+        131
+      ],
+      [
+        177,
+        107,
+        176,
+        187,
+        226,
+        161
+      ]
+    ],
+    "wings": [
+      [
+        61,
+        15,
+        6,
+        95,
+        7,
+        183
+      ],
+      [
+        229,
+        73,
+        245,
+        99,
+        239,
+        153
+      ]
+    ],
+    "hem": [
+      56,
+      273
+    ],
+    "type": "mask",
+    "tool": [
+      212,
+      154,
+      237,
+      188
+    ],
+    "decision": "Seated mask maker, inclined chin, broad sleeves and raised knees. He threads a folded breathing mask between his fingers."
+  },
+  "elian_toll": {
+    "head": [
+      144,
+      25,
+      11,
+      17
+    ],
+    "body": [
+      143,
+      63,
+      145,
+      118,
+      142,
+      265
+    ],
+    "arms": [
+      [
+        123,
+        67,
+        111,
+        116,
+        151,
+        83
+      ],
+      [
+        165,
+        71,
+        185,
+        115,
+        201,
+        156
+      ]
+    ],
+    "wings": [
+      [
+        80,
+        19,
+        27,
+        107,
+        54,
+        232
+      ],
+      [
+        205,
+        27,
+        220,
+        111,
+        242,
+        167
+      ]
+    ],
+    "hem": [
+      83,
+      204
+    ],
+    "type": "heartbell",
+    "tool": [
+      157,
+      72,
+      152,
+      98
+    ],
+    "decision": "Bowed ringer cradles his chest bell. Twin hanging clappers and a split skirt frame the advanced left foot."
+  },
+  "mother_tallow": {
+    "head": [
+      154,
+      35,
+      12,
+      19
+    ],
+    "body": [
+      150,
+      78,
+      149,
+      134,
+      151,
+      267
+    ],
+    "arms": [
+      [
+        126,
+        81,
+        111,
+        130,
+        173,
+        133
+      ],
+      [
+        171,
+        77,
+        201,
+        80,
+        224,
+        30
+      ]
+    ],
+    "wings": [
+      [
+        84,
+        30,
+        39,
+        139,
+        57,
+        234
+      ],
+      [
+        216,
+        43,
+        236,
+        97,
+        231,
+        157
+      ]
+    ],
+    "hem": [
+      67,
+      202
+    ],
+    "type": "ladle",
+    "tool": [
+      180,
+      44,
+      231,
+      19
+    ],
+    "decision": "Barefoot matron holds a bowl at the waist and lifts her long serving spoon to taste the broth."
+  },
+  "cera_loom": {
+    "head": [
+      153,
+      26,
+      11,
+      17
+    ],
+    "body": [
+      155,
+      66,
+      156,
+      124,
+      157,
+      264
+    ],
+    "arms": [
+      [
+        135,
+        65,
+        118,
+        97,
+        101,
+        111
+      ],
+      [
+        174,
+        67,
+        196,
+        100,
+        199,
+        48
+      ]
+    ],
+    "wings": [
+      [
+        76,
+        3,
+        14,
+        109,
+        39,
+        234
+      ],
+      [
+        219,
+        7,
+        256,
+        82,
+        277,
+        223
+      ]
+    ],
+    "hem": [
+      68,
+      224
+    ],
+    "type": "spindle",
+    "tool": [
+      102,
+      61,
+      102,
+      150
+    ],
+    "decision": "Suture mistress pinches a thread above shoulder height; a gilded spool balances in her other hand between folded pinions."
+  },
+  "tomas_vane": {
+    "head": [
+      161,
+      33,
+      11,
+      16
+    ],
+    "body": [
+      158,
+      69,
+      163,
+      123,
+      161,
+      266
+    ],
+    "arms": [
+      [
+        140,
+        67,
+        121,
+        103,
+        104,
+        70
+      ],
+      [
+        177,
+        72,
+        194,
+        111,
+        216,
+        96
+      ]
+    ],
+    "wings": [
+      [
+        76,
+        33,
+        32,
+        116,
+        39,
+        178
+      ],
+      [
+        212,
+        34,
+        248,
+        74,
+        249,
+        124
+      ]
+    ],
+    "hem": [
+      59,
+      231
+    ],
+    "type": "weathervane",
+    "tool": [
+      100,
+      24,
+      98,
+      286
+    ],
+    "decision": "Wind surveyor steadies a streaming vane and carries a fever map before his chest. The train lies across his windward foot."
+  },
+  "iria_lens": {
+    "head": [
+      156,
+      31,
+      12,
+      19
+    ],
+    "body": [
+      153,
+      75,
+      149,
+      126,
+      136,
+      269
+    ],
+    "arms": [
+      [
+        128,
+        74,
+        160,
+        100,
+        194,
+        57
+      ],
+      [
+        174,
+        83,
+        158,
+        135,
+        191,
+        112
+      ]
+    ],
+    "wings": [
+      [
+        84,
+        4,
+        10,
+        109,
+        54,
+        244
+      ],
+      [
+        235,
+        13,
+        257,
+        101,
+        231,
+        174
+      ]
+    ],
+    "hem": [
+      48,
+      187
+    ],
+    "type": "lenses",
+    "tool": [
+      196,
+      20,
+      197,
+      106
+    ],
+    "decision": "One hand lifts a tall reading glass and the other polishes a smaller lens. Seven lenses cascade along the diagonal overskirt."
+  },
+  "dane_crook": {
+    "head": [
+      155,
+      29,
+      12,
+      18
+    ],
+    "body": [
+      155,
+      67,
+      153,
+      124,
+      150,
+      268
+    ],
+    "arms": [
+      [
+        135,
+        67,
+        111,
+        100,
+        82,
+        66
+      ],
+      [
+        175,
+        70,
+        199,
+        119,
+        242,
+        141
+      ]
+    ],
+    "wings": [
+      [
+        94,
+        27,
+        52,
+        119,
+        53,
+        215
+      ],
+      [
+        230,
+        9,
+        266,
+        99,
+        270,
+        160
+      ]
+    ],
+    "hem": [
+      73,
+      205
+    ],
+    "type": "crook",
+    "tool": [
+      66,
+      9,
+      73,
+      286
+    ],
+    "decision": "Wandering shepherd with curled staff, extended right palm, and a mantle crossing his rib cage."
+  },
+  "edda_key": {
+    "head": [
+      146,
+      30,
+      11,
+      17
+    ],
+    "body": [
+      144,
+      64,
+      150,
+      118,
+      150,
+      268
+    ],
+    "arms": [
+      [
+        127,
+        67,
+        108,
+        95,
+        94,
+        77
+      ],
+      [
+        164,
+        71,
+        184,
+        120,
+        201,
+        146
+      ]
+    ],
+    "wings": [
+      [
+        76,
+        14,
+        5,
+        102,
+        36,
+        202
+      ],
+      [
+        226,
+        16,
+        251,
+        74,
+        246,
+        123
+      ]
+    ],
+    "hem": [
+      72,
+      210
+    ],
+    "type": "keys",
+    "tool": [
+      98,
+      51,
+      212,
+      172
+    ],
+    "decision": "Hospice locksmith holds a master key upright and a crowd of smaller keys in the lower hand. A brass ward ring sits on her hip."
+  },
+  "aurel_seam": {
+    "head": [
+      146,
+      32,
+      11,
+      17
+    ],
+    "body": [
+      149,
+      66,
+      151,
+      123,
+      147,
+      266
+    ],
+    "arms": [
+      [
+        127,
+        67,
+        112,
+        121,
+        109,
+        158
+      ],
+      [
+        172,
+        68,
+        204,
+        109,
+        231,
+        89
+      ]
+    ],
+    "wings": [
+      [
+        87,
+        14,
+        15,
+        118,
+        12,
+        199
+      ],
+      [
+        210,
+        19,
+        254,
+        86,
+        259,
+        154
+      ]
+    ],
+    "hem": [
+      53,
+      211
+    ],
+    "type": "shears",
+    "tool": [
+      113,
+      153,
+      98,
+      217
+    ],
+    "decision": "Shroud measurer holds shears points-down and lifts a broad triangular sheet high at the other side."
+  },
+  "pella_salt": {
+    "head": [
+      139,
+      29,
+      11,
+      16
+    ],
+    "body": [
+      142,
+      64,
+      141,
+      125,
+      143,
+      267
+    ],
+    "arms": [
+      [
+        120,
+        65,
+        92,
+        118,
+        69,
+        151
+      ],
+      [
+        164,
+        67,
+        179,
+        90,
+        221,
+        55
+      ]
+    ],
+    "wings": [
+      [
+        78,
+        8,
+        24,
+        100,
+        36,
+        232
+      ],
+      [
+        220,
+        28,
+        269,
+        71,
+        282,
+        99
+      ]
+    ],
+    "hem": [
+      54,
+      208
+    ],
+    "type": "scale",
+    "tool": [
+      229,
+      65,
+      227,
+      139
+    ],
+    "decision": "Scales hang from Pella’s raised hand, each dish suspended on three wires. Her other hand holds one tooth beside the thigh."
+  },
+  "cyr_dial": {
+    "head": [
+      153,
+      32,
+      11,
+      18
+    ],
+    "body": [
+      153,
+      66,
+      155,
+      124,
+      149,
+      265
+    ],
+    "arms": [
+      [
+        133,
+        67,
+        108,
+        101,
+        82,
+        115
+      ],
+      [
+        174,
+        71,
+        193,
+        120,
+        219,
+        91
+      ]
+    ],
+    "wings": [
+      [
+        98,
+        7,
+        18,
+        104,
+        22,
+        215
+      ],
+      [
+        191,
+        16,
+        217,
+        72,
+        215,
+        128
+      ]
+    ],
+    "hem": [
+      75,
+      199
+    ],
+    "type": "clock",
+    "tool": [
+      232,
+      36,
+      207,
+      291
+    ],
+    "decision": "Keeper of borrowed noon with a gilded astronomical dial and a low extended palm. Sleeve train pools at the left side."
+  },
+  "linn_spoke": {
+    "head": [
+      167,
+      37,
+      12,
+      18
+    ],
+    "body": [
+      165,
+      70,
+      159,
+      126,
+      150,
+      269
+    ],
+    "arms": [
+      [
+        144,
+        70,
+        120,
+        111,
+        88,
+        107
+      ],
+      [
+        182,
+        74,
+        206,
+        132,
+        240,
+        139
+      ]
+    ],
+    "wings": [
+      [
+        97,
+        29,
+        65,
+        111,
+        35,
+        177
+      ],
+      [
+        218,
+        20,
+        265,
+        84,
+        282,
+        141
+      ]
+    ],
+    "hem": [
+      78,
+      221
+    ],
+    "type": "wheel",
+    "tool": [
+      71,
+      40,
+      103,
+      293
+    ],
+    "decision": "Cart driver leans on a wheel made of bedstead spokes, carrying a lantern by its low handle. One knee breaks through the split gown."
+  },
+  "orel_thorn": {
+    "head": [
+      148,
+      30,
+      12,
+      18
+    ],
+    "body": [
+      149,
+      66,
+      147,
+      124,
+      152,
+      266
+    ],
+    "arms": [
+      [
+        128,
+        66,
+        113,
+        104,
+        88,
+        81
+      ],
+      [
+        168,
+        69,
+        176,
+        114,
+        180,
+        150
+      ]
+    ],
+    "wings": [
+      [
+        60,
+        11,
+        11,
+        104,
+        31,
+        216
+      ],
+      [
+        213,
+        35,
+        264,
+        83,
+        276,
+        164
+      ]
+    ],
+    "hem": [
+      65,
+      196
+    ],
+    "type": "thorn",
+    "tool": [
+      86,
+      26,
+      90,
+      286
+    ],
+    "decision": "Halo grafter carries a branching thorn stave and wears the original graft around the wrist, above a scarlet-lined sleeve."
+  },
+  "ansa_fan": {
+    "head": [
+      137,
+      35,
+      11,
+      18
+    ],
+    "body": [
+      137,
+      71,
+      138,
+      124,
+      132,
+      267
+    ],
+    "arms": [
+      [
+        119,
+        72,
+        107,
+        112,
+        97,
+        151
+      ],
+      [
+        158,
+        71,
+        179,
+        97,
+        204,
+        65
+      ]
+    ],
+    "wings": [
+      [
+        77,
+        9,
+        21,
+        109,
+        31,
+        223
+      ],
+      [
+        212,
+        11,
+        251,
+        71,
+        250,
+        124
+      ]
+    ],
+    "hem": [
+      57,
+      191
+    ],
+    "type": "fan",
+    "tool": [
+      201,
+      71,
+      227,
+      16
+    ],
+    "decision": "Breath keeper opens a pleated fan above the elbow. Her formal skirt has a long nearly transparent trailing veil."
+  }
+}

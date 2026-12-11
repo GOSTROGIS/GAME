@@ -30619,24 +30619,24 @@
       "sha256": "5a39599445952884ac1fa2da09890d640d2ff88cd5c70dddf664d78e6fa50a4f"
     },
     "work/actor-drafts/cast/mara_wick/mara-wick.glb": {
-      "sha256": "9f1ec9fbc7836eeeb99b3070998363ffc00c4aeeaa0de84b2cdfa99b0b674526",
-      "bytes": 1336664
+      "sha256": "4196ec7b33195e8064fc9222bc65bdb21d59ff1d8edbd79655f6183991d49ea2",
+      "bytes": 5822964
     },
     "work/actor-drafts/cast/mara_wick/individual-design-views/front.webp": {
-      "sha256": "b02add11204d3001853ff1b60674094663acce1f28c50cb6070fb287621193a5",
-      "bytes": 20550
+      "sha256": "34e6bfa87b2a7d5ac4c30e16a5caaccbb1b0ed4bd81b6087b271a4cd9a609c27",
+      "bytes": 34504
     },
     "work/actor-drafts/cast/mara_wick/individual-design-views/side.webp": {
-      "sha256": "efe3b16dc3c709486add2e8520e1ce3f8525bca719d163073146f06b5b2b9b9e",
-      "bytes": 12350
+      "sha256": "f53e42d4034f0edea1d8a3c499d0c4913c4a68a8860a24198645bffe249c0319",
+      "bytes": 19372
     },
     "work/actor-drafts/cast/mara_wick/individual-design-views/rear.webp": {
-      "sha256": "07f61acff5b07f4e65fe67496f606d82e2d932ce390247aca5382b3784380c4a",
-      "bytes": 17278
+      "sha256": "3da692b63b40157f70fab6e2cd4d6cd63f576bf59c2b75dfa93b284730518bcc",
+      "bytes": 31898
     },
     "work/actor-drafts/cast/mara_wick/individual-design-views/combat.webp": {
-      "sha256": "f0438102e7aab713a933e0340e256473b43937e904a5ae7a77b8ccd34daa370f",
-      "bytes": 15794
+      "sha256": "e3db8ffea506dad9444438d17542e680489a2ab749f33bc4ada86950af57ed3e",
+      "bytes": 31006
     },
     "work/actor-drafts/cast/iolan_reed/iolan-reed.glb": {
       "sha256": "20dc6fd4670fffedf0214e8a556f12b56902c54b502f83ad498cdab99b5c0a01",
@@ -31367,8 +31367,8 @@
       "bytes": 10844
     },
     "work/actor-drafts/cast/vesper_cant/vesper-cant.glb": {
-      "sha256": "3cedea4788bb9b6eef5518bf9e9e42eed7ed65a5d584b80b7cda00e66b8efe06",
-      "bytes": 5662628
+      "sha256": "8e6236db3252d363aab5197962a169ff88ecc122163778e78bb5fdb331740753",
+      "bytes": 8891240
     },
     "work/actor-drafts/cast/vesper_cant/individual-design-views/front.png": {
       "sha256": "a7e129150c0ee32d1b114d5cc3880a9eed001f04fa5b187564b229ccebe60797",
@@ -31387,8 +31387,8 @@
       "bytes": 292306
     },
     "work/actor-drafts/cast/sister_sile/sister-sile.glb": {
-      "sha256": "24bf618b0876657fae9da7dd5819eb53c263386954bb86d2b70d2f72da096fa2",
-      "bytes": 4794136
+      "sha256": "91bd63c3970e460f4e579acf9f3393a643cf4e5ba97873489b345ad7a4c2c7a8",
+      "bytes": 8706164
     },
     "work/actor-drafts/cast/sister_sile/individual-design-views/front.png": {
       "sha256": "b15dc22a57fd17e1122e0094fbf196975e8e8cbc431215cf1d0ecc148b34b819",
@@ -31603,8 +31603,8 @@
       "bytes": 57779
     },
     "work/actor-drafts/cast/vesper_cant/webgl-pose-review.json": {
-      "sha256": "74a7f9abd3f8ad31914725b48dc72014400316e3ce7c55e4f1df48b79ae41106",
-      "bytes": 331
+      "sha256": "53692e4d7772fefb5e230d8cf1ef48072f5db20cb9398aa431b780f99ce73282",
+      "bytes": 308
     },
     "work/actor-drafts/cast/vesper_cant/encounter-pose-review.json": {
       "sha256": "8224e7c0ecb90130a3843983a33b5e63312f1c785a62ae0ef12af6918ff4c1f6",
@@ -31615,8 +31615,8 @@
       "bytes": 274
     },
     "work/actor-drafts/cast/sister_sile/webgl-pose-review.json": {
-      "sha256": "7c23935b1715e0ecfa0f36eb961c473a0fbcfdc97ef97db0a75ece985d9652ac",
-      "bytes": 331
+      "sha256": "fc9fd0be626546c0d705cd5be0d8cbdd26a204e6b4e73abf8541cf7f36d8dc45",
+      "bytes": 309
     },
     "work/actor-drafts/cast/sister_sile/encounter-pose-review.json": {
       "sha256": "298c38bf3b1615bf561491efcf77ee854c6576f52b0280f8768162728227078f",
@@ -33277,6 +33277,294 @@
     "work/march-source/march-roster.mjs": {
       "bytes": 2985,
       "sha256": "819c7eb2568440b37cb1992fdd5ed28f4b847dc7fcc4faf6ffc80f34557f5017"
+    },
+    "work/actor-drafts/cast/vesper_cant/studio-review.json": {
+      "sha256": "b7dbcaf6bffdd00371604b318f2b6e8aaf59a47c42c6f77ae9c714d0556277b2",
+      "bytes": 3551
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/rear-reference.webp": {
+      "sha256": "caa240e5e572780a605c2226d9e3e61b9c553c963f53676f211cbdfcf15e3821",
+      "bytes": 118890
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/front.webp": {
+      "sha256": "779c3bf86ac52cb990a03f2971fb2b867270e84a2883c70d8e6b965458df9ee6",
+      "bytes": 51592
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/side.webp": {
+      "sha256": "668f87a7e6df7f70ce9a552cc3053a5d61533f03a0d57872edadfac733a84d79",
+      "bytes": 19754
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/rear.webp": {
+      "sha256": "69f6e529f5e95705a32cd08fbc4c2f04028848394ebad27689c580caa0f088dc",
+      "bytes": 52440
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/combat.webp": {
+      "sha256": "16e9562d80b1f2fe1838b239045c4d89aa77ddcc6dcea2564344a6736f9ec115",
+      "bytes": 39700
+    },
+    "work/actor-drafts/cast/sister_sile/studio-review.json": {
+      "sha256": "cc17d795fdc70be2c342dba67491ed076c6c17bc6e03a59bd55d9f3cd1681bd2",
+      "bytes": 2624
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/rear-reference.webp": {
+      "sha256": "d1419a91a2ba3170d6845f3014f3183004e1e035cb8b9eeeff779f3e81bea6e5",
+      "bytes": 79752
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/front.webp": {
+      "sha256": "e28d6a2e4631b90a223a1bb05dc74e5b1f0865beb694ab0920cd5be1eb051734",
+      "bytes": 45748
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/side.webp": {
+      "sha256": "8fe6b720f698d9f4a9dc760694be1dded27f3e900be228b6e875a52d056b2f37",
+      "bytes": 24730
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/rear.webp": {
+      "sha256": "706f21be04a1e0bad4ff569a6f7890bcdc54e518b609c77a49626c5bc7a66197",
+      "bytes": 47964
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/combat.webp": {
+      "sha256": "7d63dc6f7a42ca7d9b754042a5096d74658c82db5cc2bcb1194a7e4191ca78d1",
+      "bytes": 33380
+    },
+    "work/actor-drafts/cast/mara_wick/studio-review.json": {
+      "sha256": "78a3fd06cf9d0f187944f5c4559110c76509a685ea5fd4130f1fd46717661fc0",
+      "bytes": 2869
+    },
+    "work/actor-drafts/cast/mara_wick/webgl-pose-review.json": {
+      "sha256": "a99924327e8a777bced2f45d34865772788aa6654faf71fcb9db4ff463a6095d",
+      "bytes": 311
+    },
+    "work/actor-drafts/cast/mara_wick/individual-design-views/rear-reference.webp": {
+      "sha256": "af76e962cf27962dc38acaba834e2a304d4fedf1cb1ec0473bdbfea7ed8d4c52",
+      "bytes": 76388
+    },
+    "work/saint-source/saint-studio/build.py": {
+      "sha256": "b40b783df3d4bb88f8a02aa419e73219be8fd7e7d8d4a8516c9855297878ddbc",
+      "bytes": 929
+    },
+    "work/saint-source/saint-studio/landmarks.json": {
+      "sha256": "8ac4dff5182601c21f5ebd5368b035f471dff915a157ea279f8a1365ef256c23",
+      "bytes": 14169
+    },
+    "work/saint-source/saint-studio/mantles.py": {
+      "sha256": "944b9ee9f1dbf773f0e3833ded92343408ec7455847136f5ee4b8cc67875aa81",
+      "bytes": 3090
+    },
+    "work/saint-source/saint-studio/principal.py": {
+      "sha256": "3057505adb84424d9c488d90d0bf68598de8e0588866825add95ace988cb5bfa",
+      "bytes": 893
+    },
+    "work/saint-source/saint-studio/procession.py": {
+      "sha256": "dec4f7b8fcda76fa3fbf533e58e91bf021166807c70ba3e8d266ff454d70e3fb",
+      "bytes": 12704
+    },
+    "work/saint-source/saint-studio/reliquaries.py": {
+      "sha256": "daa35b2887d978e88a14d932f52e9fd93efaf7bd8e4e2ec0b829ebab13a75e7d",
+      "bytes": 11070
+    },
+    "work/saint-source/saint-studio/studio.py": {
+      "sha256": "7cdd531d9e25aa1544efe1cdde112d3e998d79637f7ec3e4cdeada15cee0e3c3",
+      "bytes": 4733
+    },
+    "work/saint-source/saint-studio/surface.py": {
+      "sha256": "9a04ccd3ad86e3622027cd170ae0253768d61552cd48490160c860d1364cc3c8",
+      "bytes": 5147
+    },
+    "work/saint-source/saint-studio/tailoring.py": {
+      "sha256": "808705088886647006c8418717806b3c513e6ea6ae8a661b28018a829cfeeeaa",
+      "bytes": 5579
+    },
+    "work/saint-source/saint-studio/verify.py": {
+      "sha256": "07ae156772d92277a7dbc26ad76914216d5c6cad793644f4d0836f16fb676289",
+      "bytes": 2638
+    },
+    "work/saint-source/saint-studio/vestments.py": {
+      "sha256": "fb1bef6a78f72d1f51c3a70d376689ba185627259241f1e12de95604798d12f2",
+      "bytes": 4536
+    },
+    "work/saint-source/saint-studio/wings_props.py": {
+      "sha256": "bf73ee2c65b07c7b2cea5bea4e2a0680089f44c0c2eafb359dd9095449bf90ab",
+      "bytes": 10918
+    },
+    "work/saint-source/saint-studio/references/ada_quill-rear.webp": {
+      "sha256": "6cd568ee7f260a647a47469fe8c022a5327f1b6ac0811823ec7d1263c56a3ffd",
+      "bytes": 106362
+    },
+    "work/saint-source/saint-studio/references/aurel_seam-rear.webp": {
+      "sha256": "d7aafa6701841dd58ecde0c5aa641bce0181767e0fdc88e5cca8205ba142fe87",
+      "bytes": 124854
+    },
+    "work/saint-source/saint-studio/references/cera_loom-rear.webp": {
+      "sha256": "bfc585da1113dabba905a7df70d241fb7a0f86ee5c018f06ff71d38613816b08",
+      "bytes": 117936
+    },
+    "work/saint-source/saint-studio/references/dane_crook-rear.webp": {
+      "sha256": "9e610bab849d317ef0297b5a647a4c4eb3fea98bb8c6653e2aff429bbd954bb3",
+      "bytes": 118212
+    },
+    "work/saint-source/saint-studio/references/edda_key-rear.webp": {
+      "sha256": "7ae724cd052d85f075f855022e3dd4fdfedc02df6bb7447540948d562fe87234",
+      "bytes": 122100
+    },
+    "work/saint-source/saint-studio/references/elian_toll-rear.webp": {
+      "sha256": "c1a2e3a65986527aa7cbcd46ea1074a3f4a8fd6eb19cdecb11fe67c47e4737fd",
+      "bytes": 115430
+    },
+    "work/saint-source/saint-studio/references/iolan_reed-rear.webp": {
+      "sha256": "131f97276f64979b57d23957ff0dc429534dae89d158ef7ac73343fc27bd7c34",
+      "bytes": 118208
+    },
+    "work/saint-source/saint-studio/references/iria_lens-rear.webp": {
+      "sha256": "b0595d14c25247abdc1afa3e002792230adfbc7d5d740898fef953d20d549b93",
+      "bytes": 116750
+    },
+    "work/saint-source/saint-studio/references/mara_wick-rear.webp": {
+      "sha256": "af76e962cf27962dc38acaba834e2a304d4fedf1cb1ec0473bdbfea7ed8d4c52",
+      "bytes": 76388
+    },
+    "work/saint-source/saint-studio/references/mother_tallow-rear.webp": {
+      "sha256": "72373416c508f336fa5d08c4edccb2cded230c806872f4c65ee4261f7fd23157",
+      "bytes": 95386
+    },
+    "work/saint-source/saint-studio/references/nerin_veil-rear.webp": {
+      "sha256": "34be01e43053d1e94461bdeb9fd7e6be3be2f4899ead37fec8e8286925c4862d",
+      "bytes": 164436
+    },
+    "work/saint-source/saint-studio/references/orrin_wake-rear.webp": {
+      "sha256": "00b9dd05ae4f60ab27ef4783b57cd38147869ab3e93ebd1268b9aebef90a22a1",
+      "bytes": 75710
+    },
+    "work/saint-source/saint-studio/references/pella_salt-rear.webp": {
+      "sha256": "653717829b29cc17b3ebb2f69bd49905c30386a3f66760b5c2d6c0f50cb31ccf",
+      "bytes": 130028
+    },
+    "work/saint-source/saint-studio/references/sister_sile-rear.webp": {
+      "sha256": "d1419a91a2ba3170d6845f3014f3183004e1e035cb8b9eeeff779f3e81bea6e5",
+      "bytes": 79752
+    },
+    "work/saint-source/saint-studio/references/tomas_vane-rear.webp": {
+      "sha256": "975fa71992b9127e0cf9eba25a5fbf0612b81f35ac38471e9e0594536272a1eb",
+      "bytes": 118238
+    },
+    "work/saint-source/saint-studio/references/vesper_cant-rear.webp": {
+      "sha256": "caa240e5e572780a605c2226d9e3e61b9c553c963f53676f211cbdfcf15e3821",
+      "bytes": 118890
+    },
+    "work/saint-source/saint-beast-studio/build.py": {
+      "sha256": "52560889968b82987f5d6e200c4a281860c8d2264b515c403d573e38bc882306",
+      "bytes": 17898
+    },
+    "work/saint-source/saint-beast-studio/check-webgl.mjs": {
+      "sha256": "e8729bab968527ba1b24af006f6b361b95d966184a6c66b434f76464833067b8",
+      "bytes": 6186
+    },
+    "work/saint-source/saint-beast-studio/finish.py": {
+      "sha256": "d31c3e8708dfc34e2ac23c10095bb546abc5fe8e81f0190ed161906879edb7a8",
+      "bytes": 8005
+    },
+    "work/saint-source/saint-beast-studio/invertebrates.py": {
+      "sha256": "8211b561e7fb8dc5e90de2e9c1deb3a80b19b70abed554c61d50c98451c763b8",
+      "bytes": 8446
+    },
+    "work/saint-source/saint-beast-studio/mammals.py": {
+      "sha256": "859b2ad46fac42d0063a94f71ca88c076c90a97b2f45433ac70b7cbf46b76901",
+      "bytes": 16777
+    },
+    "work/saint-source/saint-beast-studio/surface.py": {
+      "sha256": "09a5ac95d23e69a996621f042e76cedee1114bacacbdedbfd71c436ce6132c0c",
+      "bytes": 1682
+    },
+    "work/saint-source/saint-beast-studio/wetlands.py": {
+      "sha256": "704aedcad413679821291d4903eba10803b15a39e6c7b9b6c592d0f319db7244",
+      "bytes": 7584
+    },
+    "work/saint-source/saint-beast-studio/wrap.py": {
+      "sha256": "5338908644619d8e0d7b8a9676f13197f2c4fe90b3e38d2095d9a1d8051bca6a",
+      "bytes": 2784
+    },
+    "work/saint-source/saint-beast-studio/surface/basin_skate.png": {
+      "sha256": "898a95f53f5c55b7b8cf526504d9537f3f2b914dc88aa11d5a78b513dad555db",
+      "bytes": 66125
+    },
+    "work/saint-source/saint-beast-studio/surface/censer_bat.png": {
+      "sha256": "88ed3324f5d8900dc942b554c768b7429f7fb4539b75d23cd16e381e21c1e894",
+      "bytes": 68015
+    },
+    "work/saint-source/saint-beast-studio/surface/chalice_adder.png": {
+      "sha256": "4f0f9c83b7df8e0357c1e5eda3c8fe04fabb601428d3521f1a488989be5a960f",
+      "bytes": 64105
+    },
+    "work/saint-source/saint-beast-studio/surface/cradle_spider.png": {
+      "sha256": "0c0cf53c78e62c82a795a689daec3a1a28744e8c14f1deafaa84414f2db5559c",
+      "bytes": 38483
+    },
+    "work/saint-source/saint-beast-studio/surface/gilt_lamprey.png": {
+      "sha256": "f46c1fc468c8ad98b29e273548e2bd1babecaeacb49c52cbafef6c952971c148",
+      "bytes": 63749
+    },
+    "work/saint-source/saint-beast-studio/surface/lacquer_centipede.png": {
+      "sha256": "c17c4fb528cb4952f0de53280ab616463cfaf4c3de1716f2d75b89db128a5cc9",
+      "bytes": 72156
+    },
+    "work/saint-source/saint-beast-studio/surface/linen_moth.png": {
+      "sha256": "9c360563a2bf8f830c0c12ccbe6a8978f30b6d737795ab76ab105e9fa79d74ab",
+      "bytes": 77942
+    },
+    "work/saint-source/saint-beast-studio/surface/mercy_heron.png": {
+      "sha256": "ad2f2c3a740288fff2ce46867ce96b6ad449cc765e84d086787ee31c5bc5f206",
+      "bytes": 71502
+    },
+    "work/saint-source/saint-beast-studio/surface/pall_courser.png": {
+      "sha256": "d75caa89cff14c254ff37fbd0609f290c96645f8978bb35eb10f0742e959e6af",
+      "bytes": 65678
+    },
+    "work/saint-source/saint-beast-studio/surface/paten_tortoise.png": {
+      "sha256": "78809067463342e7420e71e6cf6817f78b8249df1287078a5763f5032b726173",
+      "bytes": 78844
+    },
+    "work/saint-source/saint-beast-studio/surface/pearl_nautilus.png": {
+      "sha256": "852abf2be89914ca24d5bc002d918eb869a80f4fda00944e05d78ec25673d681",
+      "bytes": 74830
+    },
+    "work/saint-source/saint-beast-studio/surface/processional_ram.png": {
+      "sha256": "6bb4464272ed47421798035b2e3a93171b5cc02f40d78f03c60c6f23ae916d78",
+      "bytes": 74304
+    },
+    "work/saint-source/saint-beast-studio/surface/reliquary_beetle.png": {
+      "sha256": "86fee448ecd052806e9f1cb8a4fc5b016544f6eec5be28f1c22f0a0dafb7804c",
+      "bytes": 62549
+    },
+    "work/saint-source/saint-beast-studio/surface/shrine_bison.png": {
+      "sha256": "164fd678f9281ee3a600a1ba24f3a3b7c68acfd0d6bd69826e8d885fba693cc1",
+      "bytes": 66214
+    },
+    "work/saint-source/saint-beast-studio/surface/sources.json": {
+      "sha256": "a3cc9fb6f29077563f2f54180ba6d56367f10f96a15daafcd38d6ad66b0f348e",
+      "bytes": 4091
+    },
+    "work/saint-source/saint-beast-studio/surface/suture_scorpion.png": {
+      "sha256": "30150b1b29b3a7ec9822ed4d72afb678862ecfcfa33516716247dbf6a454995f",
+      "bytes": 73887
+    },
+    "work/saint-source/saint-beast-studio/surface/testament_crane.png": {
+      "sha256": "303fd296263ef968c02ed52673b5060a1f4f68eb5dcfff59b208b0f4b0a1bce2",
+      "bytes": 77020
+    },
+    "work/saint-source/saint-beast-studio/surface/vigil_stag.png": {
+      "sha256": "2adff38fd4ebb6dc6f66a1d6117b635221f8dd92adcd759eb36be53b422108ae",
+      "bytes": 73460
+    },
+    "work/saint-source/saint-beast-studio/surface/votive_hound.png": {
+      "sha256": "714418bbd5a284b11ec30d90747e2e3565ae421bcee79bfa6e069856aa3c47d5",
+      "bytes": 69999
+    },
+    "work/saint-source/saint-beast-studio/surface/wick_fox.png": {
+      "sha256": "1a2865140cb215ef50be47789fb2c41f0782de34cb729968a3d20b4b061c07d5",
+      "bytes": 72230
+    },
+    "work/saint-source/saint-beast-studio/surface/winding_hare.png": {
+      "sha256": "0dcc1ebf6b10741982632bafeea682931eceef4aa18d23797f46413ebffff1ad",
+      "bytes": 63264
     }
   }
 }

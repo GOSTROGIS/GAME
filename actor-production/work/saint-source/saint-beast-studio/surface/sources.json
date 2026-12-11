@@ -1,0 +1,162 @@
+{
+  "pall_courser": {
+    "source": "pall_courser-rear.webp",
+    "sha256": "aff923442d11032b939c258da812c3c6fe0d72e5a55f643bc77b153cb6f5c2ac",
+    "centerPercent": [
+      53,
+      41
+    ]
+  },
+  "vigil_stag": {
+    "source": "vigil_stag-rear.webp",
+    "sha256": "ad3289dd0a7ed71b4978556cf82ecf121b59ee82b4a0a6c0108ae52f985353d4",
+    "centerPercent": [
+      42,
+      47
+    ]
+  },
+  "linen_moth": {
+    "source": "linen_moth-rear.webp",
+    "sha256": "7f9337339b73483042350a95822adad4fea721164decc10f8b1eb21409667270",
+    "centerPercent": [
+      71,
+      34
+    ]
+  },
+  "basin_skate": {
+    "source": "basin_skate-rear.webp",
+    "sha256": "a4d60207bce3717a8159161f87388d6f8d596b07e86844aed9e026945af33468",
+    "centerPercent": [
+      53,
+      34
+    ]
+  },
+  "votive_hound": {
+    "source": "votive_hound-rear.webp",
+    "sha256": "dfb002f5374bf0fc6d8c90f9e6b29ec30ac3fe53c5a021551e0d5b2cedb65416",
+    "centerPercent": [
+      45,
+      45
+    ]
+  },
+  "reliquary_beetle": {
+    "source": "reliquary_beetle-rear.webp",
+    "sha256": "db155a5208397069b9ba9ccd816d47ceb7987335a76c2ba1ba2f9dd0fe10c38b",
+    "centerPercent": [
+      52,
+      39
+    ]
+  },
+  "mercy_heron": {
+    "source": "mercy_heron-rear.webp",
+    "sha256": "6c759619a3f59082d916cc39ce78094419ff6d67f50c267dc8e0d1a93a5589a1",
+    "centerPercent": [
+      45,
+      42
+    ]
+  },
+  "chalice_adder": {
+    "source": "chalice_adder-rear.webp",
+    "sha256": "44f27947f0bbb62626f64ee8544d5a50d291b0113c267b320caa456adcc255bf",
+    "centerPercent": [
+      54,
+      69
+    ]
+  },
+  "winding_hare": {
+    "source": "winding_hare-rear.webp",
+    "sha256": "a4b44c03466b8b1361902dc1fc323d5ebc7113030720a1cfd80df163170f5e2b",
+    "centerPercent": [
+      53,
+      54
+    ]
+  },
+  "paten_tortoise": {
+    "source": "paten_tortoise-rear.webp",
+    "sha256": "597fcf72284bf0d5b71e88d575da416021b0ed684f3adaeb569983c0cc60bc99",
+    "centerPercent": [
+      49,
+      47
+    ]
+  },
+  "censer_bat": {
+    "source": "censer_bat-rear.webp",
+    "sha256": "c433e1b50953a6e0e55b013eba58e8c3ce478c840d104e4b5093649cdda54e2a",
+    "centerPercent": [
+      61,
+      47
+    ]
+  },
+  "gilt_lamprey": {
+    "source": "gilt_lamprey-rear.webp",
+    "sha256": "d6b5a723506ff60383a59649c8d81fac5afb8a8e538b4e1c4e33e3371adadb7e",
+    "centerPercent": [
+      49,
+      57
+    ]
+  },
+  "processional_ram": {
+    "source": "processional_ram-rear.webp",
+    "sha256": "36cdc415e975a9e5aa25a5eb69a232099d00a46a5c1aa801784a8af6c2b2e9fd",
+    "centerPercent": [
+      47,
+      48
+    ]
+  },
+  "lacquer_centipede": {
+    "source": "lacquer_centipede-rear.webp",
+    "sha256": "423664c3ea34af0437a0cc5ee50bd0260abc5afe045d103325eb110d8154a74c",
+    "centerPercent": [
+      58,
+      51
+    ]
+  },
+  "cradle_spider": {
+    "source": "cradle_spider-rear.webp",
+    "sha256": "e0a9cb5a7cdbd93b3e328da136462725b534b40f5133ac5f6c9a720de26f8032",
+    "centerPercent": [
+      61,
+      37
+    ]
+  },
+  "pearl_nautilus": {
+    "source": "pearl_nautilus-rear.webp",
+    "sha256": "fcf035f899213f5f806536becc3b1440561b4208173bd24ed32e60cb2faac19b",
+    "centerPercent": [
+      54,
+      38
+    ]
+  },
+  "testament_crane": {
+    "source": "testament_crane-rear.webp",
+    "sha256": "252a3ed4addff582e7bea607d01a221a387e79dfefe56a3fae75eba14dedf450",
+    "centerPercent": [
+      49,
+      43
+    ]
+  },
+  "wick_fox": {
+    "source": "wick_fox-rear.webp",
+    "sha256": "4cadbd478cba1b00b4748d07b96c3f9d51892a2a7cecb4f992643fa9edbe0af5",
+    "centerPercent": [
+      49,
+      48
+    ]
+  },
+  "suture_scorpion": {
+    "source": "suture_scorpion-rear.webp",
+    "sha256": "adef1db6105494fc3a13f7123197f1dfe34be98e52753b591bc684779aec45ca",
+    "centerPercent": [
+      48,
+      53
+    ]
+  },
+  "shrine_bison": {
+    "source": "shrine_bison-rear.webp",
+    "sha256": "1a0af72423e3807222001fc44f3fedc613e6504d41e16754d3ca786176fb2f64",
+    "centerPercent": [
+      52,
+      44
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "model": "model.glb",
+  "sha256": "8e6236db3252d363aab5197962a169ff88ecc122163778e78bb5fdb331740753",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.2804721870014097,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2715352117122401,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "wingtip.L": {
+      "travel": 0.5312868661855773,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "wingtip.R": {
+      "travel": 0.5150635468046556,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    },
+    "halo": {
+      "travel": 0.13468690062103233,
+      "fixed": "head",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.036069008367247336,
+      "fixed": "wingtip.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.0357822997320616,
+      "fixed": "wingtip.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {
+    "Idle": {
+      "duration": 2.8,
+      "sampleTravel": 0.10969454635269182,
+      "returnError": 0.0
+    },
+    "Move": {
+      "duration": 1.0666666666666667,
+      "sampleTravel": 0.22071234180187332,
+      "returnError": 0.0
+    },
+    "Attack": {
+      "duration": 1.8,
+      "sampleTravel": 1.3006126424334092,
+      "returnError": 0.0
+    },
+    "Hit": {
+      "duration": 0.5666666666666667,
+      "sampleTravel": 1.0640365900849584,
+      "returnError": 0.0
+    }
+  },
+  "wingSweep": {
+    "0": {
+      "span": 2.7232062816619873,
+      "forwardTip": -0.14539597928524017
+    },
+    "18": {
+      "span": 1.5758965015411377,
+      "forwardTip": -0.26518964767456055
+    },
+    "30": {
+      "span": 2.6371060609817505,
+      "forwardTip": 0.8694981932640076
+    },
+    "54": {
+      "span": 2.7232062816619873,
+      "forwardTip": -0.14539597928524017
+    }
+  },
+  "id": "vesper_cant",
+  "referenceSha256": "8bc54208b8c45f9fe19397835a65d661a82ae61416618541a507eea93e57d7c8",
+  "rearReferenceSha256": "caa240e5e572780a605c2226d9e3e61b9c553c963f53676f211cbdfcf15e3821",
+  "views": {
+    "front": "779c3bf86ac52cb990a03f2971fb2b867270e84a2883c70d8e6b965458df9ee6",
+    "side": "668f87a7e6df7f70ce9a552cc3053a5d61533f03a0d57872edadfac733a84d79",
+    "rear": "69f6e529f5e95705a32cd08fbc4c2f04028848394ebad27689c580caa0f088dc",
+    "combat": "16e9562d80b1f2fe1838b239045c4d89aa77ddcc6dcea2564344a6736f9ec115"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.2804721870014097,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2715352117122401,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      },
+      "wingtip.L": {
+        "travel": 0.5312868661855773,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "wingtip.R": {
+        "travel": 0.5150635468046556,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      },
+      "halo": {
+        "travel": 0.13468690062103233,
+        "fixed": "head",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.036069008367247336,
+        "fixed": "wingtip.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.0357822997320616,
+        "fixed": "wingtip.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 130450,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Split pearl cope, asymmetrical shoulder lamellae, vials and perforated distal pinions. Vesper keeps her independently folding wings and delayed sweep."
+  ],
+  "embeddedImages": 2
+}
