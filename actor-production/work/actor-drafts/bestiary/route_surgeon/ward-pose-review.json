@@ -1,0 +1,122 @@
+{
+  "thorax": {
+    "travel": 0.07213356274909714,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3212
+  },
+  "cowl": {
+    "travel": 0.05246535262859702,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 5268
+  },
+  "upper.L": {
+    "travel": 0.04944557958491544,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2152
+  },
+  "fore.L": {
+    "travel": 0.05143072456613795,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2256
+  },
+  "hand.L": {
+    "travel": 0.023043859855945856,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 780
+  },
+  "upper.R": {
+    "travel": 0.05266025019739054,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2152
+  },
+  "fore.R": {
+    "travel": 0.05685230655364455,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2256
+  },
+  "hand.R": {
+    "travel": 0.02534075167456814,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 780
+  },
+  "thigh.L": {
+    "travel": 0.07725319812832328,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2482
+  },
+  "shin.L": {
+    "travel": 0.06432848060397718,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3054
+  },
+  "toe.L": {
+    "travel": 0.05912677067766839,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3054
+  },
+  "thigh.R": {
+    "travel": 0.0790293199895927,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2482
+  },
+  "shin.R": {
+    "travel": 0.06782547972952527,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3054
+  },
+  "toe.R": {
+    "travel": 0.062606924835719,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3054
+  },
+  "mantle.L": {
+    "travel": 0.08071428416778652,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 308
+  },
+  "mantle.R": {
+    "travel": 0.08163403753518829,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 308
+  },
+  "lantern": {
+    "travel": 0.052426199100849044,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1716
+  },
+  "shears": {
+    "travel": 0.0033807624698042426,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 308
+  },
+  "blade.A": {
+    "travel": 0.043661824792568374,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 305
+  },
+  "blade.B": {
+    "travel": 0.036066583550726186,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 305
+  },
+  "route.L": {
+    "travel": 0.09055440803926,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 400
+  },
+  "stake.L": {
+    "travel": 0.013953527828067316,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 62
+  },
+  "route.R": {
+    "travel": 0.11004524113842525,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 400
+  },
+  "stake.R": {
+    "travel": 0.013953526893090366,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 62
+  }
+}

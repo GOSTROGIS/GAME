@@ -1,0 +1,13 @@
+{
+  "joint": "blade.A",
+  "bones": 25,
+  "skinnedMeshes": 9,
+  "sampledVertices": 4151,
+  "movedVertices": 117,
+  "peakTravelInModelDiagonals": 0.012581120008359233,
+  "changedPixels": 1585,
+  "modelPixels": 40678,
+  "animationClips": 0,
+  "model": "route-surgeon-authored.glb",
+  "sha256": "e49807af3ff91f44425a6048863f3befc824ac9de3c5a57d88e308cfb0d8fad2"
+}

@@ -98,3 +98,12 @@ for tag,pts in [('L',[(159,169,-25),(138,184,-28),(108,198,-27),(82,191,-28),(62
     panel('Etched landmark tag',[(x-4.9,y-9),(x+4.8,y-8),(x+4.3,y+14),(x-4.1,y+13)],z-1,z+1.5,plate,k)
     for dx in [-5,5]:tube('Survey tag upright',[(x+dx,y-10,z),(x+dx,y+16,z)],[.62,.54],copper,k)
     tube('Map tack',[(x,y-7,z),(x,y-13,z)],[1.4,.9],copper,k)
+# Beveled steel edges widen through the belly before tapering to two cutting points.
+steel=b.mat('Mottled shear steel',(.174,.152,.121),.58,.57)
+lightsteel=b.mat('Honed cutting rim',(.32,.294,.254),.64,.45)
+for tag,tip,belly,z in [('A',(29,334),(55,294),-24.1),('B',(44,347),(65,305),-20.1)]:
+    p=np.array(pin[:2]);q=np.array(tip);v2=q-p;n2=np.array([-v2[1],v2[0]])/np.linalg.norm(v2)
+    left=np.array(belly)+n2*3.8;right=np.array(belly)-n2*3.8
+    pts=[(*p,z),(*left,z),(*q,z),(*right,z),(*(np.array(belly)-1.3*n2),z-1.2)]
+    put('Beveled shear face',pts,[(0,1,4),(1,2,4),(4,2,3),(0,4,3)],steel,'blade.'+tag)
+    put('Honed shear facet',[(*q,z),(*right,z),(*(np.array(belly)-n2*2.1),z-.7)],[(0,1,2)],lightsteel,'blade.'+tag)

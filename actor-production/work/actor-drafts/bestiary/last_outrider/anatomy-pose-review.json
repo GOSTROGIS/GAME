@@ -1,0 +1,132 @@
+{
+  "controls": {
+    "empty.saddle": {
+      "travel": 0.12613216840319336,
+      "otherControlP90": 0.0,
+      "sampledVertices": 24928
+    },
+    "shadow.gallop": {
+      "travel": 0.20720329244271224,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1852
+    },
+    "reins": {
+      "travel": 0.13440702328938947,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1656
+    },
+    "stirrup.near": {
+      "travel": 0.09990678638861904,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6548
+    },
+    "hoof.1.0": {
+      "travel": 0.04378341403215545,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.1.1": {
+      "travel": 0.03412230840342284,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.1.2": {
+      "travel": 0.056354147062745094,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.1.3": {
+      "travel": 0.027270932546800117,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1852
+    },
+    "hoof.2.0": {
+      "travel": 0.0428368148311494,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.2.1": {
+      "travel": 0.03429190071226593,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.2.2": {
+      "travel": 0.03386082184060199,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.2.3": {
+      "travel": 0.024822273594066097,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1852
+    },
+    "hoof.3.0": {
+      "travel": 0.03620070839397485,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.3.1": {
+      "travel": 0.03715695798556519,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.3.2": {
+      "travel": 0.04919322792066978,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.3.3": {
+      "travel": 0.03343600767102718,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1852
+    },
+    "hoof.4.0": {
+      "travel": 0.024087159510236253,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.4.1": {
+      "travel": 0.023350716302355638,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.4.2": {
+      "travel": 0.01662292509268412,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1816
+    },
+    "hoof.4.3": {
+      "travel": 0.028340151590037804,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1852
+    },
+    "isochrone.0": {
+      "travel": 0.1750004937809757,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1280
+    },
+    "isochrone.1": {
+      "travel": 0.21373885315777974,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1280
+    },
+    "isochrone.2": {
+      "travel": 0.2517518947777472,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1280
+    },
+    "isochrone.3": {
+      "travel": 0.2896420264825688,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1280
+    }
+  },
+  "geometry": {
+    "shadowHooves": 4,
+    "gaitSegments": 16,
+    "travelTimeRings": 4,
+    "shadowPhaseDisplacement": 0.3600000765371033,
+    "saddleDrift": 0.0,
+    "emptyRiderClearance": 5
+  }
+}

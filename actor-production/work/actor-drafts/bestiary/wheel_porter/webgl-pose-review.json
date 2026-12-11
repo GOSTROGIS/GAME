@@ -1,0 +1,13 @@
+{
+  "joint": "wheel",
+  "bones": 17,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3569,
+  "movedVertices": 870,
+  "peakTravelInModelDiagonals": 0.09405673921620107,
+  "changedPixels": 5574,
+  "modelPixels": 60213,
+  "animationClips": 0,
+  "model": "wheel-porter-authored.glb",
+  "sha256": "9628f947a8eb7d8b631325598405309d8e0b987f184782dd2bb3bd3476e9849d"
+}

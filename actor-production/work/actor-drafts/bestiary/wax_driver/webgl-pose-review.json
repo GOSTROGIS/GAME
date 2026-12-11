@@ -1,0 +1,13 @@
+{
+  "joint": "rein.L.2",
+  "bones": 32,
+  "skinnedMeshes": 11,
+  "sampledVertices": 5957,
+  "movedVertices": 240,
+  "peakTravelInModelDiagonals": 0.04306941452897548,
+  "changedPixels": 3230,
+  "modelPixels": 71441,
+  "animationClips": 0,
+  "model": "wax-driver-authored.glb",
+  "sha256": "7e5a86f00389aa8a941ec6519e4ccbd02b3409fead021821d217c1c9807db6fb"
+}

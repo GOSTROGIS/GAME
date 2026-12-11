@@ -1,0 +1,82 @@
+{
+  "vault": {
+    "travel": 0.08568895740915704,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 20386
+  },
+  "camber": {
+    "travel": 0.15792837556552966,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 48
+  },
+  "wheel": {
+    "travel": 0.1042531118505478,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4464
+  },
+  "arm.L": {
+    "travel": 0.07579132819222952,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4360
+  },
+  "forearm.L": {
+    "travel": 0.07062323091613576,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4360
+  },
+  "claw.L": {
+    "travel": 0.04368839116196078,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 452
+  },
+  "arm.R": {
+    "travel": 0.06853282391735878,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4360
+  },
+  "forearm.R": {
+    "travel": 0.05550853483335819,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4360
+  },
+  "claw.R": {
+    "travel": 0.040500526060421586,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 452
+  },
+  "thigh.L": {
+    "travel": 0.05763567430441682,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2960
+  },
+  "shin.L": {
+    "travel": 0.07967905289129652,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2960
+  },
+  "shoe.L": {
+    "travel": 0.033049512259849485,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1040
+  },
+  "thigh.R": {
+    "travel": 0.05066097194425808,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2960
+  },
+  "shin.R": {
+    "travel": 0.06623545642604875,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2960
+  },
+  "shoe.R": {
+    "travel": 0.03668766514737653,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1040
+  },
+  "toll": {
+    "travel": 0.06882798944739084,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2496
+  }
+}

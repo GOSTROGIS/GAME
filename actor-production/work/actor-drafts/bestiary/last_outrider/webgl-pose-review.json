@@ -1,0 +1,13 @@
+{
+  "joint": "shadow.gallop",
+  "bones": 26,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3246,
+  "movedVertices": 1041,
+  "peakTravelInModelDiagonals": 0.07212039245176298,
+  "changedPixels": 6435,
+  "modelPixels": 20068,
+  "animationClips": 0,
+  "model": "last-outrider-authored.glb",
+  "sha256": "39a940dd7aaf83cd973238a8009e603f3e6db33ac646fe298ff2b090f587d9c0"
+}

@@ -49,7 +49,31 @@ for a,c in [((31,371,-97),(113,384,-97)),((30,402,-97),(111,416,-97))]:
 for j in range(19):
     x=31+j*4.4;y=402+(x-31)*.17;z=-96.5
     tube('Old seal droplets',[(x,y,z),(x-.35,y+3,z-.5),(x-.5,y+4+5*np.sin(j*1.6)**2,z-.5)],[.93,.88,.28],wax,root)
+litWax=glowmat('Lit amber destination seal',(.34,.16,.024),.65)
 for i in range(5):
     x=45+11*i;y=384+1.72*i;n='letter' if i==2 else root
     for p,q in [((x,y+6),(x+2,y-4)),((x+2,y-4),(x+5,y-1)),((x,y+3),(x+4,y+1))]:
-        tube('Stamped destination character',[(p[0],p[1],-98.2),(q[0],q[1],-98.3)],[.65,.62],wax,n,7)
+        tube('Stamped destination character',[(p[0],p[1],-98.2),(q[0],q[1],-98.3)],[.65,.62],litWax if i==2 else wax,n,7)
+# Dense woven reverse and individually scalloped hem restore fabric weight at the combat angle.
+backmat=b.mat('Soot-stained cloak weave',(.08,.057,.039),.015,.91)
+tex=backmat.node_tree.nodes.new('ShaderNodeTexImage');tex.image=bpy.data.images.load(str(b.out/'driver-weave.jpg'));tex.image.pack();backmat.node_tree.links.new(tex.outputs[0],backmat.node_tree.nodes.get('Principled BSDF').inputs['Base Color'])
+backmat.node_tree.nodes.get('Principled BSDF').inputs['Specular IOR Level'].default_value=.14
+for name,N,arange in [('Long driver mantle',50,(-.59,math.pi+.59)),('Shoulder mantle',50,None)]:
+    ob=bpy.data.objects[name];ob.data.materials.append(backmat);layer=ob.data.uv_layers.active
+    xy=b.xy(b.coords(ob));xyz=b.coords(ob)/b.unit
+    for face in ob.data.polygons:
+        i=face.index%(N-1 if arange else N);angle=arange[0]+(arange[1]-arange[0])*(i+.5)/(N-1) if arange else math.tau*(i+.5)/N
+        if math.sin(angle)<.075:continue
+        face.material_index=1
+        for idx in face.loop_indices:
+            j=ob.data.loops[idx].vertex_index
+            layer.data[idx].uv=((xy[j,0]+.36*xyz[j,1])/37,(xy[j,1]+.13*xyz[j,1])/52)
+for i in range(11):
+    a=(i-5)*.23;orig=np.array([175+20*math.sin(a),86+4*math.cos(a),4-16*math.cos(a)])
+    end=orig+[-5.4+4*math.sin(i),26+19*(.5+.5*math.cos(i*2.13)),1.7]
+    tube('Wax veil over shoulder', [orig,.65*orig+.35*end+[1.2,0,-1],.35*orig+.65*end,end],[1.7,2.1,1.36,.32],wax,'headWax',8)
+for tag,rows in [('L',[(154,101,-4,13),(148,118,-12,13),(146,148,-12,9),(138,176,-9,2)]),('R',[(195,95,3,13),(208,110,2,14),(211,148,0,9),(217,185,2,3)])]:
+    strip('Scalloped shoulder drape '+tag,rows,leather,'shoulder.'+tag)
+for tag,pts in legs.items():
+    end=np.array(pts[-1]);ankle=np.array(pts[-2]);mid=.45*end+.55*ankle+[0,1,0]
+    ell('Weathered boot vamp '+tag,mid+[0,4.8,-3],(8.7,6.5,12.5),plate,'foot.'+tag,(mid[0],mid[1],5,4))

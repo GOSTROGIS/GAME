@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "16c935bb077303aaeefacaa5f9ba06fc144c600f10d410324bec143b0940478f",
+  "model": "wheel-porter-authored.glb",
+  "sha256": "9628f947a8eb7d8b631325598405309d8e0b987f184782dd2bb3bd3476e9849d",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

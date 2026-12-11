@@ -1,0 +1,13 @@
+{
+  "joint": "canopy.5",
+  "bones": 32,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2147,
+  "movedVertices": 72,
+  "peakTravelInModelDiagonals": 0.031542306221367555,
+  "changedPixels": 5272,
+  "modelPixels": 46605,
+  "animationClips": 0,
+  "model": "empty-caravan-authored.glb",
+  "sha256": "a16ca9db6ad372f08b680db3eebb8a92b149b942eedbe2931c86f7a44a352324"
+}
