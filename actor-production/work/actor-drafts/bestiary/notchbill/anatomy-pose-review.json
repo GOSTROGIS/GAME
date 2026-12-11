@@ -1,0 +1,82 @@
+{
+  "controls": {
+    "step.0.0": {
+      "travel": 0.05897426437707454,
+      "otherControlP90": 0.0,
+      "sampledVertices": 188
+    },
+    "step.0.1": {
+      "travel": 0.07576439750198803,
+      "otherControlP90": 0.0,
+      "sampledVertices": 188
+    },
+    "step.0.2": {
+      "travel": 0.04839997526842553,
+      "otherControlP90": 0.0,
+      "sampledVertices": 708
+    },
+    "step.1.0": {
+      "travel": 0.05419390697855054,
+      "otherControlP90": 0.0,
+      "sampledVertices": 188
+    },
+    "step.1.1": {
+      "travel": 0.07027983616185915,
+      "otherControlP90": 0.0,
+      "sampledVertices": 188
+    },
+    "step.1.2": {
+      "travel": 0.050709467302009766,
+      "otherControlP90": 0.0,
+      "sampledVertices": 708
+    },
+    "bill": {
+      "travel": 0.14580903519483332,
+      "otherControlP90": 0.0,
+      "sampledVertices": 96
+    },
+    "head": {
+      "travel": 0.04128857609466233,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1962
+    },
+    "tail": {
+      "travel": 0.0987510875363184,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1056
+    },
+    "wing.0": {
+      "travel": 0.15508230511489252,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3168
+    },
+    "wing.1": {
+      "travel": 0.15561583911998295,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3168
+    },
+    "neck": {
+      "travel": 0.08384362260766709,
+      "otherControlP90": 0.0,
+      "sampledVertices": 816
+    }
+  },
+  "geometry": {
+    "firstTwoStepsThenThirdStrike": [
+      {
+        "step.0.0": 0.09982
+      },
+      {
+        "step.1.0": 0.09179
+      },
+      {
+        "head": 0.09958
+      }
+    ],
+    "notchWidthPixels": 5.5,
+    "wings": {
+      "wing.0": 0.37821,
+      "wing.1": 0.38054
+    }
+  }
+}

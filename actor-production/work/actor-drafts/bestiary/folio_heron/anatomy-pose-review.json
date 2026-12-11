@@ -1,0 +1,87 @@
+{
+  "controls": {
+    "leg.0.0": {
+      "travel": 0.05236697289720815,
+      "otherControlP90": 0.0,
+      "sampledVertices": 268
+    },
+    "leg.0.1": {
+      "travel": 0.07683754700965675,
+      "otherControlP90": 0.0,
+      "sampledVertices": 268
+    },
+    "leg.0.2": {
+      "travel": 0.04698432201437269,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1115
+    },
+    "leg.1.0": {
+      "travel": 0.051461350247237116,
+      "otherControlP90": 0.0,
+      "sampledVertices": 268
+    },
+    "leg.1.1": {
+      "travel": 0.07332027893816849,
+      "otherControlP90": 0.0,
+      "sampledVertices": 268
+    },
+    "leg.1.2": {
+      "travel": 0.04631823593699562,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1115
+    },
+    "folio.0.0": {
+      "travel": 0.13967618427482148,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1520
+    },
+    "folio.0.1": {
+      "travel": 0.18026517907135325,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1424
+    },
+    "folio.1.0": {
+      "travel": 0.07477794064819243,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1040
+    },
+    "folio.1.1": {
+      "travel": 0.12273730484785406,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1712
+    },
+    "train": {
+      "travel": 0.1498477130574372,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1632
+    },
+    "neck": {
+      "travel": 0.09081805237449322,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1526
+    },
+    "head": {
+      "travel": 0.04525368793702227,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3965
+    },
+    "beak": {
+      "travel": 0.0752983125886134,
+      "otherControlP90": 0.0,
+      "sampledVertices": 312
+    }
+  },
+  "geometry": {
+    "alternatingVellumLaneFolds": [
+      0.85276,
+      0.67799
+    ],
+    "independentEyeTurn": {
+      "head": 0.18335
+    },
+    "walkingSealFeet": {
+      "leg.0.1": 0.20698,
+      "leg.1.1": 0.1975
+    }
+  }
+}

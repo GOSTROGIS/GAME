@@ -1,0 +1,13 @@
+{
+  "model": "tallow-kid-authored.glb",
+  "sha256": "8119a1eb0c2a18cd4b10cf2d1a18ccd2792326295fe6f01f7ec49da7cdf7734a",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

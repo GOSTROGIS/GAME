@@ -1,0 +1,13 @@
+{
+  "joint": "sheet",
+  "bones": 36,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3302,
+  "movedVertices": 1110,
+  "peakTravelInModelDiagonals": 0.0980820648026054,
+  "changedPixels": 13477,
+  "modelPixels": 55897,
+  "animationClips": 0,
+  "model": "gutter-shuttle-authored.glb",
+  "sha256": "dc11a8b32e4387dd6d3944cb6c0b87e87da1cdaedfe5360d8229e804af189d3a"
+}

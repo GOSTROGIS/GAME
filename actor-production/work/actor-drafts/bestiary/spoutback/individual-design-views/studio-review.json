@@ -1,0 +1,13 @@
+{
+  "model": "spoutback-authored.glb",
+  "sha256": "beebe6df07efe3fc7008b81ab25632e5eda009ea5ef74ede15351405517b6668",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "spout",
+  "bones": 37,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3051,
+  "movedVertices": 1014,
+  "peakTravelInModelDiagonals": 0.043129726930360164,
+  "changedPixels": 7747,
+  "modelPixels": 67349,
+  "animationClips": 0,
+  "model": "spoutback-authored.glb",
+  "sha256": "beebe6df07efe3fc7008b81ab25632e5eda009ea5ef74ede15351405517b6668"
+}

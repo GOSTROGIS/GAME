@@ -1,0 +1,13 @@
+{
+  "joint": "neck",
+  "bones": 28,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2332,
+  "movedVertices": 2001,
+  "peakTravelInModelDiagonals": 0.11588225750306692,
+  "changedPixels": 25031,
+  "modelPixels": 70829,
+  "animationClips": 0,
+  "model": "tallow-kid-authored.glb",
+  "sha256": "8119a1eb0c2a18cd4b10cf2d1a18ccd2792326295fe6f01f7ec49da7cdf7734a"
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "head",
+  "bones": 13,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1667,
+  "movedVertices": 1189,
+  "peakTravelInModelDiagonals": 0.0366295950960369,
+  "changedPixels": 7022,
+  "modelPixels": 42141,
+  "animationClips": 0,
+  "model": "notchbill-authored.glb",
+  "sha256": "c3ab3812a818925eb786816c8cc1869b0bcb842a54b7cfe29284a21e2e20c804"
+}

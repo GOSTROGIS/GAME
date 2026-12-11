@@ -1,0 +1,13 @@
+{
+  "joint": "lamp.0",
+  "bones": 29,
+  "skinnedMeshes": 19,
+  "sampledVertices": 5993,
+  "movedVertices": 446,
+  "peakTravelInModelDiagonals": 0.004344572822759262,
+  "changedPixels": 314,
+  "modelPixels": 49723,
+  "animationClips": 0,
+  "model": "lanternhind-authored.glb",
+  "sha256": "3fe5b691cb365dec266257918e382e9743b6a9f94f57cfbed8d3fdfb630571d4"
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "folio.0.0",
+  "bones": 15,
+  "skinnedMeshes": 7,
+  "sampledVertices": 2339,
+  "movedVertices": 87,
+  "peakTravelInModelDiagonals": 0.17722167821447574,
+  "changedPixels": 37980,
+  "modelPixels": 80370,
+  "animationClips": 0,
+  "model": "folio-heron-authored.glb",
+  "sha256": "212525a2fc403da3cfeaedaf69ab01a083ca9e67b14faa3526ec2e3da3870a6f"
+}

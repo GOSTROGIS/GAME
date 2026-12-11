@@ -1,0 +1,13 @@
+{
+  "model": "folio-heron-authored.glb",
+  "sha256": "212525a2fc403da3cfeaedaf69ab01a083ca9e67b14faa3526ec2e3da3870a6f",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}
