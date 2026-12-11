@@ -1,5 +1,5 @@
 {
-  "revision": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5",
+  "revision": "d042f727dfaa8b8495ac84bf936e0cdaa793d660",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -2609,14 +2609,14 @@
       }
     },
     "bestiary/nave_resonator": {
-      "model": "work/actor-drafts/bestiary/nave_resonator/textured.glb",
-      "sha256": "86e6c29f33df6f0dfbefd1b1af623c365c1856482cbdd33a02f67f6fb50865ed",
-      "bytes": 4566800,
+      "model": "work/actor-drafts/bestiary/nave_resonator/nave-resonator-authored.glb",
+      "sha256": "87496e1fd64280f215040c335aca9380ce95844a1af169958284c6d6e022d87e",
+      "bytes": 4632052,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796961088,
+        "commit": "d042f727dfaa8b8495ac84bf936e0cdaa793d660"
       }
     },
     "bestiary/tooth_rook": {
@@ -2983,14 +2983,14 @@
       }
     },
     "bestiary/river_remembers_backward": {
-      "model": "work/actor-drafts/bestiary/river_remembers_backward/textured.glb",
-      "sha256": "ab00c0056d3a32d8d0d9d9e4dfcf2f60148717d4c890e282fb294d1a75b7e01d",
-      "bytes": 3910584,
+      "model": "work/actor-drafts/bestiary/river_remembers_backward/river-remembers-backward-authored.glb",
+      "sha256": "1dbed88ae674f64b52da8f86567c94b01a8f2c1b3caf51b62430f49da484cac4",
+      "bytes": 9431472,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796961088,
+        "commit": "d042f727dfaa8b8495ac84bf936e0cdaa793d660"
       }
     },
     "bestiary/wheel_porter": {
