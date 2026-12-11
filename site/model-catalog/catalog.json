@@ -1,5 +1,5 @@
 {
-  "revision": "2ce5d5f12d0cb07b80251fefca0a9eeeeda53ed2",
+  "revision": "03b110ee44bd43bea59c234173cae406601609ab",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3343,6 +3343,72 @@
       "studio": {
         "timestamp": 1796976593,
         "commit": "2ce5d5f12d0cb07b80251fefca0a9eeeeda53ed2"
+      }
+    },
+    "bestiary/tallow_kid": {
+      "model": "work/actor-drafts/bestiary/tallow_kid/tallow-kid-authored.glb",
+      "sha256": "8119a1eb0c2a18cd4b10cf2d1a18ccd2792326295fe6f01f7ec49da7cdf7734a",
+      "bytes": 3864252,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796976936,
+        "commit": "03b110ee44bd43bea59c234173cae406601609ab"
+      }
+    },
+    "bestiary/lanternhind": {
+      "model": "work/actor-drafts/bestiary/lanternhind/lanternhind-authored.glb",
+      "sha256": "3fe5b691cb365dec266257918e382e9743b6a9f94f57cfbed8d3fdfb630571d4",
+      "bytes": 4059592,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796976936,
+        "commit": "03b110ee44bd43bea59c234173cae406601609ab"
+      }
+    },
+    "bestiary/gutter_shuttle": {
+      "model": "work/actor-drafts/bestiary/gutter_shuttle/gutter-shuttle-authored.glb",
+      "sha256": "dc11a8b32e4387dd6d3944cb6c0b87e87da1cdaedfe5360d8229e804af189d3a",
+      "bytes": 4750660,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796976936,
+        "commit": "03b110ee44bd43bea59c234173cae406601609ab"
+      }
+    },
+    "bestiary/spoutback": {
+      "model": "work/actor-drafts/bestiary/spoutback/spoutback-authored.glb",
+      "sha256": "beebe6df07efe3fc7008b81ab25632e5eda009ea5ef74ede15351405517b6668",
+      "bytes": 4317776,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796976936,
+        "commit": "03b110ee44bd43bea59c234173cae406601609ab"
+      }
+    },
+    "bestiary/notchbill": {
+      "model": "work/actor-drafts/bestiary/notchbill/notchbill-authored.glb",
+      "sha256": "c3ab3812a818925eb786816c8cc1869b0bcb842a54b7cfe29284a21e2e20c804",
+      "bytes": 3133236,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796976936,
+        "commit": "03b110ee44bd43bea59c234173cae406601609ab"
+      }
+    },
+    "bestiary/folio_heron": {
+      "model": "work/actor-drafts/bestiary/folio_heron/folio-heron-authored.glb",
+      "sha256": "212525a2fc403da3cfeaedaf69ab01a083ca9e67b14faa3526ec2e3da3870a6f",
+      "bytes": 3603880,
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "timestamp": 1796976936,
+        "commit": "03b110ee44bd43bea59c234173cae406601609ab"
       }
     }
   }

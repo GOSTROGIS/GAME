@@ -1,11 +1,27 @@
 {
+  "anther_barge": {
+    "path": "assets/bestiary/forms/pollen_ferrymen/anther-barge-v1.png",
+    "sha256": "47ea68983f1fd2fc9092b758413a6aa0633577cfd9790481f4f79e2e46b55b96"
+  },
   "bootlace_leveret": {
     "path": "assets/bestiary/forms/furlough_hares/bootlace-leveret-v1.png",
     "sha256": "3ca0ec913a2bed55371ae1c7088864fa2ef6470a7f699951ece3a7ebb54552c9"
   },
+  "castfin": {
+    "path": "assets/bestiary/forms/tarn_netters/castfin-v1.png",
+    "sha256": "33efc7b565186672d528122ff9c13eb66743074cb9c012f6ad0fa01182e9e919"
+  },
+  "chimney_ram": {
+    "path": "assets/bestiary/forms/breathing_brick/chimney-ram-v1.png",
+    "sha256": "bc8b341638600682e1ad7fe5925e1049c864bc3751616b351c28629941cb02c4"
+  },
   "clasp_burr": {
     "path": "assets/bestiary/forms/muster_thistles/clasp-burr-v1.png",
     "sha256": "3c7e9b1fe4a58b17942af318d8cf10c8121c7b8e0d660a757affd3a509f7b0d4"
+  },
+  "crucible_pear": {
+    "path": "assets/bestiary/forms/dross_orchard/crucible-pear-v1.png",
+    "sha256": "193e4502fbefe5b38c09ad6089cc264d723a97970691a494eaed1ba9b79867e8"
   },
   "folio_heron": {
     "path": "assets/bestiary/forms/census_birds/folio-heron-v1.png",
@@ -19,13 +35,25 @@
     "path": "assets/bestiary/forms/threshold_crabs/hinge-widow-v1.png",
     "sha256": "72c8cfa792eb78074aae660f23cfb1ae54ebc524c495b153b569c7f21926fb16"
   },
+  "knotjaw": {
+    "path": "assets/bestiary/forms/namewater_eels/knotjaw-v1.png",
+    "sha256": "59ffee425a7cb153ef814fd8ecfb8d8192b9ad19438d4ec55034e6a9eeb51db3"
+  },
   "knucklelatch": {
     "path": "assets/bestiary/forms/threshold_crabs/knucklelatch-v1.png",
     "sha256": "a259599ad96cf4ca35bb3d71b66ac7b06b56d9a984e40dcbfd23b16edd572aab"
   },
+  "ladle_bough": {
+    "path": "assets/bestiary/forms/dross_orchard/ladle-bough-v1.png",
+    "sha256": "270f9da6ba03caee2ef50093c233d4a86a50230b8527b6c5214b794287604c10"
+  },
   "lanternhind": {
     "path": "assets/bestiary/forms/rushlight_browsers/lanternhind-v1.png",
     "sha256": "80251ae66794a5ffb8160f3e6127482ff5b3b347b852ef71903f83125f7f5ab1"
+  },
+  "mortar_lung": {
+    "path": "assets/bestiary/forms/breathing_brick/mortar-lung-v1.png",
+    "sha256": "37b89d425cc96ba9fb04b7892f13b2257396766895cfc64eddd0a3c09faff254"
   },
   "notchbill": {
     "path": "assets/bestiary/forms/census_birds/notchbill-v1.png",
@@ -38,6 +66,10 @@
   "pikeflower": {
     "path": "assets/bestiary/forms/muster_thistles/pikeflower-v1.png",
     "sha256": "dcd291bee7f03e3b4808a7268f06111db87aad931b2cc5dfaa77d9ba57432863"
+  },
+  "pollen_skater": {
+    "path": "assets/bestiary/forms/pollen_ferrymen/pollen-skater-v1.png",
+    "sha256": "d26d1d0c6be46f1f8c37329f517c2d71694b496a5899c4e032a7d019b893d661"
   },
   "rime_ferret": {
     "path": "assets/bestiary/forms/winter_marrow/rime-ferret-v1.png",
@@ -58,6 +90,14 @@
   "tallow_kid": {
     "path": "assets/bestiary/forms/rushlight_browsers/tallow-kid-v1.png",
     "sha256": "9056a5f7b39afc00fdaab03028dc28bf7a3e6d07940e8f3cb4232bdf61b08a5d"
+  },
+  "vowel_eel": {
+    "path": "assets/bestiary/forms/namewater_eels/vowel-eel-v1.png",
+    "sha256": "bcaf11cd0b2291c79859a58502e4fa2adfaf6e9e3a2f26967ba57ec92d889769"
+  },
+  "weir_mother": {
+    "path": "assets/bestiary/forms/tarn_netters/weir-mother-v1.png",
+    "sha256": "1c93093bc99f649fdac9f74e475d24e081bca9a7a7bbf75e5bdfb948ad87509a"
   },
   "yardling": {
     "path": "assets/bestiary/forms/milestone_sleeper_colony/yardling-v1.png",
