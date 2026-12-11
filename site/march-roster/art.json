@@ -1,0 +1,242 @@
+{
+  "alma_tern": {
+    "folio": 1,
+    "panel": 1,
+    "sha256": "e557b1f077501d4f957992297b1b0becd51b9a49d9f6ef662fc5a104690c39f9",
+    "sourceSha256": "dd3e9b4eeb041fbd7fc686fd7b2640ec9f3222cb7a11fca8472cdca6b904c145"
+  },
+  "joss_ell": {
+    "folio": 1,
+    "panel": 2,
+    "sha256": "9e962f61436a73783b319ce86f15c4332c671ad0c35ca143a2bc1837d48f0d44",
+    "sourceSha256": "dd3e9b4eeb041fbd7fc686fd7b2640ec9f3222cb7a11fca8472cdca6b904c145"
+  },
+  "cinder_snout": {
+    "folio": 1,
+    "panel": 3,
+    "sha256": "754e0cd1ecd0484ec57f56681296404f759ffd26e38a86cee89991ecc7d0b05b",
+    "sourceSha256": "dd3e9b4eeb041fbd7fc686fd7b2640ec9f3222cb7a11fca8472cdca6b904c145"
+  },
+  "shutter_gnawer": {
+    "folio": 1,
+    "panel": 4,
+    "sha256": "94389a3b3d928c9db7695674a520c02efce4afeed1fa35a78616d63f9a81cb2a",
+    "sourceSha256": "dd3e9b4eeb041fbd7fc686fd7b2640ec9f3222cb7a11fca8472cdca6b904c145"
+  },
+  "mira_croft": {
+    "folio": 2,
+    "panel": 1,
+    "sha256": "be64db04894c28afb30f96997de315141ff32bac5c83af504c6e93032ae7b15d",
+    "sourceSha256": "22555082b961e4d69cbb1c67537c7683edaec130f9676b79ed1e748264ac954f"
+  },
+  "fenn_kiver": {
+    "folio": 2,
+    "panel": 2,
+    "sha256": "c62e31d2f055d3d01f37a708fd074c4963ab9f8a3afbdee61717120395669962",
+    "sourceSha256": "22555082b961e4d69cbb1c67537c7683edaec130f9676b79ed1e748264ac954f"
+  },
+  "hearth_draft": {
+    "folio": 2,
+    "panel": 3,
+    "sha256": "23851e11b3f0c8288be8ff4ab38c290bc57b987035bff36c2871745f042e097f",
+    "sourceSha256": "22555082b961e4d69cbb1c67537c7683edaec130f9676b79ed1e748264ac954f"
+  },
+  "bread_mite_swarm": {
+    "folio": 2,
+    "panel": 4,
+    "sha256": "56a7467d7b9c5d34637eb86e2711d3378d613c9a64dfc88a3aa54a1e53ca4f4a",
+    "sourceSha256": "22555082b961e4d69cbb1c67537c7683edaec130f9676b79ed1e748264ac954f"
+  },
+  "una_dorr": {
+    "folio": 3,
+    "panel": 1,
+    "sha256": "adc8e63a208f5524ad515ced9acddbc767f1c7c898ea4f577cbe4a8d207c80df",
+    "sourceSha256": "8ad9ff5ab8a852fdc5ba70c865b560a0ce17064b766c26502971fec2716fa7eb"
+  },
+  "halric_penn": {
+    "folio": 3,
+    "panel": 2,
+    "sha256": "d440b130fb276bd20784c71d409a82e7cc303b9f23447c5ff8c1b0c52b1f7e80",
+    "sourceSha256": "8ad9ff5ab8a852fdc5ba70c865b560a0ce17064b766c26502971fec2716fa7eb"
+  },
+  "rooftile_lurker": {
+    "folio": 3,
+    "panel": 3,
+    "sha256": "86167f65bc578422de0bdb3389bdfabc161c5196cd77ff7ef19d5aa7a015f052",
+    "sourceSha256": "8ad9ff5ab8a852fdc5ba70c865b560a0ce17064b766c26502971fec2716fa7eb"
+  },
+  "chimney_kite": {
+    "folio": 3,
+    "panel": 4,
+    "sha256": "71dd8f25d68cdc2ff03723a6f7315548d5086f83fb726ef7dc17e31404bcb9b6",
+    "sourceSha256": "8ad9ff5ab8a852fdc5ba70c865b560a0ce17064b766c26502971fec2716fa7eb"
+  },
+  "bess_arn": {
+    "folio": 4,
+    "panel": 1,
+    "sha256": "6470aa74d870016789a9a8680a9a73f5a70b32a8820bc71a1c7a4a06ff3b65d6",
+    "sourceSha256": "a28a4bc216d7d2c3c7ed71cc19bffd490ef9743e41a6f0b1d6823abd4f5e243c"
+  },
+  "cato_cress": {
+    "folio": 4,
+    "panel": 2,
+    "sha256": "e20121312df114555d1f54bbae12a68ab923e57dab108d115c43e97c8f59a3a7",
+    "sourceSha256": "a28a4bc216d7d2c3c7ed71cc19bffd490ef9743e41a6f0b1d6823abd4f5e243c"
+  },
+  "tinder_prowler": {
+    "folio": 4,
+    "panel": 3,
+    "sha256": "dec15b3ee5b2c8671fea0e794d38c65fe4bc11ebfddf9afcc54653a89f32c4c9",
+    "sourceSha256": "a28a4bc216d7d2c3c7ed71cc19bffd490ef9743e41a6f0b1d6823abd4f5e243c"
+  },
+  "pump_leech": {
+    "folio": 4,
+    "panel": 4,
+    "sha256": "2dd56e22d7c67f474cd515c10f945220fc53c717f2d4396d0bf5ad6a965260d9",
+    "sourceSha256": "a28a4bc216d7d2c3c7ed71cc19bffd490ef9743e41a6f0b1d6823abd4f5e243c"
+  },
+  "leda_pike": {
+    "folio": 5,
+    "panel": 1,
+    "sha256": "931ed8e96692b48a22010b0b6e5c9c2b6779a542e5433421442d025bb8787250",
+    "sourceSha256": "9ddb78a4462d0d4a23730294f474633682d2cd8b11e6c390dc9fb1b44b658601"
+  },
+  "noam_flint": {
+    "folio": 5,
+    "panel": 2,
+    "sha256": "4de5691a4ed3742baeda62f998f2eac66ddba64c2a85d2bf136ab2e1df089cc5",
+    "sourceSha256": "9ddb78a4462d0d4a23730294f474633682d2cd8b11e6c390dc9fb1b44b658601"
+  },
+  "sootpot_brute": {
+    "folio": 5,
+    "panel": 3,
+    "sha256": "9415e3de27c7495abb345a31ed182ed80706b9f5029890f7a4b8a9a6799cede7",
+    "sourceSha256": "9ddb78a4462d0d4a23730294f474633682d2cd8b11e6c390dc9fb1b44b658601"
+  },
+  "tallow_flutter": {
+    "folio": 5,
+    "panel": 4,
+    "sha256": "11c4b8bdcc6d8758edbdd2cc81cf3705560ea1e0ef9b03e1a027d53af6ff8441",
+    "sourceSha256": "9ddb78a4462d0d4a23730294f474633682d2cd8b11e6c390dc9fb1b44b658601"
+  },
+  "mavis_latch": {
+    "folio": 51,
+    "panel": 1,
+    "sha256": "1ac9bf1fe59fb6cfa3854cbabe705efe2ecf5703796a7b8a3db2d86809145f41",
+    "sourceSha256": "9f2d50cf1d23f8f82dd095b0b253190934fbe2f752e36debd25bfd8f1d5c2516"
+  },
+  "harl_tench": {
+    "folio": 51,
+    "panel": 2,
+    "sha256": "aaadd69df7f2987007ab35c52afddbf7ed584bdd1ab772066b7d314877baf343",
+    "sourceSha256": "9f2d50cf1d23f8f82dd095b0b253190934fbe2f752e36debd25bfd8f1d5c2516"
+  },
+  "dorra_clack": {
+    "folio": 51,
+    "panel": 3,
+    "sha256": "3b7ef3d5f4c2ff75c4778a7a74bb49cbba6eea0f45fd2ff41e674f9a77bdb276",
+    "sourceSha256": "9f2d50cf1d23f8f82dd095b0b253190934fbe2f752e36debd25bfd8f1d5c2516"
+  },
+  "nett_ower": {
+    "folio": 51,
+    "panel": 4,
+    "sha256": "4eebae676948c9844d36484a0014e249d0b013fe87dd6cfa284c038763660e1c",
+    "sourceSha256": "9f2d50cf1d23f8f82dd095b0b253190934fbe2f752e36debd25bfd8f1d5c2516"
+  },
+  "ebin_yoke": {
+    "folio": 52,
+    "panel": 1,
+    "sha256": "88bb1350de8d7ca08f6e33b90f76a1495aeba3b9feab22ae8dc7268f0f06a77b",
+    "sourceSha256": "8d0f14ff2c7ae9a3e5629306b2492b7b1b79ea0ae0e1291d8e9e7bafe22558dc"
+  },
+  "carris_vane": {
+    "folio": 52,
+    "panel": 2,
+    "sha256": "8878214769227098c5ecb485eeb5de8cef672f62ad47c7c5fa6993a15e8ceba8",
+    "sourceSha256": "8d0f14ff2c7ae9a3e5629306b2492b7b1b79ea0ae0e1291d8e9e7bafe22558dc"
+  },
+  "owey_rasp": {
+    "folio": 52,
+    "panel": 3,
+    "sha256": "61720565ce4fb7d775c81ebc651082124f8a8ec707730c2e7e396e6a161d4d11",
+    "sourceSha256": "8d0f14ff2c7ae9a3e5629306b2492b7b1b79ea0ae0e1291d8e9e7bafe22558dc"
+  },
+  "illa_rung": {
+    "folio": 52,
+    "panel": 4,
+    "sha256": "58eda830ca826441c232ba7b253920a6f09624823a0d69034eb2dff2fb6ba21f",
+    "sourceSha256": "8d0f14ff2c7ae9a3e5629306b2492b7b1b79ea0ae0e1291d8e9e7bafe22558dc"
+  },
+  "darr_woad": {
+    "folio": 53,
+    "panel": 1,
+    "sha256": "14f5c87ad76f9edd840a8719dcb968aed6f5c08a9cc1e569b2eb169d0ef1428e",
+    "sourceSha256": "1f27be6016e2005aff8922048c28bacc46567be682041d566a48591d52f9b2ee"
+  },
+  "uma_sallow": {
+    "folio": 53,
+    "panel": 2,
+    "sha256": "68d4672607031a5f937588f6b6e6133a86db896d92ab0302d9927ab93e433757",
+    "sourceSha256": "1f27be6016e2005aff8922048c28bacc46567be682041d566a48591d52f9b2ee"
+  },
+  "jeth_bow": {
+    "folio": 53,
+    "panel": 3,
+    "sha256": "141b218d5c1c0f3ae7ef4a09c698a943ba3cd9aa20b260fca87dfee6ab03a87b",
+    "sourceSha256": "1f27be6016e2005aff8922048c28bacc46567be682041d566a48591d52f9b2ee"
+  },
+  "sera_tillow": {
+    "folio": 53,
+    "panel": 4,
+    "sha256": "a8f4b46565440bb352e3b9a707069e3ee8cc70c3e5c47741ca319ebf0707f7dc",
+    "sourceSha256": "1f27be6016e2005aff8922048c28bacc46567be682041d566a48591d52f9b2ee"
+  },
+  "orven_tack": {
+    "folio": 54,
+    "panel": 1,
+    "sha256": "6f00f67a842a5178cf490f834ffbd37a8aa732dcfadfa17f8ce4e02719b66a94",
+    "sourceSha256": "dd95b28494aa345363368ccc38255427732cc3ac30bf5cccd6c21954f5a37dc9"
+  },
+  "mila_thrum": {
+    "folio": 54,
+    "panel": 2,
+    "sha256": "6868559308319c703faa25e490c02ba992378d02b2753d51529b07cebb8e94ca",
+    "sourceSha256": "dd95b28494aa345363368ccc38255427732cc3ac30bf5cccd6c21954f5a37dc9"
+  },
+  "hesta_moor": {
+    "folio": 54,
+    "panel": 3,
+    "sha256": "7dd9d816422643dfe6d312b226195796cbafb89d72ad2a8a3dd17023e8e338ce",
+    "sourceSha256": "dd95b28494aa345363368ccc38255427732cc3ac30bf5cccd6c21954f5a37dc9"
+  },
+  "bodil_knell": {
+    "folio": 54,
+    "panel": 4,
+    "sha256": "af839098defb02c024a696236ef6948e5fd999dc843658377ad42c283dd9caff",
+    "sourceSha256": "dd95b28494aa345363368ccc38255427732cc3ac30bf5cccd6c21954f5a37dc9"
+  },
+  "davo_keel": {
+    "folio": 55,
+    "panel": 1,
+    "sha256": "d1d488f760ad2b4d72002a1edef6c59098f94afa9151e302dc5ffb02ae2cded7",
+    "sourceSha256": "339bd8ae596741184165a5431274e3ab5e866d43fe0bcbf7eaf76089f7589088"
+  },
+  "fara_winn": {
+    "folio": 55,
+    "panel": 2,
+    "sha256": "08c634228e4569ab645143d61a6c1aee5b70ba71d59178b7cc2567a139de734a",
+    "sourceSha256": "339bd8ae596741184165a5431274e3ab5e866d43fe0bcbf7eaf76089f7589088"
+  },
+  "irin_baleen": {
+    "folio": 55,
+    "panel": 3,
+    "sha256": "061e4eb5f852634171804b23a29c5d87657ef64c50c6ca977589f618c00bbb37",
+    "sourceSha256": "339bd8ae596741184165a5431274e3ab5e866d43fe0bcbf7eaf76089f7589088"
+  },
+  "cella_under": {
+    "folio": 55,
+    "panel": 4,
+    "sha256": "c776e6986dd2516635bccbaeac8b6c1dda8cc50327b20b805e0c8c8e419c005b",
+    "sourceSha256": "339bd8ae596741184165a5431274e3ab5e866d43fe0bcbf7eaf76089f7589088"
+  }
+}

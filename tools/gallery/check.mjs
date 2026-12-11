@@ -1,3 +1,4 @@
+import {marchCast,marchPeople,marchEnemies,marchMutants,marchArtRecords,marchArt,marchPath} from './march-roster.mjs';
 import {processionCast,saintBeasts,saintIds,saintBeastLink} from './procession.mjs';
 import {FACTIONS} from '../../src/data/characters.js';
 import {COSMIC_FACTIONS} from '../../packages/content/src/narrative.data.js';
@@ -19,9 +20,9 @@ const manifest = JSON.parse(await readFile(resolve(out,'manifest.json'),'utf8'))
 const base = manifest.base;
 const uniqueCast = new Set([...CHARACTERS,...EXPANSION_CHARACTERS].map(x=>x.id));
 const frontierForms=frontierFamilies.flatMap(f=>f.forms);
-const expected = {origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:processionCast.length+wardCast.length+uniqueCast.size-CHARACTERS.length,creatures:saintBeasts.length+BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
+const expected = {factionless:marchPeople.length,genericEnemies:marchEnemies.length,plagueMutants:marchMutants.length,origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:marchCast.length+processionCast.length+wardCast.length+uniqueCast.size-CHARACTERS.length,creatures:marchEnemies.length+saintBeasts.length+BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
 for (const [key,value] of Object.entries(expected)) if(manifest[key]!==value) throw Error(`${key}: expected ${value}, found ${manifest[key]}`);
-const paths = ['fight/index.html','factions/order_of_the_last_bed/index.html',...[...wardCast,...processionCast].map(x=>'characters/cast/'+x.id+'/index.html'),'index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms,...saintBeasts].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
+const paths = ['march/index.html','factions/the_afterward/index.html','fight/index.html','factions/order_of_the_last_bed/index.html',...[...wardCast,...processionCast,...marchCast].map(x=>'characters/cast/'+x.id+'/index.html'),'index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms,...saintBeasts,...marchEnemies].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
 let links=0;
 for(const path of paths){
   const html=await readFile(resolve(out,path),'utf8');
@@ -81,8 +82,8 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
 }
 const expectedActors = [
   ...ORIGINS.map(x=>'origins/'+x.id),
-  ...[...uniqueCast,...saintIds].map(id=>'cast/'+id),
-  ...[...BESTIARY,...frontierForms,...saintBeasts].map(x=>'bestiary/'+x.id)
+  ...[...uniqueCast,...saintIds,...marchCast.map(x=>x.id)].map(id=>'cast/'+id),
+  ...[...BESTIARY,...frontierForms,...saintBeasts,...marchEnemies].map(x=>'bestiary/'+x.id)
 ];
 if (visiblePairs.size!==manifest.models || visiblePairs.size!==expectedActors.length) throw Error('Incomplete art comparisons');
 for (const key of expectedActors) if (!visiblePairs.has(key)) throw Error('Missing concept and Blender render for '+key);
@@ -117,3 +118,15 @@ for(const id of paintedIds){
   if(sha!==rec?.sha256||!rec.prompt||!/^[a-f0-9]{64}$/.test(rec.sourceSha256)||Math.min(rec.width,rec.height)<400)throw Error('Invalid Order painting '+id);
 }
 console.log('Verified 37 original Order paintings against illustration records.');
+const arrivals=await readFile(resolve(out,'march/index.html'),'utf8');
+const washhouse=await readFile(resolve(out,'factions/the_afterward/index.html'),'utf8');
+const marchDigests=new Set();
+for(const actor of [...marchCast,...marchEnemies]){
+  const record=marchArtRecords[actor.id], bytes=await readFile(resolve(root,marchArt(actor.id)));
+  const digest=createHash('sha256').update(bytes).digest('hex');
+  const path=base+marchPath(actor);
+  if(digest!==record.sha256||marchDigests.has(digest)||!arrivals.includes(path))throw Error('Invalid March artwork or missing entry '+actor.id);
+  if(actor.factionId==='the_afterward'&&!washhouse.includes(path))throw Error('Missing mutant in washhouse '+actor.id);
+  marchDigests.add(digest);
+}
+console.log('Verified '+marchPeople.length+' factionless people, '+marchEnemies.length+' generic enemies and '+marchMutants.length+' Afterward profiles.');
