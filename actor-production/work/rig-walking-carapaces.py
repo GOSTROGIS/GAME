@@ -178,10 +178,44 @@ with tempfile.TemporaryDirectory(dir=d) as tmp:
         for j,val in zip(indices,values):
             if val>1e-7:groups[j].add([i],float(val),'REPLACE')
     fix.close()
+if slug=='sleeve_crawler':
+    # Fade the exhalation into thin drifting strands while leaving both cloth sleeves opaque.
+    rgba=mesh.data.color_attributes.new(name='Breath opacity',type='FLOAT_COLOR',domain='POINT')
+    mesh.data.color_attributes.active_color=rgba
+    x,y=screen.T
+    center=np.interp(x,[68,110,144,170,195,220,246,262],[92,103,116,140,153,161,177,226])
+    separation=y-center
+    bands=np.exp(-((separation-4*np.sin(x/18))/3.2)**2)+.65*np.exp(-((separation+7-3*np.sin(x/13))/2.4)**2)
+    mist=smooth((222-y)/20)*smooth((278-x)/16)
+    opacity=1-mist*(1-np.clip(.035+.55*bands,0,.72))
+    colors=np.ones((len(p),4),dtype=np.float32);colors[:,3]=opacity
+    rgba.data.foreach_set('color',colors.ravel())
+    # glTF multiplies COLOR_0 into baseColor, including alpha for a BLEND material.
+    for material in mesh.data.materials:
+        material.surface_render_method='DITHERED'
+        bs=next(n for n in material.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
+        paint=material.node_tree.nodes.new('ShaderNodeVertexColor')
+        paint.layer_name=rgba.name
+        material.node_tree.links.new(paint.outputs['Alpha'],bs.inputs['Alpha'])
 mat=mesh.matrix_world.copy();mesh.parent=rig;mesh.matrix_world=mat
 mesh.modifiers.new('Segmented legs','ARMATURE').object=rig
 dest=d/(slug.replace('_','-')+'-authored.glb')
-bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
+bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False,export_vertex_color='ACTIVE' if slug=='sleeve_crawler' else 'MATERIAL')
+if slug=='sleeve_crawler':
+    # Blender also writes an opaque default layer. glTF readers use COLOR_0.
+    import struct
+    data=dest.read_bytes()
+    length=struct.unpack_from('<I',data,12)[0]
+    doc=json.loads(data[20:20+length])
+    for primitive in doc['meshes'][0]['primitives']:
+        attrs=primitive['attributes']
+        layer=doc['accessors'][attrs['COLOR_1']]
+        assert layer['type']=='VEC4' and layer['componentType']==5123
+        attrs['COLOR_0']=attrs.pop('COLOR_1')
+    header=json.dumps(doc,separators=(',',':')).encode()
+    header+=b' '*(-len(header)%4)
+    body=data[20+length:]
+    dest.write_bytes(struct.pack('<4sIIII',b'glTF',2,20+len(header)+len(body),len(header),0x4e4f534a)+header+body)
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(dest))
 mesh=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.vertex_groups.get(core_name))
 rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE')

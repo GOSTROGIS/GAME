@@ -15,8 +15,8 @@
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
   },
   "outputs/actor-production-gallery.html": {
-   "bytes": 1240518,
-   "sha256": "a3b60499b064cf0ae7de1d1d54d67a68b3316c071453ed24ed26bb0fe3912936"
+   "bytes": 1241249,
+   "sha256": "49c99c4baf7d507eb4722782c3ee5fbb35b239885bc8390b550f5fa777ae052a"
   },
   "outputs/actor-reference-roster.csv": {
    "bytes": 35394,
@@ -247,8 +247,8 @@
    "sha256": "e88bf1065fdf051cadb9783d1bdb08e1a8a8c8cb6f8883d182c2205ccc7e4cd4"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34470,
-   "sha256": "c8d19582558d6c0ed51bf4d4df502f86acfe53fad3942b7ce270c36607cadb9e"
+   "bytes": 34471,
+   "sha256": "d76423c9ee43e8bae991c9ac7f6496fac2ea473caafa27a43c5b66caf149df3f"
   },
   "outputs/gloamfarer-deformation-review.json": {
    "bytes": 670,
@@ -387,8 +387,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 22506,
-   "sha256": "51c21c9367037064f68657e4eb64978b7fb5b8cb8f83788910d4baedb637dafb"
+   "bytes": 22521,
+   "sha256": "e564ec50cfb8d6dc7e4b6bd241769d2c11820774e33206cdc2ac56ec1607e5ce"
   },
   "outputs/rebuilt-creature-comparisons.jpg": {
    "bytes": 182017,
@@ -439,12 +439,12 @@
    "sha256": "b03fd9ab216e760e3913423ba8b28c7b17f084705de816c8edee4a0590c04203"
   },
   "outputs/sleeve-crawler-pose.png": {
-   "bytes": 118882,
-   "sha256": "bf6ccaaf49132d9d98f09fc741fa16273a754e73cdada66e4b5662429bf62291"
+   "bytes": 108989,
+   "sha256": "13c26cb395c6a213421e925fbcc403aafca04aa866d9f7992cebd50967d2f312"
   },
   "outputs/sleeve-crawler-rig.glb": {
-   "bytes": 4629596,
-   "sha256": "d240edb785f42c77ace002aa17cfad4791cf94bec951d5ba03449eefdb1ba11f"
+   "bytes": 5117196,
+   "sha256": "92af4e29c3405d61055eb6bc76e056b71695117ba9d343ee481f19b1281a669a"
   },
   "outputs/solenne-marrow-deformation-review.json": {
    "bytes": 659,
@@ -493,6 +493,10 @@
   "outputs/tally-corpse-rig.glb": {
    "bytes": 5104108,
    "sha256": "2207644e2de5fa932be3fa5060f0e81a1da8301be7f46f5ebfc36ad12711ee3b"
+  },
+  "outputs/three-creature-render-review.jpg": {
+   "bytes": 132281,
+   "sha256": "f46c2ca3a7c6a300ec206cc59dd88a113f1f74d26824ba4c56cd080f99c8f532"
   },
   "outputs/urn-whisper-pose.png": {
    "bytes": 79102,
@@ -6539,24 +6543,24 @@
    "sha256": "eb4727334e205ceacb6900963f0c2c021edb1d3e16a8b8c4a8ba06593c3ff8b4"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/combat.png": {
-   "bytes": 246925,
-   "sha256": "1fd23ed9ff071bab6f2a64b41f9dc24614d11b85b044136d684bb508bf8579c8"
+   "bytes": 242178,
+   "sha256": "09f3bdf8df07ee86f2c77ab0d477598a61fdb45133bd877d6c313c97de2cddf4"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/front.png": {
-   "bytes": 242532,
-   "sha256": "b137c4bbcb78028806ffd331b131d5476b782965fa7c52561effe3757d791bd8"
+   "bytes": 235150,
+   "sha256": "91774f3d14c71fd98bcb0062ed92fb8613cc0f4efe2639ea4dfe6f51a9026c94"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/rear.png": {
-   "bytes": 225012,
-   "sha256": "2cf59ba4a3bb6adb1d880a900435e81ec3ee281e2633877967e69598d3f947ee"
+   "bytes": 219646,
+   "sha256": "7b17c6c19fce24ff11b23c97d1416ee5085251e060b838c4af9bd8eda23dee04"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/review-source.json": {
    "bytes": 61,
-   "sha256": "83648f6ee73c074335ec8fd0d3cd1c6b2a830d31c18f9841ab48853cea32836c"
+   "sha256": "d1c64ebcac54c6db73834e0baa5ce0bca3f7aec95097243dadca06f7bbfc61d9"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/individual-design-views/side.png": {
-   "bytes": 205165,
-   "sha256": "f31ce9f2384938f51674ca35108ec6d47a5722a97e53057fe043fc897af4817b"
+   "bytes": 201584,
+   "sha256": "1a2d9dc1839a6c2888761a717f4beaebd560773c74187be87856080ad8d3ad55"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/leg-pose-review.json": {
    "bytes": 2771,
@@ -6603,8 +6607,8 @@
    "sha256": "4ae74bd0018f683043fc6974c95320f6a7bd82543331c35a10413e0db59110bc"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/sleeve-crawler-authored.glb": {
-   "bytes": 4629596,
-   "sha256": "d240edb785f42c77ace002aa17cfad4791cf94bec951d5ba03449eefdb1ba11f"
+   "bytes": 5117196,
+   "sha256": "92af4e29c3405d61055eb6bc76e056b71695117ba9d343ee481f19b1281a669a"
   },
   "work/actor-drafts/bestiary/sleeve_crawler/textured.glb": {
    "bytes": 2890576,
@@ -6612,7 +6616,7 @@
   },
   "work/actor-drafts/bestiary/sleeve_crawler/webgl-pose-review.json": {
    "bytes": 381,
-   "sha256": "db7bd592a10e51f1b6439840236561f4e7d848df56815cc4842c5f550cfba5d1"
+   "sha256": "67ab0315b2e56a682016b7dbaf11c4a1b47f3f5545ae704f8e683bebd14190b2"
   },
   "work/actor-drafts/bestiary/smoke_notary/individual-design-views/combat.png": {
    "bytes": 230067,
@@ -17515,8 +17519,8 @@
    "sha256": "e040e3c7057ca4b064d5c939fbfeed3db59fafd855adf1fc3c8df78f721293c0"
   },
   "work/rig-walking-carapaces.py": {
-   "bytes": 13375,
-   "sha256": "af4703b4d46df0ce7c81d39d5b82f3c06ca7ca5d5b0c5584dd499212edcee4eb"
+   "bytes": 15367,
+   "sha256": "1bdad9b3e1a1109d691fbf2b104aba439ce9f1253da43ffbd49aa9be4aa0ab72"
   },
   "work/rig-warden.py": {
    "bytes": 6880,
