@@ -158,6 +158,10 @@
    "bytes": 23795,
    "sha256": "cc5adb5b34d527cb7df3c3ed48747f4da959e70fba28254b7ea1095a3cf76822"
   },
+  "outputs/bestiary-production-status.csv": {
+   "bytes": 39189,
+   "sha256": "0764caf19ed64d7b018c8e8c1633b100504b2eff1ee9db078c7b2e0a49307910"
+  },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
    "sha256": "97bab08ee0d498572a4e09fda9825ec59e436844cc0ab4d5165f46b71b83bc11"
@@ -611,8 +615,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34639,
-   "sha256": "8ec76dcdb0623dccaac151bce49831ae0be46b392c266b0bfb518e88b261425f"
+   "bytes": 34641,
+   "sha256": "b285f80e0fd5f6980ac7b05f6fcc16068445b9948e1b47d25827ac9429bea6cd"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -1047,8 +1051,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24213,
-   "sha256": "94be082d8b612842f74eae4074d981f1fb9042e77de0657662981aa90f1547ff"
+   "bytes": 24273,
+   "sha256": "44123ee561e1635b67bc7e47174d87b36151efa4a57705c3599247e8f4381b42"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
