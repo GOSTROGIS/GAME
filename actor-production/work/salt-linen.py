@@ -3,6 +3,15 @@ rng=np.random.default_rng(802+sum(map(ord,slug)));root='pelvis'
 glass=mapped('Dark, imperfect mirror silver',.26,.50);gold=b.mat('Salt-worn bronze',(.215,.149,.071),.57,.50)
 salt=b.mat('Chalk and salt along the stitching',(.35,.31,.245),.05,.78)
 tarnish=b.mat('Dark glass backing',(.028,.035,.042),.34,.34)
+fabric=b.mat('Woven gray linen on the reverse',(.13,.115,.095),.02,.85)
+for file,sock in [('salt-linen-weave.png','Base Color'),('salt-linen-normal.png','Normal')]:
+    img=bpy.data.images.load(str(w/file));tex=fabric.node_tree.nodes.new('ShaderNodeTexImage');tex.image=img
+    sh=fabric.node_tree.nodes.get('Principled BSDF')
+    if sock=='Normal':
+        img.colorspace_settings.name='Non-Color';bn=fabric.node_tree.nodes.new('ShaderNodeNormalMap');bn.inputs['Strength'].default_value=.42
+        fabric.node_tree.links.new(tex.outputs[0],bn.inputs[1]);fabric.node_tree.links.new(bn.outputs[0],sh.inputs[sock])
+    else:fabric.node_tree.links.new(tex.outputs[0],sh.inputs[sock])
+    img.pack()
 def seam(n,pts,rad,k,m=thread):
     tube(n,pts,[rad]*len(pts),m,k,7)
 def rim(c,rx,ry,dep,k,m=gold,rad=1.15):
@@ -29,7 +38,18 @@ def outer(n,rows,k,sector=(-math.pi,math.pi),fold=2.0,wear=2.5,sw=None):
             if i and j:
                 h=i*(N+1)+j;F.append((h-N-2,h-1,h,h-N-1))
     wg=[{a:1} if isinstance(a,str) else a for a in weights]
-    put(n,V,F,leather,wg,UV)
+    front=[];back=[]
+    for face in F:
+        j=face[0]%(N+1);angle=sector[0]+(sector[1]-sector[0])*(j+.5)/N
+        (front if math.cos(angle)>.12 else back).append(face)
+    if front:put(n,V,front,leather,wg,UV)
+    if back:
+        ob=put(n+' woven reverse',V,back,fabric,wg);layer=ob.data.uv_layers.new()
+        for lp in ob.data.loops:
+            j=lp.vertex_index%(N+1);layer.data[lp.index].uv=(j/N*4,V[lp.vertex_index][1]/46)
+    # Close the top seam on full rings, including hood crowns.
+    if abs(sector[1]-sector[0]-math.tau)<.001:
+        top=V[:N];put(n+' stitched crown',top,[tuple(range(N))],lining,wg[:N])
     last=np.array(V[-N-1:]);inner=last.copy();inner[:,1]-=1.4;inner[:,2]+=.65
     put(n+' turned hem',list(last)+list(inner),[(j,j+1,j+N+2,j+N+1) for j in range(N)],lining,wg[-N-1:]*2)
 def pennon(n,path,widths,k,fold=2,fray=0):
@@ -42,6 +62,11 @@ def pennon(n,path,widths,k,fold=2,fray=0):
             V.append(q);UV.append((q[0]/320,1-q[1]/480));key=k(t) if callable(k) else k;weights.append({key:1} if isinstance(key,str) else key)
             if i and j:v=i*N+j;F.append((v-N-1,v-1,v,v-N))
     put(n,V,F,leather,weights,UV)
+    reverse=[np.array(q)+[0,0,.48] for q in V]
+    ob=put(n+' reverse weave',reverse,[f[::-1] for f in F],fabric,weights)
+    layer=ob.data.uv_layers.new()
+    for lp in ob.data.loops:
+        h=lp.vertex_index;layer.data[lp.index].uv=((h%N)/N*.8,(h//N)/K*2.1)
 def body(p,neck,head,arms,legs):
     joint(root,p,neck);joint('chest',np.array(p)+[0,-12,0],neck,root);joint('skull',neck,head,'chest')
     for i,s in enumerate('LR'):
@@ -55,8 +80,8 @@ def limbs(arms,legs,ar=(10,8,5),lr=(12,9,7)):
         c=np.array(legs[i][-1]);ell('Laced boot',c+[(-1 if i==0 else 1)*3,-2,-4],(lr[-1]*1.13,lr[-1],lr[-1]*1.8),leather,'boot.'+s,patch)
         c=np.array(arms[i][-1]);ell('Gloved wrist',c,(ar[-1],ar[-1]*1.3,ar[-1]*.8),leather,'sleeve.'+s,patch)
         for j in range(4):
-            q=c+[(j-1.5)*ar[-1]*.44,2,-1]
-            tube('Narrow finger',[q,q+[0,ar[-1],-.8],q+[.3,ar[-1]*1.55,-1.4]],[ar[-1]*.23,ar[-1]*.20,.32],leather,'sleeve.'+s,7)
+            sgn=-1 if arms[i][-1][1]<arms[i][-2][1] else 1;q=c+[(j-1.5)*ar[-1]*.46,2*sgn,-1]
+            tube('Narrow finger',[q,q+[(j-1.5)*.35,sgn*ar[-1],-.8],q+[(j-1.5)*.74,sgn*ar[-1]*1.85,-1.4]],[ar[-1]*.23,ar[-1]*.20,.32],leather,'sleeve.'+s,7)
 def collar(cx,y,rz,k,rx,layer=4):
     for i in range(layer):
         pts=[(cx+(rx+i*1.4)*math.sin(a),y+i*2.1+4*math.cos(a),(rz+i*.8)*math.cos(a)) for a in np.arange(60)*math.tau/60]

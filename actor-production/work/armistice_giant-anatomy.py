@@ -4,9 +4,13 @@ A=[];L=[]
 for i,s in enumerate((-1,1)):
  k=f'envoy.{i}';bone(k,(216+s*47,338,2),(216+s*45,196,1),'standard');bone(f'mask.{i}',(216+s*50,206,2),(216+s*49,153,2),k);A.append(makechain(f'arm.{i}',arms[i],k));L.append(makechain(f'leg.{i}',legs[i],k))
 bone('banner',(217,51,0),(217,142,0),'standard');setup()
-original=original_regions((38,12,389,620),[(f'mask.{i}',ellregion(x,y,24,29)) for i,(x,y) in enumerate(((165,173),(269,177)))]+[(A[i][0],ellregion(*((128,222,26,27) if i==0 else (302,227,26,26)))) for i in range(2)])
+original=original_regions((38,12,389,620),[(A[i][0],ellregion(*((128,222,26,27) if i==0 else (302,227,26,26)))) for i in range(2)])
 for i,s in enumerate((-1,1)):
- k=f'envoy.{i}';cen=216+s*16;sec=(-np.pi,-.06) if i==0 else (.06,np.pi);garment([(cen,191,7,20,20),(cen,207,5,47,28),(cen,231,4,56,33),(cen,287,3,48,32),(cen,328,3,55,32),(cen+s*6,394,4,68,34),(cen+s*18,456,7,78,36),(cen+s*22,514,10,91,38)],k,sec,fold=3.4,edgewear=22)
+ k=f'envoy.{i}';q=np.array((216+s*46,198,1));top=q+[s*13,-47,0];u=norm(np.cross(norm(top-q),[0,0,1]));v=np.cross(norm(top-q),u);N=40
+ for j in range(N):
+  a=j*math.tau/N;b=(j+1)*math.tau/N;pts=[c+rad*(u*np.cos(t)+v*.83*np.sin(t)) for c,rad in ((q,17),(q+(top-q)*.56,19),(top,23)) for t in (a,b)];section_geom(pts,[(0,1,3,2),(2,3,5,4)],f'mask.{i}',paint)
+ ring('Opposing collar',top,u,v,23,19,2.3,f'mask.{i}',edge);cyl('Recessed helmet crown',top-(top-q)*.12,top-(top-q)*.15,20,19,f'mask.{i}',coal);ball(q+[0,4,0],(17,13,16),k,paint)
+ cen=216+s*16;sec=(-np.pi,-.06) if i==0 else (.06,np.pi);garment([(cen,191,7,20,20),(cen,207,5,47,28),(cen,231,4,56,33),(cen,287,3,48,32),(cen,328,3,55,32),(cen+s*6,394,4,68,34),(cen+s*18,456,7,78,36),(cen+s*22,514,10,91,38)],k,sec,fold=3.4,edgewear=22)
  # The open coat is coupled to the standard through two knotted stays, one per body.
  q=np.array((cen,249,6));fib('Spine stay',[q,q+[-s*7,14,-1],(216,278,7)],[5,4,3],k,paint,9,4)
  armored(arms[i],A[i],[18,13]);grip(arms[i][-1],A[i][-1]);armored(legs[i],L[i],[23,16]);marcherBoot(legs[i][-1],L[i][-1],s,19)
@@ -19,3 +23,4 @@ finish_meshes();tests=[(n,n,'standard') for bs in A+L for n in bs]+[(n,n,'standa
 def inspect():
  p=rig.pose.bones['envoy.0'];q=rig.pose.bones['envoy.1'];p.location.x=.11;q.location.x=-.11;v=coords();dd=np.linalg.norm(v-rest,axis=1);a=float(max(dd[gs==L[0][-1]]));b=float(max(dd[gs==L[1][-1]]));pole=float(max(dd[gs=='standard']));assert min(a,b)>.10 and pole<1e-5
  return evidence(dict(savedArmor=original,opposedStanceLeft=a,opposedStanceRight=b,fixedPole=pole))
+

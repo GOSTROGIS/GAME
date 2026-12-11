@@ -1,6 +1,6 @@
 exec(compile((w/'ashbound-tailor.py').read_text(encoding='utf-8-sig'),'forge and drapery','exec'))
 wax=mat('Old dispatch sealing wax',(.19,.031,.021),.11,.52);paper=mat('Oiled dispatch paper',(.47,.38,.26),.035,.81);pbr.inputs['Metallic'].default_value=.48;pbr.inputs['Roughness'].default_value=.62
-def salvage(bounds,selector):
+def salvage(bounds,selector,fit=None):
  # Keep aligned original mesh surfaces and their native UVs. The selector assigns separate rigid islands or discards fused areas.
  old=set(bpy.data.objects);src=w/'actor-drafts/bestiary'/actor/'textured.glb';bpy.ops.import_scene.gltf(filepath=str(src));new=set(bpy.data.objects)-old;srcOb=max((o for o in new if o.type=='MESH'),key=lambda o:len(o.data.vertices));me=srcOb.data
  co=np.array([tuple(srcOb.matrix_world@v.co) for v in me.vertices]);lo=co.min(0);hi=co.max(0);x0,y0,x1,y1=bounds;sc=np.array((x1-x0,y1-y0))/np.maximum(1e-7,(hi-lo)[[0,2]])
@@ -8,7 +8,9 @@ def salvage(bounds,selector):
  me.calc_loop_triangles();tri=np.array([tuple(t.vertices) for t in me.loop_triangles]);loops=np.array([tuple(t.loops) for t in me.loop_triangles]);cent=pts[tri].mean(1);keys=selector(*cent.T);found={}
  m=me.materials[0];uv0=np.array([tuple(v.uv) for v in me.uv_layers.active.data])
  for key in set(keys)-{''}:
-  which=keys==key;indices,rev=np.unique(tri[which],return_inverse=True);p=pts[indices];o=obj('Original sculpt - '+key,[pt(*v) for v in p],rev.reshape(-1,3).tolist(),m);skin(o,[[(key,1)]]*len(p));u=o.data.uv_layers.new(name='Paint');u.data.foreach_set('uv',uv0[loops[which].ravel()].astype('f').ravel());found[key]=int(sum(which))
+  which=keys==key;indices,rev=np.unique(tri[which],return_inverse=True);p=pts[indices].copy()
+  if fit is not None:p=fit(key,p)
+  o=obj('Original sculpt - '+key,[pt(*v) for v in p],rev.reshape(-1,3).tolist(),m);skin(o,[[(key,1)]]*len(p));u=o.data.uv_layers.new(name='Paint');u.data.foreach_set('uv',uv0[loops[which].ravel()].astype('f').ravel());found[key]=int(sum(which))
  for o in new:bpy.data.objects.remove(o,do_unlink=True)
  return found
 def plume(path,widths,key):
@@ -61,3 +63,42 @@ def helm(q,r,h,key):
 def grip(q,key,s=1):
  q=np.array(q);ball(q,(7,9,7),key)
  for j in range(4):fib('Gloved knuckle',[q+[-5+j*2.8,-1,-2],q+[-6+j*2.8,5,-6],q+[-3+j*2.8,9,-3]],[2.1,2.3,.8],key,paint,8,3)
+def puppet_controls(head,pelvis,arms,legs,props=()):
+ x,y,z=head;bone('hips',pelvis,np.array(pelvis)+[0,-38,0]);bone('breast',np.array(pelvis)+[0,-24,0],(x,y+35,z),'hips');bone('helm',(x,y+30,z),(x,y-22,z),'breast')
+ A=[makechain(f'arm.{i}',p,'breast') for i,p in enumerate(arms)];L=[makechain(f'leg.{i}',p,'hips') for i,p in enumerate(legs)]
+ for key,p,q,par in props:bone(key,p,q,par)
+ return A,L
+def puppet_gear(head,arms,legs,A,L,bounds,body,core=True):
+ hipCenter=np.array(spec['hips'][0],float);ball(hipCenter,(14,10,10),'hips',iron)
+ x,y,z=head;regions=[('helm',ellregion(x,y,19,31)),(A[1][0],ellregion(*arms[1][0][:2],16,13))]
+ regions += [('breast',body)] if core else []
+ def select(xx,yy,zz):
+  keys=np.full(len(xx),'',dtype='U32')
+  for key,p in regions:keys[inside(xx,yy,p)&(zz<13)]=key
+  return keys
+ def fit(key,p):
+  if key=='helm':cx,rx,rz,base=x,20,16.5,z
+  elif key=='breast':
+   bp=np.array(body);cx=(bp[:,0].min()+bp[:,0].max())/2;rx=max(12,np.ptp(bp[:,0])/2);rz=21;base=0
+  else:cx=arms[1][0][0];rx=19;rz=17;base=arms[1][0][2]
+  profile=np.sqrt(np.maximum(.08,1-((p[:,0]-cx)/rx)**2));rel=p[:,2]-np.median(p[:,2]);p[:,2]=base-rz*profile-1.5+np.clip(rel*.085,-4,4);return p
+ found=salvage(bounds,select,fit)
+ # Volume behind the preserved frontal steel carries the rear helmet, mail and pauldrons.
+ a=np.array(head)+[0,-24,1];b=np.array(head)+[2,27,2];banded('Hollow shell of blank helm',a,b,(16,15),'helm');ball(a,(16,8,15),'helm',iron)
+ for i,p in enumerate(arms):
+  armored(p,A[i],[9.2,7]);q=np.array(p[0]);ball(q,(20 if i else 12,16 if i else 11,16),A[i][0]);grip(p[-1],A[i][-1],(-1,1)[i])
+ for i,p in enumerate(legs):
+  armored(p,L[i],[12,9.4],True);marcherBoot(p[-1],L[i][-1],-1 if i==0 else 1)
+ return found
+def crest_and_cape(p,q,t,key,torn=True):
+ standard(p,q,t,key)
+ if torn:
+  start=np.array(q[0],float)
+  for j in range(6):
+   off=np.array((j*1.22,9+j,4));plume([start+off,start+off+[3,41,4],start+off+[16,76+j*2,8],start+off+[39+j*3,112+j*3,11]],[3.9,9,8,1.0],key)
+def kite(q,pg,key):
+ shield(*pg,11,key);p=np.array(q)
+ for d in (-6,6):
+  fib('Shield grip',[p+[0,-4,d],p+[0,2,d],p+[8,6,d]],[2.1,2.5,2.1],key,iron,8,2)
+
+
