@@ -31365,6 +31365,86 @@
     "work/saint-source/saint-procession.json": {
       "sha256": "0fb82da6aa8a63c340882acb73d24104414cf54cc2be5e7261f37a80f74e1683",
       "bytes": 10844
+    },
+    "work/actor-drafts/cast/vesper_cant/vesper-cant.glb": {
+      "sha256": "3cedea4788bb9b6eef5518bf9e9e42eed7ed65a5d584b80b7cda00e66b8efe06",
+      "bytes": 5662628
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/front.png": {
+      "sha256": "a7e129150c0ee32d1b114d5cc3880a9eed001f04fa5b187564b229ccebe60797",
+      "bytes": 293771
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/side.png": {
+      "sha256": "9adc92be4c9bf361c4fb36d50498a4f211178396755af449e7627b8ed608f767",
+      "bytes": 234620
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/rear.png": {
+      "sha256": "98c5190270b604e6ff6060510ffa3f6692099d72e01db8307e2e5fef750af26b",
+      "bytes": 282948
+    },
+    "work/actor-drafts/cast/vesper_cant/individual-design-views/combat.png": {
+      "sha256": "6de54bddfb2b6331dc27fc860e001850b72dfea9e38e4fdf4b38981e1cb80b43",
+      "bytes": 292306
+    },
+    "work/actor-drafts/cast/sister_sile/sister-sile.glb": {
+      "sha256": "24bf618b0876657fae9da7dd5819eb53c263386954bb86d2b70d2f72da096fa2",
+      "bytes": 4794136
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/front.png": {
+      "sha256": "b15dc22a57fd17e1122e0094fbf196975e8e8cbc431215cf1d0ecc148b34b819",
+      "bytes": 273284
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/side.png": {
+      "sha256": "c02263d5e4f92426fa954e8d8f5ad160196a9e00739d758b3bcd04b47db9f747",
+      "bytes": 235784
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/rear.png": {
+      "sha256": "7ec9dbf930dd783d93a8a96736ba2adcea7dc7f7dcdfcee67a79d7e30a8cdc60",
+      "bytes": 273632
+    },
+    "work/actor-drafts/cast/sister_sile/individual-design-views/combat.png": {
+      "sha256": "8fad73086740380e9f72853c565779b6cfca3dcbe065709c546ab7210cab823e",
+      "bytes": 262294
+    },
+    "work/actor-drafts/cast/orrin_wake/orrin-wake.glb": {
+      "sha256": "8d57f3a9d25b92094400afc1f8bce8eb935ff842c647fb2900a34805d5324443",
+      "bytes": 4835952
+    },
+    "work/actor-drafts/cast/orrin_wake/individual-design-views/front.png": {
+      "sha256": "65a8287335cab0b555dfb748aacf921455c2d0ee9f6b2236626640151e76832e",
+      "bytes": 271657
+    },
+    "work/actor-drafts/cast/orrin_wake/individual-design-views/side.png": {
+      "sha256": "08780fb958f5fc094e98f63eccbdf7c77734fe2d2f406ccb11394f5dd86aec5b",
+      "bytes": 237616
+    },
+    "work/actor-drafts/cast/orrin_wake/individual-design-views/rear.png": {
+      "sha256": "328aa0cadc0b262a059f78edc90470def9be65865fbbf710aff79d19d93586c5",
+      "bytes": 264610
+    },
+    "work/actor-drafts/cast/orrin_wake/individual-design-views/combat.png": {
+      "sha256": "ab3ca4001ff5d672837d53279d0bfb4c2e1140b5ba784afa14d7f87af051a945",
+      "bytes": 259639
+    },
+    "work/saint-source/principals/build.py": {
+      "sha256": "37f56b649230d443602d16d70afc3617e68eec06848d703c9a07a4c5f04a931f",
+      "bytes": 26234
+    },
+    "work/saint-source/principals/clinical-details.py": {
+      "sha256": "1b07b2790faee50995904311ca5edc5fbcc39e5f4b38c6abd309279bceab66a5",
+      "bytes": 5194
+    },
+    "work/saint-source/principals/prepare-textures.py": {
+      "sha256": "efb01793a3f4ada929b20bbcfa720c348decaa9b7dc3942c5598ae88d9ad0518",
+      "bytes": 1479
+    },
+    "work/saint-source/principals/verify.py": {
+      "sha256": "08f63905e1b4fde3b8241185334a6750003a2cef6682cdf225974123015bd302",
+      "bytes": 3717
+    },
+    "work/saint-source/principals/vesper-clips.py": {
+      "sha256": "d89b639d4d9f502ee249b56e6d0eb5b73c04efe3683a398c7459ff21f7ac0da3",
+      "bytes": 3612
     }
   }
 }
