@@ -35,7 +35,13 @@ def cap(t,a):
     y=127-92*t**.79+.135*z+2*(1-t)*math.sin(7*a+2*t)+1.1*math.sin(13*a)*math.sin(math.pi*t)
     su=155+.975*radius*math.cos(a);sv=127-92*t**.79-.15*radius*.77*abs(math.sin(a))
     return (x,y,z),su,max(37,sv)
-rings('Radially furrowed mushroom crown',44,140,cap,lambda t:'pileus',leather)
+crown=rings('Radially furrowed mushroom crown',44,140,cap,lambda t:'pileus',leather)
+capmat=leather.copy();capmat.name='Soil-tinted mushroom cuticle';crown.data.materials[0]=capmat
+nodes=capmat.node_tree.nodes;links=capmat.node_tree.links
+mul=nodes.new('ShaderNodeMixRGB');mul.blend_type='MULTIPLY';mul.inputs[0].default_value=1
+mul.inputs[2].default_value=(.58,.51,.41,1)
+links.new(next(n for n in nodes if n.type=='TEX_IMAGE').outputs['Color'],mul.inputs[1])
+links.new(mul.outputs[0],nodes.get('Principled BSDF').inputs['Base Color'])
 def underside(t,a):
     radius=5+124*t
     h=120+7*t+2*math.sin(a*7)*t-7*math.sin(math.pi*t)
@@ -45,7 +51,7 @@ for j in range(106):
     a=j*math.tau/106;start=rng.uniform(.02,.35);pts=[]
     for t in np.linspace(start,.996,16):
         p=underside(t,a+.028*math.sin(3*t+j));pts.append(p)
-    depth=rng.uniform(2,7);vs=pts+[p+[0,depth*math.sin(math.pi*i/18+.16),0] for i,p in enumerate(pts)]
+    depth=rng.uniform(6,12);vs=pts+[p+[0,depth*math.sin(math.pi*i/18+.16),0] for i,p in enumerate(pts)]
     put('Radial spore gill',vs,[(i,i+1,17+i,16+i) for i in range(15)],gill,'pileus')
     if j%3==0:
         p=pts[-1];tube('Frayed cap edge',[p,p+[.8,4,0],p+[.1,rng.uniform(6,16),1]],[.49,.37,.11],fiber,'pileus',5)
@@ -71,7 +77,7 @@ for i,path in enumerate(legs):
     organic('Branching foot',path,([11,10,7,3],[14,11,10,4],[13,13,10,10,4])[i],root,names[i])
     for j in range(16):
         s=rng.uniform(.55,.98);p=spline(path,s);side=rng.uniform(-1,1)
-        down=rng.uniform(26,77);h=side*(10+down*.4);z=rng.uniform(-18,18)
+        down=rng.uniform(26,77);h=side*(19+down*.59);z=rng.uniform(-18,18)
         branch=np.array([p,p+[h*.16,down*.35,z*.34],p+[h*.6,down*.77,z*.73],p+[h,down,z]])
         key=names[i][min(len(names[i])-1,int(s*len(names[i])))]
         tube('Digitating rhizome',branch,[2.5,1.65,.78,.15],fiber,key,7)
@@ -86,6 +92,7 @@ def face(t,a):
     p=spline([(184,116,-15),(189,140,-17),(187,166,-23),(187,192,-22),(184,207,-21)],t)
     rx=np.interp(t,[0,.26,.47,.76,1],[26,20,21,17,.6]);rz=rx*.66
     q=p+np.array([rx*math.cos(a),0,rz*math.sin(a)])
+    if math.sin(a)>.04:return q,127+8*math.cos(a),143+41*t
     return q,p[0]+rx*.97*math.cos(a),p[1]
 rings('Pendant translucent waiting face',49,80,face,lambda t:'veil',leather)
 for tag,x in [('left',179),('right',201)]:

@@ -78,6 +78,14 @@ def imprint():
  for k in range(65):
   j=int(rng.integers(len(p)));a=np.array(p[j]);b=np.array(p[(j+1)%L]);tt=rng.random();q=a*(1-tt)+b*tt;rad=rng.uniform(.3,1.6);sphere('Earth crumb',q,(rad,rad*1.3,rad*.8),'sample.print',clod)
 imprint()
+# The original silhouette supplies the bark texture on both sides. Sample adjacent bark under the modeled nail so the opposite flank carries no phantom nail.
+for obj_ in bpy.context.scene.objects:
+ if obj_.type!='MESH' or obj_.name.startswith(('One ridged fingernail','Single keratin edge')) or not obj_.data.uv_layers.active:continue
+ layer=obj_.data.uv_layers.active
+ for lp in layer.data:
+  x,y=lp.uv.x*W,(1-lp.uv.y)*H;ax=(x-308)*(-.607)+(y-127)*.795;ac=(x-308)*.795+(y-127)*.607;ell=(ax/23)**2+(ac/12.2)**2
+  if ell<1.5:
+   t=np.clip((1.5-ell)/.5,0,1);lp.uv.x+=float(17*t/W);lp.uv.y-=float(6*t/H)
 tests=[(n,n,'sample.print') for bs in allbones for n in bs]+[('single.nail','single.nail','sample.print'),('emerge','root.3.3','sample.print'),('sample.print','sample.print','rootstock')]
 def inspect():
  b=rig.pose.bones['emerge'];b.location.y=.33;posed=coords();drift=float(np.max(np.linalg.norm(posed[gs=='sample.print']-rest[gs=='sample.print'],axis=1)));motion=[float(np.median(np.linalg.norm(posed[gs==q[-1]]-rest[gs==q[-1]],axis=1))) for q in allbones];assert min(motion)>.32 and drift<1e-5;b.location.y=0;bpy.context.view_layer.update()
@@ -85,4 +93,5 @@ def inspect():
  for i,bs in enumerate(allbones):
   n=bs[-1];bone_=rig.pose.bones[n];bone_.rotation_mode='XYZ';bone_.rotation_euler.x=.83;pp=coords();sel=gs==n;other=gs==allbones[(i+1)%5][-1];travel=float(np.quantile(np.linalg.norm(pp[sel]-rest[sel],axis=1),.9));still=float(np.max(np.linalg.norm(pp[other]-rest[other],axis=1)));assert travel>.035 and still<1e-5;results[n]=dict(travel=travel,adjacentTip=still);bone_.rotation_euler.x=0
  return evidence(dict(roots=5,nails=1,distinctCurlTests=results,tipRiseWhenEmerging=motion,markDrift=drift))
+
 

@@ -22,10 +22,13 @@ def live(path):
         except OSError:
             if i == 3: raise
             time.sleep(2+i*2)
+family_forms = {r['key'].split('/')[1] for r in selected}
+required_forms = set(sys.argv[sys.argv.index('--forms')+1:]) if '--forms' in sys.argv else family_forms
+assert required_forms and required_forms <= family_forms
 def check(row):
     key = row['key']
     slug = key.split('/')[1]
-    assert actors[key]['webgl']
+    if slug in required_forms: assert actors[key]['webgl']
     contents = live('bestiary/forms/'+slug+'/')
     flat = row['name'].encode()
     assert flat in contents or slug.encode() in contents

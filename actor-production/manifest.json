@@ -160,7 +160,7 @@
   },
   "outputs/bestiary-production-status.csv": {
    "bytes": 39088,
-   "sha256": "25d7ac160d9280726ed4efb397b124b98f45e472f0c45d831e31ed2d1acf2702"
+   "sha256": "993bcc06443dc6973d73c7fcbc7b079c7b156b4a71e03959a1698e7012e7842e"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -651,8 +651,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34657,
-   "sha256": "a0c1d1d1677364c01bbf51ee27cbe2d1ef5ef128a93080b8341cad1d180a507d"
+   "bytes": 34658,
+   "sha256": "f3cf5e4da487666c811acc01f0b5d328aa84a398fca82b484b0e2dd8d51c7b0f"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -693,6 +693,14 @@
   "outputs/gloamfarer-rig-draft.glb": {
    "bytes": 9301796,
    "sha256": "a071778dda1cbe4f993cd8be23f2fcc7d4ce470064a796806ac30effb968278d"
+  },
+  "outputs/grave-cap-pose.png": {
+   "bytes": 138511,
+   "sha256": "9c91f6b92cf6adecb91629b145f8e910e2c1da298b8167b6402283fd302eafc6"
+  },
+  "outputs/grave-cap-rebuild.jpg": {
+   "bytes": 76040,
+   "sha256": "56256484953cbf5a3c9bcf81f5a7f76880484531f79ff6283445bee1ebf19b58"
   },
   "outputs/grave_tithe_runner-pose.png": {
    "bytes": 125602,
@@ -1139,8 +1147,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24420,
-   "sha256": "c09d87ca53e17f8921998b3c5ab1f8a38d81c5b183c5221a52dd5bbbe081d262"
+   "bytes": 24421,
+   "sha256": "33c1e4008f667b10afd9bf27ccd326dcf031131833f1ac9bcf17f77cf0abc808"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1225,6 +1233,18 @@
   "outputs/river-remembers-backward-rebuild.jpg": {
    "bytes": 72160,
    "sha256": "205e35b2c5f53bd3639ec27a8a461a87e87ed2f4f7b4b5847126a70a55b7df6e"
+  },
+  "outputs/root-fingerling-pose.png": {
+   "bytes": 177727,
+   "sha256": "2c23de5c43000d3fb51ab3d35fdc4b0641ed7eb02dd2c7daef395e4003830709"
+  },
+  "outputs/root-fingerling-rebuild.jpg": {
+   "bytes": 78470,
+   "sha256": "3e938bfcc30e2f4e55483da48a29434deb4dddd40390bcd268752a0fc7da5090"
+  },
+  "outputs/root-fingerling-studio-review.jpg": {
+   "bytes": 82839,
+   "sha256": "465d62fa30b2330f9cf1713836c5538cf981bcb9a53390b735a952d9d2e9323c"
   },
   "outputs/rope-larva-pose.png": {
    "bytes": 120348,
@@ -1403,8 +1423,8 @@
    "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
   },
   "outputs/studio-model-repair-log.csv": {
-   "bytes": 16183,
-   "sha256": "c1ebb63532dde1fe1c5973bbb99303af581c1b91d2b2b0a7d8005f60331cf75c"
+   "bytes": 16462,
+   "sha256": "2273766fcd1b710e8759a76510742380d34d80759cc33935894f284d38a807fe"
   },
   "outputs/subcanon_liora_seventh_apology-special-pose.png": {
    "bytes": 205222,
@@ -22183,8 +22203,8 @@
    "sha256": "f7c3386cf74841586be8836cbf8e0dca68968509aa4aa68fc2e532f8f816a014"
   },
   "work/check-four-public-families.py": {
-   "bytes": 2371,
-   "sha256": "e64ebae4f2f54de220c562b60e40fc9180079927b43e821f18174045820ab85a"
+   "bytes": 2617,
+   "sha256": "8506135a73fc1ba5d0ad398d5fb9b9e75780b9f9264f00a69b978f4a91a12664"
   },
   "work/check-horizon-arcs.py": {
    "bytes": 1381,
@@ -22209,6 +22229,10 @@
   "work/check-published-model-downloads.py": {
    "bytes": 1685,
    "sha256": "34130962bafcd9e33add08e17401c10bb98aed7bc156344d8de5bc6ade0d5523"
+  },
+  "work/check-release-failure.py": {
+   "bytes": 1065,
+   "sha256": "c896c0fde122d15988e515ed8c4a00d800abcfda66d20815e55ae324368a6af7"
   },
   "work/check-rigged-actors-webgl.py": {
    "bytes": 2679,
@@ -22419,8 +22443,8 @@
    "sha256": "49fd0c93d284f02b2cd45205a2e2a8be88756610181a11ca2e2b1e83aacdeed6"
   },
   "work/grave-cap-mycelium.py": {
-   "bytes": 5534,
-   "sha256": "8b83b3ba3d79c0311b44d92b09e999880bcca7ff23e556773a707442e039b441"
+   "bytes": 6053,
+   "sha256": "b3c68fa96163895ce857888d9f1cf247ba0d6e49cc8798dc241ee22b95153024"
   },
   "work/grove-reflection-finch.py": {
    "bytes": 5035,
@@ -22663,8 +22687,8 @@
    "sha256": "e3be03a2a63dd9df40ebfb1cde1e1b3f3f6e29c494ddce993f47944e0412acbe"
   },
   "work/release-finished-ward.py": {
-   "bytes": 3757,
-   "sha256": "8d85122f70ae30311a1cdc4b094cac8fe44650f24e9e916ecc7ee10888c33172"
+   "bytes": 3966,
+   "sha256": "6496d7db19223bebaa4ea1c2dcc337e4b1ac916eb81d42c03606aef37d7741c4"
   },
   "work/render-actor-studio.py": {
    "bytes": 4699,
@@ -22807,8 +22831,8 @@
    "sha256": "56a87da3fc0bbfc706621260a6b348025b332aa2586026b0b37d010efb6fc101"
   },
   "work/root_fingerling-anatomy.py": {
-   "bytes": 8268,
-   "sha256": "4962dcc7e548f07225796e740d0798c981673cdc74206a3f3537f49c7eaa4240"
+   "bytes": 8871,
+   "sha256": "67f285fc5bcdbc7e07bf44830e40d55b3a7a6a0059f457a6bad50f84cbbdb2cc"
   },
   "work/route_surgeon-convoy.py": {
    "bytes": 7674,
@@ -23085,6 +23109,10 @@
   "work/test-glasswood-diagonal-gait.py": {
    "bytes": 2637,
    "sha256": "a4b155a9dbd96141c09022b4d2d9bc1c88cf3e9ecbda6650826369da69763656"
+  },
+  "work/test-grave-cap.py": {
+   "bytes": 2534,
+   "sha256": "65515691f995ba27815f9dbed23173a554750acf2c7a777d4e9234755408e9ae"
   },
   "work/test-hush-limbs.py": {
    "bytes": 2388,

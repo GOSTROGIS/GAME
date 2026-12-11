@@ -1,5 +1,6 @@
 """Publish a reviewed bestiary family and record the public model, art and CI checks."""
 import json
+import os
 import subprocess
 import sys
 import time
@@ -29,11 +30,14 @@ for key in keys:
 
 if category == 'bestiary':
     run([python,work/'family-studio-sheet.py',family,*slugs])
+partial = os.environ.get('GALLERY_RELEASE_MODE') == 'partial'
 message = f'Complete {title} encounter rigs and studio renders' if category == 'bestiary' else 'Refine ' + ', '.join(r['name'] for r in roster if r['key'] in keys) + ' with articulated portrait details'
+if partial:
+    message = 'Rebuild ' + ', '.join(r['name'] for r in roster if r['key'] in keys)
 run([python,work/'release-actor-repairs.py',pages,message,*keys])
 sha = subprocess.check_output(['git','rev-parse','HEAD'],cwd=pages,text=True).strip()
 if category == 'bestiary':
-    run([python,work/'check-four-public-families.py',pages,'--family',family])
+    run([python,work/'check-four-public-families.py',pages,'--family',family,*(['--forms',*slugs] if partial else [])])
 else:
     for key in keys:
         url='https://gostrogis.github.io/GAME/characters/'+key+'/?verify='+sha
