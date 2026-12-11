@@ -1,0 +1,13 @@
+{
+  "joint": "wing.left",
+  "bones": 6,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2182,
+  "movedVertices": 788,
+  "peakTravelInModelDiagonals": 0.08423546480446997,
+  "changedPixels": 24557,
+  "modelPixels": 48158,
+  "animationClips": 0,
+  "model": "urn-moth-authored.glb",
+  "sha256": "bb668a6bf07e869cb48bf2c79201acc8a4bac17512a9b39dbc47b0cea166501e"
+}

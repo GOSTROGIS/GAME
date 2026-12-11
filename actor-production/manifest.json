@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 15774,
-   "sha256": "880bde71c428feb59404be6b8794e6f182a851b530b3ea201c9ddaf1b6bc0bd2"
+   "bytes": 15898,
+   "sha256": "72925938afa605cfdd9eed0316da6cf50f4567446ea7f27ed85dd33cea685ae0"
   },
   "outputs/anchored-quarantine-movement.png": {
    "bytes": 250873,
@@ -501,6 +501,14 @@
   "outputs/three-creature-render-review.jpg": {
    "bytes": 132281,
    "sha256": "f46c2ca3a7c6a300ec206cc59dd88a113f1f74d26824ba4c56cd080f99c8f532"
+  },
+  "outputs/urn-moth-pose.png": {
+   "bytes": 106278,
+   "sha256": "42b50b895c683a50aa9d658f13a89e2da0c7e2152da63d6757044c22d9fc4860"
+  },
+  "outputs/urn-moth-rig.glb": {
+   "bytes": 5236512,
+   "sha256": "bb668a6bf07e869cb48bf2c79201acc8a4bac17512a9b39dbc47b0cea166501e"
   },
   "outputs/urn-whisper-pose.png": {
    "bytes": 79102,
@@ -7243,24 +7251,24 @@
    "sha256": "853c03e77a102e67b5ee8bad91ce575a97aabfc6ad02e39795640404dd73c0d0"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/combat.png": {
-   "bytes": 233096,
-   "sha256": "a9418c7cd55117cbe426dfe7a4eee50fa53b46bc3e37fd20e67161140e450b85"
+   "bytes": 218222,
+   "sha256": "0e04054f9171fdb2a7e3abccc6be5cfd8606dbeae2a2a7df3bf1e9f27bbd3fe2"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/front.png": {
-   "bytes": 232374,
-   "sha256": "304b283afbdd9779e3fd5ee5869be76a253f8605c148ca1ace84c6c0cff2725c"
+   "bytes": 222821,
+   "sha256": "268eadfc8c28a6550ff9e8d33d5c7a629f1265fcf0bba4e8197d5dbe63428a64"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/rear.png": {
-   "bytes": 214011,
-   "sha256": "bfcfc5d24fba1380720530100677b48943466a91694db933c5d79dea5cca1835"
+   "bytes": 212432,
+   "sha256": "663f672f7ab9d256650de4686d62cd2dea15fb2823a81735487aefda45b6d305"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "57b95c17a5de91183fabba349053d34646733f621e32485eec3c110b52ff61fb"
+   "bytes": 55,
+   "sha256": "923fae8a8a827a89344e12f93eba0a5982f844487fa8db209ae9c5f837cc890d"
   },
   "work/actor-drafts/bestiary/urn_moth/individual-design-views/side.png": {
-   "bytes": 195725,
-   "sha256": "cbd576e59e76d125158598b66c94c6174932e137d2aff4082cc60569d0e80f89"
+   "bytes": 190067,
+   "sha256": "38fa5d0ef88de28a15cecc3a0e3bb8b71ba61a8d779095a0275fe10819f56f70"
   },
   "work/actor-drafts/bestiary/urn_moth/mask-draft.png": {
    "bytes": 1754602,
@@ -7305,6 +7313,18 @@
   "work/actor-drafts/bestiary/urn_moth/textured.glb": {
    "bytes": 2601268,
    "sha256": "6204413bfa44b146e73b8ecf083fe28f2ac9a760c2213e1a7bc63a944ec38446"
+  },
+  "work/actor-drafts/bestiary/urn_moth/urn-moth-authored.glb": {
+   "bytes": 5236512,
+   "sha256": "bb668a6bf07e869cb48bf2c79201acc8a4bac17512a9b39dbc47b0cea166501e"
+  },
+  "work/actor-drafts/bestiary/urn_moth/webgl-pose-review.json": {
+   "bytes": 367,
+   "sha256": "3a8256be9cf1061c4dfd8ce7cc3d792cdfefb66901a0c58b7ad1c16965a077ef"
+  },
+  "work/actor-drafts/bestiary/urn_moth/wing-pose-review.json": {
+   "bytes": 227,
+   "sha256": "9ba38290c0fcc5f73135ab2cfb7365d0b74ba718e6852c82ef91bdafcb716317"
   },
   "work/actor-drafts/bestiary/urn_whisper/individual-design-views/combat.png": {
    "bytes": 221002,
@@ -17330,6 +17350,10 @@
    "bytes": 9024,
    "sha256": "0bfe851203d426de4a2eb2ac33f5a7e5e7379e96d89687fced75b585bcdb34ed"
   },
+  "work/build-urn-moth.py": {
+   "bytes": 5815,
+   "sha256": "9dadd8f4ed9b82d3f292db5ebdd8407cf47a6e6bf825a5145d968706e9689740"
+  },
   "work/build-urn-whisper.py": {
    "bytes": 6526,
    "sha256": "429c3bf64dc1c5494e521c5651cc0573453763e390fd6eb16ba0f2c99c51603e"
@@ -17453,6 +17477,10 @@
   "work/refine-warden.py": {
    "bytes": 1619,
    "sha256": "faf319d782cac18c77ccb5242d5e1ab16bedd1487dfb8332a4cde441f84d912e"
+  },
+  "work/render-actor-studio.py": {
+   "bytes": 4733,
+   "sha256": "8e63a3452b264bfbd8164a9b1d908e3b6ab05da7f10987f8272912968eb5ddc7"
   },
   "work/render-ready-actors.py": {
    "bytes": 3142,
