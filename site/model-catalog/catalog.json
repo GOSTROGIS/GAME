@@ -1,5 +1,5 @@
 {
-  "revision": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6",
+  "revision": "2f0065cbaad909717f867daea1cb3f1bb345d6cc",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3313,14 +3313,14 @@
       }
     },
     "bestiary/fleet_one_shadow": {
-      "model": "work/actor-drafts/bestiary/fleet_one_shadow/textured.glb",
-      "sha256": "209ecc7ff74075b40785822563b4ada47559ee477b1120d75a926705a30b11db",
-      "bytes": 4175768,
+      "model": "work/actor-drafts/bestiary/fleet_one_shadow/fleet-one-shadow-authored.glb",
+      "sha256": "448540b6802578bea871a40b1f64447ae31ee1602edfa17ef84fbbe7928e59c7",
+      "bytes": 6641856,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796952776,
+        "commit": "2f0065cbaad909717f867daea1cb3f1bb345d6cc"
       }
     }
   }
