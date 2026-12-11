@@ -160,7 +160,7 @@
   },
   "outputs/bestiary-production-status.csv": {
    "bytes": 38968,
-   "sha256": "d084e88c7e04ef0e706fb3091e20b4dae8773f64475f4ed14b2a8f7028425cc6"
+   "sha256": "5ccb30f66eec4ceda67b9d04b322d4e8fe9a3eaca6e1821ed0bdc5147d0a976c"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -671,8 +671,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34678,
-   "sha256": "a5ed6511db89428d5a7ba6fdaecca75646a9b84897c2509f0d506ba8f3cf2c09"
+   "bytes": 34681,
+   "sha256": "9793c830857aaf1f38649c5032a4c9973293d33739a8a74fac28ccbbf08ec43d"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -1235,8 +1235,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24599,
-   "sha256": "897d0b3eac9148f390db5911db26215ae04b62ee273537956e511c606bb4f32b"
+   "bytes": 24605,
+   "sha256": "dd2b30feaa4416ac0701751f9eda45a0e9290005935f5227344821422d5561cc"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1305,6 +1305,10 @@
   "outputs/reliquary-millipede-rebuild.jpg": {
    "bytes": 58287,
    "sha256": "14a228701fa3d03e17590a02f5c8d4a600b4fd0fc1cb070983f91226f5dcf43e"
+  },
+  "outputs/remaining-creature-art-review.csv": {
+   "bytes": 15662,
+   "sha256": "9b8c8712454af13a13802086f91212695ce040466d5822728f0d976f0280f977"
   },
   "outputs/resonance-beadle-key-pose.png": {
    "bytes": 117854,
@@ -22594,6 +22598,10 @@
    "bytes": 1264,
    "sha256": "13136e88c8b67dbff11802cdbb90760775ca30119713211e02d416b5b241ce92"
   },
+  "work/check-remaining-art-review.py": {
+   "bytes": 1554,
+   "sha256": "aa1bd4dc62177915e711fdd45fe728e4bc78c550645c982c7034163105f7a79f"
+  },
   "work/check-rigged-actors-webgl.py": {
    "bytes": 2679,
    "sha256": "3beb452d9c010421775fb98693ffb01d97ac19f136292dd855172517861b6dd2"
@@ -23170,6 +23178,10 @@
    "bytes": 775,
    "sha256": "753ad52b5d978a8caa9376714b4c72759459072f7b47cfb421a320e90766646d"
   },
+  "work/review-remaining-art.py": {
+   "bytes": 1113,
+   "sha256": "086cd35e04833969e822842f003963f37d600a3a0b876e69211f300c54a2d25d"
+  },
   "work/review-studio-batch.py": {
    "bytes": 1162,
    "sha256": "a06bffeddf0b643d3c691f3fabd6a3b15def20f4986d4500d283436df8beeea9"
@@ -23745,6 +23757,10 @@
   "work/verify-first-pass-meshes.py": {
    "bytes": 2326,
    "sha256": "701523bcf64cb3ee7ba10e2be75a71f4e2097c39876690937cd9c257a1c9ae5f"
+  },
+  "work/verify-live-actor-batch.py": {
+   "bytes": 1951,
+   "sha256": "2741f276714c75f019d78a6338de2c23b5abd4cd629c84b335a48363202f282c"
   },
   "work/vespera-model.py": {
    "bytes": 6712,
