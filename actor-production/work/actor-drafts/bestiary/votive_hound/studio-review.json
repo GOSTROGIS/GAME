@@ -1,0 +1,59 @@
+{
+  "id": "votive_hound",
+  "sha256": "42ceaa6cb7a6eddb51b6758a57615e5fdb56b89494bdf4e1cf2de8632c608f04",
+  "referenceSha256": "481318ee46bb1a4be1b7b15319dceadfd77d29d211f0195110f51858c58d53ab",
+  "views": {
+    "front": "ca1c2b34145f66ffeee1409511c179def3205d6e725f7b5c1d2b44611ec70fdb",
+    "side": "cd89a88cf371bebe01c3e9851f60891a32f97eb4d01071310094734cf34f4964",
+    "rear": "5692af266eed56561a3b4e381c93f66aae28cc4ae1fa77dd0c3c28804f96054e",
+    "combat": "a85a5e3f82f02aa4b20d179ed4a773d198dcb0c3061cc342a292f639f024c4d6"
+  },
+  "pose": {
+    "vertices": 17645,
+    "bones": 12,
+    "controls": {
+      "Neck": {
+        "movedVertices": 7964,
+        "stationaryVertices": 9681,
+        "peakTravel": 0.415002
+      },
+      "Head": {
+        "movedVertices": 1801,
+        "stationaryVertices": 15844,
+        "peakTravel": 0.184285
+      },
+      "Tail": {
+        "movedVertices": 3623,
+        "stationaryVertices": 14022,
+        "peakTravel": 0.355118
+      }
+    },
+    "restError": 4.76837158203125e-7
+  },
+  "visualDecisions": [
+    "Raised scenting muzzle, narrow tucked waist and running limbs were traced separately from the votive-hound illustration.",
+    "Eleven physical wax candles and flames surround the neck on a connected collar.",
+    "A swept tail with individual locks continues behind the body in depth.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "votive_hound-rear.webp",
+    "sha256": "dfb002f5374bf0fc6d8c90f9e6b29ec30ac3fe53c5a021551e0d5b2cedb65416",
+    "centerPercent": [
+      45,
+      45
+    ]
+  },
+  "webgl": {
+    "sha256": "42ceaa6cb7a6eddb51b6758a57615e5fdb56b89494bdf4e1cf2de8632c608f04",
+    "joint": "Neck",
+    "bones": 12,
+    "meshes": 13,
+    "sampledVertices": 5048,
+    "movedVertices": 2868,
+    "peakTravelInModelDiagonals": 0.04646336836716988,
+    "changedPixels": 2978,
+    "modelPixels": 9120,
+    "animationClips": 0
+  }
+}

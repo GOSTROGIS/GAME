@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "1d3191bd4d3e3f15d95757a5ae2ef7a183d7b16950d75c95e8bc5cf7b379e331",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.18188870884338046,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.29611642344286626,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.23545049392921466,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.3050859434458924,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.11528451353179142,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.024743578045210015,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.05770562054426424,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.07066564225442573,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "orel_thorn",
+  "referenceSha256": "50d1ccc31c0adcae0af607022bdde2434d27847cc7423cca79c0e01ff2620ca4",
+  "rearReferenceSha256": "01b44b4fd706c9d1c4df6ad7659d93106626b0ef8af33ee1a8f4ed78f1a3d2a2",
+  "views": {
+    "front": "5f91a78c0d70882150d42a0a554f242fd9f541d5ecc7d3a08d0661598c092dca",
+    "side": "142f53988f79b30c565fc19b3f293fa250537567bb84673bffa61bcc64605858",
+    "rear": "60beb8f9d4353942198633b80a5fd317e853d607678db4c2fa124f36d1077554",
+    "combat": "001d58edce2c434d7906bac3c314ef35ad8514f478a72b56f636331d227522cd"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.18188870884338046,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.29611642344286626,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.23545049392921466,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.3050859434458924,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.11528451353179142,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.024743578045210015,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.05770562054426424,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.07066564225442573,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 81488,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Halo grafter carries a branching thorn stave and wears the original graft around the wrist, above a scarlet-lined sleeve."
+  ],
+  "embeddedImages": 2
+}

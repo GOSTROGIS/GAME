@@ -1,0 +1,59 @@
+{
+  "id": "shrine_bison",
+  "sha256": "350dc213e75db8eaf7cc7675b67ec9f42280a51db0e9783d1768e298b46df415",
+  "referenceSha256": "1f4fdb947269fe5cb5703ff2ed24d045fbc58acac4519d11f29e70b869b69aa8",
+  "views": {
+    "front": "24166256ec2c5e8460833a42dde13eb7cd28af4c0c13f17c40548a4ab435ca5e",
+    "side": "cb51e72056873c815f4d23151812aaa5f42b6e18ddb1b4160e68c4cc06b1696e",
+    "rear": "ca0b62fa1c79ca33f724f677d107daf6e5304741cbd247595f6cec6ab6dc2103",
+    "combat": "2b06902bda4d79cb9710139ad3b3d9f4532ebeda3ffde13b8c38a748617c722d"
+  },
+  "pose": {
+    "vertices": 31550,
+    "bones": 11,
+    "controls": {
+      "Neck": {
+        "movedVertices": 6452,
+        "stationaryVertices": 25098,
+        "peakTravel": 0.468482
+      },
+      "Head": {
+        "movedVertices": 5989,
+        "stationaryVertices": 25561,
+        "peakTravel": 0.360185
+      },
+      "HindFar.Lower": {
+        "movedVertices": 502,
+        "stationaryVertices": 31048,
+        "peakTravel": 0.125524
+      }
+    },
+    "restError": 2.384185791015625e-7
+  },
+  "visualDecisions": [
+    "A nacre dome and 25 separately folded petition ribbons build the shrine on the animal’s actual high hump.",
+    "The low bison skull, crescent horns, hanging beard and wide cloven forefeet reproduce its forward weight.",
+    "Draped petitions turn around the far side with attached wax seals and ties.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "shrine_bison-rear.webp",
+    "sha256": "1a0af72423e3807222001fc44f3fedc613e6504d41e16754d3ca786176fb2f64",
+    "centerPercent": [
+      52,
+      44
+    ]
+  },
+  "webgl": {
+    "sha256": "350dc213e75db8eaf7cc7675b67ec9f42280a51db0e9783d1768e298b46df415",
+    "joint": "Neck",
+    "bones": 11,
+    "meshes": 13,
+    "sampledVertices": 6146,
+    "movedVertices": 2353,
+    "peakTravelInModelDiagonals": 0.07371036539802284,
+    "changedPixels": 2538,
+    "modelPixels": 15530,
+    "animationClips": 0
+  }
+}

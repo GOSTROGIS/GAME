@@ -1,0 +1,59 @@
+{
+  "id": "wick_fox",
+  "sha256": "4ca4eeb7a142c6d4f33320616ab30ca4a801bd9182faa0b0b790923e5f1bc45e",
+  "referenceSha256": "ff0e93f999ba0fad0b67713d98e58cd4fc59076e9052131eb6f61fc183ea7f3c",
+  "views": {
+    "front": "fd7a04d63cd62e3f59e5c0ed4bf6b8d1130872b9f7eec35745fec8bc843e672f",
+    "side": "05196d689142d7f2e06d927564dd86589955416094db66f1dc20faf6c7aeea98",
+    "rear": "63ed9815044128e52a66f9c804c41a0efac23e99a9cdd62ee51e8aea3cf3d328",
+    "combat": "14fe29624811466f35c8a942fb7f8942daaf0deb1554addde86df5880a683c97"
+  },
+  "pose": {
+    "vertices": 14513,
+    "bones": 14,
+    "controls": {
+      "Neck": {
+        "movedVertices": 1987,
+        "stationaryVertices": 12526,
+        "peakTravel": 0.403977
+      },
+      "Head": {
+        "movedVertices": 1669,
+        "stationaryVertices": 12844,
+        "peakTravel": 0.205765
+      },
+      "WickTail.2": {
+        "movedVertices": 1752,
+        "stationaryVertices": 12761,
+        "peakTravel": 0.490056
+      }
+    },
+    "restError": 2.384185791015625e-7
+  },
+  "visualDecisions": [
+    "Three separate brush tails curve upward into independent candle wicks.",
+    "The tilted hunting pose has four separately bent limb chains, a long triangular mask, sharp ears and whisker pads.",
+    "Pearl scales along the shoulder follow the animal’s downhill spine.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "wick_fox-rear.webp",
+    "sha256": "4cadbd478cba1b00b4748d07b96c3f9d51892a2a7cecb4f992643fa9edbe0af5",
+    "centerPercent": [
+      49,
+      48
+    ]
+  },
+  "webgl": {
+    "sha256": "4ca4eeb7a142c6d4f33320616ab30ca4a801bd9182faa0b0b790923e5f1bc45e",
+    "joint": "Neck",
+    "bones": 14,
+    "meshes": 12,
+    "sampledVertices": 4869,
+    "movedVertices": 1215,
+    "peakTravelInModelDiagonals": 0.0651250321640858,
+    "changedPixels": 828,
+    "modelPixels": 8320,
+    "animationClips": 0
+  }
+}

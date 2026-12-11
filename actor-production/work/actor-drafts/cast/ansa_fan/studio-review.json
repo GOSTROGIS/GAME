@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "9b6959e1b0b41038a76e7c1d6adcc4f7a89d7d55d473f762658e7ed36934ddc5",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.1683963804983495,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2598860447809846,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.288327983827769,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.22791112027377347,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.0982682535379541,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.021785866644125712,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.021785940301558063,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.21022014385462612,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "ansa_fan",
+  "referenceSha256": "506c9ea2571dc347f0168c820b69217ea38ca515b9cb80f41c35732e3b652799",
+  "rearReferenceSha256": "bf00060f184ba0ad3fdd73dbf38e395301339e9697f108c542fc3df37d4747ff",
+  "views": {
+    "front": "bc49b8a8474a09ac011a74924f38afdb3e1c359a954a8f5d898f81b56a73f6f7",
+    "side": "afea5787d1ccc08589fb5968dbf14d9fdba27599a5eb609b6c11fe71c005aa42",
+    "rear": "d55ba6b1a241d0e1ffea276b9ab0b70872f1cdaedac455502719ff5c24f033b7",
+    "combat": "0a18a4bdf010941a1fbfde37dc88fb5a2d60210b9ee06789e15728622e2140ef"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.1683963804983495,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2598860447809846,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.288327983827769,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.22791112027377347,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.0982682535379541,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.021785866644125712,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.021785940301558063,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.21022014385462612,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 77135,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Breath keeper opens a pleated fan above the elbow. Her formal skirt has a long nearly transparent trailing veil."
+  ],
+  "embeddedImages": 2
+}

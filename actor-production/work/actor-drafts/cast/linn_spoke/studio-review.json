@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "0472092d4749b655dded534bec967c5965deff841e549f7d72ac2e3fc9b5a4cf",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.2020404254545996,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.24747803702769408,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.24834384594592454,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.2637357678154145,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.09520050978781734,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.061254951828227995,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.0687260243663243,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.1300431975750353,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "linn_spoke",
+  "referenceSha256": "dcf9d4a7fd488e4c15d2fe35c84c9145eb9193a22eb72bcc88fd8155ab29d08b",
+  "rearReferenceSha256": "6dce3db34ed38e68999e61a8ba5b13fc88a569120ed8a7a5187f28b92ccba415",
+  "views": {
+    "front": "12d2cb7c7f0abb696526bd6c7b298d4dfae733c10ed8a072b276adfdde609a7c",
+    "side": "85a932c098439f6603b5df4c35d0f651be5b9c3d2979114101a83eb581452f3e",
+    "rear": "c622a8f914b96f3616ba545ee51b3723b77057cd00937d3fc78eed9e998b44b0",
+    "combat": "34913c86c8156bcb07efcf845ab51c6343a860689c59229ae3eabc9a2fe8977d"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.2020404254545996,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.24747803702769408,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.24834384594592454,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.2637357678154145,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.09520050978781734,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.061254951828227995,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.0687260243663243,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.1300431975750353,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 94325,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Cart driver leans on a wheel made of bedstead spokes, carrying a lantern by its low handle. One knee breaks through the split gown."
+  ],
+  "embeddedImages": 2
+}

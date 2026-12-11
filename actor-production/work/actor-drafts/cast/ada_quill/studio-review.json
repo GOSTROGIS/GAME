@@ -1,6 +1,6 @@
 {
   "model": "model.glb",
-  "sha256": "abdebb109b7766e1ae822d59b0a7cbb25987446de0ea504eff6558e1c7be22c3",
+  "sha256": "a27ed6ae1e8e2eb0bd36e6caeb2cb5aab6fcc85631f325d68ef9f9539f51e83e",
   "independentControls": {
     "wing.L": {
       "travel": 0.2540229584870245,
@@ -33,12 +33,12 @@
       "drift": 0.0
     },
     "hand.R": {
-      "travel": 0.02858342933739084,
+      "travel": 0.09338235203850702,
       "fixed": "pinions.L",
       "drift": 0.0
     },
     "implement": {
-      "travel": 0.1918378565852797,
+      "travel": 0.10204206865437192,
       "fixed": "shin.L",
       "drift": 0.0
     }
@@ -49,10 +49,10 @@
   "referenceSha256": "b3b542be63a6f84990fe3f66837c1b7cfc06bba4658c97aa23e5d1d0b86abd43",
   "rearReferenceSha256": "6cd568ee7f260a647a47469fe8c022a5327f1b6ac0811823ec7d1263c56a3ffd",
   "views": {
-    "front": "4582320d5d94720503c9d66a3a653da3591f671eb365076cc0f0371a671cde1b",
+    "front": "0918d4d12ee6b8d3746933246a6c759880d201db4fc2ffd819699dd442aac5c9",
     "side": "76e69d5ccc0d75aad256092c9cd515846fe2f26d684b43e599152920ed2d964d",
-    "rear": "ab4bf06f8e979e72a53bf7d17d7e6f5cbeac4cf17a5bd76d8b485c46e3a19838",
-    "combat": "4bbd274be17c58d0348d3ebd2be123ec3bde951b795fbc8a22c885b73815664b"
+    "rear": "f856bbac1917c2a12bf5f4e810fcb4504f772edd581a43b42bbf8d7903d3b49e",
+    "combat": "70747843aa855a8e1ecca8b75c2f0e4e45aa010edcb5dd133aba678d91d4cfa9"
   },
   "pose": {
     "controls": {
@@ -87,12 +87,12 @@
         "drift": 0.0
       },
       "hand.R": {
-        "travel": 0.02858342933739084,
+        "travel": 0.09338235203850702,
         "fixed": "pinions.L",
         "drift": 0.0
       },
       "implement": {
-        "travel": 0.1918378565852797,
+        "travel": 0.10204206865437192,
         "fixed": "shin.L",
         "drift": 0.0
       }

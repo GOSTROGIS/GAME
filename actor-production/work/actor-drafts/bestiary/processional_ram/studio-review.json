@@ -1,0 +1,59 @@
+{
+  "id": "processional_ram",
+  "sha256": "b918fe75edce560446ba87503a5bf2782b66dc271f537a8d45d0f33b9ffaecda",
+  "referenceSha256": "bed2e6320947628a5c8dfb39cfb172c873c2377ef82f3655e4bc528e646fea33",
+  "views": {
+    "front": "51a2df3f6d7358a7dcc55df20dc305c06c76af0f96053c83a2e90846d4e53b7f",
+    "side": "a09b6334e81221332a231cd069e91a44345b27256774087a4703fecf080718b9",
+    "rear": "d1cadb05d594409c5283cd6966b6c01b7b4a30ba0459ab080fde5bb203205062",
+    "combat": "5ad9bcf37f392d9a437e0c4207429645503458bf9de10ffd79357af7fea74d58"
+  },
+  "pose": {
+    "vertices": 24426,
+    "bones": 11,
+    "controls": {
+      "Neck": {
+        "movedVertices": 11140,
+        "stationaryVertices": 13286,
+        "peakTravel": 0.613621
+      },
+      "Head": {
+        "movedVertices": 6321,
+        "stationaryVertices": 18105,
+        "peakTravel": 0.32557
+      },
+      "ForeLift.Lower": {
+        "movedVertices": 496,
+        "stationaryVertices": 23930,
+        "peakTravel": 0.165354
+      }
+    },
+    "restError": 1.7881393432617188e-7
+  },
+  "visualDecisions": [
+    "Two asymmetrically foreshortened pearl horns curve around the head in real spirals, each with gilded growth ridges.",
+    "One foreleg is folded below the chest while the planted leg has a split hoof.",
+    "The wool bib, hanging procession bells and separate linen straps reproduce the painted load.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "processional_ram-rear.webp",
+    "sha256": "36cdc415e975a9e5aa25a5eb69a232099d00a46a5c1aa801784a8af6c2b2e9fd",
+    "centerPercent": [
+      47,
+      48
+    ]
+  },
+  "webgl": {
+    "sha256": "b918fe75edce560446ba87503a5bf2782b66dc271f537a8d45d0f33b9ffaecda",
+    "joint": "Neck",
+    "bones": 11,
+    "meshes": 13,
+    "sampledVertices": 6289,
+    "movedVertices": 2543,
+    "peakTravelInModelDiagonals": 0.09525532710904236,
+    "changedPixels": 5707,
+    "modelPixels": 10557,
+    "animationClips": 0
+  }
+}

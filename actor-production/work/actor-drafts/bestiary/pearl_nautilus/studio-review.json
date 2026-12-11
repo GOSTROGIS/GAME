@@ -1,0 +1,58 @@
+{
+  "id": "pearl_nautilus",
+  "sha256": "a31033b25c8ffec1b0f0e71dbddcd5de2347c6787460a11c5fc7a3cc016e153a",
+  "referenceSha256": "8afd1f8a549c662dd8b20946f4fdd09dda769b60ce441e7ec0cdc893f5afbab3",
+  "views": {
+    "front": "496f9055348ca4e397e37caac19c9def988991b9e3db1c6a82636ef4ed577f63",
+    "side": "9caf670c4abc314b6bcf473ee72d1fe60ce0ff1ce9c410a53def0e4006d4df7b",
+    "rear": "c2ac3fd59f4ad4a3c6e8a97bc6b293a021def725e1d260f1f87106c30e2a63bd",
+    "combat": "a49156716b95b31dd1a4ee540efcc614e29fe02d03707122f545fcd2f75d84ca"
+  },
+  "pose": {
+    "vertices": 15855,
+    "bones": 27,
+    "controls": {
+      "Palp0.Upper": {
+        "movedVertices": 738,
+        "stationaryVertices": 15117,
+        "peakTravel": 0.321419
+      },
+      "Palp0.Lower": {
+        "movedVertices": 612,
+        "stationaryVertices": 15243,
+        "peakTravel": 0.091396
+      },
+      "Palp12.Lower": {
+        "movedVertices": 612,
+        "stationaryVertices": 15243,
+        "peakTravel": 0.077457
+      }
+    },
+    "restError": 0
+  },
+  "visualDecisions": [
+    "A thick open logarithmic coil carries transverse chamber sutures and a nacre aperture.",
+    "Thirteen individually jointed palps carry tapered tips and raised suckers.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "pearl_nautilus-rear.webp",
+    "sha256": "fcf035f899213f5f806536becc3b1440561b4208173bd24ed32e60cb2faac19b",
+    "centerPercent": [
+      54,
+      38
+    ]
+  },
+  "webgl": {
+    "sha256": "a31033b25c8ffec1b0f0e71dbddcd5de2347c6787460a11c5fc7a3cc016e153a",
+    "joint": "Palp0Upper",
+    "bones": 27,
+    "meshes": 9,
+    "sampledVertices": 3393,
+    "movedVertices": 88,
+    "peakTravelInModelDiagonals": 0.027232204004186276,
+    "changedPixels": 576,
+    "modelPixels": 14284,
+    "animationClips": 0
+  }
+}

@@ -51,15 +51,15 @@ def adder():
     return ['The viper is a single deforming spinal coil with asymmetrical depth and a lifted strike neck.','A separate jaw carries recessed eyes and paired recurved fangs.']
 def lamprey():
     pts=[(39,96,4),(68,91,8),(86,82,5),(84,72,0),(68,66,0),(46,71,2),(26,75,-3),(15,67,-4),(18,57,-4),(32,50,-3),(47,45,-1),(57,37,0),(62,29,0)]
-    cs=curving('Eel spine',pts,[.22,1.5,2.3,2.7,3.2,3.7,4,4.1,4.2,4,3.9,3.2,3.9])
+    cs=curving('Eel spine',pts,[.22,1.9,3.3,4.1,4.8,5.4,5.9,6.2,6.0,5.8,5.4,4.9,5.7])
     for j in range(1,10):
         a,b=pts[j:j+2];m=tuple((i+k)/2 for i,k in zip(a,b));sail(a,[(a[0],a[1]-2,a[2]),(m[0],m[1]-5,m[2]+.3),(b[0],b[1]-3,b[2])],'veil',cs[j],.23,False)
-    h=cs[-1];bead(62,28,-.4,3.6,4.4,2.7,'dark',h)
+    h=cs[-1];bead(62,28,-1,6.2,6.9,3.6,'dark',h)
     for n in [0,1]:
-        r=3.6-n*1.0
+        r=5.7-n*1.7
         for i in range(22-n*7):
             t=2*pi*i/(22-n*7);x=62+cos(t)*r;y=28+sin(t)*r*1.12
-            tube('keratin tooth',[(x,y,-2,.3,.32),(x-.65*cos(t),y-.65*sin(t),-3,.08,.07)],'ivory',h,n=8)
+            tube('keratin tooth',[(x,y,-3.2,.49,.46),(x-.73*cos(t),y-.73*sin(t),-3.95,.32,.30),(x-1.26*cos(t),y-1.26*sin(t),-4.2,.06,.05)],'ivory',h,n=8)
     for s in [-1,1]:
         for j in range(7):bead(48+j*1.23,45-j*1.22,s*3.1,.32,.46,.18,'dark',cs[10])
     return ['A segmented S-spine carries a translucent dorsal fin and paired rows of seven gill pores.','Two concentric rings of modeled teeth surround the round feeding disc.']

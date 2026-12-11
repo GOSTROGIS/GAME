@@ -1,0 +1,58 @@
+{
+  "id": "paten_tortoise",
+  "sha256": "d15802a8f45f1b048e632f7021b21901a2e086a13fae728d465a5f3f0ed9993e",
+  "referenceSha256": "fc33e4716bcbca2e88b8adc196da088b261dceea5fdb2d84e70187e1cf67f73c",
+  "views": {
+    "front": "1c6b441e1dbbe93c5ceb0651bf63ec2f46fab3976f016a3e17134781f97b8a14",
+    "side": "ae5f570415632642bc08044c6e539e1fb434fb81f254ac75918189dc24e36539",
+    "rear": "a5ac890ef1a349578e040f177b76121a7282f6f2660632666deb3d9cbde72575",
+    "combat": "0159d6e22c147b21cb476a681f6212c8e23a3c9faab0316414b426c02e0b7bb3"
+  },
+  "pose": {
+    "vertices": 9492,
+    "bones": 13,
+    "controls": {
+      "Splayed foot(-1, 0).Upper": {
+        "movedVertices": 337,
+        "stationaryVertices": 9155,
+        "peakTravel": 0.187519
+      },
+      "Splayed foot(-1, 0).Lower": {
+        "movedVertices": 186,
+        "stationaryVertices": 9306,
+        "peakTravel": 0.061066
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 9442,
+        "peakTravel": 1.174102
+      }
+    },
+    "restError": 2.384185791015625e-7
+  },
+  "visualDecisions": [
+    "The dome has separate side scutes, a low wide stance and a telescoping neck.",
+    "Eight nested alms dishes have modeled inner lips and concave bowls.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "paten_tortoise-rear.webp",
+    "sha256": "597fcf72284bf0d5b71e88d575da416021b0ed684f3adaeb569983c0cc60bc99",
+    "centerPercent": [
+      49,
+      47
+    ]
+  },
+  "webgl": {
+    "sha256": "d15802a8f45f1b048e632f7021b21901a2e086a13fae728d465a5f3f0ed9993e",
+    "joint": "Splayed_foot(-1,_0)Upper",
+    "bones": 13,
+    "meshes": 7,
+    "sampledVertices": 2822,
+    "movedVertices": 187,
+    "peakTravelInModelDiagonals": 0.01963782649670506,
+    "changedPixels": 779,
+    "modelPixels": 14964,
+    "animationClips": 0
+  }
+}

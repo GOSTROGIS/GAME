@@ -1,0 +1,58 @@
+{
+  "id": "lacquer_centipede",
+  "sha256": "faf013589f9c0559bd2bd971e04ea82e4bad83f14732a62956b58dce1bd50491",
+  "referenceSha256": "c14559706c4e13e509e0f3b0819b671686cf14ed7b60d2b51e5e94fa0e5e95b7",
+  "views": {
+    "front": "7d95aad2fbf8b0e0a820f5351cf7fa102cbb0e5768075693c445f983badf5f5b",
+    "side": "9ddf19de95c350e2d160b4b0c49cdabc8943236420739762732b642db4a8b85c",
+    "rear": "be659251a9e4e344ba72c5ca0f6cd9c4ce3d7ce674f4cb7da8f38fd05f674932",
+    "combat": "bb7694acef25bbbf5f4d36e7a744e8fa82bbdd857de5f2ac2e6b403378e531dd"
+  },
+  "pose": {
+    "vertices": 15012,
+    "bones": 23,
+    "controls": {
+      "Ring00": {
+        "movedVertices": 14970,
+        "stationaryVertices": 42,
+        "peakTravel": 0.799998
+      },
+      "Ring01": {
+        "movedVertices": 14353,
+        "stationaryVertices": 659,
+        "peakTravel": 0.827471
+      },
+      "Ring21": {
+        "movedVertices": 873,
+        "stationaryVertices": 14139,
+        "peakTravel": 0.312364
+      }
+    },
+    "restError": 5.960464477539062e-7
+  },
+  "visualDecisions": [
+    "Twenty-two articulated lacquered rings follow a continuous S-curve.",
+    "Paired walking legs carry individual gilt thimble tips and feelers extend beyond the head.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "lacquer_centipede-rear.webp",
+    "sha256": "423664c3ea34af0437a0cc5ee50bd0260abc5afe045d103325eb110d8154a74c",
+    "centerPercent": [
+      58,
+      51
+    ]
+  },
+  "webgl": {
+    "sha256": "faf013589f9c0559bd2bd971e04ea82e4bad83f14732a62956b58dce1bd50491",
+    "joint": "Ring10",
+    "bones": 23,
+    "meshes": 7,
+    "sampledVertices": 2761,
+    "movedVertices": 1786,
+    "peakTravelInModelDiagonals": 0.1431252964867352,
+    "changedPixels": 6836,
+    "modelPixels": 9808,
+    "animationClips": 0
+  }
+}

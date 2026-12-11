@@ -1,0 +1,59 @@
+{
+  "id": "winding_hare",
+  "sha256": "d3758db4faf32418e72a1f418445bb1d179922e739bacf4463710870cc944575",
+  "referenceSha256": "2b54660e3f8d3099f87b8a820184dfeefc5ab9a7fc791383827a00f61c1a8020",
+  "views": {
+    "front": "ff74c6dad27bde4959002c0c5bf83b38a250b006d0b83323ff1c0844bc18891e",
+    "side": "a33bd206dc6a70701668b5daa663a767a958eb67dd57cce1ba437dcac40d7b74",
+    "rear": "6bb28be94f62def077902d583ffea04e19f4c754c1bf31492ad5d9cfbbe50ce9",
+    "combat": "d238fec578e6b00b988a53f668c0b8b9f9d0dd78d71717245bc5955eceb0ecbe"
+  },
+  "pose": {
+    "vertices": 12732,
+    "bones": 13,
+    "controls": {
+      "Neck": {
+        "movedVertices": 2269,
+        "stationaryVertices": 10463,
+        "peakTravel": 0.734903
+      },
+      "Head": {
+        "movedVertices": 1951,
+        "stationaryVertices": 10781,
+        "peakTravel": 0.673955
+      },
+      "ForeRaised.Lower": {
+        "movedVertices": 532,
+        "stationaryVertices": 12200,
+        "peakTravel": 0.19931
+      }
+    },
+    "restError": 4.76837158203125e-7
+  },
+  "visualDecisions": [
+    "Long nacre pinnae are independently articulated, cupped shells attached at different angles.",
+    "Folded haunches, long rear feet and one raised forepaw reproduce the hare testing the hospice door.",
+    "Overlapping pearl plates sit over the arched back, with a separate tufted tail.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "winding_hare-rear.webp",
+    "sha256": "a4b44c03466b8b1361902dc1fc323d5ebc7113030720a1cfd80df163170f5e2b",
+    "centerPercent": [
+      53,
+      54
+    ]
+  },
+  "webgl": {
+    "sha256": "d3758db4faf32418e72a1f418445bb1d179922e739bacf4463710870cc944575",
+    "joint": "Neck",
+    "bones": 13,
+    "meshes": 12,
+    "sampledVertices": 5485,
+    "movedVertices": 1578,
+    "peakTravelInModelDiagonals": 0.17124899566759264,
+    "changedPixels": 5304,
+    "modelPixels": 9538,
+    "animationClips": 0
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "mercy_heron",
+  "sha256": "dc0a0c588372e4f2e5a1163ccb653ebffae36433f56a295ca124bf9800b0ce7d",
+  "referenceSha256": "eec319fe8ea3782c59e16ec6af787aae4be49e1ae5af11323a7e89f6d3296455",
+  "views": {
+    "front": "9ab130c2c020c9b879f68f5c74cdb7600061e0c6b92f8a382aa6a44fd29664f4",
+    "side": "0b5ff5e3616f980c93206536fae4ef6d079bc660283abe73f103713888b4e741",
+    "rear": "8629108ced4e0350424b84dae719a3f0769ec723bec5019f344e88423eefbc21",
+    "combat": "ab6ad69ff6a2663fde56db0b1d409915859bd814d5805d5c403527675627885c"
+  },
+  "pose": {
+    "vertices": 20570,
+    "bones": 13,
+    "controls": {
+      "Cervical0": {
+        "movedVertices": 1905,
+        "stationaryVertices": 18665,
+        "peakTravel": 0.533943
+      },
+      "Cervical1": {
+        "movedVertices": 1831,
+        "stationaryVertices": 18739,
+        "peakTravel": 0.421767
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 20520,
+        "peakTravel": 1.363683
+      }
+    },
+    "restError": 4.76837158203125e-7
+  },
+  "visualDecisions": [
+    "Segmented S-neck, separate mandibles and three articulated toes follow the painting.",
+    "Three layers of overlapping flight feathers produce the drooping heron train.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "mercy_heron-rear.webp",
+    "sha256": "6c759619a3f59082d916cc39ce78094419ff6d67f50c267dc8e0d1a93a5589a1",
+    "centerPercent": [
+      45,
+      42
+    ]
+  },
+  "webgl": {
+    "sha256": "dc0a0c588372e4f2e5a1163ccb653ebffae36433f56a295ca124bf9800b0ce7d",
+    "joint": "Cervical0",
+    "bones": 13,
+    "meshes": 7,
+    "sampledVertices": 3150,
+    "movedVertices": 1537,
+    "peakTravelInModelDiagonals": 0.07061326520090455,
+    "changedPixels": 1920,
+    "modelPixels": 7605,
+    "animationClips": 0
+  }
+}

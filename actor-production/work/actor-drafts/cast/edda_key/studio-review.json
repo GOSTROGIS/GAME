@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "7da0c0194629c19d562fe05b98838437cb36585039714a75c52c25671836ea51",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.18718571122996194,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2704411606835727,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.2651138555599667,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.2457943937029287,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.07829302596917471,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.07173842453701096,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.021785889876077456,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.04270352463528098,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "edda_key",
+  "referenceSha256": "4a2e5f50e5c10f5e73eb2a176281812dc1bd3b4cf5e679f9d528d90b182d0f1e",
+  "rearReferenceSha256": "7ae724cd052d85f075f855022e3dd4fdfedc02df6bb7447540948d562fe87234",
+  "views": {
+    "front": "70b8522bc14fca2c1f592b4b052b149ff988d9027c5b5cc5189979cf4379bf60",
+    "side": "ab7afc3ffb954eaa3b300bb4140c231d22ff481e46a27eeeafa11a72ea9ddae4",
+    "rear": "f218ec82d010165c688103b7580ec7a7acca85c6281ffce0984ade2382e4b5f9",
+    "combat": "aba8824171eb8c7a02debbfdf021f32d89a0ad8800a6132f7570b97ccfb1254f"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.18718571122996194,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2704411606835727,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.2651138555599667,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.2457943937029287,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.07829302596917471,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.07173842453701096,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.021785889876077456,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.04270352463528098,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 79378,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Hospice locksmith holds a master key upright and a crowd of smaller keys in the lower hand. A brass ward ring sits on her hip."
+  ],
+  "embeddedImages": 2
+}

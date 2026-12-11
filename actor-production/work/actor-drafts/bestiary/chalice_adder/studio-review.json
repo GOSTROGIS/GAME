@@ -1,0 +1,58 @@
+{
+  "id": "chalice_adder",
+  "sha256": "5f09953d7fb533623e59446445f76c1d6d0d25a4b23dcc43fb61e3c393110236",
+  "referenceSha256": "16ad7314ebd5daa8e7492a9b1da315003db2ed4c283737f9eb2ac6c8d58646fd",
+  "views": {
+    "front": "c97e96648cc39588f257f3635533452731d3e99951a23b3f3655acb7d12ec71a",
+    "side": "cb7c94f69e76c9041c14d2559ef3c37976d48cdaa33065768bed80bf0e950422",
+    "rear": "cee3bbc738bf9d013b1abf9ae7ab99f604f9794657263b4332a35ad8738f6c6b",
+    "combat": "b0a81f6eb3060bdab94ea141f0f90381f96325a9d59dcaa87d41d6f56e15f92b"
+  },
+  "pose": {
+    "vertices": 4405,
+    "bones": 21,
+    "controls": {
+      "Spinal coil0": {
+        "movedVertices": 4313,
+        "stationaryVertices": 92,
+        "peakTravel": 0.644328
+      },
+      "Spinal coil1": {
+        "movedVertices": 4239,
+        "stationaryVertices": 166,
+        "peakTravel": 0.811597
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 4355,
+        "peakTravel": 1.30719
+      }
+    },
+    "restError": 9.5367431640625e-7
+  },
+  "visualDecisions": [
+    "The viper is a single deforming spinal coil with asymmetrical depth and a lifted strike neck.",
+    "A separate jaw carries recessed eyes and paired recurved fangs.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "chalice_adder-rear.webp",
+    "sha256": "44f27947f0bbb62626f64ee8544d5a50d291b0113c267b320caa456adcc255bf",
+    "centerPercent": [
+      54,
+      69
+    ]
+  },
+  "webgl": {
+    "sha256": "5f09953d7fb533623e59446445f76c1d6d0d25a4b23dcc43fb61e3c393110236",
+    "joint": "Spinal_coil0",
+    "bones": 21,
+    "meshes": 9,
+    "sampledVertices": 2563,
+    "movedVertices": 2551,
+    "peakTravelInModelDiagonals": 0.1529077971236174,
+    "changedPixels": 13548,
+    "modelPixels": 10994,
+    "animationClips": 0
+  }
+}

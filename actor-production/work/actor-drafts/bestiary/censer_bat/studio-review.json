@@ -1,0 +1,58 @@
+{
+  "id": "censer_bat",
+  "sha256": "9ed92d96a69c3650a01a09e3cdd273be2eb3063a24bb6fe2c4a803e47bef5b36",
+  "referenceSha256": "f08e264e3ea7630b4d3f2d37d5740decdf150c3a52ea77f36797643505398148",
+  "views": {
+    "front": "0a578263787b095b7e163ec75f59489420bfdcf4d53236fc1c74d8b5f18344bc",
+    "side": "ed3dabbf05eaa52e0b98f941b27721f4232987a73737ca5679115e0ab5a52d76",
+    "rear": "81cbfcff6d62de34a231aa3d385b941b3b6ff4f2cad68053f365be0b7636862d",
+    "combat": "9726e8d8d2c988c725839654308d1383d999d58821cf55309a21239282921811"
+  },
+  "pose": {
+    "vertices": 5941,
+    "bones": 10,
+    "controls": {
+      "Censer body0": {
+        "movedVertices": 1423,
+        "stationaryVertices": 4518,
+        "peakTravel": 0.395363
+      },
+      "Censer body1": {
+        "movedVertices": 1349,
+        "stationaryVertices": 4592,
+        "peakTravel": 0.359361
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 5891,
+        "peakTravel": 1.144277
+      }
+    },
+    "restError": 2.384185791015625e-7
+  },
+  "visualDecisions": [
+    "The wing fingers anchor scalloped membrane panels at the wrist.",
+    "A pierced brass censer hangs beneath the furred body on separate chains.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "censer_bat-rear.webp",
+    "sha256": "c433e1b50953a6e0e55b013eba58e8c3ce478c840d104e4b5093649cdda54e2a",
+    "centerPercent": [
+      61,
+      47
+    ]
+  },
+  "webgl": {
+    "sha256": "9ed92d96a69c3650a01a09e3cdd273be2eb3063a24bb6fe2c4a803e47bef5b36",
+    "joint": "Censer_body0",
+    "bones": 10,
+    "meshes": 11,
+    "sampledVertices": 4603,
+    "movedVertices": 1423,
+    "peakTravelInModelDiagonals": 0.04485979124142681,
+    "changedPixels": 1628,
+    "modelPixels": 12292,
+    "animationClips": 0
+  }
+}

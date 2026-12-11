@@ -1,0 +1,58 @@
+{
+  "id": "cradle_spider",
+  "sha256": "aa2a686d06d39ea9ccdba05fe957ce356efa9bb5b05be76cb4d290dcdbc340a9",
+  "referenceSha256": "d88d7b439a12f35a2053093f9fafe27afc352ae5bd9f01b337dd8af16b45ddf1",
+  "views": {
+    "front": "a44a8ae91879250edc062fafe767e6dfa2e1cc3e58876ea0a39d6b50c28d358c",
+    "side": "430a94ed8228bb048c909e49702f7baff6e63352af4cc8133e9c1c0565e89fa4",
+    "rear": "948d2207471139b7c0d3c3065ecccb34c44ab34418def2104fb550ec73b5edfa",
+    "combat": "d2f314047bd525c61cbc323eba75f24eeb475a6677101362ae84e8ed93623ad0"
+  },
+  "pose": {
+    "vertices": 5931,
+    "bones": 21,
+    "controls": {
+      "Spinner leg(-1, 0).Upper": {
+        "movedVertices": 306,
+        "stationaryVertices": 5625,
+        "peakTravel": 0.709592
+      },
+      "Spinner leg(-1, 0).Lower": {
+        "movedVertices": 180,
+        "stationaryVertices": 5751,
+        "peakTravel": 0.329961
+      },
+      "Chelicera1.Lower": {
+        "movedVertices": 108,
+        "stationaryVertices": 5823,
+        "peakTravel": 0.025644
+      }
+    },
+    "restError": 1.1920928955078125e-7
+  },
+  "visualDecisions": [
+    "Eight articulated legs fan around the suspended pearl abdomen at different depths.",
+    "Multiple inset eyes and hooked chelicerae sit beneath the compact cephalothorax.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "cradle_spider-rear.webp",
+    "sha256": "e0a9cb5a7cdbd93b3e328da136462725b534b40f5133ac5f6c9a720de26f8032",
+    "centerPercent": [
+      61,
+      37
+    ]
+  },
+  "webgl": {
+    "sha256": "aa2a686d06d39ea9ccdba05fe957ce356efa9bb5b05be76cb4d290dcdbc340a9",
+    "joint": "Spinner_leg(-1,_0)Upper",
+    "bones": 21,
+    "meshes": 10,
+    "sampledVertices": 3459,
+    "movedVertices": 77,
+    "peakTravelInModelDiagonals": 0.13237945002051485,
+    "changedPixels": 941,
+    "modelPixels": 6989,
+    "animationClips": 0
+  }
+}

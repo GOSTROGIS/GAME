@@ -78,12 +78,6 @@ def fine_anatomy(f):
             for j in range(3):
                 x=49+s*(2+j*.5);stalk('Linen walking leg'+str((s,j)),[(x,49+j*4,s*2),(x+s*(9+j*2),64-j*3,s*4),(x+s*(13+j*4),78+j*.7,s*7),(x+s*(14+j*6),87-j*.6,s*8)],[1.35,1.05,.44,.12],'brocade')
         locks('sleeping moth thorax',[(49,35,0,1.7,2.9,5.2),(49,40,0,3.2,3.9,6.9),(49,48,0,3.2,3.5,4.8)],32)
-    if f=='ray':
-        for s in [-1,1]:
-            w='Pectoral'+str(s)
-            for j in range(7):
-                x=43+j*3.4;wire([(x,34,s*.9),(x+1,36,s*4),(x+5,39,s*9),(x+8.2,40.1,s*11.4)],.18,'brocade',w)
-        for j in range(8):bead(33+j*1.65,33.3,0,.36,.33,.33,'ivory','Body')
     if f in ['heron','crane']:
         her=f=='heron';cx,cy=(30,40) if her else (46,42)
         for s in [-1,1]:
@@ -100,8 +94,8 @@ def fine_anatomy(f):
         wire([(64,20,-1),(69,20,-2),(73,23,-3),(74,26,-3)],.23,'skin','Spinal coil18')
     if f=='lamprey':
         for j in range(12):
-            t=j*pi/6; x=62+3.7*cos(t);y=28+4.5*sin(t)
-            bead(x,y,-2.2,.49,.57,.46,'brocade','Eel spine11')
+            t=j*pi/6; x=62+6.1*cos(t);y=28+6.8*sin(t)
+            bead(x,y,-3.8,.76,.76,.61,'brocade','Eel spine11')
     if f=='tortoise':
         for j in range(9):
             x=26+j*4.3;y=38-3.2*sin(j*pi/8)

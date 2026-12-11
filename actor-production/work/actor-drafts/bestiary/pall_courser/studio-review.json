@@ -1,0 +1,59 @@
+{
+  "id": "pall_courser",
+  "sha256": "262796f0f4b476cfca500da6ee98c683073ec7d6948a9237d2e4d5930d0f197b",
+  "referenceSha256": "d12632dea81f8bf28f61ac48929ec8a506005e23fff6b9a43ef81694081332fb",
+  "views": {
+    "front": "0df6a6330236bda2738d26d45e91b077764890134d916b0ea2b9911842120f36",
+    "side": "773b2cc873418a0c3abca704646ca2a479f902457ff84c5c49417c002a9556e5",
+    "rear": "25a8c2e06d19fa8a6e2d033935482f84c3bd65f881a33a847844caf4337c456e",
+    "combat": "5e4c685594a39c8e4ed06b19cee0b4373f8602a6ed281596c5cb3cceb867e626"
+  },
+  "pose": {
+    "vertices": 24505,
+    "bones": 12,
+    "controls": {
+      "Neck": {
+        "movedVertices": 11985,
+        "stationaryVertices": 12520,
+        "peakTravel": 0.46098
+      },
+      "Head": {
+        "movedVertices": 4093,
+        "stationaryVertices": 20412,
+        "peakTravel": 0.199806
+      },
+      "Tail": {
+        "movedVertices": 5879,
+        "stationaryVertices": 18626,
+        "peakTravel": 0.518428
+      }
+    },
+    "restError": 4.76837158203125e-7
+  },
+  "visualDecisions": [
+    "Long equine bridge and downward muzzle were fitted to the painted head; the two nostrils and ears have real separation.",
+    "Three planted legs and one high flexed foreleg follow four separately modelled chains.",
+    "Layered wind-torn mane, ragged saddlecloth and long tail locks extend behind the haunch.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "pall_courser-rear.webp",
+    "sha256": "aff923442d11032b939c258da812c3c6fe0d72e5a55f643bc77b153cb6f5c2ac",
+    "centerPercent": [
+      53,
+      41
+    ]
+  },
+  "webgl": {
+    "sha256": "262796f0f4b476cfca500da6ee98c683073ec7d6948a9237d2e4d5930d0f197b",
+    "joint": "Neck",
+    "bones": 12,
+    "meshes": 11,
+    "sampledVertices": 4910,
+    "movedVertices": 2293,
+    "peakTravelInModelDiagonals": 0.0588856063043399,
+    "changedPixels": 3455,
+    "modelPixels": 8908,
+    "animationClips": 0
+  }
+}

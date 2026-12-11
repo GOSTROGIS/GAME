@@ -1,0 +1,58 @@
+{
+  "id": "gilt_lamprey",
+  "sha256": "6073a31573eea74c4c1e733dd76223ee4d8d0f6fb118ffe5c5242e215e3576d7",
+  "referenceSha256": "8c147e90e4ab8f2f735cce33126b3729ed2ea5002f506c8efa548104b60593e5",
+  "views": {
+    "front": "66b1dc778287a1defab05882fbad0aa3a73f52db61cfc2da2bee7a0f2c7b88e3",
+    "side": "5446d83117b56ca59d978e1d69c7a10c10d6d60c24e04fd829fa585c909a5691",
+    "rear": "21677d674662fc06358c7785191039e9c69adb96eb9e7570ec9c17c5dfa43f73",
+    "combat": "e188688b2be49e04c9f93751cd64654c28901d75e3cd964f0345562e499f0343"
+  },
+  "pose": {
+    "vertices": 7492,
+    "bones": 14,
+    "controls": {
+      "Eel spine0": {
+        "movedVertices": 7400,
+        "stationaryVertices": 92,
+        "peakTravel": 1.1659
+      },
+      "Eel spine1": {
+        "movedVertices": 7323,
+        "stationaryVertices": 169,
+        "peakTravel": 1.093728
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 7442,
+        "peakTravel": 1.032451
+      }
+    },
+    "restError": 5.960464477539062e-7
+  },
+  "visualDecisions": [
+    "A segmented S-spine carries a translucent dorsal fin and paired rows of seven gill pores.",
+    "Two concentric rings of modeled teeth surround the round feeding disc.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "gilt_lamprey-rear.webp",
+    "sha256": "d6b5a723506ff60383a59649c8d81fac5afb8a8e538b4e1c4e33e3371adadb7e",
+    "centerPercent": [
+      49,
+      57
+    ]
+  },
+  "webgl": {
+    "sha256": "6073a31573eea74c4c1e733dd76223ee4d8d0f6fb118ffe5c5242e215e3576d7",
+    "joint": "Eel_spine0",
+    "bones": 14,
+    "meshes": 5,
+    "sampledVertices": 2805,
+    "movedVertices": 2777,
+    "peakTravelInModelDiagonals": 0.2687201909912228,
+    "changedPixels": 14113,
+    "modelPixels": 8694,
+    "animationClips": 0
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "suture_scorpion",
+  "sha256": "cd2d6413f2528c6011cb071c397cde3ea7a91e1e6e7540c87947f7eb3b9fb751",
+  "referenceSha256": "01123d8330a03dce050b696831799972177aaf0c2cbfb6316ae6b21a2449cf01",
+  "views": {
+    "front": "70e24f4332e650b44de8ae3a096ed720a33d32046f7047495fb4e9b9a4afed5c",
+    "side": "f995b23db3e75b5d37dd9a95e8dbd33acf47688b2f908a23330de6fce4b42c21",
+    "rear": "87086edab8557c7991962be18b400545b14f2fcda9e856f40eb4f2e2b6cec434",
+    "combat": "6a1fc695e5cafd907a797c7cbde5c920678aebf574077d97e56f9e447d04452a"
+  },
+  "pose": {
+    "vertices": 7137,
+    "bones": 30,
+    "controls": {
+      "Tail chain0": {
+        "movedVertices": 2748,
+        "stationaryVertices": 4389,
+        "peakTravel": 0.736903
+      },
+      "Tail chain1": {
+        "movedVertices": 2614,
+        "stationaryVertices": 4523,
+        "peakTravel": 0.677989
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 7087,
+        "peakTravel": 1.321051
+      }
+    },
+    "restError": 0
+  },
+  "visualDecisions": [
+    "Jointed segments curve up to a paired surgical-needle sting.",
+    "Asymmetrical pedipalps each end in two modeled hooked fingers.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "suture_scorpion-rear.webp",
+    "sha256": "adef1db6105494fc3a13f7123197f1dfe34be98e52753b591bc684779aec45ca",
+    "centerPercent": [
+      48,
+      53
+    ]
+  },
+  "webgl": {
+    "sha256": "cd2d6413f2528c6011cb071c397cde3ea7a91e1e6e7540c87947f7eb3b9fb751",
+    "joint": "Tail_chain0",
+    "bones": 30,
+    "meshes": 5,
+    "sampledVertices": 3353,
+    "movedVertices": 1723,
+    "peakTravelInModelDiagonals": 0.19518551258995137,
+    "changedPixels": 7615,
+    "modelPixels": 10054,
+    "animationClips": 0
+  }
+}

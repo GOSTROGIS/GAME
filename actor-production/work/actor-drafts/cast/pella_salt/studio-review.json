@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "816dc73def9a98c4df9dd9c96ffee4366058eda30852e61d1b506287bd8d5708",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.17648368987133564,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2872926331506625,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.31909441106196795,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.2316374004019237,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.10980113060423743,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.048924299942611195,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.041748718519268056,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.2665123391480382,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "pella_salt",
+  "referenceSha256": "93baae6e98b9cc9e6aa06bf4a4c302d255283faad72c6971d85f4906bcec76a4",
+  "rearReferenceSha256": "653717829b29cc17b3ebb2f69bd49905c30386a3f66760b5c2d6c0f50cb31ccf",
+  "views": {
+    "front": "21e9dd238f65ebee16de775a8024562bc63c154383f03d1e2cdc01c31a7a2980",
+    "side": "f16ab0948531989907882f3ad0c85f3f756dc44bbb9a8f8daf7d1504e3023aca",
+    "rear": "8e32436d8ce438c7ba9c61ffaa34abbe5b932c0ce41e6e88c246dede13214fae",
+    "combat": "05b7334b3d21b0c283a9f8239a6aea1d99edfbac9603dc1392be3a14f364c37b"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.17648368987133564,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2872926331506625,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.31909441106196795,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.2316374004019237,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.10980113060423743,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.048924299942611195,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.041748718519268056,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.2665123391480382,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 81833,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Scales hang from Pella\u2019s raised hand, each dish suspended on three wires. Her other hand holds one tooth beside the thigh."
+  ],
+  "embeddedImages": 2
+}

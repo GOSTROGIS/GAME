@@ -145,6 +145,7 @@ elif kind=='fan':
 exec(compile((here/'late_implements.py').read_text(encoding='utf-8-sig'),'Tailored implements','exec'))
 exec(compile((here/'mantles.py').read_text(encoding='utf-8-sig'),'Saint mantles','exec'))
 exec(compile((here/'tailoring.py').read_text(encoding='utf-8-sig'),'Saint tailoring','exec'))
+exec(compile((here/'bindings.py').read_text(encoding='utf-8-sig'),'Handheld articulation','exec'))
 for (name,material),(vs,fs,uv,groups) in parts.items():
     shaped=[]
     for (x,y,z),g in zip(vs,groups):
@@ -173,6 +174,7 @@ for (name,material),(vs,fs,uv,groups) in parts.items():
     for f in data.polygons:f.use_smooth=True
 rig['reference']=ref.name;rig['studio_decision']=spec['decision']
 bpy.ops.export_scene.gltf(filepath=str(out),export_animations=False,export_image_format='JPEG',export_image_quality=92,export_extras=True)
+
 
 
 

@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "9ca6665fd9d359f4b38d4d9712d21559f56c05eeec25a74621927ab41d12eb3d",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.16742142126391438,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.28416476685034536,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.2316037763814839,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.2601083625689135,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.09728122191395101,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.2016904924519043,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.022599652373357735,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.12128637584453732,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "aurel_seam",
+  "referenceSha256": "64ed50bfd4d1411c992bd5261bea7a7a1af137f8339927e0964b47ab4ecf316b",
+  "rearReferenceSha256": "d7aafa6701841dd58ecde0c5aa641bce0181767e0fdc88e5cca8205ba142fe87",
+  "views": {
+    "front": "817c407748f7e01506172b3434de7d2d31bc2abfd32f05ca33805abf1b1a3241",
+    "side": "430f9ebee6b15da0f540e0810b31e34a1d9da0b3bede3836aec3e22d6290a8f6",
+    "rear": "3b3c693d77fc23d9cfd5553e35b18316822d09d964b9fa1b830d7d942908c22b",
+    "combat": "b6b4a8035313523fc58925b6eac1cc6d8b997e36f127c6e5a8fe8e268de2dece"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.16742142126391438,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.28416476685034536,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.2316037763814839,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.2601083625689135,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.09728122191395101,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.2016904924519043,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.022599652373357735,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.12128637584453732,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 77882,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Shroud measurer holds shears points-down and lifts a broad triangular sheet high at the other side."
+  ],
+  "embeddedImages": 2
+}

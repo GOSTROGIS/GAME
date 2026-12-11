@@ -1,0 +1,58 @@
+{
+  "id": "reliquary_beetle",
+  "sha256": "9542716e6b9814c948d38b71ad5f77f86310879fc45e70f15d74bff0c7e715e9",
+  "referenceSha256": "f612e4f2e8f5255750dfce8d08003c10ea572a1de547822379c32fafe78bb032",
+  "views": {
+    "front": "a5c717768666af5fb449d84b7ccfdc8787a4d35cceca7dc0b85f6af52f19b004",
+    "side": "023d6ab511d081c144ee68d2d3985a9fd26c62ba3119b859a6e4b0dc3078ef3c",
+    "rear": "280329d3c861b67a10153184f1d148fddbaa6df3f36e95070e05a1cda2bf42d8",
+    "combat": "5147aa6850d8a578bb28e0cec0803e277e26f52b4064f5f35b7e6be8e9be1c48"
+  },
+  "pose": {
+    "vertices": 6510,
+    "bones": 19,
+    "controls": {
+      "Elytron-1": {
+        "movedVertices": 276,
+        "stationaryVertices": 6234,
+        "peakTravel": 0.343256
+      },
+      "Tarsus(-1, 0).Upper": {
+        "movedVertices": 234,
+        "stationaryVertices": 6276,
+        "peakTravel": 0.201916
+      },
+      "Pincers1.Lower": {
+        "movedVertices": 208,
+        "stationaryVertices": 6302,
+        "peakTravel": 0.074804
+      }
+    },
+    "restError": 1.1920928955078125e-7
+  },
+  "visualDecisions": [
+    "Open asymmetrical double-walled elytra expose a suspended tooth held by gold filaments.",
+    "Six jointed tarsi and forked mandibles give the beetle a stance beneath its spread shells.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "reliquary_beetle-rear.webp",
+    "sha256": "db155a5208397069b9ba9ccd816d47ceb7987335a76c2ba1ba2f9dd0fe10c38b",
+    "centerPercent": [
+      52,
+      39
+    ]
+  },
+  "webgl": {
+    "sha256": "9542716e6b9814c948d38b71ad5f77f86310879fc45e70f15d74bff0c7e715e9",
+    "joint": "Tarsus(-1,_0)Upper",
+    "bones": 19,
+    "meshes": 9,
+    "sampledVertices": 4124,
+    "movedVertices": 117,
+    "peakTravelInModelDiagonals": 0.05786166894312441,
+    "changedPixels": 344,
+    "modelPixels": 12825,
+    "animationClips": 0
+  }
+}

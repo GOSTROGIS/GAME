@@ -1,0 +1,58 @@
+{
+  "id": "basin_skate",
+  "sha256": "6af12d165c7e9589e375eeb650e7a75f06ef54f01f059bde1b560eb717c83f6b",
+  "referenceSha256": "d48439cc91c0205fec0fad061b4f760ff1d770f5ee221a628d778b218d25c39d",
+  "views": {
+    "front": "110fd18695f431abcd635ca03e789ab72a36cf0cd39f9feb9146c2608bd64624",
+    "side": "78988f66dd5c511b7d8d34bee2ee6e3d9662bc67f3fc015b573deeaf7ca2d2e6",
+    "rear": "750df7cff0a4893caa7b5a3a0bf2263d9f8bed3ddc30ca380839226638e6d42f",
+    "combat": "961b4d09ba80c9621705f8cafce50f8cbcf7800e91198925cbe024c24368b519"
+  },
+  "pose": {
+    "vertices": 4277,
+    "bones": 12,
+    "controls": {
+      "Pectoral-1": {
+        "movedVertices": 1050,
+        "stationaryVertices": 3227,
+        "peakTravel": 0.297462
+      },
+      "Pectoral1": {
+        "movedVertices": 948,
+        "stationaryVertices": 3329,
+        "peakTravel": 0.236335
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 4227,
+        "peakTravel": 1.013538
+      }
+    },
+    "restError": 4.76837158203125e-7
+  },
+  "visualDecisions": [
+    "The skate’s sloping diamond disc follows the two paddle contours in the portrait, with separate convex upper surfaces and curved margins.",
+    "The tapering whip, paired raised eyes, gill slits and cartilage spokes follow the swimming body.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "basin_skate-rear.webp",
+    "sha256": "a4d60207bce3717a8159161f87388d6f8d596b07e86844aed9e026945af33468",
+    "centerPercent": [
+      53,
+      34
+    ]
+  },
+  "webgl": {
+    "sha256": "6af12d165c7e9589e375eeb650e7a75f06ef54f01f059bde1b560eb717c83f6b",
+    "joint": "Swim_spine0",
+    "bones": 12,
+    "meshes": 7,
+    "sampledVertices": 2691,
+    "movedVertices": 1700,
+    "peakTravelInModelDiagonals": 0.17402243204528398,
+    "changedPixels": 2753,
+    "modelPixels": 7415,
+    "animationClips": 0
+  }
+}

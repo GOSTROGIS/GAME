@@ -1,0 +1,58 @@
+{
+  "id": "testament_crane",
+  "sha256": "8b96393951c9f6cf6d5b6f50da6817ad74d82180d1ba998a6bec57bfa49f1a49",
+  "referenceSha256": "0fe71353a66e8ef1627c9ac58f4310e43efbb31609e8bea82c17a29d6ccdc574",
+  "views": {
+    "front": "06a88ed532176f7fff1a3e1a824ec3d3363a4b580607dff4a2c25f2682277fab",
+    "side": "29b4b6aa8db54753f363256a9fc1c67dcf18b2306d316a234a474af609b8e292",
+    "rear": "56d699b353044e1924dbd7b2577b934b6f63d31204429ec35350247e55f32c38",
+    "combat": "bc1cc8e3a6b4586a9f53f373dbaa0a6e7accaa0056c1a17224ea818237dc4b3c"
+  },
+  "pose": {
+    "vertices": 21314,
+    "bones": 13,
+    "controls": {
+      "Cervical0": {
+        "movedVertices": 2649,
+        "stationaryVertices": 18665,
+        "peakTravel": 0.506856
+      },
+      "Cervical1": {
+        "movedVertices": 2575,
+        "stationaryVertices": 18739,
+        "peakTravel": 0.185571
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 21264,
+        "peakTravel": 1.324687
+      }
+    },
+    "restError": 4.76837158203125e-7
+  },
+  "visualDecisions": [
+    "Segmented S-neck, separate mandibles and three articulated toes follow the painting.",
+    "Three layers of overlapping flight feathers produce the diagonal crane quill fan and raised-foot silhouette.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "testament_crane-rear.webp",
+    "sha256": "252a3ed4addff582e7bea607d01a221a387e79dfefe56a3fae75eba14dedf450",
+    "centerPercent": [
+      49,
+      43
+    ]
+  },
+  "webgl": {
+    "sha256": "8b96393951c9f6cf6d5b6f50da6817ad74d82180d1ba998a6bec57bfa49f1a49",
+    "joint": "Cervical0",
+    "bones": 13,
+    "meshes": 8,
+    "sampledVertices": 4054,
+    "movedVertices": 2441,
+    "peakTravelInModelDiagonals": 0.12437841738045888,
+    "changedPixels": 1977,
+    "modelPixels": 8634,
+    "animationClips": 0
+  }
+}

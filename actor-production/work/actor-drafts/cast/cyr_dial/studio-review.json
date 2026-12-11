@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "6f106ae72edb25551499bbe1aef9912be2f5dd2fdcb04ca81ae9e98c081f1bff",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.16725894570592165,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.29434347099751357,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.14161194998794696,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.2363575709077395,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.07831710821919528,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.02178590805628038,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.021785954391686,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.12642238386695373,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "cyr_dial",
+  "referenceSha256": "f94ca0a9839de13fdd44675f54cd9b177163c832d2b20ebe53418923939b7830",
+  "rearReferenceSha256": "7c0a6aaddea8ff9150cafbb09d92a0fc1fcd934e5ca1bbea2d77476c9a12b7e6",
+  "views": {
+    "front": "84acc13c55b6627c00bcb9a1988555b4c2e5e71bcd048ed32ba048524cb0652f",
+    "side": "95b88d8a92ac48b9a398bdaeea549a0dd6edd32b51a235cedadd4b5be15b70cf",
+    "rear": "6c3c950b716c091776a7726d5bd26430c3fb4e8f3700b8aea657f84f3b6a81fd",
+    "combat": "7b9a1720d95bf407b58dcffc9adf3fdde9c897c33a2ec0dbddbdb0d580b0993e"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.16725894570592165,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.29434347099751357,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.14161194998794696,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.2363575709077395,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.07831710821919528,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.02178590805628038,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.021785954391686,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.12642238386695373,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 76786,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Keeper of borrowed noon with a gilded astronomical dial and a low extended palm. Sleeve train pools at the left side."
+  ],
+  "embeddedImages": 2
+}
