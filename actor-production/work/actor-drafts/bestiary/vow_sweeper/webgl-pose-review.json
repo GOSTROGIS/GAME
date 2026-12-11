@@ -1,0 +1,13 @@
+{
+  "joint": "shoulder.L",
+  "bones": 14,
+  "skinnedMeshes": 1,
+  "sampledVertices": 523,
+  "movedVertices": 199,
+  "peakTravelInModelDiagonals": 0.2671474873214495,
+  "changedPixels": 28085,
+  "modelPixels": 42882,
+  "animationClips": 0,
+  "model": "vow-sweeper-rope.glb",
+  "sha256": "aa5881e11daa6acb0463a7ee0a8d7f07d63e8cbc93053d446a56cf89c7996b8d"
+}

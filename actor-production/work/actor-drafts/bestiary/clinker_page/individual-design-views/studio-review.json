@@ -1,0 +1,14 @@
+{
+  "model": "clinker-page-authored.glb",
+  "sha256": "3c117e9cdcfb8a00019a68a56c97dbc0e082e585f3840718844f86187dbda0bb",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ],
+  "rendererSha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
+}

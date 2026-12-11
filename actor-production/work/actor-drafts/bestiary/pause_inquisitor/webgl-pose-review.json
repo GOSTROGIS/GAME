@@ -1,0 +1,13 @@
+{
+  "joint": "shoulder.L",
+  "bones": 14,
+  "skinnedMeshes": 1,
+  "sampledVertices": 523,
+  "movedVertices": 115,
+  "peakTravelInModelDiagonals": 0.0546316858956216,
+  "changedPixels": 8660,
+  "modelPixels": 38774,
+  "animationClips": 0,
+  "model": "pause-inquisitor-rope.glb",
+  "sha256": "635f39b0d073a8394775b4a5836f0f54a393f1bf66c126700c955794d71e7b61"
+}

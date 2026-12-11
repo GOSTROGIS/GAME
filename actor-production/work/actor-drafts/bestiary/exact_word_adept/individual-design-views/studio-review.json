@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "8b0bfdd0b0a15ec80da8e1baa64914e51729b4e457d396eb94165cf1415f8cf4",
+  "model": "exact-word-adept-rope.glb",
+  "sha256": "e19362cccb7bac77678868378c0863bc6c8fef6bd25c67c008305f1a7623bb03",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

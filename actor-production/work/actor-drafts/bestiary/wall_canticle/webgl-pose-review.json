@@ -1,0 +1,13 @@
+{
+  "joint": "upper.tablet",
+  "bones": 22,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2869,
+  "movedVertices": 1619,
+  "peakTravelInModelDiagonals": 0.10827279236599432,
+  "changedPixels": 43741,
+  "modelPixels": 91426,
+  "animationClips": 0,
+  "model": "wall-canticle-authored.glb",
+  "sha256": "eaf5b403ac0c8061620cdca4ecbb3a70db6a45de19e4c28548b5dc770ee4de74"
+}

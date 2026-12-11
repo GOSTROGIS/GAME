@@ -1,0 +1,13 @@
+{
+  "joint": "shoulder.L",
+  "bones": 13,
+  "skinnedMeshes": 1,
+  "sampledVertices": 523,
+  "movedVertices": 131,
+  "peakTravelInModelDiagonals": 0.0410761699354959,
+  "changedPixels": 8690,
+  "modelPixels": 32547,
+  "animationClips": 0,
+  "model": "inkless-lector-rope.glb",
+  "sha256": "c2d0a2e92678ac4345d6afcdca06e2f76438721c7827b5f3438317d43bf8b094"
+}

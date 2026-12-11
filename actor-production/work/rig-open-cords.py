@@ -82,6 +82,13 @@ for side in ['L','R']:
     lock=interp((.046-offset)/.017)*interp((along-.035)/.30)
     if slug in props:lock*=1-field[:,-1]
     field*=1-lock[:,None];field[:,index]+=lock
+if slug=='vow_sweeper':
+    for side in ['L','R']:
+        index=names.index('foot.'+side);a,b=segments[index];axis=b-a
+        along=np.clip((p-a)@axis/np.dot(axis,axis),0,1)
+        offset=np.linalg.norm(p-a-along[:,None]*axis,axis=1)/span[2]
+        lock=interp((.034-offset)/.012)*interp((along-.025)/.22)*(1-field[:,-1])
+        field*=1-lock[:,None];field[:,index]+=lock
 groups=[m.vertex_groups.new(name=n) for n in names]
 ids=np.argsort(-field,axis=1)[:,:4];vals=np.take_along_axis(field,ids,axis=1);vals/=vals.sum(1,keepdims=True)
 for i,(ii,vv) in enumerate(zip(ids,vals)):

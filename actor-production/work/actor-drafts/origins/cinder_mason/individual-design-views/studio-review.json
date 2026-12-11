@@ -1,6 +1,6 @@
 {
-  "model": "landmark-surface-rig.glb",
-  "sha256": "3f68837f381a257a3a3d410e2d1db4aab90f91ceae08b4668fb778c5f818df28",
+  "model": "cinder-mason-authored.glb",
+  "sha256": "5f015d297fdf86b64ee851bd69034d859c6214ed4fcffab743662066b1b97b55",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

@@ -1,0 +1,14 @@
+{
+  "model": "knot-leg-magus-authored.glb",
+  "sha256": "05e00bd9bfcb2a459a19d6dd785178d2e3a7ad0d8e1557c23e95da5d093aa4a6",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ],
+  "rendererSha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
+}

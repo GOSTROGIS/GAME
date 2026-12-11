@@ -1,0 +1,13 @@
+{
+  "joint": "shoulder.L",
+  "bones": 14,
+  "skinnedMeshes": 1,
+  "sampledVertices": 523,
+  "movedVertices": 103,
+  "peakTravelInModelDiagonals": 0.024558566072245762,
+  "changedPixels": 8662,
+  "modelPixels": 46205,
+  "animationClips": 0,
+  "model": "abbot-of-exact-words-rope.glb",
+  "sha256": "ae1be5382203353397c8ea44cc16495c6fd040d8c363daccc5b701d187d8e0b2"
+}

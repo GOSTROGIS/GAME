@@ -1,0 +1,13 @@
+{
+  "joint": "shoulder.L",
+  "bones": 14,
+  "skinnedMeshes": 1,
+  "sampledVertices": 523,
+  "movedVertices": 89,
+  "peakTravelInModelDiagonals": 0.054906627148555695,
+  "changedPixels": 8567,
+  "modelPixels": 50872,
+  "animationClips": 0,
+  "model": "mute-porter-rope.glb",
+  "sha256": "17f9268a3be62a63d452abf3dceedbc86fddd8942dd4c9eddb74d304ab7c88bd"
+}

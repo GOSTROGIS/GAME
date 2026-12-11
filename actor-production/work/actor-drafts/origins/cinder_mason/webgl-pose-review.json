@@ -1,13 +1,13 @@
 {
-  "joint": "upper_arm.L",
+  "joint": "upper_arm.R",
   "bones": 19,
-  "skinnedMeshes": 1,
-  "sampledVertices": 513,
-  "movedVertices": 155,
-  "peakTravelInModelDiagonals": 0.05032857837410143,
-  "changedPixels": 31758,
-  "modelPixels": 71461,
+  "skinnedMeshes": 7,
+  "sampledVertices": 2499,
+  "movedVertices": 980,
+  "peakTravelInModelDiagonals": 0.07720618862045775,
+  "changedPixels": 13163,
+  "modelPixels": 69143,
   "animationClips": 0,
-  "model": "landmark-surface-rig.glb",
-  "sha256": "3f68837f381a257a3a3d410e2d1db4aab90f91ceae08b4668fb778c5f818df28"
+  "model": "cinder-mason-authored.glb",
+  "sha256": "5f015d297fdf86b64ee851bd69034d859c6214ed4fcffab743662066b1b97b55"
 }

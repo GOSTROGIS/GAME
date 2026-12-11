@@ -1,0 +1,13 @@
+{
+  "joint": "shoulder.L",
+  "bones": 14,
+  "skinnedMeshes": 1,
+  "sampledVertices": 523,
+  "movedVertices": 164,
+  "peakTravelInModelDiagonals": 0.07297242585993122,
+  "changedPixels": 16859,
+  "modelPixels": 41957,
+  "animationClips": 0,
+  "model": "comma-blade-rope.glb",
+  "sha256": "8c8a7d26bd05ab6979e211219790d04c871ae217ab7af276371986bdde2ed2a1"
+}

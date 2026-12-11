@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "50bcc09cf33930e87912591fe644c1558a48014aa065f1368e59794521b338ec",
+  "model": "inkless-lector-rope.glb",
+  "sha256": "c2d0a2e92678ac4345d6afcdca06e2f76438721c7827b5f3438317d43bf8b094",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "9ee086c482be479761ffdd27eac646e5f1bd170fb890cea78982a1393eea0ed8",
+  "model": "prior-cord-rope.glb",
+  "sha256": "e1a52e7f07a9f0dc925693783cd97f80121eab438a0fb4182d506367fe3c709e",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

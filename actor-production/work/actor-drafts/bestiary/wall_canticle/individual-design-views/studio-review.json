@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "a0874c698a4acbf5e6a223da8c3ad01740494e5bde2ffa3463562cc828666945",
+  "model": "wall-canticle-authored.glb",
+  "sha256": "eaf5b403ac0c8061620cdca4ecbb3a70db6a45de19e4c28548b5dc770ee4de74",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

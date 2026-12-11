@@ -1,0 +1,13 @@
+{
+  "joint": "shoulder.L",
+  "bones": 13,
+  "skinnedMeshes": 1,
+  "sampledVertices": 523,
+  "movedVertices": 160,
+  "peakTravelInModelDiagonals": 0.031495477245445984,
+  "changedPixels": 7347,
+  "modelPixels": 24432,
+  "animationClips": 0,
+  "model": "prior-cord-rope.glb",
+  "sha256": "e1a52e7f07a9f0dc925693783cd97f80121eab438a0fb4182d506367fe3c709e"
+}

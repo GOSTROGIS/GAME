@@ -1,0 +1,26 @@
+{
+  "retouchedFaces": 17205,
+  "originalFaces": 28922,
+  "maxSurfaceChangeInHeights": 0.010391666666666672,
+  "backplateFaces": 342,
+  "upper_arm.R": {
+    "strongDistalVertices": 1093,
+    "distalTravel": 0.1332627540281053,
+    "plateTravel": 0.0
+  },
+  "upper_arm.L": {
+    "strongDistalVertices": 699,
+    "distalTravel": 0.09875170480212826,
+    "plateTravel": 0.0
+  },
+  "thigh.R": {
+    "strongDistalVertices": 1268,
+    "distalTravel": 0.16944718616434026,
+    "plateTravel": 0.0
+  },
+  "thigh.L": {
+    "strongDistalVertices": 807,
+    "distalTravel": 0.17670702499127436,
+    "plateTravel": 0.0
+  }
+}
