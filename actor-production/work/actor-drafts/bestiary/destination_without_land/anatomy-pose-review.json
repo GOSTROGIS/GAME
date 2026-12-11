@@ -1,0 +1,144 @@
+{
+  "controls": {
+    "gate.0": {
+      "travel": 0.03660779271824037,
+      "otherControlP90": 0.0,
+      "sampledVertices": 298
+    },
+    "gate.1": {
+      "travel": 0.03788693971537264,
+      "otherControlP90": 0.0,
+      "sampledVertices": 298
+    },
+    "gate.2": {
+      "travel": 0.032535715398638344,
+      "otherControlP90": 0.0,
+      "sampledVertices": 298
+    },
+    "gate.3": {
+      "travel": 0.0535457315509772,
+      "otherControlP90": 0.0,
+      "sampledVertices": 298
+    },
+    "flow": {
+      "travel": 0.038848495491802366,
+      "otherControlP90": 0.0,
+      "sampledVertices": 660
+    },
+    "slope": {
+      "travel": 0.042153349393260826,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2736
+    },
+    "cast.shadow": {
+      "travel": 0.06558545657408893,
+      "otherControlP90": 0.0,
+      "sampledVertices": 444
+    },
+    "channel.left.0": {
+      "travel": 0.25626778851021853,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1028
+    },
+    "channel.left.1": {
+      "travel": 0.22076728735753284,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1028
+    },
+    "channel.left.2": {
+      "travel": 0.1607293583940394,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1028
+    },
+    "channel.left.3": {
+      "travel": 0.1284237081718267,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1028
+    },
+    "channel.left.4": {
+      "travel": 0.06253626445411455,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1028
+    },
+    "channel.left.5": {
+      "travel": 0.04368356989257789,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1028
+    },
+    "channel.right.0": {
+      "travel": 0.25546343119278614,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1108
+    },
+    "channel.right.1": {
+      "travel": 0.22715904238604706,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1108
+    },
+    "channel.right.2": {
+      "travel": 0.17735310412369773,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1108
+    },
+    "channel.right.3": {
+      "travel": 0.13675677004784176,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1108
+    },
+    "channel.right.4": {
+      "travel": 0.07998806544137435,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1108
+    },
+    "channel.right.5": {
+      "travel": 0.04804081201851779,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1108
+    },
+    "toe.left.0": {
+      "travel": 0.06118619795845881,
+      "otherControlP90": 0.0,
+      "sampledVertices": 700
+    },
+    "toe.left.1": {
+      "travel": 0.04422184991994435,
+      "otherControlP90": 0.0,
+      "sampledVertices": 120
+    },
+    "toe.left.2": {
+      "travel": 0.04858056788573849,
+      "otherControlP90": 0.0,
+      "sampledVertices": 560
+    },
+    "toe.right.0": {
+      "travel": 0.05765986687008866,
+      "otherControlP90": 0.0,
+      "sampledVertices": 620
+    },
+    "toe.right.1": {
+      "travel": 0.04986931850354037,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "toe.right.2": {
+      "travel": 0.049323096524446615,
+      "otherControlP90": 0.0,
+      "sampledVertices": 620
+    }
+  },
+  "geometry": {
+    "cityVoidClearRays": 9,
+    "identicalGateTunnelClearRays": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "walkingChannels": 2,
+    "integratedTerrainCues": [
+      "flow",
+      "slope",
+      "cast shadow"
+    ]
+  }
+}

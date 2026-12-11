@@ -1,0 +1,111 @@
+{
+  "controls": {
+    "stratum.0": {
+      "travel": 0.023977200165235853,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28
+    },
+    "stratum.1": {
+      "travel": 0.02265124432245989,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28
+    },
+    "stratum.2": {
+      "travel": 0.021326489687663173,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28
+    },
+    "stratum.3": {
+      "travel": 0.02000323980070111,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28
+    },
+    "stratum.4": {
+      "travel": 0.018681897516201112,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28
+    },
+    "stratum.5": {
+      "travel": 0.0173628215693709,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28
+    },
+    "stratum.6": {
+      "travel": 0.016046618546171783,
+      "otherControlP90": 0.0,
+      "sampledVertices": 28
+    },
+    "index.0": {
+      "travel": 0.09979127364723989,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3766
+    },
+    "index.1": {
+      "travel": 0.12587839833837644,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3146
+    },
+    "index.2": {
+      "travel": 0.12617977789330856,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1866
+    },
+    "index.3": {
+      "travel": 0.11711074165500236,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1726
+    },
+    "index.4": {
+      "travel": 0.0849441071866038,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1586
+    },
+    "index.5": {
+      "travel": 0.055018885184352766,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1446
+    },
+    "index.7": {
+      "travel": 0.055264935578379144,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1126
+    },
+    "knees.near.0": {
+      "travel": 0.15223283081676078,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2673
+    },
+    "knees.near.1": {
+      "travel": 0.2252818933092114,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2673
+    },
+    "knees.near.2": {
+      "travel": 0.09523517332442383,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2673
+    },
+    "knees.far.0": {
+      "travel": 0.13094034970009333,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2351
+    },
+    "knees.far.1": {
+      "travel": 0.189437361917986,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2351
+    },
+    "knees.far.2": {
+      "travel": 0.09324408728729502,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2351
+    }
+  },
+  "geometry": {
+    "twoIndependentKneeChains": 2,
+    "taperingPhalanges": 11,
+    "nearestSeverableJoint": "index.0",
+    "pointToShadowClearRays": 6,
+    "westwardStratumTokens": 7
+  }
+}

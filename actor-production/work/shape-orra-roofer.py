@@ -36,15 +36,22 @@ parts={
 for name,(poly,amplitude,depth) in parts.items():
     maskim=Image.new('L',(640,960));ImageDraw.Draw(maskim).polygon([(x*2,y*2) for x,y in poly],fill=255)
     mask=(np.asarray(maskim)>0)&(light>6);mask=ndi.binary_fill_holes(ndi.binary_closing(mask,iterations=2))
+    if name.startswith('hand.'):
+        mask[503:,:]=False
     labels,_=ndi.label(mask);counts=np.bincount(labels.ravel());counts[0]=0;mask=labels==counts.argmax()
     Y,X=np.nonzero(mask);y0=max(0,Y.min()-4);y1=Y.max()+5;x0=max(0,X.min()-4);x1=X.max()+5
     m=mask[y0:y1,x0:x1];y,x=np.mgrid[y0:y1,x0:x1]/2
     dist=ndi.distance_transform_edt(m)/2;wmax=ndi.maximum_filter1d(dist,129,axis=1)
     ratio=np.divide(dist,np.maximum(wmax,.6))
     thick=amplitude*np.sqrt(np.maximum(0,2*ratio-ratio*ratio))*np.minimum(1,np.sqrt(wmax/8))
+    # Preserve the rounded ends of sleeves, skull and fingertips in profile.
+    limit=ndi.gaussian_filter(wmax,3.2)*1.18+.9
+    thick=np.minimum(thick,limit)
+    thick=ndi.gaussian_filter(thick,1.7)*m
     off=np.full(m.shape,float(depth));relief=ndi.gaussian_filter(light[y0:y1,x0:x1].astype(float),2)/255
     if name=='face':
-        off-=6*np.exp(-((x-175)/4)**2-((y-49)/8)**2)+2*np.exp(-((x-172)/9)**2-((y-60)/4)**2)
+        off-=3*np.exp(-((x-161)/7)**2-((y-53)/6)**2) + 2*np.exp(-((x-178)/5)**2-((y-52)/5)**2)
+        off-=7*np.exp(-((x-175)/4)**2-((y-49)/8)**2)+2*np.exp(-((x-172)/9)**2-((y-60)/4)**2)
     if name.startswith('lapel') or name.startswith('skirt') or name=='tabard':
         off+=4*np.cos((x-.14*y)/4.2)
     if name.startswith('arm.') or name.startswith('boot.'):off+=3*np.sin(y/17)

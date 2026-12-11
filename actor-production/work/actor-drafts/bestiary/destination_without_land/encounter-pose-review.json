@@ -1,0 +1,17 @@
+{
+  "sha256": "15c599b5a9a352c98dcb30ab23b42d27a9e0a5554ff5b1336be1689e893a0d2f",
+  "walkingChannels": [
+    {
+      "side": "left",
+      "toeLift": 31.73295721411705,
+      "otherFootPeak": 0.0
+    },
+    {
+      "side": "right",
+      "toeLift": 41.93148374557495,
+      "otherFootPeak": 2.6226043701171875e-05
+    }
+  ],
+  "bodyTravelWithAllGateMarkers": 25,
+  "relativeLandmarkDrift": 4.172325134277344e-05
+}

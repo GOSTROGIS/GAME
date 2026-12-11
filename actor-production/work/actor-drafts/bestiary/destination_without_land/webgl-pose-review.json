@@ -1,0 +1,13 @@
+{
+  "joint": "channel.left.3",
+  "bones": 26,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3473,
+  "movedVertices": 259,
+  "peakTravelInModelDiagonals": 0.034092620925645994,
+  "changedPixels": 7903,
+  "modelPixels": 51555,
+  "animationClips": 0,
+  "model": "destination-without-land-authored.glb",
+  "sha256": "15c599b5a9a352c98dcb30ab23b42d27a9e0a5554ff5b1336be1689e893a0d2f"
+}

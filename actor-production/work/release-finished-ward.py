@@ -12,10 +12,11 @@ python = sys.executable
 family = sys.argv[2] if len(sys.argv) > 2 else 'shuttered_ward'
 slugs = sys.argv[3:] or ['wax_nurse','night_physician']
 roster = json.loads((work/'GAME/assets/3d/actors/roster.json').read_text())
-members = {r['key'].split('/')[-1] for r in roster if r['family'] == family}
+category = 'cast' if family == 'cast' else 'bestiary'
+members = {r['key'].split('/')[-1] for r in roster if r['family'] == family or (category=='cast' and r['key'].startswith('cast/'))}
 assert slugs and set(slugs) <= members
 title = family.replace('_',' ').title()
-keys = ['bestiary/'+slug for slug in slugs]
+keys = [category+'/'+slug for slug in slugs]
 def run(args, cwd=work):
     subprocess.run(args, check=True, cwd=cwd)
 
@@ -26,10 +27,20 @@ for key in keys:
               for name in ['encounter-pose-review.json','webgl-pose-review.json','polish-source.json']]
     assert len(set(hashes)) == 1, (slug,hashes)
 
-run([python,work/'family-studio-sheet.py',family,*slugs])
-run([python,work/'release-actor-repairs.py',pages,f'Complete {title} encounter rigs and studio renders',*keys])
+if category == 'bestiary':
+    run([python,work/'family-studio-sheet.py',family,*slugs])
+message = f'Complete {title} encounter rigs and studio renders' if category == 'bestiary' else 'Refine ' + ', '.join(r['name'] for r in roster if r['key'] in keys) + ' with articulated portrait details'
+run([python,work/'release-actor-repairs.py',pages,message,*keys])
 sha = subprocess.check_output(['git','rev-parse','HEAD'],cwd=pages,text=True).strip()
-run([python,work/'check-four-public-families.py',pages,'--family',family])
+if category == 'bestiary':
+    run([python,work/'check-four-public-families.py',pages,'--family',family])
+else:
+    for key in keys:
+        url='https://gostrogis.github.io/GAME/characters/'+key+'/?verify='+sha
+        with urlopen(Request(url,headers={'User-Agent':'Hollow March gallery checks'}),timeout=30) as response:
+            html=response.read()
+        assert ('/models/front/'+key.replace('/','-')+'.webp').encode() in html
+    run([python,work/'review-bestiary-outlines.py','--cast'])
 for t in ['data','assets3d','raster-art-validator','concept-art-privacy']:
     run(['node','tests/'+t+'.mjs'],pages)
 run([python,work/'GAME/tools/gallery/checkpoint-actors.py',work])

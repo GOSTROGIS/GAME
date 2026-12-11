@@ -15,8 +15,8 @@
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
   },
   "outputs/actor-production-gallery.html": {
-   "bytes": 1620779,
-   "sha256": "c353fa9a716fb780f7908f4ed9be9106957d6c5aae91b596844d9fb34bb19fe7"
+   "bytes": 1619964,
+   "sha256": "0bbee68de57b739a84d0d14fd147b0a5803560a426b4c60be9f3f2be7f1d30fc"
   },
   "outputs/actor-reference-roster.csv": {
    "bytes": 35394,
@@ -27,8 +27,8 @@
    "sha256": "386789a616cdb4cfb16475e2c7d7ae23cf2f8268e0e50b45a1709144b949f9ef"
   },
   "outputs/actor-webgl-joint-checks.csv": {
-   "bytes": 29070,
-   "sha256": "91ad6b8dce8044ac2f80f701d7582de9d2255e6a1ecaa95effebe5bf8c20b8be"
+   "bytes": 29349,
+   "sha256": "7ff9d5dea1584e39a20111f5cf3e811d32a3ae27844c6d40e8df04fd8b921005"
   },
   "outputs/aisle-floater-pose.png": {
    "bytes": 129920,
@@ -155,8 +155,8 @@
    "sha256": "1d00edbe017f4832aeb2eb54ce8d4719d0c5924f494d877bfa4c2c75a74953ba"
   },
   "outputs/bestiary-outline-review.csv": {
-   "bytes": 23800,
-   "sha256": "cfafb74409d152b2574c56ae881f5f52ed571f68c42c6083e4bc73d0c11f7e27"
+   "bytes": 23799,
+   "sha256": "1394c4c2da5c8693c87f3f6761f319f56326835e5291dc86fb2e38ec125ed9ff"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -587,8 +587,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34630,
-   "sha256": "dbe97402c0ad335e23f89367595dae0d0e0c35189497a97ddccf6278692a19d3"
+   "bytes": 34633,
+   "sha256": "2bc4297cdae7ab96ab087011701c09b5a549b2b4c0b52b8a69a7d6af3024601c"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -946,6 +946,18 @@
    "bytes": 316565,
    "sha256": "978a52a080e8f7bdfd82009f995e4cd82cef195789304b813189d2fab5b66a66"
   },
+  "outputs/orra-rain-in-ribs-art-review.jpg": {
+   "bytes": 163142,
+   "sha256": "fd37f4ac3091d2813b4d2ab3878a71c547a0db2d840556853d0d9e7bab595fe2"
+  },
+  "outputs/orra-rain-in-ribs-pose.png": {
+   "bytes": 129382,
+   "sha256": "03a93a0f429f23a50f02019b363628bf1c074314aed855382295b62dc3484cbe"
+  },
+  "outputs/orra-rain-in-ribs-rebuild.jpg": {
+   "bytes": 57380,
+   "sha256": "a29448e4f644404069821dec6f665a09d76525ce78096bc66a77358dad06e18c"
+  },
   "outputs/ossuary-vermin-field-sheet.jpg": {
    "bytes": 288227,
    "sha256": "c36847074c733ea68723445a71aed0d55d22a88700221e9d833ea4a464e54f78"
@@ -991,8 +1003,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24144,
-   "sha256": "af8781995828b0423f526ccfb1055963e06ebbb3d3b5254f843f009b489f90ce"
+   "bytes": 24173,
+   "sha256": "260e53d20c3171e439ce72ab6a191c449a750fba692c62fce0b855527bfb5973"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1361,6 +1373,10 @@
   "outputs/wax-nurse-studio-review.jpg": {
    "bytes": 74899,
    "sha256": "9961671655c9f047fc6d989200d07d81daa1b04f372c0e6656c741f7f5cafb53"
+  },
+  "outputs/white-ague-field-sheet.jpg": {
+   "bytes": 138239,
+   "sha256": "879675760b0575f4e5324ca2b36994845f5eab8201584a0a1cb5d4ec0b950ce3"
   },
   "outputs/widow-in-the-glass-pose.png": {
    "bytes": 79762,
@@ -3630,29 +3646,41 @@
    "bytes": 210001,
    "sha256": "ede01ed4e8f69d63ffab92fedbfb0f4d149796ee87d82d2f0f81642778872c7c"
   },
+  "work/actor-drafts/bestiary/destination_without_land/anatomy-pose-review.json": {
+   "bytes": 3526,
+   "sha256": "1852e2a2b4054f5c2f6c9c2f2c45c09f54fda6035e9f2ac374e5ac3f4110db99"
+  },
+  "work/actor-drafts/bestiary/destination_without_land/destination-without-land-authored.glb": {
+   "bytes": 12665808,
+   "sha256": "15c599b5a9a352c98dcb30ab23b42d27a9e0a5554ff5b1336be1689e893a0d2f"
+  },
+  "work/actor-drafts/bestiary/destination_without_land/encounter-pose-review.json": {
+   "bytes": 429,
+   "sha256": "874ea453eed28e4d7966009a2873d027194c686b574af344db73bee7aae07a8d"
+  },
   "work/actor-drafts/bestiary/destination_without_land/individual-design-views/combat.png": {
-   "bytes": 279662,
-   "sha256": "0ddb0e75c97e89064983ac2c3dc220fa6cb0e397f1506d94583c70f4b6e6e8af"
+   "bytes": 264086,
+   "sha256": "4488b55c17d85946866bdcfbb1fe92656eb13b5e41a91c16fd2f1c48a25e74dd"
   },
   "work/actor-drafts/bestiary/destination_without_land/individual-design-views/front.png": {
-   "bytes": 272761,
-   "sha256": "eba7dcb34a24f7b77648cce52940376ffad9d617ad656327638151be5813c275"
+   "bytes": 261818,
+   "sha256": "ac5ca113216f801edb32a09eb9b370293bb5aca856ab63a461dff7b03b3c7aea"
   },
   "work/actor-drafts/bestiary/destination_without_land/individual-design-views/rear.png": {
-   "bytes": 263874,
-   "sha256": "4af56f172f981b0759dfb2b9657140c139bd667effe60c68bd72a55a3808d93c"
+   "bytes": 261830,
+   "sha256": "bb67fdb685a6fefdd32c99a3ad61418894b1b9bd502847cee647d0f4bc6d082b"
   },
   "work/actor-drafts/bestiary/destination_without_land/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "6ef543b52b9d7224936504d4fcfb90a9297417f9a98eb26e57830e6d4c0a8f86"
+   "bytes": 72,
+   "sha256": "adfe2fffa744830d827609c3ac79975bba80738502a8a39f6b0ab7fcbbbc1d6c"
   },
   "work/actor-drafts/bestiary/destination_without_land/individual-design-views/side.png": {
-   "bytes": 269942,
-   "sha256": "f3c674fe58acd812b29a85431f156457df053ab15672a536c293e920af79fe9d"
+   "bytes": 237144,
+   "sha256": "e1d9e6930ceaa5c0955f0dc814ca4f2c166a16a1d6d88fc83b53fbc07fc88dd1"
   },
   "work/actor-drafts/bestiary/destination_without_land/individual-design-views/studio-review.json": {
-   "bytes": 360,
-   "sha256": "820f257925c55476e8177af42ea78f67caf4e4af4d1798b5e0262c74e3062fc2"
+   "bytes": 385,
+   "sha256": "d801e183e1e643881339c78d716767c7fe957e15369a2dde6ba6193ad06021a8"
   },
   "work/actor-drafts/bestiary/destination_without_land/mask-draft.png": {
    "bytes": 1311145,
@@ -3665,6 +3693,10 @@
   "work/actor-drafts/bestiary/destination_without_land/textured.glb": {
    "bytes": 4604028,
    "sha256": "1aff60b23e72cd9a6531ca59b897ee7e29fdd8af1080cf42bb4d731acdfe6343"
+  },
+  "work/actor-drafts/bestiary/destination_without_land/webgl-pose-review.json": {
+   "bytes": 389,
+   "sha256": "ee17b16f9d888d376f1c48743109b306fa770e48791e9f577c0e25a161b72ea1"
   },
   "work/actor-drafts/bestiary/direction_eater/direction-eater-authored.glb": {
    "bytes": 5680120,
@@ -4098,29 +4130,41 @@
    "bytes": 367,
    "sha256": "e71f0c8e716b31fb46c1941543594a73aa9fdd918995e3373796ee8889b932c4"
   },
+  "work/actor-drafts/bestiary/eastmost_penitent/anatomy-pose-review.json": {
+   "bytes": 2769,
+   "sha256": "4a578679bfc313eed37bb7329f2bd30752297282bb892fac234af4c06524f7de"
+  },
+  "work/actor-drafts/bestiary/eastmost_penitent/eastmost-penitent-authored.glb": {
+   "bytes": 7493904,
+   "sha256": "37d1866e127efbc902161253f13b11f9208b29dfbebc8227606ea7aec91f66fe"
+  },
+  "work/actor-drafts/bestiary/eastmost_penitent/encounter-pose-review.json": {
+   "bytes": 225,
+   "sha256": "4ce8e0f01ea94172ce4974c7a5ac67a1cccb871106f4dc8aa3a6c968d81af8f1"
+  },
   "work/actor-drafts/bestiary/eastmost_penitent/individual-design-views/combat.png": {
-   "bytes": 233569,
-   "sha256": "a959a07bf4d17869303dbbd4dc2b609ecce9710e2af8d6e3dd9b95b4d8d71115"
+   "bytes": 227314,
+   "sha256": "a07a3f005365f8e3e02e83f39167a96f5d118c237f64ff6de9443ad9d603f2eb"
   },
   "work/actor-drafts/bestiary/eastmost_penitent/individual-design-views/front.png": {
-   "bytes": 223566,
-   "sha256": "5785612ba7ee3ff37b5592aa90651dc1615211f732f6ab0c8afe98c68f25337c"
+   "bytes": 224035,
+   "sha256": "342a84a3932328243634ad8aaf7e46dc9e784a29187b9c9a4eb3f36921166205"
   },
   "work/actor-drafts/bestiary/eastmost_penitent/individual-design-views/rear.png": {
-   "bytes": 214527,
-   "sha256": "3587f5c1a68601a46d9a4bb6aa89551b02a9ed8992a71fb16b387912fafb0e4f"
+   "bytes": 222313,
+   "sha256": "b23b03cbc2407d0b183fc0caa2cc62e30bdf0adfe207d71d6e8109c21918cf82"
   },
   "work/actor-drafts/bestiary/eastmost_penitent/individual-design-views/review-source.json": {
-   "bytes": 46,
-   "sha256": "967e33b6f8cb92b47cd71f3959338d82a81b7d291d12c1dcf9316b58a9dc7ea0"
+   "bytes": 64,
+   "sha256": "e6b52f332f8b2c28120992a120b667632f6e32781f37c9a9026b55b30a0d551f"
   },
   "work/actor-drafts/bestiary/eastmost_penitent/individual-design-views/side.png": {
-   "bytes": 261854,
-   "sha256": "4ae0338417a682771a4e8fc3538a4b6f5316033092a863b865ab6513b095f6a7"
+   "bytes": 253121,
+   "sha256": "15a137659ee6378cbe2a2e83300f7f993210833c61eaed517a7e8f6a74068b3c"
   },
   "work/actor-drafts/bestiary/eastmost_penitent/individual-design-views/studio-review.json": {
-   "bytes": 360,
-   "sha256": "2ee9bac640f5a6d90816ddf2ca280dbf9313bf695ae996d4f39b23df98e199f8"
+   "bytes": 378,
+   "sha256": "67bd525b8ce508a7d476c79d117da96713ff08261d706d002b353ef570457e89"
   },
   "work/actor-drafts/bestiary/eastmost_penitent/mask-draft.png": {
    "bytes": 939311,
@@ -4133,6 +4177,10 @@
   "work/actor-drafts/bestiary/eastmost_penitent/textured.glb": {
    "bytes": 2831904,
    "sha256": "040a86520473e2fd8c108e09833b7763123cc4508d090886606b2abfa10c2596"
+  },
+  "work/actor-drafts/bestiary/eastmost_penitent/webgl-pose-review.json": {
+   "bytes": 375,
+   "sha256": "40277b34c999896f96e9e17051537dcbd6f868051f096749571c2eaa8655ea59"
   },
   "work/actor-drafts/bestiary/eastward_witness/individual-design-views/combat.png": {
    "bytes": 288138,
@@ -21566,6 +21614,10 @@
    "bytes": 17386,
    "sha256": "fa25ce1626750571f7fda82faa0854221d115e79cbeb5b691f837163f6fb9e3d"
   },
+  "work/build-orra-roofer.py": {
+   "bytes": 4722,
+   "sha256": "88f05d52a5183bda81903bde048f1bd1295a0f4b9717a5fb3883b81b6de0e3eb"
+  },
   "work/build-ossuary-bones.py": {
    "bytes": 3523,
    "sha256": "f2ac2f8fbe459ff40f1a30be17599308b4190fe8430990ce629e16b0362d5f12"
@@ -21663,8 +21715,8 @@
    "sha256": "5da1a2587b03bbeb34861aece5f714312d6e1ee2ce4feb32599b51371c11d230"
   },
   "work/check-creature-studio.py": {
-   "bytes": 1614,
-   "sha256": "f7498d900e0f71b037e55fbfd1ee580052d7dd2d5d45b617459d90bf7ae3fb1d"
+   "bytes": 1690,
+   "sha256": "aec0250ed8bf9f2b3cdcce9d31e8d79f02f9bc9703be7d799509a83b304452b6"
   },
   "work/check-exact-relics.py": {
    "bytes": 1630,
@@ -21753,6 +21805,10 @@
   "work/compare-exported-motion.py": {
    "bytes": 2327,
    "sha256": "b73bdd56eb58ebda07b7298bb4fe70918f903ea1749addc0ad7abcd4af35ecdd"
+  },
+  "work/compare-orra-art.py": {
+   "bytes": 1242,
+   "sha256": "43d252d08eba86812dcc37c513b8240ed77e6d58485976e672887fd857cfda58"
   },
   "work/compare-polished-actors.py": {
    "bytes": 937,
@@ -21950,6 +22006,10 @@
    "bytes": 2609,
    "sha256": "d0d8ee73442def727030a09fb909a7fca1d57f6431bdbecc13e3fd52513e750f"
   },
+  "work/orra-reverse-tailoring.py": {
+   "bytes": 4811,
+   "sha256": "e79a822f202ae1838cb072933dadddba26ad5e8dae81611d805e0fb2865f3c95"
+  },
   "work/ossuary-heel-crab.py": {
    "bytes": 4261,
    "sha256": "bf997ff5d1e9d1f32c865bf0e8b291a68e2deb765fa6c752cdaaa6856bc65efa"
@@ -22075,8 +22135,8 @@
    "sha256": "e3be03a2a63dd9df40ebfb1cde1e1b3f3f6e29c494ddce993f47944e0412acbe"
   },
   "work/release-finished-ward.py": {
-   "bytes": 3024,
-   "sha256": "a9e5e133fe262e6030549a78cb5e44611a02d29c5fa287b80c46d48aea1f7f9d"
+   "bytes": 3757,
+   "sha256": "8d85122f70ae30311a1cdc4b094cac8fe44650f24e9e916ecc7ee10888c33172"
   },
   "work/render-actor-studio.py": {
    "bytes": 4699,
@@ -22137,6 +22197,10 @@
   "work/review-bestiary-outlines.py": {
    "bytes": 3847,
    "sha256": "7e4e353d5adcbd0cffb1cedefa1fd87e52f0ff13f0ca83b97ab01010082040c8"
+  },
+  "work/review-orra-crop.py": {
+   "bytes": 775,
+   "sha256": "753ad52b5d978a8caa9376714b4c72759459072f7b47cfb421a320e90766646d"
   },
   "work/review-studio-batch.py": {
    "bytes": 1162,
@@ -22257,6 +22321,10 @@
   "work/run-note.ps1": {
    "bytes": 909,
    "sha256": "1ed6941c8e6a4290b260a1be55fb79543aa6f9e6e6a7b5608cb1335cee2b8a89"
+  },
+  "work/run-orra-roofer.ps1": {
+   "bytes": 958,
+   "sha256": "3b641989e11bf276168b12d358d4aa8f5140c3eeabd2bf1d78258d54f658df97"
   },
   "work/run-ossuary-frames.ps1": {
    "bytes": 884,
@@ -22387,8 +22455,8 @@
    "sha256": "fe688d58436635898159e0189eb75e4c78b13d9b7945c5e116fa6d0ab587ea45"
   },
   "work/shape-orra-roofer.py": {
-   "bytes": 4892,
-   "sha256": "8ec3641b2d939559c553f4bbb01b925db1afeae5467a25161890964a530bfece"
+   "bytes": 5310,
+   "sha256": "5501b40d5b4b6d9d00d74fc86d79a9cd204984794e5dfc88c4015ea51ba489b5"
   },
   "work/shape-ossuary-bones.py": {
    "bytes": 2833,
@@ -22461,6 +22529,10 @@
   "work/test-nima-screen.py": {
    "bytes": 1460,
    "sha256": "4967022a40c9ab099af974f2a10073cc259875d157d27c2a2fe13ce6229fa2f7"
+  },
+  "work/test-orra-roofer.py": {
+   "bytes": 2003,
+   "sha256": "ec39376b11d4c0a1b30d0b8d0dcd9ea5b010873c0a0e482bad9905d076cfe25c"
   },
   "work/test-ossuary-encounters.py": {
    "bytes": 3031,
