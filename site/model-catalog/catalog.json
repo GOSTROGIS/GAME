@@ -1,5 +1,5 @@
 {
-  "revision": "8b7d377124f22610ab6595fa24594ca120a3972d",
+  "revision": "14d34f468406169e012288f57a959912328afeeb",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1773,25 +1773,25 @@
       }
     },
     "bestiary/glasswood_hart": {
-      "model": "work/actor-drafts/bestiary/glasswood_hart/textured.glb",
-      "sha256": "09b05c9ded46a254726bc05916bb849600d2849fd70fab2338dccab2c11db6d5",
-      "bytes": 3575064,
+      "model": "work/actor-drafts/bestiary/glasswood_hart/glasswood-hart-authored.glb",
+      "sha256": "169b323563f81faeee42347e1cb5c849dd3a15fb01c03b6d574a7d0fc637d50f",
+      "bytes": 6339280,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796956828,
+        "commit": "14d34f468406169e012288f57a959912328afeeb"
       }
     },
     "bestiary/razorwing_moth": {
-      "model": "work/actor-drafts/bestiary/razorwing_moth/textured.glb",
-      "sha256": "bd803f5fa5cb28e68e281abf09e3d148a5f1f48db003fddd30d3f31bf55449c0",
-      "bytes": 3966636,
+      "model": "work/actor-drafts/bestiary/razorwing_moth/razorwing-moth-authored.glb",
+      "sha256": "52c7c654b164cbb007d0a6a837d9b4a427959be71d82bbc4cc4e53413ecb2379",
+      "bytes": 7623604,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796956828,
+        "commit": "14d34f468406169e012288f57a959912328afeeb"
       }
     },
     "bestiary/sapmirror_lynx": {
