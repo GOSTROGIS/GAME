@@ -1,0 +1,13 @@
+{
+  "joint": "jet",
+  "bones": 22,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3858,
+  "movedVertices": 292,
+  "peakTravelInModelDiagonals": 0.021144868847690283,
+  "changedPixels": 5065,
+  "modelPixels": 74837,
+  "animationClips": 0,
+  "model": "hollow-smelter-authored.glb",
+  "sha256": "d4c8d34c73fe3a799c2d2e0e19601d13a40d71c632bef8b6286194f4fa1010d1"
+}

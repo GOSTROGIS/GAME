@@ -1,0 +1,42 @@
+{
+  "lower": {
+    "travel": 0.08901943666334072,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3504
+  },
+  "belly": {
+    "travel": 0.11449994522182089,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4144
+  },
+  "crest": {
+    "travel": 0.058222232380692074,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3888
+  },
+  "tip": {
+    "travel": 0.050100172554691534,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2448
+  },
+  "chain": {
+    "travel": 0.03791475164060502,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 972
+  },
+  "plummet": {
+    "travel": 0.024747094984465482,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 60
+  },
+  "exhaust": {
+    "travel": 0.04807240572075895,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1085
+  },
+  "whistle": {
+    "travel": 0.06126201835690831,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1085
+  }
+}

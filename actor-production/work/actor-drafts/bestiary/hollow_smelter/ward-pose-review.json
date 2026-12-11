@@ -1,0 +1,107 @@
+{
+  "body": {
+    "travel": 0.09515354689079172,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6396
+  },
+  "hood": {
+    "travel": 0.07969801853536153,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6372
+  },
+  "draft": {
+    "travel": 0.0809150310892677,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1914
+  },
+  "jet": {
+    "travel": 0.10031673660602623,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1584
+  },
+  "outlet": {
+    "travel": 0.037770683613693366,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3204
+  },
+  "shoulder.L": {
+    "travel": 0.026854978805299464,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4716
+  },
+  "cuff.L": {
+    "travel": 0.0685955766813749,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2196
+  },
+  "fringe.L": {
+    "travel": 0.02870927050789362,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 532
+  },
+  "shoulder.R": {
+    "travel": 0.025130959512046882,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4716
+  },
+  "cuff.R": {
+    "travel": 0.06025462996197592,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2196
+  },
+  "fringe.R": {
+    "travel": 0.028900523971265517,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 532
+  },
+  "thigh.L": {
+    "travel": 0.07460672904206839,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2352
+  },
+  "shin.L": {
+    "travel": 0.07313689212100616,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3432
+  },
+  "foot.L": {
+    "travel": 0.030270306142050816,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 816
+  },
+  "thigh.R": {
+    "travel": 0.07242017244553471,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2352
+  },
+  "shin.R": {
+    "travel": 0.06010690994900586,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3144
+  },
+  "foot.R": {
+    "travel": 0.0336745000833789,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 816
+  },
+  "side.L": {
+    "travel": 0.12950330437671903,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1586
+  },
+  "side.R": {
+    "travel": 0.12514350274041464,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1586
+  },
+  "apron.L": {
+    "travel": 0.11359753920489832,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1036
+  },
+  "apron.R": {
+    "travel": 0.10641862272561947,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1036
+  }
+}

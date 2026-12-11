@@ -1,0 +1,183 @@
+{
+  "sha256": "060dbadfb745a6ca54ed9000190818148560be108f391b8bd9ba158583ce2a2d",
+  "geometry": {
+    "hollowCoats": 2304,
+    "racks": 48,
+    "majorVents": 3,
+    "meterStages": 3,
+    "walkingPiles": 5,
+    "hallCompressedHeightRatio": 0.8200499922228637,
+    "footDrift": 0.0
+  },
+  "articulation": {
+    "breathing.house": {
+      "travel": 0.2470214950503484,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8288
+    },
+    "pile.0.0": {
+      "travel": 0.05159871429573773,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.0.1": {
+      "travel": 0.05464205169665005,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.1.0": {
+      "travel": 0.05148749347720065,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.1.1": {
+      "travel": 0.06407881367142383,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.2.0": {
+      "travel": 0.0606861528307075,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.2.1": {
+      "travel": 0.05918026984380053,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.3.0": {
+      "travel": 0.05676158714626784,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.3.1": {
+      "travel": 0.055176480207717614,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.4.0": {
+      "travel": 0.050409787159531566,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "pile.4.1": {
+      "travel": 0.060529347490856346,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "vent.0": {
+      "travel": 0.06125853016526277,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1696
+    },
+    "vent.1": {
+      "travel": 0.06752309612731403,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1696
+    },
+    "vent.2": {
+      "travel": 0.06085906862349301,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1696
+    },
+    "meter.0": {
+      "travel": 0.027133872603001354,
+      "otherControlP90": 0.0,
+      "sampledVertices": 20
+    },
+    "meter.1": {
+      "travel": 0.02629619480508682,
+      "otherControlP90": 0.0,
+      "sampledVertices": 20
+    },
+    "meter.2": {
+      "travel": 0.025470068510436865,
+      "otherControlP90": 0.0,
+      "sampledVertices": 20
+    },
+    "coat.0.0.2": {
+      "travel": 0.030638638701647028,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3072
+    },
+    "coat.1.0.2": {
+      "travel": 0.026369493988993593,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3072
+    },
+    "coat.2.0.2": {
+      "travel": 0.031025180595342407,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3072
+    },
+    "coat.3.0.2": {
+      "travel": 0.028603287875479447,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3072
+    }
+  },
+  "threeIndependentDamperPoses": {
+    "vent.0": [
+      0.2578415837352529,
+      0.0
+    ],
+    "vent.1": [
+      0.29420330034872577,
+      0.0
+    ],
+    "vent.2": [
+      0.25337787088061503,
+      0.0
+    ]
+  },
+  "verifiedRackVertexCounts": {
+    "coat.2.1.5": 3072,
+    "coat.0.1.5": 3072,
+    "coat.2.0.0": 3072,
+    "coat.2.0.2": 3072,
+    "coat.0.0.4": 3072,
+    "coat.1.0.0": 3072,
+    "coat.2.0.5": 3072,
+    "coat.3.0.4": 3072,
+    "coat.1.1.4": 3072,
+    "coat.3.1.0": 3072,
+    "coat.0.0.3": 3072,
+    "coat.1.1.0": 3072,
+    "coat.2.1.3": 3072,
+    "coat.1.0.1": 3072,
+    "coat.0.1.4": 3072,
+    "coat.0.1.3": 3072,
+    "coat.2.0.3": 3072,
+    "coat.3.0.1": 3072,
+    "coat.1.0.5": 3072,
+    "coat.2.0.4": 3072,
+    "coat.3.0.2": 3072,
+    "coat.1.1.3": 3072,
+    "coat.1.1.1": 3072,
+    "coat.3.1.3": 3072,
+    "coat.2.1.1": 3072,
+    "coat.2.0.1": 3072,
+    "coat.1.1.5": 3072,
+    "coat.2.1.4": 3072,
+    "coat.0.0.1": 3072,
+    "coat.1.0.3": 3072,
+    "coat.0.0.2": 3072,
+    "coat.1.0.4": 3072,
+    "coat.0.1.0": 3072,
+    "coat.3.0.3": 3072,
+    "coat.1.0.2": 3072,
+    "coat.2.1.0": 3072,
+    "coat.0.1.1": 3072,
+    "coat.3.1.4": 3072,
+    "coat.3.1.2": 3072,
+    "coat.0.0.5": 3072,
+    "coat.3.1.1": 3072,
+    "coat.2.1.2": 3072,
+    "coat.0.1.2": 3072,
+    "coat.3.0.5": 3072,
+    "coat.3.0.0": 3072,
+    "coat.3.1.5": 3072,
+    "coat.1.1.2": 3072,
+    "coat.0.0.0": 3072
+  }
+}

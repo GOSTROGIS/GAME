@@ -1,0 +1,37 @@
+{
+  "independentlyReversedEnamelIndicators": [
+    {
+      "reed": "reed.0",
+      "flipCosine": -0.9999999999741229,
+      "otherGeometryMotion": 0.0
+    },
+    {
+      "reed": "reed.1",
+      "flipCosine": -0.9999999951116672,
+      "otherGeometryMotion": 0.0
+    },
+    {
+      "reed": "reed.2",
+      "flipCosine": -0.9999999951580216,
+      "otherGeometryMotion": 7.450580596923828e-09
+    },
+    {
+      "reed": "reed.3",
+      "flipCosine": -0.9999999999832266,
+      "otherGeometryMotion": 7.450580596923828e-09
+    },
+    {
+      "reed": "reed.4",
+      "flipCosine": -0.9999999991965682,
+      "otherGeometryMotion": 7.450580596923828e-09
+    },
+    {
+      "reed": "reed.5",
+      "flipCosine": -0.9999999983178629,
+      "otherGeometryMotion": 2.3853496601554932e-08
+    }
+  ],
+  "stepTravel": 0.30210755334664496,
+  "plantedSideTravel": 0.0,
+  "sha256": "ce3c9e3ebc7f66437d557430e57ad821e7e2b65012a193aacf8f97698b38be33"
+}

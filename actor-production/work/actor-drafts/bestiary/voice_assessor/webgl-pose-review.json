@@ -1,0 +1,13 @@
+{
+  "joint": "reed.1",
+  "bones": 38,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2754,
+  "movedVertices": 30,
+  "peakTravelInModelDiagonals": 0.001998162456957794,
+  "changedPixels": 19,
+  "modelPixels": 63008,
+  "animationClips": 0,
+  "model": "voice-assessor-authored.glb",
+  "sha256": "ce3c9e3ebc7f66437d557430e57ad821e7e2b65012a193aacf8f97698b38be33"
+}

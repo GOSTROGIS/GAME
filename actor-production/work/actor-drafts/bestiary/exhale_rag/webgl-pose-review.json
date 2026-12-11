@@ -1,0 +1,13 @@
+{
+  "joint": "belly",
+  "bones": 9,
+  "skinnedMeshes": 8,
+  "sampledVertices": 4283,
+  "movedVertices": 1843,
+  "peakTravelInModelDiagonals": 0.1385507931604336,
+  "changedPixels": 44013,
+  "modelPixels": 62064,
+  "animationClips": 0,
+  "model": "exhale-rag-authored.glb",
+  "sha256": "1bd0c25902fda05a76af9f45b33f0b41a170f534f4f981d530c9a803418a14ba"
+}

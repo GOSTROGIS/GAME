@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "fddbb47aba77ac9fd073e481d74afd909009664aeb04f3c850e3bb0458ddf102",
+  "model": "voice-assessor-authored.glb",
+  "sha256": "ce3c9e3ebc7f66437d557430e57ad821e7e2b65012a193aacf8f97698b38be33",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

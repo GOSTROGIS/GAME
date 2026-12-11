@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "fa36626ae51535d29b3769e6e25338643fc283f4d4721a9fa8cbb2e5d36e53fb",
+  "model": "lung-tax-office-authored.glb",
+  "sha256": "060dbadfb745a6ca54ed9000190818148560be108f391b8bd9ba158583ce2a2d",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

@@ -1,0 +1,13 @@
+{
+  "joint": "orbit.1",
+  "bones": 30,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3631,
+  "movedVertices": 153,
+  "peakTravelInModelDiagonals": 0.02077127932252502,
+  "changedPixels": 5653,
+  "modelPixels": 80093,
+  "animationClips": 0,
+  "model": "ninth-breath-collector-authored.glb",
+  "sha256": "7efc0f01fbdcf65457bbd0b849c4948ec0b3d84fb6495e896b22f04967fa0eb4"
+}

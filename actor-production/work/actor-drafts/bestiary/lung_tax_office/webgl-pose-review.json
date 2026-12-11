@@ -1,0 +1,13 @@
+{
+  "joint": "vent.0",
+  "bones": 66,
+  "skinnedMeshes": 8,
+  "sampledVertices": 3057,
+  "movedVertices": 227,
+  "peakTravelInModelDiagonals": 0.013732723447782239,
+  "changedPixels": 969,
+  "modelPixels": 84617,
+  "animationClips": 0,
+  "model": "lung-tax-office-authored.glb",
+  "sha256": "060dbadfb745a6ca54ed9000190818148560be108f391b8bd9ba158583ce2a2d"
+}

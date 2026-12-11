@@ -1,0 +1,113 @@
+{
+  "sha256": "7efc0f01fbdcf65457bbd0b849c4948ec0b3d84fb6495e896b22f04967fa0eb4",
+  "geometry": {
+    "maskCount": 9,
+    "orbitControls": 9,
+    "cueControls": 9,
+    "bellowsCompressedHeightRatio": 0.6299999546629688,
+    "maskDrift": 2.4856369670647795e-07,
+    "openMaskCenterRays": 8
+  },
+  "articulation": {
+    "orbit.1": {
+      "travel": 0.15511452172219845,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3005
+    },
+    "orbit.2": {
+      "travel": 0.15795480073050164,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2525
+    },
+    "orbit.3": {
+      "travel": 0.14482639181078005,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2525
+    },
+    "orbit.4": {
+      "travel": 0.13604362606050455,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2525
+    },
+    "orbit.5": {
+      "travel": 0.18405188441475548,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3053
+    },
+    "orbit.6": {
+      "travel": 0.1717888987042811,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2525
+    },
+    "orbit.7": {
+      "travel": 0.13986247637514213,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2525
+    },
+    "orbit.8": {
+      "travel": 0.14283848211030664,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2525
+    },
+    "orbit.9": {
+      "travel": 0.15542243523901228,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2525
+    },
+    "ember.1": {
+      "travel": 0.02542174119819276,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "ember.2": {
+      "travel": 0.016027837105151623,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "ember.3": {
+      "travel": 0.016027979900524254,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "ember.4": {
+      "travel": 0.016027945510861688,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "ember.5": {
+      "travel": 0.016027903549529637,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "ember.6": {
+      "travel": 0.016027887327910776,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "ember.7": {
+      "travel": 0.0160278849081818,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "ember.8": {
+      "travel": 0.016027927867029088,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "ember.9": {
+      "travel": 0.016027898604497687,
+      "otherControlP90": 0.0,
+      "sampledVertices": 100
+    },
+    "bellows": {
+      "travel": 0.08165653762842907,
+      "otherControlP90": 0.0,
+      "sampledVertices": 70410
+    },
+    "tassels": {
+      "travel": 0.07643009804881677,
+      "otherControlP90": 0.0,
+      "sampledVertices": 189
+    }
+  }
+}
