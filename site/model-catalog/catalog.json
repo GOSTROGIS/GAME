@@ -1,5 +1,5 @@
 {
-  "revision": "e27b836261cd92ff5ded68d6d354aaec200c3d0c",
+  "revision": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1971,14 +1971,14 @@
       }
     },
     "bestiary/ribcage_screecher": {
-      "model": "work/actor-drafts/bestiary/ribcage_screecher/textured.glb",
-      "sha256": "6ee61e30fc7cc44120ff781fb5c5939e7101b584ff481596503b9732c8accf26",
-      "bytes": 5093944,
+      "model": "work/actor-drafts/bestiary/ribcage_screecher/ribcage-screecher-authored.glb",
+      "sha256": "5f939a106b03ea4177147629d1288638daf9635cc644be66b3a34a63afb37f68",
+      "bytes": 6652472,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796958114,
+        "commit": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb"
       }
     },
     "bestiary/borrowed_spine": {
@@ -1993,14 +1993,14 @@
       }
     },
     "bestiary/reliquary_millipede": {
-      "model": "work/actor-drafts/bestiary/reliquary_millipede/textured.glb",
-      "sha256": "7e2fa50d45136970a3e7a0c32e31820b873c417caf4581a5bafd262b890f0be5",
-      "bytes": 3620104,
+      "model": "work/actor-drafts/bestiary/reliquary_millipede/reliquary-millipede-authored.glb",
+      "sha256": "b712ca1ac7586a61f68b101a4605fab6dbdd8620dcb273e44205d3a2d5cb0a46",
+      "bytes": 16459960,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796958114,
+        "commit": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb"
       }
     },
     "bestiary/crypt_assembler": {
@@ -2026,14 +2026,14 @@
       }
     },
     "bestiary/ropewalker": {
-      "model": "work/actor-drafts/bestiary/ropewalker/textured.glb",
-      "sha256": "5c7551b03238b6f0395066cdebca72f23d1c32afbc8d5a0cdc276a0216e44307",
-      "bytes": 2376564,
+      "model": "work/actor-drafts/bestiary/ropewalker/ropewalker-authored.glb",
+      "sha256": "c4f14ebbbb4af3229639ff7e83e1a3a62b4d22aa0874d0f09410aa86f03b2bf4",
+      "bytes": 3054768,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796958114,
+        "commit": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb"
       }
     },
     "bestiary/clapper_squire": {
@@ -2081,14 +2081,14 @@
       }
     },
     "bestiary/bell_without_tower": {
-      "model": "work/actor-drafts/bestiary/bell_without_tower/textured.glb",
-      "sha256": "a8d6a8c065baf62925b0e661474e7a471da8c69904a6422d58e6ce8e18f1c5e2",
-      "bytes": 4237668,
+      "model": "work/actor-drafts/bestiary/bell_without_tower/bell-without-tower-authored.glb",
+      "sha256": "c398bbe7838e200af68fd56aa653ea4ee1bcf7a1f0946255821907beecf9e0e5",
+      "bytes": 6711284,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796958114,
+        "commit": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb"
       }
     },
     "bestiary/salt_veil_strider": {
