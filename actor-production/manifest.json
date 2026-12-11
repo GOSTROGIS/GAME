@@ -136,7 +136,7 @@
   },
   "outputs/bestiary-outline-review.csv": {
    "bytes": 23798,
-   "sha256": "9693f5c70b903bf120cbc292d6491d55c76ffee81a14f349790aa6b10b476ab9"
+   "sha256": "559f3e7ecf46dd849ba691fb4a5924259c70007c0139fd83663a448b5e94e5c2"
   },
   "outputs/bog-charm-tender-pose.png": {
    "bytes": 76767,
@@ -723,8 +723,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 23545,
-   "sha256": "ce8046567bae8372b7f53372ca89951b5bb87e2f85d0c7551a3e2e2d89ce24ed"
+   "bytes": 23575,
+   "sha256": "cd0fff4a9ed9d095113a4b9e6da942072fb02b709c588aea7c96093751ad7b25"
   },
   "outputs/quarantine-bosun-rebuild.jpg": {
    "bytes": 84072,
@@ -21005,6 +21005,46 @@
   "work/rig-warden.py": {
    "bytes": 6880,
    "sha256": "7b8c74e213a0390c9b01d7ab07a084c49724ca8129ee3cec5e7abe4061922f77"
+  },
+  "work/run-bosun.ps1": {
+   "bytes": 924,
+   "sha256": "18a21dff79411eb42e001e08fe2befca442780665800e9335977903c1ca83a50"
+  },
+  "work/run-charnel.ps1": {
+   "bytes": 868,
+   "sha256": "fe41abd1a7f8be23a90fdd8df606b9de3f85066ad7c9cf8de4acd261fc0897cf"
+  },
+  "work/run-fleet.ps1": {
+   "bytes": 924,
+   "sha256": "478bde8c78e9bbfc8a668ab9cb99568e1e502600c6ddf8078872cb30a6f5256d"
+  },
+  "work/run-glasswood.ps1": {
+   "bytes": 875,
+   "sha256": "b7bf0349064163aa5cf2c5ab8656b668f21dc9654445d4ed18f303d54972e518"
+  },
+  "work/run-gutter.ps1": {
+   "bytes": 910,
+   "sha256": "ecf6866ccb8f8074b9b1a900cc7014c690837a401930e96e41850c5e195d98ff"
+  },
+  "work/run-keth.ps1": {
+   "bytes": 869,
+   "sha256": "72f1f89d9aa5d62168f4d3161a040ca5573c96fa17f4af6bec6ca01cc4c38b4f"
+  },
+  "work/run-king.ps1": {
+   "bytes": 869,
+   "sha256": "204530c52144af9fbe5f7dc77efde1ce7cb31e58957436494f739cc534db57c9"
+  },
+  "work/run-note.ps1": {
+   "bytes": 909,
+   "sha256": "1ed6941c8e6a4290b260a1be55fb79543aa6f9e6e6a7b5608cb1335cee2b8a89"
+  },
+  "work/run-synod.ps1": {
+   "bytes": 868,
+   "sha256": "4aad2af6483efcdb8f85244b785434e8145d749c2bdd5c04df85a7e43f498c6d"
+  },
+  "work/run-widow.ps1": {
+   "bytes": 914,
+   "sha256": "c2093790a02887526bbe5b46d50cc9e4641430df4be868da7324dcc6754fbb08"
   },
   "work/shape-bosun.py": {
    "bytes": 3354,

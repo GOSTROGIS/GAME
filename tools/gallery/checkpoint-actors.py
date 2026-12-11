@@ -41,7 +41,7 @@ for src in sorted((work/'actor-drafts').rglob('*')):
     if src.stem in {'partial','baking','texture-in-progress'}:continue
     save(src,Path('work')/src.relative_to(work))
 for src in sorted(work.glob('*')):
-    if src.is_file() and (src.suffix=='.py' or src.name.startswith('bell-warden-') and src.suffix in {'.glb','.png'} or src.name=='triposr-config.yaml'):
+    if src.is_file() and (src.suffix=='.py' or src.match('run-*.ps1') or src.name.startswith('bell-warden-') and src.suffix in {'.glb','.png'} or src.name=='triposr-config.yaml'):
         save(src,Path('work')/src.name)
 for src in sorted((work/'triposr-cpu').rglob('*')):
     if src.is_file() and (src.suffix in {'.py','.txt','.json'} or src.name=='LICENSE'):
