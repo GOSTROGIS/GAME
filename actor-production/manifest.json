@@ -159,8 +159,8 @@
    "sha256": "51f67bc36f3c9ddbd2ece8c909d1cb1fbb48c82f79014f9fd4091c09f02106fb"
   },
   "outputs/bestiary-production-status.csv": {
-   "bytes": 39038,
-   "sha256": "eca5c8c301308191b0be898646ecbbd6e759c33535bad1eed4cef4642172a360"
+   "bytes": 38968,
+   "sha256": "d084e88c7e04ef0e706fb3091e20b4dae8773f64475f4ed14b2a8f7028425cc6"
   },
   "outputs/black-sluice-field-sheet.jpg": {
    "bytes": 169951,
@@ -671,8 +671,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34664,
-   "sha256": "ff6d559e2266613b020300cad0c2e6e1d1f9213adbb220e8ccc6b18525a34529"
+   "bytes": 34678,
+   "sha256": "a5ed6511db89428d5a7ba6fdaecca75646a9b84897c2509f0d506ba8f3cf2c09"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -1219,8 +1219,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24494,
-   "sha256": "b8481ed6f6a91a2b719cde520f3c5334a4e9a74630ef2793aa7cc3f1064a14b4"
+   "bytes": 24599,
+   "sha256": "897d0b3eac9148f390db5911db26215ae04b62ee273537956e511c606bb4f32b"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -1521,6 +1521,14 @@
   "outputs/tally-corpse-rig.glb": {
    "bytes": 5104108,
    "sha256": "2207644e2de5fa932be3fa5060f0e81a1da8301be7f46f5ebfc36ad12711ee3b"
+  },
+  "outputs/teth-varo-pose.png": {
+   "bytes": 121463,
+   "sha256": "b0c074f7139f3bc8163017b8d4c57664c124d8e35f757df11b07754cf9a8cd41"
+  },
+  "outputs/teth-varo-rebuild.jpg": {
+   "bytes": 58802,
+   "sha256": "4f5a68a87ad72ac690bfeecfefb0a1c7c796707eaf9ef174a980d1403d105949"
   },
   "outputs/thorn-poacher-bow-comparison.jpg": {
    "bytes": 62776,
@@ -22263,8 +22271,8 @@
    "sha256": "7c8d19fee41b6b154f6d1acefedac349455e98c140a65e8bdb2d430cad53edf4"
   },
   "work/build-breath-garments.py": {
-   "bytes": 6078,
-   "sha256": "b085271ddfb1d8c6c253fb16588797556566703ed15e17f79471d86ca4a26725"
+   "bytes": 6301,
+   "sha256": "d471fe3d0f248c0f1742d2169bca78a6e90c9e87b1892d46731dc491e0956ff5"
   },
   "work/build-breath.py": {
    "bytes": 2513,
@@ -22353,6 +22361,10 @@
   "work/build-ilar-rook.py": {
    "bytes": 8848,
    "sha256": "0d173d87b5a0c3422a529e4e305ab33705381b8f7a9d8463f011b29cbbc88cc1"
+  },
+  "work/build-ilyen-delegate.py": {
+   "bytes": 8557,
+   "sha256": "09bdf068b6f5bcc22f464bdff7abd5e848d945fdc947a6e8458126acd6064400"
   },
   "work/build-keeper.py": {
    "bytes": 8785,
@@ -22743,8 +22755,8 @@
    "sha256": "2dc094b73bdf33cd1c5d00dcc87e07c16b9082ea9a95b143b19b985b585877bf"
   },
   "work/fit-ilyen-likeness.py": {
-   "bytes": 1794,
-   "sha256": "31a831052f64c8772d4d5190c9aac2af4c15d84134ed2e25063ea046c5599754"
+   "bytes": 3808,
+   "sha256": "a8c9af3687047311adfd84db88932ae4e9f57e066bbb6271b4546b22f4c4577f"
   },
   "work/fog_loaner-rushes.py": {
    "bytes": 5601,
@@ -23199,8 +23211,8 @@
    "sha256": "18a21dff79411eb42e001e08fe2befca442780665800e9335977903c1ca83a50"
   },
   "work/run-breath-garment.ps1": {
-   "bytes": 887,
-   "sha256": "4d03e503d50ba3969b60e70da4ad58ed86905bb4e0bd9ad162d5804231992a49"
+   "bytes": 926,
+   "sha256": "d9bf5316f2613005f3d4e8dabab5534f97c149f5ec686ade3033b3cfb524ea70"
   },
   "work/run-breath.ps1": {
    "bytes": 878,
@@ -23542,6 +23554,10 @@
    "bytes": 2044,
    "sha256": "f42825d880e01f45f143a74db48c88014c729f5dfa2600d8b0b179cec59a9a74"
   },
+  "work/test-teth-keeper.py": {
+   "bytes": 3200,
+   "sha256": "c2f37f49769e14a5d9fa5a5f91970223753e099a557f54ac8991716c2a1c3d0e"
+  },
   "work/test-vesper-route.py": {
    "bytes": 1676,
    "sha256": "26213da435d3a36e89e6dfc4cd85b50335423355240f82fbc4eca7a4d32268dd"
@@ -23561,6 +23577,10 @@
   "work/test-widow-mirror-exchange.py": {
    "bytes": 2345,
    "sha256": "13bfbea3504e13019814cf910e7b9792f3ec108437b545f898863e2c7545f9d9"
+  },
+  "work/teth-legate.py": {
+   "bytes": 12401,
+   "sha256": "cd6960746a00ac20c1805cee4768dbd9edc12ce02987c9573e0f6c62785b069b"
   },
   "work/texture-drawerling.py": {
    "bytes": 1131,

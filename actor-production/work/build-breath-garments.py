@@ -4,7 +4,7 @@ import math,sys,json,runpy,bpy,numpy as np
 from mathutils import Vector
 w=Path(__file__).resolve().parent;slug=sys.argv[sys.argv.index('--')+1]
 b=runpy.run_path(str(w/'ward-prop-base.py'))['Ward'](w,slug)
-r=next(v for v in json.loads((w/'GAME/assets/3d/actors/roster.json').read_text()) if v['key']=='bestiary/'+slug)
+r=next(v for v in json.loads((w/'GAME/assets/3d/actors/roster.json').read_text()) if v['key']==('cast/' if slug=='teth_varo' else 'bestiary/')+slug)
 im=bpy.data.images.load(str(w/'GAME'/r['concept']));im.pack()
 def mapped(name,rough,metal):
     m=b.mat(name,(.14,.12,.09),metal,rough);nodes=m.node_tree.nodes
@@ -88,7 +88,10 @@ def blend(a,c,t):
 def ember(n,path,m,k,width=1):
     pts=[spline(path,t) for t in np.linspace(0,1,35)]
     tube(n,pts,[max(.08,width*math.sin(math.pi*(i+.5)/35)**.68) for i in range(35)],m,k,7)
-if r['family']=='reed_coven' and (w/(slug+'-rushes.py')).is_file():
+if slug=='teth_varo':
+    exec(compile((w/'convoy-model-parts.py').read_text(),'Solid fittings','exec'))
+    exec(compile((w/'teth-legate.py').read_text(),'Teth Varo portrait','exec'))
+elif r['family']=='reed_coven' and (w/(slug+'-rushes.py')).is_file():
     exec(compile((w/'convoy-model-parts.py').read_text(),'Mesh primitives','exec'))
     exec(compile((w/'basket-work.py').read_text(),'Basket construction','exec'))
     exec(compile((w/(slug+'-rushes.py')).read_text(),'Reed Coven anatomy','exec'))

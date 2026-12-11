@@ -1,4 +1,4 @@
-param([string]$Actor,[string]$Joint)
+param([string]$Actor,[string]$Joint,[string]$Category="bestiary")
 $bl=(Get-ChildItem work/portable-blender/*/blender.exe).FullName
 $dir="work/polished-renders/$Actor";$file=$Actor.Replace('_','-');$model="$dir/$file-authored.glb"
 & $bl -b -t 3 --python-exit-code 1 -P work/build-breath-garments.py -- $Actor *> "work/$Actor-build.log"
@@ -8,7 +8,7 @@ if($LASTEXITCODE){exit 1}
 $env:ACTOR_REVIEW_BROWSER='C:/Program Files/Google/Chrome/Application/chrome.exe'
 node work/GAME/tools/gallery/test-actor-runtime.mjs $model $Joint "outputs/$file-pose.png" | Tee-Object -FilePath "work/$Actor-webgl.txt"
 if($LASTEXITCODE){exit 1}
-work/reconstruction-env/Scripts/python.exe work/check-creature-studio.py $Actor "$Actor-webgl.txt"
+work/reconstruction-env/Scripts/python.exe work/check-creature-studio.py $Actor "$Actor-webgl.txt" $Category
 exit $LASTEXITCODE
 
 
