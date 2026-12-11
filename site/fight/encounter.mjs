@@ -2,12 +2,16 @@ const moves = {
   player: { hp:100, speed:3.45, reach:2.05, damage:23, attack:1, impact:13/24, hit:11/24 },
   enemy: { hp:115, speed:1.65, reach:2.32, damage:24, attack:20/24, impact:11/24, hit:10/24 }
 };
-function actor(kind,x,z) {
-  return {kind,x,z,angle:kind==='player'?Math.PI/2:-Math.PI/2,hp:moves[kind].hp,
+export const opponents={
+  knucklelatch:{...moves.enemy,name:'Knucklelatch',engage:1.7,brief:'Watch the hinge claw. Step aside when the ground turns amber, then close in during recovery.'},
+  'vesper-cant':{name:'Vesper Cant',hp:138,speed:1.45,reach:4.15,halfWidth:.63,engage:3.3,damage:32,attack:1.8,impact:1,hit:.45,brief:'Vesper opens her wings before Last Absolution. Leave the gold lane or evade as her wings close. Strike during her recovery.'}
+};
+function actor(kind,x,z,stats) {
+  return {kind,x,z,angle:kind==='player'?Math.PI/2:-Math.PI/2,stats,hp:stats.hp,
     clip:'Idle',age:0,version:0,hitDone:false,cooldown:0,evade:0,evadeCooldown:0,dx:0,dz:0};
 }
-export function encounter() {
-  return {player:actor('player',-2.4,.35),enemy:actor('enemy',2.4,-.35),phase:'ready',message:'',flash:0};
+export function encounter(opponent='knucklelatch') {
+  return {opponent,player:actor('player',-2.4,.35,moves.player),enemy:actor('enemy',2.4,-.35,opponents[opponent]),phase:'ready',message:'',flash:0};
 }
 function change(a,clip,force=false) {
   if(a.clip===clip&&!force)return;
@@ -25,16 +29,18 @@ function attack(a,b){
 function impact(world,a,b){
   a.hitDone=true;
   const d=distance(a,b),alignment=((b.x-a.x)*Math.sin(a.angle)+(b.z-a.z)*Math.cos(a.angle))/Math.max(.001,d);
-  if(d>moves[a.kind].reach||alignment<.3||b.evade>0)return;
-  b.hp=Math.max(0,b.hp-moves[a.kind].damage);
-  change(b,'Hit',true);b.cooldown=b.kind==='enemy'?.46:.12;
-  world.flash=.18;world.message=b.kind==='enemy'?'Claw guard broken':'The hinge catches you';
+  const forward=d*alignment,side=(b.x-a.x)*Math.cos(a.angle)-(b.z-a.z)*Math.sin(a.angle);
+  const inside=a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(side)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
+  if(!inside||b.evade>0)return;
+  b.hp=Math.max(0,b.hp-a.stats.damage);
+  if(!b.stats.halfWidth||b.clip!=='Attack'||b.hitDone||!b.hp)change(b,'Hit',true);b.cooldown=b.kind==='enemy'?.46:.12;
+  world.flash=.18;world.message=b.kind==='enemy'?'Guard broken':a.stats.halfWidth?'Last Absolution strikes':'The hinge catches you';
   if(!b.hp){world.phase=b.kind==='enemy'?'won':'lost';}
 }
 function tick(a,dt){
   a.age+=dt;for(const k of ['cooldown','evadeCooldown','evade'])a[k]=Math.max(0,a[k]-dt);
-  if(a.clip==='Attack'&&a.age>=moves[a.kind].attack){change(a,'Idle');a.cooldown=a.kind==='enemy'?.7:.1;}
-  if(a.clip==='Hit'&&a.age>=moves[a.kind].hit&&a.hp>0)change(a,'Idle');
+  if(a.clip==='Attack'&&a.age>=a.stats.attack){change(a,'Idle');a.cooldown=a.kind==='enemy'?.7:.1;}
+  if(a.clip==='Hit'&&a.age>=a.stats.hit&&a.hp>0)change(a,'Idle');
 }
 export function step(world,input,dt){
   if(world.phase!=='playing')return;
@@ -51,13 +57,13 @@ export function step(world,input,dt){
   const d=distance(p,e);
   if(e.clip!=='Attack'&&e.clip!=='Hit'){
     face(e,p);
-    if(d>1.7){walk(e,Math.sin(e.angle),Math.cos(e.angle),moves.enemy.speed,dt);change(e,'Move');}
+    if(d>e.stats.engage){walk(e,Math.sin(e.angle),Math.cos(e.angle),e.stats.speed,dt);change(e,'Move');}
     else if(!e.cooldown)attack(e,p);else change(e,'Idle');
   }
   const gap=distance(p,e);
   if(gap<.93){const nx=gap>.001?(p.x-e.x)/gap:1,nz=gap>.001?(p.z-e.z)/gap:0;
     walk(p,nx,nz,(.93-gap)*.5,1);walk(e,-nx,-nz,(.93-gap)*.5,1);}
   for(const [a,b] of [[p,e],[e,p]]){
-    if(world.phase==='playing'&&a.clip==='Attack'&&!a.hitDone&&a.age>=moves[a.kind].impact)impact(world,a,b);
+    if(world.phase==='playing'&&a.clip==='Attack'&&!a.hitDone&&a.age>=a.stats.impact)impact(world,a,b);
   }
 }

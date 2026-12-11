@@ -17,3 +17,14 @@ const win=begin();for(let i=0;i<5000&&win.phase==='playing';i++){
   step(win,{...neutral,attack:d<2.6},1/60);
 }assert.equal(win.phase,'won');
 console.log('Fight simulation passed movement, pause, whiff, timed impact, single damage, hit reaction, evasion, victory and defeat.');
+const setVesper=()=>{
+  const w=Object.assign(encounter('vesper-cant'),{phase:'playing'});
+  w.player.x=0;w.player.z=0;w.enemy.x=0;w.enemy.z=2.5;
+  advance(w,1);assert.equal(w.enemy.clip,'Attack');return w;
+};
+const still=setVesper();advance(still,59);assert.equal(still.player.hp,100);
+advance(still,4);assert.equal(still.player.hp,68);advance(still,20);assert.equal(still.player.hp,68);
+const escape=setVesper(),locked=escape.enemy.angle;advance(escape,39,{...neutral,x:1});
+assert.equal(escape.enemy.angle,locked);advance(escape,30);assert.equal(escape.player.hp,100);
+const roll=setVesper();advance(roll,54);advance(roll,1,{...neutral,dodge:true});advance(roll,9);assert.equal(roll.player.hp,100);
+console.log('Last Absolution passed locked aim, one-second warning, single impact, sidestep and evade.');

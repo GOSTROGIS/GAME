@@ -1,0 +1,305 @@
+{
+  "saints": [
+    {
+      "id": "mara_wick",
+      "name": "Mara Wick",
+      "role": "Keeper of bedside lights",
+      "emblem": "candles",
+      "story": "She has burned the same candle for nineteen winters. Its wick gets shorter whenever she promises a patient tomorrow."
+    },
+    {
+      "id": "iolan_reed",
+      "name": "Iolan Reed",
+      "role": "Ferryman of the ward",
+      "emblem": "oar",
+      "story": "A child paid his fare with an acorn. He still makes the crossing each dusk in case she wants to come home."
+    },
+    {
+      "id": "ada_quill",
+      "name": "Ada Quill",
+      "role": "Registrar of scars",
+      "emblem": "quill",
+      "story": "She left a blank line beside her husband's scar. Now the whole village queues to buy that inch of paper."
+    },
+    {
+      "id": "nerin_veil",
+      "name": "Nerin Veil",
+      "role": "Maker of breathing masks",
+      "emblem": "veil",
+      "story": "Behind each linen mask he stitches a second mouth. One has started asking for its mother."
+    },
+    {
+      "id": "elian_toll",
+      "name": "Elian Toll",
+      "role": "Ringer of morning rounds",
+      "emblem": "bell",
+      "story": "The bell in his chest once woke the dead. He muffles it with a wedding glove before visiting the nursery."
+    },
+    {
+      "id": "mother_tallow",
+      "name": "Mother Tallow",
+      "role": "Keeper of the fast",
+      "emblem": "ladle",
+      "story": "She tastes every patient's broth. Its salt has formed two small wings on her tongue."
+    },
+    {
+      "id": "cera_loom",
+      "name": "Cera Loom",
+      "role": "Suture mistress",
+      "emblem": "spindle",
+      "story": "Her thread can close any wound. She unpicks one stitch from her own throat each night to keep speaking."
+    },
+    {
+      "id": "tomas_vane",
+      "name": "Tomas Vane",
+      "role": "Surveyor of clean air",
+      "emblem": "vane",
+      "story": "He maps each fever by the way smoke leans. His last clean patch is the size of his daughter's bed."
+    },
+    {
+      "id": "iria_lens",
+      "name": "Iria Lens",
+      "role": "Reader of white eyes",
+      "emblem": "lens",
+      "story": "She polishes lenses with tears from recovered patients. Through the oldest one every living face looks sick."
+    },
+    {
+      "id": "dane_crook",
+      "name": "Dane Crook",
+      "role": "Shepherd of the discharged",
+      "emblem": "crook",
+      "story": "His flock gets larger after a burial. He knows the voices and has stopped counting the heads."
+    },
+    {
+      "id": "edda_key",
+      "name": "Edda Key",
+      "role": "Hospice locksmith",
+      "emblem": "keys",
+      "story": "She carries the key to every room except her own. Someone turns that lock from inside at dawn."
+    },
+    {
+      "id": "aurel_seam",
+      "name": "Aurel Seam",
+      "role": "Measurer of shrouds",
+      "emblem": "shears",
+      "story": "He leaves a handspan of room in every shroud. The Order has begun charging him for the missing linen."
+    },
+    {
+      "id": "pella_salt",
+      "name": "Pella Salt",
+      "role": "Warden of the salt road",
+      "emblem": "scales",
+      "story": "She once weighed medicine against gold. The scale now balances only when both pans hold the same tooth."
+    },
+    {
+      "id": "cyr_dial",
+      "name": "Cyr Dial",
+      "role": "Keeper of borrowed hours",
+      "emblem": "dial",
+      "story": "He kept a girl alive by withholding the last stroke of noon. Her village has eaten breakfast in darkness ever since."
+    },
+    {
+      "id": "linn_spoke",
+      "name": "Linn Spoke",
+      "role": "Driver of the last cart",
+      "emblem": "wheel",
+      "story": "One wheel is made of bedsteads. She stops whenever the spokes begin to sound like knocking."
+    },
+    {
+      "id": "orel_thorn",
+      "name": "Orel Thorn",
+      "role": "Grafter of halos",
+      "emblem": "thorn",
+      "story": "His first graft grew round a broken wrist. He still wears it beneath his cuff to remember what a cure felt like."
+    },
+    {
+      "id": "ansa_fan",
+      "name": "Ansa Fan",
+      "role": "Watcher of the final breath",
+      "emblem": "fan",
+      "story": "She folds the last breath of each patient into a paper fan. On windless days the fans still open."
+    }
+  ],
+  "beasts": [
+    {
+      "id": "pall_courser",
+      "name": "Pall Courser",
+      "form": "courser",
+      "office": "Procession",
+      "story": "Its ivory hooves mark only the road home. Follow the prints backwards to find the ward before it moves.",
+      "keeper": "vesper_cant",
+      "familyId": "cairn_beasts"
+    },
+    {
+      "id": "vigil_stag",
+      "name": "Vigil Stag",
+      "form": "stag",
+      "office": "Procession",
+      "story": "Each gold tine bears a patient's wrist tag. It kneels only when someone reads a name aloud.",
+      "keeper": "sister_sile",
+      "familyId": "glasswood"
+    },
+    {
+      "id": "linen_moth",
+      "name": "Linen Moth",
+      "form": "moth",
+      "office": "Bedside",
+      "story": "Its wings have the weave of a hospital sheet. A missing corner matches the torn curtain at the ward door.",
+      "keeper": "orrin_wake",
+      "familyId": "shuttered_ward"
+    },
+    {
+      "id": "basin_skate",
+      "name": "Basin Skate",
+      "form": "ray",
+      "office": "Ablution",
+      "story": "It swims beneath the wash water without breaking the surface. The basin tips toward whichever bed will empty next.",
+      "keeper": "mara_wick",
+      "familyId": "veil_coast"
+    },
+    {
+      "id": "votive_hound",
+      "name": "Votive Hound",
+      "form": "hound",
+      "office": "Procession",
+      "story": "Candles burn in its collar until it catches the scent of a survivor. Wax drops lead away from the grave cart.",
+      "keeper": "iolan_reed",
+      "familyId": "last_pest_cart"
+    },
+    {
+      "id": "reliquary_beetle",
+      "name": "Reliquary Beetle",
+      "form": "beetle",
+      "office": "Reliquary",
+      "story": "The halves of its pearl shell close over a lost tooth. The registrar can identify the owner by a chipped crown.",
+      "keeper": "ada_quill",
+      "familyId": "ossuary_vermin"
+    },
+    {
+      "id": "mercy_heron",
+      "name": "Mercy Heron",
+      "form": "heron",
+      "office": "Ablution",
+      "story": "It sifts marsh water through a gold beak. Where it has fed, the fever vanishes and the frogs fall silent.",
+      "keeper": "nerin_veil",
+      "familyId": "drowned_parish"
+    },
+    {
+      "id": "chalice_adder",
+      "name": "Chalice Adder",
+      "form": "adder",
+      "office": "Ablution",
+      "story": "A shallow cup grows behind its jaw. What collects there cures a fever for exactly as long as the drinker stays awake.",
+      "keeper": "elian_toll",
+      "familyId": "black_sluice"
+    },
+    {
+      "id": "winding_hare",
+      "name": "Winding Hare",
+      "form": "hare",
+      "office": "Bedside",
+      "story": "Its ears turn like the hands of the ward clock. Catch it listening at a door and there is still time to open it.",
+      "keeper": "mother_tallow",
+      "familyId": "white_ague"
+    },
+    {
+      "id": "paten_tortoise",
+      "name": "Paten Tortoise",
+      "form": "tortoise",
+      "office": "Reliquary",
+      "story": "The shallow dishes on its back hold the offerings of vanished families. One still holds a warm crust torn in two.",
+      "keeper": "cera_loom",
+      "familyId": "anchored_quarantine"
+    },
+    {
+      "id": "censer_bat",
+      "name": "Censer Bat",
+      "form": "bat",
+      "office": "Bedside",
+      "story": "A cage of gold ribs scents the air beneath its wings. Fresh smoke reveals its return before anyone hears it.",
+      "keeper": "tomas_vane",
+      "familyId": "breath_tithe"
+    },
+    {
+      "id": "gilt_lamprey",
+      "name": "Gilt Lamprey",
+      "form": "lamprey",
+      "office": "Ablution",
+      "story": "It fastens to the underside of a pilgrim's cup. Its seven round scars match the seal on a discharge writ.",
+      "keeper": "iria_lens",
+      "familyId": "black_sluice"
+    },
+    {
+      "id": "processional_ram",
+      "name": "Processional Ram",
+      "form": "ram",
+      "office": "Procession",
+      "story": "The curled horns preserve the sound of the last gate they struck. A bell ringer recognises the hospice courtyard.",
+      "keeper": "dane_crook",
+      "familyId": "salt_waste"
+    },
+    {
+      "id": "lacquer_centipede",
+      "name": "Lacquer Centipede",
+      "form": "centipede",
+      "office": "Reliquary",
+      "story": "Every foot wears a golden thimble. In an empty corridor its passing sounds like the nurses coming back.",
+      "keeper": "edda_key",
+      "familyId": "ossuary_vermin"
+    },
+    {
+      "id": "cradle_spider",
+      "name": "Cradle Spider",
+      "form": "spider",
+      "office": "Bedside",
+      "story": "It strings a web under a rocking cradle. Cut the gold strand and the child remembers the way outside.",
+      "keeper": "aurel_seam",
+      "familyId": "shuttered_ward"
+    },
+    {
+      "id": "pearl_nautilus",
+      "name": "Pearl Nautilus",
+      "form": "nautilus",
+      "office": "Ablution",
+      "story": "It seals one chamber each time the hospice crosses water. In the latest chamber a small light refuses to go out.",
+      "keeper": "pella_salt",
+      "familyId": "veil_coast"
+    },
+    {
+      "id": "testament_crane",
+      "name": "Testament Crane",
+      "form": "crane",
+      "office": "Reliquary",
+      "story": "Its tail feathers double as quills. A signature copied with one will disappear when the signer dies.",
+      "keeper": "cyr_dial",
+      "familyId": "echo_choir"
+    },
+    {
+      "id": "wick_fox",
+      "name": "Wick Fox",
+      "form": "fox",
+      "office": "Procession",
+      "story": "It steals warm wicks from bedside lamps. Follow its three burning tails to a den full of patients' shoes.",
+      "keeper": "linn_spoke",
+      "familyId": "ashbound"
+    },
+    {
+      "id": "suture_scorpion",
+      "name": "Suture Scorpion",
+      "form": "scorpion",
+      "office": "Bedside",
+      "story": "Twin needles replace its sting. It sews the curtains shut before the orderlies begin their last round.",
+      "keeper": "orel_thorn",
+      "familyId": "charnel_measures"
+    },
+    {
+      "id": "shrine_bison",
+      "name": "Shrine Bison",
+      "form": "bison",
+      "office": "Reliquary",
+      "story": "Families tie their petitions to its great pearl hump. Beneath the newest ribbon is a plea written by a saint.",
+      "keeper": "ansa_fan",
+      "familyId": "cairn_beasts"
+    }
+  ]
+}
