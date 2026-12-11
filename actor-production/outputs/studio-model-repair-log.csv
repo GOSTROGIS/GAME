@@ -1,13 +1,12 @@
-actor,reviewed feature,status
-origins/oathless_scion,Facial landmarks aligned to the master portrait and swept-hilt rapier restored,Rebuilt and joint tested
-origins/thorn_poacher,Opaque bow infill removed and thornwood stave and string fitted to the hand,Rebuilt and joint tested
-bestiary/urn_moth,Paired ceramic vessels with modeled interiors and weighted wing hinges,Rebuilt and joint tested
-origins/bell_warden,Overpale head and collar in side view and uneven coat surface,Mesh and material repair pending
-origins/starved_seer,Fork missing from staff head,Geometry repair pending
-origins/cinder_mason,Rear leather and plate show mottled texture,Texture repair pending
-cast/bram_caul,Spear captured in the lower leg and pale residue on the coat,Rebuilt and joint tested
-cast/avren_doss,Incomplete balance pan and filled spaces in the scale,Geometry repair pending
-cast/dain_coal,Staff discontinuity below the tip and at the foot,Geometry repair pending
-cast/gatewarden_nhal,Missing hanging ornaments and lower staff,Geometry repair pending
-cast/seln_clause,Square staff head fragmented and shaft missing below grip,Geometry repair pending
-
+"actor","reviewed feature","status"
+"origins/oathless_scion","Facial landmarks aligned to the master portrait and swept-hilt rapier restored","Rebuilt and joint tested"
+"origins/thorn_poacher","Opaque bow infill removed and thornwood stave and string fitted to the hand","Rebuilt and joint tested"
+"bestiary/urn_moth","Paired ceramic vessels with modeled interiors and weighted wing hinges","Rebuilt and joint tested"
+"origins/bell_warden","Overpale head and collar in side view and uneven coat surface","Mesh and material repair pending"
+"origins/starved_seer","Fork missing from staff head","Geometry repair pending"
+"origins/cinder_mason","Rear leather and plate show mottled texture","Texture repair pending"
+"cast/bram_caul","Spear captured in the lower leg and pale residue on the coat","Rebuilt and joint tested"
+"cast/avren_doss","Incomplete balance pan and filled spaces in the scale","Rebuilt and joint tested"
+"cast/dain_coal","Staff discontinuity below the tip and at the foot","Rebuilt and joint tested"
+"cast/gatewarden_nhal","Missing hanging ornaments and lower staff","Geometry repair pending"
+"cast/seln_clause","Square staff head fragmented and shaft missing below grip","Rebuilt and joint tested"

@@ -1,13 +1,13 @@
 {
-  "joint": "arm.L",
+  "joint": "L.hand",
   "bones": 15,
-  "skinnedMeshes": 53,
-  "sampledVertices": 20673,
-  "movedVertices": 3300,
-  "peakTravelInModelDiagonals": 0.06872030328002025,
-  "changedPixels": 2812,
-  "modelPixels": 26419,
+  "skinnedMeshes": 8,
+  "sampledVertices": 4375,
+  "movedVertices": 275,
+  "peakTravelInModelDiagonals": 0.017554569685385112,
+  "changedPixels": 3007,
+  "modelPixels": 41312,
   "animationClips": 0,
-  "model": "dust-novice-authored.glb",
-  "sha256": "2b37177db8720096e708a56ad6a35e8bd356dc67c1bc9612aed19759ab8c18bb"
+  "sha256": "34f38dc2c4aa9c6a803c0b92c20221f79a55a8310a10229b33f42af4ebc4e4a3",
+  "model": "dust-novice-rebuilt.glb"
 }

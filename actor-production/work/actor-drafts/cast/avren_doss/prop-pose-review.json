@@ -1,0 +1,26 @@
+{
+  "hand.R": {
+    "propTravelInHeights": 0.06789503319594563,
+    "maxRigidError": 4.100997081489548e-08
+  },
+  "forearm.R": {
+    "propTravelInHeights": 0.11375741071508795,
+    "maxRigidError": 4.7273955111779086e-08
+  },
+  "upper_arm.R": {
+    "propTravelInHeights": 0.15071096434796263,
+    "maxRigidError": 3.9932067958619024e-08
+  },
+  "hand.L": {
+    "propTravelInHeights": 0.0,
+    "maxRigidError": 4.9116784167836366e-17
+  },
+  "thigh.R": {
+    "propTravelInHeights": 0.0,
+    "maxRigidError": 4.9116784167836366e-17
+  },
+  "shin.R": {
+    "propTravelInHeights": 0.0,
+    "maxRigidError": 4.9116784167836366e-17
+  }
+}

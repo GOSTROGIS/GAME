@@ -1,0 +1,14 @@
+{
+  "model": "landmark-rig.glb",
+  "sha256": "1b647e995922fbec7dd12d19a6202fb5fc78231847d8859f6e0417a21feaefec",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ],
+  "rendererSha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
+}

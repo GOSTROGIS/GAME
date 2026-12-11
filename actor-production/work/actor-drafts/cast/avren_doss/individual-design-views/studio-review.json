@@ -1,6 +1,6 @@
 {
-  "model": "landmark-distal-torso-inset-rig.glb",
-  "sha256": "d055a37902447eb203bda14b396669b3612462aefc6da968d985a397cc23d85f",
+  "model": "avren-doss-authored.glb",
+  "sha256": "fb6ab471d8c04c3c441649cc85104acba431a8642211538f6b364ceb52a756b9",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

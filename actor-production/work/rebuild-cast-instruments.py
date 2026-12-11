@@ -1,0 +1,123 @@
+"""Restore Seln's square staff, Dain's ring-tipped crook or Avren's hand balance from the actor's own concept."""
+from pathlib import Path
+import math,sys,json,hashlib
+import numpy as np
+import bpy,bmesh
+from mathutils import Vector
+w=Path(__file__).resolve().parent
+key=sys.argv[sys.argv.index('--')+1]
+group='cast';d=w/'actor-drafts'/group/key;out=w/'polished-renders'/key;out.mkdir(parents=True,exist_ok=True)
+source_model,source_digest={
+ 'seln_clause':('landmark-rig.glb','f6008dd889e1f1514be74cd3266c7472dd3adebdae6170c4f5cdd219a72222ca'),
+ 'dain_coal':('landmark-distal-torso-inset-rig.glb','568049dd4d9d895fed3ac8eb03aee4940af34370c9751d23de7b9c87ac715b8a'),
+ 'avren_doss':('landmark-distal-torso-inset-rig.glb','d055a37902447eb203bda14b396669b3612462aefc6da968d985a397cc23d85f')
+}[key]
+source=d/source_model
+assert hashlib.sha256(source.read_bytes()).hexdigest()==source_digest,key
+configs={'seln_clause':('L',(318,205),'Seln Clause measuring staff'),'dain_coal':('R',(152,154),'Dain Coal hook staff'),'avren_doss':('R',(180,164),'Avren Doss assayer balance')}
+side,grip_xy,propname=configs[key]
+bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(source));bpy.context.view_layer.update()
+rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE')
+body=next(o for o in bpy.context.scene.objects if o.type=='MESH' and o.vertex_groups.get('pelvis'))
+def points(obj):return np.array([tuple(obj.matrix_world@v.co) for v in obj.data.vertices])
+p=points(body);lo=p.min(0);hi=p.max(0);center=(lo+hi)/2;unit=float(max((hi-lo)[[0,2]])*1.16/480)
+def project(v):return (240+(v[0]-center[0])/unit,240-(v[2]-center[2])/unit)
+xy=np.array([project(v) for v in p]);ids=np.argpartition(np.linalg.norm(xy-grip_xy,axis=1),60)[:60];depth=float(np.median(p[ids,1]))
+def at(x,y,z=0):return Vector((center[0]+(x-240)*unit,depth+z*unit,center[2]-(y-240)*unit))
+def remove(x,y):
+ if key=='seln_clause':
+  gap=[(164,194,194),(171,191.7,194.7),(181,190,197.3),(192,187.9,197.4),(205,184.5,194.7),(218,181.7,192.4),(230,180,190.1),(239,179.8,188.8),(245,181.7,188.3),(251,183,187),(258,183,185.5),(262,183,184)]
+  yy,left,right=zip(*gap)
+  return (x>298 and (y<192 or y>216)) or (yy[0]<y<yy[-1] and np.interp(y,yy,left)-.4<x<np.interp(y,yy,right)+.4)
+ if key=='dain_coal':
+  return (y<138 and x<170) or (168<y<371 and x<np.interp(y,[168,182,219,245,355,371],[158,161,164,167,170,170])) or (409<y<440 and x<np.interp(y,[409,422,430,439],[176,172,165,163]))
+ gap=[(154.5,300.2,300.4),(161,298.1,302.6),(168,296.5,305.5),(175,296,307.4),(181,296.5,309.1),(186.8,299,309.5),(187.5,301,307)]
+ yy,left,right=zip(*gap)
+ if yy[0]<y<yy[-1] and np.interp(y,yy,left)-.4<x<np.interp(y,yy,right)+.4:return True
+ return (y>177 and x<np.interp(y,[177,200,237,257],[194,205,204,203]) and y<258)
+bm=bmesh.new();bm.from_mesh(body.data);trash=[v for v in bm.verts if remove(*project(body.matrix_world@v.co))];bmesh.ops.delete(bm,geom=trash,context='VERTS');bm.to_mesh(body.data);bm.free()
+parts=[]
+def mat(name,color,metal=0,rough=.6):
+ m=bpy.data.materials.new(name);m.use_nodes=True;bs=m.node_tree.nodes.get('Principled BSDF');bs.inputs['Base Color'].default_value=(*color,1);bs.inputs['Metallic'].default_value=metal;bs.inputs['Roughness'].default_value=rough;return m
+iron=mat('Blued iron',(.081,.082,.079),.7,.4);edge=mat('Bright worn edges',(.19,.18,.155),.74,.38);brass=mat('Age-darkened brass',(.175,.109,.038),.69,.42);brass2=mat('Worn brass rim',(.30,.21,.085),.73,.35);dark=mat('Dark leather',(.038,.027,.019));threads=mat('Waxed linen',(.105,.073,.046),0,.8)
+def shape(name,verts,faces,material,smooth=False):
+ mesh=bpy.data.meshes.new(name);mesh.from_pydata(verts,[],faces);mesh.materials.append(material);mesh.update()
+ for f in mesh.polygons:f.use_smooth=smooth
+ obj=bpy.data.objects.new(name,mesh);bpy.context.collection.objects.link(obj);parts.append(obj);return obj
+def tube(name,line,radii,material,n=10):
+ verts=[];faces=[]
+ for i,v in enumerate(line):
+  axis=(line[min(len(line)-1,i+1)]-line[max(0,i-1)]).normalized()
+  other=Vector((0,1,0)) if abs(axis.y)<.93 else Vector((1,0,0))
+  right=axis.cross(other).normalized();back=axis.cross(right)
+  for j in range(n):
+   a=2*math.pi*j/n;verts.append(v+unit*radii[i]*(math.cos(a)*right+math.sin(a)*back))
+ for i in range(len(line)-1):
+  for j in range(n):faces.append((i*n+j,i*n+(j+1)%n,(i+1)*n+(j+1)%n,(i+1)*n+j))
+ faces.extend([tuple(reversed(range(n))),tuple((len(line)-1)*n+j for j in range(n))]);return shape(name,verts,faces,material,True)
+def stick(name,coords,rads,material,n=10):return tube(name,[at(*pt) for pt in coords],rads,material,n)
+def bar(name,a,b,width,thickness,material):
+ start=at(*a);end=at(*b);axis=(end-start).normalized();right=axis.cross(Vector((0,1,0))).normalized()*width*unit*.5;back=axis.cross(right).normalized()*thickness*unit*.5
+ corners=[-right-back,right-back,right+back,-right+back];return shape(name,[p+c for p in (start,end) for c in corners],[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],material)
+def ring(name,x,y,z,rad,wire,material):
+ pts=[at(x+rad*math.cos(t),y+rad*math.sin(t),z) for t in np.linspace(-math.pi,math.pi,41)]
+ tube(name,pts,[wire]*len(pts),material)
+def orb(name,x,y,z,rad,material,scale=(1,1,1)):
+ bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2,radius=rad*unit,location=at(x,y,z));obj=bpy.context.object;obj.name=name;obj.scale=scale;obj.data.materials.append(material);parts.append(obj)
+if key=='seln_clause':
+ def line(y):return (318-(y-205)*.025,y,(y-205)*.008)
+ tube('Cold iron staff',[at(*line(y)) for y in [130,154,190,218,388,427,434]],[2.5,2.0,2.3,2,1.8,2.35,2.35],iron)
+ for y,r,h in [(133,3,4),(146,2.5,1.5),(190,2.55,1.5),(216,2.5,1.5),(390,2.65,1.7),(429,3.2,5.8)]:
+  tube('Turned collar',[at(*line(y-h/2)),at(*line(y+h/2))],[r,r],edge)
+ base=line(130)
+ # Five rectangular iron bars reproduce the broken-open square that identifies his office.
+ path=[(318,86,1),(306,85,1),(305,126,0),base,(340,130,0),(341,89,1),(329,87.5,1)]
+ for i,(a,b) in enumerate(zip(path,path[1:])):bar('Open square iron gauge',a,b,3 if i in (0,5) else 3.6,2.7,edge)
+ orb('Head socket rivet',base[0],132,-2.3,1.35,brass)
+elif key=='dain_coal':
+ def line(y):return (152+(y-154)*.065,y,(y-154)*.012)
+ tube('Dark rod',[at(*line(y)) for y in (68,90,137,161,303,423,430)],[1.65,2.15,2.1,2.1,1.85,1.65,1.55],iron)
+ ring('Open ring finial',line(68)[0],63.7,line(68)[2],4.0,.88,edge)
+ for y,r,h in [(69,2.0,3),(138,2.28,2),(166,2.2,2),(424,2.1,2.3)]:
+  tube('Staff band',[at(*line(y-h/2)),at(*line(y+h/2))],[r,r],edge)
+ stick('Forged foot crook',[line(427),line(432),(168,436,3),(165,438,3),(160,440,3)],[1.9,2.0,1.9,1.4,.45],iron)
+else:
+ # Single-pan balance with a suspended cylindrical counterweight, as painted.
+ stick('Carrying loop',[(180,166,-.8),(180,177,-1),(179,185,-1),(179,191,-1)],[.65,.48,.48,.85],brass2)
+ orb('Fulcrum pin',179,191,-1,1.4,brass2)
+ bar('Stamped balance beam',(155,187,-1),(199,195,0),2.4,1.8,brass)
+ for x,y,z in [(155,187,-1),(199,195,0)]:ring('Chain eye',x,y+1.6,z,1.2,.36,brass2)
+ # The pan rim and the three cords are real geometry with transparent negative space.
+ cx,cy=155,242
+ for a in (-1.2,.9,2.99):
+  to=(cx+math.cos(a)*12.8,cy,math.sin(a)*9)
+  stick('Pan suspension',[(155,190,-1),to],[.32,.36],threads,6)
+ verts=[];faces=[];segments=40
+ for r,height in [(1,3.7),(6.8,3.05),(11.3,1.15),(13.2,0),(13.1,-.65),(11.2,.45),(6.8,2.4),(1,2.9)]:
+  for i in range(segments):
+   angle=math.tau*i/segments
+   verts.append(at(cx+math.cos(angle)*r,cy+height,math.sin(angle)*r*.72))
+ for j in range(7):
+  for i in range(segments):
+   faces.append((segments*j+i,segments*j+(i+1)%segments,segments*(j+1)+(i+1)%segments,segments*(j+1)+i))
+ shape('Hammered brass scale pan',verts,faces,brass,True)
+ stick('Counterweight chain',[(199,198,0),(199,233,0)],[.52,.48],brass2)
+ stick('Stamped cylindrical counterweight',[(199,232,0),(199,234,0),(199,244,0),(199,246,0)],[1.9,4.1,4.1,3.5],brass,16)
+ stick('Counterweight rim',[(199,233.4,0),(199,234.2,0)],[4.25,4.25],brass2,16)
+bpy.ops.object.select_all(action='DESELECT')
+for o in parts:o.select_set(True)
+bpy.context.view_layer.objects.active=parts[0];bpy.ops.object.join();prop=bpy.context.object;prop.name=propname
+m=prop.matrix_world.copy();prop.parent=rig;prop.matrix_world=m;prop.vertex_groups.new(name='hand.'+side).add(list(range(len(prop.data.vertices))),1,'REPLACE');prop.modifiers.new('Rigid grip','ARMATURE').object=rig
+dest=out/(key.replace('_','-')+'-authored.glb')
+bpy.ops.export_scene.gltf(filepath=str(dest),export_animations=False)
+bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(dest));rig=next(o for o in bpy.context.scene.objects if o.type=='ARMATURE');prop=bpy.data.objects[propname]
+def posed():
+ bpy.context.view_layer.update();return points(prop.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+rest=posed();report={}
+for joint_name in ['hand.'+side,'forearm.'+side,'upper_arm.'+side,'hand.'+('L' if side=='R' else 'R'),'thigh.'+side,'shin.'+side]:
+ joint=rig.pose.bones[joint_name];joint.rotation_mode='XYZ';joint.rotation_euler.x=.44
+ now=posed();aa=rest-rest.mean(0);bb=now-now.mean(0);u,_,v=np.linalg.svd(aa.T@bb);err=float(np.linalg.norm(aa@u@v-bb,axis=1).max()/(hi-lo)[2]);travel=float(np.linalg.norm(now-rest,axis=1).max()/(hi-lo)[2]);j=joint_name.split('.')[0]
+ assert err<1e-4 and (travel>.012 if joint_name in ('hand.'+side,'forearm.'+side,'upper_arm.'+side) else travel<.0001),(joint_name,travel,err)
+ report[joint_name]={'propTravelInHeights':travel,'maxRigidError':err};joint.rotation_euler.x=0
+(out/'prop-pose-review.json').write_text(json.dumps(report,indent=2))
+print(key,'6 rigid-motion checks passed')

@@ -1,13 +1,13 @@
 {
-  "joint": "upper_arm.L",
+  "joint": "hand.L",
   "bones": 19,
-  "skinnedMeshes": 1,
-  "sampledVertices": 515,
-  "movedVertices": 114,
-  "peakTravelInModelDiagonals": 0.06496901584462725,
-  "changedPixels": 13956,
-  "modelPixels": 77705,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1098,
+  "movedVertices": 602,
+  "peakTravelInModelDiagonals": 0.20652985001558508,
+  "changedPixels": 7674,
+  "modelPixels": 76616,
   "animationClips": 0,
-  "model": "landmark-rig.glb",
-  "sha256": "f6008dd889e1f1514be74cd3266c7472dd3adebdae6170c4f5cdd219a72222ca"
+  "model": "seln-clause-authored.glb",
+  "sha256": "1ec02587459e5a044e6c11a9839141bf14c288548dee8eba038dad8f748cb2d7"
 }

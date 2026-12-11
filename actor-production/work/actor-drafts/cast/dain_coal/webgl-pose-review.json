@@ -1,13 +1,13 @@
 {
-  "joint": "upper_arm.L",
+  "joint": "hand.R",
   "bones": 19,
-  "skinnedMeshes": 1,
-  "sampledVertices": 518,
-  "movedVertices": 129,
-  "peakTravelInModelDiagonals": 0.0372060878071572,
-  "changedPixels": 32986,
-  "modelPixels": 79823,
+  "skinnedMeshes": 3,
+  "sampledVertices": 1129,
+  "movedVertices": 622,
+  "peakTravelInModelDiagonals": 0.12062185996038562,
+  "changedPixels": 6405,
+  "modelPixels": 77781,
   "animationClips": 0,
-  "model": "landmark-distal-torso-inset-rig.glb",
-  "sha256": "568049dd4d9d895fed3ac8eb03aee4940af34370c9751d23de7b9c87ac715b8a"
+  "model": "dain-coal-authored.glb",
+  "sha256": "27311874046ad7c41614e23cf70e47b89f26bd7673458c8b47bd0fb8bc179fc7"
 }
