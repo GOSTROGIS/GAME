@@ -1,5 +1,5 @@
 {
-  "revision": "2120090380e605a77a7cc91ebdf509e4356bce53",
+  "revision": "b07b88cd2a5abb9a404a85a9d56b56019f303d17",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -65,9 +65,9 @@
       "webgl": false
     },
     "cast/avren_doss": {
-      "model": "work/actor-drafts/cast/avren_doss/landmark-distal-torso-inset-rig.glb",
-      "sha256": "d055a37902447eb203bda14b396669b3612462aefc6da968d985a397cc23d85f",
-      "bytes": 3602532,
+      "model": "work/actor-drafts/cast/avren_doss/avren-doss-authored.glb",
+      "sha256": "fb6ab471d8c04c3c441649cc85104acba431a8642211538f6b364ceb52a756b9",
+      "bytes": 3647140,
       "view": "render",
       "webgl": true
     },
@@ -212,9 +212,9 @@
       "webgl": false
     },
     "cast/dain_coal": {
-      "model": "work/actor-drafts/cast/dain_coal/landmark-distal-torso-inset-rig.glb",
-      "sha256": "568049dd4d9d895fed3ac8eb03aee4940af34370c9751d23de7b9c87ac715b8a",
-      "bytes": 3453204,
+      "model": "work/actor-drafts/cast/dain_coal/dain-coal-authored.glb",
+      "sha256": "27311874046ad7c41614e23cf70e47b89f26bd7673458c8b47bd0fb8bc179fc7",
+      "bytes": 3430452,
       "view": "render",
       "webgl": true
     },
@@ -240,9 +240,9 @@
       "webgl": true
     },
     "cast/seln_clause": {
-      "model": "work/actor-drafts/cast/seln_clause/landmark-rig.glb",
-      "sha256": "f6008dd889e1f1514be74cd3266c7472dd3adebdae6170c4f5cdd219a72222ca",
-      "bytes": 3133848,
+      "model": "work/actor-drafts/cast/seln_clause/seln-clause-authored.glb",
+      "sha256": "1ec02587459e5a044e6c11a9839141bf14c288548dee8eba038dad8f748cb2d7",
+      "bytes": 3098408,
       "view": "render",
       "webgl": true
     },
@@ -1628,9 +1628,9 @@
       "webgl": false
     },
     "bestiary/dust_novice": {
-      "model": "work/actor-drafts/bestiary/dust_novice/dust-novice-authored.glb",
-      "sha256": "2b37177db8720096e708a56ad6a35e8bd356dc67c1bc9612aed19759ab8c18bb",
-      "bytes": 1007744,
+      "model": "work/actor-drafts/bestiary/dust_novice/dust-novice-rebuilt.glb",
+      "sha256": "34f38dc2c4aa9c6a803c0b92c20221f79a55a8310a10229b33f42af4ebc4e4a3",
+      "bytes": 6398044,
       "view": "render",
       "webgl": true
     },
