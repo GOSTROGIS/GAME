@@ -1,0 +1,13 @@
+{
+  "model": "knucklelatch-authored.glb",
+  "sha256": "bd903d4d1c920a1afeaa2a9103b5a527c1c4f15da1aec68e5abcaffa4851a436",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ]
+}

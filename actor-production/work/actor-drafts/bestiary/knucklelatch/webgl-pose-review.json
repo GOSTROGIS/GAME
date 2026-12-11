@@ -1,0 +1,13 @@
+{
+  "joint": "lower.beak",
+  "bones": 27,
+  "skinnedMeshes": 10,
+  "sampledVertices": 6171,
+  "movedVertices": 532,
+  "peakTravelInModelDiagonals": 0.14208246310371056,
+  "changedPixels": 10989,
+  "modelPixels": 76416,
+  "animationClips": 0,
+  "model": "knucklelatch-authored.glb",
+  "sha256": "bd903d4d1c920a1afeaa2a9103b5a527c1c4f15da1aec68e5abcaffa4851a436"
+}
