@@ -1,0 +1,13 @@
+{
+  "joint": "leg.1.0",
+  "bones": 33,
+  "skinnedMeshes": 10,
+  "sampledVertices": 3629,
+  "movedVertices": 351,
+  "peakTravelInModelDiagonals": 0.14283728811119115,
+  "changedPixels": 11478,
+  "modelPixels": 60260,
+  "animationClips": 0,
+  "model": "drowned-nave-authored.glb",
+  "sha256": "08a47416a2e89d612d9d564d068fd14c446959852da5d4a213a433d60d4465a2"
+}

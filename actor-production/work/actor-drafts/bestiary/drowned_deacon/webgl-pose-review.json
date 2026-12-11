@@ -1,0 +1,13 @@
+{
+  "joint": "arm.1.0",
+  "bones": 38,
+  "skinnedMeshes": 8,
+  "sampledVertices": 5163,
+  "movedVertices": 335,
+  "peakTravelInModelDiagonals": 0.042902361558899725,
+  "changedPixels": 4951,
+  "modelPixels": 68279,
+  "animationClips": 0,
+  "model": "drowned-deacon-authored.glb",
+  "sha256": "4ea44bed8b35b89745e7b772a6f4449a975b8fb4b205bb0daef3f9cee7f67791"
+}

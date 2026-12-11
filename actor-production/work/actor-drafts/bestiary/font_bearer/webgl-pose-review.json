@@ -1,0 +1,13 @@
+{
+  "joint": "font",
+  "bones": 32,
+  "skinnedMeshes": 8,
+  "sampledVertices": 4113,
+  "movedVertices": 1353,
+  "peakTravelInModelDiagonals": 0.07114388008885951,
+  "changedPixels": 7067,
+  "modelPixels": 71066,
+  "animationClips": 0,
+  "model": "font-bearer-authored.glb",
+  "sha256": "c29d7d7b45347dfa1e6842e00180596758bbb5ea410e4d1841e9378e4128a880"
+}

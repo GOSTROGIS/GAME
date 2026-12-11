@@ -114,8 +114,47 @@ if special!='chapel':
     for t in np.linspace(.08,.97,13):
         y=top+(bot-top)*t
         oval('Wet vertebral ridge',(cx-.8*math.sin(t*5),y,-4.5),(1.6,2.2,2.1),moss,'ribcage')
+if special!='chapel':
+    # The ribs end above the hip sockets. A wrapped, unevenly tucked apron connects
+    # them and overlaps each upper leg when it takes a step.
+    pelvis_y=max([bot+5]+[path[0][1] for path in f['legs']])
+    leg_span=max([waist]+[abs(path[0][0]-cx)+2 for path in f['legs']])
+    N=56;layers=11;vs=[];faces=[]
+    for j in range(layers):
+        t=j/(layers-1)
+        for k in range(N):
+            a=math.tau*k/N
+            hem=pelvis_y+10+7*math.sin(a+.4)+4*math.sin(3*a+1)
+            y=(bot-9)*(1-t)+hem*t
+            drape=(1-t)*(waist*.82)+t*(leg_span+2.3)
+            fold=(.75+1.25*t)*math.sin(7*a-2.7*t)
+            x=cx+(drape+fold)*math.sin(a)-1.4*t
+            depth=3-(8.3+2.7*t+fold*.70)*math.cos(a)
+            vs.append(b.at(x,y,depth))
+    for j in range(layers-1):
+        for k in range(N):
+            a=j*N+k;n=j*N+(k+1)%N;faces.append((a,n,n+N,a+N))
+    cover=b.mesh('Twisted sash around the hip sockets',vs,faces,paint,'pelvis');UV(cover)
 for s,p in enumerate(f['arms']):
     tube('Collar to shoulder',[(cx,top,4),((cx+p[0][0])/2,top-1,2),p[0]],[3.6,3.7,4],paint,'ribcage')
+    # The wet shroud folds over the shoulder and down the upper arm, wrapping around its back.
+    a=np.array([hx,hy+ry+3,4]);q=np.array(p[0]);end=q*.45+np.array(p[1])*.55
+    centers=[a*(1-t)+q*t for t in np.linspace(.05,1,7)]+[q*(1-t)+end*t for t in [.25,.5,.75,1]]
+    vs=[];faces=[]
+    for j,center in enumerate(centers):
+        tangent=np.array(centers[min(j+1,len(centers)-1)])-np.array(centers[max(j-1,0)])
+        side=np.array([-tangent[1],tangent[0],0]);side/=max(1,np.linalg.norm(side))
+        if side[1]<0:side=-side
+        for k in range(9):
+            angle=-.75*math.pi+k*1.50*math.pi/8
+            drape=(2.5+3.9*math.sin(math.pi*(j+1)/(len(centers)+1)))*(1+.11*math.sin(j*1.3+k))
+            point=center+side*math.cos(angle)*drape+[0,0,math.sin(angle)*drape*1.45]
+            vs.append(b.at(*point))
+    for j in range(len(centers)-1):
+        for k in range(8):
+            a=j*9+k;faces.append((a,a+1,a+10,a+9))
+    mantle=b.mesh('Folded shoulder shroud',vs,faces,paint,f'arm.{s}.0')
+    UV(mantle)
 for typ,chains in [('arm',f['arms']),('leg',f['legs'])]:
     for i,path in enumerate(chains):
         for j,(a,end) in enumerate(zip(path,path[1:])):

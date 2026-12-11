@@ -1,0 +1,13 @@
+{
+  "joint": "hem.3",
+  "bones": 26,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3427,
+  "movedVertices": 129,
+  "peakTravelInModelDiagonals": 0.04987276740805026,
+  "changedPixels": 13547,
+  "modelPixels": 55862,
+  "animationClips": 0,
+  "model": "vestry-drifter-authored.glb",
+  "sha256": "54d1996b43b48f608995f26a6a49b3bb2ed213c48b327d71d08663217edcc5f5"
+}

@@ -87,9 +87,11 @@ elif special=='congregation':
         for s in [-1,1]:
             tube('Locked arm of the congregation',[(cx+s*shoulder,y,4),(cx+s*(shoulder-2),y+6,-4),(cx+s*10,y+5,-9),(cx+s*5,y+1,-8)],[2.2,2.5,2.1,.8],paint,'ribcage')
 elif special=='flames':
+    cold=b.mat('Blue vigil fire',(.102,.283,.52),.15,.36)
+    cold_bs=cold.node_tree.nodes.get('Principled BSDF');cold_bs.inputs['Emission Color'].default_value=(.095,.31,.62,1);cold_bs.inputs['Emission Strength'].default_value=1.9
     for name,_,_,tip in ropes:
         tip=np.array(tip);side,index=map(int,name.split('.')[1:]);factor=[.8,1.05,1.30,.97,.75][index]
-        tube('Cold vigil flame',[tip,tip+[0,-1,0],tip+[.5,-4*factor,0],tip+[-.45,-7.5*factor,0]], [.5,1.3,.79,.09],foam,name)
+        tube('Cold vigil flame',[tip,tip+[0,-1,0],tip+[.5,-4*factor,0],tip+[-.45,-8.5*factor,0]], [.5,1.4,.79,.09],cold,name)
         tube('Blue wick',[tip,tip+[0,-2.3,0],tip+[.15,-4*factor,0]],[.52,.50,.12],water,name)
 elif special=='chapel':
     # Raised pointed roof has a real open space between the paired buttresses.

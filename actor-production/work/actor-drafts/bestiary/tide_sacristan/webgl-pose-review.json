@@ -1,0 +1,13 @@
+{
+  "joint": "arm.1.0",
+  "bones": 31,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3499,
+  "movedVertices": 687,
+  "peakTravelInModelDiagonals": 0.0700875288462075,
+  "changedPixels": 4811,
+  "modelPixels": 58122,
+  "animationClips": 0,
+  "model": "tide-sacristan-authored.glb",
+  "sha256": "6fdf196e3ca45fa9c67cae3efb72650640de20a194fa8ae98889819c83ee662a"
+}

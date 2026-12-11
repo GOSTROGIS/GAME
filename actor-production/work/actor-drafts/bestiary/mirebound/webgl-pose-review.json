@@ -1,0 +1,13 @@
+{
+  "joint": "reed.1",
+  "bones": 35,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3812,
+  "movedVertices": 23,
+  "peakTravelInModelDiagonals": 0.05526810166686369,
+  "changedPixels": 932,
+  "modelPixels": 64525,
+  "animationClips": 0,
+  "model": "mirebound-authored.glb",
+  "sha256": "d3501ed376b887255e3c88ed0bdbc8eec43630f1bddbb153158ee48885f76789"
+}

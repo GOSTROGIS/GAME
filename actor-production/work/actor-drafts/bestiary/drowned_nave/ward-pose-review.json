@@ -1,0 +1,137 @@
+{
+  "mask": {
+    "travel": 0.05785613054042205,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 360
+  },
+  "halo": {
+    "travel": 0.023354787533657297,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1968
+  },
+  "arm.0.0": {
+    "travel": 0.02579308203889231,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.0.1": {
+    "travel": 0.01116758570428333,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.0.2": {
+    "travel": 0.008581242681818414,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.0": {
+    "travel": 0.02887481311604864,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.1.1": {
+    "travel": 0.011850429676299156,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.2": {
+    "travel": 0.00756995470258789,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.0": {
+    "travel": 0.02206409218591431,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.1": {
+    "travel": 0.025544603683963156,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.2": {
+    "travel": 0.05485238227843778,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1224
+  },
+  "leg.1.0": {
+    "travel": 0.02065176265886038,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.1": {
+    "travel": 0.026248979156747232,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.2": {
+    "travel": 0.06772467714006868,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1224
+  },
+  "hem.0": {
+    "travel": 0.15432704019088042,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1945
+  },
+  "hem.1": {
+    "travel": 0.11325959934613684,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 334
+  },
+  "hem.2": {
+    "travel": 0.09940631119064287,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 410
+  },
+  "hem.3": {
+    "travel": 0.1048228963156105,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 363
+  },
+  "hem.4": {
+    "travel": 0.09287821381633933,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 57
+  },
+  "roof": {
+    "travel": 0.05120559281917186,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4986
+  },
+  "floor": {
+    "travel": 0.04717119348835363,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 36
+  },
+  "geometry": {
+    "form": "drowned_nave",
+    "clear rays into chest": 349,
+    "solid chest samples": 36,
+    "articulated legs": 2,
+    "openCenterlineSamples": 21,
+    "shelterThroughRays": 240,
+    "sampledShelterCrossSections": [
+      22,
+      30,
+      12,
+      12,
+      30,
+      28,
+      26,
+      26,
+      28,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      28,
+      28,
+      30
+    ],
+    "coursesPerRoofSlope": 18,
+    "stoneButtresses": 2
+  }
+}

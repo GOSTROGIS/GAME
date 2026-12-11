@@ -1,0 +1,138 @@
+{
+  "mask": {
+    "travel": 0.058489245144542304,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 360
+  },
+  "halo": {
+    "travel": 0.026725277460648164,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1968
+  },
+  "arm.0.0": {
+    "travel": 0.028803336051366046,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.0.1": {
+    "travel": 0.013427520182498674,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.0.2": {
+    "travel": 0.007426048795987142,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.0": {
+    "travel": 0.03289295681390717,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.1.1": {
+    "travel": 0.012641831463247592,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.2": {
+    "travel": 0.006806186285339597,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.0": {
+    "travel": 0.024810335134668675,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.1": {
+    "travel": 0.018290057963222393,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.2": {
+    "travel": 0.026269395786609473,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 912
+  },
+  "leg.1.0": {
+    "travel": 0.021700576410865133,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.1": {
+    "travel": 0.02558187015753563,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.2": {
+    "travel": 0.037720349286419416,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 912
+  },
+  "hem.0": {
+    "travel": 0.17097118350574017,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1813
+  },
+  "hem.1": {
+    "travel": 0.10926955521271715,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 227
+  },
+  "hem.2": {
+    "travel": 0.13969035610380412,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 418
+  },
+  "hem.3": {
+    "travel": 0.16913046386167876,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 919
+  },
+  "hem.4": {
+    "travel": 0.18867928960717584,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2351
+  },
+  "fish.0": {
+    "travel": 0.0073032575165591475,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1122
+  },
+  "fish.1": {
+    "travel": 0.01730732326474486,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1122
+  },
+  "fish.2": {
+    "travel": 0.023625861848368724,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1122
+  },
+  "fish.3": {
+    "travel": 0.02570647953007574,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1122
+  },
+  "fish.4": {
+    "travel": 0.030392947812635407,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1122
+  },
+  "fish.5": {
+    "travel": 0.03618029895953132,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1122
+  },
+  "fish.6": {
+    "travel": 0.04549504927835617,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1122
+  },
+  "geometry": {
+    "form": "drowned_deacon",
+    "clear rays into chest": 293,
+    "solid chest samples": 92,
+    "articulated legs": 2
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "mask": {
+    "travel": 0.06388646965651233,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 360
+  },
+  "halo": {
+    "travel": 0.026715074535633737,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1968
+  },
+  "arm.0.0": {
+    "travel": 0.03047557697854536,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.0.1": {
+    "travel": 0.01123536878763926,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.0.2": {
+    "travel": 0.007562943562159988,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.0": {
+    "travel": 0.03235495334664945,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.1.1": {
+    "travel": 0.01125307476934958,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.2": {
+    "travel": 0.007633837252706705,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.0": {
+    "travel": 0.026031314727550346,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.1": {
+    "travel": 0.022065398421578748,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.2": {
+    "travel": 0.04360224943906542,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 912
+  },
+  "leg.1.0": {
+    "travel": 0.024931183048492324,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.1": {
+    "travel": 0.019539152984254543,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.2": {
+    "travel": 0.026036827879978047,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 912
+  },
+  "hem.0": {
+    "travel": 0.15274421975434171,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1296
+  },
+  "hem.1": {
+    "travel": 0.18676186330854103,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 413
+  },
+  "hem.2": {
+    "travel": 0.1372751156037265,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 378
+  },
+  "hem.3": {
+    "travel": 0.15214246674084148,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 897
+  },
+  "hem.4": {
+    "travel": 0.16930322164507366,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1726
+  },
+  "finger.0.0": {
+    "travel": 0.025701004709174594,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.0.1": {
+    "travel": 0.030634464281455775,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.0.2": {
+    "travel": 0.036955637859041754,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.0.3": {
+    "travel": 0.02511963804650453,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.0.4": {
+    "travel": 0.030871523257157144,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.1.0": {
+    "travel": 0.02570118255763307,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.1.1": {
+    "travel": 0.030634628176656468,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.1.2": {
+    "travel": 0.03695574182288579,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.1.3": {
+    "travel": 0.02511979384107329,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "finger.1.4": {
+    "travel": 0.03087185517537261,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 94
+  },
+  "geometry": {
+    "form": "tide_sacristan",
+    "clear rays into chest": 289,
+    "solid chest samples": 96,
+    "articulated legs": 2
+  }
+}

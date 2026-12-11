@@ -13,8 +13,10 @@ rows={r['key'].split('/')[-1]:r for r in json.loads((w/'GAME/assets/3d/actors/ro
 def make(slug):
     f=forms[slug];out=w/'polished-renders'/slug;out.mkdir(exist_ok=True,parents=True)
     im=np.asarray(Image.open(w/'GAME'/rows[slug]['concept']).convert('RGB').resize((420,630),Image.Resampling.LANCZOS))
-    lum=im.max(2).astype(float);bg=np.quantile(lum,.08,axis=1)
-    mask=lum>np.maximum(5,bg[:,None]+3.3)
+    lum=im.max(2).astype(float)
+    borders=np.concatenate([lum[:,:6],lum[:,-6:]],axis=1)
+    bg=ndi.median_filter(np.quantile(borders,.65,axis=1),size=7)
+    mask=lum>np.maximum(6,bg[:,None]+4.5)
     Y,X=np.indices(mask.shape)*.5
     hx,hy,rx,ry=f['head'];cx,top,shoulder,bot,waist=f['chest']
     mask&=(Y>hy+14)&(((X-hx)/24)**2+((Y-hy)/25)**2>1)

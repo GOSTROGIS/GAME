@@ -1,0 +1,53 @@
+{
+  "sha256": "9bcffdda08ab3b2401dba8ac6937c45485c1c1a12f1c9823437a8d099e8fd5c0",
+  "eightStepSequence": [
+    {
+      "foot": 0,
+      "moved": 0.06659954335095344,
+      "stationarySevenMax": 0.0,
+      "vertices": 912
+    },
+    {
+      "foot": 1,
+      "moved": 0.02926250057401164,
+      "stationarySevenMax": 0.0,
+      "vertices": 912
+    },
+    {
+      "foot": 2,
+      "moved": 0.029445449969182858,
+      "stationarySevenMax": 8.470940714217083e-08,
+      "vertices": 912
+    },
+    {
+      "foot": 3,
+      "moved": 0.029379261734887255,
+      "stationarySevenMax": 8.470940714217083e-08,
+      "vertices": 912
+    },
+    {
+      "foot": 4,
+      "moved": 0.02737245384004798,
+      "stationarySevenMax": 8.470940714217083e-08,
+      "vertices": 912
+    },
+    {
+      "foot": 5,
+      "moved": 0.03058529329709862,
+      "stationarySevenMax": 8.470940714217083e-08,
+      "vertices": 912
+    },
+    {
+      "foot": 6,
+      "moved": 0.03948041750265085,
+      "stationarySevenMax": 8.470940714217083e-08,
+      "vertices": 912
+    },
+    {
+      "foot": 7,
+      "moved": 0.036843832273643524,
+      "stationarySevenMax": 8.470940714217083e-08,
+      "vertices": 912
+    }
+  ]
+}

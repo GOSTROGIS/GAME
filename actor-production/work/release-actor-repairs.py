@@ -14,6 +14,8 @@ for key in a.keys:
     for f in [model,*src.glob('*-review.json')]:shutil.copy2(f,dest/f.name)
 script('export-pose-checks.py');script('build-actor-production-gallery.py');script('studio-roster.py','promote',*a.keys)
 script('build-actor-production-gallery.py')
+if any(key.startswith('bestiary/') for key in a.keys):
+    script('review-bestiary-outlines.py')
 # The checkpoint skips files still being written by running Blender workers.
 time.sleep(4.1)
 run(sys.executable,repo/'tools/gallery/checkpoint-actors.py',w)

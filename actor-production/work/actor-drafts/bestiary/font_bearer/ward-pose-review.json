@@ -1,0 +1,109 @@
+{
+  "mask": {
+    "travel": 0.07663707804427033,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 360
+  },
+  "halo": {
+    "travel": 0.024357634936041345,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1968
+  },
+  "arm.0.0": {
+    "travel": 0.033341641286252,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.0.1": {
+    "travel": 0.011895320988539048,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.0.2": {
+    "travel": 0.007610297690137527,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.0": {
+    "travel": 0.03916538360179109,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.1.1": {
+    "travel": 0.012244942513442138,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.2": {
+    "travel": 0.007995025556044054,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.0": {
+    "travel": 0.026301104603548613,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.1": {
+    "travel": 0.017128294601916613,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.2": {
+    "travel": 0.027175262304902737,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 912
+  },
+  "leg.1.0": {
+    "travel": 0.025891405000048728,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.1": {
+    "travel": 0.021093632909658214,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.2": {
+    "travel": 0.046484519073746025,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 912
+  },
+  "hem.0": {
+    "travel": 0.1661771628263825,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2305
+  },
+  "hem.1": {
+    "travel": 0.1944532791096646,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 467
+  },
+  "hem.2": {
+    "travel": 0.1782163855297065,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 451
+  },
+  "hem.3": {
+    "travel": 0.1446759657022412,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 739
+  },
+  "hem.4": {
+    "travel": 0.18050738383195267,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2839
+  },
+  "font": {
+    "travel": 0.06269861747575675,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4016
+  },
+  "geometry": {
+    "form": "font_bearer",
+    "clear rays into chest": 285,
+    "solid chest samples": 100,
+    "articulated legs": 2,
+    "first material under rim": "reflected sky on water"
+  }
+}

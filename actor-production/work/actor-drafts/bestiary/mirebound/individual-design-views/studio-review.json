@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "59ee5f94ca062b9cf003dd2da503de16f9fd6d7861aa700060a1bc2453072c18",
+  "model": "mirebound-authored.glb",
+  "sha256": "d3501ed376b887255e3c88ed0bdbc8eec43630f1bddbb153158ee48885f76789",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

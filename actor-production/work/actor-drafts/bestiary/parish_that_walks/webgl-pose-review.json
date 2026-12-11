@@ -1,0 +1,13 @@
+{
+  "joint": "leg.4.0",
+  "bones": 52,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2278,
+  "movedVertices": 105,
+  "peakTravelInModelDiagonals": 0.019591900361939994,
+  "changedPixels": 2388,
+  "modelPixels": 78696,
+  "animationClips": 0,
+  "model": "parish-that-walks-authored.glb",
+  "sha256": "9bcffdda08ab3b2401dba8ac6937c45485c1c1a12f1c9823437a8d099e8fd5c0"
+}

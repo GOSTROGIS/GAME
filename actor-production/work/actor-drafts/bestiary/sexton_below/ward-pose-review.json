@@ -1,0 +1,115 @@
+{
+  "mask": {
+    "travel": 0.055351954903418044,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 360
+  },
+  "halo": {
+    "travel": 0.0239876397109128,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1968
+  },
+  "arm.0.0": {
+    "travel": 0.02956378390420214,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.0.1": {
+    "travel": 0.01090019411565347,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.0.2": {
+    "travel": 0.006152550858996964,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.0": {
+    "travel": 0.029049647746572507,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 579
+  },
+  "arm.1.1": {
+    "travel": 0.013030195433317227,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "arm.1.2": {
+    "travel": 0.007477891126159076,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.0": {
+    "travel": 0.02679680387473462,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.1": {
+    "travel": 0.02569855319455687,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.0.2": {
+    "travel": 0.02515760871503371,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 912
+  },
+  "leg.1.0": {
+    "travel": 0.029395785992401793,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.1": {
+    "travel": 0.023898255362254036,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 480
+  },
+  "leg.1.2": {
+    "travel": 0.02471470749211248,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 912
+  },
+  "hem.0": {
+    "travel": 0.16944015651295838,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1469
+  },
+  "hem.1": {
+    "travel": 0.21159294162649245,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 241
+  },
+  "hem.2": {
+    "travel": 0.20727142874951382,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 498
+  },
+  "hem.3": {
+    "travel": 0.19741575998931737,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1078
+  },
+  "hem.4": {
+    "travel": 0.24068136571777518,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1447
+  },
+  "grave": {
+    "travel": 0.11239875287721364,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 10002
+  },
+  "geometry": {
+    "form": "sexton_below",
+    "clear rays into chest": 283,
+    "solid chest samples": 102,
+    "articulated legs": 2,
+    "interiorGraveDepths": [
+      20.260891914367676,
+      19.65169319152832,
+      18.669020195007324,
+      19.326365509033202
+    ],
+    "closedExcavatedFloor": true
+  }
+}
