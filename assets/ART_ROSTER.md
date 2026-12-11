@@ -1,10 +1,10 @@
 # Art roster and completion ledger
 
-Last audited: 2026-12-10 against `main`, with Git LFS payloads hydrated.
+Audited on 2026-12-11 with Git LFS payloads hydrated.
 
-This ledger turns the hand-off into countable deliverables. Canonical IDs, names, regions, factions, ranks, and ordering stay in the game-data modules; this file records art coverage without duplicating those sources. File paths are indexed in `art-index.json`.
+This ledger turns the hand-off into countable deliverables. Canonical IDs, names, regions, factions, ranks, and ordering stay in the game-data modules; this file records art coverage without duplicating those sources. The founding raster collection uses `art-index.json`. Expansion creature illustrations use `bestiary/frontier-art.json`.
 
-## Subject coverage
+## Founding raster collection
 
 | Subject group | Canonical source | Subjects | Concept masters | Transparent cutouts | Status |
 |---|---|---:|---:|---:|---|
@@ -21,6 +21,21 @@ This ledger turns the hand-off into countable deliverables. Canonical IDs, names
 
 Family plates establish visual grammar for groups; they do not replace the 178 individual bestiary masters or cutouts.
 
+## Illustrated gallery and Blender rigs
+
+| Collection | Actors | Blender views |
+|---|---:|---:|
+| Playable origins | 8 | 32 |
+| Named cast | 42 | 168 |
+| Additional cast with distinct profiles | 70 | 280 |
+| Founding creatures in 21 families | 178 | 712 |
+| Expansion creatures in 29 new families | 58 | 232 |
+| **Total** | **356** | **1,424** |
+
+Each profile pairs flat artwork with a pose-tested 3D prototype and offers the front, side, rear and combat-camera views. The 58 expansion creatures have individual concept PNGs, subcategories, encounter notes and links to 29 existing quests. The gallery covers 236 creatures across 50 families.
+
+The [expansion field guide](../packages/content/src/frontier-bestiary.json) owns the new records. The [model catalog](../site/model-catalog/catalog.json) pins each GLB by revision and SHA-256 on the `actor-production` branch. Animation clips, spawn placement for the 58 expansion creatures and in-game combat integration are later production work.
+
 ## Acceptance rules
 
 - A concept master counts only when its approved PNG, exact prompt or generation direction, hash or lineage, dimensions, rights declaration, and maturity flags are committed.
@@ -31,5 +46,5 @@ Family plates establish visual grammar for groups; they do not replace the 178 i
 ## Next production order
 
 1. Produce the remaining 167 individual bestiary transparent cutouts family by family.
-2. Author original production 3D models separately from these concept images and prototype billboards.
+2. Use the reviewed GLBs for animation, performance testing and combat integration.
 3. Continue strict provenance and rights review before larger art batches.
