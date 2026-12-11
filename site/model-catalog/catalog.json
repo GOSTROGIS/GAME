@@ -1,5 +1,5 @@
 {
-  "revision": "21816e86edc4e343a557939b5ca93202a7d7ebfb",
+  "revision": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1927,14 +1927,14 @@
       }
     },
     "bestiary/stone_soprano": {
-      "model": "work/actor-drafts/bestiary/stone_soprano/textured.glb",
-      "sha256": "70aea91b03f89c474f6c17bb5aa53a24fb43884d14cc9ba77d131a0769b18fdf",
-      "bytes": 5214828,
+      "model": "work/actor-drafts/bestiary/stone_soprano/stone-soprano-authored.glb",
+      "sha256": "218a07e64326685b0a35cfae92bfc174c8af10c14d4ac36ed0d868a7ceba2e86",
+      "bytes": 5288852,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796960754,
+        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
       }
     },
     "bestiary/choirmaster_without_lungs": {
@@ -1949,14 +1949,14 @@
       }
     },
     "bestiary/cantor_oss": {
-      "model": "work/actor-drafts/bestiary/cantor_oss/textured.glb",
-      "sha256": "38ce53d67e168f051786d507d484379aa7ae4e95641bda953f77aa392ca185f4",
-      "bytes": 4869588,
+      "model": "work/actor-drafts/bestiary/cantor_oss/cantor-oss-authored.glb",
+      "sha256": "a0e2548684eed0ce761ce135ad09c5111ca6673ccfb418a0835934813c8b20fb",
+      "bytes": 6066840,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796960754,
+        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
       }
     },
     "bestiary/finger_mice": {
@@ -2598,14 +2598,14 @@
       }
     },
     "bestiary/interval_thief": {
-      "model": "work/actor-drafts/bestiary/interval_thief/textured.glb",
-      "sha256": "bb41c38e95627c509310c1600bde7b83c134378ca93a92924f569649b7b9a209",
-      "bytes": 2993956,
+      "model": "work/actor-drafts/bestiary/interval_thief/interval-thief-authored.glb",
+      "sha256": "602f35acea66baed31f32a1e1e9312a30fe850f08d2d7e0386b61333e42a7565",
+      "bytes": 4640088,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796960754,
+        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
       }
     },
     "bestiary/nave_resonator": {
@@ -2939,14 +2939,14 @@
       }
     },
     "bestiary/puddle_face": {
-      "model": "work/actor-drafts/bestiary/puddle_face/textured.glb",
-      "sha256": "2dc0c87b0bb62bef2d19be9813af9ae175d67f84d64b8c34881272ca7f44ba4d",
-      "bytes": 4307504,
+      "model": "work/actor-drafts/bestiary/puddle_face/puddle-face-authored.glb",
+      "sha256": "193df41b0cd6848f28aa49647bc2dd457747f480fe606280cb54d92eefa50638",
+      "bytes": 5078596,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796960754,
+        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
       }
     },
     "bestiary/upstream_widow": {
@@ -2961,14 +2961,14 @@
       }
     },
     "bestiary/culvert_bishop": {
-      "model": "work/actor-drafts/bestiary/culvert_bishop/textured.glb",
-      "sha256": "4a889918ecc9f3e701cf95c0dd0995ce79d140045f669f5eb792af304a6611e4",
-      "bytes": 3986184,
+      "model": "work/actor-drafts/bestiary/culvert_bishop/culvert-bishop-authored.glb",
+      "sha256": "40f2ec71a63963fbadf6fa2b6194f05bb082c8d8beb11e212d2950612b5e0bd3",
+      "bytes": 10010784,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796960754,
+        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
       }
     },
     "bestiary/keeper_beneath_grate": {
