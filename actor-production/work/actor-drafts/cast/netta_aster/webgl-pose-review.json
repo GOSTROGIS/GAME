@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 522,
+  "movedVertices": 67,
+  "peakTravelInModelDiagonals": 0.012534141846046672,
+  "changedPixels": 2988,
+  "modelPixels": 60248,
+  "animationClips": 0,
+  "model": "netta-aster-cast-rig.glb",
+  "sha256": "87a788c41ffb26ca5a3c579612e0dc0d495ae9c5b2877a76fb254db82aba90de"
+}

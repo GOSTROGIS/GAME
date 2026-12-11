@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 514,
+  "movedVertices": 9,
+  "peakTravelInModelDiagonals": 0.005623949262915698,
+  "changedPixels": 1174,
+  "modelPixels": 70596,
+  "animationClips": 0,
+  "model": "dessa-mirel-cast-rig.glb",
+  "sha256": "30280efdd27b12b2cb58ed7219195225108382e7f1d511502932f0c6aa71b1ed"
+}

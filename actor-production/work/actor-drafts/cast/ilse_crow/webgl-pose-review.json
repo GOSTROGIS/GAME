@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 515,
+  "movedVertices": 64,
+  "peakTravelInModelDiagonals": 0.022935454022694386,
+  "changedPixels": 3596,
+  "modelPixels": 64020,
+  "animationClips": 0,
+  "model": "ilse-crow-cast-rig.glb",
+  "sha256": "38ed77b2c663c443f0885f83309e621fb3746ceac418ecc1113563b19d0e69f6"
+}

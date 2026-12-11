@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 513,
+  "movedVertices": 52,
+  "peakTravelInModelDiagonals": 0.022171670650574085,
+  "changedPixels": 2320,
+  "modelPixels": 65011,
+  "animationClips": 0,
+  "model": "maela-voss-cast-rig.glb",
+  "sha256": "a1476192e6c2dd66711823c6289c1ad86d45d1c1742d1da2cc3fe980882e594c"
+}

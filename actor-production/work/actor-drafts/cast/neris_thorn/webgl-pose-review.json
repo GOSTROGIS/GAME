@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 9,
+  "sampledVertices": 1883,
+  "movedVertices": 367,
+  "peakTravelInModelDiagonals": 0.21485517864495413,
+  "changedPixels": 7824,
+  "modelPixels": 70751,
+  "animationClips": 0,
+  "model": "neris-thorn-cast-rig.glb",
+  "sha256": "603e803519af11544f1784ed95d8e78af05a7eece2b322277dbb0e627b23b64f"
+}

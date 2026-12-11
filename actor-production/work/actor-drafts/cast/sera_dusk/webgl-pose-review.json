@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 515,
+  "movedVertices": 58,
+  "peakTravelInModelDiagonals": 0.010309820733709608,
+  "changedPixels": 8803,
+  "modelPixels": 79491,
+  "animationClips": 0,
+  "model": "sera-dusk-cast-rig.glb",
+  "sha256": "bf8e8d29ee582726b68b8f08707eb560e4a5dc5ef6c323a9fb7b82d4cc6edc98"
+}

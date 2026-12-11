@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 17,
+  "sampledVertices": 3159,
+  "movedVertices": 389,
+  "peakTravelInModelDiagonals": 0.09972029869614092,
+  "changedPixels": 10819,
+  "modelPixels": 71875,
+  "animationClips": 0,
+  "model": "cal-harrow-cast-rig.glb",
+  "sha256": "106cafca9d3a2a762f59dfa31e88fa4e846197faab9672be2c8b287a88053c18"
+}

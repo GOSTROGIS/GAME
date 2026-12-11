@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "a15af0b37fe714dc51b2f141ce81932e9a90e0c61c70ca280682665a96bbd230",
+  "model": "cal-harrow-cast-rig.glb",
+  "sha256": "106cafca9d3a2a762f59dfa31e88fa4e846197faab9672be2c8b287a88053c18",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "7229380a0c14a83ab8f131eb5d38907d409cf47ce6621e8b5840d472dd1223d2",
+  "model": "brother-iven-cast-rig.glb",
+  "sha256": "b94150c7ca70eb1cffb45f61271639e8ee559f748b4f793ff7115f038010a27d",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

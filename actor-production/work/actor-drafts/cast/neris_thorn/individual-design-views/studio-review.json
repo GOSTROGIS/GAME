@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "525777c39c269a4e032604332711bed4244c41a6829cc70e0b50fa66f837f151",
+  "model": "neris-thorn-cast-rig.glb",
+  "sha256": "603e803519af11544f1784ed95d8e78af05a7eece2b322277dbb0e627b23b64f",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

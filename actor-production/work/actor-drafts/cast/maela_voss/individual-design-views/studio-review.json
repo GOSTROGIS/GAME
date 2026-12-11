@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "114a66ab1927c9430d86a5bd3ba7b0b483bc6794f7077ed904e6021eb57c997a",
+  "model": "maela-voss-cast-rig.glb",
+  "sha256": "a1476192e6c2dd66711823c6289c1ad86d45d1c1742d1da2cc3fe980882e594c",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

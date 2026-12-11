@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 520,
+  "movedVertices": 44,
+  "peakTravelInModelDiagonals": 0.01402979638644612,
+  "changedPixels": 4723,
+  "modelPixels": 66533,
+  "animationClips": 0,
+  "model": "brother-iven-cast-rig.glb",
+  "sha256": "b94150c7ca70eb1cffb45f61271639e8ee559f748b4f793ff7115f038010a27d"
+}

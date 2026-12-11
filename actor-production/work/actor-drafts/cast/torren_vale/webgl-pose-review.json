@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 13,
+  "sampledVertices": 3127,
+  "movedVertices": 580,
+  "peakTravelInModelDiagonals": 0.19478941424106733,
+  "changedPixels": 11264,
+  "modelPixels": 70698,
+  "animationClips": 0,
+  "model": "torren-vale-cast-rig.glb",
+  "sha256": "3b31e574b74d936fe213b01563298a0123388899e8610b1cbd1864e169a70d81"
+}

@@ -1,0 +1,96 @@
+{
+  "controls": {
+    "L.high.distal": {
+      "travel": 0.0680835226124144,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1166
+    },
+    "R.high.distal": {
+      "travel": 0.08220841526640803,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1166
+    },
+    "L.mid.distal": {
+      "travel": 0.06390698730041519,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1166
+    },
+    "R.mid.distal": {
+      "travel": 0.06544682301133879,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1166
+    },
+    "L.low.distal": {
+      "travel": 0.05502507909182118,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1166
+    },
+    "R.low.distal": {
+      "travel": 0.06896167678440972,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1166
+    },
+    "L.arch.distal": {
+      "travel": 0.10428496642403548,
+      "otherControlP90": 0.0,
+      "sampledVertices": 410
+    },
+    "R.arch.distal": {
+      "travel": 0.12619419802974774,
+      "otherControlP90": 0.0,
+      "sampledVertices": 410
+    },
+    "shell": {
+      "travel": 0.20049784312020688,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6254
+    },
+    "mask": {
+      "travel": 0.05861057301415421,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6254
+    },
+    "rib.L": {
+      "travel": 0.1280546469386517,
+      "otherControlP90": 9.534986872190135e-05,
+      "sampledVertices": 5769
+    },
+    "rib.R": {
+      "travel": 0.12814980596603598,
+      "otherControlP90": 5.810200594809009e-05,
+      "sampledVertices": 6876
+    },
+    "leg.L": {
+      "travel": 0.12307826532630986,
+      "otherControlP90": 1.1318666749205469e-05,
+      "sampledVertices": 610
+    },
+    "leg.R": {
+      "travel": 0.1255644613026345,
+      "otherControlP90": 8.591622400063386e-06,
+      "sampledVertices": 526
+    },
+    "skirt.L": {
+      "travel": 0.07337819070862696,
+      "otherControlP90": 0.0,
+      "sampledVertices": 709
+    },
+    "skirt.R": {
+      "travel": 0.07885053293899827,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1538
+    }
+  },
+  "clearance": {
+    "doorDepthSamples": [
+      64.00005340576172,
+      63.99993896484375,
+      63.99982452392578
+    ],
+    "jambDepthSamples": [
+      -31.402244567871094,
+      -21.40857696533203
+    ],
+    "emptyArmGapSamples": 2
+  }
+}

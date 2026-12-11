@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "c2298210bc7ebe0ec948a04488ed0b1d53a62c490f5aebdd6f4868e1fe3c1ad4",
+  "model": "ilse-crow-cast-rig.glb",
+  "sha256": "38ed77b2c663c443f0885f83309e621fb3746ceac418ecc1113563b19d0e69f6",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

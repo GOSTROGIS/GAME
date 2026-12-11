@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "afd47379e8623110786c445ab71c5a7aa6a6e3d412aae0d618dd88dce54db860",
+  "model": "sera-dusk-cast-rig.glb",
+  "sha256": "bf8e8d29ee582726b68b8f08707eb560e4a5dc5ef6c323a9fb7b82d4cc6edc98",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

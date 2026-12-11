@@ -1,0 +1,13 @@
+{
+  "joint": "L.high.distal",
+  "bones": 33,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2032,
+  "movedVertices": 101,
+  "peakTravelInModelDiagonals": 0.00809603957530445,
+  "changedPixels": 850,
+  "modelPixels": 72346,
+  "animationClips": 0,
+  "model": "mother-nacre-open-rib-authored.glb",
+  "sha256": "db350129986382abc5059dc7a66f66965c0714fa6041dba7124ea4446f078197"
+}

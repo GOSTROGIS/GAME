@@ -1,0 +1,76 @@
+{
+  "controls": {
+    "crest.L": {
+      "relativeMovement": 0.09892826620324256,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2512
+    },
+    "crown": {
+      "relativeMovement": 0.04501632340792438,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1830
+    },
+    "crest.R": {
+      "relativeMovement": 0.0901183443390396,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1830
+    },
+    "crest.tip": {
+      "relativeMovement": 0.0635719599717115,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1830
+    },
+    "lip.L": {
+      "relativeMovement": 0.09881586975917704,
+      "otherControlP90": 0.00011769024577526447,
+      "sampledVertices": 2468
+    },
+    "lip.R": {
+      "relativeMovement": 0.10681256091604224,
+      "otherControlP90": 0.0005579817584022433,
+      "sampledVertices": 2512
+    },
+    "wing": {
+      "relativeMovement": 0.11359133012116086,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1076
+    },
+    "vibrissa": {
+      "relativeMovement": 0.05216809838713731,
+      "otherControlP90": 9.410275847582e-08,
+      "sampledVertices": 1076
+    },
+    "fold": {
+      "relativeMovement": 0.16007344967774098,
+      "otherControlP90": 9.410275847582e-08,
+      "sampledVertices": 1818
+    },
+    "fin": {
+      "relativeMovement": 0.09307445850991966,
+      "otherControlP90": 5.249757420626395e-08,
+      "sampledVertices": 3547
+    },
+    "tail": {
+      "relativeMovement": 0.09295006459884446,
+      "otherControlP90": 9.410275847582e-08,
+      "sampledVertices": 1818
+    },
+    "tail.tip": {
+      "relativeMovement": 0.06455962870263939,
+      "otherControlP90": 9.410275847582e-08,
+      "sampledVertices": 1818
+    }
+  },
+  "openRays": {
+    "rest": {
+      "upper": 3,
+      "mouth": 3,
+      "sweptSide": 3
+    },
+    "posed": {
+      "upper": 3,
+      "mouth": 3,
+      "sweptSide": 3
+    }
+  }
+}

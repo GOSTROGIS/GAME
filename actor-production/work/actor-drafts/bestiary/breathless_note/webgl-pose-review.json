@@ -1,0 +1,13 @@
+{
+  "joint": "lip.R",
+  "bones": 13,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2153,
+  "movedVertices": 641,
+  "peakTravelInModelDiagonals": 0.027719805447353283,
+  "changedPixels": 8221,
+  "modelPixels": 49483,
+  "animationClips": 0,
+  "model": "breathless-note-authored.glb",
+  "sha256": "11b34ee561796c834fc11c54bd240cc0ccfd76d803b3df6a1da7e9af34e675c9"
+}

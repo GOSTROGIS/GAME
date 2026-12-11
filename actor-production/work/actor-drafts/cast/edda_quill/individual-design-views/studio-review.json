@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "c286d84e28406e52752f60ebfb7ebf5087822425a8f74c3ace08cb0138065f03",
+  "model": "edda-quill-cast-rig.glb",
+  "sha256": "2b972e5851459e09ff7f7d192bd68468ebe3a854b5092246bda7888d9adbb11a",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

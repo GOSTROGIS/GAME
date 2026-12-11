@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 513,
+  "movedVertices": 47,
+  "peakTravelInModelDiagonals": 0.02284251045841215,
+  "changedPixels": 2925,
+  "modelPixels": 63807,
+  "animationClips": 0,
+  "model": "iri-north-cast-rig.glb",
+  "sha256": "728f8853d24c2dc3b80e165871b2727b1e4b969de07209d5ad17c0776f0a15eb"
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 514,
+  "movedVertices": 49,
+  "peakTravelInModelDiagonals": 0.019323236554330058,
+  "changedPixels": 3753,
+  "modelPixels": 72500,
+  "animationClips": 0,
+  "model": "edda-quill-cast-rig.glb",
+  "sha256": "2b972e5851459e09ff7f7d192bd68468ebe3a854b5092246bda7888d9adbb11a"
+}
