@@ -1,5 +1,5 @@
 {
-  "revision": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55",
+  "revision": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -255,14 +255,14 @@
       }
     },
     "cast/iva_pell": {
-      "model": "work/actor-drafts/cast/iva_pell/textured.glb",
-      "sha256": "3387379dcbe80dee693a7a0a51caa1d6094cc1db1371a5623094525dffd9f899",
-      "bytes": 3359808,
+      "model": "work/actor-drafts/cast/iva_pell/iva-pell-cast-rig.glb",
+      "sha256": "85bec4bd761cca61817c31e95a332233f293f5a6a0030b97653e306eda89bab6",
+      "bytes": 3725440,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       }
     },
     "cast/tess_fen": {
@@ -321,14 +321,14 @@
       }
     },
     "cast/mera_bolt": {
-      "model": "work/actor-drafts/cast/mera_bolt/textured.glb",
-      "sha256": "8022eec5d3287f3c3da49daebc7dee4449537b4dcf05abf4d3ad7b412429fa10",
-      "bytes": 3808428,
+      "model": "work/actor-drafts/cast/mera_bolt/mera-bolt-cast-rig.glb",
+      "sha256": "7d95f0e013db481b32a644031e4f94a6f5da9ec978b61023a4e325a3b72cbf78",
+      "bytes": 4891684,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       }
     },
     "cast/dain_coal": {
@@ -343,14 +343,14 @@
       }
     },
     "cast/pritch_glass": {
-      "model": "work/actor-drafts/cast/pritch_glass/textured.glb",
-      "sha256": "b9d034a7e3175abb415219d8a7eae53660e94e848f7ba024afb0edde28cbc4fc",
-      "bytes": 3714332,
+      "model": "work/actor-drafts/cast/pritch_glass/pritch-glass-cast-rig.glb",
+      "sha256": "5d65d944ade2b905edc0ec98dc3537fea459441734d9782487448bdf955861df",
+      "bytes": 4703352,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       }
     },
     "cast/gatewarden_nhal": {
@@ -585,14 +585,14 @@
       }
     },
     "cast/saint_vespera_second_shadow": {
-      "model": "work/actor-drafts/cast/saint_vespera_second_shadow/textured.glb",
-      "sha256": "87e7c2b5970a1c8c43fcbece1442e1dd79364bf9e36b893c2231ed681974425d",
-      "bytes": 4161884,
+      "model": "work/actor-drafts/cast/saint_vespera_second_shadow/saint-vespera-second-shadow-authored.glb",
+      "sha256": "b160ec60fbb38202bd8ad42e118712f54ab0b6944a3e198a55ca518351cedb36",
+      "bytes": 4784772,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       }
     },
     "cast/mother_nacre_open_rib": {
@@ -607,14 +607,14 @@
       }
     },
     "cast/prince_thirteen_throats": {
-      "model": "work/actor-drafts/cast/prince_thirteen_throats/textured.glb",
-      "sha256": "628fa3eb7430fa010445e845c715f2be3c812ab7fce5d4825604758a50725bc8",
-      "bytes": 3490632,
+      "model": "work/actor-drafts/cast/prince_thirteen_throats/prince-thirteen-throats-authored.glb",
+      "sha256": "2e798f5675ac4ade150dd7c77eaf7a69e0b63df3c650d218b230a7ac1d264a23",
+      "bytes": 5438284,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       }
     },
     "cast/wound_scribe_keth": {
@@ -629,14 +629,14 @@
       }
     },
     "cast/maw_behind_mercy": {
-      "model": "work/actor-drafts/cast/maw_behind_mercy/textured.glb",
-      "sha256": "6e2e6c229c6d5ea091ad312aaf34e696c53aed51f80d66c56ee334a7b03b0a0f",
-      "bytes": 4284904,
+      "model": "work/actor-drafts/cast/maw_behind_mercy/maw-behind-mercy-authored.glb",
+      "sha256": "dbc998db38e9b03c2e9735fef6c5b08f9169b2a4c3b9d5540f8ed8382233c715",
+      "bytes": 7654980,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       }
     },
     "cast/enoch_last_lamplighter": {
@@ -881,14 +881,14 @@
       }
     },
     "cast/tima_vale_twice_born": {
-      "model": "work/actor-drafts/cast/tima_vale_twice_born/textured.glb",
-      "sha256": "11d6936cec235daa243407c2fff7e118fd3a1b258a82df849dfd3d219c8777ad",
-      "bytes": 3076596,
+      "model": "work/actor-drafts/cast/tima_vale_twice_born/tima-vale-twice-born-cast-rig.glb",
+      "sha256": "2670b7fd0dc3857fad70479117a14375929b578fa17d96927ee0195a8448c219",
+      "bytes": 3352328,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       }
     },
     "cast/parn_exit_law": {
@@ -1030,14 +1030,14 @@
       "candidatePortrait": true
     },
     "cast/cera_invi_probate_advocate": {
-      "model": "work/actor-drafts/cast/cera_invi_probate_advocate/textured.glb",
-      "sha256": "c100e9cae020d7df9114eb18649c8fda84393e76d3556705e99c24ef7c89b27a",
-      "bytes": 3978180,
+      "model": "work/actor-drafts/cast/cera_invi_probate_advocate/cera-invi-probate-advocate-cast-rig.glb",
+      "sha256": "8902dbc021cf8aa75cd54bb24ce47a68db820d0fc592abe4aaf44e0e5d51d4b2",
+      "bytes": 4427800,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       },
       "candidatePortrait": true
     },
@@ -1198,14 +1198,14 @@
       "candidatePortrait": true
     },
     "cast/pera_knell_architect_word_before": {
-      "model": "work/actor-drafts/cast/pera_knell_architect_word_before/textured.glb",
-      "sha256": "269c1c13e7bd07dbfd4da67024c346d4e8d2b74086b8d329d3fe0486cdc49fc7",
-      "bytes": 4116824,
+      "model": "work/actor-drafts/cast/pera_knell_architect_word_before/pera-knell-architect-word-before-cast-rig.glb",
+      "sha256": "90a0407cf47a7dea840ab0ec16457bec3032be34ab5be192a59dd6c28257fb1f",
+      "bytes": 4553860,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       },
       "candidatePortrait": true
     },
@@ -3302,14 +3302,14 @@
       }
     },
     "bestiary/captain_under_keel": {
-      "model": "work/actor-drafts/bestiary/captain_under_keel/textured.glb",
-      "sha256": "d90c9f40b0dfe7ac1c2bdd2aa195b8fe13a018d1c83b20e5bb65497195d0c7df",
-      "bytes": 2513152,
+      "model": "work/actor-drafts/bestiary/captain_under_keel/captain-under-keel-authored.glb",
+      "sha256": "1655a9b2218d5e9825e472ed71042fc2933b2c8ee08a345428253a89581e570e",
+      "bytes": 16194796,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "timestamp": 1796955045,
+        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
       }
     },
     "bestiary/fleet_one_shadow": {
