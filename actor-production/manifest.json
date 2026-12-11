@@ -250,6 +250,10 @@
    "bytes": 127067,
    "sha256": "7c9d96a7792d368f5a5614d9c3a46fba7c9c6393e4ca473f291e8cac6068548f"
   },
+  "outputs/cast-outline-review.csv": {
+   "bytes": 14805,
+   "sha256": "ba839b637d165ae609f9f02c18a04fed3a39859aba3a8aab3dffdb77f0134570"
+  },
   "outputs/cast-restored-tools.jpg": {
    "bytes": 60228,
    "sha256": "aec7c87fb43ba7ea851119ddf972a7d0e08ef2fee41bcd5d8b14bc78152a827c"
@@ -547,8 +551,8 @@
    "sha256": "81f720b1ec7f9393f17ce8d49f8b1beb9e5a8a9df84d362f7e321fc249774021"
   },
   "outputs/full-roster-webgl.csv": {
-   "bytes": 34615,
-   "sha256": "5d621c974144f0473754c12f187914d9214922711aca5122190b28a1750b2e26"
+   "bytes": 34623,
+   "sha256": "9f904466bbfe42b19607b7c7816380854ca0d96f92b582e154cf2a7288c1d8cb"
   },
   "outputs/gatewarden-nhal-prop-comparison.jpg": {
    "bytes": 64219,
@@ -625,6 +629,14 @@
   "outputs/horizon_kneeler-pose.png": {
    "bytes": 152276,
    "sha256": "4fdd87ff0aea185236550a187dc26875a11a2d8d9bac60c188c91d8f04cc71b7"
+  },
+  "outputs/house-that-cares-pose.png": {
+   "bytes": 181948,
+   "sha256": "b0f733fcb41db25c8cea8bff8309c7475a411d3310dfeed8067fc779c8a2ed9e"
+  },
+  "outputs/house-that-cares-rebuild.jpg": {
+   "bytes": 87269,
+   "sha256": "00e218f56664cc0b255895dec1d3bc8ed48f07dac33b9579fd8f9d436527abfb"
   },
   "outputs/hush-monk-and-dust-novice.png": {
    "bytes": 119980,
@@ -915,8 +927,8 @@
    "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598"
   },
   "outputs/public-model-download-check.csv": {
-   "bytes": 24032,
-   "sha256": "d5bc71c9b94dba610657d895b39be7f84245bf90382f94336c06d067637ff2f1"
+   "bytes": 24083,
+   "sha256": "cedf5ec2f30961c7fd89f3b8e57a0791e6d7586ff9d980d89895df8748ff8e99"
   },
   "outputs/puddle-face-pose.png": {
    "bytes": 136705,
@@ -21418,6 +21430,10 @@
    "bytes": 9013,
    "sha256": "c6cd560bc3f639b3e9f98c810bbbe84e19d2efdc103499223fb017324b5bd45c"
   },
+  "work/build-walking-ward.py": {
+   "bytes": 3796,
+   "sha256": "a82c760583ee96cdee64a53a10c2ee3e10145afaf4de371aee492d9ec50222a9"
+  },
   "work/build-wall-canticle.py": {
    "bytes": 7985,
    "sha256": "f47067ec83c3b21e2d350283028e971178856e0c002f5f5e3efaa3ec778211c9"
@@ -21646,6 +21662,10 @@
    "bytes": 4713,
    "sha256": "ea9704c7b1a4bb70bb952c1b6782f075824c6106e8ccce9204f783d26365f294"
   },
+  "work/house_that_cares-ward.py": {
+   "bytes": 8797,
+   "sha256": "e905119023c38d70d6c0cec178aab2b253fe5a820a374550db8589280bc1aaf8"
+  },
   "work/hymn-eel-geometry.py": {
    "bytes": 1897,
    "sha256": "45829ef5737628ad353562a3d85fb50ef9e6a91b1c90cee38c83ffd1a25eaa74"
@@ -21653,6 +21673,10 @@
   "work/inspect-nhal-depth.py": {
    "bytes": 824,
    "sha256": "e508f7c23699e0f8e328bba52272da58727ecd4e9c7a4b2e0af841db78389a02"
+  },
+  "work/inspect-ward-drafts.py": {
+   "bytes": 357,
+   "sha256": "8a7c4c756d56ac25c2fce2e59b4dba3c57023f7eb9e56c5d977271abca0303ad"
   },
   "work/ironroot_auroch-assembly.py": {
    "bytes": 4307,
@@ -21883,8 +21907,8 @@
    "sha256": "f1466bce25f25320851b18aff6e95af7bc1028e3e8c22ca6f23b25c407ce19fe"
   },
   "work/review-bestiary-outlines.py": {
-   "bytes": 3335,
-   "sha256": "ddb283dbcce94b7f9735deac64822c5c9314281ed7ad8b529bc962a7ae5d52da"
+   "bytes": 3847,
+   "sha256": "7e4e353d5adcbd0cffb1cedefa1fd87e52f0ff13f0ca83b97ab01010082040c8"
   },
   "work/review-studio-batch.py": {
    "bytes": 1162,
@@ -22025,6 +22049,10 @@
   "work/run-vesper.ps1": {
    "bytes": 876,
    "sha256": "811a4aa20f14199c9f7f41fcfffd75bb9d50526ad7ab79d5bf393c1f0633f455"
+  },
+  "work/run-walking-ward.ps1": {
+   "bytes": 882,
+   "sha256": "b56dbb7aa957c27c739fb65195ee6e897cbc520d09d70dccaaac7e653eb6d451"
   },
   "work/run-widow.ps1": {
    "bytes": 914,

@@ -1,4 +1,5 @@
 """Prioritize front outline reviews using the actual GLB and source illustration."""
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -60,23 +61,30 @@ def model_outline(path):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--cast', action='store_true', help='Review origins and cast members together.')
+    cast = parser.parse_args().cast
     roster = json.loads((work / 'GAME/assets/3d/actors/roster.json').read_text())
     results = []
     for actor in roster:
-        if not actor['key'].startswith('bestiary/'):
+        if actor['key'].startswith('bestiary/') == cast:
             continue
         folder = work / 'actor-drafts' / actor['key']
         review = json.loads((folder / 'individual-design-views/studio-review.json').read_text())
-        source = work / 'GAME' / (actor['cutout'] or actor['concept'])
+        art = actor['cutout'] or actor['concept']
+        source = work / 'GAME' / art if art else folder / 'concept-candidate.png'
         reference, method = concept_outline(source)
+        if not art:
+            method = 'candidate portrait, ' + method
         overlap = ''
         if reference is not None:
             model = model_outline(folder / review['model'])
             overlap = round((model & reference).sum() / (model | reference).sum(), 3)
         results.append((actor['key'], actor['family'], method, overlap, review['sha256']))
     results.sort(key=lambda row: (-1 if row[3] == '' else row[3], row[0]))
-    assert len(results) == len({row[0] for row in results}) == 178
-    with (work.parent / 'outputs/bestiary-outline-review.csv').open('w', newline='') as stream:
+    assert len(results) == len({row[0] for row in results}) == (120 if cast else 178)
+    filename = 'cast-outline-review.csv' if cast else 'bestiary-outline-review.csv'
+    with (work.parent / 'outputs' / filename).open('w', newline='') as stream:
         writer = csv.writer(stream)
         writer.writerow(('actor', 'family', 'reference mask', 'front outline overlap', 'model SHA-256'))
         writer.writerows(results)
