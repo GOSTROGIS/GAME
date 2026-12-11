@@ -1,5 +1,5 @@
 {
-  "revision": "d042f727dfaa8b8495ac84bf936e0cdaa793d660",
+  "revision": "463d72b7ecd5bab0eb68113b1c816dc1b13cd060",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1806,25 +1806,25 @@
       }
     },
     "bestiary/ironroot_auroch": {
-      "model": "work/actor-drafts/bestiary/ironroot_auroch/textured.glb",
-      "sha256": "f33278abfabfa0c78464df48e4503ba557aba439dd86ac6c5eb3a90beeb24a16",
-      "bytes": 3837584,
+      "model": "work/actor-drafts/bestiary/ironroot_auroch/ironroot-auroch-authored.glb",
+      "sha256": "a45b5cdf85d3014d90958bf721a49cca8873922814a7667283d27bc061eaabaf",
+      "bytes": 11406820,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796961414,
+        "commit": "463d72b7ecd5bab0eb68113b1c816dc1b13cd060"
       }
     },
     "bestiary/widow_in_the_glass": {
-      "model": "work/actor-drafts/bestiary/widow_in_the_glass/textured.glb",
-      "sha256": "84cf61e95e2204c50a53adce8f8071327152b9d37b6535e2c568631197b8d9fd",
-      "bytes": 2602020,
+      "model": "work/actor-drafts/bestiary/widow_in_the_glass/widow-in-the-glass-authored.glb",
+      "sha256": "8330481b145d6ba11d9a9f476200439e74243e72717c2d6f4085e89b4bf0875b",
+      "bytes": 6059640,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796961414,
+        "commit": "463d72b7ecd5bab0eb68113b1c816dc1b13cd060"
       }
     },
     "bestiary/hush_monk": {
@@ -2510,25 +2510,25 @@
       }
     },
     "bestiary/reflection_finch": {
-      "model": "work/actor-drafts/bestiary/reflection_finch/textured.glb",
-      "sha256": "63904abecf577ec8e339a46f67d19f2ba8b79e94294d8fc01bd8da06933bfa10",
-      "bytes": 3461720,
+      "model": "work/actor-drafts/bestiary/reflection_finch/reflection-finch-authored.glb",
+      "sha256": "b8f52aaab7b0180a9eb36b07512b5588e93b72eb5b6d57ce0b871be51fe9c921",
+      "bytes": 2153096,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796961414,
+        "commit": "463d72b7ecd5bab0eb68113b1c816dc1b13cd060"
       }
     },
     "bestiary/cathedral_stag": {
-      "model": "work/actor-drafts/bestiary/cathedral_stag/textured.glb",
-      "sha256": "98e1d4bef1ffdd6d1329798f9568b052329dc154e1e29cfef9d2b48293408df4",
-      "bytes": 4519032,
+      "model": "work/actor-drafts/bestiary/cathedral_stag/cathedral-stag-authored.glb",
+      "sha256": "539c855f2e7836c5715d072ff536994587593de4d7f66ff5e084084dae8e0ca8",
+      "bytes": 7826584,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "timestamp": 1796961414,
+        "commit": "463d72b7ecd5bab0eb68113b1c816dc1b13cd060"
       }
     },
     "bestiary/dust_novice": {
