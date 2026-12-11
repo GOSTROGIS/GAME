@@ -1,0 +1,13 @@
+{
+  "joint": "bearings",
+  "bones": 39,
+  "skinnedMeshes": 2,
+  "sampledVertices": 821,
+  "movedVertices": 324,
+  "peakTravelInModelDiagonals": 0.046382822379314986,
+  "changedPixels": 11823,
+  "modelPixels": 62678,
+  "animationClips": 0,
+  "model": "direction-eater-authored.glb",
+  "sha256": "14235862e7c8af1024ecc24a26572da213a340202d1fac020ee505a60bd56b68"
+}

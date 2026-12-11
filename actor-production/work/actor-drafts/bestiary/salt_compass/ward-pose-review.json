@@ -1,0 +1,82 @@
+{
+  "north.arm": {
+    "travel": 0.05300337803691338,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1971
+  },
+  "north.forearm": {
+    "travel": 0.04442707290312552,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2074
+  },
+  "north.hand": {
+    "travel": 0.02852084017211736,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 786
+  },
+  "east.arm": {
+    "travel": 0.03640126552734457,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1334
+  },
+  "east.forearm": {
+    "travel": 0.03376674108898878,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 674
+  },
+  "east.hand": {
+    "travel": 0.030998204436536683,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 926
+  },
+  "south.arm": {
+    "travel": 0.04315831151727967,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1721
+  },
+  "south.forearm": {
+    "travel": 0.041446160816389604,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1164
+  },
+  "south.hand": {
+    "travel": 0.032473399395771436,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 795
+  },
+  "west.arm": {
+    "travel": 0.03830557532976519,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1305
+  },
+  "west.forearm": {
+    "travel": 0.03557332561974363,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 943
+  },
+  "west.hand": {
+    "travel": 0.02718012004097932,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 689
+  },
+  "shade.north": {
+    "travel": 0.1289853539535111,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2563
+  },
+  "shade.west": {
+    "travel": 0.11252879725455375,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3199
+  },
+  "shade.south": {
+    "travel": 0.16862163228894692,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3375
+  },
+  "geometry": {
+    "fourHands": 4,
+    "independentlyRotatableShadows": 3,
+    "gapsClear": 4
+  }
+}

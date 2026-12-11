@@ -1,0 +1,196 @@
+{
+  "mantle": {
+    "travel": 0.12503933693914096,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 8311
+  },
+  "neck": {
+    "travel": 0.020429265987089204,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1012
+  },
+  "head": {
+    "travel": 0.047350541219994324,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2630
+  },
+  "L.upperarm": {
+    "travel": 0.0541507019960808,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2963
+  },
+  "L.forearm": {
+    "travel": 0.06437984233503057,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1887
+  },
+  "L.hand": {
+    "travel": 0.05573066414907675,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1758
+  },
+  "L.thigh": {
+    "travel": 0.06465499832499758,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3829
+  },
+  "L.shin": {
+    "travel": 0.05840418346296629,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1949
+  },
+  "L.foot": {
+    "travel": 0.058652373742722606,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2040
+  },
+  "R.upperarm": {
+    "travel": 0.054821589988996465,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 6671
+  },
+  "R.forearm": {
+    "travel": 0.07981060741352329,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3195
+  },
+  "R.hand": {
+    "travel": 0.05467313597517644,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2745
+  },
+  "R.thigh": {
+    "travel": 0.057046152229025086,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4855
+  },
+  "R.shin": {
+    "travel": 0.0655451101028238,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2383
+  },
+  "R.foot": {
+    "travel": 0.05171177444720068,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1811
+  },
+  "bearings": {
+    "travel": 0.051465130815038555,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1152
+  },
+  "sign.00": {
+    "travel": 0.01870406575377116,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.01": {
+    "travel": 0.020866194352682176,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.02": {
+    "travel": 0.019504283814289338,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.03": {
+    "travel": 0.01616285612392747,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.04": {
+    "travel": 0.015105491225624688,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.05": {
+    "travel": 0.017078957729927503,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.06": {
+    "travel": 0.01911000700583679,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.07": {
+    "travel": 0.01815547650929965,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.08": {
+    "travel": 0.016057036791444077,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.09": {
+    "travel": 0.016412652732857098,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.10": {
+    "travel": 0.019302192225446446,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.11": {
+    "travel": 0.021043057867145002,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.12": {
+    "travel": 0.019311109603883925,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.13": {
+    "travel": 0.016458240996575318,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.14": {
+    "travel": 0.015918219530082163,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.15": {
+    "travel": 0.018036922372589272,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.16": {
+    "travel": 0.019253477671971716,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.17": {
+    "travel": 0.01715339327990545,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.18": {
+    "travel": 0.014851462553387866,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.19": {
+    "travel": 0.01623760110620944,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.20": {
+    "travel": 0.01953254179718536,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "sign.21": {
+    "travel": 0.02088946868514729,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 44
+  },
+  "geometry": {
+    "clearMouthRays": 9,
+    "separateRotatingSigns": 22
+  }
+}

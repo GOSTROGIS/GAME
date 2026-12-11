@@ -1,4 +1,4 @@
-"""Finish the Shuttered Ward publication and record the public model, art and CI checks."""
+"""Publish a reviewed bestiary family and record the public model, art and CI checks."""
 import json
 import subprocess
 import sys
@@ -9,7 +9,12 @@ from urllib.request import Request, urlopen
 work = Path(__file__).resolve().parent
 pages = Path(sys.argv[1])
 python = sys.executable
-slugs = ['wax_nurse','night_physician']
+family = sys.argv[2] if len(sys.argv) > 2 else 'shuttered_ward'
+slugs = sys.argv[3:] or ['wax_nurse','night_physician']
+roster = json.loads((work/'GAME/assets/3d/actors/roster.json').read_text())
+members = {r['key'].split('/')[-1] for r in roster if r['family'] == family}
+assert slugs and set(slugs) <= members
+title = family.replace('_',' ').title()
 keys = ['bestiary/'+slug for slug in slugs]
 def run(args, cwd=work):
     subprocess.run(args, check=True, cwd=cwd)
@@ -21,10 +26,10 @@ for key in keys:
               for name in ['encounter-pose-review.json','webgl-pose-review.json','polish-source.json']]
     assert len(set(hashes)) == 1, (slug,hashes)
 
-run([python,work/'family-studio-sheet.py','shuttered_ward',*slugs])
-run([python,work/'release-actor-repairs.py',pages,'Complete Shuttered Ward encounter rigs and studio renders',*keys])
+run([python,work/'family-studio-sheet.py',family,*slugs])
+run([python,work/'release-actor-repairs.py',pages,f'Complete {title} encounter rigs and studio renders',*keys])
 sha = subprocess.check_output(['git','rev-parse','HEAD'],cwd=pages,text=True).strip()
-run([python,work/'check-four-public-families.py',pages,'--ward'])
+run([python,work/'check-four-public-families.py',pages,'--family',family])
 for t in ['data','assets3d','raster-art-validator','concept-art-privacy']:
     run(['node','tests/'+t+'.mjs'],pages)
 run([python,work/'GAME/tools/gallery/checkpoint-actors.py',work])
@@ -33,7 +38,7 @@ run(['git','add','--','actor-production'],repo)
 run(['git','-c','core.whitespace=cr-at-eol,-blank-at-eof','diff','--cached','--check'],repo)
 changes = subprocess.run(['git','diff','--cached','--quiet'],cwd=repo).returncode
 if changes == 1:
-    run(['git','commit','-qm','Save verification records for the Shuttered Ward gallery'],repo)
+    run(['git','commit','-qm',f'Save verification records for the {title} gallery'],repo)
     run(['git','push','origin','actor-production'],repo)
 else:
     assert changes == 0
@@ -47,7 +52,7 @@ for attempt in range(100):
         time.sleep(20)
         continue
     results = {r['name']:[r['status'],r['conclusion'],r['html_url']] for r in runs if r['head_sha']==sha}
-    (work/'shuttered-final-ci.json').write_text(json.dumps(results,indent=2))
+    (work/(family+'-final-ci.json')).write_text(json.dumps(results,indent=2))
     if all(results.get(k,['missing'])[0]=='completed' for k in ['Gallery Pages','Acceptance']):
         assert all(results[k][1]=='success' for k in ['Gallery Pages','Acceptance']), results
         print(sha, results)

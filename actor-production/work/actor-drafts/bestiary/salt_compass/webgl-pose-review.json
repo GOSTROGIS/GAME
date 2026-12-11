@@ -1,0 +1,13 @@
+{
+  "joint": "north.forearm",
+  "bones": 16,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2129,
+  "movedVertices": 101,
+  "peakTravelInModelDiagonals": 0.03873785931696022,
+  "changedPixels": 4998,
+  "modelPixels": 39072,
+  "animationClips": 0,
+  "model": "salt-compass-authored.glb",
+  "sha256": "c5033d8bc007076bcf48e17450d4b31ec83c18c328aea6ecc43a11169eff24bf"
+}

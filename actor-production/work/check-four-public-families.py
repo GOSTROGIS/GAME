@@ -10,6 +10,8 @@ actors = catalog['actors']
 families = {'black_sluice','echo_choir','glasswood','ossuary_vermin'}
 if '--ward' in sys.argv[2:]:
     families.add('shuttered_ward')
+if '--family' in sys.argv:
+    families = {sys.argv[sys.argv.index('--family')+1]}
 roster = json.loads((work/'GAME/assets/3d/actors/roster.json').read_text())
 selected = [row for row in roster if row['family'] in families]
 base = 'https://gostrogis.github.io/GAME/'
@@ -31,7 +33,7 @@ def check(row):
         path = 'models/'+section+'/'+key.replace('/','-')+'.webp'
         assert hashlib.sha256(live(path)).digest() == hashlib.sha256((pages/'dist/gallery'/path).read_bytes()).digest()
 assert len(actors) == len({a['sha256'] for a in actors.values()}) == 298
-assert len(selected) == (42 if len(families) == 5 else 36), [(f,len([r for r in selected if r['family']==f])) for f in families]
+assert selected and (len(families) == 1 or len(selected) == (42 if len(families) == 5 else 36)), [(f,len([r for r in selected if r['family']==f])) for f in families]
 for f in families:
     index = live('bestiary/families/'+f+'/')
     for row in selected:
