@@ -1,0 +1,25 @@
+{
+  "joints": 17,
+  "vertices": 10795,
+  "testedJoints": {
+    "Hand.1": {
+      "movedVertices": 1068,
+      "fixedVertices": 9727,
+      "peakTravel": 0.165036
+    },
+    "Head": {
+      "movedVertices": 5342,
+      "fixedVertices": 5453,
+      "peakTravel": 0.123642
+    }
+  },
+  "sha256": "f0af2aef58fd060e48975e0be4ad03c137367fc499e028154eb0c3959a062a6c",
+  "source": "da426c380665e6aef25b8ec9815a8c8d294fc2cc4ef21d8ff60e3325d94b460a",
+  "record": "878532281a7c643ecfd1a6a5aac3e0520529cc648d6d06d01710ec06881357c2",
+  "views": {
+    "study": "9968401d96550ae7b58debd203550bc77ca1f4712659c33735d0ad7e3a41900f",
+    "side": "e8248518ea140d3cd052ffa4e59d1606fe824fb8992ca85a100408c6f182b74b",
+    "rear": "19aeba9a1911d948fb46e8477064612fbf90dcc5f516c79712d15fa0a7c4fa9d",
+    "combat": "b39c5c119367c6b28c07cc9b2c3f32a21be99ee0119f3020ab4e5302c3b440a9"
+  }
+}
