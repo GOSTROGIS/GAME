@@ -228,7 +228,7 @@ def validate(file):
         bone.rotation_euler=(0,0,0);bpy.context.view_layer.update()
     error=np.max(np.abs(geometry()-rest));assert error<.0001
     return {'vertices':len(rest),'bones':len(arm.pose.bones),'controls':outcome,'restError':float(error)}
-for lib in ['mammals.py','wetlands.py','invertebrates.py','finish.py','wrap.py']:
+for lib in ['mammals.py','wetlands.py','invertebrates.py','finish.py','wrap.py','skate.py']:
     if (here/lib).exists():exec(compile((here/lib).read_text(encoding='utf-8-sig'),lib,'exec'))
 for record in records['beasts']:
     k=record['id']

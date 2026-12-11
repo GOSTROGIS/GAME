@@ -62,7 +62,8 @@ try {
     renderer.toneMapping = T.ACESFilmicToneMapping;
     const meshes=[], bones=[];
     root.traverse(o=>{ if(o.isSkinnedMesh)meshes.push(o); if(o.isBone)bones.push(o); });
-    const bone=bones.find(b=>b.parent?.isBone && b.children.some(c=>c.isBone)) || bones.find(b=>b.parent?.isBone);
+    const candidates=bones.filter(b=>b.parent?.isBone && b.children.some(c=>c.isBone));
+    const bone=bones.find(b=>b.name==='Ring10') || candidates[0] || bones.find(b=>b.parent?.isBone);
     if(!bone || !meshes.length)throw Error('No deforming skeleton');
     const joint=bone.name;
     function sample(){

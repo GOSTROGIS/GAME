@@ -1,0 +1,59 @@
+{
+  "id": "vigil_stag",
+  "sha256": "9b044ea2985479a21621a648ff3ad20a238e4295a286558c895705100e8f00b4",
+  "referenceSha256": "685cf69d1c3bad670e2f14b5f8c3720da755b4ba5a9f5062672af34206fdd782",
+  "views": {
+    "front": "50fada30c28a3853ac27a09d4ac52272c92c838662e2b74c48cba9490da95ea4",
+    "side": "7689a6b7f8093fd1faa1ff846656114787825d4ebdc77c4be725127e6bc95489",
+    "rear": "0955b5fc29f15965e24ef448dc6e5e02e1e6b79d63f76d423cee50d5773245c8",
+    "combat": "10c0e445b12d6b215f7b4d2fc97c629b1210f0801f6644f7e6efa7003aa71a67"
+  },
+  "pose": {
+    "vertices": 20441,
+    "bones": 11,
+    "controls": {
+      "Neck": {
+        "movedVertices": 10863,
+        "stationaryVertices": 9578,
+        "peakTravel": 0.862166
+      },
+      "Head": {
+        "movedVertices": 5509,
+        "stationaryVertices": 14932,
+        "peakTravel": 0.594803
+      },
+      "ForeFar.Lower": {
+        "movedVertices": 496,
+        "stationaryVertices": 19945,
+        "peakTravel": 0.171811
+      }
+    },
+    "restError": 1.1920928955078125e-7
+  },
+  "visualDecisions": [
+    "Two independently branching antler beams follow the asymmetric painted rack; individual tines carry dangling patient wrist tags.",
+    "Bony deer hips, straight hocks, narrow cloven feet and lifted chin distinguish the stag from the courser.",
+    "The long front stole and neck filaments wrap around the chest.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "vigil_stag-rear.webp",
+    "sha256": "ad3289dd0a7ed71b4978556cf82ecf121b59ee82b4a0a6c0108ae52f985353d4",
+    "centerPercent": [
+      42,
+      47
+    ]
+  },
+  "webgl": {
+    "sha256": "9b044ea2985479a21621a648ff3ad20a238e4295a286558c895705100e8f00b4",
+    "joint": "Neck",
+    "bones": 11,
+    "meshes": 12,
+    "sampledVertices": 5729,
+    "movedVertices": 2890,
+    "peakTravelInModelDiagonals": 0.17232720614549837,
+    "changedPixels": 4222,
+    "modelPixels": 7992,
+    "animationClips": 0
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "7027a4b2a6ecc0edab915fb994a494faecc6b44292ffb25b7e4840adf588941f",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.17559936461203574,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2648728239580024,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.26419197443944126,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.21168028059278868,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.08917277860128521,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.023074132033686363,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.023074140958375518,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.2494405670429731,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "dane_crook",
+  "referenceSha256": "c1a46a6c29202347d925bf25714506ca72c67ce5c30e5f77f53c3c28fe3a0137",
+  "rearReferenceSha256": "9e610bab849d317ef0297b5a647a4c4eb3fea98bb8c6653e2aff429bbd954bb3",
+  "views": {
+    "front": "75ba96c64cda6a864f770d9af75764b9cbf84a4f570077f58a259d8a99f95390",
+    "side": "bef4095dae9066b3e1e89979da5161cc8ab3f0b3f21e9f9d8aa7624aa9d31fbb",
+    "rear": "6a2ca191350807598ae4425b0b4f89f675fee8087720d3e00b3639fbc56aa90f",
+    "combat": "1e7996e91f7566463362040ec9dc0a056078b80f12104f00c36b26a947fbf88a"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.17559936461203574,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2648728239580024,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.26419197443944126,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.21168028059278868,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.08917277860128521,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.023074132033686363,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.023074140958375518,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.2494405670429731,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 74475,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Wandering shepherd with curled staff, extended right palm, and a mantle crossing his rib cage."
+  ],
+  "embeddedImages": 2
+}

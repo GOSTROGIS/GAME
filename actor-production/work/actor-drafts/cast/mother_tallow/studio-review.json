@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "67fa6f388670f4ee1ce59afada52a4d3eec50fa1960d5fcb8b8b999fdfff1fe5",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.1654130469169695,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.25761968633473503,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.18447645123495715,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.2203639260087715,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.0814516369762841,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.03849570503143243,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.06340930111941294,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.17621123025451405,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "mother_tallow",
+  "referenceSha256": "727a29239a1db44c3ae09073781daf89e01b04d8844decc9cdfd98af5bff8677",
+  "rearReferenceSha256": "72373416c508f336fa5d08c4edccb2cded230c806872f4c65ee4261f7fd23157",
+  "views": {
+    "front": "fde30aabc88c2f5cee6df4231e92a162bc61a434eb077789eec1e3db2b227be4",
+    "side": "c24a7a3cd0605c54ecc21dc77385b7da2a9eb5843697177f56a09682e8122f0b",
+    "rear": "0926c2d95d72bd401a35e94f775bda7f09038e87277e2db2efbc87719a84cee8",
+    "combat": "21ed5617558fd3b7ad3f8f11e7c1e4155a0b01e52c46698722ea9fb7a9cdb197"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.1654130469169695,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.25761968633473503,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.18447645123495715,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.2203639260087715,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.0814516369762841,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.03849570503143243,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.06340930111941294,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.17621123025451405,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 75710,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Barefoot matron holds a bowl at the waist and lifts her long serving spoon to taste the broth."
+  ],
+  "embeddedImages": 2
+}

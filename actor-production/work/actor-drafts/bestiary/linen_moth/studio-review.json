@@ -1,0 +1,58 @@
+{
+  "id": "linen_moth",
+  "sha256": "8b49fd1703ed6693cc28c37f34c60c2e74bf284feea4f629deab893203b7d008",
+  "referenceSha256": "8ff5e32b60e6a4b64099e90ae0913aa06035c8202da3c20e27b422011e875709",
+  "views": {
+    "front": "f775a4ed2efa6b7575e0949da403da49c28fe7ad837355c3dc8b9510b3eed11e",
+    "side": "ab7b4b4c8f033cdd0d164224153ff978dd0b321ebbe9638b205f6ceaf722e67e",
+    "rear": "b5a15a873d8565ca483b6c05f6ea533cd809526f72cc7b03c0961775806bf4f4",
+    "combat": "bc28bd5b4ece5d80c8ef16ab109a1926b41521f2c85bdbe0964a67d85415811c"
+  },
+  "pose": {
+    "vertices": 6517,
+    "bones": 24,
+    "controls": {
+      "Thorax abdomen0": {
+        "movedVertices": 1171,
+        "stationaryVertices": 5346,
+        "peakTravel": 0.304944
+      },
+      "Thorax abdomen1": {
+        "movedVertices": 449,
+        "stationaryVertices": 6068,
+        "peakTravel": 0.245166
+      },
+      "neutral_bone": {
+        "movedVertices": 50,
+        "stationaryVertices": 6467,
+        "peakTravel": 0.600466
+      }
+    },
+    "restError": 0
+  },
+  "visualDecisions": [
+    "Two independent pairs of pleated linen wings carry separate scalloped margins.",
+    "Feather-combed antennae and a segmented furry abdomen retain the moth silhouette.",
+    "Supplementary rear-painting material was sampled for fittings, hairs or surface details on the volumetric mesh."
+  ],
+  "reversePainting": {
+    "source": "linen_moth-rear.webp",
+    "sha256": "7f9337339b73483042350a95822adad4fea721164decc10f8b1eb21409667270",
+    "centerPercent": [
+      71,
+      34
+    ]
+  },
+  "webgl": {
+    "sha256": "8b49fd1703ed6693cc28c37f34c60c2e74bf284feea4f629deab893203b7d008",
+    "joint": "Thorax_abdomen0",
+    "bones": 24,
+    "meshes": 10,
+    "sampledVertices": 4345,
+    "movedVertices": 1147,
+    "peakTravelInModelDiagonals": 0.019030294113409733,
+    "changedPixels": 702,
+    "modelPixels": 10142,
+    "animationClips": 0
+  }
+}

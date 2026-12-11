@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "739c01415f667430e02b5080fe65ea048e41e39dcec3dd2334b2ec50a2432aad",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.1889039583905723,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.27518568661351467,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.20083852192112034,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.24835083144354647,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.08641451163770293,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.0230740062419742,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.02307400080552457,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.05067956381248711,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "iria_lens",
+  "referenceSha256": "b53779b1127a314a40eec96e6f8d6b6cdafbecc85635f0cc9f65dc83ca171d57",
+  "rearReferenceSha256": "b0595d14c25247abdc1afa3e002792230adfbc7d5d740898fef953d20d549b93",
+  "views": {
+    "front": "41cd6c65ff5e5f3afc8ee5aa23c5c6a2868f5427f8b802ce06097930aa1f9d5d",
+    "side": "f10273819e19faa3021832c0d6dd57830f14f769700394d505b2dd0eaee37cb4",
+    "rear": "ab4726bac39375b23141fa80bdd09dd7db8f703e24b82ccdaf92db48b615c0cc",
+    "combat": "d3666ef97517b0872c38f52de495fafd87a5b52d9ea49b3730f4ec7fda28cb70"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.1889039583905723,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.27518568661351467,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.20083852192112034,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.24835083144354647,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.08641451163770293,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.0230740062419742,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.02307400080552457,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.05067956381248711,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 78857,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "One hand lifts a tall reading glass and the other polishes a smaller lens. Seven lenses cascade along the diagonal overskirt."
+  ],
+  "embeddedImages": 2
+}

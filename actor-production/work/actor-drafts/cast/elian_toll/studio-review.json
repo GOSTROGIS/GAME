@@ -1,0 +1,107 @@
+{
+  "model": "model.glb",
+  "sha256": "cc477a890f47845d42d391bf9493f68931f98992f707394031e5897f44d8d2ca",
+  "independentControls": {
+    "wing.L": {
+      "travel": 0.17329791182053736,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "wing.R": {
+      "travel": 0.2770264131704121,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "pinions.L": {
+      "travel": 0.20325650506015813,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "pinions.R": {
+      "travel": 0.2092503318343252,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "head": {
+      "travel": 0.07829300499248551,
+      "fixed": "shin.L",
+      "drift": 0.0
+    },
+    "hand.L": {
+      "travel": 0.02976990784860146,
+      "fixed": "pinions.R",
+      "drift": 0.0
+    },
+    "hand.R": {
+      "travel": 0.04943545869584965,
+      "fixed": "pinions.L",
+      "drift": 0.0
+    },
+    "implement": {
+      "travel": 0.06075849450562048,
+      "fixed": "shin.L",
+      "drift": 0.0
+    }
+  },
+  "clips": {},
+  "wingSweep": {},
+  "id": "elian_toll",
+  "referenceSha256": "7d21d3d319b1ba2c2178b988a169ba350c2ceaa728ba5c28201da456d462552e",
+  "rearReferenceSha256": "c1a2e3a65986527aa7cbcd46ea1074a3f4a8fd6eb19cdecb11fe67c47e4737fd",
+  "views": {
+    "front": "e92a35d9ac05e594585d144b5a590ab170a52b14f24985993031fbfd2e522606",
+    "side": "48b9618e362d32221954fb3a5a21adf048bb3200b074791b1a03d4ce971382e7",
+    "rear": "c354ecde289c8d1727924b2c3d044f15e6ff56c468c83e2ce17a47611ccadda9",
+    "combat": "ddea04c035d2e4f29f26f2c029320682ab381419c5fb135059de8e913e88a682"
+  },
+  "pose": {
+    "controls": {
+      "wing.L": {
+        "travel": 0.17329791182053736,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "wing.R": {
+        "travel": 0.2770264131704121,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "pinions.L": {
+        "travel": 0.20325650506015813,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "pinions.R": {
+        "travel": 0.2092503318343252,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "head": {
+        "travel": 0.07829300499248551,
+        "fixed": "shin.L",
+        "drift": 0.0
+      },
+      "hand.L": {
+        "travel": 0.02976990784860146,
+        "fixed": "pinions.R",
+        "drift": 0.0
+      },
+      "hand.R": {
+        "travel": 0.04943545869584965,
+        "fixed": "pinions.L",
+        "drift": 0.0
+      },
+      "implement": {
+        "travel": 0.06075849450562048,
+        "fixed": "shin.L",
+        "drift": 0.0
+      }
+    },
+    "vertices": 75690,
+    "bones": 21
+  },
+  "visualDecisions": [
+    "Bowed ringer cradles his chest bell. Twin hanging clappers and a split skirt frame the advanced left foot."
+  ],
+  "embeddedImages": 2
+}

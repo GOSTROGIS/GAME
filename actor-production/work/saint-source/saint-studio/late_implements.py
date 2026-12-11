@@ -52,3 +52,15 @@ elif kind=='thorn':
         for k in range(2):
             b=p3((tx+sign*(3+2*k),yy-2*k),front)
             ribbon('Graft · translucent leaf bud',[b,b+V((sign*4,-5,1)),b+V((sign*(8+3*k),-9-k,2))],[.5,2.3,.06],pk,pinion,.74)
+elif kind=='keys':
+    handpoint=arms[1][-1]
+    bunch=p3((ux,uy),front)
+    ps=[handpoint+V((0,2,1)),handpoint.lerp(bunch,.40)+V((-2,1,0)),bunch+V((0,-2,0))]
+    pipe('Ward keys · leather suspension',ps,[.91,.68,.55],'hand.L',silk,8,14)
+    for j in range(8):
+        p=curve(ps,j/8);loop('Ward keys · interlocking brass links',p,.67 if j%2==0 else 1.04,1.25,'hand.L',rim,.27,17)
+    loop('Ward keys · master ring',bunch+V((0,2,0)),5.1,4.2,'hand.L',rim,.70,38)
+    for component in parts.values():
+        vertices,faces,uvs,groups=component
+        for i,(xx,yy,zz) in enumerate(vertices):
+            if groups[i]=='implement' and 300-zz/scale>130:groups[i]='hand.L'
