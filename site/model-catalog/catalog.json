@@ -1,5 +1,5 @@
 {
-  "revision": "d1488da2733a525cba2ff3ba3ad5bab0292dbe28",
+  "revision": "bd78626358fb51601b627ac2948727cc6158f0e6",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3170,25 +3170,25 @@
       }
     },
     "bestiary/eastmost_penitent": {
-      "model": "work/actor-drafts/bestiary/eastmost_penitent/textured.glb",
-      "sha256": "040a86520473e2fd8c108e09833b7763123cc4508d090886606b2abfa10c2596",
-      "bytes": 2831904,
+      "model": "work/actor-drafts/bestiary/eastmost_penitent/eastmost-penitent-authored.glb",
+      "sha256": "37d1866e127efbc902161253f13b11f9208b29dfbebc8227606ea7aec91f66fe",
+      "bytes": 7493904,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796964587,
+        "commit": "bd78626358fb51601b627ac2948727cc6158f0e6"
       }
     },
     "bestiary/destination_without_land": {
-      "model": "work/actor-drafts/bestiary/destination_without_land/textured.glb",
-      "sha256": "1aff60b23e72cd9a6531ca59b897ee7e29fdd8af1080cf42bb4d731acdfe6343",
-      "bytes": 4604028,
+      "model": "work/actor-drafts/bestiary/destination_without_land/destination-without-land-authored.glb",
+      "sha256": "15c599b5a9a352c98dcb30ab23b42d27a9e0a5554ff5b1336be1689e893a0d2f",
+      "bytes": 12665808,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796964587,
+        "commit": "bd78626358fb51601b627ac2948727cc6158f0e6"
       }
     },
     "bestiary/root_fingerling": {
