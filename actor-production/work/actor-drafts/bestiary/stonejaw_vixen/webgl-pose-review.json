@@ -1,0 +1,13 @@
+{
+  "joint": "jaw",
+  "bones": 20,
+  "skinnedMeshes": 22,
+  "sampledVertices": 3777,
+  "movedVertices": 339,
+  "peakTravelInModelDiagonals": 0.06859099242768998,
+  "changedPixels": 2669,
+  "modelPixels": 67504,
+  "animationClips": 0,
+  "model": "stonejaw-vixen-authored.glb",
+  "sha256": "068e2cb83d9790f53b850bb83a48ef957d100a36e1a6018f4573c0395bd1254d"
+}

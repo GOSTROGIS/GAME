@@ -1,0 +1,80 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.05260967130316874,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.0.1": {
+      "travel": 0.03824858234591432,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "arm.1.0": {
+      "travel": 0.04756591475101381,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.1.1": {
+      "travel": 0.075041073375415,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "leg.0.0": {
+      "travel": 0.0771613438348048,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.08632159521589054,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "leg.1.0": {
+      "travel": 0.07668733421139945,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.0900024074828269,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "half.0": {
+      "travel": 0.11995872375015852,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3099
+    },
+    "half.1": {
+      "travel": 0.11855748082954659,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3639
+    },
+    "mask.0": {
+      "travel": 0.054122260646155565,
+      "otherControlP90": 0.0,
+      "sampledVertices": 739
+    },
+    "mask.1": {
+      "travel": 0.05412197251024933,
+      "otherControlP90": 0.0,
+      "sampledVertices": 739
+    },
+    "staff": {
+      "travel": 0.22706484989926998,
+      "otherControlP90": 0.0,
+      "sampledVertices": 392
+    }
+  },
+  "geometry": {
+    "throughRays": 15,
+    "totalGapRays": 15,
+    "bracketSwing": {
+      "half.0": 0.50547
+    },
+    "independentStaff": {
+      "staff": 0.735309
+    },
+    "staffSpan": 2.6999998539686203
+  }
+}

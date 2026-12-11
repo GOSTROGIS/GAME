@@ -1,0 +1,13 @@
+{
+  "joint": "fault.1",
+  "bones": 20,
+  "skinnedMeshes": 19,
+  "sampledVertices": 6209,
+  "movedVertices": 1740,
+  "peakTravelInModelDiagonals": 0.03265078337544538,
+  "changedPixels": 540,
+  "modelPixels": 93022,
+  "animationClips": 0,
+  "model": "warm-cairn-ram-authored.glb",
+  "sha256": "35fe3cafefeb9c53c77e1c1ebd9cbc3f94a8edca2416483bdcffc95bcf057d9a"
+}

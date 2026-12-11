@@ -1,0 +1,13 @@
+{
+  "joint": "seal.4",
+  "bones": 17,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2381,
+  "movedVertices": 169,
+  "peakTravelInModelDiagonals": 0.005840826387829785,
+  "changedPixels": 210,
+  "modelPixels": 68078,
+  "animationClips": 0,
+  "model": "smoke-notary-authored.glb",
+  "sha256": "c2261b0941c70f2612cc4c38b7da3e92c55c0de6fedb60ee9e048dac59fbdb57"
+}

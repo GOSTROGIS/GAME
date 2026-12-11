@@ -1,0 +1,18 @@
+{
+  "separateSequence": [
+    "flint.0",
+    "flint.1",
+    "flint.2",
+    "flint.3",
+    "flint.4",
+    "flint.5",
+    "flint.6"
+  ],
+  "independentFootTravelByBodyLength": {
+    "hind.R.foot": 0.048844449486162345,
+    "hind.L.foot": 0.05434405348430496,
+    "fore.L.foot": 0.050330665235360075,
+    "fore.R.foot": 0.057917248968499445
+  },
+  "sha256": "ae146db2a5453aeabac4242c794402135a0699fc76fc62e07e32b3ca49dc21ee"
+}

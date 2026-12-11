@@ -1,0 +1,13 @@
+{
+  "joint": "satellite.1",
+  "bones": 20,
+  "skinnedMeshes": 7,
+  "sampledVertices": 1316,
+  "movedVertices": 244,
+  "peakTravelInModelDiagonals": 0.012679407403481877,
+  "changedPixels": 952,
+  "modelPixels": 86350,
+  "animationClips": 0,
+  "model": "antlered-cairn-authored.glb",
+  "sha256": "b0725ca72f78b97f67bea0725c4585b2b70cb1579e710fe0cdcf40d75578d7a4"
+}

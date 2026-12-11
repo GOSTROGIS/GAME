@@ -1,0 +1,68 @@
+{
+  "sha256": "b1659f14ed328fc9bba4ab1b5503316a97dc64ea937a938961f28aac48845748",
+  "geometry": {
+    "hingeSwing": 0.1465101347170877,
+    "latchLift": {
+      "latch": 0.021775
+    },
+    "recessDepth": 58.88654708862305,
+    "stationaryJamb": 0.0
+  },
+  "articulation": {
+    "arm.0.0": {
+      "travel": 0.05413610106149682,
+      "otherControlP90": 0.0,
+      "sampledVertices": 608
+    },
+    "arm.0.1": {
+      "travel": 0.08559683308580762,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "arm.1.0": {
+      "travel": 0.05526379612815748,
+      "otherControlP90": 0.0,
+      "sampledVertices": 608
+    },
+    "arm.1.1": {
+      "travel": 0.08208326287228483,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "leg.0.0": {
+      "travel": 0.059775123438701366,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.09366424898911438,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "leg.1.0": {
+      "travel": 0.06407524962630258,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.09664757642989195,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "door": {
+      "travel": 0.10677907088200396,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8
+    },
+    "latch": {
+      "travel": 0.006529748983924329,
+      "otherControlP90": 0.0,
+      "sampledVertices": 90
+    },
+    "head": {
+      "travel": 0.04168436253549059,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1649
+    }
+  }
+}

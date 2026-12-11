@@ -1,0 +1,13 @@
+{
+  "joint": "arm.1.1",
+  "bones": 12,
+  "skinnedMeshes": 4,
+  "sampledVertices": 2096,
+  "movedVertices": 269,
+  "peakTravelInModelDiagonals": 0.05866889661305119,
+  "changedPixels": 9073,
+  "modelPixels": 83376,
+  "animationClips": 0,
+  "model": "ash-husk-authored.glb",
+  "sha256": "908f32243c4eb2f8fe7fbf5ee61ce4e0bc6d78888557db9e2ffb721811c78e69"
+}

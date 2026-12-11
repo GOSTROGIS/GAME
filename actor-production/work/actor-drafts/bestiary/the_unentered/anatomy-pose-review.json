@@ -1,0 +1,97 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.042087274954424034,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.0.1": {
+      "travel": 0.07728555406169951,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2725
+    },
+    "arm.1.0": {
+      "travel": 0.04073280538472866,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.1.1": {
+      "travel": 0.08185366801493917,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2725
+    },
+    "leg.0.0": {
+      "travel": 0.08590760762277362,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.08687186436712888,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "leg.1.0": {
+      "travel": 0.08563995393773126,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.09342270188927128,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "tablet.0": {
+      "travel": 0.016854054698443952,
+      "otherControlP90": 0.0,
+      "sampledVertices": 52
+    },
+    "tablet.1": {
+      "travel": 0.020904237735038786,
+      "otherControlP90": 0.0,
+      "sampledVertices": 52
+    },
+    "tablet.2": {
+      "travel": 0.018997506361756247,
+      "otherControlP90": 0.0,
+      "sampledVertices": 52
+    },
+    "tablet.3": {
+      "travel": 0.01596631056306363,
+      "otherControlP90": 0.0,
+      "sampledVertices": 52
+    },
+    "tablet.4": {
+      "travel": 0.01844993271909592,
+      "otherControlP90": 0.0,
+      "sampledVertices": 52
+    },
+    "tablet.5": {
+      "travel": 0.022255575709918058,
+      "otherControlP90": 0.0,
+      "sampledVertices": 52
+    },
+    "tablet.6": {
+      "travel": 0.017877398529735713,
+      "otherControlP90": 0.0,
+      "sampledVertices": 52
+    },
+    "head": {
+      "travel": 0.04245304285355405,
+      "otherControlP90": 0.0,
+      "sampledVertices": 6418
+    }
+  },
+  "geometry": {
+    "sevenEdgeOnProjectedWidths": [
+      0.2064,
+      0.2539,
+      0.1431,
+      0.1617,
+      0.1415,
+      0.2599,
+      0.197
+    ],
+    "clearHoodSightlines": 15,
+    "tabletThicknessPixels": 3.8
+  }
+}

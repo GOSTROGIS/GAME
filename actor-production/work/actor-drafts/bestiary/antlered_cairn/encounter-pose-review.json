@@ -1,0 +1,15 @@
+{
+  "sampledOriginalRockVertices": {
+    "satellite.0": 191,
+    "satellite.1": 434
+  },
+  "headTurn": 0.11919519804983834,
+  "stationarySatellitesDuringTurn": 0.0,
+  "independentFootTravelByBodyLength": {
+    "hind.R.foot": 0.05274734469596245,
+    "hind.L.foot": 0.0551238085926718,
+    "fore.L.foot": 0.04499525872631258,
+    "fore.R.foot": 0.05114745462316995
+  },
+  "sha256": "b0725ca72f78b97f67bea0725c4585b2b70cb1579e710fe0cdcf40d75578d7a4"
+}

@@ -1,0 +1,112 @@
+{
+  "sha256": "c2261b0941c70f2612cc4c38b7da3e92c55c0de6fedb60ee9e048dac59fbdb57",
+  "geometry": {
+    "independentSealRotations": [
+      [
+        0.0409693591529591,
+        1.9082797281243946e-07
+      ],
+      [
+        0.04096924721574613,
+        1.9082797281243946e-07
+      ],
+      [
+        0.040969457219328764,
+        1.9082797281243946e-07
+      ],
+      [
+        0.04096937204099648,
+        1.9082797281243946e-07
+      ],
+      [
+        0.040969360615730595,
+        1.9082797281243946e-07
+      ],
+      [
+        0.04096940437917602,
+        1.884864366154897e-07
+      ]
+    ],
+    "numberOfSeparateDies": 6,
+    "rotatableCowl": {
+      "head": 0.191512
+    }
+  },
+  "articulation": {
+    "arm.0.0": {
+      "travel": 0.04528274840246881,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.0.1": {
+      "travel": 0.08590924849280057,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1674
+    },
+    "arm.1.0": {
+      "travel": 0.04806985322873067,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.1.1": {
+      "travel": 0.08356924552754763,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1674
+    },
+    "leg.0.0": {
+      "travel": 0.07640048576108258,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.10199591974627902,
+      "otherControlP90": 0.0,
+      "sampledVertices": 832
+    },
+    "leg.1.0": {
+      "travel": 0.08727947004416949,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.1075407349072471,
+      "otherControlP90": 0.0,
+      "sampledVertices": 832
+    },
+    "seal.0": {
+      "travel": 0.022498929236825897,
+      "otherControlP90": 0.0,
+      "sampledVertices": 490
+    },
+    "seal.1": {
+      "travel": 0.019181423637313337,
+      "otherControlP90": 0.0,
+      "sampledVertices": 490
+    },
+    "seal.2": {
+      "travel": 0.024130574706610758,
+      "otherControlP90": 0.0,
+      "sampledVertices": 490
+    },
+    "seal.3": {
+      "travel": 0.017596893678916578,
+      "otherControlP90": 0.0,
+      "sampledVertices": 490
+    },
+    "seal.4": {
+      "travel": 0.025252621389539473,
+      "otherControlP90": 0.0,
+      "sampledVertices": 490
+    },
+    "seal.5": {
+      "travel": 0.031157225298311792,
+      "otherControlP90": 0.0,
+      "sampledVertices": 490
+    },
+    "head": {
+      "travel": 0.05981710374002187,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1170
+    }
+  }
+}

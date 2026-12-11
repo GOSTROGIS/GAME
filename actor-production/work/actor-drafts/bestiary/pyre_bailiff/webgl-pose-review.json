@@ -1,0 +1,13 @@
+{
+  "joint": "stamp",
+  "bones": 12,
+  "skinnedMeshes": 6,
+  "sampledVertices": 2579,
+  "movedVertices": 1149,
+  "peakTravelInModelDiagonals": 0.029862985257229902,
+  "changedPixels": 6400,
+  "modelPixels": 81412,
+  "animationClips": 0,
+  "model": "pyre-bailiff-authored.glb",
+  "sha256": "482fc4695fdcbe6a20e11f1702ae6868b5f78b65e2c628137e8d6bcbc8c34e12"
+}

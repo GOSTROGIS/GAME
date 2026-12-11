@@ -1,0 +1,73 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.04484561719975724,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1373
+    },
+    "arm.0.1": {
+      "travel": 0.07324531151383347,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1308
+    },
+    "arm.1.0": {
+      "travel": 0.04355857111825626,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1373
+    },
+    "arm.1.1": {
+      "travel": 0.08291976705374586,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1308
+    },
+    "leg.0.0": {
+      "travel": 0.10486271611933662,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.08452445850542267,
+      "otherControlP90": 0.0,
+      "sampledVertices": 738
+    },
+    "leg.1.0": {
+      "travel": 0.10220746142733649,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.08005386282468191,
+      "otherControlP90": 0.0,
+      "sampledVertices": 738
+    },
+    "jaw": {
+      "travel": 0.05582764671067919,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1752
+    },
+    "teeth": {
+      "travel": 0.03268142054908342,
+      "otherControlP90": 0.0,
+      "sampledVertices": 64
+    },
+    "bundle": {
+      "travel": 0.06233108905044851,
+      "otherControlP90": 0.0,
+      "sampledVertices": 40
+    },
+    "head": {
+      "travel": 0.06266371296608036,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2846
+    }
+  },
+  "geometry": {
+    "slotBehindLip": 13.755626678466797,
+    "carbonTeethCount": 16,
+    "jawCarriesTeethThrough": 0.18921794864557567,
+    "stillDocket": 0.0,
+    "independentPaperTeeth": {
+      "teeth": 0.095861
+    }
+  }
+}

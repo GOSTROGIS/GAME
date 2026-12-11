@@ -1,0 +1,60 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.05571068231494814,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.0.1": {
+      "travel": 0.07931438252388207,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1308
+    },
+    "arm.1.0": {
+      "travel": 0.05817207602312766,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.1.1": {
+      "travel": 0.07647973704743079,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1308
+    },
+    "leg.0.0": {
+      "travel": 0.08012616381756049,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.11051394694665512,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "leg.1.0": {
+      "travel": 0.08656168598743567,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.09402597760994544,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "stamp": {
+      "travel": 0.1687820197135181,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2699
+    },
+    "head": {
+      "travel": 0.052537381033802726,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2176
+    }
+  },
+  "geometry": {
+    "planarSealNormalToGround": 1.0,
+    "stampReach": 0.5797441971268553,
+    "twoBootsDrift": 0.0,
+    "faceDiameter": 90
+  }
+}

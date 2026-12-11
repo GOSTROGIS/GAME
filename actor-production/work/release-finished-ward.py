@@ -14,9 +14,10 @@ family = sys.argv[2] if len(sys.argv) > 2 else 'shuttered_ward'
 slugs = sys.argv[3:] or ['wax_nurse','night_physician']
 roster = json.loads((work/'GAME/assets/3d/actors/roster.json').read_text())
 category = 'cast' if family == 'cast' else 'bestiary'
-members = {r['key'].split('/')[-1] for r in roster if r['family'] == family or (category=='cast' and r['key'].startswith('cast/'))}
+families = family.split(',')
+members = {r['key'].split('/')[-1] for r in roster if r['family'] in families or (category=='cast' and r['key'].startswith('cast/'))}
 assert slugs and set(slugs) <= members
-title = family.replace('_',' ').title()
+title = ' and '.join(f.replace('_',' ').title() for f in families)
 keys = [category+'/'+slug for slug in slugs]
 def run(args, cwd=work):
     subprocess.run(args, check=True, cwd=cwd)
@@ -29,7 +30,10 @@ for key in keys:
     assert len(set(hashes)) == 1, (slug,hashes)
 
 if category == 'bestiary':
-    run([python,work/'family-studio-sheet.py',family,*slugs])
+    for f in families:
+        selected = [r['key'].split('/')[-1] for r in roster if r['family']==f and r['key'].split('/')[-1] in slugs]
+        assert selected
+        run([python,work/'family-studio-sheet.py',f,*selected])
 partial = os.environ.get('GALLERY_RELEASE_MODE') == 'partial'
 message = f'Complete {title} encounter rigs and studio renders' if category == 'bestiary' else 'Refine ' + ', '.join(r['name'] for r in roster if r['key'] in keys) + ' with articulated portrait details'
 if partial:
@@ -37,7 +41,9 @@ if partial:
 run([python,work/'release-actor-repairs.py',pages,message,*keys])
 sha = subprocess.check_output(['git','rev-parse','HEAD'],cwd=pages,text=True).strip()
 if category == 'bestiary':
-    run([python,work/'check-four-public-families.py',pages,'--family',family,*(['--forms',*slugs] if partial else [])])
+    for f in families:
+        selected = [r['key'].split('/')[-1] for r in roster if r['family']==f and r['key'].split('/')[-1] in slugs]
+        run([python,work/'check-four-public-families.py',pages,'--family',f,*(['--forms',*selected] if partial else [])])
     run([python,work/'sync-open-art-review.py',pages])
 else:
     for key in keys:

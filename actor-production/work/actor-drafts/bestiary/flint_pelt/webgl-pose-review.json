@@ -1,0 +1,13 @@
+{
+  "joint": "flint.3",
+  "bones": 25,
+  "skinnedMeshes": 50,
+  "sampledVertices": 3876,
+  "movedVertices": 480,
+  "peakTravelInModelDiagonals": 0.026082083546599077,
+  "changedPixels": 1212,
+  "modelPixels": 57251,
+  "animationClips": 0,
+  "model": "flint-pelt-authored.glb",
+  "sha256": "ae146db2a5453aeabac4242c794402135a0699fc76fc62e07e32b3ca49dc21ee"
+}

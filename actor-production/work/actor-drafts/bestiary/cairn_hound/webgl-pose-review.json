@@ -1,0 +1,13 @@
+{
+  "joint": "jaw",
+  "bones": 23,
+  "skinnedMeshes": 17,
+  "sampledVertices": 1710,
+  "movedVertices": 616,
+  "peakTravelInModelDiagonals": 0.0540541741853668,
+  "changedPixels": 2340,
+  "modelPixels": 84974,
+  "animationClips": 0,
+  "model": "cairn-hound-authored.glb",
+  "sha256": "43f8bdd9a2e9603214e9c7c7a0519dcd8674638ed64ca15df86b9762acffdf6c"
+}

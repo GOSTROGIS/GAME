@@ -1,0 +1,12 @@
+{
+  "earRotationTravel": 0.2117869085697373,
+  "pinnedFeetDuringListening": 0.0,
+  "sampledOriginalEarVertices": 282,
+  "independentFootTravelByBodyLength": {
+    "hind.R.foot": 0.061921019918405915,
+    "hind.L.foot": 0.05443571810378782,
+    "fore.L.foot": 0.059147047606543816,
+    "fore.R.foot": 0.06480894861264667
+  },
+  "sha256": "530136d813aae42770c72397d9252ca99238dee319542d454fa71a3310301281"
+}

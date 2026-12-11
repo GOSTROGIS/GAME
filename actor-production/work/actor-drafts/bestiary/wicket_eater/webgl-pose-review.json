@@ -1,0 +1,13 @@
+{
+  "joint": "jaw",
+  "bones": 14,
+  "skinnedMeshes": 7,
+  "sampledVertices": 2373,
+  "movedVertices": 431,
+  "peakTravelInModelDiagonals": 0.030785225331537137,
+  "changedPixels": 1848,
+  "modelPixels": 81334,
+  "animationClips": 0,
+  "model": "wicket-eater-authored.glb",
+  "sha256": "d6d12d679c8e9656fa2eeb7dfa022cf9960911546674773e43a99dc374506c36"
+}

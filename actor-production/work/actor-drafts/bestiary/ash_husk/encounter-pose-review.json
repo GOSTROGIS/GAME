@@ -1,0 +1,68 @@
+{
+  "sha256": "908f32243c4eb2f8fe7fbf5ee61ce4e0bc6d78888557db9e2ffb721811c78e69",
+  "geometry": {
+    "flurryAndElbowTravel": {
+      "arm.0.0": 0.207795,
+      "arm.0.1": 0.404509,
+      "arm.1.0": 0.204911,
+      "arm.1.1": 0.403715
+    },
+    "fixedHemDuringInwardCuff": {
+      "arm.0.1": 0.404509,
+      "arm.1.1": 0.403715
+    },
+    "distinctSleeves": 2
+  },
+  "articulation": {
+    "arm.0.0": {
+      "travel": 0.06838082510657008,
+      "otherControlP90": 0.0,
+      "sampledVertices": 941
+    },
+    "arm.0.1": {
+      "travel": 0.12018613809480486,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5813
+    },
+    "arm.1.0": {
+      "travel": 0.06754305499079913,
+      "otherControlP90": 0.0,
+      "sampledVertices": 941
+    },
+    "arm.1.1": {
+      "travel": 0.11901056387518867,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5813
+    },
+    "leg.0.0": {
+      "travel": 0.09895432938242335,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.09961752358871058,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "leg.1.0": {
+      "travel": 0.09988711214845701,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.11381286661805222,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "head": {
+      "travel": 0.04968958865476822,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1965
+    },
+    "tablet": {
+      "travel": 0.027680677182645788,
+      "otherControlP90": 0.0,
+      "sampledVertices": 612
+    }
+  }
+}

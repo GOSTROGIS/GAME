@@ -1,0 +1,13 @@
+{
+  "joint": "shadow",
+  "bones": 13,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2321,
+  "movedVertices": 583,
+  "peakTravelInModelDiagonals": 0.1305958890884528,
+  "changedPixels": 54033,
+  "modelPixels": 79403,
+  "animationClips": 0,
+  "model": "tagless-stalker-authored.glb",
+  "sha256": "fe659db40aa7e1f1bb39e577dcd584b65ed5c80bdc7a72ace6a41a3f054b82d3"
+}

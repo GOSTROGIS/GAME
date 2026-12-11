@@ -1,0 +1,15 @@
+{
+  "headDrop": 0.12616535317495225,
+  "feetUnderLoweredHead": 0.0,
+  "leftAndRightFaults": [
+    0.024000032854478617,
+    0.023999990516467947
+  ],
+  "independentFootTravelByBodyLength": {
+    "hind.R.foot": 0.06638130134861624,
+    "fore.L.foot": 0.057443871253130156,
+    "hind.L.foot": 0.063355023755175,
+    "fore.R.foot": 0.05414565012157318
+  },
+  "sha256": "35fe3cafefeb9c53c77e1c1ebd9cbc3f94a8edca2416483bdcffc95bcf057d9a"
+}

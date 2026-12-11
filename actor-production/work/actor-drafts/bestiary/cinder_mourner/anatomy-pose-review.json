@@ -1,0 +1,67 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.05177169867478688,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.0.1": {
+      "travel": 0.07555578809606989,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "arm.1.0": {
+      "travel": 0.05289870901119547,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.1.1": {
+      "travel": 0.07688275320442953,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "leg.0.0": {
+      "travel": 0.09864773010886517,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.10274785492552099,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "leg.1.0": {
+      "travel": 0.10003093410489536,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.10566487400414494,
+      "otherControlP90": 0.0,
+      "sampledVertices": 810
+    },
+    "veil.L": {
+      "travel": 0.07786768151832503,
+      "otherControlP90": 0.0,
+      "sampledVertices": 651
+    },
+    "veil.R": {
+      "travel": 0.07788600390907166,
+      "otherControlP90": 0.0,
+      "sampledVertices": 651
+    },
+    "tag": {
+      "travel": 0.028591186367100903,
+      "otherControlP90": 0.0,
+      "sampledVertices": 612
+    }
+  },
+  "geometry": {
+    "veilFoldParting": {
+      "veil.L": 0.244744,
+      "veil.R": 0.245362
+    },
+    "oppositeFoldDrift": 0.0,
+    "independentTablet": true
+  }
+}

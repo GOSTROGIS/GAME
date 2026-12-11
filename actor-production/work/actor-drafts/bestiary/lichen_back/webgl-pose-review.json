@@ -1,0 +1,13 @@
+{
+  "joint": "cap.3",
+  "bones": 25,
+  "skinnedMeshes": 64,
+  "sampledVertices": 11604,
+  "movedVertices": 1584,
+  "peakTravelInModelDiagonals": 0.012948089108611727,
+  "changedPixels": 329,
+  "modelPixels": 91571,
+  "animationClips": 0,
+  "model": "lichen-back-authored.glb",
+  "sha256": "78bcfcdf09012ada51d751204e627963a16fe0464c50140060d9572d2af3ad0f"
+}

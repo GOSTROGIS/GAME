@@ -1,0 +1,13 @@
+{
+  "joint": "half.0",
+  "bones": 14,
+  "skinnedMeshes": 5,
+  "sampledVertices": 1908,
+  "movedVertices": 716,
+  "peakTravelInModelDiagonals": 0.0840048614227636,
+  "changedPixels": 35656,
+  "modelPixels": 70908,
+  "animationClips": 0,
+  "model": "redaction-warden-authored.glb",
+  "sha256": "0a3816657c1699ddd6902bf50fe78ba7f3faf06c38ab5b8546476a588d612970"
+}

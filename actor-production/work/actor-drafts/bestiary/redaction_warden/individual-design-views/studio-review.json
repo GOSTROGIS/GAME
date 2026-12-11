@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "56257e967bbb852a43013d1b725920826b484ede15f78fb4257852677cf96048",
+  "model": "redaction-warden-authored.glb",
+  "sha256": "0a3816657c1699ddd6902bf50fe78ba7f3faf06c38ab5b8546476a588d612970",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

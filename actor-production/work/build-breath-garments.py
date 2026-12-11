@@ -88,7 +88,11 @@ def blend(a,c,t):
 def ember(n,path,m,k,width=1):
     pts=[spline(path,t) for t in np.linspace(0,1,35)]
     tube(n,pts,[max(.08,width*math.sin(math.pi*(i+.5)/35)**.68) for i in range(35)],m,k,7)
-if r['family']=='veil_coast' and (w/(slug+'-tide.py')).is_file():
+if r['family']=='salt_waste' and (w/(slug+'-salt.py')).is_file():
+    exec(compile((w/'convoy-model-parts.py').read_text(),'Fittings','exec'))
+    exec(compile((w/'salt-linen.py').read_text(),'Mirror and linen construction','exec'))
+    exec(compile((w/(slug+'-salt.py')).read_text(),'Individual salt waste anatomy','exec'))
+elif r['family']=='veil_coast' and (w/(slug+'-tide.py')).is_file():
     exec(compile((w/'convoy-model-parts.py').read_text(),'Organic fittings','exec'))
     exec(compile((w/'tide-skin.py').read_text(),'Veil Coast skin','exec'))
     exec(compile((w/(slug+'-tide.py')).read_text(),'Individual Veil Coast anatomy','exec'))

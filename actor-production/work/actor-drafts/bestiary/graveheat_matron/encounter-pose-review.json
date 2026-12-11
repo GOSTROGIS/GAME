@@ -1,0 +1,18 @@
+{
+  "separateSequence": [
+    "lid.0",
+    "lid.1",
+    "lid.2",
+    "lid.3",
+    "lid.4"
+  ],
+  "visibleEyeSamplesClosed": 0,
+  "visibleEyeSamplesOpen": 252,
+  "independentFootTravelByBodyLength": {
+    "hind.R.foot": 0.06811924978566292,
+    "hind.L.foot": 0.06349723157022645,
+    "fore.L.foot": 0.06631651886095986,
+    "fore.R.foot": 0.06827036012308386
+  },
+  "sha256": "d8611da631f8fdd5b86aa01567cc66bd6a3eeb8f01d7757de9a510bb165c0dd0"
+}

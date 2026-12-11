@@ -1,0 +1,18 @@
+{
+  "separateSequence": [
+    "cap.0",
+    "cap.1",
+    "cap.2",
+    "cap.3",
+    "cap.4",
+    "cap.5",
+    "cap.6"
+  ],
+  "independentFootTravelByBodyLength": {
+    "hind.R.foot": 0.04414087047423878,
+    "fore.L.foot": 0.03629033005383929,
+    "hind.L.foot": 0.04710987535682301,
+    "fore.R.foot": 0.04203530493495208
+  },
+  "sha256": "78bcfcdf09012ada51d751204e627963a16fe0464c50140060d9572d2af3ad0f"
+}

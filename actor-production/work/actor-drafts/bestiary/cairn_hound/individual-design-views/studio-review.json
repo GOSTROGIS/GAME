@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "6ff27e138515e5891927bf921cab325252416244be6b0f4a82cddc3de73726d7",
+  "model": "cairn-hound-authored.glb",
+  "sha256": "43f8bdd9a2e9603214e9c7c7a0519dcd8674638ed64ca15df86b9762acffdf6c",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

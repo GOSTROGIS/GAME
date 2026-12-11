@@ -1,0 +1,13 @@
+{
+  "joint": "pinna",
+  "bones": 19,
+  "skinnedMeshes": 2,
+  "sampledVertices": 1524,
+  "movedVertices": 1148,
+  "peakTravelInModelDiagonals": 0.08740231398780658,
+  "changedPixels": 18065,
+  "modelPixels": 81999,
+  "animationClips": 0,
+  "model": "barrow-listener-authored.glb",
+  "sha256": "530136d813aae42770c72397d9252ca99238dee319542d454fa71a3310301281"
+}

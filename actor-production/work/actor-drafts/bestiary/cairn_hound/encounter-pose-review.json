@@ -1,0 +1,11 @@
+{
+  "lowerJawTravel": 0.057199925439813476,
+  "plantedPawDriftDuringBite": 0.0,
+  "independentFootTravelByBodyLength": {
+    "hind.R.foot": 0.06779368468531037,
+    "hind.L.foot": 0.05973604771705432,
+    "fore.L.foot": 0.07309170104115617,
+    "fore.R.foot": 0.06365999816137673
+  },
+  "sha256": "43f8bdd9a2e9603214e9c7c7a0519dcd8674638ed64ca15df86b9762acffdf6c"
+}

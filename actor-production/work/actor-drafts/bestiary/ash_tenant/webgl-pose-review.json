@@ -1,0 +1,13 @@
+{
+  "joint": "door",
+  "bones": 13,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2218,
+  "movedVertices": 18,
+  "peakTravelInModelDiagonals": 0.025414154535414575,
+  "changedPixels": 3504,
+  "modelPixels": 64063,
+  "animationClips": 0,
+  "model": "ash-tenant-authored.glb",
+  "sha256": "b1659f14ed328fc9bba4ab1b5503316a97dc64ea937a938961f28aac48845748"
+}

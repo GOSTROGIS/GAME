@@ -1,0 +1,64 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.045896320014272796,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.0.1": {
+      "travel": 0.0762733848635695,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "arm.1.0": {
+      "travel": 0.046522446955274105,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "arm.1.1": {
+      "travel": 0.072748586660385,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1128
+    },
+    "leg.0.0": {
+      "travel": 0.07863438052519026,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.0.1": {
+      "travel": 0.09415074586769492,
+      "otherControlP90": 0.0,
+      "sampledVertices": 901
+    },
+    "leg.1.0": {
+      "travel": 0.08929501791996403,
+      "otherControlP90": 0.0,
+      "sampledVertices": 432
+    },
+    "leg.1.1": {
+      "travel": 0.09689614736724811,
+      "otherControlP90": 0.0,
+      "sampledVertices": 901
+    },
+    "head": {
+      "travel": 0.0466178169891338,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1889
+    },
+    "shadow": {
+      "travel": 0.33175525863060856,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2911
+    },
+    "mouth": {
+      "travel": 0.007136297695893822,
+      "otherControlP90": 0.0,
+      "sampledVertices": 81
+    }
+  },
+  "geometry": {
+    "shadowTheftReach": 0.8023828465151234,
+    "fixedBodyAndFeet": 0.0,
+    "translucentShadowLayers": 3
+  }
+}

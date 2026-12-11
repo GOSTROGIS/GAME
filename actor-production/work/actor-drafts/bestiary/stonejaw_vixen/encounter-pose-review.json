@@ -1,0 +1,13 @@
+{
+  "sha256": "068e2cb83d9790f53b850bb83a48ef957d100a36e1a6018f4573c0395bd1254d",
+  "lowerJawGape": 0.0474992844496909,
+  "headFeint": 0.07274781406157825,
+  "brushCounterSwing": 0.09211672560050685,
+  "plantedFeetDrift": 2.5640391304776e-06,
+  "independentHockMotion": {
+    "hind.R.foot": 0.04848371422779461,
+    "hind.L.foot": 0.05445465140887004,
+    "fore.R.foot": 0.050062389069321804,
+    "fore.L.foot": 0.06436834733376229
+  }
+}

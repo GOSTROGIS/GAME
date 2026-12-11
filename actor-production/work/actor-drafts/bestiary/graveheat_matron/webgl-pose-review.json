@@ -1,0 +1,13 @@
+{
+  "joint": "lid.1",
+  "bones": 23,
+  "skinnedMeshes": 21,
+  "sampledVertices": 5316,
+  "movedVertices": 240,
+  "peakTravelInModelDiagonals": 0.009647849305279562,
+  "changedPixels": 340,
+  "modelPixels": 98423,
+  "animationClips": 0,
+  "model": "graveheat-matron-authored.glb",
+  "sha256": "d8611da631f8fdd5b86aa01567cc66bd6a3eeb8f01d7757de9a510bb165c0dd0"
+}
