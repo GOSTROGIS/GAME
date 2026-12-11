@@ -1,0 +1,78 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.04604483475883337,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1088
+    },
+    "arm.0.1": {
+      "travel": 0.03397477467421025,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1318
+    },
+    "arm.1.0": {
+      "travel": 0.046335968478186745,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1285
+    },
+    "arm.1.1": {
+      "travel": 0.07450801222829248,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1318
+    },
+    "leg.0.0": {
+      "travel": 0.08221523632358443,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1452
+    },
+    "leg.0.1": {
+      "travel": 0.0900291965824032,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1794
+    },
+    "leg.1.0": {
+      "travel": 0.08363436863235613,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1452
+    },
+    "leg.1.1": {
+      "travel": 0.10369004090682936,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1794
+    },
+    "stub": {
+      "travel": 0.05230732866545084,
+      "otherControlP90": 0.0,
+      "sampledVertices": 8
+    },
+    "pike": {
+      "travel": 0.18658746020460998,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1171
+    },
+    "satchel": {
+      "travel": 0.06554464604677118,
+      "otherControlP90": 0.0,
+      "sampledVertices": 176
+    },
+    "helm": {
+      "travel": 0.0396742140240679,
+      "otherControlP90": 0.0,
+      "sampledVertices": 906
+    }
+  },
+  "geometry": {
+    "originalArmor": {
+      "helm": 634,
+      "arm.1.0": 177,
+      "breast": 2520
+    },
+    "movingPaperKnee": 0.40758148268681177,
+    "stillHand": 5.960464477539063e-08,
+    "liveStub": {
+      "stub": 0.14963
+    },
+    "continuousTendonMeshes": 4,
+    "receiptSkinInterpolation": true
+  }
+}

@@ -20,3 +20,4 @@ for i,(x,y,z,rx,ry,ax,ay) in enumerate(packs):
     rim((x,y,z-rx*.43),rx*.77,ry*.87,2,k,thread,.85)
     if i==0:lens('Mirror on the leading pack',(x-11,y+3,z-rx*.52),rx*.43,ry*.55,4.2,k)
 seam('Walking staff',[(196,217,-25),(185,298,-25),(173,379,-25),(161,457,-21)],2.4,'sleeve.L',gold)
+rear_mantle(181,172,414,37,68,19,root,'full')

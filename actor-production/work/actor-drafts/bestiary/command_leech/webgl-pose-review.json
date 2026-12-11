@@ -1,0 +1,13 @@
+{
+  "joint": "leech",
+  "bones": 22,
+  "skinnedMeshes": 7,
+  "sampledVertices": 2968,
+  "movedVertices": 415,
+  "peakTravelInModelDiagonals": 0.031528856929076504,
+  "changedPixels": 325,
+  "modelPixels": 60899,
+  "animationClips": 0,
+  "model": "command-leech-authored.glb",
+  "sha256": "e38a6df62b527a62176b0a2a44945966ffbcdc1bbd545434ed0911e96a85c762"
+}

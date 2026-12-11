@@ -90,3 +90,29 @@ def hood(c,rx,ry,k='skull',mirror=True):
     x,y,z=c
     outer('Lined hood',[(x,y-ry,z,rx*.20,rx*.26),(x,y-.70*ry,z,rx*.78,rx*.62),(x,y,z,rx,rx*.70),(x,y+.80*ry,z+1,rx*.85,rx*.67),(x,y+ry,z,rx*.62,rx*.52)],k,fold=1.2,wear=2)
     if mirror:lens('Face mirror',(x,y,z-rx*.60),rx*.64,ry*.72,rx*.25,k)
+def rear_mantle(cx,top,bottom,shoulder,hem,depth,key,style):
+    # The rear is an authored costume view: a scalloped shoulder yoke above
+    # overlapping gores, warp threads and a salt-stitched border on each gore.
+    for layer,(start,end,r0,r1,n) in enumerate([(top,top+(bottom-top)*.30,shoulder*.66,shoulder*1.25,9),(top+16,bottom,shoulder*.74,hem,13)]):
+        for g in range(n):
+            a0=.19+(math.pi-.38)*(g+.5)/n;spread=(math.pi-.38)/n*.68
+            if style=='ribbed' and layer and abs(math.cos(a0))<.55:continue
+            if style=='oracle' and layer and abs(math.cos(a0))<.24:continue
+            K=23;N=7;V=[];F=[];UV=[];edges=[]
+            for i,t in enumerate(np.linspace(0,1,K)):
+                growth=t**.77;radius=(1-growth)*r0+growth*r1
+                yw=t*(end-start);tip=(10+6*math.sin(g*2.1+layer))*t**5
+                for j,h in enumerate(np.linspace(-1,1,N)):
+                    ang=a0+h*spread*(1-.73*t**3)+.015*math.sin(t*5+g)
+                    ridge=1.8*math.cos(h*4.5)+.8*math.sin(t*11+g*.7)
+                    q=(cx+radius*math.cos(ang)+math.sin(t*3+g)*3*t,start+yw+tip*(1-abs(h)),depth+(13+growth*(15 if layer else 5))*math.sin(ang)+ridge+4*(1-layer))
+                    V.append(q);UV.append((g*.54+j/N*.58,(start+yw)/51))
+                    if i and j:v=i*N+j;F.append((v-N-1,v-1,v,v-N))
+                if i%2==0:edges.append(np.array(V[-2])+[0,0,.42])
+            ob=put('Separate woven back gore',V,F,fabric,key);uv=ob.data.uv_layers.new()
+            for lp in ob.data.loops:uv.data[lp.index].uv=UV[lp.vertex_index]
+            for i in range(1,len(edges)-1,2):
+                seam('Run of hand stitching',[edges[i],edges[i]*.45+edges[i+1]*.55],.30,key,salt if (g+i)%4==0 else thread)
+    for row in range(3):
+        pts=[(cx+shoulder*.68*math.cos(a),top+8+row*2+6*math.sin(a),depth+17*math.sin(a)) for a in np.linspace(.08,math.pi-.08,32)]
+        seam('Rear shoulder binding',pts,.72,key,thread)

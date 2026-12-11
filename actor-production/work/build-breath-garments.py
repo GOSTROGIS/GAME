@@ -117,4 +117,19 @@ elif r['family']=='last_pest_cart':
     exec(compile((w/(slug+'-convoy.py')).read_text(),'Last Pest Cart anatomy','exec'))
 else:
     exec(compile((w/(slug+'-breath.py')).read_text(),'Breath Tithe anatomy','exec'))
-b.combine_fittings();b.export(tests)
+b.combine_fittings()
+if slug=='latitude_abductor':
+    # Its landscape illustration was traced on the same numbered grid. Restore
+    # its physical proportions on the mesh and skeleton before skin export.
+    from mathutils import Matrix
+    factor=(im.size[0]/im.size[1])/(320/480)
+    T=Matrix.Diagonal((factor,math.sqrt(factor),1,1))
+    for ob in bpy.context.scene.objects:
+        if ob.type=='MESH':
+            world=ob.matrix_world;ob.data.transform(world.inverted()@T@world)
+    bpy.context.view_layer.objects.active=b.rig
+    bpy.ops.object.mode_set(mode='EDIT')
+    for bone in b.rig.data.edit_bones:
+        bone.head=T@bone.head;bone.tail=T@bone.tail
+    bpy.ops.object.mode_set(mode='OBJECT')
+b.export(tests)

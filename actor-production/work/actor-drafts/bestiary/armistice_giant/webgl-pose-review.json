@@ -1,0 +1,13 @@
+{
+  "joint": "envoy.0",
+  "bones": 14,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3678,
+  "movedVertices": 1752,
+  "peakTravelInModelDiagonals": 0.06888601785043504,
+  "changedPixels": 31170,
+  "modelPixels": 68302,
+  "animationClips": 0,
+  "model": "armistice-giant-authored.glb",
+  "sha256": "0b395e6ffde45471cfec334b97c883cad7d1e296af38196321a192b26edcb4d9"
+}

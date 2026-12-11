@@ -1,0 +1,13 @@
+{
+  "joint": "leg.1.1",
+  "bones": 14,
+  "skinnedMeshes": 6,
+  "sampledVertices": 3041,
+  "movedVertices": 264,
+  "peakTravelInModelDiagonals": 0.02623562560473325,
+  "changedPixels": 5085,
+  "modelPixels": 56960,
+  "animationClips": 0,
+  "model": "receipt-soldier-authored.glb",
+  "sha256": "b09ef15b435f9ab2caf5db5eec9390368f1b163e6d4480caa03d475741e51f4a"
+}

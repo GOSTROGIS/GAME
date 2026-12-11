@@ -1,0 +1,92 @@
+{
+  "chest": {
+    "travel": 0.07738231387293633,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3343
+  },
+  "skull": {
+    "travel": 0.04399331487504367,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2877
+  },
+  "arm.L": {
+    "travel": 0.034820948182100825,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "sleeve.L": {
+    "travel": 0.06206891689205772,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 960
+  },
+  "thigh.L": {
+    "travel": 0.07062205841244557,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "boot.L": {
+    "travel": 0.0712022524431001,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 848
+  },
+  "arm.R": {
+    "travel": 0.032007217155583946,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "sleeve.R": {
+    "travel": 0.04028589565415117,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 932
+  },
+  "thigh.R": {
+    "travel": 0.07029090026487625,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "boot.R": {
+    "travel": 0.07582197452127924,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 848
+  },
+  "crossbar": {
+    "travel": 0.11814616565150526,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 96
+  },
+  "pack.0": {
+    "travel": 0.06819191911582037,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1841
+  },
+  "pack.1": {
+    "travel": 0.059282357868827525,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 777
+  },
+  "pack.2": {
+    "travel": 0.07370047800522576,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 777
+  },
+  "pack.3": {
+    "travel": 0.12809371647010592,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 777
+  },
+  "pack.4": {
+    "travel": 0.12876165541865825,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 777
+  },
+  "pack.5": {
+    "travel": 0.1432783664744066,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 777
+  },
+  "pack.6": {
+    "travel": 0.13090110637819116,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 777
+  }
+}

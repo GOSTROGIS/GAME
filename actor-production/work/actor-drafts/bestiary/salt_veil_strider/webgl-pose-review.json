@@ -1,0 +1,13 @@
+{
+  "joint": "horizon.0",
+  "bones": 13,
+  "skinnedMeshes": 9,
+  "sampledVertices": 3785,
+  "movedVertices": 85,
+  "peakTravelInModelDiagonals": 0.0455340862110369,
+  "changedPixels": 2412,
+  "modelPixels": 56890,
+  "animationClips": 0,
+  "model": "salt-veil-strider-authored.glb",
+  "sha256": "874f0995c31d4ba54564d1801de265ed740631d8309fa123e040d0412ba8f70d"
+}

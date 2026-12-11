@@ -22,3 +22,4 @@ for i in range(10):
 for j in range(14):
     s=(-1,1)[j%2];i=j//2;p=np.array((168+s*(14+i*1.8),85+i*1.8,i))
     pennon('Crusted shoulder fringe',[p,p+[s*12,11,2],p+[s*(21+2*i),26+2*i,3],p+[s*(29+2*i),38+2.6*i,2]],[3,6.1,4.5,.4],'chest',1.8,3)
+rear_mantle(167,101,368,41,73,16,root,'ribbed')

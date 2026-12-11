@@ -32,3 +32,4 @@ for i,(x,y,z,s) in enumerate(figs):
         for n,v in [('chest',1-t),(k,t)]:
             if v:
                 g=ob.vertex_groups.get(n) or ob.vertex_groups.new(name=n);g.add(list(range(j*6,j*6+6)),v,'REPLACE')
+rear_mantle(144,112,371,37,64,17,root,'oracle')

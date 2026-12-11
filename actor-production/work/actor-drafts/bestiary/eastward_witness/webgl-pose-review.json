@@ -1,0 +1,13 @@
+{
+  "joint": "crescent",
+  "bones": 13,
+  "skinnedMeshes": 9,
+  "sampledVertices": 4350,
+  "movedVertices": 75,
+  "peakTravelInModelDiagonals": 0.057134641088545046,
+  "changedPixels": 2650,
+  "modelPixels": 82624,
+  "animationClips": 0,
+  "model": "eastward-witness-authored.glb",
+  "sha256": "a3b4c41ace6229d614abbdccb7c7d9291704f10ff68f5c1f574435abcf3c056e"
+}

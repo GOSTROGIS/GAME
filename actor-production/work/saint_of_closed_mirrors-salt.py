@@ -26,7 +26,22 @@ for i in range(count):
             for a,t in [(ang-da*.96,t0),(ang+da*.96,t0),(ang+da,t1),(ang-da,t1)]:
                 q=segment(a,t);q[2]=depth+3*math.cos(2*a+band);V.append(q)
         F=[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)]
-        put('Beveled masonry surrounding the void',V,F,plate,'vault')
+        ob=put('Weathered voussoir',V,F,plate,'vault')
+        layer=ob.data.uv_layers.active
+        for poly in ob.data.polygons:
+            if poly.index>=2:
+                for j,li in enumerate(poly.loop_indices):
+                    # Sample a worn area of this frame across its physical depth.
+                    sample=segment(ang+(.45 if j%3 else -.55)*da,(t1+t0)*.5+(.06 if j>1 else -.06))
+                    layer.data[li].uv=(sample[0]/320,1-sample[1]/480)
+        center=segment(ang,(t1+t0)/2);center[2]=-26-band*.9
+        tangent=np.array((-math.sin(ang),math.cos(ang),0));outward=np.array((math.cos(ang),math.sin(ang),0))
+        for back in [-1,1]:
+            center[2]=-26-band*.9 if back==-1 else 23+band*.9
+            P=[center+tangent*u+outward*v for u,v in [(0,-8),(-5,-2),(-4,6),(1,9),(5,5),(6,-2)]]
+            P.append(center+outward*2+[0,0,back*4])
+            put('Cut mirror set into stone',P,[(j,(j+1)%6,6) for j in range(6)],plate,'vault',[(.35+.045*math.sin(j*1.8+ang),.61+.035*math.cos(j+ang)) for j in range(7)])
+            for j in range(6):seam('Oxidized lead came',[P[j],P[(j+1)%6]],.55,'vault',iron)
         for a0,z in [(0,-22),(1,-21)]:
             q=segment(ang+(a0-.5)*da,t1);q[2]=z;ell('Rivet in the mirror wall',q,(1.3,1.5,1.1),gold,'vault')
     k='mirror.'+str(i)
@@ -41,3 +56,11 @@ for i in range(count):
 for i,(x,y,rx,ry) in enumerate([(51,198,9,26),(259,125,12,27),(191,292,10,21)]):
     k='mirror.'+str([10,22,5][i]);lens('Outer hanging looking glass',(x,y,-22),rx,ry,4,k)
 ell('Keystone beneath the empty chamber',(160,278,6),(15,9,12),plate,root,patch)
+for i,s in enumerate('LR'):
+    p,e,tip=map(np.array,legs[i])
+    for j in range(12):
+        t=j/12;q=p+(tip-p)*t+[0,0,-19];k=('thigh.' if t<.48 else 'foot.')+s
+        for side in [-1,1]:
+            c=q+[9*side,3*j%7,0]
+            pts=[c+[0,-6,1],c+[7,0,1],c+[3,8,-1],c+[-4,5,-1],c+[-6,0,1],c+[0,0,-4]]
+            put('Overlapping leaded greave',pts,[(h,(h+1)%5,5) for h in range(5)],plate,k)

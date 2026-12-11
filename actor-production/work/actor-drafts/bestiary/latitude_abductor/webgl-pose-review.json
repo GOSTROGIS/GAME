@@ -1,0 +1,13 @@
+{
+  "joint": "parallel.2",
+  "bones": 8,
+  "skinnedMeshes": 7,
+  "sampledVertices": 4413,
+  "movedVertices": 1848,
+  "peakTravelInModelDiagonals": 0.05246735165679328,
+  "changedPixels": 17787,
+  "modelPixels": 52925,
+  "animationClips": 0,
+  "model": "latitude-abductor-authored.glb",
+  "sha256": "8f3fc6175dbe6a7d7b18d08378d1aa80c8e44f6bee18f4aa3181989ceee817ac"
+}

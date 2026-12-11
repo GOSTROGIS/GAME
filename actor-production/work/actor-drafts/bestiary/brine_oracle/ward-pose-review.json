@@ -1,0 +1,67 @@
+{
+  "chest": {
+    "travel": 0.10615715333555246,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3433
+  },
+  "skull": {
+    "travel": 0.06168736236849189,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2877
+  },
+  "arm.L": {
+    "travel": 0.03192689362511706,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "sleeve.L": {
+    "travel": 0.039054910759546306,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 932
+  },
+  "thigh.L": {
+    "travel": 0.07944716245801987,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "boot.L": {
+    "travel": 0.07983661159700246,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 848
+  },
+  "arm.R": {
+    "travel": 0.049074411874812,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "sleeve.R": {
+    "travel": 0.06466510314139357,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 932
+  },
+  "thigh.R": {
+    "travel": 0.067998854069324,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "boot.R": {
+    "travel": 0.06098559754231858,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 848
+  },
+  "foretelling.0": {
+    "travel": 0.016968750564972896,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 7249
+  },
+  "foretelling.1": {
+    "travel": 0.016801348270923947,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 7249
+  },
+  "foretelling.2": {
+    "travel": 0.015896072669066657,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 7249
+  }
+}

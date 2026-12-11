@@ -1,0 +1,13 @@
+{
+  "joint": "seal.1",
+  "bones": 16,
+  "skinnedMeshes": 8,
+  "sampledVertices": 3266,
+  "movedVertices": 164,
+  "peakTravelInModelDiagonals": 0.008775055416601257,
+  "changedPixels": 349,
+  "modelPixels": 93820,
+  "animationClips": 0,
+  "model": "sealed-mirror-bearer-authored.glb",
+  "sha256": "21f8cc97f9d954875c8cc7d00185f5c5aeedf9fd2b3cbc1df2064a48b1992794"
+}

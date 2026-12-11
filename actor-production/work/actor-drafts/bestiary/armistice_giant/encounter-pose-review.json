@@ -1,0 +1,79 @@
+{
+  "sha256": "0b395e6ffde45471cfec334b97c883cad7d1e296af38196321a192b26edcb4d9",
+  "geometry": {
+    "savedArmor": {
+      "arm.1.0": 615,
+      "arm.0.0": 679
+    },
+    "opposedStanceLeft": 0.11000005074350784,
+    "opposedStanceRight": 0.10999998993828974,
+    "fixedPole": 0.0
+  },
+  "articulation": {
+    "arm.0.0": {
+      "travel": 0.04103391859418624,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1143
+    },
+    "arm.0.1": {
+      "travel": 0.05686928012590238,
+      "otherControlP90": 0.0,
+      "sampledVertices": 936
+    },
+    "arm.1.0": {
+      "travel": 0.03997513506461899,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1094
+    },
+    "arm.1.1": {
+      "travel": 0.057834302536404716,
+      "otherControlP90": 0.0,
+      "sampledVertices": 936
+    },
+    "leg.0.0": {
+      "travel": 0.061967255434623586,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.0.1": {
+      "travel": 0.09771068166891259,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "leg.1.0": {
+      "travel": 0.07225823045323383,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.1.1": {
+      "travel": 0.08445952249459898,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "envoy.0": {
+      "travel": 0.09398859056576424,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1960
+    },
+    "envoy.1": {
+      "travel": 0.09411527185753635,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1960
+    },
+    "banner": {
+      "travel": 0.05761337682851149,
+      "otherControlP90": 0.0,
+      "sampledVertices": 440
+    },
+    "mask.0": {
+      "travel": 0.03877898678874209,
+      "otherControlP90": 0.0,
+      "sampledVertices": 559
+    },
+    "mask.1": {
+      "travel": 0.03879133825039683,
+      "otherControlP90": 0.0,
+      "sampledVertices": 559
+    }
+  }
+}

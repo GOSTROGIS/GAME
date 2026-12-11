@@ -1,0 +1,13 @@
+{
+  "joint": "gauntlet",
+  "bones": 16,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3848,
+  "movedVertices": 52,
+  "peakTravelInModelDiagonals": 0.009924822337378526,
+  "changedPixels": 1861,
+  "modelPixels": 48001,
+  "animationClips": 0,
+  "model": "sealed-sapper-authored.glb",
+  "sha256": "4b80647706b12e61e876481b12539856056375e6972ef65918cad68c3bba5dac"
+}

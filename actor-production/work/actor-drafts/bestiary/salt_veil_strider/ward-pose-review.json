@@ -1,0 +1,62 @@
+{
+  "chest": {
+    "travel": 0.14323921703029655,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 13598
+  },
+  "skull": {
+    "travel": 0.05707422203569995,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2877
+  },
+  "arm.L": {
+    "travel": 0.04273435704145862,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "sleeve.L": {
+    "travel": 0.042699580015631004,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 932
+  },
+  "thigh.L": {
+    "travel": 0.06758454288199559,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "boot.L": {
+    "travel": 0.0836523216066127,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 848
+  },
+  "arm.R": {
+    "travel": 0.04657168628682572,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "sleeve.R": {
+    "travel": 0.041257691663521424,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 932
+  },
+  "thigh.R": {
+    "travel": 0.05995775568576137,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 540
+  },
+  "boot.R": {
+    "travel": 0.08728298177278547,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 848
+  },
+  "horizon.0": {
+    "travel": 0.1258412169171449,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  },
+  "horizon.1": {
+    "travel": 0.11713994811120886,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  }
+}

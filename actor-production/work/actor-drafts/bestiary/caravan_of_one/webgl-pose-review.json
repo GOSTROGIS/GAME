@@ -1,0 +1,13 @@
+{
+  "joint": "pack.4",
+  "bones": 19,
+  "skinnedMeshes": 9,
+  "sampledVertices": 4771,
+  "movedVertices": 59,
+  "peakTravelInModelDiagonals": 0.01936459906396796,
+  "changedPixels": 3439,
+  "modelPixels": 94514,
+  "animationClips": 0,
+  "model": "caravan-of-one-authored.glb",
+  "sha256": "e5a737d659440fbd8277792bb7dec8d367d0c0c19ec24ac5ffaf24fd240aa6bc"
+}

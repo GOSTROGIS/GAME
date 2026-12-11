@@ -1,0 +1,111 @@
+{
+  "sha256": "37cf439aafa1cced657be84df19f83ef3b17107640a3528e331c63b5d4c35d78",
+  "geometry": {
+    "originalArmor": {
+      "helm": 837,
+      "breast": 3293,
+      "arm.1.0": 306
+    },
+    "independentFormationCadence": [
+      0.053,
+      0.0584,
+      0.0639,
+      0.0696,
+      0.0753
+    ],
+    "separateOpenRanks": 5,
+    "marshalCanTurn": {
+      "breast": 0.335707
+    },
+    "handHeldDagger": {
+      "knife": 0.201461
+    }
+  },
+  "articulation": {
+    "arm.0.0": {
+      "travel": 0.03794101193650287,
+      "otherControlP90": 0.0,
+      "sampledVertices": 894
+    },
+    "arm.0.1": {
+      "travel": 0.06249453325959611,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1118
+    },
+    "arm.1.0": {
+      "travel": 0.02459869815972164,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1181
+    },
+    "arm.1.1": {
+      "travel": 0.05073760339671019,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1118
+    },
+    "leg.0.0": {
+      "travel": 0.04842718258630584,
+      "otherControlP90": 0.0,
+      "sampledVertices": 718
+    },
+    "leg.0.1": {
+      "travel": 0.10636202380892348,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1054
+    },
+    "leg.1.0": {
+      "travel": 0.055516448029217506,
+      "otherControlP90": 0.0,
+      "sampledVertices": 718
+    },
+    "leg.1.1": {
+      "travel": 0.09469105597802106,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1054
+    },
+    "knife": {
+      "travel": 0.03359862222848333,
+      "otherControlP90": 0.0,
+      "sampledVertices": 184
+    },
+    "shield": {
+      "travel": 0.025028537275493243,
+      "otherControlP90": 0.0,
+      "sampledVertices": 701
+    },
+    "helm": {
+      "travel": 0.03733448549920118,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1187
+    },
+    "standard": {
+      "travel": 0.09426942528028849,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1066
+    },
+    "rank.0": {
+      "travel": 0.07040463596985203,
+      "otherControlP90": 0.0,
+      "sampledVertices": 324
+    },
+    "rank.1": {
+      "travel": 0.07695185920242652,
+      "otherControlP90": 0.0,
+      "sampledVertices": 354
+    },
+    "rank.2": {
+      "travel": 0.08361405218930003,
+      "otherControlP90": 0.0,
+      "sampledVertices": 384
+    },
+    "rank.3": {
+      "travel": 0.09016090707580511,
+      "otherControlP90": 0.0,
+      "sampledVertices": 414
+    },
+    "rank.4": {
+      "travel": 0.09655497883800021,
+      "otherControlP90": 0.0,
+      "sampledVertices": 444
+    }
+  }
+}

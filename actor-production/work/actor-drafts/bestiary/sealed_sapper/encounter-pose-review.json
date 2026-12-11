@@ -1,0 +1,83 @@
+{
+  "sha256": "4b80647706b12e61e876481b12539856056375e6972ef65918cad68c3bba5dac",
+  "geometry": {
+    "armoredSurface": {
+      "helm": 508,
+      "breast": 835,
+      "arm.1.0": 132
+    },
+    "retreatingGauntlet": 0.2200000137090688,
+    "plantedWaxPage": 0.0,
+    "tipToPageContact": 0.017634212391616465,
+    "independentShield": {
+      "shield": 0.289804
+    }
+  },
+  "articulation": {
+    "shield": {
+      "travel": 0.02524765715000006,
+      "otherControlP90": 0.0,
+      "sampledVertices": 701
+    },
+    "gauntlet": {
+      "travel": 0.05327911627722023,
+      "otherControlP90": 0.0,
+      "sampledVertices": 572
+    },
+    "standard": {
+      "travel": 0.09856412006750243,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1066
+    },
+    "wax": {
+      "travel": 0.030042422046731042,
+      "otherControlP90": 0.0,
+      "sampledVertices": 148
+    },
+    "helm": {
+      "travel": 0.040195998345480724,
+      "otherControlP90": 0.0,
+      "sampledVertices": 816
+    },
+    "arm.0.0": {
+      "travel": 0.04950594847643794,
+      "otherControlP90": 0.0,
+      "sampledVertices": 712
+    },
+    "arm.0.1": {
+      "travel": 0.1302536567673557,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1422
+    },
+    "arm.1.0": {
+      "travel": 0.027172108228493433,
+      "otherControlP90": 0.0,
+      "sampledVertices": 848
+    },
+    "arm.1.1": {
+      "travel": 0.04926128302946464,
+      "otherControlP90": 0.0,
+      "sampledVertices": 936
+    },
+    "leg.0.0": {
+      "travel": 0.06590099442243685,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.0.1": {
+      "travel": 0.08411565791051807,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "leg.1.0": {
+      "travel": 0.06052565933673054,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.1.1": {
+      "travel": 0.09493266404843168,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    }
+  }
+}

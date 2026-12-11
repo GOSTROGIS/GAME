@@ -23,3 +23,4 @@ for i,s in enumerate('LR'):
     for j in range(7):
         c=shoulder+[sg*(j*.8-1),j*.9,2*j-5]
         pennon('Layers of the free sleeve',[c,(c+elbow)*.5+[sg*10,3,j],elbow+[sg*(12+j),12+2*j,2*j],elbow+[sg*(16+1.2*j),50+5*j,4+j]],[6,9,7,.4],'arm.'+s,2.0,4)
+rear_mantle(147,134,420,52,86,20,root,'full')

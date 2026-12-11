@@ -1,0 +1,47 @@
+{
+  "hood": {
+    "travel": 0.026393697429905095,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1813
+  },
+  "needle": {
+    "travel": 0.27270092288188397,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 60
+  },
+  "veil.0": {
+    "travel": 0.06682674397168852,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  },
+  "veil.1": {
+    "travel": 0.09797594044593604,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  },
+  "veil.2": {
+    "travel": 0.14059757002355638,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  },
+  "veil.3": {
+    "travel": 0.17671662397554153,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  },
+  "veil.4": {
+    "travel": 0.17830223463266606,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  },
+  "veil.5": {
+    "travel": 0.17703428612563832,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  },
+  "veil.6": {
+    "travel": 0.08485916252930517,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2808
+  }
+}

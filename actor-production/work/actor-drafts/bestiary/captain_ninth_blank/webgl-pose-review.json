@@ -1,0 +1,13 @@
+{
+  "joint": "arm.0.0",
+  "bones": 15,
+  "skinnedMeshes": 8,
+  "sampledVertices": 4143,
+  "movedVertices": 873,
+  "peakTravelInModelDiagonals": 0.01763530632176086,
+  "changedPixels": 1836,
+  "modelPixels": 43907,
+  "animationClips": 0,
+  "model": "captain-ninth-blank-authored.glb",
+  "sha256": "a5f6e3a617a03ec502c1f80e2de50183286fa2b60a82693d133d5422494ecf4b"
+}

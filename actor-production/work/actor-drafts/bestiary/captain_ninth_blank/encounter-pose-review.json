@@ -1,0 +1,84 @@
+{
+  "sha256": "a5f6e3a617a03ec502c1f80e2de50183286fa2b60a82693d133d5422494ecf4b",
+  "geometry": {
+    "originalScultpedArmor": {
+      "breast": 2822,
+      "arm.1.0": 87,
+      "helm": 664
+    },
+    "headTurn": 0.06293985566171537,
+    "fixedPointingDigit": 3.384893146634265e-07,
+    "pointMovement": {
+      "finger": 0.070402,
+      "arm.0.0": 0.11291,
+      "arm.0.1": 0.134506
+    }
+  },
+  "articulation": {
+    "arm.0.0": {
+      "travel": 0.030746081854124478,
+      "otherControlP90": 0.0,
+      "sampledVertices": 844
+    },
+    "arm.0.1": {
+      "travel": 0.04190092119376993,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1068
+    },
+    "arm.1.0": {
+      "travel": 0.03207057369000311,
+      "otherControlP90": 0.0,
+      "sampledVertices": 795
+    },
+    "arm.1.1": {
+      "travel": 0.061554373410227015,
+      "otherControlP90": 0.0,
+      "sampledVertices": 936
+    },
+    "leg.0.0": {
+      "travel": 0.05594290610673515,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.0.1": {
+      "travel": 0.12066454828562634,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "leg.1.0": {
+      "travel": 0.06084628613040474,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.1.1": {
+      "travel": 0.1111023073754665,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "finger": {
+      "travel": 0.011633178164300205,
+      "otherControlP90": 0.0,
+      "sampledVertices": 330
+    },
+    "helm": {
+      "travel": 0.03693413563887446,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1021
+    },
+    "shield": {
+      "travel": 0.025304228044327696,
+      "otherControlP90": 0.0,
+      "sampledVertices": 701
+    },
+    "standard": {
+      "travel": 0.0956593618393388,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1066
+    },
+    "order": {
+      "travel": 0.21819044515286082,
+      "otherControlP90": 0.0,
+      "sampledVertices": 262
+    }
+  }
+}

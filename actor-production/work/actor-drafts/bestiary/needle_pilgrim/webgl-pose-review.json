@@ -1,0 +1,13 @@
+{
+  "joint": "needle",
+  "bones": 10,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1478,
+  "movedVertices": 60,
+  "peakTravelInModelDiagonals": 0.014281369056711575,
+  "changedPixels": 1168,
+  "modelPixels": 45107,
+  "animationClips": 0,
+  "model": "needle-pilgrim-authored.glb",
+  "sha256": "13fbe4cbd0102e92fa849f225251102c6653b0f60f5be5daac7b6ae89e6c48e8"
+}

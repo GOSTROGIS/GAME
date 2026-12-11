@@ -1,0 +1,13 @@
+{
+  "joint": "shield",
+  "bones": 15,
+  "skinnedMeshes": 7,
+  "sampledVertices": 3601,
+  "movedVertices": 297,
+  "peakTravelInModelDiagonals": 0.03194017137601846,
+  "changedPixels": 6739,
+  "modelPixels": 39611,
+  "animationClips": 0,
+  "model": "bannerless-scout-authored.glb",
+  "sha256": "a9640321395ce0cde436fce745de53c5b77ea923caf3c1a6795412149b9ed06a"
+}

@@ -1,0 +1,83 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.02810339834277596,
+      "otherControlP90": 0.0,
+      "sampledVertices": 712
+    },
+    "arm.0.1": {
+      "travel": 0.056939817555118226,
+      "otherControlP90": 0.0,
+      "sampledVertices": 936
+    },
+    "arm.1.0": {
+      "travel": 0.0353050768429002,
+      "otherControlP90": 0.0,
+      "sampledVertices": 776
+    },
+    "arm.1.1": {
+      "travel": 0.0824716200488418,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1632
+    },
+    "leg.0.0": {
+      "travel": 0.04634303107293397,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.0.1": {
+      "travel": 0.0988932456551776,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "leg.1.0": {
+      "travel": 0.05807485748275043,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.1.1": {
+      "travel": 0.11838396191372216,
+      "otherControlP90": 0.0,
+      "sampledVertices": 872
+    },
+    "shield": {
+      "travel": 0.029715439918594638,
+      "otherControlP90": 0.0,
+      "sampledVertices": 701
+    },
+    "dagger": {
+      "travel": 0.04756176781945788,
+      "otherControlP90": 0.0,
+      "sampledVertices": 36
+    },
+    "flag": {
+      "travel": 0.1077200435591216,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1066
+    },
+    "ash": {
+      "travel": 0.10131030331900838,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1615
+    },
+    "helm": {
+      "travel": 0.03681497089682833,
+      "otherControlP90": 0.0,
+      "sampledVertices": 889
+    }
+  },
+  "geometry": {
+    "salvagedArmor": {
+      "arm.1.0": 69,
+      "helm": 575
+    },
+    "humanShapedGap": 20,
+    "gapRays": 20,
+    "separateShield": {
+      "shield": 0.396345
+    },
+    "freeFlag": {
+      "flag": 0.547924
+    }
+  }
+}

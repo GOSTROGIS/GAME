@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "54f74fbc3643cc17aceaf238ae04b774ea9121045effac2eb57b955cb92afe77",
+  "model": "eastward-witness-authored.glb",
+  "sha256": "a3b4c41ace6229d614abbdccb7c7d9291704f10ff68f5c1f574435abcf3c056e",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

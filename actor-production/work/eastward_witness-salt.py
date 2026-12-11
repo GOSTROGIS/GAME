@@ -23,3 +23,4 @@ for j,t in enumerate(np.linspace(0,1,40)):
     if j:
         for k in range(4):h=4*(j-1);F.append((h+k,h+(k+1)%4,h+4+(k+1)%4,h+4+k))
 put('Hinged crescent profile',V,F,plate,'crescent')
+rear_mantle(155,123,413,42,77,18,root,'full')

@@ -1,0 +1,101 @@
+{
+  "controls": {
+    "arm.0.0": {
+      "travel": 0.040666353268946055,
+      "otherControlP90": 0.0,
+      "sampledVertices": 978
+    },
+    "arm.0.1": {
+      "travel": 0.0729512046401582,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1365
+    },
+    "arm.1.0": {
+      "travel": 0.09846019803462203,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2221
+    },
+    "arm.1.1": {
+      "travel": 0.11348981297348137,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2331
+    },
+    "leg.0.0": {
+      "travel": 0.050206888305124965,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.0.1": {
+      "travel": 0.08006216486917903,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1698
+    },
+    "leg.1.0": {
+      "travel": 0.05855598820820163,
+      "otherControlP90": 0.0,
+      "sampledVertices": 536
+    },
+    "leg.1.1": {
+      "travel": 0.09324090050505823,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3035
+    },
+    "spade": {
+      "travel": 0.12434495297694514,
+      "otherControlP90": 0.0,
+      "sampledVertices": 39
+    },
+    "helmet": {
+      "travel": 0.05973913791282706,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4044
+    },
+    "march.0": {
+      "travel": 0.01211649003636275,
+      "otherControlP90": 0.0,
+      "sampledVertices": 340
+    },
+    "march.1": {
+      "travel": 0.012945308184777833,
+      "otherControlP90": 0.0,
+      "sampledVertices": 340
+    },
+    "march.2": {
+      "travel": 0.012116514240550606,
+      "otherControlP90": 0.0,
+      "sampledVertices": 340
+    },
+    "march.3": {
+      "travel": 0.012945303929443883,
+      "otherControlP90": 0.0,
+      "sampledVertices": 340
+    },
+    "march.4": {
+      "travel": 0.012116465832178992,
+      "otherControlP90": 0.0,
+      "sampledVertices": 340
+    }
+  },
+  "geometry": {
+    "originalArmor": {
+      "helmet": 4072,
+      "arm.1.0": 1428,
+      "arm.0.0": 430,
+      "arm.1.1": 1498,
+      "leg.1.1": 2724,
+      "leg.0.1": 1160,
+      "arm.0.1": 412
+    },
+    "cavityDepth": 75.52253723144531,
+    "independentMarchers": [
+      0.03299999237060547,
+      0.03300003707408911,
+      0.033000014722347315,
+      0.03300000354647642,
+      0.032999999821186066
+    ],
+    "separateSpade": {
+      "spade": 0.371489
+    }
+  }
+}

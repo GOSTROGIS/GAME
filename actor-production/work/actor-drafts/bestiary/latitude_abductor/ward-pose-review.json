@@ -1,0 +1,37 @@
+{
+  "parallel.0": {
+    "travel": 0.13626626215595727,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3513
+  },
+  "parallel.1": {
+    "travel": 0.2203469186540679,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2059
+  },
+  "parallel.2": {
+    "travel": 0.10231576073446436,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 10475
+  },
+  "parallel.3": {
+    "travel": 0.20422545216536175,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 636
+  },
+  "boot.L": {
+    "travel": 0.06207995723770273,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4208
+  },
+  "boot.R": {
+    "travel": 0.05925350179988831,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4208
+  },
+  "hand.mirror": {
+    "travel": 0.04411976020506179,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1064
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "draw",
+  "bones": 21,
+  "skinnedMeshes": 8,
+  "sampledVertices": 4582,
+  "movedVertices": 495,
+  "peakTravelInModelDiagonals": 0.07357597355627969,
+  "changedPixels": 4570,
+  "modelPixels": 44283,
+  "animationClips": 0,
+  "model": "wax-seal-archer-authored.glb",
+  "sha256": "9cf78bc0bc830458ae5d8b5ffdee4783147160ef09118eae2c4a4cfa360c6711"
+}
