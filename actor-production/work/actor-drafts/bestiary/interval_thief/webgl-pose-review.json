@@ -1,0 +1,13 @@
+{
+  "joint": "lower.left",
+  "bones": 17,
+  "skinnedMeshes": 2,
+  "sampledVertices": 661,
+  "movedVertices": 50,
+  "peakTravelInModelDiagonals": 0.06688041514663834,
+  "changedPixels": 5782,
+  "modelPixels": 48143,
+  "animationClips": 0,
+  "model": "interval-thief-authored.glb",
+  "sha256": "602f35acea66baed31f32a1e1e9312a30fe850f08d2d7e0386b61333e42a7565"
+}

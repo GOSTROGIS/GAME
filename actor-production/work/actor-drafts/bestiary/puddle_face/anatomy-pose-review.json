@@ -1,0 +1,74 @@
+{
+  "controls": {
+    "lid.0": {
+      "travel": 0.021148308902448704,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1118
+    },
+    "lid.1": {
+      "travel": 0.012003309711390115,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1118
+    },
+    "well.0": {
+      "travel": 0.029892172429798584,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4250
+    },
+    "well.1": {
+      "travel": 0.029406273417619155,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4547
+    },
+    "well.2": {
+      "travel": 0.022998770545122928,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4494
+    },
+    "nose": {
+      "travel": 0.06783041155672265,
+      "otherControlP90": 9.948755930109631e-05,
+      "sampledVertices": 4379
+    },
+    "mouth": {
+      "travel": 0.047155566964425515,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4857
+    },
+    "sheet.0": {
+      "travel": 0.04972618394233702,
+      "otherControlP90": 0.0,
+      "sampledVertices": 860
+    },
+    "sheet.1": {
+      "travel": 0.08733002827537871,
+      "otherControlP90": 0.001203513284900308,
+      "sampledVertices": 3858
+    },
+    "sheet.2": {
+      "travel": 0.058344168195117174,
+      "otherControlP90": 1.611702392411779e-05,
+      "sampledVertices": 4162
+    },
+    "sheet.3": {
+      "travel": 0.08463427503689297,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5883
+    },
+    "sheet.4": {
+      "travel": 0.1078536832537888,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2883
+    },
+    "sheet.5": {
+      "travel": 0.0911316439833306,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1574
+    }
+  },
+  "geometry": {
+    "isolatedWaterGaps": 7,
+    "drainsOpen": 3,
+    "blinkStations": 2
+  }
+}

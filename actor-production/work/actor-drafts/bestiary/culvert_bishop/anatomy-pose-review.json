@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "stream.0": {
+      "travel": 0.03635068636442792,
+      "otherControlP90": 0.0,
+      "sampledVertices": 15304
+    },
+    "stream.1": {
+      "travel": 0.043380793135739476,
+      "otherControlP90": 0.0,
+      "sampledVertices": 15304
+    },
+    "arm.0.0": {
+      "travel": 0.13721304856502742,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2803
+    },
+    "arm.0.1": {
+      "travel": 0.09303379497885683,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2803
+    },
+    "arm.0.2": {
+      "travel": 0.04214668082572158,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2803
+    },
+    "arm.1.0": {
+      "travel": 0.13885547954236396,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2855
+    },
+    "arm.1.1": {
+      "travel": 0.09200729728911868,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2855
+    },
+    "arm.1.2": {
+      "travel": 0.04766116126129043,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2855
+    },
+    "leg.0.0": {
+      "travel": 0.19316077004399415,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2627
+    },
+    "leg.0.1": {
+      "travel": 0.1216550484086373,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2627
+    },
+    "leg.0.2": {
+      "travel": 0.05119730969736475,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2627
+    },
+    "leg.1.0": {
+      "travel": 0.19674084414779958,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4998
+    },
+    "leg.1.1": {
+      "travel": 0.1262944193266562,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4998
+    },
+    "leg.1.2": {
+      "travel": 0.0542035502044974,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4998
+    },
+    "train.0.0": {
+      "travel": 0.15820113963243568,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5041
+    },
+    "train.0.1": {
+      "travel": 0.09742238251862023,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5041
+    },
+    "train.1.0": {
+      "travel": 0.132919849670219,
+      "otherControlP90": 0.0,
+      "sampledVertices": 962
+    },
+    "train.1.1": {
+      "travel": 0.05034739135138712,
+      "otherControlP90": 0.0,
+      "sampledVertices": 962
+    },
+    "train.2.0": {
+      "travel": 0.14471936460771956,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1103
+    },
+    "train.2.1": {
+      "travel": 0.0692428367834762,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1103
+    },
+    "train.3.0": {
+      "travel": 0.08579327887261343,
+      "otherControlP90": 0.0,
+      "sampledVertices": 400
+    },
+    "train.3.1": {
+      "travel": 0.0214560047869739,
+      "otherControlP90": 0.0,
+      "sampledVertices": 400
+    },
+    "train.4.0": {
+      "travel": 0.12045614052297787,
+      "otherControlP90": 0.0,
+      "sampledVertices": 561
+    },
+    "train.4.1": {
+      "travel": 0.048928671029036745,
+      "otherControlP90": 0.0,
+      "sampledVertices": 561
+    },
+    "train.5.0": {
+      "travel": 0.15160392404675493,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2432
+    },
+    "train.5.1": {
+      "travel": 0.059586998510295995,
+      "otherControlP90": 0.0,
+      "sampledVertices": 2432
+    },
+    "train.6.0": {
+      "travel": 0.06643941390679634,
+      "otherControlP90": 0.0,
+      "sampledVertices": 436
+    },
+    "train.6.1": {
+      "travel": 0.03326138348789444,
+      "otherControlP90": 0.0,
+      "sampledVertices": 436
+    },
+    "train.7.0": {
+      "travel": 0.06023233584925043,
+      "otherControlP90": 0.0004351271324327544,
+      "sampledVertices": 538
+    },
+    "train.7.1": {
+      "travel": 0.03613532338685425,
+      "otherControlP90": 0.0,
+      "sampledVertices": 538
+    },
+    "head": {
+      "travel": 0.0486432949900191,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5143
+    },
+    "arch": {
+      "travel": 0.053092860900910095,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3640
+    }
+  },
+  "geometry": {
+    "throughArchSamples": 6,
+    "projectedStreamGap": 0.872467883930251,
+    "depthBetweenCrossingStreams": 20.732510288065843,
+    "narrowDrainPipes": 6
+  }
+}

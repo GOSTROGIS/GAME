@@ -1,0 +1,75 @@
+{
+  "shell": {
+    "travel": 0.10949645539891319,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 25878
+  },
+  "singer": {
+    "travel": 0.09637742060291177,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 652
+  },
+  "throat": {
+    "travel": 0.015623935506176327,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 512
+  },
+  "note.ray": {
+    "travel": 0.1287262698954518,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 120
+  },
+  "arc.0": {
+    "travel": 0.06402191880414798,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3419
+  },
+  "arc.1": {
+    "travel": 0.04910650400265728,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1505
+  },
+  "arc.2": {
+    "travel": 0.041725303184067586,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1404
+  },
+  "arc.3": {
+    "travel": 0.02976810031721918,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1072
+  },
+  "arc.4": {
+    "travel": 0.05634112512028398,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2155
+  },
+  "arc.5": {
+    "travel": 0.07810758408822709,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3811
+  },
+  "arc.6": {
+    "travel": 0.061582664454541115,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3068
+  },
+  "arc.7": {
+    "travel": 0.043495342990152584,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2672
+  },
+  "arc.8": {
+    "travel": 0.04554603658545883,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2212
+  },
+  "arc.9": {
+    "travel": 0.03836139853821055,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 1280
+  },
+  "geometry": {
+    "openSpaceAroundFossil": 55
+  }
+}

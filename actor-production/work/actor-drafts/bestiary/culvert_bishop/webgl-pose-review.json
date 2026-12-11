@@ -1,0 +1,13 @@
+{
+  "joint": "stream.0",
+  "bones": 33,
+  "skinnedMeshes": 5,
+  "sampledVertices": 2695,
+  "movedVertices": 538,
+  "peakTravelInModelDiagonals": 0.004664538470131004,
+  "changedPixels": 384,
+  "modelPixels": 74921,
+  "animationClips": 0,
+  "model": "culvert-bishop-authored.glb",
+  "sha256": "40f2ec71a63963fbadf6fa2b6194f05bb082c8d8beb11e212d2950612b5e0bd3"
+}

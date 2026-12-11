@@ -1,0 +1,13 @@
+{
+  "joint": "lid.0",
+  "bones": 16,
+  "skinnedMeshes": 3,
+  "sampledVertices": 1592,
+  "movedVertices": 150,
+  "peakTravelInModelDiagonals": 0.023359203033367748,
+  "changedPixels": 442,
+  "modelPixels": 52362,
+  "animationClips": 0,
+  "model": "puddle-face-authored.glb",
+  "sha256": "193df41b0cd6848f28aa49647bc2dd457747f480fe606280cb54d92eefa50638"
+}

@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "38ce53d67e168f051786d507d484379aa7ae4e95641bda953f77aa392ca185f4",
+  "model": "cantor-oss-authored.glb",
+  "sha256": "a0e2548684eed0ce761ce135ad09c5111ca6673ccfb418a0835934813c8b20fb",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

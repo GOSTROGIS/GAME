@@ -1,0 +1,11 @@
+{
+  "sha256": "193df41b0cd6848f28aa49647bc2dd457747f480fe606280cb54d92eefa50638",
+  "pupilSurfacesAtRest": [
+    "Source blackwater reflection",
+    "Liquid black glass"
+  ],
+  "pupilSurfacesAfterBlink": [
+    "Liquid black glass",
+    "Source blackwater reflection"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "shell",
+  "bones": 15,
+  "skinnedMeshes": 4,
+  "sampledVertices": 1686,
+  "movedVertices": 542,
+  "peakTravelInModelDiagonals": 0.12673354584311147,
+  "changedPixels": 36392,
+  "modelPixels": 62402,
+  "animationClips": 0,
+  "model": "stone-soprano-authored.glb",
+  "sha256": "218a07e64326685b0a35cfae92bfc174c8af10c14d4ac36ed0d868a7ceba2e86"
+}

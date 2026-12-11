@@ -1,0 +1,13 @@
+{
+  "joint": "urn.4",
+  "bones": 19,
+  "skinnedMeshes": 7,
+  "sampledVertices": 4194,
+  "movedVertices": 32,
+  "peakTravelInModelDiagonals": 0.011775664793249692,
+  "changedPixels": 972,
+  "modelPixels": 65431,
+  "animationClips": 0,
+  "model": "cantor-oss-authored.glb",
+  "sha256": "a0e2548684eed0ce761ce135ad09c5111ca6673ccfb418a0835934813c8b20fb"
+}

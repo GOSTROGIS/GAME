@@ -1,0 +1,86 @@
+{
+  "upper.left": {
+    "travel": 0.1850187522542,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4313
+  },
+  "lower.left": {
+    "travel": 0.1875078047960721,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4260
+  },
+  "voice.left": {
+    "travel": 0.12748064500281375,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 512
+  },
+  "seal.left": {
+    "travel": 0.061144302606241485,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 640
+  },
+  "upper.right": {
+    "travel": 0.16592083901420965,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 3870
+  },
+  "lower.right": {
+    "travel": 0.17831187971877302,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 3763
+  },
+  "voice.right": {
+    "travel": 0.13130957605958596,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 512
+  },
+  "seal.right": {
+    "travel": 0.05413439865281912,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 640
+  },
+  "rest.0": {
+    "travel": 0.08864828533442044,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 2583
+  },
+  "rest.1": {
+    "travel": 0.1002794521307735,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 4937
+  },
+  "rest.2": {
+    "travel": 0.07577365199287996,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 3912
+  },
+  "rest.3": {
+    "travel": 0.04162388795327754,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 1284
+  },
+  "rest.4": {
+    "travel": 0.0813706001084473,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 3591
+  },
+  "rest.5": {
+    "travel": 0.04504555549338704,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 1339
+  },
+  "rest.6": {
+    "travel": 0.05706922981532356,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 3019
+  },
+  "rest.7": {
+    "travel": 0.10271268957626548,
+    "stationaryMedian": 9.572368783165266e-08,
+    "sampledVertices": 5384
+  },
+  "geometry": {
+    "openIntervalSamples": 70,
+    "openMouthSamples": 18
+  }
+}

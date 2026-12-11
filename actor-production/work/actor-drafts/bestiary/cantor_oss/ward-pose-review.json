@@ -1,0 +1,96 @@
+{
+  "casting": {
+    "travel": 0.1445166226229768,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 37298
+  },
+  "crown": {
+    "travel": 0.035883753895927004,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 512
+  },
+  "dais": {
+    "travel": 0.036066251723757464,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 992
+  },
+  "undersong": {
+    "travel": 0.07124885658813652,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 10815
+  },
+  "urn.0": {
+    "travel": 0.024713223664065496,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.1": {
+    "travel": 0.01902831889551592,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.2": {
+    "travel": 0.030378919662582465,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.3": {
+    "travel": 0.030378847623849587,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.4": {
+    "travel": 0.030378882314439175,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.5": {
+    "travel": 0.028499310474827896,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.6": {
+    "travel": 0.030378827267298892,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.7": {
+    "travel": 0.03228994254357113,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.8": {
+    "travel": 0.034207988179268276,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.9": {
+    "travel": 0.03420793985337869,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "urn.10": {
+    "travel": 0.02471320756773011,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 832
+  },
+  "voice.0": {
+    "travel": 0.020712347325664678,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 576
+  },
+  "voice.1": {
+    "travel": 0.020788147830186794,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 576
+  },
+  "voice.2": {
+    "travel": 0.017878327494308784,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 576
+  },
+  "geometry": {
+    "clearDaisSamples": 20,
+    "articulatedUrns": 11
+  }
+}
