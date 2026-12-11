@@ -1,5 +1,5 @@
 {
-  "revision": "14d34f468406169e012288f57a959912328afeeb",
+  "revision": "e27b836261cd92ff5ded68d6d354aaec200c3d0c",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -2037,14 +2037,14 @@
       }
     },
     "bestiary/clapper_squire": {
-      "model": "work/actor-drafts/bestiary/clapper_squire/textured.glb",
-      "sha256": "6505c045c58df57c87f48400fcf08d423bb4dd832858205e3b14cd77f1ab487c",
-      "bytes": 3462072,
+      "model": "work/actor-drafts/bestiary/clapper_squire/clapper-squire-authored.glb",
+      "sha256": "8f8b37057065d75477f1709082a4b8f288951af4fcdf338819448840bc41cdb1",
+      "bytes": 3686716,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "timestamp": 1796957716,
+        "commit": "e27b836261cd92ff5ded68d6d354aaec200c3d0c"
       }
     },
     "bestiary/verdigris_ringer": {
@@ -2972,14 +2972,14 @@
       }
     },
     "bestiary/keeper_beneath_grate": {
-      "model": "work/actor-drafts/bestiary/keeper_beneath_grate/textured.glb",
-      "sha256": "ee63acfb41f181cc83f38a086ddcec93a73fecaeb2f320f6b298017e8d16e350",
-      "bytes": 3973636,
+      "model": "work/actor-drafts/bestiary/keeper_beneath_grate/keeper-beneath-grate-authored.glb",
+      "sha256": "2d039ab9620df46560a2bfa1fdc5a688e50c83e58c65356a437c97f4eaccf435",
+      "bytes": 7403032,
       "view": "render",
-      "webgl": false,
+      "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "timestamp": 1796957716,
+        "commit": "e27b836261cd92ff5ded68d6d354aaec200c3d0c"
       }
     },
     "bestiary/river_remembers_backward": {
