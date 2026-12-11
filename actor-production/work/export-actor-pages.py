@@ -19,6 +19,15 @@ class Reader(HTMLParser):
 Reader().feed((w.parent/'outputs/actor-production-gallery.html').read_text(encoding='utf-8'))
 assert len(items)==len(roster)==298
 (target/'thumbs').mkdir(parents=True,exist_ok=True);(target/'portraits').mkdir(exist_ok=True)
+# Use the commit that changed each studio receipt so new releases retain their real review order.
+history=subprocess.check_output(['git','log',rev,'--format=@%ct %H','--name-only','--',
+    ':(glob)actor-production/work/actor-drafts/*/*/individual-design-views/studio-review.json'],cwd=repo,text=True)
+updates={}
+for line in history.splitlines():
+    if line.startswith('@'):
+        stamp,commit=line[1:].split()
+    elif line.startswith('actor-production/'):
+        updates.setdefault(line.removeprefix('actor-production/'),(int(stamp),commit))
 data={}
 for row,item in zip(roster,items):
     key=row['key'];a=item['attrs'];model=item['model']
@@ -27,6 +36,14 @@ for row,item in zip(roster,items):
     slug=key.replace('/','-');(target/'thumbs'/(slug+'.webp')).write_bytes(item['webp'])
     entry={'model':model,'sha256':refs[model]['sha256'],'bytes':refs[model]['bytes'],
            'view':'render' if a['data-render']=='1' else 'concept','webgl':a['data-rig']=='1'}
+    receipt_key='work/actor-drafts/'+key+'/individual-design-views/studio-review.json'
+    if receipt_key in refs:
+        snapshot=(w.parent/receipt_key).read_bytes()
+        assert hashlib.sha256(snapshot).hexdigest()==refs[receipt_key]['sha256'],key
+        receipt=json.loads(snapshot)
+        assert receipt['sha256']==entry['sha256'] and set(receipt['views'])=={'front','side','rear','combat'},key
+        stamp,commit=updates[receipt_key]
+        entry['studio']={'timestamp':stamp,'commit':commit}
     if not row['concept']:
         p=w/'actor-drafts'/key/'concept-candidate.png'
         assert hashlib.sha256(p.read_bytes()).hexdigest()==refs[p.relative_to(w.parent).as_posix()]['sha256']

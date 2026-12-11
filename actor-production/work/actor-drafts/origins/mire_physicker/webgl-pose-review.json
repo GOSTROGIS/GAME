@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 518,
+  "movedVertices": 40,
+  "peakTravelInModelDiagonals": 0.018520242187707665,
+  "changedPixels": 3377,
+  "modelPixels": 69875,
+  "animationClips": 0,
+  "model": "mire-physicker-authored.glb",
+  "sha256": "70cf3bf1b8c3999e91e3c747f3a8561b7ca76ca556867373233da366ed914bad"
+}

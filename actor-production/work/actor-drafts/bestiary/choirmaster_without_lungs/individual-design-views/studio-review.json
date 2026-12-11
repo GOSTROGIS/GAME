@@ -1,6 +1,6 @@
 {
-  "model": "textured.glb",
-  "sha256": "a7ed657fea4793d289bdee2614d9d6d4dd396157db09d353983009f3a298bd21",
+  "model": "choirmaster-without-lungs-authored.glb",
+  "sha256": "cf7ba3488849ef4b281ba86ebceae3e426a975bebe75630e48d0efe8f4a56b9c",
   "blender": "4.5.10 LTS",
   "size": 480,
   "renderer": "render-actor-studio.py",

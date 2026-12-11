@@ -1,0 +1,18 @@
+{
+  "hand.R via hand.R": {
+    "vertices": 629,
+    "peakTravel": 0.10435675560742186
+  },
+  "hand.R via thigh.L": {
+    "vertices": 629,
+    "peakTravel": 3.6980900577825094e-09
+  },
+  "hand.L via hand.L": {
+    "vertices": 2147,
+    "peakTravel": 0.11064106004814137
+  },
+  "hand.L via thigh.R": {
+    "vertices": 2147,
+    "peakTravel": 7.965929773113748e-08
+  }
+}

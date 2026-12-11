@@ -1,0 +1,13 @@
+{
+  "joint": "baton.grip",
+  "bones": 15,
+  "skinnedMeshes": 22,
+  "sampledVertices": 6957,
+  "movedVertices": 600,
+  "peakTravelInModelDiagonals": 0.08518138860259088,
+  "changedPixels": 5778,
+  "modelPixels": 63634,
+  "animationClips": 0,
+  "model": "choirmaster-without-lungs-authored.glb",
+  "sha256": "cf7ba3488849ef4b281ba86ebceae3e426a975bebe75630e48d0efe8f4a56b9c"
+}

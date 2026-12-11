@@ -1,0 +1,57 @@
+{
+  "orbit.1": {
+    "distalTravel": 0.023727838444432506,
+    "otherControlTravel": 0.0,
+    "distalVertices": 863
+  },
+  "orbit.2": {
+    "distalTravel": 0.025501941097545562,
+    "otherControlTravel": 0.0,
+    "distalVertices": 1148
+  },
+  "orbit.3": {
+    "distalTravel": 0.02664015436714007,
+    "otherControlTravel": 0.0,
+    "distalVertices": 1288
+  },
+  "orbit.4": {
+    "distalTravel": 0.03328685654760176,
+    "otherControlTravel": 0.0,
+    "distalVertices": 1758
+  },
+  "voice": {
+    "distalTravel": 0.06584106986511096,
+    "otherControlTravel": 0.0,
+    "distalVertices": 2053
+  },
+  "sleeve.root": {
+    "distalTravel": 0.10905657079891125,
+    "otherControlTravel": 0.0,
+    "distalVertices": 1221
+  },
+  "sleeve.elbow": {
+    "distalTravel": 0.07538756660918298,
+    "otherControlTravel": 3.306837348679598e-09,
+    "distalVertices": 1221
+  },
+  "baton.grip": {
+    "distalTravel": 0.05493838595604896,
+    "otherControlTravel": 3.306837348679598e-09,
+    "distalVertices": 1221
+  },
+  "tail.crown": {
+    "distalTravel": 0.15596082154423146,
+    "otherControlTravel": 1.07102739180204e-07,
+    "distalVertices": 774
+  },
+  "tail.lower": {
+    "distalTravel": 0.1395948650903616,
+    "otherControlTravel": 1.653418674339799e-09,
+    "distalVertices": 774
+  },
+  "tail.sweep": {
+    "distalTravel": 0.1020239831302724,
+    "otherControlTravel": 7.440384034529096e-09,
+    "distalVertices": 774
+  }
+}

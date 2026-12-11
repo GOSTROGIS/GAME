@@ -1,0 +1,14 @@
+{
+  "model": "compass-slug-authored.glb",
+  "sha256": "30c4fc85c1e8ea35b5fc9d379babcc91176f945172c3aba83335467fd9c86063",
+  "blender": "4.5.10 LTS",
+  "size": 480,
+  "renderer": "render-actor-studio.py",
+  "views": [
+    "front",
+    "side",
+    "rear",
+    "combat"
+  ],
+  "rendererSha256": "b1eb37a2110f39d0bc1bc420463e57fa2a6d96a7761898d1a2e1462614423221"
+}

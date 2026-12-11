@@ -1,0 +1,13 @@
+{
+  "joint": "hand.R",
+  "bones": 19,
+  "skinnedMeshes": 1,
+  "sampledVertices": 514,
+  "movedVertices": 40,
+  "peakTravelInModelDiagonals": 0.04873319414213635,
+  "changedPixels": 6311,
+  "modelPixels": 61302,
+  "animationClips": 0,
+  "model": "grave-tithe-runner-authored.glb",
+  "sha256": "def51f8bf58f5bdf3d8369466710a49080c0a05c954d0a8d9f8c064dea18e7ee"
+}
