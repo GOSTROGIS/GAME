@@ -15,8 +15,8 @@
    "sha256": "a6733f3775bed0dbf8d71df5a1c2a38bc29a81acd7c0c8609fdea2fd63ef5ca6"
   },
   "outputs/actor-production-gallery.html": {
-   "bytes": 1616915,
-   "sha256": "df5c6d35d479448539458904d2531dd7c82eb1999d96c9801d9c243008a46eaa"
+   "bytes": 1616551,
+   "sha256": "7803495334ddc3fc7dc1079945d06ffc226ebae0158bc325d0369a0034c9dee2"
   },
   "outputs/actor-reference-roster.csv": {
    "bytes": 35394,
@@ -28,7 +28,7 @@
   },
   "outputs/actor-webgl-joint-checks.csv": {
    "bytes": 31138,
-   "sha256": "5e422307bce0ab1a32bbac220da712766c00976b9ecae028922331ba15c030b0"
+   "sha256": "1826d61212ef31683d83d25ee383725b4e08b893ff3362e9f6a702977a95e1a5"
   },
   "outputs/aisle-floater-pose.png": {
    "bytes": 129920,
@@ -156,7 +156,7 @@
   },
   "outputs/bestiary-outline-review.csv": {
    "bytes": 23795,
-   "sha256": "0b889a361573528d8a65e2f1f67d550be6fc189d0747b47feca2ab5184bba8c6"
+   "sha256": "6a7a626ce50ced6bbd73883fea406a4b283eaa8607ac92449a7eb2ae3ac4efda"
   },
   "outputs/bestiary-production-status.csv": {
    "bytes": 39088,
@@ -847,8 +847,8 @@
    "sha256": "2461496b36df94c6115b3c19580301f9ea6328aba46b09f069ed5dbb4037746f"
   },
   "outputs/last-pest-cart-field-sheet.jpg": {
-   "bytes": 156111,
-   "sha256": "7cf8da77d65d8f92177d9aaf02a5b58821881b5b2d2c382d201dc697928d4d3e"
+   "bytes": 155852,
+   "sha256": "26d51226b49cb52c72db824603dd867fdbe276119c0109f28350822139f9d961"
   },
   "outputs/late-cast-mobility-review.jpg": {
    "bytes": 73934,
@@ -1403,8 +1403,8 @@
    "sha256": "99fcf6f30fe90d3214dd7d247de181e2d26842778ec0c2882c06825ed448af60"
   },
   "outputs/studio-model-repair-log.csv": {
-   "bytes": 16042,
-   "sha256": "9299cdf6af3ec7734351e2afbd79bb800c87e30a37bc941fe7735dc4af745a84"
+   "bytes": 16183,
+   "sha256": "c1ebb63532dde1fe1c5973bbb99303af581c1b91d2b2b0a7d8005f60331cf75c"
   },
   "outputs/subcanon_liora_seventh_apology-special-pose.png": {
    "bytes": 205222,
@@ -3714,41 +3714,49 @@
    "bytes": 377,
    "sha256": "60ac0c78cff13d2a71e0345616bb42a1272b5cf8a0867ddcc277178225ded638"
   },
+  "work/actor-drafts/bestiary/destination_erased/anatomy-pose-review.json": {
+   "bytes": 11025,
+   "sha256": "b814b87c6b8d14bc3ae2015f9681cd96a01a62ff43932699d706cf7bca1ef422"
+  },
   "work/actor-drafts/bestiary/destination_erased/arrival-bell-review.json": {
    "bytes": 415,
    "sha256": "16e757c61518b923058d7f69460feb32d162d2fd0c013bc13e2e2eb777f70d91"
   },
   "work/actor-drafts/bestiary/destination_erased/destination-erased-authored.glb": {
-   "bytes": 8123388,
-   "sha256": "9c9d5c292f46a0fffa919e618aad9346b556adda697d29e22547c180825fc845"
+   "bytes": 11891208,
+   "sha256": "b8a6be8d1dc0c2bc089cc3feb8c97a5498efa25bc314b74dfad8e202b9bd5cbb"
+  },
+  "work/actor-drafts/bestiary/destination_erased/encounter-pose-review.json": {
+   "bytes": 11029,
+   "sha256": "68bfdb04cae1b73b0c93f8966209f081aea16b8ea9e08e89cfff38382922b0bf"
   },
   "work/actor-drafts/bestiary/destination_erased/full-reference-mask.png": {
    "bytes": 1787079,
    "sha256": "d63a3e5046d5c0f5220be47ff6c4e2c05f8047efb591333e6158432a4681a392"
   },
   "work/actor-drafts/bestiary/destination_erased/individual-design-views/combat.png": {
-   "bytes": 280199,
-   "sha256": "9a4efef27dfb31178dbb8dc57a076fb96b05f222d472fde16e88216542c774b2"
+   "bytes": 279503,
+   "sha256": "a9e73a0e9797e1b8550a532ce3c9fa3bfb62a29c70c71c1d5fbc1451cc771887"
   },
   "work/actor-drafts/bestiary/destination_erased/individual-design-views/front.png": {
-   "bytes": 267007,
-   "sha256": "98817e04a8b01e93c5dcd9784467794d49ac3e855a6752fc21689191b07d930f"
+   "bytes": 272471,
+   "sha256": "8408e4ca01e31685568c47821fd5cd53dfc343ebfa5b552edff711483555bd26"
   },
   "work/actor-drafts/bestiary/destination_erased/individual-design-views/rear.png": {
-   "bytes": 250750,
-   "sha256": "d0b5fdb71b55f8ec74ebbe708faac9a1ee0dcab87cb5117dfceaf6d775cffcad"
+   "bytes": 257614,
+   "sha256": "f956b9c42e03a5e00dc1db45f4a894da07b4d105f51c1e46383ba81191712e2d"
   },
   "work/actor-drafts/bestiary/destination_erased/individual-design-views/review-source.json": {
-   "bytes": 65,
-   "sha256": "2c462fb774abb323551c439ee13ffa1a78387895f29a58f0e380394743ca5e76"
+   "bytes": 66,
+   "sha256": "657106060a7f95d562a3f174d11817a9edde045c6392db2284ce775d15fa872b"
   },
   "work/actor-drafts/bestiary/destination_erased/individual-design-views/side.png": {
-   "bytes": 266069,
-   "sha256": "dd734bb7dd45b399d4179188b5595768b4030eb4fd83a223d871887b6739d6f1"
+   "bytes": 266201,
+   "sha256": "99985c6426b7c661aa79a95e738fe6ee3f9f3d50f2c6eb1c313233c55faecfcb"
   },
   "work/actor-drafts/bestiary/destination_erased/individual-design-views/studio-review.json": {
    "bytes": 379,
-   "sha256": "e5d841c75ff3052d6be96e3444958553af39299a0d6b91506186dc24205cf3a7"
+   "sha256": "114278817997c7509f572443637ea890d109c70062081bb4afd4b2c07157d944"
   },
   "work/actor-drafts/bestiary/destination_erased/mask-draft.png": {
    "bytes": 1512273,
@@ -3792,7 +3800,7 @@
   },
   "work/actor-drafts/bestiary/destination_erased/webgl-pose-review.json": {
    "bytes": 374,
-   "sha256": "a791baa4c59d22784251c8d4333978a8730e4b846a3c7ef8f24c59e5b89b7e1f"
+   "sha256": "f3a84b5d029c59edad807e4e6042c39376e9b47a47500d43cc5ecda116966758"
   },
   "work/actor-drafts/bestiary/destination_erased/wheel-pose-review.json": {
    "bytes": 2170,
@@ -21931,8 +21939,8 @@
    "sha256": "7c8d19fee41b6b154f6d1acefedac349455e98c140a65e8bdb2d430cad53edf4"
   },
   "work/build-breath-garments.py": {
-   "bytes": 5444,
-   "sha256": "e271b93be521e895ea7dd10428f6b4d3ccbf40f57778ec91a44844e59a2b6302"
+   "bytes": 5554,
+   "sha256": "3618faea9000c1386165684a4c390d0dfe554f5d833b2b056af6ffb91fb1d674"
   },
   "work/build-breath.py": {
    "bytes": 2513,
@@ -22410,6 +22418,10 @@
    "bytes": 5994,
    "sha256": "49fd0c93d284f02b2cd45205a2e2a8be88756610181a11ca2e2b1e83aacdeed6"
   },
+  "work/grave-cap-mycelium.py": {
+   "bytes": 5534,
+   "sha256": "8b83b3ba3d79c0311b44d92b09e999880bcca7ff23e556773a707442e039b441"
+  },
   "work/grove-reflection-finch.py": {
    "bytes": 5035,
    "sha256": "f247c8f57b9a272bc5f7e5fee512a350d29152ea96f1c93b5eb36d41d305d7e4"
@@ -22793,6 +22805,10 @@
   "work/river_remembers_backward-anatomy.py": {
    "bytes": 5567,
    "sha256": "56a87da3fc0bbfc706621260a6b348025b332aa2586026b0b37d010efb6fc101"
+  },
+  "work/root_fingerling-anatomy.py": {
+   "bytes": 8268,
+   "sha256": "4962dcc7e548f07225796e740d0798c981673cdc74206a3f3537f49c7eaa4240"
   },
   "work/route_surgeon-convoy.py": {
    "bytes": 7674,

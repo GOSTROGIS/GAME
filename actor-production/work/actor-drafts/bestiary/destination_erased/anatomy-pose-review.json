@@ -1,0 +1,298 @@
+{
+  "sha256": "b8a6be8d1dc0c2bc089cc3feb8c97a5498efa25bc314b74dfad8e202b9bd5cbb",
+  "controls": {
+    "arrival.bell.1": {
+      "travel": 0.03719063189781068,
+      "travelAsFractionOfHeight": 0.04292710393414591,
+      "otherControlsPeak": 0.0
+    },
+    "arrival.bell.2": {
+      "travel": 0.036680221139324724,
+      "travelAsFractionOfHeight": 0.04233796482678047,
+      "otherControlsPeak": 0.0
+    },
+    "arrival.bell.3": {
+      "travel": 0.042503602970515475,
+      "travelAsFractionOfHeight": 0.04905957466128446,
+      "otherControlsPeak": 7.679882693323606e-09
+    },
+    "arrival.bell.4": {
+      "travel": 0.036272430894168,
+      "travelAsFractionOfHeight": 0.04186727494215379,
+      "otherControlsPeak": 7.679882693323606e-09
+    },
+    "axle.01": {
+      "travel": 0.036039249485404455,
+      "travelAsFractionOfHeight": 0.041598126448065084,
+      "otherControlsPeak": 7.679882693323606e-09,
+      "peakAxialRadiusDrift": 1.4256218271169185e-07
+    },
+    "axle.02": {
+      "travel": 0.03761417582374306,
+      "travelAsFractionOfHeight": 0.04341597742731841,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.090920339480439e-07
+    },
+    "axle.03": {
+      "travel": 0.020370105222602197,
+      "travelAsFractionOfHeight": 0.02351209375637439,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 7.063657768424658e-08
+    },
+    "axle.04": {
+      "travel": 0.034472398707978365,
+      "travelAsFractionOfHeight": 0.039789596645272825,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 9.80085815231041e-08
+    },
+    "axle.05": {
+      "travel": 0.03133855470881,
+      "travelAsFractionOfHeight": 0.03617237262403701,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.3761371595033545e-07
+    },
+    "axle.06": {
+      "travel": 0.02193692869220735,
+      "travelAsFractionOfHeight": 0.025320592039248656,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 9.617634317768409e-08
+    },
+    "axle.07": {
+      "travel": 0.042306828923632384,
+      "travelAsFractionOfHeight": 0.048832449185565126,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 8.222728349605024e-08
+    },
+    "axle.08": {
+      "travel": 0.021936910754752393,
+      "travelAsFractionOfHeight": 0.025320571335029508,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.195083470543687e-07
+    },
+    "axle.09": {
+      "travel": 0.03133856349469586,
+      "travelAsFractionOfHeight": 0.03617238276510255,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 5.8586761809975574e-08
+    },
+    "axle.10": {
+      "travel": 0.03447222692384809,
+      "travelAsFractionOfHeight": 0.03978939836428543,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 6.153161902916482e-08
+    },
+    "axle.11": {
+      "travel": 0.042307028434733086,
+      "travelAsFractionOfHeight": 0.048832679470271756,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 6.352116875552039e-08
+    },
+    "axle.12": {
+      "travel": 0.04545053570517843,
+      "travelAsFractionOfHeight": 0.052461057274847164,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 5.3985622770758024e-08
+    },
+    "axle.13": {
+      "travel": 0.0360391639829462,
+      "travelAsFractionOfHeight": 0.04159802775727322,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.1694907392501008e-07
+    },
+    "axle.14": {
+      "travel": 0.021936970575479213,
+      "travelAsFractionOfHeight": 0.025320640382809192,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 6.443348653240033e-08
+    },
+    "axle.15": {
+      "travel": 0.03134515065675752,
+      "travelAsFractionOfHeight": 0.03617998596451117,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.323094174499051e-07
+    },
+    "procession.1.01": {
+      "travel": 0.026626613401520477,
+      "travelAsFractionOfHeight": 0.03073363754727377,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.2154296841898615e-07
+    },
+    "procession.1.02": {
+      "travel": 0.03759056150124778,
+      "travelAsFractionOfHeight": 0.04338872071173276,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 9.494178510038864e-08
+    },
+    "procession.1.03": {
+      "travel": 0.029759195790603182,
+      "travelAsFractionOfHeight": 0.034349405361273844,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.4766003843952324e-07
+    },
+    "procession.1.04": {
+      "travel": 0.03759055896318405,
+      "travelAsFractionOfHeight": 0.043388717782185185,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.0268188135875711e-07
+    },
+    "procession.1.05": {
+      "travel": 0.03132545662117621,
+      "travelAsFractionOfHeight": 0.0361572542208128,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 5.725853979843265e-08
+    },
+    "procession.1.06": {
+      "travel": 0.03602428382926145,
+      "travelAsFractionOfHeight": 0.04158085241307534,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 8.917208898368001e-08
+    },
+    "procession.1.07": {
+      "travel": 0.03289174505311016,
+      "travelAsFractionOfHeight": 0.037965134939086834,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 6.143653304147012e-08
+    },
+    "procession.1.08": {
+      "travel": 0.037590573945450304,
+      "travelAsFractionOfHeight": 0.04338873507539231,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.0135625744256416e-07
+    },
+    "procession.1.09": {
+      "travel": 0.0344579967772081,
+      "travelAsFractionOfHeight": 0.039772973287521704,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.2789940265905964e-07
+    },
+    "procession.1.10": {
+      "travel": 0.036024292082737025,
+      "travelAsFractionOfHeight": 0.04158086193960893,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 8.131479405093511e-08
+    },
+    "procession.1.11": {
+      "travel": 0.03289175114411818,
+      "travelAsFractionOfHeight": 0.03796514196960287,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 7.632194680418092e-08
+    },
+    "procession.1.12": {
+      "travel": 0.03445800247427406,
+      "travelAsFractionOfHeight": 0.039772979863332066,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.4354792118170812e-07
+    },
+    "procession.1.13": {
+      "travel": 0.03289174586652541,
+      "travelAsFractionOfHeight": 0.037965135877967376,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.0642172611208256e-07
+    },
+    "procession.1.14": {
+      "travel": 0.03132546482578961,
+      "travelAsFractionOfHeight": 0.036157263690947454,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.0552741090252143e-07
+    },
+    "procession.2.01": {
+      "travel": 0.026626622084184797,
+      "travelAsFractionOfHeight": 0.030733647569196353,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.2138333687489178e-07
+    },
+    "procession.2.02": {
+      "travel": 0.03759053470501913,
+      "travelAsFractionOfHeight": 0.04338868978231764,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.209481641853416e-07
+    },
+    "procession.2.03": {
+      "travel": 0.029759175815496485,
+      "travelAsFractionOfHeight": 0.03434938230510519,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 8.787485959033114e-08
+    },
+    "procession.2.04": {
+      "travel": 0.037590570178864274,
+      "travelAsFractionOfHeight": 0.043388730727828916,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 6.83335375992189e-08
+    },
+    "procession.2.05": {
+      "travel": 0.0313254702618213,
+      "travelAsFractionOfHeight": 0.0361572699654603,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 5.7770289864367275e-08
+    },
+    "procession.2.06": {
+      "travel": 0.03602427567641874,
+      "travelAsFractionOfHeight": 0.041580843002696745,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.1406617574094557e-07
+    },
+    "procession.2.07": {
+      "travel": 0.032891731817558875,
+      "travelAsFractionOfHeight": 0.037965119662016863,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.0626088933068933e-07
+    },
+    "procession.2.08": {
+      "travel": 0.03759056485483724,
+      "travelAsFractionOfHeight": 0.0433887245825969,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 8.132970451268928e-08
+    },
+    "procession.2.09": {
+      "travel": 0.034458001717839214,
+      "travelAsFractionOfHeight": 0.039772978990220864,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.1640067042184565e-07
+    },
+    "procession.2.10": {
+      "travel": 0.036024288208597155,
+      "travelAsFractionOfHeight": 0.041580857467902035,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 9.665871950753635e-08
+    },
+    "procession.2.11": {
+      "travel": 0.03289172436831051,
+      "travelAsFractionOfHeight": 0.03796511106375858,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.0839724616518165e-07
+    },
+    "procession.2.12": {
+      "travel": 0.03445801170350287,
+      "travelAsFractionOfHeight": 0.03977299051612403,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 9.022846104989046e-08
+    },
+    "procession.2.13": {
+      "travel": 0.03289173236651882,
+      "travelAsFractionOfHeight": 0.03796512029565118,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.320824822917399e-07
+    },
+    "procession.2.14": {
+      "travel": 0.031325441399940784,
+      "travelAsFractionOfHeight": 0.03615723665177668,
+      "otherControlsPeak": 1.3514129182113002e-07,
+      "peakAxialRadiusDrift": 1.5010870826892564e-07
+    }
+  },
+  "geometry": {
+    "originalAxles": 15,
+    "originalBells": 4,
+    "addedProcessionalAxles": 28,
+    "roadSightlines": {
+      "front": {
+        "unobstructed": 34,
+        "sampled": 35
+      },
+      "combat": {
+        "unobstructed": 34,
+        "sampled": 35
+      }
+    }
+  }
+}

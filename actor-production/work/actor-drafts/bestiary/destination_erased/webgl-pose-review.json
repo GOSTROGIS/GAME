@@ -1,13 +1,13 @@
 {
   "joint": "axle.01",
-  "bones": 20,
-  "skinnedMeshes": 4,
-  "sampledVertices": 2073,
-  "movedVertices": 67,
-  "peakTravelInModelDiagonals": 0.012157147118292787,
-  "changedPixels": 403,
-  "modelPixels": 53889,
+  "bones": 48,
+  "skinnedMeshes": 11,
+  "sampledVertices": 5580,
+  "movedVertices": 69,
+  "peakTravelInModelDiagonals": 0.01185938053457386,
+  "changedPixels": 376,
+  "modelPixels": 62692,
   "animationClips": 0,
   "model": "destination-erased-authored.glb",
-  "sha256": "9c9d5c292f46a0fffa919e618aad9346b556adda697d29e22547c180825fc845"
+  "sha256": "b8a6be8d1dc0c2bc089cc3feb8c97a5498efa25bc314b74dfad8e202b9bd5cbb"
 }
