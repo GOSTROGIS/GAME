@@ -1,0 +1,16 @@
+{
+  "sha256": "1dbed88ae674f64b52da8f86567c94b01a8f2c1b3caf51b62430f49da484cac4",
+  "closedSampleSurfaces": [
+    "Liquid black glass",
+    "Broken surface glint",
+    "Weathered drain iron",
+    "Liquid black glass",
+    "Broken surface glint",
+    "Weathered drain iron",
+    "Weathered drain iron",
+    "Weathered drain iron",
+    "Liquid black glass"
+  ],
+  "clearSamplesWhenOpen": 8,
+  "testedRays": 9
+}

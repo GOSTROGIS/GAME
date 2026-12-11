@@ -1,0 +1,67 @@
+{
+  "cell.0": {
+    "travel": 0.023031062396906363,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2160
+  },
+  "cell.1": {
+    "travel": 0.020343815792041302,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2160
+  },
+  "cell.2": {
+    "travel": 0.020234441879346417,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2160
+  },
+  "cell.3": {
+    "travel": 0.02155690939499755,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2160
+  },
+  "cell.4": {
+    "travel": 0.023640873269701837,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2160
+  },
+  "cell.5": {
+    "travel": 0.01996655108941771,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2160
+  },
+  "cell.6": {
+    "travel": 0.01940892240912202,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2160
+  },
+  "cell.7": {
+    "travel": 0.020641421802022046,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2160
+  },
+  "arc.0": {
+    "travel": 0.06006499480753597,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 3201
+  },
+  "arc.1": {
+    "travel": 0.07788700526775476,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4040
+  },
+  "arc.2": {
+    "travel": 0.07383558688215343,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 4132
+  },
+  "rear.keel": {
+    "travel": 0.16785827111645166,
+    "stationaryMedian": 0.0,
+    "sampledVertices": 2718
+  },
+  "geometry": {
+    "throughRaysAtSinger": 154,
+    "distinctOculi": 8,
+    "separateResonances": 3
+  }
+}

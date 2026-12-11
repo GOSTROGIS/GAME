@@ -50,7 +50,7 @@ for i,(x,y,z) in enumerate(front):
 # Tangential arch ribs leave the seat of the invisible singer entirely empty.
 outer=[(171,37,28),(214,79,22),(235,132,12),(249,219,2),(239,303,7),(211,376,17),(176,428,25),(123,403,35),(64,340,43),(29,247,47),(34,174,44),(54,115,39),(106,66,33)]
 rail=spline(outer);tube('Outer weathered rib',rail,[4.7+2.1*(.5+.5*math.sin(k/17)) for k in range(len(rail))],paint,'rear.keel',14,True)
-behind=[(154,54,50),(185,114,58),(191,203,61),(190,298,63),(167,390,52),(130,383,58),(60,308,62),(24,221,60),(41,149,58),(81,88,56)]
+behind=[(154,54,50),(207,114,58),(225,203,61),(215,298,63),(167,390,52),(130,383,58),(60,308,62),(24,221,60),(41,149,58),(81,88,56)]
 rail=spline(behind);tube('Rear structural course',rail,[3.6]*len(rail),paint,'rear.keel',12,True)
 for i,(x,y,z) in enumerate(front):
     nx,ny,nz=front[(i+1)%8];p=np.array([x,y,z]);q=np.array([nx,ny,nz])
@@ -64,25 +64,7 @@ for i,(x,y,z) in enumerate(front):
     end=np.array(end);pts=spline([p,(p+end)*.5+[0,-9,8],end,end+[0,0,17]],False)
     tube('Rib turning into the depth of the nave',pts,[5.4+1.3*math.sin(k*.08) for k in range(len(pts))],paint,'vault',12)
 for i,(x,y,z) in enumerate(arcinfo):
-    dims=[(43,32),(45,56),(43,25)][i]
-    pts=[];rr=[]
-    for j,t in enumerate(np.linspace(-.8,4.4,62)):
-        pts.append((x+dims[0]*math.cos(t),y+dims[1]*math.sin(t),z+7*math.cos(t+i)));rr.append(.52+3.3*max(0,math.sin(j/61*math.pi))**.75)
-    tube('Arc tuned to matching frequency',pts,rr,paint,f'arc.{i}',12)
-    glass_vs=[];glass_fs=[]
-    for j,p in enumerate(pts):
-        t=-.8+5.2*j/61
-        radial=np.array([math.cos(t),math.sin(t),.24])
-        for band in [-1,-.54,.04,.57,1]:
-            width=(2.8+3*math.sin(t*4+i)**2)*math.sin(j*math.pi/61)**.65
-            glass_vs.append(b.at(*(np.array(p)+radial*width*band+[0,0,-2*(1-band**2)])))
-    for j in range(61):
-        for z in range(4):
-            q=j*5+z;glass_fs.append((q,q+1,q+6,q+5))
-    shard=b.mesh('Translucent amethyst resonance crescent',glass_vs,glass_fs,glass,f'arc.{i}');uv(shard)
-    for k in range(4):
-        p=[np.array(q)+[1.2*math.sin(j*.49+k),1.1*math.cos(j*.74+k),-1.2-k*.35] for j,q in enumerate(pts[5:-5])]
-        tube('Amethyst threads',p,[.30]*len(p),violet,f'arc.{i}',6)
+    fragment('resonance.'+str(i),paint,f'arc.{i}')
 tests=[(n,n,'rear.keel' if n!='rear.keel' else 'cell.2',0) for n in [*[f'cell.{i}' for i in range(8)],*[f'arc.{i}' for i in range(3)],'rear.keel']]
 def verify():
     n=open_rays([(x,y) for x in range(145,188,4) for y in range(195,264,5)],135)

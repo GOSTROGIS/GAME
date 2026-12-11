@@ -1,0 +1,176 @@
+{
+  "controls": {
+    "memory.0": {
+      "travel": 0.0340020959461077,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "memory.1": {
+      "travel": 0.03224906534280198,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "memory.2": {
+      "travel": 0.03019957920914271,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "memory.3": {
+      "travel": 0.02339085941809635,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "memory.4": {
+      "travel": 0.026131592993852544,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "memory.5": {
+      "travel": 0.023782735086633113,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "memory.6": {
+      "travel": 0.02039927622718066,
+      "otherControlP90": 0.0,
+      "sampledVertices": 1728
+    },
+    "foam.0.0": {
+      "travel": 0.09633246419627249,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4593
+    },
+    "foam.1.0": {
+      "travel": 0.15619170715370287,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5648
+    },
+    "foam.2.0": {
+      "travel": 0.05380337821610155,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4375
+    },
+    "foam.3.0": {
+      "travel": 0.0849889086627233,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3862
+    },
+    "foam.4.0": {
+      "travel": 0.1532390615304277,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5660
+    },
+    "foam.5.0": {
+      "travel": 0.1404630987414072,
+      "otherControlP90": 0.0,
+      "sampledVertices": 5161
+    },
+    "foam.6.0": {
+      "travel": 0.1378391252044986,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4740
+    },
+    "foam.7.0": {
+      "travel": 0.12148486621069525,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4627
+    },
+    "foam.8.0": {
+      "travel": 0.07790570303553349,
+      "otherControlP90": 0.0,
+      "sampledVertices": 4016
+    },
+    "foam.9.0": {
+      "travel": 0.0722525589543928,
+      "otherControlP90": 0.0,
+      "sampledVertices": 3962
+    },
+    "iris.0": {
+      "travel": 0.0158047020571399,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "iris.1": {
+      "travel": 0.01487751852865314,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "iris.2": {
+      "travel": 0.013328525149769404,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "iris.3": {
+      "travel": 0.013814917712432257,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "iris.4": {
+      "travel": 0.01546125346055605,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "iris.5": {
+      "travel": 0.015581831237232068,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "iris.6": {
+      "travel": 0.013995611416165366,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "iris.7": {
+      "travel": 0.013254756667564982,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "iris.8": {
+      "travel": 0.014683331263939189,
+      "otherControlP90": 4.483907634390368e-09,
+      "sampledVertices": 93
+    },
+    "reach.1": {
+      "travel": 0.030807558664250886,
+      "otherControlP90": 0.0,
+      "sampledVertices": 98
+    },
+    "reach.4": {
+      "travel": 0.023920285647689176,
+      "otherControlP90": 0.0,
+      "sampledVertices": 68
+    },
+    "reach.7": {
+      "travel": 0.026947343700564032,
+      "otherControlP90": 0.0,
+      "sampledVertices": 91
+    },
+    "reach.10": {
+      "travel": 0.020211085542246873,
+      "otherControlP90": 0.0,
+      "sampledVertices": 68
+    },
+    "reach.13": {
+      "travel": 0.01438023396498745,
+      "otherControlP90": 0.0,
+      "sampledVertices": 68
+    },
+    "reach.16": {
+      "travel": 0.014236000221702053,
+      "otherControlP90": 0.0,
+      "sampledVertices": 68
+    },
+    "reach.19": {
+      "travel": 0.016239376959073324,
+      "otherControlP90": 0.0,
+      "sampledVertices": 68
+    }
+  },
+  "geometry": {
+    "sequentialSculptedFaces": 7,
+    "singleContinuousBodySections": 22,
+    "independentIrisBlades": 9,
+    "upstreamFoamCurls": 10,
+    "clearWaveGaps": 4
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "joint": "arc.2",
+  "bones": 13,
+  "skinnedMeshes": 18,
+  "sampledVertices": 5636,
+  "movedVertices": 67,
+  "peakTravelInModelDiagonals": 0.07154351992841779,
+  "changedPixels": 6658,
+  "modelPixels": 62220,
+  "animationClips": 0,
+  "model": "nave-resonator-authored.glb",
+  "sha256": "87496e1fd64280f215040c335aca9380ce95844a1af169958284c6d6e022d87e"
+}
