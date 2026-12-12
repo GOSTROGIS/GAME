@@ -1,0 +1,14 @@
+{
+  "actor": "wheelcap_weevil",
+  "group": "enemies",
+  "modelSha256": "e93f599db1c836c5ef4ede86c10958fe7cdad446b6cb28bd4c3c9c6f1be5e899",
+  "portraitSha256": "78ca47e964992133d609ba086a7b7b8ef4b6458a899246e1e235f2db13bb588c",
+  "views": {
+    "front": "6ff055f37aedfd137cbd0d3e6db37cf53317df89971941c9edccff0721f061a2",
+    "side": "bca3cc4c9c72e8d096921f904e54886fd7d6c747d38fff352c239a61cfae4a5e",
+    "rear": "77b686ad907b0f159559a7e0217ec6fb9225228f369d20d81b973eff12518114",
+    "combat": "f782bf340428423f217aa83ecbf1d4bd77a9322bcd9bc08c50c9178ce6a1d903"
+  },
+  "reviewSha256": "1eed4f6e51f166dfb901eb0ab1f79a43cce615157b3fbcea00392be6cd99d18c",
+  "webglSha256": "a33c337355914eff6c93fad8d5523044671bf44cca9916954a17922d95814d4b"
+}
