@@ -66,6 +66,26 @@ test('each beast has a body plan, a stable mobility profile and four rising tier
   assert.throws(()=>battleStats('knucklelatch',{tier:5}),RangeError);
 });
 
+test('field notes and body plan take precedence over broad family tags',()=>{
+  const expected={
+    moonless_netling:'amphibian', ledger_crawler:'crawler', keel_crawler:'crawler',
+    crypt_assembler:'colony', draft_taster:'centipede', hawser_hand:'creeper',
+    crucible_centurion:'carapace', house_that_cares:'bastion', urn_whisper:'wraith',
+    root_fingerling:'creeper', marrow_factor:'chain', fleet_one_shadow:'vessel',
+  };
+  for(const [id,form] of Object.entries(expected)){
+    const row=BESTIARY.find(a=>a.id===id);
+    const stats=battleStats(row,{tier:2});
+    assert.equal(stats.anatomy.form,form);
+    assert.equal(stats.tier,2);
+  }
+  for(const id of ['undertow_harpooner','lantern_gilled_raider','quenchless_smith','wax_nurse','pallid_sexton']){
+    assert.deepEqual(battleStats(id,{tier:4,growth:{focus:2}}),battleStats('alma_tern',{growth:{focus:2}}));
+  }
+  const house=battleStats('house_that_cares'),netling=battleStats('moonless_netling');
+  assert(house.poise>netling.poise && house.speed<netling.speed);
+});
+
 test('soft caps taper at 20 and 40, growth never changes equipped gear',()=>{
   const gear=Object.freeze({weight:46,hp:18,damage:3,speed:-.2});
   const base=battleStats('bell_warden',{gear});

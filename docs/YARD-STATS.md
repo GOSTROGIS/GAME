@@ -32,6 +32,8 @@ Gear bonuses apply after growth. Weight above capacity multiplies speed by capac
 | Agility | +0.10 speed and +3 stamina | Winged and long-legged hunters can keep moving longer. |
 | Impact | +1 damage | A ram or golem hits harder in one committed motion. |
 
+In the earlier bestiary, the Moonless Netling’s field note identifies a small amphibian. The Undertow Harpooner belongs to the same family but keeps a humanoid frame. Check the art when the family label obscures anatomy. Draft Taster’s segmented back moves on paired legs, while the Crucible Centurion carries an armoured vessel on four legs. They get different profiles despite sharing the same armoured family tag. Animated buildings, colonies and free-floating spirits also receive body ratings, consistent with March golems and wraiths. The House That Cares has mass +6 and plating +4, but loses speed to carry that weight.
+
 Each tier above one adds 12% of base health, 8% of base damage and two poise. Bonuses add linearly, so tier four has 36% extra health and 24% extra damage before rounding. Tier leaves speed and attack timing alone. A player who learns a tell in one region can use it in another. For example, Knucklelatch has mass +1, plating +2, agility 0 and impact +1. Its first tier preserves 115 health, 24 damage and 1.65 speed.
 
 Run `node --test tools/gallery/test-yard-stats.mjs` for catalog coverage, equal growth, legacy tuning, ranks, equipment load and beast tiers. Run `node tools/gallery/test-fight.mjs` for the two original encounters.

@@ -30,7 +30,22 @@ const fieldForms = {
   rat:'warp_shrew marrow_mouse finger_mice', fox:'graft_fox stonejaw_vixen barrow_listener',
   hound:'recess_hound cairn_hound graveheat_matron flint_pelt',
   cat:'sapmirror_lynx', worm:'cairn_maggot prism_larva rope_larva',
-  leech:'pearl_lamprey command_leech', centipede:'reliquary_millipede borrowed_spine'
+  leech:'pearl_lamprey', centipede:'reliquary_millipede draft_taster',
+  // The early bestiary's silhouette tags describe whole families. Use the
+  // painted body and notes to distinguish a transformed creature from a
+  // humanoid who shares the same family, e.g. Netling and Harpooner.
+  amphibian:'moonless_netling',
+  crawler:'ledger_crawler sheet_orderly drawerling keel_crawler command_leech',
+  colony:'parish_that_walks crypt_assembler communion_walker orchard_below',
+  creeper:'root_fingerling hawser_hand sleeve_crawler',
+  wraith:'urn_whisper choirmaster_without_lungs breathless_note interval_thief aisle_floater puddle_face river_remembers_backward exhale_rag',
+  relic:'wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
+  bell:'bell_without_tower vesper_engine',
+  carapace:'crucible_centurion pelvis_paladin saint_of_closed_mirrors',
+  chain:'borrowed_spine marrow_factor empty_caravan',
+  bastion:'house_that_cares lung_tax_office destination_erased',
+  wheel:'curtain_listener wheel_porter',
+  vessel:'fleet_one_shadow'
 };
 for (const [form,ids] of Object.entries(fieldForms)) {
   for (const id of ids.split(' ')) forms.set(id,form);
@@ -64,6 +79,16 @@ rate('toad lizard',0,1,2,0);
 rate('crocodile',3,2,1,4);
 rate('jellyfish wraith',-3,0,0,3);
 rate('ray octopus',1,0,2,2);
+rate('amphibian',-2,0,3,-1);
+rate('crawler',0,2,1,0);
+rate('colony',3,0,0,2);
+rate('creeper',-2,0,3,-2);
+rate('relic',0,2,-1,3);
+rate('bell carapace',2,3,0,4);
+rate('chain',1,1,2,1);
+rate('bastion',6,4,-2,6);
+rate('wheel',1,1,3,0);
+rate('vessel',4,1,1,3);
 
 function actorId(actor){
   const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;
