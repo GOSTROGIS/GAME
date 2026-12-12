@@ -42217,6 +42217,42 @@
     "work/actor-drafts/bestiary/road_ribbon_serpent/individual-design-views/combat.webp": {
       "bytes": 74904,
       "sha256": "5af4c80f4022654139bd328d7b1580cd2e0153b2b4f35f28c3404077b2d9556f"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/gravel-fan-moth.glb": {
+      "bytes": 6999812,
+      "sha256": "be3cf8ddd27cf4ef973a6316e5cd17a662efdb5a33661f9963498cf2d9b3d244"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/individual-design-views/concept.webp": {
+      "bytes": 167244,
+      "sha256": "4f8290c548e423181d1d5763de09aed9316dde99b0f8ef36891a21e4d32e27ed"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/visual-release.json": {
+      "bytes": 321,
+      "sha256": "aafccf14dfac569770ac30be4a94afa43d6f2d03a1f05011dba4ac7c2161f234"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "096b0fb2a113e06bd028439d55865054136c99f0d5446d4adec2da7e5ba03914"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/submission.json": {
+      "bytes": 739,
+      "sha256": "6ac45ec5d50229385104e559fd3d0560a1d862330e996e69b943eb51d22f4045"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/individual-design-views/front.webp": {
+      "bytes": 67066,
+      "sha256": "b3e1acd04bb2078d635e4f62c7482ed6175af432664eb0fd4831202a27376bd4"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/individual-design-views/side.webp": {
+      "bytes": 61322,
+      "sha256": "d1df44598b882bc30a3d88424567d71268bacfe63365c93b9f35029824a983c0"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/individual-design-views/rear.webp": {
+      "bytes": 60710,
+      "sha256": "55877e24794d8284b33bcb70d72ce9ac511e4182b72749edac9517cef9ae4354"
+    },
+    "work/actor-drafts/bestiary/gravel_fan_moth/individual-design-views/combat.webp": {
+      "bytes": 54888,
+      "sha256": "12e157a2a547923226b6ee364f8ddb08c9e3ed36422de05f179c00eafe3e7559"
     }
   }
 }

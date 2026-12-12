@@ -1,0 +1,14 @@
+{
+  "actor": "gravel_fan_moth",
+  "group": "enemies",
+  "modelSha256": "be3cf8ddd27cf4ef973a6316e5cd17a662efdb5a33661f9963498cf2d9b3d244",
+  "portraitSha256": "4f8290c548e423181d1d5763de09aed9316dde99b0f8ef36891a21e4d32e27ed",
+  "views": {
+    "front": "b3e1acd04bb2078d635e4f62c7482ed6175af432664eb0fd4831202a27376bd4",
+    "side": "d1df44598b882bc30a3d88424567d71268bacfe63365c93b9f35029824a983c0",
+    "rear": "55877e24794d8284b33bcb70d72ce9ac511e4182b72749edac9517cef9ae4354",
+    "combat": "12e157a2a547923226b6ee364f8ddb08c9e3ed36422de05f179c00eafe3e7559"
+  },
+  "reviewSha256": "6d8ea4a3a5972b544fb8cd0b3b95e175b00e5326821ef0ca502424d311e83ca2",
+  "webglSha256": "f3317b3aa3f563f00b04ae8a92afe3c9b1aa1e5b7dbd89a52dbf0b0958791a67"
+}
