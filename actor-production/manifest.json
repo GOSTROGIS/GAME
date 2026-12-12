@@ -41209,6 +41209,42 @@
     "work/actor-drafts/cast/enna_hake/individual-design-views/combat.webp": {
       "bytes": 68626,
       "sha256": "8993912c0e1c60f9abdac86b5ffa0e52ffb1480b064b3b88c8c29c230e99b23e"
+    },
+    "work/actor-drafts/cast/solvi_reel/solvi-reel.glb": {
+      "bytes": 9877032,
+      "sha256": "e137b9a2aee74108a89a3a21d8170363f80489e0a324d484987f3b123da753de"
+    },
+    "work/actor-drafts/cast/solvi_reel/individual-design-views/concept.webp": {
+      "bytes": 136854,
+      "sha256": "7f27c90fd7ac090336148702ad79e68ba19fb2e6abd3a0cc811d0c9ad86c4cdd"
+    },
+    "work/actor-drafts/cast/solvi_reel/visual-release.json": {
+      "bytes": 293,
+      "sha256": "5785965ebb5c03dc94b86df005de3f782b70587454482568659b0488ab65954a"
+    },
+    "work/actor-drafts/cast/solvi_reel/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "9774a5aeb399edbccc2667987456c499e3412a294461ff17b9274953ea928bab"
+    },
+    "work/actor-drafts/cast/solvi_reel/submission.json": {
+      "bytes": 733,
+      "sha256": "2a702fd35bb6ed658bf785e982fe906ea5e1a67c7f610bb78fc6f72d2bc69189"
+    },
+    "work/actor-drafts/cast/solvi_reel/individual-design-views/front.webp": {
+      "bytes": 65482,
+      "sha256": "7c1b94a281940a54def8adf88893d074aef32cb0c9aae8e9395949dd05e7c341"
+    },
+    "work/actor-drafts/cast/solvi_reel/individual-design-views/side.webp": {
+      "bytes": 71000,
+      "sha256": "22089c7ca5cd2871be7e44421701aaa420cc42bf8653ece32b14d8b437655592"
+    },
+    "work/actor-drafts/cast/solvi_reel/individual-design-views/rear.webp": {
+      "bytes": 57954,
+      "sha256": "a2be00650b0f904d287e58645114bf55c09161355bda5c86611d9ce833c36d99"
+    },
+    "work/actor-drafts/cast/solvi_reel/individual-design-views/combat.webp": {
+      "bytes": 78536,
+      "sha256": "a7e0a4aaa82006b3bdb3111659b0416cf6f7206b2cce742a46b03b7b861a3bee"
     }
   }
 }
