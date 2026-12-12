@@ -41101,6 +41101,42 @@
     "work/actor-drafts/bestiary/grate_shadow/individual-design-views/combat.webp": {
       "bytes": 60336,
       "sha256": "f42382b2182a5781e1d96fbb54ab9dfccdd5cdb8061eedc0fd4e682d628617c2"
+    },
+    "work/actor-drafts/cast/viko_plank/viko-plank.glb": {
+      "bytes": 8489712,
+      "sha256": "6c64a3ac1ef66222f7bef01ae10e926df84fe2bfb31e2f2bce208fb46f50238a"
+    },
+    "work/actor-drafts/cast/viko_plank/individual-design-views/concept.webp": {
+      "bytes": 135962,
+      "sha256": "3e5333f833b08e42038f41f6586f979f213d042c829e2b996ed2afc453693dec"
+    },
+    "work/actor-drafts/cast/viko_plank/visual-release.json": {
+      "bytes": 296,
+      "sha256": "06d414f8ce36900a57d24e29775593faa025385908b59c5fe609d8404e23f53e"
+    },
+    "work/actor-drafts/cast/viko_plank/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "cded5465bb0283682c7c57186976947151e7834e165408f266a8da88d29c104f"
+    },
+    "work/actor-drafts/cast/viko_plank/submission.json": {
+      "bytes": 733,
+      "sha256": "1c610868688c451cde57a24ae70b4196915798581b9c02842d4a6db6bddec59d"
+    },
+    "work/actor-drafts/cast/viko_plank/individual-design-views/front.webp": {
+      "bytes": 60132,
+      "sha256": "c83ed066f1453d7dcab38cb3f0d618f3ed75e045bfaa52655cfc13d40bff5432"
+    },
+    "work/actor-drafts/cast/viko_plank/individual-design-views/side.webp": {
+      "bytes": 63922,
+      "sha256": "375187269730ccb6ef5c5b91d6cbd6a8cedc8e2ab3c7d0f272c85662cd00cfd3"
+    },
+    "work/actor-drafts/cast/viko_plank/individual-design-views/rear.webp": {
+      "bytes": 59458,
+      "sha256": "8a94c660b2d165eb0cbbd81d90750e4a57727416239b80e4f5e0f74e30c8bc0a"
+    },
+    "work/actor-drafts/cast/viko_plank/individual-design-views/combat.webp": {
+      "bytes": 47048,
+      "sha256": "a795b18b55c88569c86ab76571f9f8c31d5a81e2e329c719c49179475e33f60d"
     }
   }
 }

@@ -1,0 +1,14 @@
+{
+  "actor": "viko_plank",
+  "group": "people",
+  "modelSha256": "6c64a3ac1ef66222f7bef01ae10e926df84fe2bfb31e2f2bce208fb46f50238a",
+  "portraitSha256": "3e5333f833b08e42038f41f6586f979f213d042c829e2b996ed2afc453693dec",
+  "views": {
+    "front": "c83ed066f1453d7dcab38cb3f0d618f3ed75e045bfaa52655cfc13d40bff5432",
+    "side": "375187269730ccb6ef5c5b91d6cbd6a8cedc8e2ab3c7d0f272c85662cd00cfd3",
+    "rear": "8a94c660b2d165eb0cbbd81d90750e4a57727416239b80e4f5e0f74e30c8bc0a",
+    "combat": "a795b18b55c88569c86ab76571f9f8c31d5a81e2e329c719c49179475e33f60d"
+  },
+  "reviewSha256": "9c2985f6f48c7dee259da08bd21fb5f1fd1b5980fb97f05721e1786146605f09",
+  "webglSha256": "fb5ee5da7749c435ce984b07af656bc83ec2442a47e6fd8df1bab0c905fc868b"
+}
