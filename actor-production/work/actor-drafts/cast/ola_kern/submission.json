@@ -1,0 +1,14 @@
+{
+  "actor": "ola_kern",
+  "group": "people",
+  "modelSha256": "74fd798ff08d428d0e44bf59979e0fec55779865bcb2ec6ae727968ce6680302",
+  "portraitSha256": "50ddf058d769ad786fbfe97310e80702016f81f75aed2710f9765a32ba52cfca",
+  "views": {
+    "front": "20fc17a8f97f0a02f23efdb37720f2a283cc79827f20fcc54b99ff42cb6f6338",
+    "side": "e5005b25932bd9a3cf2d2e4452247e1868f48d89de4255fe020707326bfbf496",
+    "rear": "91d8a0f73da3036457f7e9a6d1c81f36b31e07d47ea80ac67fc83b01b5d6543c",
+    "combat": "9f245473e47ea80775306cef40eaa95bef86b956e9e8d582f83053b5cbe9cded"
+  },
+  "reviewSha256": "a2f4a7fc20c620a3cf42e5fc9eb09fb1e8f0a8991dbdd48bb59b3aa36df5c6cd",
+  "webglSha256": "e4020156bbc9f6ea5bb1e15398f9f7da5347d071dcb8046017c97e8198b350b3"
+}
