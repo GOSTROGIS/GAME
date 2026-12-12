@@ -188,6 +188,16 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-hearthworm.jpg) · [Player views](yard-hearthworm-players.jpg)
 
+## Kiln hands and clock birds
+
+[Kiln Thrall](animation/kiln-thrall.gif) · Slag brightens overhead before the drop on frame 49.
+
+[Plaster Finch](animation/plaster-finch.gif) · Follow the line of chalk to its end before frame 43.
+
+[Tick Wren](animation/tick-wren.gif) · Three clicks and a pause precede the dive on frame 27.
+
+[Impact frames](yard-plaster-finch.jpg) · [Player views](yard-plaster-finch-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

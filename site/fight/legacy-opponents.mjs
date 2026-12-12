@@ -31,6 +31,21 @@ export const legacyProfiles={
     move:[43, 2.88, -38, .488, 'The back arches and the feelers part. Step across the bite.', .5],
     recovery:.68
   },
+  kiln_thrall:{
+    group:'bestiary',name:'Kiln Thrall',region:'Cinderward',
+    move:[49, 2.54, -22, 2.68, 'Slag glows overhead. Step aside and close in while the hammer sticks.', .56],
+    recovery:1.1
+  },
+  plaster_finch:{
+    group:'bestiary',name:'Plaster Finch',region:'Hearthmere',
+    move:[43, 2.69, 0, 1.59, 'A white line appears beneath the beak. Move beyond the far end.', .6],
+    recovery:.7
+  },
+  tick_wren:{
+    group:'bestiary',name:'Tick Wren',region:'Cinderward',
+    move:[27, 2.06, 0, 1.33, 'The key turns three times. Sidestep on the pause before the dive.', .58],
+    recovery:.64
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

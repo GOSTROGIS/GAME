@@ -119,7 +119,8 @@ def airy(name, base, opacity):
     return mat
 
 
-veil = airy("Translucent sheet", back, 0.601)
+veil = airy("Translucent sheet", back, 0.474)
+bandage = airy("Drawn threads", back, 0.176)
 gauze = airy("Salt-stained muslin", back, 0.53)
 
 
@@ -141,7 +142,7 @@ pigment = next(o for o in lining.node_tree.nodes if o.type == "TEX_IMAGE")
 lining.node_tree.links.new(pigment.outputs["Color"], node.inputs["Emission Color"])
 node.inputs["Emission Strength"].default_value = 1.67
 mist = material("Waxen", (0.248, 0.146, 0.093))
-glow(mist, (0.073, 0.039, 0.022))
+glow(mist, (0.103, 0.061, 0.032))
 glow(veil, (0.019, 0.008, 0.004))
 glow(ash, (0.023, 0.011, 0.009))
 hip = V((-0.035, 0.018, 0.923))
@@ -475,31 +476,186 @@ for s, (a, e, w) in arms.items():
     rod(c, c - Z * 0.072, 0.003, bronze)
     orb(c - Z * 0.074, (0.008, 0.008, 0.008), brass, 10)
 
+# Breadth and depth of the sheet in front of each moving face. Project
+# the sculpted landmarks onto a fine grid, stretch a tension envelope over
+# the sockets, then feather it toward the surrounding loose folds.
+from mathutils.bvhtree import BVHTree
+import numpy as np
+
+pressure = {}
+
+
+def projection(points, triangles, anchor):
+    finder = BVHTree.FromPolygons(points, triangles, all_triangles=True)
+    depth = np.zeros((173, 173))
+    for row in range(173):
+        for col in range(173):
+            start = (
+                anchor + X * ((col - 86) * 0.002) - Y * 0.281 + Z * ((row - 86) * 0.002)
+            )
+            hit = finder.ray_cast(start, Y)[0]
+            if hit is not None:
+                depth[row, col] = max(0, anchor.y - hit.y)
+    # Restrict adjacent drops to a little under 45 degrees. Crease
+    # radius is smaller at the ridge than at the lifted edge of the jaw.
+    skin = depth.copy()
+    for i in range(32):
+        stretch = skin.copy()
+        for axis in (0, 1):
+            for j in (-1, 1):
+                stretch = np.maximum(stretch, np.roll(skin, j, axis) - 0.00194)
+        skin = stretch
+
+    def blur(a, r):
+        for _ in range(r):
+            for axis in (0, 1):
+                a = (2 * a + np.roll(a, 1, axis) + np.roll(a, -1, axis)) * 0.25
+        return a
+
+    skin = 0.706 * blur(skin, 4) + 0.294 * blur(skin, 28)
+    skin = np.maximum(skin, depth - 0.002)
+
+    def at(x, z):
+        u = 86 + (x - anchor.x) * 500
+        v = 86 + (z - anchor.z) * 500
+        if not (0 < u < 172 and 0 < v < 172):
+            return 0.0
+        i, j = int(v), int(u)
+        u -= j
+        v -= i
+        return float(
+            (1 - v) * ((1 - u) * skin[i, j] + u * skin[i, j + 1])
+            + v * ((1 - u) * skin[i + 1, j] + u * skin[i + 1, j + 1])
+        )
+
+    return at
+
+
 # Four different reliefs under the skin. Fit the captured face into each
 # silhouette, changing chin, proportions, direction and hollowing the eyes.
 tri = [tuple(f.vertices) for f in face.data.polygons]
+# Start from Uma's eye line. The original portrait is thrown backward
+# and tilted. Remove that angle before turning each separate neck.
+eyes = (verts[33] + verts[263]) * 0.5
+side = (verts[263] - verts[33]).normalized()
+out = side.cross(verts[10] - verts[152]).normalized()
+brow = out.cross(side).normalized()
+contour = [
+    10,
+    338,
+    297,
+    332,
+    284,
+    251,
+    389,
+    356,
+    454,
+    323,
+    361,
+    288,
+    397,
+    365,
+    379,
+    378,
+    400,
+    377,
+    152,
+    148,
+    176,
+    149,
+    150,
+    136,
+    172,
+    58,
+    132,
+    93,
+    234,
+    127,
+    162,
+    21,
+    54,
+    103,
+    67,
+    109,
+    10,
+]
+wax = material("Tarnished wax", (0.143, 0.076, 0.058))
+glow(wax, (0.054, 0.031, 0.019))
 for i, c in enumerate(echoes):
     b.bone = "Veiled presence " + str(i)
     yaw = [0.52, -0.28, 0.134, -0.281][i]
-    pitch = [0.229, 0.16, -0.26, 0.46][i]
-    lean = [-0.601, -0.054, -0.402, 0.112][i]
+    pitch = [0.151, 0.082, -0.346, 0.258][i]
+    lean = [-0.349, 0.096, -0.107, 0.358][i]
     turn = Q(Z, yaw) @ Q(X, pitch) @ Q(Y, lean)
     size = [0.861, 0.788, 0.817, 0.829][i]
 
     def mask(x, y, z):
-        return c + turn @ V((x, -y, z)) * size
+        return c - Y * 0.038 + turn @ V((x, -y, z)) * size
 
     orb(
         mask(0, -0.013, 0.008),
-        (0.072 * size, 0.065 * size, 0.088 * size),
+        (0.072 * size, 0.073 * size, 0.101 * size),
         ash,
         23,
         tuple(turn @ axis for axis in (X, Y, Z)),
     )
     knots = []
     for pt in verts:
-        x, y, z = pt - pivot
-        knots.append(mask(x * (0.96 + 0.052 * i), -y * 0.9, z))
+        d = pt - eyes
+        x = d.dot(side) * (0.883 + 0.041 * i)
+        z = d.dot(brow) * (0.961 + 0.023 * i) + 0.026
+        contact_depth = 0.073 + d.dot(out) * 0.91
+        knots.append(mask(x, contact_depth, z))
+    # Different pressure on the bridge, brow ridge, chin and parted lips
+    # for each voice. Reuse the measured eyelid, jaw and philtrum topology.
+    normal = turn @ (-Y)
+    for idx in [1, 2, 4, 5, 6, 19, 94, 97, 98, 168, 195, 197, 326, 327]:
+        knots[idx] += normal * (0.006 + 0.001 * i)
+    for indices in [[70, 63, 105, 66, 107], [336, 296, 334, 293, 300]]:
+        for j, idx in enumerate(indices):
+            knots[idx] += normal * (0.006 + 0.007 * sin(pi * j / 4))
+
+        def ridge(t):
+            q = max(0, min(4, 4 * t))
+            j = min(3, int(q))
+            return knots[indices[j]].lerp(knots[indices[j + 1]], q - j)
+
+        tube(
+            lambda t: ridge(t) + normal * 0.001,
+            lambda t: 0.0011 + 0.0028 * sin(pi * t),
+            ash,
+            17,
+        )
+    for indices in (top, bottom):
+        for j, idx in enumerate(indices):
+            knots[idx] += normal * (0.006 * sin(pi * j / 12))
+
+    # Turn the cheek, jaw, temples and hairline back into the nape.
+    # The captive heads have no floating portrait edges when seen in profile.
+    def return_plane(u, v):
+        p = knots[contour[round(u * 36)]]
+        d = turn.inverted() @ (p - mask(0, 0, 0)) / size
+        q = mask(d.x * 0.677, -0.044, d.z * 0.779)
+        return p.lerp(q, v) + turn @ V((d.x * 0.089, -0.007, d.z * 0.062)) * sin(v * pi)
+
+    b.grid("Jaw and temples", return_plane, 36, 7, wax)
+    pressure[b.bone] = (c, projection(knots, tri, c))
+    for idx in (98, 327):
+        orb(
+            knots[idx] + normal * 0.0006,
+            (0.0031, 0.0017, 0.0018),
+            ink,
+            10,
+            tuple(turn @ axis for axis in (X, Y, Z)),
+        )
+    b.grid(
+        "Hollow cry",
+        lambda u, v: knots[top[round(u * 12)]].lerp(knots[bottom[round(u * 12)]], v)
+        - normal * 0.001,
+        12,
+        4,
+        ink,
+    )
     mesh = bpy.data.meshes.new("Pressed face")
     mesh.from_pydata(knots, [], tri)
     mesh.materials.append(mist)
@@ -525,7 +681,7 @@ for i, c in enumerate(echoes):
     )
 
     def sleeve(u, v):
-        r = 0.031 + 0.008 * sin(pi * v)
+        r = 0.041 + 0.016 * sin(pi * v)
         return (
             c
             + Y * 0.295 * v
@@ -591,7 +747,7 @@ def drape(u, v):
         strength = 1 - smooth((d**0.5 - 0.536) / 0.46)
         if strength > 0.00001:
             force.append((strength, name))
-            y -= (0.051 if hand else 0.069) * strength
+            y -= (0.051 if hand else 0.031) * strength
     r = (
         0.008 * cos(56 * w + v * 4)
         + 0.005 * sin(123 * w - v * 11)
@@ -614,6 +770,22 @@ def drape(u, v):
         weights = {k: w * (1 - q) for k, w in weights.items()}
         for f, n in force:
             weights[n] = q * f / total
+    # At a face retain the voice's original transform even in the lunge.
+    # A small clearance and radial folds bridge the raised features.
+    for name, (p, at) in pressure.items():
+        if abs(pos.x - p.x) > 0.172 or abs(z - p.z) > 0.172:
+            continue
+        height = at(pos.x, z)
+        contact = (
+            smooth(height / 0.042)
+            * smooth(v / 0.067)
+            * smooth((0.172 - max(abs(pos.x - p.x), abs(z - p.z))) / 0.033)
+        )
+        if not contact:
+            continue
+        pos.y += contact * (p.y - height - 0.013 - pos.y)
+        weights = {key: value * (1 - contact) for key, value in weights.items()}
+        weights[name] = weights.get(name, 0) + contact
     weights = dict(sorted(weights.items(), key=lambda item: -item[1])[:4])
     return pos, {n: w / sum(weights.values()) for n, w in weights.items()}
 
@@ -647,8 +819,8 @@ cloth(
 sheet = cloth(
     "The listening sheet",
     lambda u, v: drape(u, v)[0],
-    118,
-    104,
+    203,
+    242,
     veil,
     lambda u, v: (203 + 231 * u + 21 * sin(5 * v), 121 + 345 * v + 25 * sin(u * pi)),
     lambda u, v: drape(u, v)[1],
@@ -686,7 +858,7 @@ for j in range(3):
         over,
         9,
         72,
-        veil,
+        bandage,
         lambda u, v: (245 + 23 * u + 48 * v, 115 + 286 * v),
         lambda u, v: drape(*ribbon(u, v))[1],
     )

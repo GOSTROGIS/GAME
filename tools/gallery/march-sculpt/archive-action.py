@@ -57,7 +57,7 @@ def publish(mode, prod, folder):
         raise ValueError("Review all four angles")
     portrait = notes["portrait"]
     source = (game / portrait).resolve()
-    # Some bestiary studies first appeared in the Infirmary procession.
+    # Some saint and bestiary studies first appeared in the Infirmary procession.
     procession = game / "site/infirmary/procession" / (key.split("/")[-1] + ".webp")
     # Some of the late cast only have a catalog portrait, keyed by actor.
     catalog_portrait = catalog_dir / "portraits" / (key.replace("/", "-") + ".webp")
@@ -65,7 +65,7 @@ def publish(mode, prod, folder):
         if source != game / f"site/factions/{house}/{actor}.png":
             raise ValueError(portrait)
     elif not source.is_relative_to(game / "assets") and not (
-        (key.startswith("bestiary/") and source == procession)
+        (key.startswith(("bestiary/", "cast/")) and source == procession)
         or (key.startswith("cast/") and source == catalog_portrait)
     ):
         raise ValueError(portrait)

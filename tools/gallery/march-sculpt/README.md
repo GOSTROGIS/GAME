@@ -628,3 +628,13 @@ These Blender scripts take an output GLB path after `--`.
 | [Hearthworm](../../../docs/animation/hearthworm.gif) | hearthworm.py | Heat.4 and Tip |
 | [Maud Trefoil](../../../docs/animation/maud-trefoil.gif) | trefoil.py | Head and Pan |
 | [Vathriel](../../../docs/animation/vathriel.gif) | vathriel.py | Head and Halo |
+
+### Kiln hands and clock birds
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Kiln Thrall](../../../docs/animation/kiln-thrall.gif) | kilnthrall.py | Head and Hammer |
+| [Plaster Finch](../../../docs/animation/plaster-finch.gif) | plasterfinch.py | Head and Jaw |
+| [Tick Wren](../../../docs/animation/tick-wren.gif) | tickwren.py | Head and Key |

@@ -250,5 +250,47 @@
       "combat": "8c3e1e56512860565410271693f8fdd0f0bd5f8ea20987274a35e357094762e0"
     },
     "sheetSha256": "bfcf905fea9a04490b3d94478104ae55243908e0f51f4ea16e6ce9c192d5d49f"
+  },
+  "bestiary/kiln_thrall": {
+    "sha256": "3178e69ff5c50a5be5430eb1081fb828fabed8cb0ea919aabbccd23438e36598",
+    "portrait": "assets/bestiary/forms/kilnforged/kiln-thrall-v5.png",
+    "portraitSha256": "5d280ecfd9398889f205c7b7e6573788391b4d889c2526d3cb2c12f68d404f4f",
+    "silhouette": "Both hands now encircle a single continuous haft. The three suspended chambers show orange heat between black ribs. A narrow chevron lights up the face grille.",
+    "rear": "The side reveals the projecting chambers, heavy boots and both grips. The rear shows three stacked vent doors with open space around their suspension rods.",
+    "views": {
+      "study": "9efa716f39729f8e830bde6cec26113cd67ca2240598055e94239241a8684a46",
+      "side": "1f919f9393118cfd1551e3c58694653c622410bfd0c64d47e8067d33ac34b245",
+      "rear": "4dc9ce1d92c7a053c0c7b218628a2b8c14a47b6c47e2a5aa7ac670272090ea1d",
+      "combat": "c88bb6c431e4e6609e0be34e5548b6466850a912d5ec56beaa3816cc389c2d19"
+    },
+    "sheetSha256": "94bcc916d91992e8999fa28d60c23eac12ec9a39c11bcaad42e20edc971085cb"
+  },
+  "bestiary/plaster_finch": {
+    "sha256": "600b96ea7af92cf958f29f3c0966048ec312bc7e687a6d51d17554d8cdeb0583",
+    "portrait": "assets/bestiary/forms/appeal_masons/plaster-finch-v1.png",
+    "portraitSha256": "cd477935064c3a980655400c0f66a8b0b213dead584a360d898fc721ba0a3e90",
+    "silhouette": "Split primary fans, umber shafts and a brass shoulder boss stand clear of the body. The bill carries folded paper and a raised wax seal.",
+    "rear": "From behind the feather tips fan over the tail and the shoulders enclose the harness. In profile the leaf clears the toes and the paper sits on the blade.",
+    "views": {
+      "study": "6fc42aa35faec76ab34dcd34672cb3318dee80062981b1b93975b81968e44ed9",
+      "side": "77d40ac537a906500e603fed775e8b55d42d9fb6530c6fb9c4833992fa1c56c6",
+      "rear": "33b5daa47674dfaeaa6d5010973bb0e78fb66eee8add28ae1c60fdcb7922a536",
+      "combat": "86ca22bdc6871379b072f194c9605e44aa97fd58067fd7038114f74ff3749d45"
+    },
+    "sheetSha256": "58760a07cc5c06170c6a607c99168e5b9ebf17aeb3e9ba9917b90cfaabd37999"
+  },
+  "bestiary/tick_wren": {
+    "sha256": "638e86be25fb23e3c752d23e9fe67baae4a5b66291be309a341acfe15ab4c85b",
+    "portrait": "assets/bestiary/forms/ash_clockmakers/tick-wren-v1.png",
+    "portraitSha256": "67b7890642857bc50324fc1a94fa863d1d6208fa480db92e3880515053bff4a1",
+    "silhouette": "A raised brass key and twin copper wing fans frame the dark face. Each feather meets a pinion and the splayed toes stand clear.",
+    "rear": "The crossed back feathers taper into a dark tail. Both wing hinges carry exposed wheels and link arms. The side shows the projection of the winding key.",
+    "views": {
+      "study": "28139deb2efb1f2bf0cfc9e491ed87ab3345fb11face8d3c2d8cb704a74b7072",
+      "side": "43546768c2b4a27a797085c080213a88fc3d8e9a1aa1238edbb1f44c1abc03fe",
+      "rear": "880ee307ce31ba07b99393ff44c47ea60f3b33de01e0ba15c91c427695c26462",
+      "combat": "1631a77f6dc05cbef8a5c0408fa469b0771626f02ac893577ac4ace0c965b73f"
+    },
+    "sheetSha256": "e288ad8fe1abbb5b1a6dbe4498fe546197b12545285d0233974b69758ff522ac"
   }
 }

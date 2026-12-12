@@ -67,12 +67,12 @@ export async function registerIllustrations(houses, image, escape, registerStudy
     const src = escape(url);
     if (study) {
       plates.set(id, '<div class="register-art">' + study + '<a href="' + src +
-        '" aria-label="' + escape(alt) + '">Enlarge painting ↗</a></div>');
+        '" aria-label="' + escape(alt) + '">Enlarge painting →</a></div>');
       continue;
     }
     plates.set(id, '<a class="register-art" href="' + src + '" aria-label="Enlarge concept painting of ' +
       escape(subject.name) + '"><img loading="lazy" width="1000" src="' + src + '" alt="' +
-      escape(alt) + '"><span>Concept painting ↗</span></a>');
+      escape(alt) + '"><span>Concept painting →</span></a>');
   }
   return id => plates.get(id) ?? '';
 }

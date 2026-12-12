@@ -8,7 +8,10 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "tick_wren": (84, 28, 51, 18, 77, 54),
     "vathriel": (128, 48, 88, 21, 104, 84),
+    "plaster_finch": (92, 30, 84, 18, 66, 56),
+    "kiln_thrall": (102, 42, 78, 22, 80, 70),
     "hearthworm": (108, 40, 84, 20, 82, 68),
     "maud_trefoil": (96, 32, 82, 20, 72, 60),
     "mirror_beetle": (96, 30, 76, 20, 72, 54),
@@ -267,6 +270,8 @@ for track in rig.animation_data.nla_tracks:
 
 grounded = actor in {
     "vathriel",
+    "plaster_finch",
+    "kiln_thrall",
     "hearthworm",
     "maud_trefoil",
     "mirror_beetle",
@@ -485,6 +490,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "tick_wren",
     "sunsplit_glider",
     "vault_waxwing",
     "flue_siphon",
@@ -3834,3 +3840,92 @@ for name, count in timings.items():
             assert tip[:, 1].argmin() == 40
             assert abs(tip[40, 0]) < 0.06 and tip[40, 1] < -1.4
             assert 1.08 < tip[40, 2] < 1.29
+
+    if actor == "plaster_finch":
+
+        def finch(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        def pin(label):
+            return finch(label)[:, :3, 3]
+
+        jaw = finch("Jaw")
+        beak = (jaw @ np.linalg.inv(jaw[0]) @ [0, -1.058, 0.872, 1])[:, :3]
+        for s in ("-1", "1"):
+            for chain in (
+                ("Leg.", "Shin.", "Tarsus.", "Foot."),
+                ("Wing.", "Carpus.", "Fan."),
+            ):
+                p = np.array([pin(label + s) for label in chain])
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(p, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        assert np.ptp(np.linalg.norm(pin("Petition") - pin("Fold"), axis=1)) < 1e-4
+        if name == "Attack":
+            for i in range(10):
+                f = 12 + 2 * i
+                mark = pin("Trace." + str(i))
+                assert np.ptp(mark[f:52], axis=0).max() < 1e-4
+                assert abs(mark[f, :2] - beak[f, :2]).max() < 1e-4
+            assert abs(beak[12:31, 2] - 0.008).max() < 1e-4
+            assert beak[30, 0] - beak[12, 0] > 0.98
+            assert (
+                beak[:, 1].argmin() == 43
+                and beak[43, 1] < -1.865
+                and abs(beak[43, 0]) < 0.001
+            )
+            assert np.ptp(finch("Foot.-1")[:37], axis=0).max() < 1e-4
+            assert np.ptp(finch("Foot.1")[36:49], axis=0).max() < 1e-4
+            assert np.ptp(finch("Foot.-1")[43:59], axis=0).max() < 1e-4
+
+    if actor == "kiln_thrall":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        block = track("Hammer")
+        for s in (-1, 1):
+            hand = track(f"Hand.{s}")
+            grip = np.linalg.inv(block) @ hand
+            assert np.max(abs(grip - grip[0])) < 0.0001
+            lower = f"Arm.{s}.Lower"
+            wrist = np.linalg.inv(track(lower)) @ hand
+            assert np.max(abs(wrist[:, :3, 3] - wrist[0, :3, 3])) < 0.0001
+            upper = np.linalg.inv(track("Boiler")) @ track(f"Arm.{s}")
+            assert np.max(abs(upper[:, :3, 3] - upper[0, :3, 3])) < 0.0001
+            if name == "Attack":
+                boot = track(f"Foot.{s}")
+                assert np.max(abs(boot - boot[0])) < 0.0001
+        if name == "Attack":
+            assert np.max(abs(block[49:61] - block[49])) < 0.0001
+            heat = np.linalg.norm(track("Slag")[:, :3, 0], axis=1)
+            assert heat[32] > 1.13 and heat[49] < 0.76
+            high = block[:, :, 3] + 0.62 * block[:, :, 1]
+            assert high[33, 2] > 2.98 and high[49, 2] < 0.29
+
+    if actor == "tick_wren":
+        matrices = {
+            n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first
+        }
+        for parent, child in (
+            [("Breast", "Key"), ("Head", "Beak")]
+            + [(f"Foot.{s}", f"Toe.{s}.{j}") for j in (-1, 0, 1, 2) for s in (-1, 1)]
+            + [(f"Link.{s}", f"Pinion.{s}") for s in (-1, 1)]
+        ):
+            relative = np.linalg.inv(matrices[parent]) @ matrices[child]
+            assert np.abs(relative[:, :3, 3] - relative[0, :3, 3]).max() < 0.0001, (
+                parent,
+                child,
+            )
+        if name == "Attack":
+            tip = matrices["Beak"][:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 27
+                and abs(tip[27, 0]) < 0.01
+                and tip[27, 1] < -1.37
+            ), tip
+            assert matrices["Foot.1"][27, 2, 3] > 0.27
+            keywheel = np.linalg.inv(matrices["Breast"]) @ matrices["Key"]
+            assert np.abs(keywheel - keywheel[0]).max() > 1.4
+            print("Wren beak and feet", tip[27], matrices["Foot.1"][27, :3, 3])

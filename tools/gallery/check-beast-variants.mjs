@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        plaster_finch:['Chalk','Steel trowel','Mason stripe','Mason tabard','Mottled parchment','Seal wax','Seal pattern','Sealing tape','Gilt edge','Worn gold'],
+        tick_wren:['Fire copper','Vitreous'],
         hearthworm:['Fever','Toll','Hob','Cinders','A cold grate'],
         mirror_beetle:['Elsewhere','Eastward ray','Old gold','Burnished lip','Tarnished filigree'],
         lacquer_centipede:['Gorge','Cornea','Reflection','Opal','Worn brass'],

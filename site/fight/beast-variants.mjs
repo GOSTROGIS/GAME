@@ -197,6 +197,8 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 // warning steam, eye highlights, and the original metals at the wing tips.
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 const warningMaterials = {
+  'Lime plumage': ['Chalk', 'Steel trowel', 'Mason stripe', 'Mason tabard', 'Mottled parchment', 'Seal wax', 'Seal pattern', 'Sealing tape', 'Gilt edge', 'Worn gold'],
+  'Blackthorn': ['Fire copper', 'Vitreous'],
   'Banked coals': ['Fever', 'Toll', 'Hob', 'Cinders', 'A cold grate'],
   'Salt carapace': ['Elsewhere', 'Eastward ray', 'Old gold', 'Burnished lip', 'Tarnished filigree'],
   'Hammered thimbles': ['Gorge', 'Cornea', 'Reflection', 'Opal', 'Worn brass'],

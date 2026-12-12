@@ -538,6 +538,17 @@
       "Yield": 58
     }
   },
+  "3178e69ff5c50a5be5430eb1081fb828fabed8cb0ea919aabbccd23438e36598": {
+    "key": "bestiary/kiln_thrall",
+    "frames": {
+      "Idle": 102,
+      "Move": 42,
+      "Attack": 78,
+      "Hit": 22,
+      "Victory": 80,
+      "Yield": 70
+    }
+  },
   "3b468b66bce4afafe2e2468d56666a79b4b82893ecd99e7b438bfaf82b7b5d6c": {
     "key": "bestiary/kilnwhistle_runner",
     "frames": {
@@ -722,6 +733,17 @@
       "Attack": 78,
       "Hit": 22,
       "Victory": 72,
+      "Yield": 56
+    }
+  },
+  "600b96ea7af92cf958f29f3c0966048ec312bc7e687a6d51d17554d8cdeb0583": {
+    "key": "bestiary/plaster_finch",
+    "frames": {
+      "Idle": 92,
+      "Move": 30,
+      "Attack": 84,
+      "Hit": 18,
+      "Victory": 66,
       "Yield": 56
     }
   },
@@ -1097,6 +1119,17 @@
       "Hit": 19,
       "Victory": 80,
       "Yield": 60
+    }
+  },
+  "638e86be25fb23e3c752d23e9fe67baae4a5b66291be309a341acfe15ab4c85b": {
+    "key": "bestiary/tick_wren",
+    "frames": {
+      "Idle": 84,
+      "Move": 28,
+      "Attack": 51,
+      "Hit": 18,
+      "Victory": 77,
+      "Yield": 54
     }
   },
   "ea6e81c41847fb4cad76926bc48f9bd5c44731f428cb7a71f949e5e66666aa5f": {
@@ -2452,7 +2485,7 @@
       "Yield": 54
     }
   },
-  "b80b093d87621893daf794173d1860940eb97f745186320c73c39d3b7c9d79b2": {
+  "0043e386717ccbdd02fd28014670bdc2f66f784bcc021f1d5d2492200d9b6ad7": {
     "key": "cast/uma_sallow",
     "frames": {
       "Idle": 104,

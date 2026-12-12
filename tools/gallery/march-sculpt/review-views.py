@@ -1083,10 +1083,40 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "romi_hay" and name == "combat":
         c.data.ortho_scale *= 1.24
+    if path.name == "kiln_thrall":
+        a = {"front": 0, "side": 1.188, "rear": 2.819, "combat": 0.528}[name]
+        c.data.ortho_scale = 2.842
+        p = Vector((-0.048, -0.053, 1.253))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.094 if name != "combat" else 0.273))
+            * 3
+        )
+    if path.name == "plaster_finch":
+        p = Vector((0, -0.426, 0.671) if name == "combat" else (0, -0.087, 0.662))
+        c.data.ortho_scale = 2.814 if name == "combat" else 2.674
+        a, z = {
+            "front": (-0.922, 0.192),
+            "side": (1.57, 0.203),
+            "rear": (2.862, 0.472),
+            "combat": (-0.757, 0.272),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "vathriel":
         p = Vector((0.054, -0.176, 1.739))
         c.data.ortho_scale = 4.27
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.119)) * 3
+    if path.name == "tick_wren":
+        p = Vector((0, 0.012, 0.512))
+        c.data.ortho_scale = 2.227
+        c.location = p + Vector(
+            {
+                "front": (0, -3, 0.12),
+                "side": (3, 0, 0.09),
+                "rear": (0, 3, 0.08),
+                "combat": (-2.1, -3, 0.61),
+            }[name]
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

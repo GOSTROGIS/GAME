@@ -455,17 +455,17 @@
     "sheetSha256": "b80630fd17f8e7e1a7d82170f4ce96a0f84407e0b9aeb56adc6d439ef6e59ae9"
   },
   "cast/uma_sallow": {
-    "sha256": "b80b093d87621893daf794173d1860940eb97f745186320c73c39d3b7c9d79b2",
+    "sha256": "0043e386717ccbdd02fd28014670bdc2f66f784bcc021f1d5d2492200d9b6ad7",
     "portraitSha256": "68d4672607031a5f937588f6b6e6133a86db896d92ab0302d9927ab93e433757",
-    "silhouette": "A sloping grip with two small bells. Raised faces and palms show through the veil, more clearly on the side than head-on. Toes show below the train.",
-    "rear": "Drapery collects beneath the hair and sweeps to one side. The shoulders and forearms stand clear above the back folds. Cloth movement is skinned.",
+    "silhouette": "Four distinct profiles distort the surface of the sheet. Each nose, throat and chin follows the direction of its own head.",
+    "rear": "The face shapes remain fully enclosed by the cloth in profile. Long folds continue from the raised arms down the back of the shroud.",
     "views": {
-      "study": "7854f1e749297f57ae734f71d1876d107cc8dc560d5e88779278334383f33722",
-      "side": "e7b93c07f11fa0f439ab2966457250cc10d38b604d3f2f7f01c4ecf452c2e364",
-      "rear": "12baa52992650fe501aa52f2997b5969ba0ab1e20466f64890e9538765a7463f",
-      "combat": "dc65e325cd481ad5bb43ba4f35be09dd585bb8f612b36b565eb2f258eded80e0"
+      "study": "29f24d99993500f879c9d413dcb2bfe220c337032639abdb7b67e9369ee02a55",
+      "side": "2c2cf6faff7cfbdb42af2667f4708cc9fc8dfdb294ad1a4feb385d9020e27d27",
+      "rear": "92585802caa21537715ec06e13c283ac3a4d1ad4610e08b648ca8cdef5cc9bf6",
+      "combat": "1c495cae2c18e5116ab009ed49c52ef7a19182c5a04e559552b6b76d17b462ae"
     },
-    "sheetSha256": "0c593bf846d68baebdf29c7c1ef49d326e9d8c0664ab29e858cb7c3da548771f"
+    "sheetSha256": "786bb1a6550423d2a01f3a8fc404815b649cfcfc604b3ae6a7f6d0f2d41c09f6"
   },
   "cast/irin_baleen": {
     "sha256": "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f",
