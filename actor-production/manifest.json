@@ -32147,8 +32147,8 @@
       "sha256": "4c6e5795f757b99259b1ee13c8fbcd67584b953e43aa84090cbf4b21119e6c68"
     },
     "work/actor-drafts/cast/noam_flint/noam-flint.glb": {
-      "bytes": 1020708,
-      "sha256": "785a52c25470d7531e50dec72efd8d17008a18d38aed6746de0675072795843a"
+      "bytes": 10347248,
+      "sha256": "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683"
     },
     "work/actor-drafts/cast/noam_flint/individual-design-views/concept.webp": {
       "bytes": 140686,
@@ -32163,16 +32163,16 @@
       "sha256": "555b8c4e28549a8d65a7a5bc10530efe4825f69baf945a57440fab1a6c6e289e"
     },
     "work/actor-drafts/cast/noam_flint/individual-design-views/side.webp": {
-      "bytes": 7374,
-      "sha256": "eeb8a7706affd8eaade1bb15def372392627c30318f5baf7b3f7b5ef9a753cc4"
+      "bytes": 69266,
+      "sha256": "ff84c6154aa2c4c5452276f30644cc8c1efe74966e3e0c5f7b950bdb04318126"
     },
     "work/actor-drafts/cast/noam_flint/individual-design-views/rear.webp": {
-      "bytes": 9368,
-      "sha256": "b0518a92d3ca3892f261258e3a8d44ef110d98da60091189a9757039fb0ff5d9"
+      "bytes": 65082,
+      "sha256": "a84c320c6ea3499e1f7a1fffc088ab45c27acfc4c3ad7ff680769c0dd029b2b8"
     },
     "work/actor-drafts/cast/noam_flint/individual-design-views/combat.webp": {
-      "bytes": 10638,
-      "sha256": "746edc75a240a5e478487cf77de60f61d3881c4b125d39b387af21e9c049fe7e"
+      "bytes": 65614,
+      "sha256": "de304b1573c3f66d5d2857ed34f9ccb1c7376530c210c28a1a23fba981b7df58"
     },
     "work/actor-drafts/bestiary/sootpot_brute/sootpot-brute.glb": {
       "bytes": 6099876,
@@ -32907,8 +32907,8 @@
       "sha256": "49c9fa5bd86ecbaa59af951dcb03067fe5674159a7ab1c35c5c31409541e3251"
     },
     "work/actor-drafts/cast/noam_flint/webgl-pose-review.json": {
-      "bytes": 321,
-      "sha256": "95dede351b665b96db81175e950f1b79cc8f5161bfc066d25b132edbe963d233"
+      "bytes": 311,
+      "sha256": "d5b54107e38eee6096c6b1927d6f8c7a839a3b68f2dec7b8cd235ce4fca6dc3a"
     },
     "work/actor-drafts/bestiary/sootpot_brute/webgl-pose-review.json": {
       "bytes": 309,
@@ -35545,6 +35545,18 @@
     "work/actor-drafts/bestiary/sootpot_brute/individual-design-views/front.webp": {
       "bytes": 113666,
       "sha256": "e805dcbb911ad4e2516d74272e76e61bfde7a085b08d684486f42a1342375662"
+    },
+    "work/actor-drafts/cast/noam_flint/visual-release.json": {
+      "bytes": 423,
+      "sha256": "973124cb3a9db89d2067ce53f490a1d15c4f36a850562583956711ddc8864371"
+    },
+    "work/actor-drafts/cast/noam_flint/submission.json": {
+      "bytes": 733,
+      "sha256": "63d9ec99329792b755fc5e7cf7365b255c9cddcdbeb8f2511922f8f3ac93b0ca"
+    },
+    "work/actor-drafts/cast/noam_flint/individual-design-views/front.webp": {
+      "bytes": 62382,
+      "sha256": "83c6400f76bdf995bd5f39dc446defe15e1fb8216e7f97f1e001ab2eb1128329"
     }
   }
 }

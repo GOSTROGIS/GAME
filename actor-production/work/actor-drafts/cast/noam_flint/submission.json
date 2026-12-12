@@ -1,0 +1,14 @@
+{
+  "actor": "noam_flint",
+  "group": "people",
+  "modelSha256": "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683",
+  "portraitSha256": "4de5691a4ed3742baeda62f998f2eac66ddba64c2a85d2bf136ab2e1df089cc5",
+  "views": {
+    "front": "83c6400f76bdf995bd5f39dc446defe15e1fb8216e7f97f1e001ab2eb1128329",
+    "side": "ff84c6154aa2c4c5452276f30644cc8c1efe74966e3e0c5f7b950bdb04318126",
+    "rear": "a84c320c6ea3499e1f7a1fffc088ab45c27acfc4c3ad7ff680769c0dd029b2b8",
+    "combat": "de304b1573c3f66d5d2857ed34f9ccb1c7376530c210c28a1a23fba981b7df58"
+  },
+  "reviewSha256": "422ba447ce02fa3170da5b1b9fbcf7e038151c775fdac6e0e79976c353c5e953",
+  "webglSha256": "7bf1ea21d8c71d311588642cc292d66479aad70717daf4f9116570fe042c9835"
+}
