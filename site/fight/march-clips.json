@@ -76,6 +76,17 @@
       "Yield": 52
     }
   },
+  "d5f92c1308516d855c003ad8993d3f6040405efd8caa904405e0635f76cce321": {
+    "key": "bestiary/bilge_glutton",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 82,
+      "Hit": 21,
+      "Victory": 82,
+      "Yield": 66
+    }
+  },
   "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c": {
     "key": "bestiary/blackwater_slink",
     "frames": {
@@ -139,6 +150,17 @@
       "Attack": 56,
       "Hit": 19,
       "Victory": 70,
+      "Yield": 56
+    }
+  },
+  "f935ddf3264a23f071c55c0fe79677551222fbe2d49a741cbc62b53107d6e009": {
+    "key": "bestiary/chainclaw_lobster",
+    "frames": {
+      "Idle": 96,
+      "Move": 30,
+      "Attack": 66,
+      "Hit": 18,
+      "Victory": 68,
       "Yield": 56
     }
   },
@@ -217,6 +239,17 @@
       "Hit": 18,
       "Victory": 60,
       "Yield": 48
+    }
+  },
+  "7b83af1263c5f5d29a357a7c677f6112e22d1c915f8d03363ff10549f07f558e": {
+    "key": "bestiary/coil_sail_adder",
+    "frames": {
+      "Idle": 106,
+      "Move": 44,
+      "Attack": 82,
+      "Hit": 20,
+      "Victory": 84,
+      "Yield": 58
     }
   },
   "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b": {
@@ -1187,6 +1220,17 @@
       "Yield": 50
     }
   },
+  "590242dc1a44c7a78d33f803f4bf7ee81cf3447bee34f086786b8b0e729055ad": {
+    "key": "cast/faron_lusk",
+    "frames": {
+      "Idle": 110,
+      "Move": 38,
+      "Attack": 70,
+      "Hit": 20,
+      "Victory": 84,
+      "Yield": 62
+    }
+  },
   "bc6370b51f40699794370410cbbaca5dd428ca930568fde9fdbaa8cb8bef19e1": {
     "key": "cast/faye_lorn",
     "frames": {
@@ -1207,6 +1251,17 @@
       "Hit": 14,
       "Victory": 48,
       "Yield": 38
+    }
+  },
+  "a2f3556ed1b3b7f04619822c44c510f66c0c4a2a6f93f4c593619837be49dd80": {
+    "key": "cast/gerrit_pool",
+    "frames": {
+      "Idle": 108,
+      "Move": 36,
+      "Attack": 62,
+      "Hit": 19,
+      "Victory": 74,
+      "Yield": 57
     }
   },
   "7359f8c7a86eae1b0a1ff4ef2cfe2ebc5803ce15b8926262a813310e56b88c6f": {
@@ -1922,6 +1977,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "e5143ec32845a828d650a8dedc06cb4a22b73739e22e788e5df5c9ea58f1bbc7": {
+    "key": "cast/wenna_slip",
+    "frames": {
+      "Idle": 126,
+      "Move": 42,
+      "Attack": 70,
+      "Hit": 20,
+      "Victory": 86,
+      "Yield": 65
     }
   },
   "3993220c351ea274490c0a9b5918a31df7c15dec06662c30e7b8431671ce5c21": {

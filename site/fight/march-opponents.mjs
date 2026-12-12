@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  faron_lusk: [41, 2.45, 0, 2.22, 'The book opens. Cross the path of the first brass note.', .67],
+  wenna_slip: [37, 2.26, 0, 2.2, 'Watch the shoulder roll. Back away from the checked curtain.', .78],
+  gerrit_pool: [32, 2.26, 0, 2.22, 'He tests the scent on paper. Leave the cloud of perfume.', .75],
+  chainclaw_lobster: [43, 2.38, 29, 1.58, 'The claws lock together. Back out of the chain loop.', .97],
+  coil_sail_adder: [37, 2.85, 0, 1.86, 'Wind fills the hood. Step across the path of the strike.', .5],
+  bilge_glutton: [44, 2.42, 0, 1.62, 'Tar bubbles on its throat. Get beyond the landing ripple.', .89],
   ludo_quay: [37, 2.39, 0, 2.18, 'The key turns. Sidestep the letters from the drowned locker.', .62],
   tess_drail: [33, 1.87, 0, 2.2, 'A quiet tap tests the hull. Back away before the full swing.', .69],
   sana_blot: [35, 2.59, 0, 2.176, 'She wrings out the flag. Back away as it unfolds.', .8],

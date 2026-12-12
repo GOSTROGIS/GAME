@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        bilge_glutton:['Tar bubbles','Oil flash','Pitch spots','Wake','Iris spark'],
+        chainclaw_lobster:['Night enamel','Cray red','Wet iron'],
+        coil_sail_adder:['Navy sailcloth','Bleached hemp','Twine','Oxidized eyelet'],
         rope_rat_kinglet:['Hemp','Rawhide','Grommet','Ear tag','Incisor'],
         ballast_brawler:['Wet iron','Pitted rust','Worn brass'],
         docklamp_mosquito:['Brass ribs','Braided wick','Lamp soot','Veined silk','Hot amber','Wick light'],

@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Faron Lusk | factionless | lusk.py | Head and Jaw |
+| Wenna Slip | factionless | slip.py | Head and Implement |
+| Gerrit Pool | factionless | pool.py | Head and Press |
+| Chainclaw Lobster | enemy | lobster.py | Head and Chela.-1.Thumb |
+| Coil Sail Adder | enemy | adder.py | Head and Sail.2.1 |
+| Bilge Glutton | enemy | bilge.py | Head and Throat |
 | Ludo Quay | factionless | quay.py | Head and Key.2 |
 | Tess Drail | factionless | drail.py | Head and Loop.1 |
 | Sana Blot | factionless | blot.py | Head and Flag.3 |
@@ -224,6 +230,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Faron Lusk](../../../docs/animation/faron-lusk.gif) | His jaw drops. The quay call arrives on 41 with two fading echoes on 47 and 53. |
+| [Wenna Slip](../../../docs/animation/wenna-slip.gif) | The roll of the shoulder sends a checked curtain across the lane on 37. |
+| [Gerrit Pool](../../../docs/animation/gerrit-pool.gif) | He tests a strip of paper. The scent reaches the far side on 32. |
+| [Chainclaw Lobster](../../../docs/animation/chainclaw-lobster.gif) | The hinged claws close the loop of chain on 43. |
+| [Coil Sail Adder](../../../docs/animation/coil-sail-adder.gif) | The four panels fill with wind before the fangs dart forward on 37. |
+| [Bilge Glutton](../../../docs/animation/bilge-glutton.gif) | Tar bubbles swell on the throat. The landing starts a ripple on 44. |
 | [Ludo Quay](../../../docs/animation/ludo-quay.gif) | Ludo turns the key. Six letters spill out and the first arrives on 37. |
 | [Tess Drail](../../../docs/animation/tess-drail.gif) | A short sounding tap precedes the underarm knock on 33. |
 | [Sana Blot](../../../docs/animation/sana-blot.gif) | The signal flag unwinds and snaps across the lane on 35. |
@@ -434,11 +446,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in ludo_quay tess_drail sana_blot aden_gull marnie_bale kito_varn vaila_dray orrel_lash hetty_greyfin faye_lorn brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in faron_lusk wenna_slip gerrit_pool ludo_quay tess_drail sana_blot aden_gull marnie_bale kito_varn vaila_dray orrel_lash hetty_greyfin faye_lorn brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in rope_rat_kinglet ballast_brawler docklamp_mosquito shingle_snatcher rip_current_eel brineglass_limpet surf_scraper shoreline_auger paddlejaw_diver kelp_cloak_crane spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in chainclaw_lobster coil_sail_adder bilge_glutton rope_rat_kinglet ballast_brawler docklamp_mosquito shingle_snatcher rip_current_eel brineglass_limpet surf_scraper shoreline_auger paddlejaw_diver kelp_cloak_crane spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

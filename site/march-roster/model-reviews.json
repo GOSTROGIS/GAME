@@ -2156,5 +2156,83 @@
       "combat": "cddbe973de73893aa0c9adb7ef1d1143cb84cd11801af14ebcd61e785b8aad66"
     },
     "sheetSha256": "6a616f56d0021ebed45ba69dbecce2dcd23cc423b97a328c9d6df96038dd6f87"
+  },
+  "cast/faron_lusk": {
+    "sha256": "590242dc1a44c7a78d33f803f4bf7ee81cf3447bee34f086786b8b0e729055ad",
+    "portraitSha256": "d486b84862ded9f68598054b354c9ebd0e8b5072741ea4a589d5d1b507770174",
+    "silhouette": "The palm rises first. The jaw opens for the low note that crosses the quay on 41.",
+    "rear": "The brass chain rests across the shoulder blades. The book follows the turn of the wrist.",
+    "views": {
+      "study": "c9a0fcc87092fa83dec2287818f7f43896e7185b8f99bd5d9159c88c7b766f62",
+      "side": "145415e05f0b6e816e1475e999fe067ac9cc31651dadb6641d38056d4260f19a",
+      "rear": "6e3dbcab8ab4122c248a01c4ad7218aff6c790832fd39f6a0899cf30074511d7",
+      "combat": "ef4caec7c67f1f0414de2544c60feb7952724a1ddec480db252ac15c3c4a3df1"
+    },
+    "sheetSha256": "a21a51718571df927bf56e28cb14d58bf91b5aec9dea95b85423ff7cf81d6d7a"
+  },
+  "cast/wenna_slip": {
+    "sha256": "e5143ec32845a828d650a8dedc06cb4a22b73739e22e788e5df5c9ea58f1bbc7",
+    "portraitSha256": "f5a0c2f305d45a2b803a3bf13e37b36401f58c229eaf7a1312941dbd56d92373",
+    "silhouette": "A shoulder roll unfurls the checked curtain on 37. The closed shears stay in the other hand.",
+    "rear": "The hanging folds follow the turn with a delay. The check runs from the coif down the scarf.",
+    "views": {
+      "study": "1862ea3dba3ba0b7631c0c41833b3e39d6dfb77403edf4b90fe4b6cacef5d365",
+      "side": "83d3c1e2307e63b61c0b3a4763f21388de65d8c988286a2e5f2224e263dba088",
+      "rear": "4ce12dddd4cb77e60c2900c0784989617ba2164ef8ebe1ff4f71b5a37ced62a1",
+      "combat": "84bf67db4852367c65634de6b0bda68ef9f2b88688ecee5f0449947abfb1ce33"
+    },
+    "sheetSha256": "7517a1309103276d5fa58b6e729797e95a68ba8241a4f35fec0f55a9498d057e"
+  },
+  "cast/gerrit_pool": {
+    "sha256": "a2f3556ed1b3b7f04619822c44c510f66c0c4a2a6f93f4c593619837be49dd80",
+    "portraitSha256": "7af6a1231008ed749635bf506d7d6cbae90a2bf4ab7fa7f93d8dd0cc044a95e3",
+    "silhouette": "A strip of paper tests the scent. The first curl of mint arrives on 32.",
+    "rear": "The wrist carries the press through the turn as the scent fades.",
+    "views": {
+      "study": "3043c0df9224f6f04be012d40cc2bc8f546bb3d824280a2c2288a582831221b8",
+      "side": "bfc8e02dcd8f4f045495fa0b123a9ea40d511a3e7496fb0e14b3871352121113",
+      "rear": "c5ec8b0c945d22f9c21e720372a98c6d8b43e299cecb220853b34b636c55df81",
+      "combat": "537cfe7afc08ec36b9007715f15e2d8622408facef2a944b36454908d4c26641"
+    },
+    "sheetSha256": "0fc95f5b54fbc514cd10ceedf5c4d43901cb913e061e094a59ad8c8388fe41e2"
+  },
+  "bestiary/chainclaw_lobster": {
+    "sha256": "f935ddf3264a23f071c55c0fe79677551222fbe2d49a741cbc62b53107d6e009",
+    "portraitSha256": "272d38d72d05c2f42b0d80200d0f4a0bd78d18c03fa6a46fbf32148e45e289a7",
+    "silhouette": "The tips of the two hinged claws meet on 43. The antennae part above the eyes.",
+    "rear": "Dark shell plates overlap down the back. The chain follows the turn of the claws.",
+    "views": {
+      "study": "7ab39bf4e72bc1fb435420561a0e0bad00c1f853345906d8082dbe6e63d35264",
+      "side": "10375480fcab3a2a931d68cd8e83425f4653955c7edfe5554a7a15cb2f813b0d",
+      "rear": "3e6e6186a8e04cc2d9c59c8bd00580a45268242d904870761785aea889c6e56b",
+      "combat": "c4980dcf2b2c9b29925488c2e320db20e753822110f4312150bc9ac8243f5ba4"
+    },
+    "sheetSha256": "4b05f1e6acc4129d1d9d8196f783182fa1e1322410ecc6ed7d9e76bc9f350994"
+  },
+  "bestiary/coil_sail_adder": {
+    "sha256": "7b83af1263c5f5d29a357a7c677f6112e22d1c915f8d03363ff10549f07f558e",
+    "portraitSha256": "4a6f09a2820ed155228a8eedf1f4085d0d3f07cc1c51dd20cae5f725fc6d4edd",
+    "silhouette": "The four cloth panels catch the wind. The fangs dart forward on 37.",
+    "rear": "The sail folds back over the neck. The lower coil holds the ground.",
+    "views": {
+      "study": "8a0a59b8ab6a73f928677f9fb57415aa0f39a0d5a2f3b440e9e3e92f0f05560d",
+      "side": "6662d81fcfa80675ebc139be8b9e1e94b4ebaa27f39bed45268bed032379319c",
+      "rear": "b2f0673fa2eafbe5b6e30488f83585003d7914dd04267cd0a04c2b473c976882",
+      "combat": "04f0b44196738dd5b0163ee7abee874ed45ff6391d187337b5beaf9b4e48e599"
+    },
+    "sheetSha256": "2c3524f5dbed2c949ef9a8b093f16c6e6df589d15f71cd3515040b39b5afec31"
+  },
+  "bestiary/bilge_glutton": {
+    "sha256": "d5f92c1308516d855c003ad8993d3f6040405efd8caa904405e0635f76cce321",
+    "portraitSha256": "e71315d4e1a5139638c8fc5fbc8e3fdef3e78c993fda3d5adce5182c4e431e23",
+    "silhouette": "Fifteen bubbles swell across the throat. A ring spreads from the landing on 44.",
+    "rear": "The hind feet push off together below a ridge of copper warts.",
+    "views": {
+      "study": "e1e2d018ca9b96e49b73584cbbd56f1c4afc1b4211c16e26ba1286fd0349c5f4",
+      "side": "a4fd7482ac41849fdf149820170807b62102686cf86b0feb84f004a71a901b95",
+      "rear": "21d1c05f0c9cc6f578924a78c2b4933ddfcf0dc37fffa977a288706e278999d7",
+      "combat": "13a6163ebc922e1edcf91669d1d6ccae7cb19d3b2cdb02275ba24c9fc7a14996"
+    },
+    "sheetSha256": "143d16602edc5972f2188306cccf75d821265af1aaa99dffd429ce0af04a48d2"
   }
 }

@@ -994,5 +994,41 @@
     "panel": 3,
     "sha256": "f223cf047cb10746c1232d27ca13471dcc1a7e83e7326acf7935151a51e76d3f",
     "sourceSha256": "778209e25765660a41bd23afe20df82b030fb187599f039b51b2425c5f053742"
+  },
+  "faron_lusk": {
+    "folio": 37,
+    "panel": 2,
+    "sha256": "d486b84862ded9f68598054b354c9ebd0e8b5072741ea4a589d5d1b507770174",
+    "sourceSha256": "778209e25765660a41bd23afe20df82b030fb187599f039b51b2425c5f053742"
+  },
+  "wenna_slip": {
+    "folio": 38,
+    "panel": 1,
+    "sha256": "f5a0c2f305d45a2b803a3bf13e37b36401f58c229eaf7a1312941dbd56d92373",
+    "sourceSha256": "a2a62ae8d412df00bb36ac2f94ae218ea1f9a7ca0ec744c987405e8b3462a508"
+  },
+  "gerrit_pool": {
+    "folio": 38,
+    "panel": 2,
+    "sha256": "7af6a1231008ed749635bf506d7d6cbae90a2bf4ab7fa7f93d8dd0cc044a95e3",
+    "sourceSha256": "a2a62ae8d412df00bb36ac2f94ae218ea1f9a7ca0ec744c987405e8b3462a508"
+  },
+  "chainclaw_lobster": {
+    "folio": 37,
+    "panel": 4,
+    "sha256": "272d38d72d05c2f42b0d80200d0f4a0bd78d18c03fa6a46fbf32148e45e289a7",
+    "sourceSha256": "778209e25765660a41bd23afe20df82b030fb187599f039b51b2425c5f053742"
+  },
+  "coil_sail_adder": {
+    "folio": 38,
+    "panel": 3,
+    "sha256": "4a6f09a2820ed155228a8eedf1f4085d0d3f07cc1c51dd20cae5f725fc6d4edd",
+    "sourceSha256": "a2a62ae8d412df00bb36ac2f94ae218ea1f9a7ca0ec744c987405e8b3462a508"
+  },
+  "bilge_glutton": {
+    "folio": 38,
+    "panel": 4,
+    "sha256": "e71315d4e1a5139638c8fc5fbc8e3fdef3e78c993fda3d5adce5182c4e431e23",
+    "sourceSha256": "a2a62ae8d412df00bb36ac2f94ae218ea1f9a7ca0ec744c987405e8b3462a508"
   }
 }

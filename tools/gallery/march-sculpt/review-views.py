@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "gerrit_pool": 1.882,
+        "faron_lusk": 1.85,
+        "wenna_slip": 1.858,
         "ludo_quay": 1.78,
         "tess_drail": 1.835,
         "sana_blot": 1.895,
@@ -805,6 +808,28 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector((0.197, 0, 0.577))
         c.data.ortho_scale = 3.36
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "wenna_slip":
+        a += 0.611
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.064)) * 3
+    if path.name == "coil_sail_adder":
+        p = Vector((0, 0.061, 0.966))
+        c.data.ortho_scale = 2.65
+        a, z = {
+            "front": (0.637, 0.187),
+            "side": (1.57, 0.17),
+            "rear": (3.311, 0.202),
+            "combat": (-0.588, 0.154),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "chainclaw_lobster":
+        p = Vector((0.012, 0.023, 0.648))
+        c.data.ortho_scale = 3.69
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.254)) * 3
+    if path.name == "bilge_glutton":
+        p = Vector((0, -0.058, 0.825))
+        c.data.ortho_scale = 3.34
+        a = {"front": 0.713, "side": 1.57, "rear": 3.973, "combat": -0.867}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.272)) * 3
     if path.name == "sana_blot":
         aim, span, offset = {
             "front": ((0.012, -0.247, 0.948), 2.15, (0.6, -3, 0.35)),

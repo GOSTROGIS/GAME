@@ -108,6 +108,14 @@ Compare the eight [player strikes](yard-ebb-players.jpg) and [opponent strikes](
 
 Compare the six [player strikes](yard-dock-players.jpg) and [opponent strikes](yard-dock.jpg).
 
+### Voices on the quay
+
+[Play as Faron Lusk against Gerrit Pool](https://gostrogis.github.io/GAME/fight/?player=faron_lusk&opponent=gerrit_pool). The first brass note carries the hit. Watch for the two smaller waves that follow.
+
+[Play as Chainclaw Lobster against Coil Sail Adder](https://gostrogis.github.io/GAME/fight/?player=chainclaw_lobster&opponent=coil_sail_adder). The adder reaches farther and moves six frames sooner. Close the gap as the sail folds.
+
+Compare the six [player strikes](yard-quay-players.jpg) and [opponent strikes](yard-quay.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

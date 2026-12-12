@@ -1,5 +1,5 @@
 {
-  "revision": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
+  "revision": "59bc08943122629244dbb95210fae30f2b2860c7",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -6225,6 +6225,72 @@
       "studio": {
         "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
         "timestamp": 1797108910
+      }
+    },
+    "cast/faron_lusk": {
+      "model": "work/actor-drafts/cast/faron_lusk/faron-lusk.glb",
+      "bytes": 8989760,
+      "sha256": "590242dc1a44c7a78d33f803f4bf7ee81cf3447bee34f086786b8b0e729055ad",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59bc08943122629244dbb95210fae30f2b2860c7",
+        "timestamp": 1797109651
+      }
+    },
+    "cast/wenna_slip": {
+      "model": "work/actor-drafts/cast/wenna_slip/wenna-slip.glb",
+      "bytes": 8125028,
+      "sha256": "e5143ec32845a828d650a8dedc06cb4a22b73739e22e788e5df5c9ea58f1bbc7",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59bc08943122629244dbb95210fae30f2b2860c7",
+        "timestamp": 1797109651
+      }
+    },
+    "cast/gerrit_pool": {
+      "model": "work/actor-drafts/cast/gerrit_pool/gerrit-pool.glb",
+      "bytes": 15990116,
+      "sha256": "a2f3556ed1b3b7f04619822c44c510f66c0c4a2a6f93f4c593619837be49dd80",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59bc08943122629244dbb95210fae30f2b2860c7",
+        "timestamp": 1797109651
+      }
+    },
+    "bestiary/chainclaw_lobster": {
+      "model": "work/actor-drafts/bestiary/chainclaw_lobster/chainclaw-lobster.glb",
+      "bytes": 7360008,
+      "sha256": "f935ddf3264a23f071c55c0fe79677551222fbe2d49a741cbc62b53107d6e009",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59bc08943122629244dbb95210fae30f2b2860c7",
+        "timestamp": 1797109651
+      }
+    },
+    "bestiary/coil_sail_adder": {
+      "model": "work/actor-drafts/bestiary/coil_sail_adder/coil-sail-adder.glb",
+      "bytes": 12469372,
+      "sha256": "7b83af1263c5f5d29a357a7c677f6112e22d1c915f8d03363ff10549f07f558e",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59bc08943122629244dbb95210fae30f2b2860c7",
+        "timestamp": 1797109651
+      }
+    },
+    "bestiary/bilge_glutton": {
+      "model": "work/actor-drafts/bestiary/bilge_glutton/bilge-glutton.glb",
+      "bytes": 12492924,
+      "sha256": "d5f92c1308516d855c003ad8993d3f6040405efd8caa904405e0635f76cce321",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59bc08943122629244dbb95210fae30f2b2860c7",
+        "timestamp": 1797109651
       }
     }
   }
