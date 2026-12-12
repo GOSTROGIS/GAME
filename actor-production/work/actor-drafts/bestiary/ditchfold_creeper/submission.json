@@ -1,0 +1,14 @@
+{
+  "actor": "ditchfold_creeper",
+  "group": "enemies",
+  "modelSha256": "cb6dfab6b81b68c56111de2e11925b798c7b4534d4b8d7a31ebc74b2aad59a33",
+  "portraitSha256": "4ca5a79833fadde8bbd3a68065968e7f3ce9d911b981ec37e738741bbc5ebe8b",
+  "views": {
+    "front": "d338f3f2c7fe3f0e095cc83f757980fa0ef6dfd641b0a310fa3f10d3af554871",
+    "side": "714a357626066f1ad4c6f955dc823b57bbb6ac51bd35ba96a8b42eff2b9af481",
+    "rear": "dcffcbfe3b01494aabe911c7a0c77556429a3b3c4a4040a174ed9b152c5aa2a5",
+    "combat": "86aab8ffa0ad80dbc09254acc82e97a18b378ffc3c998f529797760d3b3777a0"
+  },
+  "reviewSha256": "e657d5e51eecd0c4bdceb255a089c4bf5dd227b24ce79a7bfc2ec07a1e1d81f2",
+  "webglSha256": "6422e966f9e04297f5720e1fdfdbe5ad673ec14e2502fb6fb9414fc2dc5d4817"
+}
