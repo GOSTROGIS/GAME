@@ -42901,6 +42901,42 @@
     "work/actor-drafts/bestiary/tick_wren/courtyard/submission.json": {
       "bytes": 896,
       "sha256": "8370b6d2421b1f6c3c24ffab09592b4a8297230cd791b4732285223b320a504d"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/model.glb": {
+      "bytes": 25732436,
+      "sha256": "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/review.json": {
+      "bytes": 471,
+      "sha256": "baa3325b7932d77b23bbf153b719b5ac8caae8c2641d70649c0e628b2d1ee073"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "6a6e55311444ff5bf8b1a1d4299f2905a2b30e4ccd94769cb617044eb702296c"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "4402f37b33d46553e4cc0cc37643f335ff251d7a2d55dc0876a616335a16b5e5"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/front.webp": {
+      "bytes": 86378,
+      "sha256": "29ee800bc6e19479a8da79bd347532b3454c5f4f737316d2f2a80735e89c8a35"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/side.webp": {
+      "bytes": 76060,
+      "sha256": "3bcbdddd134d1be347a3bb1f815d8613d15c1650102f7ae9f9ffc30a8c9d5568"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/rear.webp": {
+      "bytes": 77838,
+      "sha256": "9e5d546c978e864505b75504d0cd4fd9d6e49202770c8d6a8b4c720f98840f15"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/combat.webp": {
+      "bytes": 77736,
+      "sha256": "8c3e1e56512860565410271693f8fdd0f0bd5f8ea20987274a35e357094762e0"
+    },
+    "work/actor-drafts/register/vathriel/courtyard/submission.json": {
+      "bytes": 949,
+      "sha256": "74c412b6056d646a872590f1f0ce08ed7f05e9224f6e8f45d4bcd9fdba38b88e"
     }
   }
 }
