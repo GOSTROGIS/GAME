@@ -1,0 +1,14 @@
+{
+  "actor": "nett_ower",
+  "group": "mutants",
+  "modelSha256": "8b7de9e52cc0371b718728566769a434cca71bd0209a5694a871abccb45c055a",
+  "portraitSha256": "4eebae676948c9844d36484a0014e249d0b013fe87dd6cfa284c038763660e1c",
+  "views": {
+    "front": "064eff78406be42922a06aa22cbcf21a3449a111d9c8070f7e1e760ad9ad5a76",
+    "side": "177fcc58d4c882d8c197b3ea6cb809728b0112d7a3621e42db66887bd92b16ef",
+    "rear": "34c0c17ba8952cc9f50faf877d1b5ee12e434c4847714e5852ca16f25eb523a6",
+    "combat": "cd12fa04b2dbb654dc1da5d5725431e02b7db8dc3d5a52e45a9f1ec97a408664"
+  },
+  "reviewSha256": "49844a97de048926fdeab900e5f4e4675f8b8c36b5b35d096a5886daa8eec3b9",
+  "webglSha256": "85bb214d3fbdbc71d59e769a44d9d72228852597e4aa7b05a0c5b9e6579076cf"
+}
