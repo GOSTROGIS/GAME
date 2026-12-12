@@ -1,0 +1,14 @@
+{
+  "actor": "lissi_dell",
+  "group": "people",
+  "modelSha256": "b8d4a10c598a87adaeb0d2a5c1c953ad007d0668a79bc6849b2a642974f5f6fc",
+  "portraitSha256": "11d2aa114c55b9b6001960438124d23ae3695519387f0018a40eac6b47ad3539",
+  "views": {
+    "front": "a2226d2fe6e0ab9a9c1146592ab6aeb8834115c62b005cc2fc821b9d320b4ba6",
+    "side": "947cbece72f5d009dabc1b77b5c77a1fe1e0d3aebcd01aa8076ae0f8fff0e066",
+    "rear": "f2be07b012f061d878476f7edcaee61367047028e9abf33d9b3ef2a48ce07918",
+    "combat": "57b8c0f6e5a7bcd9a8a301ebd0b4ac97e8fdccf3630b985bcb7a51a4cc6bbbbd"
+  },
+  "reviewSha256": "a2d010d7ae03b5e6072ebf430895e35c94ef2bc7d39cc677b45e948ce0ec2dc4",
+  "webglSha256": "5087007adb4b4771960e3eef2a5a804299f78c3b214e60e09d34c8948e0be0e0"
+}
