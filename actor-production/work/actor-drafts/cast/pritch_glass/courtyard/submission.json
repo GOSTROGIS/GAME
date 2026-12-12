@@ -1,0 +1,13 @@
+{
+  "sha256": "30389b379eb88717bf4e5749c2b93c3dddcede06dd95f1b17b6f36d83c148d52",
+  "portrait": "assets/characters/npcs/cinder-compact/pritch-glass-v1.png",
+  "portraitSha256": "62781b59a269c93b56aa35fbf0115791c85083cd2204bcb12e5a6f8c503c734d",
+  "silhouette": "Brass goggles sit above the furrowed brow. One fist holds the strap, the other the curved tool. A row of phials hangs above the split coat.",
+  "rear": "Blue grey glass samples rise through brass sleeves at different angles above the woven pack. The roll strapped along the side clears the hem.",
+  "views": {
+    "study": "26ae0a6b2f1279b3c365ab756e990001bf3131d32bc8ef63e226dcb7b1cce461",
+    "side": "38c56adf3be235e4bf43e5c7dbe581643447135ec5ad113cf97f8d32a825e251",
+    "rear": "c719f3e9d719b1c5452e8d3086a84e586ab729db4cf259a4fe9102e3788a2a4c",
+    "combat": "6f69930f3c2aaca7579f2da6d06f4a40c58ecab415f6d6a9fb7901786b07cc46"
+  }
+}
