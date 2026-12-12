@@ -1,0 +1,50 @@
+{
+  "sha256": "4b4bf7446a45d866d7e8891c30e5e04fe2186a3891c57683839216a455b130c7",
+  "joint": "Shoal0",
+  "stats": {
+    "Attack": [
+      13512,
+      12247,
+      12444,
+      10174
+    ],
+    "Hit": [
+      13418,
+      11360,
+      11719,
+      9857
+    ],
+    "Idle": [
+      12268,
+      12067,
+      11967,
+      11713
+    ],
+    "Move": [
+      12850,
+      12108,
+      13212,
+      12363
+    ],
+    "Victory": [
+      13246,
+      13695,
+      14282,
+      12717
+    ],
+    "Yield": [
+      11586,
+      12105,
+      12345,
+      12403
+    ]
+  },
+  "bones": 80,
+  "meshes": 20,
+  "sampledVertices": 80903,
+  "movedVertices": 720,
+  "peakTravelInModelDiagonals": 0.011010253426263513,
+  "changedPixels": 44,
+  "modelPixels": 10810,
+  "animationClips": 6
+}

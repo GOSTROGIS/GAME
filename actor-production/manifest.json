@@ -43441,6 +43441,42 @@
     "work/actor-drafts/bestiary/gilt_lamprey/courtyard/submission.json": {
       "bytes": 886,
       "sha256": "6c3a17410aa64d8831cfc30dda6da119218e69fb7440b0071f885528a0c2d080"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/model.glb": {
+      "bytes": 11710848,
+      "sha256": "4b4bf7446a45d866d7e8891c30e5e04fe2186a3891c57683839216a455b130c7"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/review.json": {
+      "bytes": 458,
+      "sha256": "227a30608c67d3fe3dfaddd1399eeac8848ed34015add1ae509ea934a2d7091e"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "81332062a0df0da6dc7d935fcd2439eccad5a642a155994e067119578413d48b"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "a1c2e260db4162cb676c77e966ececacc7e1f51eb29651fd67679d179ad2c164"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/front.webp": {
+      "bytes": 95102,
+      "sha256": "e0302fcdcd97199ebdf527bd5e9d2bcfb472bf2d5d838b7d79e702996d02c078"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/side.webp": {
+      "bytes": 94662,
+      "sha256": "c87bdafdb593ed1a1d1c0be13f7a59ac860f364884e58e1f2e55b29154817cfe"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/rear.webp": {
+      "bytes": 103076,
+      "sha256": "cda75eaf2a9bf7127815f922eacac610de0512c0c43e11aa0914e28a9648b12c"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/combat.webp": {
+      "bytes": 59838,
+      "sha256": "0889833bfa18117ff65552850c6b8c7ac3e5bd8371212258eb5a40331ade0573"
+    },
+    "work/actor-drafts/bestiary/drowned_deacon/courtyard/submission.json": {
+      "bytes": 930,
+      "sha256": "0b6d89191384a849a401e860c6e89d4cbbc287f5012e4e12ce266eac442f601b"
     }
   }
 }
