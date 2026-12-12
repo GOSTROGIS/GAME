@@ -1,0 +1,14 @@
+{
+  "actor": "pavo_silt",
+  "group": "people",
+  "modelSha256": "b507060daec3f7f31120d9301cbc259b307042d286c0b3e33ad11ed50cf6a876",
+  "portraitSha256": "43223c1140fd4f4904da04895bdbe443cd3929e8880f63f67b5b44f52fc67b54",
+  "views": {
+    "front": "c69b25bc7c5675c4b966b271d5495fdba5f7b4f9f5acf9a0abad520967b66a59",
+    "side": "5bd31af9366d3767b6edf5e698472abb0665600e10613a0ccec9970c345e1111",
+    "rear": "eb1329fde7435e0c4a4f156501cc4ab3537fc409f3f952fdbbea53ccea961ca9",
+    "combat": "8d37d6f6f34a6c22d1433f01c1850026d650f2a73194da42e91b211e67749245"
+  },
+  "reviewSha256": "279a3bfec660b0abebf1d824ac2d4841d620852931f0fd50ddbc8d91d3f06923",
+  "webglSha256": "de77c400f977a5fefebd4ec13c30587c6dab57e7a3e5693122f85ea4d1dbdcb3"
+}
