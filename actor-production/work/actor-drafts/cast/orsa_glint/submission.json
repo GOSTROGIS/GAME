@@ -1,0 +1,14 @@
+{
+  "actor": "orsa_glint",
+  "group": "people",
+  "modelSha256": "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24",
+  "portraitSha256": "fa41205a59af447fb0a731cd0dde857e441931616bb8db07c93fdf831089c822",
+  "views": {
+    "front": "c73cf5596573a14c02f71e153c95eaf451d0ebffe2e0037ab9d1408fcdcd08aa",
+    "side": "f918e95d9ff5ff05beb03c852d115423075d239353bebfd5ed26070d7a074c16",
+    "rear": "9d37779a348453465e98add61e2a940e086b83cebf4ea72c1adc4b858df9e421",
+    "combat": "d0ce7a6d0428ea3c58f29336e119766bcc71bf5cbd2b0dc4776ecfa5e0af6f08"
+  },
+  "reviewSha256": "ec533b01d9177c66a8538d2f7bf33525cf138f5f097c52bd97a50fd7d485300f",
+  "webglSha256": "5769f3da2a47ddeb4d8904db4c985654a601842335c14638c49f488472a864b8"
+}
