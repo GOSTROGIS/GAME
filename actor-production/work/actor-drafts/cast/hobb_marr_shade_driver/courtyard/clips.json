@@ -1,0 +1,50 @@
+{
+  "sha256": "fe55d52abb856c6bad113147858bf804739a653111febc53449a0b8525695a66",
+  "joint": "Wheel",
+  "stats": {
+    "Attack": [
+      12336,
+      12808,
+      13356,
+      10906
+    ],
+    "Hit": [
+      13183,
+      11559,
+      11854,
+      8876
+    ],
+    "Idle": [
+      11037,
+      10899,
+      10812,
+      10511
+    ],
+    "Move": [
+      11479,
+      11339,
+      11919,
+      11866
+    ],
+    "Victory": [
+      12555,
+      12187,
+      12254,
+      9856
+    ],
+    "Yield": [
+      13043,
+      12335,
+      12550,
+      13270
+    ]
+  },
+  "bones": 30,
+  "meshes": 23,
+  "sampledVertices": 77014,
+  "movedVertices": 17885,
+  "peakTravelInModelDiagonals": 0.10377677682637974,
+  "changedPixels": 7784,
+  "modelPixels": 12200,
+  "animationClips": 6
+}

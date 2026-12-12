@@ -43873,6 +43873,42 @@
     "work/actor-drafts/register/bel_surn/courtyard/submission.json": {
       "bytes": 914,
       "sha256": "aa39ab96e88815607e45150eb5378b2e20e7868ba37702f6deee66804eec0cbe"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/model.glb": {
+      "bytes": 14545020,
+      "sha256": "fe55d52abb856c6bad113147858bf804739a653111febc53449a0b8525695a66"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/review.json": {
+      "bytes": 458,
+      "sha256": "0e9cbb2e4c15456cc4c64f90e107626a02029cc5cf9a19f93a65bf7b7da84336"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "d8e66021f6df0d3045ec8e706e72edf16abdf24746eac2778d91bd39b4184e87"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/clips.json": {
+      "bytes": 765,
+      "sha256": "25c031cbbf04df6170c22dcea17f1d6ece5d952d70c4db46ae4120c6d62782c8"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/front.webp": {
+      "bytes": 62078,
+      "sha256": "ddb9a6ff3ffa7bb5f11130fed11d59de2d1921be4d45fd9fd3ea192387566a09"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/side.webp": {
+      "bytes": 52984,
+      "sha256": "3ad717934fd87f6dd4716bba2d6c3afb34bd3c73eb71d7a12e4fef7b191a3fe8"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/rear.webp": {
+      "bytes": 53928,
+      "sha256": "68f4a814b7f1e9b50ec3ba8b7624d6662ac533d453113c8369bb0f1a1a806c9b"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/combat.webp": {
+      "bytes": 67512,
+      "sha256": "9e34d7ff4d3223a53ed62f56fa062f690ec1be627028051d33b0cbeaf7eaf76b"
+    },
+    "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/submission.json": {
+      "bytes": 926,
+      "sha256": "b9d4c086685b91061e70de9c446dd9f5bc280196d05790299825166a4ffcc850"
     }
   }
 }
