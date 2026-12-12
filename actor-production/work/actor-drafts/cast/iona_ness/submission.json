@@ -1,0 +1,14 @@
+{
+  "actor": "iona_ness",
+  "group": "people",
+  "modelSha256": "f6e2e9deffad5c027f159a197f713e4c2afc694645460a29b560dae9f94cdb85",
+  "portraitSha256": "917061d8e72037b2d3e5ded819ca42883e4e8b34162c9b1c585b28f9c5ad5aa8",
+  "views": {
+    "front": "fc2229ff5fe317799ded5b0241b6459b672fee8d3d14ca1a8dbdc4c0c0f62f96",
+    "side": "4feef6d2b837d3f1b9381abe840733a5eb106ee0931b3ee273d3708597854036",
+    "rear": "51d2e8da4478008304e5926f8727725032b75a9ebf005f8651ca20e3bc2eafff",
+    "combat": "3f19d9aa69a9f686f744eeec1297628b67d72d8d5f50c7ab34ce3e7cbe2962bf"
+  },
+  "reviewSha256": "ecab672eca9ada9115b4b1227d4d727d0cff2ba9b96b7554fc1c79044b43b418",
+  "webglSha256": "abf2ab3c557b741d721ef5b491df924f03a62f2e3c842d445144bb85e0215b44"
+}
