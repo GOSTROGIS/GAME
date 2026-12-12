@@ -1,0 +1,14 @@
+{
+  "actor": "asha_burr",
+  "group": "people",
+  "modelSha256": "b002d12f502b190fe5726b0c58299a6223b3bd074c058c67b8ccff1eb8c86d78",
+  "portraitSha256": "2e9390ff99dff14ff556e4bc7d6208a0afa515aa93b8cafbd3c97af6ac36488d",
+  "views": {
+    "front": "f2a9ae9b456d2b9b48361ea0fa4a1d3643669196760824bedb4a45b3bd831bb4",
+    "side": "ef856809cac0fceae81fa018003b631082d2db2630be27c8b959896b152e58d9",
+    "rear": "0ad8578502635312d9ff19ed0406828254be56411a48453b7c57dc0b114862d2",
+    "combat": "1fc6ea174ecc7879ed5cb4034505162dff89dda31b7c8450e194460963c9154e"
+  },
+  "reviewSha256": "ddeba29f490dfc17da27176813969bac3db3fcb4b3989516907c30d3e5cc9c62",
+  "webglSha256": "a67b452cbb88496e3c6a2338938ce91eabccf77f497a75b48d10028642eecf1b"
+}
