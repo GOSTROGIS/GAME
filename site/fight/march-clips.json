@@ -329,6 +329,17 @@
       "Yield": 48
     }
   },
+  "0abd75d0bb0087909af3a1e46dbd45e18f2d8ea2b57d6e87752c46b0b77232b1": {
+    "key": "bestiary/gnomon_stalker",
+    "frames": {
+      "Idle": 100,
+      "Move": 36,
+      "Attack": 80,
+      "Hit": 20,
+      "Victory": 78,
+      "Yield": 56
+    }
+  },
   "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e": {
     "key": "bestiary/hearth_draft",
     "frames": {
@@ -403,6 +414,17 @@
       "Attack": 74,
       "Hit": 18,
       "Victory": 72,
+      "Yield": 54
+    }
+  },
+  "ba4286e591000722063792bd54dd0cb85e767d7868822ea5c8df3ddcb070c72b": {
+    "key": "bestiary/oasis_blister",
+    "frames": {
+      "Idle": 92,
+      "Move": 32,
+      "Attack": 78,
+      "Hit": 18,
+      "Victory": 76,
       "Yield": 54
     }
   },
@@ -527,6 +549,17 @@
       "Yield": 46
     }
   },
+  "af68b9526e9d0a697e7c5743116e24c903d41b0e8e32b5aac32f0cd5f1adffd1": {
+    "key": "bestiary/salt_lather_jackal",
+    "frames": {
+      "Idle": 98,
+      "Move": 34,
+      "Attack": 70,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 58
+    }
+  },
   "8c4352e02b2ab62d2d00598976a15606d6ac51e42fa1b04e5e45217cac4c57ad": {
     "key": "bestiary/scoria_mauler",
     "frames": {
@@ -635,6 +668,17 @@
       "Hit": 22,
       "Victory": 90,
       "Yield": 66
+    }
+  },
+  "9f6482a4b50b44b6ea9c21388a0e74459007554adecc0f97018d85325ea417af": {
+    "key": "bestiary/thirst_wicker",
+    "frames": {
+      "Idle": 116,
+      "Move": 44,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 84,
+      "Yield": 62
     }
   },
   "22c522d9e4020598bd7a47b23ccf0cd7bad8dbdac74627c193851da33fef79a2": {
@@ -899,6 +943,17 @@
       "Hit": 16,
       "Victory": 62,
       "Yield": 46
+    }
+  },
+  "fcd9b689c77c97b0af08f6bbaa22d84b7af7704241fe0fb13e66a61b7bb6a90c": {
+    "key": "cast/dov_hearn",
+    "frames": {
+      "Idle": 98,
+      "Move": 42,
+      "Attack": 68,
+      "Hit": 20,
+      "Victory": 78,
+      "Yield": 60
     }
   },
   "8d5dab4fccc71febaf7d5fbce4390ef7d319a6cc9cfd266c372c415f80a6783a": {
@@ -1374,6 +1429,17 @@
       "Yield": 61
     }
   },
+  "b507060daec3f7f31120d9301cbc259b307042d286c0b3e33ad11ed50cf6a876": {
+    "key": "cast/pavo_silt",
+    "frames": {
+      "Idle": 106,
+      "Move": 38,
+      "Attack": 62,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 57
+    }
+  },
   "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4": {
     "key": "cast/perrin_lark",
     "frames": {
@@ -1539,6 +1605,17 @@
       "Yield": 54
     }
   },
+  "af1058d08d7ccea383afebd8e34b7d4246868d246e7c867bbb35721cab28d9fa": {
+    "key": "cast/uma_serr",
+    "frames": {
+      "Idle": 108,
+      "Move": 38,
+      "Attack": 66,
+      "Hit": 18,
+      "Victory": 76,
+      "Yield": 58
+    }
+  },
   "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29": {
     "key": "cast/una_dorr",
     "frames": {
@@ -1559,6 +1636,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "3993220c351ea274490c0a9b5918a31df7c15dec06662c30e7b8431671ce5c21": {
+    "key": "cast/yara_speargrass",
+    "frames": {
+      "Idle": 121,
+      "Move": 40,
+      "Attack": 70,
+      "Hit": 19,
+      "Victory": 86,
+      "Yield": 64
     }
   },
   "136fec0f6e6a5f80f30d5e2a76b3e879266b37c31c96814130c1c64668c4afda": {

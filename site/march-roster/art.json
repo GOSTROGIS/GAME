@@ -790,5 +790,53 @@
     "panel": 4,
     "sha256": "e3513fc625da821c18cab4b69406b81dcba07fd15a720a757d674f46d88d77f8",
     "sourceSha256": "9c89868673a26561de68571e47c9fde19a6e69272505fea37a533b267a64508e"
+  },
+  "pavo_silt": {
+    "folio": 29,
+    "panel": 1,
+    "sha256": "43223c1140fd4f4904da04895bdbe443cd3929e8880f63f67b5b44f52fc67b54",
+    "sourceSha256": "27ce3921ece506733e45e939eaaabf5972299fc6b4dc5656cd57ff06e3d4b962"
+  },
+  "yara_speargrass": {
+    "folio": 29,
+    "panel": 2,
+    "sha256": "e47867409d4a0e080d36beaabdeb0e4a81c02079022ec2980343a5847d45f6d1",
+    "sourceSha256": "27ce3921ece506733e45e939eaaabf5972299fc6b4dc5656cd57ff06e3d4b962"
+  },
+  "dov_hearn": {
+    "folio": 30,
+    "panel": 1,
+    "sha256": "877767346339c4624ff68641448ed6495e1b956944e49083146d2cba47d37bc0",
+    "sourceSha256": "535a35137ac7b565925c73064c7daf2e3ed983b89a3bdf4962ddf7c8d1c79e91"
+  },
+  "uma_serr": {
+    "folio": 30,
+    "panel": 2,
+    "sha256": "6ddf1886bca00a798a3cf6d589640f922669fa70d03eb24987511f43b7797f6f",
+    "sourceSha256": "535a35137ac7b565925c73064c7daf2e3ed983b89a3bdf4962ddf7c8d1c79e91"
+  },
+  "thirst_wicker": {
+    "folio": 29,
+    "panel": 3,
+    "sha256": "b595df3bd18d27f7e250f48d1ee8ff743cb7f440c56e6efa3dbb89cbc9ed2b21",
+    "sourceSha256": "27ce3921ece506733e45e939eaaabf5972299fc6b4dc5656cd57ff06e3d4b962"
+  },
+  "gnomon_stalker": {
+    "folio": 29,
+    "panel": 4,
+    "sha256": "43829d497a123c5b213d64ac167cd9aa5e7fc20f34920fda063eba3aaf77f5f6",
+    "sourceSha256": "27ce3921ece506733e45e939eaaabf5972299fc6b4dc5656cd57ff06e3d4b962"
+  },
+  "salt_lather_jackal": {
+    "folio": 30,
+    "panel": 3,
+    "sha256": "ddd1268df802cbac32527ebc62ae596f4324a22f3812c81fb7f9a77863d62142",
+    "sourceSha256": "535a35137ac7b565925c73064c7daf2e3ed983b89a3bdf4962ddf7c8d1c79e91"
+  },
+  "oasis_blister": {
+    "folio": 30,
+    "panel": 4,
+    "sha256": "0d38ac1090cf146a1d4556f340ef4e5cf8d56ac932939a2c5505dfd34832f9fa",
+    "sourceSha256": "535a35137ac7b565925c73064c7daf2e3ed983b89a3bdf4962ddf7c8d1c79e91"
   }
 }

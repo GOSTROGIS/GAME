@@ -1714,5 +1714,109 @@
       "combat": "c5412724a93b22a99d44ed2256a91158941c425d0815ce4649839e0185a938af"
     },
     "sheetSha256": "cf44307e9c9226dcf8820bc789998eea9d8200d940b01a1a546b99e231931297"
+  },
+  "cast/pavo_silt": {
+    "sha256": "b507060daec3f7f31120d9301cbc259b307042d286c0b3e33ad11ed50cf6a876",
+    "portraitSha256": "43223c1140fd4f4904da04895bdbe443cd3929e8880f63f67b5b44f52fc67b54",
+    "silhouette": "The fork stays in the hand as the suspended plumb swings into the lane on 35.",
+    "rear": "The weighted line hangs clear of the coat and follows the turn.",
+    "views": {
+      "study": "c69b25bc7c5675c4b966b271d5495fdba5f7b4f9f5acf9a0abad520967b66a59",
+      "side": "5bd31af9366d3767b6edf5e698472abb0665600e10613a0ccec9970c345e1111",
+      "rear": "eb1329fde7435e0c4a4f156501cc4ab3537fc409f3f952fdbbea53ccea961ca9",
+      "combat": "8d37d6f6f34a6c22d1433f01c1850026d650f2a73194da42e91b211e67749245"
+    },
+    "sheetSha256": "2d63cf2599163ca6846ee132de5050c65244e67040f14bf5996ccf1e6816c98b"
+  },
+  "cast/yara_speargrass": {
+    "sha256": "3993220c351ea274490c0a9b5918a31df7c15dec06662c30e7b8431671ce5c21",
+    "portraitSha256": "e47867409d4a0e080d36beaabdeb0e4a81c02079022ec2980343a5847d45f6d1",
+    "silhouette": "Both hands lift the cactus. A coral flower unfolds and pollen spirals forward on 37.",
+    "rear": "The braid follows the turn with a delay while both hands keep their spacing.",
+    "views": {
+      "study": "ce6bd74f69a5218b82ec466c94813d7c4c2156b6398e960913b0d9185e597149",
+      "side": "ce03cdf9d93b46699179b1a2112eb36dfea57dcd2870afffcb145e1e6d09138e",
+      "rear": "4e52cc824da7aa5fb192f19e1bc3f8dc4222be66a4c8b2747f10307a3c6fea96",
+      "combat": "921ef85b84e5cd0f89d8457cc21228d3ca034e11d5b003342d85cd63e4c25d4e"
+    },
+    "sheetSha256": "0e89482c01f8321ab4e005fdeed03156a3da40ac5981721c7609715adfa394b1"
+  },
+  "cast/dov_hearn": {
+    "sha256": "fcd9b689c77c97b0af08f6bbaa22d84b7af7704241fe0fb13e66a61b7bb6a90c",
+    "portraitSha256": "877767346339c4624ff68641448ed6495e1b956944e49083146d2cba47d37bc0",
+    "silhouette": "Light fans over the dial held between both hands and reaches the lane on frame 41.",
+    "rear": "The shoulders move together as the dial turns to catch the light.",
+    "views": {
+      "study": "d5965223f3ee5f0c4cf9fc4e6e6b668e900ae99f120eda5267655be87496ea45",
+      "side": "c772390fa13488c32763b0172839dacbf09a8de4cf406e0494418cd5e51b0376",
+      "rear": "98ba468bbb1069cf0a3a75aaac9a05d90fcdc07c7bad79e44a799d7df3fb8594",
+      "combat": "1ac2b2bad74bb3b869d605a4dd622550490a0ec957aaf5117edea7f42bfae5f1"
+    },
+    "sheetSha256": "5881b7de5cab5b96b96a5cb8f47eaaa23081d6ba0c1a15d7633bda61dedee4e8"
+  },
+  "cast/uma_serr": {
+    "sha256": "af1058d08d7ccea383afebd8e34b7d4246868d246e7c867bbb35721cab28d9fa",
+    "portraitSha256": "6ddf1886bca00a798a3cf6d589640f922669fa70d03eb24987511f43b7797f6f",
+    "silhouette": "The guide leans into a step and signals with the crook on frame 35.",
+    "rear": "A violet pennon trails the bundle of three staffs.",
+    "views": {
+      "study": "33b8871c8e09000f759ee28d414d42bfdc2bda24cf38fb7cffbc447e0b1e90a1",
+      "side": "4b07cc8f73157d45e0b7c51d39ae60184475f5ed3a9df50b1593797eee57c020",
+      "rear": "dc2bd82a492e97282585e73e822fb406a9a2bdb85d38aae4abac7c68f505e3ad",
+      "combat": "3ea70e148f5add51b1e7529ae3db17ecf7dd619323e77b30ae56181c287f9257"
+    },
+    "sheetSha256": "f934948b63c992dcedb7c7e74645c171b81045f13359f0dddbc7aec5c8a660bf"
+  },
+  "bestiary/thirst_wicker": {
+    "sha256": "9f6482a4b50b44b6ea9c21388a0e74459007554adecc0f97018d85325ea417af",
+    "portraitSha256": "b595df3bd18d27f7e250f48d1ee8ff743cb7f440c56e6efa3dbb89cbc9ed2b21",
+    "silhouette": "Open ribs narrow at the waist. A chipped cup hangs in place of a face. The right side of the cage winds back and the fingers sweep across center at 39.",
+    "rear": "Split stalks flare out beyond each shoulder. Fifteen cups swing from separate ties, lagging behind the turn.",
+    "views": {
+      "study": "993b7b563cb4de56547a648fa13ed3a5761dfbf0760c84ac6afe7858e2023649",
+      "side": "87b1249a2a817527e8ad0251b5bbde56797dfb3a2e82bcb715c4166817f68cb8",
+      "rear": "89d304f6fda51814ef370dd78f0a9434a87407c4f4c1492b7724ccc395b4cc45",
+      "combat": "0594a08cb55bce61d03c2db2a995265e53931cd89bf671bcb3a9319e726b0179"
+    },
+    "sheetSha256": "cb107b43bb03a57430790423be462592dd2aaf985cc2a0e91cd080be2a1875e1"
+  },
+  "bestiary/gnomon_stalker": {
+    "sha256": "0abd75d0bb0087909af3a1e46dbd45e18f2d8ea2b57d6e87752c46b0b77232b1",
+    "portraitSha256": "43829d497a123c5b213d64ac167cd9aa5e7fc20f34920fda063eba3aaf77f5f6",
+    "silhouette": "The spine leans sideways and both hooked forelimbs sweep forward on frame 38.",
+    "rear": "The overlapping wing cases open to expose rust-colored vanes. The rear feet anchor the lunge.",
+    "views": {
+      "study": "8df416a3a0ee4e1dd73679d776cf8b6d19f0ddfb8ce58b5832d72b2618d971ce",
+      "side": "1c5ac599cad730bd280736b9a58a34a58f115e62e6f3fdc760343627daa3b461",
+      "rear": "5dcaa55ffa41715081af556dc8bd8598a17e3bc33cacd5b6cb5e39e9548b7e98",
+      "combat": "c09168b168af586aa045051c8b27aba626c2066c364bb2561ac2fb93ad3ca546"
+    },
+    "sheetSha256": "5b858aecbcce2b450c39e6dc9edbd89bb80d400e050d47095b4d3f571799e018"
+  },
+  "bestiary/salt_lather_jackal": {
+    "sha256": "af68b9526e9d0a697e7c5743116e24c903d41b0e8e32b5aac32f0cd5f1adffd1",
+    "portraitSha256": "ddd1268df802cbac32527ebc62ae596f4324a22f3812c81fb7f9a77863d62142",
+    "silhouette": "The ears fold as salt foam rises above the head. A feint precedes the snapping jaw on frame 44.",
+    "rear": "Clumps of lather stand clear of the fur. Four segments carry the turn through the brush.",
+    "views": {
+      "study": "5706881fafd69ce869652da1370f64569c77ce018397897dbc041c9ca64cc22e",
+      "side": "865e2cbd24517e43e250ff1176482563ec1dc965e6dd3193a575b77b45f999b9",
+      "rear": "0eae3cc845ee3285f1375c7824430ebff318fdc62eade7b25415b2f7de353004",
+      "combat": "bef92757c378bb679c57fdd1760ed1a0a299768fa0ddd6d6960d48da744b2118"
+    },
+    "sheetSha256": "63e5e6e830e4e2ffdde4e9994ea69a35e53249d499886f2b9e393764247a049f"
+  },
+  "bestiary/oasis_blister": {
+    "sha256": "ba4286e591000722063792bd54dd0cb85e767d7868822ea5c8df3ddcb070c72b",
+    "portraitSha256": "0d38ac1090cf146a1d4556f340ef4e5cf8d56ac932939a2c5505dfd34832f9fa",
+    "silhouette": "One blue cistern swells as the opposite one drains. The creature leaves the ground on 26 and lands to one side on 35.",
+    "rear": "The paired chambers rise out of a rough mantle. The hind limbs straighten during the leap and flex on impact.",
+    "views": {
+      "study": "ac90d055b29c2515c237d4fcdd397f97c659c354cf89f8cd3c8bc970488d89d6",
+      "side": "7ae8e74a0f22f5d3d6187b57007cb126c76aab8ab43f5ebaccda98a9e2b5cd37",
+      "rear": "f84c35c50d2d8b81fb55c3b45d2e8231cc4599afd02079f692647ef49cbe56d9",
+      "combat": "01fb5d7f562b6517d5049cbe7a139f089569b730e614968721dd348a159ed811"
+    },
+    "sheetSha256": "501af33f7c626c4a04e43a772982ebd02f835044bc94bcccb3a12e17105f2d13"
   }
 }

@@ -92,6 +92,10 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        thirst_wicker:['Cracked porcelain','Chips','Tea stains'],
+        oasis_blister:['Cistern reflection water','Cistern reflection deep','Throat lens'],
+        salt_lather_jackal:['Lather','Canine','Sunset'],
+        gnomon_stalker:['Rust vanes','Gnomon line','Tarnished copper'],
         rattle_husk:['Parchment','Rattle seed','Salt crystals'],
         sunsplit_glider:['Noon','Dune silver','Nacre'],
         drywell_skink:['Vermilion','Ochre'],

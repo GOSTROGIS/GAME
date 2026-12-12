@@ -72,6 +72,12 @@ Select [Perrin Lark](https://gostrogis.github.io/GAME/fight/?opponent=perrin_lar
 
 The indigo outfit carries a chalk pencil in the cap band, folded tracing cloth on the shoulders and measuring marks on each wrist. It gives Perrin 109 health at 14 load. The stone outfit repeats his surname across the brow and wrists. Its 132 health and 8 extra damage come with 45 load. Replace the type guards with measuring bands to keep the health bonus and bring the load down to 36.
 
+### Halric Penn
+
+[Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.
+
+![Halric’s two postal uniforms in motion](halric-gear.jpg)
+
 ### Mavis Latch
 
 ![Mavis in gatehouse plates and the lighter porter outfit at rest and in motion](mavis-gear.jpg)
@@ -97,7 +103,7 @@ The lighter outfit takes its straw and green bindings from the field. It gives K
 
 ## Fitting another character
 
-The Bell Warden, Alma, Joss, Perrin and Kell have custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
+The Bell Warden, Alma, Joss, Perrin, Kell, Mavis and Halric have custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
 
 1. Inspect the character’s actual neutral head, shoulders, forearms and cuffs in Blender. Measure cross sections in mesh coordinates, including drapes or raised hair. Use each rig’s bone names. Check that the model has one shared skin and that its first skinned mesh and fitted pieces use the same coordinate space.
 2. Refit the rings and lofts to those sections. Follow [Alma’s generator](../tools/gallery/alma-gear.py) to bind the gear to the reviewed actor hash. Register the actor ID, attachment file, camera framing and choices in [fittings](../site/fight/gear.mjs). Keep the default costume available.
@@ -121,6 +127,7 @@ blender -b -t 1 --python-exit-code 1 -P tools/gallery/joss-gear.py -- ../GAME-fa
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/perrin-gear.py -- ../GAME-factionless-studio/submissions/perrin_lark/model.glb
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/kell-gear.py -- ../GAME-factionless-studio/submissions/kell_oren/model.glb
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/mavis-gear.py -- ../GAME-production/actor-production/work/actor-drafts/cast/mavis_latch/mavis-latch.glb
+blender -b -t 1 --python-exit-code 1 -P tools/gallery/halric-gear.py -- ../GAME-production/actor-production/work/actor-drafts/cast/halric_penn/halric-penn.glb
 node tools/gallery/check-gear.mjs
-CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb ../GAME-factionless-studio/submissions/perrin_lark/model.glb ../GAME-factionless-studio/submissions/kell_oren/model.glb ../GAME-production/actor-production/work/actor-drafts/cast/mavis_latch/mavis-latch.glb
+CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb ../GAME-factionless-studio/submissions/perrin_lark/model.glb ../GAME-factionless-studio/submissions/kell_oren/model.glb ../GAME-production/actor-production/work/actor-drafts/cast/mavis_latch/mavis-latch.glb ../GAME-production/actor-production/work/actor-drafts/cast/halric_penn/halric-penn.glb
 ```

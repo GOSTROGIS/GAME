@@ -68,6 +68,14 @@ Compare the six [player attacks](yard-salt-players.jpg) and [opponent attacks](y
 
 See the six [player attacks](yard-mirage-players.jpg) and [opponent attacks](yard-mirage.jpg) at impact.
 
+### At the last well
+
+[Play as Yara Speargrass against Thirst Wicker](https://gostrogis.github.io/GAME/fight/?player=yara_speargrass&opponent=thirst_wicker). Pollen spirals out of the flower on 37. The cups swing back just before the wicker fingers cross the lane on 39.
+
+[Play as the Salt Lather Jackal against Oasis Blister](https://gostrogis.github.io/GAME/fight/?player=salt_lather_jackal&opponent=oasis_blister). Watch which blue sac fills before the leap. The landing comes nine frames before the Jackal finishes its feint and bite.
+
+See all eight [player attacks](yard-oasis-players.jpg) and [opponent attacks](yard-oasis.jpg) at impact.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

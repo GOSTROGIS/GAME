@@ -90,6 +90,23 @@ export const fittings=new Map([
       {id:'knock',name:'Knocker cuffs',damage:6,hp:4,speed:-.14,weight:14}
     ]}
   ]}],
+  ['halric_penn',{name:'Halric Penn',file:'halric-gear.glb',center:[.232,1.41,.077],span:1.115,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Uncovered'},
+      {id:'courier',name:'Kingfisher cap',hp:4,speed:.09,weight:4},
+      {id:'lockbox',name:'Lockbox helm',hp:11,damage:2,speed:-.04,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'jacket',name:'Weathered jacket'},
+      {id:'waxcloth',name:'Waxcloth capelets',hp:8,speed:.15,weight:7},
+      {id:'letterplate',name:'Letter plates',hp:23,speed:-.22,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Plain sleeves'},
+      {id:'dispatch',name:'Dispatch bands',damage:3,speed:.03,weight:4},
+      {id:'sealpress',name:'Seal press cuffs',damage:6,speed:-.12,weight:12}
+    ]}
+  ]}],
   ['alma_tern',{name:'Alma Tern',file:'alma-gear.glb',center:[.05,1.36,0],span:1.08,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

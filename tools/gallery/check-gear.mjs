@@ -156,6 +156,15 @@ assert.deepEqual(bonuses(field,'kell_oren'),{hp:13,damage:2,speed:.29,weight:13}
 assert(saveGear('bell-warden',loadout(),'enemy'));
 assert.deepEqual(readGear('bell-warden','player'),heavy);
 assert.deepEqual(readGear('bell-warden','enemy'),loadout());
+const courier={head:'courier',shoulders:'waxcloth',wrists:'dispatch'};
+const postal={head:'lockbox',shoulders:'letterplate',wrists:'sealpress'};
+assert(saveGear('halric_penn',courier,'player'));
+assert(saveGear('halric_penn',postal,'enemy'));
+assert.deepEqual(readGear('halric_penn','player'),courier);
+assert.deepEqual(readGear('halric_penn','enemy'),postal);
+assert.deepEqual(bonuses(courier,'halric_penn'),{hp:12,damage:3,speed:.27,weight:15});
+assert.deepEqual(bonuses(postal,'halric_penn'),{hp:34,damage:8,speed:-.38,weight:45});
+assert.deepEqual(bonuses(postal,'mavis_latch'),bonuses());
 cache.set([...cache.keys()][0],'bad data');
 assert.deepEqual(readGear('bell-warden'),loadout());
 delete globalThis.localStorage;

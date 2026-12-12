@@ -10,6 +10,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  pavo_silt: [35, 2.21, 0, 2.21, 'The line goes slack. Step aside as the weight swings free.', .55],
+  yara_speargrass: [37, 2.24, 0, 2.2, 'The cactus blooms. Back away from the spiral of pollen.', .68],
+  dov_hearn: [41, 2.54, 0, 2.23, 'The dial catches sunlight. Cross the beam before it flares.', .64],
+  uma_serr: [35, 2.23, 0, 2.32, 'She lifts the bundle and points. Dodge before she bows.', .74],
+  thirst_wicker: [39, 2.74, 0, 2.74, 'The cups knock together. Circle the opposite shoulder.', .87],
+  gnomon_stalker: [38, 2.95, 0, 2.13, 'The spine tilts toward the sun. Step across the shadow.', .54],
+  salt_lather_jackal: [44, 1.98, 51.22, 2.17, 'Salt hackles rise. Wait for the feint before you dodge.', .57],
+  oasis_blister: [35, 2.68, 36.8, 1.54, 'One sac drains. Move away from the darker blue flank.', .75],
   esme_clast: [39, 2.51, 0, 2.19, 'She sketches twice. Step aside when the pencil points at you.', .58],
   rik_vial: [38, 2.20, 0, 2.3, 'Dew gathers on the coils. Back away from the crescent.', .66],
   nara_shale: [32, 1.71, 0, 2.17, 'She studies the slab. Back away as the four bells swing.', .56],

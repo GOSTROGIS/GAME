@@ -46,6 +46,10 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "pavo_silt": 1.86,
+        "yara_speargrass": 1.84,
+        "dov_hearn": 1.83,
+        "uma_serr": 1.942,
         "esme_clast": 1.82,
         "rik_vial": 1.974,
         "nara_shale": 1.872,
@@ -635,6 +639,39 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         }[name]
         c.data.ortho_scale = 2.656 if name == "rear" else 3.11
         p = Vector((0, 0.173, 0.719))
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "oasis_blister":
+        a, z = {
+            "front": (0.667, 0.22),
+            "side": (1.57, 0.17),
+            "rear": (3.313, 0.294),
+            "combat": (-0.612, 0.205),
+        }[name]
+        c.data.ortho_scale = 3.17
+        p = Vector((0, 0, 0.729))
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "salt_lather_jackal":
+        c.data.ortho_scale = 3.258
+        p = Vector((-0.042, 0.044, 1.03))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
+            * 3
+        )
+    if path.name == "thirst_wicker":
+        a = {"front": 0.223, "side": 1.571, "rear": 3.37, "combat": -0.651}[name]
+        c.data.ortho_scale = 3.04
+        p = Vector((0, -0.058, 1.343))
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.082)) * 3
+    if path.name == "gnomon_stalker":
+        a, z = {
+            "front": (0.771, 0.19),
+            "side": (1.57, 0.161),
+            "rear": (3.29, 0.16),
+            "combat": (-0.654, 0.18),
+        }[name]
+        c.data.ortho_scale = 3.41
+        p = Vector((0, -0.051, 1.108))
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
