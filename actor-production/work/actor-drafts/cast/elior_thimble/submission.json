@@ -1,0 +1,14 @@
+{
+  "actor": "elior_thimble",
+  "group": "people",
+  "modelSha256": "401ff4a0ab64936a6450ea7d72b227c45c389fde0c0fc67137c09fb8544882a3",
+  "portraitSha256": "ba5d83246bc68a786fe64f1e723e5bf1971b41c1702db34207e73b1e316b869c",
+  "views": {
+    "front": "fab4b9ce8d61ffd5e36987695b3d58c425a71df4f3d1c1eb3bce1afed7a865a9",
+    "side": "3ce37bd32ebfd0be83149a4536082a66fa2a3421f1bcaf0284f860671c47381e",
+    "rear": "e37739f2e1c0942c2a40a7d96d9c9dc1dd07c5e6edfca2e75cfcad78875bd988",
+    "combat": "5d9fac71a15d1dbe220548dfd93790b5cc0e0ba91433bc7cd22712540036fd11"
+  },
+  "reviewSha256": "2db40535586603487e275f91aa4e6aaf28c332b95d46b6940a0aa9bba921c50e",
+  "webglSha256": "249959e0cbb5e65b7aca48883c537013c34e462815971462d454f4c1fe322fdd"
+}
