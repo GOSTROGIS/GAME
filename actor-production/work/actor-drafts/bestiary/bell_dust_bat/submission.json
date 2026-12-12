@@ -1,0 +1,14 @@
+{
+  "actor": "bell_dust_bat",
+  "group": "enemies",
+  "modelSha256": "affb24245e9cc888ef0f80fda7d8845471b69740c305c10bbb77759dc44885bc",
+  "portraitSha256": "6e9dd6e45e3a7bfbd104b1bcddb9e77842ff4c5078faec2d429eb0608f8c8949",
+  "views": {
+    "front": "113b176151b22d163abba2d75262e48ee7992c4242c77ab8f8ad1532ff3d63cd",
+    "side": "793be0dc7da3c4583ef0223a842372ff7507c94f6153c775744798f460adf54f",
+    "rear": "d989df49ddf109ba689d40f7570e7c7839f531b47a89f7c1c4d12026b57f0a41",
+    "combat": "678e8cc7077cd08927ebceb08f87a2f25d8467ba882ea67ff8313f4c6a92e42f"
+  },
+  "reviewSha256": "6944b1a36fdc063e31e6b1939031c5d5f2ecb7ca7b6c854d98238d268597665d",
+  "webglSha256": "1db1554de880339f7d3e727d2e77d0606e1c318306b1e74f3c5893f991fd28b9"
+}
