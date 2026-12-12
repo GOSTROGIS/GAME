@@ -39661,6 +39661,42 @@
     "work/actor-drafts/bestiary/gnomon_stalker/individual-design-views/combat.webp": {
       "bytes": 40720,
       "sha256": "c09168b168af586aa045051c8b27aba626c2066c364bb2561ac2fb93ad3ca546"
+    },
+    "work/actor-drafts/cast/yara_speargrass/yara-speargrass.glb": {
+      "bytes": 8973896,
+      "sha256": "3993220c351ea274490c0a9b5918a31df7c15dec06662c30e7b8431671ce5c21"
+    },
+    "work/actor-drafts/cast/yara_speargrass/individual-design-views/concept.webp": {
+      "bytes": 161100,
+      "sha256": "e47867409d4a0e080d36beaabdeb0e4a81c02079022ec2980343a5847d45f6d1"
+    },
+    "work/actor-drafts/cast/yara_speargrass/visual-release.json": {
+      "bytes": 309,
+      "sha256": "78791fecaa74cd7cf9e5c6cc1c85b3cc42945de0168ac0b77f460a5c55e7428d"
+    },
+    "work/actor-drafts/cast/yara_speargrass/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "11655b6dd8a14146ff621d8dffb0640cbd6e9d81c91ffc9e5b79d3b075938559"
+    },
+    "work/actor-drafts/cast/yara_speargrass/submission.json": {
+      "bytes": 738,
+      "sha256": "82cbde186ff7710f71d869bb8288443baa30c8b7c2c2941a91e92d0b21103ee9"
+    },
+    "work/actor-drafts/cast/yara_speargrass/individual-design-views/front.webp": {
+      "bytes": 66114,
+      "sha256": "ce6bd74f69a5218b82ec466c94813d7c4c2156b6398e960913b0d9185e597149"
+    },
+    "work/actor-drafts/cast/yara_speargrass/individual-design-views/side.webp": {
+      "bytes": 66114,
+      "sha256": "ce03cdf9d93b46699179b1a2112eb36dfea57dcd2870afffcb145e1e6d09138e"
+    },
+    "work/actor-drafts/cast/yara_speargrass/individual-design-views/rear.webp": {
+      "bytes": 61670,
+      "sha256": "4e52cc824da7aa5fb192f19e1bc3f8dc4222be66a4c8b2747f10307a3c6fea96"
+    },
+    "work/actor-drafts/cast/yara_speargrass/individual-design-views/combat.webp": {
+      "bytes": 63716,
+      "sha256": "921ef85b84e5cd0f89d8457cc21228d3ca034e11d5b003342d85cd63e4c25d4e"
     }
   }
 }

@@ -1,0 +1,14 @@
+{
+  "actor": "yara_speargrass",
+  "group": "people",
+  "modelSha256": "3993220c351ea274490c0a9b5918a31df7c15dec06662c30e7b8431671ce5c21",
+  "portraitSha256": "e47867409d4a0e080d36beaabdeb0e4a81c02079022ec2980343a5847d45f6d1",
+  "views": {
+    "front": "ce6bd74f69a5218b82ec466c94813d7c4c2156b6398e960913b0d9185e597149",
+    "side": "ce03cdf9d93b46699179b1a2112eb36dfea57dcd2870afffcb145e1e6d09138e",
+    "rear": "4e52cc824da7aa5fb192f19e1bc3f8dc4222be66a4c8b2747f10307a3c6fea96",
+    "combat": "921ef85b84e5cd0f89d8457cc21228d3ca034e11d5b003342d85cd63e4c25d4e"
+  },
+  "reviewSha256": "7a82687995b158687faab88bf50e72b9c322be237c5c2230ef5f2d96f1fd4bda",
+  "webglSha256": "386ef1407bdd53bbeed15aeb74593943e560aa371a63056788333adbcaaa3f14"
+}
