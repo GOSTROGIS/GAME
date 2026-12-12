@@ -42649,6 +42649,42 @@
     "work/actor-drafts/cast/yetta_crowl/individual-design-views/combat.webp": {
       "bytes": 74338,
       "sha256": "eb70014727c17b6cd246c067cb319810ab681b3b7d8aa0ad7883081468111441"
+    },
+    "work/actor-drafts/bestiary/axle_crook/axle-crook.glb": {
+      "bytes": 9371492,
+      "sha256": "90fcccc6dd0dee8343e3d52f2d24196298db7268b6949478b0171028252a28df"
+    },
+    "work/actor-drafts/bestiary/axle_crook/individual-design-views/concept.webp": {
+      "bytes": 154648,
+      "sha256": "62486e4da2414ca8de72bf9d0a1535491fa0e8b6e0f0c29a0a7e956dbb803cf5"
+    },
+    "work/actor-drafts/bestiary/axle_crook/visual-release.json": {
+      "bytes": 263,
+      "sha256": "1b9592653352114dde43d8472af00d8324e789edc4fbfb9a9c47bb184cf5c304"
+    },
+    "work/actor-drafts/bestiary/axle_crook/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "be25542155c4943c9048ef87bb67dbe8941ba60b6b4de03a14c755fdaa40787d"
+    },
+    "work/actor-drafts/bestiary/axle_crook/submission.json": {
+      "bytes": 734,
+      "sha256": "575eaf5c5d4f580d4b8ce9a2897b20a49404a74ee606474970e1df2208ca7c41"
+    },
+    "work/actor-drafts/bestiary/axle_crook/individual-design-views/front.webp": {
+      "bytes": 73464,
+      "sha256": "88cc2b725b6ed8a1121a4a77965e852f18b6af366137b07ad5a24c8db310727b"
+    },
+    "work/actor-drafts/bestiary/axle_crook/individual-design-views/side.webp": {
+      "bytes": 76248,
+      "sha256": "13cf078162e96ae7fab9ec922055990e26ca4b7c132b3039888c47e6f02e0fe7"
+    },
+    "work/actor-drafts/bestiary/axle_crook/individual-design-views/rear.webp": {
+      "bytes": 48252,
+      "sha256": "13708552c2f24f424b821e9eb86f4102479a191503901257738cd09d790dbd02"
+    },
+    "work/actor-drafts/bestiary/axle_crook/individual-design-views/combat.webp": {
+      "bytes": 46542,
+      "sha256": "f098a366c8c46baaad59fe2506dddde950d2357085086661ab460fa3dc11ba21"
     }
   }
 }

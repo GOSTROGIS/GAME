@@ -1,0 +1,14 @@
+{
+  "actor": "axle_crook",
+  "group": "enemies",
+  "modelSha256": "90fcccc6dd0dee8343e3d52f2d24196298db7268b6949478b0171028252a28df",
+  "portraitSha256": "62486e4da2414ca8de72bf9d0a1535491fa0e8b6e0f0c29a0a7e956dbb803cf5",
+  "views": {
+    "front": "88cc2b725b6ed8a1121a4a77965e852f18b6af366137b07ad5a24c8db310727b",
+    "side": "13cf078162e96ae7fab9ec922055990e26ca4b7c132b3039888c47e6f02e0fe7",
+    "rear": "13708552c2f24f424b821e9eb86f4102479a191503901257738cd09d790dbd02",
+    "combat": "f098a366c8c46baaad59fe2506dddde950d2357085086661ab460fa3dc11ba21"
+  },
+  "reviewSha256": "b417b9c30014a6fdea703491f8bff871bace6fdfb6e5b5acc97055e654c1c642",
+  "webglSha256": "fef2be57b5795729a7e0924a9ccc5f1f306d04a069d76c8d2bee46a5a31e579d"
+}
