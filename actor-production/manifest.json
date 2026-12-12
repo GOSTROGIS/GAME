@@ -38365,6 +38365,42 @@
     "work/actor-drafts/bestiary/chapel_echo/individual-design-views/combat.webp": {
       "bytes": 85536,
       "sha256": "6d378b4284e23b4748a1ea29a3811530df403037c31de5d7da6fe09dac0c4384"
+    },
+    "work/actor-drafts/cast/runa_folden/runa-folden.glb": {
+      "bytes": 9338308,
+      "sha256": "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8"
+    },
+    "work/actor-drafts/cast/runa_folden/individual-design-views/concept.webp": {
+      "bytes": 151618,
+      "sha256": "6eff324ee9ade9f52abdee99918946b4c33891985ad40af390b46720ba633d77"
+    },
+    "work/actor-drafts/cast/runa_folden/visual-release.json": {
+      "bytes": 320,
+      "sha256": "30af74b6df73a9cc33d0b51fee004fc7767be353f05a714e07d44084ebe00201"
+    },
+    "work/actor-drafts/cast/runa_folden/webgl-pose-review.json": {
+      "bytes": 312,
+      "sha256": "a2ba9ac061b70ff78a25b913c254b7be55affbc6bceaac6165515e7504e66e98"
+    },
+    "work/actor-drafts/cast/runa_folden/submission.json": {
+      "bytes": 734,
+      "sha256": "f10c08d4e204df128a0589ad366a4bcf52d8a193464241e0a653ca8e38fa0cc1"
+    },
+    "work/actor-drafts/cast/runa_folden/individual-design-views/front.webp": {
+      "bytes": 83808,
+      "sha256": "8634ed792a73edf6c12bfc3072fe8aaecf5cf2a42ee98433eedad827c6f01646"
+    },
+    "work/actor-drafts/cast/runa_folden/individual-design-views/side.webp": {
+      "bytes": 74480,
+      "sha256": "69a2b3fb336662b8d1502a8c1b9efa3a7e84109d297ec16033ef9397b9e6d034"
+    },
+    "work/actor-drafts/cast/runa_folden/individual-design-views/rear.webp": {
+      "bytes": 74238,
+      "sha256": "e28d03f539a3749ece3e6404682d14b0dd6ec268b7591fbf4ee54beb5a379491"
+    },
+    "work/actor-drafts/cast/runa_folden/individual-design-views/combat.webp": {
+      "bytes": 76894,
+      "sha256": "ed08527d6c6ce0a4e72f9db68e755531927ffdc9eca211c3c7867bba727dd940"
     }
   }
 }

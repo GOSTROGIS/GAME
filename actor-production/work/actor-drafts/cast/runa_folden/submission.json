@@ -1,0 +1,14 @@
+{
+  "actor": "runa_folden",
+  "group": "people",
+  "modelSha256": "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8",
+  "portraitSha256": "6eff324ee9ade9f52abdee99918946b4c33891985ad40af390b46720ba633d77",
+  "views": {
+    "front": "8634ed792a73edf6c12bfc3072fe8aaecf5cf2a42ee98433eedad827c6f01646",
+    "side": "69a2b3fb336662b8d1502a8c1b9efa3a7e84109d297ec16033ef9397b9e6d034",
+    "rear": "e28d03f539a3749ece3e6404682d14b0dd6ec268b7591fbf4ee54beb5a379491",
+    "combat": "ed08527d6c6ce0a4e72f9db68e755531927ffdc9eca211c3c7867bba727dd940"
+  },
+  "reviewSha256": "12fbf5b1b66913527afeb7a07c88285f8bc365b40196b87368b514dc02be4c05",
+  "webglSha256": "1885b67ae560e9f949e27dac49a9cdd6bb4ee7d00623ee09375a8d0b16512175"
+}
