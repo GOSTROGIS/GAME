@@ -40165,6 +40165,42 @@
     "work/actor-drafts/bestiary/shoreline_auger/individual-design-views/combat.webp": {
       "bytes": 51776,
       "sha256": "2d4691961ab5f6047f6437085d2c6c2bd8e0382abbdd0737ae89c0ce2cada707"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/hetty-greyfin.glb": {
+      "bytes": 20557496,
+      "sha256": "0b485487a894d74abbb61339e2127287631b8b46df4f113f001386f509fc5b51"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/individual-design-views/concept.webp": {
+      "bytes": 155706,
+      "sha256": "db48d4631b9a93ef028e6d6b1610753b86e4a6f44768302bfba9c9664f916198"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/visual-release.json": {
+      "bytes": 302,
+      "sha256": "1bf442d6659fd2de94e3caac769247b4c7568634b193052fefa7f1f7a9b9cd21"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "79300cc6e259ef8e5f7d55350af82a91f59e42f50cc6a2d5b36f8167ead05cb2"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/submission.json": {
+      "bytes": 736,
+      "sha256": "43ef1cba9b02052b6141bd3bda1673e797a2bea188196e82f1574e109a23b758"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/individual-design-views/front.webp": {
+      "bytes": 75222,
+      "sha256": "1d8b74e1ccd9ec491bf07b1898a9fb2972b6ae6e39064facd2708a32b9ac3f00"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/individual-design-views/side.webp": {
+      "bytes": 66058,
+      "sha256": "115b6ce68f2a1c8fb4fd2b61cc409dbd3f0b319080f8e225d921f9807dc31329"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/individual-design-views/rear.webp": {
+      "bytes": 71298,
+      "sha256": "0b6075b23067a9a50f266470e509c9a5a8d1400b99839910d1df99c37d177789"
+    },
+    "work/actor-drafts/cast/hetty_greyfin/individual-design-views/combat.webp": {
+      "bytes": 61420,
+      "sha256": "3c2e1fd42b8b779e0e7d41390672115a30b7ceb37d9cc9468bf75f56daa37af8"
     }
   }
 }
