@@ -153,6 +153,17 @@
       "Yield": 38
     }
   },
+  "79e2b5fd81bb2bb03a26b567e20e2827cdc37474cb32a4de4e30ae873d6f8465": {
+    "key": "bestiary/cloister_burrower",
+    "frames": {
+      "Idle": 94,
+      "Move": 30,
+      "Attack": 74,
+      "Hit": 19,
+      "Victory": 76,
+      "Yield": 52
+    }
+  },
   "d9c0af3c90d9eacad78946392c88bc3af88ec4165af20206c3e775d9423cd63d": {
     "key": "bestiary/coffin_clicker",
     "frames": {
@@ -538,6 +549,28 @@
       "Yield": 44
     }
   },
+  "13e6045cb19232dc5a0559bee21a451c50e49165fde8fd91a3219c1ae25a9495": {
+    "key": "bestiary/vault_waxwing",
+    "frames": {
+      "Idle": 96,
+      "Move": 36,
+      "Attack": 80,
+      "Hit": 20,
+      "Victory": 74,
+      "Yield": 65
+    }
+  },
+  "d95d5c8fc2da5ed7cc1ee0a3ff1b9d8dec3836be7ed51390605164a2ef43a345": {
+    "key": "bestiary/vellum_spinner",
+    "frames": {
+      "Idle": 96,
+      "Move": 32,
+      "Attack": 72,
+      "Hit": 20,
+      "Victory": 78,
+      "Yield": 54
+    }
+  },
   "57b82d10671ab4e6d8c8507c87d9239690ee1b7ff4402ec3a62d9163cb0497bc": {
     "key": "bestiary/ventwing_rook",
     "frames": {
@@ -800,6 +833,17 @@
       "Hit": 14,
       "Victory": 48,
       "Yield": 38
+    }
+  },
+  "7359f8c7a86eae1b0a1ff4ef2cfe2ebc5803ce15b8926262a813310e56b88c6f": {
+    "key": "cast/gwena_moss",
+    "frames": {
+      "Idle": 116,
+      "Move": 37,
+      "Attack": 58,
+      "Hit": 21,
+      "Victory": 84,
+      "Yield": 63
     }
   },
   "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238": {
@@ -1154,6 +1198,17 @@
       "Yield": 46
     }
   },
+  "748ebc298507d487354fb92ac765a30e375a6a3120ea0d6f044fb444c95c90b9": {
+    "key": "cast/pal_aster",
+    "frames": {
+      "Idle": 116,
+      "Move": 40,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 79,
+      "Yield": 61
+    }
+  },
   "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4": {
     "key": "cast/perrin_lark",
     "frames": {
@@ -1196,6 +1251,17 @@
       "Hit": 20,
       "Victory": 78,
       "Yield": 58
+    }
+  },
+  "89de10f52495d8b41a9d7c098b1854d89c8c3d218e690fe729777e16e308aa64": {
+    "key": "cast/sel_ard",
+    "frames": {
+      "Idle": 96,
+      "Move": 36,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 54
     }
   },
   "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8": {

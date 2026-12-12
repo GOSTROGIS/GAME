@@ -38,6 +38,12 @@ Against the [Organ Pipe Viper](https://gostrogis.github.io/GAME/fight/?player=iv
 
 [Compare the six Abbey attacks](yard-abbey.jpg) at impact. For Chapel Echo the image shows the second ripple. The [motion studies](../tools/gallery/march-sculpt/README.md) include both.
 
+[Try Gwena Moss against the Cloister Burrower](https://gostrogis.github.io/GAME/fight/?player=gwena_moss&opponent=cloister_burrower). The green tile hinges upward as the forepaws scrape at the floor. Start moving across the lane while the tile is upright. The badger lands on frame 38.
+
+[Play as the Vellum Spinner against the Vault Waxwing](https://gostrogis.github.io/GAME/fight/?player=vellum_spinner&opponent=vault_waxwing). The thread reaches full extension 15 frames before the bird completes a dive from the same start. [Compare all six impact frames](yard-cloister.jpg).
+
+[See the same six fighters attacking from the player side](yard-cloister-players.jpg). Each panel shows the health bars immediately after contact.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Gwena Moss | factionless | moss.py | Head and Implement |
+| Pal Aster | factionless | aster.py | Head and Implement |
+| Sel Ard | factionless | ard.py | Head and Stack |
+| Vault Waxwing | enemy | waxwing.py | Head and Wing.1 |
+| Vellum Spinner | enemy | spinner.py | Head and Book |
+| Cloister Burrower | enemy | burrower.py | Head and Tile |
 | Dell Oriel | factionless | oriel.py | Head and Implement |
 | Runa Folden | factionless | folden.py | Head and Tray |
 | Ivo Nesset | factionless | nesset.py | Head and Implement |
@@ -164,6 +170,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Gwena Moss](../../../docs/animation/gwena-moss.gif) | The willow basket rises as Gwena sweeps a bunch of lavender through the lane at 30. |
+| [Pal Aster](../../../docs/animation/pal-aster.gif) | He braces the board and drives the free palm forward at 32. |
+| [Sel Ard](../../../docs/animation/sel-ard.gif) | Both hands tip seven slates. The first ring arrives at 34. The two echoes at 37 and 40 do no additional damage. |
+| [Vault Waxwing](../../../docs/animation/vault-waxwing.gif) | Watch the ten hanging seals turn under the wings. Both feet reach forward as the beak lands at 48. |
+| [Vellum Spinner](../../../docs/animation/vellum-spinner.gif) | The thread lifts at both ends at 20. The center snaps forward at 33. |
+| [Cloister Burrower](../../../docs/animation/cloister-burrower.gif) | The green tile lifts at 17. The forepaws scrape twice and the badger lands through loose grout on frame 38. |
 | [Dell Oriel](../../../docs/animation/dell-oriel.gif) | Both palms hold the press as it rises to the shoulder and drives forward at 32. |
 | [Runa Folden](../../../docs/animation/runa-folden.gif) | Wax flies over the tray rim. Follow the first drop to the target at 39. The taper lights in Victory. |
 | [Ivo Nesset](../../../docs/animation/ivo-nesset.gif) | Ivo taps the short pipe and the expanding resonance crosses the target at 37. |
@@ -314,11 +326,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

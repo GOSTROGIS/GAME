@@ -634,5 +634,41 @@
     "panel": 3,
     "sha256": "3f26f7d1787287419e32cdee4809dd4f299b56de62bb2a8c9b4483eb33f152a9",
     "sourceSha256": "f5192e2604d60085a70efb19611ba4da4791bf59d75136dbc4410698c0267aea"
+  },
+  "gwena_moss": {
+    "folio": 22,
+    "panel": 2,
+    "sha256": "01d14cbbb696642c191a32c0398456229835be119285d844d4e4f45a1a92a548",
+    "sourceSha256": "f5192e2604d60085a70efb19611ba4da4791bf59d75136dbc4410698c0267aea"
+  },
+  "pal_aster": {
+    "folio": 23,
+    "panel": 1,
+    "sha256": "44634ea626ed864bd9393600726079b483e13f4ee304a35528639391150c5fc8",
+    "sourceSha256": "ba3d112757fa977bb34fedf912bb859ac0fc1199fed04e603aa912978ea34fd2"
+  },
+  "sel_ard": {
+    "folio": 23,
+    "panel": 2,
+    "sha256": "09eb8acc1906b5113e00f85ffe6385c8d2a4502054bed11b2d83ca3718c7bdcc",
+    "sourceSha256": "ba3d112757fa977bb34fedf912bb859ac0fc1199fed04e603aa912978ea34fd2"
+  },
+  "vault_waxwing": {
+    "folio": 22,
+    "panel": 4,
+    "sha256": "65f77dea11faaac7a33d2b5f42323e9767bffab4532cb6476986afc48a8dfbff",
+    "sourceSha256": "f5192e2604d60085a70efb19611ba4da4791bf59d75136dbc4410698c0267aea"
+  },
+  "vellum_spinner": {
+    "folio": 23,
+    "panel": 3,
+    "sha256": "6a407377e41bfa0645221fabff708cacd17ddbe0747477a887277d267e83bf29",
+    "sourceSha256": "ba3d112757fa977bb34fedf912bb859ac0fc1199fed04e603aa912978ea34fd2"
+  },
+  "cloister_burrower": {
+    "folio": 23,
+    "panel": 4,
+    "sha256": "5ad2c522096923c69e270ba36d8c7a6e39e1233d5a9edf7abae74563c43e70b9",
+    "sourceSha256": "ba3d112757fa977bb34fedf912bb859ac0fc1199fed04e603aa912978ea34fd2"
   }
 }

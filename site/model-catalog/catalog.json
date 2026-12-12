@@ -1,5 +1,5 @@
 {
-  "revision": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
+  "revision": "fa27648205579ec3cf0f7ca2c5023e7e9a6ae41a",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5565,6 +5565,72 @@
       "studio": {
         "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
         "timestamp": 1797098605
+      }
+    },
+    "cast/gwena_moss": {
+      "model": "work/actor-drafts/cast/gwena_moss/gwena-moss.glb",
+      "bytes": 18012728,
+      "sha256": "7359f8c7a86eae1b0a1ff4ef2cfe2ebc5803ce15b8926262a813310e56b88c6f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "fa27648205579ec3cf0f7ca2c5023e7e9a6ae41a",
+        "timestamp": 1797100087
+      }
+    },
+    "cast/pal_aster": {
+      "model": "work/actor-drafts/cast/pal_aster/pal-aster.glb",
+      "bytes": 7404684,
+      "sha256": "748ebc298507d487354fb92ac765a30e375a6a3120ea0d6f044fb444c95c90b9",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "fa27648205579ec3cf0f7ca2c5023e7e9a6ae41a",
+        "timestamp": 1797100087
+      }
+    },
+    "cast/sel_ard": {
+      "model": "work/actor-drafts/cast/sel_ard/sel-ard.glb",
+      "bytes": 9927828,
+      "sha256": "89de10f52495d8b41a9d7c098b1854d89c8c3d218e690fe729777e16e308aa64",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "fa27648205579ec3cf0f7ca2c5023e7e9a6ae41a",
+        "timestamp": 1797100087
+      }
+    },
+    "bestiary/vault_waxwing": {
+      "model": "work/actor-drafts/bestiary/vault_waxwing/vault-waxwing.glb",
+      "bytes": 5934728,
+      "sha256": "13e6045cb19232dc5a0559bee21a451c50e49165fde8fd91a3219c1ae25a9495",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "fa27648205579ec3cf0f7ca2c5023e7e9a6ae41a",
+        "timestamp": 1797100087
+      }
+    },
+    "bestiary/vellum_spinner": {
+      "model": "work/actor-drafts/bestiary/vellum_spinner/vellum-spinner.glb",
+      "bytes": 7183736,
+      "sha256": "d95d5c8fc2da5ed7cc1ee0a3ff1b9d8dec3836be7ed51390605164a2ef43a345",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "fa27648205579ec3cf0f7ca2c5023e7e9a6ae41a",
+        "timestamp": 1797100087
+      }
+    },
+    "bestiary/cloister_burrower": {
+      "model": "work/actor-drafts/bestiary/cloister_burrower/cloister-burrower.glb",
+      "bytes": 14214912,
+      "sha256": "79e2b5fd81bb2bb03a26b567e20e2827cdc37474cb32a4de4e30ae873d6f8465",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "fa27648205579ec3cf0f7ca2c5023e7e9a6ae41a",
+        "timestamp": 1797100087
       }
     }
   }

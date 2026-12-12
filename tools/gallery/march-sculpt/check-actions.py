@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "pal_aster": (116, 40, 60, 18, 79, 61),
+    "vellum_spinner": (96, 32, 72, 20, 78, 54),
+    "gwena_moss": (116, 37, 58, 21, 84, 63),
+    "sel_ard": (96, 36, 60, 18, 72, 54),
+    "vault_waxwing": (96, 36, 80, 20, 74, 65),
+    "cloister_burrower": (94, 30, 74, 19, 76, 52),
     "runa_folden": (106, 40, 66, 20, 78, 58),
     "dell_oriel": (106, 34, 62, 20, 82, 66),
     "margin_nibbler": (86, 28, 66, 17, 68, 49),
@@ -144,6 +150,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "pal_aster",
+    "vellum_spinner",
+    "gwena_moss",
+    "sel_ard",
+    "cloister_burrower",
     "runa_folden",
     "dell_oriel",
     "margin_nibbler",
@@ -249,6 +260,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "vault_waxwing",
     "flue_siphon",
     "drownlight_drifter",
     "bog_lantern_fly",
@@ -272,6 +284,9 @@ else:
 
 
 grips = {
+    "pal_aster": [("Hand.-1", "Implement")],
+    "gwena_moss": [("Hand.-1", "Implement"), ("Hand.1", "Basket")],
+    "sel_ard": [("Hand.1", "Stack"), ("Hand.-1", "Stack")],
     "ivo_nesset": [("Hand.1", "Implement")],
     "runa_folden": [("Hand.1", "Tray"), ("Hand.-1", "Tray")],
     "dell_oriel": [("Hand." + s, "Implement") for s in ("-1", "1")],
@@ -451,12 +466,40 @@ def sample(frame):
             and (26 <= frame <= 41 or 46 <= frame <= 56)
         ):
             assert low > 0.001, (name, frame, low)
+        elif actor == "cloister_burrower" and name == "Attack" and 32 <= frame < 38:
+            assert low > 0.001
         elif actor == "ventwing_rook" and name == "Attack" and 19 <= frame <= 53:
             assert low > 0.001
         elif actor == "glaze_needle" and (
             name == "Move" or name == "Attack" and 8 <= frame <= 50
         ):
             assert low > 0.001
+        elif actor == "vault_waxwing":
+            assert low > 0.096
+            if name == "Attack" and frame == 48:
+                x, y, z = coords.reshape(-1, 3).T
+                f = x * np.sin(1.035) - y * np.cos(1.035)
+                r = x * np.cos(1.035) + y * np.sin(1.035)
+                toes = np.array(
+                    [
+                        v.index
+                        for v in body.data.vertices
+                        if any(
+                            "Foot." in body.vertex_groups[g.group].name
+                            for g in v.groups
+                        )
+                    ]
+                )
+                print(
+                    "Contacts",
+                    frame,
+                    low,
+                    f.max(),
+                    f[toes].max(),
+                    z[toes].min(),
+                    r[toes][f[toes].argmax()],
+                )
+                assert abs(f[toes].max() - 1.54521) < 0.001
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -480,6 +523,30 @@ for name, count in timings.items():
     frames = [sample(i) for i in range(count + 1)]
     assert all(isfinite(x) for f in frames for row in f.values() for x in row), name
     first, last = frames[0], frames[-1]
+    if actor == "vellum_spinner":
+
+        def stations(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            # Tarsus local Y points to nib. Planted quills should not skate.
+            tarsi = stations(f"Leg.2.{s}.Tarsus")
+            feet = (
+                tarsi[:, :3, 3]
+                + np.linalg.norm([0.423, 0.21, 0.93054]) * tarsi[:, :3, 1]
+            )
+            if name == "Move":
+                assert feet[:, 2].max() > 0.155
+                assert np.sum(feet[:, 2] < 0.001) >= 16
+            elif name != "Yield":
+                assert np.max(np.abs(feet - feet[0])) < 0.0001
+        if name == "Attack":
+            cord = stations("Snare.8")
+            assert abs(cord[33, 0, 3]) < 0.0001 and abs(cord[33, 1, 3] + 2.321) < 0.0001
+            assert np.linalg.norm(cord[18, :3, 0]) > 1
+            assert np.linalg.norm(cord[53, :3, 0]) < 0.1
+            assert stations("Snare.0")[20, 2, 3] > 0.68
+            assert stations("Snare.16")[20, 2, 3] > 0.68
     if actor == "ash_ladle_golem":
 
         def matrices(n):
@@ -1544,3 +1611,64 @@ for name, count in timings.items():
             >= 1
         )
         assert fin[15][0] < fin[0][0] - 0.03 and fin[38][0] > 0.125 and fin[38][1] > 1.2
+    if actor == "cloister_burrower" and name == "Attack":
+
+        def trace(j):
+            return np.array([f[j] for f in frames]).reshape(-1, 4, 4)
+
+        tile = trace("Tile")
+        assert distance(frames[17]["Tile"], frames[0]["Tile"]) > 0.6
+        assert abs(trace("Root")[38, 1, 3] + 0.618) < 0.001
+        chips = trace("Grout.6")
+        assert np.linalg.norm(chips[0, :3, 0]) < 0.001 and chips[38, 1, 3] < -1.5
+        assert np.linalg.norm(chips[-1, :3, 0]) < 0.001
+    if actor == "vault_waxwing" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        root = track("Root")
+        assert root[:40, 2, 3].max() > 1.63 and root[48, 2, 3] < 0.721
+        for side in [-1, 1]:
+            foot = track("Foot.%d" % side)
+            wing = track("Wing.%d" % side)
+            depth = foot[:, 0, 3] * np.sin(1.035) - foot[:, 1, 3] * np.cos(1.035)
+            print(side, depth.argmax(), depth.max(), foot[48, 2, 3])
+            assert (
+                depth.argmax() == 48
+                and abs(depth[48] - 1.38551) < 0.001
+                and 0.314 < foot[48, 2, 3] < 0.332
+            )
+            for i in range(5):
+                cord = track("Cord.%d.%d" % (side, i))
+                carrier = wing if i < 3 else track("Fan.%d" % side)
+                hinge = np.linalg.inv(carrier) @ cord
+                assert np.abs(hinge[:, :3, 3] - hinge[0, :3, 3]).max() < 1e-4
+                assert np.abs(hinge[:, :3, :3] - hinge[0, :3, :3]).max() > 0.12
+    if actor == "sel_ard" and name == "Attack":
+        for i in range(3):
+            rings = np.array([f[f"Chime.{i}"] for f in frames]).reshape(-1, 4, 4)
+            assert np.max(abs(rings[34 + 3 * i, :3, 3] - [0, -1.73, 1.1])) < 0.002
+            visible = np.linalg.norm(rings[:, :3, 0], axis=1)
+            assert visible[34 + 3 * i] > 0.95 and visible[-1] < 0.001
+        assert all(f"Fleck.{i}" in moving for i in range(8))
+    if actor == "pal_aster":
+        if name != "Move":
+            assert all(
+                distance(f["Foot.-1"], first["Foot.-1"]) < 0.0001 for f in frames
+            )
+        if name == "Attack":
+
+            def point(bone, xyz):
+                mat = np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+                return (mat @ np.linalg.inv(mat[0]) @ [*xyz, 1])[:, :3]
+
+            heel = point("Implement", (-0.608, -0.141, 0.005))
+            assert np.abs(heel - heel[0]).max() < 0.005
+            contact = point("Hand.1", (0.263, -0.192, 1.137))
+            print("Pal contact", contact[32])
+            assert (
+                abs(contact[32, 0]) < 0.061
+                and contact[32, 1] < -1.074
+                and 1.15 < contact[32, 2] < 1.38
+            )

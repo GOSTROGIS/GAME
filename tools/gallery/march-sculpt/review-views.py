@@ -46,6 +46,8 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "pal_aster": 1.89,
+        "gwena_moss": 1.896,
         "odo_spur": 1.85,
         "inder_clay": 1.915,
         "anis_bask": 1.89,
@@ -407,6 +409,47 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = (
             p
             + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
+            * 3
+        )
+    if path.name == "vellum_spinner":
+        a, z = {
+            "front": (0.688, 0.318),
+            "side": (1.57, 0.37),
+            "rear": (3.38, 0.35),
+            "combat": (-0.68, 0.25),
+        }[name]
+        p = Vector((0, 0, 0.688))
+        c.data.ortho_scale = 3.16
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "vault_waxwing":
+        a = {"front": 0, "side": 2.266, "rear": 3.836, "combat": 1.163}[name]
+        c.data.ortho_scale = 1.995
+        p = Vector((-0.157, 0.077, 0.758))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
+            * 3
+        )
+    if path.name == "sel_ard":
+        p = Vector((0, -0.04, 0.905))
+        c.data.ortho_scale = 2.0091
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.09 if name != "combat" else 0.33))
+            * 3
+        )
+    if path.name == "cloister_burrower":
+        a = {"front": 0.735, "side": 1.57, "rear": 3.31, "combat": -0.85}[name]
+        p = Vector((0, -0.065, 0.516))
+        c.data.ortho_scale = {
+            "front": 2.23,
+            "side": 2.46,
+            "rear": 1.67,
+            "combat": 2.27,
+        }[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.246 if name != "combat" else 0.39))
             * 3
         )
     if path.name == "margin_nibbler":

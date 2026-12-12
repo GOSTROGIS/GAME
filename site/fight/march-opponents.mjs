@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  gwena_moss: [30, 1.93, 0, 2.16, 'She lifts the basket to her left. Back away from the lavender sweep.', .82],
+  pal_aster: [32, 1.76, 0, 2.29, 'He braces the board. Step aside as his free hand leaves his hip.', .52],
+  sel_ard: [34, 2.51, 0, 2.17, 'The stack tips back. Step out of the ringing slates.', .68],
+  vault_waxwing: [48, 2.9, 59.30, 1.61, 'The seals knock together. Clear the space beneath its wings.', .64],
+  vellum_spinner: [33, 2.74, 0, 1.42, 'The ink flickers. Cross the thread before it tightens.', .47],
+  cloister_burrower: [38, 2.39, 0, 1.13, 'A green tile rises. Step clear of the broken grout.', .64],
   dell_oriel: [32, 1.71, 0, 2.28, 'The press rises over one shoulder. Keep clear of its broad edge.', .71],
   runa_folden: [39, 2.52, 0, 2.07, 'She crouches behind the wicker tray. Step out of the wax spray.', .78],
   ivo_nesset: [37, 2.16, 0, 2.24, 'He taps the short pipe. Move aside as the brass rings unfold.', .67],
