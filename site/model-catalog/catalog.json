@@ -1,5 +1,5 @@
 {
-  "revision": "4b35a789927554a243503d8a5fdd8f59192901c8",
+  "revision": "267982ecc82ec9385c8dca2fb775634fd91ced2e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4425,13 +4425,13 @@
     },
     "bestiary/cinder_snout": {
       "model": "work/actor-drafts/bestiary/cinder_snout/cinder-snout.glb",
-      "bytes": 6057364,
-      "sha256": "55bfcc4da3831e32f7556d90fcc07d05d4834602268b4c4bd02d8dce5128e423",
+      "bytes": 6239860,
+      "sha256": "a643f6f405af5a35d888ff5a3fd112d7b3b007466d3c308f56fa84d3fc64a07d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "0c7887bf4b5edf0690973d0071282a4d894769b7",
-        "timestamp": 1797082542
+        "commit": "267982ecc82ec9385c8dca2fb775634fd91ced2e",
+        "timestamp": 1797087184
       }
     },
     "bestiary/shutter_gnawer": {
@@ -4469,13 +4469,13 @@
     },
     "bestiary/hearth_draft": {
       "model": "work/actor-drafts/bestiary/hearth_draft/hearth-draft.glb",
-      "bytes": 6176296,
-      "sha256": "5054dc0902b0e87de2e67266d2b7c490117fb8ccb0beded033cda822cadb53ca",
+      "bytes": 6421876,
+      "sha256": "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "bba1fbc7ffb7edf7def952c7193ff9d78aa15f5a",
-        "timestamp": 1797082096
+        "commit": "7d3beca76239ca8df69ce2c002ade49a12804dbb",
+        "timestamp": 1797087167
       }
     },
     "bestiary/bread_mite_swarm": {

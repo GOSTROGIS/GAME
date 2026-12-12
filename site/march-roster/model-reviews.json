@@ -1,16 +1,16 @@
 {
   "bestiary/cinder_snout": {
-    "sha256": "55bfcc4da3831e32f7556d90fcc07d05d4834602268b4c4bd02d8dce5128e423",
+    "sha256": "a643f6f405af5a35d888ff5a3fd112d7b3b007466d3c308f56fa84d3fc64a07d",
     "portraitSha256": "754e0cd1ecd0484ec57f56681296404f759ffd26e38a86cee89991ecc7d0b05b",
-    "silhouette": "Refit the four hooves to the diagonal charge. Two rooting dips and a short bound lead to the rush. Carved curved tusks, bristled brows and narrow ember eyes stay with the snout during both dips.",
-    "rear": "Reduced the central projection beneath the belly and separated the planted hind hooves. Horizontal paint banding remains under the rear guard hairs.",
+    "silhouette": "Repainted the bristled shoulders to wrap toward the diagonal charge. The tusks retain their fluted enamel. Both rooting dips and the short bound remain intact.",
+    "rear": "Bent the grain of the rear painting across the flanks under the guard hairs. The ember streak now runs over the ridge. Fur detail remains softer from the side.",
     "views": {
-      "study": "012593bd04d2a3afb959f283172ed8b385be64e028087ba894d42455ac56cd94",
-      "side": "ec0de29b8ce895a55521cca6d9573ff67660fa9ad368d86a44d2be2237846631",
-      "rear": "fb5bd9dbb0142346daa772c27cccf05b335b3d0ee4541a5f135c3e04dd74daa8",
-      "combat": "cce45e92179a5afa69c589c69ad0b6dbd2f09b439c4c0cb93f445778b4073dea"
+      "study": "dfd791ee629e71a47cd95c50dac5300992afd381754ff5e7e9003f7802a27de2",
+      "side": "61bbc175d31b78922768f730548df634f251473684ed955495b6807663295fda",
+      "rear": "53ad0e693f5db7d3b26d523b6b3fc0346dcd0ea0bfa67845a4ff0049bd33da40",
+      "combat": "f6d1e441468054ba96b0032502f35c8bdf0e8a2e9665f19979027c04319e2f15"
     },
-    "sheetSha256": "dfd310948873372afba3ecf5df5a07c59c859d78f8441c3f6afcc1ea8469b0ac"
+    "sheetSha256": "8ea5ace16a2fdf8bd3a42553a4165eda015deffa83e2c0d98bb197ce797c486e"
   },
   "cast/bodil_knell": {
     "sha256": "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93",
@@ -65,17 +65,17 @@
     "sheetSha256": "236f4f4b7af8b44c55534a1713b2833b37efe045b3feb28ec403e00ffb24b2fc"
   },
   "bestiary/hearth_draft": {
-    "sha256": "5054dc0902b0e87de2e67266d2b7c490117fb8ccb0beded033cda822cadb53ca",
+    "sha256": "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e",
     "portraitSha256": "23851e11b3f0c8288be8ff4ab38c290bc57b987035bff36c2871745f042e097f",
-    "silhouette": "Eight trailing tendrils, a weighted ember face and a suspended grate separate in the side view. Sixteen groups of loose ash draw inward before the gust. Reviewed the swinging grate through release and recovery.",
-    "rear": "Trailing strands break the back outline. Horizontal paint bands are still visible on the inner volume. The grate remains fixed to the finger ring.",
+    "silhouette": "Ash coils trail the angular hood as the head leads the gust. Reverse paint now curves over the side of the shoulder, with the face and suspended grate still in their original colors.",
+    "rear": "Reprojected the folds from the rear painting around the hood and tapering smoke body. The broad horizontal streaks have cleared. Wisps preserve gaps around the warm grate.",
     "views": {
-      "study": "cb113afa20cd95238b655e12cda9a31f71758e67481bf46404df547904076a39",
-      "side": "9f873d6cc90df2a8330d42d1f7de72418206955f29dc2037b19117a86f4583f4",
-      "rear": "edd6a6a8c9a662075bcd4027f085ea7d3ff03cd3853d9db90fb530b8fe31d3c9",
-      "combat": "4381fed30927acb23f043b2ac2173a910270b5632927ea4de2e337658bb8842e"
+      "study": "8f7fafab1228019a98e211d4afc88034c15971c2a8a2b00f6f456f3d6fbbb117",
+      "side": "333c9e2ef2950ad612b25baf4ed218ce5668f070252f762ed5b4586f68e51a45",
+      "rear": "c48d2259786852d156d8a58524a0c6702e9f7dd10af6f4dcadc12e434d26e936",
+      "combat": "07949cad89692950a04bc018da9877d0ccce2411597d42c1bc252a3918e52a45"
     },
-    "sheetSha256": "08bdba6ea6b7d3713fb708151e9264f69ba8500b9ad6a0f700d683b25a32e252"
+    "sheetSha256": "87bccb821f6e7b9a31f5426742609c9450f79aff19c885a3089c342d1744b8ff"
   },
   "bestiary/tallow_flutter": {
     "sha256": "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9",

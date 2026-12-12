@@ -11,6 +11,9 @@ from stride import plant
 body = bpy.data.objects["geometry_0"]
 rig = body.find_armature()
 assert len(body.data.vertices) == 59420
+from reverse_paint import repaint
+
+repaint(body, "cinder_snout")
 forward = V((0.68, -0.7332, 0)).normalized()
 across = Z.cross(forward)
 feet = {

@@ -129,6 +129,8 @@ Open the separate `afterward-studio/harl_tench/model.glb` with the studio editor
 
 ## Hearth Draft
 
+Both hearth.py and cinder.py call reverse_paint.py to resample their rear paintings in bind space. Preserve the original UV charts and keep the restored march-back-paintings folder next to each blend. Recheck the hood and the crest from behind before export.
+
 [Watch the ash gust](../../../docs/animation/hearth-draft.gif). Sixteen groups of ash spiral up from below the face. The head dips as the gust fans out, followed by the suspended grate. The ash travels independently of the smoke body and carries no damage volume. Check the turn around frames 19–28 in the 52-frame attack.
 
 ## Bodil Knell

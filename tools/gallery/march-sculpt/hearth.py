@@ -11,6 +11,9 @@ from portrait import portrait, material, finish
 o = bpy.data.objects["geometry_0"]
 rig = o.find_armature()
 assert len(o.data.vertices) == 28390
+from reverse_paint import repaint
+
+repaint(o, "hearth_draft")
 bpy.context.view_layer.objects.active = rig
 rig.select_set(True)
 bpy.ops.object.mode_set(mode="EDIT")
