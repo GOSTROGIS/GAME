@@ -1,0 +1,14 @@
+{
+  "actor": "flue_siphon",
+  "group": "enemies",
+  "modelSha256": "a45cca12e551666b483308cbb0bbd84c5a31fbc94d3b9a08bd6350f569ac31a5",
+  "portraitSha256": "64817f98e5b13deafbf5065a548a4c9e45a785d4cf98d82edd2cfe49124d2030",
+  "views": {
+    "front": "48e25a4632779390747e572eb04e2ce3b115717b9359a02e69309346920e246b",
+    "side": "f21748a7d09ce29c63f437e7826f77e74f3447698fe565b6f26c8b3d22758058",
+    "rear": "a7c24da64c4f2cd609b02f77a6f592f996ce0c58739c796fb6693c52a7e05407",
+    "combat": "20970afa8228099a3bbff9b9f576d2fc87c0cb201b69df6e6d2e0fc7a5955d79"
+  },
+  "reviewSha256": "d47f09bd8fe0afc57d850e656cc0bdfc69a8e5d493f70d5898c00c46f030ee45",
+  "webglSha256": "5b047ff11931d3e6179c3af3a9b706ecc224f58a2bcf95b16aa582aa5cba7ccc"
+}
