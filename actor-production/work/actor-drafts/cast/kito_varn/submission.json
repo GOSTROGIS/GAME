@@ -1,0 +1,14 @@
+{
+  "actor": "kito_varn",
+  "group": "people",
+  "modelSha256": "b36c5946662048e58cf3e9533126d823f1ba270576201d2e452a01b7d0b974c4",
+  "portraitSha256": "9aa17c5d7e292aa9ea03bd6ed49daae3bad22cdc1fb681f54ebcbbae7f80752a",
+  "views": {
+    "front": "744cc90b86a581d9fa44cccc511e8b0d6b63b020ecf6ebd2159c0046b6cf0c50",
+    "side": "d29edbdda668cf68f766c620fa2c1422a4c84b06138f3c5687177cfb856f290a",
+    "rear": "635a98bcc5e386fedf43f463086a8232ce2a5941eafae8f369fc78bcf7f014f6",
+    "combat": "2981912a647d326a14bf0534629eb240a08b397365ace32b8a04c1c24ee1233c"
+  },
+  "reviewSha256": "c7bf01e252c6022ce2441abfb44630e8bfa783db9dbb7883a7a3c213c6d1d320",
+  "webglSha256": "7abe0e5afe039069121017b989b1f84ec920617d8ac645fa687da9723df180ca"
+}
