@@ -1,0 +1,14 @@
+{
+  "actor": "rik_vial",
+  "group": "people",
+  "modelSha256": "95475b80985503151581054a655aab9845107046013938065737db92ed8bc387",
+  "portraitSha256": "c9bd7bf5c9e15d669ac53a9278fa3c74ef81f846a53cce0d631cf1421e6a8e29",
+  "views": {
+    "front": "3e5fcf24de4bdfcd90736e7f3c3a00161f45201fedabc1e317e7d4eb681dac69",
+    "side": "3ddb724513ca83aa06f9ceb85ced3e67b7cf2b7a786d02d51736b11f9f9bc8c9",
+    "rear": "996b0d6bf8ffb662f2924cdcf3c29340cce55cd46f999e7143dc971e2e208e4d",
+    "combat": "d1916559e21d56b665d70b3240e39048a2cc1efd0e0b3725d3ec39385ee872b5"
+  },
+  "reviewSha256": "73fd9c42a5604774bf2dd1d5b8fb65ad4034accb0bd42cd127ce6ec71efe2f9c",
+  "webglSha256": "8efce3d58fabb519a35d8f1ba95a4979e6d8c0072c4308894d9e6a4831c5e16c"
+}

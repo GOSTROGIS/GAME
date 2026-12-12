@@ -39409,6 +39409,42 @@
     "work/actor-drafts/cast/esme_clast/individual-design-views/combat.webp": {
       "bytes": 68688,
       "sha256": "0705e63bf604184a064434a551daa945ae910c5b19bc799cc0dd8800effc53c5"
+    },
+    "work/actor-drafts/cast/rik_vial/rik-vial.glb": {
+      "bytes": 8227828,
+      "sha256": "95475b80985503151581054a655aab9845107046013938065737db92ed8bc387"
+    },
+    "work/actor-drafts/cast/rik_vial/individual-design-views/concept.webp": {
+      "bytes": 160248,
+      "sha256": "c9bd7bf5c9e15d669ac53a9278fa3c74ef81f846a53cce0d631cf1421e6a8e29"
+    },
+    "work/actor-drafts/cast/rik_vial/visual-release.json": {
+      "bytes": 365,
+      "sha256": "3f33760dbf527b865d84d1c6fd42ff71e302ed16f86ef9bb6b59ca8007ca006b"
+    },
+    "work/actor-drafts/cast/rik_vial/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "a6205e46d06043362fd9ab03518ad8097b34f243ba7bebdebe3c9f20db453d4e"
+    },
+    "work/actor-drafts/cast/rik_vial/submission.json": {
+      "bytes": 731,
+      "sha256": "07d77f80ccfbe5da1e427a5050879ee05e9d77836890de3461f6354c45374e47"
+    },
+    "work/actor-drafts/cast/rik_vial/individual-design-views/front.webp": {
+      "bytes": 99278,
+      "sha256": "3e5fcf24de4bdfcd90736e7f3c3a00161f45201fedabc1e317e7d4eb681dac69"
+    },
+    "work/actor-drafts/cast/rik_vial/individual-design-views/side.webp": {
+      "bytes": 64782,
+      "sha256": "3ddb724513ca83aa06f9ceb85ced3e67b7cf2b7a786d02d51736b11f9f9bc8c9"
+    },
+    "work/actor-drafts/cast/rik_vial/individual-design-views/rear.webp": {
+      "bytes": 99832,
+      "sha256": "996b0d6bf8ffb662f2924cdcf3c29340cce55cd46f999e7143dc971e2e208e4d"
+    },
+    "work/actor-drafts/cast/rik_vial/individual-design-views/combat.webp": {
+      "bytes": 75336,
+      "sha256": "d1916559e21d56b665d70b3240e39048a2cc1efd0e0b3725d3ec39385ee872b5"
     }
   }
 }
