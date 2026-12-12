@@ -1,3 +1,4 @@
+import { applyBeastVariant, beastRegions, beastTiers } from './fight/beast-variants.mjs';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
@@ -22,9 +23,9 @@ export async function showModel(stage, asset, signal) {
       for (const v of Object.values(m)) if (v?.isTexture) textures.add(v);
     }
   });
-  let renderer,controls,observer,reflections,stopPlayback;
+  let renderer,controls,observer,reflections,stopPlayback,clearVariants;
   const dispose=()=>{
-    stopPlayback?.(); observer?.disconnect(); controls?.dispose();
+    stopPlayback?.(); clearVariants?.(); observer?.disconnect(); controls?.dispose();
     for(const t of textures){t.dispose();t.source?.data?.close?.();}
     for(const m of materials)m.dispose();
     for(const g of geometries)g.dispose();
@@ -111,6 +112,7 @@ export async function showModel(stage, asset, signal) {
       frameBounds(box);
       resize();
     });
+    if(asset.beast)clearVariants=addVariants(stage,model,draw);
     return action=>{
       if(action==='reset'){controls.reset();return;}
       const pos=camera.position.clone().sub(center);
@@ -207,6 +209,54 @@ function addPlayback(stage, model, clips, draw, fit) {
     pause();
     mixer.stopAllAction();
     mixer.uncacheRoot(model);
+    row.remove();
+  };
+}
+
+// The base GLB remains downloadable. The preview and fight share the same
+// material overrides and URL values, including when switching during a clip.
+function addVariants(stage,model,draw) {
+  const row=document.createElement('div');
+  row.className='model-variants';
+  const yard=stage.closest('dialog')?.querySelector('[data-yard-link]:not([hidden])');
+  const initial=yard?.href;
+  function choice(title,entries) {
+    const label=document.createElement('label');
+    const control=document.createElement('select');
+    for(const {id,label} of entries)control.add(new Option(label,String(id)));
+    label.append(title,control);
+    row.append(label);
+    return control;
+  }
+  const region=choice('Region',beastRegions);
+  const tier=choice('Tier',beastTiers);
+  region.value='original';
+  tier.value='1';
+  function update() {
+    applyBeastVariant(model,region.value,Number(tier.value));
+    if(initial){
+      const url=new URL(initial);
+      if(region.value!=='original')url.searchParams.set('region',region.value);
+      if(tier.value!=='1')url.searchParams.set('tier',tier.value);
+      yard.href=url.href;
+    }
+    draw();
+  }
+  region.addEventListener('change',update);
+  tier.addEventListener('change',update);
+  const reset=document.createElement('button');
+  reset.type='button';
+  reset.textContent='Original';
+  reset.setAttribute('aria-label','Restore original appearance');
+  reset.addEventListener('click',()=>{
+    region.value='original';
+    tier.value='1';
+    update();
+  });
+  row.append(reset);
+  (stage.parentElement.querySelector('.model-playback')||stage).after(row);
+  return ()=>{
+    applyBeastVariant(model);
     row.remove();
   };
 }

@@ -18,7 +18,7 @@
   align-items:center;
   gap:.55rem;
 }
-.model-playback select {
+.model-playback select,.model-variants select {
   max-width:14rem;
   color:inherit;
   background:#1e2528;
@@ -33,4 +33,24 @@
   .model-playback {grid-template-columns:1fr auto}
   .model-playback select {min-width:0;width:100%}
   #model-dialog:has(.model-playback) .model-stage {height:42dvh}
+}
+.model-variants {
+  display:grid;
+  grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) auto;
+  align-items:end;
+  gap:.75rem;
+  margin-top:.6rem;
+}
+.model-variants label {display:grid;gap:.15rem;color:#e6cf9c;font-size:.9rem}
+.model-variants select {max-width:none;min-width:0;width:100%;color:#e8e5dc;font-size:1rem}
+#model-dialog:has(.model-variants) .model-stage {height:min(49dvh,510px)}
+#model-dialog:has(.model-playback):has(.model-variants) .model-stage {height:min(45dvh,480px)}
+.model-controls [data-yard-link] {color:#f4d18e}
+@media(max-width:640px){
+  .model-variants {gap:.38rem;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+  .model-variants button {grid-column:1/-1}
+  #model-dialog:has(.model-playback):has(.model-variants) .model-stage {height:36dvh}
+  .model-controls {justify-content:space-between;gap:.45rem}
+  #model-dialog .model-controls button {padding:.45rem .52rem}
+  .model-controls [data-yard-link] {margin-left:0}
 }

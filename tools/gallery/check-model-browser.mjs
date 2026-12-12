@@ -76,9 +76,26 @@ try{
   const paused=await slider.inputValue();
   await dialog.getByRole('button',{name:'Rotate left'}).click();
   assert.equal(await slider.inputValue(),paused);
+  const region=dialog.getByRole('combobox',{name:'Region'});
+  const tier=dialog.getByRole('combobox',{name:'Tier'});
+  const yard=dialog.getByRole('link',{name:'Fight in Sill Yard'});
+  const original=await canvas.screenshot();
+  await region.selectOption('Dunmire');
+  const marsh=await canvas.screenshot();
+  assert(!marsh.equals(original),'Dunmire skin must change the surface');
+  await tier.selectOption('4');
+  assert(!(await canvas.screenshot()).equals(marsh),'Tier markings must be visible');
+  const target=new URL(await yard.evaluate(el=>el.href));
+  assert.equal(target.searchParams.get('opponent'),'cairn_rack');
+  assert.equal(target.searchParams.get('region'),'Dunmire');
+  assert.equal(target.searchParams.get('tier'),'4');
+  assert.equal(await slider.inputValue(),paused);
+  await dialog.getByRole('button',{name:'Restore original appearance'}).click();
+  assert((await canvas.screenshot()).equals(original),'Reset must restore the undyed model and pose');
+  assert.equal(new URL(await yard.evaluate(el=>el.href)).search,'?opponent=cairn_rack');
   assert(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Animation controls overflow');
   await page.keyboard.press('Escape');
   await clips.waitFor({state:'detached'});
-  console.log(manifest.models+' cards, spoiler control, 10 Reed Coven members, search, thumbnail decode, verified GLB loading, WebGL rotation, Escape focus restoration, animation controls and 390px layout passed');
+  console.log(manifest.models+' cards, spoiler control, 10 Reed Coven members, search, thumbnail decode, verified GLB loading, WebGL rotation, Escape focus restoration, animation controls, region and tier overrides, courtyard links and 390px layout passed');
 }finally{await browser.close();}
 

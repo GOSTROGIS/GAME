@@ -1,3 +1,4 @@
+import { marchOpponents } from '../../site/fight/march-opponents.mjs';
 import {marchModelCaption,verifyMarchReviewImages} from './march-model-review.mjs';
 import {after,marchCast,marchPeople,marchEnemies,marchMutants,marchArt,marchPath,marchGroup,publishMarch} from './march-roster.mjs';
 import {processionCast,saintBeasts,saintIds,saintBeastLink} from './procession.mjs';
@@ -74,7 +75,19 @@ const profile = (name, subtitle, img, body, meta, pair) => `<div class="shell pr
 
 await mkdir(out,{recursive:true});
 await Promise.all(['site.css','site.js'].map(x=>copyFile(resolve(root,'site',x),resolve(out,x))));
-const fightLink = key => ['origins/bell_warden','bestiary/knucklelatch'].includes(key) ? '<p><a href="'+link('fight/')+'">Play the Sill Yard fight →</a></p>' : '';
+function yardPath(key) {
+  if(key==='origins/bell_warden'||key==='bestiary/knucklelatch')return link('fight/');
+  if(key==='cast/vesper_cant')return link('fight/?opponent=vesper-cant');
+  const id=key.split('/')[1];
+  if(marchOpponents[id]?.key===key)return link('fight/?opponent='+encodeURIComponent(id));
+  return '';
+}
+function fightLink(key) {
+  const path=yardPath(key);
+  if(!path)return '';
+  const label=key==='cast/vesper_cant'?'Challenge Vesper in the Sill Yard':'Play the Sill Yard fight';
+  return '<p><a href="'+e(path)+'">'+label+' →</a></p>';
+}
 const modelLink = key => fightLink(key)+'<p><a href="'+link('models/?entry='+encodeURIComponent(key))+'">Open 3D model study →</a></p>';
 const originCards=[];
 for(const item of ORIGINS){
@@ -99,10 +112,9 @@ for(const item of cast){
   const beast=saintBeasts.find(b=>b.keeper===item.id);
   const companion=beast?'<h2>Beast of the ward</h2><p>'+saintBeastLink(beast,link,e)+'</p>':'';
   const hasModel=!!modelCatalog.actors['cast/'+item.id];
-  const yard=item.id==='vesper_cant'?'<p><a href="'+link('fight/?opponent=vesper-cant')+'">Challenge Vesper in the Sill Yard →</a></p>':'';
   const marchBio=item.march?para(item.look.charAt(0).toUpperCase()+item.look.slice(1))+(item.factionId===after.id?'<p><a href="'+link('factions/the_afterward/')+'">Return to the washhouse →</a></p>':''):'';
   const hidden=wardConnections(item,cast,{link,e,para})+para(item.secret||item.secrets?.join(' '))+para(item.contradiction)+para(item.fear)+list(item.questArcs?.map(x=>x.title));
-  await file(path+'index.html',shell(item.name,profile(item.name,item.role||item.epithet||faction,img,open+marchBio+companion+yard+(hasModel?modelLink('cast/'+item.id):'')+detail('Character log',hidden),item.trustedId?'Character concept · The Last Infirmary':null,!hasModel?null:actorComparison('cast/'+item.id,item.name,img,item.march?'Field-guide illustration':item.emblem?'Saint concept painting':candidate?'Expansion concept study':'Character concept')),'Characters',item.role||item.epithet||''));
+  await file(path+'index.html',shell(item.name,profile(item.name,item.role||item.epithet||faction,img,open+marchBio+companion+(hasModel?modelLink('cast/'+item.id):'')+detail('Character log',hidden),item.trustedId?'Character concept · The Last Infirmary':null,!hasModel?null:actorComparison('cast/'+item.id,item.name,img,item.march?'Field-guide illustration':item.emblem?'Saint concept painting':candidate?'Expansion concept study':'Character concept')),'Characters',item.role||item.epithet||''));
 }
 const familyCards=[];
 const familyImages=new Map();
@@ -179,7 +191,7 @@ await file('factions/index.html',shell('Factions',`<section class="hero"><div cl
 await file('404.html',shell('Page not found',`<section class="section shell"><h1>Road lost</h1><p>The road no longer leads here. <a href="${base}">Return to the archive</a>.</p></section>`));
 await publishFight(root,out);
 const namedCastIds=new Set(CHARACTERS.map(item=>item.id));
-await publishModelCatalog({root,out,base,catalog:modelCatalog,comparisons,link,e,file,shell,entries:[
+await publishModelCatalog({root,out,base,yardPath,catalog:modelCatalog,comparisons,link,e,file,shell,entries:[
   ...ORIGINS.map(x=>({key:'origins/'+x.id,name:x.label,profile:'characters/origins/'+x.id+'/',spoiler:false})),
   ...cast.filter(x=>modelCatalog.actors['cast/'+x.id]).map(x=>({key:'cast/'+x.id,name:x.name,profile:'characters/cast/'+x.id+'/',spoiler:!x.march&&!namedCastIds.has(x.id)})),
   ...frontier.models,...saintModels,...marchModels,

@@ -1,3 +1,4 @@
+import { beastAnatomy } from "../../site/fight/stats.mjs";
 import { cp,copyFile,mkdir,readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { dirname,resolve } from 'node:path';
@@ -15,7 +16,7 @@ export async function loadModelCatalog(root) {
   return data;
 }
 
-export async function publishModelCatalog({root,out,base,catalog,comparisons,entries,link,e,file,shell}){
+export async function publishModelCatalog({root,out,base,yardPath,catalog,comparisons,entries,link,e,file,shell}){
   const dir=resolve(out,'models');
   await mkdir(dir,{recursive:true});
   await cp(resolve(root,'site/model-catalog/thumbs'),resolve(dir,'thumbs'),{recursive:true});
@@ -48,7 +49,7 @@ export async function publishModelCatalog({root,out,base,catalog,comparisons,ent
     if(family)families.set(family,familyName);
     const type=familyName||(group==='origins'?'Playable origin':'Character');
     const url='https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+catalog.revision+'/actor-production/'+item.model;
-    return `<article class="card model-card" data-model-card data-key="${e(key)}" data-name="${e(name.toLocaleLowerCase())}" data-roster="${group}" data-family="${e(family||'')}" data-tested="${+item.webgl}" data-studio="${+!!item.studio}" data-rendered="${+(item.view==='render')}" data-spoiler="${+spoiler}" ${spoiler?'hidden':''}>
+    return `<article class="card model-card" data-model-card data-key="${e(key)}" data-yard="${e(yardPath(key))}" data-beast="${+!!beastAnatomy(key)}" data-name="${e(name.toLocaleLowerCase())}" data-roster="${group}" data-family="${e(family||'')}" data-tested="${+item.webgl}" data-studio="${+!!item.studio}" data-rendered="${+(item.view==='render')}" data-spoiler="${+spoiler}" ${spoiler?'hidden':''}>
     ${comparisons.get(key)}
     <div class="card-body"><span class="eyebrow">${e(type)}</span><h2>${e(name)}</h2><p>${item.webgl?'WebGL joint checked':'First-pass 3D draft'}</p>
     <button type="button" data-open-model>View in 3D</button><p class="model-links"><a href="${link('models/views/'+id+'.webp')}">Four Blender views</a> <a data-model-file href="${url}" data-bytes="${item.bytes}" data-sha256="${item.sha256}">Download GLB</a> <a href="${link(profile)}">Profile</a>${history}</p></div></article>`;
@@ -57,7 +58,7 @@ export async function publishModelCatalog({root,out,base,catalog,comparisons,ent
   const content=`<section class="section shell"><h1>3D production gallery</h1><p class="lead">${entries.length} character and creature drafts. Open a model to orbit it, or download its GLB.</p>
   <div class="model-tools"><label>Find an actor<input id="model-search" type="search"></label><label>Roster<select id="model-roster"><option value="">All actors</option><option value="origins">Origins</option><option value="cast">Cast</option><option value="bestiary">Bestiary</option></select></label><label>Creature family<select id="model-family"><option value="">All families</option>${options}</select></label><label>Review<select id="model-review"><option value="">All stages</option><option value="studio">Latest studio renders</option><option value="tested">WebGL joint checked</option><option value="rendered">Blender view available</option></select></label></div>
   <label class="model-spoilers"><input id="model-spoilers" type="checkbox"> Show expansion cast and bosses (spoilers)</label><p aria-live="polite" id="model-results"></p><div class="grid model-grid">${cards}</div></section>
-  <dialog id="model-dialog" aria-labelledby="model-title"><header><h2 id="model-title"></h2><button type="button" data-close>Close</button></header><div class="model-stage"></div><p role="status"></p><div class="model-controls"><button data-camera="left">Rotate left</button><button data-camera="right">Rotate right</button><button data-camera="reset">Reset view</button><a data-download>Download GLB</a></div></dialog>
+  <dialog id="model-dialog" aria-labelledby="model-title"><header><h2 id="model-title"></h2><button type="button" data-close>Close</button></header><div class="model-stage"></div><p role="status"></p><div class="model-controls"><button data-camera="left">Rotate left</button><button data-camera="right">Rotate right</button><button data-camera="reset">Reset view</button><a data-yard-link hidden>Fight in Sill Yard</a><a data-download>Download GLB</a></div></dialog>
   <script type="module" src="${base}models/catalog.js"></script>`;
   await file('models/index.html',shell('3D production gallery',content,'3D models'));
 }

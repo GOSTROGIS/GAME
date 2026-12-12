@@ -10,13 +10,17 @@ for(const open of document.querySelectorAll('[data-open-model]')){
     job?.abort();const controller=new AbortController();job=controller;
     const card=open.closest('article');const link=card.querySelector('[data-model-file]');
     dialog.querySelector('h2').textContent=card.querySelector('h2').textContent;
+    const yard=dialog.querySelector('[data-yard-link]');
+    yard.hidden=!card.dataset.yard;
+    if(yard.hidden)yard.removeAttribute('href');
+    else yard.href=card.dataset.yard;
     const download=dialog.querySelector('[data-download]');download.href=link.href;
     for(const c of dialog.querySelectorAll('[data-camera]'))c.disabled=true;
     status.textContent='Loading 3D model…';dialog.showModal();
     try{
       const {showModel}=await import('./viewer.js');
       controller.signal.throwIfAborted();
-      const nextRotate=await showModel(stage,{key:card.dataset.key,url:link.href,bytes:Number(link.dataset.bytes),sha256:link.dataset.sha256},controller.signal);
+      const nextRotate=await showModel(stage,{key:card.dataset.key,beast:card.dataset.beast==='1',url:link.href,bytes:Number(link.dataset.bytes),sha256:link.dataset.sha256},controller.signal);
       if(controller.signal.aborted)return;
       rotate=nextRotate;
       for(const c of dialog.querySelectorAll('[data-camera]'))c.disabled=false;
