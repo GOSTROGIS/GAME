@@ -31963,8 +31963,8 @@
       "sha256": "44a9e7bf4830c70d1f97e448e3690505287685ec5763dff748d7ae5a1b318308"
     },
     "work/actor-drafts/bestiary/chimney_kite/chimney-kite.glb": {
-      "bytes": 378796,
-      "sha256": "f12d9f7c3495bd6b290ea988b7ca0b7e23fe2fb3a35fc2f95774345eb1625eda"
+      "bytes": 3471968,
+      "sha256": "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f"
     },
     "work/actor-drafts/bestiary/chimney_kite/individual-design-views/concept.webp": {
       "bytes": 109870,
@@ -31979,16 +31979,16 @@
       "sha256": "2271e0a4678be583ce01292106a8580fab748a90e4fd5e957cc0b9463092f440"
     },
     "work/actor-drafts/bestiary/chimney_kite/individual-design-views/side.webp": {
-      "bytes": 8670,
-      "sha256": "57fbc797d371f3213107ae248d5860e805e06420c6a96923e4cafa583c89fc48"
+      "bytes": 30956,
+      "sha256": "edc442e15f3112404ea8a6ee51e457f6c0d05d73310ea285966edc07dd9f87e3"
     },
     "work/actor-drafts/bestiary/chimney_kite/individual-design-views/rear.webp": {
-      "bytes": 8252,
-      "sha256": "32a64f66a3aee4f0134b0a3d50500a82a5da27794723e178fc87c2f79ef5989d"
+      "bytes": 41958,
+      "sha256": "6f7c4eeccf9a5b4f00c1f9c81b3e0fe8f6247ef98e10fd525f26b5ef93b53148"
     },
     "work/actor-drafts/bestiary/chimney_kite/individual-design-views/combat.webp": {
-      "bytes": 9458,
-      "sha256": "1552e657bb52d7310894a264c99945d6244a4700263d9224fed4b0f2c3d1eea4"
+      "bytes": 35734,
+      "sha256": "1a68bf9052bd6a90fd1774d70620a167ec063f4a164db879b9ea2918f549d9fc"
     },
     "work/march-source/plates/03.png": {
       "bytes": 3170674,
@@ -32883,8 +32883,8 @@
       "sha256": "e7da6f9c1fc65222fc2e4850a15c4497584d12618f1775546970c50ae9bb62b8"
     },
     "work/actor-drafts/bestiary/chimney_kite/webgl-pose-review.json": {
-      "bytes": 317,
-      "sha256": "41ff5918ae16e2d2be462d0254982b2f5bf83f3d85c08163eb711c143b918d5a"
+      "bytes": 309,
+      "sha256": "d43bbf0c917a56cee13d4e912500f40912b9abfcb638a041ffd63e752f93438a"
     },
     "work/actor-drafts/cast/bess_arn/webgl-pose-review.json": {
       "bytes": 320,
@@ -35441,6 +35441,18 @@
     "work/actor-drafts/bestiary/rooftile_lurker/individual-design-views/front.webp": {
       "bytes": 63358,
       "sha256": "b46156267d09e33e499423df5793cc340eb9028d0e3f6d2e74663b1afabf7777"
+    },
+    "work/actor-drafts/bestiary/chimney_kite/visual-release.json": {
+      "bytes": 563,
+      "sha256": "731c6d13cf4a7dbfa39b0e8e40c9e8f9d3f5a429bf1942ba5d05c4eab37e3f30"
+    },
+    "work/actor-drafts/bestiary/chimney_kite/submission.json": {
+      "bytes": 736,
+      "sha256": "f099de0d23f53723e87a26ca6146e631d0e8b81ad9a1e6e09304f6143990ef21"
+    },
+    "work/actor-drafts/bestiary/chimney_kite/individual-design-views/front.webp": {
+      "bytes": 40120,
+      "sha256": "c62e2bb8b499b107bf2fb6ace9dec32bf1966423ee3b59a7f6913ec3281ba636"
     }
   }
 }

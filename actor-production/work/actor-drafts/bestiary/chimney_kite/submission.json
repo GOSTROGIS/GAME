@@ -1,0 +1,14 @@
+{
+  "actor": "chimney_kite",
+  "group": "enemies",
+  "modelSha256": "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f",
+  "portraitSha256": "71dd8f25d68cdc2ff03723a6f7315548d5086f83fb726ef7dc17e31404bcb9b6",
+  "views": {
+    "front": "c62e2bb8b499b107bf2fb6ace9dec32bf1966423ee3b59a7f6913ec3281ba636",
+    "side": "edc442e15f3112404ea8a6ee51e457f6c0d05d73310ea285966edc07dd9f87e3",
+    "rear": "6f7c4eeccf9a5b4f00c1f9c81b3e0fe8f6247ef98e10fd525f26b5ef93b53148",
+    "combat": "1a68bf9052bd6a90fd1774d70620a167ec063f4a164db879b9ea2918f549d9fc"
+  },
+  "reviewSha256": "a653ec995e901c72b4a5cc7cf468dc47ccccd357ded56ce82353cae3af7bf29c",
+  "webglSha256": "bc6dde9dac5088f7d13ad04db458debb14c4484a8595b7abc3176adac40bfad6"
+}
