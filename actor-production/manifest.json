@@ -32083,8 +32083,8 @@
       "sha256": "401508e91f9ad9a6b054c4b2e3ff3e146f74b2999dbef990b3cd8b2a7a52edce"
     },
     "work/actor-drafts/bestiary/pump_leech/pump-leech.glb": {
-      "bytes": 536104,
-      "sha256": "640da94b79dc65da1e7b7d9fffba197d5c2c50a805072d74f0fbd7ca7e665182"
+      "bytes": 9189992,
+      "sha256": "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d"
     },
     "work/actor-drafts/bestiary/pump_leech/individual-design-views/concept.webp": {
       "bytes": 153500,
@@ -32099,16 +32099,16 @@
       "sha256": "40f4fc5d8728ec2342a6554b2cd9a609ea19951164cf9e0b75bdcf2d1cbe7c16"
     },
     "work/actor-drafts/bestiary/pump_leech/individual-design-views/side.webp": {
-      "bytes": 6468,
-      "sha256": "56c0dde75f17b3bd5edcc645a5f0bb3ff575b8062bec1c85d913664113d623e8"
+      "bytes": 85266,
+      "sha256": "e670f8f6665a006b5d6741651edf1a5df9d78b54f979aa90f70adbc79ca4f20c"
     },
     "work/actor-drafts/bestiary/pump_leech/individual-design-views/rear.webp": {
-      "bytes": 13940,
-      "sha256": "947898924747ccef51aaf19434ed978c3ec8a29561cddf0aa7961d5c86ece7b7"
+      "bytes": 82212,
+      "sha256": "c82c9df31cdd22cfe8235425ee017f9047c3ff3ce8c1094438f30ae78c1212ad"
     },
     "work/actor-drafts/bestiary/pump_leech/individual-design-views/combat.webp": {
-      "bytes": 9036,
-      "sha256": "08f95e2ead5402b2b564fc0e98a86ec50feb5db97772e77e44b963ace6b512e2"
+      "bytes": 95376,
+      "sha256": "51ea653a4dd69cb4feedf697279f9d5d854af0e8c70caf6a04fbc83e8be70ae4"
     },
     "work/march-source/plates/04.png": {
       "bytes": 3424891,
@@ -32899,8 +32899,8 @@
       "sha256": "4a1445876c06af88329d598fa3a72b310a7275c105fc2281a0f9d970419f16bd"
     },
     "work/actor-drafts/bestiary/pump_leech/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "87e2456ac5cb73f81e8b7cbd02a1b9bc0aa52f374e75599e6705baf0365fb738"
+      "bytes": 310,
+      "sha256": "f1436ac52094124fcf74c62e427e0802104c74027551a2497404590207451186"
     },
     "work/actor-drafts/cast/leda_pike/webgl-pose-review.json": {
       "bytes": 321,
@@ -35473,6 +35473,18 @@
     "work/actor-drafts/bestiary/cinder_snout/individual-design-views/front.webp": {
       "bytes": 128566,
       "sha256": "012593bd04d2a3afb959f283172ed8b385be64e028087ba894d42455ac56cd94"
+    },
+    "work/actor-drafts/bestiary/pump_leech/visual-release.json": {
+      "bytes": 442,
+      "sha256": "58f02203d6a1cccd5c99f7700d4b7219d9e8625eb0a0729c4f3f673987dc25f8"
+    },
+    "work/actor-drafts/bestiary/pump_leech/submission.json": {
+      "bytes": 734,
+      "sha256": "bfd53539c2cebab52d2cfbef0d774d54f13c43ce2f5f7feaa150d8c87107df8f"
+    },
+    "work/actor-drafts/bestiary/pump_leech/individual-design-views/front.webp": {
+      "bytes": 97662,
+      "sha256": "09c27d41ab4e125e54ecc28e2ad88ae6ce202becb6f0fbc4a958636224bd4ab1"
     }
   }
 }

@@ -1,0 +1,14 @@
+{
+  "actor": "pump_leech",
+  "group": "enemies",
+  "modelSha256": "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d",
+  "portraitSha256": "2dd56e22d7c67f474cd515c10f945220fc53c717f2d4396d0bf5ad6a965260d9",
+  "views": {
+    "front": "09c27d41ab4e125e54ecc28e2ad88ae6ce202becb6f0fbc4a958636224bd4ab1",
+    "side": "e670f8f6665a006b5d6741651edf1a5df9d78b54f979aa90f70adbc79ca4f20c",
+    "rear": "c82c9df31cdd22cfe8235425ee017f9047c3ff3ce8c1094438f30ae78c1212ad",
+    "combat": "51ea653a4dd69cb4feedf697279f9d5d854af0e8c70caf6a04fbc83e8be70ae4"
+  },
+  "reviewSha256": "2016345a31f2a2cfa3e4be15d8c265640b4931f4fcae739fe0689ad326541cf7",
+  "webglSha256": "835be5e26b33107b6841e280fb3b48dafd1ba86becd884fc1b4b50097a652970"
+}
