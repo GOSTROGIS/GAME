@@ -32,9 +32,26 @@ Select [Alma Tern](https://gostrogis.github.io/GAME/fight/?opponent=alma_tern) a
 | Sifter’s wraps | 0 | +2 | +0.04 | 4 |
 | Stoker’s cuffs | 0 | +6 | −0.12 | 13 |
 
+### Joss Ell
+
+Choose [Joss Ell](https://gostrogis.github.io/GAME/fight/?opponent=joss_ell) and wait for his model to load. Open **Gear** and select **Joss Ell · Opponent** under **Wearer**. Joss has 27 combinations and keeps his selection separately from Alma and the Warden.
+
+![Joss Ell wearing the amber and sea-glass sets from four angles and in combat](joss-gear.jpg)
+
+| Piece | Health | Damage | Speed | Load |
+| --- | ---: | ---: | ---: | ---: |
+| Glazier’s lenses | 0 | +2 | +0.07 | 4 |
+| Tracery crown | +11 | +1 | 0 | 9 |
+| Sea-glass scales | +7 | 0 | +0.16 | 9 |
+| Chapel lights | +22 | 0 | −0.19 | 23 |
+| Ripple cuffs | −3 | +3 | 0 | 5 |
+| Rose window guards | 0 | +6 | −0.14 | 12 |
+
+The crown, chapel lights and rose window guards bring Joss to 133 health and 44 load. His initial load limit is 40. Swapping the crown for the lenses lowers his load to 39 and removes the overload penalty. The blue-green pieces use round glazing and scalloped edges. The amber pieces echo the uprights and narrow panes of his window frame. Each wrist has its own shape to fit the raised hand and the hanging sleeve.
+
 ## Fitting another character
 
-The current gallery player is the Bell Warden. Alma is the first opponent with custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
+The current gallery player is the Bell Warden. Alma and Joss have custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
 
 1. Inspect the character’s actual neutral head, shoulders, forearms and cuffs in Blender. Measure cross sections in mesh coordinates, including drapes or raised hair. Use each rig’s bone names. Check that the model has one shared skin and that its first skinned mesh and fitted pieces use the same coordinate space.
 2. Refit the rings and lofts to those sections. Follow [Alma’s generator](../tools/gallery/alma-gear.py) to bind the gear to the reviewed actor hash. Register the actor ID, attachment file, camera framing and choices in [fittings](../site/fight/gear.mjs). Keep the default costume available.
@@ -50,9 +67,11 @@ node tools/gallery/check-gear.mjs
 CHROME_PATH=/usr/bin/chromium node tools/gallery/check-gear-browser.mjs http://127.0.0.1:4186/GAME/
 ```
 
-Build Alma’s gear against her current approved model. The generator verifies the catalog digest.
+Build the opponents’ gear against their approved models. Both generators verify the catalog digest. The browser test accepts local copies of the two models in the order shown and checks the same digests as the live yard.
 
 ```sh
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/alma-gear.py -- ../GAME-factionless-studio/submissions/alma_tern/model.glb
-CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/
+blender -b -t 1 --python-exit-code 1 -P tools/gallery/joss-gear.py -- ../GAME-factionless-studio/submissions/joss_ell/model.glb
+node tools/gallery/check-gear.mjs
+CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb
 ```
