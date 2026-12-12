@@ -1,0 +1,14 @@
+{
+  "actor": "mire_bucket_crab",
+  "group": "enemies",
+  "modelSha256": "0844b217eed3e67160961cd91ffab1a4c967ddd0ee6408833affae3b5a08d0e9",
+  "portraitSha256": "047593234dc1e9bcbd69e37bb6e5e5b22a9a2bccd2f86f7482ac6afeab159f39",
+  "views": {
+    "front": "77c3e05dc035743725066ab73462f0d42cacd102c8d832d8d12bf7e26294726a",
+    "side": "8c50a092845d9fbab328e2962821cc03f154120e2637724789b78d2c148b10b2",
+    "rear": "5b7322a93d49505509db6c34cb597bc8fa2d93d23b4a144dc432c67971406079",
+    "combat": "142cae79dd2b014425189a30f34dcdf5fc253eea59a77790566d12f610fa69de"
+  },
+  "reviewSha256": "82a7fb47f79d3a3064f5b507adfa91a4f48cb124d53b6e2c8ca24feb41d2f097",
+  "webglSha256": "0f8b37ba8050bc3e6966d12093f6313e57a098e4b51460df623cbbbf195e63e2"
+}
