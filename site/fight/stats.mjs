@@ -1,0 +1,125 @@
+// Shared by the yard simulation and the two character sheets. No save or UI state.
+import march from '../../packages/content/src/march-roster.json' with {type:'json'};
+import order from '../../packages/content/src/saint-procession.json' with {type:'json'};
+
+export const attributes = Object.freeze(['vigor', 'endurance', 'strength', 'dexterity', 'resolve', 'focus']);
+export const baseRank = 10;
+export const maxRank = 60;
+const forms = new Map([...march.enemies, ...order.beasts].map(({id,form})=>[id,form]));
+
+// Earlier catalogs include animals in humanoid families, and humanoids in
+// beast families. Resolve the actual body from the individual field notes.
+const fieldForms = {
+  crab:'knucklelatch hinge_widow heel_crab',
+  stag:'lanternhind gantry_elk writ_stag glasswood_hart splinter_doe cathedral_stag',
+  ram:'tallow_kid chimney_ram warm_cairn_ram',
+  spider:'gutter_shuttle spoutback widow_in_the_glass',
+  bird:'notchbill ridgecock tick_wren plaster_finch shade_kite reflection_finch ribcage_screecher tooth_rook',
+  heron:'folio_heron candlewake_crane',
+  otter:'rime_ferret', boar:'sleet_tusker lintel_sow oathstone_boar',
+  beetle:'yardling clasp_burr pew_auger shard_tick mirror_beetle furnace_louse charm_mite',
+  bison:'pace_ox ironroot_auroch lichen_back', courser:'falsewater_camel',
+  golem:'pikeflower crucible_pear ladle_bough antlered_cairn',
+  hare:'bootlace_leveret satchel_jack mist_hare',
+  ray:'castfin plummet_ray', toad:'weir_mother counterpoise_frog',
+  mantis:'pollen_skater cantor_in_oak gloam_cricket', tortoise:'anther_barge vellum_tortoise pail_newt rain_gable',
+  eel:'vowel_eel knotjaw hymn_eel', lizard:'mortar_lung shuttleback',
+  moth:'quench_dancer vitrifier razorwing_moth urn_moth',
+  snail:'grainshell keelseed compass_slug', nautilus:'escapement_nautilus',
+  badger:'snuffcap halo_mole', octopus:'capstan_octopus silhouette_press',
+  rat:'warp_shrew marrow_mouse finger_mice', fox:'graft_fox stonejaw_vixen barrow_listener',
+  hound:'recess_hound cairn_hound graveheat_matron flint_pelt',
+  cat:'sapmirror_lynx', worm:'cairn_maggot prism_larva rope_larva',
+  leech:'pearl_lamprey command_leech', centipede:'reliquary_millipede borrowed_spine'
+};
+for (const [form,ids] of Object.entries(fieldForms)) {
+  for (const id of ids.split(' ')) forms.set(id,form);
+}
+
+// Signed anatomy ratings. Weight helps absorb a blow but costs ground speed.
+// Armour protects the body. Agility benefits movement and stamina. Impact
+// reflects how much force this silhouette can bring to one committed attack.
+const ratings = new Map();
+function rate(names,mass,plating,agility,impact){
+  for(const form of names.split(' ')) ratings.set(form,{form,mass,plating,agility,impact});
+}
+rate('golem',5,3,-1,6);
+rate('tortoise snail nautilus',1,4,-2,-2);
+rate('crab',1,2,0,1);
+rate('beetle',-2,3,0,-3);
+rate('centipede scorpion',-1,2,2,0);
+rate('boar ram bison',3,1,2,5);
+rate('stag courser',2,0,4,4);
+rate('badger',1,1,1,1);
+rate('hound wolf cat',0,0,4,2);
+rate('fox otter',-1,0,4,-1);
+rate('rat hare',-3,0,5,-4);
+rate('bird crow bat',-3,0,4,-2);
+rate('heron crane',-1,0,3,1);
+rate('wasp moth',-4,0,4,-3);
+rate('spider mantis',-2,1,3,0);
+rate('leech lamprey worm',-2,0,-1,-1);
+rate('snake adder eel',-2,0,3,2);
+rate('toad lizard',0,1,2,0);
+rate('crocodile',3,2,1,4);
+rate('jellyfish wraith',-3,0,0,3);
+rate('ray octopus',1,0,2,2);
+
+function actorId(actor){
+  const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;
+  if(typeof key !== 'string' || !key) throw TypeError('Expected an actor id or roster entry');
+  return key.split('/').at(-1).replaceAll('-','_');
+}
+
+export function beastAnatomy(actor){
+  const form=forms.get(actorId(actor)) ?? (actor?.familyId && actor.form);
+  if(!form) return null;
+  if(!ratings.has(form)) throw RangeError('Unrated beast form '+form);
+  return {...ratings.get(form)};
+}
+
+// The first ten investments pay in full, the next twenty at half value,
+// then the last twenty at a quarter. The same rank always buys the same result.
+function investment(rank){
+  return Math.min(rank,10) + Math.min(20,Math.max(0,rank-10))*.5 + Math.max(0,rank-30)*.25;
+}
+
+export function battleStats(actor,{growth={},gear={},tier=1}={}){
+  const id=actorId(actor);
+  const anatomy=beastAnatomy(actor);
+  if(!Number.isInteger(tier)||tier<1||tier>4) throw RangeError('Tier must be 1–4');
+  if(!anatomy) tier=1;
+  const ranks={}, points={};
+  let level=1;
+  for(const key of attributes){
+    // Vesper arrives trained. Those ranks count toward the same cap as the Warden's.
+    const start=id==='vesper_cant'?({vigor:9,strength:9,resolve:1}[key]??0):0;
+    const spent=growth[key]??0;
+    if(!Number.isInteger(spent)||spent<0||spent+start>maxRank-baseRank) throw RangeError('Invalid investment in '+key);
+    ranks[key]=baseRank+start+spent;
+    points[key]=investment(start+spent);
+    level+=start+spent;
+  }
+  const {vigor,endurance,strength,dexterity,resolve,focus}=points;
+  const {mass=0,plating=0,agility=0,impact=0}=anatomy??{};
+  const rank=tier-1;
+  const bonus=key=>{
+    const value=gear[key]??0;
+    if(!Number.isFinite(value)) throw TypeError('Invalid gear bonus '+key);
+    return value;
+  };
+  const weight=Math.max(0,bonus('weight'));
+  const loadLimit=Math.round(40+endurance*2+strength);
+  const mobility=weight>loadLimit ? Math.max(.6,loadLimit/weight) : 1;
+  // Pursuit cadence belongs to the encounter. The stat curve is shared.
+  const pace=id==='bell_warden'?3.45:id==='vesper_cant'?1.45:1.75;
+  const positive=n=>Math.max(1,Math.round(n));
+  return {
+    level,attributes:ranks,anatomy,tier,loadLimit,weight,
+    hp:positive((100+4*vigor+2*resolve+5*(mass+plating))*(1+.12*rank)+bonus('hp')),
+    damage:positive((23+strength+.5*dexterity+.5*focus+impact)*(1+.08*rank)+bonus('damage')),
+    speed:Number(Math.max(.5,(pace+.03*dexterity+.1*(agility-mass)+bonus('speed'))*mobility).toFixed(2)),
+    stamina:positive(100+4*endurance+2*focus+3*agility+bonus('stamina')),
+    poise:positive(20+resolve+mass+plating+rank*2+bonus('poise')),
+  };
+}

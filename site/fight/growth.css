@@ -1,0 +1,31 @@
+#yard-growth {
+  width:min(35rem,94vw);
+  max-height:92dvh;
+  padding:clamp(.9rem,3vw,1.6rem);
+  color:#f0e5cf;
+  background:#171e1e;
+  border:1px solid #94835f;
+  box-shadow:0 12px 56px #0009;
+  font-variant-numeric:tabular-nums;
+}
+#yard-growth::backdrop {background:#040908cc}
+#yard-growth form {float:right}
+#yard-growth h2 {font-size:2rem;font-weight:400}
+#yard-growth #balance {color:#ecd7a9;margin:.35rem 0 .9rem;clear:both}
+#yard-growth .ranks>div {
+  display:grid;
+  grid-template-columns:1fr 2.65rem 2.6rem 2.65rem;
+  align-items:center;
+  border-top:1px solid #40483e;
+  padding:.35rem 0;
+}
+#yard-growth .ranks button {height:2.65rem;padding:0;font-size:1.2rem}
+#yard-growth .ranks button:disabled {background:#303b35;color:#e0d6bd;border-color:#736b52;cursor:default}
+#yard-growth .ranks span {text-align:center}
+#yard-growth small,#yard-growth .note {display:block;color:#c6beae;font: .79rem/1.45 system-ui,sans-serif}
+#yard-growth .note:not(:empty) {margin:.65rem 0 0}
+#yard-growth .comparison {display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;border-top:1px solid #776c52;margin-top:1rem}
+#yard-growth .comparison h3 {margin:.65rem 0 .3rem;font-weight:400;color:#e6cca1;font-size:1.1rem}
+#yard-growth .comparison section div {display:flex;justify-content:space-between;font: .83rem/1.65 system-ui,sans-serif;color:#c6beae}
+#yard-growth .comparison strong {color:#f0e5cf}
+#yard-growth #trait {text-wrap:balance}

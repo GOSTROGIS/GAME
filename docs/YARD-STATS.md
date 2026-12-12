@@ -1,0 +1,37 @@
+# Growth in the Sill Yard
+
+A win earns 120 marks. Vesper Cant pays 160 for surviving her longer, locked attack. Each beast tier above the first adds 30. Open **Growth** between fights to spend marks on the Bell Warden. Each rank advances one level. The first costs 100, then each costs five more. The minus button refunds the last rank price regardless of which attribute you reduce. This lets you try different builds against the same opponent.
+
+The practice yard saves the earned total and six allocations on this browser. It validates the saved budget before use and lets you keep training in memory if browser storage is unavailable. Changing gear costs no marks. A loss leaves your marks intact.
+
+## Shared attributes
+
+Every humanoid, including saints and the Afterward, uses the same starting budget, gains, prices and ceiling. A fresh build starts at level 1 with each rank at 10. Vesper enters at level 20 with nine ranks each in vigor and strength and one in resolve. Her starting ranks count against the same maximum. Every character can reach level 301 with all ranks at 60.
+
+| Attribute | Gain per rank through 20 |
+| --- | --- |
+| Vigor | 4 health |
+| Endurance | 4 stamina and 2 load capacity |
+| Strength | 1 damage and 1 load capacity |
+| Dexterity | 0.03 speed and half a damage point |
+| Resolve | 1 poise and 2 health |
+| Focus | 2 stamina and half a damage point |
+
+Ranks 21–40 pay half and ranks 41–60 pay a quarter. Fractions accumulate before rounding the result. A fresh character has 100 health, 100 stamina, 23 damage, 20 poise and 40 load capacity. Pursuit starts at 1.75 units per second. The Warden moves at 3.45 under player control and Vesper tracks at 1.45 to preserve the original encounter timings. Dexterity adds the same amount to each.
+
+Gear bonuses apply after growth. Weight above capacity multiplies speed by capacity divided by weight, down to a minimum of 60% of unloaded speed. This lets a player offset a heavy outfit with endurance or strength. Changing fighter stats leaves the animation and its impact frame intact.
+
+## Beast bodies
+
+[The runtime table](../site/fight/stats.mjs) uses each March and Order beast’s recorded form. Earlier creatures and frontier forms have individual assignments from their field notes. The Orderless Pikeman and the Warm Cairn Ram both appear in the bestiary. Only the ram receives a beast body. The profile uses signed ratings relative to an unarmoured baseline.
+
+| Rating | Effect of one point | Design reason |
+| --- | --- | --- |
+| Mass | +5 health, +1 poise, −0.10 speed | A charging boar is harder to stop than a kite. |
+| Plating | +5 health and +1 poise | A shell protects even a small creature. |
+| Agility | +0.10 speed and +3 stamina | Winged and long-legged hunters can keep moving longer. |
+| Impact | +1 damage | A ram or golem hits harder in one committed motion. |
+
+Each tier above one adds 12% of base health, 8% of base damage and two poise. Bonuses add linearly, so tier four has 36% extra health and 24% extra damage before rounding. Tier leaves speed and attack timing alone. A player who learns a tell in one region can use it in another. For example, Knucklelatch has mass +1, plating +2, agility 0 and impact +1. Its first tier preserves 115 health, 24 damage and 1.65 speed.
+
+Run `node --test tools/gallery/test-yard-stats.mjs` for catalog coverage, equal growth, legacy tuning, ranks, equipment load and beast tiers. Run `node tools/gallery/test-fight.mjs` for the two original encounters.

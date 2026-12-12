@@ -1,0 +1,102 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import roster from '../../packages/content/src/march-roster.json' with {type:'json'};
+import order from '../../packages/content/src/saint-procession.json' with {type:'json'};
+import frontier from '../../packages/content/src/frontier-bestiary.json' with {type:'json'};
+import catalog from '../../site/model-catalog/catalog.json' with {type:'json'};
+import {BESTIARY} from '../../packages/content/src/bestiary.data.js';
+import {attributes, baseRank, maxRank, battleStats} from '../../site/fight/stats.mjs';
+import {progression, allocate, cost} from '../../site/fight/growth.mjs';
+
+test('unspecialized legacy yard values are exact',()=>{
+  for(const [id,hp,damage,speed] of [
+    ['bell-warden',100,23,3.45],['knucklelatch',115,24,1.65],['vesper-cant',138,32,1.45]
+  ]){
+    const stats=battleStats(id);
+    assert.deepEqual([stats.hp,stats.damage,stats.speed],[hp,damage,speed]);
+    assert.deepEqual(stats,battleStats(id.replaceAll('-','_')));
+  }
+});
+
+test('the catalog and complete March roster accept the same battle API',()=>{
+  for(const key of Object.keys(catalog.actors)){
+    const stats=battleStats(key);
+    assert.deepEqual(stats,battleStats(key.split('/')[1]));
+    for(const name of ['level','stamina','hp','damage','speed','loadLimit','poise']){
+      assert(Number.isFinite(stats[name])&&stats[name]>0,key+' '+name);
+    }
+  }
+  for(const group of [roster.people,roster.enemies,roster.mutants,order.saints,order.beasts,BESTIARY]){
+    for(const actor of group) assert.deepEqual(battleStats(actor),battleStats(actor.id));
+  }
+});
+
+test('every humanoid can buy an identical build, including a trained saint',()=>{
+  const final=battleStats('bell_warden',{growth:Object.fromEntries(attributes.map(k=>[k,50]))});
+  for(const actor of [...roster.people,...roster.mutants,...order.saints,'vesper_cant','orderless_pikeman']){
+    const initial=battleStats(actor);
+    assert.equal(initial.anatomy,null);
+    const growth=Object.fromEntries(attributes.map(k=>[k,maxRank-initial.attributes[k]]));
+    const stats=battleStats(actor,{growth,tier:4});
+    // The Yard assigns pursuit and player movement different base speeds.
+    assert.deepEqual({...stats,speed:final.speed},final);
+    assert.equal((stats.speed-initial.speed).toFixed(2),'0.75');
+    assert.throws(()=>battleStats(actor,{growth:{...growth,strength:growth.strength+1}}),RangeError);
+  }
+});
+
+test('each beast has a body plan, a stable mobility profile and four rising tiers',()=>{
+  for(const beast of [
+    ...roster.enemies,...order.beasts,...frontier.flatMap(family=>family.forms),
+    ...BESTIARY.filter(b=>b.silhouette.shape==='beast')
+  ]){
+    let prev=battleStats(beast);
+    assert(prev.anatomy,beast.id);
+    if(beast.form) assert.equal(prev.anatomy.form,beast.form);
+    for(const tier of [2,3,4]){
+      const stats=battleStats(beast,{tier});
+      assert.equal(stats.tier,tier);
+      assert(stats.hp>prev.hp && stats.poise>prev.poise && stats.damage>prev.damage);
+      assert.equal(stats.speed,prev.speed);
+      prev=stats;
+    }
+  }
+  const boar=battleStats('cinder_snout'),kite=battleStats('chimney_kite');
+  assert(boar.damage>kite.damage && boar.poise>kite.poise && boar.speed<kite.speed);
+  assert.throws(()=>battleStats('knucklelatch',{tier:5}),RangeError);
+});
+
+test('soft caps taper at 20 and 40, growth never changes equipped gear',()=>{
+  const gear=Object.freeze({weight:46,hp:18,damage:3,speed:-.2});
+  const base=battleStats('bell_warden',{gear});
+  const fit=battleStats('bell_warden',{gear,growth:{endurance:3}});
+  assert.equal(base.hp,118);
+  assert.equal(base.damage,26);
+  assert.equal(fit.loadLimit,46);
+  assert(fit.speed>base.speed);
+  assert.equal(fit.speed,3.25);
+  const hp=vigor=>battleStats('bell_warden',{growth:{vigor}}).hp;
+  assert.deepEqual([hp(10)-hp(9),hp(11)-hp(10),hp(31)-hp(30)],[4,2,1]);
+  for(const v of [NaN,1.5,-1,'1'])assert.throws(()=>hp(v),RangeError);
+});
+
+test('rank costs are reversible, bounded and cannot overspend the victory balance',()=>{
+  const empty=progression();
+  for(const invalid of [null,{}, {earned:99,growth:{focus:1}},{earned:99999,growth:{vigor:51}}]){
+    assert.deepEqual(progression(invalid),empty);
+  }
+  let wallet=progression({earned:205,growth:{}});
+  assert.equal(cost(2),205);
+  wallet=allocate(allocate(wallet,'focus',1),'vigor',1);
+  assert.equal(allocate(wallet,'endurance',1),wallet);
+  wallet=allocate(wallet,'focus',-1);
+  assert.equal(allocate(wallet,'focus',-1),wallet);
+  assert.deepEqual(allocate(wallet,'endurance',1),{earned:205,growth:{vigor:1,endurance:1}});
+  let full=progression({earned:cost(attributes.length*(maxRank-baseRank)),growth:{}});
+  for(const key of attributes){
+    for(let i=baseRank;i<maxRank;i++) full=allocate(full,key,1);
+    assert.equal(full.growth[key],maxRank-baseRank);
+    assert.equal(allocate(full,key,1),full);
+  }
+  assert.deepEqual(progression(full),full);
+});
