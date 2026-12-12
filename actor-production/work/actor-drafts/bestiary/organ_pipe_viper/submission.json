@@ -1,0 +1,14 @@
+{
+  "actor": "organ_pipe_viper",
+  "group": "enemies",
+  "modelSha256": "8e0d63eebfe846220adc32d782781f807e82ee3f04fde4e015f6074f66384092",
+  "portraitSha256": "3f26f7d1787287419e32cdee4809dd4f299b56de62bb2a8c9b4483eb33f152a9",
+  "views": {
+    "front": "9f2d1a4309459ff63942fca6e558cf3af64f6b9b5d5d2cfa3a5e2a446563bbba",
+    "side": "94757f8dfffe5e945d0f376400fd076ffcb42cb5c943f7084faa911e453def14",
+    "rear": "8e3e42ba9f797620c15c2db5584c1ff50f62d25d2b97b1a10d41e86d2c0cc4db",
+    "combat": "d160c23c5dce7b6c5e756aefa272f367c260846a66dc4e12baf4cbda4b529df7"
+  },
+  "reviewSha256": "ccbae8250d99eadd160c881805cc5c585a7a755beee6d949e3c682630cf84735",
+  "webglSha256": "02e2f412cce53284ae21a2ea05156b9163d0b98338073be44356961f5ad10935"
+}
