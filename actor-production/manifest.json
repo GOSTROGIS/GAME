@@ -43009,6 +43009,42 @@
     "work/actor-drafts/register/sump_ox/courtyard/submission.json": {
       "bytes": 915,
       "sha256": "d29bfe8cce12d506f12457f24ab4daffd3369fd5cbbda866a83f74b760110304"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/model.glb": {
+      "bytes": 7332308,
+      "sha256": "7a493ae2b002cf7603170a70a3b2d60226c71523e9863104ca5c792004f7e9f8"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/review.json": {
+      "bytes": 386,
+      "sha256": "7fdda24f9f28a441476b3a561d252f71d967bbeec62fd221824e19656a7cb96f"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "2c04135d2e317ebe3fdc42abc3ee3b85cbcbadbe1d6600793adbe72ada2afe77"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/clips.json": {
+      "bytes": 745,
+      "sha256": "06b7a482b40eac6b35989b119db75dca6916b2dd285e68732db6dd683fa0e96e"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/front.webp": {
+      "bytes": 49692,
+      "sha256": "e6942454c858a46ce3e2d52951a4f9a8ee87c7e09d4d2f2a731baef7f14cb817"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/side.webp": {
+      "bytes": 51594,
+      "sha256": "67963315bdf237f680a00628b603ff66213627248a48efd199e2f2a6af426c22"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/rear.webp": {
+      "bytes": 43858,
+      "sha256": "98d62d8d4e66804d251e153d8df11b51598a7cebcd4b174335fc385511391e51"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/combat.webp": {
+      "bytes": 39058,
+      "sha256": "30d13ed26d7855bebee3a6e243cf67f46d70cf37e4f1dc16ea203bb372eb6908"
+    },
+    "work/actor-drafts/bestiary/mist_hare/courtyard/submission.json": {
+      "bytes": 863,
+      "sha256": "3dd33721c1eadcaa10f2bc02ca7440a92c479472bd642cdb5817894b38ff3df8"
     }
   }
 }
