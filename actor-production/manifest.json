@@ -38509,6 +38509,42 @@
     "work/actor-drafts/cast/dell_oriel/individual-design-views/combat.webp": {
       "bytes": 61444,
       "sha256": "39b253ea62ddb6ad560231264f6713d30de442bf2232af0f1fefc15aded0a696"
+    },
+    "work/actor-drafts/cast/ivo_nesset/ivo-nesset.glb": {
+      "bytes": 11808968,
+      "sha256": "3d11792780e2d72d83f866f3062500df213665fd890e9c7d31ffda107130dadc"
+    },
+    "work/actor-drafts/cast/ivo_nesset/individual-design-views/concept.webp": {
+      "bytes": 117332,
+      "sha256": "b640e31dd5dd2dc544d431cbafea534e7e272eaf1956eaa97549b2e819349028"
+    },
+    "work/actor-drafts/cast/ivo_nesset/visual-release.json": {
+      "bytes": 312,
+      "sha256": "44ae84e07ac3286314f679318cd78702d9223a367d9bccc128a1c188190f741d"
+    },
+    "work/actor-drafts/cast/ivo_nesset/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "56b33c47991d69cb7ffe2e5922a88d3ec8c99f4f1e323656deceac3562803f5f"
+    },
+    "work/actor-drafts/cast/ivo_nesset/submission.json": {
+      "bytes": 733,
+      "sha256": "160f0b7bd76892c047d85812a29401c7ef1f34bf59f0803a8601e25b6ee7c404"
+    },
+    "work/actor-drafts/cast/ivo_nesset/individual-design-views/front.webp": {
+      "bytes": 55332,
+      "sha256": "8cf21d034fc59a466fd7da3ce2850feb4972c464beb4cad5bef931f6f1eb2358"
+    },
+    "work/actor-drafts/cast/ivo_nesset/individual-design-views/side.webp": {
+      "bytes": 51958,
+      "sha256": "aa42a59607a939900d06e618f8308a7513f9a55d0cbdf5f9a78b3c684acaca4f"
+    },
+    "work/actor-drafts/cast/ivo_nesset/individual-design-views/rear.webp": {
+      "bytes": 49270,
+      "sha256": "91f527456b1b331317c7a3d43731eda27b851585dcf12d7d031ce66522c3a942"
+    },
+    "work/actor-drafts/cast/ivo_nesset/individual-design-views/combat.webp": {
+      "bytes": 51712,
+      "sha256": "7b53f327a5d567092665bfd297bc63164672018c6996149175704fd45ea94a2b"
     }
   }
 }
