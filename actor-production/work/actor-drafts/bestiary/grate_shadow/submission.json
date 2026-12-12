@@ -1,0 +1,14 @@
+{
+  "actor": "grate_shadow",
+  "group": "enemies",
+  "modelSha256": "a13714680d95123915eb7ce5e6eb220ee21cba33111333d7742cb46ae53e2a43",
+  "portraitSha256": "a7f50c1cefc55e33974c36e31806f6152a5c88b66193db50aa1316edb17889bb",
+  "views": {
+    "front": "3199c50dbeb7020b9ee9889343643b0fdfdc8fbbef6e453e0854f76fdab224fc",
+    "side": "2be1f9c289000afc7691db41cb91824d2c0f52ef7b9d0a0c783fccb3eaf91b43",
+    "rear": "d8a960e5df512f6d88d88cda2ea676b37cda6472065fafdb0ee0380d06b007a7",
+    "combat": "f42382b2182a5781e1d96fbb54ab9dfccdd5cdb8061eedc0fd4e682d628617c2"
+  },
+  "reviewSha256": "0395dc8aeae86785c08a5acb254a2c11d6cf1c12068580738be3668c2d8005dc",
+  "webglSha256": "796e8447d81e4102ff0ba64c51c9ff409ea73714bf117feccbad0e281d173673"
+}
