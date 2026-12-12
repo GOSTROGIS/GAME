@@ -1,5 +1,5 @@
 {
-  "revision": "f259472880cd91caf81ba5b5f1c825b02bbd29b7",
+  "revision": "460be8af1852d592363efdb96bafb85bf5f81639",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4623,13 +4623,13 @@
     },
     "cast/mavis_latch": {
       "model": "work/actor-drafts/cast/mavis_latch/mavis-latch.glb",
-      "bytes": 4231000,
-      "sha256": "ec43cb04989f5241c4c5e3176b7e8a42f87fccf22cd164723035fb30e6cd62dc",
+      "bytes": 4911644,
+      "sha256": "5f9e06d1562a7de412ae51bcb4f97b17a82433e9ae2192ce2cb345e1c4601d92",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "a3dc90207e262641dde48e0021b47b9398985f2a",
-        "timestamp": 1797075555
+        "commit": "460be8af1852d592363efdb96bafb85bf5f81639",
+        "timestamp": 1797080446
       }
     },
     "cast/harl_tench": {

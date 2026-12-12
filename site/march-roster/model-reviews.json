@@ -52,17 +52,17 @@
     "sheetSha256": "ae4334e992bf53f081cbd2aa8bddb2b516f345b85080729a0c0c917c984e101c"
   },
   "cast/mavis_latch": {
-    "sha256": "ec43cb04989f5241c4c5e3176b7e8a42f87fccf22cd164723035fb30e6cd62dc",
+    "sha256": "5f9e06d1562a7de412ae51bcb4f97b17a82433e9ae2192ce2cb345e1c4601d92",
     "portraitSha256": "1ac9bf1fe59fb6cfa3854cbabe705efe2ecf5703796a7b8a3db2d86809145f41",
-    "silhouette": "Retains the inner face and articulated shutters. Rebuilt the upturned portrait, hanging locks and oxblood collar. Bound each boot to its foot below the ragged hem. The shutter hand contacts remain stylized.",
-    "rear": "Preserved the central slats and layered reverse cloak. The locks land within the wool collar. Painted highlights still stretch along the outer side folds.",
+    "silhouette": "The upturned portrait and collar now frame a second face in a pleated cowl. Both hands follow their brass pulls through the double knock and opening. The fingers remain slender and stylized.",
+    "rear": "The central slats and reverse cloak retain their painted highlights. The keys follow the turn and the boots alternate beneath the hem. Some stretch remains along the outer folds.",
     "views": {
-      "study": "b68e56052e1bd758d46fbda377566c9535058447d50ed964c55ac0c461a1e097",
-      "side": "169bf3d0b1b2532bad41b55e18aadd8d2001cfc26352b066140090a2eb9dfc9d",
-      "rear": "2109c8c4200e4ad08a4d7c77d9ca27d1c2bd448999bb0ff83f2f6ab0ef95e0ec",
-      "combat": "519f9da4bc019d167af99d43e9d7c70bc747b55ab5b71a69025fd2e3004a0b12"
+      "study": "d9b82a8aac2ee97bf28086cf5a7cbe4a6f6abd863c3914c38045e5a26106f3cf",
+      "side": "107157b6e8e19ad4224e6900cef06ca07e5178652505ba512c2838948508f4ea",
+      "rear": "7031d1dc5ae91f5fd9282767e685fc82195610c0f18aaf4fb3ab2341aa12c761",
+      "combat": "2e80163bf81079f956182cdf389019dd97a0a26ecb3adf11e429e4e31055e7eb"
     },
-    "sheetSha256": "27a60dc3efd73121671b1d0e45ad142b82277bdffaca5e920c7cd0b325a71cc4"
+    "sheetSha256": "28534a698402c1d2d370a71a65d1e082f0d8ff3df3f9526db5f322fe4c48b11f"
   },
   "bestiary/hearth_draft": {
     "sha256": "262e0b68df2c22a07fc9673b6e6b75d9f6dc2e7ad678ced6cb274ce9f2aee5cc",

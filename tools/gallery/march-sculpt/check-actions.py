@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "mavis_latch": (88, 32, 44, 17, 60, 42),
     "chimney_kite": (84, 22, 46, 16, 48, 40),
     "rooftile_lurker": (72, 18, 38, 13, 36, 30),
     "una_dorr": (84, 28, 34, 16, 42, 36),
@@ -32,7 +33,7 @@ for track in rig.animation_data.nla_tracks:
     track.mute = True
 
 
-grounded = actor in {"una_dorr", "halric_penn"}
+grounded = actor in {"una_dorr", "halric_penn", "mavis_latch"}
 if grounded or actor in {"chimney_kite", "rooftile_lurker"}:
     (body,) = [
         o for o in scene.objects if o.type == "MESH" and o.find_armature() == rig

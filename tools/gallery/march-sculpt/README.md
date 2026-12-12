@@ -10,7 +10,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Halric Penn | factionless | market.py | Head and Mailbag |
 | Fenn Kiver | factionless | trades.py | Head and Hand.-1 |
 | Joss Ell | factionless | studio-heads.py | Head |
-| Mavis Latch | afterward | studio-heads.py | Head |
+| Mavis Latch | afterward | latch.py | Head and Shutter.1 |
 | Hearth Draft | enemy | hearth.py | Grate |
 | Cairn Rack | enemy | cairn.py | Head |
 | Bread Mite Swarm | enemy | mites.py | Nymph_4 and Head |
@@ -61,6 +61,10 @@ For interactive editing, open the restored blend and run the sculpt script witho
 ## Chimney Kite
 
 [Watch the fork close before the dive](../../../docs/animation/chimney-kite.gif). The painting shows the bird looking over its shoulder. The head turns into flight in Attack, then returns to its watch pose after the flare. The talons sit above the two streaming feathers. Allow space beneath the feet when placing the bird on a chimney.
+
+## Mavis Latch
+
+[Watch the double knock and opening](../../../docs/animation/mavis-latch.gif). Run latch.py on the restored studio blend. It runs studio-heads.py first, then binds the brass pulls to the shutter hinges and the pleated bib between the inner face and the chest. Check both hands on frames 18–26 of Attack. The gallery model carries all six actions.
 
 ## Hearthmere traders
 
