@@ -39589,6 +39589,42 @@
     "work/actor-drafts/cast/pavo_silt/individual-design-views/combat.webp": {
       "bytes": 64082,
       "sha256": "8d37d6f6f34a6c22d1433f01c1850026d650f2a73194da42e91b211e67749245"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/salt-lather-jackal.glb": {
+      "bytes": 7828860,
+      "sha256": "af68b9526e9d0a697e7c5743116e24c903d41b0e8e32b5aac32f0cd5f1adffd1"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/individual-design-views/concept.webp": {
+      "bytes": 155706,
+      "sha256": "ddd1268df802cbac32527ebc62ae596f4324a22f3812c81fb7f9a77863d62142"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/visual-release.json": {
+      "bytes": 332,
+      "sha256": "fd79ee1996a92990941d437089d54c04e4cbc33ca3cb388b1a90eb6f8032cde3"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "bea2997ea8ec7b541fad5c9f920b93ee3e28d7bc439dd41a4843a888985ad069"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/submission.json": {
+      "bytes": 742,
+      "sha256": "8ab2e9f8440dc4f994da6fd56ccb8710dc8e6faabdea12cdee1c8e8ad0710102"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/individual-design-views/front.webp": {
+      "bytes": 72860,
+      "sha256": "5706881fafd69ce869652da1370f64569c77ce018397897dbc041c9ca64cc22e"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/individual-design-views/side.webp": {
+      "bytes": 63698,
+      "sha256": "865e2cbd24517e43e250ff1176482563ec1dc965e6dd3193a575b77b45f999b9"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/individual-design-views/rear.webp": {
+      "bytes": 78698,
+      "sha256": "0eae3cc845ee3285f1375c7824430ebff318fdc62eade7b25415b2f7de353004"
+    },
+    "work/actor-drafts/bestiary/salt_lather_jackal/individual-design-views/combat.webp": {
+      "bytes": 75482,
+      "sha256": "bef92757c378bb679c57fdd1760ed1a0a299768fa0ddd6d6960d48da744b2118"
     }
   }
 }

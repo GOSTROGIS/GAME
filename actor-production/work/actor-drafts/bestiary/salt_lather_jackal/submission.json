@@ -1,0 +1,14 @@
+{
+  "actor": "salt_lather_jackal",
+  "group": "enemies",
+  "modelSha256": "af68b9526e9d0a697e7c5743116e24c903d41b0e8e32b5aac32f0cd5f1adffd1",
+  "portraitSha256": "ddd1268df802cbac32527ebc62ae596f4324a22f3812c81fb7f9a77863d62142",
+  "views": {
+    "front": "5706881fafd69ce869652da1370f64569c77ce018397897dbc041c9ca64cc22e",
+    "side": "865e2cbd24517e43e250ff1176482563ec1dc965e6dd3193a575b77b45f999b9",
+    "rear": "0eae3cc845ee3285f1375c7824430ebff318fdc62eade7b25415b2f7de353004",
+    "combat": "bef92757c378bb679c57fdd1760ed1a0a299768fa0ddd6d6960d48da744b2118"
+  },
+  "reviewSha256": "b637656e3110280f19e94cab06461f9ccf50ee87b1b4d0e32448e41d8c122af9",
+  "webglSha256": "ebb5e068955f41a331da3e2286f6562b3735400a7652665c66c88a788a75aa2f"
+}
