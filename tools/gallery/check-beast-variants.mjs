@@ -1,0 +1,185 @@
+// Run with ACTOR_REVIEW_BROWSER=/usr/bin/chromium node tools/gallery/check-beast-variants.mjs [model.glb ...]
+// Set BEAST_PROOF to a directory to save contact sheets from the WebGL frames.
+import { readFile, mkdir } from 'node:fs/promises';
+import { basename, dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import assert from 'node:assert/strict';
+import sharp from 'sharp';
+import { chromium } from 'playwright';
+import { createServer } from 'vite';
+import { beastRegions } from '../../site/fight/beast-variants.mjs';
+
+const root = fileURLToPath(new URL('../../', import.meta.url));
+const data = async path => JSON.parse(await readFile(resolve(root,'packages/content',path),'utf8'));
+const atlas = await data('manifests/sable-reach.atlas-runtime.json');
+const march = await data('src/march-roster.json');
+const frontier = await data('src/frontier-bestiary.json');
+const ids = new Set(beastRegions.map(x => x.id));
+assert.equal(ids.size,beastRegions.length);
+for (const region of [...atlas.territories,...atlas.sites].map(x=>x.name)
+  .concat([...march.enemies,...frontier].map(x=>x.region))) {
+  assert.ok(ids.has(region),'Missing coat for '+region);
+}
+
+const files = process.argv.slice(2);
+if (!files.length) files.push(resolve(root,'site/fight/assets/knucklelatch.glb'));
+const proof = process.env.BEAST_PROOF;
+if (proof) await mkdir(proof,{recursive:true});
+const source = await readFile(resolve(root,'site/fight/beast-variants.mjs'));
+let model;
+const server = await createServer({
+  root:resolve(root,'apps/client'),configFile:false,logLevel:'error',
+  server:{ host:'127.0.0.1',port:0,hmr:false },
+  plugins:[{
+    name:'beast-proof',
+    configureServer(vite) {
+      vite.middlewares.use((req,res,next) => {
+        if (req.url==='/proof.html') {
+          res.setHeader('Content-Type','text/html');
+          res.end('<!doctype html><link rel="icon" href="data:,"><canvas></canvas>');
+        } else if (req.url==='/coat.mjs') {
+          res.setHeader('Content-Type','text/javascript');
+          res.end(source);
+        } else if (req.url==='/model.glb') {
+          res.setHeader('Content-Type','model/gltf-binary');
+          res.setHeader('Cache-Control','no-store');
+          res.end(model);
+        } else next();
+      });
+    },
+  }],
+});
+let browser;
+try {
+  await server.listen();
+  browser = await chromium.launch({
+    executablePath:process.env.ACTOR_REVIEW_BROWSER||undefined,
+    args:['--use-angle=swiftshader','--enable-unsafe-swiftshader'],
+  });
+  const page = await browser.newPage();
+  const errors = [];
+  page.on('console',m=>{if(m.type()==='error') errors.push(m.text());});
+  page.on('pageerror',e=>errors.push(e.message));
+  for (const file of files) {
+    model = await readFile(file);
+    await page.goto(new URL('proof.html',server.resolvedUrls.local[0]).href);
+    const name = basename(file)==='model.glb' ? basename(dirname(file)) : basename(file,'.glb');
+    const result = await page.evaluate(async ({save,name}) => {
+      const T = await import('/node_modules/three/build/three.module.js');
+      const { GLTFLoader } = await import('/node_modules/three/examples/jsm/loaders/GLTFLoader.js');
+      const { applyBeastVariant: apply, beastRegions, beastTiers } = await import('/coat.mjs');
+      const { scene:model, animations } = await new GLTFLoader().loadAsync('/model.glb');
+      const renderer = new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});
+      renderer.toneMapping = T.ACESFilmicToneMapping;
+      const size = save ? 320 : 168;
+      renderer.setSize(size,size);
+      const gl = renderer.getContext();
+      const studio = new T.Scene();
+      studio.background = new T.Color(0x161d21);
+      studio.add(model,new T.HemisphereLight(0xe0ebff,0x51443a,1.1));
+      for (const [rgb,power,x,y,z] of [[0xffdfb7,2.7,-2,3,4],[0xa6caed,1.8,3,2,-2],[0xeab291,.65,-2,.2,-3]]) {
+        const light = new T.DirectionalLight(rgb,power);
+        light.position.set(x,y,z);
+        studio.add(light);
+      }
+      const box = new T.Box3().setFromObject(model,true);
+      const center = box.getCenter(new T.Vector3());
+      const dims = box.getSize(new T.Vector3());
+      const r = Math.max(dims.x,dims.y,dims.z)*.58;
+      const camera = new T.OrthographicCamera(-r,r,r,-r,r*.01,r*10);
+      camera.position.copy(center).add(new T.Vector3(.4,.4,1).multiplyScalar(r*3));
+      camera.lookAt(center);
+      const originals = new Map();
+      model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
+      const sheet = document.createElement('canvas');
+      sheet.width = size*5;
+      sheet.height = (size+28)*Math.ceil((beastRegions.length+7)/5);
+      const ctx = sheet.getContext('2d');
+      ctx.fillStyle='#10171a';
+      ctx.fillRect(0,0,sheet.width,sheet.height);
+      ctx.fillStyle='#f7e5bc';
+      ctx.font='15px sans-serif';
+      ctx.fillStyle='#e4c785';
+      ctx.font='14px sans-serif';
+      ctx.fillText('THE HOLLOW MARCH',18,108);
+      ctx.font='bold 29px serif';
+      ctx.fillStyle='#f8e9cc';
+      ctx.fillText(name.replace(/[-_]/g,' ').replace(/\b\w/g,c=>c.toUpperCase()),18,152,size-34);
+      ctx.font='16px sans-serif';
+      ctx.fillText('22 regional coats',18,194);
+      ctx.fillText('Copper, silver and gold ranks',18,221);
+      ctx.font='15px sans-serif';
+      let index=1;
+      function render(label) {
+        renderer.render(studio,camera);
+        if(label && save) {
+          const x=(index%5)*size,y=Math.floor(index/5)*(size+28);
+          ctx.drawImage(renderer.domElement,x,y);
+          ctx.fillText(label,x+10,y+size+18,size-20);
+          index++;
+        }
+        const pixels = new Uint8Array(size*size*4);
+        gl.readPixels(0,0,size,size,gl.RGBA,gl.UNSIGNED_BYTE,pixels);
+        if(gl.getError()!==gl.NO_ERROR) throw Error('WebGL error on '+label);
+        return pixels;
+      }
+      function difference(a,b) {
+        let count = 0;
+        for(let i=0;i<a.length;i+=4) {
+          if(Math.abs(a[i]-b[i])+Math.abs(a[i+1]-b[i+1])+Math.abs(a[i+2]-b[i+2])>18) count++;
+        }
+        return count;
+      }
+      const baseline = render('Original');
+      const samples = [];
+      let minDiff = Infinity;
+      for(const {id,label} of beastTiers.slice(1)) {
+        apply(model,'original',id);
+        if(difference(baseline,render(label))<20) throw Error('No original tier '+label);
+      }
+      for(const {id,label} of beastRegions.slice(1)) {
+        apply(model,id,1);
+        const pixels = render(label);
+        for (const prev of [baseline,...samples]) minDiff=Math.min(minDiff,difference(prev,pixels));
+        if(minDiff<50) throw Error('Missing or duplicate coat at '+label+' ('+minDiff+')');
+        samples.push(pixels);
+      }
+      const ranks = [samples[0]];
+      for(const {id,label} of beastTiers.slice(1)) {
+        apply(model,beastRegions[1].id,id);
+        const pixels = render('Hearthmere · '+label);
+        for(const prev of ranks) if(difference(prev,pixels)<20) throw Error('Missing rank '+label);
+        ranks.push(pixels);
+      }
+      const attack = animations.find(x=>x.name==='Attack');
+      if (attack) {
+        const mixer=new T.AnimationMixer(model);
+        const action=mixer.clipAction(attack).play();
+        mixer.setTime(.55*attack.duration);
+        if(difference(ranks.at(-1),render())<20) throw Error('Frozen animation');
+        action.stop();
+      }
+      const materials = new Set();
+      for(const [mesh,original] of originals) {
+        for(const m of [mesh.material].flat()) if(![original].flat().includes(m)) materials.add(m);
+      }
+      let disposed=0;
+      for(const m of materials) m.addEventListener('dispose',()=>disposed++);
+      apply(model);
+      if(disposed!==materials.size || !disposed) throw Error('Material leak');
+      for(const [mesh,original] of originals) if(mesh.material!==original) throw Error('Failed to restore original');
+      const reset = render();
+      if(baseline.some((byte,i)=>byte!==reset[i])) throw Error('Original image changed');
+      renderer.dispose();
+      renderer.forceContextLoss();
+      return {minDiff,disposed,sheet:save?sheet.toDataURL():null};
+    },{save:Boolean(proof),name});
+    assert.deepEqual(errors,[]);
+    if(proof) await sharp(Buffer.from(result.sheet.split(',')[1],'base64'))
+      .webp({quality:90}).toFile(resolve(proof,name+'.webp'));
+    console.log(file,ids.size-1,'regions, 4 ranks, minimum changed pixels',result.minDiff,'materials released',result.disposed);
+  }
+} finally {
+  await browser?.close();
+  await server.close();
+}
