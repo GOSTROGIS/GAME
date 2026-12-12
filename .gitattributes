@@ -22,3 +22,5 @@ actor-production/work/** -text
 actor-production/outputs/** -text
 actor-production/**/*.png filter=lfs diff=lfs merge=lfs -text
 actor-production/**/*.html filter=lfs diff=lfs merge=lfs -text
+actor-production/work/march-handoff/**/*.zip filter=lfs diff=lfs merge=lfs -text
+actor-production/work/march-handoff/*.zip filter=lfs diff=lfs merge=lfs -text
