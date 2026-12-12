@@ -1,3 +1,4 @@
+import {registerIllustrations} from './register-art.mjs';
 import directory from '../../packages/content/src/faction-registers.json' with {type:'json'};
 import {beastRegions} from '../../site/fight/beast-variants.mjs';
 import {saintIds,saintBeasts} from './procession.mjs';
@@ -56,7 +57,8 @@ export function verifyRegisters(cast,factions,otherIds=[]){
   }
 }
 
-export async function publishRegisters({link,e,section,shell,para,tools,file,detail},cast,factions){
+export async function publishRegisters({image,link,e,section,shell,para,tools,file,detail},cast,factions){
+  const plate=await registerIllustrations(houses,image,e);
   const people=new Map(cast.map(x=>[x.id,x]));
   const profile=id=>link('characters/cast/'+id+'/');
   const href=id=>link(registerPath(id));
@@ -79,16 +81,20 @@ export async function publishRegisters({link,e,section,shell,para,tools,file,det
       const tags=[x.name,x.role,x.kind,x.region,x.look,x.story,x.epithet,foe?.name,beast?.name,people.get(x.saintId)?.name];
       const saint=people.get(x.saintId);
       const ward=saintBeasts.find(y=>y.keeper===x.saintId);
-      const paired=beast?'<p>Opposes <a href="'+profile(saint.id)+'">'+e(saint.name)+'</a> and <a href="'+link('bestiary/forms/'+ward.id+'/')+'">'+e(ward.name)+'</a>.</p><aside id="'+e(beast.id)+'"><span class="eyebrow">Bound beast</span><h4>'+e(beast.name)+'</h4>'+para(beast.look)+para(beast.story)+detail('Encounter',para(beast.encounter))+'</aside>':'';
+      const paired=beast?'<p>Opposes <a href="'+profile(saint.id)+'">'+e(saint.name)+'</a> and <a href="'+link('bestiary/forms/'+ward.id+'/')+'">'+e(ward.name)+'</a>.</p><aside id="'+e(beast.id)+'"><span class="eyebrow">Bound beast</span><h4>'+e(beast.name)+'</h4>'+plate(beast.id)+para(beast.look)+para(beast.story)+detail('Encounter',para(beast.encounter))+'</aside>':'';
       const opposition=foe?'<p>Opposed by <a href="'+href(pit.id)+'#'+foe.id+'">'+e(foe.name)+' →</a></p>':'';
       const copy=illustrated?para(x.desire||x.story||x.motivations?.[0])+opposition:'<p class="traits">'+e(x.look)+'</p>'+para(x.story)+paired;
-      return '<article id="'+x.id+'" class="folio" '+searchable(tags,category)+'><span class="eyebrow">'+e(x.role||x.epithet||category)+'</span><h3>'+title+'</h3>'+(x.kind?para(x.kind+' · '+x.region):'')+copy+'</article>';
+      return '<article id="'+x.id+'" class="folio" '+searchable(tags,category)+'><span class="eyebrow">'+e(x.role||x.epithet||category)+'</span><h3>'+title+'</h3>'+plate(x.id)+(x.kind?para(x.kind+' · '+x.region):'')+copy+'</article>';
     });
     const archive=['the_afterward','order_of_the_last_bed'].includes(h.id)?'<p><a href="'+link('factions/'+h.id+'/')+'">Illustrated chapter →</a></p>':'';
     const lineage=h.formerly?'<p class="traits">Recorded in older accounts as '+e(h.formerly)+'.</p>':'';
     const preface='<section class="shell section"><p><a href="'+link('factions/')+'">← All factions</a></p><div class="blazon">'+sigil(h)+'<div><span class="eyebrow">'+e(h.region)+'</span><h1>'+e(h.name)+'</h1>'+lineage+'</div></div><div class="chapter"><div>'+para(h.opening)+para(old?.ethos||old?.publicDoctrine)+para(old?.publicGoal||old?.indispensableTruth)+archive+'</div><div>'+detail('What the witnesses saw',para(h.secret)+para(old?.hiddenConflict||old?.unforgivableMethod))+'<p>Follow the trail · '+go(h.thread)+'</p></div></div></section>';
     await file(registerPath(h.id)+'index.html',shell(h.name,preface+section('The register',tools()+'<div class="register">'+rows.join('')+'</div>','54 members'+(h===pit||h.id==='order_of_the_last_bed'?' and 20 companion beasts':'')),'Factions',h.opening));
   }
-  return section('The missing roll',para('At the ninth stroke, a patient in the pearl ward heard his own funeral through the headboard. By morning the discharge roll was gone. A print in yellow wax survived on the copy. A badger took the print into evidence. Miles below the court, a paper wolf was licking yellow wax from its paw.')+'<p class="trails">'+[pit.id,'order_of_the_last_bed',court.id].map(go).join(' ')+'</p>')+
+  return section('The missing roll',para('At the ninth stroke, a patient in the pearl ward heard his own funeral through the headboard. By morning the discharge roll was gone. A print in yellow wax survived on the copy. Justice Maud Trefoil took the print into evidence. On the back of the seal she found six narrow hoofprints, each smaller than a grain of rye. Miles below the court, a paper wolf was licking yellow wax from its paw.')+'<p class="trails">'+[
+      '<a href="'+href(pit.id)+'#vathriel">The stolen book →</a>',
+      '<a href="'+profile('vesper_cant')+'">Vesper Cant’s testimony →</a>',
+      '<a href="'+href(court.id)+'#maud_trefoil">The circuit justice →</a>',
+    ].join(' ')+'</p>')+
     section('Factions of the Reach',tools([...new Set(directory.map(x=>x.region))].sort())+'<div class="register">'+tiles.join('')+'</div>','Find a faction, a member or a companion beast across 22 regions.');
 }

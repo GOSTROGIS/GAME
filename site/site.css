@@ -95,3 +95,12 @@ main:has(.register) .section.shell {padding-inline:clamp(1rem,4vw,4rem)}
   .blazon {gap:.85rem}
   .blazon h1 {overflow-wrap:anywhere}
 }
+.register-art {display:block;margin:1rem 0;text-decoration:none}
+.register-art img {display:block;width:100%;height:auto;border:1px solid var(--line)}
+.register-art:hover img,.register-art:focus-visible img {border-color:var(--gold)}
+.register-art span {display:block;margin-top:.5rem;font-size:.84rem;letter-spacing:.04em}
+.folio aside {scroll-margin-top:10rem}
+@media (min-width:760px) {
+  .folio:not([hidden]):has(> .register-art):has(aside) {grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:2rem;align-content:start}
+  .folio:has(> .register-art) > aside {grid-column:2;grid-row:1/10;border:0;margin:0;padding:0}
+}

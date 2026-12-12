@@ -1,3 +1,4 @@
+import {registerArt} from './register-art.mjs';
 import { currentFaction } from '../../packages/content/src/faction-names.js';
 import {registers,registerPath} from './factions.mjs';
 import {marchCast,marchPeople,marchEnemies,marchMutants,marchArtRecords,marchArt,marchPath} from './march-roster.mjs';
@@ -112,6 +113,11 @@ for(const house of registers){
   const page=await readFile(resolve(out,registerPath(house.id),'index.html'),'utf8');
   if(!factionPage.includes(base+registerPath(house.id))||!factionPage.includes(house.name)||
       (page.match(/class="folio"/g)||[]).length!==54)throw Error('Bad faction register '+house.id);
+  for(const [id, art] of registerArt){
+    if(art.house!==house.id)continue;
+    const article=page.split('id="'+id+'"')[1]?.split('</'+(house.members.some(m=>m.id===id)?'article':'aside')+'>')[0];
+    if(!article?.includes('class="register-art"')||!article.includes(art.alt))throw Error('Missing register art for '+id);
+  }
   for(const member of house.members){
     if(!page.includes('id="'+member.id+'"'))throw Error('Unlisted member '+member.id);
     if(!member.saintId)continue;

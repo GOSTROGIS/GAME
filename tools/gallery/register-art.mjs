@@ -1,0 +1,31 @@
+// Keep the concept ledger independent of eligibility for the Yard.
+export const registerArt = new Map([
+  ['vathriel', {
+    house: 'ninth_hour',
+    alt: 'A horned face inside the open jaw of a six-legged bishop. His left hand clasps the stolen discharge book.',
+  }],
+  ['hearthworm', {
+    house: 'ninth_hour',
+    alt: 'A furnace grub beside an empty chair. Heat shows between the white tiles on its belly.',
+  }],
+  ['maud_trefoil', {
+    house: 'pelt_court',
+    alt: 'A silver badger in an oxblood gown carries sealed petitions and a brass pan dripping red wax.',
+  }],
+]);
+
+export const registerSource = (id, house) => 'site/factions/' + house + '/' + id + '.png';
+
+export async function registerIllustrations(houses, image, escape) {
+  const plates = new Map();
+  for (const [id, {house, alt}] of registerArt) {
+    const members = houses.get(house)?.members ?? [];
+    const subject = members.flatMap(x => x.beast ? [x, x.beast] : [x]).find(x => x.id === id);
+    if (!subject || !alt.trim()) throw Error('Unmatched register artwork for ' + id);
+    const src = escape(await image(registerSource(id, house), true));
+    plates.set(id, '<a class="register-art" href="' + src + '" aria-label="Enlarge concept painting of ' +
+      escape(subject.name) + '"><img loading="lazy" width="1000" src="' + src + '" alt="' +
+      escape(alt) + '"><span>Concept painting ↗</span></a>');
+  }
+  return id => plates.get(id) ?? '';
+}
