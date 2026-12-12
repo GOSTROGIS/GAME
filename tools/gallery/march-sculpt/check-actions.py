@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "armistice_giant": (106, 42, 84, 24, 86, 68),
+    "marshlight_midwife": (96, 36, 72, 19, 72, 54),
+    "ash_husk": (96, 38, 70, 22, 72, 58),
+    "razorwing_moth": (72, 24, 64, 18, 60, 48),
+    "the_unentered": (112, 40, 76, 22, 90, 66),
+    "teth_varo": (104, 38, 68, 18, 84, 56),
     "jana_vetch": (90, 32, 54, 17, 66, 48),
     "amos_bracken": (92, 30, 52, 16, 74, 50),
     "tilla_dane": (96, 34, 58, 18, 74, 54),
@@ -92,6 +98,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "armistice_giant",
+    "marshlight_midwife",
+    "ash_husk",
+    "teth_varo",
+    "the_unentered",
     "jana_vetch",
     "amos_bracken",
     "tilla_dane",
@@ -150,6 +161,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "razorwing_moth",
     "deacon_halix_bell_of_noon",
     "mother_nacre_open_rib",
     "aisle_floater",
@@ -169,6 +181,7 @@ else:
 
 
 grips = {
+    "teth_varo": [("R.glove", "staff"), ("L.glove", "case")],
     "jana_vetch": [("Hand.-1", "Implement"), ("Hand.1", "Leads")],
     "amos_bracken": [("Hand.-1", "Implement")],
     "tilla_dane": [("Hand.1", "Implement")],
@@ -255,6 +268,8 @@ def sample(frame):
                     16 if name == "Attack" and frame == 34 else 8
                 ), (name, frame, grounded_tips)
         assert low >= -0.001, (name, frame, low)
+        if actor == "razorwing_moth":
+            assert low > 0.01, (name, frame, low)
         if actor == "cinder_snout" and name == "Attack" and 32 <= frame <= 35:
             assert 0.001 < low < 0.04, (name, frame, low)
         elif actor == "wreath_sifter" and name == "Attack" and 18 <= frame <= 47:
@@ -634,6 +649,11 @@ for name, count in timings.items():
 
         assert abs(low) < 0.001
 
+    if actor == "armistice_giant" and name == "Attack":
+        mast = np.array([f["Truce"] for f in frames]).reshape(-1, 4, 4)
+        assert 1.49 < 1.61 * np.linalg.norm(mast[46, :3, 1]) < 1.51
+        for i in (24, 46):
+            assert frames[i]["envoy.0"][7] * frames[i]["envoy.1"][7] < -0.03
     if actor == "jana_vetch" and name in ("Attack", "Victory"):
 
         lips = np.array([0.01643357, -0.16253494, 1.570173]) - np.array(
@@ -781,3 +801,25 @@ for name, count in timings.items():
             + Matrix.Rotation(0.427, 3, "X") @ Vector((-0.097, 0.028, 0.031)),
         )
         assert (hammer - slate).length < 0.0001
+    if actor == "the_unentered" and name == "Attack":
+        t = frames[31]
+        for i, angle in enumerate([-0.119, 0.979, 0.478, -0.119, -0.478, -0.97, 0.219]):
+            bone = "tablet." + str(i)
+            a = np.array(t[bone]).reshape((4, 4))
+            M = np.array(rig.data.bones[bone].matrix_local)
+            rot = (a @ np.linalg.inv(M))[:3, :3]
+            width = rot @ np.array([np.cos(angle), np.sin(angle), 0])
+            print(bone, "edge-on", width.round(3))
+            assert abs(width[0]) < 0.01
+        for j in range(2):
+            ash = np.array(frames[44]["ash." + str(j)]).reshape((4, 4))
+            assert abs(ash[0, 3]) < 0.085 and ash[1, 3] < -2.64
+    if actor == "teth_varo":
+        if name == "Attack":
+            assert {"case", "lid", "staff", "Prohibition"} <= moving
+            stamp = np.array([f["Prohibition"] for f in frames]).reshape(-1, 4, 4)
+            assert np.max(np.abs(stamp[36, :3, 3] - [0, -1.471, 1.29])) < 0.001
+            assert np.linalg.norm(stamp[36, :3, 0]) > 0.995
+            assert np.linalg.norm(stamp[56, :3, 0]) < 0.001
+        if name != "Move":
+            assert all(distance(f["R.foot"], first["R.foot"]) < 1e-4 for f in frames)

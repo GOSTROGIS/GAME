@@ -1,6 +1,6 @@
 # Growth in the Sill Yard
 
-A win earns 120 marks. Vesper Cant pays 160 for surviving her longer, locked attack. Each beast tier above the first adds 30. Open **Growth** between fights to spend marks on the Bell Warden. Each rank advances one level. The first costs 100, then each costs five more. The minus button refunds the last rank price regardless of which attribute you reduce. This lets you try different builds against the same opponent.
+A win earns 120 marks. Vesper Cant pays 160 for surviving her longer, locked attack. Each beast or boss tier above the first adds 30. Open **Growth** between fights to spend marks on the Bell Warden. Each rank advances one level. The first costs 100, then each costs five more. The minus button refunds the last rank price regardless of which attribute you reduce. This lets you try different builds against the same opponent.
 
 The practice yard saves the earned total and six allocations on this browser. It validates the saved budget before use and lets you keep training in memory if browser storage is unavailable. Changing gear costs no marks. A loss leaves your marks intact.
 
@@ -34,7 +34,9 @@ Gear bonuses apply after growth. Weight above capacity multiplies speed by capac
 
 In the earlier bestiary, the Moonless Netling’s field note identifies a small amphibian. The Undertow Harpooner belongs to the same family but keeps a humanoid frame. Check the art when the family label obscures anatomy. Draft Taster’s segmented back moves on paired legs, while the Crucible Centurion carries an armoured vessel on four legs. They get different profiles despite sharing the same armoured family tag. Animated buildings, colonies and free-floating spirits also receive body ratings, consistent with March golems and wraiths. The House That Cares has mass +6 and plating +4, but loses speed to carry that weight.
 
-Each tier above one adds 12% of base health, 8% of base damage and two poise. Bonuses add linearly, so tier four has 36% extra health and 24% extra damage before rounding. Tier leaves speed and attack timing alone. A player who learns a tell in one region can use it in another. For example, Knucklelatch has mass +1, plating +2, agility 0 and impact +1. Its first tier preserves 115 health, 24 damage and 1.65 speed.
+The Armistice Giant’s two envoys share one coat and a spine knotted around a flagpole. Their combined weight gives the paired body +4 mass, +2 plating and +5 impact. Their opposing strides cost one agility. The Razorwing Moth uses the light, agile moth profile. Ash Husk, Marshlight Midwife and Teth Varo each have a single humanoid frame and retain the common growth curve. The Unentered spends each set of ten training ranks on three vigor, two resolve, one endurance and four focus.
+
+Each beast tier above one adds 12% of base health, 8% of base damage and two poise. Bonuses add linearly, so tier four has 36% extra health and 24% extra damage before rounding. Tier leaves speed and attack timing alone. A player who learns a tell in one region can use it in another. For example, Knucklelatch has mass +1, plating +2, agility 0 and impact +1. Its first tier preserves 115 health, 24 damage and 1.65 speed.
 
 Run `node --test tools/gallery/test-yard-stats.mjs` for catalog coverage, equal growth, legacy tuning, ranks, equipment load and beast tiers. Run `node tools/gallery/test-fight.mjs` for the two original encounters.
 

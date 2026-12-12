@@ -8,7 +8,16 @@ export const opponents={
   'vesper-cant':{name:'Vesper Cant',reach:4.15,halfWidth:.63,engage:3.3,attack:1.8,impact:1,hit:17/30,brief:'Vesper folds her wings before Last Absolution. Leave the gold lane or evade as her wings sweep open. Strike during her recovery.'}
 };
 function actor(kind,x,z,stats) {
-  return {kind,x,z,angle:kind==='player'?Math.PI/2:-Math.PI/2,stats,hp:stats.hp,stamina:stats.stamina,
+  // Allocate the displayed damage once. A missed graze loses its own
+  // share instead of carrying extra damage into a later contact.
+  let spent=0;
+  const strikes=(stats.grazes??[]).map(({time,share})=>{
+    const damage=Math.min(stats.damage-spent,Math.round(stats.damage*share));
+    spent+=damage;
+    return {time,damage};
+  });
+  strikes.push({time:stats.impact,damage:stats.damage-spent});
+  return {kind,x,z,strikes,strike:0,angle:kind==='player'?Math.PI/2:-Math.PI/2,stats,hp:stats.hp,stamina:stats.stamina,
     clip:'Idle',age:0,version:0,hitDone:false,cooldown:0,evade:0,evadeCooldown:0,dx:0,dz:0};
 }
 export function encounter(opponent='knucklelatch',{growth,gear,enemyGear,tier=1}={}) {
@@ -19,7 +28,7 @@ export function encounter(opponent='knucklelatch',{growth,gear,enemyGear,tier=1}
 }
 function change(a,clip,force=false) {
   if(a.clip===clip&&!force)return;
-  a.clip=clip;a.age=0;a.version++;a.hitDone=false;
+  a.clip=clip;a.age=0;a.version++;a.strike=0;a.hitDone=false;
 }
 const distance=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
 function face(a,b){a.angle=Math.atan2(b.x-a.x,b.z-a.z);}
@@ -32,16 +41,18 @@ function attack(a,b){
   face(a,b);change(a,'Attack',true);
 }
 function impact(world,a,b){
-  a.hitDone=true;
+  const {damage}=a.strikes[a.strike++];
+  a.hitDone=a.strike===a.strikes.length;
   const d=distance(a,b),alignment=((b.x-a.x)*Math.sin(a.angle)+(b.z-a.z)*Math.cos(a.angle))/Math.max(.001,d);
   const forward=d*alignment,side=(b.x-a.x)*Math.cos(a.angle)-(b.z-a.z)*Math.sin(a.angle);
   const inside=a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(side)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
-  if(!inside||b.evade>0)return;
-  b.hp=Math.max(0,b.hp-a.stats.damage);
-  const committed=b.clip==='Attack'&&!b.hitDone;
+  if(!inside||b.evade>0||!damage)return;
+  b.hp=Math.max(0,b.hp-damage);
+  // The first tap opens a counter window through the rest of a flurry.
+  const committed=b.clip==='Attack'&&b.strike===0;
   const protectedTell=committed&&b.kind==='enemy'&&world.opponent==='vesper-cant';
   const poise=b.stats.poise+(committed&&b.stats.key?5:0);
-  const stagger=!protectedTell&&a.stats.damage>=poise;
+  const stagger=a.hitDone&&!protectedTell&&damage>=poise;
   if(stagger){change(b,'Hit',true);b.cooldown=b.kind==='enemy'?.46:.12;}
   world.flash=.18;
   world.message=b.kind==='enemy'?(stagger?'Guard broken':'Guard holds'):
@@ -76,6 +87,6 @@ export function step(world,input,dt){
   if(gap<.93){const nx=gap>.001?(p.x-e.x)/gap:1,nz=gap>.001?(p.z-e.z)/gap:0;
     walk(p,nx,nz,(.93-gap)*.5,1);walk(e,-nx,-nz,(.93-gap)*.5,1);}
   for(const [a,b] of [[p,e],[e,p]]){
-    if(world.phase==='playing'&&a.clip==='Attack'&&!a.hitDone&&a.age>=a.stats.impact)impact(world,a,b);
+    if(world.phase==='playing'&&a.clip==='Attack'&&!a.hitDone&&a.age>=a.strikes[a.strike].time)impact(world,a,b);
   }
 }

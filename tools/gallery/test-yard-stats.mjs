@@ -34,7 +34,7 @@ test('the catalog and complete March roster accept the same battle API',()=>{
 
 test('every humanoid can buy an identical build, including a trained saint',()=>{
   const final=battleStats('bell_warden',{growth:Object.fromEntries(attributes.map(k=>[k,50]))});
-  for(const actor of [...roster.people,...roster.mutants,...order.saints,'vesper_cant','orderless_pikeman']){
+  for(const actor of [...roster.people,...roster.mutants,...order.saints,'vesper_cant','orderless_pikeman','teth_varo','ash_husk','marshlight_midwife']){
     const initial=battleStats(actor);
     assert.equal(initial.anatomy,null);
     const growth=Object.fromEntries(attributes.map(k=>[k,maxRank-initial.attributes[k]]));
@@ -73,6 +73,7 @@ test('field notes and body plan take precedence over broad family tags',()=>{
     crypt_assembler:'colony', draft_taster:'centipede', hawser_hand:'creeper',
     crucible_centurion:'carapace', house_that_cares:'bastion', urn_whisper:'wraith',
     root_fingerling:'creeper', marrow_factor:'chain', fleet_one_shadow:'vessel',
+    armistice_giant:'paired', razorwing_moth:'moth',
   };
   for(const [id,form] of Object.entries(expected)){
     const row=BESTIARY.find(a=>a.id===id);
@@ -83,6 +84,8 @@ test('field notes and body plan take precedence over broad family tags',()=>{
   for(const id of ['undertow_harpooner','lantern_gilled_raider','quenchless_smith','wax_nurse','pallid_sexton']){
     assert.deepEqual(battleStats(id,{tier:4,growth:{focus:2}}),battleStats('alma_tern',{growth:{focus:2}}));
   }
+  const paired=battleStats('armistice_giant'),soldier=battleStats('orderless_pikeman');
+  assert(paired.poise>soldier.poise && paired.speed<soldier.speed && paired.damage>soldier.damage);
   const house=battleStats('house_that_cares'),netling=battleStats('moonless_netling');
   assert(house.poise>netling.poise && house.speed<netling.speed);
 });

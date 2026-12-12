@@ -3,6 +3,39 @@
 // Each boss tier buys ten ordinary ranks, without drawing on the player's marks.
 export const ranksPerTier=10;
 export const legacyProfiles={
+  marshlight_midwife:{
+    group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
+    move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],
+    recovery:.78
+  },
+  ash_husk:{
+    group:'bestiary',name:'Ash Husk',region:'Graven March',
+    move:[41,1.8,0,2.58,'The arms spread. Two grazes precede the final blow.'],
+    grazes:[[25,.2],[32,.2]],
+    response:'Counter now or roll clear of the last blow.',
+    recovery:1.14
+  },
+  razorwing_moth:{
+    group:'bestiary',name:'Razorwing Moth',region:'Cinderward',
+    move:[37,1.95,0,2.5,'The wings meet overhead. Sidestep the fan of glass.',.83],
+    recovery:.64
+  },
+  the_unentered:{
+    group:'bosses',catalog:'bestiary',name:'The Unentered',region:'Hearthmere',
+    training:{vigor:3,endurance:1,resolve:2,focus:4},
+    move:[44,3.9,0,3.29,'The tablets turn edge-on. Leave the marked lane.',.73],
+    recovery:.95
+  },
+  armistice_giant:{
+    group:'bestiary',name:'Armistice Giant',region:'Graven March',
+    move:[46,2.13,0,3.28,'The envoys trade places. Cross the glowing line.',.46],
+    recovery:1.05
+  },
+  teth_varo:{
+    group:'cast',name:'Teth Varo',region:'Cinderward',
+    move:[36,2.12,0,2.31,'The writ case opens. Sidestep the red seal.',.6],
+    recovery:.75
+  },
   deacon_halix_bell_of_noon:{
     group:'bosses',name:'Deacon Halix',
     training:{vigor:3,endurance:1,strength:1,dexterity:1,resolve:1,focus:3},

@@ -10,6 +10,28 @@
       "Yield": 56
     }
   },
+  "891c677ee570bc559c139d28789ba67e1fb87aa84466e37efbffcab453443174": {
+    "key": "bestiary/armistice_giant",
+    "frames": {
+      "Idle": 106,
+      "Move": 42,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 86,
+      "Yield": 68
+    }
+  },
+  "99f81451db19277c5600349a38ecd1130102c4dbc06673acb3798c5d061678a5": {
+    "key": "bestiary/ash_husk",
+    "frames": {
+      "Idle": 96,
+      "Move": 38,
+      "Attack": 70,
+      "Hit": 22,
+      "Victory": 72,
+      "Yield": 58
+    }
+  },
   "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e": {
     "key": "bestiary/barrow_breaker",
     "frames": {
@@ -120,6 +142,17 @@
       "Yield": 40
     }
   },
+  "ad7abd2693105a636bfb199a16ab2ef6b737f02aa67fefe72927c991ad212e61": {
+    "key": "bestiary/marshlight_midwife",
+    "frames": {
+      "Idle": 96,
+      "Move": 36,
+      "Attack": 72,
+      "Hit": 19,
+      "Victory": 72,
+      "Yield": 54
+    }
+  },
   "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3": {
     "key": "bestiary/mound_knocker",
     "frames": {
@@ -151,6 +184,17 @@
       "Hit": 16,
       "Victory": 54,
       "Yield": 44
+    }
+  },
+  "9078ca8a635559e078e9ec56fa6f74c34aa99166b9f8d5391addc1146a0886aa": {
+    "key": "bestiary/razorwing_moth",
+    "frames": {
+      "Idle": 72,
+      "Move": 24,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 60,
+      "Yield": 48
     }
   },
   "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf": {
@@ -228,6 +272,17 @@
       "Hit": 14,
       "Victory": 46,
       "Yield": 36
+    }
+  },
+  "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5": {
+    "key": "bestiary/the_unentered",
+    "frames": {
+      "Idle": 112,
+      "Move": 40,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 90,
+      "Yield": 66
     }
   },
   "22c522d9e4020598bd7a47b23ccf0cd7bad8dbdac74627c193851da33fef79a2": {
@@ -690,6 +745,17 @@
       "Hit": 17,
       "Victory": 65,
       "Yield": 51
+    }
+  },
+  "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4": {
+    "key": "cast/teth_varo",
+    "frames": {
+      "Idle": 104,
+      "Move": 38,
+      "Attack": 68,
+      "Hit": 18,
+      "Victory": 84,
+      "Yield": 56
     }
   },
   "0c8338db8f572edb06d0e97706412e05d90efba8240800a0422d7e1e7d745802": {

@@ -82,5 +82,89 @@
       "combat": "008f2a18bca109fde25c8c2dd6c6014c025e3fd471aedfd3291dd1371c145c86"
     },
     "sheetSha256": "4515d708267473dc00e62acda89167cafa14354db90e1804efd09f0a0837534c"
+  },
+  "bestiary/armistice_giant": {
+    "sha256": "891c677ee570bc559c139d28789ba67e1fb87aa84466e37efbffcab453443174",
+    "portrait": "assets/bestiary/forms/march-deserters/armistice-giant-v1.png",
+    "portraitSha256": "3d71103df5e943a13a5b57ce7fc9c8f74e89696edb9f74d9bc1c41aed5f25112",
+    "silhouette": "Two masks turn in opposition above separate collars. From the side the shared banner and curved breastplate carry their depth through both turns. Minor cloth overlap at full extension.",
+    "rear": "The braided medallion and border trim give the joined back a centerline below the two necks. Shared hem settles after the lunge.",
+    "views": {
+      "study": "568712b5dbc5b853d9fc228c5767ce9f0a38f5bba8ae891915cc23077266cd75",
+      "side": "0529d26e5949ef24a8d137167a44561ccbec358cab9acb5f60f8a772134a6bcb",
+      "rear": "c936fb3d1d0db673259e7bb183425888553109fe78dca7be918027b8307738c4",
+      "combat": "0520e927ab6ad0fed85580dd78bd8729e897dd7f7b27522a0941f3a71b9d6c4a"
+    },
+    "sheetSha256": "c39c848a405967f70fbf01e494380dfd9322340a0c7fe9a7a6fd3691f1720e6a"
+  },
+  "bestiary/razorwing_moth": {
+    "sha256": "9078ca8a635559e078e9ec56fa6f74c34aa99166b9f8d5391addc1146a0886aa",
+    "portrait": "assets/bestiary/forms/glasswood/razorwing-moth-v1.png",
+    "portraitSha256": "150c6be021e3e619d21a413e1fa510fba6dce3fd8f28bb3d71c4e8397ddca343",
+    "silhouette": "Two translucent wing planes fold above a new rounded thorax. The antennae remain legible from the combat angle and the nine chips spread beyond the head.",
+    "rear": "Veins and edge detail read across the open wings. The segmented abdomen tapers under the roots, with fine filaments extending past the silhouette.",
+    "views": {
+      "study": "3c9ddc53cfbbce62b3add2123c2238e71efa7101ebbded9a03291b091b82db82",
+      "side": "5b9d3164772c8c92f7120500092ca0efec7b1e8ef4463c97ce662d8661b2d7ee",
+      "rear": "e5d3ce9bd228235599395fa67273ce1b2f499c5fb3a0866ed98e4723b7cdca04",
+      "combat": "dbf8ffb06633814e953ccf42358fba80404c72905a4db0b42c09ec4d34f648cb"
+    },
+    "sheetSha256": "cf8d41a26c81d3f4085487eec0b0f0b9489a6a6c115ca918918ff534b1d9d277"
+  },
+  "bestiary/marshlight_midwife": {
+    "sha256": "ad7abd2693105a636bfb199a16ab2ef6b737f02aa67fefe72927c991ad212e61",
+    "portrait": "assets/bestiary/forms/reed-coven/marshlight-midwife-v1.png",
+    "portraitSha256": "dd06531c73cc2dd0e5b2add9665ac24d51666a9cce4a64b036eaca1d08cde2d1",
+    "silhouette": "A layered, split mask and separate hands frame the lights. In profile the veil falls behind the head while the wisps travel forward.",
+    "rear": "The drapery covers the shoulders continuously. Lit points remain distinct around the dark fabric. Some painted folds soften on the sides.",
+    "views": {
+      "study": "8b625bc2a2f12f95646708a7d96d0b638f7e040cdd8f6f98f3e0ee1dc3e38f6e",
+      "side": "a9efe0d58d8d99b0a3dc5d61007b38a6899dda3914b1581b73d64f186aa2b2af",
+      "rear": "892a91be5907c6a0f90ebe0cb6acf6ffa2ed8ecf34a636982ddb2a998a4d2bb0",
+      "combat": "bae09b8850eb90f763e7a2d0965d4e832d6e40e96c77e0951182618b14e56384"
+    },
+    "sheetSha256": "acdfe838ef8170fc0d0a682988b6bb2491677081bd3da0dde09930df7880d206"
+  },
+  "bestiary/ash_husk": {
+    "sha256": "99f81451db19277c5600349a38ecd1130102c4dbc06673acb3798c5d061678a5",
+    "portrait": "assets/bestiary/forms/ashbound/ash-husk-v1.png",
+    "portraitSha256": "f7a45ecfe869092745de40b7288556b4a846a72ce014c9feb80e157e6b7b6175",
+    "silhouette": "Hollow cheeks and a raised collar above a hanging tablet. Sleeves have separate trailing folds, with articulated fingers hanging below each cuff. Check the three reaching poses.",
+    "rear": "Crossed leather straps meet above a looped binding at the waist. The dark skirt retains visible folds and a torn edge. Some sleeve folds stretch in profile.",
+    "views": {
+      "study": "54e4adee084ad0a00fc3180e6c737b49a4df82c3276a8b12ee26bb41be9e9669",
+      "side": "e94fc7c8c4f1155c4b48d00680c593cd299a39c8fbaffcfdc96bd4f647b13ff8",
+      "rear": "86840fa7b4c1994949e514166242579e9639668c3cfe0c417e44b9617ff94911",
+      "combat": "2d032e8cb1a790b3b55c8437f7ccc58093cde2287dc51654be77709274cbb4a6"
+    },
+    "sheetSha256": "c2c57393b8d7dbd40c04ace61db5ca17db02635d100b8dec468d7fa929d81e23"
+  },
+  "bestiary/the_unentered": {
+    "sha256": "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5",
+    "portrait": "assets/bestiary/forms/ashbound/the-unentered-v1.png",
+    "portraitSha256": "1783289a73dae9df2cf6c9486e6585fbcd770aaa979237010fbd6c4547f66f2c",
+    "silhouette": "An open black hood surrounded by seven individual tablets. The collar encloses the void in profile. The projecting shoulders stand clear of the arms.",
+    "rear": "A ribbed spine runs between the shoulder caps. The cape broadens into a broken hem, with both boots visible below it. Tablets turn independently.",
+    "views": {
+      "study": "1d18a7315a4ca3b6e77f0c11459d9bb2c05236dc2d6dc0696d10834e39f674be",
+      "side": "4865cb8e7a895b0f0b6e1acf465f34afb42e1ed69722a405687e388fd76b18c2",
+      "rear": "ae50db0d4b73c3ed908164d37070719f4e90143e95ee4f84bc168971c038af49",
+      "combat": "e0c36a0f5f075535e8ec6f50160067bc0cac168dbf18ea63d4427b7199defeb9"
+    },
+    "sheetSha256": "d733d7f61f253de574c771ddd4312447e3d2fee017a3fde78b938d92100a6970"
+  },
+  "cast/teth_varo": {
+    "sha256": "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4",
+    "portrait": "assets/characters/npcs/exact-word/teth-varo-v1.png",
+    "portraitSha256": "9bd3394e1de9819e01e743330b6ea9ca2c692741cc0fadae1e18178ac056b462",
+    "silhouette": "The sculpted nose, cheeks and brow project beyond a standing collar. Gloved hands close around the case and staff. The case hinge opens for the seal.",
+    "rear": "The triangular back panel carries a circular emblem and orange piping. Bound sleeves stand apart from the pleated split coat and short rear hair.",
+    "views": {
+      "study": "6e76d96160624076bc8a6dfa2a7f47b5be3451b1167443c5c9b01f62c4c68f76",
+      "side": "31a454500bfbe71487c61c948e3ef763659f2deb78b279c6ad600f320a8b043b",
+      "rear": "3a3adc9aab3c3b5424530436eb504c0dcc07a066a11e6b4c6d24af91c5607f3c",
+      "combat": "a29a9b4a9bbaf2648d4d12baaf1f978b2a517442e282bb7d7f8bc40f5400067e"
+    },
+    "sheetSha256": "b40970f22bdc1516eb58c38c015ad3d910f0accbf9cb2a4dd42fb18eb2da36eb"
   }
 }

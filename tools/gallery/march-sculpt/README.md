@@ -254,7 +254,7 @@ Outside March, inspect Orderless Pikeman, Deacon Halix, Canoness Vael, Cathedral
 
 ## Earlier catalog actors
 
-The first six restored originals are kept alongside their animated successors in the production archive. Use the static authored GLB as input. The original study and the action set share a directory, with the action set in the courtyard subdirectory. Blender 4.3.2 and the helper files in this directory are required.
+The twelve restored originals are kept alongside their animated successors in the production archive. Use the static authored GLB as input. The original study and the action set share a directory, with the action set in the courtyard subdirectory. Blender 4.3.2 and the helper files in this directory are required.
 
 | Study | Script | Second joint | Motion review |
 | --- | --- | --- | --- |
@@ -264,6 +264,12 @@ The first six restored originals are kept alongside their animated successors in
 | [Deacon Halix](../../../docs/animation/deacon-halix-bell-of-noon.gif) | halix.py | wing.L | Both feet stay airborne while the ribs open and the rings spread. |
 | [Mother Nacre](../../../docs/animation/mother-nacre-open-rib.gif) | nacre.py | rib.L | The three pairs of arms surround a deep hollow. Inspect the pearl seam and the lower hands from behind. |
 | [Canoness Vael](../../../docs/animation/canoness-vael-kindly-knife.gif) | vael.py | Veil | Check the separation of the leaves through Attack and Yield. All six lights should return to the hand by 59. |
+| [Armistice Giant](../../../docs/animation/armistice-giant.gif) | armistice.py | mask.1 | The two envoys cant in opposite directions. The truce border reaches 1.5 m at 46. |
+| [Razorwing Moth](../../../docs/animation/razorwing-moth.gif) | razorwing.py | wing.L | The wings meet at 21. The fan leaves the body at 31 and strikes at 37. |
+| [Marshlight Midwife](../../../docs/animation/marshlight-midwife.gif) | midwife.py | mask.left | The mask parts and the lights drift beyond the palms to meet the Warden at 40. |
+| [Ash Husk](../../../docs/animation/ash-husk.gif) | husk.py | Jaw | Check the two grazes at 25 and 32 and the committed reach at 41. |
+| [The Unentered](../../../docs/animation/the-unentered.gif) | unentered.py | tablet.2 | Seven tablets turn edge on at 31. Watch the ash at 44. |
+| [Teth Varo](../../../docs/animation/teth-varo.gif) | varo.py | lid | The gloved hands retain the case and staff as the seal expands at 36 and disappears by 56. |
 
 For example, use a sparse checkout of actor-production with the relevant draft and manifest in ../GAME-production. Restore the LFS files before opening them.
 

@@ -72,26 +72,37 @@ const moves = {
 };
 
 function catalogKey(id,group){
-  return (group==='enemies'||group==='bestiary'?'bestiary/':'cast/')+id;
+  // A field guide boss still owns a bestiary model and profile.
+  const catalog=legacyProfiles[id]?.catalog ?? (group==='enemies'||group==='bestiary'?'bestiary':'cast');
+  return catalog+'/'+id;
 }
 
 export function yardEntry(row, group, model, review, ledger, revision) {
   const key = catalogKey(row.id,group);
   if (!model?.webgl || review?.sha256 !== model.sha256 || ledger?.key !== key) return null;
   const legacy=legacyProfiles[row.id];
-  if((group==='bosses'||group==='bestiary')&&legacy?.group!==group)return null;
+  if(legacy ? legacy.group!==group : ['bosses','bestiary','cast'].includes(group))return null;
   const frames = ledger.frames;
   if (!['Idle','Move','Attack','Hit','Victory','Yield'].every(n => Number.isInteger(frames?.[n]) && frames[n]>0))
     return null;
   const [contact,reach,yaw,height,cue,shape] = legacy?.move ?? moves[row.id] ??
     [Math.round(frames.Attack*.55),1.8,0,2.16,'Step clear of the amber sweep.'];
   if (contact<1 || contact>=frames.Attack) throw Error('Review impact frame for '+key);
+  let previous=0,remaining=1;
+  const grazes=legacy?.grazes?.map(([frame,share])=>{
+    if(!Number.isInteger(frame)||frame<=previous||frame>=contact||!(share>0&&share<remaining))
+      throw Error('Review flurry for '+key);
+    previous=frame;
+    remaining-=share;
+    return {time:frame/24,share};
+  });
   const pool = shape === 'ring';
   const halfWidth = pool ? undefined : shape;
   const brief = cue+' '+(halfWidth ? 'The gold lane locks when the attack begins.' :
     pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
+    grazes,response:legacy?.response,
     engage:reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
     frames, sha256:model.sha256,
     url:'https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+revision+'/actor-production/'+model.model

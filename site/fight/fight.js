@@ -13,7 +13,7 @@ const stage=find('stage'), banner=find('banner'), start=find('start'), pause=fin
 const keys=new Set(),held=new Map(),queued={attack:false,dodge:false};
 const chooser=find('opponent'),region=find('region'),tier=find('tier');
 const params=new URLSearchParams(location.search);
-for(const [id,label] of [['people','Factionless'],['enemies','March beasts'],['mutants','The Afterward'],['bosses','Bosses'],['bestiary','Field guide']]){
+for(const [id,label] of [['people','Factionless'],['cast','Cast'],['enemies','March beasts'],['mutants','The Afterward'],['bosses','Bosses'],['bestiary','Field guide']]){
   const group=document.createElement('optgroup');
   group.label=label;
   for(const [key,entry] of Object.entries(opponents)){
@@ -278,8 +278,8 @@ async function boot(){
     let lift=half*(aspect<1?.42:.22);
     if(e.stats.key){
       lift=T.MathUtils.clamp(half-.88-.76*e.stats.height,-half*.2,half*.24);
-      // Leave room under the HUD for tall, crested bosses in portrait view.
-      if(e.stats.group==='bosses'&&e.stats.height>3&&aspect<1)lift=Math.min(lift,half*.13);
+      // Leave room under the HUD for tall, crested models in portrait view.
+      if(e.stats.height>3&&aspect<1)lift=Math.min(lift,half*.13);
       if(fighter&&weight){
         const spread=weight*T.MathUtils.clamp(half*aspect*.52-2.4,0,1.1);
         hero.root.position.x-=spread;
@@ -296,7 +296,8 @@ async function boot(){
     arc.visible=!e.stats.halfWidth&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';
     arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
     hud(p,e);
-    const warning=e.stats.cue??(holy?'Last Absolution · leave the gold lane':'Claw winding up');
+    const warning=(e.clip==='Attack'&&e.strike>0?e.stats.response:null)
+      ??e.stats.cue??(holy?'Last Absolution · leave the gold lane':'Claw winding up');
     const cue=world.phase==='playing'?(lane.visible||arc.visible?warning:world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
     if(world.phase==='won'&&awarded!==world){

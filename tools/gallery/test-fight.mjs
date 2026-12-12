@@ -1,3 +1,4 @@
+import {BESTIARY} from '../../packages/content/src/bestiary.data.js';
 import {legacyProfiles} from '../../site/fight/legacy-opponents.mjs';
 import assert from 'node:assert/strict';
 import {encounter,step} from '../../site/fight/encounter.mjs';
@@ -44,13 +45,16 @@ assert.equal(entry('old review',sample.frames),null);
 assert.equal(entry(sample.sha256,{...sample.frames,Victory:0}),null);
 assert.throws(()=>encounter('unreviewed'));
 for(const [id,profile] of Object.entries(legacyProfiles)){
-  const key=(profile.group==='bosses'?'cast/':'bestiary/')+id;
+  const key=(BESTIARY.some(row=>row.id===id)?'bestiary/':'cast/')+id;
   const model={sha256:'revision',webgl:true,model:'fixture.glb'};
   const frames={...sample.frames,Attack:profile.move[0]+12};
   const trial=(review,ledger)=>yardEntry({id,...profile},profile.group,model,review,ledger,'test');
   assert.equal(trial(undefined,{key,frames}),null);
   assert.equal(trial({sha256:'old'},{key,frames}),null);
   assert.equal(trial(model,{key:sample.key,frames}),null);
+  const other=(key.startsWith('cast/')?'bestiary/':'cast/')+id;
+  assert.equal(trial(model,{key:other,frames}),null);
+  assert.equal(yardEntry({id,...profile},'people',model,model,{key,frames},'test'),null);
   assert.equal(trial(model,{key,frames:{...frames,Victory:0}}),null);
   assert.equal(trial(model,{key,frames}).impact,profile.move[0]/24);
   if(marchOpponents[id])assert.equal(marchOpponents[id].key,key);
@@ -63,14 +67,52 @@ for(const id of roster){
     advance(w,1);assert.equal(w.enemy.clip,'Attack',id);
     return w;
   }
+  if(id==='ash_husk'){
+    // Step through all eight hit/whiff patterns on the 60 Hz simulation.
+    // A premature contact, duplicated tap or shifted final share must fail.
+    const frames=[25,32,41],damage=[5,5,13];
+    assert.deepEqual(opening().enemy.strikes.map(s=>s.time*24),frames);
+    for(let mask=0;mask<8;mask++){
+      const w=opening();
+      let hp=100;
+      for(let i=0;i<3;i++){
+        w.player.z=mask&(1<<i)?0:-2;
+        while(w.enemy.age+1/60<frames[i]/24){
+          advance(w,1);
+          assert.equal(w.player.hp,hp,id+' early contact');
+        }
+        advance(w,1);
+        if(mask&(1<<i))hp-=damage[i];
+        assert.equal(w.player.hp,hp,id+' hit mask '+mask);
+        assert.equal(w.enemy.hitDone,i===2);
+        if(i<2)assert.equal(w.player.clip,'Idle');
+      }
+      advance(w,15);
+      assert.equal(w.player.hp,hp);
+    }
+    const roll=opening();advance(roll,64);
+    advance(roll,1,{...neutral,dodge:true,z:-1});
+    assert.equal(roll.player.clip,'Dodge');
+    advance(roll,45);assert.equal(roll.player.hp,95);
+    const counter=opening();advance(counter,64);
+    advance(counter,1,{...neutral,attack:true});
+    advance(counter,40);
+    assert.equal(counter.enemy.clip,'Hit');
+    assert.equal(counter.player.hp,90);
+    assert.equal(counter.enemy.strike,0);
+    const fatal=opening();fatal.player.hp=5;advance(fatal,64);
+    assert.equal(fatal.phase,'lost');assert.equal(fatal.enemy.clip,'Victory');
+    const geared=encounter(id,{enemyGear:{damage:4}});
+    assert.equal(geared.enemy.strikes.reduce((sum,s)=>sum+s.damage,0),geared.enemy.stats.damage);
+  }
   const hit=opening(),pre=Math.ceil(move.impact*60)-1;
-  advance(hit,pre);assert.equal(hit.player.hp,100,id+' early');
+  advance(hit,pre);assert.equal(hit.player.hp,100-hit.enemy.stats.damage+hit.enemy.strikes.at(-1).damage,id+' early');
   advance(hit,2);assert.equal(hit.player.hp,100-hit.enemy.stats.damage,id+' missed');
   advance(hit,8);assert.equal(hit.player.hp,100-hit.enemy.stats.damage,id+' double damage');
   const escape=opening();
-  advance(escape,pre-4);
+  advance(escape,Math.ceil(escape.enemy.strikes[0].time*60)-5);
   advance(escape,1,{...neutral,dodge:true,z:-1});
-  advance(escape,8);assert.equal(escape.player.hp,100,id+' unavoidable');
+  advance(escape,Math.ceil((move.impact-escape.enemy.strikes[0].time)*60)+8);assert.equal(escape.player.hp,100,id+' unavoidable');
   if(legacyProfiles[id]){
     const flank=opening();
     flank.player.x=move.halfWidth?move.halfWidth+.05:0;

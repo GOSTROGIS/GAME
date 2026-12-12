@@ -26,7 +26,7 @@ Set `CHROME_PATH` to use a system browser. On software renderers, `YARD_TEST_SCA
 
 ## The older catalog
 
-The field guide and cast link to six more encounters. The three bosses spend ten ordinary growth ranks per tier. Their four training presets start at levels 11, 21, 31 and 41. Switching training leaves your Warden’s marks alone. The two bestiary creatures use the region and tier selectors. The Orderless Pikeman uses ordinary humanoid growth.
+The field guide and cast link to twelve encounters. The four bosses spend ten ordinary growth ranks per tier. Their four training presets start at levels 11, 21, 31 and 41. Switching training leaves your Warden’s marks alone. The Aisle Floater, Cathedral Stag, Razorwing Moth and Armistice Giant have regional coats and four tiers. The Orderless Pikeman, Ash Husk, Marshlight Midwife and Teth Varo use ordinary humanoid growth. The Unentered appears under Bosses and links back to the field guide.
 
 | Fighter | Tell | Contact frame at 24 fps |
 | --- | --- | --- |
@@ -36,3 +36,15 @@ The field guide and cast link to six more encounters. The three bosses spend ten
 | [Aisle Floater](https://gostrogis.github.io/GAME/fight/?opponent=aisle_floater) | Leave the aisle between the parallel ripples. | 36 |
 | [Cathedral Stag](https://gostrogis.github.io/GAME/fight/?opponent=cathedral_stag) | The head drops and the panes swing. | 28 |
 | [Orderless Pikeman](https://gostrogis.github.io/GAME/fight/?opponent=orderless_pikeman) | The banner tilts as the figure draws back. | 29 |
+| [Marshlight Midwife](https://gostrogis.github.io/GAME/fight/?opponent=marshlight_midwife) | Three lights emerge as the reed mask splits. | 40 |
+| [Ash Husk](https://gostrogis.github.io/GAME/fight/?opponent=ash_husk) | The arms spread before two grazes and a final blow. | 25, 32, 41 |
+| [Razorwing Moth](https://gostrogis.github.io/GAME/fight/?opponent=razorwing_moth) | The wings meet overhead before the glass scatters. | 37 |
+| [The Unentered](https://gostrogis.github.io/GAME/fight/?opponent=the_unentered) | The tablets turn edge-on. Step out of the ash lane. | 44 |
+| [Armistice Giant](https://gostrogis.github.io/GAME/fight/?opponent=armistice_giant) | The envoys swap places and a line spreads from the standard. | 46 |
+| [Teth Varo](https://gostrogis.github.io/GAME/fight/?opponent=teth_varo) | The writ case opens before the red seal appears. | 36 |
+
+### Desperate Flurry
+
+Ash Husk spends 20 stamina for the whole sequence. The two grazes each deal one fifth of the displayed damage, rounded to the nearest point. The last blow gets the remainder. At base strength the three hits deal 5, 5 and 13 damage. Each contact checks your position and evasion separately. A miss costs the Husk that share.
+
+A graze leaves you free to act. Roll away after the first tap, or start a counter immediately to interrupt the final blow. The Husk loses its windup poise bonus as soon as it attempts the first tap. If you keep your distance, close in during the long recovery instead.

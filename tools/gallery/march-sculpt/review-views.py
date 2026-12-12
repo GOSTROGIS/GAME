@@ -46,6 +46,12 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "armistice_giant": 2.8,
+        "marshlight_midwife": 2.68,
+        "teth_varo": 2.18,
+        "the_unentered": 2.82,
+        "ash_husk": 2.71,
+        "razorwing_moth": 2.62,
         "jana_vetch": 1.83,
         "amos_bracken": 1.85,
         "tilla_dane": 1.83,
@@ -231,6 +237,25 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.203 if name != "combat" else 0.446))
             * 3
         )
+    if path.name == "marshlight_midwife":
+        a = 0.72 if name == "combat" else a
+        p = Vector((0, 0, 1.337))
+        c.data.ortho_scale = 3.14
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.175 if name == "combat" else 0.042))
+            * 3
+        )
+    if path.name == "razorwing_moth":
+        a, z = {
+            "front": (0.34, 0.136),
+            "side": (1.57, 0.096),
+            "rear": (math.pi, 0.09),
+            "combat": (-0.67, 0.21),
+        }[name]
+        p = Vector((0, -0.043, 1.32))
+        c.data.ortho_scale = 2.81
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "fence_runner":
         a = {"front": 0.83, "rear": math.pi + 0.74, "side": 1.57, "combat": -0.56}[name]
         p = Vector((0, 0, 0.582))

@@ -46,7 +46,10 @@ const fieldForms = {
   chain:'borrowed_spine marrow_factor empty_caravan',
   bastion:'house_that_cares lung_tax_office destination_erased',
   wheel:'curtain_listener wheel_porter',
-  vessel:'fleet_one_shadow'
+  vessel:'fleet_one_shadow',
+  // Two envoys share one coat and a knotted spine. Their combined weight
+  // resists stagger and their opposing strides slow each change of direction.
+  paired:'armistice_giant'
 };
 for (const [form,ids] of Object.entries(fieldForms)) {
   for (const id of ids.split(' ')) forms.set(id,form);
@@ -90,6 +93,7 @@ rate('chain',1,1,2,1);
 rate('bastion',6,4,-2,6);
 rate('wheel',1,1,3,0);
 rate('vessel',4,1,1,3);
+rate('paired',4,2,-1,5);
 
 function actorId(actor){
   const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;
@@ -130,7 +134,7 @@ export function battleStats(actor,{growth={},gear={},tier=1}={}){
   }
   const {vigor,endurance,strength,dexterity,resolve,focus}=points;
   const {mass=0,plating=0,agility=0,impact=0}=anatomy??{};
-  // The four boss builds already gain stats from their allocated ranks.
+  // Trained bosses already gain stats from their allocated ranks.
   const rank=anatomy?tier-1:0;
   const bonus=key=>{
     const value=gear[key]??0;
