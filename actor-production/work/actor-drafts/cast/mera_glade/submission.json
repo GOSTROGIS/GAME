@@ -1,0 +1,14 @@
+{
+  "actor": "mera_glade",
+  "group": "people",
+  "modelSha256": "608575648c482829dedc71fa38d6917ec06056660e397df6f1073ae9e3f7fcfb",
+  "portraitSha256": "adfddfd80736800a7f9b6f222bcae3f2b8f93cfc5eb66b0c4b210ecfc2626808",
+  "views": {
+    "front": "520f5e9c98272fe3ffa66dc9ac4f7f364ce2f4d3a85613f9f6daeb77b917e39c",
+    "side": "4bde74a59d7c0b83d222e3332f748940621b41ae47bab798a42c289fcbf86e8d",
+    "rear": "133c18fc32065ea92375375ccf6d6b64e42dc64081658dcf63d671ed6431462d",
+    "combat": "c81c057b183c723abebaf84ac38766766c06777282d83594c1702981208d5736"
+  },
+  "reviewSha256": "39a29f1e808acd3acf31da836e4faa42f9dae77d464a1757d68c65b1125d6033",
+  "webglSha256": "0a6f03b88550f8c16ef041a9a208c87f043f22f5cef903c2dab7041717f0a8e1"
+}
