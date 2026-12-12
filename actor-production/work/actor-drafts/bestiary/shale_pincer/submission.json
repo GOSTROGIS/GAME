@@ -1,0 +1,14 @@
+{
+  "actor": "shale_pincer",
+  "group": "enemies",
+  "modelSha256": "12112d47d575f8e4c99cc44fed35ebb63557eb6f234e3dfba2568bf9d3cb8850",
+  "portraitSha256": "a77c7d8b02862e8942925d03064e8382089e8e4f0fc946056c5080033a060810",
+  "views": {
+    "front": "265a951539d48b6ae87b397e2e61efa51d79c0c59f4a156b577e28be0e732612",
+    "side": "6c61a8c50f05d6ad6cd436539eae17f57a7592780b4c7d46c6c846b4f31b1ac7",
+    "rear": "b0ea993de0a5524a99d08e73e6fe871c8997a4fd25dac7d0a0ba57cbad018261",
+    "combat": "135b24a3ed678379edd82cce3acefd0699f4e95142aff16cd7bc374ffc4a5cdb"
+  },
+  "reviewSha256": "ede2410302275be2353d0bc2299f4d0789ff94c795c2b1238f02f4c611358a96",
+  "webglSha256": "a28f9638c5a1dbcd217fa297c56dc2db0111cb98ad190f815ee7fefd646d0910"
+}
