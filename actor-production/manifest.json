@@ -40633,6 +40633,42 @@
     "work/actor-drafts/bestiary/rope_rat_kinglet/individual-design-views/combat.webp": {
       "bytes": 45688,
       "sha256": "95ba5789d9b14f6df9fbebb5b0b493192ba846ace75114bbdd6a30e5176f77ea"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/ballast-brawler.glb": {
+      "bytes": 12927764,
+      "sha256": "b78f46189ad5d9cc4f5c5b2110ec36a3a2585e5503834512fc22da1615645087"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/individual-design-views/concept.webp": {
+      "bytes": 137028,
+      "sha256": "839d91ba30a5bfd267088b1c4daae75f2a714925c3c1a0c029d9ca0a3e4df0df"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/visual-release.json": {
+      "bytes": 321,
+      "sha256": "4db4caff752feec5d204cbc2e5c81033a716da1895ea642bc37f537f201da035"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "7baac28784db25ccbe3bcca320414d0e3e1a306cd046aea1828a73160908bde2"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/submission.json": {
+      "bytes": 739,
+      "sha256": "0b9c3103c751c240496990509ddc55c27f7e81cebeec9b26e223973f2d678e68"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/individual-design-views/front.webp": {
+      "bytes": 117916,
+      "sha256": "39e02eac511123e0b1abe2ba32bdb159d1008de4f1b71095bca8c000f049f59e"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/individual-design-views/side.webp": {
+      "bytes": 78990,
+      "sha256": "7138da579f957a5930485841fa381a4380c8a803c7a4e2baecb0d4bd1c4273fc"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/individual-design-views/rear.webp": {
+      "bytes": 111456,
+      "sha256": "1ff4e4be6eca44359db82bf3e634ada8b05a0221666e6c445e85d91d8a3e57cc"
+    },
+    "work/actor-drafts/bestiary/ballast_brawler/individual-design-views/combat.webp": {
+      "bytes": 90612,
+      "sha256": "4b62a1d41853de52c8b74f2dad4b2c095f9a4fdedc9fef25a93fd399c4de4c98"
     }
   }
 }
