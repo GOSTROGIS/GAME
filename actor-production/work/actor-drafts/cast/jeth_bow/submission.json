@@ -1,0 +1,14 @@
+{
+  "actor": "jeth_bow",
+  "group": "mutants",
+  "modelSha256": "7e24d8a7d7698dfec36769f540497ce1b94771a4c01ee1dc10b7f1ccc2a29bbf",
+  "portraitSha256": "141b218d5c1c0f3ae7ef4a09c698a943ba3cd9aa20b260fca87dfee6ab03a87b",
+  "views": {
+    "front": "b8449163e1f702630de740cdb4b32b7819a69b973ab9dfa511335ae1f30cd20a",
+    "side": "a3c6a5135d416bb05088f1aad67cbe5c8e7519da6290d8c6f5c98ec762842863",
+    "rear": "d0132b6de256ed4e4bbf681d0bd8d6a2aec3722a9b67aac89f68ad3c7eddb62e",
+    "combat": "57cc438764aab5555195e7cfdefa74b541502afce7a4d9a647310af21fc0dd2e"
+  },
+  "reviewSha256": "b9ac41f1dd4a53b1b43fe832d4a7c7bd62bfb0029dd724914235cd6a7dd3572d",
+  "webglSha256": "4a901b0aee94aedf531345606666f3179e2faa1ab0013ce781f2db83d0dbf36d"
+}
