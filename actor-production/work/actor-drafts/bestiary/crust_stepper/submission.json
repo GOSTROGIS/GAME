@@ -1,0 +1,14 @@
+{
+  "actor": "crust_stepper",
+  "group": "enemies",
+  "modelSha256": "d5097b2f185f838ee4a3f947bf1400dde44e463ea67ece7c2f330605d319ec5f",
+  "portraitSha256": "8a96f30399072b142031c50e1d0fe1c26ba887d5914a1964a481c7354fdab66e",
+  "views": {
+    "front": "7170b9b65632cbe56ef1e75ceae1ac986d7860b8f79dc815fcfe91655b8f4697",
+    "side": "a8ad1ee685567b61c4ddc410e9cb02753a4b6675e4fb97ca83f4e078a770a5f5",
+    "rear": "38438e33790f8041985fbcd36a3e3861847c837ec75ca5bc3397eccdddf4fc30",
+    "combat": "d6e6febe05dce53748ccee7458c7f6700bd027cdef419c9282a2bf674efd4a2d"
+  },
+  "reviewSha256": "08950b71c46fe06c1894b01c71dff06a26d4fb305fa64be34ac3ff4c6bd86e57",
+  "webglSha256": "c82e53e409c13015de88d21a9436f30fc26bcd585fd68928a1c7d232baf5124d"
+}
