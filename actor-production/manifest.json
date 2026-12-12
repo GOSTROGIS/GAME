@@ -42721,6 +42721,42 @@
     "work/actor-drafts/bestiary/lacquer_centipede/courtyard/submission.json": {
       "bytes": 916,
       "sha256": "aae295ef6c10d70866f8452b7d02e90711d9a224f4f2256e5f0ad13aa881dc23"
+    },
+    "work/actor-drafts/cast/galen_sedge/galen-sedge.glb": {
+      "bytes": 9890608,
+      "sha256": "8271dfdaa5a65589a6046afe236e6199af4603ad1564ee4617f89fc4e9b1284f"
+    },
+    "work/actor-drafts/cast/galen_sedge/individual-design-views/concept.webp": {
+      "bytes": 147308,
+      "sha256": "c2a7e72cb5fed609e14aefd21aa3bd1a52b6f477deb228135b2a56238f01d0ce"
+    },
+    "work/actor-drafts/cast/galen_sedge/visual-release.json": {
+      "bytes": 233,
+      "sha256": "dcf966159ba67e1966c3c9e1ec35359ebc6a5da5e5f79e42a2937dccc753d452"
+    },
+    "work/actor-drafts/cast/galen_sedge/webgl-pose-review.json": {
+      "bytes": 312,
+      "sha256": "fe701d02c8d3ae582a28903e7d57d61e1c01b75b1eaf028713847eeee8f1c722"
+    },
+    "work/actor-drafts/cast/galen_sedge/submission.json": {
+      "bytes": 734,
+      "sha256": "179f29c515d1c9fabbe8c1189a9fd738496c1321048f444c98d8845633464e97"
+    },
+    "work/actor-drafts/cast/galen_sedge/individual-design-views/front.webp": {
+      "bytes": 61234,
+      "sha256": "5abbec0cb480830f1532591ea8794bcd96f46dfca7b0d3e1a8df70f3e6a847d4"
+    },
+    "work/actor-drafts/cast/galen_sedge/individual-design-views/side.webp": {
+      "bytes": 59436,
+      "sha256": "26a53ce965c5b31fb44f02d63980936a0342befab1bcac9f34d94d9876d81074"
+    },
+    "work/actor-drafts/cast/galen_sedge/individual-design-views/rear.webp": {
+      "bytes": 58336,
+      "sha256": "44dae0cb8e3a83d3a1484bb61d48d7b60b3c4f884715eb18f40d6db8c6ffed79"
+    },
+    "work/actor-drafts/cast/galen_sedge/individual-design-views/combat.webp": {
+      "bytes": 55972,
+      "sha256": "73f9f8c930e6dada4416d1e03bf94c2a1da60657db4ad21bb121f7bca1f9cbb4"
     }
   }
 }

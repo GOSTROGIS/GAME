@@ -1,0 +1,14 @@
+{
+  "actor": "galen_sedge",
+  "group": "people",
+  "modelSha256": "8271dfdaa5a65589a6046afe236e6199af4603ad1564ee4617f89fc4e9b1284f",
+  "portraitSha256": "c2a7e72cb5fed609e14aefd21aa3bd1a52b6f477deb228135b2a56238f01d0ce",
+  "views": {
+    "front": "5abbec0cb480830f1532591ea8794bcd96f46dfca7b0d3e1a8df70f3e6a847d4",
+    "side": "26a53ce965c5b31fb44f02d63980936a0342befab1bcac9f34d94d9876d81074",
+    "rear": "44dae0cb8e3a83d3a1484bb61d48d7b60b3c4f884715eb18f40d6db8c6ffed79",
+    "combat": "73f9f8c930e6dada4416d1e03bf94c2a1da60657db4ad21bb121f7bca1f9cbb4"
+  },
+  "reviewSha256": "1a30b0cf9fa3bb86047f0d7f20d743d01c1fa0ee94d7e5246b2c5d40dc679012",
+  "webglSha256": "a0f33d43216f8f2a544e7f97352cc2e985a3b3eef7e4958db82fa07c91c4cdac"
+}
