@@ -44,6 +44,7 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
         "cairn_rack": 2.8,
+        "shutter_gnawer": 0.725,
         "mira_croft": 1.78,
         "fenn_kiver": 1.79,
         "mavis_latch": 1.48,
@@ -61,6 +62,9 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
     )
     if path.name == "bread_mite_swarm":
         c.location.z += 2.17 if name == "combat" else 0.98
+    if path.name == "shutter_gnawer":
+        c.data.ortho_scale = 1.37
+        c.location.z += 0.57
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

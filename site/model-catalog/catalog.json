@@ -1,5 +1,5 @@
 {
-  "revision": "b6ed6b4e26bbc30e78bde4a78bb0061c8cf230b3",
+  "revision": "f711be07dfc523f6acc91c34451d3a2fb375a780",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4436,13 +4436,13 @@
     },
     "bestiary/shutter_gnawer": {
       "model": "work/actor-drafts/bestiary/shutter_gnawer/shutter-gnawer.glb",
-      "bytes": 651476,
-      "sha256": "c36131fa959e9b2915bde202d0a9f1bfee6b4480fd66d2099ce68afe1376c852",
+      "bytes": 8540920,
+      "sha256": "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "f711be07dfc523f6acc91c34451d3a2fb375a780",
+        "timestamp": 1797077853
       }
     },
     "cast/mira_croft": {

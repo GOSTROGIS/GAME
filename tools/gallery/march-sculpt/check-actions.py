@@ -7,6 +7,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "shutter_gnawer": (60, 16, 26, 12, 36, 30),
     "cairn_rack": (72, 24, 42, 15, 36, 30),
     "bread_mite_swarm": (72, 18, 30, 14, 36, 30),
 }

@@ -141,5 +141,18 @@
       "combat": "e0bba18fd1963f05658aa74fb33a5f060cf546be757131e4b7b9f1828f1b93b7"
     },
     "sheetSha256": "459a2331cce6b15e5bf94a4ca9531b16994aa671353a31d8473bba8c7d813e7c"
+  },
+  "bestiary/shutter_gnawer": {
+    "sha256": "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983",
+    "portraitSha256": "94389a3b3d928c9db7695674a520c02efce4afeed1fa35a78616d63f9a81cb2a",
+    "silhouette": "Kept the layered shutter boards and striped coat. Rebuilt the cheek, paired eyes, whiskers and four splayed paws. The hind legs crouch before the lunge and the head snaps down on the return.",
+    "rear": "Reweighted the tail curl and set its tip above the floor. Individual claws now show beneath the coat. Some compressed fur shading remains at the far shoulder and flank.",
+    "views": {
+      "study": "4741427933e655352bdeed1722a397b2468cea76bf6dcfe9276daf4bae50fae1",
+      "side": "af22dd2ce0b0301033896de6d2d6223bf5e381ec4ad9f3a0a2e91560d0f64de8",
+      "rear": "f3d766026478f484aa8be45e13e6539f1f6b495c59d8fbe6ab05d668b51276ac",
+      "combat": "16de330e675e4375b0400022d0d4586693672eaaea658bca80d39a7258378cb2"
+    },
+    "sheetSha256": "7a60398bbbd3a164d7f9247d518f9aa93f8b46c58f6388922b1402a45e2522de"
   }
 }
