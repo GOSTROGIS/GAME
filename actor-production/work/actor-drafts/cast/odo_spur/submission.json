@@ -1,0 +1,14 @@
+{
+  "actor": "odo_spur",
+  "group": "people",
+  "modelSha256": "5098ca9e3d8e186fbf7871308b31c70aa4e7e96665cef8efd28d1d87b3120f81",
+  "portraitSha256": "5455b99e446307314f3bc75fd969cb6696d2d1a0b2d28a0b1965e1c290226c9f",
+  "views": {
+    "front": "2bc8ed2e05acfdbe33c5d81f89881b6fadaffa1e2c4938d1a91f7d941229e350",
+    "side": "e0cac905cac8cdf44a391c02ab371b89ade2a26a1c32ee7e636d73e6926f9eb2",
+    "rear": "3c0399b5aa510db96ae4c3f7d20eaa8f098c8ce980fb331912d776d9a3c5542b",
+    "combat": "12c3087b3fadc6c541a0189ac4695dd40aebb278396030fb0fb2ecafdc468853"
+  },
+  "reviewSha256": "aa15b0f5e34d8ad39db2d00c790939888aaad888682629ff3b2c6b2a7809b292",
+  "webglSha256": "fe0ae318a3eb99747ade0734910c2cdfefab11fe41b80368553efc6d4fb107e5"
+}
