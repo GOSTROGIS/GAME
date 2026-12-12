@@ -1,0 +1,14 @@
+{
+  "actor": "blackwater_slink",
+  "group": "enemies",
+  "modelSha256": "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c",
+  "portraitSha256": "8654d555f4eca28275f48b0601c67422064e4c81f4e80660a564320a19edd868",
+  "views": {
+    "front": "a9edda77a65d1c1db29c26c8a225db59cc5a335a84147beb9e4686689d1a723b",
+    "side": "bac7abd4592d3763faada7bbc2de499c4267b66419b356934e00659ff39df65a",
+    "rear": "ac9e8fb74222220b565f3e0507a237b117bb3189466a6a31386fd940e87b27f1",
+    "combat": "9ccd987e2655bde6d570f40979a64a23e6bbaedc01dc50ce338b8ecdfe723121"
+  },
+  "reviewSha256": "fe0c0e2de7ef3b778b3a83798c2d40bf27b323465835fc179dd1c929250fa62a",
+  "webglSha256": "52ba288ac3ccdc1eade88d787c06d8ef4fd977ba6f254a154f556557d873fd43"
+}

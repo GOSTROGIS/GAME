@@ -37357,6 +37357,42 @@
     "work/actor-drafts/cast/pol_dew/individual-design-views/combat.webp": {
       "bytes": 72794,
       "sha256": "f69853b05d103e635347bdce4a105669e2e5f06a0181c2ca880a0ce52cb690e1"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/blackwater-slink.glb": {
+      "bytes": 6173012,
+      "sha256": "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/individual-design-views/concept.webp": {
+      "bytes": 110580,
+      "sha256": "8654d555f4eca28275f48b0601c67422064e4c81f4e80660a564320a19edd868"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/visual-release.json": {
+      "bytes": 473,
+      "sha256": "82a61191b8d473fc2eed8b4af44d268319ca4c8230cd761ba0da606463536782"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "b04b7b0420f05813372047ca4249db012438e9c371ce07acf663d7f6b8169ce7"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/submission.json": {
+      "bytes": 740,
+      "sha256": "9eec2b0efa2280fe50c4901e73d7c71decdea1ab454c1b8817dcd11480a2c21a"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/individual-design-views/front.webp": {
+      "bytes": 21526,
+      "sha256": "a9edda77a65d1c1db29c26c8a225db59cc5a335a84147beb9e4686689d1a723b"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/individual-design-views/side.webp": {
+      "bytes": 31764,
+      "sha256": "bac7abd4592d3763faada7bbc2de499c4267b66419b356934e00659ff39df65a"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/individual-design-views/rear.webp": {
+      "bytes": 26082,
+      "sha256": "ac9e8fb74222220b565f3e0507a237b117bb3189466a6a31386fd940e87b27f1"
+    },
+    "work/actor-drafts/bestiary/blackwater_slink/individual-design-views/combat.webp": {
+      "bytes": 24054,
+      "sha256": "9ccd987e2655bde6d570f40979a64a23e6bbaedc01dc50ce338b8ecdfe723121"
     }
   }
 }
