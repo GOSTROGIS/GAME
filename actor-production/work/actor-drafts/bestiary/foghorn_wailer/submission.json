@@ -1,0 +1,14 @@
+{
+  "actor": "foghorn_wailer",
+  "group": "enemies",
+  "modelSha256": "2f5e213395cf37c9e4e3f33b714336190df1ab181aa48697bbb1d61524809d7d",
+  "portraitSha256": "d0f8057e180822d7c586fa06803adb65c14e384e332f6a4268237ffdb0b1aaf3",
+  "views": {
+    "front": "3c2d2cb1eef8ec02006f8cad26becea8b6abe254b4adc507ec982e989e7ddc79",
+    "side": "cba4f1c472377c591980e4dd6116d144440236790d6152e36c901aa1a0da1e68",
+    "rear": "003fde729f6ea5b027e87c40250806c2e458f9fa750c90f18060633f1bea6d41",
+    "combat": "2ed36c9ff67fb293c9207cc37b8267f18be8051df827ebf26bb0c0f67c99e0a7"
+  },
+  "reviewSha256": "14e1ab18e071e0a21f715cdde3db559790754e28a769c7176454f49eee74fc18",
+  "webglSha256": "62969472b26585b16ee06d14a88991f3f4df770d273d3f11b79dd5d216c90877"
+}
