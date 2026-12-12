@@ -40741,6 +40741,42 @@
     "work/actor-drafts/cast/faron_lusk/individual-design-views/combat.webp": {
       "bytes": 59910,
       "sha256": "ef4caec7c67f1f0414de2544c60feb7952724a1ddec480db252ac15c3c4a3df1"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/chainclaw-lobster.glb": {
+      "bytes": 7360008,
+      "sha256": "f935ddf3264a23f071c55c0fe79677551222fbe2d49a741cbc62b53107d6e009"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/individual-design-views/concept.webp": {
+      "bytes": 145378,
+      "sha256": "272d38d72d05c2f42b0d80200d0f4a0bd78d18c03fa6a46fbf32148e45e289a7"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/visual-release.json": {
+      "bytes": 308,
+      "sha256": "b33c685d1321268990e06ffb704a463045e2ff92d464193365d4a239aad46cc8"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/webgl-pose-review.json": {
+      "bytes": 309,
+      "sha256": "18a001b16ddd2c5e39db614c7889917142eefaee337b6a15a1bda55057e24032"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/submission.json": {
+      "bytes": 741,
+      "sha256": "9e4a5df90d631576f8bb9bd33d0536a5b39c1acde114e943aa8014bdfe1b71a5"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/individual-design-views/front.webp": {
+      "bytes": 55856,
+      "sha256": "7ab39bf4e72bc1fb435420561a0e0bad00c1f853345906d8082dbe6e63d35264"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/individual-design-views/side.webp": {
+      "bytes": 61844,
+      "sha256": "10375480fcab3a2a931d68cd8e83425f4653955c7edfe5554a7a15cb2f813b0d"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/individual-design-views/rear.webp": {
+      "bytes": 48764,
+      "sha256": "3e6e6186a8e04cc2d9c59c8bd00580a45268242d904870761785aea889c6e56b"
+    },
+    "work/actor-drafts/bestiary/chainclaw_lobster/individual-design-views/combat.webp": {
+      "bytes": 58234,
+      "sha256": "c4980dcf2b2c9b29925488c2e320db20e753822110f4312150bc9ac8243f5ba4"
     }
   }
 }
