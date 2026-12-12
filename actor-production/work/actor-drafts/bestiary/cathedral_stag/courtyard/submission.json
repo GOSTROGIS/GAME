@@ -1,0 +1,13 @@
+{
+  "sha256": "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e",
+  "portrait": "assets/bestiary/forms/glasswood/cathedral-stag-v4.png",
+  "portraitSha256": "a55ea7f589465efb2f6401508517a5072071c14bd51fd4ea9906d83058aa54c7",
+  "silhouette": "The nave is open from the side. The cracked second pane and empty third frame are deliberate. The diagonal view separates the brow lights and antler roots.",
+  "rear": "The arches span two sides of the chest with distinct legs and cloven feet under the tracery. The glass is slender when viewed along the spine.",
+  "views": {
+    "study": "d1636213b2bbaa8dd42fcb8b28d684bacf2789f20face18e09a70ef69d6404a2",
+    "side": "08af08fd34cfa399bdd60775c3345ce83b5c8ba28fb5346ff9d2111e72727f72",
+    "rear": "01884bade08ea3802f1f1511bd3244d1ddb834ce2ce908d069db1eb9bdc0bec0",
+    "combat": "92eb623de658f778699262968eba3610d0175859fc24626fa81a4377e99edbd2"
+  }
+}

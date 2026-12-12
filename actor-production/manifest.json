@@ -35809,6 +35809,42 @@
     "work/actor-drafts/bestiary/aisle_floater/courtyard/submission.json": {
       "bytes": 979,
       "sha256": "b7b74fc7a867147a0a26355a3dfeaad7b4aac636b1464d91432751028fa6762c"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/model.glb": {
+      "bytes": 12767572,
+      "sha256": "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/review.json": {
+      "bytes": 441,
+      "sha256": "28840d7432d28d16362380057ae0642fa185444698e50a4bb9dda73790e85392"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "4d7aab09a6296fa4b8041b2dc47b301fff4a3dc8be6eea2b27d8665cf5a94af4"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/clips.json": {
+      "bytes": 741,
+      "sha256": "b8051303b3c43499bc76a5b74be2321a7994b4dc5704c8e338073e6c3d4d173a"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/front.webp": {
+      "bytes": 86434,
+      "sha256": "d1636213b2bbaa8dd42fcb8b28d684bacf2789f20face18e09a70ef69d6404a2"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/side.webp": {
+      "bytes": 87002,
+      "sha256": "08af08fd34cfa399bdd60775c3345ce83b5c8ba28fb5346ff9d2111e72727f72"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/rear.webp": {
+      "bytes": 64946,
+      "sha256": "01884bade08ea3802f1f1511bd3244d1ddb834ce2ce908d069db1eb9bdc0bec0"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/combat.webp": {
+      "bytes": 73020,
+      "sha256": "92eb623de658f778699262968eba3610d0175859fc24626fa81a4377e99edbd2"
+    },
+    "work/actor-drafts/bestiary/cathedral_stag/courtyard/submission.json": {
+      "bytes": 913,
+      "sha256": "7703162f111f62ded3265c1f63581d481df056af3aa36e571a7f4495e98c4975"
     }
   }
 }
