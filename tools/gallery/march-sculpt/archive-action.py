@@ -30,7 +30,24 @@ def publish(mode, prod, folder):
     notes = read(folder / "review.json")
     key = notes["key"]
     cat = read(catalog_dir / "catalog.json")
-    row = cat["actors"][key]
+    register = key.startswith("register/")
+    if register:
+        actor = key.removeprefix("register/")
+        houses = read(game / "packages/content/src/faction-registers.json")
+        (house,) = (
+            h["id"]
+            for h in houses
+            for member in h["members"]
+            if actor in (member["id"], member.get("beast", {}).get("id"))
+        )
+        if not actor.isidentifier() or not house.isidentifier():
+            raise ValueError(key)
+        # First publication has no static study in the old model archive.
+        row = cat["actors"].setdefault(
+            key, {"model": f"work/actor-drafts/{key}/courtyard/model.glb"}
+        )
+    else:
+        row = cat["actors"][key]
     if key in read(game / "site/march-roster/first-study-hashes.json") or key in read(
         game / "site/march-roster/model-reviews.json"
     ):
@@ -38,7 +55,15 @@ def publish(mode, prod, folder):
     if not notes["silhouette"].strip() or not notes["rear"].strip():
         raise ValueError("Review all four angles")
     portrait = notes["portrait"]
-    if not (game / portrait).resolve().is_relative_to(game / "assets"):
+    source = (game / portrait).resolve()
+    # Some bestiary studies first appeared in the Infirmary procession.
+    procession = game / "site/infirmary/procession" / (key.split("/")[-1] + ".webp")
+    if register:
+        if source != game / f"site/factions/{house}/{actor}.png":
+            raise ValueError(portrait)
+    elif not source.is_relative_to(game / "assets") and not (
+        key.startswith("bestiary/") and source == procession
+    ):
         raise ValueError(portrait)
     raw = (folder / "model.glb").read_bytes()
     sha = digest(raw)
@@ -50,14 +75,17 @@ def publish(mode, prod, folder):
             or receipt["changedPixels"] <= 0
         ):
             raise ValueError("Missing matching game loader receipt")
-    if pose["joint"] == clips["joint"] or set(clips["stats"]) != {
+    required = {
         "Idle",
         "Move",
         "Attack",
         "Hit",
         "Victory",
         "Yield",
-    }:
+    }
+    if key == "origins/bell_warden":
+        required.add("Dodge")
+    if pose["joint"] == clips["joint"] or set(clips["stats"]) != required:
         raise ValueError("Check two distinct joints and all clips")
     base = Path(row["model"]).parent
     if base.name == "courtyard":
@@ -157,6 +185,8 @@ def publish(mode, prod, folder):
     )
     cat["revision"] = rev
     (catalog_dir / "catalog.json").write_bytes(encode(cat))
+    if key == "origins/bell_warden":
+        (game / "site/fight/assets/bell-warden.glb").write_bytes(raw)
 
 
 if __name__ == "__main__":

@@ -1,3 +1,6 @@
+import { createHash } from 'node:crypto';
+import catalog from '../../site/model-catalog/catalog.json' with {type:'json'};
+import reviews from '../../site/model-catalog/action-reviews.json' with {type:'json'};
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { slots, fittings, bonuses, loadout, readGear, saveGear } from '../../site/fight/gear.mjs';
@@ -8,10 +11,24 @@ async function documentFor(file){
   const bytes=await readFile(new URL('../../site/fight/assets/'+file+'.glb',import.meta.url));
   assert.equal(bytes.toString('ascii',0,4),'glTF');
   assert.equal(bytes.readUInt32LE(8),bytes.length);
+  if(file==='bell-warden'){
+    const key='origins/bell_warden';
+    const digest=createHash('sha256').update(bytes).digest('hex');
+    assert.equal(digest,catalog.actors[key].sha256);
+    assert.equal(digest,reviews[key].sha256);
+    assert.equal(bytes.length,catalog.actors[key].bytes);
+  }
   return JSON.parse(bytes.toString('utf8',20,20+bytes.readUInt32LE(12)));
 }
 const warden=await documentFor('bell-warden');
 const skeleton=new Set(warden.skins[0].joints.map(i=>warden.nodes[i].name));
+for(const bone of ['head','Bell','Clapper'])assert(skeleton.has(bone),bone);
+for(const [name,frames] of Object.entries({Idle:48,Move:18,Attack:24,Hit:11,Dodge:6,Victory:36,Yield:30})){
+  const clip=warden.animations.find(a=>a.name===name);
+  assert(clip?.channels.length,name);
+  const end=Math.max(...clip.channels.map(c=>warden.accessors[clip.samplers[c.sampler].input].max[0]));
+  assert(Math.abs(end*24-frames)<.001,name);
+}
 const gear=await documentFor('gear');
 const pieces=new Map();
 for(const node of gear.nodes){
@@ -33,13 +50,14 @@ for(const {key,items} of slots){
 assert.equal(pieces.size,6);
 assert.deepEqual(bonuses({head:'tide',wrists:'alder',weight:-100}),bonuses());
 assert.deepEqual(battleStats('bell-warden',{gear:bonuses()}),battleStats('bell-warden'));
-const variants=new Set();
+const variants=new Set(), outfits=[];
 for(const head of slots[0].items){
   for(const shoulders of slots[1].items){
     for(const wrists of slots[2].items){
       const gear=bonuses({head:head.id,shoulders:shoulders.id,wrists:wrists.id});
       const stats=battleStats('bell-warden',{gear});
       assert(stats.speed>0 && stats.hp>0 && stats.damage>0);
+      outfits.push(gear);
       variants.add(JSON.stringify(gear));
     }
   }
@@ -54,7 +72,7 @@ const trained=battleStats('bell-warden',{growth:{endurance:3},gear:bonuses(heavy
 assert.equal(trained.weight,trained.loadLimit);
 assert(trained.speed>stats.speed);
 // Check the actual stride and hit, not just the comparison labels.
-for(const gear of [bonuses(),bonuses(heavy),bonuses({head:'reed',shoulders:'alder',wrists:'thread'})]){
+for(const gear of outfits){
   const world=encounter('knucklelatch',{gear});
   const expected=battleStats('bell-warden',{gear});
   world.phase='playing';

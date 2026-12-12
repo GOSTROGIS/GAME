@@ -866,6 +866,10 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.data.ortho_scale = 3.86
         a = {"front": 0.713, "side": 1.57, "rear": 3.973, "combat": -0.867}[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.076)) * 3
+    if path.name == "bell_warden":
+        p = Vector((0, 0, 0.518))
+        c.data.ortho_scale = 1.19
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.17 if name == "combat" else 0.06)) * 3
     if path.name == "sana_blot":
         aim, span, offset = {
             "front": ((0.012, -0.247, 0.948), 2.15, (0.6, -3, 0.35)),

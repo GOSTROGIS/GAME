@@ -6,7 +6,11 @@ Under **Wearer**, choose **You** to outfit your character or **Opponent** to out
 
 ## Bell Warden
 
-![Blender fittings for the two outfits in front, side, rear and combat views](warden-gear.webp)
+[The rebuilt Warden](BELL-WARDEN.md) wears the fitted Alder stole over overlapping plates.
+
+![Blender fit from front, side, rear and above](warden-gear.webp)
+
+![All 27 loadouts in the Yard preview](warden-loadouts.webp)
 
 The Bell Warden has 27 combinations. All six new pieces are freely available for practice. They attach over the base costume and follow the animated bones in combat. Equipment cannot change during a fight or pause.
 
@@ -116,6 +120,7 @@ Use Blender 4.3.2 with hydrated LFS files. From the repository root run the foll
 ```sh
 blender -b --python-exit-code 1 -P tools/gallery/warden-gear.py
 node tools/gallery/check-gear.mjs
+CHROME_PATH=/usr/bin/chromium node tools/gallery/check-warden-browser.mjs http://127.0.0.1:4186/GAME/ /tmp/warden-outfits
 CHROME_PATH=/usr/bin/chromium node tools/gallery/check-gear-browser.mjs http://127.0.0.1:4186/GAME/
 ```
 

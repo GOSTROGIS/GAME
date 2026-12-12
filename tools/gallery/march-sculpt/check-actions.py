@@ -15,6 +15,7 @@ expected = {
     "copper_pipe_crawler": (96, 30, 66, 18, 68, 56),
     "mortar_slug": (104, 46, 86, 24, 82, 58),
     "foghorn_wailer": (120, 44, 84, 22, 88, 68),
+    "bell_warden": (48, 18, 24, 11, 36, 30),
     "iris_jut": (98, 36, 60, 18, 72, 54),
     "viko_plank": (116, 42, 76, 21, 94, 64),
     "enna_hake": (102, 38, 56, 17, 76, 60),
@@ -211,6 +212,8 @@ actor = asset.parent.name if asset.name == "model.glb" else asset.stem.replace("
 timings = dict(
     zip(["Idle", "Move", "Attack", "Hit", "Victory", "Yield"], expected[actor])
 )
+if actor == "bell_warden":
+    timings["Dodge"] = 6
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
 scene.render.fps = 24
@@ -230,6 +233,7 @@ grounded = actor in {
     "grate_shadow",
     "copper_pipe_crawler",
     "mortar_slug",
+    "bell_warden",
     "iris_jut",
     "viko_plank",
     "enna_hake",
@@ -423,9 +427,11 @@ if grounded or actor in {
     bodies = [
         (o, np.empty(len(o.data.vertices) * 3, dtype=np.float32))
         for o in scene.objects
-        if o.type == "MESH" and o.find_armature() == rig
+        if o.type == "MESH" and (o.find_armature() == rig or (actor == "bell_warden" and o.parent == rig and o.parent_bone))
     ]
     assert bodies
+    if actor == "bell_warden":
+        assert any(body.name == "Mace cap" for body, _ in bodies)
 else:
     bodies = []
 
@@ -586,7 +592,18 @@ def sample(frame):
         for body, coords in bodies:
             deformed = body.evaluated_get(graph)
             deformed.data.vertices.foreach_get("co", coords)
-            low = min(low, float(coords[2::3].min()))
+            if actor == "bell_warden":
+                # Preserve the body placement for existing gear. Check the
+                # skinned body and every rigid hand attachment in world space.
+                row = np.array(deformed.matrix_world[2], dtype=np.float32)
+                heights = np.einsum("ij,j->i", coords.reshape(-1, 3), row[:3]) + row[3]
+                assert np.isfinite(heights).all(), (name, frame, body.name)
+                low = min(low, float(heights.min()))
+                if body.name == "Mace cap" and name == "Attack" and frame == 13:
+                    x, y, z = deformed.matrix_world.translation
+                    assert abs(x) < 0.04 and -0.95 < y < -0.92 and 0.59 < z < 0.62
+            else:
+                low = min(low, float(coords[2::3].min()))
             if actor == "thirst_wicker" and name == "Attack" and frame in (37, 39, 41):
                 points = coords.reshape(-1, 3)
                 x, y, z = points[points[:, 1].argmin()]
@@ -941,7 +958,18 @@ for name, count in timings.items():
         for bone in first
         if max(distance(f[bone], first[bone]) for f in frames) > 0.001
     }
-    assert "Head" in moving, (name, moving)
+    if actor == "bell_warden":
+        assert {"head", "Bell", "Clapper", "hand.L", "hand.R"} <= moving, (name, moving)
+        if name in ("Attack", "Victory"):
+            def path(label):
+                return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+            for parent, child in (("hand.R", "Bell"), ("Bell", "Clapper")):
+                rel = np.linalg.inv(path(parent)) @ path(child)
+                assert np.ptp(rel[:, :3, :3], axis=0).max() > 0.2
+                assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
+    else:
+        assert "Head" in moving, (name, moving)
     if actor == "ivo_nesset":
         if name != "Move":
             assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
@@ -1330,7 +1358,7 @@ for name, count in timings.items():
         assert max(impacts) - min(impacts) >= 5, impacts
     if actor == "bread_mite_swarm":
         assert all("Nymph_" + str(i) in moving for i in range(11)), (name, moving)
-    if name in ("Idle", "Move", "Attack", "Hit"):
+    if name in ("Idle", "Move", "Attack", "Hit", "Dodge"):
         error = max(distance(first[b], last[b]) for b in first)
         assert error < 1e-4, (name, error)
     print(actor, name, count, "frames,", len(moving), "moving bones")

@@ -18,6 +18,12 @@ for (const key of Object.keys({...reviews,...actionReviews}).sort()) {
   const hash = createHash('sha256').update(bytes).digest('hex');
   if (hash !== actor.sha256 || bytes.length !== actor.bytes || bytes.readUInt32LE(8) !== bytes.length ||
       bytes.toString('ascii', 0, 4) !== 'glTF') throw Error('Wrong or unresolved GLB for '+key);
+  // The default player ships locally and has a seventh clip for dodging.
+  if (key === 'origins/bell_warden') {
+    const local = await readFile(new URL('../../site/fight/assets/bell-warden.glb',import.meta.url));
+    if (!bytes.equals(local)) throw Error('Bundled Bell Warden differs from the reviewed archive');
+    continue;
+  }
   const doc = JSON.parse(bytes.toString('utf8',20,20+bytes.readUInt32LE(12)));
   const frames = {};
   for (const name of ['Idle','Move','Attack','Hit','Victory','Yield']) {

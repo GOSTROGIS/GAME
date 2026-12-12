@@ -1,6 +1,6 @@
 # The Sill Yard
 
-[Enter the yard](https://gostrogis.github.io/GAME/fight/) and pick **Play as** and **Opponent** independently. Every released opponent can be played, including beasts, bosses and the Afterward. The Bell Warden is the initial player. The browser remembers your last choice. A player in a shared link takes precedence. Changing either fighter resets the bout.
+[Enter the yard](https://gostrogis.github.io/GAME/fight/) and pick **Play as** and **Opponent** independently. Every released opponent can be played, including beasts, bosses and the Afterward. The [Bell Warden](BELL-WARDEN.md) is the initial player. The browser remembers your last choice. A player in a shared link takes precedence. Changing either fighter resets the bout.
 
 Try [playing as The Unentered against Cinder Snout](https://gostrogis.github.io/GAME/fight/?player=the_unentered&opponent=cinder_snout) or [a pair of Reedjaw Skulkers](https://gostrogis.github.io/GAME/fight/?player=reedjaw_skulker&opponent=reedjaw_skulker&player-tier=2&tier=3). The two actors have separate gear, animation and regional appearance even when their models match. The pale ring marks your fighter. The player attacks with the selected fighter’s timing, reach, shape and damage. Shift or Evade plays the Warden’s Dodge or one accelerated movement cycle for six-action rigs.
 

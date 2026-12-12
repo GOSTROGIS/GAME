@@ -16,7 +16,16 @@ bpy.ops.import_scene.gltf(filepath=str(assets / "bell-warden.glb"))
 rig = next(o for o in bpy.context.scene.objects if o.type == "ARMATURE")
 rig.data.pose_position = "REST"
 body = bpy.data.objects["geometry_0"]
-assert len(body.data.vertices) == 15100
+# Check the recipient and fitting pivots directly. Sculpt density can change.
+assert body.find_armature() == rig
+for socket, expected in {
+    "head": (-0.031, -0.122, 0.415),
+    "upper_arm.R": (-0.148, -0.065, 0.326),
+    "upper_arm.L": (0.080, -0.105, 0.326),
+    "forearm.R": (-0.193, -0.055, 0.155),
+    "forearm.L": (0.099, -0.097, 0.162),
+}.items():
+    assert (rig.data.bones[socket].head_local - V(expected)).length < 0.001, socket
 bpy.context.view_layer.update()
 
 gold = material("Rubbed brass", (0.43, 0.241, 0.094), 0.77, 0.37)
@@ -200,14 +209,18 @@ for i in range(3):
     def stole(u, v):
         a = tau * u
         t = i * 0.34 + v * 0.41
-        r = 0.078 + 0.094 * sin(t * 1.5) + 0.006 * sin(19 * a + t)
+        r = 0.061 + 0.146 * sin(min(t * 2.41, pi / 2)) + 0.004 * sin(19 * a + t) + 0.005 * v
         return V(
             (
                 -0.034 + sin(a) * r,
-                -0.082 - cos(a) * (0.073 + 0.056 * sin(t * 1.2)) + 0.005 * sin(a * 15),
-                0.414
-                - 0.106 * t**1.43
-                - 0.036 * cos(a) ** 2 * t
+                -0.086 - 0.023 * max(0, 1 - 3*t) - 0.171 * sin(a) * r
+                - cos(a) * (0.064 + 0.080 * sin(min(t * 2.5, pi / 2)) + 0.005 * v)
+                - 0.008 * max(0, cos(a)) ** 3 * min(2 * t, 1)
+                + 0.035 * max(0, -cos(a)) ** 2 * min(t * 1.68, 1)
+                + 0.004 * sin(a * 15),
+                0.410 - 0.010 * cos(a)
+                - 0.114 * t**1.87
+                - 0.048 * cos(a) ** 2 * t
                 - 0.011 * cos(13 * a) * v,
             )
         )

@@ -6,6 +6,11 @@ import { createServer } from 'vite';
 import { chromium } from 'playwright';
 
 const files = process.argv.slice(2);
+// The bundled player has a dedicated evade animation in addition to the six
+// shared clips. Opt in explicitly so other submissions retain their exact gate.
+const warden = files[0] === '--warden';
+if (warden) files.shift();
+const expected = warden ? 'Attack,Dodge,Hit,Idle,Move,Victory,Yield' : 'Attack,Hit,Idle,Move,Victory,Yield';
 let receipt;
 if (files[0] === '--receipt') {
   if (files.length !== 3) throw Error('Pass --receipt JOINT_RECEIPT MODEL.glb');
@@ -50,12 +55,12 @@ try {
   const page = await browser.newPage();
   for (const { file, dependency } of models.values()) {
     await page.goto(new URL('review.html', server.resolvedUrls.local[0]).href);
-    const changes = await page.evaluate(async dependency => {
+    const changes = await page.evaluate(async ({dependency, expected}) => {
       const { createGltfDependencyLoader } = await import('/src/world/AssetResidencyManager.ts');
       const T = await import('/node_modules/three/build/three.module.js');
       const asset = await createGltfDependencyLoader()(dependency, new AbortController().signal);
       const names = asset.animations.map(clip => clip.name).sort().join(',');
-      if (names !== 'Attack,Hit,Idle,Move,Victory,Yield') throw Error('Unexpected clips ' + names);
+      if (names !== expected) throw Error('Unexpected clips ' + names);
       const root = asset.scene;
       const scene = new T.Scene();
       scene.background = new T.Color(0x302e30);
@@ -105,7 +110,7 @@ try {
       renderer.dispose();
       renderer.forceContextLoss();
       return changes;
-    }, dependency);
+    }, {dependency, expected});
     if (receipt) {
       const joint = JSON.parse(await readFile(receipt, 'utf8'));
       if (joint.sha256 !== dependency.sha256 || !joint.joint || !joint.changedPixels)

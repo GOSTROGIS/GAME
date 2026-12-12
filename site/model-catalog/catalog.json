@@ -1,5 +1,5 @@
 {
-  "revision": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
+  "revision": "92b6c3f3aae98ed691da6519db1a3ea22b773295",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -13,14 +13,14 @@
       }
     },
     "origins/bell_warden": {
-      "model": "work/actor-drafts/origins/bell_warden/bell-warden-authored.glb",
-      "sha256": "60b570b2e5086821fe89f31423671025329e6c0f7d97ef23e211fee4325a1bbf",
-      "bytes": 3316580,
+      "model": "work/actor-drafts/origins/bell_warden/courtyard/model.glb",
+      "sha256": "2ce174af4af12b3ef1f948461f4eba95bc428cef1a7ea1c8fc859b0c7c258fce",
+      "bytes": 9530440,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "92b6c3f3aae98ed691da6519db1a3ea22b773295",
+        "timestamp": 1797112701
       }
     },
     "origins/grave_tithe_runner": {
