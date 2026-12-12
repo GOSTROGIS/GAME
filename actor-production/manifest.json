@@ -32119,8 +32119,8 @@
       "sha256": "dc871001c6198c1efd749a8b5c2b56c1b563490f43e1bb3cfffe2eab219878c1"
     },
     "work/actor-drafts/cast/leda_pike/leda-pike.glb": {
-      "bytes": 901532,
-      "sha256": "6806dcb369ca2899a8497c3d1530758441741e612bcf2634fd1e89dfbd99ec55"
+      "bytes": 11930480,
+      "sha256": "f8f1d70b311586141f291ba8238468c5348f5beefdf45f88e841bdaff1c7c24f"
     },
     "work/actor-drafts/cast/leda_pike/individual-design-views/concept.webp": {
       "bytes": 145688,
@@ -32135,16 +32135,16 @@
       "sha256": "fa070323f7aa139d54f1eeee6f83d4d994a33fc1174ab05769fa2b15bc82289d"
     },
     "work/actor-drafts/cast/leda_pike/individual-design-views/side.webp": {
-      "bytes": 6858,
-      "sha256": "00227f5b7dd3a8851addcc713adabdfb3eee28c073ed2a34551ce21e20087396"
+      "bytes": 47890,
+      "sha256": "579b6d0229f638599067a62e4d78c22e0f7055ec68e8cd8d1776e88631a4cafa"
     },
     "work/actor-drafts/cast/leda_pike/individual-design-views/rear.webp": {
-      "bytes": 8496,
-      "sha256": "c46c7642fb301eba40fd28e73ac49345cd88d5517b4579e31e905cdb97b4677b"
+      "bytes": 58124,
+      "sha256": "5499ca07235d0ba06d3151da772faedc4f5e43839a108e423d992301f25fe04b"
     },
     "work/actor-drafts/cast/leda_pike/individual-design-views/combat.webp": {
-      "bytes": 9670,
-      "sha256": "4c6e5795f757b99259b1ee13c8fbcd67584b953e43aa84090cbf4b21119e6c68"
+      "bytes": 53620,
+      "sha256": "9cda022d1ca4c8091a6a1a66ee3893a07ac9c11c9c9f47d506d4e33cb2cfbc88"
     },
     "work/actor-drafts/cast/noam_flint/noam-flint.glb": {
       "bytes": 10347248,
@@ -32903,8 +32903,8 @@
       "sha256": "f1436ac52094124fcf74c62e427e0802104c74027551a2497404590207451186"
     },
     "work/actor-drafts/cast/leda_pike/webgl-pose-review.json": {
-      "bytes": 321,
-      "sha256": "49c9fa5bd86ecbaa59af951dcb03067fe5674159a7ab1c35c5c31409541e3251"
+      "bytes": 310,
+      "sha256": "c1f3dda6292249fb9da21a564a4724d1958082c1ff4d327b7a6a2a22a250c79e"
     },
     "work/actor-drafts/cast/noam_flint/webgl-pose-review.json": {
       "bytes": 311,
@@ -35557,6 +35557,18 @@
     "work/actor-drafts/cast/noam_flint/individual-design-views/front.webp": {
       "bytes": 62382,
       "sha256": "83c6400f76bdf995bd5f39dc446defe15e1fb8216e7f97f1e001ab2eb1128329"
+    },
+    "work/actor-drafts/cast/leda_pike/visual-release.json": {
+      "bytes": 458,
+      "sha256": "bc4fc93a34aef1177384603c9c57561a8fc8c06c707e04e0245c6e697eac5845"
+    },
+    "work/actor-drafts/cast/leda_pike/submission.json": {
+      "bytes": 732,
+      "sha256": "e9cde85dd7320291bcb2884b2f35a9e933d156500eb267b91af7e3f4e35d580f"
+    },
+    "work/actor-drafts/cast/leda_pike/individual-design-views/front.webp": {
+      "bytes": 59876,
+      "sha256": "dfef8a43a60f6966990a12021597290b434445024e77ae074fe7b3f8b7659eef"
     }
   }
 }
