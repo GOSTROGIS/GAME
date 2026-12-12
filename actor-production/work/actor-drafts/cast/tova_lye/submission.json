@@ -1,0 +1,14 @@
+{
+  "actor": "tova_lye",
+  "group": "people",
+  "modelSha256": "0378896591cc9e7e68d72fd33e1839eeac4a83d3d031bc0589754c26c17d3bd6",
+  "portraitSha256": "9ddb499ceb5031fcfbff8fdd9de785c5d1df0fae3c4ef380d0994446d8b7ad12",
+  "views": {
+    "front": "8fd65f2e7edc165ee869792fe3f957bdff35df3f6242fed64fd06ab5129edda1",
+    "side": "b4062e1a8f50b8a3f5e2f5702c3b823bdaa3b77c5ae1bb755bbbfe6afb28c33f",
+    "rear": "324e638ee26912cf3defc8bf6c13acd25396d26a7554adcbbedc06b355bb2ff6",
+    "combat": "55b5fe6f01cb510ecb56daadc6d3b67e368ddd48516e54356cc4c41cfbbf07ef"
+  },
+  "reviewSha256": "9b5349c8d5b1db905c7347c825615a71451f0df6470938a7bac0ad7c8b41417a",
+  "webglSha256": "1985ab97789bfb89d1f71c4c4786c5734af892e219c613727298d26d559105f6"
+}
