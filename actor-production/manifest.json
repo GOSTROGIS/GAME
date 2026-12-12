@@ -43477,6 +43477,42 @@
     "work/actor-drafts/bestiary/drowned_deacon/courtyard/submission.json": {
       "bytes": 930,
       "sha256": "0b6d89191384a849a401e860c6e89d4cbbc287f5012e4e12ce266eac442f601b"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/model.glb": {
+      "bytes": 22830192,
+      "sha256": "6df61b44fe7edf20a2306f62ed82c1dcec6ca555ba17639c51f3362ad713ad3a"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/review.json": {
+      "bytes": 454,
+      "sha256": "95874e916da342f09a5ff947d0ec62d0e7e491b32e644e06fc08617bca71145e"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/webgl.json": {
+      "bytes": 313,
+      "sha256": "cd06c268140ba0c1eb16f07d61ec55b8dd274f891098f9bd13c9f824f99c2f73"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/clips.json": {
+      "bytes": 769,
+      "sha256": "dc39ff8973910ead8c1806f7ab773201bdb1c61f8338f5cca0573f92c2b0122a"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/front.webp": {
+      "bytes": 78742,
+      "sha256": "e43a0de8d6edbc31350a95f97fae68ee1b2518cfabb9d672497039aa9dfe113e"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/side.webp": {
+      "bytes": 52996,
+      "sha256": "f4e9f2ed0b032388f7da641246fc6e0fa3503d3d9fdd51b263dabc7a5636f1f8"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/rear.webp": {
+      "bytes": 74840,
+      "sha256": "bdb95436355a7bf6e9fce304b571d2330fd017241a650fc82fd0437e5d9f96a7"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/combat.webp": {
+      "bytes": 70094,
+      "sha256": "e3b67a4d76ce75908ed255f5357bf3739e0851f9b9881cb92801e52e6b6d22fb"
+    },
+    "work/actor-drafts/register/the_long_father/courtyard/submission.json": {
+      "bytes": 925,
+      "sha256": "13a20e869f44197f2ce3b2dddcc46d3b96e13530c2f8b61f95a0b94762017cca"
     }
   }
 }

@@ -1,0 +1,50 @@
+{
+  "sha256": "6df61b44fe7edf20a2306f62ed82c1dcec6ca555ba17639c51f3362ad713ad3a",
+  "joint": "Muzzle1",
+  "stats": {
+    "Attack": [
+      14584,
+      17245,
+      16820,
+      14431
+    ],
+    "Hit": [
+      15362,
+      16174,
+      13861,
+      13261
+    ],
+    "Idle": [
+      14847,
+      13950,
+      13953,
+      15086
+    ],
+    "Move": [
+      15015,
+      14784,
+      15240,
+      14946
+    ],
+    "Victory": [
+      15202,
+      14167,
+      13925,
+      13191
+    ],
+    "Yield": [
+      15399,
+      16670,
+      18888,
+      19843
+    ]
+  },
+  "bones": 48,
+  "meshes": 32,
+  "sampledVertices": 111685,
+  "movedVertices": 4094,
+  "peakTravelInModelDiagonals": 0.014991515198537343,
+  "changedPixels": 164,
+  "modelPixels": 14634,
+  "animationClips": 6
+}
