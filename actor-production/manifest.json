@@ -35881,6 +35881,42 @@
     "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/submission.json": {
       "bytes": 936,
       "sha256": "b23b203ea2d3a249ca2b60258496cc0290ea6474d60cc00d3efb30f33230e428"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/model.glb": {
+      "bytes": 2597744,
+      "sha256": "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/review.json": {
+      "bytes": 494,
+      "sha256": "1e5e1aebfb6387c9d15ec860eb299c9383a273720edf40630f69e0aa7c7c8aaa"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "eb7d790c056bced2a70f7f28d367b4cd4ac9208c747094031ecd696f1c89c2ef"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/clips.json": {
+      "bytes": 747,
+      "sha256": "14e00bda90ddfe663a25a07ffa74bba163e13f2990cb997bc5d7915a1556d5fc"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/front.webp": {
+      "bytes": 46266,
+      "sha256": "1d342d9c92546d8c75f2c1b92cc5c826028ed31483d692e985feb670bde39831"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/side.webp": {
+      "bytes": 33048,
+      "sha256": "19b301913dfbe618a85b276b55d6150e434859f9693be06ae27a7a592edcd38f"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/rear.webp": {
+      "bytes": 44060,
+      "sha256": "9155a7b8f87ab4e4d1ba0a326aac597f11bd1f3a913e04e582bf6f0d436db8e1"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/combat.webp": {
+      "bytes": 36126,
+      "sha256": "ae65d9fd453c4e941aca7a86fc269a7b526b7477a7246e87faffeedcaa061bc3"
+    },
+    "work/actor-drafts/bestiary/orderless_pikeman/courtyard/submission.json": {
+      "bytes": 963,
+      "sha256": "58ea45124e7c27ec494fe96d75afba1f030747ccb24231f02c1b4bf6e063a7ef"
     }
   }
 }
