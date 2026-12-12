@@ -41497,6 +41497,42 @@
     "work/actor-drafts/origins/bell_warden/courtyard/submission.json": {
       "bytes": 1053,
       "sha256": "d29684ede3fafac7ea30508f34a732851831a83bc4241513d60d1f3bcd5256e8"
+    },
+    "work/actor-drafts/cast/juna_hem/juna-hem.glb": {
+      "bytes": 8590900,
+      "sha256": "ad1684b84bd656cd1eeaa9c50b40c20f85b20eb344d2a15854b727411dc46df2"
+    },
+    "work/actor-drafts/cast/juna_hem/individual-design-views/concept.webp": {
+      "bytes": 105830,
+      "sha256": "3ed9b94efbe9b31899bf836027b5fc028f28f1a2418a2b9088defcc7c519aaed"
+    },
+    "work/actor-drafts/cast/juna_hem/visual-release.json": {
+      "bytes": 281,
+      "sha256": "20fff7229322cc09f22780384b81090a5016ccf163ddb4d8661987faeda45dda"
+    },
+    "work/actor-drafts/cast/juna_hem/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "39999645728e68bdba0cfd9d0ec0d1170dd6d9c28f1e3b7bbe3b84365f62fba7"
+    },
+    "work/actor-drafts/cast/juna_hem/submission.json": {
+      "bytes": 731,
+      "sha256": "3b2a8b0a01ac45cefb2dea57c462c7795784f7c22df061cc9127be6adcd7d911"
+    },
+    "work/actor-drafts/cast/juna_hem/individual-design-views/front.webp": {
+      "bytes": 92996,
+      "sha256": "385e4d952ee821cecb9c87a569ecb7d9bc6b28e611113aa6c12526a8a3a11993"
+    },
+    "work/actor-drafts/cast/juna_hem/individual-design-views/side.webp": {
+      "bytes": 93302,
+      "sha256": "a31ca1a9b8c898a967cf0051c1a30229db48dfdcd0e751fce6aa5263ff71b7e0"
+    },
+    "work/actor-drafts/cast/juna_hem/individual-design-views/rear.webp": {
+      "bytes": 97254,
+      "sha256": "68bf32b07631775828b7a9f7ab4e95a1d7f6585836f0469844167d8cf7ea11b3"
+    },
+    "work/actor-drafts/cast/juna_hem/individual-design-views/combat.webp": {
+      "bytes": 98308,
+      "sha256": "bf104d43c7e47d5113724d4ef900583420dfd878182da548b4aa5c713d68ba6a"
     }
   }
 }

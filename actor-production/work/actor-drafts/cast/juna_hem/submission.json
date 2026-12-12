@@ -1,0 +1,14 @@
+{
+  "actor": "juna_hem",
+  "group": "people",
+  "modelSha256": "ad1684b84bd656cd1eeaa9c50b40c20f85b20eb344d2a15854b727411dc46df2",
+  "portraitSha256": "3ed9b94efbe9b31899bf836027b5fc028f28f1a2418a2b9088defcc7c519aaed",
+  "views": {
+    "front": "385e4d952ee821cecb9c87a569ecb7d9bc6b28e611113aa6c12526a8a3a11993",
+    "side": "a31ca1a9b8c898a967cf0051c1a30229db48dfdcd0e751fce6aa5263ff71b7e0",
+    "rear": "68bf32b07631775828b7a9f7ab4e95a1d7f6585836f0469844167d8cf7ea11b3",
+    "combat": "bf104d43c7e47d5113724d4ef900583420dfd878182da548b4aa5c713d68ba6a"
+  },
+  "reviewSha256": "ad7b872079645f708c0bc4ed592dbfcbf8847cb863aabe7929e7b5bd86880539",
+  "webglSha256": "c359abc1ab695b7272bbb656891cfcd5c8514ec4b5f3e1ca0d48599b0fca6452"
+}
