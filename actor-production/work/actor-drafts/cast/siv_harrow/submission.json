@@ -1,0 +1,14 @@
+{
+  "actor": "siv_harrow",
+  "group": "people",
+  "modelSha256": "954158232e233a5886a1cac8ee448896dc769ddf68edef0f27eb9b0d4b971849",
+  "portraitSha256": "a049aa9a0e3cab65c7947b82f862ea172f6d4558fc3ba57f7ca3d4138f47956e",
+  "views": {
+    "front": "363ae195392f9801f4492869328d8c5dc4eb6bdb318eec36c2dea94ae6867fd9",
+    "side": "1fba5de27042e8cb7056c4e3c2196e538f2984a22bf4863b438f638b12afa666",
+    "rear": "8f4c75b539fd77c982e1c566539dcde6be149e62d1843373d13d53da586ac51d",
+    "combat": "2f1ed1749450bee4f32adace94f824041b854e23ce0a40d8f6bcfebce6e076b6"
+  },
+  "reviewSha256": "159cf1a1071531e11dd83d97b4b54c56d9b5549ad211837a102909ad628cfe89",
+  "webglSha256": "e66ddee4c6546e79ed50cb8eff9a0200949de934462bb5a3515a3760c4fe9c50"
+}
