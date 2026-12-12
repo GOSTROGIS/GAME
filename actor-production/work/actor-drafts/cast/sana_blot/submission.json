@@ -1,0 +1,14 @@
+{
+  "actor": "sana_blot",
+  "group": "people",
+  "modelSha256": "a4fe7ec0ce905405adb675a5a17ad3acbc55f783c07bb2da8d32f2b7226aa979",
+  "portraitSha256": "ed940e2f5cdd2676a7638588dd6102e9a8ceb31c8acbfde70e56341eea1a7c6f",
+  "views": {
+    "front": "483ffa661b7b893eaab272e9e39db9882cd0a8e919d2fa4e69558826a1aa5c9d",
+    "side": "7b73211d48ec95ac191010d1b1145a18f92e9547bd4a5e86ab8c4c27448e6b7d",
+    "rear": "741d5a6d6d73806d3ffd095bebe88113ec034700ac75972e936d483853947a46",
+    "combat": "cbfe37cfda6e6d51cdc43f04bfbf9b8a627d904c9975a952b758278de7412507"
+  },
+  "reviewSha256": "7ec309237aa6b2bcaf7c2a2bedc1244f1a0e671d665beed8801a58386a6414e0",
+  "webglSha256": "36983a5d808993ae46389e1d81290aa84f60bba3454a08934bab90bd05920137"
+}
