@@ -1,0 +1,14 @@
+{
+  "actor": "ludo_quay",
+  "group": "people",
+  "modelSha256": "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad",
+  "portraitSha256": "0b8e3052776c9b457526990f14dfa277baeffa9916996342f33d02712ab65b38",
+  "views": {
+    "front": "e527e6974021138121bbb779fcd9390d72e88ab84ec61a03d016fcfa70285472",
+    "side": "c28338a8816944e785868ea8edeaaedf5c244200316967cc830b3984c48e7c2b",
+    "rear": "636485029c1fced07c8f2cfc2eba581f28fcf11c1e1843998bef80fe753f0df0",
+    "combat": "367ebb1334bcbd34bc0e03d8d83a6449405f5335e75ba58fc7107aa801ecfe19"
+  },
+  "reviewSha256": "1edafce9d600eb5853e75c530fbcb49bc0f21b794431ac228a87fc9de704cfd4",
+  "webglSha256": "a2d0b163443cc03f038c1f4bf47f64fce9f39a0314642056c88b9f4297f352d3"
+}

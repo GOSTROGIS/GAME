@@ -40489,6 +40489,42 @@
     "work/actor-drafts/bestiary/docklamp_mosquito/individual-design-views/combat.webp": {
       "bytes": 50952,
       "sha256": "cddbe973de73893aa0c9adb7ef1d1143cb84cd11801af14ebcd61e785b8aad66"
+    },
+    "work/actor-drafts/cast/ludo_quay/ludo-quay.glb": {
+      "bytes": 7555236,
+      "sha256": "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad"
+    },
+    "work/actor-drafts/cast/ludo_quay/individual-design-views/concept.webp": {
+      "bytes": 121262,
+      "sha256": "0b8e3052776c9b457526990f14dfa277baeffa9916996342f33d02712ab65b38"
+    },
+    "work/actor-drafts/cast/ludo_quay/visual-release.json": {
+      "bytes": 302,
+      "sha256": "1239b255564bff0c8e84473f9e72a629a6800636b760f4ce935eeb67d78e0320"
+    },
+    "work/actor-drafts/cast/ludo_quay/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "124a53013ec81a9177f7bc0f59119f8c52bcc1069750771a4343f2d646765621"
+    },
+    "work/actor-drafts/cast/ludo_quay/submission.json": {
+      "bytes": 732,
+      "sha256": "89154ad60988703dfcd8efbf5b066ba5d7fe2dc22899b300ae4031a6b7d20426"
+    },
+    "work/actor-drafts/cast/ludo_quay/individual-design-views/front.webp": {
+      "bytes": 70548,
+      "sha256": "e527e6974021138121bbb779fcd9390d72e88ab84ec61a03d016fcfa70285472"
+    },
+    "work/actor-drafts/cast/ludo_quay/individual-design-views/side.webp": {
+      "bytes": 59436,
+      "sha256": "c28338a8816944e785868ea8edeaaedf5c244200316967cc830b3984c48e7c2b"
+    },
+    "work/actor-drafts/cast/ludo_quay/individual-design-views/rear.webp": {
+      "bytes": 65742,
+      "sha256": "636485029c1fced07c8f2cfc2eba581f28fcf11c1e1843998bef80fe753f0df0"
+    },
+    "work/actor-drafts/cast/ludo_quay/individual-design-views/combat.webp": {
+      "bytes": 65886,
+      "sha256": "367ebb1334bcbd34bc0e03d8d83a6449405f5335e75ba58fc7107aa801ecfe19"
     }
   }
 }
