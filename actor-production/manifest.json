@@ -43153,6 +43153,42 @@
     "work/actor-drafts/register/mother_ossua/courtyard/submission.json": {
       "bytes": 936,
       "sha256": "2ae4eff34e2c2a006e7c07a51262e282120072d9a0d95f6783ecd362a1bc4e59"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/model.glb": {
+      "bytes": 9501232,
+      "sha256": "f896c45590c67c15722e95a9201924a32bde00967737a52c16f1087ddb7dd814"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/review.json": {
+      "bytes": 427,
+      "sha256": "4efdc23a7ff6a327b6557330e755dbfd3126219ac6898b8f01b2bf4bb062affd"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "cdb8a540436d4f59c948c3cc0608dab4580d5a8305ecbf78dc58ca255390653f"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/clips.json": {
+      "bytes": 758,
+      "sha256": "04d3dd7c1a935b832a3d8824856ae6c9822fdd05011a9bf5b4ed6a00ec61fb90"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/front.webp": {
+      "bytes": 106752,
+      "sha256": "42916025f177e2fe40ead31a4b12dab0a43e7b32cba464ffd5711e8dc1c0d26c"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/side.webp": {
+      "bytes": 108770,
+      "sha256": "380c1d937eacaf57fe01fb4667b619773f0dcae7ddf7bddca583e5226a3ff75a"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/rear.webp": {
+      "bytes": 109410,
+      "sha256": "7e3833aff5135bedb3c0c81c3df083f22f8eee632207ddffd2a92dc146e0aa31"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/combat.webp": {
+      "bytes": 85016,
+      "sha256": "d7f34369e323878db9bec026c59b8314060da5d50399807534c5fe9d27d12875"
+    },
+    "work/actor-drafts/bestiary/paten_tortoise/courtyard/submission.json": {
+      "bytes": 899,
+      "sha256": "a1933230c733b9d3b832ee9967f35a87875bb023857264ee5e6c22c3606364b5"
     }
   }
 }
