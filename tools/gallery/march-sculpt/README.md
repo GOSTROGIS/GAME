@@ -8,6 +8,8 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Harl Tench | afterward | tench.py | Head and Ear fin.1 |
 | Cato Cress | factionless | cress.py | Head and Scale |
 | Bess Arn | factionless | pump.py | Head and Implement |
+| Leda Pike | factionless | pike.py | Head and Chickadee |
+| Noam Flint | factionless | flint.py | Head and Implement |
 | Mira Croft | factionless | seed_and_soot.py | Head and Hand.-1 |
 | Una Dorr | factionless | market.py | Head and Implement |
 | Halric Penn | factionless | market.py | Head and Mailbag |
@@ -17,6 +19,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Bodil Knell | afterward | knell.py | Head and Clapper |
 | Hearth Draft | enemy | hearth.py | Head and Grate |
 | Tinder Prowler | enemy | prowler.py | Head and Jaw |
+| Sootpot Brute | enemy | sootpot.py | Head and Grate |
 | Pump Leech | enemy | leech.py | Head and Segment.15 |
 | Cinder Snout | enemy | cinder.py | Head and Fore.1.Foot |
 | Cairn Rack | enemy | cairn.py | Head |
@@ -26,7 +29,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Chimney Kite | enemy | kite.py | Fork.1 and Wing.1 |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 and Wax.4 |
 
-For tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
+For pike.py, tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
 
 Run from GAME with its dependencies installed and the Git LFS studio checkouts beside it. This example writes to a fresh local review directory. Tallow Flutter uses the rear painting relative to the restored blend.
 
@@ -56,6 +59,10 @@ Open the separate `afterward-studio/harl_tench/model.glb` with the studio editor
 ## Tinder Prowler
 
 [Watch the wheel](../../../docs/animation/tinder-prowler.gif). The left and right pairs of paws take turns supporting the spin. The mane casts seventeen separate sprays of sparks as the hips turn through 360 degrees. Check the snarl and the curve of the tail at frame 44. The courtyard uses a circular warning and one impact.
+
+## Sootpot Brute
+
+[Watch the double rattle and slam](../../../docs/animation/sootpot-brute.gif). The flue tilts separately from the iron firebox. Check the grate against its housing at frames 15 and 28, then both fists at 39. The pointed boot trim must stay clear of the floor through the crouch.
 
 ## Pump Leech
 
@@ -103,6 +110,10 @@ Open the separate `afterward-studio/harl_tench/model.glb` with the studio editor
 
 ## Hearthmere trades
 
+[Leda Pike](../../../docs/animation/leda-pike.gif) releases the chickadee from her glove. At frame 28 it crosses the lane in front of her. Check the cheek beneath the fringe in profile, the individual wingbeats and the return to the glove. The bird is small enough that its toes disappear from the yard camera.
+
+[Noam Flint](../../../docs/animation/noam-flint.gif) carries a load of charcoal in a woven hod. The source lacked usable face landmarks, so flint.py builds the portrait directly from measured cross sections. Check the hand on the strap, the staff grip and the delay in the basket as he plants his feet.
+
 [Cato Cress](../../../docs/animation/cato-cress.gif) lifts the wicker basket and swings its scale out. His pan reaches full extension at frame 30. Check the chain length at both extremes. The grip pivots at the wrist to keep the basket level.
 
 [Bess Arn](../../../docs/animation/bess-arn.gif) braces her copper elbow against her hip as the other hand brings the forked pump key forward. Check the rolled cuff and hand contact at frame 22. Use pump.py on the original candidate.
@@ -116,16 +127,17 @@ Run hearthmere.py on each restored studio scene. It builds on alma.py and studio
 
 ## Check exported actions
 
-Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite, Draft and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The tradespeople, Pump Leech, Tinder Prowler, Cinder Snout, Bodil, Harl and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes, except for the four airborne frames in Cinder Snout’s rush. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
+Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite, Draft and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The tradespeople, Pump Leech, Tinder Prowler, Sootpot Brute, Cinder Snout, Bodil, Harl and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes, except for the four airborne frames in Cinder Snout’s rush. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
 
 ```sh
 blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/mavis_latch/model.glb || exit 1
 blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/bodil_knell/model.glb || exit 1
-for actor in bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/harl_tench/model.glb || exit 1
+for actor in cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

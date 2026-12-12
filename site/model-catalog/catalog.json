@@ -1,5 +1,5 @@
 {
-  "revision": "713d8f79b7d11aa629c3f9c36660428f7107fd56",
+  "revision": "99d511a6b6fb8d57255dbb82ea6db9a41f06cdc4",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4579,35 +4579,35 @@
     },
     "cast/leda_pike": {
       "model": "work/actor-drafts/cast/leda_pike/leda-pike.glb",
-      "bytes": 901532,
-      "sha256": "6806dcb369ca2899a8497c3d1530758441741e612bcf2634fd1e89dfbd99ec55",
+      "bytes": 11930480,
+      "sha256": "f8f1d70b311586141f291ba8238468c5348f5beefdf45f88e841bdaff1c7c24f",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "99d511a6b6fb8d57255dbb82ea6db9a41f06cdc4",
+        "timestamp": 1797084913
       }
     },
     "cast/noam_flint": {
       "model": "work/actor-drafts/cast/noam_flint/noam-flint.glb",
-      "bytes": 1020708,
-      "sha256": "785a52c25470d7531e50dec72efd8d17008a18d38aed6746de0675072795843a",
+      "bytes": 10347248,
+      "sha256": "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "321ee15dd8d47ebbea5b8b9672d9b6788c7df6e7",
+        "timestamp": 1797084848
       }
     },
     "bestiary/sootpot_brute": {
       "model": "work/actor-drafts/bestiary/sootpot_brute/sootpot-brute.glb",
-      "bytes": 511108,
-      "sha256": "29e8a32220be6a9a76628e9dfe25a1b4a95799f9caf81bddf6f3b6d572850f69",
+      "bytes": 6099876,
+      "sha256": "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "f0c8c7bf9b72b7d7057574498c5675a99a3e34ff",
+        "timestamp": 1797084836
       }
     },
     "bestiary/tallow_flutter": {

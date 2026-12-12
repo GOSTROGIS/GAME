@@ -87,6 +87,17 @@
       "Yield": 30
     }
   },
+  "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b": {
+    "key": "bestiary/sootpot_brute",
+    "frames": {
+      "Idle": 84,
+      "Move": 34,
+      "Attack": 70,
+      "Hit": 19,
+      "Victory": 60,
+      "Yield": 52
+    }
+  },
   "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9": {
     "key": "bestiary/tallow_flutter",
     "frames": {
@@ -197,6 +208,17 @@
       "Yield": 34
     }
   },
+  "f8f1d70b311586141f291ba8238468c5348f5beefdf45f88e841bdaff1c7c24f": {
+    "key": "cast/leda_pike",
+    "frames": {
+      "Idle": 84,
+      "Move": 28,
+      "Attack": 52,
+      "Hit": 16,
+      "Victory": 56,
+      "Yield": 42
+    }
+  },
   "a0c70b9b0eccfe56a4293741cc4b1fe51609f24d2341babc795928edcb4e7d50": {
     "key": "cast/mavis_latch",
     "frames": {
@@ -217,6 +239,17 @@
       "Hit": 16,
       "Victory": 52,
       "Yield": 42
+    }
+  },
+  "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683": {
+    "key": "cast/noam_flint",
+    "frames": {
+      "Idle": 92,
+      "Move": 34,
+      "Attack": 48,
+      "Hit": 19,
+      "Victory": 64,
+      "Yield": 48
     }
   },
   "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29": {

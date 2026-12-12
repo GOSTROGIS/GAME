@@ -271,5 +271,44 @@
       "combat": "67650ebf0eb60749b572286abd38d0b61973c98cb6922883cf79fa8119e39ac6"
     },
     "sheetSha256": "94c09a9cbc0ed3605db7c696efe951b3067a3bbdc30c47071540fa9ca097ed7f"
+  },
+  "bestiary/sootpot_brute": {
+    "sha256": "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b",
+    "portraitSha256": "9415e3de27c7495abb345a31ed182ed80706b9f5029890f7a4b8a9a6799cede7",
+    "silhouette": "Hinged iron grate on the curved firebox, two visible rattles at frames 15 and 28 as alternating fists rise. Observed the planted two-handed slam at frame 39.",
+    "rear": "The seam and riveted rings continue around the boiler. The painted boot textures are still soft but the pointed trim now clears the floor.",
+    "views": {
+      "study": "e805dcbb911ad4e2516d74272e76e61bfde7a085b08d684486f42a1342375662",
+      "side": "05b03f09b1bd65307e92a0c6c4e4cce5d78c41477ae7cf085f5c2892ecafdb87",
+      "rear": "44d4a2163ed93ab16346e315ae4435edd5846dfb04d3882ad261c7d9c87c5a6f",
+      "combat": "3e16771e78d84254b396c1edacaa6d8fa4d07740a72431fef994ae7788ecb7ee"
+    },
+    "sheetSha256": "10a03ca085cb88cb24bfd1fc1689b2c7a249086cb57908fac5ce01566c9dce2c"
+  },
+  "cast/noam_flint": {
+    "sha256": "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683",
+    "portraitSha256": "4de5691a4ed3742baeda62f998f2eac66ddba64c2a85d2bf136ab2e1df089cc5",
+    "silhouette": "Fitted portrait with white brows under a felt cap. Checked both grips, weighted knees and staff swing with the loaded hod in profile.",
+    "rear": "The back carries a woven basket built from 24 stakes and 34 rows, filled with 46 pieces of coal. Cloth and coal move in groups with the load.",
+    "views": {
+      "study": "83c6400f76bdf995bd5f39dc446defe15e1fb8216e7f97f1e001ab2eb1128329",
+      "side": "ff84c6154aa2c4c5452276f30644cc8c1efe74966e3e0c5f7b950bdb04318126",
+      "rear": "a84c320c6ea3499e1f7a1fffc088ab45c27acfc4c3ad7ff680769c0dd029b2b8",
+      "combat": "de304b1573c3f66d5d2857ed34f9ccb1c7376530c210c28a1a23fba981b7df58"
+    },
+    "sheetSha256": "3c9b93fd3c969283870997a3833cea6f65e54cff7972fd374f31febbb519a788"
+  },
+  "cast/leda_pike": {
+    "sha256": "f8f1d70b311586141f291ba8238468c5348f5beefdf45f88e841bdaff1c7c24f",
+    "portraitSha256": "931ed8e96692b48a22010b0b6e5c9c2b6779a542e5433421442d025bb8787250",
+    "silhouette": "I checked the measured face and shaped fringe in front and profile. The chickadee lifts from the glove, flaps both wings and reaches the end of the lane on frame 28.",
+    "rear": "The bun, open brass cage and buckled case stand away from the layered rear cloak. At courtyard distance the toes of the chickadee can disappear.",
+    "views": {
+      "study": "dfef8a43a60f6966990a12021597290b434445024e77ae074fe7b3f8b7659eef",
+      "side": "579b6d0229f638599067a62e4d78c22e0f7055ec68e8cd8d1776e88631a4cafa",
+      "rear": "5499ca07235d0ba06d3151da772faedc4f5e43839a108e423d992301f25fe04b",
+      "combat": "9cda022d1ca4c8091a6a1a66ee3893a07ac9c11c9c9f47d506d4e33cb2cfbc88"
+    },
+    "sheetSha256": "2b93a3d78aecbbe5aac5653663d6876467ab2728bfe1e752d4774eded02990fb"
   }
 }

@@ -252,3 +252,36 @@ for name, count in timings.items():
             assert cloud[visible[0], 2, 3] > 0.45
             launches.append(visible[0])
         assert max(launches) - min(launches) >= 16
+    if actor == "harl_tench" and name == "Attack":
+        for joint in (
+            "Sweeping eel neck",
+            "Throat",
+            "Ear fin.1",
+            "Ear fin.-1",
+            "Gill.1",
+            "Gill.-1",
+        ):
+            assert joint in moving
+        heads = np.array([f["Head"] for f in frames]).reshape(-1, 4, 4)
+        # Measure travel from the raised windup, then check the low contact.
+        assert heads[20, 1, 3] - heads[34, 1, 3] > 0.54
+        assert heads[34, 1, 3] < -0.59
+        assert heads[34, 2, 3] < 1.4
+    if actor == "sootpot_brute" and name == "Attack":
+        # Compare the door to its moving housing before counting the rattles.
+        def transforms(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        hinge = np.linalg.inv(transforms("Boiler")) @ transforms("Grate")
+        opened = np.linalg.norm(hinge - hinge[0], axis=(1, 2))
+        assert opened[15] > 0.32 and opened[28] > 0.32 and opened[21] < 0.2, opened
+        for side in ["1", "-1"]:
+            wrist = transforms("Hand." + side)
+            assert np.max(wrist[:36, 2, 3]) - wrist[39, 2, 3] > 0.32
+    if actor == "leda_pike" and name == "Attack":
+        flight = np.array([f["Chickadee"] for f in frames]).reshape(-1, 4, 4)
+        assert flight[28, 1, 3] < -1.6 and 0.8 < flight[28, 2, 3] < 1.1
+        for side in ("1", "-1"):
+            wing = np.array([f["Wing." + side] for f in frames]).reshape(-1, 4, 4)
+            local = np.linalg.inv(flight) @ wing
+            assert np.max(abs(local - local[0])) > 0.5
