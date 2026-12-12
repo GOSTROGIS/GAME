@@ -1,0 +1,14 @@
+{
+  "actor": "orrel_lash",
+  "group": "people",
+  "modelSha256": "be4f8639940439d8975b6ab1477006e099ef9d2b4bbdec7c6a59f2a36cce86f5",
+  "portraitSha256": "c816d982253418f2714f102d5b41ac4cfd1db5909e3e924c6c3055dd507f49d1",
+  "views": {
+    "front": "f93e5cb28f15f1c0f984fd63244245d0ae17ecaa78eb0366a7bd33eb6d6cb8bb",
+    "side": "e4c8afb08b817a4ad789e578edf09fc72a97d14b898a8b5d7d63bf3a5a1932c9",
+    "rear": "7812f13a1bf52d5ea05dcd55bd12d9da9e2a9a9c764c528947e5f8c69b3017ec",
+    "combat": "530946fb85746e15c096e6628a01b7ceaf9e3dc2a739b7fd3e15ebef6a091045"
+  },
+  "reviewSha256": "745332db4dabbf1d472af71171a2ee739edc24c3c30d9e8807a1d8bbdb8ead42",
+  "webglSha256": "64e92871ba38ee3f09723305268cf3fa268f74b449109945dbdadc588cc9ea47"
+}
