@@ -1,0 +1,14 @@
+{
+  "actor": "orven_tack",
+  "group": "mutants",
+  "modelSha256": "c7fbd41a4c1ac7dd007ccbbe99b197fb6368981fa3d684034ac8f6d0ab27070c",
+  "portraitSha256": "6f00f67a842a5178cf490f834ffbd37a8aa732dcfadfa17f8ce4e02719b66a94",
+  "views": {
+    "front": "5463484df8d92ea838ec6b218ab1d5306f3fc0bebf6cfb1984347434f2448ac3",
+    "side": "886d2dbca14272bbb045716d5a3a82702eea33280f089cdea58e0d009fb291b4",
+    "rear": "cb24cb902d94b9b4756687838ba1fe1ff834fdcd9a546c23875371892c42d189",
+    "combat": "468d81bd93e2f6467dcb3fd0d31b055ce1ba93254ab34ab46a0b3d67db3c7627"
+  },
+  "reviewSha256": "65f25b71259e9706eca4edbaf2cf3fb0253e99fc2b1c162d6bb5256e4c0c1155",
+  "webglSha256": "b9c49ba93f826e26c31cfda028fdc8db9e544ed55cd857682d3ecf80c3333f9a"
+}

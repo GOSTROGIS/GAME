@@ -32599,8 +32599,8 @@
       "sha256": "13f1626dbc31bdc981239862a69aa795ce86c8434d554113e71a90f2aef1fb53"
     },
     "work/actor-drafts/cast/orven_tack/orven-tack.glb": {
-      "bytes": 748700,
-      "sha256": "a1326bd2338bdac55bf684d0512edcde46d3a754945274cc4cd12410ab3db1cf"
+      "bytes": 9011104,
+      "sha256": "c7fbd41a4c1ac7dd007ccbbe99b197fb6368981fa3d684034ac8f6d0ab27070c"
     },
     "work/actor-drafts/cast/orven_tack/individual-design-views/concept.webp": {
       "bytes": 138000,
@@ -32615,16 +32615,16 @@
       "sha256": "92123eed39400103404b57b931f4492de2bf83d07e0df2e774f3a60eb04492ca"
     },
     "work/actor-drafts/cast/orven_tack/individual-design-views/side.webp": {
-      "bytes": 6766,
-      "sha256": "1077bcef5e9ff6668ac20777cde5901110fabdde3ad4242a0a7b5cf1b82b51ff"
+      "bytes": 55538,
+      "sha256": "886d2dbca14272bbb045716d5a3a82702eea33280f089cdea58e0d009fb291b4"
     },
     "work/actor-drafts/cast/orven_tack/individual-design-views/rear.webp": {
-      "bytes": 14402,
-      "sha256": "77ee960d668dea0d27076e7dd209cb7e6fa92330053b9bb529fbd94ddf2e9efd"
+      "bytes": 101440,
+      "sha256": "cb24cb902d94b9b4756687838ba1fe1ff834fdcd9a546c23875371892c42d189"
     },
     "work/actor-drafts/cast/orven_tack/individual-design-views/combat.webp": {
-      "bytes": 12634,
-      "sha256": "866ccb6472b2d87376408ba0700c51d9de56470c9cc63a003fa5d6378356a80f"
+      "bytes": 84666,
+      "sha256": "468d81bd93e2f6467dcb3fd0d31b055ce1ba93254ab34ab46a0b3d67db3c7627"
     },
     "work/actor-drafts/cast/mila_thrum/mila-thrum.glb": {
       "bytes": 6796124,
@@ -32967,8 +32967,8 @@
       "sha256": "589dc6372b782c271704a95410e10222519342fde7a29a5ee8cee3bdb2602db2"
     },
     "work/actor-drafts/cast/orven_tack/webgl-pose-review.json": {
-      "bytes": 321,
-      "sha256": "423658105dfd8a1722835fd559f710f54898f7bc33a2e8e1d9c0936fd7d1e4b4"
+      "bytes": 310,
+      "sha256": "0c0bc4b6cb5cc669df2d6cf7e0e51e96ae7e38247978a0b200dc3cfc8a606533"
     },
     "work/actor-drafts/cast/mila_thrum/webgl-pose-review.json": {
       "bytes": 311,
@@ -35665,6 +35665,18 @@
     "work/actor-drafts/cast/darr_woad/individual-design-views/front.webp": {
       "bytes": 66986,
       "sha256": "595d7688cab1f459f70998d5615539aaf79a39a82187e9e4d2c0e63624953080"
+    },
+    "work/actor-drafts/cast/orven_tack/visual-release.json": {
+      "bytes": 464,
+      "sha256": "1bf66803b3090d99a3835fcf2c10318735d51512458855bff903cc48d30d67fa"
+    },
+    "work/actor-drafts/cast/orven_tack/submission.json": {
+      "bytes": 734,
+      "sha256": "6c101246325e0a918a11455090eeee4f6f8edd9a05a793702a2b57992bedd290"
+    },
+    "work/actor-drafts/cast/orven_tack/individual-design-views/front.webp": {
+      "bytes": 102874,
+      "sha256": "5463484df8d92ea838ec6b218ab1d5306f3fc0bebf6cfb1984347434f2448ac3"
     }
   }
 }
