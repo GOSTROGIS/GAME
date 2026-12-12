@@ -1,0 +1,14 @@
+{
+  "actor": "nara_shale",
+  "group": "people",
+  "modelSha256": "3ed4bfaf01f54891e3c4fd867ef2d1f2c1a8236b31cbb3dd357d567931f49ef6",
+  "portraitSha256": "c3c75db8cd967921cd682f15907e35343cb38d9d72a092fa7b3d7899bb6eb1e7",
+  "views": {
+    "front": "65fd67ab171af815f5438939c7f70680beea730c37f6c4aaea9ad602ffe9d797",
+    "side": "8fa9fd9bdfb5f42791cc79cd4d8b1f4be437373adfa125605e7e05f1b1347cbd",
+    "rear": "a4fc447da8e6311b2168798d8674d7c2aa1297ceb81ea2836dc3ea7ef2911423",
+    "combat": "384e5a1baaaecbb09bb42ec24cc7469a7bd14d9284dc8da336ada50ddd4b8847"
+  },
+  "reviewSha256": "d7a0715fcf9ab54060809914f799663bb11d88d622a35404b8689c18d3569be1",
+  "webglSha256": "db2e136a3272a0ddbf854c9b4d5fe9d32db5d4285ffbf50c3b8801d3fc77b3a1"
+}
