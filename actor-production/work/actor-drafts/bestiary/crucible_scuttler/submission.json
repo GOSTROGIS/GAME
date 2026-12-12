@@ -1,0 +1,14 @@
+{
+  "actor": "crucible_scuttler",
+  "group": "enemies",
+  "modelSha256": "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b",
+  "portraitSha256": "ab7613a33f05c87cc0d3115d08447e07cf335ed0c38b806cdd1a4c9efc96ac7f",
+  "views": {
+    "front": "ba75d2288539516198969b40d2811066144b148fc6bd70524e2a97a741221589",
+    "side": "1c4385fbd2f5694cb9c0eb3e78d5ac67ea6807e61fccddeb217232f2fa06fb39",
+    "rear": "ed5e5c63ec065c95d1c542d571e70d0de20babc635ed20142ef69eb28ceb663d",
+    "combat": "e1b3296c1e8ed1b297f7cbc0d1d3d8c9aab2e58866e843956e4f6b236352c4c6"
+  },
+  "reviewSha256": "ffdf3f4469c597d72e779077e1d42d0bf36e5d6ae46d48930c0ac8bf602dab2c",
+  "webglSha256": "a7d56aa279004979e182fed437d61b0f2e5fd60ff913eb181163d3127ee04ace"
+}

@@ -38077,6 +38077,42 @@
     "work/actor-drafts/bestiary/cinder_sieve_worm/individual-design-views/combat.webp": {
       "bytes": 115470,
       "sha256": "f2a30af5a79ffe58ba2b6b11b470871a97df865c5145cd661cff6630ff091889"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/crucible-scuttler.glb": {
+      "bytes": 6156832,
+      "sha256": "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/individual-design-views/concept.webp": {
+      "bytes": 130958,
+      "sha256": "ab7613a33f05c87cc0d3115d08447e07cf335ed0c38b806cdd1a4c9efc96ac7f"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/visual-release.json": {
+      "bytes": 392,
+      "sha256": "01ae68872e60dd063a595b96573a9b19eada8d5afe3e7d265257e43ec9fd8df7"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "dae56194c6e8163a84e4d336da729eb0bf591fe5170dcfcfef4ed1034ba7a60e"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/submission.json": {
+      "bytes": 741,
+      "sha256": "70d625138d7984a6a469a5ddd16b6a34277128122a40b140bb40c6f3b0fbba51"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/individual-design-views/front.webp": {
+      "bytes": 71038,
+      "sha256": "ba75d2288539516198969b40d2811066144b148fc6bd70524e2a97a741221589"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/individual-design-views/side.webp": {
+      "bytes": 61696,
+      "sha256": "1c4385fbd2f5694cb9c0eb3e78d5ac67ea6807e61fccddeb217232f2fa06fb39"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/individual-design-views/rear.webp": {
+      "bytes": 63474,
+      "sha256": "ed5e5c63ec065c95d1c542d571e70d0de20babc635ed20142ef69eb28ceb663d"
+    },
+    "work/actor-drafts/bestiary/crucible_scuttler/individual-design-views/combat.webp": {
+      "bytes": 75002,
+      "sha256": "e1b3296c1e8ed1b297f7cbc0d1d3d8c9aab2e58866e843956e4f6b236352c4c6"
     }
   }
 }
