@@ -10,7 +10,8 @@ try{
   const actors=[
     ['alma_tern',process.argv[3],['prove','quilt','sift'],['lintel','kiln','stoke'],112,121],
     ['joss_ell',process.argv[4],['oculus','estuary','ripple'],['tracery','chapel','rosette'],104,133],
-    ['perrin_lark',process.argv[5],['chalk','tracing','rule'],['epitaph','pediment','type'],109,132]
+    ['perrin_lark',process.argv[5],['chalk','tracing','rule'],['epitaph','pediment','type'],109,132],
+    ['kell_oren',process.argv[6],['harvest','sheaf','haycord'],['crown','granary','tally'],113,134]
   ];
   const selected=actors.filter(([actor])=>!process.env.YARD_TEST_ACTOR||actor===process.env.YARD_TEST_ACTOR);
   assert(selected.length,'Unknown YARD_TEST_ACTOR');

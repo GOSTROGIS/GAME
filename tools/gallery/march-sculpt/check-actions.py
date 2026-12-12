@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "eelgrass_strangler": (106, 42, 68, 18, 70, 55),
+    "mudbell_toad": (96, 32, 74, 18, 72, 54),
+    "rush_loom_spider": (96, 28, 68, 18, 70, 56),
+    "deni_hush": (94, 34, 62, 18, 76, 52),
+    "las_marr": (94, 42, 66, 19, 80, 54),
+    "vera_hull": (96, 34, 58, 18, 68, 54),
     "reedjaw_skulker": (104, 34, 62, 18, 68, 49),
     "bog_lantern_fly": (84, 30, 72, 18, 66, 54),
     "mire_bucket_crab": (96, 26, 56, 18, 63, 52),
@@ -104,6 +110,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "eelgrass_strangler",
+    "rush_loom_spider",
+    "mudbell_toad",
+    "deni_hush",
+    "las_marr",
+    "vera_hull",
     "reedjaw_skulker",
     "mire_bucket_crab",
     "etta_gorse",
@@ -193,6 +205,9 @@ else:
 
 
 grips = {
+    "las_marr": [("Hand.1", "Implement"), ("Hand.-1", "Bridle")],
+    "deni_hush": [("Hand.1", "Rack"), ("Hand.-1", "Implement")],
+    "vera_hull": [("Hand.-1", "Implement")],
     "etta_gorse": [("Hand.1", "Implement")],
     "orsa_glint": [("Hand.1", "Implement"), ("Hand.-1", "Shuttle")],
     "teth_varo": [("R.glove", "staff"), ("L.glove", "case")],
@@ -867,3 +882,55 @@ for name, count in timings.items():
                 )
                 widths = np.linalg.norm(drops[:, :3, 0], axis=1)
                 assert widths[0] < 0.001 and widths[-1] < 0.001 and max(widths) > 0.58
+    if actor == "rush_loom_spider" and name == "Attack":
+        sail = np.array([f["Loom"] for f in frames]).reshape(-1, 4, 4)
+        assert (
+            np.linalg.norm(sail[23, :3, 0]) < 0.54
+            and np.linalg.norm(sail[35, :3, 0]) > 1.2
+        )
+        for j in range(3):
+            reed = np.array([f[f"Reed.{j}"] for f in frames]).reshape(-1, 4, 4)
+            assert reed[39, 1, 3] < -1.1 and abs(reed[39, 0, 3]) < 0.17
+    if actor == "eelgrass_strangler" and name == "Attack":
+        loop = np.array([f["Lariat"] for f in frames]).reshape(-1, 4, 4)
+        assert abs(np.linalg.norm(loop[23, :3, 0]) - 0.459) < 0.003
+    if actor == "deni_hush" and name == "Attack":
+        chain = np.array(
+            [[f[f"Leech.{i}"] for i in range(19)] for f in frames]
+        ).reshape(-1, 19, 4, 4)
+        assert np.linalg.norm(chain[36, -1, :3, 3] - [-0.04, -1.683, 1.061]) < 0.0001
+        assert (
+            np.max(np.linalg.norm(np.diff(chain[36, :, :3, 3], axis=0), axis=1)) < 0.083
+        )
+        lid = np.array([f["Lid"] for f in frames]).reshape(-1, 4, 4)
+        jar = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+        local = np.linalg.inv(jar) @ lid
+        assert np.linalg.norm(local[0] - local[31]) > 1
+    if actor == "deni_hush" and name == "Victory":
+        tr = np.array([f["Leech.18"] for f in frames]).reshape(-1, 4, 4)
+        assert tr[58, 2, 3] < 0.081
+    if actor == "las_marr":
+        if name != "Move":
+            assert all(
+                distance(f["Foot.-1"], first["Foot.-1"]) < 0.0001 for f in frames
+            )
+        if name == "Attack":
+            assert {"Implement", "Peal.0", "Lamp", "Flask"} <= moving
+            cane = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            bells = cane[:, :3, 3] + 0.994 * cane[:, :3, 1]
+            print("Bell lip", bells[19], bells[38])
+            assert (
+                abs(bells[38, 0]) < 0.01
+                and bells[38, 1] < -1.44
+                and bells[38, 2] < 0.049
+            )
+            for i in (19, 38):
+                assert (
+                    0.003 < bells[i, 2] - 0.055 * np.linalg.norm(cane[i, :2, 1]) < 0.006
+                )
+            for i in range(3):
+                pulse = np.array([f["Peal." + str(i)] for f in frames]).reshape(
+                    -1, 4, 4
+                )
+                radius = np.linalg.norm(pulse[:, :3, 0], axis=1)
+                assert radius[0] < 0.001 and radius[-1] < 0.001 and max(radius) > 0.72

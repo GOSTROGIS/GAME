@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Deni Hush | factionless | hush.py | Head and Lid |
+| Vera Hull | factionless | hull.py | Head and Implement |
+| Las Marr | factionless | marr.py | Head and Implement |
+| Eelgrass Strangler | enemy | strangler.py | Head and Lariat |
+| Mudbell Toad | enemy | toad.py | Head and Throat |
+| Rush Loom Spider | enemy | loom.py | Head and Loom |
 | Etta Gorse | factionless | gorse.py | Head and Implement |
 | Lev Mote | factionless | mote.py | Head and Hand.1 |
 | Orsa Glint | factionless | glint.py | Head and Implement |
@@ -124,6 +130,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Deni Hush](../../../docs/animation/deni-hush.gif) | The jar opens. Check the spacing of the nineteen leech segments as the tip reaches the target at 36. |
+| [Vera Hull](../../../docs/animation/vera-hull.gif) | The teal mesh spreads over twenty net panels. Check the outer knots at 33. |
+| [Las Marr](../../../docs/animation/las-marr.gif) | The cane tests the ground at 19. Only the bell strike at 38 expands the rings. |
+| [Eelgrass Strangler](../../../docs/animation/eelgrass-strangler.gif) | The loop tightens at 23 and the neck straightens into a bite at 39. |
+| [Mudbell Toad](../../../docs/animation/mudbell-toad.gif) | A low bell touches the water at 34. The pressure wave reaches the Warden at 40. |
+| [Rush Loom Spider](../../../docs/animation/rush-loom-spider.gif) | The woven fan folds left at 23, opens fully and releases three slivers across the lane at 39. |
 | [Etta Gorse](../../../docs/animation/etta-gorse.gif) | Watch the fork stay planted in Idle. The heel reaches chest level at 33 and scatters embers. |
 | [Lev Mote](../../../docs/animation/lev-mote.gif) | The rising palm is centered at 34. The spray follows the fingers while the bailer stays on his back. |
 | [Orsa Glint](../../../docs/animation/orsa-glint.gif) | The two grips retain the mat and shuttle. The five fringe chains lead the attack at 29. |
@@ -234,11 +246,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

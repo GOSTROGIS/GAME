@@ -1,6 +1,10 @@
 # Changing gear in the Sill Yard
 
-Open **Gear** before entering the yard or after a bout. Choose a headpiece, shoulder covering and wrist pieces. Turn the preview to see the back. The comparison shows your current and proposed health, damage, movement speed and load, including permanent growth. **Equip** saves the choice in this browser. **Cancel** or Escape closes the preview without applying it. Choose **Restore original outfit** and then **Equip** for the unmodified Warden. Storage failures leave the outfit active for this session.
+Open **Gear** before entering the yard or after a bout. Choose a headpiece, shoulder covering and wrist pieces. Turn the preview to see the back. The comparison shows your current and proposed health, damage, movement speed and load, including permanent growth. **Equip** saves the choice in this browser. **Cancel** or Escape closes the preview without applying it. Choose **Restore original outfit** and then **Equip** for the original costume. Storage failures leave the outfit active for this session.
+
+Under **Wearer**, choose **You** to outfit your character or **Opponent** to outfit the other fighter. Only characters with fitted gear appear. You can choose the same character on both sides and dress each one separately. The two outfits stay separate after reloading or switching fighters. Your growth applies to your side of the comparison only.
+
+## Bell Warden
 
 ![Blender fittings for the two outfits in front, side, rear and combat views](warden-gear.webp)
 
@@ -17,7 +21,9 @@ The Bell Warden has 27 combinations. All six new pieces are freely available for
 
 The three original choices add zero. These load figures measure extra weight over the Warden’s existing outfit. The coronet, pauldrons and cuffs total 46, which exceeds a new Warden’s limit of 40. Three ranks of endurance bring the limit to 46 and remove the extra speed penalty. Each item’s individual speed adjustment still applies.
 
-## Outfit an opponent
+## Other fittings
+
+### Alma Tern
 
 Select [Alma Tern](https://gostrogis.github.io/GAME/fight/?opponent=alma_tern) and let her model load. In **Gear**, switch **Wearer** to **Alma Tern · Opponent**. Choose her equipment and press **Equip**. The Warden and Alma each keep their own 27 combinations and saved selection. Alma’s equipment affects her combat stats. If you switch opponents and return, she keeps the outfit. Restore her original outfit for an unmodified encounter.
 
@@ -66,9 +72,26 @@ Select [Perrin Lark](https://gostrogis.github.io/GAME/fight/?opponent=perrin_lar
 
 The indigo outfit carries a chalk pencil in the cap band, folded tracing cloth on the shoulders and measuring marks on each wrist. It gives Perrin 109 health at 14 load. The stone outfit repeats his surname across the brow and wrists. Its 132 health and 8 extra damage come with 45 load. Replace the type guards with measuring bands to keep the health bonus and bring the load down to 36.
 
+### Kell Oren
+
+Choose [Kell Oren](https://gostrogis.github.io/GAME/fight/?opponent=kell_oren) and open **Gear**. Kell keeps his measuring fork, basket and straw gaiters in all 27 combinations.
+
+![Kell Oren in gilded bronze and bound straw from four angles, measuring, walking, winning and yielding](kell-gear.jpg)
+
+| Piece | Health | Damage | Speed | Load |
+| --- | ---: | ---: | ---: | ---: |
+| Harvest hat | +5 | 0 | +0.09 | 4 |
+| Gilt ear circlet | +7 | +3 | −0.03 | 9 |
+| Sheaf caps | +8 | 0 | +0.14 | 6 |
+| Granary scales | +22 | 0 | −0.19 | 24 |
+| Haycord wraps | 0 | +2 | +0.06 | 3 |
+| Tally cuffs | +5 | +5 | −0.12 | 13 |
+
+The lighter outfit takes its straw and green bindings from the field. It gives Kell 113 health at 13 load before growth. The heavier outfit repeats the ears of grain in gilt and counts off groups of five on each bronze cuff. It gives him 134 health and 8 extra damage at 46 load. Swapping the cuffs for haycord wraps brings the load down to 36, below his starting limit of 40.
+
 ## Fitting another character
 
-The current gallery player is the Bell Warden. Alma, Joss and Perrin have custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
+The Bell Warden, Alma, Joss, Perrin and Kell have custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
 
 1. Inspect the character’s actual neutral head, shoulders, forearms and cuffs in Blender. Measure cross sections in mesh coordinates, including drapes or raised hair. Use each rig’s bone names. Check that the model has one shared skin and that its first skinned mesh and fitted pieces use the same coordinate space.
 2. Refit the rings and lofts to those sections. Follow [Alma’s generator](../tools/gallery/alma-gear.py) to bind the gear to the reviewed actor hash. Register the actor ID, attachment file, camera framing and choices in [fittings](../site/fight/gear.mjs). Keep the default costume available.
@@ -84,12 +107,13 @@ node tools/gallery/check-gear.mjs
 CHROME_PATH=/usr/bin/chromium node tools/gallery/check-gear-browser.mjs http://127.0.0.1:4186/GAME/
 ```
 
-Build the opponents’ gear against their approved models. Each generator verifies the catalog digest. The browser test accepts local copies of the three models in the order shown and checks the same digests as the live yard. Set `YARD_TEST_ACTOR=perrin_lark` to run just Perrin’s desktop and mobile cases.
+Build the opponents’ gear against their approved models. Each generator verifies the catalog digest. The browser test accepts local copies of the four models in the order shown and checks the same digests as the live yard. Set `YARD_TEST_ACTOR=perrin_lark` to run just Perrin’s desktop and mobile cases.
 
 ```sh
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/alma-gear.py -- ../GAME-factionless-studio/submissions/alma_tern/model.glb
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/joss-gear.py -- ../GAME-factionless-studio/submissions/joss_ell/model.glb
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/perrin-gear.py -- ../GAME-factionless-studio/submissions/perrin_lark/model.glb
+blender -b -t 1 --python-exit-code 1 -P tools/gallery/kell-gear.py -- ../GAME-factionless-studio/submissions/kell_oren/model.glb
 node tools/gallery/check-gear.mjs
-CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb ../GAME-factionless-studio/submissions/perrin_lark/model.glb
+CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb ../GAME-factionless-studio/submissions/perrin_lark/model.glb ../GAME-factionless-studio/submissions/kell_oren/model.glb
 ```

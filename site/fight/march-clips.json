@@ -131,6 +131,17 @@
       "Yield": 55
     }
   },
+  "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324": {
+    "key": "bestiary/eelgrass_strangler",
+    "frames": {
+      "Idle": 106,
+      "Move": 42,
+      "Attack": 68,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 55
+    }
+  },
   "1ed19e84f0c6a3f63712a6dce8b0aa847e558dcd5bb5cac2f626c3e454a21778": {
     "key": "bestiary/fence_runner",
     "frames": {
@@ -186,6 +197,17 @@
       "Yield": 46
     }
   },
+  "80966d938bad421f7c153efa2c8a98cbe4d378b291b505ea91b97918d32bfb55": {
+    "key": "bestiary/mudbell_toad",
+    "frames": {
+      "Idle": 96,
+      "Move": 32,
+      "Attack": 74,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 54
+    }
+  },
   "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9": {
     "key": "bestiary/orderless_pikeman",
     "frames": {
@@ -239,6 +261,17 @@
       "Hit": 13,
       "Victory": 36,
       "Yield": 30
+    }
+  },
+  "9b02fad01040c0fb236c59049c07cc19902f7d2a17e09d10f50dc2ea9378b6a3": {
+    "key": "bestiary/rush_loom_spider",
+    "frames": {
+      "Idle": 96,
+      "Move": 28,
+      "Attack": 68,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 56
     }
   },
   "cb3144e7cd724f28ab18a1420eaf376c73e365e8d09bbdd9dd6cc113380f8d0e": {
@@ -461,6 +494,17 @@
       "Yield": 56
     }
   },
+  "708a1db0c0c888249f97369fc5a4f595f3dcc4ded5868762406444eca01b404e": {
+    "key": "cast/deni_hush",
+    "frames": {
+      "Idle": 94,
+      "Move": 34,
+      "Attack": 62,
+      "Hit": 18,
+      "Victory": 76,
+      "Yield": 52
+    }
+  },
   "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8": {
     "key": "cast/dorra_clack",
     "frames": {
@@ -635,6 +679,17 @@
       "Hit": 18,
       "Victory": 76,
       "Yield": 52
+    }
+  },
+  "5168cd1cb8e07052005333f2dea96478742b554abf92d0554350c6ccc7923702": {
+    "key": "cast/las_marr",
+    "frames": {
+      "Idle": 94,
+      "Move": 42,
+      "Attack": 66,
+      "Hit": 19,
+      "Victory": 80,
+      "Yield": 54
     }
   },
   "f8f1d70b311586141f291ba8238468c5348f5beefdf45f88e841bdaff1c7c24f": {
@@ -855,6 +910,17 @@
       "Hit": 16,
       "Victory": 42,
       "Yield": 36
+    }
+  },
+  "c249c57013d65a8e516139204691842ce8558606bc31fb56f61efce2747c3fd0": {
+    "key": "cast/vera_hull",
+    "frames": {
+      "Idle": 96,
+      "Move": 34,
+      "Attack": 58,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 54
     }
   }
 }

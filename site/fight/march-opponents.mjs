@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  deni_hush: [36, 2.5, 0, 2.14, 'The jar lifts. Sidestep the leech before it springs.', .49],
+  vera_hull: [33, 2.19, 0, 2.16, 'The net lifts. Step clear before it opens.', .74],
+  las_marr: [38, 2.16, 0, 2.11, 'The first tap tests the ground. Step aside on the second.', .61],
+  eelgrass_strangler: [39, 2.87, 48.13, 1.88, 'One reed loop tightens. Cross behind the knot.', .58],
+  mudbell_toad: [40, 2.00, 0, 1.16, 'The throat touches the water. Roll past the ripple.', .79],
+  rush_loom_spider: [39, 2.34, 0, 1.57, 'The sail folds left. Sidestep the splinters.', .44],
   etta_gorse: [33, 2.69, 0, 2.19, 'She draws the fork back. Step aside before the sparks fly.', .57],
   orsa_glint: [29, 2.05, 0, 2.14, 'The mat crosses her chest. Sidestep the fringe.', .69],
   lev_mote: [34, 2.17, 0, 2.36, 'He draws a hand low. Sidestep the rising spray.', .61],

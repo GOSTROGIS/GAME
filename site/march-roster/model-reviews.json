@@ -856,5 +856,83 @@
       "combat": "9fdbd2292cacbada37960302a1cdc8eead3a55694cfb2c3f81e2a329729d67d6"
     },
     "sheetSha256": "36c5138e58955b9a5f7e9706905b331aad35429ef81c47d89f6c1c78d549cd72"
+  },
+  "cast/deni_hush": {
+    "sha256": "708a1db0c0c888249f97369fc5a4f595f3dcc4ded5868762406444eca01b404e",
+    "portraitSha256": "e92118a21974718493f612c9821cfc13c05bdbd35fe4c061f5e588454f51ed65",
+    "silhouette": "Loose curls frame a projecting brow, chin and nose. Glazed bottles in the rack rise above the wrist. Check the opening jar and segmented leech at 36.",
+    "rear": "The strap enters a brass ring between the shoulders, above the layered skirt. The cropped curls retain their volume. Folds soften under the arms.",
+    "views": {
+      "study": "2b5e6266dda2777a4eb351e383878425110df0ed51ece699fc8a134a2019321b",
+      "side": "fc86b85362893c4519d661cd8a8fcac8e4850a1322cdd5296192fa83aa2261b5",
+      "rear": "a2d1ca04ea129a7c59d809e04b90d998bd8ddf40ef754e72f085deae3d280b92",
+      "combat": "fcafcf6710b538f9504c40aa16c258c24ebefd4e3ad9d24a27df08fca631c63e"
+    },
+    "sheetSha256": "3b7f605fb08c904394d2ab2ef8c1d8b2811e7b553f96bcb619f01b8c79c043bc"
+  },
+  "cast/vera_hull": {
+    "sha256": "c249c57013d65a8e516139204691842ce8558606bc31fb56f61efce2747c3fd0",
+    "portraitSha256": "1c7986dbe5e5bd3fc8f286ae940ebeaa7bda38633bd3dc5730e5133aa362d034",
+    "silhouette": "Chin and nose stand proud of the wound hair. The hand closes on the hanging teal net under the spool. Follow the departing mesh through the sweep at 33.",
+    "rear": "The rigid spool and crossing leather straps sit on the shoulder blades. Bound hair, reel spokes and knotted mesh are separate silhouettes. Several folds soften below the belt.",
+    "views": {
+      "study": "9e89f6673919b713ee569635987411e1fd8409be3375b674d034bc72b536af58",
+      "side": "3eb64b91e89fe2088e681b31700e96b7eb02cfc5b66068338c6f10aa545d4105",
+      "rear": "b814a6e3b3876519daeff0aec74f6fe6029b3e50bff045f423bad5963d979750",
+      "combat": "234aab907322ddf8802d595e6580d6f725ae48603f032884df6b8159c4cc27b1"
+    },
+    "sheetSha256": "7d7686192ddc9c58e569bf89cceaf3ceb07ef09a967af1fee5fd713d2fec196c"
+  },
+  "cast/las_marr": {
+    "sha256": "5168cd1cb8e07052005333f2dea96478742b554abf92d0554350c6ccc7923702",
+    "portraitSha256": "47785c4f0eda8da2d4deb32b05445a94c5cffed30a7ccceb76f62c5deaf82d4a",
+    "silhouette": "Curled grey beard, brow and soft cap frame a deeply projected profile. Include both bell taps in the motion review. The second stroke alone releases the rings.",
+    "rear": "A rolled blanket, canteen and cord hang around the center pack. A lit lamp clears the bent elbow. The leggings retain their woven pads with softer material on the inside.",
+    "views": {
+      "study": "51729ac85806a746853bc056a56f0818351f69640021bd8d021dcea9ab1c43a1",
+      "side": "17996a2d264523ad3cd43e83a0ffd8ef2e04ea744daaa270cb7ee8cdb918fad1",
+      "rear": "697415797d2ff82fe0a4d15d2020489697eb5b4796382e62af76885974a128e6",
+      "combat": "603d97f14b9e795023165a1b7d37d6984387e07a6709737901459980fb0a9689"
+    },
+    "sheetSha256": "025301434e6b5f39a360fe425efaa7bcd9b783673e8bf8b602d5f13299ed725c"
+  },
+  "bestiary/rush_loom_spider": {
+    "sha256": "9b02fad01040c0fb236c59049c07cc19902f7d2a17e09d10f50dc2ea9378b6a3",
+    "portraitSha256": "0990f825da6c498318a3ab51e2b03507722634edc5a176dd1a06b2162be499df",
+    "silhouette": "Eight cane legs with ridges, hitches and narrow planted points. Beneath the fan a cluster of glassy eyes sits above separate hooked palps. The sail narrows before the three reeds fly.",
+    "rear": "Woven bands alternate around the radiating spokes. Frayed fibers continue past the rim above a full plated abdomen and tapered spinnerets. Some fine fibers vanish at low resolutions.",
+    "views": {
+      "study": "491ad338c4b5fce8b018cdaba47ee3bc7f141afb15e671240ce4f3b29d84df0f",
+      "side": "2f3f483abe4dca8f0f4b324d6e3dd36e894268c47250cbd163ceb8db7d313dff",
+      "rear": "f037e5d4c39da614eec732d4f3938b175395352192e7edcbfb3fafbd1a9369cb",
+      "combat": "4a11a44a3a826af689852ad5640b1863b9ca86bfe0952d8246341b611dc61c76"
+    },
+    "sheetSha256": "a17471264f186a9648213369fd8b975f3431ed38d6206946636383faf387fdcb"
+  },
+  "bestiary/mudbell_toad": {
+    "sha256": "80966d938bad421f7c153efa2c8a98cbe4d378b291b505ea91b97918d32bfb55",
+    "portraitSha256": "9bd59765cb36855d9f66d748e27bb12c1c965de8fe06546e6bbcf10219dfe401",
+    "silhouette": "The throat carries individual bells between splayed forefeet. Both projecting eyes have radial orange irises. The lowest clapper meets the water on frame 34.",
+    "rear": "Raised nodules and bells continue between the folded hind legs. The rear keeps a strong central ridge above the haunches. Some broad skin patches are soft.",
+    "views": {
+      "study": "99a9b675b11d5ea569d06189c7be3ff22356dcf485e6f689367d1e298237d8d7",
+      "side": "a7e198fade691139dc83efe806e280fd571ea474151e22881fb2a18cdce1480b",
+      "rear": "3bfe98a8007ded08fa271bf0c0968a7d33f5c364f2843b07f481d9ff567cfe27",
+      "combat": "956b61f9d3989257b53c500d3a3edb44c348543332dfc1775931bbb284560403"
+    },
+    "sheetSha256": "c859675fcb72463dc5306fcc7f1b1699b967b914d0b3d17ee9669afefea52858"
+  },
+  "bestiary/eelgrass_strangler": {
+    "sha256": "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324",
+    "portraitSha256": "5aaeb5f686e2dc4043ab5de21774f6669db93946ba270744f90657f4ead7835e",
+    "silhouette": "A long jaw projects from the pale head. The whip-like lariat and mane have separate silhouettes. At 23 the loop tightens, then the neck reaches forward without losing its base.",
+    "rear": "The coil overlaps itself below the upright spine. Long grass sheets turn over the neck and spill along the sides. Strand tips sometimes meet the body.",
+    "views": {
+      "study": "345e7fae822ba46809a3e1ff3b29410e3c254dbbf92b145d3444f5ffec98b822",
+      "side": "54bdb0ee319428863cdf2e9e97ef7feb0eb86ba1e3efd3b0053925c371ba12b7",
+      "rear": "50b64d5d6b799a1466aeadff55c95f9fd67c2d8c8c0255e6ccf73fc0fd0bb68f",
+      "combat": "18469c8ead44569055f5bca54fb589b255f4a453c3891856a224f55070696ecc"
+    },
+    "sheetSha256": "dd9d0a30b7f9849b459515bf9414fa3a24464e6294f080484bf072adda80602b"
   }
 }

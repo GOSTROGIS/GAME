@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "deni_hush": 1.8,
+        "vera_hull": 1.86,
+        "las_marr": 1.72,
         "etta_gorse": 1.80,
         "orsa_glint": 1.862,
         "lev_mote": 1.93,
@@ -299,6 +302,29 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         }[name]
         p = Vector((0, 0.044, 0.842))
         c.data.ortho_scale = 2.45
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "rush_loom_spider":
+        p = Vector((0, 0, 0.451))
+        c.data.ortho_scale = 1.56
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.28)) * 3
+    if path.name == "eelgrass_strangler":
+        a = {"front": 0, "side": 2.07, "rear": 3.59, "combat": 1.27}[name]
+        p = Vector((0, -0.04, 0.768))
+        c.data.ortho_scale = 2.87
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.541 if name == "combat" else 0.313))
+            * 3
+        )
+    if path.name == "mudbell_toad":
+        a, z = {
+            "front": (0.59, 0.146),
+            "side": (1.57, 0.108),
+            "rear": (math.pi, 0.159),
+            "combat": (-0.744, 0.227),
+        }[name]
+        p = Vector((0, -0.038, 0.594))
+        c.data.ortho_scale = 2.16
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))

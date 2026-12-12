@@ -1,5 +1,5 @@
 {
-  "revision": "63655dfd4d10d3deb2f6531c2bafbbed85685789",
+  "revision": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5125,6 +5125,72 @@
       "studio": {
         "commit": "63655dfd4d10d3deb2f6531c2bafbbed85685789",
         "timestamp": 1797091841
+      }
+    },
+    "cast/deni_hush": {
+      "model": "work/actor-drafts/cast/deni_hush/deni-hush.glb",
+      "bytes": 10249888,
+      "sha256": "708a1db0c0c888249f97369fc5a4f595f3dcc4ded5868762406444eca01b404e",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
+        "timestamp": 1797092516
+      }
+    },
+    "cast/vera_hull": {
+      "model": "work/actor-drafts/cast/vera_hull/vera-hull.glb",
+      "bytes": 13812528,
+      "sha256": "c249c57013d65a8e516139204691842ce8558606bc31fb56f61efce2747c3fd0",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
+        "timestamp": 1797092516
+      }
+    },
+    "cast/las_marr": {
+      "model": "work/actor-drafts/cast/las_marr/las-marr.glb",
+      "bytes": 11986552,
+      "sha256": "5168cd1cb8e07052005333f2dea96478742b554abf92d0554350c6ccc7923702",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
+        "timestamp": 1797092516
+      }
+    },
+    "bestiary/rush_loom_spider": {
+      "model": "work/actor-drafts/bestiary/rush_loom_spider/rush-loom-spider.glb",
+      "bytes": 6107504,
+      "sha256": "9b02fad01040c0fb236c59049c07cc19902f7d2a17e09d10f50dc2ea9378b6a3",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
+        "timestamp": 1797092516
+      }
+    },
+    "bestiary/mudbell_toad": {
+      "model": "work/actor-drafts/bestiary/mudbell_toad/mudbell-toad.glb",
+      "bytes": 8551696,
+      "sha256": "80966d938bad421f7c153efa2c8a98cbe4d378b291b505ea91b97918d32bfb55",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
+        "timestamp": 1797092516
+      }
+    },
+    "bestiary/eelgrass_strangler": {
+      "model": "work/actor-drafts/bestiary/eelgrass_strangler/eelgrass-strangler.glb",
+      "bytes": 6771736,
+      "sha256": "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
+        "timestamp": 1797092516
       }
     }
   }
