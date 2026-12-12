@@ -13,3 +13,5 @@ tests/*.png
 tools/worldgen/.venv/
 tools/worldgen/.tmp/
 tools/worldgen/__pycache__/
+
+tools/gallery/march-sculpt/__pycache__/
