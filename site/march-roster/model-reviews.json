@@ -1818,5 +1818,83 @@
       "combat": "01fb5d7f562b6517d5049cbe7a139f089569b730e614968721dd348a159ed811"
     },
     "sheetSha256": "501af33f7c626c4a04e43a772982ebd02f835044bc94bcccb3a12e17105f2d13"
+  },
+  "cast/brina_shoal": {
+    "sha256": "9dd8107062f556509ae4c88c85bd6f658b2053e6d4c553f96465ec5aeacc23a7",
+    "portraitSha256": "38b7f1a8d5a942ed561d8b052f5b6ecc2951f6b2e6be491c8a6302de9bc6c27a",
+    "silhouette": "A cord wound around the spindle turns it as the hands draw apart. Brina steps forward with her shell tray on 31.",
+    "rear": "The repaired skirt hangs below the tied headcloth. The grip on the tray stays firm through the lunge.",
+    "views": {
+      "study": "dd4daac075a0abee0bbe2e96b37dc24cab752ccd75fa6af33d31af6f04352c22",
+      "side": "18f205304a1053eb3dd3f78011d5fdbe1d32e701b9d3063d3d5d7eea73a499a5",
+      "rear": "0c5abd1ef758f547fe8d17632860bd65e40ccb3bbf03ac55452d0a35c6c7d6fa",
+      "combat": "6255b0e0a8733e0ce82094a7a9c35e192d8faa5f120ab7d9b98df515382bf144"
+    },
+    "sheetSha256": "bef34c3ce75ad2ed0837103578f6762a7249ee860a8f4b93e26515905d8a69ce"
+  },
+  "cast/tomis_reef": {
+    "sha256": "4fe8ba64cf3b2f25e0176e9344e32d52de343aaa57a3d16c1b548d9bd3b8b980",
+    "portraitSha256": "ce92b87fb4d2596b2075275776c327133b1185f8e3588786ababcab0a7170b55",
+    "silhouette": "The woven screen dips and rises. Six wet slips come loose and the first crosses the lane on 37.",
+    "rear": "Long kelp leaves drape over the shoulder and around the sash. The paper maker keeps his frame close when he recovers.",
+    "views": {
+      "study": "629505f4c49d1f1d7e17752cd7a21b7251cbb1514d895dcb2da0c87adfc9645b",
+      "side": "d4d524a4755e49b0cc79147c5b270af5b5dc31a10b8c2891693bd2fd8d8f9c71",
+      "rear": "c9452a1dc99b22a09ee5a2f426b8f6d9e4560d83769f98eef8cf8a8c4bbeca26",
+      "combat": "9114b962347e6c1cd13e9279b886ca1b955ecd395faf670f76cecf07129f5702"
+    },
+    "sheetSha256": "003dcd7c939c85e146bae06f2e19418c8d5821bc1cdb8c28d73f2c0d6a250993"
+  },
+  "cast/sae_dune": {
+    "sha256": "f3af3216e7a0b5ffc5397d8e1557fb3644e47233981bde9955b803b6beda20b5",
+    "portraitSha256": "378a9c2080fc9912c51b222dec465c7d44d211a0f789991ed0df4f638c22e436",
+    "silhouette": "Sae tips the ear trumpet down toward the stones. A breaking wave of shingle reaches the lane at 40.",
+    "rear": "Orange cape folds trail the turn. The satchel and lantern swing separately.",
+    "views": {
+      "study": "4d53f3489368d9589a707ad96e8d49c0c9e96937fb33f2ff8532977b6d82eec1",
+      "side": "ee6804c7e68b3a8d76380932c49bf30a23da3421480dd4a5263180d479a9c528",
+      "rear": "826fbdf14137d80bd3517403e5767ecc8ed8089b43cb23e7674c316e814da040",
+      "combat": "9929cefc93c3c29b9c57a94e87de5a496617eac17ca03ab31039b03f3d39b4b0"
+    },
+    "sheetSha256": "07f06e87b262cb9f8ab99689316a5f4aa0d6029ad285025b77d2b66515a2e0c3"
+  },
+  "bestiary/spur_shell_hound": {
+    "sha256": "386865eb6a76e3b09a978aea7b5b64a2b1d36d9ec83dcddf54f0b7bd89e5ae71",
+    "portraitSha256": "e1f7c9b06905a80a753232e19a009c5a71ac421950c9454d680b906e4010f9c1",
+    "silhouette": "A long muzzle and folded ears lead into a wet coat. One shell spur drops and the bent paw cuts across the lane on 43.",
+    "rear": "The wind pulls through the brush tail and rows of barnacles over the back. The opposite foreleg braces for the sweep.",
+    "views": {
+      "study": "2062af6ece19a2956b624683eb9d2d6b1d99dc347f2777192f4706212628948f",
+      "side": "1bc047a78778752001f9f8c45c3dfbd1d333cd5eda80e49fe3c694b2a4dffa3f",
+      "rear": "9b299c943ef166175bebe94454970d183b70fa0ffad0d7a485770706ae7c4c26",
+      "combat": "8213b5fcf2a48976020c81bb1976347fe256507067087ac8b43b9b0339804ad6"
+    },
+    "sheetSha256": "c197399eb0b68a7bf2f94c9deac788d66ca3cca28d19cd3badcecca9830b64da"
+  },
+  "bestiary/tide_tassel": {
+    "sha256": "ea6e81c41847fb4cad76926bc48f9bd5c44731f428cb7a71f949e5e66666aa5f",
+    "portraitSha256": "14e66ddc2a6e53d2a1015e3bd87aa843401f2c3533b618e2599e840670d08ac3",
+    "silhouette": "Ivory frills gather beneath a dark translucent bell. The bundled strands spread across the lane at 40.",
+    "rear": "The bell layers overlap a violet hem. Eighteen chains curl and relax in sequence.",
+    "views": {
+      "study": "8d7c5520cbd1367202f2754a93d989a35f48cd649a568d2ffce4b96d8223b4b3",
+      "side": "a555005059f821650770ff51da11bc64dc24f90087cd260b377ebbd72bab591a",
+      "rear": "34dd0d9fe89e2469bfcd779857e32464d5ddc512b2a6024f7eb2a04b51117174",
+      "combat": "e4c3bc1d193cae234df65f7680606f83d56b7dacba1d97f9b92abc7b38d48965"
+    },
+    "sheetSha256": "ff9033cd443c53893aa17aadb2bc1991a8233813006daa439cfbf3866c870718"
+  },
+  "bestiary/keel_cat": {
+    "sha256": "4c265c3051c639974453c15d35144c92ca6050b76085c85e60dd7e16b52420ce",
+    "portraitSha256": "be53da0af9beec40733bbcc530f4c394b02d3abffffed329dc261dec248be8b9",
+    "silhouette": "Green eyes rise over fine whisker pads. Four separate driftwood fins fold toward the back as the cat crouches, then pounces at 40.",
+    "rear": "Overlapping locks break up the neck and flank. Kelp fronds and golden gas bladders sweep behind the body along eight linked joints.",
+    "views": {
+      "study": "2df134bdebeb2eb81953ddff49a6103f8c8c2e2dfc46d673729414595ffe5312",
+      "side": "e85b4a277f6d68af09f95cd5023e57d66fbed26569be73f878fa4068e95eaf3e",
+      "rear": "aefdf427b187f255fe7c3c60473ce545241698e7cf93d81e5c339cd8bc6dea23",
+      "combat": "141a2c2e3f46e61b15b308b87e403fe2d80955b5979ca46c6c0de57f9b20c0ce"
+    },
+    "sheetSha256": "9a300fc1556882b4fb0712f6b00148dbaeb367c46170c623ca581c673cf238a3"
   }
 }

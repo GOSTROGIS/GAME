@@ -838,5 +838,41 @@
     "panel": 4,
     "sha256": "0d38ac1090cf146a1d4556f340ef4e5cf8d56ac932939a2c5505dfd34832f9fa",
     "sourceSha256": "535a35137ac7b565925c73064c7daf2e3ed983b89a3bdf4962ddf7c8d1c79e91"
+  },
+  "brina_shoal": {
+    "folio": 31,
+    "panel": 1,
+    "sha256": "38b7f1a8d5a942ed561d8b052f5b6ecc2951f6b2e6be491c8a6302de9bc6c27a",
+    "sourceSha256": "a04cf2c5cf432120f45da7b784c4d7fb5c67c8c2ac3fe7fb98660c4525cb0390"
+  },
+  "tomis_reef": {
+    "folio": 31,
+    "panel": 2,
+    "sha256": "ce92b87fb4d2596b2075275776c327133b1185f8e3588786ababcab0a7170b55",
+    "sourceSha256": "a04cf2c5cf432120f45da7b784c4d7fb5c67c8c2ac3fe7fb98660c4525cb0390"
+  },
+  "sae_dune": {
+    "folio": 32,
+    "panel": 1,
+    "sha256": "378a9c2080fc9912c51b222dec465c7d44d211a0f789991ed0df4f638c22e436",
+    "sourceSha256": "d37a2dbee781ed6b1315938b9e94259fdfb570fa1404d15a9ced225dd48920d2"
+  },
+  "spur_shell_hound": {
+    "folio": 31,
+    "panel": 3,
+    "sha256": "e1f7c9b06905a80a753232e19a009c5a71ac421950c9454d680b906e4010f9c1",
+    "sourceSha256": "a04cf2c5cf432120f45da7b784c4d7fb5c67c8c2ac3fe7fb98660c4525cb0390"
+  },
+  "tide_tassel": {
+    "folio": 31,
+    "panel": 4,
+    "sha256": "14e66ddc2a6e53d2a1015e3bd87aa843401f2c3533b618e2599e840670d08ac3",
+    "sourceSha256": "a04cf2c5cf432120f45da7b784c4d7fb5c67c8c2ac3fe7fb98660c4525cb0390"
+  },
+  "keel_cat": {
+    "folio": 32,
+    "panel": 3,
+    "sha256": "be53da0af9beec40733bbcc530f4c394b02d3abffffed329dc261dec248be8b9",
+    "sourceSha256": "d37a2dbee781ed6b1315938b9e94259fdfb570fa1404d15a9ced225dd48920d2"
   }
 }

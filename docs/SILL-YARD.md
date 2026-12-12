@@ -76,6 +76,14 @@ See the six [player attacks](yard-mirage-players.jpg) and [opponent attacks](yar
 
 See all eight [player attacks](yard-oasis-players.jpg) and [opponent attacks](yard-oasis.jpg) at impact.
 
+### The shingle at low tide
+
+[Play as Sae Dune against Tide Tassel](https://gostrogis.github.io/GAME/fight/?player=sae_dune&opponent=tide_tassel). Both attacks arrive on frame 40. Watch for the ear trumpet to point down and the white frills to draw together.
+
+[Play as Keel Cat against the Spur Shell Hound](https://gostrogis.github.io/GAME/fight/?player=keel_cat&opponent=spur_shell_hound). The cat’s fins fold before its low pounce. The hound drops one shoulder before the sweep.
+
+Compare the six [player strikes](yard-veil-players.jpg) and [opponent strikes](yard-veil.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

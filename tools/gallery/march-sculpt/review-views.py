@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "brina_shoal": 1.87,
+        "sae_dune": 1.84,
+        "tomis_reef": 1.84,
         "pavo_silt": 1.86,
         "yara_speargrass": 1.84,
         "dov_hearn": 1.83,
@@ -672,6 +675,32 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         }[name]
         c.data.ortho_scale = 3.41
         p = Vector((0, -0.051, 1.108))
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "brina_shoal":
+        p = Vector((0.073, -0.119, 0.94))
+        c.data.ortho_scale = 2.135
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.104)) * 3
+    if path.name == "keel_cat":
+        a = {"front": 0.713, "side": 1.57, "rear": 3.973, "combat": -0.867}[name]
+        p = Vector((0.325, 0.135, 0.795))
+        c.data.ortho_scale = 3.156
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.171)) * 3
+    if path.name == "sae_dune":
+        a += 0.611
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.064)) * 3
+    if path.name == "spur_shell_hound":
+        p = Vector((0, 0, 1.03))
+        c.data.ortho_scale = 3.12
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.187)) * 3
+    if path.name == "tide_tassel":
+        a, z = {
+            "front": (0.647, -0.087),
+            "side": (1.57, 0.166),
+            "rear": (3.33, 0.037),
+            "combat": (-0.671, 0.227),
+        }[name]
+        c.data.ortho_scale = 2.79
+        p = Vector((0, 0, 1.179))
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))

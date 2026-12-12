@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "brina_shoal": (104, 36, 60, 17, 74, 56),
+    "tomis_reef": (96, 38, 64, 18, 76, 56),
+    "sae_dune": (123, 42, 74, 19, 83, 61),
+    "spur_shell_hound": (92, 32, 66, 20, 74, 60),
+    "tide_tassel": (112, 42, 88, 20, 84, 64),
+    "keel_cat": (118, 32, 74, 20, 84, 57),
     "pavo_silt": (106, 38, 62, 18, 72, 57),
     "yara_speargrass": (121, 40, 70, 19, 86, 64),
     "dov_hearn": (98, 42, 68, 20, 78, 60),
@@ -178,6 +184,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "brina_shoal",
+    "tomis_reef",
+    "sae_dune",
+    "spur_shell_hound",
+    "keel_cat",
     "pavo_silt",
     "yara_speargrass",
     "dov_hearn",
@@ -319,6 +330,7 @@ if grounded or actor in {
     "flue_siphon",
     "drownlight_drifter",
     "bog_lantern_fly",
+    "tide_tassel",
     "bell_dust_bat",
     "razorwing_moth",
     "deacon_halix_bell_of_noon",
@@ -340,6 +352,9 @@ else:
 
 
 grips = {
+    "brina_shoal": [("Hand.-1", "Implement"), ("Hand.1", "Tray")],
+    "tomis_reef": [("Hand.1", "Screen")],
+    "sae_dune": [("Hand.1", "Implement")],
     "pavo_silt": [("Hand.1", "Fork")],
     "dov_hearn": [("Hand.1", "Dial"), ("Hand.-1", "Dial")],
     "uma_serr": [("Hand.-1", "Implement")],
@@ -519,6 +534,7 @@ def sample(frame):
             "bell_dust_bat",
             "razorwing_moth",
             "bog_lantern_fly",
+            "tide_tassel",
             "drownlight_drifter",
         ):
             assert low > 0.01, (name, frame, low)
@@ -2193,3 +2209,72 @@ for name, count in timings.items():
         visible = np.linalg.norm(ray[:, :3, 0], axis=1)
         assert visible[41] > 1 and visible[-1] < 0.001
         assert "Noon" in moving and all(f"Ray.{i}" in moving for i in range(12))
+
+    if actor == "tide_tassel":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(18):
+            chain = np.array(
+                [posed(f"Tassel.{i}.{z}")[:, :3, 3] for z in range(7 if i < 8 else 5)]
+            )
+            length = np.linalg.norm(np.diff(chain, axis=0), axis=2)
+            assert np.ptp(length) < 1e-4
+        if name == "Attack":
+            tips = []
+            for i in range(8):
+                last_segment = posed(f"Tassel.{i}.6")
+                previous = posed(f"Tassel.{i}.5")
+                extent = np.linalg.norm(last_segment[0, :3, 3] - previous[0, :3, 3])
+                tips.append(last_segment[:, :3, 3] + last_segment[:, :3, 1] * extent)
+            span = np.ptp(np.array(tips)[:, :, 0], axis=0)
+            assert span[25] < 0.31 and span[40] > 2.27
+            tip = posed("Tassel.0.6")
+            forward = tip[:, :3, 3] + (1.602 / 7) * tip[:, :3, 1]
+            assert forward[:, 1].argmin() == 40 and forward[40, 1] < -2.2
+            assert np.ptp(posed("Skirt")[:, :3, 0], axis=0)[0] > 0.31
+
+    if actor == "tomis_reef" and name == "Attack":
+        receipt = np.array([f["Slip.0"] for f in frames]).reshape(-1, 4, 4)
+        assert np.max(abs(receipt[37, :3, 3] - [0, -1.62, 1.12])) < 0.002
+        screen = np.array([f["Screen"] for f in frames]).reshape(-1, 4, 4)
+        assert screen[21, 2, 3] - screen[9, 2, 3] > 0.49
+        for i in range(6):
+            leaf = np.array([f[f"Slip.{i}"] for f in frames]).reshape(-1, 4, 4)
+            visible = np.linalg.norm(leaf[:, :3, 0], axis=1)
+            assert visible[37] > 0.99 and visible[-1] < 0.001
+            assert (
+                np.linalg.norm(leaf[29 + i % 3, :3, 3] - screen[29 + i % 3, :3, 3])
+                < 0.1
+            )
+
+    if actor == "spur_shell_hound" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        paw = track("Fore.1.Foot")
+        x = paw[:, 0, 3] * np.cos(0.855211333) + paw[:, 1, 3] * np.sin(0.855211333)
+        d = paw[:, 0, 3] * np.sin(0.855211333) - paw[:, 1, 3] * np.cos(0.855211333)
+        print("Spur rake", x[32], x[43], x[49], d.argmax(), d[43], paw[43, 2, 3])
+        assert x[32] < -0.10 and abs(x[43]) < 0.08 and x[49] > 0.55
+        assert d.argmax() == 43 and d[43] > 1.6 and paw[43, 2, 3] > 0.54
+        brace = track("Fore.-1.Foot")
+        assert np.abs(brace[21:47] - brace[21]).max() < 1e-4
+        assert np.abs(track("Fore.1.Lower")[32] - track("Fore.1.Lower")[43]).max() > 0.4
+
+    if actor == "sae_dune":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            mat = np.array([f["Shingle.0"] for f in frames]).reshape(-1, 4, 4)
+            assert mat[:, 1, 3].argmin() == 40
+            assert (
+                abs(mat[40, 0, 3]) < 0.018
+                and mat[40, 1, 3] < -1.52
+                and 0.56 < mat[40, 2, 3] < 0.66
+            )
+            horn = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            local = np.linalg.inv(horn[0]) @ np.array([0.418, -0.163, 1.687, 1])
+            assert np.linalg.norm((horn[31] @ local)[:3] - mat[31, :3, 3]) < 0.021

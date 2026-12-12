@@ -197,6 +197,9 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 // warning steam, eye highlights, and the original metals at the wing tips.
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 const warningMaterials = {
+  'Black satin': ['Frill lining', 'Organza', 'Pearly ruffle', 'Violet hem'],
+  'Storm coat': ['Saltwater', 'Canine', 'Iridescence', 'Dog whelk', 'Calcite', 'Dark gum', 'Sunset'],
+  'Tide stripes': ['Sea olive', 'Pneumatocyst', 'Nose', 'Ivory', 'Shell'],
   'Dry burs': ['Rust vanes', 'Gnomon line', 'Tarnished copper', 'Salt'],
   'Sun split willow': ['Cracked porcelain', 'Tea stains', 'Chips'],
   'Warty mantle': ['Throat lens', 'Salt'],
@@ -257,7 +260,7 @@ function createCoat(model) {
   }
   // Measure rank height on the shell or torso, away from extended wings
   // and fins. Use the same rest-space position throughout each animation.
-  const crest = names.has('Broken gray roofing slate') ? .795 :
+  const crest = names.has('Black satin') ? .851 : names.has('Broken gray roofing slate') ? .795 :
     names.has('Compound violet') ? .35 : names.has('Sea glass') ? .446 : .59;
   const uniforms = {
     coatAspect: {value:scale/Math.max(size.y,1e-5)},

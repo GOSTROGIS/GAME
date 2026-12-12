@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  brina_shoal: [31, 1.65, 0, 2.16, 'The spindle winds up. Move as she swings the bow.', .66],
+  tomis_reef: [37, 2.35, 0, 2.2, 'The square screen rises. Step aside before the wet paper flies.', .68],
+  sae_dune: [40, 2.27, 0, 2.22, 'The trumpet dips toward the shingle. Cross the rolling stones.', .79],
+  spur_shell_hound: [43, 2.33, 49, 1.94, 'One shell spur drops. Circle toward the raised shoulder.', .83],
+  tide_tassel: [40, 2.71, 0, 2.01, 'White tassels bunch together. Back out before they spread.', 1.31],
+  keel_cat: [40, 1.70, 7.9, 1.57, 'The fin folds flat. Sidestep as the kelp tail snaps right.', .56],
   pavo_silt: [35, 2.21, 0, 2.21, 'The line goes slack. Step aside as the weight swings free.', .55],
   yara_speargrass: [37, 2.24, 0, 2.2, 'The cactus blooms. Back away from the spiral of pollen.', .68],
   dov_hearn: [41, 2.54, 0, 2.23, 'The dial catches sunlight. Cross the beam before it flares.', .64],

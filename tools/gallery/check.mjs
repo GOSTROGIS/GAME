@@ -1,3 +1,5 @@
+import { currentFaction } from '../../packages/content/src/faction-names.js';
+import {registers,registerPath} from './factions.mjs';
 import {marchCast,marchPeople,marchEnemies,marchMutants,marchArtRecords,marchArt,marchPath} from './march-roster.mjs';
 import {processionCast,saintBeasts,saintIds,saintBeastLink} from './procession.mjs';
 import {FACTIONS} from '../../src/data/characters.js';
@@ -22,7 +24,7 @@ const uniqueCast = new Set([...CHARACTERS,...EXPANSION_CHARACTERS].map(x=>x.id))
 const frontierForms=frontierFamilies.flatMap(f=>f.forms);
 const expected = {factionless:marchPeople.length,genericEnemies:marchEnemies.length,plagueMutants:marchMutants.length,origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:marchCast.length+processionCast.length+wardCast.length+uniqueCast.size-CHARACTERS.length,creatures:marchEnemies.length+saintBeasts.length+BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
 for (const [key,value] of Object.entries(expected)) if(manifest[key]!==value) throw Error(`${key}: expected ${value}, found ${manifest[key]}`);
-const paths = ['march/index.html','factions/the_afterward/index.html','fight/index.html','factions/order_of_the_last_bed/index.html',...[...wardCast,...processionCast,...marchCast].map(x=>'characters/cast/'+x.id+'/index.html'),'index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms,...saintBeasts,...marchEnemies].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
+const paths = [...registers.map(h=>registerPath(h.id)+'index.html'),'march/index.html','factions/the_afterward/index.html','fight/index.html','factions/order_of_the_last_bed/index.html',...[...wardCast,...processionCast,...marchCast].map(x=>'characters/cast/'+x.id+'/index.html'),'index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms,...saintBeasts,...marchEnemies].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
 let links=0;
 for(const path of paths){
   const html=await readFile(resolve(out,path),'utf8');
@@ -89,7 +91,7 @@ if (visiblePairs.size!==manifest.models || visiblePairs.size!==expectedActors.le
 for (const key of expectedActors) if (!visiblePairs.has(key)) throw Error('Missing concept and Blender render for '+key);
 console.log(visiblePairs.size+' matching concept/render pairs verified on gallery cards and profiles');
 const factionPage=await readFile(resolve(out,'factions/index.html'),'utf8');
-for(const faction of [...FACTIONS,...COSMIC_FACTIONS,order]){
+for(const faction of [...FACTIONS,...COSMIC_FACTIONS,order].map(currentFaction)){
   const recruits=wardCast.filter(c=>c.factionId===faction.id);
   if(!recruits.length||!factionPage.includes(faction.name))throw Error('Missing faction expansion '+faction.id);
   for(const recruit of recruits){
@@ -98,7 +100,18 @@ for(const faction of [...FACTIONS,...COSMIC_FACTIONS,order]){
     if(!personal.includes(recruit.tie)||!other.includes(recruit.reverseTie)||!personal.includes('Character concept'))throw Error('Incomplete chapter profile '+recruit.id);
   }
 }
-console.log('All 11 factions have illustrated recruits and reciprocal character scenes.');
+for(const house of registers){
+  const page=await readFile(resolve(out,registerPath(house.id),'index.html'),'utf8');
+  if(!factionPage.includes(base+registerPath(house.id))||!factionPage.includes(house.name)||
+      (page.match(/class="folio"/g)||[]).length!==54)throw Error('Bad faction register '+house.id);
+  for(const member of house.members){
+    if(!page.includes('id="'+member.id+'"'))throw Error('Unlisted member '+member.id);
+    if(!member.saintId)continue;
+    const saint=await readFile(resolve(out,'characters/cast',member.saintId,'index.html'),'utf8');
+    if(!saint.includes(base+registerPath(house.id)+'#'+member.id)||!page.includes('id="'+member.beast.id+'"'))throw Error('Missing adversary '+member.id);
+  }
+}
+console.log('Verified '+registers.length+' registers of 54 members, 20 opposing pairs and the original hospice ties.');
 
 const orderPage=await readFile(resolve(out,'factions',order.id,'index.html'),'utf8');
 const pagesFor=(section,id)=>readFile(resolve(out,section,id,'index.html'),'utf8');
@@ -129,4 +142,4 @@ for(const actor of [...marchCast,...marchEnemies]){
   if(actor.factionId==='the_afterward'&&!washhouse.includes(path))throw Error('Missing mutant in washhouse '+actor.id);
   marchDigests.add(digest);
 }
-console.log('Verified '+marchPeople.length+' factionless people, '+marchEnemies.length+' generic enemies and '+marchMutants.length+' Afterward profiles.');
+console.log('Verified '+marchPeople.length+' factionless people, '+marchEnemies.length+' generic enemies and '+marchMutants.length+' Washhouse Kin profiles.');

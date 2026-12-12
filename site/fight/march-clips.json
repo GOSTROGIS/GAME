@@ -351,6 +351,17 @@
       "Yield": 40
     }
   },
+  "4c265c3051c639974453c15d35144c92ca6050b76085c85e60dd7e16b52420ce": {
+    "key": "bestiary/keel_cat",
+    "frames": {
+      "Idle": 118,
+      "Move": 32,
+      "Attack": 74,
+      "Hit": 20,
+      "Victory": 84,
+      "Yield": 57
+    }
+  },
   "3b468b66bce4afafe2e2468d56666a79b4b82893ecd99e7b438bfaf82b7b5d6c": {
     "key": "bestiary/kilnwhistle_runner",
     "frames": {
@@ -626,6 +637,17 @@
       "Yield": 52
     }
   },
+  "386865eb6a76e3b09a978aea7b5b64a2b1d36d9ec83dcddf54f0b7bd89e5ae71": {
+    "key": "bestiary/spur_shell_hound",
+    "frames": {
+      "Idle": 92,
+      "Move": 32,
+      "Attack": 66,
+      "Hit": 20,
+      "Victory": 74,
+      "Yield": 60
+    }
+  },
   "9013dd1f4c6d5ab180fdccc8399d1f8a7e75a0ec4738e0d0656c2245a1c6bbed": {
     "key": "bestiary/standing_stone_walker",
     "frames": {
@@ -679,6 +701,17 @@
       "Hit": 22,
       "Victory": 84,
       "Yield": 62
+    }
+  },
+  "ea6e81c41847fb4cad76926bc48f9bd5c44731f428cb7a71f949e5e66666aa5f": {
+    "key": "bestiary/tide_tassel",
+    "frames": {
+      "Idle": 112,
+      "Move": 42,
+      "Attack": 88,
+      "Hit": 20,
+      "Victory": 84,
+      "Yield": 64
     }
   },
   "22c522d9e4020598bd7a47b23ccf0cd7bad8dbdac74627c193851da33fef79a2": {
@@ -811,6 +844,17 @@
       "Hit": 18,
       "Victory": 74,
       "Yield": 58
+    }
+  },
+  "9dd8107062f556509ae4c88c85bd6f658b2053e6d4c553f96465ec5aeacc23a7": {
+    "key": "cast/brina_shoal",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 60,
+      "Hit": 17,
+      "Victory": 74,
+      "Yield": 56
     }
   },
   "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4": {
@@ -1506,6 +1550,17 @@
       "Yield": 58
     }
   },
+  "f3af3216e7a0b5ffc5397d8e1557fb3644e47233981bde9955b803b6beda20b5": {
+    "key": "cast/sae_dune",
+    "frames": {
+      "Idle": 123,
+      "Move": 42,
+      "Attack": 74,
+      "Hit": 19,
+      "Victory": 83,
+      "Yield": 61
+    }
+  },
   "89de10f52495d8b41a9d7c098b1854d89c8c3d218e690fe729777e16e308aa64": {
     "key": "cast/sel_ard",
     "frames": {
@@ -1581,6 +1636,17 @@
       "Hit": 18,
       "Victory": 74,
       "Yield": 54
+    }
+  },
+  "4fe8ba64cf3b2f25e0176e9344e32d52de343aaa57a3d16c1b548d9bd3b8b980": {
+    "key": "cast/tomis_reef",
+    "frames": {
+      "Idle": 96,
+      "Move": 38,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 76,
+      "Yield": 56
     }
   },
   "0378896591cc9e7e68d72fd33e1839eeac4a83d3d031bc0589754c26c17d3bd6": {

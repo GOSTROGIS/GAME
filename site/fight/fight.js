@@ -16,7 +16,7 @@ const chooser=find('opponent'),region=find('region'),tier=find('tier');
 const player=find('player'),playerRegion=find('player-region'),playerTier=find('player-tier');
 const saveKey='hollow-march:yard-player:v1';
 const params=new URLSearchParams(location.search);
-for(const [id,label] of [['people','Factionless'],['cast','Cast'],['enemies','March beasts'],['mutants','The Afterward'],['bosses','Bosses'],['bestiary','Field guide']]){
+for(const [id,label] of [['people','Factionless'],['cast','Cast'],['enemies','March beasts'],['mutants','The Washhouse Kin'],['bosses','Bosses'],['bestiary','Field guide']]){
   const group=document.createElement('optgroup');
   group.label=label;
   for(const [key,entry] of Object.entries(opponents)){

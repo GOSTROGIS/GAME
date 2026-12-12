@@ -1,6 +1,6 @@
 // The Last Infirmary is a narrative chapter in the illustrated field guide.
 export const INFIRMARY_FACTION = {
-  id: 'order_of_the_last_bed', name: 'Order of the Last Bed',
+  id: 'order_of_the_last_bed', name: 'The Saints of the Last Bed',
   ethos: 'No soul should have to wake to the plague a second time.',
   publicGoal: 'Their travelling hospice takes in anyone. For a week its pearlescent physicians bring down fevers that have resisted every other treatment. Families carry the empty beds ahead of the procession.',
   hiddenConflict: 'Each cure deposits a memory of the illness in the attending saint. Gold grows through their skulls and their wings divide again. They now hear every untreated fever as a prayer addressed to them personally. Their decree calls birth a reinfection and an empty world a recovered patient. They claim that only a god may discharge the last bed. Each saint is certain the voice means them.'

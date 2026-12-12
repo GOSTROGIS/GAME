@@ -1,3 +1,4 @@
+import { currentFaction } from "./faction-names.js";
 import {
   ALIGNMENT_HOOKS as alignmentHooksData,
   COMPANION_AGENCY_CONTRACTS as companionAgencyContractData,
@@ -355,7 +356,7 @@ export const QUEST_AUTHORING_LAW = authoringLawData as Readonly<{
   portfolioIds: readonly QuestPortfolioId[];
 }>;
 export const WORLD_PREMISE = premiseData as Readonly<Record<string, string>>;
-export const COSMIC_FACTIONS = factionData as readonly CosmicFaction[];
+export const COSMIC_FACTIONS = Object.freeze(factionData.map(currentFaction)) as readonly CosmicFaction[];
 export const EXPANSION_CHARACTERS = characterData as readonly ExpansionCharacter[];
 export const EXPANSION_PRINCIPALS = principalData as readonly ExpansionCharacter[];
 export const QUEST_SUPPORT_CHARACTERS = questSupportData as readonly ExpansionCharacter[];

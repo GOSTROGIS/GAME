@@ -54,3 +54,44 @@
   #model-dialog .model-controls button {padding:.45rem .52rem}
   .model-controls [data-yard-link] {margin-left:0}
 }
+
+/* Faction rolls use the drawn seal from each house's register. */
+.register {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));
+  gap:1.2rem;
+  margin-block:1.5rem;
+}
+.register [hidden] {display:none}
+.house,.folio {
+  background:linear-gradient(150deg,#1d2223,#101416);
+  border:1px solid var(--line);
+  border-top:2px solid var(--gold);
+  padding:clamp(1rem,2.4vw,1.6rem);
+  overflow-wrap:anywhere;
+}
+.house,.blazon {display:flex;align-items:flex-start;gap:1.15rem}
+.house {text-decoration:none;color:var(--ink)}
+.house:hover,.house:focus-visible,.folio:target {border-color:var(--gold);background:#252626}
+.seal {width:3.1rem;flex:none;color:var(--gold)}
+.blazon {align-items:center;margin-block:2rem}
+.blazon .seal {width:clamp(3.4rem,9vw,7rem)}
+.blazon h1 {font-size:clamp(1.8rem,5.5vw,4.8rem);line-height:1.07;margin:.35rem 0}
+.register h3 {margin:.55rem 0;font-size:1.62rem;line-height:1.1}
+.register h4 {font-size:1.32rem;margin:.6rem 0}
+.register p,.chapter p {line-height:1.6}
+.house p,.traits {color:var(--muted)}
+.folio {scroll-margin-top:6rem}
+.folio aside {border-top:1px solid var(--line);margin-top:1.25rem;padding-top:1.25rem}
+.trails {display:flex;flex-wrap:wrap;gap:.9rem 1.6rem}
+.chapter {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:2rem}
+.house .read,.trails a,.folio a,.chapter a {color:var(--gold)}
+main:has(.register) .section.shell {padding-inline:clamp(1rem,4vw,4rem)}
+@media (max-width:760px) {
+  .folio,.folio aside {scroll-margin-top:10rem}
+  .house {gap:.8rem}
+  .house .seal {width:2.5rem}
+  .register h3 {font-size:1.42rem}
+  .blazon {gap:.85rem}
+  .blazon h1 {overflow-wrap:anywhere}
+}

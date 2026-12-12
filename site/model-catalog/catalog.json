@@ -1,5 +1,5 @@
 {
-  "revision": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6",
+  "revision": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5939,6 +5939,72 @@
       "studio": {
         "commit": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6",
         "timestamp": 1797104740
+      }
+    },
+    "cast/brina_shoal": {
+      "model": "work/actor-drafts/cast/brina_shoal/brina-shoal.glb",
+      "bytes": 18573296,
+      "sha256": "9dd8107062f556509ae4c88c85bd6f658b2053e6d4c553f96465ec5aeacc23a7",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
+        "timestamp": 1797105097
+      }
+    },
+    "cast/tomis_reef": {
+      "model": "work/actor-drafts/cast/tomis_reef/tomis-reef.glb",
+      "bytes": 9992236,
+      "sha256": "4fe8ba64cf3b2f25e0176e9344e32d52de343aaa57a3d16c1b548d9bd3b8b980",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
+        "timestamp": 1797105097
+      }
+    },
+    "cast/sae_dune": {
+      "model": "work/actor-drafts/cast/sae_dune/sae-dune.glb",
+      "bytes": 8949236,
+      "sha256": "f3af3216e7a0b5ffc5397d8e1557fb3644e47233981bde9955b803b6beda20b5",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
+        "timestamp": 1797105097
+      }
+    },
+    "bestiary/spur_shell_hound": {
+      "model": "work/actor-drafts/bestiary/spur_shell_hound/spur-shell-hound.glb",
+      "bytes": 11360700,
+      "sha256": "386865eb6a76e3b09a978aea7b5b64a2b1d36d9ec83dcddf54f0b7bd89e5ae71",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
+        "timestamp": 1797105097
+      }
+    },
+    "bestiary/tide_tassel": {
+      "model": "work/actor-drafts/bestiary/tide_tassel/tide-tassel.glb",
+      "bytes": 6054296,
+      "sha256": "ea6e81c41847fb4cad76926bc48f9bd5c44731f428cb7a71f949e5e66666aa5f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
+        "timestamp": 1797105097
+      }
+    },
+    "bestiary/keel_cat": {
+      "model": "work/actor-drafts/bestiary/keel_cat/keel-cat.glb",
+      "bytes": 4482536,
+      "sha256": "4c265c3051c639974453c15d35144c92ca6050b76085c85e60dd7e16b52420ce",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
+        "timestamp": 1797105097
       }
     }
   }
