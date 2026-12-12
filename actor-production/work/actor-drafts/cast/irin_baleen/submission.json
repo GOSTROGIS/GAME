@@ -1,0 +1,14 @@
+{
+  "actor": "irin_baleen",
+  "group": "mutants",
+  "modelSha256": "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f",
+  "portraitSha256": "061e4eb5f852634171804b23a29c5d87657ef64c50c6ca977589f618c00bbb37",
+  "views": {
+    "front": "4dc20153ee5f9265351dc66a361ea60557f66ab8809e4e0b6355fe5327e94358",
+    "side": "998c929915216a5430a1d22d3d8fc5ed6a35a8ebd4c6a15b25efeb4929d8badf",
+    "rear": "d71a6b402a8c164738dad8a6d3d73741dae1128780ee3b2dfe52ec4ce15314ce",
+    "combat": "788f09eed2a2374f95df3672465257cb6cc0ca589356adfa09708e9e9cb5e0e5"
+  },
+  "reviewSha256": "95704ee3d8b281cd5632a6ac560305541d485c38d9bbe4faa37fd6ec8cc700de",
+  "webglSha256": "95842439f026e07ee4eab5e1135c25ae9f7e94940d172182f7903251ad10dde2"
+}

@@ -32775,8 +32775,8 @@
       "sha256": "79ca6178a40dfa64e329ae359d663c276edee96e20732379016c741d31ae6e80"
     },
     "work/actor-drafts/cast/irin_baleen/irin-baleen.glb": {
-      "bytes": 919492,
-      "sha256": "02347b2cb5fddda0b1397d7e78f4f8611cf11da917aef753af575c42eb8bd3af"
+      "bytes": 10910680,
+      "sha256": "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f"
     },
     "work/actor-drafts/cast/irin_baleen/individual-design-views/concept.webp": {
       "bytes": 120586,
@@ -32791,16 +32791,16 @@
       "sha256": "f294dc48c81f7e06a9f8d3927e6be73c21f568724473f1a1cca8493342da81c1"
     },
     "work/actor-drafts/cast/irin_baleen/individual-design-views/side.webp": {
-      "bytes": 7458,
-      "sha256": "8f150556beb946e51a58e2a74b73a7bf6659c6060fed51d28b917b9e27054a7d"
+      "bytes": 62844,
+      "sha256": "998c929915216a5430a1d22d3d8fc5ed6a35a8ebd4c6a15b25efeb4929d8badf"
     },
     "work/actor-drafts/cast/irin_baleen/individual-design-views/rear.webp": {
-      "bytes": 9384,
-      "sha256": "72e0d03f6c797955b97d9264e7893a9c1c0f6da4a5380fc46604d833fbe66e7e"
+      "bytes": 80394,
+      "sha256": "d71a6b402a8c164738dad8a6d3d73741dae1128780ee3b2dfe52ec4ce15314ce"
     },
     "work/actor-drafts/cast/irin_baleen/individual-design-views/combat.webp": {
-      "bytes": 11000,
-      "sha256": "6378eae36282500252cc9ea5d584bd12d287770fa6a5d0160189ae8b1f2d4f85"
+      "bytes": 71240,
+      "sha256": "788f09eed2a2374f95df3672465257cb6cc0ca589356adfa09708e9e9cb5e0e5"
     },
     "work/actor-drafts/cast/cella_under/cella-under.glb": {
       "bytes": 749724,
@@ -32991,8 +32991,8 @@
       "sha256": "2de00bfba5be0a0ca2e72512861a46ce5452921a6ed737be4c8feb4593eb9855"
     },
     "work/actor-drafts/cast/irin_baleen/webgl-pose-review.json": {
-      "bytes": 321,
-      "sha256": "07b1a6a0d06b723eb8f4e9427b26d89beccca5244fb8bb92f55c6bd8e043dfde"
+      "bytes": 312,
+      "sha256": "cd4b061e722af61e79a5968b55b6c4659a5cbd228fd3a6e9d58aaf60c2357490"
     },
     "work/actor-drafts/cast/cella_under/webgl-pose-review.json": {
       "bytes": 320,
@@ -35713,6 +35713,18 @@
     "work/actor-drafts/cast/uma_sallow/individual-design-views/front.webp": {
       "bytes": 117852,
       "sha256": "7854f1e749297f57ae734f71d1876d107cc8dc560d5e88779278334383f33722"
+    },
+    "work/actor-drafts/cast/irin_baleen/visual-release.json": {
+      "bytes": 458,
+      "sha256": "f36f9b3fc42aa841b4ad3e9bcbea38ad405f76953745a62a8364014b819d629a"
+    },
+    "work/actor-drafts/cast/irin_baleen/submission.json": {
+      "bytes": 735,
+      "sha256": "3b4a2869862e19f98b5e114d34dfaaa1fe7f5a305ab02f345790c20b5a2c7eeb"
+    },
+    "work/actor-drafts/cast/irin_baleen/individual-design-views/front.webp": {
+      "bytes": 83514,
+      "sha256": "4dc20153ee5f9265351dc66a361ea60557f66ab8809e4e0b6355fe5327e94358"
     }
   }
 }
