@@ -1,0 +1,14 @@
+{
+  "actor": "keel_cat",
+  "group": "enemies",
+  "modelSha256": "4c265c3051c639974453c15d35144c92ca6050b76085c85e60dd7e16b52420ce",
+  "portraitSha256": "be53da0af9beec40733bbcc530f4c394b02d3abffffed329dc261dec248be8b9",
+  "views": {
+    "front": "2df134bdebeb2eb81953ddff49a6103f8c8c2e2dfc46d673729414595ffe5312",
+    "side": "e85b4a277f6d68af09f95cd5023e57d66fbed26569be73f878fa4068e95eaf3e",
+    "rear": "aefdf427b187f255fe7c3c60473ce545241698e7cf93d81e5c339cd8bc6dea23",
+    "combat": "141a2c2e3f46e61b15b308b87e403fe2d80955b5979ca46c6c0de57f9b20c0ce"
+  },
+  "reviewSha256": "2aaa6a583ccd359b9cf7393caef4d7ffc55ebc9e2469811a224e918ab345dd0b",
+  "webglSha256": "b74fb3a638e26e3260b947c8fbaec8fb2a1e129a0cd86ad103738c545525feca"
+}
