@@ -37537,6 +37537,42 @@
     "work/actor-drafts/cast/jori_wale/individual-design-views/combat.webp": {
       "bytes": 48678,
       "sha256": "72a04ab2a9ad930758c33a998cd372a326064b896ced36411a9c4c0e2b856dd8"
+    },
+    "work/actor-drafts/cast/maud_weir/maud-weir.glb": {
+      "bytes": 11312400,
+      "sha256": "99d08d1411b62655d9a936130cde6e0478a104589feea921de7d032e7b22a966"
+    },
+    "work/actor-drafts/cast/maud_weir/individual-design-views/concept.webp": {
+      "bytes": 150482,
+      "sha256": "a9e154684da285563e4a0a55cf6b366b578787b85a257b4b3fafb3f2161fbf25"
+    },
+    "work/actor-drafts/cast/maud_weir/visual-release.json": {
+      "bytes": 402,
+      "sha256": "384d8718ff8eb14e05088c6b1b5858c2d9925368647fc56e6287b494da7f9bc3"
+    },
+    "work/actor-drafts/cast/maud_weir/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "c586b501950b56df0bdd5c90787fd73759226740f6c8d91d5e0da96cee2be407"
+    },
+    "work/actor-drafts/cast/maud_weir/submission.json": {
+      "bytes": 732,
+      "sha256": "bfb717e0bb6048d5ecd8178ce7921cd33095ad92117857665ad8fb94ca339ff4"
+    },
+    "work/actor-drafts/cast/maud_weir/individual-design-views/front.webp": {
+      "bytes": 64950,
+      "sha256": "cc7f510c7b2e7c4529205850c6288999d4f9c0cb4625cad213c2f6bc12d79732"
+    },
+    "work/actor-drafts/cast/maud_weir/individual-design-views/side.webp": {
+      "bytes": 67984,
+      "sha256": "2b535d1cd39d7d10a6739006b2093e7082d5cfdf165e4ed5c0bdeec62412e565"
+    },
+    "work/actor-drafts/cast/maud_weir/individual-design-views/rear.webp": {
+      "bytes": 62340,
+      "sha256": "447391bfe20216977677525c14193ca2a149872a9015f96126e295292d658b01"
+    },
+    "work/actor-drafts/cast/maud_weir/individual-design-views/combat.webp": {
+      "bytes": 69934,
+      "sha256": "5c28398089bc95859c5197d67ec6e7ccca52a721f26ec8df21ea88a914b783e3"
     }
   }
 }
