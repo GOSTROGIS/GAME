@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  tarin_foss: [30, 1.95, 0, 2.19, 'She raises the sample vial. Step back as the lantern swings low.', .75],
+  ola_kern: [34, 1.84, 0, 2.32, 'The knee rises under the apron. Step clear of the salt spray.', .81],
+  brami_dove: [35, 2.35, 0, 2.07, 'He pours shade into his palm. Dodge as his hand opens.', .64],
+  whitepan_viper: [38, 2.78, 0, 1.77, 'Salt falls from the crown. Cross the shadow before the strike.', .51],
+  crust_stepper: [47, 3.15, 58.61, 2.93, 'The forehoof hangs in the air. Step out of the fresh cracks.', .38],
+  dune_flask_beetle: [42, 2.74, 0, 1.155, 'The flask tips. Move past the empty side before the roll.', .91],
   taney_bell: [36, 2.42, 0, 2.12, 'She stretches the red thread across the hoop. Dodge the snap.', .52],
   rem_vell: [33, 1.86, 0, 2.28, 'He tucks in the book. Step clear of the brass star.', .56],
   ysol_knot: [36, 2.44, 0, 2.20, 'The tassel swings low. Sidestep the whip of the rope.', .68],

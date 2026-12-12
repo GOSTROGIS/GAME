@@ -1558,5 +1558,83 @@
       "combat": "1186477487c87634a197b1b66a5ce3dbcf3893de92babe66589da6c8fa5773d6"
     },
     "sheetSha256": "86b1247b2faa8fd25da1a314cec96cf6e0539eda2469a9972c65769014d36977"
+  },
+  "cast/tarin_foss": {
+    "sha256": "555ad21dbbdf5ce863f0bec13b55e781bd63791193a509d7071a774da1bb42ed",
+    "portraitSha256": "2b1318dda22587a918093d7d1c36305314ac468cc8ec1f26ebc240a8c2c3009d",
+    "silhouette": "A hood frames the upturned face above the crossed belts. The lantern swings under its handle as the sample vial rises. Contact is on 30.",
+    "rear": "The point of the hood rests above layers of worn travel cloth. The lantern hangs free of the coat.",
+    "views": {
+      "study": "0a373835d3ac86b737613db6d69eb9b935cfc162c35ff6a28d1a36bd42c974f9",
+      "side": "4eb40a20deb3228848d9f76abcf808d328a0f685ad13357fa0f54dbee271fc42",
+      "rear": "f38ec617425368365afd6574d65e5440ba9d6f614cc2eeee4f7bcd3f70cab282",
+      "combat": "21c8d7899a46da1aca2f5056456c4bbde9f3548bfa0c26695d7142402335c3f7"
+    },
+    "sheetSha256": "d4de133f82a1a3ccb38f699f44f727c88df8d3abc291c5fd83317182c22b4b6f"
+  },
+  "cast/ola_kern": {
+    "sha256": "74fd798ff08d428d0e44bf59979e0fec55779865bcb2ec6ae727968ce6680302",
+    "portraitSha256": "50ddf058d769ad786fbfe97310e80702016f81f75aed2710f9765a32ba52cfca",
+    "silhouette": "The wide straw brim shades the beard. Ola keeps hold of the spare sole as a lifted foot sends salt forward on 34.",
+    "rear": "The woven brim projects beyond the shoulders above a tied apron and worn sandals.",
+    "views": {
+      "study": "20fc17a8f97f0a02f23efdb37720f2a283cc79827f20fcc54b99ff42cb6f6338",
+      "side": "e5005b25932bd9a3cf2d2e4452247e1868f48d89de4255fe020707326bfbf496",
+      "rear": "91d8a0f73da3036457f7e9a6d1c81f36b31e07d47ea80ac67fc83b01b5d6543c",
+      "combat": "9f245473e47ea80775306cef40eaa95bef86b956e9e8d582f83053b5cbe9cded"
+    },
+    "sheetSha256": "23f30db6f942104d9ecbab32926bfb5ac92f419a233bb708e4c1dc891d0a6770"
+  },
+  "cast/brami_dove": {
+    "sha256": "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca",
+    "portraitSha256": "816241ddc4ce2543b18b2ead9e8f81a27259a7d45642efc880045bc8b4c2559e",
+    "silhouette": "A gathered cap shades the brow above a curled beard. The flask tips towards the open palm. The shade reaches the lane at 35.",
+    "rear": "The scarf wraps the collar. Tails of russet cloth hang below the belt.",
+    "views": {
+      "study": "e5be27827fa837b413da3debfd5e64e7f4010cf006a5cbadc326c5ba4510ca8d",
+      "side": "a73fd6ddea78f7033dafed8c0d34f2fa61f94d044598c572c05d220ceb8522c8",
+      "rear": "c2df7ee2ba04cbd964219b0c21076cc80eb9272fb8d54012837ece65e870e028",
+      "combat": "42c00114f8ce9270a2a0fa572d91571aa29c7798dd518dbf83bfcec29637cbd3"
+    },
+    "sheetSha256": "073847d7ce425aa29693a059f2f971fd8cf7627f87f6f67fa2ce3187829e24b9"
+  },
+  "bestiary/whitepan_viper": {
+    "sha256": "6248541d993624582dda6579e05215f975d2f92d0ef311ebc807c8d68648b359",
+    "portraitSha256": "187a89d0b14d2b58e832def3de0062e8f432265156a62a342a0de7e28d374148",
+    "silhouette": "A crown of arrowhead crystals rises above gold eyes and a forked tongue. Salt falls before the head snaps forward at 38.",
+    "rear": "Overlapping scales wrap the winding neck and continue down into the resting coils.",
+    "views": {
+      "study": "46223971f1e6aae599074a099c6d6ecacb9bda84483b57bcfaf01a88151e8444",
+      "side": "dcb3fcad1916d7b9f0dc039dd580d628c25c2a00c0cb8c2257f6e22cb21a9236",
+      "rear": "031f94661c852ee87a9b22642f4d058d4d84099194bbf0dcd62e0f38f226a6f1",
+      "combat": "c1907097d66e831e830a5873535ac2e4033e4c7de1e08bd95f029e6ea673d712"
+    },
+    "sheetSha256": "504d96aac6185eaa9ee32d2661c7c4ff880ccedb05ef2a82513b0ce35c7bcdf6"
+  },
+  "bestiary/crust_stepper": {
+    "sha256": "d5097b2f185f838ee4a3f947bf1400dde44e463ea67ece7c2f330605d319ec5f",
+    "portraitSha256": "8a96f30399072b142031c50e1d0fe1c26ba887d5914a1964a481c7354fdab66e",
+    "silhouette": "Two branching salt antlers frame a narrow face. The raised forehoof comes down and a line of cracks reaches the lane on 47.",
+    "rear": "Tapered tufts of long hair break the outline of the back and fall over the hind legs.",
+    "views": {
+      "study": "7170b9b65632cbe56ef1e75ceae1ac986d7860b8f79dc815fcfe91655b8f4697",
+      "side": "a8ad1ee685567b61c4ddc410e9cb02753a4b6675e4fb97ca83f4e078a770a5f5",
+      "rear": "38438e33790f8041985fbcd36a3e3861847c837ec75ca5bc3397eccdddf4fc30",
+      "combat": "d6e6febe05dce53748ccee7458c7f6700bd027cdef419c9282a2bf674efd4a2d"
+    },
+    "sheetSha256": "f9388094d2ca690a6507ef9cf26767f5d3a9bbc9b1e2fb009df12bd95e60c5c1"
+  },
+  "bestiary/dune_flask_beetle": {
+    "sha256": "f3997bf28db1eac14f7e3aaae9d897a9856f31c992b1403521a86b258922579a",
+    "portraitSha256": "57d3195a5f7b0bebfdcd40f2b36753518ffbdb66cf1bc90ddb442153474fd390",
+    "silhouette": "Paired antennae and toothed jaws lead a salt-crusted glass shell. The pale waterline shifts as one side rises. Six legs fold along the rim before the roll lands at 42.",
+    "rear": "The dark cobalt halves meet beside two gilded seams above the overlapping rings of the abdomen.",
+    "views": {
+      "study": "3ed6fca9ed372c8750512dd47a90a147b227f74d001c777f5e5d28548d8ba874",
+      "side": "7f451d4ef9d131d4eaa414f5e1bf34a163d92c9b9b0ba142e2af09ba7ea1dfc2",
+      "rear": "1cd113b99ac869c1e980548f6c1f62c3665db3f7f0137a4cde416520ff7b0c30",
+      "combat": "750259be2032b95e34f0d3c6d0dee1e417d9768b2c1437558c84342729e6288a"
+    },
+    "sheetSha256": "5fdd30142716d140a270d5efabb88daf669397f87a272656ec8fef776b961cff"
   }
 }

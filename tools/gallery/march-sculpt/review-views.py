@@ -46,6 +46,10 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "tarin_foss": 1.888,
+        "ola_kern": 1.94,
+        "brami_dove": 1.65,
+        "crust_stepper": 2.93,
         "ysol_knot": 1.88,
         "rem_vell": 1.89,
         "dara_quin": 1.79,
@@ -571,6 +575,34 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
             * 3
         )
+    if path.name == "crust_stepper":
+        a = {"front": 1.082, "side": -0.547, "rear": 4.42, "combat": 0.252}[name]
+        c.data.ortho_scale = 3.314
+        p = Vector((0.074, -0.052, 1.242))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
+            * 3
+        )
+    if path.name == "dune_flask_beetle":
+        a = {"front": 0.098, "side": 1.399, "rear": 3.358, "combat": -0.654}[name]
+        c.data.ortho_scale = 3.31 if name == "combat" else 2.844
+        p = Vector((0, -0.116, 0.56))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.384 if name == "combat" else 0.185))
+            * 3
+        )
+    if path.name == "whitepan_viper":
+        a, z = {
+            "front": (-0.752, 0.284),
+            "side": (1.43, 0.238),
+            "rear": (3.392, 0.353),
+            "combat": (0.511, 0.218),
+        }[name]
+        c.data.ortho_scale = 2.551
+        p = Vector((0, 0, 0.856))
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

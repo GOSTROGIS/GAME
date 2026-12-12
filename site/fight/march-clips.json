@@ -208,6 +208,17 @@
       "Yield": 54
     }
   },
+  "d5097b2f185f838ee4a3f947bf1400dde44e463ea67ece7c2f330605d319ec5f": {
+    "key": "bestiary/crust_stepper",
+    "frames": {
+      "Idle": 100,
+      "Move": 36,
+      "Attack": 78,
+      "Hit": 20,
+      "Victory": 76,
+      "Yield": 60
+    }
+  },
   "cb6dfab6b81b68c56111de2e11925b798c7b4534d4b8d7a31ebc74b2aad59a33": {
     "key": "bestiary/ditchfold_creeper",
     "frames": {
@@ -228,6 +239,17 @@
       "Hit": 20,
       "Victory": 88,
       "Yield": 66
+    }
+  },
+  "f3997bf28db1eac14f7e3aaae9d897a9856f31c992b1403521a86b258922579a": {
+    "key": "bestiary/dune_flask_beetle",
+    "frames": {
+      "Idle": 92,
+      "Move": 28,
+      "Attack": 84,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 58
     }
   },
   "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324": {
@@ -626,6 +648,17 @@
       "Yield": 49
     }
   },
+  "6248541d993624582dda6579e05215f975d2f92d0ef311ebc807c8d68648b359": {
+    "key": "bestiary/whitepan_viper",
+    "frames": {
+      "Idle": 88,
+      "Move": 32,
+      "Attack": 80,
+      "Hit": 20,
+      "Victory": 74,
+      "Yield": 54
+    }
+  },
   "8ceb90ba39c44f41375da79dc7c9eb7331e131acf32d73c2b7b235d57e227704": {
     "key": "bestiary/wreath_sifter",
     "frames": {
@@ -690,6 +723,17 @@
       "Hit": 20,
       "Victory": 72,
       "Yield": 52
+    }
+  },
+  "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca": {
+    "key": "cast/brami_dove",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 74,
+      "Yield": 58
     }
   },
   "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4": {
@@ -1220,6 +1264,17 @@
       "Yield": 56
     }
   },
+  "74fd798ff08d428d0e44bf59979e0fec55779865bcb2ec6ae727968ce6680302": {
+    "key": "cast/ola_kern",
+    "frames": {
+      "Idle": 103,
+      "Move": 34,
+      "Attack": 62,
+      "Hit": 20,
+      "Victory": 77,
+      "Yield": 55
+    }
+  },
   "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24": {
     "key": "cast/orsa_glint",
     "frames": {
@@ -1361,6 +1416,17 @@
       "Hit": 18,
       "Victory": 70,
       "Yield": 56
+    }
+  },
+  "555ad21dbbdf5ce863f0bec13b55e781bd63791193a509d7071a774da1bb42ed": {
+    "key": "cast/tarin_foss",
+    "frames": {
+      "Idle": 100,
+      "Move": 34,
+      "Attack": 58,
+      "Hit": 17,
+      "Victory": 72,
+      "Yield": 54
     }
   },
   "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4": {

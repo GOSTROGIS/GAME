@@ -1,5 +1,5 @@
 {
-  "revision": "81191f17af9ddfcc30b57d3ab5201be0943206b6",
+  "revision": "be885e33613b9bb8355c8a0ed3333526baca3c97",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5719,6 +5719,72 @@
       "studio": {
         "commit": "81191f17af9ddfcc30b57d3ab5201be0943206b6",
         "timestamp": 1797100810
+      }
+    },
+    "cast/tarin_foss": {
+      "model": "work/actor-drafts/cast/tarin_foss/tarin-foss.glb",
+      "bytes": 14301804,
+      "sha256": "555ad21dbbdf5ce863f0bec13b55e781bd63791193a509d7071a774da1bb42ed",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
+        "timestamp": 1797102609
+      }
+    },
+    "cast/ola_kern": {
+      "model": "work/actor-drafts/cast/ola_kern/ola-kern.glb",
+      "bytes": 8169996,
+      "sha256": "74fd798ff08d428d0e44bf59979e0fec55779865bcb2ec6ae727968ce6680302",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
+        "timestamp": 1797102609
+      }
+    },
+    "cast/brami_dove": {
+      "model": "work/actor-drafts/cast/brami_dove/brami-dove.glb",
+      "bytes": 8949348,
+      "sha256": "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
+        "timestamp": 1797102609
+      }
+    },
+    "bestiary/whitepan_viper": {
+      "model": "work/actor-drafts/bestiary/whitepan_viper/whitepan-viper.glb",
+      "bytes": 13701012,
+      "sha256": "6248541d993624582dda6579e05215f975d2f92d0ef311ebc807c8d68648b359",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
+        "timestamp": 1797102609
+      }
+    },
+    "bestiary/crust_stepper": {
+      "model": "work/actor-drafts/bestiary/crust_stepper/crust-stepper.glb",
+      "bytes": 7800488,
+      "sha256": "d5097b2f185f838ee4a3f947bf1400dde44e463ea67ece7c2f330605d319ec5f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
+        "timestamp": 1797102609
+      }
+    },
+    "bestiary/dune_flask_beetle": {
+      "model": "work/actor-drafts/bestiary/dune_flask_beetle/dune-flask-beetle.glb",
+      "bytes": 3731520,
+      "sha256": "f3997bf28db1eac14f7e3aaae9d897a9856f31c992b1403521a86b258922579a",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
+        "timestamp": 1797102609
       }
     }
   }

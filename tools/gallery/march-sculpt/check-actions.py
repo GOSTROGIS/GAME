@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "tarin_foss": (100, 34, 58, 17, 72, 54),
+    "ola_kern": (103, 34, 62, 20, 77, 55),
+    "brami_dove": (104, 36, 60, 18, 74, 58),
+    "whitepan_viper": (88, 32, 80, 20, 74, 54),
+    "crust_stepper": (100, 36, 78, 20, 76, 60),
+    "dune_flask_beetle": (92, 28, 84, 18, 72, 58),
     "ysol_knot": (109, 38, 66, 19, 72, 57),
     "dara_quin": (102, 40, 62, 19, 76, 55),
     "bell_dust_bat": (84, 24, 72, 18, 72, 52),
@@ -158,6 +164,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "tarin_foss",
+    "ola_kern",
+    "brami_dove",
+    "whitepan_viper",
+    "crust_stepper",
+    "dune_flask_beetle",
     "ysol_knot",
     "dara_quin",
     "pew_rail_ram",
@@ -300,6 +312,9 @@ else:
 
 
 grips = {
+    "tarin_foss": [("Hand.-1", "Implement"), ("Hand.1", "Sample")],
+    "ola_kern": [("Hand.-1", "Implement"), ("Hand.1", "New sole")],
+    "brami_dove": [("Hand.1", "Flask")],
     "ysol_knot": [("Hand.-1", "Implement")],
     "dara_quin": [("Hand.1", "Rubbing"), ("Hand.-1", "Rubbing")],
     "taney_bell": [("Hand.1", "Hoop"), ("Hand.-1", "Thimble")],
@@ -548,6 +563,12 @@ for name, count in timings.items():
     frames = [sample(i) for i in range(count + 1)]
     assert all(isfinite(x) for f in frames for row in f.values() for x in row), name
     first, last = frames[0], frames[-1]
+    if actor == "dune_flask_beetle" and name == "Attack":
+        torso = np.array([f["Root"] for f in frames]).reshape(-1, 4, 4)
+        assert np.argmin(torso[:, 1, 3]) == 42
+        assert torso[42, 1, 3] < -1.06
+        assert torso[32, :3, 1] @ torso[0, :3, 1] < -0.91
+        assert abs(frames[20]["Tide.-1"][11] - frames[20]["Tide.1"][11]) > 0.08
     if actor == "pew_rail_ram":
 
         def posed(label):
@@ -1844,3 +1865,61 @@ for name, count in timings.items():
         tip = case[:, :3, 3] + 0.194 * case[:, :3, 1]
         print("Rem star", tip[33])
         assert abs(tip[33, 0]) < 0.07 and tip[33, 1] < -1.19
+    if actor == "brami_dove" and name == "Attack":
+        shade = np.array([f["Shade.0"] for f in frames]).reshape(-1, 4, 4)
+        assert np.max(abs(shade[35, :3, 3] - [0, -1.55, 1.1])) < 0.002
+        visible = np.linalg.norm(shade[:, :3, 0], axis=1)
+        assert visible[35] > 1 and visible[0] < 0.001 and visible[-1] < 0.001
+        assert all(f"Shade.{i}" in moving for i in range(15))
+        assert all(f"Offer.{i}" in moving for i in range(5))
+    if actor == "whitepan_viper" and name == "Attack":
+
+        def joints(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        head = joints("Head")[:, :3, 3]
+        assert head[12, 2] < 0.58 and head[24, 2] > 1.54
+        assert head[38, 1] < -1.83 and abs(head[38, 0]) < 0.01
+        assert abs(head[:, 1].min() - head[38, 1]) < 0.001
+        assert (
+            np.max(
+                np.abs(joints("Segment.36")[:, :3, 3] - joints("Segment.36")[0, :3, 3])
+            )
+            < 0.0001
+        )
+        for i in range(14):
+            salt = joints(f"Crust.{i}")
+            assert np.linalg.norm(salt[12, :3, 0]) > 1.2
+            assert np.linalg.norm(salt[48, :3, 0]) < 0.02
+            assert np.max(salt[19:32, 2, 3]) > 1.05
+    if actor == "crust_stepper" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        foot = track("Fore.-1.Foot")
+        assert foot[28, 2, 3] - foot[0, 2, 3] > 0.58
+        assert foot[41, 2, 3] > 0.17 and abs(foot[42, 2, 3] - 0.157) < 0.001
+        assert np.abs(foot[42:49] - foot[42]).max() < 1e-4
+        for fixed in ("Fore.1.Foot", "Hind.-1.Foot", "Hind.1.Foot"):
+            planted = track(fixed)
+            assert np.abs(planted - planted[0]).max() < 1e-4
+        for i in range(6):
+            crust = track(f"Crust.{i}")
+            visible = np.linalg.norm(crust[:, :3, 0], axis=1) > 1
+            assert np.flatnonzero(visible)[0] == 42 + i
+            assert np.abs(crust[visible, :3, 3] - crust[47, :3, 3]).max() < 1e-4
+    if actor == "ola_kern":
+        if name != "Move":
+            assert all(
+                distance(f["Foot.-1"], first["Foot.-1"]) < 0.0001 for f in frames
+            )
+        if name == "Attack":
+            mat = np.array([f["Foot.1"] for f in frames]).reshape(-1, 4, 4)
+            tip = (mat @ np.linalg.inv(mat[0]) @ [0.222, -0.133, 0.001, 1])[:, :3]
+            assert tip[:, 1].argmin() == 34
+            assert (
+                abs(tip[34, 0]) < 0.024
+                and tip[34, 1] < -1.201
+                and 0.94 < tip[34, 2] < 1.126
+            )

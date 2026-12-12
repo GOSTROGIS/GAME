@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        dune_flask_beetle:['Glint','Meniscus','Rolled gold'],
+        whitepan_viper:['Salt crust','Chalk edge','Flint'],
+        crust_stepper:['Rime','Soot','Prism'],
         margin_nibbler:['Deckle','Manuscript ink'],
         chapel_echo:['Empty chapel','Harmonic','Broken wave'],
         organ_pipe_viper:['Brass flute','Bass stop','Reply'],

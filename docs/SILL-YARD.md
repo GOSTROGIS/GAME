@@ -52,6 +52,14 @@ Against the [Organ Pipe Viper](https://gostrogis.github.io/GAME/fight/?player=iv
 
 Compare [all eight attacks by the player](yard-choir-players.jpg) with [the same attacks by opponents](yard-choir.jpg). Each panel shows the game on the impact frame.
 
+### Salt Waste Frontier
+
+[Play Tarin Foss against the Whitepan Viper](https://gostrogis.github.io/GAME/fight/?player=tarin_foss&opponent=whitepan_viper). Tarin raises a sample and swings the lantern on frame 30. The Viper sheds salt before it strikes on 38.
+
+[Roll into a fight with the Crust Stepper](https://gostrogis.github.io/GAME/fight/?player=dune_flask_beetle&opponent=crust_stepper). The waterline shifts in the Beetle’s shell. Its legs fold along the rim, then open for the landing on 42. Watch the Stepper’s forehoof for the crack that reaches you on 47.
+
+Compare the six [player attacks](yard-salt-players.jpg) and [opponent attacks](yard-salt.jpg) at impact.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
