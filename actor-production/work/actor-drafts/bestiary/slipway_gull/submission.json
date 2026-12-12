@@ -1,0 +1,14 @@
+{
+  "actor": "slipway_gull",
+  "group": "enemies",
+  "modelSha256": "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f",
+  "portraitSha256": "6c9ffc2f971f79e74c1e57ad9ca51ee7cbde66534ed86c282e08154768a01e7d",
+  "views": {
+    "front": "2e3dfa40bcb580a241aeefa7cc131fad7cf52e79a128e6e38a04949cbb486b32",
+    "side": "cb6b3ea1fbe4d0708350f28a448e313de695103ba37a533b07ac23f8eefcbaa8",
+    "rear": "6e998edd081d4ca4341d0fc5c9eaf3882575ce7e5315e7976f577d225cdb8444",
+    "combat": "80e1ed73dec8df703d5db778c0fd423ad5669a22a069d28a9f6b4bd6c7cb8aa8"
+  },
+  "reviewSha256": "be1a5fcd35069f426afa369fa619254a07a137bd5c319dc5fa8b12f5283d23bb",
+  "webglSha256": "68a4e0eb58418fb37efb9a002d0b5bbbba0200ef035cb1e88d9555d2f3fd69ed"
+}

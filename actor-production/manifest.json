@@ -40957,6 +40957,42 @@
     "work/actor-drafts/cast/gerrit_pool/individual-design-views/combat.webp": {
       "bytes": 63856,
       "sha256": "537cfe7afc08ec36b9007715f15e2d8622408facef2a944b36454908d4c26641"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/slipway-gull.glb": {
+      "bytes": 7442564,
+      "sha256": "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/individual-design-views/concept.webp": {
+      "bytes": 141736,
+      "sha256": "6c9ffc2f971f79e74c1e57ad9ca51ee7cbde66534ed86c282e08154768a01e7d"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/visual-release.json": {
+      "bytes": 286,
+      "sha256": "6d3903423d4eb0666d6dafa47123d9103d58607051d5201aa1fe8879acb1c737"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "e91e3fb7a41878a9cd3df565a60f0b84072ece2ea48d7e3ab4b90df058402b49"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/submission.json": {
+      "bytes": 736,
+      "sha256": "2314a641e7d08c3d1c5b3261dcde010e7b74e1697a78581725da3327efa3d801"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/individual-design-views/front.webp": {
+      "bytes": 69938,
+      "sha256": "2e3dfa40bcb580a241aeefa7cc131fad7cf52e79a128e6e38a04949cbb486b32"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/individual-design-views/side.webp": {
+      "bytes": 80890,
+      "sha256": "cb6b3ea1fbe4d0708350f28a448e313de695103ba37a533b07ac23f8eefcbaa8"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/individual-design-views/rear.webp": {
+      "bytes": 65992,
+      "sha256": "6e998edd081d4ca4341d0fc5c9eaf3882575ce7e5315e7976f577d225cdb8444"
+    },
+    "work/actor-drafts/bestiary/slipway_gull/individual-design-views/combat.webp": {
+      "bytes": 60828,
+      "sha256": "80e1ed73dec8df703d5db778c0fd423ad5669a22a069d28a9f6b4bd6c7cb8aa8"
     }
   }
 }
