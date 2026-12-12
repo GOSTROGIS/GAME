@@ -32803,8 +32803,8 @@
       "sha256": "788f09eed2a2374f95df3672465257cb6cc0ca589356adfa09708e9e9cb5e0e5"
     },
     "work/actor-drafts/cast/cella_under/cella-under.glb": {
-      "bytes": 749724,
-      "sha256": "78a6e1279b6b5dad490a5248753216a1fb838e64e478ee4763c6e66ae6b3210f"
+      "bytes": 9038552,
+      "sha256": "e5d482f12290ad3dc5c39e9b8d207fd4f06ff0a0744cb49d4828d0a4961eef6e"
     },
     "work/actor-drafts/cast/cella_under/individual-design-views/concept.webp": {
       "bytes": 122444,
@@ -32819,16 +32819,16 @@
       "sha256": "f273a9b9ed76d8427ee6d6f8eb56e4bd70caa77e256c478d7cd6aa34cb9880c4"
     },
     "work/actor-drafts/cast/cella_under/individual-design-views/side.webp": {
-      "bytes": 9814,
-      "sha256": "4b1ffa1e29af128019ba2d474cceb292581eee79ac1fe1f148829da73698e564"
+      "bytes": 56716,
+      "sha256": "f9809c5538531967ca1fb72b72198447b48d831d330ead0bd42f18daae92e0a7"
     },
     "work/actor-drafts/cast/cella_under/individual-design-views/rear.webp": {
-      "bytes": 12336,
-      "sha256": "992b95e1601e4d4cbb87ee7e635ba9c19bbdc342cc3717ccf8669f3e25f7f19d"
+      "bytes": 67786,
+      "sha256": "e2f01d1141e210c9c37522247386abb9de62a011ff45c4b1e297d6fb9e4ff0c3"
     },
     "work/actor-drafts/cast/cella_under/individual-design-views/combat.webp": {
-      "bytes": 15774,
-      "sha256": "ec47d7e622653dc494285812c3fffb8c4911fdf89b3feb0f1af0563c432e2760"
+      "bytes": 82988,
+      "sha256": "6de9b17a34172604ca84c3bf7c6848468d366570e17dc4c443402c594a573299"
     },
     "work/march-source/plates/55.png": {
       "bytes": 3174205,
@@ -32995,8 +32995,8 @@
       "sha256": "cd4b061e722af61e79a5968b55b6c4659a5cbd228fd3a6e9d58aaf60c2357490"
     },
     "work/actor-drafts/cast/cella_under/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "8c9c6f87be15b326986737a38752a88572caaaadee92750660cc11f06b0525fd"
+      "bytes": 312,
+      "sha256": "ec4bb97730945e997da112ea2c227369149a3e47134f0cac4ce6f88f49b4b760"
     },
     "work/march-source/render-march-roster.py": {
       "bytes": 104249,
@@ -35761,6 +35761,18 @@
     "work/actor-drafts/cast/fara_winn/individual-design-views/front.webp": {
       "bytes": 109174,
       "sha256": "82b584098ccaedbcec3a49be9b63d3731fe551f84cc02cd9c89d0e8ae07126ec"
+    },
+    "work/actor-drafts/cast/cella_under/visual-release.json": {
+      "bytes": 422,
+      "sha256": "f2b6807aecf440a424b5bb6b8249b6c4d5e11bcb42e1f878cc50bc3a6997c50c"
+    },
+    "work/actor-drafts/cast/cella_under/submission.json": {
+      "bytes": 735,
+      "sha256": "62c54fb5ce66e140070421633f9bfb011a55f3a10f9a43eb49dcd8bcf95bada5"
+    },
+    "work/actor-drafts/cast/cella_under/individual-design-views/front.webp": {
+      "bytes": 63814,
+      "sha256": "e7762882f86fd0d1919d207af1927c7af8beaf36a1959d4ecbd1ee6469b40173"
     }
   }
 }
