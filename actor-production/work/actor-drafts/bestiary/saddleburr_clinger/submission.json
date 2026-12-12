@@ -1,0 +1,14 @@
+{
+  "actor": "saddleburr_clinger",
+  "group": "enemies",
+  "modelSha256": "95599b54445b06d91952e625470370e973cf41145d84e127319bec2d09230826",
+  "portraitSha256": "04ce8eed8ddad6a6c81063a02efebbaefe5d1abf348e491ac0c4b2263b4a8555",
+  "views": {
+    "front": "459d992cccdd1025292bb8e7c65be4b3ff254b67045ecb91d01e40ccce0bdeab",
+    "side": "e44c6a1cd51b951666c55f90acd044bfcb1c50436a96ae084fc388564b4559bc",
+    "rear": "55e771175f468389d312f2322097bd206d7b2e9e58f44f5d4dade9840423748a",
+    "combat": "b556294e4552a1bc577a6da7e9f8541c3d3e65ce15366dc11d379cd1bd4e2f9b"
+  },
+  "reviewSha256": "7290e320469bd263ed2db5e2db1739a2b9f7b2aae5ec473b62711e4649747c5e",
+  "webglSha256": "4f3b94566b58cb664742f3220ac6ffd3d7e8d5830f27576b0d604635a1b0cea4"
+}

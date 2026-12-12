@@ -42361,6 +42361,42 @@
     "work/actor-drafts/cast/romi_hay/individual-design-views/combat.webp": {
       "bytes": 55148,
       "sha256": "43aaccf4aaa8c90a65ecafc7d6fdb66725728e777c0db6d309c370372ea65e3e"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/saddleburr-clinger.glb": {
+      "bytes": 6621764,
+      "sha256": "95599b54445b06d91952e625470370e973cf41145d84e127319bec2d09230826"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/individual-design-views/concept.webp": {
+      "bytes": 150816,
+      "sha256": "04ce8eed8ddad6a6c81063a02efebbaefe5d1abf348e491ac0c4b2263b4a8555"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/visual-release.json": {
+      "bytes": 273,
+      "sha256": "47b0b7c58d71cfc19cfda488ed8dc3187eec7e4cd3718a24520c83a769e3e437"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "cd28b9d8a17156fdcf6a42e8888a94f3adf2b9f768222a758d4651e655032321"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/submission.json": {
+      "bytes": 742,
+      "sha256": "d59f0ce19870b1619a9fe278d9a62edcdc6ce397f63256caedcb77b4c32d43e3"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/individual-design-views/front.webp": {
+      "bytes": 73624,
+      "sha256": "459d992cccdd1025292bb8e7c65be4b3ff254b67045ecb91d01e40ccce0bdeab"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/individual-design-views/side.webp": {
+      "bytes": 67340,
+      "sha256": "e44c6a1cd51b951666c55f90acd044bfcb1c50436a96ae084fc388564b4559bc"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/individual-design-views/rear.webp": {
+      "bytes": 62246,
+      "sha256": "55e771175f468389d312f2322097bd206d7b2e9e58f44f5d4dade9840423748a"
+    },
+    "work/actor-drafts/bestiary/saddleburr_clinger/individual-design-views/combat.webp": {
+      "bytes": 70982,
+      "sha256": "b556294e4552a1bc577a6da7e9f8541c3d3e65ce15366dc11d379cd1bd4e2f9b"
     }
   }
 }
