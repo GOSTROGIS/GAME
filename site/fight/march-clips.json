@@ -164,6 +164,17 @@
       "Yield": 30
     }
   },
+  "7a6892c10470aecff35fa342c7c58f0648c1e01ba374924f733f4692629879b5": {
+    "key": "bestiary/cartshade_harrier",
+    "frames": {
+      "Idle": 94,
+      "Move": 40,
+      "Attack": 82,
+      "Hit": 18,
+      "Victory": 84,
+      "Yield": 58
+    }
+  },
   "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e": {
     "key": "bestiary/cathedral_stag",
     "frames": {
@@ -469,6 +480,17 @@
       "Attack": 68,
       "Hit": 18,
       "Victory": 70,
+      "Yield": 54
+    }
+  },
+  "be3cf8ddd27cf4ef973a6316e5cd17a662efdb5a33661f9963498cf2d9b3d244": {
+    "key": "bestiary/gravel_fan_moth",
+    "frames": {
+      "Idle": 88,
+      "Move": 32,
+      "Attack": 74,
+      "Hit": 17,
+      "Victory": 76,
       "Yield": 54
     }
   },
@@ -813,6 +835,17 @@
       "Yield": 46
     }
   },
+  "95599b54445b06d91952e625470370e973cf41145d84e127319bec2d09230826": {
+    "key": "bestiary/saddleburr_clinger",
+    "frames": {
+      "Idle": 86,
+      "Move": 24,
+      "Attack": 56,
+      "Hit": 16,
+      "Victory": 58,
+      "Yield": 48
+    }
+  },
   "af68b9526e9d0a697e7c5743116e24c903d41b0e8e32b5aac32f0cd5f1adffd1": {
     "key": "bestiary/salt_lather_jackal",
     "frames": {
@@ -1108,6 +1141,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 49
+    }
+  },
+  "179fdc4e56ca7d16213a63874a7425dcb73f6cb2c5805492b5c777d60641d878": {
+    "key": "bestiary/wayside_shoveller",
+    "frames": {
+      "Idle": 92,
+      "Move": 30,
+      "Attack": 66,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 54
     }
   },
   "e93f599db1c836c5ef4ede86c10958fe7cdad446b6cb28bd4c3c9c6f1be5e899": {
@@ -1572,6 +1616,17 @@
       "Yield": 72
     }
   },
+  "8271dfdaa5a65589a6046afe236e6199af4603ad1564ee4617f89fc4e9b1284f": {
+    "key": "cast/galen_sedge",
+    "frames": {
+      "Idle": 144,
+      "Move": 42,
+      "Attack": 69,
+      "Hit": 20,
+      "Victory": 117,
+      "Yield": 66
+    }
+  },
   "a2f3556ed1b3b7f04619822c44c510f66c0c4a2a6f93f4c593619837be49dd80": {
     "key": "cast/gerrit_pool",
     "frames": {
@@ -1616,7 +1671,7 @@
       "Yield": 48
     }
   },
-  "0bd003de7927557c7afc3f749263b1c0db50b1c4aec7039d6f8efa8036a7d60e": {
+  "8455f51e392ed441c7b608573fc53f75ca8fdaea9a84285c2ccc36461356c802": {
     "key": "cast/hesta_moor",
     "frames": {
       "Idle": 104,
@@ -2188,6 +2243,17 @@
       "Yield": 65
     }
   },
+  "a24f527c0886bb45ca53e03e15d41f10c0d6336051537ca31a142dcff71b2b2d": {
+    "key": "cast/romi_hay",
+    "frames": {
+      "Idle": 102,
+      "Move": 38,
+      "Attack": 64,
+      "Hit": 19,
+      "Victory": 78,
+      "Yield": 58
+    }
+  },
   "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8": {
     "key": "cast/runa_folden",
     "frames": {
@@ -2263,6 +2329,17 @@
       "Hit": 23,
       "Victory": 89,
       "Yield": 67
+    }
+  },
+  "a23d1d9ca0d498f48f1b7ec22ca70f3a2fbcd5205379dc220580d177f4e7ee49": {
+    "key": "cast/soren_rooke",
+    "frames": {
+      "Idle": 115,
+      "Move": 40,
+      "Attack": 73,
+      "Hit": 22,
+      "Victory": 93,
+      "Yield": 64
     }
   },
   "f244fb9e8a5b5875648051c7bc399127dc58fc41c7774fe26df93bcf61a5f904": {
@@ -2439,6 +2516,17 @@
       "Hit": 19,
       "Victory": 86,
       "Yield": 64
+    }
+  },
+  "4f9a9c883ba69e39cfa26388911085d76d0684b1286956072091af8a6d4fde86": {
+    "key": "cast/yetta_crowl",
+    "frames": {
+      "Idle": 108,
+      "Move": 38,
+      "Attack": 64,
+      "Hit": 20,
+      "Victory": 80,
+      "Yield": 62
     }
   },
   "136fec0f6e6a5f80f30d5e2a76b3e879266b37c31c96814130c1c64668c4afda": {

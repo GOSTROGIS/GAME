@@ -10,6 +10,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  romi_hay: [37, 2.42, 0, 2.17, 'The bucket swings back. Move clear of the indigo spray.', .72],
+  galen_sedge: [35, 2.39, 0, 2.21, 'A flute slips out of the case. Cross the path of its note.', .58],
+  yetta_crowl: [33, 2.27, 0, 2.14, 'The cushion gathers light. Sidestep the burst of colour.', .75],
+  soren_rooke: [40, 2.18, 0, 2.21, 'The star stencil starts to turn. Leave the painted line.', .66],
+  cartshade_harrier: [37, 2.93, 0, 2.07, 'The wings fold. Follow the bright beak and sidestep.', .55],
+  saddleburr_clinger: [34, 1.66, -22, 1.21, 'The burrs rock. Step back before the bite.', .62],
+  gravel_fan_moth: [41, 2.72, 0, 1.55, 'Two pale antennae rise from the gravel. Circle the pile.', .82],
+  wayside_shoveller: [41, 2.54, 41, 1.54, 'One broad paw plants. Pass it to avoid the gravel.', .87],
   dilan_mire: [41, 2.47, 0, 2.19, 'Two pack bells rise together. Sidestep the bronze rings.', .74],
   mera_glade: [42, 2.44, 0, 2.17, 'The measure fills. Step out of the stream of cold tea.', .73],
   tollin_fern: [31, 2.07, 0, 2.2, 'Tollin pulls a tuft free. Move past the flying wool.', .61],

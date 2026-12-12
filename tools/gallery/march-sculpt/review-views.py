@@ -57,6 +57,7 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         "galen_sedge": 1.91,
         "yetta_crowl": 1.92,
         "soren_rooke": 1.92,
+        "romi_hay": 1.94,
         "juna_hem": 1.88,
         "fira_clove": 1.86,
         "otto_lint": 1.86,
@@ -1007,6 +1008,39 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         if path.name == "gravel_fan_moth":
             a = {"front": 0.973, "side": 1.57, "rear": 3.243, "combat": -0.728}[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.241)) * 3
+    if path.name == "cartshade_harrier":
+        p = Vector((0.221, -0.134, 1.047) if name == "combat" else (0, 0.109, 1.021))
+        c.data.ortho_scale = 4.479 if name == "combat" else 3.647
+        a, z = {
+            "front": (0.777, 0.211),
+            "side": (1.57, 0.17),
+            "rear": (2.974, 0.255),
+            "combat": (0.891, 0.292),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "saddleburr_clinger":
+        p = Vector((0, 0, 0.645))
+        c.data.ortho_scale = 2.884
+        a = {"front": 0.574, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        if path.name == "gravel_fan_moth":
+            a = {"front": 0.973, "side": 1.57, "rear": 3.243, "combat": -0.728}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.179)) * 3
+    if path.name == "gravel_fan_moth":
+        p = Vector((0, 0.16, 0.626))
+        c.data.ortho_scale = 3.658
+        a = {"front": 0.574, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        if path.name == "gravel_fan_moth":
+            a = {"front": 0.973, "side": 1.57, "rear": 3.243, "combat": -0.728}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.275)) * 3
+    if path.name == "wayside_shoveller":
+        p = Vector((0.092, -0.094, 0.705))
+        c.data.ortho_scale = 3.43
+        a = {"front": 0.574, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        if path.name == "gravel_fan_moth":
+            a = {"front": 0.973, "side": 1.57, "rear": 3.243, "combat": -0.728}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.211)) * 3
+    if path.name == "romi_hay" and name == "combat":
+        c.data.ortho_scale *= 1.24
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

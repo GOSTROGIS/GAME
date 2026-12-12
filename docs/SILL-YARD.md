@@ -164,6 +164,14 @@ Compare the [player strikes](yard-rut-players.jpg) and [opponent strikes](yard-r
 
 Compare the [player strikes](yard-marker-players.jpg) and [opponent strikes](yard-marker.jpg).
 
+### The last verge
+
+[Play as Saddleburr Clinger against Cartshade Harrier](https://gostrogis.github.io/GAME/fight/?player=saddleburr_clinger&opponent=cartshade_harrier). The tucked wings give away the reach of the beak.
+
+[Play as Romi Hay against Wayside Shoveller](https://gostrogis.github.io/GAME/fight/?player=romi_hay&opponent=wayside_shoveller). Watch the tracks the free paw leaves in the road. Move across them before the gravel flies.
+
+Compare the [player strikes](yard-verge-players.jpg) and [opponent strikes](yard-verge.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

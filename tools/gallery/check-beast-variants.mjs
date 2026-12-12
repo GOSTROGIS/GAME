@@ -92,6 +92,10 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        cartshade_harrier:['Striped awning','Needle edge','Wagon red','Quill','Iris'],
+        saddleburr_clinger:['Chaff','Red leaf','Amber'],
+        gravel_fan_moth:['Smoked glass','Ivory comb','Chalk'],
+        wayside_shoveller:['Black mask','Orange keratin','Quartz','Winter white'],
         milepost_mimic:['Chalk','White oak','Ochre lichen'],
         thistle_charger:['Damson horn','Horn rim','Horn furrow','Amber iris','Thorn','Burr','Pollen','Thistle down'],
         road_ribbon_serpent:['Pitch stripe','Pulled thread','Saffron warp','Mulberry','Mulberry.001'],

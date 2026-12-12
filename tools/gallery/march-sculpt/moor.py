@@ -64,6 +64,48 @@ def at(t, rows):
     return tuple(x + (y - x) * f for x, y in zip(rows[i], rows[i + 1]))
 
 
+def flow(t, rows):
+    u = t * (len(rows) - 1)
+    i = max(0, min(len(rows) - 2, int(u)))
+    a, b, c, d = [rows[min(len(rows) - 1, max(0, k))] for k in range(i - 1, i + 3)]
+    u -= i
+    return b + 0.5 * u * (
+        c - a + u * (2 * a - 5 * b + 4 * c - d + u * (3 * (b - c) + d - a))
+    )
+
+
+def facial(t, rows):
+    return tuple(flow(t, col) for col in zip(*rows))
+
+
+def fillet(points, r, mat, m=16):
+    tube(
+        lambda t: flow(t, points),
+        lambda t: r * (0.017 + 0.983 * max(0, sin(pi * t)) ** 0.624),
+        mat,
+        m,
+    )
+
+
+# Braids taper from a flattened, asymmetric root. A fine stray hair
+# follows the exposed lip of each lock rather than tracing a cylinder.
+def lock_ribbon(curve, normal, width, mat, length=14):
+    sections = []
+    for j in range(length + 1):
+        t = j / length
+        tangent = (curve(t + 0.0001) - curve(t - 0.0001)).normalized()
+        across = tangent.cross(normal(t)).normalized()
+        sections.append((across, across.cross(tangent).normalized()))
+
+    def edge(u, v):
+        x, y = sections[round(length * u)]
+        a = tau * v
+        size = width * (0.018 + max(0, sin(pi * u)) ** 0.53) * (1 - 0.508 * u)
+        return curve(u) + size * (x * cos(a) + y * 0.328 * sin(a))
+
+    return brush.grid("Swept lock", edge, length, 6, mat)
+
+
 def patch(name, fn, n, m, mat, texture):
     obj = brush.grid(name, fn, n, m, mat)
     uv(
@@ -77,7 +119,26 @@ def patch(name, fn, n, m, mat, texture):
 
 
 def tube(fn, r, mat, n=16):
-    brush.tube("Binding", fn, r if callable(r) else lambda t: r, mat, n)
+    # Four sides suffice for the stitched threads. Keep full radial
+    # resolution on the lips, leather welts and other broad contours.
+    sides = 4 if mat == thread or mat in (wisps + flax) else 6
+    if mat in (lip, skin, rose):
+        sides = 8
+    frames = []
+    for j in range(n + 1):
+        t = j / n
+        d = (fn(t + 0.0001) - fn(t - 0.0001)).normalized()
+        x = d.orthogonal().normalized() if j == 0 else prev.rotation_difference(d) @ x
+        frames.append((x, x.cross(d)))
+        prev = d
+
+    def shape(t, v):
+        x, y = frames[round(t * n)]
+        return fn(t) + (r(t) if callable(r) else r) * (
+            x * cos(tau * v) + y * sin(tau * v)
+        )
+
+    brush.grid("Binding", shape, n, sides, mat)
 
 
 def oval(p, x, y, z, mat, n=12):
@@ -119,6 +180,8 @@ flax = [
 thread = material("Darning yarn", (0.315, 0.206, 0.126))
 ivory = material("Clouded cornea", (0.491, 0.412, 0.353))
 lip = material("Lip", (0.224, 0.101, 0.081))
+cloud = material("Cataract", (0.402, 0.352, 0.299))
+mist = material("Raised gaze", (0.102, 0.082, 0.057))
 ink = material("Mouth", (0.013, 0.005, 0.005))
 hip = pt(0, 0, 0.965)
 waist = pt(0, 0, 1.251)
@@ -263,10 +326,14 @@ for small, (trunk, neck, name, base, pivot) in enumerate(twins):
         return pivot + turn @ (x * R + y * F + z * Z)
 
     def face(u, v):
-        z, w, d, n, *_ = at(v, rows)
+        z, w, d, n, *_ = facial(v, rows)
         a = pi * (u - 0.5)
         x = w * sin(a)
-        y = d * cos(a) + n * 0.79 * exp(-((x / (0.016 * scale)) ** 2))
+        if not small:
+            x *= 1 - 0.107 * smooth((-z - 0.066) / 0.041)
+            z += 0.0128 * smooth((-z - 0.054) / 0.041) * sin(a) ** 2
+
+        y = d * cos(a) + n * 0.691 * exp(-((x / (0.016 * scale)) ** 2))
         y += (
             0.011
             * scale
@@ -281,86 +348,179 @@ for small, (trunk, neck, name, base, pivot) in enumerate(twins):
                 -((abs(x) / scale - 0.042) ** 2 / 0.00041 + (z - 0.02) ** 2 / 0.000119)
             )
         )
+        y += (
+            0.0036
+            * scale
+            * exp(
+                -(((abs(x) / scale - 0.013) / 0.008) ** 2)
+                - ((z / scale + 0.022) / 0.008) ** 2
+            )
+        )
+        y -= (
+            0.004
+            * scale
+            * exp(
+                -(((abs(x) / scale - 0.055) / 0.021) ** 2)
+                - ((z / scale + 0.061) / 0.026) ** 2
+            )
+        )
         return head(x, y, z)
 
     def portrait_uv(u, v):
-        *_, a, b, x, y = at(v, rows)
+        *_, a, b, x, y = facial(v, rows)
         angle = abs(u - 0.5) * pi
         blend = 0.732 * sin(angle) + 0.268 * (1 - cos(angle))
         return x + (a - x) * blend, y + (b - y) * blend
 
     patch(name, face, 84, 54, front, portrait_uv)
-    oval(
-        head(0, -0.023, 0),
-        0.09 * scale * R,
-        0.097 * scale * F,
-        0.099 * scale * Z,
-        skin,
-        26,
-    )
-    patch(
-        "Jaw",
-        lambda u, v: face(u, 0.859 + 0.139 * sin(pi * u)).lerp(
-            head(0.051 * scale * sin(pi * (u - 0.5)), -0.014, -0.077 * scale), v
-        )
-        - Z * 0.008 * sin(pi * v),
-        36,
-        11,
-        front,
-        lambda u, v: (
-            (480 + 15 * u, 113 + 3 * v) if small else (207 + 17 * u, 67 + 4 * v)
-        ),
-    )
-    oval(
-        head(0, 0.035 * scale, -0.076 * scale),
-        0.056 * scale * R,
-        0.049 * scale * F,
-        0.026 * scale * Z,
-        skin,
-        20,
-    )
+
+    # Wrap the cheek into the nape on its own measured plane. The front
+    # and underside share a rim, closing the chin across the head tilt.
+    def occiput(u, v):
+        z, w, d, *_ = facial(v, rows)
+        if not small:
+            w *= 1 - 0.107 * smooth((-z - 0.066) / 0.041)
+            z += 0.0128 * smooth((-z - 0.054) / 0.041) * cos(pi * u) ** 2
+        a = pi * u
+        return head(w * cos(a), -(d * 0.947 + 0.025 * scale) * sin(a), z)
+
+    patch("Cranium", occiput, 35, 34, front, lambda u, v: portrait_uv(1, v))
+
+    def underjaw(u, v):
+        p = face(u, 1)
+        target = occiput(1 - u, 1)
+        return p.lerp(target, v) - turn @ (Z * (0.0045 * sin(pi * v) * sin(pi * u)))
+
+    patch("Mandible", underjaw, 33, 9, front, lambda u, v: portrait_uv(u, 0.991))
     for side in (-1, 1):
-        p = head(0.088 * scale * side, 0.002, -0.016)
-        oval(p, R * 0.014, F * 0.017, Z * 0.024, skin)
-        ring(p + F * 0.011, R * 0.011, Z * 0.019, 0.0027, skin, 16)
-        oval(p + F * 0.016, R * 0.007, F * 0.002, Z * 0.012, shadow)
+        p = head(0.087 * scale * side, 0.001, -0.018 * scale)
+        i = turn @ (R * side)
+        j = turn @ F
+        k = turn @ Z
+        oval(p, i * 0.013 * scale, j * 0.017 * scale, k * 0.026 * scale, skin)
+        oval(
+            p + 0.01 * i * scale,
+            i * 0.004 * scale,
+            j * 0.009 * scale,
+            k * 0.016 * scale,
+            lip,
+        )
+        fillet(
+            [
+                p + scale * (i * 0.013 + j * y + k * z)
+                for y, z in [
+                    (0.006, -0.021),
+                    (-0.011, -0.01),
+                    (-0.014, 0.013),
+                    (-0.006, 0.024),
+                    (0.009, 0.023),
+                    (0.014, 0.011),
+                    (0.009, 0.002),
+                ]
+            ],
+            0.0031,
+            rose,
+            15,
+        )
+        fillet(
+            [
+                p + scale * (i * 0.015 - j * 0.003 - k * 0.013),
+                p + scale * (i * 0.015 - j * 0.005 + k * 0.006),
+                p + scale * (i * 0.015 + j * 0.007 + k * 0.011),
+            ],
+            0.0021,
+            skin,
+            11,
+        )
 
         def lid(t, h=0):
-            return face(0.5 + side * (0.064 + 0.124 * t), 5 / 18) + turn @ (
-                F * (0.001 + 0.004 * sin(pi * t))
-                + Z * (0.003 * t + h * sin(pi * t) * (0.0043 if small else 0.0057))
+            u = 0.5 + side * (0.065 + 0.133 * t)
+            arch = sin(pi * t)
+            return face(u, 5 / 18) + turn @ (
+                F * (0.0007 + 0.0034 * arch - 0.0018 * h * h * arch)
+                + Z
+                * (0.0016 * t + arch * ((0.00623 if small else 0.0047) * h - 0.0014))
             )
 
         brush.grid(
-            "Rolled eyes" if small else "Closed eyelids",
+            "Ivory under lid" if small else "Close of sleep",
             lambda u, v: lid(u, 2 * v - 1),
-            19,
-            5,
-            ivory if small else skin,
+            24,
+            7,
+            cloud if small else skin,
+        )
+        if small:
+            # The cataract drifts under the raised upper lid.
+            def crescent(u, v):
+                t = 0.51 + 0.222 * (u - 0.5)
+                q = 0.146 + 0.734 * v * sin(pi * u) ** 0.45
+                return lid(t, q) + j * 0.00044
+
+            brush.grid("Pearled glance", crescent, 10, 5, mist)
+        upper = 1 if small else -0.28
+        tube(
+            lambda t: lid(t, upper) + j * 0.00031,
+            lambda t: 0.00009 + 0.00081 * sin(pi * t),
+            ink,
+            21,
         )
         tube(
-            lambda t: lid(t, 1 if small else -0.39),
-            lambda t: 0.00029 + 0.00098 * sin(pi * t),
-            shadow,
-            18,
+            lambda t: lid(t, -1),
+            lambda t: 0.00015 + 0.00081 * sin(pi * t),
+            lip if small else skin,
+            19,
         )
-        tube(lambda t: lid(t, -1), lambda t: 0.0003 + 0.00089 * sin(pi * t), rose, 18)
-        for k in range(12):
-            spread = rng.uniform(-0.0032, 0.0032)
+        tube(
+            lambda t: lid(t, 1) + Z * 0.0008,
+            lambda t: 0.00017 + 0.00134 * sin(pi * t),
+            skin,
+            19,
+        )
+        for step in range(10):
+            t = 0.17 + 0.079 * step
+            q = lid(t, upper)
+            fillet(
+                [
+                    q,
+                    q + 0.0011 * j + 0.0006 * i,
+                    q + 0.0022 * j + 0.0017 * i + 0.0015 * k * (1 if small else -1),
+                ],
+                0.00033,
+                shadow,
+                6,
+            )
+        for step in range(2):
+            tube(
+                lambda t: face(
+                    0.5 + side * (0.082 + 0.122 * t), (5.63 + 0.288 * step) / 18
+                )
+                + j * 0.00022,
+                lambda t: 0.00013 + 0.00039 * sin(pi * t),
+                lip if step == 0 else skin,
+                13,
+            )
+        for layer in range(12):
+            spread = rng.uniform(-0.0023, 0.0023)
 
             def brow(t):
-                return face(0.5 + side * (0.057 + 0.183 * t), 3.18 / 18) + turn @ (
-                    F * 0.002 + Z * (0.006 * sin(pi * t) - 0.005 * t * t + spread)
+                return face(0.5 + side * (0.067 + 0.171 * t), 3.38 / 18) + turn @ (
+                    F * (0.0007 + 0.0011 * sin(pi * t))
+                    + Z * (0.005 * sin(pi * t) - 0.007 * t * t + spread)
                 )
 
             tube(
                 brow,
-                lambda t: 0.00022 + 0.00096 * sin(pi * t) ** 0.5,
+                lambda t: 0.00004 + 0.00053 * sin(pi * t) ** 0.57,
                 rng.choice(color[:2]),
-                11,
+                12,
             )
-        p = face(0.5 + 0.05 * side, 9 / 18)
-        oval(p, R * 0.005, F * 0.0024, Z * 0.003, shadow)
+        q = face(0.5 + 0.051 * side, 9 / 18)
+        oval(q, i * 0.0045, j * 0.0019, k * 0.0028, shadow)
+        fillet(
+            [q - 0.004 * i, q + 0.0029 * j + 0.0036 * k, q + 0.006 * i - 0.0019 * j],
+            0.00136,
+            skin,
+        )
     if small:
         # The smaller sister moves her jaw and lower lip independently.
         def mouth(t, h):
@@ -384,83 +544,122 @@ for small, (trunk, neck, name, base, pivot) in enumerate(twins):
         )
         brush.bone = name
 
-    # Rolled crown and two gathered chignons. Individual strands converge
-    # at the nape and release at different heights over the ear.
+    # A low centre part swept outward into a loose knot. The fall over
+    # the temple crosses the hairline at different heights on each side.
     def cap(u, v):
         a = tau * u
-        b = (1.764 - 0.841 * cos(a) + 0.029 * sin(8 * a)) * v
+        b = (1.736 - 0.824 * cos(a) + 0.057 * cos(5 * a) - 0.054 * sin(7 * a)) * v
+        d = 0.126 + 0.012 * (1 - cos(a)) - 0.006 * v**3
         return head(
-            0.111 * scale * sin(a) * sin(b),
-            scale * ((0.132 - 0.022 * v**6) * cos(a) * sin(b) - 0.019),
-            scale * (0.135 * cos(b) + 0.007),
+            0.105 * scale * sin(a) * sin(b),
+            scale * (d * cos(a) * sin(b) - 0.013),
+            scale * (0.124 * cos(b) + 0.006),
         )
 
     patch(
-        "Rolled crown",
+        "Soft crown",
         cap,
-        52,
-        27,
+        59,
+        33,
         rear,
         lambda u, v: (
-            (220 + 27 * sin(u * tau), 43 + 28 * v)
+            (221 + 15 * sin(u * tau), 51 + 13 * v)
             if small
-            else (441 + 28 * sin(u * tau), 22 + 39 * v)
+            else (441 + 19 * sin(u * tau), 22 + 21 * v)
         ),
     )
-    for j in range(58):
-        a = (-1) ** j
-        q = 0.014 + 0.361 * j / 58
 
-        def sweep(t):
-            u = a * (q + 0.159 * t + 0.009 * cos(11 * t + j))
-            v = 0.092 + 0.79 * t + 0.066 * sin(8 * t + j)
-            return cap(u, v) + turn @ (
-                R * (0.007 * sin(t * 11 + j))
-                + F * 0.003 * sin(9 * t + j)
-                + Z * (0.008 * cos(6 * t + j) + 0.005)
+    def normal(u, v):
+        return (cap(u, v) - pivot).normalized()
+
+    for j in range(58):
+        s = (-1) ** j
+        f = (j // 2) / 28
+
+        def course(t):
+            return s * (
+                0.0003
+                + 0.469 * t
+                + 0.009 * f
+                + 0.012 * sin(11 * t + f * 8) * sin(pi * t)
+            ), 0.937 - 0.814 * f + 0.367 * f * t - 0.209 * t + 0.248 * t * t + 0.047 * sin(
+                7 * t + f * 12
             )
 
-        tube(sweep, lambda t: 0.00058 + 0.0041 * (1 - t**3), color[j % 4], 16)
+        def sweep(t):
+            u, v = course(t)
+            return cap(u, v) + normal(u, v) * scale * (
+                -0.006 + 0.011 * sin(pi * t) + 0.003 * sin(8 * t + 2 * j)
+            )
+
+        lock_ribbon(
+            sweep, lambda t: normal(*course(t)), 0.0124 * scale, color[j % 4], 18
+        )
+        tube(
+            lambda t: sweep(t) + normal(*course(t)) * 0.0037,
+            lambda t: 0.00004 + 0.00076 * sin(pi * t),
+            color[(j + 1) % 4],
+            18,
+        )
     for s in (-1, 1):
         for j in range(11):
 
             def fly(t):
-                u = s * (0.021 + j * 0.009 + 0.196 * t)
-                return cap(u, 0.961 + 0.043 * cos(5 * t + j)) + turn @ (
-                    F * 0.006 * cos(9 * t + j) + Z * 0.005 * sin(11 * t + j)
-                )
+                u = s * (0.006 + 0.019 * j + 0.192 * t)
+                return cap(
+                    u, 0.91 + 0.085 * sin(5 * t + j) + 0.082 * sin(t * pi)
+                ) + turn @ (F * 0.004 * cos(9 * t + j) + Z * 0.004 * sin(11 * t + j))
 
-            tube(fly, lambda t: 0.0003 + 0.0021 * sin(pi * t), color[j % 4], 15)
-    bun = head(0, -0.153 * scale, -0.018 * scale)
-    oval(bun, R * 0.072 * scale, F * 0.063 * scale, Z * 0.068 * scale, color[1], 18)
+            tube(fly, lambda t: 0.00002 + 0.00121 * sin(pi * t), color[j % 4], 16)
+    bun = head(0.004, -0.153 * scale, -0.046 * scale)
+    oval(
+        bun,
+        (turn @ R) * 0.064 * scale,
+        (turn @ F) * 0.051 * scale,
+        (turn @ Z) * 0.057 * scale,
+        color[1],
+        22,
+    )
     for j in range(21):
         a = tau * j / 21
+        width = rng.uniform(0.006, 0.016)
+        hue = rng.choice(color)
 
         def braid(t):
-            r = 0.052 + 0.018 * cos(3 * tau * t + a)
+            r = 0.065 + 0.005 * cos(3 * tau * t + a)
+            b = a + 1.62 * t
             return bun + scale * (
-                R * cos(a) * r * sin(pi * t)
-                + Z * sin(a) * r * sin(pi * t)
-                + F * 0.066 * cos(pi * t)
-                + 0.009 * R * sin(t * 11 + a)
+                turn
+                @ (
+                    R * cos(b) * r * sin(pi * t)
+                    + Z * sin(b) * r * sin(pi * t)
+                    + F * 0.057 * cos(pi * t)
+                    + 0.003 * R * sin(t * 11 + a)
+                )
             )
 
-        tube(braid, rng.uniform(0.005, 0.012), rng.choice(color), 15)
+        lock_ribbon(braid, lambda t: (braid(t) - bun).normalized(), width, hue, 16)
     for j in range(9):
+        a = tau * j / 9
 
-        def knot(t):
-            a = tau * t
-            r = 0.014 + 0.006 * j
+        def twist(t):
+            b = a + 2.88 * t
             return (
                 bun
-                + R * (r * cos(a))
-                + Z * (r * sin(a))
-                + F * (-0.066 * scale + 0.002 * j + 0.006 * sin(4 * a + j))
+                + (
+                    turn
+                    @ (
+                        R * cos(b) * 0.056 * t
+                        + Z * sin(b) * 0.056 * t
+                        - F * (0.059 - 0.018 * t * t)
+                    )
+                )
+                * scale
             )
 
-        tube(knot, 0.005, color[j % 4], 24)
+        tube(twist, lambda t: 0.00008 + 0.0027 * sin(pi * t), color[j % 4], 18)
     for j in range(83):
-        part = rng.uniform(0.114, 0.245) if j % 4 < 2 else rng.uniform(0.017, 0.288)
+        part = rng.uniform(0.136, 0.24) if j % 4 < 2 else rng.uniform(0.017, 0.288)
         s = (-1) ** (j // 2)
         phase = rng.uniform(0, tau)
         drop = rng.uniform(0.082, 0.206)
@@ -471,133 +670,168 @@ for small, (trunk, neck, name, base, pivot) in enumerate(twins):
             p = cap(s * u, v)
             if j % 4 < 2:
                 p = (
-                    cap(s * (part + 0.053 * sin(6 * t + phase)), 0.537 + 0.419 * t)
+                    cap(s * (part + 0.029 * sin(5 * t + phase)), 0.656 + 0.357 * t)
                     - Z * drop * t * t
-                    + R * s * 0.022 * t
+                    + R * s * 0.013 * t
                 )
-            return (
-                p
-                + R * 0.009 * sin(t * 11 + phase)
-                + F * 0.007 * cos(16 * t + phase)
-                + Z * 0.01 * sin(15 * t + phase)
+            return p + sin(pi * t) * (
+                R * 0.013 * sin(t * 10 + phase)
+                + F * 0.012 * cos(t * 13 + phase)
+                + Z * 0.011 * sin(8 * t + phase)
             )
 
-        tube(lock, lambda t: 0.00039 + 0.0033 * (1 - t**2), rng.choice(color), 17)
+        hue = rng.choice(color)
+        if j % 4 == 0:
+            lock_ribbon(lock, lambda t: (lock(t) - pivot).normalized(), 0.006, hue, 17)
+        tube(lock, lambda t: 0.000059 + 0.0012 * (1 - t**2), hue, 17)
+    # Short overlapping locks at the base of the skull and on the
+    # hairline. Let the lowest hairs turn back behind the ear.
+    for s in (-1, 1):
+        for j in range(23):
+            part = 0.123 + 0.012 * j
 
+            def strand(t):
+                u = s * (part + 0.19 * t - 0.021 * sin(4 * t + j))
+                v = 0.738 + 0.303 * sin(2.12 * t) + 0.049 * sin(11 * t + j)
+                d = normal(u, v)
+                return (
+                    cap(u, v)
+                    + d * 0.011 * sin(t * pi)
+                    + Z * (0.007 * sin(t * 11 + j) - 0.018 * t)
+                )
+
+            lock_ribbon(
+                strand,
+                lambda t: (strand(t) - pivot).normalized(),
+                0.0098,
+                color[j % 4],
+                12,
+            )
+        for j in range(8):
+
+            def parting(t):
+                u = s * (0.002 + 0.115 * t)
+                v = 0.937 - 0.06 * j + 0.084 * sin(t * pi)
+                return cap(u, v) + normal(u, v) * (0.0032 * sin(t * pi))
+
+            tube(
+                parting,
+                lambda t: 0.00003 + 0.00176 * sin(pi * t),
+                color[(j + 1) % 4],
+                11,
+            )
+    for j in range(13):
+        a = tau * j / 13
+
+        def braid_end(t):
+            w = a + 2.079 * t
+            radius = 0.013 + 0.046 * t
+            return (
+                bun
+                + scale
+                * (
+                    turn
+                    @ (
+                        R * radius * cos(w)
+                        + Z * radius * sin(w)
+                        - F * (0.054 - 0.021 * t)
+                    )
+                )
+                + 0.004 * R * cos(11 * t + a)
+            )
+
+        tube(braid_end, lambda t: 0.0001 + 0.0047 * sin(pi * t), color[(j + 1) % 4], 14)
+transition = {}
 # The cloth winds around each twin before the two bodices share a sash.
 # The exposed shoulder blades meet a seam on the reverse.
 for small, (trunk, neck, name, base, pivot) in enumerate(twins):
-    brush.bone = neck
+    brush.bone = trunk
     scale = 0.811 if small else 1
     axis = (pivot - base).normalized()
-    shape = arc(
-        base - 0.035 * axis,
-        pivot - 0.016 * axis,
-        lambda t, v: scale
-        * (
-            0.082
-            - 0.022 * sin(t * pi)
-            + 0.003 * sin(tau * v * 5 + t)
-            + 0.029 * (1 - t) ** 3
-        ),
-    )
-    patch(
-        "Nape",
-        shape,
-        26,
-        37,
-        front,
-        lambda t, v: (
-            (453 + 24 * t + 7 * cos(v * tau), 152 - 37 * t)
-            if small
-            else (266 - 44 * t + 11 * cos(tau * v), 132 - 51 * t)
-        ),
-    )
-    for j in range(3):
-        tube(
-            lambda t: shape(t, 0.084 + 0.31 * j + 0.021 * sin(5 * t)),
-            lambda t: 0.0017 * sin(t * pi),
-            skin,
-            21,
-        )
-    brush.bone = trunk
     outer = Q(toward, -0.337 if small else 0.409) @ right
     up = outer.cross(Y).normalized()
+    frame = up.rotation_difference(axis)
+    # One continuous skin from shoulder blade to ear, including the
+    # sloping trapezius behind each neck. A wide transition to the neck
+    # transform prevents the old rigid neckline from opening on a bow.
+    stations = [
+        (-0.206, 0.062, 0.061, 0),
+        (-0.137, 0.133, 0.083, 0),
+        (-0.093, 0.202, 0.109, 0),
+        (-0.058, 0.213, 0.126, 0),
+        (-0.026, 0.178, 0.114, 0.105),
+        (-0.009, 0.136, 0.099, 0.246),
+        (0.008, 0.111, 0.084, 0.451),
+        (0.038, 0.091, 0.078, 0.689),
+        (0.082, 0.072, 0.067, 0.91),
+        (0.141, 0.068, 0.063, 1),
+        (0.196, 0.072, 0.064, 1),
+        (0.251, 0.047, 0.045, 1),
+        (0.298, 0.001, 0.001, 1),
+    ]
 
-    def chest(u, v):
-        a = tau * u
-        r, d = at(
-            v,
-            [
-                (0.116, 0.087),
-                (0.139, 0.099),
-                (0.189, 0.125),
-                (0.235, 0.131),
-                (0.206, 0.119),
-                (0.119, 0.081),
-                (0.051, 0.048),
-            ],
+    def mantle(u, v):
+        t = tau * u
+        y = sin(t)
+        x = cos(t)
+        h, r, d, tilt = facial(v, stations)
+        orientation = Q().slerp(frame, max(0, min(1, tilt)))
+        center = base + scale * (up * min(0, h) + axis * max(0, h))
+        z = 0.011 * exp(-(((abs(x) - 0.56) / 0.276) ** 2) - ((v - 0.34) / 0.123) ** 2)
+        d += z + 0.009 * exp(-(((v - 0.384 - 0.032 * cos(t * 5)) / 0.039) ** 2)) * max(
+            0, y
         )
-        return (
-            base
-            + up * ((v - 0.728) * 0.254 * scale)
-            + scale * (outer * r * cos(a) + toward * d * sin(a))
-        )
+        taper = 1 + 0.034 * sin(6 * t + v * 2) * exp(-(((v - 0.673) / 0.212) ** 2))
+        return center + orientation @ (outer * r * x + toward * d * y) * scale * taper
 
-    oval(
-        base - up * 0.051 * scale,
-        outer * 0.21 * scale,
-        toward * 0.126 * scale,
-        up * 0.107 * scale,
-        skin,
-        28,
-    )
-    patch(
-        "Collarbone",
-        chest,
-        71,
-        35,
-        rear,
+    yoke = patch(
+        "Clavicle and throat",
+        mantle,
+        66,
+        39,
+        front,
         lambda u, v: (
-            (268 + 22 * cos(u * tau), 133 - 33 * v)
+            (459 + 8 * cos(u * tau) + 8 * v, 145 - 27 * v)
             if small
-            else (395 + 32 * cos(u * tau), 130 - 39 * v)
+            else (255 + 8 * cos(u * tau) - 32 * v, 129 - 57 * v)
         ),
     )
-    oval(base - up * 0.014, 0.079 * outer, 0.083 * toward, 0.079 * up, skin)
-    # Close the neck return at the trapezius, where the articulated
-    # nape meets the exposed upper back.
-    oval(
-        base,
-        outer * 0.126 * scale,
-        toward * 0.106 * scale,
-        up * 0.078 * scale,
-        skin,
-        24,
-    )
+    for vert in yoke.data.vertices:
+        v = (vert.index // 67) / 39
+        transition[tuple(vert.co)] = (trunk, neck, smooth((v - 0.328) / 0.439))
     for side in (-1, 1):
-
-        def blade(t):
-            return (
-                chest(0.75 + side * (0.053 + 0.052 * t), 0.356 + 0.262 * t)
-                - toward * 0.003
-            )
-
-        tube(blade, lambda t: 0.001 + 0.007 * sin(pi * t), skin, 16)
         tube(
-            lambda t: chest(0.25 + side * (0.025 + 0.13 * t), 0.373 + 0.127 * t),
-            lambda t: 0.002 + 0.003 * sin(pi * t),
+            lambda t: mantle(
+                0.25 + side * (0.023 + 0.116 * t), 0.349 + 0.051 * sin(pi * t)
+            ),
+            lambda t: 0.00006 + 0.00260 * sin(pi * t),
             skin,
             16,
         )
-    for j in range(7):
-        v = 0.35 + 0.062 * j
+    for j in range(4):
         tube(
-            lambda t: chest(0.75 + 0.014 * (t - 0.5), v) + Y * 0.003 * sin(pi * t),
-            0.00195,
+            lambda t: mantle(0.75 + 0.008 * (t - 0.5), 0.255 + 0.029 * j) + Y * 0.0012,
+            0.00114,
             thread,
             6,
         )
+
+    def collar(u, v):
+        a = tau * u
+        q = 0.267 + 0.086 * v + 0.029 * sin(4 * a + v)
+        return mantle(u, q) + scale * (outer * cos(a) + toward * sin(a)) * (
+            0.009 + 0.006 * sin(pi * v)
+        )
+
+    patch(
+        "Linen fold",
+        collar,
+        58,
+        10,
+        front,
+        lambda u, v: (294 + 13 * cos(u * tau), 170 + 18 * v),
+    )
+    tube(lambda t: collar(t, 0.877), 0.0024, reed[4], 52)
 
     def corset(u, v):
         a = tau * u
@@ -637,6 +871,38 @@ for small, (trunk, neck, name, base, pivot) in enumerate(twins):
             else (304 + 31 * cos(u * tau), 212 - 54 * v)
         ),
     )
+
+    # A fuller belt joins the wrapped torsos over the rear opening.
+    def crosswrap(u, v):
+        a = tau * u
+        p = corset(u, 0.11 + 0.45 * v + 0.026 * sin(a))
+        return p + pt(0.013 * cos(a), 0.021 * sin(a), 0.006 * sin(7 * a + v * 9))
+
+    patch(
+        "Winding sash",
+        crosswrap,
+        54,
+        9,
+        rear,
+        lambda u, v: (304 + 22 * cos(u * tau), 181 + 32 * v),
+    )
+    for side in (0.085, 0.903):
+        tube(lambda t: crosswrap(t, side), 0.00291, reed[2], 37)
+
+    # Fold the bodice back over its top edge and line the inside.
+    def lining(u, v):
+        p = corset(u, 1)
+        return p.lerp(base - up * 0.069, v) + up * 0.008 * sin(pi * v)
+
+    patch(
+        "Bodice turnback",
+        lining,
+        66,
+        10,
+        front,
+        lambda u, v: (309 + 14 * sin(u * tau), 184 + 8 * v),
+    )
+    tube(lambda t: corset(t, 1), 0.0039, reed[3], 55)
     for j in range(3):
 
         def lap(t, v):
@@ -660,36 +926,78 @@ for small, (trunk, neck, name, base, pivot) in enumerate(twins):
         p = base + outer * scale * 0.203 * side
         oval(p - up * 0.041, outer * 0.075, toward * 0.079, up * 0.08, reed[3], 16)
 
+        # Seat the strap on a gathered sleeve cap. Both ends disappear
+        # into the wrapped bodice so there is no straight cut above the back.
         def shoulder_seam(u, v):
-            a = pi * u
-            return (
-                p
-                + up * 0.097 * sin(a)
-                + toward * 0.1 * cos(a)
-                + outer * (0.093 * (v - 0.59) + 0.007 * cos(v * 8 + u * 9))
-                - Z * 0.054
+            a = -0.63 + (pi + 1.306) * u
+            w = sin(pi * u)
+            r = (
+                0.069
+                + 0.024 * w
+                + 0.006 * sin(v * 15 + 2 * u)
+                + 0.004 * sin(24 * u + 2 * v)
+            )
+            return p + scale * (
+                up * r * sin(a)
+                + toward * r * 1.092 * cos(a)
+                + outer
+                * side
+                * (
+                    (0.079 + 0.039 * w) * (v - 0.59)
+                    - 0.078 * (1 - w) ** 2
+                    + 0.004 * cos(11 * u + 3 * v)
+                )
+                - Z * 0.034
             )
 
         patch(
-            "Shoulder join",
+            "Capped linen",
             shoulder_seam,
-            29,
-            12,
+            32,
+            17,
             front,
             lambda u, v: (
-                (324 + 13 * v, 69 + 65 * u)
+                (319 + 17 * v, 69 + 64 * u)
                 if not small
-                else (418 + 11 * v, 132 + 34 * u)
+                else (411 + 16 * v, 134 + 38 * u)
             ),
         )
-        tube(lambda t: shoulder_seam(t, 0.065), 0.0037, reed[3], 27)
-        for j in range(7):
+        for v in (0.035, 0.948):
+            tube(lambda t: shoulder_seam(t, v), 0.0031, reed[3], 29)
+
+        def band(t, v):
+            return shoulder_seam(t, 0.217 + 0.252 * v) + (
+                0.005 + 0.0022 * sin(pi * v)
+            ) * (up * sin(pi * t) + toward * cos(pi * t))
+
+        patch(
+            "Ravelled binding",
+            band,
+            23,
+            6,
+            rear,
+            lambda u, v: (309 + 9 * v, 196 + 26 * u),
+        )
+        for j in range(9):
             tube(
-                lambda t: shoulder_seam(0.11 + j * 0.12, 0.049 + 0.137 * t)
-                + Z * 0.001 * sin(pi * t),
-                0.0018,
+                lambda t: band(0.153 + j * 0.083 + t * 0.012, 0.077 + 0.861 * t)
+                + up * 0.0012,
+                0.00127,
                 thread,
                 5,
+            )
+        for j in range(9):
+            anchor = shoulder_seam(0.143 + 0.083 * j, 0.98)
+            d = side * outer
+            fillet(
+                [
+                    anchor,
+                    anchor + d * 0.019 - Z * 0.022,
+                    anchor + d * 0.027 - Z * (0.024 + 0.034 * (1 + sin(j * 4))),
+                ],
+                0.00164,
+                thread,
+                9,
             )
         length = 0.133 if small else (0.399 if side == -1 else 0.156)
 
@@ -704,7 +1012,7 @@ for small, (trunk, neck, name, base, pivot) in enumerate(twins):
             return p + pt(
                 r * cos(a) + side * 0.014 * v,
                 r * sin(a),
-                0.021
+                0.011
                 - v
                 * (
                     length
@@ -712,7 +1020,7 @@ for small, (trunk, neck, name, base, pivot) in enumerate(twins):
                     + 0.026 * cos(6 * a)
                     + 0.011 * cos(23 * a)
                 )
-                + 0.025 * cos(a),
+                + 0.015 * cos(a),
             )
 
         patch(
@@ -797,7 +1105,7 @@ oval(elbow, 0.039 * right, 0.036 * toward, 0.036 * Z, skin)
 shape = arc(
     elbow,
     wrist,
-    lambda t, v: 0.035 + 0.008 * sin(6 * t) - 0.009 * t + 0.0016 * sin(tau * v * 4),
+    lambda t, v: 0.035 + 0.006 * sin(6 * t) - 0.005 * t + 0.0016 * sin(tau * v * 4),
 )
 patch(
     "Long forearm",
@@ -815,7 +1123,7 @@ for j in range(4):
         19,
     )
 brush.bone = "Writing hand"
-oval(wrist, 0.032 * right, 0.031 * toward, 0.037 * Z, skin)
+oval(wrist, 0.029 * right, 0.028 * toward, 0.033 * Z, skin)
 shape = arc(wrist, hand, lambda t, v: 0.03 + 0.017 * t + 0.003 * sin(11 * t))
 patch(
     "Back of hand",
@@ -1070,43 +1378,81 @@ for s, (a, k, h, ankle) in legs.items():
     brush.bone = ankle
     sole = h - Z * h.z
 
-    def shoe(t, v):
-        a = t * tau
-        z, width, length, shift = at(
+    # Welt and sole follow a boot last with a rounded toe, a lifted
+    # instep and a narrow heel. Angle each foot away from its neighbour.
+    yaw = Q(Z, 0.157 * int(s))
+
+    def last(t, v):
+        z, width, length, shift = facial(
             v,
             [
-                (0, 0.066, 0.131, 0.052),
-                (0.025, 0.074, 0.146, 0.055),
-                (0.065, 0.072, 0.142, 0.051),
-                (0.089, 0.071, 0.107, 0.028),
-                (0.119, 0.066, 0.071, 0),
-                (0.175, 0.072, 0.071, 0),
+                (0, 0.066, 0.134, 0.048),
+                (0.019, 0.072, 0.142, 0.055),
+                (0.028, 0.074, 0.145, 0.055),
+                (0.054, 0.074, 0.146, 0.056),
+                (0.073, 0.073, 0.137, 0.052),
+                (0.087, 0.068, 0.108, 0.038),
+                (0.119, 0.066, 0.078, 0.013),
+                (0.149, 0.063, 0.072, 0.004),
+                (0.173, 0.068, 0.072, 0.001),
             ],
         )
-        return sole + pt(width * cos(a), shift + length * sin(a), z)
+        a = t * tau
+        return sole + yaw @ pt(
+            width * cos(a) * (0.946 + 0.113 * sin(a)),
+            shift + length * sin(a),
+            z + 0.0026 * sin(7 * a) * sin(pi * v),
+        )
 
     patch(
-        "Leather boot",
-        shoe,
-        46,
+        "Boot upper",
+        last,
+        49,
         25,
         front,
         lambda u, v: (265 + 13 * sin(tau * u) + 2 * v, 636 - 36 * v),
     )
-    oval(sole + pt(0, 0.052, 0.012), right * 0.066, toward * 0.132, Z * 0.012, ash, 18)
-    for v in (0.15, 0.21, 0.72, 0.91):
-        tube(lambda t: shoe(t, v), 0.006, oak if v > 0.31 else ash, 40)
-    for j in range(3):
-        p = h + pt(0, 0.063 - 0.015 * j, -0.034 + j * 0.021)
-        tube(
-            lambda t: p
-            + pt(0.053 * (2 * t - 1), 0.037 * sin(pi * t), 0.01 * sin(pi * t)),
-            0.006,
-            reed[2],
-            14,
-        )
+    brush.grid(
+        "Cobbler's sole",
+        lambda u, v: last(u, 0).lerp(sole + toward * 0.042, v),
+        44,
+        3,
+        ash,
+    )
+    for v in (0.081, 0.167, 0.219, 0.781, 0.968):
+        tube(lambda t: last(t, v), 0.0039, oak if v > 0.15 else ash, 37)
+    for j in range(24):
+        tube(lambda t: last((j + 0.613 * t) / 24, 0.19), 0.00165, straw, 4)
+    for j in range(4):
+        for k in (-1, 1):
 
+            def lace(t):
+                return (
+                    last(0.25 + k * 0.089 * (1 - 2 * t), 0.521 + 0.086 * (j + t))
+                    + 0.004 * Z
+                    + 0.003 * toward
+                )
+
+            bead(lace(0), 0.006, iron)
+            tube(lace, 0.0032, reed[3], 13)
+    for side in (-1, 1):
+        tube(lambda t: last(0.25 + side * 0.115, 0.48 + 0.398 * t), 0.0037, oak, 15)
+        tube(
+            lambda t: last(0.25 + side * 0.149 * t, 0.317 + 0.104 * t),
+            0.0027,
+            straw,
+            13,
+        )
 finish(body, rig, None)
+for _, neck, *_ in twins:
+    body.vertex_groups.new(name=neck)
+for vert in body.data.vertices:
+    seam = transition.get(tuple(vert.co))
+    if seam:
+        trunk, neck, mix = seam
+        body.vertex_groups[trunk].add([vert.index], 1 - mix, "REPLACE")
+        body.vertex_groups[neck].add([vert.index], mix, "REPLACE")
+
 # Anchor the cloth at the belt. Only the free hem bunches up around the knees.
 fixed = body.vertex_groups["Body"]
 cloth = {

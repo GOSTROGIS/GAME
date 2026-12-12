@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['bel_surn', {
+    house: 'ninth_hour',
+    alt: 'Lit candles grow from the red scalp of a chandler. Her face runs down one side in yellow folds. A blue flame burns above the ruined doorway.',
+  }],
+  ['dripping_marten', {
+    house: 'ninth_hour',
+    alt: 'A russet marten raises one paw by a sickbed. Honey-coloured wax coats its flanks and a blue flame bends from its tail.',
+  }],
   ['vathriel', {
     house: 'ninth_hour',
     alt: 'A horned face inside the open jaw of a six-legged bishop. His left hand clasps the stolen discharge book.',

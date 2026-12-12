@@ -1,5 +1,5 @@
 {
-  "revision": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
+  "revision": "50f43c8b80501b7f04507e69d12298a929a36a5e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4777,13 +4777,13 @@
     },
     "cast/hesta_moor": {
       "model": "work/actor-drafts/cast/hesta_moor/hesta-moor.glb",
-      "bytes": 13165596,
-      "sha256": "0bd003de7927557c7afc3f749263b1c0db50b1c4aec7039d6f8efa8036a7d60e",
+      "bytes": 13500912,
+      "sha256": "8455f51e392ed441c7b608573fc53f75ca8fdaea9a84285c2ccc36461356c802",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "fed7bc6b6d407b613a96cb42f7a0b4d812235c36",
-        "timestamp": 1797087424
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
       }
     },
     "cast/bodil_knell": {
@@ -6731,6 +6731,94 @@
       "studio": {
         "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
         "timestamp": 1797116955
+      }
+    },
+    "cast/romi_hay": {
+      "model": "work/actor-drafts/cast/romi_hay/romi-hay.glb",
+      "bytes": 8031740,
+      "sha256": "a24f527c0886bb45ca53e03e15d41f10c0d6336051537ca31a142dcff71b2b2d",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
+      }
+    },
+    "cast/galen_sedge": {
+      "model": "work/actor-drafts/cast/galen_sedge/galen-sedge.glb",
+      "bytes": 9890608,
+      "sha256": "8271dfdaa5a65589a6046afe236e6199af4603ad1564ee4617f89fc4e9b1284f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
+      }
+    },
+    "cast/yetta_crowl": {
+      "model": "work/actor-drafts/cast/yetta_crowl/yetta-crowl.glb",
+      "bytes": 20561984,
+      "sha256": "4f9a9c883ba69e39cfa26388911085d76d0684b1286956072091af8a6d4fde86",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
+      }
+    },
+    "cast/soren_rooke": {
+      "model": "work/actor-drafts/cast/soren_rooke/soren-rooke.glb",
+      "bytes": 9338132,
+      "sha256": "a23d1d9ca0d498f48f1b7ec22ca70f3a2fbcd5205379dc220580d177f4e7ee49",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
+      }
+    },
+    "bestiary/cartshade_harrier": {
+      "model": "work/actor-drafts/bestiary/cartshade_harrier/cartshade-harrier.glb",
+      "bytes": 8185912,
+      "sha256": "7a6892c10470aecff35fa342c7c58f0648c1e01ba374924f733f4692629879b5",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
+      }
+    },
+    "bestiary/saddleburr_clinger": {
+      "model": "work/actor-drafts/bestiary/saddleburr_clinger/saddleburr-clinger.glb",
+      "bytes": 6621764,
+      "sha256": "95599b54445b06d91952e625470370e973cf41145d84e127319bec2d09230826",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
+      }
+    },
+    "bestiary/gravel_fan_moth": {
+      "model": "work/actor-drafts/bestiary/gravel_fan_moth/gravel-fan-moth.glb",
+      "bytes": 6999812,
+      "sha256": "be3cf8ddd27cf4ef973a6316e5cd17a662efdb5a33661f9963498cf2d9b3d244",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
+      }
+    },
+    "bestiary/wayside_shoveller": {
+      "model": "work/actor-drafts/bestiary/wayside_shoveller/wayside-shoveller.glb",
+      "bytes": 8231688,
+      "sha256": "179fdc4e56ca7d16213a63874a7425dcb73f6cb2c5805492b5c777d60641d878",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
+        "timestamp": 1797117768
       }
     }
   }

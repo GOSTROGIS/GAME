@@ -1270,5 +1270,53 @@
     "panel": 4,
     "sha256": "c222e41c485c6d6bd60bbac95a20a1f33f6eb976d8d31f7437b9b6525374dc2c",
     "sourceSha256": "59749c80303c34ddaffdb83825a803da52e3214da93865caf4e862c66c54b7c5"
+  },
+  "romi_hay": {
+    "folio": 49,
+    "panel": 1,
+    "sha256": "c7600ed7759145838090f8686514179ebf4a1f7ba747a0f81813104021850259",
+    "sourceSha256": "fdc163fbc27ca810c1cf38dd12543dfa105acd92cb6d1fdf61276884a8afdf41"
+  },
+  "galen_sedge": {
+    "folio": 49,
+    "panel": 2,
+    "sha256": "c2a7e72cb5fed609e14aefd21aa3bd1a52b6f477deb228135b2a56238f01d0ce",
+    "sourceSha256": "fdc163fbc27ca810c1cf38dd12543dfa105acd92cb6d1fdf61276884a8afdf41"
+  },
+  "yetta_crowl": {
+    "folio": 50,
+    "panel": 1,
+    "sha256": "f4044ea39e2a19a0c801e29c9f8f2f025d66719b4e34df82292839bd766299a4",
+    "sourceSha256": "923f325f326f818e8ec262fc7431f85dcea844b022a9341332e3b80fd93162c0"
+  },
+  "soren_rooke": {
+    "folio": 50,
+    "panel": 2,
+    "sha256": "27ac979106c3c499665810fc5699ba0345cec1480a84288e9ee1e86362c2920f",
+    "sourceSha256": "923f325f326f818e8ec262fc7431f85dcea844b022a9341332e3b80fd93162c0"
+  },
+  "cartshade_harrier": {
+    "folio": 49,
+    "panel": 3,
+    "sha256": "f4e513b78982e161eab2a8d21cc6a2039b031ce3060cb87d49a3e6c73c243aa4",
+    "sourceSha256": "fdc163fbc27ca810c1cf38dd12543dfa105acd92cb6d1fdf61276884a8afdf41"
+  },
+  "saddleburr_clinger": {
+    "folio": 49,
+    "panel": 4,
+    "sha256": "04ce8eed8ddad6a6c81063a02efebbaefe5d1abf348e491ac0c4b2263b4a8555",
+    "sourceSha256": "fdc163fbc27ca810c1cf38dd12543dfa105acd92cb6d1fdf61276884a8afdf41"
+  },
+  "gravel_fan_moth": {
+    "folio": 50,
+    "panel": 3,
+    "sha256": "4f8290c548e423181d1d5763de09aed9316dde99b0f8ef36891a21e4d32e27ed",
+    "sourceSha256": "923f325f326f818e8ec262fc7431f85dcea844b022a9341332e3b80fd93162c0"
+  },
+  "wayside_shoveller": {
+    "folio": 50,
+    "panel": 4,
+    "sha256": "6aaabf8230dee9db02dcdca3dbec8ba43d56741edfe282debd40c1701d34b9df",
+    "sourceSha256": "923f325f326f818e8ec262fc7431f85dcea844b022a9341332e3b80fd93162c0"
   }
 }
