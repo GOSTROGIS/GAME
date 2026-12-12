@@ -46,6 +46,10 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "iris_jut": 1.76,
+        "viko_plank": 1.86,
+        "enna_hake": 1.87,
+        "solvi_reel": 1.841,
         "gerrit_pool": 1.882,
         "faron_lusk": 1.85,
         "wenna_slip": 1.858,
@@ -830,6 +834,35 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.data.ortho_scale = 3.34
         a = {"front": 0.713, "side": 1.57, "rear": 3.973, "combat": -0.867}[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.272)) * 3
+    if path.name == "solvi_reel":
+        a += 1.09956
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.064)) * 3
+    if path.name == "viko_plank":
+        a -= 0.628
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.064)) * 3
+    if path.name == "slipway_gull":
+        p = Vector((0, 0.021, 0.818))
+        c.data.ortho_scale = 2.38
+        a, z = {
+            "front": (0.777, 0.361),
+            "side": (1.57, 0.287),
+            "rear": (3.31, 0.142),
+            "combat": (-0.588, 0.196),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "pulley_widow":
+        p = Vector((0, 0.018, 0.939))
+        c.data.ortho_scale = 3.747
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.178)) * 3
+    if path.name == "hull_rasp":
+        p = Vector((0, 0, 0.546))
+        c.data.ortho_scale = 3.114
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.277)) * 3
+    if path.name == "foghorn_wailer":
+        p = Vector((-0.16, 0.332, 1.634))
+        c.data.ortho_scale = 3.86
+        a = {"front": 0.713, "side": 1.57, "rear": 3.973, "combat": -0.867}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.076)) * 3
     if path.name == "sana_blot":
         aim, span, offset = {
             "front": ((0.012, -0.247, 0.948), 2.15, (0.6, -3, 0.35)),

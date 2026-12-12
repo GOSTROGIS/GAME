@@ -92,6 +92,10 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        slipway_gull:['Dun web','Lacquer bill','Bill ridge','Sea scar'],
+        pulley_widow:['Tarred hemp','Cold iron','Fresh rust','Smoked brass'],
+        foghorn_wailer:['Cold breath','Edges','Membrane','Baleen','Void'],
+        hull_rasp:['Tin','Tooth root','Red shell'],
         bilge_glutton:['Tar bubbles','Oil flash','Pitch spots','Wake','Iris spark'],
         chainclaw_lobster:['Night enamel','Cray red','Wet iron'],
         coil_sail_adder:['Navy sailcloth','Bleached hemp','Twine','Oxidized eyelet'],

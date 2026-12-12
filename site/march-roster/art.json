@@ -1030,5 +1030,53 @@
     "panel": 4,
     "sha256": "e71315d4e1a5139638c8fc5fbc8e3fdef3e78c993fda3d5adce5182c4e431e23",
     "sourceSha256": "a2a62ae8d412df00bb36ac2f94ae218ea1f9a7ca0ec744c987405e8b3462a508"
+  },
+  "iris_jut": {
+    "folio": 39,
+    "panel": 1,
+    "sha256": "171aadc1a7b8f94b1130600aa0b92b870bcd990d99460a69640baf257f8c8753",
+    "sourceSha256": "fd7f323fbaa0898364270572094bae82e05ad31537493fa2f7907a57a905e86b"
+  },
+  "viko_plank": {
+    "folio": 39,
+    "panel": 2,
+    "sha256": "3e5333f833b08e42038f41f6586f979f213d042c829e2b996ed2afc453693dec",
+    "sourceSha256": "fd7f323fbaa0898364270572094bae82e05ad31537493fa2f7907a57a905e86b"
+  },
+  "enna_hake": {
+    "folio": 40,
+    "panel": 1,
+    "sha256": "2c0efc4da1d8add2a347e5244172b3ee352bd58c3607c630e642aea4ae4f8884",
+    "sourceSha256": "fdd65512c31a12e2a231093e5b4222e2b7123abdf3a1e054ea61b52b1579cf22"
+  },
+  "solvi_reel": {
+    "folio": 40,
+    "panel": 2,
+    "sha256": "7f27c90fd7ac090336148702ad79e68ba19fb2e6abd3a0cc811d0c9ad86c4cdd",
+    "sourceSha256": "fdd65512c31a12e2a231093e5b4222e2b7123abdf3a1e054ea61b52b1579cf22"
+  },
+  "slipway_gull": {
+    "folio": 39,
+    "panel": 3,
+    "sha256": "6c9ffc2f971f79e74c1e57ad9ca51ee7cbde66534ed86c282e08154768a01e7d",
+    "sourceSha256": "fd7f323fbaa0898364270572094bae82e05ad31537493fa2f7907a57a905e86b"
+  },
+  "pulley_widow": {
+    "folio": 39,
+    "panel": 4,
+    "sha256": "abc9121ec85faf9672d841f0891af597a1bffee45cfec539ccc11272435cb9d8",
+    "sourceSha256": "fd7f323fbaa0898364270572094bae82e05ad31537493fa2f7907a57a905e86b"
+  },
+  "foghorn_wailer": {
+    "folio": 40,
+    "panel": 3,
+    "sha256": "d0f8057e180822d7c586fa06803adb65c14e384e332f6a4268237ffdb0b1aaf3",
+    "sourceSha256": "fdd65512c31a12e2a231093e5b4222e2b7123abdf3a1e054ea61b52b1579cf22"
+  },
+  "hull_rasp": {
+    "folio": 40,
+    "panel": 4,
+    "sha256": "62317e53359ea002afaa414e48329734f09adc985fac7f4ef474bf26b01b533e",
+    "sourceSha256": "fdd65512c31a12e2a231093e5b4222e2b7123abdf3a1e054ea61b52b1579cf22"
   }
 }

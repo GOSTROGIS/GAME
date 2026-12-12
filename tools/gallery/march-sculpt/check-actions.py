@@ -8,6 +8,14 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "foghorn_wailer": (120, 44, 84, 22, 88, 68),
+    "iris_jut": (98, 36, 60, 18, 72, 54),
+    "viko_plank": (116, 42, 76, 21, 94, 64),
+    "enna_hake": (102, 38, 56, 17, 76, 60),
+    "solvi_reel": (134, 44, 72, 23, 89, 67),
+    "slipway_gull": (94, 38, 76, 18, 74, 54),
+    "pulley_widow": (98, 34, 72, 17, 70, 54),
+    "hull_rasp": (88, 28, 60, 18, 64, 50),
     "gerrit_pool": (108, 36, 62, 19, 74, 57),
     "faron_lusk": (110, 38, 70, 20, 84, 62),
     "wenna_slip": (126, 42, 70, 20, 86, 65),
@@ -210,6 +218,13 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "iris_jut",
+    "viko_plank",
+    "enna_hake",
+    "solvi_reel",
+    "slipway_gull",
+    "pulley_widow",
+    "hull_rasp",
     "gerrit_pool",
     "faron_lusk",
     "wenna_slip",
@@ -404,6 +419,10 @@ else:
 
 
 grips = {
+    "solvi_reel": [("Hand.-1", "Implement")],
+    "iris_jut": [("Hand.1", "Folio")],
+    "viko_plank": [("Hand.-1", "Implement")],
+    "enna_hake": [("Hand.-1", "Implement")],
     "gerrit_pool": [("Hand.1", "Implement"), ("Hand.-1", "Press")],
     "faron_lusk": [("Hand.-1", "Book")],
     "wenna_slip": [("Hand.1", "Implement"), ("Hand.-1", "Shears")],
@@ -596,6 +615,7 @@ def sample(frame):
                 ), (name, frame, grounded_tips)
         assert low >= -0.001, (name, frame, low)
         if actor in (
+            "foghorn_wailer",
             "bell_dust_bat",
             "razorwing_moth",
             "bog_lantern_fly",
@@ -2749,3 +2769,151 @@ for name, count in timings.items():
         assert np.linalg.norm(wake[57, :3, 0]) > 1.1
         assert abs(wake[55, 2, 3] - 0.013) < 0.001
         assert track("Throat")[44, 1, 3] < -1.3
+
+    if actor == "viko_plank":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            mat = np.array([f["Return"] for f in frames]).reshape(-1, 4, 4)
+            tip = mat[:, :3, 3] + 0.421 * mat[:, :3, 1]
+            assert tip[:, 1].argmin() == 41
+            assert abs(tip[41, 0]) < 0.064 and tip[41, 1] < -1.4
+
+    if actor == "iris_jut":
+        folio = np.array([f["Folio"] for f in frames]).reshape(-1, 4, 4)
+        for i in range(5):
+            sheet = np.array([f[f"Sheet.{i}"] for f in frames]).reshape(-1, 4, 4)
+            local = np.linalg.inv(folio) @ sheet
+            assert np.max(abs(local[:, :3, 3] - local[0, :3, 3])) < 0.001
+        if name == "Attack":
+            mark = np.array([f["Mark.0"] for f in frames]).reshape(-1, 4, 4)
+            assert np.max(abs(mark[34, :3, 3] - [0, -1.54, 1.08])) < 0.002
+            assert np.linalg.norm(mark[34, :3, 0]) > 1
+
+    if actor == "slipway_gull":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            chain = np.array(
+                [
+                    posed(f"Leg.{s}" + j)[:, :3, 3]
+                    for j in ("", ".Shin", ".Tarsus", ".Foot")
+                ]
+            )
+            assert (
+                np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                < 1e-4
+            )
+        if name == "Attack":
+            small = posed("Leg.-1.Foot")[:, :3, 3]
+            broad = posed("Leg.1.Foot")[:, :3, 3]
+            assert np.ptp(small[:21], axis=0).max() < 1e-4
+            assert np.ptp(broad[:33, 2]) < 1e-4
+            assert (
+                broad[21, 0] > broad[6, 0] + 0.13 and broad[21, 1] > broad[6, 1] + 0.15
+            )
+            assert small[26, 2] > 0.28 and small[31, 1] < -0.60
+            head = posed("Head")
+            bill = head[:, :3, 3] + 0.396 * head[:, :3, 1]
+            assert bill[:, 1].argmin() == 35 and bill[35, 1] < -1.70
+            assert bill[24, 2] - bill[35, 2] > 0.6
+        if name == "Move":
+            for s in (-1, 1):
+                assert np.ptp(posed(f"Leg.{s}.Foot")[:, 2, 3]) > 0.172
+
+    if actor == "pulley_widow" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        b = 0.645771823
+        reel = np.linalg.inv(track("Root")) @ track("Reel")
+        knot = track("Cord.12")[:, :, 3]
+        x = knot[:, 0] * np.cos(b) + knot[:, 1] * np.sin(b)
+        d = knot[:, 0] * np.sin(b) - knot[:, 1] * np.cos(b)
+        print(
+            "Drop",
+            d.argmax(),
+            d[46],
+            x[46],
+            knot[[17, 40, 46], 2],
+            np.linalg.norm(reel[0] - reel[17]),
+        )
+        assert d.argmax() == 46 and abs(x[46]) < 0.002 and 1.62 < d[46] < 1.63
+        assert knot[40, 2] > 0.94 and 0.168 < knot[46, 2] < 0.19
+        assert np.linalg.norm(reel[0] - reel[17]) > 0.801
+        for s in (-1, 1):
+            paw = track(f"Leg.{s}.0.Tip")
+            assert np.abs(paw[38:51] - paw[46]).max() < 1e-4
+
+    if actor == "hull_rasp" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        b = 0.55850536
+        for s in (-1, 1):
+            hook = track(f"Hook.{s}")
+            tip = (
+                hook
+                @ np.linalg.inv(hook[0])
+                @ np.array(
+                    [
+                        np.sin(b) * 1.204 + s * 0.101 * np.cos(b),
+                        -np.cos(b) * 1.204 + s * 0.101 * np.sin(b),
+                        0.208,
+                        1,
+                    ]
+                )
+            )
+            x = tip[:, 0] * np.cos(b) + tip[:, 1] * np.sin(b)
+            d = tip[:, 0] * np.sin(b) - tip[:, 1] * np.cos(b)
+            print(
+                "Rasp",
+                s,
+                x[30],
+                d.argmax(),
+                d[38],
+                x[38],
+                tip[38, 2],
+                tip[:20, 2].min(),
+            )
+            assert d.argmax() == 38 and abs(x[38]) < 0.047 and d[38] > 1.61
+            assert abs(x[30] - x[38]) > 0.043
+            leg = track(f"Leg.{s}.0.Tip")
+            assert np.abs(leg[34:43] - leg[38]).max() < 1e-4
+
+    if actor == "foghorn_wailer" and name == "Attack":
+        for i in range(3):
+            air = np.array([f[f"Breath.{i}"] for f in frames]).reshape(-1, 4, 4)
+            radius = np.linalg.norm(air[:, :3, 0], axis=1)
+            assert (
+                radius[12 + 5 * i] < 0.001 and radius[48] > 0.99 and radius[62] < 0.001
+            )
+            c = air[48, :3, 3]
+            offset = (
+                np.array([0, -2.142, 1.065]) - air[0, :3, 3] + np.array([0, 0, 0.239])
+            )
+            assert (c + offset)[1] < -2.21
+
+    if actor == "solvi_reel":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        # Distance of each wire joint to the local axle. Check the drum
+        # clearance throughout the step, including the returning frames.
+        drum = np.array([f["Spool"] for f in frames]).reshape(-1, 4, 4)
+        wire = np.array([[f[f"Wire.{i}"] for i in range(12)] for f in frames]).reshape(
+            -1, 12, 4, 4
+        )
+        local = np.linalg.inv(drum)[:, None] @ wire
+        assert np.linalg.norm(local[:, :, [0, 2], 3], axis=2).min() > 0.282
+        if name == "Attack":
+            mount = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            rotation = np.linalg.inv(mount) @ drum
+            assert abs(rotation[0] - rotation[38]).max() > 0.36
+            eye = np.array([f["Eye"] for f in frames]).reshape(-1, 4, 4)
+            tip = eye[:, :3, 3] + 0.11 * eye[:, :3, 1]
+            assert tip[:, 1].argmin() == 38
+            assert abs(tip[38, 0]) < 0.061 and tip[38, 1] < -1.44

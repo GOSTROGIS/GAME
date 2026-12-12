@@ -116,6 +116,14 @@ Compare the six [player strikes](yard-dock-players.jpg) and [opponent strikes](y
 
 Compare the six [player strikes](yard-quay-players.jpg) and [opponent strikes](yard-quay.jpg).
 
+### The last fog signal
+
+[Play as Slipway Gull against Foghorn Wailer](https://gostrogis.github.io/GAME/fight/?player=slipway_gull&opponent=foghorn_wailer). The three brass throats open one after another. The gull can finish its turn before the fog reaches full length.
+
+[Play as Iris Jut against Solvi Reel](https://gostrogis.github.io/GAME/fight/?player=iris_jut&opponent=solvi_reel). The charcoal anchor reaches the other side four frames before the brass loop when both start together.
+
+Compare the eight [player strikes](yard-fog-players.jpg) and [opponent strikes](yard-fog.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

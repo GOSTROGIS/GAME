@@ -362,6 +362,17 @@
       "Yield": 54
     }
   },
+  "2f5e213395cf37c9e4e3f33b714336190df1ab181aa48697bbb1d61524809d7d": {
+    "key": "bestiary/foghorn_wailer",
+    "frames": {
+      "Idle": 120,
+      "Move": 44,
+      "Attack": 84,
+      "Hit": 22,
+      "Victory": 88,
+      "Yield": 68
+    }
+  },
   "02700dad6ba4f327c2c156e7522e3859d86f5c297fca2e5cf89b260e477a3cc7": {
     "key": "bestiary/folio_stalker",
     "frames": {
@@ -415,6 +426,17 @@
       "Hit": 16,
       "Victory": 48,
       "Yield": 40
+    }
+  },
+  "9668766475cf578dbaee8074f3da9ee4bb460c10f56764e8391a3a1840440d8f": {
+    "key": "bestiary/hull_rasp",
+    "frames": {
+      "Idle": 88,
+      "Move": 28,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 64,
+      "Yield": 50
     }
   },
   "4c265c3051c639974453c15d35144c92ca6050b76085c85e60dd7e16b52420ce": {
@@ -569,6 +591,17 @@
       "Hit": 22,
       "Victory": 72,
       "Yield": 56
+    }
+  },
+  "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a": {
+    "key": "bestiary/pulley_widow",
+    "frames": {
+      "Idle": 98,
+      "Move": 34,
+      "Attack": 72,
+      "Hit": 17,
+      "Victory": 70,
+      "Yield": 54
     }
   },
   "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d": {
@@ -756,6 +789,17 @@
       "Hit": 20,
       "Victory": 76,
       "Yield": 58
+    }
+  },
+  "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f": {
+    "key": "bestiary/slipway_gull",
+    "frames": {
+      "Idle": 94,
+      "Move": 38,
+      "Attack": 76,
+      "Hit": 18,
+      "Victory": 74,
+      "Yield": 54
     }
   },
   "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b": {
@@ -1165,6 +1209,17 @@
       "Yield": 54
     }
   },
+  "e8b0e99e9f8c6b93dec79d13f0f874dc5d1ea8da46f4c10ab68bff38a6240418": {
+    "key": "cast/enna_hake",
+    "frames": {
+      "Idle": 102,
+      "Move": 38,
+      "Attack": 56,
+      "Hit": 17,
+      "Victory": 76,
+      "Yield": 60
+    }
+  },
   "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d": {
     "key": "cast/eris_holt",
     "frames": {
@@ -1383,6 +1438,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 52
+    }
+  },
+  "955510bea7321024af49242cd16614e1fd44988f5edc5c42016f24a8f3319db6": {
+    "key": "cast/iris_jut",
+    "frames": {
+      "Idle": 98,
+      "Move": 36,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 54
     }
   },
   "3d11792780e2d72d83f866f3062500df213665fd890e9c7d31ffda107130dadc": {
@@ -1847,6 +1913,17 @@
       "Yield": 51
     }
   },
+  "e137b9a2aee74108a89a3a21d8170363f80489e0a324d484987f3b123da753de": {
+    "key": "cast/solvi_reel",
+    "frames": {
+      "Idle": 134,
+      "Move": 44,
+      "Attack": 72,
+      "Hit": 23,
+      "Victory": 89,
+      "Yield": 67
+    }
+  },
   "f244fb9e8a5b5875648051c7bc399127dc58fc41c7774fe26df93bcf61a5f904": {
     "key": "cast/taney_bell",
     "frames": {
@@ -1977,6 +2054,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "6c64a3ac1ef66222f7bef01ae10e926df84fe2bfb31e2f2bce208fb46f50238a": {
+    "key": "cast/viko_plank",
+    "frames": {
+      "Idle": 116,
+      "Move": 42,
+      "Attack": 76,
+      "Hit": 21,
+      "Victory": 94,
+      "Yield": 64
     }
   },
   "e5143ec32845a828d650a8dedc06cb4a22b73739e22e788e5df5c9ea58f1bbc7": {

@@ -2234,5 +2234,109 @@
       "combat": "13a6163ebc922e1edcf91669d1d6ccae7cb19d3b2cdb02275ba24c9fc7a14996"
     },
     "sheetSha256": "143d16602edc5972f2188306cccf75d821265af1aaa99dffd429ce0af04a48d2"
+  },
+  "cast/iris_jut": {
+    "sha256": "955510bea7321024af49242cd16614e1fd44988f5edc5c42016f24a8f3319db6",
+    "portraitSha256": "171aadc1a7b8f94b1130600aa0b92b870bcd990d99460a69640baf257f8c8753",
+    "silhouette": "A charcoal anchor lifts off the folio on 34. Five sheets shift beneath the mark.",
+    "rear": "The pages lift at their free edges while the binding stays against the palm.",
+    "views": {
+      "study": "e5722bb4be5aa91c36f01bd0e58efcc9942fb79414a9d548891aa7368972a62d",
+      "side": "a467b031527de8a59b9e2974613b676b828816b470732fc33b3fc960d9b28a90",
+      "rear": "342774477ddeb0ee1252b24cf93e184fc5ee33ddb44aa7960d47e9fea525f93f",
+      "combat": "9778bd77ab0568472787b3d906e0a8dd6ff96a8820c9ae3e71d212e5d6110572"
+    },
+    "sheetSha256": "f5e0dca47adaa346b07a01defdc1a338f480229156334e20ce03211a20715dc8"
+  },
+  "cast/viko_plank": {
+    "sha256": "6c64a3ac1ef66222f7bef01ae10e926df84fe2bfb31e2f2bce208fb46f50238a",
+    "portraitSha256": "3e5333f833b08e42038f41f6586f979f213d042c829e2b996ed2afc453693dec",
+    "silhouette": "The boxwood measure swings off the shoulder. Its short return leaf opens on 41.",
+    "rear": "The purse and split hem sway as the carpenter takes the weight back.",
+    "views": {
+      "study": "c83ed066f1453d7dcab38cb3f0d618f3ed75e045bfaa52655cfc13d40bff5432",
+      "side": "375187269730ccb6ef5c5b91d6cbd6a8cedc8e2ab3c7d0f272c85662cd00cfd3",
+      "rear": "8a94c660b2d165eb0cbbd81d90750e4a57727416239b80e4f5e0f74e30c8bc0a",
+      "combat": "a795b18b55c88569c86ab76571f9f8c31d5a81e2e329c719c49179475e33f60d"
+    },
+    "sheetSha256": "5f9952fd66aae2c5b33160537f6378a0a1ef33012c6f2ab54f5d292db6d2dc68"
+  },
+  "cast/enna_hake": {
+    "sha256": "e8b0e99e9f8c6b93dec79d13f0f874dc5d1ea8da46f4c10ab68bff38a6240418",
+    "portraitSha256": "2c0efc4da1d8add2a347e5244172b3ee352bd58c3607c630e642aea4ae4f8884",
+    "silhouette": "She brings the satchel up and across the lane on 29.",
+    "rear": "The bag follows her wrist back to rest.",
+    "views": {
+      "study": "dcd40a51caad6d71ee43adc376939107b01f0f49236987688615c2a1dcd858ae",
+      "side": "eacf16651e7a396fcc74d4d645ea7a4ef97609a5bb56989cca80ecc775942672",
+      "rear": "7579a5e8abe609f99bed80adf666d8f37951880790604068095ef6a32b1e53b8",
+      "combat": "8993912c0e1c60f9abdac86b5ffa0e52ffb1480b064b3b88c8c29c230e99b23e"
+    },
+    "sheetSha256": "c011c96ebc2655dfa03d10de3caeb9fe14ff81ba6ac70cac98709eb2d2e9809c"
+  },
+  "cast/solvi_reel": {
+    "sha256": "e137b9a2aee74108a89a3a21d8170363f80489e0a324d484987f3b123da753de",
+    "portraitSha256": "7f27c90fd7ac090336148702ad79e68ba19fb2e6abd3a0cc811d0c9ad86c4cdd",
+    "silhouette": "The brass loop reaches the far end of the cable on 38.",
+    "rear": "The wooden drum turns as the cable returns. The keys and braid settle behind the shoulder.",
+    "views": {
+      "study": "7c1b94a281940a54def8adf88893d074aef32cb0c9aae8e9395949dd05e7c341",
+      "side": "22089c7ca5cd2871be7e44421701aaa420cc42bf8653ece32b14d8b437655592",
+      "rear": "a2be00650b0f904d287e58645114bf55c09161355bda5c86611d9ce833c36d99",
+      "combat": "a7e0a4aaa82006b3bdb3111659b0416cf6f7206b2cce742a46b03b7b861a3bee"
+    },
+    "sheetSha256": "762c39941f760d0f4d8ac710a46478b78bd20946b196a88c64542430603f1122"
+  },
+  "bestiary/slipway_gull": {
+    "sha256": "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f",
+    "portraitSha256": "6c9ffc2f971f79e74c1e57ad9ca51ee7cbde66534ed86c282e08154768a01e7d",
+    "silhouette": "A narrow foot plants on 31. The crossed bill follows four frames later.",
+    "rear": "The wide foot drags behind as the weight shifts to the other side.",
+    "views": {
+      "study": "2e3dfa40bcb580a241aeefa7cc131fad7cf52e79a128e6e38a04949cbb486b32",
+      "side": "cb6b3ea1fbe4d0708350f28a448e313de695103ba37a533b07ac23f8eefcbaa8",
+      "rear": "6e998edd081d4ca4341d0fc5c9eaf3882575ce7e5315e7976f577d225cdb8444",
+      "combat": "80e1ed73dec8df703d5db778c0fd423ad5669a22a069d28a9f6b4bd6c7cb8aa8"
+    },
+    "sheetSha256": "cd9cfec444555bd1ae9890727339938f154be564201dbc61f2b4b399ae9ebd66"
+  },
+  "bestiary/pulley_widow": {
+    "sha256": "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a",
+    "portraitSha256": "abc9121ec85faf9672d841f0891af597a1bffee45cfec539ccc11272435cb9d8",
+    "silhouette": "The iron rims turn together. A weighted knot drops between the legs on 46.",
+    "rear": "Four strands wind around each supporting leg. The line returns to the reel in twelve sections.",
+    "views": {
+      "study": "8a6137c10ab37613b6a80e53d36bc087bcef06829102a093f16f6204829d2c09",
+      "side": "ede0e53a92e97643454a53b11e9341dcddb8d5f961e59e50f1e45f83f2a0337b",
+      "rear": "d8dbe8336948180dfde6fd8fcae26871f47d4958f0bea24c843d2e8bc1908f58",
+      "combat": "397f06e9054e18435b402e49e3184791dbd1a99591af3a49b7d9d4a228426b9e"
+    },
+    "sheetSha256": "92f802e2ccda516f4df1658f11bed2deb3ede56f0c78d9211a241f4bfdfff9c6"
+  },
+  "bestiary/foghorn_wailer": {
+    "sha256": "2f5e213395cf37c9e4e3f33b714336190df1ab181aa48697bbb1d61524809d7d",
+    "portraitSha256": "d0f8057e180822d7c586fa06803adb65c14e384e332f6a4268237ffdb0b1aaf3",
+    "silhouette": "Three copper throats open in sequence. The mist reaches the far side on 48.",
+    "rear": "Pleats gather over the hood and separate into streamers that rise with the call.",
+    "views": {
+      "study": "3c2d2cb1eef8ec02006f8cad26becea8b6abe254b4adc507ec982e989e7ddc79",
+      "side": "cba4f1c472377c591980e4dd6116d144440236790d6152e36c901aa1a0da1e68",
+      "rear": "003fde729f6ea5b027e87c40250806c2e458f9fa750c90f18060633f1bea6d41",
+      "combat": "2ed36c9ff67fb293c9207cc37b8267f18be8051df827ebf26bb0c0f67c99e0a7"
+    },
+    "sheetSha256": "ea4e86aabe0cfb8ea9d2ef8e1133718c8a2d6792d975c3b46edf0fc19b3b4779"
+  },
+  "bestiary/hull_rasp": {
+    "sha256": "9668766475cf578dbaee8074f3da9ee4bb460c10f56764e8391a3a1840440d8f",
+    "portraitSha256": "62317e53359ea002afaa414e48329734f09adc985fac7f4ef474bf26b01b533e",
+    "silhouette": "The early scrape leaves a pale line. The slide follows that line on 38.",
+    "rear": "The two rasps move with the shell as the weight comes to rest.",
+    "views": {
+      "study": "0d57efe061418dea91957dc198fe76dd549d09a326c02d4f0b4f9fe53a51c7c3",
+      "side": "c2fdb7f54755ea4ff99b8dcbab1b9d582977578bc56b6eb6f8464f5b5be243e8",
+      "rear": "90539226fca5d36a868391967c66356cb36ff43230d96457b18769145a34696e",
+      "combat": "85ec3eeb68329eeed5fffa5e44682280ea5117998ca3e44b78de6a2261268d67"
+    },
+    "sheetSha256": "22bbd39ad62f80a3a430ab573f49b1b36f5e24d1e1bddd17b8e03a74ba49be40"
   }
 }

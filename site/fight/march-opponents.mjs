@@ -10,6 +10,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  iris_jut: [34, 2.29, 0, 2.15, 'The printed anchor lifts off the page. Sidestep the charcoal.', .59],
+  viko_plank: [41, 2.26, 0, 2.24, 'The measure opens. Sidestep the last fold.', .65],
+  enna_hake: [29, 2.09, 0, 2.18, 'She lifts the satchel. Back out of the swing.', .57],
+  solvi_reel: [38, 2.2, 0, 2.21, 'The shoulder reel spins. Sidestep the brass loop.', .81],
+  slipway_gull: [35, 2.2, 0, 1.71, 'The broad foot drags. Watch the narrow foot for the turn.', .83],
+  pulley_widow: [46, 2.26, 37, 2.08, 'The pulley turns. Keep clear of the falling rope.', .58],
+  foghorn_wailer: [48, 2.59, 0, 2.7, 'A cone of fog forms. Leave it before the low note sounds.', .85],
+  hull_rasp: [38, 2.13, 32, 1.27, 'A pale stripe appears. Cross it before the slide.', .69],
   faron_lusk: [41, 2.45, 0, 2.22, 'The book opens. Cross the path of the first brass note.', .67],
   wenna_slip: [37, 2.26, 0, 2.2, 'Watch the shoulder roll. Back away from the checked curtain.', .78],
   gerrit_pool: [32, 2.26, 0, 2.22, 'He tests the scent on paper. Leave the cloud of perfume.', .75],

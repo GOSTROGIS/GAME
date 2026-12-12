@@ -1,5 +1,5 @@
 {
-  "revision": "59bc08943122629244dbb95210fae30f2b2860c7",
+  "revision": "2115e766cd59af2011a656eee0b64371a5248195",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -6291,6 +6291,94 @@
       "studio": {
         "commit": "59bc08943122629244dbb95210fae30f2b2860c7",
         "timestamp": 1797109651
+      }
+    },
+    "cast/iris_jut": {
+      "model": "work/actor-drafts/cast/iris_jut/iris-jut.glb",
+      "bytes": 8147916,
+      "sha256": "955510bea7321024af49242cd16614e1fd44988f5edc5c42016f24a8f3319db6",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
+        "timestamp": 1797110434
+      }
+    },
+    "cast/viko_plank": {
+      "model": "work/actor-drafts/cast/viko_plank/viko-plank.glb",
+      "bytes": 8489712,
+      "sha256": "6c64a3ac1ef66222f7bef01ae10e926df84fe2bfb31e2f2bce208fb46f50238a",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
+        "timestamp": 1797110434
+      }
+    },
+    "cast/enna_hake": {
+      "model": "work/actor-drafts/cast/enna_hake/enna-hake.glb",
+      "bytes": 17390728,
+      "sha256": "e8b0e99e9f8c6b93dec79d13f0f874dc5d1ea8da46f4c10ab68bff38a6240418",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
+        "timestamp": 1797110434
+      }
+    },
+    "cast/solvi_reel": {
+      "model": "work/actor-drafts/cast/solvi_reel/solvi-reel.glb",
+      "bytes": 9877032,
+      "sha256": "e137b9a2aee74108a89a3a21d8170363f80489e0a324d484987f3b123da753de",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
+        "timestamp": 1797110434
+      }
+    },
+    "bestiary/slipway_gull": {
+      "model": "work/actor-drafts/bestiary/slipway_gull/slipway-gull.glb",
+      "bytes": 7442564,
+      "sha256": "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
+        "timestamp": 1797110434
+      }
+    },
+    "bestiary/pulley_widow": {
+      "model": "work/actor-drafts/bestiary/pulley_widow/pulley-widow.glb",
+      "bytes": 7864588,
+      "sha256": "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
+        "timestamp": 1797110434
+      }
+    },
+    "bestiary/foghorn_wailer": {
+      "model": "work/actor-drafts/bestiary/foghorn_wailer/foghorn-wailer.glb",
+      "bytes": 8979000,
+      "sha256": "2f5e213395cf37c9e4e3f33b714336190df1ab181aa48697bbb1d61524809d7d",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
+        "timestamp": 1797110434
+      }
+    },
+    "bestiary/hull_rasp": {
+      "model": "work/actor-drafts/bestiary/hull_rasp/hull-rasp.glb",
+      "bytes": 6369276,
+      "sha256": "9668766475cf578dbaee8074f3da9ee4bb460c10f56764e8391a3a1840440d8f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
+        "timestamp": 1797110434
       }
     }
   }
