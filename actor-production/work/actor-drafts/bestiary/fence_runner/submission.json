@@ -1,0 +1,14 @@
+{
+  "actor": "fence_runner",
+  "group": "enemies",
+  "modelSha256": "1ed19e84f0c6a3f63712a6dce8b0aa847e558dcd5bb5cac2f626c3e454a21778",
+  "portraitSha256": "3a535d4c1928e72769753a3b9dc54a77332e37938ae51ae81ca84424e6d57263",
+  "views": {
+    "front": "518dc950d05a2e220ff651b4214fa61cbec81b4eeffc269acc83b3db13283bab",
+    "side": "cf3b349dfe035f1bb3c18f269dfbea7e36620c4047595bf602cd1ec90ab75157",
+    "rear": "e124c9d68217ec0506cd4de3ec7a4caf3ad230bdaf627692b5e852a56b4125b3",
+    "combat": "da6997076996469fccf77f36f446077d8e3a0f3ea863ced4a3cdb7dac177d73d"
+  },
+  "reviewSha256": "ccec002bd719996661455b9862cb7c5300ecedcd0f1f8044dce5fa229d5f2905",
+  "webglSha256": "fc0bfda5c15a1685d5454f8846f2743192a13755d1d9fd5c498458d58c742bc1"
+}
