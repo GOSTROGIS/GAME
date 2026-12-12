@@ -35989,6 +35989,42 @@
     "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/submission.json": {
       "bytes": 953,
       "sha256": "7775b5e00add5bf3e00bd0aa45707578fa6cb71f07a84953464a18d18f8ac5b8"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/mound-knocker.glb": {
+      "bytes": 9802188,
+      "sha256": "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/individual-design-views/concept.webp": {
+      "bytes": 153534,
+      "sha256": "8ffb33f95493c2b890f19db0f64f8a849188090cb947fe2aee6a957b0a2061a5"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/visual-release.json": {
+      "bytes": 376,
+      "sha256": "29a9b36c8731128c47d2fe9e0426a20f49bd34f46447f881cb3c7355d67c32ae"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "9125749da4a8e16afa924bc9fd50b015b15b66bd57ce122ed819d3b7ed421330"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/submission.json": {
+      "bytes": 737,
+      "sha256": "43ff2ae5cab91156f2beda8d673387c3c45e0d7a5ed728fbe97e456b5dc54ff7"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/individual-design-views/front.webp": {
+      "bytes": 73122,
+      "sha256": "2a194672825dc802c1f01cbe14b7b1c46eb0f2e1bdb77b5b20e3e9a6411453c8"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/individual-design-views/side.webp": {
+      "bytes": 115638,
+      "sha256": "3a5aca595dc9875357b9f0c522d55c31bd765b54c4073e06e739ac829fca4e35"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/individual-design-views/rear.webp": {
+      "bytes": 83482,
+      "sha256": "f4c179fa09266d0fb7cd00e912ccb913058475dd8357d301d8c765911cf3fe7d"
+    },
+    "work/actor-drafts/bestiary/mound_knocker/individual-design-views/combat.webp": {
+      "bytes": 97394,
+      "sha256": "6cf9749bf7566c40477d7487aa380958c9de9ef26c49311f72ecef3032b03cd3"
     }
   }
 }
