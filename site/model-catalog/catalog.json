@@ -1,5 +1,5 @@
 {
-  "revision": "d9da71d0480686bb0d00b8c399a62b4f7d9570fd",
+  "revision": "f375d311fd471977890e4493675973d6d132584c",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4491,13 +4491,13 @@
     },
     "cast/una_dorr": {
       "model": "work/actor-drafts/cast/una_dorr/una-dorr.glb",
-      "bytes": 7155848,
-      "sha256": "cfd416017dc5211a7ca1d41ccaf871f7029232d1fdf8bc9d85a0f10726f08bfe",
+      "bytes": 7253960,
+      "sha256": "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "d9da71d0480686bb0d00b8c399a62b4f7d9570fd",
-        "timestamp": 1797078952
+        "commit": "668f393bf87437adfacb503a8259c0fb101166f0",
+        "timestamp": 1797079181
       }
     },
     "cast/halric_penn": {
@@ -4513,13 +4513,13 @@
     },
     "bestiary/rooftile_lurker": {
       "model": "work/actor-drafts/bestiary/rooftile_lurker/rooftile-lurker.glb",
-      "bytes": 610412,
-      "sha256": "9c2cafeb0048d18b1f2f927aa4a44bb6da9933487e99f5823b0f36d8ec3b8c81",
+      "bytes": 6926980,
+      "sha256": "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "f375d311fd471977890e4493675973d6d132584c",
+        "timestamp": 1797079444
       }
     },
     "bestiary/chimney_kite": {

@@ -156,17 +156,17 @@
     "sheetSha256": "7a60398bbbd3a164d7f9247d518f9aa93f8b46c58f6388922b1402a45e2522de"
   },
   "cast/una_dorr": {
-    "sha256": "cfd416017dc5211a7ca1d41ccaf871f7029232d1fdf8bc9d85a0f10726f08bfe",
+    "sha256": "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29",
     "portraitSha256": "adc8e63a208f5524ad515ced9acddbc767f1c7c898ea4f577cbe4a8d207c80df",
-    "silhouette": "Reconstructed the smile, swept curls and gathered flour cap. The crescent peel and curled fingers follow the wrist. Her painted apron now wraps past the handle, with some stretch along its side.",
+    "silhouette": "Reconstructed the smile, swept curls and gathered flour cap. The crescent peel and curled fingers follow the wrist. Removed the old shaft from the left boot. Her painted apron now wraps past the handle, with some stretch along its side.",
     "rear": "The wool shoulder piece folds over the apron bow and gathered skirt. The knot and ribbons project from the painted reverse. The lower skirt is still comparatively stiff during movement.",
     "views": {
-      "study": "151463420c532a941745f761e190f260bdf536871a1683f3d0c398efe32beb9d",
-      "side": "43c7b0ccfcef14d31475e1bbffc5e743eea0ec8ba69d014f8de51e0adbc73035",
-      "rear": "e99a9e79ef79245b2c310878be9340df982bb954fcacc50a7c876921356a4be2",
-      "combat": "e94a519a65240ad2dea9a09cea58fb91eb6b922aadac0d178e792a241aa4ead7"
+      "study": "54cd5824a90ffc6e2111aaefbcde48e9fc45c07ecdcda6a480f3574f74ebdcd5",
+      "side": "53e14711da5f2043420e9071ac4c9d6b0bfc4005aa92d2fcba8624ae8bc82419",
+      "rear": "a7144d0d4318f4a65efec5cb7734d2d68257e77a8c7cb3f29d962632a62e890a",
+      "combat": "7927e09975070b59dcc1afcbdc6979c141d8f87cc44affd8dd5f68163f1c1f2c"
     },
-    "sheetSha256": "079b14b897b14abfd226a2f4a3b2bee3368fc071ca17845ead1b9f17dadf0be7"
+    "sheetSha256": "2189bfd65049dd68c00cbae3d1db4aecea05561f0a2763c9d4cd7bc127ba816e"
   },
   "cast/halric_penn": {
     "sha256": "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238",
@@ -180,5 +180,18 @@
       "combat": "42a4e6e2b77118d28d2c1f22daa57142c9ff793e5318e398e2e5953e9d536a12"
     },
     "sheetSha256": "569736139ffccf4f68f22c1f732cc6da8927047526672532f64f5fb1a5f1e252"
+  },
+  "bestiary/rooftile_lurker": {
+    "sha256": "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf",
+    "portraitSha256": "86167f65bc578422de0bdb3389bdfabc161c5196cd77ff7ef19d5aa7a015f052",
+    "silhouette": "Rebuilt the low lizard stance with independent paws, amber eyes and a forked tongue. Two of the overlapping clay tiles lift before the slide. Corrected the reversed head pivot.",
+    "rear": "The hooked tail now carries fitted dorsal spurs. The divided tile eaves clear the hind feet during the leap. Some horizontal paint bands remain near the tail base.",
+    "views": {
+      "study": "b46156267d09e33e499423df5793cc340eb9028d0e3f6d2e74663b1afabf7777",
+      "side": "dc9d398bec736b18f78d2cf6a639008dd62a83bbf71f835204a661cb424de0b4",
+      "rear": "9de8fb9808e148322e22fe018145958ed4b2878a5ca973614ddc75eb8a3a037f",
+      "combat": "44a9e7bf4830c70d1f97e448e3690505287685ec5763dff748d7ae5a1b318308"
+    },
+    "sheetSha256": "1c5abd674bf425d7d07a7aae757be2ee876892c742debc5805894319998081cf"
   }
 }

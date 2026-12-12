@@ -45,6 +45,7 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
     height = {
         "cairn_rack": 2.8,
         "shutter_gnawer": 0.725,
+        "rooftile_lurker": 0.60,
         "una_dorr": 1.79,
         "halric_penn": 1.77,
         "mira_croft": 1.78,
@@ -67,6 +68,8 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
     if path.name == "shutter_gnawer":
         c.data.ortho_scale = 1.37
         c.location.z += 0.57
+    if path.name == "rooftile_lurker":
+        c.location.z += 1.55 if name == "combat" else 0.69
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

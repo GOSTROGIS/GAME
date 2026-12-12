@@ -31,7 +31,11 @@ bm.from_mesh(o.data)
 def remove(p):
     x, y, z = p
     if una:
-        return x < -0.337 and z > 0.995 and y < 0.018
+        return (
+            (x < -0.337 and z > 0.995 and y < 0.018)
+            or (x < 0 and z < 0.169)
+            or (x < -0.234 and y < -0.07 and z < 0.212)
+        )
     return (
         z > 1.461
         or (x < -0.136 and z < 1.241)
@@ -738,6 +742,51 @@ else:
 
 
 if una:
+    # The study joined the lower end of the peel to the left boot.
+    # Rebuild the toe, sole and gaiter on the foot control.
+    brush.bone = "Foot.-1"
+    worn = material("Floured leather", (0.078, 0.04, 0.019))
+    box(
+        "Heel",
+        (-0.154, 0.028, 0.028),
+        (0.126, 0.127, 0.056),
+        iron,
+        Matrix.Rotation(-0.18, 3, "Z"),
+        0.013,
+    )
+    box(
+        "Outsole",
+        (-0.174, -0.056, 0.017),
+        (0.16, 0.29, 0.034),
+        iron,
+        Matrix.Rotation(-0.19, 3, "Z"),
+        0.016,
+    )
+    toes = oval(V((-0.188, -0.106, 0.061)), (0.088, 0.119, 0.055), concept, 32)
+    uv(
+        toes,
+        lambda i: (
+            0.374 + (toes.data.vertices[i].co.x + 0.18) * 0.31,
+            0.034 + (toes.data.vertices[i].co.z - 0.039) * 0.48,
+        ),
+    )
+    oval(V((-0.142, 0.009, 0.131)), (0.078, 0.098, 0.123), worn)
+    for j in range(4):
+        brush.tube(
+            "Boot lace",
+            lambda t: V(
+                (
+                    -0.168 + 0.067 * cos(2 * pi * t),
+                    -0.061 + j * 0.026 + 0.079 * sin(2 * pi * t),
+                    0.094 + j * 0.017 + 0.02 * sin(t * 2 * pi),
+                )
+            ),
+            lambda t: 0.009,
+            oak,
+            36,
+        )
+    brush.bone = "Shin.-1"
+    oval(V((-0.139, 0.036, 0.244)), (0.068, 0.067, 0.142), iron)
     # Wrap the side below the wrist to bury the remnant of the fused shaft.
     brush.bone = "Root"
 
