@@ -1,0 +1,50 @@
+{
+  "sha256": "90dbeb015ba5b9efa6d3c1c6c2f5009eea4fb621af0f7ff92886db3a5ab7318f",
+  "joint": "Harvest",
+  "stats": {
+    "Attack": [
+      6189,
+      6567,
+      6510,
+      6852
+    ],
+    "Hit": [
+      7000,
+      5794,
+      6659,
+      5676
+    ],
+    "Idle": [
+      5309,
+      5630,
+      5431,
+      4968
+    ],
+    "Move": [
+      5663,
+      6038,
+      6105,
+      5937
+    ],
+    "Victory": [
+      6721,
+      6092,
+      6202,
+      5582
+    ],
+    "Yield": [
+      6858,
+      7931,
+      7996,
+      7871
+    ]
+  },
+  "bones": 22,
+  "meshes": 17,
+  "sampledVertices": 31111,
+  "movedVertices": 85,
+  "peakTravelInModelDiagonals": 0.00625629894857287,
+  "changedPixels": 38,
+  "modelPixels": 6350,
+  "animationClips": 6
+}

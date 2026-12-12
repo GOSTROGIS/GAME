@@ -43225,6 +43225,42 @@
     "work/actor-drafts/bestiary/shade_kite/courtyard/submission.json": {
       "bytes": 914,
       "sha256": "369eddd81f7bd6043379561650ab20070454c3d68aa521ada604ce82676ada4c"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/model.glb": {
+      "bytes": 7081500,
+      "sha256": "90dbeb015ba5b9efa6d3c1c6c2f5009eea4fb621af0f7ff92886db3a5ab7318f"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/review.json": {
+      "bytes": 467,
+      "sha256": "c4e94628f41727b0950afdb661ea2d7fcadc020ee0299d49928e5f9b261f71a0"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "ecda982cd6be857a7144467d7717ef9b89efacf71ee56d80fa2ba71841648c18"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/clips.json": {
+      "bytes": 739,
+      "sha256": "37c32fd3b6972452431c7284467bae5dcc562af7c2a6fbbcd6e9a28388253649"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/front.webp": {
+      "bytes": 23366,
+      "sha256": "4ba55dbe52b8b67934595b24491c60e393859c2f92227edab001dd65881ec7a5"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/side.webp": {
+      "bytes": 58264,
+      "sha256": "5f63d6c2d85fc97c6500d56ca808f59bafa81ec6846e28d6d8ef0a362737b529"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/rear.webp": {
+      "bytes": 53920,
+      "sha256": "ff64098722e624a4f7efee92a03b7f179ec2184552dc9d505a4daf5de3926e7b"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/combat.webp": {
+      "bytes": 54600,
+      "sha256": "53e799570458b34319643c9f8a6bdd236a28826e46825a1232fbd0eee911d354"
+    },
+    "work/actor-drafts/bestiary/writ_stag/courtyard/submission.json": {
+      "bytes": 944,
+      "sha256": "a35d2571117f92d47003cf0a2793a33798080e74f08f04b9c06c7df587444b8b"
     }
   }
 }
