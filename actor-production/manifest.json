@@ -42685,6 +42685,42 @@
     "work/actor-drafts/bestiary/axle_crook/individual-design-views/combat.webp": {
       "bytes": 46542,
       "sha256": "f098a366c8c46baaad59fe2506dddde950d2357085086661ab460fa3dc11ba21"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/model.glb": {
+      "bytes": 4437252,
+      "sha256": "9787747bc1f470ccc0b0714bd020f2f3f1a9771a09fd5b42db43a2c55796568a"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/review.json": {
+      "bytes": 447,
+      "sha256": "c39a7be61168a42a0b1c8aac9cb6bb0869e8cd30ed2e0d00bc41fca211c98a20"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/webgl.json": {
+      "bytes": 307,
+      "sha256": "6f7922d50512c07d36bd05f2b2b93005a4ac4b18d55ddb0ac5b2fd1ed0d7e655"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/clips.json": {
+      "bytes": 739,
+      "sha256": "1a2d8d1d80107cde0b43b9f8b87086633b4bf2b0a0406ab39b30084f7076e38b"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/front.webp": {
+      "bytes": 54764,
+      "sha256": "4c718377ea97933eb0d94d250cbdb7068aff388749ca9639dec5937097ab2235"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/side.webp": {
+      "bytes": 38790,
+      "sha256": "d847edc7f31daaba1e087de41e54b39bc468c0b8b6be593329e841f53ad3575b"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/rear.webp": {
+      "bytes": 49992,
+      "sha256": "6f98308edcfe0fac6e69e12b2455bbfeea71bedc5122ba12679463fddcfe7343"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/combat.webp": {
+      "bytes": 41406,
+      "sha256": "59d4833051d5e8bd22f2e8f2365f720c867eb524525ba8d06ed3cd17ce3fafdd"
+    },
+    "work/actor-drafts/bestiary/lacquer_centipede/courtyard/submission.json": {
+      "bytes": 916,
+      "sha256": "aae295ef6c10d70866f8452b7d02e90711d9a224f4f2256e5f0ad13aa881dc23"
     }
   }
 }
