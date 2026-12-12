@@ -1,0 +1,50 @@
+{
+  "sha256": "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50",
+  "joint": "Wick",
+  "stats": {
+    "Attack": [
+      9815,
+      14015,
+      12287,
+      13647
+    ],
+    "Hit": [
+      10150,
+      9473,
+      5582,
+      4839
+    ],
+    "Idle": [
+      7234,
+      6059,
+      7163,
+      7522
+    ],
+    "Move": [
+      10948,
+      9539,
+      10590,
+      11227
+    ],
+    "Victory": [
+      9800,
+      7487,
+      8117,
+      7728
+    ],
+    "Yield": [
+      8367,
+      10542,
+      11524,
+      11567
+    ]
+  },
+  "bones": 30,
+  "meshes": 22,
+  "sampledVertices": 55010,
+  "movedVertices": 1260,
+  "peakTravelInModelDiagonals": 0.018711395507332116,
+  "changedPixels": 198,
+  "modelPixels": 10120,
+  "animationClips": 6
+}

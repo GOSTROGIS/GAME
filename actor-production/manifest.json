@@ -43801,6 +43801,42 @@
     "work/actor-drafts/origins/oathless_scion/courtyard/submission.json": {
       "bytes": 877,
       "sha256": "464ffca6055fb93aa48a29a7b9af1c319f3a7914a5d93c673f4a347e9b06e3c5"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/model.glb": {
+      "bytes": 8155400,
+      "sha256": "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/review.json": {
+      "bytes": 421,
+      "sha256": "83f02d0319a95e65c9b3d96e3fe121d6c27bae1b355e972dbc25c148a3e3a1c2"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "5df06ec1ebeab7a8aadbe0b8dddbc4ec49dd300c3ab25ccbbfc28544501e65bf"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/clips.json": {
+      "bytes": 751,
+      "sha256": "dba93214ef7aad048cb3a5b87b0c3c63d723bf790e3d79d76a35c871937c12f9"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/front.webp": {
+      "bytes": 58972,
+      "sha256": "46db6c45ff3a95c077e39e4c5933e42cbc997f81cc813148c0fef6403ddb2407"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/side.webp": {
+      "bytes": 25670,
+      "sha256": "c22a09837500cbca8baccd0d4cb7084ff564b967142d718e3c338c38ea76f6e7"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/rear.webp": {
+      "bytes": 59090,
+      "sha256": "ddbeb7cb16fb0bf4946001f8ef60213cf6495816824893fd4b8d4fa54ee83c30"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/combat.webp": {
+      "bytes": 46490,
+      "sha256": "5be7fb3d7c784791a0db9e88a8c82eb898ff62d986dc907cd1804c79e73b5378"
+    },
+    "work/actor-drafts/register/dripping_marten/courtyard/submission.json": {
+      "bytes": 892,
+      "sha256": "996308b02b1a4f92a015a26ea8249a05f69986f2f7ab879466196502fa74cb5a"
     }
   }
 }
