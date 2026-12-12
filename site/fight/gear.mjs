@@ -73,6 +73,23 @@ export const fittings=new Map([
       {id:'rosette',name:'Rose window guards',damage:6,speed:-.14,weight:12}
     ]}
   ]}],
+  ['mavis_latch',{name:'Mavis Latch',file:'mavis-gear.glb',center:[.079,1.163,.034],span:.982,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Uncovered'},
+      {id:'porter',name:'Porter’s cap',hp:7,speed:.08,weight:4},
+      {id:'wardkey',name:'Master key circlet',hp:9,damage:3,speed:-.04,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'cloak',name:'Weathered cloak'},
+      {id:'valance',name:'Fringed valances',hp:6,speed:.17,weight:6},
+      {id:'keep',name:'Gatehouse plates',hp:23,speed:-.21,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Plain sleeves'},
+      {id:'guest',name:'Guest ribbons',damage:2,hp:3,speed:.06,weight:3},
+      {id:'knock',name:'Knocker cuffs',damage:6,hp:4,speed:-.14,weight:14}
+    ]}
+  ]}],
   ['alma_tern',{name:'Alma Tern',file:'alma-gear.glb',center:[.05,1.36,0],span:1.08,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

@@ -69,8 +69,8 @@ for(const gear of [bonuses(),bonuses(heavy),bonuses({head:'reed',shoulders:'alde
   assert.equal(world.enemy.hp,world.enemy.stats.hp-expected.damage);
 }
 // Each fitted opponent has its own digest, mount points, bonuses and save.
-for(const actor of ['alma_tern','joss_ell','perrin_lark','kell_oren']){
-  const fitting=fittings.get(actor);
+for(const [actor,fitting] of fittings){
+  if(actor==='bell-warden')continue;
   const outfit=await documentFor(fitting.file.replace(/\.glb$/,''));
   const mounts=new Map();
   for(const node of outfit.nodes){
@@ -160,4 +160,4 @@ cache.set([...cache.keys()][0],'bad data');
 assert.deepEqual(readGear('bell-warden'),loadout());
 delete globalThis.localStorage;
 assert.equal(saveGear('bell-warden',heavy),false);
-console.log('Verified 30 fitted pieces, 50 mounts, 27 loadouts each, overload, growth, combat and separate saves.');
+console.log(`Verified ${fittings.size} outfits with six fitted pieces and 27 loadouts each, overload, growth, combat and separate saves.`);

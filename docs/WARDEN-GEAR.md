@@ -72,6 +72,12 @@ Select [Perrin Lark](https://gostrogis.github.io/GAME/fight/?opponent=perrin_lar
 
 The indigo outfit carries a chalk pencil in the cap band, folded tracing cloth on the shoulders and measuring marks on each wrist. It gives Perrin 109 health at 14 load. The stone outfit repeats his surname across the brow and wrists. Its 132 health and 8 extra damage come with 45 load. Replace the type guards with measuring bands to keep the health bonus and bring the load down to 36.
 
+### Mavis Latch
+
+![Mavis in gatehouse plates and the lighter porter outfit at rest and in motion](mavis-gear.jpg)
+
+[Play as Mavis](https://gostrogis.github.io/GAME/fight/?player=mavis_latch&opponent=alma_tern) and open **Gear**. Equip her porter’s cap, fringed valances and guest ribbons for 16 extra health at 13 load. Her master key circlet, gatehouse plates and knocker cuffs add 36 health and 9 damage at 46 load. She can mix the pieces independently.
+
 ### Kell Oren
 
 Choose [Kell Oren](https://gostrogis.github.io/GAME/fight/?opponent=kell_oren) and open **Gear**. Kell keeps his measuring fork, basket and straw gaiters in all 27 combinations.
@@ -107,13 +113,14 @@ node tools/gallery/check-gear.mjs
 CHROME_PATH=/usr/bin/chromium node tools/gallery/check-gear-browser.mjs http://127.0.0.1:4186/GAME/
 ```
 
-Build the opponents’ gear against their approved models. Each generator verifies the catalog digest. The browser test accepts local copies of the four models in the order shown and checks the same digests as the live yard. Set `YARD_TEST_ACTOR=perrin_lark` to run just Perrin’s desktop and mobile cases.
+Build the opponents’ gear against their approved models. Each generator verifies the catalog digest. The browser test accepts local copies of the five models in the order shown and checks the same digests as the live yard. Set `YARD_TEST_ACTOR=perrin_lark` to run just Perrin’s desktop and mobile cases.
 
 ```sh
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/alma-gear.py -- ../GAME-factionless-studio/submissions/alma_tern/model.glb
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/joss-gear.py -- ../GAME-factionless-studio/submissions/joss_ell/model.glb
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/perrin-gear.py -- ../GAME-factionless-studio/submissions/perrin_lark/model.glb
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/kell-gear.py -- ../GAME-factionless-studio/submissions/kell_oren/model.glb
+blender -b -t 1 --python-exit-code 1 -P tools/gallery/mavis-gear.py -- ../GAME-production/actor-production/work/actor-drafts/cast/mavis_latch/mavis-latch.glb
 node tools/gallery/check-gear.mjs
-CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb ../GAME-factionless-studio/submissions/perrin_lark/model.glb ../GAME-factionless-studio/submissions/kell_oren/model.glb
+CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb ../GAME-factionless-studio/submissions/perrin_lark/model.glb ../GAME-factionless-studio/submissions/kell_oren/model.glb ../GAME-production/actor-production/work/actor-drafts/cast/mavis_latch/mavis-latch.glb
 ```
