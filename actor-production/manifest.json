@@ -42577,6 +42577,42 @@
     "work/actor-drafts/cast/soren_rooke/individual-design-views/combat.webp": {
       "bytes": 72302,
       "sha256": "2e118ffd7712f3715a389df8b55ab88f647bb1fde65e24c7b8401226d0d33c16"
+    },
+    "work/actor-drafts/cast/tollin_fern/tollin-fern.glb": {
+      "bytes": 24049868,
+      "sha256": "0ef40fae1372ce713768af830b2fe6dfba8967f2a1fcb34e64c36440635b53aa"
+    },
+    "work/actor-drafts/cast/tollin_fern/individual-design-views/concept.webp": {
+      "bytes": 139838,
+      "sha256": "21759935f720eaef4feee6136bda79d01e48678a064776b9e22ec1102fb471ff"
+    },
+    "work/actor-drafts/cast/tollin_fern/visual-release.json": {
+      "bytes": 265,
+      "sha256": "0fce766673761428b59544ed229ea3012172b41f384343f705ade70e2593dd71"
+    },
+    "work/actor-drafts/cast/tollin_fern/webgl-pose-review.json": {
+      "bytes": 312,
+      "sha256": "319fd132af993cb108771022f6415aaa5b2144a1c5a20c2da1573d7c5dd7441f"
+    },
+    "work/actor-drafts/cast/tollin_fern/submission.json": {
+      "bytes": 734,
+      "sha256": "9d7bbc3f047d5faf23d20ea7d2923d68e21f947718dec5614b9ba327b2e0aa59"
+    },
+    "work/actor-drafts/cast/tollin_fern/individual-design-views/front.webp": {
+      "bytes": 60420,
+      "sha256": "36dbd663871be66e475a9b605a21298e7b88faf307b9aee9edaed154a8177b37"
+    },
+    "work/actor-drafts/cast/tollin_fern/individual-design-views/side.webp": {
+      "bytes": 58920,
+      "sha256": "ed8e2e843dba99cf772fddf58c09876a50ba9ab8181f12c6a81a625cb11e2a88"
+    },
+    "work/actor-drafts/cast/tollin_fern/individual-design-views/rear.webp": {
+      "bytes": 55726,
+      "sha256": "1077029516d619833db79585c8c88e4e5473e2cbcd5755815418e685f26b7887"
+    },
+    "work/actor-drafts/cast/tollin_fern/individual-design-views/combat.webp": {
+      "bytes": 56762,
+      "sha256": "7b6d2f3d90fd520f5b3b1a8d16da5056d730cfff7c34f7b79a3b668e9fe09af3"
     }
   }
 }

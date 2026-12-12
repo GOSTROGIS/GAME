@@ -1,0 +1,14 @@
+{
+  "actor": "tollin_fern",
+  "group": "people",
+  "modelSha256": "0ef40fae1372ce713768af830b2fe6dfba8967f2a1fcb34e64c36440635b53aa",
+  "portraitSha256": "21759935f720eaef4feee6136bda79d01e48678a064776b9e22ec1102fb471ff",
+  "views": {
+    "front": "36dbd663871be66e475a9b605a21298e7b88faf307b9aee9edaed154a8177b37",
+    "side": "ed8e2e843dba99cf772fddf58c09876a50ba9ab8181f12c6a81a625cb11e2a88",
+    "rear": "1077029516d619833db79585c8c88e4e5473e2cbcd5755815418e685f26b7887",
+    "combat": "7b6d2f3d90fd520f5b3b1a8d16da5056d730cfff7c34f7b79a3b668e9fe09af3"
+  },
+  "reviewSha256": "1879e0e6f575585aca699314bb1e4d3381e00d2ae9a8db9d4001fd8b280c9d6a",
+  "webglSha256": "e96c1f0ac75c849919f751e21911135a57ca16d7dc6dcd6167307bac74d9fbf1"
+}
