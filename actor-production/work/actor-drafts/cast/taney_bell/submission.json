@@ -1,0 +1,14 @@
+{
+  "actor": "taney_bell",
+  "group": "people",
+  "modelSha256": "f244fb9e8a5b5875648051c7bc399127dc58fc41c7774fe26df93bcf61a5f904",
+  "portraitSha256": "59f580a7560a19d5efef982f94d262535e7f31c3cf3ec61c4774bb75dd4f3aa6",
+  "views": {
+    "front": "1df7de4d099d6e1eb04fb48f55c40c3d2fcee63e9b8edd79a84da52375faf84c",
+    "side": "95c4ff32bb80eeb5c084b630ef4e69cdc120b8144526269614e917b47b3179cc",
+    "rear": "73d0d0b581a8cd503d5aaa3e118a303b0161bb10d00265028e3f9664b064d4bd",
+    "combat": "6b2292b403f23756bb15a332062132a3919ae3787f001d38a81ff9c8e78e20dd"
+  },
+  "reviewSha256": "0d320db6f73e2c60a0de5601000a3845750a2c89a5bd657acdd47eb8a58fba87",
+  "webglSha256": "6c91a21c865a478702498ea6e87a0c992223d289e652eb6ccdd00c5a1bcc86d4"
+}
