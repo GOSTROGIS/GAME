@@ -1,0 +1,50 @@
+{
+  "sha256": "221f2dfff66e26d8c768d4b8b0c25d0ee833e7b8c2bbbe546f0d0e59672222cc",
+  "joint": "Pool",
+  "stats": {
+    "Attack": [
+      8603,
+      9214,
+      10532,
+      8585
+    ],
+    "Hit": [
+      9082,
+      8313,
+      8276,
+      7925
+    ],
+    "Idle": [
+      7389,
+      7918,
+      7421,
+      7433
+    ],
+    "Move": [
+      9125,
+      9292,
+      9103,
+      9391
+    ],
+    "Victory": [
+      8526,
+      7486,
+      9350,
+      8413
+    ],
+    "Yield": [
+      9976,
+      11694,
+      12734,
+      13497
+    ]
+  },
+  "bones": 39,
+  "meshes": 16,
+  "sampledVertices": 21330,
+  "movedVertices": 7218,
+  "peakTravelInModelDiagonals": 0.0662162664595055,
+  "changedPixels": 3354,
+  "modelPixels": 9262,
+  "animationClips": 6
+}
