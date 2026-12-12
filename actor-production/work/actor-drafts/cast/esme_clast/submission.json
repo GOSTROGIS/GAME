@@ -1,0 +1,14 @@
+{
+  "actor": "esme_clast",
+  "group": "people",
+  "modelSha256": "32ab15581cec3bba7d952a450793dfa6cbe6cb7ac117077f963415ecb74d4e8d",
+  "portraitSha256": "c2371adb50b881cc1412e0823f0fb929af0ccc14e2d0751d672fb58761ff46ae",
+  "views": {
+    "front": "54cbf78b23bebdcbf6691a697d776ca1541e61f4a71191a414d6b84fedd9a539",
+    "side": "3b7c9c64be130c68c60210993c39b4d4abcbabb8f134d698fb5059a63f802332",
+    "rear": "5d43ddf9962d2ad4a7e2d78de06cf41720d4c6e5ff05b5834f724a265b89559d",
+    "combat": "0705e63bf604184a064434a551daa945ae910c5b19bc799cc0dd8800effc53c5"
+  },
+  "reviewSha256": "87e05bd944797ba9a769b264d1fdb278981bc25b5be3c0f1d6ff2ed541702cb4",
+  "webglSha256": "a2584de024ebf294f2d42d85e9f270725b71241834d90532806b8eae56dfa496"
+}
