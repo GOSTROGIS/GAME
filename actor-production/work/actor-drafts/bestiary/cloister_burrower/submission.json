@@ -1,0 +1,14 @@
+{
+  "actor": "cloister_burrower",
+  "group": "enemies",
+  "modelSha256": "79e2b5fd81bb2bb03a26b567e20e2827cdc37474cb32a4de4e30ae873d6f8465",
+  "portraitSha256": "5ad2c522096923c69e270ba36d8c7a6e39e1233d5a9edf7abae74563c43e70b9",
+  "views": {
+    "front": "26ae44cd4f00ad9c3d043d029ec817fd647da4363034ffeee578f3970efa826a",
+    "side": "ceb5f9cebb93ee8bfe2e7d7f15a84d26155159811222504b9cfa9b1c476f165a",
+    "rear": "041daec7c22886f08e9ba0c7e5dd89fca39fbdbd497b3201f70553c561fe5781",
+    "combat": "07c9a673e9676e6ac0c04776f285f59ca14c9141c4267f20c3e1e99b71151694"
+  },
+  "reviewSha256": "4a06fea1ab0ce1e10369c327af071aee993322a972f0cdf5b729f5bf052b244d",
+  "webglSha256": "d20638a85c6a7ffaffa615e73ac9a6d8cc34931a4542123cc7fad8f29bfd22f7"
+}
