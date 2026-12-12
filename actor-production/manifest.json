@@ -43981,6 +43981,42 @@
     "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/submission.json": {
       "bytes": 910,
       "sha256": "e4bd815fd8c18fc35bd4ba064ecb9b074ca9df6f4ae999eacc6169d0e26d1888"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/model.glb": {
+      "bytes": 12191948,
+      "sha256": "24ef855bab38f1613a8d0dee032445d103531446a5324ea14fc42ab8cbe6f65e"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/review.json": {
+      "bytes": 370,
+      "sha256": "ae9e23b3a77c6709d64d794417068219d1caa992592ec1f860a54ea224f45a16"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "8ffc3952051a373f422151456fc6b65eb57f8ae21f10c871aa12c94315494334"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "c704b6680c4f6092ba62b5b7f06d95a4ad25d08811b6d3df3c1c87dd860ea2cb"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/front.webp": {
+      "bytes": 95496,
+      "sha256": "93da4b4e5bb428435c88bc59048cb5e9061dcaa059706d8359b1ab706a9f4734"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/side.webp": {
+      "bytes": 80850,
+      "sha256": "82796ab3cd85cef7e63bd501eeedadec72c01ff7eabd0635e3ba0e45fd090ded"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/rear.webp": {
+      "bytes": 90344,
+      "sha256": "25d01d417b7652c3ccd52f6f025aa62a58eba63f78762b10af5e78ba1c374ee8"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/combat.webp": {
+      "bytes": 100066,
+      "sha256": "17886934b4339ed8e6edebfae95eaeefc0ff73fc1992734ed6d68207d3459a72"
+    },
+    "work/actor-drafts/register/nabroth/courtyard/submission.json": {
+      "bytes": 849,
+      "sha256": "c9f49f43d4531193d9a00c82b3f2e1d327862af5404d85178612a293f18d7be1"
     }
   }
 }
