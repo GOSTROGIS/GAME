@@ -1,12 +1,12 @@
 {
-  "sha256": "5054dc0902b0e87de2e67266d2b7c490117fb8ccb0beded033cda822cadb53ca",
+  "sha256": "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e",
   "joint": "Head",
   "bones": 27,
   "meshes": 8,
   "sampledVertices": 45726,
   "movedVertices": 5085,
   "peakTravelInModelDiagonals": 0.1232337338969774,
-  "changedPixels": 4861,
-  "modelPixels": 12492,
+  "changedPixels": 4843,
+  "modelPixels": 12517,
   "animationClips": 6
 }
