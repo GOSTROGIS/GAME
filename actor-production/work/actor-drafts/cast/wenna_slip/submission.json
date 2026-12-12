@@ -1,0 +1,14 @@
+{
+  "actor": "wenna_slip",
+  "group": "people",
+  "modelSha256": "e5143ec32845a828d650a8dedc06cb4a22b73739e22e788e5df5c9ea58f1bbc7",
+  "portraitSha256": "f5a0c2f305d45a2b803a3bf13e37b36401f58c229eaf7a1312941dbd56d92373",
+  "views": {
+    "front": "1862ea3dba3ba0b7631c0c41833b3e39d6dfb77403edf4b90fe4b6cacef5d365",
+    "side": "83d3c1e2307e63b61c0b3a4763f21388de65d8c988286a2e5f2224e263dba088",
+    "rear": "4ce12dddd4cb77e60c2900c0784989617ba2164ef8ebe1ff4f71b5a37ced62a1",
+    "combat": "84bf67db4852367c65634de6b0bda68ef9f2b88688ecee5f0449947abfb1ce33"
+  },
+  "reviewSha256": "1f9f11f702c56638978e587084791466f6d340f27a7f570ed7fcafe9eef016a4",
+  "webglSha256": "203fffcb22fa27f1380ad4a4e5097d418300c8e178d9a4308cbc0a58a5d98c22"
+}
