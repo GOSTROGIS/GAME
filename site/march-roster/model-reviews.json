@@ -78,17 +78,17 @@
     "sheetSha256": "a4df2a4efff2532477b1f87c12cd52781b22e032dc7382f7e1279221e6736e8a"
   },
   "bestiary/tallow_flutter": {
-    "sha256": "310b6bd68893ac49eb47a0bf653c073dbeda3b919f607a8bfd4922c38bd5dcbd",
+    "sha256": "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9",
     "portraitSha256": "11c4b8bdcc6d8758edbdd2cc81cf3705560ea1e0ef9b03e1a027d53af6ff8441",
-    "silhouette": "Four scalloped leaves carry the dark eyespots, raised veins, hanging wax drops and two combed antennae. The hindwings sweep farther back, with their own hinges.",
-    "rear": "The wax membranes use the reverse painting. Separate upper and lower panels leave air between the folds in profile. The central mantle retains some projection stretching.",
+    "silhouette": "Restored the four lacquer eyespots on the scalloped leaves. The hindwings trail the leading pair, and eight wax beads gather and fall on separate arcs. The wax is part of the gallery clip.",
+    "rear": "The reverse painting wraps the membranes. The rear angle shows the falling beads flatten into pools. The central mantle retains some projection stretching.",
     "views": {
-      "study": "eb01c6a2963d1ed60f00c35ef911d8404fc1ed8942eed72e8a944e088141a3ad",
-      "side": "7cf088dc3587333d6894fde65f129ee218af009cb32aa43e2a3a3ce31ce35890",
-      "rear": "694acc47dc129eed14fee4000b2a3559e53f4cce5917bebb09a086e77e9caa59",
-      "combat": "034fa510d262630774bfc54ea980aa0b9527f51607acbddd749e0e539d530730"
+      "study": "2e2be74b3cd0360a16504328a75bd0eb3f4e4630e359094346c1b769a03e09af",
+      "side": "056833768af80ed123725a9f0add1d6658ef41ebef993b8dc4e1bdb745154fc3",
+      "rear": "c03ca0aa81b08619e1272d59aee8629cc3b46c4d04958f573bd9089ef9edbe42",
+      "combat": "f3ec923cbba6f4ea61aee458ba6646134105138912ee8be49f6e43a0891f2d18"
     },
-    "sheetSha256": "32ccfd1c6ffa525e99efd237a37568fcb6fff2ceaea2e0ba21974ae9c99be733"
+    "sheetSha256": "2798697bd156da528e60ebaf02db4729f6dfebd1c6444d0ab5d5ad0bfc8ce0e9"
   },
   "cast/mira_croft": {
     "sha256": "bd661a79c5fce0efb9d6174b694d3b25ffd544e3caca591397fda5eef51958ac",

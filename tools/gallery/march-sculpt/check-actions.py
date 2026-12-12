@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "tallow_flutter": (72, 21, 54, 14, 46, 36),
     "alma_tern": (78, 26, 38, 15, 46, 38),
     "joss_ell": (70, 24, 32, 14, 50, 34),
     "mavis_latch": (88, 32, 44, 17, 60, 42),
@@ -36,7 +37,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {"alma_tern", "joss_ell", "una_dorr", "halric_penn", "mavis_latch"}
-if grounded or actor in {"chimney_kite", "rooftile_lurker"}:
+if grounded or actor in {"chimney_kite", "rooftile_lurker", "tallow_flutter"}:
     bodies = [
         (o, np.empty(len(o.data.vertices) * 3, dtype=np.float32))
         for o in scene.objects
@@ -105,6 +106,19 @@ for name, count in timings.items():
     assert "Head" in moving, (name, moving)
     if name == "Attack":
         assert all(prop in moving for hand, prop in grips), (name, moving)
+    if actor == "tallow_flutter" and name == "Attack":
+        # Every bead must grow at the rim, fall and spread at floor height.
+        impacts = []
+        for i in range(8):
+            bead = "Wax." + str(i)
+            matrices = np.array([f[bead] for f in frames]).reshape(-1, 4, 4)
+            heights = matrices[:, 2, 3]
+            widths = np.linalg.norm(matrices[:, :3, 0], axis=1)
+            assert max(heights[widths > 0.9]) > 0.1, bead
+            contact = np.flatnonzero((heights < 0.004) & (widths > 2))
+            assert len(contact) >= 3, bead
+            impacts.append(contact[0])
+        assert max(impacts) - min(impacts) >= 5, impacts
     if actor == "bread_mite_swarm":
         assert all("Nymph_" + str(i) in moving for i in range(11)), (name, moving)
     if name in ("Idle", "Move", "Attack", "Hit"):

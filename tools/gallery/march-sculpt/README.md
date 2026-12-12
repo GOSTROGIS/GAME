@@ -17,7 +17,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Shutter Gnawer | enemy | gnawer.py | Head and Tail curl |
 | Rooftile Lurker | enemy | lurker.py | Alarm.1 and Hook |
 | Chimney Kite | enemy | kite.py | Fork.1 and Wing.1 |
-| Tallow Flutter | enemy | tallow.py | Hindwing.1 |
+| Tallow Flutter | enemy | tallow.py | Hindwing.1 and Wax.4 |
 
 For trades.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The four traders share the facial mesh topology and use their own painted landmarks and texture.
 
@@ -58,6 +58,10 @@ For interactive editing, open the restored blend and run the sculpt script witho
 
 [Watch the tile warning](../../../docs/animation/rooftile-lurker.gif). Two rows of plates rise before the slide. Check the forefeet on landing and the spurs along the hooked tail. Both this model and Shutter Gnawer use stride.py for leg placement.
 
+## Tallow Flutter
+
+[Watch the wax drop](../../../docs/animation/tallow-flutter.gif). The hindwings fold after the upper wings. Eight beads follow the moving scalloped edges until release, then retain their launch velocity and fall under gravity. Check frame 40 for the flattened pools. The drops are visual only and have no assigned gameplay collision.
+
 ## Chimney Kite
 
 [Watch the fork close before the dive](../../../docs/animation/chimney-kite.gif). The painting shows the bird looking over its shoulder. The head turns into flight in Attack, then returns to its watch pose after the flare. The talons sit above the two streaming feathers. Allow space beneath the feet when placing the bird on a chimney.
@@ -75,7 +79,7 @@ Run hearthmere.py on each restored studio scene. It builds on alma.py and studio
 
 ## Check exported actions
 
-Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker and Kite are checked for floor penetration. The four traders and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
+Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The four traders and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
 
 ```sh
 blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/mavis_latch/model.glb || exit 1
@@ -83,7 +87,7 @@ for actor in alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite; do
+for actor in cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

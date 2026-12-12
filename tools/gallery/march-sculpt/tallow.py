@@ -17,6 +17,10 @@ bpy.context.view_layer.objects.active = rig
 rig.select_set(True)
 bpy.ops.object.mode_set(mode="EDIT")
 bones = rig.data.edit_bones
+for i in range(8):
+    drop = bones.new("Wax." + str(i))
+    drop.head = (0, 0, 0)
+    drop.tail = (0, 0.025, 0)
 for side in [-1, 1]:
     hinge = bones["Wing." + str(side)]
     hinge.head = Vector((0.087 + 0.031 * side, -0.018, 0.53))
@@ -86,6 +90,7 @@ def oval(center, r, mat):
     )
 
 
+drops = []
 for s in (-1, 1):
     for hind in [True, False]:
         brush.bone = ("Hindwing." if hind else "Wing.") + str(s)
@@ -115,11 +120,11 @@ for s in (-1, 1):
             j, i = divmod(loop.vertex_index, 81)
             u, v = i / 80, j / 18
             if hind:
-                px = 250 + 103 * u - 32 * v * u
-                py = 116 + 122 * u + v * (30 + 50 * sin(pi * u))
+                px = 238 + 114 * u - 31 * v * u
+                py = 138 + 102 * u + v * (30 + 59 * sin(pi * u))
             else:
-                px = 239 + 153 * u - 27 * v * u
-                py = 72 + 90 * u * u + v * (33 + 53 * sin(pi * u))
+                px = 240 + 151 * u - 19 * v * u
+                py = 66 + 83 * u * u + v * (32 + 59 * sin(pi * u))
             uv.data[loop.index].uv = ((px if s == 1 else 420 - px) / 420, 1 - py / 420)
         brush.tube(
             "Costa", lambda t: leaf(t, 0), lambda t: 0.004 * (1 - 0.7 * t), horn, 54
@@ -133,6 +138,23 @@ for s in (-1, 1):
                 vein,
                 22,
             )
+        # Follow the actual surface on both sides. A broken lacquer ring
+        # preserves the original vein pattern through the middle of the spot.
+        for face in [-1, 1]:
+
+            def ring(t, v):
+                a = 2 * pi * t
+                r = (
+                    (0.31 if hind else 0.65)
+                    + (0.69 if hind else 0.35) * v
+                    + 0.046 * sin(11 * a)
+                    + 0.052 * cos(7 * a)
+                )
+                u = (0.68 if hind else 0.56) + 0.111 * r * cos(a)
+                w = (0.62 if hind else 0.45) + 0.192 * r * sin(a)
+                return leaf(u, w) + Vector((0, 0.0023 * face, 0))
+
+            brush.grid("Oil ring", ring, 54, 5, black)
         for i in range(18):
             u = 0.14 + 0.84 * (i + rng.random()) / 18
             p = leaf(u, 1)
@@ -144,7 +166,13 @@ for s in (-1, 1):
                 wax,
                 8,
             )
-            oval(p + Vector((0.003 * s, 0, -length)), (0.0028, 0.0028, 0.005), wax)
+            tip = p + Vector((0.003 * s, 0, -length))
+            oval(tip, (0.0028, 0.0028, 0.005), wax)
+            if i in (7, 14):
+                drops.append((brush.bone, tip))
+                brush.bone = "Wax." + str(len(drops) - 1)
+                oval(tip, (0.011, 0.011, 0.011), wax)
+                brush.bone = drops[-1][0]
     brush.bone = "Head"
 
     def feeler(t):
@@ -297,4 +325,142 @@ for row in range(8):
                 1 - (0.134 + 0.066 * row + 0.123 * j / 12),
             )
 
-finish(o, rig, Path(sys.argv[-1]).resolve() if "--" in sys.argv else None)
+# Seat the drops on the rims in the unanimated bind pose too.
+bpy.context.view_layer.objects.active = rig
+bpy.ops.object.mode_set(mode="EDIT")
+for i, (_, tip) in enumerate(drops):
+    rig.data.edit_bones["Wax." + str(i)].translate(tip)
+bpy.ops.object.mode_set(mode="OBJECT")
+finish(o, rig, None)
+from performance import bake, X, Y, Z, Q, V
+
+# The falling drops use world-space bones. Store the wing-tip path until
+# release, then carry that velocity into free fall and flatten on contact.
+released = {}
+
+
+def pose(name, t, p, key, beat):
+    flutter = name == "Move"
+    rest = name == "Idle"
+    heat = beat("Attack", 0, 0.33, 0.54, 0.79)
+    lift = beat("Attack", 0.19, 0.42, 0.76, 1)
+    shake = beat("Attack", 0.34, 0.44, 0.57, 0.69)
+    flinch = beat("Hit", 0, 0.22, 0.34, 1)
+    fan = beat("Victory", 0.05, 0.43) - 0.29 * beat("Victory", 0.54, 0.94)
+    curl = beat("Yield", 0.11, 0.85)
+    wave = (
+        sin(3 * p) * flutter
+        + 0.28 * sin(2 * p) * rest
+        + 0.34 * sin(4 * p) * fan
+        + 0.6 * sin(5 * p) * shake
+    )
+    high = (
+        0.096 * flutter
+        + 0.135 * lift
+        + 0.029 * fan
+        + 0.034 * flinch
+        + 0.009 * (1 - cos(p)) * rest
+    )
+    shift = (
+        Z * (high + 0.035 * sin(3 * p - 0.54) * flutter)
+        + Y * (-0.075 * lift + 0.055 * flinch)
+        + X * (0.032 * sin(p) * flutter)
+    )
+    root = Q(Z, 0.13 * flinch + 0.075 * sin(p) * flutter + 0.045 * rest * sin(p))
+    key("Root", root, shift)
+    key(
+        "Head",
+        Q(
+            X,
+            -0.19 * heat
+            + 0.13 * lift
+            - 0.14 * flinch
+            - 0.13 * fan
+            + 0.21 * curl
+            + 0.037 * sin(p),
+        )
+        @ Q(Z, 0.098 * rest * sin(2 * p)),
+    )
+    key("Tail", Q(Y, 0.11 * wave - 0.08 * heat + 0.15 * curl))
+    transforms = {}
+    for s in (-1, 1):
+        k = str(s)
+        front = "Wing." + k
+        hind = "Hindwing." + k
+        a = Q(Z, s * (0.55 * wave + 0.27 * heat - 0.46 * flinch + 0.81 * curl)) @ Q(
+            Y, s * (-0.49 * wave - 0.54 * lift + 0.28 * heat - 0.57 * fan + 0.32 * curl)
+        )
+        b = Q(
+            Y,
+            s
+            * (
+                0.22 * wave
+                + 0.22 * heat
+                - 0.17 * lift
+                + 0.22 * curl
+                - 0.18 * flutter * cos(3 * p)
+            ),
+        ) @ Q(Z, -s * 0.15 * wave)
+        key(front, a)
+        key(hind, b)
+        transforms[front] = (a, Q())
+        transforms[hind] = (a, b)
+        for j in range(3):
+            key(
+                "Leg." + k + "." + str(j),
+                Q(
+                    X,
+                    (0.22 * lift + 0.17 * flutter + 0.05 * wave) * (-1 if j == 2 else 1)
+                    + 0.073 * flinch,
+                ),
+                Z * (0.008 * curl),
+            )
+    for i, (parent, tip) in enumerate(drops):
+        a, b = transforms[parent]
+        base = rig.data.bones[parent].head_local
+        pivot = rig.data.bones["Wing." + parent.split(".")[1]].head_local
+        origin = rig.data.bones["Root"].head_local
+        attached = (
+            shift
+            + origin
+            + root @ (pivot + a @ (base + b @ (tip - base) - pivot) - origin)
+        )
+        frame = round(t * 54)
+        release = 21 + (3 * i) % 10
+        scale = V((0.0001,) * 3)
+        point = attached
+        if name == "Attack":
+            if frame < release:
+                released[i] = (point, None)
+                size = max(0.0001, min(1, (frame - release + 10) / 10))
+                scale = V((size, size, 1.6 * size))
+            else:
+                prev, velocity = released[i]
+                if velocity is None:
+                    velocity = (attached - prev) * 24
+                    prev = attached
+                    released[i] = (prev, velocity)
+                dt = (frame - release) / 24
+                z = 0.003
+                duration = (
+                    velocity.z + (velocity.z**2 + 19.62 * (prev.z - z)) ** 0.5
+                ) / 9.81
+                u = min(dt, duration)
+                point = prev + velocity * u - Z * 4.905 * u * u
+                if dt < duration:
+                    scale = V((1, 1, min(1.6, point.z / 0.011)))
+                else:
+                    size = max(0.0001, min(1, (dt - duration) * 24, (51 - frame) / 6))
+                    scale = V((2.65 * size, 2.08 * size, 0.21 * size))
+                if frame >= 51:
+                    point = attached
+                    scale = V((0.0001, 0.0001, 0.00016))
+        bone = "Wax." + str(i)
+        key(bone, Q(), point - tip)
+        control = rig.pose.bones[bone]
+        control.scale = scale
+        control.keyframe_insert("scale", frame=round(t * counts[name]))
+
+
+counts = dict(Idle=72, Move=21, Attack=54, Hit=14, Victory=46, Yield=36)
+bake(rig, tuple(counts.values()), pose)
