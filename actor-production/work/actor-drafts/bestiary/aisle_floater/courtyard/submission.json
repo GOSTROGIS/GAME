@@ -1,0 +1,13 @@
+{
+  "sha256": "0e2ff059274b90ed7e4025148b8d89dfa81ff1f70a6116fc285ef6714666a95d",
+  "portrait": "assets/bestiary/forms/drowned-parish/aisle-floater-v1.png",
+  "portraitSha256": "a11fa21be7a6379623fceda699ec32145ca96b75e67531cb26111eff0aec9736",
+  "silhouette": "A blank convex mask hangs within a halo of pins. The warped pew boards clear the ribbed torso on both ends. The ribbons splay into depth behind the arms, closing around a narrower silhouette at the side.",
+  "rear": "A column of tarnished studs runs down the hollow back. The two waterlines remain distinct across the streamers. The mask and halo overlap in direct profile.",
+  "views": {
+    "study": "aacd3090052261cac38229492d139dbd27976bccd559cea8e5d54e2d0018e790",
+    "side": "edbdb5e89dc83859ae7f71dbf7837b3ea10b3f45199101185b6cdb38934939a7",
+    "rear": "28ee6b47fe2453e468c475057e1224098addd05a14a1f098dcbc07be939244ae",
+    "combat": "d3587ac9e3827dbbc1a9d19ba1987559c1a6c9ad078fd39dfcf0c55276d0ab04"
+  }
+}
