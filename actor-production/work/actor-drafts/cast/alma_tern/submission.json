@@ -1,0 +1,14 @@
+{
+  "actor": "alma_tern",
+  "group": "people",
+  "modelSha256": "b00339c21c0ce7132f9ce178f39013b54d19e6eb71ac469c01cd0b7ef353cd9d",
+  "portraitSha256": "e557b1f077501d4f957992297b1b0becd51b9a49d9f6ef662fc5a104690c39f9",
+  "views": {
+    "front": "0d261fbbc2d8afba2afae9f12cc481de8d7cf25b9ac5cba74480b61457f85fea",
+    "side": "c5847f8acb7ad367960e06a2486864a4b810d2403de0c687722918070832e828",
+    "rear": "12422cab7390f355562a91a28abe4bcd29bdfdfff57285f1d326765d6e48a797",
+    "combat": "d21c25b4c8b3a49ad8fb25f8e51665927515d2e77b025ddeb9b561e0519471d4"
+  },
+  "reviewSha256": "c96505f1e8b11cf934e0e6200e8391aeac5a3b7900b718b5b461cd752bfa1eac",
+  "webglSha256": "1cda25a39fad532ab60355bdce3fa576987d7ce4fb2d0899e679205cb6329f9c"
+}

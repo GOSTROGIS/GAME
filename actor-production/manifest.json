@@ -31639,8 +31639,8 @@
       "bytes": 273
     },
     "work/actor-drafts/cast/alma_tern/alma-tern.glb": {
-      "bytes": 893028,
-      "sha256": "350c26da88be73bf16fada700de9ee1a1dced37b3dbc9431ef63a35f44b4f62e"
+      "bytes": 3403172,
+      "sha256": "b00339c21c0ce7132f9ce178f39013b54d19e6eb71ac469c01cd0b7ef353cd9d"
     },
     "work/actor-drafts/cast/alma_tern/individual-design-views/concept.webp": {
       "bytes": 168596,
@@ -31655,16 +31655,16 @@
       "sha256": "059968098479d9fff494074ac30794b6775266bc85354e5353dc6583b426381e"
     },
     "work/actor-drafts/cast/alma_tern/individual-design-views/side.webp": {
-      "bytes": 7612,
-      "sha256": "1aecd4b61af52c167805f25885b0429b33b931a176e8daf52717e4233bee09e6"
+      "bytes": 40724,
+      "sha256": "c5847f8acb7ad367960e06a2486864a4b810d2403de0c687722918070832e828"
     },
     "work/actor-drafts/cast/alma_tern/individual-design-views/rear.webp": {
-      "bytes": 10316,
-      "sha256": "ba17fd447becc410f5367e22d166bd9e4a070e92d62735e35f208599162de5a1"
+      "bytes": 55878,
+      "sha256": "12422cab7390f355562a91a28abe4bcd29bdfdfff57285f1d326765d6e48a797"
     },
     "work/actor-drafts/cast/alma_tern/individual-design-views/combat.webp": {
-      "bytes": 9390,
-      "sha256": "44bb4611f7f5ed98c2a892a0ee0548282991898df81170407b168405d6031f3d"
+      "bytes": 49320,
+      "sha256": "d21c25b4c8b3a49ad8fb25f8e51665927515d2e77b025ddeb9b561e0519471d4"
     },
     "work/actor-drafts/cast/joss_ell/joss-ell.glb": {
       "bytes": 970528,
@@ -32839,8 +32839,8 @@
       "sha256": "702ed424f5c93714dabb8edd4088ec4972b29c2e60f37b72909968cceb4a9549"
     },
     "work/actor-drafts/cast/alma_tern/webgl-pose-review.json": {
-      "bytes": 323,
-      "sha256": "5e5ad5931f048531dbf2c574444deec5de8da14245e3681f7a1f771bfd45f8bc"
+      "bytes": 309,
+      "sha256": "174e807e2c877ffea2f1881f460aab177649e34cef1b4c54d0b11357946c96f0"
     },
     "work/actor-drafts/cast/joss_ell/webgl-pose-review.json": {
       "bytes": 321,
@@ -35261,6 +35261,18 @@
     "work/march-handoff/candidate-runtime-checks.json": {
       "bytes": 77751,
       "sha256": "22c87b4c1cef41113ba67b07403f08f5e683d653f9cfaa0cd52c4d5961a103b0"
+    },
+    "work/actor-drafts/cast/alma_tern/visual-release.json": {
+      "bytes": 483,
+      "sha256": "11ef4a54fb4da880be371cacfde642a9a05b8d14057a3fd6eb74f1aac2ed610a"
+    },
+    "work/actor-drafts/cast/alma_tern/submission.json": {
+      "bytes": 732,
+      "sha256": "3ca8a80d353695ed77ddea7f3483ff9982165e90f2b1873f1ca36e6fed04cc4a"
+    },
+    "work/actor-drafts/cast/alma_tern/individual-design-views/front.webp": {
+      "bytes": 61152,
+      "sha256": "0d261fbbc2d8afba2afae9f12cc481de8d7cf25b9ac5cba74480b61457f85fea"
     }
   }
 }
