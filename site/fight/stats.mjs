@@ -49,7 +49,12 @@ const fieldForms = {
   vessel:'fleet_one_shadow',
   // Two envoys share one coat and a knotted spine. Their combined weight
   // resists stagger and their opposing strides slow each change of direction.
-  paired:'armistice_giant'
+  paired:'armistice_giant',
+  // The six feet carry an ox-sized grub. Its tiled belly absorbs blows,
+  // while a full roll hits harder than an unarmoured worm.
+  grub:'hearthworm',
+  // Six hooves brace a narrow torso. The cope adds no armour.
+  hexapod:'vathriel'
 };
 for (const [form,ids] of Object.entries(fieldForms)) {
   for (const id of ids.split(' ')) forms.set(id,form);
@@ -94,6 +99,8 @@ rate('bastion',6,4,-2,6);
 rate('wheel',1,1,3,0);
 rate('vessel',4,1,1,3);
 rate('paired',4,2,-1,5);
+rate('grub',3,3,-1,5);
+rate('hexapod',3,0,2,3);
 
 function actorId(actor){
   const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;
@@ -106,6 +113,11 @@ export function beastAnatomy(actor){
   if(!form) return null;
   if(!ratings.has(form)) throw RangeError('Unrated beast form '+form);
   return {...ratings.get(form)};
+}
+
+// Named bosses retain their anatomy but use training instead of beast tiers.
+export function hasBeastVariants(actor){
+  return !legacyProfiles[actorId(actor)]?.training && !!beastAnatomy(actor);
 }
 
 // The first ten investments pay in full, the next twenty at half value,
@@ -135,7 +147,7 @@ export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,cus
   const {vigor,endurance,strength,dexterity,resolve,focus}=points;
   const {mass=0,plating=0,agility=0,impact=0}=anatomy??{};
   // Trained bosses already gain stats from their allocated ranks.
-  const rank=anatomy?tier-1:0;
+  const rank=anatomy&&!training?tier-1:0;
   const bonus=key=>{
     const value=gear[key]??0;
     if(!Number.isFinite(value)) throw TypeError('Invalid gear bonus '+key);

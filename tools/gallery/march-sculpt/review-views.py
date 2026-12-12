@@ -1060,8 +1060,33 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.68 if name != "combat" else 0.798))
             * 3
         )
+    if path.name == "hearthworm":
+        a = {"front": -0.289, "side": 0.716, "rear": 2.955, "combat": -1.79}[name]
+        c.data.ortho_scale = (
+            4.76 if name == "front" else 5.81 if name == "side" else 5.29
+        )
+        p = Vector((0.475, 0.32, 0.851))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.205 if name != "combat" else 0.621))
+            * 3
+        )
+    if path.name == "maud_trefoil":
+        p = Vector((0, -0.507, 0.925) if name == "combat" else (0, -0.074, 0.914))
+        c.data.ortho_scale = 2.179 if name == "combat" else 2.075
+        a, z = {
+            "front": (-0.423, 0.142),
+            "side": (1.57, 0.107),
+            "rear": (2.865, 0.102),
+            "combat": (-0.765, 0.177),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "romi_hay" and name == "combat":
         c.data.ortho_scale *= 1.24
+    if path.name == "vathriel":
+        p = Vector((0.054, -0.176, 1.739))
+        c.data.ortho_scale = 4.27
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.119)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

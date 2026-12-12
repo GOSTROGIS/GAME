@@ -6,7 +6,7 @@ import order from '../../packages/content/src/saint-procession.json' with {type:
 import frontier from '../../packages/content/src/frontier-bestiary.json' with {type:'json'};
 import catalog from '../../site/model-catalog/catalog.json' with {type:'json'};
 import {BESTIARY} from '../../packages/content/src/bestiary.data.js';
-import {attributes, baseRank, maxRank, battleStats} from '../../site/fight/stats.mjs';
+import {attributes, baseRank, maxRank, battleStats, hasBeastVariants} from '../../site/fight/stats.mjs';
 import {progression, allocate, cost} from '../../site/fight/growth.mjs';
 
 test('unspecialized legacy yard values are exact',()=>{
@@ -125,6 +125,21 @@ test('rank costs are reversible, bounded and cannot overspend the victory balanc
   assert.deepEqual(progression(full),full);
 });
 
+test('register citizens, rolling companions and trained bosses use separate growth rules',()=>{
+  for(const growth of [{},{vigor:14,dexterity:8},{strength:50,endurance:50}]){
+    assert.deepEqual(battleStats('register/maud_trefoil',{growth,tier:4}),battleStats('alma_tern',{growth}));
+  }
+  assert(!hasBeastVariants('maud_trefoil'));
+  assert(hasBeastVariants('register/hearthworm'));
+  assert(!hasBeastVariants('register/vathriel'));
+  const grub=battleStats('hearthworm'),prince=battleStats('vathriel');
+  assert.equal(grub.anatomy.form,'grub');
+  assert(battleStats('hearthworm',{tier:4}).hp>grub.hp);
+  assert.equal(prince.anatomy.form,'hexapod');
+  assert.equal(prince.level,11);
+  assert.equal(battleStats('vathriel',{tier:4}).level,41);
+});
+
 test('boss training purchases ordinary growth and preserves the humanoid cap',()=>{
   for(const [id,profile] of Object.entries(legacyProfiles)){
     if(!profile.training)continue;
@@ -134,7 +149,8 @@ test('boss training purchases ordinary growth and preserves the humanoid cap',()
       const growth=Object.fromEntries(attributes.map(key=>[key,(profile.training[key]??0)*tier]));
       const actual=battleStats(id,{tier});
       assert.equal(actual.level,1+ranks*tier);
-      assert.deepEqual(actual,{...battleStats('alma_tern',{growth}),tier});
+      const base=actual.anatomy?id:'alma_tern';
+      assert.deepEqual(actual,{...battleStats(base,{growth,custom:true}),tier});
       const cap=Object.fromEntries(attributes.map(key=>[key,maxRank-actual.attributes[key]]));
       const full=battleStats(id,{tier,growth:cap});
       assert(attributes.every(key=>full.attributes[key]===maxRank));

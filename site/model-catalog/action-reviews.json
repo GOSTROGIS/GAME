@@ -208,5 +208,47 @@
       "combat": "59d4833051d5e8bd22f2e8f2365f720c867eb524525ba8d06ed3cd17ce3fafdd"
     },
     "sheetSha256": "5637b7db2d7adea93333c3af5a61adb1dcce3ccaa7ddf1f2faaccbd11d44f67c"
+  },
+  "register/hearthworm": {
+    "sha256": "0a50f92c08f46411a0e57d1416522bb469e7404055455454b964e8220f0a4a3b",
+    "portrait": "site/factions/ninth_hour/hearthworm.png",
+    "portraitSha256": "30cb053b818199b69e194181eee249721a70bcebc8d20df9a3869ef2c2753a25",
+    "silhouette": "Soot-dark folds rise behind the slatted grate. Brass mandibles, a hot seam under the flank and six squat coal feet stay distinct against the tiled belly.",
+    "rear": "The side view gives each plate a raised edge. The hot seams narrow towards an upturned dark tip, with open ground below the tail in the rear view.",
+    "views": {
+      "study": "1bed67ace459b6cac2b0f5abfc5f57cbf26d13eb1ff0d712556b1aaf6aabd546",
+      "side": "81439318c8d794a85b562acc67037996ac537144794e192edccbbc764fe7f68f",
+      "rear": "27fae5abc087daae0387bd24afe1adf5045f480673296eaf1189a2e9a02d77d7",
+      "combat": "d54f02fa48b869fab12052f8d73fd7a490401651b948d047eaae25ca570cc4f2"
+    },
+    "sheetSha256": "2fac543e74085fa04fb47f64aa3de7d8381cc9a1ae48f18f77c3258c6731175c"
+  },
+  "register/maud_trefoil": {
+    "sha256": "3eb6cb22d2ddf1e17480323a738f27bbdef5bb8a858228e16ffe83aecca2ad84",
+    "portrait": "site/factions/pelt_court/maud_trefoil.png",
+    "portraitSha256": "c42df9923596fa8bf083fc9f009ce5a59c68227ec704f75a12943f72df16579f",
+    "silhouette": "A long white blaze splits the black mask. The crimped ruff stands free of the velvet shoulder cape and leaves the fine whiskers visible. The writs and hanging wax pan read separately.",
+    "rear": "The embroidered shoulder hem covers the back seam above a belt with clover studs. In profile the mantle drops into a short train. Both suspension chains remain visible in the three-quarter view.",
+    "views": {
+      "study": "c38c3e8da709512c0dc80f89bb3c5addb27b35e49438016a4d7f07e550b8124f",
+      "side": "9686392a8224f77111bf012c55b22abaf23de0f231437c19e08d5335cb9a7de7",
+      "rear": "62ec0e52911a6ac20939bcb920b9bbc22f7aebf24bc3f1b6bf72a62b3c30cbce",
+      "combat": "398aad1e6cd5c00a666877abef2af934bf4f6666f5305f53ccfe34f19039b74f"
+    },
+    "sheetSha256": "38d49a8d3436390afa8f48d33657b36c8db3f57633d5b776aa31f170ba6f118d"
+  },
+  "register/vathriel": {
+    "sha256": "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f",
+    "portrait": "site/factions/ninth_hour/vathriel.png",
+    "portraitSha256": "727a5648349a59351f6e30555a9ecfab9ca76a40561bac2ed0e73a46e07f3a53",
+    "silhouette": "The smaller horned face sits inside the long open jaw. The outer brow, ring and teeth frame it above the stolen register. The six hooves spread below separate points of the cope.",
+    "rear": "An embroidered panel descends between the shoulders to a tassel. The side view separates the book, tattered sleeves, upper jaw and long split fabric from the raised wrist.",
+    "views": {
+      "study": "29ee800bc6e19479a8da79bd347532b3454c5f4f737316d2f2a80735e89c8a35",
+      "side": "3bcbdddd134d1be347a3bb1f815d8613d15c1650102f7ae9f9ffc30a8c9d5568",
+      "rear": "9e5d546c978e864505b75504d0cd4fd9d6e49202770c8d6a8b4c720f98840f15",
+      "combat": "8c3e1e56512860565410271693f8fdd0f0bd5f8ea20987274a35e357094762e0"
+    },
+    "sheetSha256": "bfcf905fea9a04490b3d94478104ae55243908e0f51f4ea16e6ce9c192d5d49f"
   }
 }

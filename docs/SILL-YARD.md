@@ -178,6 +178,16 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-mirror.jpg) · [Player views](yard-mirror-players.jpg)
 
+## The stolen discharge book
+
+[Hearthworm](animation/hearthworm.gif) · White tiles kindle in sequence before the roll on frame 54.
+
+[Maud Trefoil](animation/maud-trefoil.gif) · The cuff rises first. The wax pan reaches the end of its chain on frame 38.
+
+[Vathriel](animation/vathriel.gif) · The little mouth sings inside the larger jaw. The book answers with a line of fire on frame 46.
+
+[Impact frames](yard-hearthworm.jpg) · [Player views](yard-hearthworm-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

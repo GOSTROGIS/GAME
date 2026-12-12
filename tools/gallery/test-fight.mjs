@@ -47,7 +47,7 @@ assert.equal(entry(sample.sha256,{...sample.frames,Victory:0}),null);
 assert.throws(()=>encounter('unreviewed'));
 for(const [id,profile] of Object.entries(legacyProfiles)){
   const beast=BESTIARY.some(row=>row.id===id)||procession.beasts.some(row=>row.id===id);
-  const key=(beast?'bestiary/':'cast/')+id;
+  const key=(profile.register?'register/':beast?'bestiary/':'cast/')+id;
   const model={sha256:'revision',webgl:true,model:'fixture.glb'};
   const frames={...sample.frames,Attack:profile.move[0]+12};
   const trial=(review,ledger)=>yardEntry({id,...profile},profile.group,model,review,ledger,'test');
@@ -272,7 +272,7 @@ for(const [playerId,kit] of Object.entries(fighters)){
   const {player:p,enemy:e}=w;
   assert.equal(p.stats.attributes.vigor,60,playerId);
   assert.equal(p.stats.attributes.strength,10,playerId);
-  assert.equal(p.stats.tier,p.stats.anatomy?3:1);
+  assert.equal(p.stats.tier,p.stats.anatomy&&kit.group!=='bosses'?3:1);
   assert.equal(e.stats.tier,1);
   assert.notEqual(p.stats.attributes,e.stats.attributes);
   assert.equal(p.stats.name,kit.name);

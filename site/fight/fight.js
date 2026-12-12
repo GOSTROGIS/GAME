@@ -4,7 +4,8 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { encounter,step,opponents,fighters } from './encounter.mjs';
 
 import { createWhistle } from './whistle.mjs';
-import { ranksPerTier } from './legacy-opponents.mjs';
+import { hasBeastVariants } from './stats.mjs';
+import { legacyProfiles, ranksPerTier } from './legacy-opponents.mjs';
 import { createWardrobe } from './gear-ui.mjs';
 import { createGrowth } from './growth.mjs';
 import { beastRegions, beastTiers, applyBeastVariant } from './beast-variants.mjs';
@@ -16,7 +17,7 @@ const chooser=find('opponent'),region=find('region'),tier=find('tier');
 const player=find('player'),playerRegion=find('player-region'),playerTier=find('player-tier');
 const saveKey='hollow-march:yard-player:v1';
 const params=new URLSearchParams(location.search);
-for(const [id,label] of [['people','Factionless'],['cast','Cast'],['enemies','March beasts'],['mutants','The Washhouse Kin'],['bosses','Bosses'],['bestiary','Field guide']]){
+for(const [id,label] of [['people','Factionless'],['cast','Cast'],['register','Registers'],['enemies','March beasts'],['mutants','The Washhouse Kin'],['bosses','Bosses'],['bestiary','Field guide']]){
   const group=document.createElement('optgroup');
   group.label=label;
   for(const [key,entry] of Object.entries(opponents)){
@@ -48,8 +49,9 @@ function describe(){
   whistle.select(world.opponent);
   const {player:p,enemy:e}=world;
   find('player-name').textContent=p.stats.name;
-  find('player-variants').hidden=!p.stats.anatomy;
-  if(!p.stats.anatomy)playerTier.selectedIndex=0;
+  const playerCoats=hasBeastVariants(world.playerId);
+  find('player-variants').hidden=!playerCoats;
+  if(!playerCoats)playerTier.selectedIndex=0;
   find('foe-name').textContent=e.stats.name;
   const boss=e.stats.group==='bosses';
   const controls=find('variants');
@@ -65,7 +67,9 @@ function describe(){
   profile.hidden=!e.stats.key;
   if(e.stats.key){
     profile.textContent=e.stats.name+' profile';
-    profile.href=(e.stats.key.startsWith('bestiary/')?'../bestiary/forms/':'../characters/cast/')+world.opponent+'/';
+    const register=legacyProfiles[world.opponent]?.register;
+    profile.href=register?'../factions/'+register+'/register/#'+world.opponent:
+      (e.stats.key.startsWith('bestiary/')?'../bestiary/forms/':'../characters/cast/')+world.opponent+'/';
   }else profile.removeAttribute('href');
   find('warden').max=p.stats.hp;
   find('crab').max=e.stats.hp;
@@ -285,9 +289,9 @@ async function boot(){
       await Promise.all([mount('player',playerId,signal),mount('enemy',opponent,signal)]);
       if(signal.aborted)return;
       const fighter=views.enemy;
-      if(world.player.stats.anatomy)applyBeastVariant(views.player.model,playerRegion.value,Number(playerTier.value));
+      if(hasBeastVariants(world.playerId))applyBeastVariant(views.player.model,playerRegion.value,Number(playerTier.value));
       const stats=world.enemy.stats;
-      if(stats.anatomy)applyBeastVariant(fighter.model,region.value,Number(tier.value));
+      if(hasBeastVariants(world.opponent))applyBeastVariant(fighter.model,region.value,Number(tier.value));
       const width=stats.halfWidth;
       lane.scale.set((width??saint.halfWidth)/saint.halfWidth,1,stats.reach/saint.reach);
       arc.geometry.dispose();
@@ -331,14 +335,16 @@ async function boot(){
     // Keep the back of the ward in frame while preserving a close view of the duel.
     const focusZ=holy?Math.min(-.7,midZ):midZ;
     const eyeHeight=holy?.85:.63;
-    const half=Math.max(holy?3.35:2.7, span/aspect,Math.abs(p.z-e.z)*.34+Math.max(1.9,.6*Math.max(radius,body)+.52));
+    // Reserve vertical space for high rolls through the entire duel.
+    const overhead=Math.max(legacyProfiles[world.playerId]?.viewHeight??0,legacyProfiles[world.opponent]?.viewHeight??0);
+    const half=Math.max(holy?3.35:2.7,overhead*.90, span/aspect,Math.abs(p.z-e.z)*.34+Math.max(1.9,.6*Math.max(radius,body)+.52));
     // Present the March silhouettes in three-quarter view on either side of
     // the briefing. Blend back to gameplay facing before the first attack.
     preview=world.phase==='ready'?1:Math.max(0,preview-4*animationStep);
     const weight=preview*preview*(3-2*preview);
     let lift=half*(aspect<1?.42:.22);
     if(e.stats.key||p.stats.key){
-      const height=Math.max(p.stats.height??0,e.stats.height??0);
+      const height=Math.max(overhead,p.stats.height??0,e.stats.height??0);
       const wide=e.stats.viewRadius||p.stats.viewRadius;
       lift=T.MathUtils.clamp(half-.88-.76*height,-half*.2,half*.24);
       // Leave room under the HUD for tall, crested models in portrait view.
@@ -354,7 +360,9 @@ async function boot(){
       }
     }
     camera.left=-half*aspect;camera.right=half*aspect;
-    camera.top=half-lift*weight;camera.bottom=-half-lift*weight;camera.updateProjectionMatrix();
+    // The briefing lift fades after starting. Allow extra room above moving crests.
+    const vertical=lift*weight-overhead*.20*(1-weight);
+    camera.top=half-vertical;camera.bottom=-half-vertical;camera.updateProjectionMatrix();
     camera.position.set(midX,7.2,focusZ+8.9);camera.lookAt(midX,eyeHeight,focusZ);
     lane.visible=!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
     if(lane.visible){

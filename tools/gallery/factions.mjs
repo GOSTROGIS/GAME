@@ -57,8 +57,8 @@ export function verifyRegisters(cast,factions,otherIds=[]){
   }
 }
 
-export async function publishRegisters({image,link,e,section,shell,para,tools,file,detail},cast,factions){
-  const plate=await registerIllustrations(houses,image,e);
+export async function publishRegisters({registerStudy,image,link,e,section,shell,para,tools,file,detail},cast,factions){
+  const plate=await registerIllustrations(houses,image,e,registerStudy);
   const people=new Map(cast.map(x=>[x.id,x]));
   const profile=id=>link('characters/cast/'+id+'/');
   const href=id=>link(registerPath(id));

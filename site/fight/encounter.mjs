@@ -1,4 +1,4 @@
-import { battleStats, beastAnatomy } from './stats.mjs';
+import { battleStats, hasBeastVariants } from './stats.mjs';
 import { marchOpponents } from './march-opponents.mjs';
 
 const warden = { name:'Bell Warden',reach:2.05, attack:1, impact:13/24, hit:11/24 };
@@ -24,7 +24,7 @@ export const fighters=Object.freeze({'bell-warden':warden,...opponents});
 export function encounter(opponent='knucklelatch',{playerId='bell-warden',playerTier=1,custom=false,growth,gear,enemyGear,tier=1}={}) {
   if(!Object.hasOwn(opponents,opponent))throw Error('Unknown opponent '+opponent);
   if(!Object.hasOwn(fighters,playerId))throw Error('Unknown player '+playerId);
-  const player={...fighters[playerId],...battleStats(playerId,{growth,gear,tier:beastAnatomy(playerId)?playerTier:1,controlled:true,custom})};
+  const player={...fighters[playerId],...battleStats(playerId,{growth,gear,tier:hasBeastVariants(playerId)?playerTier:1,controlled:true,custom})};
   const enemy={...opponents[opponent],...battleStats(opponent,{tier,gear:enemyGear})};
   return {playerId,opponent,player:actor('player',-2.4,.35,player),enemy:actor('enemy',2.4,-.35,enemy),phase:'ready',message:'',flash:0};
 }

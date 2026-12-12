@@ -5,6 +5,7 @@ submission folder. Preserve the original, editable static study beside the
 animated file. Run index-yard.mjs after integrating the full release.
 """
 
+from io import BytesIO
 from pathlib import Path
 import hashlib, json, argparse, subprocess
 from PIL import Image, ImageFont, ImageDraw
@@ -103,6 +104,14 @@ def publish(mode, prod, folder):
     for angle in angles:
         path = target / (angle + ".webp")
         files[path] = (folder / path.name).read_bytes()
+        # Check the exact bytes being archived, including during stage.
+        with Image.open(BytesIO(files[path])) as image:
+            if image.width != image.height or image.width < 480:
+                raise ValueError(
+                    f"{key}/{path.name}: expected a square render at least 480 px, "
+                    f"got {image.width}×{image.height}"
+                )
+            image.load()
         views["study" if angle == "front" else angle] = digest(files[path])
     if len(set(views.values())) != 4:
         raise ValueError("Duplicate render")
@@ -155,9 +164,7 @@ def publish(mode, prod, folder):
     font = ImageFont.truetype("DejaVuSerif.ttf", 19)
     filename = key.replace("/", "-") + ".webp"
     for i, angle in enumerate(angles):
-        image = Image.open(folder / (angle + ".webp")).convert("RGB")
-        if image.width != image.height or image.width < 480:
-            raise ValueError(angle)
+        image = Image.open(BytesIO(files[target / (angle + ".webp")])).convert("RGB")
         tile = image.resize((480, 480), Image.Resampling.LANCZOS)
         x, y = i % 2 * 480, i // 2 * 524
         sheet.paste(tile, (x, y))

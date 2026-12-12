@@ -1,3 +1,4 @@
+import actionReviews from '../../site/model-catalog/action-reviews.json' with {type:'json'};
 import {registerArt} from './register-art.mjs';
 import { currentFaction } from '../../packages/content/src/faction-names.js';
 import {registers,registerPath} from './factions.mjs';
@@ -70,7 +71,14 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   const profilePath = card.match(/<a href="([^"]+)">Profile<\/a>/)?.[1];
   const front = 'models/front/'+key.replace('/','-')+'.webp';
   if (sources.length!==2 || sources[0]===sources[1] || sources[1]!==base+front || !profilePath?.startsWith(base)) throw Error('Invalid art pair for '+key);
-  const profileHtml = await readFile(resolve(out,profilePath.slice(base.length),'index.html'),'utf8');
+  const profileHtml = await readFile(resolve(out,profilePath.slice(base.length).split('#')[0],'index.html'),'utf8');
+  if (key.startsWith('register/')) {
+    const id = key.slice('register/'.length);
+    const art = registerArt.get(id);
+    if (!art || profilePath !== base+registerPath(art.house)+'#'+id ||
+        !profileHtml.includes('id="'+id+'"') || !profileHtml.includes('fight/?opponent='+id) ||
+        !profileHtml.includes('models/?entry='+encodeURIComponent(key))) throw Error('Broken register links for '+key);
+  }
   if (!profileHtml.includes(pair)) throw Error('Gallery and profile art differ for '+key);
   const {info} = await sharp(resolve(out,front)).raw().toBuffer({resolveWithObject:true});
   if (info.width!==480 || info.height!==480) throw Error('Invalid front render for '+key);
@@ -84,6 +92,7 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   visiblePairs.add(key);
 }
 const expectedActors = [
+  ...[...registerArt.keys()].filter(id=>actionReviews['register/'+id]).map(id=>'register/'+id),
   ...ORIGINS.map(x=>'origins/'+x.id),
   ...[...uniqueCast,...saintIds,...marchCast.map(x=>x.id)].map(id=>'cast/'+id),
   ...[...BESTIARY,...frontierForms,...saintBeasts,...marchEnemies].map(x=>'bestiary/'+x.id)

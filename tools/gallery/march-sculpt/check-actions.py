@@ -8,6 +8,9 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "vathriel": (128, 48, 88, 21, 104, 84),
+    "hearthworm": (108, 40, 84, 20, 82, 68),
+    "maud_trefoil": (96, 32, 82, 20, 72, 60),
     "mirror_beetle": (96, 30, 76, 20, 72, 54),
     "lacquer_centipede": (96, 36, 68, 22, 80, 62),
     "romi_hay": (102, 38, 64, 19, 78, 58),
@@ -263,6 +266,9 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "vathriel",
+    "hearthworm",
+    "maud_trefoil",
     "mirror_beetle",
     "lacquer_centipede",
     "romi_hay",
@@ -508,6 +514,8 @@ else:
 
 
 grips = {
+    "vathriel": [("Hand.1", "Register")],
+    "maud_trefoil": [("Hand.1", "Bail"), ("Hand.-1", "Writs")],
     "romi_hay": [("Hand.-1", "Bail"), ("Hand.1", "Rack")],
     "galen_sedge": [("Hand.1", "Implement"), ("Hand.-1", "Low grip")],
     "yetta_crowl": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
@@ -3730,6 +3738,76 @@ for name, count in timings.items():
             depth = tip[:, 0] * np.sin(b) - tip[:, 1] * np.cos(b)
             assert depth.argmax() == 43 and depth[43] > 2.35
             assert abs(tip[43, 0] * np.cos(b) + tip[43, 1] * np.sin(b)) < 0.02
+
+    if actor == "maud_trefoil":
+
+        def maud(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        def mark(label):
+            return maud(label)[:, :3, 3]
+
+        pan = mark("Pan")
+        chain = maud("Chain")
+        assert (
+            np.max(np.abs(np.linalg.norm(pan - chain[:, :3, 3], axis=1) - 0.278)) < 1e-5
+        )
+        # Hinge passes through both anchor points on the pan.
+        pivot = np.linalg.inv(chain) @ maud("Pan")
+        assert np.ptp(pivot[:, :3, 3], axis=0).max() < 1e-5
+        for side in ["-1", "1"]:
+            for segments in [
+                ("Thigh.", "Shin.", "Foot."),
+                ("Arm.", "Forearm.", "Hand."),
+            ]:
+                links = np.array([mark(label + side) for label in segments])
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(links, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        if name == "Attack":
+            assert (
+                pan[:, 1].argmin() == 38
+                and pan[38, 1] < -1.50
+                and abs(pan[38, 0]) < 0.08
+            )
+            assert pan[22, 1] > 0.12 and pan[22, 2] - pan[0, 2] > 0.39
+            assert np.ptp(maud("Foot.-1")[:26], axis=0).max() < 1e-4
+            assert np.ptp(maud("Foot.1")[26:52], axis=0).max() < 1e-4
+            assert np.ptp(maud("Foot.-1")[35:64], axis=0).max() < 1e-4
+            assert np.ptp(maud("Foot.1")[64:], axis=0).max() < 1e-4
+        if name == "Victory":
+            assert mark("Writs")[:, 2].max() > 1.56
+
+    if actor == "hearthworm":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Attack":
+            plate = []
+            for i in reversed(range(5)):
+                heat = np.linalg.norm(track(f"Heat.{i}")[:, :3, 0], axis=1)
+                plate.append(np.flatnonzero(heat > 1.028)[0])
+                assert np.min(heat[32:56]) > 1.035
+            assert 5 <= plate[0] and min(np.diff(plate)) >= 5 and plate[-1] <= 32
+            root = track("Root")
+            delta = root @ np.linalg.inv(root[0])
+            roll = np.arccos(
+                np.clip((np.trace(delta[:, :3, :3], axis1=1, axis2=2) - 1) * 0.5, -1, 1)
+            )
+            assert roll.argmax() == 54 and roll[54] > 1.18 and roll[32] < 0.13
+            assert track("Tip")[54, 2, 3] > 3.4
+            for j in range(3):
+                for s in (-1, 1):
+                    toe = np.linalg.inv(root) @ track(f"Leg.{j}.{s}.Foot")
+                    assert np.linalg.norm(toe[54, :3, 3] - toe[0, :3, 3]) > 0.24
+        if name == "Move":
+            steps = [
+                track(f"Leg.{j}.{s}.Foot")[:, 2, 3] for j in range(3) for s in (-1, 1)
+            ]
+            assert min(np.ptp(z) for z in steps) > 0.098
+            assert len(set(np.argmax(z) for z in steps)) == 6
 
     if actor == "galen_sedge":
         if name != "Move":

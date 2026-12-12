@@ -618,3 +618,13 @@ Keep the original static GLBs in their respective catalog folders. For these stu
 | --- | --- | --- | --- |
 | Mirror Beetle | mirrorbeetle.py | Head and Reflection | [Warning in the glass](../../../docs/animation/mirror-beetle.gif) |
 | Lacquer Centipede | lacquer.py | Head and Jaw.L | [Wave and bite](../../../docs/animation/lacquer-centipede.gif) |
+
+### The stolen discharge book
+
+These Blender scripts take an output GLB path after `--`.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Hearthworm](../../../docs/animation/hearthworm.gif) | hearthworm.py | Heat.4 and Tip |
+| [Maud Trefoil](../../../docs/animation/maud-trefoil.gif) | trefoil.py | Head and Pan |
+| [Vathriel](../../../docs/animation/vathriel.gif) | vathriel.py | Head and Halo |

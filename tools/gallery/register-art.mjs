@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['nabroth', {
+    house: 'ninth_hour',
+    alt: 'A ferryman with coins spilling between wooden teeth offers an acorn in his palm. A green iron prow curves out from his chest.',
+  }],
+  ['ferry_pike', {
+    house: 'ninth_hour',
+    alt: 'The pike breaches over a flooded track. A tapering row of coins runs from gill to tail above a tarred keel and wooden oars.',
+  }],
   ['bel_surn', {
     house: 'ninth_hour',
     alt: 'Lit candles grow from the red scalp of a chandler. Her face runs down one side in yellow folds. A blue flame burns above the ruined doorway.',
@@ -48,13 +56,20 @@ export const registerArt = new Map([
 
 export const registerSource = (id, house) => 'site/factions/' + house + '/' + id + '.png';
 
-export async function registerIllustrations(houses, image, escape) {
+export async function registerIllustrations(houses, image, escape, registerStudy) {
   const plates = new Map();
   for (const [id, {house, alt}] of registerArt) {
     const members = houses.get(house)?.members ?? [];
     const subject = members.flatMap(x => x.beast ? [x, x.beast] : [x]).find(x => x.id === id);
     if (!subject || !alt.trim()) throw Error('Unmatched register artwork for ' + id);
-    const src = escape(await image(registerSource(id, house), true));
+    const url = await image(registerSource(id, house), true);
+    const study = registerStudy(houses.get(house), subject, url);
+    const src = escape(url);
+    if (study) {
+      plates.set(id, '<div class="register-art">' + study + '<a href="' + src +
+        '" aria-label="' + escape(alt) + '">Enlarge painting ↗</a></div>');
+      continue;
+    }
     plates.set(id, '<a class="register-art" href="' + src + '" aria-label="Enlarge concept painting of ' +
       escape(subject.name) + '"><img loading="lazy" width="1000" src="' + src + '" alt="' +
       escape(alt) + '"><span>Concept painting ↗</span></a>');

@@ -1,5 +1,5 @@
 {
-  "revision": "075fd5f4e4de63605167e23f3cf8cf9d71567049",
+  "revision": "3c44adc540dad58e0064d919ea636cf2507996c3",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4634,13 +4634,13 @@
     },
     "cast/harl_tench": {
       "model": "work/actor-drafts/cast/harl_tench/harl-tench.glb",
-      "bytes": 7268756,
-      "sha256": "d4dcf37392451916d6b09fc20e19d3fe04812a3f41fbf7059a648154ac075f14",
+      "bytes": 12253360,
+      "sha256": "448b473f87675a955139bd5c21cd10ddf509c7ca890a462b19c6f05066ee2bed",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "c4372d42790a42e05b7561b30e17d5bf8ff6f029",
-        "timestamp": 1797084567
+        "commit": "3c44adc540dad58e0064d919ea636cf2507996c3",
+        "timestamp": 1797119035
       }
     },
     "cast/dorra_clack": {
@@ -6819,6 +6819,39 @@
       "studio": {
         "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
         "timestamp": 1797117768
+      }
+    },
+    "register/hearthworm": {
+      "model": "work/actor-drafts/register/hearthworm/courtyard/model.glb",
+      "sha256": "0a50f92c08f46411a0e57d1416522bb469e7404055455454b964e8220f0a4a3b",
+      "bytes": 7202492,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "3c44adc540dad58e0064d919ea636cf2507996c3",
+        "timestamp": 1797119035
+      }
+    },
+    "register/maud_trefoil": {
+      "model": "work/actor-drafts/register/maud_trefoil/courtyard/model.glb",
+      "sha256": "3eb6cb22d2ddf1e17480323a738f27bbdef5bb8a858228e16ffe83aecca2ad84",
+      "bytes": 11294332,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "3c44adc540dad58e0064d919ea636cf2507996c3",
+        "timestamp": 1797119035
+      }
+    },
+    "register/vathriel": {
+      "model": "work/actor-drafts/register/vathriel/courtyard/model.glb",
+      "sha256": "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f",
+      "bytes": 25732436,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "3c44adc540dad58e0064d919ea636cf2507996c3",
+        "timestamp": 1797119035
       }
     }
   }

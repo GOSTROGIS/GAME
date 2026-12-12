@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        hearthworm:['Fever','Toll','Hob','Cinders','A cold grate'],
         mirror_beetle:['Elsewhere','Eastward ray','Old gold','Burnished lip','Tarnished filigree'],
         lacquer_centipede:['Gorge','Cornea','Reflection','Opal','Worn brass'],
         cartshade_harrier:['Striped awning','Needle edge','Wagon red','Quill','Iris'],

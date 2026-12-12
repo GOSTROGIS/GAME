@@ -93,51 +93,173 @@ def surface(name, fn, n, k, mat, mapuv):
 peat = material("Waterlogged leather", (0.039, 0.025, 0.018))
 hemp = material("Coir", (0.19, 0.104, 0.055))
 flax = material("Silt on flax", (0.097, 0.059, 0.036))
+
+
+def smooth(t):
+    t = max(0, min(1, t))
+    return t * t * (3 - 2 * t)
+
+
+def curve(points, t):
+    t = max(0, min(1, t)) * (len(points) - 1)
+    i = min(int(t), len(points) - 2)
+    u = t - i
+    a, b, c, d = [points[min(max(j, 0), len(points) - 1)] for j in range(i - 1, i + 3)]
+    return b + 0.5 * u * (
+        c - a + u * (2 * a - 5 * b + 4 * c - d + u * (3 * (b - c) + d - a))
+    )
+
+
+def bead(label, p, x, y, z, mat):
+    brush.grid(
+        label,
+        lambda u, v: p
+        - z * cos(v * pi)
+        + sin(v * pi) * (x * cos(u * 2 * pi) + y * sin(u * 2 * pi)),
+        11,
+        7,
+        mat,
+    )
+
+
+tar = material("Pitched leather", (0.013, 0.009, 0.006))
+cork = material("Net floats", (0.111, 0.034, 0.017))
+oak = material("Peat stain", (0.058, 0.033, 0.015))
+brass = material("Oxidised brass", (0.172, 0.093, 0.041))
+brass.metallic = 0.45
+brass.roughness = 0.46
 for s in (-1, 1):
     k = "." + str(s)
     brush.bone = "Foot" + k
+    # The edges of both soles retain the original flat ground contact.
+    # Heel, narrow waist, toe-box and vamp are cut on an asymmetric last.
+    center = V((s * 0.124, s * 0.056, 0))
+    toe = (s * 0.116 * X - Y).normalized()
+    across = Z.cross(toe)
+    last = [
+        (0.0001, 0.001, 0.062, -0.058),
+        (0.0001, 0.057, 0.192, 0.071),
+        (0.008, 0.066, 0.204, 0.077),
+        (0.019, 0.071, 0.209, 0.081),
+        (0.026, 0.07, 0.204, 0.078),
+        (0.033, 0.068, 0.202, 0.077),
+        (0.045, 0.069, 0.203, 0.079),
+        (0.063, 0.067, 0.201, 0.075),
+        (0.077, 0.062, 0.188, 0.071),
+        (0.088, 0.06, 0.157, 0.068),
+        (0.107, 0.059, 0.108, 0.066),
+        (0.129, 0.057, 0.074, 0.064),
+        (0.164, 0.056, 0.063, 0.063),
+        (0.211, 0.061, 0.07, 0.068),
+        (0.253, 0.063, 0.064, 0.067),
+        (0.309, 0.06, 0.062, 0.06),
+        (0.49, 0.075, 0.071, 0.069),
+    ]
 
     def boot(u, v):
+        z, w, f, b = [curve(col, v) for col in zip(*last)]
         a = u * 2 * pi
-        z, w, l, off = [
-            (0, 0.065, 0.15, -0.054),
-            (0.024, 0.07, 0.154, -0.054),
-            (0.064, 0.072, 0.16, -0.066),
-            (0.094, 0.065, 0.143, -0.064),
-            (0.115, 0.063, 0.085, -0.02),
-            (0.16, 0.057, 0.061, 0),
-            (0.21, 0.064, 0.071, 0),
-            (0.28, 0.063, 0.062, 0),
-            (0.49, 0.074, 0.078, 0),
-        ][round(v * 8)]
-        return V(
-            (
-                s * 0.124 + w * sin(a) - s * 0.08 * (l * cos(a) + off),
-                0.056 * s + off - l * cos(a),
-                z,
-            )
+        d = 0.5 * (f - b + (f + b) * cos(a))
+        flared = 1 + 0.178 * cos(a) - 0.089 * cos(3 * a)
+        roll = 0.009 * smooth((d - 0.138) / 0.056) + 0.012 * smooth(
+            (0.035 - abs(d - 0.019)) / 0.029
+        )
+        folds = 0.003 * sin(6 * a + 89 * z) * smooth((z - 0.042) / 0.096)
+        return (
+            center
+            + toe * d
+            + across
+            * ((w * flared + folds) * sin(a) - s * 0.012 * max(0, d / 0.213) ** 2)
+            + Z * (max(0, z) + roll * (1 - smooth((z - 0.019) / 0.077)))
         )
 
+    brush.grid("Heel and outsole", lambda u, v: boot(u, v * 0.25), 45, 13, tar)
     surface(
-        "Sodden boot",
-        boot,
+        "Waxed vamp",
+        lambda u, v: boot(u, 0.25 + 0.75 * v),
+        45,
         36,
-        8,
         front,
-        lambda u, v: (0.47 + s * 0.056 + 0.015 * sin(2 * pi * u), 0.045 + 0.1 * v),
+        lambda u, v: (0.441 + s * 0.038 + 0.017 * sin(2 * pi * u), 0.035 + 0.098 * v),
     )
-    for i in range(5):
+    for v, r, m in [
+        (0.193, 0.0037, peat),
+        (0.251, 0.0048, oak),
+        (0.279, 0.0023, tar),
+        (0.69, 0.0036, peat),
+    ]:
+        brush.tube("Welt", lambda u: boot(u, v), lambda u: r, m, 49)
+    for j in range(36):
         brush.tube(
-            "Puttee",
-            lambda u: V(
-                (
-                    s * 0.124 + 0.066 * sin(2 * pi * u),
-                    0.056 * s - 0.071 * cos(2 * pi * u),
-                    0.15 + i * 0.027 + 0.016 * sin(2 * pi * u + i),
+            "Stitch",
+            lambda u: boot((j + u * 0.56) / 36, 0.256) + Z * 0.004,
+            lambda u: 0.0011,
+            flax,
+            3,
+        )
+
+    def strap(u, v):
+        a = u * 2 * pi
+        return boot(u, 0.727 + 0.052 * v - 0.041 * cos(a) + 0.018 * sin(a)) + (
+            0.004 + 0.003 * sin(pi * v)
+        ) * (across * sin(a) + toe * cos(a))
+
+    surface(
+        "Instep strap",
+        strap,
+        44,
+        6,
+        back,
+        lambda u, v: (0.476 + 0.011 * sin(2 * pi * u), 0.099 + 0.017 * v),
+    )
+    for v in [0, 1]:
+        brush.tube("Strap edge", lambda u: strap(u, v), lambda u: 0.0021, oak, 45)
+    t = 0.2 if s > 0 else 0.8
+    brush.tube(
+        "Buckle",
+        lambda u: strap(t + 0.043 * cos(2 * pi * u), 0.5 + 0.66 * sin(2 * pi * u))
+        + X * s * 0.004,
+        lambda u: 0.0029,
+        brass,
+        19,
+    )
+    for sign in (-1, 1):
+        for j in range(3):
+            p = boot(sign * 0.057, 0.563 + 0.043 * j)
+            bead("Eyelet", p, X * 0.004, Y * 0.004, Z * 0.004, brass)
+            if j < 2:
+                brush.tube(
+                    "Lacing",
+                    lambda u: boot(sign * 0.057 * (1 - 2 * u), 0.563 + 0.043 * (j + u))
+                    + toe * 0.003,
+                    lambda u: 0.0024,
+                    peat,
+                    12,
                 )
-            ),
-            lambda u: 0.008,
-            peat if i % 2 else flax,
+    for i in range(5):
+
+        def binding(u, v):
+            a = u * 2 * pi
+            return (
+                center
+                + (0.066 + 0.005 * sin(pi * v)) * (across * sin(a) + toe * cos(a))
+                + Z * (0.163 + 0.028 * i + 0.015 * sin(a + 1.834 * i) + 0.032 * v)
+            )
+
+        surface(
+            "Puttee",
+            binding,
+            33,
+            5,
+            back,
+            lambda u, v: (0.459 + 0.017 * sin(2 * pi * u), 0.066 + 0.022 * v),
+        )
+        brush.tube(
+            "Fold",
+            lambda u: binding(u, 0.881),
+            lambda u: 0.0026,
+            oak if i % 2 else tar,
+            35,
         )
     # Side panels have their own pendulum pivots.
     for j in range(3):
@@ -305,31 +427,248 @@ for s in (-1, 1):
             lambda u: 0.004,
             peat,
         )
-# A continuous curved throat, with a soft transition across the second joint.
+
+
+# Keep the cast net, but gather it over a hollow willow creel.
+# Each diagonal run passes over then under the next winding.
+def basket(t, v):
+    a = 2 * pi * t
+    r = 0.071 + 0.103 * max(0, sin(v * pi)) ** 0.63 + 0.021 * v
+    return V(
+        (
+            -0.067 + 0.054 * v + r * sin(a),
+            0.186 + 0.053 * sin(pi * v) - r * 0.607 * cos(a),
+            0.814 + 0.451 * v + 0.01 * cos(a * 3) * sin(pi * v),
+        )
+    )
+
+
+for j in range(15):
+    brush.tube(
+        "Willow rib",
+        lambda t: basket(j / 15, t),
+        lambda t: 0.0056,
+        oak if j % 3 else flax,
+        19,
+    )
+for v in [0.016, 0.066, 0.129, 0.238, 0.454, 0.675, 0.819, 0.91, 0.948, 0.99]:
+    for i in range(2):
+        brush.tube(
+            "Twill",
+            lambda t: basket(t, v) + Z * 0.004 * cos(30 * pi * t + pi * i),
+            lambda t: 0.004,
+            flax if i else peat,
+            50,
+        )
+for side in (-1, 1):
+    for j in range(8):
+        brush.tube(
+            "Net bias",
+            lambda t: basket(j / 8 + side * t * 0.477, t)
+            + Y * (0.008 + 0.004 * sin(15 * pi * t) * side),
+            lambda t: 0.0032,
+            hemp if side > 0 else flax,
+            39,
+        )
+
+    def yoke(u):
+        return curve(
+            [
+                basket(0.5 + side * 0.223, 0.74),
+                V((-0.056 + side * 0.194, 0.171, 1.245)),
+                V((-0.043 + side * 0.236, 0.053, 1.275)),
+                V((-0.043 + side * 0.226, -0.032, 1.216)),
+                V((-0.037 + side * 0.262, -0.146, 1.08)),
+                V((-0.045 + side * 0.222, -0.205, 0.969)),
+            ],
+            u,
+        )
+
+    for i in range(2):
+        brush.tube(
+            "Harness",
+            lambda t: yoke(t)
+            + 0.004 * (X * cos(t * 97 + pi * i) + Z * sin(t * 97 + pi * i)),
+            lambda t: 0.0056,
+            flax if i else hemp,
+            69,
+        )
+    for j in range(3):
+        p = basket(0.5 + side * (0.102 + 0.06 * j), 0.249 + 0.16 * j)
+        end = p - Z * (0.054 + 0.01 * j) + Y * 0.019 + side * X * 0.016
+        brush.tube("Drop", lambda u: p.lerp(end, u), lambda u: 0.0047, hemp, 7)
+        bead("Clay sinker", end, X * 0.021, Y * 0.023, Z * 0.031, cork)
+        brush.tube(
+            "Lashing",
+            lambda u: end + X * 0.022 * sin(2 * pi * u) + Y * 0.024 * cos(2 * pi * u),
+            lambda u: 0.0027,
+            flax,
+            18,
+        )
+    for j in range(3):
+        p = yoke(0.396 + 0.277 * j)
+        bead("Chestnut float", p, X * 0.018, Y * 0.021, Z * 0.027, cork)
+        brush.tube(
+            "Hitch",
+            lambda u: p + X * 0.018 * sin(2 * pi * u) + Y * 0.021 * cos(2 * pi * u),
+            lambda u: 0.003,
+            flax,
+            17,
+        )
+for j in range(6):
+    for i in range(6):
+        # Tie the knots exactly where the two opposed bias runs intersect.
+        t = (j + 1) / (16 * 0.477)
+        p = basket((i + 1) / 8 + (j + 1) / 16, t) + Y * 0.008
+        bead("Square knot", p, X * 0.008, Y * 0.007, Z * 0.006, flax)
+# The long throat widens into paired muscle bands at the clavicles.
+# In the first third of the bend the skin increasingly follows the neck.
 brush.bone = neck
 
 
 def throat(u, v):
-    a = 2 * pi * u
-    r = 0.054 + 0.024 * (1 - v) ** 5 + 0.006 * sin(6 * a + v * 3) + 0.012 * v
+    a = u * 2 * pi
+    r = 0.054 + 0.018 * (1 - v) ** 5 + 0.003 * sin(a * 6 + v * 3) + 0.012 * v
+    tendon = (
+        0.004 * sin(pi * v) ** 0.676 * (cos(9 * a + 3 * v) + 0.59 * sin(13 * a - 2 * v))
+    )
+    flare = (1 - smooth(v / 0.344)) ** 2
+    x = r + tendon + flare * (0.078 + 0.006 * sin(5 * a))
+    y = r + tendon + flare * (0.056 + 0.018 * cos(a))
     tangent = (arch(v + 0.001) - arch(v - 0.001)).normalized()
     side = Y.cross(tangent).normalized()
-    return arch(v) + r * (sin(a) * side - cos(a) * tangent.cross(side))
+    return (
+        arch(v)
+        + x * sin(a) * side
+        - y * cos(a) * tangent.cross(side)
+        - Z * 0.058 * flare * cos(a)
+    )
+
+
+def bind(o, values):
+    g = o.vertex_groups.new(name="Throat")
+    base = o.vertex_groups.new(name="Spine")
+    for v, x in zip(o.data.vertices, values):
+        upper = smooth((x - 0.352) / 0.295)
+        lower = 1 - smooth((x - 0.026) / 0.251)
+        o.vertex_groups[neck].add([v.index], 1 - upper - lower, "REPLACE")
+        g.add([v.index], upper, "REPLACE")
+        base.add([v.index], lower, "REPLACE")
 
 
 o = surface(
     "Eel throat",
     throat,
-    48,
-    48,
+    65,
+    53,
     front,
-    lambda u, v: (0.454 + 0.088 * v * v + 0.025 * sin(u * 2 * pi), 0.726 + 0.159 * v),
+    lambda u, v: (0.454 + 0.088 * v * v + 0.023 * sin(u * 2 * pi), 0.726 + 0.159 * v),
 )
-g = o.vertex_groups.new(name="Throat")
-for v in o.data.vertices:
-    f = max(0, min(1, (v.index // 49 - 18) / 12))
-    o.vertex_groups[neck].add([v.index], 1 - f, "REPLACE")
-    g.add([v.index], f, "REPLACE")
+bind(o, [(v.index // 66) / 53 for v in o.data.vertices])
+for s in (-1, 1):
+    for j in range(3):
+
+        def cord(u, v):
+            t = 0.027 + 0.882 * u
+            a = s * (0.081 + 0.018 * j + 0.093 * u + 0.012 * sin(5 * u + j))
+            normal = V((sin(a * 2 * pi), -cos(a * 2 * pi), 0))
+            cross = normal.cross(Z)
+            r = (0.0029 + 0.0013 * j) * sin(pi * u) ** 0.78
+            return throat(a, t) + r * (
+                cross * cos(2 * pi * v) + normal * sin(2 * pi * v)
+            )
+
+        strand = surface(
+            "Tendon",
+            cord,
+            44,
+            7,
+            front,
+            lambda u, v: (
+                0.457 + 0.082 * u * u,
+                0.729 + 0.158 * u + 0.004 * cos(v * 2 * pi),
+            ),
+        )
+        bind(
+            strand, [0.027 + 0.882 * (v.index % 45) / 44 for v in strand.data.vertices]
+        )
+# Rolled and frayed return of the hood. The lower edge meets the coat
+# while the upper edge is sewn to the expanding throat.
+brush.bone = "Spine"
+
+
+def inner(u, v):
+    a = u * 2 * pi
+    p = hood(u, 1)
+    q = throat(u, 0.196 - 0.041 * cos(a))
+    return p.lerp(q, v) + sin(pi * v) * (
+        V((0.011 * sin(a), -0.011 * cos(a), 0.006 + 0.008 * sin(7 * a)))
+    )
+
+
+lip = surface(
+    "Folded neckline",
+    inner,
+    77,
+    9,
+    back,
+    lambda u, v: (0.482 + 0.021 * sin(u * 2 * pi), 0.721 + 0.034 * v),
+)
+g = lip.vertex_groups.new(name=neck)
+for vert in lip.data.vertices:
+    w = smooth((vert.index // 78) / 9) * smooth(
+        (0.17 - 0.041 * cos(2 * pi * (vert.index % 78) / 77)) / 0.251
+    )
+    lip.vertex_groups["Spine"].add([vert.index], 1 - w, "REPLACE")
+    g.add([vert.index], w, "REPLACE")
+for s in (-1, 1):
+
+    def lapel(u, v):
+        p = curve(
+            [
+                V((-0.044, -0.191, 1.008)),
+                V((-0.044 + s * 0.056, -0.204, 1.161)),
+                V((-0.044 + s * 0.134, -0.162, 1.263)),
+                V((-0.044 + s * 0.156, 0.001, 1.316)),
+                V((-0.044, 0.119, 1.277)),
+            ],
+            u,
+        )
+        return p + max(0, sin(pi * u)) ** 0.47 * (
+            X * s * 0.044 * (2 * v - 1) + Z * 0.036 * v - Y * 0.021 * sin(v * pi)
+        )
+
+    surface(
+        "Torn lapel",
+        lapel,
+        34,
+        8,
+        back,
+        lambda u, v: (0.46 + 0.025 * v, 0.616 + 0.123 * u),
+    )
+    for v in [0.106, 0.944]:
+        brush.tube("Cord edge", lambda u: lapel(u, v), lambda u: 0.003, oak, 37)
+    for j in range(4):
+        row = 0.068 * j + 0.036
+        pin = lapel(row, 0.551) - Y * 0.003
+        brush.tube(
+            "Button loop",
+            lambda u: lapel(
+                row + 0.014 * sin(2 * pi * u), 0.551 + 0.217 * cos(2 * pi * u)
+            )
+            - Y * 0.002,
+            lambda u: 0.0023,
+            flax,
+            17,
+        )
+        bead(
+            "Frog",
+            pin,
+            X * 0.008,
+            Y * 0.008,
+            Z * 0.011,
+            brass,
+        )
 rim = material("Capillary copper", (0.36, 0.125, 0.052))
 vein = material("Gill cartilage", (0.325, 0.213, 0.134))
 for s in (-1, 1):
@@ -379,14 +718,80 @@ local, right, fw, up, pts, skin = fit_face(
     1.99,
     False,
     0.53,
-    0.0023,
+    0.0047,
     folder / "afterward-studio/harl_tench/face-points.json",
 )
 
 
+# Keep the traced mouth and brow, opening the pale gaze just enough
+# to catch light. Blend the chin into the old portrait's exposed return.
+dark = material("Pale socket", (0.049, 0.022, 0.016))
+milk = material("Clouded cornea", (0.456, 0.37, 0.292))
+mist = material("Milky iris", (0.303, 0.251, 0.208))
+for obj in bpy.context.scene.objects:
+    if obj.type != "MESH":
+        continue
+    label = obj.name.split(".")[0]
+    if label == "Mandible return":
+        obj.data.materials[0] = front
+        uv(
+            obj,
+            lambda i: (0.584 + 0.017 * (i % 23) / 22, 0.892 + 0.017 * (i // 23) / 9),
+        )
+    if label in (
+        "Cornea",
+        "Lash charcoal",
+        "Hazel",
+        "Catchlight",
+        "Orbital rim",
+        "Upper lash",
+    ):
+        for vertex in obj.data.vertices:
+            vertex.co += fw * 0.0029 + up * 0.00075
+    if label == "Cornea":
+        obj.data.materials[0] = milk
+    if label in ("Lash charcoal", "Hazel"):
+        obj.data.materials[0] = mist
+    if label == "Orbital rim":
+        obj.data.materials[0] = skin
+for sign, indices in [(-1, [70, 63, 105, 66, 107]), (1, [300, 293, 334, 296, 336])]:
+    for i in range(5):
+
+        def brow(t):
+            return (
+                curve([pts[a] for a in indices], t)
+                + fw * (0.0011 + 0.00041 * i)
+                + up * (0.001 * i - 0.004 + 0.001 * sin(t * 6 + i))
+            )
+
+        brush.tube(
+            "Silt brow",
+            brow,
+            lambda t: 0.00083 * sin(t * pi),
+            peat if i % 2 else oak,
+            17,
+        )
+    nostril = pts[98 if sign < 0 else 327]
+    bead(
+        "Nostril",
+        nostril + fw * 0.0006,
+        right * 0.0032,
+        -fw * 0.0013,
+        up * 0.0016,
+        dark,
+    )
+
+
+def line_of_lip(t):
+    return curve([pts[i] for i in (61, 81, 13, 311, 291)], t) + fw * 0.001 - up * 0.001
+
+
+brush.tube("Breath", line_of_lip, lambda t: 0.0002 + 0.0013 * sin(t * pi), dark, 21)
+
+
 def cap(u, v):
     a = 2 * pi * u
-    b = (2.56 - 0.98 * cos(a)) * (1 - v)
+    b = (2.56 - 1.394 * cos(a)) * (1 - v)
     return local(
         0.091 * sin(a) * sin(b), 0.092 * cos(a) * sin(b) - 0.02, 0.116 * cos(b)
     )
@@ -400,6 +805,38 @@ surface(
     back,
     lambda u, v: (0.462 + 0.043 * sin(2 * pi * u), 0.914 + 0.048 * v),
 )
+# Anchor each tapered forelock to the crown. The high hairline remains
+# broken between the two temples when turning to listen.
+for side in (-1, 1):
+    for j in range(17):
+        u = side * (j + 0.5) / 95
+
+        def wave(t):
+            a = u + side * (0.023 * sin(4 * t + 0.46 * j) + 0.051 * (1 - t))
+            v = 0.659 * (1 - t) - (0.078 + 0.043 * sin(j * 4)) * (abs(t) ** 1.8)
+            return (
+                cap(a, v)
+                + (fw * cos(2 * pi * a) + right * sin(2 * pi * a))
+                * (0.001 + 0.006 * sin(7 * t + j) ** 2)
+                + up * 0.0004
+            )
+
+        brush.tube(
+            "Forelock",
+            wave,
+            lambda t: (0.0052 - 0.0032 * (j % 2)) * (1 - 0.894 * t**2),
+            [peat, oak, tar, peat, flax][j % 5],
+            21,
+        )
+        if j % 2 == 0:
+            brush.tube(
+                "Silver strand",
+                lambda t: wave(t) + fw * 0.003,
+                lambda t: 0.00076 * (1 - t**2),
+                hemp if j % 4 else tar,
+                18,
+            )
+
 for i in range(76):
     a = 1.01 + 4.27 * i / 75
 
@@ -418,7 +855,7 @@ for i in range(76):
     brush.tube(
         "Weed curl",
         lock,
-        lambda t: (0.003 + 0.005 * (i % 4 == 0)) * (1 - t**3),
+        lambda t: (0.003 + 0.0031 * (i % 4 == 0)) * (1 - t**3),
         [peat, flax, peat, peat, hemp][i % 5],
         18,
     )

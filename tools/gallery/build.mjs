@@ -36,7 +36,7 @@ const cast = [...riggedCast,...wardCast,...processionCast,...marchCast];
 if(new Set(cast.map(c=>c.id)).size!==cast.length)throw Error("Duplicate character");
 const factions = [after,order,...FACTIONS, ...COSMIC_FACTIONS.filter(x => !FACTIONS.some(y => y.id === x.id))].map(currentFaction);
 if (ORIGINS.length !== 8 || CHARACTERS.length !== 42 || BESTIARY.length !== 178 || ENEMY_FAMILIES.length !== 21) throw Error('Canonical roster counts changed; review gallery coverage');
-verifyRegisters(cast,factions,Object.keys(modelCatalog.actors).map(k=>k.split("/").at(-1)));
+verifyRegisters(cast,factions,Object.keys(modelCatalog.actors).filter(k=>!k.startsWith("register/")).map(k=>k.split("/").at(-1)));
 const e = x => String(x ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link = path => base + path;
 const tag = x => `<span class="tag">${e(x)}</span>`;
@@ -190,7 +190,18 @@ const questList=xs=>`<ol class="timeline">${xs.map(q=>`<li id="${e(q.id)}"><span
 await file('storyboard/index.html',shell('Storyboard',`<section class="hero"><div class="shell"><span class="eyebrow">The story so far</span><h1>Storyboard</h1><p class="lead">${e(WORLD_PREMISE.publicTruth)}</p></div></section>`+section('The opening chapters',questList(QUESTS))+section('The returning light · spoilers',detail('Reveal the expansion storyboard',`<p>${e(WORLD_PREMISE.hiddenTruth)}</p>${questList(EXPANSION_QUESTS)}`))+`<section class="section shell" id="last-infirmary"><h2>${e(story.title)}</h2>${para(story.opening)}${detail('The ward door',para(story.choice)+para(story.consequence))}<h3>The second procession</h3><p>A watchman brings in a wrist tag caught on the <a href="${link('bestiary/forms/vigil_stag/')}">Vigil Stag</a>. Its owner is standing beside him. At the ferry, <a href="${link('characters/cast/iolan_reed/')}">Iolan Reed</a> agrees to carry both witnesses ahead of the hospice. The hospice sends its twenty Saints and their beasts to collect the tag before dawn.</p><p><a href="${link('factions/order_of_the_last_bed/')}">Meet the Saints of the Last Bed →</a></p><h3>The washhouse census</h3>${detail('The evening count',para(after.story))}<p><a href="${link('factions/the_afterward/')}">Visit the Washhouse Kin →</a></p><h3>The ninth hour</h3><p>The washhouse counted twenty voices at supper and heard a twenty-first calling from the drain. A copy of the missing discharge roll goes before <a href="${link(registerPath('pelt_court'))}">the Court of Hide and Horn</a>. Its seal bears a paw print in yellow wax. Far below the Smothered Kiln, a paper wolf limps home on three feet.</p><p><a href="${link(registerPath('ninth_hour'))}">Descend into the Pit of the Ninth Hour →</a></p></section>`,'Storyboard'));
 await publishMarch({e,link,image,file,shell,section,card,tools,para,detail});
 const orderPanel=await publishOrder({file,shell,image,link,e,para,detail,section,picture});
-const rolls=await publishRegisters({image,link,e,section,shell,para,tools,file,detail},cast,factions);
+const registerModels=[];
+function registerStudy(house, subject, src) {
+  const key='register/'+subject.id;
+  if (!modelCatalog.actors[key]) return '';
+  if (!yardPath(key)) throw Error('Register actor missing Yard match for '+key);
+  registerModels.push({
+    key, name:subject.name, familyName:house.name,
+    profile:registerPath(house.id)+'#'+subject.id, spoiler:!!subject.saintId
+  });
+  return actorComparison(key,subject.name,src,'Register painting')+modelLink(key);
+}
+const rolls=await publishRegisters({registerStudy,image,link,e,section,shell,para,tools,file,detail},cast,factions);
 await file('factions/index.html',shell('Factions',`<section class="hero"><div class="shell"><span class="eyebrow">Allegiances and tensions</span><h1>Factions</h1></div></section>`+rolls+'<section class="section shell">'+orderPanel+'</section>','Factions'));
 await file('404.html',shell('Page not found',`<section class="section shell"><h1>Road lost</h1><p>The road no longer leads here. <a href="${base}">Return to the archive</a>.</p></section>`));
 await publishFight(root,out);
@@ -198,7 +209,7 @@ const namedCastIds=new Set(CHARACTERS.map(item=>item.id));
 await publishModelCatalog({root,out,base,yardPath,catalog:modelCatalog,comparisons,link,e,file,shell,entries:[
   ...ORIGINS.map(x=>({key:'origins/'+x.id,name:x.label,profile:'characters/origins/'+x.id+'/',spoiler:false})),
   ...cast.filter(x=>modelCatalog.actors['cast/'+x.id]).map(x=>({key:'cast/'+x.id,name:x.name,profile:'characters/cast/'+x.id+'/',spoiler:!x.march&&!namedCastIds.has(x.id)})),
-  ...frontier.models,...saintModels,...marchModels,
+  ...registerModels,...frontier.models,...saintModels,...marchModels,
   ...BESTIARY.map(x=>({key:'bestiary/'+x.id,name:x.name,family:x.familyId,familyName:families.get(x.familyId)?.name,profile:'bestiary/forms/'+x.id+'/',spoiler:x.rank==='boss'}))
 ]});
 await file('.nojekyll','');

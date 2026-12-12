@@ -1682,7 +1682,7 @@
       "Yield": 36
     }
   },
-  "d4dcf37392451916d6b09fc20e19d3fe04812a3f41fbf7059a648154ac075f14": {
+  "448b473f87675a955139bd5c21cd10ddf509c7ca890a462b19c6f05066ee2bed": {
     "key": "cast/harl_tench",
     "frames": {
       "Idle": 98,
@@ -2571,6 +2571,39 @@
       "Hit": 21,
       "Victory": 88,
       "Yield": 63
+    }
+  },
+  "0a50f92c08f46411a0e57d1416522bb469e7404055455454b964e8220f0a4a3b": {
+    "key": "register/hearthworm",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 84,
+      "Hit": 20,
+      "Victory": 82,
+      "Yield": 68
+    }
+  },
+  "3eb6cb22d2ddf1e17480323a738f27bbdef5bb8a858228e16ffe83aecca2ad84": {
+    "key": "register/maud_trefoil",
+    "frames": {
+      "Idle": 96,
+      "Move": 32,
+      "Attack": 82,
+      "Hit": 20,
+      "Victory": 72,
+      "Yield": 60
+    }
+  },
+  "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f": {
+    "key": "register/vathriel",
+    "frames": {
+      "Idle": 128,
+      "Move": 48,
+      "Attack": 88,
+      "Hit": 21,
+      "Victory": 104,
+      "Yield": 84
     }
   }
 }

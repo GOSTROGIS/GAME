@@ -54,7 +54,7 @@ function practiceRanks(ranks){
 function traits(stats){
   const body=stats.anatomy;
   if(body) return [
-    label(body.form),'Tier '+stats.tier,
+    label(body.form),stats.group==='bosses'?'Level '+stats.level:'Tier '+stats.tier,
     ...['mass','plating','agility','impact'].map(k=>label(k)+' '+(body[k]>0?'+':'')+body[k])
   ].join(' · ');
   if(stats.group==='bosses') return [

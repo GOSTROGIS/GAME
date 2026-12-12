@@ -3,6 +3,24 @@
 // Each boss tier buys ten ordinary ranks, without drawing on the player's marks.
 export const ranksPerTier=10;
 export const legacyProfiles={
+  hearthworm:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Hearthworm',region:'Smothered Kiln',
+    viewHeight:3.9, // The tapering tail rises over the head during the roll.
+    move:[54, 3.08, -49, 1.708, 'Rows of white tiles glow in turn. Sidestep before the last lights.', .82],
+    recovery:.87
+  },
+  maud_trefoil:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Maud Trefoil',region:'The Graven Road',
+    move:[38, 2.19, 0, 2.04, 'A raised cuff draws the chain back. Dodge the swing of the wax pan.', .86],
+    recovery:.73
+  },
+  vathriel:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Vathriel',region:'Smothered Kiln',
+    training:{vigor:3,endurance:1,resolve:2,focus:4},
+    viewHeight:4.06, // Keep the iron halo clear of the health bars.
+    move:[46, 3.9, 0, 3.84, 'The raised palm cups an ear. Evade the burning script.', .59],
+    recovery:.95
+  },
   mirror_beetle:{
     group:'bestiary',name:'Mirror Beetle',region:'Salt Waste Frontier',
     move:[35, 2.59, 0, 1.39, 'The reflection dives first. Sidestep before the shell follows.', .62],
