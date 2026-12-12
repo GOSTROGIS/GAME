@@ -32563,8 +32563,8 @@
       "sha256": "57cc438764aab5555195e7cfdefa74b541502afce7a4d9a647310af21fc0dd2e"
     },
     "work/actor-drafts/cast/sera_tillow/sera-tillow.glb": {
-      "bytes": 731384,
-      "sha256": "32b28b9e6353e0068e5995c351137fedf49e4fecd2174b6e8e5f58999a676baf"
+      "bytes": 10467980,
+      "sha256": "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8"
     },
     "work/actor-drafts/cast/sera_tillow/individual-design-views/concept.webp": {
       "bytes": 121872,
@@ -32579,16 +32579,16 @@
       "sha256": "5c7316dcadaa37a7e7fae4ec5dc04bbd76c2afbd2c6f6525954c40a2ee02eb67"
     },
     "work/actor-drafts/cast/sera_tillow/individual-design-views/side.webp": {
-      "bytes": 8012,
-      "sha256": "60fc535c4c97c8a902fb081726c2fdeff37517d2200fc05f3b9be1cb06e55a6c"
+      "bytes": 81780,
+      "sha256": "443ec41ee29503a41fadf02cdf43ae4a863eb159357d2e8fbe7a44d4b7a51787"
     },
     "work/actor-drafts/cast/sera_tillow/individual-design-views/rear.webp": {
-      "bytes": 11128,
-      "sha256": "d9997c7ca5c6e81e50dc65a2b3619bf29860339ea6464c8c8e1918a3fd64a1dc"
+      "bytes": 99416,
+      "sha256": "e9f5b69e7bda435a42166ea5bf3fef9dcfa88e94c0846ba63644be735a760449"
     },
     "work/actor-drafts/cast/sera_tillow/individual-design-views/combat.webp": {
-      "bytes": 11840,
-      "sha256": "d438798dae5e05d424d83d6f3e263d72c1028d2b820d71fecafdd28c27abe5d9"
+      "bytes": 88454,
+      "sha256": "f120bf8bca599ad5459e2759dde9a32e49ae17764d9880b0a715114ffe435852"
     },
     "work/march-source/plates/53.png": {
       "bytes": 3178093,
@@ -32963,8 +32963,8 @@
       "sha256": "24aa33c5bb6a0a09c64ba0d492df5aadb576869220a80126abd6964488930df1"
     },
     "work/actor-drafts/cast/sera_tillow/webgl-pose-review.json": {
-      "bytes": 321,
-      "sha256": "589dc6372b782c271704a95410e10222519342fde7a29a5ee8cee3bdb2602db2"
+      "bytes": 312,
+      "sha256": "c390621ce0d7ffcb7b23e5ccebd3a2a5b86727a721370f77113ada89cdae9597"
     },
     "work/actor-drafts/cast/orven_tack/webgl-pose-review.json": {
       "bytes": 310,
@@ -35689,6 +35689,18 @@
     "work/actor-drafts/cast/jeth_bow/individual-design-views/front.webp": {
       "bytes": 83634,
       "sha256": "b8449163e1f702630de740cdb4b32b7819a69b973ab9dfa511335ae1f30cd20a"
+    },
+    "work/actor-drafts/cast/sera_tillow/visual-release.json": {
+      "bytes": 480,
+      "sha256": "abe4155ba5a8545952e8645f3c3f94fba2f6fbba4c6a85a803432f572b781d5a"
+    },
+    "work/actor-drafts/cast/sera_tillow/submission.json": {
+      "bytes": 735,
+      "sha256": "cb60d477a8512c5e2826fe06440ff36b8ac23c9d3fa4feec75298ff8b945f27d"
+    },
+    "work/actor-drafts/cast/sera_tillow/individual-design-views/front.webp": {
+      "bytes": 90434,
+      "sha256": "2e5ab29d17db6ed6e46fe750cbb1c6fb92b3a8f8c881482fa9d71a38329297e1"
     }
   }
 }

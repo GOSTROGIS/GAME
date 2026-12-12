@@ -1,0 +1,14 @@
+{
+  "actor": "sera_tillow",
+  "group": "mutants",
+  "modelSha256": "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8",
+  "portraitSha256": "a8f4b46565440bb352e3b9a707069e3ee8cc70c3e5c47741ca319ebf0707f7dc",
+  "views": {
+    "front": "2e5ab29d17db6ed6e46fe750cbb1c6fb92b3a8f8c881482fa9d71a38329297e1",
+    "side": "443ec41ee29503a41fadf02cdf43ae4a863eb159357d2e8fbe7a44d4b7a51787",
+    "rear": "e9f5b69e7bda435a42166ea5bf3fef9dcfa88e94c0846ba63644be735a760449",
+    "combat": "f120bf8bca599ad5459e2759dde9a32e49ae17764d9880b0a715114ffe435852"
+  },
+  "reviewSha256": "1cd347b9d661705142ec0b07ed99a9d3c19ba5b77099d05553d4c6122e1621d5",
+  "webglSha256": "56692387aa890b61c46cf9dd57d7e2c14d1c1e2a5004abbcff8060baf8e30c6c"
+}
