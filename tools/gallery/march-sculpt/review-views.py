@@ -46,6 +46,12 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "sera_tillow": 2.32,
+        "mila_thrum": 1.95,
+        "uma_sallow": 1.91,
+        "jeth_bow": 1.86,
+        "darr_woad": 1.9,
+        "orven_tack": 2.0,
         "illa_rung": 1.94,
         "carris_vane": 1.83,
         "owey_rasp": 1.66,
@@ -102,6 +108,15 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = (
             p
             + Vector((math.sin(a), -math.cos(a), 0.09 if name != "combat" else 0.33))
+            * 3
+        )
+    if path.name == "sera_tillow":
+        a = {"combat": 0.72, "side": 1.87}.get(name, a)
+        c.data.ortho_scale = 2.49
+        p = Vector((0, 0, 1.063))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.377 if name == "combat" else 0.123))
             * 3
         )
     if path.name == "dorra_clack":

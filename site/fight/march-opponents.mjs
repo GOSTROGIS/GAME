@@ -5,8 +5,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 
 // Impact frame, reach, facing in Blender (degrees clockwise from -Y), body
 // height in the yard, warning, and optional half-width of a locked lane.
-// Wax and circling embers hit in all directions. Other unmarked attacks sweep forward.
+// A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  darr_woad: [22, 1.73, 25, 2.2, 'The purses part. Evade the swing.'],
+  jeth_bow: [36, 2.52, 0, 2.28, 'The ladle rises. Step aside as the kettle exhales.', .61],
+  sera_tillow: [34, 1.95, 63.6, 2.32, 'The front root spreads. Sidestep the stamp.', .6],
+  uma_sallow: [29, 1.74, 0, 2.36, 'Both bells lift. Back away from the veil.'],
+  orven_tack: [38, 2.22, 0, 2.48, 'Two taps. The third beat shakes the ground.', 'ring'],
+  mila_thrum: [32, 1.51, 0, 2.41, 'Arms spread. Evade as the threads cross.'],
   ebin_yoke: [24, 1.95, 45, 2, 'The cradle rocks back. Sidestep the pole.', .58],
   nett_ower: [34, 1.55, -8, 2.53, 'The eyes close in turn. Evade the lantern flare.'],
   dorra_clack: [32, 1.5, 8.6, 1.32, 'Two taps. Step aside as both hands rise.', .46],
@@ -16,7 +22,7 @@ const moves = {
   cato_cress: [30, 1.83, 0, 2.17, 'Watch the scale pan. Sidestep the upswing.', .59],
   leda_pike: [28, 2.47, 0, 2.15, 'The glove opens. Cross the bird’s path.', .48],
   noam_flint: [25, 2.53, 30, 2.21, 'Watch the staff tip. Evade the swing.'],
-  tinder_prowler: [44, 1.65, -53.13, 1.25, 'The mane sparks. Leave the circle.'],
+  tinder_prowler: [44, 1.65, -53.13, 1.25, 'The mane sparks. Leave the circle.', 'ring'],
   harl_tench: [34, 1.51, 0, 2.38, 'The fins spread. Sidestep the lunge.', .51],
   sootpot_brute: [39, 2.1, 0, 2.82, 'Two rattles. Back away from the slam.'],
   bess_arn: [22, 1.65, 0, 2.2, 'Step away as the pump key rises.'],
@@ -36,7 +42,7 @@ const moves = {
   hearth_draft: [34, 2.88, 53, 2.17, 'The ash gathers. Leave the gust.', .59],
   rooftile_lurker: [25, 1.63, -74, .94, 'The tiles rise. Dodge the slide.', .53],
   shutter_gnawer: [14, 1.59, 52, 1.08, 'The forefeet lift. Avoid the bite.'],
-  tallow_flutter: [37, 1.47, 0, 1.06, 'Wax falls. Leave the pool.']
+  tallow_flutter: [37, 1.47, 0, 1.06, 'Wax falls. Leave the pool.', 'ring']
 };
 
 export function yardEntry(row, group, model, review, ledger, revision) {
@@ -45,10 +51,11 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   const frames = ledger.frames;
   if (!['Idle','Move','Attack','Hit','Victory','Yield'].every(n => Number.isInteger(frames?.[n]) && frames[n]>0))
     return null;
-  const [contact,reach,yaw,height,cue,halfWidth] = moves[row.id] ??
+  const [contact,reach,yaw,height,cue,shape] = moves[row.id] ??
     [Math.round(frames.Attack*.55),1.8,0,2.16,'Step clear of the amber sweep.'];
   if (contact<1 || contact>=frames.Attack) throw Error('Review impact frame for '+key);
-  const pool = row.id === 'tallow_flutter'||row.id === 'tinder_prowler';
+  const pool = shape === 'ring';
+  const halfWidth = pool ? undefined : shape;
   const brief = cue+' '+(halfWidth ? 'The gold lane locks when the attack begins.' :
     pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {

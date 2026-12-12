@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "sera_tillow": (92, 38, 56, 18, 66, 52),
+    "mila_thrum": (90, 30, 60, 17, 64, 46),
+    "uma_sallow": (104, 36, 56, 18, 74, 54),
+    "jeth_bow": (100, 34, 62, 18, 68, 50),
+    "darr_woad": (88, 36, 44, 18, 64, 46),
+    "orven_tack": (100, 34, 66, 18, 68, 48),
     "illa_rung": (94, 36, 58, 18, 70, 46),
     "carris_vane": (96, 32, 48, 16, 64, 48),
     "owey_rasp": (92, 32, 56, 18, 64, 46),
@@ -56,6 +62,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "sera_tillow",
+    "mila_thrum",
+    "uma_sallow",
+    "jeth_bow",
+    "darr_woad",
+    "orven_tack",
     "illa_rung",
     "carris_vane",
     "owey_rasp",
@@ -97,6 +109,8 @@ else:
 
 
 grips = {
+    "sera_tillow": [("Shepherd sleeve1.Foot", "Crook")],
+    "jeth_bow": [("Kettle hand-1.distal", "Ladle")],
     "owey_rasp": [("Hand.-1", "Marshal lantern")],
     "ebin_yoke": [("Hand." + s, "Porter staff") for s in ("1", "-1")],
     "noam_flint": [("Hand.1", "Implement")],
@@ -106,6 +120,20 @@ grips = {
     "joss_ell": [("Hand.1", "Glazier sash")],
     "mavis_latch": [("Hand." + s, "Shutter." + s) for s in ("1", "-1")],
 }.get(actor, [])
+
+
+if actor == "sera_tillow":
+    body = bodies[0][0]
+    tips = [
+        [
+            v.index
+            for v in body.data.vertices
+            if v.co.z < 0.001
+            and any(body.vertex_groups[g.group].name == bone for g in v.groups)
+        ]
+        for bone in (f"Root finger{i}.{j}" for i in range(2) for j in range(8))
+    ]
+    assert all(tips)
 
 
 def sample(frame):
@@ -129,6 +157,13 @@ def sample(frame):
             deformed = body.evaluated_get(graph)
             deformed.data.vertices.foreach_get("co", coords)
             low = min(low, float(coords[2::3].min()))
+            if actor == "sera_tillow" and body == bodies[0][0]:
+                grounded_tips = sum(
+                    abs(coords[2::3][subset].min()) < 0.001 for subset in tips
+                )
+                assert grounded_tips >= (
+                    16 if name == "Attack" and frame == 34 else 8
+                ), (name, frame, grounded_tips)
         assert low >= -0.001, (name, frame, low)
         if actor == "cinder_snout" and name == "Attack" and 32 <= frame <= 35:
             assert 0.001 < low < 0.04, (name, frame, low)
@@ -363,3 +398,68 @@ for name, count in timings.items():
         assert (
             peaks == sorted(peaks, reverse=True) and peaks[0] - peaks[-1] >= 10
         ), peaks
+    if actor == "mila_thrum" and name == "Attack":
+        hub = np.array([f["Central spindle"] for f in frames]).reshape(-1, 4, 4)
+        spin = hub @ np.linalg.inv(hub[0])
+        angle = np.unwrap(np.arctan2(spin[:, 1, 0], spin[:, 0, 0]))
+        assert np.ptp(angle) > 5
+        wrists = [
+            np.array([f["Silk" + s] for f in frames]).reshape(-1, 4, 4)
+            for s in ("-1", "1")
+        ]
+        assert all(w[32, 1, 3] < -0.5 for w in wrists)
+        assert abs(wrists[0][32, 0, 3] - wrists[1][32, 0, 3]) < 0.23
+    if actor == "orven_tack":
+        for side in (-1, 1):
+            drum = f"Rib drum{side}"
+            skin = f"Sounding skin.{side}"
+            wrist = f"Beating arm{side}.distal"
+            assert {drum, skin, wrist} <= moving
+            if name == "Attack":
+
+                def matrices(key):
+                    return np.array([f[key] for f in frames]).reshape(-1, 4, 4)
+
+                wrists, pads = (matrices(x)[:, :3, 3] for x in (wrist, skin))
+                gaps = np.linalg.norm(wrists - pads, axis=1) - 0.039
+                assert np.min(gaps) > -0.00005
+                assert np.flatnonzero(gaps < 0.00005).tolist() == [
+                    13 if side < 0 else 23,
+                    38,
+                ]
+                assert gaps[33] > 0.22 and gaps[42] > 0.16
+                response = (np.linalg.inv(matrices(drum)) @ matrices(skin))[:, :3, 3]
+                assert 0.025 < np.linalg.norm(response[38] - response[0]) < 0.027
+                assert (
+                    max(distance(frame["Foot.1"], first["Foot.1"]) for frame in frames)
+                    < 1e-4
+                )
+    if actor == "darr_woad":
+        for side in ("1", "-1"):
+            pouch = "Sealed purse." + side
+            inverse = np.linalg.inv(
+                np.array([f[pouch] for f in frames]).reshape(-1, 4, 4)
+            )
+            for i in range(19):
+                coin = "Impression." + side + "." + str(i)
+                neutral = (
+                    rig.data.bones[pouch].matrix_local.inverted()
+                    @ rig.data.bones[coin].matrix_local
+                ).translation
+                position = (
+                    inverse @ np.array([f[coin] for f in frames]).reshape(-1, 4, 4)
+                )[:, :3, 3]
+                assert (
+                    np.max(np.linalg.norm(position - np.array(neutral), axis=1)) > 0.008
+                ), (name, coin)
+
+    if actor == "uma_sallow" and name == "Attack":
+        spine = np.linalg.inv(np.array([f["Spine"] for f in frames]).reshape(-1, 4, 4))
+        for joint, peak in zip(
+            ["Veiled presence " + str(i) for i in range(4)] + ["Press 0", "Press 1"],
+            [22, 25, 27, 28, 29, 33],
+        ):
+            relative = spine @ np.array([f[joint] for f in frames]).reshape(-1, 4, 4)
+            travel = np.linalg.norm(relative[:, :3, 3] - relative[0, :3, 3], axis=1)
+            assert travel.max() > (0.275 if joint.startswith("Press") else 0.13)
+            assert travel[peak] >= travel.max() - 0.001, (joint, travel.argmax())

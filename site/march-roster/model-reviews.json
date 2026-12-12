@@ -388,5 +388,83 @@
       "combat": "50111a540005d18c2ec13ff3318193f2c0a03779692e0ea4e7c2149bbb9496ca"
     },
     "sheetSha256": "da0c1db6b37d2818b8b5eb5b8abb7163d2bedc83df8c323dd7d837e0360135f0"
+  },
+  "cast/mila_thrum": {
+    "sha256": "f4fb5586317b7bc97456fd0ede7adfd456f53190105aa6bb391c794ee8c75183",
+    "portraitSha256": "6868559308319c703faa25e490c02ba992378d02b2753d51529b07cebb8e94ca",
+    "silhouette": "The braids wrap the new raised portrait. Side view separates jaw threads, arm loops and hanging shears. The spindle turns between her two trunks.",
+    "rear": "Crossed waist wraps and the spool stay legible behind the arms. The trailing threads bow with each wrist. Some streaks remain in the skirt paint near the side seam.",
+    "views": {
+      "study": "8693310ede9ebe9fb03eaf49f4ccfa7451303cca942205b2b9d23d52d44c3fb7",
+      "side": "2c04dfc4ab5fff031f03c00b5f37628bd80584a66b86f5921d6f224b79a2e9e1",
+      "rear": "b8213c3755b01f083a6e699da091dbea732d942e5db7d47eb7b24948ce55f2ef",
+      "combat": "c70b3e1507db2042f803bde9c8adf94f18da365ce023945eb5d83dcf63e5b651"
+    },
+    "sheetSha256": "8fed6d13b68e67c8bebe82b3369d3002400288c9ef9ae51ccee57b74150ff220"
+  },
+  "cast/darr_woad": {
+    "sha256": "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a",
+    "portraitSha256": "14f5c87ad76f9edd840a8719dcb968aed6f5c08a9cc1e569b2eb169d0ef1428e",
+    "silhouette": "Upturned blind portrait and sloping shoulders. Profile shows the depth of the two sealed forearms and the moving coin ridges beneath the skin.",
+    "rear": "The sling crosses a folded hood. Its tails fall separately over the ragged back panels. Wrapped ankles and purse lacing hold up through the turn.",
+    "views": {
+      "study": "595d7688cab1f459f70998d5615539aaf79a39a82187e9e4d2c0e63624953080",
+      "side": "bedcd64eb36657905f2a24d1a5cfe361cf86679cc0e76afe0bcc306d98ffbf7d",
+      "rear": "bc65f39e8581fc2f9a819482f607d16ee86b41526f97c6658f5e54e731b3926e",
+      "combat": "3aaa089bdbe1bb9501aed30277e7dc2c98a7b842c87a9e327017ace0c2c9d2ad"
+    },
+    "sheetSha256": "3ff3485341724e757db1678c0d3355d6cef6a2ce9968fffa450d49df4eda9980"
+  },
+  "cast/orven_tack": {
+    "sha256": "c7fbd41a4c1ac7dd007ccbbe99b197fb6368981fa3d684034ac8f6d0ab27070c",
+    "portraitSha256": "6f00f67a842a5178cf490f834ffbd37a8aa732dcfadfa17f8ce4e02719b66a94",
+    "silhouette": "The lifted triangular drums stand clear of the ears. The wrists touch the membrane at 13 and 23, then together on 38. Wrapped sleeves taper into separate hanging strips.",
+    "rear": "Ribs span the reverse of both membranes, converging below the skull. The crossed harness frames the backs of the independently moving sash panels.",
+    "views": {
+      "study": "5463484df8d92ea838ec6b218ab1d5306f3fc0bebf6cfb1984347434f2448ac3",
+      "side": "886d2dbca14272bbb045716d5a3a82702eea33280f089cdea58e0d009fb291b4",
+      "rear": "cb24cb902d94b9b4756687838ba1fe1ff834fdcd9a546c23875371892c42d189",
+      "combat": "468d81bd93e2f6467dcb3fd0d31b055ce1ba93254ab34ab46a0b3d67db3c7627"
+    },
+    "sheetSha256": "4c11e6ac5aea60cc6f75e1fb7ea9741248843ca1f856603f921d5efea9bc41a6"
+  },
+  "cast/jeth_bow": {
+    "sha256": "7e24d8a7d7698dfec36769f540497ce1b94771a4c01ee1dc10b7f1ccc2a29bbf",
+    "portraitSha256": "141b218d5c1c0f3ae7ef4a09c698a943ba3cd9aa20b260fca87dfee6ab03a87b",
+    "silhouette": "The cracked kettle curves out from the torso. The spout vents clear of the cheek and the ladle follows the grip. Some paint stretches across the side beneath the sleeve.",
+    "rear": "Crossing harness straps above the folded sash. Separate curls and raised collar mask the nape, while the ladle hangs clear of the heel.",
+    "views": {
+      "study": "b8449163e1f702630de740cdb4b32b7819a69b973ab9dfa511335ae1f30cd20a",
+      "side": "a3c6a5135d416bb05088f1aad67cbe5c8e7519da6290d8c6f5c98ec762842863",
+      "rear": "d0132b6de256ed4e4bbf681d0bd8d6a2aec3722a9b67aac89f68ad3c7eddb62e",
+      "combat": "57cc438764aab5555195e7cfdefa74b541502afce7a4d9a647310af21fc0dd2e"
+    },
+    "sheetSha256": "b41ad354b21a0da40986a6c1037eeb1af2541ffe98aef23cdcc29ddab5c6e263"
+  },
+  "cast/sera_tillow": {
+    "sha256": "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8",
+    "portraitSha256": "a8f4b46565440bb352e3b9a707069e3ee8cc70c3e5c47741ca319ebf0707f7dc",
+    "silhouette": "The crook fits the lifted fingers beside a clear upturned cheek. Six boots hang from the humped pack. All sixteen root fingers plant at the stamp.",
+    "rear": "Bell and clapper move beneath the hooked staff. The twined pack ropes separate from the hanging boots and two loose bundles on the rear. The side angle catches a strong cheek highlight.",
+    "views": {
+      "study": "2e5ab29d17db6ed6e46fe750cbb1c6fb92b3a8f8c881482fa9d71a38329297e1",
+      "side": "443ec41ee29503a41fadf02cdf43ae4a863eb159357d2e8fbe7a44d4b7a51787",
+      "rear": "e9f5b69e7bda435a42166ea5bf3fef9dcfa88e94c0846ba63644be735a760449",
+      "combat": "f120bf8bca599ad5459e2759dde9a32e49ae17764d9880b0a715114ffe435852"
+    },
+    "sheetSha256": "b80630fd17f8e7e1a7d82170f4ce96a0f84407e0b9aeb56adc6d439ef6e59ae9"
+  },
+  "cast/uma_sallow": {
+    "sha256": "b80b093d87621893daf794173d1860940eb97f745186320c73c39d3b7c9d79b2",
+    "portraitSha256": "68d4672607031a5f937588f6b6e6133a86db896d92ab0302d9927ab93e433757",
+    "silhouette": "A sloping grip with two small bells. Raised faces and palms show through the veil, more clearly on the side than head-on. Toes show below the train.",
+    "rear": "Drapery collects beneath the hair and sweeps to one side. The shoulders and forearms stand clear above the back folds. Cloth movement is skinned.",
+    "views": {
+      "study": "7854f1e749297f57ae734f71d1876d107cc8dc560d5e88779278334383f33722",
+      "side": "e7b93c07f11fa0f439ab2966457250cc10d38b604d3f2f7f01c4ecf452c2e364",
+      "rear": "12baa52992650fe501aa52f2997b5969ba0ab1e20466f64890e9538765a7463f",
+      "combat": "dc65e325cd481ad5bb43ba4f35be09dd585bb8f612b36b565eb2f258eded80e0"
+    },
+    "sheetSha256": "0c593bf846d68baebdf29c7c1ef49d326e9d8c0664ab29e858cb7c3da548771f"
   }
 }

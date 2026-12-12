@@ -175,6 +175,17 @@
       "Yield": 44
     }
   },
+  "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a": {
+    "key": "cast/darr_woad",
+    "frames": {
+      "Idle": 88,
+      "Move": 36,
+      "Attack": 44,
+      "Hit": 18,
+      "Victory": 64,
+      "Yield": 46
+    }
+  },
   "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8": {
     "key": "cast/dorra_clack",
     "frames": {
@@ -241,6 +252,17 @@
       "Yield": 46
     }
   },
+  "7e24d8a7d7698dfec36769f540497ce1b94771a4c01ee1dc10b7f1ccc2a29bbf": {
+    "key": "cast/jeth_bow",
+    "frames": {
+      "Idle": 100,
+      "Move": 34,
+      "Attack": 62,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 50
+    }
+  },
   "fa3e777abe534845c870b421c487d6c019ac65a8c7324fbb8ef2b85bdc334e9d": {
     "key": "cast/joss_ell",
     "frames": {
@@ -272,6 +294,17 @@
       "Hit": 17,
       "Victory": 60,
       "Yield": 42
+    }
+  },
+  "f4fb5586317b7bc97456fd0ede7adfd456f53190105aa6bb391c794ee8c75183": {
+    "key": "cast/mila_thrum",
+    "frames": {
+      "Idle": 90,
+      "Move": 30,
+      "Attack": 60,
+      "Hit": 17,
+      "Victory": 64,
+      "Yield": 46
     }
   },
   "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8": {
@@ -307,6 +340,17 @@
       "Yield": 48
     }
   },
+  "c7fbd41a4c1ac7dd007ccbbe99b197fb6368981fa3d684034ac8f6d0ab27070c": {
+    "key": "cast/orven_tack",
+    "frames": {
+      "Idle": 100,
+      "Move": 34,
+      "Attack": 66,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 48
+    }
+  },
   "338395eb314a2fa620166bb0bf4b212cd6de85212c448255220f9fc8c0c233ed": {
     "key": "cast/owey_rasp",
     "frames": {
@@ -316,6 +360,28 @@
       "Hit": 18,
       "Victory": 64,
       "Yield": 46
+    }
+  },
+  "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8": {
+    "key": "cast/sera_tillow",
+    "frames": {
+      "Idle": 92,
+      "Move": 38,
+      "Attack": 56,
+      "Hit": 18,
+      "Victory": 66,
+      "Yield": 52
+    }
+  },
+  "b80b093d87621893daf794173d1860940eb97f745186320c73c39d3b7c9d79b2": {
+    "key": "cast/uma_sallow",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 56,
+      "Hit": 18,
+      "Victory": 74,
+      "Yield": 54
     }
   },
   "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29": {
