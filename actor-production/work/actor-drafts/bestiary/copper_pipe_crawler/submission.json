@@ -1,0 +1,14 @@
+{
+  "actor": "copper_pipe_crawler",
+  "group": "enemies",
+  "modelSha256": "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c",
+  "portraitSha256": "88f4c3ce918e6f2c6bf8f577ac7d2e1f1fa56153e6c9bb0323d28a9f59b2b433",
+  "views": {
+    "front": "b91e4be9e1f06628ffbfe61c4fc47abf6939707b950f90a844c8f35422d90f8f",
+    "side": "22fb28849221ea567314d37f7cd66f279141a39d3426794d882e76fab7c8e709",
+    "rear": "75b6074330f215f4288b9c7bac643ee87d82e92f52a8a84ad1fa8b9c0b4b0441",
+    "combat": "213fae5846f329b6f57865abc640badd91a8949ce39678e0d15ed5cc5ca0105f"
+  },
+  "reviewSha256": "450ea4ea864b03efff9b0712da7b9981338a50d5f153d282fc4c9c91ec2cfa50",
+  "webglSha256": "1f79158adc7c407c1ab09ff1127cf71f9749071f528e0d0ad7984b871e73cb26"
+}

@@ -41281,6 +41281,42 @@
     "work/actor-drafts/cast/damar_root/individual-design-views/combat.webp": {
       "bytes": 69344,
       "sha256": "50fb1c663fac39153f1ba717992dc1b4b5d1f842dcab18ec360a85aca720f0a0"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/copper-pipe-crawler.glb": {
+      "bytes": 5121036,
+      "sha256": "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/individual-design-views/concept.webp": {
+      "bytes": 125112,
+      "sha256": "88f4c3ce918e6f2c6bf8f577ac7d2e1f1fa56153e6c9bb0323d28a9f59b2b433"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/visual-release.json": {
+      "bytes": 311,
+      "sha256": "eaa7a2d6f54c679483b000bc028415fb28c5da95b17fb07b9ece099f8029775e"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/webgl-pose-review.json": {
+      "bytes": 307,
+      "sha256": "2999b19e1b9b8e16fb6383c3ecfa76bb8d754222eeaf3255fcec11ad69783f8a"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/submission.json": {
+      "bytes": 743,
+      "sha256": "43bed6d77b25c718e8f6c0c4c109ea7e7ee6023ec0d3195886fe9e84a591cb28"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/individual-design-views/front.webp": {
+      "bytes": 43338,
+      "sha256": "b91e4be9e1f06628ffbfe61c4fc47abf6939707b950f90a844c8f35422d90f8f"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/individual-design-views/side.webp": {
+      "bytes": 43954,
+      "sha256": "22fb28849221ea567314d37f7cd66f279141a39d3426794d882e76fab7c8e709"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/individual-design-views/rear.webp": {
+      "bytes": 43250,
+      "sha256": "75b6074330f215f4288b9c7bac643ee87d82e92f52a8a84ad1fa8b9c0b4b0441"
+    },
+    "work/actor-drafts/bestiary/copper_pipe_crawler/individual-design-views/combat.webp": {
+      "bytes": 40536,
+      "sha256": "213fae5846f329b6f57865abc640badd91a8949ce39678e0d15ed5cc5ca0105f"
     }
   }
 }
