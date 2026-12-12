@@ -934,5 +934,109 @@
       "combat": "18469c8ead44569055f5bca54fb589b255f4a453c3891856a224f55070696ecc"
     },
     "sheetSha256": "dd9d0a30b7f9849b459515bf9414fa3a24464e6294f080484bf072adda80602b"
+  },
+  "cast/pol_dew": {
+    "sha256": "80159179b111854002e9d37b6a512dd7d859aad1971428ad5fcca80461e0dff0",
+    "portraitSha256": "45dda8e4eb717193adbae1cb2a62919366531d10ad9fe519b09547d5224768f5",
+    "silhouette": "The felt hat shades a projecting nose and a bearded jaw. The lantern grip remains closed as the lamp tips outward. The other hand holds the long shaft with its heel planted at rest.",
+    "rear": "A curved rain cape carries a row of copper studs. Long coat folds project behind the legs. Some deep sleeve openings read dark at the sides.",
+    "views": {
+      "study": "0272b056080537071c41083ee286bbbda9b20165e6d948bb18a90ae4ef0a8d2f",
+      "side": "0e38b20b1d0c1a33758d630a028ef22b7034edcfd6f7e9ac9e56810a884e45a0",
+      "rear": "02cafbf1f9e340a311ea14b283c044e95c86cfeb79f0e99c00d769ee0fe9d1a1",
+      "combat": "f69853b05d103e635347bdce4a105669e2e5f06a0181c2ca880a0ce52cb690e1"
+    },
+    "sheetSha256": "c2a7ccf3132e1632d9f172a9711d96a7911f65ab41a5ab043beb264ff3663114"
+  },
+  "cast/iona_ness": {
+    "sha256": "f6e2e9deffad5c027f159a197f713e4c2afc694645460a29b560dae9f94cdb85",
+    "portraitSha256": "917061d8e72037b2d3e5ded819ca42883e4e8b34162c9b1c585b28f9c5ad5aa8",
+    "silhouette": "Rounded cheeks framed by loose curls. Both grips follow the spade through the low sweep with eight clods scattering at frame 35.",
+    "rear": "Hair coils into a bun behind the ears. The rust cape falls in offset torn layers with soft folds under the arms.",
+    "views": {
+      "study": "fc2229ff5fe317799ded5b0241b6459b672fee8d3d14ca1a8dbdc4c0c0f62f96",
+      "side": "4feef6d2b837d3f1b9381abe840733a5eb106ee0931b3ee273d3708597854036",
+      "rear": "51d2e8da4478008304e5926f8727725032b75a9ebf005f8651ca20e3bc2eafff",
+      "combat": "3f19d9aa69a9f686f744eeec1297628b67d72d8d5f50c7ab34ce3e7cbe2962bf"
+    },
+    "sheetSha256": "9378f9cb940d73e2b4a65f7cdac53b6de90c7c759a63f7fe8e2e6b72c29ae7ea"
+  },
+  "cast/jori_wale": {
+    "sha256": "fdc4df252a0686d24a9c371a8041b9427cf876628f698455aac1965104ce8a7a",
+    "portraitSha256": "ae11dcaafc3d9c1626f08565ab283e972001fad10c0992e1ccac1c813948f153",
+    "silhouette": "The hoop earrings flank a long narrow jaw. The ivory combs articulate separately and open into a fan at frame 32.",
+    "rear": "A fitted seam runs to the apron ties and slanting tool loops. The fan reads edge-on from the side and opens clearly from behind.",
+    "views": {
+      "study": "d8e498a4fb4137716dc0da9acdfa71f4ed028adeb2277d0c0f1b33e41fa2764f",
+      "side": "27b503c3d51e4d38eab315f36d3156c1d1dbc8b15e091fbc1ace54099cc52053",
+      "rear": "c42c0e76b942eddbb8e3ca137edcabe53e882bc1b12bc08332c3090631a50c99",
+      "combat": "72a04ab2a9ad930758c33a998cd372a326064b896ced36411a9c4c0e2b856dd8"
+    },
+    "sheetSha256": "fed60c48265be9920b4bff08555e2a12590d08e70a1104af1e7d21b21de629ca"
+  },
+  "cast/maud_weir": {
+    "sha256": "99d08d1411b62655d9a936130cde6e0478a104589feea921de7d032e7b22a966",
+    "portraitSha256": "a9e154684da285563e4a0a55cf6b366b578787b85a257b4b3fafb3f2161fbf25",
+    "silhouette": "Both hands curl over the straps below the scarf. The yellow boot lifts with the knee at frame 27 and lands at 36 before the wake spreads.",
+    "rear": "The stitched canvas spans two vertical posts with a spool suspended at the hip. The layered hem overlaps in profile.",
+    "views": {
+      "study": "cc7f510c7b2e7c4529205850c6288999d4f9c0cb4625cad213c2f6bc12d79732",
+      "side": "2b535d1cd39d7d10a6739006b2093e7082d5cfdf165e4ed5c0bdeec62412e565",
+      "rear": "447391bfe20216977677525c14193ca2a149872a9015f96126e295292d658b01",
+      "combat": "5c28398089bc95859c5197d67ec6e7ccca52a721f26ec8df21ea88a914b783e3"
+    },
+    "sheetSha256": "9f943bc1293a25caeae0ab4415a42449d04b4e83421998835bb908dbe9656baf"
+  },
+  "bestiary/sedge_hook_heron": {
+    "sha256": "be05985a4e4770b8d0a6570d2bb736154adf1193d7101bef0adfc82c297e3187",
+    "portraitSha256": "4b3bd59f8770637c6fa772bcc452ef9630ffe486c9be73411cc86788566361dd",
+    "silhouette": "The reed crest trails the narrow skull. The black hook dips at frame 22 and extends to 1.824 m at 36 with the supporting foot planted.",
+    "rear": "Split long feathers overlap across the rump. The head-on view foreshortens the hook, which is clearest in profile.",
+    "views": {
+      "study": "e63679be0d1277fec2060d3922167b62077fc724be5df68d7ff000b2a46ef76b",
+      "side": "211015555f12fa7e2882eef2c5ff57ac3d3d9da79d2751dbca3a6a4c0c4fe326",
+      "rear": "6d4866b785b1bd9bcefc2aafb2cc00a7244abc8a12cd0ca0f6fe6ef663db7d1b",
+      "combat": "25fc102cff6a38e125f71d536d4e00b3e678c82c5b8b4c821986085a134b1204"
+    },
+    "sheetSha256": "1fe253b20b949a02a79f67552bbd635f277492583edda26d83de3e9441f337f1"
+  },
+  "bestiary/blackwater_slink": {
+    "sha256": "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c",
+    "portraitSha256": "8654d555f4eca28275f48b0601c67422064e4c81f4e80660a564320a19edd868",
+    "silhouette": "Separate whiskers, raised nose and a rounded chest in front of four low paws. The tail dips on 15 and sweeps to the outside at 38. The widened combat view includes both fin tips.",
+    "rear": "The segmented back curves into a long forked tail. The rear shows the planted paw and distinct shoulders. Check the hind ankles as the body turns.",
+    "views": {
+      "study": "a9edda77a65d1c1db29c26c8a225db59cc5a335a84147beb9e4686689d1a723b",
+      "side": "bac7abd4592d3763faada7bbc2de499c4267b66419b356934e00659ff39df65a",
+      "rear": "ac9e8fb74222220b565f3e0507a237b117bb3189466a6a31386fd940e87b27f1",
+      "combat": "9ccd987e2655bde6d570f40979a64a23e6bbaedc01dc50ce338b8ecdfe723121"
+    },
+    "sheetSha256": "39b71025c3d48797547c0bd7e8ecd259ae301d261189337984815aea3c9a7f4a"
+  },
+  "bestiary/peatback_groundling": {
+    "sha256": "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4",
+    "portraitSha256": "0d188d67680b02c6ca03a048e2915e71ee7f623c9709266560af0ac62f07a46f",
+    "silhouette": "The low head withdraws under overlapping turf blocks. The shell drops between the front feet at frame 40 as the weight shifts across diagonal pairs.",
+    "rear": "The small tapering tail clears the rear arch. The rough blocks are offset at the seams, with blue flowers above and darker soil below.",
+    "views": {
+      "study": "69a73117450d3503838853fa365a8b6029c33ac05c67210cd4b27cd34d78d68b",
+      "side": "21d6e9282e27485728af84a387acc0026a2ef878308c26ce78273a17afac40fd",
+      "rear": "4eeb32659bc99d41adbd742d317d4237212bcdfbc6b787c04064a15168ffcf3d",
+      "combat": "c7e1be560e0b015e6f12c65d5a4a4f45dd2cdf55aecedc8f609825b116bafd89"
+    },
+    "sheetSha256": "11b98a5c3f6fbe23543555b5400afdf02264be391af77c8ac6887305c3620902"
+  },
+  "bestiary/drownlight_drifter": {
+    "sha256": "6fb710514bc533d4d0f070c57a117f78de8b7d0b5f44e3337f98a89781653377",
+    "portraitSha256": "e87e52189f9207e05871cb00c6a9c6b98d9617b8690592ce5a015d689b34c262",
+    "silhouette": "A translucent scalloped bell hangs over twelve curling streamers. The three lamps have their own linked chains, caged wicks and suspended rings. Watch the lowest lamp fade before the drop.",
+    "rear": "The rear painting shows through the thin dome. Broken ribs and beads of water separate the outer rim from the twisted inner frills. Fine tendrils overlap during the turn.",
+    "views": {
+      "study": "124631340b326f232d88acb8a3dcd6e4d229e94a0fa2a1a610a054e9a5030102",
+      "side": "f4b19765cd6f88ccd562e36ede3ca8344ffe456e44c113c30ae1771dafe35477",
+      "rear": "7ee8ff0487a89ac3504581ee975bc24d5899a482956e21730a0ed3a5510f3d0d",
+      "combat": "1afe082f681c901ceddae15f2dcef676565c74d291d2d5f9d44974063923e3de"
+    },
+    "sheetSha256": "a47bb82f83061144e4aa467b0bf26825c444e41b7d3d8958f8dd4439ca2b92ed"
   }
 }

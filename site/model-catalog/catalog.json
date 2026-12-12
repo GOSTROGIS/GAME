@@ -1,5 +1,5 @@
 {
-  "revision": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
+  "revision": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5191,6 +5191,94 @@
       "studio": {
         "commit": "3bd2d5541782c5ec9b637c6078b09ed594ab73ea",
         "timestamp": 1797092516
+      }
+    },
+    "cast/pol_dew": {
+      "model": "work/actor-drafts/cast/pol_dew/pol-dew.glb",
+      "bytes": 8655464,
+      "sha256": "80159179b111854002e9d37b6a512dd7d859aad1971428ad5fcca80461e0dff0",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+        "timestamp": 1797093518
+      }
+    },
+    "cast/iona_ness": {
+      "model": "work/actor-drafts/cast/iona_ness/iona-ness.glb",
+      "bytes": 9753928,
+      "sha256": "f6e2e9deffad5c027f159a197f713e4c2afc694645460a29b560dae9f94cdb85",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+        "timestamp": 1797093518
+      }
+    },
+    "cast/jori_wale": {
+      "model": "work/actor-drafts/cast/jori_wale/jori-wale.glb",
+      "bytes": 5265968,
+      "sha256": "fdc4df252a0686d24a9c371a8041b9427cf876628f698455aac1965104ce8a7a",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+        "timestamp": 1797093518
+      }
+    },
+    "cast/maud_weir": {
+      "model": "work/actor-drafts/cast/maud_weir/maud-weir.glb",
+      "bytes": 11312400,
+      "sha256": "99d08d1411b62655d9a936130cde6e0478a104589feea921de7d032e7b22a966",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+        "timestamp": 1797093518
+      }
+    },
+    "bestiary/sedge_hook_heron": {
+      "model": "work/actor-drafts/bestiary/sedge_hook_heron/sedge-hook-heron.glb",
+      "bytes": 6676840,
+      "sha256": "be05985a4e4770b8d0a6570d2bb736154adf1193d7101bef0adfc82c297e3187",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+        "timestamp": 1797093518
+      }
+    },
+    "bestiary/blackwater_slink": {
+      "model": "work/actor-drafts/bestiary/blackwater_slink/blackwater-slink.glb",
+      "bytes": 6173012,
+      "sha256": "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+        "timestamp": 1797093518
+      }
+    },
+    "bestiary/peatback_groundling": {
+      "model": "work/actor-drafts/bestiary/peatback_groundling/peatback-groundling.glb",
+      "bytes": 9117052,
+      "sha256": "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+        "timestamp": 1797093518
+      }
+    },
+    "bestiary/drownlight_drifter": {
+      "model": "work/actor-drafts/bestiary/drownlight_drifter/drownlight-drifter.glb",
+      "bytes": 7501564,
+      "sha256": "6fb710514bc533d4d0f070c57a117f78de8b7d0b5f44e3337f98a89781653377",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+        "timestamp": 1797093518
       }
     }
   }

@@ -46,6 +46,10 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "pol_dew": 1.84,
+        "iona_ness": 1.82,
+        "maud_weir": 1.85,
+        "jori_wale": 1.86,
         "deni_hush": 1.8,
         "vera_hull": 1.86,
         "las_marr": 1.72,
@@ -326,6 +330,42 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector((0, -0.038, 0.594))
         c.data.ortho_scale = 2.16
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "drownlight_drifter":
+        p = Vector((0, 0, 0.837))
+        c.data.ortho_scale = 1.77
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.043)) * 3
+    if path.name == "sedge_hook_heron":
+        a = {"front": 0.978, "side": 2.42, "rear": 3.8, "combat": 0.349}[name]
+        p = Vector((-0.08, 0.017, 1.042))
+        c.data.ortho_scale = 2.68
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.28 if name == "combat" else 0.071))
+            * 3
+        )
+    if path.name == "peatback_groundling":
+        a, z = {
+            "front": (0.701, 0.192),
+            "side": (1.57, 0.148),
+            "rear": (math.pi, 0.129),
+            "combat": (-0.844, 0.249),
+        }[name]
+        p = Vector((0, -0.085, 0.83))
+        c.data.ortho_scale = 2.81
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "blackwater_slink":
+        a = {"front": 0, "side": 2.291, "rear": 3.416, "combat": 1.298}[name]
+        c.data.ortho_scale = {"side": 2.911, "combat": 3.14}.get(name, 2.981)
+        p = (
+            Vector((-0.016, 0.244, 0.368))
+            if name == "combat"
+            else Vector((-0.061, 0.066, 0.368))
+        )
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.238 if name != "combat" else 0.582))
+            * 3
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

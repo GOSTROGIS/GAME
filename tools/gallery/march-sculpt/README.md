@@ -4,6 +4,14 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Pol Dew | factionless | dew.py | Head and Bail |
+| Iona Ness | factionless | ness.py | Head and Implement |
+| Jori Wale | factionless | wale.py | Head and Implement |
+| Maud Weir | factionless | weir.py | Head and Strap.1 |
+| Sedge Hook Heron | enemy | heron.py | Head and Bill |
+| Blackwater Slink | enemy | slink.py | Head and Fin.1 |
+| Peatback Groundling | enemy | peatback.py | Head and Neck |
+| Drownlight Drifter | enemy | drifter.py | Head and Wick.1 |
 | Deni Hush | factionless | hush.py | Head and Lid |
 | Vera Hull | factionless | hull.py | Head and Implement |
 | Las Marr | factionless | marr.py | Head and Implement |
@@ -130,6 +138,14 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Pol Dew](../../../docs/animation/pol-dew.gif) | The lamp swings and seven wisps strike at 36. The planted ferrule should stay still in Idle. |
+| [Iona Ness](../../../docs/animation/iona-ness.gif) | Watch the spade rise and drop to a low sweep at 35. |
+| [Jori Wale](../../../docs/animation/jori-wale.gif) | The six combs open and turn horizontal at 32. Follow the earrings through recovery. |
+| [Maud Weir](../../../docs/animation/maud-weir.gif) | The lifted knee peaks at 27, then the boot touches down at 36 before the wake spreads. |
+| [Sedge Hook Heron](../../../docs/animation/sedge-hook-heron.gif) | The hooked bill dips at 22. The bird holds its supporting foot still as the neck unfolds to 36. |
+| [Blackwater Slink](../../../docs/animation/blackwater-slink.gif) | The fin dips at 15 and sweeps past at 38. Inspect the alternating paw plants during the turn. |
+| [Peatback Groundling](../../../docs/animation/peatback-groundling.gif) | The head withdraws into its shell. Check the transfer of weight between diagonal pairs before impact at 40. |
+| [Drownlight Drifter](../../../docs/animation/drownlight-drifter.gif) | The low wick goes dark by 21. Watch the first ring reach the edge of the pool at 44. |
 | [Deni Hush](../../../docs/animation/deni-hush.gif) | The jar opens. Check the spacing of the nineteen leech segments as the tip reaches the target at 36. |
 | [Vera Hull](../../../docs/animation/vera-hull.gif) | The teal mesh spreads over twenty net panels. Check the outer knots at 33. |
 | [Las Marr](../../../docs/animation/las-marr.gif) | The cane tests the ground at 19. Only the bell strike at 38 expands the rings. |
@@ -246,11 +262,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

@@ -4,11 +4,15 @@
 
 Try [playing as The Unentered against Cinder Snout](https://gostrogis.github.io/GAME/fight/?player=the_unentered&opponent=cinder_snout) or [a pair of Reedjaw Skulkers](https://gostrogis.github.io/GAME/fight/?player=reedjaw_skulker&opponent=reedjaw_skulker&player-tier=2&tier=3). The two actors have separate gear, animation and regional appearance even when their models match. The pale ring marks your fighter. The player attacks with the selected fighter’s timing, reach, shape and damage. Shift or Evade plays the Warden’s Dodge or one accelerated movement cycle for six-action rigs.
 
- March fighters stream individually from the same production revision as their gallery models. The two original fights are bundled with the page and remain available if a March download fails.
+March fighters stream individually from the same production revision as their gallery models. The two original fights are bundled with the page and remain available if a March download fails.
 
 A gold lane fixes its direction as soon as it appears. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax or sparks will spread in all directions. Your fighter spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
 
 Under **Stats · Growth**, choose **Practice** to set all six ranks immediately. Choose **Earned** and win to earn marks for the selected fighter. Open Growth between fights to compare both fighters, invest marks or refund ranks. Gear affects the wearer’s stats in the next bout. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/GAME/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
+
+![Vesper Cant’s independent practice build with all six rank sliders](yard-practice.jpg)
+
+[See six player strikes at first contact](yard-player-attacks.jpg). These are captures from the game renderer, with the simulation stepped to each impact frame.
 
 ## Bring a reviewed fighter into the yard
 
@@ -27,7 +31,7 @@ node tools/gallery/check-fight-browser.mjs http://127.0.0.1:4174/GAME/
 node tools/gallery/check-march-fights.mjs http://127.0.0.1:4174/GAME/ --all
 ```
 
-Set `CHROME_PATH` to use a system browser. On software renderers, `YARD_TEST_SCALE=0.5` lowers only the test browser’s pixel density. To test before deployment, set `ACTOR_PRODUCTION` to the local production checkout’s actor-production directory. Leave it unset to verify downloads from GitHub. The same SHA-256 and clip checks run in both cases.
+Set `CHROME_PATH` to use a system browser. On software renderers, `YARD_TEST_SCALE=0.5` lowers only the test browser’s pixel density. For a heavily loaded machine, set `YARD_TEST_TIMEOUT_MS=300000` when running `check-fight-browser.mjs`. This extends the browser timeout without changing simulation speed. To test before deployment, set `ACTOR_PRODUCTION` to the local production checkout’s actor-production directory. Leave it unset to verify downloads from GitHub. The same SHA-256 and clip checks run in both cases.
 
 ## The older catalog
 

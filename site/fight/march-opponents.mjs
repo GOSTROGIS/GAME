@@ -10,6 +10,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  pol_dew: [36, 2.44, 0, 2.24, 'The lantern swings back. Dodge the fan of bog lights.', .7],
+  iona_ness: [35, 2.49, 0, 2.2, 'The spade dips left. Back away from the low sweep.'],
+  jori_wale: [32, 1.96, 0, 2.3, 'His hand rises. Roll past the spread of bone combs.'],
+  maud_weir: [36, 1.69, 0, 2.18, 'She braces the frame. Step clear of the yellow boot.', .58],
+  sedge_hook_heron: [36, 2.66, 64, 2.49, 'The bill drops to the water. Sidestep the thrust.', .38],
+  blackwater_slink: [38, 2.34, 46.81, 1.06, 'The forked fin dips. Clear the broad sweep.', 1.08],
+  peatback_groundling: [40, 2.10, 0, 1.69, 'The head withdraws. Sidestep the falling shell.', .86],
+  drownlight_drifter: [44, 2.03, 0, 2.34, 'The low lamp darkens. Leave the pool before all three sink.', 'ring'],
   deni_hush: [36, 2.5, 0, 2.14, 'The jar lifts. Sidestep the leech before it springs.', .49],
   vera_hull: [33, 2.19, 0, 2.16, 'The net lifts. Step clear before it opens.', .74],
   las_marr: [38, 2.16, 0, 2.11, 'The first tap tests the ground. Step aside on the second.', .61],

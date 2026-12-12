@@ -43,6 +43,17 @@
       "Yield": 50
     }
   },
+  "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c": {
+    "key": "bestiary/blackwater_slink",
+    "frames": {
+      "Idle": 88,
+      "Move": 30,
+      "Attack": 66,
+      "Hit": 19,
+      "Victory": 64,
+      "Yield": 52
+    }
+  },
   "a8832c0f5aaba4d441bd7e100912a3b6df0a606339ae673d61a44c13a1bf9fda": {
     "key": "bestiary/bog_lantern_fly",
     "frames": {
@@ -129,6 +140,17 @@
       "Hit": 21,
       "Victory": 68,
       "Yield": 55
+    }
+  },
+  "6fb710514bc533d4d0f070c57a117f78de8b7d0b5f44e3337f98a89781653377": {
+    "key": "bestiary/drownlight_drifter",
+    "frames": {
+      "Idle": 104,
+      "Move": 38,
+      "Attack": 76,
+      "Hit": 20,
+      "Victory": 88,
+      "Yield": 66
     }
   },
   "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324": {
@@ -219,6 +241,17 @@
       "Yield": 48
     }
   },
+  "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4": {
+    "key": "bestiary/peatback_groundling",
+    "frames": {
+      "Idle": 108,
+      "Move": 46,
+      "Attack": 96,
+      "Hit": 22,
+      "Victory": 76,
+      "Yield": 58
+    }
+  },
   "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d": {
     "key": "bestiary/pump_leech",
     "frames": {
@@ -283,6 +316,17 @@
       "Hit": 16,
       "Victory": 58,
       "Yield": 46
+    }
+  },
+  "be05985a4e4770b8d0a6570d2bb736154adf1193d7101bef0adfc82c297e3187": {
+    "key": "bestiary/sedge_hook_heron",
+    "frames": {
+      "Idle": 96,
+      "Move": 40,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 54
     }
   },
   "12112d47d575f8e4c99cc44fed35ebb63557eb6f234e3dfba2568bf9d3cb8850": {
@@ -626,6 +670,17 @@
       "Yield": 46
     }
   },
+  "f6e2e9deffad5c027f159a197f713e4c2afc694645460a29b560dae9f94cdb85": {
+    "key": "cast/iona_ness",
+    "frames": {
+      "Idle": 92,
+      "Move": 36,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 54
+    }
+  },
   "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f": {
     "key": "cast/irin_baleen",
     "frames": {
@@ -656,6 +711,17 @@
       "Attack": 62,
       "Hit": 18,
       "Victory": 68,
+      "Yield": 50
+    }
+  },
+  "fdc4df252a0686d24a9c371a8041b9427cf876628f698455aac1965104ce8a7a": {
+    "key": "cast/jori_wale",
+    "frames": {
+      "Idle": 96,
+      "Move": 34,
+      "Attack": 58,
+      "Hit": 18,
+      "Victory": 74,
       "Yield": 50
     }
   },
@@ -712,6 +778,17 @@
       "Hit": 20,
       "Victory": 78,
       "Yield": 56
+    }
+  },
+  "99d08d1411b62655d9a936130cde6e0478a104589feea921de7d032e7b22a966": {
+    "key": "cast/maud_weir",
+    "frames": {
+      "Idle": 108,
+      "Move": 44,
+      "Attack": 64,
+      "Hit": 21,
+      "Victory": 78,
+      "Yield": 62
     }
   },
   "a0c70b9b0eccfe56a4293741cc4b1fe51609f24d2341babc795928edcb4e7d50": {
@@ -833,6 +910,17 @@
       "Hit": 18,
       "Victory": 64,
       "Yield": 48
+    }
+  },
+  "80159179b111854002e9d37b6a512dd7d859aad1971428ad5fcca80461e0dff0": {
+    "key": "cast/pol_dew",
+    "frames": {
+      "Idle": 100,
+      "Move": 38,
+      "Attack": 60,
+      "Hit": 19,
+      "Victory": 70,
+      "Yield": 54
     }
   },
   "e4a26639d1b16252b05bc5947640937be7ffe920dc6e951764ff3c71293a497d": {

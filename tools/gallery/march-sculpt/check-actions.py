@@ -8,6 +8,14 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "sedge_hook_heron": (96, 40, 64, 18, 68, 54),
+    "peatback_groundling": (108, 46, 96, 22, 76, 58),
+    "drownlight_drifter": (104, 38, 76, 20, 88, 66),
+    "blackwater_slink": (88, 30, 66, 19, 64, 52),
+    "pol_dew": (100, 38, 60, 19, 70, 54),
+    "iona_ness": (92, 36, 64, 18, 68, 54),
+    "jori_wale": (96, 34, 58, 18, 74, 50),
+    "maud_weir": (108, 44, 64, 21, 78, 62),
     "eelgrass_strangler": (106, 42, 68, 18, 70, 55),
     "mudbell_toad": (96, 32, 74, 18, 72, 54),
     "rush_loom_spider": (96, 28, 68, 18, 70, 56),
@@ -110,6 +118,13 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "blackwater_slink",
+    "sedge_hook_heron",
+    "peatback_groundling",
+    "pol_dew",
+    "iona_ness",
+    "jori_wale",
+    "maud_weir",
     "eelgrass_strangler",
     "rush_loom_spider",
     "mudbell_toad",
@@ -184,6 +199,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "drownlight_drifter",
     "bog_lantern_fly",
     "razorwing_moth",
     "deacon_halix_bell_of_noon",
@@ -205,6 +221,10 @@ else:
 
 
 grips = {
+    "maud_weir": [("Hand.1", "Strap.1"), ("Hand.-1", "Strap.-1")],
+    "pol_dew": [("Hand.-1", "Implement"), ("Hand.1", "Bail")],
+    "jori_wale": [("Hand.1", "Implement")],
+    "iona_ness": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
     "las_marr": [("Hand.1", "Implement"), ("Hand.-1", "Bridle")],
     "deni_hush": [("Hand.1", "Rack"), ("Hand.-1", "Implement")],
     "vera_hull": [("Hand.-1", "Implement")],
@@ -261,6 +281,19 @@ if actor == "standing_stone_walker":
     ]
 
 
+if actor == "blackwater_slink":
+    fin = []
+    body = bodies[0][0]
+    tips = [
+        v.index
+        for v in body.data.vertices
+        if any(
+            body.vertex_groups[g.group].name.startswith("Fin.") and g.weight > 0.999
+            for g in v.groups
+        )
+    ]
+
+
 def sample(frame):
     scene.frame_set(frame)
     graph = bpy.context.evaluated_depsgraph_get()
@@ -283,6 +316,17 @@ def sample(frame):
             deformed.data.vertices.foreach_get("co", coords)
             low = min(low, float(coords[2::3].min()))
             if (
+                actor == "blackwater_slink"
+                and name == "Attack"
+                and body == bodies[0][0]
+            ):
+                pts = coords.reshape(-1, 3)[tips] @ np.array(
+                    [[0.68443, 0.72915, 0], [0.72915, -0.68443, 0], [0, 0, 1]]
+                )
+                fin.append(
+                    [pts[:, 2].min(), pts[:, 1].max(), pts[pts[:, 1].argmax(), 0]]
+                )
+            if (
                 actor == "standing_stone_walker"
                 and name == "Attack"
                 and 38 <= frame <= 51
@@ -297,7 +341,7 @@ def sample(frame):
                     16 if name == "Attack" and frame == 34 else 8
                 ), (name, frame, grounded_tips)
         assert low >= -0.001, (name, frame, low)
-        if actor in ("razorwing_moth", "bog_lantern_fly"):
+        if actor in ("razorwing_moth", "bog_lantern_fly", "drownlight_drifter"):
             assert low > 0.01, (name, frame, low)
         if actor == "cinder_snout" and name == "Attack" and 32 <= frame <= 35:
             assert 0.001 < low < 0.04, (name, frame, low)
@@ -934,3 +978,69 @@ for name, count in timings.items():
                 )
                 radius = np.linalg.norm(pulse[:, :3, 0], axis=1)
                 assert radius[0] < 0.001 and radius[-1] < 0.001 and max(radius) > 0.72
+    if actor == "jori_wale":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            assert {"Implement", "Comb.0", "Comb.5", "Hoop.1"} <= moving
+            fan = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            assert abs(fan[32, 0, 3]) < 0.09 and fan[32, 1, 3] < -1.0
+            comb = np.array([f["Comb.5"] for f in frames]).reshape(-1, 4, 4)
+            leaf = np.linalg.inv(fan) @ comb
+            assert np.linalg.norm(leaf[21] - leaf[32]) > 1.0
+    if actor == "pol_dew":
+
+        def mats(b):
+            return np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Idle":
+            print(
+                "Ferrule drift",
+                np.max(abs(mats("Ferrule")[:, :3, 3] - mats("Ferrule")[0, :3, 3])),
+            )
+        if name == "Attack":
+            for i in range(7):
+                w = mats(f"Wisp.{i}")
+                assert w[36, 1, 3] < -1.51
+                assert np.linalg.norm(w[36, :3, 0]) > 0.999
+        if name == "Victory":
+            for key in ["Glow", "Flame"]:
+                assert np.linalg.norm(mats(key)[-1, :3, 0]) < 0.001
+    if actor == "maud_weir":
+        if name != "Move":
+            assert all(
+                distance(f["Foot.-1"], first["Foot.-1"]) < 0.0001 for f in frames
+            )
+        if name == "Attack":
+            assert {"Implement", "Yarn", "Shears", "Skirt.1", "Wake"} <= moving
+            foot = np.array([f["Foot.1"] for f in frames]).reshape(-1, 4, 4)
+            assert foot[27, 2, 3] > 0.44 and abs(foot[36, 2, 3] - 0.125) < 0.001
+            assert foot[36, 1, 3] < -0.729 and abs(foot[36, 0, 3]) < 0.063
+            pulse = np.array([f["Wake"] for f in frames]).reshape(-1, 4, 4)
+            radius = np.linalg.norm(pulse[:, :3, 0], axis=1)
+            assert (
+                radius[35] < 0.001
+                and radius[36] > 0.46
+                and radius[43] > 1.4
+                and radius[-1] < 0.001
+            )
+    if actor == "drownlight_drifter" and name == "Attack":
+        lamp = np.array([f["Wick.1"] for f in frames]).reshape(-1, 4, 4)
+        wave = np.array([f["Wave.0"] for f in frames]).reshape(-1, 4, 4)
+        assert np.linalg.norm(lamp[21, :3, 0]) < 0.015
+        assert lamp[44, 2, 3] + 0.14 < lamp[21, 2, 3]
+        assert abs(np.linalg.norm(wave[44, :3, 0]) - 1.358) < 0.008
+    if actor == "blackwater_slink" and name == "Attack":
+        poses = np.stack([np.array(f["Root"]).reshape(4, 4) for f in frames])
+        rel = poses @ np.linalg.inv(poses[0])
+        angles = np.unwrap(np.arctan2(rel[:, 1, 0], rel[:, 0, 0]))
+        print("Spin", angles[[0, 13, 38, 66]])
+        assert angles[13] < -0.19 and abs(angles[-1] - 2 * np.pi) < 0.001
+        assert (
+            min(
+                sum(distance(a[n], b[n]) < 0.0001 for n in first if n.endswith(".Foot"))
+                for a, b in zip(frames, frames[1:])
+            )
+            >= 1
+        )
+        assert fin[15][0] < fin[0][0] - 0.03 and fin[38][0] > 0.125 and fin[38][1] > 1.2

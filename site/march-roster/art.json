@@ -430,5 +430,53 @@
     "panel": 4,
     "sha256": "5aaeb5f686e2dc4043ab5de21774f6669db93946ba270744f90657f4ead7835e",
     "sourceSha256": "e469bebd0fd8b480f2c61c12094bd4e464add5f7e6a49ee3aaab7e7e4db3ce0c"
+  },
+  "pol_dew": {
+    "folio": 14,
+    "panel": 1,
+    "sha256": "45dda8e4eb717193adbae1cb2a62919366531d10ad9fe519b09547d5224768f5",
+    "sourceSha256": "11b54c6abedcb0941506e7bbbc8ba63764d9e52fba9866cdbd9145810d92f379"
+  },
+  "iona_ness": {
+    "folio": 14,
+    "panel": 2,
+    "sha256": "917061d8e72037b2d3e5ded819ca42883e4e8b34162c9b1c585b28f9c5ad5aa8",
+    "sourceSha256": "11b54c6abedcb0941506e7bbbc8ba63764d9e52fba9866cdbd9145810d92f379"
+  },
+  "jori_wale": {
+    "folio": 15,
+    "panel": 1,
+    "sha256": "ae11dcaafc3d9c1626f08565ab283e972001fad10c0992e1ccac1c813948f153",
+    "sourceSha256": "d9e9ae80126c2cc9838143217e666d3e1066a64869de7bfa3869f3a79a096b93"
+  },
+  "maud_weir": {
+    "folio": 15,
+    "panel": 2,
+    "sha256": "a9e154684da285563e4a0a55cf6b366b578787b85a257b4b3fafb3f2161fbf25",
+    "sourceSha256": "d9e9ae80126c2cc9838143217e666d3e1066a64869de7bfa3869f3a79a096b93"
+  },
+  "sedge_hook_heron": {
+    "folio": 14,
+    "panel": 3,
+    "sha256": "4b3bd59f8770637c6fa772bcc452ef9630ffe486c9be73411cc86788566361dd",
+    "sourceSha256": "11b54c6abedcb0941506e7bbbc8ba63764d9e52fba9866cdbd9145810d92f379"
+  },
+  "blackwater_slink": {
+    "folio": 14,
+    "panel": 4,
+    "sha256": "8654d555f4eca28275f48b0601c67422064e4c81f4e80660a564320a19edd868",
+    "sourceSha256": "11b54c6abedcb0941506e7bbbc8ba63764d9e52fba9866cdbd9145810d92f379"
+  },
+  "peatback_groundling": {
+    "folio": 15,
+    "panel": 3,
+    "sha256": "0d188d67680b02c6ca03a048e2915e71ee7f623c9709266560af0ac62f07a46f",
+    "sourceSha256": "d9e9ae80126c2cc9838143217e666d3e1066a64869de7bfa3869f3a79a096b93"
+  },
+  "drownlight_drifter": {
+    "folio": 15,
+    "panel": 4,
+    "sha256": "e87e52189f9207e05871cb00c6a9c6b98d9617b8690592ce5a015d689b34c262",
+    "sourceSha256": "d9e9ae80126c2cc9838143217e666d3e1066a64869de7bfa3869f3a79a096b93"
   }
 }
