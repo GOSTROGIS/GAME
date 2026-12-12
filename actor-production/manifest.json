@@ -32295,8 +32295,8 @@
       "sha256": "9f7672efb92d0e13341e2355e0368e14f8fc9549b573fc70fa72b31b457bf160"
     },
     "work/actor-drafts/cast/dorra_clack/dorra-clack.glb": {
-      "bytes": 970448,
-      "sha256": "6aa719561d8bf51f3cbb65b2caa53db979d966fe4eae7be32733ebb3e0833b33"
+      "bytes": 9777284,
+      "sha256": "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8"
     },
     "work/actor-drafts/cast/dorra_clack/individual-design-views/concept.webp": {
       "bytes": 131632,
@@ -32311,16 +32311,16 @@
       "sha256": "c5728774401dde5bd3c3c71a0dc91c7454bdac0474b3178f3191ca2da9758594"
     },
     "work/actor-drafts/cast/dorra_clack/individual-design-views/side.webp": {
-      "bytes": 15762,
-      "sha256": "fab22b68ae328f3c48ee06117c95d8bbb8a090ea089dfe99b96d59c4b9f110f3"
+      "bytes": 105868,
+      "sha256": "eecd6239a775febdffee096a9da6aec527f05bcbb3e8216324f599f0c2219e06"
     },
     "work/actor-drafts/cast/dorra_clack/individual-design-views/rear.webp": {
-      "bytes": 14824,
-      "sha256": "818eb12e31519359fbfecdfda0b482eb97ef705b183531237742c046fc811b45"
+      "bytes": 102100,
+      "sha256": "1653d64504c7f2b78f39fe26dd51224ebfeff582a293f8256300d9c37c7d4bdf"
     },
     "work/actor-drafts/cast/dorra_clack/individual-design-views/combat.webp": {
-      "bytes": 12736,
-      "sha256": "16bcdf850071a553e17b6a4525201ccba121d5f0e11474eb5b82d04fd034e746"
+      "bytes": 109732,
+      "sha256": "34d94d78d7671b6706706e669d1323d64893df4c3333d6e77b72fd492f1eed86"
     },
     "work/actor-drafts/cast/nett_ower/nett-ower.glb": {
       "bytes": 10573980,
@@ -32927,8 +32927,8 @@
       "sha256": "2185feac0b45e1bab64314b42d24c7294fcff738a19b28fe586fecec4cb98ffd"
     },
     "work/actor-drafts/cast/dorra_clack/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "c0a67ee6be2e6aac7c62e469393c9dc226c6d2124110a5dd9376698805ceb3c9"
+      "bytes": 311,
+      "sha256": "063a4bb0986c7acf540d8e0051752392812f03b783cf7151d061deabc5b13c34"
     },
     "work/actor-drafts/cast/nett_ower/webgl-pose-review.json": {
       "bytes": 311,
@@ -35617,6 +35617,18 @@
     "work/actor-drafts/cast/carris_vane/individual-design-views/front.webp": {
       "bytes": 67014,
       "sha256": "8a11f6e9ca60c41c54e55c065c33a84892e7ffce971fb4dbf18f3e47c28ba824"
+    },
+    "work/actor-drafts/cast/dorra_clack/visual-release.json": {
+      "bytes": 498,
+      "sha256": "dec841a8621b38769eab4ac5aa693a7b6844cf3dff4d947c45445cce9b5b958f"
+    },
+    "work/actor-drafts/cast/dorra_clack/submission.json": {
+      "bytes": 735,
+      "sha256": "51f055b2a40e4babb32bed08200f3407e307aed919435918975aa68d85bfe58d"
+    },
+    "work/actor-drafts/cast/dorra_clack/individual-design-views/front.webp": {
+      "bytes": 109984,
+      "sha256": "2abf5d11e35c94cdf48fedef73c29f232b9016771f92dadfe934be41cf41305b"
     }
   }
 }
