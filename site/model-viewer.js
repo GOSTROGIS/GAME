@@ -65,9 +65,13 @@ export async function showModel(stage, asset, signal) {
     const horizontal=new THREE.Vector3(1,0,0).applyQuaternion(camera.quaternion);
     const vertical=new THREE.Vector3(0,1,0).applyQuaternion(camera.quaternion);
     const corners=[];
-    for(const x of [bounds.min.x,bounds.max.x])
-      for(const y of [bounds.min.y,bounds.max.y])
-        for(const z of [bounds.min.z,bounds.max.z])corners.push(new THREE.Vector3(x,y,z).sub(center));
+    function frameBounds(box){
+      corners.length=0;
+      for(const x of [box.min.x,box.max.x])
+        for(const y of [box.min.y,box.max.y])
+          for(const z of [box.min.z,box.max.z])corners.push(new THREE.Vector3(x,y,z).sub(center));
+    }
+    frameBounds(bounds);
     scene.add(model,new THREE.HemisphereLight(0xe0ebff,0x51443a,.62));
     const softbox=(color,intensity,x,y,z)=>{
       const light=new THREE.DirectionalLight(color,intensity);
@@ -96,7 +100,17 @@ export async function showModel(stage, asset, signal) {
     controls.addEventListener('change',draw);controls.update();controls.saveState();
     observer=new ResizeObserver(resize);observer.observe(stage);resize();
     const clips=animations.filter(clip=>clip.duration>0);
-    if(clips.length)stopPlayback=addPlayback(stage,model,clips,draw);
+    if(clips.length)stopPlayback=addPlayback(stage,model,clips,draw,extent=>{
+      // Change framing once per selection. Preserve the visitor's orbit and zoom.
+      const box=bounds.clone().union(extent);
+      camera.position.sub(center);
+      box.getCenter(center);
+      camera.position.add(center);
+      controls.target.copy(center);
+      controls.target0.copy(center);
+      frameBounds(box);
+      resize();
+    });
     return action=>{
       if(action==='reset'){controls.reset();return;}
       const pos=camera.position.clone().sub(center);
@@ -110,7 +124,8 @@ export async function showModel(stage, asset, signal) {
 
 // Keep the viewer still until the visitor presses Play or moves the timeline.
 // Sample in seconds so stepping through an action works on slower devices too.
-function addPlayback(stage, model, clips, draw) {
+function addPlayback(stage, model, clips, draw, fit) {
+  const extents=new Map();
   const mixer=new THREE.AnimationMixer(model);
   const row=document.createElement('div');
   row.className='model-playback';
@@ -149,7 +164,27 @@ function addPlayback(stage, model, clips, draw) {
     action=mixer.clipAction(clip).reset().setLoop(THREE.LoopOnce,1);
     action.clampWhenFinished=true;
     action.play().paused=true;
+    if(!extents.has(clip)){
+      // Sample deformed vertices, including narrow parts such as the Kite's tail.
+      // Bound the work per mesh and cache the result across repeated plays.
+      const extent=new THREE.Box3(),point=new THREE.Vector3();
+      for(let step=0;step<=16;step++){
+        action.time=clip.duration*step/16;
+        mixer.update(0);
+        model.updateMatrixWorld(true);
+        model.traverseVisible(mesh=>{
+          if(!mesh.isMesh)return;
+          const count=mesh.geometry.attributes.position.count;
+          const stride=Math.max(1,Math.floor(count/512));
+          for(let i=0;i<count;i+=stride){
+            extent.expandByPoint(mesh.getVertexPosition(i,point).applyMatrix4(mesh.matrixWorld));
+          }
+        });
+      }
+      extents.set(clip,extent);
+    }
     seek(0);
+    fit(extents.get(clip));
   }
   function tick(now){
     const elapsed=Math.max(0,(now-started)/1000);
