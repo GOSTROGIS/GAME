@@ -1,0 +1,14 @@
+{
+  "actor": "shoreline_auger",
+  "group": "enemies",
+  "modelSha256": "50f315b8376cabe777b4fbed33bcb4b59283b0814696280d36bdb4f5cbd22bff",
+  "portraitSha256": "9c9874aac88da636c4071a87da6d42ec481cd3c08b27e7cd8f00706b49e7a688",
+  "views": {
+    "front": "9df4771114995cda317774c1bd1c90fb3552aa50bbd2508e6f644cefc55ceea9",
+    "side": "f9906118eeed23afa9f0f4fa5b75e95c827405a806a06afe5430f7ab9d51abac",
+    "rear": "70d8516f04f2effac9ab666679127bd91d5e7a50ac5f5db7d16dfd896f0d15cc",
+    "combat": "2d4691961ab5f6047f6437085d2c6c2bd8e0382abbdd0737ae89c0ce2cada707"
+  },
+  "reviewSha256": "7da3e9ced0a4bb2d1a745cf7a52851144a05c9230f404a13729578e7e7f2e93f",
+  "webglSha256": "8af6fa035bd390ff8f6576500e2171a108c738c4c18257dc03ba36b626d3bc2c"
+}
