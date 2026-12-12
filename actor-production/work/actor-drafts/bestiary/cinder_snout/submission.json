@@ -1,0 +1,14 @@
+{
+  "actor": "cinder_snout",
+  "group": "enemies",
+  "modelSha256": "55bfcc4da3831e32f7556d90fcc07d05d4834602268b4c4bd02d8dce5128e423",
+  "portraitSha256": "754e0cd1ecd0484ec57f56681296404f759ffd26e38a86cee89991ecc7d0b05b",
+  "views": {
+    "front": "012593bd04d2a3afb959f283172ed8b385be64e028087ba894d42455ac56cd94",
+    "side": "ec0de29b8ce895a55521cca6d9573ff67660fa9ad368d86a44d2be2237846631",
+    "rear": "fb5bd9dbb0142346daa772c27cccf05b335b3d0ee4541a5f135c3e04dd74daa8",
+    "combat": "cce45e92179a5afa69c589c69ad0b6dbd2f09b439c4c0cb93f445778b4073dea"
+  },
+  "reviewSha256": "22eccfa1801fd2bbfd519964ea793ee822df710f64763e8fbc945d28ade6eb77",
+  "webglSha256": "c04d4e2adfd687fa6c59b5523756e744f97fb421f606a986c1887869eb645a48"
+}
