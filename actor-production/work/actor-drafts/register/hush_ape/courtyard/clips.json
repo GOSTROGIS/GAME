@@ -1,0 +1,50 @@
+{
+  "sha256": "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee",
+  "joint": "Ear-1",
+  "stats": {
+    "Attack": [
+      15978,
+      15275,
+      16839,
+      15680
+    ],
+    "Hit": [
+      16742,
+      13324,
+      13997,
+      13607
+    ],
+    "Idle": [
+      14385,
+      12965,
+      14718,
+      13063
+    ],
+    "Move": [
+      15956,
+      14704,
+      14874,
+      14620
+    ],
+    "Victory": [
+      18203,
+      17796,
+      18032,
+      14315
+    ],
+    "Yield": [
+      13555,
+      14569,
+      16283,
+      16567
+    ]
+  },
+  "bones": 51,
+  "meshes": 4,
+  "sampledVertices": 10627,
+  "movedVertices": 219,
+  "peakTravelInModelDiagonals": 0.006724405061333037,
+  "changedPixels": 62,
+  "modelPixels": 14516,
+  "animationClips": 6
+}
