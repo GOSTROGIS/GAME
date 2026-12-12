@@ -37,3 +37,9 @@ In the earlier bestiary, the Moonless Netling’s field note identifies a small 
 Each tier above one adds 12% of base health, 8% of base damage and two poise. Bonuses add linearly, so tier four has 36% extra health and 24% extra damage before rounding. Tier leaves speed and attack timing alone. A player who learns a tell in one region can use it in another. For example, Knucklelatch has mass +1, plating +2, agility 0 and impact +1. Its first tier preserves 115 health, 24 damage and 1.65 speed.
 
 Run `node --test tools/gallery/test-yard-stats.mjs` for catalog coverage, equal growth, legacy tuning, ranks, equipment load and beast tiers. Run `node tools/gallery/test-fight.mjs` for the two original encounters.
+
+To verify growth in the browser, point the test at a running gallery preview. It starts with a heavy outfit in a fresh browser context, defeats Knucklelatch through ordinary strike inputs, spends 100 of the 120 earned marks, reloads the saved build and switches the investment from vigor to strength.
+
+```sh
+CHROME_PATH=$(command -v chromium) node tools/gallery/check-growth-browser.mjs http://127.0.0.1:4186/GAME/
+```
