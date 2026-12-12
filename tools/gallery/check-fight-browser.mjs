@@ -3,7 +3,7 @@ import { chromium } from 'playwright';
 const base=process.argv[2],browser=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
 try{
   for(const mobile of [false,true]){
-    const page=await browser.newPage({viewport:mobile?{width:390,height:844}:{width:1160,height:850},hasTouch:mobile});
+    const page=await browser.newPage({viewport:mobile?{width:390,height:844}:{width:1160,height:850},deviceScaleFactor:Number(process.env.YARD_TEST_SCALE??1),hasTouch:mobile});
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
     await page.goto(new URL('fight/',base).href);const start=page.getByRole('button',{name:'Enter the yard'});
     await start.waitFor({timeout:90000});await start.click();

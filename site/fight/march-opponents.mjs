@@ -7,6 +7,10 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // height in the yard, warning, and optional half-width of a locked lane.
 // Tallow sheds a circular pool. All other attacks sweep a forward sector.
 const moves = {
+  bess_arn: [22, 1.65, 0, 2.2, 'Step away as the pump key rises.'],
+  mira_croft: [31, 2.12, 0, 2.14, 'An open hand. Sidestep the seeds.', .55],
+  fenn_kiver: [21, 1.96, 0, 2.26, 'Step past the rising brush.'],
+  pump_leech: [33, 1.96, 0, .9, 'The collar tightens. Sidestep the jaws.', .325],
   alma_tern: [22, 2.24, 0, 2.18, 'The peel rises. Evade the sweep.'],
   joss_ell: [15, 1.73, 0, 2.26, 'The frame tilts. Sidestep the brace.', .63],
   halric_penn: [18, 1.72, 0, 2.25, 'Watch the swing of the satchel.'],

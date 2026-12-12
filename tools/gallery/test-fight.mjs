@@ -31,3 +31,48 @@ const escape=setVesper(),locked=escape.enemy.angle;advance(escape,39,{...neutral
 assert.equal(escape.enemy.angle,locked);advance(escape,30);assert.equal(escape.player.hp,100);
 const roll=setVesper();advance(roll,54);advance(roll,1,{...neutral,dodge:true});advance(roll,9);assert.equal(roll.player.hp,100);
 console.log('Last Absolution passed locked aim, one-second warning, single impact, sidestep and evade.');
+
+import {marchOpponents,yardEntry} from '../../site/fight/march-opponents.mjs';
+const roster=Object.keys(marchOpponents);
+for(const key of ['alma_tern','joss_ell','mavis_latch','bodil_knell','cinder_snout','hearth_draft'])
+  assert(roster.includes(key),key+' missing from the yard');
+const sample=marchOpponents.alma_tern;
+const entry=(hash,frames)=>yardEntry({id:'alma_tern'},'people',{webgl:true,sha256:sample.sha256},
+  {sha256:hash},{key:sample.key,frames},'test');
+assert.equal(entry('old review',sample.frames),null);
+assert.equal(entry(sample.sha256,{...sample.frames,Victory:0}),null);
+assert.throws(()=>encounter('unreviewed'));
+for(const id of roster){
+  const move=marchOpponents[id];
+  function opening(){
+    const w=Object.assign(encounter(id),{phase:'playing'});
+    w.player.x=0;w.player.z=0;w.enemy.x=0;w.enemy.z=move.engage;
+    advance(w,1);assert.equal(w.enemy.clip,'Attack',id);
+    return w;
+  }
+  const hit=opening(),pre=Math.ceil(move.impact*60)-1;
+  advance(hit,pre);assert.equal(hit.player.hp,100,id+' early');
+  advance(hit,2);assert.equal(hit.player.hp,100-hit.enemy.stats.damage,id+' missed');
+  advance(hit,8);assert.equal(hit.player.hp,100-hit.enemy.stats.damage,id+' double damage');
+  const escape=opening();
+  advance(escape,pre-4);
+  advance(escape,1,{...neutral,dodge:true,z:-1});
+  advance(escape,8);assert.equal(escape.player.hp,100,id+' unavoidable');
+  const loss=opening();advance(loss,2400);
+  assert.deepEqual([loss.phase,loss.enemy.clip,loss.player.clip],['lost','Victory','Yield'],id);
+  const win=Object.assign(encounter(id),{phase:'playing'});
+  for(let i=0;i<2400&&win.phase==='playing';i++){
+    const x=win.enemy.x-win.player.x,z=win.enemy.z-win.player.z;
+    step(win,Math.hypot(x,z)>1.47?{...neutral,x,z}:{...neutral,attack:true},1/60);
+  }
+  assert.deepEqual([win.phase,win.enemy.clip,win.player.clip],['won','Yield','Victory'],id);
+}
+const trained=encounter('cinder_snout',{growth:{vigor:2,endurance:1},gear:{damage:3},tier:4});
+assert.equal(trained.player.hp,108);assert.equal(trained.player.stats.damage,26);
+assert.equal(trained.player.stamina,104);
+assert(trained.enemy.hp>encounter('cinder_snout').enemy.hp);
+const tired=begin();tired.player.stamina=0;
+advance(tired,1,{...neutral,attack:true,dodge:true});assert.equal(tired.player.clip,'Idle');
+advance(tired,61);advance(tired,1,{...neutral,dodge:true});assert.equal(tired.player.clip,'Dodge');
+assert(tired.player.stamina<2);
+console.log(roster.length+' March opponents passed impact, evasion and both outcomes. Growth, gear, stamina and tier modifiers passed.');

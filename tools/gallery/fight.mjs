@@ -6,7 +6,7 @@ import { build } from 'vite';
 export async function publishFight(root,out){
   const src=resolve(root,'site/fight'),dest=resolve(out,'fight');
   await mkdir(resolve(dest,'assets'),{recursive:true});
-  for(const name of ['index.html','fight.css','assets/sill-yard.webp','assets/bell-warden.glb','assets/knucklelatch.glb','assets/vesper-cant.glb']){
+  for(const name of ['index.html','fight.css','gear.css','growth.css','assets/sill-yard.webp','assets/bell-warden.glb','assets/knucklelatch.glb','assets/vesper-cant.glb']){
     if(name.endsWith('.glb')){
       const bytes=await readFile(resolve(src,name));
       if(bytes.toString('ascii',0,4)!=='glTF'||bytes.readUInt32LE(8)!==bytes.length)throw Error('Unresolved fight model: '+name);
@@ -31,6 +31,10 @@ export async function publishFight(root,out){
     }
     await copyFile(resolve(src,name),resolve(dest,name));
   }
+  const gear=await readFile(resolve(src,'assets/gear.glb'));
+  if(gear.toString('ascii',0,4)!=='glTF'||gear.readUInt32LE(8)!==gear.length)
+    throw Error('Unresolved gear model');
+  await copyFile(resolve(src,'assets/gear.glb'),resolve(dest,'assets/gear.glb'));
   for(const name of ['sister-sile','orrin-wake']){
     await copyFile(resolve(root,'site/infirmary/saints',name+'.glb'),resolve(dest,'assets',name+'.glb'));
   }
