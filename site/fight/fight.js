@@ -105,14 +105,16 @@ async function boot(){
   let last=performance.now(),acc=0;
   let outcomeTime=0;
   function frame(now){
-    const dt=Math.min(.06,(now-last)/1000);last=now;
+    const elapsed=(now-last)/1000,dt=Math.min(.06,elapsed);last=now;
     if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);queued.attack=queued.dodge=false;acc-=1/60;}}
     else acc=0;
     const p=world.player,e=world.enemy,paused=world.phase==='paused';
     const holy=world.opponent==='vesper-cant';
     for(const witness of witnesses)witness.visible=holy;
     crab.root.visible=!holy;vesper.root.visible=holy;
-    pose(hero,p,paused?0:dt);pose(holy?vesper:crab,e,paused?0:dt);
+    const ended=world.phase==='won'||world.phase==='lost';
+    const animationStep=paused?0:ended?elapsed:dt;
+    pose(hero,p,animationStep);pose(holy?vesper:crab,e,animationStep);
     const midX=(p.x+e.x)*.5,midZ=(p.z+e.z)*.5;
     // Keep the back of the ward in frame while preserving a close view of the duel.
     const focusZ=holy?Math.min(-.7,midZ):midZ;
@@ -125,8 +127,7 @@ async function boot(){
     for(const [id,a,max] of [['warden',p,100],['crab',e,e.stats.hp]])if(find(id).value!==a.hp){find(id).value=a.hp;find(id+'-v').textContent=a.hp+' / '+max;}
     const cue=world.phase==='playing'?(lane.visible?'Last Absolution · leave the gold lane':arc.visible?'Claw winding up':world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
-    const ended=world.phase==='won'||world.phase==='lost';
-    outcomeTime=ended?outcomeTime+dt:0;
+    outcomeTime=ended?outcomeTime+elapsed:0;
     if(ended)pause.hidden=true;
     if(ended&&outcomeTime>=1.5&&shown!==world.phase){shown=world.phase;pause.hidden=true;clearInput();
       dialog(world.phase==='won'?'The yard is yours':(holy?'The last light falls':'The hinge closes'),world.phase==='won'?e.stats.name+' yields. Change your timing and try another bout.':e.stats.brief,'Fight again');}
