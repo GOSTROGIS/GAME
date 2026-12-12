@@ -1,0 +1,14 @@
+{
+  "actor": "tilla_dane",
+  "group": "people",
+  "modelSha256": "0c8338db8f572edb06d0e97706412e05d90efba8240800a0422d7e1e7d745802",
+  "portraitSha256": "03becb71a30b2404cd6b0f5fe90c6dcbe4dd30f7d015faccbc0d96807cb26e12",
+  "views": {
+    "front": "38cf5fc53969bf09dc0232c2bb2abfec239c0b35c8e9bf207e9ab3fdd79396ce",
+    "side": "a41fbc5a02152d029761d3b6591b060f75ecd0700980aa2d10416c823a1e18e8",
+    "rear": "6d6b6a899037114befc4b5686c557b09f7b6164da8c59ffd73f0189d243dd157",
+    "combat": "354e351d61ca03d059375878469a53eceaca7c9deb4fa5ff92d04ee3425132f4"
+  },
+  "reviewSha256": "dfeb4f158c4c920be0271c9cce8b05e165bff28e32c3701e3c69a0f0d7b03cb9",
+  "webglSha256": "61993de89012b10e48f333341e79ea7a03f3c245c3efd1ab68213151e396fbd3"
+}

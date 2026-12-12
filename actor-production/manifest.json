@@ -36457,6 +36457,42 @@
     "work/actor-drafts/cast/amos_bracken/individual-design-views/combat.webp": {
       "bytes": 51582,
       "sha256": "384c6321c388676c58897f9d60b641be0b81ae02b01ca1e79e0a8c372043136d"
+    },
+    "work/actor-drafts/cast/tilla_dane/tilla-dane.glb": {
+      "bytes": 11544796,
+      "sha256": "0c8338db8f572edb06d0e97706412e05d90efba8240800a0422d7e1e7d745802"
+    },
+    "work/actor-drafts/cast/tilla_dane/individual-design-views/concept.webp": {
+      "bytes": 156102,
+      "sha256": "03becb71a30b2404cd6b0f5fe90c6dcbe4dd30f7d015faccbc0d96807cb26e12"
+    },
+    "work/actor-drafts/cast/tilla_dane/visual-release.json": {
+      "bytes": 385,
+      "sha256": "51e12758dc06863bfb142bd56f14cf6fa1e11c55ba8271f80d9727a90187198f"
+    },
+    "work/actor-drafts/cast/tilla_dane/webgl-pose-review.json": {
+      "bytes": 312,
+      "sha256": "08e3e52a99119e347ffcea4f0d2337a0fdb9f53c20dce2aed96252ae6b4d7c28"
+    },
+    "work/actor-drafts/cast/tilla_dane/submission.json": {
+      "bytes": 733,
+      "sha256": "6bbece022cd2e2b080c332bf0a5cedef1f7845438305610d1bd6c78384027db6"
+    },
+    "work/actor-drafts/cast/tilla_dane/individual-design-views/front.webp": {
+      "bytes": 78568,
+      "sha256": "38cf5fc53969bf09dc0232c2bb2abfec239c0b35c8e9bf207e9ab3fdd79396ce"
+    },
+    "work/actor-drafts/cast/tilla_dane/individual-design-views/side.webp": {
+      "bytes": 74816,
+      "sha256": "a41fbc5a02152d029761d3b6591b060f75ecd0700980aa2d10416c823a1e18e8"
+    },
+    "work/actor-drafts/cast/tilla_dane/individual-design-views/rear.webp": {
+      "bytes": 78462,
+      "sha256": "6d6b6a899037114befc4b5686c557b09f7b6164da8c59ffd73f0189d243dd157"
+    },
+    "work/actor-drafts/cast/tilla_dane/individual-design-views/combat.webp": {
+      "bytes": 76936,
+      "sha256": "354e351d61ca03d059375878469a53eceaca7c9deb4fa5ff92d04ee3425132f4"
     }
   }
 }
