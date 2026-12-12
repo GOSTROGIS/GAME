@@ -46,6 +46,11 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "jana_vetch": 1.83,
+        "amos_bracken": 1.85,
+        "tilla_dane": 1.83,
+        "kell_oren": 1.86,
+        "standing_stone_walker": 1.84,
         "iben_rusk": 1.85,
         "rhea_oat": 1.86,
         "noll_brace": 1.85,
@@ -196,6 +201,25 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = (
             p
             + Vector((math.sin(a), -math.cos(a), 0.18 if name == "combat" else 0.07))
+            * 3
+        )
+    if path.name == "coffin_clicker":
+        a, z = {
+            "front": (0.53, 0.31),
+            "side": (1.57, 0.18),
+            "rear": (math.pi, 0.10),
+            "combat": (-0.69, 0.43),
+        }[name]
+        c.data.ortho_scale = 2.52
+        p = Vector((0, -0.087, 0.428))
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "ditchfold_creeper":
+        a = {"front": 0, "side": 1.93, "rear": 3.47, "combat": 1.112}[name]
+        c.data.ortho_scale = 3.61 if name == "side" else 2.44
+        p = Vector((0.022, -0.048, 0.239))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.466 if name != "combat" else 0.86))
             * 3
         )
     if path.name == "shale_pincer":

@@ -9,6 +9,13 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // height in the yard, warning, and optional half-width of a locked lane.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  tilla_dane: [34, 2.34, 0, 2.19, 'The turnip swings by its leaves. Sidestep the throw.', .5],
+  amos_bracken: [28, 1.79, 0, 2.2, 'The square flicks open. Dodge the long arm.', .52],
+  jana_vetch: [32, 2.35, 0, 2.18, 'The whistle touches her lips. Sidestep the golden pulse.', .63],
+  kell_oren: [37, 1.8, 0, 2.26, 'He tests the distance. Dodge the second reach.', .54],
+  coffin_clicker: [43, 2.54, 0, .87, 'The shell clicks shut. Step out of its path.', .62],
+  ditchfold_creeper: [41, 2.64, 22.35, .74, 'The front legs fold up. Sidestep the moving wall.', .89],
+  standing_stone_walker: [46, 2.95, 0, 3, 'Both hands plant. Sidestep the line of thorns.', .72],
   iben_rusk: [39, 2.16, 0, 2.23, 'A hand dips into the horn. Sidestep the spray of beans.', .67],
   rhea_oat: [24, 1.73, 0, 2.16, 'She draws a comb under her cape. Roll past the sweep.'],
   noll_brace: [34, 1.74, 0, 2.23, 'He stops to listen. Step aside as the mallet rises.', .54],

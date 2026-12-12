@@ -316,5 +316,47 @@
     "panel": 3,
     "sha256": "733cbcfdf394b32e8d93d66b563325f3d0d802bb09f823901dd5083701588134",
     "sourceSha256": "436310e4b1d3579fbbd2015b0ef6eec1a84f22e50139cd41220d3bd55de70c84"
+  },
+  "amos_bracken": {
+    "folio": 9,
+    "panel": 2,
+    "sha256": "a5d5d654720250326ba91fcba082c371b82458617b6a4d736fc67b2fdbbca986",
+    "sourceSha256": "436310e4b1d3579fbbd2015b0ef6eec1a84f22e50139cd41220d3bd55de70c84"
+  },
+  "tilla_dane": {
+    "folio": 9,
+    "panel": 1,
+    "sha256": "03becb71a30b2404cd6b0f5fe90c6dcbe4dd30f7d015faccbc0d96807cb26e12",
+    "sourceSha256": "436310e4b1d3579fbbd2015b0ef6eec1a84f22e50139cd41220d3bd55de70c84"
+  },
+  "standing_stone_walker": {
+    "folio": 10,
+    "panel": 4,
+    "sha256": "59395a0b315015ba9487f7ce3da740db3faacff7a3552bdf0021d150b444f4f4",
+    "sourceSha256": "3db1be6d598dff5ee9809a372615bfe69f6c73110e5183b8a9bf138a1f4ce828"
+  },
+  "ditchfold_creeper": {
+    "folio": 10,
+    "panel": 3,
+    "sha256": "4ca5a79833fadde8bbd3a68065968e7f3ce9d911b981ec37e738741bbc5ebe8b",
+    "sourceSha256": "3db1be6d598dff5ee9809a372615bfe69f6c73110e5183b8a9bf138a1f4ce828"
+  },
+  "coffin_clicker": {
+    "folio": 9,
+    "panel": 4,
+    "sha256": "70c7f87155711659172156d136da88b997c9a3e50e48994fb929e46405077b27",
+    "sourceSha256": "436310e4b1d3579fbbd2015b0ef6eec1a84f22e50139cd41220d3bd55de70c84"
+  },
+  "jana_vetch": {
+    "folio": 10,
+    "panel": 1,
+    "sha256": "06d528748af796c06b65351069fb21c87e0caee653d4416195b6ad13cdd202f3",
+    "sourceSha256": "3db1be6d598dff5ee9809a372615bfe69f6c73110e5183b8a9bf138a1f4ce828"
+  },
+  "kell_oren": {
+    "folio": 10,
+    "panel": 2,
+    "sha256": "b05757790b2f43839bdfff66c5909547c37ae6356a9bb6280194a48628b7bb86",
+    "sourceSha256": "3db1be6d598dff5ee9809a372615bfe69f6c73110e5183b8a9bf138a1f4ce828"
   }
 }

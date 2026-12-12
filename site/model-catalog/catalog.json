@@ -1,5 +1,5 @@
 {
-  "revision": "bc5c7200cafa407b59f1c730e03ea6e79a931456",
+  "revision": "2c3573723fee4668ebb39593b9c1248195becfbe",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4982,6 +4982,83 @@
       "studio": {
         "commit": "bc5c7200cafa407b59f1c730e03ea6e79a931456",
         "timestamp": 1797090195
+      }
+    },
+    "cast/amos_bracken": {
+      "model": "work/actor-drafts/cast/amos_bracken/amos-bracken.glb",
+      "bytes": 11358180,
+      "sha256": "1ea4fe8cd6e7f4677e0ed3564f0340e95b3079b78995aff7eecc4749b62e2b0d",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "7c46a14a3e58bad79b3f8b9f15dca92b8abc4dfb",
+        "timestamp": 1797090562
+      }
+    },
+    "cast/tilla_dane": {
+      "model": "work/actor-drafts/cast/tilla_dane/tilla-dane.glb",
+      "bytes": 11544796,
+      "sha256": "0c8338db8f572edb06d0e97706412e05d90efba8240800a0422d7e1e7d745802",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "5ba11adb69c9f2ef9ea556816ffbcb8c0105d077",
+        "timestamp": 1797090575
+      }
+    },
+    "bestiary/standing_stone_walker": {
+      "model": "work/actor-drafts/bestiary/standing_stone_walker/standing-stone-walker.glb",
+      "bytes": 4009984,
+      "sha256": "9013dd1f4c6d5ab180fdccc8399d1f8a7e75a0ec4738e0d0656c2245a1c6bbed",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "dfd5abb0750d1d6c2b0a795fb670137db5bc01bc",
+        "timestamp": 1797090591
+      }
+    },
+    "bestiary/ditchfold_creeper": {
+      "model": "work/actor-drafts/bestiary/ditchfold_creeper/ditchfold-creeper.glb",
+      "bytes": 7249332,
+      "sha256": "cb6dfab6b81b68c56111de2e11925b798c7b4534d4b8d7a31ebc74b2aad59a33",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "931bcf39c3f94e122f685dd75c4e1fb8112199cb",
+        "timestamp": 1797090606
+      }
+    },
+    "bestiary/coffin_clicker": {
+      "model": "work/actor-drafts/bestiary/coffin_clicker/coffin-clicker.glb",
+      "bytes": 9129884,
+      "sha256": "d9c0af3c90d9eacad78946392c88bc3af88ec4165af20206c3e775d9423cd63d",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "d9d51a1f45188df825d734005a6f97f7c0677241",
+        "timestamp": 1797090618
+      }
+    },
+    "cast/jana_vetch": {
+      "model": "work/actor-drafts/cast/jana_vetch/jana-vetch.glb",
+      "bytes": 11481692,
+      "sha256": "81fb0884a8bbd42e4e2ecf83e4c165e028a4f0049f29a2307d9b06e16fe794ba",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "6bb64df312003b7554bccf9f5cf8de27ea14ce2d",
+        "timestamp": 1797090808
+      }
+    },
+    "cast/kell_oren": {
+      "model": "work/actor-drafts/cast/kell_oren/kell-oren.glb",
+      "bytes": 10845136,
+      "sha256": "534b3c9b3b8a15dd860ff0f223003f9c0770379c0ce78f7868fd0fe5d1c13073",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "2c3573723fee4668ebb39593b9c1248195becfbe",
+        "timestamp": 1797091054
       }
     }
   }

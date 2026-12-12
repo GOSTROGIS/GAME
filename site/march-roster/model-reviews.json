@@ -687,5 +687,96 @@
       "combat": "f89a829a51a2924547e7400e162f89486e8bea01e249b37ff813dbb950ad2455"
     },
     "sheetSha256": "9544a49df22a0cefecb7c5288b11d043d37edbe23e851967e289ddcc56c3c18b"
+  },
+  "cast/amos_bracken": {
+    "sha256": "1ea4fe8cd6e7f4677e0ed3564f0340e95b3079b78995aff7eecc4749b62e2b0d",
+    "portraitSha256": "a5d5d654720250326ba91fcba082c371b82458617b6a4d736fc67b2fdbbca986",
+    "silhouette": "Salt beard and lined brow above the raised glove. The jointed square opens fully as the elbow extends. Mirrored the visible cheek paint for the obscured side.",
+    "rear": "The crossed apron straps have distinct edges and a laced center. The roller and loops stand away from the split hem.",
+    "views": {
+      "study": "dac76ce9aec94a8535b3ba1c748cc34bddb9783f25f94531843d136a8875db8d",
+      "side": "562b3ea947522d467636882b53ee25bcb91029244a6df24aa0e44d11935dfc36",
+      "rear": "2dd635a141a9ab7bd01660cdaae28ecf35460ccc76fc6a38a1d3f8a48df22b54",
+      "combat": "384c6321c388676c58897f9d60b641be0b81ae02b01ca1e79e0a8c372043136d"
+    },
+    "sheetSha256": "e7b6926ad9757a36ce8dbbb1e2586733e6c14ca35c48c4ae5eb6a2441c3497a7"
+  },
+  "cast/tilla_dane": {
+    "sha256": "0c8338db8f572edb06d0e97706412e05d90efba8240800a0422d7e1e7d745802",
+    "portraitSha256": "03becb71a30b2404cd6b0f5fe90c6dcbe4dd30f7d015faccbc0d96807cb26e12",
+    "silhouette": "Rebuilt the red knot and braids around her painted features. The purple roots clear the basket, with a separate grip, cast and bounce.",
+    "rear": "Tied bows and trailing cloth break up the back of the apron. The woven trim rolls over both shoulders.",
+    "views": {
+      "study": "38cf5fc53969bf09dc0232c2bb2abfec239c0b35c8e9bf207e9ab3fdd79396ce",
+      "side": "a41fbc5a02152d029761d3b6591b060f75ecd0700980aa2d10416c823a1e18e8",
+      "rear": "6d6b6a899037114befc4b5686c557b09f7b6164da8c59ffd73f0189d243dd157",
+      "combat": "354e351d61ca03d059375878469a53eceaca7c9deb4fa5ff92d04ee3425132f4"
+    },
+    "sheetSha256": "597388710317c41cdbd635fbe3e430350cd2656152dba8fa18f5fcceda957b1b"
+  },
+  "bestiary/standing_stone_walker": {
+    "sha256": "9013dd1f4c6d5ab180fdccc8399d1f8a7e75a0ec4738e0d0656c2245a1c6bbed",
+    "portraitSha256": "59395a0b315015ba9487f7ce3da740db3faacff7a3552bdf0021d150b444f4f4",
+    "silhouette": "The head remains a blank tilted shard as painted. Spiral black roots join the angled stones. Both sets of fingertips plant before the line of thorns rises.",
+    "rear": "The shoulder stones and heels separate in profile. Root fans spread over the ground, and asymmetric lichen patches interrupt the facets.",
+    "views": {
+      "study": "07159af01904bf8f7c14808adfb12d807ea5f3c06074f9dd279b3d5c595b6708",
+      "side": "07e06af4d108cc4baead63b22a33ee61179277bfc035eb671318c948e7281870",
+      "rear": "ba42a1974545f2fd7f38d8e597ec929340febd3931a18573abb24150b50e3f1f",
+      "combat": "dfc6c940370c23eb69df9ea45ac0890bb8dedf7e15fa29810b9db771619c7ec3"
+    },
+    "sheetSha256": "0f5588466d384a91fe73a6085eca74488989866d7cbe3b90e1114fb53967bed1"
+  },
+  "bestiary/ditchfold_creeper": {
+    "sha256": "cb6dfab6b81b68c56111de2e11925b798c7b4534d4b8d7a31ebc74b2aad59a33",
+    "portraitSha256": "4ca5a79833fadde8bbd3a68065968e7f3ce9d911b981ec37e738741bbc5ebe8b",
+    "silhouette": "Fine feelers flank the face and the armored rings overlap in a curve. The leading legs lift as the body uncoils.",
+    "rear": "The copper plates narrow towards the tip. Alternating blue legs sweep past the furrows along the spine.",
+    "views": {
+      "study": "d338f3f2c7fe3f0e095cc83f757980fa0ef6dfd641b0a310fa3f10d3af554871",
+      "side": "714a357626066f1ad4c6f955dc823b57bbb6ac51bd35ba96a8b42eff2b9af481",
+      "rear": "dcffcbfe3b01494aabe911c7a0c77556429a3b3c4a4040a174ed9b152c5aa2a5",
+      "combat": "86aab8ffa0ad80dbc09254acc82e97a18b378ffc3c998f529797760d3b3777a0"
+    },
+    "sheetSha256": "000cdc743229edc264f513b29978d4c93ce98a673e2d45d3e5a4e555b9cfc4c6"
+  },
+  "bestiary/coffin_clicker": {
+    "sha256": "d9c0af3c90d9eacad78946392c88bc3af88ec4165af20206c3e775d9423cd63d",
+    "portraitSha256": "70c7f87155711659172156d136da88b997c9a3e50e48994fb929e46405077b27",
+    "silhouette": "The shell closes before the weight rolls onto its raised studs. Split mouthparts and dark bristles remain visible from the side.",
+    "rear": "A raised seam divides the two copper halves. Studs climb over the back above separate rows of folded legs.",
+    "views": {
+      "study": "2fe9ee948b67750c966d39cdc956a87d3fed89c4e56d137f12ecd97f7ad22ec3",
+      "side": "f52498c01f20d8a99540154bb795d9aa31eba4937909084b8a2f89aedc89b0e4",
+      "rear": "973372692619aa7284a0ff58bf21f891d605a51a4f529826eaff66c7f874dfdb",
+      "combat": "e3f246112065dfcefa884c3445058a827216bbaf2a685827616bf774747f60a3"
+    },
+    "sheetSha256": "28a7df87a1ece89e601e6d7bd0676a476be1104865a227bb0cc188fce7d93a0f"
+  },
+  "cast/jana_vetch": {
+    "sha256": "81fb0884a8bbd42e4e2ecf83e4c165e028a4f0049f29a2307d9b06e16fe794ba",
+    "portraitSha256": "06d528748af796c06b65351069fb21c87e0caee653d4416195b6ad13cdd202f3",
+    "silhouette": "A curled fringe frames a weathered face. The whistle meets her lips and the other hand keeps the leads gathered through the call.",
+    "rear": "The looped leads and long curls stand clear of the fleece. The hem breaks into two rows of uneven points.",
+    "views": {
+      "study": "7e5a24ef50624df14f8fd2424097231b0dd65f570d975a5a7d39d3ef4c26f469",
+      "side": "ba4a49d4fe54677c4ee20d124ad32a93546647767653fde4a8480796f9571596",
+      "rear": "2159e4d1d0c59fc37ad48cd05c30e12ec9b26e2af8060bf5483ec2d6e7a80d1e",
+      "combat": "24eff984675807c268ae9c37df4ecf27f51dde2024ed3903b5175c4897ea4a8a"
+    },
+    "sheetSha256": "22740208ebf12a84be4c17dd39181ac593e234662cf23eec89b9d37b53b67364"
+  },
+  "cast/kell_oren": {
+    "sha256": "534b3c9b3b8a15dd860ff0f223003f9c0770379c0ce78f7868fd0fe5d1c13073",
+    "portraitSha256": "b05757790b2f43839bdfff66c5909547c37ae6356a9bb6280194a48628b7bb86",
+    "silhouette": "Raised the chin and wrapped a knotted collar over the neckline. The two tips withdraw between the short and long measures. The woven basket swings behind the elbow.",
+    "rear": "The collar wraps the nape and the shoulder seams lead to the basket strap. Each shin has its own tied rush guards and the boot tips remain visible.",
+    "views": {
+      "study": "beb1fe3f7fa92aef1532072270975524ae0ecb45bdc04fbe8c5ee222e2622bbf",
+      "side": "d6b2dfc8b91eb5b83f99771d57e5feb1988d4e2cb1cb52e9832e2bc3db6b9583",
+      "rear": "b842ec9a8b20faa6b994b5c3a64c2a252c2d211f79e707bcce78bcc0954af16d",
+      "combat": "66a34cf6b8b7c930cb69838d638e0817463eff364c6081287e1951fea86c0c7b"
+    },
+    "sheetSha256": "56ed38c3066f1edc6cb53446a15dfa5eebb2b236708288429fb82c2cfc6b821b"
   }
 }

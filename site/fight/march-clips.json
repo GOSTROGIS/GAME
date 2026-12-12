@@ -76,6 +76,28 @@
       "Yield": 38
     }
   },
+  "d9c0af3c90d9eacad78946392c88bc3af88ec4165af20206c3e775d9423cd63d": {
+    "key": "bestiary/coffin_clicker",
+    "frames": {
+      "Idle": 90,
+      "Move": 24,
+      "Attack": 84,
+      "Hit": 18,
+      "Victory": 60,
+      "Yield": 48
+    }
+  },
+  "cb6dfab6b81b68c56111de2e11925b798c7b4534d4b8d7a31ebc74b2aad59a33": {
+    "key": "bestiary/ditchfold_creeper",
+    "frames": {
+      "Idle": 90,
+      "Move": 30,
+      "Attack": 70,
+      "Hit": 21,
+      "Victory": 68,
+      "Yield": 55
+    }
+  },
   "1ed19e84f0c6a3f63712a6dce8b0aa847e558dcd5bb5cac2f626c3e454a21778": {
     "key": "bestiary/fence_runner",
     "frames": {
@@ -186,6 +208,17 @@
       "Yield": 52
     }
   },
+  "9013dd1f4c6d5ab180fdccc8399d1f8a7e75a0ec4738e0d0656c2245a1c6bbed": {
+    "key": "bestiary/standing_stone_walker",
+    "frames": {
+      "Idle": 120,
+      "Move": 48,
+      "Attack": 80,
+      "Hit": 24,
+      "Victory": 96,
+      "Yield": 72
+    }
+  },
   "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9": {
     "key": "bestiary/tallow_flutter",
     "frames": {
@@ -228,6 +261,17 @@
       "Hit": 15,
       "Victory": 46,
       "Yield": 38
+    }
+  },
+  "1ea4fe8cd6e7f4677e0ed3564f0340e95b3079b78995aff7eecc4749b62e2b0d": {
+    "key": "cast/amos_bracken",
+    "frames": {
+      "Idle": 92,
+      "Move": 30,
+      "Attack": 52,
+      "Hit": 16,
+      "Victory": 74,
+      "Yield": 50
     }
   },
   "631ae0664045fd4a4dcd615851dda939987ca2eb78820d9e9f7b0ed767847464": {
@@ -450,6 +494,17 @@
       "Yield": 52
     }
   },
+  "81fb0884a8bbd42e4e2ecf83e4c165e028a4f0049f29a2307d9b06e16fe794ba": {
+    "key": "cast/jana_vetch",
+    "frames": {
+      "Idle": 90,
+      "Move": 32,
+      "Attack": 54,
+      "Hit": 17,
+      "Victory": 66,
+      "Yield": 48
+    }
+  },
   "7e24d8a7d7698dfec36769f540497ce1b94771a4c01ee1dc10b7f1ccc2a29bbf": {
     "key": "cast/jeth_bow",
     "frames": {
@@ -470,6 +525,17 @@
       "Hit": 14,
       "Victory": 50,
       "Yield": 34
+    }
+  },
+  "534b3c9b3b8a15dd860ff0f223003f9c0770379c0ce78f7868fd0fe5d1c13073": {
+    "key": "cast/kell_oren",
+    "frames": {
+      "Idle": 102,
+      "Move": 36,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 76,
+      "Yield": 52
     }
   },
   "f8f1d70b311586141f291ba8238468c5348f5beefdf45f88e841bdaff1c7c24f": {
@@ -624,6 +690,17 @@
       "Hit": 17,
       "Victory": 65,
       "Yield": 51
+    }
+  },
+  "0c8338db8f572edb06d0e97706412e05d90efba8240800a0422d7e1e7d745802": {
+    "key": "cast/tilla_dane",
+    "frames": {
+      "Idle": 96,
+      "Move": 34,
+      "Attack": 58,
+      "Hit": 18,
+      "Victory": 74,
+      "Yield": 54
     }
   },
   "b80b093d87621893daf794173d1860940eb97f745186320c73c39d3b7c9d79b2": {

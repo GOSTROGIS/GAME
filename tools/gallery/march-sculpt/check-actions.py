@@ -8,6 +8,13 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "jana_vetch": (90, 32, 54, 17, 66, 48),
+    "amos_bracken": (92, 30, 52, 16, 74, 50),
+    "tilla_dane": (96, 34, 58, 18, 74, 54),
+    "kell_oren": (102, 36, 64, 18, 76, 52),
+    "coffin_clicker": (90, 24, 84, 18, 60, 48),
+    "ditchfold_creeper": (90, 30, 70, 21, 68, 55),
+    "standing_stone_walker": (120, 48, 80, 24, 96, 72),
     "iben_rusk": (104, 36, 64, 19, 72, 52),
     "rhea_oat": (90, 34, 46, 20, 72, 54),
     "noll_brace": (108, 32, 60, 18, 78, 54),
@@ -85,6 +92,13 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "jana_vetch",
+    "amos_bracken",
+    "tilla_dane",
+    "kell_oren",
+    "coffin_clicker",
+    "ditchfold_creeper",
+    "standing_stone_walker",
     "iben_rusk",
     "rhea_oat",
     "noll_brace",
@@ -155,6 +169,10 @@ else:
 
 
 grips = {
+    "jana_vetch": [("Hand.-1", "Implement"), ("Hand.1", "Leads")],
+    "amos_bracken": [("Hand.-1", "Implement")],
+    "tilla_dane": [("Hand.1", "Implement")],
+    "kell_oren": [("Hand.1", "Implement")],
     "iben_rusk": [("Hand.1", "Implement")],
     "rhea_oat": [("Hand.1", "Implement"), ("Hand.-1", "Second comb")],
     "noll_brace": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
@@ -189,6 +207,18 @@ if actor == "sera_tillow":
     assert all(tips)
 
 
+if actor == "standing_stone_walker":
+    body = bodies[0][0]
+    finger_groups = [
+        [
+            v.index
+            for v in body.data.vertices
+            if body.vertex_groups[v.groups[0].group].name == n
+        ]
+        for n in ["Digits.-1", "Digits.1"]
+    ]
+
+
 def sample(frame):
     scene.frame_set(frame)
     graph = bpy.context.evaluated_depsgraph_get()
@@ -210,6 +240,13 @@ def sample(frame):
             deformed = body.evaluated_get(graph)
             deformed.data.vertices.foreach_get("co", coords)
             low = min(low, float(coords[2::3].min()))
+            if (
+                actor == "standing_stone_walker"
+                and name == "Attack"
+                and 38 <= frame <= 51
+            ):
+                for indices in finger_groups:
+                    assert 0 <= coords[2::3][indices].min() < 0.001, (frame, indices[0])
             if actor == "sera_tillow" and body == bodies[0][0]:
                 grounded_tips = sum(
                     abs(coords[2::3][subset].min()) < 0.001 for subset in tips
@@ -571,6 +608,89 @@ for name, count in timings.items():
     if actor == "deacon_halix_bell_of_noon" and name == "Attack":
         pulse = frames[36]["Noon.0"]
         assert pulse[7] < -1.70 and 1.34 < pulse[11] < 1.40
+
+    if actor == "tilla_dane" and name == "Attack":
+        mats = lambda b: np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+        palm, bulb = mats("Hand.-1"), mats("Turnip")
+        local = np.linalg.inv(palm) @ bulb
+        assert np.max(np.abs(local[9:27] - local[10])) < 0.0001
+        assert -1.59 < bulb[34, 1, 3] < -1.49 and 0.84 < bulb[34, 2, 3] < 1.1
+        assert bulb[40, 2, 3] < 0.16 and bulb[45, 2, 3] > 0.24
+        scene.frame_set(40)
+        graph = bpy.context.evaluated_depsgraph_get()
+        obj = next(
+            obj
+            for obj, c in bodies
+            if obj.vertex_groups.get("Turnip") and len(obj.data.vertices) > 5000
+        )
+        group = obj.vertex_groups["Turnip"].index
+        deformed = obj.evaluated_get(graph)
+        low = min(
+            deformed.data.vertices[v.index].co.z
+            for v in obj.data.vertices
+            if any(g.group == group for g in v.groups)
+        )
+
+        assert abs(low) < 0.001
+
+    if actor == "jana_vetch" and name in ("Attack", "Victory"):
+
+        lips = np.array([0.01643357, -0.16253494, 1.570173]) - np.array(
+            [0, -0.021, 1.489]
+        )
+        tip = np.array([0.10401052, -0.02919492, 0.17776847])
+
+        def points(b, off):
+            return (
+                np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+                @ np.linalg.inv(np.array(rig.data.bones[b].matrix_local))
+                @ np.r_[off + np.array(rig.data.bones[b].head_local), 1]
+            )[:, :3]
+
+        error = np.linalg.norm(points("Head", lips) - points("Implement", tip), axis=1)
+        a, b = (18, 37) if name == "Attack" else (19, 29)
+        print(name, "whistle contact", error[a:b].max())
+        assert error[a:b].max() < 0.0001
+        if name == "Attack":
+            ring = points("Call.0", np.zeros(3))
+            assert -1.61 < ring[32, 1] < -1.56
+            assert ring[22, 1] > -0.5
+
+    if actor == "kell_oren":
+        if name == "Attack":
+            handle = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            rest = np.linalg.inv(np.array(rig.data.bones["Implement"].matrix_local))
+            tip = handle @ rest @ np.array([0.364, -0.29, 1.501, 1])
+            heel = handle @ rest @ np.array([0.364, -0.29, 0, 1])
+            assert tip[19, 1] < -0.91 and tip[27, 1] > -0.59
+            assert tip[37, 1] < -1.15 and abs(tip[37, 0]) < 0.06
+            assert np.min(heel[30:42, 0]) > 0.5
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 1e-4 for f in frames)
+
+    if actor == "amos_bracken":
+        if name == "Attack":
+            assert "Square hinge" in moving
+            hinge = np.array([f["Square hinge"] for f in frames]).reshape(-1, 4, 4)
+            # The hinge is modelled down the 234 mm leaf. Blender's local Y
+            # follows the leaf. Measure the actual endpoint from the bind pose.
+            c, s = np.cos(0.341), np.sin(0.341)
+            tip = np.linalg.inv(
+                np.array(rig.data.bones["Square hinge"].matrix_local)
+            ) @ np.array(
+                [
+                    -0.042 + 0.156 * s + 0.177 * c,
+                    -0.309,
+                    1.246 - 0.156 * c + 0.177 * s,
+                    1,
+                ]
+            )
+            edge = hinge @ tip
+            assert edge[19, 1] > -0.26 and edge[27, 1] > -1.18
+            assert np.max(np.abs(edge[28:32, :3] - [-0.006, -1.202, 1.2])) < 0.002
+        if name != "Move":
+            assert all(distance(f["Foot.-1"], first["Foot.-1"]) < 1e-4 for f in frames)
 
     if actor == "iben_rusk" and name == "Attack":
 

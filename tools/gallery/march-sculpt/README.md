@@ -4,6 +4,13 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Tilla Dane | factionless | dane.py | Head and Implement |
+| Amos Bracken | factionless | bracken.py | Head and Square hinge |
+| Jana Vetch | factionless | vetch.py | Head and Implement |
+| Kell Oren | factionless | oren.py | Head and Implement |
+| Coffin Clicker | enemy | clicker.py | Head and Elytron.1 |
+| Ditchfold Creeper | enemy | creeper.py | Head and Probe.1 |
+| Standing Stone Walker | enemy | walker.py | Head and Hand.-1 |
 | Iben Rusk | factionless | rusk.py | Head and Implement |
 | Rhea Oat | factionless | oat.py | Head and Implement |
 | Noll Brace | factionless | brace.py | Head and Implement |
@@ -58,7 +65,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Chimney Kite | enemy | kite.py | Fork.1 and Wing.1 |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 and Wax.4 |
 
-For oat.py, lark.py, rusk.py, brace.py, under.py, thrum.py, tillow.py, bow.py, sallow.py, rung.py, ower.py, vane.py, rasp.py, clack.py, pike.py, tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
+For dane.py, bracken.py, vetch.py, oren.py, oat.py, lark.py, rusk.py, brace.py, under.py, thrum.py, tillow.py, bow.py, sallow.py, rung.py, ower.py, vane.py, rasp.py, clack.py, pike.py, tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
 
 Run from GAME with its dependencies installed and the Git LFS studio checkouts beside it. This example writes to a fresh local review directory. Tallow Flutter uses the rear painting relative to the restored blend.
 
@@ -111,6 +118,13 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Tilla Dane](../../../docs/animation/tilla-dane.gif) | Follow the grip through 26, then the throw at 34. The root just touches the ground at 40 before it skips. |
+| [Amos Bracken](../../../docs/animation/amos-bracken.gif) | The folding square opens and holds its tip at the same point from 28 through 31. |
+| [Jana Vetch](../../../docs/animation/jana-vetch.gif) | Check the whistle against the lips on frames 18–36 and the leading pulse at 32. |
+| [Kell Oren](../../../docs/animation/kell-oren.gif) | The first short measure at 19 ends with a visible withdrawal. Only the longer reach at 37 scores. |
+| [Coffin Clicker](../../../docs/animation/coffin-clicker.gif) | The shell clicks shut at 18. Track the weight transfer from claws to head and shell studs on the roll to frame 43. |
+| [Ditchfold Creeper](../../../docs/animation/ditchfold-creeper.gif) | The hooked feeler leads the wave. At 41 check the jaws against the ends of the moving rows of legs. |
+| [Standing Stone Walker](../../../docs/animation/standing-stone-walker.gif) | Both sets of fingertips plant by 38. The thorns rise in pairs and reach the player at 46. |
 | [Iben Rusk](../../../docs/animation/iben-rusk.gif) | Seeds leave the raised hand at 29. Check their position at 39 and match the six shoots to the landing spots. |
 | [Rhea Oat](../../../docs/animation/rhea-oat.gif) | The lower comb sweeps forward at 24. Watch the higher one clear the fleece as she bows. |
 | [Noll Brace](../../../docs/animation/noll-brace.gif) | Both hands follow the shaft as the mallet strikes at 34 and rebounds at 35. |
@@ -208,11 +222,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done
