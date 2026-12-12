@@ -36709,6 +36709,42 @@
     "work/actor-drafts/bestiary/armistice_giant/courtyard/submission.json": {
       "bytes": 935,
       "sha256": "162206b97d1647943360a4bb197d9dd88c1a581564a5f9801f482313b37247a5"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/model.glb": {
+      "bytes": 12695208,
+      "sha256": "9078ca8a635559e078e9ec56fa6f74c34aa99166b9f8d5391addc1146a0886aa"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/review.json": {
+      "bytes": 443,
+      "sha256": "6fd05d463069532a6332501376de2af9e667b5d7e86d146c07f4bde431312b39"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "6965a2e8934c3f4d1ba1153c2b6b54f2d95d0082a463a28dd03fce72dd548e22"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/clips.json": {
+      "bytes": 744,
+      "sha256": "2a26b404ec003516404ba2dfa04e048326a9cd37413210a85bf4f784e4ea3a80"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/front.webp": {
+      "bytes": 76820,
+      "sha256": "3c9ddc53cfbbce62b3add2123c2238e71efa7101ebbded9a03291b091b82db82"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/side.webp": {
+      "bytes": 57216,
+      "sha256": "5b9d3164772c8c92f7120500092ca0efec7b1e8ef4463c97ce662d8661b2d7ee"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/rear.webp": {
+      "bytes": 67608,
+      "sha256": "e5d3ce9bd228235599395fa67273ce1b2f499c5fb3a0866ed98e4723b7cdca04"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/combat.webp": {
+      "bytes": 67684,
+      "sha256": "dbf8ffb06633814e953ccf42358fba80404c72905a4db0b42c09ec4d34f648cb"
+    },
+    "work/actor-drafts/bestiary/razorwing_moth/courtyard/submission.json": {
+      "bytes": 915,
+      "sha256": "2e95bf7bbf463f4ecf84a1c5f6f7e294de225fb104b809707f7ae7a10d58bbfb"
     }
   }
 }
