@@ -91,6 +91,14 @@ if (visiblePairs.size!==manifest.models || visiblePairs.size!==expectedActors.le
 for (const key of expectedActors) if (!visiblePairs.has(key)) throw Error('Missing concept and Blender render for '+key);
 console.log(visiblePairs.size+' matching concept/render pairs verified on gallery cards and profiles');
 const factionPage=await readFile(resolve(out,'factions/index.html'),'utf8');
+const storyboard = await readFile(resolve(out, 'storyboard/index.html'), 'utf8');
+for (const line of ['first Princes of the Living Dark', 'Princes of the Living Dark try', 'Far Mile Survey denies', 'Far Mile surveyors deliberately forget']) {
+  if (!storyboard.includes(line)) throw Error('Missing faction history in the storyboard at ' + line);
+}
+for (const id of ['bram_caul', 'eri_cinderglass_descendant_in_dispute']) {
+  const page = await readFile(resolve(out, 'characters/cast', id, 'index.html'), 'utf8');
+  if (!page.includes('Company of Unclaimed Dead') || page.includes('Grave Tithe')) throw Error('Outdated company reference for ' + id);
+}
 for(const faction of [...FACTIONS,...COSMIC_FACTIONS,order].map(currentFaction)){
   const recruits=wardCast.filter(c=>c.factionId===faction.id);
   if(!recruits.length||!factionPage.includes(faction.name))throw Error('Missing faction expansion '+faction.id);
