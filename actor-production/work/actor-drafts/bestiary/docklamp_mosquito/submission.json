@@ -1,0 +1,14 @@
+{
+  "actor": "docklamp_mosquito",
+  "group": "enemies",
+  "modelSha256": "9eaf1a89390dad415c8bba3292a0c0e9aae9b236afb936e5d6f7ac117541301c",
+  "portraitSha256": "f223cf047cb10746c1232d27ca13471dcc1a7e83e7326acf7935151a51e76d3f",
+  "views": {
+    "front": "d534d95d0b212eea4753f77276a5dfe329779381ca54215bdf9c0f697d4df1c1",
+    "side": "8c19f0cdc8e42c41a93f3eaa19b38cc8dc0382e36ac099a4cadc3629bdb528ff",
+    "rear": "758540fc3c35b1fa8d3f837c3e37760cbcdd8bc9266b597308c2d9c1987a899b",
+    "combat": "cddbe973de73893aa0c9adb7ef1d1143cb84cd11801af14ebcd61e785b8aad66"
+  },
+  "reviewSha256": "cf1bcb984583fc1b35b5ba9571db7837c6af350da2d291e3cd07e47996e48155",
+  "webglSha256": "b271ded279d41638ce9dda7e0ae8103f47a4c6464c6ee571f6b27ac38390d948"
+}
