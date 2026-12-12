@@ -1,0 +1,14 @@
+{
+  "actor": "vellum_spinner",
+  "group": "enemies",
+  "modelSha256": "d95d5c8fc2da5ed7cc1ee0a3ff1b9d8dec3836be7ed51390605164a2ef43a345",
+  "portraitSha256": "6a407377e41bfa0645221fabff708cacd17ddbe0747477a887277d267e83bf29",
+  "views": {
+    "front": "4e4d27dcac18793e5ee6bad6c0efba035f2ccef59223926cb363057ab824fc0e",
+    "side": "aa747be0a7ff43f8161a986e64eb544904373b1036709816e8f54d7683118da5",
+    "rear": "b4acbb77cd70f9b94d3c45347a381baf7b96b29ad3e81d5b433d21edca93893f",
+    "combat": "71784e06592e20cdeee4b7437e4f4daa2f189cabef0e7e13a32fc3130bccd3d6"
+  },
+  "reviewSha256": "68f5f8b8a1ebe3cda7ffe67c9bc9cd650c0e6c834a192491b6d52c2ae95400e2",
+  "webglSha256": "325e70faa3afafbc88b54fd11191e0ff78a97ebc61267a80c5213a66241399f6"
+}

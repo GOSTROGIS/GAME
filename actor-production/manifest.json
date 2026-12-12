@@ -38581,6 +38581,42 @@
     "work/actor-drafts/bestiary/cloister_burrower/individual-design-views/combat.webp": {
       "bytes": 94694,
       "sha256": "07c9a673e9676e6ac0c04776f285f59ca14c9141c4267f20c3e1e99b71151694"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/vellum-spinner.glb": {
+      "bytes": 7183736,
+      "sha256": "d95d5c8fc2da5ed7cc1ee0a3ff1b9d8dec3836be7ed51390605164a2ef43a345"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/individual-design-views/concept.webp": {
+      "bytes": 148448,
+      "sha256": "6a407377e41bfa0645221fabff708cacd17ddbe0747477a887277d267e83bf29"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/visual-release.json": {
+      "bytes": 372,
+      "sha256": "817b42b599b69a5812e5adb963b5e8c8b947264cdf397cf87b24b9771aa3c716"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "4340ad23d4002083021071ff8856d5ad618e42703afe868193822f48d31cab78"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/submission.json": {
+      "bytes": 738,
+      "sha256": "ebc788b6aaaddbe34c2a278b7ad2001d595dd113ca83f0f904795d3000117388"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/individual-design-views/front.webp": {
+      "bytes": 91644,
+      "sha256": "4e4d27dcac18793e5ee6bad6c0efba035f2ccef59223926cb363057ab824fc0e"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/individual-design-views/side.webp": {
+      "bytes": 86106,
+      "sha256": "aa747be0a7ff43f8161a986e64eb544904373b1036709816e8f54d7683118da5"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/individual-design-views/rear.webp": {
+      "bytes": 77358,
+      "sha256": "b4acbb77cd70f9b94d3c45347a381baf7b96b29ad3e81d5b433d21edca93893f"
+    },
+    "work/actor-drafts/bestiary/vellum_spinner/individual-design-views/combat.webp": {
+      "bytes": 87430,
+      "sha256": "71784e06592e20cdeee4b7437e4f4daa2f189cabef0e7e13a32fc3130bccd3d6"
     }
   }
 }
