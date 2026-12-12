@@ -1,0 +1,14 @@
+{
+  "actor": "rem_vell",
+  "group": "people",
+  "modelSha256": "f6d058e99c4e08d69289bb589e02dfd7802ea3f87a6c455e74bcb58ed89b581a",
+  "portraitSha256": "edfe766ffb72e78cea53daed868e637d9d4da44f2356a96c998cc12bd1bcd5ed",
+  "views": {
+    "front": "1cebeffb0e9383bd8bf46e9fa8a65bc904fe7ea45f1c8e2410b049c6665da925",
+    "side": "39350ef89fe03f08f941428f71e60e946813c718d205c4e0b0ac625be94c1a78",
+    "rear": "a879b2a88556624285f3ed43c58dd139cc06ac84a02c1117e55cef5686d43587",
+    "combat": "507bf3198408bb5f62e2b1e7d3c5ee227df38bc0d95dfd200dd61d86565b58de"
+  },
+  "reviewSha256": "505a21645cad31dff880940e06d3e91f35a3e09db36b695e352f88e041df6ed8",
+  "webglSha256": "faf0bbb269bf92cbd6caea07a5b438a29fb2ee401a4bd9c2345a5c2abacecd03"
+}
