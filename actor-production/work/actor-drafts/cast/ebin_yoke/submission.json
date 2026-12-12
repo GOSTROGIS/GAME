@@ -1,0 +1,14 @@
+{
+  "actor": "ebin_yoke",
+  "group": "mutants",
+  "modelSha256": "8d5dab4fccc71febaf7d5fbce4390ef7d319a6cc9cfd266c372c415f80a6783a",
+  "portraitSha256": "88bb1350de8d7ca08f6e33b90f76a1495aeba3b9feab22ae8dc7268f0f06a77b",
+  "views": {
+    "front": "a2003f20d7d95a5a28188579c21165073c0df1a61e4f67884d02b20c058ee8e6",
+    "side": "afdbc4b0bde8d2b93f36f3e0ef95b464e2d3b937749987d41af76d4ed1cd59ec",
+    "rear": "c9ceb1cc0e8fe9ee39083de8eff11334ab4a578c01c7743dacd2e0521fc64fdc",
+    "combat": "883d49d2984685cbf4e011ef49766d1e9edd26727082a1579fbf1e8861a5b76a"
+  },
+  "reviewSha256": "48f9ba21ee5ca4f39b96cebc539fb361df54795cda29c99602490c5cb415a6c3",
+  "webglSha256": "8fffd8989764b51b200ee296cbd7cf39ac79c4ff4288486c3a97d04d7a3ea142"
+}

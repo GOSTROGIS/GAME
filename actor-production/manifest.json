@@ -32359,8 +32359,8 @@
       "sha256": "d90822602e6f8470fddce4105d0304df8e78dbf1c4e7d99aef062185debad0bd"
     },
     "work/actor-drafts/cast/ebin_yoke/ebin-yoke.glb": {
-      "bytes": 814644,
-      "sha256": "163a7ad6e1de8ab4439e9a4e6f423a71a04acdd3dc137952c1b2d0d5a7c16f5c"
+      "bytes": 9788244,
+      "sha256": "8d5dab4fccc71febaf7d5fbce4390ef7d319a6cc9cfd266c372c415f80a6783a"
     },
     "work/actor-drafts/cast/ebin_yoke/individual-design-views/concept.webp": {
       "bytes": 114270,
@@ -32375,16 +32375,16 @@
       "sha256": "ce92294b4c8374a4b7658012af676d0754d12a3b8c2f2b628804b8d704cad664"
     },
     "work/actor-drafts/cast/ebin_yoke/individual-design-views/side.webp": {
-      "bytes": 8518,
-      "sha256": "1e5082ce9e37bab24a44c7253927057416acc83a4cd82da73fb29940b5c24500"
+      "bytes": 78902,
+      "sha256": "afdbc4b0bde8d2b93f36f3e0ef95b464e2d3b937749987d41af76d4ed1cd59ec"
     },
     "work/actor-drafts/cast/ebin_yoke/individual-design-views/rear.webp": {
-      "bytes": 12000,
-      "sha256": "a94838b62bd90c46e7b1c4e8c1e5f89133e2947fe4d23e128aa6d6288730749d"
+      "bytes": 72466,
+      "sha256": "c9ceb1cc0e8fe9ee39083de8eff11334ab4a578c01c7743dacd2e0521fc64fdc"
     },
     "work/actor-drafts/cast/ebin_yoke/individual-design-views/combat.webp": {
-      "bytes": 13356,
-      "sha256": "d689519cf8548fee04f499f6dbece276142307ffb4d84b6456f036389f8c7cf5"
+      "bytes": 63750,
+      "sha256": "883d49d2984685cbf4e011ef49766d1e9edd26727082a1579fbf1e8861a5b76a"
     },
     "work/actor-drafts/cast/carris_vane/carris-vane.glb": {
       "bytes": 837636,
@@ -32935,8 +32935,8 @@
       "sha256": "6ce41a609c03fb38f439b6effe29003f2a312969b326fe4347ea6d1ff2304bcd"
     },
     "work/actor-drafts/cast/ebin_yoke/webgl-pose-review.json": {
-      "bytes": 322,
-      "sha256": "457bb4088312ecb46d3f72b4af06173fd8c817b42e4c9c51b1bc84bb442a150d"
+      "bytes": 311,
+      "sha256": "6371452e050f30b65ed3b58ef922ddd616cb685d8e12135c6d34937183ca415a"
     },
     "work/actor-drafts/cast/carris_vane/webgl-pose-review.json": {
       "bytes": 319,
@@ -35569,6 +35569,18 @@
     "work/actor-drafts/cast/leda_pike/individual-design-views/front.webp": {
       "bytes": 59876,
       "sha256": "dfef8a43a60f6966990a12021597290b434445024e77ae074fe7b3f8b7659eef"
+    },
+    "work/actor-drafts/cast/ebin_yoke/visual-release.json": {
+      "bytes": 486,
+      "sha256": "194b63aed403b2272539f74890edcc0aca9c31a098067d9a587d24dd151e11cd"
+    },
+    "work/actor-drafts/cast/ebin_yoke/submission.json": {
+      "bytes": 733,
+      "sha256": "111e40499654466af15baef9c0e7a8d5b5dfcd668c5d5dd3af82943a6575d88e"
+    },
+    "work/actor-drafts/cast/ebin_yoke/individual-design-views/front.webp": {
+      "bytes": 75342,
+      "sha256": "a2003f20d7d95a5a28188579c21165073c0df1a61e4f67884d02b20c058ee8e6"
     }
   }
 }
