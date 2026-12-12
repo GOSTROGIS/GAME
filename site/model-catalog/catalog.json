@@ -1,5 +1,5 @@
 {
-  "revision": "a571d10618a7e18e09e7d1413bec9dd183037ee8",
+  "revision": "5889a63889f7b75e32266f3c2d3eba4123d554b6",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4788,13 +4788,13 @@
     },
     "cast/bodil_knell": {
       "model": "work/actor-drafts/cast/bodil_knell/bodil-knell.glb",
-      "bytes": 670252,
-      "sha256": "0022e2864955c3c7c189276d75801cdefdb665cd89d8f1aac6b59a20b80748df",
+      "bytes": 4915668,
+      "sha256": "36186cad338b21ec27800f231b7d4e9ce81606891c6bd54783a4300d627be490",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "timestamp": 1797072623,
+        "commit": "5889a63889f7b75e32266f3c2d3eba4123d554b6"
       }
     },
     "cast/davo_keel": {
