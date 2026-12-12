@@ -32747,8 +32747,8 @@
       "sha256": "020c91f8580120a6061e6fa9eb21b8e91f263d1839743a1daca423528704cb6a"
     },
     "work/actor-drafts/cast/fara_winn/fara-winn.glb": {
-      "bytes": 881356,
-      "sha256": "3fef43e073aec50ab835fff91c3743eb484bb6451fa591e9073b5740c7b93c11"
+      "bytes": 10233644,
+      "sha256": "556802f7d1c3f04e37b1a7883d1dd8e091fdc1e970e1359f86d0d8e9bab0a112"
     },
     "work/actor-drafts/cast/fara_winn/individual-design-views/concept.webp": {
       "bytes": 112578,
@@ -32763,16 +32763,16 @@
       "sha256": "dc810dc67ab3be4e7c029c05c180014f0a6507a98f4fff644637579a2313f6dd"
     },
     "work/actor-drafts/cast/fara_winn/individual-design-views/side.webp": {
-      "bytes": 7314,
-      "sha256": "cb778679720d43dc51717c4fc650c45e6a1eb92e9b5b0b3a916d150b09869f85"
+      "bytes": 79332,
+      "sha256": "46f522c6bd23b779cb2e0e930ee1dd20ce6c3e24596258f8a96091f763fd3f6e"
     },
     "work/actor-drafts/cast/fara_winn/individual-design-views/rear.webp": {
-      "bytes": 16056,
-      "sha256": "2d326a594cd9d479798ee1c05ea86acee1f155803a709f0b4bd12ca98cf2fcc0"
+      "bytes": 109448,
+      "sha256": "e0ea6fcfe5e8e87318478247d64cf1f338005a95d8a4e5ce7d094136a07e3e1c"
     },
     "work/actor-drafts/cast/fara_winn/individual-design-views/combat.webp": {
-      "bytes": 13494,
-      "sha256": "79ca6178a40dfa64e329ae359d663c276edee96e20732379016c741d31ae6e80"
+      "bytes": 90994,
+      "sha256": "fbfb7a3b723b6fd75e99195e2422444ebd25f23b24c6ee8d82637b8edad985e1"
     },
     "work/actor-drafts/cast/irin_baleen/irin-baleen.glb": {
       "bytes": 10910680,
@@ -32987,8 +32987,8 @@
       "sha256": "f4586527968688723a84c679d30041ae7420776196963893e901c4450d360021"
     },
     "work/actor-drafts/cast/fara_winn/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "2de00bfba5be0a0ca2e72512861a46ce5452921a6ed737be4c8feb4593eb9855"
+      "bytes": 310,
+      "sha256": "a4b826a7b70c50477f6c0d08ace769b491966faa9a154c37ae214461f1ef527e"
     },
     "work/actor-drafts/cast/irin_baleen/webgl-pose-review.json": {
       "bytes": 312,
@@ -35749,6 +35749,18 @@
     "work/actor-drafts/cast/hesta_moor/individual-design-views/front.webp": {
       "bytes": 76710,
       "sha256": "da954c9f9233451c940c343d4241719afedf0c046ccf29fd2bdf0b033aa0548b"
+    },
+    "work/actor-drafts/cast/fara_winn/visual-release.json": {
+      "bytes": 457,
+      "sha256": "c155e441efff5a663941670943ebc5563a5c32118874521954069ef53e8fd49b"
+    },
+    "work/actor-drafts/cast/fara_winn/submission.json": {
+      "bytes": 733,
+      "sha256": "fc047e90eadc773a457e5530ef96fc8f10cb6f890a80ba1fceef1c63af5a5cad"
+    },
+    "work/actor-drafts/cast/fara_winn/individual-design-views/front.webp": {
+      "bytes": 109174,
+      "sha256": "82b584098ccaedbcec3a49be9b63d3731fe551f84cc02cd9c89d0e8ae07126ec"
     }
   }
 }

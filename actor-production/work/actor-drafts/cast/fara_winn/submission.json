@@ -1,0 +1,14 @@
+{
+  "actor": "fara_winn",
+  "group": "mutants",
+  "modelSha256": "556802f7d1c3f04e37b1a7883d1dd8e091fdc1e970e1359f86d0d8e9bab0a112",
+  "portraitSha256": "08c634228e4569ab645143d61a6c1aee5b70ba71d59178b7cc2567a139de734a",
+  "views": {
+    "front": "82b584098ccaedbcec3a49be9b63d3731fe551f84cc02cd9c89d0e8ae07126ec",
+    "side": "46f522c6bd23b779cb2e0e930ee1dd20ce6c3e24596258f8a96091f763fd3f6e",
+    "rear": "e0ea6fcfe5e8e87318478247d64cf1f338005a95d8a4e5ce7d094136a07e3e1c",
+    "combat": "fbfb7a3b723b6fd75e99195e2422444ebd25f23b24c6ee8d82637b8edad985e1"
+  },
+  "reviewSha256": "0ca9674c18b66c17acf46768aa4113bca165c4cff1ab98a99879c2a7497a5630",
+  "webglSha256": "939f6474394adc5bf29e230dc5c219dd7ff1804b300bdf77b542d99ffd379a62"
+}
