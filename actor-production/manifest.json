@@ -43081,6 +43081,42 @@
     "work/actor-drafts/bestiary/winding_hare/courtyard/submission.json": {
       "bytes": 820,
       "sha256": "1ff68099bafb66d13b0e65880d3143dd1e9bc754f5946749b11e34780a297f52"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/model.glb": {
+      "bytes": 13845644,
+      "sha256": "acd9fcba1c97f2c9222692977c49fe986db442e917f871e58b25f33759f72adf"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/review.json": {
+      "bytes": 426,
+      "sha256": "b31330b326faab51da19ebd29784861385a7adaa369b94be4a1fe93ee5934ece"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "fae06b012acd9254e7707609e0b536b6b738d323bf0748069823f825eea286b4"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/clips.json": {
+      "bytes": 763,
+      "sha256": "770f36c04727803e4146677b670506d33d189bbbf762803df3a4ef61bab83e23"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/front.webp": {
+      "bytes": 72924,
+      "sha256": "f027181b988ef38fb76305f3937ececef72c8c4fe730ff3a734aa7a81913f543"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/side.webp": {
+      "bytes": 93796,
+      "sha256": "3a1c478054c7d97bad9a5602eb8b6190f1a6f057f79865b475c6d68603fe2a19"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/rear.webp": {
+      "bytes": 72922,
+      "sha256": "90c6c1471e5ebf8c9f411954f2c6eb52a9e358b16273ee282879b9b872cc885f"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/combat.webp": {
+      "bytes": 86258,
+      "sha256": "035ca6d578b9fd356a6d1106fd6e747c221ae016f8ae35caf4b1ae5535a49f78"
+    },
+    "work/actor-drafts/bestiary/vellum_tortoise/courtyard/submission.json": {
+      "bytes": 897,
+      "sha256": "63bf4bdc52fb97a02e66a93358eaa53bd26d00fcc1312cf131a58f73b6e44a94"
     }
   }
 }

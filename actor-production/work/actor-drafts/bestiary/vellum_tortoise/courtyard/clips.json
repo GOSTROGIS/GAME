@@ -1,0 +1,50 @@
+{
+  "sha256": "acd9fcba1c97f2c9222692977c49fe986db442e917f871e58b25f33759f72adf",
+  "joint": "Plaque10",
+  "stats": {
+    "Attack": [
+      10572,
+      12782,
+      12609,
+      11411
+    ],
+    "Hit": [
+      12728,
+      12370,
+      11257,
+      9356
+    ],
+    "Idle": [
+      11494,
+      8746,
+      11344,
+      10447
+    ],
+    "Move": [
+      12711,
+      11842,
+      12742,
+      12407
+    ],
+    "Victory": [
+      12046,
+      12581,
+      13253,
+      11472
+    ],
+    "Yield": [
+      9743,
+      11943,
+      12394,
+      12436
+    ]
+  },
+  "bones": 85,
+  "meshes": 4,
+  "sampledVertices": 15106,
+  "movedVertices": 218,
+  "peakTravelInModelDiagonals": 0.06653707225690544,
+  "changedPixels": 960,
+  "modelPixels": 13513,
+  "animationClips": 6
+}
