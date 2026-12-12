@@ -1,0 +1,14 @@
+{
+  "actor": "deni_hush",
+  "group": "people",
+  "modelSha256": "708a1db0c0c888249f97369fc5a4f595f3dcc4ded5868762406444eca01b404e",
+  "portraitSha256": "e92118a21974718493f612c9821cfc13c05bdbd35fe4c061f5e588454f51ed65",
+  "views": {
+    "front": "2b5e6266dda2777a4eb351e383878425110df0ed51ece699fc8a134a2019321b",
+    "side": "fc86b85362893c4519d661cd8a8fcac8e4850a1322cdd5296192fa83aa2261b5",
+    "rear": "a2d1ca04ea129a7c59d809e04b90d998bd8ddf40ef754e72f085deae3d280b92",
+    "combat": "fcafcf6710b538f9504c40aa16c258c24ebefd4e3ad9d24a27df08fca631c63e"
+  },
+  "reviewSha256": "ab21632229dcfc73c507cee16d68ae1c2793d6621553a02af9d44d8833969600",
+  "webglSha256": "aa1cfdcfd116d102b709ec14b110931886fc8d6a5f3037d29eec970aab19f267"
+}
