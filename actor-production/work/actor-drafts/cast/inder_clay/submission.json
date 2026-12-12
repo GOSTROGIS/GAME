@@ -1,0 +1,14 @@
+{
+  "actor": "inder_clay",
+  "group": "people",
+  "modelSha256": "015c2780d0ce937a7fb9c4c51534b013b38060e1da294899b55f43e268b9668c",
+  "portraitSha256": "f9e53cf882ad72d8b1ef6721b25410c7098b3b878d5c9e32fe61a553a662ca4e",
+  "views": {
+    "front": "8b8bdfe5a37f4d769a776f936e131d2517e124cae4b5f13a8378da0c1c78ae0b",
+    "side": "d355bbd9023a3611fcd40437b547b8207beaaa3ab1977506e602f1a965175a79",
+    "rear": "047c59b0804a74171f8feb13f3e64fd8c2c0c3096a20d266d3e627f4cb1e10b0",
+    "combat": "6e9acf57a3889f32f3cd918c307cb71a5c02d13a5082d27006d7bdd7a7c40212"
+  },
+  "reviewSha256": "3581650a73d2dac8a6e497eaf9b30b4f17e1ef47fd0d379b8d6150546bd4eca9",
+  "webglSha256": "1480fc5566a4cecd0947affb045bc1387985276a72c05de882927d21e4ef4ec5"
+}
