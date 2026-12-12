@@ -1,0 +1,14 @@
+{
+  "actor": "sunsplit_glider",
+  "group": "enemies",
+  "modelSha256": "301d9a704c42956235724184e17521075c81ac98b2986e6ed522b3d36478ec35",
+  "portraitSha256": "9d906a7a1a12e7901e0e91f41c471a18bd2af5f43d71b3d0869cc1b013b14a19",
+  "views": {
+    "front": "7917449a0b1aaac44b82d74cc8bde61777f35564934b1f4b5056afe02af15f42",
+    "side": "ea13b236304f64aeb46b5a04b82ef7d7ca2d5b8bb020bc61e294a18c5d0fca72",
+    "rear": "804d4bd8a9a65fbdfe10759eedcafbafa7b90f162ea595b3789760a2a583e651",
+    "combat": "6bca8fb85e26b58e6608998b4e2f2b202446994864301e252270fe650a3cd6bf"
+  },
+  "reviewSha256": "52a200bf62e7ba1533310acf465b267ed374659b6a82a6e36e568592be75e51e",
+  "webglSha256": "b548a058e21beb5de1a4b7b06a8e6ebbe5c55860e5da3f017290941badd44c31"
+}

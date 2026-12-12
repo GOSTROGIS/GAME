@@ -39265,6 +39265,42 @@
     "work/actor-drafts/cast/tarin_foss/individual-design-views/combat.webp": {
       "bytes": 61478,
       "sha256": "21c8d7899a46da1aca2f5056456c4bbde9f3548bfa0c26695d7142402335c3f7"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/sunsplit-glider.glb": {
+      "bytes": 5444060,
+      "sha256": "301d9a704c42956235724184e17521075c81ac98b2986e6ed522b3d36478ec35"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/individual-design-views/concept.webp": {
+      "bytes": 118502,
+      "sha256": "9d906a7a1a12e7901e0e91f41c471a18bd2af5f43d71b3d0869cc1b013b14a19"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/visual-release.json": {
+      "bytes": 355,
+      "sha256": "73b71cbcbb3c0c6043aa5e476160e5f54f314e7e5bc62f362cb799ed65788180"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "e414538e86b836b081458ca31a08fb31b0ac02a4f6549894e98f24b5313736b3"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/submission.json": {
+      "bytes": 739,
+      "sha256": "1fc78db1ac706e28f4886070227ee35333bed3bfb476c0314615c20d7b6500c9"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/individual-design-views/front.webp": {
+      "bytes": 33732,
+      "sha256": "7917449a0b1aaac44b82d74cc8bde61777f35564934b1f4b5056afe02af15f42"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/individual-design-views/side.webp": {
+      "bytes": 48338,
+      "sha256": "ea13b236304f64aeb46b5a04b82ef7d7ca2d5b8bb020bc61e294a18c5d0fca72"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/individual-design-views/rear.webp": {
+      "bytes": 80972,
+      "sha256": "804d4bd8a9a65fbdfe10759eedcafbafa7b90f162ea595b3789760a2a583e651"
+    },
+    "work/actor-drafts/bestiary/sunsplit_glider/individual-design-views/combat.webp": {
+      "bytes": 27096,
+      "sha256": "6bca8fb85e26b58e6608998b4e2f2b202446994864301e252270fe650a3cd6bf"
     }
   }
 }
