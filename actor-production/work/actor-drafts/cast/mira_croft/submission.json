@@ -1,14 +1,14 @@
 {
   "actor": "mira_croft",
   "group": "people",
-  "modelSha256": "bd661a79c5fce0efb9d6174b694d3b25ffd544e3caca591397fda5eef51958ac",
+  "modelSha256": "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8",
   "portraitSha256": "be64db04894c28afb30f96997de315141ff32bac5c83af504c6e93032ae7b15d",
   "views": {
-    "front": "5e48372e006febd4a142b328738c10b6d110ddee3bc6c91c4a80ce50461630b1",
-    "side": "4f0ebcacbd5a53efabcf384a5f441a78687506c285251bfca34c9c3a67e4ff13",
-    "rear": "dd61b5f6b50dc4894e809aa844e092b76a6142111713cd0be7a2c32661079fe3",
-    "combat": "558a193d09238bf170ca5ba62e1c8d0f6edd9120f77c9bd9a20fb824818715c8"
+    "front": "c8a18c49b2780e6fc7cb40655e691e4a8984e1f1905198704b22e1db25eb4bb7",
+    "side": "39ea360b8d059905e2b678c8eeededfe050c1fe14d7c7c8b8edc6b37a4b6a150",
+    "rear": "2280acbc051780835a9becc4b8b61ba95d0904b8037da0ce57ccdc6e9c503585",
+    "combat": "9be28da094ced59968b8beabe587fd5cbf5c30a2c1d4627f668c0deb58a24826"
   },
-  "reviewSha256": "6d5a9d6c739182ce6872b21888b0e9cb62137b91a250c63163ca02d966566145",
-  "webglSha256": "c2e278295b74d61947c45a560d1ac5acc2dcaaa71a62140bdf50cdc7f40e30a2"
+  "reviewSha256": "de5636cedfa50f00f4919e15bb9a5e79b319e58ec2a8e4bfb7332ba4f76859d0",
+  "webglSha256": "c6ccc456d3b0c1c49d73ec12cabe9f8743af3ff9f296c419e95ac551cbda5bc0"
 }
