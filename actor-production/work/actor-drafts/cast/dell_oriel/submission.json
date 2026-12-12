@@ -1,0 +1,14 @@
+{
+  "actor": "dell_oriel",
+  "group": "people",
+  "modelSha256": "665ee09567a705fafe6091f17886d60da584bfda6d676506b21c38d849c67fc7",
+  "portraitSha256": "dbf88e364c9e2f4ed900c5c9c6ad160489703ed08750a3c9d220283c163b93fa",
+  "views": {
+    "front": "5ded514fe12ecb9c5e0eae164c14475ac6c35e23f805d6825e12515e6fc4ef1c",
+    "side": "092c6c9fa44edcf24cf80c356fea3c69c9e3ae28dd7c75830d9c90df00419fcc",
+    "rear": "0b3a4d36190f83d3d21a5459cd4104c23e74334bdc79bd22a5f41a30a20bd827",
+    "combat": "39b253ea62ddb6ad560231264f6713d30de442bf2232af0f1fefc15aded0a696"
+  },
+  "reviewSha256": "cf16cdba44d70d47eb4d6c384a5c495702a7a9fa3c09fab9c43c847f3b62d17d",
+  "webglSha256": "1e38fee540f9276b6bd009fbbc33b8ca1ecbcec8a4732abe9ed315e2bb5a771a"
+}

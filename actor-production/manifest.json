@@ -38473,6 +38473,42 @@
     "work/actor-drafts/bestiary/organ_pipe_viper/individual-design-views/combat.webp": {
       "bytes": 83600,
       "sha256": "d160c23c5dce7b6c5e756aefa272f367c260846a66dc4e12baf4cbda4b529df7"
+    },
+    "work/actor-drafts/cast/dell_oriel/dell-oriel.glb": {
+      "bytes": 14056964,
+      "sha256": "665ee09567a705fafe6091f17886d60da584bfda6d676506b21c38d849c67fc7"
+    },
+    "work/actor-drafts/cast/dell_oriel/individual-design-views/concept.webp": {
+      "bytes": 134692,
+      "sha256": "dbf88e364c9e2f4ed900c5c9c6ad160489703ed08750a3c9d220283c163b93fa"
+    },
+    "work/actor-drafts/cast/dell_oriel/visual-release.json": {
+      "bytes": 374,
+      "sha256": "eae4037747a32fa4984746d1f5782926a3efc1235d9ef74b46342aab3cc38eba"
+    },
+    "work/actor-drafts/cast/dell_oriel/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "4da2adc388c56bf8ba8e9974232a76c2ddf15d7b47e824595a849093e040c03b"
+    },
+    "work/actor-drafts/cast/dell_oriel/submission.json": {
+      "bytes": 733,
+      "sha256": "a61a81bda961454cf2fe69af938e531e16ee756d7c236c030e6a86ddadbe1218"
+    },
+    "work/actor-drafts/cast/dell_oriel/individual-design-views/front.webp": {
+      "bytes": 66320,
+      "sha256": "5ded514fe12ecb9c5e0eae164c14475ac6c35e23f805d6825e12515e6fc4ef1c"
+    },
+    "work/actor-drafts/cast/dell_oriel/individual-design-views/side.webp": {
+      "bytes": 62014,
+      "sha256": "092c6c9fa44edcf24cf80c356fea3c69c9e3ae28dd7c75830d9c90df00419fcc"
+    },
+    "work/actor-drafts/cast/dell_oriel/individual-design-views/rear.webp": {
+      "bytes": 60772,
+      "sha256": "0b3a4d36190f83d3d21a5459cd4104c23e74334bdc79bd22a5f41a30a20bd827"
+    },
+    "work/actor-drafts/cast/dell_oriel/individual-design-views/combat.webp": {
+      "bytes": 61444,
+      "sha256": "39b253ea62ddb6ad560231264f6713d30de442bf2232af0f1fefc15aded0a696"
     }
   }
 }
