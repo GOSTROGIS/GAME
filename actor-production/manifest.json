@@ -35917,6 +35917,42 @@
     "work/actor-drafts/bestiary/orderless_pikeman/courtyard/submission.json": {
       "bytes": 963,
       "sha256": "58ea45124e7c27ec494fe96d75afba1f030747ccb24231f02c1b4bf6e063a7ef"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/model.glb": {
+      "bytes": 8330660,
+      "sha256": "0ef2409772edd115bc269d77d4db8c49045d38a9d43aef1a9e78b5824d3cb611"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/review.json": {
+      "bytes": 499,
+      "sha256": "19a7954bfad2ad82a6082c98503932de4733f6915b6c8b8ca413ab4d6248876f"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "9a0ba4ec7ba244b229b64972e598a62b3ac0c444eb8cdc05caafcc7e9ed68bd1"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/clips.json": {
+      "bytes": 750,
+      "sha256": "0fde5562d4c7a89c7c03eb08e301a6b1a8bedb10e69513a4c6d2998b1aaf285c"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/front.webp": {
+      "bytes": 71274,
+      "sha256": "aeb03962681c7fcb1a7682244320229f437000c78e2ab5a1c4bac50bd5e28d8d"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/side.webp": {
+      "bytes": 40020,
+      "sha256": "ebc912465715b2bae7eabb010d4f85d39a28aa8f42e7d4fcb61e09456c47db86"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/rear.webp": {
+      "bytes": 69434,
+      "sha256": "e91ed1c898c546d5b75f3429986b3d371b12637064f2a62167b1d8daea317b4d"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/combat.webp": {
+      "bytes": 51682,
+      "sha256": "6215cbfc44cd82eaa7ed557082f8d9ac3bfb31974eca0ad9a3dea7482b7dcbbf"
+    },
+    "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/submission.json": {
+      "bytes": 964,
+      "sha256": "8b0ace9d1b51850e5a1b3070f3fc87c2793b77ca1cae70354bcd6b6d4e30fcb9"
     }
   }
 }
