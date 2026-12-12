@@ -1,5 +1,5 @@
 {
-  "revision": "371725ed97bbb97ae71f9106818eb4f5c2cf87fe",
+  "revision": "b6ed6b4e26bbc30e78bde4a78bb0061c8cf230b3",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4480,13 +4480,13 @@
     },
     "bestiary/bread_mite_swarm": {
       "model": "work/actor-drafts/bestiary/bread_mite_swarm/bread-mite-swarm.glb",
-      "bytes": 441376,
-      "sha256": "f4a2dba79069a0ad16c4f4d30b3c6ded62c10805cda13082751bb6265b98970b",
+      "bytes": 6757892,
+      "sha256": "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "b6ed6b4e26bbc30e78bde4a78bb0061c8cf230b3",
+        "timestamp": 1797077466
       }
     },
     "cast/una_dorr": {

@@ -11,6 +11,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Mavis Latch | afterward | studio-heads.py | Head |
 | Hearth Draft | enemy | hearth.py | Grate |
 | Cairn Rack | enemy | cairn.py | Head |
+| Bread Mite Swarm | enemy | mites.py | Nymph_4 and Head |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 |
 
 For trades.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The two traders share the facial mesh topology and use their own painted landmarks and texture.
@@ -39,3 +40,26 @@ For interactive editing, open the restored blend and run the sculpt script witho
 ## Cairn Rack
 
 [Watch the crown sweep](../../../docs/animation/cairn-rack.gif) rendered from the exported GLB at half the source frame rate. The model carries six Blender actions at 24 fps. Attack takes 42 frames, including the counterturn through frame 16 and the low sweep around frames 26–31. Idle and Move loop in place. Hit, Yield and Victory play once. The short beam faces the opening described in the encounter text. The model is available from the bestiary and has no Sill Yard encounter yet.
+
+## Bread Mite Swarm
+
+[Watch the swarm attack](../../../docs/animation/bread-mite-swarm.gif) rendered from the exported GLB. The adult plants alternating groups of three legs. Eleven smaller animals have separate controls and converge in four waves. Each juvenile moves as a unit. The 30-frame Attack draws the group in before the adult lunges and the juveniles follow. The other clips are Idle, Move, Hit, Victory and Yield. These actions ship in the gallery download.
+
+## Check exported actions
+
+Run this on the studio submission directory for each animated creature, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. Victory and Yield intentionally hold their last pose.
+
+```sh
+for actor in cairn_rack bread_mite_swarm; do
+  blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
+    "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
+done
+```
+
+## Compare the catalog
+
+After building the gallery, run `python3 tools/gallery/march-sculpt/catalog-sheets.py /tmp/catalog-review` with Pillow installed. Each row has the design painting, front, side, rear and combat angle. Use a fresh output folder per run. Add `--blockouts` to isolate public March GLBs whose bytes still match the original studies. That filter misses poor sculpts outside March and any model that changed without a visual improvement. Use the full sheets for the broader review and verify suspect silhouettes in Blender.
+
+On the December 12 pass the first repairs outside the original handoff priorities include Mira Croft, Fenn Kiver and Bread Mite Swarm. Next compare Shutter Gnawer’s missing slats, Una Dorr’s apron and crescent paddle, Halric Penn’s hunched back and trunk, Rooftile Lurker’s ceramic layers and Chimney Kite’s plumage. Check the custom Afterward stages before starting from any mutant blockout.
+
+Outside March, inspect Orderless Pikeman, Deacon Halix, Canoness Vael, Cathedral Stag and Mother Nacre in profile. Their sampled skinned mesh depths in the Blender rest pose were 9.5%, 11.9%, 12.6%, 14.8% and 15.5% of height respectively. A narrow bounding box can reflect orientation, props or the painted design. Compare the anatomy under motion before changing these assets.

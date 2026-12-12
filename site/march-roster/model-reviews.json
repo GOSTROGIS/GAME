@@ -128,5 +128,18 @@
       "combat": "bd86a506249a3d0a36df708b3ef78457c91ac2a0cda4de52503ad75f6491de0d"
     },
     "sheetSha256": "7705d96bb63f626e1c0363f44958898e6463ce7647eab0c8bcb635d385e34333"
+  },
+  "bestiary/bread_mite_swarm": {
+    "sha256": "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372",
+    "portraitSha256": "56a7467d7b9c5d34637eb86e2711d3378d613c9a64dfc88a3aa54a1e53ca4f4a",
+    "silhouette": "Six articulated, spined legs support a flour-dusted adult with serrated twin horns and paired palps. Eleven juvenile mites gather in staggered groups and surge after the adult.",
+    "rear": "The shell rolls down to a fringe over a segmented belly. The reverse uses a remapped patch of the original shell painting. Juveniles pivot and travel separately but their legs are rigid at this scale.",
+    "views": {
+      "study": "c93d8715966890dab9d0b9fd3c00d52dc9ee26ba2beeb2f45597c8b9b7906e2d",
+      "side": "499ae512c56297c413de28ab17c6b7b84b4d1a51b69e514694b765ef9c53d703",
+      "rear": "54e94c37c68b409baa1cdea1a41c0cc94a4e1d0511bf8e67b59b37b397a1a8eb",
+      "combat": "e0bba18fd1963f05658aa74fb33a5f060cf546be757131e4b7b9f1828f1b93b7"
+    },
+    "sheetSha256": "459a2331cce6b15e5bf94a4ca9531b16994aa671353a31d8473bba8c7d813e7c"
   }
 }

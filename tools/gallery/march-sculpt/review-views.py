@@ -52,9 +52,15 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
     }.get(path.name, 1.73)
     p = Vector((0, -0.04, height / 2))
     c.data.ortho_scale = max(height * 1.11, 0.92)
+    if path.name == "bread_mite_swarm":
+        a += 0.86
+        c.data.ortho_scale = 2.57
+        p = Vector((0, 0, 0.31))
     c.location = (
         p + Vector((math.sin(a), -math.cos(a), 0.12 if name == "combat" else 0.025)) * 3
     )
+    if path.name == "bread_mite_swarm":
+        c.location.z += 2.17 if name == "combat" else 0.98
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)
