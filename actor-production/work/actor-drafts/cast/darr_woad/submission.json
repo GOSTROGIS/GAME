@@ -1,0 +1,14 @@
+{
+  "actor": "darr_woad",
+  "group": "mutants",
+  "modelSha256": "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a",
+  "portraitSha256": "14f5c87ad76f9edd840a8719dcb968aed6f5c08a9cc1e569b2eb169d0ef1428e",
+  "views": {
+    "front": "595d7688cab1f459f70998d5615539aaf79a39a82187e9e4d2c0e63624953080",
+    "side": "bedcd64eb36657905f2a24d1a5cfe361cf86679cc0e76afe0bcc306d98ffbf7d",
+    "rear": "bc65f39e8581fc2f9a819482f607d16ee86b41526f97c6658f5e54e731b3926e",
+    "combat": "3aaa089bdbe1bb9501aed30277e7dc2c98a7b842c87a9e327017ace0c2c9d2ad"
+  },
+  "reviewSha256": "9ad5a80e4672417d454201f88806440b6aa2cdc9aaae39ac4005fcac9a201a75",
+  "webglSha256": "dff594df1a08278096227fe3335f131b74c6c8aacffd17ff4608592eb552ef40"
+}

@@ -32479,8 +32479,8 @@
       "sha256": "8b976613df6e753da1b04fc2a9d01e30fd9a5f7ef80f0f696851f16a188c7040"
     },
     "work/actor-drafts/cast/darr_woad/darr-woad.glb": {
-      "bytes": 982508,
-      "sha256": "a5501e9058128cd30e9ac96d07246e2c83167415b95f4146d72aa677203ac3bf"
+      "bytes": 12613384,
+      "sha256": "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a"
     },
     "work/actor-drafts/cast/darr_woad/individual-design-views/concept.webp": {
       "bytes": 135044,
@@ -32495,16 +32495,16 @@
       "sha256": "85f701ac95cd87dbe41fe98df508daafe81ed4949edd5088023deac60c17b65a"
     },
     "work/actor-drafts/cast/darr_woad/individual-design-views/side.webp": {
-      "bytes": 6700,
-      "sha256": "62cc2a26aba884ef2526e20202077e626b111146a542be770e2f5964fc0d5603"
+      "bytes": 54980,
+      "sha256": "bedcd64eb36657905f2a24d1a5cfe361cf86679cc0e76afe0bcc306d98ffbf7d"
     },
     "work/actor-drafts/cast/darr_woad/individual-design-views/rear.webp": {
-      "bytes": 9256,
-      "sha256": "5db5c4396005a496aa479fb1ef75c9ddee492838b523384b019f77ebe1eed72b"
+      "bytes": 65840,
+      "sha256": "bc65f39e8581fc2f9a819482f607d16ee86b41526f97c6658f5e54e731b3926e"
     },
     "work/actor-drafts/cast/darr_woad/individual-design-views/combat.webp": {
-      "bytes": 9618,
-      "sha256": "2f70042e1b504e6809a0957d8fe9d8a45b4961af5c1b4d19ce02c1a563c8dddb"
+      "bytes": 47908,
+      "sha256": "3aaa089bdbe1bb9501aed30277e7dc2c98a7b842c87a9e327017ace0c2c9d2ad"
     },
     "work/actor-drafts/cast/uma_sallow/uma-sallow.glb": {
       "bytes": 831716,
@@ -32951,8 +32951,8 @@
       "sha256": "5eff0807e2ccf121a7673b099cdb07ac21d6580ddb583820506086f4ec0a83b3"
     },
     "work/actor-drafts/cast/darr_woad/webgl-pose-review.json": {
-      "bytes": 322,
-      "sha256": "eb2349ce69c10da818caf5904b3cbef3590e7ba6fa2a37eeac04343c885598f6"
+      "bytes": 311,
+      "sha256": "924e3f9d620ebc5a22f956f6cbfc2eccbcdbbae664a3851be037f58eb590d549"
     },
     "work/actor-drafts/cast/uma_sallow/webgl-pose-review.json": {
       "bytes": 320,
@@ -35653,6 +35653,18 @@
     "work/actor-drafts/cast/mila_thrum/individual-design-views/front.webp": {
       "bytes": 65664,
       "sha256": "8693310ede9ebe9fb03eaf49f4ccfa7451303cca942205b2b9d23d52d44c3fb7"
+    },
+    "work/actor-drafts/cast/darr_woad/visual-release.json": {
+      "bytes": 436,
+      "sha256": "a0c4dfee9e909403db47a863db7061b3a12c938b01ab50f716eecb896a2302d0"
+    },
+    "work/actor-drafts/cast/darr_woad/submission.json": {
+      "bytes": 733,
+      "sha256": "7a570c4ba5ce2d851d5cc0184910ded58d7fb41c94460dc81bf4ac7de5918e8d"
+    },
+    "work/actor-drafts/cast/darr_woad/individual-design-views/front.webp": {
+      "bytes": 66986,
+      "sha256": "595d7688cab1f459f70998d5615539aaf79a39a82187e9e4d2c0e63624953080"
     }
   }
 }
