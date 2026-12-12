@@ -1,0 +1,14 @@
+{
+  "actor": "rutted_ripper",
+  "group": "enemies",
+  "modelSha256": "cb3144e7cd724f28ab18a1420eaf376c73e365e8d09bbdd9dd6cc113380f8d0e",
+  "portraitSha256": "7bc489e3f3ed503149d85cbede2c615da11f153be1671678cb548d4aa29d0c79",
+  "views": {
+    "front": "64ca71d8f360c549afa6eae8b6d399b97854812fd2bb6ee5ed7c6f85111854c5",
+    "side": "706fc4438a631c1196782d9384557aba227d363fe9cece75e00a6632a7146192",
+    "rear": "fca4149a43dc80fe4288772dd5792e9843440aca264999f72345f7239f89c907",
+    "combat": "dd3d74231d5c969bb91f092bea0fb72e0d0b2f7937155a4335fac43666fdc369"
+  },
+  "reviewSha256": "744d6fdbe66b139c6747487838b228d79ea0b9bbcda43650cb42f5b43e7f446e",
+  "webglSha256": "9b0e33486a05a7efd7b56fe1e456f83b82302032d3de42795a408ce014bbe3c4"
+}
