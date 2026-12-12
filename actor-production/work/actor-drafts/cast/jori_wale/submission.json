@@ -1,0 +1,14 @@
+{
+  "actor": "jori_wale",
+  "group": "people",
+  "modelSha256": "fdc4df252a0686d24a9c371a8041b9427cf876628f698455aac1965104ce8a7a",
+  "portraitSha256": "ae11dcaafc3d9c1626f08565ab283e972001fad10c0992e1ccac1c813948f153",
+  "views": {
+    "front": "d8e498a4fb4137716dc0da9acdfa71f4ed028adeb2277d0c0f1b33e41fa2764f",
+    "side": "27b503c3d51e4d38eab315f36d3156c1d1dbc8b15e091fbc1ace54099cc52053",
+    "rear": "c42c0e76b942eddbb8e3ca137edcabe53e882bc1b12bc08332c3090631a50c99",
+    "combat": "72a04ab2a9ad930758c33a998cd372a326064b896ced36411a9c4c0e2b856dd8"
+  },
+  "reviewSha256": "1f569b1bcef329f0af4e65d5be8f7d1df231ca2a6c2ba3415b40a3b36396cbc5",
+  "webglSha256": "487570e37d2bc29988c3351b59c1b0d6f376952894fe1b29db002edcd280dbe9"
+}

@@ -37501,6 +37501,42 @@
     "work/actor-drafts/cast/iona_ness/individual-design-views/combat.webp": {
       "bytes": 56534,
       "sha256": "3f19d9aa69a9f686f744eeec1297628b67d72d8d5f50c7ab34ce3e7cbe2962bf"
+    },
+    "work/actor-drafts/cast/jori_wale/jori-wale.glb": {
+      "bytes": 5265968,
+      "sha256": "fdc4df252a0686d24a9c371a8041b9427cf876628f698455aac1965104ce8a7a"
+    },
+    "work/actor-drafts/cast/jori_wale/individual-design-views/concept.webp": {
+      "bytes": 151160,
+      "sha256": "ae11dcaafc3d9c1626f08565ab283e972001fad10c0992e1ccac1c813948f153"
+    },
+    "work/actor-drafts/cast/jori_wale/visual-release.json": {
+      "bytes": 390,
+      "sha256": "d0338f3c98d8c918e3b1ee4a7f34d33ee6234f958a6a7b0112a6f9bb4f0c0e6f"
+    },
+    "work/actor-drafts/cast/jori_wale/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "789724734d4701844712cb50e984facd8c6eb626ac4ec214c7edaf8b4108b71b"
+    },
+    "work/actor-drafts/cast/jori_wale/submission.json": {
+      "bytes": 732,
+      "sha256": "d783d38890d326528d47061231694ab70a55b2b366b52b6600aa71ca9d0d225a"
+    },
+    "work/actor-drafts/cast/jori_wale/individual-design-views/front.webp": {
+      "bytes": 58506,
+      "sha256": "d8e498a4fb4137716dc0da9acdfa71f4ed028adeb2277d0c0f1b33e41fa2764f"
+    },
+    "work/actor-drafts/cast/jori_wale/individual-design-views/side.webp": {
+      "bytes": 43076,
+      "sha256": "27b503c3d51e4d38eab315f36d3156c1d1dbc8b15e091fbc1ace54099cc52053"
+    },
+    "work/actor-drafts/cast/jori_wale/individual-design-views/rear.webp": {
+      "bytes": 56772,
+      "sha256": "c42c0e76b942eddbb8e3ca137edcabe53e882bc1b12bc08332c3090631a50c99"
+    },
+    "work/actor-drafts/cast/jori_wale/individual-design-views/combat.webp": {
+      "bytes": 48678,
+      "sha256": "72a04ab2a9ad930758c33a998cd372a326064b896ced36411a9c4c0e2b856dd8"
     }
   }
 }
