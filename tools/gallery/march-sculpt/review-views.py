@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "juna_hem": 1.88,
+        "fira_clove": 1.86,
+        "otto_lint": 1.86,
         "elior_thimble": 1.851,
         "damar_root": 1.82,
         "pia_loam": 1.843,
@@ -902,6 +905,26 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector((-0.102, -0.099, 0.393))
         c.data.ortho_scale = 4.113
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.558)) * 3
+    if path.name == "threadbare_mouser":
+        p = Vector((0, 0.018, 0.594))
+        c.data.ortho_scale = 2.64
+        a = {"front": 0.693, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.158)) * 3
+    if path.name == "mildew_lantern":
+        p = Vector((0, 0, 1.31))
+        c.data.ortho_scale = 2.82
+        a, z = {
+            "front": (0.777, 0.183),
+            "side": (1.57, 0.168),
+            "rear": (3.31, 0.135),
+            "combat": (-0.588, 0.131),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "sump_jaw":
+        a = {"front": 0.237, "side": 2.443, "rear": 4.286, "combat": 1.654}[name]
+        p = Vector((0.082, -0.075, 0.61))
+        c.data.ortho_scale = 4.927
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.268)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

@@ -1,5 +1,5 @@
 {
-  "revision": "92b6c3f3aae98ed691da6519db1a3ea22b773295",
+  "revision": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -6445,6 +6445,72 @@
       "studio": {
         "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
         "timestamp": 1797112202
+      }
+    },
+    "cast/juna_hem": {
+      "model": "work/actor-drafts/cast/juna_hem/juna-hem.glb",
+      "bytes": 8590900,
+      "sha256": "ad1684b84bd656cd1eeaa9c50b40c20f85b20eb344d2a15854b727411dc46df2",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
+        "timestamp": 1797113292
+      }
+    },
+    "cast/fira_clove": {
+      "model": "work/actor-drafts/cast/fira_clove/fira-clove.glb",
+      "bytes": 9400264,
+      "sha256": "9af28f785c4b4f71f7f470cd28d3a82683e969ea1599cf6b09b8627930d56356",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
+        "timestamp": 1797113292
+      }
+    },
+    "cast/otto_lint": {
+      "model": "work/actor-drafts/cast/otto_lint/otto-lint.glb",
+      "bytes": 19177436,
+      "sha256": "93df0cb4e521bd4ddf1a8f859dcf7a682487607164fb9173904400522a1576cc",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
+        "timestamp": 1797113292
+      }
+    },
+    "bestiary/sump_jaw": {
+      "model": "work/actor-drafts/bestiary/sump_jaw/sump-jaw.glb",
+      "bytes": 5302996,
+      "sha256": "c1e53eace0aa9705afa3a75172586cff849fc4e99d6328c87dac78ce252f8999",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
+        "timestamp": 1797113292
+      }
+    },
+    "bestiary/mildew_lantern": {
+      "model": "work/actor-drafts/bestiary/mildew_lantern/mildew-lantern.glb",
+      "bytes": 8298168,
+      "sha256": "38900456fd480245c049bc35655db8b43a31d1a04ad2bab604e82c8bf9253b63",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
+        "timestamp": 1797113292
+      }
+    },
+    "bestiary/threadbare_mouser": {
+      "model": "work/actor-drafts/bestiary/threadbare_mouser/threadbare-mouser.glb",
+      "bytes": 7738216,
+      "sha256": "a68d0a83aaf5bb3e9737d75585a7a130e6f710e6654db79c473e2280afe967ef",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
+        "timestamp": 1797113292
       }
     }
   }

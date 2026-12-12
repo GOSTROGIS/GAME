@@ -132,6 +132,14 @@ Compare the eight [player strikes](yard-fog-players.jpg) and [opponent strikes](
 
 Compare the [player strikes](yard-grate-players.jpg) and [opponent strikes](yard-grate.jpg).
 
+### Flood marks
+
+[Play as Juna Hem against Fira Clove](https://gostrogis.github.io/GAME/fight/?player=juna_hem&opponent=fira_clove). The chalk line gives away the direction of the flood. Watch the cat beside the basket for the return.
+
+[Play as Mildew Lantern against Sump Jaw](https://gostrogis.github.io/GAME/fight/?player=mildew_lantern&opponent=sump_jaw). Both attacks land on frame 44. Look for two green pulses in the air or the heavy jaw resting on the stone.
+
+Compare the [player strikes](yard-flood-players.jpg) and [opponent strikes](yard-flood.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

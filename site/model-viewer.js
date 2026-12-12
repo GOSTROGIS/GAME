@@ -134,6 +134,9 @@ function addPlayback(stage, model, clips, draw, fit) {
   const select=document.createElement('select');
   select.setAttribute('aria-label','Animation');
   for(const [i,clip] of clips.entries())select.add(new Option(clip.name||'Clip '+(i+1),String(i)));
+  // Frame the resting silhouette even when the exporter sorts Attack first.
+  const idle=clips.findIndex(clip=>clip.name==="Idle");
+  if(idle>=0)select.selectedIndex=idle;
   const button=document.createElement('button');
   button.type='button';
   const timeline=document.createElement('input');

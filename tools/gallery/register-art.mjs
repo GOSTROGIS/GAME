@@ -8,6 +8,14 @@ export const registerArt = new Map([
     house: 'ninth_hour',
     alt: 'A furnace grub beside an empty chair. Heat shows between the white tiles on its belly.',
   }],
+  ['mother_ossua', {
+    house: 'ninth_hour',
+    alt: 'A horned abbess holds a white towel above a stone font. Wet braids hang through an iron halo beneath it.',
+  }],
+  ['sump_ox', {
+    house: 'ninth_hour',
+    alt: 'Black water runs from a brass drain in the chest of a blind ox. A torn white sleeve floats in a green glass horn.',
+  }],
   ['maud_trefoil', {
     house: 'pelt_court',
     alt: 'A silver badger in an oxblood gown carries sealed petitions and a brass pan dripping red wax.',

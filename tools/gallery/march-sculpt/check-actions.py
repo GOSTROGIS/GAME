@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "mildew_lantern": (112, 48, 92, 22, 84, 62),
+    "juna_hem": (106, 38, 68, 19, 80, 60),
+    "fira_clove": (137, 48, 80, 21, 105, 72),
+    "otto_lint": (112, 42, 66, 20, 82, 62),
+    "sump_jaw": (94, 32, 70, 19, 72, 54),
+    "threadbare_mouser": (104, 34, 72, 19, 80, 60),
     "elior_thimble": (104, 36, 52, 17, 74, 55),
     "damar_root": (98, 40, 64, 20, 78, 58),
     "pia_loam": (124, 46, 74, 22, 96, 68),
@@ -227,6 +233,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "juna_hem",
+    "fira_clove",
+    "otto_lint",
+    "sump_jaw",
+    "threadbare_mouser",
     "elior_thimble",
     "damar_root",
     "pia_loam",
@@ -437,6 +448,9 @@ else:
 
 
 grips = {
+    "fira_clove": [("Hand.1", "Implement")],
+    "juna_hem": [("Hand.-1", "Chalk"), ("Hand.1", "Level")],
+    "otto_lint": [("Hand.-1", "Implement"), ("Hand.1", "Corks")],
     "elior_thimble": [("Hand.1", "Implement")],
     "damar_root": [("Hand.-1", "Fork"), ("Hand.1", "Fork")],
     "pia_loam": [("Hand.-1", "Implement"), ("Hand.1", "Support")],
@@ -648,6 +662,7 @@ def sample(frame):
         assert low >= -0.001, (name, frame, low)
         if actor in (
             "foghorn_wailer",
+            "mildew_lantern",
             "bell_dust_bat",
             "razorwing_moth",
             "bog_lantern_fly",
@@ -727,6 +742,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "grate_shadow" and name == "Attack" and 28 <= frame <= 40:
             assert 0.005 < low < 0.007, (name, frame, low)
+        elif actor == "threadbare_mouser" and name == "Attack" and 31 <= frame <= 45:
+            assert low > 0.01, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -3060,3 +3077,90 @@ for name, count in timings.items():
             vapor = np.array([f["Steam.0"] for f in frames]).reshape(-1, 4, 4)
             assert vapor[:, 1, 3].argmin() == 39
             assert abs(vapor[39, 0, 3]) < 0.061 and vapor[39, 1, 3] < -1.47
+
+    if actor == "juna_hem" and name == "Attack":
+        hit = np.array(frames[39]["Flood.0"]).reshape(4, 4)
+        assert np.max(abs(hit[:3, 3] - [0, -1.67, 1.12])) < 0.002
+        assert "Pail" in moving and all(f"Flood.{i}" in moving for i in range(3))
+        front = np.array([frames[39][f"Flood.{i}"] for i in range(3)]).reshape(3, 4, 4)
+        assert np.all(np.linalg.norm(front[:, :3, 0], axis=1) > 1)
+        assert np.max(np.abs(np.diff(front[:, 2, 3]) + 0.238)) < 0.002
+
+    if actor == "sump_jaw" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        b = 0.872664626
+        snout = track("Head")
+        tip = (
+            snout
+            @ np.linalg.inv(snout[0])
+            @ np.array([np.sin(b) * 2.093, -np.cos(b) * 2.093, 0.59, 1])
+        )
+        x = tip[:, 0] * np.cos(b) + tip[:, 1] * np.sin(b)
+        d = tip[:, 0] * np.sin(b) - tip[:, 1] * np.cos(b)
+        print("Snout", x[33], x[52], d.argmax(), d[44], x[44], tip[44, 2], tip[19, 2])
+        foot = track("Leg.-1.0.Foot")
+        assert np.abs(foot - foot[0]).max() < 1e-4
+        assert d.argmax() == 44 and abs(x[44]) < 0.02 and d[44] > 2.39
+        assert x[33] > 1.2 and x[52] < -1.1
+        mesh = bodies[0][0]
+        g = mesh.vertex_groups["Jaw"].index
+        row = np.array(
+            [
+                [*v.co, 1]
+                for v in mesh.data.vertices
+                if any(w.group == g for w in v.groups)
+            ]
+        )
+        j = track("Jaw")
+        low = ((j[18:25] @ np.linalg.inv(j[0]))[:, 2, :] @ row.T).min(axis=1)
+        print("Floor pin", low)
+        assert np.max(np.abs(low - 0.002)) < 0.0001
+
+    if actor == "mildew_lantern":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(20):
+            chain = np.array(
+                [posed(f"Hypha.{i}.{z}")[:, :3, 3] for z in range(7 if i < 5 else 5)]
+            )
+            assert np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2)) < 1e-4
+        if name == "Attack":
+            glow = np.linalg.norm(posed("Phosphor")[:, :3, 0], axis=1)
+            assert np.array_equal(
+                np.nonzero(
+                    (glow[1:-1] > 1.4)
+                    & (glow[1:-1] > glow[:-2])
+                    & (glow[1:-1] > glow[2:])
+                )[0]
+                + 1,
+                [11, 28],
+            )
+            tip = posed("Hypha.0.6")
+            end = tip[:, :3, 3] + (1.628 / 7) * tip[:, :3, 1]
+            assert end[:, 1].argmin() == 44 and end[44, 1] < -2.15
+            assert end[35, 2] > end[11, 2] + 0.61 and end[35, 2] > end[44, 2] + 0.61
+
+    if actor == "threadbare_mouser" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        gaze = track("Brow.1")
+        tail = track("Brush.7")
+        assert gaze[22, 2, 3] < gaze[0, 2, 3] - 0.23
+        assert np.ptp(tail[18:31, 0, 3]) > 0.15
+        assert track("Fore.1.Foot")[39, 1, 3] < -1.89
+        assert track("Head")[39, 2, 3] > 1.09
+    if actor == "fira_clove":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        paws = np.array([f["Paw.Front.1"] for f in frames]).reshape(-1, 4, 4)
+        if name == "Attack":
+            assert paws[:, 1, 3].argmin() == 41
+            assert abs(paws[41, 0, 3]) < 0.063 and paws[41, 1, 3] < -1.46
+            assert 0.64 < paws[41, 2, 3] < 0.78

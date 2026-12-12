@@ -59,6 +59,7 @@ try{
   await page.locator('[data-key="bestiary/cairn_rack"] [data-open-model]').click();
   const clips=dialog.getByRole('combobox',{name:'Animation'});
   await clips.waitFor({timeout:90000});
+  assert.equal(await clips.locator("option:checked").textContent(),"Idle");
   assert.deepEqual((await clips.locator('option').allTextContents()).sort(),['Attack','Hit','Idle','Move','Victory','Yield']);
   await clips.selectOption({label:'Attack'});
   const slider=dialog.getByRole('slider',{name:'Animation time'});

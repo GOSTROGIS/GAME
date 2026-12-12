@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  juna_hem: [39, 2.53, 0, 2.16, 'The chalk marks line up. Sidestep the surge.', .62],
+  fira_clove: [41, 2.21, 0, 2.15, 'Fira tips the basket. Sidestep the lunging calico.', .8],
+  otto_lint: [34, 1.72, 0, 2.16, 'Otto lifts the cup to listen. Sidestep the push.', .65],
+  sump_jaw: [44, 3.41, 50, 1.36, 'One jaw pins the floor. Keep clear of the free side.', 1.18],
+  mildew_lantern: [44, 2.58, 0, 2.06, 'Two green pulses. Move when the feelers draw in.', .77],
+  threadbare_mouser: [39, 2.62, 0, 1.24, 'The button eyes disappear. Dodge when the tail twitches.', .56],
   damar_root: [37, 2.41, 0, 2.21, 'Damar lifts the ceramic fork. Sidestep the flying tiles.', .61],
   pia_loam: [39, 2.27, 0, 2.18, 'The skillet lid rises. Back away from the steam.', .78],
   elior_thimble: [27, 1.65, 0, 2.13, 'Elior checks the lens. Sidestep the loose grate pin.', .76],

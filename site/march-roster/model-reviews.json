@@ -2416,5 +2416,83 @@
       "combat": "662fdd38073d1a8dbb709cdb2be9af251efb524b3d6461f1fbea01fc6ab1a104"
     },
     "sheetSha256": "b46d2f69613c480f5f287ec2668afd4e749b16c742cb9f5e428144f1eff59b6d"
+  },
+  "cast/juna_hem": {
+    "sha256": "ad1684b84bd656cd1eeaa9c50b40c20f85b20eb344d2a15854b727411dc46df2",
+    "portraitSha256": "3ed9b94efbe9b31899bf836027b5fc028f28f1a2418a2b9088defcc7c519aaed",
+    "silhouette": "Three flood marks line up along the chalk. The first wave breaks on 39.",
+    "rear": "The pail swings under the level as the chalk hand comes down.",
+    "views": {
+      "study": "385e4d952ee821cecb9c87a569ecb7d9bc6b28e611113aa6c12526a8a3a11993",
+      "side": "a31ca1a9b8c898a967cf0051c1a30229db48dfdcd0e751fce6aa5263ff71b7e0",
+      "rear": "68bf32b07631775828b7a9f7ab4e95a1d7f6585836f0469844167d8cf7ea11b3",
+      "combat": "bf104d43c7e47d5113724d4ef900583420dfd878182da548b4aa5c713d68ba6a"
+    },
+    "sheetSha256": "058533ffbaa589ea04544a1a0c3db82c8c61fe1eb4b0bfa9909c471b2817ff54"
+  },
+  "cast/fira_clove": {
+    "sha256": "9af28f785c4b4f71f7f470cd28d3a82683e969ea1599cf6b09b8627930d56356",
+    "portraitSha256": "6594c9c55b803e295bab00a18e02c10d7c0021a34c5993c3d3a9fbaede62b5cd",
+    "silhouette": "The calico springs from beside the wicker basket. Its paw reaches the center on 41.",
+    "rear": "The scarf settles as the cat returns to her side.",
+    "views": {
+      "study": "3d8bef1befe053fc51c2b01d482344e7f60519eb0ce4a07bcb649aadad7438bb",
+      "side": "4f2e0f18620d16266d441db4940c8052955c92b10da9a38ae3102318b7a409ca",
+      "rear": "e3446f4599ff297c747995e1b420fe648214d5bbcc61ac343bb9f6954bcb105b",
+      "combat": "5eb81cd92ae6862d260ccd3c9a6c9e83cc2a8612850e9edb94daed0da6a876f1"
+    },
+    "sheetSha256": "1de933e6cbf43f70e33da112be5e7d40406245755f4bfb1fadfc53e0ee45aa69"
+  },
+  "cast/otto_lint": {
+    "sha256": "93df0cb4e521bd4ddf1a8f859dcf7a682487607164fb9173904400522a1576cc",
+    "portraitSha256": "100435b2adab2a4dca602333c10e43060f307d5c0948ec747977eb88b1ff9a25",
+    "silhouette": "He raises the cup to listen before pressing it forward on 34.",
+    "rear": "The corks travel with his other hand as he draws back.",
+    "views": {
+      "study": "5ad2e35e82fc66324dfcf578262524cf77fb4fd045327850e6fac3fc190838dc",
+      "side": "ae878e5bb7bae422b1c28a39fc0727259244bf5efffe129607d2cc6ac793334b",
+      "rear": "7a54ebe9722d9bbe33ed9f9649e563e38a6a6c1fabd5da00ac0b7a6b872afce9",
+      "combat": "7d25ac8d136fa48f1f994201dff7ac4f79cecd9075a84d1305e323625141bb64"
+    },
+    "sheetSha256": "706d342f4006dbbd6930239b47271cec3619b13abfcad25f5417023f95848471"
+  },
+  "bestiary/sump_jaw": {
+    "sha256": "c1e53eace0aa9705afa3a75172586cff849fc4e99d6328c87dac78ce252f8999",
+    "portraitSha256": "e7e92f4f5af5e141ea506030b5e7bf3a5df26928e7f7d0bd513e909011599576",
+    "silhouette": "The jaw rests flat for seven frames and whips upward on 44.",
+    "rear": "The weight returns to the rear legs as the mouth closes.",
+    "views": {
+      "study": "8ae3ba351a6017d14f142f3291ba70d2cb3fb34e927636b8bf187a2021a52099",
+      "side": "329f7ebed1157267f37778c92849cb1feb875394a371859ef6218d0e443ec5c8",
+      "rear": "589477c3e9f216710ccce240bfef1bef5d18c5d44070041afaea4fa70b3f5995",
+      "combat": "fb33db9a0bd9c2bbcd0d2bef4f09089165671ae5a8e640f1e9e73e321b2fa0af"
+    },
+    "sheetSha256": "1b0a21e75274a72045846f6e08b3cc7d9bd05263798629a73af11f07e0e240e4"
+  },
+  "bestiary/mildew_lantern": {
+    "sha256": "38900456fd480245c049bc35655db8b43a31d1a04ad2bab604e82c8bf9253b63",
+    "portraitSha256": "4ca64dac2e148a66d09daf21303dbc047d439dea351b514a870a6b997c38a4ec",
+    "silhouette": "Two green pulses precede the feeler strike on 44.",
+    "rear": "The lantern rocks as the feeler curls home.",
+    "views": {
+      "study": "50ac6c72fd293a97482161d5b8650b7a60c49202c65b814042767aa656af3888",
+      "side": "4dde771192b4171b0e953a360029eed72d6185c6c5a97869c12209690c38a077",
+      "rear": "1f08a2a0fce461de15b20e1b775c75de1048f37fa1497324b42a21d8b99b7fb0",
+      "combat": "5d6f68c2aa9f9aec7c28329f9dcfe0d377b6d95f9445105f5712478a02475cf6"
+    },
+    "sheetSha256": "db8775f332a74c2d8d05886e4b337cc9ee8c32009b830456a77f5d195a34e0d3"
+  },
+  "bestiary/threadbare_mouser": {
+    "sha256": "a68d0a83aaf5bb3e9737d75585a7a130e6f710e6654db79c473e2280afe967ef",
+    "portraitSha256": "cef06ef3ba770ca07efa75b76757f617fd499defc59c658453c6626442490372",
+    "silhouette": "The head dips below the shoulder line. Both forefeet reach out on 39.",
+    "rear": "The tail coils to one side before the pounce and unrolls on landing.",
+    "views": {
+      "study": "226ee3927043835bf6593c74eeaf75b6f0cb027a257a8f3d3e6880e9ab329517",
+      "side": "d0670f8945530d35b4ed59f84c9e9a8fed93180f7060a02784462a341bc53ea1",
+      "rear": "ecdd21f9d9e97b6c0d914e9d600149fdc64783fca0edd340707c5b830a7d0938",
+      "combat": "b42fdbbb15b6dfcca8c45bf3dc6e9829bdde150ef528b79290170533406ba7bc"
+    },
+    "sheetSha256": "53ade1c52632504806afd5bea429c7b7b2feade7216766da94249a89a19937ae"
   }
 }

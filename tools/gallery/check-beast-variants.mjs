@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        sump_jaw:['Wet tooth','Amber','Hinge','Mouth'],
+        mildew_lantern:['Lantern roe','Luciferin','Sporelight','Luminous beads','Luminous threads'],
+        threadbare_mouser:['Button brass','Black stitch','Frayed madder'],
         grate_shadow:['Lamp iris','Nose leather','Fugitive shadow','Cornea','Reflection'],
         copper_pipe_crawler:['Rolled edge','Malachite','Chrysocolla','Worn brass'],
         mortar_slug:['Wet seam','Mucus','Kiln brick','Old lime'],

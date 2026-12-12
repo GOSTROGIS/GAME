@@ -516,6 +516,17 @@
       "Yield": 54
     }
   },
+  "38900456fd480245c049bc35655db8b43a31d1a04ad2bab604e82c8bf9253b63": {
+    "key": "bestiary/mildew_lantern",
+    "frames": {
+      "Idle": 112,
+      "Move": 48,
+      "Attack": 92,
+      "Hit": 22,
+      "Victory": 84,
+      "Yield": 62
+    }
+  },
   "0844b217eed3e67160961cd91ffab1a4c967ddd0ee6408833affae3b5a08d0e9": {
     "key": "bestiary/mire_bucket_crab",
     "frames": {
@@ -868,6 +879,17 @@
       "Yield": 72
     }
   },
+  "c1e53eace0aa9705afa3a75172586cff849fc4e99d6328c87dac78ce252f8999": {
+    "key": "bestiary/sump_jaw",
+    "frames": {
+      "Idle": 94,
+      "Move": 32,
+      "Attack": 70,
+      "Hit": 19,
+      "Victory": 72,
+      "Yield": 54
+    }
+  },
   "301d9a704c42956235724184e17521075c81ac98b2986e6ed522b3d36478ec35": {
     "key": "bestiary/sunsplit_glider",
     "frames": {
@@ -921,6 +943,17 @@
       "Hit": 22,
       "Victory": 84,
       "Yield": 62
+    }
+  },
+  "a68d0a83aaf5bb3e9737d75585a7a130e6f710e6654db79c473e2280afe967ef": {
+    "key": "bestiary/threadbare_mouser",
+    "frames": {
+      "Idle": 104,
+      "Move": 34,
+      "Attack": 72,
+      "Hit": 19,
+      "Victory": 80,
+      "Yield": 60
     }
   },
   "ea6e81c41847fb4cad76926bc48f9bd5c44731f428cb7a71f949e5e66666aa5f": {
@@ -1363,6 +1396,17 @@
       "Yield": 38
     }
   },
+  "9af28f785c4b4f71f7f470cd28d3a82683e969ea1599cf6b09b8627930d56356": {
+    "key": "cast/fira_clove",
+    "frames": {
+      "Idle": 137,
+      "Move": 48,
+      "Attack": 80,
+      "Hit": 21,
+      "Victory": 105,
+      "Yield": 72
+    }
+  },
   "a2f3556ed1b3b7f04619822c44c510f66c0c4a2a6f93f4c593619837be49dd80": {
     "key": "cast/gerrit_pool",
     "frames": {
@@ -1559,6 +1603,17 @@
       "Hit": 14,
       "Victory": 50,
       "Yield": 34
+    }
+  },
+  "ad1684b84bd656cd1eeaa9c50b40c20f85b20eb344d2a15854b727411dc46df2": {
+    "key": "cast/juna_hem",
+    "frames": {
+      "Idle": 106,
+      "Move": 38,
+      "Attack": 68,
+      "Hit": 19,
+      "Victory": 80,
+      "Yield": 60
     }
   },
   "09d522aa11ff3909ef3d74701653f60b7dba42e6104b7f928a0b589a5a29ce3a": {
@@ -1812,6 +1867,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 48
+    }
+  },
+  "93df0cb4e521bd4ddf1a8f859dcf7a682487607164fb9173904400522a1576cc": {
+    "key": "cast/otto_lint",
+    "frames": {
+      "Idle": 112,
+      "Move": 42,
+      "Attack": 66,
+      "Hit": 20,
+      "Victory": 82,
+      "Yield": 62
     }
   },
   "338395eb314a2fa620166bb0bf4b212cd6de85212c448255220f9fc8c0c233ed": {

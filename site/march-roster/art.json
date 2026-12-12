@@ -1114,5 +1114,41 @@
     "panel": 3,
     "sha256": "e693894ff4b633010fb1d63e2420b8d3d500ec060348b340c74d1b426f1ed124",
     "sourceSha256": "406855bf11961be900b56424da2ba2747e6b358e0570a39630061673f4dde4a7"
+  },
+  "juna_hem": {
+    "folio": 42,
+    "panel": 2,
+    "sha256": "3ed9b94efbe9b31899bf836027b5fc028f28f1a2418a2b9088defcc7c519aaed",
+    "sourceSha256": "406855bf11961be900b56424da2ba2747e6b358e0570a39630061673f4dde4a7"
+  },
+  "fira_clove": {
+    "folio": 43,
+    "panel": 1,
+    "sha256": "6594c9c55b803e295bab00a18e02c10d7c0021a34c5993c3d3a9fbaede62b5cd",
+    "sourceSha256": "f48c0daf6269eef5d1f2e3d8b6edffca676bc7be57dc86fba86a42619a081d6b"
+  },
+  "otto_lint": {
+    "folio": 43,
+    "panel": 2,
+    "sha256": "100435b2adab2a4dca602333c10e43060f307d5c0948ec747977eb88b1ff9a25",
+    "sourceSha256": "f48c0daf6269eef5d1f2e3d8b6edffca676bc7be57dc86fba86a42619a081d6b"
+  },
+  "sump_jaw": {
+    "folio": 42,
+    "panel": 4,
+    "sha256": "e7e92f4f5af5e141ea506030b5e7bf3a5df26928e7f7d0bd513e909011599576",
+    "sourceSha256": "406855bf11961be900b56424da2ba2747e6b358e0570a39630061673f4dde4a7"
+  },
+  "mildew_lantern": {
+    "folio": 43,
+    "panel": 3,
+    "sha256": "4ca64dac2e148a66d09daf21303dbc047d439dea351b514a870a6b997c38a4ec",
+    "sourceSha256": "f48c0daf6269eef5d1f2e3d8b6edffca676bc7be57dc86fba86a42619a081d6b"
+  },
+  "threadbare_mouser": {
+    "folio": 43,
+    "panel": 4,
+    "sha256": "cef06ef3ba770ca07efa75b76757f617fd499defc59c658453c6626442490372",
+    "sourceSha256": "f48c0daf6269eef5d1f2e3d8b6edffca676bc7be57dc86fba86a42619a081d6b"
   }
 }
