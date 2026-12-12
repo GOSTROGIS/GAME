@@ -1,0 +1,14 @@
+{
+  "actor": "wayside_shoveller",
+  "group": "enemies",
+  "modelSha256": "179fdc4e56ca7d16213a63874a7425dcb73f6cb2c5805492b5c777d60641d878",
+  "portraitSha256": "6aaabf8230dee9db02dcdca3dbec8ba43d56741edfe282debd40c1701d34b9df",
+  "views": {
+    "front": "9944aeb1a0b93ef1a4b579ff4eb41821009fe4b8df4fb503a094827e48a56219",
+    "side": "9a29bb0489bc14c5d434a71f9a302f04cd9bf607b300fc3b405850afa11c8a18",
+    "rear": "383f7f582dd198d1bc38ea0d734f1a24f96f5f53781251ceb64389ab99cef010",
+    "combat": "82890a4de475a04d65ad27128b2a12185b3fbc9cc00226a54098ec27ac6091e2"
+  },
+  "reviewSha256": "4dcee2d637b7408e4ffc62bedfb316a6a3d8452dba3ed37079e14dbf26a03d57",
+  "webglSha256": "f6db010fc0674eebe40e7a819ef837329d929dde204de1cc4931be97000fe87d"
+}
