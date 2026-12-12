@@ -37177,6 +37177,42 @@
     "work/actor-drafts/bestiary/eelgrass_strangler/individual-design-views/combat.webp": {
       "bytes": 99392,
       "sha256": "18469c8ead44569055f5bca54fb589b255f4a453c3891856a224f55070696ecc"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/mudbell-toad.glb": {
+      "bytes": 8551696,
+      "sha256": "80966d938bad421f7c153efa2c8a98cbe4d378b291b505ea91b97918d32bfb55"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/individual-design-views/concept.webp": {
+      "bytes": 160136,
+      "sha256": "9bd59765cb36855d9f66d748e27bb12c1c965de8fe06546e6bbcf10219dfe401"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/visual-release.json": {
+      "bytes": 461,
+      "sha256": "92a18f04e8264c8ed6996eacfc6a609fc6fe6f4e15ede0459cceedd12521905e"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "787a2c41ef49856a23fabe83e0afdbe4eeff67486947e898e31ab431908020d6"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/submission.json": {
+      "bytes": 736,
+      "sha256": "c8c043b823329f68da2e0e229aff78d8c070a476ec7f10b771cfd246cc85ecf0"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/individual-design-views/front.webp": {
+      "bytes": 76290,
+      "sha256": "99a9b675b11d5ea569d06189c7be3ff22356dcf485e6f689367d1e298237d8d7"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/individual-design-views/side.webp": {
+      "bytes": 81208,
+      "sha256": "a7e198fade691139dc83efe806e280fd571ea474151e22881fb2a18cdce1480b"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/individual-design-views/rear.webp": {
+      "bytes": 73868,
+      "sha256": "3bfe98a8007ded08fa271bf0c0968a7d33f5c364f2843b07f481d9ff567cfe27"
+    },
+    "work/actor-drafts/bestiary/mudbell_toad/individual-design-views/combat.webp": {
+      "bytes": 75812,
+      "sha256": "956b61f9d3989257b53c500d3a3edb44c348543332dfc1775931bbb284560403"
     }
   }
 }
