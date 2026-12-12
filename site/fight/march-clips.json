@@ -1,0 +1,156 @@
+{
+  "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372": {
+    "key": "bestiary/bread_mite_swarm",
+    "frames": {
+      "Idle": 72,
+      "Move": 18,
+      "Attack": 30,
+      "Hit": 14,
+      "Victory": 36,
+      "Yield": 30
+    }
+  },
+  "35788975b4bc16559bf5bdf00297641f443786fbe3597eefb3568a0a0179c9fb": {
+    "key": "bestiary/cairn_rack",
+    "frames": {
+      "Idle": 72,
+      "Move": 24,
+      "Attack": 42,
+      "Hit": 15,
+      "Victory": 36,
+      "Yield": 30
+    }
+  },
+  "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f": {
+    "key": "bestiary/chimney_kite",
+    "frames": {
+      "Idle": 84,
+      "Move": 22,
+      "Attack": 46,
+      "Hit": 16,
+      "Victory": 48,
+      "Yield": 40
+    }
+  },
+  "55bfcc4da3831e32f7556d90fcc07d05d4834602268b4c4bd02d8dce5128e423": {
+    "key": "bestiary/cinder_snout",
+    "frames": {
+      "Idle": 74,
+      "Move": 20,
+      "Attack": 64,
+      "Hit": 15,
+      "Victory": 50,
+      "Yield": 38
+    }
+  },
+  "5054dc0902b0e87de2e67266d2b7c490117fb8ccb0beded033cda822cadb53ca": {
+    "key": "bestiary/hearth_draft",
+    "frames": {
+      "Idle": 84,
+      "Move": 32,
+      "Attack": 52,
+      "Hit": 16,
+      "Victory": 48,
+      "Yield": 40
+    }
+  },
+  "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf": {
+    "key": "bestiary/rooftile_lurker",
+    "frames": {
+      "Idle": 72,
+      "Move": 18,
+      "Attack": 38,
+      "Hit": 13,
+      "Victory": 36,
+      "Yield": 30
+    }
+  },
+  "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983": {
+    "key": "bestiary/shutter_gnawer",
+    "frames": {
+      "Idle": 60,
+      "Move": 16,
+      "Attack": 26,
+      "Hit": 12,
+      "Victory": 36,
+      "Yield": 30
+    }
+  },
+  "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9": {
+    "key": "bestiary/tallow_flutter",
+    "frames": {
+      "Idle": 72,
+      "Move": 21,
+      "Attack": 54,
+      "Hit": 14,
+      "Victory": 46,
+      "Yield": 36
+    }
+  },
+  "f0f2dff19df8bdc076179b793ec6e2875f26155b69d6a52ef631a9bdea0224b5": {
+    "key": "cast/alma_tern",
+    "frames": {
+      "Idle": 78,
+      "Move": 26,
+      "Attack": 38,
+      "Hit": 15,
+      "Victory": 46,
+      "Yield": 38
+    }
+  },
+  "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93": {
+    "key": "cast/bodil_knell",
+    "frames": {
+      "Idle": 96,
+      "Move": 38,
+      "Attack": 56,
+      "Hit": 20,
+      "Victory": 72,
+      "Yield": 52
+    }
+  },
+  "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238": {
+    "key": "cast/halric_penn",
+    "frames": {
+      "Idle": 84,
+      "Move": 24,
+      "Attack": 30,
+      "Hit": 16,
+      "Victory": 42,
+      "Yield": 36
+    }
+  },
+  "fa3e777abe534845c870b421c487d6c019ac65a8c7324fbb8ef2b85bdc334e9d": {
+    "key": "cast/joss_ell",
+    "frames": {
+      "Idle": 70,
+      "Move": 24,
+      "Attack": 32,
+      "Hit": 14,
+      "Victory": 50,
+      "Yield": 34
+    }
+  },
+  "a0c70b9b0eccfe56a4293741cc4b1fe51609f24d2341babc795928edcb4e7d50": {
+    "key": "cast/mavis_latch",
+    "frames": {
+      "Idle": 88,
+      "Move": 32,
+      "Attack": 44,
+      "Hit": 17,
+      "Victory": 60,
+      "Yield": 42
+    }
+  },
+  "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29": {
+    "key": "cast/una_dorr",
+    "frames": {
+      "Idle": 84,
+      "Move": 28,
+      "Attack": 34,
+      "Hit": 16,
+      "Victory": 42,
+      "Yield": 36
+    }
+  }
+}

@@ -1,0 +1,54 @@
+import clips from './march-clips.json' with {type:'json'};
+import catalog from '../model-catalog/catalog.json' with {type:'json'};
+import reviews from '../march-roster/model-reviews.json' with {type:'json'};
+import roster from '../../packages/content/src/march-roster.json' with {type:'json'};
+
+// Impact frame, reach, facing in Blender (degrees clockwise from -Y), body
+// height in the yard, warning, and optional half-width of a locked lane.
+// Tallow sheds a circular pool. All other attacks sweep a forward sector.
+const moves = {
+  alma_tern: [22, 2.24, 0, 2.18, 'The peel rises. Evade the sweep.'],
+  joss_ell: [15, 1.73, 0, 2.26, 'The frame tilts. Sidestep the brace.', .63],
+  halric_penn: [18, 1.72, 0, 2.25, 'Watch the swing of the satchel.'],
+  una_dorr: [20, 2.12, 0, 2.2, 'Step back from the crescent.'],
+  bodil_knell: [30, 1.77, 0, 2.56, 'The clapper swings. Leave the arc.'],
+  mavis_latch: [24, 1.76, 0, 2.02, 'Two knocks. Evade as the shutters open.'],
+  bread_mite_swarm: [17, 1.75, 90, .82, 'The mites gather. Leave the swarm.'],
+  cairn_rack: [28, 2.39, 90, 3.06, 'The crown dips. Evade the long tine.'],
+  chimney_kite: [28, 1.87, -90, 1.85, 'The tail folds. Cross the dive path.', .54],
+  cinder_snout: [38, 1.83, 43, 1.68, 'Two scrapes. Cross the charge.', .66],
+  hearth_draft: [34, 2.88, 53, 2.17, 'The ash gathers. Leave the gust.', .59],
+  rooftile_lurker: [25, 1.63, -74, .94, 'The tiles rise. Dodge the slide.', .53],
+  shutter_gnawer: [14, 1.59, 52, 1.08, 'The forefeet lift. Avoid the bite.'],
+  tallow_flutter: [37, 1.47, 0, 1.06, 'Wax falls. Leave the pool.']
+};
+
+export function yardEntry(row, group, model, review, ledger, revision) {
+  const key = (group === 'enemies' ? 'bestiary/' : 'cast/') + row.id;
+  if (!model?.webgl || review?.sha256 !== model.sha256 || ledger?.key !== key) return null;
+  const frames = ledger.frames;
+  if (!['Idle','Move','Attack','Hit','Victory','Yield'].every(n => Number.isInteger(frames?.[n]) && frames[n]>0))
+    return null;
+  const [contact,reach,yaw,height,cue,halfWidth] = moves[row.id] ??
+    [Math.round(frames.Attack*.55),1.8,0,2.16,'Step clear of the amber sweep.'];
+  if (contact<1 || contact>=frames.Attack) throw Error('Review impact frame for '+key);
+  const pool = row.id === 'tallow_flutter';
+  const brief = cue+' '+(halfWidth ? 'The gold lane locks when the attack begins.' :
+    pool ? 'The wax spreads in every direction.' : 'Close in during recovery.');
+  return {
+    key, group, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
+    engage:reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
+    frames, sha256:model.sha256,
+    url:'https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+revision+'/actor-production/'+model.model
+  };
+}
+
+export const marchOpponents = {};
+for (const group of ['people','enemies','mutants']) {
+  for (const row of roster[group]) {
+    const key = (group === 'enemies' ? 'bestiary/' : 'cast/') + row.id;
+    const model = catalog.actors[key];
+    const entry = yardEntry(row,group,model,reviews[key],clips[model?.sha256],catalog.revision);
+    if (entry) marchOpponents[row.id] = entry;
+  }
+}
