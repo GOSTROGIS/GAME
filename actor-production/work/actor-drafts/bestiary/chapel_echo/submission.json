@@ -1,0 +1,14 @@
+{
+  "actor": "chapel_echo",
+  "group": "enemies",
+  "modelSha256": "3daf2d4ea1bf0772f4aadfd83971d9c9af671f986708d77ad05d6f2777b9c12e",
+  "portraitSha256": "088e5151cde33048368ee5d348b676975e15bd25dd59889676ef6b27a3959dce",
+  "views": {
+    "front": "89726b62094317059b14495bf8b486834a05d0f76c7cc9229f59017e424e4403",
+    "side": "5f2949dedbba9fc97a258bb2a7e5866de8c6630e4072b2da9cb4113a5dac1c6d",
+    "rear": "e0a74385ffa5934181252ebc7f43a492d93b018b9ebf279ea167e7f9cd8acfdf",
+    "combat": "6d378b4284e23b4748a1ea29a3811530df403037c31de5d7da6fe09dac0c4384"
+  },
+  "reviewSha256": "f580e965b443ff472b9b0a4cb5051ab7f6dc6f79a54f9c895edd11ae4189027e",
+  "webglSha256": "977cbfb42a365fedd909dbe50418e87883d23b1c96bc10e0d463429db2d00940"
+}
