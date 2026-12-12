@@ -8,6 +8,11 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "hesta_moor": (104, 42, 50, 22, 73, 54),
+    "davo_keel": (94, 36, 58, 17, 60, 50),
+    "fara_winn": (92, 34, 60, 18, 68, 50),
+    "irin_baleen": (104, 36, 64, 18, 72, 52),
+    "cella_under": (88, 32, 54, 19, 63, 48),
     "sera_tillow": (92, 38, 56, 18, 66, 52),
     "mila_thrum": (90, 30, 60, 17, 64, 46),
     "uma_sallow": (104, 36, 56, 18, 74, 54),
@@ -62,6 +67,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "hesta_moor",
+    "davo_keel",
+    "fara_winn",
+    "irin_baleen",
+    "cella_under",
     "sera_tillow",
     "mila_thrum",
     "uma_sallow",
@@ -109,6 +119,7 @@ else:
 
 
 grips = {
+    "davo_keel": [("Salt hand-1.distal", "Tide crook")],
     "sera_tillow": [("Shepherd sleeve1.Foot", "Crook")],
     "jeth_bow": [("Kettle hand-1.distal", "Ladle")],
     "owey_rasp": [("Hand.-1", "Marshal lantern")],
@@ -463,3 +474,23 @@ for name, count in timings.items():
             travel = np.linalg.norm(relative[:, :3, 3] - relative[0, :3, 3], axis=1)
             assert travel.max() > (0.275 if joint.startswith("Press") else 0.13)
             assert travel[peak] >= travel.max() - 0.001, (joint, travel.argmax())
+    if actor == "irin_baleen":
+        for s in (-1, 1):
+            wrist = f"Bucket wrist{s}.distal"
+            pail = f"Pail.{s}"
+            assert {wrist, pail, "Chest trough", "Water can"} <= moving
+            for f in frames:
+                hand, vessel = (np.array(f[k]).reshape(4, 4) for k in (wrist, pail))
+                delta = (np.linalg.inv(hand) @ vessel)[:3, 3]
+                bind_pose = (
+                    np.linalg.inv(np.array(first[wrist]).reshape(4, 4))
+                    @ np.array(first[pail]).reshape(4, 4)
+                )[:3, 3]
+                assert np.linalg.norm(delta - bind_pose) < 0.0001
+                assert abs(np.linalg.norm(delta) - 0.0702) < 0.001
+        if name == "Attack":
+            reach = np.array([f["Surge.5"] for f in frames]).reshape(-1, 4, 4)
+            assert -1.44 < reach[37, 1, 3] < -1.38 and 0.93 < reach[37, 2, 3] < 1
+            assert np.linalg.norm(reach[37, :3, 2]) > 1
+            for frame in frames:
+                assert distance(frame["Foot.1"], first["Foot.1"]) < 0.0001

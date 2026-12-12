@@ -466,5 +466,70 @@
       "combat": "dc65e325cd481ad5bb43ba4f35be09dd585bb8f612b36b565eb2f258eded80e0"
     },
     "sheetSha256": "0c593bf846d68baebdf29c7c1ef49d326e9d8c0664ab29e858cb7c3da548771f"
+  },
+  "cast/irin_baleen": {
+    "sha256": "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f",
+    "portraitSha256": "061e4eb5f852634171804b23a29c5d87657ef64c50c6ca977589f618c00bbb37",
+    "silhouette": "A chinless upturned portrait, pinned bun and ivory combs open into a real trough. Both pail handles rotate about the grips. The central spill projects forward at 37.",
+    "rear": "Separate straps frame the weighted shawl. The pails swing clear of the stitched skirt. Several droplets hang from both barrels in the rest pose.",
+    "views": {
+      "study": "4dc20153ee5f9265351dc66a361ea60557f66ab8809e4e0b6355fe5327e94358",
+      "side": "998c929915216a5430a1d22d3d8fc5ed6a35a8ebd4c6a15b25efeb4929d8badf",
+      "rear": "d71a6b402a8c164738dad8a6d3d73741dae1128780ee3b2dfe52ec4ce15314ce",
+      "combat": "788f09eed2a2374f95df3672465257cb6cc0ca589356adfa09708e9e9cb5e0e5"
+    },
+    "sheetSha256": "4d58fcacd69fcfd76de432827a5f411f88ce05765ddfbe23f523f2fd0611dde1"
+  },
+  "cast/davo_keel": {
+    "sha256": "b0e1b8a72a1c46249208634d825ef60c52a3bdeb6d8240d0e6f64fa13d9def9f",
+    "portraitSha256": "d1d488f760ad2b4d72002a1edef6c59098f94afa9151e302dc5ffb02ae2cded7",
+    "silhouette": "The shell hinges part to expose his eyes and gills before the salt fans out. Profile shows a dark seam between the shells. The hand stays on the crook.",
+    "rear": "Shutter ribs continue across the reverse. The split cowl hangs over crossed straps and a fluted mantle, each tier moving through the spray.",
+    "views": {
+      "study": "2bd2d0daa232631595d61b1e117932454055db4f7ef4e8279e521f83ce099f0e",
+      "side": "600f6140fa2ee0a5eccdab7f626a452431331606d59462b520ff61a302f488fd",
+      "rear": "c5f1304715dd8e9c17216dce7d4a3da57ec07bfa1c69faf85489578804fee34d",
+      "combat": "020c91f8580120a6061e6fa9eb21b8e91f263d1839743a1daca423528704cb6a"
+    },
+    "sheetSha256": "146a2894e0a173e87b7ff9887a443250af7c05d37567723560559b3f4e5c960d"
+  },
+  "cast/hesta_moor": {
+    "sha256": "0bd003de7927557c7afc3f749263b1c0db50b1c4aec7039d6f8efa8036a7d60e",
+    "portraitSha256": "7dd9d816422643dfe6d312b226195796cbafb89d72ad2a8a3dd17023e8e338ce",
+    "silhouette": "The elder mouth is sealed. The second head lifts from the shoulder bend, with its own speaking jaw. Profile separates both portraits and the single long arm.",
+    "rear": "The hair winds into two distinct buns. Stitched panels gather at the sash. A smooth patch of shoulder remains exposed between the two upper bodies.",
+    "views": {
+      "study": "da954c9f9233451c940c343d4241719afedf0c046ccf29fd2bdf0b033aa0548b",
+      "side": "1038962170e0d184cf28878df0641b1eb6682a66780defd5596b3b1930caa477",
+      "rear": "5d660d02ea8bed4328f41be562abaa89fe9f6440bbda5c9dd9fe871a445e55c6",
+      "combat": "29a55048b74408ba019b1119ddce5053865602411be08b95d25433d900b936ea"
+    },
+    "sheetSha256": "2dedf8c371e534dcc84bfccc4c832e68dfeb80b6892c1c2cf1c932626df5e5e0"
+  },
+  "cast/fara_winn": {
+    "sha256": "556802f7d1c3f04e37b1a7883d1dd8e091fdc1e970e1359f86d0d8e9bab0a112",
+    "portraitSha256": "08c634228e4569ab645143d61a6c1aee5b70ba71d59178b7cc2567a139de734a",
+    "silhouette": "Two gold-tipped filaments rise from the sculpted sockets and pass above clasped hands. The face was rebuilt by eye from the reference profile. The veined shroud widens to 2.82 m.",
+    "rear": "Overlapping train panels cross at the shoulders and part toward the hem. Fine edges of the mantle fold back around the silhouette.",
+    "views": {
+      "study": "82b584098ccaedbcec3a49be9b63d3731fe551f84cc02cd9c89d0e8ae07126ec",
+      "side": "46f522c6bd23b779cb2e0e930ee1dd20ce6c3e24596258f8a96091f763fd3f6e",
+      "rear": "e0ea6fcfe5e8e87318478247d64cf1f338005a95d8a4e5ce7d094136a07e3e1c",
+      "combat": "fbfb7a3b723b6fd75e99195e2422444ebd25f23b24c6ee8d82637b8edad985e1"
+    },
+    "sheetSha256": "894b22283bf693510739b6344f41a9003c772387104614572c9fde6eabca794e"
+  },
+  "cast/cella_under": {
+    "sha256": "e5d482f12290ad3dc5c39e9b8d207fd4f06ff0a0744cb49d4828d0a4961eef6e",
+    "portraitSha256": "c776e6986dd2516635bccbaeac8b6c1dda8cc50327b20b805e0c8c8e419c005b",
+    "silhouette": "Inverted portrait hangs beneath the arch with both front palm fans clear and a line of raised ridges over the back. Cloth lifts through the stamp.",
+    "rear": "Hanging hair frames the nape below the ribbed arch. Separate rear ankles and toes clear the gathered panels in the arena angle.",
+    "views": {
+      "study": "e7762882f86fd0d1919d207af1927c7af8beaf36a1959d4ecbd1ee6469b40173",
+      "side": "f9809c5538531967ca1fb72b72198447b48d831d330ead0bd42f18daae92e0a7",
+      "rear": "e2f01d1141e210c9c37522247386abb9de62a011ff45c4b1e297d6fb9e4ff0c3",
+      "combat": "6de9b17a34172604ca84c3bf7c6848468d366570e17dc4c443402c594a573299"
+    },
+    "sheetSha256": "4631fc66eadfaa4301970e028ffd539f6df003fb2f2dcd7c61cf26e731b972f7"
   }
 }

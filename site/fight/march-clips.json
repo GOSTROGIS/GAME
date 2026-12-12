@@ -175,6 +175,17 @@
       "Yield": 44
     }
   },
+  "e5d482f12290ad3dc5c39e9b8d207fd4f06ff0a0744cb49d4828d0a4961eef6e": {
+    "key": "cast/cella_under",
+    "frames": {
+      "Idle": 88,
+      "Move": 32,
+      "Attack": 54,
+      "Hit": 19,
+      "Victory": 63,
+      "Yield": 48
+    }
+  },
   "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a": {
     "key": "cast/darr_woad",
     "frames": {
@@ -184,6 +195,17 @@
       "Hit": 18,
       "Victory": 64,
       "Yield": 46
+    }
+  },
+  "b0e1b8a72a1c46249208634d825ef60c52a3bdeb6d8240d0e6f64fa13d9def9f": {
+    "key": "cast/davo_keel",
+    "frames": {
+      "Idle": 94,
+      "Move": 36,
+      "Attack": 58,
+      "Hit": 17,
+      "Victory": 60,
+      "Yield": 50
     }
   },
   "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8": {
@@ -206,6 +228,17 @@
       "Hit": 20,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "556802f7d1c3f04e37b1a7883d1dd8e091fdc1e970e1359f86d0d8e9bab0a112": {
+    "key": "cast/fara_winn",
+    "frames": {
+      "Idle": 92,
+      "Move": 34,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 50
     }
   },
   "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282": {
@@ -241,6 +274,17 @@
       "Yield": 48
     }
   },
+  "0bd003de7927557c7afc3f749263b1c0db50b1c4aec7039d6f8efa8036a7d60e": {
+    "key": "cast/hesta_moor",
+    "frames": {
+      "Idle": 104,
+      "Move": 42,
+      "Attack": 50,
+      "Hit": 22,
+      "Victory": 73,
+      "Yield": 54
+    }
+  },
   "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43": {
     "key": "cast/illa_rung",
     "frames": {
@@ -250,6 +294,17 @@
       "Hit": 18,
       "Victory": 70,
       "Yield": 46
+    }
+  },
+  "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f": {
+    "key": "cast/irin_baleen",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 52
     }
   },
   "7e24d8a7d7698dfec36769f540497ce1b94771a4c01ee1dc10b7f1ccc2a29bbf": {

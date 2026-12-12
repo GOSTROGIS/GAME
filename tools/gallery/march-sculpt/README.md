@@ -5,6 +5,11 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
 | Alma Tern | factionless | hearthmere.py | Head and Bread peel |
+| Hesta Moor | afterward | moor.py | Head and Speaking sister |
+| Irin Baleen | afterward | baleen.py | Head and Pail.-1 |
+| Davo Keel | afterward | keel.py | Head and Shutter.1 |
+| Fara Winn | afterward | winn.py | Head and Sensing filament0.4 |
+| Cella Under | afterward | under.py | Head and Bearing arm 1.Foot |
 | Mila Thrum | afterward | thrum.py | Head and Central spindle |
 | Jeth Bow | afterward | bow.py | Head and Spout |
 | Darr Woad | afterward | woad.py | Head and Sealed purse.-1 |
@@ -41,7 +46,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Chimney Kite | enemy | kite.py | Fork.1 and Wing.1 |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 and Wax.4 |
 
-For thrum.py, tillow.py, bow.py, sallow.py, rung.py, ower.py, vane.py, rasp.py, clack.py, pike.py, tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
+For under.py, thrum.py, tillow.py, bow.py, sallow.py, rung.py, ower.py, vane.py, rasp.py, clack.py, pike.py, tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
 
 Run from GAME with its dependencies installed and the Git LFS studio checkouts beside it. This example writes to a fresh local review directory. Tallow Flutter uses the rear painting relative to the restored blend.
 
@@ -70,6 +75,11 @@ Use the individually sculpted model at `afterward-studio/<id>/model.glb` for the
 
 | Actor | What to check when scrubbing Attack |
 | --- | --- |
+| [Hesta Moor](../../../docs/animation/hesta-moor.gif) | The elder’s mouth is sealed. The other sister speaks as their single arm reaches the center line at 26. |
+| [Irin Baleen](../../../docs/animation/irin-baleen.gif) | Each pail turns about the grip. At 37 the water reaches 1.41 m forward from the origin. |
+| [Davo Keel](../../../docs/animation/davo-keel.gif) | Both shell leaves open before 34. Watch the eyelids through the gap and follow the staggered wave down the mantle. |
+| [Fara Winn](../../../docs/animation/fara-winn.gif) | The mantle fans out to 2.82 m. Both feelers reach out together at 30–31. |
+| [Cella Under](../../../docs/animation/cella-under.gif) | The front feet lift before 32. Inspect the inverted neck and the gathered cloth at floor level. |
 | [Mila Thrum](../../../docs/animation/mila-thrum.gif) | Follow the thread from jaw to elbow and wrist. The spindle reverses as the wrists meet at 32. |
 | [Jeth Bow](../../../docs/animation/jeth-bow.gif) | The ladle stays in his grip while the cauldron tips and vents at 36. Check clearance between the steam and his cheek. |
 | [Darr Woad](../../../docs/animation/darr-woad.gif) | Read the swing at 22. Look for the 19 impressions traveling under each purse skin through recovery. |
@@ -163,7 +173,7 @@ Run hearthmere.py on each restored studio scene. It builds on alma.py and studio
 Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite, Draft and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The tradespeople, Pump Leech, Tinder Prowler, Sootpot Brute, Cinder Snout, all reviewed Afterward mutants have a one-millimetre floor contact check on every frame across all skinned meshes, except for the four airborne frames in Cinder Snout’s rush. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
 
 ```sh
-for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung dorra_clack carris_vane owey_rasp mila_thrum jeth_bow darr_woad sera_tillow uma_sallow orven_tack; do
+for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung dorra_clack carris_vane owey_rasp mila_thrum jeth_bow darr_woad sera_tillow uma_sallow orven_tack hesta_moor irin_baleen davo_keel fara_winn cella_under; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done

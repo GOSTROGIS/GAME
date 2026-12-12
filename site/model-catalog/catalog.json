@@ -1,5 +1,5 @@
 {
-  "revision": "267982ecc82ec9385c8dca2fb775634fd91ced2e",
+  "revision": "f68217e3600b7a8e69902733216e2964629b2ef7",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4777,13 +4777,13 @@
     },
     "cast/hesta_moor": {
       "model": "work/actor-drafts/cast/hesta_moor/hesta-moor.glb",
-      "bytes": 838088,
-      "sha256": "6c55652226116f3d48b9d6ba718228445b016369841f9a52e193516c03216f3f",
+      "bytes": 13165596,
+      "sha256": "0bd003de7927557c7afc3f749263b1c0db50b1c4aec7039d6f8efa8036a7d60e",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "fed7bc6b6d407b613a96cb42f7a0b4d812235c36",
+        "timestamp": 1797087424
       }
     },
     "cast/bodil_knell": {
@@ -4799,46 +4799,46 @@
     },
     "cast/davo_keel": {
       "model": "work/actor-drafts/cast/davo_keel/davo-keel.glb",
-      "bytes": 874456,
-      "sha256": "988e5f26459686c5753e9e99ab968aa6f45a5dc09779622b1da657e8591b83b2",
+      "bytes": 9611184,
+      "sha256": "b0e1b8a72a1c46249208634d825ef60c52a3bdeb6d8240d0e6f64fa13d9def9f",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "f2ab42ad40bf5f39696b7fedaa47621f40e1a0f3",
+        "timestamp": 1797087328
       }
     },
     "cast/fara_winn": {
       "model": "work/actor-drafts/cast/fara_winn/fara-winn.glb",
-      "bytes": 881356,
-      "sha256": "3fef43e073aec50ab835fff91c3743eb484bb6451fa591e9073b5740c7b93c11",
+      "bytes": 10233644,
+      "sha256": "556802f7d1c3f04e37b1a7883d1dd8e091fdc1e970e1359f86d0d8e9bab0a112",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "520f517d0e84e69c5629fdd046e3fe94733b6033",
+        "timestamp": 1797087737
       }
     },
     "cast/irin_baleen": {
       "model": "work/actor-drafts/cast/irin_baleen/irin-baleen.glb",
-      "bytes": 919492,
-      "sha256": "02347b2cb5fddda0b1397d7e78f4f8611cf11da917aef753af575c42eb8bd3af",
+      "bytes": 10910680,
+      "sha256": "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "bd95205a79cc486e50d059bdbe943c6b21aed94b",
+        "timestamp": 1797087316
       }
     },
     "cast/cella_under": {
       "model": "work/actor-drafts/cast/cella_under/cella-under.glb",
-      "bytes": 749724,
-      "sha256": "78a6e1279b6b5dad490a5248753216a1fb838e64e478ee4763c6e66ae6b3210f",
+      "bytes": 9038552,
+      "sha256": "e5d482f12290ad3dc5c39e9b8d207fd4f06ff0a0744cb49d4828d0a4961eef6e",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "f68217e3600b7a8e69902733216e2964629b2ef7",
+        "timestamp": 1797087795
       }
     },
     "bestiary/cairn_rack": {

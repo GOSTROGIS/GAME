@@ -7,6 +7,11 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // height in the yard, warning, and optional half-width of a locked lane.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  hesta_moor: [26, 1.88, 0, 2.19, 'The sisters lean apart. Sidestep the long arm.', .55],
+  davo_keel: [34, 2.39, 0, 2.31, 'The shutters open. Sidestep the salt spray.', .65],
+  fara_winn: [31, 1.89, 0, 2.4, 'The mantle opens. Evade the twin lashes.'],
+  irin_baleen: [37, 2.09, 0, 2.28, 'The pails rise. Step aside before the spill.', .7],
+  cella_under: [32, 1.68, 2.86, 1.62, 'The arch bows. Step clear of both feet.', .94],
   darr_woad: [22, 1.73, 25, 2.2, 'The purses part. Evade the swing.'],
   jeth_bow: [36, 2.52, 0, 2.28, 'The ladle rises. Step aside as the kettle exhales.', .61],
   sera_tillow: [34, 1.95, 63.6, 2.32, 'The front root spreads. Sidestep the stamp.', .6],

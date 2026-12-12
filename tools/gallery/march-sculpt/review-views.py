@@ -46,6 +46,11 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "hesta_moor": 1.91,
+        "davo_keel": 1.9,
+        "fara_winn": 1.92,
+        "irin_baleen": 1.96,
+        "cella_under": 1.32,
         "sera_tillow": 2.32,
         "mila_thrum": 1.95,
         "uma_sallow": 1.91,
@@ -108,6 +113,15 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = (
             p
             + Vector((math.sin(a), -math.cos(a), 0.09 if name != "combat" else 0.33))
+            * 3
+        )
+    if path.name == "cella_under":
+        a = 0.72 if name == "combat" else a
+        c.data.ortho_scale = 2.19
+        p = Vector((0, 0, 0.657))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.377 if name == "combat" else 0.123))
             * 3
         )
     if path.name == "sera_tillow":
