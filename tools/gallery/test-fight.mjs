@@ -13,10 +13,12 @@ const dodge=begin();dodge.enemy.x=-.95;dodge.enemy.z=dodge.player.z;advance(dodg
 advance(dodge,1,{...neutral,z:1,dodge:true});assert.equal(dodge.player.clip,'Dodge');advance(dodge,12);assert.equal(dodge.player.hp,100);
 advance(dodge,4);assert.equal(dodge.player.clip,'Idle');
 const defeat=begin();advance(defeat,1300);assert.equal(defeat.phase,'lost');
+assert.deepEqual([defeat.player.clip,defeat.enemy.clip],['Yield','Victory']);
 const win=begin();for(let i=0;i<5000&&win.phase==='playing';i++){
   const d=Math.hypot(win.player.x-win.enemy.x,win.player.z-win.enemy.z);
   step(win,{...neutral,attack:d<2.6},1/60);
 }assert.equal(win.phase,'won');
+assert.deepEqual([win.player.clip,win.enemy.clip],['Victory','Yield']);
 console.log('Fight simulation passed movement, pause, whiff, timed impact, single damage, hit reaction, evasion, victory and defeat.');
 const setVesper=()=>{
   const w=Object.assign(encounter('vesper-cant'),{phase:'playing'});

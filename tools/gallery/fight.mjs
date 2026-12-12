@@ -11,8 +11,18 @@ export async function publishFight(root,out){
       const bytes=await readFile(resolve(src,name));
       if(bytes.toString('ascii',0,4)!=='glTF'||bytes.readUInt32LE(8)!==bytes.length)throw Error('Unresolved fight model: '+name);
       const doc=JSON.parse(bytes.toString('utf8',20,20+bytes.readUInt32LE(12)));
-      const required=name.endsWith('bell-warden.glb')?'Attack,Dodge,Hit,Idle,Move':'Attack,Hit,Idle,Move';
+      const required=name.endsWith('bell-warden.glb')?'Attack,Dodge,Hit,Idle,Move,Victory,Yield':'Attack,Hit,Idle,Move,Victory,Yield';
       if(!doc.skins?.length||doc.animations?.map(a=>a.name).sort().join()!==required||doc.animations.some(a=>!a.channels.length))throw Error('Fight rig or clips missing: '+name);
+      const durations={Victory:1.5,Yield:1.25,Dodge:.25};
+      for(const clip of doc.animations){
+        if(!Object.hasOwn(durations,clip.name))continue;
+        const duration=durations[clip.name];
+        for(const sampler of clip.samplers){
+          const input=doc.accessors[sampler.input],output=doc.accessors[sampler.output];
+          if(input.min[0]!==0||input.max[0]!==duration||input.count!==duration*24+1||output.count!==input.count)
+            throw Error('Incorrect combat timing: '+name+' '+clip.name);
+        }
+      }
       if(name.endsWith('vesper-cant.glb')){
         const attack=doc.animations.find(a=>a.name==='Attack');
         const moving=new Set(attack.channels.filter(c=>c.target.path==='rotation').map(c=>doc.nodes[c.target.node].name));

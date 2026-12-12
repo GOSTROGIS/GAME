@@ -83,7 +83,7 @@ async function boot(){
     model.scale.multiplyScalar(scale);model.position.set(-center.x*scale,-box.min.y*scale,-center.z*scale);root.add(model);scene.add(root);
     model.traverse(n=>{if(n.isMesh){n.castShadow=true;n.receiveShadow=false;n.frustumCulled=false;}});
     const mixer=new T.AnimationMixer(model),actions={};for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
-    for(const n of id==='player'?['Idle','Move','Attack','Hit','Dodge']:['Idle','Move','Attack','Hit'])if(!actions[n])throw Error('Missing '+n+' clip for '+name);
+    for(const n of ['Idle','Move','Attack','Hit','Victory','Yield',...(id==='player'?['Dodge']:[])])if(!actions[n])throw Error('Missing '+n+' clip for '+name);
     const marker=new T.Mesh(new T.RingGeometry(.49,.52,48),new T.MeshBasicMaterial({color:id==='player'?0xaacfc3:0xc58d68,side:T.DoubleSide}));marker.rotation.x=-Math.PI/2;marker.position.y=.018;root.add(marker);
     return {root,mixer,actions,previous:null,version:-1,actor:null};}
   const [hero,crab,vesper]=await Promise.all([load('bell-warden','player'),load('knucklelatch','enemy'),load('vesper-cant','enemy')]);
@@ -96,13 +96,14 @@ async function boot(){
   function pose(view,a,dt){
     view.root.position.set(a.x,0,a.z);view.root.rotation.y=a.angle;
     if(view.actor!==a||view.version!==a.version){const act=view.actions[a.clip];view.previous?.fadeOut(.075);act.reset();
-      const once=a.clip==='Attack'||a.clip==='Hit'||a.clip==='Dodge';act.setLoop(once?T.LoopOnce:T.LoopRepeat,once?1:Infinity);act.clampWhenFinished=once;
+      const once=a.clip!=='Idle'&&a.clip!=='Move';act.setLoop(once?T.LoopOnce:T.LoopRepeat,once?1:Infinity);act.clampWhenFinished=once;
       act.fadeIn(view.previous ? .075 : 0).play();view.previous=act;view.actor=a;view.version=a.version;}
     view.mixer.update(dt);
   }
   let aspect=1;new ResizeObserver(()=>{const {width,height}=stage.getBoundingClientRect();aspect=width/height;renderer.setSize(width,height,false);}).observe(stage);
   ready=true;start.disabled=false;start.textContent='Enter the yard';reset.disabled=false;
   let last=performance.now(),acc=0;
+  let outcomeTime=0;
   function frame(now){
     const dt=Math.min(.06,(now-last)/1000);last=now;
     if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);queued.attack=queued.dodge=false;acc-=1/60;}}
@@ -124,7 +125,10 @@ async function boot(){
     for(const [id,a,max] of [['warden',p,100],['crab',e,e.stats.hp]])if(find(id).value!==a.hp){find(id).value=a.hp;find(id+'-v').textContent=a.hp+' / '+max;}
     const cue=world.phase==='playing'?(lane.visible?'Last Absolution · leave the gold lane':arc.visible?'Claw winding up':world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
-    if(['won','lost'].includes(world.phase)&&shown!==world.phase){shown=world.phase;pause.hidden=true;clearInput();
+    const ended=world.phase==='won'||world.phase==='lost';
+    outcomeTime=ended?outcomeTime+dt:0;
+    if(ended)pause.hidden=true;
+    if(ended&&outcomeTime>=1.5&&shown!==world.phase){shown=world.phase;pause.hidden=true;clearInput();
       dialog(world.phase==='won'?'The yard is yours':(holy?'The last light falls':'The hinge closes'),world.phase==='won'?e.stats.name+' yields. Change your timing and try another bout.':e.stats.brief,'Fight again');}
     stage.dataset.phase=world.phase;stage.dataset.warden=p.clip;stage.dataset.opponent=world.opponent;stage.dataset.enemy=e.clip;stage.dataset.knucklelatch=holy?'':e.clip;
     renderer.render(scene,camera);requestAnimationFrame(frame);

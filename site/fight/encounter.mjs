@@ -35,7 +35,7 @@ function impact(world,a,b){
   b.hp=Math.max(0,b.hp-a.stats.damage);
   if(!b.stats.halfWidth||b.clip!=='Attack'||b.hitDone||!b.hp)change(b,'Hit',true);b.cooldown=b.kind==='enemy'?.46:.12;
   world.flash=.18;world.message=b.kind==='enemy'?'Guard broken':a.stats.halfWidth?'Last Absolution strikes':'The hinge catches you';
-  if(!b.hp){world.phase=b.kind==='enemy'?'won':'lost';}
+  if(!b.hp){change(a,'Victory');change(b,'Yield');world.phase=b.kind==='enemy'?'won':'lost';}
 }
 function tick(a,dt){
   a.age+=dt;for(const k of ['cooldown','evadeCooldown','evade'])a[k]=Math.max(0,a[k]-dt);
