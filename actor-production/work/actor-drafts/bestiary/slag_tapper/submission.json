@@ -1,0 +1,14 @@
+{
+  "actor": "slag_tapper",
+  "group": "enemies",
+  "modelSha256": "161d80c278818e08bcda385b5eb49a8e314e76343ba9aa3678a16c63bfb67244",
+  "portraitSha256": "56f85ad22ed1ee630ecd88819ab27d34137731128bd4fab5b00c736ca7879032",
+  "views": {
+    "front": "6efe3f3200f06017de012211d8e6ef92c8cbe91960e94400479e35d1a8d9bb57",
+    "side": "3cac9961d04961dc4644b3821b43406dcf52e314528ebc13c6cf646219ae872b",
+    "rear": "8ad01d0f5bd1f30dcfaa10a66c53bd7cbfd51189fa0c33fe907dc4b19fce1da8",
+    "combat": "f36d26494a0a027f9910bf90d23fa3940cfb7398f9386fcfb182cd289691a9cf"
+  },
+  "reviewSha256": "6bf0702337d01672302410f857a1d8a5e0161247ca20e3d170f482bb39a5a8d9",
+  "webglSha256": "a21a506f5d1f05684e1d9c9b29b0d978a8dbcbabb38f1ef34583e1eb6533b9a6"
+}
