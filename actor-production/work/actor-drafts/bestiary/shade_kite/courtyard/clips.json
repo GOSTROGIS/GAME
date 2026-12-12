@@ -1,0 +1,50 @@
+{
+  "sha256": "f827fc3c5af6f657145996c658fece88e99beb2bc42772a77dc798a14a21268c",
+  "joint": "Talons1",
+  "stats": {
+    "Attack": [
+      5534,
+      4777,
+      5228,
+      4490
+    ],
+    "Hit": [
+      5131,
+      3761,
+      3954,
+      2587
+    ],
+    "Idle": [
+      2769,
+      2313,
+      2233,
+      2117
+    ],
+    "Move": [
+      3284,
+      3504,
+      3221,
+      3618
+    ],
+    "Victory": [
+      4447,
+      5387,
+      5357,
+      3832
+    ],
+    "Yield": [
+      3633,
+      4789,
+      4893,
+      4949
+    ]
+  },
+  "bones": 37,
+  "meshes": 20,
+  "sampledVertices": 50480,
+  "movedVertices": 2258,
+  "peakTravelInModelDiagonals": 0.012280908557056503,
+  "changedPixels": 57,
+  "modelPixels": 3558,
+  "animationClips": 6
+}
