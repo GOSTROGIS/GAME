@@ -1,0 +1,14 @@
+{
+  "actor": "shutter_gnawer",
+  "group": "enemies",
+  "modelSha256": "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983",
+  "portraitSha256": "94389a3b3d928c9db7695674a520c02efce4afeed1fa35a78616d63f9a81cb2a",
+  "views": {
+    "front": "4741427933e655352bdeed1722a397b2468cea76bf6dcfe9276daf4bae50fae1",
+    "side": "af22dd2ce0b0301033896de6d2d6223bf5e381ec4ad9f3a0a2e91560d0f64de8",
+    "rear": "f3d766026478f484aa8be45e13e6539f1f6b495c59d8fbe6ab05d668b51276ac",
+    "combat": "16de330e675e4375b0400022d0d4586693672eaaea658bca80d39a7258378cb2"
+  },
+  "reviewSha256": "b6ff2b2c7772dc5aca3d48f67c8ead695567a6a65d04ed12359f8507f97add9b",
+  "webglSha256": "d8b63e86ceec7110578759017444b96b2a6fca644b69caf4c1c8ac5ac25f0372"
+}

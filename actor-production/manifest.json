@@ -31723,8 +31723,8 @@
       "sha256": "a5f0261de3dc4ba0dc7449eb2ec4fedd22ca963aee515be479b16f4ffdd5f016"
     },
     "work/actor-drafts/bestiary/shutter_gnawer/shutter-gnawer.glb": {
-      "bytes": 651476,
-      "sha256": "c36131fa959e9b2915bde202d0a9f1bfee6b4480fd66d2099ce68afe1376c852"
+      "bytes": 8540920,
+      "sha256": "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983"
     },
     "work/actor-drafts/bestiary/shutter_gnawer/individual-design-views/concept.webp": {
       "bytes": 160642,
@@ -31739,16 +31739,16 @@
       "sha256": "ec622260cafb2e8014041b23751078dea529f165709a828a7dc291ae1ae43cb7"
     },
     "work/actor-drafts/bestiary/shutter_gnawer/individual-design-views/side.webp": {
-      "bytes": 6740,
-      "sha256": "dad385e36575e8b093c4fc4329405cbec5815952b2bb36b2d56c46aae2f5ab78"
+      "bytes": 69194,
+      "sha256": "af22dd2ce0b0301033896de6d2d6223bf5e381ec4ad9f3a0a2e91560d0f64de8"
     },
     "work/actor-drafts/bestiary/shutter_gnawer/individual-design-views/rear.webp": {
-      "bytes": 12110,
-      "sha256": "98d1073370daa4bea3534671df8de036893fdf6c73122335861fee58fa18ea35"
+      "bytes": 70062,
+      "sha256": "f3d766026478f484aa8be45e13e6539f1f6b495c59d8fbe6ab05d668b51276ac"
     },
     "work/actor-drafts/bestiary/shutter_gnawer/individual-design-views/combat.webp": {
-      "bytes": 10476,
-      "sha256": "6893da230571d9064382e850ee44da101c649682cf6408e97b291f52d9ce7917"
+      "bytes": 75622,
+      "sha256": "16de330e675e4375b0400022d0d4586693672eaaea658bca80d39a7258378cb2"
     },
     "work/march-source/plates/01.png": {
       "bytes": 3581003,
@@ -32851,8 +32851,8 @@
       "sha256": "88e8ed272daaeab30db947655752d23a9606df4f13135bcf9a26f3e97103f12e"
     },
     "work/actor-drafts/bestiary/shutter_gnawer/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "3e2620205b44a7f5f524fd8ded3011c9c87e81e3c1e68971f2c6e8274e3add6b"
+      "bytes": 309,
+      "sha256": "504160f0f81efafda43b5646f8e4345e7f6c2e202f231ae03df02d3dce9a8f34"
     },
     "work/actor-drafts/cast/mira_croft/webgl-pose-review.json": {
       "bytes": 311,
@@ -35393,6 +35393,18 @@
     "work/actor-drafts/bestiary/bread_mite_swarm/individual-design-views/front.webp": {
       "bytes": 57882,
       "sha256": "c93d8715966890dab9d0b9fd3c00d52dc9ee26ba2beeb2f45597c8b9b7906e2d"
+    },
+    "work/actor-drafts/bestiary/shutter_gnawer/visual-release.json": {
+      "bytes": 507,
+      "sha256": "900d8723b0d68d1b8b82673c9d6be7ae4ed986a6376fbad1a8fdb2137a568092"
+    },
+    "work/actor-drafts/bestiary/shutter_gnawer/submission.json": {
+      "bytes": 738,
+      "sha256": "cd3ef4c3b8c972dc7d4307e026e256a509a87a28d44bae975eab33dc0a277531"
+    },
+    "work/actor-drafts/bestiary/shutter_gnawer/individual-design-views/front.webp": {
+      "bytes": 72432,
+      "sha256": "4741427933e655352bdeed1722a397b2468cea76bf6dcfe9276daf4bae50fae1"
     }
   }
 }
