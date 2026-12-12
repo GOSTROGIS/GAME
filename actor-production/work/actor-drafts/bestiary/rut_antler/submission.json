@@ -1,0 +1,14 @@
+{
+  "actor": "rut_antler",
+  "group": "enemies",
+  "modelSha256": "29e111e9640a11eba1037b27d3a03dcd67f07c41c464da5eecc9188313e52baa",
+  "portraitSha256": "7f13a9c79bf75938b25c00936e193a27626c4ff9d6dc41a1a66faff5e3ea95e3",
+  "views": {
+    "front": "476ba17aef72b08f145fa0e6e4567f44aa6b6b5d42ccf90355f6e35fab4ca683",
+    "side": "1c3fc021dabed954f99ffa512862b866f66c6afa38cec876ca2d354bf6d74e1a",
+    "rear": "1bd6a404c33da5879ae8d869d6101eb904dc3a320f6ec51a075112c532fb774d",
+    "combat": "e716a7a41716074d51140d1ea3865ca8127ee2e1b429a9740bfde2ec1df7bfa7"
+  },
+  "reviewSha256": "f83688a22bb9fcd4d87fd43a8fadde3238e22f34fd0e8523ffb86d5dfa6c19f9",
+  "webglSha256": "e7f828cafc0e114fa9022580b06368de2b2353a666168eb4952ed9e8d5b97d13"
+}
