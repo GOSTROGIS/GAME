@@ -1,0 +1,14 @@
+{
+  "actor": "brina_shoal",
+  "group": "people",
+  "modelSha256": "9dd8107062f556509ae4c88c85bd6f658b2053e6d4c553f96465ec5aeacc23a7",
+  "portraitSha256": "38b7f1a8d5a942ed561d8b052f5b6ecc2951f6b2e6be491c8a6302de9bc6c27a",
+  "views": {
+    "front": "dd4daac075a0abee0bbe2e96b37dc24cab752ccd75fa6af33d31af6f04352c22",
+    "side": "18f205304a1053eb3dd3f78011d5fdbe1d32e701b9d3063d3d5d7eea73a499a5",
+    "rear": "0c5abd1ef758f547fe8d17632860bd65e40ccb3bbf03ac55452d0a35c6c7d6fa",
+    "combat": "6255b0e0a8733e0ce82094a7a9c35e192d8faa5f120ab7d9b98df515382bf144"
+  },
+  "reviewSha256": "e6dae84d0ea54374a875a5f7d865aac099fec570f8d476e003de47e22b21f260",
+  "webglSha256": "26fd6610d2c610096b075f43f34a6279327dbd666386b5d9cbeec9b4ae3a93a6"
+}
