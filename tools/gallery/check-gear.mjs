@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { slots, bonuses, loadout, readGear, saveGear } from '../../site/fight/gear.mjs';
+import { encounter, step } from '../../site/fight/encounter.mjs';
 import { battleStats } from '../../site/fight/stats.mjs';
 
 async function documentFor(file){
@@ -52,6 +53,21 @@ assert(stats.weight>stats.loadLimit);
 const trained=battleStats('bell-warden',{growth:{endurance:3},gear:bonuses(heavy)});
 assert.equal(trained.weight,trained.loadLimit);
 assert(trained.speed>stats.speed);
+// Check the actual stride and hit, not just the comparison labels.
+for(const gear of [bonuses(),bonuses(heavy),bonuses({head:'reed',shoulders:'alder',wrists:'thread'})]){
+  const world=encounter('knucklelatch',{gear});
+  const expected=battleStats('bell-warden',{gear});
+  world.phase='playing';
+  assert.equal(world.player.hp,expected.hp);
+  const x=world.player.x;
+  step(world,{x:1,z:0},1/60);
+  assert(Math.abs(world.player.x-x-expected.speed/60)<1e-8);
+  world.enemy.x=world.player.x+1.7;
+  world.enemy.z=world.player.z;
+  world.enemy.cooldown=1;
+  for(let frame=0;frame<38;frame++)step(world,{x:0,z:0,attack:!frame},1/60);
+  assert.equal(world.enemy.hp,world.enemy.stats.hp-expected.damage);
+}
 const cache=new Map();
 Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{
   getItem:key=>cache.get(key),setItem:(key,value)=>cache.set(key,value)
