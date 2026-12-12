@@ -1,0 +1,14 @@
+{
+  "actor": "marnie_bale",
+  "group": "people",
+  "modelSha256": "595038c641732422f07a18424ed8b6daaac22981b8f79a83f8ae5804906a87ef",
+  "portraitSha256": "145a9a6a2bd16c572955255873764d783c5617685a2e7994a36acf657ebb9e16",
+  "views": {
+    "front": "1637fe6a4dbc575ad08c8f62783ca15a9382a64da0b5452efc9c2af6fd026c17",
+    "side": "418891662050cc37c5ae4f660acb87eef5a9b5468e052d0adaae337cee0b9b17",
+    "rear": "cf291785afdf725edaef942b56f62ad17d193f89538be02fc0bf48ee8623f69c",
+    "combat": "5328b2c752b3c2afac9ee29d29f6656fcf1d9d6094bbdc91fc4d681580ef8d71"
+  },
+  "reviewSha256": "23c38a1abc216c733ada79d290a9e962ee91b6925a6d229e6508e871ac4bc2e7",
+  "webglSha256": "6089508b3816f7537a4778ecee7379fcd4fdd5a04122ca12cd89df963bee0060"
+}

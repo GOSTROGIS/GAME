@@ -40345,6 +40345,42 @@
     "work/actor-drafts/cast/aden_gull/individual-design-views/combat.webp": {
       "bytes": 63730,
       "sha256": "26ba4175cd87482fe0266a74e73da3ac3eb2bcb5ffea198edd4c238e375345eb"
+    },
+    "work/actor-drafts/cast/marnie_bale/marnie-bale.glb": {
+      "bytes": 9098104,
+      "sha256": "595038c641732422f07a18424ed8b6daaac22981b8f79a83f8ae5804906a87ef"
+    },
+    "work/actor-drafts/cast/marnie_bale/individual-design-views/concept.webp": {
+      "bytes": 141518,
+      "sha256": "145a9a6a2bd16c572955255873764d783c5617685a2e7994a36acf657ebb9e16"
+    },
+    "work/actor-drafts/cast/marnie_bale/visual-release.json": {
+      "bytes": 297,
+      "sha256": "10570bc346098a61bc5ad0eede4291aaff2d67c58c54125c0f1ac0b8e9059062"
+    },
+    "work/actor-drafts/cast/marnie_bale/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "b18fe1e217b4ea3df53ec0e71b718ed7654617eb7cfae8a3bd5f630b6ac11b1c"
+    },
+    "work/actor-drafts/cast/marnie_bale/submission.json": {
+      "bytes": 734,
+      "sha256": "4ca27b8c6a15bc0d25658b19f547b81026a0094eab8d544af28d32de9b3fe25c"
+    },
+    "work/actor-drafts/cast/marnie_bale/individual-design-views/front.webp": {
+      "bytes": 74510,
+      "sha256": "1637fe6a4dbc575ad08c8f62783ca15a9382a64da0b5452efc9c2af6fd026c17"
+    },
+    "work/actor-drafts/cast/marnie_bale/individual-design-views/side.webp": {
+      "bytes": 92008,
+      "sha256": "418891662050cc37c5ae4f660acb87eef5a9b5468e052d0adaae337cee0b9b17"
+    },
+    "work/actor-drafts/cast/marnie_bale/individual-design-views/rear.webp": {
+      "bytes": 77762,
+      "sha256": "cf291785afdf725edaef942b56f62ad17d193f89538be02fc0bf48ee8623f69c"
+    },
+    "work/actor-drafts/cast/marnie_bale/individual-design-views/combat.webp": {
+      "bytes": 75340,
+      "sha256": "5328b2c752b3c2afac9ee29d29f6656fcf1d9d6094bbdc91fc4d681580ef8d71"
     }
   }
 }
