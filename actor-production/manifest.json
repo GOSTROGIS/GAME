@@ -42541,6 +42541,42 @@
     "work/actor-drafts/cast/mera_glade/individual-design-views/combat.webp": {
       "bytes": 71118,
       "sha256": "c81c057b183c723abebaf84ac38766766c06777282d83594c1702981208d5736"
+    },
+    "work/actor-drafts/cast/soren_rooke/soren-rooke.glb": {
+      "bytes": 9338132,
+      "sha256": "a23d1d9ca0d498f48f1b7ec22ca70f3a2fbcd5205379dc220580d177f4e7ee49"
+    },
+    "work/actor-drafts/cast/soren_rooke/individual-design-views/concept.webp": {
+      "bytes": 155272,
+      "sha256": "27ac979106c3c499665810fc5699ba0345cec1480a84288e9ee1e86362c2920f"
+    },
+    "work/actor-drafts/cast/soren_rooke/visual-release.json": {
+      "bytes": 265,
+      "sha256": "d1e3cef3f2d60cb240ab3b746f36033d7f83595adf698077557168a9bd16c937"
+    },
+    "work/actor-drafts/cast/soren_rooke/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "8d5ddc6a89381f8f94ae36169720ce5b23552f023a7a57bd772d0f340621f2f9"
+    },
+    "work/actor-drafts/cast/soren_rooke/submission.json": {
+      "bytes": 734,
+      "sha256": "c31785f70e278b5270f820bcbe8b897f4f19ce8d94e8a20e1d47346bd5f97463"
+    },
+    "work/actor-drafts/cast/soren_rooke/individual-design-views/front.webp": {
+      "bytes": 77838,
+      "sha256": "1f333e26d3c42f246a8ba7081e742bfb328ba0b8be11b7c46058329c0d3c60aa"
+    },
+    "work/actor-drafts/cast/soren_rooke/individual-design-views/side.webp": {
+      "bytes": 68824,
+      "sha256": "2ee22d7493eeade701388d4ffd0361efa6c561fb44a7be4c4e766ba040de7838"
+    },
+    "work/actor-drafts/cast/soren_rooke/individual-design-views/rear.webp": {
+      "bytes": 70352,
+      "sha256": "e8ce4d3573b35c33311fea4fd9df7e49bf1069282aed17d266ff11fca5652bbd"
+    },
+    "work/actor-drafts/cast/soren_rooke/individual-design-views/combat.webp": {
+      "bytes": 72302,
+      "sha256": "2e118ffd7712f3715a389df8b55ab88f647bb1fde65e24c7b8401226d0d33c16"
     }
   }
 }

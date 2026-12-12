@@ -1,0 +1,14 @@
+{
+  "actor": "soren_rooke",
+  "group": "people",
+  "modelSha256": "a23d1d9ca0d498f48f1b7ec22ca70f3a2fbcd5205379dc220580d177f4e7ee49",
+  "portraitSha256": "27ac979106c3c499665810fc5699ba0345cec1480a84288e9ee1e86362c2920f",
+  "views": {
+    "front": "1f333e26d3c42f246a8ba7081e742bfb328ba0b8be11b7c46058329c0d3c60aa",
+    "side": "2ee22d7493eeade701388d4ffd0361efa6c561fb44a7be4c4e766ba040de7838",
+    "rear": "e8ce4d3573b35c33311fea4fd9df7e49bf1069282aed17d266ff11fca5652bbd",
+    "combat": "2e118ffd7712f3715a389df8b55ab88f647bb1fde65e24c7b8401226d0d33c16"
+  },
+  "reviewSha256": "32e3ab988f4ab74abf52d37094d31a460c9869cbc2b00b36a0c29b7cf376d8e6",
+  "webglSha256": "4c938e82fd4708c6b525b978e423c295e462f389e164e2696a137a5ec470e54e"
+}
