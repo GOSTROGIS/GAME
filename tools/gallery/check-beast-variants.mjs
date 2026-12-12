@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        rut_antler:['Polished tine','Old hoof','Autumn iris'],
+        wheelcap_weevil:['Bare metal','Iron oxide','Shell','Wet iron'],
+        axle_crook:['Ochre ruff','Hooked horn','Claw edge','Golden iris'],
         slate_vein_skitter:['White veins','Phosphor root'],
         understep_flitter:['Clouded iris','Lock','Claw','Vessel'],
         brick_dust_borer:['Crushed tile','Dry grout','Old threads'],

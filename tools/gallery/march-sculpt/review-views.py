@@ -961,6 +961,28 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.data.ortho_scale = span
         a = {"front": 0.693, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name in ("rut_antler", "wheelcap_weevil"):
+        p, span, z = (
+            ((0.112, -0.074, 1.155), 2.88, 0.104)
+            if path.name == "rut_antler"
+            else ((-0.113, -0.089, 0.54), 3.073, 0.283)
+        )
+        p = Vector(p)
+        c.data.ortho_scale = span
+        a = {"front": 0.574, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        if path.name == "wheelcap_weevil":
+            a = {"front": -0.355, "side": 0.733, "rear": 2.511, "combat": -1.553}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "axle_crook":
+        p = Vector((0.214, -0.223, 0.821) if name == "combat" else (0, -0.074, 0.792))
+        c.data.ortho_scale = 4.22 if name == "combat" else 3.296
+        a, z = {
+            "front": (0.777, 0.211),
+            "side": (1.57, 0.17),
+            "rear": (2.974, 0.233),
+            "combat": (0.676, 0.309),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "borin_dace": (129, 42, 76, 21, 98, 67),
+    "clara_tuff": (102, 36, 54, 18, 76, 58),
+    "asha_burr": (92, 36, 56, 18, 76, 56),
+    "rut_antler": (118, 38, 76, 21, 90, 66),
+    "wheelcap_weevil": (94, 28, 72, 20, 68, 58),
+    "axle_crook": (96, 30, 80, 20, 76, 56),
     "rolm_thaw": (119, 48, 84, 24, 103, 65),
     "lissi_dell": (96, 34, 60, 18, 72, 54),
     "evan_truss": (98, 34, 56, 18, 74, 54),
@@ -241,6 +247,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "borin_dace",
+    "clara_tuff",
+    "asha_burr",
+    "rut_antler",
+    "wheelcap_weevil",
+    "axle_crook",
     "rolm_thaw",
     "lissi_dell",
     "evan_truss",
@@ -464,6 +476,9 @@ else:
 
 
 grips = {
+    "borin_dace": [("Hand.1", "Implement"), ("Hand.-1", "Pull")],
+    "clara_tuff": [("Hand.-1", "Implement"), ("Hand.1", "Wring")],
+    "asha_burr": [("Hand.-1", "Last")],
     "rolm_thaw": [("Hand.1", "Implement"), ("Hand.-1", "Port")],
     "lissi_dell": [("Hand.-1", "Brush"), ("Hand.1", "Pane")],
     "evan_truss": [("Hand.-1", "Implement")],
@@ -3302,6 +3317,76 @@ for name, count in timings.items():
             assert paws[:, 1, 3].argmin() == 41
             assert abs(paws[41, 0, 3]) < 0.063 and paws[41, 1, 3] < -1.46
             assert 0.64 < paws[41, 2, 3] < 0.78
+
+    if actor == "asha_burr" and name == "Attack":
+        hit = np.array(frames[31]["Ferrule.0"]).reshape(4, 4)
+        assert np.max(abs(hit[:3, 3] - [0, -1.68, 1.04])) < 0.002
+        assert "Braid" in moving and all(f"Ferrule.{i}" in moving for i in range(1))
+
+    if actor == "wheelcap_weevil" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        b = -0.83775804
+        beak = track("Rostrum")
+        tip = (
+            beak
+            @ np.linalg.inv(beak[0])
+            @ np.array([np.sin(b) * 1.169, -np.cos(b) * 1.169, 0.056, 1])
+        )
+        d = tip[:, 0] * np.sin(b) - tip[:, 1] * np.cos(b)
+        hub = track("Wheel")
+        roll = track("Root")
+        print(
+            "Tip", d.argmax(), d[44], tip[44, 2], "Hub", hub[32, 2, 3], roll[32, 2, 3]
+        )
+        assert d.argmax() == 44 and d[44] > 2.27 and 0.138 < tip[44, 2] < 0.216
+        assert hub[32, 2, 3] + 0.47 < roll[32, 2, 3]
+        world = hub[:21, :3, :3] @ np.linalg.inv(hub[0, :3, :3])
+        assert np.min(np.trace(world, axis1=1, axis2=2)) < -0.88
+
+    if actor == "axle_crook":
+
+        def limb(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)[:, :3, 3]
+
+        for end in ("Fore", "Hind"):
+            for side in (-1, 1):
+                chain = np.array(
+                    [
+                        limb(f"{end}.{side}" + part)
+                        for part in ("", ".Lower", ".Hock", ".Foot")
+                    ]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        if name == "Attack":
+            pivot = limb("Hind.1.Foot")
+            assert np.ptp(pivot, axis=0).max() < 1e-4
+            reach = limb("Fore.1.Foot")
+            assert reach[22, 0] > 0.56 and abs(reach[36, 0]) < 0.05
+            assert reach[36, 1] < -1.92 and reach[36, 2] > 0.59
+            assert limb("Hind.1")[22, 2] + 0.17 < limb("Hind.-1")[22, 2]
+
+    if actor == "rut_antler" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        tine = track("Tine") @ np.linalg.inv(
+            np.array(rig.data.bones["Tine"].matrix_local)
+        )
+        tip = tine @ np.array([0.801, -0.907, 2.31, 1])
+        assert tip[:, 1].argmin() == 39 and abs(tip[39, 0]) < 0.012
+        assert tip[39, 1] < -2.18 and 1.26 < tip[39, 2] < 1.3
+        assert tip[24, 0] > 0.94 and tip[43, 0] < -0.09
+        for side in (-1, 1):
+            for leg in ("Fore", "Hind"):
+                foot = track(f"{leg}.{side}.Foot")
+                assert np.ptp(foot[38:49, :3, 3], axis=0).max() < 0.001
     if actor == "rolm_thaw":
         if name != "Move":
             assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
@@ -3319,3 +3404,13 @@ for name, count in timings.items():
             tip = ribbon[:, :3, 3] + 0.2256 * ribbon[:, :3, 1]
             assert tip[:, 1].argmin() == 34
             assert abs(tip[34, 0]) < 0.07 and tip[34, 1] < -1.69
+
+    if actor == "borin_dace":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            wheel = np.array([f["Wheel"] for f in frames]).reshape(-1, 4, 4)
+            tip = wheel[:, :3, 3]
+            assert tip[:, 1].argmin() == 38
+            assert abs(tip[38, 0]) < 0.06 and tip[38, 1] < -1.5
+            assert 0.29 < tip[38, 2] < 0.34

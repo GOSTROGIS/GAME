@@ -347,9 +347,9 @@ for s in (-1, 1):
 # bones, which reach into the hanging cape.
 for s in (-1, 1):
     a, b = (
-        (V((-0.292, -0.124, 0.971)), V((-0.238, -0.179, 0.984)))
+        (V((-0.292, -0.137, 0.971)), V((-0.238, -0.179, 0.984)))
         if s < 0
-        else (V((0.396, -0.117, 0.969)), V((0.352, -0.168, 0.977)))
+        else (V((0.396, -0.134, 0.969)), V((0.352, -0.168, 0.977)))
     )
     axis = (b - a).normalized()
     x = axis.cross(Z).normalized()
@@ -376,7 +376,8 @@ for s in (-1, 1):
         p.grid(ribbon, 36, 6, silk if i else red)
         for v in (0, 1):
             line(lambda t: ribbon(t, v), 0.0018, gold, axis, 36)
-    c = a.lerp(b, 0.514) + normal * 0.043
+    c = a.lerp(b, 0.514) + normal * 0.048
+    bar(c - normal * 0.013, c, 0.007, bronze)
     rosette(c, z, normal, 0.023)
     for i in (-1, 1):
 
@@ -403,7 +404,8 @@ for s in (-1, 1):
         )
     for i in range(10):
         p.bead(sleeve(i / 10, 0.38), 0.0041, gold)
-    c = a.lerp(b, 0.526) + normal * 0.042
+    c = a.lerp(b, 0.526) + normal * 0.046
+    bar(c - normal * 0.011, c, 0.007, bronze)
     tablet(c, axis * 0.024, z * 0.031, normal * 0.0048, bronze)
     for i in (-1, 1):
         for j in (-1, 1):

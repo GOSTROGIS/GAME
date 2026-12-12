@@ -145,7 +145,12 @@ async function boot(){
   stone(20,.21,13,0,-.18,0,0x303735);
   const slate=await new T.TextureLoader().loadAsync('assets/sill-yard.webp');
   slate.colorSpace=T.SRGBColorSpace;slate.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
-  const floor=new T.Mesh(new T.PlaneGeometry(16.5,11),new T.MeshStandardMaterial({map:slate,color:0x9daba4,roughness:.98}));
+  // Reflect the outer slate beyond the rail for wide camera views. The original
+  // 16.5 by 11 center still samples [0,1] on each axis, preserving the painted rings.
+  slate.wrapS=slate.wrapT=T.MirroredRepeatWrapping;
+  slate.repeat.set(2,2);
+  slate.offset.set(-.5,-.5);
+  const floor=new T.Mesh(new T.PlaneGeometry(33,22),new T.MeshStandardMaterial({map:slate,color:0x9daba4,roughness:.98}));
   floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;floor.position.y=-.015;scene.add(floor);
   for(const z of [-3.55,3.55])stone(10.5,.12,.17,0,.01,z,0x423e33);
   for(const x of [-5.2,5.2])stone(.17,.12,7.25,x,.01,0,0x423e33);
@@ -360,7 +365,7 @@ async function boot(){
       const since=last?.time??0;
       lane.position.set(e.x,0,e.z);lane.rotation.y=e.angle;
       lane.translateX(strike.offset);
-      fill.material.opacity=pulse?.86:.19+.25*(e.age-since)/(strike.time-since);
+      fill.material.opacity=pulse?.42:.14+.15*(e.age-since)/(strike.time-since);
     }
     enemyLanding(e);playerLanding(p);
     arc.visible=!e.landing&&!e.stats.halfWidth&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';

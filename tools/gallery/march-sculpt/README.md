@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Asha Burr | factionless | burr.py | Head and Braid |
+| Borin Dace | factionless | dace.py | Head and Wheel |
+| Clara Tuff | factionless | tuff.py | Head and Towel.3 |
+| Rut Antler | enemy | rut.py | Head and Tine |
+| Wheelcap Weevil | enemy | weevil.py | Head and Wheel |
+| Axle Crook | enemy | crook.py | Head and Fore.1.Foot |
 | Lissi Dell | factionless | dell.py | Head and Lamp |
 | Rolm Thaw | factionless | thaw.py | Head and Block.1 |
 | Evan Truss | factionless | truss.py | Head and Light |
@@ -258,6 +264,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Asha Burr](../../../docs/animation/asha-burr.gif) | She sweeps the cobbler’s stick out and touches the lane with its ferrule on 31. |
+| [Borin Dace](../../../docs/animation/borin-dace.gif) | The spare wheel drops out of its harness and rolls toward the mark on 38. |
+| [Clara Tuff](../../../docs/animation/clara-tuff.gif) | She brings the scrubbing stone to one shoulder before the push on 28. |
+| [Rut Antler](../../../docs/animation/rut-antler.gif) | The stag banks its head and steps into the sweep. The long tine crosses the center on 39. |
+| [Wheelcap Weevil](../../../docs/animation/wheelcap-weevil.gif) | The hub winds up before the roll on 44. |
+| [Axle Crook](../../../docs/animation/axle-crook.gif) | The low hip drops before the long stride on 36. |
 | [Lissi Dell](../../../docs/animation/lissi-dell.gif) | Six golden steps spill from the lantern. The first arrives on 34. |
 | [Rolm Thaw](../../../docs/animation/rolm-thaw.gif) | The block of ice tilts in the grips and swings out on 44. |
 | [Evan Truss](../../../docs/animation/evan-truss.gif) | Two overhead taps precede the sweep on 29. |
@@ -502,11 +514,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in lissi_dell rolm_thaw evan_truss neve_wren juna_hem fira_clove otto_lint damar_root pia_loam elior_thimble iris_jut viko_plank enna_hake solvi_reel faron_lusk wenna_slip gerrit_pool ludo_quay tess_drail sana_blot aden_gull marnie_bale kito_varn vaila_dray orrel_lash hetty_greyfin faye_lorn brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in asha_burr borin_dace clara_tuff lissi_dell rolm_thaw evan_truss neve_wren juna_hem fira_clove otto_lint damar_root pia_loam elior_thimble iris_jut viko_plank enna_hake solvi_reel faron_lusk wenna_slip gerrit_pool ludo_quay tess_drail sana_blot aden_gull marnie_bale kito_varn vaila_dray orrel_lash hetty_greyfin faye_lorn brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in slate_vein_skitter understep_flitter brick_dust_borer floodchain_haunt sump_jaw mildew_lantern threadbare_mouser grate_shadow copper_pipe_crawler mortar_slug slipway_gull pulley_widow foghorn_wailer hull_rasp chainclaw_lobster coil_sail_adder bilge_glutton rope_rat_kinglet ballast_brawler docklamp_mosquito shingle_snatcher rip_current_eel brineglass_limpet surf_scraper shoreline_auger paddlejaw_diver kelp_cloak_crane spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in rut_antler wheelcap_weevil axle_crook slate_vein_skitter understep_flitter brick_dust_borer floodchain_haunt sump_jaw mildew_lantern threadbare_mouser grate_shadow copper_pipe_crawler mortar_slug slipway_gull pulley_widow foghorn_wailer hull_rasp chainclaw_lobster coil_sail_adder bilge_glutton rope_rat_kinglet ballast_brawler docklamp_mosquito shingle_snatcher rip_current_eel brineglass_limpet surf_scraper shoreline_auger paddlejaw_diver kelp_cloak_crane spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

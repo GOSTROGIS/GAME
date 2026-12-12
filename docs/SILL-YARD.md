@@ -148,6 +148,14 @@ Compare the [player strikes](yard-flood-players.jpg) and [opponent strikes](yard
 
 Compare the [player strikes](yard-brick-players.jpg) and [opponent strikes](yard-brick.jpg).
 
+### The wheel rut
+
+[Play as Asha Burr against Rut Antler](https://gostrogis.github.io/GAME/fight/?player=asha_burr&opponent=rut_antler). The stag dips its head to one side. Step clear of the wide arc before the second hoof lands.
+
+[Play as Axle Crook against Wheelcap Weevil](https://gostrogis.github.io/GAME/fight/?player=axle_crook&opponent=wheelcap_weevil). Watch the wheel on its back. Cross the rut while it spins up.
+
+Compare the [player strikes](yard-rut-players.jpg) and [opponent strikes](yard-rut.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

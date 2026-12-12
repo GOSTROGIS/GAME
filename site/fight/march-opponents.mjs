@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  asha_burr: [31, 2.5, 0, 2.15, 'Asha lifts the cobbler’s stick. Back out of the sweep.', .83],
+  borin_dace: [38, 2.59, 0, 2.22, 'The spare wheel turns. Cross its path.', .56],
+  clara_tuff: [28, 1.67, 0, 2.18, 'The stone comes to the shoulder. Sidestep the shove.', .76],
+  rut_antler: [39, 2.59, 0, 2.26, 'An antler scrapes the bank. Leave the outside lane clear.', 1.18],
+  wheelcap_weevil: [44, 2.49, -48, 1.15, 'The hub spins. Step across the rut before the roll.', .6],
+  axle_crook: [36, 2.96, 0, 1.74, 'It rocks over the low hip. Move toward the longer stride.', 1.17],
   lissi_dell: [34, 2.35, 0, 2.15, 'The lantern panes turn. Dodge the golden stairs.', .59],
   rolm_thaw: [44, 2.05, 0, 2.23, 'The block tilts in the tongs. Sidestep the ice.', .74],
   evan_truss: [29, 2.05, 0, 2.22, 'Two taps overhead. Back away from the diagonal sweep.', .7],

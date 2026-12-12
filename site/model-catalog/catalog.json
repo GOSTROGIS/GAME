@@ -1,5 +1,5 @@
 {
-  "revision": "ce37e32a5864cdce55ff1da7eb46ef31f2225c89",
+  "revision": "b78f9b198937162a56e532813e17c203279a8323",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4403,24 +4403,24 @@
     },
     "cast/alma_tern": {
       "model": "work/actor-drafts/cast/alma_tern/alma-tern.glb",
-      "bytes": 4169708,
-      "sha256": "f0f2dff19df8bdc076179b793ec6e2875f26155b69d6a52ef631a9bdea0224b5",
+      "bytes": 21769672,
+      "sha256": "c83e3be0d11f90e46354fc4c979f5fd99647379aabc7341b83ef3878a5045f4e",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "aa48fac9c5521f5ed6d004612b33a23a38424c4e",
-        "timestamp": 1797080838
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
       }
     },
     "cast/joss_ell": {
       "model": "work/actor-drafts/cast/joss_ell/joss-ell.glb",
-      "bytes": 7407684,
-      "sha256": "fa3e777abe534845c870b421c487d6c019ac65a8c7324fbb8ef2b85bdc334e9d",
+      "bytes": 10672376,
+      "sha256": "908696d2dcb765c23aa87e4dda50a113795b24fb8fa97c3aa241c8936e8d492c",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "ce14441461943a54ba6aacf0a4be0e3331c0b031",
-        "timestamp": 1797081065
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
       }
     },
     "bestiary/cinder_snout": {
@@ -4623,13 +4623,13 @@
     },
     "cast/mavis_latch": {
       "model": "work/actor-drafts/cast/mavis_latch/mavis-latch.glb",
-      "bytes": 5159512,
-      "sha256": "a0c70b9b0eccfe56a4293741cc4b1fe51609f24d2341babc795928edcb4e7d50",
+      "bytes": 7930740,
+      "sha256": "d70ff78aac4ec52d9fab12c93acfde5d93a219858c4a4a01d4c0acec8e9a0dde",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "c5f35db199cc93ea0ae6afac740d20cee4ff9ed3",
-        "timestamp": 1797080986
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
       }
     },
     "cast/harl_tench": {
@@ -6599,6 +6599,72 @@
       "studio": {
         "commit": "ce37e32a5864cdce55ff1da7eb46ef31f2225c89",
         "timestamp": 1797114691
+      }
+    },
+    "cast/asha_burr": {
+      "model": "work/actor-drafts/cast/asha_burr/asha-burr.glb",
+      "bytes": 7795972,
+      "sha256": "b002d12f502b190fe5726b0c58299a6223b3bd074c058c67b8ccff1eb8c86d78",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
+      }
+    },
+    "cast/borin_dace": {
+      "model": "work/actor-drafts/cast/borin_dace/borin-dace.glb",
+      "bytes": 9519164,
+      "sha256": "775037ad558ad37780c53bfd04930a0bfe9f6910c9ad843c81a59f9326a1d594",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
+      }
+    },
+    "cast/clara_tuff": {
+      "model": "work/actor-drafts/cast/clara_tuff/clara-tuff.glb",
+      "bytes": 16503928,
+      "sha256": "b775c3fc45f1e2012b2c000a6d2cdc06bcaaf7f380fb6d56d559c5025632135c",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
+      }
+    },
+    "bestiary/rut_antler": {
+      "model": "work/actor-drafts/bestiary/rut_antler/rut-antler.glb",
+      "bytes": 7779588,
+      "sha256": "29e111e9640a11eba1037b27d3a03dcd67f07c41c464da5eecc9188313e52baa",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
+      }
+    },
+    "bestiary/wheelcap_weevil": {
+      "model": "work/actor-drafts/bestiary/wheelcap_weevil/wheelcap-weevil.glb",
+      "bytes": 4334944,
+      "sha256": "e93f599db1c836c5ef4ede86c10958fe7cdad446b6cb28bd4c3c9c6f1be5e899",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
+      }
+    },
+    "bestiary/axle_crook": {
+      "model": "work/actor-drafts/bestiary/axle_crook/axle-crook.glb",
+      "bytes": 9371492,
+      "sha256": "90fcccc6dd0dee8343e3d52f2d24196298db7268b6949478b0171028252a28df",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b78f9b198937162a56e532813e17c203279a8323",
+        "timestamp": 1797116201
       }
     }
   }

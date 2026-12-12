@@ -1198,5 +1198,41 @@
     "panel": 4,
     "sha256": "c0df9a515e26fa5f302a5cf44afa11b20dc5231f146de23041f57322a6fb93cc",
     "sourceSha256": "e04f2d1cbfe2f97c2f29e380e53b5b3e8ad592007dedd854fc92081872a1afce"
+  },
+  "asha_burr": {
+    "folio": 46,
+    "panel": 1,
+    "sha256": "2e9390ff99dff14ff556e4bc7d6208a0afa515aa93b8cafbd3c97af6ac36488d",
+    "sourceSha256": "a60d2cfaca1ff9d580c49f9d58cdc9afae91a5573fbd2bcf61dbc62aa51ea0c1"
+  },
+  "borin_dace": {
+    "folio": 46,
+    "panel": 2,
+    "sha256": "4570ea723836867d6b814755a3c8f328c9ed373949523a1a6512c9b2f317b1f9",
+    "sourceSha256": "a60d2cfaca1ff9d580c49f9d58cdc9afae91a5573fbd2bcf61dbc62aa51ea0c1"
+  },
+  "clara_tuff": {
+    "folio": 47,
+    "panel": 1,
+    "sha256": "7fa11cfc54ad47a1767d030433d34652c023eebe98273226eabe07b05f2cd307",
+    "sourceSha256": "14995f0142b5ce0041bc7e9f42b015ec6fc7673c06c30ba702f4ebb3abf9d169"
+  },
+  "rut_antler": {
+    "folio": 46,
+    "panel": 3,
+    "sha256": "7f13a9c79bf75938b25c00936e193a27626c4ff9d6dc41a1a66faff5e3ea95e3",
+    "sourceSha256": "a60d2cfaca1ff9d580c49f9d58cdc9afae91a5573fbd2bcf61dbc62aa51ea0c1"
+  },
+  "wheelcap_weevil": {
+    "folio": 46,
+    "panel": 4,
+    "sha256": "78ca47e964992133d609ba086a7b7b8ef4b6458a899246e1e235f2db13bb588c",
+    "sourceSha256": "a60d2cfaca1ff9d580c49f9d58cdc9afae91a5573fbd2bcf61dbc62aa51ea0c1"
+  },
+  "axle_crook": {
+    "folio": 47,
+    "panel": 3,
+    "sha256": "62486e4da2414ca8de72bf9d0a1535491fa0e8b6e0f0c29a0a7e956dbb803cf5",
+    "sourceSha256": "14995f0142b5ce0041bc7e9f42b015ec6fc7673c06c30ba702f4ebb3abf9d169"
   }
 }

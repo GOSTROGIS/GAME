@@ -16,6 +16,22 @@ export const registerArt = new Map([
     house: 'ninth_hour',
     alt: 'Black water runs from a brass drain in the chest of a blind ox. A torn white sleeve floats in a green glass horn.',
   }],
+  ['halon_breck', {
+    house: 'pelt_court',
+    alt: 'A pine marten holds up a red wax impression under a ruined arch. Three copper thimbles hang from each turned cuff.',
+  }],
+  ['vessa_spurway', {
+    house: 'pelt_court',
+    alt: 'A hind in a mourning coat holds up a wagon nail at the ford. A brass trumpet hangs against her skirt.',
+  }],
+  ['the_long_father', {
+    house: 'ninth_hour',
+    alt: 'A smile shows inside a split goat muzzle. Scarlet cords suspend an iron halo between thorny arms. A covered cart waits beyond the arch.',
+  }],
+  ['hush_ape', {
+    house: 'ninth_hour',
+    alt: 'A white-maned ape holds up two palms beside the ward door. A little red ear grows from each palm.',
+  }],
   ['maud_trefoil', {
     house: 'pelt_court',
     alt: 'A silver badger in an oxblood gown carries sealed petitions and a brass pan dripping red wax.',

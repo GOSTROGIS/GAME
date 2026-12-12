@@ -57,7 +57,7 @@ bmesh.ops.delete(
 bm.to_mesh(m)
 bm.free()
 hair = [
-    material("Chestnut " + str(i), tuple(x * k for x in (0.035, 0.014, 0.008)))
+    material("Chestnut " + str(i), tuple(x * k for x in (0.023, 0.008, 0.004)))
     for i, k in enumerate((0.38, 0.65, 0.93, 1.5, 2.1))
 ]
 rng = random.Random(316)
@@ -69,7 +69,7 @@ def local(x, y, z):
 
 def cap(t, v):
     a = 2 * pi * t
-    b = v * (1.62 - 0.75 * cos(a) + 0.09 * cos(3 * a))
+    b = v * (1.62 - 0.78 * cos(a) - 0.018 * cos(3 * a))
     return local(
         0.076 * sin(a) * sin(b), 0.078 * cos(a) * sin(b) - 0.003, 0.093 * cos(b) + 0.011
     )
@@ -88,43 +88,114 @@ def bun(t, v):
 
 
 grid("Pinned knot", bun, 44, 22, hair[1])
-for i in range(94):
-    t = i / 94
-    phase = rng.random() * 6.28
+# Sweep the waves away from a short, off-centre part. Vary the paths
+# around each temple together so neighboring strands follow the comb.
+for side in (-1, 1):
+    for j in range(46):
+        v = (j + 0.5) / 46
+        phase = rng.uniform(0, 2 * pi)
 
-    def lock(u):
-        a = t + 0.039 * sin(4 * u + phase) + 0.12 * (1 - u)
-        return cap(a, 0.11 + 0.92 * u) + turn @ up * (0.006 * sin(11 * u + phase))
+        def sweep(u):
+            a = (
+                side * (0.008 + 0.47 * u)
+                + 0.029 * (1 - u)
+                + 0.008 * sin(15 * u + 4 * v) * sin(pi * u)
+            )
+            q = 0.064 + 0.906 * v + 0.055 * sin(13 * u + v * 4) * sin(pi * u)
+            return cap(a, q) + turn @ up * (
+                0.002 + 0.006 * sin(9 * u + phase) * sin(pi * u)
+            )
 
-    tube(
-        "Swept wave",
-        lock,
-        lambda u: 0.0004 + 0.007 * sin(pi * u) ** 0.5,
-        rng.choice(hair[:4]),
-        24,
-    )
-for i in range(36):
-    t = i / 36
+        tube(
+            "Combed wave",
+            sweep,
+            lambda t: 0.00018 + (0.0034 + 0.0018 * v) * sin(pi * t) ** 0.45,
+            rng.choice(hair[:4]),
+            42,
+        )
+        for k in range(3):
+
+            def thread(t):
+                return sweep(t) + turn @ (
+                    up * (0.0044 + 0.001 * sin(t * 14 + k)) + right * 0.0019 * (k - 1)
+                )
+
+            tube(
+                "Chestnut highlight",
+                thread,
+                lambda t: 0.00065 * sin(pi * t) ** 0.4,
+                rng.choice(hair),
+                32,
+            )
+# Twist from the crown around the coil with no exposed patch at the nape.
+for i in range(92):
+    t = i / 92
+    rev = rng.uniform(0.35, 0.42)
     tube(
         "Coil",
-        lambda u: bun(t + 0.17 * sin(4 * u + t * 9), u),
-        lambda u: 0.002 + 0.007 * sin(pi * u),
+        lambda u: bun(t + u * rev + 0.018 * sin(9 * u + 5 * t), u),
+        lambda u: 0.0003 + 0.0052 * sin(pi * u) ** 0.72,
         rng.choice(hair),
-        24,
+        32,
     )
-for side in [-1, 1]:
-    for j in range(6):
+for side in (-1, 1):
+    for j in range(15):
         a = rng.uniform(0, 6.28)
 
         def curl(u):
             return local(
-                side * (0.056 + 0.009 * sin(12 * u + a) + 0.005 * j),
-                0.043 - 0.036 * u + 0.008 * cos(12 * u + a),
-                0.067 - u * (0.069 + 0.009 * j),
+                side
+                * (
+                    0.045 + 0.011 * sin(15 * u + a) + 0.0014 * j + 0.024 * sin(2.45 * u)
+                ),
+                0.041 - 0.049 * u + 0.009 * cos(13 * u + a),
+                0.076 - u * (0.104 + 0.0037 * j) + 0.006 * sin(15 * u + a),
             )
 
         tube(
-            "Loose tendril", curl, lambda u: 0.004 * (1 - u) + 0.0004, rng.choice(hair)
+            "Loose tendril",
+            curl,
+            lambda u: 0.0028 * (1 - u) ** 0.75 * min(1, u * 9) + 0.00004,
+            rng.choice(hair),
+            46,
+        )
+    for j in range(18):
+        a = rng.uniform(0, 6.28)
+
+        def nape(u):
+            return local(
+                side * (0.054 + 0.011 * sin(17 * u + a) + 0.007 * cos(a + 3 * u)),
+                -0.047 + 0.013 * cos(17 * u + a),
+                0.016 - (0.093 + 0.002 * j) * u,
+            )
+
+        tube(
+            "Nape curl",
+            nape,
+            lambda u: 0.003 * (1 - u) ** 0.6 * min(1, u * 6) + 0.00005,
+            rng.choice(hair[:4]),
+            31,
+        )
+# Fine flyaways break the rolled outline and cover the hairline.
+for side in (-1, 1):
+    for j in range(38):
+        a = rng.uniform(-0.45, 0.45)
+        drift = rng.uniform(0.78, 1.3)
+
+        def wisp(t):
+            angle = side * (0.63 + t * 1.42 + a * 0.49)
+            return local(
+                0.079 * sin(angle),
+                0.079 * cos(angle) - 0.009,
+                0.074 - 0.086 * t * drift + 0.009 * sin(16 * t + 11 * a),
+            )
+
+        tube(
+            "Fine loose wave",
+            wisp,
+            lambda t: 0.0015 * sin(t * pi) ** 0.45,
+            rng.choice(hair),
+            36,
         )
 for side in [-1, 1]:
 

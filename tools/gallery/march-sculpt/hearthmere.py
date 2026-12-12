@@ -135,9 +135,9 @@ if alma:
         "Spine",
         "Head",
         (0.066, 0.02, 1.401),
-        (0.056, -0.008, 1.556),
-        0.061,
-        0.046,
+        (0.054, 0.004, 1.55),
+        0.056,
+        0.051,
         skin,
     )
     bridge(
@@ -179,6 +179,385 @@ if alma:
         0.033,
         skin,
     )
+    # The original belt hand was painted on twelve vertices. Carry the
+    # metacarpals around the apron, with the thumb hooked over the belt.
+    bm = bmesh.new()
+    bm.from_mesh(body.data)
+    bmesh.ops.delete(
+        bm,
+        geom=[
+            v
+            for v in bm.verts
+            if 517 <= v.index <= 634
+            or 5069 <= v.index < 5577
+            or 1912 <= v.index < 2488
+            or 6501 <= v.index < 6645
+        ],
+        context="VERTS",
+    )
+    bm.to_mesh(body.data)
+    bm.free()
+    palm = scene["skin"]
+    nail = material("Buff nail", (0.338, 0.178, 0.117))
+
+    def volume(name, loc, size, mat):
+        def pt(t, v):
+            a, b = t * 2 * pi, v * pi
+            return V(loc) + V(
+                (size[0] * cos(a) * sin(b), size[1] * sin(a) * sin(b), size[2] * cos(b))
+            )
+
+        brush.grid(name, pt, 28, 16, mat)
+
+    brush.bone = "Hand.1"
+    volume("Belt palm", (0.22, -0.129, 1.102), (0.043, 0.022, 0.034), palm)
+    bridge(
+        "Forearm.1",
+        "Hand.1",
+        (0.398, -0.015, 1.235),
+        (0.236, -0.119, 1.109),
+        0.058,
+        0.03,
+        palm,
+    )
+    for j, keyname in enumerate(("Index", "Middle", "Ring", "Little", "Thumb")):
+        brush.bone = keyname + ".1"
+        a = V((0.197 + 0.005 * j, -0.14 - 0.002 * j, 1.124 - 0.015 * j))
+        b = a + V((-0.026, -0.017, 0.003))
+        c = b + V((-0.027, -0.011, -0.007 - 0.004 * j))
+        d = V(
+            (0.125 + (0.005, -0.002, 0.01, 0.028)[min(j, 3)], -0.166, 1.121 - 0.019 * j)
+        )
+        if j == 4:
+            a, b, c, d = map(
+                V,
+                [
+                    (0.24, -0.099, 1.122),
+                    (0.221, -0.121, 1.156),
+                    (0.194, -0.118, 1.154),
+                    (0.177, -0.108, 1.145),
+                ],
+            )
+
+        def phalanx(t):
+            return (
+                a * (1 - t) ** 3
+                + b * (3 * t * (1 - t) ** 2)
+                + c * (3 * t * t * (1 - t))
+                + d * t**3
+            )
+
+        def thickness(t):
+            return (
+                (0.0106 - 0.00048 * j + 0.003 * (j == 4))
+                * (1 - 0.32 * t + 0.056 * cos(t * 4 * pi))
+                * min(1, (12 * (1 - t)) ** 0.5)
+            )
+
+        brush.tube("Relaxed digit", phalanx, thickness, palm, 32)
+        volume("Knuckle", phalanx(0.2), (0.011, 0.009, 0.009), palm)
+        volume(
+            "Nail",
+            phalanx(0.86) - Y * (thickness(0.86) - 0.0003),
+            (0.005, 0.0012, 0.0036),
+            nail,
+        )
+    # Pull cloth over the working elbow. Three overlapping rolled turns
+    # stay on the upper arm while the lower cuff follows the peel.
+    brush.bone = "Arm.-1"
+    linen_high = material("Faded rolled linen", (0.157, 0.101, 0.069))
+    linen_low = material("Flax seam", (0.113, 0.068, 0.044))
+    elbow = V((-0.26, -0.084, 1.22))
+    axis = V((0.138, 0.093, 0.183)).normalized()
+    side = axis.cross(Y).normalized()
+    inward = axis.cross(side)
+    volume("Elbow lining", elbow, (0.079, 0.081, 0.071), suede)
+    for k in range(3):
+
+        def rolled(u, v):
+            a, b = 2 * pi * u, 2 * pi * v
+            radius = (
+                0.083
+                + 0.003 * k
+                + 0.011 * cos(b)
+                + 0.003 * sin(8 * a + k * 0.55)
+                + 0.003 * cos(a * 5 - b)
+            )
+            level = 0.011 + 0.029 * k + 0.021 * sin(b) + 0.009 * sin(3 * a + k * 0.5)
+            return elbow + axis * level + (side * cos(a) + inward * sin(a)) * radius
+
+        brush.grid("Folded linen", rolled, 80, 24, linen_high)
+        brush.tube(
+            "Turned hem", lambda t: rolled(t, 0.89), lambda t: 0.0019, linen_low, 64
+        )
+        for j in range(32):
+            brush.tube(
+                "Hemming stitch",
+                lambda u: rolled((j + u * 0.6) / 32, 0.93),
+                lambda t: 0.00085,
+                seam,
+                4,
+            )
+    for label, start, end in (
+        ("Arm.-1", V((-0.115, 0.021, 1.388)), elbow),
+        ("Arm.1", V((0.242, 0.026, 1.387)), V((0.397, -0.012, 1.239))),
+    ):
+        brush.bone = label
+        axis = (end - start).normalized()
+        side = axis.cross(Y).normalized()
+        inward = axis.cross(side)
+
+        def puff(t, v):
+            a = t * pi * 2
+            h = (v - 0.3) / 0.83
+            r = 0.088 * (1 - max(0, -h * 2.63) ** 2) ** 0.5
+            r *= (
+                1
+                + 0.09 * cos(9 * a + v * 2 + 0.5 * sin(a * 4))
+                + 0.039 * cos(16 * v + sin(a * 5))
+                - 0.15 * max(0, h)
+            )
+            return start.lerp(end, h) + (side * cos(a) + inward * sin(a)) * r
+
+        brush.grid("Gathered shoulder", puff, 92, 56, linen_high)
+        volume("Shoulder head", start, (0.082, 0.082, 0.08), linen)
+        for k in range(9):
+            brush.tube(
+                "Flax tuck",
+                lambda u: puff((k - 0.3 * u) / 9, 0.26 + 0.69 * u),
+                lambda t: 0.00195 * sin(pi * t),
+                linen_low,
+                44,
+            )
+        if label == "Arm.1":
+            elbow = end
+            volume("Apron side elbow", end, (0.065, 0.071, 0.068), palm)
+            axis = -axis
+            for k in range(3):
+                brush.grid("Folded linen", rolled, 80, 24, linen_high)
+                brush.tube(
+                    "Turned hem",
+                    lambda t: rolled(t, 0.89),
+                    lambda t: 0.0019,
+                    linen_low,
+                    64,
+                )
+                for j in range(32):
+                    brush.tube(
+                        "Hemming stitch",
+                        lambda u: rolled((j + u * 0.6) / 32, 0.93),
+                        lambda t: 0.00085,
+                        seam,
+                        4,
+                    )
+    # Pick out the tucked selvedge and the baker's tally on the right cuff.
+    brush.bone = "Arm.1"
+    faded = material("Faded madder", (0.105, 0.031, 0.018))
+    k = 1
+    for j in range(2):
+        brush.tube(
+            "Dyed thread",
+            lambda t: rolled(t, 0.012 + 0.025 * j),
+            lambda t: 0.0015,
+            faded,
+            80,
+        )
+    for j in range(5):
+        brush.tube(
+            "Baker's mark",
+            lambda t: rolled(0.277 + j * 0.012 + 0.005 * t, 0.83 + 0.18 * t),
+            lambda t: 0.0014,
+            seam,
+            8,
+        )
+    brush.bone = "Forearm.1"
+    for j in range(3):
+
+        def tie(u):
+            axis = V((-0.162, -0.104, -0.126)).normalized()
+            across = axis.cross(Z).normalized()
+            other = axis.cross(across)
+            return (
+                V((0.266, -0.1, 1.133))
+                + axis * (j * 0.008 - 0.01)
+                + (across * cos(2 * pi * u) + other * sin(2 * pi * u))
+                * (0.042 - 0.001 * j)
+            )
+
+        brush.tube(
+            "Apron cord", tie, lambda t: 0.0045, linen_low if j != 1 else faded, 48
+        )
+    # A continuous neckline fills the join underneath the moving jaw.
+    brush.bone = "Head"
+    volume("Throat", (0.057, -0.004, 1.496), (0.051, 0.053, 0.072), skin)
+    # Leather follows the splay of each foot, with folded uppers running
+    # beneath the skirt. Keep the original shin controls and sole height.
+    bm = bmesh.new()
+    bm.from_mesh(body.data)
+    weights = bm.verts.layers.deform.active
+    shins = [body.vertex_groups["Shin." + str(s)].index for s in (-1, 1)]
+    bmesh.ops.delete(
+        bm,
+        geom=[v for v in bm.verts if any(v[weights].get(g, 0) > 0.5 for g in shins)],
+        context="VERTS",
+    )
+    bm.to_mesh(body.data)
+    bm.free()
+    worn = material("Baker's boots", (0.052, 0.024, 0.014))
+    pitch = material("Pitch", (0.017, 0.009, 0.005))
+    ox = material("Oxblood", (0.094, 0.028, 0.013))
+    flax = material("Waxed linen", (0.27, 0.16, 0.076))
+    for sign in (-1, 1):
+        brush.bone = "Shin." + str(sign)
+        ankle = V((0.278 if sign > 0 else -0.121, 0.023, 0.119))
+        f = V((0.311 * sign, -0.95, 0))
+        across = V((0.95, 0.311 * sign, 0))
+
+        def shoe(t, v):
+            a = t * pi * 2
+            r = (min(1, v * 6, (1 - v) * 3)) ** 0.38
+            length = 0.149 * r * cos(a)
+            width = 0.078 * (1 + 0.15 * cos(a)) * sin(a) * r
+            return (
+                ankle + f * (length + 0.064) + across * width + Z * (v * 0.101 - 0.119)
+            )
+
+        brush.grid("Toe box", shoe, 60, 32, worn)
+        for j in range(5):
+            brush.tube(
+                "Stacked outsole",
+                lambda t: shoe(t, 0.063 + 0.073 * j),
+                lambda t: 0.0055,
+                pitch if j < 3 else worn,
+                60,
+            )
+        for j in range(32):
+            brush.tube(
+                "Welt stitch",
+                lambda t: shoe((j + 0.66 * t) / 32, 0.417),
+                lambda t: 0.00135,
+                flax,
+                6,
+            )
+
+        def gaiter(t, v):
+            a = t * pi * 2
+            r = 0.072 + 0.007 * cos(29 * v + 1.8 * sin(a)) + 0.004 * sin(3 * a + v * 2)
+            return (
+                ankle
+                + f * (0.036 * (1 - v) ** 5)
+                + across * (r * sin(a) - 0.055 * sign * v)
+                + f * r * 1.26 * cos(a)
+                + Z * (0.338 * v - 0.078)
+            )
+
+        brush.grid("Waxed upper", gaiter, 64, 48, worn)
+        for k in range(5):
+            for side in (-1, 1):
+                p = gaiter(0.061 * side, 0.125 + 0.081 * k)
+                volume("Eyelet", p, (0.0055, 0.0055, 0.0055), seam)
+
+                def lace(u):
+                    a = 0.061 * side * (1 - 2 * u)
+                    return gaiter(a, 0.125 + 0.081 * (k + u)) + f * (
+                        0.004 + (0.003 if side > 0 else 0)
+                    )
+
+                brush.tube("Crossed lacing", lace, lambda u: 0.003, ox, 22)
+        for h in (0.595, 0.631, 0.727):
+            brush.tube("Boot turn", lambda u: gaiter(u, h), lambda u: 0.006, ox, 56)
+    # Fold a spare flour cloth over the work belt at the hip.
+    brush.bone = "Root"
+    for side in (-1, 1):
+
+        def fold(t, v):
+            a = (t - 0.5) * 1.255
+            r = (
+                0.244
+                + 0.063 * v
+                + 0.011 * sin(4.9 * pi * t + 0.7 * sin(6 * v))
+                + 0.01 * cos(13 * pi * t) * v
+            )
+            return V(
+                (
+                    0.061 + side * r * cos(a),
+                    0.227 * sin(a) + 0.019,
+                    1.12 - 0.394 * v + 0.031 * v * sin(5 * t) + 0.035 * cos(a * 3) * v,
+                )
+            )
+
+        brush.grid("Falling cloth", fold, 78, 40, linen)
+        brush.grid(
+            "Turned belt edge",
+            lambda u, v: fold(u, 0).lerp(V((0.06, 0.015, 1.059)), v),
+            76,
+            8,
+            worn,
+        )
+        for v in (0.89, 0.925, 0.952, 0.994):
+            brush.tube(
+                "Woven border",
+                lambda u: fold(u, v),
+                lambda u: 0.002,
+                ox if v < 0.95 else linen_high,
+                64,
+            )
+        for j in range(39):
+            start = fold(j / 39, 1)
+            brush.tube(
+                "Torn fringe",
+                lambda u: start
+                + V(
+                    (
+                        0.002 * sin(u * 4 + j),
+                        0.003 * sin(j + u * 5),
+                        -u * (0.019 + 0.013 * cos(11 * j)),
+                    )
+                ),
+                lambda u: 0.0018 * (1 - u * 0.85),
+                linen_high,
+                7,
+            )
+        for j in range(2):
+            brush.tube(
+                "Hip strap",
+                lambda t: fold(t, 0.125 + 0.036 * j),
+                lambda u: 0.009,
+                worn,
+                64,
+            )
+        # Turn both short edges around the hip so that the folded linen
+        # has a visible thickness and a shaded reverse in the rear view.
+        for edge in (0, 1):
+
+            def returned(t, v):
+                a = fold(edge, v)
+                b = V((0.06, a.y * 0.52, a.z + 0.017))
+                return a.lerp(b, t * 0.47) + Y * ((edge - 0.5) * 0.028 * sin(t * pi))
+
+            brush.grid("Selvedge return", returned, 16, 42, linen_low)
+            for u in (0, 0.026):
+                brush.tube(
+                    "Whip stitch",
+                    lambda v: returned(u, v),
+                    lambda v: 0.0016,
+                    linen_high,
+                    48,
+                )
+        for u in (0.11, 0.84):
+            brush.tube(
+                "Belt stay",
+                lambda v: fold(u, 0.012 + 0.235 * v),
+                lambda t: 0.012,
+                worn,
+                26,
+            )
+            volume(
+                "Belt tack",
+                fold(u, 0.208) + X * (0.012 * side),
+                (0.006, 0.006, 0.006),
+                seam,
+            )
 else:
     bridge(
         "Spine",
@@ -321,6 +700,11 @@ body.select_set(True)
 bpy.context.view_layer.objects.active = body
 bpy.ops.object.join()
 finish(body, rig, None)
+
+if not alma:
+    from jossfit import refit
+
+    refit(body, rig, scene)
 
 
 def pose(name, t, p, key, beat):
