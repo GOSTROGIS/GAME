@@ -1,5 +1,5 @@
 {
-  "revision": "6331ee25126aa0bb546fec4811dec56c29a28c48",
+  "revision": "63655dfd4d10d3deb2f6531c2bafbbed85685789",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5059,6 +5059,72 @@
       "studio": {
         "commit": "2c3573723fee4668ebb39593b9c1248195becfbe",
         "timestamp": 1797091054
+      }
+    },
+    "bestiary/mire_bucket_crab": {
+      "model": "work/actor-drafts/bestiary/mire_bucket_crab/mire-bucket-crab.glb",
+      "bytes": 4925772,
+      "sha256": "0844b217eed3e67160961cd91ffab1a4c967ddd0ee6408833affae3b5a08d0e9",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "72bcfb1ab7c384df1e9a5b4cf5f35daa60a40854",
+        "timestamp": 1797091667
+      }
+    },
+    "bestiary/reedjaw_skulker": {
+      "model": "work/actor-drafts/bestiary/reedjaw_skulker/reedjaw-skulker.glb",
+      "bytes": 6954504,
+      "sha256": "c7e977107ce26a0386455379611317051496e216b2f1a6d3a6c74fb0d70842b6",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "a7dc638f71ae3a1a317a5f5c53870948f498f238",
+        "timestamp": 1797091679
+      }
+    },
+    "bestiary/bog_lantern_fly": {
+      "model": "work/actor-drafts/bestiary/bog_lantern_fly/bog-lantern-fly.glb",
+      "bytes": 10334776,
+      "sha256": "a8832c0f5aaba4d441bd7e100912a3b6df0a606339ae673d61a44c13a1bf9fda",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "fadc0b7184f02751c0692c4e7ffb0dec295e9e0b",
+        "timestamp": 1797091690
+      }
+    },
+    "cast/orsa_glint": {
+      "model": "work/actor-drafts/cast/orsa_glint/orsa-glint.glb",
+      "bytes": 12295804,
+      "sha256": "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "e55760d35616595fda0877f776b5ad00d5cae8f6",
+        "timestamp": 1797091709
+      }
+    },
+    "cast/etta_gorse": {
+      "model": "work/actor-drafts/cast/etta_gorse/etta-gorse.glb",
+      "bytes": 7963880,
+      "sha256": "94bfa741873dcc4fc2fb82a4aeff7ba14661415d41128e7eb46fe02cbae2a37f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "41e717da5980b15c6efe82061856d984bda60ccb",
+        "timestamp": 1797091764
+      }
+    },
+    "cast/lev_mote": {
+      "model": "work/actor-drafts/cast/lev_mote/lev-mote.glb",
+      "bytes": 14682700,
+      "sha256": "31d54a4b377946f73e936d4217c83a275141a2f4631a15b0903feb0ac050e21a",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "63655dfd4d10d3deb2f6531c2bafbbed85685789",
+        "timestamp": 1797091841
       }
     }
   }

@@ -7,8 +7,15 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 
 // Impact frame, reach, facing in Blender (degrees clockwise from -Y), body
 // height in the yard, warning, and optional half-width of a locked lane.
+// The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  etta_gorse: [33, 2.69, 0, 2.19, 'She draws the fork back. Step aside before the sparks fly.', .57],
+  orsa_glint: [29, 2.05, 0, 2.14, 'The mat crosses her chest. Sidestep the fringe.', .69],
+  lev_mote: [34, 2.17, 0, 2.36, 'He draws a hand low. Sidestep the rising spray.', .61],
+  reedjaw_skulker: [36, 3.13, 33.8, .93, 'The straw splits. Step clear of the open jaws.', .64, 3.9],
+  bog_lantern_fly: [38, 1.64, 0, 1.5, 'The lantern dims. Dodge the dive when it lights again.', .61],
+  mire_bucket_crab: [32, 1.81, 0, 1.36, 'The handle tips left. Roll past the paddle claw.'],
   tilla_dane: [34, 2.34, 0, 2.19, 'The turnip swings by its leaves. Sidestep the throw.', .5],
   amos_bracken: [28, 1.79, 0, 2.2, 'The square flicks open. Dodge the long arm.', .52],
   jana_vetch: [32, 2.35, 0, 2.18, 'The whistle touches her lips. Sidestep the golden pulse.', .63],
@@ -85,7 +92,7 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   const frames = ledger.frames;
   if (!['Idle','Move','Attack','Hit','Victory','Yield'].every(n => Number.isInteger(frames?.[n]) && frames[n]>0))
     return null;
-  const [contact,reach,yaw,height,cue,shape] = legacy?.move ?? moves[row.id] ??
+  const [contact,reach,yaw,height,cue,shape,viewRadius] = legacy?.move ?? moves[row.id] ??
     [Math.round(frames.Attack*.55),1.8,0,2.16,'Step clear of the amber sweep.'];
   if (contact<1 || contact>=frames.Attack) throw Error('Review impact frame for '+key);
   let previous=0,remaining=1;
@@ -102,7 +109,7 @@ export function yardEntry(row, group, model, review, ledger, revision) {
     pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
-    grazes,response:legacy?.response,
+    viewRadius,grazes,response:legacy?.response,
     engage:reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
     frames, sha256:model.sha256,
     url:'https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+revision+'/actor-production/'+model.model

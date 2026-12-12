@@ -358,5 +358,41 @@
     "panel": 2,
     "sha256": "b05757790b2f43839bdfff66c5909547c37ae6356a9bb6280194a48628b7bb86",
     "sourceSha256": "3db1be6d598dff5ee9809a372615bfe69f6c73110e5183b8a9bf138a1f4ce828"
+  },
+  "mire_bucket_crab": {
+    "folio": 12,
+    "panel": 3,
+    "sha256": "047593234dc1e9bcbd69e37bb6e5e5b22a9a2bccd2f86f7482ac6afeab159f39",
+    "sourceSha256": "e469bebd0fd8b480f2c61c12094bd4e464add5f7e6a49ee3aaab7e7e4db3ce0c"
+  },
+  "reedjaw_skulker": {
+    "folio": 11,
+    "panel": 3,
+    "sha256": "dbf49f0a4a7f78ac687a389df18f330c020b6f23f218aac286d08a150d5b6588",
+    "sourceSha256": "d1de824ef2cd2d7396875486adfad42dc0e32477932c37037b1fa2c2943a224f"
+  },
+  "bog_lantern_fly": {
+    "folio": 11,
+    "panel": 4,
+    "sha256": "6bde94ac43552ea50348f1e1cd004f8b356d21ff07c184604b1985621ce05209",
+    "sourceSha256": "d1de824ef2cd2d7396875486adfad42dc0e32477932c37037b1fa2c2943a224f"
+  },
+  "orsa_glint": {
+    "folio": 12,
+    "panel": 1,
+    "sha256": "fa41205a59af447fb0a731cd0dde857e441931616bb8db07c93fdf831089c822",
+    "sourceSha256": "e469bebd0fd8b480f2c61c12094bd4e464add5f7e6a49ee3aaab7e7e4db3ce0c"
+  },
+  "etta_gorse": {
+    "folio": 11,
+    "panel": 1,
+    "sha256": "72dae4ab4d3448445f8830e6b909fa61a244f6f543543ff7fb2ca1f9974ef8a4",
+    "sourceSha256": "d1de824ef2cd2d7396875486adfad42dc0e32477932c37037b1fa2c2943a224f"
+  },
+  "lev_mote": {
+    "folio": 11,
+    "panel": 2,
+    "sha256": "5434136571c71018403ff20015e01acdf6febf744806b9445c044c4f38575729",
+    "sourceSha256": "d1de824ef2cd2d7396875486adfad42dc0e32477932c37037b1fa2c2943a224f"
   }
 }

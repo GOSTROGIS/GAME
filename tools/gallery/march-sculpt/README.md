@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Etta Gorse | factionless | gorse.py | Head and Implement |
+| Lev Mote | factionless | mote.py | Head and Hand.1 |
+| Orsa Glint | factionless | glint.py | Head and Implement |
+| Reedjaw Skulker | enemy | skulker.py | Head and Jaw |
+| Bog Lantern Fly | enemy | lanternfly.py | Head and Lantern |
+| Mire Bucket Crab | enemy | bucket.py | Head and Paddle |
 | Tilla Dane | factionless | dane.py | Head and Implement |
 | Amos Bracken | factionless | bracken.py | Head and Square hinge |
 | Jana Vetch | factionless | vetch.py | Head and Implement |
@@ -118,6 +124,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Etta Gorse](../../../docs/animation/etta-gorse.gif) | Watch the fork stay planted in Idle. The heel reaches chest level at 33 and scatters embers. |
+| [Lev Mote](../../../docs/animation/lev-mote.gif) | The rising palm is centered at 34. The spray follows the fingers while the bailer stays on his back. |
+| [Orsa Glint](../../../docs/animation/orsa-glint.gif) | The two grips retain the mat and shuttle. The five fringe chains lead the attack at 29. |
+| [Reedjaw Skulker](../../../docs/animation/reedjaw-skulker.gif) | Check the reed crown as the jaws open and the tail counterbalances the lunge to 36. |
+| [Bog Lantern Fly](../../../docs/animation/bog-lantern-fly.gif) | The emitting cells shrink from 12 to 25 and expand before the swoop reaches the Warden at 38. |
+| [Mire Bucket Crab](../../../docs/animation/mire-bucket-crab.gif) | The raised arm opens to the outside. The paddle sweeps across the center at 32 while the handle tips back. |
 | [Tilla Dane](../../../docs/animation/tilla-dane.gif) | Follow the grip through 26, then the throw at 34. The root just touches the ground at 40 before it skips. |
 | [Amos Bracken](../../../docs/animation/amos-bracken.gif) | The folding square opens and holds its tip at the same point from 28 through 31. |
 | [Jana Vetch](../../../docs/animation/jana-vetch.gif) | Check the whistle against the lips on frames 18–36 and the leading pulse at 32. |
@@ -222,11 +234,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

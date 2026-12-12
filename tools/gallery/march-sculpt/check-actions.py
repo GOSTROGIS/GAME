@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "reedjaw_skulker": (104, 34, 62, 18, 68, 49),
+    "bog_lantern_fly": (84, 30, 72, 18, 66, 54),
+    "mire_bucket_crab": (96, 26, 56, 18, 63, 52),
+    "etta_gorse": (88, 36, 56, 18, 69, 50),
+    "lev_mote": (100, 40, 62, 20, 78, 56),
+    "orsa_glint": (100, 32, 52, 19, 70, 56),
     "armistice_giant": (106, 42, 84, 24, 86, 68),
     "marshlight_midwife": (96, 36, 72, 19, 72, 54),
     "ash_husk": (96, 38, 70, 22, 72, 58),
@@ -98,6 +104,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "reedjaw_skulker",
+    "mire_bucket_crab",
+    "etta_gorse",
+    "lev_mote",
+    "orsa_glint",
     "armistice_giant",
     "marshlight_midwife",
     "ash_husk",
@@ -161,6 +172,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "bog_lantern_fly",
     "razorwing_moth",
     "deacon_halix_bell_of_noon",
     "mother_nacre_open_rib",
@@ -181,6 +193,8 @@ else:
 
 
 grips = {
+    "etta_gorse": [("Hand.1", "Implement")],
+    "orsa_glint": [("Hand.1", "Implement"), ("Hand.-1", "Shuttle")],
     "teth_varo": [("R.glove", "staff"), ("L.glove", "case")],
     "jana_vetch": [("Hand.-1", "Implement"), ("Hand.1", "Leads")],
     "amos_bracken": [("Hand.-1", "Implement")],
@@ -268,7 +282,7 @@ def sample(frame):
                     16 if name == "Attack" and frame == 34 else 8
                 ), (name, frame, grounded_tips)
         assert low >= -0.001, (name, frame, low)
-        if actor == "razorwing_moth":
+        if actor in ("razorwing_moth", "bog_lantern_fly"):
             assert low > 0.01, (name, frame, low)
         if actor == "cinder_snout" and name == "Attack" and 32 <= frame <= 35:
             assert 0.001 < low < 0.04, (name, frame, low)
@@ -823,3 +837,33 @@ for name, count in timings.items():
             assert np.linalg.norm(stamp[56, :3, 0]) < 0.001
         if name != "Move":
             assert all(distance(f["R.foot"], first["R.foot"]) < 1e-4 for f in frames)
+    if actor == "etta_gorse":
+
+        def matrices(b):
+            return np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+        heel = matrices("Heel")
+        assert heel[:, 2, 3].min() > -0.001
+        if name == "Idle":
+            print("Fixed heel", np.max(abs(heel[:, :3, 3] - heel[0, :3, 3])))
+            assert np.max(abs(heel[:, :3, 3] - heel[0, :3, 3])) < 0.0001
+        if name == "Attack":
+            assert abs(heel[33, 0, 3]) < 0.075
+            assert heel[33, 1, 3] < -1.77 and 0.9 < heel[33, 2, 3] < 1.19
+            for i in range(11):
+                ember = matrices(f"Cinder.{i}")
+                assert np.linalg.norm(ember[35 + i % 6, :3, 0]) > 0.999
+                assert np.linalg.norm(ember[0, :3, 0]) < 0.001
+    if actor == "lev_mote":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            assert {"Hand.1", "Implement", "Water.0", "Water.14"} <= moving
+            palm = np.array([f["Hand.1"] for f in frames]).reshape(-1, 4, 4)
+            assert abs(palm[34, 0, 3]) < 0.16 and palm[34, 1, 3] < -1.18
+            for i in range(3, 15):
+                drops = np.array([f["Water." + str(i)] for f in frames]).reshape(
+                    -1, 4, 4
+                )
+                widths = np.linalg.norm(drops[:, :3, 0], axis=1)
+                assert widths[0] < 0.001 and widths[-1] < 0.001 and max(widths) > 0.58

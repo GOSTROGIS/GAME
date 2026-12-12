@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "etta_gorse": 1.80,
+        "orsa_glint": 1.862,
+        "lev_mote": 1.93,
         "armistice_giant": 2.8,
         "marshlight_midwife": 2.68,
         "teth_varo": 2.18,
@@ -274,6 +277,29 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             * 3
         )
         c.data.ortho_scale = 2.71
+    if path.name == "mire_bucket_crab":
+        p = Vector((0, -0.112, 0.39))
+        c.data.ortho_scale = 1.46
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.28)) * 3
+    if path.name == "reedjaw_skulker":
+        a = {"front": 0, "side": 2.201, "rear": 3.167, "combat": 1.164}[name]
+        p = Vector((0.043, 0.139, 0.308))
+        c.data.ortho_scale = {"side": 4.27, "combat": 3.63}.get(name, 3.12)
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.512 if name == "combat" else 0.255))
+            * 3
+        )
+    if path.name == "bog_lantern_fly":
+        a, z = {
+            "front": (0.48, 0.154),
+            "side": (1.57, 0.117),
+            "rear": (math.pi, 0.145),
+            "combat": (-0.72, 0.277),
+        }[name]
+        p = Vector((0, 0.044, 0.842))
+        c.data.ortho_scale = 2.45
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

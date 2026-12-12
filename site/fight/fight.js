@@ -266,11 +266,15 @@ async function boot(){
     const ended=world.phase==='won'||world.phase==='lost';
     const animationStep=paused?0:ended?elapsed:dt;
     pose(hero,p,animationStep);if(fighter)pose(fighter,e,animationStep);
-    const midX=(p.x+e.x)*.5,midZ=(p.z+e.z)*.5;
+    // Center the entire silhouette, including tails behind the opponent.
+    const radius=e.stats.viewRadius??1.6;
+    const left=Math.min(p.x-1.6,e.x-radius),right=Math.max(p.x+1.6,e.x+radius);
+    const midX=(left+right)*.5,midZ=(p.z+e.z)*.5;
+    const span=(right-left)*.5;
     // Keep the back of the ward in frame while preserving a close view of the duel.
     const focusZ=holy?Math.min(-.7,midZ):midZ;
     const eyeHeight=holy?.85:.63;
-    const half=Math.max(holy?3.35:2.7, (Math.abs(p.x-e.x)*.5+1.6)/aspect,Math.abs(p.z-e.z)*.34+1.9);
+    const half=Math.max(holy?3.35:2.7, span/aspect,Math.abs(p.z-e.z)*.34+Math.max(1.9,.6*radius+.52));
     // Present the March silhouettes in three-quarter view on either side of
     // the briefing. Blend back to gameplay facing before the first attack.
     preview=world.phase==='ready'?1:Math.max(0,preview-4*animationStep);
@@ -280,11 +284,13 @@ async function boot(){
       lift=T.MathUtils.clamp(half-.88-.76*e.stats.height,-half*.2,half*.24);
       // Leave room under the HUD for tall, crested models in portrait view.
       if(e.stats.height>3&&aspect<1)lift=Math.min(lift,half*.13);
+      if(e.stats.viewRadius&&aspect<1)lift=Math.min(lift,half*.16);
       if(fighter&&weight){
-        const spread=weight*T.MathUtils.clamp(half*aspect*.52-2.4,0,1.1);
+        const spread=e.stats.viewRadius?0:weight*T.MathUtils.clamp(half*aspect*.52-2.4,0,1.1);
         hero.root.position.x-=spread;
         fighter.root.position.x+=spread;
-        fighter.root.rotation.y+=.74*weight;
+        const turn=e.stats.viewRadius&&aspect>=1 ? .41 : .74;
+        fighter.root.rotation.y+=turn*weight;
       }
     }
     camera.left=-half*aspect;camera.right=half*aspect;

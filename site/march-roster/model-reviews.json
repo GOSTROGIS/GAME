@@ -778,5 +778,83 @@
       "combat": "66a34cf6b8b7c930cb69838d638e0817463eff364c6081287e1951fea86c0c7b"
     },
     "sheetSha256": "56ed38c3066f1edc6cb53446a15dfa5eebb2b236708288429fb82c2cfc6b821b"
+  },
+  "bestiary/mire_bucket_crab": {
+    "sha256": "0844b217eed3e67160961cd91ffab1a4c967ddd0ee6408833affae3b5a08d0e9",
+    "portraitSha256": "047593234dc1e9bcbd69e37bb6e5e5b22a9a2bccd2f86f7482ac6afeab159f39",
+    "silhouette": "Rebuilt eight missing walking legs and a fringed paddle around the eye stalks, jaws and rusted overturned bucket. In the revised wind-up the paddle turns outward and clears the ground.",
+    "rear": "The bail straddles a sloped pail with a scalloped lip. The layered abdomen projects between two rows of planted legs. Rear paint is softer along the leg joints.",
+    "views": {
+      "study": "77c3e05dc035743725066ab73462f0d42cacd102c8d832d8d12bf7e26294726a",
+      "side": "8c50a092845d9fbab328e2962821cc03f154120e2637724789b78d2c148b10b2",
+      "rear": "5b7322a93d49505509db6c34cb597bc8fa2d93d23b4a144dc432c67971406079",
+      "combat": "142cae79dd2b014425189a30f34dcdf5fc253eea59a77790566d12f610fa69de"
+    },
+    "sheetSha256": "59c5f7344e8cdc049c26136b7774d1ef3fcb0c47c50b1d29066109a39426408e"
+  },
+  "bestiary/reedjaw_skulker": {
+    "sha256": "c7e977107ce26a0386455379611317051496e216b2f1a6d3a6c74fb0d70842b6",
+    "portraitSha256": "dbf49f0a4a7f78ac687a389df18f330c020b6f23f218aac286d08a150d5b6588",
+    "silhouette": "A recessed eye and reed whiskers rise above the split jaw. The long low body stands on four distinct clawed feet. The profile shows the length of the rush-covered tail.",
+    "rear": "Overlapping scutes continue to the tapered tail. From above, the reed strands separate from the flanks and the hind toes frame the tail base.",
+    "views": {
+      "study": "fcbcb145d3ec515b519490aa61754de57e0b5298ff9ef85999ed621f658df340",
+      "side": "32c119c0d84065025005de7f763993fb622a1e187001fb473fd7f049078aea6f",
+      "rear": "d5250c285f2c66d83743c6e1a51c1ea9cd071ad9106acdf03529f195288a7aeb",
+      "combat": "4dfbf89810cd8dc7942f329fa4a4b06410928655d4cee831a771a27e4f80fe15"
+    },
+    "sheetSha256": "7cbf8ce800ce7cfb72332ee1ddf59ba7d70527dbfcec3ae86545e92c4438d799"
+  },
+  "bestiary/bog_lantern_fly": {
+    "sha256": "a8832c0f5aaba4d441bd7e100912a3b6df0a606339ae673d61a44c13a1bf9fda",
+    "portraitSha256": "6bde94ac43552ea50348f1e1cd004f8b356d21ff07c184604b1985621ce05209",
+    "silhouette": "Separate front and rear wings with visible veins, curled antennae and a hooked row of feet. Check the emitting cells contracting through the smoked outer shell.",
+    "rear": "Angled braces wrap the lantern beneath the wing roots. The tail and forewings remain distinct from the hinged rear pair. Fine hairs can disappear at small sizes.",
+    "views": {
+      "study": "97f9c8623862a1f835dced2f045f8a0939d0bfd47286752c10e6a3e112136a00",
+      "side": "7a8953b1b48578107bc7421b3c0b44475e8c02ef70c2cd5ad511585776a5bd77",
+      "rear": "e90ceb221264dae4dcdb838b4641ef6daa790a93df85ebd17f84ef754a1a89f0",
+      "combat": "34e730879c2cc1652cccbf81156c11a0e294f6243ba7f7b002fbd8feaae6ef85"
+    },
+    "sheetSha256": "0cfc3e933a27da60c678f949fb0afad4437eb4fbf6b145df9798ae1239761dca"
+  },
+  "cast/orsa_glint": {
+    "sha256": "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24",
+    "portraitSha256": "fa41205a59af447fb0a731cd0dde857e441931616bb8db07c93fdf831089c822",
+    "silhouette": "A woven reed hood frames a modeled brow, cheek and jaw. The shuttle and woven strip stay in their respective hands. Free fringe extends below the knees.",
+    "rear": "Layered tied reeds follow the curve of the shoulders. A checked panel and distinct long fibers fall over the torn skirt. Some strands cross during the bow.",
+    "views": {
+      "study": "c73cf5596573a14c02f71e153c95eaf451d0ebffe2e0037ab9d1408fcdcd08aa",
+      "side": "f918e95d9ff5ff05beb03c852d115423075d239353bebfd5ed26070d7a074c16",
+      "rear": "9d37779a348453465e98add61e2a940e086b83cebf4ea72c1adc4b858df9e421",
+      "combat": "d0ce7a6d0428ea3c58f29336e119766bcc71bf5cbd2b0dc4776ecfa5e0af6f08"
+    },
+    "sheetSha256": "8ec49bf2001974e1e4bea2194b0a8d33b3d64cda18e9ae435500561e5c48a320"
+  },
+  "cast/etta_gorse": {
+    "sha256": "94bfa741873dcc4fc2fb82a4aeff7ba14661415d41128e7eb46fe02cbae2a37f",
+    "portraitSha256": "72dae4ab4d3448445f8830e6b909fa61a244f6f543543ff7fb2ca1f9974ef8a4",
+    "silhouette": "Built-out nose, chin and hair beneath a striped kerchief. The right hand closes on the fork. In the idle the charred heel is still and at frame 33 it swings to chest height.",
+    "rear": "The folded knot and crossed straps stand clear of the back. Apron pleats run around to the side, with some lighter sleeve folds. The hanging cloth stays clear of both feet.",
+    "views": {
+      "study": "ec749af0a036a232d552d38224e5a33416f108ee56b5aa05a174a494dc23d872",
+      "side": "942f0e902ee13ce47751b968744ebb59991da27d267ba9a18353c9f5cb424029",
+      "rear": "9af6ecb9d916e01fefbb4d0c2bf4b512b85b46b002384c2d08b6bb606af139fc",
+      "combat": "4a310a6079b1b4a40b8a755de7c584d07ef06212ae23199e1399734f333d534d"
+    },
+    "sheetSha256": "fbad40697d34887ac56b6a516d1b2044421e3e34d7e93739a1f55b744557026b"
+  },
+  "cast/lev_mote": {
+    "sha256": "31d54a4b377946f73e936d4217c83a275141a2f4631a15b0903feb0ac050e21a",
+    "portraitSha256": "5434136571c71018403ff20015e01acdf6febf744806b9445c044c4f38575729",
+    "silhouette": "Bent shoulders, long forearms and individually curled fingertips. The bearded chin and nose project under wet curls. The rising palm clears the face on the return.",
+    "rear": "The rope sling carries a leaking bailer over a patched back. Check the gap under the rope and the drops below the base. Some fabric folds soften over the shoulder.",
+    "views": {
+      "study": "d380052b9843e4d16ad1c5b855f45367368877239198e5392e0755a0365a916f",
+      "side": "6a12bb386065dd8cf00ffe741b28a17977afdb591f1f53cf3bdcdddd5252c543",
+      "rear": "a75aed9321b6e12a19a40017daf402bb033e761f321388cbaf0dc46e9e4a9f8c",
+      "combat": "9fdbd2292cacbada37960302a1cdc8eead3a55694cfb2c3f81e2a329729d67d6"
+    },
+    "sheetSha256": "36c5138e58955b9a5f7e9706905b331aad35429ef81c47d89f6c1c78d549cd72"
   }
 }
