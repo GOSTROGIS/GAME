@@ -1,0 +1,14 @@
+{
+  "actor": "rope_rat_kinglet",
+  "group": "enemies",
+  "modelSha256": "2c11ae9ff01b3dd452ec265d0e86263d73b8929ac393263a68ec5a55707ac083",
+  "portraitSha256": "224a34f61cb9b96c342b010443cbc3d712201af8cb9756b77ab64a5625bad912",
+  "views": {
+    "front": "25764cc055783a9d693a1b2e709c7fc6d24aa8ce6ec4e1b7b2abd3e7b076d2e7",
+    "side": "bbadedcb726ec66df17e0be33887ee82b6dd1cb9d9e2d93ce7e27c9ecc57696d",
+    "rear": "37c6c2c171536c069eaf1aff3e205f9eaedfbf4d9cd1c24c093df06baa1c490a",
+    "combat": "95ba5789d9b14f6df9fbebb5b0b493192ba846ace75114bbdd6a30e5176f77ea"
+  },
+  "reviewSha256": "95f4e78997832d185f5fa62f2d0d491d93a7451908e459cb2b958f0eed2733f8",
+  "webglSha256": "a82b1a074029082c64ba2248ae3a1e9c4f9e3c002963a6393fb97a7460307dd5"
+}

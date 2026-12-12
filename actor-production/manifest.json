@@ -40597,6 +40597,42 @@
     "work/actor-drafts/cast/tess_drail/individual-design-views/combat.webp": {
       "bytes": 61676,
       "sha256": "5e1d02703ca40db8a126f468f5ba953eda6e75056bf6205efd55365adcc326a9"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/rope-rat-kinglet.glb": {
+      "bytes": 10435932,
+      "sha256": "2c11ae9ff01b3dd452ec265d0e86263d73b8929ac393263a68ec5a55707ac083"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/individual-design-views/concept.webp": {
+      "bytes": 141356,
+      "sha256": "224a34f61cb9b96c342b010443cbc3d712201af8cb9756b77ab64a5625bad912"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/visual-release.json": {
+      "bytes": 334,
+      "sha256": "757add1ce0da8f8f4a4688fbc9870ea2cb30c2c3e2ee1827c477bceecc2f5613"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/webgl-pose-review.json": {
+      "bytes": 309,
+      "sha256": "68ef98ca2f9805477dac01ff74df1849346ed615f557892cd889bdbe033385ab"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/submission.json": {
+      "bytes": 740,
+      "sha256": "f06e4d30f2ea98a7332407b04ab75065d56d0a2d920601ee3be9d405c1ed37fe"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/individual-design-views/front.webp": {
+      "bytes": 53992,
+      "sha256": "25764cc055783a9d693a1b2e709c7fc6d24aa8ce6ec4e1b7b2abd3e7b076d2e7"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/individual-design-views/side.webp": {
+      "bytes": 58808,
+      "sha256": "bbadedcb726ec66df17e0be33887ee82b6dd1cb9d9e2d93ce7e27c9ecc57696d"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/individual-design-views/rear.webp": {
+      "bytes": 53422,
+      "sha256": "37c6c2c171536c069eaf1aff3e205f9eaedfbf4d9cd1c24c093df06baa1c490a"
+    },
+    "work/actor-drafts/bestiary/rope_rat_kinglet/individual-design-views/combat.webp": {
+      "bytes": 45688,
+      "sha256": "95ba5789d9b14f6df9fbebb5b0b493192ba846ace75114bbdd6a30e5176f77ea"
     }
   }
 }
