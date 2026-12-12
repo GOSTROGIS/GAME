@@ -1,0 +1,14 @@
+{
+  "actor": "ventwing_rook",
+  "group": "enemies",
+  "modelSha256": "57b82d10671ab4e6d8c8507c87d9239690ee1b7ff4402ec3a62d9163cb0497bc",
+  "portraitSha256": "58b3176d814502d9e747d14ec1b5806d3acbbf1e318cb3a63dbf2b7832e05f16",
+  "views": {
+    "front": "b9df9ae5e532d49e3ede216c8062c4b8a1b62485a6e6698aab925d44d7468f0d",
+    "side": "f0049156ad3b99fcd986589f229814cfe6c196ca764759af6076b552e83c3035",
+    "rear": "21524a585f1a205d63b7f92d6a5a3fbe711544e94bfdea7a25b751c07ab675af",
+    "combat": "cf2b7cd0d211868dde08af95701133ceff2a8a9bf691f21f089edbce513f246b"
+  },
+  "reviewSha256": "19638f2402e13e080b3e1dc8d825d610c07c0c184058dbfd23a9cf727b305e81",
+  "webglSha256": "8b5171b12bda9049c6b5d096dc31d2e379a121182830a62c5b8cb8eafe4dd2f1"
+}
