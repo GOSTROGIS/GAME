@@ -1,0 +1,14 @@
+{
+  "actor": "rip_current_eel",
+  "group": "enemies",
+  "modelSha256": "d02775e97597043b9775a8cb6ca71c46625bb174dec7d26450d4ff701afa3e78",
+  "portraitSha256": "4671055cff8d2d9b9608c16add20d2caa384115f6a2e7d710aabb8b1a1e81766",
+  "views": {
+    "front": "2c9e047450437a30e97b50ba78068ec90fe875b9cb8a2eaf5fb63515e55a5b7d",
+    "side": "86817a9f55154b0430531f0bce25a12412e06bb540a3a05ea3fbb94d6d1c0324",
+    "rear": "e0c56f8e242d4660b16d1b84a52a77d111cd6a0de19fd22a2b21efb880bc31e9",
+    "combat": "b6e7ee37cce6f152bffee70b3207421028cbf9c7443b39b87a79cedf74757605"
+  },
+  "reviewSha256": "f440f4eeb35d4323a0ce80eb30fa229eef637fd7ace3749e3f379db8760bbb96",
+  "webglSha256": "713da9fd771b3299b8fa6bcdcfbae247c209180e2295d1fc6ca765d9953ae090"
+}
