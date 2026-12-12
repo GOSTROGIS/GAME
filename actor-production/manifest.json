@@ -37321,6 +37321,42 @@
     "work/actor-drafts/cast/las_marr/individual-design-views/combat.webp": {
       "bytes": 69484,
       "sha256": "603d97f14b9e795023165a1b7d37d6984387e07a6709737901459980fb0a9689"
+    },
+    "work/actor-drafts/cast/pol_dew/pol-dew.glb": {
+      "bytes": 8655464,
+      "sha256": "80159179b111854002e9d37b6a512dd7d859aad1971428ad5fcca80461e0dff0"
+    },
+    "work/actor-drafts/cast/pol_dew/individual-design-views/concept.webp": {
+      "bytes": 114840,
+      "sha256": "45dda8e4eb717193adbae1cb2a62919366531d10ad9fe519b09547d5224768f5"
+    },
+    "work/actor-drafts/cast/pol_dew/visual-release.json": {
+      "bytes": 470,
+      "sha256": "75708aba7963f1795283a0412086c418c2f7997fe0ed2491f12b0ed84e869bd1"
+    },
+    "work/actor-drafts/cast/pol_dew/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "a524cc4cec8736c32d3344ff70a3e2896e26d80eabb33713ffa8515939c76c21"
+    },
+    "work/actor-drafts/cast/pol_dew/submission.json": {
+      "bytes": 730,
+      "sha256": "f5b9af2e81686127c140d0660aee1f4c20582a6557c1ae2b1b2dff5985e7e81a"
+    },
+    "work/actor-drafts/cast/pol_dew/individual-design-views/front.webp": {
+      "bytes": 78164,
+      "sha256": "0272b056080537071c41083ee286bbbda9b20165e6d948bb18a90ae4ef0a8d2f"
+    },
+    "work/actor-drafts/cast/pol_dew/individual-design-views/side.webp": {
+      "bytes": 67752,
+      "sha256": "0e38b20b1d0c1a33758d630a028ef22b7034edcfd6f7e9ac9e56810a884e45a0"
+    },
+    "work/actor-drafts/cast/pol_dew/individual-design-views/rear.webp": {
+      "bytes": 75216,
+      "sha256": "02cafbf1f9e340a311ea14b283c044e95c86cfeb79f0e99c00d769ee0fe9d1a1"
+    },
+    "work/actor-drafts/cast/pol_dew/individual-design-views/combat.webp": {
+      "bytes": 72794,
+      "sha256": "f69853b05d103e635347bdce4a105669e2e5f06a0181c2ca880a0ce52cb690e1"
     }
   }
 }

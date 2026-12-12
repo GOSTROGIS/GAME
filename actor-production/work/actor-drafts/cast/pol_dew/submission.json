@@ -1,0 +1,14 @@
+{
+  "actor": "pol_dew",
+  "group": "people",
+  "modelSha256": "80159179b111854002e9d37b6a512dd7d859aad1971428ad5fcca80461e0dff0",
+  "portraitSha256": "45dda8e4eb717193adbae1cb2a62919366531d10ad9fe519b09547d5224768f5",
+  "views": {
+    "front": "0272b056080537071c41083ee286bbbda9b20165e6d948bb18a90ae4ef0a8d2f",
+    "side": "0e38b20b1d0c1a33758d630a028ef22b7034edcfd6f7e9ac9e56810a884e45a0",
+    "rear": "02cafbf1f9e340a311ea14b283c044e95c86cfeb79f0e99c00d769ee0fe9d1a1",
+    "combat": "f69853b05d103e635347bdce4a105669e2e5f06a0181c2ca880a0ce52cb690e1"
+  },
+  "reviewSha256": "66c6c4d703a1780fd1fd927fb4e5ff1ff5c7b34df0c13a6fecbbb477b0237e23",
+  "webglSha256": "51e6bf6a38befc25c077af2f1f23d21402cd8ddec33288fd36dc3a31c6f5ffba"
+}
