@@ -41677,6 +41677,42 @@
     "work/actor-drafts/bestiary/sump_jaw/individual-design-views/combat.webp": {
       "bytes": 30300,
       "sha256": "fb33db9a0bd9c2bbcd0d2bef4f09089165671ae5a8e640f1e9e73e321b2fa0af"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/mildew-lantern.glb": {
+      "bytes": 8298168,
+      "sha256": "38900456fd480245c049bc35655db8b43a31d1a04ad2bab604e82c8bf9253b63"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/individual-design-views/concept.webp": {
+      "bytes": 136244,
+      "sha256": "4ca64dac2e148a66d09daf21303dbc047d439dea351b514a870a6b997c38a4ec"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/visual-release.json": {
+      "bytes": 241,
+      "sha256": "28c826b0b6ba40a3a114258835298faef9727f0652c284282a6e793b198bef7e"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "5594fd7e13e6bf306d0db2c7145f70e0f68af0c4073a3e2b32bb0c7c043d641f"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/submission.json": {
+      "bytes": 738,
+      "sha256": "5694fe73efdd638172c84bbd920278eb432b91d6ffa9e791acd5c093c481b9cf"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/individual-design-views/front.webp": {
+      "bytes": 101284,
+      "sha256": "50ac6c72fd293a97482161d5b8650b7a60c49202c65b814042767aa656af3888"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/individual-design-views/side.webp": {
+      "bytes": 108316,
+      "sha256": "4dde771192b4171b0e953a360029eed72d6185c6c5a97869c12209690c38a077"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/individual-design-views/rear.webp": {
+      "bytes": 108016,
+      "sha256": "1f08a2a0fce461de15b20e1b775c75de1048f37fa1497324b42a21d8b99b7fb0"
+    },
+    "work/actor-drafts/bestiary/mildew_lantern/individual-design-views/combat.webp": {
+      "bytes": 102722,
+      "sha256": "5d6f68c2aa9f9aec7c28329f9dcfe0d377b6d95f9445105f5712478a02475cf6"
     }
   }
 }
