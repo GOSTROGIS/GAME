@@ -1,0 +1,13 @@
+{
+  "sha256": "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5",
+  "portrait": "assets/bestiary/forms/ashbound/the-unentered-v1.png",
+  "portraitSha256": "1783289a73dae9df2cf6c9486e6585fbcd770aaa979237010fbd6c4547f66f2c",
+  "silhouette": "An open black hood surrounded by seven individual tablets. The collar encloses the void in profile. The projecting shoulders stand clear of the arms.",
+  "rear": "A ribbed spine runs between the shoulder caps. The cape broadens into a broken hem, with both boots visible below it. Tablets turn independently.",
+  "views": {
+    "study": "1d18a7315a4ca3b6e77f0c11459d9bb2c05236dc2d6dc0696d10834e39f674be",
+    "side": "4865cb8e7a895b0f0b6e1acf465f34afb42e1ed69722a405687e388fd76b18c2",
+    "rear": "ae50db0d4b73c3ed908164d37070719f4e90143e95ee4f84bc168971c038af49",
+    "combat": "e0c36a0f5f075535e8ec6f50160067bc0cac168dbf18ea63d4427b7199defeb9"
+  }
+}

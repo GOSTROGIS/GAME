@@ -36781,6 +36781,42 @@
     "work/actor-drafts/bestiary/marshlight_midwife/courtyard/submission.json": {
       "bytes": 890,
       "sha256": "fbd9c9f9aee13090f6d53db746098b460ab8ddfcf938a4012483f4a2c562b513"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/model.glb": {
+      "bytes": 12793284,
+      "sha256": "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/review.json": {
+      "bytes": 435,
+      "sha256": "c9b83a6bb2658ab4e6d89e3cc7d4df99ff473381b6336be986ce9e56b04ff75d"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "ebd531edf6fd461ed3af7817f7a6ff77106d924fa948915523af98562099d3ec"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/clips.json": {
+      "bytes": 763,
+      "sha256": "c3ca25f881702ad1af1605c986f68a27ee6aaa09c736f964196a8398105db566"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/front.webp": {
+      "bytes": 59700,
+      "sha256": "1d18a7315a4ca3b6e77f0c11459d9bb2c05236dc2d6dc0696d10834e39f674be"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/side.webp": {
+      "bytes": 41064,
+      "sha256": "4865cb8e7a895b0f0b6e1acf465f34afb42e1ed69722a405687e388fd76b18c2"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/rear.webp": {
+      "bytes": 55160,
+      "sha256": "ae50db0d4b73c3ed908164d37070719f4e90143e95ee4f84bc168971c038af49"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/combat.webp": {
+      "bytes": 51958,
+      "sha256": "e0c36a0f5f075535e8ec6f50160067bc0cac168dbf18ea63d4427b7199defeb9"
+    },
+    "work/actor-drafts/bestiary/the_unentered/courtyard/submission.json": {
+      "bytes": 908,
+      "sha256": "f342b0708a9672dd470854e5988a7c4e6d9e86692c54ba8c82cc14cbcd8e42f9"
     }
   }
 }

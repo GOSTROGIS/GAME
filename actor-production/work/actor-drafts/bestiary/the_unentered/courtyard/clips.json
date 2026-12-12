@@ -1,0 +1,50 @@
+{
+  "sha256": "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5",
+  "joint": "tablet2",
+  "stats": {
+    "Attack": [
+      15226,
+      14658,
+      13142,
+      6162
+    ],
+    "Hit": [
+      14382,
+      11598,
+      11526,
+      7847
+    ],
+    "Idle": [
+      10991,
+      7220,
+      10457,
+      10254
+    ],
+    "Move": [
+      12058,
+      9798,
+      12099,
+      11807
+    ],
+    "Victory": [
+      14243,
+      15227,
+      15037,
+      10965
+    ],
+    "Yield": [
+      7809,
+      11406,
+      12605,
+      13445
+    ]
+  },
+  "bones": 67,
+  "meshes": 12,
+  "sampledVertices": 40241,
+  "movedVertices": 1177,
+  "peakTravelInModelDiagonals": 0.011441407322444858,
+  "changedPixels": 299,
+  "modelPixels": 13967,
+  "animationClips": 6
+}
