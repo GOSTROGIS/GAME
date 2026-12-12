@@ -32,6 +32,17 @@
       "Yield": 58
     }
   },
+  "c1d6af47994046d33cb56e8f0b88348d45d934a28d93817cd9039e9b57323f2e": {
+    "key": "bestiary/ash_ladle_golem",
+    "frames": {
+      "Idle": 100,
+      "Move": 38,
+      "Attack": 76,
+      "Hit": 21,
+      "Victory": 74,
+      "Yield": 58
+    }
+  },
   "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e": {
     "key": "bestiary/barrow_breaker",
     "frames": {
@@ -109,6 +120,17 @@
       "Yield": 40
     }
   },
+  "988936fe7f1ffe3b27de12e1afc4505259cc842a364c3ec7c0ab949ee98aaa5f": {
+    "key": "bestiary/cinder_sieve_worm",
+    "frames": {
+      "Idle": 108,
+      "Move": 44,
+      "Attack": 86,
+      "Hit": 22,
+      "Victory": 84,
+      "Yield": 64
+    }
+  },
   "a643f6f405af5a35d888ff5a3fd112d7b3b007466d3c308f56fa84d3fc64a07d": {
     "key": "bestiary/cinder_snout",
     "frames": {
@@ -129,6 +151,17 @@
       "Hit": 18,
       "Victory": 60,
       "Yield": 48
+    }
+  },
+  "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b": {
+    "key": "bestiary/crucible_scuttler",
+    "frames": {
+      "Idle": 96,
+      "Move": 32,
+      "Attack": 72,
+      "Hit": 19,
+      "Victory": 68,
+      "Yield": 54
     }
   },
   "cb6dfab6b81b68c56111de2e11925b798c7b4534d4b8d7a31ebc74b2aad59a33": {
@@ -472,6 +505,17 @@
       "Yield": 44
     }
   },
+  "57b82d10671ab4e6d8c8507c87d9239690ee1b7ff4402ec3a62d9163cb0497bc": {
+    "key": "bestiary/ventwing_rook",
+    "frames": {
+      "Idle": 82,
+      "Move": 22,
+      "Attack": 78,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 49
+    }
+  },
   "8ceb90ba39c44f41375da79dc7c9eb7331e131acf32d73c2b7b235d57e227704": {
     "key": "bestiary/wreath_sifter",
     "frames": {
@@ -747,6 +791,17 @@
       "Yield": 54
     }
   },
+  "6c51523d68767ea7d87db640fb2fddce869c1fc0a9a58495c32c56b22819ef0e": {
+    "key": "cast/hett_sorn",
+    "frames": {
+      "Idle": 102,
+      "Move": 38,
+      "Attack": 60,
+      "Hit": 19,
+      "Victory": 72,
+      "Yield": 56
+    }
+  },
   "e3665a78530a59fd5774e55254eda708a75d40b4438bcaaeb426142696fd08fb": {
     "key": "cast/iben_rusk",
     "frames": {
@@ -844,6 +899,17 @@
       "Hit": 14,
       "Victory": 50,
       "Yield": 34
+    }
+  },
+  "09d522aa11ff3909ef3d74701653f60b7dba42e6104b7f928a0b589a5a29ce3a": {
+    "key": "cast/keir_cobb",
+    "frames": {
+      "Idle": 126,
+      "Move": 38,
+      "Attack": 50,
+      "Hit": 22,
+      "Victory": 86,
+      "Yield": 61
     }
   },
   "534b3c9b3b8a15dd860ff0f223003f9c0770379c0ce78f7868fd0fe5d1c13073": {
@@ -953,6 +1019,17 @@
       "Attack": 64,
       "Hit": 19,
       "Victory": 72,
+      "Yield": 54
+    }
+  },
+  "a3b6fe3241b692d91ab3a4d8fa5d6bfda81566f3965f3cf11353c2c26c05dfb9": {
+    "key": "cast/nima_cinder",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 56,
+      "Hit": 18,
+      "Victory": 74,
       "Yield": 54
     }
   },
@@ -1141,6 +1218,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "e4e57f0013437236b02bf8f12cb1a4535e0c3f59b6826c932d675a7242f5d440": {
+    "key": "cast/zera_wicklow",
+    "frames": {
+      "Idle": 112,
+      "Move": 40,
+      "Attack": 64,
+      "Hit": 21,
+      "Victory": 88,
+      "Yield": 63
     }
   }
 }

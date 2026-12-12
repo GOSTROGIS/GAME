@@ -550,5 +550,53 @@
     "panel": 4,
     "sha256": "d0be81cb522c25797870c9aed0261b822586c0d6e3d0f0bac9ff5c4ab2b53a65",
     "sourceSha256": "157b93283fce66aa56425a6e8d9d273a1e2efba0c033af147843004072e4419b"
+  },
+  "zera_wicklow": {
+    "folio": 19,
+    "panel": 1,
+    "sha256": "9527fa2c5291ddbc16341061ecde0caa57dd4cf9f682eaaff5a729119d9d92e9",
+    "sourceSha256": "a08a9f7b235bf7337db229f3000a467acdec049d9bffe57c31a81dd5fff90c9e"
+  },
+  "hett_sorn": {
+    "folio": 19,
+    "panel": 2,
+    "sha256": "d45090db8900d35be75b96b5b694335b75dd88374c7691b0cb6d5d1b04d61917",
+    "sourceSha256": "a08a9f7b235bf7337db229f3000a467acdec049d9bffe57c31a81dd5fff90c9e"
+  },
+  "nima_cinder": {
+    "folio": 20,
+    "panel": 1,
+    "sha256": "fbdb9c64dfb5bf74d3dee9c83af3ca7358b73e9770d8e243b2bae138647062c5",
+    "sourceSha256": "cf2d15369a35be2f8a843cda3bf5c88b1d4c044e9f88948a2e53be7cf4e0a025"
+  },
+  "keir_cobb": {
+    "folio": 20,
+    "panel": 2,
+    "sha256": "b5e58133e542616b8dcccf8e2af344e3675aaffb44cee7176e7e7d94b94074f1",
+    "sourceSha256": "cf2d15369a35be2f8a843cda3bf5c88b1d4c044e9f88948a2e53be7cf4e0a025"
+  },
+  "ash_ladle_golem": {
+    "folio": 19,
+    "panel": 3,
+    "sha256": "6b8d32f5b9d21469983a23b7468476ed16d5a1abbd3fdff6c7ae14eea3fb613a",
+    "sourceSha256": "a08a9f7b235bf7337db229f3000a467acdec049d9bffe57c31a81dd5fff90c9e"
+  },
+  "crucible_scuttler": {
+    "folio": 19,
+    "panel": 4,
+    "sha256": "ab7613a33f05c87cc0d3115d08447e07cf335ed0c38b806cdd1a4c9efc96ac7f",
+    "sourceSha256": "a08a9f7b235bf7337db229f3000a467acdec049d9bffe57c31a81dd5fff90c9e"
+  },
+  "cinder_sieve_worm": {
+    "folio": 20,
+    "panel": 3,
+    "sha256": "3ce166bab7efc00ff1a63b0a82c26103c533074ecd83ae5564a248306914d092",
+    "sourceSha256": "cf2d15369a35be2f8a843cda3bf5c88b1d4c044e9f88948a2e53be7cf4e0a025"
+  },
+  "ventwing_rook": {
+    "folio": 20,
+    "panel": 4,
+    "sha256": "58b3176d814502d9e747d14ec1b5806d3acbbf1e318cb3a63dbf2b7832e05f16",
+    "sourceSha256": "cf2d15369a35be2f8a843cda3bf5c88b1d4c044e9f88948a2e53be7cf4e0a025"
   }
 }

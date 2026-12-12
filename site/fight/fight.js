@@ -282,9 +282,9 @@ async function boot(){
   let outcomeTime=0,marks=0,awarded,preview=0;
   function frame(now){
     const elapsed=(now-last)/1000,dt=Math.min(.06,elapsed);last=now;
-    // The wardrobe has its own WebGL scene. Keep the covered arena still
-    // while comparing gear, so both contexts never compete on phones.
-    if(gear.open&&ready){requestAnimationFrame(frame);return;}
+    // Leave the arena still under either modal. Slider input and the
+    // wardrobe preview should not compete with two animated fighters.
+    if(ready&&(gear.open||progression.open)){requestAnimationFrame(frame);return;}
     if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);queued.attack=queued.dodge=false;acc-=1/60;}}
     else acc=0;
     whistle.update();

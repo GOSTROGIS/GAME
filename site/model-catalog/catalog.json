@@ -1,5 +1,5 @@
 {
-  "revision": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
+  "revision": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5411,6 +5411,94 @@
       "studio": {
         "commit": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
         "timestamp": 1797096465
+      }
+    },
+    "cast/zera_wicklow": {
+      "model": "work/actor-drafts/cast/zera_wicklow/zera-wicklow.glb",
+      "bytes": 13797132,
+      "sha256": "e4e57f0013437236b02bf8f12cb1a4535e0c3f59b6826c932d675a7242f5d440",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+        "timestamp": 1797097423
+      }
+    },
+    "cast/hett_sorn": {
+      "model": "work/actor-drafts/cast/hett_sorn/hett-sorn.glb",
+      "bytes": 9289472,
+      "sha256": "6c51523d68767ea7d87db640fb2fddce869c1fc0a9a58495c32c56b22819ef0e",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+        "timestamp": 1797097423
+      }
+    },
+    "cast/nima_cinder": {
+      "model": "work/actor-drafts/cast/nima_cinder/nima-cinder.glb",
+      "bytes": 8733732,
+      "sha256": "a3b6fe3241b692d91ab3a4d8fa5d6bfda81566f3965f3cf11353c2c26c05dfb9",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+        "timestamp": 1797097423
+      }
+    },
+    "cast/keir_cobb": {
+      "model": "work/actor-drafts/cast/keir_cobb/keir-cobb.glb",
+      "bytes": 17388312,
+      "sha256": "09d522aa11ff3909ef3d74701653f60b7dba42e6104b7f928a0b589a5a29ce3a",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+        "timestamp": 1797097423
+      }
+    },
+    "bestiary/ash_ladle_golem": {
+      "model": "work/actor-drafts/bestiary/ash_ladle_golem/ash-ladle-golem.glb",
+      "bytes": 7605676,
+      "sha256": "c1d6af47994046d33cb56e8f0b88348d45d934a28d93817cd9039e9b57323f2e",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+        "timestamp": 1797097423
+      }
+    },
+    "bestiary/crucible_scuttler": {
+      "model": "work/actor-drafts/bestiary/crucible_scuttler/crucible-scuttler.glb",
+      "bytes": 6156832,
+      "sha256": "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+        "timestamp": 1797097423
+      }
+    },
+    "bestiary/cinder_sieve_worm": {
+      "model": "work/actor-drafts/bestiary/cinder_sieve_worm/cinder-sieve-worm.glb",
+      "bytes": 5657476,
+      "sha256": "988936fe7f1ffe3b27de12e1afc4505259cc842a364c3ec7c0ab949ee98aaa5f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+        "timestamp": 1797097423
+      }
+    },
+    "bestiary/ventwing_rook": {
+      "model": "work/actor-drafts/bestiary/ventwing_rook/ventwing-rook.glb",
+      "bytes": 11446516,
+      "sha256": "57b82d10671ab4e6d8c8507c87d9239690ee1b7ff4402ec3a62d9163cb0497bc",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+        "timestamp": 1797097423
       }
     }
   }

@@ -241,6 +241,7 @@ export function createGrowth({onChange}){
     select,
     get growth(){return {...current()};},
     get custom(){return build.custom;},
+    get open(){return sheet.open;},
     update(playerStats,enemyStats){
       player=playerStats;
       enemy=enemyStats;

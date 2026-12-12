@@ -160,18 +160,31 @@ void applyHide(inout vec3 albedo, inout vec3 glow, inout float rough) {
 }
 `;
 
-function paint(material, uniforms, transform) {
+// Some facial feathers and rib pipes share an atlas with the hide. Their
+// vertices are rigidly weighted, so keep those islands by joint, leaving
+// shared geometry untouched. GLTFLoader may strip dots from bone names.
+function jointMask(mesh, pattern) {
+  if (!pattern || !mesh.isSkinnedMesh) return '';
+  return mesh.skeleton.bones.flatMap((bone,i) =>
+    pattern.test(bone.name) ? [`skinIndex.x == ${i}.0`] : []
+  ).join(' || ');
+}
+
+function paint(material, uniforms, transform, mask) {
   const clone = material.clone();
-  clone.customProgramCacheKey = () => 'march-beast-v1';
+  clone.customProgramCacheKey = () => 'march-beast-v2:' + mask;
   clone.onBeforeCompile = shader => {
+    const maskVarying = mask ? 'varying float vKeepPaint;\n' : '';
     Object.assign(shader.uniforms, uniforms, { coatTransform: {value:transform} });
-    shader.vertexShader = varyings + 'uniform mat4 coatTransform; uniform float coatAspect;\n' + shader.vertexShader.replace(
+    shader.vertexShader = maskVarying + varyings + 'uniform mat4 coatTransform; uniform float coatAspect;\n' + shader.vertexShader.replace(
       '#include <begin_vertex>', `#include <begin_vertex>
       vHide = (coatTransform*vec4(position,1.)).xyz;
-      vHeight = vHide.y*coatAspect+.5;`
+      vHeight = vHide.y*coatAspect+.5;
+      ${mask ? `vKeepPaint = (${mask}) ? 1. : 0.;` : ''}`
     );
-    shader.fragmentShader = varyings + pigment + shader.fragmentShader.replace(
+    shader.fragmentShader = maskVarying + varyings + pigment + shader.fragmentShader.replace(
       '#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+      ${mask ? 'if (vKeepPaint < .5)' : ''}
       applyHide(diffuseColor.rgb, totalEmissiveRadiance, roughnessFactor);`
     );
   };
@@ -179,7 +192,10 @@ function paint(material, uniforms, transform) {
 }
 
 // Do not stain light sources, eyes, articulated mouths or ivory details.
-const detail = /\b(eye|eyes|iris|pupil|socket|nostril|tongue|enamel|tusk|tooth|teeth|furnace|brow)\b/i;
+const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enamel|tusk|tooth|teeth|fang|furnace|brow)\b/i;
+// These studio labels have no anatomical keywords. Preserve glass flashes,
+// warning steam, eye highlights, and the original metals at the wing tips.
+const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 function createCoat(model) {
   model.updateWorldMatrix(true,true);
   const inverse = model.matrixWorld.clone().invert();
@@ -198,12 +214,27 @@ function createCoat(model) {
   const size = box.getSize(box.min.clone());
   const center = box.getCenter(box.min.clone());
   const scale = Math.max(size.x,size.y,size.z,1e-5);
-  // Knucklelatch carries the roof across its upper third. Lower bands
-  // disappear into the claw joints from the elevated yard camera.
-  const shell = parts.some(({original})=>[original].flat().some(m=>m?.name==='Broken gray roofing slate'));
+  const names = new Set(parts.flatMap(({original})=>[original].flat().map(m=>m?.name)));
+  const protect = new Map();
+  const keep = new Set();
+  if (names.has('Cinder crow')) {
+    protect.set('Cinder crow', /^(Head|Jaw|Cheek[.]?-?1|Dorsal[ _]detail)$/);
+    for (const name of ['Chipped slate','Ash','Quill','Wattle']) keep.add(name);
+  }
+  if (names.has('Smoke stained coat')) {
+    keep.add('Glaze');
+    for (const name of ['Smoke stained coat','Ash hock','Mottled horn','Cinder grey']) {
+      protect.set(name, /^Pipe/);
+    }
+  }
+  if (names.has('Cooling crust')) protect.set('Garnet', /^Head$/);
+  // Measure rank height on the shell or torso, away from extended wings
+  // and fins. Use the same rest-space position throughout each animation.
+  const crest = names.has('Broken gray roofing slate') ? .795 :
+    names.has('Compound violet') ? .35 : names.has('Sea glass') ? .446 : .59;
   const uniforms = {
     coatAspect: {value:scale/Math.max(size.y,1e-5)},
-    coatCrest: {value:shell ? .795 : .59},
+    coatCrest: {value:crest},
   };
   const clones = [];
   for (const {mesh,original,transform} of parts) {
@@ -211,8 +242,9 @@ function createCoat(model) {
     transform.multiplyScalar(1/scale);
     const dye = material => {
       if (!material?.isMeshStandardMaterial || detail.test(material.name) ||
+          accent.test(material.name) || keep.has(material.name) ||
           material.emissive.getHex() || material.emissiveMap) return material;
-      const clone = paint(material,uniforms,transform);
+      const clone = paint(material,uniforms,transform,jointMask(mesh,protect.get(material.name)));
       clones.push(clone);
       return clone;
     };

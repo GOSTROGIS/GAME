@@ -22,6 +22,14 @@ Choose [Kilnwhistle Runner as your opponent](https://gostrogis.github.io/GAME/fi
 
 [Compare the Runner’s impact with five other Cinderward attacks](yard-kiln.jpg). Each image shows the frame that deals damage at 24 fps.
 
+## Last fights in Cinderward
+
+[Play as the Ventwing Rook against the Crucible Scuttler](https://gostrogis.github.io/GAME/fight/?player=ventwing_rook&opponent=crucible_scuttler). Watch for three taps against the ceramic shell. The front claws rise higher with each tap and land together six frames after the third. Move across the lane before they descend.
+
+[Play as Hett Sorn against the Cinder Sieve Worm](https://gostrogis.github.io/GAME/fight/?player=hett_sorn&opponent=cinder_sieve_worm). The worm rears up and the teeth close over the furnace. Watch the head as it drops. The curl of the tail stays close to the floor.
+
+[Compare all eight impacts](yard-furnace.jpg) with the [Blender action studies](../tools/gallery/march-sculpt/README.md).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

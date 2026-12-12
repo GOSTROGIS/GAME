@@ -1,12 +1,19 @@
 # Regional coats and rank markings
 
-Open a beast in the model viewer and select **Region** and **Tier**. The same controls appear on the Sill Yard setup screen for eligible opponents. **Original** with tier I uses the published Blender materials. Changing the region keeps the selected rank. The downloaded GLB always contains the original art.
+Open a beast in the model viewer and select **Region** and **Tier**. The same controls appear on the Sill Yard setup screen for eligible fighters on either side. **Original** with tier I uses the published Blender materials. Changing the region keeps the selected rank. The downloaded GLB always contains the original art.
 
 ![Cinder Snout in all regional coats and ranks, rendered in WebGL](beast-variants.webp)
 
 **Region** changes the coat. For example, Dunmire leaves yellow-green pools rimmed with venom, the Veil Coast Frontier grows blue frost, and glowing fissures break through the dark crust in Cinderward. Moss collects high on Graven March beasts. The Hearthmere Underways have jungle stripes. Hollow Abbey carries the cracked masonry of the ruined cloister. Each named site has its own palette and surface treatment.
 
 **Tier** changes the number and color of markings, so the count remains useful when colors look similar. Tier I is unmarked, tier II has one copper stripe, tier III has two silver stripes, and tier IV has three gold stripes. The courtyard computes beast attributes separately from the visual effect.
+
+## Cinderward
+
+[Compare ten Cinderward creatures across the four ranks and in motion](cinderward-coats.webp). Look for the Rook’s white face, the Runner’s porcelain pipes and the Skimmer’s glass fins. They keep their original colors. The rank bands sit on the Skimmer’s body below its fins and on the Needle’s body below its wings.
+
+The Rook’s face shares a texture with the body. The shader follows the head joint to preserve that part of the painting. It uses the Runner’s pipe joints to keep the rising warning visible through each coat.
+[Close-up comparisons](cinderward-details.webp) show the iris, glowing pipe openings and furnace core under different coats. In the WebGL test those details retained their original pixels under both Cinderward IV and Dunmire III.
 
 ## Checking a new model
 

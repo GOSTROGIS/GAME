@@ -10,6 +10,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  zera_wicklow: [35, 2.23, 0, 2.22, 'The ink-stained fingers rise. Step clear of the black arc.', .67],
+  hett_sorn: [34, 2.44, 0, 2.27, 'He rocks the wedge back. Step clear of the wood chips.', .69],
+  nima_cinder: [33, 2.58, 0, 2.18, 'The brass case swings. Step out of the frost plume.', .65],
+  keir_cobb: [25, 1.72, 0, 2.26, 'A red glove slips behind the strap. Dodge the lunge.', .52],
+  ash_ladle_golem: [45, 2.42, 18.68, 3.22, 'The scoop digs in. Pass behind the planted shoulder.'],
+  crucible_scuttler: [42, 2.06, -15.24, 1.43, 'The claws rap the bowl three times. Back off before they fall.', .86],
+  cinder_sieve_worm: [42, 2.33, 0, 2.60, 'The mouth contracts. Sidestep the flare.', .72],
+  ventwing_rook: [39, 2.21, -7.95, 1.21, 'One wing shades the eyes. Move toward the shaded side.', .52],
   inder_clay: [28, 1.92, 0, 2.27, 'The pot tilts in his left arm. Get clear of the heavy sweep.'],
   anis_bask: [39, 2.16, 0, 2.24, 'The brush lifts high. Sidestep the cobalt swallow.', .54],
   odo_spur: [37, 2.53, 0, 2.22, 'He twists the rag. Dodge the spray of amber oil.', .75],

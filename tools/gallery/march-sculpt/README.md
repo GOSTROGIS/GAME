@@ -4,6 +4,14 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Zera Wicklow | factionless | wicklow.py | Head and Implement |
+| Hett Sorn | factionless | sorn.py | Head and Wedge |
+| Nima Cinder | factionless | nima.py | Head and Case |
+| Keir Cobb | factionless | cobb.py | Head and Hand.-1 |
+| Ash Ladle Golem | enemy | ladle.py | Head and Ladle |
+| Crucible Scuttler | enemy | crucible.py | Head and Leg0.1.Foot |
+| Cinder Sieve Worm | enemy | sieve.py | Head and Segment.4 |
+| Ventwing Rook | enemy | rook.py | Head and Wrist.1 |
 | Inder Clay | factionless | clay.py | Head and Implement |
 | Anis Bask | factionless | bask.py | Head and Swallow |
 | Odo Spur | factionless | spur.py | Head and Rag |
@@ -150,6 +158,14 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Zera Wicklow](../../../docs/animation/zera-wicklow.gif) | Follow the arc of ink as it crosses the target at 35. |
+| [Hett Sorn](../../../docs/animation/hett-sorn.gif) | The wedge passes behind him at 22 and scatters twelve chips on the downswing at 34. |
+| [Nima Cinder](../../../docs/animation/nima-cinder.gif) | The brass case swings and a plume of frost reaches the target at 33. |
+| [Keir Cobb](../../../docs/animation/keir-cobb.gif) | The red glove leaves the pack strap. Watch the shoulder drive forward at 25. |
+| [Ash Ladle Golem](../../../docs/animation/ash-ladle-golem.gif) | The scoop digs into the ground at 23. Follow the broad sweep at 45. |
+| [Crucible Scuttler](../../../docs/animation/crucible-scuttler.gif) | The claws lift higher with each rap at 14, 25 and 36. Both strike the floor at 42 and stay planted through 47. |
+| [Cinder Sieve Worm](../../../docs/animation/cinder-sieve-worm.gif) | The furnace mouth rises at 21 and snaps down at 42. The tail curls away from the teeth. |
+| [Ventwing Rook](../../../docs/animation/ventwing-rook.gif) | One wing covers the eye before takeoff at 19. The beak crosses the target at 39 and the feet land at 54. |
 | [Inder Clay](../../../docs/animation/inder-clay.gif) | Follow the palm under the wire-bound pot through the sweep at frame 28. |
 | [Anis Bask](../../../docs/animation/anis-bask.gif) | The cobalt swallow leaves the brush at 31 and spreads its wings as it crosses the target at 39. |
 | [Odo Spur](../../../docs/animation/odo-spur.gif) | The two hands twist in opposite directions. Follow the middle oil drop at 37. |
@@ -286,11 +302,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

@@ -1194,5 +1194,109 @@
       "combat": "a0d7d0403fbd4a9e344194f3e607acf9ead13e4912c5eb5ff12c5a72e4f89871"
     },
     "sheetSha256": "fd653605a93a48f791355e9f364772ff886432c4853fe66bbd5a760c5e4735f4"
+  },
+  "cast/zera_wicklow": {
+    "sha256": "e4e57f0013437236b02bf8f12cb1a4535e0c3f59b6826c932d675a7242f5d440",
+    "portraitSha256": "9527fa2c5291ddbc16341061ecde0caa57dd4cf9f682eaaff5a729119d9d92e9",
+    "silhouette": "Wisps of grey frame a creased brow and the jars nestle against the supporting forearm. A line of ink follows her writing hand to the seal at 35.",
+    "rear": "A tied apron lies under the folded collar. The loose strands at the temple join the swept hair above the bun.",
+    "views": {
+      "study": "135e11f42fd356a95e8935bc98a92060144a586a115ab22b25e4b3cb321fdf91",
+      "side": "3d68b586fd41b8c265445efd01c427158047aebc410a98dbb19529533c9392f5",
+      "rear": "1c0f579b06bde146e6f3c3f66bfe0a2bcf70943f675757dcca33ba7cf466ac9d",
+      "combat": "a52ffd34108d62e7c65a1c85c9ba61426b68535760afd2a889033de9f421eb1d"
+    },
+    "sheetSha256": "2665372b5b46584bdd56b33967ad42a2c61c9f2973bd8c05abfaca975575723c"
+  },
+  "cast/hett_sorn": {
+    "sha256": "6c51523d68767ea7d87db640fb2fddce869c1fc0a9a58495c32c56b22819ef0e",
+    "portraitSha256": "d45090db8900d35be75b96b5b694335b75dd88374c7691b0cb6d5d1b04d61917",
+    "silhouette": "The dark fringe frames the furrowed brow. Hett levers the wedge off his forearm, then twelve chips scatter at 34.",
+    "rear": "Coat seams converge above the broken hem. The length of the tapered timber reads clearly against the shoulder in profile.",
+    "views": {
+      "study": "fbb1f8fd74cc8e05095dd1bb73b859107b3e930ea3d94171d1c60f2ae48a784a",
+      "side": "85d9dde66c1689779b8452525dc8df924cf8cde5f05db1f9c8e952d3ab7b6aaf",
+      "rear": "e8d6b96c5b1b9824141e37fa34d443b6fe6ae15f148052658454b79a70b10896",
+      "combat": "ce28de48b87357f779a88f385a266afbafb22c8f16fe9ba3ff2ee7bd9a62c1ff"
+    },
+    "sheetSha256": "86b2998b63b2546d3190e2480e718547a15a331ad50b3bd5ead7c77506019d1f"
+  },
+  "cast/nima_cinder": {
+    "sha256": "a3b6fe3241b692d91ab3a4d8fa5d6bfda81566f3965f3cf11353c2c26c05dfb9",
+    "portraitSha256": "fbdb9c64dfb5bf74d3dee9c83af3ca7358b73e9770d8e243b2bae138647062c5",
+    "silhouette": "A linen head cloth and shawl frame the face. Nima extends her palm and the first puff of frost reaches the target at 33.",
+    "rear": "The shawl drapes over the apron strings. The book stays tucked in her hand as the thermometer swings on a fixed length of cord.",
+    "views": {
+      "study": "d51b04d3346ba09286795e95e01cbb0cd4ed74eceeb6a1e62197c86cd87df08a",
+      "side": "55b65bae7aff4a1c07faf63b9f7897a23cf81b644829d476f17b045e49304f06",
+      "rear": "c257f4c59af053ac7aa3544b3d02a0d6efad7da8840bef17f22336c5b382efbc",
+      "combat": "feb5b343b3a308a0562f30ff0e97be23b7423e10ec5a3cd63dd826f2c11a1d01"
+    },
+    "sheetSha256": "4a7aded567c3cc3bfc280bd947b0d0542d54dea2ba85fade3cd58d69dd706361"
+  },
+  "cast/keir_cobb": {
+    "sha256": "09d522aa11ff3909ef3d74701653f60b7dba42e6104b7f928a0b589a5a29ce3a",
+    "portraitSha256": "b5e58133e542616b8dcccf8e2af344e3675aaffb44cee7176e7e7d94b94074f1",
+    "silhouette": "The short sideburns meet the beard above the scarf. Keir slips his glove free of the harness and lunges at 25.",
+    "rear": "Cross straps and buckles bind the insulated pannier. The load stays square against his spine as he turns.",
+    "views": {
+      "study": "91108b3df5127215c7ef9fc1439f474949abbaa3c12b84f8ae9724d6774af3fc",
+      "side": "06193d77847a528cdcf34ae429e61bfcc7a539053bc8f69585bafb49c84c0343",
+      "rear": "8b4c85463b4ce4a51efbcb643812158bc7937c944913954c60c3cee4d4c82be6",
+      "combat": "ebc60ecc393a2034357849935d6ff4aff3adacf4b2fa3c32e274418217dc3a96"
+    },
+    "sheetSha256": "ab6a85bf76fab9721062fab5f4b630675d37c9f60ac29c2c0b72b0dcd6c5aa58"
+  },
+  "bestiary/ash_ladle_golem": {
+    "sha256": "c1d6af47994046d33cb56e8f0b88348d45d934a28d93817cd9039e9b57323f2e",
+    "portraitSha256": "6b8d32f5b9d21469983a23b7468476ed16d5a1abbd3fdff6c7ae14eea3fb613a",
+    "silhouette": "The iron bowl bites into the floor before a low sweep at 45. Splintered timbers give the shoulders an uneven outline.",
+    "rear": "Iron bands bind the beams together. The offset scoop hangs clear of the wrapped body.",
+    "views": {
+      "study": "54b8ea6450d0db843936355a16e9a24357ec2b79b3af06b1067c14954ca9a619",
+      "side": "eed32ee06fc1be2a59a6a2911e6b5c0ca9280d7e0b67e5a861c384880138e91a",
+      "rear": "2a8d5ba33bb05fe07ce6aba6db0778274b14ec3f1adf391f5ad71963350b61e8",
+      "combat": "bdd0b67caf3e899889f6bf305d041940f26e24b083247cf8c4f99927f9cbd826"
+    },
+    "sheetSha256": "ee037c242ef7187fefdb84421aeaf13f76fc610ed70f29efabe6cb1643c9bae4"
+  },
+  "bestiary/crucible_scuttler": {
+    "sha256": "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b",
+    "portraitSha256": "ab7613a33f05c87cc0d3115d08447e07cf335ed0c38b806cdd1a4c9efc96ac7f",
+    "silhouette": "Short palps sit between two pairs of claws under a cracked ceramic rim. Three taps lead to a synchronized landing at 42.",
+    "rear": "The glaze wraps around the raised bowl. The planted legs stand apart in rear view and overlap beneath the shell in profile.",
+    "views": {
+      "study": "ba75d2288539516198969b40d2811066144b148fc6bd70524e2a97a741221589",
+      "side": "1c4385fbd2f5694cb9c0eb3e78d5ac67ea6807e61fccddeb217232f2fa06fb39",
+      "rear": "ed5e5c63ec065c95d1c542d571e70d0de20babc635ed20142ef69eb28ceb663d",
+      "combat": "e1b3296c1e8ed1b297f7cbc0d1d3d8c9aab2e58866e843956e4f6b236352c4c6"
+    },
+    "sheetSha256": "05220e14e3a9e73c319c5da24de0c45f8feda200292ffd2b836c43f1f1740ede"
+  },
+  "bestiary/cinder_sieve_worm": {
+    "sha256": "988936fe7f1ffe3b27de12e1afc4505259cc842a364c3ec7c0ab949ee98aaa5f",
+    "portraitSha256": "3ce166bab7efc00ff1a63b0a82c26103c533074ecd83ae5564a248306914d092",
+    "silhouette": "The ring of teeth closes over the furnace. The neck straightens above a fixed coil at 21 and the mouth snaps down at 42.",
+    "rear": "The sintered shell curls around to a tapered tail. Embers show inside pits between uneven bands of clinker.",
+    "views": {
+      "study": "25adcf0e2ca35b241deb8f324c31aacf48059b3ddae4b50a6101122d2d2d4ce6",
+      "side": "5db5b20abe4535842926b71924a22b121fe5e65e07e3ff7a5c14c663c2bb0cc0",
+      "rear": "f35067c2579fc0692a534b97e85efc8f78b8d26b48c333cd75e2c1b19808784c",
+      "combat": "f2a30af5a79ffe58ba2b6b11b470871a97df865c5145cd661cff6630ff091889"
+    },
+    "sheetSha256": "2f32a8fd3557975b1c0f5d39193a5ebe6363831810651b176040b35ed289ca42"
+  },
+  "bestiary/ventwing_rook": {
+    "sha256": "57b82d10671ab4e6d8c8507c87d9239690ee1b7ff4402ec3a62d9163cb0497bc",
+    "portraitSha256": "58b3176d814502d9e747d14ec1b5806d3acbbf1e318cb3a63dbf2b7832e05f16",
+    "silhouette": "A pale crest fans out over the hook of the beak. The wing shades the eye, the feet leave the ground at 19 and the beak dips at 39.",
+    "rear": "Copper feather tips break up the dark layers of the mantle. The folded wing almost reaches the tail in profile.",
+    "views": {
+      "study": "b9df9ae5e532d49e3ede216c8062c4b8a1b62485a6e6698aab925d44d7468f0d",
+      "side": "f0049156ad3b99fcd986589f229814cfe6c196ca764759af6076b552e83c3035",
+      "rear": "21524a585f1a205d63b7f92d6a5a3fbe711544e94bfdea7a25b751c07ab675af",
+      "combat": "cf2b7cd0d211868dde08af95701133ceff2a8a9bf691f21f089edbce513f246b"
+    },
+    "sheetSha256": "64845b6cc33624caf04c9d51cb1fa72a117308a7898c17375aef5813e3ab9801"
   }
 }

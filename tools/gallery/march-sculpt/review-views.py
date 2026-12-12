@@ -49,6 +49,10 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         "odo_spur": 1.85,
         "inder_clay": 1.915,
         "anis_bask": 1.89,
+        "hett_sorn": 1.913,
+        "keir_cobb": 1.901,
+        "zera_wicklow": 1.85,
+        "nima_cinder": 1.817,
         "eska_rill": 1.87,
         "cor_rindle": 1.946,
         "tova_lye": 1.866,
@@ -393,6 +397,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.071 if name != "combat" else 0.28))
             * 3
         )
+    if path.name == "ventwing_rook":
+        a = {"front": 0.931, "side": 1.57, "rear": 3.14, "combat": -0.81}[name]
+        z = {"front": 0.156, "side": 0.133, "rear": 0.167, "combat": 0.238}[name]
+        p = Vector((0, 0.042, 0.619))
+        c.data.ortho_scale = 1.734
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "crucible_scuttler":
+        a = {"front": 0, "side": 1.226, "rear": 2.866, "combat": -0.742}[name]
+        p = Vector((0, -0.043, 0.56))
+        c.data.ortho_scale = 2.646
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
+            * 3
+        )
+    if path.name == "ash_ladle_golem":
+        a = {"front": 0, "side": 1.85, "rear": 3.547, "combat": -0.318}[name]
+        p = Vector((0.152, -0.128, 1.632))
+        c.data.ortho_scale = 3.727
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
+            * 3
+        )
+    if path.name == "cinder_sieve_worm":
+        a = {"front": -0.361, "side": 1.57, "rear": 3.496, "combat": -0.962}[name]
+        z = {"front": 0.151, "side": 0.084, "rear": 0.24, "combat": 0.417}[name]
+        p = Vector((-0.292, 0.06, 1.21))
+        c.data.ortho_scale = 3.209
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "frit_skimmer":
         a = {"front": 0.363, "side": 1.57, "rear": 3.394, "combat": -0.903}[name]
         z = {"front": 0.221, "side": 0.103, "rear": 0.429, "combat": 0.48}[name]
