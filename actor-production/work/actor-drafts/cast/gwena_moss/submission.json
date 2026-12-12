@@ -1,0 +1,14 @@
+{
+  "actor": "gwena_moss",
+  "group": "people",
+  "modelSha256": "7359f8c7a86eae1b0a1ff4ef2cfe2ebc5803ce15b8926262a813310e56b88c6f",
+  "portraitSha256": "01d14cbbb696642c191a32c0398456229835be119285d844d4e4f45a1a92a548",
+  "views": {
+    "front": "2c81d5947c13e695e6b19b1f22431bd76c39168a92eca97d0816ca40d1fdd92b",
+    "side": "126299229a212c330e5ee8f224d2e63a2a82fd86fc194fd4a87f2fc4ababb4d4",
+    "rear": "771304a20363ff34aecd95e7de213cfc5d1ea7a57a1b3e2c1c352a0d501a514c",
+    "combat": "a339eb13c72f67e99627e8a5d9d81b7608a87e16caf41537bb9a474d19e87c48"
+  },
+  "reviewSha256": "bbd402605a88dcd080f3545b225953a6649b58c00ac81c6a01ecb8730c526c45",
+  "webglSha256": "fe6b3a1a9ae65e8905e227be425eeb43e0eef08df9c868391cb0be835a72a054"
+}
