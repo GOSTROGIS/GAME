@@ -1,0 +1,14 @@
+{
+  "actor": "kell_oren",
+  "group": "people",
+  "modelSha256": "534b3c9b3b8a15dd860ff0f223003f9c0770379c0ce78f7868fd0fe5d1c13073",
+  "portraitSha256": "b05757790b2f43839bdfff66c5909547c37ae6356a9bb6280194a48628b7bb86",
+  "views": {
+    "front": "beb1fe3f7fa92aef1532072270975524ae0ecb45bdc04fbe8c5ee222e2622bbf",
+    "side": "d6b2dfc8b91eb5b83f99771d57e5feb1988d4e2cb1cb52e9832e2bc3db6b9583",
+    "rear": "b842ec9a8b20faa6b994b5c3a64c2a252c2d211f79e707bcce78bcc0954af16d",
+    "combat": "66a34cf6b8b7c930cb69838d638e0817463eff364c6081287e1951fea86c0c7b"
+  },
+  "reviewSha256": "4ee4a3075920106d6e263495eed4061d0675fc702db7a305772d27aa90ec559e",
+  "webglSha256": "29e811848a84fd6684cf6a14634a44ba6d2191db2705d088efee6ec1573d4246"
+}
