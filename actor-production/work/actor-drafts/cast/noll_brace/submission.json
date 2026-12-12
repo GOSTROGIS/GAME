@@ -1,0 +1,14 @@
+{
+  "actor": "noll_brace",
+  "group": "people",
+  "modelSha256": "68fcd8c4b71d310693b3ea32eaedc383d2d66162dd04a6c028a4d9d27ce67dea",
+  "portraitSha256": "108ad7a143062c4274c73384c9909ac62ea8ef1ba93f40d6e7fbed0f07412f0b",
+  "views": {
+    "front": "773de323f3721ae438353120b1e92cf9e81dfdaf5c6c92ac248f61f81140794a",
+    "side": "95a56b661656ab4989e059db9287a592d4d418fb9fa344462dae018ff82e6d28",
+    "rear": "10e5eec9e492c26263a1c0ef61b8a5fd0563458de25aaf6bcf8795e4063ec83b",
+    "combat": "47a0819c7dce9921bcfdd2c83fa6fd359769f81843e63ae7c50af5ddb50fb1b7"
+  },
+  "reviewSha256": "55ef7ad8160ff9c8e9b66deda11312a112193dceae357eb6dfcdbb43d43a530d",
+  "webglSha256": "09b7823585f2b6be5bb6712b92d6fbbbd6d2cd57166deeb5177fa5ab7e6bf202"
+}
