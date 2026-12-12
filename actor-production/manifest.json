@@ -36853,6 +36853,42 @@
     "work/actor-drafts/bestiary/ash_husk/courtyard/submission.json": {
       "bytes": 942,
       "sha256": "e14daba74865bd68be8cef347b89d1c1e8fb7f6a36f4043d382befe9d4a3bf55"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/model.glb": {
+      "bytes": 7865820,
+      "sha256": "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/review.json": {
+      "bytes": 426,
+      "sha256": "91542fdbf1979d47d7e496beab39062cf58c93e315acae6c412e9863a9ec66ec"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "14dc240f77201c8a1c20cc1c95255aa8090de58be4aaf90b7b2506af03119ff5"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/clips.json": {
+      "bytes": 745,
+      "sha256": "3c765d90e877c9cd8bc0a51cf3c6df78d27f1f245bc582c101ac533237708b72"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/front.webp": {
+      "bytes": 46630,
+      "sha256": "6e76d96160624076bc8a6dfa2a7f47b5be3451b1167443c5c9b01f62c4c68f76"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/side.webp": {
+      "bytes": 36898,
+      "sha256": "31a454500bfbe71487c61c948e3ef763659f2deb78b279c6ad600f320a8b043b"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/rear.webp": {
+      "bytes": 45962,
+      "sha256": "3a3adc9aab3c3b5424530436eb504c0dcc07a066a11e6b4c6d24af91c5607f3c"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/combat.webp": {
+      "bytes": 42986,
+      "sha256": "a29a9b4a9bbaf2648d4d12baaf1f978b2a517442e282bb7d7f8bc40f5400067e"
+    },
+    "work/actor-drafts/cast/teth_varo/courtyard/submission.json": {
+      "bytes": 907,
+      "sha256": "32b21559022749341d1af2c6ccfc8f7a0f4b68e4591496c46a4906ed880984de"
     }
   }
 }
