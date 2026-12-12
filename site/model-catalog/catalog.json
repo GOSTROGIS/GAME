@@ -1,5 +1,5 @@
 {
-  "revision": "f711be07dfc523f6acc91c34451d3a2fb375a780",
+  "revision": "d9da71d0480686bb0d00b8c399a62b4f7d9570fd",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4491,24 +4491,24 @@
     },
     "cast/una_dorr": {
       "model": "work/actor-drafts/cast/una_dorr/una-dorr.glb",
-      "bytes": 906696,
-      "sha256": "c712f30ce1b603c173dcca2e5b6fbc37c891473165cb10ac58203ea2b55c95bc",
+      "bytes": 7155848,
+      "sha256": "cfd416017dc5211a7ca1d41ccaf871f7029232d1fdf8bc9d85a0f10726f08bfe",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "d9da71d0480686bb0d00b8c399a62b4f7d9570fd",
+        "timestamp": 1797078952
       }
     },
     "cast/halric_penn": {
       "model": "work/actor-drafts/cast/halric_penn/halric-penn.glb",
-      "bytes": 1027936,
-      "sha256": "aff329217be89b2d2f935937db0c5e68acc2a4120d166b1a2acc9727eabb7cf3",
+      "bytes": 9060068,
+      "sha256": "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "d9da71d0480686bb0d00b8c399a62b4f7d9570fd",
+        "timestamp": 1797078952
       }
     },
     "bestiary/rooftile_lurker": {

@@ -1,12 +1,15 @@
-"""Reimport the published creature GLB, then sample each action in Blender 4.3."""
+"""Reimport the published actor GLB, then sample each action in Blender 4.3."""
 
 import bpy
+import numpy as np
 from pathlib import Path
 import sys
 from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "una_dorr": (84, 28, 34, 16, 42, 36),
+    "halric_penn": (84, 24, 30, 16, 42, 36),
     "shutter_gnawer": (60, 16, 26, 12, 36, 30),
     "cairn_rack": (72, 24, 42, 15, 36, 30),
     "bread_mite_swarm": (72, 18, 30, 14, 36, 30),
@@ -27,9 +30,23 @@ for track in rig.animation_data.nla_tracks:
     track.mute = True
 
 
+if actor in {"una_dorr", "halric_penn"}:
+    (body,) = [
+        o for o in scene.objects if o.type == "MESH" and o.find_armature() == rig
+    ]
+    coords = np.empty(len(body.data.vertices) * 3, dtype=np.float32)
+else:
+    body = None
+
+
 def sample(frame):
     scene.frame_set(frame)
     evaluated = rig.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    if body is not None:
+        deformed = body.evaluated_get(bpy.context.evaluated_depsgraph_get())
+        deformed.data.vertices.foreach_get("co", coords)
+        low = float(coords[2::3].min())
+        assert abs(low) < 0.001, (name, frame, low)
     return {
         b.name: tuple(x for row in b.matrix for x in row) for b in evaluated.pose.bones
     }

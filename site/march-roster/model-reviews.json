@@ -154,5 +154,31 @@
       "combat": "16de330e675e4375b0400022d0d4586693672eaaea658bca80d39a7258378cb2"
     },
     "sheetSha256": "7a60398bbbd3a164d7f9247d518f9aa93f8b46c58f6388922b1402a45e2522de"
+  },
+  "cast/una_dorr": {
+    "sha256": "cfd416017dc5211a7ca1d41ccaf871f7029232d1fdf8bc9d85a0f10726f08bfe",
+    "portraitSha256": "adc8e63a208f5524ad515ced9acddbc767f1c7c898ea4f577cbe4a8d207c80df",
+    "silhouette": "Reconstructed the smile, swept curls and gathered flour cap. The crescent peel and curled fingers follow the wrist. Her painted apron now wraps past the handle, with some stretch along its side.",
+    "rear": "The wool shoulder piece folds over the apron bow and gathered skirt. The knot and ribbons project from the painted reverse. The lower skirt is still comparatively stiff during movement.",
+    "views": {
+      "study": "151463420c532a941745f761e190f260bdf536871a1683f3d0c398efe32beb9d",
+      "side": "43c7b0ccfcef14d31475e1bbffc5e743eea0ec8ba69d014f8de51e0adbc73035",
+      "rear": "e99a9e79ef79245b2c310878be9340df982bb954fcacc50a7c876921356a4be2",
+      "combat": "e94a519a65240ad2dea9a09cea58fb91eb6b922aadac0d178e792a241aa4ead7"
+    },
+    "sheetSha256": "079b14b897b14abfd226a2f4a3b2bee3368fc071ca17845ead1b9f17dadf0be7"
+  },
+  "cast/halric_penn": {
+    "sha256": "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238",
+    "portraitSha256": "d440b130fb276bd20784c71d409a82e7cc303b9f23447c5ff8c1b0c52b1f7e80",
+    "silhouette": "Clouded spectacles and a raised hand frame the reader’s face. His other hand holds a folded letter. The large tin case has independent sway and a broad carrying strap. The beard retains visible clumps in close-up.",
+    "rear": "Rebuilt the green coat, shoulder covering, trailing boot and case with separate braces, envelopes and seals. Some painted shading still stretches under the shoulder seam.",
+    "views": {
+      "study": "55d8b43e7045285917eadfeda5352712d1b3a92471e332a380db22979a0a991c",
+      "side": "efe93b9429b29dcd09741c046e1d717fcc91da8edbbcffb031be581cf0d62263",
+      "rear": "9e7fe853503c970f5364dec2034763a17891d72dcf0126c433858a054d665b79",
+      "combat": "42a4e6e2b77118d28d2c1f22daa57142c9ff793e5318e398e2e5953e9d536a12"
+    },
+    "sheetSha256": "569736139ffccf4f68f22c1f732cc6da8927047526672532f64f5fb1a5f1e252"
   }
 }
