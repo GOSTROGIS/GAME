@@ -1,0 +1,14 @@
+{
+  "actor": "hearth_draft",
+  "group": "enemies",
+  "modelSha256": "262e0b68df2c22a07fc9673b6e6b75d9f6dc2e7ad678ced6cb274ce9f2aee5cc",
+  "portraitSha256": "23851e11b3f0c8288be8ff4ab38c290bc57b987035bff36c2871745f042e097f",
+  "views": {
+    "front": "c5578c2c32f40793f88a2b4b380716770d99dcdb57a668c31046fd19f8a44a8f",
+    "side": "350646793d67a9b5aafc914b1e0a0f0352a9caaa495c1a8169fa8312933bd302",
+    "rear": "7dcafe9b1b70d4791a6226b66768214efb667c57a1b72991dc0e8853838c193d",
+    "combat": "e2d85c0be3dcb16bd557287df2c3604bcbcff430d081eaca1d53809ebc82190d"
+  },
+  "reviewSha256": "d5e7c69c5473b3b87fb1e8891adc8c84bdf659b6ace30f28d83d806a93604e3d",
+  "webglSha256": "2052712fd25bf4981a55a4006472b05fb2e7f8ab7aa1b9aaf565dbdd5d593c34"
+}

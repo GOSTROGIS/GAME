@@ -1,12 +1,12 @@
 {
-  "sha256": "f649267103eff97f6260f29fc7a72aa2d51fe34e7e67707eae670ba7824912e2",
-  "joint": "Tendril0",
-  "bones": 9,
-  "meshes": 5,
-  "sampledVertices": 1064,
-  "movedVertices": 58,
-  "peakTravelInModelDiagonals": 0.03265405433252124,
-  "changedPixels": 331,
-  "modelPixels": 14373,
+  "sha256": "262e0b68df2c22a07fc9673b6e6b75d9f6dc2e7ad678ced6cb274ce9f2aee5cc",
+  "joint": "Grate",
+  "bones": 10,
+  "meshes": 8,
+  "sampledVertices": 39355,
+  "movedVertices": 18512,
+  "peakTravelInModelDiagonals": 0.04601698548079303,
+  "changedPixels": 2334,
+  "modelPixels": 12981,
   "animationClips": 0
 }

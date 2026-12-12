@@ -1,0 +1,14 @@
+{
+  "actor": "tallow_flutter",
+  "group": "enemies",
+  "modelSha256": "310b6bd68893ac49eb47a0bf653c073dbeda3b919f607a8bfd4922c38bd5dcbd",
+  "portraitSha256": "11c4b8bdcc6d8758edbdd2cc81cf3705560ea1e0ef9b03e1a027d53af6ff8441",
+  "views": {
+    "front": "eb01c6a2963d1ed60f00c35ef911d8404fc1ed8942eed72e8a944e088141a3ad",
+    "side": "7cf088dc3587333d6894fde65f129ee218af009cb32aa43e2a3a3ce31ce35890",
+    "rear": "694acc47dc129eed14fee4000b2a3559e53f4cce5917bebb09a086e77e9caa59",
+    "combat": "034fa510d262630774bfc54ea980aa0b9527f51607acbddd749e0e539d530730"
+  },
+  "reviewSha256": "c7da08e7cc3f845e69734289d2f6b4e045c2c51acdd8762cf582d6494803643d",
+  "webglSha256": "5fd4719867a96ac39d0688b7a88a785b067187eb97fae634ae9f33a4950fecaa"
+}

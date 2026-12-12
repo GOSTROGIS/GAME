@@ -1,12 +1,12 @@
 {
-  "sha256": "a5eda389d0fd317f31a72a0a04b7f42f07da02d0cd9c928853ad0346bf6c0f4b",
-  "joint": "Head",
-  "bones": 11,
-  "meshes": 6,
-  "sampledVertices": 3128,
-  "movedVertices": 610,
-  "peakTravelInModelDiagonals": 0.035945467389487736,
-  "changedPixels": 377,
-  "modelPixels": 5541,
+  "sha256": "310b6bd68893ac49eb47a0bf653c073dbeda3b919f607a8bfd4922c38bd5dcbd",
+  "joint": "Hindwing1",
+  "bones": 13,
+  "meshes": 8,
+  "sampledVertices": 36743,
+  "movedVertices": 3191,
+  "peakTravelInModelDiagonals": 0.055739764125009826,
+  "changedPixels": 1573,
+  "modelPixels": 9957,
   "animationClips": 0
 }
