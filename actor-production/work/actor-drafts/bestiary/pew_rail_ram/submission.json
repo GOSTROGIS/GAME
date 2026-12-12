@@ -1,0 +1,14 @@
+{
+  "actor": "pew_rail_ram",
+  "group": "enemies",
+  "modelSha256": "c7674cda76b048d8495a1a6372dbe4bbc33c38e9b650a79098ea6e4d315c63ea",
+  "portraitSha256": "6c64ad851c00449bb8091703985432b793f5fef6c0a4302e7ec8158e3819ff83",
+  "views": {
+    "front": "a6f993b1c0a6c111f001581ebbaaaee5d4e70aa4be8ee79efcc323cad98d4d85",
+    "side": "f877a62a3dc69aa3d74a6f477768760a2779378ad01445bcbbefcbb36e936fc1",
+    "rear": "e63a6c20fa7a93103b230fe00da1f9bd8358c6175edb188e7456bd6d6bce73e5",
+    "combat": "3d7db5d9bdf937c494ed3b0800f51a0ae0974064a0098c9acf03dc61ab2e4044"
+  },
+  "reviewSha256": "10c2ffe38f3f697e5d0b783539d1d3a8e4bf0dab76d0e90b7266f1ca8ce961b8",
+  "webglSha256": "76b714106e9163af0bb4732477547f161adc5d3890553e1b881f2aaaae1fb1e9"
+}
