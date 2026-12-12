@@ -31879,8 +31879,8 @@
       "sha256": "c1e59ab577c38ebb889bd8cdec11cbf64130b068d1ecee0a92fecb6b06034b81"
     },
     "work/actor-drafts/cast/una_dorr/una-dorr.glb": {
-      "bytes": 906696,
-      "sha256": "c712f30ce1b603c173dcca2e5b6fbc37c891473165cb10ac58203ea2b55c95bc"
+      "bytes": 7155848,
+      "sha256": "cfd416017dc5211a7ca1d41ccaf871f7029232d1fdf8bc9d85a0f10726f08bfe"
     },
     "work/actor-drafts/cast/una_dorr/individual-design-views/concept.webp": {
       "bytes": 138666,
@@ -31895,20 +31895,20 @@
       "sha256": "2f264247d24e7bf739cbb81e338b4e1aa146858cfb1262e45075838527d2d88c"
     },
     "work/actor-drafts/cast/una_dorr/individual-design-views/side.webp": {
-      "bytes": 7346,
-      "sha256": "85adad3bb07f79f95111549b18d47a2f217c20486766df0b303a73b7776bf269"
+      "bytes": 58050,
+      "sha256": "43c7b0ccfcef14d31475e1bbffc5e743eea0ec8ba69d014f8de51e0adbc73035"
     },
     "work/actor-drafts/cast/una_dorr/individual-design-views/rear.webp": {
-      "bytes": 10244,
-      "sha256": "74963c7f5b8251a625901f62f348bbc691fb27be93cb30ea1bee1d3774d30326"
+      "bytes": 75618,
+      "sha256": "e99a9e79ef79245b2c310878be9340df982bb954fcacc50a7c876921356a4be2"
     },
     "work/actor-drafts/cast/una_dorr/individual-design-views/combat.webp": {
-      "bytes": 9312,
-      "sha256": "bdc3aa1c99da83970581a25346b454d28f1dd7f7e1a992b14e600fef18266d78"
+      "bytes": 70194,
+      "sha256": "e94a519a65240ad2dea9a09cea58fb91eb6b922aadac0d178e792a241aa4ead7"
     },
     "work/actor-drafts/cast/halric_penn/halric-penn.glb": {
-      "bytes": 1027936,
-      "sha256": "aff329217be89b2d2f935937db0c5e68acc2a4120d166b1a2acc9727eabb7cf3"
+      "bytes": 9060068,
+      "sha256": "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238"
     },
     "work/actor-drafts/cast/halric_penn/individual-design-views/concept.webp": {
       "bytes": 137738,
@@ -31923,16 +31923,16 @@
       "sha256": "af307633b708ff30073f80f543e27535d43b12f736590c29308e5693e6b03172"
     },
     "work/actor-drafts/cast/halric_penn/individual-design-views/side.webp": {
-      "bytes": 6780,
-      "sha256": "786c42881046171ae0159363bbfec60a938c4fe6f4305dfc389a81a8c836b031"
+      "bytes": 54406,
+      "sha256": "efe93b9429b29dcd09741c046e1d717fcc91da8edbbcffb031be581cf0d62263"
     },
     "work/actor-drafts/cast/halric_penn/individual-design-views/rear.webp": {
-      "bytes": 8562,
-      "sha256": "4ec36fef7e9cd9e073c7981d745d70291b60e8cf4050c658c1083a8629caef65"
+      "bytes": 72290,
+      "sha256": "9e7fe853503c970f5364dec2034763a17891d72dcf0126c433858a054d665b79"
     },
     "work/actor-drafts/cast/halric_penn/individual-design-views/combat.webp": {
-      "bytes": 9702,
-      "sha256": "6baf43f489b0f4d869e1c77e18e1cfa638732ee4af3661151438e3307e0b0af2"
+      "bytes": 62922,
+      "sha256": "42a4e6e2b77118d28d2c1f22daa57142c9ff793e5318e398e2e5953e9d536a12"
     },
     "work/actor-drafts/bestiary/rooftile_lurker/rooftile-lurker.glb": {
       "bytes": 610412,
@@ -32871,12 +32871,12 @@
       "sha256": "6c11e799d355145d145ea8c59296a528a69daf1a98709c5498d041fed411eea4"
     },
     "work/actor-drafts/cast/una_dorr/webgl-pose-review.json": {
-      "bytes": 322,
-      "sha256": "51bbefa2350dcf96278378cf430f4aeb189fad6703cdfca9ed4706514d48e13f"
+      "bytes": 311,
+      "sha256": "08d40856edbf10aef48aa9ec36d6f30ffddbd4325a4e61966faf004270c09555"
     },
     "work/actor-drafts/cast/halric_penn/webgl-pose-review.json": {
-      "bytes": 322,
-      "sha256": "302ed4143fd395a9ada37e2168c12b564e4b1b6f322a32fa483e8634cd67f76e"
+      "bytes": 310,
+      "sha256": "7d61b57e813f0e6685b17a7e21c3fd4661776384ba9094ddc46d5d0bcc7fd068"
     },
     "work/actor-drafts/bestiary/rooftile_lurker/webgl-pose-review.json": {
       "bytes": 319,
@@ -35405,6 +35405,30 @@
     "work/actor-drafts/bestiary/shutter_gnawer/individual-design-views/front.webp": {
       "bytes": 72432,
       "sha256": "4741427933e655352bdeed1722a397b2468cea76bf6dcfe9276daf4bae50fae1"
+    },
+    "work/actor-drafts/cast/una_dorr/visual-release.json": {
+      "bytes": 528,
+      "sha256": "0d9e120ca3bcb3edb43a3641e24325a8de59ab88aa8783fcfd75a99555d06776"
+    },
+    "work/actor-drafts/cast/una_dorr/submission.json": {
+      "bytes": 731,
+      "sha256": "281accefa735b633b5c26b00b720b68347237f9f38c56714fb63ca7ec512826c"
+    },
+    "work/actor-drafts/cast/una_dorr/individual-design-views/front.webp": {
+      "bytes": 82970,
+      "sha256": "151463420c532a941745f761e190f260bdf536871a1683f3d0c398efe32beb9d"
+    },
+    "work/actor-drafts/cast/halric_penn/visual-release.json": {
+      "bytes": 537,
+      "sha256": "86f814234f82003222a253f210e80412efac13d2d158493d9270e388ccd0dffe"
+    },
+    "work/actor-drafts/cast/halric_penn/submission.json": {
+      "bytes": 734,
+      "sha256": "034b77f23fa844f54d3f4df4dced3f5068c0542fa9b9034361553d65fe47deb9"
+    },
+    "work/actor-drafts/cast/halric_penn/individual-design-views/front.webp": {
+      "bytes": 73758,
+      "sha256": "55d8b43e7045285917eadfeda5352712d1b3a92471e332a380db22979a0a991c"
     }
   }
 }
