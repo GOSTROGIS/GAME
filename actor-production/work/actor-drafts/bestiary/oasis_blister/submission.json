@@ -1,0 +1,14 @@
+{
+  "actor": "oasis_blister",
+  "group": "enemies",
+  "modelSha256": "ba4286e591000722063792bd54dd0cb85e767d7868822ea5c8df3ddcb070c72b",
+  "portraitSha256": "0d38ac1090cf146a1d4556f340ef4e5cf8d56ac932939a2c5505dfd34832f9fa",
+  "views": {
+    "front": "ac90d055b29c2515c237d4fcdd397f97c659c354cf89f8cd3c8bc970488d89d6",
+    "side": "7ae8e74a0f22f5d3d6187b57007cb126c76aab8ab43f5ebaccda98a9e2b5cd37",
+    "rear": "f84c35c50d2d8b81fb55c3b45d2e8231cc4599afd02079f692647ef49cbe56d9",
+    "combat": "01fb5d7f562b6517d5049cbe7a139f089569b730e614968721dd348a159ed811"
+  },
+  "reviewSha256": "d46086af6784d7ca470aabdaedf4a3095c9b69ce0719d21fe77b0a99f623004d",
+  "webglSha256": "2159af594ae532061bf4a01e740f3bf4010db6c06aa97e27fbdc48393867a8a2"
+}
