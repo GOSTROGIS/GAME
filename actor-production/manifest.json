@@ -32719,8 +32719,8 @@
       "sha256": "d059b4bf4b65749d9e5115916dc353239d29be908107c89a8e11fa50f7e0cb35"
     },
     "work/actor-drafts/cast/davo_keel/davo-keel.glb": {
-      "bytes": 874456,
-      "sha256": "988e5f26459686c5753e9e99ab968aa6f45a5dc09779622b1da657e8591b83b2"
+      "bytes": 9611184,
+      "sha256": "b0e1b8a72a1c46249208634d825ef60c52a3bdeb6d8240d0e6f64fa13d9def9f"
     },
     "work/actor-drafts/cast/davo_keel/individual-design-views/concept.webp": {
       "bytes": 129166,
@@ -32735,16 +32735,16 @@
       "sha256": "d7e8765aedf94b496e7fad9b381d9967765995582ec23bdfc60fff94992cfffd"
     },
     "work/actor-drafts/cast/davo_keel/individual-design-views/side.webp": {
-      "bytes": 8282,
-      "sha256": "6d5cd2fec3c54349108031c2d9f8586106c7fd0e4124c44f0b419c28411017ec"
+      "bytes": 91204,
+      "sha256": "600f6140fa2ee0a5eccdab7f626a452431331606d59462b520ff61a302f488fd"
     },
     "work/actor-drafts/cast/davo_keel/individual-design-views/rear.webp": {
-      "bytes": 11972,
-      "sha256": "ad3c71f02a6ce4cfe481531162b3c068767e67af72f04c4d1632f162e9f9ccdb"
+      "bytes": 113510,
+      "sha256": "c5f1304715dd8e9c17216dce7d4a3da57ec07bfa1c69faf85489578804fee34d"
     },
     "work/actor-drafts/cast/davo_keel/individual-design-views/combat.webp": {
-      "bytes": 12854,
-      "sha256": "1ac0db8653643942da61bbf0f5529f5369744e51c9ed85c1cfb9e05c2ab08fb0"
+      "bytes": 105770,
+      "sha256": "020c91f8580120a6061e6fa9eb21b8e91f263d1839743a1daca423528704cb6a"
     },
     "work/actor-drafts/cast/fara_winn/fara-winn.glb": {
       "bytes": 881356,
@@ -32983,8 +32983,8 @@
       "sha256": "44dc4fdc81f1741e7079276841b57ac4e636b05f027e7b29576155ddb8ae3f38"
     },
     "work/actor-drafts/cast/davo_keel/webgl-pose-review.json": {
-      "bytes": 321,
-      "sha256": "3d56a766bd9a96802d343fbae39ec9736efeda23edc0336061259959214e567f"
+      "bytes": 311,
+      "sha256": "f4586527968688723a84c679d30041ae7420776196963893e901c4450d360021"
     },
     "work/actor-drafts/cast/fara_winn/webgl-pose-review.json": {
       "bytes": 320,
@@ -35725,6 +35725,18 @@
     "work/actor-drafts/cast/irin_baleen/individual-design-views/front.webp": {
       "bytes": 83514,
       "sha256": "4dc20153ee5f9265351dc66a361ea60557f66ab8809e4e0b6355fe5327e94358"
+    },
+    "work/actor-drafts/cast/davo_keel/visual-release.json": {
+      "bytes": 439,
+      "sha256": "c7b08e33cc5c5339455b908eed14e037a09a0ef6182cabb6b5e78cb8f48616bd"
+    },
+    "work/actor-drafts/cast/davo_keel/submission.json": {
+      "bytes": 733,
+      "sha256": "a6016c493ce1252693f600fdd0b659a0db0a07681af9a2529bb405a40f5357eb"
+    },
+    "work/actor-drafts/cast/davo_keel/individual-design-views/front.webp": {
+      "bytes": 118514,
+      "sha256": "2bd2d0daa232631595d61b1e117932454055db4f7ef4e8279e521f83ce099f0e"
     }
   }
 }

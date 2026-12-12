@@ -1,0 +1,14 @@
+{
+  "actor": "davo_keel",
+  "group": "mutants",
+  "modelSha256": "b0e1b8a72a1c46249208634d825ef60c52a3bdeb6d8240d0e6f64fa13d9def9f",
+  "portraitSha256": "d1d488f760ad2b4d72002a1edef6c59098f94afa9151e302dc5ffb02ae2cded7",
+  "views": {
+    "front": "2bd2d0daa232631595d61b1e117932454055db4f7ef4e8279e521f83ce099f0e",
+    "side": "600f6140fa2ee0a5eccdab7f626a452431331606d59462b520ff61a302f488fd",
+    "rear": "c5f1304715dd8e9c17216dce7d4a3da57ec07bfa1c69faf85489578804fee34d",
+    "combat": "020c91f8580120a6061e6fa9eb21b8e91f263d1839743a1daca423528704cb6a"
+  },
+  "reviewSha256": "975e88c60163f656908bb9438b4b796aace046c6330b431bf89475dc84ed51e8",
+  "webglSha256": "3ea8545c37044f3da0e1144ba610757ed467d0873d92d83ccebc665692b7915c"
+}
