@@ -1,0 +1,14 @@
+{
+  "actor": "hett_sorn",
+  "group": "people",
+  "modelSha256": "6c51523d68767ea7d87db640fb2fddce869c1fc0a9a58495c32c56b22819ef0e",
+  "portraitSha256": "d45090db8900d35be75b96b5b694335b75dd88374c7691b0cb6d5d1b04d61917",
+  "views": {
+    "front": "fbb1f8fd74cc8e05095dd1bb73b859107b3e930ea3d94171d1c60f2ae48a784a",
+    "side": "85d9dde66c1689779b8452525dc8df924cf8cde5f05db1f9c8e952d3ab7b6aaf",
+    "rear": "e8d6b96c5b1b9824141e37fa34d443b6fe6ae15f148052658454b79a70b10896",
+    "combat": "ce28de48b87357f779a88f385a266afbafb22c8f16fe9ba3ff2ee7bd9a62c1ff"
+  },
+  "reviewSha256": "2d92630b1c73addddbe6e1c2b5dc3e07a9d013e380a444d068af6cb19d2248f8",
+  "webglSha256": "3bf29dcf6bd3e9d429ffb5a0fe5a3472bd5f504f0954e587a949bd9b101cbdc3"
+}
