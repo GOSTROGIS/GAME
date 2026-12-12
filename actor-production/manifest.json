@@ -43945,6 +43945,42 @@
     "work/actor-drafts/register/ferry_pike/courtyard/submission.json": {
       "bytes": 866,
       "sha256": "cca5031a7d5c0e374e52f9a533ad87d4f4585aecd53abd91491e9e48bdac2ead"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/model.glb": {
+      "bytes": 6759320,
+      "sha256": "87a3e9d314e0640776dc659f4674e5a7c0e289238ccc9e3421557966f8a383fd"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/review.json": {
+      "bytes": 449,
+      "sha256": "d58b5d057ea5ac10bda280faf0988bcdaf68d6bbe8b63c3816b2bf7e25c5915e"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "5e82c1bc6da939cb3667c0a1c367f2f342abca6f99650d7113b0127287e24747"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/clips.json": {
+      "bytes": 740,
+      "sha256": "a5f6186e09ebf7427bd0813b81ca2c4b0031802752515306ea91a32be80c7576"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/front.webp": {
+      "bytes": 85738,
+      "sha256": "ec2de015de9ca6ad69eb950428856231202dd18deb993578a7e7b9a73dd33d85"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/side.webp": {
+      "bytes": 59218,
+      "sha256": "179e9a19d554265308e5edc0993d412dc9afe27ab6c55f1031d0afdcab55fdd6"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/rear.webp": {
+      "bytes": 72782,
+      "sha256": "fa88b2300b3c504e55193e99a2aa39cd62229b4185eee78a6b4ca2840e2a1d94"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/combat.webp": {
+      "bytes": 79610,
+      "sha256": "3dee5a302f1990af5cca740801703cce9ea1503b19ae5982945435fece164357"
+    },
+    "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/submission.json": {
+      "bytes": 910,
+      "sha256": "e4bd815fd8c18fc35bd4ba064ecb9b074ca9df6f4ae999eacc6169d0e26d1888"
     }
   }
 }
