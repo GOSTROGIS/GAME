@@ -42793,6 +42793,42 @@
     "work/actor-drafts/bestiary/mirror_beetle/courtyard/submission.json": {
       "bytes": 916,
       "sha256": "e0dd99d33089af82ab572f421523e98eb27c6b2a27f9c9b636afabde9555cd3a"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/model.glb": {
+      "bytes": 7202492,
+      "sha256": "0a50f92c08f46411a0e57d1416522bb469e7404055455454b964e8220f0a4a3b"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/review.json": {
+      "bytes": 425,
+      "sha256": "683178c827f66457f6d36409ee4515978a7927eb7b524f97ec5851b997b04add"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "941c283c199ad180b07de5424a73dc1155d0d87dda0a25b6238cee87803b5d50"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/clips.json": {
+      "bytes": 749,
+      "sha256": "f1ec5a3678058e13446f196064fc96c6b9234ec937d7841596edc1d2a8a324af"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/front.webp": {
+      "bytes": 22472,
+      "sha256": "7a05c1ba31b1b51c0e93c097c9c468091588fdf923eadd0aa9e0502b400eecd5"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/side.webp": {
+      "bytes": 20992,
+      "sha256": "d398b6f5f684c8e19645b2617a244f6e9de24e83212de10422b3e5436e623cdf"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/rear.webp": {
+      "bytes": 18812,
+      "sha256": "3974f8e20cf9996bf89b073e056625ee0cb870b1c929a1ae82a1f2ba7e0041c3"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/combat.webp": {
+      "bytes": 22564,
+      "sha256": "2490635a53b49442f5ed74d28045b050a7067c3ff45f9ef5b1e451502c7f749d"
+    },
+    "work/actor-drafts/register/hearthworm/courtyard/submission.json": {
+      "bytes": 901,
+      "sha256": "74ed8994a32c67a97840cd7eaa5f1097ea79b87607a1645ebe5de7a7b6df2384"
     }
   }
 }
