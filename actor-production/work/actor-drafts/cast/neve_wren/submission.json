@@ -1,0 +1,14 @@
+{
+  "actor": "neve_wren",
+  "group": "people",
+  "modelSha256": "47ab6572ec8f71e4f10732c20931cfda94a6faca067b6d8bebe154ae93295e8a",
+  "portraitSha256": "3bb385c9cd9f16c61b1e58ea88621887137bb9c938606396ace7182fcf9cd4dd",
+  "views": {
+    "front": "b63fb6154384f43a73d5e2cb36329bb83cf97fdda33c6e97b6834b9ed32f030d",
+    "side": "36bb8d317eef80e86f70ca09dd4eccff08f08692d0afa047675c51541d911bf3",
+    "rear": "e41a7a589e2d0ac684ab80f652516e156000eaeb942b51f727b01fcc78aa8891",
+    "combat": "672364e24a51179fd7790e5c1c4077655e0c6a794d271113b526cc412705b66b"
+  },
+  "reviewSha256": "bf371c63e5ea2f404bb93f07d813b0fe945a301495ca187b8ba179430a37b08f",
+  "webglSha256": "133d10cfbdbddc20a7f8beaa5a1d6819417d0d78253cd5015ce48dfb1c37dffe"
+}
