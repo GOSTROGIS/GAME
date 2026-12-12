@@ -514,5 +514,41 @@
     "panel": 3,
     "sha256": "56f85ad22ed1ee630ecd88819ab27d34137731128bd4fab5b00c736ca7879032",
     "sourceSha256": "4cadfd665d58fbf4834e8c89f7e343ef75f5a813c143937164bd78270ed034dc"
+  },
+  "inder_clay": {
+    "folio": 17,
+    "panel": 2,
+    "sha256": "f9e53cf882ad72d8b1ef6721b25410c7098b3b878d5c9e32fe61a553a662ca4e",
+    "sourceSha256": "4cadfd665d58fbf4834e8c89f7e343ef75f5a813c143937164bd78270ed034dc"
+  },
+  "anis_bask": {
+    "folio": 18,
+    "panel": 1,
+    "sha256": "c67ca384923b667c3e429a5f9f7c45bc01cc8f8dc04c2f1507cb4e99b56d76a7",
+    "sourceSha256": "157b93283fce66aa56425a6e8d9d273a1e2efba0c033af147843004072e4419b"
+  },
+  "odo_spur": {
+    "folio": 18,
+    "panel": 2,
+    "sha256": "5455b99e446307314f3bc75fd969cb6696d2d1a0b2d28a0b1965e1c290226c9f",
+    "sourceSha256": "157b93283fce66aa56425a6e8d9d273a1e2efba0c033af147843004072e4419b"
+  },
+  "kilnwhistle_runner": {
+    "folio": 17,
+    "panel": 4,
+    "sha256": "4f56a4fb815d44351b5f060ff6bec3c2a66f6e76e7d252b174472c932cef17aa",
+    "sourceSha256": "4cadfd665d58fbf4834e8c89f7e343ef75f5a813c143937164bd78270ed034dc"
+  },
+  "glaze_needle": {
+    "folio": 18,
+    "panel": 3,
+    "sha256": "0f72c781fdb1ef8dbf29408eaf94783f8af3457e37487629513967c822c792f8",
+    "sourceSha256": "157b93283fce66aa56425a6e8d9d273a1e2efba0c033af147843004072e4419b"
+  },
+  "frit_skimmer": {
+    "folio": 18,
+    "panel": 4,
+    "sha256": "d0be81cb522c25797870c9aed0261b822586c0d6e3d0f0bac9ff5c4ab2b53a65",
+    "sourceSha256": "157b93283fce66aa56425a6e8d9d273a1e2efba0c033af147843004072e4419b"
   }
 }

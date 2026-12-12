@@ -1,5 +1,5 @@
 {
-  "revision": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
+  "revision": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5345,6 +5345,72 @@
       "studio": {
         "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
         "timestamp": 1797094896
+      }
+    },
+    "cast/inder_clay": {
+      "model": "work/actor-drafts/cast/inder_clay/inder-clay.glb",
+      "bytes": 14798368,
+      "sha256": "015c2780d0ce937a7fb9c4c51534b013b38060e1da294899b55f43e268b9668c",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
+        "timestamp": 1797096465
+      }
+    },
+    "cast/anis_bask": {
+      "model": "work/actor-drafts/cast/anis_bask/anis-bask.glb",
+      "bytes": 10542540,
+      "sha256": "89690c6a6e45644286c2d734ecc10a099d79dad29ccf0b279da6eee91038b4f0",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
+        "timestamp": 1797096465
+      }
+    },
+    "cast/odo_spur": {
+      "model": "work/actor-drafts/cast/odo_spur/odo-spur.glb",
+      "bytes": 9613652,
+      "sha256": "5098ca9e3d8e186fbf7871308b31c70aa4e7e96665cef8efd28d1d87b3120f81",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
+        "timestamp": 1797096465
+      }
+    },
+    "bestiary/kilnwhistle_runner": {
+      "model": "work/actor-drafts/bestiary/kilnwhistle_runner/kilnwhistle-runner.glb",
+      "bytes": 12170372,
+      "sha256": "3b468b66bce4afafe2e2468d56666a79b4b82893ecd99e7b438bfaf82b7b5d6c",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
+        "timestamp": 1797096465
+      }
+    },
+    "bestiary/glaze_needle": {
+      "model": "work/actor-drafts/bestiary/glaze_needle/glaze-needle.glb",
+      "bytes": 6940328,
+      "sha256": "40d0e7189506c0bd93031caa96c8256459caa7c0689afea61042d7a360df4764",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
+        "timestamp": 1797096465
+      }
+    },
+    "bestiary/frit_skimmer": {
+      "model": "work/actor-drafts/bestiary/frit_skimmer/frit-skimmer.glb",
+      "bytes": 7558440,
+      "sha256": "c8cf7afc3ff762d4abf1ff36a787ab347e1e9a88b2aa2f54560081546e55cc30",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "94ac55b9c1ce647e22930e6bc053acdb196d39b7",
+        "timestamp": 1797096465
       }
     }
   }

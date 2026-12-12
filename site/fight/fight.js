@@ -3,6 +3,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { encounter,step,opponents,fighters } from './encounter.mjs';
 
+import { createWhistle } from './whistle.mjs';
 import { ranksPerTier } from './legacy-opponents.mjs';
 import { createWardrobe } from './gear-ui.mjs';
 import { createGrowth } from './growth.mjs';
@@ -41,7 +42,10 @@ const fresh=()=>encounter(chooser.value,{
   enemyGear:gear.bonuses(chooser.value,'enemy'),tier:Number(tier.value)
 });
 let world=fresh(),ready=false,shown='',selectFighter;
+const sound=find('sound');
+const whistle=createWhistle(sound,()=>world);
 function describe(){
+  sound.hidden=world.opponent!=='kilnwhistle_runner';
   const {player:p,enemy:e}=world;
   find('player-name').textContent=p.stats.name;
   find('player-variants').hidden=!p.stats.anatomy;
@@ -78,6 +82,7 @@ function hud(p,e){
   find('stamina').value=p.stamina;
 }
 function refit(){
+  whistle.stop();
   world=fresh();describe();clearInput();pause.hidden=true;shown='';
   progression.setPhase(world.phase);gear.setPhase(world.phase);
   if(ready)dialog('Hold the yard',world.enemy.stats.brief,'Enter the yard');
@@ -103,8 +108,8 @@ find('brief').textContent=world.enemy.stats.brief;
 player.onchange=playerRegion.onchange=playerTier.onchange=chooser.onchange=region.onchange=tier.onchange=configure;
 function clearInput(){keys.clear();held.clear();queued.attack=queued.dodge=false;}
 function dialog(title,brief,action){banner.hidden=false;find('title').textContent=title;find('brief').textContent=brief;start.textContent=action;if(!document.querySelector("dialog[open]")&&!start.disabled)start.focus({preventScroll:true});}
-function play(){if(!ready)return;if(world.phase!=='paused')world=fresh();world.phase='playing';gear.setPhase(world.phase);progression.setPhase(world.phase);clearInput();banner.hidden=true;pause.hidden=false;stage.focus();shown='';}
-function stop(){if(world.phase!=='playing')return;world.phase='paused';clearInput();pause.hidden=true;dialog('A moment’s rest','The fight is paused.','Resume fight');}
+function play(){if(!ready)return;if(world.phase!=='paused')world=fresh();world.phase='playing';whistle.start();gear.setPhase(world.phase);progression.setPhase(world.phase);clearInput();banner.hidden=true;pause.hidden=false;stage.focus();shown='';}
+function stop(){if(world.phase!=='playing')return;world.phase='paused';whistle.stop();clearInput();pause.hidden=true;dialog('A moment’s rest','The fight is paused.','Resume fight');}
 start.onclick=play;reset.onclick=()=>{world=fresh();play();};pause.onclick=stop;
 const inputs={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down'};
 window.addEventListener('keydown',e=>{
@@ -282,6 +287,7 @@ async function boot(){
     if(gear.open&&ready){requestAnimationFrame(frame);return;}
     if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);queued.attack=queued.dodge=false;acc-=1/60;}}
     else acc=0;
+    whistle.update();
     const p=world.player,e=world.enemy,paused=world.phase==='paused';
     const holy=world.opponent==='vesper-cant';
     for(const witness of witnesses)witness.visible=holy;

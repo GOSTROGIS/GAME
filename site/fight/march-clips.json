@@ -186,6 +186,28 @@
       "Yield": 54
     }
   },
+  "c8cf7afc3ff762d4abf1ff36a787ab347e1e9a88b2aa2f54560081546e55cc30": {
+    "key": "bestiary/frit_skimmer",
+    "frames": {
+      "Idle": 96,
+      "Move": 28,
+      "Attack": 76,
+      "Hit": 19,
+      "Victory": 74,
+      "Yield": 56
+    }
+  },
+  "40d0e7189506c0bd93031caa96c8256459caa7c0689afea61042d7a360df4764": {
+    "key": "bestiary/glaze_needle",
+    "frames": {
+      "Idle": 78,
+      "Move": 28,
+      "Attack": 58,
+      "Hit": 17,
+      "Victory": 62,
+      "Yield": 48
+    }
+  },
   "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e": {
     "key": "bestiary/hearth_draft",
     "frames": {
@@ -195,6 +217,17 @@
       "Hit": 16,
       "Victory": 48,
       "Yield": 40
+    }
+  },
+  "3b468b66bce4afafe2e2468d56666a79b4b82893ecd99e7b438bfaf82b7b5d6c": {
+    "key": "bestiary/kilnwhistle_runner",
+    "frames": {
+      "Idle": 96,
+      "Move": 24,
+      "Attack": 88,
+      "Hit": 19,
+      "Victory": 90,
+      "Yield": 64
     }
   },
   "ad7abd2693105a636bfb199a16ab2ef6b737f02aa67fefe72927c991ad212e61": {
@@ -472,6 +505,17 @@
       "Yield": 50
     }
   },
+  "89690c6a6e45644286c2d734ecc10a099d79dad29ccf0b279da6eee91038b4f0": {
+    "key": "cast/anis_bask",
+    "frames": {
+      "Idle": 98,
+      "Move": 36,
+      "Attack": 72,
+      "Hit": 22,
+      "Victory": 84,
+      "Yield": 58
+    }
+  },
   "631ae0664045fd4a4dcd615851dda939987ca2eb78820d9e9f7b0ed767847464": {
     "key": "cast/bess_arn",
     "frames": {
@@ -725,6 +769,17 @@
       "Yield": 46
     }
   },
+  "015c2780d0ce937a7fb9c4c51534b013b38060e1da294899b55f43e268b9668c": {
+    "key": "cast/inder_clay",
+    "frames": {
+      "Idle": 110,
+      "Move": 36,
+      "Attack": 54,
+      "Hit": 19,
+      "Victory": 74,
+      "Yield": 54
+    }
+  },
   "f6e2e9deffad5c027f159a197f713e4c2afc694645460a29b560dae9f94cdb85": {
     "key": "cast/iona_ness",
     "frames": {
@@ -921,6 +976,17 @@
       "Hit": 18,
       "Victory": 78,
       "Yield": 54
+    }
+  },
+  "5098ca9e3d8e186fbf7871308b31c70aa4e7e96665cef8efd28d1d87b3120f81": {
+    "key": "cast/odo_spur",
+    "frames": {
+      "Idle": 98,
+      "Move": 38,
+      "Attack": 62,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 56
     }
   },
   "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24": {

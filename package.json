@@ -10,7 +10,7 @@
   ],
   "scripts": {
     "build:gallery": "node tools/gallery/build.mjs",
-    "test:gallery": "node --test tools/gallery/test-yard-stats.mjs && node tools/gallery/check-gear.mjs && node tools/gallery/test-fight.mjs && node tools/gallery/check.mjs",
+    "test:gallery": "node --test tools/gallery/test-yard-stats.mjs tools/gallery/test-whistle.mjs && node tools/gallery/check-gear.mjs && node tools/gallery/test-fight.mjs && node tools/gallery/check.mjs",
     "preview:gallery": "node tools/gallery/preview.mjs",
     "start": "node serve.mjs",
     "dev:client": "pnpm --filter @hollow-march/shared build && pnpm --filter @hearthmere/content build && pnpm --filter @hollow-march/client dev",

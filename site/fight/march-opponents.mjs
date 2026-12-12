@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  inder_clay: [28, 1.92, 0, 2.27, 'The pot tilts in his left arm. Get clear of the heavy sweep.'],
+  anis_bask: [39, 2.16, 0, 2.24, 'The brush lifts high. Sidestep the cobalt swallow.', .54],
+  odo_spur: [37, 2.53, 0, 2.22, 'He twists the rag. Dodge the spray of amber oil.', .75],
+  kilnwhistle_runner: [38, 3.4, 0, 2.02, 'The porcelain ribs flare in sequence. Cross the lane as the head dips.', .66],
+  glaze_needle: [34, 2.56, -47.61, 1.27, 'Six legs tuck in. Sidestep the sting.', .43],
+  frit_skimmer: [40, 2.32, 0, 1.22, 'It turns broadside. Leave the path of the skidding fins.', .78],
   eska_rill: [35, 2.55, 0, 2.24, 'His green visor drops. Dodge the fan of glaze.', .79],
   cor_rindle: [36, 2.18, 0, 2.25, 'The rake swings low. Retreat before the glass scatters.'],
   tova_lye: [26, 1.71, 0, 2.13, 'She braces the mould against her chest. Step out of its path.', .54],

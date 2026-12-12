@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "inder_clay": (110, 36, 54, 19, 74, 54),
+    "anis_bask": (98, 36, 72, 22, 84, 58),
+    "odo_spur": (98, 38, 62, 18, 70, 56),
+    "kilnwhistle_runner": (96, 24, 88, 19, 90, 64),
+    "glaze_needle": (78, 28, 58, 17, 62, 48),
+    "frit_skimmer": (96, 28, 76, 19, 74, 56),
     "eska_rill": (96, 34, 58, 18, 66, 52),
     "tova_lye": (106, 34, 50, 20, 68, 54),
     "cor_rindle": (104, 38, 68, 19, 78, 54),
@@ -124,6 +130,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "inder_clay",
+    "anis_bask",
+    "odo_spur",
+    "kilnwhistle_runner",
+    "glaze_needle",
+    "frit_skimmer",
     "eska_rill",
     "cor_rindle",
     "tova_lye",
@@ -233,6 +245,9 @@ else:
 
 
 grips = {
+    "anis_bask": [("Hand.1", "Implement"), ("Hand.-1", "Brush")],
+    "odo_spur": [("Hand.-1", "Grip.-1"), ("Hand.1", "Grip.1"), ("Horn", "Cap")],
+    "inder_clay": [("Hand.1", "Implement")],
     "eska_rill": [("Hand.-1", "Bowl")],
     "tova_lye": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
     "cor_rindle": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
@@ -380,6 +395,10 @@ def sample(frame):
                 assert low > 0.001
             else:
                 assert low < 0.001
+        elif actor == "glaze_needle" and (
+            name == "Move" or name == "Attack" and 8 <= frame <= 50
+        ):
+            assert low > 0.001
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -446,6 +465,89 @@ for name, count in timings.items():
         if max(distance(f[bone], first[bone]) for f in frames) > 0.001
     }
     assert "Head" in moving, (name, moving)
+    if actor == "kilnwhistle_runner" and name == "Attack":
+        for side in (-1, 1):
+            for i, cue in enumerate([7, 13, 18, 22]):
+                tag = f"Pipe.{side}.{i}"
+                pipe, reed = [
+                    np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+                    for n in (tag, "Reed." + tag)
+                ]
+                local = (np.linalg.inv(pipe) @ reed)[:, :3, 3]
+                travel = np.linalg.norm(local - local[0], axis=1)
+                assert travel[cue] > 0.005 and travel[cue] > travel.max() - 0.0001
+                assert max(travel[: cue - 1]) < 0.0001
+    if actor == "anis_bask":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+
+            def path(bone):
+                return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+            bird = path("Swallow")
+            brush = path("Brush")
+            tip = brush @ [0, 0.252, 0, 1]
+            print(tip[[22, 28, 31, 35, 39]])
+            assert np.linalg.norm(tip[31, :3] - bird[31, :3, 3]) < 0.0001
+            assert np.linalg.norm(bird[39, :3, 3] - [0, -1.48, 1.158]) < 0.0001
+            assert np.linalg.norm(bird[39, :3, 0]) > 0.99
+            for s in ("-1", "1"):
+                q = np.linalg.inv(bird[32:41]) @ path("Pinion." + s)[32:41]
+                assert np.max(abs(q - q[0])) > 0.8
+            for i in range(9):
+                size = np.linalg.norm(path("Daub." + str(i))[:, :3, 0], axis=1)
+                assert size[0] < 0.001 and size[-1] < 0.001 and max(size) > 0.9
+
+    if actor == "odo_spur" and name == "Attack":
+        horn = np.array([f["Horn"] for f in frames]).reshape(-1, 4, 4)
+        root = np.array([f["Root"] for f in frames]).reshape(-1, 4, 4)
+        assert (
+            np.max(
+                abs(
+                    (horn[:, :3, 3] - root[:, :3, 3])
+                    - (horn[0, :3, 3] - root[0, :3, 3])
+                )
+            )
+            < 1e-4
+        )
+        assert abs(np.array(frames[37]["Oil.0"])[7] + 1.72) < 1e-4
+    if actor == "frit_skimmer" and name == "Attack":
+        flare = np.array([f["Flare.2"] for f in frames]).reshape(-1, 4, 4)
+        assert (
+            np.linalg.norm(flare[20, :3, 0]) > 0.99
+            and np.linalg.norm(flare[40, :3, 0]) < 0.001
+        )
+        assert frames[40]["Root"][7] < -0.94
+    if actor == "glaze_needle" and name == "Attack":
+
+        def motion(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        inverse = np.linalg.inv(motion("Root"))
+        for s in ("1", "-1"):
+            for j in range(3):
+                n = "Leg%d." % j + s + ".Foot"
+                feet = motion(n)
+                assert abs(feet[:8] - feet[0]).max() < 0.0002, n
+                assert abs(feet[51:] - feet[0]).max() < 0.0002, n
+                radii = np.linalg.norm((inverse @ feet)[:, :3, 3], axis=1)
+                print(n, "tuck", radii[[0, 19, 24, 34]].round(4))
+                assert radii[19:35].max() < 0.68 * radii[0], n
+        from math import sin, cos
+
+        theta = -0.831
+        f = np.array([sin(theta), -cos(theta), 0])
+        r = np.array([cos(theta), sin(theta), 0])
+        end = rig.data.bones["Sting"].tail_local
+        rest = rig.data.bones["Sting"].matrix_local
+        tip = (motion("Sting") @ np.linalg.inv(np.array(rest)) @ np.array([*end, 1]))[
+            :, :3
+        ]
+        depth = tip @ f
+        print("Strike", depth[[0, 19, 34, 58]], (tip @ r)[34], tip[34, 2])
+        assert depth.argmax() == 34 and depth[34] > 2.3 and depth[19] < -0.7
+        assert abs((tip @ r)[34]) < 0.001 and tip[34, 2] > 0.77
     if actor == "cor_rindle":
         if name != "Move":
             assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)

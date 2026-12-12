@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "odo_spur": 1.85,
+        "inder_clay": 1.915,
+        "anis_bask": 1.89,
         "eska_rill": 1.87,
         "cor_rindle": 1.946,
         "tova_lye": 1.866,
@@ -388,6 +391,32 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = (
             p
             + Vector((math.sin(a), -math.cos(a), 0.071 if name != "combat" else 0.28))
+            * 3
+        )
+    if path.name == "frit_skimmer":
+        a = {"front": 0.363, "side": 1.57, "rear": 3.394, "combat": -0.903}[name]
+        z = {"front": 0.221, "side": 0.103, "rear": 0.429, "combat": 0.48}[name]
+        p = Vector((0.075, 0.129, 0.443))
+        c.data.ortho_scale = {
+            "front": 2.292,
+            "side": 2.902,
+            "rear": 2.304,
+            "combat": 2.928,
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "kilnwhistle_runner":
+        a = {"front": 0.85, "side": 1.57, "rear": 2.96, "combat": -0.741}[name]
+        z = {"front": 0.145, "side": 0.113, "rear": 0.152, "combat": 0.219}[name]
+        p = Vector((0, -0.031, 1.022))
+        c.data.ortho_scale = 2.87
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "glaze_needle":
+        a = {"front": -0.683, "side": 0.821, "rear": 2.311, "combat": 0.052}[name]
+        c.data.ortho_scale = 3.165
+        p = Vector((0.167, 0.131, 0.685))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
             * 3
         )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()

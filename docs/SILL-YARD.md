@@ -16,6 +16,12 @@ Under **Stats · Growth**, choose **Practice** to set all six ranks immediately.
 
 [Inspect the Cinderward impact frames](yard-cinderward.jpg). Each panel shows the last contact of a single attack. Slag Tapper’s damage includes both early hits.
 
+### Porcelain whistle
+
+Choose [Kilnwhistle Runner as your opponent](https://gostrogis.github.io/GAME/fight/?player=anis_bask&opponent=kilnwhistle_runner). Watch the four pairs of ribs flare in sequence. Cross the lane on the fourth flash before the Runner lowers its head. The optional **Sound off** button enables a rising whistle with each flash. The yard remembers the setting in this browser. The warning stays visible with sound disabled.
+
+[Compare the Runner’s impact with five other Cinderward attacks](yard-kiln.jpg). Each image shows the frame that deals damage at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

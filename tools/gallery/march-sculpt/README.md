@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Inder Clay | factionless | clay.py | Head and Implement |
+| Anis Bask | factionless | bask.py | Head and Swallow |
+| Odo Spur | factionless | spur.py | Head and Rag |
+| Kilnwhistle Runner | enemy | kilnwhistle.py | Head and Pipe.1.0 |
+| Glaze Needle | enemy | needle.py | Head and Sting |
+| Frit Skimmer | enemy | skimmer.py | Head and Scale.2 |
 | Eska Rill | factionless | rill.py | Head and Visor |
 | Cor Rindle | factionless | rindle.py | Head and Implement |
 | Tova Lye | factionless | lye.py | Head and Implement |
@@ -144,6 +150,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Inder Clay](../../../docs/animation/inder-clay.gif) | Follow the palm under the wire-bound pot through the sweep at frame 28. |
+| [Anis Bask](../../../docs/animation/anis-bask.gif) | The cobalt swallow leaves the brush at 31 and spreads its wings as it crosses the target at 39. |
+| [Odo Spur](../../../docs/animation/odo-spur.gif) | The two hands twist in opposite directions. Follow the middle oil drop at 37. |
+| [Kilnwhistle Runner](../../../docs/animation/kilnwhistle-runner.gif) | The rib pipes flare at 7, 13, 18 and 22. Watch the head drop and drive through at 38. |
+| [Glaze Needle](../../../docs/animation/glaze-needle.gif) | Six legs tuck beneath the body. Follow the sting to the center at 34. |
+| [Frit Skimmer](../../../docs/animation/frit-skimmer.gif) | The glass fins light in sequence. The body swings broadside at 40 and the tail curls through the recovery. |
 | [Eska Rill](../../../docs/animation/eska-rill.gif) | The fingertip stays on the latch through frames 7–15 and 44–51. Watch the central glaze drop at 35. |
 | [Cor Rindle](../../../docs/animation/cor-rindle.gif) | Both hands carry the rake low through the glass at 36. The shards skip forward and bounce. |
 | [Tova Lye](../../../docs/animation/tova-lye.gif) | Watch both hands stay on the mould through the lunge at 26. |
@@ -274,11 +286,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

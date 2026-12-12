@@ -1116,5 +1116,83 @@
       "combat": "f36d26494a0a027f9910bf90d23fa3940cfb7398f9386fcfb182cd289691a9cf"
     },
     "sheetSha256": "a1b65cce1b2d5d168b45387cceb2b4bc540f4442daefbc84d781cf0d39e1807e"
+  },
+  "cast/inder_clay": {
+    "sha256": "015c2780d0ce937a7fb9c4c51534b013b38060e1da294899b55f43e268b9668c",
+    "portraitSha256": "f9e53cf882ad72d8b1ef6721b25410c7098b3b878d5c9e32fe61a553a662ca4e",
+    "silhouette": "A salt-and-pepper beard frames the face above the leather cape. The palm carries the wire-bound pot through the sweep at 28.",
+    "rear": "Long uneven leather folds radiate from the shoulders. Wire loops wrap around the pot down to the fingers underneath.",
+    "views": {
+      "study": "8b8bdfe5a37f4d769a776f936e131d2517e124cae4b5f13a8378da0c1c78ae0b",
+      "side": "d355bbd9023a3611fcd40437b547b8207beaaa3ab1977506e602f1a965175a79",
+      "rear": "047c59b0804a74171f8feb13f3e64fd8c2c0c3096a20d266d3e627f4cb1e10b0",
+      "combat": "6e9acf57a3889f32f3cd918c307cb71a5c02d13a5082d27006d7bdd7a7c40212"
+    },
+    "sheetSha256": "7f4830345a4a89f1b3e29307a2255bc77466bfb4a528dfa2db043623d02fc28a"
+  },
+  "cast/anis_bask": {
+    "sha256": "89690c6a6e45644286c2d734ecc10a099d79dad29ccf0b279da6eee91038b4f0",
+    "portraitSha256": "c67ca384923b667c3e429a5f9f7c45bc01cc8f8dc04c2f1507cb4e99b56d76a7",
+    "silhouette": "A small brush and ochre glove frame the cobalt motif. The blue bird opens its wings and flies forward at 39.",
+    "rear": "A cross-body strap carries the tile panel. The individual locks are most legible in profile.",
+    "views": {
+      "study": "a88a5e660383410d8b91fb113e4f6b8e8eba3e7308c755c94062d6e23571a174",
+      "side": "69c51fc6b8894dd76d5677fb14cbd53f4e9b9380cb18eb1c7a6b197ee71a7bbe",
+      "rear": "9b08cc58e36e0a76e93ff268d232221a5fea33879ccb725212c4dbf824d0a2df",
+      "combat": "c55aa5f7511cb1612bc10c36c6d3602a93b490331ef69864a0a41a5f9b548721"
+    },
+    "sheetSha256": "333b86749e0c8d87424e3c18a536c842782b62452592cc5947a9250bf705b411"
+  },
+  "cast/odo_spur": {
+    "sha256": "5098ca9e3d8e186fbf7871308b31c70aa4e7e96665cef8efd28d1d87b3120f81",
+    "portraitSha256": "5455b99e446307314f3bc75fd969cb6696d2d1a0b2d28a0b1965e1c290226c9f",
+    "silhouette": "The low cap and curls shade the face. Both hands stay on the cloth as the arms twist in opposition and the central oil drop reaches the target at 37.",
+    "rear": "The strap follows the shoulder and the horn hangs from its fixed pivot. Side fabric looks softer below the arm.",
+    "views": {
+      "study": "2bc8ed2e05acfdbe33c5d81f89881b6fadaffa1e2c4938d1a91f7d941229e350",
+      "side": "e0cac905cac8cdf44a391c02ab371b89ade2a26a1c32ee7e636d73e6926f9eb2",
+      "rear": "3c0399b5aa510db96ae4c3f7d20eaa8f098c8ce980fb331912d776d9a3c5542b",
+      "combat": "12c3087b3fadc6c541a0189ac4695dd40aebb278396030fb0fb2ecafdc468853"
+    },
+    "sheetSha256": "0cf96515c419e0f3b75f9ec0029e64f4e526cf786ca65ec62af01d1dc289fd2b"
+  },
+  "bestiary/kilnwhistle_runner": {
+    "sha256": "3b468b66bce4afafe2e2468d56666a79b4b82893ecd99e7b438bfaf82b7b5d6c",
+    "portraitSha256": "4f56a4fb815d44351b5f060ff6bec3c2a66f6e76e7d252b174472c932cef17aa",
+    "silhouette": "A long muzzle and porcelain flues define the narrow torso. The pipes light in sequence before the forward drive at 38.",
+    "rear": "The hocks and tail taper under the haunches. Shoulder fur overlaps the leading pipe at oblique angles.",
+    "views": {
+      "study": "af9ad1ebdcb379fe4e1a5263a32031df40a0b7ebea1b4d7c84086af949ac05c3",
+      "side": "60f33a74d929a21d15fb0f60d379b44c8a4c9563b764631319d469882a6fbcc2",
+      "rear": "d99950d2bb58ddbe80db9e40f77136199911c13f6ab8ac399529e0a3a5ceea86",
+      "combat": "7b1183910255d2a2ec190f187369165e741a3567e2e38468a6dcfa519e08f155"
+    },
+    "sheetSha256": "22959c33d29166ecf19c3307d3f6572f410413e17eba077c53f2d660db8e2282"
+  },
+  "bestiary/glaze_needle": {
+    "sha256": "40d0e7189506c0bd93031caa96c8256459caa7c0689afea61042d7a360df4764",
+    "portraitSha256": "0f72c781fdb1ef8dbf29408eaf94783f8af3457e37487629513967c822c792f8",
+    "silhouette": "The turquoise abdominal plates taper into the long dark sting. The insect draws all six feet close before the centered burst at frame 34.",
+    "rear": "Four distinct wing membranes and their vein networks stand clear from behind. The two near wings overlap the opposite pair in profile.",
+    "views": {
+      "study": "db3c1fb6b5c1d836ed11fb9234740b82190b6bb6ba748799f523a61f49e1588e",
+      "side": "3de5357bb1a8ea5ff7555dc037afa9fcd18498f3fc2a2041977986d9356940bf",
+      "rear": "faeea3fe25730d0c845087a6d9c8c05f0f86d20355805f6bda00dfc4db994482",
+      "combat": "a242dfd607205e03e6686244a80f997aa6fdfdb2ecf05d4ca884f2ea409c6ea0"
+    },
+    "sheetSha256": "5d0c7c07a02581f62fbd6697a3cfbea3ae5e7f1ec5b537baafef329d4d167741"
+  },
+  "bestiary/frit_skimmer": {
+    "sha256": "c8cf7afc3ff762d4abf1ff36a787ab347e1e9a88b2aa2f54560081546e55cc30",
+    "portraitSha256": "d0be81cb522c25797870c9aed0261b822586c0d6e3d0f0bac9ff5c4ab2b53a65",
+    "silhouette": "Granular toes spread across the floor. The sea-glass fins flash in sequence as the body pivots to a side-on skid at frame 40.",
+    "rear": "Tail plates follow a long reverse curve. The jagged dorsal blades bunch visually in the near-axial view and separate in profile.",
+    "views": {
+      "study": "3c57bd14834018294fec6c3ef748a3e9df93003f34cee88f8a199a50a5fdf18e",
+      "side": "0905845b05c8bfc1737eb95b0db9686d60fdf4fc62699af30a1abffd89c70fe5",
+      "rear": "316430859f4e0256e5fc09949cabd7a70c0aa704ccde57cf3a609a98253dbfc2",
+      "combat": "a0d7d0403fbd4a9e344194f3e607acf9ead13e4912c5eb5ff12c5a72e4f89871"
+    },
+    "sheetSha256": "fd653605a93a48f791355e9f364772ff886432c4853fe66bbd5a760c5e4735f4"
   }
 }
