@@ -43297,6 +43297,42 @@
     "work/actor-drafts/bestiary/mother_of_reeds/courtyard/submission.json": {
       "bytes": 955,
       "sha256": "8ac11bf7d8e09b27159edb4df4732873de7b8375c95edbe7e124d59cf786a300"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/model.glb": {
+      "bytes": 24596700,
+      "sha256": "f99d693e7a8746f2ced9f725c034aa1e11cd96ed7be030902ee55fc1a003f6af"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/review.json": {
+      "bytes": 455,
+      "sha256": "66b5df02d421848a4aea9a9b92b68e326354e013166ce8a02dee81509cebad08"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "1b082c6e79019b0a1f59f9d8681dfd729e463faf0e20a457f57a1f950b93ff7a"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "b7a2375613214d110c48b43080d7d309e24004fd9a6e1e871de9861aec0f8b27"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/front.webp": {
+      "bytes": 95360,
+      "sha256": "6573aff143a9a54f68f55b31924668a2d9438e664dac4cbe2f1fead44490ca3c"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/side.webp": {
+      "bytes": 66184,
+      "sha256": "1d45343ee7b28b32011503d1eb7e1c953fe4b840139a1745b13319f4fd7ffa85"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/rear.webp": {
+      "bytes": 93362,
+      "sha256": "e6633dbe01d784b4412e9c2d9979e061036705a0e28a5a9d28b50e56046f1c1a"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/combat.webp": {
+      "bytes": 80724,
+      "sha256": "f1edeedc79c484643a1e2fc3ad9ec2bd4ebb8c3dc75819dded5db8deacd3e29b"
+    },
+    "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/submission.json": {
+      "bytes": 925,
+      "sha256": "d816505ccb8799ba8362a52ca6141eb3196c46536f332ea10b97111b67e0f8bc"
     }
   }
 }

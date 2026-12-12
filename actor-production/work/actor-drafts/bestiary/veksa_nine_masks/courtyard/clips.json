@@ -1,0 +1,50 @@
+{
+  "sha256": "f99d693e7a8746f2ced9f725c034aa1e11cd96ed7be030902ee55fc1a003f6af",
+  "joint": "Jaw4",
+  "stats": {
+    "Attack": [
+      13785,
+      15804,
+      14832,
+      14043
+    ],
+    "Hit": [
+      14003,
+      14160,
+      15980,
+      14318
+    ],
+    "Idle": [
+      13997,
+      14005,
+      12826,
+      14235
+    ],
+    "Move": [
+      14817,
+      13955,
+      13949,
+      14073
+    ],
+    "Victory": [
+      14198,
+      13880,
+      14945,
+      13050
+    ],
+    "Yield": [
+      16110,
+      15452,
+      15903,
+      16140
+    ]
+  },
+  "bones": 61,
+  "meshes": 18,
+  "sampledVertices": 81329,
+  "movedVertices": 1175,
+  "peakTravelInModelDiagonals": 0.023632523203487018,
+  "changedPixels": 92,
+  "modelPixels": 13665,
+  "animationClips": 6
+}
