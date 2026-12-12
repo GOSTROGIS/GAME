@@ -1,0 +1,14 @@
+{
+  "actor": "dilan_mire",
+  "group": "people",
+  "modelSha256": "1acd4a3ea1df1cabf7e8b51e70f27d38690ff9da0a81b9da33a3c48cc8b59665",
+  "portraitSha256": "8949fee8a0e4db4e0c36727779b9e8b10aab046b85622e025ca85b439c21b286",
+  "views": {
+    "front": "9fbfbc78268a304114677c330cd568da0f25506b4664e90591f754b52c802c6c",
+    "side": "6381dd47f446cf538b6be808ae8f86dff23a0a289b9c18969bc3beb3b87f1e8c",
+    "rear": "0015527ea7a977dc639d70e994f6f27cfe6f08344a5f01edc462db9e74f1484e",
+    "combat": "b32acf66596642e4b1a8da9eee3a3b10ad03c9127173cb259037aa20722cde93"
+  },
+  "reviewSha256": "bab9e86e98faf97a5a3caf7960fafe78dbbc68dfef35aee3d3a77afe55ab8c5e",
+  "webglSha256": "812e3a934d72857903fd98bd6c04559f92b5a61368fd5446d682df3d6e118254"
+}
