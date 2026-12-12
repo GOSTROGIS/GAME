@@ -1,0 +1,14 @@
+{
+  "actor": "wreath_sifter",
+  "group": "enemies",
+  "modelSha256": "8ceb90ba39c44f41375da79dc7c9eb7331e131acf32d73c2b7b235d57e227704",
+  "portraitSha256": "733cbcfdf394b32e8d93d66b563325f3d0d802bb09f823901dd5083701588134",
+  "views": {
+    "front": "82a9323db4fe245a28606516f2b20ccc28514f082adae07d816cf2c86b7a9435",
+    "side": "28f8024296c11fc377b975bf826097dc424507cf6021b435fdf7c6522342b977",
+    "rear": "4826a456ba55d7d728bd8dfee7e61499595b81d98438a8fde2b754ad54f21cd0",
+    "combat": "f89a829a51a2924547e7400e162f89486e8bea01e249b37ff813dbb950ad2455"
+  },
+  "reviewSha256": "a75ad3b8a39ccdcacfc6591b97e47c54768c1c33051cf34865c4decdbe003ebe",
+  "webglSha256": "8b4f5b569515c817e0e362b6b9db6c4ccecdf779074392fb0c1154cdcffbd91e"
+}
