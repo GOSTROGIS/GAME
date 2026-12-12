@@ -1,0 +1,14 @@
+{
+  "actor": "etta_gorse",
+  "group": "people",
+  "modelSha256": "94bfa741873dcc4fc2fb82a4aeff7ba14661415d41128e7eb46fe02cbae2a37f",
+  "portraitSha256": "72dae4ab4d3448445f8830e6b909fa61a244f6f543543ff7fb2ca1f9974ef8a4",
+  "views": {
+    "front": "ec749af0a036a232d552d38224e5a33416f108ee56b5aa05a174a494dc23d872",
+    "side": "942f0e902ee13ce47751b968744ebb59991da27d267ba9a18353c9f5cb424029",
+    "rear": "9af6ecb9d916e01fefbb4d0c2bf4b512b85b46b002384c2d08b6bb606af139fc",
+    "combat": "4a310a6079b1b4a40b8a755de7c584d07ef06212ae23199e1399734f333d534d"
+  },
+  "reviewSha256": "4e056066a08b1ecb00071cbfec4b8c56a5ef084522c3c42d7956be07797cc3e3",
+  "webglSha256": "0b7126ec362a4feb2283bece362e255279cc99d4117ec892f854fa3414c7f6b9"
+}

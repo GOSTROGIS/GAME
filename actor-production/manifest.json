@@ -37033,6 +37033,42 @@
     "work/actor-drafts/cast/orsa_glint/individual-design-views/combat.webp": {
       "bytes": 84284,
       "sha256": "d0ce7a6d0428ea3c58f29336e119766bcc71bf5cbd2b0dc4776ecfa5e0af6f08"
+    },
+    "work/actor-drafts/cast/etta_gorse/etta-gorse.glb": {
+      "bytes": 7963880,
+      "sha256": "94bfa741873dcc4fc2fb82a4aeff7ba14661415d41128e7eb46fe02cbae2a37f"
+    },
+    "work/actor-drafts/cast/etta_gorse/individual-design-views/concept.webp": {
+      "bytes": 140066,
+      "sha256": "72dae4ab4d3448445f8830e6b909fa61a244f6f543543ff7fb2ca1f9974ef8a4"
+    },
+    "work/actor-drafts/cast/etta_gorse/visual-release.json": {
+      "bytes": 494,
+      "sha256": "7cc0e9b48a1b18e8a09310fe7dba3af571a223e65ef14112f2285edfaad4e60f"
+    },
+    "work/actor-drafts/cast/etta_gorse/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "b46773d4da2ebe94a064ac49b129b42e48a062a9aca55a9bc587b23abadd5046"
+    },
+    "work/actor-drafts/cast/etta_gorse/submission.json": {
+      "bytes": 733,
+      "sha256": "f8cc2b343d2b5a16b8531f55b236dd9288972ffc19dd248c80f5c52c555c4d42"
+    },
+    "work/actor-drafts/cast/etta_gorse/individual-design-views/front.webp": {
+      "bytes": 78088,
+      "sha256": "ec749af0a036a232d552d38224e5a33416f108ee56b5aa05a174a494dc23d872"
+    },
+    "work/actor-drafts/cast/etta_gorse/individual-design-views/side.webp": {
+      "bytes": 59166,
+      "sha256": "942f0e902ee13ce47751b968744ebb59991da27d267ba9a18353c9f5cb424029"
+    },
+    "work/actor-drafts/cast/etta_gorse/individual-design-views/rear.webp": {
+      "bytes": 73918,
+      "sha256": "9af6ecb9d916e01fefbb4d0c2bf4b512b85b46b002384c2d08b6bb606af139fc"
+    },
+    "work/actor-drafts/cast/etta_gorse/individual-design-views/combat.webp": {
+      "bytes": 68446,
+      "sha256": "4a310a6079b1b4a40b8a755de7c584d07ef06212ae23199e1399734f333d534d"
     }
   }
 }
