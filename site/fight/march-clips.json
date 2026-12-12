@@ -10,6 +10,17 @@
       "Yield": 56
     }
   },
+  "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e": {
+    "key": "bestiary/barrow_breaker",
+    "frames": {
+      "Idle": 88,
+      "Move": 30,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 65,
+      "Yield": 50
+    }
+  },
   "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372": {
     "key": "bestiary/bread_mite_swarm",
     "frames": {
@@ -76,6 +87,17 @@
       "Yield": 40
     }
   },
+  "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3": {
+    "key": "bestiary/mound_knocker",
+    "frames": {
+      "Idle": 84,
+      "Move": 24,
+      "Attack": 72,
+      "Hit": 16,
+      "Victory": 64,
+      "Yield": 46
+    }
+  },
   "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9": {
     "key": "bestiary/orderless_pikeman",
     "frames": {
@@ -107,6 +129,17 @@
       "Hit": 13,
       "Victory": 36,
       "Yield": 30
+    }
+  },
+  "cb3144e7cd724f28ab18a1420eaf376c73e365e8d09bbdd9dd6cc113380f8d0e": {
+    "key": "bestiary/rutted_ripper",
+    "frames": {
+      "Idle": 84,
+      "Move": 26,
+      "Attack": 58,
+      "Hit": 16,
+      "Victory": 58,
+      "Yield": 46
     }
   },
   "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983": {
@@ -283,6 +316,17 @@
       "Hit": 20,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d": {
+    "key": "cast/eris_holt",
+    "frames": {
+      "Idle": 96,
+      "Move": 34,
+      "Attack": 56,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 50
     }
   },
   "556802f7d1c3f04e37b1a7883d1dd8e091fdc1e970e1359f86d0d8e9bab0a112": {
@@ -483,6 +527,17 @@
       "Yield": 46
     }
   },
+  "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4": {
+    "key": "cast/perrin_lark",
+    "frames": {
+      "Idle": 90,
+      "Move": 30,
+      "Attack": 50,
+      "Hit": 18,
+      "Victory": 64,
+      "Yield": 48
+    }
+  },
   "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8": {
     "key": "cast/sera_tillow",
     "frames": {
@@ -492,6 +547,17 @@
       "Hit": 18,
       "Victory": 66,
       "Yield": 52
+    }
+  },
+  "954158232e233a5886a1cac8ee448896dc769ddf68edef0f27eb9b0d4b971849": {
+    "key": "cast/siv_harrow",
+    "frames": {
+      "Idle": 88,
+      "Move": 30,
+      "Attack": 42,
+      "Hit": 17,
+      "Victory": 65,
+      "Yield": 51
     }
   },
   "b80b093d87621893daf794173d1860940eb97f745186320c73c39d3b7c9d79b2": {

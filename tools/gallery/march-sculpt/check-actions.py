@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "eris_holt": (96, 34, 56, 18, 72, 50),
+    "perrin_lark": (90, 30, 50, 18, 64, 48),
+    "siv_harrow": (88, 30, 42, 17, 65, 51),
+    "mound_knocker": (84, 24, 72, 16, 64, 46),
+    "barrow_breaker": (88, 30, 60, 18, 65, 50),
+    "rutted_ripper": (84, 26, 58, 16, 58, 46),
     "cathedral_stag": (108, 32, 56, 19, 70, 56),
     "deacon_halix_bell_of_noon": (96, 34, 64, 20, 72, 56),
     "canoness_vael_kindly_knife": (116, 40, 72, 20, 82, 58),
@@ -73,6 +79,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "eris_holt",
+    "perrin_lark",
+    "siv_harrow",
+    "mound_knocker",
+    "barrow_breaker",
+    "rutted_ripper",
     "cathedral_stag",
     "canoness_vael_kindly_knife",
     "orderless_pikeman",
@@ -131,6 +143,9 @@ else:
 
 
 grips = {
+    "eris_holt": [("Hand.1", "Implement")],
+    "perrin_lark": [("Hand.-1", "Mallet"), ("Hand.1", "Implement")],
+    "siv_harrow": [("Hand.-1", "Implement")],
     "davo_keel": [("Salt hand-1.distal", "Tide crook")],
     "sera_tillow": [("Shepherd sleeve1.Foot", "Crook")],
     "jeth_bow": [("Kettle hand-1.distal", "Ladle")],
@@ -190,6 +205,11 @@ def sample(frame):
         assert low >= -0.001, (name, frame, low)
         if actor == "cinder_snout" and name == "Attack" and 32 <= frame <= 35:
             assert 0.001 < low < 0.04, (name, frame, low)
+        elif actor == "mound_knocker" and (
+            (name == "Move" and 8 <= frame <= 16)
+            or (name == "Attack" and 27 <= frame <= 42)
+        ):
+            assert low > 0.001, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -534,3 +554,35 @@ for name, count in timings.items():
     if actor == "deacon_halix_bell_of_noon" and name == "Attack":
         pulse = frames[36]["Noon.0"]
         assert pulse[7] < -1.70 and 1.34 < pulse[11] < 1.40
+
+    if actor == "eris_holt":
+        if name == "Attack":
+            grip = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            rest = (
+                np.linalg.inv(grip[0])
+                @ np.array([[0.424, -0.281, 0.001, 1], [0.565, -0.281, 0.055, 1]]).T
+            )
+            toes = grip @ rest
+            print("contact", toes[31:34, :, :].round(4))
+            assert toes[22, 2, 0] > 0.321 and toes[30, 2, 0] > 0.013
+            assert abs(toes[31, 2, 0] - 0.001) < 1e-4 and toes[31, 2, 1] > 0.005
+            assert abs(toes[33, 2, 1] - 0.001) < 0.0005
+            assert np.max(np.abs(toes[31:34, :3, 0] - toes[31, :3, 0])) < 1e-4
+            assert toes[31, 1, 0] < -1.22
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 1e-4 for f in frames)
+
+    if actor == "perrin_lark" and name == "Attack":
+        from mathutils import Matrix, Vector
+
+        def mark(b, p):
+            local = rig.data.bones[b].matrix_local.inverted() @ Vector(p)
+            return Matrix(np.array(frames[30][b]).reshape(4, 4)) @ local
+
+        hammer = mark("Mallet", (-0.387, -0.148, 0.629))
+        slate = mark(
+            "Implement",
+            Vector((0.281, -0.294, 1.294))
+            + Matrix.Rotation(0.427, 3, "X") @ Vector((-0.097, 0.028, 0.031)),
+        )
+        assert (hammer - slate).length < 0.0001

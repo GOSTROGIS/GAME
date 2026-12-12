@@ -10,7 +10,7 @@ import math
 from mathutils import Vector
 
 s = bpy.context.scene
-if path.name in {"hearth_draft", "pump_leech", "tinder_prowler"}:
+if path.name in {"hearth_draft", "pump_leech", "tinder_prowler", "barrow_breaker"}:
     # Start before any sparks or droplets leave the body.
     s.frame_set(0)
 s.render.engine = "CYCLES"
@@ -46,6 +46,12 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "eris_holt": 1.78,
+        "perrin_lark": 1.86,
+        "siv_harrow": 1.83,
+        "mound_knocker": 1.00,
+        "barrow_breaker": 1.63,
+        "rutted_ripper": 1.26,
         "cathedral_stag": 1.86,
         "deacon_halix_bell_of_noon": 2.57,
         "canoness_vael_kindly_knife": 2.58,
@@ -168,6 +174,20 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.24 if name == "combat" else 0.081))
             * 3
         )
+    if path.name == "barrow_breaker":
+        a = {"combat": -0.82, "side": 1.04}.get(name, a)
+        p = Vector((0, 0, 0.395))
+        c.data.ortho_scale = 1.63 if name == "side" else 1.57
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.416 if name == "combat" else 0.134))
+            * 3
+        )
+    if path.name == "rutted_ripper":
+        a = {"front": 0.97, "rear": math.pi + 0.83, "side": 1.57, "combat": -0.66}[name]
+        p = Vector((0, 0, 0.626))
+        c.data.ortho_scale = 2.12
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.16)) * 3
     if path.name == "aisle_floater":
         p = Vector((0.35, 0, 0.85))
         c.location = (

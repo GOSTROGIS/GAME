@@ -9,6 +9,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // height in the yard, warning, and optional half-width of a locked lane.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  eris_holt: [31, 1.82, 0, 2.18, 'The survey staff rises. Step away from the boundary.'],
+  perrin_lark: [36, 2.16, 0, 2.27, 'The mallet lifts. Sidestep the stone chips.', .64],
+  siv_harrow: [23, 2.26, 0, 2.17, 'The free hand leaves the belt. Sidestep the rising spade.', .51],
+  mound_knocker: [39, 1.29, 0, 1.18, 'A hollow stamp. Stay clear of both heels.'],
+  barrow_breaker: [37, 2.7, -33.23, 1.63, 'The claws dig in. Step off the gravel crest.', .83],
+  rutted_ripper: [34, 1.82, 0, 1.33, 'The wolf sinks into a rut. Cross its path.', .49],
   hesta_moor: [26, 1.88, 0, 2.19, 'The sisters lean apart. Sidestep the long arm.', .55],
   davo_keel: [34, 2.39, 0, 2.31, 'The shutters open. Sidestep the salt spray.', .65],
   fara_winn: [31, 1.89, 0, 2.4, 'The mantle opens. Evade the twin lashes.'],

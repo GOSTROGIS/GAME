@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Eris Holt | factionless | holt.py | Head and Implement |
+| Perrin Lark | factionless | lark.py | Head and Mallet |
+| Siv Harrow | factionless | harrow.py | Head and Implement |
+| Mound Knocker | enemy | knocker.py | Head and Ear.1 |
+| Barrow Breaker | enemy | breaker.py | Head and Fore.1.Foot |
+| Rutted Ripper | enemy | ripper.py | Head and Jaw |
 | Alma Tern | factionless | hearthmere.py | Head and Bread peel |
 | Hesta Moor | afterward | moor.py | Head and Speaking sister |
 | Irin Baleen | afterward | baleen.py | Head and Pail.-1 |
@@ -93,6 +99,19 @@ Use the individually sculpted model at `afterward-studio/<id>/model.glb` for the
 | [Carris Vane](../../../docs/animation/carris-vane.gif) | The elbow membranes pull taut at 24. Follow the pennants and weighted storm glass through recovery. The partly hidden cheek uses the visible one as a reference. |
 | [Owey Rasp](../../../docs/animation/owey-rasp.gif) | The four throats open in succession from 9 to 18, then the bellow lands at 32. The marshal lantern should stay in the left grip. |
 
+## Graven March
+
+Keep the restored Alma Tern blend in the factionless folder for the portrait topology. Keep the paired rear studies alongside the concepts for the new pigment passes.
+
+| Attack study | Contact and recovery |
+| --- | --- |
+| [Eris Holt](../../../docs/animation/eris-holt.gif) | At 31 the longer survey point plants. It stays fixed as the short point touches at 33. |
+| [Perrin Lark](../../../docs/animation/perrin-lark.gif) | The mallet meets the stone at 30. Check the trajectory of the chips six frames later. |
+| [Siv Harrow](../../../docs/animation/siv-harrow.gif) | The free hand leaves the belt as the narrow blade rises through the center at 23. |
+| [Mound Knocker](../../../docs/animation/mound-knocker.gif) | The forefeet stamp at 13. Compare the split kicks at 33 and 39. Only the second costs HP. |
+| [Barrow Breaker](../../../docs/animation/barrow-breaker.gif) | The long claws scoop at 32. Track the seventeen gravel clods through frame 37. |
+| [Rutted Ripper](../../../docs/animation/rutted-ripper.gif) | Follow the open jaw into the rush and check the closing bite at 34 against the center line. |
+
 ## Harl Tench
 
 Open the separate `afterward-studio/harl_tench/model.glb` with the studio editor. Keep the neighboring face-points.json with its 468 landmarks and the original front and back paintings in the restored tree. [Watch the lunge](../../../docs/animation/harl-tench.gif). Follow the two throat joints as the fins open and fold at different speeds. Check the neck against the collar at frame 34. The cloak has weighted panels and a retained net. The net follows the shoulders and can pass into the outer folds.
@@ -177,11 +196,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

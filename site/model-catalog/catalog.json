@@ -1,5 +1,5 @@
 {
-  "revision": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
+  "revision": "7dd5c078a384f4b8e0db335a335b860e5468f602",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4850,6 +4850,72 @@
       "studio": {
         "commit": "371725ed97bbb97ae71f9106818eb4f5c2cf87fe",
         "timestamp": 1797077084
+      }
+    },
+    "bestiary/mound_knocker": {
+      "model": "work/actor-drafts/bestiary/mound_knocker/mound-knocker.glb",
+      "bytes": 9802188,
+      "sha256": "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "fb30c5cd13f686b04cf4f1d604c2f3988130751a",
+        "timestamp": 1797088904
+      }
+    },
+    "cast/perrin_lark": {
+      "model": "work/actor-drafts/cast/perrin_lark/perrin-lark.glb",
+      "bytes": 8822400,
+      "sha256": "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b6706a7cb50fa513ef03fd09ce5dc16d164695ed",
+        "timestamp": 1797088925
+      }
+    },
+    "bestiary/rutted_ripper": {
+      "model": "work/actor-drafts/bestiary/rutted_ripper/rutted-ripper.glb",
+      "bytes": 7648760,
+      "sha256": "cb3144e7cd724f28ab18a1420eaf376c73e365e8d09bbdd9dd6cc113380f8d0e",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "0bddee57faaa2d2b6794d1ee5742e15d2e6b7cec",
+        "timestamp": 1797088947
+      }
+    },
+    "cast/eris_holt": {
+      "model": "work/actor-drafts/cast/eris_holt/eris-holt.glb",
+      "bytes": 11098040,
+      "sha256": "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "f23b468c2745c902f7b25ad0c95a7fdb69b02530",
+        "timestamp": 1797088975
+      }
+    },
+    "cast/siv_harrow": {
+      "model": "work/actor-drafts/cast/siv_harrow/siv-harrow.glb",
+      "bytes": 11036636,
+      "sha256": "954158232e233a5886a1cac8ee448896dc769ddf68edef0f27eb9b0d4b971849",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "4ee8f444feed5c8fd819a04ced4569459d5acc9a",
+        "timestamp": 1797088999
+      }
+    },
+    "bestiary/barrow_breaker": {
+      "model": "work/actor-drafts/bestiary/barrow_breaker/barrow-breaker.glb",
+      "bytes": 13648540,
+      "sha256": "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "7dd5c078a384f4b8e0db335a335b860e5468f602",
+        "timestamp": 1797089075
       }
     }
   }

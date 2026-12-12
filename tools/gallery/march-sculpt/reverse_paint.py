@@ -64,7 +64,12 @@ def repaint(body, actor):
 
     # Sweep across the interior of the fur and cloth. Bend the grain down
     # the flanks so it continues around the volume without projecting scenery.
-    if actor == "cinder_snout":
+    if actor == "rutted_ripper":
+        amount = ramp((y + 0.082) / 0.185)
+        u = 0.47 + 0.18 * np.sin(4.8 * x + 2 * y)
+        v = 0.435 - 0.202 * (z - 0.46) + 0.031 * np.sin(8 * x - 3 * y)
+        color = sample(u, v) * 0.87
+    elif actor == "cinder_snout":
         flank = 0.733 * x + 0.68 * y
         depth = 0.733 * y - 0.68 * x
         amount = ramp((y + 0.17) / 0.28) * ramp((depth + 0.21) / 0.32)

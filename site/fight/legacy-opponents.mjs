@@ -12,7 +12,7 @@ export const legacyProfiles={
   mother_nacre_open_rib:{
     group:'bosses',name:'Mother Nacre',
     training:{vigor:4,endurance:1,strength:3,resolve:2},
-    move:[38,1.65,0,3.4,'The lower hands open. Leave their grasp.',.87],
+    move:[38,1.65,0,3.28,'The lower hands open. Leave their grasp.',.87],
     recovery:1.05
   },
   canoness_vael_kindly_knife:{

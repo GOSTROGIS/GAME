@@ -531,5 +531,83 @@
       "combat": "6de9b17a34172604ca84c3bf7c6848468d366570e17dc4c443402c594a573299"
     },
     "sheetSha256": "4631fc66eadfaa4301970e028ffd539f6df003fb2f2dcd7c61cf26e731b972f7"
+  },
+  "bestiary/mound_knocker": {
+    "sha256": "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3",
+    "portraitSha256": "8ffb33f95493c2b890f19db0f64f8a849188090cb947fe2aee6a957b0a2061a5",
+    "silhouette": "Split ears, amber eyes and whiskers stand off the muzzle. From the side the front blocks land together before two staggered hind kicks.",
+    "rear": "The fur flows over both haunches and around the tail. Broad hind toes fold clear at takeoff.",
+    "views": {
+      "study": "2a194672825dc802c1f01cbe14b7b1c46eb0f2e1bdb77b5b20e3e9a6411453c8",
+      "side": "3a5aca595dc9875357b9f0c522d55c31bd765b54c4073e06e739ac829fca4e35",
+      "rear": "f4c179fa09266d0fb7cd00e912ccb913058475dd8357d301d8c765911cf3fe7d",
+      "combat": "6cf9749bf7566c40477d7487aa380958c9de9ef26c49311f72ecef3032b03cd3"
+    },
+    "sheetSha256": "63bc300ab559f608baa871a87c1766166703f94234b3dd0830ff22ebd63c27ad"
+  },
+  "cast/perrin_lark": {
+    "sha256": "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4",
+    "portraitSha256": "da6374cddefe7c23b64adce44b7bc37d17f09bfc508d01fcc0f5bca1bb63f6cb",
+    "silhouette": "A weathered, lined face, heavy brows and lifted tablet. Mallet and tablet visibly meet at frame 30 and the chipped stone travels forward.",
+    "rear": "Lacing climbs the leather vest above a blue cord. The apron panels turn under the belt. Long folds soften towards the hem.",
+    "views": {
+      "study": "7686379534de0e3057f6da8e80b18dbb90a449e08368df05fc34818051c086cc",
+      "side": "046f4ae7088a577cf59b46e5a48a1e5b8d03348749f9b63e23c7b78a6a509c97",
+      "rear": "a60eced570811fd4736b62c7221a188beb0a1b7b3e9d0da31ba0c9261d2c4a74",
+      "combat": "cba677030b5b747e83466c8c68f0620188cbd9c16a13f393885b291a2a4ef3a3"
+    },
+    "sheetSha256": "a577c81988092fb474877fd54024aa3748868389ddc453d842718701ac268ee0"
+  },
+  "bestiary/rutted_ripper": {
+    "sha256": "cb3144e7cd724f28ab18a1420eaf376c73e365e8d09bbdd9dd6cc113380f8d0e",
+    "portraitSha256": "7bc489e3f3ed503149d85cbede2c615da11f153be1671678cb548d4aa29d0c79",
+    "silhouette": "Rebuilt the wedge of the muzzle, hinged the jaw and seated the iron ribs under the split hide. The ears pin back and the front paws reach past the shoulders on the lunge.",
+    "rear": "Projected the rear study over the far flank. Both rib rows remain visible at the rear turn. The pigment on the bridge of the nose reads softer than the teeth.",
+    "views": {
+      "study": "64ca71d8f360c549afa6eae8b6d399b97854812fd2bb6ee5ed7c6f85111854c5",
+      "side": "706fc4438a631c1196782d9384557aba227d363fe9cece75e00a6632a7146192",
+      "rear": "fca4149a43dc80fe4288772dd5792e9843440aca264999f72345f7239f89c907",
+      "combat": "dd3d74231d5c969bb91f092bea0fb72e0d0b2f7937155a4335fac43666fdc369"
+    },
+    "sheetSha256": "67a2ba5a738dd7a6a6ec58748172fba94ab4d0ea20f2b747c6b16f2969074943"
+  },
+  "cast/eris_holt": {
+    "sha256": "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d",
+    "portraitSha256": "059abd6f4f26cd0f85ad5723a1b4f0aaddb8437e9f8e6f70494308719175863b",
+    "silhouette": "Swept hair clears the brow and scarf. The long point of the surveying staff plants before the second one comes down. The poncho hangs clear of the staff.",
+    "rear": "The satchel crosses the folds on the right hip. Fine moss threads break up the hem. The cloth at the side is softer than the shoulder.",
+    "views": {
+      "study": "12b9ce6f31bd64f84764e447aab858d4e5c48303e29f2a238dd873ce5da7a96d",
+      "side": "64a0aaab286e9a0e498dba1f609e33cebb86253b41e3cb416509300dd71ecd17",
+      "rear": "6339b2485f507c24a9a8156594bab9fece6cd070b501ce5b1419590012fe5aa4",
+      "combat": "fa0c60e7e1a2bcd99a69777b7ff75bade91fc856009d4d38353bbde1b1182f87"
+    },
+    "sheetSha256": "346bf48dd1e337ae0bd4e5be58759d7d94959dfc2bc9b369ff187e9a2fe1bfcb"
+  },
+  "cast/siv_harrow": {
+    "sha256": "954158232e233a5886a1cac8ee448896dc769ddf68edef0f27eb9b0d4b971849",
+    "portraitSha256": "a049aa9a0e3cab65c7947b82f862ea172f6d4558fc3ba57f7ca3d4138f47956e",
+    "silhouette": "Lifted chin, kerchief and loose braid over the chest. The free hand leaves the belt as the spade rises. Leg wraps align on both legs.",
+    "rear": "Back straps cross between the raised sleeves above a fan of torn panels. The braid curves forward so it appears shorter from the back than in the painting.",
+    "views": {
+      "study": "363ae195392f9801f4492869328d8c5dc4eb6bdb318eec36c2dea94ae6867fd9",
+      "side": "1fba5de27042e8cb7056c4e3c2196e538f2984a22bf4863b438f638b12afa666",
+      "rear": "8f4c75b539fd77c982e1c566539dcde6be149e62d1843373d13d53da586ac51d",
+      "combat": "2f1ed1749450bee4f32adace94f824041b854e23ce0a40d8f6bcfebce6e076b6"
+    },
+    "sheetSha256": "68145386dfbfc1fac495d5d934e027cfc1989762dbc019689303a7a701fd437d"
+  },
+  "bestiary/barrow_breaker": {
+    "sha256": "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e",
+    "portraitSha256": "f584d20bd8adca9a785f0d2034aae260b04c3501178f10b46ed460d06de1dc90",
+    "silhouette": "The pale facial stripe leads to the nose pad. Low shoulders roll forward to dig and throw gravel between the extended claws.",
+    "rear": "The turf follows the spine and breaks into clusters of grass and mushrooms above a tapering tail. Both heel pads show below the haunches.",
+    "views": {
+      "study": "c40d68fcdc4f9654cdb6cd63a3e9a8a96245d6a9e2babb29b7a530f1bae38a32",
+      "side": "94b42771791e56b324ed607ecd2ef5239e2cb60fbba8d5fb7a9288a3be49f583",
+      "rear": "fc4737a8a0e1ddfa0c417c7aed5f6b114b93327a1092f72d42817a99bddf05df",
+      "combat": "ae31aa72a97f681f761aea6bb6b4ed3d6a3eccdfce7771850a2bcaaee80e7b6d"
+    },
+    "sheetSha256": "c0e5d75ad82afa3b5c0ba15c0513af15195f1c19fd581cdddab1add43f3058d9"
   }
 }

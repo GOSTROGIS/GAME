@@ -244,5 +244,41 @@
     "panel": 3,
     "sha256": "6088e0e9d7d10469c9a7ecd29e57e753cf1eabe3d130cce78573f1b808a6be44",
     "sourceSha256": "47d54bd9718883f5b32b18f7ae973f127157effdf489c8c8c7b1a4671f82cfd9"
+  },
+  "mound_knocker": {
+    "folio": 6,
+    "panel": 3,
+    "sha256": "8ffb33f95493c2b890f19db0f64f8a849188090cb947fe2aee6a957b0a2061a5",
+    "sourceSha256": "686f04e61b8e53b39d570b12e459e5e511264c88602db8432ab3a355abcfce3e"
+  },
+  "perrin_lark": {
+    "folio": 6,
+    "panel": 2,
+    "sha256": "da6374cddefe7c23b64adce44b7bc37d17f09bfc508d01fcc0f5bca1bb63f6cb",
+    "sourceSha256": "686f04e61b8e53b39d570b12e459e5e511264c88602db8432ab3a355abcfce3e"
+  },
+  "rutted_ripper": {
+    "folio": 7,
+    "panel": 4,
+    "sha256": "7bc489e3f3ed503149d85cbede2c615da11f153be1671678cb548d4aa29d0c79",
+    "sourceSha256": "47d54bd9718883f5b32b18f7ae973f127157effdf489c8c8c7b1a4671f82cfd9"
+  },
+  "eris_holt": {
+    "folio": 6,
+    "panel": 1,
+    "sha256": "059abd6f4f26cd0f85ad5723a1b4f0aaddb8437e9f8e6f70494308719175863b",
+    "sourceSha256": "686f04e61b8e53b39d570b12e459e5e511264c88602db8432ab3a355abcfce3e"
+  },
+  "siv_harrow": {
+    "folio": 7,
+    "panel": 1,
+    "sha256": "a049aa9a0e3cab65c7947b82f862ea172f6d4558fc3ba57f7ca3d4138f47956e",
+    "sourceSha256": "47d54bd9718883f5b32b18f7ae973f127157effdf489c8c8c7b1a4671f82cfd9"
+  },
+  "barrow_breaker": {
+    "folio": 6,
+    "panel": 4,
+    "sha256": "f584d20bd8adca9a785f0d2034aae260b04c3501178f10b46ed460d06de1dc90",
+    "sourceSha256": "686f04e61b8e53b39d570b12e459e5e511264c88602db8432ab3a355abcfce3e"
   }
 }
