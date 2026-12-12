@@ -1,0 +1,14 @@
+{
+  "actor": "tomis_reef",
+  "group": "people",
+  "modelSha256": "4fe8ba64cf3b2f25e0176e9344e32d52de343aaa57a3d16c1b548d9bd3b8b980",
+  "portraitSha256": "ce92b87fb4d2596b2075275776c327133b1185f8e3588786ababcab0a7170b55",
+  "views": {
+    "front": "629505f4c49d1f1d7e17752cd7a21b7251cbb1514d895dcb2da0c87adfc9645b",
+    "side": "d4d524a4755e49b0cc79147c5b270af5b5dc31a10b8c2891693bd2fd8d8f9c71",
+    "rear": "c9452a1dc99b22a09ee5a2f426b8f6d9e4560d83769f98eef8cf8a8c4bbeca26",
+    "combat": "9114b962347e6c1cd13e9279b886ca1b955ecd395faf670f76cecf07129f5702"
+  },
+  "reviewSha256": "03335909882499dc81f942e5661f392adcf6ce3cf8c092fbe874cc7d578ae07f",
+  "webglSha256": "98450a1cc6bf3ab5292bc98e9327b18e031fe84d76a5fecdbc034c45d2f3fba4"
+}
