@@ -1,0 +1,14 @@
+{
+  "actor": "tide_tassel",
+  "group": "enemies",
+  "modelSha256": "ea6e81c41847fb4cad76926bc48f9bd5c44731f428cb7a71f949e5e66666aa5f",
+  "portraitSha256": "14e66ddc2a6e53d2a1015e3bd87aa843401f2c3533b618e2599e840670d08ac3",
+  "views": {
+    "front": "8d7c5520cbd1367202f2754a93d989a35f48cd649a568d2ffce4b96d8223b4b3",
+    "side": "a555005059f821650770ff51da11bc64dc24f90087cd260b377ebbd72bab591a",
+    "rear": "34dd0d9fe89e2469bfcd779857e32464d5ddc512b2a6024f7eb2a04b51117174",
+    "combat": "e4c3bc1d193cae234df65f7680606f83d56b7dacba1d97f9b92abc7b38d48965"
+  },
+  "reviewSha256": "614009e59d40b5e56e02cb5888375be8e5adbecd350deb18e5373987b8069e8f",
+  "webglSha256": "1bfbc376345420c99f9969b9a4a38ed655c9a0e9c4bcc4c35bbb8f76797f9bed"
+}
