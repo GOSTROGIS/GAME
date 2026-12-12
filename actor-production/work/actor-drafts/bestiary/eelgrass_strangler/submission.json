@@ -1,0 +1,14 @@
+{
+  "actor": "eelgrass_strangler",
+  "group": "enemies",
+  "modelSha256": "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324",
+  "portraitSha256": "5aaeb5f686e2dc4043ab5de21774f6669db93946ba270744f90657f4ead7835e",
+  "views": {
+    "front": "345e7fae822ba46809a3e1ff3b29410e3c254dbbf92b145d3444f5ffec98b822",
+    "side": "54bdb0ee319428863cdf2e9e97ef7feb0eb86ba1e3efd3b0053925c371ba12b7",
+    "rear": "50b64d5d6b799a1466aeadff55c95f9fd67c2d8c8c0255e6ccf73fc0fd0bb68f",
+    "combat": "18469c8ead44569055f5bca54fb589b255f4a453c3891856a224f55070696ecc"
+  },
+  "reviewSha256": "731822f341f1900ac7235231802c496087c4bab7e7ab61a25a3e9a6163de41aa",
+  "webglSha256": "55b03cbe08dd1a9227bbc15a3a68f66b8316a96d064176c746de600ffa3fb6f2"
+}
