@@ -30,24 +30,32 @@ export function encounter(opponent='knucklelatch',{playerId='bell-warden',player
 }
 function change(a,clip,force=false) {
   if(a.clip===clip&&!force)return;
+  a.landing=null;
   a.clip=clip;a.age=0;a.version++;a.strike=0;a.hitDone=false;
 }
 const distance=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
 function face(a,b){a.angle=Math.atan2(b.x-a.x,b.z-a.z);}
+const wallX=4.6,wallZ=2.8;
 function walk(a,x,z,speed,dt){
-  a.x=Math.max(-4.6,Math.min(4.6,a.x+x*speed*dt));
-  a.z=Math.max(-2.8,Math.min(2.8,a.z+z*speed*dt));
+  a.x=Math.max(-wallX,Math.min(wallX,a.x+x*speed*dt));
+  a.z=Math.max(-wallZ,Math.min(wallZ,a.z+z*speed*dt));
 }
 function attack(a,b){
   a.stamina-=20;
   face(a,b);change(a,'Attack',true);
+  // Anchor the landing to the ground even if the bodies push one another.
+  if(a.stats.circle){
+    const {radius}=a.stats.circle;
+    const ahead=a.stats.reach-radius;
+    a.landing={x:a.x+Math.sin(a.angle)*ahead,z:a.z+Math.cos(a.angle)*ahead,radius};
+  }
 }
 function impact(world,a,b){
   const {damage,offset}=a.strikes[a.strike++];
   a.hitDone=a.strike===a.strikes.length;
   const d=distance(a,b),alignment=((b.x-a.x)*Math.sin(a.angle)+(b.z-a.z)*Math.cos(a.angle))/Math.max(.001,d);
   const forward=d*alignment,side=(b.x-a.x)*Math.cos(a.angle)-(b.z-a.z)*Math.sin(a.angle);
-  const inside=a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(side-offset)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
+  const inside=a.landing ? distance(a.landing,b)<=a.landing.radius : a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(side-offset)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
   if(!inside||b.evade>0||!damage)return;
   b.hp=Math.max(0,b.hp-damage);
   // The first tap opens a counter window through the rest of a flurry.
@@ -82,7 +90,22 @@ export function step(world,input,dt){
   const d=distance(p,e);
   if(e.clip!=='Attack'&&e.clip!=='Hit'){
     face(e,p);
-    if(d>e.stats.engage){walk(e,Math.sin(e.angle),Math.cos(e.angle),e.stats.speed,dt);change(e,'Move');}
+    // Back out of the blind spot before committing to another burrow.
+    if(e.stats.circle && d<e.stats.reach-2*e.stats.circle.radius+.05){
+      // Pick the nearest usable attack position, even when pinned in a corner.
+      let x=0,z=0,best=Infinity;
+      for(let i=0;i<16;i++){
+        // Static directions avoid oscillation as the actor turns against a wall.
+        const angle=Math.PI*i/8;
+        const tx=p.x-Math.sin(angle)*e.stats.engage,tz=p.z-Math.cos(angle)*e.stats.engage;
+        if(Math.abs(tx)>wallX||Math.abs(tz)>wallZ)continue;
+        const gap=Math.hypot(tx-e.x,tz-e.z);
+        if(gap<best){best=gap;x=(tx-e.x)/gap;z=(tz-e.z)/gap;}
+      }
+      walk(e,x,z,e.stats.speed,dt);
+      change(e,'Move');
+    }
+    else if(d>e.stats.engage){walk(e,Math.sin(e.angle),Math.cos(e.angle),e.stats.speed,dt);change(e,'Move');}
     else if(!e.cooldown&&e.stamina>=20)attack(e,p);else change(e,'Idle');
   }
   const gap=distance(p,e);

@@ -140,6 +140,14 @@ Compare the [player strikes](yard-grate-players.jpg) and [opponent strikes](yard
 
 Compare the [player strikes](yard-flood-players.jpg) and [opponent strikes](yard-flood.jpg).
 
+### A ring of brick dust
+
+[Play as Floodchain Haunt against Brick Dust Borer](https://gostrogis.github.io/GAME/fight/?player=floodchain_haunt&opponent=brick_dust_borer). Step out of the marked circle as the grit falls. The spiral rises through its centre. Both closing in and backing away can take you outside the rim.
+
+[Play as Lissi Dell against Slate Vein Skitter](https://gostrogis.github.io/GAME/fight/?player=lissi_dell&opponent=slate_vein_skitter). Look under its jaw as the head drops. The flash is visible on both sides.
+
+Compare the [player strikes](yard-brick-players.jpg) and [opponent strikes](yard-brick.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

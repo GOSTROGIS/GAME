@@ -169,17 +169,17 @@
     "sheetSha256": "2189bfd65049dd68c00cbae3d1db4aecea05561f0a2763c9d4cd7bc127ba816e"
   },
   "cast/halric_penn": {
-    "sha256": "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238",
+    "sha256": "4342aba5b926d419dd1482d72f16079cd9476a405c6a3c5bc4fb686304571249",
     "portraitSha256": "d440b130fb276bd20784c71d409a82e7cc303b9f23447c5ff8c1b0c52b1f7e80",
-    "silhouette": "Clouded spectacles and a raised hand frame the reader’s face. His other hand holds a folded letter. The large tin case has independent sway and a broad carrying strap. The beard retains visible clumps in close-up.",
-    "rear": "Rebuilt the green coat, shoulder covering, trailing boot and case with separate braces, envelopes and seals. Some painted shading still stretches under the shoulder seam.",
+    "silhouette": "Overlapping greying locks frame the raised spectacles. Individual fingers curl against the rim. The other thumb holds the letter against the fingers. A stitched toe and rounded sole support the strapped gaiter.",
+    "rear": "The side view shows the projecting lenses, extended elbow and cuff. A buckled strap crosses the cape from behind. Sealed envelopes sit outside the case and clear the heel.",
     "views": {
-      "study": "55d8b43e7045285917eadfeda5352712d1b3a92471e332a380db22979a0a991c",
-      "side": "efe93b9429b29dcd09741c046e1d717fcc91da8edbbcffb031be581cf0d62263",
-      "rear": "9e7fe853503c970f5364dec2034763a17891d72dcf0126c433858a054d665b79",
-      "combat": "42a4e6e2b77118d28d2c1f22daa57142c9ff793e5318e398e2e5953e9d536a12"
+      "study": "071d5436c17e180a560f3c15768141ed7812cdba32144222f5b34cf36ab9c74f",
+      "side": "d6a43d3e5e20fa4e422add76cfd70d98aa12ccd2bf65b7db56de6096aa35963d",
+      "rear": "5f7c81e34a8b04b478b6b15901c3f6a8f7d73f58cf3756eb23b01e777dec184c",
+      "combat": "bb264d5c8891afa05174dda1c0eba91ef0d15e18c364e6118c54287e60ea6c16"
     },
-    "sheetSha256": "569736139ffccf4f68f22c1f732cc6da8927047526672532f64f5fb1a5f1e252"
+    "sheetSha256": "f26b092a4a665bed8050fe46d79becfff9957e9c019524ebd3fdbc0092ebfe34"
   },
   "bestiary/rooftile_lurker": {
     "sha256": "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf",
@@ -2494,5 +2494,109 @@
       "combat": "b42fdbbb15b6dfcca8c45bf3dc6e9829bdde150ef528b79290170533406ba7bc"
     },
     "sheetSha256": "53ade1c52632504806afd5bea429c7b7b2feade7216766da94249a89a19937ae"
+  },
+  "cast/lissi_dell": {
+    "sha256": "b8d4a10c598a87adaeb0d2a5c1c953ad007d0668a79bc6849b2a642974f5f6fc",
+    "portraitSha256": "11d2aa114c55b9b6001960438124d23ae3695519387f0018a40eac6b47ad3539",
+    "silhouette": "She turns the painted pane to the light. Six steps spill out, starting on 34.",
+    "rear": "The lantern hangs below her wrist as the brush returns.",
+    "views": {
+      "study": "a2226d2fe6e0ab9a9c1146592ab6aeb8834115c62b005cc2fc821b9d320b4ba6",
+      "side": "947cbece72f5d009dabc1b77b5c77a1fe1e0d3aebcd01aa8076ae0f8fff0e066",
+      "rear": "f2be07b012f061d878476f7edcaee61367047028e9abf33d9b3ef2a48ce07918",
+      "combat": "57b8c0f6e5a7bcd9a8a301ebd0b4ac97e8fdccf3630b985bcb7a51a4cc6bbbbd"
+    },
+    "sheetSha256": "fa91ce3af9ee899f6db36d777104462b4567ef8490a526fd92d6b068b2141de6"
+  },
+  "cast/rolm_thaw": {
+    "sha256": "4223c1ce63bc1b2be21b4e967bc9c0c91fc2a44fd80bb837fe56761dfaa29812",
+    "portraitSha256": "7037097c9173a640af51fde90eca7da1df551c3049b811e59677fe16975ae6eb",
+    "silhouette": "The ice tilts between the timber grips. The block sweeps through on 44.",
+    "rear": "Both hands steady the block on the way back.",
+    "views": {
+      "study": "a0c21abfc95d0fa3fe33ebaeb1dc5db240e46406e3405cd4b35824dd32180b67",
+      "side": "364c135a3f05ed6a6d2f2ea317607af05c42e52e7d157ba28207ae12020d8ad3",
+      "rear": "aa7ee2e782e02ce0266519e57116cc530cd07d26064aee1c9697aeaf5321fb5c",
+      "combat": "e42e135d2765cf2c26e7f2ea151eae74953a5fc67b34117d072f062c22140154"
+    },
+    "sheetSha256": "bc33350082e0759405feae765082c1401b3911d8faf9e6d7cd4967b3e13e38be"
+  },
+  "cast/evan_truss": {
+    "sha256": "b69f2a078d6656e7deb479e6e4b35968494d029a9d9becd38ee04abfdc0567a9",
+    "portraitSha256": "e8c1bad54840d5faedeb64d5a1fb3d3095e25549f32d1380a71ce0ac8c97b396",
+    "silhouette": "An overhead tap leads into a diagonal sweep on 29.",
+    "rear": "The lamp swings back as his elbow bends.",
+    "views": {
+      "study": "79c009762b33d0c60dd2a3190ecc93628fae8db20ab69d3cae57ebb839df3550",
+      "side": "009c190c3a2c88bd81589c29063d92f196a0ad67717748d62182bfbaa3e78081",
+      "rear": "62b2d1ce29cac1051d043e8555a0724a5d06c300548a329a5315973d21bcaac8",
+      "combat": "3e9db91e60fd6b8696f392cb2c1808fd11125d3421f1d0abf678659073417eb6"
+    },
+    "sheetSha256": "8e18c71c967d15f3d45fbde803159d242e8b9bcd6f1cb4e2ced7b9dc5b5179e3"
+  },
+  "cast/neve_wren": {
+    "sha256": "47ab6572ec8f71e4f10732c20931cfda94a6faca067b6d8bebe154ae93295e8a",
+    "portraitSha256": "3bb385c9cd9f16c61b1e58ea88621887137bb9c938606396ace7182fcf9cd4dd",
+    "silhouette": "The five ribbons spread before the tip snaps forward on 34.",
+    "rear": "Loose ends trail behind the return.",
+    "views": {
+      "study": "b63fb6154384f43a73d5e2cb36329bb83cf97fdda33c6e97b6834b9ed32f030d",
+      "side": "36bb8d317eef80e86f70ca09dd4eccff08f08692d0afa047675c51541d911bf3",
+      "rear": "e41a7a589e2d0ac684ab80f652516e156000eaeb942b51f727b01fcc78aa8891",
+      "combat": "672364e24a51179fd7790e5c1c4077655e0c6a794d271113b526cc412705b66b"
+    },
+    "sheetSha256": "bf1bd5216a1424b04b05e14df9dd966ad51c6124d446f65623b070a3b7646a8b"
+  },
+  "bestiary/slate_vein_skitter": {
+    "sha256": "9d8ea1d3fae6146711abb740efaafd94cf2d21d37c7d161068a955cccc1acce6",
+    "portraitSha256": "fff8288b8c8241333a6c4e9ef6a6939bd266fa6c2cd6b8649135081dbd329cb7",
+    "silhouette": "A pale stripe opens on both sides of the throat. The head crosses the gap on 33.",
+    "rear": "The folds settle as the slate plates come back into line.",
+    "views": {
+      "study": "740ecac9cf52246aa38f5d3951585d9e3d3332fbf422c8ec0d7484a0fe4daa9f",
+      "side": "d2c225785ccbc1c743794e6e787c3272511dc535e8e1f0dc822da334171acad2",
+      "rear": "2fe9f1b119ac32375b1f58b8e5ee45ea59403feaf5812edb6eea0a3a565e5374",
+      "combat": "1e22e93a3af82e5c31a605d0a2ce25b7dc41bc8a983a4f86ed4d3dd0a66c46a3"
+    },
+    "sheetSha256": "38bae2ab4c8891a7275cf8188bfb845193a2889235275478639c7063975b8a40"
+  },
+  "bestiary/understep_flitter": {
+    "sha256": "c33f5c85c97806e1e1dad6e8187a3de22359384baa0bb2231a7c1824f0b9300d",
+    "portraitSha256": "27cd73cf9da312c0b4b500c50fa4522b05900037612ba25f2a9e401c04cff044",
+    "silhouette": "The wing reaches overhead on 12. The nose drops to the center on 36.",
+    "rear": "The left claw stays planted under the turning shoulder.",
+    "views": {
+      "study": "1097d4b435cb167124852add45325aa1ff4171b57bd4ce58bfb4f0c140428b93",
+      "side": "320511ae0065d5f0452bcf7cc712cb64d4352f5e01502900214c7bf2d777fb43",
+      "rear": "4ac21432df1cd077c8a5a5a5d87167276f13385f34e55749b45b1572b567e0c9",
+      "combat": "199cc2ce4f3449ee28091ab1694f4d4d311164bc039d14cd4a177172a39638d4"
+    },
+    "sheetSha256": "0841703a05a0026d8cc6dd4c8fdaaf929595cf01191dcfa0eb6b8d20974fa090"
+  },
+  "bestiary/brick_dust_borer": {
+    "sha256": "e8cc3687d18db06f773b2190ae9e00dc44ec61f553cc1ff95027f9e65522168e",
+    "portraitSha256": "ce95cbcc3a12e82fccbc97cfa8f15f2c140308eb6ed7f828720f41f48587df29",
+    "silhouette": "Sixteen grains of fired clay fall inside the ring. The spiral rises through the center on 45.",
+    "rear": "The trailing bricks follow the bend as the spiral returns to the floor.",
+    "views": {
+      "study": "673bd072ea2e6af6c40b39abbff3d8c5f3df3ca9cb51a334a46587288061d9c4",
+      "side": "c46bf102f59067c326d4bec531b3a2afd3f020b8e9dbf4ecd4e6ad2a6e7aad72",
+      "rear": "23ed84ce2f74144c79cfbe2c987180690e72013b022db7ccbc5335086fe67b09",
+      "combat": "e4e15879fc3cc6accd885e795c4c1ccd1f1ca3336e1c34cbc87fd1fb4e68d55c"
+    },
+    "sheetSha256": "e96aeb09ccc93e33a8d1a1dcd666ff9c70d3c7336420d2453d25b5cea7f4e824"
+  },
+  "bestiary/floodchain_haunt": {
+    "sha256": "6801cc4776b7e7e6eb0f51691599d471dc15b701142794875e86f27fc57d8bd4",
+    "portraitSha256": "c0df9a515e26fa5f302a5cf44afa11b20dc5231f146de23041f57322a6fb93cc",
+    "silhouette": "The slack comes out of twenty-one links. The chain crosses the lane on 47.",
+    "rear": "The eighth link follows the wrist as the loop descends.",
+    "views": {
+      "study": "191584be05919718a27a156d8084599168a47f68faf7faade62ed115e9dbea8a",
+      "side": "8d2759e4811dfbadbb56f3d302f38bea014c67f7b0ea5f0604b30a5af1536fbf",
+      "rear": "496e3f675e8ba23b516c90438703c4293321d78583b9767a594c4f18359ead77",
+      "combat": "d1d8af5f199921ab0ecb8b9c6f7e84931a50ad6ce0a5a7bd60fd99a6ca117270"
+    },
+    "sheetSha256": "a4dcd2415b2976f26b28bdd3e30dbffe33e574884f4dddb44862afbf39b5e76d"
   }
 }

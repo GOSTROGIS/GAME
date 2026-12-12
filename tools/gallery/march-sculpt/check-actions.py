@@ -8,6 +8,14 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "rolm_thaw": (119, 48, 84, 24, 103, 65),
+    "lissi_dell": (96, 34, 60, 18, 72, 54),
+    "evan_truss": (98, 34, 56, 18, 74, 54),
+    "neve_wren": (120, 36, 66, 19, 93, 72),
+    "slate_vein_skitter": (90, 32, 72, 18, 70, 50),
+    "understep_flitter": (80, 24, 58, 16, 62, 50),
+    "brick_dust_borer": (116, 36, 78, 20, 86, 64),
+    "floodchain_haunt": (102, 38, 76, 20, 74, 60),
     "mildew_lantern": (112, 48, 92, 22, 84, 62),
     "juna_hem": (106, 38, 68, 19, 80, 60),
     "fira_clove": (137, 48, 80, 21, 105, 72),
@@ -233,6 +241,14 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "rolm_thaw",
+    "lissi_dell",
+    "evan_truss",
+    "neve_wren",
+    "slate_vein_skitter",
+    "understep_flitter",
+    "brick_dust_borer",
+    "floodchain_haunt",
     "juna_hem",
     "fira_clove",
     "otto_lint",
@@ -448,6 +464,10 @@ else:
 
 
 grips = {
+    "rolm_thaw": [("Hand.1", "Implement"), ("Hand.-1", "Port")],
+    "lissi_dell": [("Hand.-1", "Brush"), ("Hand.1", "Pane")],
+    "evan_truss": [("Hand.-1", "Implement")],
+    "neve_wren": [("Hand.1", "Implement")],
     "fira_clove": [("Hand.1", "Implement")],
     "juna_hem": [("Hand.-1", "Chalk"), ("Hand.1", "Level")],
     "otto_lint": [("Hand.-1", "Implement"), ("Hand.1", "Corks")],
@@ -3156,6 +3176,124 @@ for name, count in timings.items():
         assert np.ptp(tail[18:31, 0, 3]) > 0.15
         assert track("Fore.1.Foot")[39, 1, 3] < -1.89
         assert track("Head")[39, 2, 3] > 1.09
+
+    if actor == "lissi_dell" and name == "Attack":
+        hit = np.array(frames[34]["Step.0"]).reshape(4, 4)
+        assert np.max(abs(hit[:3, 3] - [0, -1.54, 1.11])) < 0.002
+        assert "Lamp" in moving and all(f"Step.{i}" in moving for i in range(6))
+        steps = np.array([frames[34][f"Step.{i}"] for i in range(6)]).reshape(6, 4, 4)
+        assert np.all(np.linalg.norm(steps[:, :3, 0], axis=1) > 1)
+        assert np.max(np.abs(np.diff(steps[:, 2, 3]) + 0.139)) < 0.002
+
+    if actor == "slate_vein_skitter":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Attack":
+            light = np.linalg.norm(
+                posed("Gular")[:, :3, 3] - posed("Dewlap")[:, :3, 3], axis=1
+            )
+            assert light[0] < 1e-4 and light[17] > 0.027 and light[31] < 1e-4
+            head = posed("Head")
+            assert head[0, 2, 3] - head[17, 2, 3] > 0.45
+            assert head[33, 1, 3] < -1.53 and head[:, 1, 3].argmin() == 33
+            for end in ("Fore", "Hind"):
+                for side in (-1, 1):
+                    foot = posed(f"{end}.{side}.Foot")
+                    assert np.ptp(foot[:20, :3, 3], axis=0).max() < 1e-4
+                    assert foot[0, 1, 3] - foot[33, 1, 3] > 0.75
+        chain = np.array(
+            [posed("Tail" if j == 0 else f"Tail.{j}")[:, :3, 3] for j in range(18)]
+        )
+        assert (
+            np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max() < 1e-4
+        )
+
+    if actor == "understep_flitter" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        b = 0.645771823
+        snout = track("Head")
+        tip = (
+            snout
+            @ np.linalg.inv(snout[0])
+            @ np.array([np.sin(b) * 0.692, -np.cos(b) * 0.692, 1.611, 1])
+        )
+        x = tip[:, 0] * np.cos(b) + tip[:, 1] * np.sin(b)
+        d = tip[:, 0] * np.sin(b) - tip[:, 1] * np.cos(b)
+        thumb = track("Thumb.1")
+        finger = (
+            thumb
+            @ np.linalg.inv(thumb[0])
+            @ np.array(
+                [
+                    np.sin(b) * 0.104 + np.cos(b) * 0.849,
+                    -np.cos(b) * 0.104 + np.sin(b) * 0.849,
+                    1.882,
+                    1,
+                ]
+            )
+        )
+        print(
+            "Nose",
+            d.argmax(),
+            d[36],
+            x[36],
+            tip[36, 2],
+            "Finger",
+            finger[:, 2].argmax(),
+            finger[:, 2].max(),
+        )
+        foot = track("Leg.-1.Foot")
+        assert np.abs(foot - foot[0]).max() < 1e-4
+        assert (
+            d.argmax() == 36
+            and d[36] > 1.51
+            and abs(x[36]) < 0.02
+            and tip[36, 2] < 0.85
+        )
+        assert finger[:, 2].argmax() == 12 and finger[12, 2] > 2.4
+
+    if actor == "floodchain_haunt":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        links = np.array([track(f"Link.{i}")[:, :3, 3] for i in range(21)])
+        pitch = np.linalg.norm(np.diff(links, axis=0), axis=2)
+        assert np.max(abs(pitch - 0.088)) < 1e-4
+        wrist = track("Arm.-1.Hand")[:, :3, 3]
+        assert np.max(abs(wrist - links[8])) < 1e-4
+        eddy = track("Eddy")
+        assert np.max(abs(eddy - eddy[0])) < 1e-4
+        if name == "Attack":
+            b = 0.471238898
+            pt = links[-1]
+            x = pt[:, 0] * np.cos(b) + pt[:, 1] * np.sin(b)
+            d = pt[:, 0] * np.sin(b) - pt[:, 1] * np.cos(b)
+            reach = np.linalg.norm(links[-1] - links[0], axis=1)
+            print("Pull", reach[[0, 29, 47]], d.argmax(), d[47], x[47], pt[47, 2])
+            assert reach[29] < 0.67 and abs(reach[47] - 1.76) < 1e-4
+            assert d.argmax() == 47 and d[47] > 2.24 and abs(x[47]) < 0.015
+
+    if actor == "brick_dust_borer" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        drill = track("Spiral")
+        tip = drill[:, :3, 3] + drill[:, :3, 1] * 1.002
+        assert np.max(abs(tip[45] - [0, -1.77526, 1.40053])) < 0.003
+        rim = np.linalg.norm(track("Rim")[:, :3, 0], axis=1)
+        assert max(rim[25], rim[55]) < 0.001 and min(rim[31:49]) > 0.99
+        for i in range(16):
+            grain = track(f"Fall.{i}")
+            start = 6 + i * 7 % 16
+            assert grain[start + 4, 2, 3] - grain[start + 23, 2, 3] > 0.97
+            assert np.linalg.norm(grain[start + 29, :3, 0]) < 0.001
     if actor == "fira_clove":
         if name != "Move":
             assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
@@ -3164,3 +3302,20 @@ for name, count in timings.items():
             assert paws[:, 1, 3].argmin() == 41
             assert abs(paws[41, 0, 3]) < 0.063 and paws[41, 1, 3] < -1.46
             assert 0.64 < paws[41, 2, 3] < 0.78
+    if actor == "rolm_thaw":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            ice = np.array([f["Block.1"] for f in frames]).reshape(-1, 4, 4)
+            tip = ice[:, :3, 3] + 0.165 * ice[:, :3, 1]
+            assert tip[:, 1].argmin() == 44
+            assert abs(tip[44, 0]) < 0.07 and tip[44, 1] < -1.32
+
+    if actor == "neve_wren":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            ribbon = np.array([f["Ribbon.1.4"] for f in frames]).reshape(-1, 4, 4)
+            tip = ribbon[:, :3, 3] + 0.2256 * ribbon[:, :3, 1]
+            assert tip[:, 1].argmin() == 34
+            assert abs(tip[34, 0]) < 0.07 and tip[34, 1] < -1.69

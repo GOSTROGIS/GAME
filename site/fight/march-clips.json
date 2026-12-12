@@ -120,6 +120,17 @@
       "Yield": 30
     }
   },
+  "e8cc3687d18db06f773b2190ae9e00dc44ec61f553cc1ff95027f9e65522168e": {
+    "key": "bestiary/brick_dust_borer",
+    "frames": {
+      "Idle": 116,
+      "Move": 36,
+      "Attack": 78,
+      "Hit": 20,
+      "Victory": 86,
+      "Yield": 64
+    }
+  },
   "bb88d949006673e8066a199cb2f8782bb7b9361debb996decde50bda21379670": {
     "key": "bestiary/brineglass_limpet",
     "frames": {
@@ -360,6 +371,17 @@
       "Hit": 16,
       "Victory": 62,
       "Yield": 48
+    }
+  },
+  "6801cc4776b7e7e6eb0f51691599d471dc15b701142794875e86f27fc57d8bd4": {
+    "key": "bestiary/floodchain_haunt",
+    "frames": {
+      "Idle": 102,
+      "Move": 38,
+      "Attack": 76,
+      "Hit": 20,
+      "Victory": 74,
+      "Yield": 60
     }
   },
   "a45cca12e551666b483308cbb0bbd84c5a31fbc94d3b9a08bd6350f569ac31a5": {
@@ -835,6 +857,17 @@
       "Yield": 58
     }
   },
+  "9d8ea1d3fae6146711abb740efaafd94cf2d21d37c7d161068a955cccc1acce6": {
+    "key": "bestiary/slate_vein_skitter",
+    "frames": {
+      "Idle": 90,
+      "Move": 32,
+      "Attack": 72,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 50
+    }
+  },
   "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f": {
     "key": "bestiary/slipway_gull",
     "frames": {
@@ -976,6 +1009,17 @@
       "Hit": 15,
       "Victory": 48,
       "Yield": 44
+    }
+  },
+  "c33f5c85c97806e1e1dad6e8187a3de22359384baa0bb2231a7c1824f0b9300d": {
+    "key": "bestiary/understep_flitter",
+    "frames": {
+      "Idle": 80,
+      "Move": 24,
+      "Attack": 58,
+      "Hit": 16,
+      "Victory": 62,
+      "Yield": 50
     }
   },
   "13e6045cb19232dc5a0559bee21a451c50e49165fde8fd91a3219c1ae25a9495": {
@@ -1352,6 +1396,17 @@
       "Yield": 50
     }
   },
+  "b69f2a078d6656e7deb479e6e4b35968494d029a9d9becd38ee04abfdc0567a9": {
+    "key": "cast/evan_truss",
+    "frames": {
+      "Idle": 98,
+      "Move": 34,
+      "Attack": 56,
+      "Hit": 18,
+      "Victory": 74,
+      "Yield": 54
+    }
+  },
   "556802f7d1c3f04e37b1a7883d1dd8e091fdc1e970e1359f86d0d8e9bab0a112": {
     "key": "cast/fara_winn",
     "frames": {
@@ -1429,7 +1484,7 @@
       "Yield": 63
     }
   },
-  "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238": {
+  "4342aba5b926d419dd1482d72f16079cd9476a405c6a3c5bc4fb686304571249": {
     "key": "cast/halric_penn",
     "frames": {
       "Idle": 84,
@@ -1682,6 +1737,17 @@
       "Yield": 56
     }
   },
+  "b8d4a10c598a87adaeb0d2a5c1c953ad007d0668a79bc6849b2a642974f5f6fc": {
+    "key": "cast/lissi_dell",
+    "frames": {
+      "Idle": 96,
+      "Move": 34,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 54
+    }
+  },
   "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad": {
     "key": "cast/ludo_quay",
     "frames": {
@@ -1779,6 +1845,17 @@
       "Hit": 19,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "47ab6572ec8f71e4f10732c20931cfda94a6faca067b6d8bebe154ae93295e8a": {
+    "key": "cast/neve_wren",
+    "frames": {
+      "Idle": 120,
+      "Move": 36,
+      "Attack": 66,
+      "Hit": 19,
+      "Victory": 93,
+      "Yield": 72
     }
   },
   "a3b6fe3241b692d91ab3a4d8fa5d6bfda81566f3965f3cf11353c2c26c05dfb9": {
@@ -1977,6 +2054,17 @@
       "Hit": 20,
       "Victory": 81,
       "Yield": 63
+    }
+  },
+  "4223c1ce63bc1b2be21b4e967bc9c0c91fc2a44fd80bb837fe56761dfaa29812": {
+    "key": "cast/rolm_thaw",
+    "frames": {
+      "Idle": 119,
+      "Move": 48,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 103,
+      "Yield": 65
     }
   },
   "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8": {

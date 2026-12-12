@@ -155,6 +155,28 @@ async function boot(){
   }
   const arc=new T.Mesh(new T.BufferGeometry(),new T.MeshBasicMaterial({color:0xe99e4a,transparent:true,opacity:.54,depthWrite:false,side:T.DoubleSide}));
   scene.add(arc);
+  // Both actors can burrow in a mirror match. The two markers share unit geometry.
+  const landingDisk=new T.CircleGeometry(1,64), landingRim=new T.RingGeometry(.915,1,64);
+  function landingMarker(color,y){
+    const marker=new T.Group();
+    marker.rotation.x=-Math.PI/2;
+    marker.visible=false;
+    scene.add(marker);
+    for(const geometry of [landingDisk,landingRim]){
+      marker.add(new T.Mesh(geometry,new T.MeshBasicMaterial({
+        color,transparent:true,opacity:geometry===landingDisk ? .28 : .95,depthWrite:false
+      })));
+    }
+    return actor=>{
+      const spot=actor.landing;
+      marker.visible=!!spot&&actor.age<actor.stats.impact+.19&&world.phase==='playing';
+      if(!marker.visible)return;
+      marker.position.set(spot.x,y,spot.z);
+      marker.scale.setScalar(spot.radius);
+      marker.children[0].material.opacity=actor.hitDone ? .68 : .17+.22*actor.age/actor.stats.impact;
+    };
+  }
+  const enemyLanding=landingMarker(0xffbd63,.034), playerLanding=landingMarker(0x81e9eb,.031);
   const saint=opponents['vesper-cant'];
   const lane=new T.Group();
   const stripe=(width,length,color,opacity,x,z)=>{
@@ -340,12 +362,13 @@ async function boot(){
       lane.translateX(strike.offset);
       fill.material.opacity=pulse?.86:.19+.25*(e.age-since)/(strike.time-since);
     }
-    arc.visible=!e.stats.halfWidth&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';
+    enemyLanding(e);playerLanding(p);
+    arc.visible=!e.landing&&!e.stats.halfWidth&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';
     arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
     hud(p,e);
     const warning=(e.clip==='Attack'&&e.strike>0?e.stats.response:null)
       ??e.stats.cue??(holy?'Last Absolution · leave the gold lane':'Claw winding up');
-    const cue=world.phase==='playing'?(lane.visible||arc.visible?warning:world.flash>0?world.message:''):'';
+    const cue=world.phase==='playing'?(lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
     if(world.phase==='won'&&awarded!==world){
       awarded=world;marks=progression.award(world.opponent);

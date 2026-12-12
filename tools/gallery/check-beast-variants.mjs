@@ -92,6 +92,10 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        slate_vein_skitter:['White veins','Phosphor root'],
+        understep_flitter:['Clouded iris','Lock','Claw','Vessel'],
+        brick_dust_borer:['Crushed tile','Dry grout','Old threads'],
+        floodchain_haunt:['Ripple','Foam','Floodwater','Undertow','Reflected torch','Wet iron'],
         sump_jaw:['Wet tooth','Amber','Hinge','Mouth'],
         mildew_lantern:['Lantern roe','Luciferin','Sporelight','Luminous beads','Luminous threads'],
         threadbare_mouser:['Button brass','Black stitch','Frayed madder'],

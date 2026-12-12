@@ -46,6 +46,17 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "rolm_thaw": 1.89,
+        "evan_truss": 1.91,
+        "neve_wren": 1.92,
+        "borin_dace": 1.94,
+        "clara_tuff": 1.91,
+        "dilan_mire": 1.87,
+        "tollin_fern": 1.91,
+        "mera_glade": 1.92,
+        "galen_sedge": 1.91,
+        "yetta_crowl": 1.92,
+        "soren_rooke": 1.92,
         "juna_hem": 1.88,
         "fira_clove": 1.86,
         "otto_lint": 1.86,
@@ -925,6 +936,31 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector((0.082, -0.075, 0.61))
         c.data.ortho_scale = 4.927
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.268)) * 3
+    if path.name == "brick_dust_borer":
+        p = Vector((0.376, 0.101, 0.528))
+        c.data.ortho_scale = 4.14
+        a = {"front": 0.816, "side": 1.57, "rear": 3.563, "combat": -0.552}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.441)) * 3
+    if path.name == "slate_vein_skitter":
+        p = Vector((0.225, 0.164, 0.644))
+        c.data.ortho_scale = 3.155
+        a, z = {
+            "front": (0.794, 0.181),
+            "side": (1.57, 0.217),
+            "rear": (3.31, 0.411),
+            "combat": (-0.619, 0.187),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name in ("understep_flitter", "floodchain_haunt"):
+        p, span, z = (
+            ((0, 0, 1.081), 3.61, 0.138)
+            if path.name == "understep_flitter"
+            else ((0.026, -0.036, 1.133), 3.14, 0.174)
+        )
+        p = Vector(p)
+        c.data.ortho_scale = span
+        a = {"front": 0.693, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

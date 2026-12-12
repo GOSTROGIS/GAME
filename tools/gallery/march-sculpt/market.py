@@ -71,7 +71,7 @@ local, right, forward, up, verts, skin = fit_face(
     1.92 if una else 1.87,
     False,
     0.52,
-    0.0039,
+    0.0039 if una else 0.0057,
 )
 xaxis = V((1, 0, 0))
 yaxis = V((0, 1, 0))
@@ -120,6 +120,18 @@ for side in [-1, 1]:
 
         def lock(t):
             a = side * (0.658 + j * 0.073 + 0.065 * sin(13 * t + phase))
+            if not una:
+                # A continuous arc from the part across the temples to the nape.
+                a = side * (0.86 + j * 0.041 + 0.062 * sin(13 * t + phase))
+                w = min(1, 0.18 + t * 2.26)
+                return local(
+                    (0.093 + 0.004 * sin(18 * t + phase)) * sin(a) * w,
+                    (0.097 * cos(a) + 0.004 * sin(t * 24 + phase)) * w - 0.022,
+                    0.114
+                    + 0.004 * sin(j * 1.33)
+                    - length * (0.37 * t + 0.63 * t * t)
+                    + 0.006 * sin(15 * t + phase),
+                )
             return local(
                 (0.087 + 0.006 * sin(t * 18 + phase)) * sin(a),
                 0.092 * cos(a) - 0.019 + 0.007 * sin(t * 24 + phase),
@@ -176,7 +188,12 @@ else:
             48,
         )
         lens = material("Clouded glass", (0.113, 0.147, 0.157))
-        lens.metallic = 0.49
+        lens.use_nodes = True
+        lens.surface_render_method = "BLENDED"
+        glass = lens.node_tree.nodes.get("Principled BSDF")
+        glass.inputs["Base Color"].default_value = (0.24, 0.34, 0.31, 1)
+        glass.inputs["Roughness"].default_value = 0.21
+        glass.inputs["Alpha"].default_value = 0.072
         lens.roughness = 0.29
         oval(c, (0.033, 0.004, 0.033), lens, 36)
         brush.tube(
@@ -191,33 +208,50 @@ else:
         )
         rod(c + right * (0.034 * s), local(0.093 * s, -0.012, 0.013), 0.0026, iron)
     rod(centers[0] + right * 0.027, centers[1] - right * 0.027, 0.003, brass)
-    for i in range(58):
+    # Follow the cheek line into a flecked beard with a soft curled end.
+    for i in range(285):
         u = rng.uniform(-1, 1)
         p = (
             verts[152]
             + right * (u * 0.048)
-            + up * (0.017 + 0.03 * abs(u))
-            - forward * (0.012 + 0.034 * u * u)
+            + up * (0.012 + 0.017 * rng.random() + 0.039 * abs(u))
+            - forward * (0.022 + 0.036 * u * u)
         )
+        length = rng.uniform(0.049, 0.071) - 0.009 * u * u
         brush.tube(
             "Beard",
             lambda t: p
-            + forward * (0.014 * sin(2.25 * t))
-            + up * (-0.047 * t + 0.005 * sin(i + 10 * t)),
-            lambda t: 0.004 * (1 - t),
+            + forward * (0.025 * sin(2.65 * t) + 0.003 * sin(10 * t + i))
+            + up * (-length * t + 0.002 * sin(i + 6 * t))
+            + right * (0.003 * sin(i + 7 * t) + 0.005 * t),
+            lambda t: 0.00184 * min(1, 0.12 + 6 * t) * (1 - t**2),
             rng.choice(locks),
             14,
         )
-    for i in range(42):
+    for i in range(185):
+        a = rng.uniform(0.25, 1.64) * rng.choice([-1, 1])
+        length = rng.uniform(1.28, 1.48)
+        brush.tube(
+            "Fine swept locks",
+            lambda t: local(
+                0.096 * sin(a + 0.36 * t) * sin(length * t),
+                0.103 * cos(a + 0.36 * t) * sin(length * t) - 0.025,
+                0.112 * cos(length * t) + 0.006 + 0.004 * sin(13 * t + a),
+            ),
+            lambda t: 0.0017 * (1 - t * t),
+            rng.choice(locks),
+            23,
+        )
+    for i in range(143):
         a = rng.uniform(0, 6.28)
         brush.tube(
             "Crown waves",
             lambda t: local(
-                0.092 * sin(a) * sin(t * 2.1),
-                0.102 * cos(a) * sin(t * 2.1) - 0.02,
+                0.092 * sin(a + 0.48 * t) * sin(t * 2.1),
+                0.102 * cos(a + 0.48 * t) * sin(t * 2.1) - 0.02,
                 0.104 * cos(2.1 * t) + 0.010 + 0.007 * sin(13 * t + a),
             ),
-            lambda t: 0.008 * (1 - t * t),
+            lambda t: 0.0037 * (1 - t**3),
             rng.choice(locks),
             23,
         )
@@ -512,31 +546,67 @@ else:
         wool,
         50,
     )
-    rod(end - up * 0.032, end, 0.048, oak)
+    oval(end - up * 0.017, (0.05, 0.05, 0.025), wool)
     brush.bone = "Hand.1"
-    oval(raised + V((0.035, 0.008, -0.028)), (0.03, 0.031, 0.046), palm)
-    for i in range(4):
-        p = raised + V((0.051, 0.003, -0.035 - 0.011 * i))
-        tip = (
-            centers[1]
-            + right * (0.035 + 0.006 * i)
-            + up * (0.003 - 0.013 * i)
-            + forward * 0.003
-        )
-        brush.tube(
-            "Spectacle grip",
-            lambda t: p.lerp(tip, t)
-            + V((0, -0.024 * sin(t * pi), 0.009 * sin(t * pi))),
-            lambda t: 0.009 - 0.003 * t,
-            palm,
-            18,
-        )
-    rod(
-        raised + V((0.014, 0.021, -0.046)),
-        centers[1] + right * 0.034 - up * 0.019 - forward * 0.01,
-        0.01,
+    # Fingers curl across the temple. Only the index touches the upper rim.
+    base = centers[1]
+
+    def grip(x, y, z):
+        return base + x * right + y * forward + z * up
+
+    knuckle = material("Knuckles", (0.271, 0.108, 0.068))
+    nail = material("Nail plates", (0.405, 0.224, 0.143))
+    heel = raised + V((0.048, 0.026, -0.072))
+    mid = grip(0.072, -0.015, -0.04)
+    brush.tube(
+        "Wrist",
+        lambda t: heel.lerp(mid, t),
+        lambda t: 0.025 - 0.004 * sin(pi * t),
         palm,
     )
+    oval(heel, (0.026, 0.026, 0.028), palm)
+    oval(mid, (0.026, 0.017, 0.036), palm)
+    for j in range(3):
+        ring = heel - up * (0.014 * j) + V((0.001 * j, 0.002 * j, 0))
+        brush.tube(
+            "Hem braid",
+            lambda t: ring
+            + 0.056 * (cos(t * 2 * pi) * right + sin(t * 2 * pi) * forward),
+            lambda t: 0.0055,
+            brass if j == 0 else wool,
+            48,
+        )
+    for k in range(4):
+        a = grip(0.069, 0.0, -0.019 - 0.012 * k)
+        b = grip(0.059, 0.013, 0.014 - 0.016 * k)
+        c = grip(0.041 + 0.004 * k, 0.021, 0.017 - 0.017 * k)
+        d = grip(0.032 + 0.005 * k, 0.004 + 0.001 * k, 0.010 - 0.016 * k)
+
+        def knuckle_path(t):
+            v = 1 - t
+            return v**3 * a + 3 * v * v * t * b + 3 * v * t * t * c + t**3 * d
+
+        r = 0.0084 - 0.00055 * k
+        brush.tube(
+            "Spectacle grip",
+            knuckle_path,
+            lambda t: r * (1 - 0.29 * t + 0.065 * cos(4 * pi * t)),
+            palm,
+            26,
+        )
+        oval(a, (r, r * 0.93, r), knuckle, 16)
+        oval(d, (r * 0.73, r * 0.74, r * 0.72), palm, 14)
+        oval(
+            knuckle_path(0.872) + forward * r * 0.66, (0.0044, 0.0019, 0.004), nail, 12
+        )
+    tip = grip(0.032, -0.006, -0.013)
+    brush.tube(
+        "Thumb",
+        lambda t: mid.lerp(tip, t) - forward * 0.013 * sin(t * pi),
+        lambda t: 0.012 - 0.003 * t,
+        palm,
+    )
+    oval(tip, (0.008, 0.008, 0.009), palm, 14)
     # The high folds of the letter sit behind four fingers and the thumb.
     brush.bone = "Implement"
 
@@ -709,22 +779,77 @@ else:
     boot = material("Greased leather", (0.042, 0.019, 0.012))
     oval(V((0.401, 0.081, 0.088)), (0.107, 0.135, 0.087), boot)
     oval(V((0.503, 0.02, 0.055)), (0.123, 0.092, 0.055), boot)
-    box(
-        "Outsole",
-        (0.465, 0.049, 0.0185),
-        (0.309, 0.169, 0.037),
-        iron,
-        Matrix.Rotation(-0.375, 3, "Z"),
-        0.018,
+    # A worn welt follows the taper of the toe and heel.
+    for x, y, w, d, h, angle in (
+        (0.464, 0.052, 0.172, 0.098, 0.04, -0.42),
+        (0.382, 0.093, 0.085, 0.082, 0.063, -0.31),
+    ):
+        turn = Matrix.Rotation(angle, 3, "Z")
+
+        def tread(u, v):
+            a = 2 * pi * u
+            r = min(1, 8 * v, 8 * (1 - v)) ** 0.22
+            lx = cos(a) * w
+            ly = sin(a) * d * (1 + 0.18 * cos(2 * a))
+            return V((x, y, h * v)) + turn @ V((lx * r, ly * r, 0))
+
+        brush.grid("Cobbled sole", tread, 64, 24, iron)
+        for v in (0.24, 0.74):
+            brush.tube("Welt", lambda t: tread(t, v), lambda t: 0.003, boot, 64)
+
+    # A continuous leather upper under the straps, with the cuff turning
+    # inward under the gaiter even when the ankle flexes.
+    def upper(t, v):
+        a = 2 * pi * t
+        r = 0.094 - 0.011 * sin(pi * v) + 0.005 * sin(19 * v + 0.8 * cos(a))
+        return V(
+            (
+                0.401 - 0.025 * v + r * cos(a),
+                0.085 + 0.005 * v + r * sin(a),
+                0.061 + 0.235 * v + 0.013 * cos(a),
+            )
+        )
+
+    top = brush.grid("Gaiter", upper, 64, 28, concept)
+    uv(
+        top,
+        lambda i: (
+            0.365 + 0.029 * sin((i % 65) * pi / 32),
+            0.054 + 0.087 * (i // 65) / 28,
+        ),
     )
-    box(
-        "Stacked heel",
-        (0.377, 0.097, 0.0285),
-        (0.137, 0.137, 0.057),
-        iron,
-        Matrix.Rotation(-0.31, 3, "Z"),
-        0.014,
+    for z in (0.72, 0.91, 0.98):
+        brush.tube("Cuff welt", lambda u: upper(u, z), lambda u: 0.006, boot, 56)
+    brush.grid(
+        "Returned leather",
+        lambda u, v: upper(u, 1).lerp(V((0.367, 0.09, 0.256)), v),
+        64,
+        6,
+        boot,
     )
+    # Shape the vamp around the angled toe box and carry the stitching
+    # round the outer edge above the sole.
+    toe = V((0.503, 0.02, 0.055))
+    for k in range(2):
+
+        def seam(t):
+            a = 2 * pi * t
+            return (
+                toe
+                + right * (0.122 * cos(a))
+                + forward * (0.092 * sin(a))
+                + up * (0.004 + 0.008 * k)
+            )
+
+        brush.tube("Toe seam", seam, lambda t: 0.003, oak, 60)
+    for j in range(18):
+        brush.tube(
+            "Waxed stitching",
+            lambda u: seam((u * 0.57 + j) / 18) + up * 0.002,
+            lambda u: 0.0014,
+            cloth,
+            5,
+        )
     for j in range(4):
         brush.tube(
             "Boot strap",

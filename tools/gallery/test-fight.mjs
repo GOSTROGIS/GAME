@@ -67,6 +67,47 @@ for(const id of roster){
     advance(w,1);assert.equal(w.enemy.clip,'Attack',id);
     return w;
   }
+  if(id==='brick_dust_borer'){
+    assert.deepEqual(move.circle,{radius:.60,engage:2.16});
+    assert.equal(move.impact,45/24);
+    // Test a disk, including the safe near side and corners of its bounding
+    // square. The player faces east and the AI faces south.
+    for(const controlled of [false,true]){
+      for(const [forward,side,inside] of [
+        [2.07,0,true],[2.66,0,true],[1.48,0,true],[2.07,-.59,true],
+        [2.68,0,false],[1.46,0,false],[2.07,.61,false],[2.55,-.48,false],
+        [-1.1,0,false]
+      ]){
+        const w=controlled?encounter(id,{playerId:id}):opening();
+        const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
+        if(controlled){
+          w.phase='playing';b.stats.speed=0;b.cooldown=10;
+          b.x=a.x+move.engage;b.z=a.z;
+          advance(w,1,{...neutral,attack:true});
+        }
+        const spot={...a.landing};
+        assert(Math.abs(spot.x-a.x-(controlled?2.07:0))<1e-8);
+        assert(Math.abs(spot.z-a.z+(controlled?0:2.07))<1e-8);
+        const hp=b.hp;
+        b.x=a.x+(controlled?forward:side);
+        b.z=a.z+(controlled?side:-forward);
+        a.x+=.15; // collision displacement must not drag the marker
+        w.phase='paused';const frozen=JSON.stringify(w);
+        advance(w,30);assert.equal(JSON.stringify(w),frozen);
+        w.phase='playing';advance(w,112);
+        assert.deepEqual(a.landing,spot);assert.equal(b.hp,hp);
+        advance(w,1);assert.equal(b.hp,hp-(inside?a.stats.damage:0));
+        advance(w,18);assert.equal(b.hp,hp-(inside?a.stats.damage:0));
+      }
+    }
+    for(const [x,z,dx,dz] of [[0,0,1,0],[4.6,0,-1,0],[4.6,2.8,-.7,-.7],[4.6,1.44,-1.29,-.53]]){
+      const close=encounter(id);
+      close.phase='playing';close.enemy.x=x;close.enemy.z=z;
+      close.player.x=x+dx;close.player.z=z+dz;
+      advance(close,1);assert.equal(close.enemy.clip,'Move');
+      advance(close,210);assert.equal(close.player.hp,100-close.enemy.stats.damage);
+    }
+  }
   if(id==='slag_tapper'){
     // The enemy faces -Z, the player +X. A graze's local +X therefore
     // maps to world -X or -Z respectively. Check every hit/miss sequence.
@@ -237,7 +278,7 @@ for(const [playerId,kit] of Object.entries(fighters)){
   w.phase='playing';
   e.cooldown=100;
   e.stats.poise=999;
-  e.x=p.x+1;e.z=p.z;
+  e.x=p.x+(kit.circle?kit.engage:1);e.z=p.z;
   advance(w,1,{...neutral,attack:true});
   assert.equal(p.clip,'Attack',playerId);
   advance(w,Math.ceil(kit.attack*60)+1);
@@ -247,7 +288,7 @@ for(const [playerId,kit] of Object.entries(fighters)){
   assert.equal(p.clip,'Dodge',playerId);
   advance(w,18);
   assert.equal(p.clip,'Idle',playerId);
-  e.x=p.x+1;e.z=p.z;e.hp=1;
+  e.x=p.x+(kit.circle?kit.engage:1);e.z=p.z;e.hp=1;
   e.cooldown=100;
   e.stats.poise=999;
   advance(w,1,{...neutral,attack:true});

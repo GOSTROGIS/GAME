@@ -10,6 +10,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  lissi_dell: [34, 2.35, 0, 2.15, 'The lantern panes turn. Dodge the golden stairs.', .59],
+  rolm_thaw: [44, 2.05, 0, 2.23, 'The block tilts in the tongs. Sidestep the ice.', .74],
+  evan_truss: [29, 2.05, 0, 2.22, 'Two taps overhead. Back away from the diagonal sweep.', .7],
+  neve_wren: [34, 2.48, 0, 2.16, 'Five ribbons spread. Retreat before they snap taut.', .75],
+  slate_vein_skitter: [33, 2.73, 0, 1.34, 'The throat stripe shines. Move off the slate.', .51],
+  understep_flitter: [36, 1.68, 37, 1.85, 'One wing taps the ceiling. Clear the next step.', .63],
+  brick_dust_borer: [45, 2.67, 0, 1.395, 'Brick dust falls in a circle. Get outside the rim.', {radius:.60,engage:2.16}],
+  floodchain_haunt: [47, 2.90, 27, 2.34, 'The chain pulls taut through the water. Cross the line.', .6],
   juna_hem: [39, 2.53, 0, 2.16, 'The chalk marks line up. Sidestep the surge.', .62],
   fira_clove: [41, 2.21, 0, 2.15, 'Fira tips the basket. Sidestep the lunging calico.', .8],
   otto_lint: [34, 1.72, 0, 2.16, 'Otto lifts the cup to listen. Sidestep the push.', .65],
@@ -246,13 +254,18 @@ export function yardEntry(row, group, model, review, ledger, revision) {
     return {time:frame/24,share,offset};
   });
   const pool = shape === 'ring';
-  const halfWidth = pool ? undefined : shape;
+  const halfWidth = typeof shape==='number' ? shape : undefined;
+  // {radius, engage} fixes a circle ahead of the actor. Reach is its far edge.
+  const circle = shape && typeof shape==='object' ? shape : undefined;
+  if(circle && !(Number.isFinite(circle.radius) && Number.isFinite(circle.engage) && circle.radius>0 &&
+    reach>2*circle.radius && circle.engage>reach-2*circle.radius && circle.engage<reach))
+    throw Error('Invalid landing circle for '+key);
   const brief = cue+' '+(grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each strike.' : halfWidth ? 'The gold lane locks when the attack begins.' :
-    pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
+    circle ? 'The amber circle locks when the attack begins.' : pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
     viewRadius,grazes,finalOffset,response:series?.response,
-    engage:reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
+    circle, engage:circle?.engage??reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
     frames, sha256:model.sha256,
     url:'https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+revision+'/actor-production/'+model.model
   };
