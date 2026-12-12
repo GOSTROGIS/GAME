@@ -1,0 +1,14 @@
+{
+  "actor": "damar_root",
+  "group": "people",
+  "modelSha256": "db9a4808f4880a34ede649e59ed36c7f952bbb246af28cae08370a4affb2b2f4",
+  "portraitSha256": "82fac41fbc92a25db4155940d78e5f076841abe53071dbc3308efd15dd6e4927",
+  "views": {
+    "front": "e6465b76fc59d3d08a3227f85ed4f4483d4c162132f17cad383ad3de42f4d964",
+    "side": "9b19d5771cd6bac2be12a084f57c37964f1b7060607bec12c7554afd9e28bcce",
+    "rear": "f0978a6ffd24a1e105cac663e000bd7a5e8bb64670e34c706cc5a5c64774daf9",
+    "combat": "50fb1c663fac39153f1ba717992dc1b4b5d1f842dcab18ec360a85aca720f0a0"
+  },
+  "reviewSha256": "cd593435ceb0aeb5b20429209b6b778e6fad4281049438c57c75327d51b69349",
+  "webglSha256": "3c0fded6f20360bc4d54f2cba665b095d7cd640f40250fbb0f143868e5210ace"
+}
