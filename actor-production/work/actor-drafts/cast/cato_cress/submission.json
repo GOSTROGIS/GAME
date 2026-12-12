@@ -1,0 +1,14 @@
+{
+  "actor": "cato_cress",
+  "group": "people",
+  "modelSha256": "b445aa2ce19243a3c4785a54320f0fdc75892f525e00c27f5853b34b1bbfd17d",
+  "portraitSha256": "e20121312df114555d1f54bbae12a68ab923e57dab108d115c43e97c8f59a3a7",
+  "views": {
+    "front": "202c8a520ad9f6f30499b4d760af1057fcded61f5b23ec05581294778accf3b6",
+    "side": "955c09dfbde29231f43d0649c4da7c4aaee469ffc0569d98476f8c5bffa6c469",
+    "rear": "c42faa6025c85cd8c797845c7760728ecc0ff5ead789e9d5357634bd472aabb1",
+    "combat": "60b27ea78926cc858529612cdafdd5271c6ac39635a2e843166769981ef8bfcd"
+  },
+  "reviewSha256": "3b5d0af5217af4735bf81abcd399b2046cf0b4204ac90477a04ff90c54dbe903",
+  "webglSha256": "5e5724f0a472ea95d3371e7a3aa3863112587d141cc59a7549f6543e5bc128b2"
+}

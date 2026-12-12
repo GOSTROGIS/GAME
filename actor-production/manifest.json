@@ -32027,8 +32027,8 @@
       "sha256": "51f97a0bd3e68ac12193fafce3d84fe2a15d93db36db1d72bc521cb509669ef2"
     },
     "work/actor-drafts/cast/cato_cress/cato-cress.glb": {
-      "bytes": 944176,
-      "sha256": "318e9f345157de81856cc9906f9a442f209b1d0662b20551949f819422b1041b"
+      "bytes": 13311224,
+      "sha256": "b445aa2ce19243a3c4785a54320f0fdc75892f525e00c27f5853b34b1bbfd17d"
     },
     "work/actor-drafts/cast/cato_cress/individual-design-views/concept.webp": {
       "bytes": 153086,
@@ -32043,16 +32043,16 @@
       "sha256": "e5d90f180ca5599c905f06718ddbb04d9c6343c606d59948305f22581b0ea749"
     },
     "work/actor-drafts/cast/cato_cress/individual-design-views/side.webp": {
-      "bytes": 7228,
-      "sha256": "8d43d0892889bdad82272af4f34776c8f45d51dcf838744b6f6228b8bfc6ed96"
+      "bytes": 62462,
+      "sha256": "955c09dfbde29231f43d0649c4da7c4aaee469ffc0569d98476f8c5bffa6c469"
     },
     "work/actor-drafts/cast/cato_cress/individual-design-views/rear.webp": {
-      "bytes": 8482,
-      "sha256": "bde5d43e22f618c45e2758765c0c012b4232996b126fbd9e2167c6e6b0b82369"
+      "bytes": 70030,
+      "sha256": "c42faa6025c85cd8c797845c7760728ecc0ff5ead789e9d5357634bd472aabb1"
     },
     "work/actor-drafts/cast/cato_cress/individual-design-views/combat.webp": {
-      "bytes": 9746,
-      "sha256": "0c178c5fd368dea0871a22ab31bc14f19180e3d9a4284ec169f6116eeb104900"
+      "bytes": 58000,
+      "sha256": "60b27ea78926cc858529612cdafdd5271c6ac39635a2e843166769981ef8bfcd"
     },
     "work/actor-drafts/bestiary/tinder_prowler/tinder-prowler.glb": {
       "bytes": 642664,
@@ -32891,8 +32891,8 @@
       "sha256": "aee4a15c19877e3d12e693f1a16926f2a73947caa02b82342bdd1057c6537b1b"
     },
     "work/actor-drafts/cast/cato_cress/webgl-pose-review.json": {
-      "bytes": 321,
-      "sha256": "d99cd8028a4f33c92c7c7b69c00cccd6d2b2189098096d2cdcf423b09162525e"
+      "bytes": 311,
+      "sha256": "1f40051126a3c23b94f1f4a42d23790d85beb85406001f361410e9a4798b5201"
     },
     "work/actor-drafts/bestiary/tinder_prowler/webgl-pose-review.json": {
       "bytes": 319,
@@ -35497,6 +35497,18 @@
     "work/actor-drafts/cast/bess_arn/individual-design-views/front.webp": {
       "bytes": 66528,
       "sha256": "14e9bd1beb2cf3ae1b30ea7387d7bfaec20357d854d96c1e1619e16c0b4ecd6a"
+    },
+    "work/actor-drafts/cast/cato_cress/visual-release.json": {
+      "bytes": 494,
+      "sha256": "3d3895dac2d21f23f9bb5ee07f49cfae6ee12594c5b22cf7748fdbf10d933bf3"
+    },
+    "work/actor-drafts/cast/cato_cress/submission.json": {
+      "bytes": 733,
+      "sha256": "0ee793f17e6c5dab52ba4d71613594f49fe9e932a84708b43a00aa6138c60f2b"
+    },
+    "work/actor-drafts/cast/cato_cress/individual-design-views/front.webp": {
+      "bytes": 75564,
+      "sha256": "202c8a520ad9f6f30499b4d760af1057fcded61f5b23ec05581294778accf3b6"
     }
   }
 }
