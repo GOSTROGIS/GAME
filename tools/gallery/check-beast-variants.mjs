@@ -91,6 +91,31 @@ try {
       camera.lookAt(center);
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
+      const cues = {
+        margin_nibbler:['Deckle','Manuscript ink'],
+        chapel_echo:['Empty chapel','Harmonic','Broken wave'],
+        organ_pipe_viper:['Brass flute','Bass stop','Reply'],
+        cloister_burrower:['Oxidised green glaze','Celadon'],
+        vault_waxwing:['Red wax','Stamp'],
+        chantry_threadworm:['Red cord','Twine','Dyed silk'],
+        bell_dust_bat:['Silver dust','Powder'],
+        vellum_spinner:['Silk'],
+      }[name] ?? [];
+      const protectedParts=[];
+      for (const cue of cues) {
+        const start=protectedParts.length;
+        for (const [mesh,original] of originals) {
+          [original].flat().forEach((material,i)=>{
+            if(material.name===cue) protectedParts.push({mesh,material,i});
+          });
+        }
+        if (protectedParts.length===start) throw Error('Missing warning material '+cue);
+      }
+      function checkCues() {
+        for(const {mesh,material,i} of protectedParts) {
+          if([mesh.material].flat()[i]!==material) throw Error('Recolored warning '+material.name);
+        }
+      }
       const sheet = document.createElement('canvas');
       sheet.width = size*5;
       sheet.height = (size+28)*Math.ceil((beastRegions.length+7)/5);
@@ -111,6 +136,7 @@ try {
       ctx.font='15px sans-serif';
       let index=1;
       function render(label) {
+        checkCues();
         renderer.render(studio,camera);
         if(label && save) {
           const x=(index%5)*size,y=Math.floor(index/5)*(size+28);

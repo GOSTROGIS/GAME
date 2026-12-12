@@ -15,6 +15,8 @@ Open a beast in the model viewer and select **Region** and **Tier**. The same co
 The Rook’s face shares a texture with the body. The shader follows the head joint to preserve that part of the painting. It uses the Runner’s pipe joints to keep the rising warning visible through each coat.
 [Close-up comparisons](cinderward-details.webp) show the iris, glowing pipe openings and furnace core under different coats. In the WebGL test those details retained their original pixels under both Cinderward IV and Dunmire III.
 
+The [Hollow Abbey comparison](abbey-details.jpg) shows the earlier coats on the left and the revised coats on the right. In Dunmire, the Burrower’s hinged tile keeps its original glaze and brass edge. In Cinderward, the Waxwing’s red seals stand out against the lava seams. The WebGL check tracks the original materials on these parts and other attack cues during animation and coat changes.
+
 ## Checking a new model
 
 The [material module](../site/fight/beast-variants.mjs) projects patterns from positions before skinning. They follow animation and work across texture seams. It keeps the painted contrast beneath the pigment. Separate eye, tooth and other detail materials can retain the original finish through their material names. Painted eyes that share a body texture receive the body pattern. Inspect the eyes and check rank visibility from the fight camera when approving a new animal.

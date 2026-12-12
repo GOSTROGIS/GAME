@@ -196,6 +196,17 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 // These studio labels have no anatomical keywords. Preserve glass flashes,
 // warning steam, eye highlights, and the original metals at the wing tips.
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
+const abbeyWarnings = {
+  'Celadon': ['Oxidised green glaze', 'Celadon', 'Earthenware', 'Worn brass'],
+  'Rippled mantle': ['Red cord', 'Dyed silk', 'Twine', 'Deep throat', 'Gloss', 'Striae'],
+  'Flight feathers': ['Red wax', 'Stamp', 'Burgundy', 'Old brass'],
+  'Silver patagium': ['Silver dust', 'Powder'],
+  'Abbey vellum': ['Silk'],
+  'Deckle': ['Deckle', 'Manuscript ink'],
+  'Abbey scales': ['Brass flute', 'Rolled brass', 'Pipe cavity', 'Bass stop', 'Reply'],
+  'Pall': ['Empty chapel', 'Standing air', 'Refracted rim', 'Harmonic', 'Broken wave'],
+};
+
 function createCoat(model) {
   model.updateWorldMatrix(true,true);
   const inverse = model.matrixWorld.clone().invert();
@@ -228,6 +239,12 @@ function createCoat(model) {
     }
   }
   if (names.has('Cooling crust')) protect.set('Garnet', /^Head$/);
+  // The Abbey warnings use the original paint even on a ranked coat.
+  // Scope common names such as Powder to the rig that uses them as a cue.
+  for (const [signature,details] of Object.entries(abbeyWarnings)) {
+    if (!names.has(signature)) continue;
+    for (const name of details) keep.add(name);
+  }
   // Measure rank height on the shell or torso, away from extended wings
   // and fins. Use the same rest-space position throughout each animation.
   const crest = names.has('Broken gray roofing slate') ? .795 :
