@@ -1,0 +1,14 @@
+{
+  "actor": "faron_lusk",
+  "group": "people",
+  "modelSha256": "590242dc1a44c7a78d33f803f4bf7ee81cf3447bee34f086786b8b0e729055ad",
+  "portraitSha256": "d486b84862ded9f68598054b354c9ebd0e8b5072741ea4a589d5d1b507770174",
+  "views": {
+    "front": "c9a0fcc87092fa83dec2287818f7f43896e7185b8f99bd5d9159c88c7b766f62",
+    "side": "145415e05f0b6e816e1475e999fe067ac9cc31651dadb6641d38056d4260f19a",
+    "rear": "6e3dbcab8ab4122c248a01c4ad7218aff6c790832fd39f6a0899cf30074511d7",
+    "combat": "ef4caec7c67f1f0414de2544c60feb7952724a1ddec480db252ac15c3c4a3df1"
+  },
+  "reviewSha256": "fe5da108c3c6d9b2aec67ab9070faec5570359225b5ba2d294ff0c9b07c0e23c",
+  "webglSha256": "96fcc9cb4e97707283b055156f6c2970113b6baf198e1f151f70baeedfcbb6a1"
+}

@@ -40705,6 +40705,42 @@
     "work/actor-drafts/bestiary/bilge_glutton/individual-design-views/combat.webp": {
       "bytes": 73982,
       "sha256": "13a6163ebc922e1edcf91669d1d6ccae7cb19d3b2cdb02275ba24c9fc7a14996"
+    },
+    "work/actor-drafts/cast/faron_lusk/faron-lusk.glb": {
+      "bytes": 8989760,
+      "sha256": "590242dc1a44c7a78d33f803f4bf7ee81cf3447bee34f086786b8b0e729055ad"
+    },
+    "work/actor-drafts/cast/faron_lusk/individual-design-views/concept.webp": {
+      "bytes": 125796,
+      "sha256": "d486b84862ded9f68598054b354c9ebd0e8b5072741ea4a589d5d1b507770174"
+    },
+    "work/actor-drafts/cast/faron_lusk/visual-release.json": {
+      "bytes": 319,
+      "sha256": "515aa4f0ca695394ab6a4aaf41b0116345b2610879ee4a3b18ab48bf8a4fc335"
+    },
+    "work/actor-drafts/cast/faron_lusk/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "623b08435eb733b8acae5995563faf893f502cc5940f858825e096b77d1c7e26"
+    },
+    "work/actor-drafts/cast/faron_lusk/submission.json": {
+      "bytes": 733,
+      "sha256": "1c79cd7d2a534962ed2108d94698bcefd2a2b7e1e74b853567d780ec7ea81bcd"
+    },
+    "work/actor-drafts/cast/faron_lusk/individual-design-views/front.webp": {
+      "bytes": 66208,
+      "sha256": "c9a0fcc87092fa83dec2287818f7f43896e7185b8f99bd5d9159c88c7b766f62"
+    },
+    "work/actor-drafts/cast/faron_lusk/individual-design-views/side.webp": {
+      "bytes": 53204,
+      "sha256": "145415e05f0b6e816e1475e999fe067ac9cc31651dadb6641d38056d4260f19a"
+    },
+    "work/actor-drafts/cast/faron_lusk/individual-design-views/rear.webp": {
+      "bytes": 64152,
+      "sha256": "6e3dbcab8ab4122c248a01c4ad7218aff6c790832fd39f6a0899cf30074511d7"
+    },
+    "work/actor-drafts/cast/faron_lusk/individual-design-views/combat.webp": {
+      "bytes": 59910,
+      "sha256": "ef4caec7c67f1f0414de2544c60feb7952724a1ddec480db252ac15c3c4a3df1"
     }
   }
 }
