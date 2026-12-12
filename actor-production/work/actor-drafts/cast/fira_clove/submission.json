@@ -1,0 +1,14 @@
+{
+  "actor": "fira_clove",
+  "group": "people",
+  "modelSha256": "9af28f785c4b4f71f7f470cd28d3a82683e969ea1599cf6b09b8627930d56356",
+  "portraitSha256": "6594c9c55b803e295bab00a18e02c10d7c0021a34c5993c3d3a9fbaede62b5cd",
+  "views": {
+    "front": "3d8bef1befe053fc51c2b01d482344e7f60519eb0ce4a07bcb649aadad7438bb",
+    "side": "4f2e0f18620d16266d441db4940c8052955c92b10da9a38ae3102318b7a409ca",
+    "rear": "e3446f4599ff297c747995e1b420fe648214d5bbcc61ac343bb9f6954bcb105b",
+    "combat": "5eb81cd92ae6862d260ccd3c9a6c9e83cc2a8612850e9edb94daed0da6a876f1"
+  },
+  "reviewSha256": "c9a48b10b8de695e09fd2e641144ec98aa7b198cac0f23a95c4122aeee0e162b",
+  "webglSha256": "c090af376042ce6767a38b93521fb50534ae6a0aab5a00566daa29887d9ba835"
+}
