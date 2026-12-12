@@ -1,0 +1,50 @@
+{
+  "sha256": "911c54598b59f44b9dfc694a0b12d9761a648fb5034eef03a96d805c3c64d619",
+  "joint": "Horn",
+  "stats": {
+    "Attack": [
+      10263,
+      12185,
+      14429,
+      6482
+    ],
+    "Hit": [
+      11098,
+      8538,
+      6657,
+      5818
+    ],
+    "Idle": [
+      6817,
+      6217,
+      7561,
+      7356
+    ],
+    "Move": [
+      9773,
+      8196,
+      10433,
+      10296
+    ],
+    "Victory": [
+      6834,
+      7797,
+      7802,
+      6741
+    ],
+    "Yield": [
+      9159,
+      12162,
+      12439,
+      12107
+    ]
+  },
+  "bones": 49,
+  "meshes": 14,
+  "sampledVertices": 25896,
+  "movedVertices": 5263,
+  "peakTravelInModelDiagonals": 0.044376772960603196,
+  "changedPixels": 828,
+  "modelPixels": 13369,
+  "animationClips": 6
+}
