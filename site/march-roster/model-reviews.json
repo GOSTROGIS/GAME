@@ -1,16 +1,16 @@
 {
   "bestiary/cinder_snout": {
-    "sha256": "a7bb33646af6c0eb95ee25f0a0137265f95da4455a272c37b30b7d8d65e2c192",
+    "sha256": "55bfcc4da3831e32f7556d90fcc07d05d4834602268b4c4bd02d8dce5128e423",
     "portraitSha256": "754e0cd1ecd0484ec57f56681296404f759ffd26e38a86cee89991ecc7d0b05b",
-    "silhouette": "Restores the squat head-forward charge, bristled shoulders, scorched face, true tusks and individual weight-bearing hooves.",
-    "rear": "The rear coat is inferred from the front painting. Individual hair clumps sit on the full back volume; painted banding remains visible in the rear angle.",
+    "silhouette": "Refit the four hooves to the diagonal charge. Two rooting dips and a short bound lead to the rush. Carved curved tusks, bristled brows and narrow ember eyes stay with the snout during both dips.",
+    "rear": "Reduced the central projection beneath the belly and separated the planted hind hooves. Horizontal paint banding remains under the rear guard hairs.",
     "views": {
-      "study": "ed24bbbf82fab01ebbccb1a35548117294a68d07d8f88773dfd232c2d8e64bee",
-      "side": "b02cccd82cb3de42afccb8af956c0fdd9898e6ffe24d80b5aed4f092ed80e2ee",
-      "rear": "1ac50231d554ff59c5aca0ea38a0772c4f05441b66a75b1ba41ec0f1c04210e8",
-      "combat": "a5f0261de3dc4ba0dc7449eb2ec4fedd22ca963aee515be479b16f4ffdd5f016"
+      "study": "012593bd04d2a3afb959f283172ed8b385be64e028087ba894d42455ac56cd94",
+      "side": "ec0de29b8ce895a55521cca6d9573ff67660fa9ad368d86a44d2be2237846631",
+      "rear": "fb5bd9dbb0142346daa772c27cccf05b335b3d0ee4541a5f135c3e04dd74daa8",
+      "combat": "cce45e92179a5afa69c589c69ad0b6dbd2f09b439c4c0cb93f445778b4073dea"
     },
-    "sheetSha256": "df6f1b9117ebe17488932dc3e6aeac53c427123871b019323875b46958ebdf14"
+    "sheetSha256": "dfd310948873372afba3ecf5df5a07c59c859d78f8441c3f6afcc1ea8469b0ac"
   },
   "cast/bodil_knell": {
     "sha256": "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93",

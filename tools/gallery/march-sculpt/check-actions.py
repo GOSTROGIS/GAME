@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "cinder_snout": (74, 20, 64, 15, 50, 38),
     "bodil_knell": (96, 38, 56, 20, 72, 52),
     "hearth_draft": (84, 32, 52, 16, 48, 40),
     "tallow_flutter": (72, 21, 54, 14, 46, 36),
@@ -39,6 +40,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "cinder_snout",
     "bodil_knell",
     "alma_tern",
     "joss_ell",
@@ -91,7 +93,9 @@ def sample(frame):
             deformed.data.vertices.foreach_get("co", coords)
             low = min(low, float(coords[2::3].min()))
         assert low >= -0.001, (name, frame, low)
-        if grounded:
+        if actor == "cinder_snout" and name == "Attack" and 32 <= frame <= 35:
+            assert 0.001 < low < 0.04, (name, frame, low)
+        elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
         b.name: tuple(x for row in b.matrix for x in row) for b in evaluated.pose.bones

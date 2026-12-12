@@ -56,6 +56,7 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         "fenn_kiver": 1.79,
         "mavis_latch": 1.48,
         "hearth_draft": 1.72,
+        "cinder_snout": 1.37,
         "bodil_knell": 2.0,
         "tallow_flutter": 0.68,
     }.get(path.name, 1.73)

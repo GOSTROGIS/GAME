@@ -13,6 +13,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Mavis Latch | afterward | latch.py | Head and Shutter.1 |
 | Bodil Knell | afterward | knell.py | Head and Clapper |
 | Hearth Draft | enemy | hearth.py | Head and Grate |
+| Cinder Snout | enemy | cinder.py | Head and Fore.1.Foot |
 | Cairn Rack | enemy | cairn.py | Head |
 | Bread Mite Swarm | enemy | mites.py | Nymph_4 and Head |
 | Shutter Gnawer | enemy | gnawer.py | Head and Tail curl |
@@ -42,6 +43,10 @@ ACTOR_REVIEW_BROWSER=$(command -v chromium) node "$studio/pose-check.mjs" . \
 ```
 
 For interactive editing, open the restored blend and run the sculpt script without the output argument. Save the result as a separate blend. The review renderer reimports the GLB and renders the front, profile, rear and arena angle. The arena angle shows a static silhouette. Check joint travel separately with the game loader. Compare all sides with the paintings and review the seams before using the studio submission and promotion steps.
+
+## Cinder Snout
+
+[Watch the two rooting scrapes and rush](../../../docs/animation/cinder-snout.gif). The restored candidate stands diagonally to the camera. Check the four ankle pivots from below, particularly the far forefoot that had no weights. The second dip ends around frame 30. All four feet leave the ground on frames 32–35, then the front hooves catch the weight. The return uses alternating diagonal pairs. Inspect the ember eyes under the bristled brows and the enamel ridges on the two curved tusks at full extension.
 
 ## Cairn Rack
 
@@ -97,7 +102,7 @@ for actor in alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done
