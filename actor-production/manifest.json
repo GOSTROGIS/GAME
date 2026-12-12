@@ -32175,8 +32175,8 @@
       "sha256": "746edc75a240a5e478487cf77de60f61d3881c4b125d39b387af21e9c049fe7e"
     },
     "work/actor-drafts/bestiary/sootpot_brute/sootpot-brute.glb": {
-      "bytes": 511108,
-      "sha256": "29e8a32220be6a9a76628e9dfe25a1b4a95799f9caf81bddf6f3b6d572850f69"
+      "bytes": 6099876,
+      "sha256": "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b"
     },
     "work/actor-drafts/bestiary/sootpot_brute/individual-design-views/concept.webp": {
       "bytes": 153924,
@@ -32191,16 +32191,16 @@
       "sha256": "1f0de048b555fec9b6e5bdd0606c7eaca73c358efd41d9eb6a62ae4864bbef68"
     },
     "work/actor-drafts/bestiary/sootpot_brute/individual-design-views/side.webp": {
-      "bytes": 6734,
-      "sha256": "dc02223f87b787b614d4c976c07b29febf4a50c2b8ad6e7f8ab9877d2c2531da"
+      "bytes": 59746,
+      "sha256": "05b03f09b1bd65307e92a0c6c4e4cce5d78c41477ae7cf085f5c2892ecafdb87"
     },
     "work/actor-drafts/bestiary/sootpot_brute/individual-design-views/rear.webp": {
-      "bytes": 8376,
-      "sha256": "1ac337a273575c29a8f74d2ea254aae0ec5f41ea507fa55b635f24c90490cb75"
+      "bytes": 104122,
+      "sha256": "44d4a2163ed93ab16346e315ae4435edd5846dfb04d3882ad261c7d9c87c5a6f"
     },
     "work/actor-drafts/bestiary/sootpot_brute/individual-design-views/combat.webp": {
-      "bytes": 11430,
-      "sha256": "f42e1242de249f23eeae7b041a5dd2c9944c2925856bc3a829b40be75a0f8b7e"
+      "bytes": 100530,
+      "sha256": "3e16771e78d84254b396c1edacaa6d8fa4d07740a72431fef994ae7788ecb7ee"
     },
     "work/actor-drafts/bestiary/tallow_flutter/tallow-flutter.glb": {
       "bytes": 8091752,
@@ -32911,8 +32911,8 @@
       "sha256": "95dede351b665b96db81175e950f1b79cc8f5161bfc066d25b132edbe963d233"
     },
     "work/actor-drafts/bestiary/sootpot_brute/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "3d9ae0e83d6521360a6d69138d6962fbe9fdedce6d1c0b8ec57b36cffe33e784"
+      "bytes": 309,
+      "sha256": "cba8f767d6fd15462eddfe872613862b98110b4e2affd86167e1e6c23dee11b4"
     },
     "work/actor-drafts/bestiary/tallow_flutter/webgl-pose-review.json": {
       "bytes": 315,
@@ -35533,6 +35533,18 @@
     "work/actor-drafts/bestiary/tinder_prowler/individual-design-views/front.webp": {
       "bytes": 72338,
       "sha256": "40d4dcee6add20b4b44c793e731bf2f18094290e44bfb1efaf67e72ebc0fc2d6"
+    },
+    "work/actor-drafts/bestiary/sootpot_brute/visual-release.json": {
+      "bytes": 444,
+      "sha256": "5f7e6f4a260ad9a07b90069166db790d3e6b67b2ca2a380ebffe4c063feaaa3c"
+    },
+    "work/actor-drafts/bestiary/sootpot_brute/submission.json": {
+      "bytes": 737,
+      "sha256": "4821f42e546c585aeb95c0fb1e0fd4eb6dace34fd4e13d7c100e3a406c39dd4a"
+    },
+    "work/actor-drafts/bestiary/sootpot_brute/individual-design-views/front.webp": {
+      "bytes": 113666,
+      "sha256": "e805dcbb911ad4e2516d74272e76e61bfde7a085b08d684486f42a1342375662"
     }
   }
 }

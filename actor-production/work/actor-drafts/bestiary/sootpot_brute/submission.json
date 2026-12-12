@@ -1,0 +1,14 @@
+{
+  "actor": "sootpot_brute",
+  "group": "enemies",
+  "modelSha256": "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b",
+  "portraitSha256": "9415e3de27c7495abb345a31ed182ed80706b9f5029890f7a4b8a9a6799cede7",
+  "views": {
+    "front": "e805dcbb911ad4e2516d74272e76e61bfde7a085b08d684486f42a1342375662",
+    "side": "05b03f09b1bd65307e92a0c6c4e4cce5d78c41477ae7cf085f5c2892ecafdb87",
+    "rear": "44d4a2163ed93ab16346e315ae4435edd5846dfb04d3882ad261c7d9c87c5a6f",
+    "combat": "3e16771e78d84254b396c1edacaa6d8fa4d07740a72431fef994ae7788ecb7ee"
+  },
+  "reviewSha256": "99f55d576222c4a598f8493629980d0d284fa8012ecdd2bf0ada704a29adbec6",
+  "webglSha256": "10dcfcda7981deed2814188d873eaa289a3247fd3cbd02800dd276d4d13d7678"
+}
