@@ -1,0 +1,14 @@
+{
+  "actor": "evan_truss",
+  "group": "people",
+  "modelSha256": "b69f2a078d6656e7deb479e6e4b35968494d029a9d9becd38ee04abfdc0567a9",
+  "portraitSha256": "e8c1bad54840d5faedeb64d5a1fb3d3095e25549f32d1380a71ce0ac8c97b396",
+  "views": {
+    "front": "79c009762b33d0c60dd2a3190ecc93628fae8db20ab69d3cae57ebb839df3550",
+    "side": "009c190c3a2c88bd81589c29063d92f196a0ad67717748d62182bfbaa3e78081",
+    "rear": "62b2d1ce29cac1051d043e8555a0724a5d06c300548a329a5315973d21bcaac8",
+    "combat": "3e9db91e60fd6b8696f392cb2c1808fd11125d3421f1d0abf678659073417eb6"
+  },
+  "reviewSha256": "8eb943bd2f991a4e4dc1180d9f907f9efc2113525d255a26490b2f648367d394",
+  "webglSha256": "8f8021fbadeab8ab7eabc62c7d45f25861d1b68ba82ecafc7843c2b26167577c"
+}
