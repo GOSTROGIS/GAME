@@ -42181,6 +42181,42 @@
     "work/actor-drafts/bestiary/cartshade_harrier/individual-design-views/combat.webp": {
       "bytes": 39924,
       "sha256": "42030e62a0f8b32c25643e7b0fcd8ec3677c9b25e262648dad3e1b78d81e7140"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/road-ribbon-serpent.glb": {
+      "bytes": 6090172,
+      "sha256": "57dfe80fb56b610f58a10b52b8c139a020884e2e02ded68b52ce7952ae49c37d"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/individual-design-views/concept.webp": {
+      "bytes": 145980,
+      "sha256": "c222e41c485c6d6bd60bbac95a20a1f33f6eb976d8d31f7437b9b6525374dc2c"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/visual-release.json": {
+      "bytes": 336,
+      "sha256": "7a5c45e0a09040a92e4c814fa13e3eae76eb703470680820d7c1acb4aae460df"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/webgl-pose-review.json": {
+      "bytes": 308,
+      "sha256": "1910745356b301638e8b60b28ee3f649a3d13f26b325db0c3c8c8caa505ef2c5"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/submission.json": {
+      "bytes": 743,
+      "sha256": "66c15de77c573ae18f50f8acc662cbd04ce28068f924a411bddc6428a81806c4"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/individual-design-views/front.webp": {
+      "bytes": 70458,
+      "sha256": "e98d2f42f1488eb94d896241eba5136bb124fa948ef42fc5131ee6fb2968ec15"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/individual-design-views/side.webp": {
+      "bytes": 60158,
+      "sha256": "17f3b73b299dcf7959bf0fec2408b383e92b745b46a3f412b78a5107ae268fa2"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/individual-design-views/rear.webp": {
+      "bytes": 66848,
+      "sha256": "b228fa419c6bf7cdf193740645075d5085d7d7274c15d5a72cb5bc85b9c77a4b"
+    },
+    "work/actor-drafts/bestiary/road_ribbon_serpent/individual-design-views/combat.webp": {
+      "bytes": 74904,
+      "sha256": "5af4c80f4022654139bd328d7b1580cd2e0153b2b4f35f28c3404077b2d9556f"
     }
   }
 }
