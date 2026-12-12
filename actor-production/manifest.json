@@ -43585,6 +43585,42 @@
     "work/actor-drafts/register/vessa_spurway/courtyard/submission.json": {
       "bytes": 903,
       "sha256": "b76d61e7d8f5d0ccd111686069b1305e8ce7a97c7738a0ef4333e66811f2ca7d"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/model.glb": {
+      "bytes": 16292644,
+      "sha256": "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/review.json": {
+      "bytes": 462,
+      "sha256": "a79de33b978c387cdafca5f2f3d300e57087a2898e671dbea83089305c7f3d29"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "5bce5dc9701931a929b7e8b9b58a2902a605981572a1554891eb30dd5a22482e"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "c9e0b95497972232bea84df04924c778370bd4c2a6f830f388ab470b47566be6"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/front.webp": {
+      "bytes": 70654,
+      "sha256": "77cfe2ea0e36142cd61a4748eb82c4680203bc0dd7791fac012c370888ec775f"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/side.webp": {
+      "bytes": 65800,
+      "sha256": "1116fca6576364dd956044c09d313024204221b57330621e0a469bcf57776f7c"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/rear.webp": {
+      "bytes": 64118,
+      "sha256": "c457d354489507e1242a404db30ec9381a194d1f6afd8789e4b7ade035893234"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/combat.webp": {
+      "bytes": 70456,
+      "sha256": "cad1961e27312588bf5181cd8220ea971f11f13474f7f7734e47d2fa3c77e012"
+    },
+    "work/actor-drafts/register/halon_breck/courtyard/submission.json": {
+      "bytes": 937,
+      "sha256": "d361a322ab1b1ada650583c413548501746152876aedccb950e4bf0af0eb1f60"
     }
   }
 }

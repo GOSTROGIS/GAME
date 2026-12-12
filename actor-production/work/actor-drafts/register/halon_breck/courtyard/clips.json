@@ -1,0 +1,50 @@
+{
+  "sha256": "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7",
+  "joint": "Wax",
+  "stats": {
+    "Attack": [
+      12324,
+      15700,
+      15071,
+      12577
+    ],
+    "Hit": [
+      14227,
+      14258,
+      12605,
+      11481
+    ],
+    "Idle": [
+      11884,
+      11426,
+      10952,
+      12939
+    ],
+    "Move": [
+      13220,
+      12571,
+      12304,
+      12250
+    ],
+    "Victory": [
+      12679,
+      11930,
+      11938,
+      12685
+    ],
+    "Yield": [
+      13345,
+      14618,
+      16494,
+      17200
+    ]
+  },
+  "bones": 42,
+  "meshes": 25,
+  "sampledVertices": 103621,
+  "movedVertices": 3496,
+  "peakTravelInModelDiagonals": 0.008505554816295178,
+  "changedPixels": 76,
+  "modelPixels": 13330,
+  "animationClips": 6
+}
