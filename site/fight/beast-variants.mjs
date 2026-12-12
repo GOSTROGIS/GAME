@@ -50,6 +50,7 @@ uniform vec3 coatShade;
 uniform vec3 coatBody;
 uniform vec3 coatLight;
 uniform float coatBars;
+uniform float coatCrest;
 uniform vec3 coatMetal;
 
 float hideHash(vec3 p) {
@@ -145,7 +146,7 @@ void applyHide(inout vec3 albedo, inout vec3 glow, inout float rough) {
     float streak = hideNoise(vHide*vec3(47.,9.,47.));
     float y = vHeight-.18*abs(vHide.x)+.053*sin(15.*vHide.z+3.*vHide.x)
               +.097*(crest-.5)+.055*(streak-.5)+.021*(fine-.5);
-    float band = (y-.59)/.089 + (coatBars-1.)*.5;
+    float band = (y-coatCrest)/.089 + (coatBars-1.)*.5;
     float nearest = clamp(floor(band+.5),0.,coatBars-1.);
     float pigment = smoothstep(.21,.53,.63*streak+.37*fine);
     float width = .09 + .27*streak;
@@ -197,7 +198,13 @@ function createCoat(model) {
   const size = box.getSize(box.min.clone());
   const center = box.getCenter(box.min.clone());
   const scale = Math.max(size.x,size.y,size.z,1e-5);
-  const uniforms = { coatAspect: {value:scale/Math.max(size.y,1e-5)} };
+  // Knucklelatch carries the roof across its upper third. Lower bands
+  // disappear into the claw joints from the elevated yard camera.
+  const shell = parts.some(({original})=>[original].flat().some(m=>m?.name==='Broken gray roofing slate'));
+  const uniforms = {
+    coatAspect: {value:scale/Math.max(size.y,1e-5)},
+    coatCrest: {value:shell ? .795 : .59},
+  };
   const clones = [];
   for (const {mesh,original,transform} of parts) {
     transform.setPosition(center.clone().setFromMatrixPosition(transform).sub(center));
