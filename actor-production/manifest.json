@@ -43117,6 +43117,42 @@
     "work/actor-drafts/bestiary/vellum_tortoise/courtyard/submission.json": {
       "bytes": 897,
       "sha256": "63bf4bdc52fb97a02e66a93358eaa53bd26d00fcc1312cf131a58f73b6e44a94"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/model.glb": {
+      "bytes": 28587408,
+      "sha256": "2eefb34efdb6162565dd4f695e002ad5c72f1735c992570fabe91d865167188d"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/review.json": {
+      "bytes": 462,
+      "sha256": "d9474fc3b6f432efd8bfba6eb0c8b6f41a81f4fd8c01e25a862ef565c8b0ddd8"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "06bc762d67981a27d48dc9531f78d017779cd1003b2afc462863fb316ea4c760"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/clips.json": {
+      "bytes": 766,
+      "sha256": "27843767c86044323f29d67f00e12e5b057bbab30c802d19b33359e30dfc1b67"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/front.webp": {
+      "bytes": 102346,
+      "sha256": "7130237507000b1bf47ef3eedd06ab7be211675ec813cf99d25ea09773e460ef"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/side.webp": {
+      "bytes": 79660,
+      "sha256": "e3d7ca2edf7e1c40671a5ba37ef80e96a34caa95c06bc859055353974a6c99c8"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/rear.webp": {
+      "bytes": 88802,
+      "sha256": "2cd279f542732352b6b5dc33ceaac11d735b3dcebe15fe48745f690675b04c15"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/combat.webp": {
+      "bytes": 87818,
+      "sha256": "e6939ce6f160b8ba9657e752f11da52965e461b49f513befa1747f29da9694b0"
+    },
+    "work/actor-drafts/register/mother_ossua/courtyard/submission.json": {
+      "bytes": 936,
+      "sha256": "2ae4eff34e2c2a006e7c07a51262e282120072d9a0d95f6783ecd362a1bc4e59"
     }
   }
 }
