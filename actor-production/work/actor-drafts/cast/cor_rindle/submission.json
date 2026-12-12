@@ -1,0 +1,14 @@
+{
+  "actor": "cor_rindle",
+  "group": "people",
+  "modelSha256": "bb8ce8f9f0d7ce8714f80680c411349aa4df74687ea02288f947a93d83a86f9f",
+  "portraitSha256": "57cf48b9d18a71f8f60abfbbe840656711caf68001ffe9ad9915f89ed47e5c1f",
+  "views": {
+    "front": "e75e66097db6482e2a64727465b7658aa80fe577e9a24c690c9fc321f2b006c6",
+    "side": "0fb4c0f2e9b530db84e9cb006f48ff3be9fd8ac8045f2c185fbb642fa6d41488",
+    "rear": "a180f3cd5a8ddb582a0b25938c7c59f8dabbcfb8c6eb89fc0e19e286227ad432",
+    "combat": "0920d6ec07317ebb4d13dea842ec2f56ac660a51ff68985dbc4bfd3c48c1ecab"
+  },
+  "reviewSha256": "36cd346e1d09af8a868b4518ffe369d11a12c975aaff3468866bbaca751d1db7",
+  "webglSha256": "50568f3e1d0ba18a667c0d4163e4f8ecf58979b5bc93ea456dbb830277cd48d0"
+}
