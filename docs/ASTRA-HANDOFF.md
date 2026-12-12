@@ -1,0 +1,25 @@
+# Cloud handoff for The Hollow March
+
+## Prompt for Astra 6.3
+
+Continue The Hollow March's Blender model production and GitHub Pages gallery entirely from GitHub. Start with [the live gallery](https://gostrogis.github.io/GAME/), [the Sill Yard](https://gostrogis.github.io/GAME/fight/?opponent=vesper-cant), and the three studio repositories below. Clone with Git LFS, run each studio's `python3 studio.py verify`, then restore one actor and open its editable Blender scene using the README. All source art, rigged candidates and review evidence needed for this workflow are downloadable. Use the cloud environment's own GitHub credentials for writes.
+
+Prioritize Alma Tern, Joss Ell and Mavis Latch. Compare each candidate with its painted design, the earlier polished sculpts, and the best available custom stage. Correct the silhouette from the side and behind, facial structure and hair, fingers gripping props, and clothing deformation. Pose the actual exported GLB in the game loader. Publish each actor when its four rendered views and joint test pass and you have inspected its appearance. Continue through all 100 factionless people, 100 generic enemies, and 20 Afterward mutants. Give each beast a distinct anatomy within its family. Preserve all 20 saints, their 20 beasts, and both selectable Sill Yard opponents, including Vesper's animated wing tell and dodgeable attack.
+
+Commit as you go. Use each studio's `studio.py submit` and `promote.py` to pass approved submissions into GAME's `actor-production` branch and prepare a pull request against GAME main. Synchronize with other contributors before updating shared manifests. Run the gallery and project checks, watch the Pages deployment, and open each published profile, art sheet and model at its public URL. Report commit IDs, tested behavior and remaining visual issues after each batch.
+
+## GitHub workspaces
+
+| Workspace | Responsibility |
+| --- | --- |
+| [Factionless studio](https://github.com/GOSTROGIS/GAME-factionless-studio) | 100 unaffiliated individuals, portraits, editable game models and costume studies |
+| [Enemy studio](https://github.com/GOSTROGIS/GAME-enemy-studio) | 100 enemy types, distinct anatomy and rigs; Cinder Snout is a worked submission |
+| [Afterward studio](https://github.com/GOSTROGIS/GAME-afterward-studio) | 20 named plague mutants, custom anatomy, Mavis's reconstruction and Bodil Knell's worked submission |
+| [GAME main](https://github.com/GOSTROGIS/GAME) | Canon, playable game, gallery review ledger, Pages build and deployment |
+| [Production archive](https://github.com/GOSTROGIS/GAME/tree/019342f50121f48b47579ab2a8773a0ef85976b6/actor-production/work/march-handoff) | 220 portable per-actor packages, historical production scripts, artwork and intermediate sculpts |
+
+## Checkpoint
+
+At gallery commit `1e00181c`, Pages contained 436 paired profiles. Within the new March roster, 10 factionless people, 10 enemies and all 20 mutants had public profiles. Cinder Snout and Bodil Knell had individually reviewed replacement sculpts. The other 38 public March models carried the initial-blockout label. A further 180 actors had studio packages awaiting public release. Every one of the 220 candidates had an individual painting, four rendered angles, a skinned GLB, and a hash-matched runtime pose test. Visual approval remains an individual decision documented in [the review ledger](../site/march-roster/model-reviews.json).
+
+For a missing feature, inspect the actual meshes first. Prior review found that Hearth Draft lost its fire grate, Cairn Rack lost the branching antlers visible in its painting, and Tallow Flutter's wings fused in profile. For the plague mutants, check for a separate `afterward-studio/<id>/model.glb` in the restored package before reworking the earlier candidate. For newly published profiles update the art roster counts. GAME's Pages workflow uses `/GAME/` and its playable build has a separate entry point.
