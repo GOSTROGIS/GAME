@@ -36097,6 +36097,42 @@
     "work/actor-drafts/bestiary/rutted_ripper/individual-design-views/combat.webp": {
       "bytes": 65448,
       "sha256": "dd3d74231d5c969bb91f092bea0fb72e0d0b2f7937155a4335fac43666fdc369"
+    },
+    "work/actor-drafts/cast/eris_holt/eris-holt.glb": {
+      "bytes": 11098040,
+      "sha256": "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d"
+    },
+    "work/actor-drafts/cast/eris_holt/individual-design-views/concept.webp": {
+      "bytes": 164364,
+      "sha256": "059abd6f4f26cd0f85ad5723a1b4f0aaddb8437e9f8e6f70494308719175863b"
+    },
+    "work/actor-drafts/cast/eris_holt/visual-release.json": {
+      "bytes": 436,
+      "sha256": "d3d334a52291896475c7c3de5ff958f7ce6b117e44d473f207cbbbfaba4241c8"
+    },
+    "work/actor-drafts/cast/eris_holt/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "dab40803f60a04b55ada8c3514e5befd42090f32f5d74cf394e44c81c9823255"
+    },
+    "work/actor-drafts/cast/eris_holt/submission.json": {
+      "bytes": 732,
+      "sha256": "90218c2e1c27849883cc3a405c0c02ef3a3abe0de05601cc2d49713a0ea6aca3"
+    },
+    "work/actor-drafts/cast/eris_holt/individual-design-views/front.webp": {
+      "bytes": 83670,
+      "sha256": "12b9ce6f31bd64f84764e447aab858d4e5c48303e29f2a238dd873ce5da7a96d"
+    },
+    "work/actor-drafts/cast/eris_holt/individual-design-views/side.webp": {
+      "bytes": 70222,
+      "sha256": "64a0aaab286e9a0e498dba1f609e33cebb86253b41e3cb416509300dd71ecd17"
+    },
+    "work/actor-drafts/cast/eris_holt/individual-design-views/rear.webp": {
+      "bytes": 77448,
+      "sha256": "6339b2485f507c24a9a8156594bab9fece6cd070b501ce5b1419590012fe5aa4"
+    },
+    "work/actor-drafts/cast/eris_holt/individual-design-views/combat.webp": {
+      "bytes": 75878,
+      "sha256": "fa0c60e7e1a2bcd99a69777b7ff75bade91fc856009d4d38353bbde1b1182f87"
     }
   }
 }

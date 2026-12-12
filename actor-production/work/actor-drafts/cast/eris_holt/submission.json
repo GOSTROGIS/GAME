@@ -1,0 +1,14 @@
+{
+  "actor": "eris_holt",
+  "group": "people",
+  "modelSha256": "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d",
+  "portraitSha256": "059abd6f4f26cd0f85ad5723a1b4f0aaddb8437e9f8e6f70494308719175863b",
+  "views": {
+    "front": "12b9ce6f31bd64f84764e447aab858d4e5c48303e29f2a238dd873ce5da7a96d",
+    "side": "64a0aaab286e9a0e498dba1f609e33cebb86253b41e3cb416509300dd71ecd17",
+    "rear": "6339b2485f507c24a9a8156594bab9fece6cd070b501ce5b1419590012fe5aa4",
+    "combat": "fa0c60e7e1a2bcd99a69777b7ff75bade91fc856009d4d38353bbde1b1182f87"
+  },
+  "reviewSha256": "5881dd9c7442e5fbebb48c1084ee01cd1ed58bb86e763f52d7ee1802fae1e85a",
+  "webglSha256": "766a3e882ef0ca96e8af62b5e518ec105d2959a6f7057ddb662c07d67133d4d2"
+}
