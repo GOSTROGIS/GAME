@@ -1,5 +1,5 @@
 {
-  "revision": "460be8af1852d592363efdb96bafb85bf5f81639",
+  "revision": "ce14441461943a54ba6aacf0a4be0e3331c0b031",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4403,24 +4403,24 @@
     },
     "cast/alma_tern": {
       "model": "work/actor-drafts/cast/alma_tern/alma-tern.glb",
-      "bytes": 3403172,
-      "sha256": "b00339c21c0ce7132f9ce178f39013b54d19e6eb71ac469c01cd0b7ef353cd9d",
+      "bytes": 4169708,
+      "sha256": "f0f2dff19df8bdc076179b793ec6e2875f26155b69d6a52ef631a9bdea0224b5",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "e5cec6ca2152b5a03493daf6bab244ac6cda12e2",
-        "timestamp": 1797074855
+        "commit": "aa48fac9c5521f5ed6d004612b33a23a38424c4e",
+        "timestamp": 1797080838
       }
     },
     "cast/joss_ell": {
       "model": "work/actor-drafts/cast/joss_ell/joss-ell.glb",
-      "bytes": 6212872,
-      "sha256": "4921086074570536e90401877f15b8b0c8bf5c22af496f3ff8c1a0a4523ab96a",
+      "bytes": 7407684,
+      "sha256": "fa3e777abe534845c870b421c487d6c019ac65a8c7324fbb8ef2b85bdc334e9d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "a3dc90207e262641dde48e0021b47b9398985f2a",
-        "timestamp": 1797075555
+        "commit": "ce14441461943a54ba6aacf0a4be0e3331c0b031",
+        "timestamp": 1797081065
       }
     },
     "bestiary/cinder_snout": {
@@ -4623,13 +4623,13 @@
     },
     "cast/mavis_latch": {
       "model": "work/actor-drafts/cast/mavis_latch/mavis-latch.glb",
-      "bytes": 4911644,
-      "sha256": "5f9e06d1562a7de412ae51bcb4f97b17a82433e9ae2192ce2cb345e1c4601d92",
+      "bytes": 5159512,
+      "sha256": "a0c70b9b0eccfe56a4293741cc4b1fe51609f24d2341babc795928edcb4e7d50",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "460be8af1852d592363efdb96bafb85bf5f81639",
-        "timestamp": 1797080446
+        "commit": "c5f35db199cc93ea0ae6afac740d20cee4ff9ed3",
+        "timestamp": 1797080986
       }
     },
     "cast/harl_tench": {

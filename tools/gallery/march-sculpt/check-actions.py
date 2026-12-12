@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "alma_tern": (78, 26, 38, 15, 46, 38),
+    "joss_ell": (70, 24, 32, 14, 50, 34),
     "mavis_latch": (88, 32, 44, 17, 60, 42),
     "chimney_kite": (84, 22, 46, 16, 48, 40),
     "rooftile_lurker": (72, 18, 38, 13, 36, 30),
@@ -33,23 +35,46 @@ for track in rig.animation_data.nla_tracks:
     track.mute = True
 
 
-grounded = actor in {"una_dorr", "halric_penn", "mavis_latch"}
+grounded = actor in {"alma_tern", "joss_ell", "una_dorr", "halric_penn", "mavis_latch"}
 if grounded or actor in {"chimney_kite", "rooftile_lurker"}:
-    (body,) = [
-        o for o in scene.objects if o.type == "MESH" and o.find_armature() == rig
+    bodies = [
+        (o, np.empty(len(o.data.vertices) * 3, dtype=np.float32))
+        for o in scene.objects
+        if o.type == "MESH" and o.find_armature() == rig
     ]
-    coords = np.empty(len(body.data.vertices) * 3, dtype=np.float32)
+    assert bodies
 else:
-    body = None
+    bodies = []
+
+
+grips = {
+    "alma_tern": [("Hand.-1", "Bread peel")],
+    "joss_ell": [("Hand.1", "Glazier sash")],
+    "mavis_latch": [("Hand." + s, "Shutter." + s) for s in ("1", "-1")],
+}.get(actor, [])
 
 
 def sample(frame):
     scene.frame_set(frame)
-    evaluated = rig.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    if body is not None:
-        deformed = body.evaluated_get(bpy.context.evaluated_depsgraph_get())
-        deformed.data.vertices.foreach_get("co", coords)
-        low = float(coords[2::3].min())
+    graph = bpy.context.evaluated_depsgraph_get()
+    evaluated = rig.evaluated_get(graph)
+    # Independently keyed hands and hinged props must share a rigid transform.
+    for hand, prop in grips:
+        a, b = evaluated.pose.bones[hand], evaluated.pose.bones[prop]
+        rest = a.bone.matrix_local.inverted() @ b.bone.matrix_local
+        delta = a.matrix.inverted() @ b.matrix - rest
+        assert max(abs(x) for row in delta for x in row) < 1e-4, (
+            name,
+            frame,
+            hand,
+            prop,
+        )
+    if bodies:
+        low = float("inf")
+        for body, coords in bodies:
+            deformed = body.evaluated_get(graph)
+            deformed.data.vertices.foreach_get("co", coords)
+            low = min(low, float(coords[2::3].min()))
         assert low >= -0.001, (name, frame, low)
         if grounded:
             assert low < 0.001, (name, frame, low)
@@ -78,6 +103,8 @@ for name, count in timings.items():
         if max(distance(f[bone], first[bone]) for f in frames) > 0.001
     }
     assert "Head" in moving, (name, moving)
+    if name == "Attack":
+        assert all(prop in moving for hand, prop in grips), (name, moving)
     if actor == "bread_mite_swarm":
         assert all("Nymph_" + str(i) in moving for i in range(11)), (name, moving)
     if name in ("Idle", "Move", "Attack", "Hit"):

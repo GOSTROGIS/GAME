@@ -4,12 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
-| Alma Tern | factionless | alma.py | Head |
+| Alma Tern | factionless | hearthmere.py | Head and Bread peel |
 | Mira Croft | factionless | trades.py | Head and Hand.-1 |
 | Una Dorr | factionless | market.py | Head and Implement |
 | Halric Penn | factionless | market.py | Head and Mailbag |
 | Fenn Kiver | factionless | trades.py | Head and Hand.-1 |
-| Joss Ell | factionless | studio-heads.py | Head |
+| Joss Ell | factionless | hearthmere.py | Head and Glazier sash |
 | Mavis Latch | afterward | latch.py | Head and Shutter.1 |
 | Hearth Draft | enemy | hearth.py | Grate |
 | Cairn Rack | enemy | cairn.py | Head |
@@ -66,16 +66,20 @@ For interactive editing, open the restored blend and run the sculpt script witho
 
 [Watch the double knock and opening](../../../docs/animation/mavis-latch.gif). Run latch.py on the restored studio blend. It runs studio-heads.py first, then binds the brass pulls to the shutter hinges and the pleated bib between the inner face and the chest. Check both hands on frames 18–26 of Attack. The gallery model carries all six actions.
 
-## Hearthmere traders
+## Hearthmere trades
+
+Run hearthmere.py on each restored studio scene. It builds on alma.py and studio-heads.py. [Alma’s sweep](../../../docs/animation/alma-tern.gif) takes 38 frames. Inspect her cuff at the high point and the heel of the peel during recovery. [Joss’s brace](../../../docs/animation/joss-ell.gif) takes 32 frames. Check the grip along the sloping rail, the turned coat edge behind the window and the rear calf beneath the hem.
+
 
 [Una Dorr](https://gostrogis.github.io/GAME/models/?entry=cast%2Funa_dorr) carries the crescent peel in her hand. [Halric Penn](https://gostrogis.github.io/GAME/models/?entry=cast%2Fhalric_penn) carries a folded letter and a case that swings from a separate control. Select View in 3D and use the animation selector and scrubber to check the grips and follow-through. Both are gallery actors. Their attack actions have no assigned Sill Yard encounter.
 
 ## Check exported actions
 
-Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker and Kite are checked for floor penetration. The two traders also have a one-millimetre floor contact check on every frame of the evaluated mesh. Victory and Yield intentionally hold their last pose.
+Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker and Kite are checked for floor penetration. The four traders and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
 
 ```sh
-for actor in una_dorr halric_penn; do
+blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/mavis_latch/model.glb || exit 1
+for actor in alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done

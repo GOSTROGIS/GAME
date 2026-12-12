@@ -16,6 +16,43 @@ cord = material("Worn cord", (0.104, 0.05, 0.028))
 dark = material("Shadow linen", (0.037, 0.015, 0.012))
 wine = material("Ox blood", (0.137, 0.028, 0.019))
 
+# The interior backing repeats the painting of the little face when the doors
+# open. Line the recess in pleated dark cloth below a curved lintel.
+brush.bone = "Spine"
+
+
+def recess(t, v):
+    a = (t - 0.5) * pi
+    return V(
+        (
+            0.078 + 0.224 * sin(a),
+            -0.107 + 0.064 * (1 - cos(a)) + 0.005 * cos(48 * a),
+            0.779 + 0.38 * v - 0.035 * sin(a) ** 2,
+        )
+    )
+
+
+brush.grid("Lined recess", recess, 128, 18, dark)
+for j in range(3):
+
+    def arch(t):
+        a = (t - 0.5) * pi
+        return V(
+            (
+                0.078 + 0.204 * sin(a),
+                -0.126 + 0.04 * (1 - cos(a)),
+                1.156 - 0.016 * j - 0.038 * sin(a) ** 2,
+            )
+        )
+
+    brush.tube(
+        "Arched lintel",
+        arch,
+        lambda t: 0.005 if j == 2 else 0.012,
+        brass if j == 2 else cord,
+        54,
+    )
+
 # A gathered cowl spans the recess, moving with the inner face at its narrow end.
 brush.bone = "Inner face"
 
