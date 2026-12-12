@@ -1,0 +1,14 @@
+{
+  "actor": "bog_lantern_fly",
+  "group": "enemies",
+  "modelSha256": "a8832c0f5aaba4d441bd7e100912a3b6df0a606339ae673d61a44c13a1bf9fda",
+  "portraitSha256": "6bde94ac43552ea50348f1e1cd004f8b356d21ff07c184604b1985621ce05209",
+  "views": {
+    "front": "97f9c8623862a1f835dced2f045f8a0939d0bfd47286752c10e6a3e112136a00",
+    "side": "7a8953b1b48578107bc7421b3c0b44475e8c02ef70c2cd5ad511585776a5bd77",
+    "rear": "e90ceb221264dae4dcdb838b4641ef6daa790a93df85ebd17f84ef754a1a89f0",
+    "combat": "34e730879c2cc1652cccbf81156c11a0e294f6243ba7f7b002fbd8feaae6ef85"
+  },
+  "reviewSha256": "136de846485e7105e1b785b9381c3dacba2e9e2300d356c21a341443aaf566d4",
+  "webglSha256": "7bcba7f653e926b248076b0356802a13c1ef6fb848ae119ca5b804cb4b0a676d"
+}
