@@ -238,7 +238,7 @@ async function boot(){
   };
   selectFighter();
   let last=performance.now(),acc=0;
-  let outcomeTime=0,marks=0,awarded;
+  let outcomeTime=0,marks=0,awarded,preview=0;
   function frame(now){
     const elapsed=(now-last)/1000,dt=Math.min(.06,elapsed);last=now;
     if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);queued.attack=queued.dodge=false;acc-=1/60;}}
@@ -254,12 +254,23 @@ async function boot(){
     const focusZ=holy?Math.min(-.7,midZ):midZ;
     const eyeHeight=holy?.85:.63;
     const half=Math.max(holy?3.35:2.7, (Math.abs(p.x-e.x)*.5+1.6)/aspect,Math.abs(p.z-e.z)*.34+1.9);
-    camera.left=-half*aspect;camera.right=half*aspect;camera.top=half;camera.bottom=-half;camera.updateProjectionMatrix();
-    camera.position.set(midX,7.2,focusZ+8.9);camera.lookAt(midX,eyeHeight,focusZ);
-    if(world.phase==='ready'){
-      const shift=half*(aspect<1?.42:.22);
-      camera.top-=shift;camera.bottom-=shift;camera.updateProjectionMatrix();
+    // Present the March silhouettes in three-quarter view on either side of
+    // the briefing. Blend back to gameplay facing before the first attack.
+    preview=world.phase==='ready'?1:Math.max(0,preview-4*animationStep);
+    const weight=preview*preview*(3-2*preview);
+    let lift=half*(aspect<1?.42:.22);
+    if(e.stats.key){
+      lift=T.MathUtils.clamp(half-.88-.76*e.stats.height,-half*.2,half*.24);
+      if(fighter&&weight){
+        const spread=weight*T.MathUtils.clamp(half*aspect*.52-2.4,0,1.1);
+        hero.root.position.x-=spread;
+        fighter.root.position.x+=spread;
+        fighter.root.rotation.y+=.74*weight;
+      }
     }
+    camera.left=-half*aspect;camera.right=half*aspect;
+    camera.top=half-lift*weight;camera.bottom=-half-lift*weight;camera.updateProjectionMatrix();
+    camera.position.set(midX,7.2,focusZ+8.9);camera.lookAt(midX,eyeHeight,focusZ);
     lane.visible=!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
     lane.position.set(e.x,0,e.z);lane.rotation.y=e.angle;
     fill.material.opacity=e.hitDone?.86:.19+.25*Math.min(1,e.age/e.stats.impact);
