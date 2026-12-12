@@ -42613,6 +42613,42 @@
     "work/actor-drafts/cast/tollin_fern/individual-design-views/combat.webp": {
       "bytes": 56762,
       "sha256": "7b6d2f3d90fd520f5b3b1a8d16da5056d730cfff7c34f7b79a3b668e9fe09af3"
+    },
+    "work/actor-drafts/cast/yetta_crowl/yetta-crowl.glb": {
+      "bytes": 20561984,
+      "sha256": "4f9a9c883ba69e39cfa26388911085d76d0684b1286956072091af8a6d4fde86"
+    },
+    "work/actor-drafts/cast/yetta_crowl/individual-design-views/concept.webp": {
+      "bytes": 163060,
+      "sha256": "f4044ea39e2a19a0c801e29c9f8f2f025d66719b4e34df82292839bd766299a4"
+    },
+    "work/actor-drafts/cast/yetta_crowl/visual-release.json": {
+      "bytes": 272,
+      "sha256": "0590368d2cfd8a6979ea36005f6283aadec839124add8de1b276d354f13791eb"
+    },
+    "work/actor-drafts/cast/yetta_crowl/webgl-pose-review.json": {
+      "bytes": 312,
+      "sha256": "d33565db575e6214bae524a9ca9607708393cae8d7f2749955dd2c7863a3e587"
+    },
+    "work/actor-drafts/cast/yetta_crowl/submission.json": {
+      "bytes": 734,
+      "sha256": "a40e7c2bb8c7ce6a5cb8d70882caa8e0277db1711eabe917029333b3131afe64"
+    },
+    "work/actor-drafts/cast/yetta_crowl/individual-design-views/front.webp": {
+      "bytes": 77874,
+      "sha256": "f5a33ad439104b6d3a79632ddf784d6652353ec7f2f01d2a54c10c46638e0cc6"
+    },
+    "work/actor-drafts/cast/yetta_crowl/individual-design-views/side.webp": {
+      "bytes": 80330,
+      "sha256": "90ef9f22719f241f7c6f83b9a60272f531023a0286eedb2c09b5f36c7fe08ade"
+    },
+    "work/actor-drafts/cast/yetta_crowl/individual-design-views/rear.webp": {
+      "bytes": 67968,
+      "sha256": "3df67dfc4594fa1236f511a489c38fcc2f583b3c7d02082e40a341c26f8e462c"
+    },
+    "work/actor-drafts/cast/yetta_crowl/individual-design-views/combat.webp": {
+      "bytes": 74338,
+      "sha256": "eb70014727c17b6cd246c067cb319810ab681b3b7d8aa0ad7883081468111441"
     }
   }
 }
