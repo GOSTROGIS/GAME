@@ -1,0 +1,14 @@
+{
+  "actor": "kelp_cloak_crane",
+  "group": "enemies",
+  "modelSha256": "2aeadd79b925bad61a8a0528b23c89a917cc0f592593543a7ad8e9a5b8a80ace",
+  "portraitSha256": "1f31aa06aae29dde119eedcc78d7af8f88c2e37fb1b59487f51a364b7a46cb1d",
+  "views": {
+    "front": "3f04011bc7aaf6d38c0924619c51357e58346589aeb1e0d58a09577761426c7a",
+    "side": "23c1e21dd52158bb9c2a5306eef083fd864b26681581f8a84f264b6cde2a3fc5",
+    "rear": "8d017d1e7cd02339d7a02ddb0b61f0ab294ccc7dedb7494615f93bf56c425edb",
+    "combat": "896bd597b32b72d9f105c17ea08dc0fa8abf67c990bd343be6d6dfc3a00a5314"
+  },
+  "reviewSha256": "1af0e34c41257f060ad72785520692562a9f45c595bc0d18a17eb326bba8e85b",
+  "webglSha256": "3741f1820e00025342603de4743b2d41789447a053148271e91f2366776a84b8"
+}
