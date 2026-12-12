@@ -36,10 +36,11 @@ def portrait(rig):
         obj.modifiers.new("Follow portrait", "ARMATURE").object = rig
         for f in mesh.polygons:
             f.use_smooth = True
+        return obj
 
     def grid(name, fn, n, k, mat):
         vs = [fn(i / n, j / k) for j in range(k + 1) for i in range(n + 1)]
-        build(
+        return build(
             name,
             vs,
             [

@@ -1,0 +1,53 @@
+"""Render the exported submission GLB using Blender Cycles. Pass -- submissions/<actor>."""
+
+import bpy, sys
+from pathlib import Path
+
+bpy.ops.wm.read_factory_settings(use_empty=True)
+path = Path(sys.argv[-1]).resolve()
+bpy.ops.import_scene.gltf(filepath=str(path / "model.glb"))
+import math
+from mathutils import Vector
+
+s = bpy.context.scene
+s.render.engine = "CYCLES"
+s.cycles.samples = 18
+s.cycles.use_denoising = False
+s.render.resolution_x = s.render.resolution_y = 768
+s.render.resolution_percentage = 100
+s.world = bpy.data.worlds.new("Studio")
+s.world.color = (0.35, 0.35, 0.35)
+s.render.image_settings.file_format = "WEBP"
+s.render.image_settings.quality = 96
+s.world.use_nodes = True
+world = s.world.node_tree
+background = world.nodes["Background"]
+mix = world.nodes.new("ShaderNodeMixRGB")
+mix.inputs[1].default_value = (0.35, 0.35, 0.35, 1)
+mix.inputs[2].default_value = (0.008, 0.012, 0.014, 1)
+ray = world.nodes.new("ShaderNodeLightPath")
+world.links.new(ray.outputs["Is Camera Ray"], mix.inputs[0])
+world.links.new(mix.outputs[0], background.inputs["Color"])
+s.view_settings.view_transform = "Standard"
+bpy.ops.object.camera_add()
+c = s.camera = bpy.context.object
+c.data.type = "ORTHO"
+for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
+    bpy.ops.object.light_add(type="AREA", location=pos)
+    l = bpy.context.object
+    l.data.energy = w
+    l.data.shape = "DISK"
+    l.data.size = 2
+    l.rotation_euler = (
+        (Vector((0, 0, 1.5)) - l.location).to_track_quat("-Z", "Y").to_euler()
+    )
+for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
+    height = 1.48 if path.name == "mavis_latch" else 1.73
+    p = Vector((0, -0.04, height / 2))
+    c.data.ortho_scale = height * 1.11
+    c.location = (
+        p + Vector((math.sin(a), -math.cos(a), 0.12 if name == "combat" else 0.025)) * 3
+    )
+    c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
+    s.render.filepath = str(path / (name + ".webp"))
+    bpy.ops.render.render(write_still=True)

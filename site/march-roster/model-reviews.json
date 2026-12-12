@@ -37,5 +37,31 @@
       "combat": "d21c25b4c8b3a49ad8fb25f8e51665927515d2e77b025ddeb9b561e0519471d4"
     },
     "sheetSha256": "6dc6b6e925d68910f1ccd732ae175b4393ed4321b5b33e90f0052d49a82d67da"
+  },
+  "cast/joss_ell": {
+    "sha256": "4921086074570536e90401877f15b8b0c8bf5c22af496f3ff8c1a0a4523ab96a",
+    "portraitSha256": "9e962f61436a73783b319ce86f15c4332c671ad0c35ca143a2bc1837d48f0d44",
+    "silhouette": "Indigo scarf wraps the throat beneath short hair and defined eyes. A pleated side panel closes the open torso under the window arm. The cheek and shoulder still have visible projection seams in close profile.",
+    "rear": "Continuous rear coat with crossed leather straps replaces the detached vertical strips. Scarf tail follows the raised shoulder. Some baked shading persists beneath the satchel.",
+    "views": {
+      "study": "9c14c5979691ff34c6db2b53d7bcf5c9be0d204d8f534abca73b11bbf217341c",
+      "side": "16486bfb79a3abbde76981bfccf0df0fbb543bd421247271ffdb9f5b71618031",
+      "rear": "a327ad8b313f4dd17fff48bda657a01d8e252d98a87c3c38c5b96936da52ac40",
+      "combat": "7bf5e1ce8b0836d262ea02ebcd99b9f861cd7c534f853639205d867ea6b0466b"
+    },
+    "sheetSha256": "ae4334e992bf53f081cbd2aa8bddb2b516f345b85080729a0c0c917c984e101c"
+  },
+  "cast/mavis_latch": {
+    "sha256": "ec43cb04989f5241c4c5e3176b7e8a42f87fccf22cd164723035fb30e6cd62dc",
+    "portraitSha256": "1ac9bf1fe59fb6cfa3854cbabe705efe2ecf5703796a7b8a3db2d86809145f41",
+    "silhouette": "Retains the inner face and articulated shutters. Rebuilt the upturned portrait, hanging locks and oxblood collar. Bound each boot to its foot below the ragged hem. The shutter hand contacts remain stylized.",
+    "rear": "Preserved the central slats and layered reverse cloak. The locks land within the wool collar. Painted highlights still stretch along the outer side folds.",
+    "views": {
+      "study": "b68e56052e1bd758d46fbda377566c9535058447d50ed964c55ac0c461a1e097",
+      "side": "169bf3d0b1b2532bad41b55e18aadd8d2001cfc26352b066140090a2eb9dfc9d",
+      "rear": "2109c8c4200e4ad08a4d7c77d9ca27d1c2bd448999bb0ff83f2f6ab0ef95e0ec",
+      "combat": "519f9da4bc019d167af99d43e9d7c70bc747b55ab5b71a69025fd2e3004a0b12"
+    },
+    "sheetSha256": "27a60dc3efd73121671b1d0e45ad142b82277bdffaca5e920c7cd0b325a71cc4"
   }
 }

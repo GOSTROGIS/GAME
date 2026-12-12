@@ -1,5 +1,5 @@
 {
-  "revision": "e5cec6ca2152b5a03493daf6bab244ac6cda12e2",
+  "revision": "a3dc90207e262641dde48e0021b47b9398985f2a",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4414,13 +4414,13 @@
     },
     "cast/joss_ell": {
       "model": "work/actor-drafts/cast/joss_ell/joss-ell.glb",
-      "bytes": 970528,
-      "sha256": "5fe857d2f316c9b06afca23626023c9801bf41763cf4f1b5d68b61e197322308",
+      "bytes": 6212872,
+      "sha256": "4921086074570536e90401877f15b8b0c8bf5c22af496f3ff8c1a0a4523ab96a",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "a3dc90207e262641dde48e0021b47b9398985f2a",
+        "timestamp": 1797075555
       }
     },
     "bestiary/cinder_snout": {
@@ -4623,13 +4623,13 @@
     },
     "cast/mavis_latch": {
       "model": "work/actor-drafts/cast/mavis_latch/mavis-latch.glb",
-      "bytes": 1072676,
-      "sha256": "11e4837c886f8b28be4014d4892b3fadf09af75fcd8976f49561c4678ae41459",
+      "bytes": 4231000,
+      "sha256": "ec43cb04989f5241c4c5e3176b7e8a42f87fccf22cd164723035fb30e6cd62dc",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "a3dc90207e262641dde48e0021b47b9398985f2a",
+        "timestamp": 1797075555
       }
     },
     "cast/harl_tench": {
