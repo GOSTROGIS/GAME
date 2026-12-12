@@ -1,0 +1,14 @@
+{
+  "actor": "peatback_groundling",
+  "group": "enemies",
+  "modelSha256": "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4",
+  "portraitSha256": "0d188d67680b02c6ca03a048e2915e71ee7f623c9709266560af0ac62f07a46f",
+  "views": {
+    "front": "69a73117450d3503838853fa365a8b6029c33ac05c67210cd4b27cd34d78d68b",
+    "side": "21d6e9282e27485728af84a387acc0026a2ef878308c26ce78273a17afac40fd",
+    "rear": "4eeb32659bc99d41adbd742d317d4237212bcdfbc6b787c04064a15168ffcf3d",
+    "combat": "c7e1be560e0b015e6f12c65d5a4a4f45dd2cdf55aecedc8f609825b116bafd89"
+  },
+  "reviewSha256": "2d6c44a393c01b713c342bba5aec25851155ba5e351611e8561bfa073b845183",
+  "webglSha256": "f2bc6f951edac15b49d4e0532833a9eeb2796ee9c058af06e96411a4db65d307"
+}
