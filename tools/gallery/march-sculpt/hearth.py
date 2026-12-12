@@ -20,6 +20,14 @@ bone = bones.new("Grate")
 bone.head = anchor
 bone.tail = Vector((-0.484, -0.37, 0.24))
 bone.parent = bones["Root"]
+head = bones.new("Head")
+head.head = (0.22, -0.17, 1.20)
+head.tail = (0.39, -0.35, 1.29)
+head.parent = bones["Root"]
+for i in range(16):
+    grain = bones.new(f"Ash.{i}")
+    grain.head = (0, 0, 0.86)
+    grain.tail = (0, 0.03, 0.86)
 bpy.ops.object.mode_set(mode="OBJECT")
 brush = portrait(rig)
 brush.bone = "Grate"
@@ -187,4 +195,168 @@ for i in range(85):
     radius = rng.uniform(0.001, 0.004)
     brush.bone = "Grate"
     orb(p, (radius, radius, radius * 1.5), fire)
-finish(o, rig, Path(sys.argv[-1]).resolve() if "--" in sys.argv else None)
+# Uneven handfuls of tinder rotate as a unit, independently of the grate.
+from performance import bake, X, Y, Z, Q, V
+
+center = V((0, 0, 0.86))
+for i in range(16):
+    brush.bone = f"Ash.{i}"
+    for j in range(9):
+        r = rng.uniform(0.004, 0.013)
+        offset = V(
+            (
+                rng.uniform(-0.08, 0.08),
+                rng.uniform(-0.05, 0.05),
+                rng.uniform(-0.07, 0.07),
+            )
+        )
+        orb(
+            center + offset,
+            (r * 1.45, r * 0.48, r),
+            fire if j == 0 else rng.choice(ash),
+        )
+finish(o, rig, None)
+root = o.vertex_groups["Root"]
+skull = o.vertex_groups.new(name="Head")
+for v in o.data.vertices:
+    x, y, z = v.co
+    w = next((g.weight for g in v.groups if g.group == root.index), 0)
+    f = max(0, min(1, (z - 1.039) / 0.207))
+    if f and w:
+        part = w * f * f * (3 - 2 * f)
+        skull.add([v.index], part, "REPLACE")
+        root.add([v.index], w - part, "REPLACE")
+
+counts = dict(Idle=84, Move=32, Attack=52, Hit=16, Victory=48, Yield=40)
+forward = V((0.8, -0.6, 0))
+across = V((0.6, 0.8, 0))
+
+
+def pose(name, t, p, key, beat):
+    drift = sin(p) if name == "Idle" else 0
+    sail = 1 if name == "Move" else 0
+    draw = beat("Attack", 0, 0.32, 0.38, 0.53)
+    gust = beat("Attack", 0.38, 0.52, 0.59, 0.91)
+    trail = beat("Attack", 0.53, 0.7, 0.72, 1)
+    flinch = beat("Hit", 0, 0.24, 0.26, 0.83)
+    lash = beat("Hit", 0.21, 0.43, 0.46, 1)
+    rise = beat("Victory", 0, 0.51)
+    crown = beat("Victory", 0.4, 0.83)
+    collapse = beat("Yield", 0.06, 0.92)
+    bow = (
+        0.025 * drift
+        + 0.15 * sail
+        - 0.19 * draw
+        + 0.25 * gust
+        - 0.21 * flinch
+        - 0.2 * rise
+        + 0.29 * collapse
+    )
+    height = (
+        0.107
+        + 0.046 * drift
+        + sail * (0.054 + 0.05 * sin(p))
+        + 0.11 * draw
+        + 0.085 * gust
+        + 0.137 * flinch
+        + 0.17 * rise
+        - 0.031 * collapse
+    )
+    shift = (
+        Z * height
+        + forward
+        * (
+            0.029 * drift
+            - 0.148 * draw
+            + 0.241 * gust
+            - 0.19 * flinch
+            - 0.07 * collapse
+        )
+        + across * (0.044 * sail * sin(p) + 0.067 * lash)
+    )
+    key(
+        "Root",
+        Q(across, bow)
+        @ Q(Z, 0.08 * drift - 0.11 * draw + 0.15 * trail + 0.32 * crown - 0.25 * lash),
+        shift,
+    )
+    key(
+        "Head",
+        Q(
+            across,
+            0.09 * drift
+            - 0.12 * sail
+            - 0.19 * draw
+            + 0.31 * gust
+            - 0.24 * flinch
+            + 0.25 * lash
+            - 0.29 * crown
+            + 0.41 * collapse,
+        )
+        @ Q(Z, 0.17 * drift + 0.09 * sail * cos(p) + 0.37 * flinch - 0.4 * crown),
+    )
+    key(
+        "Grate",
+        Q(
+            across,
+            0.11 * drift
+            + 0.43 * draw
+            - 0.11 * gust
+            - 0.62 * trail
+            + 0.37 * flinch
+            - 0.39 * lash
+            + 0.4 * rise
+            - 0.47 * crown
+            + 0.1 * collapse
+            + sail * (0.22 + 0.14 * sin(p - 0.8)),
+        )
+        @ Q(X, 0.11 * draw - 0.32 * trail + 0.11 * lash),
+    )
+    for i in range(8):
+        wave = sin(p + 0.78 * i) * (name in ("Idle", "Move"))
+        key(
+            f"Tendril.{i}",
+            Q(Z, 0.13 * wave - 0.25 * draw + 0.31 * trail + 0.22 * lash + 0.34 * crown)
+            @ Q(
+                across,
+                0.105 * wave
+                + 0.18 * sail
+                - 0.24 * draw
+                + 0.25 * gust
+                - 0.19 * flinch
+                - 0.27 * collapse,
+            ),
+        )
+    for i in range(16):
+        # Spiral off the ground, converge at the mouth, then fan outward.
+        phase = i * 2.4
+        delay = (i % 5) * 0.019
+        inhale = beat("Attack", 0.018 + delay, 0.345 + delay)
+        blow = beat("Attack", 0.366 + delay, 0.81 + delay)
+        visible = beat("Attack", delay, 0.09 + delay, 0.69 + delay, 0.815 + delay)
+        theta = phase + inhale * 3.6 + blow * 1.8
+        radius = (0.55 + 0.23 * cos(phase)) * (1 - inhale) + 0.065 + 0.31 * blow
+        point = (
+            forward
+            * (
+                1.03
+                - 0.61 * inhale
+                + 1.47 * blow
+                + 0.23 * cos(phase) * (1 - inhale + blow)
+            )
+            + across * (radius * cos(theta))
+            + Z
+            * (0.16 + 1.44 * inhale - 0.58 * blow + (0.055 + 0.32 * blow) * sin(theta))
+        )
+        bone = f"Ash.{i}"
+        key(
+            bone,
+            Q(across, (theta - phase) * visible),
+            (point - center) if visible else V((0, 0, 0)),
+        )
+        control = rig.pose.bones[bone]
+        control.scale = V((1, 1, 1)) * max(0.0001, visible)
+        control.keyframe_insert("scale", frame=round(t * counts[name]))
+
+
+bake(rig, tuple(counts.values()), pose)

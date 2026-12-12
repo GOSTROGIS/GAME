@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "bodil_knell": (96, 38, 56, 20, 72, 52),
+    "hearth_draft": (84, 32, 52, 16, 48, 40),
     "tallow_flutter": (72, 21, 54, 14, 46, 36),
     "alma_tern": (78, 26, 38, 15, 46, 38),
     "joss_ell": (70, 24, 32, 14, 50, 34),
@@ -36,8 +38,20 @@ for track in rig.animation_data.nla_tracks:
     track.mute = True
 
 
-grounded = actor in {"alma_tern", "joss_ell", "una_dorr", "halric_penn", "mavis_latch"}
-if grounded or actor in {"chimney_kite", "rooftile_lurker", "tallow_flutter"}:
+grounded = actor in {
+    "bodil_knell",
+    "alma_tern",
+    "joss_ell",
+    "una_dorr",
+    "halric_penn",
+    "mavis_latch",
+}
+if grounded or actor in {
+    "hearth_draft",
+    "chimney_kite",
+    "rooftile_lurker",
+    "tallow_flutter",
+}:
     bodies = [
         (o, np.empty(len(o.data.vertices) * 3, dtype=np.float32))
         for o in scene.objects
@@ -106,6 +120,20 @@ for name, count in timings.items():
     assert "Head" in moving, (name, moving)
     if name == "Attack":
         assert all(prop in moving for hand, prop in grips), (name, moving)
+    if actor == "bodil_knell" and name == "Attack":
+        assert "Clapper" in moving
+        for side in (-1, 1):
+            assert all(f"Bell.{side}.{i}" in moving for i in range(3))
+            assert f"Forearm.{side}" in moving
+    if actor == "hearth_draft" and name == "Attack":
+        assert "Grate" in moving
+        for i in range(16):
+            matrices = np.array([f[f"Ash.{i}"] for f in frames]).reshape(-1, 4, 4)
+            visible = matrices[np.linalg.norm(matrices[:, :3, 0], axis=1) > 0.35, :3, 3]
+            reach = visible @ np.array([0.8, -0.6, 0])
+            apex = visible[:, 2].argmax()
+            assert visible[0, 2] < 0.6 and visible[apex, 2] > 1.45, i
+            assert reach[0] > 0.69 and reach.min() < 0.51 and reach[-1] > 1.32, i
     if actor == "tallow_flutter" and name == "Attack":
         # Every bead must grow at the rim, fall and spread at floor height.
         impacts = []

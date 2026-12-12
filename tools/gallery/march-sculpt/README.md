@@ -11,7 +11,8 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Fenn Kiver | factionless | trades.py | Head and Hand.-1 |
 | Joss Ell | factionless | hearthmere.py | Head and Glazier sash |
 | Mavis Latch | afterward | latch.py | Head and Shutter.1 |
-| Hearth Draft | enemy | hearth.py | Grate |
+| Bodil Knell | afterward | knell.py | Head and Clapper |
+| Hearth Draft | enemy | hearth.py | Head and Grate |
 | Cairn Rack | enemy | cairn.py | Head |
 | Bread Mite Swarm | enemy | mites.py | Nymph_4 and Head |
 | Shutter Gnawer | enemy | gnawer.py | Head and Tail curl |
@@ -66,6 +67,14 @@ For interactive editing, open the restored blend and run the sculpt script witho
 
 [Watch the fork close before the dive](../../../docs/animation/chimney-kite.gif). The painting shows the bird looking over its shoulder. The head turns into flight in Attack, then returns to its watch pose after the flare. The talons sit above the two streaming feathers. Allow space beneath the feet when placing the bird on a chimney.
 
+## Hearth Draft
+
+[Watch the ash gust](../../../docs/animation/hearth-draft.gif). Sixteen groups of ash spiral up from below the face. The head dips as the gust fans out, followed by the suspended grate. The ash travels independently of the smoke body and carries no damage volume. Check the turn around frames 19–28 in the 52-frame attack.
+
+## Bodil Knell
+
+[Watch the bell swing](../../../docs/animation/bodil-knell.gif). Restore the studio archive as above and pass `$out/restored/afterward-studio/bodil_knell/model.glb` to edit_actor.py for the bell keeper. Run knell.py on that blend. Watch the delayed clapper as the inverted head reverses. Check that the sleeves follow the wrists and the bells return to rest after two swings in Victory.
+
 ## Mavis Latch
 
 [Watch the double knock and opening](../../../docs/animation/mavis-latch.gif). Run latch.py on the restored studio blend. It runs studio-heads.py first, then binds the brass pulls to the shutter hinges and the pleated bib between the inner face and the chest. Check both hands on frames 18–26 of Attack. The gallery model carries all six actions.
@@ -79,15 +88,16 @@ Run hearthmere.py on each restored studio scene. It builds on alma.py and studio
 
 ## Check exported actions
 
-Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The four traders and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
+Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite, Draft and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The four traders, Bodil and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
 
 ```sh
 blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/mavis_latch/model.glb || exit 1
+blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/bodil_knell/model.glb || exit 1
 for actor in alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

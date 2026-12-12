@@ -1,5 +1,5 @@
 {
-  "revision": "d835214d66cfd3f766a1297c6d8b2a23a456fbe2",
+  "revision": "bba1fbc7ffb7edf7def952c7193ff9d78aa15f5a",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4469,13 +4469,13 @@
     },
     "bestiary/hearth_draft": {
       "model": "work/actor-drafts/bestiary/hearth_draft/hearth-draft.glb",
-      "bytes": 5288432,
-      "sha256": "262e0b68df2c22a07fc9673b6e6b75d9f6dc2e7ad678ced6cb274ce9f2aee5cc",
+      "bytes": 6176296,
+      "sha256": "5054dc0902b0e87de2e67266d2b7c490117fb8ccb0beded033cda822cadb53ca",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "ae44ce0d61bb7acb858e99d012c5182161b84ec3",
-        "timestamp": 1797076224
+        "commit": "bba1fbc7ffb7edf7def952c7193ff9d78aa15f5a",
+        "timestamp": 1797082096
       }
     },
     "bestiary/bread_mite_swarm": {
@@ -4788,13 +4788,13 @@
     },
     "cast/bodil_knell": {
       "model": "work/actor-drafts/cast/bodil_knell/bodil-knell.glb",
-      "bytes": 4915668,
-      "sha256": "36186cad338b21ec27800f231b7d4e9ce81606891c6bd54783a4300d627be490",
+      "bytes": 5098428,
+      "sha256": "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797072623,
-        "commit": "5889a63889f7b75e32266f3c2d3eba4123d554b6"
+        "commit": "c0b6536c5ca0eeb16b9d71cab9d0481f20ca3492",
+        "timestamp": 1797081990
       }
     },
     "cast/davo_keel": {

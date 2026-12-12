@@ -10,6 +10,9 @@ import math
 from mathutils import Vector
 
 s = bpy.context.scene
+if path.name == "hearth_draft":
+    # The first attack frame precedes the first visible sparks.
+    s.frame_set(0)
 s.render.engine = "CYCLES"
 s.cycles.samples = 18
 s.cycles.use_denoising = False
@@ -52,7 +55,8 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         "mira_croft": 1.78,
         "fenn_kiver": 1.79,
         "mavis_latch": 1.48,
-        "hearth_draft": 1.56,
+        "hearth_draft": 1.72,
+        "bodil_knell": 2.0,
         "tallow_flutter": 0.68,
     }.get(path.name, 1.73)
     p = Vector((0, -0.04, height / 2))
