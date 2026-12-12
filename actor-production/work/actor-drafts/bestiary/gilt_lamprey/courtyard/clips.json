@@ -1,0 +1,50 @@
+{
+  "sha256": "07d032aceda76af7b3c95da00255c9b799b361ff6158f0768cfb8900c8d56534",
+  "joint": "Sucker",
+  "stats": {
+    "Attack": [
+      14135,
+      17000,
+      16916,
+      13640
+    ],
+    "Hit": [
+      16143,
+      14944,
+      14733,
+      11979
+    ],
+    "Idle": [
+      13156,
+      14314,
+      11913,
+      12534
+    ],
+    "Move": [
+      14527,
+      13905,
+      14554,
+      14263
+    ],
+    "Victory": [
+      14210,
+      15088,
+      15025,
+      13141
+    ],
+    "Yield": [
+      15170,
+      17144,
+      17231,
+      16961
+    ]
+  },
+  "bones": 61,
+  "meshes": 18,
+  "sampledVertices": 74388,
+  "movedVertices": 22178,
+  "peakTravelInModelDiagonals": 0.031478629889398396,
+  "changedPixels": 866,
+  "modelPixels": 15441,
+  "animationClips": 6
+}
