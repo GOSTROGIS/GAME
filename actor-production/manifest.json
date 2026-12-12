@@ -38221,6 +38221,42 @@
     "work/actor-drafts/cast/keir_cobb/individual-design-views/combat.webp": {
       "bytes": 66016,
       "sha256": "ebc60ecc393a2034357849935d6ff4aff3adacf4b2fa3c32e274418217dc3a96"
+    },
+    "work/actor-drafts/cast/nima_cinder/nima-cinder.glb": {
+      "bytes": 8733732,
+      "sha256": "a3b6fe3241b692d91ab3a4d8fa5d6bfda81566f3965f3cf11353c2c26c05dfb9"
+    },
+    "work/actor-drafts/cast/nima_cinder/individual-design-views/concept.webp": {
+      "bytes": 155252,
+      "sha256": "fbdb9c64dfb5bf74d3dee9c83af3ca7358b73e9770d8e243b2bae138647062c5"
+    },
+    "work/actor-drafts/cast/nima_cinder/visual-release.json": {
+      "bytes": 396,
+      "sha256": "acfcf6f1a42e8e757aab3077c1449e10db6ff91f85393ea37cf723b30769b7f3"
+    },
+    "work/actor-drafts/cast/nima_cinder/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "22db0331e88ba00f8c6cfca2a5168af8561d0193ee633a5d1503820280bb5ae0"
+    },
+    "work/actor-drafts/cast/nima_cinder/submission.json": {
+      "bytes": 734,
+      "sha256": "ef9200e8e193cc307e6d14a44ae182eb7841e322b23c7c7c49e30e530662ace8"
+    },
+    "work/actor-drafts/cast/nima_cinder/individual-design-views/front.webp": {
+      "bytes": 66224,
+      "sha256": "d51b04d3346ba09286795e95e01cbb0cd4ed74eceeb6a1e62197c86cd87df08a"
+    },
+    "work/actor-drafts/cast/nima_cinder/individual-design-views/side.webp": {
+      "bytes": 63782,
+      "sha256": "55b65bae7aff4a1c07faf63b9f7897a23cf81b644829d476f17b045e49304f06"
+    },
+    "work/actor-drafts/cast/nima_cinder/individual-design-views/rear.webp": {
+      "bytes": 67362,
+      "sha256": "c257f4c59af053ac7aa3544b3d02a0d6efad7da8840bef17f22336c5b382efbc"
+    },
+    "work/actor-drafts/cast/nima_cinder/individual-design-views/combat.webp": {
+      "bytes": 64376,
+      "sha256": "feb5b343b3a308a0562f30ff0e97be23b7423e10ec5a3cd63dd826f2c11a1d01"
     }
   }
 }

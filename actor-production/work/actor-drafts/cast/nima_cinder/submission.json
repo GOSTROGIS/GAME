@@ -1,0 +1,14 @@
+{
+  "actor": "nima_cinder",
+  "group": "people",
+  "modelSha256": "a3b6fe3241b692d91ab3a4d8fa5d6bfda81566f3965f3cf11353c2c26c05dfb9",
+  "portraitSha256": "fbdb9c64dfb5bf74d3dee9c83af3ca7358b73e9770d8e243b2bae138647062c5",
+  "views": {
+    "front": "d51b04d3346ba09286795e95e01cbb0cd4ed74eceeb6a1e62197c86cd87df08a",
+    "side": "55b65bae7aff4a1c07faf63b9f7897a23cf81b644829d476f17b045e49304f06",
+    "rear": "c257f4c59af053ac7aa3544b3d02a0d6efad7da8840bef17f22336c5b382efbc",
+    "combat": "feb5b343b3a308a0562f30ff0e97be23b7423e10ec5a3cd63dd826f2c11a1d01"
+  },
+  "reviewSha256": "1057648730b9aab281bfbce6a8b4aa128b79776c5d34c2722d9a592ac888322c",
+  "webglSha256": "0be82dc52178b3255766dc4f1c886dde294f8b510712236f30f42d1475d89480"
+}
