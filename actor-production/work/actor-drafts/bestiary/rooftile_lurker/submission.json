@@ -1,0 +1,14 @@
+{
+  "actor": "rooftile_lurker",
+  "group": "enemies",
+  "modelSha256": "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf",
+  "portraitSha256": "86167f65bc578422de0bdb3389bdfabc161c5196cd77ff7ef19d5aa7a015f052",
+  "views": {
+    "front": "b46156267d09e33e499423df5793cc340eb9028d0e3f6d2e74663b1afabf7777",
+    "side": "dc9d398bec736b18f78d2cf6a639008dd62a83bbf71f835204a661cb424de0b4",
+    "rear": "9de8fb9808e148322e22fe018145958ed4b2878a5ca973614ddc75eb8a3a037f",
+    "combat": "44a9e7bf4830c70d1f97e448e3690505287685ec5763dff748d7ae5a1b318308"
+  },
+  "reviewSha256": "7ac0fc51f0f8a08631fcfa2f8f878778be70dd1c1b77c0ce04d9c6212806439f",
+  "webglSha256": "f514bf0a538cefec2ac341495ec0cf034137bc24a4e3fd6c1a7fea8b92303c53"
+}

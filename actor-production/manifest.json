@@ -31935,8 +31935,8 @@
       "sha256": "42a4e6e2b77118d28d2c1f22daa57142c9ff793e5318e398e2e5953e9d536a12"
     },
     "work/actor-drafts/bestiary/rooftile_lurker/rooftile-lurker.glb": {
-      "bytes": 610412,
-      "sha256": "9c2cafeb0048d18b1f2f927aa4a44bb6da9933487e99f5823b0f36d8ec3b8c81"
+      "bytes": 6926980,
+      "sha256": "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf"
     },
     "work/actor-drafts/bestiary/rooftile_lurker/individual-design-views/concept.webp": {
       "bytes": 134568,
@@ -31951,16 +31951,16 @@
       "sha256": "0df16a241e285f890753dc86bfd71b2644db2001851d674192d6772fa7dc6de7"
     },
     "work/actor-drafts/bestiary/rooftile_lurker/individual-design-views/side.webp": {
-      "bytes": 6044,
-      "sha256": "f7155c6d8cbd6af10738b35358d87b47a41b6e68fe73e34a555ee2c6496b140e"
+      "bytes": 52656,
+      "sha256": "dc9d398bec736b18f78d2cf6a639008dd62a83bbf71f835204a661cb424de0b4"
     },
     "work/actor-drafts/bestiary/rooftile_lurker/individual-design-views/rear.webp": {
-      "bytes": 12120,
-      "sha256": "d270e48a46fb432d0410a382a77ab747b33470be1149d3423867373a2528b676"
+      "bytes": 58048,
+      "sha256": "9de8fb9808e148322e22fe018145958ed4b2878a5ca973614ddc75eb8a3a037f"
     },
     "work/actor-drafts/bestiary/rooftile_lurker/individual-design-views/combat.webp": {
-      "bytes": 9950,
-      "sha256": "156c913cb6446c2010f62b4e41c6c4de2c6e40a2dd5b9d3683b0a311999462fd"
+      "bytes": 62394,
+      "sha256": "44a9e7bf4830c70d1f97e448e3690505287685ec5763dff748d7ae5a1b318308"
     },
     "work/actor-drafts/bestiary/chimney_kite/chimney-kite.glb": {
       "bytes": 378796,
@@ -32879,8 +32879,8 @@
       "sha256": "7d61b57e813f0e6685b17a7e21c3fd4661776384ba9094ddc46d5d0bcc7fd068"
     },
     "work/actor-drafts/bestiary/rooftile_lurker/webgl-pose-review.json": {
-      "bytes": 319,
-      "sha256": "dca4711b2ecc4034e695c0793386ebc7ef4e5ebc9c5e066ee69d58c5739e0d6d"
+      "bytes": 309,
+      "sha256": "e7da6f9c1fc65222fc2e4850a15c4497584d12618f1775546970c50ae9bb62b8"
     },
     "work/actor-drafts/bestiary/chimney_kite/webgl-pose-review.json": {
       "bytes": 317,
@@ -35429,6 +35429,18 @@
     "work/actor-drafts/cast/halric_penn/individual-design-views/front.webp": {
       "bytes": 73758,
       "sha256": "55d8b43e7045285917eadfeda5352712d1b3a92471e332a380db22979a0a991c"
+    },
+    "work/actor-drafts/bestiary/rooftile_lurker/visual-release.json": {
+      "bytes": 488,
+      "sha256": "d7eebd141593f0d3c1f335c0087dfd8d4caa9c8f283baa588c760008c54418db"
+    },
+    "work/actor-drafts/bestiary/rooftile_lurker/submission.json": {
+      "bytes": 739,
+      "sha256": "37b0c96349a264926e4dc6e4d471e941c1646417fdce4f2a4dfee7d0f238ee52"
+    },
+    "work/actor-drafts/bestiary/rooftile_lurker/individual-design-views/front.webp": {
+      "bytes": 63358,
+      "sha256": "b46156267d09e33e499423df5793cc340eb9028d0e3f6d2e74663b1afabf7777"
     }
   }
 }
