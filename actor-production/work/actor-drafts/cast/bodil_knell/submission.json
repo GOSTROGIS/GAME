@@ -1,0 +1,14 @@
+{
+  "actor": "bodil_knell",
+  "group": "mutants",
+  "modelSha256": "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93",
+  "portraitSha256": "af839098defb02c024a696236ef6948e5fd999dc843658377ad42c283dd9caff",
+  "views": {
+    "front": "0428895c611481ee5caeb75870272b80e14df0df128e0c6638ec87f89b28e137",
+    "side": "ef2dbd0f840cd217af2c7b9c5452eb58d676ea8f7dcf6386372606c04b4f0113",
+    "rear": "55cbde1ca2de62e61499e60ede54ec8bd63166d7b5cbd2b703954a0ca90d0971",
+    "combat": "9af68ac8f99729e371d36babb398a1f1ea9855f027b9c2416de657916500861a"
+  },
+  "reviewSha256": "1207db43a382adf1e324702d2a2a599d03db2af540aba16175da76bbec94cb74",
+  "webglSha256": "5cd781919b9a74447926a1e55812dcf58f3273f6f5b55b0e1717ad469cee395b"
+}
