@@ -1,0 +1,14 @@
+{
+  "actor": "glaze_needle",
+  "group": "enemies",
+  "modelSha256": "40d0e7189506c0bd93031caa96c8256459caa7c0689afea61042d7a360df4764",
+  "portraitSha256": "0f72c781fdb1ef8dbf29408eaf94783f8af3457e37487629513967c822c792f8",
+  "views": {
+    "front": "db3c1fb6b5c1d836ed11fb9234740b82190b6bb6ba748799f523a61f49e1588e",
+    "side": "3de5357bb1a8ea5ff7555dc037afa9fcd18498f3fc2a2041977986d9356940bf",
+    "rear": "faeea3fe25730d0c845087a6d9c8c05f0f86d20355805f6bda00dfc4db994482",
+    "combat": "a242dfd607205e03e6686244a80f997aa6fdfdb2ecf05d4ca884f2ea409c6ea0"
+  },
+  "reviewSha256": "0b4805ca47adebb1bd7216faad5ad67f17d041a3ae1a52de41396e9703deae47",
+  "webglSha256": "41236b41e78ee7a87681d60859b8b57265f755805ba00cd7a2f03b531ff49dfa"
+}
