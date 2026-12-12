@@ -43837,6 +43837,42 @@
     "work/actor-drafts/register/dripping_marten/courtyard/submission.json": {
       "bytes": 892,
       "sha256": "996308b02b1a4f92a015a26ea8249a05f69986f2f7ab879466196502fa74cb5a"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/model.glb": {
+      "bytes": 11854492,
+      "sha256": "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/review.json": {
+      "bytes": 436,
+      "sha256": "9cbebd008cd3e27fee7da9694cdd2118ce59869114a576490eba2408822b05f2"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/webgl.json": {
+      "bytes": 313,
+      "sha256": "5d72a38f898527c041bbb4f9256cbb24d250f86c9bfeba5af83daad05dbb041c"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "0e88dd89f509937959e831958f6503d652f55336ef3f1fd1b103cca9ce0a2813"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/front.webp": {
+      "bytes": 102810,
+      "sha256": "5a1b84a012c98151749fc7eacc4c01615559b47c509baefea272ba42e21a79a2"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/side.webp": {
+      "bytes": 73940,
+      "sha256": "ec21d9a557877a7ca87812e9bf03f1c63568897a805e5588a8fe22cfb391e3e4"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/rear.webp": {
+      "bytes": 86698,
+      "sha256": "1bd3f292b3c1f1ea14b31bc4218979758655341de34fcc04e339642a985019cf"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/combat.webp": {
+      "bytes": 98146,
+      "sha256": "37d5f0e340dd7b9e29adbc9f5e51f5932c5a6a80c9f18cd08bd8840f865b9a11"
+    },
+    "work/actor-drafts/register/bel_surn/courtyard/submission.json": {
+      "bytes": 914,
+      "sha256": "aa39ab96e88815607e45150eb5378b2e20e7868ba37702f6deee66804eec0cbe"
     }
   }
 }
