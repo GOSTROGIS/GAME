@@ -5,10 +5,14 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
 | Alma Tern | factionless | alma.py | Head |
+| Mira Croft | factionless | trades.py | Head and Hand.-1 |
+| Fenn Kiver | factionless | trades.py | Head and Hand.-1 |
 | Joss Ell | factionless | studio-heads.py | Head |
 | Mavis Latch | afterward | studio-heads.py | Head |
 | Hearth Draft | enemy | hearth.py | Grate |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 |
+
+For trades.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The two traders share the facial mesh topology and use their own painted landmarks and texture.
 
 Run from GAME with its dependencies installed and the Git LFS studio checkouts beside it. This example writes to a fresh local review directory. Tallow Flutter uses the rear painting relative to the restored blend.
 

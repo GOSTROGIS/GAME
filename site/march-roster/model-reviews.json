@@ -89,5 +89,31 @@
       "combat": "034fa510d262630774bfc54ea980aa0b9527f51607acbddd749e0e539d530730"
     },
     "sheetSha256": "32ccfd1c6ffa525e99efd237a37568fcb6fff2ceaea2e0ba21974ae9c99be733"
+  },
+  "cast/mira_croft": {
+    "sha256": "bd661a79c5fce0efb9d6174b694d3b25ffd544e3caca591397fda5eef51958ac",
+    "portraitSha256": "be64db04894c28afb30f96997de315141ff32bac5c83af504c6e93032ae7b15d",
+    "silhouette": "Rebuilt smiling face, wrapped scarf and open hand with seeds. The tray projects away from the torso. Painted shading still stretches at the shoulder seam.",
+    "rear": "Continuous pleated cloak and crossed leather straps beneath the tied scarf. Stray painted highlights persist on the upper back.",
+    "views": {
+      "study": "5e48372e006febd4a142b328738c10b6d110ddee3bc6c91c4a80ce50461630b1",
+      "side": "4f0ebcacbd5a53efabcf384a5f441a78687506c285251bfca34c9c3a67e4ff13",
+      "rear": "dd61b5f6b50dc4894e809aa844e092b76a6142111713cd0be7a2c32661079fe3",
+      "combat": "558a193d09238bf170ca5ba62e1c8d0f6edd9120f77c9bd9a20fb824818715c8"
+    },
+    "sheetSha256": "2c03299e32e73be3eb6e7f71d49ca96e98c417e71d5f88ace04ccde940d5ec0a"
+  },
+  "cast/fenn_kiver": {
+    "sha256": "0be55301966bfd7e7d6cc3341f65069e9275398982b43276ca9e487632386e72",
+    "portraitSha256": "c62e31d2f055d3d01f37a708fd074c4963ab9f8a3afbdee61717120395669962",
+    "silhouette": "Tilted cap, moustache and a closed grip on the brush with hanging bells. The painted cheek edge is visible in close profile.",
+    "rear": "Brush bristles fan around a central hub above a folded collar and strapped cloak. The shoulder panels retain some stretched shading.",
+    "views": {
+      "study": "35837cd475c3b8fcd96b96c92083f06f264bbe244065cc7689c3b3cfb7b4f968",
+      "side": "73730946d33236fbc8c4d8c3e255aa729e461b0237b2130c9803880e92c18e21",
+      "rear": "3699c4bd6b6c7f085fe6fcb1bd4f09a0ca52759113f5c1e36c06b08c9cbb9ab0",
+      "combat": "2f2bfc96c35791ab0d2e3631dbdea590253ccca58e77c679bb1acb8bb5145908"
+    },
+    "sheetSha256": "c7709021b7e653fb1af1d9989cf687ac21381e3b3d286fc6e6c7c51783c10e64"
   }
 }

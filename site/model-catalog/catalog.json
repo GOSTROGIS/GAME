@@ -1,5 +1,5 @@
 {
-  "revision": "ae44ce0d61bb7acb858e99d012c5182161b84ec3",
+  "revision": "62e7067e1127bf635585372cbb36a5984dc15e98",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4447,24 +4447,24 @@
     },
     "cast/mira_croft": {
       "model": "work/actor-drafts/cast/mira_croft/mira-croft.glb",
-      "bytes": 905140,
-      "sha256": "dfc509ebe9c55eeb41e540fdc376145d43844335d42be92cf9545f50046ccdb3",
+      "bytes": 7821748,
+      "sha256": "bd661a79c5fce0efb9d6174b694d3b25ffd544e3caca591397fda5eef51958ac",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "62e7067e1127bf635585372cbb36a5984dc15e98",
+        "timestamp": 1797076739
       }
     },
     "cast/fenn_kiver": {
       "model": "work/actor-drafts/cast/fenn_kiver/fenn-kiver.glb",
-      "bytes": 872300,
-      "sha256": "f0af2aef58fd060e48975e0be4ad03c137367fc499e028154eb0c3959a062a6c",
+      "bytes": 7296732,
+      "sha256": "0be55301966bfd7e7d6cc3341f65069e9275398982b43276ca9e487632386e72",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "62e7067e1127bf635585372cbb36a5984dc15e98",
+        "timestamp": 1797076739
       }
     },
     "bestiary/hearth_draft": {
