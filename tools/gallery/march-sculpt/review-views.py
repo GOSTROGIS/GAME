@@ -10,8 +10,8 @@ import math
 from mathutils import Vector
 
 s = bpy.context.scene
-if path.name == "hearth_draft":
-    # The first attack frame precedes the first visible sparks.
+if path.name in {"hearth_draft", "pump_leech"}:
+    # Start before any sparks or droplets leave the body.
     s.frame_set(0)
 s.render.engine = "CYCLES"
 s.cycles.samples = 18
@@ -58,6 +58,7 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         "hearth_draft": 1.72,
         "cinder_snout": 1.37,
         "bodil_knell": 2.0,
+        "bess_arn": 1.81,
         "tallow_flutter": 0.68,
     }.get(path.name, 1.73)
     p = Vector((0, -0.04, height / 2))
@@ -76,6 +77,14 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location.z += 0.57
     if path.name == "rooftile_lurker":
         c.location.z += 1.55 if name == "combat" else 0.69
+    if path.name == "pump_leech":
+        c.data.ortho_scale = 0.796 if name == "combat" else 0.71
+        p = Vector((0, -0.049, 0.175))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.34 if name != "combat" else 0.66))
+            * 3
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

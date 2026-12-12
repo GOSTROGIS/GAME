@@ -5,14 +5,16 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
 | Alma Tern | factionless | hearthmere.py | Head and Bread peel |
-| Mira Croft | factionless | trades.py | Head and Hand.-1 |
+| Bess Arn | factionless | pump.py | Head and Implement |
+| Mira Croft | factionless | seed_and_soot.py | Head and Hand.-1 |
 | Una Dorr | factionless | market.py | Head and Implement |
 | Halric Penn | factionless | market.py | Head and Mailbag |
-| Fenn Kiver | factionless | trades.py | Head and Hand.-1 |
+| Fenn Kiver | factionless | seed_and_soot.py | Head and Sweep brush |
 | Joss Ell | factionless | hearthmere.py | Head and Glazier sash |
 | Mavis Latch | afterward | latch.py | Head and Shutter.1 |
 | Bodil Knell | afterward | knell.py | Head and Clapper |
 | Hearth Draft | enemy | hearth.py | Head and Grate |
+| Pump Leech | enemy | leech.py | Head and Segment.15 |
 | Cinder Snout | enemy | cinder.py | Head and Fore.1.Foot |
 | Cairn Rack | enemy | cairn.py | Head |
 | Bread Mite Swarm | enemy | mites.py | Nymph_4 and Head |
@@ -21,7 +23,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Chimney Kite | enemy | kite.py | Fork.1 and Wing.1 |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 and Wax.4 |
 
-For trades.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The four traders share the facial mesh topology and use their own painted landmarks and texture.
+For trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
 
 Run from GAME with its dependencies installed and the Git LFS studio checkouts beside it. This example writes to a fresh local review directory. Tallow Flutter uses the rear painting relative to the restored blend.
 
@@ -44,13 +46,17 @@ ACTOR_REVIEW_BROWSER=$(command -v chromium) node "$studio/pose-check.mjs" . \
 
 For interactive editing, open the restored blend and run the sculpt script without the output argument. Save the result as a separate blend. The review renderer reimports the GLB and renders the front, profile, rear and arena angle. The arena angle shows a static silhouette. Check joint travel separately with the game loader. Compare all sides with the paintings and review the seams before using the studio submission and promotion steps.
 
+## Pump Leech
+
+[Watch the pressure wave](../../../docs/animation/pump-leech.gif). Follow the swelling past the broken collar and up the loop. It reaches segments 7, 15 and 22 in order, then the mouth extends at frame 33. Both openings have depth. The collar stays anchored and the lower coil keeps its floor contact. Inspect the vents along the inside of the arch and the brass ring under the cuff.
+
 ## Cinder Snout
 
 [Watch the two rooting scrapes and rush](../../../docs/animation/cinder-snout.gif). The restored candidate stands diagonally to the camera. Check the four ankle pivots from below, particularly the far forefoot that had no weights. The second dip ends around frame 30. All four feet leave the ground on frames 32–35, then the front hooves catch the weight. The return uses alternating diagonal pairs. Inspect the ember eyes under the bristled brows and the enamel ridges on the two curved tusks at full extension.
 
 ## Cairn Rack
 
-[Watch the crown sweep](../../../docs/animation/cairn-rack.gif) rendered from the exported GLB at half the source frame rate. The model carries six Blender actions at 24 fps. Attack takes 42 frames, including the counterturn through frame 16 and the low sweep around frames 26–31. Idle and Move loop in place. Hit, Yield and Victory play once. The short beam faces the opening described in the encounter text. The model is available from the bestiary and has no Sill Yard encounter yet.
+[Watch the crown sweep](../../../docs/animation/cairn-rack.gif) rendered from the exported GLB at half the source frame rate. The model carries six Blender actions at 24 fps. Attack takes 42 frames, including the counterturn through frame 16 and the low sweep around frames 26–31. Idle and Move loop in place. Hit, Yield and Victory play once. The short beam faces the opening described in the encounter text. The bestiary links to its Sill Yard encounter.
 
 ## Bread Mite Swarm
 
@@ -86,23 +92,27 @@ For interactive editing, open the restored blend and run the sculpt script witho
 
 ## Hearthmere trades
 
+[Bess Arn](../../../docs/animation/bess-arn.gif) braces her copper elbow against her hip as the other hand brings the forked pump key forward. Check the rolled cuff and hand contact at frame 22. Use pump.py on the original candidate.
+
+Run seed_and_soot.py on the restored scene of [Mira Croft](../../../docs/animation/mira-croft.gif) or [Fenn Kiver](../../../docs/animation/fenn-kiver.gif). It runs trades.py before binding the props. Mira’s seventeen kernels leave her open palm in a fan and reach the ground between frames 38 and 45. The individual grains are visual details. Fenn’s three straps swing from the brush grip and settle at different times. Check the tips at full extension.
+
 Run hearthmere.py on each restored studio scene. It builds on alma.py and studio-heads.py. [Alma’s sweep](../../../docs/animation/alma-tern.gif) takes 38 frames. Inspect her cuff at the high point and the heel of the peel during recovery. [Joss’s brace](../../../docs/animation/joss-ell.gif) takes 32 frames. Check the grip along the sloping rail, the turned coat edge behind the window and the rear calf beneath the hem.
 
 
-[Una Dorr](https://gostrogis.github.io/GAME/models/?entry=cast%2Funa_dorr) carries the crescent peel in her hand. [Halric Penn](https://gostrogis.github.io/GAME/models/?entry=cast%2Fhalric_penn) carries a folded letter and a case that swings from a separate control. Select View in 3D and use the animation selector and scrubber to check the grips and follow-through. Both are gallery actors. Their attack actions have no assigned Sill Yard encounter.
+[Una Dorr](https://gostrogis.github.io/GAME/models/?entry=cast%2Funa_dorr) carries the crescent peel in her hand. [Halric Penn](https://gostrogis.github.io/GAME/models/?entry=cast%2Fhalric_penn) carries a folded letter and a case that swings from a separate control. Select View in 3D and use the animation selector and scrubber to check the grips and follow-through. Both have Sill Yard encounters.
 
 ## Check exported actions
 
-Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite, Draft and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The four traders, Bodil and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
+Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite, Draft and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The seven tradespeople, Pump Leech, Cinder Snout, Bodil and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes, except for the four airborne frames in Cinder Snout’s rush. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
 
 ```sh
 blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/mavis_latch/model.glb || exit 1
 blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/bodil_knell/model.glb || exit 1
-for actor in alma_tern joss_ell una_dorr halric_penn; do
+for actor in bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done
@@ -116,10 +126,14 @@ ACTOR_REVIEW_BROWSER=$(command -v chromium) node tools/gallery/march-sculpt/chec
   ../GAME-factionless-studio/submissions/una_dorr/model.glb
 ```
 
+## Add a reviewed opponent
+
+After integrating the promoted GLB, run `node tools/gallery/index-yard.mjs ../GAME-production/actor-production`. This checks hashes and measures clip durations from the production files. Include the updated site/fight/march-clips.json with the promotion. Check facing, impact frame, visible warning and reach in site/fight/march-opponents.mjs. Run `pnpm test:gallery` after rebuilding. A review without matching animations does not unlock a fight.
+
 ## Compare the catalog
 
 After building the gallery, run `python3 tools/gallery/march-sculpt/catalog-sheets.py /tmp/catalog-review` with Pillow installed. Each row has the design painting, front, side, rear and combat angle. Use a fresh output folder per run. Add `--blockouts` to isolate public March GLBs whose bytes still match the original studies. That filter misses poor sculpts outside March and any model that changed without a visual improvement. Use the full sheets for the broader review and verify suspect silhouettes in Blender.
 
-On the December 12 pass the first repairs outside the original handoff priorities include Mira Croft, Fenn Kiver and Bread Mite Swarm. Next compare Pump Leech, Sootpot Brute and Tinder Prowler. Check the custom Afterward stages before starting from any mutant blockout.
+On the December 12 pass the first repairs outside the original handoff priorities include Mira Croft, Fenn Kiver and Bread Mite Swarm. Next compare Sootpot Brute and Tinder Prowler. Check the custom Afterward stages before starting from any mutant blockout.
 
 Outside March, inspect Orderless Pikeman, Deacon Halix, Canoness Vael, Cathedral Stag and Mother Nacre in profile. Their sampled skinned mesh depths in the Blender rest pose were 9.5%, 11.9%, 12.6%, 14.8% and 15.5% of height respectively. A narrow bounding box can reflect orientation, props or the painted design. Compare the anatomy under motion before changing these assets.

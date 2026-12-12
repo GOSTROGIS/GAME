@@ -54,6 +54,17 @@
       "Yield": 40
     }
   },
+  "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d": {
+    "key": "bestiary/pump_leech",
+    "frames": {
+      "Idle": 86,
+      "Move": 36,
+      "Attack": 58,
+      "Hit": 16,
+      "Victory": 54,
+      "Yield": 44
+    }
+  },
   "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf": {
     "key": "bestiary/rooftile_lurker",
     "frames": {
@@ -98,6 +109,17 @@
       "Yield": 38
     }
   },
+  "631ae0664045fd4a4dcd615851dda939987ca2eb78820d9e9f7b0ed767847464": {
+    "key": "cast/bess_arn",
+    "frames": {
+      "Idle": 80,
+      "Move": 26,
+      "Attack": 42,
+      "Hit": 15,
+      "Victory": 46,
+      "Yield": 36
+    }
+  },
   "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93": {
     "key": "cast/bodil_knell",
     "frames": {
@@ -107,6 +129,17 @@
       "Hit": 20,
       "Victory": 72,
       "Yield": 52
+    }
+  },
+  "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282": {
+    "key": "cast/fenn_kiver",
+    "frames": {
+      "Idle": 72,
+      "Move": 24,
+      "Attack": 40,
+      "Hit": 14,
+      "Victory": 48,
+      "Yield": 38
     }
   },
   "b41f08a80706dfc13d40d3177392f7864175e486f74889db5aa4ed529ce75238": {
@@ -139,6 +172,17 @@
       "Attack": 44,
       "Hit": 17,
       "Victory": 60,
+      "Yield": 42
+    }
+  },
+  "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8": {
+    "key": "cast/mira_croft",
+    "frames": {
+      "Idle": 86,
+      "Move": 28,
+      "Attack": 54,
+      "Hit": 16,
+      "Victory": 52,
       "Yield": 42
     }
   },

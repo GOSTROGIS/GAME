@@ -1,5 +1,5 @@
 {
-  "revision": "0c7887bf4b5edf0690973d0071282a4d894769b7",
+  "revision": "a664ca6b2fbe5078133dc81b631816f53661de37",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4447,24 +4447,24 @@
     },
     "cast/mira_croft": {
       "model": "work/actor-drafts/cast/mira_croft/mira-croft.glb",
-      "bytes": 7821748,
-      "sha256": "bd661a79c5fce0efb9d6174b694d3b25ffd544e3caca591397fda5eef51958ac",
+      "bytes": 8643344,
+      "sha256": "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "62e7067e1127bf635585372cbb36a5984dc15e98",
-        "timestamp": 1797076739
+        "commit": "cf0f40bd7fc4f393dfc63f231551a19e2726d0d0",
+        "timestamp": 1797083490
       }
     },
     "cast/fenn_kiver": {
       "model": "work/actor-drafts/cast/fenn_kiver/fenn-kiver.glb",
-      "bytes": 7296732,
-      "sha256": "0be55301966bfd7e7d6cc3341f65069e9275398982b43276ca9e487632386e72",
+      "bytes": 8824524,
+      "sha256": "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "62e7067e1127bf635585372cbb36a5984dc15e98",
-        "timestamp": 1797076739
+        "commit": "e905892e52a0b8c75afc655f784ca8844f4dcb6f",
+        "timestamp": 1797083477
       }
     },
     "bestiary/hearth_draft": {
@@ -4535,13 +4535,13 @@
     },
     "cast/bess_arn": {
       "model": "work/actor-drafts/cast/bess_arn/bess-arn.glb",
-      "bytes": 909208,
-      "sha256": "957194952f4cd8cb06dee79d4511b0d5ed65cd23e5fe7284affbcac3afb6009b",
+      "bytes": 9135772,
+      "sha256": "631ae0664045fd4a4dcd615851dda939987ca2eb78820d9e9f7b0ed767847464",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "a664ca6b2fbe5078133dc81b631816f53661de37",
+        "timestamp": 1797083704
       }
     },
     "cast/cato_cress": {
@@ -4568,13 +4568,13 @@
     },
     "bestiary/pump_leech": {
       "model": "work/actor-drafts/bestiary/pump_leech/pump-leech.glb",
-      "bytes": 536104,
-      "sha256": "640da94b79dc65da1e7b7d9fffba197d5c2c50a805072d74f0fbd7ca7e665182",
+      "bytes": 9189992,
+      "sha256": "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "f2f158edb51bc4c8dda45fd79dc559cc862c9985",
+        "timestamp": 1797083316
       }
     },
     "cast/leda_pike": {

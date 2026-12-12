@@ -91,30 +91,30 @@
     "sheetSha256": "2798697bd156da528e60ebaf02db4729f6dfebd1c6444d0ab5d5ad0bfc8ce0e9"
   },
   "cast/mira_croft": {
-    "sha256": "bd661a79c5fce0efb9d6174b694d3b25ffd544e3caca591397fda5eef51958ac",
+    "sha256": "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8",
     "portraitSha256": "be64db04894c28afb30f96997de315141ff32bac5c83af504c6e93032ae7b15d",
-    "silhouette": "Rebuilt smiling face, wrapped scarf and open hand with seeds. The tray projects away from the torso. Painted shading still stretches at the shoulder seam.",
-    "rear": "Continuous pleated cloak and crossed leather straps beneath the tied scarf. Stray painted highlights persist on the upper back.",
+    "silhouette": "Preserved her smile, kerchief and seed-box harness. Seventeen kernels leave the open palm in sequence. The inside of the throwing sleeve stays connected through the release.",
+    "rear": "Folded shawl and crossed straps follow her shoulders. The lower drape moves as a skinned panel with some stretching at the hem.",
     "views": {
-      "study": "5e48372e006febd4a142b328738c10b6d110ddee3bc6c91c4a80ce50461630b1",
-      "side": "4f0ebcacbd5a53efabcf384a5f441a78687506c285251bfca34c9c3a67e4ff13",
-      "rear": "dd61b5f6b50dc4894e809aa844e092b76a6142111713cd0be7a2c32661079fe3",
-      "combat": "558a193d09238bf170ca5ba62e1c8d0f6edd9120f77c9bd9a20fb824818715c8"
+      "study": "c8a18c49b2780e6fc7cb40655e691e4a8984e1f1905198704b22e1db25eb4bb7",
+      "side": "39ea360b8d059905e2b678c8eeededfe050c1fe14d7c7c8b8edc6b37a4b6a150",
+      "rear": "2280acbc051780835a9becc4b8b61ba95d0904b8037da0ce57ccdc6e9c503585",
+      "combat": "9be28da094ced59968b8beabe587fd5cbf5c30a2c1d4627f668c0deb58a24826"
     },
-    "sheetSha256": "2c03299e32e73be3eb6e7f71d49ca96e98c417e71d5f88ace04ccde940d5ec0a"
+    "sheetSha256": "d7ca47a2230f7beed4858419dbe60d37fddf48b0170e60cb41679f0851c8338e"
   },
   "cast/fenn_kiver": {
-    "sha256": "0be55301966bfd7e7d6cc3341f65069e9275398982b43276ca9e487632386e72",
+    "sha256": "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282",
     "portraitSha256": "c62e31d2f055d3d01f37a708fd074c4963ab9f8a3afbdee61717120395669962",
-    "silhouette": "Tilted cap, moustache and a closed grip on the brush with hanging bells. The painted cheek edge is visible in close profile.",
-    "rear": "Brush bristles fan around a central hub above a folded collar and strapped cloak. The shoulder panels retain some stretched shading.",
+    "silhouette": "Fitted fingers and knuckles around the sweep brush. Three slings swing on independent timings and return to the same grip while the brush crosses his chest.",
+    "rear": "Crossed straps and rear coat folds turn with the torso. Some painted brush detail remains visible beneath the modeled bristles in profile.",
     "views": {
-      "study": "35837cd475c3b8fcd96b96c92083f06f264bbe244065cc7689c3b3cfb7b4f968",
-      "side": "73730946d33236fbc8c4d8c3e255aa729e461b0237b2130c9803880e92c18e21",
-      "rear": "3699c4bd6b6c7f085fe6fcb1bd4f09a0ca52759113f5c1e36c06b08c9cbb9ab0",
-      "combat": "2f2bfc96c35791ab0d2e3631dbdea590253ccca58e77c679bb1acb8bb5145908"
+      "study": "78488290ef0294f7ab3113b190d70c179a9fd1162b51e7e8f5d11cb63a64aa9e",
+      "side": "39dd6554a94baa75ad1a79a41d46a7620c8ca5c66d983b19318bdf9dea763a73",
+      "rear": "bd6acc4facccfd74a7a3a2e910ccbb182b3e31fd35ae54928bcefea26a4e3a10",
+      "combat": "b54e17238e8d263edcc082b000273f07bd0b701f6f053eb10dc8651a71f7b85c"
     },
-    "sheetSha256": "c7709021b7e653fb1af1d9989cf687ac21381e3b3d286fc6e6c7c51783c10e64"
+    "sheetSha256": "60330bbb287f09b6697d67f418a58ef6cf3d1d110e3333fdb375a84dee2da8f5"
   },
   "bestiary/cairn_rack": {
     "sha256": "35788975b4bc16559bf5bdf00297641f443786fbe3597eefb3568a0a0179c9fb",
@@ -206,5 +206,31 @@
       "combat": "1a68bf9052bd6a90fd1774d70620a167ec063f4a164db879b9ea2918f549d9fc"
     },
     "sheetSha256": "d79e3a68df08f2a60fde3e212cb6b493c86560125e46ff65b3cb5926f2918aab"
+  },
+  "bestiary/pump_leech": {
+    "sha256": "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d",
+    "portraitSha256": "2dd56e22d7c67f474cd515c10f945220fc53c717f2d4396d0bf5ad6a965260d9",
+    "silhouette": "Split brass clamp, recessed mouth with two rows of teeth and pouring vents. A pressure wave travels up the arch before the mouth extends on frame 33.",
+    "rear": "The rear sucker narrows to a pleated star behind the continuous middle loop. Water strands and beads follow the body without separate collision.",
+    "views": {
+      "study": "09c27d41ab4e125e54ecc28e2ad88ae6ce202becb6f0fbc4a958636224bd4ab1",
+      "side": "e670f8f6665a006b5d6741651edf1a5df9d78b54f979aa90f70adbc79ca4f20c",
+      "rear": "c82c9df31cdd22cfe8235425ee017f9047c3ff3ce8c1094438f30ae78c1212ad",
+      "combat": "51ea653a4dd69cb4feedf697279f9d5d854af0e8c70caf6a04fbc83e8be70ae4"
+    },
+    "sheetSha256": "96c02e304ae006acec45d07f676d4cb01e91aab1f46d87035d8ef22162297188"
+  },
+  "cast/bess_arn": {
+    "sha256": "631ae0664045fd4a4dcd615851dda939987ca2eb78820d9e9f7b0ed767847464",
+    "portraitSha256": "6470aa74d870016789a9a8680a9a73f5a70b32a8820bc71a1c7a4a06ff3b65d6",
+    "silhouette": "Rebuilt the tipped face from her own painting, pinned the temple waves behind the ears and fitted the missing copper brace and forked pump key. The key stays in her grip through the forward press.",
+    "rear": "Crossed straps run down to a curved skirt with a gathered hem. The sleeve follows the elbow and the ankle rings travel with the boot. The key arm still catches more light than the braced sleeve.",
+    "views": {
+      "study": "14e9bd1beb2cf3ae1b30ea7387d7bfaec20357d854d96c1e1619e16c0b4ecd6a",
+      "side": "9033647905512f8dcb30d98fbcae6e0ecd60334c0878161fb7147f15674c6b8e",
+      "rear": "4903daa678b5797674182e734529cff1ca487467dc60a58e076ddff3278d5752",
+      "combat": "51f97a0bd3e68ac12193fafce3d84fe2a15d93db36db1d72bc521cb509669ef2"
+    },
+    "sheetSha256": "1db53697e7887dd0a2409dcdc4be6b363c0c8f4f6f88a778f59c96dc857c605e"
   }
 }

@@ -8,6 +8,10 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "pump_leech": (86, 36, 58, 16, 54, 44),
+    "bess_arn": (80, 26, 42, 15, 46, 36),
+    "mira_croft": (86, 28, 54, 16, 52, 42),
+    "fenn_kiver": (72, 24, 40, 14, 48, 38),
     "cinder_snout": (74, 20, 64, 15, 50, 38),
     "bodil_knell": (96, 38, 56, 20, 72, 52),
     "hearth_draft": (84, 32, 52, 16, 48, 40),
@@ -40,6 +44,10 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "pump_leech",
+    "bess_arn",
+    "mira_croft",
+    "fenn_kiver",
     "cinder_snout",
     "bodil_knell",
     "alma_tern",
@@ -65,6 +73,8 @@ else:
 
 
 grips = {
+    "bess_arn": [("Hand.1", "Implement")],
+    "fenn_kiver": [("Hand.-1", "Sweep brush")],
     "alma_tern": [("Hand.-1", "Bread peel")],
     "joss_ell": [("Hand.1", "Glazier sash")],
     "mavis_latch": [("Hand." + s, "Shutter." + s) for s in ("1", "-1")],
@@ -124,6 +134,49 @@ for name, count in timings.items():
     assert "Head" in moving, (name, moving)
     if name == "Attack":
         assert all(prop in moving for hand, prop in grips), (name, moving)
+    if actor in ("mira_croft", "fenn_kiver"):
+        # Support foot matrix constant during the forward plant.
+        if name != "Move":
+            for frame in frames:
+                assert distance(frame["Foot.1"], first["Foot.1"]) < 1e-4
+        if name == "Attack" and actor == "mira_croft":
+            impacts = []
+            for i in range(17):
+                coords = np.array([f[f"Seed.{i}"] for f in frames]).reshape(-1, 4, 4)
+                heights = coords[:, 2, 3]
+                widths = np.linalg.norm(coords[:, :3, 0], axis=1)
+                hits = np.flatnonzero((heights < 0.014) & (widths > 0.36))
+                assert (
+                    len(hits) > 0
+                    and max(heights) > 1.23
+                    and min(coords[:, 1, 3]) < -1.1
+                ), (i, heights)
+                impacts.append(hits[0])
+            assert max(impacts) - min(impacts) >= 4
+            print("Mira impacts", impacts)
+        if name == "Attack" and actor == "fenn_kiver":
+            for i in range(3):
+                assert f"Sling.{i}" in moving
+                for frame in frames:
+                    a, b = [
+                        np.array(frame[bone]).reshape(4, 4)
+                        for bone in [f"Sling.{i}", "Sweep brush"]
+                    ]
+                    assert np.linalg.norm(a[:3, 3] - b[:3, 3]) < 1e-4
+    if actor == "pump_leech" and name == "Attack":
+        collar = np.array([f["Collar"] for f in frames]).reshape(-1, 4, 4)
+        mouth = np.array([f["Head"] for f in frames]).reshape(-1, 4, 4)
+        assert np.abs(collar[:, :3, 3] - collar[0, :3, 3]).max() < 1e-5
+        reach = np.linalg.norm(mouth[:, :3, 3] - mouth[0, :3, 3], axis=1)
+        assert reach[33] > 0.34 and reach[:20].max() < 0.15
+        # The swelling should pass the first loop before the upper arch.
+        peaks = []
+        for i in (7, 15, 22):
+            coil = np.array([f[f"Segment.{i}"] for f in frames]).reshape(-1, 4, 4)
+            widths = np.linalg.norm(coil[:, :3, 0], axis=1)
+            assert widths.max() > 1.20
+            peaks.append(widths.argmax())
+        assert peaks[0] < peaks[1] < peaks[2] < 33
     if actor == "bodil_knell" and name == "Attack":
         assert "Clapper" in moving
         for side in (-1, 1):
