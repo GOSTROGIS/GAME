@@ -1078,5 +1078,41 @@
     "panel": 4,
     "sha256": "62317e53359ea002afaa414e48329734f09adc985fac7f4ef474bf26b01b533e",
     "sourceSha256": "fdd65512c31a12e2a231093e5b4222e2b7123abdf3a1e054ea61b52b1579cf22"
+  },
+  "damar_root": {
+    "folio": 41,
+    "panel": 1,
+    "sha256": "82fac41fbc92a25db4155940d78e5f076841abe53071dbc3308efd15dd6e4927",
+    "sourceSha256": "e4d6064a976ad9feac99ef034d81ec42d7c74bac53e50ae0c0621bf742de230a"
+  },
+  "pia_loam": {
+    "folio": 41,
+    "panel": 2,
+    "sha256": "cd6e406bfb336490197f0aa3219afbe6c930f1c9d2bee870ab938b6a94b91482",
+    "sourceSha256": "e4d6064a976ad9feac99ef034d81ec42d7c74bac53e50ae0c0621bf742de230a"
+  },
+  "elior_thimble": {
+    "folio": 42,
+    "panel": 1,
+    "sha256": "ba5d83246bc68a786fe64f1e723e5bf1971b41c1702db34207e73b1e316b869c",
+    "sourceSha256": "406855bf11961be900b56424da2ba2747e6b358e0570a39630061673f4dde4a7"
+  },
+  "grate_shadow": {
+    "folio": 41,
+    "panel": 3,
+    "sha256": "a7f50c1cefc55e33974c36e31806f6152a5c88b66193db50aa1316edb17889bb",
+    "sourceSha256": "e4d6064a976ad9feac99ef034d81ec42d7c74bac53e50ae0c0621bf742de230a"
+  },
+  "copper_pipe_crawler": {
+    "folio": 41,
+    "panel": 4,
+    "sha256": "88f4c3ce918e6f2c6bf8f577ac7d2e1f1fa56153e6c9bb0323d28a9f59b2b433",
+    "sourceSha256": "e4d6064a976ad9feac99ef034d81ec42d7c74bac53e50ae0c0621bf742de230a"
+  },
+  "mortar_slug": {
+    "folio": 42,
+    "panel": 3,
+    "sha256": "e693894ff4b633010fb1d63e2420b8d3d500ec060348b340c74d1b426f1ed124",
+    "sourceSha256": "406855bf11961be900b56424da2ba2747e6b358e0570a39630061673f4dde4a7"
   }
 }

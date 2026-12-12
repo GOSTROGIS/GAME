@@ -1,5 +1,5 @@
 {
-  "revision": "2115e766cd59af2011a656eee0b64371a5248195",
+  "revision": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -6379,6 +6379,72 @@
       "studio": {
         "commit": "2115e766cd59af2011a656eee0b64371a5248195",
         "timestamp": 1797110434
+      }
+    },
+    "cast/damar_root": {
+      "model": "work/actor-drafts/cast/damar_root/damar-root.glb",
+      "bytes": 9108696,
+      "sha256": "db9a4808f4880a34ede649e59ed36c7f952bbb246af28cae08370a4affb2b2f4",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
+        "timestamp": 1797112202
+      }
+    },
+    "cast/pia_loam": {
+      "model": "work/actor-drafts/cast/pia_loam/pia-loam.glb",
+      "bytes": 8859340,
+      "sha256": "b98dfda6781b8e5f19bebad4352819cafa1a1a50552496ff4352c4249615483f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
+        "timestamp": 1797112202
+      }
+    },
+    "cast/elior_thimble": {
+      "model": "work/actor-drafts/cast/elior_thimble/elior-thimble.glb",
+      "bytes": 14686624,
+      "sha256": "401ff4a0ab64936a6450ea7d72b227c45c389fde0c0fc67137c09fb8544882a3",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
+        "timestamp": 1797112202
+      }
+    },
+    "bestiary/grate_shadow": {
+      "model": "work/actor-drafts/bestiary/grate_shadow/grate-shadow.glb",
+      "bytes": 9116000,
+      "sha256": "a13714680d95123915eb7ce5e6eb220ee21cba33111333d7742cb46ae53e2a43",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
+        "timestamp": 1797112202
+      }
+    },
+    "bestiary/copper_pipe_crawler": {
+      "model": "work/actor-drafts/bestiary/copper_pipe_crawler/copper-pipe-crawler.glb",
+      "bytes": 5121036,
+      "sha256": "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
+        "timestamp": 1797112202
+      }
+    },
+    "bestiary/mortar_slug": {
+      "model": "work/actor-drafts/bestiary/mortar_slug/mortar-slug.glb",
+      "bytes": 10593904,
+      "sha256": "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
+        "timestamp": 1797112202
       }
     }
   }

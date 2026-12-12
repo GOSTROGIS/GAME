@@ -124,6 +124,14 @@ Compare the six [player strikes](yard-quay-players.jpg) and [opponent strikes](y
 
 Compare the eight [player strikes](yard-fog-players.jpg) and [opponent strikes](yard-fog.jpg).
 
+### Beneath the street grates
+
+[Play as Damar Root against Pia Loam](https://gostrogis.github.io/GAME/fight/?player=damar_root&opponent=pia_loam). Watch the gap between the first tile and the lift of the skillet lid.
+
+[Play as Grate Shadow against Copper Pipe Crawler](https://gostrogis.github.io/GAME/fight/?player=grate_shadow&opponent=copper_pipe_crawler). Let the last copper plate rise before moving out of the lane. The cat can close the distance as the pipe folds.
+
+Compare the [player strikes](yard-grate-players.jpg) and [opponent strikes](yard-grate.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

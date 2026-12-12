@@ -252,6 +252,17 @@
       "Yield": 58
     }
   },
+  "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c": {
+    "key": "bestiary/copper_pipe_crawler",
+    "frames": {
+      "Idle": 96,
+      "Move": 30,
+      "Attack": 66,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 56
+    }
+  },
   "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b": {
     "key": "bestiary/crucible_scuttler",
     "frames": {
@@ -417,6 +428,17 @@
       "Yield": 56
     }
   },
+  "a13714680d95123915eb7ce5e6eb220ee21cba33111333d7742cb46ae53e2a43": {
+    "key": "bestiary/grate_shadow",
+    "frames": {
+      "Idle": 92,
+      "Move": 30,
+      "Attack": 68,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 54
+    }
+  },
   "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e": {
     "key": "bestiary/hearth_draft",
     "frames": {
@@ -503,6 +525,17 @@
       "Hit": 18,
       "Victory": 63,
       "Yield": 52
+    }
+  },
+  "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca": {
+    "key": "bestiary/mortar_slug",
+    "frames": {
+      "Idle": 104,
+      "Move": 46,
+      "Attack": 86,
+      "Hit": 24,
+      "Victory": 82,
+      "Yield": 58
     }
   },
   "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3": {
@@ -1110,6 +1143,17 @@
       "Yield": 54
     }
   },
+  "db9a4808f4880a34ede649e59ed36c7f952bbb246af28cae08370a4affb2b2f4": {
+    "key": "cast/damar_root",
+    "frames": {
+      "Idle": 98,
+      "Move": 40,
+      "Attack": 64,
+      "Hit": 20,
+      "Victory": 78,
+      "Yield": 58
+    }
+  },
   "a76ed508cc3d089516c05036af931e9cb771adcf26480110f4a1f7978394a458": {
     "key": "cast/dara_quin",
     "frames": {
@@ -1207,6 +1251,17 @@
       "Hit": 20,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "401ff4a0ab64936a6450ea7d72b227c45c389fde0c0fc67137c09fb8544882a3": {
+    "key": "cast/elior_thimble",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 52,
+      "Hit": 17,
+      "Victory": 74,
+      "Yield": 55
     }
   },
   "e8b0e99e9f8c6b93dec79d13f0f874dc5d1ea8da46f4c10ab68bff38a6240418": {
@@ -1801,6 +1856,17 @@
       "Hit": 18,
       "Victory": 64,
       "Yield": 48
+    }
+  },
+  "b98dfda6781b8e5f19bebad4352819cafa1a1a50552496ff4352c4249615483f": {
+    "key": "cast/pia_loam",
+    "frames": {
+      "Idle": 124,
+      "Move": 46,
+      "Attack": 74,
+      "Hit": 22,
+      "Victory": 96,
+      "Yield": 68
     }
   },
   "80159179b111854002e9d37b6a512dd7d859aad1971428ad5fcca80461e0dff0": {

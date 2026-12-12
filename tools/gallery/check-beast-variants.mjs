@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        grate_shadow:['Lamp iris','Nose leather','Fugitive shadow','Cornea','Reflection'],
+        copper_pipe_crawler:['Rolled edge','Malachite','Chrysocolla','Worn brass'],
+        mortar_slug:['Wet seam','Mucus','Kiln brick','Old lime'],
         slipway_gull:['Dun web','Lacquer bill','Bill ridge','Sea scar'],
         pulley_widow:['Tarred hemp','Cold iron','Fresh rust','Smoked brass'],
         foghorn_wailer:['Cold breath','Edges','Membrane','Baleen','Void'],

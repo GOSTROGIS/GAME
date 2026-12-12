@@ -2338,5 +2338,83 @@
       "combat": "85ec3eeb68329eeed5fffa5e44682280ea5117998ca3e44b78de6a2261268d67"
     },
     "sheetSha256": "22bbd39ad62f80a3a430ab573f49b1b36f5e24d1e1bddd17b8e03a74ba49be40"
+  },
+  "cast/damar_root": {
+    "sha256": "db9a4808f4880a34ede649e59ed36c7f952bbb246af28cae08370a4affb2b2f4",
+    "portraitSha256": "82fac41fbc92a25db4155940d78e5f076841abe53071dbc3308efd15dd6e4927",
+    "silhouette": "The ceramic fork lifts with both hands. The first glazed tile reaches the far side on 37.",
+    "rear": "The ochre cape opens over the spare tubes. The train settles after the turn.",
+    "views": {
+      "study": "e6465b76fc59d3d08a3227f85ed4f4483d4c162132f17cad383ad3de42f4d964",
+      "side": "9b19d5771cd6bac2be12a084f57c37964f1b7060607bec12c7554afd9e28bcce",
+      "rear": "f0978a6ffd24a1e105cac663e000bd7a5e8bb64670e34c706cc5a5c64774daf9",
+      "combat": "50fb1c663fac39153f1ba717992dc1b4b5d1f842dcab18ec360a85aca720f0a0"
+    },
+    "sheetSha256": "78e44c79453f7a45cc1fcba1aebc0e2a25db74ba1c6b0ca253c90d2e5faecdbe"
+  },
+  "cast/pia_loam": {
+    "sha256": "b98dfda6781b8e5f19bebad4352819cafa1a1a50552496ff4352c4249615483f",
+    "portraitSha256": "cd6e406bfb336490197f0aa3219afbe6c930f1c9d2bee870ab938b6a94b91482",
+    "silhouette": "The vented lid flies up. Steam and nine small caps spiral from the skillet on 39.",
+    "rear": "The ladle and folded towel hang behind the apron as she brings the skillet back.",
+    "views": {
+      "study": "fe81ff48a9dd60d0481f637b7ea9071f99b3334f72c02686601a7a2d6164115a",
+      "side": "7234189b8248e78bf1dff88eb8b0d532b31daee517a4b4c3f2d3558a969d7328",
+      "rear": "7073238a418a0ff54e849ca0d7ee5e87acfda0caa5fc8de0c0076e5b386bb6d3",
+      "combat": "4d13df790fa6aaf0947ae6d290e9a036279d4be7477ba8eef64ea7b54714cde4"
+    },
+    "sheetSha256": "9ed6b55413651dbd00d6c5e48dfe3c2ade2d7f0dbc540fd933f2b8c6e514bc19"
+  },
+  "cast/elior_thimble": {
+    "sha256": "401ff4a0ab64936a6450ea7d72b227c45c389fde0c0fc67137c09fb8544882a3",
+    "portraitSha256": "ba5d83246bc68a786fe64f1e723e5bf1971b41c1702db34207e73b1e316b869c",
+    "silhouette": "He checks the eye of the pin in the light and turns it out on 27.",
+    "rear": "The spare pins swing beside a frayed polishing rag.",
+    "views": {
+      "study": "fab4b9ce8d61ffd5e36987695b3d58c425a71df4f3d1c1eb3bce1afed7a865a9",
+      "side": "3ce37bd32ebfd0be83149a4536082a66fa2a3421f1bcaf0284f860671c47381e",
+      "rear": "e37739f2e1c0942c2a40a7d96d9c9dc1dd07c5e6edfca2e75cfcad78875bd988",
+      "combat": "5d9fac71a15d1dbe220548dfd93790b5cc0e0ba91433bc7cd22712540036fd11"
+    },
+    "sheetSha256": "59b2b1bbf21f54f4523653482a6d454b09a236fa3a88f8e7ed143d4c44aa8eda"
+  },
+  "bestiary/grate_shadow": {
+    "sha256": "a13714680d95123915eb7ce5e6eb220ee21cba33111333d7742cb46ae53e2a43",
+    "portraitSha256": "a7f50c1cefc55e33974c36e31806f6152a5c88b66193db50aa1316edb17889bb",
+    "silhouette": "The shadow passes through the bars before the paws move. The whiskers fan out for the leap on 36.",
+    "rear": "The tail curls beneath the striped haunches and lifts clear as the cat crouches.",
+    "views": {
+      "study": "3199c50dbeb7020b9ee9889343643b0fdfdc8fbbef6e453e0854f76fdab224fc",
+      "side": "2be1f9c289000afc7691db41cb91824d2c0f52ef7b9d0a0c783fccb3eaf91b43",
+      "rear": "d8a960e5df512f6d88d88cda2ea676b37cda6472065fafdb0ee0380d06b007a7",
+      "combat": "f42382b2182a5781e1d96fbb54ab9dfccdd5cdb8061eedc0fd4e682d628617c2"
+    },
+    "sheetSha256": "3365956da13485974181d009a5066b745fa4d82b172e1c8a1fcb7036b40df28b"
+  },
+  "bestiary/copper_pipe_crawler": {
+    "sha256": "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c",
+    "portraitSha256": "88f4c3ce918e6f2c6bf8f577ac7d2e1f1fa56153e6c9bb0323d28a9f59b2b433",
+    "silhouette": "The plates lift from the tail toward the head. The fangs drop into the lane on 42.",
+    "rear": "The rear pair brace against the floor as thirteen copper plates click into line.",
+    "views": {
+      "study": "b91e4be9e1f06628ffbfe61c4fc47abf6939707b950f90a844c8f35422d90f8f",
+      "side": "22fb28849221ea567314d37f7cd66f279141a39d3426794d882e76fab7c8e709",
+      "rear": "75b6074330f215f4288b9c7bac643ee87d82e92f52a8a84ad1fa8b9c0b4b0441",
+      "combat": "213fae5846f329b6f57865abc640badd91a8949ce39678e0d15ed5cc5ca0105f"
+    },
+    "sheetSha256": "e8dee51008291eb033e197f84626a579c23cb6b6facf652b2404b736a224e565"
+  },
+  "bestiary/mortar_slug": {
+    "sha256": "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca",
+    "portraitSha256": "e693894ff4b633010fb1d63e2420b8d3d500ec060348b340c74d1b426f1ed124",
+    "silhouette": "A wet seam retreats along the belly. The mantle pitches forward on 40.",
+    "rear": "The bricks and patches of old lime follow the movement of the foot.",
+    "views": {
+      "study": "ebdb6b1467bd1d2f752d8e7339c02ab0a4fa8c1d898f29123352ed5fdd72a654",
+      "side": "38b05bdb0392bef6c9646173ac8baf97a1ea1cd1759fc469705d308de142aa2b",
+      "rear": "14321684ae123c1bf796757abc06061ea2ea2f16c87e6d6d61604a4158d75ba7",
+      "combat": "662fdd38073d1a8dbb709cdb2be9af251efb524b3d6461f1fbea01fc6ab1a104"
+    },
+    "sheetSha256": "b46d2f69613c480f5f287ec2668afd4e749b16c742cb9f5e428144f1eff59b6d"
   }
 }

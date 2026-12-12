@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "elior_thimble": 1.851,
+        "damar_root": 1.82,
+        "pia_loam": 1.843,
         "iris_jut": 1.76,
         "viko_plank": 1.86,
         "enna_hake": 1.87,
@@ -873,6 +876,28 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(aim)
         c.data.ortho_scale = span
         c.location = p + Vector(offset)
+    if path.name == "pia_loam":
+        a += 0.715585
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.064)) * 3
+    if path.name == "grate_shadow":
+        p = Vector((0, 0.015, 0.568))
+        c.data.ortho_scale = 2.29
+        a = {"front": 0.442, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.158)) * 3
+    if path.name == "mortar_slug":
+        p = Vector((0, 0.006, 0.782))
+        c.data.ortho_scale = 2.89
+        a, z = {
+            "front": (0.777, 0.209),
+            "side": (1.57, 0.171),
+            "rear": (3.31, 0.283),
+            "combat": (-0.588, 0.201),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "copper_pipe_crawler":
+        p = Vector((-0.102, -0.099, 0.393))
+        c.data.ortho_scale = 4.113
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.558)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

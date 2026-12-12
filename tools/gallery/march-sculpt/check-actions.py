@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "elior_thimble": (104, 36, 52, 17, 74, 55),
+    "damar_root": (98, 40, 64, 20, 78, 58),
+    "pia_loam": (124, 46, 74, 22, 96, 68),
+    "grate_shadow": (92, 30, 68, 18, 70, 54),
+    "copper_pipe_crawler": (96, 30, 66, 18, 68, 56),
+    "mortar_slug": (104, 46, 86, 24, 82, 58),
     "foghorn_wailer": (120, 44, 84, 22, 88, 68),
     "iris_jut": (98, 36, 60, 18, 72, 54),
     "viko_plank": (116, 42, 76, 21, 94, 64),
@@ -218,6 +224,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "elior_thimble",
+    "damar_root",
+    "pia_loam",
+    "grate_shadow",
+    "copper_pipe_crawler",
+    "mortar_slug",
     "iris_jut",
     "viko_plank",
     "enna_hake",
@@ -419,6 +431,9 @@ else:
 
 
 grips = {
+    "elior_thimble": [("Hand.1", "Implement")],
+    "damar_root": [("Hand.-1", "Fork"), ("Hand.1", "Fork")],
+    "pia_loam": [("Hand.-1", "Implement"), ("Hand.1", "Support")],
     "solvi_reel": [("Hand.-1", "Implement")],
     "iris_jut": [("Hand.1", "Folio")],
     "viko_plank": [("Hand.-1", "Implement")],
@@ -693,6 +708,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "bilge_glutton" and name == "Attack" and 30 <= frame <= 43:
             assert low > 0.01, (name, frame, low)
+        elif actor == "grate_shadow" and name == "Attack" and 28 <= frame <= 40:
+            assert 0.005 < low < 0.007, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -2917,3 +2934,101 @@ for name, count in timings.items():
             tip = eye[:, :3, 3] + 0.11 * eye[:, :3, 1]
             assert tip[:, 1].argmin() == 38
             assert abs(tip[38, 0]) < 0.061 and tip[38, 1] < -1.44
+
+    if actor == "damar_root" and name == "Attack":
+        hit = np.array(frames[37]["Tile.0"]).reshape(4, 4)
+        assert np.max(abs(hit[:3, 3] - [0, -1.63, 1.08])) < 0.002
+        assert "Train" in moving and all(f"Tile.{i}" in moving for i in range(7))
+
+    if actor == "copper_pipe_crawler" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        b = -0.48869219
+        for s in (-1, 1):
+            hook = track(f"Fang.{s}")
+            tip = (
+                hook
+                @ np.linalg.inv(hook[0])
+                @ np.array(
+                    [
+                        np.sin(b) * 1.733 + s * 0.035 * np.cos(b),
+                        -np.cos(b) * 1.733 + s * 0.035 * np.sin(b),
+                        0.095,
+                        1,
+                    ]
+                )
+            )
+            x = tip[:, 0] * np.cos(b) + tip[:, 1] * np.sin(b)
+            d = tip[:, 0] * np.sin(b) - tip[:, 1] * np.cos(b)
+            print(
+                "Fang",
+                s,
+                tip[34, 2],
+                d.argmax(),
+                d[42],
+                x[42],
+                tip[42, 2],
+                tip[:, 2].min(),
+            )
+            assert d.argmax() == 42 and abs(x[42]) < 0.05 and d[42] > 1.95
+            assert tip[34, 2] - tip[42, 2] > 0.71
+            foot = track(f"Pipe.{s}.10.Needle")
+            mesh = bodies[0][0]
+            group = mesh.vertex_groups[f"Pipe.{s}.10.Needle"].index
+            point = min(
+                (
+                    v.co
+                    for v in mesh.data.vertices
+                    if any(g.group == group for g in v.groups)
+                ),
+                key=lambda v: v.z,
+            )
+            toe = foot @ np.linalg.inv(foot[0]) @ np.array([*point, 1])
+            assert np.abs(toe[33:50] - toe[42]).max() < 1e-4
+
+    if actor == "mortar_slug":
+
+        def xyz(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)[:, :3, 3]
+
+        if name == "Attack":
+            gap = xyz("Root")[:, 1] - xyz("Wetline")[:, 1]
+            assert gap[17] > gap[0] + 0.55 and gap[31] < gap[0]
+            front = xyz("Head")
+            assert front[:, 1].argmin() == 40 and front[40, 1] < -1.90
+            assert front[18, 1] > -0.68
+            arch = xyz("Vault")
+            assert arch[40, 2] < arch[50, 2] - 0.041
+        if name == "Move":
+            for s in (-1, 1):
+                foot = xyz(f"Palm.{s}")
+                assert np.ptp(foot[:, 2]) > 0.08 and np.ptp(foot[:, 1]) > 0.115
+            assert np.ptp(xyz("Fold.2")[:, 1] - xyz("Fold.6")[:, 1]) > 0.213
+
+    if actor == "grate_shadow" and name == "Attack":
+
+        def trace(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)[:, :3, 3]
+
+        assert trace("Shade")[18, 1] < -1.10
+        assert trace("Head")[36, 1] < -1.34
+        assert "Fan.1" in moving
+        for side in (-1, 1):
+            paw = trace(f"Fore.{side}.Foot")
+            assert np.max(abs(paw[:28] - paw[0])) < 0.001
+            assert np.min(paw[28:41, 2]) > 0.12
+            assert paw[36, 1] < -1.45
+
+    if actor == "pia_loam":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        pot = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+        support = np.array([f["Support"] for f in frames]).reshape(-1, 4, 4)
+        relative = np.linalg.inv(pot) @ support
+        assert abs(relative - relative[0]).max() < 0.001
+        if name == "Attack":
+            vapor = np.array([f["Steam.0"] for f in frames]).reshape(-1, 4, 4)
+            assert vapor[:, 1, 3].argmin() == 39
+            assert abs(vapor[39, 0, 3]) < 0.061 and vapor[39, 1, 3] < -1.47
