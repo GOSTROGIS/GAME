@@ -1,0 +1,14 @@
+{
+  "actor": "mortar_slug",
+  "group": "enemies",
+  "modelSha256": "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca",
+  "portraitSha256": "e693894ff4b633010fb1d63e2420b8d3d500ec060348b340c74d1b426f1ed124",
+  "views": {
+    "front": "ebdb6b1467bd1d2f752d8e7339c02ab0a4fa8c1d898f29123352ed5fdd72a654",
+    "side": "38b05bdb0392bef6c9646173ac8baf97a1ea1cd1759fc469705d308de142aa2b",
+    "rear": "14321684ae123c1bf796757abc06061ea2ea2f16c87e6d6d61604a4158d75ba7",
+    "combat": "662fdd38073d1a8dbb709cdb2be9af251efb524b3d6461f1fbea01fc6ab1a104"
+  },
+  "reviewSha256": "6739bddc6ec5fc4bcfb9c124e19be84dae98d3f39622d5138fbb7ab34a75e724",
+  "webglSha256": "ab46464f65c5411818ddf7b3a85afc8295ed35e4722aaa0fa1eeacf8ff540081"
+}

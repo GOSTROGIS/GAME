@@ -41317,6 +41317,42 @@
     "work/actor-drafts/bestiary/copper_pipe_crawler/individual-design-views/combat.webp": {
       "bytes": 40536,
       "sha256": "213fae5846f329b6f57865abc640badd91a8949ce39678e0d15ed5cc5ca0105f"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/mortar-slug.glb": {
+      "bytes": 10593904,
+      "sha256": "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/individual-design-views/concept.webp": {
+      "bytes": 118116,
+      "sha256": "e693894ff4b633010fb1d63e2420b8d3d500ec060348b340c74d1b426f1ed124"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/visual-release.json": {
+      "bytes": 286,
+      "sha256": "f81a417f6304d454c80d59aab61c261efcce3c2c79d9791043e2029f7c4783d4"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "d8136ffa979f0302f948b1d1ba3dd3bc22d9ccb9744f224f80bb5cd611a7e9de"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/submission.json": {
+      "bytes": 735,
+      "sha256": "e4c488d0431f5adf2a1d6964b72649e63ccdc2d591c4ed1e67aa164c436dcf54"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/individual-design-views/front.webp": {
+      "bytes": 94232,
+      "sha256": "ebdb6b1467bd1d2f752d8e7339c02ab0a4fa8c1d898f29123352ed5fdd72a654"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/individual-design-views/side.webp": {
+      "bytes": 94470,
+      "sha256": "38b05bdb0392bef6c9646173ac8baf97a1ea1cd1759fc469705d308de142aa2b"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/individual-design-views/rear.webp": {
+      "bytes": 74878,
+      "sha256": "14321684ae123c1bf796757abc06061ea2ea2f16c87e6d6d61604a4158d75ba7"
+    },
+    "work/actor-drafts/bestiary/mortar_slug/individual-design-views/combat.webp": {
+      "bytes": 89116,
+      "sha256": "662fdd38073d1a8dbb709cdb2be9af251efb524b3d6461f1fbea01fc6ab1a104"
     }
   }
 }
