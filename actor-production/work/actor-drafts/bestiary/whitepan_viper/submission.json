@@ -1,0 +1,14 @@
+{
+  "actor": "whitepan_viper",
+  "group": "enemies",
+  "modelSha256": "6248541d993624582dda6579e05215f975d2f92d0ef311ebc807c8d68648b359",
+  "portraitSha256": "187a89d0b14d2b58e832def3de0062e8f432265156a62a342a0de7e28d374148",
+  "views": {
+    "front": "46223971f1e6aae599074a099c6d6ecacb9bda84483b57bcfaf01a88151e8444",
+    "side": "dcb3fcad1916d7b9f0dc039dd580d628c25c2a00c0cb8c2257f6e22cb21a9236",
+    "rear": "031f94661c852ee87a9b22642f4d058d4d84099194bbf0dcd62e0f38f226a6f1",
+    "combat": "c1907097d66e831e830a5873535ac2e4033e4c7de1e08bd95f029e6ea673d712"
+  },
+  "reviewSha256": "3e464b654af06c5179efbcbc9bebedb87688c799e52987ebce14265a4cbd5a6e",
+  "webglSha256": "0f48dca5bebe90e16ef9e4c53ca7f67993bf0bc4bc4e35677b06d675a46302c4"
+}
