@@ -1,0 +1,14 @@
+{
+  "actor": "gnomon_stalker",
+  "group": "enemies",
+  "modelSha256": "0abd75d0bb0087909af3a1e46dbd45e18f2d8ea2b57d6e87752c46b0b77232b1",
+  "portraitSha256": "43829d497a123c5b213d64ac167cd9aa5e7fc20f34920fda063eba3aaf77f5f6",
+  "views": {
+    "front": "8df416a3a0ee4e1dd73679d776cf8b6d19f0ddfb8ce58b5832d72b2618d971ce",
+    "side": "1c5ac599cad730bd280736b9a58a34a58f115e62e6f3fdc760343627daa3b461",
+    "rear": "5dcaa55ffa41715081af556dc8bd8598a17e3bc33cacd5b6cb5e39e9548b7e98",
+    "combat": "c09168b168af586aa045051c8b27aba626c2066c364bb2561ac2fb93ad3ca546"
+  },
+  "reviewSha256": "35d329684a13e4810eb241f963cbe5a4931861f8723694a742a81b43c3e42449",
+  "webglSha256": "777ff2129d868bd5dcf8e9d50aea3073b3453f1b1b47868d87da8f44c0d17dc3"
+}

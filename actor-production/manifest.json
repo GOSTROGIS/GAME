@@ -39625,6 +39625,42 @@
     "work/actor-drafts/bestiary/salt_lather_jackal/individual-design-views/combat.webp": {
       "bytes": 75482,
       "sha256": "bef92757c378bb679c57fdd1760ed1a0a299768fa0ddd6d6960d48da744b2118"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/gnomon-stalker.glb": {
+      "bytes": 4539516,
+      "sha256": "0abd75d0bb0087909af3a1e46dbd45e18f2d8ea2b57d6e87752c46b0b77232b1"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/individual-design-views/concept.webp": {
+      "bytes": 152790,
+      "sha256": "43829d497a123c5b213d64ac167cd9aa5e7fc20f34920fda063eba3aaf77f5f6"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/visual-release.json": {
+      "bytes": 319,
+      "sha256": "241c30426468e781c72c47500e8c6f034b7242ac86acb68a286894257bce1c20"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/webgl-pose-review.json": {
+      "bytes": 309,
+      "sha256": "aa576b93d3f7b353843c6b901608fddbd69bd99720f5040da923495e9974eddc"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/submission.json": {
+      "bytes": 738,
+      "sha256": "87c6f00cd118f704ebe9aa0afb0f683390785562888fe89db8d2e1a95a737afd"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/individual-design-views/front.webp": {
+      "bytes": 44224,
+      "sha256": "8df416a3a0ee4e1dd73679d776cf8b6d19f0ddfb8ce58b5832d72b2618d971ce"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/individual-design-views/side.webp": {
+      "bytes": 48600,
+      "sha256": "1c5ac599cad730bd280736b9a58a34a58f115e62e6f3fdc760343627daa3b461"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/individual-design-views/rear.webp": {
+      "bytes": 45766,
+      "sha256": "5dcaa55ffa41715081af556dc8bd8598a17e3bc33cacd5b6cb5e39e9548b7e98"
+    },
+    "work/actor-drafts/bestiary/gnomon_stalker/individual-design-views/combat.webp": {
+      "bytes": 40720,
+      "sha256": "c09168b168af586aa045051c8b27aba626c2066c364bb2561ac2fb93ad3ca546"
     }
   }
 }
