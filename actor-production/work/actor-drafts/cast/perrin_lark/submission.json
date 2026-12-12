@@ -1,0 +1,14 @@
+{
+  "actor": "perrin_lark",
+  "group": "people",
+  "modelSha256": "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4",
+  "portraitSha256": "da6374cddefe7c23b64adce44b7bc37d17f09bfc508d01fcc0f5bca1bb63f6cb",
+  "views": {
+    "front": "7686379534de0e3057f6da8e80b18dbb90a449e08368df05fc34818051c086cc",
+    "side": "046f4ae7088a577cf59b46e5a48a1e5b8d03348749f9b63e23c7b78a6a509c97",
+    "rear": "a60eced570811fd4736b62c7221a188beb0a1b7b3e9d0da31ba0c9261d2c4a74",
+    "combat": "cba677030b5b747e83466c8c68f0620188cbd9c16a13f393885b291a2a4ef3a3"
+  },
+  "reviewSha256": "08dbf7ebab7e277053eb69a2095724564389a52dd95881b88cbde7247a92cde3",
+  "webglSha256": "e9937333fb8d1c8d28f6613e1eb7cc22b408cf6b1567868b9d155a528e905328"
+}

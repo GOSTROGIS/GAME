@@ -36025,6 +36025,42 @@
     "work/actor-drafts/bestiary/mound_knocker/individual-design-views/combat.webp": {
       "bytes": 97394,
       "sha256": "6cf9749bf7566c40477d7487aa380958c9de9ef26c49311f72ecef3032b03cd3"
+    },
+    "work/actor-drafts/cast/perrin_lark/perrin-lark.glb": {
+      "bytes": 8822400,
+      "sha256": "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4"
+    },
+    "work/actor-drafts/cast/perrin_lark/individual-design-views/concept.webp": {
+      "bytes": 151710,
+      "sha256": "da6374cddefe7c23b64adce44b7bc37d17f09bfc508d01fcc0f5bca1bb63f6cb"
+    },
+    "work/actor-drafts/cast/perrin_lark/visual-release.json": {
+      "bytes": 408,
+      "sha256": "31aaa550021f769ec3a2758f6ec66d6da99959b6352a7003427848d9453de9aa"
+    },
+    "work/actor-drafts/cast/perrin_lark/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "b8c30ecf33a1f0ccd6f5ccc3595e1f1690aba1e5a139ffe5f9a97340176b24ea"
+    },
+    "work/actor-drafts/cast/perrin_lark/submission.json": {
+      "bytes": 734,
+      "sha256": "b9c6a83e0f24225a111ead545338f2853bc91a5dfe1068a3c92566256a2d566c"
+    },
+    "work/actor-drafts/cast/perrin_lark/individual-design-views/front.webp": {
+      "bytes": 56542,
+      "sha256": "7686379534de0e3057f6da8e80b18dbb90a449e08368df05fc34818051c086cc"
+    },
+    "work/actor-drafts/cast/perrin_lark/individual-design-views/side.webp": {
+      "bytes": 47768,
+      "sha256": "046f4ae7088a577cf59b46e5a48a1e5b8d03348749f9b63e23c7b78a6a509c97"
+    },
+    "work/actor-drafts/cast/perrin_lark/individual-design-views/rear.webp": {
+      "bytes": 54356,
+      "sha256": "a60eced570811fd4736b62c7221a188beb0a1b7b3e9d0da31ba0c9261d2c4a74"
+    },
+    "work/actor-drafts/cast/perrin_lark/individual-design-views/combat.webp": {
+      "bytes": 50016,
+      "sha256": "cba677030b5b747e83466c8c68f0620188cbd9c16a13f393885b291a2a4ef3a3"
     }
   }
 }
