@@ -1,0 +1,14 @@
+{
+  "actor": "frit_skimmer",
+  "group": "enemies",
+  "modelSha256": "c8cf7afc3ff762d4abf1ff36a787ab347e1e9a88b2aa2f54560081546e55cc30",
+  "portraitSha256": "d0be81cb522c25797870c9aed0261b822586c0d6e3d0f0bac9ff5c4ab2b53a65",
+  "views": {
+    "front": "3c57bd14834018294fec6c3ef748a3e9df93003f34cee88f8a199a50a5fdf18e",
+    "side": "0905845b05c8bfc1737eb95b0db9686d60fdf4fc62699af30a1abffd89c70fe5",
+    "rear": "316430859f4e0256e5fc09949cabd7a70c0aa704ccde57cf3a609a98253dbfc2",
+    "combat": "a0d7d0403fbd4a9e344194f3e607acf9ead13e4912c5eb5ff12c5a72e4f89871"
+  },
+  "reviewSha256": "687b84ad1a863a7efe3bbd0d07b2c9f2d3b23013ad26709da2167205ff7195b7",
+  "webglSha256": "27519e85d2b4a0bc354330ad4542a18c70fcfb314d3aafe092e6acc35fefc9c3"
+}
