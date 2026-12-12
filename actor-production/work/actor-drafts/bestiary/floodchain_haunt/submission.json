@@ -1,0 +1,14 @@
+{
+  "actor": "floodchain_haunt",
+  "group": "enemies",
+  "modelSha256": "6801cc4776b7e7e6eb0f51691599d471dc15b701142794875e86f27fc57d8bd4",
+  "portraitSha256": "c0df9a515e26fa5f302a5cf44afa11b20dc5231f146de23041f57322a6fb93cc",
+  "views": {
+    "front": "191584be05919718a27a156d8084599168a47f68faf7faade62ed115e9dbea8a",
+    "side": "8d2759e4811dfbadbb56f3d302f38bea014c67f7b0ea5f0604b30a5af1536fbf",
+    "rear": "496e3f675e8ba23b516c90438703c4293321d78583b9767a594c4f18359ead77",
+    "combat": "d1d8af5f199921ab0ecb8b9c6f7e84931a50ad6ce0a5a7bd60fd99a6ca117270"
+  },
+  "reviewSha256": "53d65136b52b3203d285f9ec5fa771b7414951ca5a40f181340ee34ef318398a",
+  "webglSha256": "eca395eb970aa948b64386af645f4247173dc27f5f0ccd6a5dc9bff34befca45"
+}
