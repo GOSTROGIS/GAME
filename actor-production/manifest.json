@@ -32507,8 +32507,8 @@
       "sha256": "3aaa089bdbe1bb9501aed30277e7dc2c98a7b842c87a9e327017ace0c2c9d2ad"
     },
     "work/actor-drafts/cast/uma_sallow/uma-sallow.glb": {
-      "bytes": 831716,
-      "sha256": "89da0137bd4bdfa9700c887b92d3586db928f2673eb9cfea20f85202149fbc8b"
+      "bytes": 8913100,
+      "sha256": "b80b093d87621893daf794173d1860940eb97f745186320c73c39d3b7c9d79b2"
     },
     "work/actor-drafts/cast/uma_sallow/individual-design-views/concept.webp": {
       "bytes": 118084,
@@ -32523,16 +32523,16 @@
       "sha256": "b9b29d70069c2abd8de760cb12b0f62d988a4cf14944be41338126bfc14ee246"
     },
     "work/actor-drafts/cast/uma_sallow/individual-design-views/side.webp": {
-      "bytes": 8528,
-      "sha256": "ff94e867b16cdd971c972512a560e3f95003c9f113dde3e90a111c7b9948a80d"
+      "bytes": 85230,
+      "sha256": "e7b93c07f11fa0f439ab2966457250cc10d38b604d3f2f7f01c4ecf452c2e364"
     },
     "work/actor-drafts/cast/uma_sallow/individual-design-views/rear.webp": {
-      "bytes": 17548,
-      "sha256": "c19030aab1e6fa4216c8bb4e43516e7033de8ba6c2db130e007b89cf4e93eed2"
+      "bytes": 127416,
+      "sha256": "12baa52992650fe501aa52f2997b5969ba0ab1e20466f64890e9538765a7463f"
     },
     "work/actor-drafts/cast/uma_sallow/individual-design-views/combat.webp": {
-      "bytes": 15292,
-      "sha256": "ebf13c3f796aecd96f4d68b7382d212548af1a05629359f89a84bbf6f373f192"
+      "bytes": 95470,
+      "sha256": "dc65e325cd481ad5bb43ba4f35be09dd585bb8f612b36b565eb2f258eded80e0"
     },
     "work/actor-drafts/cast/jeth_bow/jeth-bow.glb": {
       "bytes": 9561768,
@@ -32955,8 +32955,8 @@
       "sha256": "924e3f9d620ebc5a22f956f6cbfc2eccbcdbbae664a3851be037f58eb590d549"
     },
     "work/actor-drafts/cast/uma_sallow/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "a3f40ea8e4cf64a8222a7b71424ee1bccb44c64bd6213d54a44f1e8b6d8a5f12"
+      "bytes": 310,
+      "sha256": "4f36d8a27b1754337d7d8a968fcd43113e79f9cf1969dc3003d2af738254e674"
     },
     "work/actor-drafts/cast/jeth_bow/webgl-pose-review.json": {
       "bytes": 310,
@@ -35701,6 +35701,18 @@
     "work/actor-drafts/cast/sera_tillow/individual-design-views/front.webp": {
       "bytes": 90434,
       "sha256": "2e5ab29d17db6ed6e46fe750cbb1c6fb92b3a8f8c881482fa9d71a38329297e1"
+    },
+    "work/actor-drafts/cast/uma_sallow/visual-release.json": {
+      "bytes": 442,
+      "sha256": "e645dfae7d2ec7a31bffe527053d926f379495c28d1b9808e9cb05d78906cdd3"
+    },
+    "work/actor-drafts/cast/uma_sallow/submission.json": {
+      "bytes": 734,
+      "sha256": "455a03eb74cdce67bd7a5e9443620012091bef731f6fba580aa5e5838aeb70bd"
+    },
+    "work/actor-drafts/cast/uma_sallow/individual-design-views/front.webp": {
+      "bytes": 117852,
+      "sha256": "7854f1e749297f57ae734f71d1876d107cc8dc560d5e88779278334383f33722"
     }
   }
 }
