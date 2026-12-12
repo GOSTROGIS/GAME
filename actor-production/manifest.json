@@ -37609,6 +37609,42 @@
     "work/actor-drafts/bestiary/peatback_groundling/individual-design-views/combat.webp": {
       "bytes": 90568,
       "sha256": "c7e1be560e0b015e6f12c65d5a4a4f45dd2cdf55aecedc8f609825b116bafd89"
+    },
+    "work/actor-drafts/cast/eska_rill/eska-rill.glb": {
+      "bytes": 8738028,
+      "sha256": "6a0fe84a7338dcb16925f7242ee34e5fd30dd9cd3cab3bc9b4010dbdbc871f2e"
+    },
+    "work/actor-drafts/cast/eska_rill/individual-design-views/concept.webp": {
+      "bytes": 152098,
+      "sha256": "0b16c53eeee4784e2ad1f70fab16569b3ce397836f0683e3d00eb90cfc7c2a5d"
+    },
+    "work/actor-drafts/cast/eska_rill/visual-release.json": {
+      "bytes": 433,
+      "sha256": "79f9e628fbc0bf6835a5ff6e4e94dbec59ebd366c8f673cd9f6e835bba026e21"
+    },
+    "work/actor-drafts/cast/eska_rill/webgl-pose-review.json": {
+      "bytes": 312,
+      "sha256": "7b60ca64dbe37b7ec1156a57e4134d73522c0daf7d03772649b7aa28d3d1a852"
+    },
+    "work/actor-drafts/cast/eska_rill/submission.json": {
+      "bytes": 732,
+      "sha256": "0c58360c33298b2a999006d56689a03888e63ce0afb755cfc882ee3c01eeaa59"
+    },
+    "work/actor-drafts/cast/eska_rill/individual-design-views/front.webp": {
+      "bytes": 72606,
+      "sha256": "30fb98352a35072b75d70121bdb617be767cfbb423935bc672ec0c4c283cd723"
+    },
+    "work/actor-drafts/cast/eska_rill/individual-design-views/side.webp": {
+      "bytes": 58888,
+      "sha256": "354ff2f5467db0533426ede5a52d7c8047eb3b5b4db1bc0cd1cda2b38ef43727"
+    },
+    "work/actor-drafts/cast/eska_rill/individual-design-views/rear.webp": {
+      "bytes": 74796,
+      "sha256": "e79b4830096bc476a81eef7b13155ee51c02b26a5b3639e2036ea24a52351370"
+    },
+    "work/actor-drafts/cast/eska_rill/individual-design-views/combat.webp": {
+      "bytes": 64288,
+      "sha256": "3d69f2e66e57c34a31f13621ad7283b8d97400d8780ae5fc9eb16058b79236b8"
     }
   }
 }

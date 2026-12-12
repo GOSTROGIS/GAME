@@ -1,0 +1,14 @@
+{
+  "actor": "eska_rill",
+  "group": "people",
+  "modelSha256": "6a0fe84a7338dcb16925f7242ee34e5fd30dd9cd3cab3bc9b4010dbdbc871f2e",
+  "portraitSha256": "0b16c53eeee4784e2ad1f70fab16569b3ce397836f0683e3d00eb90cfc7c2a5d",
+  "views": {
+    "front": "30fb98352a35072b75d70121bdb617be767cfbb423935bc672ec0c4c283cd723",
+    "side": "354ff2f5467db0533426ede5a52d7c8047eb3b5b4db1bc0cd1cda2b38ef43727",
+    "rear": "e79b4830096bc476a81eef7b13155ee51c02b26a5b3639e2036ea24a52351370",
+    "combat": "3d69f2e66e57c34a31f13621ad7283b8d97400d8780ae5fc9eb16058b79236b8"
+  },
+  "reviewSha256": "bae4dbc9e291b00d31b41279dd36258cbe8e53204966a8cf7a2ec5b9dab0ffe4",
+  "webglSha256": "3be998b0786534d2ec589d608f23f348ea9f665b06a34f782bf5db3eca5224fa"
+}
