@@ -1,0 +1,14 @@
+{
+  "actor": "enna_hake",
+  "group": "people",
+  "modelSha256": "e8b0e99e9f8c6b93dec79d13f0f874dc5d1ea8da46f4c10ab68bff38a6240418",
+  "portraitSha256": "2c0efc4da1d8add2a347e5244172b3ee352bd58c3607c630e642aea4ae4f8884",
+  "views": {
+    "front": "dcd40a51caad6d71ee43adc376939107b01f0f49236987688615c2a1dcd858ae",
+    "side": "eacf16651e7a396fcc74d4d645ea7a4ef97609a5bb56989cca80ecc775942672",
+    "rear": "7579a5e8abe609f99bed80adf666d8f37951880790604068095ef6a32b1e53b8",
+    "combat": "8993912c0e1c60f9abdac86b5ffa0e52ffb1480b064b3b88c8c29c230e99b23e"
+  },
+  "reviewSha256": "1adb542dd886523e3b64a7c725c069fe8a386376b50283719b38f472ffbdb26b",
+  "webglSha256": "b723b029c8b384632845cacf94ddf84a1a861568451e85c64ac4bf38d463713c"
+}

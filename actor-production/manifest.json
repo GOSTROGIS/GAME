@@ -41173,6 +41173,42 @@
     "work/actor-drafts/bestiary/hull_rasp/individual-design-views/combat.webp": {
       "bytes": 63404,
       "sha256": "85ec3eeb68329eeed5fffa5e44682280ea5117998ca3e44b78de6a2261268d67"
+    },
+    "work/actor-drafts/cast/enna_hake/enna-hake.glb": {
+      "bytes": 17390728,
+      "sha256": "e8b0e99e9f8c6b93dec79d13f0f874dc5d1ea8da46f4c10ab68bff38a6240418"
+    },
+    "work/actor-drafts/cast/enna_hake/individual-design-views/concept.webp": {
+      "bytes": 161528,
+      "sha256": "2c0efc4da1d8add2a347e5244172b3ee352bd58c3607c630e642aea4ae4f8884"
+    },
+    "work/actor-drafts/cast/enna_hake/visual-release.json": {
+      "bytes": 240,
+      "sha256": "d0786d1edd55c8a7c7d931d8a6ff6781e01c0af3ed35d0f39886367d9b50bcf2"
+    },
+    "work/actor-drafts/cast/enna_hake/webgl-pose-review.json": {
+      "bytes": 313,
+      "sha256": "a6497039dd0b8d234ab4bb28a8605f5992235caa09a6cf54f43aef71f227b8c7"
+    },
+    "work/actor-drafts/cast/enna_hake/submission.json": {
+      "bytes": 732,
+      "sha256": "d7185521c1b01885121273a0a13bb3e20d858b42892754d4a6b33db923031a65"
+    },
+    "work/actor-drafts/cast/enna_hake/individual-design-views/front.webp": {
+      "bytes": 79320,
+      "sha256": "dcd40a51caad6d71ee43adc376939107b01f0f49236987688615c2a1dcd858ae"
+    },
+    "work/actor-drafts/cast/enna_hake/individual-design-views/side.webp": {
+      "bytes": 66610,
+      "sha256": "eacf16651e7a396fcc74d4d645ea7a4ef97609a5bb56989cca80ecc775942672"
+    },
+    "work/actor-drafts/cast/enna_hake/individual-design-views/rear.webp": {
+      "bytes": 77952,
+      "sha256": "7579a5e8abe609f99bed80adf666d8f37951880790604068095ef6a32b1e53b8"
+    },
+    "work/actor-drafts/cast/enna_hake/individual-design-views/combat.webp": {
+      "bytes": 68626,
+      "sha256": "8993912c0e1c60f9abdac86b5ffa0e52ffb1480b064b3b88c8c29c230e99b23e"
     }
   }
 }
