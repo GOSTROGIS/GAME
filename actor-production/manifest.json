@@ -35845,6 +35845,42 @@
     "work/actor-drafts/bestiary/cathedral_stag/courtyard/submission.json": {
       "bytes": 913,
       "sha256": "7703162f111f62ded3265c1f63581d481df056af3aa36e571a7f4495e98c4975"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/model.glb": {
+      "bytes": 9368596,
+      "sha256": "08aaa84d9ec285457df2ea587bcd5609174fa764817d2940eccd90f063572d72"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/review.json": {
+      "bytes": 467,
+      "sha256": "1aa0e4735f4f05372cb45e5692d6f73e15b27639758418ccbfd47d2f1f776465"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "aae93a011b4ca2f73eed50b6b93a090d2fb7c3001b50beb8ab224da9ff8d493e"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/clips.json": {
+      "bytes": 754,
+      "sha256": "203fc82f133a043dea0196c053332d510b0943f19682e3531e1a64a04cf2f128"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/front.webp": {
+      "bytes": 62116,
+      "sha256": "ebb824ecf111ec3fd26885b65551aed22ba9ce0c219e51aedf2ee803d2d0602a"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/side.webp": {
+      "bytes": 47228,
+      "sha256": "f720d0423c70905ee53a353a82b0960b232a9a9847ac83cff9ccb4102b66dd33"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/rear.webp": {
+      "bytes": 57498,
+      "sha256": "c3c21ca116e600f712c2b3169ad9a737c40f91a6bc154f4d01ad3b3eeb64d479"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/combat.webp": {
+      "bytes": 54994,
+      "sha256": "db56a6860e12f9168d2fe83a000462af8af1aa7cd6d81d4c6654f15d0dab1627"
+    },
+    "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/submission.json": {
+      "bytes": 936,
+      "sha256": "b23b203ea2d3a249ca2b60258496cc0290ea6474d60cc00d3efb30f33230e428"
     }
   }
 }
