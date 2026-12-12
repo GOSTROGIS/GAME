@@ -9,9 +9,12 @@ const browser=await chromium.launch({
 try{
   const actors=[
     ['alma_tern',process.argv[3],['prove','quilt','sift'],['lintel','kiln','stoke'],112,121],
-    ['joss_ell',process.argv[4],['oculus','estuary','ripple'],['tracery','chapel','rosette'],104,133]
+    ['joss_ell',process.argv[4],['oculus','estuary','ripple'],['tracery','chapel','rosette'],104,133],
+    ['perrin_lark',process.argv[5],['chalk','tracing','rule'],['epitaph','pediment','type'],109,132]
   ];
-  for(const [actor,path,light,heavy,lightHp,heavyHp] of actors)for(const mobile of [false,true]){
+  const selected=actors.filter(([actor])=>!process.env.YARD_TEST_ACTOR||actor===process.env.YARD_TEST_ACTOR);
+  assert(selected.length,'Unknown YARD_TEST_ACTOR');
+  for(const [actor,path,light,heavy,lightHp,heavyHp] of selected)for(const mobile of [false,true]){
     const page=await browser.newPage({
       viewport:mobile?{width:375,height:740}:{width:1160,height:850},
       hasTouch:mobile,deviceScaleFactor:Number(process.env.YARD_TEST_SCALE||1)

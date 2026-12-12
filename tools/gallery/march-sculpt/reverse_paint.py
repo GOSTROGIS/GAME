@@ -64,7 +64,17 @@ def repaint(body, actor):
 
     # Sweep across the interior of the fur and cloth. Bend the grain down
     # the flanks so it continues around the volume without projecting scenery.
-    if actor == "rutted_ripper":
+    if actor == "fence_runner":
+        amount = ramp((y + 0.096) / 0.155) * ramp((z - 0.25) / 0.23)
+        u = 0.415 + 0.153 * np.sin(5 * x + 2 * y + 2 * z)
+        v = 0.413 - 0.187 * (z - 0.55) + 0.027 * np.sin(11 * x - 4 * y)
+        color = sample(u, v) * 1.08
+        tail = ramp((-0.29 - x) / 0.16) * ramp((0.11 - y) / 0.12)
+        tu = 0.751 + 0.042 * np.sin(x * 18 + 4 * z) - 0.33 * (z - 0.44)
+        tv = 0.515 - 0.303 * (z - 0.44) + 0.065 * np.sin(y * 18)
+        color += tail[:, None] * (sample(tu, tv) - color)
+        amount = np.maximum(amount, tail)
+    elif actor == "rutted_ripper":
         amount = ramp((y + 0.082) / 0.185)
         u = 0.47 + 0.18 * np.sin(4.8 * x + 2 * y)
         v = 0.435 - 0.202 * (z - 0.46) + 0.031 * np.sin(8 * x - 3 * y)

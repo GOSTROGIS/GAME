@@ -49,9 +49,26 @@ Choose [Joss Ell](https://gostrogis.github.io/GAME/fight/?opponent=joss_ell) and
 
 The crown, chapel lights and rose window guards bring Joss to 133 health and 44 load. His initial load limit is 40. Swapping the crown for the lenses lowers his load to 39 and removes the overload penalty. The blue-green pieces use round glazing and scalloped edges. The amber pieces echo the uprights and narrow panes of his window frame. Each wrist has its own shape to fit the raised hand and the hanging sleeve.
 
+### Perrin Lark
+
+Select [Perrin Lark](https://gostrogis.github.io/GAME/fight/?opponent=perrin_lark), open **Gear** and choose **Perrin Lark · Opponent** under **Wearer**. His 27 combinations have their own save. The letterer keeps his tablet and mallet in every outfit.
+
+![Perrin Lark wearing the limestone and indigo sets from four angles and during combat](perrin-gear.jpg)
+
+| Piece | Health | Damage | Speed | Load |
+| --- | ---: | ---: | ---: | ---: |
+| Letterer’s cap | +3 | 0 | +0.11 | 3 |
+| Epitaph band | +13 | 0 | −0.04 | 10 |
+| Tracing cloth | +6 | 0 | +0.19 | 7 |
+| Pediment plates | +19 | +2 | −0.21 | 22 |
+| Measuring bands | 0 | +3 | +0.03 | 4 |
+| Type guards | 0 | +6 | −0.13 | 13 |
+
+The indigo outfit carries a chalk pencil in the cap band, folded tracing cloth on the shoulders and measuring marks on each wrist. It gives Perrin 109 health at 14 load. The stone outfit repeats his surname across the brow and wrists. Its 132 health and 8 extra damage come with 45 load. Replace the type guards with measuring bands to keep the health bonus and bring the load down to 36.
+
 ## Fitting another character
 
-The current gallery player is the Bell Warden. Alma and Joss have custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
+The current gallery player is the Bell Warden. Alma, Joss and Perrin have custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
 
 1. Inspect the character’s actual neutral head, shoulders, forearms and cuffs in Blender. Measure cross sections in mesh coordinates, including drapes or raised hair. Use each rig’s bone names. Check that the model has one shared skin and that its first skinned mesh and fitted pieces use the same coordinate space.
 2. Refit the rings and lofts to those sections. Follow [Alma’s generator](../tools/gallery/alma-gear.py) to bind the gear to the reviewed actor hash. Register the actor ID, attachment file, camera framing and choices in [fittings](../site/fight/gear.mjs). Keep the default costume available.
@@ -67,11 +84,12 @@ node tools/gallery/check-gear.mjs
 CHROME_PATH=/usr/bin/chromium node tools/gallery/check-gear-browser.mjs http://127.0.0.1:4186/GAME/
 ```
 
-Build the opponents’ gear against their approved models. Both generators verify the catalog digest. The browser test accepts local copies of the two models in the order shown and checks the same digests as the live yard.
+Build the opponents’ gear against their approved models. Each generator verifies the catalog digest. The browser test accepts local copies of the three models in the order shown and checks the same digests as the live yard. Set `YARD_TEST_ACTOR=perrin_lark` to run just Perrin’s desktop and mobile cases.
 
 ```sh
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/alma-gear.py -- ../GAME-factionless-studio/submissions/alma_tern/model.glb
 blender -b -t 1 --python-exit-code 1 -P tools/gallery/joss-gear.py -- ../GAME-factionless-studio/submissions/joss_ell/model.glb
+blender -b -t 1 --python-exit-code 1 -P tools/gallery/perrin-gear.py -- ../GAME-factionless-studio/submissions/perrin_lark/model.glb
 node tools/gallery/check-gear.mjs
-CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb
+CHROME_PATH=$(command -v chromium) node tools/gallery/check-opponent-gear-browser.mjs http://localhost:4174/GAME/ ../GAME-factionless-studio/submissions/alma_tern/model.glb ../GAME-factionless-studio/submissions/joss_ell/model.glb ../GAME-factionless-studio/submissions/perrin_lark/model.glb
 ```

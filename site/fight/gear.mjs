@@ -22,6 +22,23 @@ export const slots = [
 export const wardenId='bell-warden';
 export const fittings=new Map([
   [wardenId,{name:'Bell Warden',file:'gear.glb',center:[-.05,.735,0],span:.7,slots}],
+  ['perrin_lark',{name:'Perrin Lark',file:'perrin-gear.glb',center:[0,1.378,.044],span:1.19,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Uncovered'},
+      {id:'chalk',name:'Letterer’s cap',hp:3,speed:.11,weight:3},
+      {id:'epitaph',name:'Epitaph band',hp:13,speed:-.04,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'shirt',name:'Rolled shirt'},
+      {id:'tracing',name:'Tracing cloth',hp:6,speed:.19,weight:7},
+      {id:'pediment',name:'Pediment plates',hp:19,damage:2,speed:-.21,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bare wrists'},
+      {id:'rule',name:'Measuring bands',damage:3,speed:.03,weight:4},
+      {id:'type',name:'Type guards',damage:6,speed:-.13,weight:13}
+    ]}
+  ]}],
   ['joss_ell',{name:'Joss Ell',file:'joss-gear.glb',center:[0,1.298,-.018],span:1.157,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

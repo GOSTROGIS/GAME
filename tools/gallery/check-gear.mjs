@@ -69,7 +69,7 @@ for(const gear of [bonuses(),bonuses(heavy),bonuses({head:'reed',shoulders:'alde
   assert.equal(world.enemy.hp,world.enemy.stats.hp-expected.damage);
 }
 // Each fitted opponent has its own digest, mount points, bonuses and save.
-for(const actor of ['alma_tern','joss_ell']){
+for(const actor of ['alma_tern','joss_ell','perrin_lark']){
   const fitting=fittings.get(actor);
   const outfit=await documentFor(fitting.file.replace(/\.glb$/,''));
   const mounts=new Map();
@@ -101,8 +101,9 @@ for(const actor of ['alma_tern','joss_ell']){
     const x=enemy.x;
     step(world,{x:0,z:0},1/60);
     assert(Math.abs(enemy.x-x+expected.speed/60)<1e-8);
+    const expectedImpact=opponents[actor].impact;
     enemy.x=player.x+1.35;
-    for(let frame=0;frame<62;frame++)step(world,{x:0,z:0},1/60);
+    for(let frame=0;frame<Math.ceil(expectedImpact*60)+3;frame++)step(world,{x:0,z:0},1/60);
     assert.equal(player.hp,118-expected.damage);
   }
   assert.equal(choices.size,27);
@@ -130,8 +131,17 @@ assert.deepEqual(readGear('bell-warden'),heavy);
 assert.deepEqual(bonuses(windows,'joss_ell'),{hp:33,damage:7,speed:-.33,weight:44});
 assert.deepEqual(bonuses(tileSet,'joss_ell'),bonuses());
 assert.deepEqual(bonuses(windows,actor),bonuses());
+const tablets={head:'epitaph',shoulders:'pediment',wrists:'type'};
+assert(saveGear('perrin_lark',tablets));
+assert.deepEqual(readGear('perrin_lark'),tablets);
+assert.deepEqual(readGear('joss_ell'),windows);
+assert.deepEqual(readGear(actor),tileSet);
+assert.deepEqual(readGear('bell-warden'),heavy);
+assert.deepEqual(bonuses(tablets,'perrin_lark'),{hp:32,damage:8,speed:-.38,weight:45});
+assert.deepEqual(bonuses(tablets,'joss_ell'),bonuses());
+assert.deepEqual(bonuses(windows,'perrin_lark'),bonuses());
 cache.set([...cache.keys()][0],'bad data');
 assert.deepEqual(readGear('bell-warden'),loadout());
 delete globalThis.localStorage;
 assert.equal(saveGear('bell-warden',heavy),false);
-console.log('Verified 18 fitted pieces, 30 mounts, 27 loadouts each, overload, growth, combat and separate saves.');
+console.log('Verified 24 fitted pieces, 40 mounts, 27 loadouts each, overload, growth, combat and separate saves.');

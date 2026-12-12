@@ -609,5 +609,83 @@
       "combat": "ae31aa72a97f681f761aea6bb6b4ed3d6a3eccdfce7771850a2bcaaee80e7b6d"
     },
     "sheetSha256": "c0e5d75ad82afa3b5c0ba15c0513af15195f1c19fd581cdddab1add43f3058d9"
+  },
+  "cast/iben_rusk": {
+    "sha256": "e3665a78530a59fd5774e55254eda708a75d40b4438bcaaeb426142696fd08fb",
+    "portraitSha256": "f930478375844cde056955e84022ccc4cfa89328e44a16078913a35a61086938",
+    "silhouette": "The soft brim shadows a lined face. The basket stays at the hip as the free hand casts beans. The nose of the watering horn has a perforated rose.",
+    "rear": "The tassel trails over the back of the hat. Several layered hems break around the seed heads. Some of the lower cloth has softer detail.",
+    "views": {
+      "study": "457b6557245c11df8d47086fe9fa2a8660d849d54a77f5117a8d1cde525726fd",
+      "side": "584f28c43aa87630e3ce61097132e0f85eab3947fecf66ac56bd27d35a39d696",
+      "rear": "f30e63730397b356199078c54f7cb9b5c2993dcf2fe3a6226cc00d9d5c91f4db",
+      "combat": "40c1c03357694a60ea6b3c2adb9017985d649c227e645906f8cabb0a1901dbc2"
+    },
+    "sheetSha256": "9e44bfa6d0e4cb86a37dc7755482efe61ad63c98f31814b7efe02fd611446fee"
+  },
+  "cast/noll_brace": {
+    "sha256": "68fcd8c4b71d310693b3ea32eaedc383d2d66162dd04a6c028a4d9d27ce67dea",
+    "portraitSha256": "108ad7a143062c4274c73384c9909ac62ea8ef1ba93f40d6e7fbed0f07412f0b",
+    "silhouette": "A bearded face tips toward the mallet before the lift. The hidden cheek uses the visible one as a paint reference. Both hands keep their grip.",
+    "rear": "The wheel hub stands away from the belt below a ribbed back brace. The shoulder straps run under rolled sleeves on the turn.",
+    "views": {
+      "study": "773de323f3721ae438353120b1e92cf9e81dfdaf5c6c92ac248f61f81140794a",
+      "side": "95a56b661656ab4989e059db9287a592d4d418fb9fa344462dae018ff82e6d28",
+      "rear": "10e5eec9e492c26263a1c0ef61b8a5fd0563458de25aaf6bcf8795e4063ec83b",
+      "combat": "47a0819c7dce9921bcfdd2c83fa6fd359769f81843e63ae7c50af5ddb50fb1b7"
+    },
+    "sheetSha256": "6427b3a4e8f6a0d7fab2085d435afba34b74bb3e71411fb356e6f5a28a1de240"
+  },
+  "bestiary/fence_runner": {
+    "sha256": "1ed19e84f0c6a3f63712a6dce8b0aa847e558dcd5bb5cac2f626c3e454a21778",
+    "portraitSha256": "3a535d4c1928e72769753a3b9dc54a77332e37938ae51ae81ca84424e6d57263",
+    "silhouette": "Amber slit eyes and black lids flank a long fox muzzle. Five hooked barbs turn with the crest and cast ahead when the fox lowers its head.",
+    "rear": "Wrapped the paint around the far rump and split the brush into two animated sections. The tail paint remains softer than the ears.",
+    "views": {
+      "study": "518dc950d05a2e220ff651b4214fa61cbec81b4eeffc269acc83b3db13283bab",
+      "side": "cf3b349dfe035f1bb3c18f269dfbea7e36620c4047595bf602cd1ec90ab75157",
+      "rear": "e124c9d68217ec0506cd4de3ec7a4caf3ad230bdaf627692b5e852a56b4125b3",
+      "combat": "da6997076996469fccf77f36f446077d8e3a0f3ea863ced4a3cdb7dac177d73d"
+    },
+    "sheetSha256": "9e9ca968a71bf569834bc69f7e58ddb4648713793e831d8ab6dc4cc7b9fe8924"
+  },
+  "bestiary/shale_pincer": {
+    "sha256": "12112d47d575f8e4c99cc44fed35ebb63557eb6f234e3dfba2568bf9d3cb8850",
+    "portraitSha256": "a77c7d8b02862e8942925d03064e8382089e8e4f0fc946056c5080033a060810",
+    "silhouette": "Thin layered claws open around a cluster of amber eyes. The hooked tail turns over the body before the pincer strikes.",
+    "rear": "The pale gravel follows the arc from the base to the point. Separate feet clear the abdomen on the turn.",
+    "views": {
+      "study": "265a951539d48b6ae87b397e2e61efa51d79c0c59f4a156b577e28be0e732612",
+      "side": "6c61a8c50f05d6ad6cd436539eae17f57a7592780b4c7d46c6c846b4f31b1ac7",
+      "rear": "b0ea993de0a5524a99d08e73e6fe871c8997a4fd25dac7d0a0ba57cbad018261",
+      "combat": "135b24a3ed678379edd82cce3acefd0699f4e95142aff16cd7bc374ffc4a5cdb"
+    },
+    "sheetSha256": "ff098dd2b2ccaaba75bb223052bbec0d752505de273a8ef83fe4fcca1e6766f0"
+  },
+  "cast/rhea_oat": {
+    "sha256": "e4a26639d1b16252b05bc5947640937be7ffe920dc6e951764ff3c71293a497d",
+    "portraitSha256": "89e0c3aedb4a3520b79f325e5e1bbca74030840481d82dfeef83628b2e1cf86b",
+    "silhouette": "Raised chin, paired copper braids and both iron combs in constant grip. The fleece hangs from the belt beneath the cape.",
+    "rear": "A second braid clears the folded hood. Long streaks follow the broken lower edge of the green fleece, above the heavier skirt.",
+    "views": {
+      "study": "43b34402071555212727e5ad4517b6d42c9912f0b0bd8ced71f1deac1077be60",
+      "side": "1d3f08da96e2347aa00527f714530279f1d2803a681ed4085165a89c3c3cdbbf",
+      "rear": "d41efb7cf9a657570e27a91f0958eef6856f36d7150a386606eca4d06f1ea8d2",
+      "combat": "7a54612242749b661e953dea6d68bb51b32dd27593ce0e3e733ef15823bacc20"
+    },
+    "sheetSha256": "43a170f8853b08e9b2b9c7851536795a94bff44ed060fecf2f0523740eb27a44"
+  },
+  "bestiary/wreath_sifter": {
+    "sha256": "8ceb90ba39c44f41375da79dc7c9eb7331e131acf32d73c2b7b235d57e227704",
+    "portraitSha256": "733cbcfdf394b32e8d93d66b563325f3d0d802bb09f823901dd5083701588134",
+    "silhouette": "A hooked black beak and golden eyes above a string wreath, red berries and a pale crop. The ribbon shakes ahead of the dive.",
+    "rear": "The repaired nape carries overlapping dark feathers. Tail and wing primaries separate at the back, and the feet meet the floor again on frame 48.",
+    "views": {
+      "study": "82a9323db4fe245a28606516f2b20ccc28514f082adae07d816cf2c86b7a9435",
+      "side": "28f8024296c11fc377b975bf826097dc424507cf6021b435fdf7c6522342b977",
+      "rear": "4826a456ba55d7d728bd8dfee7e61499595b81d98438a8fde2b754ad54f21cd0",
+      "combat": "f89a829a51a2924547e7400e162f89486e8bea01e249b37ff813dbb950ad2455"
+    },
+    "sheetSha256": "9544a49df22a0cefecb7c5288b11d043d37edbe23e851967e289ddcc56c3c18b"
   }
 }

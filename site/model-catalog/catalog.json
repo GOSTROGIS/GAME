@@ -1,5 +1,5 @@
 {
-  "revision": "7dd5c078a384f4b8e0db335a335b860e5468f602",
+  "revision": "bc5c7200cafa407b59f1c730e03ea6e79a931456",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4916,6 +4916,72 @@
       "studio": {
         "commit": "7dd5c078a384f4b8e0db335a335b860e5468f602",
         "timestamp": 1797089075
+      }
+    },
+    "cast/iben_rusk": {
+      "model": "work/actor-drafts/cast/iben_rusk/iben-rusk.glb",
+      "bytes": 8915752,
+      "sha256": "e3665a78530a59fd5774e55254eda708a75d40b4438bcaaeb426142696fd08fb",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "0a9fec2968ce4f5db6d2852ecfea69fea22d243f",
+        "timestamp": 1797089576
+      }
+    },
+    "cast/noll_brace": {
+      "model": "work/actor-drafts/cast/noll_brace/noll-brace.glb",
+      "bytes": 12157664,
+      "sha256": "68fcd8c4b71d310693b3ea32eaedc383d2d66162dd04a6c028a4d9d27ce67dea",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "c2af07c4357ad2eb31a4a96e4bbb29fff286e698",
+        "timestamp": 1797089698
+      }
+    },
+    "bestiary/fence_runner": {
+      "model": "work/actor-drafts/bestiary/fence_runner/fence-runner.glb",
+      "bytes": 7695088,
+      "sha256": "1ed19e84f0c6a3f63712a6dce8b0aa847e558dcd5bb5cac2f626c3e454a21778",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "3759aef4b67d8bc766b3548d7154b461478dc5e9",
+        "timestamp": 1797089735
+      }
+    },
+    "bestiary/shale_pincer": {
+      "model": "work/actor-drafts/bestiary/shale_pincer/shale-pincer.glb",
+      "bytes": 6309576,
+      "sha256": "12112d47d575f8e4c99cc44fed35ebb63557eb6f234e3dfba2568bf9d3cb8850",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "614954196d880aafaed28c04911602c1908b6dd2",
+        "timestamp": 1797089752
+      }
+    },
+    "cast/rhea_oat": {
+      "model": "work/actor-drafts/cast/rhea_oat/rhea-oat.glb",
+      "bytes": 15074928,
+      "sha256": "e4a26639d1b16252b05bc5947640937be7ffe920dc6e951764ff3c71293a497d",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "ade48247b74510c766adbae268858ea2c44eb4d4",
+        "timestamp": 1797089921
+      }
+    },
+    "bestiary/wreath_sifter": {
+      "model": "work/actor-drafts/bestiary/wreath_sifter/wreath-sifter.glb",
+      "bytes": 9729376,
+      "sha256": "8ceb90ba39c44f41375da79dc7c9eb7331e131acf32d73c2b7b235d57e227704",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "bc5c7200cafa407b59f1c730e03ea6e79a931456",
+        "timestamp": 1797090195
       }
     }
   }

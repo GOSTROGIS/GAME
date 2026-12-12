@@ -280,5 +280,41 @@
     "panel": 4,
     "sha256": "f584d20bd8adca9a785f0d2034aae260b04c3501178f10b46ed460d06de1dc90",
     "sourceSha256": "686f04e61b8e53b39d570b12e459e5e511264c88602db8432ab3a355abcfce3e"
+  },
+  "iben_rusk": {
+    "folio": 7,
+    "panel": 2,
+    "sha256": "f930478375844cde056955e84022ccc4cfa89328e44a16078913a35a61086938",
+    "sourceSha256": "47d54bd9718883f5b32b18f7ae973f127157effdf489c8c8c7b1a4671f82cfd9"
+  },
+  "noll_brace": {
+    "folio": 8,
+    "panel": 2,
+    "sha256": "108ad7a143062c4274c73384c9909ac62ea8ef1ba93f40d6e7fbed0f07412f0b",
+    "sourceSha256": "ae0032a1473fa6114ff5ae63f3f3dcec7db337d8f74ce8ad2b0aff8dd8f7a257"
+  },
+  "fence_runner": {
+    "folio": 8,
+    "panel": 4,
+    "sha256": "3a535d4c1928e72769753a3b9dc54a77332e37938ae51ae81ca84424e6d57263",
+    "sourceSha256": "ae0032a1473fa6114ff5ae63f3f3dcec7db337d8f74ce8ad2b0aff8dd8f7a257"
+  },
+  "shale_pincer": {
+    "folio": 8,
+    "panel": 3,
+    "sha256": "a77c7d8b02862e8942925d03064e8382089e8e4f0fc946056c5080033a060810",
+    "sourceSha256": "ae0032a1473fa6114ff5ae63f3f3dcec7db337d8f74ce8ad2b0aff8dd8f7a257"
+  },
+  "rhea_oat": {
+    "folio": 8,
+    "panel": 1,
+    "sha256": "89e0c3aedb4a3520b79f325e5e1bbca74030840481d82dfeef83628b2e1cf86b",
+    "sourceSha256": "ae0032a1473fa6114ff5ae63f3f3dcec7db337d8f74ce8ad2b0aff8dd8f7a257"
+  },
+  "wreath_sifter": {
+    "folio": 9,
+    "panel": 3,
+    "sha256": "733cbcfdf394b32e8d93d66b563325f3d0d802bb09f823901dd5083701588134",
+    "sourceSha256": "436310e4b1d3579fbbd2015b0ef6eec1a84f22e50139cd41220d3bd55de70c84"
   }
 }

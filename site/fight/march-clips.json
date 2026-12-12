@@ -76,6 +76,17 @@
       "Yield": 38
     }
   },
+  "1ed19e84f0c6a3f63712a6dce8b0aa847e558dcd5bb5cac2f626c3e454a21778": {
+    "key": "bestiary/fence_runner",
+    "frames": {
+      "Idle": 78,
+      "Move": 22,
+      "Attack": 52,
+      "Hit": 16,
+      "Victory": 62,
+      "Yield": 48
+    }
+  },
   "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e": {
     "key": "bestiary/hearth_draft",
     "frames": {
@@ -142,6 +153,17 @@
       "Yield": 46
     }
   },
+  "12112d47d575f8e4c99cc44fed35ebb63557eb6f234e3dfba2568bf9d3cb8850": {
+    "key": "bestiary/shale_pincer",
+    "frames": {
+      "Idle": 86,
+      "Move": 28,
+      "Attack": 58,
+      "Hit": 17,
+      "Victory": 62,
+      "Yield": 48
+    }
+  },
   "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983": {
     "key": "bestiary/shutter_gnawer",
     "frames": {
@@ -183,6 +205,17 @@
       "Attack": 64,
       "Hit": 15,
       "Victory": 48,
+      "Yield": 44
+    }
+  },
+  "8ceb90ba39c44f41375da79dc7c9eb7331e131acf32d73c2b7b235d57e227704": {
+    "key": "bestiary/wreath_sifter",
+    "frames": {
+      "Idle": 86,
+      "Move": 30,
+      "Attack": 68,
+      "Hit": 17,
+      "Victory": 62,
       "Yield": 44
     }
   },
@@ -384,6 +417,17 @@
       "Yield": 54
     }
   },
+  "e3665a78530a59fd5774e55254eda708a75d40b4438bcaaeb426142696fd08fb": {
+    "key": "cast/iben_rusk",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 64,
+      "Hit": 19,
+      "Victory": 72,
+      "Yield": 52
+    }
+  },
   "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43": {
     "key": "cast/illa_rung",
     "frames": {
@@ -505,6 +549,17 @@
       "Yield": 48
     }
   },
+  "68fcd8c4b71d310693b3ea32eaedc383d2d66162dd04a6c028a4d9d27ce67dea": {
+    "key": "cast/noll_brace",
+    "frames": {
+      "Idle": 108,
+      "Move": 32,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 78,
+      "Yield": 54
+    }
+  },
   "c7fbd41a4c1ac7dd007ccbbe99b197fb6368981fa3d684034ac8f6d0ab27070c": {
     "key": "cast/orven_tack",
     "frames": {
@@ -536,6 +591,17 @@
       "Hit": 18,
       "Victory": 64,
       "Yield": 48
+    }
+  },
+  "e4a26639d1b16252b05bc5947640937be7ffe920dc6e951764ff3c71293a497d": {
+    "key": "cast/rhea_oat",
+    "frames": {
+      "Idle": 90,
+      "Move": 34,
+      "Attack": 46,
+      "Hit": 20,
+      "Victory": 72,
+      "Yield": 54
     }
   },
   "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8": {

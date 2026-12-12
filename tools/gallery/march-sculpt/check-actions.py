@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "iben_rusk": (104, 36, 64, 19, 72, 52),
+    "rhea_oat": (90, 34, 46, 20, 72, 54),
+    "noll_brace": (108, 32, 60, 18, 78, 54),
+    "wreath_sifter": (86, 30, 68, 17, 62, 44),
+    "shale_pincer": (86, 28, 58, 17, 62, 48),
+    "fence_runner": (78, 22, 52, 16, 62, 48),
     "eris_holt": (96, 34, 56, 18, 72, 50),
     "perrin_lark": (90, 30, 50, 18, 64, 48),
     "siv_harrow": (88, 30, 42, 17, 65, 51),
@@ -79,6 +85,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "iben_rusk",
+    "rhea_oat",
+    "noll_brace",
+    "wreath_sifter",
+    "shale_pincer",
+    "fence_runner",
     "eris_holt",
     "perrin_lark",
     "siv_harrow",
@@ -143,6 +155,9 @@ else:
 
 
 grips = {
+    "iben_rusk": [("Hand.1", "Implement")],
+    "rhea_oat": [("Hand.1", "Implement"), ("Hand.-1", "Second comb")],
+    "noll_brace": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
     "eris_holt": [("Hand.1", "Implement")],
     "perrin_lark": [("Hand.-1", "Mallet"), ("Hand.1", "Implement")],
     "siv_harrow": [("Hand.-1", "Implement")],
@@ -205,6 +220,8 @@ def sample(frame):
         assert low >= -0.001, (name, frame, low)
         if actor == "cinder_snout" and name == "Attack" and 32 <= frame <= 35:
             assert 0.001 < low < 0.04, (name, frame, low)
+        elif actor == "wreath_sifter" and name == "Attack" and 18 <= frame <= 47:
+            assert low > 0.001, (name, frame, low)
         elif actor == "mound_knocker" and (
             (name == "Move" and 8 <= frame <= 16)
             or (name == "Attack" and 27 <= frame <= 42)
@@ -554,6 +571,64 @@ for name, count in timings.items():
     if actor == "deacon_halix_bell_of_noon" and name == "Attack":
         pulse = frames[36]["Noon.0"]
         assert pulse[7] < -1.70 and 1.34 < pulse[11] < 1.40
+
+    if actor == "iben_rusk" and name == "Attack":
+
+        def transforms(b):
+            return np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(16):
+            tr = transforms(f"Bean.{i}")
+            points = tr[:, :3, 3]
+            scales = np.linalg.norm(tr[:, :3, 0], axis=1)
+            assert -1.96 < points[39, 1] < -1.24
+            assert points[29, 2] > 1 and points[44 + i % 5, 2] < 0.018
+            assert scales[39] > 0.999
+        for i in range(6):
+            tr = transforms(f"Shoot.{i}")
+            sizes = np.linalg.norm(tr[:, :3, 0], axis=1)
+            assert sizes[0] < 0.001 and sizes[-1] < 0.001 and max(sizes) > 0.999
+            bloomed = tr[sizes > 0.1, :3, 3]
+            assert np.allclose(bloomed[:, 2], 0.016, atol=0.0001)
+            assert (
+                np.linalg.norm(bloomed[0] - transforms(f"Bean.{i}")[44 + i % 5, :3, 3])
+                < 0.001
+            )
+
+    if actor == "fence_runner" and name == "Attack":
+        for j in range(5):
+            thorn = np.array([f["Briar." + str(j)] for f in frames]).reshape(-1, 4, 4)
+            assert abs(thorn[30, 0, 3] - (1.60 - 0.059 * j)) < 0.012
+            assert abs(thorn[30, 1, 3] - 0.09 * (j - 2)) < 0.018
+            assert np.linalg.norm(thorn[40, :3, 0]) < 0.001
+    if actor == "noll_brace":
+        if name == "Attack":
+            mallet = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            points = (
+                np.linalg.inv(np.array(rig.data.bones["Implement"].matrix_local))
+                @ np.array(
+                    [
+                        [
+                            0.027 + x,
+                            -0.412 + 0.076 * np.sin(a),
+                            0.071 + 0.076 * np.cos(a),
+                            1,
+                        ]
+                        for a in np.arange(8) * np.pi / 4 + np.pi / 8
+                        for x in (-0.104, 0.108)
+                    ]
+                ).T
+            )
+            rim = mallet @ points
+            low = np.min(rim[:, 2], axis=1)
+            assert low[24] > 0.96 and low[33] > 0.04
+            assert abs(low[34] - 0.001) < 1e-4 and 0.001 < low[35] < 0.002
+            assert np.mean(rim[34, 1]) < -1.13
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 1e-4 for f in frames)
+        if name == "Move":
+            mallet = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            assert np.max(mallet[:, 1, 3]) < -0.311
 
     if actor == "eris_holt":
         if name == "Attack":

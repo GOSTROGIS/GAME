@@ -46,6 +46,12 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "iben_rusk": 1.85,
+        "rhea_oat": 1.86,
+        "noll_brace": 1.85,
+        "wreath_sifter": 1.29,
+        "shale_pincer": 1.51,
+        "fence_runner": 1.21,
         "eris_holt": 1.78,
         "perrin_lark": 1.86,
         "siv_harrow": 1.83,
@@ -183,6 +189,29 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.416 if name == "combat" else 0.134))
             * 3
         )
+    if path.name == "wreath_sifter":
+        a = 0.68 if name == "front" else a
+        p = Vector((0, 0.025, 0.625))
+        c.data.ortho_scale = 1.484
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.18 if name == "combat" else 0.07))
+            * 3
+        )
+    if path.name == "shale_pincer":
+        a = {"front": 0, "side": 1.93, "rear": 3.924, "combat": 0.898}[name]
+        c.data.ortho_scale = 1.97 if name == "side" else 1.83
+        p = Vector((0, 0, 0.526))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.203 if name != "combat" else 0.446))
+            * 3
+        )
+    if path.name == "fence_runner":
+        a = {"front": 0.83, "rear": math.pi + 0.74, "side": 1.57, "combat": -0.56}[name]
+        p = Vector((0, 0, 0.582))
+        c.data.ortho_scale = 1.94
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.154)) * 3
     if path.name == "rutted_ripper":
         a = {"front": 0.97, "rear": math.pi + 0.83, "side": 1.57, "combat": -0.66}[name]
         p = Vector((0, 0, 0.626))

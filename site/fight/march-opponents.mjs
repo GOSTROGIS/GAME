@@ -9,6 +9,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // height in the yard, warning, and optional half-width of a locked lane.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  iben_rusk: [39, 2.16, 0, 2.23, 'A hand dips into the horn. Sidestep the spray of beans.', .67],
+  rhea_oat: [24, 1.73, 0, 2.16, 'She draws a comb under her cape. Roll past the sweep.'],
+  noll_brace: [34, 1.74, 0, 2.23, 'He stops to listen. Step aside as the mallet rises.', .54],
+  shale_pincer: [34, 2.08, 30.94, 1.51, 'The white tail shields one claw. Circle to the open side.', .64],
+  wreath_sifter: [36, 1.56, 0, 1.23, 'The wreath shakes. Follow the ribbon and dodge the dive.', .5],
+  fence_runner: [30, 2.32, 0, 1.15, 'The fox dips its head. Sidestep the five barbs.', .56],
   eris_holt: [31, 1.82, 0, 2.18, 'The survey staff rises. Step away from the boundary.'],
   perrin_lark: [36, 2.16, 0, 2.27, 'The mallet lifts. Sidestep the stone chips.', .64],
   siv_harrow: [23, 2.26, 0, 2.17, 'The free hand leaves the belt. Sidestep the rising spade.', .51],
