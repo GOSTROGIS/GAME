@@ -8,6 +8,14 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "aden_gull": (94, 36, 62, 18, 74, 56),
+    "marnie_bale": (128, 44, 78, 22, 91, 69),
+    "kito_varn": (102, 32, 50, 16, 70, 54),
+    "vaila_dray": (108, 40, 60, 19, 76, 64),
+    "rip_current_eel": (108, 40, 78, 22, 80, 58),
+    "surf_scraper": (100, 38, 82, 20, 78, 54),
+    "shingle_snatcher": (94, 32, 64, 18, 66, 54),
+    "brineglass_limpet": (110, 50, 86, 22, 82, 62),
     "orrel_lash": (102, 40, 66, 20, 76, 60),
     "hetty_greyfin": (110, 38, 54, 18, 72, 59),
     "faye_lorn": (118, 38, 72, 21, 87, 67),
@@ -190,6 +198,14 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "aden_gull",
+    "marnie_bale",
+    "kito_varn",
+    "vaila_dray",
+    "rip_current_eel",
+    "surf_scraper",
+    "shingle_snatcher",
+    "brineglass_limpet",
     "orrel_lash",
     "hetty_greyfin",
     "faye_lorn",
@@ -364,6 +380,10 @@ else:
 
 
 grips = {
+    "aden_gull": [("Hand.1", "Block")],
+    "kito_varn": [("Hand.-1", "Chamois"), ("Hand.1", "Implement")],
+    "vaila_dray": [("Hand.-1", "Implement"), ("Hand.1", "Implement")],
+    "marnie_bale": [("Hand.-1", "Implement")],
     "orrel_lash": [("Hand.1", "Seam.1"), ("Hand.-1", "Seam.-1")],
     "hetty_greyfin": [("Hand.-1", "Implement")],
     "faye_lorn": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
@@ -2384,3 +2404,122 @@ for name, count in timings.items():
                 and mat[38, 1, 3] < -1.601
                 and 1.151 < mat[38, 2, 3] < 1.233
             )
+
+    if actor == "aden_gull" and name == "Attack":
+        wax = np.array([f["Wax.0"] for f in frames]).reshape(-1, 4, 4)
+        assert np.max(abs(wax[35, :3, 3] - [0, -1.59, 1.16])) < 0.002
+        housing = np.array([f["Block"] for f in frames]).reshape(-1, 4, 4)
+        drum = np.array([f["Sheave"] for f in frames]).reshape(-1, 4, 4)
+        local = np.linalg.inv(housing) @ drum
+        assert np.max(abs(local[:, :3, 3])) < 0.001
+        assert np.linalg.norm(local[12] - local[27]) > 0.2
+        for i in range(11):
+            drop = np.array([f[f"Wax.{i}"] for f in frames]).reshape(-1, 4, 4)
+            assert np.linalg.norm(drop[35, :3, 0]) > 0.99
+            assert (
+                np.linalg.norm(drop[27 + i % 4, :3, 3] - housing[27 + i % 4, :3, 3])
+                < 0.17
+            )
+
+    if actor == "surf_scraper":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Attack":
+            for s in (-1, 1):
+                wing = posed(f"Wing.{s}.4")
+                assert wing[15, 2, 3] - wing[23, 2, 3] > 0.32
+                sand = posed(f"Spray.{s}.4")
+                assert np.linalg.norm(sand[23, :3, 0]) > 0.97
+                assert np.linalg.norm(sand[36, :3, 0]) < 0.001
+            tip = posed("Wing.1.4")
+            assert tip[37, 1, 3] < -1.94 and abs(tip[37, 0, 3]) < 0.48
+            assert posed("Root")[:, 1, 3].argmin() == 37
+        if name == "Move":
+            assert np.ptp(posed("Tail.17")[:, 0, 3]) > 0.42
+
+    if actor == "brineglass_limpet":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Attack":
+            shell = posed("Shell")
+            assert shell[15, 0, 1] > 0.24 and shell[15, 1, 1] > 0.182
+            assert shell[26, 0, 1] < -0.032
+            assert posed("Foot.9")[24, 2, 3] > 0.18
+            assert posed("Foot.0")[24, 2, 3] < 0.056
+            assert posed("Root")[:, 1, 3].argmin() == 39
+            assert min(posed(f"Feeler.{s}.3")[39, 1, 3] for s in (-1, 1)) < -2.13
+        if name == "Move":
+            heights = np.array([posed(f"Foot.{j}")[:, 2, 3] for j in range(11)])
+            assert np.min(np.ptp(heights, axis=1)) > 0.046
+            assert np.max(np.min(heights, axis=0)) < 0.055
+
+    if actor == "shingle_snatcher" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        pebble = np.linalg.inv(track("Root")) @ track("Pebble")
+        claw = track("Arm.-1.Claw")
+        b = 0.401425728
+        tip = (
+            claw
+            @ np.linalg.inv(claw[0])
+            @ np.array(
+                [
+                    np.sin(b) * 1.432 - 0.143 * np.cos(b),
+                    -np.cos(b) * 1.432 - 0.143 * np.sin(b),
+                    0.178,
+                    1,
+                ]
+            )
+        )
+        x = tip[:, 0] * np.cos(b) + tip[:, 1] * np.sin(b)
+        d = tip[:, 0] * np.sin(b) - tip[:, 1] * np.cos(b)
+        pinch = np.linalg.inv(claw) @ track("Arm.-1.Thumb")
+        print(
+            "Grip",
+            pebble[16, 1, 3] - pebble[0, 1, 3],
+            d.argmax(),
+            x[42],
+            d[42],
+            tip[42, 2],
+            np.linalg.norm(pinch[34] - pinch[42]),
+        )
+        assert abs(pebble[16, 1, 3] - pebble[0, 1, 3]) > 0.13
+        assert np.linalg.norm(pinch[16] - pinch[0]) < 1e-4
+        assert np.linalg.norm(pinch[34] - pinch[42]) > 0.819
+        assert d.argmax() == 42 and abs(x[42]) < 0.012 and d[42] > 1.75
+        for j, s in [(0, -1), (1, 1), (2, -1), (3, 1)]:
+            foot = track(f"Leg.{s}.{j}.Foot")
+            assert np.max(np.abs(foot - foot[0])) < 1e-4
+
+    if actor == "marnie_bale":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            mat = np.array([f["Float"] for f in frames]).reshape(-1, 4, 4)
+            assert mat[:, 1, 3].argmin() == 39
+            assert abs(mat[39, 0, 3]) < 0.058 and mat[39, 1, 3] < -1.438
+        points = np.array(
+            [[f[b] for b in ["Implement", "Line.1", "Line.2", "Float"]] for f in frames]
+        ).reshape(-1, 4, 4, 4)
+        lengths = np.linalg.norm(np.diff(points[:, :, :3, 3], axis=1), axis=2)
+        assert np.ptp(lengths) < 0.0001
+
+    if actor == "rip_current_eel" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        skull = track("Head")
+        assert skull[40, 1, 3] < -1.55 and abs(skull[40, 0, 3]) < 0.02
+        assert skull[21, 0, 3] > 0.21
+        jaw = np.linalg.inv(skull) @ track("Jaw")
+        assert np.linalg.norm(jaw[33] - jaw[40]) > 0.66
+        for side in (-1, 1):
+            fin = np.linalg.inv(track("Current.1")) @ track(f"Pectoral.{side}")
+            assert np.linalg.norm(fin[21] - fin[40]) > 1.15

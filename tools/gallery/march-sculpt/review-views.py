@@ -46,6 +46,10 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "aden_gull": 1.84,
+        "marnie_bale": 1.836,
+        "kito_varn": 1.87,
+        "vaila_dray": 1.87,
         "orrel_lash": 1.81,
         "hetty_greyfin": 1.88,
         "faye_lorn": 1.87,
@@ -730,6 +734,46 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         }[name]
         c.data.ortho_scale = 3.08
         p = Vector((0, 0.02, 1.13))
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "vaila_dray":
+        p = Vector((0.06, -0.389, 0.953))
+        c.data.ortho_scale = 2.09
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.137)) * 3
+    if path.name == "kito_varn":
+        p = Vector((0.109, -0.323, 0.949))
+        c.data.ortho_scale = 2.12
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.137)) * 3
+    if path.name == "marnie_bale":
+        a -= 0.663
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.064)) * 3
+    if path.name == "rip_current_eel":
+        a = {"front": 0.713, "side": 1.57, "rear": 3.973, "combat": -0.867}[name]
+        p = Vector((0, 0.062, 0.461))
+        c.data.ortho_scale = 4.07
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.571)) * 3
+    if path.name == "surf_scraper":
+        a, z = {
+            "front": (0.537, 0.684),
+            "side": (1.47, 0.471),
+            "rear": (3.39, 0.72),
+            "combat": (-0.633, 0.413),
+        }[name]
+        p = Vector((0, 0.27, 0.27))
+        c.data.ortho_scale = 3.94
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "shingle_snatcher":
+        p = Vector((0.116, -0.132, 0.58))
+        c.data.ortho_scale = 3.347
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.261)) * 3
+    if path.name == "brineglass_limpet":
+        a, z = {
+            "front": (1.006, 0.249),
+            "side": (1.57, 0.196),
+            "rear": (3.395, 0.304),
+            "combat": (-0.638, 0.197),
+        }[name]
+        p = Vector((0, -0.078, 0.678))
+        c.data.ortho_scale = 2.71
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))

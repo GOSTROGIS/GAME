@@ -4,6 +4,14 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Aden Gull | factionless | gull.py | Head and Sheave |
+| Marnie Bale | factionless | bale.py | Head and Float |
+| Kito Varn | factionless | varn.py | Head and Phial |
+| Vaila Dray | factionless | dray.py | Head and Implement |
+| Shingle Snatcher | enemy | snatcher.py | Head and Pebble |
+| Rip Current Eel | enemy | eel.py | Head and Current.12 |
+| Brineglass Limpet | enemy | limpet.py | Head and Shell |
+| Surf Scraper | enemy | scraper.py | Head and Wing.1.2 |
 | Orrel Lash | factionless | lash.py | Head and Creel |
 | Hetty Greyfin | factionless | greyfin.py | Head and Flour knot |
 | Faye Lorn | factionless | lorn.py | Head and Compass |
@@ -210,6 +218,14 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Aden Gull](../../../docs/animation/aden-gull.gif) | The wheel turns. Amber wax flies from the rim on 27 and crosses the lane on 35. |
+| [Marnie Bale](../../../docs/animation/marnie-bale.gif) | The glass float trails the lean and swings underhand on 39. |
+| [Kito Varn](../../../docs/animation/kito-varn.gif) | Watch the oil move inside the flask. The swing lands on 26. |
+| [Vaila Dray](../../../docs/animation/vaila-dray.gif) | Both hands roll the sieve before the rim crosses the lane on 31. |
+| [Shingle Snatcher](../../../docs/animation/shingle-snatcher.gif) | The pale stone slides uphill before the claw snaps on 42. |
+| [Rip Current Eel](../../../docs/animation/rip-current-eel.gif) | The fins turn edge on before the jaws close on 40. |
+| [Brineglass Limpet](../../../docs/animation/brineglass-limpet.gif) | The rim rocks over the foot. The rush arrives on 39. |
+| [Surf Scraper](../../../docs/animation/surf-scraper.gif) | Sand scatters off the wing. The broad sweep arrives on 37. |
 | [Orrel Lash](../../../docs/animation/orrel-lash.gif) | Both hands spread the net. The far seam reaches the lane on 38. |
 | [Hetty Greyfin](../../../docs/animation/hetty-greyfin.gif) | The pan rises to her shoulder and sweeps across on 28. |
 | [Faye Lorn](../../../docs/animation/faye-lorn.gif) | Three compass roses fan out. The middle one crosses the lane on 38. |
@@ -406,11 +422,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in orrel_lash hetty_greyfin faye_lorn brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in aden_gull marnie_bale kito_varn vaila_dray orrel_lash hetty_greyfin faye_lorn brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in shoreline_auger paddlejaw_diver kelp_cloak_crane spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in shingle_snatcher rip_current_eel brineglass_limpet surf_scraper shoreline_auger paddlejaw_diver kelp_cloak_crane spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

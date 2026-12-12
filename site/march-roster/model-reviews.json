@@ -1974,5 +1974,109 @@
       "combat": "896bd597b32b72d9f105c17ea08dc0fa8abf67c990bd343be6d6dfc3a00a5314"
     },
     "sheetSha256": "cec6a021415be9bcb1b1f7dfa146c1b97e25381a1f4020a66d99521ebc00a7aa"
+  },
+  "cast/aden_gull": {
+    "sha256": "114af25e0f37e48c65b0e7b659bacfd4acc57439bd7265e45524130292a7b6ca",
+    "portraitSha256": "a30f162b2f25a3ad9cd7e43768e7f3721f487f4a42c83cf402036acf6e04e179",
+    "silhouette": "Aden cradles the block as the wheel turns. A streak of wax leaves the rim and crosses the lane on 35.",
+    "rear": "Rag ties and purl stitches frame the madder cap above the stitched hide vest.",
+    "views": {
+      "study": "238fe59e577aea57253ed591b3cca4faa0649e2222408c9ffd095777265e0842",
+      "side": "05700913cbd77d47f7399527b5727e245f9a640780ebcb8d7ffa4a842dbf72a4",
+      "rear": "1e5b2a86a1553bd4c84171aedf3ce44596ada38d9728ab12c9a4d9d6638a942b",
+      "combat": "26ba4175cd87482fe0266a74e73da3ac3eb2bcb5ffea198edd4c238e375345eb"
+    },
+    "sheetSha256": "546459bff8a2bea3853905256be8a58fbf7ca56ab036c0d75bf7290e18280e61"
+  },
+  "cast/marnie_bale": {
+    "sha256": "595038c641732422f07a18424ed8b6daaac22981b8f79a83f8ae5804906a87ef",
+    "portraitSha256": "145a9a6a2bd16c572955255873764d783c5617685a2e7994a36acf657ebb9e16",
+    "silhouette": "A glass float trails the lean and swings underhand into the lane on 39.",
+    "rear": "The line stays taut through the swing. The net and keys travel with the coat.",
+    "views": {
+      "study": "1637fe6a4dbc575ad08c8f62783ca15a9382a64da0b5452efc9c2af6fd026c17",
+      "side": "418891662050cc37c5ae4f660acb87eef5a9b5468e052d0adaae337cee0b9b17",
+      "rear": "cf291785afdf725edaef942b56f62ad17d193f89538be02fc0bf48ee8623f69c",
+      "combat": "5328b2c752b3c2afac9ee29d29f6656fcf1d9d6094bbdc91fc4d681580ef8d71"
+    },
+    "sheetSha256": "2c0b6143d1f404e6a66c889013c8e7c6b4f91a054e7be166a5a35b639b551d4e"
+  },
+  "cast/kito_varn": {
+    "sha256": "b36c5946662048e58cf3e9533126d823f1ba270576201d2e452a01b7d0b974c4",
+    "portraitSha256": "9aa17c5d7e292aa9ea03bd6ed49daae3bad22cdc1fb681f54ebcbbae7f80752a",
+    "silhouette": "A fogged mirror reflects the skyline. Oil moves inside the swinging flask as it crosses the lane on 26.",
+    "rear": "The chamois hangs from the other hand. Brass fittings secure the mirror straps behind the shoulders.",
+    "views": {
+      "study": "744cc90b86a581d9fa44cccc511e8b0d6b63b020ecf6ebd2159c0046b6cf0c50",
+      "side": "d29edbdda668cf68f766c620fa2c1422a4c84b06138f3c5687177cfb856f290a",
+      "rear": "635a98bcc5e386fedf43f463086a8232ce2a5941eafae8f369fc78bcf7f014f6",
+      "combat": "2981912a647d326a14bf0534629eb240a08b397365ace32b8a04c1c24ee1233c"
+    },
+    "sheetSha256": "8ae5b191dcb292cf38a4fc1a6d3a74d85cce61820e4bf41aa4c60e2e02af5f40"
+  },
+  "cast/vaila_dray": {
+    "sha256": "a887bbc89edd3d86a6f8fd2ea6befa369748513fc0d89ab946879ebba9cdd4e9",
+    "portraitSha256": "917434607c3544431258636770bfaf72adef92f5bf8da0ade56e09ced25a1a21",
+    "silhouette": "Vaila rolls the sieve in both hands. The centre of the rim crosses the lane on 31.",
+    "rear": "Loose hair sweeps over the collar and the hem follows the turn.",
+    "views": {
+      "study": "81241a4d4e7f7745edbd440118705e768e03358d1a8b6dae9abd27cc6ba7915a",
+      "side": "681836e44060448f0cc51fbb0417bccd152e41d2fa7100542e60b7f358d1f6de",
+      "rear": "d2f25278036ecd35e624e9298a142654e892489bb378148f0ff6489dc043dd72",
+      "combat": "37d1b45bd0e1241d94c3cfb3a4ef069ec8fd91b3a6ffdc660e90110658cb2824"
+    },
+    "sheetSha256": "b4c214150ddf6e4d60bf7d1cbffe510c653a348f3489374d6689cfe4c3f6f664"
+  },
+  "bestiary/shingle_snatcher": {
+    "sha256": "f0e62c41091530ea3503dc684f2ffdf74062f5240f30942a954e041a459c4da7",
+    "portraitSha256": "5eb53fc11203a8bc17112ec3e47bbfa005dc6e1e9e9ba133a183851d26cebbb5",
+    "silhouette": "A small stone slides up the shell. The near claw opens and snaps at 42.",
+    "rear": "Four planted feet support the weight of the shell through the turn.",
+    "views": {
+      "study": "ee9b94f687e0b8ee072c866041fe1ec706a71721f1f5ff762e33e51881261500",
+      "side": "38b6917ea062f8488f9e4a4d146eae403dbf75d17d4fde5764e094a84975d353",
+      "rear": "7b4caee2dd08fdfd4457502fc3b1a47a9487b85c63b345a0e6765bfb26ee162a",
+      "combat": "7b7b9956f3ac6650457bb78d15236700e40315e24ef6b8173986253272354c55"
+    },
+    "sheetSha256": "0478dbeb107740d35d4ec49d6e324b3a0ca9350627ca2cd04978e8cdb41545a8"
+  },
+  "bestiary/rip_current_eel": {
+    "sha256": "d02775e97597043b9775a8cb6ca71c46625bb174dec7d26450d4ff701afa3e78",
+    "portraitSha256": "4671055cff8d2d9b9608c16add20d2caa384115f6a2e7d710aabb8b1a1e81766",
+    "silhouette": "Silver-rimmed eyes sit above a webbed jaw. The fins narrow to a line before the bite on 40.",
+    "rear": "Fine rays run from the dark spine through the translucent fin. Two bends carry the wave into the tail.",
+    "views": {
+      "study": "2c9e047450437a30e97b50ba78068ec90fe875b9cb8a2eaf5fb63515e55a5b7d",
+      "side": "86817a9f55154b0430531f0bce25a12412e06bb540a3a05ea3fbb94d6d1c0324",
+      "rear": "e0c56f8e242d4660b16d1b84a52a77d111cd6a0de19fd22a2b21efb880bc31e9",
+      "combat": "b6e7ee37cce6f152bffee70b3207421028cbf9c7443b39b87a79cedf74757605"
+    },
+    "sheetSha256": "b7d32c704b6e1a297343c6418c8b9ee8ca998fa75016be68bb0905823777b633"
+  },
+  "bestiary/brineglass_limpet": {
+    "sha256": "bb88d949006673e8066a199cb2f8782bb7b9361debb996decde50bda21379670",
+    "portraitSha256": "258158c5f15a4d5b19aa07f1e6fe6c76d1447a36c270a43a8e3105014ca1d510",
+    "silhouette": "Orange feelers frame the rim. The foot unseals from the rear before the rush on 39.",
+    "rear": "The bottle-green shell rocks above eleven separately moving sections of the foot.",
+    "views": {
+      "study": "cff737384fde6a1ae1de31dccbb30bb644fb6078cc3c6f833bc954040698f5a2",
+      "side": "b7be47eff5f8d7635d70753e4f022c1c2aeabe0594d5134f10191ea616f12b64",
+      "rear": "c4f496ae994272e1b6aaca9ecb504af61c52c8b431b775fbba73c99b4585be82",
+      "combat": "41990f371f72ab5e187afffa9578c539030649293629b2820a5c39e23e527aa7"
+    },
+    "sheetSha256": "b80857db983d89676efcce5df1013a827a210fb87c42f0c5ef232309242e726b"
+  },
+  "bestiary/surf_scraper": {
+    "sha256": "c1523b0b0d7a7d95889914a0c32ee6aef271d6e45b3c340378aebcd2114647a7",
+    "portraitSha256": "1563705242360f9a94ff62cb7971c363a67ce25d97e9482192c1b2ecc2bac385",
+    "silhouette": "The leading edge of the wing lifts wet sand and sweeps across the lane on 37.",
+    "rear": "Overlapping plates follow the shoulders as the opposite wing spreads for balance.",
+    "views": {
+      "study": "df36db26a005eda0a44372e366be244db40a51b817a9fb675b81db2adb95c200",
+      "side": "69c73020a35ac16b4262a9767b82761893eb686f73531da61aeee3defe1c4ab4",
+      "rear": "fbf69afb36a2ea76c9c1fceb8a144c27934d52aec8530d02859bcf0e8dd1ca25",
+      "combat": "7b8586765e5fef9710509bf625b73a19fdd62a1c02347738a600438afd389825"
+    },
+    "sheetSha256": "e52a8a3ae486b7029b5708001d7248814ccd176a5b4e60dcc9a5eb721bbd8c32"
   }
 }

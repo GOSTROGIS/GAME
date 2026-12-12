@@ -910,5 +910,53 @@
     "panel": 4,
     "sha256": "1f31aa06aae29dde119eedcc78d7af8f88c2e37fb1b59487f51a364b7a46cb1d",
     "sourceSha256": "99542920bd437b952b1b3863fbaf45d405a920045801c14a565df44ba4a10dc0"
+  },
+  "aden_gull": {
+    "folio": 34,
+    "panel": 1,
+    "sha256": "a30f162b2f25a3ad9cd7e43768e7f3721f487f4a42c83cf402036acf6e04e179",
+    "sourceSha256": "8398a2edfcebf904f0814d7fa76c83314f78ebebe307ac881e789e4224fae8d9"
+  },
+  "marnie_bale": {
+    "folio": 34,
+    "panel": 2,
+    "sha256": "145a9a6a2bd16c572955255873764d783c5617685a2e7994a36acf657ebb9e16",
+    "sourceSha256": "8398a2edfcebf904f0814d7fa76c83314f78ebebe307ac881e789e4224fae8d9"
+  },
+  "kito_varn": {
+    "folio": 35,
+    "panel": 1,
+    "sha256": "9aa17c5d7e292aa9ea03bd6ed49daae3bad22cdc1fb681f54ebcbbae7f80752a",
+    "sourceSha256": "56863a55b032216779f013aea3aef85f129ccec6ce5c75799200491c5b8e3bb3"
+  },
+  "vaila_dray": {
+    "folio": 35,
+    "panel": 2,
+    "sha256": "917434607c3544431258636770bfaf72adef92f5bf8da0ade56e09ced25a1a21",
+    "sourceSha256": "56863a55b032216779f013aea3aef85f129ccec6ce5c75799200491c5b8e3bb3"
+  },
+  "shingle_snatcher": {
+    "folio": 34,
+    "panel": 3,
+    "sha256": "5eb53fc11203a8bc17112ec3e47bbfa005dc6e1e9e9ba133a183851d26cebbb5",
+    "sourceSha256": "8398a2edfcebf904f0814d7fa76c83314f78ebebe307ac881e789e4224fae8d9"
+  },
+  "rip_current_eel": {
+    "folio": 34,
+    "panel": 4,
+    "sha256": "4671055cff8d2d9b9608c16add20d2caa384115f6a2e7d710aabb8b1a1e81766",
+    "sourceSha256": "8398a2edfcebf904f0814d7fa76c83314f78ebebe307ac881e789e4224fae8d9"
+  },
+  "brineglass_limpet": {
+    "folio": 35,
+    "panel": 3,
+    "sha256": "258158c5f15a4d5b19aa07f1e6fe6c76d1447a36c270a43a8e3105014ca1d510",
+    "sourceSha256": "56863a55b032216779f013aea3aef85f129ccec6ce5c75799200491c5b8e3bb3"
+  },
+  "surf_scraper": {
+    "folio": 35,
+    "panel": 4,
+    "sha256": "1563705242360f9a94ff62cb7971c363a67ce25d97e9482192c1b2ecc2bac385",
+    "sourceSha256": "56863a55b032216779f013aea3aef85f129ccec6ce5c75799200491c5b8e3bb3"
   }
 }

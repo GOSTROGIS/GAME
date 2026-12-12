@@ -92,6 +92,14 @@ Compare the six [player strikes](yard-veil-players.jpg) and [opponent strikes](y
 
 Compare the six [player strikes](yard-net-players.jpg) and [opponent strikes](yard-net.jpg).
 
+### A falling tide
+
+[Play as Kito Varn against Marnie Bale](https://gostrogis.github.io/GAME/fight/?player=kito_varn&opponent=marnie_bale). The flask comes around in 26 frames. Marnie needs another thirteen to bring the float back across her body.
+
+[Play as Surf Scraper against Rip Current Eel](https://gostrogis.github.io/GAME/fight/?player=surf_scraper&opponent=rip_current_eel). Follow the sand thrown by the sweep and the ink streaks along the eel’s fins.
+
+Compare the eight [player strikes](yard-ebb-players.jpg) and [opponent strikes](yard-ebb.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -98,6 +98,17 @@
       "Yield": 30
     }
   },
+  "bb88d949006673e8066a199cb2f8782bb7b9361debb996decde50bda21379670": {
+    "key": "bestiary/brineglass_limpet",
+    "frames": {
+      "Idle": 110,
+      "Move": 50,
+      "Attack": 86,
+      "Hit": 22,
+      "Victory": 82,
+      "Yield": 62
+    }
+  },
   "35788975b4bc16559bf5bdf00297641f443786fbe3597eefb3568a0a0179c9fb": {
     "key": "bestiary/cairn_rack",
     "frames": {
@@ -549,6 +560,17 @@
       "Yield": 49
     }
   },
+  "d02775e97597043b9775a8cb6ca71c46625bb174dec7d26450d4ff701afa3e78": {
+    "key": "bestiary/rip_current_eel",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 78,
+      "Hit": 22,
+      "Victory": 80,
+      "Yield": 58
+    }
+  },
   "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf": {
     "key": "bestiary/rooftile_lurker",
     "frames": {
@@ -626,6 +648,17 @@
       "Yield": 48
     }
   },
+  "f0e62c41091530ea3503dc684f2ffdf74062f5240f30942a954e041a459c4da7": {
+    "key": "bestiary/shingle_snatcher",
+    "frames": {
+      "Idle": 94,
+      "Move": 32,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 66,
+      "Yield": 54
+    }
+  },
   "50f315b8376cabe777b4fbed33bcb4b59283b0814696280d36bdb4f5cbd22bff": {
     "key": "bestiary/shoreline_auger",
     "frames": {
@@ -701,6 +734,17 @@
       "Hit": 18,
       "Victory": 76,
       "Yield": 62
+    }
+  },
+  "c1523b0b0d7a7d95889914a0c32ee6aef271d6e45b3c340378aebcd2114647a7": {
+    "key": "bestiary/surf_scraper",
+    "frames": {
+      "Idle": 100,
+      "Move": 38,
+      "Attack": 82,
+      "Hit": 20,
+      "Victory": 78,
+      "Yield": 54
     }
   },
   "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9": {
@@ -811,6 +855,17 @@
       "Hit": 17,
       "Victory": 62,
       "Yield": 44
+    }
+  },
+  "114af25e0f37e48c65b0e7b659bacfd4acc57439bd7265e45524130292a7b6ca": {
+    "key": "cast/aden_gull",
+    "frames": {
+      "Idle": 94,
+      "Move": 36,
+      "Attack": 62,
+      "Hit": 18,
+      "Victory": 74,
+      "Yield": 56
     }
   },
   "f0f2dff19df8bdc076179b793ec6e2875f26155b69d6a52ef631a9bdea0224b5": {
@@ -1319,6 +1374,17 @@
       "Yield": 52
     }
   },
+  "b36c5946662048e58cf3e9533126d823f1ba270576201d2e452a01b7d0b974c4": {
+    "key": "cast/kito_varn",
+    "frames": {
+      "Idle": 102,
+      "Move": 32,
+      "Attack": 50,
+      "Hit": 16,
+      "Victory": 70,
+      "Yield": 54
+    }
+  },
   "5168cd1cb8e07052005333f2dea96478742b554abf92d0554350c6ccc7923702": {
     "key": "cast/las_marr",
     "frames": {
@@ -1350,6 +1416,17 @@
       "Hit": 20,
       "Victory": 78,
       "Yield": 56
+    }
+  },
+  "595038c641732422f07a18424ed8b6daaac22981b8f79a83f8ae5804906a87ef": {
+    "key": "cast/marnie_bale",
+    "frames": {
+      "Idle": 128,
+      "Move": 44,
+      "Attack": 78,
+      "Hit": 22,
+      "Victory": 91,
+      "Yield": 69
     }
   },
   "99d08d1411b62655d9a936130cde6e0478a104589feea921de7d032e7b22a966": {
@@ -1757,6 +1834,17 @@
       "Hit": 16,
       "Victory": 42,
       "Yield": 36
+    }
+  },
+  "a887bbc89edd3d86a6f8fd2ea6befa369748513fc0d89ab946879ebba9cdd4e9": {
+    "key": "cast/vaila_dray",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 60,
+      "Hit": 19,
+      "Victory": 76,
+      "Yield": 64
     }
   },
   "c249c57013d65a8e516139204691842ce8558606bc31fb56f61efce2747c3fd0": {

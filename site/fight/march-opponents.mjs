@@ -10,6 +10,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  aden_gull: [35, 2.40, 0, 2.2, 'Watch the waxed wheel. Sidestep when the pulley spins.', .55],
+  marnie_bale: [39, 2.36, 0, 2.2, 'The glass float swings back. Cross the line before it returns.', .65],
+  kito_varn: [26, 1.86, 0, 2.21, 'Glass swings from one hand. Step back as the bottle rises.', .74],
+  vaila_dray: [31, 1.93, 0, 2.17, 'She rocks the sieve. Pull clear before the glass spills.', .83],
+  shingle_snatcher: [42, 2.50, 23, 1.38, 'One pebble slides uphill. Stop short of the opening claw.', .69],
+  rip_current_eel: [40, 2.51, 0, .67, 'The fins turn edge on. Cross the dark streak in the water.', .48],
+  brineglass_limpet: [39, 2.58, 0, 1.32, 'The shell rocks once. Move across the slope before it slides.', .75],
+  surf_scraper: [37, 2.85, 8, .8, 'Sand flies sideways. Move off the bare patch before the sweep.', 1.33],
   orrel_lash: [38, 2.47, 0, 2.2, 'The seam stretches open. Back away before the net unfurls.', .82],
   hetty_greyfin: [28, 2.25, 0, 2.22, 'The pan rises to her shoulder. Step back before the sweep.', .78],
   faye_lorn: [38, 2.35, 0, 2.2, 'The charts turn toward you. Sidestep the three compass roses.', .61],
