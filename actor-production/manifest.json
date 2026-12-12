@@ -40669,6 +40669,42 @@
     "work/actor-drafts/bestiary/ballast_brawler/individual-design-views/combat.webp": {
       "bytes": 90612,
       "sha256": "4b62a1d41853de52c8b74f2dad4b2c095f9a4fdedc9fef25a93fd399c4de4c98"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/bilge-glutton.glb": {
+      "bytes": 12492924,
+      "sha256": "d5f92c1308516d855c003ad8993d3f6040405efd8caa904405e0635f76cce321"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/individual-design-views/concept.webp": {
+      "bytes": 145034,
+      "sha256": "e71315d4e1a5139638c8fc5fbc8e3fdef3e78c993fda3d5adce5182c4e431e23"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/visual-release.json": {
+      "bytes": 290,
+      "sha256": "ec9fb438027b72ee9b9b088bdd80b06ff9b80782f1eb0101968b84912d8afff9"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "feddd2df3dc73463aa341b56a20cee7d5ce234a2524984b0cfc8e74ca4ee478a"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/submission.json": {
+      "bytes": 737,
+      "sha256": "b737e9f87ff28f7de63e992af28788aaf7acbf0bcdb5c4e052cab698bf7afcfa"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/individual-design-views/front.webp": {
+      "bytes": 75062,
+      "sha256": "e1e2d018ca9b96e49b73584cbbd56f1c4afc1b4211c16e26ba1286fd0349c5f4"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/individual-design-views/side.webp": {
+      "bytes": 76812,
+      "sha256": "a4fd7482ac41849fdf149820170807b62102686cf86b0feb84f004a71a901b95"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/individual-design-views/rear.webp": {
+      "bytes": 75548,
+      "sha256": "21d1c05f0c9cc6f578924a78c2b4933ddfcf0dc37fffa977a288706e278999d7"
+    },
+    "work/actor-drafts/bestiary/bilge_glutton/individual-design-views/combat.webp": {
+      "bytes": 73982,
+      "sha256": "13a6163ebc922e1edcf91669d1d6ccae7cb19d3b2cdb02275ba24c9fc7a14996"
     }
   }
 }

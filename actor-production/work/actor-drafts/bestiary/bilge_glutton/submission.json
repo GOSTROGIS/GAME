@@ -1,0 +1,14 @@
+{
+  "actor": "bilge_glutton",
+  "group": "enemies",
+  "modelSha256": "d5f92c1308516d855c003ad8993d3f6040405efd8caa904405e0635f76cce321",
+  "portraitSha256": "e71315d4e1a5139638c8fc5fbc8e3fdef3e78c993fda3d5adce5182c4e431e23",
+  "views": {
+    "front": "e1e2d018ca9b96e49b73584cbbd56f1c4afc1b4211c16e26ba1286fd0349c5f4",
+    "side": "a4fd7482ac41849fdf149820170807b62102686cf86b0feb84f004a71a901b95",
+    "rear": "21d1c05f0c9cc6f578924a78c2b4933ddfcf0dc37fffa977a288706e278999d7",
+    "combat": "13a6163ebc922e1edcf91669d1d6ccae7cb19d3b2cdb02275ba24c9fc7a14996"
+  },
+  "reviewSha256": "afcee8f80bcf724e32451b513f0132f2c99725c20441f5c5d52084fc72a1f1e9",
+  "webglSha256": "f04029c2b052f2218767081da11c7362ee454e61a2aba29b7844506838917006"
+}
