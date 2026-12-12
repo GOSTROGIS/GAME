@@ -1,0 +1,14 @@
+{
+  "actor": "otto_lint",
+  "group": "people",
+  "modelSha256": "93df0cb4e521bd4ddf1a8f859dcf7a682487607164fb9173904400522a1576cc",
+  "portraitSha256": "100435b2adab2a4dca602333c10e43060f307d5c0948ec747977eb88b1ff9a25",
+  "views": {
+    "front": "5ad2e35e82fc66324dfcf578262524cf77fb4fd045327850e6fac3fc190838dc",
+    "side": "ae878e5bb7bae422b1c28a39fc0727259244bf5efffe129607d2cc6ac793334b",
+    "rear": "7a54ebe9722d9bbe33ed9f9649e563e38a6a6c1fabd5da00ac0b7a6b872afce9",
+    "combat": "7d25ac8d136fa48f1f994201dff7ac4f79cecd9075a84d1305e323625141bb64"
+  },
+  "reviewSha256": "561bf40cf4b24f33c8016ad67df693b6a362d73132a42dabc3209163f9438311",
+  "webglSha256": "e0795800ee495437e3c0a51c5a93b0f713606711e0117c57cbe87d8dc868fb8e"
+}
