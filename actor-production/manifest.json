@@ -37393,6 +37393,42 @@
     "work/actor-drafts/bestiary/blackwater_slink/individual-design-views/combat.webp": {
       "bytes": 24054,
       "sha256": "9ccd987e2655bde6d570f40979a64a23e6bbaedc01dc50ce338b8ecdfe723121"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/drownlight-drifter.glb": {
+      "bytes": 7501564,
+      "sha256": "6fb710514bc533d4d0f070c57a117f78de8b7d0b5f44e3337f98a89781653377"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/individual-design-views/concept.webp": {
+      "bytes": 128696,
+      "sha256": "e87e52189f9207e05871cb00c6a9c6b98d9617b8690592ce5a015d689b34c262"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/visual-release.json": {
+      "bytes": 507,
+      "sha256": "d9a9fb2f5199c2464124cc8235c91a601ae09a18ec280800445d4b61fba3b69f"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "3cac8d694e7f0bd669cbec8820d097f4b3140dba51594271f43ec8169e68b5f2"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/submission.json": {
+      "bytes": 742,
+      "sha256": "a37f85d117e872e7a90cecc41bc767792607bdc936eaeb44f8c4631d0839cc66"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/individual-design-views/front.webp": {
+      "bytes": 109678,
+      "sha256": "124631340b326f232d88acb8a3dcd6e4d229e94a0fa2a1a610a054e9a5030102"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/individual-design-views/side.webp": {
+      "bytes": 101330,
+      "sha256": "f4b19765cd6f88ccd562e36ede3ca8344ffe456e44c113c30ae1771dafe35477"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/individual-design-views/rear.webp": {
+      "bytes": 107962,
+      "sha256": "7ee8ff0487a89ac3504581ee975bc24d5899a482956e21730a0ed3a5510f3d0d"
+    },
+    "work/actor-drafts/bestiary/drownlight_drifter/individual-design-views/combat.webp": {
+      "bytes": 106700,
+      "sha256": "1afe082f681c901ceddae15f2dcef676565c74d291d2d5f9d44974063923e3de"
     }
   }
 }
