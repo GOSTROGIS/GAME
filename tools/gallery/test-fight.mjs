@@ -144,3 +144,40 @@ advance(tired,1,{...neutral,attack:true,dodge:true});assert.equal(tired.player.c
 advance(tired,61);advance(tired,1,{...neutral,dodge:true});assert.equal(tired.player.clip,'Dodge');
 assert(tired.player.stamina<2);
 console.log(roster.length+' catalog opponents passed impact, evasion and both outcomes. Growth, gear, stamina and tier modifiers passed.');
+
+// Every released body can take the controls, including mirrors. Disable
+// retaliation here to isolate each authored strike and its recovery.
+import {fighters} from '../../site/fight/encounter.mjs';
+assert.throws(()=>encounter('knucklelatch',{playerId:'toString'}),/Unknown player/);
+for(const [playerId,kit] of Object.entries(fighters)){
+  const mirror=playerId==='bell-warden'?'knucklelatch':playerId;
+  const w=encounter(mirror,{playerId,playerTier:3,custom:true,growth:{vigor:50}});
+  const {player:p,enemy:e}=w;
+  assert.equal(p.stats.attributes.vigor,60,playerId);
+  assert.equal(p.stats.attributes.strength,10,playerId);
+  assert.equal(p.stats.tier,p.stats.anatomy?3:1);
+  assert.equal(e.stats.tier,1);
+  assert.notEqual(p.stats.attributes,e.stats.attributes);
+  assert.equal(p.stats.name,kit.name);
+  assert.equal(p.stats.reach,kit.reach);
+  w.phase='playing';
+  e.cooldown=100;
+  e.stats.poise=999;
+  e.x=p.x+1;e.z=p.z;
+  advance(w,1,{...neutral,attack:true});
+  assert.equal(p.clip,'Attack',playerId);
+  advance(w,Math.ceil(kit.attack*60)+1);
+  assert.equal(e.stats.hp-e.hp,p.stats.damage,playerId);
+  assert.equal(p.clip,'Idle',playerId);
+  advance(w,1,{...neutral,dodge:true,z:1});
+  assert.equal(p.clip,'Dodge',playerId);
+  advance(w,18);
+  assert.equal(p.clip,'Idle',playerId);
+  e.x=p.x+1;e.z=p.z;e.hp=1;
+  e.cooldown=100;
+  e.stats.poise=999;
+  advance(w,1,{...neutral,attack:true});
+  advance(w,Math.ceil(kit.attack*60)+1);
+  assert.deepEqual([w.phase,p.clip,e.clip],['won','Victory','Yield'],playerId);
+}
+console.log('Verified player builds, authored strikes, evasion and victory on '+Object.keys(fighters).length+' playable rigs.');

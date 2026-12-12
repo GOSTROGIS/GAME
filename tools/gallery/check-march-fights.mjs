@@ -53,7 +53,7 @@ try {
     };
     await page.goto(new URL(path,base).href);
     await loaded(first);
-    assert.deepEqual(await page.locator('optgroup option').evaluateAll(nodes=>nodes.map(n=>n.value).sort()),Object.keys(marchOpponents).sort());
+    assert.deepEqual(await page.locator('#opponent optgroup option').evaluateAll(nodes=>nodes.map(n=>n.value).sort()),Object.keys(marchOpponents).sort());
     if(!mobile){
       assert.equal(await page.locator('#region').inputValue(),'Cinderward');
       assert.equal(await page.locator('#tier').inputValue(),'3');

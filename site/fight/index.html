@@ -15,26 +15,36 @@
   <div class="heading">
     <div class="title"><span class="kicker">HEARTHMERE / COMBAT STUDY</span><h1>The Sill Yard</h1></div>
     <div class="preparation">
-      <div class="setup">
+      <div class="match-side">
+        <label for="player">Play as</label>
+        <select id="player"><option value="bell-warden">Bell Warden</option></select>
+        <div id="player-variants" hidden>
+          <select id="player-region" aria-label="Player region"></select>
+          <select id="player-tier" aria-label="Player tier"></select>
+        </div>
+      </div>
+      <div class="match-side">
         <label for="opponent">Opponent</label>
         <select id="opponent">
           <option value="knucklelatch">Knucklelatch</option>
           <option value="vesper-cant">Vesper Cant</option>
         </select>
-        <div id="wardrobe"></div>
-        <button type="button" id="growth">Growth</button>
+        <div id="variants" hidden>
+          <label id="region-label" for="region">Region</label><select id="region"></select>
+          <label id="tier-label" for="tier">Tier</label><select id="tier"></select>
+          <small id="tier-help" hidden>Each tier gives the boss 10 growth ranks.</small>
+        </div>
       </div>
-      <div id="variants" hidden>
-        <label id="region-label" for="region">Region</label><select id="region"></select>
-        <label id="tier-label" for="tier">Tier</label><select id="tier"></select>
-        <small id="tier-help" hidden>Each tier gives the boss 10 growth ranks. The Warden keeps all earned marks.</small>
+      <div class="setup">
+        <button type="button" id="growth">Stats · Growth</button>
+        <div id="wardrobe"></div>
       </div>
     </div>
   </div>
   <section id="yard" aria-label="Playable fight">
     <div id="stage" tabindex="0" aria-label="Combat arena. Use WASD or arrows to move, space to strike, shift to evade, P to pause."></div>
     <div class="hud">
-      <div><label for="warden">Bell Warden</label>
+      <div><label id="player-name" for="warden">Bell Warden</label>
         <progress id="warden" max="100" value="100"></progress>
         <progress id="stamina" aria-label="Stamina" max="100" value="100"></progress>
         <small id="warden-v">100 / 100</small>

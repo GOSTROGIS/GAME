@@ -1,7 +1,7 @@
-import { battleStats } from './stats.mjs';
+import { battleStats, beastAnatomy } from './stats.mjs';
 import { marchOpponents } from './march-opponents.mjs';
 
-const warden = { reach:2.05, attack:1, impact:13/24, hit:11/24 };
+const warden = { name:'Bell Warden',reach:2.05, attack:1, impact:13/24, hit:11/24 };
 export const opponents={
   ...marchOpponents,
   knucklelatch:{reach:2.32,attack:20/24,impact:11/24,hit:10/24,name:'Knucklelatch',engage:1.7,brief:'Watch the hinge claw. Step aside when the ground turns amber, then close in during recovery.'},
@@ -20,11 +20,13 @@ function actor(kind,x,z,stats) {
   return {kind,x,z,strikes,strike:0,angle:kind==='player'?Math.PI/2:-Math.PI/2,stats,hp:stats.hp,stamina:stats.stamina,
     clip:'Idle',age:0,version:0,hitDone:false,cooldown:0,evade:0,evadeCooldown:0,dx:0,dz:0};
 }
-export function encounter(opponent='knucklelatch',{growth,gear,enemyGear,tier=1}={}) {
+export const fighters=Object.freeze({'bell-warden':warden,...opponents});
+export function encounter(opponent='knucklelatch',{playerId='bell-warden',playerTier=1,custom=false,growth,gear,enemyGear,tier=1}={}) {
   if(!Object.hasOwn(opponents,opponent))throw Error('Unknown opponent '+opponent);
-  const player={...warden,...battleStats('bell-warden',{growth,gear})};
+  if(!Object.hasOwn(fighters,playerId))throw Error('Unknown player '+playerId);
+  const player={...fighters[playerId],...battleStats(playerId,{growth,gear,tier:beastAnatomy(playerId)?playerTier:1,controlled:true,custom})};
   const enemy={...opponents[opponent],...battleStats(opponent,{tier,gear:enemyGear})};
-  return {opponent,player:actor('player',-2.4,.35,player),enemy:actor('enemy',2.4,-.35,enemy),phase:'ready',message:'',flash:0};
+  return {playerId,opponent,player:actor('player',-2.4,.35,player),enemy:actor('enemy',2.4,-.35,enemy),phase:'ready',message:'',flash:0};
 }
 function change(a,clip,force=false) {
   if(a.clip===clip&&!force)return;
@@ -50,7 +52,7 @@ function impact(world,a,b){
   b.hp=Math.max(0,b.hp-damage);
   // The first tap opens a counter window through the rest of a flurry.
   const committed=b.clip==='Attack'&&b.strike===0;
-  const protectedTell=committed&&b.kind==='enemy'&&world.opponent==='vesper-cant';
+  const protectedTell=committed&&(b.kind==='enemy'?world.opponent:world.playerId)==='vesper-cant';
   const poise=b.stats.poise+(committed&&b.stats.key?5:0);
   const stagger=a.hitDone&&!protectedTell&&damage>=poise;
   if(stagger){change(b,'Hit',true);b.cooldown=b.kind==='enemy'?.46:.12;}

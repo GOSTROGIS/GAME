@@ -1,8 +1,10 @@
 # Growth in the Sill Yard
 
-A win earns 120 marks. Vesper Cant pays 160 for surviving her longer, locked attack. Each beast or boss tier above the first adds 30. Open **Growth** between fights to spend marks on the Bell Warden. Each rank advances one level. The first costs 100, then each costs five more. The minus button refunds the last rank price regardless of which attribute you reduce. This lets you try different builds against the same opponent.
+In **Earned** mode, a win earns 120 marks. Vesper Cant pays 160 for surviving her longer, locked attack. Each beast or boss tier above the first adds 30. Open **Stats · Growth** between fights to spend marks on the selected fighter. Each rank advances one level. The first costs 100, then each costs five more. The minus button refunds the last rank price regardless of which attribute you reduce. This lets you try different builds against the same opponent.
 
-The practice yard saves the earned total and six allocations on this browser. It validates the saved budget before use and lets you keep training in memory if browser storage is unavailable. Changing gear costs no marks. A loss leaves your marks intact.
+The practice yard saves the earned total and six allocations separately for each fighter on this browser. The original Bell Warden save is preserved. Choose **Practice** for an independent build with six free sliders. Even trained fighters can range from 10 to 60 in Practice. **Copy earned ranks** resets those sliders to the fighter’s current earned build. Practice gives no marks. Switch back to **Earned** to continue progression.
+
+The player’s beast tier is independent of the opponent’s tier. A player boss begins with its first training preset in Earned mode. A beast’s anatomical modifiers apply in both modes. It validates the saved budget before use and lets you keep training in memory if browser storage is unavailable. Changing gear costs no marks. A loss leaves your marks intact.
 
 ## Shared attributes
 
@@ -17,7 +19,7 @@ Every humanoid, including saints and the Afterward, uses the same starting budge
 | Resolve | 1 poise and 2 health |
 | Focus | 2 stamina and half a damage point |
 
-Ranks 21–40 pay half and ranks 41–60 pay a quarter. Fractions accumulate before rounding the result. A fresh character has 100 health, 100 stamina, 23 damage, 20 poise and 40 load capacity. Pursuit starts at 1.75 units per second. The Warden moves at 3.45 under player control and Vesper tracks at 1.45 to preserve the original encounter timings. Dexterity adds the same amount to each.
+Ranks 21–40 pay half and ranks 41–60 pay a quarter. Fractions accumulate before rounding the result. A fresh character has 100 health, 100 stamina, 23 damage, 20 poise and 40 load capacity. Pursuit starts at 1.75 units per second. All players start from a movement speed of 3.45 before anatomy, attributes and equipment. Vesper tracks at 1.45 to preserve the original encounter timings. Dexterity adds the same amount to each.
 
 Gear bonuses apply after growth. Weight above capacity multiplies speed by capacity divided by weight, down to a minimum of 60% of unloaded speed. This lets a player offset a heavy outfit with endurance or strength. Changing fighter stats leaves the animation and its impact frame intact.
 

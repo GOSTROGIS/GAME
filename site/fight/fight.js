@@ -1,7 +1,7 @@
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { encounter,step,opponents } from './encounter.mjs';
+import { encounter,step,opponents,fighters } from './encounter.mjs';
 
 import { ranksPerTier } from './legacy-opponents.mjs';
 import { createWardrobe } from './gear-ui.mjs';
@@ -12,6 +12,8 @@ const find=id=>document.getElementById(id);
 const stage=find('stage'), banner=find('banner'), start=find('start'), pause=find('pause'), reset=find('reset');
 const keys=new Set(),held=new Map(),queued={attack:false,dodge:false};
 const chooser=find('opponent'),region=find('region'),tier=find('tier');
+const player=find('player'),playerRegion=find('player-region'),playerTier=find('player-tier');
+const saveKey='hollow-march:yard-player:v1';
 const params=new URLSearchParams(location.search);
 for(const [id,label] of [['people','Factionless'],['cast','Cast'],['enemies','March beasts'],['mutants','The Afterward'],['bosses','Bosses'],['bestiary','Field guide']]){
   const group=document.createElement('optgroup');
@@ -21,17 +23,29 @@ for(const [id,label] of [['people','Factionless'],['cast','Cast'],['enemies','Ma
   }
   if(group.children.length)chooser.append(group);
 }
+for(const node of chooser.children)player.append(node.cloneNode(true));
+let selected=params.get('player');
+try{selected??=localStorage.getItem(saveKey);}catch{}
+if(Object.hasOwn(fighters,selected))player.value=selected;
 if(Object.hasOwn(opponents,params.get('opponent')))chooser.value=params.get('opponent');
-for(const [select,options] of [[region,beastRegions],[tier,beastTiers]]){
+for(const [select,options] of [[region,beastRegions],[tier,beastTiers],[playerRegion,beastRegions],[playerTier,beastTiers]]){
   for(const {id,label} of options)select.append(new Option(label,id));
   if(options.some(o=>String(o.id)===params.get(select.id)))select.value=params.get(select.id);
 }
 const progression=createGrowth({onChange:refit});
+progression.select(player.value);
 const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth});
-const fresh=()=>encounter(chooser.value,{growth:progression.growth,gear:gear.bonuses(),enemyGear:gear.bonuses(chooser.value),tier:Number(tier.value)});
+const fresh=()=>encounter(chooser.value,{
+  playerId:player.value,playerTier:Number(playerTier.value),custom:progression.custom,
+  growth:progression.growth,gear:gear.bonuses(player.value,'player'),
+  enemyGear:gear.bonuses(chooser.value,'enemy'),tier:Number(tier.value)
+});
 let world=fresh(),ready=false,shown='',selectFighter;
 function describe(){
   const {player:p,enemy:e}=world;
+  find('player-name').textContent=p.stats.name;
+  find('player-variants').hidden=!p.stats.anatomy;
+  if(!p.stats.anatomy)playerTier.selectedIndex=0;
   find('foe-name').textContent=e.stats.name;
   const boss=e.stats.group==='bosses';
   const controls=find('variants');
@@ -69,12 +83,16 @@ function refit(){
   if(ready)dialog('Hold the yard',world.enemy.stats.brief,'Enter the yard');
 }
 function configure(){
+  if(world.playerId!==player.value){
+    progression.select(player.value);
+    try{localStorage.setItem(saveKey,player.value);}catch{}
+  }
   // Training ranks and beast markings have independent meanings.
   if((world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses'))tier.selectedIndex=0;
   refit();
   const url=new URL(location.href);
-  for(const select of [chooser,region,tier]){
-    if(select!==chooser&&(find('variants').hidden||select.hidden||select.selectedIndex===0))url.searchParams.delete(select.id);
+  for(const select of [player,chooser,playerRegion,playerTier,region,tier]){
+    if(select!==chooser&&select!==player&&(select.parentElement.hidden||select.hidden||select.selectedIndex===0))url.searchParams.delete(select.id);
     else url.searchParams.set(select.id,select.value);
   }
   history.replaceState(null,'',url);
@@ -82,7 +100,7 @@ function configure(){
 }
 describe();
 find('brief').textContent=world.enemy.stats.brief;
-chooser.onchange=region.onchange=tier.onchange=configure;
+player.onchange=playerRegion.onchange=playerTier.onchange=chooser.onchange=region.onchange=tier.onchange=configure;
 function clearInput(){keys.clear();held.clear();queued.attack=queued.dodge=false;}
 function dialog(title,brief,action){banner.hidden=false;find('title').textContent=title;find('brief').textContent=brief;start.textContent=action;if(!document.querySelector("dialog[open]")&&!start.disabled)start.focus({preventScroll:true});}
 function play(){if(!ready)return;if(world.phase!=='paused')world=fresh();world.phase='playing';gear.setPhase(world.phase);progression.setPhase(world.phase);clearInput();banner.hidden=true;pause.hidden=false;stage.focus();shown='';}
@@ -143,7 +161,7 @@ async function boot(){
   scene.add(lane);
   const loader=new GLTFLoader();
   async function load(name,id,signal){
-    const spec=opponents[name];
+    const spec=fighters[name];
     let g;
     if(spec?.key){
       const response=await fetch(spec.url,{signal});
@@ -157,13 +175,13 @@ async function boot(){
     const root=new T.Group(),model=g.scene;
     const mixer=new T.AnimationMixer(model),actions={};
     for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
-    for(const n of ['Idle','Move','Attack','Hit','Victory','Yield',...(id==='player'?['Dodge']:[])]){
+    for(const n of ['Idle','Move','Attack','Hit','Victory','Yield',...(name==='bell-warden'?['Dodge']:[])]){
       if(!actions[n])throw Error('Missing '+n+' clip for '+name);
       if(spec?.frames&&Math.abs(actions[n].getClip().duration*24-spec.frames[n])>.001)
         throw Error('Unexpected duration for '+name+' '+n);
     }
     const box=new T.Box3().setFromObject(model),size=box.getSize(new T.Vector3()),center=box.getCenter(new T.Vector3());
-    const scale=spec?.height?spec.height/size.y:id==='player'?2.25/size.y:name==='vesper-cant'?2.75/size.y:2.15/Math.max(size.x,size.z);
+    const scale=spec?.height?spec.height/size.y:name==='bell-warden'?2.25/size.y:name==='vesper-cant'?2.75/size.y:2.15/Math.max(size.x,size.z);
     // March exports include floor contact and may have invisible particle controls.
     // Keep the rig origin on the flagstones so authored hoof and foot travel survives.
     model.scale.multiplyScalar(scale);
@@ -192,9 +210,6 @@ async function boot(){
     });
     for(const r of resources){r.dispose();if(r.isTexture)r.image?.close?.();}
   }
-  const [hero,crab,vesper]=await Promise.all([load('bell-warden','player'),load('knucklelatch','enemy'),load('vesper-cant','enemy')]);
-  scene.add(hero.root);
-  await gear.attach(hero.model);
   const witnesses=await Promise.all(['sister-sile','orrin-wake'].map(async(name,index)=>{
     const {scene:model}=await loader.loadAsync('assets/'+name+'.glb');
     const bounds=new T.Box3().setFromObject(model),scale=2.05/(bounds.max.y-bounds.min.y),center=bounds.getCenter(new T.Vector3());
@@ -203,36 +218,42 @@ async function boot(){
   }));
   function pose(view,a,dt){
     view.root.position.set(a.x,0,a.z);view.root.rotation.y=a.angle-(a.stats.yaw??0)*Math.PI/180;
-    if(view.actor!==a||view.version!==a.version){const act=view.actions[a.clip];view.previous?.fadeOut(.075);act.reset();
+    if(view.actor!==a||view.version!==a.version){// Only the Warden has a dedicated dodge take. Compress a full
+      // stride into the evasion window on the six-action rigs.
+      const stride=a.clip==='Dodge'&&!view.actions.Dodge;
+      const act=view.actions[stride?'Move':a.clip];
+      if(view.previous!==act)view.previous?.fadeOut(.075);
+      act.reset().setEffectiveTimeScale(stride?act.getClip().duration/.25:1);
       const once=a.clip!=='Idle'&&a.clip!=='Move';act.setLoop(once?T.LoopOnce:T.LoopRepeat,once?1:Infinity);act.clampWhenFinished=once;
       act.fadeIn(view.previous ? .075 : 0).play();view.previous=act;view.actor=a;view.version=a.version;}
     view.mixer.update(dt);
   }
   let aspect=1;new ResizeObserver(()=>{const {width,height}=stage.getBoundingClientRect();aspect=width/height;renderer.setSize(width,height,false);}).observe(stage);
-  const originals={knucklelatch:crab,'vesper-cant':vesper};
-  let fighter,controller;
+  const views={player:null,enemy:null};
+  let controller;
+  async function mount(role,id,signal){
+    if(views[role]?.name===id)return;
+    if(views[role])release(views[role]);
+    views[role]=null;
+    // Each side owns its own skeleton, mixer, materials and equipment.
+    const next=await load(id,role,signal);
+    await gear.attach(next.model,id,fighters[id].sha256,signal,role);
+    if(signal.aborted){release(next);return;}
+    views[role]=next;
+    scene.add(next.root);
+  }
   selectFighter=async()=>{
     controller?.abort();
     controller=new AbortController();
     const {signal}=controller;
-    const id=world.opponent;
+    const {opponent,playerId}=world;
     ready=false;reset.disabled=start.disabled=true;
     dialog('Hold the yard',world.enemy.stats.brief,'Loading fighters…');
     try{
-      if(fighter?.name!==id){
-        if(fighter){
-          if(Object.hasOwn(originals,fighter.name)){
-            applyBeastVariant(fighter.model);
-            scene.remove(fighter.root);
-          }else release(fighter);
-          fighter=null;
-        }
-        const next=originals[id]??await load(id,'enemy',signal);
-        if(!signal.aborted)await gear.attach(next.model,id,opponents[id].sha256,signal);
-        if(signal.aborted){release(next);return;}
-        fighter=next;
-        scene.add(fighter.root);
-      }
+      await Promise.all([mount('player',playerId,signal),mount('enemy',opponent,signal)]);
+      if(signal.aborted)return;
+      const fighter=views.enemy;
+      if(world.player.stats.anatomy)applyBeastVariant(views.player.model,playerRegion.value,Number(playerTier.value));
       const stats=world.enemy.stats;
       if(stats.anatomy)applyBeastVariant(fighter.model,region.value,Number(tier.value));
       const width=stats.halfWidth;
@@ -245,8 +266,9 @@ async function boot(){
       dialog('Hold the yard',stats.brief,'Enter the yard');
     }catch(error){
       if(signal.aborted)return;
+      controller.abort();
       console.error(error);
-      dialog('Fighter unavailable','Could not load '+world.enemy.stats.name+'. Check your connection or choose another opponent.','Retry download');
+      dialog('Fighter unavailable','Could not load the matchup. Check your connection or choose another fighter.','Retry download');
       start.disabled=false;start.onclick=selectFighter;
     }
   };
@@ -265,30 +287,35 @@ async function boot(){
     for(const witness of witnesses)witness.visible=holy;
     const ended=world.phase==='won'||world.phase==='lost';
     const animationStep=paused?0:ended?elapsed:dt;
-    pose(hero,p,animationStep);if(fighter)pose(fighter,e,animationStep);
+    const {player:hero,enemy:fighter}=views;
+    if(hero)pose(hero,p,animationStep);if(fighter)pose(fighter,e,animationStep);
     // Center the entire silhouette, including tails behind the opponent.
     const radius=e.stats.viewRadius??1.6;
-    const left=Math.min(p.x-1.6,e.x-radius),right=Math.max(p.x+1.6,e.x+radius);
+    const body=p.stats.viewRadius??1.6;
+    const left=Math.min(p.x-body,e.x-radius),right=Math.max(p.x+body,e.x+radius);
     const midX=(left+right)*.5,midZ=(p.z+e.z)*.5;
     const span=(right-left)*.5;
     // Keep the back of the ward in frame while preserving a close view of the duel.
     const focusZ=holy?Math.min(-.7,midZ):midZ;
     const eyeHeight=holy?.85:.63;
-    const half=Math.max(holy?3.35:2.7, span/aspect,Math.abs(p.z-e.z)*.34+Math.max(1.9,.6*radius+.52));
+    const half=Math.max(holy?3.35:2.7, span/aspect,Math.abs(p.z-e.z)*.34+Math.max(1.9,.6*Math.max(radius,body)+.52));
     // Present the March silhouettes in three-quarter view on either side of
     // the briefing. Blend back to gameplay facing before the first attack.
     preview=world.phase==='ready'?1:Math.max(0,preview-4*animationStep);
     const weight=preview*preview*(3-2*preview);
     let lift=half*(aspect<1?.42:.22);
-    if(e.stats.key){
-      lift=T.MathUtils.clamp(half-.88-.76*e.stats.height,-half*.2,half*.24);
+    if(e.stats.key||p.stats.key){
+      const height=Math.max(p.stats.height??0,e.stats.height??0);
+      const wide=e.stats.viewRadius||p.stats.viewRadius;
+      lift=T.MathUtils.clamp(half-.88-.76*height,-half*.2,half*.24);
       // Leave room under the HUD for tall, crested models in portrait view.
-      if(e.stats.height>3&&aspect<1)lift=Math.min(lift,half*.13);
-      if(e.stats.viewRadius&&aspect<1)lift=Math.min(lift,half*.16);
-      if(fighter&&weight){
-        const spread=e.stats.viewRadius?0:weight*T.MathUtils.clamp(half*aspect*.52-2.4,0,1.1);
+      if(height>3&&aspect<1)lift=Math.min(lift,half*.13);
+      if(wide&&aspect<1)lift=Math.min(lift,half*.16);
+      if(hero&&fighter&&weight){
+        const spread=wide?0:weight*T.MathUtils.clamp(half*aspect*.52-2.4,0,1.1);
         hero.root.position.x-=spread;
         fighter.root.position.x+=spread;
+        if(p.stats.key)hero.root.rotation.y-=(p.stats.viewRadius&&aspect>=1?.41:.74)*weight;
         const turn=e.stats.viewRadius&&aspect>=1 ? .41 : .74;
         fighter.root.rotation.y+=turn*weight;
       }
@@ -310,15 +337,17 @@ async function boot(){
       awarded=world;marks=progression.award(world.opponent);
     }
     outcomeTime=ended?outcomeTime+elapsed:0;
-    const duration=Math.max(1.5,(e.stats.frames?.[e.clip]??0)/24);
+    const duration=Math.max(1.5,(p.stats.frames?.[p.clip]??0)/24,(e.stats.frames?.[e.clip]??0)/24);
     const phase=ended&&outcomeTime<duration?'playing':world.phase;
     progression.setPhase(phase);gear.setPhase(phase);
     if(ended)pause.hidden=true;
     if(ended&&outcomeTime>=duration&&shown!==world.phase){
       shown=world.phase;clearInput();
-      const loss=holy?'The last light falls':e.stats.key?'The Warden yields':'The hinge closes';
+      const loss=holy?'The last light falls':e.stats.key?p.stats.name+' yields':'The hinge closes';
       dialog(world.phase==='won'?'The yard is yours':loss,world.phase==='won'?e.stats.name+' yields.'+(marks?' You earned '+marks+' marks.':''):e.stats.brief,'Fight again');
     }
+    stage.dataset.player=world.playerId;stage.dataset.playerClip=p.clip;
+    stage.dataset.playerMotion=hero?.previous?.getClip().name??'';
     stage.dataset.phase=world.phase;stage.dataset.warden=p.clip;stage.dataset.opponent=world.opponent;
     stage.dataset.enemy=e.clip;stage.dataset.knucklelatch=world.opponent==='knucklelatch'?e.clip:'';
     renderer.render(scene,camera);requestAnimationFrame(frame);

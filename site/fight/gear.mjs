@@ -93,12 +93,16 @@ export function bonuses(input,id=wardenId) {
   return total;
 }
 
-const storageKey=id=>'hollow-march:wardrobe:v1:'+id;
-export function readGear(id){
-  try { return loadout(JSON.parse(localStorage.getItem(storageKey(id))),id); }
+// Preserve pre-role saves for the Warden as player and the cast as
+// opponents. An actor's other role gets a separate slot, including mirrors.
+export const originalRole=id=>id===wardenId?'player':'enemy';
+export const wardrobeKey=(id,role=originalRole(id))=>role===originalRole(id)?id:role+':'+id;
+const storageKey=(id,role)=>'hollow-march:wardrobe:v1:'+wardrobeKey(id,role);
+export function readGear(id,role){
+  try { return loadout(JSON.parse(localStorage.getItem(storageKey(id,role))),id); }
   catch { return loadout(null,id); }
 }
-export function saveGear(id,input){
-  try { localStorage.setItem(storageKey(id), JSON.stringify(loadout(input,id))); return true; }
+export function saveGear(id,input,role){
+  try { localStorage.setItem(storageKey(id,role), JSON.stringify(loadout(input,id))); return true; }
   catch { return false; }
 }

@@ -1,10 +1,10 @@
-import { bonuses, loadout, readGear, saveGear, fittings, wardenId } from './gear.mjs';
+import { bonuses, loadout, readGear, saveGear, fittings, wardenId, originalRole, wardrobeKey } from './gear.mjs';
 import { fit, pieces, preview, turntable } from './gear-view.mjs';
 import { battleStats } from './stats.mjs';
 
 export function createWardrobe({onChange,getGrowth=()=>({})}){
   const live=new Map(), saved=new Map();
-  let id=wardenId,draft,yaw,locked=false;
+  let selected='player',id,saveKey,draft,yaw,locked=false;
   let render=turntable();
   const opener=document.createElement('button');
   opener.textContent='Gear';
@@ -38,7 +38,7 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
   const canvas=get('canvas'),wearer=get('[name=wearer]');
   function draw(){
     if(!sheet.open || !render) return;
-    try{render(canvas,live.get(id).preview,draft,yaw);}
+    try{render(canvas,live.get(selected).preview,draft,yaw);}
     catch(error){
       console.warn('Gear preview unavailable',error);
       render=null;
@@ -48,22 +48,24 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
   const observer=new ResizeObserver(draw);
   observer.observe(canvas);
   function choose(next){
-    id=next;
+    selected=next;
+    id=live.get(selected).key;
+    saveKey=wardrobeKey(id,selected);
     const {slots,name}=fittings.get(id);
-    wearer.value=id;
+    wearer.value=optionValue(selected);
     canvas.setAttribute('aria-label',name+' wearing selected gear');
     get('.gear-options').innerHTML=slots.map(({key,label,items})=>`
           <label>${label}<select name="${key}">${items.map(item=>`<option value="${item.id}">${item.name}</option>`).join('')}</select></label>`).join('');
-    draft={...saved.get(id)};
+    draft={...saved.get(saveKey)};
     yaw=-.27;
     show();
   }
   function show(){
     const {slots}=fittings.get(id);
     for(const {key} of slots) get('[name='+key+']').value=draft[key];
-    const growth=id===wardenId?getGrowth():{};
-    const stats=gear=>battleStats(id,{gear:bonuses(gear,id),growth});
-    const before=stats(saved.get(id)),after=stats(draft);
+    const growth=selected==='player'?getGrowth():{};
+    const stats=gear=>battleStats(id,{gear:bonuses(gear,id),growth,controlled:selected==='player'});
+    const before=stats(saved.get(saveKey)),after=stats(draft);
     get('.gear-stats').innerHTML=[['hp','Health'],['damage','Damage'],['speed','Speed'],['weight','Load']].map(([key,label])=>{
       const value=after[key]+(key==='weight'?' / '+after.loadLimit:'');
       const changed=before[key]!==after[key];
@@ -73,25 +75,31 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
     get('.gear-bottom p').textContent=after.weight>after.loadLimit?'Over the load limit. Movement speed reduced.':'Changes apply to your next fight.';
     draw();
   }
+  const roles=['player','enemy'];
+  function optionValue(role){
+    const {key}=live.get(role);
+    return live.get('player')?.key===live.get('enemy')?.key?role+':'+key:key;
+  }
   function refresh(){
     opener.disabled=locked||!live.size;
     if(live.size&&opener.textContent==='Gear unavailable')opener.textContent='Gear';
     wearer.replaceChildren();
-    for(const key of live.keys()){
-      const role=key===wardenId?'You':'Opponent';
-      wearer.append(new Option(fittings.get(key).name+' · '+role,key));
+    for(const role of roles){
+      if(!live.has(role))continue;
+      const name=fittings.get(live.get(role).key).name;
+      wearer.append(new Option(name+(role==='player'?' · You':' · Opponent'),optionValue(role)));
     }
     wearer.disabled=live.size<2;
-    if(sheet.open)wearer.value=id;
+    if(sheet.open)wearer.value=optionValue(selected);
   }
   opener.onclick=()=>{
     if(!live.size||locked) return;
-    choose(live.has(id)?id:live.keys().next().value);
+    choose(live.has(selected)?selected:roles.find(role=>live.has(role)));
     sheet.showModal();
     draw();
   };
   sheet.onchange=e=>{
-    if(e.target===wearer)return choose(wearer.value);
+    if(e.target===wearer)return choose(roles.find(role=>live.has(role)&&optionValue(role)===wearer.value));
     draft=loadout({...draft,[e.target.name]:e.target.value},id);
     show();
   };
@@ -101,38 +109,42 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
   get('.original').onclick=()=>{draft=loadout(null,id);show();};
   get('.equip').onclick=()=>{
     if(locked || !sheet.open) return;
-    saved.set(id,draft);
-    live.get(id).apply(draft);
-    opener.textContent=saveGear(id,draft)?'Gear':'Gear · session only';
+    saved.set(saveKey,draft);
+    live.get(selected).apply(draft);
+    opener.textContent=saveGear(id,draft,selected)?'Gear':'Gear · session only';
     sheet.close();
     onChange();
   };
   return {
     get open(){return sheet.open;},
-    bonuses(key=wardenId){
-      return live.has(key)?bonuses(saved.get(key),key):undefined;
+    bonuses(key=wardenId,role=originalRole(key)){
+      if(live.get(role)?.key===key)return bonuses(saved.get(wardrobeKey(key,role)),key);
     },
     detach(key,model){
-      if(live.get(key)?.model!==model)return;
-      if(id===key && sheet.open)sheet.close();
-      live.get(key).preview.dispose();
-      live.delete(key);
+      const role=roles.find(role=>live.get(role)?.model===model&&live.get(role)?.key===key);
+      if(!role)return;
+      if(selected===role && sheet.open)sheet.close();
+      live.get(role).preview.dispose();
+      live.delete(role);
       refresh();
     },
-    async attach(model,key=wardenId,digest,signal){
+    async attach(model,key=wardenId,digest,signal,role=originalRole(key)){
       const fitting=fittings.get(key);
-      if(!fitting)return;
+      if(!fitting||signal?.aborted||live.get(role)?.model===model)return;
       try {
-        const parts=await pieces(fitting,digest);
+        // Load per model so releasing one mirror cannot dispose the other's meshes.
+        const parts=await pieces(fitting,key===wardenId?undefined:digest);
         if(signal?.aborted)return;
-        if(!saved.has(key))saved.set(key,readGear(key));
+        const slot=wardrobeKey(key,role);
+        if(!saved.has(slot))saved.set(slot,readGear(key,role));
         const portrait=preview(model,parts,fitting);
         const apply=fit(model,parts,fitting);
-        apply(saved.get(key));
-        live.set(key,{model,apply,preview:portrait});
+        apply(saved.get(slot));
+        live.set(role,{key,model,apply,preview:portrait});
         refresh();
         onChange();
       } catch(error) {
+        if(signal?.aborted)return;
         console.warn('Gear unavailable for '+key,error);
         if(!live.size)opener.textContent='Gear unavailable';
       }
