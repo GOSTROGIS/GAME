@@ -1,0 +1,14 @@
+{
+  "actor": "vaila_dray",
+  "group": "people",
+  "modelSha256": "a887bbc89edd3d86a6f8fd2ea6befa369748513fc0d89ab946879ebba9cdd4e9",
+  "portraitSha256": "917434607c3544431258636770bfaf72adef92f5bf8da0ade56e09ced25a1a21",
+  "views": {
+    "front": "81241a4d4e7f7745edbd440118705e768e03358d1a8b6dae9abd27cc6ba7915a",
+    "side": "681836e44060448f0cc51fbb0417bccd152e41d2fa7100542e60b7f358d1f6de",
+    "rear": "d2f25278036ecd35e624e9298a142654e892489bb378148f0ff6489dc043dd72",
+    "combat": "37d1b45bd0e1241d94c3cfb3a4ef069ec8fd91b3a6ffdc660e90110658cb2824"
+  },
+  "reviewSha256": "0b51d5bae1374bf13f449b05f8f3cde37f1c79531d6f1106796c921329332c86",
+  "webglSha256": "cfff7c408bfd80271ee7d3310ac36ae2bf5102ee08fccbd802a2cbab9ae6511e"
+}

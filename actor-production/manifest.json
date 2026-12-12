@@ -40525,6 +40525,42 @@
     "work/actor-drafts/cast/ludo_quay/individual-design-views/combat.webp": {
       "bytes": 65886,
       "sha256": "367ebb1334bcbd34bc0e03d8d83a6449405f5335e75ba58fc7107aa801ecfe19"
+    },
+    "work/actor-drafts/cast/vaila_dray/vaila-dray.glb": {
+      "bytes": 20858292,
+      "sha256": "a887bbc89edd3d86a6f8fd2ea6befa369748513fc0d89ab946879ebba9cdd4e9"
+    },
+    "work/actor-drafts/cast/vaila_dray/individual-design-views/concept.webp": {
+      "bytes": 131532,
+      "sha256": "917434607c3544431258636770bfaf72adef92f5bf8da0ade56e09ced25a1a21"
+    },
+    "work/actor-drafts/cast/vaila_dray/visual-release.json": {
+      "bytes": 294,
+      "sha256": "b44d160007a1c92da575eea4eb81be6a351e2758def23fc35dc032afc27bb228"
+    },
+    "work/actor-drafts/cast/vaila_dray/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "8a8b4f6d01b2c019898228f72a6eec058bdb766c55b601bbc17c25cb56703d14"
+    },
+    "work/actor-drafts/cast/vaila_dray/submission.json": {
+      "bytes": 733,
+      "sha256": "df4963bc1e14e79d2e714f62fd7dd2efa006afc193dcb718eeea508f04b949d8"
+    },
+    "work/actor-drafts/cast/vaila_dray/individual-design-views/front.webp": {
+      "bytes": 78768,
+      "sha256": "81241a4d4e7f7745edbd440118705e768e03358d1a8b6dae9abd27cc6ba7915a"
+    },
+    "work/actor-drafts/cast/vaila_dray/individual-design-views/side.webp": {
+      "bytes": 75676,
+      "sha256": "681836e44060448f0cc51fbb0417bccd152e41d2fa7100542e60b7f358d1f6de"
+    },
+    "work/actor-drafts/cast/vaila_dray/individual-design-views/rear.webp": {
+      "bytes": 75400,
+      "sha256": "d2f25278036ecd35e624e9298a142654e892489bb378148f0ff6489dc043dd72"
+    },
+    "work/actor-drafts/cast/vaila_dray/individual-design-views/combat.webp": {
+      "bytes": 81852,
+      "sha256": "37d1b45bd0e1241d94c3cfb3a4ef069ec8fd91b3a6ffdc660e90110658cb2824"
     }
   }
 }
