@@ -206,3 +206,35 @@ After building the gallery, run `python3 tools/gallery/march-sculpt/catalog-shee
 On the December 12 pass the first repairs outside the original handoff priorities include Mira Croft, Fenn Kiver and Bread Mite Swarm. Next compare Sootpot Brute and Tinder Prowler. Check the custom Afterward stages before starting from any mutant blockout.
 
 Outside March, inspect Orderless Pikeman, Deacon Halix, Canoness Vael, Cathedral Stag and Mother Nacre in profile. Their sampled skinned mesh depths in the Blender rest pose were 9.5%, 11.9%, 12.6%, 14.8% and 15.5% of height respectively. A narrow bounding box can reflect orientation, props or the painted design. Compare the anatomy under motion before changing these assets.
+
+## Earlier catalog actors
+
+The first six restored originals are kept alongside their animated successors in the production archive. Use the static authored GLB as input. The original study and the action set share a directory, with the action set in the courtyard subdirectory. Blender 4.3.2 and the helper files in this directory are required.
+
+| Study | Script | Second joint | Motion review |
+| --- | --- | --- | --- |
+| [Cathedral Stag](../../../docs/animation/cathedral-stag.gif) | cathedral.py | neck | The opposite hoof pairs rise at 8 and 24 in Move. The cracked pane and empty station are intentional. |
+| [Aisle Floater](../../../docs/animation/aisle-floater.gif) | aisle.py | halo | The two waterlines advance with the torso. Inspect the hem on the lunge and during Yield. |
+| [Orderless Pikeman](../../../docs/animation/orderless-pikeman.gif) | orderless.py | banner.cloth | The linen bridge follows both ankles and the wrist loop bends toward the knee. |
+| [Deacon Halix](../../../docs/animation/deacon-halix-bell-of-noon.gif) | halix.py | wing.L | Both feet stay airborne while the ribs open and the rings spread. |
+| [Mother Nacre](../../../docs/animation/mother-nacre-open-rib.gif) | nacre.py | rib.L | The three pairs of arms surround a deep hollow. Inspect the pearl seam and the lower hands from behind. |
+| [Canoness Vael](../../../docs/animation/canoness-vael-kindly-knife.gif) | vael.py | Veil | Check the separation of the leaves through Attack and Yield. All six lights should return to the hand by 59. |
+
+For example, use a sparse checkout of actor-production with the relevant draft and manifest in ../GAME-production. Restore the LFS files before opening them.
+
+```sh
+dir=../GAME-production/actor-production/work/actor-drafts/bestiary/aisle_floater
+out=$(mktemp -d)/aisle_floater
+mkdir -p "$out"
+scripts=tools/gallery/march-sculpt
+blender -b --python-exit-code 1 -P "$scripts/aisle.py" -- "$dir/aisle-floater-authored.glb" "$out/model.glb"
+blender -b --python-exit-code 1 -P "$scripts/check-actions.py" -- "$out/model.glb"
+blender -b --python-exit-code 1 -P "$scripts/review-views.py" -- "$out"
+export ACTOR_REVIEW_BROWSER=$(command -v chromium)
+
+node ../GAME-afterward-studio/pose-check.mjs . "$out/model.glb" Head "$out/webgl.json"
+node ../GAME-afterward-studio/pose-check.mjs . "$out/model.glb" halo "$out/clips.json"
+node "$scripts/check-playback.mjs" --receipt "$out/clips.json" "$out/model.glb"
+```
+
+Inspect all four views, the full motion and the original painting. Create review.json in the output directory with the catalog key, original portrait path, silhouette observations and rear observations. Use the published courtyard/review.json as a format example. Run archive-action.py stage with the production checkout and output directory. Commit and push the updated manifest and courtyard folder to actor-production. Run archive-action.py integrate with the same paths, then refresh the clip index and verify the gallery. The older review ledger is site/model-catalog/action-reviews.json. March actors still use their respective studios.

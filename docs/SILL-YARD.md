@@ -23,3 +23,16 @@ node tools/gallery/check-march-fights.mjs http://127.0.0.1:4174/GAME/ --all
 ```
 
 Set `CHROME_PATH` to use a system browser. On software renderers, `YARD_TEST_SCALE=0.5` lowers only the test browser’s pixel density. To test before deployment, set `ACTOR_PRODUCTION` to the local production checkout’s actor-production directory. Leave it unset to verify downloads from GitHub. The same SHA-256 and clip checks run in both cases.
+
+## The older catalog
+
+The field guide and cast link to six more encounters. The three bosses spend ten ordinary growth ranks per tier. Their four training presets start at levels 11, 21, 31 and 41. Switching training leaves your Warden’s marks alone. The two bestiary creatures use the region and tier selectors. The Orderless Pikeman uses ordinary humanoid growth.
+
+| Fighter | Tell | Contact frame at 24 fps |
+| --- | --- | --- |
+| [Deacon Halix](https://gostrogis.github.io/GAME/fight/?opponent=deacon_halix_bell_of_noon) | The tines open before the pulse. | 36 |
+| [Canoness Vael](https://gostrogis.github.io/GAME/fight/?opponent=canoness_vael_kindly_knife) | The wing panels open and the palm lights up. | 41 |
+| [Mother Nacre](https://gostrogis.github.io/GAME/fight/?opponent=mother_nacre_open_rib) | Watch the lowest pair of hands. | 38 |
+| [Aisle Floater](https://gostrogis.github.io/GAME/fight/?opponent=aisle_floater) | Leave the aisle between the parallel ripples. | 36 |
+| [Cathedral Stag](https://gostrogis.github.io/GAME/fight/?opponent=cathedral_stag) | The head drops and the panes swing. | 28 |
+| [Orderless Pikeman](https://gostrogis.github.io/GAME/fight/?opponent=orderless_pikeman) | The banner tilts as the figure draws back. | 29 |

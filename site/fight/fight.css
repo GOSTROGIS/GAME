@@ -31,3 +31,6 @@ footer{flex-wrap:wrap}
   #reset{padding:.6em}
   .controls p{max-width:65%}
 }
+
+#variants.training{grid-template-columns:5rem minmax(0,1fr)}
+#tier-help{grid-column:1/-1;color:#d6c8a8;font:.75rem/1.35 system-ui,sans-serif}

@@ -106,7 +106,9 @@ export function createGrowth({onChange}){
     const body=enemy?.anatomy;
     get('#trait').textContent=body
       ? [label(body.form),'Tier '+enemy.tier,...['mass','plating','agility','impact'].map(k=>label(k)+' '+(body[k]>0?'+':'')+body[k])].join(' · ')
-      : '';
+      : enemy?.group==='bosses'
+        ? 'Tier '+enemy.tier+' · Level '+enemy.level+' · '+attributes.map(key=>label(key)+' '+enemy.attributes[key]).join(' · ')
+        : '';
   }
   function save(next){
     state=next;

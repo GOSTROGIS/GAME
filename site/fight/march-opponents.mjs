@@ -1,3 +1,5 @@
+import { legacyProfiles } from './legacy-opponents.mjs';
+import actionReviews from '../model-catalog/action-reviews.json' with {type:'json'};
 import clips from './march-clips.json' with {type:'json'};
 import catalog from '../model-catalog/catalog.json' with {type:'json'};
 import reviews from '../march-roster/model-reviews.json' with {type:'json'};
@@ -50,13 +52,19 @@ const moves = {
   tallow_flutter: [37, 1.47, 0, 1.06, 'Wax falls. Leave the pool.', 'ring']
 };
 
+function catalogKey(id,group){
+  return (group==='enemies'||group==='bestiary'?'bestiary/':'cast/')+id;
+}
+
 export function yardEntry(row, group, model, review, ledger, revision) {
-  const key = (group === 'enemies' ? 'bestiary/' : 'cast/') + row.id;
+  const key = catalogKey(row.id,group);
   if (!model?.webgl || review?.sha256 !== model.sha256 || ledger?.key !== key) return null;
+  const legacy=legacyProfiles[row.id];
+  if((group==='bosses'||group==='bestiary')&&legacy?.group!==group)return null;
   const frames = ledger.frames;
   if (!['Idle','Move','Attack','Hit','Victory','Yield'].every(n => Number.isInteger(frames?.[n]) && frames[n]>0))
     return null;
-  const [contact,reach,yaw,height,cue,shape] = moves[row.id] ??
+  const [contact,reach,yaw,height,cue,shape] = legacy?.move ?? moves[row.id] ??
     [Math.round(frames.Attack*.55),1.8,0,2.16,'Step clear of the amber sweep.'];
   if (contact<1 || contact>=frames.Attack) throw Error('Review impact frame for '+key);
   const pool = shape === 'ring';
@@ -64,7 +72,7 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   const brief = cue+' '+(halfWidth ? 'The gold lane locks when the attack begins.' :
     pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
-    key, group, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
+    key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
     engage:reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
     frames, sha256:model.sha256,
     url:'https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+revision+'/actor-production/'+model.model
@@ -74,9 +82,16 @@ export function yardEntry(row, group, model, review, ledger, revision) {
 export const marchOpponents = {};
 for (const group of ['people','enemies','mutants']) {
   for (const row of roster[group]) {
-    const key = (group === 'enemies' ? 'bestiary/' : 'cast/') + row.id;
+    const key = catalogKey(row.id,group);
     const model = catalog.actors[key];
     const entry = yardEntry(row,group,model,reviews[key],clips[model?.sha256],catalog.revision);
     if (entry) marchOpponents[row.id] = entry;
   }
+}
+
+for(const [id,profile] of Object.entries(legacyProfiles)){
+  const key=catalogKey(id,profile.group);
+  const model=catalog.actors[key];
+  const entry=yardEntry({id,...profile},profile.group,model,actionReviews[key],clips[model?.sha256],catalog.revision);
+  if(entry)marchOpponents[id]=entry;
 }

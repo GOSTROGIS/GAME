@@ -1,3 +1,4 @@
+import {legacyProfiles} from '../../site/fight/legacy-opponents.mjs';
 import assert from 'node:assert/strict';
 import {encounter,step} from '../../site/fight/encounter.mjs';
 const neutral={x:0,z:0,attack:false,dodge:false};
@@ -42,6 +43,18 @@ const entry=(hash,frames)=>yardEntry({id:'alma_tern'},'people',{webgl:true,sha25
 assert.equal(entry('old review',sample.frames),null);
 assert.equal(entry(sample.sha256,{...sample.frames,Victory:0}),null);
 assert.throws(()=>encounter('unreviewed'));
+for(const [id,profile] of Object.entries(legacyProfiles)){
+  const key=(profile.group==='bosses'?'cast/':'bestiary/')+id;
+  const model={sha256:'revision',webgl:true,model:'fixture.glb'};
+  const frames={...sample.frames,Attack:profile.move[0]+12};
+  const trial=(review,ledger)=>yardEntry({id,...profile},profile.group,model,review,ledger,'test');
+  assert.equal(trial(undefined,{key,frames}),null);
+  assert.equal(trial({sha256:'old'},{key,frames}),null);
+  assert.equal(trial(model,{key:sample.key,frames}),null);
+  assert.equal(trial(model,{key,frames:{...frames,Victory:0}}),null);
+  assert.equal(trial(model,{key,frames}).impact,profile.move[0]/24);
+  if(marchOpponents[id])assert.equal(marchOpponents[id].key,key);
+}
 for(const id of roster){
   const move=marchOpponents[id];
   function opening(){
@@ -58,6 +71,19 @@ for(const id of roster){
   advance(escape,pre-4);
   advance(escape,1,{...neutral,dodge:true,z:-1});
   advance(escape,8);assert.equal(escape.player.hp,100,id+' unavoidable');
+  if(legacyProfiles[id]){
+    const flank=opening();
+    flank.player.x=move.halfWidth?move.halfWidth+.05:0;
+    if(!move.halfWidth)flank.player.z=move.engage+move.reach*.8;
+    advance(flank,pre+2);
+    assert.equal(flank.player.hp,move.pool?100-flank.enemy.stats.damage:100,id+' flank');
+    const trained=encounter(id,{tier:4});
+    assert.deepEqual(trained.player.stats,opening().player.stats);
+    if(move.group==='bosses'){
+      assert.equal(trained.enemy.stats.level,41);
+      assert(trained.enemy.hp>hit.enemy.hp);
+    }
+  }
   const loss=opening();advance(loss,2400);
   assert.deepEqual([loss.phase,loss.enemy.clip,loss.player.clip],['lost','Victory','Yield'],id);
   const win=Object.assign(encounter(id),{phase:'playing'});
@@ -75,4 +101,4 @@ const tired=begin();tired.player.stamina=0;
 advance(tired,1,{...neutral,attack:true,dodge:true});assert.equal(tired.player.clip,'Idle');
 advance(tired,61);advance(tired,1,{...neutral,dodge:true});assert.equal(tired.player.clip,'Dodge');
 assert(tired.player.stamina<2);
-console.log(roster.length+' March opponents passed impact, evasion and both outcomes. Growth, gear, stamina and tier modifiers passed.');
+console.log(roster.length+' catalog opponents passed impact, evasion and both outcomes. Growth, gear, stamina and tier modifiers passed.');

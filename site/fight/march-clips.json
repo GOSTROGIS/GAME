@@ -1,4 +1,15 @@
 {
+  "0e2ff059274b90ed7e4025148b8d89dfa81ff1f70a6116fc285ef6714666a95d": {
+    "key": "bestiary/aisle_floater",
+    "frames": {
+      "Idle": 100,
+      "Move": 36,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 56
+    }
+  },
   "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372": {
     "key": "bestiary/bread_mite_swarm",
     "frames": {
@@ -19,6 +30,17 @@
       "Hit": 15,
       "Victory": 36,
       "Yield": 30
+    }
+  },
+  "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e": {
+    "key": "bestiary/cathedral_stag",
+    "frames": {
+      "Idle": 108,
+      "Move": 32,
+      "Attack": 56,
+      "Hit": 19,
+      "Victory": 70,
+      "Yield": 56
     }
   },
   "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f": {
@@ -52,6 +74,17 @@
       "Hit": 16,
       "Victory": 48,
       "Yield": 40
+    }
+  },
+  "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9": {
+    "key": "bestiary/orderless_pikeman",
+    "frames": {
+      "Idle": 92,
+      "Move": 38,
+      "Attack": 54,
+      "Hit": 18,
+      "Victory": 66,
+      "Yield": 48
     }
   },
   "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d": {
@@ -153,6 +186,17 @@
       "Yield": 52
     }
   },
+  "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4": {
+    "key": "cast/canoness_vael_kindly_knife",
+    "frames": {
+      "Idle": 116,
+      "Move": 40,
+      "Attack": 72,
+      "Hit": 20,
+      "Victory": 82,
+      "Yield": 58
+    }
+  },
   "cc9571a232cad24deb8cb01608e1222c56bb09f25cbe080516090f9464cf93e3": {
     "key": "cast/carris_vane",
     "frames": {
@@ -206,6 +250,17 @@
       "Hit": 17,
       "Victory": 60,
       "Yield": 50
+    }
+  },
+  "0ef2409772edd115bc269d77d4db8c49045d38a9d43aef1a9e78b5824d3cb611": {
+    "key": "cast/deacon_halix_bell_of_noon",
+    "frames": {
+      "Idle": 96,
+      "Move": 34,
+      "Attack": 64,
+      "Hit": 20,
+      "Victory": 72,
+      "Yield": 56
     }
   },
   "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8": {
@@ -371,6 +426,17 @@
       "Hit": 16,
       "Victory": 52,
       "Yield": 42
+    }
+  },
+  "08aaa84d9ec285457df2ea587bcd5609174fa764817d2940eccd90f063572d72": {
+    "key": "cast/mother_nacre_open_rib",
+    "frames": {
+      "Idle": 94,
+      "Move": 36,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 52
     }
   },
   "8b7de9e52cc0371b718728566769a434cca71bd0209a5694a871abccb45c055a": {

@@ -1,3 +1,4 @@
+import {legacyProfiles,ranksPerTier} from '../../site/fight/legacy-opponents.mjs';
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import roster from '../../packages/content/src/march-roster.json' with {type:'json'};
@@ -119,4 +120,22 @@ test('rank costs are reversible, bounded and cannot overspend the victory balanc
     assert.equal(allocate(full,key,1),full);
   }
   assert.deepEqual(progression(full),full);
+});
+
+test('boss training purchases ordinary growth and preserves the humanoid cap',()=>{
+  for(const [id,profile] of Object.entries(legacyProfiles)){
+    if(!profile.training)continue;
+    const ranks=Object.values(profile.training).reduce((total,value)=>total+value,0);
+    assert.equal(ranks,ranksPerTier);
+    for(let tier=1;tier<=4;tier++){
+      const growth=Object.fromEntries(attributes.map(key=>[key,(profile.training[key]??0)*tier]));
+      const actual=battleStats(id,{tier});
+      assert.equal(actual.level,1+ranks*tier);
+      assert.deepEqual(actual,{...battleStats('alma_tern',{growth}),tier});
+      const cap=Object.fromEntries(attributes.map(key=>[key,maxRank-actual.attributes[key]]));
+      const full=battleStats(id,{tier,growth:cap});
+      assert(attributes.every(key=>full.attributes[key]===maxRank));
+      assert.throws(()=>battleStats(id,{tier,growth:{...cap,focus:cap.focus+1}}),RangeError);
+    }
+  }
 });

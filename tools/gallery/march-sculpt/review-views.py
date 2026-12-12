@@ -46,6 +46,12 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "cathedral_stag": 1.86,
+        "deacon_halix_bell_of_noon": 2.57,
+        "canoness_vael_kindly_knife": 2.58,
+        "mother_nacre_open_rib": 2.58,
+        "orderless_pikeman": 2.23,
+        "aisle_floater": 1.63,
         "hesta_moor": 1.91,
         "davo_keel": 1.9,
         "fara_winn": 1.92,
@@ -141,6 +147,35 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.123 if name != "combat" else 0.377))
             * 3
         )
+    if path.name == "canoness_vael_kindly_knife":
+        c.data.ortho_scale = 2.94
+    if path.name == "mother_nacre_open_rib":
+        c.data.ortho_scale = 3.26
+        p = Vector((0, 0, 1.40))
+        if name == "combat":
+            a = 0.72
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.175 if name == "combat" else 0.042))
+            * 3
+        )
+    if path.name == "cathedral_stag":
+        c.data.ortho_scale = 2.78
+        p = Vector((0, 0, 0.9))
+        a = {"front": 1.15, "side": 1.57, "rear": math.pi + 0.51, "combat": -0.72}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.24 if name == "combat" else 0.081))
+            * 3
+        )
+    if path.name == "aisle_floater":
+        p = Vector((0.35, 0, 0.85))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.23 if name == "combat" else 0.102))
+            * 3
+        )
+        c.data.ortho_scale = 2.71
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

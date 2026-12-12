@@ -10,7 +10,7 @@ export async function loadModelCatalog(root) {
   if(!/^[a-f\d]{40}$/.test(data.revision))throw Error('Invalid model catalog revision');
   for(const [key,rec] of Object.entries(data.actors)){
     if(!/^(origins|cast|bestiary)\/[a-z0-9_]+$/.test(key)||
-       !/^work\/(actor-drafts\/(origins|cast|bestiary)\/[a-z0-9_]+\/[a-z0-9._-]+|bell-warden-rig-draft)\.glb$/.test(rec.model)||
+       rec.model!==`work/actor-drafts/${key}/courtyard/model.glb` && !/^work\/(actor-drafts\/(origins|cast|bestiary)\/[a-z0-9_]+\/[a-z0-9._-]+|bell-warden-rig-draft)\.glb$/.test(rec.model)||
        !/^[a-f\d]{64}$/.test(rec.sha256)||!Number.isSafeInteger(rec.bytes)||rec.bytes<20)throw Error('Invalid model record '+key);
   }
   return data;

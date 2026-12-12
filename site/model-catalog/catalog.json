@@ -1,5 +1,5 @@
 {
-  "revision": "f68217e3600b7a8e69902733216e2964629b2ef7",
+  "revision": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -563,25 +563,25 @@
       }
     },
     "cast/canoness_vael_kindly_knife": {
-      "model": "work/actor-drafts/cast/canoness_vael_kindly_knife/canoness-vael-kindly-knife-authored.glb",
-      "sha256": "903f9d798708e9f90ad94e06fdfc9c3ed14ebbaf3c3a1ca39e3b54460fc7f891",
-      "bytes": 5917348,
+      "model": "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/model.glb",
+      "sha256": "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4",
+      "bytes": 15133940,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955848,
-        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
+        "commit": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
+        "timestamp": 1797088098
       }
     },
     "cast/deacon_halix_bell_of_noon": {
-      "model": "work/actor-drafts/cast/deacon_halix_bell_of_noon/deacon-halix-bell-of-noon-authored.glb",
-      "sha256": "e110d3ffe68b11af0533858151792e4e56468673284b8f19bb16cfa5d804cda3",
-      "bytes": 4610308,
+      "model": "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/model.glb",
+      "sha256": "0ef2409772edd115bc269d77d4db8c49045d38a9d43aef1a9e78b5824d3cb611",
+      "bytes": 8330660,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955848,
-        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
+        "commit": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
+        "timestamp": 1797088098
       }
     },
     "cast/saint_vespera_second_shadow": {
@@ -596,14 +596,14 @@
       }
     },
     "cast/mother_nacre_open_rib": {
-      "model": "work/actor-drafts/cast/mother_nacre_open_rib/mother-nacre-open-rib-authored.glb",
-      "sha256": "db350129986382abc5059dc7a66f66965c0714fa6041dba7124ea4446f078197",
-      "bytes": 5267972,
+      "model": "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/model.glb",
+      "sha256": "08aaa84d9ec285457df2ea587bcd5609174fa764817d2940eccd90f063572d72",
+      "bytes": 9368596,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
+        "timestamp": 1797088098
       }
     },
     "cast/prince_thirteen_throats": {
@@ -1498,14 +1498,14 @@
       }
     },
     "bestiary/orderless_pikeman": {
-      "model": "work/actor-drafts/bestiary/orderless_pikeman/orderless-pikeman-authored.glb",
-      "sha256": "07eb7d7ee05430cba0fbcac43a10e409461f547f37d6a6605916c0ce2ced01f5",
-      "bytes": 1642052,
+      "model": "work/actor-drafts/bestiary/orderless_pikeman/courtyard/model.glb",
+      "sha256": "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9",
+      "bytes": 2597744,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
+        "timestamp": 1797088098
       }
     },
     "bestiary/wax_seal_archer": {
@@ -2356,14 +2356,14 @@
       }
     },
     "bestiary/aisle_floater": {
-      "model": "work/actor-drafts/bestiary/aisle_floater/aisle-floater-authored.glb",
-      "sha256": "7367a3c466700a97bad4695fed91b7fdd4e331aa4d925f768b7f4efa72a2567c",
-      "bytes": 7013328,
+      "model": "work/actor-drafts/bestiary/aisle_floater/courtyard/model.glb",
+      "sha256": "0e2ff059274b90ed7e4025148b8d89dfa81ff1f70a6116fc285ef6714666a95d",
+      "bytes": 8975548,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796959161,
-        "commit": "2398ed229ac0c43937afa36dab4d43a81d056383"
+        "commit": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
+        "timestamp": 1797088098
       }
     },
     "bestiary/hymn_eel": {
@@ -2521,14 +2521,14 @@
       }
     },
     "bestiary/cathedral_stag": {
-      "model": "work/actor-drafts/bestiary/cathedral_stag/cathedral-stag-authored.glb",
-      "sha256": "539c855f2e7836c5715d072ff536994587593de4d7f66ff5e084084dae8e0ca8",
-      "bytes": 7826584,
+      "model": "work/actor-drafts/bestiary/cathedral_stag/courtyard/model.glb",
+      "sha256": "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e",
+      "bytes": 12767572,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796961414,
-        "commit": "463d72b7ecd5bab0eb68113b1c816dc1b13cd060"
+        "commit": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
+        "timestamp": 1797088098
       }
     },
     "bestiary/dust_novice": {

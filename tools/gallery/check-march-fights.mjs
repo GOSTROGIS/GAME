@@ -43,7 +43,12 @@ try {
       await ready.waitFor();
       await page.waitForFunction(key=>document.querySelector('#stage').dataset.opponent===key,id);
       assert.equal(await page.locator('#foe-name').textContent(),marchOpponents[id].name);
-      assert.equal(await page.locator('#variants').isVisible(),!!battleStats(id).anatomy);
+      const boss=marchOpponents[id].group==='bosses';
+      assert.equal(await page.locator('#variants').isVisible(),boss||!!battleStats(id).anatomy);
+      assert.equal(await page.locator('#region').isVisible(),!!battleStats(id).anatomy);
+      assert.equal(await page.locator('#tier-help').isVisible(),boss);
+      const folder=marchOpponents[id].key.startsWith('cast/')?'characters/cast':'bestiary/forms';
+      assert.equal(await page.locator('#profile').getAttribute('href'),'../'+folder+'/'+id+'/');
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
     };
     await page.goto(new URL(path,base).href);
@@ -66,6 +71,20 @@ try {
       await loaded(id);
       await capture(id+(mobile?'-mobile':'-selected'));
       console.log('Ready',id);
+    }
+    const boss=Object.keys(marchOpponents).find(id=>marchOpponents[id].group==='bosses');
+    if(boss){
+      await page.selectOption('#opponent',boss);
+      await loaded(boss);
+      const hp=await page.locator('#warden').evaluate(el=>el.max);
+      await page.selectOption('#tier','4');
+      await loaded(boss);
+      assert.equal(await page.locator('#crab').evaluate(el=>el.max),battleStats(boss,{tier:4}).hp);
+      assert.equal(await page.locator('#warden').evaluate(el=>el.max),hp);
+      assert.equal(await page.locator('#tier option:checked').textContent(),'Tier 4 · Level 41');
+      assert.equal(new URL(page.url()).searchParams.get('tier'),'4');
+      assert(!new URL(page.url()).searchParams.has('region'));
+      await capture(boss+(mobile?'-training-mobile':'-training'));
     }
     await page.selectOption('#opponent','knucklelatch');
     await ready.waitFor();

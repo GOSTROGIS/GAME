@@ -1,3 +1,4 @@
+import { legacyProfiles } from './legacy-opponents.mjs';
 // Shared by the yard simulation and the two character sheets. No save or UI state.
 import march from '../../packages/content/src/march-roster.json' with {type:'json'};
 import order from '../../packages/content/src/saint-procession.json' with {type:'json'};
@@ -113,12 +114,14 @@ export function battleStats(actor,{growth={},gear={},tier=1}={}){
   const id=actorId(actor);
   const anatomy=beastAnatomy(actor);
   if(!Number.isInteger(tier)||tier<1||tier>4) throw RangeError('Tier must be 1–4');
-  if(!anatomy) tier=1;
+  const training=legacyProfiles[id]?.training;
+  if(!anatomy&&!training)tier=1;
   const ranks={}, points={};
   let level=1;
   for(const key of attributes){
-    // Vesper arrives trained. Those ranks count toward the same cap as the Warden's.
-    const start=id==='vesper_cant'?({vigor:9,strength:9,resolve:1}[key]??0):0;
+    // All trained humanoids still stop at the Warden's cap.
+    const start=training ? (training[key]??0)*tier :
+      id==='vesper_cant' ? ({vigor:9,strength:9,resolve:1}[key]??0) : 0;
     const spent=growth[key]??0;
     if(!Number.isInteger(spent)||spent<0||spent+start>maxRank-baseRank) throw RangeError('Invalid investment in '+key);
     ranks[key]=baseRank+start+spent;
@@ -127,7 +130,8 @@ export function battleStats(actor,{growth={},gear={},tier=1}={}){
   }
   const {vigor,endurance,strength,dexterity,resolve,focus}=points;
   const {mass=0,plating=0,agility=0,impact=0}=anatomy??{};
-  const rank=tier-1;
+  // The four boss builds already gain stats from their allocated ranks.
+  const rank=anatomy?tier-1:0;
   const bonus=key=>{
     const value=gear[key]??0;
     if(!Number.isFinite(value)) throw TypeError('Invalid gear bonus '+key);

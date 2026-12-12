@@ -51,7 +51,7 @@ function impact(world,a,b){
 function tick(a,dt){
   if(a.clip!=='Attack'&&a.clip!=='Dodge')a.stamina=Math.min(a.stats.stamina,a.stamina+dt*25);
   a.age+=dt;for(const k of ['cooldown','evadeCooldown','evade'])a[k]=Math.max(0,a[k]-dt);
-  if(a.clip==='Attack'&&a.age>=a.stats.attack){change(a,'Idle');a.cooldown=a.kind==='enemy'?.7:.1;}
+  if(a.clip==='Attack'&&a.age>=a.stats.attack){change(a,'Idle');a.cooldown=a.kind==='enemy'?(a.stats.recovery??.7):.1;}
   if(a.clip==='Hit'&&a.age>=a.stats.hit&&a.hp>0)change(a,'Idle');
 }
 export function step(world,input,dt){

@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import catalog from '../../site/model-catalog/catalog.json' with {type:'json'};
+import actionReviews from '../../site/model-catalog/action-reviews.json' with {type:'json'};
 import reviews from '../../site/march-roster/model-reviews.json' with {type:'json'};
 import { marchModelCaption, verifyMarchReviewImages } from './march-model-review.mjs';
 
@@ -10,7 +11,7 @@ const source = process.argv[2];
 if (!source) throw Error('Pass the actor-production directory of the production checkout.');
 await verifyMarchReviewImages(resolve(import.meta.dirname, '../..'));
 const index = {};
-for (const key of Object.keys(reviews).sort()) {
+for (const key of Object.keys({...reviews,...actionReviews}).sort()) {
   const actor = catalog.actors[key];
   marchModelCaption(key, actor);
   const bytes = await readFile(resolve(source, actor.model));
@@ -37,4 +38,4 @@ for (const key of Object.keys(reviews).sort()) {
   index[hash] = {key,frames};
 }
 await writeFile(new URL('../../site/fight/march-clips.json',import.meta.url),JSON.stringify(index,null,2)+'\n');
-console.log(Object.keys(index).length+' reviewed March fighters with six clips');
+console.log(Object.keys(index).length+' reviewed courtyard fighters with six clips');

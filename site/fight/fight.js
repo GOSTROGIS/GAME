@@ -3,6 +3,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { encounter,step,opponents } from './encounter.mjs';
 
+import { ranksPerTier } from './legacy-opponents.mjs';
 import { createWardrobe } from './gear-ui.mjs';
 import { createGrowth } from './growth.mjs';
 import { beastRegions, beastTiers, applyBeastVariant } from './beast-variants.mjs';
@@ -12,7 +13,7 @@ const stage=find('stage'), banner=find('banner'), start=find('start'), pause=fin
 const keys=new Set(),held=new Map(),queued={attack:false,dodge:false};
 const chooser=find('opponent'),region=find('region'),tier=find('tier');
 const params=new URLSearchParams(location.search);
-for(const [id,label] of [['people','Factionless'],['enemies','March beasts'],['mutants','The Afterward']]){
+for(const [id,label] of [['people','Factionless'],['enemies','March beasts'],['mutants','The Afterward'],['bosses','Bosses'],['bestiary','Field guide']]){
   const group=document.createElement('optgroup');
   group.label=label;
   for(const [key,entry] of Object.entries(opponents)){
@@ -32,12 +33,21 @@ let world=fresh(),ready=false,shown='',selectFighter;
 function describe(){
   const {player:p,enemy:e}=world;
   find('foe-name').textContent=e.stats.name;
-  find('variants').hidden=!e.stats.anatomy;
+  const boss=e.stats.group==='bosses';
+  const controls=find('variants');
+  controls.hidden=!e.stats.anatomy&&!boss;
+  controls.classList.toggle('training',boss);
+  region.hidden=find('region-label').hidden=boss;
+  find('tier-label').textContent=boss?'Training':'Tier';
+  find('tier-help').hidden=!boss;
+  for(const {id,label} of beastTiers){
+    tier.options[id-1].textContent=boss?'Tier '+id+' · Level '+(1+ranksPerTier*id):label;
+  }
   const profile=find('profile');
   profile.hidden=!e.stats.key;
   if(e.stats.key){
     profile.textContent=e.stats.name+' profile';
-    profile.href=(e.stats.group==='enemies'?'../bestiary/forms/':'../characters/cast/')+world.opponent+'/';
+    profile.href=(e.stats.key.startsWith('bestiary/')?'../bestiary/forms/':'../characters/cast/')+world.opponent+'/';
   }else profile.removeAttribute('href');
   find('warden').max=p.stats.hp;
   find('crab').max=e.stats.hp;
@@ -59,10 +69,12 @@ function refit(){
   if(ready)dialog('Hold the yard',world.enemy.stats.brief,'Enter the yard');
 }
 function configure(){
+  // Training ranks and beast markings have independent meanings.
+  if((world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses'))tier.selectedIndex=0;
   refit();
   const url=new URL(location.href);
   for(const select of [chooser,region,tier]){
-    if(select!==chooser&&(find('variants').hidden||select.selectedIndex===0))url.searchParams.delete(select.id);
+    if(select!==chooser&&(find('variants').hidden||select.hidden||select.selectedIndex===0))url.searchParams.delete(select.id);
     else url.searchParams.set(select.id,select.value);
   }
   history.replaceState(null,'',url);
@@ -266,6 +278,8 @@ async function boot(){
     let lift=half*(aspect<1?.42:.22);
     if(e.stats.key){
       lift=T.MathUtils.clamp(half-.88-.76*e.stats.height,-half*.2,half*.24);
+      // Leave room under the HUD for tall, crested bosses in portrait view.
+      if(e.stats.group==='bosses'&&e.stats.height>3&&aspect<1)lift=Math.min(lift,half*.13);
       if(fighter&&weight){
         const spread=weight*T.MathUtils.clamp(half*aspect*.52-2.4,0,1.1);
         hero.root.position.x-=spread;

@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "cathedral_stag": (108, 32, 56, 19, 70, 56),
+    "deacon_halix_bell_of_noon": (96, 34, 64, 20, 72, 56),
+    "canoness_vael_kindly_knife": (116, 40, 72, 20, 82, 58),
+    "mother_nacre_open_rib": (94, 36, 64, 18, 68, 52),
+    "orderless_pikeman": (92, 38, 54, 18, 66, 48),
+    "aisle_floater": (100, 36, 64, 18, 72, 56),
     "hesta_moor": (104, 42, 50, 22, 73, 54),
     "davo_keel": (94, 36, 58, 17, 60, 50),
     "fara_winn": (92, 34, 60, 18, 68, 50),
@@ -67,6 +73,9 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "cathedral_stag",
+    "canoness_vael_kindly_knife",
+    "orderless_pikeman",
     "hesta_moor",
     "davo_keel",
     "fara_winn",
@@ -103,6 +112,9 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "deacon_halix_bell_of_noon",
+    "mother_nacre_open_rib",
+    "aisle_floater",
     "hearth_draft",
     "chimney_kite",
     "rooftile_lurker",
@@ -494,3 +506,31 @@ for name, count in timings.items():
             assert np.linalg.norm(reach[37, :3, 2]) > 1
             for frame in frames:
                 assert distance(frame["Foot.1"], first["Foot.1"]) < 0.0001
+    if actor == "canoness_vael_kindly_knife":
+        assert {"Veil", "Fingers.L", "Orphrey"} <= moving
+        for s in ("L", "R"):
+            for i in (1, 2, 3):
+                assert f"wing.{s}.{i}.leaf" in moving
+                assert f"wing.{s}.{i}.hinge" in moving
+        if name == "Attack":
+            for f in frames:
+                assert distance(f["foot.R"], first["foot.R"]) < 0.0001
+            for i in range(6):
+                motes = np.array([f[f"Memory.{i}"] for f in frames]).reshape(-1, 4, 4)
+                assert (
+                    motes[41, 1, 3] < -1.49 and np.linalg.norm(motes[41, :3, 0]) > 0.74
+                )
+                palm = np.array(frames[59]["Fingers.L"]).reshape(4, 4)
+                assert np.linalg.norm(motes[59, :3, 3] - palm[:3, 3]) < 0.01
+    if actor == "cathedral_stag":
+        if name == "Attack":
+            for i in (2, 3):
+                joint = "hoof." + str(i)
+                assert max(distance(f[joint], first[joint]) for f in frames) < 1e-4
+        if name == "Move":
+            for i, k in enumerate((8, 24, 24, 8)):
+                joint = "hoof." + str(i)
+                assert frames[k][joint][11] - first[joint][11] > 0.09
+    if actor == "deacon_halix_bell_of_noon" and name == "Attack":
+        pulse = frames[36]["Noon.0"]
+        assert pulse[7] < -1.70 and 1.34 < pulse[11] < 1.40

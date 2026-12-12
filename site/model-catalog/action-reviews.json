@@ -1,0 +1,86 @@
+{
+  "bestiary/cathedral_stag": {
+    "sha256": "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e",
+    "portrait": "assets/bestiary/forms/glasswood/cathedral-stag-v4.png",
+    "portraitSha256": "a55ea7f589465efb2f6401508517a5072071c14bd51fd4ea9906d83058aa54c7",
+    "silhouette": "The nave is open from the side. The cracked second pane and empty third frame are deliberate. The diagonal view separates the brow lights and antler roots.",
+    "rear": "The arches span two sides of the chest with distinct legs and cloven feet under the tracery. The glass is slender when viewed along the spine.",
+    "views": {
+      "study": "d1636213b2bbaa8dd42fcb8b28d684bacf2789f20face18e09a70ef69d6404a2",
+      "side": "08af08fd34cfa399bdd60775c3345ce83b5c8ba28fb5346ff9d2111e72727f72",
+      "rear": "01884bade08ea3802f1f1511bd3244d1ddb834ce2ce908d069db1eb9bdc0bec0",
+      "combat": "92eb623de658f778699262968eba3610d0175859fc24626fa81a4377e99edbd2"
+    },
+    "sheetSha256": "cd25838920c8921f96f089e6582792ec9b8f9476bebf731155bf558b5baf2c67"
+  },
+  "bestiary/orderless_pikeman": {
+    "sha256": "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9",
+    "portrait": "assets/bestiary/forms/march-deserters/orderless-pikeman-v6.png",
+    "portraitSha256": "8000d142faf27fe2dc6491aef678610533fc0e8d32c16af811edb07825397d99",
+    "silhouette": "Recurved the torso and helmet. The ivory ribbon limbs and open gaps are in the painted design. The strapped ankles separate in depth and the connecting ribbon follows both feet.",
+    "rear": "Raised reverse ribs and a studded spine fill out the former flat back. The standard sits behind the shoulder, with torn strips moving separately below its folds.",
+    "views": {
+      "study": "1d342d9c92546d8c75f2c1b92cc5c826028ed31483d692e985feb670bde39831",
+      "side": "19b301913dfbe618a85b276b55d6150e434859f9693be06ae27a7a592edcd38f",
+      "rear": "9155a7b8f87ab4e4d1ba0a326aac597f11bd1f3a913e04e582bf6f0d436db8e1",
+      "combat": "ae65d9fd453c4e941aca7a86fc269a7b526b7477a7246e87faffeedcaa061bc3"
+    },
+    "sheetSha256": "5b514abfbb72ac0afd690b0d655d4e002fbc0b0ed6743724c6ee439ab51dfdde"
+  },
+  "bestiary/aisle_floater": {
+    "sha256": "0e2ff059274b90ed7e4025148b8d89dfa81ff1f70a6116fc285ef6714666a95d",
+    "portrait": "assets/bestiary/forms/drowned-parish/aisle-floater-v1.png",
+    "portraitSha256": "a11fa21be7a6379623fceda699ec32145ca96b75e67531cb26111eff0aec9736",
+    "silhouette": "A blank convex mask hangs within a halo of pins. The warped pew boards clear the ribbed torso on both ends. The ribbons splay into depth behind the arms, closing around a narrower silhouette at the side.",
+    "rear": "A column of tarnished studs runs down the hollow back. The two waterlines remain distinct across the streamers. The mask and halo overlap in direct profile.",
+    "views": {
+      "study": "aacd3090052261cac38229492d139dbd27976bccd559cea8e5d54e2d0018e790",
+      "side": "edbdb5e89dc83859ae7f71dbf7837b3ea10b3f45199101185b6cdb38934939a7",
+      "rear": "28ee6b47fe2453e468c475057e1224098addd05a14a1f098dcbc07be939244ae",
+      "combat": "d3587ac9e3827dbbc1a9d19ba1987559c1a6c9ad078fd39dfcf0c55276d0ab04"
+    },
+    "sheetSha256": "9912ccb2bfa60de2855b4d0e853c98e21b064d04462c50939911c23a5c616426"
+  },
+  "cast/deacon_halix_bell_of_noon": {
+    "sha256": "0ef2409772edd115bc269d77d4db8c49045d38a9d43aef1a9e78b5824d3cb611",
+    "portrait": "assets/characters/npcs/lucent-synod/deacon-halix-bell-of-noon-v2.png",
+    "portraitSha256": "3b7091626930f5485fbbe1012716ecbd04ece652d1532ae8e828bfa7ea4b7a33",
+    "silhouette": "The raised metal breastplate has a full curved profile, with an elongated bell helm and separated upper arms. Wing mounts sit behind the shoulders. Check the airborne feet under the opening tines.",
+    "rear": "A ribbed housing and circular gold dial sit below the helm. Two staggered banks of tuning forks angle back and clear the shoulder plates.",
+    "views": {
+      "study": "aeb03962681c7fcb1a7682244320229f437000c78e2ab5a1c4bac50bd5e28d8d",
+      "side": "ebc912465715b2bae7eabb010d4f85d39a28aa8f42e7d4fcb61e09456c47db86",
+      "rear": "e91ed1c898c546d5b75f3429986b3d371b12637064f2a62167b1d8daea317b4d",
+      "combat": "6215cbfc44cd82eaa7ed557082f8d9ac3bfb31974eca0ad9a3dea7482b7dcbbf"
+    },
+    "sheetSha256": "0f729f34fa4fe350c2a80596d5a9bb6f101242343ce38f46893221803f0aeebd"
+  },
+  "cast/mother_nacre_open_rib": {
+    "sha256": "08aaa84d9ec285457df2ea587bcd5609174fa764817d2940eccd90f063572d72",
+    "portrait": "assets/characters/npcs/charnel-princes/mother-nacre-open-rib-v1.png",
+    "portraitSha256": "1c79c2d6ed46a06d61b078e1f0119c2e48c94eb72a21516fc50488a2804707ca",
+    "silhouette": "The rib cage has a recessed black interior. Three pairs of hands reach around the void. Profile shows how the wrists and fingers pass forward of the raised shell.",
+    "rear": "A central strand of pearls follows the carapace between the paired rows of horizontal ribs. The hanging black drapes fall outside the thin legs.",
+    "views": {
+      "study": "ebb824ecf111ec3fd26885b65551aed22ba9ce0c219e51aedf2ee803d2d0602a",
+      "side": "f720d0423c70905ee53a353a82b0960b232a9a9847ac83cff9ccb4102b66dd33",
+      "rear": "c3c21ca116e600f712c2b3169ad9a737c40f91a6bc154f4d01ad3b3eeb64d479",
+      "combat": "db56a6860e12f9168d2fe83a000462af8af1aa7cd6d81d4c6654f15d0dab1627"
+    },
+    "sheetSha256": "9ca4f883154483bae21fb94b67fe3f9797ab22604e8d0bb2eab44c45934562f3"
+  },
+  "cast/canoness_vael_kindly_knife": {
+    "sha256": "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4",
+    "portrait": "assets/characters/npcs/lucent-synod/canoness-vael-kindly-knife-v2.png",
+    "portraitSha256": "82968872a1f807d516f3c456ad1b02711385d8a26e89648d57279ed153326ee4",
+    "silhouette": "Fluted fabric conceals the face as in the portrait. The lifted palm collects six lights. The three rear leaf pivots on each side allow distinct arcs in profile.",
+    "rear": "Window panels ride on staggered round hinges over a plated spine. Neighboring leaves in the revised export were checked for intersections across all 394 samples.",
+    "views": {
+      "study": "746ca036c41a4b18f54fd3e32f5e85fb77a78813b6544262e06cb002e41417e4",
+      "side": "62639d0cae1885d8229e45a3cd8d99c4257000c7e752e95ed52ba514971e1916",
+      "rear": "15b6a4005529574b007219ced9690e1c98bab93f1f62856ad94b999d5ecd8fa0",
+      "combat": "008f2a18bca109fde25c8c2dd6c6014c025e3fd471aedfd3291dd1371c145c86"
+    },
+    "sheetSha256": "4515d708267473dc00e62acda89167cafa14354db90e1804efd09f0a0837534c"
+  }
+}

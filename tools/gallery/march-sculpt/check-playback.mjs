@@ -1,11 +1,16 @@
 // Exercise exported March actions through the client dependency loader.
 import { createHash } from 'node:crypto';
-import { readFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 import { chromium } from 'playwright';
 
 const files = process.argv.slice(2);
+let receipt;
+if (files[0] === '--receipt') {
+  if (files.length !== 3) throw Error('Pass --receipt JOINT_RECEIPT MODEL.glb');
+  [, receipt] = files.splice(0, 2);
+}
 if (!files.length) throw Error('Pass at least one animated March GLB');
 const models = new Map();
 for (const file of files) {
@@ -101,6 +106,12 @@ try {
       renderer.forceContextLoss();
       return changes;
     }, dependency);
+    if (receipt) {
+      const joint = JSON.parse(await readFile(receipt, 'utf8'));
+      if (joint.sha256 !== dependency.sha256 || !joint.joint || !joint.changedPixels)
+        throw Error('Use a pose receipt for this exact GLB');
+      await writeFile(receipt, JSON.stringify({...joint,stats:changes},null,2)+'\n');
+    }
     console.log(file, dependency.sha256, changes);
   }
 } finally {
