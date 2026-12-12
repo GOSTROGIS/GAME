@@ -1,0 +1,14 @@
+{
+  "actor": "rush_loom_spider",
+  "group": "enemies",
+  "modelSha256": "9b02fad01040c0fb236c59049c07cc19902f7d2a17e09d10f50dc2ea9378b6a3",
+  "portraitSha256": "0990f825da6c498318a3ab51e2b03507722634edc5a176dd1a06b2162be499df",
+  "views": {
+    "front": "491ad338c4b5fce8b018cdaba47ee3bc7f141afb15e671240ce4f3b29d84df0f",
+    "side": "2f3f483abe4dca8f0f4b324d6e3dd36e894268c47250cbd163ceb8db7d313dff",
+    "rear": "f037e5d4c39da614eec732d4f3938b175395352192e7edcbfb3fafbd1a9369cb",
+    "combat": "4a11a44a3a826af689852ad5640b1863b9ca86bfe0952d8246341b611dc61c76"
+  },
+  "reviewSha256": "657b4d25c5430141e8b7c968e06b933677af4d11014dc8bb17aa8444e60fd91d",
+  "webglSha256": "a037db5c2bf4b966fca8872cf6aa92d44c1fab6dba743e2f00394a53b8dc323a"
+}
