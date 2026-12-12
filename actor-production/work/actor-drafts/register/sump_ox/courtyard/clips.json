@@ -1,0 +1,50 @@
+{
+  "sha256": "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8",
+  "joint": "Flood1",
+  "stats": {
+    "Attack": [
+      5563,
+      6505,
+      7146,
+      6460
+    ],
+    "Hit": [
+      6429,
+      6169,
+      5938,
+      5473
+    ],
+    "Idle": [
+      4487,
+      5079,
+      5360,
+      5559
+    ],
+    "Move": [
+      5899,
+      6293,
+      6154,
+      6145
+    ],
+    "Victory": [
+      5522,
+      6181,
+      5500,
+      5080
+    ],
+    "Yield": [
+      6856,
+      7683,
+      7845,
+      7838
+    ]
+  },
+  "bones": 26,
+  "meshes": 18,
+  "sampledVertices": 33003,
+  "movedVertices": 1041,
+  "peakTravelInModelDiagonals": 0.01594215805354351,
+  "changedPixels": 85,
+  "modelPixels": 7513,
+  "animationClips": 6
+}
