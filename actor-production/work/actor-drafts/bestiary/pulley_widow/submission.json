@@ -1,0 +1,14 @@
+{
+  "actor": "pulley_widow",
+  "group": "enemies",
+  "modelSha256": "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a",
+  "portraitSha256": "abc9121ec85faf9672d841f0891af597a1bffee45cfec539ccc11272435cb9d8",
+  "views": {
+    "front": "8a6137c10ab37613b6a80e53d36bc087bcef06829102a093f16f6204829d2c09",
+    "side": "ede0e53a92e97643454a53b11e9341dcddb8d5f961e59e50f1e45f83f2a0337b",
+    "rear": "d8dbe8336948180dfde6fd8fcae26871f47d4958f0bea24c843d2e8bc1908f58",
+    "combat": "397f06e9054e18435b402e49e3184791dbd1a99591af3a49b7d9d4a228426b9e"
+  },
+  "reviewSha256": "16d58dcb098b2ac81334c774ca8fd6ae15d7726fcfb01f14d6388055fefc6a23",
+  "webglSha256": "8f7d42ffb041edba8e5db7dd5bdeace43d790aa7f583d411c88fa750cd45fbb0"
+}

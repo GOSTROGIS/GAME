@@ -41029,6 +41029,42 @@
     "work/actor-drafts/bestiary/foghorn_wailer/individual-design-views/combat.webp": {
       "bytes": 79184,
       "sha256": "2ed36c9ff67fb293c9207cc37b8267f18be8051df827ebf26bb0c0f67c99e0a7"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/pulley-widow.glb": {
+      "bytes": 7864588,
+      "sha256": "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/individual-design-views/concept.webp": {
+      "bytes": 146602,
+      "sha256": "abc9121ec85faf9672d841f0891af597a1bffee45cfec539ccc11272435cb9d8"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/visual-release.json": {
+      "bytes": 317,
+      "sha256": "d1a850a8ea94703334b5c876fd3c5a91b454db7e23f7514edc38f7ed7b91a15f"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "b2f54ce6ea6686a64ba5db3325019ef383143f5fd9a41b4ed29066343daf0951"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/submission.json": {
+      "bytes": 736,
+      "sha256": "d0e5c1b1c2d022f535ff5cfd5370799db1f3cfb5bbdce3aa8751631e7d8b84d8"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/individual-design-views/front.webp": {
+      "bytes": 70790,
+      "sha256": "8a6137c10ab37613b6a80e53d36bc087bcef06829102a093f16f6204829d2c09"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/individual-design-views/side.webp": {
+      "bytes": 74846,
+      "sha256": "ede0e53a92e97643454a53b11e9341dcddb8d5f961e59e50f1e45f83f2a0337b"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/individual-design-views/rear.webp": {
+      "bytes": 66118,
+      "sha256": "d8dbe8336948180dfde6fd8fcae26871f47d4958f0bea24c843d2e8bc1908f58"
+    },
+    "work/actor-drafts/bestiary/pulley_widow/individual-design-views/combat.webp": {
+      "bytes": 64030,
+      "sha256": "397f06e9054e18435b402e49e3184791dbd1a99591af3a49b7d9d4a228426b9e"
     }
   }
 }
