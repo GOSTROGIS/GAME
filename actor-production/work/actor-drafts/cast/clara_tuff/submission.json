@@ -1,0 +1,14 @@
+{
+  "actor": "clara_tuff",
+  "group": "people",
+  "modelSha256": "b775c3fc45f1e2012b2c000a6d2cdc06bcaaf7f380fb6d56d559c5025632135c",
+  "portraitSha256": "7fa11cfc54ad47a1767d030433d34652c023eebe98273226eabe07b05f2cd307",
+  "views": {
+    "front": "03d049cf46833e0a8fcf797d155e543c1ba4110bbbaef1c40a494c5b64a711e0",
+    "side": "f96b66f022d28c63ef3cd167a51fd4a1115e905c059d57f0429b52c16d7fffa0",
+    "rear": "dfba47717af31c3cb4407e8c70b2127975a7dc2fd5029e54e647cc27fa1fceca",
+    "combat": "51ad057513251e8cda44da4aac4da23e7619f67c3228f767afcf88e5eef78174"
+  },
+  "reviewSha256": "b286e6c9d378efad7f7a7bc4943da1aed928537175f8a475d855c3d88b20042a",
+  "webglSha256": "f345cbc347e6e6b39fdbeb7399fc0bb7f15fd2cfa2f0c3e464ca3c1fb606d894"
+}
