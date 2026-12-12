@@ -1,0 +1,14 @@
+{
+  "actor": "scoria_mauler",
+  "group": "enemies",
+  "modelSha256": "8c4352e02b2ab62d2d00598976a15606d6ac51e42fa1b04e5e45217cac4c57ad",
+  "portraitSha256": "169bad13d2097406a58094180a7aff0230c57ca38d0b780a21eb277bd740b388",
+  "views": {
+    "front": "44ef5d77a64e1628cd230a6d260b408a6507ba30dced45f30cb9a590dc4296e8",
+    "side": "424bc936c7463052d9c7ce30a95c6b4f812a8f7b339994d88f981fc4dce3737c",
+    "rear": "17b85a488b9cc866ff99ef57e22db122ecb81cc11fd6b74d71388e804d5bd971",
+    "combat": "7fb4887b43f3c697ea58a9f806707262f15fe3bfa77d8d0b1eef94f8f4e1b64e"
+  },
+  "reviewSha256": "fe06dab0a5a3a5dbd3429968e6227df728e0f317c1097cc8c20501efd421cc3f",
+  "webglSha256": "5e652befd21391387f42f021ea61d56bc61f88bfa383db150cb73eca67124e5f"
+}
