@@ -34367,8 +34367,8 @@
       "sha256": "fcdf2e3045d1f7a1fb62c34f6e59c0afefac51778d391ff82d15d145ddb7b085"
     },
     "work/march-handoff/README.md": {
-      "bytes": 804,
-      "sha256": "63032ceb9d4250ace9c9b72daece8e5aac1d74ed569629ea07f533d3b6b7a274"
+      "bytes": 1102,
+      "sha256": "078f7171a86d977a9b3fe4344c4321c82bdb4aa36bd8155f466c19f5ed661af8"
     },
     "work/march-handoff/studio-sources.zip": {
       "bytes": 94355075,
@@ -35253,6 +35253,14 @@
     "work/march-handoff/actors/zera_wicklow.zip": {
       "bytes": 7847837,
       "sha256": "65507ddd93db2f8426bcd95f270cae9885eaad7eda6da9423c20f0f8f7c1fb0a"
+    },
+    "work/march-handoff/turnaround-sources.zip": {
+      "bytes": 145101020,
+      "sha256": "75256241bf70b054b19d89a1f7bfa165da5b14bf939fbf1793edee2acf78e189"
+    },
+    "work/march-handoff/candidate-runtime-checks.json": {
+      "bytes": 77751,
+      "sha256": "22c87b4c1cef41113ba67b07403f08f5e683d653f9cfaa0cd52c4d5961a103b0"
     }
   }
 }
