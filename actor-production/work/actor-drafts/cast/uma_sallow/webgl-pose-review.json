@@ -1,12 +1,50 @@
 {
-  "sha256": "b80b093d87621893daf794173d1860940eb97f745186320c73c39d3b7c9d79b2",
+  "sha256": "0043e386717ccbdd02fd28014670bdc2f66f784bcc021f1d5d2492200d9b6ad7",
   "joint": "Head",
+  "stats": {
+    "Attack": [
+      14146,
+      13205,
+      12663,
+      10945
+    ],
+    "Hit": [
+      13612,
+      11246,
+      11395,
+      8830
+    ],
+    "Idle": [
+      9146,
+      6226,
+      8357,
+      8671
+    ],
+    "Move": [
+      13779,
+      11494,
+      13017,
+      12905
+    ],
+    "Victory": [
+      12458,
+      12964,
+      13305,
+      14136
+    ],
+    "Yield": [
+      11298,
+      12765,
+      13137,
+      13244
+    ]
+  },
   "bones": 31,
-  "meshes": 26,
-  "sampledVertices": 89464,
+  "meshes": 28,
+  "sampledVertices": 94158,
   "movedVertices": 28511,
-  "peakTravelInModelDiagonals": 0.03964038173672719,
-  "changedPixels": 854,
-  "modelPixels": 14020,
+  "peakTravelInModelDiagonals": 0.039763282889937725,
+  "changedPixels": 858,
+  "modelPixels": 14118,
   "animationClips": 6
 }
