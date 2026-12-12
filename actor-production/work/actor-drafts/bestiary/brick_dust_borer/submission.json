@@ -1,0 +1,14 @@
+{
+  "actor": "brick_dust_borer",
+  "group": "enemies",
+  "modelSha256": "e8cc3687d18db06f773b2190ae9e00dc44ec61f553cc1ff95027f9e65522168e",
+  "portraitSha256": "ce95cbcc3a12e82fccbc97cfa8f15f2c140308eb6ed7f828720f41f48587df29",
+  "views": {
+    "front": "673bd072ea2e6af6c40b39abbff3d8c5f3df3ca9cb51a334a46587288061d9c4",
+    "side": "c46bf102f59067c326d4bec531b3a2afd3f020b8e9dbf4ecd4e6ad2a6e7aad72",
+    "rear": "23ed84ce2f74144c79cfbe2c987180690e72013b022db7ccbc5335086fe67b09",
+    "combat": "e4e15879fc3cc6accd885e795c4c1ccd1f1ca3336e1c34cbc87fd1fb4e68d55c"
+  },
+  "reviewSha256": "a159e091375de273ae28554acdc4308965bd1b850afdeef63c59d5e329cfde65",
+  "webglSha256": "85ff0f02f52348e171e9b03e0983edfc1e8b0b75911b7970755dcf9ccd34f4d7"
+}
