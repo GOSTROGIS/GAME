@@ -1,0 +1,14 @@
+{
+  "actor": "uma_serr",
+  "group": "people",
+  "modelSha256": "af1058d08d7ccea383afebd8e34b7d4246868d246e7c867bbb35721cab28d9fa",
+  "portraitSha256": "6ddf1886bca00a798a3cf6d589640f922669fa70d03eb24987511f43b7797f6f",
+  "views": {
+    "front": "33b8871c8e09000f759ee28d414d42bfdc2bda24cf38fb7cffbc447e0b1e90a1",
+    "side": "4b07cc8f73157d45e0b7c51d39ae60184475f5ed3a9df50b1593797eee57c020",
+    "rear": "dc2bd82a492e97282585e73e822fb406a9a2bdb85d38aae4abac7c68f505e3ad",
+    "combat": "3ea70e148f5add51b1e7529ae3db17ecf7dd619323e77b30ae56181c287f9257"
+  },
+  "reviewSha256": "296a0cbd35b010eae5836dff6087cc83b86786e1ca46382cce33ee550698256a",
+  "webglSha256": "b6ac74178b225a261fd2ddbc55f9ce2054255b137ae1eba254fcc71422ad04a2"
+}
