@@ -1,0 +1,14 @@
+{
+  "actor": "bess_arn",
+  "group": "people",
+  "modelSha256": "631ae0664045fd4a4dcd615851dda939987ca2eb78820d9e9f7b0ed767847464",
+  "portraitSha256": "6470aa74d870016789a9a8680a9a73f5a70b32a8820bc71a1c7a4a06ff3b65d6",
+  "views": {
+    "front": "14e9bd1beb2cf3ae1b30ea7387d7bfaec20357d854d96c1e1619e16c0b4ecd6a",
+    "side": "9033647905512f8dcb30d98fbcae6e0ecd60334c0878161fb7147f15674c6b8e",
+    "rear": "4903daa678b5797674182e734529cff1ca487467dc60a58e076ddff3278d5752",
+    "combat": "51f97a0bd3e68ac12193fafce3d84fe2a15d93db36db1d72bc521cb509669ef2"
+  },
+  "reviewSha256": "60c97cd0ffc2e1193cbe1c5350892c5a478d7bc2a6a210a722f7f67ca76fba62",
+  "webglSha256": "7525d2b7fe6eb77d2d67cad313f65f9d72a87c84da4f7b6ac79f7e36612ced3f"
+}

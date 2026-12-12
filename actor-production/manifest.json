@@ -31999,8 +31999,8 @@
       "sha256": "9629ed0c41ab28b14425fa8a1fb00fa368bec6bdb83d31d99f4544bd2c84d9c2"
     },
     "work/actor-drafts/cast/bess_arn/bess-arn.glb": {
-      "bytes": 909208,
-      "sha256": "957194952f4cd8cb06dee79d4511b0d5ed65cd23e5fe7284affbcac3afb6009b"
+      "bytes": 9135772,
+      "sha256": "631ae0664045fd4a4dcd615851dda939987ca2eb78820d9e9f7b0ed767847464"
     },
     "work/actor-drafts/cast/bess_arn/individual-design-views/concept.webp": {
       "bytes": 145992,
@@ -32015,16 +32015,16 @@
       "sha256": "d643a5d908e6f3bb7f8d341c9c08ec6cdeabab058854d2e67877f9ab96e75c77"
     },
     "work/actor-drafts/cast/bess_arn/individual-design-views/side.webp": {
-      "bytes": 6826,
-      "sha256": "e5534ea80181d11cb0e237db938fa0bc09ecb817c0d241d3b64bc3038afdc486"
+      "bytes": 50362,
+      "sha256": "9033647905512f8dcb30d98fbcae6e0ecd60334c0878161fb7147f15674c6b8e"
     },
     "work/actor-drafts/cast/bess_arn/individual-design-views/rear.webp": {
-      "bytes": 9622,
-      "sha256": "b0d838acb9600ffc9f02e4a33cb7866afbb783c7cef80b3e117dfe8808d81907"
+      "bytes": 60166,
+      "sha256": "4903daa678b5797674182e734529cff1ca487467dc60a58e076ddff3278d5752"
     },
     "work/actor-drafts/cast/bess_arn/individual-design-views/combat.webp": {
-      "bytes": 10058,
-      "sha256": "5b1113a010f84d280ea4e1f3e2115b48e8907eb86e1594ff469eee5751f1e026"
+      "bytes": 55624,
+      "sha256": "51f97a0bd3e68ac12193fafce3d84fe2a15d93db36db1d72bc521cb509669ef2"
     },
     "work/actor-drafts/cast/cato_cress/cato-cress.glb": {
       "bytes": 944176,
@@ -32887,8 +32887,8 @@
       "sha256": "d43bbf0c917a56cee13d4e912500f40912b9abfcb638a041ffd63e752f93438a"
     },
     "work/actor-drafts/cast/bess_arn/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "9354590429c9a0a72159e2895c44736948d22cd548a4b03a7d9f520e57b20f74"
+      "bytes": 311,
+      "sha256": "aee4a15c19877e3d12e693f1a16926f2a73947caa02b82342bdd1057c6537b1b"
     },
     "work/actor-drafts/cast/cato_cress/webgl-pose-review.json": {
       "bytes": 321,
@@ -35485,6 +35485,18 @@
     "work/actor-drafts/bestiary/pump_leech/individual-design-views/front.webp": {
       "bytes": 97662,
       "sha256": "09c27d41ab4e125e54ecc28e2ad88ae6ce202becb6f0fbc4a958636224bd4ab1"
+    },
+    "work/actor-drafts/cast/bess_arn/visual-release.json": {
+      "bytes": 539,
+      "sha256": "31742a6edc9f2e3403b8d655d4710483a1d4f40cfdbd3e4acd776f659034c27e"
+    },
+    "work/actor-drafts/cast/bess_arn/submission.json": {
+      "bytes": 731,
+      "sha256": "d07be7aaa6f986ea85e4dc0db781159cd5fce5cc7258149b67824adebc76e25c"
+    },
+    "work/actor-drafts/cast/bess_arn/individual-design-views/front.webp": {
+      "bytes": 66528,
+      "sha256": "14e9bd1beb2cf3ae1b30ea7387d7bfaec20357d854d96c1e1619e16c0b4ecd6a"
     }
   }
 }
