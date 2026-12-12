@@ -32387,8 +32387,8 @@
       "sha256": "883d49d2984685cbf4e011ef49766d1e9edd26727082a1579fbf1e8861a5b76a"
     },
     "work/actor-drafts/cast/carris_vane/carris-vane.glb": {
-      "bytes": 837636,
-      "sha256": "94b2fdf2559ace29c5131406358467d389421dac1735b7709c23463156111a48"
+      "bytes": 7173604,
+      "sha256": "cc9571a232cad24deb8cb01608e1222c56bb09f25cbe080516090f9464cf93e3"
     },
     "work/actor-drafts/cast/carris_vane/individual-design-views/concept.webp": {
       "bytes": 107236,
@@ -32403,16 +32403,16 @@
       "sha256": "f696457937b28d9127903801d6044922198186adf836830750ce03b0ecd435e1"
     },
     "work/actor-drafts/cast/carris_vane/individual-design-views/side.webp": {
-      "bytes": 7860,
-      "sha256": "5bfa5ce8161183362dab5a775547467f33be8ef855a16ccc354ce561a03c1125"
+      "bytes": 49328,
+      "sha256": "489a0e9f9276cd74f479fc33bd4d38f0d4d6660ceb0d593e14b3284a2c6a3544"
     },
     "work/actor-drafts/cast/carris_vane/individual-design-views/rear.webp": {
-      "bytes": 16668,
-      "sha256": "58adfb8289f54ed2d29911628b2a1bfaeaceda895d8e0ac7e60cac8de2061752"
+      "bytes": 67030,
+      "sha256": "bb7448814dfccafba99e525756f5a990d9b567a19e014a8e70927a1fe7f04f17"
     },
     "work/actor-drafts/cast/carris_vane/individual-design-views/combat.webp": {
-      "bytes": 13812,
-      "sha256": "0c8c748256118a3a4a4aa355986ec45a8a154aab773eb1d3d733efb16f03aa61"
+      "bytes": 56882,
+      "sha256": "aa98696ce5939bbf69ebb0a7b75adec606b4c36fd93bc4c10890601bd06c6e6c"
     },
     "work/actor-drafts/cast/owey_rasp/owey-rasp.glb": {
       "bytes": 903400,
@@ -32939,8 +32939,8 @@
       "sha256": "6371452e050f30b65ed3b58ef922ddd616cb685d8e12135c6d34937183ca415a"
     },
     "work/actor-drafts/cast/carris_vane/webgl-pose-review.json": {
-      "bytes": 319,
-      "sha256": "7f19903530c44c5dc8549f330581ca15a36030dd817029f22dd90e618700823d"
+      "bytes": 310,
+      "sha256": "69c98515170959487bd5c2a43ce0ec8490298fd6b1382a81cda6aa9f5ad6cd1d"
     },
     "work/actor-drafts/cast/owey_rasp/webgl-pose-review.json": {
       "bytes": 321,
@@ -35605,6 +35605,18 @@
     "work/actor-drafts/cast/illa_rung/individual-design-views/front.webp": {
       "bytes": 56538,
       "sha256": "ef13413ef16a56759e28f9bfc0fb62fafb2ad49eb751d0c4c765845ced74b4fc"
+    },
+    "work/actor-drafts/cast/carris_vane/visual-release.json": {
+      "bytes": 498,
+      "sha256": "0c4104e5fa2dbf06899e4d8a87e75b7350f06dc3a104e6160754cbca3dcb5a94"
+    },
+    "work/actor-drafts/cast/carris_vane/submission.json": {
+      "bytes": 735,
+      "sha256": "3c17a575e8f5edcd75d68b3eb37b8a3cfbbde53aeddeb8adc81ce7d0b55e7770"
+    },
+    "work/actor-drafts/cast/carris_vane/individual-design-views/front.webp": {
+      "bytes": 67014,
+      "sha256": "8a11f6e9ca60c41c54e55c065c33a84892e7ffce971fb4dbf18f3e47c28ba824"
     }
   }
 }

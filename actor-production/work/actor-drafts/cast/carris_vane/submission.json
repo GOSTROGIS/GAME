@@ -1,0 +1,14 @@
+{
+  "actor": "carris_vane",
+  "group": "mutants",
+  "modelSha256": "cc9571a232cad24deb8cb01608e1222c56bb09f25cbe080516090f9464cf93e3",
+  "portraitSha256": "8878214769227098c5ecb485eeb5de8cef672f62ad47c7c5fa6993a15e8ceba8",
+  "views": {
+    "front": "8a11f6e9ca60c41c54e55c065c33a84892e7ffce971fb4dbf18f3e47c28ba824",
+    "side": "489a0e9f9276cd74f479fc33bd4d38f0d4d6660ceb0d593e14b3284a2c6a3544",
+    "rear": "bb7448814dfccafba99e525756f5a990d9b567a19e014a8e70927a1fe7f04f17",
+    "combat": "aa98696ce5939bbf69ebb0a7b75adec606b4c36fd93bc4c10890601bd06c6e6c"
+  },
+  "reviewSha256": "d3fe38a271941e2b23fe1b2840823e1e4fac8ae61e364474e6d5406e112a339b",
+  "webglSha256": "01da344e56098b2a88d3e8a763d64425be14af491d6c64ef9b98382366c94a64"
+}
