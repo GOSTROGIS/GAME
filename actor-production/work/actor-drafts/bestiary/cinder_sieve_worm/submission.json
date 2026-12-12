@@ -1,0 +1,14 @@
+{
+  "actor": "cinder_sieve_worm",
+  "group": "enemies",
+  "modelSha256": "988936fe7f1ffe3b27de12e1afc4505259cc842a364c3ec7c0ab949ee98aaa5f",
+  "portraitSha256": "3ce166bab7efc00ff1a63b0a82c26103c533074ecd83ae5564a248306914d092",
+  "views": {
+    "front": "25adcf0e2ca35b241deb8f324c31aacf48059b3ddae4b50a6101122d2d2d4ce6",
+    "side": "5db5b20abe4535842926b71924a22b121fe5e65e07e3ff7a5c14c663c2bb0cc0",
+    "rear": "f35067c2579fc0692a534b97e85efc8f78b8d26b48c333cd75e2c1b19808784c",
+    "combat": "f2a30af5a79ffe58ba2b6b11b470871a97df865c5145cd661cff6630ff091889"
+  },
+  "reviewSha256": "41aa06f740068a45266dd61f1c6824bfddbca1982f289df5a6c6b26865a8a8a1",
+  "webglSha256": "98fc8f2ee1b9216366c2618799adf00160dcdf362559d7ec538831dd52d485b5"
+}
