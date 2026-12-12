@@ -32627,8 +32627,8 @@
       "sha256": "866ccb6472b2d87376408ba0700c51d9de56470c9cc63a003fa5d6378356a80f"
     },
     "work/actor-drafts/cast/mila_thrum/mila-thrum.glb": {
-      "bytes": 1154272,
-      "sha256": "24d5bd77bee04e364aebec898590010bde749b3dae7f90d8306cae281a64b1b7"
+      "bytes": 6796124,
+      "sha256": "f4fb5586317b7bc97456fd0ede7adfd456f53190105aa6bb391c794ee8c75183"
     },
     "work/actor-drafts/cast/mila_thrum/individual-design-views/concept.webp": {
       "bytes": 117758,
@@ -32643,16 +32643,16 @@
       "sha256": "350b2e7f13a329703647b9287a55b34fa37b3695b6a98f1908db8fc1c71ead35"
     },
     "work/actor-drafts/cast/mila_thrum/individual-design-views/side.webp": {
-      "bytes": 6620,
-      "sha256": "69fa042811033ea10f8102296cc143568220c29d4c57e361ac0d0c476ef609f2"
+      "bytes": 38338,
+      "sha256": "2c04dfc4ab5fff031f03c00b5f37628bd80584a66b86f5921d6f224b79a2e9e1"
     },
     "work/actor-drafts/cast/mila_thrum/individual-design-views/rear.webp": {
-      "bytes": 9460,
-      "sha256": "ee9e407ec8f02bbb2956919f62ce659a91a2e223540a81ad9137c55d87a9fdbd"
+      "bytes": 67780,
+      "sha256": "b8213c3755b01f083a6e699da091dbea732d942e5db7d47eb7b24948ce55f2ef"
     },
     "work/actor-drafts/cast/mila_thrum/individual-design-views/combat.webp": {
-      "bytes": 10162,
-      "sha256": "68601527012a855bccc0be4a68ddfd84ebd1b4090bf35fb3afeda8876ac788d7"
+      "bytes": 60052,
+      "sha256": "c70b3e1507db2042f803bde9c8adf94f18da365ce023945eb5d83dcf63e5b651"
     },
     "work/actor-drafts/cast/hesta_moor/hesta-moor.glb": {
       "bytes": 838088,
@@ -32971,8 +32971,8 @@
       "sha256": "423658105dfd8a1722835fd559f710f54898f7bc33a2e8e1d9c0936fd7d1e4b4"
     },
     "work/actor-drafts/cast/mila_thrum/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "94c65a399bd0f64a2272388cfb929827501ce2768f5cb2c369d712dbe6bd3bc3"
+      "bytes": 311,
+      "sha256": "7fb4a26653e69c7e3f771d4c3f9ac56b7c6df809e52e121ec8315dc3a78e22f1"
     },
     "work/actor-drafts/cast/hesta_moor/webgl-pose-review.json": {
       "bytes": 318,
@@ -35641,6 +35641,18 @@
     "work/actor-drafts/cast/owey_rasp/individual-design-views/front.webp": {
       "bytes": 90394,
       "sha256": "835c4ce44ee6158b9d1e5132b97e78fa4176984646a744d10cc542a2ad87ec59"
+    },
+    "work/actor-drafts/cast/mila_thrum/visual-release.json": {
+      "bytes": 458,
+      "sha256": "944ed3f81baf608cb92e8f6b5300d4d07281a5afb07bcad219a73eba3b9b035a"
+    },
+    "work/actor-drafts/cast/mila_thrum/submission.json": {
+      "bytes": 734,
+      "sha256": "b4d3dab4dfa40af773325dde74cb6dadb46ee166b9ca2270dc8494e08b4b7f6e"
+    },
+    "work/actor-drafts/cast/mila_thrum/individual-design-views/front.webp": {
+      "bytes": 65664,
+      "sha256": "8693310ede9ebe9fb03eaf49f4ccfa7451303cca942205b2b9d23d52d44c3fb7"
     }
   }
 }
