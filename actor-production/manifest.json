@@ -32655,8 +32655,8 @@
       "sha256": "c70b3e1507db2042f803bde9c8adf94f18da365ce023945eb5d83dcf63e5b651"
     },
     "work/actor-drafts/cast/hesta_moor/hesta-moor.glb": {
-      "bytes": 838088,
-      "sha256": "6c55652226116f3d48b9d6ba718228445b016369841f9a52e193516c03216f3f"
+      "bytes": 13165596,
+      "sha256": "0bd003de7927557c7afc3f749263b1c0db50b1c4aec7039d6f8efa8036a7d60e"
     },
     "work/actor-drafts/cast/hesta_moor/individual-design-views/concept.webp": {
       "bytes": 130856,
@@ -32671,16 +32671,16 @@
       "sha256": "ca063598a2aeb7146a55e6b94ea04b408c448f80d2e02f40bf1889b290f7eb9a"
     },
     "work/actor-drafts/cast/hesta_moor/individual-design-views/side.webp": {
-      "bytes": 6668,
-      "sha256": "2ebe6c60b12799ea5c141d56c893665ae66d9c52f23a1a87c8b655510fb042a3"
+      "bytes": 60512,
+      "sha256": "1038962170e0d184cf28878df0641b1eb6682a66780defd5596b3b1930caa477"
     },
     "work/actor-drafts/cast/hesta_moor/individual-design-views/rear.webp": {
-      "bytes": 11668,
-      "sha256": "973f3b05a8bfbbc2b0df6041beff4ab850eb0fdbdf8b1b168e0081a80e9fe42a"
+      "bytes": 77660,
+      "sha256": "5d660d02ea8bed4328f41be562abaa89fe9f6440bbda5c9dd9fe871a445e55c6"
     },
     "work/actor-drafts/cast/hesta_moor/individual-design-views/combat.webp": {
-      "bytes": 10610,
-      "sha256": "26e3b7a93e19b55506927f6a2cbade452ad75d92b71ab03de2743a33af79e5a2"
+      "bytes": 65568,
+      "sha256": "29a55048b74408ba019b1119ddce5053865602411be08b95d25433d900b936ea"
     },
     "work/actor-drafts/cast/bodil_knell/bodil-knell.glb": {
       "bytes": 5098428,
@@ -32975,8 +32975,8 @@
       "sha256": "7fb4a26653e69c7e3f771d4c3f9ac56b7c6df809e52e121ec8315dc3a78e22f1"
     },
     "work/actor-drafts/cast/hesta_moor/webgl-pose-review.json": {
-      "bytes": 318,
-      "sha256": "befb1ebf93cf0b56c680cdb214fa64e71545b5cb12e34acce6e0e103d5f68d0c"
+      "bytes": 310,
+      "sha256": "d043fc9b6f2df44ce6644709376910e4807d16477c35ae5920216610a333225f"
     },
     "work/actor-drafts/cast/bodil_knell/webgl-pose-review.json": {
       "bytes": 311,
@@ -35737,6 +35737,18 @@
     "work/actor-drafts/cast/davo_keel/individual-design-views/front.webp": {
       "bytes": 118514,
       "sha256": "2bd2d0daa232631595d61b1e117932454055db4f7ef4e8279e521f83ce099f0e"
+    },
+    "work/actor-drafts/cast/hesta_moor/visual-release.json": {
+      "bytes": 453,
+      "sha256": "28361a6331b5a390c94cea7d2f6aee8c48b32322a8f0f3fbc54a49a16cb0318c"
+    },
+    "work/actor-drafts/cast/hesta_moor/submission.json": {
+      "bytes": 734,
+      "sha256": "6d600dea39ca008f19dc5bb2b48d81b030f546c37217c3df0263c3aeba761538"
+    },
+    "work/actor-drafts/cast/hesta_moor/individual-design-views/front.webp": {
+      "bytes": 76710,
+      "sha256": "da954c9f9233451c940c343d4241719afedf0c046ccf29fd2bdf0b033aa0548b"
     }
   }
 }

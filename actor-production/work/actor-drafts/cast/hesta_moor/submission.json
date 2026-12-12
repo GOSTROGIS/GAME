@@ -1,0 +1,14 @@
+{
+  "actor": "hesta_moor",
+  "group": "mutants",
+  "modelSha256": "0bd003de7927557c7afc3f749263b1c0db50b1c4aec7039d6f8efa8036a7d60e",
+  "portraitSha256": "7dd9d816422643dfe6d312b226195796cbafb89d72ad2a8a3dd17023e8e338ce",
+  "views": {
+    "front": "da954c9f9233451c940c343d4241719afedf0c046ccf29fd2bdf0b033aa0548b",
+    "side": "1038962170e0d184cf28878df0641b1eb6682a66780defd5596b3b1930caa477",
+    "rear": "5d660d02ea8bed4328f41be562abaa89fe9f6440bbda5c9dd9fe871a445e55c6",
+    "combat": "29a55048b74408ba019b1119ddce5053865602411be08b95d25433d900b936ea"
+  },
+  "reviewSha256": "81a9809267a86c368ef11cc2c6d83f08fd76dbfe84894d54c92a88fe10f94acd",
+  "webglSha256": "2170f3e73d339c59cf157ffdb1787ea9d6ec736c6cba2a2c46853c7ec1974c62"
+}
