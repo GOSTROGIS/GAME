@@ -1,0 +1,14 @@
+{
+  "actor": "harl_tench",
+  "group": "mutants",
+  "modelSha256": "d4dcf37392451916d6b09fc20e19d3fe04812a3f41fbf7059a648154ac075f14",
+  "portraitSha256": "aaadd69df7f2987007ab35c52afddbf7ed584bdd1ab772066b7d314877baf343",
+  "views": {
+    "front": "c08686ccba138dbb802c160d056d0a2ae90d501fd5c65757dab3ee7f66c14633",
+    "side": "c784feb58b9b384817b59dc36c5eb065cbb891ca160a92bad17a5ca88b2fa9a2",
+    "rear": "627a2a0391a88e9f62e9e38c94fecb14f658be29b2c878d3b0b5aaf6fcaa697c",
+    "combat": "9f7672efb92d0e13341e2355e0368e14f8fc9549b573fc70fa72b31b457bf160"
+  },
+  "reviewSha256": "d156c74523a1bde722b0de0542c0e4bad9af935d2820e9e98cae6f9016d57d27",
+  "webglSha256": "b986c130685facc4d021e9418d5fb188285fe30a721f0fe1d4048c672897c458"
+}
