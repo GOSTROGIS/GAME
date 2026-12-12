@@ -1,0 +1,14 @@
+{
+  "actor": "dune_flask_beetle",
+  "group": "enemies",
+  "modelSha256": "f3997bf28db1eac14f7e3aaae9d897a9856f31c992b1403521a86b258922579a",
+  "portraitSha256": "57d3195a5f7b0bebfdcd40f2b36753518ffbdb66cf1bc90ddb442153474fd390",
+  "views": {
+    "front": "3ed6fca9ed372c8750512dd47a90a147b227f74d001c777f5e5d28548d8ba874",
+    "side": "7f451d4ef9d131d4eaa414f5e1bf34a163d92c9b9b0ba142e2af09ba7ea1dfc2",
+    "rear": "1cd113b99ac869c1e980548f6c1f62c3665db3f7f0137a4cde416520ff7b0c30",
+    "combat": "750259be2032b95e34f0d3c6d0dee1e417d9768b2c1437558c84342729e6288a"
+  },
+  "reviewSha256": "dac7dfa46b15af2e47e7bfb4872753aeae81d1232d890a39fdc22b83ad76ffe1",
+  "webglSha256": "2a9fd8dafe7e8a73850ce1e4b4e6c19687bf657812c08a6b6018708255ba6b5d"
+}
