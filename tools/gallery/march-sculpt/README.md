@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Orrel Lash | factionless | lash.py | Head and Creel |
+| Hetty Greyfin | factionless | greyfin.py | Head and Flour knot |
+| Faye Lorn | factionless | lorn.py | Head and Compass |
+| Shoreline Auger | enemy | auger.py | Head and Ring.2 |
+| Paddlejaw Diver | enemy | diver.py | Head and Brush.3 |
+| Kelp Cloak Crane | enemy | crane.py | Head and Kelp.0.1 |
 | Brina Shoal | factionless | shoal.py | Head and Spindle |
 | Tomis Reef | factionless | reef.py | Head and Screen |
 | Sae Dune | factionless | dune.py | Head and Lantern |
@@ -204,6 +210,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Orrel Lash](../../../docs/animation/orrel-lash.gif) | Both hands spread the net. The far seam reaches the lane on 38. |
+| [Hetty Greyfin](../../../docs/animation/hetty-greyfin.gif) | The pan rises to her shoulder and sweeps across on 28. |
+| [Faye Lorn](../../../docs/animation/faye-lorn.gif) | Three compass roses fan out. The middle one crosses the lane on 38. |
+| [Shoreline Auger](../../../docs/animation/shoreline-auger.gif) | The spiral of bubbles dies away before the limestone teeth arrive on 36. |
+| [Paddlejaw Diver](../../../docs/animation/paddlejaw-diver.gif) | A tail slap on 30 precedes the low bite on 49. |
+| [Kelp Cloak Crane](../../../docs/animation/kelp-cloak-crane.gif) | Twenty strands of kelp lift before the low bill strike on 36. |
 | [Brina Shoal](../../../docs/animation/brina-shoal.gif) | The cord spins the drill above the shell as Brina steps forward on 31. |
 | [Tomis Reef](../../../docs/animation/tomis-reef.gif) | Six wet slips fly off the screen. The first reaches the lane on 37. |
 | [Sae Dune](../../../docs/animation/sae-dune.gif) | The trumpet dips on 31 and a crest of shingle breaks on 40. |
@@ -394,11 +406,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in orrel_lash hetty_greyfin faye_lorn brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in shoreline_auger paddlejaw_diver kelp_cloak_crane spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

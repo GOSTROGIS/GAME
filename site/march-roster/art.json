@@ -874,5 +874,41 @@
     "panel": 3,
     "sha256": "be53da0af9beec40733bbcc530f4c394b02d3abffffed329dc261dec248be8b9",
     "sourceSha256": "d37a2dbee781ed6b1315938b9e94259fdfb570fa1404d15a9ced225dd48920d2"
+  },
+  "orrel_lash": {
+    "folio": 32,
+    "panel": 2,
+    "sha256": "c816d982253418f2714f102d5b41ac4cfd1db5909e3e924c6c3055dd507f49d1",
+    "sourceSha256": "d37a2dbee781ed6b1315938b9e94259fdfb570fa1404d15a9ced225dd48920d2"
+  },
+  "hetty_greyfin": {
+    "folio": 33,
+    "panel": 1,
+    "sha256": "db48d4631b9a93ef028e6d6b1610753b86e4a6f44768302bfba9c9664f916198",
+    "sourceSha256": "99542920bd437b952b1b3863fbaf45d405a920045801c14a565df44ba4a10dc0"
+  },
+  "faye_lorn": {
+    "folio": 33,
+    "panel": 2,
+    "sha256": "ff180f1750fbbd63b53aec43d41ee0ca9731ee9322419100b4471ebcfac534b2",
+    "sourceSha256": "99542920bd437b952b1b3863fbaf45d405a920045801c14a565df44ba4a10dc0"
+  },
+  "shoreline_auger": {
+    "folio": 32,
+    "panel": 4,
+    "sha256": "9c9874aac88da636c4071a87da6d42ec481cd3c08b27e7cd8f00706b49e7a688",
+    "sourceSha256": "d37a2dbee781ed6b1315938b9e94259fdfb570fa1404d15a9ced225dd48920d2"
+  },
+  "paddlejaw_diver": {
+    "folio": 33,
+    "panel": 3,
+    "sha256": "acfd0118ef22f6762f2c211f73a2334da219a50ef3e5f2afe05a491c99737830",
+    "sourceSha256": "99542920bd437b952b1b3863fbaf45d405a920045801c14a565df44ba4a10dc0"
+  },
+  "kelp_cloak_crane": {
+    "folio": 33,
+    "panel": 4,
+    "sha256": "1f31aa06aae29dde119eedcc78d7af8f88c2e37fb1b59487f51a364b7a46cb1d",
+    "sourceSha256": "99542920bd437b952b1b3863fbaf45d405a920045801c14a565df44ba4a10dc0"
   }
 }

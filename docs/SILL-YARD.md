@@ -84,6 +84,14 @@ See all eight [player attacks](yard-oasis-players.jpg) and [opponent attacks](ya
 
 Compare the six [player strikes](yard-veil-players.jpg) and [opponent strikes](yard-veil.jpg).
 
+### The net makers
+
+[Play as Orrel Lash against Faye Lorn](https://gostrogis.github.io/GAME/fight/?player=orrel_lash&opponent=faye_lorn). Both casts land on frame 38. Watch the seam open between Orrel’s hands and the angle of Faye’s charts.
+
+[Play as Paddlejaw Diver against Shoreline Auger](https://gostrogis.github.io/GAME/fight/?player=paddlejaw_diver&opponent=shoreline_auger). The first bubbles appear before the diver’s tail slap. The shell reaches the lane thirteen frames ahead of the bite.
+
+Compare the six [player strikes](yard-net-players.jpg) and [opponent strikes](yard-net.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

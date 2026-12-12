@@ -1,5 +1,5 @@
 {
-  "revision": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
+  "revision": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -6005,6 +6005,72 @@
       "studio": {
         "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
         "timestamp": 1797105097
+      }
+    },
+    "cast/orrel_lash": {
+      "model": "work/actor-drafts/cast/orrel_lash/orrel-lash.glb",
+      "bytes": 9437304,
+      "sha256": "be4f8639940439d8975b6ab1477006e099ef9d2b4bbdec7c6a59f2a36cce86f5",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
+        "timestamp": 1797106448
+      }
+    },
+    "cast/hetty_greyfin": {
+      "model": "work/actor-drafts/cast/hetty_greyfin/hetty-greyfin.glb",
+      "bytes": 20557496,
+      "sha256": "0b485487a894d74abbb61339e2127287631b8b46df4f113f001386f509fc5b51",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
+        "timestamp": 1797106448
+      }
+    },
+    "cast/faye_lorn": {
+      "model": "work/actor-drafts/cast/faye_lorn/faye-lorn.glb",
+      "bytes": 7756988,
+      "sha256": "bc6370b51f40699794370410cbbaca5dd428ca930568fde9fdbaa8cb8bef19e1",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
+        "timestamp": 1797106448
+      }
+    },
+    "bestiary/shoreline_auger": {
+      "model": "work/actor-drafts/bestiary/shoreline_auger/shoreline-auger.glb",
+      "bytes": 5600744,
+      "sha256": "50f315b8376cabe777b4fbed33bcb4b59283b0814696280d36bdb4f5cbd22bff",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
+        "timestamp": 1797106448
+      }
+    },
+    "bestiary/paddlejaw_diver": {
+      "model": "work/actor-drafts/bestiary/paddlejaw_diver/paddlejaw-diver.glb",
+      "bytes": 12555120,
+      "sha256": "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
+        "timestamp": 1797106448
+      }
+    },
+    "bestiary/kelp_cloak_crane": {
+      "model": "work/actor-drafts/bestiary/kelp_cloak_crane/kelp-cloak-crane.glb",
+      "bytes": 6852052,
+      "sha256": "2aeadd79b925bad61a8a0528b23c89a917cc0f592593543a7ad8e9a5b8a80ace",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
+        "timestamp": 1797106448
       }
     }
   }

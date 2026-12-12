@@ -362,6 +362,17 @@
       "Yield": 57
     }
   },
+  "2aeadd79b925bad61a8a0528b23c89a917cc0f592593543a7ad8e9a5b8a80ace": {
+    "key": "bestiary/kelp_cloak_crane",
+    "frames": {
+      "Idle": 104,
+      "Move": 42,
+      "Attack": 76,
+      "Hit": 20,
+      "Victory": 80,
+      "Yield": 58
+    }
+  },
   "3b468b66bce4afafe2e2468d56666a79b4b82893ecd99e7b438bfaf82b7b5d6c": {
     "key": "bestiary/kilnwhistle_runner",
     "frames": {
@@ -459,6 +470,17 @@
       "Hit": 21,
       "Victory": 82,
       "Yield": 58
+    }
+  },
+  "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b": {
+    "key": "bestiary/paddlejaw_diver",
+    "frames": {
+      "Idle": 90,
+      "Move": 30,
+      "Attack": 74,
+      "Hit": 17,
+      "Victory": 68,
+      "Yield": 52
     }
   },
   "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4": {
@@ -602,6 +624,17 @@
       "Hit": 17,
       "Victory": 62,
       "Yield": 48
+    }
+  },
+  "50f315b8376cabe777b4fbed33bcb4b59283b0814696280d36bdb4f5cbd22bff": {
+    "key": "bestiary/shoreline_auger",
+    "frames": {
+      "Idle": 98,
+      "Move": 38,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 82,
+      "Yield": 58
     }
   },
   "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983": {
@@ -1066,6 +1099,17 @@
       "Yield": 50
     }
   },
+  "bc6370b51f40699794370410cbbaca5dd428ca930568fde9fdbaa8cb8bef19e1": {
+    "key": "cast/faye_lorn",
+    "frames": {
+      "Idle": 118,
+      "Move": 38,
+      "Attack": 72,
+      "Hit": 21,
+      "Victory": 87,
+      "Yield": 67
+    }
+  },
   "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282": {
     "key": "cast/fenn_kiver",
     "frames": {
@@ -1130,6 +1174,17 @@
       "Hit": 19,
       "Victory": 72,
       "Yield": 56
+    }
+  },
+  "0b485487a894d74abbb61339e2127287631b8b46df4f113f001386f509fc5b51": {
+    "key": "cast/hetty_greyfin",
+    "frames": {
+      "Idle": 110,
+      "Move": 38,
+      "Attack": 54,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 59
     }
   },
   "e3665a78530a59fd5774e55254eda708a75d40b4438bcaaeb426142696fd08fb": {
@@ -1427,6 +1482,17 @@
       "Hit": 20,
       "Victory": 77,
       "Yield": 55
+    }
+  },
+  "be4f8639940439d8975b6ab1477006e099ef9d2b4bbdec7c6a59f2a36cce86f5": {
+    "key": "cast/orrel_lash",
+    "frames": {
+      "Idle": 102,
+      "Move": 40,
+      "Attack": 66,
+      "Hit": 20,
+      "Victory": 76,
+      "Yield": 60
     }
   },
   "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24": {

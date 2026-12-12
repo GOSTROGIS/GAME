@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        shoreline_auger:['Limestone','Broken tips','Foam','Nacre'],
+        kelp_cloak_crane:['Chalk bill','Bill seam','Amber float','Ochre edge','Storm wrack','Fronds'],
+        paddlejaw_diver:['Canine','Water','Quill','Dark gum','Hazel','Reflection'],
         thirst_wicker:['Cracked porcelain','Chips','Tea stains'],
         oasis_blister:['Cistern reflection water','Cistern reflection deep','Throat lens'],
         salt_lather_jackal:['Lather','Canine','Sunset'],

@@ -1896,5 +1896,83 @@
       "combat": "141a2c2e3f46e61b15b308b87e403fe2d80955b5979ca46c6c0de57f9b20c0ce"
     },
     "sheetSha256": "9a300fc1556882b4fb0712f6b00148dbaeb367c46170c623ca581c673cf238a3"
+  },
+  "cast/orrel_lash": {
+    "sha256": "be4f8639940439d8975b6ab1477006e099ef9d2b4bbdec7c6a59f2a36cce86f5",
+    "portraitSha256": "c816d982253418f2714f102d5b41ac4cfd1db5909e3e924c6c3055dd507f49d1",
+    "silhouette": "Both hands catch the seams of the net. Twenty-five moving points carry the cast on 38.",
+    "rear": "The weave opens along the sides of the creel. Loose ends hang below the frame.",
+    "views": {
+      "study": "f93e5cb28f15f1c0f984fd63244245d0ae17ecaa78eb0366a7bd33eb6d6cb8bb",
+      "side": "e4c8afb08b817a4ad789e578edf09fc72a97d14b898a8b5d7d63bf3a5a1932c9",
+      "rear": "7812f13a1bf52d5ea05dcd55bd12d9da9e2a9a9c764c528947e5f8c69b3017ec",
+      "combat": "530946fb85746e15c096e6628a01b7ceaf9e3dc2a739b7fd3e15ebef6a091045"
+    },
+    "sheetSha256": "21a75977b7bfa2a6c7fb2ddba23677bd1fb700bd2341dd821b98f6bec9c96e01"
+  },
+  "cast/hetty_greyfin": {
+    "sha256": "0b485487a894d74abbb61339e2127287631b8b46df4f113f001386f509fc5b51",
+    "portraitSha256": "db48d4631b9a93ef028e6d6b1610753b86e4a6f44768302bfba9c9664f916198",
+    "silhouette": "Hetty checks the pan with her free hand before swinging it across the lane.",
+    "rear": "The flour knot follows the turn. The loose loaf lifts from the pan in victory.",
+    "views": {
+      "study": "1d8b74e1ccd9ec491bf07b1898a9fb2972b6ae6e39064facd2708a32b9ac3f00",
+      "side": "115b6ce68f2a1c8fb4fd2b61cc409dbd3f0b319080f8e225d921f9807dc31329",
+      "rear": "0b6075b23067a9a50f266470e509c9a5a8d1400b99839910d1df99c37d177789",
+      "combat": "3c2e1fd42b8b779e0e7d41390672115a30b7ceb37d9cc9468bf75f56daa37af8"
+    },
+    "sheetSha256": "870d0101c435aea6ccd1756f4fcac2207b131b013df21863f460a40798f398e0"
+  },
+  "cast/faye_lorn": {
+    "sha256": "bc6370b51f40699794370410cbbaca5dd428ca930568fde9fdbaa8cb8bef19e1",
+    "portraitSha256": "ff180f1750fbbd63b53aec43d41ee0ca9731ee9322419100b4471ebcfac534b2",
+    "silhouette": "Three compass roses separate over the open hand. The middle one crosses the lane on 38.",
+    "rear": "Three rolls of charts stay together through the turn. The compass swings clear of the coat.",
+    "views": {
+      "study": "497a42507dfc7ca18797ff6855254e5e5d2f8a1eac9f6ad1ea484802d21c2d0f",
+      "side": "c5c578a6550dbe7afb992ccdc5446a858f8b209fc0a417e24b9d4447fed95bd3",
+      "rear": "ab57f723da3801683e0b08e45756b46a1d868dbe9d5290803825e8cfbdeff0fa",
+      "combat": "528616dbb1eb1cc63f5075ee43f4350b353f6f01096e1bccec051501fa2e19ff"
+    },
+    "sheetSha256": "c982367baa72db42f1f8b6e0562d606507cec30741278046d008090b1064a2a9"
+  },
+  "bestiary/shoreline_auger": {
+    "sha256": "50f315b8376cabe777b4fbed33bcb4b59283b0814696280d36bdb4f5cbd22bff",
+    "portraitSha256": "9c9874aac88da636c4071a87da6d42ec481cd3c08b27e7cd8f00706b49e7a688",
+    "silhouette": "The plume of bubbles cuts off before the limestone teeth break the surface on 36.",
+    "rear": "Gravel spirals around the tapered shell. Broken edges interrupt the concentric bands.",
+    "views": {
+      "study": "9df4771114995cda317774c1bd1c90fb3552aa50bbd2508e6f644cefc55ceea9",
+      "side": "f9906118eeed23afa9f0f4fa5b75e95c827405a806a06afe5430f7ab9d51abac",
+      "rear": "70d8516f04f2effac9ab666679127bd91d5e7a50ac5f5db7d16dfd896f0d15cc",
+      "combat": "2d4691961ab5f6047f6437085d2c6c2bd8e0382abbdd0737ae89c0ce2cada707"
+    },
+    "sheetSha256": "ea9801de41a3fdb899d9117fd7dee7d31c974379c0b7414c2cc82a0643691a20"
+  },
+  "bestiary/paddlejaw_diver": {
+    "sha256": "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b",
+    "portraitSha256": "acfd0118ef22f6762f2c211f73a2334da219a50ef3e5f2afe05a491c99737830",
+    "silhouette": "Beads of water hang from the long jaw. The tail slap on 30 gives way to a bite on 49.",
+    "rear": "The forefeet brace against the sand. The brush flattens and curves around behind the hind legs.",
+    "views": {
+      "study": "423881ccb71b8fe7c6d2c31819bf7ce59d830710ca456a0b5b3324ce1d509591",
+      "side": "a572f7829ac20b0d4da806019d96cd0c93d4cb8da5ae2539fb24a1d86638df89",
+      "rear": "4f83bf6497ef58cc273e206c2046a9a86a2304c1584c2dcf6438bad0275fd167",
+      "combat": "9789ee9030eb4a8f7b064d4fa8897f5f18fe0758255cedd914b38db0b1aa034b"
+    },
+    "sheetSha256": "698c12686fb24c574a63ac85d938abd1d3c03035ebd4aedaf097fb23cbb08e7c"
+  },
+  "bestiary/kelp_cloak_crane": {
+    "sha256": "2aeadd79b925bad61a8a0528b23c89a917cc0f592593543a7ad8e9a5b8a80ace",
+    "portraitSha256": "1f31aa06aae29dde119eedcc78d7af8f88c2e37fb1b59487f51a364b7a46cb1d",
+    "silhouette": "The amber eye stays high as the bill drops toward the lane on 36.",
+    "rear": "Twenty strands of kelp lift and trail the neck. Air bladders catch the light along the shoulder.",
+    "views": {
+      "study": "3f04011bc7aaf6d38c0924619c51357e58346589aeb1e0d58a09577761426c7a",
+      "side": "23c1e21dd52158bb9c2a5306eef083fd864b26681581f8a84f264b6cde2a3fc5",
+      "rear": "8d017d1e7cd02339d7a02ddb0b61f0ab294ccc7dedb7494615f93bf56c425edb",
+      "combat": "896bd597b32b72d9f105c17ea08dc0fa8abf67c990bd343be6d6dfc3a00a5314"
+    },
+    "sheetSha256": "cec6a021415be9bcb1b1f7dfa146c1b97e25381a1f4020a66d99521ebc00a7aa"
   }
 }
