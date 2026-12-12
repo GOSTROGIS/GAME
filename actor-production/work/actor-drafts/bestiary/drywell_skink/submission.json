@@ -1,0 +1,14 @@
+{
+  "actor": "drywell_skink",
+  "group": "enemies",
+  "modelSha256": "efc706ed1cb9add67f630347e6bd67f380c92fee9184227e3e215f3fbbd0493a",
+  "portraitSha256": "6fc479be72c0ddc533da655628bd9ef692164a037f1b3aa063d3c337191e7513",
+  "views": {
+    "front": "7fee351e60cf342a555272030ca5b86cd64766e27ed48ffac81d363efc1611e9",
+    "side": "78ab05a9cefd2df8b4fa74795530f558a5493f971031776345bf73d1d0bc1d3d",
+    "rear": "12817ab8d061fc4d65420b559c166e3ba3ecb8323ebba0ebdd78970fa5862a8b",
+    "combat": "d4067f27ea5917e0b31211ef7153376d376bfcc52515484aee4d7d433759a43a"
+  },
+  "reviewSha256": "0625ddb060df4a16933d3206b3fbfa7797b192d002d371641800b6b8ce598f40",
+  "webglSha256": "7ddcc799bd6a986fb76a71a7d060cf535f4f0df236d9e5b0430678daf5651eb5"
+}
