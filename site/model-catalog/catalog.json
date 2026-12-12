@@ -1,5 +1,5 @@
 {
-  "revision": "a3dc90207e262641dde48e0021b47b9398985f2a",
+  "revision": "ae44ce0d61bb7acb858e99d012c5182161b84ec3",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4469,13 +4469,13 @@
     },
     "bestiary/hearth_draft": {
       "model": "work/actor-drafts/bestiary/hearth_draft/hearth-draft.glb",
-      "bytes": 175624,
-      "sha256": "f649267103eff97f6260f29fc7a72aa2d51fe34e7e67707eae670ba7824912e2",
+      "bytes": 5288432,
+      "sha256": "262e0b68df2c22a07fc9673b6e6b75d9f6dc2e7ad678ced6cb274ce9f2aee5cc",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "ae44ce0d61bb7acb858e99d012c5182161b84ec3",
+        "timestamp": 1797076224
       }
     },
     "bestiary/bread_mite_swarm": {
@@ -4612,13 +4612,13 @@
     },
     "bestiary/tallow_flutter": {
       "model": "work/actor-drafts/bestiary/tallow_flutter/tallow-flutter.glb",
-      "bytes": 490984,
-      "sha256": "a5eda389d0fd317f31a72a0a04b7f42f07da02d0cd9c928853ad0346bf6c0f4b",
+      "bytes": 7697208,
+      "sha256": "310b6bd68893ac49eb47a0bf653c073dbeda3b919f607a8bfd4922c38bd5dcbd",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "ae44ce0d61bb7acb858e99d012c5182161b84ec3",
+        "timestamp": 1797076224
       }
     },
     "cast/mavis_latch": {

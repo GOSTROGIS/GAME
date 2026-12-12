@@ -63,5 +63,31 @@
       "combat": "519f9da4bc019d167af99d43e9d7c70bc747b55ab5b71a69025fd2e3004a0b12"
     },
     "sheetSha256": "27a60dc3efd73121671b1d0e45ad142b82277bdffaca5e920c7cd0b325a71cc4"
+  },
+  "bestiary/hearth_draft": {
+    "sha256": "262e0b68df2c22a07fc9673b6e6b75d9f6dc2e7ad678ced6cb274ce9f2aee5cc",
+    "portraitSha256": "23851e11b3f0c8288be8ff4ab38c290bc57b987035bff36c2871745f042e097f",
+    "silhouette": "A sloping grate now hangs from two runs of modeled links beneath the soot fingers. The grate swings from its own control. A hooked hand, embers and eye lights carry the gesture through the smoke.",
+    "rear": "A narrower rippled rear mass breaks into wisps. Chain separation and hot coals read from behind. Some horizontal bands remain in the recovered smoke volume.",
+    "views": {
+      "study": "c5578c2c32f40793f88a2b4b380716770d99dcdb57a668c31046fd19f8a44a8f",
+      "side": "350646793d67a9b5aafc914b1e0a0f0352a9caaa495c1a8169fa8312933bd302",
+      "rear": "7dcafe9b1b70d4791a6226b66768214efb667c57a1b72991dc0e8853838c193d",
+      "combat": "e2d85c0be3dcb16bd557287df2c3604bcbcff430d081eaca1d53809ebc82190d"
+    },
+    "sheetSha256": "a4df2a4efff2532477b1f87c12cd52781b22e032dc7382f7e1279221e6736e8a"
+  },
+  "bestiary/tallow_flutter": {
+    "sha256": "310b6bd68893ac49eb47a0bf653c073dbeda3b919f607a8bfd4922c38bd5dcbd",
+    "portraitSha256": "11c4b8bdcc6d8758edbdd2cc81cf3705560ea1e0ef9b03e1a027d53af6ff8441",
+    "silhouette": "Four scalloped leaves carry the dark eyespots, raised veins, hanging wax drops and two combed antennae. The hindwings sweep farther back, with their own hinges.",
+    "rear": "The wax membranes use the reverse painting. Separate upper and lower panels leave air between the folds in profile. The central mantle retains some projection stretching.",
+    "views": {
+      "study": "eb01c6a2963d1ed60f00c35ef911d8404fc1ed8942eed72e8a944e088141a3ad",
+      "side": "7cf088dc3587333d6894fde65f129ee218af009cb32aa43e2a3a3ce31ce35890",
+      "rear": "694acc47dc129eed14fee4000b2a3559e53f4cce5917bebb09a086e77e9caa59",
+      "combat": "034fa510d262630774bfc54ea980aa0b9527f51607acbddd749e0e539d530730"
+    },
+    "sheetSha256": "32ccfd1c6ffa525e99efd237a37568fcb6fff2ceaea2e0ba21974ae9c99be733"
   }
 }

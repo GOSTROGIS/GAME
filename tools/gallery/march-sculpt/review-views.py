@@ -42,9 +42,11 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
         (Vector((0, 0, 1.5)) - l.location).to_track_quat("-Z", "Y").to_euler()
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
-    height = 1.48 if path.name == "mavis_latch" else 1.73
+    height = {"mavis_latch": 1.48, "hearth_draft": 1.56, "tallow_flutter": 0.68}.get(
+        path.name, 1.73
+    )
     p = Vector((0, -0.04, height / 2))
-    c.data.ortho_scale = height * 1.11
+    c.data.ortho_scale = max(height * 1.11, 0.92)
     c.location = (
         p + Vector((math.sin(a), -math.cos(a), 0.12 if name == "combat" else 0.025)) * 3
     )
