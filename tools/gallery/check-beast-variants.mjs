@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        milepost_mimic:['Chalk','White oak','Ochre lichen'],
+        thistle_charger:['Damson horn','Horn rim','Horn furrow','Amber iris','Thorn','Burr','Pollen','Thistle down'],
+        road_ribbon_serpent:['Pitch stripe','Pulled thread','Saffron warp','Mulberry','Mulberry.001'],
         rut_antler:['Polished tine','Old hoof','Autumn iris'],
         wheelcap_weevil:['Bare metal','Iron oxide','Shell','Wet iron'],
         axle_crook:['Ochre ruff','Hooked horn','Claw edge','Golden iris'],

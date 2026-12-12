@@ -6,6 +6,7 @@ from math import sin, cos, pi
 
 sys.path.insert(0, str(Path(__file__).parent))
 from performance import X, Y, Z, Q, V, bake
+from knellfit import refit
 
 rig = bpy.data.objects["Bodil Knell"]
 body = bpy.data.objects["Bodil Knell · bell keeper"]
@@ -36,6 +37,9 @@ for s in ("-1", "1"):
         for v in body.data.vertices
         if any(g.group == group.index and g.weight > 0.99 for g in v.groups)
     )
+
+
+refit(body, rig)
 
 
 def pose(name, t, p, key, beat):

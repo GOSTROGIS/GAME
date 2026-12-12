@@ -4,8 +4,8 @@ import reviews from '../../site/model-catalog/action-reviews.json' with {type:'j
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { slots, fittings, bonuses, loadout, readGear, saveGear } from '../../site/fight/gear.mjs';
-import { encounter, opponents, step } from '../../site/fight/encounter.mjs';
-import { battleStats } from '../../site/fight/stats.mjs';
+import { encounter, fighters, opponents, step } from '../../site/fight/encounter.mjs';
+import { battleStats, beastAnatomy } from '../../site/fight/stats.mjs';
 
 async function documentFor(file){
   const bytes=await readFile(new URL('../../site/fight/assets/'+file+'.glb',import.meta.url));
@@ -86,9 +86,63 @@ for(const gear of outfits){
   for(let frame=0;frame<38;frame++)step(world,{x:0,z:0,attack:!frame},1/60);
   assert.equal(world.enemy.hp,world.enemy.stats.hp-expected.damage);
 }
+const road=await documentFor('road-gear');
+const models=new Map();
+for(const node of road.nodes){
+  const {slot,item}=node.extras;
+  assert(!models.has(item));
+  assert(road.meshes[node.mesh].primitives.length>=2,item);
+  models.set(item,slot);
+}
+assert.equal(models.size,6);
+for(const actor of Object.keys(fighters)){
+  assert.equal(fittings.has(actor),!beastAnatomy(actor),'Check '+actor+' with fit-road-gear.mjs');
+}
+for(const [actor,fitting] of fittings){
+  assert(Object.hasOwn(fighters,actor),actor);
+  if(!fitting.sockets)continue;
+  const {name,sha256}=fighters[actor];
+  assert.equal(name,fitting.name);
+  assert.equal(fitting.region,fighters[actor].region??'Graven March');
+  assert(Math.abs(fitting.yaw-(fighters[actor].yaw??0)*Math.PI/180)<1e-6,actor);
+  assert.equal(fitting.file,'road-gear.glb');
+  const expected=actor==='vesper-cant'
+    ?createHash('sha256').update(await readFile(new URL('../../site/fight/assets/vesper-cant.glb',import.meta.url))).digest('hex')
+    :sha256;
+  assert.equal(fitting.digest,expected,'Re-measure '+actor+' with fit-road-gear.mjs');
+  assert(fitting.center.length===3&&fitting.center.every(Number.isFinite)&&fitting.span>0);
+  const pins=[];
+  for(const {key,items} of fitting.slots){
+    for(const {id} of items.slice(1))assert.equal(models.get(id),key);
+    const sockets=fitting.sockets[key];
+    assert(sockets.length>0&&sockets.length<=(key==='head'?1:2));
+    const joints=new Set();
+    for(const [joint,x,y,z,r,yaw,pitch,index,i] of sockets){
+      assert(joint&&!joints.has(joint));
+      joints.add(joint);
+      assert([x,y,z,r,yaw,pitch].every(Number.isFinite)&&r>0);
+      assert([index,i].every(v=>Number.isInteger(v)&&v>=0));
+      for(const p of pins)assert(Math.hypot(x-p.x,y-p.y,z-p.z)>r+p.r,actor+' has overlapping sockets');
+      pins.push({x,y,z,r});
+    }
+  }
+  const [heads,arms,wrists]=fitting.slots;
+  const choices=new Set();
+  for(const h of heads.items)for(const s of arms.items)for(const w of wrists.items){
+    const gear=bonuses({head:h.id,shoulders:s.id,wrists:w.id},actor);
+    choices.add(JSON.stringify(gear));
+    const {player,enemy}=encounter(actor,{playerId:actor,gear,enemyGear:gear});
+    for(const unit of [player,enemy]){
+      const stats=battleStats(actor,{gear,controlled:unit===player});
+      for(const key of ['hp','damage','weight','speed'])assert.equal(unit.stats[key],stats[key]);
+      assert(stats.hp>0&&stats.speed>0&&stats.damage>0);
+    }
+  }
+  assert.equal(choices.size,27);
+}
 // Each fitted opponent has its own digest, mount points, bonuses and save.
 for(const [actor,fitting] of fittings){
-  if(actor==='bell-warden')continue;
+  if(actor==='bell-warden'||fitting.sockets)continue;
   const outfit=await documentFor(fitting.file.replace(/\.glb$/,''));
   const mounts=new Map();
   for(const node of outfit.nodes){
@@ -183,6 +237,15 @@ assert.deepEqual(readGear('halric_penn','enemy'),postal);
 assert.deepEqual(bonuses(courier,'halric_penn'),{hp:12,damage:3,speed:.27,weight:15});
 assert.deepEqual(bonuses(postal,'halric_penn'),{hp:34,damage:8,speed:-.38,weight:45});
 assert.deepEqual(bonuses(postal,'mavis_latch'),bonuses());
+for(const [id,{sockets,slots}] of fittings){
+  if(!sockets)continue;
+  for(const [role,i] of [['player',1],['enemy',2]]){
+    const kit=Object.fromEntries(slots.map(s=>[s.key,s.items[i].id]));
+    assert(saveGear(id,kit,role));
+    assert.deepEqual(readGear(id,role),kit);
+  }
+  assert.notDeepEqual(readGear(id,'player'),readGear(id,'enemy'));
+}
 cache.set([...cache.keys()][0],'bad data');
 assert.deepEqual(readGear('bell-warden'),loadout());
 delete globalThis.localStorage;

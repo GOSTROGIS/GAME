@@ -8,7 +8,7 @@ March fighters stream individually from the same production revision as their ga
 
 A gold lane fixes its direction as soon as it appears. [Slag Tapper](https://gostrogis.github.io/GAME/fight/?player=slag_tapper&opponent=slag_tapper&player-region=Dunmire&region=Veil%20Coast%20Frontier&player-tier=4&tier=2) shifts the lane sideways between taps. Each early hit deals a fifth of the total damage before rounding. The double blow lands in the middle and deals the remaining share. A missed tap loses its share. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax or sparks will spread in all directions. Your fighter spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
 
-Under **Stats · Growth**, choose **Practice** to set all six ranks immediately. Choose **Earned** and win to earn marks for the selected fighter. Open Growth between fights to compare both fighters, invest marks or refund ranks. Gear affects the wearer’s stats in the next bout. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/GAME/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
+Under **Stats · Growth**, choose **Practice** to set all six ranks immediately. Choose **Earned** and win to earn marks for the selected fighter. Open Growth between fights to compare both fighters, invest marks or refund ranks. Choose **Gear** and select either wearer. A [travelling outfit](TRAVELLING-GEAR.md) has 27 combinations of head, shoulder and wrist pieces. The preview shows how equipment changes health, damage and speed. **Equip** saves the choices for that fighter and side. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/GAME/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
 
 ![Vesper Cant’s independent practice build with all six rank sliders](yard-practice.jpg)
 
@@ -155,6 +155,14 @@ Compare the [player strikes](yard-brick-players.jpg) and [opponent strikes](yard
 [Play as Axle Crook against Wheelcap Weevil](https://gostrogis.github.io/GAME/fight/?player=axle_crook&opponent=wheelcap_weevil). Watch the wheel on its back. Cross the rut while it spins up.
 
 Compare the [player strikes](yard-rut-players.jpg) and [opponent strikes](yard-rut.jpg).
+
+### The false milestone
+
+[Play as Thistle Charger against Milepost Mimic](https://gostrogis.github.io/GAME/fight/?player=thistle_charger&opponent=milepost_mimic). Count the falling chips as the marker rises. There is time to retreat before its hand comes down.
+
+[Play as Dilan Mire against Road Ribbon Serpent](https://gostrogis.github.io/GAME/fight/?player=dilan_mire&opponent=road_ribbon_serpent). The striped folds draw together before the spring. Move across the lane as they open.
+
+Compare the [player strikes](yard-marker-players.jpg) and [opponent strikes](yard-marker.jpg).
 
 ## Bring a reviewed fighter into the yard
 

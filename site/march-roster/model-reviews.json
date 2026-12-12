@@ -13,17 +13,17 @@
     "sheetSha256": "8ea5ace16a2fdf8bd3a42553a4165eda015deffa83e2c0d98bb197ce797c486e"
   },
   "cast/bodil_knell": {
-    "sha256": "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93",
+    "sha256": "23824439f899d35daf766ed2a92feddd58bf1aa1e09d5ab535eaffe482a6084e",
     "portraitSha256": "af839098defb02c024a696236ef6948e5fd999dc843658377ad42c283dd9caff",
-    "silhouette": "Rigid arch, inverted face and free clapper with a delayed return. Six small bells swing off beat. Rebound the cuffs through the forearms and checked contact at the soles in every clip.",
-    "rear": "Separate nape strands, shoulder bindings and long split panels remain readable as she steps. The hanging panels pivot from the arch and do not simulate individual cloth folds.",
+    "silhouette": "The inverted face has sculpted lids and a closed lip. Crossed arches rise from the cuffs, with a clapper in the opening. Each open hand is connected to its wrist beneath a scalloped cuff.",
+    "rear": "The side now shows the depth between two arches and a bracket supporting the small bell. Weathered panels flare beyond the ankles. Stitched crosses and double hems break up the back.",
     "views": {
-      "study": "0428895c611481ee5caeb75870272b80e14df0df128e0c6638ec87f89b28e137",
-      "side": "ef2dbd0f840cd217af2c7b9c5452eb58d676ea8f7dcf6386372606c04b4f0113",
-      "rear": "55cbde1ca2de62e61499e60ede54ec8bd63166d7b5cbd2b703954a0ca90d0971",
-      "combat": "9af68ac8f99729e371d36babb398a1f1ea9855f027b9c2416de657916500861a"
+      "study": "758600edfda95631ac86afcf09b5186edacfc74fdc7a81dc5deab8af443d20eb",
+      "side": "38dfa54b57cdf1b7a273f5b9db1f8c8e3d736dd87fd0373b3c0f9708876e4bb1",
+      "rear": "613da2486a5fa9f47225cf014ea94cfb48b455d924e6090390c55df4f492f3b1",
+      "combat": "e1b99cde2c12f27d02f3a3df5b539395fa893661a9e008d389278a72bb2b88ff"
     },
-    "sheetSha256": "e1a24ce8d4c3303341973e1bcf5abaf2886a9af279d57fa02e4c6ae903e331ef"
+    "sheetSha256": "2c1ff09940a331c8e59aa3d61b3553b6a474924ca3732025418687114b8ff814"
   },
   "cast/alma_tern": {
     "sha256": "c83e3be0d11f90e46354fc4c979f5fd99647379aabc7341b83ef3878a5045f4e",
@@ -2676,5 +2676,83 @@
       "combat": "f098a366c8c46baaad59fe2506dddde950d2357085086661ab460fa3dc11ba21"
     },
     "sheetSha256": "726cde25dac10177d6b85ec2cba09bc78894df3c9f98938d1ee5f06739efe931"
+  },
+  "cast/dilan_mire": {
+    "sha256": "1acd4a3ea1df1cabf7e8b51e70f27d38690ff9da0a81b9da33a3c48cc8b59665",
+    "portraitSha256": "8949fee8a0e4db4e0c36727779b9e8b10aab046b85622e025ca85b439c21b286",
+    "silhouette": "The second bell joins the first. The downbeat on 33 sends a note across the lane on 41.",
+    "rear": "The equipment on the pack remains separate from the two moving bells.",
+    "views": {
+      "study": "9fbfbc78268a304114677c330cd568da0f25506b4664e90591f754b52c802c6c",
+      "side": "6381dd47f446cf538b6be808ae8f86dff23a0a289b9c18969bc3beb3b87f1e8c",
+      "rear": "0015527ea7a977dc639d70e994f6f27cfe6f08344a5f01edc462db9e74f1484e",
+      "combat": "b32acf66596642e4b1a8da9eee3a3b10ad03c9127173cb259037aa20722cde93"
+    },
+    "sheetSha256": "11c7bcc7b7fe307537e7bcb972c37327d19988c5d43efd4d83c67da81f520b91"
+  },
+  "cast/mera_glade": {
+    "sha256": "608575648c482829dedc71fa38d6917ec06056660e397df6f1073ae9e3f7fcfb",
+    "portraitSha256": "adfddfd80736800a7f9b6f222bcae3f2b8f93cfc5eb66b0c4b210ecfc2626808",
+    "silhouette": "The urn pours into a second measure before the cascade on 42.",
+    "rear": "The harness takes the weight of the urn while the arms tip the measure.",
+    "views": {
+      "study": "520f5e9c98272fe3ffa66dc9ac4f7f364ce2f4d3a85613f9f6daeb77b917e39c",
+      "side": "4bde74a59d7c0b83d222e3332f748940621b41ae47bab798a42c289fcbf86e8d",
+      "rear": "133c18fc32065ea92375375ccf6d6b64e42dc64081658dcf63d671ed6431462d",
+      "combat": "c81c057b183c723abebaf84ac38766766c06777282d83594c1702981208d5736"
+    },
+    "sheetSha256": "b94ada38448514979aa30ea93627e93b04db389231393935504aad9772edcf34"
+  },
+  "cast/tollin_fern": {
+    "sha256": "0ef40fae1372ce713768af830b2fe6dfba8967f2a1fcb34e64c36440635b53aa",
+    "portraitSha256": "21759935f720eaef4feee6136bda79d01e48678a064776b9e22ec1102fb471ff",
+    "silhouette": "A loose tuft of wool sails into the lane on 31.",
+    "rear": "The wool and harness hang separately behind the arm pulling the tuft.",
+    "views": {
+      "study": "36dbd663871be66e475a9b605a21298e7b88faf307b9aee9edaed154a8177b37",
+      "side": "ed8e2e843dba99cf772fddf58c09876a50ba9ab8181f12c6a81a625cb11e2a88",
+      "rear": "1077029516d619833db79585c8c88e4e5473e2cbcd5755815418e685f26b7887",
+      "combat": "7b6d2f3d90fd520f5b3b1a8d16da5056d730cfff7c34f7b79a3b668e9fe09af3"
+    },
+    "sheetSha256": "433b12bd848b53fb56bbf2504d31f3801d1da339828677ae2ad3fb52d660bbe7"
+  },
+  "bestiary/milepost_mimic": {
+    "sha256": "155adf2cd5e5839ae05d4836bac6fd905b59932be0b62c69f035f9ff82af3503",
+    "portraitSha256": "3a051d6bc3d79f1d4c12c21a126a836a7a90070c864b9a8c3cbedc17bbb31acb",
+    "silhouette": "Fourteen chips of chalk scatter as the marker unfolds. One knuckle meets the road on 47.",
+    "rear": "The numbered faces flank the column. One heel stays under the raised arch as the stone comes down.",
+    "views": {
+      "study": "4c562c7161ad3933551028f21361238242e26a4a26d5671aae4c4ed50181a0ef",
+      "side": "67bd549b615dd8096dc9e09fbfe9c390b056eefdc2090596485eae1ab62c350e",
+      "rear": "517596478ca9424be1bcc4328072a9c42b116e1a2e4a4c8db84f25724fbcea9d",
+      "combat": "93cae5cdff8081c71ae412388da71b1a07501d4723db0a4e034b82aa837198e1"
+    },
+    "sheetSha256": "7ece781dae74891f575e0948c3d3bfd096dfabd24b39deecdb37a304f71f7eed"
+  },
+  "bestiary/thistle_charger": {
+    "sha256": "11f8620b9581718ac7e7f3f82f712c2ec8208f6eb5f721d1507bb955d5752292",
+    "portraitSha256": "e7bf8fe8cd47320a1309ee1399735fa0713ebe7d85c46617632cb45c5cc024c2",
+    "silhouette": "The burrs shiver as the horns lower for the charge on 34.",
+    "rear": "The long cords hang clear of the purple flower heads as the horns dip.",
+    "views": {
+      "study": "a7f75dceeb0c024e8551d1793004a54e219cee4b32fb91f3c95ed25ada5a7e76",
+      "side": "d8cb76950cec97e522b59984ce0bd0c617a21966cab5b56186b9ed0ad4f5d726",
+      "rear": "49948b844763365e639576062bf11c1cd04bf0cf84468cd4e3598eb1eae730a5",
+      "combat": "9b627b2cb31e9f4411356cf674602c1456b3519e8d6febf8719692237a29e356"
+    },
+    "sheetSha256": "aa1affaff68dd0304e997bde251f71072692a9fadbf27f3804c2c726e70fa5ad"
+  },
+  "bestiary/road_ribbon_serpent": {
+    "sha256": "57dfe80fb56b610f58a10b52b8c139a020884e2e02ded68b52ce7952ae49c37d",
+    "portraitSha256": "c222e41c485c6d6bd60bbac95a20a1f33f6eb976d8d31f7437b9b6525374dc2c",
+    "silhouette": "The cloth pulls taut. Its head reaches the center on 39 without stretching the raised coil.",
+    "rear": "The yellow bands wrap the outer coil and align across the fold, with loose threads on each edge.",
+    "views": {
+      "study": "e98d2f42f1488eb94d896241eba5136bb124fa948ef42fc5131ee6fb2968ec15",
+      "side": "17f3b73b299dcf7959bf0fec2408b383e92b745b46a3f412b78a5107ae268fa2",
+      "rear": "b228fa419c6bf7cdf193740645075d5085d7d7274c15d5a72cb5bc85b9c77a4b",
+      "combat": "5af4c80f4022654139bd328d7b1580cd2e0153b2b4f35f28c3404077b2d9556f"
+    },
+    "sheetSha256": "14524a60cd2bf93583d48141aeccfdccd0945601dd9648659724b7ef112831c1"
   }
 }

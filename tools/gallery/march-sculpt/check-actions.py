@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "dilan_mire": (108, 42, 70, 22, 82, 62),
+    "mera_glade": (132, 46, 78, 21, 101, 70),
+    "tollin_fern": (106, 34, 58, 19, 74, 60),
+    "milepost_mimic": (108, 38, 74, 20, 72, 64),
+    "thistle_charger": (104, 28, 78, 20, 80, 58),
+    "road_ribbon_serpent": (102, 40, 72, 19, 80, 60),
     "borin_dace": (129, 42, 76, 21, 98, 67),
     "clara_tuff": (102, 36, 54, 18, 76, 58),
     "asha_burr": (92, 36, 56, 18, 76, 56),
@@ -247,6 +253,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "dilan_mire",
+    "mera_glade",
+    "tollin_fern",
+    "milepost_mimic",
+    "thistle_charger",
+    "road_ribbon_serpent",
     "borin_dace",
     "clara_tuff",
     "asha_burr",
@@ -476,6 +488,9 @@ else:
 
 
 grips = {
+    "dilan_mire": [("Hand.-1", "Pair"), ("Hand.1", "Lead")],
+    "mera_glade": [("Hand.1", "Implement"), ("Hand.-1", "Left grip")],
+    "tollin_fern": [("Hand.1", "Implement"), ("Hand.-1", "Pull")],
     "borin_dace": [("Hand.1", "Implement"), ("Hand.-1", "Pull")],
     "clara_tuff": [("Hand.-1", "Implement"), ("Hand.1", "Wring")],
     "asha_burr": [("Hand.-1", "Last")],
@@ -3405,6 +3420,82 @@ for name, count in timings.items():
             assert tip[:, 1].argmin() == 34
             assert abs(tip[34, 0]) < 0.07 and tip[34, 1] < -1.69
 
+    if actor == "dilan_mire" and name == "Attack":
+        hit = np.array(frames[41]["Note.0"]).reshape(4, 4)
+        assert np.max(abs(hit[:3, 3] - [0, -1.71, 1.14])) < 0.002
+        assert "Clapper" in moving and all(f"Note.{i}" in moving for i in range(4))
+        for side in (-1, 1):
+            line = np.array([f[f"Twin.{side}"] for f in frames]).reshape(-1, 4, 4)
+            bell = np.array([f[f"Ringer.{side}"] for f in frames]).reshape(-1, 4, 4)
+            assert (
+                np.ptp(np.linalg.norm(line[:, :3, 3] - bell[:, :3, 3], axis=1)) < 0.001
+            )
+            swing = (np.linalg.inv(line) @ bell)[:, :3, :3]
+            assert np.max(np.abs(swing - swing[0])) > 0.5
+
+    if actor == "milepost_mimic" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        b = 0.55850536
+        hand = track("Arm.-1.Digits")[:, :3, 3]
+        x = hand[:, 0] * np.cos(b) + hand[:, 1] * np.sin(b)
+        d = hand[:, 0] * np.sin(b) - hand[:, 1] * np.cos(b)
+        print("Slam", d.argmax(), x[47], d[47], hand[47, 2], hand[32, 2])
+        chalk = track("Chalk.0")
+        print("Chalk", chalk[[0, 10, 24, 31], 2, 3])
+        assert d.argmax() == 47 and abs(x[47]) < 0.025 and d[47] > 2.12
+        assert hand[32, 2] > 1.446 and hand[47, 2] < 0.19
+        assert chalk[10, 2, 3] - chalk[24, 2, 3] > 2
+        foot = track("Leg.1.Heel")
+        assert np.max(abs(foot - foot[0])) < 1e-4
+        mesh = bodies[0][0]
+        low = 10
+        for n in ("Arm.-1.Palm", "Arm.-1.Digits"):
+            g = mesh.vertex_groups[n].index
+            verts = np.array(
+                [
+                    [*v.co, 1]
+                    for v in mesh.data.vertices
+                    if any(w.group == g for w in v.groups)
+                ]
+            )
+            arm = track(n)
+            row = (arm[47] @ np.linalg.inv(arm[0]))[2, :]
+            low = min(low, (verts @ row).min())
+        assert abs(low - 0.002) < 1e-4
+
+    if actor == "thistle_charger" and name == "Attack":
+
+        def ram(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        burr = ram("Burr.0.1")[4:21, :3, :3]
+        assert np.linalg.norm(np.diff(burr, axis=0), axis=(1, 2)).sum() > 8
+        head = ram("Head")[:, :3, 3]
+        assert head[0, 2] - head[22, 2] > 0.43 and head[34, 1] < -1.93
+        assert head[:, 1].argmin() == 34 and head[44, 2] - head[34, 2] > 0.78
+        for end in ("Fore", "Hind"):
+            for side in (-1, 1):
+                hoof = ram(f"{end}.{side}.Foot")[:, :3, 3]
+                assert np.ptp(hoof[:17], axis=0).max() < 1e-4
+                assert np.ptp(hoof[34:42], axis=0).max() < 1e-4
+                assert hoof[0, 1] - hoof[34, 1] > 0.799
+
+    if actor == "road_ribbon_serpent":
+
+        def trace(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)[:, :3, 3]
+
+        chain = np.array([trace(f"Warp.{i}") for i in range(15, 25)] + [trace("Head")])
+        span = np.linalg.norm(np.diff(chain, axis=0), axis=2)
+        assert np.max(np.ptp(span, axis=1)) < 0.0001
+        if name == "Attack":
+            tip = chain[-1]
+            assert tip[:, 1].argmin() == 39 and abs(tip[39, 0]) < 0.001
+            assert tip[39, 1] < -1.72 and 1.02 < tip[39, 2] < 1.04
+            assert tip[20, 1] > -0.20 and tip[20, 2] < 1.26
     if actor == "borin_dace":
         if name != "Move":
             assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
@@ -3414,3 +3505,13 @@ for name, count in timings.items():
             assert tip[:, 1].argmin() == 38
             assert abs(tip[38, 0]) < 0.06 and tip[38, 1] < -1.5
             assert 0.29 < tip[38, 2] < 0.34
+
+    if actor == "mera_glade":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            wave = np.array([f["Cascade"] for f in frames]).reshape(-1, 4, 4)
+            tip = wave[:, :3, 3]
+            assert tip[:, 1].argmin() == 42
+            assert abs(tip[42, 0]) < 0.06 and tip[42, 1] < -1.61
+            assert 0.94 < tip[42, 2] < 1.08

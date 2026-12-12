@@ -1,5 +1,5 @@
 {
-  "revision": "b78f9b198937162a56e532813e17c203279a8323",
+  "revision": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4788,13 +4788,13 @@
     },
     "cast/bodil_knell": {
       "model": "work/actor-drafts/cast/bodil_knell/bodil-knell.glb",
-      "bytes": 5098428,
-      "sha256": "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93",
+      "bytes": 11458716,
+      "sha256": "23824439f899d35daf766ed2a92feddd58bf1aa1e09d5ab535eaffe482a6084e",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "c0b6536c5ca0eeb16b9d71cab9d0481f20ca3492",
-        "timestamp": 1797081990
+        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
+        "timestamp": 1797116955
       }
     },
     "cast/davo_keel": {
@@ -6665,6 +6665,72 @@
       "studio": {
         "commit": "b78f9b198937162a56e532813e17c203279a8323",
         "timestamp": 1797116201
+      }
+    },
+    "cast/dilan_mire": {
+      "model": "work/actor-drafts/cast/dilan_mire/dilan-mire.glb",
+      "bytes": 10058732,
+      "sha256": "1acd4a3ea1df1cabf7e8b51e70f27d38690ff9da0a81b9da33a3c48cc8b59665",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
+        "timestamp": 1797116955
+      }
+    },
+    "cast/mera_glade": {
+      "model": "work/actor-drafts/cast/mera_glade/mera-glade.glb",
+      "bytes": 9835316,
+      "sha256": "608575648c482829dedc71fa38d6917ec06056660e397df6f1073ae9e3f7fcfb",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
+        "timestamp": 1797116955
+      }
+    },
+    "cast/tollin_fern": {
+      "model": "work/actor-drafts/cast/tollin_fern/tollin-fern.glb",
+      "bytes": 24049868,
+      "sha256": "0ef40fae1372ce713768af830b2fe6dfba8967f2a1fcb34e64c36440635b53aa",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
+        "timestamp": 1797116955
+      }
+    },
+    "bestiary/milepost_mimic": {
+      "model": "work/actor-drafts/bestiary/milepost_mimic/milepost-mimic.glb",
+      "bytes": 7936092,
+      "sha256": "155adf2cd5e5839ae05d4836bac6fd905b59932be0b62c69f035f9ff82af3503",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
+        "timestamp": 1797116955
+      }
+    },
+    "bestiary/thistle_charger": {
+      "model": "work/actor-drafts/bestiary/thistle_charger/thistle-charger.glb",
+      "bytes": 14835608,
+      "sha256": "11f8620b9581718ac7e7f3f82f712c2ec8208f6eb5f721d1507bb955d5752292",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
+        "timestamp": 1797116955
+      }
+    },
+    "bestiary/road_ribbon_serpent": {
+      "model": "work/actor-drafts/bestiary/road_ribbon_serpent/road-ribbon-serpent.glb",
+      "bytes": 6090172,
+      "sha256": "57dfe80fb56b610f58a10b52b8c139a020884e2e02ded68b52ce7952ae49c37d",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
+        "timestamp": 1797116955
       }
     }
   }

@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  dilan_mire: [41, 2.47, 0, 2.19, 'Two pack bells rise together. Sidestep the bronze rings.', .74],
+  mera_glade: [42, 2.44, 0, 2.17, 'The measure fills. Step out of the stream of cold tea.', .73],
+  tollin_fern: [31, 2.07, 0, 2.2, 'Tollin pulls a tuft free. Move past the flying wool.', .61],
+  milepost_mimic: [47, 2.99, 32, 3.14, 'Chalk flakes off the stone. Retreat before the legs unfold.', 1.06],
+  thistle_charger: [34, 2.73, 0, 1.92, 'The purple burrs shiver. Cross the hoofprints before the charge.', .67],
+  road_ribbon_serpent: [39, 2.43, 0, 1.69, 'The ribbon pulls straight. Sidestep the spring.', .54],
   asha_burr: [31, 2.5, 0, 2.15, 'Asha lifts the cobbler’s stick. Back out of the sweep.', .83],
   borin_dace: [38, 2.59, 0, 2.22, 'The spare wheel turns. Cross its path.', .56],
   clara_tuff: [28, 1.67, 0, 2.18, 'The stone comes to the shoulder. Sidestep the shove.', .76],

@@ -1,3 +1,4 @@
+import sockets from './road-sockets.json' with {type:'json'};
 // Gear is held separately from earned growth. Switching pieces never spends a level.
 export const slots = [
   {key:'head', label:'Head', items:[
@@ -125,6 +126,35 @@ export const fittings=new Map([
     ]}
   ]}]
 ]);
+
+// These ceremonial fastenings come from the same travelling makers. Each
+// wearer has separate socket measurements and retains their original attire.
+const travellingSlots=[
+  {key:'head',label:'Head',items:[
+    {id:'plain',name:'Original headdress'},
+    {id:'plumes',name:'Swift plumes',hp:6,speed:.12,weight:4},
+    {id:'daywheel',name:'Wheel of noon',damage:5,hp:-4,speed:-.06,weight:10}
+  ]},
+  {key:'shoulders',label:'Shoulders',items:[
+    {id:'unfastened',name:'Original shoulders'},
+    {id:'silkmoth',name:'Silkmoth clasp',speed:.27,hp:-6,weight:7},
+    {id:'pavise',name:'Procession scales',hp:23,speed:-.21,weight:22}
+  ]},
+  {key:'wrists',label:'Wrists',items:[
+    {id:'unsealed',name:'Original sleeves'},
+    {id:'waxseal',name:'Courier seal',damage:2,speed:.05,weight:4},
+    {id:'tideclock',name:'Tide clock',damage:6,speed:-.12,weight:12}
+  ]}
+];
+const enamels={
+  'The Graven Road':0x438581,Hearthmere:0x348d79,Dunmire:0x88934a,Cinderward:0xc95732,'Hollow Abbey':0x8170ab,
+  'Salt Waste Frontier':0x469ab7,'Veil Coast Frontier':0x3870a8,Gloamharbor:0x267677,
+  'Hearthmere Underways':0xb16a45,'Graven March':0x984960
+};
+for(const [id,row] of Object.entries(sockets)){
+  if(fittings.has(id))continue;
+  fittings.set(id,{...row,local:id==='vesper-cant',file:'road-gear.glb',slots:travellingSlots,enamel:enamels[row.region]??0x357f80});
+}
 
 export function loadout(input,id=wardenId) {
   const {slots}=fittings.get(id)??fittings.get(wardenId);

@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { fittings } from '../../site/fight/gear.mjs';
 import { copyFile,mkdir,readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
@@ -25,6 +26,8 @@ export async function publishFight(root,out){
         }
       }
       if(name.endsWith('vesper-cant.glb')){
+        if(createHash('sha256').update(bytes).digest('hex')!==fittings.get('vesper-cant')?.digest)
+          throw Error('Refit Vesper Cant to the bundled model');
         const attack=doc.animations.find(a=>a.name==='Attack');
         const moving=new Set(attack.channels.filter(c=>c.target.path==='rotation').map(c=>doc.nodes[c.target.node].name));
         if(!['wing.L','wing.R','wingtip.L','wingtip.R'].every(n=>moving.has(n)))throw Error('Vesper attack lacks independently animated wings');
@@ -32,7 +35,7 @@ export async function publishFight(root,out){
     }
     await copyFile(resolve(src,name),resolve(dest,name));
   }
-  for(const {file} of fittings.values()){
+  for(const file of new Set(Array.from(fittings.values(),f=>f.file))){
     const name='assets/'+file;
     const gear=await readFile(resolve(src,name));
     if(gear.toString('ascii',0,4)!=='glTF'||gear.readUInt32LE(8)!==gear.length)

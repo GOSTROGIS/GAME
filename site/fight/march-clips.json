@@ -560,6 +560,17 @@
       "Yield": 62
     }
   },
+  "155adf2cd5e5839ae05d4836bac6fd905b59932be0b62c69f035f9ff82af3503": {
+    "key": "bestiary/milepost_mimic",
+    "frames": {
+      "Idle": 108,
+      "Move": 38,
+      "Attack": 74,
+      "Hit": 20,
+      "Victory": 72,
+      "Yield": 64
+    }
+  },
   "0844b217eed3e67160961cd91ffab1a4c967ddd0ee6408833affae3b5a08d0e9": {
     "key": "bestiary/mire_bucket_crab",
     "frames": {
@@ -734,6 +745,17 @@
       "Hit": 22,
       "Victory": 80,
       "Yield": 58
+    }
+  },
+  "57dfe80fb56b610f58a10b52b8c139a020884e2e02ded68b52ce7952ae49c37d": {
+    "key": "bestiary/road_ribbon_serpent",
+    "frames": {
+      "Idle": 102,
+      "Move": 40,
+      "Attack": 72,
+      "Hit": 19,
+      "Victory": 80,
+      "Yield": 60
     }
   },
   "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf": {
@@ -1000,6 +1022,17 @@
       "Yield": 62
     }
   },
+  "11f8620b9581718ac7e7f3f82f712c2ec8208f6eb5f721d1507bb955d5752292": {
+    "key": "bestiary/thistle_charger",
+    "frames": {
+      "Idle": 104,
+      "Move": 28,
+      "Attack": 78,
+      "Hit": 20,
+      "Victory": 80,
+      "Yield": 58
+    }
+  },
   "a68d0a83aaf5bb3e9737d75585a7a130e6f710e6654db79c473e2280afe967ef": {
     "key": "bestiary/threadbare_mouser",
     "frames": {
@@ -1176,7 +1209,7 @@
       "Yield": 36
     }
   },
-  "0a9ba108e13ce823b1b98e1b39540319d870f2552a69eafe49db694975c70a93": {
+  "23824439f899d35daf766ed2a92feddd58bf1aa1e09d5ab535eaffe482a6084e": {
     "key": "cast/bodil_knell",
     "frames": {
       "Idle": 96,
@@ -1361,6 +1394,17 @@
       "Hit": 18,
       "Victory": 76,
       "Yield": 52
+    }
+  },
+  "1acd4a3ea1df1cabf7e8b51e70f27d38690ff9da0a81b9da33a3c48cc8b59665": {
+    "key": "cast/dilan_mire",
+    "frames": {
+      "Idle": 108,
+      "Move": 42,
+      "Attack": 70,
+      "Hit": 22,
+      "Victory": 82,
+      "Yield": 62
     }
   },
   "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8": {
@@ -1858,6 +1902,17 @@
       "Yield": 42
     }
   },
+  "608575648c482829dedc71fa38d6917ec06056660e397df6f1073ae9e3f7fcfb": {
+    "key": "cast/mera_glade",
+    "frames": {
+      "Idle": 132,
+      "Move": 46,
+      "Attack": 78,
+      "Hit": 21,
+      "Victory": 101,
+      "Yield": 70
+    }
+  },
   "f4fb5586317b7bc97456fd0ede7adfd456f53190105aa6bb391c794ee8c75183": {
     "key": "cast/mila_thrum",
     "frames": {
@@ -2263,6 +2318,17 @@
       "Hit": 18,
       "Victory": 74,
       "Yield": 54
+    }
+  },
+  "0ef40fae1372ce713768af830b2fe6dfba8967f2a1fcb34e64c36440635b53aa": {
+    "key": "cast/tollin_fern",
+    "frames": {
+      "Idle": 106,
+      "Move": 34,
+      "Attack": 58,
+      "Hit": 19,
+      "Victory": 74,
+      "Yield": 60
     }
   },
   "4fe8ba64cf3b2f25e0176e9344e32d52de343aaa57a3d16c1b548d9bd3b8b980": {

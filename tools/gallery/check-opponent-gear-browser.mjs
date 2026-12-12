@@ -13,6 +13,7 @@ try{
     ['perrin_lark',process.argv[5],['chalk','tracing','rule'],['epitaph','pediment','type'],109,132],
     ['kell_oren',process.argv[6],['harvest','sheaf','haycord'],['crown','granary','tally'],113,134],
     ['mavis_latch',process.argv[7],['porter','valance','guest'],['wardkey','keep','knock'],116,136],
+    ['aden_gull',process.argv[9],['plumes','unfastened','waxseal'],['daywheel','pavise','tideclock'],106,119],
     ['halric_penn',process.argv[8],['courier','waxcloth','dispatch'],['lockbox','letterplate','sealpress'],112,134]
   ];
   const selected=actors.filter(([actor])=>!process.env.YARD_TEST_ACTOR||actor===process.env.YARD_TEST_ACTOR);
@@ -76,7 +77,10 @@ try{
     await page.selectOption('#opponent','vesper-cant');
     await ready();
     await act(gear);
-    assert.equal(await slot('wearer').locator('option').count(),1);
+    assert.equal(await slot('wearer').locator('option').count(),2);
+    await slot('wearer').selectOption('vesper-cant');
+    assert.equal(await slot('head').inputValue(),'plain');
+    await slot('wearer').selectOption('bell-warden');
     assert.equal(await slot('head').inputValue(),'reed');
     await act(dialog.locator('.cancel'));
     await page.selectOption('#opponent',actor);

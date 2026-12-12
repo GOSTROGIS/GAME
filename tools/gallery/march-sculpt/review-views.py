@@ -983,6 +983,30 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             "combat": (0.676, 0.309),
         }[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "thistle_charger":
+        p = Vector((0, -0.466, 0.93) if name == "combat" else (0, -0.091, 0.949))
+        c.data.ortho_scale = 4.067 if name == "combat" else 2.938
+        a, z = {
+            "front": (0.595, 0.175),
+            "side": (1.57, 0.16),
+            "rear": (2.97, 0.255),
+            "combat": (0.924, 0.203),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "milepost_mimic":
+        p = Vector((0.064, -0.067, 1.477))
+        c.data.ortho_scale = 3.883
+        a = {"front": 0.574, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        if path.name == "gravel_fan_moth":
+            a = {"front": 0.973, "side": 1.57, "rear": 3.243, "combat": -0.728}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.129)) * 3
+    if path.name == "road_ribbon_serpent":
+        p = Vector((0, 0, 0.798))
+        c.data.ortho_scale = 2.492
+        a = {"front": 0.574, "side": 1.57, "rear": 3.563, "combat": -0.728}[name]
+        if path.name == "gravel_fan_moth":
+            a = {"front": 0.973, "side": 1.57, "rear": 3.243, "combat": -0.728}[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.241)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

@@ -3,8 +3,40 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone } from 'three/addons/utils/SkeletonUtils.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-export async function pieces({file},digest){
+// Each disk, plume or seal has a stem at the origin of its Blender mesh.
+// Place that stem on the measured surface and orient its face outwards.
+export function pinPieces(templates,fitting,digest){
+  if(digest!==fitting.digest)throw Error('Re-measure the sockets for '+fitting.name);
+  const parts=[];
+  for(const source of templates){
+    const {item,slot}=source.userData;
+    const mounts=fitting.sockets[slot];
+    if(!mounts?.length||!fitting.slots.find(s=>s.key===slot)?.items.some(i=>i.id===item))
+      throw Error('Unknown fastening '+item);
+    source.traverse(o=>{
+      if(o.material?.name==='March enamel'||o.material?.name==='March velvet'){
+        o.material.color.setHex(fitting.enamel);
+        if(o.material.name==='March velvet')o.material.color.multiplyScalar(.38);
+      }
+    });
+    for(const [bone,x,y,z,radius,yaw,pitch] of mounts){
+      const piece=source.clone();
+      piece.userData={item,bone,fit:digest};
+      piece.position.set(x,y,z);
+      piece.rotation.set(-pitch,yaw,0,'YXZ');
+      piece.scale.setScalar(radius);
+      piece.updateMatrix();
+      parts.push(piece);
+    }
+  }
+  return parts;
+}
+
+export async function pieces(fitting,digest){
+  const {file}=fitting;
   const {scene}=await new GLTFLoader().loadAsync('assets/'+file);
+  // Vesper's bundled model is verified against the local bytes at build time.
+  if(fitting.sockets)return pinPieces(scene.children,fitting,fitting.local&&digest===undefined?fitting.digest:digest);
   if(digest&&scene.children.some(piece=>piece.userData.fit!==digest)) throw Error('Gear needs refitting for this model');
   return scene.children;
 }
@@ -12,12 +44,13 @@ export async function pieces({file},digest){
 // The Blender pieces and the body share a mesh-local origin. The glTF inverse
 // binds include the arena placement, but the game scales the outer scene again.
 // Compose only the original placement, independent of animation or world scale.
-export function fit(model, pieces, {slots}) {
+export function fit(model, pieces, {slots,sockets}) {
   let skin;
   model.traverse(o=>{if(!skin && o.isSkinnedMesh)skin=o;});
   if(!skin) throw Error('Missing gear rig');
   const rest=new T.Matrix4();
-  for(let o=skin; o!==model; o=o.parent) rest.premultiply(o.matrix);
+  // Shared pins already include the skinned mesh placement in their measurements.
+  if(!sockets)for(let o=skin; o!==model; o=o.parent)rest.premultiply(o.matrix);
   const {bones,boneInverses}=skin.skeleton;
   const attachments=pieces.map(piece=>{
     const {bone,item}=piece.userData;
@@ -48,7 +81,7 @@ export function preview(model, parts, fitting){
   stand.scale.setScalar(1);
   stand.position.fromArray(fitting.center).negate();
   const apply=fit(stand,parts,fitting);
-  return {stand,apply,span:fitting.span,dispose(){
+  return {stand,apply,span:fitting.span,facing:fitting.yaw??0,dispose(){
     stand.traverse(o=>o.skeleton?.dispose());
   }};
 }
@@ -67,7 +100,7 @@ export function turntable(){
   camera.position.set(0,.26,2);
   camera.lookAt(0,0,0);
   let renderer;
-  return (canvas,{stand,apply,span},equipment,yaw)=>{
+  return (canvas,{stand,apply,span,facing},equipment,yaw)=>{
     if(!renderer){
       renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true});
       renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
@@ -89,7 +122,7 @@ export function turntable(){
     camera.right=half*w/h;
     camera.left=-camera.right;
     camera.updateProjectionMatrix();
-    turntable.rotation.y=yaw;
+    turntable.rotation.y=yaw-facing;
     turntable.add(stand);
     try{ renderer.render(scene,camera); }finally{ turntable.remove(stand); }
   };

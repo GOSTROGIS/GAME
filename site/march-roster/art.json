@@ -1234,5 +1234,41 @@
     "panel": 3,
     "sha256": "62486e4da2414ca8de72bf9d0a1535491fa0e8b6e0f0c29a0a7e956dbb803cf5",
     "sourceSha256": "14995f0142b5ce0041bc7e9f42b015ec6fc7673c06c30ba702f4ebb3abf9d169"
+  },
+  "dilan_mire": {
+    "folio": 47,
+    "panel": 2,
+    "sha256": "8949fee8a0e4db4e0c36727779b9e8b10aab046b85622e025ca85b439c21b286",
+    "sourceSha256": "14995f0142b5ce0041bc7e9f42b015ec6fc7673c06c30ba702f4ebb3abf9d169"
+  },
+  "mera_glade": {
+    "folio": 48,
+    "panel": 1,
+    "sha256": "adfddfd80736800a7f9b6f222bcae3f2b8f93cfc5eb66b0c4b210ecfc2626808",
+    "sourceSha256": "59749c80303c34ddaffdb83825a803da52e3214da93865caf4e862c66c54b7c5"
+  },
+  "tollin_fern": {
+    "folio": 48,
+    "panel": 2,
+    "sha256": "21759935f720eaef4feee6136bda79d01e48678a064776b9e22ec1102fb471ff",
+    "sourceSha256": "59749c80303c34ddaffdb83825a803da52e3214da93865caf4e862c66c54b7c5"
+  },
+  "milepost_mimic": {
+    "folio": 47,
+    "panel": 4,
+    "sha256": "3a051d6bc3d79f1d4c12c21a126a836a7a90070c864b9a8c3cbedc17bbb31acb",
+    "sourceSha256": "14995f0142b5ce0041bc7e9f42b015ec6fc7673c06c30ba702f4ebb3abf9d169"
+  },
+  "thistle_charger": {
+    "folio": 48,
+    "panel": 3,
+    "sha256": "e7bf8fe8cd47320a1309ee1399735fa0713ebe7d85c46617632cb45c5cc024c2",
+    "sourceSha256": "59749c80303c34ddaffdb83825a803da52e3214da93865caf4e862c66c54b7c5"
+  },
+  "road_ribbon_serpent": {
+    "folio": 48,
+    "panel": 4,
+    "sha256": "c222e41c485c6d6bd60bbac95a20a1f33f6eb976d8d31f7437b9b6525374dc2c",
+    "sourceSha256": "59749c80303c34ddaffdb83825a803da52e3214da93865caf4e862c66c54b7c5"
   }
 }
