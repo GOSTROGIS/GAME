@@ -31759,8 +31759,8 @@
       "sha256": "0ac1f6d8b4b50590f51c3ab1e7f6f77a4b9f664cd786c1849bccb45e04a94740"
     },
     "work/actor-drafts/cast/mira_croft/mira-croft.glb": {
-      "bytes": 905140,
-      "sha256": "dfc509ebe9c55eeb41e540fdc376145d43844335d42be92cf9545f50046ccdb3"
+      "bytes": 7821748,
+      "sha256": "bd661a79c5fce0efb9d6174b694d3b25ffd544e3caca591397fda5eef51958ac"
     },
     "work/actor-drafts/cast/mira_croft/individual-design-views/concept.webp": {
       "bytes": 157728,
@@ -31775,20 +31775,20 @@
       "sha256": "5b28707c7f1e7a75ecb6070aacec8834c24bd1629bafdd0b10c084cce686cd0c"
     },
     "work/actor-drafts/cast/mira_croft/individual-design-views/side.webp": {
-      "bytes": 7292,
-      "sha256": "0dbb5f2ece2f77fe09cc5f55894bfb2ba2da986df9bedd42a64ff97f5201230a"
+      "bytes": 76898,
+      "sha256": "4f0ebcacbd5a53efabcf384a5f441a78687506c285251bfca34c9c3a67e4ff13"
     },
     "work/actor-drafts/cast/mira_croft/individual-design-views/rear.webp": {
-      "bytes": 9418,
-      "sha256": "f048e6ee807a4a976eb8376f2d84bd76f54113244254c3300127f86d30a36b6e"
+      "bytes": 72076,
+      "sha256": "dd61b5f6b50dc4894e809aa844e092b76a6142111713cd0be7a2c32661079fe3"
     },
     "work/actor-drafts/cast/mira_croft/individual-design-views/combat.webp": {
-      "bytes": 9890,
-      "sha256": "f91fefd0b480c088d6b8ff8d0895cca89513527f7f36c7320ec92bda2dc8d009"
+      "bytes": 71120,
+      "sha256": "558a193d09238bf170ca5ba62e1c8d0f6edd9120f77c9bd9a20fb824818715c8"
     },
     "work/actor-drafts/cast/fenn_kiver/fenn-kiver.glb": {
-      "bytes": 872300,
-      "sha256": "f0af2aef58fd060e48975e0be4ad03c137367fc499e028154eb0c3959a062a6c"
+      "bytes": 7296732,
+      "sha256": "0be55301966bfd7e7d6cc3341f65069e9275398982b43276ca9e487632386e72"
     },
     "work/actor-drafts/cast/fenn_kiver/individual-design-views/concept.webp": {
       "bytes": 121852,
@@ -31803,16 +31803,16 @@
       "sha256": "9968401d96550ae7b58debd203550bc77ca1f4712659c33735d0ad7e3a41900f"
     },
     "work/actor-drafts/cast/fenn_kiver/individual-design-views/side.webp": {
-      "bytes": 6718,
-      "sha256": "e8248518ea140d3cd052ffa4e59d1606fe824fb8992ca85a100408c6f182b74b"
+      "bytes": 52292,
+      "sha256": "73730946d33236fbc8c4d8c3e255aa729e461b0237b2130c9803880e92c18e21"
     },
     "work/actor-drafts/cast/fenn_kiver/individual-design-views/rear.webp": {
-      "bytes": 7546,
-      "sha256": "19aeba9a1911d948fb46e8477064612fbf90dcc5f516c79712d15fa0a7c4fa9d"
+      "bytes": 58624,
+      "sha256": "3699c4bd6b6c7f085fe6fcb1bd4f09a0ca52759113f5c1e36c06b08c9cbb9ab0"
     },
     "work/actor-drafts/cast/fenn_kiver/individual-design-views/combat.webp": {
-      "bytes": 8682,
-      "sha256": "b39c5c119367c6b28c07cc9b2c3f32a21be99ee0119f3020ab4e5302c3b440a9"
+      "bytes": 54382,
+      "sha256": "2f2bfc96c35791ab0d2e3631dbdea590253ccca58e77c679bb1acb8bb5145908"
     },
     "work/actor-drafts/bestiary/hearth_draft/hearth-draft.glb": {
       "bytes": 5288432,
@@ -32855,12 +32855,12 @@
       "sha256": "3e2620205b44a7f5f524fd8ded3011c9c87e81e3c1e68971f2c6e8274e3add6b"
     },
     "work/actor-drafts/cast/mira_croft/webgl-pose-review.json": {
-      "bytes": 322,
-      "sha256": "f5bbaeff54f0e84f4704abb4d62342577865cf9c9bdc7e8aed1daf9d89abc994"
+      "bytes": 311,
+      "sha256": "207d9d931febb288e024aa505a01a4f805890119d37a485f222b931618bafc08"
     },
     "work/actor-drafts/cast/fenn_kiver/webgl-pose-review.json": {
-      "bytes": 322,
-      "sha256": "70075d5aee4be22022e7789c20e2d2fa8bc0382d4fc6b63a11fc8adcc51b2d83"
+      "bytes": 311,
+      "sha256": "ed99f2f23e760a4a84aacc73e6d843aa0d66f3439ae852936fba9158e6a603ce"
     },
     "work/actor-drafts/bestiary/hearth_draft/webgl-pose-review.json": {
       "bytes": 311,
@@ -35321,6 +35321,30 @@
     "work/actor-drafts/bestiary/tallow_flutter/individual-design-views/front.webp": {
       "bytes": 92566,
       "sha256": "eb01c6a2963d1ed60f00c35ef911d8404fc1ed8942eed72e8a944e088141a3ad"
+    },
+    "work/actor-drafts/cast/mira_croft/visual-release.json": {
+      "bytes": 430,
+      "sha256": "4f38bb60ea0ce2e45732a12478e0b090d82b1f2491037c90e9ddc3390cc16ba4"
+    },
+    "work/actor-drafts/cast/mira_croft/submission.json": {
+      "bytes": 733,
+      "sha256": "d0d9b59e7b84bf4a5d01ca15840cc6dbd4350898f1cdca04c15b19e2fd851e11"
+    },
+    "work/actor-drafts/cast/mira_croft/individual-design-views/front.webp": {
+      "bytes": 80996,
+      "sha256": "5e48372e006febd4a142b328738c10b6d110ddee3bc6c91c4a80ce50461630b1"
+    },
+    "work/actor-drafts/cast/fenn_kiver/visual-release.json": {
+      "bytes": 405,
+      "sha256": "608dc41466f441ce9dd91a92a5d724edb11da01012660538e4776f507f84c868"
+    },
+    "work/actor-drafts/cast/fenn_kiver/submission.json": {
+      "bytes": 733,
+      "sha256": "a5d79c6b3fb3d45cb70312067a3b3ac3e172506b82703e7364c0a50cb6ac2e69"
+    },
+    "work/actor-drafts/cast/fenn_kiver/individual-design-views/front.webp": {
+      "bytes": 62788,
+      "sha256": "35837cd475c3b8fcd96b96c92083f06f264bbe244065cc7689c3b3cfb7b4f968"
     }
   }
 }

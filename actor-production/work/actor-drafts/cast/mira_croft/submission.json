@@ -1,0 +1,14 @@
+{
+  "actor": "mira_croft",
+  "group": "people",
+  "modelSha256": "bd661a79c5fce0efb9d6174b694d3b25ffd544e3caca591397fda5eef51958ac",
+  "portraitSha256": "be64db04894c28afb30f96997de315141ff32bac5c83af504c6e93032ae7b15d",
+  "views": {
+    "front": "5e48372e006febd4a142b328738c10b6d110ddee3bc6c91c4a80ce50461630b1",
+    "side": "4f0ebcacbd5a53efabcf384a5f441a78687506c285251bfca34c9c3a67e4ff13",
+    "rear": "dd61b5f6b50dc4894e809aa844e092b76a6142111713cd0be7a2c32661079fe3",
+    "combat": "558a193d09238bf170ca5ba62e1c8d0f6edd9120f77c9bd9a20fb824818715c8"
+  },
+  "reviewSha256": "6d5a9d6c739182ce6872b21888b0e9cb62137b91a250c63163ca02d966566145",
+  "webglSha256": "c2e278295b74d61947c45a560d1ac5acc2dcaaa71a62140bdf50cdc7f40e30a2"
+}
