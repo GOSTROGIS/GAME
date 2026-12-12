@@ -1,0 +1,14 @@
+{
+  "actor": "tinder_prowler",
+  "group": "enemies",
+  "modelSha256": "22c522d9e4020598bd7a47b23ccf0cd7bad8dbdac74627c193851da33fef79a2",
+  "portraitSha256": "dec15b3ee5b2c8671fea0e794d38c65fe4bc11ebfddf9afcc54653a89f32c4c9",
+  "views": {
+    "front": "40d4dcee6add20b4b44c793e731bf2f18094290e44bfb1efaf67e72ebc0fc2d6",
+    "side": "fa278e898b0e239867e25493adaf750dd2199c9ff78438ae56c2a75b6ddb24c9",
+    "rear": "be102056bcb6aa36a04916bfa3b2cb7ddf10d56ed47d1cec407b7786e8ab82b5",
+    "combat": "67650ebf0eb60749b572286abd38d0b61973c98cb6922883cf79fa8119e39ac6"
+  },
+  "reviewSha256": "8d425d4cb98b002ac15cbfc2e14b7fa61647d175fae0c73b67a561efc6040120",
+  "webglSha256": "398a57b288d7850a1b77d252821e9a2fbfbf8080c2080c1109859dc28d6f96c5"
+}
