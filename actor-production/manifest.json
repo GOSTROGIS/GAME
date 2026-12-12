@@ -41929,6 +41929,42 @@
     "work/actor-drafts/bestiary/floodchain_haunt/individual-design-views/combat.webp": {
       "bytes": 59070,
       "sha256": "d1d8af5f199921ab0ecb8b9c6f7e84931a50ad6ce0a5a7bd60fd99a6ca117270"
+    },
+    "work/actor-drafts/cast/rolm_thaw/rolm-thaw.glb": {
+      "bytes": 9566192,
+      "sha256": "4223c1ce63bc1b2be21b4e967bc9c0c91fc2a44fd80bb837fe56761dfaa29812"
+    },
+    "work/actor-drafts/cast/rolm_thaw/individual-design-views/concept.webp": {
+      "bytes": 130860,
+      "sha256": "7037097c9173a640af51fde90eca7da1df551c3049b811e59677fe16975ae6eb"
+    },
+    "work/actor-drafts/cast/rolm_thaw/visual-release.json": {
+      "bytes": 264,
+      "sha256": "50162c3a32e28173fdc8c8bd87131e53f4d2e85d8d62546cf7dfa950facf1f30"
+    },
+    "work/actor-drafts/cast/rolm_thaw/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "7aac37bafb3da8c0b0b00f41b183bdc668af0c94085d3096c122a644aad69440"
+    },
+    "work/actor-drafts/cast/rolm_thaw/submission.json": {
+      "bytes": 732,
+      "sha256": "612c3d46f0578ac50dacf6c5d9fc009faa5bebfd4905b1ac6ec4aac2c2c7d717"
+    },
+    "work/actor-drafts/cast/rolm_thaw/individual-design-views/front.webp": {
+      "bytes": 87894,
+      "sha256": "a0c21abfc95d0fa3fe33ebaeb1dc5db240e46406e3405cd4b35824dd32180b67"
+    },
+    "work/actor-drafts/cast/rolm_thaw/individual-design-views/side.webp": {
+      "bytes": 58868,
+      "sha256": "364c135a3f05ed6a6d2f2ea317607af05c42e52e7d157ba28207ae12020d8ad3"
+    },
+    "work/actor-drafts/cast/rolm_thaw/individual-design-views/rear.webp": {
+      "bytes": 93324,
+      "sha256": "aa7ee2e782e02ce0266519e57116cc530cd07d26064aee1c9697aeaf5321fb5c"
+    },
+    "work/actor-drafts/cast/rolm_thaw/individual-design-views/combat.webp": {
+      "bytes": 72284,
+      "sha256": "e42e135d2765cf2c26e7f2ea151eae74953a5fc67b34117d072f062c22140154"
     }
   }
 }

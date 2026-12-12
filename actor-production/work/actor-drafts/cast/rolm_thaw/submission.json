@@ -1,0 +1,14 @@
+{
+  "actor": "rolm_thaw",
+  "group": "people",
+  "modelSha256": "4223c1ce63bc1b2be21b4e967bc9c0c91fc2a44fd80bb837fe56761dfaa29812",
+  "portraitSha256": "7037097c9173a640af51fde90eca7da1df551c3049b811e59677fe16975ae6eb",
+  "views": {
+    "front": "a0c21abfc95d0fa3fe33ebaeb1dc5db240e46406e3405cd4b35824dd32180b67",
+    "side": "364c135a3f05ed6a6d2f2ea317607af05c42e52e7d157ba28207ae12020d8ad3",
+    "rear": "aa7ee2e782e02ce0266519e57116cc530cd07d26064aee1c9697aeaf5321fb5c",
+    "combat": "e42e135d2765cf2c26e7f2ea151eae74953a5fc67b34117d072f062c22140154"
+  },
+  "reviewSha256": "5fd407cc025b6ca33d71111a9c3670779145be35b06aea874eb1a3631b93dcb5",
+  "webglSha256": "0741aa5497d2ad1edc703875b25d1df558715ee63681a62183fdc1ff110de5a9"
+}
