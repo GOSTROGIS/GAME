@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        mirror_beetle:['Elsewhere','Eastward ray','Old gold','Burnished lip','Tarnished filigree'],
+        lacquer_centipede:['Gorge','Cornea','Reflection','Opal','Worn brass'],
         cartshade_harrier:['Striped awning','Needle edge','Wagon red','Quill','Iris'],
         saddleburr_clinger:['Chaff','Red leaf','Amber'],
         gravel_fan_moth:['Smoked glass','Ivory comb','Chalk'],

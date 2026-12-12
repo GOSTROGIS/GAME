@@ -549,6 +549,17 @@
       "Yield": 64
     }
   },
+  "9787747bc1f470ccc0b0714bd020f2f3f1a9771a09fd5b42db43a2c55796568a": {
+    "key": "bestiary/lacquer_centipede",
+    "frames": {
+      "Idle": 96,
+      "Move": 36,
+      "Attack": 68,
+      "Hit": 22,
+      "Victory": 80,
+      "Yield": 62
+    }
+  },
   "74b36b2f506756ae5133af68e4e22465e56b44860cf7fe4cb1b2fd369ee3667a": {
     "key": "bestiary/margin_nibbler",
     "frames": {
@@ -602,6 +613,17 @@
       "Hit": 18,
       "Victory": 63,
       "Yield": 52
+    }
+  },
+  "31808b791633a63b146d4cc74ef666026d5a434f3c41f3e68a7c95c1c71d7eaf": {
+    "key": "bestiary/mirror_beetle",
+    "frames": {
+      "Idle": 96,
+      "Move": 30,
+      "Attack": 76,
+      "Hit": 20,
+      "Victory": 72,
+      "Yield": 54
     }
   },
   "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca": {
@@ -978,7 +1000,7 @@
       "Yield": 60
     }
   },
-  "9013dd1f4c6d5ab180fdccc8399d1f8a7e75a0ec4738e0d0656c2245a1c6bbed": {
+  "ce69025869c0984ae40dd82d3b901e4e6d1e54f55b3a3a4e31457acacfd25f64": {
     "key": "bestiary/standing_stone_walker",
     "frames": {
       "Idle": 120,

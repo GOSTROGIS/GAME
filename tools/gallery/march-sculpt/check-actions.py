@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "mirror_beetle": (96, 30, 76, 20, 72, 54),
+    "lacquer_centipede": (96, 36, 68, 22, 80, 62),
     "romi_hay": (102, 38, 64, 19, 78, 58),
     "galen_sedge": (144, 42, 69, 20, 117, 66),
     "yetta_crowl": (108, 38, 64, 20, 80, 62),
@@ -261,6 +263,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "mirror_beetle",
+    "lacquer_centipede",
     "romi_hay",
     "galen_sedge",
     "yetta_crowl",
@@ -3663,6 +3667,69 @@ for name, count in timings.items():
             assert tip[:, 1].argmin() == 42
             assert abs(tip[42, 0]) < 0.06 and tip[42, 1] < -1.61
             assert 0.94 < tip[42, 2] < 1.08
+
+    if actor == "mirror_beetle":
+
+        def beetle(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(3):
+            for side in (-1, 1):
+                limb = np.array(
+                    [
+                        beetle(f"Leg.{i}.{side}" + part)[:, :3, 3]
+                        for part in ("", ".Tibia", ".Foot")
+                    ]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(limb, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+                if name == "Attack":
+                    assert np.ptp(limb[-1, :18], axis=0).max() < 1e-4
+                    assert np.ptp(limb[-1, 35:40], axis=0).max() < 1e-4
+                    assert limb[-1, 0, 1] - limb[-1, 35, 1] > 0.74
+        if name == "Attack":
+            ahead = beetle("Reflection")
+            head = beetle("Head")[:, :3, 3]
+            assert np.ptp(head[:17], axis=0).max() < 1e-4
+            assert ahead[0, 1, 3] - ahead[16, 1, 3] > 0.12
+            assert np.linalg.norm(ahead[18, :3, 0]) > 1.19
+            assert head[:, 1].argmin() == 35 and head[35, 1] < -1.51
+
+    if actor == "lacquer_centipede":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        feet = np.stack(
+            [track(f"Step.{i:02}.{s}.Foot") for i in range(16) for s in (-1, 1)]
+        )
+        heels = feet[:, :, 2, 3] - 0.071
+        assert heels.min() > -0.001 and (abs(heels) < 0.001).sum(axis=0).min() >= 12
+        if name == "Move":
+            assert np.all(heels.max(axis=1) > 0.054)
+            assert len(set(heels.argmax(axis=1))) >= 8
+        if name == "Attack":
+            assert np.abs(feet[12:] - feet[12:, 0:1]).max() < 0.0001
+            assert track("Head")[31, 2, 3] > 0.95
+            jaw = track("Jaw.L")
+            b = np.radians(-38)
+            tip = (
+                jaw
+                @ np.linalg.inv(jaw[0])
+                @ np.array(
+                    [
+                        2.128 * np.sin(b) - 0.015 * np.cos(b),
+                        -2.128 * np.cos(b) - 0.015 * np.sin(b),
+                        0.183,
+                        1,
+                    ]
+                )
+            )
+            depth = tip[:, 0] * np.sin(b) - tip[:, 1] * np.cos(b)
+            assert depth.argmax() == 43 and depth[43] > 2.35
+            assert abs(tip[43, 0] * np.cos(b) + tip[43, 1] * np.sin(b)) < 0.02
 
     if actor == "galen_sedge":
         if name != "Move":

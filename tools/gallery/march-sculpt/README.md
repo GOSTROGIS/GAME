@@ -609,3 +609,12 @@ node "$scripts/check-playback.mjs" --receipt "$out/clips.json" "$out/model.glb"
 ```
 
 Inspect all four views, the full motion and the original painting. Create review.json in the output directory with the catalog key, original portrait path, silhouette observations and rear observations. Use the published courtyard/review.json as a format example. Run archive-action.py stage with the production checkout and output directory. Commit and push the updated manifest and courtyard folder to actor-production. Run archive-action.py integrate with the same paths, then refresh the clip index and verify the gallery. The older review ledger is site/model-catalog/action-reviews.json. March actors still use their respective studios.
+
+### Glass and lacquer
+
+Keep the original static GLBs in their respective catalog folders. For these studies, give the Blender script the path to the original GLB followed by the new output path. Use the same archive procedure as above. Keep the reflection and the brass edging visible through the regional color changes.
+
+| Actor | Blender source | Loader joints | Motion |
+| --- | --- | --- | --- |
+| Mirror Beetle | mirrorbeetle.py | Head and Reflection | [Warning in the glass](../../../docs/animation/mirror-beetle.gif) |
+| Lacquer Centipede | lacquer.py | Head and Jaw.L | [Wave and bite](../../../docs/animation/lacquer-centipede.gif) |

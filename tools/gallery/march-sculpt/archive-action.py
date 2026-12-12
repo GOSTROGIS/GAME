@@ -58,11 +58,14 @@ def publish(mode, prod, folder):
     source = (game / portrait).resolve()
     # Some bestiary studies first appeared in the Infirmary procession.
     procession = game / "site/infirmary/procession" / (key.split("/")[-1] + ".webp")
+    # Some of the late cast only have a catalog portrait, keyed by actor.
+    catalog_portrait = catalog_dir / "portraits" / (key.replace("/", "-") + ".webp")
     if register:
         if source != game / f"site/factions/{house}/{actor}.png":
             raise ValueError(portrait)
     elif not source.is_relative_to(game / "assets") and not (
-        key.startswith("bestiary/") and source == procession
+        (key.startswith("bestiary/") and source == procession)
+        or (key.startswith("cast/") and source == catalog_portrait)
     ):
         raise ValueError(portrait)
     raw = (folder / "model.glb").read_bytes()

@@ -1,3 +1,4 @@
+import procession from '../../packages/content/src/saint-procession.json' with {type:'json'};
 import {BESTIARY} from '../../packages/content/src/bestiary.data.js';
 import {legacyProfiles} from '../../site/fight/legacy-opponents.mjs';
 import assert from 'node:assert/strict';
@@ -45,7 +46,8 @@ assert.equal(entry('old review',sample.frames),null);
 assert.equal(entry(sample.sha256,{...sample.frames,Victory:0}),null);
 assert.throws(()=>encounter('unreviewed'));
 for(const [id,profile] of Object.entries(legacyProfiles)){
-  const key=(BESTIARY.some(row=>row.id===id)?'bestiary/':'cast/')+id;
+  const beast=BESTIARY.some(row=>row.id===id)||procession.beasts.some(row=>row.id===id);
+  const key=(beast?'bestiary/':'cast/')+id;
   const model={sha256:'revision',webgl:true,model:'fixture.glb'};
   const frames={...sample.frames,Attack:profile.move[0]+12};
   const trial=(review,ledger)=>yardEntry({id,...profile},profile.group,model,review,ledger,'test');

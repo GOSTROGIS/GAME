@@ -1039,6 +1039,27 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         if path.name == "gravel_fan_moth":
             a = {"front": 0.973, "side": 1.57, "rear": 3.243, "combat": -0.728}[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.211)) * 3
+    if path.name == "mirror_beetle":
+        p = Vector((0, -0.466, 0.581) if name == "combat" else (0, -0.074, 0.633))
+        c.data.ortho_scale = 4.23 if name == "combat" else 3.573
+        a, z = {
+            "front": (-0.777, 0.529),
+            "side": (1.57, 0.274),
+            "rear": (2.941, 0.568),
+            "combat": (-0.822, 0.518),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "lacquer_centipede":
+        p = Vector((-0.12, -0.16, 0.24))
+        c.data.ortho_scale = (
+            3.94 if name == "front" else 4.86 if name in ("combat", "side") else 4.18
+        )
+        a = {"front": 0, "side": 0.908, "rear": 2.745, "combat": -1.46}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.68 if name != "combat" else 0.798))
+            * 3
+        )
     if path.name == "romi_hay" and name == "combat":
         c.data.ortho_scale *= 1.24
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()

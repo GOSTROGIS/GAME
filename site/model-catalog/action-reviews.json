@@ -180,5 +180,33 @@
       "combat": "a0f264e29b526a63f2d184b757eef47cecdf3c9f03fd870938926a81f321e48f"
     },
     "sheetSha256": "9f8233ecf1cde5e6f1420343dae156239a8e979d4b5829ede3789f088315e15c"
+  },
+  "bestiary/mirror_beetle": {
+    "sha256": "31808b791633a63b146d4cc74ef666026d5a434f3c41f3e68a7c95c1c71d7eaf",
+    "portrait": "assets/bestiary/forms/salt-waste/mirror-beetle-v1.png",
+    "portraitSha256": "a40d612af0e9df4098cd4a7ce8ffaaf3e21f6d13d70c1924e11a61686fb9e1e7",
+    "silhouette": "The cracked silver disc carries a dark figure. Six jointed legs spread wide of the narrow jaws and leave open space beneath the stepped rim.",
+    "rear": "The profile exposes the tilt of the glass. Three chased courses step down the back to a rounded belly. The arena angle keeps the reflection and far claws clear.",
+    "views": {
+      "study": "1e6f858d46251085c246b3309043ce21195a639e9c10714246cfcc208a8b95a6",
+      "side": "fedde5f895a64dd477bc989a1cd7cafee7f8fe3347f87971ee69f7a78b0b70b5",
+      "rear": "98fc6a73de5a4087fcc32b6463c2e3290cecfceeadaab69b5bc297f4700f4ff9",
+      "combat": "d6e34f7e99f7201923a1517b93477b6490f22a9121a6f79e7a65a79a311f3150"
+    },
+    "sheetSha256": "654ef7335a8aa5c9d661c04a67ef9d7a503fda556f7fb5ed84ff2f9f2f43ea60"
+  },
+  "bestiary/lacquer_centipede": {
+    "sha256": "9787747bc1f470ccc0b0714bd020f2f3f1a9771a09fd5b42db43a2c55796568a",
+    "portrait": "site/infirmary/procession/lacquer_centipede.webp",
+    "portraitSha256": "c14559706c4e13e509e0f3b0819b671686cf14ed7b60d2b51e5e94fa0e5e95b7",
+    "silhouette": "Curving feelers and paired jaws project from the low mask. Brass-tipped legs step out beneath overlapping lacquer plates along the full arc.",
+    "rear": "The uneven rise of the back reads in profile. At the tail the ridged plates taper to two points. The diagonal view keeps the belly and row of feet clear of the crop.",
+    "views": {
+      "study": "4c718377ea97933eb0d94d250cbdb7068aff388749ca9639dec5937097ab2235",
+      "side": "d847edc7f31daaba1e087de41e54b39bc468c0b8b6be593329e841f53ad3575b",
+      "rear": "6f98308edcfe0fac6e69e12b2455bbfeea71bedc5122ba12679463fddcfe7343",
+      "combat": "59d4833051d5e8bd22f2e8f2365f720c867eb524525ba8d06ed3cd17ce3fafdd"
+    },
+    "sheetSha256": "5637b7db2d7adea93333c3af5a61adb1dcce3ccaa7ddf1f2faaccbd11d44f67c"
   }
 }

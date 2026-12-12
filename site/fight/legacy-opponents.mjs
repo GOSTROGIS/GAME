@@ -3,6 +3,16 @@
 // Each boss tier buys ten ordinary ranks, without drawing on the player's marks.
 export const ranksPerTier=10;
 export const legacyProfiles={
+  mirror_beetle:{
+    group:'bestiary',name:'Mirror Beetle',region:'Salt Waste Frontier',
+    move:[35, 2.59, 0, 1.39, 'The reflection dives first. Sidestep before the shell follows.', .62],
+    recovery:.75
+  },
+  lacquer_centipede:{
+    group:'bestiary',name:'Lacquer Centipede',region:'Hollow Abbey',
+    move:[43, 2.88, -38, .488, 'The back arches and the feelers part. Step across the bite.', .5],
+    recovery:.68
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

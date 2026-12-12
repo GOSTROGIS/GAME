@@ -715,17 +715,17 @@
     "sheetSha256": "597388710317c41cdbd635fbe3e430350cd2656152dba8fa18f5fcceda957b1b"
   },
   "bestiary/standing_stone_walker": {
-    "sha256": "9013dd1f4c6d5ab180fdccc8399d1f8a7e75a0ec4738e0d0656c2245a1c6bbed",
+    "sha256": "ce69025869c0984ae40dd82d3b901e4e6d1e54f55b3a3a4e31457acacfd25f64",
     "portraitSha256": "59395a0b315015ba9487f7ce3da740db3faacff7a3552bdf0021d150b444f4f4",
-    "silhouette": "The head remains a blank tilted shard as painted. Spiral black roots join the angled stones. Both sets of fingertips plant before the line of thorns rises.",
-    "rear": "The shoulder stones and heels separate in profile. Root fans spread over the ground, and asymmetric lichen patches interrupt the facets.",
+    "silhouette": "The pointed shard tilts above an open throat. Black roots cross rough lichen and draw the waist in. Each hand hangs clear of the hips.",
+    "rear": "Long roots descend from angular shoulder stones and the spine breaks up around them. A side view reveals the stones inside each calf and the tangle descending from the ankle.",
     "views": {
-      "study": "07159af01904bf8f7c14808adfb12d807ea5f3c06074f9dd279b3d5c595b6708",
-      "side": "07e06af4d108cc4baead63b22a33ee61179277bfc035eb671318c948e7281870",
-      "rear": "ba42a1974545f2fd7f38d8e597ec929340febd3931a18573abb24150b50e3f1f",
-      "combat": "dfc6c940370c23eb69df9ea45ac0890bb8dedf7e15fa29810b9db771619c7ec3"
+      "study": "d81740a19d81c2498dbb0cd8d5a29712eb23d2f143aca80bb914a9b8731ab68b",
+      "side": "27414b77c7a2657c9a5815ff268b75262a08d3b30ad641b5bb8d70c88232d58f",
+      "rear": "f430b8faff0a3e4592f500c4c9b7e35f4ce3cc3a3cd9bbd1b03d3dc4fec909f7",
+      "combat": "7d1637e7df8fa2ea0bc29d551ae0fa7f2b5011e61d9dd8ca0c33da6b394649d9"
     },
-    "sheetSha256": "0f5588466d384a91fe73a6085eca74488989866d7cbe3b90e1114fb53967bed1"
+    "sheetSha256": "a9f6a87c7da6621809e3f80fb92c9fcf68e032fca8551f9cd081b62fe1051b49"
   },
   "bestiary/ditchfold_creeper": {
     "sha256": "cb6dfab6b81b68c56111de2e11925b798c7b4534d4b8d7a31ebc74b2aad59a33",

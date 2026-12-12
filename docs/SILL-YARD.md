@@ -172,6 +172,12 @@ Compare the [player strikes](yard-marker-players.jpg) and [opponent strikes](yar
 
 Compare the [player strikes](yard-verge-players.jpg) and [opponent strikes](yard-verge.jpg).
 
+## The reflection and the reliquary
+
+The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the glass. Watch the dark figure move while all six feet are still. The shell follows at frame 35 of 76. The [Lacquer Centipede](animation/lacquer-centipede.gif) arches along its back before the jaws sweep through the lane on frame 43 of 68. Cross the arc as the feelers part.
+
+[Impact frames](yard-mirror.jpg) · [Player views](yard-mirror-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
