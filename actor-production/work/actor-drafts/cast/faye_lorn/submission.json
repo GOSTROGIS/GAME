@@ -1,0 +1,14 @@
+{
+  "actor": "faye_lorn",
+  "group": "people",
+  "modelSha256": "bc6370b51f40699794370410cbbaca5dd428ca930568fde9fdbaa8cb8bef19e1",
+  "portraitSha256": "ff180f1750fbbd63b53aec43d41ee0ca9731ee9322419100b4471ebcfac534b2",
+  "views": {
+    "front": "497a42507dfc7ca18797ff6855254e5e5d2f8a1eac9f6ad1ea484802d21c2d0f",
+    "side": "c5c578a6550dbe7afb992ccdc5446a858f8b209fc0a417e24b9d4447fed95bd3",
+    "rear": "ab57f723da3801683e0b08e45756b46a1d868dbe9d5290803825e8cfbdeff0fa",
+    "combat": "528616dbb1eb1cc63f5075ee43f4350b353f6f01096e1bccec051501fa2e19ff"
+  },
+  "reviewSha256": "32ced4e104da88d776e6f39171ee67adc70078e91e70354b813bfb389450ed7c",
+  "webglSha256": "94375042d1816fdc61f761990b7ccd995a04e5f9e8b06bdbddc20267df53b23e"
+}

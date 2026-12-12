@@ -40021,6 +40021,42 @@
     "work/actor-drafts/bestiary/kelp_cloak_crane/individual-design-views/combat.webp": {
       "bytes": 62154,
       "sha256": "896bd597b32b72d9f105c17ea08dc0fa8abf67c990bd343be6d6dfc3a00a5314"
+    },
+    "work/actor-drafts/cast/faye_lorn/faye-lorn.glb": {
+      "bytes": 7756988,
+      "sha256": "bc6370b51f40699794370410cbbaca5dd428ca930568fde9fdbaa8cb8bef19e1"
+    },
+    "work/actor-drafts/cast/faye_lorn/individual-design-views/concept.webp": {
+      "bytes": 137374,
+      "sha256": "ff180f1750fbbd63b53aec43d41ee0ca9731ee9322419100b4471ebcfac534b2"
+    },
+    "work/actor-drafts/cast/faye_lorn/visual-release.json": {
+      "bytes": 327,
+      "sha256": "5c94c117f5321330a22cfbdd601baec3631969b408bbf14e3920344e2ad4ad6c"
+    },
+    "work/actor-drafts/cast/faye_lorn/webgl-pose-review.json": {
+      "bytes": 312,
+      "sha256": "cb3f1a37370b4f545a06a1e3e69401d69364a16a62fb06d0814d99feaca5abe3"
+    },
+    "work/actor-drafts/cast/faye_lorn/submission.json": {
+      "bytes": 732,
+      "sha256": "e3cf7f6f42d301b51b7573c3d8acf72540538b4ba1bb18e132a979ce02fcbb10"
+    },
+    "work/actor-drafts/cast/faye_lorn/individual-design-views/front.webp": {
+      "bytes": 64016,
+      "sha256": "497a42507dfc7ca18797ff6855254e5e5d2f8a1eac9f6ad1ea484802d21c2d0f"
+    },
+    "work/actor-drafts/cast/faye_lorn/individual-design-views/side.webp": {
+      "bytes": 63190,
+      "sha256": "c5c578a6550dbe7afb992ccdc5446a858f8b209fc0a417e24b9d4447fed95bd3"
+    },
+    "work/actor-drafts/cast/faye_lorn/individual-design-views/rear.webp": {
+      "bytes": 51676,
+      "sha256": "ab57f723da3801683e0b08e45756b46a1d868dbe9d5290803825e8cfbdeff0fa"
+    },
+    "work/actor-drafts/cast/faye_lorn/individual-design-views/combat.webp": {
+      "bytes": 59604,
+      "sha256": "528616dbb1eb1cc63f5075ee43f4350b353f6f01096e1bccec051501fa2e19ff"
     }
   }
 }
