@@ -8,6 +8,10 @@ try{
     await page.goto(new URL('fight/',base).href);const start=page.getByRole('button',{name:'Enter the yard'});
     await start.waitFor({timeout:90000});await start.click();
     await page.waitForFunction(()=>document.querySelector('#stage').dataset.phase==='playing');
+    if(mobile)await page.getByRole('button',{name:'Evade',exact:true}).tap();
+    else await page.keyboard.press('Shift');
+    await page.waitForFunction(()=>document.querySelector('#stage').dataset.warden==='Dodge');
+    await page.waitForFunction(()=>document.querySelector('#stage').dataset.warden==='Idle');
     if(mobile){
       const right=page.getByRole('button',{name:'Move right'});const bounds=await right.boundingBox();assert(bounds);
       const cdp=await page.context().newCDPSession(page);

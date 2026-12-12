@@ -45,6 +45,8 @@ bones = rig.pose.bones
 root = 'pelvis' if hero else 'thorax'
 anim = rig.animation_data_create()
 clips = {'Idle':48, 'Move':18, 'Attack':24 if hero else 20, 'Hit':11 if hero else 10}
+if hero:
+    clips['Dodge'] = 6  # matches the quarter-second evade window
 phase = {
     ('Attack', True): [(0,0),(4,.35),(8,1),(10,1),(13,-1),(16,-.72),(21,-.11),(24,0)],
     ('Attack', False): [(0,0),(3,.39),(7,1),(8,.90),(11,-1),(13,-.82),(17,-.20),(20,0)],
@@ -88,6 +90,26 @@ def warden(clip, frame, t):
             tilt('upper_arm.'+side,12*stride); tilt('forearm.'+side,-5*max(0,-stride))
         tilt('pelvis',0,5*beat); tilt('chest',2,-9*beat); tilt('head',-2,3*beat)
         shift(root,lateral=.008*beat,height=.012*beat*beat)
+    elif clip == 'Dodge':
+        # Compress, drive off the trailing foot, reach, then absorb the landing.
+        load = signal([(0,0),(1,.8),(2,1),(4,.32),(5,.62),(6,0)],frame)
+        reach = signal([(0,0),(1,.28),(3,1),(4,.82),(6,0)],frame)
+        tilt('chest', 17*load+12*reach, -14*reach, 6*load)
+        tilt('head', -12*load-8*reach, 10*reach)
+        tilt('pelvis', 0, 9*reach)
+        tilt('thigh.L', -24*load-29*reach)
+        tilt('shin.L', 43*load+13*reach)
+        tilt('foot.L', -19*load+10*reach)
+        tilt('thigh.R', -18*load+29*reach)
+        tilt('shin.R', 34*load+8*reach)
+        tilt('foot.R', -16*load-12*reach)
+        tilt('upper_arm.L', 34*reach, 0, 10*load)
+        tilt('forearm.L', -24*load)
+        tilt('upper_arm.R', -39*reach, 0, -12*load)
+        tilt('forearm.R', -37*reach)
+        # Sole contact offsets measured on the evaluated export at 24 fps.
+        floor = (0, .0695, .038, -.031, -.057, .0315, 0)
+        shift(root, height=-.068*load+.02*reach+floor[frame])
     elif clip == 'Attack':
         drive=signal(phase[(clip,True)],frame); wind=max(0,drive); strike=max(0,-drive)
         tilt('chest',-7*wind+17*strike,-26*wind+21*strike,-6*wind+4*strike)
@@ -151,11 +173,12 @@ for name, frames in clips.items():
             b=bones[n]
             for path in ('location','rotation_quaternion'):
                 b.keyframe_insert(data_path=path,frame=frame,group=n)
-    slot=anim.action_slot
+    slot=getattr(anim,'action_slot',None)
     anim.action=None
     for b in bones:b.matrix_basis=Matrix.Identity(4)
     track=anim.nla_tracks.new();track.name=name
-    strip=track.strips.new(name,0,action);strip.action_slot=slot
+    strip=track.strips.new(name,0,action)
+    if slot is not None:strip.action_slot=slot
     strip.extrapolation='NOTHING'
     track.mute=True
 

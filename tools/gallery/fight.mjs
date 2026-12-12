@@ -11,7 +11,8 @@ export async function publishFight(root,out){
       const bytes=await readFile(resolve(src,name));
       if(bytes.toString('ascii',0,4)!=='glTF'||bytes.readUInt32LE(8)!==bytes.length)throw Error('Unresolved fight model: '+name);
       const doc=JSON.parse(bytes.toString('utf8',20,20+bytes.readUInt32LE(12)));
-      if(!doc.skins?.length||doc.animations?.map(a=>a.name).sort().join()!=='Attack,Hit,Idle,Move'||doc.animations.some(a=>!a.channels.length))throw Error('Fight rig or clips missing: '+name);
+      const required=name.endsWith('bell-warden.glb')?'Attack,Dodge,Hit,Idle,Move':'Attack,Hit,Idle,Move';
+      if(!doc.skins?.length||doc.animations?.map(a=>a.name).sort().join()!==required||doc.animations.some(a=>!a.channels.length))throw Error('Fight rig or clips missing: '+name);
       if(name.endsWith('vesper-cant.glb')){
         const attack=doc.animations.find(a=>a.name==='Attack');
         const moving=new Set(attack.channels.filter(c=>c.target.path==='rotation').map(c=>doc.nodes[c.target.node].name));

@@ -10,7 +10,8 @@ const hit=begin();hit.enemy.x=-.55;hit.enemy.z=hit.player.z;hit.enemy.cooldown=1
 advance(hit,1,{...neutral,attack:true});advance(hit,30);assert.equal(hit.enemy.hp,115);
 advance(hit,4);assert.equal(hit.enemy.hp,92);assert.equal(hit.enemy.clip,'Hit');advance(hit,8);assert.equal(hit.enemy.hp,92);
 const dodge=begin();dodge.enemy.x=-.95;dodge.enemy.z=dodge.player.z;advance(dodge,20);assert.equal(dodge.enemy.clip,'Attack');
-advance(dodge,1,{...neutral,z:1,dodge:true});advance(dodge,12);assert.equal(dodge.player.hp,100);
+advance(dodge,1,{...neutral,z:1,dodge:true});assert.equal(dodge.player.clip,'Dodge');advance(dodge,12);assert.equal(dodge.player.hp,100);
+advance(dodge,4);assert.equal(dodge.player.clip,'Idle');
 const defeat=begin();advance(defeat,1300);assert.equal(defeat.phase,'lost');
 const win=begin();for(let i=0;i<5000&&win.phase==='playing';i++){
   const d=Math.hypot(win.player.x-win.enemy.x,win.player.z-win.enemy.z);

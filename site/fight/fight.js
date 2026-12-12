@@ -83,7 +83,7 @@ async function boot(){
     model.scale.multiplyScalar(scale);model.position.set(-center.x*scale,-box.min.y*scale,-center.z*scale);root.add(model);scene.add(root);
     model.traverse(n=>{if(n.isMesh){n.castShadow=true;n.receiveShadow=false;n.frustumCulled=false;}});
     const mixer=new T.AnimationMixer(model),actions={};for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
-    for(const n of ['Idle','Move','Attack','Hit'])if(!actions[n])throw Error('Missing '+n+' clip for '+name);
+    for(const n of id==='player'?['Idle','Move','Attack','Hit','Dodge']:['Idle','Move','Attack','Hit'])if(!actions[n])throw Error('Missing '+n+' clip for '+name);
     const marker=new T.Mesh(new T.RingGeometry(.49,.52,48),new T.MeshBasicMaterial({color:id==='player'?0xaacfc3:0xc58d68,side:T.DoubleSide}));marker.rotation.x=-Math.PI/2;marker.position.y=.018;root.add(marker);
     return {root,mixer,actions,previous:null,version:-1,actor:null};}
   const [hero,crab,vesper]=await Promise.all([load('bell-warden','player'),load('knucklelatch','enemy'),load('vesper-cant','enemy')]);
@@ -96,7 +96,7 @@ async function boot(){
   function pose(view,a,dt){
     view.root.position.set(a.x,0,a.z);view.root.rotation.y=a.angle;
     if(view.actor!==a||view.version!==a.version){const act=view.actions[a.clip];view.previous?.fadeOut(.075);act.reset();
-      const once=a.clip==='Attack'||a.clip==='Hit';act.setLoop(once?T.LoopOnce:T.LoopRepeat,once?1:Infinity);act.clampWhenFinished=once;
+      const once=a.clip==='Attack'||a.clip==='Hit'||a.clip==='Dodge';act.setLoop(once?T.LoopOnce:T.LoopRepeat,once?1:Infinity);act.clampWhenFinished=once;
       act.fadeIn(view.previous ? .075 : 0).play();view.previous=act;view.actor=a;view.version=a.version;}
     view.mixer.update(dt);
   }

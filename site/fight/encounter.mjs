@@ -49,7 +49,7 @@ export function step(world,input,dt){
   const len=Math.hypot(input.x,input.z),x=len?input.x/len:0,z=len?input.z/len:0;
   if(p.clip!=='Hit'&&p.clip!=='Attack'){
     if(input.dodge&&!p.evadeCooldown){p.evade=.25;p.evadeCooldown=.95;p.dx=len?x:-Math.sin(p.angle);p.dz=len?z:-Math.cos(p.angle);}
-    if(p.evade){p.angle=Math.atan2(p.dx,p.dz);walk(p,p.dx,p.dz,7,dt);change(p,'Move');}
+    if(p.evade){p.angle=Math.atan2(p.dx,p.dz);walk(p,p.dx,p.dz,7,dt);change(p,'Dodge');}
     else if(input.attack&&!p.cooldown)attack(p,e);
     else if(len){p.angle=Math.atan2(x,z);walk(p,x,z,moves.player.speed,dt);change(p,'Move');}
     else change(p,'Idle');
