@@ -1,0 +1,14 @@
+{
+  "actor": "thirst_wicker",
+  "group": "enemies",
+  "modelSha256": "9f6482a4b50b44b6ea9c21388a0e74459007554adecc0f97018d85325ea417af",
+  "portraitSha256": "b595df3bd18d27f7e250f48d1ee8ff743cb7f440c56e6efa3dbb89cbc9ed2b21",
+  "views": {
+    "front": "993b7b563cb4de56547a648fa13ed3a5761dfbf0760c84ac6afe7858e2023649",
+    "side": "87b1249a2a817527e8ad0251b5bbde56797dfb3a2e82bcb715c4166817f68cb8",
+    "rear": "89d304f6fda51814ef370dd78f0a9434a87407c4f4c1492b7724ccc395b4cc45",
+    "combat": "0594a08cb55bce61d03c2db2a995265e53931cd89bf671bcb3a9319e726b0179"
+  },
+  "reviewSha256": "ff4f3819d07ab226d98ba38a0c777d2e0ddf3c43d39b86278693d3e8c61fa8f3",
+  "webglSha256": "4e18506979770800fe73e12dbaefbc155d96bb8410815b726201df15252fba75"
+}
