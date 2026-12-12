@@ -1,0 +1,14 @@
+{
+  "actor": "tess_drail",
+  "group": "people",
+  "modelSha256": "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4",
+  "portraitSha256": "1f18c2430a73fb6692eea1b81a4a7dc4da8dc74cdd96271fc9cc8cc001fd8517",
+  "views": {
+    "front": "d22073470cbffc0de361fb01180cd8ebf577cc6af157e2f77e9c55a0b2aeac43",
+    "side": "530eaabcbce60b9f3d8a2a00442ce50987f9df82d43ed874b481ad68c631b2e8",
+    "rear": "5061d45adeb620ece6f162d8bddcbd4d9152f6247ffa5668db4c780e30fc178d",
+    "combat": "5e1d02703ca40db8a126f468f5ba953eda6e75056bf6205efd55365adcc326a9"
+  },
+  "reviewSha256": "2f4aee4dbe8117309edd786cdbce99880b1071fa63214a530b9c100011ee1135",
+  "webglSha256": "771cc6ce12a3b2975061682b0d1a34f09425ef1994783cfe89cda145487fe4ea"
+}
