@@ -1,0 +1,14 @@
+{
+  "actor": "kilnwhistle_runner",
+  "group": "enemies",
+  "modelSha256": "3b468b66bce4afafe2e2468d56666a79b4b82893ecd99e7b438bfaf82b7b5d6c",
+  "portraitSha256": "4f56a4fb815d44351b5f060ff6bec3c2a66f6e76e7d252b174472c932cef17aa",
+  "views": {
+    "front": "af9ad1ebdcb379fe4e1a5263a32031df40a0b7ebea1b4d7c84086af949ac05c3",
+    "side": "60f33a74d929a21d15fb0f60d379b44c8a4c9563b764631319d469882a6fbcc2",
+    "rear": "d99950d2bb58ddbe80db9e40f77136199911c13f6ab8ac399529e0a3a5ceea86",
+    "combat": "7b1183910255d2a2ec190f187369165e741a3567e2e38468a6dcfa519e08f155"
+  },
+  "reviewSha256": "b102df6788de6a2c44d1f90313d7d3b02717a9fe993c144d4acfcfc6ea7cbd1e",
+  "webglSha256": "b82ca32804b39d7643d2c46dd691133dea7f4b75fc2209d14660f22eb3052720"
+}
