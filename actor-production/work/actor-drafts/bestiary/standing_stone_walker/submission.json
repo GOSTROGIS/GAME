@@ -1,0 +1,14 @@
+{
+  "actor": "standing_stone_walker",
+  "group": "enemies",
+  "modelSha256": "9013dd1f4c6d5ab180fdccc8399d1f8a7e75a0ec4738e0d0656c2245a1c6bbed",
+  "portraitSha256": "59395a0b315015ba9487f7ce3da740db3faacff7a3552bdf0021d150b444f4f4",
+  "views": {
+    "front": "07159af01904bf8f7c14808adfb12d807ea5f3c06074f9dd279b3d5c595b6708",
+    "side": "07e06af4d108cc4baead63b22a33ee61179277bfc035eb671318c948e7281870",
+    "rear": "ba42a1974545f2fd7f38d8e597ec929340febd3931a18573abb24150b50e3f1f",
+    "combat": "dfc6c940370c23eb69df9ea45ac0890bb8dedf7e15fa29810b9db771619c7ec3"
+  },
+  "reviewSha256": "75bca5543296d4bb361a8fd47f863df20136f5290269bc8efeab9803272b8235",
+  "webglSha256": "38a35a1da82bd225d06cd1acb1c038622c20d3bb4b849766e22388eed55a1c8a"
+}

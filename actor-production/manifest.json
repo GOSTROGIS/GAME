@@ -36493,6 +36493,42 @@
     "work/actor-drafts/cast/tilla_dane/individual-design-views/combat.webp": {
       "bytes": 76936,
       "sha256": "354e351d61ca03d059375878469a53eceaca7c9deb4fa5ff92d04ee3425132f4"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/standing-stone-walker.glb": {
+      "bytes": 4009984,
+      "sha256": "9013dd1f4c6d5ab180fdccc8399d1f8a7e75a0ec4738e0d0656c2245a1c6bbed"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/individual-design-views/concept.webp": {
+      "bytes": 109980,
+      "sha256": "59395a0b315015ba9487f7ce3da740db3faacff7a3552bdf0021d150b444f4f4"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/visual-release.json": {
+      "bytes": 440,
+      "sha256": "08a9cff4aec0b0d01c80d0767e325473d1899c27b24f8d8ba7bd81f81c54582a"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/webgl-pose-review.json": {
+      "bytes": 309,
+      "sha256": "45d59a6a49bd8d04f6c9bf7ef1a2e7b5065b98c0b76a5b0d2dcdeae7babeb6d0"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/submission.json": {
+      "bytes": 745,
+      "sha256": "d0d45dedcc371e9eab49a36812b20bb64a281559571b25d7c12b79424fd241af"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/individual-design-views/front.webp": {
+      "bytes": 58456,
+      "sha256": "07159af01904bf8f7c14808adfb12d807ea5f3c06074f9dd279b3d5c595b6708"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/individual-design-views/side.webp": {
+      "bytes": 36042,
+      "sha256": "07e06af4d108cc4baead63b22a33ee61179277bfc035eb671318c948e7281870"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/individual-design-views/rear.webp": {
+      "bytes": 59482,
+      "sha256": "ba42a1974545f2fd7f38d8e597ec929340febd3931a18573abb24150b50e3f1f"
+    },
+    "work/actor-drafts/bestiary/standing_stone_walker/individual-design-views/combat.webp": {
+      "bytes": 50544,
+      "sha256": "dfc6c940370c23eb69df9ea45ac0890bb8dedf7e15fa29810b9db771619c7ec3"
     }
   }
 }
