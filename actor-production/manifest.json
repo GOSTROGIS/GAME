@@ -41821,6 +41821,42 @@
     "work/actor-drafts/cast/lissi_dell/individual-design-views/combat.webp": {
       "bytes": 75742,
       "sha256": "57b8c0f6e5a7bcd9a8a301ebd0b4ac97e8fdccf3630b985bcb7a51a4cc6bbbbd"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/slate-vein-skitter.glb": {
+      "bytes": 9976184,
+      "sha256": "9d8ea1d3fae6146711abb740efaafd94cf2d21d37c7d161068a955cccc1acce6"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/individual-design-views/concept.webp": {
+      "bytes": 118104,
+      "sha256": "fff8288b8c8241333a6c4e9ef6a6939bd266fa6c2cd6b8649135081dbd329cb7"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/visual-release.json": {
+      "bytes": 286,
+      "sha256": "3a9dba40ed9a8d67b1b4571861d25b0bbebb857bf63a3d42b494ccc1ad48c6fa"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "b467a466a69e7121b321ba2414d0040be90e4ee1f3358636f52d6c2ea453ea4d"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/submission.json": {
+      "bytes": 742,
+      "sha256": "328341c7ae26f1956cecdc2b339ff6d76ce0367e642336dffe1e654f7d474b04"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/individual-design-views/front.webp": {
+      "bytes": 43768,
+      "sha256": "740ecac9cf52246aa38f5d3951585d9e3d3332fbf422c8ec0d7484a0fe4daa9f"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/individual-design-views/side.webp": {
+      "bytes": 49010,
+      "sha256": "d2c225785ccbc1c743794e6e787c3272511dc535e8e1f0dc822da334171acad2"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/individual-design-views/rear.webp": {
+      "bytes": 47902,
+      "sha256": "2fe9f1b119ac32375b1f58b8e5ee45ea59403feaf5812edb6eea0a3a565e5374"
+    },
+    "work/actor-drafts/bestiary/slate_vein_skitter/individual-design-views/combat.webp": {
+      "bytes": 31262,
+      "sha256": "1e22e93a3af82e5c31a605d0a2ce25b7dc41bc8a983a4f86ed4d3dd0a66c46a3"
     }
   }
 }
