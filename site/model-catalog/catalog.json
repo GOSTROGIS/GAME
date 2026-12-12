@@ -1,5 +1,5 @@
 {
-  "revision": "62e7067e1127bf635585372cbb36a5984dc15e98",
+  "revision": "371725ed97bbb97ae71f9106818eb4f5c2cf87fe",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4839,6 +4839,17 @@
       "studio": {
         "timestamp": 1796998168,
         "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+      }
+    },
+    "bestiary/cairn_rack": {
+      "model": "work/actor-drafts/bestiary/cairn_rack/cairn-rack.glb",
+      "bytes": 7182472,
+      "sha256": "35788975b4bc16559bf5bdf00297641f443786fbe3597eefb3568a0a0179c9fb",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "371725ed97bbb97ae71f9106818eb4f5c2cf87fe",
+        "timestamp": 1797077084
       }
     }
   }

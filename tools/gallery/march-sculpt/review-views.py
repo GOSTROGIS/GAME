@@ -43,6 +43,7 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "cairn_rack": 2.8,
         "mira_croft": 1.78,
         "fenn_kiver": 1.79,
         "mavis_latch": 1.48,

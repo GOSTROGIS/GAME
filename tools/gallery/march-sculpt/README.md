@@ -10,6 +10,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Joss Ell | factionless | studio-heads.py | Head |
 | Mavis Latch | afterward | studio-heads.py | Head |
 | Hearth Draft | enemy | hearth.py | Grate |
+| Cairn Rack | enemy | cairn.py | Head |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 |
 
 For trades.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The two traders share the facial mesh topology and use their own painted landmarks and texture.
@@ -34,3 +35,7 @@ ACTOR_REVIEW_BROWSER=$(command -v chromium) node "$studio/pose-check.mjs" . \
 ```
 
 For interactive editing, open the restored blend and run the sculpt script without the output argument. Save the result as a separate blend. The review renderer reimports the GLB and renders the front, profile, rear and arena angle. The arena angle shows a static silhouette. Check joint travel separately with the game loader. Compare all sides with the paintings and review the seams before using the studio submission and promotion steps.
+
+## Cairn Rack
+
+[Watch the crown sweep](../../../docs/animation/cairn-rack.gif) rendered from the exported GLB at half the source frame rate. The model carries six Blender actions at 24 fps. Attack takes 42 frames, including the counterturn through frame 16 and the low sweep around frames 26–31. Idle and Move loop in place. Hit, Yield and Victory play once. The short beam faces the opening described in the encounter text. The model is available from the bestiary and has no Sill Yard encounter yet.

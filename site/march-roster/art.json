@@ -238,5 +238,11 @@
     "panel": 4,
     "sha256": "c776e6986dd2516635bccbaeac8b6c1dda8cc50327b20b805e0c8c8e419c005b",
     "sourceSha256": "339bd8ae596741184165a5431274e3ab5e866d43fe0bcbf7eaf76089f7589088"
+  },
+  "cairn_rack": {
+    "folio": 7,
+    "panel": 3,
+    "sha256": "6088e0e9d7d10469c9a7ecd29e57e753cf1eabe3d130cce78573f1b808a6be44",
+    "sourceSha256": "47d54bd9718883f5b32b18f7ae973f127157effdf489c8c8c7b1a4671f82cfd9"
   }
 }
