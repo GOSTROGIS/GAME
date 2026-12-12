@@ -1,0 +1,14 @@
+{
+  "actor": "milepost_mimic",
+  "group": "enemies",
+  "modelSha256": "155adf2cd5e5839ae05d4836bac6fd905b59932be0b62c69f035f9ff82af3503",
+  "portraitSha256": "3a051d6bc3d79f1d4c12c21a126a836a7a90070c864b9a8c3cbedc17bbb31acb",
+  "views": {
+    "front": "4c562c7161ad3933551028f21361238242e26a4a26d5671aae4c4ed50181a0ef",
+    "side": "67bd549b615dd8096dc9e09fbfe9c390b056eefdc2090596485eae1ab62c350e",
+    "rear": "517596478ca9424be1bcc4328072a9c42b116e1a2e4a4c8db84f25724fbcea9d",
+    "combat": "93cae5cdff8081c71ae412388da71b1a07501d4723db0a4e034b82aa837198e1"
+  },
+  "reviewSha256": "ab7a2a7a39a8947beef46fcbe6b8f9ac7bca4f4ac92c889af0ac3a504ad485fa",
+  "webglSha256": "41b1b3594af3631a0ea934dcf067623a9697dcafcdd24dc5fea757e673b589ae"
+}
