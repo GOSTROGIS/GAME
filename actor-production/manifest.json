@@ -40309,6 +40309,42 @@
     "work/actor-drafts/bestiary/brineglass_limpet/individual-design-views/combat.webp": {
       "bytes": 68532,
       "sha256": "41990f371f72ab5e187afffa9578c539030649293629b2820a5c39e23e527aa7"
+    },
+    "work/actor-drafts/cast/aden_gull/aden-gull.glb": {
+      "bytes": 7408820,
+      "sha256": "114af25e0f37e48c65b0e7b659bacfd4acc57439bd7265e45524130292a7b6ca"
+    },
+    "work/actor-drafts/cast/aden_gull/individual-design-views/concept.webp": {
+      "bytes": 153630,
+      "sha256": "a30f162b2f25a3ad9cd7e43768e7f3721f487f4a42c83cf402036acf6e04e179"
+    },
+    "work/actor-drafts/cast/aden_gull/visual-release.json": {
+      "bytes": 327,
+      "sha256": "6a47e64a23c44d2041d629da5c0e182bc14991cb45846b30c3084b356c459ad0"
+    },
+    "work/actor-drafts/cast/aden_gull/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "4af2b3185ec4fd42b01a011ed5b5dfe3f29674ccd8e8a9949170f62d36b13129"
+    },
+    "work/actor-drafts/cast/aden_gull/submission.json": {
+      "bytes": 732,
+      "sha256": "d871bf6abc8e2f093b20980bef49d2acbf92b06e0a8c54c27fcfef27d9ee9bf5"
+    },
+    "work/actor-drafts/cast/aden_gull/individual-design-views/front.webp": {
+      "bytes": 66274,
+      "sha256": "238fe59e577aea57253ed591b3cca4faa0649e2222408c9ffd095777265e0842"
+    },
+    "work/actor-drafts/cast/aden_gull/individual-design-views/side.webp": {
+      "bytes": 60388,
+      "sha256": "05700913cbd77d47f7399527b5727e245f9a640780ebcb8d7ffa4a842dbf72a4"
+    },
+    "work/actor-drafts/cast/aden_gull/individual-design-views/rear.webp": {
+      "bytes": 58396,
+      "sha256": "1e5b2a86a1553bd4c84171aedf3ce44596ada38d9728ab12c9a4d9d6638a942b"
+    },
+    "work/actor-drafts/cast/aden_gull/individual-design-views/combat.webp": {
+      "bytes": 63730,
+      "sha256": "26ba4175cd87482fe0266a74e73da3ac3eb2bcb5ffea198edd4c238e375345eb"
     }
   }
 }

@@ -1,0 +1,14 @@
+{
+  "actor": "aden_gull",
+  "group": "people",
+  "modelSha256": "114af25e0f37e48c65b0e7b659bacfd4acc57439bd7265e45524130292a7b6ca",
+  "portraitSha256": "a30f162b2f25a3ad9cd7e43768e7f3721f487f4a42c83cf402036acf6e04e179",
+  "views": {
+    "front": "238fe59e577aea57253ed591b3cca4faa0649e2222408c9ffd095777265e0842",
+    "side": "05700913cbd77d47f7399527b5727e245f9a640780ebcb8d7ffa4a842dbf72a4",
+    "rear": "1e5b2a86a1553bd4c84171aedf3ce44596ada38d9728ab12c9a4d9d6638a942b",
+    "combat": "26ba4175cd87482fe0266a74e73da3ac3eb2bcb5ffea198edd4c238e375345eb"
+  },
+  "reviewSha256": "d5df9ecb336359a22442a1ce951c3f4b707c49ae16e1440007403d988256c814",
+  "webglSha256": "b1722e578fafd913ff4e7c200d740b547ed6caecb899e2dc3a5514e6d7716318"
+}
