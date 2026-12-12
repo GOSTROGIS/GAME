@@ -38293,6 +38293,42 @@
     "work/actor-drafts/cast/zera_wicklow/individual-design-views/combat.webp": {
       "bytes": 58310,
       "sha256": "a52ffd34108d62e7c65a1c85c9ba61426b68535760afd2a889033de9f421eb1d"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/ash-ladle-golem.glb": {
+      "bytes": 7605676,
+      "sha256": "c1d6af47994046d33cb56e8f0b88348d45d934a28d93817cd9039e9b57323f2e"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/individual-design-views/concept.webp": {
+      "bytes": 143776,
+      "sha256": "6b8d32f5b9d21469983a23b7468476ed16d5a1abbd3fdff6c7ae14eea3fb613a"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/visual-release.json": {
+      "bytes": 351,
+      "sha256": "78b3ecc39537555b32fe55264ffd8aed58a447b9b1a79c4a15ea6a1971c4f1a9"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "90f14c6c050c85d91cdbfdad9f526f3fcca0a7c90a8a62289bf1e30f38a0abfa"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/submission.json": {
+      "bytes": 739,
+      "sha256": "6bddc98a91ce1d29a558ac3f9865d9a28114024a64ddf92561d528f278f5bf5d"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/individual-design-views/front.webp": {
+      "bytes": 110214,
+      "sha256": "54b8ea6450d0db843936355a16e9a24357ec2b79b3af06b1067c14954ca9a619"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/individual-design-views/side.webp": {
+      "bytes": 65310,
+      "sha256": "eed32ee06fc1be2a59a6a2911e6b5c0ca9280d7e0b67e5a861c384880138e91a"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/individual-design-views/rear.webp": {
+      "bytes": 107524,
+      "sha256": "2a8d5ba33bb05fe07ce6aba6db0778274b14ec3f1adf391f5ad71963350b61e8"
+    },
+    "work/actor-drafts/bestiary/ash_ladle_golem/individual-design-views/combat.webp": {
+      "bytes": 100784,
+      "sha256": "bdd0b67caf3e899889f6bf305d041940f26e24b083247cf8c4f99927f9cbd826"
     }
   }
 }

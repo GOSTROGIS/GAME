@@ -1,0 +1,14 @@
+{
+  "actor": "ash_ladle_golem",
+  "group": "enemies",
+  "modelSha256": "c1d6af47994046d33cb56e8f0b88348d45d934a28d93817cd9039e9b57323f2e",
+  "portraitSha256": "6b8d32f5b9d21469983a23b7468476ed16d5a1abbd3fdff6c7ae14eea3fb613a",
+  "views": {
+    "front": "54b8ea6450d0db843936355a16e9a24357ec2b79b3af06b1067c14954ca9a619",
+    "side": "eed32ee06fc1be2a59a6a2911e6b5c0ca9280d7e0b67e5a861c384880138e91a",
+    "rear": "2a8d5ba33bb05fe07ce6aba6db0778274b14ec3f1adf391f5ad71963350b61e8",
+    "combat": "bdd0b67caf3e899889f6bf305d041940f26e24b083247cf8c4f99927f9cbd826"
+  },
+  "reviewSha256": "bcb9296e812c6761ff422ed118fd279e6201c60bb7b7354377c9eafbd11b613e",
+  "webglSha256": "c34b568c513c79ccf8cabc331d15b2235ae640fe3a75de2148e437cc5fbd80f1"
+}
