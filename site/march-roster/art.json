@@ -670,5 +670,53 @@
     "panel": 4,
     "sha256": "5ad2c522096923c69e270ba36d8c7a6e39e1233d5a9edf7abae74563c43e70b9",
     "sourceSha256": "ba3d112757fa977bb34fedf912bb859ac0fc1199fed04e603aa912978ea34fd2"
+  },
+  "taney_bell": {
+    "folio": 24,
+    "panel": 1,
+    "sha256": "59f580a7560a19d5efef982f94d262535e7f31c3cf3ec61c4774bb75dd4f3aa6",
+    "sourceSha256": "e57f9753ba9f98bf80a199be5557af861549ef65f28310fddaafbd74a3bd643c"
+  },
+  "rem_vell": {
+    "folio": 24,
+    "panel": 2,
+    "sha256": "edfe766ffb72e78cea53daed868e637d9d4da44f2356a96c998cc12bd1bcd5ed",
+    "sourceSha256": "e57f9753ba9f98bf80a199be5557af861549ef65f28310fddaafbd74a3bd643c"
+  },
+  "ysol_knot": {
+    "folio": 25,
+    "panel": 1,
+    "sha256": "6e535980fe11b7f6f1a7901315df596ac8abd5f82261b11419b3ffc59a97215d",
+    "sourceSha256": "dce71be56c20af504b2d5d5ae5b0d3c470171d9276bce8957d7395f75793f307"
+  },
+  "dara_quin": {
+    "folio": 25,
+    "panel": 2,
+    "sha256": "eae8cc7acf2e00aaa893df28d9ea2baf85d5a27de3400a97e29f0e89c4a28006",
+    "sourceSha256": "dce71be56c20af504b2d5d5ae5b0d3c470171d9276bce8957d7395f75793f307"
+  },
+  "bell_dust_bat": {
+    "folio": 24,
+    "panel": 3,
+    "sha256": "6e9dd6e45e3a7bfbd104b1bcddb9e77842ff4c5078faec2d429eb0608f8c8949",
+    "sourceSha256": "e57f9753ba9f98bf80a199be5557af861549ef65f28310fddaafbd74a3bd643c"
+  },
+  "folio_stalker": {
+    "folio": 24,
+    "panel": 4,
+    "sha256": "f76033bf0a03ed52d1068b474171392b21f2a4dd354209d765c47716f3d3c709",
+    "sourceSha256": "e57f9753ba9f98bf80a199be5557af861549ef65f28310fddaafbd74a3bd643c"
+  },
+  "pew_rail_ram": {
+    "folio": 25,
+    "panel": 3,
+    "sha256": "6c64ad851c00449bb8091703985432b793f5fef6c0a4302e7ec8158e3819ff83",
+    "sourceSha256": "dce71be56c20af504b2d5d5ae5b0d3c470171d9276bce8957d7395f75793f307"
+  },
+  "chantry_threadworm": {
+    "folio": 25,
+    "panel": 4,
+    "sha256": "196a4b64bb552686fa5d048e48bbcb64d535d136b2c6edb2959057a0b331df3d",
+    "sourceSha256": "dce71be56c20af504b2d5d5ae5b0d3c470171d9276bce8957d7395f75793f307"
   }
 }

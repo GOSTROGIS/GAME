@@ -4,6 +4,14 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Taney Bell | factionless | bell.py | Head and Hoop |
+| Rem Vell | factionless | vell.py | Head and Implement |
+| Ysol Knot | factionless | knot.py | Head and Implement |
+| Dara Quin | factionless | quin.py | Head and Rubbing |
+| Bell Dust Bat | enemy | bellbat.py | Head and Wing.1 |
+| Folio Stalker | enemy | stalker.py | Head and Hook.1 |
+| Pew Rail Ram | enemy | pewram.py | Head and Neck |
+| Chantry Threadworm | enemy | threadworm.py | Head and Ring.5 |
 | Gwena Moss | factionless | moss.py | Head and Implement |
 | Pal Aster | factionless | aster.py | Head and Implement |
 | Sel Ard | factionless | ard.py | Head and Stack |
@@ -170,6 +178,14 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Taney Bell](../../../docs/animation/taney-bell.gif) | Both ends of the thread stay joined through the snap at 36. |
+| [Rem Vell](../../../docs/animation/rem-vell.gif) | The book stays tucked in as the brass star advances at 33. |
+| [Ysol Knot](../../../docs/animation/ysol-knot.gif) | The falling rope reaches the lane at 36. |
+| [Dara Quin](../../../docs/animation/dara-quin.gif) | Seven chalk marks rise from the rubbing. The first one lands at 37. |
+| [Bell Dust Bat](../../../docs/animation/bell-dust-bat.gif) | The wing membranes fold inward and the jaw reaches forward at 34. |
+| [Folio Stalker](../../../docs/animation/folio-stalker.gif) | Twelve hinged pages lift as the forelegs close at 42. |
+| [Pew Rail Ram](../../../docs/animation/pew-rail-ram.gif) | The bent hoof signals the charge. Contact is at 34. |
+| [Chantry Threadworm](../../../docs/animation/chantry-threadworm.gif) | Watch the red cord draw tight. The mouth surges forward and the middle of the cord rises on 41. |
 | [Gwena Moss](../../../docs/animation/gwena-moss.gif) | The willow basket rises as Gwena sweeps a bunch of lavender through the lane at 30. |
 | [Pal Aster](../../../docs/animation/pal-aster.gif) | He braces the board and drives the free palm forward at 32. |
 | [Sel Ard](../../../docs/animation/sel-ard.gif) | Both hands tip seven slates. The first ring arrives at 34. The two echoes at 37 and 40 do no additional damage. |
@@ -326,11 +342,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

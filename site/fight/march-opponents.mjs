@@ -10,6 +10,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  taney_bell: [36, 2.42, 0, 2.12, 'She stretches the red thread across the hoop. Dodge the snap.', .52],
+  rem_vell: [33, 1.86, 0, 2.28, 'He tucks in the book. Step clear of the brass star.', .56],
+  ysol_knot: [36, 2.44, 0, 2.20, 'The tassel swings low. Sidestep the whip of the rope.', .68],
+  dara_quin: [37, 2.46, 0, 2.18, 'She pulls the rubbing taut. Step aside as the chalk marks lift.', .69],
+  bell_dust_bat: [34, 2.49, 0, 1.55, 'Dust gathers on its ears. Move against the drift.', .54],
+  folio_stalker: [42, 2.56, 61.36, 2.29, 'The pages part. Step outside the hooked forelegs.', .73],
+  pew_rail_ram: [34, 2.77, 0, 2.00, 'One hoof folds under its chest. Cross the aisle.', .76],
+  chantry_threadworm: [41, 2.50, 0, 1.12, 'Red threads stretch low. Sidestep before they tighten.', .65],
   gwena_moss: [30, 1.93, 0, 2.16, 'She lifts the basket to her left. Back away from the lavender sweep.', .82],
   pal_aster: [32, 1.76, 0, 2.29, 'He braces the board. Step aside as his free hand leaves his hip.', .52],
   sel_ard: [34, 2.51, 0, 2.17, 'The stack tips back. Step out of the ringing slates.', .68],

@@ -54,6 +54,17 @@
       "Yield": 50
     }
   },
+  "affb24245e9cc888ef0f80fda7d8845471b69740c305c10bbb77759dc44885bc": {
+    "key": "bestiary/bell_dust_bat",
+    "frames": {
+      "Idle": 84,
+      "Move": 24,
+      "Attack": 72,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 52
+    }
+  },
   "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c": {
     "key": "bestiary/blackwater_slink",
     "frames": {
@@ -107,6 +118,17 @@
       "Hit": 19,
       "Victory": 70,
       "Yield": 56
+    }
+  },
+  "d3fdce313324ec9d838198c1458db0c8f812b9356fdcd03a884150d22eab33ed": {
+    "key": "bestiary/chantry_threadworm",
+    "frames": {
+      "Idle": 102,
+      "Move": 40,
+      "Attack": 78,
+      "Hit": 22,
+      "Victory": 80,
+      "Yield": 60
     }
   },
   "3daf2d4ea1bf0772f4aadfd83971d9c9af671f986708d77ad05d6f2777b9c12e": {
@@ -241,6 +263,17 @@
       "Yield": 54
     }
   },
+  "02700dad6ba4f327c2c156e7522e3859d86f5c297fca2e5cf89b260e477a3cc7": {
+    "key": "bestiary/folio_stalker",
+    "frames": {
+      "Idle": 104,
+      "Move": 32,
+      "Attack": 70,
+      "Hit": 18,
+      "Victory": 68,
+      "Yield": 58
+    }
+  },
   "c8cf7afc3ff762d4abf1ff36a787ab347e1e9a88b2aa2f54560081546e55cc30": {
     "key": "bestiary/frit_skimmer",
     "frames": {
@@ -371,6 +404,17 @@
       "Hit": 22,
       "Victory": 76,
       "Yield": 58
+    }
+  },
+  "c7674cda76b048d8495a1a6372dbe4bbc33c38e9b650a79098ea6e4d315c63ea": {
+    "key": "bestiary/pew_rail_ram",
+    "frames": {
+      "Idle": 90,
+      "Move": 28,
+      "Attack": 78,
+      "Hit": 22,
+      "Victory": 72,
+      "Yield": 56
     }
   },
   "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d": {
@@ -701,6 +745,17 @@
       "Hit": 19,
       "Victory": 78,
       "Yield": 54
+    }
+  },
+  "a76ed508cc3d089516c05036af931e9cb771adcf26480110f4a1f7978394a458": {
+    "key": "cast/dara_quin",
+    "frames": {
+      "Idle": 102,
+      "Move": 40,
+      "Attack": 62,
+      "Hit": 19,
+      "Victory": 76,
+      "Yield": 55
     }
   },
   "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a": {
@@ -1231,6 +1286,17 @@
       "Yield": 54
     }
   },
+  "f6d058e99c4e08d69289bb589e02dfd7802ea3f87a6c455e74bcb58ed89b581a": {
+    "key": "cast/rem_vell",
+    "frames": {
+      "Idle": 108,
+      "Move": 32,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 76,
+      "Yield": 59
+    }
+  },
   "e4a26639d1b16252b05bc5947640937be7ffe920dc6e951764ff3c71293a497d": {
     "key": "cast/rhea_oat",
     "frames": {
@@ -1284,6 +1350,17 @@
       "Hit": 17,
       "Victory": 65,
       "Yield": 51
+    }
+  },
+  "f244fb9e8a5b5875648051c7bc399127dc58fc41c7774fe26df93bcf61a5f904": {
+    "key": "cast/taney_bell",
+    "frames": {
+      "Idle": 100,
+      "Move": 38,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 56
     }
   },
   "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4": {
@@ -1350,6 +1427,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "136fec0f6e6a5f80f30d5e2a76b3e879266b37c31c96814130c1c64668c4afda": {
+    "key": "cast/ysol_knot",
+    "frames": {
+      "Idle": 109,
+      "Move": 38,
+      "Attack": 66,
+      "Hit": 19,
+      "Victory": 72,
+      "Yield": 57
     }
   },
   "e4e57f0013437236b02bf8f12cb1a4535e0c3f59b6826c932d675a7242f5d440": {

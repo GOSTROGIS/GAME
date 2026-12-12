@@ -46,6 +46,10 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "ysol_knot": 1.88,
+        "rem_vell": 1.89,
+        "dara_quin": 1.79,
+        "taney_bell": 1.74,
         "pal_aster": 1.89,
         "gwena_moss": 1.896,
         "odo_spur": 1.85,
@@ -438,6 +442,45 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.09 if name != "combat" else 0.33))
             * 3
         )
+    if path.name == "bell_dust_bat":
+        a, z = {
+            "front": (0.21, 0.29),
+            "side": (1.081, 0.092),
+            "rear": (3.217, 0.171),
+            "combat": (-0.47, 0.29),
+        }[name]
+        p = Vector((0, 0, 1.32))
+        c.data.ortho_scale = 3.56
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "folio_stalker":
+        a = {"front": 0, "side": 2.266, "rear": 3.836, "combat": 1.163}[name]
+        c.data.ortho_scale = 3.343
+        p = Vector((-0.124, 0.081, 1.106))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
+            * 3
+        )
+    if path.name == "chantry_threadworm":
+        a, z = {
+            "front": (-0.61, 0.386),
+            "side": (1.57, 0.336),
+            "rear": (3.66, 0.547),
+            "combat": (0.783, 0.687),
+        }[name]
+        p = Vector((0.035, 0.182, 0.445))
+        c.data.ortho_scale = 3.47
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "pew_rail_ram":
+        a, z = {
+            "front": (0.58, 0.181),
+            "side": (1.57, 0.161),
+            "rear": (3.39, 0.216),
+            "combat": (-0.701, 0.234),
+        }[name]
+        p = Vector((0, -0.097, 1.018))
+        c.data.ortho_scale = 3.03
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "cloister_burrower":
         a = {"front": 0.735, "side": 1.57, "rear": 3.31, "combat": -0.85}[name]
         p = Vector((0, -0.065, 0.516))

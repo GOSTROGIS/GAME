@@ -8,6 +8,14 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "ysol_knot": (109, 38, 66, 19, 72, 57),
+    "dara_quin": (102, 40, 62, 19, 76, 55),
+    "bell_dust_bat": (84, 24, 72, 18, 72, 52),
+    "folio_stalker": (104, 32, 70, 18, 68, 58),
+    "taney_bell": (100, 38, 64, 18, 70, 56),
+    "rem_vell": (108, 32, 64, 18, 76, 59),
+    "chantry_threadworm": (102, 40, 78, 22, 80, 60),
+    "pew_rail_ram": (90, 28, 78, 22, 72, 56),
     "pal_aster": (116, 40, 60, 18, 79, 61),
     "vellum_spinner": (96, 32, 72, 20, 78, 54),
     "gwena_moss": (116, 37, 58, 21, 84, 63),
@@ -150,6 +158,13 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "ysol_knot",
+    "dara_quin",
+    "pew_rail_ram",
+    "folio_stalker",
+    "taney_bell",
+    "rem_vell",
+    "chantry_threadworm",
     "pal_aster",
     "vellum_spinner",
     "gwena_moss",
@@ -264,6 +279,7 @@ if grounded or actor in {
     "flue_siphon",
     "drownlight_drifter",
     "bog_lantern_fly",
+    "bell_dust_bat",
     "razorwing_moth",
     "deacon_halix_bell_of_noon",
     "mother_nacre_open_rib",
@@ -284,6 +300,10 @@ else:
 
 
 grips = {
+    "ysol_knot": [("Hand.-1", "Implement")],
+    "dara_quin": [("Hand.1", "Rubbing"), ("Hand.-1", "Rubbing")],
+    "taney_bell": [("Hand.1", "Hoop"), ("Hand.-1", "Thimble")],
+    "rem_vell": [("Hand.-1", "Book"), ("Hand.1", "Implement")],
     "pal_aster": [("Hand.-1", "Implement")],
     "gwena_moss": [("Hand.-1", "Implement"), ("Hand.1", "Basket")],
     "sel_ard": [("Hand.1", "Stack"), ("Hand.-1", "Stack")],
@@ -436,7 +456,12 @@ def sample(frame):
                     16 if name == "Attack" and frame == 34 else 8
                 ), (name, frame, grounded_tips)
         assert low >= -0.001, (name, frame, low)
-        if actor in ("razorwing_moth", "bog_lantern_fly", "drownlight_drifter"):
+        if actor in (
+            "bell_dust_bat",
+            "razorwing_moth",
+            "bog_lantern_fly",
+            "drownlight_drifter",
+        ):
             assert low > 0.01, (name, frame, low)
         if actor == "cinder_snout" and name == "Attack" and 32 <= frame <= 35:
             assert 0.001 < low < 0.04, (name, frame, low)
@@ -523,6 +548,100 @@ for name, count in timings.items():
     frames = [sample(i) for i in range(count + 1)]
     assert all(isfinite(x) for f in frames for row in f.values() for x in row), name
     first, last = frames[0], frames[-1]
+    if actor == "pew_rail_ram":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        pair = ("Fore.1.Foot", "Hind.-1.Foot", "Fore.-1.Foot", "Hind.1.Foot")
+        if name == "Attack":
+            draw = posed(pair[0])[:, :3, 3]
+            assert draw[14, 1] - draw[0, 1] > 0.238
+            assert draw[14, 2] - draw[0, 2] > 0.15
+            for n in pair[1:]:
+                assert all(distance(f[n], first[n]) < 1e-4 for f in frames[:17])
+            assert posed("Root")[:, 1, 3].argmin() == 34
+            assert posed("Head")[34, 1, 3] < -1.8
+        if name == "Move":
+            for n in pair:
+                assert np.ptp(posed(n)[:, 2, 3]) > 0.12
+    if actor == "bell_dust_bat":
+
+        def wingpath(b):
+            return np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+        if name in ("Idle", "Move"):
+            for s in (-1, 1):
+                tip = wingpath(f"Point.0.{s}")
+                assert np.ptp(tip[:, 2, 3]) > 0.76
+        if name == "Attack":
+            root = wingpath("Root")[:, :3, 3]
+            assert abs(root[34, 0]) < 0.001 and root[34, 1] < -1.43
+            assert root[17, 2] - root[34, 2] > 0.85
+            assert wingpath("Jaw")[34, 1, 3] < -1.82
+            for s in (-1, 1):
+                dust = np.linalg.norm(wingpath(f"Drift.2.{s}")[:, :3, 0], axis=1)
+                assert dust[0] < 0.1 and dust[16] > 4.0 and dust[52] < 0.1
+        if name == "Yield":
+            assert wingpath("Root")[-1, 2, 3] < 0.58
+
+    if actor == "folio_stalker":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for side in [-1, 1]:
+            for j in range(2):
+                foot = track(f"Leg.{side}.{j}.Foot")
+                if name != "Move":
+                    assert np.abs(foot - foot[0]).max() < 1e-4
+                else:
+                    assert np.ptp(foot[:, 2, 3]) > 0.103
+            if name == "Attack":
+                root = track("Root")
+                for i in range(6):
+                    page = track(f"Folio.{side}.{i}")
+                    hinge = np.linalg.inv(root) @ page
+                    assert np.abs(hinge[:, :3, 3] - hinge[0, :3, 3]).max() < 1e-4
+                    assert np.abs(hinge[27, :3, :3] - hinge[0, :3, :3]).max() > 0.16
+                hook = track(f"Hook.{side}")
+                point = np.linalg.inv(hook[0]) @ np.array(
+                    [
+                        0.995 * np.sin(1.071) + 0.19 * side * np.cos(1.071),
+                        -0.995 * np.cos(1.071) + 0.19 * side * np.sin(1.071),
+                        0.788,
+                        1,
+                    ]
+                )
+                tips = hook @ point
+                fwd = tips[:, 0] * np.sin(1.071) - tips[:, 1] * np.cos(1.071)
+                x = tips[:, 0] * np.cos(1.071) + tips[:, 1] * np.sin(1.071)
+                print("Hook", side, fwd.argmax(), x[42], fwd[42], tips[42, 2])
+                assert fwd.argmax() == 42 and abs(fwd[42] - 2.03074) < 0.001
+                assert (
+                    abs(x[42] - 0.08702 * side) < 0.001 and 0.428 < tips[42, 2] < 0.439
+                )
+
+    if actor == "taney_bell":
+        silk = np.array(
+            [[f[f"Thread.{i}"] for i in range(20)] for f in frames]
+        ).reshape(-1, 20, 4, 4)
+        axes = np.array(
+            [
+                np.array(rig.data.bones[f"Thread.{i}"].matrix_local)[:3, :3].T
+                @ [0, 0, 0.1]
+                for i in range(19)
+            ]
+        )
+        ends = silk[:, :-1, :3, 3] + np.einsum(
+            "fijk,ik->fij", silk[:, :-1, :3, :3], axes
+        )
+        assert np.max(abs(ends - silk[:, 1:, :3, 3])) < 0.0001, np.max(
+            abs(ends - silk[:, 1:, :3, 3])
+        )
+        if name == "Attack":
+            assert np.max(abs(silk[36, 10, :3, 3] - [0, -1.62, 1.16])) < 0.002
+
     if actor == "vellum_spinner":
 
         def stations(n):
@@ -1672,3 +1791,56 @@ for name, count in timings.items():
                 and contact[32, 1] < -1.074
                 and 1.15 < contact[32, 2] < 1.38
             )
+    if actor == "dara_quin" and name == "Attack":
+        for i in range(7):
+            marks = np.array([f[f"Mark.{i}"] for f in frames]).reshape(-1, 4, 4)
+            visible = np.linalg.norm(marks[:, :3, 0], axis=1)
+            assert (
+                visible[37 + i % 4] > 1 and visible[0] < 0.001 and visible[-1] < 0.001
+            )
+            if not i:
+                assert np.max(abs(marks[37, :3, 3] - [0, -1.68, 1.13])) < 0.002
+        assert all(f"Dust.{i}" in moving for i in range(12))
+    if actor == "ysol_knot":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        links = np.array(
+            [
+                [np.array(f[f"Fall.{i}"]).reshape(4, 4)[:3, 3] for i in range(7)]
+                for f in frames
+            ]
+        )
+        assert (
+            np.max(np.abs(np.linalg.norm(np.diff(links, axis=1), axis=2) - 0.12))
+            < 0.0001
+        )
+        if name == "Attack":
+            mat = np.array([f["Fall.6"] for f in frames]).reshape(-1, 4, 4)
+            tip = (mat @ np.linalg.inv(mat[0]) @ [-0.383, -0.298, 0.696, 1])[:, :3]
+            assert tip[:, 1].argmin() == 36
+            assert (
+                abs(tip[36, 0]) < 0.025
+                and tip[36, 1] < -1.66
+                and 1.05 < tip[36, 2] < 1.2
+            )
+    if actor == "chantry_threadworm" and name == "Attack":
+
+        def thread(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        line = thread("Silk.12")[:, 0, 3] - thread("Silk.0")[:, 0, 3]
+        knot = thread("Silk.6")
+        print("Silk spans", line[[0, 29, -1]], "Knot", knot[41, :3, 3])
+        assert (
+            abs(line[29] - 1.548) < 0.002
+            and abs(line[0] - (0.732 + 0.023 * np.sin(2))) < 0.002
+            and abs(line[0] - line[-1]) < 0.001
+        )
+        assert knot[41, 1, 3] < -1.857 and abs(knot[41, 0, 3]) < 0.001
+        assert knot[41, 2, 3] > knot[29, 2, 3] + 0.05
+        assert thread("Head")[41, 1, 3] < -1.48
+    if actor == "rem_vell" and name == "Attack":
+        case = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+        tip = case[:, :3, 3] + 0.194 * case[:, :3, 1]
+        print("Rem star", tip[33])
+        assert abs(tip[33, 0]) < 0.07 and tip[33, 1] < -1.19

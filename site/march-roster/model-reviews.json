@@ -1454,5 +1454,109 @@
       "combat": "07c9a673e9676e6ac0c04776f285f59ca14c9141c4267f20c3e1e99b71151694"
     },
     "sheetSha256": "c76f6e8339972530c9305005a0f54148f0e08139a2bc6cb49fbdb725e87005df"
+  },
+  "cast/taney_bell": {
+    "sha256": "f244fb9e8a5b5875648051c7bc399127dc58fc41c7774fe26df93bcf61a5f904",
+    "portraitSha256": "59f580a7560a19d5efef982f94d262535e7f31c3cf3ec61c4774bb75dd4f3aa6",
+    "silhouette": "The left hand holds a curtain hoop with an open burned edge. A red thread winds across the opening before it snaps forward on 36.",
+    "rear": "The pinned hair lifts above the embroidered cloak. A row of bobbins sits at the waist.",
+    "views": {
+      "study": "1df7de4d099d6e1eb04fb48f55c40c3d2fcee63e9b8edd79a84da52375faf84c",
+      "side": "95c4ff32bb80eeb5c084b630ef4e69cdc120b8144526269614e917b47b3179cc",
+      "rear": "73d0d0b581a8cd503d5aaa3e118a303b0161bb10d00265028e3f9664b064d4bd",
+      "combat": "6b2292b403f23756bb15a332062132a3919ae3787f001d38a81ff9c8e78e20dd"
+    },
+    "sheetSha256": "18c2b868136c5c7edc98fa62bb55feb1467a68cb7acc1708b4f7098c129908c3"
+  },
+  "cast/rem_vell": {
+    "sha256": "f6d058e99c4e08d69289bb589e02dfd7802ea3f87a6c455e74bcb58ed89b581a",
+    "portraitSha256": "edfe766ffb72e78cea53daed868e637d9d4da44f2356a96c998cc12bd1bcd5ed",
+    "silhouette": "Round spectacles and a short beard sit above two bound books. The star cap of the brass case reaches forward on 33.",
+    "rear": "A stitched chart follows the back seam of the dark coat. The book and case move with their respective wrists.",
+    "views": {
+      "study": "1cebeffb0e9383bd8bf46e9fa8a65bc904fe7ea45f1c8e2410b049c6665da925",
+      "side": "39350ef89fe03f08f941428f71e60e946813c718d205c4e0b0ac625be94c1a78",
+      "rear": "a879b2a88556624285f3ed43c58dd139cc06ac84a02c1117e55cef5686d43587",
+      "combat": "507bf3198408bb5f62e2b1e7d3c5ee227df38bc0d95dfd200dd61d86565b58de"
+    },
+    "sheetSha256": "53014df93ffb2e2253e92b6d69a1f25bd2beac64cc29b30da19c2d0ab6fe103a"
+  },
+  "cast/ysol_knot": {
+    "sha256": "136fec0f6e6a5f80f30d5e2a76b3e879266b37c31c96814130c1c64668c4afda",
+    "portraitSha256": "6e535980fe11b7f6f1a7901315df596ac8abd5f82261b11419b3ffc59a97215d",
+    "silhouette": "Ysol brings a large loop of rope forward, letting the free length swing out to full reach on 36.",
+    "rear": "The striped panels part above the boots beneath a knotted belt. Hair coils behind the head.",
+    "views": {
+      "study": "595ee9e1b70581764dd2e16edc17434f7937c65b4f1ecea75fa963437af64e7d",
+      "side": "ffcd3698169928d03455219bd23f2761a8ec7c945f55f87f5ee916ba43d6a7b7",
+      "rear": "fa0d08417d882635567b21e24689197800e157e616b66bc0346c5f8985f705fa",
+      "combat": "e3a7533c67fc847ff9056740b14d8885438f83388d7e3264f239a368209c8c36"
+    },
+    "sheetSha256": "18ae28f9b2bbd9799837bd84dfb183c0ff23a2f154c7d2c7d847ce1141a42d08"
+  },
+  "cast/dara_quin": {
+    "sha256": "a76ed508cc3d089516c05036af931e9cb771adcf26480110f4a1f7978394a458",
+    "portraitSha256": "eae8cc7acf2e00aaa893df28d9ea2baf85d5a27de3400a97e29f0e89c4a28006",
+    "silhouette": "Both hands grip the worn edge of a rubbing. The first chalk mark crosses the lane at 37.",
+    "rear": "The long copper braid falls over the trim of the short cape and the outer skirt flares around the boots.",
+    "views": {
+      "study": "66b26d0b41ee691ab90c84b7107001271dcc734640356f98172fa34e51b713f8",
+      "side": "ef4d2926a9beba3e490d566f977a84733081c59766f920e14b49108be3b9ab83",
+      "rear": "f0a93265f32d41c909f255282574619f7723caf051a9d7a0e6bc6c0e469073a6",
+      "combat": "783ae2b7881f2eb53b696c94989d5eda389287a035bf61506bb49ce10bccda1e"
+    },
+    "sheetSha256": "c0731d9fd35dd37cf9fa52eefe0d3127efcad7a77904726bc8a77cdd5110f386"
+  },
+  "bestiary/bell_dust_bat": {
+    "sha256": "affb24245e9cc888ef0f80fda7d8845471b69740c305c10bbb77759dc44885bc",
+    "portraitSha256": "6e9dd6e45e3a7bfbd104b1bcddb9e77842ff4c5078faec2d429eb0608f8c8949",
+    "silhouette": "The silver dust shakes loose from two upright ears as the mouth opens. The bite lands on 34.",
+    "rear": "The silver flecks on both membranes follow the ribs to their scalloped tips. The fur is drawn down between the wings.",
+    "views": {
+      "study": "113b176151b22d163abba2d75262e48ee7992c4242c77ab8f8ad1532ff3d63cd",
+      "side": "793be0dc7da3c4583ef0223a842372ff7507c94f6153c775744798f460adf54f",
+      "rear": "d989df49ddf109ba689d40f7570e7c7839f531b47a89f7c1c4d12026b57f0a41",
+      "combat": "678e8cc7077cd08927ebceb08f87a2f25d8467ba882ea67ff8313f4c6a92e42f"
+    },
+    "sheetSha256": "a6a430d2109b5e0af99bfe7de78c6071e7fead6d63b5f1b235d882289bca0bda"
+  },
+  "bestiary/folio_stalker": {
+    "sha256": "02700dad6ba4f327c2c156e7522e3859d86f5c297fca2e5cf89b260e477a3cc7",
+    "portraitSha256": "f76033bf0a03ed52d1068b474171392b21f2a4dd354209d765c47716f3d3c709",
+    "silhouette": "Two long antennae frame the staring eyes. Both hooks fold together on 42 as four legs hold the body above the floor.",
+    "rear": "Twelve hinged leaves open to expose a narrow back. Their torn lower margins fall clear of the legs.",
+    "views": {
+      "study": "9ee78591c78727979c6bfa0f7a7e79e42a039aff999097543ae8fee9f0905225",
+      "side": "4b18a3a99a3ca9cbcc4275a02941c5709d60aa2bf5e33edf85f9523ef65a8826",
+      "rear": "2a73f4b3ecde17ed5888a331ab8f9ce05fabcd7e680212b028332996eaef21ac",
+      "combat": "c6797915e7966f229720f8952b6d39eb6ebc1b51c5b6077240a2c511cc3cf2f3"
+    },
+    "sheetSha256": "712fc0f9b3f6bc7c2b6ca92b4e6398a82675e1e5629f9b1b03edf96740478831"
+  },
+  "bestiary/pew_rail_ram": {
+    "sha256": "c7674cda76b048d8495a1a6372dbe4bbc33c38e9b650a79098ea6e4d315c63ea",
+    "portraitSha256": "6c64ad851c00449bb8091703985432b793f5fef6c0a4302e7ec8158e3819ff83",
+    "silhouette": "Polished wooden horns frame the narrow pupils. The lifted forehoof folds back at 14, then the head drives forward at 34.",
+    "rear": "Two red valances hang over the hindquarters with rows of embroidered quatrefoils above the fringe.",
+    "views": {
+      "study": "a6f993b1c0a6c111f001581ebbaaaee5d4e70aa4be8ee79efcc323cad98d4d85",
+      "side": "f877a62a3dc69aa3d74a6f477768760a2779378ad01445bcbbefcbb36e936fc1",
+      "rear": "e63a6c20fa7a93103b230fe00da1f9bd8358c6175edb188e7456bd6d6bce73e5",
+      "combat": "3d7db5d9bdf937c494ed3b0800f51a0ae0974064a0098c9acf03dc61ab2e4044"
+    },
+    "sheetSha256": "c21bd6d5440b493a69ee24312a1cb944483c59a0b607bb28c30f11d5145b9685"
+  },
+  "bestiary/chantry_threadworm": {
+    "sha256": "d3fdce313324ec9d838198c1458db0c8f812b9356fdcd03a884150d22eab33ed",
+    "portraitSha256": "196a4b64bb552686fa5d048e48bbcb64d535d136b2c6edb2959057a0b331df3d",
+    "silhouette": "The ribbed lip folds around a recessed throat. Red silk uncoils ahead of the mouth and the front rings contract as the thread rises on 41.",
+    "rear": "Knotted cords bind the two broad turns of the body into successively smaller rings near the tail.",
+    "views": {
+      "study": "fa3c701275aa6848984f10a82357f11a34cc870760128a6e46c1c5f6902ae3af",
+      "side": "0b72591821b05b9db5e54dcb26dfde0f4ac8f0f131d5f3a11b905bfa0dc029a8",
+      "rear": "5a636cb0c128188f111df0603b477148e11c898f9f593b155fe0249be95717b4",
+      "combat": "1186477487c87634a197b1b66a5ce3dbcf3893de92babe66589da6c8fa5773d6"
+    },
+    "sheetSha256": "86b1247b2faa8fd25da1a314cec96cf6e0539eda2469a9972c65769014d36977"
   }
 }

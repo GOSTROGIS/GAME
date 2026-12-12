@@ -44,6 +44,14 @@ Against the [Organ Pipe Viper](https://gostrogis.github.io/GAME/fight/?player=iv
 
 [See the same six fighters attacking from the player side](yard-cloister-players.jpg). Each panel shows the health bars immediately after contact.
 
+### The last eight Abbey fights
+
+[Try Taney Bell against the Chantry Threadworm](https://gostrogis.github.io/GAME/fight/?player=taney_bell&opponent=chantry_threadworm). Taney draws her hand away from the embroidery hoop and snaps the thread forward on frame 36. The Threadworm pulls its line tight on the floor before its body contracts on frame 41.
+
+[Play as the Bell Dust Bat against the Pew Rail Ram](https://gostrogis.github.io/GAME/fight/?player=bell_dust_bat&opponent=pew_rail_ram). Both land on frame 34. The bat sheds silver dust on its descent. The ram raises one forehoof while the other three stay planted.
+
+Compare [all eight attacks by the player](yard-choir-players.jpg) with [the same attacks by opponents](yard-choir.jpg). Each panel shows the game on the impact frame.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
