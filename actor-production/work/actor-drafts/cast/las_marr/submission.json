@@ -1,0 +1,14 @@
+{
+  "actor": "las_marr",
+  "group": "people",
+  "modelSha256": "5168cd1cb8e07052005333f2dea96478742b554abf92d0554350c6ccc7923702",
+  "portraitSha256": "47785c4f0eda8da2d4deb32b05445a94c5cffed30a7ccceb76f62c5deaf82d4a",
+  "views": {
+    "front": "51729ac85806a746853bc056a56f0818351f69640021bd8d021dcea9ab1c43a1",
+    "side": "17996a2d264523ad3cd43e83a0ffd8ef2e04ea744daaa270cb7ee8cdb918fad1",
+    "rear": "697415797d2ff82fe0a4d15d2020489697eb5b4796382e62af76885974a128e6",
+    "combat": "603d97f14b9e795023165a1b7d37d6984387e07a6709737901459980fb0a9689"
+  },
+  "reviewSha256": "55f0e615f9eec510cebd327a2c80908a4dcc7e5c820eebedae889dafef35a68e",
+  "webglSha256": "fb550dfcba60a52a3f061bc0a3366340fdb1f9208b09e42aecbd497f506e08f5"
+}
