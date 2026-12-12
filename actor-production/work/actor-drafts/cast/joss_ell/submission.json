@@ -1,0 +1,14 @@
+{
+  "actor": "joss_ell",
+  "group": "people",
+  "modelSha256": "4921086074570536e90401877f15b8b0c8bf5c22af496f3ff8c1a0a4523ab96a",
+  "portraitSha256": "9e962f61436a73783b319ce86f15c4332c671ad0c35ca143a2bc1837d48f0d44",
+  "views": {
+    "front": "9c14c5979691ff34c6db2b53d7bcf5c9be0d204d8f534abca73b11bbf217341c",
+    "side": "16486bfb79a3abbde76981bfccf0df0fbb543bd421247271ffdb9f5b71618031",
+    "rear": "a327ad8b313f4dd17fff48bda657a01d8e252d98a87c3c38c5b96936da52ac40",
+    "combat": "7bf5e1ce8b0836d262ea02ebcd99b9f861cd7c534f853639205d867ea6b0466b"
+  },
+  "reviewSha256": "6622dd32c0571ee1729e46dfcc00b868f2094f21713233a6a4ad5faeb284bf49",
+  "webglSha256": "83de8868369c054dc2f63a78fb95de31b33abb257bb8e52f75f416487fa75f34"
+}
