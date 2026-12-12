@@ -1,0 +1,84 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+import { opponents } from '../../site/fight/encounter.mjs';
+
+const browser=await chromium.launch({
+  executablePath:process.env.CHROME_PATH||undefined,
+  args:['--enable-unsafe-swiftshader','--use-angle=swiftshader']
+});
+try{
+  for(const mobile of [false,true]){
+    const page=await browser.newPage({
+      viewport:mobile?{width:375,height:740}:{width:1160,height:850},
+      hasTouch:mobile,deviceScaleFactor:Number(process.env.YARD_TEST_SCALE||1)
+    });
+    // Local fixtures still pass through the live fight's SHA-256 check.
+    if(process.argv[3])await page.route(opponents.alma_tern.url,route=>route.fulfill({
+      path:process.argv[3],headers:{'Access-Control-Allow-Origin':'*'}
+    }));
+    const errors=[];
+    page.on('pageerror',error=>errors.push(error.message));
+    page.on('console',msg=>{if(msg.text().includes('Gear unavailable')||msg.text().includes('preview unavailable'))errors.push(msg.text());});
+    page.setDefaultTimeout(120000);
+    await page.goto(new URL('fight/?opponent=alma_tern',process.argv[2]).href);
+    const gear=page.getByRole('button',{name:'Gear',exact:true});
+    const dialog=page.locator('#yard-gear');
+    const act=locator=>mobile?locator.tap():locator.click();
+    const slot=name=>dialog.locator('[name='+name+']');
+    const ready=()=>page.getByRole('button',{name:'Enter the yard'}).waitFor();
+    const hp=async (player,opponent)=>page.waitForFunction(([p,e])=>
+      document.querySelector('#warden').max===p&&document.querySelector('#crab').max===e,[player,opponent]);
+    const choices=mobile?['prove','quilt','sift']:['lintel','kiln','stoke'];
+    const target=mobile?112:121;
+    await ready();
+    await act(gear);
+    await slot('head').selectOption('reed');
+    await act(dialog.locator('.equip'));
+    await hp(108,100);
+    await act(gear);
+    await slot('wearer').selectOption('alma_tern');
+    const view=()=>dialog.locator('canvas').screenshot();
+    const start=await view();
+    for(const [i,key] of ['head','shoulders','wrists'].entries())await slot(key).selectOption(choices[i]);
+    const after=await view();
+    assert(!start.equals(after));
+    assert(await dialog.evaluate(d=>d.scrollWidth<=d.clientWidth+1));
+    assert.match(await dialog.innerText(),new RegExp('100 → '+target));
+    if(process.env.YARD_PROOF)await dialog.screenshot({path:process.env.YARD_PROOF+'/alma-'+(mobile?'mobile':'desktop')+'.png'});
+    await act(dialog.getByRole('button',{name:'Turn right'}));
+    assert(!after.equals(await view()));
+    await act(dialog.locator('.equip'));
+    await hp(108,target);
+    await page.reload();
+    await ready();
+    await hp(108,target);
+    await act(gear);
+    assert.equal(await slot('head').inputValue(),'reed');
+    await slot('wearer').selectOption('alma_tern');
+    assert.equal(await slot('head').inputValue(),choices[0]);
+    await act(dialog.locator('.original'));
+    await act(dialog.locator('.cancel'));
+    await hp(108,target);
+    await act(page.getByRole('button',{name:'Enter the yard'}));
+    await page.waitForFunction(()=>document.querySelector('#wardrobe button').disabled);
+    await act(page.getByRole('button',{name:'Pause'}));
+    assert(await gear.isDisabled());
+    await page.selectOption('#opponent','vesper-cant');
+    await ready();
+    await act(gear);
+    assert.equal(await slot('wearer').locator('option').count(),1);
+    assert.equal(await slot('head').inputValue(),'reed');
+    await act(dialog.locator('.cancel'));
+    await page.selectOption('#opponent','alma_tern');
+    await ready();
+    await hp(108,target);
+    await act(gear);
+    await slot('wearer').selectOption('alma_tern');
+    await act(dialog.locator('.original'));
+    await act(dialog.locator('.equip'));
+    await hp(108,100);
+    assert.deepEqual(errors,[]);
+    await page.close();
+    console.log(mobile?'Mobile':'Desktop','passed both wearers, preview, rotation, equip, lock, persistence, cancellation, switch and reset.');
+  }
+}finally{await browser.close();}

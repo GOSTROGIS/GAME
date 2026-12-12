@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { slots, bonuses, loadout, readGear, saveGear } from '../../site/fight/gear.mjs';
-import { encounter, step } from '../../site/fight/encounter.mjs';
+import { slots, fittings, bonuses, loadout, readGear, saveGear } from '../../site/fight/gear.mjs';
+import { encounter, opponents, step } from '../../site/fight/encounter.mjs';
 import { battleStats } from '../../site/fight/stats.mjs';
 
 async function documentFor(file){
@@ -68,6 +68,44 @@ for(const gear of [bonuses(),bonuses(heavy),bonuses({head:'reed',shoulders:'alde
   for(let frame=0;frame<38;frame++)step(world,{x:0,z:0,attack:!frame},1/60);
   assert.equal(world.enemy.hp,world.enemy.stats.hp-expected.damage);
 }
+// Alma has a separate set of fitted assets, saved choices, and encounter bonuses.
+const actor='alma_tern', fitting=fittings.get(actor);
+const alma=await documentFor(fitting.file.replace(/\.glb$/,''));
+const mounts=new Map();
+for(const node of alma.nodes){
+  const {item,bone,fit}=node.extras;
+  assert.equal(fit,opponents[actor].sha256,'Refit Alma’s gear to the reviewed body');
+  assert(alma.meshes[node.mesh].primitives.length>=2);
+  if(!mounts.has(item))mounts.set(item,new Set());
+  assert(!mounts.get(item).has(bone));
+  mounts.get(item).add(bone);
+}
+const joints={head:['Head'],shoulders:['Arm.-1','Arm.1'],wrists:['Forearm.-1','Forearm.1']};
+for(const {key,items} of fitting.slots){
+  for(const {id} of items.slice(1))assert.deepEqual(mounts.get(id),new Set(joints[key]));
+}
+assert.equal(mounts.size,6);
+const [heads,shoulders,wrists]=fitting.slots;
+const choices=new Set();
+for(const h of heads.items)for(const s of shoulders.items)for(const w of wrists.items){
+  const enemyGear=bonuses({head:h.id,shoulders:s.id,wrists:w.id},actor);
+  choices.add(JSON.stringify(enemyGear));
+  const world=encounter(actor,{gear:bonuses(heavy),enemyGear});
+  const expected=battleStats(actor,{gear:enemyGear});
+  const {enemy,player}=world;
+  assert.equal(enemy.hp,expected.hp);
+  assert.equal(player.hp,118);
+  world.phase='playing';
+  enemy.z=player.z;
+  const x=enemy.x;
+  step(world,{x:0,z:0},1/60);
+  assert(Math.abs(enemy.x-x+expected.speed/60)<1e-8);
+  enemy.x=player.x+1.35;
+  for(let frame=0;frame<62;frame++)step(world,{x:0,z:0},1/60);
+  assert.equal(player.hp,118-expected.damage);
+}
+assert.equal(choices.size,27);
+assert.deepEqual(bonuses(heavy,actor),bonuses({},actor));
 const cache=new Map();
 Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{
   getItem:key=>cache.get(key),setItem:(key,value)=>cache.set(key,value)
@@ -75,8 +113,14 @@ Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{
 assert(saveGear('bell-warden',heavy));
 assert.deepEqual(readGear('bell-warden'),heavy);
 assert.deepEqual(readGear('other'),loadout());
+const tileSet={head:'lintel',shoulders:'kiln',wrists:'stoke'};
+assert(saveGear(actor,tileSet));
+assert.deepEqual(readGear(actor),tileSet);
+assert.deepEqual(readGear('bell-warden'),heavy);
+assert.deepEqual(bonuses(tileSet,actor),{hp:21,damage:9,speed:-.3,weight:43});
+assert.deepEqual(bonuses(tileSet),bonuses());
 cache.set([...cache.keys()][0],'bad data');
 assert.deepEqual(readGear('bell-warden'),loadout());
 delete globalThis.localStorage;
 assert.equal(saveGear('bell-warden',heavy),false);
-console.log('Verified six fitted pieces, ten bone attachments, 27 loadouts, overload, growth and local saves.');
+console.log('Verified 12 fitted pieces, 20 mounts, 27 loadouts each, overload, growth, combat and separate saves.');

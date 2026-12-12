@@ -27,7 +27,7 @@ for(const [select,options] of [[region,beastRegions],[tier,beastTiers]]){
 }
 const progression=createGrowth({onChange:refit});
 const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth});
-const fresh=()=>encounter(chooser.value,{growth:progression.growth,gear:gear.bonuses,tier:Number(tier.value)});
+const fresh=()=>encounter(chooser.value,{growth:progression.growth,gear:gear.bonuses(),enemyGear:gear.bonuses(chooser.value),tier:Number(tier.value)});
 let world=fresh(),ready=false,shown='',selectFighter;
 function describe(){
   const {player:p,enemy:e}=world;
@@ -163,6 +163,7 @@ async function boot(){
     return {name,model,root,mixer,actions,previous:null,version:-1,actor:null};
   }
   function release(view){
+    gear.detach(view.name,view.model);
     scene.remove(view.root);
     applyBeastVariant(view.model);
     view.mixer.stopAllAction();
@@ -215,6 +216,7 @@ async function boot(){
           fighter=null;
         }
         const next=originals[id]??await load(id,'enemy',signal);
+        if(!signal.aborted)await gear.attach(next.model,id,opponents[id].sha256,signal);
         if(signal.aborted){release(next);return;}
         fighter=next;
         scene.add(fighter.root);
@@ -241,6 +243,9 @@ async function boot(){
   let outcomeTime=0,marks=0,awarded,preview=0;
   function frame(now){
     const elapsed=(now-last)/1000,dt=Math.min(.06,elapsed);last=now;
+    // The wardrobe has its own WebGL scene. Keep the covered arena still
+    // while comparing gear, so both contexts never compete on phones.
+    if(gear.open&&ready){requestAnimationFrame(frame);return;}
     if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);queued.attack=queued.dodge=false;acc-=1/60;}}
     else acc=0;
     const p=world.player,e=world.enemy,paused=world.phase==='paused';

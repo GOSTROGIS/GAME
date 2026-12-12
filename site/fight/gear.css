@@ -39,3 +39,6 @@
   #yard-gear .gear-stats {grid-template-columns:1fr 1fr}
   #yard-gear .gear-stats div {display:flex;justify-content:space-between;gap:.4rem;font-size:.77rem}
 }
+#yard-gear .gear-actor {display:grid;grid-template-columns:5rem 1fr;align-items:center;margin-top:.45rem}
+#yard-gear .gear-actor select {margin:0}
+#yard-gear .gear-actor select:disabled {color:inherit;border-color:transparent;opacity:1;appearance:none}

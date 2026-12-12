@@ -2,17 +2,17 @@ import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone } from 'three/addons/utils/SkeletonUtils.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { slots } from './gear.mjs';
 
-export async function pieces(){
-  const {scene}=await new GLTFLoader().loadAsync('assets/gear.glb');
+export async function pieces({file},digest){
+  const {scene}=await new GLTFLoader().loadAsync('assets/'+file);
+  if(digest&&scene.children.some(piece=>piece.userData.fit!==digest)) throw Error('Gear needs refitting for this model');
   return scene.children;
 }
 
 // The Blender pieces and the body share a mesh-local origin. The glTF inverse
 // binds include the arena placement, but the game scales the outer scene again.
 // Compose only the original placement, independent of animation or world scale.
-export function fit(model, pieces) {
+export function fit(model, pieces, {slots}) {
   let skin;
   model.traverse(o=>{if(!skin && o.isSkinnedMesh)skin=o;});
   if(!skin) throw Error('Missing gear rig');
@@ -43,14 +43,19 @@ export function fit(model, pieces) {
 
 // One isolated pose, redrawn only on a change or turn. The yard keeps its
 // own animated character, so canceling a preview never affects the fight.
-export function preview(model, parts){
+export function preview(model, parts, fitting){
   const stand=clone(model);
   stand.scale.setScalar(1);
-  stand.position.set(0,0,0);
-  const apply=fit(stand,parts);
+  stand.position.fromArray(fitting.center).negate();
+  const apply=fit(stand,parts,fitting);
+  return {stand,apply,span:fitting.span,dispose(){
+    stand.traverse(o=>o.skeleton?.dispose());
+  }};
+}
+
+// One WebGL context for all wearers. Never retain a departed opponent's rig.
+export function turntable(){
   const turntable=new T.Group();
-  turntable.add(stand);
-  stand.position.set(.05,-.735,0);
   const scene=new T.Scene();
   scene.add(turntable,new T.HemisphereLight(0xfef2d1,0x605648,1.9));
   const light=new T.DirectionalLight(0xffdfbf,2.4);
@@ -62,7 +67,7 @@ export function preview(model, parts){
   camera.position.set(0,.26,2);
   camera.lookAt(0,0,0);
   let renderer;
-  return (canvas,equipment,yaw)=>{
+  return (canvas,{stand,apply,span},equipment,yaw)=>{
     if(!renderer){
       renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true});
       renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
@@ -78,10 +83,14 @@ export function preview(model, parts){
     apply(equipment);
     const {clientWidth:w,clientHeight:h}=canvas;
     renderer.setSize(w,h,false);
-    camera.right=.35*w/h;
+    const half=span*.5*Math.max(1,h/w);
+    camera.top=half;
+    camera.bottom=-half;
+    camera.right=half*w/h;
     camera.left=-camera.right;
     camera.updateProjectionMatrix();
     turntable.rotation.y=yaw;
-    renderer.render(scene,camera);
+    turntable.add(stand);
+    try{ renderer.render(scene,camera); }finally{ turntable.remove(stand); }
   };
 }

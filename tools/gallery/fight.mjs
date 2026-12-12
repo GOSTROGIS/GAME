@@ -1,3 +1,4 @@
+import { fittings } from '../../site/fight/gear.mjs';
 import { copyFile,mkdir,readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { dirname,resolve } from 'node:path';
@@ -31,10 +32,13 @@ export async function publishFight(root,out){
     }
     await copyFile(resolve(src,name),resolve(dest,name));
   }
-  const gear=await readFile(resolve(src,'assets/gear.glb'));
-  if(gear.toString('ascii',0,4)!=='glTF'||gear.readUInt32LE(8)!==gear.length)
-    throw Error('Unresolved gear model');
-  await copyFile(resolve(src,'assets/gear.glb'),resolve(dest,'assets/gear.glb'));
+  for(const {file} of fittings.values()){
+    const name='assets/'+file;
+    const gear=await readFile(resolve(src,name));
+    if(gear.toString('ascii',0,4)!=='glTF'||gear.readUInt32LE(8)!==gear.length)
+      throw Error('Unresolved gear model: '+name);
+    await copyFile(resolve(src,name),resolve(dest,name));
+  }
   for(const name of ['sister-sile','orrin-wake']){
     await copyFile(resolve(root,'site/infirmary/saints',name+'.glb'),resolve(dest,'assets',name+'.glb'));
   }

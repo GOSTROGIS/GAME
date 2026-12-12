@@ -11,10 +11,10 @@ function actor(kind,x,z,stats) {
   return {kind,x,z,angle:kind==='player'?Math.PI/2:-Math.PI/2,stats,hp:stats.hp,stamina:stats.stamina,
     clip:'Idle',age:0,version:0,hitDone:false,cooldown:0,evade:0,evadeCooldown:0,dx:0,dz:0};
 }
-export function encounter(opponent='knucklelatch',{growth,gear,tier=1}={}) {
+export function encounter(opponent='knucklelatch',{growth,gear,enemyGear,tier=1}={}) {
   if(!Object.hasOwn(opponents,opponent))throw Error('Unknown opponent '+opponent);
   const player={...warden,...battleStats('bell-warden',{growth,gear})};
-  const enemy={...opponents[opponent],...battleStats(opponent,{tier})};
+  const enemy={...opponents[opponent],...battleStats(opponent,{tier,gear:enemyGear})};
   return {opponent,player:actor('player',-2.4,.35,player),enemy:actor('enemy',2.4,-.35,enemy),phase:'ready',message:'',flash:0};
 }
 function change(a,clip,force=false) {
