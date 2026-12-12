@@ -1,12 +1,12 @@
 {
-  "sha256": "0022e2864955c3c7c189276d75801cdefdb665cd89d8f1aac6b59a20b80748df",
+  "sha256": "36186cad338b21ec27800f231b7d4e9ce81606891c6bd54783a4300d627be490",
   "joint": "Hand1",
-  "bones": 14,
+  "bones": 19,
   "meshes": 10,
-  "sampledVertices": 3754,
-  "movedVertices": 105,
-  "peakTravelInModelDiagonals": 0.011278923350087684,
-  "changedPixels": 211,
-  "modelPixels": 11926,
+  "sampledVertices": 5821,
+  "movedVertices": 124,
+  "peakTravelInModelDiagonals": 0.018231507823561206,
+  "changedPixels": 242,
+  "modelPixels": 15410,
   "animationClips": 0
 }

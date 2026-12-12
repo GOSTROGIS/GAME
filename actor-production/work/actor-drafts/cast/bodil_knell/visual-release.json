@@ -1,0 +1,43 @@
+{
+  "id": "bodil_knell",
+  "sha256": "36186cad338b21ec27800f231b7d4e9ce81606891c6bd54783a4300d627be490",
+  "sourcePainting": "af839098defb02c024a696236ef6948e5fd999dc843658377ad42c283dd9caff",
+  "joints": 19,
+  "authoredGeometry": true,
+  "sourceDirectory": "march-sculpt",
+  "views": {
+    "study": "89384a44471e444f63130ec570b9c23a670af3ccdbd6a4d9f174ecf6614a6491",
+    "side": "bfc4218df4a51f44914013facb75c66a4c771c1b56f2e9e2567a0c2059e15aa3",
+    "rear": "880b7d070691f963c5b3230a9eb0f64abc36de1897db0ecefb663fd9277a856d",
+    "combat": "447d68741d8a9e6561ca3c2a93a87f6a99792014fef0b105405e300754ee8981"
+  },
+  "testedJoints": {
+    "Hand.1": {
+      "movedVertices": 1106,
+      "fixedVertices": 72580,
+      "peakTravel": 0.073411
+    },
+    "Head": {
+      "movedVertices": 33690,
+      "fixedVertices": 39996,
+      "peakTravel": 0.291235
+    }
+  },
+  "webgl": {
+    "sha256": "36186cad338b21ec27800f231b7d4e9ce81606891c6bd54783a4300d627be490",
+    "joint": "Hand1",
+    "bones": 19,
+    "meshes": 10,
+    "sampledVertices": 5821,
+    "movedVertices": 124,
+    "peakTravelInModelDiagonals": 0.018231507823561206,
+    "changedPixels": 242,
+    "modelPixels": 15410,
+    "animationClips": 0
+  },
+  "artistReview": {
+    "decision": "publish",
+    "shape": "An open bony arch suspends a measured upside-down face and independent hour tongue above six cast bells and two separate hanging sleeves.",
+    "reverse": "The reverse study guides the nape, shoulder bones, embroidered back panels and torn hems. The clapper and bells have independent controls."
+  }
+}

@@ -1,25 +1,26 @@
 {
-  "joints": 14,
-  "vertices": 7393,
+  "id": "bodil_knell",
+  "sha256": "36186cad338b21ec27800f231b7d4e9ce81606891c6bd54783a4300d627be490",
+  "sourcePainting": "af839098defb02c024a696236ef6948e5fd999dc843658377ad42c283dd9caff",
+  "joints": 19,
+  "authoredGeometry": true,
+  "sourceDirectory": "march-sculpt",
+  "views": {
+    "study": "89384a44471e444f63130ec570b9c23a670af3ccdbd6a4d9f174ecf6614a6491",
+    "side": "bfc4218df4a51f44914013facb75c66a4c771c1b56f2e9e2567a0c2059e15aa3",
+    "rear": "880b7d070691f963c5b3230a9eb0f64abc36de1897db0ecefb663fd9277a856d",
+    "combat": "447d68741d8a9e6561ca3c2a93a87f6a99792014fef0b105405e300754ee8981"
+  },
   "testedJoints": {
     "Hand.1": {
-      "movedVertices": 524,
-      "fixedVertices": 6869,
-      "peakTravel": 0.049184
+      "movedVertices": 1106,
+      "fixedVertices": 72580,
+      "peakTravel": 0.073411
     },
     "Head": {
-      "movedVertices": 3189,
-      "fixedVertices": 4204,
-      "peakTravel": 0.11677
+      "movedVertices": 33690,
+      "fixedVertices": 39996,
+      "peakTravel": 0.291235
     }
-  },
-  "sha256": "0022e2864955c3c7c189276d75801cdefdb665cd89d8f1aac6b59a20b80748df",
-  "source": "da426c380665e6aef25b8ec9815a8c8d294fc2cc4ef21d8ff60e3325d94b460a",
-  "record": "a348e46a832835a67e5ae887498b4feee93eba6cfe25012c792ae929b6d8dd42",
-  "views": {
-    "study": "ba77a226c35b99128ecc0dc92d4361c4dcb7323f08d8a05dcd4107d421d1352b",
-    "side": "6408606a53898cf669c08a6de6e7be676a50a6683cc54efae24be1cf5ef277d8",
-    "rear": "e1e410704dde622b85066ba012dfed7b5556e194fa73ab30bf0a765787219d40",
-    "combat": "d67eb1a870e2e30b154cff7fdc192f7edc3bc93dd3f6cfd30a53eea474ca2c14"
   }
 }

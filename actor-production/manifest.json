@@ -32683,32 +32683,32 @@
       "sha256": "26e3b7a93e19b55506927f6a2cbade452ad75d92b71ab03de2743a33af79e5a2"
     },
     "work/actor-drafts/cast/bodil_knell/bodil-knell.glb": {
-      "bytes": 670252,
-      "sha256": "0022e2864955c3c7c189276d75801cdefdb665cd89d8f1aac6b59a20b80748df"
+      "bytes": 4915668,
+      "sha256": "36186cad338b21ec27800f231b7d4e9ce81606891c6bd54783a4300d627be490"
     },
     "work/actor-drafts/cast/bodil_knell/individual-design-views/concept.webp": {
       "bytes": 125776,
       "sha256": "af839098defb02c024a696236ef6948e5fd999dc843658377ad42c283dd9caff"
     },
     "work/actor-drafts/cast/bodil_knell/pose-review.json": {
-      "bytes": 882,
-      "sha256": "f0840f343c9bad3f32cbcc7420c057ba7f3853863deeed87f3d0ccf7ba48f267"
+      "bytes": 886,
+      "sha256": "50d6970ed8ae1621c67dfddd2c04894b7888e6076fc8274868ad5949f5cd9ae9"
     },
     "work/actor-drafts/cast/bodil_knell/individual-design-views/study.webp": {
-      "bytes": 10824,
-      "sha256": "ba77a226c35b99128ecc0dc92d4361c4dcb7323f08d8a05dcd4107d421d1352b"
+      "bytes": 23026,
+      "sha256": "89384a44471e444f63130ec570b9c23a670af3ccdbd6a4d9f174ecf6614a6491"
     },
     "work/actor-drafts/cast/bodil_knell/individual-design-views/side.webp": {
-      "bytes": 6104,
-      "sha256": "6408606a53898cf669c08a6de6e7be676a50a6683cc54efae24be1cf5ef277d8"
+      "bytes": 9992,
+      "sha256": "bfc4218df4a51f44914013facb75c66a4c771c1b56f2e9e2567a0c2059e15aa3"
     },
     "work/actor-drafts/cast/bodil_knell/individual-design-views/rear.webp": {
-      "bytes": 11488,
-      "sha256": "e1e410704dde622b85066ba012dfed7b5556e194fa73ab30bf0a765787219d40"
+      "bytes": 22860,
+      "sha256": "880b7d070691f963c5b3230a9eb0f64abc36de1897db0ecefb663fd9277a856d"
     },
     "work/actor-drafts/cast/bodil_knell/individual-design-views/combat.webp": {
-      "bytes": 10994,
-      "sha256": "d67eb1a870e2e30b154cff7fdc192f7edc3bc93dd3f6cfd30a53eea474ca2c14"
+      "bytes": 20922,
+      "sha256": "447d68741d8a9e6561ca3c2a93a87f6a99792014fef0b105405e300754ee8981"
     },
     "work/march-source/plates/54.png": {
       "bytes": 3209915,
@@ -32980,7 +32980,7 @@
     },
     "work/actor-drafts/cast/bodil_knell/webgl-pose-review.json": {
       "bytes": 322,
-      "sha256": "1c97afaff477527927eac7a29bd7d134b8c48dc962234540d77adc7b24c045f6"
+      "sha256": "e3a7da8d369f3ee941cce2f661a486ea374d6817d9a15aa22f05b55ef48d6677"
     },
     "work/actor-drafts/cast/davo_keel/webgl-pose-review.json": {
       "bytes": 321,
@@ -34341,6 +34341,26 @@
     "work/saint-source/turnarounds/winding_hare-rear.webp": {
       "sha256": "a4b44c03466b8b1361902dc1fc323d5ebc7113030720a1cfd80df163170f5e2b",
       "bytes": 78138
+    },
+    "work/actor-drafts/cast/bodil_knell/visual-release.json": {
+      "bytes": 1609,
+      "sha256": "a333e4dfb65e4ae4e8b52bd67fa1df43b06afbe66bc77101f4dc6071d23788eb"
+    },
+    "work/march-source/authored/march-sculpt/bodil-face.json": {
+      "bytes": 25613,
+      "sha256": "9a4cfdd3a82e32bc4a158753cab8306759494f087b8926bb8deab3e1a91603d4"
+    },
+    "work/march-source/authored/march-sculpt/bodil_knell.py": {
+      "bytes": 15775,
+      "sha256": "0dc170c6a4002aef82e292edb0f72c4c21f4febb92797d638ad98cecb8d9da4a"
+    },
+    "work/actor-drafts/cast/bodil_knell/individual-design-views/rear-reference.webp": {
+      "bytes": 86880,
+      "sha256": "bd5ae7c279712f404a3876b4df16330d5d17d345318e4dcf27b1fe9b5b248cb4"
+    },
+    "work/march-source/march-model-review.mjs": {
+      "bytes": 1611,
+      "sha256": "1174afc39bf5ad040ca2e854742ef010f719e981cb291e11f042d57979e6be3f"
     }
   }
 }
