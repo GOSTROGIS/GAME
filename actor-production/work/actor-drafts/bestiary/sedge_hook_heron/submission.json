@@ -1,0 +1,14 @@
+{
+  "actor": "sedge_hook_heron",
+  "group": "enemies",
+  "modelSha256": "be05985a4e4770b8d0a6570d2bb736154adf1193d7101bef0adfc82c297e3187",
+  "portraitSha256": "4b3bd59f8770637c6fa772bcc452ef9630ffe486c9be73411cc86788566361dd",
+  "views": {
+    "front": "e63679be0d1277fec2060d3922167b62077fc724be5df68d7ff000b2a46ef76b",
+    "side": "211015555f12fa7e2882eef2c5ff57ac3d3d9da79d2751dbca3a6a4c0c4fe326",
+    "rear": "6d4866b785b1bd9bcefc2aafb2cc00a7244abc8a12cd0ca0f6fe6ef663db7d1b",
+    "combat": "25fc102cff6a38e125f71d536d4e00b3e678c82c5b8b4c821986085a134b1204"
+  },
+  "reviewSha256": "709c5b9a2bffce7ec4f3e40b39107e391016e674738ad13c866ca7d7e7cfef5c",
+  "webglSha256": "c9785e1d8f0181de2dea01f9ba4fa057fff8482919966bc323583fccc2a214e8"
+}

@@ -37429,6 +37429,42 @@
     "work/actor-drafts/bestiary/drownlight_drifter/individual-design-views/combat.webp": {
       "bytes": 106700,
       "sha256": "1afe082f681c901ceddae15f2dcef676565c74d291d2d5f9d44974063923e3de"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/sedge-hook-heron.glb": {
+      "bytes": 6676840,
+      "sha256": "be05985a4e4770b8d0a6570d2bb736154adf1193d7101bef0adfc82c297e3187"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/individual-design-views/concept.webp": {
+      "bytes": 104216,
+      "sha256": "4b3bd59f8770637c6fa772bcc452ef9630ffe486c9be73411cc86788566361dd"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/visual-release.json": {
+      "bytes": 397,
+      "sha256": "6919ffe6a5eb32ff1181817e4b26e47ced2bc9b4da50cdfa37d4dbc99dda980f"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "271b8608385d11a4fde881a4555102741480a2b6f8f7a83023fb58acb0caeeb8"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/submission.json": {
+      "bytes": 740,
+      "sha256": "079a54020ab9d619e4b6ad0d6d3808ac3c862143f1711d7994eb5cd9773e1b64"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/individual-design-views/front.webp": {
+      "bytes": 39678,
+      "sha256": "e63679be0d1277fec2060d3922167b62077fc724be5df68d7ff000b2a46ef76b"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/individual-design-views/side.webp": {
+      "bytes": 61100,
+      "sha256": "211015555f12fa7e2882eef2c5ff57ac3d3d9da79d2751dbca3a6a4c0c4fe326"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/individual-design-views/rear.webp": {
+      "bytes": 48806,
+      "sha256": "6d4866b785b1bd9bcefc2aafb2cc00a7244abc8a12cd0ca0f6fe6ef663db7d1b"
+    },
+    "work/actor-drafts/bestiary/sedge_hook_heron/individual-design-views/combat.webp": {
+      "bytes": 52912,
+      "sha256": "25fc102cff6a38e125f71d536d4e00b3e678c82c5b8b4c821986085a134b1204"
     }
   }
 }
