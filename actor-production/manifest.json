@@ -43729,6 +43729,42 @@
     "work/actor-drafts/cast/pritch_glass/courtyard/submission.json": {
       "bytes": 900,
       "sha256": "e8909a65806c772896eb140dde8c840ab107698d4b8831d9ee2acc910f9fa2a9"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/model.glb": {
+      "bytes": 13288844,
+      "sha256": "7f295d13cf7124933419ea76af4403d4f2ced601a5488059cd7a43c55e718531"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/review.json": {
+      "bytes": 468,
+      "sha256": "16a077d15fc54c8073cb6b9ea0b3f699bc63f83e03b066441ee6b71d4b3b04ab"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "ac50935c138eef6353b729fd3cacb0d0c294e0806829331becbaba24136035ca"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/clips.json": {
+      "bytes": 749,
+      "sha256": "5453c4387dfc61344d5894f2c7e982d91ce7a94858877e811c9634aa9864cef5"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/front.webp": {
+      "bytes": 67872,
+      "sha256": "c891ccdb592016f0eb5aa0bf3b53d3b9dde4f16f81ed058f22b9c769674e2b9c"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/side.webp": {
+      "bytes": 58188,
+      "sha256": "f719609c9ea6837af3bde80305ca07ea4c31d494e4005307d33cf119f3835d39"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/rear.webp": {
+      "bytes": 67534,
+      "sha256": "aa0bd8138c5390f10163f8034b1f6273ea4da70aba00e4145ab3811a58902d03"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/combat.webp": {
+      "bytes": 63838,
+      "sha256": "a5c281728b1a4e524f31a39c015695e386dee44f0249a96720721011dd596e90"
+    },
+    "work/actor-drafts/cast/vellin_the_unwritten/courtyard/submission.json": {
+      "bytes": 938,
+      "sha256": "94bc2dc571386f9bd055abef7db02d5374ff8615662e0e93a0eb7f02aa4abd89"
     }
   }
 }

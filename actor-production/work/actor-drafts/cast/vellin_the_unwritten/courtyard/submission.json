@@ -1,0 +1,13 @@
+{
+  "sha256": "7f295d13cf7124933419ea76af4403d4f2ced601a5488059cd7a43c55e718531",
+  "portrait": "assets/characters/npcs/unwritten-roads/vellin-the-unwritten-v1.png",
+  "portraitSha256": "d4e47a5aaae1d0bb2fa5cfa290aa5b276c1e1d2b36da498520e0989886b5440b",
+  "silhouette": "The brass compass stands open in the left hand and a line of chalk curves above the right. Scrolls hang at two heights across a mended coat.",
+  "rear": "A tipped wooden frame crosses the leather back straps. Its split corners and a few strands of cloth project above the shoulders. The dark panels fall clear of the boots.",
+  "views": {
+    "study": "c891ccdb592016f0eb5aa0bf3b53d3b9dde4f16f81ed058f22b9c769674e2b9c",
+    "side": "f719609c9ea6837af3bde80305ca07ea4c31d494e4005307d33cf119f3835d39",
+    "rear": "aa0bd8138c5390f10163f8034b1f6273ea4da70aba00e4145ab3811a58902d03",
+    "combat": "a5c281728b1a4e524f31a39c015695e386dee44f0249a96720721011dd596e90"
+  }
+}
