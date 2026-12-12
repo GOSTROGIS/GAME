@@ -1,0 +1,14 @@
+{
+  "actor": "illa_rung",
+  "group": "mutants",
+  "modelSha256": "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43",
+  "portraitSha256": "58eda830ca826441c232ba7b253920a6f09624823a0d69034eb2dff2fb6ba21f",
+  "views": {
+    "front": "ef13413ef16a56759e28f9bfc0fb62fafb2ad49eb751d0c4c765845ced74b4fc",
+    "side": "aa1be97ff7ba26d84262037fe2ceb64a446e1e8afbb912762f37d90a859128c8",
+    "rear": "c3b3fc1f3a04e706007b5e18e3a0fbb94acd5ddbfd87ec68ac923b96abee481e",
+    "combat": "248d85d9029c28859c69ab7cc973317fcb2d8d24b9cb241cc8916a9537197a1a"
+  },
+  "reviewSha256": "d4e52e9d054b8231413fc6a909779d0a94635a816c65f47992a0884d0e53abdc",
+  "webglSha256": "f07a450488f80c33c4b51d30351e7d7edd852b1568e3467ac59113f858acb31f"
+}

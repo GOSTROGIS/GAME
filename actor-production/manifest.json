@@ -32443,8 +32443,8 @@
       "sha256": "22f81f6c58f2e5062ac7660b1bf421b7d38603a3a3e146788d64aebf485e4e83"
     },
     "work/actor-drafts/cast/illa_rung/illa-rung.glb": {
-      "bytes": 1105596,
-      "sha256": "cea1864099ad8e980d0a67ce713cd3f304747becbbc3852f3c5506463458bb7d"
+      "bytes": 7540876,
+      "sha256": "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43"
     },
     "work/actor-drafts/cast/illa_rung/individual-design-views/concept.webp": {
       "bytes": 115266,
@@ -32459,16 +32459,16 @@
       "sha256": "b932bb5a8318ebc492de5a3a89781b2e21e48f171be8a10d742bbb4da2e917d3"
     },
     "work/actor-drafts/cast/illa_rung/individual-design-views/side.webp": {
-      "bytes": 5588,
-      "sha256": "5da435eab8aef0b6d8022efd5d9282468d2b34f5cfa2d0b2466eff93e9326ab4"
+      "bytes": 46806,
+      "sha256": "aa1be97ff7ba26d84262037fe2ceb64a446e1e8afbb912762f37d90a859128c8"
     },
     "work/actor-drafts/cast/illa_rung/individual-design-views/rear.webp": {
-      "bytes": 9448,
-      "sha256": "36534b9d1149bcde6777be4d46f1f97fb05ad9f3efabed7db6ce94afed204980"
+      "bytes": 59172,
+      "sha256": "c3b3fc1f3a04e706007b5e18e3a0fbb94acd5ddbfd87ec68ac923b96abee481e"
     },
     "work/actor-drafts/cast/illa_rung/individual-design-views/combat.webp": {
-      "bytes": 9204,
-      "sha256": "2c71a2ec31fae6bc6d16f9a3672892979a9eca989af6a7771a63f6e3e7f6ad8c"
+      "bytes": 49868,
+      "sha256": "248d85d9029c28859c69ab7cc973317fcb2d8d24b9cb241cc8916a9537197a1a"
     },
     "work/march-source/plates/52.png": {
       "bytes": 3035260,
@@ -32947,8 +32947,8 @@
       "sha256": "0715b337f198f1c346c16c9369a8cda8bb3069a38e135320b20c2a5bf5345fb3"
     },
     "work/actor-drafts/cast/illa_rung/webgl-pose-review.json": {
-      "bytes": 320,
-      "sha256": "4325038a12e5206e82b1127561930aa38c1935a83acda672d92f21f857c83303"
+      "bytes": 310,
+      "sha256": "5eff0807e2ccf121a7673b099cdb07ac21d6580ddb583820506086f4ec0a83b3"
     },
     "work/actor-drafts/cast/darr_woad/webgl-pose-review.json": {
       "bytes": 322,
@@ -35593,6 +35593,18 @@
     "work/actor-drafts/cast/nett_ower/individual-design-views/front.webp": {
       "bytes": 121842,
       "sha256": "064eff78406be42922a06aa22cbcf21a3449a111d9c8070f7e1e760ad9ad5a76"
+    },
+    "work/actor-drafts/cast/illa_rung/visual-release.json": {
+      "bytes": 537,
+      "sha256": "a02d64b1de02ee31c8be3b34e1631d1db194204ec26bbc1bb8f8ef4b57923f84"
+    },
+    "work/actor-drafts/cast/illa_rung/submission.json": {
+      "bytes": 733,
+      "sha256": "740e5677b0a611fe3c1b9cff1dc1431f7e216c32a7be8139a5468d24e5a3a7ad"
+    },
+    "work/actor-drafts/cast/illa_rung/individual-design-views/front.webp": {
+      "bytes": 56538,
+      "sha256": "ef13413ef16a56759e28f9bfc0fb62fafb2ad49eb751d0c4c765845ced74b4fc"
     }
   }
 }
