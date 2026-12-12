@@ -1,0 +1,50 @@
+{
+  "sha256": "f4719ca3b10186ce9a0255c7e63518a854239e7e2b15e374cb56900e56a932d6",
+  "joint": "Signet",
+  "stats": {
+    "Attack": [
+      10195,
+      17193,
+      14694,
+      11715
+    ],
+    "Hit": [
+      11995,
+      13524,
+      10852,
+      10248
+    ],
+    "Idle": [
+      10390,
+      10106,
+      11673,
+      9803
+    ],
+    "Move": [
+      13431,
+      13462,
+      12971,
+      13276
+    ],
+    "Victory": [
+      11990,
+      11461,
+      15542,
+      12389
+    ],
+    "Yield": [
+      13691,
+      14111,
+      17001,
+      18495
+    ]
+  },
+  "bones": 49,
+  "meshes": 26,
+  "sampledVertices": 84357,
+  "movedVertices": 2620,
+  "peakTravelInModelDiagonals": 0.007120733150263631,
+  "changedPixels": 63,
+  "modelPixels": 13451,
+  "animationClips": 6
+}
