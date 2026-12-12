@@ -39229,6 +39229,42 @@
     "work/actor-drafts/cast/ola_kern/individual-design-views/combat.webp": {
       "bytes": 54600,
       "sha256": "9f245473e47ea80775306cef40eaa95bef86b956e9e8d582f83053b5cbe9cded"
+    },
+    "work/actor-drafts/cast/tarin_foss/tarin-foss.glb": {
+      "bytes": 14301804,
+      "sha256": "555ad21dbbdf5ce863f0bec13b55e781bd63791193a509d7071a774da1bb42ed"
+    },
+    "work/actor-drafts/cast/tarin_foss/individual-design-views/concept.webp": {
+      "bytes": 158698,
+      "sha256": "2b1318dda22587a918093d7d1c36305314ac468cc8ec1f26ebc240a8c2c3009d"
+    },
+    "work/actor-drafts/cast/tarin_foss/visual-release.json": {
+      "bytes": 383,
+      "sha256": "b9ef7bd6dacab14681371f83998c6ddbb6eb4d51bf3dc2804e94857ee30f376d"
+    },
+    "work/actor-drafts/cast/tarin_foss/webgl-pose-review.json": {
+      "bytes": 313,
+      "sha256": "cfbf9f885df849902b9719e59929b76e22ae476174101025ce0ae97eff68fa4b"
+    },
+    "work/actor-drafts/cast/tarin_foss/submission.json": {
+      "bytes": 733,
+      "sha256": "a7321bb8fb2c9eb4186b96533bf51f077c447e845c82a0bc84a33d4db663290b"
+    },
+    "work/actor-drafts/cast/tarin_foss/individual-design-views/front.webp": {
+      "bytes": 68334,
+      "sha256": "0a373835d3ac86b737613db6d69eb9b935cfc162c35ff6a28d1a36bd42c974f9"
+    },
+    "work/actor-drafts/cast/tarin_foss/individual-design-views/side.webp": {
+      "bytes": 56236,
+      "sha256": "4eb40a20deb3228848d9f76abcf808d328a0f685ad13357fa0f54dbee271fc42"
+    },
+    "work/actor-drafts/cast/tarin_foss/individual-design-views/rear.webp": {
+      "bytes": 68210,
+      "sha256": "f38ec617425368365afd6574d65e5440ba9d6f614cc2eeee4f7bcd3f70cab282"
+    },
+    "work/actor-drafts/cast/tarin_foss/individual-design-views/combat.webp": {
+      "bytes": 61478,
+      "sha256": "21c8d7899a46da1aca2f5056456c4bbde9f3548bfa0c26695d7142402335c3f7"
     }
   }
 }

@@ -1,0 +1,14 @@
+{
+  "actor": "tarin_foss",
+  "group": "people",
+  "modelSha256": "555ad21dbbdf5ce863f0bec13b55e781bd63791193a509d7071a774da1bb42ed",
+  "portraitSha256": "2b1318dda22587a918093d7d1c36305314ac468cc8ec1f26ebc240a8c2c3009d",
+  "views": {
+    "front": "0a373835d3ac86b737613db6d69eb9b935cfc162c35ff6a28d1a36bd42c974f9",
+    "side": "4eb40a20deb3228848d9f76abcf808d328a0f685ad13357fa0f54dbee271fc42",
+    "rear": "f38ec617425368365afd6574d65e5440ba9d6f614cc2eeee4f7bcd3f70cab282",
+    "combat": "21c8d7899a46da1aca2f5056456c4bbde9f3548bfa0c26695d7142402335c3f7"
+  },
+  "reviewSha256": "c0f8ce295f27e4bcfab22100cebcd5bcae073b5026cf1f691b685cf0e9a08497",
+  "webglSha256": "2abffb7b331e3c47fadadb44a80c68b46be3bfc00094072eb777df9b5af4aa34"
+}
