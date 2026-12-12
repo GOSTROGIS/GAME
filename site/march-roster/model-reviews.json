@@ -2078,5 +2078,83 @@
       "combat": "7b8586765e5fef9710509bf625b73a19fdd62a1c02347738a600438afd389825"
     },
     "sheetSha256": "e52a8a3ae486b7029b5708001d7248814ccd176a5b4e60dcc9a5eb721bbd8c32"
+  },
+  "cast/ludo_quay": {
+    "sha256": "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad",
+    "portraitSha256": "0b8e3052776c9b457526990f14dfa277baeffa9916996342f33d02712ab65b38",
+    "silhouette": "Five hinged keys hang from the ring. A turn of the key lets the letters loose on 29.",
+    "rear": "The leather strap carries nine stamped tags that kick up on the turn.",
+    "views": {
+      "study": "e527e6974021138121bbb779fcd9390d72e88ab84ec61a03d016fcfa70285472",
+      "side": "c28338a8816944e785868ea8edeaaedf5c244200316967cc830b3984c48e7c2b",
+      "rear": "636485029c1fced07c8f2cfc2eba581f28fcf11c1e1843998bef80fe753f0df0",
+      "combat": "367ebb1334bcbd34bc0e03d8d83a6449405f5335e75ba58fc7107aa801ecfe19"
+    },
+    "sheetSha256": "61e241aff4135de50da34059053aa962400ec5c1fbf93e0216f330af66fc9d4e"
+  },
+  "cast/tess_drail": {
+    "sha256": "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4",
+    "portraitSha256": "1f18c2430a73fb6692eea1b81a4a7dc4da8dc74cdd96271fc9cc8cc001fd8517",
+    "silhouette": "A short sounding tap comes before the long underarm knock on 33.",
+    "rear": "The wrist loops lag behind the hammers. A knot holds the cloth together over the moving hem.",
+    "views": {
+      "study": "d22073470cbffc0de361fb01180cd8ebf577cc6af157e2f77e9c55a0b2aeac43",
+      "side": "530eaabcbce60b9f3d8a2a00442ce50987f9df82d43ed874b481ad68c631b2e8",
+      "rear": "5061d45adeb620ece6f162d8bddcbd4d9152f6247ffa5668db4c780e30fc178d",
+      "combat": "5e1d02703ca40db8a126f468f5ba953eda6e75056bf6205efd55365adcc326a9"
+    },
+    "sheetSha256": "eea2b362b051845ec29edf3a9800c159663250f38d0bce669bf79f5ed00da403"
+  },
+  "cast/sana_blot": {
+    "sha256": "a4fe7ec0ce905405adb675a5a17ad3acbc55f783c07bb2da8d32f2b7226aa979",
+    "portraitSha256": "ed940e2f5cdd2676a7638588dd6102e9a8ceb31c8acbfde70e56341eea1a7c6f",
+    "silhouette": "Both hands turn the pole. The flag opens across the lane on 35.",
+    "rear": "The far edge of the signal cloth trails behind the wrists on the return.",
+    "views": {
+      "study": "483ffa661b7b893eaab272e9e39db9882cd0a8e919d2fa4e69558826a1aa5c9d",
+      "side": "7b73211d48ec95ac191010d1b1145a18f92e9547bd4a5e86ab8c4c27448e6b7d",
+      "rear": "741d5a6d6d73806d3ffd095bebe88113ec034700ac75972e936d483853947a46",
+      "combat": "cbfe37cfda6e6d51cdc43f04bfbf9b8a627d904c9975a952b758278de7412507"
+    },
+    "sheetSha256": "5c12e9645e19da6821648c5083d802ac9d571dab0e1cc0c0a8dc8a1b42c179e6"
+  },
+  "bestiary/rope_rat_kinglet": {
+    "sha256": "2c11ae9ff01b3dd452ec265d0e86263d73b8929ac393263a68ec5a55707ac083",
+    "portraitSha256": "224a34f61cb9b96c342b010443cbc3d712201af8cb9756b77ab64a5625bad912",
+    "silhouette": "Leather tallies swing from the ears. The bite arrives at 39 while all four feet are off the stone.",
+    "rear": "Three bundles of hemp turn around one another. The tail pulls straight before the leap.",
+    "views": {
+      "study": "25764cc055783a9d693a1b2e709c7fc6d24aa8ce6ec4e1b7b2abd3e7b076d2e7",
+      "side": "bbadedcb726ec66df17e0be33887ee82b6dd1cb9d9e2d93ce7e27c9ecc57696d",
+      "rear": "37c6c2c171536c069eaf1aff3e205f9eaedfbf4d9cd1c24c093df06baa1c490a",
+      "combat": "95ba5789d9b14f6df9fbebb5b0b493192ba846ace75114bbdd6a30e5176f77ea"
+    },
+    "sheetSha256": "9a20c5d6e73ffc4741780784c765039911c86a8017ab3877c1addc6e7c583d99"
+  },
+  "bestiary/ballast_brawler": {
+    "sha256": "b78f46189ad5d9cc4f5c5b2110ec36a3a2585e5503834512fc22da1615645087",
+    "portraitSha256": "839d91ba30a5bfd267088b1c4daae75f2a714925c3c1a0c029d9ca0a3e4df0df",
+    "silhouette": "The fists lift a sagging length of chain. Its middle link crosses the lane on 47.",
+    "rear": "The shoulders turn together as the slack runs out. The feet stay planted through the swing.",
+    "views": {
+      "study": "39e02eac511123e0b1abe2ba32bdb159d1008de4f1b71095bca8c000f049f59e",
+      "side": "7138da579f957a5930485841fa381a4380c8a803c7a4e2baecb0d4bd1c4273fc",
+      "rear": "1ff4e4be6eca44359db82bf3e634ada8b05a0221666e6c445e85d91d8a3e57cc",
+      "combat": "4b62a1d41853de52c8b74f2dad4b2c095f9a4fdedc9fef25a93fd399c4de4c98"
+    },
+    "sheetSha256": "07eb6a0167c2e62f071424d1a8789355b4e69a934ae13b9a6c4806fad421bba1"
+  },
+  "bestiary/docklamp_mosquito": {
+    "sha256": "9eaf1a89390dad415c8bba3292a0c0e9aae9b236afb936e5d6f7ac117541301c",
+    "portraitSha256": "f223cf047cb10746c1232d27ca13471dcc1a7e83e7326acf7935151a51e76d3f",
+    "silhouette": "Six lantern chambers open in order. The wick reaches out on 33.",
+    "rear": "Copper ribs divide the lantern under fine veins in the wings. The feet lift clear on the approach.",
+    "views": {
+      "study": "d534d95d0b212eea4753f77276a5dfe329779381ca54215bdf9c0f697d4df1c1",
+      "side": "8c19f0cdc8e42c41a93f3eaa19b38cc8dc0382e36ac099a4cadc3629bdb528ff",
+      "rear": "758540fc3c35b1fa8d3f837c3e37760cbcdd8bc9266b597308c2d9c1987a899b",
+      "combat": "cddbe973de73893aa0c9adb7ef1d1143cb84cd11801af14ebcd61e785b8aad66"
+    },
+    "sheetSha256": "6a616f56d0021ebed45ba69dbecce2dcd23cc423b97a328c9d6df96038dd6f87"
   }
 }

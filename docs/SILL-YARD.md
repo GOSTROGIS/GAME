@@ -100,6 +100,14 @@ Compare the six [player strikes](yard-net-players.jpg) and [opponent strikes](ya
 
 Compare the eight [player strikes](yard-ebb-players.jpg) and [opponent strikes](yard-ebb.jpg).
 
+### Gloamharbor at dusk
+
+[Play as Ludo Quay against Tess Drail](https://gostrogis.github.io/GAME/fight/?player=ludo_quay&opponent=tess_drail). The locker keeper’s letters reach farther than the mallet. Up close, the mallet lands four frames earlier.
+
+[Play as Docklamp Mosquito against Rope Rat Kinglet](https://gostrogis.github.io/GAME/fight/?player=docklamp_mosquito&opponent=rope_rat_kinglet). Look for the flash between the copper ribs and the tug that pulls the mooring rope taut. Both creatures are airborne when their attacks land.
+
+Compare the six [player strikes](yard-dock-players.jpg) and [opponent strikes](yard-dock.jpg).
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

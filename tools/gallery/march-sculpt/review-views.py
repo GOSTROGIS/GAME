@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "ludo_quay": 1.78,
+        "tess_drail": 1.835,
+        "sana_blot": 1.895,
         "aden_gull": 1.84,
         "marnie_bale": 1.836,
         "kito_varn": 1.87,
@@ -775,6 +778,43 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector((0, -0.078, 0.678))
         c.data.ortho_scale = 2.71
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "tess_drail":
+        a -= 0.681
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.064)) * 3
+    if path.name == "docklamp_mosquito":
+        p = Vector((0, 0.104, 0.854))
+        c.data.ortho_scale = 2.96
+        a, z = {
+            "front": (0.843, 0.21),
+            "side": (1.57, 0.206),
+            "rear": (3.361, 0.192),
+            "combat": (-0.644, 0.175),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "ballast_brawler":
+        p = Vector((0, 0.034, 1.32))
+        c.data.ortho_scale = 3.35
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.138)) * 3
+    if path.name == "rope_rat_kinglet":
+        a, z = {
+            "front": (0.773, 0.237),
+            "side": (1.57, 0.276),
+            "rear": (3.78, 0.388),
+            "combat": (-0.849, 0.347),
+        }[name]
+        p = Vector((0.197, 0, 0.577))
+        c.data.ortho_scale = 3.36
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "sana_blot":
+        aim, span, offset = {
+            "front": ((0.012, -0.247, 0.948), 2.15, (0.6, -3, 0.35)),
+            "side": ((0.06, -0.632, 0.941), 2.64, (3, -0.33, 0.38)),
+            "rear": ((0.019, -0.248, 0.934), 2.49, (-0.561, 3, 0.33)),
+            "combat": ((0.447, -0.385, 0.921), 2.4, (-1.83, -2.6, 0.38)),
+        }[name]
+        p = Vector(aim)
+        c.data.ortho_scale = span
+        c.location = p + Vector(offset)
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

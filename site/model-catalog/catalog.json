@@ -1,5 +1,5 @@
 {
-  "revision": "545097df9757e74082653148ec4c27bec7e8aa16",
+  "revision": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -6159,6 +6159,72 @@
       "studio": {
         "commit": "545097df9757e74082653148ec4c27bec7e8aa16",
         "timestamp": 1797107378
+      }
+    },
+    "cast/ludo_quay": {
+      "model": "work/actor-drafts/cast/ludo_quay/ludo-quay.glb",
+      "bytes": 7555236,
+      "sha256": "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
+        "timestamp": 1797108910
+      }
+    },
+    "cast/tess_drail": {
+      "model": "work/actor-drafts/cast/tess_drail/tess-drail.glb",
+      "bytes": 7882212,
+      "sha256": "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
+        "timestamp": 1797108910
+      }
+    },
+    "cast/sana_blot": {
+      "model": "work/actor-drafts/cast/sana_blot/sana-blot.glb",
+      "bytes": 16200592,
+      "sha256": "a4fe7ec0ce905405adb675a5a17ad3acbc55f783c07bb2da8d32f2b7226aa979",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
+        "timestamp": 1797108910
+      }
+    },
+    "bestiary/rope_rat_kinglet": {
+      "model": "work/actor-drafts/bestiary/rope_rat_kinglet/rope-rat-kinglet.glb",
+      "bytes": 10435932,
+      "sha256": "2c11ae9ff01b3dd452ec265d0e86263d73b8929ac393263a68ec5a55707ac083",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
+        "timestamp": 1797108910
+      }
+    },
+    "bestiary/ballast_brawler": {
+      "model": "work/actor-drafts/bestiary/ballast_brawler/ballast-brawler.glb",
+      "bytes": 12927764,
+      "sha256": "b78f46189ad5d9cc4f5c5b2110ec36a3a2585e5503834512fc22da1615645087",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
+        "timestamp": 1797108910
+      }
+    },
+    "bestiary/docklamp_mosquito": {
+      "model": "work/actor-drafts/bestiary/docklamp_mosquito/docklamp-mosquito.glb",
+      "bytes": 5518856,
+      "sha256": "9eaf1a89390dad415c8bba3292a0c0e9aae9b236afb936e5d6f7ac117541301c",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
+        "timestamp": 1797108910
       }
     }
   }

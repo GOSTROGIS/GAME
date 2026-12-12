@@ -43,6 +43,17 @@
       "Yield": 58
     }
   },
+  "b78f46189ad5d9cc4f5c5b2110ec36a3a2585e5503834512fc22da1615645087": {
+    "key": "bestiary/ballast_brawler",
+    "frames": {
+      "Idle": 102,
+      "Move": 40,
+      "Attack": 78,
+      "Hit": 21,
+      "Victory": 74,
+      "Yield": 64
+    }
+  },
   "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e": {
     "key": "bestiary/barrow_breaker",
     "frames": {
@@ -239,6 +250,17 @@
       "Hit": 21,
       "Victory": 68,
       "Yield": 55
+    }
+  },
+  "9eaf1a89390dad415c8bba3292a0c0e9aae9b236afb936e5d6f7ac117541301c": {
+    "key": "bestiary/docklamp_mosquito",
+    "frames": {
+      "Idle": 88,
+      "Move": 32,
+      "Attack": 74,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 52
     }
   },
   "6fb710514bc533d4d0f070c57a117f78de8b7d0b5f44e3337f98a89781653377": {
@@ -580,6 +602,17 @@
       "Hit": 13,
       "Victory": 36,
       "Yield": 30
+    }
+  },
+  "2c11ae9ff01b3dd452ec265d0e86263d73b8929ac393263a68ec5a55707ac083": {
+    "key": "bestiary/rope_rat_kinglet",
+    "frames": {
+      "Idle": 96,
+      "Move": 30,
+      "Attack": 68,
+      "Hit": 18,
+      "Victory": 76,
+      "Yield": 58
     }
   },
   "9b02fad01040c0fb236c59049c07cc19902f7d2a17e09d10f50dc2ea9378b6a3": {
@@ -1418,6 +1451,17 @@
       "Yield": 56
     }
   },
+  "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad": {
+    "key": "cast/ludo_quay",
+    "frames": {
+      "Idle": 96,
+      "Move": 40,
+      "Attack": 64,
+      "Hit": 19,
+      "Victory": 76,
+      "Yield": 58
+    }
+  },
   "595038c641732422f07a18424ed8b6daaac22981b8f79a83f8ae5804906a87ef": {
     "key": "cast/marnie_bale",
     "frames": {
@@ -1704,6 +1748,17 @@
       "Yield": 61
     }
   },
+  "a4fe7ec0ce905405adb675a5a17ad3acbc55f783c07bb2da8d32f2b7226aa979": {
+    "key": "cast/sana_blot",
+    "frames": {
+      "Idle": 106,
+      "Move": 36,
+      "Attack": 64,
+      "Hit": 17,
+      "Victory": 78,
+      "Yield": 58
+    }
+  },
   "89de10f52495d8b41a9d7c098b1854d89c8c3d218e690fe729777e16e308aa64": {
     "key": "cast/sel_ard",
     "frames": {
@@ -1757,6 +1812,17 @@
       "Hit": 17,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4": {
+    "key": "cast/tess_drail",
+    "frames": {
+      "Idle": 114,
+      "Move": 40,
+      "Attack": 64,
+      "Hit": 18,
+      "Victory": 82,
+      "Yield": 58
     }
   },
   "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4": {

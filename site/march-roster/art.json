@@ -958,5 +958,41 @@
     "panel": 4,
     "sha256": "1563705242360f9a94ff62cb7971c363a67ce25d97e9482192c1b2ecc2bac385",
     "sourceSha256": "56863a55b032216779f013aea3aef85f129ccec6ce5c75799200491c5b8e3bb3"
+  },
+  "ludo_quay": {
+    "folio": 36,
+    "panel": 1,
+    "sha256": "0b8e3052776c9b457526990f14dfa277baeffa9916996342f33d02712ab65b38",
+    "sourceSha256": "60b43bb47912347a669f73887d0d9db8f6471f221a6a69f0cb30f98b3c562560"
+  },
+  "tess_drail": {
+    "folio": 36,
+    "panel": 2,
+    "sha256": "1f18c2430a73fb6692eea1b81a4a7dc4da8dc74cdd96271fc9cc8cc001fd8517",
+    "sourceSha256": "60b43bb47912347a669f73887d0d9db8f6471f221a6a69f0cb30f98b3c562560"
+  },
+  "sana_blot": {
+    "folio": 37,
+    "panel": 1,
+    "sha256": "ed940e2f5cdd2676a7638588dd6102e9a8ceb31c8acbfde70e56341eea1a7c6f",
+    "sourceSha256": "778209e25765660a41bd23afe20df82b030fb187599f039b51b2425c5f053742"
+  },
+  "rope_rat_kinglet": {
+    "folio": 36,
+    "panel": 3,
+    "sha256": "224a34f61cb9b96c342b010443cbc3d712201af8cb9756b77ab64a5625bad912",
+    "sourceSha256": "60b43bb47912347a669f73887d0d9db8f6471f221a6a69f0cb30f98b3c562560"
+  },
+  "ballast_brawler": {
+    "folio": 36,
+    "panel": 4,
+    "sha256": "839d91ba30a5bfd267088b1c4daae75f2a714925c3c1a0c029d9ca0a3e4df0df",
+    "sourceSha256": "60b43bb47912347a669f73887d0d9db8f6471f221a6a69f0cb30f98b3c562560"
+  },
+  "docklamp_mosquito": {
+    "folio": 37,
+    "panel": 3,
+    "sha256": "f223cf047cb10746c1232d27ca13471dcc1a7e83e7326acf7935151a51e76d3f",
+    "sourceSha256": "778209e25765660a41bd23afe20df82b030fb187599f039b51b2425c5f053742"
   }
 }

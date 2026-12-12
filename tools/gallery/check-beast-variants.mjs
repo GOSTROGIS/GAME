@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        rope_rat_kinglet:['Hemp','Rawhide','Grommet','Ear tag','Incisor'],
+        ballast_brawler:['Wet iron','Pitted rust','Worn brass'],
+        docklamp_mosquito:['Brass ribs','Braided wick','Lamp soot','Veined silk','Hot amber','Wick light'],
         surf_scraper:['Pale shell','Wet sand','Sea foam','Tooth root'],
         brineglass_limpet:['Orange feeler','Feeler tip','Stalk stripe'],
         rip_current_eel:['Deep ink','Rays','Silver ring','Milk pearl','Veil membrane'],

@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  ludo_quay: [37, 2.39, 0, 2.18, 'The key turns. Sidestep the letters from the drowned locker.', .62],
+  tess_drail: [33, 1.87, 0, 2.2, 'A quiet tap tests the hull. Back away before the full swing.', .69],
+  sana_blot: [35, 2.59, 0, 2.176, 'She wrings out the flag. Back away as it unfolds.', .8],
+  rope_rat_kinglet: [39, 2.39, 0, 1.2, 'The rope tail goes taut. Step aside before the leap.', .5],
+  ballast_brawler: [47, 2.55, 25, 3.36, 'The chain goes taut. Back away until the stones part.', 1.34],
+  docklamp_mosquito: [33, 2.50, 0, 1.68, 'The abdomen brightens. Sidestep the glowing wick.', .43],
   aden_gull: [35, 2.40, 0, 2.2, 'Watch the waxed wheel. Sidestep when the pulley spins.', .55],
   marnie_bale: [39, 2.36, 0, 2.2, 'The glass float swings back. Cross the line before it returns.', .65],
   kito_varn: [26, 1.86, 0, 2.21, 'Glass swings from one hand. Step back as the bottle rises.', .74],
