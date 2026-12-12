@@ -1,12 +1,12 @@
 {
-  "sha256": "262e0b68df2c22a07fc9673b6e6b75d9f6dc2e7ad678ced6cb274ce9f2aee5cc",
-  "joint": "Grate",
-  "bones": 10,
+  "sha256": "5054dc0902b0e87de2e67266d2b7c490117fb8ccb0beded033cda822cadb53ca",
+  "joint": "Head",
+  "bones": 27,
   "meshes": 8,
-  "sampledVertices": 39355,
-  "movedVertices": 18512,
-  "peakTravelInModelDiagonals": 0.04601698548079303,
-  "changedPixels": 2334,
-  "modelPixels": 12981,
-  "animationClips": 0
+  "sampledVertices": 45726,
+  "movedVertices": 5085,
+  "peakTravelInModelDiagonals": 0.1232337338969774,
+  "changedPixels": 4861,
+  "modelPixels": 12492,
+  "animationClips": 6
 }
