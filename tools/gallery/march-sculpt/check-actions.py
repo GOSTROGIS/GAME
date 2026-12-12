@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "eska_rill": (96, 34, 58, 18, 66, 52),
+    "tova_lye": (106, 34, 50, 20, 68, 54),
+    "cor_rindle": (104, 38, 68, 19, 78, 54),
+    "scoria_mauler": (88, 30, 82, 23, 84, 62),
+    "flue_siphon": (84, 28, 68, 20, 72, 54),
+    "slag_tapper": (96, 26, 84, 20, 76, 58),
     "sedge_hook_heron": (96, 40, 64, 18, 68, 54),
     "peatback_groundling": (108, 46, 96, 22, 76, 58),
     "drownlight_drifter": (104, 38, 76, 20, 88, 66),
@@ -118,6 +124,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "eska_rill",
+    "cor_rindle",
+    "tova_lye",
+    "scoria_mauler",
+    "slag_tapper",
     "blackwater_slink",
     "sedge_hook_heron",
     "peatback_groundling",
@@ -199,6 +210,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "flue_siphon",
     "drownlight_drifter",
     "bog_lantern_fly",
     "razorwing_moth",
@@ -221,6 +233,9 @@ else:
 
 
 grips = {
+    "eska_rill": [("Hand.-1", "Bowl")],
+    "tova_lye": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
+    "cor_rindle": [("Hand.1", "Implement"), ("Hand.-1", "Implement")],
     "maud_weir": [("Hand.1", "Strap.1"), ("Hand.-1", "Strap.-1")],
     "pol_dew": [("Hand.-1", "Implement"), ("Hand.1", "Bail")],
     "jori_wale": [("Hand.1", "Implement")],
@@ -352,6 +367,19 @@ def sample(frame):
             or (name == "Attack" and 27 <= frame <= 42)
         ):
             assert low > 0.001, (name, frame, low)
+        elif actor == "flue_siphon":
+            pts = coords.reshape(-1, 3) @ np.array(
+                [[0.897821, 0.44036, 0], [0.44036, -0.897821, 0], [0, 0, 1]]
+            )
+            bounds.append((np.ptp(pts[:, 0]), pts[:, 1].max(), low, pts[:, 2].max()))
+            if (
+                name == "Move"
+                or name == "Attack"
+                and (18 <= frame < 40 or 49 <= frame < 62)
+            ):
+                assert low > 0.001
+            else:
+                assert low < 0.001
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -370,15 +398,96 @@ for name, count in timings.items():
         clip.frame_range[:],
     )
     rig.animation_data.action = clip
+    bounds = []
     frames = [sample(i) for i in range(count + 1)]
     assert all(isfinite(x) for f in frames for row in f.values() for x in row), name
     first, last = frames[0], frames[-1]
+    if actor == "flue_siphon" and name == "Attack":
+        width, depth, low, high = np.array(bounds).T
+        assert width[22] > width[0] * 2.9 and min(low[17:41]) > -0.001
+        assert low[28] > 1 and high[28] > 2.58 and depth[40] > 1.89
+        for s in ("1", "-1"):
+            n = "Leg." + s + ".Foot"
+            assert all(distance(frame[n], first[n]) < 0.0001 for frame in frames[:18])
+            assert all(
+                distance(frame[n], frames[40][n]) < 0.0001 for frame in frames[40:49]
+            )
+
+        def lips(s):
+            return np.array([x["Lip." + s] for x in frames]).reshape(-1, 4, 4)[:, :3, 3]
+
+        opening = np.linalg.norm(lips("1") - lips("-1"), axis=1)
+        assert opening[13] > opening[0] + 0.103
+        print(
+            "Pipe breadth",
+            opening[[0, 13]],
+            "Apex",
+            high.max(),
+            "Touch",
+            depth[40],
+            width[40],
+        )
+    if actor == "slag_tapper" and name == "Attack":
+        for side, f in [(-1, 18), (1, 35)]:
+            hammer = np.array([row[f"Mallet.{side}"] for row in frames]).reshape(
+                -1, 4, 4
+            )
+            assert abs(hammer[f, 0, 3] - side * 0.525) < 0.001
+            assert abs(hammer[55, 0, 3] - side * 0.169) < 0.001
+            assert (
+                abs(hammer[f, 1, 3] + 1.419) < 0.001
+                and abs(hammer[55, 1, 3] + 1.5356) < 0.001
+            )
+            assert max(abs(hammer[[f, 55], 2, 3] - 0.0801)) < 0.001
+            assert hammer[46, 2, 3] > 1.3
     moving = {
         bone
         for bone in first
         if max(distance(f[bone], first[bone]) for f in frames) > 0.001
     }
     assert "Head" in moving, (name, moving)
+    if actor == "cor_rindle":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name == "Attack":
+            assert {"Implement", "Glass.0", "Glass.12", "Saffron"} <= moving
+            grip = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            refs = grip @ np.linalg.inv(grip[0])
+            for tooth in range(8):
+                # Tip centers sit 6.5 mm above zero, leaving 0.5 mm below the tip.
+                a = 0.184
+                y = 0.083 * np.cos(a) - 0.117 * np.sin(a)
+                tip = refs @ [-0.423 + (tooth - 3.5) * 0.073, -0.486 + y, 0.0065, 1]
+                assert abs(tip[36, 2] - 0.0065) < 0.0001 and tip[36, 1] < -1.34
+                if tooth == 4:
+                    print("Rake tip", tip[36, :3])
+            for i in range(13):
+                slivers = np.array([f["Glass." + str(i)] for f in frames]).reshape(
+                    -1, 4, 4
+                )
+                size = np.linalg.norm(slivers[:, :3, 0], axis=1)
+                assert size[0] < 0.001 and size[-1] < 0.001 and max(size) > 0.9
+    if actor == "scoria_mauler" and name == "Attack":
+        steam = np.array([f["Breath.0"] for f in frames]).reshape(-1, 4, 4)
+        assert np.linalg.norm(steam[0, :3, 0]) < 0.00101
+        assert np.linalg.norm(steam[4:22, :3, 0], axis=1).max() > 0.25
+        assert np.linalg.norm(steam[34, :3, 0]) < 0.00101
+        assert {"Jaw", "Neck", "Ear.1", "Breath.0"} <= moving
+    if actor == "cor_rindle" and name == "Attack":
+        assert {"Hand.-1", "Hand.1", "Implement", "Glass.0", "Glass.12"} <= moving
+        shard = np.array([f["Glass.0"] for f in frames]).reshape(-1, 4, 4)
+        assert shard[38, 2, 3] > shard[33, 2, 3] + 0.05
+    if actor == "eska_rill" and name == "Attack":
+        for fr in [*range(7, 16), *range(44, 52)]:
+            latch, tip = [
+                np.array(frames[fr][bone]).reshape(4, 4)[:3, 3]
+                for bone in ("Latch", "Finger tip")
+            ]
+            assert np.linalg.norm(latch - tip) < 1.0e-4, (fr, latch, tip)
+        assert {"Glaze.0", "Visor", "Bowl"} <= moving
+    if actor == "tova_lye" and name == "Attack":
+        mould = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+        assert mould[26, 1, 3] < mould[0, 1, 3] - 0.134
     if name == "Attack":
         assert all(prop in moving for hand, prop in grips), (name, moving)
     if actor in ("mira_croft", "fenn_kiver"):

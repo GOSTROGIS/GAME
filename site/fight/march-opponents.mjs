@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  eska_rill: [35, 2.55, 0, 2.24, 'His green visor drops. Dodge the fan of glaze.', .79],
+  cor_rindle: [36, 2.18, 0, 2.25, 'The rake swings low. Retreat before the glass scatters.'],
+  tova_lye: [26, 1.71, 0, 2.13, 'She braces the mould against her chest. Step out of its path.', .54],
+  scoria_mauler: [34, 3.42, 0, 2.05, 'Steam jets from one nostril. Step toward the cooler side.', .81],
+  flue_siphon: [40, 2.24, 26.13, 1.48, 'The ears open. Leave the rising dust before the talons land.', .8],
+  slag_tapper: [55, 1.87, 0, 1.36, 'Two taps test the sides. The third strikes the middle.', .56],
   pol_dew: [36, 2.44, 0, 2.24, 'The lantern swings back. Dodge the fan of bog lights.', .7],
   iona_ness: [35, 2.49, 0, 2.2, 'The spade dips left. Back away from the low sweep.'],
   jori_wale: [32, 1.96, 0, 2.3, 'His hand rises. Roll past the spread of bone combs.'],
@@ -92,6 +98,12 @@ const moves = {
   tallow_flutter: [37, 1.47, 0, 1.06, 'Wax falls. Leave the pool.', 'ring']
 };
 
+// Light contacts before the main strike. Frame, damage share and lateral
+// displacement in local yard units. Turning either actor rotates the lanes.
+const flurries = {
+  slag_tapper: [[18,.2,-.52],[35,.2,.52]]
+};
+
 function catalogKey(id,group){
   // A field guide boss still owns a bestiary model and profile.
   const catalog=legacyProfiles[id]?.catalog ?? (group==='enemies'||group==='bestiary'?'bestiary':'cast');
@@ -110,16 +122,18 @@ export function yardEntry(row, group, model, review, ledger, revision) {
     [Math.round(frames.Attack*.55),1.8,0,2.16,'Step clear of the amber sweep.'];
   if (contact<1 || contact>=frames.Attack) throw Error('Review impact frame for '+key);
   let previous=0,remaining=1;
-  const grazes=legacy?.grazes?.map(([frame,share])=>{
+  const grazes=(legacy?.grazes??flurries[row.id])?.map(([frame,share,offset=0])=>{
     if(!Number.isInteger(frame)||frame<=previous||frame>=contact||!(share>0&&share<remaining))
       throw Error('Review flurry for '+key);
+    if(!Number.isFinite(offset)||(offset!==0&&!(typeof shape==='number'&&shape>0)))
+      throw Error('Offset contact requires a lane for '+key);
     previous=frame;
     remaining-=share;
-    return {time:frame/24,share};
+    return {time:frame/24,share,offset};
   });
   const pool = shape === 'ring';
   const halfWidth = pool ? undefined : shape;
-  const brief = cue+' '+(halfWidth ? 'The gold lane locks when the attack begins.' :
+  const brief = cue+' '+(grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each tap.' : halfWidth ? 'The gold lane locks when the attack begins.' :
     pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,

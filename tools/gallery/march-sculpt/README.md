@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Eska Rill | factionless | rill.py | Head and Visor |
+| Cor Rindle | factionless | rindle.py | Head and Implement |
+| Tova Lye | factionless | lye.py | Head and Implement |
+| Scoria Mauler | enemy | mauler.py | Head and Jaw |
+| Flue Siphon | enemy | siphon.py | Head and Lip.1 |
+| Slag Tapper | enemy | tapper.py | Head and Mallet.1 |
 | Pol Dew | factionless | dew.py | Head and Bail |
 | Iona Ness | factionless | ness.py | Head and Implement |
 | Jori Wale | factionless | wale.py | Head and Implement |
@@ -138,6 +144,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Eska Rill](../../../docs/animation/eska-rill.gif) | The fingertip stays on the latch through frames 7–15 and 44–51. Watch the central glaze drop at 35. |
+| [Cor Rindle](../../../docs/animation/cor-rindle.gif) | Both hands carry the rake low through the glass at 36. The shards skip forward and bounce. |
+| [Tova Lye](../../../docs/animation/tova-lye.gif) | Watch both hands stay on the mould through the lunge at 26. |
+| [Scoria Mauler](../../../docs/animation/scoria-mauler.gif) | Steam escapes the right nostril at 4–22. The head dips and drives up at 34. |
+| [Flue Siphon](../../../docs/animation/flue-siphon.gif) | The pipe ears open, then the wings spread. The feet land at 40, hold through 48 and touch down again at 62. |
+| [Slag Tapper](../../../docs/animation/slag-tapper.gif) | Compare both hammer tips against the floor. Left at 18, right at 35 and both together at 55. |
 | [Pol Dew](../../../docs/animation/pol-dew.gif) | The lamp swings and seven wisps strike at 36. The planted ferrule should stay still in Idle. |
 | [Iona Ness](../../../docs/animation/iona-ness.gif) | Watch the spade rise and drop to a low sweep at 35. |
 | [Jori Wale](../../../docs/animation/jori-wale.gif) | The six combs open and turn horizontal at 32. Follow the earrings through recovery. |
@@ -262,11 +274,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

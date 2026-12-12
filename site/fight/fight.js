@@ -50,7 +50,7 @@ function describe(){
   const boss=e.stats.group==='bosses';
   const controls=find('variants');
   controls.hidden=!e.stats.anatomy&&!boss;
-  controls.classList.toggle('training',boss);
+  for(const menu of [playerRegion,region])menu.title=menu.selectedOptions[0].text;
   region.hidden=find('region-label').hidden=boss;
   find('tier-label').textContent=boss?'Training':'Tier';
   find('tier-help').hidden=!boss;
@@ -324,8 +324,16 @@ async function boot(){
     camera.top=half-lift*weight;camera.bottom=-half-lift*weight;camera.updateProjectionMatrix();
     camera.position.set(midX,7.2,focusZ+8.9);camera.lookAt(midX,eyeHeight,focusZ);
     lane.visible=!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
-    lane.position.set(e.x,0,e.z);lane.rotation.y=e.angle;
-    fill.material.opacity=e.hitDone?.86:.19+.25*Math.min(1,e.age/e.stats.impact);
+    if(lane.visible){
+      // Flash the lane that just connected or missed, then reveal the next one.
+      const last=e.strikes[e.strike-1];
+      const pulse=e.hitDone||(last&&e.age<last.time+.09);
+      const strike=pulse?last:e.strikes[e.strike];
+      const since=last?.time??0;
+      lane.position.set(e.x,0,e.z);lane.rotation.y=e.angle;
+      lane.translateX(strike.offset);
+      fill.material.opacity=pulse?.86:.19+.25*(e.age-since)/(strike.time-since);
+    }
     arc.visible=!e.stats.halfWidth&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';
     arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
     hud(p,e);

@@ -11,12 +11,12 @@ function actor(kind,x,z,stats) {
   // Allocate the displayed damage once. A missed graze loses its own
   // share instead of carrying extra damage into a later contact.
   let spent=0;
-  const strikes=(stats.grazes??[]).map(({time,share})=>{
+  const strikes=(stats.grazes??[]).map(({time,share,offset=0})=>{
     const damage=Math.min(stats.damage-spent,Math.round(stats.damage*share));
     spent+=damage;
-    return {time,damage};
+    return {time,damage,offset};
   });
-  strikes.push({time:stats.impact,damage:stats.damage-spent});
+  strikes.push({time:stats.impact,damage:stats.damage-spent,offset:0});
   return {kind,x,z,strikes,strike:0,angle:kind==='player'?Math.PI/2:-Math.PI/2,stats,hp:stats.hp,stamina:stats.stamina,
     clip:'Idle',age:0,version:0,hitDone:false,cooldown:0,evade:0,evadeCooldown:0,dx:0,dz:0};
 }
@@ -43,11 +43,11 @@ function attack(a,b){
   face(a,b);change(a,'Attack',true);
 }
 function impact(world,a,b){
-  const {damage}=a.strikes[a.strike++];
+  const {damage,offset}=a.strikes[a.strike++];
   a.hitDone=a.strike===a.strikes.length;
   const d=distance(a,b),alignment=((b.x-a.x)*Math.sin(a.angle)+(b.z-a.z)*Math.cos(a.angle))/Math.max(.001,d);
   const forward=d*alignment,side=(b.x-a.x)*Math.cos(a.angle)-(b.z-a.z)*Math.sin(a.angle);
-  const inside=a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(side)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
+  const inside=a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(side-offset)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
   if(!inside||b.evade>0||!damage)return;
   b.hp=Math.max(0,b.hp-damage);
   // The first tap opens a counter window through the rest of a flurry.

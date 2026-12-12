@@ -175,6 +175,17 @@
       "Yield": 48
     }
   },
+  "a45cca12e551666b483308cbb0bbd84c5a31fbc94d3b9a08bd6350f569ac31a5": {
+    "key": "bestiary/flue_siphon",
+    "frames": {
+      "Idle": 84,
+      "Move": 28,
+      "Attack": 68,
+      "Hit": 20,
+      "Victory": 72,
+      "Yield": 54
+    }
+  },
   "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e": {
     "key": "bestiary/hearth_draft",
     "frames": {
@@ -318,6 +329,17 @@
       "Yield": 46
     }
   },
+  "8c4352e02b2ab62d2d00598976a15606d6ac51e42fa1b04e5e45217cac4c57ad": {
+    "key": "bestiary/scoria_mauler",
+    "frames": {
+      "Idle": 88,
+      "Move": 30,
+      "Attack": 82,
+      "Hit": 23,
+      "Victory": 84,
+      "Yield": 62
+    }
+  },
   "be05985a4e4770b8d0a6570d2bb736154adf1193d7101bef0adfc82c297e3187": {
     "key": "bestiary/sedge_hook_heron",
     "frames": {
@@ -349,6 +371,17 @@
       "Hit": 12,
       "Victory": 36,
       "Yield": 30
+    }
+  },
+  "161d80c278818e08bcda385b5eb49a8e314e76343ba9aa3678a16c63bfb67244": {
+    "key": "bestiary/slag_tapper",
+    "frames": {
+      "Idle": 96,
+      "Move": 26,
+      "Attack": 84,
+      "Hit": 20,
+      "Victory": 76,
+      "Yield": 58
     }
   },
   "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b": {
@@ -505,6 +538,17 @@
       "Yield": 48
     }
   },
+  "bb8ce8f9f0d7ce8714f80680c411349aa4df74687ea02288f947a93d83a86f9f": {
+    "key": "cast/cor_rindle",
+    "frames": {
+      "Idle": 104,
+      "Move": 38,
+      "Attack": 68,
+      "Hit": 19,
+      "Victory": 78,
+      "Yield": 54
+    }
+  },
   "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a": {
     "key": "cast/darr_woad",
     "frames": {
@@ -580,6 +624,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 50
+    }
+  },
+  "6a0fe84a7338dcb16925f7242ee34e5fd30dd9cd3cab3bc9b4010dbdbc871f2e": {
+    "key": "cast/eska_rill",
+    "frames": {
+      "Idle": 96,
+      "Move": 34,
+      "Attack": 58,
+      "Hit": 18,
+      "Victory": 66,
+      "Yield": 52
     }
   },
   "94bfa741873dcc4fc2fb82a4aeff7ba14661415d41128e7eb46fe02cbae2a37f": {
@@ -975,6 +1030,17 @@
       "Attack": 58,
       "Hit": 18,
       "Victory": 74,
+      "Yield": 54
+    }
+  },
+  "0378896591cc9e7e68d72fd33e1839eeac4a83d3d031bc0589754c26c17d3bd6": {
+    "key": "cast/tova_lye",
+    "frames": {
+      "Idle": 106,
+      "Move": 34,
+      "Attack": 50,
+      "Hit": 20,
+      "Victory": 68,
       "Yield": 54
     }
   },

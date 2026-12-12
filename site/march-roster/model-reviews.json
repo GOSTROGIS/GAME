@@ -1038,5 +1038,83 @@
       "combat": "1afe082f681c901ceddae15f2dcef676565c74d291d2d5f9d44974063923e3de"
     },
     "sheetSha256": "a47bb82f83061144e4aa467b0bf26825c444e41b7d3d8958f8dd4439ca2b92ed"
+  },
+  "cast/eska_rill": {
+    "sha256": "6a0fe84a7338dcb16925f7242ee34e5fd30dd9cd3cab3bc9b4010dbdbc871f2e",
+    "portraitSha256": "0b16c53eeee4784e2ad1f70fab16569b3ce397836f0683e3d00eb90cfc7c2a5d",
+    "silhouette": "The green visor tips down and the gloved finger stays on its latch. Thirteen drops fan out from the bowl, with the leading glaze centered at frame 35.",
+    "rear": "Crossed back straps, a coiled bun and a fan of brushes break up the split hem. The raised glass casts a strong shadow across the eyes.",
+    "views": {
+      "study": "30fb98352a35072b75d70121bdb617be767cfbb423935bc672ec0c4c283cd723",
+      "side": "354ff2f5467db0533426ede5a52d7c8047eb3b5b4db1bc0cd1cda2b38ef43727",
+      "rear": "e79b4830096bc476a81eef7b13155ee51c02b26a5b3639e2036ea24a52351370",
+      "combat": "3d69f2e66e57c34a31f13621ad7283b8d97400d8780ae5fc9eb16058b79236b8"
+    },
+    "sheetSha256": "c5ae2aa34099421cefb8ffc511304416041784343aac257674f7758ea294a3e5"
+  },
+  "cast/cor_rindle": {
+    "sha256": "bb8ce8f9f0d7ce8714f80680c411349aa4df74687ea02288f947a93d83a86f9f",
+    "portraitSha256": "57cf48b9d18a71f8f60abfbbe840656711caf68001ffe9ad9915f89ed47e5c1f",
+    "silhouette": "Both palms stay on the long rake as it swings through the low scatter of glass at frame 36. Loose curls frame the lifted face.",
+    "rear": "The working shirt hangs over cropped trousers. The handle separates from the body through the turn.",
+    "views": {
+      "study": "e75e66097db6482e2a64727465b7658aa80fe577e9a24c690c9fc321f2b006c6",
+      "side": "0fb4c0f2e9b530db84e9cb006f48ff3be9fd8ac8045f2c185fbb642fa6d41488",
+      "rear": "a180f3cd5a8ddb582a0b25938c7c59f8dabbcfb8c6eb89fc0e19e286227ad432",
+      "combat": "0920d6ec07317ebb4d13dea842ec2f56ac660a51ff68985dbc4bfd3c48c1ecab"
+    },
+    "sheetSha256": "9df6da772eca5ad903873e66d7c25f877347a2408ed2b83495a1e90aaf065c5f"
+  },
+  "cast/tova_lye": {
+    "sha256": "0378896591cc9e7e68d72fd33e1839eeac4a83d3d031bc0589754c26c17d3bd6",
+    "portraitSha256": "9ddb499ceb5031fcfbff8fdd9de785c5d1df0fae3c4ef380d0994446d8b7ad12",
+    "silhouette": "The mould rests on two articulated hands with carved white cakes visible from above. The two-handed lunge reaches forward at 26.",
+    "rear": "A tied bun and layered cowl sit over the back panel. Apron and pocket overlap around the sides.",
+    "views": {
+      "study": "8fd65f2e7edc165ee869792fe3f957bdff35df3f6242fed64fd06ab5129edda1",
+      "side": "b4062e1a8f50b8a3f5e2f5702c3b823bdaa3b77c5ae1bb755bbbfe6afb28c33f",
+      "rear": "324e638ee26912cf3defc8bf6c13acd25396d26a7554adcbbedc06b355bb2ff6",
+      "combat": "55b5fe6f01cb510ecb56daadc6d3b67e368ddd48516e54356cc4c41cfbbf07ef"
+    },
+    "sheetSha256": "1d61638782439d9d9beb404b2a4370f73e05ebe14457075f881de0414c9baf9c"
+  },
+  "bestiary/scoria_mauler": {
+    "sha256": "8c4352e02b2ab62d2d00598976a15606d6ac51e42fa1b04e5e45217cac4c57ad",
+    "portraitSha256": "169bad13d2097406a58094180a7aff0230c57ca38d0b780a21eb277bd740b388",
+    "silhouette": "The copper tusks frame a creased snout with inset nostrils under narrowed amber eyes. Steam from one side precedes the upward scoop at 34.",
+    "rear": "Dark basalt plates overlap above the hips, separated by glowing fissures. Bristles rise beyond the mantle and a short tail swings beneath it.",
+    "views": {
+      "study": "44ef5d77a64e1628cd230a6d260b408a6507ba30dced45f30cb9a590dc4296e8",
+      "side": "424bc936c7463052d9c7ce30a95c6b4f812a8f7b339994d88f981fc4dce3737c",
+      "rear": "17b85a488b9cc866ff99ef57e22db122ecb81cc11fd6b74d71388e804d5bd971",
+      "combat": "7fb4887b43f3c697ea58a9f806707262f15fe3bfa77d8d0b1eef94f8f4e1b64e"
+    },
+    "sheetSha256": "b7734930ca71cf13924193127730baad1736c29b326204840f7a96d6d8440503"
+  },
+  "bestiary/flue_siphon": {
+    "sha256": "a45cca12e551666b483308cbb0bbd84c5a31fbc94d3b9a08bd6350f569ac31a5",
+    "portraitSha256": "64817f98e5b13deafbf5065a548a4c9e45a785d4cf98d82edd2cfe49124d2030",
+    "silhouette": "The ribbed pipe ears flare before the wings open. Both feet land on frame 40, hold through 48 and return on 62 after a short hop.",
+    "rear": "The mane tapers between folded wing membranes. A few locks cross at the roots as the shoulder folds.",
+    "views": {
+      "study": "48e25a4632779390747e572eb04e2ce3b115717b9359a02e69309346920e246b",
+      "side": "f21748a7d09ce29c63f437e7826f77e74f3447698fe565b6f26c8b3d22758058",
+      "rear": "a7c24da64c4f2cd609b02f77a6f592f996ce0c58739c796fb6693c52a7e05407",
+      "combat": "20970afa8228099a3bbff9b9f576d2fc87c0cb201b69df6e6d2e0fc7a5955d79"
+    },
+    "sheetSha256": "b469bc1f94970910fbcb183e5dc5f9272d1d6914ffa299c02fd361d6b458ada6"
+  },
+  "bestiary/slag_tapper": {
+    "sha256": "161d80c278818e08bcda385b5eb49a8e314e76343ba9aa3678a16c63bfb67244",
+    "portraitSha256": "56f85ad22ed1ee630ecd88819ab27d34137731128bd4fab5b00c736ca7879032",
+    "silhouette": "The mallets articulate separately and hit left, right and center on frames 18, 35 and 55. The last blow lands with both bevels level against the ground.",
+    "rear": "Fluted split valves cover overlapping ventral plates. Side vents sit below the lip. The two feelers align in exact profile.",
+    "views": {
+      "study": "6efe3f3200f06017de012211d8e6ef92c8cbe91960e94400479e35d1a8d9bb57",
+      "side": "3cac9961d04961dc4644b3821b43406dcf52e314528ebc13c6cf646219ae872b",
+      "rear": "8ad01d0f5bd1f30dcfaa10a66c53bd7cbfd51189fa0c33fe907dc4b19fce1da8",
+      "combat": "f36d26494a0a027f9910bf90d23fa3940cfb7398f9386fcfb182cd289691a9cf"
+    },
+    "sheetSha256": "a1b65cce1b2d5d168b45387cceb2b4bc540f4442daefbc84d781cf0d39e1807e"
   }
 }

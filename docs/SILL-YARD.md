@@ -6,13 +6,15 @@ Try [playing as The Unentered against Cinder Snout](https://gostrogis.github.io/
 
 March fighters stream individually from the same production revision as their gallery models. The two original fights are bundled with the page and remain available if a March download fails.
 
-A gold lane fixes its direction as soon as it appears. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax or sparks will spread in all directions. Your fighter spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
+A gold lane fixes its direction as soon as it appears. [Slag Tapper](https://gostrogis.github.io/GAME/fight/?player=slag_tapper&opponent=slag_tapper&player-region=Dunmire&region=Veil%20Coast%20Frontier&player-tier=4&tier=2) shifts the lane sideways between taps. Each early hit deals a fifth of the total damage before rounding. The double blow lands in the middle and deals the remaining share. A missed tap loses its share. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax or sparks will spread in all directions. Your fighter spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
 
 Under **Stats · Growth**, choose **Practice** to set all six ranks immediately. Choose **Earned** and win to earn marks for the selected fighter. Open Growth between fights to compare both fighters, invest marks or refund ranks. Gear affects the wearer’s stats in the next bout. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/GAME/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
 
 ![Vesper Cant’s independent practice build with all six rank sliders](yard-practice.jpg)
 
 [See six player strikes at first contact](yard-player-attacks.jpg). These are captures from the game renderer, with the simulation stepped to each impact frame.
+
+[Inspect the Cinderward impact frames](yard-cinderward.jpg). Each panel shows the last contact of a single attack. Slag Tapper’s damage includes both early hits.
 
 ## Bring a reviewed fighter into the yard
 

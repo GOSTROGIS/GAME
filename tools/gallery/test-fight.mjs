@@ -67,6 +67,38 @@ for(const id of roster){
     advance(w,1);assert.equal(w.enemy.clip,'Attack',id);
     return w;
   }
+  if(id==='slag_tapper'){
+    // The enemy faces -Z, the player +X. A graze's local +X therefore
+    // maps to world -X or -Z respectively. Check every hit/miss sequence.
+    for(const controlled of [false,true])for(let mask=0;mask<8;mask++){
+      const w=controlled?encounter(id,{playerId:id}):opening();
+      const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
+      if(controlled){
+        w.phase='playing';
+        b.cooldown=10;b.stats.speed=0;
+        b.x=a.x+move.engage;b.z=a.z;
+        advance(w,1,{...neutral,attack:true});
+      }
+      assert.deepEqual(a.strikes.map(s=>s.time*24),[18,35,55]);
+      assert.deepEqual(a.strikes.map(s=>s.damage),[4,4,12]);
+      let hp=b.hp;
+      for(const [i,side] of [-1,1,0].entries()){
+        const connects=mask&(1<<i);
+        const displacement=(connects?side:side===0?1:-side)*.78;
+        if(controlled)b.z=a.z-displacement;
+        else b.x=a.x-displacement;
+        while(a.age+1/60<a.strikes[i].time){
+          advance(w,1);
+          assert.equal(b.hp,hp,id+' early tap');
+        }
+        advance(w,1);
+        if(connects)hp-=a.strikes[i].damage;
+        assert.equal(b.hp,hp,id+' contact '+i+' mask '+mask);
+      }
+      advance(w,15);
+      assert.equal(b.hp,hp,id+' duplicate tap');
+    }
+  }
   if(id==='ash_husk'){
     // Step through all eight hit/whiff patterns on the 60 Hz simulation.
     // A premature contact, duplicated tap or shifted final share must fail.

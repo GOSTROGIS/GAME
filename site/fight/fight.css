@@ -33,10 +33,9 @@ footer{flex-wrap:wrap}
 label[for=player]{color:#b2d8c9}
 label[for=opponent]{color:#e3b183}
 .match-side select{width:100%}
-#variants,#player-variants{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:.35rem}
+#variants,#player-variants{display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem}
 #variants label{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-#variants.training{grid-template-columns:minmax(0,1fr)}
-.match-side div select{font-size:.8rem}
+.match-side div select{font-size:.8rem;height:2rem;padding:.25em .45em;text-overflow:ellipsis}
 .setup button{width:100%}
 .hud>div{min-width:0}
 .hud label{overflow-wrap:anywhere}

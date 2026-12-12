@@ -478,5 +478,41 @@
     "panel": 4,
     "sha256": "e87e52189f9207e05871cb00c6a9c6b98d9617b8690592ce5a015d689b34c262",
     "sourceSha256": "d9e9ae80126c2cc9838143217e666d3e1066a64869de7bfa3869f3a79a096b93"
+  },
+  "eska_rill": {
+    "folio": 16,
+    "panel": 1,
+    "sha256": "0b16c53eeee4784e2ad1f70fab16569b3ce397836f0683e3d00eb90cfc7c2a5d",
+    "sourceSha256": "01f2832fe98958fa721ff1f7e99efce0fddb519ebdd5f27b894569c1dd3ed5d9"
+  },
+  "cor_rindle": {
+    "folio": 16,
+    "panel": 2,
+    "sha256": "57cf48b9d18a71f8f60abfbbe840656711caf68001ffe9ad9915f89ed47e5c1f",
+    "sourceSha256": "01f2832fe98958fa721ff1f7e99efce0fddb519ebdd5f27b894569c1dd3ed5d9"
+  },
+  "tova_lye": {
+    "folio": 17,
+    "panel": 1,
+    "sha256": "9ddb499ceb5031fcfbff8fdd9de785c5d1df0fae3c4ef380d0994446d8b7ad12",
+    "sourceSha256": "4cadfd665d58fbf4834e8c89f7e343ef75f5a813c143937164bd78270ed034dc"
+  },
+  "scoria_mauler": {
+    "folio": 16,
+    "panel": 3,
+    "sha256": "169bad13d2097406a58094180a7aff0230c57ca38d0b780a21eb277bd740b388",
+    "sourceSha256": "01f2832fe98958fa721ff1f7e99efce0fddb519ebdd5f27b894569c1dd3ed5d9"
+  },
+  "flue_siphon": {
+    "folio": 16,
+    "panel": 4,
+    "sha256": "64817f98e5b13deafbf5065a548a4c9e45a785d4cf98d82edd2cfe49124d2030",
+    "sourceSha256": "01f2832fe98958fa721ff1f7e99efce0fddb519ebdd5f27b894569c1dd3ed5d9"
+  },
+  "slag_tapper": {
+    "folio": 17,
+    "panel": 3,
+    "sha256": "56f85ad22ed1ee630ecd88819ab27d34137731128bd4fab5b00c736ca7879032",
+    "sourceSha256": "4cadfd665d58fbf4834e8c89f7e343ef75f5a813c143937164bd78270ed034dc"
   }
 }

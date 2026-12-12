@@ -1,5 +1,5 @@
 {
-  "revision": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
+  "revision": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5279,6 +5279,72 @@
       "studio": {
         "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
         "timestamp": 1797093518
+      }
+    },
+    "cast/eska_rill": {
+      "model": "work/actor-drafts/cast/eska_rill/eska-rill.glb",
+      "bytes": 8738028,
+      "sha256": "6a0fe84a7338dcb16925f7242ee34e5fd30dd9cd3cab3bc9b4010dbdbc871f2e",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
+        "timestamp": 1797094896
+      }
+    },
+    "cast/cor_rindle": {
+      "model": "work/actor-drafts/cast/cor_rindle/cor-rindle.glb",
+      "bytes": 7940240,
+      "sha256": "bb8ce8f9f0d7ce8714f80680c411349aa4df74687ea02288f947a93d83a86f9f",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
+        "timestamp": 1797094896
+      }
+    },
+    "cast/tova_lye": {
+      "model": "work/actor-drafts/cast/tova_lye/tova-lye.glb",
+      "bytes": 14011452,
+      "sha256": "0378896591cc9e7e68d72fd33e1839eeac4a83d3d031bc0589754c26c17d3bd6",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
+        "timestamp": 1797094896
+      }
+    },
+    "bestiary/scoria_mauler": {
+      "model": "work/actor-drafts/bestiary/scoria_mauler/scoria-mauler.glb",
+      "bytes": 11395064,
+      "sha256": "8c4352e02b2ab62d2d00598976a15606d6ac51e42fa1b04e5e45217cac4c57ad",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
+        "timestamp": 1797094896
+      }
+    },
+    "bestiary/flue_siphon": {
+      "model": "work/actor-drafts/bestiary/flue_siphon/flue-siphon.glb",
+      "bytes": 6700196,
+      "sha256": "a45cca12e551666b483308cbb0bbd84c5a31fbc94d3b9a08bd6350f569ac31a5",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
+        "timestamp": 1797094896
+      }
+    },
+    "bestiary/slag_tapper": {
+      "model": "work/actor-drafts/bestiary/slag_tapper/slag-tapper.glb",
+      "bytes": 8213296,
+      "sha256": "161d80c278818e08bcda385b5eb49a8e314e76343ba9aa3678a16c63bfb67244",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
+        "timestamp": 1797094896
       }
     }
   }
