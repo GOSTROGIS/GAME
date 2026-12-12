@@ -1,0 +1,13 @@
+{
+  "sha256": "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4",
+  "portrait": "assets/characters/npcs/lucent-synod/canoness-vael-kindly-knife-v2.png",
+  "portraitSha256": "82968872a1f807d516f3c456ad1b02711385d8a26e89648d57279ed153326ee4",
+  "silhouette": "Fluted fabric conceals the face as in the portrait. The lifted palm collects six lights. The three rear leaf pivots on each side allow distinct arcs in profile.",
+  "rear": "Window panels ride on staggered round hinges over a plated spine. Neighboring leaves in the revised export were checked for intersections across all 394 samples.",
+  "views": {
+    "study": "746ca036c41a4b18f54fd3e32f5e85fb77a78813b6544262e06cb002e41417e4",
+    "side": "62639d0cae1885d8229e45a3cd8d99c4257000c7e752e95ed52ba514971e1916",
+    "rear": "15b6a4005529574b007219ced9690e1c98bab93f1f62856ad94b999d5ecd8fa0",
+    "combat": "008f2a18bca109fde25c8c2dd6c6014c025e3fd471aedfd3291dd1371c145c86"
+  }
+}

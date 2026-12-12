@@ -1,0 +1,50 @@
+{
+  "sha256": "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4",
+  "joint": "Veil",
+  "stats": {
+    "Attack": [
+      11451,
+      15250,
+      15598,
+      10827
+    ],
+    "Hit": [
+      12855,
+      11947,
+      9037,
+      6681
+    ],
+    "Idle": [
+      9162,
+      7536,
+      8179,
+      7742
+    ],
+    "Move": [
+      10886,
+      9449,
+      10540,
+      10469
+    ],
+    "Victory": [
+      8778,
+      10289,
+      11068,
+      10048
+    ],
+    "Yield": [
+      9020,
+      11731,
+      12590,
+      12660
+    ]
+  },
+  "bones": 40,
+  "meshes": 10,
+  "sampledVertices": 48280,
+  "movedVertices": 1279,
+  "peakTravelInModelDiagonals": 0.028514726441875367,
+  "changedPixels": 657,
+  "modelPixels": 11065,
+  "animationClips": 6
+}

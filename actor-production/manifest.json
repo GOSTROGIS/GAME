@@ -35953,6 +35953,42 @@
     "work/actor-drafts/cast/deacon_halix_bell_of_noon/courtyard/submission.json": {
       "bytes": 964,
       "sha256": "8b0ace9d1b51850e5a1b3070f3fc87c2793b77ca1cae70354bcd6b6d4e30fcb9"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/model.glb": {
+      "bytes": 15133940,
+      "sha256": "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/review.json": {
+      "bytes": 489,
+      "sha256": "2ff8f0fd3f39bc1420ca182b26c6e31db87794cab9448655886f709158dda744"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/webgl.json": {
+      "bytes": 308,
+      "sha256": "a4735b3542e2a87d1395e2b8f3b984c460861e64e112cc5b2c9eb04f78571104"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/clips.json": {
+      "bytes": 756,
+      "sha256": "6ee2af061cf853ef631d024b39ea73bcde7caf213f1878a04bd8f9e6c4e7356f"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/front.webp": {
+      "bytes": 77456,
+      "sha256": "746ca036c41a4b18f54fd3e32f5e85fb77a78813b6544262e06cb002e41417e4"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/side.webp": {
+      "bytes": 55992,
+      "sha256": "62639d0cae1885d8229e45a3cd8d99c4257000c7e752e95ed52ba514971e1916"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/rear.webp": {
+      "bytes": 76120,
+      "sha256": "15b6a4005529574b007219ced9690e1c98bab93f1f62856ad94b999d5ecd8fa0"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/combat.webp": {
+      "bytes": 63588,
+      "sha256": "008f2a18bca109fde25c8c2dd6c6014c025e3fd471aedfd3291dd1371c145c86"
+    },
+    "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/submission.json": {
+      "bytes": 953,
+      "sha256": "7775b5e00add5bf3e00bd0aa45707578fa6cb71f07a84953464a18d18f8ac5b8"
     }
   }
 }
