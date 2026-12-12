@@ -27,7 +27,19 @@ def uv(obj, fn):
 
 
 def fit_face(
-    folder, actor, rig, brush, concept, pivot, yaw, tilt, scale, mirror, gaze, opening
+    folder,
+    actor,
+    rig,
+    brush,
+    concept,
+    pivot,
+    yaw,
+    tilt,
+    scale,
+    mirror,
+    gaze,
+    opening,
+    landmarks=None,
 ):
     with bpy.data.libraries.load(str(folder / "alma_tern.blend")) as (src, dst):
         dst.objects = ["Measured portrait facial musculature"]
@@ -35,9 +47,9 @@ def fit_face(
     faces = [tuple(f.vertices) for f in template.data.polygons if max(f.vertices) < 468]
     assert len(faces) == 898
     bpy.data.objects.remove(template, do_unlink=True)
-    lm = json.loads(
-        (folder / "march-source-final" / actor / "face-landmarks.json").read_text()
-    )[:468]
+    if landmarks is None:
+        landmarks = folder / "march-source-final" / actor / "face-landmarks.json"
+    lm = json.loads(landmarks.read_text())[:468]
     right = Vector((cos(yaw), sin(yaw), 0))
     forward = Vector((sin(yaw), -cos(yaw), 0))
     up = Vector((0, 0, 1))

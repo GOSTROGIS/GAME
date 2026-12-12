@@ -10,7 +10,7 @@ import math
 from mathutils import Vector
 
 s = bpy.context.scene
-if path.name in {"hearth_draft", "pump_leech"}:
+if path.name in {"hearth_draft", "pump_leech", "tinder_prowler"}:
     # Start before any sparks or droplets leave the body.
     s.frame_set(0)
 s.render.engine = "CYCLES"
@@ -46,6 +46,11 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "noam_flint": 1.86,
+        "leda_pike": 1.82,
+        "sootpot_brute": 1.80,
+        "harl_tench": 1.90,
+        "cato_cress": 1.81,
         "cairn_rack": 2.8,
         "shutter_gnawer": 0.725,
         "rooftile_lurker": 0.60,
@@ -83,6 +88,14 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = (
             p
             + Vector((math.sin(a), -math.cos(a), 0.34 if name != "combat" else 0.66))
+            * 3
+        )
+    if path.name == "tinder_prowler":
+        c.data.ortho_scale = 1.83
+        p = Vector((0, -0.017, 0.494))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.09 if name != "combat" else 0.33))
             * 3
         )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()

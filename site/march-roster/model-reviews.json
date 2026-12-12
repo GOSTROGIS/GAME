@@ -232,5 +232,44 @@
       "combat": "51f97a0bd3e68ac12193fafce3d84fe2a15d93db36db1d72bc521cb509669ef2"
     },
     "sheetSha256": "1db53697e7887dd0a2409dcdc4be6b363c0c8f4f6f88a778f59c96dc857c605e"
+  },
+  "cast/cato_cress": {
+    "sha256": "b445aa2ce19243a3c4785a54320f0fdc75892f525e00c27f5853b34b1bbfd17d",
+    "portraitSha256": "e20121312df114555d1f54bbae12a68ab923e57dab108d115c43e97c8f59a3a7",
+    "silhouette": "The rag buyer now has a fitted portrait, rolled scraps in an open wicker basket and a suspended brass pan. I checked the weight transfer and chain swing against six motion previews.",
+    "rear": "The patched back yoke and moving coat tails cover the old projection. I checked the overlapping hem and the basket from behind. The lower front paint is still soft.",
+    "views": {
+      "study": "202c8a520ad9f6f30499b4d760af1057fcded61f5b23ec05581294778accf3b6",
+      "side": "955c09dfbde29231f43d0649c4da7c4aaee469ffc0569d98476f8c5bffa6c469",
+      "rear": "c42faa6025c85cd8c797845c7760728ecc0ff5ead789e9d5357634bd472aabb1",
+      "combat": "60b27ea78926cc858529612cdafdd5271c6ac39635a2e843166769981ef8bfcd"
+    },
+    "sheetSha256": "9627923f15a325f0f4ea2984c46700d50ac71da6040668c9fe809c8336e5798b"
+  },
+  "cast/harl_tench": {
+    "sha256": "d4dcf37392451916d6b09fc20e19d3fe04812a3f41fbf7059a648154ac075f14",
+    "portraitSha256": "aaadd69df7f2987007ab35c52afddbf7ed584bdd1ab772066b7d314877baf343",
+    "silhouette": "Fitted the painted face above a curved two-joint neck with two pairs of veined fans. Checked the collar at the peak of the forward lunge, the folded wrists and the stance from both sides.",
+    "rear": "Restored the net over layered back panels and turned collar with an independent hem. The bottom of the net dips into some of the shoulder folds.",
+    "views": {
+      "study": "c08686ccba138dbb802c160d056d0a2ae90d501fd5c65757dab3ee7f66c14633",
+      "side": "c784feb58b9b384817b59dc36c5eb065cbb891ca160a92bad17a5ca88b2fa9a2",
+      "rear": "627a2a0391a88e9f62e9e38c94fecb14f658be29b2c878d3b0b5aaf6fcaa697c",
+      "combat": "9f7672efb92d0e13341e2355e0368e14f8fc9549b573fc70fa72b31b457bf160"
+    },
+    "sheetSha256": "c15a207d4b8086710735692a7c4830b71c06142261b28147d80d7f889e19ff24"
+  },
+  "bestiary/tinder_prowler": {
+    "sha256": "22c522d9e4020598bd7a47b23ccf0cd7bad8dbdac74627c193851da33fef79a2",
+    "portraitSha256": "dec15b3ee5b2c8671fea0e794d38c65fe4bc11ebfddf9afcc54653a89f32c4c9",
+    "silhouette": "Checked the jaw, swept ruff and four fitted paws from both sides. The Prowler pivots through one complete circle and releases seventeen separate showers of sparks.",
+    "rear": "Rear haunch and four tail joints follow the reverse painting. The locks taper into the tail and the coat stays close to the back on the turn.",
+    "views": {
+      "study": "40d4dcee6add20b4b44c793e731bf2f18094290e44bfb1efaf67e72ebc0fc2d6",
+      "side": "fa278e898b0e239867e25493adaf750dd2199c9ff78438ae56c2a75b6ddb24c9",
+      "rear": "be102056bcb6aa36a04916bfa3b2cb7ddf10d56ed47d1cec407b7786e8ab82b5",
+      "combat": "67650ebf0eb60749b572286abd38d0b61973c98cb6922883cf79fa8119e39ac6"
+    },
+    "sheetSha256": "94c09a9cbc0ed3605db7c696efe951b3067a3bbdc30c47071540fa9ca097ed7f"
   }
 }

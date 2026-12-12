@@ -2,7 +2,7 @@
 
 [Enter the yard](https://gostrogis.github.io/GAME/fight/) with the Bell Warden. Choose an opponent before the bout. Changing opponents resets the fight. March fighters stream individually from the same production revision as their gallery models. The two original fights are bundled with the page and remain available if a March download fails.
 
-A gold lane fixes its direction as soon as it appears. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax will fall in all directions. The Warden spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
+A gold lane fixes its direction as soon as it appears. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax or sparks will spread in all directions. The Warden spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
 
 Win to earn marks. Open Growth between fights to compare both fighters, invest marks or refund ranks. Gear affects the Warden’s stats in the next bout. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/GAME/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
 

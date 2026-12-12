@@ -98,6 +98,17 @@
       "Yield": 36
     }
   },
+  "22c522d9e4020598bd7a47b23ccf0cd7bad8dbdac74627c193851da33fef79a2": {
+    "key": "bestiary/tinder_prowler",
+    "frames": {
+      "Idle": 78,
+      "Move": 24,
+      "Attack": 64,
+      "Hit": 15,
+      "Victory": 48,
+      "Yield": 44
+    }
+  },
   "f0f2dff19df8bdc076179b793ec6e2875f26155b69d6a52ef631a9bdea0224b5": {
     "key": "cast/alma_tern",
     "frames": {
@@ -131,6 +142,17 @@
       "Yield": 52
     }
   },
+  "b445aa2ce19243a3c4785a54320f0fdc75892f525e00c27f5853b34b1bbfd17d": {
+    "key": "cast/cato_cress",
+    "frames": {
+      "Idle": 82,
+      "Move": 28,
+      "Attack": 48,
+      "Hit": 17,
+      "Victory": 56,
+      "Yield": 44
+    }
+  },
   "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282": {
     "key": "cast/fenn_kiver",
     "frames": {
@@ -151,6 +173,17 @@
       "Hit": 16,
       "Victory": 42,
       "Yield": 36
+    }
+  },
+  "d4dcf37392451916d6b09fc20e19d3fe04812a3f41fbf7059a648154ac075f14": {
+    "key": "cast/harl_tench",
+    "frames": {
+      "Idle": 98,
+      "Move": 34,
+      "Attack": 60,
+      "Hit": 18,
+      "Victory": 62,
+      "Yield": 48
     }
   },
   "fa3e777abe534845c870b421c487d6c019ac65a8c7324fbb8ef2b85bdc334e9d": {

@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "noam_flint": (92, 34, 48, 19, 64, 48),
+    "tinder_prowler": (78, 24, 64, 15, 48, 44),
+    "sootpot_brute": (84, 34, 70, 19, 60, 52),
+    "harl_tench": (98, 34, 60, 18, 62, 48),
+    "cato_cress": (82, 28, 48, 17, 56, 44),
+    "leda_pike": (84, 28, 52, 16, 56, 42),
     "pump_leech": (86, 36, 58, 16, 54, 44),
     "bess_arn": (80, 26, 42, 15, 46, 36),
     "mira_croft": (86, 28, 54, 16, 52, 42),
@@ -44,6 +50,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "noam_flint",
+    "tinder_prowler",
+    "sootpot_brute",
+    "harl_tench",
+    "cato_cress",
+    "leda_pike",
     "pump_leech",
     "bess_arn",
     "mira_croft",
@@ -73,6 +85,7 @@ else:
 
 
 grips = {
+    "noam_flint": [("Hand.1", "Implement")],
     "bess_arn": [("Hand.1", "Implement")],
     "fenn_kiver": [("Hand.-1", "Sweep brush")],
     "alma_tern": [("Hand.-1", "Bread peel")],
@@ -210,3 +223,32 @@ for name, count in timings.items():
         error = max(distance(first[b], last[b]) for b in first)
         assert error < 1e-4, (name, error)
     print(actor, name, count, "frames,", len(moving), "moving bones")
+    if actor == "cato_cress":
+        for frame in frames:
+            a, b, c, d = [
+                np.array(frame[bone]).reshape(4, 4)
+                for bone in ["Hand.-1", "Wicker", "Scale", "Pan"]
+            ]
+            assert np.linalg.norm(a[:3, 3] - b[:3, 3]) < 1e-4
+            assert abs(np.linalg.norm(c[:3, 3] - d[:3, 3]) - 0.177) < 1e-4
+            if name != "Move":
+                assert distance(first["Foot.1"], frame["Foot.1"]) < 1e-4
+        if name == "Attack":
+            assert all(j in moving for j in ["Wicker", "Pan", "Scale"])
+            pans = np.array([f["Pan"] for f in frames]).reshape(-1, 4, 4)
+            print("Vertical range", pans[:, 2, 3].min(), pans[:, 2, 3].max())
+            print("Swing", pans[:, 1, 3].min(), pans[:, 1, 3].max())
+    if actor == "tinder_prowler" and name == "Attack":
+        # One complete wheel, fired from the mane in staggered waves.
+        pivots = np.array([f["Root"] for f in frames]).reshape(-1, 4, 4)
+        delta = pivots @ np.linalg.inv(pivots[0])
+        angle = np.unwrap(np.arctan2(delta[:, 1, 0], delta[:, 0, 0]))
+        assert abs(angle[-1] - 2 * np.pi) < 1e-4
+        launches = []
+        for i in range(17):
+            cloud = np.array([f[f"Spark.{i}"] for f in frames]).reshape(-1, 4, 4)
+            visible = np.flatnonzero(np.linalg.norm(cloud[:, :3, 0], axis=1) > 0.5)
+            assert len(visible) >= 5 and visible[0] > 0 and visible[-1] < count
+            assert cloud[visible[0], 2, 3] > 0.45
+            launches.append(visible[0])
+        assert max(launches) - min(launches) >= 16

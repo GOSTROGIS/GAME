@@ -1,5 +1,5 @@
 {
-  "revision": "a664ca6b2fbe5078133dc81b631816f53661de37",
+  "revision": "713d8f79b7d11aa629c3f9c36660428f7107fd56",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4546,24 +4546,24 @@
     },
     "cast/cato_cress": {
       "model": "work/actor-drafts/cast/cato_cress/cato-cress.glb",
-      "bytes": 944176,
-      "sha256": "318e9f345157de81856cc9906f9a442f209b1d0662b20551949f819422b1041b",
+      "bytes": 13311224,
+      "sha256": "b445aa2ce19243a3c4785a54320f0fdc75892f525e00c27f5853b34b1bbfd17d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "d71ac00cd5806f95019ecb4e0c2adfe651740ae8",
+        "timestamp": 1797084399
       }
     },
     "bestiary/tinder_prowler": {
       "model": "work/actor-drafts/bestiary/tinder_prowler/tinder-prowler.glb",
-      "bytes": 642664,
-      "sha256": "18889c5a5b4e469bb79f626313671fddd57f1c5e6f504505d087f4ab0f79e9e1",
+      "bytes": 6999064,
+      "sha256": "22c522d9e4020598bd7a47b23ccf0cd7bad8dbdac74627c193851da33fef79a2",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "713d8f79b7d11aa629c3f9c36660428f7107fd56",
+        "timestamp": 1797084599
       }
     },
     "bestiary/pump_leech": {
@@ -4634,13 +4634,13 @@
     },
     "cast/harl_tench": {
       "model": "work/actor-drafts/cast/harl_tench/harl-tench.glb",
-      "bytes": 842036,
-      "sha256": "ef0260a46359f6e00ebb3e04841101510076df2cb5f20b0e000ad1d1e48b1631",
+      "bytes": 7268756,
+      "sha256": "d4dcf37392451916d6b09fc20e19d3fe04812a3f41fbf7059a648154ac075f14",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "c4372d42790a42e05b7561b30e17d5bf8ff6f029",
+        "timestamp": 1797084567
       }
     },
     "cast/dorra_clack": {

@@ -5,8 +5,14 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 
 // Impact frame, reach, facing in Blender (degrees clockwise from -Y), body
 // height in the yard, warning, and optional half-width of a locked lane.
-// Tallow sheds a circular pool. All other attacks sweep a forward sector.
+// Wax and circling embers hit in all directions. Other unmarked attacks sweep forward.
 const moves = {
+  cato_cress: [30, 1.83, 0, 2.17, 'Watch the scale pan. Sidestep the upswing.', .59],
+  leda_pike: [28, 2.47, 0, 2.15, 'The glove opens. Cross the bird’s path.', .48],
+  noam_flint: [25, 2.53, 30, 2.21, 'Watch the staff tip. Evade the swing.'],
+  tinder_prowler: [44, 1.65, -53.13, 1.25, 'The mane sparks. Leave the circle.'],
+  harl_tench: [34, 1.51, 0, 2.38, 'The fins spread. Sidestep the lunge.', .51],
+  sootpot_brute: [39, 2.1, 0, 2.82, 'Two rattles. Back away from the slam.'],
   bess_arn: [22, 1.65, 0, 2.2, 'Step away as the pump key rises.'],
   mira_croft: [31, 2.12, 0, 2.14, 'An open hand. Sidestep the seeds.', .55],
   fenn_kiver: [21, 1.96, 0, 2.26, 'Step past the rising brush.'],
@@ -36,9 +42,9 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   const [contact,reach,yaw,height,cue,halfWidth] = moves[row.id] ??
     [Math.round(frames.Attack*.55),1.8,0,2.16,'Step clear of the amber sweep.'];
   if (contact<1 || contact>=frames.Attack) throw Error('Review impact frame for '+key);
-  const pool = row.id === 'tallow_flutter';
+  const pool = row.id === 'tallow_flutter'||row.id === 'tinder_prowler';
   const brief = cue+' '+(halfWidth ? 'The gold lane locks when the attack begins.' :
-    pool ? 'The wax spreads in every direction.' : 'Close in during recovery.');
+    pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
     engage:reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
