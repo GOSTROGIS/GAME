@@ -1,5 +1,5 @@
 {
-  "revision": "5889a63889f7b75e32266f3c2d3eba4123d554b6",
+  "revision": "e5cec6ca2152b5a03493daf6bab244ac6cda12e2",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4403,13 +4403,13 @@
     },
     "cast/alma_tern": {
       "model": "work/actor-drafts/cast/alma_tern/alma-tern.glb",
-      "bytes": 893028,
-      "sha256": "350c26da88be73bf16fada700de9ee1a1dced37b3dbc9431ef63a35f44b4f62e",
+      "bytes": 3403172,
+      "sha256": "b00339c21c0ce7132f9ce178f39013b54d19e6eb71ac469c01cd0b7ef353cd9d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "e5cec6ca2152b5a03493daf6bab244ac6cda12e2",
+        "timestamp": 1797074855
       }
     },
     "cast/joss_ell": {

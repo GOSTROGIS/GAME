@@ -24,5 +24,18 @@
       "combat": "447d68741d8a9e6561ca3c2a93a87f6a99792014fef0b105405e300754ee8981"
     },
     "sheetSha256": "ac9a17067fc01b482b536136fe4b6e0fcb39cbdec14be80857f76a6585f385a5"
+  },
+  "cast/alma_tern": {
+    "sha256": "b00339c21c0ce7132f9ce178f39013b54d19e6eb71ac469c01cd0b7ef353cd9d",
+    "portraitSha256": "e557b1f077501d4f957992297b1b0becd51b9a49d9f6ef662fc5a104690c39f9",
+    "silhouette": "Raised chin with a rounded throat, shaped eyelids, swept curls and a pinned knot. Fingers close around the peel and the other hand meets the belt. Apron edges remain angular in profile.",
+    "rear": "The knot stands clear of the nape and the painted crossed straps remain readable. The reverse apron still repeats front fabric detail below the belt.",
+    "views": {
+      "study": "0d261fbbc2d8afba2afae9f12cc481de8d7cf25b9ac5cba74480b61457f85fea",
+      "side": "c5847f8acb7ad367960e06a2486864a4b810d2403de0c687722918070832e828",
+      "rear": "12422cab7390f355562a91a28abe4bcd29bdfdfff57285f1d326765d6e48a797",
+      "combat": "d21c25b4c8b3a49ad8fb25f8e51665927515d2e77b025ddeb9b561e0519471d4"
+    },
+    "sheetSha256": "6dc6b6e925d68910f1ccd732ae175b4393ed4321b5b33e90f0052d49a82d67da"
   }
 }
