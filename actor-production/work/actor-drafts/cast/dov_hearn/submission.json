@@ -1,0 +1,14 @@
+{
+  "actor": "dov_hearn",
+  "group": "people",
+  "modelSha256": "fcd9b689c77c97b0af08f6bbaa22d84b7af7704241fe0fb13e66a61b7bb6a90c",
+  "portraitSha256": "877767346339c4624ff68641448ed6495e1b956944e49083146d2cba47d37bc0",
+  "views": {
+    "front": "d5965223f3ee5f0c4cf9fc4e6e6b668e900ae99f120eda5267655be87496ea45",
+    "side": "c772390fa13488c32763b0172839dacbf09a8de4cf406e0494418cd5e51b0376",
+    "rear": "98ba468bbb1069cf0a3a75aaac9a05d90fcdc07c7bad79e44a799d7df3fb8594",
+    "combat": "1ac2b2bad74bb3b869d605a4dd622550490a0ec957aaf5117edea7f42bfae5f1"
+  },
+  "reviewSha256": "5715358c1394d4dfdc7c77ebcce85e93560ca863f4e51ae9c46610d4a8058160",
+  "webglSha256": "97b6e06bd35d59a390d480aa908588a3a5de5f6a89c354ca32cc98ed1cfe9d3f"
+}
