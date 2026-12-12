@@ -1,0 +1,14 @@
+{
+  "actor": "brami_dove",
+  "group": "people",
+  "modelSha256": "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca",
+  "portraitSha256": "816241ddc4ce2543b18b2ead9e8f81a27259a7d45642efc880045bc8b4c2559e",
+  "views": {
+    "front": "e5be27827fa837b413da3debfd5e64e7f4010cf006a5cbadc326c5ba4510ca8d",
+    "side": "a73fd6ddea78f7033dafed8c0d34f2fa61f94d044598c572c05d220ceb8522c8",
+    "rear": "c2df7ee2ba04cbd964219b0c21076cc80eb9272fb8d54012837ece65e870e028",
+    "combat": "42c00114f8ce9270a2a0fa572d91571aa29c7798dd518dbf83bfcec29637cbd3"
+  },
+  "reviewSha256": "9f0e653f751424f3bbb3ea54a16fbf211f1c466ee9295b28ef803a10e4b11d35",
+  "webglSha256": "7fb408ce7a51f2d3a95604b14fc66d3e0e34a34991cd0cd6fc66d3f172bc5764"
+}

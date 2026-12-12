@@ -39121,6 +39121,42 @@
     "work/actor-drafts/bestiary/crust_stepper/individual-design-views/combat.webp": {
       "bytes": 68012,
       "sha256": "d6e6febe05dce53748ccee7458c7f6700bd027cdef419c9282a2bf674efd4a2d"
+    },
+    "work/actor-drafts/cast/brami_dove/brami-dove.glb": {
+      "bytes": 8949348,
+      "sha256": "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca"
+    },
+    "work/actor-drafts/cast/brami_dove/individual-design-views/concept.webp": {
+      "bytes": 144814,
+      "sha256": "816241ddc4ce2543b18b2ead9e8f81a27259a7d45642efc880045bc8b4c2559e"
+    },
+    "work/actor-drafts/cast/brami_dove/visual-release.json": {
+      "bytes": 343,
+      "sha256": "01bcc82f106001cb1885efad72e6f8cc158e1022218ccf905ef124fe4828f8a8"
+    },
+    "work/actor-drafts/cast/brami_dove/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "da60ac21e544425438eac398a1388fc135e2e93f85a93e65973bfb62cacd4891"
+    },
+    "work/actor-drafts/cast/brami_dove/submission.json": {
+      "bytes": 733,
+      "sha256": "4c1a2009974725cd45e9ddf5d7542ce677f4bc125a59a4c5a148b4f51634630a"
+    },
+    "work/actor-drafts/cast/brami_dove/individual-design-views/front.webp": {
+      "bytes": 75748,
+      "sha256": "e5be27827fa837b413da3debfd5e64e7f4010cf006a5cbadc326c5ba4510ca8d"
+    },
+    "work/actor-drafts/cast/brami_dove/individual-design-views/side.webp": {
+      "bytes": 65748,
+      "sha256": "a73fd6ddea78f7033dafed8c0d34f2fa61f94d044598c572c05d220ceb8522c8"
+    },
+    "work/actor-drafts/cast/brami_dove/individual-design-views/rear.webp": {
+      "bytes": 74170,
+      "sha256": "c2df7ee2ba04cbd964219b0c21076cc80eb9272fb8d54012837ece65e870e028"
+    },
+    "work/actor-drafts/cast/brami_dove/individual-design-views/combat.webp": {
+      "bytes": 68066,
+      "sha256": "42c00114f8ce9270a2a0fa572d91571aa29c7798dd518dbf83bfcec29637cbd3"
     }
   }
 }
