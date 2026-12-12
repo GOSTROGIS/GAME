@@ -38257,6 +38257,42 @@
     "work/actor-drafts/cast/nima_cinder/individual-design-views/combat.webp": {
       "bytes": 64376,
       "sha256": "feb5b343b3a308a0562f30ff0e97be23b7423e10ec5a3cd63dd826f2c11a1d01"
+    },
+    "work/actor-drafts/cast/zera_wicklow/zera-wicklow.glb": {
+      "bytes": 13797132,
+      "sha256": "e4e57f0013437236b02bf8f12cb1a4535e0c3f59b6826c932d675a7242f5d440"
+    },
+    "work/actor-drafts/cast/zera_wicklow/individual-design-views/concept.webp": {
+      "bytes": 120278,
+      "sha256": "9527fa2c5291ddbc16341061ecde0caa57dd4cf9f682eaaff5a729119d9d92e9"
+    },
+    "work/actor-drafts/cast/zera_wicklow/visual-release.json": {
+      "bytes": 402,
+      "sha256": "f76237d1c82d08e0edc3456163404f5ac07c70bc8e18cc12a7224083ab79f9b0"
+    },
+    "work/actor-drafts/cast/zera_wicklow/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "12e6ec7e89316375c47738bff901a5d4769998212c855bec14fdd5258d1b9280"
+    },
+    "work/actor-drafts/cast/zera_wicklow/submission.json": {
+      "bytes": 735,
+      "sha256": "5c874278a12413e67d6d00dad7bb7c43ed02e18ecc970a4ced4ca5b4e6c973e4"
+    },
+    "work/actor-drafts/cast/zera_wicklow/individual-design-views/front.webp": {
+      "bytes": 60354,
+      "sha256": "135e11f42fd356a95e8935bc98a92060144a586a115ab22b25e4b3cb321fdf91"
+    },
+    "work/actor-drafts/cast/zera_wicklow/individual-design-views/side.webp": {
+      "bytes": 68898,
+      "sha256": "3d68b586fd41b8c265445efd01c427158047aebc410a98dbb19529533c9392f5"
+    },
+    "work/actor-drafts/cast/zera_wicklow/individual-design-views/rear.webp": {
+      "bytes": 59364,
+      "sha256": "1c0f579b06bde146e6f3c3f66bfe0a2bcf70943f675757dcca33ba7cf466ac9d"
+    },
+    "work/actor-drafts/cast/zera_wicklow/individual-design-views/combat.webp": {
+      "bytes": 58310,
+      "sha256": "a52ffd34108d62e7c65a1c85c9ba61426b68535760afd2a889033de9f421eb1d"
     }
   }
 }

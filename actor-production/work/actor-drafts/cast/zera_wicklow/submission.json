@@ -1,0 +1,14 @@
+{
+  "actor": "zera_wicklow",
+  "group": "people",
+  "modelSha256": "e4e57f0013437236b02bf8f12cb1a4535e0c3f59b6826c932d675a7242f5d440",
+  "portraitSha256": "9527fa2c5291ddbc16341061ecde0caa57dd4cf9f682eaaff5a729119d9d92e9",
+  "views": {
+    "front": "135e11f42fd356a95e8935bc98a92060144a586a115ab22b25e4b3cb321fdf91",
+    "side": "3d68b586fd41b8c265445efd01c427158047aebc410a98dbb19529533c9392f5",
+    "rear": "1c0f579b06bde146e6f3c3f66bfe0a2bcf70943f675757dcca33ba7cf466ac9d",
+    "combat": "a52ffd34108d62e7c65a1c85c9ba61426b68535760afd2a889033de9f421eb1d"
+  },
+  "reviewSha256": "0cfe5bb582d749782e1c7165a3a7f498445f7d611144ce9595bd68865e236fed",
+  "webglSha256": "756c8b6406d4b0c492f6dac327302237c893cdad0bea35ab1f9cd4bbccc631d0"
+}
