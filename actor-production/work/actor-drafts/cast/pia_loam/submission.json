@@ -1,0 +1,14 @@
+{
+  "actor": "pia_loam",
+  "group": "people",
+  "modelSha256": "b98dfda6781b8e5f19bebad4352819cafa1a1a50552496ff4352c4249615483f",
+  "portraitSha256": "cd6e406bfb336490197f0aa3219afbe6c930f1c9d2bee870ab938b6a94b91482",
+  "views": {
+    "front": "fe81ff48a9dd60d0481f637b7ea9071f99b3334f72c02686601a7a2d6164115a",
+    "side": "7234189b8248e78bf1dff88eb8b0d532b31daee517a4b4c3f2d3558a969d7328",
+    "rear": "7073238a418a0ff54e849ca0d7ee5e87acfda0caa5fc8de0c0076e5b386bb6d3",
+    "combat": "4d13df790fa6aaf0947ae6d290e9a036279d4be7477ba8eef64ea7b54714cde4"
+  },
+  "reviewSha256": "40eba804b3d43faee31af9c0f1f1b066aa8d4341d32ada1db1b6a3dc23751617",
+  "webglSha256": "c8acd179f39264324df414589b1c8fd4b2e81b799253fd91e9a84be5e9b7b106"
+}

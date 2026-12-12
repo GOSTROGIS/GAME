@@ -41353,6 +41353,42 @@
     "work/actor-drafts/bestiary/mortar_slug/individual-design-views/combat.webp": {
       "bytes": 89116,
       "sha256": "662fdd38073d1a8dbb709cdb2be9af251efb524b3d6461f1fbea01fc6ab1a104"
+    },
+    "work/actor-drafts/cast/pia_loam/pia-loam.glb": {
+      "bytes": 8859340,
+      "sha256": "b98dfda6781b8e5f19bebad4352819cafa1a1a50552496ff4352c4249615483f"
+    },
+    "work/actor-drafts/cast/pia_loam/individual-design-views/concept.webp": {
+      "bytes": 124976,
+      "sha256": "cd6e406bfb336490197f0aa3219afbe6c930f1c9d2bee870ab938b6a94b91482"
+    },
+    "work/actor-drafts/cast/pia_loam/visual-release.json": {
+      "bytes": 310,
+      "sha256": "111080857ffd15b438dd819c3527341bddb287fea0f5ebcd444a551c9ad5f47f"
+    },
+    "work/actor-drafts/cast/pia_loam/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "d5032485d5d4dcfae1e88f49a52f71c54dd912736abbe7662978732bde6bcaa7"
+    },
+    "work/actor-drafts/cast/pia_loam/submission.json": {
+      "bytes": 731,
+      "sha256": "d597fd57ccbbbad0aff6175d43c194e898cc76acc81f80ee35d32b1d829e93e2"
+    },
+    "work/actor-drafts/cast/pia_loam/individual-design-views/front.webp": {
+      "bytes": 73902,
+      "sha256": "fe81ff48a9dd60d0481f637b7ea9071f99b3334f72c02686601a7a2d6164115a"
+    },
+    "work/actor-drafts/cast/pia_loam/individual-design-views/side.webp": {
+      "bytes": 72612,
+      "sha256": "7234189b8248e78bf1dff88eb8b0d532b31daee517a4b4c3f2d3558a969d7328"
+    },
+    "work/actor-drafts/cast/pia_loam/individual-design-views/rear.webp": {
+      "bytes": 62488,
+      "sha256": "7073238a418a0ff54e849ca0d7ee5e87acfda0caa5fc8de0c0076e5b386bb6d3"
+    },
+    "work/actor-drafts/cast/pia_loam/individual-design-views/combat.webp": {
+      "bytes": 72540,
+      "sha256": "4d13df790fa6aaf0947ae6d290e9a036279d4be7477ba8eef64ea7b54714cde4"
     }
   }
 }
