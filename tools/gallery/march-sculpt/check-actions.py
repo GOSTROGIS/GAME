@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "illa_rung": (94, 36, 58, 18, 70, 46),
+    "carris_vane": (96, 32, 48, 16, 64, 48),
+    "owey_rasp": (92, 32, 56, 18, 64, 46),
+    "dorra_clack": (84, 32, 54, 16, 62, 46),
+    "nett_ower": (112, 36, 64, 19, 72, 54),
+    "ebin_yoke": (96, 38, 46, 20, 68, 54),
     "noam_flint": (92, 34, 48, 19, 64, 48),
     "tinder_prowler": (78, 24, 64, 15, 48, 44),
     "sootpot_brute": (84, 34, 70, 19, 60, 52),
@@ -50,6 +56,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "illa_rung",
+    "carris_vane",
+    "owey_rasp",
+    "dorra_clack",
+    "nett_ower",
+    "ebin_yoke",
     "noam_flint",
     "tinder_prowler",
     "sootpot_brute",
@@ -85,6 +97,8 @@ else:
 
 
 grips = {
+    "owey_rasp": [("Hand.-1", "Marshal lantern")],
+    "ebin_yoke": [("Hand." + s, "Porter staff") for s in ("1", "-1")],
     "noam_flint": [("Hand.1", "Implement")],
     "bess_arn": [("Hand.1", "Implement")],
     "fenn_kiver": [("Hand.-1", "Sweep brush")],
@@ -285,3 +299,67 @@ for name, count in timings.items():
             wing = np.array([f["Wing." + side] for f in frames]).reshape(-1, 4, 4)
             local = np.linalg.inv(flight) @ wing
             assert np.max(abs(local - local[0])) > 0.5
+    if actor == "nett_ower":
+        assert "Lamp hoop" in moving
+        for frame in frames:
+            handle, lamp = (
+                np.array(frame[k]).reshape(4, 4) for k in ("Hand.-1", "Lamp hoop")
+            )
+            distance_to_hand = np.linalg.norm(lamp[:3, 3] - handle[:3, 3])
+            assert abs(distance_to_hand - 0.2692) < 0.001, distance_to_hand
+            if name != "Move":
+                assert distance(frame["Foot.1"], first["Foot.1"]) < 1e-4
+        if name == "Idle":
+            order = []
+            for j in range(3):
+                for s in (-1, 1):
+                    parent = f"Elevated shoulder.{s}"
+                    angles = []
+                    for face in ("Closing eyelid", "Rear eyelid"):
+                        bone = f"{face}.{s}.{j}"
+                        assert bone in moving
+                        local = [
+                            np.linalg.inv(np.array(f[parent]).reshape(4, 4))
+                            @ np.array(f[bone]).reshape(4, 4)
+                            for f in frames
+                        ]
+                        turn = [
+                            np.arccos(
+                                np.clip(
+                                    (
+                                        np.trace((m @ np.linalg.inv(local[0]))[:3, :3])
+                                        - 1
+                                    )
+                                    / 2,
+                                    -1,
+                                    1,
+                                )
+                            )
+                            for m in local
+                        ]
+                        assert max(turn) > 0.318
+                        angles.append(turn)
+                    assert np.allclose(angles[0], angles[1], atol=0.001)
+                    order.append(np.flatnonzero(np.array(angles[0]) > 0.315)[0])
+            print("Blinks", order)
+            assert min(np.diff(order)) > 8
+    if actor == "owey_rasp" and name == "Attack":
+        jaw_base = np.array([f["Nested jaws"] for f in frames]).reshape(-1, 4, 4)
+        opens = []
+        for i in range(4):
+            jaw = np.array([f[f"Vertical jaw {i}"] for f in frames]).reshape(-1, 4, 4)
+            local = np.linalg.inv(jaw_base) @ jaw
+            opens.append(
+                np.flatnonzero(np.linalg.norm(local - local[0], axis=(1, 2)) > 0.2)[0]
+            )
+        assert opens == [9, 12, 15, 18], opens
+    if actor == "illa_rung" and name == "Attack":
+        rail = np.array([f["Rail neck"] for f in frames]).reshape(-1, 4, 4)
+        peaks = []
+        for i in range(7):
+            rungs = np.array([f[f"Finger rung {i}"] for f in frames]).reshape(-1, 4, 4)
+            local = np.linalg.inv(rail) @ rungs
+            peaks.append(np.argmax(np.linalg.norm(local - local[0], axis=(1, 2))))
+        assert (
+            peaks == sorted(peaks, reverse=True) and peaks[0] - peaks[-1] >= 10
+        ), peaks

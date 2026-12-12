@@ -310,5 +310,83 @@
       "combat": "9cda022d1ca4c8091a6a1a66ee3893a07ac9c11c9c9f47d506d4e33cb2cfbc88"
     },
     "sheetSha256": "2b93a3d78aecbbe5aac5653663d6876467ab2728bfe1e752d4774eded02990fb"
+  },
+  "cast/ebin_yoke": {
+    "sha256": "8d5dab4fccc71febaf7d5fbce4390ef7d319a6cc9cfd266c372c415f80a6783a",
+    "portraitSha256": "88bb1350de8d7ca08f6e33b90f76a1495aeba3b9feab22ae8dc7268f0f06a77b",
+    "silhouette": "The porter leans over a crossbar with independent strap loops. I checked the new bowed portrait and both grips from the front and side, including frame 24 of the swing.",
+    "rear": "Open scalloped shoulder cradle with a rocking pivot above the belted rear panels. Seven moving drape sections cover the knees and the outer leather loops trail the pole.",
+    "views": {
+      "study": "a2003f20d7d95a5a28188579c21165073c0df1a61e4f67884d02b20c058ee8e6",
+      "side": "afdbc4b0bde8d2b93f36f3e0ef95b464e2d3b937749987d41af76d4ed1cd59ec",
+      "rear": "c9ceb1cc0e8fe9ee39083de8eff11334ab4a578c01c7743dacd2e0521fc64fdc",
+      "combat": "883d49d2984685cbf4e011ef49766d1e9edd26727082a1579fbf1e8861a5b76a"
+    },
+    "sheetSha256": "86b8840a58cef6a0eddcc9798a1395028dcfa673bef3aa1b30f5df5cc13cf518"
+  },
+  "cast/nett_ower": {
+    "sha256": "8b7de9e52cc0371b718728566769a434cca71bd0209a5694a871abccb45c055a",
+    "portraitSha256": "4eebae676948c9844d36484a0014e249d0b013fe87dd6cfa284c038763660e1c",
+    "silhouette": "Rebuilt the sunken face, high eyelids, watch lantern, linked chains and holding fingers. I checked six staggered blinks and the lamp extending at frame 34.",
+    "rear": "The reverse lids mirror the front hinges. The falling hood, flask, cords and overlapping coat hang separately. The thinnest cords fade at battle distance.",
+    "views": {
+      "study": "064eff78406be42922a06aa22cbcf21a3449a111d9c8070f7e1e760ad9ad5a76",
+      "side": "177fcc58d4c882d8c197b3ea6cb809728b0112d7a3621e42db66887bd92b16ef",
+      "rear": "34c0c17ba8952cc9f50faf877d1b5ee12e434c4847714e5852ca16f25eb523a6",
+      "combat": "cd12fa04b2dbb654dc1da5d5725431e02b7db8dc3d5a52e45a9f1ec97a408664"
+    },
+    "sheetSha256": "f75b8c59b4d9bf17a79b36f6d5f8199447c15413f70d2becdb044473c62c50ae"
+  },
+  "cast/illa_rung": {
+    "sha256": "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43",
+    "portraitSha256": "58eda830ca826441c232ba7b253920a6f09624823a0d69034eb2dff2fb6ba21f",
+    "silhouette": "A smaller measured upturned face above open rails, seven rows of paired fingers and a wrist clasp. I checked the traveling finger motion before the low lunge, and raised the rear hem to clear the boots.",
+    "rear": "Pinned bun and loose curls, folded cowl, layered torn cloth and separate pouch. Gaps stay open between the moving fingers in the back view. The outer skirt still moves in broad sections.",
+    "views": {
+      "study": "ef13413ef16a56759e28f9bfc0fb62fafb2ad49eb751d0c4c765845ced74b4fc",
+      "side": "aa1be97ff7ba26d84262037fe2ceb64a446e1e8afbb912762f37d90a859128c8",
+      "rear": "c3b3fc1f3a04e706007b5e18e3a0fbb94acd5ddbfd87ec68ac923b96abee481e",
+      "combat": "248d85d9029c28859c69ab7cc973317fcb2d8d24b9cb241cc8916a9537197a1a"
+    },
+    "sheetSha256": "c4e6982e9a360061b779cb640a8a9ee55512b2c1ba3508b5e8799707aeb9657f"
+  },
+  "cast/carris_vane": {
+    "sha256": "cc9571a232cad24deb8cb01608e1222c56bb09f25cbe080516090f9464cf93e3",
+    "portraitSha256": "8878214769227098c5ecb485eeb5de8cef672f62ad47c7c5fa6993a15e8ceba8",
+    "silhouette": "Sideways hood portrait with the occluded cheek reconstructed from the near side. I checked the membranes at full spread, gust release and the moving weights against the back of the skirt.",
+    "rear": "The membranes meet the needle hips under a lined mantle. The hanging storm glass and pennants move independently. The hood has a stitched central seam in reverse.",
+    "views": {
+      "study": "8a11f6e9ca60c41c54e55c065c33a84892e7ffce971fb4dbf18f3e47c28ba824",
+      "side": "489a0e9f9276cd74f479fc33bd4d38f0d4d6660ceb0d593e14b3284a2c6a3544",
+      "rear": "bb7448814dfccafba99e525756f5a990d9b567a19e014a8e70927a1fe7f04f17",
+      "combat": "aa98696ce5939bbf69ebb0a7b75adec606b4c36fd93bc4c10890601bd06c6e6c"
+    },
+    "sheetSha256": "a9681c9e86776dbfa18d1da3e07572b9d9a893bbbe29f91a4744a72df6720a63"
+  },
+  "cast/dorra_clack": {
+    "sha256": "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8",
+    "portraitSha256": "3b7ef3d5f4c2ff75c4778a7a74bb49cbba6eea0f45fd2ff41e674f9a77bdb276",
+    "silhouette": "Measured face with a parted fringe, six articulated arms, teeth at the ends of the fingers and a swinging tally. The low camera shows the changing hand support through the double tap.",
+    "rear": "Stacked quilt panels carry over the folded body. I checked the six elbow paths and the silhouettes from behind. Some side areas of the sleeves retain stretched paint.",
+    "views": {
+      "study": "2abf5d11e35c94cdf48fedef73c29f232b9016771f92dadfe934be41cf41305b",
+      "side": "eecd6239a775febdffee096a9da6aec527f05bcbb3e8216324f599f0c2219e06",
+      "rear": "1653d64504c7f2b78f39fe26dd51224ebfeff582a293f8256300d9c37c7d4bdf",
+      "combat": "34d94d78d7671b6706706e669d1323d64893df4c3333d6e77b72fd492f1eed86"
+    },
+    "sheetSha256": "0e88420eab51d1a903d4a27f1cb11d686faecba4a6934f5bfc10768849e92ae5"
+  },
+  "cast/owey_rasp": {
+    "sha256": "338395eb314a2fa620166bb0bf4b212cd6de85212c448255220f9fc8c0c233ed",
+    "portraitSha256": "61720565ce4fb7d775c81ebc651082124f8a8ec707730c2e7e396e6a161d4d11",
+    "silhouette": "The closed portrait lips are clear of the four recessed throats. I checked their cascade on frames 9, 12, 15 and 18, with the lantern fixed to the hand through the bellow.",
+    "rear": "The maroon mantle wraps the shoulders and breaks into hanging panels behind the legs. The cap, chopped hair and two ribbons stay legible in profile.",
+    "views": {
+      "study": "835c4ce44ee6158b9d1e5132b97e78fa4176984646a744d10cc542a2ad87ec59",
+      "side": "d64ef72e588ba9aa26834145122ef839a4198788a287fcbedac306c50a5932a6",
+      "rear": "aa41ee3b5a71131e437b948b9328eae6e577167f0ef1a821b111137b945a029a",
+      "combat": "50111a540005d18c2ec13ff3318193f2c0a03779692e0ea4e7c2149bbb9496ca"
+    },
+    "sheetSha256": "da0c1db6b37d2818b8b5eb5b8abb7163d2bedc83df8c323dd7d837e0360135f0"
   }
 }

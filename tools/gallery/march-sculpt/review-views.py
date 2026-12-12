@@ -46,6 +46,12 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "illa_rung": 1.94,
+        "carris_vane": 1.83,
+        "owey_rasp": 1.66,
+        "dorra_clack": 1.36,
+        "nett_ower": 2.06,
+        "ebin_yoke": 1.63,
         "noam_flint": 1.86,
         "leda_pike": 1.82,
         "sootpot_brute": 1.80,
@@ -96,6 +102,14 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = (
             p
             + Vector((math.sin(a), -math.cos(a), 0.09 if name != "combat" else 0.33))
+            * 3
+        )
+    if path.name == "dorra_clack":
+        c.data.ortho_scale = 1.48
+        p = Vector((0, -0.065, 0.548))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.123 if name != "combat" else 0.377))
             * 3
         )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()

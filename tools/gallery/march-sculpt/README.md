@@ -5,6 +5,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
 | Alma Tern | factionless | hearthmere.py | Head and Bread peel |
+| Ebin Yoke | afterward | yoke.py | Head and Scapular cradle |
+| Nett Ower | afterward | ower.py | Head and Closing eyelid.-1.1 |
+| Illa Rung | afterward | rung.py | Head and Finger rung 2 |
+| Dorra Clack | afterward | clack.py | Head and Counting hand 2 |
+| Carris Vane | afterward | vane.py | Head and Grown elbow membrane.1 |
+| Owey Rasp | afterward | rasp.py | Head and Vertical jaw 0 |
 | Harl Tench | afterward | tench.py | Head and Ear fin.1 |
 | Cato Cress | factionless | cress.py | Head and Scale |
 | Bess Arn | factionless | pump.py | Head and Implement |
@@ -29,7 +35,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Chimney Kite | enemy | kite.py | Fork.1 and Wing.1 |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 and Wax.4 |
 
-For pike.py, tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
+For rung.py, ower.py, vane.py, rasp.py, clack.py, pike.py, tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
 
 Run from GAME with its dependencies installed and the Git LFS studio checkouts beside it. This example writes to a fresh local review directory. Tallow Flutter uses the rear painting relative to the restored blend.
 
@@ -51,6 +57,19 @@ ACTOR_REVIEW_BROWSER=$(command -v chromium) node "$studio/pose-check.mjs" . \
 ```
 
 For interactive editing, open the restored blend and run the sculpt script without the output argument. Save the result as a separate blend. The review renderer reimports the GLB and renders the front, profile, rear and arena angle. The arena angle shows a static silhouette. Check joint travel separately with the game loader. Compare all sides with the paintings and review the seams before using the studio submission and promotion steps.
+
+## The Afterward
+
+Use the individually sculpted model at `afterward-studio/<id>/model.glb` for these six. Leave its measurements and both March paintings beside the corresponding folders when opening the restored scene.
+
+| Actor | What to check when scrubbing Attack |
+| --- | --- |
+| [Ebin Yoke](../../../docs/animation/ebin-yoke.gif) | At frame 24 both grips should stay on the pole as the empty cradle rocks. Inspect the loops from behind. |
+| [Nett Ower](../../../docs/animation/nett-ower.gif) | The lamp reaches forward at 34. In Idle each of the six shoulder lids has a matching rear lid on the same beat. |
+| [Illa Rung](../../../docs/animation/illa-rung.gif) | The seven pairs of fingers flex from the collar upward. At 31 the rails lean forward and the wrists open. Inspect the hem from below on Move. |
+| [Dorra Clack](../../../docs/animation/dorra-clack.gif) | Six knuckled hands take the weight of the folded body. The front pair rise together before the strike at 32. |
+| [Carris Vane](../../../docs/animation/carris-vane.gif) | The elbow membranes pull taut at 24. Follow the pennants and weighted storm glass through recovery. The partly hidden cheek uses the visible one as a reference. |
+| [Owey Rasp](../../../docs/animation/owey-rasp.gif) | The four throats open in succession from 9 to 18, then the bellow lands at 32. The marshal lantern should stay in the left grip. |
 
 ## Harl Tench
 
@@ -127,12 +146,13 @@ Run hearthmere.py on each restored studio scene. It builds on alma.py and studio
 
 ## Check exported actions
 
-Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite, Draft and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The tradespeople, Pump Leech, Tinder Prowler, Sootpot Brute, Cinder Snout, Bodil, Harl and Mavis have a one-millimetre floor contact check on every frame across all skinned meshes, except for the four airborne frames in Cinder Snout’s rush. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
+Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker, Kite, Draft and Flutter are checked for floor penetration. Each wax bead must spread on the floor, with separate landing times across the group. The tradespeople, Pump Leech, Tinder Prowler, Sootpot Brute, Cinder Snout, all reviewed Afterward mutants have a one-millimetre floor contact check on every frame across all skinned meshes, except for the four airborne frames in Cinder Snout’s rush. The test also checks that Alma’s peel, Joss’s frame and Mavis’s shutters stay fixed relative to their respective hands. Victory and Yield intentionally hold their last pose.
 
 ```sh
-blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/mavis_latch/model.glb || exit 1
-blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/bodil_knell/model.glb || exit 1
-blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- ../GAME-afterward-studio/submissions/harl_tench/model.glb || exit 1
+for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung dorra_clack carris_vane owey_rasp; do
+  blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
+    "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
+done
 for actor in cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1

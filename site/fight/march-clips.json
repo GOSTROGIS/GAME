@@ -153,6 +153,17 @@
       "Yield": 52
     }
   },
+  "cc9571a232cad24deb8cb01608e1222c56bb09f25cbe080516090f9464cf93e3": {
+    "key": "cast/carris_vane",
+    "frames": {
+      "Idle": 96,
+      "Move": 32,
+      "Attack": 48,
+      "Hit": 16,
+      "Victory": 64,
+      "Yield": 48
+    }
+  },
   "b445aa2ce19243a3c4785a54320f0fdc75892f525e00c27f5853b34b1bbfd17d": {
     "key": "cast/cato_cress",
     "frames": {
@@ -162,6 +173,28 @@
       "Hit": 17,
       "Victory": 56,
       "Yield": 44
+    }
+  },
+  "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8": {
+    "key": "cast/dorra_clack",
+    "frames": {
+      "Idle": 84,
+      "Move": 32,
+      "Attack": 54,
+      "Hit": 16,
+      "Victory": 62,
+      "Yield": 46
+    }
+  },
+  "8d5dab4fccc71febaf7d5fbce4390ef7d319a6cc9cfd266c372c415f80a6783a": {
+    "key": "cast/ebin_yoke",
+    "frames": {
+      "Idle": 96,
+      "Move": 38,
+      "Attack": 46,
+      "Hit": 20,
+      "Victory": 68,
+      "Yield": 54
     }
   },
   "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282": {
@@ -195,6 +228,17 @@
       "Hit": 18,
       "Victory": 62,
       "Yield": 48
+    }
+  },
+  "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43": {
+    "key": "cast/illa_rung",
+    "frames": {
+      "Idle": 94,
+      "Move": 36,
+      "Attack": 58,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 46
     }
   },
   "fa3e777abe534845c870b421c487d6c019ac65a8c7324fbb8ef2b85bdc334e9d": {
@@ -241,6 +285,17 @@
       "Yield": 42
     }
   },
+  "8b7de9e52cc0371b718728566769a434cca71bd0209a5694a871abccb45c055a": {
+    "key": "cast/nett_ower",
+    "frames": {
+      "Idle": 112,
+      "Move": 36,
+      "Attack": 64,
+      "Hit": 19,
+      "Victory": 72,
+      "Yield": 54
+    }
+  },
   "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683": {
     "key": "cast/noam_flint",
     "frames": {
@@ -250,6 +305,17 @@
       "Hit": 19,
       "Victory": 64,
       "Yield": 48
+    }
+  },
+  "338395eb314a2fa620166bb0bf4b212cd6de85212c448255220f9fc8c0c233ed": {
+    "key": "cast/owey_rasp",
+    "frames": {
+      "Idle": 92,
+      "Move": 32,
+      "Attack": 56,
+      "Hit": 18,
+      "Victory": 64,
+      "Yield": 46
     }
   },
   "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29": {

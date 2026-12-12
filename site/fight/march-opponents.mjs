@@ -7,6 +7,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // height in the yard, warning, and optional half-width of a locked lane.
 // Wax and circling embers hit in all directions. Other unmarked attacks sweep forward.
 const moves = {
+  ebin_yoke: [24, 1.95, 45, 2, 'The cradle rocks back. Sidestep the pole.', .58],
+  nett_ower: [34, 1.55, -8, 2.53, 'The eyes close in turn. Evade the lantern flare.'],
+  dorra_clack: [32, 1.5, 8.6, 1.32, 'Two taps. Step aside as both hands rise.', .46],
+  illa_rung: [31, 1.51, 0, 2.43, 'The arms open. Sidestep the low lunge.', .53],
+  carris_vane: [24, 2.38, 0, 2.23, 'The sails stretch taut. Sidestep the gust.', .72],
+  owey_rasp: [32, 2.14, 0, 1.94, 'The jaws spread. Leave the path of the bellow.', .64],
   cato_cress: [30, 1.83, 0, 2.17, 'Watch the scale pan. Sidestep the upswing.', .59],
   leda_pike: [28, 2.47, 0, 2.15, 'The glove opens. Cross the bird’s path.', .48],
   noam_flint: [25, 2.53, 30, 2.21, 'Watch the staff tip. Evade the swing.'],
