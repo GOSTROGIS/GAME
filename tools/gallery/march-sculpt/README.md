@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Esme Clast | factionless | clast.py | Head and Journal |
+| Rik Vial | factionless | vial.py | Head and Bottle |
+| Nara Shale | factionless | shale.py | Head and Chime.0 |
+| Sunsplit Glider | enemy | sunsplit.py | Head and Tail.3 |
+| Drywell Skink | enemy | skink.py | Head and Frill.4.1 |
+| Rattle Husk | enemy | rattle.py | Head and Seeds |
 | Tarin Foss | factionless | foss.py | Head and Lantern |
 | Ola Kern | factionless | kern.py | Head and Hat tie |
 | Brami Dove | factionless | dove.py | Head and Flask |
@@ -184,6 +190,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Esme Clast](../../../docs/animation/esme-clast.gif) | The pencil traces two suns. The first reaches the lane at 39 and the reflection follows a frame later. |
+| [Rik Vial](../../../docs/animation/rik-vial.gif) | A sweep of the coiled forearm sends a crescent of water out on 38. |
+| [Nara Shale](../../../docs/animation/nara-shale.gif) | Four bells pivot as the board reaches forward on 32. |
+| [Sunsplit Glider](../../../docs/animation/sunsplit-glider.gif) | Mica flashes across the two fins in sixteen steps. The glide reaches its lowest pass through the lane on 39. |
+| [Drywell Skink](../../../docs/animation/drywell-skink.gif) | Watch the fan rattle between 8 and 20. It spreads on 26 and the skink lunges through the lane on 35. |
+| [Rattle Husk](../../../docs/animation/rattle-husk.gif) | The pincers freeze on 10. The seeds rattle inside the capsule and the tail swings down on 43. |
 | [Tarin Foss](../../../docs/animation/tarin-foss.gif) | The vial lifts as the lantern swings through the lane on 30. |
 | [Ola Kern](../../../docs/animation/ola-kern.gif) | Watch for the raised knee. The sandal kick sends salt ahead on 34. |
 | [Brami Dove](../../../docs/animation/brami-dove.gif) | The hand opens and the first drop of shade reaches the lane at 35. |
@@ -354,11 +366,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "esme_clast": (110, 40, 66, 19, 80, 56),
+    "rik_vial": (114, 42, 68, 20, 81, 63),
+    "nara_shale": (104, 36, 62, 19, 78, 56),
+    "sunsplit_glider": (110, 38, 66, 18, 76, 62),
+    "drywell_skink": (88, 28, 76, 20, 72, 52),
+    "rattle_husk": (90, 32, 78, 20, 74, 60),
     "tarin_foss": (100, 34, 58, 17, 72, 54),
     "ola_kern": (103, 34, 62, 20, 77, 55),
     "brami_dove": (104, 36, 60, 18, 74, 58),
@@ -164,6 +170,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "esme_clast",
+    "rik_vial",
+    "nara_shale",
+    "drywell_skink",
+    "rattle_husk",
     "tarin_foss",
     "ola_kern",
     "brami_dove",
@@ -287,6 +298,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "sunsplit_glider",
     "vault_waxwing",
     "flue_siphon",
     "drownlight_drifter",
@@ -312,6 +324,9 @@ else:
 
 
 grips = {
+    "esme_clast": [("Hand.1", "Journal"), ("Hand.-1", "Pencil")],
+    "rik_vial": [("Hand.-1", "Implement"), ("Forearm.1", "Condenser")],
+    "nara_shale": [("Hand.-1", "Implement"), ("Hand.1", "Fragment")],
     "tarin_foss": [("Hand.-1", "Implement"), ("Hand.1", "Sample")],
     "ola_kern": [("Hand.-1", "Implement"), ("Hand.1", "New sole")],
     "brami_dove": [("Hand.1", "Flask")],
@@ -1923,3 +1938,122 @@ for name, count in timings.items():
                 and tip[34, 1] < -1.201
                 and 0.94 < tip[34, 2] < 1.126
             )
+
+    if actor == "rattle_husk" and name == "Attack":
+        seeds = np.array([f["Seeds"] for f in frames]).reshape(-1, 4, 4)
+        assert seeds[43, 1, 3] < -1.61
+        assert np.ptp(seeds[10:25, 2, 3]) > 0.06
+        for joint in ("Palm.1", "Palm.-1", "Nip.1", "Nip.-1"):
+            assert all(
+                distance(f[joint], frames[10][joint]) < 0.0001 for f in frames[10:24]
+            )
+    if actor == "sunsplit_glider" and name == "Attack":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        head = track("Head")
+        forward = head[:, 0, 3] * np.sin(0.742) - head[:, 1, 3] * np.cos(0.742)
+        assert forward.argmax() == 39 and forward[39] - forward[0] > 0.96
+        for side in [-1, 1]:
+            peaks = []
+            for i in range(8):
+                mica = track(f"Flash.{side}.{i}")
+                scales = np.linalg.norm(mica[:, :3, 0], axis=1)
+                assert scales.max() > 2.7 and scales[0] < 0.3
+                peaks.append(scales.argmax())
+            assert peaks == [10 + 2 * i + side for i in range(8)]
+        tail = track("Tail.3")
+        assert np.ptp(tail[:, 2, 3]) > 0.18
+    if actor == "drywell_skink":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Attack":
+            tips = []
+            for s in (-1, 1):
+                rib = posed(f"Frill.4.{s}")
+                tips.append(rib[:, :3, 3] + 0.62 * rib[:, :3, 1])
+                foot = f"Hind.{s}.Foot"
+                assert all(distance(f[foot], first[foot]) < 1e-4 for f in frames[:17])
+            span = np.linalg.norm(tips[0] - tips[1], axis=1)
+            assert np.ptp(span[8:20]) > 0.14
+            assert span[26] > 1.33 and span[26] > span[0] + 0.23
+            head = posed("Head")[:, :3, 3]
+            assert head[35, 1] < -1.60 and abs(head[35, 0]) < 0.002
+            assert head[15, 2] - head[35, 2] > 0.26
+        if name == "Move":
+            arc = np.ptp(posed("Tail.17")[:, :3, 3], axis=0)
+            assert arc[0] > 0.09 and arc[1] > 0.35 and arc[2] < 0.001
+            for leg in ("Fore", "Hind"):
+                for s in (-1, 1):
+                    foot = posed(f"{leg}.{s}.Foot")
+                    assert np.ptp(foot[:, 2, 3]) > 0.1
+    if actor == "esme_clast" and name == "Attack":
+        images = np.array(
+            [[f[f"Mirage.{i}"] for i in range(2)] for f in frames]
+        ).reshape(-1, 2, 4, 4)
+        assert np.max(abs(images[39, 0, :3, 3] - [0, -1.71, 1.14])) < 0.002
+        normals = [
+            images[39 + i, i, :3, :3]
+            @ np.array(rig.data.bones[f"Mirage.{i}"].matrix_local)[:3, :3].T
+            @ [0, 0, 1]
+            for i in range(2)
+        ]
+        assert np.dot(*normals) < -0.95
+        assert all(f"Ray.{i}" in moving for i in range(8))
+        from mathutils import Vector, Quaternion
+
+        angle = Quaternion((0, 1, 0), -0.131) @ Quaternion((1, 0, 0), 0.746)
+
+        def leaf(u, v):
+            x = -0.007 - 0.174 * u
+            return angle @ Vector(
+                (
+                    x,
+                    0.027 - 0.011 * np.sin(u * np.pi) + 0.51 * abs(x),
+                    0.254 * (v - 0.5),
+                )
+            )
+
+        rest = rig.data.bones
+        tip = rest["Journal"].head_local + leaf(0.535, 0.712)
+        for f in (6, 7, 8, 9, 21, 22):
+
+            def transformed(name, x):
+                return (
+                    np.array(frames[f][name]).reshape((4, 4))
+                    @ np.linalg.inv(np.array(rest[name].matrix_local))
+                    @ np.append(np.array(x), 1)
+                )
+
+            a = f * 8 * np.pi / 66
+            page = rest["Journal"].head_local + leaf(
+                0.535 + 0.249 * np.sin(a), 0.599 + 0.081 * np.cos(a)
+            )
+            error = np.linalg.norm(
+                transformed("Pencil", tip) - transformed("Journal", page)
+            )
+            assert error < 1e-4
+    if actor == "rik_vial":
+        if name != "Move":
+            assert all(
+                distance(f["Foot.-1"], first["Foot.-1"]) < 0.0001 for f in frames
+            )
+            staff = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+            tip = (staff @ np.linalg.inv(staff[0]) @ [-0.425, -0.282, 0.006, 1])[:, :3]
+            assert np.abs(tip - tip[0]).max() < 0.0001
+        if name == "Attack":
+            mat = np.array([f["Dew.5"] for f in frames]).reshape(-1, 4, 4)
+            assert mat[:, 1, 3].argmin() == 38
+            assert (
+                abs(mat[38, 0, 3]) < 0.018
+                and mat[38, 1, 3] < -1.53
+                and 1.14 < mat[38, 2, 3] < 1.31
+            )
+    if actor == "nara_shale" and name == "Attack":
+        for j in range(4):
+            assert f"Chime.{j}" in moving and f"Clapper.{j}" in moving
+        board = np.array([f["Implement"] for f in frames]).reshape(-1, 4, 4)
+        assert board[32, 1, 3] < board[0, 1, 3] - 0.29

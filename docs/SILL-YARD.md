@@ -60,6 +60,14 @@ Compare [all eight attacks by the player](yard-choir-players.jpg) with [the same
 
 Compare the six [player attacks](yard-salt-players.jpg) and [opponent attacks](yard-salt.jpg) at impact.
 
+### Mirages on the flats
+
+[Play as Esme Clast against the Sunsplit Glider](https://gostrogis.github.io/GAME/fight/?player=esme_clast&opponent=sunsplit_glider). Both reach the lane on frame 39. Watch the pencil tip and the flashes that travel out along the fins.
+
+[Face the Rattle Husk as the Drywell Skink](https://gostrogis.github.io/GAME/fight/?player=drywell_skink&opponent=rattle_husk). The Husk holds both pincers still while its seedpod shakes. The Skink has time to open its frill and lunge before the pod comes down.
+
+See the six [player attacks](yard-mirage-players.jpg) and [opponent attacks](yard-mirage.jpg) at impact.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

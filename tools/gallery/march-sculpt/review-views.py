@@ -46,6 +46,9 @@ for pos, w in [((-2, -3, 4), 160), ((2, 1, 3), 210)]:
     )
 for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.72)]:
     height = {
+        "esme_clast": 1.82,
+        "rik_vial": 1.974,
+        "nara_shale": 1.872,
         "tarin_foss": 1.888,
         "ola_kern": 1.94,
         "brami_dove": 1.65,
@@ -602,6 +605,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         }[name]
         c.data.ortho_scale = 2.551
         p = Vector((0, 0, 0.856))
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "sunsplit_glider":
+        a = {"front": 0.215, "side": -0.602, "rear": -2.398, "combat": 1.419}[name]
+        z = {"front": -0.193, "side": 0.657, "rear": 0.913, "combat": 0.418}[name]
+        c.data.ortho_scale = 3.824 if name != "side" else 4.043
+        p = Vector((-0.224, 0.253, 0.851))
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "rattle_husk":
+        a = {"front": 0.292, "side": 1.431, "rear": 3.433, "combat": -0.694}[name]
+        c.data.ortho_scale = {
+            "front": 2.91,
+            "side": 3.53,
+            "rear": 3.01,
+            "combat": 3.792,
+        }[name]
+        p = Vector((0, -0.323, 1.01))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.374 if name == "combat" else 0.187))
+            * 3
+        )
+    if path.name == "drywell_skink":
+        a, z = {
+            "front": (0.781, 0.22),
+            "side": (1.57, 0.17),
+            "rear": (-2.917, 0.294),
+            "combat": (-0.612, 0.205),
+        }[name]
+        c.data.ortho_scale = 2.656 if name == "rear" else 3.11
+        p = Vector((0, 0.173, 0.719))
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))

@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  esme_clast: [39, 2.51, 0, 2.19, 'She sketches twice. Step aside when the pencil points at you.', .58],
+  rik_vial: [38, 2.20, 0, 2.3, 'Dew gathers on the coils. Back away from the crescent.', .66],
+  nara_shale: [32, 1.71, 0, 2.17, 'She studies the slab. Back away as the four bells swing.', .56],
+  sunsplit_glider: [39, 2.41, 42.51, 1.52, 'Mica glitters on the banking fins. Leave the sunlit path.', .84],
+  drywell_skink: [35, 2.47, 0, 1.48, 'The neck frill rattles. Back out before the fan opens.', .56],
+  rattle_husk: [43, 2.44, 0, 2.11, 'The claws go still. Evade the tail when the seedpod rattles.', .62],
   tarin_foss: [30, 1.95, 0, 2.19, 'She raises the sample vial. Step back as the lantern swings low.', .75],
   ola_kern: [34, 1.84, 0, 2.32, 'The knee rises under the apron. Step clear of the salt spray.', .81],
   brami_dove: [35, 2.35, 0, 2.07, 'He pours shade into his palm. Dodge as his hand opens.', .64],

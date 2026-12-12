@@ -241,6 +241,17 @@
       "Yield": 66
     }
   },
+  "efc706ed1cb9add67f630347e6bd67f380c92fee9184227e3e215f3fbbd0493a": {
+    "key": "bestiary/drywell_skink",
+    "frames": {
+      "Idle": 88,
+      "Move": 28,
+      "Attack": 76,
+      "Hit": 20,
+      "Victory": 72,
+      "Yield": 52
+    }
+  },
   "f3997bf28db1eac14f7e3aaae9d897a9856f31c992b1403521a86b258922579a": {
     "key": "bestiary/dune_flask_beetle",
     "frames": {
@@ -450,6 +461,17 @@
       "Yield": 44
     }
   },
+  "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436": {
+    "key": "bestiary/rattle_husk",
+    "frames": {
+      "Idle": 90,
+      "Move": 32,
+      "Attack": 78,
+      "Hit": 20,
+      "Victory": 74,
+      "Yield": 60
+    }
+  },
   "9078ca8a635559e078e9ec56fa6f74c34aa99166b9f8d5391addc1146a0886aa": {
     "key": "bestiary/razorwing_moth",
     "frames": {
@@ -580,6 +602,17 @@
       "Hit": 24,
       "Victory": 96,
       "Yield": 72
+    }
+  },
+  "301d9a704c42956235724184e17521075c81ac98b2986e6ed522b3d36478ec35": {
+    "key": "bestiary/sunsplit_glider",
+    "frames": {
+      "Idle": 110,
+      "Move": 38,
+      "Attack": 66,
+      "Hit": 18,
+      "Victory": 76,
+      "Yield": 62
     }
   },
   "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9": {
@@ -901,6 +934,17 @@
       "Yield": 52
     }
   },
+  "32ab15581cec3bba7d952a450793dfa6cbe6cb7ac117077f963415ecb74d4e8d": {
+    "key": "cast/esme_clast",
+    "frames": {
+      "Idle": 110,
+      "Move": 40,
+      "Attack": 66,
+      "Hit": 19,
+      "Victory": 80,
+      "Yield": 56
+    }
+  },
   "94bfa741873dcc4fc2fb82a4aeff7ba14661415d41128e7eb46fe02cbae2a37f": {
     "key": "cast/etta_gorse",
     "frames": {
@@ -1209,6 +1253,17 @@
       "Yield": 52
     }
   },
+  "3ed4bfaf01f54891e3c4fd867ef2d1f2c1a8236b31cbb3dd357d567931f49ef6": {
+    "key": "cast/nara_shale",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 62,
+      "Hit": 19,
+      "Victory": 78,
+      "Yield": 56
+    }
+  },
   "8b7de9e52cc0371b718728566769a434cca71bd0209a5694a871abccb45c055a": {
     "key": "cast/nett_ower",
     "frames": {
@@ -1361,6 +1416,17 @@
       "Hit": 20,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "95475b80985503151581054a655aab9845107046013938065737db92ed8bc387": {
+    "key": "cast/rik_vial",
+    "frames": {
+      "Idle": 114,
+      "Move": 42,
+      "Attack": 68,
+      "Hit": 20,
+      "Victory": 81,
+      "Yield": 63
     }
   },
   "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8": {

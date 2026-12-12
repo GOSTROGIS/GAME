@@ -1636,5 +1636,83 @@
       "combat": "750259be2032b95e34f0d3c6d0dee1e417d9768b2c1437558c84342729e6288a"
     },
     "sheetSha256": "5fdd30142716d140a270d5efabb88daf669397f87a272656ec8fef776b961cff"
+  },
+  "cast/esme_clast": {
+    "sha256": "32ab15581cec3bba7d952a450793dfa6cbe6cb7ac117077f963415ecb74d4e8d",
+    "portraitSha256": "c2371adb50b881cc1412e0823f0fb929af0ccc14e2d0751d672fb58761ff46ae",
+    "silhouette": "Pale braids and dark lenses frame the face. A pencil traces across the notebook before two suns appear on 39 and 40.",
+    "rear": "The weathered cape breaks into pointed panels over the boots. The blue book remains anchored in one hand.",
+    "views": {
+      "study": "54cbf78b23bebdcbf6691a697d776ca1541e61f4a71191a414d6b84fedd9a539",
+      "side": "3b7c9c64be130c68c60210993c39b4d4abcbabb8f134d698fb5059a63f802332",
+      "rear": "5d43ddf9962d2ad4a7e2d78de06cf41720d4c6e5ff05b5834f724a265b89559d",
+      "combat": "0705e63bf604184a064434a551daa945ae910c5b19bc799cc0dd8800effc53c5"
+    },
+    "sheetSha256": "96c92a48f5675b1e0e50f044af55c3bdec7a07070ea0db22bd5ddf021ec232e5"
+  },
+  "cast/rik_vial": {
+    "sha256": "95475b80985503151581054a655aab9845107046013938065737db92ed8bc387",
+    "portraitSha256": "c9bd7bf5c9e15d669ac53a9278fa3c74ef81f846a53cce0d631cf1421e6a8e29",
+    "silhouette": "A mesh veil hangs from the brim. The spiral on one forearm feeds a glass vial before the water sweeps forward at 38.",
+    "rear": "The veil continues behind the head above a layered travel coat. The copper coil follows the forearm.",
+    "views": {
+      "study": "3e5fcf24de4bdfcd90736e7f3c3a00161f45201fedabc1e317e7d4eb681dac69",
+      "side": "3ddb724513ca83aa06f9ceb85ced3e67b7cf2b7a786d02d51736b11f9f9bc8c9",
+      "rear": "996b0d6bf8ffb662f2924cdcf3c29340cce55cd46f999e7143dc971e2e208e4d",
+      "combat": "d1916559e21d56b665d70b3240e39048a2cc1efd0e0b3725d3ec39385ee872b5"
+    },
+    "sheetSha256": "b289c3f71a6310837cb3e4206ec29b800a97f3c4644ded35e045610759934aad"
+  },
+  "cast/nara_shale": {
+    "sha256": "3ed4bfaf01f54891e3c4fd867ef2d1f2c1a8236b31cbb3dd357d567931f49ef6",
+    "portraitSha256": "c3c75db8cd967921cd682f15907e35343cb38d9d72a092fa7b3d7899bb6eb1e7",
+    "silhouette": "A brown wrap leaves the eyes uncovered. Four bells swing out from a short rail on frame 32.",
+    "rear": "The frayed scarf falls across the back. A small piece of cracked stone rests in one hand.",
+    "views": {
+      "study": "65fd67ab171af815f5438939c7f70680beea730c37f6c4aaea9ad602ffe9d797",
+      "side": "8fa9fd9bdfb5f42791cc79cd4d8b1f4be437373adfa125605e7e05f1b1347cbd",
+      "rear": "a4fc447da8e6311b2168798d8674d7c2aa1297ceb81ea2836dc3ea7ef2911423",
+      "combat": "384e5a1baaaecbb09bb42ec24cc7469a7bd14d9284dc8da336ada50ddd4b8847"
+    },
+    "sheetSha256": "5c2981b88247fffc3df2180e9b143fc857c9c84d8933247f3e4697e42230fe11"
+  },
+  "bestiary/sunsplit_glider": {
+    "sha256": "301d9a704c42956235724184e17521075c81ac98b2986e6ed522b3d36478ec35",
+    "portraitSha256": "9d906a7a1a12e7901e0e91f41c471a18bd2af5f43d71b3d0869cc1b013b14a19",
+    "silhouette": "Two eyes rise above the broad mouth. Sixteen sparks race across the wings before the glider skims the lane on 39.",
+    "rear": "The swept fins taper to fine points behind the back. A jointed streamer bends after the turn.",
+    "views": {
+      "study": "7917449a0b1aaac44b82d74cc8bde61777f35564934b1f4b5056afe02af15f42",
+      "side": "ea13b236304f64aeb46b5a04b82ef7d7ca2d5b8bb020bc61e294a18c5d0fca72",
+      "rear": "804d4bd8a9a65fbdfe10759eedcafbafa7b90f162ea595b3789760a2a583e651",
+      "combat": "6bca8fb85e26b58e6608998b4e2f2b202446994864301e252270fe650a3cd6bf"
+    },
+    "sheetSha256": "94b5c85174352069f3d113aee46ed406debfca9ee94137d9934ebdc537581f13"
+  },
+  "bestiary/drywell_skink": {
+    "sha256": "efc706ed1cb9add67f630347e6bd67f380c92fee9184227e3e215f3fbbd0493a",
+    "portraitSha256": "6fc479be72c0ddc533da655628bd9ef692164a037f1b3aa063d3c337191e7513",
+    "silhouette": "Both forefeet brace below a broad frill. The copper fan rattles, opens on 26 and tips forward as the head reaches its target on 35.",
+    "rear": "Raised scales run from the base of the orange frill into a long curved tail.",
+    "views": {
+      "study": "7fee351e60cf342a555272030ca5b86cd64766e27ed48ffac81d363efc1611e9",
+      "side": "78ab05a9cefd2df8b4fa74795530f558a5493f971031776345bf73d1d0bc1d3d",
+      "rear": "12817ab8d061fc4d65420b559c166e3ba3ecb8323ebba0ebdd78970fa5862a8b",
+      "combat": "d4067f27ea5917e0b31211ef7153376d376bfcc52515484aee4d7d433759a43a"
+    },
+    "sheetSha256": "fa8822c371822a9caebeaa0ae48eb60b2a384467b6618cdbdf0f0722e9226e59"
+  },
+  "bestiary/rattle_husk": {
+    "sha256": "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436",
+    "portraitSha256": "e3513fc625da821c18cab4b69406b81dcba07fd15a720a757d674f46d88d77f8",
+    "silhouette": "Hooked red limestone legs support a series of pale interlocking ridges. The pincers hold still as the seeds shake. The tail unfolds to reach the lane on 43.",
+    "rear": "Split ribs leave gaps in the last capsule through which the dry seeds are visible. Eight feet step in alternating sets.",
+    "views": {
+      "study": "c6fd7c63f8bf430acf1ec30feea72de05682ab54110988594b47aa0660348d02",
+      "side": "d0175b3ec9a3a34a0854caa7b1cd64eb5a594fd385de62c1f9cdf1d4ba32fa56",
+      "rear": "f42ed9741f193394c89204fbb419aee994d5b506522960c3f705909dc6f1cc13",
+      "combat": "c5412724a93b22a99d44ed2256a91158941c425d0815ce4649839e0185a938af"
+    },
+    "sheetSha256": "cf44307e9c9226dcf8820bc789998eea9d8200d940b01a1a546b99e231931297"
   }
 }

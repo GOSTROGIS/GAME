@@ -1,5 +1,5 @@
 {
-  "revision": "be885e33613b9bb8355c8a0ed3333526baca3c97",
+  "revision": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5785,6 +5785,72 @@
       "studio": {
         "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
         "timestamp": 1797102609
+      }
+    },
+    "cast/esme_clast": {
+      "model": "work/actor-drafts/cast/esme_clast/esme-clast.glb",
+      "bytes": 9944540,
+      "sha256": "32ab15581cec3bba7d952a450793dfa6cbe6cb7ac117077f963415ecb74d4e8d",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
+        "timestamp": 1797103448
+      }
+    },
+    "cast/rik_vial": {
+      "model": "work/actor-drafts/cast/rik_vial/rik-vial.glb",
+      "bytes": 8227828,
+      "sha256": "95475b80985503151581054a655aab9845107046013938065737db92ed8bc387",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
+        "timestamp": 1797103448
+      }
+    },
+    "cast/nara_shale": {
+      "model": "work/actor-drafts/cast/nara_shale/nara-shale.glb",
+      "bytes": 15486024,
+      "sha256": "3ed4bfaf01f54891e3c4fd867ef2d1f2c1a8236b31cbb3dd357d567931f49ef6",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
+        "timestamp": 1797103448
+      }
+    },
+    "bestiary/sunsplit_glider": {
+      "model": "work/actor-drafts/bestiary/sunsplit_glider/sunsplit-glider.glb",
+      "bytes": 5444060,
+      "sha256": "301d9a704c42956235724184e17521075c81ac98b2986e6ed522b3d36478ec35",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
+        "timestamp": 1797103448
+      }
+    },
+    "bestiary/drywell_skink": {
+      "model": "work/actor-drafts/bestiary/drywell_skink/drywell-skink.glb",
+      "bytes": 9947804,
+      "sha256": "efc706ed1cb9add67f630347e6bd67f380c92fee9184227e3e215f3fbbd0493a",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
+        "timestamp": 1797103448
+      }
+    },
+    "bestiary/rattle_husk": {
+      "model": "work/actor-drafts/bestiary/rattle_husk/rattle-husk.glb",
+      "bytes": 5089948,
+      "sha256": "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
+        "timestamp": 1797103448
       }
     }
   }

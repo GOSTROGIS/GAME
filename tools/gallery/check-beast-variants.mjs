@@ -92,6 +92,9 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        rattle_husk:['Parchment','Rattle seed','Salt crystals'],
+        sunsplit_glider:['Noon','Dune silver','Nacre'],
+        drywell_skink:['Vermilion','Ochre'],
         dune_flask_beetle:['Glint','Meniscus','Rolled gold'],
         whitepan_viper:['Salt crust','Chalk edge','Flint'],
         crust_stepper:['Rime','Soot','Prism'],
