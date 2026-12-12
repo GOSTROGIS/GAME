@@ -1,0 +1,14 @@
+{
+  "actor": "margin_nibbler",
+  "group": "enemies",
+  "modelSha256": "74b36b2f506756ae5133af68e4e22465e56b44860cf7fe4cb1b2fd369ee3667a",
+  "portraitSha256": "cdf8f0aae9d5116271d2db7ae34c0c7e88c6870eb41eb484950893767b7fc0cb",
+  "views": {
+    "front": "cdfd7ce494cf104166f9e91d76548b2ab4757b68bf6c81a9a466ba18dc18c92a",
+    "side": "d6e06805643e450035354fe4b67f63186607c63ee600309c3d15d6a9942d10d1",
+    "rear": "eb6ffbc88f1685f458c6b4d7ce92d6af462f725fddb21a0c0c7facd0a36a3eb9",
+    "combat": "cb0f59f4b3cf7bffa15d6ff7df9f5c3698ab2acae670fda27d0c86c02f605bb3"
+  },
+  "reviewSha256": "1895d6589ec59acec31e1bcbcff697335f138f88ebf4f8a6066a7e6dd3c23b8c",
+  "webglSha256": "b1bfe60129daa8b5085739fe9f73c6edcf0cfb4e9baa8b60ff8a5d49af821c00"
+}
