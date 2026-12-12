@@ -1,0 +1,14 @@
+{
+  "actor": "coil_sail_adder",
+  "group": "enemies",
+  "modelSha256": "7b83af1263c5f5d29a357a7c677f6112e22d1c915f8d03363ff10549f07f558e",
+  "portraitSha256": "4a6f09a2820ed155228a8eedf1f4085d0d3f07cc1c51dd20cae5f725fc6d4edd",
+  "views": {
+    "front": "8a0a59b8ab6a73f928677f9fb57415aa0f39a0d5a2f3b440e9e3e92f0f05560d",
+    "side": "6662d81fcfa80675ebc139be8b9e1e94b4ebaa27f39bed45268bed032379319c",
+    "rear": "b2f0673fa2eafbe5b6e30488f83585003d7914dd04267cd0a04c2b473c976882",
+    "combat": "04f0b44196738dd5b0163ee7abee874ed45ff6391d187337b5beaf9b4e48e599"
+  },
+  "reviewSha256": "4fab2475c46bc240f243316a66fd2ba8c54b530932a9d4c89d70db4f7981aae2",
+  "webglSha256": "18b75966ee2f4ebb34e50930e617aebd3363f950b86715f0550ca0f864e490bb"
+}

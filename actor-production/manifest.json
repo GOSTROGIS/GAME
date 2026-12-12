@@ -40849,6 +40849,42 @@
     "work/actor-drafts/cast/wenna_slip/individual-design-views/combat.webp": {
       "bytes": 78344,
       "sha256": "84bf67db4852367c65634de6b0bda68ef9f2b88688ecee5f0449947abfb1ce33"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/coil-sail-adder.glb": {
+      "bytes": 12469372,
+      "sha256": "7b83af1263c5f5d29a357a7c677f6112e22d1c915f8d03363ff10549f07f558e"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/individual-design-views/concept.webp": {
+      "bytes": 151994,
+      "sha256": "4a6f09a2820ed155228a8eedf1f4085d0d3f07cc1c51dd20cae5f725fc6d4edd"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/visual-release.json": {
+      "bytes": 283,
+      "sha256": "989f1bae7bc5263e6ef948af766fa61ae28a422ddb4becfb9804a392b6fbf7b3"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "cc12e456011b2470da4b48c27900b2f52ad40c12580b099abb707b4b01b89f13"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/submission.json": {
+      "bytes": 739,
+      "sha256": "3efa680b008bf6099438a6b9d54c68db3ff23bafa71e3a055469063278d30d03"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/individual-design-views/front.webp": {
+      "bytes": 85424,
+      "sha256": "8a0a59b8ab6a73f928677f9fb57415aa0f39a0d5a2f3b440e9e3e92f0f05560d"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/individual-design-views/side.webp": {
+      "bytes": 81714,
+      "sha256": "6662d81fcfa80675ebc139be8b9e1e94b4ebaa27f39bed45268bed032379319c"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/individual-design-views/rear.webp": {
+      "bytes": 85600,
+      "sha256": "b2f0673fa2eafbe5b6e30488f83585003d7914dd04267cd0a04c2b473c976882"
+    },
+    "work/actor-drafts/bestiary/coil_sail_adder/individual-design-views/combat.webp": {
+      "bytes": 87460,
+      "sha256": "04f0b44196738dd5b0163ee7abee874ed45ff6391d187337b5beaf9b4e48e599"
     }
   }
 }
