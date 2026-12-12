@@ -36421,6 +36421,42 @@
     "work/actor-drafts/bestiary/wreath_sifter/individual-design-views/combat.webp": {
       "bytes": 83936,
       "sha256": "f89a829a51a2924547e7400e162f89486e8bea01e249b37ff813dbb950ad2455"
+    },
+    "work/actor-drafts/cast/amos_bracken/amos-bracken.glb": {
+      "bytes": 11358180,
+      "sha256": "1ea4fe8cd6e7f4677e0ed3564f0340e95b3079b78995aff7eecc4749b62e2b0d"
+    },
+    "work/actor-drafts/cast/amos_bracken/individual-design-views/concept.webp": {
+      "bytes": 151332,
+      "sha256": "a5d5d654720250326ba91fcba082c371b82458617b6a4d736fc67b2fdbbca986"
+    },
+    "work/actor-drafts/cast/amos_bracken/visual-release.json": {
+      "bytes": 423,
+      "sha256": "bb9fcde3a8ebbaddf6333679535b57c7cf0f784a7cbf4a9f78d9dba99f62a90e"
+    },
+    "work/actor-drafts/cast/amos_bracken/webgl-pose-review.json": {
+      "bytes": 311,
+      "sha256": "3cb2a3a26256d3dfd98c772e67e53a701ac5f9b68fda33720d03d8991d026a3f"
+    },
+    "work/actor-drafts/cast/amos_bracken/submission.json": {
+      "bytes": 735,
+      "sha256": "51da1332b0641fac60ac0d979544f3b0d956b5a2bf6a065ab50aad3a35715699"
+    },
+    "work/actor-drafts/cast/amos_bracken/individual-design-views/front.webp": {
+      "bytes": 54038,
+      "sha256": "dac76ce9aec94a8535b3ba1c748cc34bddb9783f25f94531843d136a8875db8d"
+    },
+    "work/actor-drafts/cast/amos_bracken/individual-design-views/side.webp": {
+      "bytes": 45544,
+      "sha256": "562b3ea947522d467636882b53ee25bcb91029244a6df24aa0e44d11935dfc36"
+    },
+    "work/actor-drafts/cast/amos_bracken/individual-design-views/rear.webp": {
+      "bytes": 50712,
+      "sha256": "2dd635a141a9ab7bd01660cdaae28ecf35460ccc76fc6a38a1d3f8a48df22b54"
+    },
+    "work/actor-drafts/cast/amos_bracken/individual-design-views/combat.webp": {
+      "bytes": 51582,
+      "sha256": "384c6321c388676c58897f9d60b641be0b81ae02b01ca1e79e0a8c372043136d"
     }
   }
 }

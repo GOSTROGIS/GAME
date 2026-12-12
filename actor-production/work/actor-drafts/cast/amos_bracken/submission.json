@@ -1,0 +1,14 @@
+{
+  "actor": "amos_bracken",
+  "group": "people",
+  "modelSha256": "1ea4fe8cd6e7f4677e0ed3564f0340e95b3079b78995aff7eecc4749b62e2b0d",
+  "portraitSha256": "a5d5d654720250326ba91fcba082c371b82458617b6a4d736fc67b2fdbbca986",
+  "views": {
+    "front": "dac76ce9aec94a8535b3ba1c748cc34bddb9783f25f94531843d136a8875db8d",
+    "side": "562b3ea947522d467636882b53ee25bcb91029244a6df24aa0e44d11935dfc36",
+    "rear": "2dd635a141a9ab7bd01660cdaae28ecf35460ccc76fc6a38a1d3f8a48df22b54",
+    "combat": "384c6321c388676c58897f9d60b641be0b81ae02b01ca1e79e0a8c372043136d"
+  },
+  "reviewSha256": "9b73bd7203fca7bec4a751a92e2d0307e5838b71ba39fac3f1d016e5dd924874",
+  "webglSha256": "767dec5441dbc8d77afc806153f8238dfd9aeeb2963b3cd2348fbd4a7eb2aee9"
+}
