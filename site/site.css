@@ -11,3 +11,26 @@
 @media(min-width:850px){.profile:has(.actor-comparison){grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);}}
 .model-stage { background:radial-gradient(ellipse at 44% 42%,#252a2b 0%,#141919 52%,#090d0e 100%); }
 .field-note{min-height:9rem;padding:1.4rem;border:1px solid #555043;background:#202421;color:#e3dccb}.field-note span{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase}.card .field-note{min-height:4rem}.frontier-plate{display:grid;gap:.8rem}.frontier-plate figure{margin:0}.frontier-plate img{display:block;width:100%;max-height:430px;object-fit:contain;background:#151515}.frontier-plate figcaption{padding:.45rem 0;color:#ccbea8}
+.model-playback {
+  margin-top:.6rem;
+  display:grid;
+  grid-template-columns:minmax(7rem,auto) 5rem 1fr auto;
+  align-items:center;
+  gap:.55rem;
+}
+.model-playback select {
+  max-width:14rem;
+  color:inherit;
+  background:#1e2528;
+  border:1px solid #6f766f;
+  border-radius:4px;
+  padding:.55rem;
+  font:inherit;
+}
+.model-playback input {min-width:0;width:100%;accent-color:#e6bb64;cursor:pointer}
+.model-playback span {font: .84rem monospace;color:#e6cf9c}
+@media(max-width:640px){
+  .model-playback {grid-template-columns:1fr auto}
+  .model-playback select {min-width:0;width:100%}
+  #model-dialog:has(.model-playback) .model-stage {height:42dvh}
+}

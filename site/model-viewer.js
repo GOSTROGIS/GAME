@@ -13,7 +13,7 @@ export async function showModel(stage, asset, signal) {
   if (digest !== asset.sha256) throw Error('The downloaded model failed its integrity check.');
   assertSelfContainedGlb(bytes);
   signal.throwIfAborted();
-  const {scene: model} = await new GLTFLoader().parseAsync(bytes,'');
+  const {scene: model, animations} = await new GLTFLoader().parseAsync(bytes,'');
   const geometries=new Set(),materials=new Set(),textures=new Set();
   model.traverse(o=>{
     if (o.geometry) geometries.add(o.geometry);
@@ -22,9 +22,9 @@ export async function showModel(stage, asset, signal) {
       for (const v of Object.values(m)) if (v?.isTexture) textures.add(v);
     }
   });
-  let renderer,controls,observer,reflections;
+  let renderer,controls,observer,reflections,stopPlayback;
   const dispose=()=>{
-    observer?.disconnect(); controls?.dispose();
+    stopPlayback?.(); observer?.disconnect(); controls?.dispose();
     for(const t of textures){t.dispose();t.source?.data?.close?.();}
     for(const m of materials)m.dispose();
     for(const g of geometries)g.dispose();
@@ -57,7 +57,9 @@ export async function showModel(stage, asset, signal) {
     const center=bounds.getCenter(new THREE.Vector3());
     const span=bounds.getSize(new THREE.Vector3()).length()||1;
     const camera=new THREE.PerspectiveCamera(32,1,span*.008,span*30);
-    const startDirection=new THREE.Vector3(.24,.13,1).normalize();
+    const startDirection=asset.key==='bestiary/bread_mite_swarm'
+      ? new THREE.Vector3(.82,.95,1).normalize()
+      : new THREE.Vector3(.24,.13,1).normalize();
     camera.position.copy(center).addScaledVector(startDirection,span*1.6);
     camera.lookAt(center);
     const horizontal=new THREE.Vector3(1,0,0).applyQuaternion(camera.quaternion);
@@ -93,6 +95,8 @@ export async function showModel(stage, asset, signal) {
     };
     controls.addEventListener('change',draw);controls.update();controls.saveState();
     observer=new ResizeObserver(resize);observer.observe(stage);resize();
+    const clips=animations.filter(clip=>clip.duration>0);
+    if(clips.length)stopPlayback=addPlayback(stage,model,clips,draw);
     return action=>{
       if(action==='reset'){controls.reset();return;}
       const pos=camera.position.clone().sub(center);
@@ -102,4 +106,72 @@ export async function showModel(stage, asset, signal) {
   } catch(error) {
     signal.removeEventListener('abort',dispose);dispose();throw error;
   }
+}
+
+// Keep the viewer still until the visitor presses Play or moves the timeline.
+// Sample in seconds so stepping through an action works on slower devices too.
+function addPlayback(stage, model, clips, draw) {
+  const mixer=new THREE.AnimationMixer(model);
+  const row=document.createElement('div');
+  row.className='model-playback';
+  const select=document.createElement('select');
+  select.setAttribute('aria-label','Animation');
+  for(const [i,clip] of clips.entries())select.add(new Option(clip.name||'Clip '+(i+1),String(i)));
+  const button=document.createElement('button');
+  button.type='button';
+  const timeline=document.createElement('input');
+  timeline.type='range';
+  timeline.min='0';
+  timeline.step='any';
+  timeline.setAttribute('aria-label','Animation time');
+  const time=document.createElement('span');
+  row.append(select,button,timeline,time);
+  stage.after(row);
+  let action,clip,frame,started;
+  function pause(){
+    cancelAnimationFrame(frame);
+    frame=undefined;
+    button.textContent='Play';
+  }
+  function seek(t){
+    action.time=t;
+    mixer.update(0);
+    timeline.value=String(t);
+    time.textContent=t.toFixed(2)+' / '+clip.duration.toFixed(2)+' s';
+    timeline.setAttribute('aria-valuetext',time.textContent);
+    draw();
+  }
+  function choose(){
+    pause();
+    action?.stop();
+    clip=clips[Number(select.value)];
+    timeline.max=String(clip.duration);
+    action=mixer.clipAction(clip).reset().setLoop(THREE.LoopOnce,1);
+    action.clampWhenFinished=true;
+    action.play().paused=true;
+    seek(0);
+  }
+  function tick(now){
+    const elapsed=Math.max(0,(now-started)/1000);
+    const loop=clip.name==='Idle'||clip.name==='Move';
+    seek(loop ? elapsed%clip.duration : Math.min(elapsed,clip.duration));
+    if(!loop && elapsed>=clip.duration)pause();
+    else frame=requestAnimationFrame(tick);
+  }
+  button.addEventListener('click',()=>{
+    if(frame!==undefined){pause();return;}
+    if(action.time>=clip.duration)seek(0);
+    started=performance.now()-action.time*1000;
+    button.textContent='Pause';
+    frame=requestAnimationFrame(tick);
+  });
+  select.addEventListener('change',choose);
+  timeline.addEventListener('input',()=>{pause();seek(timeline.valueAsNumber);});
+  choose();
+  return ()=>{
+    pause();
+    mixer.stopAllAction();
+    mixer.uncacheRoot(model);
+    row.remove();
+  };
 }

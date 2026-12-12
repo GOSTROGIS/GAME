@@ -54,6 +54,31 @@ try{
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Mobile page overflow');
   await page.locator('#model-search').fill('No such creature');
   await page.getByText('0 of '+manifest.models+' models').waitFor();
-  console.log(manifest.models+' cards, spoiler control, 10 Reed Coven members, search, thumbnail decode, verified GLB loading, WebGL rotation, Escape focus restoration and 390px layout passed');
+  await page.locator('#model-family').selectOption('');
+  await page.locator('#model-search').fill('Cairn Rack');
+  await page.locator('[data-key="bestiary/cairn_rack"] [data-open-model]').click();
+  const clips=dialog.getByRole('combobox',{name:'Animation'});
+  await clips.waitFor({timeout:90000});
+  assert.deepEqual((await clips.locator('option').allTextContents()).sort(),['Attack','Hit','Idle','Move','Victory','Yield']);
+  await clips.selectOption({label:'Attack'});
+  const slider=dialog.getByRole('slider',{name:'Animation time'});
+  const windup=await canvas.screenshot();
+  await slider.focus();await page.keyboard.press('End');
+  assert.equal(await slider.inputValue(),await slider.getAttribute('max'));
+  await page.keyboard.press('ArrowLeft');
+  await slider.evaluate(el=>{el.value=String(Number(el.max)*.63);el.dispatchEvent(new Event('input'));});
+  assert(!(await canvas.screenshot()).equals(windup),'Seeking must change the pose');
+  await clips.selectOption({label:'Move'});
+  assert.equal(await slider.inputValue(),'0');
+  await dialog.getByRole('button',{name:'Play',exact:true}).click();
+  await page.waitForFunction(()=>document.querySelector('.model-playback input').valueAsNumber>0);
+  await dialog.getByRole('button',{name:'Pause',exact:true}).click();
+  const paused=await slider.inputValue();
+  await dialog.getByRole('button',{name:'Rotate left'}).click();
+  assert.equal(await slider.inputValue(),paused);
+  assert(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Animation controls overflow');
+  await page.keyboard.press('Escape');
+  await clips.waitFor({state:'detached'});
+  console.log(manifest.models+' cards, spoiler control, 10 Reed Coven members, search, thumbnail decode, verified GLB loading, WebGL rotation, Escape focus restoration, animation controls and 390px layout passed');
 }finally{await browser.close();}
 

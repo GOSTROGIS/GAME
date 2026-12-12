@@ -16,7 +16,7 @@ for(const open of document.querySelectorAll('[data-open-model]')){
     try{
       const {showModel}=await import('./viewer.js');
       controller.signal.throwIfAborted();
-      const nextRotate=await showModel(stage,{url:link.href,bytes:Number(link.dataset.bytes),sha256:link.dataset.sha256},controller.signal);
+      const nextRotate=await showModel(stage,{key:card.dataset.key,url:link.href,bytes:Number(link.dataset.bytes),sha256:link.dataset.sha256},controller.signal);
       if(controller.signal.aborted)return;
       rotate=nextRotate;
       for(const c of dialog.querySelectorAll('[data-camera]'))c.disabled=false;
