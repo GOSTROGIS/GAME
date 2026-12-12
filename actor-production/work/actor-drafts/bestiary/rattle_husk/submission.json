@@ -1,0 +1,14 @@
+{
+  "actor": "rattle_husk",
+  "group": "enemies",
+  "modelSha256": "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436",
+  "portraitSha256": "e3513fc625da821c18cab4b69406b81dcba07fd15a720a757d674f46d88d77f8",
+  "views": {
+    "front": "c6fd7c63f8bf430acf1ec30feea72de05682ab54110988594b47aa0660348d02",
+    "side": "d0175b3ec9a3a34a0854caa7b1cd64eb5a594fd385de62c1f9cdf1d4ba32fa56",
+    "rear": "f42ed9741f193394c89204fbb419aee994d5b506522960c3f705909dc6f1cc13",
+    "combat": "c5412724a93b22a99d44ed2256a91158941c425d0815ce4649839e0185a938af"
+  },
+  "reviewSha256": "3b0143a5d7aee4f6c5db0f694014b574fcafc92449b7812f262abeaf984bef7c",
+  "webglSha256": "d7ef1cc46bda922a08ad7e6bb2ed8b41c27e41d5d68658ade15ff8354a70754b"
+}
