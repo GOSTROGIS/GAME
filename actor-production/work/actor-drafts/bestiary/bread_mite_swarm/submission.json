@@ -1,0 +1,14 @@
+{
+  "actor": "bread_mite_swarm",
+  "group": "enemies",
+  "modelSha256": "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372",
+  "portraitSha256": "56a7467d7b9c5d34637eb86e2711d3378d613c9a64dfc88a3aa54a1e53ca4f4a",
+  "views": {
+    "front": "c93d8715966890dab9d0b9fd3c00d52dc9ee26ba2beeb2f45597c8b9b7906e2d",
+    "side": "499ae512c56297c413de28ab17c6b7b84b4d1a51b69e514694b765ef9c53d703",
+    "rear": "54e94c37c68b409baa1cdea1a41c0cc94a4e1d0511bf8e67b59b37b397a1a8eb",
+    "combat": "e0bba18fd1963f05658aa74fb33a5f060cf546be757131e4b7b9f1828f1b93b7"
+  },
+  "reviewSha256": "7c70fd3452cfbcffbfe8d0ac09af4a4c2ae35fe17fd80677fedfae21a31a7fc4",
+  "webglSha256": "671f311849553caf2ad3d9b51ac2351edbbf756cf39713b1f7c459ffce450b82"
+}
