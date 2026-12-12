@@ -1,0 +1,50 @@
+{
+  "sha256": "3178e69ff5c50a5be5430eb1081fb828fabed8cb0ea919aabbccd23438e36598",
+  "joint": "Hammer",
+  "stats": {
+    "Attack": [
+      10374,
+      10053,
+      14722,
+      13625
+    ],
+    "Hit": [
+      9443,
+      8691,
+      10034,
+      9412
+    ],
+    "Idle": [
+      8424,
+      7706,
+      8601,
+      8575
+    ],
+    "Move": [
+      11350,
+      11277,
+      9744,
+      10537
+    ],
+    "Victory": [
+      9671,
+      10157,
+      10194,
+      9460
+    ],
+    "Yield": [
+      10124,
+      12089,
+      12924,
+      13262
+    ]
+  },
+  "bones": 23,
+  "meshes": 11,
+  "sampledVertices": 25563,
+  "movedVertices": 5501,
+  "peakTravelInModelDiagonals": 0.03892576381663952,
+  "changedPixels": 1546,
+  "modelPixels": 11587,
+  "animationClips": 6
+}

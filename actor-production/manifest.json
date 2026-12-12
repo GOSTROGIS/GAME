@@ -42397,6 +42397,42 @@
     "work/actor-drafts/bestiary/saddleburr_clinger/individual-design-views/combat.webp": {
       "bytes": 70982,
       "sha256": "b556294e4552a1bc577a6da7e9f8541c3d3e65ce15366dc11d379cd1bd4e2f9b"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/model.glb": {
+      "bytes": 5471216,
+      "sha256": "3178e69ff5c50a5be5430eb1081fb828fabed8cb0ea919aabbccd23438e36598"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/review.json": {
+      "bytes": 453,
+      "sha256": "26954c01a3c6acec0cf2b11132317b02aae45527238e16e16d26ea80142ca4ab"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "0db4ba383a575fe3b915c15dd8a9b801ee74d818c9ce366223269bd0ab513a89"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/clips.json": {
+      "bytes": 757,
+      "sha256": "35c8944661c7eaf846b2803a52584297848c94825036311a86a8e777b75a02a2"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/front.webp": {
+      "bytes": 26974,
+      "sha256": "b0e3d425b5108e8c26348c8902d2f972ceecf3073934675811bf4040859d5402"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/side.webp": {
+      "bytes": 18962,
+      "sha256": "3d49b371b53aa6e39399ea387ba3b67fa8541faf06ef690741b176c702e24c82"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/rear.webp": {
+      "bytes": 27054,
+      "sha256": "4969b67654cbb5f29a81b5be61d087cae92e74f9d9b21db9e563bf1c7dfde4b3"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/combat.webp": {
+      "bytes": 25280,
+      "sha256": "f57911f34b8f97302dda4d6979f77ff51945fe0c961abea8585ea41df0636774"
+    },
+    "work/actor-drafts/bestiary/kiln_thrall/courtyard/submission.json": {
+      "bytes": 928,
+      "sha256": "5f90a16917c79fc4251f3eab933e25ce03f11d2e0a11c0d61ffabbee25e639eb"
     }
   }
 }
