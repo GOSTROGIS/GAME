@@ -1,0 +1,50 @@
+{
+  "sha256": "1f42be7835c2ee7242b3940cf1823e9482ef42006341263080d6253e6d44d8c0",
+  "joint": "Midnight",
+  "stats": {
+    "Attack": [
+      10537,
+      9963,
+      18946,
+      9662
+    ],
+    "Hit": [
+      12383,
+      9775,
+      7992,
+      5901
+    ],
+    "Idle": [
+      7046,
+      7575,
+      6718,
+      5411
+    ],
+    "Move": [
+      8528,
+      7963,
+      8001,
+      7545
+    ],
+    "Victory": [
+      9283,
+      10133,
+      10412,
+      9475
+    ],
+    "Yield": [
+      2254,
+      8050,
+      10943,
+      12189
+    ]
+  },
+  "bones": 33,
+  "meshes": 14,
+  "sampledVertices": 31670,
+  "movedVertices": 403,
+  "peakTravelInModelDiagonals": 0.008216057258783513,
+  "changedPixels": 37,
+  "modelPixels": 9894,
+  "animationClips": 6
+}

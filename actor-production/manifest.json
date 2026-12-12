@@ -43513,6 +43513,42 @@
     "work/actor-drafts/register/the_long_father/courtyard/submission.json": {
       "bytes": 925,
       "sha256": "13a20e869f44197f2ce3b2dddcc46d3b96e13530c2f8b61f95a0b94762017cca"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/model.glb": {
+      "bytes": 6815768,
+      "sha256": "1f42be7835c2ee7242b3940cf1823e9482ef42006341263080d6253e6d44d8c0"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/review.json": {
+      "bytes": 444,
+      "sha256": "19b19ee636857c355d48042467182335ed765f10d95794842925cf841fe743e9"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "6900acdc993ad7aa2be89cc4b742d081ac03a9c7fe042b1aaa8efd5c9a991c12"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/clips.json": {
+      "bytes": 749,
+      "sha256": "84c8376a31afdc71a78b7ebfe96a7af7e83f0c41ed0591725a29147aec63c5a6"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/front.webp": {
+      "bytes": 79080,
+      "sha256": "b4abffb0a942e66f239fc2346e789c64be458787b87b5b6a75c2872eb7f0129d"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/side.webp": {
+      "bytes": 85020,
+      "sha256": "a06980a958583f04f9bc3b1c6beba41978fc57d19a1278ed3a77ebca8da5787b"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/rear.webp": {
+      "bytes": 71052,
+      "sha256": "a2e5715433cbadff75ae7c7fcd68236c0799e0dd23438d9ec8a22bb4c31e566b"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/combat.webp": {
+      "bytes": 76026,
+      "sha256": "01b1eb86a5f853dcae52755c2082492b8f88141ded1bb13b3ff98a0de15f235c"
+    },
+    "work/actor-drafts/bestiary/grainshell/courtyard/submission.json": {
+      "bytes": 920,
+      "sha256": "1eb36a1bfe8cbc1b87895f0113a571388c73e495a253c88dfe8767be501a426f"
     }
   }
 }
