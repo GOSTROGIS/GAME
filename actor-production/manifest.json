@@ -37069,6 +37069,42 @@
     "work/actor-drafts/cast/etta_gorse/individual-design-views/combat.webp": {
       "bytes": 68446,
       "sha256": "4a310a6079b1b4a40b8a755de7c584d07ef06212ae23199e1399734f333d534d"
+    },
+    "work/actor-drafts/cast/lev_mote/lev-mote.glb": {
+      "bytes": 14682700,
+      "sha256": "31d54a4b377946f73e936d4217c83a275141a2f4631a15b0903feb0ac050e21a"
+    },
+    "work/actor-drafts/cast/lev_mote/individual-design-views/concept.webp": {
+      "bytes": 127210,
+      "sha256": "5434136571c71018403ff20015e01acdf6febf744806b9445c044c4f38575729"
+    },
+    "work/actor-drafts/cast/lev_mote/visual-release.json": {
+      "bytes": 475,
+      "sha256": "81e1648b01ffe3d4d67fef2557b02ac30f8fab78118a7069c2072f63e545e032"
+    },
+    "work/actor-drafts/cast/lev_mote/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "4b37cb9c2d183fc604e74b6297173acdde0ee90f08703ea091bd71fa78c680b4"
+    },
+    "work/actor-drafts/cast/lev_mote/submission.json": {
+      "bytes": 731,
+      "sha256": "1c77ac0403a5d55b94b8071508009f27c6af74b4323302be4849fbd05ca95c59"
+    },
+    "work/actor-drafts/cast/lev_mote/individual-design-views/front.webp": {
+      "bytes": 51994,
+      "sha256": "d380052b9843e4d16ad1c5b855f45367368877239198e5392e0755a0365a916f"
+    },
+    "work/actor-drafts/cast/lev_mote/individual-design-views/side.webp": {
+      "bytes": 50852,
+      "sha256": "6a12bb386065dd8cf00ffe741b28a17977afdb591f1f53cf3bdcdddd5252c543"
+    },
+    "work/actor-drafts/cast/lev_mote/individual-design-views/rear.webp": {
+      "bytes": 53684,
+      "sha256": "a75aed9321b6e12a19a40017daf402bb033e761f321388cbaf0dc46e9e4a9f8c"
+    },
+    "work/actor-drafts/cast/lev_mote/individual-design-views/combat.webp": {
+      "bytes": 43178,
+      "sha256": "9fdbd2292cacbada37960302a1cdc8eead3a55694cfb2c3f81e2a329729d67d6"
     }
   }
 }
