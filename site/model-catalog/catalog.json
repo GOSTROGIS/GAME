@@ -1,5 +1,5 @@
 {
-  "revision": "f375d311fd471977890e4493675973d6d132584c",
+  "revision": "f259472880cd91caf81ba5b5f1c825b02bbd29b7",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4524,13 +4524,13 @@
     },
     "bestiary/chimney_kite": {
       "model": "work/actor-drafts/bestiary/chimney_kite/chimney-kite.glb",
-      "bytes": 378796,
-      "sha256": "f12d9f7c3495bd6b290ea988b7ca0b7e23fe2fb3a35fc2f95774345eb1625eda",
+      "bytes": 3471968,
+      "sha256": "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f",
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796998168,
-        "commit": "e5616dac3df22563a7e55043d18a1c7fa1043a0b"
+        "commit": "f259472880cd91caf81ba5b5f1c825b02bbd29b7",
+        "timestamp": 1797079837
       }
     },
     "cast/bess_arn": {

@@ -16,6 +16,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Bread Mite Swarm | enemy | mites.py | Nymph_4 and Head |
 | Shutter Gnawer | enemy | gnawer.py | Head and Tail curl |
 | Rooftile Lurker | enemy | lurker.py | Alarm.1 and Hook |
+| Chimney Kite | enemy | kite.py | Fork.1 and Wing.1 |
 | Tallow Flutter | enemy | tallow.py | Hindwing.1 |
 
 For trades.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The four traders share the facial mesh topology and use their own painted landmarks and texture.
@@ -57,29 +58,41 @@ For interactive editing, open the restored blend and run the sculpt script witho
 
 [Watch the tile warning](../../../docs/animation/rooftile-lurker.gif). Two rows of plates rise before the slide. Check the forefeet on landing and the spurs along the hooked tail. Both this model and Shutter Gnawer use stride.py for leg placement.
 
+## Chimney Kite
+
+[Watch the fork close before the dive](../../../docs/animation/chimney-kite.gif). The painting shows the bird looking over its shoulder. The head turns into flight in Attack, then returns to its watch pose after the flare. The talons sit above the two streaming feathers. Allow space beneath the feet when placing the bird on a chimney.
+
 ## Hearthmere traders
 
 [Una Dorr](https://gostrogis.github.io/GAME/models/?entry=cast%2Funa_dorr) carries the crescent peel in her hand. [Halric Penn](https://gostrogis.github.io/GAME/models/?entry=cast%2Fhalric_penn) carries a folded letter and a case that swings from a separate control. Select View in 3D and use the animation selector and scrubber to check the grips and follow-through. Both are gallery actors. Their attack actions have no assigned Sill Yard encounter.
 
 ## Check exported actions
 
-Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The two traders also have a one-millimetre floor contact check on every frame of the evaluated mesh. Victory and Yield intentionally hold their last pose.
+Run this on the studio submission directory for each animated actor, or pass the archived GLB directly. The test checks the six action durations at 24 fps, finite pose matrices, motion on the head and each juvenile, and matching endpoints on loops, attacks and hits. The Lurker and Kite are checked for floor penetration. The two traders also have a one-millimetre floor contact check on every frame of the evaluated mesh. Victory and Yield intentionally hold their last pose.
 
 ```sh
 for actor in una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker; do
+for actor in cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done
+```
+
+For a WebGL check, run the game loader against the same exports. Each of the six clips must change the rendered image from its own opening pose. The numbers are peak changed pixel counts at four sample times. Inspect the motion separately for foot contact, clipping and timing.
+
+```sh
+ACTOR_REVIEW_BROWSER=$(command -v chromium) node tools/gallery/march-sculpt/check-playback.mjs \
+  ../GAME-enemy-studio/submissions/chimney_kite/model.glb \
+  ../GAME-factionless-studio/submissions/una_dorr/model.glb
 ```
 
 ## Compare the catalog
 
 After building the gallery, run `python3 tools/gallery/march-sculpt/catalog-sheets.py /tmp/catalog-review` with Pillow installed. Each row has the design painting, front, side, rear and combat angle. Use a fresh output folder per run. Add `--blockouts` to isolate public March GLBs whose bytes still match the original studies. That filter misses poor sculpts outside March and any model that changed without a visual improvement. Use the full sheets for the broader review and verify suspect silhouettes in Blender.
 
-On the December 12 pass the first repairs outside the original handoff priorities include Mira Croft, Fenn Kiver and Bread Mite Swarm. Next compare Chimney Kite’s plumage. Check the custom Afterward stages before starting from any mutant blockout.
+On the December 12 pass the first repairs outside the original handoff priorities include Mira Croft, Fenn Kiver and Bread Mite Swarm. Next compare Pump Leech, Sootpot Brute and Tinder Prowler. Check the custom Afterward stages before starting from any mutant blockout.
 
 Outside March, inspect Orderless Pikeman, Deacon Halix, Canoness Vael, Cathedral Stag and Mother Nacre in profile. Their sampled skinned mesh depths in the Blender rest pose were 9.5%, 11.9%, 12.6%, 14.8% and 15.5% of height respectively. A narrow bounding box can reflect orientation, props or the painted design. Compare the anatomy under motion before changing these assets.

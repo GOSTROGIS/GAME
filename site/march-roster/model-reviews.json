@@ -193,5 +193,18 @@
       "combat": "44a9e7bf4830c70d1f97e448e3690505287685ec5763dff748d7ae5a1b318308"
     },
     "sheetSha256": "1c5abd674bf425d7d07a7aae757be2ee876892c742debc5805894319998081cf"
+  },
+  "bestiary/chimney_kite": {
+    "sha256": "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f",
+    "portraitSha256": "71dd8f25d68cdc2ff03723a6f7315548d5086f83fb726ef7dc17e31404bcb9b6",
+    "silhouette": "Replaced the fused wing and tail with layered soot-black pinions and two pale streamers. The head turns from its backward glance, the fork closes and the bird pitches into its dive.",
+    "rear": "The overlapping mantle covers the upper back between the wrists. The smoky tips separate on recovery. A little stretched texture remains under the tail and on the nape. The feet are posed for a high perch with the tail hanging below.",
+    "views": {
+      "study": "c62e2bb8b499b107bf2fb6ace9dec32bf1966423ee3b59a7f6913ec3281ba636",
+      "side": "edc442e15f3112404ea8a6ee51e457f6c0d05d73310ea285966edc07dd9f87e3",
+      "rear": "6f7c4eeccf9a5b4f00c1f9c81b3e0fe8f6247ef98e10fd525f26b5ef93b53148",
+      "combat": "1a68bf9052bd6a90fd1774d70620a167ec063f4a164db879b9ea2918f549d9fc"
+    },
+    "sheetSha256": "d79e3a68df08f2a60fde3e212cb6b493c86560125e46ff65b3cb5926f2918aab"
   }
 }

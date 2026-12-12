@@ -46,6 +46,7 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         "cairn_rack": 2.8,
         "shutter_gnawer": 0.725,
         "rooftile_lurker": 0.60,
+        "chimney_kite": 1.21,
         "una_dorr": 1.79,
         "halric_penn": 1.77,
         "mira_croft": 1.78,

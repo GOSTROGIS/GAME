@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "chimney_kite": (84, 22, 46, 16, 48, 40),
     "rooftile_lurker": (72, 18, 38, 13, 36, 30),
     "una_dorr": (84, 28, 34, 16, 42, 36),
     "halric_penn": (84, 24, 30, 16, 42, 36),
@@ -31,7 +32,8 @@ for track in rig.animation_data.nla_tracks:
     track.mute = True
 
 
-if actor in {"una_dorr", "halric_penn"}:
+grounded = actor in {"una_dorr", "halric_penn"}
+if grounded or actor in {"chimney_kite", "rooftile_lurker"}:
     (body,) = [
         o for o in scene.objects if o.type == "MESH" and o.find_armature() == rig
     ]
@@ -47,7 +49,9 @@ def sample(frame):
         deformed = body.evaluated_get(bpy.context.evaluated_depsgraph_get())
         deformed.data.vertices.foreach_get("co", coords)
         low = float(coords[2::3].min())
-        assert abs(low) < 0.001, (name, frame, low)
+        assert low >= -0.001, (name, frame, low)
+        if grounded:
+            assert low < 0.001, (name, frame, low)
     return {
         b.name: tuple(x for row in b.matrix for x in row) for b in evaluated.pose.bones
     }
