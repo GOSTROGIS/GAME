@@ -1,0 +1,14 @@
+{
+  "actor": "vault_waxwing",
+  "group": "enemies",
+  "modelSha256": "13e6045cb19232dc5a0559bee21a451c50e49165fde8fd91a3219c1ae25a9495",
+  "portraitSha256": "65f77dea11faaac7a33d2b5f42323e9767bffab4532cb6476986afc48a8dfbff",
+  "views": {
+    "front": "16e6f100a25d4ed734645be4fc6d8d428694f099404fd38bd6ab503d49bb0803",
+    "side": "058f5cb4d1867102da4772269aeb35023e85ee15e4d4e98d8be8d7196917d60d",
+    "rear": "168c23faa299e8fbf65d3fefe7a0a9fbdf3a92ded11c4d727d252702f781dafe",
+    "combat": "e371fb42bb56ac5ea2184cc3d78693bb0ccf5939a940688cbefdf2b9cbc1a5ec"
+  },
+  "reviewSha256": "65709f602f427bf0f9312e49097a53c9c65b97506fe2e0415de3787f466b380a",
+  "webglSha256": "a98df474ffee7c7fae9b9402be752d6b654df326a2b41bee7f56bcca3b2247b8"
+}
