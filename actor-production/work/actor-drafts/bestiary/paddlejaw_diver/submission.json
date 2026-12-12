@@ -1,0 +1,14 @@
+{
+  "actor": "paddlejaw_diver",
+  "group": "enemies",
+  "modelSha256": "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b",
+  "portraitSha256": "acfd0118ef22f6762f2c211f73a2334da219a50ef3e5f2afe05a491c99737830",
+  "views": {
+    "front": "423881ccb71b8fe7c6d2c31819bf7ce59d830710ca456a0b5b3324ce1d509591",
+    "side": "a572f7829ac20b0d4da806019d96cd0c93d4cb8da5ae2539fb24a1d86638df89",
+    "rear": "4f83bf6497ef58cc273e206c2046a9a86a2304c1584c2dcf6438bad0275fd167",
+    "combat": "9789ee9030eb4a8f7b064d4fa8897f5f18fe0758255cedd914b38db0b1aa034b"
+  },
+  "reviewSha256": "ae6a0b0fea1cb63ce0ab0bd8d1ef8809a895f0d71288af3696c8616f118e86af",
+  "webglSha256": "53522b2cfa5ec98da7d20163846b9ae5bb45d20461ab7d951e0a4bfec939f00d"
+}

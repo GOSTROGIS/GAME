@@ -40093,6 +40093,42 @@
     "work/actor-drafts/cast/orrel_lash/individual-design-views/combat.webp": {
       "bytes": 80244,
       "sha256": "530946fb85746e15c096e6628a01b7ceaf9e3dc2a739b7fd3e15ebef6a091045"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/paddlejaw-diver.glb": {
+      "bytes": 12555120,
+      "sha256": "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/individual-design-views/concept.webp": {
+      "bytes": 148262,
+      "sha256": "acfd0118ef22f6762f2c211f73a2334da219a50ef3e5f2afe05a491c99737830"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/visual-release.json": {
+      "bytes": 329,
+      "sha256": "04a2e29fed5258183a1b579c14acf904535f26672f299d233a1d2630728f3650"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/webgl-pose-review.json": {
+      "bytes": 310,
+      "sha256": "12b5b195e42073993b13294bcbdb58afc06ecf1348f5b43ec4d49b91f80e7546"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/submission.json": {
+      "bytes": 739,
+      "sha256": "cc734cd739ef98a34569fc5edd7ee3ec5e6775f8f21c996452d625109335e28c"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/individual-design-views/front.webp": {
+      "bytes": 62774,
+      "sha256": "423881ccb71b8fe7c6d2c31819bf7ce59d830710ca456a0b5b3324ce1d509591"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/individual-design-views/side.webp": {
+      "bytes": 53000,
+      "sha256": "a572f7829ac20b0d4da806019d96cd0c93d4cb8da5ae2539fb24a1d86638df89"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/individual-design-views/rear.webp": {
+      "bytes": 62978,
+      "sha256": "4f83bf6497ef58cc273e206c2046a9a86a2304c1584c2dcf6438bad0275fd167"
+    },
+    "work/actor-drafts/bestiary/paddlejaw_diver/individual-design-views/combat.webp": {
+      "bytes": 66624,
+      "sha256": "9789ee9030eb4a8f7b064d4fa8897f5f18fe0758255cedd914b38db0b1aa034b"
     }
   }
 }
