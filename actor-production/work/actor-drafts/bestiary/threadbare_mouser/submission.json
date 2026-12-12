@@ -1,0 +1,14 @@
+{
+  "actor": "threadbare_mouser",
+  "group": "enemies",
+  "modelSha256": "a68d0a83aaf5bb3e9737d75585a7a130e6f710e6654db79c473e2280afe967ef",
+  "portraitSha256": "cef06ef3ba770ca07efa75b76757f617fd499defc59c658453c6626442490372",
+  "views": {
+    "front": "226ee3927043835bf6593c74eeaf75b6f0cb027a257a8f3d3e6880e9ab329517",
+    "side": "d0670f8945530d35b4ed59f84c9e9a8fed93180f7060a02784462a341bc53ea1",
+    "rear": "ecdd21f9d9e97b6c0d914e9d600149fdc64783fca0edd340707c5b830a7d0938",
+    "combat": "b42fdbbb15b6dfcca8c45bf3dc6e9829bdde150ef528b79290170533406ba7bc"
+  },
+  "reviewSha256": "c6e32e85576359f1450c59595c5f4a5b8a0f136ec810cccd5d340da82378d6e5",
+  "webglSha256": "dd4f71e564dd068be4d604b824ff280671e8cfa98e20113801d43cb66c2a45a0"
+}
