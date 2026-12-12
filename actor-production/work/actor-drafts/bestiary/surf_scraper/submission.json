@@ -1,0 +1,14 @@
+{
+  "actor": "surf_scraper",
+  "group": "enemies",
+  "modelSha256": "c1523b0b0d7a7d95889914a0c32ee6aef271d6e45b3c340378aebcd2114647a7",
+  "portraitSha256": "1563705242360f9a94ff62cb7971c363a67ce25d97e9482192c1b2ecc2bac385",
+  "views": {
+    "front": "df36db26a005eda0a44372e366be244db40a51b817a9fb675b81db2adb95c200",
+    "side": "69c73020a35ac16b4262a9767b82761893eb686f73531da61aeee3defe1c4ab4",
+    "rear": "fbf69afb36a2ea76c9c1fceb8a144c27934d52aec8530d02859bcf0e8dd1ca25",
+    "combat": "7b8586765e5fef9710509bf625b73a19fdd62a1c02347738a600438afd389825"
+  },
+  "reviewSha256": "c6d605022fc51b29624aea0d92e4d748402d0850fee479af3073429ff55a48b5",
+  "webglSha256": "be4b05b1954e029bbaa20d1b3b555383b365fb754140fa3b29cfbebead26ec3d"
+}
