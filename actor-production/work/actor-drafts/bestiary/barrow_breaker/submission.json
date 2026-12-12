@@ -1,0 +1,14 @@
+{
+  "actor": "barrow_breaker",
+  "group": "enemies",
+  "modelSha256": "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e",
+  "portraitSha256": "f584d20bd8adca9a785f0d2034aae260b04c3501178f10b46ed460d06de1dc90",
+  "views": {
+    "front": "c40d68fcdc4f9654cdb6cd63a3e9a8a96245d6a9e2babb29b7a530f1bae38a32",
+    "side": "94b42771791e56b324ed607ecd2ef5239e2cb60fbba8d5fb7a9288a3be49f583",
+    "rear": "fc4737a8a0e1ddfa0c417c7aed5f6b114b93327a1092f72d42817a99bddf05df",
+    "combat": "ae31aa72a97f681f761aea6bb6b4ed3d6a3eccdfce7771850a2bcaaee80e7b6d"
+  },
+  "reviewSha256": "ec2af605662284fc52ae005502b814e64c884134a2723c3999ee89c513bba7c5",
+  "webglSha256": "f4e8b51ab3034592c4d6db261f6b6be4231e9e8715565886d107f4041c37849a"
+}
