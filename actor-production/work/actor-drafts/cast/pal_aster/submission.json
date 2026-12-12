@@ -1,0 +1,14 @@
+{
+  "actor": "pal_aster",
+  "group": "people",
+  "modelSha256": "748ebc298507d487354fb92ac765a30e375a6a3120ea0d6f044fb444c95c90b9",
+  "portraitSha256": "44634ea626ed864bd9393600726079b483e13f4ee304a35528639391150c5fc8",
+  "views": {
+    "front": "f6437eadb336e6be5732a7a9bf6228a48bb592942e6cd20bab6ee23a17964507",
+    "side": "15ebbc9f210f2c14e4ff6dbc9162236eca57d7fcd743959222defbeca61a4cf5",
+    "rear": "6bb82b5ec728bb9ad33320fb1246b8e2b5b6d37bd013ecb7b7bc017601e064a6",
+    "combat": "b1800498218c88abdbc64e11ae8b2e653f1dd637abc5ffda6fad98dcaad32201"
+  },
+  "reviewSha256": "195b9c2ab8cd62a81a366e721336a1888fa2df5f71f91ac197d4b7ade57deb52",
+  "webglSha256": "11b2e0c461db899489825c55cdbb7168968e7e779ad13c80b9052ddaf103f70d"
+}
