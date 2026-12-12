@@ -1,0 +1,14 @@
+{
+  "actor": "folio_stalker",
+  "group": "enemies",
+  "modelSha256": "02700dad6ba4f327c2c156e7522e3859d86f5c297fca2e5cf89b260e477a3cc7",
+  "portraitSha256": "f76033bf0a03ed52d1068b474171392b21f2a4dd354209d765c47716f3d3c709",
+  "views": {
+    "front": "9ee78591c78727979c6bfa0f7a7e79e42a039aff999097543ae8fee9f0905225",
+    "side": "4b18a3a99a3ca9cbcc4275a02941c5709d60aa2bf5e33edf85f9523ef65a8826",
+    "rear": "2a73f4b3ecde17ed5888a331ab8f9ce05fabcd7e680212b028332996eaef21ac",
+    "combat": "c6797915e7966f229720f8952b6d39eb6ebc1b51c5b6077240a2c511cc3cf2f3"
+  },
+  "reviewSha256": "481350c5218d078bc5ebe4667ceeff7026a876f8913df7d0517c06ca8988731f",
+  "webglSha256": "de93270b995460f3ed79e4a2b4a5feccabd4f220f176b17bfacf4259a99585ae"
+}
