@@ -99,6 +99,48 @@ for(const id of roster){
       assert.equal(b.hp,hp,id+' duplicate tap');
     }
   }
+  if(id==='chapel_echo'){
+    // Each footfall has its own lane. Cross its outer edge to miss just
+    // that pulse, or change sides to escape both. Pause before each beat.
+    for(const controlled of [false,true])for(let mask=0;mask<4;mask++){
+      const w=controlled?encounter(id,{playerId:id}):opening();
+      const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
+      if(controlled){
+        w.phase='playing';b.cooldown=10;b.stats.speed=0;
+        b.x=a.x+move.engage;b.z=a.z;
+        advance(w,1,{...neutral,attack:true});
+      }
+      assert.deepEqual(a.strikes.map(s=>[s.time*24,s.offset]),[[26,-.18],[45,.18]]);
+      const first=Math.round(a.stats.damage*.3);
+      assert.deepEqual(a.strikes.map(s=>s.damage),[first,a.stats.damage-first]);
+      let hp=b.hp;
+      for(const [i,strike] of a.strikes.entries()){
+        const contact=mask&(1<<i);
+        const side=Math.sign(strike.offset)*move.halfWidth*(contact?1:-1);
+        if(controlled)b.z=a.z-side;
+        else b.x=a.x-side;
+        while(a.age+1/60<strike.time)advance(w,1);
+        assert.equal(b.hp,hp);
+        w.phase='paused';
+        const frozen=JSON.stringify(w);advance(w,60);
+        assert.equal(JSON.stringify(w),frozen);
+        w.phase='playing';advance(w,1);
+        if(contact)hp-=strike.damage;
+        assert.equal(b.hp,hp);
+        assert.equal(a.hitDone,i===1);
+        advance(w,5);assert.equal(b.hp,hp);
+      }
+    }
+    for(const i of [0,1]){
+      const w=opening(),strike=w.enemy.strikes[i];
+      while(w.enemy.age+2/60<strike.time)advance(w,1);
+      const hp=w.player.hp;
+      advance(w,1,{...neutral,dodge:true,x:1});
+      advance(w,4);
+      assert.equal(w.enemy.strike,i+1);
+      assert.equal(w.player.hp,hp);
+    }
+  }
   if(id==='ash_husk'){
     // Step through all eight hit/whiff patterns on the 60 Hz simulation.
     // A premature contact, duplicated tap or shifted final share must fail.

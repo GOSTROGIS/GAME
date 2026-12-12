@@ -16,7 +16,7 @@ function actor(kind,x,z,stats) {
     spent+=damage;
     return {time,damage,offset};
   });
-  strikes.push({time:stats.impact,damage:stats.damage-spent,offset:0});
+  strikes.push({time:stats.impact,damage:stats.damage-spent,offset:stats.finalOffset??0});
   return {kind,x,z,strikes,strike:0,angle:kind==='player'?Math.PI/2:-Math.PI/2,stats,hp:stats.hp,stamina:stats.stamina,
     clip:'Idle',age:0,version:0,hitDone:false,cooldown:0,evade:0,evadeCooldown:0,dx:0,dz:0};
 }

@@ -1,5 +1,5 @@
 {
-  "revision": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
+  "revision": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5499,6 +5499,72 @@
       "studio": {
         "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
         "timestamp": 1797097423
+      }
+    },
+    "cast/dell_oriel": {
+      "model": "work/actor-drafts/cast/dell_oriel/dell-oriel.glb",
+      "bytes": 14056964,
+      "sha256": "665ee09567a705fafe6091f17886d60da584bfda6d676506b21c38d849c67fc7",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
+        "timestamp": 1797098605
+      }
+    },
+    "cast/runa_folden": {
+      "model": "work/actor-drafts/cast/runa_folden/runa-folden.glb",
+      "bytes": 9338308,
+      "sha256": "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
+        "timestamp": 1797098605
+      }
+    },
+    "cast/ivo_nesset": {
+      "model": "work/actor-drafts/cast/ivo_nesset/ivo-nesset.glb",
+      "bytes": 11808968,
+      "sha256": "3d11792780e2d72d83f866f3062500df213665fd890e9c7d31ffda107130dadc",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
+        "timestamp": 1797098605
+      }
+    },
+    "bestiary/margin_nibbler": {
+      "model": "work/actor-drafts/bestiary/margin_nibbler/margin-nibbler.glb",
+      "bytes": 8504148,
+      "sha256": "74b36b2f506756ae5133af68e4e22465e56b44860cf7fe4cb1b2fd369ee3667a",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
+        "timestamp": 1797098605
+      }
+    },
+    "bestiary/chapel_echo": {
+      "model": "work/actor-drafts/bestiary/chapel_echo/chapel-echo.glb",
+      "bytes": 5418668,
+      "sha256": "3daf2d4ea1bf0772f4aadfd83971d9c9af671f986708d77ad05d6f2777b9c12e",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
+        "timestamp": 1797098605
+      }
+    },
+    "bestiary/organ_pipe_viper": {
+      "model": "work/actor-drafts/bestiary/organ_pipe_viper/organ-pipe-viper.glb",
+      "bytes": 11917820,
+      "sha256": "8e0d63eebfe846220adc32d782781f807e82ee3f04fde4e015f6074f66384092",
+      "view": "render",
+      "webgl": true,
+      "studio": {
+        "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
+        "timestamp": 1797098605
       }
     }
   }

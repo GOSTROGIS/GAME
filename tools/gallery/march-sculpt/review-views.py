@@ -50,6 +50,9 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         "inder_clay": 1.915,
         "anis_bask": 1.89,
         "hett_sorn": 1.913,
+        "runa_folden": 1.68,
+        "ivo_nesset": 1.908,
+        "dell_oriel": 1.895,
         "keir_cobb": 1.901,
         "zera_wicklow": 1.85,
         "nima_cinder": 1.817,
@@ -397,6 +400,35 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.071 if name != "combat" else 0.28))
             * 3
         )
+    if path.name == "chapel_echo":
+        a = {"front": 0, "side": 2.266, "rear": 3.836, "combat": 1.163}[name]
+        c.data.ortho_scale = 3.291
+        p = Vector((-0.081, 0.153, 1.323))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.194 if name != "combat" else 0.362))
+            * 3
+        )
+    if path.name == "margin_nibbler":
+        a = {"front": -0.614, "side": -1.57, "rear": 3.396, "combat": 0.79}[name]
+        p = Vector((-0.085, -0.092, 0.457))
+        c.data.ortho_scale = {
+            "front": 1.858,
+            "side": 1.995,
+            "rear": 1.526,
+            "combat": 1.984,
+        }[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.206 if name != "combat" else 0.44))
+            * 3
+        )
+    if path.name == "organ_pipe_viper":
+        a = {"front": 0.895, "side": 1.57, "rear": 3.36, "combat": -0.78}[name]
+        z = {"front": 0.219, "side": 0.182, "rear": 0.277, "combat": 0.26}[name]
+        p = Vector((0, 0, 0.946))
+        c.data.ortho_scale = 2.73
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "ventwing_rook":
         a = {"front": 0.931, "side": 1.57, "rear": 3.14, "combat": -0.81}[name]
         z = {"front": 0.156, "side": 0.133, "rear": 0.167, "combat": 0.238}[name]

@@ -4,6 +4,12 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
+| Dell Oriel | factionless | oriel.py | Head and Implement |
+| Runa Folden | factionless | folden.py | Head and Tray |
+| Ivo Nesset | factionless | nesset.py | Head and Implement |
+| Margin Nibbler | enemy | nibbler.py | Head and Tail.3 |
+| Chapel Echo | enemy | echo.py | Head and Rib.3 |
+| Organ Pipe Viper | enemy | viper.py | Head and Segment.9 |
 | Zera Wicklow | factionless | wicklow.py | Head and Implement |
 | Hett Sorn | factionless | sorn.py | Head and Wedge |
 | Nima Cinder | factionless | nima.py | Head and Case |
@@ -158,6 +164,12 @@ Keep the restored Alma Tern blend in the factionless folder for the portrait top
 
 | Attack study | Contact and recovery |
 | --- | --- |
+| [Dell Oriel](../../../docs/animation/dell-oriel.gif) | Both palms hold the press as it rises to the shoulder and drives forward at 32. |
+| [Runa Folden](../../../docs/animation/runa-folden.gif) | Wax flies over the tray rim. Follow the first drop to the target at 39. The taper lights in Victory. |
+| [Ivo Nesset](../../../docs/animation/ivo-nesset.gif) | Ivo taps the short pipe and the expanding resonance crosses the target at 37. |
+| [Margin Nibbler](../../../docs/animation/margin-nibbler.gif) | The collar lifts in a wave before takeoff at 26. The bite lands at 34 and the backward hop starts at 46. |
+| [Chapel Echo](../../../docs/animation/chapel-echo.gif) | The two rings touch down at 26 and 45 on opposite sides of center. |
+| [Organ Pipe Viper](../../../docs/animation/organ-pipe-viper.gif) | The tallest pipe sounds at 7 and a shorter pipe answers at 20, before the strike at 34. |
 | [Zera Wicklow](../../../docs/animation/zera-wicklow.gif) | Follow the arc of ink as it crosses the target at 35. |
 | [Hett Sorn](../../../docs/animation/hett-sorn.gif) | The wedge passes behind him at 22 and scatters twelve chips on the downswing at 34. |
 | [Nima Cinder](../../../docs/animation/nima-cinder.gif) | The brass case swings and a plume of frost reaches the target at 33. |
@@ -302,11 +314,11 @@ for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
+for actor in dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
 done
-for actor in ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
+for actor in margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
     "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
 done

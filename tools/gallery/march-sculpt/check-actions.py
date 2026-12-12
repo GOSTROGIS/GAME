@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "runa_folden": (106, 40, 66, 20, 78, 58),
+    "dell_oriel": (106, 34, 62, 20, 82, 66),
+    "margin_nibbler": (86, 28, 66, 17, 68, 49),
+    "ivo_nesset": (108, 38, 70, 20, 92, 55),
+    "organ_pipe_viper": (104, 40, 76, 21, 82, 58),
+    "chapel_echo": (112, 42, 72, 20, 78, 64),
     "nima_cinder": (104, 36, 56, 18, 74, 54),
     "zera_wicklow": (112, 40, 64, 21, 88, 63),
     "keir_cobb": (126, 38, 50, 22, 86, 61),
@@ -138,6 +144,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "runa_folden",
+    "dell_oriel",
+    "margin_nibbler",
+    "organ_pipe_viper",
+    "ivo_nesset",
     "nima_cinder",
     "zera_wicklow",
     "keir_cobb",
@@ -261,6 +272,9 @@ else:
 
 
 grips = {
+    "ivo_nesset": [("Hand.1", "Implement")],
+    "runa_folden": [("Hand.1", "Tray"), ("Hand.-1", "Tray")],
+    "dell_oriel": [("Hand." + s, "Implement") for s in ("-1", "1")],
     "nima_cinder": [("Hand.1", "Book"), ("Case", "Bulb")],
     "zera_wicklow": [("Hand.-1", "Implement")],
     "keir_cobb": [("Spine", "Pack")],
@@ -431,6 +445,12 @@ def sample(frame):
                 assert low > 0.001
             else:
                 assert low < 0.001
+        elif (
+            actor == "margin_nibbler"
+            and name == "Attack"
+            and (26 <= frame <= 41 or 46 <= frame <= 56)
+        ):
+            assert low > 0.001, (name, frame, low)
         elif actor == "ventwing_rook" and name == "Attack" and 19 <= frame <= 53:
             assert low > 0.001
         elif actor == "glaze_needle" and (
@@ -545,6 +565,98 @@ for name, count in timings.items():
         if max(distance(f[bone], first[bone]) for f in frames) > 0.001
     }
     assert "Head" in moving, (name, moving)
+    if actor == "ivo_nesset":
+        if name != "Move":
+            assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
+        if name in ("Idle", "Victory", "Attack"):
+
+            def path(bone):
+                return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+            def point(bone, xyz):
+                mat = path(bone)
+                return (mat @ np.linalg.inv(mat[0]) @ [*xyz, 1])[:, :3]
+
+            # The carrying arm keeps the sling pivot against the shoulder.
+            pivot = (0.146, -0.083, 1.556)
+            assert (
+                np.abs(point("Implement", pivot) - point("Spine", pivot)).max() < 0.0001
+            )
+            pad = point("Index.-1", (0.1084384, -0.27092991, 1.35331665))
+            rim = point("Implement", (0.119, -0.247, 1.435))
+            taps = {"Attack": [12, 22], "Idle": [29, 46], "Victory": [20]}[name]
+            assert np.abs(pad[taps] - rim[taps]).max() < 0.0001
+            if name == "Attack":
+                first_ring = path("Chime.0")
+                assert (
+                    np.linalg.norm(first_ring[37, :3, 3] - [0, -1.49, 1.256]) < 0.0001
+                )
+                assert np.linalg.norm(first_ring[37, :3, 0]) > 0.99
+                for i in range(3):
+                    echo = path("Chime." + str(i))
+                    assert (
+                        np.linalg.norm(echo[37 + 3 * i, :3, 3] - [0, -1.49, 1.256])
+                        < 0.0001
+                    )
+            else:
+                mouse = path("Mouse")
+                assert (
+                    np.max(mouse[:, 2, 3]) > 0.11
+                    and max(np.linalg.norm(mouse[:, :3, 0], axis=1)) > 0.999
+                )
+
+    if actor == "organ_pipe_viper" and name == "Attack":
+
+        def joints(b):
+            return np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+        head = joints("Head")[:, :3, 3]
+        assert head[:, 1].argmin() == 34
+        assert abs(head[34, 0]) < 0.001 and head[34, 1] < -1.84
+        assert 0.74 < head[34, 2] < 0.78 and head[20, 2] > 1.33
+        for n, onset, release in (("Bass bell", 7, 14), ("Treble bell", 20, 25)):
+            width = np.linalg.norm(joints(n)[:, :3, 0], axis=1)
+            assert np.array_equal(
+                np.flatnonzero(width > 1.66), np.arange(onset, release + 1)
+            )
+        base = joints("Segment.36")[:, :3, 3]
+        assert np.max(np.abs(base - base[0])) < 0.0001
+        fork = np.linalg.norm(joints("Tongue")[:, :3, 0], axis=1)
+        assert fork[7] > 0.62 and fork[34] < 0.24
+
+    if actor == "chapel_echo" and name == "Attack":
+        from math import sin, cos
+
+        for i, impact, side in [(3, 26, -1), (2, 45, 1)]:
+            motion = np.array([f["Rib.%d" % i] for f in frames]).reshape(-1, 4, 4)
+            centers = motion[:, :3, 3]
+            x, y, z = centers[impact]
+            fwd = x * sin(0.737) - y * cos(0.737)
+            lateral = x * cos(0.737) + y * sin(0.737)
+            print("Chapel pulse", i, centers[:, 2].argmin(), lateral, fwd, z)
+            assert centers[:, 2].argmin() == impact and abs(fwd - 1.607) < 0.001
+            assert abs(lateral - 0.17 * side) < 0.001 and abs(z - 0.149) < 0.001
+            widths = np.linalg.norm(motion[:, :3, 0], axis=1)
+            assert widths[impact] > widths[impact - 10] + 0.074
+    if actor == "runa_folden":
+        flame = np.array([f["Taper"] for f in frames]).reshape(-1, 4, 4)
+        visible = np.linalg.norm(flame[:, :3, 0], axis=1)
+        assert visible[0] < 0.001
+        if name == "Victory":
+            assert visible[37] > 0.95 and visible[-1] > 0.95
+        else:
+            assert visible.max() < 0.001
+        if name == "Attack":
+            assert all(f"Wax.{i}" in moving for i in range(14))
+            assert (
+                np.max(
+                    abs(
+                        np.array(frames[39]["Wax.0"]).reshape(4, 4)[:3, 3]
+                        - [0, -1.7, 1.07]
+                    )
+                )
+                < 0.002
+            )
     if actor == "nima_cinder":
 
         def poses(key):

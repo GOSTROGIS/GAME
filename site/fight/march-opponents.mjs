@@ -10,6 +10,12 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 // The optional final value sets a camera radius for long bodies and tails.
 // A ring hits in all directions. Unmarked attacks sweep forward.
 const moves = {
+  dell_oriel: [32, 1.71, 0, 2.28, 'The press rises over one shoulder. Keep clear of its broad edge.', .71],
+  runa_folden: [39, 2.52, 0, 2.07, 'She crouches behind the wicker tray. Step out of the wax spray.', .78],
+  ivo_nesset: [37, 2.16, 0, 2.24, 'He taps the short pipe. Move aside as the brass rings unfold.', .67],
+  margin_nibbler: [34, 2.56, 0, 1.28, 'The paper fringe lifts in a wave. Sidestep the leap.', .51],
+  chapel_echo: [45, 2.09, 42.23, 2.68, 'Two footfalls, two ripples. Keep moving until the echo fades.', .93],
+  organ_pipe_viper: [34, 2.77, 0, 1.92, 'The long pipe sounds first. Sidestep when the short pipe answers.', .47],
   zera_wicklow: [35, 2.23, 0, 2.22, 'The ink-stained fingers rise. Step clear of the black arc.', .67],
   hett_sorn: [34, 2.44, 0, 2.27, 'He rocks the wedge back. Step clear of the wood chips.', .69],
   nima_cinder: [33, 2.58, 0, 2.18, 'The brass case swings. Step out of the frost plume.', .65],
@@ -115,7 +121,11 @@ const moves = {
 // Light contacts before the main strike. Frame, damage share and lateral
 // displacement in local yard units. Turning either actor rotates the lanes.
 const flurries = {
-  slag_tapper: [[18,.2,-.52],[35,.2,.52]]
+  slag_tapper: {grazes:[[18,.2,-.52],[35,.2,.52]]},
+  chapel_echo: {
+    grazes:[[26,.3,-.18]], finalOffset:.18,
+    response:'Change direction. The second ripple lands on the other side.'
+  }
 };
 
 function catalogKey(id,group){
@@ -136,7 +146,11 @@ export function yardEntry(row, group, model, review, ledger, revision) {
     [Math.round(frames.Attack*.55),1.8,0,2.16,'Step clear of the amber sweep.'];
   if (contact<1 || contact>=frames.Attack) throw Error('Review impact frame for '+key);
   let previous=0,remaining=1;
-  const grazes=(legacy?.grazes??flurries[row.id])?.map(([frame,share,offset=0])=>{
+  const series=legacy??flurries[row.id];
+  const finalOffset=series?.finalOffset??0;
+  if(!Number.isFinite(finalOffset)||(finalOffset!==0&&!(typeof shape==='number'&&shape>0)))
+    throw Error('Offset contact requires a lane for '+key);
+  const grazes=series?.grazes?.map(([frame,share,offset=0])=>{
     if(!Number.isInteger(frame)||frame<=previous||frame>=contact||!(share>0&&share<remaining))
       throw Error('Review flurry for '+key);
     if(!Number.isFinite(offset)||(offset!==0&&!(typeof shape==='number'&&shape>0)))
@@ -147,11 +161,11 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   });
   const pool = shape === 'ring';
   const halfWidth = pool ? undefined : shape;
-  const brief = cue+' '+(grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each tap.' : halfWidth ? 'The gold lane locks when the attack begins.' :
+  const brief = cue+' '+(grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each strike.' : halfWidth ? 'The gold lane locks when the attack begins.' :
     pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
-    viewRadius,grazes,response:legacy?.response,
+    viewRadius,grazes,finalOffset,response:series?.response,
     engage:reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
     frames, sha256:model.sha256,
     url:'https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+revision+'/actor-production/'+model.model

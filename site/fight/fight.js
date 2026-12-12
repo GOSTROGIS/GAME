@@ -45,7 +45,7 @@ let world=fresh(),ready=false,shown='',selectFighter;
 const sound=find('sound');
 const whistle=createWhistle(sound,()=>world);
 function describe(){
-  sound.hidden=world.opponent!=='kilnwhistle_runner';
+  whistle.select(world.opponent);
   const {player:p,enemy:e}=world;
   find('player-name').textContent=p.stats.name;
   find('player-variants').hidden=!p.stats.anatomy;

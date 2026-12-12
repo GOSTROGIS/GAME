@@ -1298,5 +1298,83 @@
       "combat": "cf2b7cd0d211868dde08af95701133ceff2a8a9bf691f21f089edbce513f246b"
     },
     "sheetSha256": "64845b6cc33624caf04c9d51cb1fa72a117308a7898c17375aef5813e3ab9801"
+  },
+  "cast/dell_oriel": {
+    "sha256": "665ee09567a705fafe6091f17886d60da584bfda6d676506b21c38d849c67fc7",
+    "portraitSha256": "dbf88e364c9e2f4ed900c5c9c6ad160489703ed08750a3c9d220283c163b93fa",
+    "silhouette": "A fluted collar and two hands on the press frame the head and chest. Dell lifts the press to one shoulder and drives forward at 32.",
+    "rear": "The tied press projects beyond the sleeves in profile. Red cord follows the board as it moves.",
+    "views": {
+      "study": "5ded514fe12ecb9c5e0eae164c14475ac6c35e23f805d6825e12515e6fc4ef1c",
+      "side": "092c6c9fa44edcf24cf80c356fea3c69c9e3ae28dd7c75830d9c90df00419fcc",
+      "rear": "0b3a4d36190f83d3d21a5459cd4104c23e74334bdc79bd22a5f41a30a20bd827",
+      "combat": "39b253ea62ddb6ad560231264f6713d30de442bf2232af0f1fefc15aded0a696"
+    },
+    "sheetSha256": "30d3a56c520b03f9acd81bd837100381a881152f8bca1fc675923d169926e518"
+  },
+  "cast/runa_folden": {
+    "sha256": "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8",
+    "portraitSha256": "6eff324ee9ade9f52abdee99918946b4c33891985ad40af390b46720ba633d77",
+    "silhouette": "A wax-spotted hood shades the eyes. Runa crouches behind a wicker tray before the wax spray at 39.",
+    "rear": "The hood falls over the shoulders and the tray rim is visible in profile.",
+    "views": {
+      "study": "8634ed792a73edf6c12bfc3072fe8aaecf5cf2a42ee98433eedad827c6f01646",
+      "side": "69a2b3fb336662b8d1502a8c1b9efa3a7e84109d297ec16033ef9397b9e6d034",
+      "rear": "e28d03f539a3749ece3e6404682d14b0dd6ec268b7591fbf4ee54beb5a379491",
+      "combat": "ed08527d6c6ce0a4e72f9db68e755531927ffdc9eca211c3c7867bba727dd940"
+    },
+    "sheetSha256": "4ffe4fe1039cd5cae2e2f98cd86233c9ca37c65748190b019f4689203fd23f02"
+  },
+  "cast/ivo_nesset": {
+    "sha256": "3d11792780e2d72d83f866f3062500df213665fd890e9c7d31ffda107130dadc",
+    "portraitSha256": "b640e31dd5dd2dc544d431cbafea534e7e272eaf1956eaa97549b2e819349028",
+    "silhouette": "Long fingers tap the paired tuning pipes. The brass resonance reaches the target at 37.",
+    "rear": "The long coat frames the sling and the pipes stay together through the turn.",
+    "views": {
+      "study": "8cf21d034fc59a466fd7da3ce2850feb4972c464beb4cad5bef931f6f1eb2358",
+      "side": "aa42a59607a939900d06e618f8308a7513f9a55d0cbdf5f9a78b3c684acaca4f",
+      "rear": "91f527456b1b331317c7a3d43731eda27b851585dcf12d7d031ce66522c3a942",
+      "combat": "7b53f327a5d567092665bfd297bc63164672018c6996149175704fd45ea94a2b"
+    },
+    "sheetSha256": "196138bf7d34a49a8bdca2f950afe131541b0ddcb0fc7302430eb00dcd42d72e"
+  },
+  "bestiary/margin_nibbler": {
+    "sha256": "74b36b2f506756ae5133af68e4e22465e56b44860cf7fe4cb1b2fd369ee3667a",
+    "portraitSha256": "cdf8f0aae9d5116271d2db7ae34c0c7e88c6870eb41eb484950893767b7fc0cb",
+    "silhouette": "The ink-speckled muzzle rises between cupped ears. Leaves of the paper collar stand up in sequence before the leap at 26 and the bite at 34.",
+    "rear": "The ringed tail curls around a rounded haunch. The folded paper sits in two layers behind the ears.",
+    "views": {
+      "study": "cdfd7ce494cf104166f9e91d76548b2ab4757b68bf6c81a9a466ba18dc18c92a",
+      "side": "d6e06805643e450035354fe4b67f63186607c63ee600309c3d15d6a9942d10d1",
+      "rear": "eb6ffbc88f1685f458c6b4d7ce92d6af462f725fddb21a0c0c7facd0a36a3eb9",
+      "combat": "cb0f59f4b3cf7bffa15d6ff7df9f5c3698ab2acae670fda27d0c86c02f605bb3"
+    },
+    "sheetSha256": "aa06052678876bec37404e084ff4fe2af424c70826ef35934c7156c27c49b327"
+  },
+  "bestiary/chapel_echo": {
+    "sha256": "3daf2d4ea1bf0772f4aadfd83971d9c9af671f986708d77ad05d6f2777b9c12e",
+    "portraitSha256": "088e5151cde33048368ee5d348b676975e15bd25dd59889676ef6b27a3959dce",
+    "silhouette": "There is no face inside the choir hood. The rings open out in two distinct pulses at 26 and 45.",
+    "rear": "Shredded layers trail from the empty hood with concentric ripples passing through them.",
+    "views": {
+      "study": "89726b62094317059b14495bf8b486834a05d0f76c7cc9229f59017e424e4403",
+      "side": "5f2949dedbba9fc97a258bb2a7e5866de8c6630e4072b2da9cb4113a5dac1c6d",
+      "rear": "e0a74385ffa5934181252ebc7f43a492d93b018b9ebf279ea167e7f9cd8acfdf",
+      "combat": "6d378b4284e23b4748a1ea29a3811530df403037c31de5d7da6fe09dac0c4384"
+    },
+    "sheetSha256": "fd13aa9337a0f45bac371cb6bb3df5e2b02991a82d142144c7b4ec09df6ab39f"
+  },
+  "bestiary/organ_pipe_viper": {
+    "sha256": "8e0d63eebfe846220adc32d782781f807e82ee3f04fde4e015f6074f66384092",
+    "portraitSha256": "3f26f7d1787287419e32cdee4809dd4f299b56de62bb2a8c9b4483eb33f152a9",
+    "silhouette": "The long and short brass bells signal at 7 and 20. The raised head darts down the center at 34.",
+    "rear": "The pipes rise to different heights on the back and the curved spine tapers to a tail.",
+    "views": {
+      "study": "9f2d1a4309459ff63942fca6e558cf3af64f6b9b5d5d2cfa3a5e2a446563bbba",
+      "side": "94757f8dfffe5e945d0f376400fd076ffcb42cb5c943f7084faa911e453def14",
+      "rear": "8e3e42ba9f797620c15c2db5584c1ff50f62d25d2b97b1a10d41e86d2c0cc4db",
+      "combat": "d160c23c5dce7b6c5e756aefa272f367c260846a66dc4e12baf4cbda4b529df7"
+    },
+    "sheetSha256": "94815ba323b023e5bbae204e33ebfc677455e8bdee22a18c8247df516a10b390"
   }
 }

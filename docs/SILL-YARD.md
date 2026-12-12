@@ -16,9 +16,11 @@ Under **Stats · Growth**, choose **Practice** to set all six ranks immediately.
 
 [Inspect the Cinderward impact frames](yard-cinderward.jpg). Each panel shows the last contact of a single attack. Slag Tapper’s damage includes both early hits.
 
-### Porcelain whistle
+### Pipe warnings
 
 Choose [Kilnwhistle Runner as your opponent](https://gostrogis.github.io/GAME/fight/?player=anis_bask&opponent=kilnwhistle_runner). Watch the four pairs of ribs flare in sequence. Cross the lane on the fourth flash before the Runner lowers its head. The optional **Sound off** button enables a rising whistle with each flash. The yard remembers the setting in this browser. The warning stays visible with sound disabled.
+
+Against the [Organ Pipe Viper](https://gostrogis.github.io/GAME/fight/?player=ivo_nesset&opponent=organ_pipe_viper), the long brass pipe sounds a low G on frame 7. The short pipe answers a fifth higher on frame 20. Sidestep on that answer, before the straight lunge lands on frame 34. Both opponents share the same sound preference. [Compare the two warnings and the lunge](yard-viper.jpg).
 
 [Compare the Runner’s impact with five other Cinderward attacks](yard-kiln.jpg). Each image shows the frame that deals damage at 24 fps.
 
@@ -29,6 +31,12 @@ Choose [Kilnwhistle Runner as your opponent](https://gostrogis.github.io/GAME/fi
 [Play as Hett Sorn against the Cinder Sieve Worm](https://gostrogis.github.io/GAME/fight/?player=hett_sorn&opponent=cinder_sieve_worm). The worm rears up and the teeth close over the furnace. Watch the head as it drops. The curl of the tail stays close to the floor.
 
 [Compare all eight impacts](yard-furnace.jpg) with the [Blender action studies](../tools/gallery/march-sculpt/README.md).
+
+## Hollow Abbey
+
+[Play the Margin Nibbler against Chapel Echo](https://gostrogis.github.io/GAME/fight/?player=margin_nibbler&opponent=chapel_echo). The first ripple touches down on frame 26 and the second on frame 45. The lane shifts after the first contact. Each ripple can miss independently. [Compare the two contacts](yard-echo.jpg).
+
+[Compare the six Abbey attacks](yard-abbey.jpg) at impact. For Chapel Echo the image shows the second ripple. The [motion studies](../tools/gallery/march-sculpt/README.md) include both.
 
 ## Bring a reviewed fighter into the yard
 

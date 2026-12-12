@@ -109,6 +109,17 @@
       "Yield": 56
     }
   },
+  "3daf2d4ea1bf0772f4aadfd83971d9c9af671f986708d77ad05d6f2777b9c12e": {
+    "key": "bestiary/chapel_echo",
+    "frames": {
+      "Idle": 112,
+      "Move": 42,
+      "Attack": 72,
+      "Hit": 20,
+      "Victory": 78,
+      "Yield": 64
+    }
+  },
   "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f": {
     "key": "bestiary/chimney_kite",
     "frames": {
@@ -263,6 +274,17 @@
       "Yield": 64
     }
   },
+  "74b36b2f506756ae5133af68e4e22465e56b44860cf7fe4cb1b2fd369ee3667a": {
+    "key": "bestiary/margin_nibbler",
+    "frames": {
+      "Idle": 86,
+      "Move": 28,
+      "Attack": 66,
+      "Hit": 17,
+      "Victory": 68,
+      "Yield": 49
+    }
+  },
   "ad7abd2693105a636bfb199a16ab2ef6b737f02aa67fefe72927c991ad212e61": {
     "key": "bestiary/marshlight_midwife",
     "frames": {
@@ -316,6 +338,17 @@
       "Hit": 18,
       "Victory": 66,
       "Yield": 48
+    }
+  },
+  "8e0d63eebfe846220adc32d782781f807e82ee3f04fde4e015f6074f66384092": {
+    "key": "bestiary/organ_pipe_viper",
+    "frames": {
+      "Idle": 104,
+      "Move": 40,
+      "Attack": 76,
+      "Hit": 21,
+      "Victory": 82,
+      "Yield": 58
     }
   },
   "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4": {
@@ -670,6 +703,17 @@
       "Yield": 56
     }
   },
+  "665ee09567a705fafe6091f17886d60da584bfda6d676506b21c38d849c67fc7": {
+    "key": "cast/dell_oriel",
+    "frames": {
+      "Idle": 106,
+      "Move": 34,
+      "Attack": 62,
+      "Hit": 20,
+      "Victory": 82,
+      "Yield": 66
+    }
+  },
   "708a1db0c0c888249f97369fc5a4f595f3dcc4ded5868762406444eca01b404e": {
     "key": "cast/deni_hush",
     "frames": {
@@ -855,6 +899,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 52
+    }
+  },
+  "3d11792780e2d72d83f866f3062500df213665fd890e9c7d31ffda107130dadc": {
+    "key": "cast/ivo_nesset",
+    "frames": {
+      "Idle": 108,
+      "Move": 38,
+      "Attack": 70,
+      "Hit": 20,
+      "Victory": 92,
+      "Yield": 55
     }
   },
   "81fb0884a8bbd42e4e2ecf83e4c165e028a4f0049f29a2307d9b06e16fe794ba": {
@@ -1130,6 +1185,17 @@
       "Hit": 20,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8": {
+    "key": "cast/runa_folden",
+    "frames": {
+      "Idle": 106,
+      "Move": 40,
+      "Attack": 66,
+      "Hit": 20,
+      "Victory": 78,
+      "Yield": 58
     }
   },
   "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8": {
