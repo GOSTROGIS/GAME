@@ -10,7 +10,7 @@ import { buildFrontierGuide, frontierFamilies } from './frontier-guide.mjs';
 import { readFile, writeFile, mkdir, copyFile, stat } from 'node:fs/promises';
 import { resolve, dirname, extname } from 'node:path';
 import { createHash } from 'node:crypto';
-import sharp from 'sharp';
+import {renderWebp,saveImageLedger} from './derived-webp.mjs';
 import { loadModelCatalog, publishModelCatalog } from './model-catalog.mjs';
 import { ORIGINS } from '../../src/data/character.js';
 import { CHARACTERS, FACTIONS, CHARACTER_RELATIONSHIPS } from '../../src/data/characters.js';
@@ -55,7 +55,7 @@ async function image(source, required = false) {
   const name = createHash('sha256').update(source).digest('hex').slice(0,16) + '.webp';
   const path = `images/${name}`;
   await mkdir(resolve(out, 'images'), {recursive:true});
-  await sharp(input).rotate().resize({width:1000, withoutEnlargement:true}).webp({quality:79, effort:4}).toFile(resolve(out,path));
+  await renderWebp(input, resolve(out,path), {resize:{width:1000, withoutEnlargement:true}}, {quality:79, effort:4});
   images.set(source, link(path));
   return images.get(source);
 }
@@ -203,4 +203,5 @@ await publishModelCatalog({root,out,base,yardPath,catalog:modelCatalog,compariso
 ]});
 await file('.nojekyll','');
 await file('manifest.json',JSON.stringify({factions:registers.length,registeredMembers:registers.length*54,factionless:marchPeople.length,genericEnemies:marchEnemies.length,plagueMutants:marchMutants.length,origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:cast.length-CHARACTERS.length,creatures:creatureCount,families:familyCount,models:Object.keys(modelCatalog.actors).length,quests:allQuests.length,images:images.size,base},null,2));
+await saveImageLedger();
 console.log(`Gallery built: ${cast.length} characters, ${creatureCount} forms, ${images.size} optimized images`);

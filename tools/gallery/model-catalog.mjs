@@ -2,7 +2,7 @@ import { beastAnatomy } from "../../site/fight/stats.mjs";
 import { cp,copyFile,mkdir,readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { dirname,resolve } from 'node:path';
-import sharp from 'sharp';
+import {renderWebp} from './derived-webp.mjs';
 import { build } from 'vite';
 
 export async function loadModelCatalog(root) {
@@ -34,7 +34,7 @@ export async function publishModelCatalog({root,out,base,yardPath,catalog,compar
   for(const {key} of entries){
     const fileName=key.replace('/','-')+'.webp';
     // The first tile in the pinned four-view sheet is the uncropped front render.
-    await sharp(resolve(dir,'views',fileName)).extract({left:0,top:0,width:480,height:480}).webp({quality:88}).toFile(resolve(fronts,fileName));
+    await renderWebp(resolve(dir,'views',fileName), resolve(fronts,fileName), {extract:{left:0,top:0,width:480,height:480}}, {quality:88});
     if(!comparisons.has(key)) throw Error('Missing art comparison for '+key);
   }
   const keys=new Set(entries.map(x=>x.key));
