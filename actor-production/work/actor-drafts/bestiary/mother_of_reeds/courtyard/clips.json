@@ -1,0 +1,50 @@
+{
+  "sha256": "7431bed2ffb172cbb585f38741c3a284605fbee1ee3a9b994c302fd08e90a1f8",
+  "joint": "Living_mask",
+  "stats": {
+    "Attack": [
+      10032,
+      11855,
+      14841,
+      11097
+    ],
+    "Hit": [
+      10866,
+      10354,
+      8062,
+      6185
+    ],
+    "Idle": [
+      7934,
+      5998,
+      7689,
+      7432
+    ],
+    "Move": [
+      12958,
+      11266,
+      11559,
+      11581
+    ],
+    "Victory": [
+      7773,
+      7464,
+      7716,
+      7123
+    ],
+    "Yield": [
+      11161,
+      12963,
+      13416,
+      13390
+    ]
+  },
+  "bones": 79,
+  "meshes": 15,
+  "sampledVertices": 34509,
+  "movedVertices": 2335,
+  "peakTravelInModelDiagonals": 0.014984068428924904,
+  "changedPixels": 686,
+  "modelPixels": 12525,
+  "animationClips": 6
+}
