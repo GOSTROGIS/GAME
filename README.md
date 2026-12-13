@@ -109,7 +109,7 @@ GAME/
 ├── apps/server/               Colyseus room, auth, persistence and telemetry
 ├── packages/shared/           Protocol, appearance, authority and save contracts
 ├── packages/content/          Canonical bestiary, atlas, habitat, placement and scene data
-├── design-system/             59 reference-only JSX/type/accessibility component triplets
+├── design-system/             60 reference-only JSX/type/accessibility component triplets
 ├── tools/worldgen/            Pinned deterministic GIS generation and committed derivatives
 ├── tools/assets/              Asset validation and production summaries
 ├── infra/                     PostgreSQL migration and server container

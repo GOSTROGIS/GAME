@@ -1,8 +1,8 @@
 # The Hollow March — Design System
 
 This directory supplies the shared typography, colour, spacing and motion
-tokens for The Hollow March. The root `styles.css` imports the four token
-sheets. Reference cards enter through `design-system/styles.css`.
+tokens for The Hollow March. Production imports these four sheets from the root `styles.css` in order,
+starting with colours and continuing through typography, spacing and effects. Reference cards enter through `design-system/styles.css`.
 
 ## Which interface is changing?
 
