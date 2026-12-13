@@ -1164,6 +1164,19 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             "combat": (-0.757, 0.339),
         }[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "mother_of_reeds":
+        p = Vector((-0.022, -0.04, 1.419))
+        c.data.ortho_scale = 3.18
+        a = {"front": 0, "side": 1.257, "rear": 2.878, "combat": -0.961}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.069 if name != "combat" else 0.236))
+            * 3
+        )
+    if path.name == "veksa_nine_masks":
+        p = Vector((0.127, -0.398, 1.578))
+        c.data.ortho_scale = 3.6
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.119)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

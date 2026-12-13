@@ -659,6 +659,17 @@
       "Yield": 58
     }
   },
+  "7431bed2ffb172cbb585f38741c3a284605fbee1ee3a9b994c302fd08e90a1f8": {
+    "key": "bestiary/mother_of_reeds",
+    "frames": {
+      "Idle": 116,
+      "Move": 44,
+      "Attack": 86,
+      "Hit": 22,
+      "Victory": 88,
+      "Yield": 74
+    }
+  },
   "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3": {
     "key": "bestiary/mound_knocker",
     "frames": {
@@ -1196,6 +1207,17 @@
       "Hit": 20,
       "Victory": 74,
       "Yield": 65
+    }
+  },
+  "f99d693e7a8746f2ced9f725c034aa1e11cd96ed7be030902ee55fc1a003f6af": {
+    "key": "bestiary/veksa_nine_masks",
+    "frames": {
+      "Idle": 112,
+      "Move": 46,
+      "Attack": 84,
+      "Hit": 22,
+      "Victory": 92,
+      "Yield": 78
     }
   },
   "d95d5c8fc2da5ed7cc1ee0a3ff1b9d8dec3836be7ed51390605164a2ef43a345": {

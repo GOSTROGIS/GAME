@@ -665,3 +665,12 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Paten Tortoise](../../../docs/animation/paten-tortoise.gif) | patentortoise.py | Head and Jaw |
 | [Vellum Tortoise](../../../docs/animation/vellum-tortoise.gif) | vellumtortoise.py | Head and Plaque.1.0 |
+
+### The Reed Coven
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Veksa Nine Masks](../../../docs/animation/veksa-nine-masks.gif) | veksa.py | Head and Jaw.4 |
+| [Mother Of Reeds](../../../docs/animation/mother-of-reeds.gif) | reeds.py | Head and Living mask |

@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "veksa_nine_masks": (112, 46, 84, 22, 92, 78),
+    "mother_of_reeds": (116, 44, 86, 22, 88, 74),
     "paten_tortoise": (108, 44, 92, 22, 82, 66),
     "vellum_tortoise": (124, 60, 81, 28, 104, 74),
     "mother_ossua": (124, 44, 82, 20, 98, 78),
@@ -275,6 +277,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "veksa_nine_masks",
+    "mother_of_reeds",
     "paten_tortoise",
     "vellum_tortoise",
     "mother_ossua",
@@ -536,6 +540,7 @@ else:
 
 
 grips = {
+    "veksa_nine_masks": [("Hand.-1", "Sceptre"), ("Hand.1", "Censer")],
     "mother_ossua": [("Hand.-1", "Pinch"), ("Hand.1", "Font")],
     "vathriel": [("Hand.1", "Register")],
     "maud_trefoil": [("Hand.1", "Bail"), ("Hand.-1", "Writs")],
@@ -4140,3 +4145,30 @@ for name, count in timings.items():
                 paten = np.linalg.inv(tortoise("Carapace")) @ tortoise(f"Rim.{i}")
                 assert np.ptp(paten[:, :3, 3], axis=0).max() < 1e-4
                 assert np.ptp(paten[:, :3, :3], axis=0).max() > 0.086
+
+    if actor == "mother_of_reeds":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        grip = np.linalg.inv(track("Crook")) @ track("Hand.-1")
+        assert np.max(abs(grip - grip[0])) < 0.0001
+        for s in (-1, 1):
+            wrist = np.linalg.inv(track(f"Sleeve.{s}")) @ track(f"Hand.{s}")
+            assert np.max(abs(wrist[:, :3, 3] - wrist[0, :3, 3])) < 0.0001
+            pivot = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(pivot[:, :3, 3] - pivot[0, :3, 3])) < 0.0001
+        if name == "Attack":
+            shadow = track("Shadow")
+            assert np.linalg.norm(shadow[26, :3, 0]) > 17
+            assert np.linalg.norm(shadow[0, :3, 0]) < 0.001
+            assert np.linalg.norm(shadow[56, :2, 3]) > 2.10
+            c = shadow[56, :3, 3]
+            for j in range(2):
+                tip = track(f"Knot.{j}.12")
+                assert np.argmax(tip[:, 2, 3]) == 56 and tip[56, 2, 3] > 1.2
+                assert np.linalg.norm(tip[56, :2, 3] - c[:2]) < 0.22
+                assert np.linalg.norm(tip[42, :2, 3] - c[:2]) > 0.54
+            assert track("Crook")[26, 2, 3] > 0.225
+            for i in range(8):
+                assert np.max(abs(track(f"Hem.{i}") - track(f"Hem.{i}")[0])) < 0.0001

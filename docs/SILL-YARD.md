@@ -222,6 +222,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-paten-tortoise.jpg) · [Player views](yard-paten-tortoise-players.jpg)
 
+## The Reed Coven
+
+[Veksa Nine Masks](animation/veksa-nine-masks.gif) · Watch the silent face as the other masks call out. The first shard reaches the lane on frame 44.
+
+[Mother Of Reeds](animation/mother-of-reeds.gif) · The roots pull tight on frame 56. Leave the shadow before they close.
+
+[Impact frames](yard-veksa-nine-masks.jpg) · [Player views](yard-veksa-nine-masks-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

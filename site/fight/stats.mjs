@@ -56,7 +56,10 @@ const fieldForms = {
   // Six hooves brace a narrow torso. The cope adds no armour.
   hexapod:'vathriel',
   // The stone font fused to her hips resists stagger but slows each step.
-  font:'mother_ossua'
+  font:'mother_ossua',
+  // Marsh reeds replace every bone. They flex under a blow, but the
+  // lighter frame gives up some health and striking force.
+  reeds:'mother_of_reeds'
 };
 for (const [form,ids] of Object.entries(fieldForms)) {
   for (const id of ids.split(' ')) forms.set(id,form);
@@ -104,6 +107,7 @@ rate('paired',4,2,-1,5);
 rate('grub',3,3,-1,5);
 rate('hexapod',3,0,2,3);
 rate('font',4,2,-2,3);
+rate('reeds',-1,2,1,-1);
 
 function actorId(actor){
   const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;

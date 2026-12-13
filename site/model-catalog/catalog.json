@@ -1,5 +1,5 @@
 {
-  "revision": "ebb703a86cf84fcb01fc46978495373bd8bc6b7b",
+  "revision": "b8dd32d1e69bc3556c5b8d84809f617c54e9ce5b",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -1674,25 +1674,25 @@
       }
     },
     "bestiary/mother_of_reeds": {
-      "model": "work/actor-drafts/bestiary/mother_of_reeds/mother-of-reeds-authored.glb",
-      "sha256": "76d7cda6ddc151d284a0b7bfe2d62699719153a1f138bceae3976749e08f8d80",
-      "bytes": 7613484,
+      "model": "work/actor-drafts/bestiary/mother_of_reeds/courtyard/model.glb",
+      "sha256": "7431bed2ffb172cbb585f38741c3a284605fbee1ee3a9b994c302fd08e90a1f8",
+      "bytes": 5971044,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796970918,
-        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
+        "commit": "b8dd32d1e69bc3556c5b8d84809f617c54e9ce5b",
+        "timestamp": 1797121660
       }
     },
     "bestiary/veksa_nine_masks": {
-      "model": "work/actor-drafts/bestiary/veksa_nine_masks/veksa-nine-masks-authored.glb",
-      "sha256": "a1110bb8f4428681f021d7d96bad1ed92e66d918449a57764d9687e527d915c0",
-      "bytes": 9616028,
+      "model": "work/actor-drafts/bestiary/veksa_nine_masks/courtyard/model.glb",
+      "sha256": "f99d693e7a8746f2ced9f725c034aa1e11cd96ed7be030902ee55fc1a003f6af",
+      "bytes": 24596700,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796970918,
-        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
+        "commit": "b8dd32d1e69bc3556c5b8d84809f617c54e9ce5b",
+        "timestamp": 1797121660
       }
     },
     "bestiary/kiln_thrall": {

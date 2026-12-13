@@ -78,6 +78,18 @@ export const legacyProfiles={
     move:[44, 2.177, 0, 1.43, 'The front plaque rattles. Circle toward the quiet plates.', .91],
     recovery:.93
   },
+  veksa_nine_masks:{
+    group:'bosses',catalog:'bestiary',name:'Veksa of the Nine Masks',region:'Dunmire',
+    training:{vigor:2,dexterity:2,resolve:1,focus:5},
+    move:[44, 3.58, 0, 3.22, 'The sceptre rises. Cross the gaze of the silent mask before the shards arrive.', .71],
+    recovery:.96
+  },
+  mother_of_reeds:{
+    group:'bosses',catalog:'bestiary',name:'Mother of Reeds',region:'Dunmire',
+    training:{vigor:2,endurance:1,resolve:4,focus:3},
+    move:[56, 2.87, -18, 2.86, 'The staff rises and roots circle your shadow. Step beyond the knot.', {radius:.76,engage:2.11}],
+    recovery:1.12
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

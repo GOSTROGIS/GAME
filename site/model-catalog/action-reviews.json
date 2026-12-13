@@ -376,5 +376,33 @@
       "combat": "035ca6d578b9fd356a6d1106fd6e747c221ae016f8ae35caf4b1ae5535a49f78"
     },
     "sheetSha256": "2d0a46b0abe65295d046e5570279afee4901d86d3d7d78923044a796a8e7511f"
+  },
+  "bestiary/veksa_nine_masks": {
+    "sha256": "f99d693e7a8746f2ced9f725c034aa1e11cd96ed7be030902ee55fc1a003f6af",
+    "portrait": "assets/bestiary/forms/reed-coven/veksa-nine-masks-v2.png",
+    "portraitSha256": "6c9791b7efef9934ef08bee0c84f48874fe19c99f932099c5a2f9ec378f82696",
+    "silhouette": "The silent mask sits between eight separate beaks. The sceptre clears the feet and the opposite arm holds the censer below the rings of the crown.",
+    "rear": "The side shows three depths of mask mounts and a spray of long reed leaves. Corded crossbars carry the upper pair. The bound toes spread beneath the thin shins.",
+    "views": {
+      "study": "6573aff143a9a54f68f55b31924668a2d9438e664dac4cbe2f1fead44490ca3c",
+      "side": "1d45343ee7b28b32011503d1eb7e1c953fe4b840139a1745b13319f4fd7ffa85",
+      "rear": "e6633dbe01d784b4412e9c2d9979e061036705a0e28a5a9d28b50e56046f1c1a",
+      "combat": "f1edeedc79c484643a1e2fc3ad9ec2bd4ebb8c3dc75819dded5db8deacd3e29b"
+    },
+    "sheetSha256": "275d8e2ebf3e52fa7238195a67dc6b1ee73b4e5e02b2feea9793b957755d165b"
+  },
+  "bestiary/mother_of_reeds": {
+    "sha256": "7431bed2ffb172cbb585f38741c3a284605fbee1ee3a9b994c302fd08e90a1f8",
+    "portrait": "assets/bestiary/forms/reed-coven/mother-of-reeds-v3.png",
+    "portraitSha256": "f35e565f491007c52b3f4026a873f50873d9346c7de0f74001d2c2bf6ff8bfbc",
+    "silhouette": "A hollow distended hood frames the suspended face. The outer hand clasps the reed crook beside a mask with hanging bells. The free fingers clear the loose roots.",
+    "rear": "Bundles cross at the laced waist, then release into the bell skirt. In profile there is daylight between the hood and the chimes. The long roots loop out behind both shoulders.",
+    "views": {
+      "study": "75eda765c495085d10c5733a4788351df9b9bfcc5247193c7a51bfa4782f3f4d",
+      "side": "3ed288d8812e7b39404c90ecb28b023e334b27a338b3f7a2ed14ccc36afcdda4",
+      "rear": "107c86b6a8e486a944f7b4706b223a33b97efd8b88efdac94b1c1048877d55a3",
+      "combat": "e340c34fed5af9f1520a0c651af88c431b292b6d0380aefaeb6ea7ada60984b8"
+    },
+    "sheetSha256": "084b2b5a89d0c741dc7ab387529cb49f3a0681f097dfe00a35a516ec4b389efc"
   }
 }

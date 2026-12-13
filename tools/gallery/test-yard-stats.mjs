@@ -133,6 +133,14 @@ test('register citizens, rolling companions and trained bosses use separate grow
   assert(hasBeastVariants('register/hearthworm'));
   assert(hasBeastVariants('register/sump_ox'));
   assert(!hasBeastVariants('register/mother_ossua'));
+  for(const boss of ['veksa_nine_masks','mother_of_reeds']){
+    assert(!hasBeastVariants('bestiary/'+boss));
+    assert.equal(battleStats(boss,{tier:4}).level,41);
+  }
+  assert.equal(battleStats('mother_of_reeds').anatomy.form,'reeds');
+  const options={custom:true,controlled:true,growth:{vigor:12,dexterity:5,focus:19}};
+  const queen=battleStats('veksa_nine_masks',options),warden=battleStats('bell-warden',options);
+  for(const key of ['hp','damage','poise','speed','attributes','level','loadLimit','stamina'])assert.deepEqual(queen[key],warden[key]);
   const font=battleStats('mother_ossua');
   assert.equal(font.anatomy.form,'font');
   assert(font.poise>battleStats('vathriel').poise);
