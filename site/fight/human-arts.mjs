@@ -61,10 +61,12 @@ function bindings(id,model,yaw){
     const lift=raised ? .38 : .72;
     bind('upper_arm.'+side,arm,lift);
     bind('forearm.'+side,elbow,raised ? .27 : .48);
-    if(elbow&&hand){
+    // Sera carries the crook with a transformed foot at shoulder height.
+    const grip=hand??find('shepherd_sleeve'+idx+'foot');
+    if(elbow&&grip){
       // An upward or level forearm must unfold as the shoulder lifts.
       // Measure flexion in the actor's facing plane, ignoring bone roll.
-      const wrist=position(hand).sub(position(elbow));
+      const wrist=position(grip).sub(position(elbow));
       const pitch=Math.atan2(Math.max(0,wrist.z),-wrist.y);
       const extend=Math.min(1,Math.max(0,(pitch-.48)/1.15));
       const joint=result.find(b=>b.bone===elbow);
