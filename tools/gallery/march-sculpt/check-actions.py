@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "reva_sinter": (118, 48, 86, 26, 96, 74),
     "sime_brockden": (112, 44, 76, 22, 88, 80),
     "merrit_knoxall": (120, 42, 82, 22, 94, 76),
     "gorse_waylan": (114, 46, 74, 24, 90, 78),
@@ -403,6 +404,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "reva_sinter",
     "sime_brockden",
     "merrit_knoxall",
     "gorse_waylan",
@@ -1472,6 +1474,24 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "reva_sinter":
+
+        def reva_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        cup = reva_track("Cup")
+        for s in (-1, 1):
+            grip = np.linalg.inv(cup) @ reva_track(f"Hand.{s}")
+            assert abs(grip - grip[0]).max() < 0.0001
+            if name == "Attack":
+                foot = reva_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            spray = reva_track("Cinder")
+            assert abs(spray[42, :3, 3] - [0, -2.18, 0.109]).max() < 0.001
+            assert np.linalg.norm(spray[42, :3, 0]) > 0.99
+            assert np.linalg.norm(spray[46, :3, 0]) < 0.001
+
     if actor == "sime_brockden":
         assert {"Brick", "Nose", "Whisker.1", "Paper"} <= moving
 

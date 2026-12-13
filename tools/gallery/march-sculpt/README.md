@@ -1140,3 +1140,7 @@ See each script for the source study and output arguments.
 ### The Warm Brick
 
 [Sime Brockden](../../../docs/animation/sime-brockden.gif) uses `sime.py`. Pass the destination GLB after `--` in Blender. Reimport it with `check-actions.py` and compare frame 38 of Attack with the Yard warning before pinning the export.
+
+### The Ninth Cup
+
+[Reva Sinter](../../../docs/animation/reva-sinter.gif) uses `revasinter.py`. Pass the destination GLB after `--` in Blender. Reimport it with `check-actions.py` and compare frame 42 of Attack with the Yard warning before pinning the export.

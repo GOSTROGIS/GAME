@@ -3915,6 +3915,17 @@
       "Yield": 62
     }
   },
+  "a3d6acfb8b9e7c804f2bfb0ef43a1d8f11cea1502b777b0d0daed78f7574e36b": {
+    "key": "register/reva_sinter",
+    "frames": {
+      "Idle": 118,
+      "Move": 48,
+      "Attack": 86,
+      "Hit": 26,
+      "Victory": 96,
+      "Yield": 74
+    }
+  },
   "c4aa4c352d313720fcf569559edffe64ee73c18479f5b121f5a6c9d59ea764c7": {
     "key": "register/rut_hyena",
     "frames": {

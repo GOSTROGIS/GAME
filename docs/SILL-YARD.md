@@ -750,6 +750,12 @@ Merrit jars the last breath of a furnace before the brickwork goes cold. One jar
 
 Sime used to slide a warm brick under the feet of the dying. One night the paper around it carried the missing hospice roll. He holds the parcel against his apron before pushing it straight out. Sidestep before the paper lifts on frame 38.
 
+## The Ninth Cup
+
+[Reva Sinter](animation/reva-sinter.gif) · [Four views](../site/model-catalog/views/register-reva_sinter.webp) · [Face study](reva-sinter-face.jpg)
+
+Nine children in Cinderward can sing the tune Reva used at feeding time. The hospice lists a pantry at her address and no children at all. Step across the narrow line as the milk leaves the cup. The sparks land on frame 42.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
