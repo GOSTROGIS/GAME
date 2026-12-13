@@ -292,6 +292,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-pritch-glass.jpg) · [Player views](yard-pritch-glass-players.jpg)
 
+## Candles at the burnt door
+
+[Dripping Marten](animation/dripping-marten.gif) · The tail flame bends towards the dash. Cross behind the marten before frame 38.
+
+[Bel Surn](animation/bel-surn.gif) · When Bel lifts the blue flame, leave the doorway before frame 51.
+
+[Impact frames](yard-dripping-marten.jpg) · [Player views](yard-dripping-marten-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

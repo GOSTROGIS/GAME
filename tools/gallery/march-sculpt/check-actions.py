@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "bel_surn": (96, 40, 84, 22, 88, 68),
+    "dripping_marten": (96, 28, 62, 18, 72, 56),
     "pritch_glass": (104, 32, 76, 22, 74, 58),
     "vellin_the_unwritten": (112, 38, 72, 22, 96, 64),
     "oathless_scion": (114, 38, 66, 20, 92, 74),
@@ -292,6 +294,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "bel_surn",
+    "dripping_marten",
     "vellin_the_unwritten",
     "pritch_glass",
     "oathless_scion",
@@ -570,6 +574,7 @@ else:
 
 
 grips = {
+    "bel_surn": [("Hand.-1", "Taper"), ("Hand.1", "Pan")],
     "vellin_the_unwritten": [("Hand.-1", "Chalk"), ("Hand.1", "Compass")],
     "pritch_glass": [("Hand.-1", "Implement"), ("Hand.1", "Strap"), ("Chest", "Pack")],
     "oathless_scion": [("Hand.-1", "Insignia"), ("Hand.1", "Dispatches")],
@@ -4637,3 +4642,46 @@ for name, count in timings.items():
                 < 0.0001
             )
             print("Unwritten road", tip[39])
+
+    if actor == "dripping_marten":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        base = track("Wick")[:, :3, 3]
+        brush = [track(f"Brush.{i}")[:, :3, 3] for i in range(7)] + [base]
+        for a, b in zip(brush, brush[1:]):
+            assert np.ptp(np.linalg.norm(a - b, axis=1)) < 0.0001
+        if name == "Attack":
+            axis = np.array([-0.927183855, -0.374606594, 0])
+            tip = track("Tongue")[:, :3, 3] - base
+            travel = track("Root")[:, :3, 3] @ axis
+            lean = tip @ axis
+            assert tip[0, 2] > 0.091 and tip[21, 2] < 0
+            assert lean[0] < 0.091 and lean[19] > 0.125
+            assert travel[:24].max() < 0.001 and travel[38] > 1.56
+            assert np.max(abs(track("Head")[38, :2, 3] @ axis[:2] - 2.278)) < 0.003
+            for s in (-1, 1):
+                for part in ("Fore", "Rear"):
+                    foot = track(f"{part}.{s}.Paw")[:, :3, 3]
+                    z = foot[23:40, 2]
+                    assert np.ptp(z) > 0.086
+        if name == "Yield":
+            assert np.linalg.norm(track("Wick")[-1, :3, 0]) < 0.25
+
+    if actor == "bel_surn":
+        for hand, prop in (("Hand.-1", "Taper"), ("Hand.1", "Pan")):
+            offsets = np.array(
+                [
+                    np.linalg.inv(np.array(f[hand]).reshape(4, 4))
+                    @ np.array(f[prop]).reshape(4, 4)
+                    for f in frames
+                ]
+            )
+            assert np.max(np.abs(offsets - offsets[0])) < 1e-5
+        if name == "Attack":
+            surge = np.array([f["Conflagration"] for f in frames]).reshape(-1, 4, 4)
+            width = np.linalg.norm(surge[:, :3, 0], axis=1)
+            assert width[46] < 0.001 and width[51] > 0.99 and width[62] < 0.001
+            assert abs(surge[51, 1, 3] + 1.696) < 0.001
+            assert frames[51]["Spark"][7] < -0.86

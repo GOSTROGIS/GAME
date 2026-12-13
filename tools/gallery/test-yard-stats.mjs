@@ -135,6 +135,12 @@ test('register citizens, rolling companions and trained bosses use separate grow
   assert(hasBeastVariants('register/hearthworm'));
   assert(hasBeastVariants('register/sump_ox'));
   assert(hasBeastVariants('register/hush_ape'));
+  assert(hasBeastVariants('register/dripping_marten'));
+  assert.equal(battleStats('register/dripping_marten').anatomy.form,'marten');
+  const bel=battleStats('register/bel_surn',{tier:4});
+  assert.equal(bel.level,41);
+  assert.equal(bel.anatomy,null);
+  assert(!hasBeastVariants('register/bel_surn'));
   assert(!hasBeastVariants('register/the_long_father'));
   const father=battleStats('the_long_father');
   assert(father.poise>battleStats('bell-warden').poise);

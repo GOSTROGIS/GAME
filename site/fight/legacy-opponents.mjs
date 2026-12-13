@@ -170,6 +170,17 @@ export const legacyProfiles={
     move:[39, 2.51, 0, 2.22, 'A dotted line curls around the compass. Sidestep before it straightens.', .47],
     recovery:.92
   },
+  dripping_marten:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Dripping Marten',region:'Smothered Kiln',
+    move:[38, 2.30, -68, .94, 'The blue flame bends against the wind. Cross behind the burning tail.', .43],
+    recovery:.66
+  },
+  bel_surn:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Bel Surn',region:'Smothered Kiln',
+    training:{vigor:2,endurance:1,strength:1,resolve:3,focus:3},
+    move:[51, 2.68, 0, 2.48, 'A blue taper rises over the bowl. Step away from the doorway before it fills.', .77],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

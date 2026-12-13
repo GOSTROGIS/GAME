@@ -1352,6 +1352,24 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
                 "combat": (-2.1, -3, 0.61),
             }[name]
         )
+    if path.name == "dripping_marten":
+        p = Vector((0.154, 0.048, 0.552))
+        c.data.ortho_scale = 2.427
+        a = {"front": 0, "side": -1.19, "rear": 3.256, "combat": -0.567}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.296 if name == "combat" else 0.078))
+            * 3
+        )
+    if path.name == "bel_surn":
+        p = Vector((0, -0.04, 0.942))
+        c.data.ortho_scale = 2.113
+        a = {"front": 0.04, "side": 1.54, "rear": 3.22, "combat": -0.63}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.056 if name != "combat" else 0.11))
+            * 3
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

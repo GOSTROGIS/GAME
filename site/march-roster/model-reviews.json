@@ -689,17 +689,17 @@
     "sheetSha256": "9544a49df22a0cefecb7c5288b11d043d37edbe23e851967e289ddcc56c3c18b"
   },
   "cast/amos_bracken": {
-    "sha256": "1ea4fe8cd6e7f4677e0ed3564f0340e95b3079b78995aff7eecc4749b62e2b0d",
+    "sha256": "2cae017027249a38dbd9dd66a619ff3d94ac899fef9c757a6e47772f35e2c31f",
     "portraitSha256": "a5d5d654720250326ba91fcba082c371b82458617b6a4d736fc67b2fdbbca986",
-    "silhouette": "Salt beard and lined brow above the raised glove. The jointed square opens fully as the elbow extends. Mirrored the visible cheek paint for the obscured side.",
-    "rear": "The crossed apron straps have distinct edges and a laced center. The roller and loops stand away from the split hem.",
+    "silhouette": "Loose hair sweeps across one brow and breaks at the edge of the beard.",
+    "rear": "The collar meets the nape behind the ear under uneven curls.",
     "views": {
-      "study": "dac76ce9aec94a8535b3ba1c748cc34bddb9783f25f94531843d136a8875db8d",
-      "side": "562b3ea947522d467636882b53ee25bcb91029244a6df24aa0e44d11935dfc36",
-      "rear": "2dd635a141a9ab7bd01660cdaae28ecf35460ccc76fc6a38a1d3f8a48df22b54",
-      "combat": "384c6321c388676c58897f9d60b641be0b81ae02b01ca1e79e0a8c372043136d"
+      "study": "af58d45126ecff19a8173a34a6fc556ea6145be5e88cffaf3f57c79de03454af",
+      "side": "c11bba2f875d52256040673ed4188be672d4731f877f29c4543a2ced3ab77d86",
+      "rear": "8c301d64cad52a6aed96f4fb4922e2fba302a16235f34b1f2e183a251c620e3d",
+      "combat": "2d150a9dfb7629d7db2a4dd781708183e94230531abd38497c463490b79da07c"
     },
-    "sheetSha256": "e7b6926ad9757a36ce8dbbb1e2586733e6c14ca35c48c4ae5eb6a2441c3497a7"
+    "sheetSha256": "fa7b50205e63dacf15ef89c8131fa5a91e8bb722bff7f7e3d04aa39d7741d73c"
   },
   "cast/tilla_dane": {
     "sha256": "0c8338db8f572edb06d0e97706412e05d90efba8240800a0422d7e1e7d745802",

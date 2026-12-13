@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        dripping_marten:['Blue flame','Candle flame','Candle heart','Chandler reflection','Beeswax','Cooling wax','Liquid wax'],
         grainshell:['Midnight grain','Hourglass','Inner chamber','Amber lip','Reflection.001','Gold sand','Sunlit sand','Old gold'],
         falsewater_camel:['Mineral glass','Mirage','Brine','Turquoise','Opaline','Spray','Sun glare','Calcite'],
         gilt_lamprey:['Hammered chalice','Gilded edge','Old solder','Gold pool','Conch enamel','Rosette','Pilgrim shell','Vermilion cross','Sanctuary linen','Seal pits','Seal rays','Wet folds','Cavity'],

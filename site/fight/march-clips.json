@@ -1407,7 +1407,7 @@
       "Yield": 38
     }
   },
-  "1ea4fe8cd6e7f4677e0ed3564f0340e95b3079b78995aff7eecc4749b62e2b0d": {
+  "2cae017027249a38dbd9dd66a619ff3d94ac899fef9c757a6e47772f35e2c31f": {
     "key": "cast/amos_bracken",
     "frames": {
       "Idle": 92,
@@ -2791,6 +2791,28 @@
       "Hit": 24,
       "Victory": 82,
       "Yield": 70
+    }
+  },
+  "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487": {
+    "key": "register/bel_surn",
+    "frames": {
+      "Idle": 96,
+      "Move": 40,
+      "Attack": 84,
+      "Hit": 22,
+      "Victory": 88,
+      "Yield": 68
+    }
+  },
+  "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50": {
+    "key": "register/dripping_marten",
+    "frames": {
+      "Idle": 96,
+      "Move": 28,
+      "Attack": 62,
+      "Hit": 18,
+      "Victory": 72,
+      "Yield": 56
     }
   },
   "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7": {

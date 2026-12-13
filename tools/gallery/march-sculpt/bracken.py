@@ -257,6 +257,11 @@ def windward(mesh, **options):
     for i in corners:
         mesh.vertices[i].co.y -= 0.0045
     eye_sculpt(mesh, **options)
+    for mat in bpy.data.materials:
+        if mat.name.startswith("Warm sclera"):
+            mat.diffuse_color = (0.25, 0.197, 0.151, 1)
+        if mat.name.startswith("Lid rose"):
+            mat.diffuse_color = (0.216, 0.103, 0.062, 1)
     for i in corners:
         mesh.vertices[i].co.y += 0.0045
 
@@ -276,8 +281,8 @@ with tempfile.TemporaryDirectory() as tmp:
         -0.102,
         1,
         False,
-        0.581,
-        0.00336,
+        0.553,
+        0.00313,
         landmarks=coords,
     )
 portrait_mesh = bpy.data.objects["Measured portrait"].data
@@ -303,7 +308,7 @@ cloth(
     front,
     lambda t, v: (lm[rim[round(t * 14)]][0], 1 - lm[rim[round(t * 14)]][1] + 0.006 * v),
 )
-sphere(loc(0, -0.016, 0.004), (0.083, 0.091, 0.117), night, 31)
+sphere(loc(0, -0.016, 0.004), (0.083, 0.091, 0.114), skin, 37)
 hair = [
     material("Soot", rgb)
     for rgb in [
@@ -314,8 +319,8 @@ hair = [
         (0.175, 0.089, 0.047),
     ]
 ]
-grey = material("Iron grey", (0.19, 0.17, 0.154))
-salt = material("Chalk ends", (0.386, 0.34, 0.315))
+grey = material("Iron grey", (0.146, 0.132, 0.122))
+salt = material("Chalk ends", (0.245, 0.221, 0.199))
 for side in (-1, 1):
     sphere(loc(side * 0.079, 0.002, -0.018), (0.015, 0.02, 0.031), flesh, 18)
     loop(loc(side * 0.089, 0.003, -0.015), forward * 0.016, up * 0.028, 0.004, skin, 20)
@@ -328,72 +333,224 @@ for side in (-1, 1):
 # A high widow's peak, wind moving the silvered ends off the ears.
 cloth(
     lambda u, v: loc(
-        0.088 * sin(u * tau) * sin(v * pi),
+        0.088 * sin(u * tau) * sin(v * pi) * (1 - 0.22 * ease((v - 0.53) / 0.24)),
         -0.026 + 0.096 * cos(tau * u) * sin(v * pi),
-        0.014 + 0.111 * cos(v * pi),
+        0.014 + 0.111 * cos(v * pi) + 0.033 * ease((v - 0.58) / 0.31),
     ),
     32,
     23,
     back,
     lambda u, v: (0.504 - 0.047 * sin(tau * u), 0.981 - 0.082 * v),
 )
+# The wall runs along an exposed ridge. Sweep the hair away from one
+# temple, breaking around the ears and hooking round into the nape.
+wind = random.Random(48)
+ash = material("Wood ash", (0.113, 0.096, 0.078))
+
+
+def gather(roots, phase, amplitude, width, mat, layers=1):
+    def tuft(t):
+        n = len(roots) - 1
+        i = max(0, min(n - 1, int(t * n)))
+        x = t * n - i
+        a, b, c, d = roots[max(0, i - 1)], roots[i], roots[i + 1], roots[min(n, i + 2)]
+        p = 0.5 * (
+            2 * b
+            + (c - a) * x
+            + (2 * a - 5 * b + 4 * c - d) * x * x
+            + (3 * b - a - 3 * c + d) * x**3
+        )
+        k = phase + 15 * t
+        return p + amplitude * (0.3 + 0.7 * sin(pi * t * 0.79)) * (
+            right * cos(k) + forward * sin(k) + up * 0.67 * cos(1.41 * k)
+        )
+
+    tube(
+        tuft,
+        lambda t: width * (0.661 + 0.339 * sin(5 * t)) * (1 - 0.94 * t**2),
+        mat,
+        23,
+    )
+    for layer in range(layers):
+
+        def strand(t):
+            k = phase + layer * 3 + 8 * t
+            return tuft(t) + width * (1 - 0.67 * t) * (
+                0.85 * right * cos(k) + forward * sin(k) + up * 0.858 * cos(1.21 * k)
+            )
+
+        tube(
+            strand,
+            lambda t: 0.00119 * (1 - 0.938 * t),
+            wind.choice([ash, hair[1], grey]),
+            23,
+        )
+
+
 for side in (-1, 1):
     for i in range(40):
         h = i / 39
         phase = rng.uniform(0, tau)
         depth = rng.uniform(0.002, 0.018)
+        a = h * 1.47 + 0.056
 
-        def lock(t):
-            a = -0.026 + h * 1.564 + 0.263 * sin(t * pi) + 0.087 * cos(16 * t + phase)
-            sweep = (
-                -0.68
-                + t * (2.342 + 0.56 * h + 0.233 * sin(phase))
-                + 0.029 * sin(17 * t + phase)
-            )
-            r = 0.089 + 0.014 * sin(12 * t + phase) + depth * sin(t * pi)
-            return loc(
-                side * (r * sin(a) * cos(t * 1.19) + 0.016 * t),
-                -0.009 - 0.106 * sin(sweep) - 0.018 * h + 0.016 * sin(13 * t + phase),
-                0.018
-                + 0.112 * cos(a) * cos(sweep)
-                + 0.008 * cos(15 * t + phase)
-                - 0.061 * h * t
-                + 0.007 * sin(21 * t + phase),
-            )
+        def pt(r, y, z):
+            return loc(side * r, y, z)
 
-        tube(lock, lambda t: 0.001 + 0.01 * sin(pi * t), hair[i % 3], 24)
-        for k in (-1, 1):
-            tube(
-                lambda t: lock(t)
-                + 0.009 * (side * right * sin(h * 1.5) + up * cos(h * 1.5))
-                + 0.004 * k * forward * sin(17 * t + phase)
-                + up * 0.003 * cos(16 * t + phase + k),
-                lambda t: 0.00013 + 0.00083 * sin(pi * t),
-                grey if (i + k) % 3 == 0 else hair[2],
-                26,
-            )
+        roots = [
+            pt(0.071 * sin(a), 0.065 - 0.035 * h, 0.024 + 0.062 * cos(a)),
+            pt(0.091 * sin(a), 0.058 - 0.047 * h, 0.028 + 0.087 * cos(a) + depth),
+            pt(0.095 * sin(a), -0.011, 0.019 + 0.096 * cos(a) + depth),
+            pt(0.104 * sin(a), -0.071 + 0.024 * h, 0.006 + 0.087 * cos(a) + depth),
+            pt(0.088 * sin(a), -0.117 + 0.047 * h, -0.009 + 0.062 * cos(a) + depth),
+            pt(0.11 * sin(a), -0.124 + 0.044 * h, -0.05 + 0.064 * cos(a) + depth),
+            pt(0.056 * sin(a), -0.087 + 0.046 * h, -0.096 + 0.028 * cos(a) + depth),
+        ]
+        gather(
+            roots,
+            phase,
+            0.008 + depth * 0.36,
+            0.0087 + depth * 0.183,
+            wind.choice([hair[0], hair[1], hair[2], ash]),
+            1,
+        )
     for j in range(11):
         h = rng.random()
-        tube(
-            lambda t: loc(
-                side * (0.067 + 0.033 * t + 0.008 * sin(18 * t + j)),
-                0.043 - 0.131 * t + 0.007 * cos(14 * t + j),
-                0.063 + 0.033 * h - 0.135 * t + 0.014 * sin(14 * t + j),
-            ),
-            lambda t: 0.0022 * (1 - 0.848 * t),
-            grey if j % 2 else hair[j % 4],
-            23,
+        gather(
+            [
+                pt(0.069, 0.039, 0.048),
+                pt(0.091, 0.034, 0.047),
+                pt(0.111, 0.004, 0.036),
+                pt(0.107, -0.041, 0.018),
+                pt(0.11, -0.092, -0.051 * h),
+                pt(0.078 + 0.028 * h, -0.11, -0.031 - 0.074 * h),
+            ],
+            tau * h,
+            0.015,
+            0.0033,
+            ash if j % 2 else grey,
         )
+    for j in range(20):
+        h = j / 19
+        gather(
+            [
+                pt(0.052, 0.028, 0.07),
+                pt(0.074, 0.047, 0.056 + h * 0.015),
+                pt(0.093, 0.037, 0.027),
+                pt(0.081, 0.033, -0.014),
+                pt(0.087, 0.042, -0.023 - 0.056 * h),
+            ],
+            wind.random() * tau,
+            0.006,
+            0.0029,
+            grey if j % 4 == 0 else hair[j % 3],
+        )
+    for j in range(14):
+        h = j / 13
+        gather(
+            [
+                pt(0.006, 0.065, 0.068),
+                pt(0.023, 0.062, 0.123),
+                pt(0.061, 0.039, 0.118 + 0.018 * h),
+                pt(0.11, 0.053, 0.094),
+                pt(0.096 + 0.04 * h, 0.048, 0.039 + 0.018 * h),
+            ],
+            wind.random() * tau,
+            0.013,
+            0.0017,
+            grey if j % 3 else ash,
+            0,
+        )
+
+    # Silvered nape curls kick back over the upper collar. Shorter
+    # locks overlap the scalp behind the ear and soften its transition.
+    for j in range(21):
+        h = j / 20
+        gather(
+            [
+                pt(0.076, 0.002, 0.012),
+                pt(0.085, -0.018, 0.005),
+                pt(0.082 - 0.011 * h, -0.031, -0.018),
+                pt(0.076, -0.024 - 0.067 * h, -0.063),
+                pt(0.062, -0.028 - 0.068 * h, -0.079 - 0.013 * sin(13 * h)),
+            ],
+            0.74 * j,
+            0.005,
+            0.0037,
+            ash if j % 3 == 0 else hair[j % 3],
+            0,
+        )
+    for i in range(27):
+        u = i / 26
+        h = wind.uniform(-0.012, 0.012)
+        gather(
+            [
+                pt(0.061, 0.018, 0.046),
+                pt(0.089, -0.009, 0.034),
+                pt(0.094, -0.037, 0.019 - u * 0.033),
+                pt(0.091, -0.054 - u * 0.035, -0.032 + h),
+                pt(0.076, -0.062 - u * 0.051, -0.063 + h),
+                pt(0.062 + 0.034 * u, -0.063 - u * 0.071, -0.114 + 0.019 * u + h),
+            ],
+            wind.random() * tau,
+            0.011,
+            0.0036 + 0.0016 * sin(u * pi),
+            wind.choice([ash, hair[0], hair[1]]),
+        )
+    for i in range(23):
+        u = i / 22
+        gather(
+            [
+                pt(0.031, 0.039, 0.094),
+                pt(0.069, 0.048, 0.081),
+                pt(0.081, 0.036, 0.031),
+                pt(0.089, 0.023, 0.005),
+                pt(0.085, 0.023 + 0.027 * u, -0.013 - 0.046 * u),
+            ],
+            wind.random() * tau,
+            0.006,
+            0.0023,
+            wind.choice([grey, ash, hair[1]]),
+            0,
+        )
+    for i in range(17):
+        u = i / 16
+        gather(
+            [
+                pt(0.048, 0.039, 0.081),
+                pt(0.068, 0.066, 0.083),
+                pt(0.079, 0.059, 0.038),
+                pt(0.074, 0.053, 0.019),
+                pt(0.073, 0.047, 0.003 - 0.038 * u),
+            ],
+            wind.random() * tau,
+            0.007,
+            0.0013,
+            wind.choice([hair[1], ash]),
+            0,
+        )
+    ear = loc(0.091 * side, 0.001, -0.014)
+    sphere(ear, (0.006, 0.012, 0.018), material("Concha", (0.148, 0.058, 0.028)), 17)
+    tube(
+        lambda t: ear
+        + right * (side * 0.005)
+        + forward * (0.005 * sin(t * 4.3))
+        + up * (0.015 * cos(t * pi)),
+        lambda t: 0.0026 * sin(pi * t),
+        skin,
+        12,
+    )
+
     # Salt-flecked sideburns merge into a short, square-cut beard.
     for j in range(29):
         h = j / 28
         tube(
             lambda t: loc(
-                side * (0.074 - 0.009 * t + 0.004 * cos(13 * t + j)),
+                side * (0.074 - 0.007 * t + 0.004 * cos(13 * t + j)),
                 0.003 + 0.036 * h + 0.017 * t,
                 -0.011 - 0.021 * h - 0.057 * t + 0.003 * sin(8 * t),
             ),
-            lambda t: 0.0043 * (1 - 0.78 * t),
+            lambda t: 0.0023 * (1 - 0.88 * t),
             grey if j % 3 else hair[j % 3],
             11,
         )
@@ -402,12 +559,24 @@ for side in (-1, 1):
         tube(
             lambda t: loc(
                 side * (0.001 + 0.033 * t + 0.005 * h),
-                0.105 - 0.016 * t * t + 0.003 * h,
+                0.105 - 0.016 * t * t + 0.004 * sin(t * pi * 1.5 + j) + 0.003 * h,
                 -0.026 - 0.012 * h - 0.012 * t - 0.012 * t * t,
             ),
-            lambda t: 0.00275 * (1 - 0.59 * t),
-            grey if j % 4 == 1 else hair[3],
+            lambda t: 0.00142 * (1 - 0.9 * t),
+            ash if j % 3 else grey,
             12,
+        )
+    for j in range(18):
+        h = j / 17
+        tube(
+            lambda t: loc(
+                side * (0.001 + 0.041 * t + 0.004 * h),
+                0.11 - 0.021 * t * t + 0.001 * sin(8 * t + j),
+                -0.031 - 0.003 * cos(j) - 0.023 * max(0,t)**1.6 - 0.015 * h * t,
+            ),
+            lambda t: 0.00121 * (1 - 0.944 * t),
+            grey if j % 3 else salt,
+            13,
         )
     row = [
         points[idx]
@@ -418,27 +587,31 @@ for side in (-1, 1):
         idx = min(3, max(0, int(t * 4)))
         return (
             row[idx].lerp(row[idx + 1], 4 * t - idx)
-            + forward * 0.0026
+            + forward * 0.0001
             - up * (0.003 + 0.005 * t * t - 0.0028 * side)
         )
 
-    tube(brow, lambda t: 0.0005 + 0.0034 * sin(t * 2.63), hair[0], 20)
-    tube(lambda t: brow(t) + up * 0.0026, 0.00083, grey, 20)
+    tube(brow, lambda t: 0.0005 + 0.0026 * sin(t * 2.63), hair[0], 20)
+    tube(lambda t: brow(t) + up * 0.002, 0.00056, grey, 20)
 for j in range(234):
     angle = rng.uniform(-1.51, 1.51)
     depth = rng.uniform(0.002, 0.015)
-    length = rng.uniform(0.024, 0.043)
+    length = rng.uniform(0.021, 0.037)
 
     def bristle(t):
         return loc(
             (0.077 - 0.008 * t) * sin(angle) + 0.003 * sin(t * 8 + j),
-            0.013 + (0.081 + depth + 0.012 * t) * cos(angle),
-            -0.057 + 0.017 * abs(angle) - length * t + 0.001 * sin(12 * t),
+            0.013 + (0.078 + depth + 0.009 * t) * cos(angle),
+            -0.056
+            + 0.017 * abs(angle)
+            + 0.005 * cos(35 * angle)
+            - length * t
+            + 0.001 * sin(12 * t),
         )
 
     tube(
         bristle,
-        lambda t: 0.0048 * (1 - 0.824 * t),
+        lambda t: 0.00292 * (1 - 0.958 * t),
         [grey, hair[1], grey, hair[3], grey, salt][j % 6],
         9,
     )
@@ -457,7 +630,7 @@ for side, ids in [
             + right * side * (0.002 * cos(8 * t + i) - 0.004 * t)
             + forward * 0.005 * t
             - up * depth * t,
-            lambda t: 0.0036 * (1 - 0.84 * t),
+            lambda t: 0.00251 * (1 - 0.943 * t),
             salt if i % 6 == 0 else grey if i % 2 else hair[3],
             9,
         )
@@ -474,14 +647,52 @@ for j in range(24):
         hair[j % 4] if j % 5 else grey,
         21,
     )
+for j in range(7):
+    h = j / 6
+    gather(
+        [
+            loc(-0.004, 0.029, 0.115),
+            loc(-0.031, 0.076, 0.091),
+            loc(-0.048, 0.091, 0.064),
+            loc(-0.022, 0.108, 0.048 + 0.012 * h),
+            loc(-0.04 - 0.021 * h, 0.088, 0.019 + 0.018 * h),
+        ],
+        h * 4,
+        0.005,
+        0.0024,
+        ash,
+    )
 b.bone = "Spine"
-sphere(V((0, -0.025, 1.562)), (0.067, 0.072, 0.124), skin, 21)
+sphere(V((0, -0.025, 1.562)), (0.065, 0.072, 0.124), skin, 36)
+
+
+# A shallow, rolled linen collar bridges the upright neck and vest lapels.
+def fold(t, v):
+    a = 0.226 + (tau - 0.452) * t
+    side = cos(a)
+    radius = (
+        0.084
+        + 0.018 * (1 - v)
+        + 0.006 * sin(11 * a + v * 4)
+        + 0.005 * sin(16 * v + 3 * a)
+    )
+    top = 1.576 - 0.017 * side + 0.008 * sin(3 * a)
+    return V((radius * sin(a), -0.017 - radius * side, 1.492 + (top - 1.492) * v))
+
+
+linen = material("Dusted linen", (0.182, 0.127, 0.083))
+b.grid("Linen stand", fold, 52, 14, linen)
+for v in (0.907, 1):
+    tube(lambda t: fold(t, v), 0.0028, hemp if v < 1 else linen, 58)
+for t in (0, 1):
+    tube(lambda v: fold(t, v), 0.0027, hemp, 17)
+
 for side in (-1, 1):
     tube(
         lambda t: V(
             (side * (0.048 - 0.025 * t), -0.057 - 0.036 * t, 1.647 - 0.152 * t)
         ),
-        lambda t: 0.013 * sin(t * pi),
+        lambda t: 0.009 * sin(t * pi),
         skin,
         14,
     )

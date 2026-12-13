@@ -1,5 +1,5 @@
 {
-  "revision": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+  "revision": "c78458d5daae9355bb5707d79ef2ccfac171de73",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4938,7 +4938,8 @@
       "studio": {
         "commit": "c2af07c4357ad2eb31a4a96e4bbb29fff286e698",
         "timestamp": 1797089698
-      }
+      },
+      "archiveRevision": "c2af07c4357ad2eb31a4a96e4bbb29fff286e698"
     },
     "bestiary/fence_runner": {
       "model": "work/actor-drafts/bestiary/fence_runner/fence-runner.glb",
@@ -4986,15 +4987,14 @@
     },
     "cast/amos_bracken": {
       "model": "work/actor-drafts/cast/amos_bracken/amos-bracken.glb",
-      "bytes": 11358180,
-      "sha256": "1ea4fe8cd6e7f4677e0ed3564f0340e95b3079b78995aff7eecc4749b62e2b0d",
+      "bytes": 15491536,
+      "sha256": "2cae017027249a38dbd9dd66a619ff3d94ac899fef9c757a6e47772f35e2c31f",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "7c46a14a3e58bad79b3f8b9f15dca92b8abc4dfb",
-        "timestamp": 1797090562
-      },
-      "archiveRevision": "7c46a14a3e58bad79b3f8b9f15dca92b8abc4dfb"
+        "commit": "c78458d5daae9355bb5707d79ef2ccfac171de73",
+        "timestamp": 1797125579
+      }
     },
     "cast/tilla_dane": {
       "model": "work/actor-drafts/cast/tilla_dane/tilla-dane.glb",
@@ -5082,7 +5082,8 @@
       "studio": {
         "commit": "a7dc638f71ae3a1a317a5f5c53870948f498f238",
         "timestamp": 1797091679
-      }
+      },
+      "archiveRevision": "a7dc638f71ae3a1a317a5f5c53870948f498f238"
     },
     "bestiary/bog_lantern_fly": {
       "model": "work/actor-drafts/bestiary/bog_lantern_fly/bog-lantern-fly.glb",
@@ -5115,7 +5116,8 @@
       "studio": {
         "commit": "41e717da5980b15c6efe82061856d984bda60ccb",
         "timestamp": 1797091764
-      }
+      },
+      "archiveRevision": "41e717da5980b15c6efe82061856d984bda60ccb"
     },
     "cast/lev_mote": {
       "model": "work/actor-drafts/cast/lev_mote/lev-mote.glb",
@@ -5258,7 +5260,8 @@
       "studio": {
         "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
         "timestamp": 1797093518
-      }
+      },
+      "archiveRevision": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e"
     },
     "bestiary/peatback_groundling": {
       "model": "work/actor-drafts/bestiary/peatback_groundling/peatback-groundling.glb",
@@ -6919,6 +6922,28 @@
       "studio": {
         "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
         "timestamp": 1797124830
+      }
+    },
+    "register/dripping_marten": {
+      "model": "work/actor-drafts/register/dripping_marten/courtyard/model.glb",
+      "sha256": "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50",
+      "bytes": 8155400,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c78458d5daae9355bb5707d79ef2ccfac171de73",
+        "timestamp": 1797125579
+      }
+    },
+    "register/bel_surn": {
+      "model": "work/actor-drafts/register/bel_surn/courtyard/model.glb",
+      "sha256": "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487",
+      "bytes": 11854492,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c78458d5daae9355bb5707d79ef2ccfac171de73",
+        "timestamp": 1797125579
       }
     }
   }

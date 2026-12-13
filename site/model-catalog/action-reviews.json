@@ -614,5 +614,33 @@
       "combat": "a5c281728b1a4e524f31a39c015695e386dee44f0249a96720721011dd596e90"
     },
     "sheetSha256": "c74ebb6a6818908cc639309f7e0dc9a31e21055132f498c992f266fd6d1c4d9b"
+  },
+  "register/dripping_marten": {
+    "sha256": "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50",
+    "portrait": "site/factions/ninth_hour/dripping_marten.png",
+    "portraitSha256": "dca46d0845cdf80d3027bb84b8058750cee8213e11f902592de803fbb34399b4",
+    "silhouette": "Honey coloured wax runs across the fur in irregular drops and spatters. One paw lifts beside the cream bib, well ahead of the hind feet.",
+    "rear": "An arched brush ends in a blue flame with a white heart. Its silhouette clears the whiskers from the side. The haunches carry smaller islands of wax.",
+    "views": {
+      "study": "46db6c45ff3a95c077e39e4c5933e42cbc997f81cc813148c0fef6403ddb2407",
+      "side": "c22a09837500cbca8baccd0d4cb7084ff564b967142d718e3c338c38ea76f6e7",
+      "rear": "ddbeb7cb16fb0bf4946001f8ef60213cf6495816824893fd4b8d4fa54ee83c30",
+      "combat": "5be7fb3d7c784791a0db9e88a8c82eb898ff62d986dc907cd1804c79e73b5378"
+    },
+    "sheetSha256": "79335a90c073d720cf6e932643cabc3e6246bbfb82366abdfb2f4a17168ba143"
+  },
+  "register/bel_surn": {
+    "sha256": "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487",
+    "portrait": "site/factions/ninth_hour/bel_surn.png",
+    "portraitSha256": "7b33470de04fd93c9f3899d6b30886f1cc235cd5ef54c527bf36532ca8330a1b",
+    "silhouette": "A single eye peers through a fall of beeswax. One hand raises a little blue flame, the other cups a copper bowl full of white stubs. Braids hang between the bells.",
+    "rear": "A long red scalp supports the row of candles clear of the iron collar. The taper remains visible over the shoulder above a wide mantle of charred silk.",
+    "views": {
+      "study": "5a1b84a012c98151749fc7eacc4c01615559b47c509baefea272ba42e21a79a2",
+      "side": "ec21d9a557877a7ca87812e9bf03f1c63568897a805e5588a8fe22cfb391e3e4",
+      "rear": "1bd3f292b3c1f1ea14b31bc4218979758655341de34fcc04e339642a985019cf",
+      "combat": "37d5f0e340dd7b9e29adbc9f5e51f5932c5a6a80c9f18cd08bd8840f865b9a11"
+    },
+    "sheetSha256": "591d0ea2fc72a99d3b53eaa03cf85e786b4a23ac9de10cfff9c7898b67ece4db"
   }
 }

@@ -50,6 +50,9 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+ bel_surn:{Head:[-.19,.15,.15]},
+  // Fasten the pin to the combed lock above Amos’s temple, clear of the outer flyaway.
+  amos_bracken:{Head:[.181,.286,.239]},
   dilan_mire:{Arm1:[-.17,.39,.11],Forearm1:[.10,-.33,.01]},
   kiln_thrall:{'Arm-1Lower':[-.14,-.39,.49]},
   bodil_knell:{'Forearm-1':[-.12,.50,.41],Forearm1:[.25,.50,.47]},

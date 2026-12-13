@@ -745,3 +745,12 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Pritch Glass](../../../docs/animation/pritch-glass.gif) | pritch.py | Head and Implement |
 | [Vellin The Unwritten](../../../docs/animation/vellin-the-unwritten.gif) | vellin.py | Head and Line |
+
+### Candles at the burnt door
+
+These Blender scripts take an output GLB path after `--`.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Dripping Marten](../../../docs/animation/dripping-marten.gif) | marten.py | Head and Wick |
+| [Bel Surn](../../../docs/animation/bel-surn.gif) | bel.py | Head and Spark |

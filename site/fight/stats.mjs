@@ -17,6 +17,7 @@ const fieldForms = {
   spider:'gutter_shuttle spoutback widow_in_the_glass',
   bird:'notchbill ridgecock tick_wren plaster_finch shade_kite reflection_finch ribcage_screecher tooth_rook',
   heron:'folio_heron candlewake_crane',
+  marten:'dripping_marten',
   otter:'rime_ferret', boar:'sleet_tusker lintel_sow oathstone_boar',
   beetle:'yardling clasp_burr pew_auger shard_tick mirror_beetle furnace_louse charm_mite',
   bison:'pace_ox ironroot_auroch lichen_back sump_ox', courser:'falsewater_camel',
@@ -87,7 +88,7 @@ rate('boar ram bison',3,1,2,5);
 rate('stag courser',2,0,4,4);
 rate('badger',1,1,1,1);
 rate('hound wolf cat',0,0,4,2);
-rate('fox otter',-1,0,4,-1);
+rate('fox otter marten',-1,0,4,-1);
 rate('rat hare',-3,0,5,-4);
 rate('bird crow bat',-3,0,4,-2);
 rate('heron crane',-1,0,3,1);
