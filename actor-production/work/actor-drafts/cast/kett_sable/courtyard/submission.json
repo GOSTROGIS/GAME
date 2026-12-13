@@ -1,0 +1,13 @@
+{
+  "sha256": "963a07263cb530c2f42a250527b3a393299bd03e60328fb347f1fdb205423be4",
+  "portrait": "assets/characters/npcs/ember-ledger/kett-sable-v1.png",
+  "portraitSha256": "173c9c44907898aefb13ec198681236abcdd21b0844619ef83d23e874474b722",
+  "silhouette": "A narrow forelock crosses the brow. The lantern hangs at knee height by the account books.",
+  "rear": "A strap crosses the shoulder cape beneath the raised open collar.",
+  "views": {
+    "study": "a26e0d53d5461e5821ced423e8216095ac4c06b7b587e568bc2bd597947d0eaf",
+    "side": "7c9dd1f9f668267221ff3ea15e641ac7c6e079e8e9c6c1d5757325d642ce3d4c",
+    "rear": "96c6a5d0a8037581025a8b2f1d30afebd7ef76cae547e523525b36a9b6722c9c",
+    "combat": "0d6284642e18c8e92c84c276d14240b147ba4211d5aa3dcd42c50c6d39bc9774"
+  }
+}

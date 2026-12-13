@@ -1,0 +1,50 @@
+{
+  "sha256": "963a07263cb530c2f42a250527b3a393299bd03e60328fb347f1fdb205423be4",
+  "joint": "Spark",
+  "stats": {
+    "Attack": [
+      9130,
+      15429,
+      15415,
+      11469
+    ],
+    "Hit": [
+      12496,
+      12474,
+      11583,
+      8421
+    ],
+    "Idle": [
+      8947,
+      6548,
+      7779,
+      7713
+    ],
+    "Move": [
+      12152,
+      11662,
+      12827,
+      12542
+    ],
+    "Victory": [
+      9036,
+      9332,
+      9331,
+      8240
+    ],
+    "Yield": [
+      12289,
+      14631,
+      15195,
+      15309
+    ]
+  },
+  "bones": 37,
+  "meshes": 5,
+  "sampledVertices": 14338,
+  "movedVertices": 550,
+  "peakTravelInModelDiagonals": 0.0649152783141423,
+  "changedPixels": 135,
+  "modelPixels": 13034,
+  "animationClips": 6
+}

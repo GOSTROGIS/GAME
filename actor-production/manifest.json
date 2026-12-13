@@ -45529,6 +45529,42 @@
     "work/actor-drafts/register/gallows_peacock/courtyard/submission.json": {
       "bytes": 777,
       "sha256": "d967cc63d8d113d85dccd69899ffb3c9ffb9c826075ab80e18be5265687ca8b8"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/model.glb": {
+      "bytes": 11473140,
+      "sha256": "963a07263cb530c2f42a250527b3a393299bd03e60328fb347f1fdb205423be4"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/review.json": {
+      "bytes": 291,
+      "sha256": "bd0881bd0e5740029bb29f5b72d616c14218868703ad849c1cd80cc607fc356b"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "e7e167d61481a7ebe6434300d814a287c5e9112ab707a81736ab0fbb67586573"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/clips.json": {
+      "bytes": 752,
+      "sha256": "ff26c61a328ac3e052336dd24bce4c5f21d9004f51959f064639340eae7e57e7"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/front.webp": {
+      "bytes": 55450,
+      "sha256": "a26e0d53d5461e5821ced423e8216095ac4c06b7b587e568bc2bd597947d0eaf"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/side.webp": {
+      "bytes": 37370,
+      "sha256": "7c9dd1f9f668267221ff3ea15e641ac7c6e079e8e9c6c1d5757325d642ce3d4c"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/rear.webp": {
+      "bytes": 48542,
+      "sha256": "96c6a5d0a8037581025a8b2f1d30afebd7ef76cae547e523525b36a9b6722c9c"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/combat.webp": {
+      "bytes": 54102,
+      "sha256": "0d6284642e18c8e92c84c276d14240b147ba4211d5aa3dcd42c50c6d39bc9774"
+    },
+    "work/actor-drafts/cast/kett_sable/courtyard/submission.json": {
+      "bytes": 771,
+      "sha256": "eac3f0f3c7d1f08088727dbeaefc8af67357d8258f9c6c5c0c8360ab2e69fdd1"
     }
   }
 }
