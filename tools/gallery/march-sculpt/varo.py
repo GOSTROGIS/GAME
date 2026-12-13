@@ -47,7 +47,10 @@ def reform(group, p):
     x, y, z = p
     x += 0.416
     if group == "Head":
-        return V((x, 1.322 * y - 0.046, z))
+        # Keep the combed hair tight to the temple and above the ear.
+        temple = ease((abs(x) - 0.066) / 0.027)
+        x *= 1 - 0.081 * temple
+        return V((x, 1.322 * y - 0.046, z + 0.007 * temple))
     if group == "neck":
         return V((x - 0.004, 1.472 * y - 0.028, z))
     if group in ("R.glove", "staff"):
@@ -80,6 +83,12 @@ def reform(group, p):
                 if side < 0:
                     z += 0.065 * ease((0.177 - z) / 0.215)
             return V((x, y, z))
+        if group.endswith("shoulder"):
+            # Round off the high outside corner without moving the arm pivot.
+            crown = ease((z - 1.518) / 0.16)
+            out = ease((abs(x) - 0.183) / 0.108)
+            x -= side * crown * out * 0.018
+            z -= crown * (0.007 + 0.026 * out)
         if side > 0:
             t = ease((1.456 - z) / 0.204)
             y += -0.226 * t + 0.018 * (1 - t)
@@ -343,13 +352,17 @@ for sign, left, right in [(-1, 33, 133), (1, 362, 263)]:
         foldmat,
         15,
     )
-    ear = local(sign * 0.082, 0.003, 1.881)
-    orb(ear, X * 0.016, Y * 0.019, Z * 0.032, old)
-    ring(ear + X * sign * 0.009, Y * 0.014, Z * 0.024, 0.003, foldmat)
+    ear = local(sign * 0.081, 0.002, 1.887)
+    ear_x = turn @ V((sign, -0.28, 0))
+    ear_y = turn @ V((sign * 0.28, 1, 0))
+    orb(ear, ear_x * 0.014, ear_y * 0.017, Z * 0.031 + ear_y * 0.004, old, 24)
+    orb(ear + 0.013 * ear_x, ear_x * 0.002, ear_y * 0.010, Z * 0.018, foldmat)
+
+    ring(ear + ear_x * 0.010, ear_y * 0.014, Z * 0.025 + ear_y * 0.004, 0.003, old)
     tube(
         lambda t: ear
-        + X * sign * 0.013
-        + Y * (0.009 * cos(pi * t))
+        + ear_x * 0.015
+        + ear_y * (0.007 * cos(pi * t))
         + 0.026 * Z * (t - 0.5),
         0.0032,
         old,
@@ -385,7 +398,7 @@ for side in (-1, 1):
         h = i / 15
         tube(
             lambda t: local(
-                side * (0.084 + 0.003 * sin(t * 9 + i)),
+                side * (0.078 + 0.004 * sin(pi * t) + 0.002 * sin(t * 9 + i)),
                 0.01 + 0.026 * h + 0.016 * (1 - t),
                 1.958 - (0.089 - 0.014 * h) * t,
             ),
@@ -397,7 +410,7 @@ for side in (-1, 1):
         h = i / 18
         tube(
             lambda t: local(
-                side * (0.084 - 0.016 * h + 0.006 * sin(t * pi)),
+                side * (0.077 - 0.016 * h + 0.009 * sin(t * pi)),
                 0.047 - 0.115 * t,
                 1.942 + 0.041 * h + 0.016 * sin(4 * t) - 0.025 * t,
             ),
@@ -409,9 +422,17 @@ for side in (-1, 1):
 # the long, originally flattened reach between shoulder and glove.
 for s, (a, e, w, g) in arms.items():
     b.bone = s + "shoulder"
-    orb(a, X * 0.083, Y * 0.084, Z * 0.067, iron)
+    sign = 1 if a.x > 0 else -1
+    orb(
+        a - X * sign * 0.011 - Z * 0.005,
+        X * 0.076 - sign * Z * 0.014,
+        Y * 0.076,
+        Z * 0.055,
+        iron,
+        28,
+    )
     for bone, start, end, r0, r1 in [
-        (s + "shoulder", a, e, 0.081, 0.057),
+        (s + "shoulder", a, e, 0.071, 0.057),
         (s + "forearm", e, w, 0.055, 0.04),
     ]:
         b.bone = bone
@@ -421,6 +442,9 @@ for s, (a, e, w, g) in arms.items():
 
         def sleeve(t, v):
             r = r0 * (1 - v) + r1 * v + 0.005 * sin(32 * v + 2 * sin(t * tau))
+            if bone.endswith("shoulder"):
+                # Tuck the open sleeve end inside its padded crown.
+                r -= 0.024 * (1 - ease(v / 0.18))
             return start.lerp(end, v) + r * (
                 cross * cos(t * tau) + lateral * sin(t * tau)
             )
@@ -486,7 +510,7 @@ for s, (a, e, w, g) in arms.items():
 from mathutils.bvhtree import BVHTree
 
 
-def cast_panel(name):
+def cast_panel(name, front=False):
     group = body.vertex_groups[name].index
     mesh = body.data
     ids = {
@@ -499,6 +523,9 @@ def cast_panel(name):
     ]
     tree = BVHTree.FromPolygons([v.co for v in mesh.vertices], faces)
 
+    if front:
+        return tree
+
     def point(x, z):
         p = tree.ray_cast(V((x, 0.551, z)), -Y)[0]
         if p is None:
@@ -507,6 +534,46 @@ def cast_panel(name):
 
     return point
 
+
+# Turn the silk facing over the two independent leading edges.  Measure
+# on each leaf because the two skirts fall differently over the boots.
+wine = material("Madder lining", (0.181, 0.024, 0.028))
+for sign, panel in [(-1, "coat.L"), (1, "coat.R")]:
+    b.bone = panel
+    tree = cast_panel(panel, front=True)
+    edge = []
+    for i in range(97):
+        z = 0.232 + 0.898 * i / 96
+        low, high = 0, 0.122
+        for j in range(11):
+            x = (low + high) / 2
+            if tree.ray_cast(V((sign * x, -0.66, z)), Y)[0] is None:
+                low = x
+            else:
+                high = x
+        edge.append((z, high))
+
+    def facing(u, t):
+        z = 0.232 + 0.898 * t
+        w = (0.052 - 0.024 * t) * (0.22 + 0.78 * ease(t / 0.061))
+        x = sign * (lerp(edge, z)[0] + 0.002 + w * u)
+        p = tree.ray_cast(V((x, -0.66, z)), Y)[0]
+        assert p is not None, (panel, u, t)
+        return p - Y * (0.004 + 0.003 * sin(u * pi) ** 2 + 0.001 * sin(47 * t + 3 * u))
+
+    b.grid(
+        "Turned facing", lambda u, t: facing(u if sign > 0 else 1 - u, t), 9, 96, wine
+    )
+    tube(lambda t: facing(0, t), 0.0032, port, 96)
+    tube(lambda t: facing(1, t), 0.0024, shadow, 96)
+    tube(lambda t: facing(0.88, t), 0.0013, metal, 96)
+    for j in range(16):
+        tube(
+            lambda u: facing(0.13 + u * 0.14, 0.06 + 0.057 * j + 0.005 * u),
+            0.0011,
+            metal,
+            3,
+        )
 
 b.bone = "back"
 yoke = cast_panel("back")

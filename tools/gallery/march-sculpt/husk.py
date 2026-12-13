@@ -485,107 +485,266 @@ for s in (-1, 1):
             iron,
             11,
         )
-# A continuous, weighted sleeve spans both arm bones. At the wrist its
-# lower half is split into a free, gravity-lagged fall reaching below the
-# fingers. Keep the hand and the interior of the sleeve three-dimensional.
+# A cut bell cuff with its front edge pulled back to the wrist and
+# the back corner hanging well below the hand. The shadow is a second
+# surface inside the opening. Both layers share the same torn lip.
+import harbor_mesh as hems
+
+hems.rig = rig
+hems.front = front
+charcoal = material("Charcoal lining", (0.022, 0.017, 0.013))
+scab = material("Cooled clay", (0.049, 0.034, 0.024))
+spall = material("Fired nail", (0.173, 0.126, 0.095))
+seam = material("Burnt braid", (0.061, 0.049, 0.038))
+# Keep sleeve damage independent from the random stream for the mask.
+thread = Random(1081)
+
+
+def soft(a, b, x):
+    return hems.ease((x - a) / (b - a))
+
+
 for s in (-1, 1):
     k = f".{s}"
     a, c, p = [points[n + k] for n in ("Arm", "Forearm", "Hand")]
-    b.bone = "Arm" + k
+    upper, lower, fall = "Arm" + k, "Forearm" + k, "Drape" + k
+    hand, fingers = "Hand" + k, "Fingers" + k
 
-    def shoulder(u, v):
-        t = (v - 0.5) * pi
-        w = 0.146 + 0.009 * cos(12 * u * tau + 4 * v) + 0.009 * sin(14 * v)
-        return a + V(
-            (w * sin(tau * u) * cos(t), -w * cos(tau * u) * cos(t), 0.129 * sin(t))
-        )
+    def cloth_weights(v, depth):
+        elbow = soft(0.374, 0.633, v)
+        lag = soft(0.033, 0.331, depth) * soft(0.67, 0.97, v)
+        return [(upper, 1 - elbow), (lower, elbow * (1 - lag)), (fall, elbow * lag)]
 
-    cloth(
-        "Set-in sleeve",
-        shoulder,
-        47,
-        24,
-        front,
-        lambda u, v: (679 + 23 * sin(6 * u), 429 - 118 * v),
-    )
-
-    def sleeve(u, v):
-        t = 1 - u
-        angle = tau * t
-        center = (
-            a.lerp(c, v * 2.262 - 0.219)
-            if v < 0.539
-            else c.lerp(p, (v - 0.539) * 2.218)
+    def bell(v, u, inset=0):
+        # Use a rounded sleeve head and an uninterrupted grain line.
+        angle = tau * u
+        sn, cs = sin(angle), cos(angle)
+        x, y, z, width, depth = hems.profile(
+            [
+                (-0.037, -0.014, 0.116, 0.001, 0.001),
+                (-0.011, -0.013, 0.079, 0.111, 0.121),
+                (0.024, -0.012, -0.021, 0.142, 0.142),
+                (0.066, 0.003, -0.193, 0.124, 0.127),
+                (0.096, 0.021, -0.332, 0.119, 0.128),
+                (0.119, 0.031, -0.465, 0.134, 0.144),
+                (0.127, -0.003, -0.546, 0.133, 0.148),
+                (0.139, -0.052, -0.641, 0.141, 0.151),
+                (0.15, -0.099, -0.75, 0.164, 0.162),
+                (0.158, -0.128, -0.837, 0.182, 0.17),
+                (0.164, -0.13, -0.891, 0.194, 0.17),
+            ],
+            v,
         )
-        radius = (
-            0.127
-            + 0.019 * sin(21 * v + 3 * angle)
-            + 0.013 * cos(angle * 14 - v * 3)
-            + 0.091 * v**3
+        # Long creases at the cap flatten out, then gather into short
+        # diagonal folds along the inside of the bent elbow.
+        weave = angle * 9 + 2.3 * v + 0.46 * cos(v * 8)
+        grain = soft(0, 0.21, v) * (
+            0.008 * sin(weave) + 0.004 * sin(angle * 14 - 6 * v)
         )
-        radius *= min(1, 0.123 + v * 11)
-        flare = max(0, s * sin(angle) * 0.681 + 0.43 - 0.216 * cos(angle))
-        return center + V(
+        wrinkle = (
+            0.011 * sin(49 * v + cs * 4 - 2 * angle) * exp(-(((v - 0.59) / 0.19) ** 2))
+        )
+        fold = grain + wrinkle + 0.004 * sin(17 * angle + 9 * v) * v - inset
+        lip = 1.0 - soft(0.09, 0.85, cs - 0.18 * sn)
+        trailing = (0.09 + 0.31 * lip + 0.096 * sn - 0.197 * cs) * v**4
+        notch = (
+            0.009 * sin(angle * 23) + 0.007 * cos(angle * 41) + 0.004 * sin(angle * 76)
+        ) * v**19
+        center = a + V((s * x, y, z))
+        point = center + V(
             (
-                radius * sin(angle) + s * 0.067 * v * v,
-                -radius * cos(angle),
-                0.017 * sin(19 * angle + v) + v**4 * (0.103 - 0.631 * flare),
+                s * ((width + fold) * sn + 0.086 * lip * v**4),
+                -(depth + fold) * cs,
+                -trailing + notch,
             )
         )
+        u0 = 655 + 42 * v if s > 0 else 365 - 94 * v
+        dye = (
+            (u0 + 26 * sn + 19 * cs) / 1024,
+            1 - (292 + 486 * v + 61 * lip * v**4 + 13 * cs) / 1536,
+        )
+        return point, cloth_weights(v, p.z - point.z), dye
 
-    obj = cloth(
-        "Bell sleeve",
-        sleeve,
-        75,
-        44,
-        front,
-        lambda u, v: (
-            (695 if s > 0 else 351) + 24 * sin(tau * u),
-            369 + 394 * v + 24 * cos(tau * u),
-        ),
+    hems.grid(58, 96, bell, front, s == 1)
+
+    def lining(v, u):
+        return bell(0.46 + 0.54 * v, u, 0.011 + 0.003 * cos(8 * u * tau))
+
+    hems.grid(23, 96, lining, charcoal, s == -1)
+
+    def turn(v, u):
+        side = bell(1, u)
+        return side[0].lerp(lining(1, u)[0], v), side[1], (u, v)
+
+    hems.grid(2, 96, turn, seam, s == 1)
+    # Continuous rolled edge with broken basting and irregular scorched
+    # scallops. The separate drape joint carries the heavy back corner.
+    hems.tube(
+        lambda t: bell(0.994, t)[0],
+        lambda t: 0.004 + 0.0014 * cos(t * tau * 23),
+        lambda t: bell(0.994, t)[1],
+        seam,
+        188,
+        6,
     )
-    fore = obj.vertex_groups.new(name="Forearm" + k)
-    edge = obj.vertex_groups.new(name="Drape" + k)
-    for vert in obj.data.vertices:
-        v = vert.index // 76 / 44
-        w = max(0, min(1, (v - 0.371) * 3.32))
-        d = max(0, min(1, (1.404 - vert.co.z) * 2.756))
-        obj.vertex_groups[b.bone].add([vert.index], 1 - w, "REPLACE")
-        fore.add([vert.index], w * (1 - d), "REPLACE")
-        edge.add([vert.index], w * d, "REPLACE")
-    b.bone = "Forearm" + k
-    line(c, p, 0.079, soot)
-    b.bone = "Hand" + k
-    globe("Palm", p + V((0, -0.016, -0.037)), (0.064, 0.052, 0.097), ash, 19)
-    b.tube(
-        "Thumb",
-        lambda t: p
-        + V(
-            (
-                -s * (0.031 + 0.061 * t),
-                -0.038 - 0.031 * sin(t * pi),
-                -0.069 * t - 0.083 * t * t,
+    for i in range(51):
+        u = (i + 0.21) / 51
+        if i % 7 not in (1, 5):
+
+            def stitch(t):
+                return bell(0.981 + 0.005 * t, u + t * 0.009, -0.0012)
+
+            hems.tube(
+                lambda t: stitch(t)[0], 0.00129, lambda t: stitch(t)[1], ash, 4, 4
             )
-        ),
-        lambda t: 0.021 - 0.01 * t,
-        ash,
+        if cos(tau * u) < 0.54:
+            point, w, _ = bell(1, u)
+            length = thread.uniform(0.01, 0.056)
+            hems.tube(
+                lambda t: point - Z * length * t + X * 0.004 * sin(t * 5),
+                lambda t: 0.0022 * (1 - 0.88 * t),
+                w,
+                coal,
+                7,
+                4,
+            )
+    # Compression folds fade into the upper sleeve under the shoulder seam.
+    for i in range(6):
+        offset = 0.09 + i * 0.022
+
+        def tuck(t):
+            return bell(offset + 0.13 * sin(pi * t), 0.03 + 0.53 * t, -0.002)
+
+        hems.tube(
+            lambda t: tuck(t)[0],
+            lambda t: 0.0037 * sin(t * pi),
+            lambda t: tuck(t)[1],
+            seam if i in (0, 4) else front,
+            29,
+            6,
+            lambda t, v: tuck(t)[2],
+        )
+    hems.tube(
+        lambda t: c.lerp(p, t),
+        lambda t: 0.071 - 0.023 * t,
+        hems.group(lower),
+        charcoal,
         17,
+        18,
     )
-    b.bone = "Fingers" + k
-    for j in range(4):
+    # The palm tapers towards the wrist. Spread each finger from the
+    # knuckle, articulate the last two phalanges with the old finger
+    # hinge and expose the bare ember under one chipped nail.
+    hw = hems.group(hand)
+    fw = hems.group(fingers)
+
+    def palm(t, u):
+        z, x, w, d, y = hems.profile(
+            [
+                (0.064, 0, 0.025, 0.024, 0.014),
+                (0.024, 0, 0.047, 0.038, 0.002),
+                (-0.015, 0, 0.051, 0.043, -0.012),
+                (-0.067, 0, 0.071, 0.039, -0.024),
+                (-0.093, 0.002, 0.066, 0.032, -0.027),
+                (-0.11, 0.004, 0.048, 0.019, -0.027),
+                (-0.115, 0.002, 0.014, 0.011, -0.026),
+            ],
+            t,
+        )
+        point = p + V((s * (x + w * sin(u * tau)), y - d * cos(u * tau), z))
+        return (
+            point,
+            hw,
+            (
+                (266 + 21 * sin(u * tau)) / 1024,
+                1 - (753 + 80 * t + 13 * cos(tau * u)) / 1536,
+            ),
+        )
+
+    hems.grid(22, 26, palm, front, s == 1)
+
+    def scale_bump(o, w, x, y, z, mat):
+        hems.oval(o, X * x, Y * y, Z * z, mat, w, 12, 7)
+
+    for j in range(5):
+        if j == 4:
+            curve = [
+                (-0.029, -0.032, -0.011),
+                (-0.056, -0.052, -0.045),
+                (-0.081, -0.064, -0.076),
+                (-0.092, -0.073, -0.114),
+                (-0.086, -0.08, -0.143),
+                (-0.077, -0.082, -0.154),
+            ]
+        else:
+            x = (j - 1.5) * 0.032
+            spread = (j - 1.28) * 0.013
+            length = (0.116, 0.143, 0.127, 0.094)[j]
+            curve = [
+                (x * 0.53, -0.039, 0.006),
+                (x * 0.77, -0.052, -0.058),
+                (x, -0.042, -0.092),
+                (x + spread, -0.057, -0.091 - length * 0.45),
+                (x + 1.27 * spread - 0.012, -0.044, -0.091 - length * 0.81),
+                (
+                    x + 1.15 * spread - 0.022,
+                    -0.014 + 0.009 * sin(j * 1.7),
+                    -0.091 - length,
+                ),
+            ]
 
         def digit(t):
-            return p + V(
-                (
-                    s * (0.028 * (j - 1.51) - 0.021 * t * t),
-                    -0.035 - 0.031 * sin(pi * t) + 0.034 * t * t,
-                    -0.074 - t * (0.154 - 0.011 * abs(j - 1)),
-                )
+            x, y, z = hems.profile(curve, t)
+            return p + V((s * x, y, z))
+
+        def weight(t):
+            return hw if j == 4 else hems.mix(hand, fingers, soft(0.32, 0.48, t))
+
+        def radius(t):
+            return (
+                (0.021 if j == 4 else 0.0168)
+                * (0.91 + 0.087 * cos(10 * pi * t) - 0.24 * t)
+                * sqrt(max(0.0001, 1 - soft(0.948, 1, t)))
             )
 
-        b.tube("Finger", digit, lambda t: 0.016 - 0.005 * t, ash if j % 2 else soot, 21)
-        globe("Knuckle", digit(0.419), (0.017, 0.017, 0.019), ash, 11)
-        globe("Char", digit(0.976), (0.011, 0.011, 0.015), coal, 11)
+        hems.tube(digit, radius, weight, ash, 31, 11)
+        for i in (2, 3, 4):
+            t = i / 5
+            q = radius(t)
+            scale_bump(digit(t), weight(t), 1.01 * q, 0.99 * q, 1.15 * q, ash)
+            hems.tube(
+                lambda a: digit(t)
+                + V(
+                    (
+                        (a - 0.5) * q * 1.5,
+                        -q * (0.97 - 1.32 * (a - 0.5) ** 2),
+                        0.0017 * sin(a * 6),
+                    )
+                ),
+                0.00123,
+                weight(t),
+                scab,
+                8,
+                5,
+            )
+        scale_bump(digit(0.93) - Y * 0.009, weight(1), 0.008, 0.005, 0.014, spall)
+        scale_bump(digit(0.976) - Y * 0.006, weight(1), 0.006, 0.005, 0.007, coal)
+        if j < 4:
+            # Thin tendons rise from the back of the hand into the knuckles.
+            hems.tube(
+                lambda t: digit(0.15 + 0.253 * t) - Y * (0.012 + 0.004 * sin(t * pi)),
+                lambda t: 0.0048 * sin(pi * t),
+                hw,
+                ash,
+                14,
+                6,
+            )
+        if j == 1:
+            scale_bump(
+                digit(0.94) - Y * 0.014, weight(1), 0.0016, 0.0014, 0.0039, cinder
+            )
+hems.finish("Swept cuffs and hands")
+
 # The original stone face, tilted toward its inscription. Rows measure
 # the chin, corners, temples and cranium in the three-quarter painting.
 # Map both halves independently to account for the foreshortened cheek.

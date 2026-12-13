@@ -1,6 +1,8 @@
 """Mother Nacre. Rebuild from her original GLB, including its embedded painting.
 
 blender -b -t 1 --python-exit-code 1 -P nacre.py -- ORIGINAL.glb model.glb
+ORIGINAL.glb is work/actor-drafts/cast/mother_nacre_open_rib/mother-nacre-open-rib-authored.glb
+from archive revision 4eee730940dfb25d98aa9e94b6ea95802e783332.
 The 620 by 930 design space is the full two-to-three source painting.
 """
 
@@ -271,6 +273,21 @@ for j in range(8):
             22,
             5,
         )
+# Darker than the outer rim, the new surfaces take their colour from
+# reflections on the shell. Only the few deepest highlights self-light.
+inner = metal("Folded abalone", (0.068, 0.096, 0.133), 0.47, 0.294)
+plum = metal("Amethyst fold", (0.103, 0.066, 0.097), 0.48, 0.31)
+glint = metal("Cold seam", (0.131, 0.225, 0.27), 0.59, 0.246)
+ember = metal("Sheltered lamps", (0.314, 0.146, 0.073), 0.32, 0.41)
+for m, c, power in [
+    (glint, (0.114, 0.218, 0.302), 0.32),
+    (ember, (0.704, 0.313, 0.112), 0.51),
+]:
+    bs = m.node_tree.nodes["Principled BSDF"]
+    bs.inputs["Emission Color"].default_value = (*c, 1)
+    bs.inputs["Emission Strength"].default_value = power
+
+
 # Hinged sternum with twenty overlapping scored rib pairs and an inset
 # seam at each edge, moving apart without deforming the dorsal plates.
 for s, side in ((-1, "L"), (1, "R")):
@@ -337,6 +354,128 @@ for s, side in ((-1, "L"), (1, "R")):
             oil if offset > 0.02 else rim,
             63,
             6,
+        )
+
+    # A narrow comb behind each lip. The old fine spines remain visible
+    # between the overlapping lower plates. Slide the inner edge back
+    # along the depth of the chamber before turning it toward the opening.
+    # The inner comb must follow its own hinge as the grasp opens.
+    for j in range(17):
+        h = 246 + 18.3 * j
+        height = 0.022 + 0.011 * sin(j * pi / 16)
+        length = 0.63 + 0.33 * sin(j * pi / 16)
+
+        def cusp(u):
+            back = 0.109 * u + 0.019 * u * u
+            leaf = (0.068 * u + 0.011 * sin(pi * u)) * length
+            return rib(h, 0, 1.4) + V(
+                (-s * leaf, back, -0.045 * u + 0.011 * sin(pi * u))
+            )
+
+        def spine(t, a):
+            r = (1 - 0.95 * t**2.8) * (0.84 + 0.16 * cos(t * pi * 4))
+            return cusp(t) + r * (X * 0.012 * cos(a) + Z * height * sin(a))
+
+        grid(
+            14,
+            10,
+            lambda t, v: (spine(t, v * tau), hinge, (t, v)),
+            inner if j % 4 else plum,
+            True,
+        )
+
+        # A second, uneven highlight at the hinge picks up fragments
+        # of the original iridescent shell painting as the plates open.
+        def line(t):
+            turn = pi * (0.67 + 0.18 * t)
+            return spine(0.06 + 0.51 * t, turn if s > 0 else pi - turn)
+
+        tube(
+            line,
+            lambda t: 0.001 + 0.0049 * sin(t * pi),
+            hinge,
+            front,
+            13,
+            7,
+            patch(223 if s < 0 else 352, h, 6, 12),
+        )
+        # A polished edge, then a smaller interruption in the reflected
+        # light around the hinge. The pink of the rear pearls recurs here.
+        tube(
+            lambda t: spine(0.03 + 0.91 * t, pi * (0.745 if s > 0 else 0.255)),
+            lambda t: 0.0013 + 0.0029 * sin(t * pi),
+            hinge,
+            glint if j % 4 != 1 else iris,
+            13,
+            5,
+        )
+        p = spine(0.62, pi if s > 0 else 0)
+        if j % 3 == 1:
+            oval(p, X * 0.0059, Y * 0.0063, Z * 0.009, glint, hinge, 8, 6)
+
+# Far down the chamber are the lamps of Nacre's village. Stagger them
+# in depth along the vault, so that when the rib flaps close the lights
+# disappear behind real plates. Keep the centre of the opening black.
+for s in (-1, 1):
+    for k in range(2):
+
+        def vault(t):
+            z = 291 + 256 * t
+            a = s * (
+                0.162
+                + 0.156 * k
+                + 0.16 * sin(pi * t)
+                + 0.042 * sin(2 * t * pi + 0.4 * s)
+            )
+            p = shellpoint(z, a, -6)
+            p.y += 0.327 * sin((z - 188) * pi / 397) ** 0.581 * cos(a)
+            return p - Y * (0.024 + 0.056 * k)
+
+        tube(vault, lambda t: 0.003 + 0.011 * sin(t * pi), body, dark, 35, 6)
+        for j in range(6):
+            t = 0.13 + j * 0.146 + 0.017 * k + 0.013 * s
+            p = vault(t)
+            tube(
+                lambda u: p + V((s * 0.03 * u, -0.023 * sin(u * pi), 0.028 * u)),
+                lambda u: 0.007 * (1.01 - u),
+                body,
+                oil if not j % 2 else plum,
+                10,
+                6,
+            )
+            if (s + j + 2 * k) % 3 == 0:
+                continue
+            oval(
+                p - Y * 0.012,
+                X * 0.0042,
+                Y * 0.0043,
+                Z * 0.0115,
+                ember if (j + k) % 4 == 0 else glint,
+                body,
+                8,
+                5,
+            )
+
+    # Recessed courses under the fixed half of the carapace catch a
+    # second reflection only after the outer valves have opened.
+    for j in range(9):
+
+        def arch(t):
+            u = 0.082 + 0.093 * j + 0.037 * t * t
+            z = 264 + 289 * u
+            a = s * (0.36 + 0.98 * t + 0.082 * sin(3 * pi * u))
+            p = shellpoint(z, a, -6)
+            p.y += 0.327 * sin((z - 188) * pi / 397) ** 0.581 * cos(a)
+            return p - Y * (0.024 + 0.029 * t)
+
+        tube(arch, lambda t: 0.013 * sin(pi * t) + 0.003, body, blue, 24, 7)
+        tube(
+            lambda t: arch(t) + Z * 0.009 - Y * 0.009,
+            lambda t: 0.0034 * sin(pi * t) + 0.0004,
+            body,
+            oil if j % 3 else iris,
+            20,
+            5,
         )
 
 # Two rigid elytra close around a line of inlaid vertebrae. Engraving
@@ -776,6 +915,74 @@ for n, (a, k, h, t) in legs.items():
             33,
             5,
         )
+    # The long flutes above still set the floor limit. A skirt of separate
+    # tapering fibres starts inside them and fans out into the free space
+    # below the arches. The upper and lower weighting matches the train.
+    # A dedicated seed keeps earlier procedural details deterministic.
+    comb = random.Random(8381 + s)
+    for j in range(26):
+        f = j / 25
+        length = comb.uniform(219, 317)
+        if j % 6 == 0:
+            length = 320 - 34 * f
+        wave = comb.uniform(-21, 21)
+        phase = comb.uniform(-pi, pi)
+        drift = comb.uniform(-32, 24)
+        thick = comb.uniform(0.0043, 0.0104)
+        hook = comb.uniform(10, 36)
+
+        def fibre(t):
+            x = (
+                73
+                + 30 * f
+                + 39 * t
+                + (31 + 99 * f) * t**4
+                + wave * sin(pi * t)
+                + 5 * t * sin(phase + 9 * t)
+            )
+            y = 19 + 35 * f + (54 + 154 * f + drift) * t + 22 * sin(phase + 4 * t) * t
+            z = 553 + length * t - hook * t**5
+            return P(300 + s * x, y, z)
+
+        def weave(t):
+            return mix(
+                "drape." + side,
+                "hem." + side,
+                ease(((length * t + 11) / 337 - 0.44) * 3.11),
+            )
+
+        tube(
+            fibre,
+            lambda t: thick * (1.05 - 0.96 * t * t) * (1 + 0.09 * cos(t * 31 + phase)),
+            weave,
+            (blue, dark, ash, oil, dark)[j % 5],
+            32,
+            6,
+        )
+        if j % 3 == 1:
+            tube(
+                lambda t: fibre(t) - Y * thick * (0.94 - 0.81 * t * t),
+                lambda t: 0.00146 * (1.1 - t * t),
+                weave,
+                glint if j % 8 == 1 else iris,
+                32,
+                4,
+            )
+        if j % 4 == 3:
+            for n in range(3):
+                u = 0.567 + 0.049 * n
+                r = thick * (1.18 - 0.17 * n)
+                oval(
+                    fibre(u),
+                    X * r,
+                    Y * r,
+                    Z * r * 1.26,
+                    iris if n != 1 else oil,
+                    weave(u),
+                    8,
+                    5,
+                )
+
 mesh = bpy.data.meshes.new("Layered mantle")
 mesh.from_pydata(verts, [], faces)
 mesh.update()

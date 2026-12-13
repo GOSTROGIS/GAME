@@ -56,46 +56,46 @@
     "sheetSha256": "0f729f34fa4fe350c2a80596d5a9bb6f101242343ce38f46893221803f0aeebd"
   },
   "cast/mother_nacre_open_rib": {
-    "sha256": "08aaa84d9ec285457df2ea587bcd5609174fa764817d2940eccd90f063572d72",
+    "sha256": "4650095dce85777505dcb6844c74dbdf04ebb899746cd04aaa541c6673e22e39",
     "portrait": "assets/characters/npcs/charnel-princes/mother-nacre-open-rib-v1.png",
     "portraitSha256": "1c79c2d6ed46a06d61b078e1f0119c2e48c94eb72a21516fc50488a2804707ca",
-    "silhouette": "The rib cage has a recessed black interior. Three pairs of hands reach around the void. Profile shows how the wrists and fingers pass forward of the raised shell.",
-    "rear": "A central strand of pearls follows the carapace between the paired rows of horizontal ribs. The hanging black drapes fall outside the thin legs.",
+    "silhouette": "Seventeen pairs of inset abalone plates turn with the outer ribs. As the hands part, a few amber lamps appear in the fixed inner vault. The unlit space between them stays deep and narrow at rest.",
+    "rear": "Two pearl-seamed shell covers flank the spine. A fan of fifty-two tapered fibres falls from the existing trains, with petrol-blue filaments between the darker flutes. The shortest threads end well above the talons.",
     "views": {
-      "study": "ebb824ecf111ec3fd26885b65551aed22ba9ce0c219e51aedf2ee803d2d0602a",
-      "side": "f720d0423c70905ee53a353a82b0960b232a9a9847ac83cff9ccb4102b66dd33",
-      "rear": "c3c21ca116e600f712c2b3169ad9a737c40f91a6bc154f4d01ad3b3eeb64d479",
-      "combat": "db56a6860e12f9168d2fe83a000462af8af1aa7cd6d81d4c6654f15d0dab1627"
+      "study": "5141bc60d49aece5a5c5380e6886a03f24565034f306ae8542b51a5e9d7722d9",
+      "side": "0242a437121953eac80012cc5271a58a59f3d8e7b8794b415b36cbff2fef8ccc",
+      "rear": "eacc989cd46a59914d72650c9a1b08af53b8a58ab95687f7026dcdea5bd71d35",
+      "combat": "18311bd4c69481045c744b6ad37118b4aa3cc4a20ce938bad19d8afb5b58916a"
     },
-    "sheetSha256": "9ca4f883154483bae21fb94b67fe3f9797ab22604e8d0bb2eab44c45934562f3"
+    "sheetSha256": "ed95395b0703c2315e3956c410b20de525e4732e5c279c42db8677a94d3c0fca"
   },
   "cast/canoness_vael_kindly_knife": {
-    "sha256": "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4",
+    "sha256": "5b3ee35f73eb69111cf9f413f6d9a2f0c3fa983ba385b2d3e194656e83e38478",
     "portrait": "assets/characters/npcs/lucent-synod/canoness-vael-kindly-knife-v2.png",
     "portraitSha256": "82968872a1f807d516f3c456ad1b02711385d8a26e89648d57279ed153326ee4",
-    "silhouette": "Fluted fabric conceals the face as in the portrait. The lifted palm collects six lights. The three rear leaf pivots on each side allow distinct arcs in profile.",
-    "rear": "Window panels ride on staggered round hinges over a plated spine. Neighboring leaves in the revised export were checked for intersections across all 394 samples.",
+    "silhouette": "The closed nacre veil falls in scalloped pleats below the shoulders. Fine rows of gilt stitching lead into a fitted breastpiece. A long embroidered point hangs between the greaves above the ankles.",
+    "rear": "Six lancet windows retain their staggered hinges and inset tracery. Both hip plates clear the turned edges of the stole across all 394 frames. The lifted glove gathers all six lights back into the palm.",
     "views": {
-      "study": "746ca036c41a4b18f54fd3e32f5e85fb77a78813b6544262e06cb002e41417e4",
-      "side": "62639d0cae1885d8229e45a3cd8d99c4257000c7e752e95ed52ba514971e1916",
-      "rear": "15b6a4005529574b007219ced9690e1c98bab93f1f62856ad94b999d5ecd8fa0",
-      "combat": "008f2a18bca109fde25c8c2dd6c6014c025e3fd471aedfd3291dd1371c145c86"
+      "study": "f38691b32ecc6992da8b31c784ae89ab6c19c6f4dbaf05f9d3a97bc369d310f8",
+      "side": "779274fa965e9f90b164003daff3b1268c261879216c115992c03047bd8af7d9",
+      "rear": "7fccb9405f5e291278975160005f24b7635d321a308c29b31432b74c891127be",
+      "combat": "ffcdf5da0023a0bc2ab4d78c1da52d0cfbae7703112120996122b6927f003752"
     },
-    "sheetSha256": "4515d708267473dc00e62acda89167cafa14354db90e1804efd09f0a0837534c"
+    "sheetSha256": "bb80350969893fddf6b9f7c1729b0a6c2269df41114d5b68981bfc3ff70b4071"
   },
   "bestiary/armistice_giant": {
-    "sha256": "891c677ee570bc559c139d28789ba67e1fb87aa84466e37efbffcab453443174",
+    "sha256": "ff5a7f948ae79ae947a31fdf3d00b85f84de2dfef4af18ada64a1b852694ed17",
     "portrait": "assets/bestiary/forms/march-deserters/armistice-giant-v1.png",
     "portraitSha256": "3d71103df5e943a13a5b57ce7fc9c8f74e89696edb9f74d9bc1c41aed5f25112",
-    "silhouette": "Two masks turn in opposition above separate collars. From the side the shared banner and curved breastplate carry their depth through both turns. Minor cloth overlap at full extension.",
-    "rear": "The braided medallion and border trim give the joined back a centerline below the two necks. Shared hem settles after the lunge.",
+    "silhouette": "A gilded border separates the pale standard from the two dark collars. Twelve uneven streamers part over the masks as the envoys turn. Red end ties hang free of both shoulders.",
+    "rear": "The braided waist drum sits below the two halves of the standard. The folded linen shows both stitched seals on the reverse. Narrow threads trail the longer strips.",
     "views": {
-      "study": "568712b5dbc5b853d9fc228c5767ce9f0a38f5bba8ae891915cc23077266cd75",
-      "side": "0529d26e5949ef24a8d137167a44561ccbec358cab9acb5f60f8a772134a6bcb",
-      "rear": "c936fb3d1d0db673259e7bb183425888553109fe78dca7be918027b8307738c4",
-      "combat": "0520e927ab6ad0fed85580dd78bd8729e897dd7f7b27522a0941f3a71b9d6c4a"
+      "study": "adb3f8c11961585ad999284344448e744ffffaf09a9d1cb7d9ef24ee7dfee14c",
+      "side": "412e882729640c4d3abb434a56774fb68ede69c322534ab0bb6aba7ae57affd5",
+      "rear": "63b74d36142a610dcac94cc095f2cd480491c2860a2ef05e3449e494e48f2260",
+      "combat": "43fc1bfec0478ad459918b6ba215f4955bc17496651b7f132e7d5736453fc8e3"
     },
-    "sheetSha256": "c39c848a405967f70fbf01e494380dfd9322340a0c7fe9a7a6fd3691f1720e6a"
+    "sheetSha256": "0c618167f4a747844a779007657b888907e3b45f71eddec7c9e1e28cf820ab8e"
   },
   "bestiary/razorwing_moth": {
     "sha256": "9078ca8a635559e078e9ec56fa6f74c34aa99166b9f8d5391addc1146a0886aa",
@@ -126,18 +126,18 @@
     "sheetSha256": "acdfe838ef8170fc0d0a682988b6bb2491677081bd3da0dde09930df7880d206"
   },
   "bestiary/ash_husk": {
-    "sha256": "99f81451db19277c5600349a38ecd1130102c4dbc06673acb3798c5d061678a5",
+    "sha256": "e6ab438ff299baa6534adbceb17a5e3c163f8adb1843d935de20bf59e885006e",
     "portrait": "assets/bestiary/forms/ashbound/ash-husk-v1.png",
     "portraitSha256": "f7a45ecfe869092745de40b7288556b4a846a72ce014c9feb80e157e6b7b6175",
-    "silhouette": "Hollow cheeks and a raised collar above a hanging tablet. Sleeves have separate trailing folds, with articulated fingers hanging below each cuff. Check the three reaching poses.",
-    "rear": "Crossed leather straps meet above a looped binding at the waist. The dark skirt retains visible folds and a torn edge. Some sleeve folds stretch in profile.",
+    "silhouette": "The blank tablet hangs below the split clay face. Raised cuff fronts expose five separate digits on each hand, chipped nails and a trace of live coal.",
+    "rear": "Cloth gathers over the shoulder seams and into the elbows. Dark-lined cuffs fall past the hands on separate drape joints. Crossed straps lead to the tied waist.",
     "views": {
-      "study": "54e4adee084ad0a00fc3180e6c737b49a4df82c3276a8b12ee26bb41be9e9669",
-      "side": "e94fc7c8c4f1155c4b48d00680c593cd299a39c8fbaffcfdc96bd4f647b13ff8",
-      "rear": "86840fa7b4c1994949e514166242579e9639668c3cfe0c417e44b9617ff94911",
-      "combat": "2d032e8cb1a790b3b55c8437f7ccc58093cde2287dc51654be77709274cbb4a6"
+      "study": "28a60f48e0e180b243725bd4b52ae983036cd9579fc4d1102b245eecc4139d21",
+      "side": "81cb5599cda696d3e322b824e60adf6f5a33ecbdce6ae03a0809ec3aa3ffb8a8",
+      "rear": "18a796c3627adc611e9aed8092575ee5da7625f7b649f7e5abd24888b2db5d66",
+      "combat": "fb88e1a486c11735455b4a3311402f5d3c92b1c65b1b688184c911bce2090d11"
     },
-    "sheetSha256": "c2c57393b8d7dbd40c04ace61db5ca17db02635d100b8dec468d7fa929d81e23"
+    "sheetSha256": "c16fc93829d2984ac495b2349698a67c77961e550a061e342142d12eb8fd1aa6"
   },
   "bestiary/the_unentered": {
     "sha256": "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5",
@@ -154,18 +154,18 @@
     "sheetSha256": "d733d7f61f253de574c771ddd4312447e3d2fee017a3fde78b938d92100a6970"
   },
   "cast/teth_varo": {
-    "sha256": "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4",
+    "sha256": "af827388e69a3f18882435dc9632e926d3bc6c4246df20e305289356e07a5621",
     "portrait": "assets/characters/npcs/exact-word/teth-varo-v1.png",
     "portraitSha256": "9bd3394e1de9819e01e743330b6ea9ca2c692741cc0fadae1e18178ac056b462",
-    "silhouette": "The sculpted nose, cheeks and brow project beyond a standing collar. Gloved hands close around the case and staff. The case hinge opens for the seal.",
-    "rear": "The triangular back panel carries a circular emblem and orange piping. Bound sleeves stand apart from the pleated split coat and short rear hair.",
+    "silhouette": "Rounded sleeve caps slope away from the standing collar. Wine-red facings with brass edge stitching follow each split skirt independently. The keeper retains his gaunt cheeks, swept iron-grey hair, staff and hinged writ case.",
+    "rear": "The circular seal, triangular back panel and orange piping remain visible above the pleated coat. Narrowed shoulder crowns retain the paired sleeve bindings. The hair clears the newly modelled rims and hollows of the ears.",
     "views": {
-      "study": "6e76d96160624076bc8a6dfa2a7f47b5be3451b1167443c5c9b01f62c4c68f76",
-      "side": "31a454500bfbe71487c61c948e3ef763659f2deb78b279c6ad600f320a8b043b",
-      "rear": "3a3adc9aab3c3b5424530436eb504c0dcc07a066a11e6b4c6d24af91c5607f3c",
-      "combat": "a29a9b4a9bbaf2648d4d12baaf1f978b2a517442e282bb7d7f8bc40f5400067e"
+      "study": "4e9971e79b7d98f1086f0077dcc52bb73fa706f675d7e3366031ca01920baf15",
+      "side": "c3db60d66d3fe75f95643a3f9be78e354e7f7a5ded1f34e0594f52c6e387a68a",
+      "rear": "4eae63433b084a7dfc8a9cb5839a9fdae55bd5cf00c92c76ae4b76fa20f41928",
+      "combat": "a5caed5e9167abefbb23cc488693d2137e3bf7cb22b0a060a521bc6d3ea0680e"
     },
-    "sheetSha256": "b40970f22bdc1516eb58c38c015ad3d910f0accbf9cb2a4dd42fb18eb2da36eb"
+    "sheetSha256": "c491aaa556ede9ed9522919fbab3ea1ef6783dbe0b0f2a350d355ff99ad37950"
   },
   "origins/bell_warden": {
     "sha256": "2ce174af4af12b3ef1f948461f4eba95bc428cef1a7ea1c8fc859b0c7c258fce",

@@ -1,5 +1,5 @@
 {
-  "revision": "4eee730940dfb25d98aa9e94b6ea95802e783332",
+  "revision": "9fedffe9fc7f08657750023144727af323769c45",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -410,13 +410,13 @@
     },
     "cast/teth_varo": {
       "model": "work/actor-drafts/cast/teth_varo/courtyard/model.glb",
-      "sha256": "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4",
-      "bytes": 7865820,
+      "sha256": "af827388e69a3f18882435dc9632e926d3bc6c4246df20e305289356e07a5621",
+      "bytes": 8461900,
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "6331ee25126aa0bb546fec4811dec56c29a28c48",
-        "timestamp": 1797091360
+        "commit": "9fedffe9fc7f08657750023144727af323769c45",
+        "timestamp": 1797201889
       }
     },
     "cast/vellin_the_unwritten": {
@@ -564,13 +564,13 @@
     },
     "cast/canoness_vael_kindly_knife": {
       "model": "work/actor-drafts/cast/canoness_vael_kindly_knife/courtyard/model.glb",
-      "sha256": "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4",
-      "bytes": 15133940,
+      "sha256": "5b3ee35f73eb69111cf9f413f6d9a2f0c3fa983ba385b2d3e194656e83e38478",
+      "bytes": 16893188,
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
-        "timestamp": 1797088098
+        "commit": "9fedffe9fc7f08657750023144727af323769c45",
+        "timestamp": 1797201889
       }
     },
     "cast/deacon_halix_bell_of_noon": {
@@ -597,13 +597,13 @@
     },
     "cast/mother_nacre_open_rib": {
       "model": "work/actor-drafts/cast/mother_nacre_open_rib/courtyard/model.glb",
-      "sha256": "08aaa84d9ec285457df2ea587bcd5609174fa764817d2940eccd90f063572d72",
-      "bytes": 9368596,
+      "sha256": "4650095dce85777505dcb6844c74dbdf04ebb899746cd04aaa541c6673e22e39",
+      "bytes": 11816400,
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "aaee9fdc8e97d5671fc7f7da2fd33b30d934c017",
-        "timestamp": 1797088098
+        "commit": "9fedffe9fc7f08657750023144727af323769c45",
+        "timestamp": 1797201889
       }
     },
     "cast/prince_thirteen_throats": {
@@ -1367,13 +1367,13 @@
     },
     "bestiary/ash_husk": {
       "model": "work/actor-drafts/bestiary/ash_husk/courtyard/model.glb",
-      "sha256": "99f81451db19277c5600349a38ecd1130102c4dbc06673acb3798c5d061678a5",
-      "bytes": 11014588,
+      "sha256": "e6ab438ff299baa6534adbceb17a5e3c163f8adb1843d935de20bf59e885006e",
+      "bytes": 12716436,
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "6331ee25126aa0bb546fec4811dec56c29a28c48",
-        "timestamp": 1797091360
+        "commit": "9fedffe9fc7f08657750023144727af323769c45",
+        "timestamp": 1797201889
       }
     },
     "bestiary/ledger_crawler": {
@@ -2346,13 +2346,13 @@
     },
     "bestiary/armistice_giant": {
       "model": "work/actor-drafts/bestiary/armistice_giant/courtyard/model.glb",
-      "sha256": "891c677ee570bc559c139d28789ba67e1fb87aa84466e37efbffcab453443174",
-      "bytes": 9462888,
+      "sha256": "ff5a7f948ae79ae947a31fdf3d00b85f84de2dfef4af18ada64a1b852694ed17",
+      "bytes": 11510812,
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "6331ee25126aa0bb546fec4811dec56c29a28c48",
-        "timestamp": 1797091360
+        "commit": "9fedffe9fc7f08657750023144727af323769c45",
+        "timestamp": 1797201889
       }
     },
     "bestiary/aisle_floater": {

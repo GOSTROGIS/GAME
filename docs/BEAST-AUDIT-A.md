@@ -178,11 +178,13 @@ Each row compares the linked art with the existing front, side, rear and combat-
 
 ## Reviewed replacements
 
-Original findings 121 · Reviewed replacements 13 · Still open 108. Select a name for the current views or a hash for motion evidence.
+Original findings 121 · Reviewed replacements 15 · Still open 106. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
 | [bestiary/abbot_of_exact_words](../site/model-catalog/views/bestiary-abbot_of_exact_words.webp) | P0 | [`951d9a5c69`](animation/abbot-of-exact-words.gif) | The command is engraved in separate tiles above the open cowl. Seven ivory teeth hang under it. A rope passes beneath the white feet and rises to each shoulder, leaving a window through the torso. Sideways, the halo sits well behind the rim of the hood. Both forearms bow forward, with knotted palms turned up. The folded cloth falls over the upper rope from behind. |
+| [bestiary/armistice_giant](../site/model-catalog/views/bestiary-armistice_giant.webp) | P2 | [`ff5a7f948a`](animation/armistice-giant.gif) | A gilded border separates the pale standard from the two dark collars. Twelve uneven streamers part over the masks as the envoys turn. Red end ties hang free of both shoulders. The braided waist drum sits below the two halves of the standard. The folded linen shows both stitched seals on the reverse. Narrow threads trail the longer strips. |
+| [bestiary/ash_husk](../site/model-catalog/views/bestiary-ash_husk.webp) | P1 | [`e6ab438ff2`](animation/ash-husk.gif) | The blank tablet hangs below the split clay face. Raised cuff fronts expose five separate digits on each hand, chipped nails and a trace of live coal. Cloth gathers over the shoulder seams and into the elbows. Dark-lined cuffs fall past the hands on separate drape joints. Crossed straps lead to the tied waist. |
 | [bestiary/ash_tenant](../site/model-catalog/views/bestiary-ash_tenant.webp) | P0 | [`1eed0750aa`](animation/ash-tenant.gif) | The bowed, cracked skull sits above a brick arch. The iron hatch opens onto banked coals. Split strips of charred cloth expose thirteen pairs of ribs and the hooked tips of the spine. |
 | [bestiary/brackish_mimic](../site/model-catalog/views/bestiary-brackish_mimic.webp) | P0 | [`337a1758af`](animation/brackish-mimic.gif) | A pointed crown and gill fans rise above a broad scaled breast. The wrists open into webbed fingers, and a single forked shadow joins the flippers. Two amber lights mark a false coast on the back. A thin turquoise tide climbs the rocks while ribbons of kelp hang from the shoulder plates. |
 | [bestiary/cairn_maggot](../site/model-catalog/views/bestiary-cairn_maggot.webp) | P0 | [`c2c2318812`](animation/cairn-maggot.gif) | Amber eyes sit beneath the inner coil of the fractured shale shell. The plated tail narrows to a single dark barb above eight low feet. |

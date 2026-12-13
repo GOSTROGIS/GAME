@@ -1,16 +1,21 @@
-"""The two envoys of Mutual Withdrawal, built on the original game GLB."""
+"""The two envoys of Mutual Withdrawal, built on armistice-giant-authored.glb."""
 
 import bpy, sys, random
 from pathlib import Path
 from math import pi, tau, sin, cos
 
 sys.path.insert(0, str(Path(__file__).parent))
+import bmesh
+import numpy as np
 from performance import V, Q, X, Y, Z, bake
 from stride import plant
 from portrait import portrait, material, finish
 from measured import paint, uv
 
 src, out = map(Path, sys.argv[-2:])
+assert (
+    src.resolve() != out.resolve()
+), "Keep the authored source separate from its review export"
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(src))
 rig = bpy.data.objects["Armistice Giant"]
@@ -44,16 +49,26 @@ def ease(t):
 
 # Preserve the original heraldry, sleeve plates, pointed shoes and split hems.
 # Pull back the rear lining and curve the two ridgelines around the standard.
+# Remove only the ten old rigid ribbons. Keep the mast and crossbar,
+# the source material slots and the rest of the authored surface intact.
+banner_group = body.vertex_groups["banner"].index
+remove = {
+    v.index
+    for v in body.data.vertices
+    if any(g.group == banner_group and g.weight > 0.9999 for g in v.groups)
+}
+assert len(remove) == 440
+bm = bmesh.new()
+bm.from_mesh(body.data)
+bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.index in remove], context="VERTS")
+bm.to_mesh(body.data)
+bm.free()
 new_groups = {}
 for v in body.data.vertices:
     n = body.vertex_groups[max(v.groups, key=lambda g: g.weight).group].name
     x, y, z = v.co
     if n == "standard":
         v.co.z = (z - 0.06363636) * 1.023
-    elif n == "banner":
-        v.co.y += 0.024 * sin(x * 49 + 7 * z)
-        if z < 2.346:
-            new_groups.setdefault("Fray", []).append(v.index)
     else:
         index = int(n.split(".")[1])
         s = 2 * index - 1
@@ -300,13 +315,6 @@ for j in range(7):
         )
 
     tube(braid, 0.008, leather if j % 2 else iron, 64)
-brush.bone = "Head"
-for s in (-1, 1):
-    tube(
-        lambda u: V((s * (0.158 - 0.149 * u), -0.026, 2.598 - 0.044 * sin(pi * u))),
-        0.005,
-        rim,
-    )
 brush.bone = "Truce"
 for s in (-1, 1):
     tube(
@@ -322,7 +330,192 @@ for s in (-1, 1):
             gold,
             3,
         )
+# Two halves of one field standard. The fixed brass suspension rings follow
+# the transverse bar, the hanging centre takes the banner's twist and the
+# long ends take Fray's delayed pitch. Each new vertex has a rest-space
+# weight based on its distance below the hem, including the pulled threads.
+import harbor_mesh as loom
+
+loom.rig = rig
+loom.front = cloth
+fixed = loom.group("standard")
+linen = material("Faded armistice linen", (0.48, 0.356, 0.196))
+linen.use_nodes = True
+tree = linen.node_tree
+principled = tree.nodes["Principled BSDF"]
+principled.inputs["Roughness"].default_value = 0.924
+# The weave, water stains, tarnished piping and peppering of oxides are
+# packed as a texture so that the cloth also holds up when seen from behind.
+n = 512
+y, x = np.mgrid[0:n, 0:n].astype(np.float32) / n
+grain = np.random.default_rng(1587)
+dye = 0.68 + 0.095 * np.cos(x * 70 + y * 4) + 0.034 * np.sin(y * 107 + x * 17)
+dye += 0.066 * np.sin(y * 816 + x * 16) * np.sin(x * 1440) + grain.normal(
+    0.0, 0.047, (n, n)
+)
+dye *= 1 - 0.36 * np.clip(1 - 2.19 * y, 0, 1)
+for _ in range(81):
+    a, b = grain.uniform(0, 1, 2)
+    size = grain.uniform(0.002, 0.056)
+    stain = np.exp(-((x - a) ** 2 + ((y - b) * 1.63) ** 2) / size**2)
+    dye *= 1 - stain * grain.uniform(0.106, 0.543)
+pixels = np.ones((n, n, 4), dtype=np.float32)
+pixels[:, :, :3] = dye[:, :, None] * np.array([1, 0.891, 0.717], dtype=np.float32)
+selvedge = np.minimum(x, 1 - x)
+pixels[(selvedge > 0.042) & (selvedge < 0.06), :3] *= [0.39, 0.256, 0.192]
+pixels[(selvedge > 0.078) & (selvedge < 0.087), :3] *= [0.69, 0.46, 0.36]
+image = bpy.data.images.new("Unbleached treaty cloth", n, n)
+image.pixels.foreach_set(pixels.ravel())
+image.pack()
+node = tree.nodes.new("ShaderNodeTexImage")
+node.image = image
+tree.links.new(node.outputs["Color"], principled.inputs["Base Color"])
+braid = material("Gilt thread", (0.698, 0.453, 0.205))
+braid.metallic = 0.41
+braid.roughness = 0.36
+ends = material("Untwisted flax", (0.514, 0.378, 0.231))
+cord = material("Red binding", (0.225, 0.035, 0.022))
+random_edge = random.Random(321)
+for side, lengths in [
+    (-1, [0.188, 0.114, 0.164, 0.079, 0.123, 0.092]),
+    (1, [0.139, 0.207, 0.088, 0.147, 0.062, 0.146]),
+]:
+    # Extend the ends of the original sloping bar without moving its centre.
+    def bar(u):
+        return V((side * u, 0, 2.601 - 0.114 * side * u))
+
+    brush.bone = "standard"
+    tube(lambda t: bar(0.146 + 0.073 * t), 0.011, iron, 13)
+    for x0 in [0.163, 0.194, 0.21]:
+        rimline(bar(x0), Y * 0.014, Z * 0.014, 0.0037, braid)
+    ball(bar(0.223), (0.016, 0.017, 0.017), rim)
+
+    def upper(u):
+        return bar(0.026 + 0.154 * u) - 0.019 * Y - Z * (0.025 + 0.044 * sin(u * pi))
+
+    for x0 in [0, 1]:
+        p = bar(0.026 + 0.154 * x0)
+        rimline(p - 0.009 * Z, Y * 0.017, Z * 0.021, 0.004, braid)
+        ball(upper(x0), (0.009,) * 3, cord)
+
+    def skin(u, v):
+        # v is measured in metres below the folded top. Tails splay and
+        # alternate in depth instead of occupying the same narrow plane.
+        openout = ease((v - 0.135) / 0.196)
+        wave = sin(24 * u + v * 8 + side * 0.5)
+        roll = (
+            0.022 * wave + 0.005 * sin(45 * u + v * 10) + 0.013 * sin(13 * u + v * 15)
+        )
+        p = upper(u)
+        p.x += side * (
+            0.022 * v + 0.054 * openout * u + 0.012 * sin(9 * u + v * 15) * openout
+        )
+        p.y += roll * ease(v / 0.075) + 0.041 * openout * sin(11 * u + side * 8 * v)
+        p.z -= v + 0.009 * wave * ease(v / 0.184)
+        return p
+
+    def bound(v):
+        if v < 0.15:
+            return loom.mix("standard", "banner", ease(v / 0.15))
+        return loom.mix("banner", "Fray", ease((v - 0.15) / 0.119))
+
+    def field(u, v):
+        return skin(u, v), bound(v), (u, 1 - v / 0.458)
+
+    # One uninterrupted upper field divides into six independently cut
+    # tails. Match their root sampling exactly, with the overlap hidden
+    # inside the joint row of the original sheet.
+    join = 0.186
+    loom.grid(32, 72, lambda v, u: field(u, join * v), linen)
+    loom.tube(upper, 0.0054, fixed, braid, 43, 7)
+    for e in (0, 1):
+        loom.tube(
+            lambda t: skin(e, t * join), 0.0043, lambda t: bound(t * join), braid, 31, 7
+        )
+    # The paired lozenges echo the bronze rings on the reverse medallion.
+    for face in [-1, 1]:
+        for i, r in enumerate([0.269, 0.206]):
+
+            def mark(t):
+                return 0.5 + r * cos(tau * t), 0.084 + 0.185 * r * sin(tau * t)
+
+            loom.tube(
+                lambda t: skin(*mark(t)) + Y * face * 0.0016,
+                0.0022 if i else 0.003,
+                lambda t: bound(mark(t)[1]),
+                braid if i else cord,
+                28,
+                6,
+            )
+        for row in range(22):
+            a = (row + 0.15) / 22
+            loom.tube(
+                lambda t: skin(a + t * 0.025, 0.014) + Y * face * 0.0015,
+                0.0012,
+                fixed,
+                ends,
+                3,
+                4,
+            )
+    for i, length in enumerate(lengths):
+
+        def rag(u, v):
+            pinch = ease(v) * (0.24 + 0.53 * v)
+            x = (i + u + (0.5 - u) * pinch + 0.195 * v * sin(i + 3.3 * v)) / 6
+            d = (
+                join
+                + v * length
+                + 0.008 * (sin(18 * u + 3 * i) + 0.66 * sin(31 * u)) * v**7
+            )
+            x += 0.003 * sin(32 * v + i) * v * (1 - v)
+            return x, d
+
+        loom.grid(22, 12, lambda v, u: field(*rag(u, v)), linen)
+        for e in [0, 1]:
+            outer = (i == 0 and e == 0) or (i == 5 and e == 1)
+            loom.tube(
+                lambda v: skin(*rag(e, v)),
+                lambda v: (0.0043 if outer else 0.0017) * (1 - 0.88 * v**2),
+                lambda v: bound(rag(e, v)[1]),
+                braid if outer else ends,
+                29,
+                5,
+            )
+        for j in range(7):
+            start = random_edge.uniform(0.53, 0.97)
+            u = random_edge.choice([0.016, 0.981])
+            p = skin(*rag(u, start))
+            fall = random_edge.uniform(0.016, 0.053)
+
+            def thread(t):
+                return p + V(
+                    (0.007 * sin(5 * t + j), 0.011 * sin(3 * t + i), -fall * t)
+                )
+
+            loom.tube(
+                lambda t: thread(t) - V((0, 0.011 * sin(i), 0.0)) - X * 0.007 * sin(j),
+                lambda t: 0.0013 * (1 - 0.93 * t),
+                bound(rag(u, start)[1]),
+                ends,
+                8,
+                4,
+            )
+
+    # A loose tie on each end gives a readable silhouette even in profile.
+    def tie(t):
+        return bar(0.201) + V(
+            (
+                side * (0.009 * sin(t * 13) + 0.069 * t),
+                0.021 * cos(t * 8) - 0.013,
+                -(0.193 if side < 0 else 0.139) * t,
+            )
+        )
+
+    loom.tube(tie, 0.0028, lambda t: bound(0.12 * t), cord, 26, 6)
+    loom.bead(tie(1), 0.007, bound(0.12), rim)
 finish(body, rig, None)
+loom.finish("Twelve torn streamers")
+
 counts = dict(Idle=106, Move=42, Attack=84, Hit=24, Victory=86, Yield=68)
 
 

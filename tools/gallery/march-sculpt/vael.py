@@ -354,17 +354,21 @@ def veil(u, v):
     )
     d = min(a, tau - a)
     flutes = (0.003 + 0.012 * v**4) * cos(14 * a + 0.41 * sin(5 * v)) * ease(v / 0.39)
-    brow = 0.006 * exp(
+    brow = 0.009 * exp(
         -(((d - 0.384) / 0.27) ** 2) - ((z - 2.161) / 0.014) ** 2
-    ) - 0.005 * exp(-(((d - 0.384) / 0.22) ** 2) - ((z - 2.143) / 0.011) ** 2)
-    nose = 0.016 * exp(-((d / 0.191) ** 2) - ((z - 2.118) / 0.034) ** 2) + 0.003 * exp(
+    ) - 0.008 * exp(-(((d - 0.384) / 0.22) ** 2) - ((z - 2.143) / 0.011) ** 2)
+    nose = 0.019 * exp(-((d / 0.191) ** 2) - ((z - 2.118) / 0.034) ** 2) + 0.003 * exp(
         -((d / 0.227) ** 2) - ((z - 2.081) / 0.007) ** 2
     )
     return V(
         (
             (w + flutes) * sin(a),
-            -0.042 - (r + flutes + nose + brow) * cos(a),
-            z + 0.017 * v**4 * cos(8 * a) + 0.044 * v**5 * sin(a) ** 2,
+            -0.042
+            - (r + flutes + nose + brow + 0.012 * v**5 * max(0, cos(a)) ** 4) * cos(a),
+            z
+            + 0.013 * v**4 * cos(8 * a)
+            + 0.044 * v**5 * sin(a) ** 2
+            - 0.061 * v**5 * max(0, cos(a)) ** 3,
         )
     )
 
@@ -403,29 +407,152 @@ for s in [-1, 1]:
         )
 bead(V((0, -0.046, 2.26)), 0.011, gold)
 
-# Gilded orphrey hangs ahead of the knees on its own joint.
-b.bone = "Orphrey"
+# The face is meant to stay unreadable. The lower pleat lengthens
+# in front of the shoulders and carries a double row of couched thread.
+b.bone = "Veil"
+for s in (-1, 1):
+
+    def edging(t):
+        a = s * (0.109 - 0.037 * sin(pi * t))
+        return veil(a, 0.26 + 0.713 * t) - Y * 0.0021
+
+    tube(edging, lambda t: 0.0007 + 0.00094 * sin(pi * t), leaf, 61)
+    for j in range(3):
+        v = 0.91 + j * 0.014
+        tube(
+            lambda t: veil(s * (0.014 + 0.072 * t), v - 0.006 * sin(t * pi))
+            - Y * 0.0017,
+            0.00072,
+            leaf,
+            29,
+        )
+    bead(edging(0.937), 0.0037, leaf)
+
+# A fitted ivory breast piece ends in a gold lancet. Only the lower
+# point follows the orphrey, so the opening stays well inside the hips.
+b.bone = "Votive"
 
 
-def tabard(u, v):
-    w = (0.082 - 0.051 * v) * (1 - ease((v - 0.847) / 0.153))
+def escutcheon(u, v):
+    z, r, d = lerp(
+        [
+            (1.761, 0.079, 0.191),
+            (1.694, 0.108, 0.202),
+            (1.629, 0.096, 0.189),
+            (1.548, 0.072, 0.159),
+            (1.462, 0.055, 0.148),
+            (1.368, 0.063, 0.191),
+            (1.295, 0.074, 0.247),
+            (1.216, 0.053, 0.274),
+            (1.142, 0.022, 0.299),
+            (1.071, 0.002, 0.307),
+        ],
+        v,
+    )
+    x = u * 2 - 1
     return V(
         (
-            (2 * u - 1) * w,
-            -0.161 - 0.091 * sin(pi * v * 0.799) + 0.011 * cos(4 * pi * u),
-            1.329 - 1.01 * v + 0.046 * (1 - v) * abs(u - 0.5),
+            x * r,
+            -d + 0.007 * x * x - 0.004 * cos(pi * x * 3) * sin(pi * v) ** 2,
+            z + 0.033 * (x * x) * sin(pi * v),
         )
     )
 
 
-painted(
-    tabard, 28, 31, lambda u, v: (355 + 41 * (u - 0.5) * (1 - 0.761 * v), 512 + 342 * v)
-)
-for x in [0, 0.092, 0.5, 0.908, 1]:
-    tube(lambda t: tabard(x, t), 0.0046 if x in (0, 1) else 0.0028, leaf, 36)
-for i in range(3):
-    p = tabard(0.5, 0.078 + i * 0.049) - Y * 0.013
-    orb(p, X * 0.012, Y * 0.009, Z * 0.023, gold)
+b.grid("Votive", lambda u, v: escutcheon(1 - u, v), 52, 73, enamel)
+for s in (-1, 1):
+    for offset in (0.989, 0.859):
+        tube(
+            lambda t: escutcheon(0.5 + s * offset * 0.5, t) - Y * 0.002,
+            0.0037 if offset > 0.9 else 0.00153,
+            gold if offset > 0.9 else leaf,
+            74,
+        )
+    for i in range(3):
+
+        def petal(t):
+            x = (0.16 + 0.121 * i) * sin(pi * t) ** 0.77
+            return escutcheon(0.5 + s * x, 0.075 + 0.189 * t - 0.032 * i) - Y * 0.004
+
+        tube(petal, lambda t: 0.0016 + 0.0017 * sin(t * pi), leaf, 24)
+    for i in range(4):
+        tube(
+            lambda t: escutcheon(
+                0.5 + s * 0.259 * sin(pi * t), 0.598 + 0.065 * i + 0.104 * t
+            )
+            - Y * 0.0037,
+            0.00179,
+            leaf,
+            18,
+        )
+tube(lambda t: escutcheon(0.5, t) - Y * 0.004, 0.00278, gold, 71)
+for v in (0.19, 0.267, 0.596, 0.823, 0.944):
+    p = escutcheon(0.5, v) - Y * 0.008
+    orb(p, 0.008 * X, 0.006 * Y, 0.014 * Z, leaf)
+    bead(p - 0.006 * Y, 0.004, glass)
+
+# Long ivory stole. Scalloped inlay tracks the changing width all the
+# way down to the ankle point. Turn both long edges under on the reverse.
+b.bone = "Orphrey"
+
+
+def tabard(u, v):
+    w = (0.081 - 0.038 * v) * (1 - ease((v - 0.821) / 0.179)) + 0.0014
+    x = 2 * u - 1
+    return V(
+        (
+            x * w,
+            -0.215 - 0.091 * sin(pi * v * 0.831) + 0.006 * cos(4 * pi * u),
+            1.292 - 1.077 * v + 0.017 * (1 - v) * abs(x),
+        )
+    )
+
+
+b.grid("Long fall", lambda t, v: tabard(1 - t, v), 44, 78, enamel)
+for s in (-1, 1):
+    u = 0.5 + s * 0.5
+
+    def turn(t, v):
+        return tabard(u, t) + Y * 0.011 * v - X * 0.002 * s * v
+
+    b.grid("Folded edge", turn, 58, 4, ivory)
+    tube(lambda t: turn(t, 0.34), 0.0045, gold, 71)
+    tube(lambda t: tabard(0.5 + 0.407 * s, t * 0.963) - Y * 0.002, 0.0021, leaf, 69)
+    tube(lambda t: tabard(0.5 + 0.206 * s, t * 0.925) - Y * 0.002, 0.00149, leaf, 69)
+    for j in range(12):
+
+        def tendril(t):
+            v = 0.59 + 0.024 * j + 0.034 * t
+            return tabard(0.5 + s * (0.212 + 0.163 * sin(t * pi)), v) - Y * 0.0023
+
+        tube(tendril, 0.00123, leaf, 13)
+    for i in range(3):
+        tube(
+            lambda t: tabard(
+                0.5 + s * (0.081 + 0.101 * i) * sin(t * pi),
+                0.738 + 0.195 * t - 0.039 * i,
+            )
+            - Y * 0.004,
+            lambda t: 0.00131 + 0.00141 * sin(pi * t),
+            gold,
+            31,
+        )
+for i in range(5):
+    p = tabard(0.5, 0.77 + 0.036 * i) - Y * 0.005
+    orb(p, X * 0.006, Y * 0.0041, Z * 0.011, leaf)
+tube(lambda t: tabard(0.5, t) - Y * 0.003, 0.00225, leaf, 73)
+# A folded gold selvage runs behind the top point. The thread loops
+# project from the inner pair of rails like the tracery in the wings.
+tube(lambda t: tabard(t, 0) - Y * 0.002, 0.00277, gold, 41)
+b.bone = "Veil"
+for s in (-1, 1):
+    for j in range(8):
+
+        def lace(t):
+            u = s * (0.012 + (j + t) * 0.0093)
+            return veil(u, 0.89 + 0.013 * sin(pi * t)) - Y * 0.002
+
+        tube(lace, 0.0011, leaf, 12)
 
 
 # Paired segments carry a black articulation, shaped ivory casing, and
@@ -676,6 +803,20 @@ for i in range(6):
         )
     bead(p + Z * 0.086, 0.006, pearl)
 finish(body, rig, None)
+# Join before painting weights so every border and gilded thread uses
+# exactly the same falloff as the shell beneath it.
+vg = body.vertex_groups
+stitch = vg["Votive"]
+for v in body.data.vertices:
+    if not any(g.group == stitch.index for g in v.groups):
+        continue
+    q = ease((1.41 - v.co.z) / 0.103)
+    if q < 1:
+        vg["spine"].add([v.index], 1 - q, "REPLACE")
+    if q > 0:
+        vg["Orphrey"].add([v.index], q, "REPLACE")
+vg.remove(stitch)
+
 
 counts = dict(Idle=116, Move=40, Attack=72, Hit=20, Victory=82, Yield=58)
 

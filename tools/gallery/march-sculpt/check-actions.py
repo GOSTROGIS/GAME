@@ -1019,6 +1019,27 @@ if actor == "bread_mite_swarm":
     tripod_z = np.empty(len(brood.data.vertices) * 3, dtype=np.float32)
 
 
+if actor == "canoness_vael_kindly_knife":
+    # Find the weighted lower edge of the ivory stole and both moving
+    # hip plates. Separation on just one axis proves no pair can touch.
+    vael_body = bodies[0][0]
+
+    def vael_group(names):
+        ids = {vael_body.vertex_groups[n].index for n in names}
+        return [
+            v.index
+            for v in vael_body.data.vertices
+            if any(g.group in ids and g.weight > 0.999 for g in v.groups)
+        ]
+
+    vael_stole = vael_group(["Orphrey"])
+    vael_hips = vael_group(["Tasset.L", "Tasset.R"])
+    vael_veil = vael_group(["Veil"])
+    assert min(vael_body.data.vertices[i].co.z for i in vael_stole) < 0.23
+    assert min(vael_body.data.vertices[i].co.z for i in vael_veil) < 1.72
+    assert vael_hips
+
+
 def sample(frame):
     scene.frame_set(frame)
     graph = bpy.context.evaluated_depsgraph_get()
@@ -1048,6 +1069,10 @@ def sample(frame):
         for body, coords in bodies:
             deformed = body.evaluated_get(graph)
             deformed.data.vertices.foreach_get("co", coords)
+            if actor == "canoness_vael_kindly_knife" and body == vael_body:
+                xyz = coords.reshape(-1, 3)
+                hip_gap = xyz[vael_hips, 1].min() - xyz[vael_stole, 1].max()
+                assert hip_gap > 0.015, (name, frame, hip_gap)
             if actor == "bell_warden":
                 # Preserve the body placement for existing gear. Check the
                 # skinned body and every rigid hand attachment in world space.
@@ -1578,6 +1603,19 @@ for name, count in timings.items():
                 assert abs(foot - foot[0]).max() < 0.0001
                 assert bowl[:, 1, 3].argmin() == 45
 
+    if actor == "ash_husk" and name == "Attack":
+        # The two grazes alternate. Both hands lead together on the third beat.
+        def husk_track(part):
+            return np.array([f[part] for f in frames]).reshape(-1, 4, 4)
+        for side, graze in ((-1, 25), (1, 32)):
+            hand = husk_track(f"Hand.{side}")
+            other = husk_track(f"Hand.{-side}")
+            assert hand[graze, 1, 3] < other[graze, 1, 3] - .3
+            assert hand[41, 1, 3] < -.8 and abs(hand[41, 0, 3]) < .3
+            for parent, child in (("Forearm", "Drape"), ("Hand", "Fingers")):
+                joint = np.linalg.inv(husk_track(f"{parent}.{side}")) @ husk_track(f"{child}.{side}")
+                assert np.ptp(joint[:, :3, 3], axis=0).max() < .0001
+                assert np.ptp(joint[:, :3, :3], axis=0).max() > .4
     if actor == "reva_sinter":
 
         def reva_track(bone):
