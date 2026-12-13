@@ -197,6 +197,7 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 // warning steam, eye highlights, and the original metals at the wing tips.
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 const warningMaterials = {
+  'Orchard coat': ['Cleft hoof', 'Root bark', 'Splintered wood', 'Ibex velvet', 'Sable lids', 'Maw', 'Goat iris', 'Struck brass', 'Eye glint', 'Bitumen', 'Horn ridge', 'Horn growth', 'Crown wear', 'Briar red', 'Dark thorn', 'Dulled bronze', 'Fresh shoot'],
   'Cart brindle': ['Hackle tips', 'White hackles', 'Ridge', 'Nose pad', 'Snarling cheeks', 'Angry brow', 'Maw', 'Threat', 'Eye glint', 'Bitumen', 'Throat', 'Gum', 'Yellow enamel', 'Dulled bronze', 'Rim iron', 'Struck brass', 'Spoke wheel'],
   'Tawny mantle': ['Red shadow', 'Unstruck noon', 'Breast feathers', 'Feather spine', 'Soft down', 'Eye stripe', 'Cream tips', 'Blood iris', 'Maw', 'Eye glint', 'Bitumen', 'Brass beak', 'Cutting edge', 'Dulled bronze', 'Struck brass', 'Flight barbs', 'Scaly toes'],
   'Bitter Road coat': ['Dry hide', 'Mink', 'Horn', 'Velvet muzzle', 'Eye socket', 'Maw', 'Camel iris', 'Cinnamon', 'Eye glint', 'Bitumen', 'Tooth pouch', 'Braided cords', 'Bone', 'Quill', 'Carmine rope', 'Burnt glass', 'Last dose', 'Struck brass', 'Brine pillars', 'Salt edge', 'White crust'],

@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "zaroth_the_gardener": (112, 57, 96, 27, 107, 79),
+    "briar_ibex": (108, 40, 88, 26, 82, 73),
     "gatewarden_nhal": (128, 47, 94, 27, 109, 85),
     "dain_coal": (115, 41, 80, 24, 91, 75),
     "kethran": (109, 55, 91, 25, 102, 80),
@@ -368,6 +370,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "zaroth_the_gardener",
+    "briar_ibex",
     "gatewarden_nhal",
     "dain_coal",
     "kethran",
@@ -1397,6 +1401,70 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "zaroth_the_gardener":
+
+        def grove_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        core = grove_track("HaloSeed")
+        for side in ("-1", "1"):
+            wrist = np.linalg.inv(core) @ grove_track("Hand." + side)
+            assert np.abs(wrist[:, :3, 3] - wrist[0, :3, 3]).max() < 0.00001
+        ring = grove_track("Ring")
+        if name == "Attack":
+            spike = (
+                ring
+                @ np.linalg.inv(ring[0])
+                @ np.array([8 / 546, -499 / 546, 675 / 546, 1])
+            )
+            assert np.linalg.norm(spike[52, :3] - [0, -1.5, 1.02]) < 0.002
+            assert spike[:, 1].argmin() == 52
+            for j in range(5):
+                petal = np.linalg.inv(grove_track("Head")) @ grove_track(
+                    "Petal." + str(j)
+                )
+                assert np.abs(petal[:, :3, :3] - petal[0, :3, :3]).max() > 0.21
+
+    if actor == "briar_ibex":
+
+        def orchard(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for side in ("Fore", "Hind"):
+                n = f"{side}.{s}"
+                chain = np.stack(
+                    [
+                        orchard(k)[:, :3, 3]
+                        for k in ("Root", n, n + ".Shin", n + ".Hoof")
+                    ]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+            for j in range(4):
+                n = f"Bell.{s}.{j}"
+                clapper = np.linalg.inv(orchard(n)) @ orchard(n + ".Tongue")
+                assert np.ptp(clapper[:, :3, 3], axis=0).max() < 1e-4
+                if name == "Attack":
+                    assert np.ptp(clapper[:, :3, :3], axis=0).max() > 0.15
+            for j in range(11):
+                vine = orchard(f"Shoot.{s}.{j}")
+                size = np.linalg.norm(vine[:, :3, 0], axis=1) / 16
+                if name == "Attack":
+                    assert np.flatnonzero(size > 0.999)[0] == 16 + 2 * j
+                    assert size[42] > 0.999 and size[76] < 0.001
+                    if j == 10:
+                        assert (
+                            np.abs(vine[42, :3, 3] - [s * 0.78, -1.92, 0.034]).max()
+                            < 1e-4
+                        )
+                        crown = orchard(f"Crown.{s}")[42, :3, 3]
+                        assert np.abs(crown - [s * 0.78, -1.92, 1.27]).max() < 0.015
+                else:
+                    assert size.max() < 0.001
 
     if actor == "gatewarden_nhal":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

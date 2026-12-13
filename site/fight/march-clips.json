@@ -3299,6 +3299,17 @@
       "Yield": 68
     }
   },
+  "f5d27688869810ea751eb567bc648e253e4ad0c46b4f70c39246d377de111b29": {
+    "key": "register/briar_ibex",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 88,
+      "Hit": 26,
+      "Victory": 82,
+      "Yield": 73
+    }
+  },
   "8f9ab313a5aba9bc63f8756349ac990f92114eed9bcf71d2506946e9effd8b41": {
     "key": "register/brine_camel",
     "frames": {
@@ -3726,6 +3737,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 78
+    }
+  },
+  "55622cfed0eb7c7c6c57b759e08e1aaac9f636e08547049e92b2d6bfe2ed4f31": {
+    "key": "register/zaroth_the_gardener",
+    "frames": {
+      "Idle": 112,
+      "Move": 57,
+      "Attack": 96,
+      "Hit": 27,
+      "Victory": 107,
+      "Yield": 79
     }
   }
 }

@@ -596,6 +596,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-dain-coal.jpg) · [Player views](yard-dain-coal-players.jpg)
 
+## The grafting room
+
+[Briar Ibex](animation/briar-ibex.gif) · Find a gap between the shoots before the horns sweep down on frame 42.
+
+[Zaroth the Gardener](animation/zaroth-the-gardener.gif) · Step clear of the roots when the face blooms on frame 52.
+
+[Impact frames](yard-briar-ibex.jpg) · [Player views](yard-briar-ibex-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

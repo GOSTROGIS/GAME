@@ -579,6 +579,18 @@ export const legacyProfiles={
     move:[56, 3.13, 0, 2.33, 'Nhal raises the key. Step wide of the rain as it turns in the lock.', .79],
     recovery:1.06
   },
+  briar_ibex:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Briar Ibex',region:'Hearthmere',
+    splitOffset:.78, splitCue:'Both thorn lanes lock as the shoots appear.',
+    move:[42, 2.53, 0, 2.48574, 'Red shoots run from the hooves. Stand between them as the horns sweep down.', .48],
+    recovery:.66
+  },
+  zaroth_the_gardener:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Zaroth the Gardener',region:'Hearthmere',
+    training:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[52, 2.57, 0, 3.24, 'He plants the ring in both palms. Step clear when his face blooms.', .63],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

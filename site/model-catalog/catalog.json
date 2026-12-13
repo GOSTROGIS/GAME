@@ -7271,6 +7271,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/briar_ibex": {
+      "model": "work/actor-drafts/register/briar_ibex/courtyard/model.glb",
+      "sha256": "f5d27688869810ea751eb567bc648e253e4ad0c46b4f70c39246d377de111b29",
+      "bytes": 16710836,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/zaroth_the_gardener": {
+      "model": "work/actor-drafts/register/zaroth_the_gardener/courtyard/model.glb",
+      "sha256": "55622cfed0eb7c7c6c57b759e08e1aaac9f636e08547049e92b2d6bfe2ed4f31",
+      "bytes": 11493128,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }

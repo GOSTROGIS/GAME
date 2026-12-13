@@ -182,6 +182,33 @@ for(const id of roster){
       assert.equal(b.hp,hp,id+' duplicate tap');
     }
   }
+  if(id==='briar_ibex'){
+    assert.equal(move.splitOffset,.78);
+    assert.equal(move.halfWidth,.48);
+    assert.match(move.brief,/shoots/);
+    assert.doesNotMatch(move.brief,/candles/);
+    // Both shoots sweep toward the defender. The strip between them stays safe.
+    for(const controlled of [false,true])for(const sign of [-1,1]){
+      for(const [side,forward,hit] of [[0,1.92,false],[.29,1.92,false],[.31,1.92,true],
+        [.78,1.92,true],[1.25,1.92,true],[1.27,1.92,false],[.78,move.reach+.1,false]]){
+        const w=controlled?encounter(id,{playerId:id}):opening();
+        const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
+        if(controlled){
+          w.phase='playing';b.stats.speed=0;b.cooldown=10;
+          b.x=a.x+move.engage;b.z=a.z;
+          advance(w,1,{...neutral,attack:true});
+        }
+        const {angle}=a,hp=b.hp;
+        b.x=a.x+forward*Math.sin(angle)+sign*side*Math.cos(angle);
+        b.z=a.z+forward*Math.cos(angle)-sign*side*Math.sin(angle);
+        while(a.age+1/60<move.impact)advance(w,1);
+        assert.equal(b.hp,hp);
+        advance(w,2);
+        assert.equal(a.angle,angle);
+        assert.equal(b.hp,hp-(hit?a.stats.damage:0));
+      }
+    }
+  }
   if(id==='mara_wick'){
     assert.equal(move.splitOffset,.93);
     assert.equal(move.halfWidth,.49);

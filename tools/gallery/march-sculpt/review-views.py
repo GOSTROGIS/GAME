@@ -2453,6 +2453,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "briar_ibex":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.3405, 0.1169, (0, -0.139, 1.196), 2.91),
+                    (1.4222, 0.1694, (0, -0.051, 1.225), 3.128),
+                    (2.6708, 0.2166, (0, -0.051, 1.225), 3.02),
+                    (-0.5258, 0.2433, (0, -0.131, 1.182), 3.075),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "zaroth_the_gardener":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.061, 0.097, (0, 0.002, 1.103), 2.53),
+                    (1.308, 0.097, (0, 0.002, 1.103), 2.53),
+                    (3.381, 0.097, (0, 0.002, 1.103), 2.53),
+                    (0.49, 0.153, (0, 0.002, 1.103), 2.53),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

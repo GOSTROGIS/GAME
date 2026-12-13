@@ -73,6 +73,9 @@ const fieldForms = {
   // Heavy forequarters strengthen the bite. The high shoulders
   // let it pivot quickly, even on the second pass.
   hyena:'rut_hyena',
+  // Rooted hooves brace the horns. The mountain goat keeps its
+  // balance on a turn but the briars add weight to its brow.
+  ibex:'briar_ibex',
   // The stone font fused to her hips resists stagger but slows each step.
   font:'mother_ossua',
   // Marsh reeds replace every bone. They flex under a blow, but the
@@ -137,6 +140,7 @@ rate('brassLizard',-2,3,2,-1);
 rate('mole',1,0,1,3);
 rate('camel',4,1,-1,5);
 rate('hyena',1,0,3,3);
+rate('ibex',2,1,2,4);
 rate('font',4,2,-2,3);
 rate('reeds',-1,2,1,-1);
 rate('braced',4,2,-1,3);

@@ -1015,3 +1015,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Dain Coal](../../../docs/animation/dain-coal.gif) | daincoal.py | Head and Filter |
 | [Nhal Without Shadow](../../../docs/animation/gatewarden-nhal.gif) | nhal.py | Head and Key |
+
+### The grafting room
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Briar Ibex](../../../docs/animation/briar-ibex.gif) | briaribex.py | Head and Beard |
+| [Zaroth the Gardener](../../../docs/animation/zaroth-the-gardener.gif) | zaroth.py | Head and Ring |

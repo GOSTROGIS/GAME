@@ -992,6 +992,23 @@ export const fittings=new Map([
       {id:'ward',name:'Word locks',hp:6,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
+  ['zaroth_the_gardener',{name:'Zaroth the Gardener',file:'zaroth-gear.glb',center:[0,1.558,.118],span:2.161,slots:[
+    {key:'head',label:'Orchard',items:[
+      {id:'bare',name:'Orchard'},
+      {id:'bloom',name:'Thorn flowers',hp:4,speed:0.113,weight:3},
+      {id:'fruit',name:'Iron fruit',hp:11,damage:2,speed:-0.092,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Garden mantle'},
+      {id:'twig',name:'Graft bands',hp:8,damage:1,speed:0.135,weight:7},
+      {id:'tree',name:'Quarry trees',hp:24,damage:1,speed:-0.192,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Joined palms'},
+      {id:'seed',name:'Seed cuffs',hp:2,damage:3,speed:0.054,weight:4},
+      {id:'stone',name:'Root stones',hp:5,damage:6,speed:-0.122,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

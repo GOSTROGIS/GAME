@@ -1678,5 +1678,33 @@
       "combat": "c8737a7b89516e11b203d5f0a02f9655aa34534d39bd57b3795495e179f90d10"
     },
     "sheetSha256": "8d3909fe7d494ecbae4c5b892087e2858d42550e30acd9ceaf405d853a4413b4"
+  },
+  "register/briar_ibex": {
+    "sha256": "f5d27688869810ea751eb567bc648e253e4ad0c46b4f70c39246d377de111b29",
+    "portrait": "site/factions/ninth_hour/briar_ibex.png",
+    "portraitSha256": "b250bfa9eec5c21b8d531701321283ffc8374a09b5d72233f2f9f025f4903f9e",
+    "silhouette": "Bells hang from the ends of two immense thorn-wound horns.",
+    "rear": "Short flecks of guard hair break the dark coat behind the longer beard.",
+    "views": {
+      "study": "d53d17575db4b51eaed28241136e8c9de1059aa4a7144715abcba143e90731f2",
+      "side": "f32321945d41c15d12dc5c9cecf00f826b0282d46b54c16ab7d9b062749ddd19",
+      "rear": "aa2c15b7441a71105d2c361eea243bc8107a4e727ec8a80739ff6fe876aab5bb",
+      "combat": "56a17f104abb407b32566186ed138505304f7de7a688e3f62b126407a24855b9"
+    },
+    "sheetSha256": "303441faa6cfb2a14ae7fc97ba39ca9d9a6b91cd9e3b0a3bc14cb6c0792b960e"
+  },
+  "register/zaroth_the_gardener": {
+    "sha256": "55622cfed0eb7c7c6c57b759e08e1aaac9f636e08547049e92b2d6bfe2ed4f31",
+    "portrait": "site/factions/ninth_hour/zaroth_the_gardener.png",
+    "portraitSha256": "ef06ec23659ad72ff578cb7461a46d20ab1e212b46c8653f17b5aec1f18cebae",
+    "silhouette": "A red flower opens above the roots caught in a metal ring.",
+    "rear": "A narrow laced seam divides the high back beneath the twisted crown.",
+    "views": {
+      "study": "0c225d449f794d27dbaf0a5280cc4613923803eaac37313a56fb37f9b329cab5",
+      "side": "b715e4c9a887536398cf6c9c94bb780f386ac778ce642285c96e60175d44da9d",
+      "rear": "3dbd512b38761b27b7829568bc44d7e8754921fdece330313f594e18a5da2feb",
+      "combat": "1c6d150a6d2e8251de1fad9d5a1cd70fb5a3d1d5e59c002dcc2732e57fa9012f"
+    },
+    "sheetSha256": "0ecefc78b3dae2db5971dc8278602a8167410593170f40fce21c2d238de9b08c"
   }
 }
