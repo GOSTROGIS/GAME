@@ -1,0 +1,13 @@
+{
+  "sha256": "61af328181fd5db21db18ad01775fde463c0e02cb4aafb77525b4943b76d8903",
+  "portrait": "assets/bestiary/forms/drowned-parish/drowned-nave-v5.png",
+  "portraitSha256": "7a7b159d6e356ac7ad7bb0048146940c9e073ddd0328abad540040fd69d19e96",
+  "silhouette": "A silver mask and narrow halo stand above a vaulted opening lined with stone ribs. Thin streams of rain fall through the nave.",
+  "rear": "Shingles run from the shoulder to a projecting roof in profile. Separated columns and flared feet support the two rear buttresses.",
+  "views": {
+    "study": "336db676db4b834dfd2903f2586fe092e0d27c7ff6fd2e0e657ec8af03af8abd",
+    "side": "669fa8d7653a51d5d3e89fadfa8738abe44c813e9cb8589bb539ce3b6f575d60",
+    "rear": "c9c8ed600569a8b966b2af2e35388c92ac34171bc79333430714c6e21e32876f",
+    "combat": "8a4eca31727f39095f59d4888f755e967bb278343e04270005e9ab27786a5c1c"
+  }
+}

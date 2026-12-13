@@ -44233,6 +44233,42 @@
     "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/submission.json": {
       "bytes": 943,
       "sha256": "ad74444bd2fa7efbf801d5bd99ba2662b961b9a56bfeae4ff7ff6a598655f3e2"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/model.glb": {
+      "bytes": 9786296,
+      "sha256": "61af328181fd5db21db18ad01775fde463c0e02cb4aafb77525b4943b76d8903"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/review.json": {
+      "bytes": 401,
+      "sha256": "baae86637ab2251032d64ac8b7a2a5d70ca0c6874fcdc9f89000993d4724df95"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "3695e6662e69fc10ee40eca9db3b24fdb0dc221321733acd30998c401d73ec13"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/clips.json": {
+      "bytes": 762,
+      "sha256": "eaef09669707d56557f03c195a0b65436eef82b07f0d4295ad7bef2922b9ebf0"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/front.webp": {
+      "bytes": 94176,
+      "sha256": "336db676db4b834dfd2903f2586fe092e0d27c7ff6fd2e0e657ec8af03af8abd"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/side.webp": {
+      "bytes": 82808,
+      "sha256": "669fa8d7653a51d5d3e89fadfa8738abe44c813e9cb8589bb539ce3b6f575d60"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/rear.webp": {
+      "bytes": 102520,
+      "sha256": "c9c8ed600569a8b966b2af2e35388c92ac34171bc79333430714c6e21e32876f"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/combat.webp": {
+      "bytes": 95644,
+      "sha256": "8a4eca31727f39095f59d4888f755e967bb278343e04270005e9ab27786a5c1c"
+    },
+    "work/actor-drafts/bestiary/drowned_nave/courtyard/submission.json": {
+      "bytes": 875,
+      "sha256": "e543ccd2638faa49bca4f90d47b5f78f6a45656162af2383557d2b0f48cc0e8d"
     }
   }
 }

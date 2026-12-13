@@ -1,0 +1,50 @@
+{
+  "sha256": "61af328181fd5db21db18ad01775fde463c0e02cb4aafb77525b4943b76d8903",
+  "joint": "Halo",
+  "stats": {
+    "Attack": [
+      12146,
+      15567,
+      14551,
+      11115
+    ],
+    "Hit": [
+      11835,
+      11740,
+      11361,
+      10504
+    ],
+    "Idle": [
+      10269,
+      9858,
+      9802,
+      10083
+    ],
+    "Move": [
+      11331,
+      11124,
+      11494,
+      11671
+    ],
+    "Victory": [
+      11652,
+      12288,
+      11982,
+      10353
+    ],
+    "Yield": [
+      10913,
+      11706,
+      11986,
+      11834
+    ]
+  },
+  "bones": 47,
+  "meshes": 21,
+  "sampledVertices": 70548,
+  "movedVertices": 6506,
+  "peakTravelInModelDiagonals": 0.02334953501604663,
+  "changedPixels": 269,
+  "modelPixels": 10699,
+  "animationClips": 6
+}
