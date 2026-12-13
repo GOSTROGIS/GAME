@@ -1,0 +1,50 @@
+{
+  "sha256": "881a6560e3944031e7d8d3b778b67e295146a640a6feafcd695225a953c42b42",
+  "joint": "Sedge5",
+  "stats": {
+    "Attack": [
+      11029,
+      16532,
+      15501,
+      10051
+    ],
+    "Hit": [
+      12170,
+      11964,
+      10531,
+      4956
+    ],
+    "Idle": [
+      8828,
+      6489,
+      8235,
+      8160
+    ],
+    "Move": [
+      12349,
+      11615,
+      12303,
+      12554
+    ],
+    "Victory": [
+      9868,
+      10409,
+      10436,
+      6237
+    ],
+    "Yield": [
+      12089,
+      15374,
+      16686,
+      16782
+    ]
+  },
+  "bones": 41,
+  "meshes": 5,
+  "sampledVertices": 16623,
+  "movedVertices": 369,
+  "peakTravelInModelDiagonals": 0.03215440489193543,
+  "changedPixels": 164,
+  "modelPixels": 13835,
+  "animationClips": 6
+}

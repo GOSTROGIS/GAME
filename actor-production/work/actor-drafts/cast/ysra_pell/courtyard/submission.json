@@ -1,0 +1,13 @@
+{
+  "sha256": "881a6560e3944031e7d8d3b778b67e295146a640a6feafcd695225a953c42b42",
+  "portrait": "assets/characters/npcs/reed-sisters/ysra-pell-v1.png",
+  "portraitSha256": "ba3668ae3e530bf0e8cbaae2ec147d3d6a931cecb16da3a3005f7aa545b26c87",
+  "silhouette": "The leaves fan out from behind her wrapped hair. One hand holds the reeds at her waist.",
+  "rear": "A leather flap closes the square satchel between her shoulders.",
+  "views": {
+    "study": "982d817084e3b331b4ef03edaab0f180eaefdb743d9a71255e942ec14fe1c609",
+    "side": "bbe51d76a7cc51eb1205be495f53d2031d196a267e2b18ce7101d391dae21aeb",
+    "rear": "7e235dd1b6b07e43538a397ef39eb249cd04cf70848add35840afc6dd6c63b0d",
+    "combat": "56f8efa0f5bcf3f21a0540053481fabedbab5db2350a1216bf1ccc6ee7a54024"
+  }
+}
