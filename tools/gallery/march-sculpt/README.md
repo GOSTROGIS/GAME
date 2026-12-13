@@ -1124,3 +1124,7 @@ See each script for the source study and output arguments.
 ### Vacant Threshold
 
 [Ash Tenant](../../../docs/animation/ash-tenant.gif) uses `ashtenant.py`. Run Blender with the original study and a separate output path after `--`. Check Head and Door through the client loader. The action check follows the hinge relative to the kiln and the grip of each hand through frame 42, with both feet fixed.
+
+### Reversed Shore
+
+[Brackish Mimic](../../../docs/animation/brackish-mimic.gif) uses `brackishmimic.py`. Reimport the GLB with `check-actions.py` and inspect the forked shadow on attack frame 42. Run `check-beast-variants.mjs` against the export to verify that the false coast and its rising foam remain visible under all 22 regional coats and four ranks.

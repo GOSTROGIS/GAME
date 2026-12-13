@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        brackish_mimic:['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
         ash_tenant:['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
         cairn_maggot:['Coal vein','Quartz','Beak','Crevice'],
         censer_bat:['Repousse','Embers','Benzoin','Myrrh','Ormolu','Moonstone','Cornea','Reflection'],

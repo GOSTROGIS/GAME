@@ -1,5 +1,5 @@
 {
-  "revision": "c333db38fa59bb4b6dcbf65ca6d51d1fccceabc6",
+  "revision": "cdceb622e8bef565c5c85972cb8f7ca3418064ae",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2774,14 +2774,14 @@
       }
     },
     "bestiary/brackish_mimic": {
-      "model": "work/actor-drafts/bestiary/brackish_mimic/brackish-mimic-authored.glb",
-      "sha256": "b6830ae3190e8f7cbdb41dfd9d629e7d806984613b548a3e239b058a34041f55",
-      "bytes": 2916924,
+      "model": "work/actor-drafts/bestiary/brackish_mimic/courtyard/model.glb",
+      "sha256": "337a1758afee3ce0cb5c498f9650408803e1057398dedc1710432b1c34eecf80",
+      "bytes": 7398212,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "cdceb622e8bef565c5c85972cb8f7ca3418064ae",
+        "timestamp": 1797194125
       }
     },
     "bestiary/coral_reeve": {

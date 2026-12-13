@@ -38,7 +38,8 @@ const fieldForms = {
   // The early bestiary's silhouette tags describe whole families. Use the
   // painted body and notes to distinguish a transformed creature from a
   // humanoid who shares the same family, e.g. Netling and Harpooner.
-  amphibian:'moonless_netling',
+  // Webbed feet and a flexible spine favour turns over heavy impacts.
+  amphibian:'moonless_netling brackish_mimic',
   crawler:'ledger_crawler sheet_orderly drawerling keel_crawler command_leech',
   colony:'parish_that_walks crypt_assembler communion_walker orchard_below',
   creeper:'root_fingerling hawser_hand sleeve_crawler',

@@ -218,6 +218,8 @@ test('register citizens, rolling companions and trained bosses use separate grow
   assert(hasBeastVariants('register/choir_cicada'));
   assert.equal(battleStats('register/sister_orra',{tier:4}).level,41);
   assert(!hasBeastVariants('register/sister_orra'));
+  assert.equal(battleStats('bestiary/brackish_mimic').anatomy.form,'amphibian');
+  assert(hasBeastVariants('bestiary/brackish_mimic'));
   assert.equal(battleStats('bestiary/ash_tenant').anatomy.form,'bastion');
   assert(hasBeastVariants('bestiary/ash_tenant'));
   assert.equal(battleStats('bestiary/drowned_nave').anatomy.form,'bastion');

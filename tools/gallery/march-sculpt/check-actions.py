@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "brackish_mimic": (118, 44, 88, 24, 96, 74),
     "ash_tenant": (114, 46, 84, 24, 92, 72),
     "iri_north": (118, 44, 86, 24, 102, 78),
     "netta_aster": (113, 44, 92, 26, 106, 79),
@@ -399,6 +400,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "brackish_mimic",
     "ash_tenant",
     "iri_north",
     "netta_aster",
@@ -1464,6 +1466,25 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "brackish_mimic":
+
+        def brackish_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Attack":
+            tip = brackish_track("Breaker")[:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 42
+                and abs(tip[42, 1] + 2.38) < 0.001
+                and abs(tip[42, 0]) < 0.001
+            )
+            assert brackish_track("Back")[42, 1, 3] > 0.22
+            for s in (-1, 1):
+                foot = brackish_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            crest = np.linalg.norm(brackish_track("Surf")[:, :3, 1], axis=1)
+            assert crest[42] > 0.99 and crest[23] < 0.01 and crest[54] < 0.01
+
     if actor == "ash_tenant":
 
         def tenant_track(bone):

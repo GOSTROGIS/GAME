@@ -2920,6 +2920,21 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "brackish_mimic":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.105, (0, -0.142, 1.31), 3.052),
+                    (1.49, 0.097, (0, -0.142, 1.31), 3.052),
+                    (3.14, 0.083, (0, -0.142, 1.31), 3.052),
+                    (-0.643, 0.252, (0, -0.142, 1.31), 3.052),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

@@ -737,6 +737,11 @@ export const legacyProfiles={
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],
     recovery:.78
   },
+  brackish_mimic:{
+    group:'bestiary',name:'Brackish Mimic',region:'Veil Coast',
+    move:[42,2.84,0,2.66,'Foam climbs its back. Step out of the forked shadow.',.54],
+    recovery:.93
+  },
   ash_tenant:{
     group:'bestiary',name:'Ash Tenant',region:'Graven March',
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],

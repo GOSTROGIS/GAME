@@ -142,6 +142,17 @@
       "Yield": 54
     }
   },
+  "337a1758afee3ce0cb5c498f9650408803e1057398dedc1710432b1c34eecf80": {
+    "key": "bestiary/brackish_mimic",
+    "frames": {
+      "Idle": 118,
+      "Move": 44,
+      "Attack": 88,
+      "Hit": 24,
+      "Victory": 96,
+      "Yield": 74
+    }
+  },
   "5d25f25fb1f5b4c909998b45916d12fe63f7e8f79f3719fe4f91037315e79ae2": {
     "key": "bestiary/bread_mite_swarm",
     "frames": {

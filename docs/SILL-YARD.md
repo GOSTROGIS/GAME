@@ -724,6 +724,12 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 The address survived the house fire. It still knocks for the people who lived there. When the iron door swings open, step sideways. Both hands close around the old doorstep on frame 42. The feet stay planted until the latch drops.
 
+## Reversed Shore
+
+[Brackish Mimic](animation/brackish-mimic.gif) · [Four views](../site/model-catalog/views/bestiary-brackish_mimic.webp)
+
+The last thing a lost ferryman sees is his own jetty, close enough to step ashore. The Mimic carries that stretch of coast on its back. Watch the foam climb, then step across the forked shadow before the surf breaks on frame 42. Its webbed feet turn quickly, but the exposed flank takes a full blow.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

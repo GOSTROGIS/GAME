@@ -2112,5 +2112,19 @@
       "combat": "2da5f1f64ed67c396f1ac339624d471182f9423cb22665de846b2bbb3fb086ce"
     },
     "sheetSha256": "c77330c0c47c2fb0a1035de8e47435bcc0a222ced596393d05a9d1ff08877e8a"
+  },
+  "bestiary/brackish_mimic": {
+    "sha256": "337a1758afee3ce0cb5c498f9650408803e1057398dedc1710432b1c34eecf80",
+    "portrait": "assets/bestiary/forms/veil-coast/brackish-mimic-v1.png",
+    "portraitSha256": "4cddc68149bc2ced1684d3fe64cd0f7823bddea4a682688b9b15e9e1a3d35193",
+    "silhouette": "A pointed crown and gill fans rise above a broad scaled breast. The wrists open into webbed fingers, and a single forked shadow joins the flippers.",
+    "rear": "Two amber lights mark a false coast on the back. A thin turquoise tide climbs the rocks while ribbons of kelp hang from the shoulder plates.",
+    "views": {
+      "study": "1ad8e87095264b3742979738fa92d827e517cce0097315a80519e565a08472d1",
+      "side": "eb35d97818a76716709a1ec6a227a398fe4a9f71d143a84045a313e4fdad42e4",
+      "rear": "25ebb2a34c89952323427e6698bd376c55027180e0f7109f75804fe777d3618c",
+      "combat": "1fc944cdaa45392b7625af949a7711f30f8da124793d1bdcdb968eb044bd61d9"
+    },
+    "sheetSha256": "bb8e18d40b04c2b68c7b79fc1b9c74d07ee97aeb401fbd9e8734d097f2079d5f"
   }
 }
