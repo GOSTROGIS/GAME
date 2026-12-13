@@ -1,38 +1,29 @@
 # The Hollow March — Design System
 
-The visual system for **The Hollow March**, an original dark-fantasy
-shared-world action-RPG in active production. This system is a *transcription*
-of the game's own stylesheet, not a new design: every colour, size, tracking
-value and shadow here was lifted from `styles.css` in the source repository.
+This directory supplies the shared typography, colour, spacing and motion
+tokens for The Hollow March. The root `styles.css` imports the four token
+sheets. Reference cards enter through `design-system/styles.css`.
 
-## Why this exists
+## Which interface is changing?
 
-The project is worked by several agents and people in rotation — Claude Code,
-Claude Design, ChatGPT Codex — and the failure mode is not ugliness, it is
-**drift**: four authors independently eyeballing the same dark palette and
-landing on four slightly different greys. This system is the shared reference
-that stops that.
-
-It is designed to be a **drop-in superset** of the game's stylesheet. The
-thirteen canonical tokens use the game's own names (`--ink`, `--gold`,
-`--line`). Production imports these four sheets from the root `styles.css`:
-`tokens/colors.css`, `tokens/typography.css`, `tokens/spacing.css`, and
-`tokens/effects.css`. The standalone reference cards continue to enter through
-`design-system/styles.css`.
+- For a shared token, update its definition under `tokens/` and inspect the
+  affected component and specimen cards. Run `pnpm test:design-system` at the repository root.
+- For the [reference kit](ui_kits/game-client/README.md), check the title, creator
+  and HUD states. Use repository artwork directly. The validator rejects copied
+  binaries under `design-system/assets/`.
+- For the playable [Sill Yard](../docs/SILL-YARD.md), edit [the live controls](../site/fight/index.html)
+  and their styles. Check selection, equipment, skill levels, readable attack
+  cues and expedition navigation on narrow and wide screens. Run
+  `pnpm build:gallery` and `pnpm test:gallery`.
+- For networked turn encounters, use the turn components below and verify
+  the [server contracts](../infra/README.md). Keep encounter state authoritative.
 
 ## Sources
 
-| Source | What was taken |
-| --- | --- |
-| `github.com/Ostrowidzki1989/sable-reach` &rarr; `styles.css` | The entire visual system — every token, component, anchor and grade |
-| `&rarr; DESIGN.md` | Player promise, three loops, visual direction, production priorities |
-| `&rarr; README.md` | Content counts, capability matrix, maturity vocabulary, controls |
-| `&rarr; src/data/skills.js`, `registries.js` | The icon glyph set |
-| `&rarr; assets/world/`, `assets/characters/`, `assets/concept/` | Nine original renders, copied into `assets/` |
-
-Read access only — nothing in this system was written back to the repository.
-
----
+The original visual reference came from the Sable Reach stylesheet and
+design notes. The checked-in tokens, components and [validator](validate.mjs)
+now define the reference package. The [art roster](../assets/ART_ROSTER.md)
+tracks the collection separately from the examples shown in the cards.
 
 ## CONTENT FUNDAMENTALS
 
@@ -216,8 +207,8 @@ title treatment is type: "The Hollow" in `--bone-bright` with "March" in
 | `tokens/effects.css` | Fills, shadows, texture, grading, motion, keyframes |
 | `components/` | 60 reference primitives in 12 groups |
 | `guidelines/` | 20 foundation specimen cards |
-| `ui_kits/game-client/` | Click-through recreation of the five real surfaces |
-| `assets/` | 9 original renders — 4 world keyframes, 4 origins, 1 title |
+| `ui_kits/game-client/` | Interactive title, creator, HUD, panels, dialogue and defeat examples |
+| [Canonical art](../assets/ART_ROSTER.md) | Shared artwork referenced by the cards and kit |
 | `SKILL.md` | Agent Skills wrapper for use in Claude Code |
 
 ### Components
@@ -283,8 +274,7 @@ surfaces; encounter work uses the dedicated turn primitives above.
 
 - **Fonts are CDN-linked, not vendored.** Cinzel, IM Fell English and Inter are
   loaded from Google Fonts by `styles.css`. The binaries are not committed
-  here, so this system needs network access on first paint. If you want them
-  vendored, supply the `.woff2` files and I will write real `@font-face` rules.
+  here, so this system needs network access on first paint. Check fallback metrics when the network is unavailable.
 - **Runtime namespace assumed.** Card files mount from `window.HollowMarch`.
   If the compiler assigns a different namespace, that string is the only thing
   needing a find-and-replace.
@@ -296,7 +286,4 @@ surfaces; encounter work uses the dedicated turn primitives above.
   auto-execute in every host (hence the explicit runners), and unicode escapes
   in a JSX *attribute string* are not processed, so glyphs must be written
   `glyph={"\u2694"}` rather than `glyph="\u2694"`.
-- **Nothing was written to the repository.** Repo access here is read-only.
-- **Four of eight origins have no art**, and no production creature models
-  exist for any of the 178 creatures. Components reflect this rather than
-  papering over it.
+- The reference creator displays four origin paintings. The [eight-origin roster](../assets/characters/README.md) has a master and cutout for each origin. Use the [model catalog](../site/model-catalog/catalog.json) for current rig coverage.

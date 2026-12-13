@@ -1,14 +1,24 @@
 # Slipcurve seed bridge
 
+## Choose a starting point
+
+- To check an existing snapshot, run `pnpm bridge:source:verify` from the repository root. The checked-in source lock and seed files support this path without the upstream working tree.
+- To check the derived sites, use `pnpm test:bridge:metadata` for the metadata path. With the complete runtime payloads available, run `pnpm test:bridge`. The [3D asset guide](../../../assets/3d/README.md) explains the two collections.
+- To regenerate from upstream, follow the pinned-source process below. The adjacent `code-corpus/` reading copy supplies historical references only. Changes there cannot refresh a seed.
+- For a new character, creature or boss, follow the [Blender guide](../../gallery/march-sculpt/README.md) instead. Actor rigs and gear sockets have separate review records.
+
+## Upstream capture
+
+
 This authoring tool reads a pinned, owner-authorized Slipcurve sitelib snapshot
 and emits deterministic **prototype seed data**. It never reads SVG geometry,
 never inverse-projects isometric output, and never writes to the source tree.
 
-The source path is deliberately explicit:
+Run the check before regenerating. Use `--write` only when refreshing the committed outputs.
 
 ```powershell
-node tools/assets/slipcurve-bridge/refresh.mjs --source-root "C:\path\to\MONTE CARLO" --write
 node tools/assets/slipcurve-bridge/refresh.mjs --source-root "C:\path\to\MONTE CARLO" --check
+node tools/assets/slipcurve-bridge/refresh.mjs --source-root "C:\path\to\MONTE CARLO" --write
 node tools/assets/slipcurve-bridge/test.mjs
 node tools/assets/slipcurve-bridge/verify-snapshot.mjs
 ```

@@ -1,6 +1,26 @@
 # March sculpt passes
 
-These scripts use Blender 4.3.2 and the corresponding restored studio candidate. They depend on that candidate’s topology and vertex order. Reopen the original blend for each pass. Applying the script twice to one scene destroys the correspondence.
+## Choose a source before sculpting
+
+Start with the [handoff](../../../docs/ASTRA-HANDOFF.md), the actor's stable ID,
+the [catalog](../../../site/model-catalog/catalog.json) and the review ledger
+for that collection. Compare the portrait with all four views and an attack
+before deciding which part needs repair.
+
+| Source | How to reproduce it | Where review lives |
+| --- | --- | --- |
+| Restored March candidate | Reopen the original studio blend in Blender 4.3.2. Topology-dependent scripts expect its original vertex order. Run each pass once. | [March reviews](../../../site/march-roster/model-reviews.json) and the corresponding studio |
+| Earlier archived GLB | Use the authored input specified by the recipe. The Aisle Floater example below shows the two-path invocation. | [Action reviews](../../../site/model-catalog/action-reviews.json) |
+| Portrait-led recipe | Check the source path and invocation in the recipe. For example, `kettle.py` reads a [ward portrait](../../../site/infirmary/bram_kettle.webp) and takes only the destination GLB after `--`. | The same action ledger, with the canonical `cast/` or `register/` key |
+
+## Coordinate the handoff
+
+1. **Identity and story.** Match the [register](../../../packages/content/src/faction-registers.json), [ward cast](../../../packages/content/src/last-infirmary.data.js) or [field guide](../../../assets/bestiary/README.md). For leaders, check [testimony](../leadership.mjs) and linked offices. Keep the same ID in the painting, script, rig and encounter.
+2. **Portrait and Blender.** Share the source path, actor ID and intended anatomy. Before export, inspect the eye line, lid coverage, cheek and jaw transitions, grip and back. Check foot contact and silhouettes during motion. For beasts, inspect both flanks and every moving appendage.
+3. **Combat and equipment.** Hand the integrator the GLB hash, named joints, measured contact frame, facing, reach and warning. Fit humanoid gear across poses. Check creature [variants](../../../docs/BEAST-VARIANTS.md) and [skill access](../../../docs/YARD-STATS.md) before adding regional encounters.
+4. **Review and publication.** Keep one writer for shared manifests during each promotion. Give that writer the recipe, pose checks, camera settings, model, review notes, four views, motion proof and both receipts from the same export. Recheck the hash after any geometry or animation change.
+
+## Restored studio recipes
 
 | Actor | Studio | Script | Joint tested |
 | --- | --- | --- | --- |
@@ -242,8 +262,9 @@ blender -b --python-exit-code 1 -P "$studio/edit_actor.py" -- \
 blender -b "$out/restored/$actor.blend" --python-exit-code 1 \
   -P "tools/gallery/march-sculpt/$script" -- "$out/model.glb"
 blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/review-views.py -- "$out"
-ACTOR_REVIEW_BROWSER=$(command -v chromium) node "$studio/pose-check.mjs" . \
-  "$out/model.glb" "$joint" "$out/webgl.json"
+blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- "$out/model.glb"
+ACTOR_REVIEW_BROWSER=$(command -v chromium) node tools/gallery/march-sculpt/check-playback.mjs \
+  --joints Head "$joint" "$out"
 ```
 
 For interactive editing, open the restored blend and run the sculpt script without the output argument. Save the result as a separate blend. The review renderer reimports the GLB and renders the front, profile, rear and arena angle. The arena angle shows a static silhouette. Check joint travel separately with the game loader. Compare all sides with the paintings and review the seams before using the studio submission and promotion steps.
@@ -562,7 +583,17 @@ ACTOR_REVIEW_BROWSER=$(command -v chromium) node tools/gallery/march-sculpt/chec
 
 ## Add a reviewed opponent
 
-After integrating the promoted GLB, run `node tools/gallery/pin-models.mjs ../GAME-production --index`. This checks hashes and measures clip durations from the production files. Include the updated site/fight/march-clips.json with the promotion. Check facing, impact frame, visible warning and reach in site/fight/march-opponents.mjs. Run `pnpm test:gallery` after rebuilding. A review without matching animations does not unlock a fight.
+After promotion, run `node tools/gallery/pin-models.mjs ../GAME-production --index`
+with the production checkout and matching LFS objects available. This reconciles
+archive revisions, refreshes the clip index and fits travelling gear. Review the
+resulting [clip ledger](../../../site/fight/march-clips.json), [sockets](../../../site/fight/road-sockets.json)
+and the appropriate [March](../../../site/fight/march-opponents.mjs) or
+[catalog](../../../site/fight/legacy-opponents.mjs) profile.
+
+Build with `pnpm build:gallery`, then run `pnpm test:gallery`. In the
+[yard](../../../docs/SILL-YARD.md), choose the fighter as player and opponent,
+check the selected equipment through the full action and compare the warning
+with visible contact. A catalog portrait alone does not unlock combat.
 
 ## Compare the catalog
 
@@ -603,12 +634,34 @@ blender -b --python-exit-code 1 -P "$scripts/check-actions.py" -- "$out/model.gl
 blender -b --python-exit-code 1 -P "$scripts/review-views.py" -- "$out"
 export ACTOR_REVIEW_BROWSER=$(command -v chromium)
 
-node ../GAME-afterward-studio/pose-check.mjs . "$out/model.glb" Head "$out/webgl.json"
-node ../GAME-afterward-studio/pose-check.mjs . "$out/model.glb" halo "$out/clips.json"
-node "$scripts/check-playback.mjs" --receipt "$out/clips.json" "$out/model.glb"
+node "$scripts/check-playback.mjs" --joints Head halo "$out"
 ```
 
-Inspect all four views, the full motion and the original painting. Create review.json in the output directory with the catalog key, original portrait path, silhouette observations and rear observations. Use the published courtyard/review.json as a format example. Run archive-action.py stage with the production checkout and output directory. Commit and push the updated manifest and courtyard folder to actor-production. Run archive-action.py integrate with the same paths, then refresh the clip index and verify the gallery. The older review ledger is site/model-catalog/action-reviews.json. March actors still use their respective studios.
+Use the exact joint names in the Blender rig. The first joint writes
+`webgl.json` and the second writes `clips.json`. Both receipts measure a
+partial deformation of the same GLB and include all six clip checks.
+Review the original painting, full motion and four distinct square views
+of at least 480 pixels per side. In the output directory, write `review.json`
+with `key`, `portrait`, `silhouette` and `rear` using the repository-relative
+portrait path and observations from this revision.
+
+For non-March actors, run the following from GAME after review.
+
+```sh
+python3 "$scripts/archive-action.py" stage ../GAME-production "$out"
+```
+
+Review the production diff, then commit and push the manifest and courtyard
+directory on `actor-production`. The integration step checks the remote
+revision before it writes catalog data to the main workspace.
+
+```sh
+python3 "$scripts/archive-action.py" integrate ../GAME-production "$out"
+```
+
+Finish with [the opponent checks](#add-a-reviewed-opponent).
+For actors listed in the March studio ledgers, use the matching studio's
+submission and promotion tools instead of `archive-action.py`.
 
 ### Glass and lacquer
 

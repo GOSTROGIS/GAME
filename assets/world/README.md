@@ -1,5 +1,12 @@
 # World keyframe manifest
 
+## Environment handoff
+
+Use these paintings to guide silhouette, lighting and material choices. For the open world, match territory and site IDs in the [content package](../../packages/content/README.md). Check atlas placement separately from site-local drawings. For dungeon entries, routes and encounters in the Yard, consult [expeditions](../../docs/YARD-EXPEDITIONS.md). Keep a region's faction, leader and creature variants consistent with its [register](../../packages/content/src/faction-registers.json) and [bestiary](../bestiary/README.md).
+
+Run `pnpm test:world-spatial` from the repository root for spatial and quest projection changes. Use the [bridge asset workflow](../3d/README.md) for generated scenery. A keyframe can establish the art direction while collision, navigation, placement and combat still require their own checks.
+
+
 These images are owner-authorized original project environment references. The public record is intentionally limited to repository-relative paths, content hashes, dimensions, prompt hashes when available, generic tool/mode, rights, approval, and maturity. Runtime metadata, hashes, regional kit IDs, and approval states live in `src/data/worldAssets.js`.
 
 ## Technical topology references

@@ -1,17 +1,21 @@
-# SlipCurve code corpus — Drive mirror
+# SlipCurve code corpus reading copy
 
-This folder mirrors the text artefacts of `corpus/` in the SlipCurve repository.
-It is a **reading copy**. The repository is the source of truth, and the build
-gates run against the bytes there, not against these files.
+## Scope in GAME
 
-## What is here
+This directory preserves reference text from SlipCurve. The [seed bridge](../README.md)
+uses a separate source lock and verification process. Run `pnpm bridge:source:verify`
+from the GAME root for the game snapshot. The vault paths, Python commands and
+check counts in the upstream notes below belong to SlipCurve.
 
-| file | what it is |
-|---|---|
-| `Cited clauses — verbatim` | every paragraph and table figure the clearance engine relies on, lifted verbatim from the source XML |
-| `NOTICE — 29 CFR 1910 Subpart S` | rights, provenance, retrieval date, source SHA-256 |
-| `NOTICE — 29 CFR 1926` | rights, provenance, retrieval date, source SHA-256 |
-| `corpus directory README` | why `corpus/` exists, how it differs from `vendor/` and `codes/`, and how a document is added |
+| File in this copy | Purpose |
+| --- | --- |
+| `Cited clauses — verbatim` | Reference paragraphs and table figures |
+| `NOTICE — 29 CFR 1910 Subpart S` | Source, rights and digest for the electrical provisions |
+| `NOTICE — 29 CFR 1926` | Source, rights and digest for construction provisions |
+| `NOTICE — 36 CFR 1191 (ADAAG)` | Source, rights and digest for accessibility provisions |
+
+Use each NOTICE for its own retrieval date and checksum. The following upstream
+notes cover the two 29 CFR sources. They describe the original corpus workflow.
 
 ## What is NOT here, and why
 

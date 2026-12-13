@@ -1,26 +1,52 @@
 # The Hollow March
 
-An original dark-fantasy shared-world action-RPG under active production. The repository contains the retained Canvas vertical slice, the first WebGL2 Hearthmere implementation, a canon-authored 178-creature bestiary, and a deterministic GIS-valid 16,384×12,288-meter Sable Reach atlas. The browser runtime uses a TypeScript/Three.js client, authoritative Colyseus server, shared protocol/save contracts, and manifest-driven world pipelines.
+[Enter the Sill Yard](https://gostrogis.github.io/GAME/fight/) · [Browse the models](https://gostrogis.github.io/GAME/models/) · [Read the faction registers](https://gostrogis.github.io/GAME/factions/) · [Open the gallery](https://gostrogis.github.io/GAME/)
 
-## Illustrated gallery and GitHub Pages
+The Hollow March is an original dark fantasy action RPG. The **Sill Yard** on GitHub Pages is the playable combat roster. The separate **Hearthmere client** runs the shared-world prototype with a Colyseus server, WebGL2 renderer and a retained Canvas slice. The two builds have different controls, save stores and progression rules.
 
-The public archive is built separately from the game client. It uses the canonical cast, bestiary, quest, and narrative modules plus `assets/art-index.json`. Git LFS artwork must be hydrated before building; unresolved pointers fail the gallery build.
+## Fight in the Yard
 
-```powershell
-git lfs pull --include="assets/characters/**,assets/bestiary/**" --exclude=""
+Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/GAME/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another.
+
+| Input | Action |
+| --- | --- |
+| WASD or arrows | Move |
+| Space / Shift / F | Signature attack / dodge / guard |
+| Q / E / R | Melee / ranged / magic |
+| P | Pause or resume |
+
+Humanoids share the same growth potential and can use all three disciplines. A creature's anatomy determines its available attacks. Equip gear on humanoids and select regional coats and tiers for creatures. Earned levels come from lifetime XP up to **999**. Practice overrides leave earned XP intact. A first victory over a guardian records progress for that floor. Keep route IDs and floor order stable when editing expeditions.
+
+- [Combat and encounters](docs/SILL-YARD.md) · [Progression](docs/YARD-STATS.md) · [Equipment](docs/WARDEN-GEAR.md) · [Coats](docs/BEAST-VARIANTS.md)
+- [Fighter registry](site/fight/encounter.mjs) · [XP curve](site/fight/mastery.mjs) · [Dungeon routes](site/fight/expeditions.mjs) · [Leadership accounts](tools/gallery/leadership.mjs)
+
+## Build and verify the gallery
+
+Use Node 22, pnpm 11.19.0 and Git LFS. From the repository root, hydrate the same files as [Gallery Pages](.github/workflows/gallery-pages.yml). The gallery includes local gear and bundled actors alongside revision-pinned downloads from the production archive.
+
+```sh
+git lfs pull --include="assets/characters/**,assets/bestiary/**,site/fight/assets/**,site/infirmary/saints/**" --exclude=""
 pnpm install --frozen-lockfile
 pnpm build:gallery
 pnpm test:gallery
 pnpm preview:gallery
 ```
 
-Preview at `http://127.0.0.1:4174/GAME/`. The `Gallery Pages` workflow deploys `dist/gallery` from `main` to GitHub Pages. It publishes optimized WebP derivatives while keeping source concept art and provenance in the repository. The three prototype environment studies in `assets/3d/renders` can be reproduced from hydrated bridge GLBs with portable Blender 4.5 using `blender -b -t 4 --python tools/gallery/render_scenes.py -- --scene hearthmere` (or `hollow-abbey` / `gloamharbor`). These studies are not production character or creature models.
+Open [the local Yard](http://127.0.0.1:4174/GAME/fight/) or [the local gallery](http://127.0.0.1:4174/GAME/). Pages publishes `dist/gallery` from main. A gallery preview needs network access for remote actor downloads.
 
-## Play
+## Take an actor from the register to a fight
+
+1. Run `node tools/assets/audit-yard.mjs` to see current counts. Add `--csv` to get each actor's status. Written members, illustrated profiles, reviewed models and selectable fighters are separate milestones.
+2. Read the [production handoff](docs/ASTRA-HANDOFF.md) and [art ledger](assets/ART_ROSTER.md). Preserve IDs and lineage. In the [Blender workshop](tools/gallery/march-sculpt/README.md), inspect the face, profile, rear, gear and contact pose. Review idle, movement, attack, hit, victory and yield in the exported model.
+3. Publish approved binaries to `actor-production`. Bind each gallery record to the exact revision and SHA-256. Keep the Yard profile, animation receipts and equipment sockets in step with that binary. Update illustration counts with `node tools/gallery/sync-art.mjs` and check them with `node tools/gallery/sync-art.mjs --check`.
+4. Rebuild and test the gallery. Verify a real duel on Pages after deployment. A rendered catalog entry alone does not establish that an actor can fight.
+
+## Run the Hearthmere prototype
+
 
 Install workspace dependencies with `pnpm install`. On Windows, use `start-game-3d.ps1` for the Vite/WebGL slice or `start-game.ps1` for the retained Canvas baseline.
 
-Alternatively:
+To run Vite directly, use the following command.
 
 ```powershell
 pnpm dev:client
@@ -43,7 +69,7 @@ For server-backed development, copy `infra/.env.example` to an appropriate local
 - Protocol-v2 simultaneous-plan combat contracts, a pure deterministic two-beat kernel, server-save v6 migration, and PostgreSQL idempotency/outcome ledgers are present as a tested foundation. The shared room and clients still use their retained real-time combat path until the next integration gate; active turn encounters are deliberately room-resident and are not crash-recoverable in this slice.
 - The normalized Claude reference library contains 59 JSX reference primitives in 11 groups, with matching type and accessibility specifications. It is development reference material only: React and the fallback shim are not imported by the production client.
 
-## Controls
+## Hearthmere controls
 
 | Input | Action |
 | --- | --- |
@@ -57,7 +83,7 @@ For server-backed development, copy `infra/.env.example` to an appropriate local
 | `I`, `K`, `J`, `M`, `B`, `L`, `C` | Pack, skills, journal, world atlas, bestiary, lore, character |
 | `Esc` | Close the active overlay |
 
-## Included systems
+## Hearthmere and Canvas systems
 
 - Six-stage creator: identity, 8 origins, body/face/hair palettes, 16 morphs, 8 attributes, 8 vows, validation, four high-polish gaunt origin keyframes, and a labelled deterministic live-morph profile.
 - 18 independent level-1–99 disciplines using a RuneScape-shaped cumulative XP curve (13,034,431 XP at level 99), with 216 authored technique nodes exposed through purchasable trees, 144 action specifications, 20 cross-skill synergies, 72 milestone challenges, and 18 mastery trials. Threshold points, prerequisites, exclusions, level gates, mastery gates, persistence, a canonical anti-grind action-XP reducer, and six representative technique effects are live; the broader hooks remain design specifications.
@@ -77,6 +103,9 @@ For server-backed development, copy `infra/.env.example` to an appropriate local
 GAME/
 ├── assets/concept/            Original generated title art
 ├── apps/client/               Vite/Three.js WebGL client and network adapter
+├── site/fight/                Yard combat, dungeon routes, gear and progression
+├── site/model-catalog/        Reviewed models and animation receipts
+├── tools/gallery/             Blender recipes, gallery build and combat tests
 ├── apps/server/               Colyseus room, auth, persistence and telemetry
 ├── packages/shared/           Protocol, appearance, authority and save contracts
 ├── packages/content/          Canonical bestiary, atlas, habitat, placement and scene data
@@ -122,7 +151,7 @@ Create the pinned project-local GIS authoring environment once with `pnpm worldg
 
 Run `pnpm test:all`. It covers type checks, deterministic GIS regeneration, asset/provenance validation, bestiary/atlas/placement/showcase content, shared save contracts, server authority, two-client networking, real-browser networking, legacy regression, and WebGL visual smoke. The WebGL gate requires explicit `webgl3d` readiness, verifies live frames and all 16 morph observables, rotates the camera, inspects the framebuffer, and separately proves forced Canvas fallback.
 
-The capability matrix intentionally distinguishes authored, validated, habitat-valid, integrated, prototype, production, and playtested states. All 178 creatures are canon-authored and habitat-valid; 21 family encounters are prototype-playable; the full atlas is GIS-valid. Production creature models, seamless 3D traversal of the Reach, performance approval, and playtesting remain explicitly outside this slice.
+The capability matrix intentionally distinguishes authored, validated, habitat-valid, integrated, prototype, production, and playtested states. All 178 creatures are canon-authored and habitat-valid; 21 family encounters are prototype-playable; the full atlas is GIS-valid. The separate Yard tracks production models and combat coverage. Seamless traversal across the Reach, performance approval and broader playtesting remain open.
 
 ## GitHub integration
 

@@ -2,7 +2,7 @@
 
 This directory contains the complete set of 21 canonical bestiary-family concept plates, plus one archived Glasswood alternate.
 
-Included families:
+## Founding families
 
 - Ashbound
 - Cairn Beasts
@@ -26,10 +26,13 @@ Included families:
 - Pallid Root Communion
 - Anchored Quarantine
 
-The PNGs are canonical concept masters for visual development. They are not transparent sprites, runtime billboards, production character models, proof that every family is playable, or physical-GPU performance evidence. `runtimeIntegrated` and `productionAssets` remain false in `../art-index.json`.
+## From art to a fight
 
-Generation prompts, review notes, lineage, rights declarations, dimensions, and maturity flags are recorded in the batch documentation and matching provenance files. The White Ague record in batch 04 identifies the accepted connectivity repair and the rejected source it supersedes.
+The [founding art index](../art-index.json) records 178 individual masters and 11 transparent cutouts for these 21 families. The remaining 167 cutouts are separate work. The index marks runtime integration true and production assets false. Family plates guide visual development. They do not establish playability, physical GPU performance or production readiness.
 
-Family-level visual direction is complete. The 178 individual bestiary masters and their 178 cutouts remain future subject-level production; family plates do not substitute for those forms. The authoritative coverage ledger is `../ART_ROSTER.md`, and the machine-readable path map is `../art-index.json`.
+The [frontier field guide](../../packages/content/src/frontier-bestiary.json) adds 58 creatures in 29 families. Their paintings use [frontier-art.json](frontier-art.json). The founding and frontier records have separate scopes. Check the [art roster](../ART_ROSTER.md) for the wider gallery.
 
-Large-scale raster production still requires confirmation of Git LFS capacity and the repository's path-specific raster validation workflow.
+1. Match the stable ID to the approved painting, provenance and encounter note. Batch 04 records the accepted White Ague repair. Use the [raster checks](../../tools/assets/README.md) for changes to the founding PNG collection.
+2. Compare the painted anatomy with the front, rear, profile and combat views. Start with the [first](../../docs/BEAST-AUDIT-A.md) and [second](../../docs/BEAST-AUDIT-B.md) audit reports, then check the current [model revision](../../site/model-catalog/catalog.json) before repeating an older repair.
+3. Follow the [sculpt and playback guide](../../tools/gallery/march-sculpt/README.md) for custom geometry, rigging and all six clips. Keep the face, paws, fins and attack cues readable from both sides.
+4. Check the creature's anatomy in [stats](../../site/fight/stats.mjs), available skills in [disciplines](../../site/fight/disciplines.mjs) and protected details in [regional variants](../../docs/BEAST-VARIANTS.md). Test each side of the encounter in [Sill Yard](../../docs/SILL-YARD.md).
