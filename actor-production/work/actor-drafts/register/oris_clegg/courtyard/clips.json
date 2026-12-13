@@ -1,0 +1,50 @@
+{
+  "sha256": "3546c0f8e8dfc46273547e0f25c685617f4a561b50571f785437ed54047ac6ef",
+  "joint": "Bight",
+  "stats": {
+    "Attack": [
+      13351,
+      12658,
+      12785,
+      6867
+    ],
+    "Hit": [
+      12571,
+      12473,
+      11288,
+      7807
+    ],
+    "Idle": [
+      7767,
+      6467,
+      7428,
+      7412
+    ],
+    "Move": [
+      12412,
+      12012,
+      11967,
+      12012
+    ],
+    "Victory": [
+      9776,
+      10360,
+      10409,
+      9031
+    ],
+    "Yield": [
+      11355,
+      13310,
+      14214,
+      14373
+    ]
+  },
+  "bones": 104,
+  "meshes": 4,
+  "sampledVertices": 15692,
+  "movedVertices": 3,
+  "peakTravelInModelDiagonals": 0.0008037146317482591,
+  "changedPixels": 11,
+  "modelPixels": 13098,
+  "animationClips": 6
+}
