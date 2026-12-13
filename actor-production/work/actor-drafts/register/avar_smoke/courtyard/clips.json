@@ -1,0 +1,50 @@
+{
+  "sha256": "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07",
+  "joint": "Bob",
+  "stats": {
+    "Attack": [
+      11040,
+      11070,
+      11395,
+      8665
+    ],
+    "Hit": [
+      11411,
+      10124,
+      7811,
+      6252
+    ],
+    "Idle": [
+      10678,
+      10977,
+      8141,
+      8289
+    ],
+    "Move": [
+      11431,
+      11357,
+      12012,
+      12004
+    ],
+    "Victory": [
+      11204,
+      11169,
+      10724,
+      10648
+    ],
+    "Yield": [
+      10412,
+      12162,
+      12651,
+      12799
+    ]
+  },
+  "bones": 36,
+  "meshes": 18,
+  "sampledVertices": 68859,
+  "movedVertices": 440,
+  "peakTravelInModelDiagonals": 0.00458158873320674,
+  "changedPixels": 29,
+  "modelPixels": 12938,
+  "animationClips": 6
+}
