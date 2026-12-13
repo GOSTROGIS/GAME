@@ -45817,6 +45817,42 @@
     "work/actor-drafts/register/orrabas/courtyard/submission.json": {
       "bytes": 761,
       "sha256": "b0658ea6f6e2f2c2ce880545ab504a7b366ae60c8ef95da64d88815433637ae1"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/model.glb": {
+      "bytes": 11211992,
+      "sha256": "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/review.json": {
+      "bytes": 291,
+      "sha256": "5b1639ee6025d6c5379ec93f1e747326e332fb39207d21c8150a9e4601674390"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "8be48dd2d43dba6785247e648524117a0b6d30fd927ec4408af4de7d423862e4"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/clips.json": {
+      "bytes": 742,
+      "sha256": "3c83a66278bcff554c8b66d5613891558e5f4c7d80f6e0b9ed535a63c32128d5"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/front.webp": {
+      "bytes": 44322,
+      "sha256": "0bd061bceb0644d4a432fd4d9d6b3fe44b06124265eb79fa5f052f9ac26f4c71"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/side.webp": {
+      "bytes": 31188,
+      "sha256": "a99bf9fad91ecd2b3c58ee9eec4227dcca3e4838977277814e456d1078bd4547"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/rear.webp": {
+      "bytes": 47682,
+      "sha256": "bf592ea4987a45d63095b955aed7946056257b7a291a15be099d38b6827dde0b"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/combat.webp": {
+      "bytes": 55576,
+      "sha256": "4e631af2f098cd0ab9684f56fb501e21fa97299b39f5500cf23067bedf62a5fb"
+    },
+    "work/actor-drafts/register/jamb_lizard/courtyard/submission.json": {
+      "bytes": 766,
+      "sha256": "fae5b5f278b6a100d23ff8385799eac98e609baa8f02779b87daeadfb35e7cc1"
     }
   }
 }
