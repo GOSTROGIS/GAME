@@ -1,0 +1,50 @@
+{
+  "sha256": "f5d27688869810ea751eb567bc648e253e4ad0c46b4f70c39246d377de111b29",
+  "joint": "Beard",
+  "stats": {
+    "Attack": [
+      7838,
+      10495,
+      9828,
+      5854
+    ],
+    "Hit": [
+      8602,
+      7874,
+      7213,
+      5679
+    ],
+    "Idle": [
+      6332,
+      6807,
+      6491,
+      6228
+    ],
+    "Move": [
+      7473,
+      7684,
+      7832,
+      7803
+    ],
+    "Victory": [
+      8191,
+      9347,
+      8668,
+      8098
+    ],
+    "Yield": [
+      7986,
+      9568,
+      9721,
+      9842
+    ]
+  },
+  "bones": 78,
+  "meshes": 22,
+  "sampledVertices": 80717,
+  "movedVertices": 2984,
+  "peakTravelInModelDiagonals": 0.015182146221272095,
+  "changedPixels": 263,
+  "modelPixels": 8433,
+  "animationClips": 6
+}

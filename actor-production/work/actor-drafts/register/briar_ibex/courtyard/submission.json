@@ -1,0 +1,13 @@
+{
+  "sha256": "f5d27688869810ea751eb567bc648e253e4ad0c46b4f70c39246d377de111b29",
+  "portrait": "site/factions/ninth_hour/briar_ibex.png",
+  "portraitSha256": "b250bfa9eec5c21b8d531701321283ffc8374a09b5d72233f2f9f025f4903f9e",
+  "silhouette": "Bells hang from the ends of two immense thorn-wound horns.",
+  "rear": "Short flecks of guard hair break the dark coat behind the longer beard.",
+  "views": {
+    "study": "d53d17575db4b51eaed28241136e8c9de1059aa4a7144715abcba143e90731f2",
+    "side": "f32321945d41c15d12dc5c9cecf00f826b0282d46b54c16ab7d9b062749ddd19",
+    "rear": "aa2c15b7441a71105d2c361eea243bc8107a4e727ec8a80739ff6fe876aab5bb",
+    "combat": "56a17f104abb407b32566186ed138505304f7de7a688e3f62b126407a24855b9"
+  }
+}
