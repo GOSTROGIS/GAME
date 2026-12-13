@@ -896,6 +896,50 @@ Edris held the ticket against a burn mark in the hospice ledger. The holes fitte
 
 The ledger opens to eleven entries. Back away before the scorched pages fan out. Contact falls on frame 40 at 24 fps.
 
+## The second beat
+
+[The absent queue](#the-absent-queue) ended at the ledger. In the tower above the ward, the bell began to move.
+
+### Iven Slack
+
+[Strike](animation/iven-slack.gif) · [Four views](../site/model-catalog/views/cast-iven_slack.webp) · [Face study](iven-slack-face.jpg)
+
+Torren held the rope and waited for Iven to open his hand. The copper loop on Iven’s thumb beat twice. His brother had promised to tap the bed rail once if he wanted the ward bell rung. Iven kept his fist closed.
+
+Iven feels the line and opens his free hand. Clear the ring before the answering beat. Contact falls on frame 36 at 24 fps.
+
+### Sella Fen
+
+[Strike](animation/sella-fen.gif) · [Four views](../site/model-catalog/views/cast-sella_fen.webp) · [Face study](sella-fen-face.jpg)
+
+A cradle bumped the Reed Sisters’ landing in time with the second beat. A new notch cut through the season marks. Inside lay a length of warm linen, tied with a knot Ysra had last seen around a bell rope.
+
+The rushes bow as she lifts the cradle. Dodge sideways before the woven rim surges forward. Contact falls on frame 46 at 24 fps.
+
+### Bram Kettle
+
+[Strike](animation/bram-kettle.gif) · [Four views](../site/model-catalog/views/cast-bram_kettle.webp) · [Face study](bram-kettle-face.jpg)
+
+Sella sent a strip of the linen to the foundry. Bram used it to lift the crucible he had traded to the saints for a week of treatment. Orik worked a gold tooth out of the rim. Inside it, rolled tight as a wick, was a sentence in Ren’s hand.
+
+The copper lid rattles. Step aside as the steam clears and the ladle swings down. Contact falls on frame 42 at 24 fps.
+
+### Ren Venn
+
+[Strike](animation/ren-venn.gif) · [Four views](../site/model-catalog/views/cast-ren_venn.webp) · [Face study](ren-venn-face.jpg)
+
+Ren had certified that a silent patient gave consent. On the scrap inside the tooth, a second speaker had begun to answer. Nhal lifted the gate and propped it open with a block of wax. The hinge kept cutting a deeper line.
+
+The stylus pauses. Leave the circle before the three marks arrive. Contact falls on frame 43 at 24 fps.
+
+### Tavi Spool
+
+[Strike](animation/tavi-spool.gif) · [Four views](../site/model-catalog/views/cast-tavi_spool.webp) · [Face study](tavi-spool-face.jpg)
+
+Tavi laid the wax against a road she had drawn for the hospice. The cut went all the way through to a kitchen boy carrying water around the same bend. Vellin held the map taut. Tavi bit down on a single thread and the boy took his first step home.
+
+The brass wheel turns in reverse. Step across the cloth road before the hem snaps taut. Contact falls on frame 43 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

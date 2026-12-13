@@ -1759,6 +1759,17 @@
       "Yield": 62
     }
   },
+  "735e56dd19fd9f954e4cb10aa6cc8a8166391ad5dbf34dbad26eb601dca9ccc4": {
+    "key": "cast/bram_kettle",
+    "frames": {
+      "Idle": 112,
+      "Move": 48,
+      "Attack": 82,
+      "Hit": 23,
+      "Victory": 102,
+      "Yield": 79
+    }
+  },
   "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca": {
     "key": "cast/brami_dove",
     "frames": {
@@ -2397,6 +2408,17 @@
       "Yield": 81
     }
   },
+  "93ad008ebaf873732d1f307e3e7ff60b185f0bbce915c9bb53e48e730bfa8a46": {
+    "key": "cast/iven_slack",
+    "frames": {
+      "Idle": 116,
+      "Move": 46,
+      "Attack": 76,
+      "Hit": 21,
+      "Victory": 98,
+      "Yield": 79
+    }
+  },
   "461d5f5da56699e435ca6bc7309f0bb190ff94e4b569c4c87f92ff3ffe05f634": {
     "key": "cast/ivo_nesset",
     "frames": {
@@ -3024,6 +3046,17 @@
       "Yield": 59
     }
   },
+  "989b24ef51e7b3e066913e32ac907e160a181cfcf15c6966f57a01ddc06ef653": {
+    "key": "cast/ren_venn",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 86,
+      "Hit": 24,
+      "Victory": 100,
+      "Yield": 82
+    }
+  },
   "e4a26639d1b16252b05bc5947640937be7ffe920dc6e951764ff3c71293a497d": {
     "key": "cast/rhea_oat",
     "frames": {
@@ -3145,6 +3178,17 @@
       "Yield": 54
     }
   },
+  "7c67a3d793ce2738bdd668343e43680463027c3a65c5a02f90307711f2f8c07f": {
+    "key": "cast/sella_fen",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 88,
+      "Hit": 24,
+      "Victory": 102,
+      "Yield": 76
+    }
+  },
   "3bdb3852e88a6570d063f7e03528298f8372adfc215599625272b46599ee7ad6": {
     "key": "cast/seln_clause",
     "frames": {
@@ -3231,6 +3275,17 @@
       "Hit": 26,
       "Victory": 93,
       "Yield": 81
+    }
+  },
+  "1a041a05ba2299df5e21d66d6d00c201881cead93d2d5b695ccd8e5ef6ab55b3": {
+    "key": "cast/tavi_spool",
+    "frames": {
+      "Idle": 96,
+      "Move": 40,
+      "Attack": 82,
+      "Hit": 28,
+      "Victory": 92,
+      "Yield": 76
     }
   },
   "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4": {

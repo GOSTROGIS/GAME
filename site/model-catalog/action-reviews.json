@@ -2448,5 +2448,75 @@
       "combat": "b64e1eec2355d38bac3f3b11e96c30a4740debd44288533afb5d9ae11066c817"
     },
     "sheetSha256": "974737ec28fadfcb0fd3413ccd19c0a990dc9aabc9ccf4fc357ea6a4bf0ff481"
+  },
+  "cast/iven_slack": {
+    "sha256": "93ad008ebaf873732d1f307e3e7ff60b185f0bbce915c9bb53e48e730bfa8a46",
+    "portrait": "site/infirmary/iven_slack.webp",
+    "portraitSha256": "00d67d3f96a3aed8f9c9bc96bbbd7fc59a684d1916ac4c36ed33861aea0237d2",
+    "silhouette": "Unruly curls frame a small cheek scar and an articulated copper hoop. Three laid hemp lines run through Iven's closed grip. His other thumb rests against the listening loop as he opens four fingers for the watch.",
+    "rear": "Crossed suspenders, short sleeves and a split leather apron sit beneath the line over one shoulder. Its slack follows the weight of the pull before the tower receives his signal.",
+    "views": {
+      "study": "4d3cb79a428c68f69a14061fb8630156e80f3378ee7ca76642440c4e5ac2cfef",
+      "side": "53184fbdddc076c2c74d1704c082fc2dcec2c493f0ffe76617ccbd020719d907",
+      "rear": "16b6477118e000cebcbfdf973df4ed261c5f04e73bc9c2c805b31b241e74e0f7",
+      "combat": "64001bb457d2e0c118bb060bd6ff7d2f05f6d32ff157b7b0a556ce697ce73020"
+    },
+    "sheetSha256": "b490e6d18db891c6f49b669d71a4ead85810a74a74e58e0751b7ae7ac5337f82"
+  },
+  "cast/sella_fen": {
+    "sha256": "7c67a3d793ce2738bdd668343e43680463027c3a65c5a02f90307711f2f8c07f",
+    "portrait": "site/infirmary/sella_fen.webp",
+    "portraitSha256": "fb698a6c727af7b4d5830265daa318b3dab811df207ea2314c0f4416d433dcc3",
+    "silhouette": "Freckles cross her brow and cheeks beneath a short sweep of chestnut curls. The cradle tender holds an oval basket in both hands. Fresh rushes emerge beside the handles, three nicks mark each loop, and the tie Ysra remembers hangs down over the willow weave.",
+    "rear": "A loose moss-coloured hood drops into two folded panels behind her shoulders. Broad overlapping skirts part over a pair of high marsh boots.",
+    "views": {
+      "study": "0fe36f41198de329eb7d05b403fbc2e83ade97b8eeb77a08f4dab82d7cc672b1",
+      "side": "4c9db7d0ac5802c703655815054c88e91f28b433c82d5d5565739c0947fa81c6",
+      "rear": "4768dffdd917361cc877b2e0492510b823243f9ebd58ceeaa8bf30b804849b6e",
+      "combat": "dc77e2adad0c7259c4c54c76c17faa6c6644623ee9c0875bb78f648626795557"
+    },
+    "sheetSha256": "91c0a17156f63170f025e909c6207c8392bc2365a2e4072408cdcd6f480a3acf"
+  },
+  "cast/bram_kettle": {
+    "sha256": "735e56dd19fd9f954e4cb10aa6cc8a8166391ad5dbf34dbad26eb601dca9ccc4",
+    "portrait": "site/infirmary/bram_kettle.webp",
+    "portraitSha256": "2a23de46e61e311ff05e35b60d1eaec4cb5adf0748732ce62d69fc4304897044",
+    "silhouette": "The foundry cook carries a hammered copper kettle in one fist and a tin ladle in the other. A double stripe runs across the hem of his towel. Grey threads fork through his beard.",
+    "rear": "Two dark braces cross the linen shirt above the tied waist. Loose apron ties hang beside the rag. Six marks on the front pocket count shifts.",
+    "views": {
+      "study": "a8fa0dddfeb5817321313be4c5b4230ef8baa9511d12e0b5b127c185bd3c9a53",
+      "side": "6e2b4b59c29c9ba7dbb7417ed695201b52da96bbf0a3c32156ccb5547987f4e2",
+      "rear": "5d7a41eed122d002af8ab99e5a1146d7b6b9617b6f59c77c3836ee23a7645bd9",
+      "combat": "422053128e7092da9e1c82a9a26b9f84c3bb8888dcd9c8634e5e86c2f9b64433"
+    },
+    "sheetSha256": "4a5b06784f6464a500907d41c714b0094e7ae0001f12d59a9ed57315cdd4dbdc"
+  },
+  "cast/ren_venn": {
+    "sha256": "989b24ef51e7b3e066913e32ac907e160a181cfcf15c6966f57a01ddc06ef653",
+    "portrait": "site/infirmary/ren_venn.webp",
+    "portraitSha256": "6c77b4ddf0688c01ea483ba0a60c89f8d28c131bdbff91a3a3c0dc75548ee83b",
+    "silhouette": "A sweep of silver curls frames the lifted chin. A bronze ring pins the dark wool at one shoulder. Ren lifts a bone stylus from an ivory wax tablet.",
+    "rear": "The folded hood hangs between the shoulders. The tablet side of the cloak is cut short. A double seam runs along the uneven hem.",
+    "views": {
+      "study": "e4a761710a4fc536166172b8944754e35f2def9393dd5bf1c54e5a1496bbcdd1",
+      "side": "dec64e45cc59148bf8c4eb87592198d7e568044f4a3ec08415f3b00095c36319",
+      "rear": "4160441e0ffc0c87e6d8517f0aa6b09ffd63dba93b7134338642b9826398e657",
+      "combat": "fc4e0344385a7bc8193b1cb9878a5f91ba45b0f687bfec0a65d118363fbff22d"
+    },
+    "sheetSha256": "0d6923de6d0d501edb66e705877289748d30b501f88d60f0b10a0819d2608d68"
+  },
+  "cast/tavi_spool": {
+    "sha256": "1a041a05ba2299df5e21d66d6d00c201881cead93d2d5b695ccd8e5ef6ab55b3",
+    "portrait": "site/infirmary/tavi_spool.webp",
+    "portraitSha256": "4523206a466fd1aedc8a42a948c0690ce1a8fb1e56a46a71b1f4c4f977372dd1",
+    "silhouette": "A diagonal cut on the cheek, loose brown curls, bound plait and two layers of wind-torn leather. The surveyor holds three hollow maps and a brass survey reel with a long hemmed strip tracing the return road.",
+    "rear": "Two blanket rolls cross her shoulders above a belt and weathered hip bag. The torn upper cape shadows a much longer skirt that falls sharply to one side.",
+    "views": {
+      "study": "a7cc520732ed6bf54a0dfa7760541b36422f67fda825350254f0e81336cf0a68",
+      "side": "18ee46fb5d24928c7fdb81ad8d29e4edce4e53191e2aa82955cb1b6f48c323a7",
+      "rear": "1ec91a59c55be8668a9363d3d291631b6a43a7936814d1f9af4046d6dc6cdb8c",
+      "combat": "e08d0cf16c3cf4d59c3c38d6c954e130c2669dada04d77b79a58930030b1bfc0"
+    },
+    "sheetSha256": "f1bea298a466fab962d45dc21902cc2c25635a1dda5a35beb5f785cd3f9cd8a3"
   }
 }

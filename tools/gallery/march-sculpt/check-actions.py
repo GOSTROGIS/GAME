@@ -8,6 +8,11 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "tavi_spool": (96, 40, 82, 28, 92, 76),
+    "ren_venn": (114, 44, 86, 24, 100, 82),
+    "bram_kettle": (112, 48, 82, 23, 102, 79),
+    "sella_fen": (116, 48, 88, 24, 102, 76),
+    "iven_slack": (116, 46, 76, 21, 98, 79),
     "edris_fold": (114, 44, 80, 24, 104, 84),
     "maw_behind_mercy": (128, 54, 98, 27, 112, 84),
     "warm_cairn_ram": (106, 38, 88, 24, 91, 68),
@@ -421,6 +426,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "tavi_spool",
+    "ren_venn",
+    "bram_kettle",
+    "sella_fen",
+    "iven_slack",
     "edris_fold",
     "warm_cairn_ram",
     "ironroot_auroch",
@@ -1535,6 +1545,109 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "tavi_spool":
+        assert {
+            "Winder",
+            "Maps",
+            "Satchel",
+            "Tail.1",
+            *[f"Road.{i}" for i in range(12)],
+        } <= moving
+
+        def tavi_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Winder"), ("Hand.1", "Maps")]:
+            hold = np.linalg.inv(tavi_track(hand)) @ tavi_track(prop)
+            assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = tavi_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert (
+                tavi_track("Road.11")[41, 1, 3] < tavi_track("Road.11")[0, 1, 3] - 0.66
+            )
+            tip = tavi_track("Road.11")[:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 43
+                and abs(tip[43, 0]) < 0.06
+                and tip[43, 1] < -1.78
+            )
+
+    if actor == "ren_venn":
+
+        def ren_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Stylus"), ("Hand.1", "Tablet")]:
+            hold = np.linalg.inv(ren_track(hand)) @ ren_track(prop)
+            assert abs(hold - hold[0]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = ren_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert (
+                np.linalg.norm(ren_track("Script.1")[43, :3, 3] - [0, -2.168, 1.283])
+                < 0.001
+            )
+
+    if actor == "bram_kettle":
+        assert {"Kettle", "Ladle", "Tie.1", "Lid"} <= moving
+
+        def bram_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Kettle"), ("Hand.1", "Ladle")]:
+            hold = np.linalg.inv(bram_track(hand)) @ bram_track(prop)
+            assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = bram_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert bram_track("Ladle")[42, 1, 3] < -0.622
+            assert "Steam.3" in moving
+
+    if actor == "sella_fen":
+        assert {"Cradle", "Rush.1", "Rush.-1", "Cowl.1", "Knot"} <= moving
+
+        def fen_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            hold = np.linalg.inv(fen_track(f"Hand.{s}")) @ fen_track("Cradle")
+            assert abs(hold - hold[0]).max() < 0.0001
+            if name == "Attack":
+                sole = fen_track(f"Foot.{s}")
+                assert abs(sole - sole[0]).max() < 0.0001
+        if name == "Attack":
+            basket = fen_track("Cradle")[:, :3, 3]
+            assert (
+                basket[:, 1].argmin() == 46
+                and basket[46, 1] < -0.852
+                and 1.33 < basket[46, 2] < 1.36
+            )
+
+    if actor == "iven_slack":
+        assert {
+            "Earring",
+            "Loop",
+            "Apron.1",
+            *[f"Rope.{j:02}" for j in range(24)],
+            *[f"Signal.{j}" for j in range(4)],
+        } <= moving
+
+        def iven_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Rope.00"), ("Hand.1", "Loop")]:
+            hold = np.linalg.inv(iven_track(hand)) @ iven_track(prop)
+            assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = iven_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert iven_track("Loop")[:, 1, 3].argmin() == 36
+
     if actor == "edris_fold":
         assert {
             "Ledger",

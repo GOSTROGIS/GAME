@@ -1201,3 +1201,13 @@ Run `check-actions.py` and `review-views.py` before indexing. Check Kessa’s an
 * [Warm-Cairn Ram](../../../docs/animation/warm-cairn-ram.gif) · `warmcairn.py` · Contact on frame 46.
 * [The Maw Behind Mercy](../../../docs/animation/maw-behind-mercy.gif) · `maw.py` · Contact on frame 51.
 * [Edris Fold](../../../docs/animation/edris-fold.gif) · `edris.py` · Contact on frame 40.
+
+### The second beat
+
+Use Blender with the destination GLB after `--`. The cast recipes read the corresponding paintings in `site/infirmary/`. Check the six actions on the exported GLB and render all four views. The two joint receipts must reference the same SHA-256 digest.
+
+* [Iven Slack](../../../docs/animation/iven-slack.gif) · `iven.py` · Contact on frame 36.
+* [Sella Fen](../../../docs/animation/sella-fen.gif) · `sella.py` · Contact on frame 46.
+* [Bram Kettle](../../../docs/animation/bram-kettle.gif) · `kettle.py` · Contact on frame 42.
+* [Ren Venn](../../../docs/animation/ren-venn.gif) · `renvenn.py` · Contact on frame 43.
+* [Tavi Spool](../../../docs/animation/tavi-spool.gif) · `tavi.py` · Contact on frame 43.

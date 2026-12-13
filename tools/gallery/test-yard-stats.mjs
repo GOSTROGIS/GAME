@@ -5,10 +5,34 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 import order from '../../packages/content/src/saint-procession.json' with {type:'json'};
 import frontier from '../../packages/content/src/frontier-bestiary.json' with {type:'json'};
 import catalog from '../../site/model-catalog/catalog.json' with {type:'json'};
+import {INFIRMARY_CAST} from '../../packages/content/src/last-infirmary.data.js';
 import {BESTIARY} from '../../packages/content/src/bestiary.data.js';
 import {attributes, baseRank, maxRank, battleStats, hasBeastVariants} from '../../site/fight/stats.mjs';
 import {disciplines} from '../../site/fight/disciplines.mjs';
 import {progression, allocate, cost} from '../../site/fight/growth.mjs';
+
+test('Infirmary recruits spend the same ten ranks per challenge tier and share player growth',()=>{
+  const recruits=INFIRMARY_CAST.filter(actor=>actor.factionId!=='order_of_the_last_bed'&&legacyProfiles[actor.id]);
+  assert.equal(recruits.length,6);
+  const builds=new Set();
+  for(const {id,name} of recruits){
+    const {opponentTraining,group}=legacyProfiles[id];
+    assert.equal(group,'cast');
+    assert.equal(legacyProfiles[id].name,name);
+    assert.deepEqual(disciplines(id),['melee','ranged','magic']);
+    assert.equal(battleStats(id).anatomy,null);
+    const points=attributes.map(a=>opponentTraining[a]??0);
+    assert.equal(points.reduce((sum,n)=>sum+n,0),ranksPerTier);
+    builds.add(points.join(','));
+    for(let tier=1;tier<=4;tier++){
+      const growth=Object.fromEntries(attributes.map((a,i)=>[a,points[i]*(tier-1)]));
+      assert.deepEqual(battleStats(id,{tier,opponentPreset:true}),{...battleStats('alma_tern',{growth}),tier});
+      assert.deepEqual(battleStats(id,{tier,growth,controlled:true,opponentPreset:true}),
+        battleStats('alma_tern',{growth,controlled:true}));
+    }
+  }
+  assert.equal(builds.size,recruits.length);
+});
 
 test('the absent queue separates armour, regional hides and the trained Maw',()=>{
   const clerk='kessa_pale_absence_clerk',maw='maw_behind_mercy';

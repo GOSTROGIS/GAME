@@ -1,5 +1,5 @@
 {
-  "revision": "98ccabca5a251933d202dd661f3d2127152cb30f",
+  "revision": "2315b03dc5595ab7d3ff11ae84451fc1fffe536c",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7600,6 +7600,61 @@
       "studio": {
         "commit": "98ccabca5a251933d202dd661f3d2127152cb30f",
         "timestamp": 1797203605
+      }
+    },
+    "cast/iven_slack": {
+      "model": "work/actor-drafts/cast/iven_slack/courtyard/model.glb",
+      "sha256": "93ad008ebaf873732d1f307e3e7ff60b185f0bbce915c9bb53e48e730bfa8a46",
+      "bytes": 9376980,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "2315b03dc5595ab7d3ff11ae84451fc1fffe536c",
+        "timestamp": 1797204409
+      }
+    },
+    "cast/sella_fen": {
+      "model": "work/actor-drafts/cast/sella_fen/courtyard/model.glb",
+      "sha256": "7c67a3d793ce2738bdd668343e43680463027c3a65c5a02f90307711f2f8c07f",
+      "bytes": 9946364,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "2315b03dc5595ab7d3ff11ae84451fc1fffe536c",
+        "timestamp": 1797204409
+      }
+    },
+    "cast/bram_kettle": {
+      "model": "work/actor-drafts/cast/bram_kettle/courtyard/model.glb",
+      "sha256": "735e56dd19fd9f954e4cb10aa6cc8a8166391ad5dbf34dbad26eb601dca9ccc4",
+      "bytes": 10260212,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "2315b03dc5595ab7d3ff11ae84451fc1fffe536c",
+        "timestamp": 1797204409
+      }
+    },
+    "cast/ren_venn": {
+      "model": "work/actor-drafts/cast/ren_venn/courtyard/model.glb",
+      "sha256": "989b24ef51e7b3e066913e32ac907e160a181cfcf15c6966f57a01ddc06ef653",
+      "bytes": 10754764,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "2315b03dc5595ab7d3ff11ae84451fc1fffe536c",
+        "timestamp": 1797204409
+      }
+    },
+    "cast/tavi_spool": {
+      "model": "work/actor-drafts/cast/tavi_spool/courtyard/model.glb",
+      "sha256": "1a041a05ba2299df5e21d66d6d00c201881cead93d2d5b695ccd8e5ef6ab55b3",
+      "bytes": 13016180,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "2315b03dc5595ab7d3ff11ae84451fc1fffe536c",
+        "timestamp": 1797204409
       }
     }
   }

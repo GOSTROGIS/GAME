@@ -840,8 +840,39 @@ export const legacyProfiles={
     move:[51, 2.60, 0, 3.54, 'The fingers part around a dark sun. Move sideways before the middle hands close.', .81],
     recovery:1.14
   },
+  iven_slack:{
+    group:'cast',name:'Iven Slack',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:3,strength:3,dexterity:1,resolve:1},
+    move:[36,2.31,0,2.15,'Iven feels the line and opens his free hand. Clear the ring before the answering beat.', 'ring'],
+    recovery:.94
+  },
+  sella_fen:{
+    group:'cast',name:'Sella Fen',region:'Dunmire',
+    opponentTraining:{vigor:2,endurance:2,dexterity:1,resolve:3,focus:2},
+    move:[46,2.28,0,2.084,'The rushes bow as she lifts the cradle. Dodge sideways before the woven rim surges forward.',.57],
+    recovery:1.02
+  },
+  bram_kettle:{
+    group:'cast',name:'Bram Kettle',region:'Cinderward',
+    opponentTraining:{vigor:3,endurance:2,strength:4,resolve:1},
+    move:[42,1.80,0,2.14,'The copper lid rattles. Step aside as the steam clears and the ladle swings down.',.53],
+    recovery:.94
+  },
+  ren_venn:{
+    group:'cast',name:'Ren Venn',region:'Hollow Abbey',
+    opponentTraining:{dexterity:2,resolve:4,focus:4},
+    move:[43,2.77,0,2.117,'The stylus pauses. Leave the circle before the three marks arrive.',{radius:.602,engage:2.168}],
+    recovery:1.02
+  },
+  tavi_spool:{
+    group:'cast',name:'Tavi Spool',region:'Graven March',
+    opponentTraining:{endurance:3,dexterity:4,resolve:1,focus:2},
+    move:[43,2.29,0,2.19,'The brass wheel turns in reverse. Step across the cloth road before the hem snaps taut.',.49],
+    recovery:1.04
+  },
   edris_fold:{
     group:'cast',name:'Edris Fold',region:'Hearthmere',
+    opponentTraining:{vigor:1,dexterity:2,resolve:3,focus:4},
     move:[40,2.53,0,2.12,'The ledger opens to eleven entries. Back away before the scorched pages fan out.',.57],
     recovery:1.02
   },
