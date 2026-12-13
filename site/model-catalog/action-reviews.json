@@ -1258,5 +1258,33 @@
       "combat": "c7c435acbc99f4bdab5d74bd7e8a6b3e7bdb5b2b5a31f693c6a2517cf314be34"
     },
     "sheetSha256": "d3581b9c13b996cbd71ba2efad3857681c0da925bb9307fa48620aff5bbe1f59"
+  },
+  "register/flue_lynx": {
+    "sha256": "393b78c37db59d4c5a128f70924acd92a4c35dea4dcc856cf8e9b295c5bf3a92",
+    "portrait": "site/factions/ninth_hour/flue_lynx.png",
+    "portraitSha256": "33ec1f13103636f3cd6744d80971d581d727a90d3b8e83696815c965e6f3baaa",
+    "silhouette": "Square of clean fur between the forelegs under a pair of pale eyes",
+    "rear": "Smoke trails from both ear tufts behind the ruff and exposed ember ribs",
+    "views": {
+      "study": "dff95cfc25725c4e44258d31fd7901fff388a7b32e3c81508dc013d71781f1a7",
+      "side": "d15beee38b9aa7c035e6e19d9d1e994e48f201c270280e3af2d9d4ce81ac850c",
+      "rear": "36391f4f97679fe34c74aede8f62a74f1e97ef1167a3ce5e2582bd071064e022",
+      "combat": "95d29faf585f068c5f0cd4b5fd255c7e5fa72ede3b0cbcaae56db207a5ac61f6"
+    },
+    "sheetSha256": "3909bf36b9269bcbb0b227f90d3fd4396fb4bec645ffef1175c24e531e13502c"
+  },
+  "register/avar_smoke": {
+    "sha256": "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07",
+    "portrait": "site/factions/ninth_hour/avar_smoke.png",
+    "portraitSha256": "97461577b0add63d6476ab98d8ef3c66820f6caa499801ddd9260ad3a0cb58bf",
+    "silhouette": "A brass plumb bob dangles at his elbow below two smoking chimneys.",
+    "rear": "The rim hangs at an angle over the striped tails of his coat.",
+    "views": {
+      "study": "88f5df8257ab5fad2d8b3e5fd9224cfce8166fafb30d1bec5cfba3f4112622cd",
+      "side": "4427d64d1d8736c2f8a7bcdbf59edf180cee96aca2955aa4be62b9ddecd7a25b",
+      "rear": "625986b588a6091114b34fbd2291a6845fc575a85110f68104c8ffbad7bd6b66",
+      "combat": "6e0f183d74d7fa6c7adacf5adf3220464cce689afa20df31e448beeb9c8673a5"
+    },
+    "sheetSha256": "67b1547ac83339c935dc58c90ac130d03807b0648e869e9acb1c84a3320746c6"
   }
 }

@@ -280,6 +280,12 @@ Rope, loops and tags add 15 health and 4 damage at 14 load. The wheel crown, pul
 
 ![Fenn Joryn in both sets from the front and back, attacking and moving](joryn-gear.jpg)
 
+### [Avar Smoke](https://gostrogis.github.io/GAME/fight/?player=avar_smoke&opponent=knucklelatch)
+
+Avar’s rent pin fastens below the soot. With the cornices and watch chains it adds 15 health and 4 damage at 14 load. The blue square in his reliquary holds the last clean air on Tomas Vane’s map. The air reliquary, vents and plumb bobs weigh 46.
+
+![Avar Smoke in both sets from the front and back, attacking and moving](avar-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

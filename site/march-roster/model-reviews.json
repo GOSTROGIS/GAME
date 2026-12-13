@@ -1937,17 +1937,17 @@
     "sheetSha256": "c982367baa72db42f1f8b6e0562d606507cec30741278046d008090b1064a2a9"
   },
   "bestiary/shoreline_auger": {
-    "sha256": "50f315b8376cabe777b4fbed33bcb4b59283b0814696280d36bdb4f5cbd22bff",
+    "sha256": "11795a1a0ed4b565c2e1102922b83468d55ed0828a31920e1673d26883464c1c",
     "portraitSha256": "9c9874aac88da636c4071a87da6d42ec481cd3c08b27e7cd8f00706b49e7a688",
-    "silhouette": "The plume of bubbles cuts off before the limestone teeth break the surface on 36.",
-    "rear": "Gravel spirals around the tapered shell. Broken edges interrupt the concentric bands.",
+    "silhouette": "The first ring of pale teeth curves out beyond the lip.",
+    "rear": "Wavering bands of dark silt follow the ridges into the tapered tail.",
     "views": {
-      "study": "9df4771114995cda317774c1bd1c90fb3552aa50bbd2508e6f644cefc55ceea9",
-      "side": "f9906118eeed23afa9f0f4fa5b75e95c827405a806a06afe5430f7ab9d51abac",
-      "rear": "70d8516f04f2effac9ab666679127bd91d5e7a50ac5f5db7d16dfd896f0d15cc",
-      "combat": "2d4691961ab5f6047f6437085d2c6c2bd8e0382abbdd0737ae89c0ce2cada707"
+      "study": "5f48201404e5dc4ee890212aadc208302563aea626d580648c612e5121aec07c",
+      "side": "f7ba3eab2d5509a66d35f5ba59b50e51c59d9e6990da4e2a42f6ed7e67e88f15",
+      "rear": "76bb5b8a6874f4afb21623000bc0e3f657898f00f28d85036be6b3a61a6a9422",
+      "combat": "77fc4ff9ca7e9232c1f6e11a2733eee90335114e7be4a2fb0b8f542fbf72525a"
     },
-    "sheetSha256": "ea9801de41a3fdb899d9117fd7dee7d31c974379c0b7414c2cc82a0643691a20"
+    "sheetSha256": "9d79685ad17a115666c06d3d33881e92e3f8121cb75d6d7e408e3b78dc939df0"
   },
   "bestiary/paddlejaw_diver": {
     "sha256": "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b",

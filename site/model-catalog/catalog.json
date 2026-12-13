@@ -6043,15 +6043,14 @@
     },
     "bestiary/shoreline_auger": {
       "model": "work/actor-drafts/bestiary/shoreline_auger/shoreline-auger.glb",
-      "bytes": 5600744,
-      "sha256": "50f315b8376cabe777b4fbed33bcb4b59283b0814696280d36bdb4f5cbd22bff",
+      "bytes": 6538680,
+      "sha256": "11795a1a0ed4b565c2e1102922b83468d55ed0828a31920e1673d26883464c1c",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
-        "timestamp": 1797106448
-      },
-      "archiveRevision": "b468b1caaa5707f4c7cfab25a4020b84c0404a78"
+        "commit": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
+        "timestamp": 1797133342
+      }
     },
     "bestiary/paddlejaw_diver": {
       "model": "work/actor-drafts/bestiary/paddlejaw_diver/paddlejaw-diver.glb",
@@ -7108,6 +7107,28 @@
       "studio": {
         "commit": "3001e674f70f29b7f4ae292d534a12110403b313",
         "timestamp": 1797133284
+      }
+    },
+    "register/flue_lynx": {
+      "model": "work/actor-drafts/register/flue_lynx/courtyard/model.glb",
+      "sha256": "393b78c37db59d4c5a128f70924acd92a4c35dea4dcc856cf8e9b295c5bf3a92",
+      "bytes": 13867180,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
+        "timestamp": 1797133342
+      }
+    },
+    "register/avar_smoke": {
+      "model": "work/actor-drafts/register/avar_smoke/courtyard/model.glb",
+      "sha256": "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07",
+      "bytes": 13583436,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
+        "timestamp": 1797133342
       }
     }
   }

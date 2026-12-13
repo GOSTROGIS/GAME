@@ -910,3 +910,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Thorn Poacher](../../../docs/animation/thorn-poacher.gif) | thornpoacher.py | Head and Seed |
 | [Fenn Joryn](../../../docs/animation/fenn-joryn.gif) | joryn.py | Head and Key |
+
+### The price of clean air
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Flue Lynx](../../../docs/animation/flue-lynx.gif) | flue.py | Head and Bib |
+| [Avar Smoke](../../../docs/animation/avar-smoke.gif) | avar.py | Head and Bob |

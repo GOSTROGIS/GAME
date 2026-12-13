@@ -33,7 +33,7 @@ const fieldForms = {
   badger:'snuffcap halo_mole', octopus:'capstan_octopus silhouette_press',
   rat:'warp_shrew marrow_mouse finger_mice', fox:'graft_fox stonejaw_vixen barrow_listener',
   hound:'recess_hound cairn_hound graveheat_matron flint_pelt',
-  cat:'sapmirror_lynx', worm:'cairn_maggot prism_larva rope_larva',
+  cat:'flue_lynx sapmirror_lynx', worm:'cairn_maggot prism_larva rope_larva',
   leech:'pearl_lamprey', centipede:'reliquary_millipede draft_taster',
   // The early bestiary's silhouette tags describe whole families. Use the
   // painted body and notes to distinguish a transformed creature from a

@@ -601,6 +601,23 @@ export const fittings=new Map([
       {id:'ring',name:'Keeper’s keys',hp:5,damage:6,speed:-0.126,weight:12}
     ]}
   ]}],
+  ['avar_smoke',{name:'Avar Smoke',file:'avar-gear.glb',center:[0,1.326,.213],span:1.715,slots:[
+    {key:'head',label:'Throat',items:[
+      {id:'bare',name:'Open collar'},
+      {id:'rent',name:'Rent pin',hp:6,speed:0.118,weight:4},
+      {id:'breath',name:'Air reliquary',hp:12,damage:2,speed:-0.092,weight:10}
+    ]},
+    {key:'shoulders',label:'Flues',items:[
+      {id:'mantle',name:'Bare flues'},
+      {id:'tile',name:'Gilt cornices',hp:7,damage:1,speed:0.114,weight:7},
+      {id:'vent',name:'Copper vents',hp:23,damage:1,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Lace cuffs'},
+      {id:'chain',name:'Watch chains',hp:2,damage:3,speed:0.043,weight:3},
+      {id:'plumb',name:'Plumb bobs',hp:5,damage:6,speed:-0.145,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

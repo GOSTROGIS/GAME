@@ -1132,7 +1132,7 @@
       "Yield": 54
     }
   },
-  "50f315b8376cabe777b4fbed33bcb4b59283b0814696280d36bdb4f5cbd22bff": {
+  "11795a1a0ed4b565c2e1102922b83468d55ed0828a31920e1673d26883464c1c": {
     "key": "bestiary/shoreline_auger",
     "frames": {
       "Idle": 98,
@@ -3123,6 +3123,17 @@
       "Yield": 64
     }
   },
+  "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07": {
+    "key": "register/avar_smoke",
+    "frames": {
+      "Idle": 112,
+      "Move": 52,
+      "Attack": 89,
+      "Hit": 23,
+      "Victory": 102,
+      "Yield": 74
+    }
+  },
   "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487": {
     "key": "register/bel_surn",
     "frames": {
@@ -3176,6 +3187,17 @@
       "Hit": 21,
       "Victory": 76,
       "Yield": 58
+    }
+  },
+  "393b78c37db59d4c5a128f70924acd92a4c35dea4dcc856cf8e9b295c5bf3a92": {
+    "key": "register/flue_lynx",
+    "frames": {
+      "Idle": 100,
+      "Move": 32,
+      "Attack": 84,
+      "Hit": 22,
+      "Victory": 96,
+      "Yield": 74
     }
   },
   "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495": {

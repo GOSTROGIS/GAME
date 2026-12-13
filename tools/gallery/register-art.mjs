@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['hobb_yarroway', {
+    house: 'pelt_court',
+    alt: 'A crested grebe in patched oilskin carries a loop of weighted leather air hose.',
+  }],
+  ['isca_peat', {
+    house: 'pelt_court',
+    alt: 'An otter in a buckled green coat holds a knotted cord above two map cases.',
+  }],
   ['noll_ducket', {
     house: 'pelt_court',
     alt: 'A beaver in red braces holds a curved beam marked with tooth cuts.',

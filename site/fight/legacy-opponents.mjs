@@ -418,6 +418,18 @@ export const legacyProfiles={
     move:[49, 2.11, 15, 2.24, 'He bows with the key held out. Step aside as he turns it.', .39],
     recovery:.91
   },
+  flue_lynx:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Flue Lynx',region:'Hearthmere',
+    finalOffset:.30,
+    move:[39, 2.73, 0, 1.88, 'Follow the white square as it rolls through the smoke. The lynx springs to the other side.', .51],
+    recovery:.66
+  },
+  avar_smoke:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Avar Smoke',region:'Hearthmere',
+    training:{vigor:2,endurance:2,dexterity:1,resolve:2,focus:3},
+    move:[49, 2.78, 0, 3.06, 'The brass weight rises between his flues. Sidestep before the soot rolls out.', .652],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

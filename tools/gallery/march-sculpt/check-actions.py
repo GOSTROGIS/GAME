@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "avar_smoke": (112, 52, 89, 23, 102, 74),
+    "flue_lynx": (100, 32, 84, 22, 96, 74),
     "fenn_joryn": (112, 46, 78, 26, 88, 76),
     "thorn_poacher": (98, 34, 80, 20, 89, 64),
     "heth_ninefingers": (116, 48, 84, 22, 93, 72),
@@ -338,6 +340,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "avar_smoke",
+    "flue_lynx",
     "fenn_joryn",
     "thorn_poacher",
     "heth_ninefingers",
@@ -1062,6 +1066,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "drowned_nave" and name == "Attack" and 34 <= frame <= 44:
             assert low > 0.01, (name, frame, low)
+        elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
+            assert low > 0.001, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -1320,6 +1326,46 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "avar_smoke":
+
+        def soot_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        bob = np.linalg.inv(soot_track("Hand.1")) @ soot_track("Bob")
+        assert np.abs(bob[:, :3, 3] - bob[0, :3, 3]).max() < 0.00001
+        beam = soot_track("Square")
+        width = np.linalg.norm(beam[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert (
+                np.linalg.norm(beam[49, :3, 3] - [0, -1.45, 0.783]) < 0.002
+                and width[49] > 0.99
+            )
+            assert soot_track("Bob")[34, 2, 3] > soot_track("Bob")[0, 2, 3] + 0.163
+        else:
+            assert width.max() < 0.001
+
+    if actor == "flue_lynx":
+
+        def lynx(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for leg in ("Fore", "Hind"):
+                n = f"{leg}.{s}"
+                chain = np.stack(
+                    [lynx(k)[:, :3, 3] for k in ("Root", n, n + ".Lower", n + ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        if name == "Attack":
+            bib = lynx("Bib")
+            assert bib[17, 0, 3] < -0.16
+            lead = lynx("Fore.1.Foot")
+            assert np.abs(lead[39:47, :3, 3] - [0.317, -2.255, 0.108]).max() < 1e-4
+            assert lynx("Root")[31, 2, 3] > 1.28
 
     if actor == "fenn_joryn":
 

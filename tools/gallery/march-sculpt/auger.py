@@ -262,6 +262,24 @@ for t0, t1, m in [(0, 8, skin), (8, end, back)]:
     grid((t1 - t0) * 15, 88, lambda u, v: wall((t0 + u * (t1 - t0)) / end, v), m, True)
 
 
+# Streaks of darker silt settle along the compressed edge of each ridge.
+# Use the same arc and weights as the outer wall, clear of the contact patch.
+for j in range(1, int((end - 0.7) * 1.72)):
+
+    def seam(u, v):
+        a = tau * v
+        width = 0.048 + 0.017 * cos(4 * a + j) + 0.009 * sin(13 * a)
+        t = (
+            j / 1.72
+            - 0.043 * sin(3 * a + j / 1.72)
+            - 0.032 * sin(5 * a)
+            + (u - 0.5) * width
+        )
+        return ring(t, a, 0.0037 + 0.0022 * sin(pi * u)), wt(t), (u, v)
+
+    grid(3, 96, seam, brown if j % 3 else claret, True)
+
+
 # Lined lumen narrows into the first turn. Rings at the lip follow the actual rim.
 def throat(u, a):
     p = ring(u * 2.74, a)
@@ -300,7 +318,9 @@ for i in range(97):
     tangent = -X * sin(a) + Z * cos(a)
     tip = throat(u * 0.831, a)
     w = wt(u * 0.981)
-    length = 0.172 - 0.079 * u
+    length = (
+        0.172 - 0.079 * u + (0.057 + 0.009 * cos(a * 6)) * ease((0.216 - u) / 0.052)
+    )
 
     def tooth(s, v):
         l, girth, arc, twist = profile(

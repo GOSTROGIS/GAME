@@ -476,6 +476,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-thorn-poacher.jpg) · [Player views](yard-thorn-poacher-players.jpg)
 
+## The price of clean air
+
+[Flue Lynx](animation/flue-lynx.gif) · Track the white square between frames 16 and 19. The opposite paw lands on frame 39.
+
+[Avar Smoke](animation/avar-smoke.gif) · The weight rises between the two chimneys. Slip aside before the soot rolls out on frame 49.
+
+[Impact frames](yard-flue-lynx.jpg) · [Player views](yard-flue-lynx-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
