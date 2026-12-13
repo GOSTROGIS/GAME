@@ -44413,6 +44413,42 @@
     "work/actor-drafts/register/choir_cicada/courtyard/submission.json": {
       "bytes": 837,
       "sha256": "0aeb7e7ee73304808efa2389e4c400058a513e10a9f03501d0916f55445c0651"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/model.glb": {
+      "bytes": 10858744,
+      "sha256": "30a1c9dfcbad40af20cd84c73221b0e9bd67887b1b78c8f00b36cfeaa4dddf7c"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/review.json": {
+      "bytes": 428,
+      "sha256": "af86e227a8b1baa3d6b7796e2751ef68be09287ac8a51fc3cde4d666e4674df4"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "a2c49bb03f0b658c00d7f70f9e88ab287e9610d0f75bec71c77e790c74e38858"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/clips.json": {
+      "bytes": 750,
+      "sha256": "86a7242bba7d11e28625b497ae02027c5642f6d0cfa60596ae3d0f4d1a8684b1"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/front.webp": {
+      "bytes": 49486,
+      "sha256": "62c1795d703068e8ae78c51a1c35a2e1538bf7c537320987fa86fd716dc7bf19"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/side.webp": {
+      "bytes": 40704,
+      "sha256": "ebbefb5744e68488c27f7933d9972958938c40cffeb708941a9f3a765ac69785"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/rear.webp": {
+      "bytes": 40736,
+      "sha256": "83152932413661bdb3aadf55098fc8609e49add78ea4477ef6c3609f10133532"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/combat.webp": {
+      "bytes": 49234,
+      "sha256": "6aa1b5c27cb9052e1f391f5376f376c1fa9ea7e66a16903ddc274ed75e5c24b7"
+    },
+    "work/actor-drafts/cast/maela_voss/courtyard/submission.json": {
+      "bytes": 908,
+      "sha256": "b53bf01126e3c376a21b18907ffd66f8eb64000476f4696391e6a458ac64ccda"
     }
   }
 }

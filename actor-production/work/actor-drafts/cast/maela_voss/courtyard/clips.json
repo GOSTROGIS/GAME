@@ -1,0 +1,50 @@
+{
+  "sha256": "30a1c9dfcbad40af20cd84c73221b0e9bd67887b1b78c8f00b36cfeaa4dddf7c",
+  "joint": "Ledger",
+  "stats": {
+    "Attack": [
+      9196,
+      12862,
+      12759,
+      9483
+    ],
+    "Hit": [
+      11324,
+      11253,
+      9856,
+      5693
+    ],
+    "Idle": [
+      6464,
+      3843,
+      6131,
+      6042
+    ],
+    "Move": [
+      11300,
+      9900,
+      10602,
+      11136
+    ],
+    "Victory": [
+      7191,
+      7545,
+      7921,
+      6049
+    ],
+    "Yield": [
+      10831,
+      13518,
+      14552,
+      14597
+    ]
+  },
+  "bones": 44,
+  "meshes": 5,
+  "sampledVertices": 16215,
+  "movedVertices": 868,
+  "peakTravelInModelDiagonals": 0.0255056378800208,
+  "changedPixels": 723,
+  "modelPixels": 12913,
+  "animationClips": 6
+}

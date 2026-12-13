@@ -1,0 +1,13 @@
+{
+  "sha256": "30a1c9dfcbad40af20cd84c73221b0e9bd67887b1b78c8f00b36cfeaa4dddf7c",
+  "portrait": "assets/characters/npcs/ember-ledger/maela-voss-v1.png",
+  "portraitSha256": "70a284ddd835c59f6dc0dce7a9f06285d5fe9b7f7f42029b75d35b0c972a1121",
+  "silhouette": "The high collar frames a continuous cheek and jaw. Her hands close around a red-brown ledger and a slender stylus. Seals hang beside a long narrow list.",
+  "rear": "A second leather case sits clear of the book in profile. A pleated mantle falls above a full belt and an open split at the back of the coat.",
+  "views": {
+    "study": "62c1795d703068e8ae78c51a1c35a2e1538bf7c537320987fa86fd716dc7bf19",
+    "side": "ebbefb5744e68488c27f7933d9972958938c40cffeb708941a9f3a765ac69785",
+    "rear": "83152932413661bdb3aadf55098fc8609e49add78ea4477ef6c3609f10133532",
+    "combat": "6aa1b5c27cb9052e1f391f5376f376c1fa9ea7e66a16903ddc274ed75e5c24b7"
+  }
+}
