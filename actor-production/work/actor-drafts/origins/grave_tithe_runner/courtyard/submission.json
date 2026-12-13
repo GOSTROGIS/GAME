@@ -1,0 +1,13 @@
+{
+  "sha256": "34e0921042edd21c7758bbc3728bc68a03e3d1f8d61cc54bcfb1729d522a4325",
+  "portrait": "assets/characters/grave-tithe-runner-v2.png",
+  "portraitSha256": "5a5adc892cee507d202af714bd791c06d21acbb60ccea0278b50fdbf396cb400",
+  "silhouette": "Two sealed notes under the crossed straps and a wax pendant on the hook",
+  "rear": "Crossed harness above a divided hem and wrappings around both wrists",
+  "views": {
+    "study": "907985ddfba5d7f5c47383e821cd567b16c444212a3838ca60a118109a982082",
+    "side": "f251dffe1110b6ca62362142abf74d57bcb45efa93eac888efd557c17826c4f2",
+    "rear": "445dc3b84d8e8ccff45192b5d41ab16a3487b2d4f372f0d26d3a7f120b788dca",
+    "combat": "ec07cda9368457d6336d874fda492da3324c9cd32d507a6e122db0a1a7dbb7db"
+  }
+}

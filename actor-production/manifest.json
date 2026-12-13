@@ -45169,6 +45169,42 @@
     "work/actor-drafts/bestiary/pearl_lamprey/courtyard/submission.json": {
       "bytes": 757,
       "sha256": "c45a1c35efde0672d57fafa913ce4d95ac4e97f9621bf1a728f89a78865bc6b0"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/model.glb": {
+      "bytes": 11137800,
+      "sha256": "34e0921042edd21c7758bbc3728bc68a03e3d1f8d61cc54bcfb1729d522a4325"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/review.json": {
+      "bytes": 276,
+      "sha256": "fafb0d4c8fa59898ebdb4c8601a5577afde31e6829acb10328e1a198b9fa9a94"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "3aaf1f5a2d5fabe6aeb032b248cc8bb9507ba89b5c63157e64719880b8fb44a1"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/clips.json": {
+      "bytes": 750,
+      "sha256": "4cf5927c36d3535a2c2a8d4cd132052e896123bec8f07a32c5b75d9779da9942"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/front.webp": {
+      "bytes": 50724,
+      "sha256": "907985ddfba5d7f5c47383e821cd567b16c444212a3838ca60a118109a982082"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/side.webp": {
+      "bytes": 41108,
+      "sha256": "f251dffe1110b6ca62362142abf74d57bcb45efa93eac888efd557c17826c4f2"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/rear.webp": {
+      "bytes": 43644,
+      "sha256": "445dc3b84d8e8ccff45192b5d41ab16a3487b2d4f372f0d26d3a7f120b788dca"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/combat.webp": {
+      "bytes": 51728,
+      "sha256": "ec07cda9368457d6336d874fda492da3324c9cd32d507a6e122db0a1a7dbb7db"
+    },
+    "work/actor-drafts/origins/grave_tithe_runner/courtyard/submission.json": {
+      "bytes": 745,
+      "sha256": "144b99cbbe577bde8603ce195f1bb1bd10932cc7733c43a7523a56deaa8fb1da"
     }
   }
 }
