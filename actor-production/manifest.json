@@ -44449,6 +44449,42 @@
     "work/actor-drafts/cast/maela_voss/courtyard/submission.json": {
       "bytes": 908,
       "sha256": "b53bf01126e3c376a21b18907ffd66f8eb64000476f4696391e6a458ac64ccda"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/model.glb": {
+      "bytes": 14159940,
+      "sha256": "ec8f647fbf2488a4765f2b0d4e72f0ff0f90d3c841dcf96393a1095c27240a4d"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/review.json": {
+      "bytes": 432,
+      "sha256": "2f6ff1f9a6ac5129bc905b35e105b21cd1b0665ea903f71f69c19c331172a065"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "e8bcdc40837f5ab7187b6e6d622b2c93bfcb4a7885b8751b2d3f15fc550604f0"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/clips.json": {
+      "bytes": 741,
+      "sha256": "b2bc3bfe802b6fefe4d38fa67f77c33f42d11d225e29bd2259fae7d4ec3bbd6d"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/front.webp": {
+      "bytes": 76866,
+      "sha256": "5106fe717d150db46c941770a87c17f3afb6f1764881b925313c365a35b2adc8"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/side.webp": {
+      "bytes": 69610,
+      "sha256": "fd9214687438a604d8d5190967b4fbf9e3cbb2a7344fa01f96e1d599cc662dbe"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/rear.webp": {
+      "bytes": 85008,
+      "sha256": "6b884a7c435bab864e60e8a1b74a0d24eae7c628b30642a7604c30c43699265d"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/combat.webp": {
+      "bytes": 79002,
+      "sha256": "02887ae7e6ea2f4eabc6f8d01305ed21e03c3976c807c64a4a85993fbe5e5ecb"
+    },
+    "work/actor-drafts/bestiary/font_bearer/courtyard/submission.json": {
+      "bytes": 907,
+      "sha256": "89eb8111abf973c4fc9bd68dbc84e305b748db49186e6575f4222df6edf04b52"
     }
   }
 }
