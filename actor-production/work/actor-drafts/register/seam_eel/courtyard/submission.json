@@ -1,0 +1,13 @@
+{
+  "sha256": "86b2dff50a72d714e8b9afe5644de36d1a165d5fff0a80cd3c7898e1150fd60c",
+  "portrait": "site/factions/ninth_hour/seam_eel.png",
+  "portraitSha256": "de4715680de64c54eb4995706f9c5d4ae07c1464503590464a632b18886a1c7b",
+  "silhouette": "A red thread runs through the needle above a file of blinking eyes",
+  "rear": "Fine herringbone stitches cross the dark ribbon between the fins",
+  "views": {
+    "study": "a690ad35715a102675b4a22b3a9fe781374618e166cd1a24dccd0e145ecbcde7",
+    "side": "d07635367bd9fde131b3b0c0d89ffbe338fdfac828c4d2c2697ff5caf400fc07",
+    "rear": "1e00a680bbc8cfc1f90679b917acea75fd05acfa6cb480913a046acc09d43f0c",
+    "combat": "a21688e4746d97a5948d87587f3ebdeeef50f7137500a3a44342e66e7720d3c4"
+  }
+}

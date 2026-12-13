@@ -45241,6 +45241,42 @@
     "work/actor-drafts/bestiary/pearl_nautilus/courtyard/submission.json": {
       "bytes": 738,
       "sha256": "6ea3a56b4fb6ac6e7758c94264aa6a5f4f3a1a1f9dda5d639aa00959f58ec4b5"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/model.glb": {
+      "bytes": 9316216,
+      "sha256": "86b2dff50a72d714e8b9afe5644de36d1a165d5fff0a80cd3c7898e1150fd60c"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/review.json": {
+      "bytes": 252,
+      "sha256": "0b54511eec1f8e20fa09a51bd3865f07e70ab402673229ee636a7c01e2fab9bc"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "c6cdec99e2c7797bba8638b4139922f01f0b7a20eae233e4d29de631376c7ff8"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/clips.json": {
+      "bytes": 742,
+      "sha256": "31149d51eaa01812aca2ef2c92442492bf18c85a0907534792f1d64eb13051ab"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/front.webp": {
+      "bytes": 91112,
+      "sha256": "a690ad35715a102675b4a22b3a9fe781374618e166cd1a24dccd0e145ecbcde7"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/side.webp": {
+      "bytes": 89070,
+      "sha256": "d07635367bd9fde131b3b0c0d89ffbe338fdfac828c4d2c2697ff5caf400fc07"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/rear.webp": {
+      "bytes": 99816,
+      "sha256": "1e00a680bbc8cfc1f90679b917acea75fd05acfa6cb480913a046acc09d43f0c"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/combat.webp": {
+      "bytes": 99800,
+      "sha256": "a21688e4746d97a5948d87587f3ebdeeef50f7137500a3a44342e66e7720d3c4"
+    },
+    "work/actor-drafts/register/seam_eel/courtyard/submission.json": {
+      "bytes": 730,
+      "sha256": "81ef0f27632860950b17eec7502107292872b97ad45bafdc3c382544db75e5f8"
     }
   }
 }
