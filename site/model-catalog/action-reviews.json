@@ -2210,5 +2210,47 @@
       "combat": "c889656ccb976a20fa641542e0f1292b8a3fed293d06cbe14a0520c19b9cff52"
     },
     "sheetSha256": "8b53aa8ca3e661be728379153209eec56d28ac2f6cfa05779b7bf98f3084b09a"
+  },
+  "register/bessie_surl": {
+    "sha256": "1c1e8c078a4af58b13df6e9a4593eb18f152577eaf1dca7d787e8b9b4fa82927",
+    "portrait": "site/factions/drowned_pilots/bessie_surl.png",
+    "portraitSha256": "94fa4e5c54b33daec0616e683f8a69288e776526c36e8f9663e25af01927c637",
+    "silhouette": "Her face turns into the wind above a raised oilskin collar. Sail twine binds the single grey braid. The sounding reel in one hand feeds a loop of line to her belt, and the other hand carries a patinated bell.",
+    "rear": "Two weighted corners lift independently from the continuous seam of the ochre storm coat. Stray hair sweeps back over the salt-stitched shoulder cape. The raised hem clears the high black boots.",
+    "views": {
+      "study": "0d7b23691e45e182648aca67ea5e23246ffa6e631950cf212dbf53e3c8ab934d",
+      "side": "3c094c741cf3bde16f0f592e35d113fdf3ca65954a612dbd002520b6e18fb27f",
+      "rear": "f8a6430bee7b024efb7d9b06bfc55fe2cdd6f0ee2876349b8b5b8176c9b41463",
+      "combat": "a5f275a8603b3040ef3146bdbfa564dbeb186e21889283a8ee11e99e15b7aedf"
+    },
+    "sheetSha256": "0eccaa65c86e7c761c3a7a90ae65df811e35bcb359ae1deae8189a9a17e1f4ef"
+  },
+  "register/harlowe_nitt": {
+    "sha256": "9339fb0ef301a03d193ae0aeb77229fbc033230f1a29ceda7314e69eb5a150b6",
+    "portrait": "site/factions/rime_watch/harlowe_nitt.png",
+    "portraitSha256": "46d09126198f7f2a824b83f218ad2af99890c390aa47c60f94c5c2c0271dfc7b",
+    "silhouette": "White lashes sit beneath his shading hand. The green mitten holds a brass bail and a single flame behind cracked blue ice. A whale-oil flask hangs beside his son’s twice-knotted cord.",
+    "rear": "A storm yoke with brass rivets fits beneath the fur-lined hood. The quilted coat sweeps left above cross-bound boots, with herringbone stitching around the entire split hem.",
+    "views": {
+      "study": "73f9253fa99bb80cc3409c18807bde8ad8e83928019134e479304dc17a14de24",
+      "side": "aae7c1bcbdf0a9196b0c5f793753b0480046fb9b6ced7fa3e7535b640ac46ca5",
+      "rear": "6f99a70109616bf3eb6487411b324631b07f9ec3acb288649aba5f6d2ba8b373",
+      "combat": "4d68974e0debf4e1c3d99c3875353a7e6e02021b684d68f36e665b6d3edda44a"
+    },
+    "sheetSha256": "07e55f38f9374eef459bfd03489dc86550be3f8b8705247b09038afa45a57db1"
+  },
+  "register/liria_whelp": {
+    "sha256": "455d6379771550cc2d0a54859b8a64adec3230bb66968fbdae0e1df286c37acd",
+    "portrait": "site/factions/tide_mothers/liria_whelp.png",
+    "portraitSha256": "cb804f5ad272ebb2ebe02e7019e3f1e905a71ce0d47f1aa84ed58526047cefc7",
+    "silhouette": "Two wet knots hang from the birth cord. Liria raises her chin, measures the slack and spreads both hands apart as the strand snaps straight. Scallops, amber beads and a battered tobacco tin swing below the red shawl.",
+    "rear": "A coiled silver plait winds around the nape. Fishbone stitches and a torn fringe follow the fall of the shawl above a ragged skirt and boots.",
+    "views": {
+      "study": "61b0b3b7cc4cf4561eb3d8e5b8b6090d3c08df4429ad32c7df06d026ba3b00e2",
+      "side": "c2cf75a1b1aa0b0d3b1f24bf72aed852f0cd85e4614045787307f58a52508e0a",
+      "rear": "4acd322cc1eba4d713da2b57d092b039556377360cb6398fe1cc8c836fea25c6",
+      "combat": "6e595baf40d9eb6c47434863aa5fe6c45d0e3e3a24ef00bcf9b5ff814feac632"
+    },
+    "sheetSha256": "8dc7608f9d7b5c8d75c3c32f1398b9f29727f57bcbdc7f742aabf4610cecc264"
   }
 }

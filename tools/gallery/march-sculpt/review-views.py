@@ -3025,6 +3025,51 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "bessie_surl":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.069), 2.476),
+                    (1.454, 0.047, (0, -0.053, 1.069), 2.476),
+                    (3.14, 0.037, (0, -0.053, 1.069), 2.476),
+                    (-0.538, 0.151, (0, -0.053, 1.069), 2.476),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "harlowe_nitt":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.045, (0, -0.094, 1.07), 2.4),
+                    (1.414, 0.064, (0, -0.094, 1.07), 2.4),
+                    (3.14, 0.05, (0, -0.094, 1.07), 2.4),
+                    (-0.476, 0.142, (0, -0.094, 1.07), 2.4),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "liria_whelp":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.055, (0, -0.09, 0.944), 2.135),
+                    (1.414, 0.074, (0, -0.09, 0.944), 2.135),
+                    (3.14, 0.05, (0, -0.09, 0.944), 2.135),
+                    (-0.47, 0.142, (0, -0.09, 0.944), 2.135),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

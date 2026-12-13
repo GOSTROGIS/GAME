@@ -1,5 +1,5 @@
 {
-  "revision": "d10c1d30eaff6da9e2ee6b462e55acc2d5066c5e",
+  "revision": "4eee730940dfb25d98aa9e94b6ea95802e783332",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7556,6 +7556,39 @@
       "studio": {
         "commit": "d10c1d30eaff6da9e2ee6b462e55acc2d5066c5e",
         "timestamp": 1797195219
+      }
+    },
+    "register/bessie_surl": {
+      "model": "work/actor-drafts/register/bessie_surl/courtyard/model.glb",
+      "sha256": "1c1e8c078a4af58b13df6e9a4593eb18f152577eaf1dca7d787e8b9b4fa82927",
+      "bytes": 15000472,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4eee730940dfb25d98aa9e94b6ea95802e783332",
+        "timestamp": 1797196261
+      }
+    },
+    "register/harlowe_nitt": {
+      "model": "work/actor-drafts/register/harlowe_nitt/courtyard/model.glb",
+      "sha256": "9339fb0ef301a03d193ae0aeb77229fbc033230f1a29ceda7314e69eb5a150b6",
+      "bytes": 15819644,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "ff1b27588b8fa152c15de2b9698b20b23cba6917",
+        "timestamp": 1797196026
+      }
+    },
+    "register/liria_whelp": {
+      "model": "work/actor-drafts/register/liria_whelp/courtyard/model.glb",
+      "sha256": "455d6379771550cc2d0a54859b8a64adec3230bb66968fbdae0e1df286c37acd",
+      "bytes": 26249712,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "ff1b27588b8fa152c15de2b9698b20b23cba6917",
+        "timestamp": 1797196026
       }
     }
   }

@@ -8,6 +8,9 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "liria_whelp": (107, 44, 80, 21, 97, 76),
+    "harlowe_nitt": (116, 46, 80, 24, 96, 82),
+    "bessie_surl": (118, 48, 82, 25, 102, 84),
     "ulla_spadeley": (112, 44, 74, 24, 90, 78),
     "dolly_warmwell": (114, 48, 82, 23, 106, 78),
     "reva_sinter": (118, 48, 86, 26, 96, 74),
@@ -406,6 +409,9 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "liria_whelp",
+    "harlowe_nitt",
+    "bessie_surl",
     "ulla_spadeley",
     "dolly_warmwell",
     "reva_sinter",
@@ -1478,6 +1484,70 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "liria_whelp":
+        assert {"Cord.8", "Tin", "Shawl", "Charm.1"} <= moving
+
+        def liria_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            hold = (
+                liria_track(f"Cord.{8+s*8}")[:, :3, 3]
+                - liria_track(f"Hand.{s}")[:, :3, 3]
+            )
+            assert abs(hold - hold[0]).max() < 0.0001
+            wrist = (
+                np.linalg.inv(liria_track(f"Forearm.{s}")) @ liria_track(f"Hand.{s}")
+            )[:, :3, 3]
+            assert abs(wrist - wrist[0]).max() < 0.0001
+            if name == "Attack":
+                foot = liria_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                assert liria_track("Cord.8")[:, 1, 3].argmin() == 43
+
+    if actor == "harlowe_nitt":
+        assert {"Wick", "Lantern", "Flask", "Beard", "Cord"} <= moving
+
+        def harlowe_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        hold = np.linalg.inv(harlowe_track("Hand.1")) @ harlowe_track("Lantern")
+        assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = harlowe_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            lamp = harlowe_track("Wick")[:, 1, 3]
+            assert lamp.argmin() == 42 and lamp[42] < -1.1
+
+    if actor == "bessie_surl":
+        assert {
+            "Clapper",
+            "Winch",
+            "Lead.06",
+            "Drift",
+            "Braid",
+            "Compass",
+            "Glass",
+            "Oilskin.1",
+        } <= moving
+
+        def bessie_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [
+            ("Hand.-1", "Winch"),
+            ("Hand.1", "Bell"),
+            ("Bell", "Clapper"),
+        ]:
+            hold = np.linalg.inv(bessie_track(hand)) @ bessie_track(prop)
+            assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = bessie_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert bessie_track("Clapper")[:, 1, 3].argmin() == 42
+
     if actor == "ulla_spadeley":
         assert {"Leaf", "Braid.1", "Hamper.-1"} <= moving
 

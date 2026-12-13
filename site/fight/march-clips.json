@@ -3464,6 +3464,17 @@
       "Yield": 68
     }
   },
+  "1c1e8c078a4af58b13df6e9a4593eb18f152577eaf1dca7d787e8b9b4fa82927": {
+    "key": "register/bessie_surl",
+    "frames": {
+      "Idle": 118,
+      "Move": 48,
+      "Attack": 82,
+      "Hit": 25,
+      "Victory": 102,
+      "Yield": 84
+    }
+  },
   "7fc75e93fda5b6651819298091e954757b53b87044c29a50f2337fac7852eca6": {
     "key": "register/brant_glasswick",
     "frames": {
@@ -3673,6 +3684,17 @@
       "Yield": 62
     }
   },
+  "9339fb0ef301a03d193ae0aeb77229fbc033230f1a29ceda7314e69eb5a150b6": {
+    "key": "register/harlowe_nitt",
+    "frames": {
+      "Idle": 116,
+      "Move": 46,
+      "Attack": 80,
+      "Hit": 24,
+      "Victory": 96,
+      "Yield": 82
+    }
+  },
   "0a50f92c08f46411a0e57d1416522bb469e7404055455454b964e8220f0a4a3b": {
     "key": "register/hearthworm",
     "frames": {
@@ -3781,6 +3803,17 @@
       "Hit": 21,
       "Victory": 88,
       "Yield": 69
+    }
+  },
+  "455d6379771550cc2d0a54859b8a64adec3230bb66968fbdae0e1df286c37acd": {
+    "key": "register/liria_whelp",
+    "frames": {
+      "Idle": 107,
+      "Move": 44,
+      "Attack": 80,
+      "Hit": 21,
+      "Victory": 97,
+      "Yield": 76
     }
   },
   "88fd4e9dffece60a7807dba03ad8d1aba0c83b386de5ebf7fece915a4bf17950": {

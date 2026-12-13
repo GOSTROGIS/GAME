@@ -727,6 +727,21 @@ export const legacyProfiles={
     move:[38, 2.30, 0, 2.12, 'Ulla lifts her pear and draws the horn spade back. Step across the amber furrow before it strikes.', .56],
     recovery:1.04
   },
+  bessie_surl:{
+    group:'register',catalog:'register',register:'drowned_pilots',name:'Bessie Surl',region:'Gloamharbor',
+    move:[42, 2.47, 0, 2.16, 'Bessie winds in the line and catches her breath. Retreat beyond the ring before the bell sounds.', 'ring'],
+    recovery:1.19
+  },
+  harlowe_nitt:{
+    group:'register',catalog:'register',register:'rime_watch',name:'Harlowe Nitt',region:'Veil Coast Frontier',
+    move:[42, 2.32, 0, 2.22, 'The keeper drops his shading hand. Step sideways as the ice lantern swings out.', .57],
+    recovery:1.12
+  },
+  liria_whelp:{
+    group:'register',catalog:'register',register:'tide_mothers',name:'Liria Whelp',region:'Veil Coast',
+    move:[43, 2.16, 0, 2.13, 'Liria brings her fists together. Leave the amber lane before the two wet knots snap apart.', .76],
+    recovery:.94
+  },
   gorse_waylan:{
     group:'register',catalog:'register',register:'pelt_court',name:'Gorse Waylan',region:'Ember Gate',
     move:[37, 2.13, 0, 2.28, 'Gorse draws the cord back. Step aside before the two tens ring together.', .49],

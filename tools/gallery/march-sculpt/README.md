@@ -1152,3 +1152,11 @@ See each script for the source study and output arguments.
 ### The Buried Pear
 
 [Ulla Spadeley](../../../docs/animation/ulla-spadeley.gif) uses `ulla.py`. Pass the destination GLB after `--` in Blender. Reimport it with `check-actions.py` and compare frame 38 of Attack with the Yard warning before pinning the export.
+
+### Three coastal leaders
+
+Use Blender with the destination GLB after `--` for each of the three studies. Check the exported clips with `check-actions.py` before rendering the four views. Compare each warning to the contact frame in `site/fight/legacy-opponents.mjs`.
+
+* [Bessie Surl](../../../docs/animation/bessie-surl.gif) · `bessie.py` · Check the bell and its tongue against the ring.
+* [Harlowe Nitt](../../../docs/animation/harlowe-nitt.gif) · `harlowe.py` · Check the lantern’s grip and the forward limit of the wick.
+* [Liria Whelp](../../../docs/animation/liria-whelp.gif) · `liria.py` · Check both grips on the cord and the knot nearest its centre.

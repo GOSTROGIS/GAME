@@ -768,6 +768,30 @@ The mistress of the Widows of the Ninth Mile keeps a place for her missing husba
 
 The Choir Beneath the Roots gave Ulla the pruning rights after she spared a pear that called her mother. Now the bakers find the prints of small fingers in their loaves, and Maela Voss has sent Ulla the crust of the first one. Cross the furrow when Ulla raises the pear. Her horn spade reaches the end of the stroke on frame 38.
 
+## Seventh Toll
+
+[Bessie Surl](animation/bessie-surl.gif) · [Four views](../site/model-catalog/views/register-bessie_surl.webp) · [Face study](bessie-surl-face.jpg)
+
+The Tender Agnes takes the dead beyond the chain at Gloamharbor. On the seventh tide Bessie brings one soul home. This time her first breath tasted of Dolly Warmwell’s broth. She sent the winter watch an order to darken the coast before the passenger could see where they had landed.
+
+When Bessie winds in the sounding line, retreat beyond the ring. The bell sounds on frame 42.
+
+## South Wick
+
+[Harlowe Nitt](animation/harlowe-nitt.gif) · [Four views](../site/model-catalog/views/register-harlowe_nitt.webp) · [Face study](harlowe-nitt-face.jpg)
+
+Harlowe turned the shutters once for a funeral. Three ships followed the procession onto the rocks. Now Bessie wants the coast dark again. At low water the broken keels spell the name of Harlowe’s son. He sent the boy’s birth cord to Liria on the shingle steps.
+
+Watch the hand over the lantern. Step across its path as the hand drops. The wick swings out on frame 42.
+
+## Two Fresh Knots
+
+[Liria Whelp](animation/liria-whelp.gif) · [Four views](../site/model-catalog/views/register-liria_whelp.webp) · [Face study](liria-whelp-face.jpg)
+
+Liria sent the cord back to Harlowe with two new knots, both dripping seawater. Three sailors had come to her door that morning. Each had the nick in his ear that she remembered giving one infant. She asked the Chain Divers to count the milk teeth under the pier.
+
+Leave the lane as Liria brings her fists together. The two wet knots snap outward on frame 43.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
