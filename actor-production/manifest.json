@@ -47041,6 +47041,42 @@
     "work/actor-drafts/bestiary/censer_bat/courtyard/submission.json": {
       "bytes": 797,
       "sha256": "1848d2bc94bc65b63628f5f04cc6a5fca52eb8338d184086aa1f0c863572ddbc"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/model.glb": {
+      "bytes": 18685336,
+      "sha256": "ec94b43ea7baeb38cf01307662bef6240890fe178daa71ee0689af72e8386b18"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/review.json": {
+      "bytes": 300,
+      "sha256": "02d256a1c5c8e315dffcd5accdcdf657214e43b83d0b3bc8510dcfef9a546f47"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "8b47797ff0469e273e997e943e46c9e08d8d3cdf04a01590a76ab7ad5cd0aea8"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/clips.json": {
+      "bytes": 750,
+      "sha256": "10177ade30816b94bea3979ed62f744d72eb3440d88aab561e80eba51c07a67b"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/front.webp": {
+      "bytes": 66528,
+      "sha256": "aeacd8920185e9a5f10efc7d312a43ce1777faa0af2d1d08bfa82523c2d2cf06"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/side.webp": {
+      "bytes": 60632,
+      "sha256": "dbee36ade006656ac4c1bfcb4d92e8e4898687cf133b468bb429f1a53dacb849"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/rear.webp": {
+      "bytes": 56646,
+      "sha256": "9418ed3014c5b8ee9b0eaf931064a6937c2c0beb87488b7ef4788bcd1b3af462"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/combat.webp": {
+      "bytes": 67962,
+      "sha256": "ff18fb7dcc67e83daf127b41488549346de3b2867fd5ab6624b6438704bb0f68"
+    },
+    "work/actor-drafts/register/hobb_yarroway/courtyard/submission.json": {
+      "bytes": 773,
+      "sha256": "3bc8f668c978489bc4d58966b2a113eabb1fcbecb1f9dc81c9a9a2a608553831"
     }
   }
 }
