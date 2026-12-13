@@ -46465,6 +46465,42 @@
     "work/actor-drafts/register/kethran/courtyard/submission.json": {
       "bytes": 719,
       "sha256": "7bdca21b275dcd207fe720d8950e65e0a97536cec9159fbf9cfad8d372da844a"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/model.glb": {
+      "bytes": 15597868,
+      "sha256": "8ad62e3b19d417f4652bceb643f3e734fed5f6df7d35e19d9d7bc169f5769fc9"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/review.json": {
+      "bytes": 270,
+      "sha256": "6b4dd80aa611edcce0ea63267feccd720d665ec58a7e9b9539caa0c87e8b41f0"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "e122530497bbbf004df2f57fa5a1b5425705f485ad36702616b4ffff343db505"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/clips.json": {
+      "bytes": 738,
+      "sha256": "2d887bdf613d2b6635b073bf2cc89a7579dc2fa29271abed11f15ff34a2992ee"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/front.webp": {
+      "bytes": 82146,
+      "sha256": "905a8ed29e6f278f18e6efbd6d054413373be89a42cb3e176fb5e6f06c669558"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/side.webp": {
+      "bytes": 85404,
+      "sha256": "81818a1320cde6279f25b8d4287dffc8d23b74ca81029fc1d88033b29a37e7e6"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/rear.webp": {
+      "bytes": 67864,
+      "sha256": "0587f674ee9c5dd67c246b26c5931327fa5050d85d49d1b55101639c03a951c3"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/combat.webp": {
+      "bytes": 55988,
+      "sha256": "7a39f21ced6d5993744a2ec67e7b3ada974d6161d8fb9a3a656544cff3b69d5a"
+    },
+    "work/actor-drafts/register/vellum_wolf/courtyard/submission.json": {
+      "bytes": 745,
+      "sha256": "0bf48c3331a1d836aa99f51241bd57411393e13b563478344183708e8898b3dc"
     }
   }
 }
