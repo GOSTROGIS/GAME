@@ -1,0 +1,50 @@
+{
+  "sha256": "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe",
+  "joint": "Spindle",
+  "stats": {
+    "Attack": [
+      9618,
+      11225,
+      9450,
+      3656
+    ],
+    "Hit": [
+      11081,
+      9518,
+      7946,
+      5420
+    ],
+    "Idle": [
+      5902,
+      4999,
+      6078,
+      5105
+    ],
+    "Move": [
+      8654,
+      5546,
+      8200,
+      8083
+    ],
+    "Victory": [
+      9254,
+      9494,
+      9240,
+      6616
+    ],
+    "Yield": [
+      7875,
+      10541,
+      10912,
+      11116
+    ]
+  },
+  "bones": 45,
+  "meshes": 17,
+  "sampledVertices": 53455,
+  "movedVertices": 25027,
+  "peakTravelInModelDiagonals": 0.06924851088445261,
+  "changedPixels": 5058,
+  "modelPixels": 12673,
+  "animationClips": 6
+}
