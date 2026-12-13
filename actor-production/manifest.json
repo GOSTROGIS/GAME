@@ -47509,6 +47509,42 @@
     "work/actor-drafts/cast/marn_upland/courtyard/submission.json": {
       "bytes": 751,
       "sha256": "605b626a0c30193820ee4eb060d31763417b7736ff689ecce0e0e3bac3f644ee"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/model.glb": {
+      "bytes": 10888884,
+      "sha256": "87a0ccb2203e15ffc61e3d5c80d3f3c7bff0390382e6214cf2a7d30dda34ed10"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/review.json": {
+      "bytes": 287,
+      "sha256": "1f4ae1a2c8d4ea3625b79359f4a0a0b5ff932edf21b4d97b9e6c81d384624108"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "8053fdfbe7dc2ae2cd0281671883e371e50cbe33d581370e4d02f1d370ba1ac8"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/clips.json": {
+      "bytes": 760,
+      "sha256": "0346fbc50cfb31ad39c68c273f31d784d4633bee21af1a0e7dabfccb24f6c145"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/front.webp": {
+      "bytes": 78636,
+      "sha256": "e7dee44d311f1c0bd384c3296a6f60a0fac4f08334f80321cd114c46c11dfc41"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/side.webp": {
+      "bytes": 77972,
+      "sha256": "0eb39e6785b94f58e1e3440ff6ccdf998f8cff8044945351a8f30e05e6d7651d"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/rear.webp": {
+      "bytes": 69654,
+      "sha256": "ba005aa27a8489e31eb3f2e60406d19f539b65ce85df28233ee112f44c30ab7a"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/combat.webp": {
+      "bytes": 76598,
+      "sha256": "5fe472567ae761b1f81d64866caa30ac4263e6641e351b899595a9217fd9e8c3"
+    },
+    "work/actor-drafts/register/arda_ducket/courtyard/submission.json": {
+      "bytes": 762,
+      "sha256": "e097323fdb83cb46bfa9e11b44e8222af0136b98afce6286c9c3561c87afb420"
     }
   }
 }
