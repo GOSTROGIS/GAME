@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "font_bearer": (106, 42, 82, 20, 84, 63),
+    "drowned_nave": (116, 52, 94, 24, 96, 76),
     "sahr_the_red": (96, 48, 88, 24, 90, 74),
     "rasp_snail": (112, 44, 84, 26, 88, 62),
     "nerin_veil": (104, 48, 82, 24, 108, 78),
@@ -306,6 +308,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "font_bearer",
+    "drowned_nave",
     "sahr_the_red",
     "rasp_snail",
     "nerin_veil",
@@ -988,6 +992,8 @@ def sample(frame):
             assert low > 0.001, (name, frame, low)
         elif actor == "drowned_deacon":
             assert low > 0.01, (name, frame, low)
+        elif actor == "drowned_nave" and name == "Attack" and 34 <= frame <= 44:
+            assert low > 0.01, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -1246,6 +1252,45 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "font_bearer" and name == "Attack":
+        pool = np.array([f["Pool.0"] for f in frames]).reshape(-1, 4, 4)
+        lip = np.array([f["Stream.0"] for f in frames]).reshape(-1, 4, 4)
+        tip = np.array([f["Stream.13"] for f in frames]).reshape(-1, 4, 4)
+        assert np.linalg.norm(pool[49, :3, 3] - [0, -1.8, 0.021]) < 0.0001
+        assert np.linalg.norm(pool[49, :3, 0]) > 0.99
+        assert np.linalg.norm(tip[49, :3, 3] - pool[49, :3, 3]) < 0.058
+        assert lip[49, 2, 3] > 1.11 and tip[38, 2, 3] > 0.61
+        assert np.linalg.norm(pool[61, :3, 0]) < 0.001
+
+    if actor == "drowned_nave":
+
+        def bay(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for side in (-1, 1):
+            chain = np.array(
+                [bay(f"{j}.{side}")[:, :3, 3] for j in ("Thigh", "Shin", "Foot")]
+            )
+            assert (
+                np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                < 1e-4
+            )
+        if name == "Attack":
+            left, right = bay("Foot.-1"), bay("Foot.1")
+            shadow = bay("Bay")
+            assert np.ptp(left[:34], axis=0).max() < 1e-4
+            assert np.ptp(right[45:61], axis=0).max() < 1e-4
+            assert np.max(abs(shadow[:, 2, 3] - 0.054)) < 1e-4
+            assert np.max(abs(shadow[34:55, :2, 3] - [0, -2.04])) < 1e-4
+            assert np.max(abs(right[45, :3, 3] - [0, -2.04, 0.2294])) < 1e-4
+            assert min(right[39, 2, 3], left[39, 2, 3]) > 0.51
+        if name == "Move":
+            for side in (-1, 1):
+                foot = bay(f"Foot.{side}")[:, :3, 3]
+                stance = np.flatnonzero(foot[:-1, 2] < 0.23)
+                assert np.ptp(foot[stance, 1]) > 0.55
+                assert np.min(np.diff(foot[:, 1])[stance]) > 0.011
 
     if actor == "sahr_the_red" and name == "Attack":
 

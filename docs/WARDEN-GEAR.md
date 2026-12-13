@@ -154,6 +154,12 @@ Sahr wears each wrist selection on all four forearms. The bands count once towar
 
 ![Sahr the Red in both sets from the front and back, attacking and moving](sahr-gear.jpg)
 
+### [Sunken Font-Bearer](https://gostrogis.github.io/GAME/fight/?player=font_bearer&opponent=knucklelatch)
+
+The Sunken Font-Bearer wears the collars below the bowl, leaving the surface of the water open. The rain gauge, shells and tide lines add 16 health and 5 damage at 15 load. The floodgate, arches and drain grilles weigh 48.
+
+![Sunken Font-Bearer in both sets from the front and back, attacking and moving](font-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

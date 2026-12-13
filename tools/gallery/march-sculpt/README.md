@@ -798,3 +798,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Rasp Snail](../../../docs/animation/rasp-snail.gif) | raspsnail.py | Head and Spindle |
 | [Sahr the Red](../../../docs/animation/sahr-the-red.gif) | sahr.py | Head and Halo |
+
+### Rain inside the chapel
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Drowned Nave](../../../docs/animation/drowned-nave.gif) | nave.py | Head and Halo |
+| [Sunken Font-Bearer](../../../docs/animation/font-bearer.gif) | font.py | Head and Font |

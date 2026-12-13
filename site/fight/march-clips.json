@@ -362,6 +362,17 @@
       "Yield": 68
     }
   },
+  "61af328181fd5db21db18ad01775fde463c0e02cb4aafb77525b4943b76d8903": {
+    "key": "bestiary/drowned_nave",
+    "frames": {
+      "Idle": 116,
+      "Move": 52,
+      "Attack": 94,
+      "Hit": 24,
+      "Victory": 96,
+      "Yield": 76
+    }
+  },
   "6fb710514bc533d4d0f070c57a117f78de8b7d0b5f44e3337f98a89781653377": {
     "key": "bestiary/drownlight_drifter",
     "frames": {
@@ -470,6 +481,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 58
+    }
+  },
+  "ec8f647fbf2488a4765f2b0d4e72f0ff0f90d3c841dcf96393a1095c27240a4d": {
+    "key": "bestiary/font_bearer",
+    "frames": {
+      "Idle": 106,
+      "Move": 42,
+      "Attack": 82,
+      "Hit": 20,
+      "Victory": 84,
+      "Yield": 63
     }
   },
   "c8cf7afc3ff762d4abf1ff36a787ab347e1e9a88b2aa2f54560081546e55cc30": {
@@ -2001,7 +2023,7 @@
       "Yield": 54
     }
   },
-  "3d11792780e2d72d83f866f3062500df213665fd890e9c7d31ffda107130dadc": {
+  "461d5f5da56699e435ca6bc7309f0bb190ff94e4b569c4c87f92ff3ffe05f634": {
     "key": "cast/ivo_nesset",
     "frames": {
       "Idle": 108,

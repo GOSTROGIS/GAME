@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        drowned_nave:['Marbled skin','Fissure','Faded brass','Calcite','Air in water','Compline','Dripping rain','Runoff','Gilt thread','Procession rain','Bay shade','Bay reflection'],
         rasp_snail:['Dulled bronze','Amber eye','Jet','Eye glint','Laid paper','Vermilion edge','Scorched oak','Struck brass','Bitumen','Carmine seal','Pewter','Radula','Aged silver'],
         ferry_pike:['Jet','Maw','Blood gill','Inner lips','Bone','Fare','Dulled bronze','Struck brass','Tarred chine','Wet oars','Coin light','Reflected toll','Brackish water','Spray','Bubble','Eye glint'],
         dripping_marten:['Blue flame','Candle flame','Candle heart','Chandler reflection','Beeswax','Cooling wax','Liquid wax'],

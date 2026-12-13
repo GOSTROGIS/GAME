@@ -46,7 +46,7 @@ const fieldForms = {
   bell:'bell_without_tower vesper_engine',
   carapace:'crucible_centurion pelvis_paladin saint_of_closed_mirrors',
   chain:'borrowed_spine marrow_factor empty_caravan',
-  bastion:'house_that_cares lung_tax_office destination_erased',
+  bastion:'drowned_nave house_that_cares lung_tax_office destination_erased',
   wheel:'curtain_listener wheel_porter',
   vessel:'fleet_one_shadow',
   // Two envoys share one coat and a knotted spine. Their combined weight

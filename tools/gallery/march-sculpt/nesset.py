@@ -331,12 +331,12 @@ with tempfile.TemporaryDirectory() as tmp:
         -0.143,
         1,
         False,
-        0.548,
-        0.00382,
+        0.531,
+        0.00361,
         landmarks=coords,
     )
 for name, rgb, rough in [
-    ("Warm sclera", (0.204, 0.147, 0.125), 0.72),
+    ("Warm sclera", (0.157, 0.128, 0.105), 0.72),
     ("Hazel", (0.019, 0.012, 0.007), 0.47),
     ("Lid rose", (0.231, 0.128, 0.102), 0.804),
     ("Shadowed sienna", (0.181, 0.105, 0.081), 0.879),
@@ -389,7 +389,7 @@ curls = [
 ]
 rose = material("Burnt sienna", (0.142, 0.054, 0.036))
 for side in (-1, 1):
-    p = loc(0.074 * side, 0.001, -0.019)
+    p = loc(0.079 * side, 0.002, -0.022)
     sphere(p, (0.014, 0.023, 0.032), flesh, 17)
     loop(p + right * side * 0.008, forward * 0.016, up * 0.025, 0.0035, rose, 18)
     tube(
@@ -435,6 +435,50 @@ for vertex in jaw_obj.data.vertices:
         vertex.co = vertex.co.lerp(
             loc(0.042 * (1 if u > 11 else -1), -0.021, -0.041), blend
         )
+# Carry the measured cheek round the mandible before joining its rim.
+# Keep the texture from the outside of the face only at the edge.
+jaw_ids = [
+    127,
+    234,
+    93,
+    132,
+    58,
+    172,
+    136,
+    150,
+    149,
+    176,
+    148,
+    152,
+    377,
+    400,
+    378,
+    379,
+    365,
+    397,
+    288,
+    361,
+    323,
+    454,
+    356,
+]
+pigment = {
+    l.vertex_index: portrait_mesh.uv_layers.active.data[l.index].uv.copy()
+    for l in portrait_mesh.loops
+}
+jaw_obj.data.materials[0] = front
+for poly in jaw_obj.data.polygons:
+    poly.flip()
+
+
+def jaw_texture(i):
+    u, v = i % 23, i // 23
+    a = pigment[jaw_ids[u]]
+    f = ease(v / 6)
+    return (a.x * (1 - f) + 0.498 * f, a.y * (1 - f) + 0.932 * f)
+
+
+uv(jaw_obj, jaw_texture)
 sphere(loc(0, -0.011, -0.034), (0.059, 0.06, 0.059), skin, 29)
 # The portrait is a profile. Roll the open temples back onto the
 # head before laying in the fine sideburns under the ear.
@@ -501,7 +545,7 @@ for side in (-1, 1):
                 + forward * (0.011 * sin(a) + 0.029 * sin(t * pi))
             )
 
-        tube(rake, lambda t: 0.001 + 0.0067 * sin(pi * t), curls[j % 3], 24)
+        tube(rake, lambda t: 0.001 + 0.0055 * sin(pi * t), curls[j % 3], 24)
         tube(
             lambda t: rake(t) + right * side * 0.006 + up * 0.003,
             lambda t: 0.0013 * sin(t * pi),
@@ -542,7 +586,8 @@ for side in (-1, 1):
             return (
                 p.lerp(q, t)
                 + right * side * (0.036 * sin(t * pi) + 0.011 * sin(k))
-                + up * 0.016 * cos(8 * t + phase)
+                + up * 0.012 * cos(8 * t + phase)
+                + up * 0.019 * sin(t * pi)
                 + forward * 0.019 * sin(k)
             )
 
@@ -553,6 +598,26 @@ for side in (-1, 1):
             curls[1 + j % 4],
             18,
         )
+        # Separate the side waves into a soft loose fringe above each ear.
+        for layer in range(3):
+            spread = 0.006 + 0.011 * (0.5 + 0.5 * sin(54 * f + layer * 0.72))
+            shift = 0.006 * sin(5 * phase + layer)
+
+            def stray(t):
+                e = phase + 11 * t + 0.41 * layer
+                return (
+                    flick(t)
+                    + right * side * (spread * sin(t * 2.73) + shift + 0.005 * cos(e))
+                    + forward * (0.012 * sin(e) - t * t * 0.018)
+                    + up * (0.011 * sin(e + 0.53) + shift - 0.007 * t)
+                )
+
+            tube(
+                stray,
+                lambda t: 0.0004 + (0.00145 - 0.00042 * layer) * sin(pi * t),
+                curls[(j + layer) % 5],
+                27,
+            )
     b.bone = "Curl" if side < 0 else "Head"
     for j in range(21):
         f = j / 21
@@ -619,18 +684,37 @@ for j in range(71):
         b = 9 * t + delta
         return (
             p.lerp(q, t)
-            + right * (0.048 * f * sin(t * pi) + 0.009 * sin(b))
-            + forward * ((-0.091 + 0.019 * g) * sin(pi * t) + 0.012 * cos(b))
+            + right * (0.042 * f * sin(t * pi) + 0.009 * sin(b))
+            + forward * ((-0.077 + 0.017 * g) * sin(pi * t) + 0.012 * cos(b))
             + up * ((0.049 + 0.012 * g) * sin(pi * t) + 0.009 * sin(b))
         )
 
-    tube(backlock, lambda t: 0.001 + 0.0075 * sin(pi * t), curls[j % 3], 26)
+    tube(backlock, lambda t: 0.001 + 0.0058 * sin(pi * t), curls[j % 3], 26)
     tube(
         lambda t: backlock(t) - forward * 0.005 + up * 0.004,
         lambda t: 0.0012 * sin(pi * t),
         curls[j % 5],
         24,
     )
+    for layer in range(2):
+        bend = 0.003 + 0.014 * abs(cos(a * 6.7 + layer))
+
+        def fringe(t):
+            w = 15 * t + 3 * a + layer * 0.58
+            arc = sin(pi * t)
+            return (
+                backlock(t)
+                + right * (f * bend * arc + 0.008 * sin(w))
+                - forward * ((0.013 + 0.01 * cos(w)) * arc + 0.017 * t * t)
+                + up * (bend * arc - 0.014 * t * t + 0.004 * sin(w))
+            )
+
+        tube(
+            fringe,
+            lambda t: 0.00041 + 0.00105 * sin(pi * t),
+            curls[1 + (j + layer) % 4],
+            28,
+        )
 for j in range(41):
     f = j / 41
     p = loc(0.017, 0.026 - 0.067 * f, 0.112 + 0.006 * sin(j))
@@ -735,14 +819,45 @@ for side in (-1, 1):
             curls[j % 4],
             18,
         )
+# Fine displaced locks over the ear and at the nape.
+for side in (-1, 1):
+    for i in range(22):
+        f = i / 21
+        a = 17 * f
+        p = loc(side * 0.069, 0.021, 0.048 + 0.021 * cos(a))
+        q = loc(
+            side * (0.079 + 0.017 * f),
+            -0.076 + 0.031 * cos(a),
+            -0.087 + 0.023 * sin(2 * a),
+        )
+
+        def tendril(t):
+            shift = 12 * t + a
+            return (
+                p.lerp(q, t)
+                + right * side * (0.017 + 0.005 * sin(shift)) * sin(pi * t)
+                + forward * (0.012 * sin(shift) + 0.023 * t * t * cos(a))
+                + up * 0.009 * cos(shift + 1)
+            )
+
+        tube(
+            tendril,
+            lambda t: (0.001 + 0.0009 * cos(a) ** 2) * (1 - 0.957 * t**3),
+            curls[1 + i % 4],
+            32,
+        )
 b.bone = "Spine"
 
 
 def neck(t, v):
     a = tau * t
-    r = 0.049 + 0.034 * (1 - v) ** 2 + 0.004 * cos(6 * a - 4 * v)
+    r = 0.046 + 0.037 * (1 - v) ** 2 + 0.004 * cos(6 * a - 4 * v)
     return V(
-        (0.011 * v + r * sin(a), -0.019 * v - (r + 0.006) * cos(a), 1.491 + 0.224 * v)
+        (
+            0.011 * v + r * sin(a),
+            -0.019 * v - (r + 0.006) * cos(a),
+            1.491 + 0.224 * v - 0.006 * sin(pi * v),
+        )
     )
 
 
@@ -1089,7 +1204,7 @@ def stock(t, v):
             0.008 + r * sin(a),
             -0.025 - (r + 0.082 * max(0, cos(a)) * (1 - v)) * cos(a),
             1.514
-            + 0.092 * v
+            + 0.112 * v
             + 0.011 * sin(4 * a + v)
             - 0.056 * max(0, cos(a)) * (1 - v),
         )
@@ -1106,7 +1221,7 @@ for i in range(4):
                 0.011 + 0.077 * sin(a),
                 -0.042 - (0.147 - 0.02 * i) * cos(a),
                 1.558
-                + 0.016 * i
+                + 0.021 * i
                 - 0.044 * max(0, cos(a)) ** 4
                 + 0.009 * sin(3 * a + i),
             )
@@ -1503,6 +1618,15 @@ for i in range(3):
             )
         loop(hip, X * 0.197, Z * 0.197, 0.0036, pearl, 44)
 finish(body, rig, None)
+import bmesh
+
+m = bmesh.new()
+m.from_mesh(body.data)
+border = {tuple(round(x, 5) for x in points[i]) for i in jaw_ids + rim}
+seam = [v for v in m.verts if tuple(round(x, 5) for x in v.co) in border]
+bmesh.ops.remove_doubles(m, verts=seam, dist=0.000001)
+m.to_mesh(body.data)
+m.free()
 for v in body.data.vertices:
     x, y, z = v.co
     name = body.vertex_groups[v.groups[0].group].name

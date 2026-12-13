@@ -249,6 +249,16 @@ export const legacyProfiles={
     move:[53, 2.79, 0, 2.86, 'The quill meets the seal. Step aside before the paper unfolds.', .54],
     recovery:1.08
   },
+  drowned_nave:{
+    group:'bestiary',name:'Drowned Nave',region:'Dunmire',
+    move:[45, 2.72, 0, 2.96, 'A buttress rises. Leave the dark bay before the roof lands.', {radius:.68, engage:2.04}],
+    recovery:.98
+  },
+  font_bearer:{
+    group:'bestiary',name:'Sunken Font-Bearer',region:'Dunmire',
+    move:[49, 2.52, 0, 2.54, 'Clouds race across the basin. Step under the rim to avoid the downpour.', {radius:.67, engage:1.85}],
+    recovery:.88
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

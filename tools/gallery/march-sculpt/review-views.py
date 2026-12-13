@@ -1523,6 +1523,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "drowned_nave":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.18, 0.113, (0, -0.024, 1.476), 3.354),
+                    (1.467, 0.085, (0.03, -0.056, 1.454), 3.354),
+                    (2.971, 0.186, (0, 0.062, 1.477), 3.354),
+                    (0.5, 0.223, (0.063, -0.018, 1.477), 3.354),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "font_bearer":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.018, 0.097, (0, 0.083, 1.226), 2.821),
+                    (1.536, 0.097, (0, 0.083, 1.226), 2.821),
+                    (3.38, 0.097, (0, 0.083, 1.226), 2.821),
+                    (-0.448, 0.236, (0, 0.083, 1.226), 2.821),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

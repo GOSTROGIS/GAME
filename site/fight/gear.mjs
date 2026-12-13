@@ -244,6 +244,23 @@ export const fittings=new Map([
       {id:'scar',name:'Scar clasps',hp:5,damage:6,speed:-0.147,weight:14}
     ]}
   ]}],
+  ['font_bearer',{name:'Sunken Font-Bearer',file:'font-gear.glb',center:[0,1.853,.164],span:2.033,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare iron'},
+      {id:'rain',name:'Rain gauge',hp:6,damage:1,speed:0.068,weight:4},
+      {id:'flood',name:'Floodgate',hp:13,damage:2,speed:-0.105,weight:12}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Stone lip'},
+      {id:'shell',name:'Limpet collars',hp:9,damage:1,speed:0.115,weight:7},
+      {id:'sluice',name:'Sluice arches',hp:24,damage:1,speed:-0.202,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Wet linen'},
+      {id:'foam',name:'Tide lines',hp:1,damage:3,speed:0.041,weight:4},
+      {id:'drain',name:'Drain grilles',hp:4,damage:6,speed:-0.097,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

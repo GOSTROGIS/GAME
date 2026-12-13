@@ -348,6 +348,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-rasp-snail.jpg) · [Player views](yard-rasp-snail-players.jpg)
 
+## Rain inside the chapel
+
+[Drowned Nave](animation/drowned-nave.gif) · Watch the rising buttress. Cross out of the marked bay before the roof drops on frame 45.
+
+[Sunken Font-Bearer](animation/font-bearer.gif) · The clouds spin across the basin. Step inside the rim to shelter from the rain on frame 49.
+
+[Impact frames](yard-drowned-nave.jpg) · [Player views](yard-drowned-nave-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -810,5 +810,33 @@
       "combat": "a889a46c6d5e07519da2a99686c0677b52f4c7aa966d0c6a86abab416e91da26"
     },
     "sheetSha256": "566c436e8387dc39bc82632e802b17804b24cafba842b076afd7ff2789860327"
+  },
+  "bestiary/drowned_nave": {
+    "sha256": "61af328181fd5db21db18ad01775fde463c0e02cb4aafb77525b4943b76d8903",
+    "portrait": "assets/bestiary/forms/drowned-parish/drowned-nave-v5.png",
+    "portraitSha256": "7a7b159d6e356ac7ad7bb0048146940c9e073ddd0328abad540040fd69d19e96",
+    "silhouette": "A silver mask and narrow halo stand above a vaulted opening lined with stone ribs. Thin streams of rain fall through the nave.",
+    "rear": "Shingles run from the shoulder to a projecting roof in profile. Separated columns and flared feet support the two rear buttresses.",
+    "views": {
+      "study": "336db676db4b834dfd2903f2586fe092e0d27c7ff6fd2e0e657ec8af03af8abd",
+      "side": "669fa8d7653a51d5d3e89fadfa8738abe44c813e9cb8589bb539ce3b6f575d60",
+      "rear": "c9c8ed600569a8b966b2af2e35388c92ac34171bc79333430714c6e21e32876f",
+      "combat": "8a4eca31727f39095f59d4888f755e967bb278343e04270005e9ab27786a5c1c"
+    },
+    "sheetSha256": "220d38a1604c2dd777e7f79c07ef59bf0c1ba8b5781b1e1a586034b7995f5ea6"
+  },
+  "bestiary/font_bearer": {
+    "sha256": "ec8f647fbf2488a4765f2b0d4e72f0ff0f90d3c841dcf96393a1095c27240a4d",
+    "portrait": "assets/bestiary/forms/drowned-parish/font-bearer-v1.png",
+    "portraitSha256": "537bba32f41bad0761b9518fa51eedbd2c9e2cd3fbc51d02905241e258178c32",
+    "silhouette": "A narrow stream passes between the separated ribs. A blank, cracked mask rises above the waterline inside the halo. The extended hands drip from individual fingers.",
+    "rear": "The cup sits in a deep basket with a raised backbone. Tattered streamers fall toward the bare feet and trail behind the hips.",
+    "views": {
+      "study": "5106fe717d150db46c941770a87c17f3afb6f1764881b925313c365a35b2adc8",
+      "side": "fd9214687438a604d8d5190967b4fbf9e3cbb2a7344fa01f96e1d599cc662dbe",
+      "rear": "6b884a7c435bab864e60e8a1b74a0d24eae7c628b30642a7604c30c43699265d",
+      "combat": "02887ae7e6ea2f4eabc6f8d01305ed21e03c3976c807c64a4a85993fbe5e5ecb"
+    },
+    "sheetSha256": "d3b703402e0f191b458e8a49237f5e53884c6f3e977971e2b6d67f1bdf053a5e"
   }
 }
