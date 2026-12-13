@@ -567,6 +567,40 @@ export const fittings=new Map([
       {id:'spool',name:'Bobbins',hp:5,damage:6,speed:-0.123,weight:13}
     ]}
   ]}],
+  ['thorn_poacher',{name:'Thorn Poacher',file:'thorn-gear.glb',center:[0,1.667,.083],span:1.77,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Long hair'},
+      {id:'ivy',name:'Thorn ivy',hp:4,damage:1,speed:0.136,weight:4},
+      {id:'briar',name:'Briar crown',hp:12,damage:2,speed:-0.072,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Woodland cloak'},
+      {id:'leaves',name:'Gilt leaves',hp:8,speed:0.133,weight:6},
+      {id:'thorn',name:'Thorn guards',hp:22,damage:1,speed:-0.167,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Worn wraps'},
+      {id:'berry',name:'Winter berries',hp:2,damage:3,speed:0.067,weight:4},
+      {id:'pine',name:'Pine cones',hp:5,damage:6,speed:-0.129,weight:13}
+    ]}
+  ]}],
+  ['fenn_joryn',{name:'Fenn Joryn',file:'joryn-gear.glb',center:[0,1.655,.089],span:1.73,yaw:Math.PI*15/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Windblown hair'},
+      {id:'rope',name:'Ship’s rope',hp:5,speed:0.113,weight:4},
+      {id:'helm',name:'Wheel crown',hp:12,damage:2,speed:-0.082,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Cropped cape'},
+      {id:'hook',name:'Rope loops',hp:9,damage:1,speed:0.128,weight:7},
+      {id:'pulley',name:'Pulley guards',hp:23,damage:1,speed:-0.176,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Open cuffs'},
+      {id:'tag',name:'Key tags',hp:1,damage:3,speed:0.047,weight:3},
+      {id:'ring',name:'Keeper’s keys',hp:5,damage:6,speed:-0.126,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

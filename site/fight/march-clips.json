@@ -593,7 +593,7 @@
       "Yield": 50
     }
   },
-  "4c265c3051c639974453c15d35144c92ca6050b76085c85e60dd7e16b52420ce": {
+  "d99002fc88ff2263d85efebc53b2d18b7e5ee3c5ecbb4706f4554c8d35e7bf69": {
     "key": "bestiary/keel_cat",
     "frames": {
       "Idle": 118,
@@ -1957,6 +1957,17 @@
       "Yield": 67
     }
   },
+  "550d51c956d77f41277f6793947090599a63f59a659eb0b6b234b63b79f4989a": {
+    "key": "cast/fenn_joryn",
+    "frames": {
+      "Idle": 112,
+      "Move": 46,
+      "Attack": 78,
+      "Hit": 26,
+      "Victory": 88,
+      "Yield": 76
+    }
+  },
   "e0ccfacf2f5e649fcc5ef16f3bb19d98f2a236c750377c5ca741c83568e56f8b": {
     "key": "cast/fenn_kiver",
     "frames": {
@@ -3099,6 +3110,17 @@
       "Hit": 24,
       "Victory": 82,
       "Yield": 70
+    }
+  },
+  "2ebea6e11eb3049e115cd17dc1a72a287ec1c8bfc431817ec82f74ae42f67524": {
+    "key": "origins/thorn_poacher",
+    "frames": {
+      "Idle": 98,
+      "Move": 34,
+      "Attack": 80,
+      "Hit": 20,
+      "Victory": 89,
+      "Yield": 64
     }
   },
   "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487": {

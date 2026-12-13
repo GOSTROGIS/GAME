@@ -1,5 +1,5 @@
 {
-  "revision": "3001e674f70f29b7f4ae292d534a12110403b313",
+  "revision": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -79,14 +79,14 @@
       }
     },
     "origins/thorn_poacher": {
-      "model": "work/actor-drafts/origins/thorn_poacher/thorn-poacher-authored.glb",
-      "sha256": "344ac251fe327ace9fc9a08c9bce06c663f6431c26d4ad0f16b18c14c5f51b44",
-      "bytes": 4624556,
+      "model": "work/actor-drafts/origins/thorn_poacher/courtyard/model.glb",
+      "sha256": "2ebea6e11eb3049e115cd17dc1a72a287ec1c8bfc431817ec82f74ae42f67524",
+      "bytes": 11950364,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
+        "timestamp": 1797133342
       }
     },
     "cast/maela_voss": {
@@ -123,14 +123,14 @@
       }
     },
     "cast/fenn_joryn": {
-      "model": "work/actor-drafts/cast/fenn_joryn/landmark-distal-torso-inset-rig.glb",
-      "sha256": "287d838da32a8c39ef187a52525073900df618684cef78b92597cc5303bba426",
-      "bytes": 3342272,
+      "model": "work/actor-drafts/cast/fenn_joryn/courtyard/model.glb",
+      "sha256": "550d51c956d77f41277f6793947090599a63f59a659eb0b6b234b63b79f4989a",
+      "bytes": 8748480,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
+        "timestamp": 1797133342
       }
     },
     "cast/dessa_mirel": {
@@ -5999,15 +5999,14 @@
     },
     "bestiary/keel_cat": {
       "model": "work/actor-drafts/bestiary/keel_cat/keel-cat.glb",
-      "bytes": 4482536,
-      "sha256": "4c265c3051c639974453c15d35144c92ca6050b76085c85e60dd7e16b52420ce",
+      "bytes": 4515124,
+      "sha256": "d99002fc88ff2263d85efebc53b2d18b7e5ee3c5ecbb4706f4554c8d35e7bf69",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
-        "timestamp": 1797105097
-      },
-      "archiveRevision": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1"
+        "commit": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
+        "timestamp": 1797133342
+      }
     },
     "cast/orrel_lash": {
       "model": "work/actor-drafts/cast/orrel_lash/orrel-lash.glb",

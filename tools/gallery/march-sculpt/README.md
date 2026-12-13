@@ -903,3 +903,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Seam Eel](../../../docs/animation/seam-eel.gif) | seameel.py | Head and Needle |
 | [Heth Ninefingers](../../../docs/animation/heth-ninefingers.gif) | heth.py | Head and Wheel |
+
+### A key in the briars
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Thorn Poacher](../../../docs/animation/thorn-poacher.gif) | thornpoacher.py | Head and Seed |
+| [Fenn Joryn](../../../docs/animation/fenn-joryn.gif) | joryn.py | Head and Key |

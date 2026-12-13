@@ -408,6 +408,16 @@ export const legacyProfiles={
     move:[46, 2.67, 0, 2.97, 'The wheel turns. Sidestep the sweep of red thread.', .67],
     recovery:1.08
   },
+  thorn_poacher:{
+    group:'origins',catalog:'origins',name:'Thorn Poacher',
+    move:[42, 2.83, 0, 2.28, 'The bow sweeps aside. Dodge the bramble when the amber seed flashes.', .49],
+    recovery:.91
+  },
+  fenn_joryn:{
+    group:'cast',region:'Hearthmere',name:'Fenn Joryn',
+    move:[49, 2.11, 15, 2.24, 'He bows with the key held out. Step aside as he turns it.', .39],
+    recovery:.91
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

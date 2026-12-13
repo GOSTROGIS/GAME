@@ -587,10 +587,18 @@ for i in range(19):
     a = i * tau / 19
     start = r(0.016, 0.534)
     length = r(0.451, 0.81)
+    # A few larger blades stream beyond the chain of gas bladders.
+    wake = {2: 1.44, 6: 1.56, 9: 1.37, 14: 1.48}.get(i)
+    if wake:
+        length = wake - start
 
     def strip(t, v):
         u = start + length * t
         p = path(tail, min(u, 1)) + P(0.21, 0.994, 0.032) * max(0, u - 1)
+        if wake and u > 1:
+            lag = (u - 1) / (wake - 1)
+            p += Z * (0.038 * sin(tau * lag) + lag * (0.132 + 0.062 * cos(a)))
+            p += X * lag * (0.109 * cos(2 * a) + 0.067 * sin(tau * lag + a))
         b = a + u * 3.72
         x = P(cos(b), sin(b), 0.4 * sin(2 * b))
         center = (
@@ -609,7 +617,7 @@ for i in range(19):
             uv(407 + 14 * v, 206 + t * 205),
         )
 
-    grid(32, 5, strip, rear if i % 3 else moss)
+    grid(54 if wake else 32, 5, strip, rear if i % 3 else moss)
     tube(
         lambda t: strip(t, 0.5)[0],
         0.006,

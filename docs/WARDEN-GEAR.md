@@ -268,6 +268,18 @@ Heth keeps the spools on his wrists to free his hands for the wheel. The braid, 
 
 ![Heth Ninefingers in both sets from the front and back, attacking and moving](heth-gear.jpg)
 
+### [Thorn Poacher](https://gostrogis.github.io/GAME/fight/?player=thorn_poacher&opponent=knucklelatch)
+
+Ivy, gilt leaves and winter berries add 14 health and 4 damage at 14 load. The briar crown, thorn guards and pine cones weigh 46. The green bow remains clear of the shoulder.
+
+![Thorn Poacher in both sets from the front and back, attacking and moving](thorn-gear.jpg)
+
+### [Fenn Joryn](https://gostrogis.github.io/GAME/fight/?player=fenn_joryn&opponent=knucklelatch)
+
+Rope, loops and tags add 15 health and 4 damage at 14 load. The wheel crown, pulleys and keys weigh 46. Fenn carries a ring of miniature keys on each wrist.
+
+![Fenn Joryn in both sets from the front and back, attacking and moving](joryn-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

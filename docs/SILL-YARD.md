@@ -468,6 +468,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-seam-eel.jpg) · [Player views](yard-seam-eel-players.jpg)
 
+## A key in the briars
+
+[Thorn Poacher](animation/thorn-poacher.gif) · The open palm hides a seed until the bow turns away. Leave the brambles before frame 42.
+
+[Fenn Joryn](animation/fenn-joryn.gif) · Fenn offers the loop of the key. Sidestep the twist on frame 49.
+
+[Impact frames](yard-thorn-poacher.jpg) · [Player views](yard-thorn-poacher-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

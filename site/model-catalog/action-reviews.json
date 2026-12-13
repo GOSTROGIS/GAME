@@ -1230,5 +1230,33 @@
       "combat": "21ee1f4969ec1ccf16aa55c6f54868b843b83053f07d3994b5015dec2aa9522b"
     },
     "sheetSha256": "c11c0dcad5166928c70531eb0856c1d7d93ca31b9163b648451ca5bf8a2bb88f"
+  },
+  "origins/thorn_poacher": {
+    "sha256": "2ebea6e11eb3049e115cd17dc1a72a287ec1c8bfc431817ec82f74ae42f67524",
+    "portrait": "assets/characters/thorn-poacher-v2.png",
+    "portraitSha256": "3161787061085012bf73f34ef7134d1a9be0b917385963456fdca1bc5b7424a0",
+    "silhouette": "Briar ends and amber seed below the leaf-edged mantle",
+    "rear": "Feathered shafts clear the leather quiver above the trailing green cloak",
+    "views": {
+      "study": "391a815af267582a456d743baf95350d474633966571d1d9c65d6ae29702528d",
+      "side": "997e4af756142dab9bc006a1e9259eddb781d22757162c5a0a389caaba297a73",
+      "rear": "0bb8ee25e0a5f9b54f244a68ae73ca2abc703714c3ab8cc3d2b7158db8543393",
+      "combat": "0c4b710cf9737e0a9abd6636476dfdfa45faea7b933bab1165f4b453137016dc"
+    },
+    "sheetSha256": "78518c0b85d06041e6cb153bc2610b3cd6322c56e8d865b9791325a3513ca395"
+  },
+  "cast/fenn_joryn": {
+    "sha256": "550d51c956d77f41277f6793947090599a63f59a659eb0b6b234b63b79f4989a",
+    "portrait": "assets/characters/npcs/ember-ledger/fenn-joryn-v1.png",
+    "portraitSha256": "57ba9f313a9b3b7f96432e523913a99e0912523a126613fccbcf8dc9c7443912",
+    "silhouette": "Openwork key and a hanging rope coil at the belt",
+    "rear": "Double stitched mantle projects over both shoulders and clears the forearms",
+    "views": {
+      "study": "49e532702249f147bdf0cabda336fadae93090b8286c66c159676d432300308b",
+      "side": "475cdc02da93008e03124e2fb3bc6ad96796cae32e2e983047518777c2c909c2",
+      "rear": "187714e71e686484c104346e75a724da1fd64ad4166a93ed2db193c03a3aa1f3",
+      "combat": "c7c435acbc99f4bdab5d74bd7e8a6b3e7bdb5b2b5a31f693c6a2517cf314be34"
+    },
+    "sheetSha256": "d3581b9c13b996cbd71ba2efad3857681c0da925bb9307fa48620aff5bbe1f59"
   }
 }

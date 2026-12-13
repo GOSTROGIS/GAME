@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "fenn_joryn": (112, 46, 78, 26, 88, 76),
+    "thorn_poacher": (98, 34, 80, 20, 89, 64),
     "heth_ninefingers": (116, 48, 84, 22, 93, 72),
     "seam_eel": (88, 38, 78, 22, 94, 66),
     "pearl_nautilus": (102, 44, 88, 24, 96, 80),
@@ -336,6 +338,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "fenn_joryn",
+    "thorn_poacher",
     "heth_ninefingers",
     "seam_eel",
     "pearl_nautilus",
@@ -658,6 +662,7 @@ else:
 
 
 grips = {
+    "thorn_poacher": [("Hand.1", "Briar")],
     "grave_tithe_runner": [("Hand.-1", "Hook")],
     "gloamfarer": [("Hand.-1", "Hilt")],
     "avren_doss": [("Hand.-1", "Hook")],
@@ -1315,6 +1320,64 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "fenn_joryn":
+
+        def track(n):
+            return np.array([frame[n] for frame in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            joint = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(joint[:, :3, 3] - joint[0, :3, 3])) < 0.0001
+            wrist = np.linalg.inv(track(f"Forearm.{s}")) @ track(f"Hand.{s}")
+            assert np.max(abs(wrist[:, :3, 3] - wrist[0, :3, 3])) < 0.0001
+        grip = np.linalg.inv(track("Hand.-1")) @ track("Key")
+        assert np.max(abs(grip[:, :3, 3] - grip[0, :3, 3])) < 0.0001
+        if name == "Attack":
+            step = track("Boot.1")
+            brace = track("Boot.-1")
+            assert (
+                np.max(abs(brace - brace[0])) < 0.0001
+                and np.max(abs(step[44:60] - step[49])) < 0.0001
+            )
+            assert step[36, 2, 3] - step[49, 2, 3] > 0.09
+            grip = track("Key")
+            assert np.max(abs(grip[39, :3, :3] - grip[49, :3, :3])) > 0.68
+            lateral, depth = grip[49, :2, 3] @ np.array(
+                [[0.965925826, 0.258819045], [0.258819045, -0.965925826]]
+            )
+            assert abs(lateral) < 0.041 and 1.231 < depth < 1.31
+        if name == "Victory":
+            assert np.max(track("Hand.-1")[:, 2, 3]) - track("Hand.-1")[0, 2, 3] > 0.38
+
+    if actor == "thorn_poacher":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [
+            ("Spine", "Head"),
+            ("Head", "Curl.1"),
+            ("Head", "Curl.-1"),
+        ] + [(f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        if name == "Attack":
+            tip = M["Seed"][:, :3, 3]
+            print("Seed", tip[42], tip[:, 1].argmin())
+            assert (
+                tip[:, 1].argmin() == 42
+                and abs(tip[42, 0]) < 0.01
+                and tip[42, 1] < -2.17
+            )
+            for j in range(18):
+                stem = M[f"Sprig.{j}"]
+                following = M[f"Sprig.{j+1}" if j < 17 else "Seed"]
+                assert (
+                    np.linalg.norm(
+                        stem[:, :3, 3] + 0.1 * stem[:, :3, 1] - following[:, :3, 3],
+                        axis=1,
+                    ).max()
+                    < 0.00012
+                )
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
 
     if actor == "heth_ninefingers":
 
