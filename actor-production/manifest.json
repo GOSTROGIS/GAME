@@ -47689,6 +47689,42 @@
     "work/actor-drafts/bestiary/brackish_mimic/courtyard/submission.json": {
       "bytes": 904,
       "sha256": "2424d6531b1c610bf98ba7845374657f2d9e9381c505e704414f398f795c4942"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/model.glb": {
+      "bytes": 10476424,
+      "sha256": "30768f620e7f55a9c24f47c1fd02523fad080538f13790cb57c574a617efdc02"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/review.json": {
+      "bytes": 439,
+      "sha256": "170800e8881757b1a74c8bae37b0a2da0e58f530c81481b114bb0f05765e118c"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/webgl.json": {
+      "bytes": 762,
+      "sha256": "b3694c57c5fd90afe2897fd00a083e3b0fd4193555defa08ba7075197862036f"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "377ba1a2fe6e69d1bc6daf242e08bf3430b4f339016975e484d5f83d856c5070"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/front.webp": {
+      "bytes": 75960,
+      "sha256": "73c9f9cca7b7f626bd3dad6f2c97387410461224dcf658f04bc8492e64aa3868"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/side.webp": {
+      "bytes": 57054,
+      "sha256": "28988665bfebf1dabca0e3b586c2c0ada45109889125986cf1a15d3d942495a3"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/rear.webp": {
+      "bytes": 66984,
+      "sha256": "1c4aab462eb9685bbaaf95287a44be5bcc7d72a55acd27fa5f556de3bb51583d"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/combat.webp": {
+      "bytes": 76892,
+      "sha256": "99c287794bd9ba320412a5761a2301653df75950ab821e09c01ba5e2ce683bb7"
+    },
+    "work/actor-drafts/register/gorse_waylan/courtyard/submission.json": {
+      "bytes": 913,
+      "sha256": "99d9085d86f0c9c405c3eb1b19a83615d96ad1937f14b01109ab7a01d8386471"
     }
   }
 }
