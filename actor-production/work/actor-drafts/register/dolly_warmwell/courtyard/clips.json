@@ -1,0 +1,50 @@
+{
+  "sha256": "9462162672018490348f1fce2fcab51a9eae1e2e4f4ccebe2094cb37865f2944",
+  "joint": "Bowl",
+  "stats": {
+    "Attack": [
+      10887,
+      11229,
+      13378,
+      6855
+    ],
+    "Hit": [
+      12368,
+      10732,
+      8092,
+      5455
+    ],
+    "Idle": [
+      10405,
+      10183,
+      10348,
+      9071
+    ],
+    "Move": [
+      11843,
+      10668,
+      11379,
+      10782
+    ],
+    "Victory": [
+      11210,
+      11377,
+      11327,
+      11258
+    ],
+    "Yield": [
+      9939,
+      11283,
+      11559,
+      12227
+    ]
+  },
+  "bones": 34,
+  "meshes": 23,
+  "sampledVertices": 74325,
+  "movedVertices": 10874,
+  "peakTravelInModelDiagonals": 0.04504637746417264,
+  "changedPixels": 689,
+  "modelPixels": 15358,
+  "animationClips": 6
+}
