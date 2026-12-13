@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "falsewater_camel": (116, 48, 90, 24, 92, 78),
+    "gilt_lamprey": (96, 42, 82, 22, 76, 64),
     "hush_ape": (132, 44, 102, 24, 110, 80),
     "the_long_father": (136, 52, 92, 23, 108, 86),
     "veksa_nine_masks": (112, 46, 84, 22, 92, 78),
@@ -281,6 +283,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "falsewater_camel",
+    "gilt_lamprey",
     "hush_ape",
     "the_long_father",
     "veksa_nine_masks",
@@ -4306,3 +4310,64 @@ for name, count in timings.items():
             wheel = np.array([f["Halo"] for f in frames]).reshape(-1, 4, 4) @ point
             assert np.argmin(wheel[:, 1]) == 47
             assert abs(wheel[47, 0]) < 0.01 and wheel[47, 1] < -2.30
+
+    if actor == "falsewater_camel":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        crown = track("Crown")
+        wave = track("Wave")
+        jaw = np.linalg.inv(track("Head")) @ track("Jaw")
+        assert np.ptp(jaw[:, :3, :3], axis=0).max() > 0.042
+        if name != "Attack":
+            assert np.linalg.norm(crown[:, :3, 0], axis=1).max() < 0.001
+            assert np.linalg.norm(wave[:, :3, 0], axis=1).max() < 0.001
+        if name == "Attack":
+            for i in range(2):
+                for s in (-1, 1):
+                    foot = track(f"Leg.{i}.{s}.Foot")
+                    assert np.max(abs(foot - foot[0])) < 0.0001
+            spout = track("Spill.0")
+            tip = track("Spill.12")
+            assert spout[41, 2, 3] > 1.844 and spout[41, 2, 3] < 2.204
+            assert tip[44, 2, 3] > 1.511 and tip[53, 2, 3] > 0.57
+            assert abs(tip[57, 2, 3] - 0.019) < 0.001
+            assert np.linalg.norm(tip[57, :3, 3] - wave[57, :3, 3]) < 0.001
+            assert np.linalg.norm(tip[57, :2, 3]) > 2.202
+            assert np.linalg.norm(crown[54, :3, 0]) < 0.001
+            assert np.linalg.norm(crown[61, :3, 0]) > 18
+            assert np.linalg.norm(wave[69, :3, 0]) > 21
+        if name == "Move":
+            for i in range(2):
+                for s in (-1, 1):
+                    foot = track(f"Leg.{i}.{s}.Foot")
+                    assert np.ptp(foot[:, 2, 3]) > 0.22
+
+    if actor == "gilt_lamprey":
+
+        def lamp(label):
+            return np.array([frame[label] for frame in frames]).reshape(-1, 4, 4)
+
+        for labels in [
+            [f"Spine.{i}" for i in range(30)] + ["Head"],
+            [f"Linen1.{i}" for i in range(4)],
+            [f"Linen-1.{i}" for i in range(4)],
+            ["Head", "Tether", "Scallop"],
+        ]:
+            points = np.array([lamp(j)[:, :3, 3] for j in labels])
+            assert (
+                np.ptp(np.linalg.norm(np.diff(points, axis=0), axis=2), axis=1).max()
+                < 1e-4
+            )
+        if name == "Attack":
+            head = lamp("Head")
+            jaw = lamp("Sucker")
+            assert jaw[:, 1, 3].argmin() == 41 and jaw[41, 1, 3] < -2.08
+            assert abs(jaw[41, 0, 3]) < 0.024 and 0.805 < jaw[41, 2, 3] < 0.991
+            throat = np.linalg.inv(head) @ jaw
+            assert np.linalg.norm(throat[41, :3, 3] - throat[23, :3, 3]) > 0.11
+            for i in range(18):
+                hook = np.linalg.inv(jaw) @ lamp(f"Hook.{i}")
+                assert np.ptp(hook[:, :3, 3], axis=0).max() < 1e-4
+                assert np.linalg.norm(hook[46, :3, :3] - hook[34, :3, :3]) > 1

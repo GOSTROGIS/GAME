@@ -84,85 +84,318 @@ def bar(a, b, r, mat):
 
 
 brush.bone = "Spine"
-bulb(pivot - Z * 0.135, X * 0.07, Y * 0.066, Z * 0.137, skin)
+bulb(
+    pivot - Z * 0.132 - right * 0.008 + front * 0.004,
+    X * 0.059,
+    Y * 0.058,
+    Z * 0.148,
+    skin,
+)
 brush.bone = "Head"
-bulb(local(0, -0.012, 0.015), right * 0.093, front * 0.088, Z * 0.119, hair[0])
-bun = local(-0.036, -0.114, 0.027)
-bulb(bun, right * 0.079, front * 0.058, Z * 0.074, hair[1])
-# Irregular part sweeping from the temples to a pinned knot.
-# Short waves comb back from an off-centre part.
-for i in range(114):
-    s = -1 if i % 2 else 1
-    a = rng.uniform(-1.22, 0.93)
-    phase = rng.random() * 6.28
-    spread = rng.uniform(0.076, 0.10)
+# Comb the loose locks away from the cheekbones and into a low side knot.
+# The part follows the measured inclination of the face in the painting.
+from math import tau
 
-    def strand(t):
-        b = a - 1.46 * t
-        w = sin(15 * t + phase)
-        return local(
-            s * (0.018 + spread * sin(t * 2.88) + 0.006 * w),
-            0.076 * sin(b) + 0.006 * w - 0.042 * t,
-            0.026 + (0.091 + 0.009 * sin(18 * t + phase)) * cos(b) - 0.02 * t,
+skin.diffuse_color = (0.119, 0.054, 0.035, 1)
+hair[3].diffuse_color = (0.061, 0.029, 0.013, 1)
+glint = material("Sunlit russet", (0.099, 0.044, 0.016))
+
+
+def path(points, t):
+    f = max(0, min(len(points) - 1, t * (len(points) - 1)))
+    i = min(int(f), len(points) - 2)
+    u = f - i
+    a, b, c, d = (
+        points[max(0, i - 1)],
+        points[i],
+        points[i + 1],
+        points[min(len(points) - 1, i + 2)],
+    )
+    return 0.5 * (
+        (2 * b)
+        + (c - a) * u
+        + (2 * a - 5 * b + 4 * c - d) * u * u
+        + (3 * b - a - 3 * c + d) * u * u * u
+    )
+
+
+def curl(points, thick, angle, phase, fuzz, n=29):
+    def helix(t, j=0):
+        k = angle * t + phase
+        twist = right * cos(k) + front * sin(k) + Z * 0.294 * sin(1.5 * k + phase)
+        return (
+            path(points, t)
+            + twist * fuzz * (0.412 + 0.588 * sin(pi * t))
+            + j
+            * thick
+            * (right * sin(k * 0.64 + phase) + front * cos(0.64 * k + phase))
         )
 
     brush.tube(
-        "Swept lock", strand, lambda t: 0.0068 * (1 - 0.75 * t), rng.choice(hair), 24
+        "Tapered wave",
+        helix,
+        lambda t: thick * (0.096 + 0.904 * (1 - t * t)),
+        rng.choice(hair),
+        n,
     )
+    if thick > 0.003:
+        brush.tube(
+            "Broken highlight",
+            lambda t: helix(t, 0.97),
+            lambda t: 0.00017 + thick * 0.212 * (1 - t * t),
+            glint if phase < 1.4 else rng.choice(hair),
+            n,
+        )
+
+
+def head(x, d, z):
+    return local(x + 0.267 * z, d, z - 0.267 * x)
+
+
+bulb(head(0, -0.014, 0.015), right * 0.088, front * 0.086, Z * 0.113, hair[0])
+bulb(head(0, -0.005, -0.017), right * 0.08, front * 0.054, Z * 0.072, skin)
+bun = head(-0.044, -0.124, 0.006)
+bulb(bun, right * 0.067, front * 0.069, Z * 0.059, hair[1])
 for i in range(54):
-    a = i * 2.4
-    phase = rng.random() * 6.28
+    k = i * tau / 54
+    phase = rng.uniform(0, tau)
 
     def knot(t):
-        k = a + 5 * t
+        angle = k + t * 4.81
+        r = 0.061 + 0.009 * cos(25 * t + phase)
         return (
             bun
-            + (right * cos(k) + Z * sin(k))
-            * (0.073 + 0.009 * cos(t * 22 + phase))
-            * sin(pi * t)
-            + front * (0.063 * cos(pi * t) + 0.009 * sin(22 * t + a))
+            + (right * cos(angle) + Z * sin(angle)) * r * sin(pi * t)
+            + front * (0.071 * cos(pi * t) + 0.011 * sin(t * 16 + phase))
         )
 
     brush.tube(
-        "Knot", knot, lambda t: 0.004 + rng.random() * 0.003, rng.choice(hair), 25
+        "Low bun",
+        knot,
+        lambda t: 0.0059 + 0.001 * cos(15 * t + phase),
+        rng.choice(hair),
+        24,
     )
 for s in (-1, 1):
-    bulb(local(s * 0.09, 0.012, -0.018), right * 0.014, front * 0.017, Z * 0.029, hand)
-    for j in range(12):
-        h = rng.uniform(0.07, 0.185)
-        f = rng.uniform(0.015, 0.068)
-        brush.tube(
-            "Flyaway",
-            lambda t: local(
-                s * (0.081 + 0.014 * sin(14 * t + j) + 0.017 * sin(t * pi)),
-                f + 0.012 * sin(t * 13 + j),
-                0.063 - t * h,
-            ),
-            lambda t: 0.0043 * (1 - 0.94 * t),
-            rng.choice(hair),
-            25,
+    # The roots form a rounded arch over the brow rather than a flat fringe.
+    for i in range(49):
+        a = 0.059 + (i + 0.15) / 49 * 1.72
+        x = s * 0.085 * sin(a)
+        base = 0.087 * cos(a) + 0.004 * sin(a * 7)
+        root = head(x, 0.069 - 0.049 * (1 - cos(a)), base)
+        points = [
+            root - right * s * 0.006 - Z * 0.009,
+            root + front * 0.004 + Z * 0.004,
+            head(0.934 * x + 0.035 * s, 0.045, base * 1.036 + 0.014),
+            head(0.999 * x + s * 0.014, 0.002, 0.101 * cos(a) + 0.014),
+            head(1.072 * x, -0.047, 0.105 * cos(a) + 0.008),
+            head(0.832 * x - 0.011, -0.094, 0.084 * cos(a)),
+            bun,
+        ]
+        curl(
+            points,
+            rng.uniform(0.0037, 0.0072),
+            rng.uniform(12, 26),
+            rng.uniform(0, tau),
+            0.006,
+            30,
         )
-for s in (-1, 1):
-    for i in range(42):
-        f = i / 41
-        phase = rng.random() * pi * 2
+    # An ear tucked beneath the pulled-back sweep, with a tiny brass stud.
+    h = head(s * 0.084, -0.001, -0.019)
+    bulb(h, right * 0.015, front * 0.019, Z * 0.031, hand)
+    bulb(h + right * s * 0.011, front * 0.01, right * 0.004, Z * 0.018, skin)
+    ring(h + right * s * 0.012, front * 0.014, Z * 0.025, 0.003, hand)
+    bulb(
+        h + right * s * 0.013 - Z * 0.021,
+        front * 0.005,
+        right * 0.005,
+        Z * 0.005,
+        brass,
+    )
+    for j in range(13):
+        z = 0.033 - 0.0038 * j
+        curl(
+            [
+                head(0.067 * s, 0.047, z),
+                head(0.087 * s, 0.028, z + 0.008),
+                head(0.094 * s, -0.032, z + 0.015),
+                head(0.082 * s, -0.071, z),
+                bun,
+            ],
+            0.0063,
+            18,
+            rng.uniform(0, tau),
+            0.0049,
+        )
+    # Loosen the hairline. A pair of ringlets falls past the ear toward the jaw.
+    for j in range(6):
+        k = j / 5
+        phase = 2.3 * j + s
+        curl(
+            [
+                head(s * 0.027, 0.063, 0.089),
+                head(s * 0.052, 0.074, 0.078),
+                head(s * 0.075, 0.061, 0.04),
+                head(s * (0.079 + 0.004 * k), 0.058, 0.006),
+                head(s * (0.087 + 0.008 * k), 0.064, -0.019),
+                head(s * 0.084, 0.072, -0.064 + 0.02 * k),
+            ],
+            0.0025 - 0.0016 * k,
+            14,
+            phase,
+            0.005,
+            23,
+        )
+    for j in range(14):
+        # Lift a few wisps away from the round mass of the pinned crown.
+        a = rng.uniform(0.05, 1.7)
+        d = rng.uniform(0.015, 0.05)
+        curl(
+            [
+                head(0.039 * s, 0.058, 0.083),
+                head(0.072 * s, 0.043, 0.087),
+                head(0.093 * s, 0.028, 0.071),
+                head(0.113 * s, 0.013, 0.066),
+                head(0.117 * s, -d, 0.034),
+                head(0.081 * s, -0.066, 0.022),
+            ],
+            rng.uniform(0.00077, 0.0027),
+            rng.uniform(13, 26),
+            a * 5,
+            0.019,
+            26,
+        )
+    for j in range(4):
+        h = 0.117 + 0.025 * cos(j * 0.617)
+        curl(
+            [
+                head(s * 0.082, 0.038, 0.047),
+                local(s * 0.113, 0.059, 0.027),
+                local(s * 0.117, 0.046, -0.028),
+                local(s * 0.107, 0.046, -0.064),
+                local(s * 0.115, 0.027, -0.093),
+                local(s * 0.102, 0.026, -h),
+            ],
+            0.0028 - 0.00043 * j,
+            21.1,
+            2.41 + j * 0.15,
+            0.014 + j * 0.0017,
+            31,
+        )
+    # Longer, asymmetrical ringlets in front of and behind each ear.
+    for j in range(13):
+        angle = rng.uniform(12, 21)
+        phase = rng.uniform(0, tau)
+        v = j / 12
+        x = 0.081 + 0.024 * v
+        d = 0.062 - 0.128 * v
+        end = rng.uniform(0.083, 0.163)
+        if j < 3:
+            end *= 0.67
+        points = [
+            head(0.057 * s, 0.044, 0.061),
+            head(s * x, 0.045, 0.041),
+            head(s * (x + 0.007), d, 0.011),
+            local(s * (x + 0.015), d - 0.006, -0.027),
+            local(s * (x + 0.009), d - 0.018, -end * 0.659),
+            local(s * x, d + 0.005, -end),
+        ]
+        curl(points, rng.uniform(0.0011, 0.0048), angle, phase, 0.009 + 0.009 * v, 28)
+    for j in range(9):
+        x = 0.093 + 0.028 * sin(j * 0.561)
+        curl(
+            [
+                bun,
+                head(x * s, -0.093, 0.021),
+                local(x * s, -0.119, -0.061),
+                local(x * 0.794 * s, -0.101, -0.093 - 0.038 * cos(j)),
+            ],
+            rng.uniform(0.001, 0.003),
+            17,
+            rng.uniform(0, tau),
+            0.013,
+            22,
+        )
+# Open shirt underneath the scanned neckline. The folded facing sits on
+# both shoulders and continues behind the nape.
+brush.bone = "Spine"
 
-        def temple(t):
-            a = 0.21 + t * 1.46
-            return local(
-                s
-                * ((0.088 + 0.01 * sin(pi * f)) * cos(a) + 0.006 * sin(t * 17 + phase)),
-                0.051 - 0.091 * f - 0.114 * t + 0.007 * sin(t * 13 + phase),
-                0.048 - 0.083 * f + 0.025 * sin(t * 4) + 0.014 * sin(15 * t + phase),
+
+def neck(u, v):
+    a = u * tau
+    width = 0.071 + 0.146 * v
+    depth = 0.067 + 0.091 * v
+    z = (
+        -0.126
+        - 0.079 * v
+        - 0.019 * cos(a)
+        - 0.049 * max(0, cos(a)) ** 7
+        + 0.006 * sin(7 * a + v)
+    )
+    return local(width * sin(a), depth * cos(a), z)
+
+
+shirt = brush.grid("Open collar", neck, 84, 17, rear)
+uv(
+    shirt,
+    lambda i: (
+        0.519 + 0.108 * sin(tau * (i % 85) / 84),
+        0.853 - 0.062 * (i // 85) / 17,
+    ),
+)
+# The facing crosses the collarbone and folds back over each shoulder.
+for sign in (-1, 1):
+
+    def lapel(u, v):
+        t = sign * (0.051 + 0.419 * u - 0.028 * v)
+        return (
+            neck(t, 0.071 + 0.466 * v)
+            + right * sign * 0.009 * (1 - v)
+            + front * 0.008
+            + Z
+            * (
+                0.024
+                - 0.011 * sin(v * pi)
+                - 0.011 * (1 - u) ** 8 * v
+                + 0.003 * sin(u * 38 + v * 3)
             )
-
-        brush.tube(
-            "Temple waves",
-            temple,
-            lambda t: 0.0075 * (1 - 0.77 * t),
-            rng.choice(hair),
-            21,
         )
+
+    cloth = brush.grid("Folded facing", lapel, 64, 12, concept)
+    uv(
+        cloth,
+        lambda i: (
+            0.512 + 0.028 * sin(9 * (i % 65) / 64),
+            0.829 - 0.044 * (i // 65) / 12,
+        ),
+    )
+    brush.tube("French seam", lambda t: lapel(t, 0.961), lambda t: 0.0024, leather, 58)
+    for j in range(23):
+        brush.tube(
+            "Stitches",
+            lambda t: lapel((j + 0.742 * t) / 23, 0.896),
+            lambda t: 0.00068,
+            flax,
+            3,
+        )
+    h = lapel(0.088, 0.741)
+    bulb(h + Z * 0.003, X * 0.008, Y * 0.008, Z * 0.005, brass)
+
+
+# Allow the raised collar to move across the nape without revealing
+# the underside of the scanned bodice in profile.
+def stand(u, v):
+    a = tau * u
+    p = neck(u, 0.264)
+    q = local(0.049 * sin(a), 0.042 * cos(a) - 0.008, -0.105 - 0.053 * cos(a))
+    return q.lerp(p, v) + up * 0.009 * sin(v * pi)
+
+
+band = brush.grid("Inner collar", stand, 72, 7, rear)
+uv(
+    band,
+    lambda i: (0.504 + 0.056 * sin(tau * (i % 73) / 72), 0.821 - 0.035 * (i // 73) / 7),
+)
 # Restore the painted rear to curved cloth, with harness and a gathered skirt.
 brush.bone = "Spine"
 

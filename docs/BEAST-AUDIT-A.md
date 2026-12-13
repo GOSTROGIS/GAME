@@ -178,9 +178,11 @@ Each row compares the linked art with the existing front, side, rear and combat-
 
 ## Reviewed replacements
 
-Original findings 121 · Reviewed replacements 2 · Still open 119. Select a name for the current views or a hash for motion evidence.
+Original findings 121 · Reviewed replacements 4 · Still open 117. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
+| [bestiary/falsewater_camel](../site/model-catalog/views/bestiary-falsewater_camel.webp) | P0 | [`221f2dfff6`](animation/falsewater-camel.gif) | The projecting lip, flared nostrils and coarse beard stand clear of the shaggy neck. A turquoise pool stretches between the shining humps. Rounded pads under the rear hocks take the weight of the trough. A line of tassels frames the exposed water seen from the high quarter view. |
+| [bestiary/gilt_lamprey](../site/model-catalog/views/bestiary-gilt_lamprey.webp) | P0 | [`07d032aced`](animation/gilt-lamprey.gif) | A toothed mouth opens below the hammered cup. Its loop carries a linen tuft and a pilgrim shell. Dark radial scars travel along the flank. The hollow vessel turns toward the viewer across the curl of the body. Behind the hanging charms the thin fin folds into overlapping scallops. |
 | [bestiary/kiln_thrall](../site/model-catalog/views/bestiary-kiln_thrall.webp) | P0 | [`3178e69ff5`](animation/kiln-thrall.gif) | Both hands now encircle a single continuous haft. The three suspended chambers show orange heat between black ribs. A narrow chevron lights up the face grille. The side reveals the projecting chambers, heavy boots and both grips. The rear shows three stacked vent doors with open space around their suspension rods. |
 | [bestiary/lacquer_centipede](../site/model-catalog/views/bestiary-lacquer_centipede.webp) | P0 | [`9787747bc1`](animation/lacquer-centipede.gif) | Curving feelers and paired jaws project from the low mask. Brass-tipped legs step out beneath overlapping lacquer plates along the full arc. The uneven rise of the back reads in profile. At the tail the ridged plates taper to two points. The diagonal view keeps the belly and row of feet clear of the crop. |

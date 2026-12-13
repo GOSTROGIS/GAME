@@ -460,5 +460,33 @@
       "combat": "e3b67a4d76ce75908ed255f5357bf3739e0851f9b9881cb92801e52e6b6d22fb"
     },
     "sheetSha256": "3ad4f990a83c64371ddb40db1a658a7ca70951b988ce3f5c01122dc769cd7b78"
+  },
+  "bestiary/falsewater_camel": {
+    "sha256": "221f2dfff66e26d8c768d4b8b0c25d0ee833e7b8c2bbbe546f0d0e59672222cc",
+    "portrait": "assets/bestiary/forms/mirage_carriers/falsewater-camel-v1.png",
+    "portraitSha256": "03c6100ad5ea887d0d7f78c48c744a0dbd75492368e9bc1d02a41f54fb57fbf5",
+    "silhouette": "The projecting lip, flared nostrils and coarse beard stand clear of the shaggy neck. A turquoise pool stretches between the shining humps.",
+    "rear": "Rounded pads under the rear hocks take the weight of the trough. A line of tassels frames the exposed water seen from the high quarter view.",
+    "views": {
+      "study": "ca7720ed5cad8eaa4ef9c46f893cd05776ffe8d14268d09a36e2bde649a969a1",
+      "side": "d49c0ef73123db1af4991129bb6152b07149d3dc77569d5bbd13d3a9a5acdfc9",
+      "rear": "c72debfb3ab75a08ce07aa1e02f2f8afe8999f4e4d3f58adba3eadd912541632",
+      "combat": "91a8acc68ea96838b19aebc45a7c19a7d6dad8e61983542a61fda37e5db1f8a0"
+    },
+    "sheetSha256": "ee34024da1882c76f7b194199871a2e9b3bfde32114db51ac5d80d06f7e284ba"
+  },
+  "bestiary/gilt_lamprey": {
+    "sha256": "07d032aceda76af7b3c95da00255c9b799b361ff6158f0768cfb8900c8d56534",
+    "portrait": "site/infirmary/procession/gilt_lamprey.webp",
+    "portraitSha256": "8c147e90e4ab8f2f735cce33126b3729ed2ea5002f506c8efa548104b60593e5",
+    "silhouette": "A toothed mouth opens below the hammered cup. Its loop carries a linen tuft and a pilgrim shell. Dark radial scars travel along the flank.",
+    "rear": "The hollow vessel turns toward the viewer across the curl of the body. Behind the hanging charms the thin fin folds into overlapping scallops.",
+    "views": {
+      "study": "f84500be6be02dfc550c0f05772531ba006030b16c33861ebc2db0fa3527e50c",
+      "side": "07e7025e3733366aac429b2853bc471b87eecd68179aa0808d717a8e751515a6",
+      "rear": "f37f76c45121384cf997e2975a5ee967503b343e07fb3bfdc959e939b39260bc",
+      "combat": "e76844036e9a383ce8bd6c7b9022360e1f501e5b33e849a40e35e3498defd9da"
+    },
+    "sheetSha256": "c7ba9ce2384fb25dc200238537c46c5dce266e45f0efa834e71f5f8471ac5515"
   }
 }

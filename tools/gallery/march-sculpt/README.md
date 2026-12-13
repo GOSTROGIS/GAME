@@ -562,7 +562,7 @@ ACTOR_REVIEW_BROWSER=$(command -v chromium) node tools/gallery/march-sculpt/chec
 
 ## Add a reviewed opponent
 
-After integrating the promoted GLB, run `node tools/gallery/index-yard.mjs ../GAME-production/actor-production`. This checks hashes and measures clip durations from the production files. Include the updated site/fight/march-clips.json with the promotion. Check facing, impact frame, visible warning and reach in site/fight/march-opponents.mjs. Run `pnpm test:gallery` after rebuilding. A review without matching animations does not unlock a fight.
+After integrating the promoted GLB, run `node tools/gallery/pin-models.mjs ../GAME-production --index`. This checks hashes and measures clip durations from the production files. Include the updated site/fight/march-clips.json with the promotion. Check facing, impact frame, visible warning and reach in site/fight/march-opponents.mjs. Run `pnpm test:gallery` after rebuilding. A review without matching animations does not unlock a fight.
 
 ## Compare the catalog
 
@@ -692,3 +692,12 @@ These Blender scripts take an output GLB path after `--`.
 | --- | --- | --- |
 | [Hush Ape](../../../docs/animation/hush-ape.gif) | hushape.py | Head and Ear.-1 |
 | [The Long Father](../../../docs/animation/the-long-father.gif) | father.py | Head and Muzzle.1 |
+
+### A cup in the desert
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Falsewater Camel](../../../docs/animation/falsewater-camel.gif) | camel.py | Head and Pool |
+| [Gilt Lamprey](../../../docs/animation/gilt-lamprey.gif) | giltlamprey.py | Head and Sucker |

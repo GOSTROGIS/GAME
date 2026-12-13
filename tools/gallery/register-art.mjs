@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['grandmother_grell', {
+    house: 'ninth_hour',
+    alt: 'Grell offers an empty bowl. Little elbows press through her yellow apron under a crown of spoons.',
+  }],
+  ['tithe_sow', {
+    house: 'ninth_hour',
+    alt: 'Six mouths open along a red sow’s flank. Two spoons rest on the scalloped dish that forms her lower jaw.',
+  }],
   ['gorath_of_the_glove', {
     house: 'ninth_hour',
     alt: 'A weathered face peers through a slit in a huge mourning glove. A leaning belfry rises from the opposite shoulder.',

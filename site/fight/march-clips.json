@@ -384,6 +384,17 @@
       "Yield": 55
     }
   },
+  "221f2dfff66e26d8c768d4b8b0c25d0ee833e7b8c2bbbe546f0d0e59672222cc": {
+    "key": "bestiary/falsewater_camel",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 90,
+      "Hit": 24,
+      "Victory": 92,
+      "Yield": 78
+    }
+  },
   "1ed19e84f0c6a3f63712a6dce8b0aa847e558dcd5bb5cac2f626c3e454a21778": {
     "key": "bestiary/fence_runner",
     "frames": {
@@ -448,6 +459,17 @@
       "Hit": 19,
       "Victory": 74,
       "Yield": 56
+    }
+  },
+  "07d032aceda76af7b3c95da00255c9b799b361ff6158f0768cfb8900c8d56534": {
+    "key": "bestiary/gilt_lamprey",
+    "frames": {
+      "Idle": 96,
+      "Move": 42,
+      "Attack": 82,
+      "Hit": 22,
+      "Victory": 76,
+      "Yield": 64
     }
   },
   "40d0e7189506c0bd93031caa96c8256459caa7c0689afea61042d7a360df4764": {
@@ -1385,7 +1407,7 @@
       "Yield": 56
     }
   },
-  "631ae0664045fd4a4dcd615851dda939987ca2eb78820d9e9f7b0ed767847464": {
+  "139c5d85b2b478bbc150c4f140ef8d9ed599ca66ae5c9bf1744591d5dc486efc": {
     "key": "cast/bess_arn",
     "frames": {
       "Idle": 80,

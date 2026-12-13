@@ -1221,6 +1221,25 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
                 "combat": (-1.83, -2.6, 0.38),
             }[name]
         )
+    if path.name == "falsewater_camel":
+        p = Vector((0.132, -0.059, 1.604))
+        c.data.ortho_scale = 4.806
+        a = {"front": 0, "side": 2.688, "rear": 3.877, "combat": 0.447}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.193 if name != "combat" else 0.511))
+            * 3
+        )
+    if path.name == "gilt_lamprey":
+        p = Vector((0.045, -0.545, 1.061) if name == "combat" else (0, -0.021, 0.956))
+        c.data.ortho_scale = 3.854 if name == "combat" else 3.166
+        a, z = {
+            "front": (-0.419, 0.457),
+            "side": (1.57, 0.294),
+            "rear": (2.842, 0.565),
+            "combat": (-0.859, 0.379),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

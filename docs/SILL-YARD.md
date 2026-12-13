@@ -246,10 +246,18 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-hush-ape.jpg) · [Player views](yard-hush-ape-players.jpg)
 
+## A cup in the desert
+
+[Falsewater Camel](animation/falsewater-camel.gif) · The trough tilts and its reflection breaks. Circle the dry flank before the water strikes on frame 57.
+
+[Gilt Lamprey](animation/gilt-lamprey.gif) · Watch the shell on the handle. The cup swings forward and the gold rim opens on frame 41.
+
+[Impact frames](yard-falsewater-camel.jpg) · [Player views](yard-falsewater-camel-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
-2. Run `node tools/gallery/index-yard.mjs ../GAME-production/actor-production` from GAME. The index records clip lengths from each reviewed model at 24 fps. A missing action excludes that fighter. A different model hash invalidates its previous record.
+2. Run `node tools/gallery/pin-models.mjs ../GAME-production --index` from GAME. The command checks the production manifest and pins any pending replacement to its last approved studio commit. It reads the matching Git LFS objects, refreshes road gear attachments and leaves the production checkout untouched. If a pinned object is missing, fetch its `archiveRevision` with `git lfs fetch origin <commit>` in the production checkout. The index records clip lengths from each reviewed model at 24 fps. A missing action excludes that fighter. A different model hash invalidates its previous record.
 3. Compare the attack render with `site/fight/march-opponents.mjs`. Enter the contact frame, reach, facing, height, warning and optional lane half-width. Blender forward is negative Y. Positive yaw turns toward positive X. A model without an authored move gets a short forward sweep at 55% of its attack duration.
 4. Commit the updated `site/fight/march-clips.json` with the matching review and catalog changes. Verify the profile challenge link, the animation against its warning, and both outcomes.
 

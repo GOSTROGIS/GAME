@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        falsewater_camel:['Mineral glass','Mirage','Brine','Turquoise','Opaline','Spray','Sun glare','Calcite'],
+        gilt_lamprey:['Hammered chalice','Gilded edge','Old solder','Gold pool','Conch enamel','Rosette','Pilgrim shell','Vermilion cross','Sanctuary linen','Seal pits','Seal rays','Wet folds','Cavity'],
         hush_ape:['Hide','Vitreous','Warded key'],
         writ_stag:['Copper bloom','Heartwood','Rim light','Boundary','Patinated brass','Gorge','Dew','Bottle rim','Apple blossoms','Stamens','Cider'],
         shade_kite:['Mirage sky','Mirror rim','Auburn iris','Kohl','Dark pupil','Light in eyes','Obsidian bill','Suncloth','Madder','Sun gold','High sun','Sun halo'],

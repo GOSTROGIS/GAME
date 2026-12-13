@@ -114,6 +114,16 @@ export const legacyProfiles={
     move:[48, 2.83, 0, 2, 'Light flashes on the ground. Walk out of the reflection before the dive.', {radius:.63,engage:2.2}],
     recovery:.94
   },
+  falsewater_camel:{
+    group:'bestiary',name:'Falsewater Camel',region:'Salt Waste',
+    viewHeight:3.42, move:[57, 2.88, 16, 3.12, 'The pool starts to tip. Circle around the dry flank.', {radius:.66,engage:2.22}],
+    recovery:1.08
+  },
+  gilt_lamprey:{
+    group:'bestiary',name:'Gilt Lamprey',region:'Dunmire',
+    move:[41, 2.74, 0, 1.96, 'The lamprey tugs at the cup. Sidestep the opening jaws.', .54],
+    recovery:.86
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],
