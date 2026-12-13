@@ -1175,3 +1175,16 @@ done
 ```
 
 Promote a new revision through `archive-action.py`. The integration step also writes the local GLB. Update its pointer claim in the LFS repair manifest and remeasure the travelling wardrobe before building the gallery. Vesper’s attack uses 30 samples per second and reaches contact at one second.
+
+### The seventh lamp
+
+In Blender, pass the destination GLB after `--`. Three scripts need a source path before the destination. Give `heelcrab.py` the archived `work/actor-drafts/bestiary/heel_crab/heel-crab-authored.glb` from `actor-production`. Give `hymn.py` and `prism.py` their original paintings, `assets/bestiary/forms/drowned-parish/hymn-eel-v1.png` and `assets/bestiary/forms/glasswood/prism-larva-v7.png` respectively.
+
+Run `check-actions.py` on the exported model before `review-views.py`. Test the five creatures with `check-beast-variants.mjs` to check the cues on every regional coat. Use `check-road-gear.mjs` for Enoch’s fittings.
+
+* [Enoch Vale](../../../docs/animation/enoch-last-lamplighter.gif) · `enoch.py` · Contact on frame 39.
+* [Heel Crab](../../../docs/animation/heel-crab.gif) · `heelcrab.py` · Contact on frame 46.
+* [Hymn Eel](../../../docs/animation/hymn-eel.gif) · `hymn.py` · Contact on frame 43.
+* [Stonejaw Vixen](../../../docs/animation/stonejaw-vixen.gif) · `stonejaw.py` · Contact on frame 41.
+* [Rime Ferret](../../../docs/animation/rime-ferret.gif) · `rimeferret.py` · Contact on frame 40.
+* [Prism Larva](../../../docs/animation/prism-larva.gif) · `prism.py` · Contact on frame 42.

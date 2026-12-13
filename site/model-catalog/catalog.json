@@ -1,5 +1,5 @@
 {
-  "revision": "77fdf4bef14da301c5bc420468840fa1001b26e4",
+  "revision": "2fd726a4af489fba8d1a5602af0dac9abfc2dab8",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -640,14 +640,14 @@
       }
     },
     "cast/enoch_last_lamplighter": {
-      "model": "work/actor-drafts/cast/enoch_last_lamplighter/landmark-surface-rig.glb",
-      "sha256": "a3e3a27c8a4f44e6e1eecbb0d5d13d92c3c118e8c91e5eb0cd3ca44106841969",
-      "bytes": 3693796,
+      "model": "work/actor-drafts/cast/enoch_last_lamplighter/courtyard/model.glb",
+      "sha256": "2bbc1985305720ca76f2566170e5e6ab62da3c59f74267470d5711e52db99a76",
+      "bytes": 9405564,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "2fd726a4af489fba8d1a5602af0dac9abfc2dab8",
+        "timestamp": 1797202657
       }
     },
     "cast/sister_calve_unlit_hospice": {
@@ -1454,14 +1454,14 @@
       }
     },
     "bestiary/stonejaw_vixen": {
-      "model": "work/actor-drafts/bestiary/stonejaw_vixen/stonejaw-vixen-authored.glb",
-      "sha256": "068e2cb83d9790f53b850bb83a48ef957d100a36e1a6018f4573c0395bd1254d",
-      "bytes": 3815664,
+      "model": "work/actor-drafts/bestiary/stonejaw_vixen/courtyard/model.glb",
+      "sha256": "7816db45d6c737d90a151ed8a47154bda6054c63073902cdaf9c7f9fb2c66ed7",
+      "bytes": 12024912,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "2fd726a4af489fba8d1a5602af0dac9abfc2dab8",
+        "timestamp": 1797202657
       }
     },
     "bestiary/warm_cairn_ram": {
@@ -2367,14 +2367,14 @@
       }
     },
     "bestiary/hymn_eel": {
-      "model": "work/actor-drafts/bestiary/hymn_eel/hymn-eel-authored.glb",
-      "sha256": "8bd76fb663a91251078d39db33b534d2553b23bfaf642a659a6d8e6a04ce7286",
-      "bytes": 8092684,
+      "model": "work/actor-drafts/bestiary/hymn_eel/courtyard/model.glb",
+      "sha256": "567404f6bb097dc6a529421dab58e34b1f0cc4e2f7b02db051669fd416487dd2",
+      "bytes": 7609004,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796959161,
-        "commit": "2398ed229ac0c43937afa36dab4d43a81d056383"
+        "commit": "2fd726a4af489fba8d1a5602af0dac9abfc2dab8",
+        "timestamp": 1797202657
       }
     },
     "bestiary/tide_sacristan": {
@@ -2488,14 +2488,14 @@
       }
     },
     "bestiary/prism_larva": {
-      "model": "work/actor-drafts/bestiary/prism_larva/prism-larva-authored.glb",
-      "sha256": "97b0982d8cf6939fd5908c71b789b1e7bc65acf8c9f7f40359904cf9b0072598",
-      "bytes": 3707836,
+      "model": "work/actor-drafts/bestiary/prism_larva/courtyard/model.glb",
+      "sha256": "e8771af658cae3c9d77eae2af06d8255aaa9c5a398bcb9ef573fa6fab8f9c3e9",
+      "bytes": 9502108,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "2fd726a4af489fba8d1a5602af0dac9abfc2dab8",
+        "timestamp": 1797202657
       }
     },
     "bestiary/splinter_doe": {
@@ -2631,14 +2631,14 @@
       }
     },
     "bestiary/heel_crab": {
-      "model": "work/actor-drafts/bestiary/heel_crab/heel-crab-authored.glb",
-      "sha256": "7b7f3a9b9a20137dd6b5aa70daf4857819148332af8a91f9b2b192b7f6ab776e",
-      "bytes": 6219856,
+      "model": "work/actor-drafts/bestiary/heel_crab/courtyard/model.glb",
+      "sha256": "f1b6da614767554ddf7abacdcafdc6e77bad3a5d5ff7e0fed3fb6cf5c2ae98fe",
+      "bytes": 10976660,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796961753,
-        "commit": "9cfa43fd7c881bddb9a6cbfccb2ac30e10d8bd9c"
+        "commit": "2fd726a4af489fba8d1a5602af0dac9abfc2dab8",
+        "timestamp": 1797202657
       }
     },
     "bestiary/marrow_factor": {
@@ -3478,14 +3478,14 @@
       }
     },
     "bestiary/rime_ferret": {
-      "model": "work/actor-drafts/bestiary/rime_ferret/rime-ferret-authored.glb",
-      "sha256": "55fe074a24ebb7842c7424139b80b6e1e25a1d1fbea79e0aee457a575afe7c5d",
-      "bytes": 4105688,
+      "model": "work/actor-drafts/bestiary/rime_ferret/courtyard/model.glb",
+      "sha256": "36ed1f7ca8045f0e41b8e11ddf7f9a9fd01697a2d147583990ecf276c34b66d8",
+      "bytes": 12855248,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796977739,
-        "commit": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608"
+        "commit": "2fd726a4af489fba8d1a5602af0dac9abfc2dab8",
+        "timestamp": 1797202657
       }
     },
     "bestiary/pace_ox": {

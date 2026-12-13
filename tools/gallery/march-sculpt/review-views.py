@@ -3070,6 +3070,96 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "enoch_last_lamplighter":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.128), 2.53),
+                    (1.454, 0.047, (0, -0.053, 1.128), 2.53),
+                    (3.14, 0.037, (0, -0.053, 1.128), 2.53),
+                    (0.548, 0.151, (0, -0.053, 1.128), 2.53),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "heel_crab":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 1.36, (0, 0.407, 0.446), 3.433),
+                    (1.52, 0.35, (0, 0.576, 0.365), 4.17),
+                    (3.14, 0.82, (0, 0.474, 0.325), 3.71),
+                    (-0.448, 1.073, (0, 0.323, 0.452), 3.641),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "hymn_eel":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.09, (0, 0.03, 1.21), 2.835),
+                    (1.571, 0.092, (0, -0.334, 1.286), 3.21),
+                    (3.142, 0.14, (0, 0.048, 1.21), 2.835),
+                    (-0.789, 0.26, (0, -0.19, 1.25), 3.27),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "stonejaw_vixen":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.216, 0.219, (0, 0.097, 0.734), 2.733),
+                    (1.533, 0.173, (0, 0.097, 0.734), 3.98),
+                    (2.78, 0.269, (0, 0.097, 0.734), 2.83),
+                    (0.664, 0.302, (0, 0.097, 0.734), 3.76),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "rime_ferret":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.05, 0.129, (-0.18, -0.01, 0.412), 1.42),
+                    (1.571, 0.216, (0, 0.01, 0.423), 2.224),
+                    (3.013, 0.344, (-0.213, 0.061, 0.452), 1.677),
+                    (-0.849, 0.315, (-0.094, 0.036, 0.415), 2.191),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "prism_larva":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.24, 0.16, (0, 0.0, 0.612), 2.11),
+                    (1.571, 0.072, (0, -0.02, 0.612), 3.63),
+                    (3.33, 0.17, (0, 0.0, 0.61), 2.02),
+                    (-1.01, 0.36, (0, -0.07, 0.61), 3.38),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

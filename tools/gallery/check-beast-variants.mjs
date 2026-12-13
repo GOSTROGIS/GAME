@@ -93,6 +93,11 @@ try {
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
         armistice_giant:['Dead gold','Faded armistice linen','Gilt thread','Untwisted flax','Red binding'],
+        heel_crab:['Oldest step','Chalk','Tarsal pit','Marrow','Black socket','Lashing'],
+        hymn_eel:['Tarnished aureole','Mother of pearl','Gullet','Psallite','Plainsong'],
+        stonejaw_vixen:['Basalt iris','Inlaid quartz','Flint tooth','Coal socket','Damp nose','Stone dust'],
+        rime_ferret:['Meltwater','Snowsky','Ice edge','Marrow core','Glacial bone','Cornea','Quartz','Nostril','Gorge','Brown iris'],
+        prism_larva:['Prism shadow','Prism glint','Prism pane 0','Prism pane 1','Prism pane 2','Prism pane 3','Prism pane 4','Prism pane 5','Prism pane 6','Prism bloom 0','Prism bloom 1','Prism bloom 2','Prism bloom 3','Prism bloom 4','Prism bloom 5','Prism bloom 6'],
         brackish_mimic:['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
         ash_tenant:['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
         cairn_maggot:['Coal vein','Quartz','Beak','Crevice'],

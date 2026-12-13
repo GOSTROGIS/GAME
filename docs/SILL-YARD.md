@@ -792,6 +792,58 @@ Liria sent the cord back to Harlowe with two new knots, both dripping seawater. 
 
 Leave the lane as Liria brings her fists together. The two wet knots snap outward on frame 43.
 
+## The seventh lamp
+
+Six encounters trace the road from Hearthmere to the cairns. Each study links to the full attack and four angles on the playable model.
+
+### Enoch Vale
+
+[Strike](animation/enoch-last-lamplighter.gif) · [Four views](../site/model-catalog/views/cast-enoch_last_lamplighter.webp) · [Face study](enoch-last-lamplighter-face.jpg)
+
+Enoch drew his ladder through the six streets of Hearthmere. At the seventh lamp he stopped. Six little fingers on the other side of the glass had drawn a map of the Graven March in the soot. He copied it on the back of his abandonment list.
+
+Enoch raises the lamp. Step sideways before the six shutters open. Contact falls on frame 39 at 24 fps.
+
+### Heel Crab
+
+[Strike](animation/heel-crab.gif) · [Four views](../site/model-catalog/views/bestiary-heel_crab.webp)
+
+The map began with a single footprint. Each night a crab came out from under the stones to eat it. Enoch set down a sheet of wet clay. In the morning a pilgrim’s bare heel had left the same mark there, pointed toward Dunmire.
+
+The oldest footprint fills with white dust. Leave the print before the claws close. Contact falls on frame 46 at 24 fps.
+
+### Hymn Eel
+
+[Strike](animation/hymn-eel.gif) · [Four views](../site/model-catalog/views/bestiary-hymn_eel.webp)
+
+In the drowned parish Enoch heard the pilgrim singing through a mouthful of silver fish. Where the hymn should have ended, a voice asked for the last line back. A small set of teeth had bitten the words clean off the memorial stone.
+
+The hands spread and the chant rises. Sidestep as the silver threads sweep down. Contact falls on frame 43 at 24 fps.
+
+### Stonejaw Vixen
+
+[Strike](animation/stonejaw-vixen.gif) · [Four views](../site/model-catalog/views/bestiary-stonejaw_vixen.webp)
+
+A vixen cracked the stone to taste the pilgrim’s last summer. The memory came back so warm that the frost beneath the cairn began to drip. Something white moved in the opening.
+
+The vixen turns toward a borrowed voice. Dodge across the rising stone dust as her jaws open. Contact falls on frame 41 at 24 fps.
+
+### Rime Ferret
+
+[Strike](animation/rime-ferret.gif) · [Four views](../site/model-catalog/views/bestiary-rime_ferret.webp)
+
+The ferret carried the last drop of thaw between its teeth. Enoch held out the black lamp and let the drop fall through a shutter. In Hearthmere a woman hung her washing across a seventh street she had forgotten was there.
+
+The bead rattles as the ferret backs away. Sidestep when its ears flatten. Contact falls on frame 40 at 24 fps.
+
+### Prism Larva
+
+[Strike](animation/prism-larva.gif) · [Four views](../site/model-catalog/views/bestiary-prism_larva.webp)
+
+At the far end of the washing line, seven pools of light crept over the linen. Inside a glasswood grub from Cinderward six shadows were pounding against six little doors. Enoch closed the shutters. The seventh shadow kept walking.
+
+The dark band dips before the jaws surge. Step sideways across the line of light. Contact falls on frame 42 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -626,6 +626,17 @@
       "Yield": 40
     }
   },
+  "f1b6da614767554ddf7abacdcafdc6e77bad3a5d5ff7e0fed3fb6cf5c2ae98fe": {
+    "key": "bestiary/heel_crab",
+    "frames": {
+      "Idle": 112,
+      "Move": 44,
+      "Attack": 88,
+      "Hit": 24,
+      "Victory": 86,
+      "Yield": 68
+    }
+  },
   "9668766475cf578dbaee8074f3da9ee4bb460c10f56764e8391a3a1840440d8f": {
     "key": "bestiary/hull_rasp",
     "frames": {
@@ -635,6 +646,17 @@
       "Hit": 18,
       "Victory": 64,
       "Yield": 50
+    }
+  },
+  "567404f6bb097dc6a529421dab58e34b1f0cc4e2f7b02db051669fd416487dd2": {
+    "key": "bestiary/hymn_eel",
+    "frames": {
+      "Idle": 116,
+      "Move": 44,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 96,
+      "Yield": 78
     }
   },
   "d99002fc88ff2263d85efebc53b2d18b7e5ee3c5ecbb4706f4554c8d35e7bf69": {
@@ -967,6 +989,17 @@
       "Yield": 56
     }
   },
+  "e8771af658cae3c9d77eae2af06d8255aaa9c5a398bcb9ef573fa6fab8f9c3e9": {
+    "key": "bestiary/prism_larva",
+    "frames": {
+      "Idle": 96,
+      "Move": 42,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 84,
+      "Yield": 72
+    }
+  },
   "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a": {
     "key": "bestiary/pulley_widow",
     "frames": {
@@ -1020,6 +1053,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 49
+    }
+  },
+  "36ed1f7ca8045f0e41b8e11ddf7f9a9fd01697a2d147583990ecf276c34b66d8": {
+    "key": "bestiary/rime_ferret",
+    "frames": {
+      "Idle": 102,
+      "Move": 30,
+      "Attack": 72,
+      "Hit": 19,
+      "Victory": 83,
+      "Yield": 54
     }
   },
   "e466176572fbd50735b3aa7f161ada09394825c0b4ece736c61b1d1730e3f665": {
@@ -1262,6 +1306,17 @@
       "Hit": 24,
       "Victory": 96,
       "Yield": 72
+    }
+  },
+  "7816db45d6c737d90a151ed8a47154bda6054c63073902cdaf9c7f9fb2c66ed7": {
+    "key": "bestiary/stonejaw_vixen",
+    "frames": {
+      "Idle": 114,
+      "Move": 38,
+      "Attack": 78,
+      "Hit": 22,
+      "Victory": 92,
+      "Yield": 76
     }
   },
   "c1e53eace0aa9705afa3a75172586cff849fc4e99d6328c87dac78ce252f8999": {
@@ -1955,6 +2010,17 @@
       "Hit": 17,
       "Victory": 76,
       "Yield": 60
+    }
+  },
+  "2bbc1985305720ca76f2566170e5e6ab62da3c59f74267470d5711e52db99a76": {
+    "key": "cast/enoch_last_lamplighter",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 80,
+      "Hit": 24,
+      "Victory": 104,
+      "Yield": 84
     }
   },
   "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d": {

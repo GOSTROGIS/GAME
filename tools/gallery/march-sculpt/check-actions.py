@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "prism_larva": (96, 42, 84, 24, 84, 72),
+    "rime_ferret": (102, 30, 72, 19, 83, 54),
+    "stonejaw_vixen": (114, 38, 78, 22, 92, 76),
+    "hymn_eel": (116, 44, 84, 24, 96, 78),
+    "heel_crab": (112, 44, 88, 24, 86, 68),
+    "enoch_last_lamplighter": (114, 44, 80, 24, 104, 84),
     "liria_whelp": (107, 44, 80, 21, 97, 76),
     "harlowe_nitt": (116, 46, 80, 24, 96, 82),
     "bessie_surl": (118, 48, 82, 25, 102, 84),
@@ -409,6 +415,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "prism_larva",
+    "rime_ferret",
+    "stonejaw_vixen",
+    "heel_crab",
+    "enoch_last_lamplighter",
     "liria_whelp",
     "harlowe_nitt",
     "bessie_surl",
@@ -764,6 +775,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "hymn_eel",
     "the_lord_of_the_minute",
     "drowned_deacon",
     "mist_hare",
@@ -1136,6 +1148,7 @@ def sample(frame):
                 ), (name, frame, grounded_tips)
         assert low >= -0.001, (name, frame, low)
         if actor in (
+            "hymn_eel",
             "foghorn_wailer",
             "mildew_lantern",
             "bell_dust_bat",
@@ -1509,6 +1522,117 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "prism_larva":
+        assert {f"Shadow.{i}" for i in range(7)} <= moving
+        if name == "Attack":
+
+            def depth_prism(frame):
+                return np.array(frame["Head"]).reshape(4, 4)[1, 3]
+
+            assert depth_prism(frames[42]) < depth_prism(frames[0]) - 0.45
+
+    if actor == "rime_ferret":
+
+        def ferret(joint):
+            return np.array([f[joint] for f in frames]).reshape(-1, 4, 4)
+
+        # The meltwater bead hangs from the jaw through the charge and recoil.
+        pin = np.linalg.inv(ferret("Jaw")) @ ferret("Melt")
+        assert np.max(np.ptp(pin[:, :3, 3], axis=0)) < 0.0001
+        assert "Melt" in moving
+        brush = [ferret(f"Brush.{j}")[:, :3, 3] for j in range(7)]
+        for a, b in zip(brush, brush[1:]):
+            assert np.ptp(np.linalg.norm(a - b, axis=1)) < 0.0001
+        if name == "Attack":
+            tip = ferret("Melt")[:, :3, 3]
+            print("Rime contact", tip[40], flush=True)
+            assert tip[16, 1] > tip[0, 1] + 0.2
+            assert tip[40, 1] < -2.24 and abs(tip[40, 0]) < 0.04
+            for s in (-1, 1):
+                for axis in ("Rear", "Fore"):
+                    assert np.ptp(ferret(f"{axis}.{s}.Paw")[23:41, 2, 3]) > 0.078
+
+    if actor == "stonejaw_vixen":
+
+        def vixen_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Brush.6", "Ear.1", "Jaw"} <= moving
+        if name == "Attack":
+            a = vixen_track("Head")
+            b = vixen_track("Jaw")
+            gape = np.linalg.inv(a) @ b
+            assert np.linalg.norm(gape[32, :3, :3] - gape[41, :3, :3]) > 0.71
+            assert np.linalg.norm(vixen_track("Echo.1")[39, :3, 1]) > 0.4
+            assert vixen_track("Fore.-1.Paw")[41, 1, 3] < -1.14
+
+    if actor == "hymn_eel":
+
+        def eel_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Halo", "Song.5", "Tail.12", "Hand.-1", "Veil.1"} <= moving
+        for parent, child in [
+            ("Head", "Halo"),
+            ("Forearm.1", "Veil.1"),
+            ("Tail.11", "Tail.12"),
+            ("Song.4", "Song.5"),
+        ]:
+            local = np.linalg.inv(eel_track(parent)) @ eel_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(local[:, :3, :3], axis=0).max() > 0.01
+        if name == "Attack":
+            tip = eel_track("Song.5")[:, :3, 3]
+            assert tip[:, 1].argmin() == 43
+            assert (
+                abs(tip[43, 0]) < 0.08 and tip[43, 1] < -2.2 and 1.2 < tip[43, 2] < 1.25
+            )
+            assert tip[26, 2] > 2.3
+            for side in [-1, 1]:
+                hand = eel_track(f"Hand.{side}")[:, 1, 3]
+                assert hand[43] < -1.10
+
+    if actor == "heel_crab":
+
+        def heel_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        toes = [heel_track(f"Toe.{i}.{s}.Tip") for i in range(12) for s in (-1, 1)]
+        ground = np.array([abs(toe[:, 2, 3] - 0.147) < 0.0001 for toe in toes])
+        assert ground.sum(axis=0).min() >= 8
+        if name == "Attack":
+            for toe in toes:
+                assert np.ptp(toe[42:53, :3, 3], axis=0).max() < 0.0001
+            for s in (-1, 1):
+                claw = heel_track(f"Pincer.{s}")
+                assert np.max(abs(claw[46, :3, 3] - [s * 0.225, -1.77, 0.166])) < 0.001
+            dust = heel_track("Dust")
+            assert np.max(abs(dust[46, :3, 3] - [0, -2.11, 0.014])) < 0.001
+            assert np.linalg.norm(dust[46, :3, 0]) > 0.99
+            assert np.linalg.norm(dust[42, :3, 0]) < 0.001
+
+    if actor == "enoch_last_lamplighter":
+        assert {
+            "Ladder",
+            "Lantern",
+            "Satchel",
+            "Tail.1",
+            *[f"Oracle.{i}" for i in range(6)],
+            *[f"Shutter.{i}" for i in range(6)],
+        } <= moving
+
+        def enoch_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Ladder"), ("Hand.1", "Lantern")]:
+            hold = np.linalg.inv(enoch_track(hand)) @ enoch_track(prop)
+            assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = enoch_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert enoch_track("Shutter.3")[:, 1, 3].argmin() == 39
+
     if actor == "liria_whelp":
         assert {"Cord.8", "Tin", "Shawl", "Charm.1"} <= moving
 
@@ -1607,15 +1731,18 @@ for name, count in timings.items():
         # The two grazes alternate. Both hands lead together on the third beat.
         def husk_track(part):
             return np.array([f[part] for f in frames]).reshape(-1, 4, 4)
+
         for side, graze in ((-1, 25), (1, 32)):
             hand = husk_track(f"Hand.{side}")
             other = husk_track(f"Hand.{-side}")
-            assert hand[graze, 1, 3] < other[graze, 1, 3] - .3
-            assert hand[41, 1, 3] < -.8 and abs(hand[41, 0, 3]) < .3
+            assert hand[graze, 1, 3] < other[graze, 1, 3] - 0.3
+            assert hand[41, 1, 3] < -0.8 and abs(hand[41, 0, 3]) < 0.3
             for parent, child in (("Forearm", "Drape"), ("Hand", "Fingers")):
-                joint = np.linalg.inv(husk_track(f"{parent}.{side}")) @ husk_track(f"{child}.{side}")
-                assert np.ptp(joint[:, :3, 3], axis=0).max() < .0001
-                assert np.ptp(joint[:, :3, :3], axis=0).max() > .4
+                joint = np.linalg.inv(husk_track(f"{parent}.{side}")) @ husk_track(
+                    f"{child}.{side}"
+                )
+                assert np.ptp(joint[:, :3, 3], axis=0).max() < 0.0001
+                assert np.ptp(joint[:, :3, :3], axis=0).max() > 0.4
     if actor == "reva_sinter":
 
         def reva_track(bone):

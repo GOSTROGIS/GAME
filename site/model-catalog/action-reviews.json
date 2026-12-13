@@ -2280,5 +2280,89 @@
       "combat": "2ea4bbc983fd6d53d7658d6902d34a1690efd5e1ceb0f5b3f3f2871313204111"
     },
     "sheetSha256": "e9b9ea0d96368c0f16526b254cc64a9b83bb8066a15e838f604d3e945c27ccdd"
+  },
+  "cast/enoch_last_lamplighter": {
+    "sha256": "2bbc1985305720ca76f2566170e5e6ab62da3c59f74267470d5711e52db99a76",
+    "portrait": "assets/characters/npcs/remaining-hands/enoch-last-lamplighter-v1.png",
+    "portraitSha256": "45572e07f55896c259f1b1185e66c39227399f19c7c627398c595b510459cb1e",
+    "silhouette": "The stitched peak sits just above Enoch’s brows. His bare fingers wrap the ash ladder rail between the rungs. The black lamp hangs by an open bail. Six thin fingers press out as the shutters lift.",
+    "rear": "Swept grey curls clear the raised scarf. A leather satchel strap crosses the short rain cape and seven studs mark his round. Split coat tails swing from separate hip joints above the laced boots.",
+    "views": {
+      "study": "d674647ee773d8c33d7e6a4c71d1cbfad167ba9813c1882c700a2ac514ed225e",
+      "side": "15a5b154e566f010e6e0c8adbeab90f18a9b1e0a5c2e93f5706edf357a665e0e",
+      "rear": "05069b7f56e2c2aebfe0462849dba42757994f7f9cc0add72c7c6ba4d0885b60",
+      "combat": "dcbe806f5d3c4e048cf1440f49e031b460ca04223e8ea707d92fefa880af3c81"
+    },
+    "sheetSha256": "41bf13544f44b6a0322209c2d0ac035eab6a4d9ebfc467c01e516e59ccf100fe"
+  },
+  "bestiary/heel_crab": {
+    "sha256": "f1b6da614767554ddf7abacdcafdc6e77bad3a5d5ff7e0fed3fb6cf5c2ae98fe",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/heel-crab-v1.png",
+    "portraitSha256": "7c4e4b1bc818ad6c3385c1289f8b0919a2d39eb2437a65dd607f43c4662eec76",
+    "silhouette": "Two weathered heel bones shelter the dark eyes. Twenty-four articulated toe joints fan out around the low belly. The pincers shut over a footprint filled with chalk.",
+    "rear": "Olive wrappings bind the paired heel bones. The larger prints alternate left and right while two smaller ones cross the trail.",
+    "views": {
+      "study": "6a25d6b063df54321f1a191dc8ca2d9e203503e59337bd39a96233226404bb70",
+      "side": "7c96900f4dc1f040205f981ba7ff3ed5fa216962334beec5f5f241c8c8f8613e",
+      "rear": "b241b5015d247d2d2653c40be2d74bc809b8fa0e92b9f6bc27bd7330bb45bff2",
+      "combat": "c1ca10e6c9a1d82e3b2176beaa1333f007e2d53f9aa92fe8a595a98dff6990ac"
+    },
+    "sheetSha256": "509925c6b17c7fd3697de81451dd7b21e28444a939d77ba7a0994a67034ac913"
+  },
+  "bestiary/hymn_eel": {
+    "sha256": "567404f6bb097dc6a529421dab58e34b1f0cc4e2f7b02db051669fd416487dd2",
+    "portrait": "assets/bestiary/forms/drowned-parish/hymn-eel-v1.png",
+    "portraitSha256": "65774dfae2b9e3231a7548d603b6f4fc8000ca5bd8138602266659dadd494515",
+    "silhouette": "A threefold thorn halo cups a chalk mask over the open bronze ribs. Thirty-one silver currents spill out of one dark mouth. They climb above the outstretched hands before the whole choir pitches forward.",
+    "rear": "The swimming coil turns behind the waist, crosses back under the left palm and returns toward the viewer. Twin rows of pearl-ringed pores follow the outside turn. The two sleeves split into eight separately fluted fin panels apiece.",
+    "views": {
+      "study": "76e10f82dab8a978238b5f4b2ce89c755a663593cb8dc1566ea8f0282869d5dd",
+      "side": "e41c51daca3091dc057fc99aec0782cd0df11071c0f6c8d5927ff846bef6e42d",
+      "rear": "49ca7eb1656a142fd74e4d8541e6c6e6a6a6b73d3af075c998f7f49d365e5446",
+      "combat": "9f4e46d0bb7d3f243e123682b67df995dee0fd42cd3b2c629f8916987d99c954"
+    },
+    "sheetSha256": "ab14fae2e0791b60d4e7beb3e6573fd1ccb7c81243179f9e20bb3637a369ce5d"
+  },
+  "bestiary/stonejaw_vixen": {
+    "sha256": "7816db45d6c737d90a151ed8a47154bda6054c63073902cdaf9c7f9fb2c66ed7",
+    "portrait": "assets/bestiary/forms/cairn-beasts/stonejaw-vixen-v1.png",
+    "portraitSha256": "a4353a62118142b07b15bf79eff1f5769dd95be81076ad9adaf1f593f5bf36f9",
+    "silhouette": "Interlocking slate plates taper towards a wet nose. The lower jaw hinges under two rows of stone teeth. High swept ears lean back into a ridge of dark fur.",
+    "rear": "Tufts run down the back into a seven-jointed brush. Among the fur, patches of lichen break the line of the bent hocks above four spread toes.",
+    "views": {
+      "study": "bb62274abe7fc5c3af66785c7d0ae3af37fd2f05ef9216736d68a67b0a1a695c",
+      "side": "56e6553d416c5af203a0ece6201242a6e3296ffc33d349cc16cceb73c26667ea",
+      "rear": "a848149fe51e44468d84630d50ae98d72f349424df92c3604e2c962ea02159f7",
+      "combat": "7c0b6cac7f893ba66f9343f45ffe74426fe76d8a680670e27aff750744550fad"
+    },
+    "sheetSha256": "fb3bf89831ce3d01b9169078f652d92ac233b9f04e1a354b4548801bb9febf73"
+  },
+  "bestiary/rime_ferret": {
+    "sha256": "36ed1f7ca8045f0e41b8e11ddf7f9a9fd01697a2d147583990ecf276c34b66d8",
+    "portrait": "assets/bestiary/forms/winter_marrow/rime-ferret-v1.png",
+    "portraitSha256": "727d58682f25b4c909581a4c1172f1b67701354f2a6642438ffc9c924f7f9974",
+    "silhouette": "A clear bead hangs beneath the paired whisker pads. The animal rattles it against the jaw, backs half a pace and crosses the snow in two low bounds.",
+    "rear": "Twelve forked blue bones follow the dip in the back from the high rump to the shoulders. The brush curves around the left haunch and tapers to a white tip.",
+    "views": {
+      "study": "88727dbfccc59441e68b9fa57868cd48ff13431e66cc18793ce2f1ce25cfab99",
+      "side": "aa616326403b7a148b12e36a4e0b3f751191c5140de1bc3138e34f81fcc4bc2a",
+      "rear": "61be245c299dec508c5d8570d8e8261e5ed80d8a2e0f73998d1c61a07b33a7bf",
+      "combat": "7427d3e87598d9e2699fb95dcdc0e922113a0788855e68be655e031b222869fa"
+    },
+    "sheetSha256": "b717216c33d4bf70dbdf666111ea8a013b1065a243a35ed74e2b9b627f4fd82b"
+  },
+  "bestiary/prism_larva": {
+    "sha256": "e8771af658cae3c9d77eae2af06d8255aaa9c5a398bcb9ef573fa6fab8f9c3e9",
+    "portrait": "assets/bestiary/forms/glasswood/prism-larva-v7.png",
+    "portraitSha256": "e7de80ca80c3d491e813572fc87f4513bbad98a32a22ab16c9fa09355211803d",
+    "silhouette": "A brass lattice runs down the black mask to the narrow point between two hook jaws. Seven vaulted windows travel on fourteen spurred legs. A curled shadow stirs separately behind each pane.",
+    "rear": "The violet arch closes over a fluted tail shield. Rows of gold thorns trace the diminishing vaults back toward the highest amber arch.",
+    "views": {
+      "study": "15b94e2e060286fd0ab9ae8c0c9c5c9118c82f3b37853d173db33fc9a834f711",
+      "side": "51650636c5ac43dd822d10a8f1e749e2f5711751ece84f58b851c059c4b77266",
+      "rear": "9755c7d931ee454062e01a7cc176064ee86cc909c94e7feede178b3ded4b0624",
+      "combat": "cd0f1b43115bc3e2c421f439fa90d781be10e62b1c9f441959aae7106122abb5"
+    },
+    "sheetSha256": "a264bf5a0bd3f87144ba075f8595e0938a24868333c98ad310000edb4f62723e"
   }
 }

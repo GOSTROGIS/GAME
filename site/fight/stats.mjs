@@ -19,7 +19,8 @@ const fieldForms = {
   heron:'folio_heron candlewake_crane',
   marten:'dripping_marten',
   pike:'ferry_pike',
-  otter:'rime_ferret', boar:'tithe_sow sleet_tusker lintel_sow oathstone_boar',
+  ferret:'rime_ferret', stonejaw:'stonejaw_vixen',
+  boar:'tithe_sow sleet_tusker lintel_sow oathstone_boar',
   cicada:'choir_cicada',
   beetle:'yardling clasp_burr pew_auger shard_tick mirror_beetle furnace_louse charm_mite',
   bison:'pace_ox ironroot_auroch lichen_back sump_ox', courser:'falsewater_camel',
@@ -31,9 +32,9 @@ const fieldForms = {
   moth:'quench_dancer vitrifier razorwing_moth urn_moth',
   snail:'rasp_snail grainshell keelseed compass_slug', nautilus:'escapement_nautilus',
   badger:'snuffcap halo_mole', octopus:'capstan_octopus silhouette_press',
-  rat:'warp_shrew marrow_mouse finger_mice', fox:'graft_fox stonejaw_vixen barrow_listener',
+  rat:'warp_shrew marrow_mouse finger_mice', fox:'graft_fox barrow_listener',
   hound:'recess_hound cairn_hound graveheat_matron flint_pelt',
-  cat:'flue_lynx sapmirror_lynx', worm:'cairn_maggot prism_larva rope_larva',
+  cat:'flue_lynx sapmirror_lynx', worm:'cairn_maggot rope_larva', prism:'prism_larva',
   leech:'pearl_lamprey', centipede:'reliquary_millipede draft_taster',
   // The early bestiary's silhouette tags describe whole families. Use the
   // painted body and notes to distinguish a transformed creature from a
@@ -116,6 +117,10 @@ rate('stag courser',2,0,4,4);
 rate('badger',1,1,1,1);
 rate('hound wolf cat',0,0,4,2);
 rate('fox otter marten',-1,0,4,-1);
+// A low spine of blue bone protects the ferret without slowing its rush.
+// The vixen carries most of her weight in a plated, stone-cracking jaw.
+rate('ferret',-2,1,5,-2);
+rate('stonejaw',0,1,3,2);
 rate('rat hare',-3,0,5,-4);
 rate('bird crow bat',-3,0,4,-2);
 rate('heron crane',-1,0,3,1);
@@ -123,6 +128,8 @@ rate('wasp moth',-4,0,4,-3);
 rate('spider mantis',-2,1,3,0);
 rate('leech lamprey worm',-2,0,-1,-1);
 rate('snake adder eel pike',-2,0,3,2);
+// Thin glass rings protect the seven shadows, but their weight slows the crawl.
+rate('prism',-1,2,-1,1);
 rate('toad lizard',0,1,2,0);
 rate('crocodile',3,2,1,4);
 rate('jellyfish wraith',-3,0,0,3);

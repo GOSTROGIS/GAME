@@ -7,7 +7,30 @@ import frontier from '../../packages/content/src/frontier-bestiary.json' with {t
 import catalog from '../../site/model-catalog/catalog.json' with {type:'json'};
 import {BESTIARY} from '../../packages/content/src/bestiary.data.js';
 import {attributes, baseRank, maxRank, battleStats, hasBeastVariants} from '../../site/fight/stats.mjs';
+import {disciplines} from '../../site/fight/disciplines.mjs';
 import {progression, allocate, cost} from '../../site/fight/growth.mjs';
+
+test('the seventh lamp encounters keep their own anatomy, disciplines and coat rules',()=>{
+  const enoch='enoch_last_lamplighter';
+  assert.equal(legacyProfiles[enoch].group,'cast');
+  assert.deepEqual(disciplines(enoch),['melee','ranged','magic']);
+  assert(!hasBeastVariants(enoch));
+  for(const [id,form,skills] of [
+    ['prism_larva','prism',['melee','magic']],
+    ['heel_crab','crab',['melee']],
+    ['hymn_eel','eel',['melee','magic']],
+    ['stonejaw_vixen','stonejaw',['melee']],
+    ['rime_ferret','ferret',['melee']]
+  ]){
+    assert.equal(legacyProfiles[id].group,'bestiary');
+    assert.equal(battleStats(id).anatomy.form,form);
+    assert.deepEqual(disciplines(id),skills);
+    assert(hasBeastVariants(id));
+  }
+  const fox=battleStats('stonejaw_vixen').anatomy;
+  const ferret=battleStats('rime_ferret').anatomy;
+  assert(fox.impact>ferret.impact&&fox.agility<ferret.agility);
+});
 
 test('unspecialized legacy yard values are exact',()=>{
   for(const [id,hp,damage,speed] of [

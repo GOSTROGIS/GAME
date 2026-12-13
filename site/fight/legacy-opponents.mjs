@@ -782,6 +782,36 @@ export const legacyProfiles={
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],
     recovery:.78
   },
+  enoch_last_lamplighter:{
+    group:'cast',name:'Enoch Vale',region:'Hearthmere',
+    move:[39,2.43,0,2.36,'Enoch raises the lamp. Step sideways before the six shutters open.',.62],
+    recovery:.94
+  },
+  heel_crab:{
+    group:'bestiary',name:'Heel Crab',region:'Graven March',
+    move:[46,2.73,0,.808,'The oldest footprint fills with white dust. Leave the print before the claws close.',{radius:.62,engage:2.11}],
+    recovery:.94
+  },
+  hymn_eel:{
+    group:'bestiary',name:'Hymn Eel',region:'Dunmire',
+    move:[43, 2.82, 0, 2.25, 'The hands spread and the chant rises. Sidestep as the silver threads sweep down.', .58],
+    recovery:.94
+  },
+  stonejaw_vixen:{
+    group:'bestiary',name:'Stonejaw Vixen',region:'Graven March',
+    move:[41, 1.88, 0, 1.64, 'The vixen turns toward a borrowed voice. Dodge across the rising stone dust as her jaws open.', .57],
+    recovery:1.03
+  },
+  rime_ferret:{
+    group:'bestiary',name:'Rime Ferret',region:'Graven March',
+    move:[40,2.36,0,.85,'The bead rattles as the ferret backs away. Sidestep when its ears flatten.',.43],
+    recovery:.87
+  },
+  prism_larva:{
+    group:'bestiary',name:'Prism Larva',region:'Cinderward',
+    move:[42,2.41,0,1.24,'The dark band dips before the jaws surge. Step sideways across the line of light.',.54],
+    recovery:.94
+  },
   brackish_mimic:{
     group:'bestiary',name:'Brackish Mimic',region:'Veil Coast',
     move:[42,2.84,0,2.66,'Foam climbs its back. Step out of the forked shadow.',.54],

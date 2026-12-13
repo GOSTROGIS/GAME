@@ -198,6 +198,11 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 const warningMaterials = {
   'Worn olive velvet': ['Dead gold','Faded armistice linen','Gilt thread','Untwisted flax','Red binding'],
+  'Ossuary heel': ['Oldest step','Chalk','Tarsal pit','Marrow','Black socket','Lashing'],
+  'Parish • drowned silk': ['Tarnished aureole','Mother of pearl','Gullet','Psallite','Plainsong'],
+  'Cairn pelt': ['Basalt iris','Inlaid quartz','Flint tooth','Coal socket','Damp nose','Stone dust'],
+  'Glacial bone': ['Meltwater','Snowsky','Ice edge','Marrow core','Glacial bone','Cornea','Quartz','Nostril','Gorge','Brown iris'],
+  'Prism pane 0': ['Prism shadow','Prism glint','Prism pane 0','Prism pane 1','Prism pane 2','Prism pane 3','Prism pane 4','Prism pane 5','Prism pane 6','Prism bloom 0','Prism bloom 1','Prism bloom 2','Prism bloom 3','Prism bloom 4','Prism bloom 5','Prism bloom 6'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],

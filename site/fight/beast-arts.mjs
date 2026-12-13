@@ -7,7 +7,7 @@ import { disciplines } from './disciplines.mjs';
 // roll raises the right wing. GLTFLoader strips Blender's dots from bone names.
 const fliers=new Set(['bird','crow','heron','crane','moth','cicada','wasp','bat','ray']);
 const horns=new Set(['stag','ram','ibex','bellwether','bison','boar']);
-const coils=new Set(['eel','snake','adder','worm','lamprey','leech','centipede']);
+const coils=new Set(['eel','prism','snake','adder','worm','lamprey','leech','centipede']);
 const claws=new Set(['crab','mantis','scorpion','spider']);
 const casters=new Set(['wraith','hexapod','font','reeds','rope','bastion','relic','golem','paired']);
 // Measured on low-slung skins. The jamb lizard’s tail alone spans
@@ -46,6 +46,7 @@ function bind(model,yaw,form){
       (form==='moth'&&/^fan-?10$/.test(n))))part='wing';
     else if(claws.has(form)&&/^(hingearm|fararm|pincer|(palp|arm|palm)-?1)$/.test(n))part='claw';
     else if(casters.has(form)&&/^(arm|arm[01]0|(arm|shoulder)-?1)$/.test(n))part='arm';
+    else if(form==='prism'&&/^shadow[0-6]$/.test(n))part='shadow';
     else if(/^(halo|bell|chimes|grate|lantern|clapper|spindle|loom|sting|crown)$/.test(n))part='focus';
     else if(/^(tail|tail0|abdomen|gaster)$/.test(n))part='tail';
     else if(/^(tendril|veil|pipe)-?\d+$/.test(n))part='fringe';
@@ -54,7 +55,7 @@ function bind(model,yaw,form){
     // This keeps a mirrored wing and a forwards-pointing neck independent of
     // Blender bone roll and the mesh’s original angle on the turntable.
     const basis=bone.parent.getWorldQuaternion(new Quaternion()).invert().multiply(facing);
-    bindings.set(bone.name+'.quaternion',{part,side,rest:bone.quaternion,basis,inverse:basis.clone().invert()});
+    bindings.set(bone.name+'.quaternion',{part,side,band:part==='shadow'?Number(n.at(-1)):undefined,rest:bone.quaternion,basis,inverse:basis.clone().invert()});
   }
   return bindings;
 }
@@ -66,7 +67,7 @@ function wave(t,start,peak,end){
   const u=t<=peak?(t-start)/(peak-start):(end-t)/(end-peak);
   return u*u*(3-2*u);
 }
-function motion(name,body,t,{part,side:s}){
+function motion(name,body,t,{part,side:s,band}){
   const {form,mass}=body;
   const wind=wave(t,0,1/3,.5),hit=wave(t,1/3,.5,2/3);
   const echo=wave(t,.5,2/3,1),breath=.5-.5*Math.cos(2*Math.PI*t);
@@ -105,7 +106,7 @@ function motion(name,body,t,{part,side:s}){
   }
   // A long muzzle cannot bow as far as a raised neck. These animals
   // guard sideways and spit upwards to clear the stone under the jaw.
-  if(['crocodile','brassLizard','otter','lizard','beetle'].includes(form)){
+  if(['crocodile','brassLizard','otter','ferret','stonejaw','lizard','beetle'].includes(form)){
     if(name==='Guard'){turn+=pitch*.72;pitch=-pitch*.3;}
     if(name==='Dart'){pitch-=hit*26;bite*=.6;}
   }
@@ -117,6 +118,14 @@ function motion(name,body,t,{part,side:s}){
     case 'wing':return [pitch*.25,-s*spread*.5,s*(form==='ray'?Math.abs(spread):spread)];
     case 'claw':return [-reach*.7,-s*reach*.75,s*turn];
     case 'arm':return [-reach,s*turn,s*spread*.65];
+    case 'shadow':{
+      // Keep the original lunge intact. For Sigil a ripple travels from
+      // the first window to the last, crossing the centre at contact.
+      if(name==='Crush')return [0,0,0];
+      if(name==='Guard')return [0,0,breath*(band%2?-3:3)];
+      const peak=.25+band/12;
+      return [0,0,(band%2?-1:1)*36*wave(t,peak-.23,peak,peak+.23)];
+    }
     case 'focus':return [-pitch*.6,spread,turn];
     case 'tail':return [0,turn*.6,0];
     case 'fringe':return [pitch*.3,turn,-s*spread*.5];
