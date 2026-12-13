@@ -1,0 +1,50 @@
+{
+  "sha256": "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495",
+  "joint": "Glove",
+  "stats": {
+    "Attack": [
+      14405,
+      13774,
+      12788,
+      9167
+    ],
+    "Hit": [
+      14383,
+      13623,
+      11612,
+      7583
+    ],
+    "Idle": [
+      11839,
+      12681,
+      12994,
+      11490
+    ],
+    "Move": [
+      13125,
+      13427,
+      13158,
+      13691
+    ],
+    "Victory": [
+      12867,
+      13127,
+      12813,
+      11319
+    ],
+    "Yield": [
+      12120,
+      13775,
+      14260,
+      14696
+    ]
+  },
+  "bones": 52,
+  "meshes": 19,
+  "sampledVertices": 50863,
+  "movedVertices": 18111,
+  "peakTravelInModelDiagonals": 0.05574098002192749,
+  "changedPixels": 2602,
+  "modelPixels": 14746,
+  "animationClips": 6
+}

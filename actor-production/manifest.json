@@ -44773,6 +44773,42 @@
     "work/actor-drafts/register/oris_clegg/courtyard/submission.json": {
       "bytes": 805,
       "sha256": "261130541f0d313789522f6468b8dcc663ecd388b89b3a624f6e63cecae48c94"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/model.glb": {
+      "bytes": 14378912,
+      "sha256": "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/review.json": {
+      "bytes": 375,
+      "sha256": "f78caf3a711670ed204a8cbe607bb052da974178691ea3ab6952aafa419b05c8"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "87f9f699fccaa3e982036ee4909ecd9777e6045a930289d738b352f1f74e27be"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/clips.json": {
+      "bytes": 765,
+      "sha256": "cbbef267aba61d9cfc55722bb3eddf1a20508a9a805009e5c8a3e81990e793aa"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/front.webp": {
+      "bytes": 79514,
+      "sha256": "6ed78596d19b819b2dabf33ac1407a64e3ff9619e3da2e980b2849ebf1fb0d7f"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/side.webp": {
+      "bytes": 74168,
+      "sha256": "63439a5467143623cbb188baa88b17038b7026c545278f0b12f06fc4a59bd3c8"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/rear.webp": {
+      "bytes": 76390,
+      "sha256": "90709e4f3a70638f87dd67a6244e4d22a989847e07414b7ec0fe2de3bf3056a1"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/combat.webp": {
+      "bytes": 76980,
+      "sha256": "2680200b8d9a37d2bc6426a2d077b74dc4af32f838ce6269debb37937dd3677e"
+    },
+    "work/actor-drafts/register/gorath_of_the_glove/courtyard/submission.json": {
+      "bytes": 842,
+      "sha256": "04eed688f6174286cb583fa4504151c1b42febaab213f1059cc8ce56ecfa2a41"
     }
   }
 }
