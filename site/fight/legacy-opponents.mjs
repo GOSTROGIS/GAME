@@ -269,6 +269,19 @@ export const legacyProfiles={
     move:[48, 2.50, -19, 2.23, 'The iron weight rises. Leave the mark before its imprint falls.', {radius:.54, engage:1.96}],
     recovery:1.06
   },
+  choir_cicada:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Choir Cicada',region:'Hearthmere',
+    cone:{start:.93,halfWidth:.30,engage:2.21},
+    move:[43, 2.30, 0, 1.58, 'Two sacs swell in turn. Circle out of the dust when the first goes flat.', 1],
+    recovery:.66
+  },
+  sister_orra:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Sister Orra',region:'Hearthmere',
+    training:{vigor:1,endurance:2,strength:1,resolve:2,focus:4},
+    grazes:[[39,.4]], response:'Keep clear until the second note fades.',
+    move:[59, 2.85, 0, 3.22, 'The bellows open. Leave the lane for both notes.', .61],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

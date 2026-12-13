@@ -812,3 +812,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Maela Voss](../../../docs/animation/maela-voss.gif) | voss.py | Head and Ledger |
 | [Dessa Mirel](../../../docs/animation/dessa-mirel.gif) | dessa.py | Head and Measure |
+
+### A voice in the choir loft
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Choir Cicada](../../../docs/animation/choir-cicada.gif) | choircicada.py | Head and Sac.1 |
+| [Sister Orra](../../../docs/animation/sister-orra.gif) | orra.py | Head and Prow |

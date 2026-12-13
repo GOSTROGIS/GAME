@@ -1235,17 +1235,17 @@
     "sheetSha256": "4a7aded567c3cc3bfc280bd947b0d0542d54dea2ba85fade3cd58d69dd706361"
   },
   "cast/keir_cobb": {
-    "sha256": "09d522aa11ff3909ef3d74701653f60b7dba42e6104b7f928a0b589a5a29ce3a",
+    "sha256": "c760c887d36401ef8c12e6783f4115a22cee81a1123893d2c93b008926a25b6b",
     "portraitSha256": "b5e58133e542616b8dcccf8e2af344e3675aaffb44cee7176e7e7d94b94074f1",
-    "silhouette": "The short sideburns meet the beard above the scarf. Keir slips his glove free of the harness and lunges at 25.",
-    "rear": "Cross straps and buckles bind the insulated pannier. The load stays square against his spine as he turns.",
+    "silhouette": "The mittens fold around the shoulder straps.",
+    "rear": "Stitched repairs sit flush on the worn hide.",
     "views": {
-      "study": "91108b3df5127215c7ef9fc1439f474949abbaa3c12b84f8ae9724d6774af3fc",
-      "side": "06193d77847a528cdcf34ae429e61bfcc7a539053bc8f69585bafb49c84c0343",
-      "rear": "8b4c85463b4ce4a51efbcb643812158bc7937c944913954c60c3cee4d4c82be6",
-      "combat": "ebc60ecc393a2034357849935d6ff4aff3adacf4b2fa3c32e274418217dc3a96"
+      "study": "f023e00cfca5ca0067dfca4400c35b0dfed307cd20f5bc3f434de67dabadc692",
+      "side": "dc06db177effe8b6b23a131852f885b57e2e3da9fc1bfa74d3cf3df951c4c631",
+      "rear": "30689960e7cee4f08bb3b1b806737146ed9827c134b7a09aa468ba40a6c5badd",
+      "combat": "35819b3662ff17aa2137682d0a2c179613c46a03523d9bee7ff16185b54b34ae"
     },
-    "sheetSha256": "ab6a85bf76fab9721062fab5f4b630675d37c9f60ac29c2c0b72b0dcd6c5aa58"
+    "sheetSha256": "809e09eaa6ec0659e958f6b0fceefef14adf7147ea816cab038ad497f4a72d42"
   },
   "bestiary/ash_ladle_golem": {
     "sha256": "c1d6af47994046d33cb56e8f0b88348d45d934a28d93817cd9039e9b57323f2e",

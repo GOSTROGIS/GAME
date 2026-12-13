@@ -1583,6 +1583,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "choir_cicada":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.084, 0.326, (0.03, -0.033, 0.778), 2.671),
+                    (1.467, 0.147, (0, -0.019, 0.713), 2.844),
+                    (2.56, 0.252, (0, 0.031, 0.741), 2.536),
+                    (0.692, 0.307, (0, -0.021, 0.74), 2.73),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "sister_orra":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.018, 0.097, (0, 0.064, 0.948), 2.185),
+                    (1.536, 0.097, (0, 0.064, 0.948), 2.185),
+                    (3.38, 0.097, (0, 0.064, 0.948), 2.185),
+                    (-0.448, 0.153, (0, 0.064, 0.948), 2.185),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

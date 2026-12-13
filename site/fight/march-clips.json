@@ -2100,7 +2100,7 @@
       "Yield": 60
     }
   },
-  "09d522aa11ff3909ef3d74701653f60b7dba42e6104b7f928a0b589a5a29ce3a": {
+  "c760c887d36401ef8c12e6783f4115a22cee81a1123893d2c93b008926a25b6b": {
     "key": "cast/keir_cobb",
     "frames": {
       "Idle": 126,
@@ -2936,6 +2936,17 @@
       "Yield": 68
     }
   },
+  "e7cd32be9c31692e16d1aed0955b42eea9ec0edb9970845edf61cd51bf571146": {
+    "key": "register/choir_cicada",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 86,
+      "Hit": 22,
+      "Victory": 90,
+      "Yield": 66
+    }
+  },
   "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50": {
     "key": "register/dripping_marten",
     "frames": {
@@ -3044,6 +3055,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 74
+    }
+  },
+  "e054705c032944f0303826a93088e81e7984178f79a1376bdbbc09dcef9fbd8c": {
+    "key": "register/sister_orra",
+    "frames": {
+      "Idle": 112,
+      "Move": 50,
+      "Attack": 98,
+      "Hit": 22,
+      "Victory": 94,
+      "Yield": 76
     }
   },
   "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8": {

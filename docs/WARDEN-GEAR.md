@@ -172,6 +172,12 @@ Dessa keeps a spare set of keys on each shoulder. With the chain, keys and wards
 
 ![Dessa Mirel in both sets from the front and back, attacking and moving](dessa-gear.jpg)
 
+### [Sister Orra](https://gostrogis.github.io/GAME/fight/?player=sister_orra&opponent=knucklelatch)
+
+The red pleats on the breath veil follow the folds of Orra’s bellows. The veil, choir tabs and reed cuffs add 16 health and 4 damage at 14 load. The choir loft, organ guards and wind chests weigh 47.
+
+![Sister Orra in both sets from the front and back, attacking and moving](orra-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

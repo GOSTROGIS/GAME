@@ -198,6 +198,65 @@ for(const id of roster){
       assert.equal(wick.hp,wick.stats.hp-reed.stats.damage);
     }
   }
+  if(id==='choir_cicada'){
+    assert.deepEqual(move.cone,{start:.93,halfWidth:.30,engage:2.21});
+    // Across each end and the sloping sides, with both facing directions.
+    for(const controlled of [false,true])for(const [forward,side,hit] of [
+      [.92,0,false],[.94,.29,true],[.94,-.32,false],
+      [1.615,-.64,true],[1.615,.66,false],
+      [2.29,.98,true],[2.29,-1.01,false],[2.31,0,false]
+    ]){
+      const w=controlled?encounter(id,{playerId:id}):opening();
+      const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
+      if(controlled){
+        w.phase='playing';b.stats.speed=0;b.cooldown=10;
+        b.x=a.x+move.engage;b.z=a.z;
+        advance(w,1,{...neutral,attack:true});
+      }
+      b.x=a.x+(controlled?forward:side);
+      b.z=a.z+(controlled?side:-forward);
+      const hp=b.hp;
+      advance(w,107);assert.equal(b.hp,hp);
+      advance(w,1);assert.equal(b.hp,hp-(hit?a.stats.damage:0));
+    }
+    const close=opening();
+    close.enemy.clip='Idle';close.enemy.z=.75;
+    advance(close,1);
+    assert.equal(close.enemy.clip,'Move');
+    assert(close.enemy.z>.75);
+    advance(close,180);assert(close.player.hp<100);
+  }
+  if(id==='sister_orra'){
+    for(const controlled of [false,true])for(let mask=0;mask<4;mask++){
+      const w=controlled?encounter(id,{playerId:id}):opening();
+      const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
+      if(controlled){
+        w.phase='playing';b.stats.speed=0;b.cooldown=10;
+        b.x=a.x+move.engage;b.z=a.z;
+        advance(w,1,{...neutral,attack:true});
+      }
+      let hp=b.hp;
+      const first=Math.round(.4*a.stats.damage);
+      assert.deepEqual(a.strikes.map(s=>[s.time*24,s.damage]),[[39,first],[59,a.stats.damage-first]]);
+      for(const [i,strike] of a.strikes.entries()){
+        const contact=mask&(1<<i);
+        if(controlled)b.z=a.z+(contact?0:1);
+        else b.x=a.x+(contact?0:1);
+        while(a.age+1/60<strike.time)advance(w,1);
+        assert.equal(b.hp,hp);
+        advance(w,1);
+        if(contact)hp-=strike.damage;
+        assert.equal(b.hp,hp);
+        assert.equal(a.hitDone,i===1);
+      }
+    }
+    const w=opening();
+    advance(w,119);
+    advance(w,1,{...neutral,dodge:true,x:1});
+    advance(w,32);
+    assert.equal(w.enemy.strike,2);
+    assert.equal(w.player.hp,100-w.enemy.strikes[0].damage);
+  }
   if(id==='ferry_pike'){
     // Either side can miss either contact independently. The player can
     // also dodge between the bite and the second splash.

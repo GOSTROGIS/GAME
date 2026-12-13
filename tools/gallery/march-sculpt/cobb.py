@@ -739,6 +739,9 @@ for s, (a, k, h) in legs.items():
             reed[1],
             20,
         )
+hide = material("Glazed oxblood", (0.142, 0.027, 0.018))
+wear = material("Abraded hide", (0.289, 0.092, 0.056))
+welt = material("Welt", (0.071, 0.015, 0.009))
 for s, (a, e, w, h) in arms.items():
     sign = int(s)
     brush.bone = "Arm." + s
@@ -826,57 +829,142 @@ for s, (a, e, w, h) in arms.items():
         tube(lambda v: glove(u, v), 0.004, red, 32)
     repair(lambda u: glove(u, 0.188), 9, Z, reed[3])
     brush.bone = "Hand." + s
-    oval(w, 0.054 * X, 0.048 * Y, 0.049 * Z, red, 17)
+    oval(w, 0.049 * X, 0.047 * Y, 0.046 * Z, hide, 20)
+    # Bend one quilted leather shell around the loaded strap. The curled
+    # side narrows through the gap between palm and chest.
+    brush.bone = "Liner." + s
+    rows = [
+        (0.072, 0.009, -0.048, 0.041, 0.035),
+        (0.059, 0.019, -0.033, 0.042, 0.042),
+        (0.041, 0.027, -0.013, 0.035, 0.052),
+        (0.019, 0.032, -0.003, 0.029, 0.055),
+        (-0.009, 0.031, 0.002, 0.027, 0.054),
+        (-0.032, 0.024, 0.003, 0.023, 0.053),
+        (-0.047, 0.008, 0.001, 0.019, 0.052),
+        (-0.049, -0.014, -0.001, 0.017, 0.051),
+        (-0.037, -0.033, -0.003, 0.016, 0.05),
+        (-0.015, -0.038, -0.006, 0.015, 0.048),
+        (0.007, -0.037, -0.009, 0.013, 0.043),
+        (0.019, -0.036, -0.011, 0.001, 0.03),
+    ]
 
-    def mitt(u, v):
-        q = u * tau
-        return h + pt(
-            0.016 * sign + 0.062 * cos(q) * sin(v * pi) - 0.019 * sign * cos(v * pi),
-            0.026 + 0.036 * sin(q) * sin(v * pi),
-            0.061 * cos(v * pi),
+    def bend(t):
+        x = max(0, min(1, t)) * (len(rows) - 1)
+        k = min(int(x), len(rows) - 2)
+        f = x - k
+        return tuple(
+            0.5
+            * (
+                2 * b
+                + (-a + c) * f
+                + (2 * a - 5 * b + 4 * c - d) * f * f
+                + (-a + 3 * b - 3 * c + d) * f**3
+            )
+            for a, b, c, d in zip(
+                rows[max(0, k - 1)],
+                rows[k],
+                rows[k + 1],
+                rows[min(k + 2, len(rows) - 1)],
+            )
+        )
+
+    def mitt(t, v):
+        x, y, z, r, hgt = bend(t)
+        pr = bend(t - 0.001)
+        nx = bend(t + 0.001)
+        normal = pt((nx[1] - pr[1]) * sign, pr[0] - nx[0], 0).normalized()
+        p = tau * v * sign
+
+        def flat(a):
+            return abs(a) ** 0.69 * (1 if a >= 0 else -1)
+
+        ripple = (
+            0.0014 * sin(6 * p + 17 * t)
+            + 0.00084 * sin(37 * t - 4 * p)
+            + 0.0015 * sin(flat(sin(p)) * 12.57) * smooth((t - 0.19) / 0.27)
+        )
+        return (
+            h
+            + pt(sign * x, y, z + hgt * flat(sin(p)))
+            + normal * ((r + ripple) * flat(cos(p)))
         )
 
     patch(
-        "Padded palm",
-        mitt,
-        28,
-        20,
+        "Kiln mitt",
+        lambda t, v: mitt(t, 1 - v),
+        56,
+        40,
         front,
-        lambda u, v: (334 + 15 * cos(tau * u), 156 + 33 * v),
+        lambda t, v: (316 + 29 * t, 162 + 13 * sin(tau * v * sign)),
     )
-    repair(lambda v: mitt(0.25, 0.13 + 0.731 * v), 8, X, red)
-    for j, d in enumerate(digits):
-        brush.bone = d + "." + s
+    for edge in (-1, 1):
 
-        def finger(t):
-            q = 0.027 + 3.141 * t
-            return h + pt(
-                sign * (0.014 - 0.063 * sin(q)),
-                0.0 + 0.043 * cos(q),
-                0.036 - 0.024 * j - 0.008 * t,
+        def seam(t):
+            return mitt(t, edge * sign * 0.195)
+
+        tube(seam, 0.0027, welt, 43)
+        for k in range(14):
+            tube(
+                lambda t: mitt(
+                    (k + 0.22 + 0.49 * t) / 14, edge * sign * (0.172 + 0.041 * t)
+                )
+                + Z * edge * 0.0018 * sin(t * pi),
+                0.00119,
+                wear,
+                6,
+            )
+    for j in range(3):
+
+        def fold(t):
+            return mitt(
+                0.293 + 0.42 * t, sign * ((j - 1) * 0.057 + 0.014 * sin(4 * t + j))
             )
 
-        tube(finger, lambda t: 0.0169 - 0.004 * t, red, 17)
+        tube(fold, lambda t: 0.00138 * sin(t * pi), welt, 24)
+    # Scuffs and repairs sit on the knuckles and heel, away from the palm.
+    for i in range(21):
+        u = 0.137 + 0.368 * abs(sin(2.75 * i))
+        v = 0.131 * cos(i * 2.93)
         tube(
-            lambda t: finger(t) + pt(-0.002 * sign, 0.012 * cos(t * pi), 0.006),
-            0.0017,
-            oak,
-            16,
+            lambda t: mitt(
+                u + 0.021 * t, sign * (v + 0.013 * t + 0.004 * sin(7 * t + i))
+            ),
+            lambda t: 0.00159 * sin(t * pi),
+            wear,
+            6,
         )
-        for t in (0.29, 0.43, 0.64, 0.981):
-            bead(finger(t), 0.0161 - 0.003 * t, red)
+    tube(
+        lambda t: mitt(0.192 + 0.027 * sin(pi * t), sign * (-0.135 + 0.27 * t)),
+        0.0031,
+        welt,
+        27,
+    )
+    for j in range(8):
+        tube(
+            lambda t: mitt(0.152 + 0.108 * t, sign * (-0.121 + 0.033 * j + 0.009 * t))
+            + toward * 0.0017 * sin(pi * t),
+            0.00145,
+            wear,
+            9,
+        )
     brush.bone = "Thumb." + s
 
     def thumb(t):
         return h + pt(
-            sign * (0.054 - 0.068 * t),
-            -0.024 + 0.043 * t * t,
-            0.007 + 0.046 * sin(2.06 * t),
+            sign * (0.052 - 0.057 * t + 0.011 * sin(t * pi)),
+            -0.004 - 0.017 * sin(2.42 * t),
+            -0.019 + 0.064 * sin(t * 1.89),
         )
 
-    tube(thumb, lambda t: 0.024 - 0.005 * t, red)
-    bead(thumb(1), 0.018, red)
-    tube(lambda t: thumb(t) + Z * 0.018, 0.002, oak)
+    tube(thumb, lambda t: 0.026 - 0.008 * t, hide, 26)
+    bead(thumb(0), 0.026, hide)
+    oval(thumb(1), X * 0.019, Y * 0.017, Z * 0.017, hide, 16)
+    tube(
+        lambda t: thumb(t) + pt(sign * 0.003, 0.003, 0.023 - 0.006 * t),
+        0.0022,
+        wear,
+        16,
+    )
 # A broad carrying harness over each shoulder. Grip the near upright
 # between the padded palm and the curled ends of the four fingers.
 brush.bone = "Spine"
@@ -903,8 +991,8 @@ for s in (-1, 1):
         (0.174, -0.029, 1.561),
         (0.171, 0.073, 1.547),
         (0.161, 0.166, 1.491),
-        (0.161, 0.253, 1.383),
-        (0.164, 0.247, 1.313),
+        (0.161, 0.264, 1.383),
+        (0.164, 0.251, 1.313),
         (0.194, 0.199, 1.253),
         (0.254, 0.121, 1.171),
         (0.26, -0.022, 1.115),
@@ -915,9 +1003,10 @@ for s in (-1, 1):
     def sling(t, v):
         a, b, c = at(t, path)
         angle = smooth((t - 0.526) / 0.162) * pi / 2
+        tension = exp(-(((t - 0.479) / 0.074) ** 2))
         return pt(
-            s * (a + 0.032 * cos(angle) * (2 * v - 1)),
-            b,
+            s * (a + (0.032 - 0.012 * tension) * cos(angle) * (2 * v - 1)),
+            b + 0.006 * tension * cos(tau * v),
             c + 0.032 * sin(angle) * (2 * v - 1),
         )
 
@@ -933,6 +1022,14 @@ for s in (-1, 1):
         tube(lambda t: sling(t, v), 0.005, straw, 55)
     for v in (0.14, 0.86):
         tube(lambda t: sling(t, v), 0.0018, reed[2], 55)
+    for edge in (0.08, 0.92):
+        for k in range(15):
+            tube(
+                lambda u: sling(0.351 + 0.015 * (k + 0.58 * u), edge) + toward * 0.0028,
+                0.0013,
+                straw,
+                5,
+            )
     buckle(sling(0.337, 0.5) + toward * 0.006, 0.034 * X, pt(0, 0.022, -0.025))
     buckle(sling(0.754, 0.5) + X * s * 0.008, 0.034 * Z, 0.032 * Y)
     for i in range(6):
@@ -1060,6 +1157,27 @@ tube(
     reed[3],
 )
 finish(body, rig, None)
+# Transfer the padded finger pocket continuously to the four finger joints.
+for s, (_, _, _, h) in arms.items():
+    liner = body.vertex_groups["Liner." + s]
+    groups = [
+        body.vertex_groups.get(d + "." + s) or body.vertex_groups.new(name=d + "." + s)
+        for d in digits
+    ]
+    hand = body.vertex_groups["Hand." + s]
+    for vertex in body.data.vertices:
+        if not any(g.group == liner.index for g in vertex.groups):
+            continue
+        x, y, z = vertex.co - h
+        weight = smooth((0.03 - int(s) * x + 0.34 * y) / 0.065)
+        f = min(3, max(0, (0.035 - z) / 0.024))
+        if weight < 1:
+            hand.add([vertex.index], 1 - weight, "REPLACE")
+        for j, group in enumerate(groups):
+            w = weight * max(0, 1 - abs(f - j))
+            if w > 0:
+                group.add([vertex.index], w, "REPLACE")
+    body.vertex_groups.remove(liner)
 
 
 def pose(name, t, p, key, beat):

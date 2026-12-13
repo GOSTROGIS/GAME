@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "sister_orra": (112, 50, 98, 22, 94, 76),
+    "choir_cicada": (108, 40, 86, 22, 90, 66),
     "maela_voss": (94, 36, 68, 20, 96, 62),
     "dessa_mirel": (112, 42, 76, 24, 86, 72),
     "font_bearer": (106, 42, 82, 20, 84, 63),
@@ -310,6 +312,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "sister_orra",
+    "choir_cicada",
     "maela_voss",
     "dessa_mirel",
     "font_bearer",
@@ -1257,6 +1261,44 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "sister_orra" and name == "Attack":
+        for i, frame in enumerate((39, 59)):
+            pulse = np.array([f[f"Pulse.{i}"] for f in frames]).reshape(-1, 4, 4)
+            assert np.linalg.norm(pulse[frame, :3, 3] - [0, -1.37, 0.744]) < 0.0001
+            assert np.linalg.norm(pulse[frame, :3, 0]) > 0.925
+            for off in (frame - 13, frame + 7):
+                assert np.linalg.norm(pulse[off, :3, 0]) < 0.001
+
+    if actor == "choir_cicada":
+
+        def choir(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        def size(n):
+            return np.linalg.norm(choir(n)[:, :3, 0], axis=1)
+
+        for s in (-1, 1):
+            for i in range(3):
+                chain = np.array(
+                    [
+                        choir(f"{part}.{i}.{s}")[:, :3, 3]
+                        for part in ("Femur", "Tibia", "Tarsus")
+                    ]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        if name == "Attack":
+            left, right = size("Sac.-1"), size("Sac.1")
+            assert left[17] > 1.30 and right[17] < 1.01
+            assert left[33] < 0.57 and right[33] > 1.29
+            assert size("Choir.10")[33] < 0.011 and size("Choir.10")[43] > 79.9
+            assert abs(choir("Choir.10")[43, :3, 3] - [0, -2.30, 0.48]).max() < 0.09
+            assert np.max(np.abs(choir("Choir.0")[43, :2, 3] - [0, -0.93])) < 1e-4
+        else:
+            assert size("Choir.10").max() < 0.011
 
     if actor == "maela_voss":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

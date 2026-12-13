@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['vesca_shortcloth', {
+    house: 'ninth_hour',
+    alt: 'Vesca folds a length of shroud below her mourning collars. A black halo hangs between her raised knees.',
+  }],
+  ['pall_mole', {
+    house: 'ninth_hour',
+    alt: 'Rows of coffin lettering cover the pale forehead of a mole with velvet forearms and a pink star-shaped nose.',
+  }],
   ['the_lodger_in_brass', {
     house: 'ninth_hour',
     alt: 'A brass knob fills one eye socket of a grinning gaoler. His hands clutch the doorposts hinged to his belt.',

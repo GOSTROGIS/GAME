@@ -1,5 +1,5 @@
 {
-  "revision": "3eb13fc2875b078d5059c160583bb045267b9fc0",
+  "revision": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4663,7 +4663,8 @@
       "studio": {
         "commit": "65d09a57fe5cab6b5d7169104be002064ce18b49",
         "timestamp": 1797085624
-      }
+      },
+      "archiveRevision": "65d09a57fe5cab6b5d7169104be002064ce18b49"
     },
     "cast/ebin_yoke": {
       "model": "work/actor-drafts/cast/ebin_yoke/ebin-yoke.glb",
@@ -5448,15 +5449,14 @@
     },
     "cast/keir_cobb": {
       "model": "work/actor-drafts/cast/keir_cobb/keir-cobb.glb",
-      "bytes": 17388312,
-      "sha256": "09d522aa11ff3909ef3d74701653f60b7dba42e6104b7f928a0b589a5a29ce3a",
+      "bytes": 18193480,
+      "sha256": "c760c887d36401ef8c12e6783f4115a22cee81a1123893d2c93b008926a25b6b",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
-        "timestamp": 1797097423
-      },
-      "archiveRevision": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa"
+        "commit": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
+        "timestamp": 1797128414
+      }
     },
     "bestiary/ash_ladle_golem": {
       "model": "work/actor-drafts/bestiary/ash_ladle_golem/ash-ladle-golem.glb",
@@ -6987,6 +6987,28 @@
       "studio": {
         "commit": "eb70158bdcd36b403344d79e45e1071db458b498",
         "timestamp": 1797127571
+      }
+    },
+    "register/choir_cicada": {
+      "model": "work/actor-drafts/register/choir_cicada/courtyard/model.glb",
+      "sha256": "e7cd32be9c31692e16d1aed0955b42eea9ec0edb9970845edf61cd51bf571146",
+      "bytes": 9572756,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
+        "timestamp": 1797128414
+      }
+    },
+    "register/sister_orra": {
+      "model": "work/actor-drafts/register/sister_orra/courtyard/model.glb",
+      "sha256": "e054705c032944f0303826a93088e81e7984178f79a1376bdbbc09dcef9fbd8c",
+      "bytes": 13182736,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
+        "timestamp": 1797128414
       }
     }
   }

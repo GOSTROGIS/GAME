@@ -866,5 +866,33 @@
       "combat": "3a697453a97bc04cf0ce71b3523cc50e218cf70bac2443fd8ceb5b4be18f2317"
     },
     "sheetSha256": "b628b6ccf55172a2ee1afee4390fc6be8d0ed1f3ddcb15ccf5eefce5240174e0"
+  },
+  "register/choir_cicada": {
+    "sha256": "e7cd32be9c31692e16d1aed0955b42eea9ec0edb9970845edf61cd51bf571146",
+    "portrait": "site/factions/ninth_hour/choir_cicada.png",
+    "portraitSha256": "d3d28d498aea942cab8f4dffec3d97e30a3f119d37b81602a5a1bae06cfc73a4",
+    "silhouette": "Two red sacs flank the white mouth below the hem of a dark cloth hood. The eye highlights stand clear of the folds.",
+    "rear": "Hinges carry two curved shutters with a separate layer of gold tracery. A gap between them reveals the segmented body.",
+    "views": {
+      "study": "e017640ee644f0701644343a01037814fa1f5c4151cd4ca8991f68a8640436e6",
+      "side": "6eefac461de513f557b127227b3266fb80db3ac8440f92d993d0db80a2d3fa31",
+      "rear": "38c28f4fd2fdffc1cebe44683e8bc6f1ed9db101f6f320ed90d07584e1075f93",
+      "combat": "dfc1a149f943914a209e2ff2025ce04a85a22e0a8adec90f376618175bab504f"
+    },
+    "sheetSha256": "f1b6cc864dec576e87fe32734cd8064cbf06b51809251b2433fdc59abb7593ef"
+  },
+  "register/sister_orra": {
+    "sha256": "e054705c032944f0303826a93088e81e7984178f79a1376bdbbc09dcef9fbd8c",
+    "portrait": "site/factions/ninth_hour/sister_orra.png",
+    "portraitSha256": "ec86b54eadada09cdb7f7db10c26e1db351ec114d119f782a81fbf56651aa242",
+    "silhouette": "The seam of teeth opens on the chest between two folded sleeves. Brass tips stand out on the fingers.",
+    "rear": "Red bellows spread across the nimbus. The chains and lower ring clear the long train.",
+    "views": {
+      "study": "91baca9dae8599876759d6745b219ad20bcc89552272ed29a2336e66072640f6",
+      "side": "22d3e906492cf5ac1cbbd48ab43b851fb708f9bdcfc6f2a78dcacc38745e08cf",
+      "rear": "a0687b4674aaf7f1db6cde981f9aa9b9d2c85ab5708152debf075f754d2b0d67",
+      "combat": "1ad1ece3068bbe35385a2e498eadb319a18d6598ab2804754d4a5f26f491d48b"
+    },
+    "sheetSha256": "3b9a5d8660ae49d4098b4e44fe3088a6655cbc65dc2bbd5eb031fd1116aa10ce"
   }
 }

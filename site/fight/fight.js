@@ -270,6 +270,34 @@ async function boot(){
     };
   }
   const splitPlayer=splitWarning(true),splitEnemy=splitWarning(false);
+  function coneWarning(player){
+    const plane=new T.PlaneGeometry(1,1);
+    const dust=new T.Mesh(plane,new T.MeshBasicMaterial({
+      color:player?0x75b7fe:0xffbc58,transparent:true,opacity:.36,depthWrite:false,side:T.DoubleSide
+    }));
+    scene.add(dust);
+    let last;
+    return actor=>{
+      const {cone,reach,halfWidth,impact}=actor.stats;
+      dust.visible=!!cone&&actor.clip==='Attack'&&actor.age<impact+.19&&world.phase==='playing';
+      if(!dust.visible)return;
+      if(last!==actor.stats){
+        // Two cross sections. Keep the narrow end at the hood.
+        const p=plane.attributes.position;
+        for(const i of [0,1]){
+          const sign=i?1:-1;
+          p.setXYZ(i,sign*cone.halfWidth,0,cone.start);
+          p.setXYZ(i+2,sign*halfWidth,0,reach);
+        }
+        p.needsUpdate=true;
+        plane.computeBoundingSphere();
+        last=actor.stats;
+      }
+      dust.position.set(actor.x,player ? .044 : .039,actor.z);
+      dust.rotation.y=actor.angle;
+    };
+  }
+  const conePlayer=coneWarning(true),coneEnemy=coneWarning(false);
   const loader=new GLTFLoader();
   async function load(name,id,signal){
     const spec=fighters[name];
@@ -450,7 +478,8 @@ async function boot(){
     camera.position.set(midX,7.2,focusZ+8.9);camera.lookAt(midX,eyeHeight,focusZ);
     enemyWords(e,false);playerWords(p,true);
     splitPlayer(p);splitEnemy(e);
-    lane.visible=!e.stats.splitOffset&&!e.sentence?.broken&&!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
+    conePlayer(p);coneEnemy(e);
+    lane.visible=!e.stats.cone&&!e.stats.splitOffset&&!e.sentence?.broken&&!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
     if(lane.visible){
       // Flash the lane that just connected or missed, then reveal the next one.
       const last=e.strikes[e.strike-1];
@@ -469,7 +498,7 @@ async function boot(){
     const warning=(e.clip==='Attack'&&(e.strike>0||(heard&&e.age>=heard))?e.stats.response:null)
       ??e.stats.cue??(holy?'Last Absolution · leave the gold lane':'Claw winding up');
     const broken=e.sentence?.broken||p.sentence?.broken;
-    const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':(e.stats.splitOffset&&e.clip==='Attack'&&!e.hitDone)||lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
+    const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':((e.stats.cone||e.stats.splitOffset)&&e.clip==='Attack'&&!e.hitDone)||lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
     if(world.phase==='won'&&awarded!==world){
       awarded=world;marks=progression.award(world.opponent);

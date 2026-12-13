@@ -295,6 +295,23 @@ export const fittings=new Map([
       {id:'hinge',name:'Hinge guards',hp:4,damage:6,speed:-0.126,weight:13}
     ]}
   ]}],
+  ['sister_orra',{name:'Sister Orra',file:'orra-gear.glb',center:[0,1.501,.098],span:1.506,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Black habit'},
+      {id:'breath',name:'Breath veil',hp:7,damage:1,speed:0.081,weight:4},
+      {id:'loft',name:'Choir loft',hp:12,damage:2,speed:-0.063,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Black drapes'},
+      {id:'choral',name:'Choir tabs',hp:8,speed:0.136,weight:7},
+      {id:'pipes',name:'Organ guards',hp:24,damage:1,speed:-0.201,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bare wrists'},
+      {id:'reeds',name:'Reed cuffs',hp:1,damage:3,speed:0.064,weight:3},
+      {id:'wind',name:'Wind chests',hp:5,damage:6,speed:-0.133,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

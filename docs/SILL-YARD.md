@@ -364,6 +364,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-maela-voss.jpg) · [Player views](yard-maela-voss-players.jpg)
 
+## A voice in the choir loft
+
+[Choir Cicada](animation/choir-cicada.gif) · Watch the two red sacs under its hood. When the first collapses, circle past its shoulder before the dust spreads on frame 43.
+
+[Sister Orra](animation/sister-orra.gif) · The bellows open behind the veil. Leave the lane before frame 39 and stay out until the second note on frame 59.
+
+[Impact frames](yard-choir-cicada.jpg) · [Player views](yard-choir-cicada-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

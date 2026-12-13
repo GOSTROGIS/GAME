@@ -90,13 +90,19 @@ function attack(a,b){
   if(a.stats.circle)markLanding(a);
   if(a.stats.key==='bestiary/abbot_of_exact_words')a.sentence=sentence(b,a);
 }
+function inCone({cone,reach,halfWidth},forward,side){
+  if(forward<cone.start||forward>reach)return false;
+  const t=(forward-cone.start)/(reach-cone.start);
+  return Math.abs(side)<=cone.halfWidth+(halfWidth-cone.halfWidth)*t;
+}
 function impact(world,a,b){
   const {damage,offset}=a.strikes[a.strike++];
   a.hitDone=a.strike===a.strikes.length;
   const d=distance(a,b),alignment=((b.x-a.x)*Math.sin(a.angle)+(b.z-a.z)*Math.cos(a.angle))/Math.max(.001,d);
   const forward=d*alignment,side=(b.x-a.x)*Math.cos(a.angle)-(b.z-a.z)*Math.sin(a.angle);
   const lateral=a.stats.splitOffset?Math.abs(side)-a.stats.splitOffset:side-offset;
-  const inside=a.landing ? distance(a.landing,b)<=a.landing.radius : a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(lateral)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
+  const inside=a.stats.cone ? inCone(a.stats,forward,side) :
+    a.landing ? distance(a.landing,b)<=a.landing.radius : a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(lateral)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
   if(!inside||b.evade>0||!damage)return;
   b.hp=Math.max(0,b.hp-damage);
   // The first tap opens a counter window through the rest of a flurry.
@@ -132,8 +138,9 @@ export function step(world,input,dt){
   const d=distance(p,e);
   if(e.clip!=='Attack'&&e.clip!=='Hit'){
     turn(e,Math.atan2(p.x-e.x,p.z-e.z),dt);
-    // Back out of the blind spot before committing to another burrow.
-    if(e.stats.circle && d<e.stats.reach-2*e.stats.circle.radius+.05){
+    // Back out of the blind spot before committing to a distant attack.
+    const near=e.stats.circle?e.stats.reach-2*e.stats.circle.radius:e.stats.cone?.start;
+    if(near!=null && d<near+.05){
       // Pick the nearest usable attack position, even when pinned in a corner.
       let x=0,z=0,best=Infinity;
       for(let i=0;i<16;i++){

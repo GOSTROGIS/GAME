@@ -283,15 +283,19 @@ export function yardEntry(row, group, model, review, ledger, revision) {
     throw Error('Invalid landing circle for '+key);
   if(circle?.lockAt!=null && !(circle.listenFrom>=0 && circle.listenFrom<circle.lockAt && circle.lockAt<contact/24))
     throw Error('Invalid listening window for '+key);
+  const cone=legacy?.cone;
+  if(cone && !(cone.start>=0 && cone.start<cone.engage && cone.engage<reach &&
+    cone.halfWidth>0 && cone.halfWidth<halfWidth))
+    throw Error('Invalid cone for '+key);
   const splitOffset=legacy?.splitOffset;
   if(splitOffset!=null && !(Number.isFinite(splitOffset)&&halfWidth>0&&splitOffset>halfWidth&&splitOffset<reach*.82))
     throw Error('Split lanes must leave an open center for '+key);
-  const brief = cue+' '+(splitOffset?'Both bands lock when the candles rise.':grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each strike.' : halfWidth ? 'The gold lane locks when the attack begins.' :
+  const brief = cue+' '+(cone?'The dust spreads out from the hood.':splitOffset?'Both bands lock when the candles rise.':grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each strike.' : halfWidth ? 'The gold lane locks when the attack begins.' :
     circle?.lockAt ? 'When the ears fold, leave the circle before the leap lands.' : circle ? 'The amber circle locks when the attack begins.' : pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
     viewRadius,grazes,finalOffset,splitOffset,response:series?.response,
-    circle, engage:circle?.engage??reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
+    circle, cone, engage:circle?.engage??cone?.engage??reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
     frames, sha256:model.sha256,
     url:'https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+revision+'/actor-production/'+model.model
   };

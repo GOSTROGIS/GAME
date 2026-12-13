@@ -20,6 +20,7 @@ const fieldForms = {
   marten:'dripping_marten',
   pike:'ferry_pike',
   otter:'rime_ferret', boar:'sleet_tusker lintel_sow oathstone_boar',
+  cicada:'choir_cicada',
   beetle:'yardling clasp_burr pew_auger shard_tick mirror_beetle furnace_louse charm_mite',
   bison:'pace_ox ironroot_auroch lichen_back sump_ox', courser:'falsewater_camel',
   golem:'pikeflower crucible_pear ladle_bough antlered_cairn',
@@ -84,6 +85,8 @@ rate('golem',5,3,-1,6);
 rate('tortoise snail nautilus',1,4,-2,-2);
 rate('crab',1,2,0,1);
 rate('beetle',-2,3,0,-3);
+// Light wings, little armour and a resonating pair of air sacs.
+rate('cicada',-3,0,3,1);
 rate('centipede scorpion',-1,2,2,0);
 rate('boar ram bison',3,1,2,5);
 rate('stag courser',2,0,4,4);
