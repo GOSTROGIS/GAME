@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['batty_latchford', {
+    house: 'pelt_court',
+    alt: 'A flour-dusted hare in a torn apron carries a round loaf and a scorched wooden peel.',
+  }],
+  ['winna_chett', {
+    house: 'pelt_court',
+    alt: 'A veiled goose carries a stack of lace-trimmed linen. Sewing tools hang from her blue gown.',
+  }],
   ['ferran_wheal', {
     house: 'pelt_court',
     alt: 'A musk ox smith with twin braids and a split leather apron holds a square oil bottle.',

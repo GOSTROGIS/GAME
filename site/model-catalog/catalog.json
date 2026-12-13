@@ -101,25 +101,25 @@
       }
     },
     "cast/avren_doss": {
-      "model": "work/actor-drafts/cast/avren_doss/avren-doss-authored.glb",
-      "sha256": "fb6ab471d8c04c3c441649cc85104acba431a8642211538f6b364ceb52a756b9",
-      "bytes": 3647140,
+      "model": "work/actor-drafts/cast/avren_doss/courtyard/model.glb",
+      "sha256": "b901453255907dd49400731a296346379a085086a5a399a2bd4ccb5b27884ed6",
+      "bytes": 10865252,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
+        "timestamp": 1797131077
       }
     },
     "cast/bera_claymother": {
-      "model": "work/actor-drafts/cast/bera_claymother/landmark-surface-rig.glb",
-      "sha256": "e238388e20085a1ee133d8b9c069d258d1d6bee94143a34a5cd2076ad97de746",
-      "bytes": 3740652,
+      "model": "work/actor-drafts/cast/bera_claymother/courtyard/model.glb",
+      "sha256": "f020a940c50a3f11c1abfda131bd05946cebcf2f09d361f47d775469079bfc64",
+      "bytes": 6390104,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
+        "timestamp": 1797131077
       }
     },
     "cast/fenn_joryn": {
@@ -4755,15 +4755,14 @@
     },
     "cast/orven_tack": {
       "model": "work/actor-drafts/cast/orven_tack/orven-tack.glb",
-      "bytes": 9011104,
-      "sha256": "c7fbd41a4c1ac7dd007ccbbe99b197fb6368981fa3d684034ac8f6d0ab27070c",
+      "bytes": 10622888,
+      "sha256": "c09bf007dbdd58ba0b8d44edd2de4896b54be58c19063b798028c535c1aa9577",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "939a0aded7ea626249ad8ac816a2e6ea3027bb68",
-        "timestamp": 1797086557
-      },
-      "archiveRevision": "939a0aded7ea626249ad8ac816a2e6ea3027bb68"
+        "commit": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
+        "timestamp": 1797131077
+      }
     },
     "cast/mila_thrum": {
       "model": "work/actor-drafts/cast/mila_thrum/mila-thrum.glb",

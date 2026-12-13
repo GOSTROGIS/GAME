@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 19 · Still open 119. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 21 · Still open 117. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -212,6 +212,8 @@ Original findings 138 · Reviewed replacements 19 · Still open 119. Select a na
 | [origins/oathless_scion](../site/model-catalog/views/origins-oathless_scion.webp) | P0 | [`f4719ca3b1`](animation/oathless-scion.gif) | Heavier lids sit beneath the long forehead. Brass fastenings, articulated gloves and a bright red seal break up the dark coat. The back falls into deep pleats between two tarnished straps. A shorter layer of cloth crosses the shoulders and both hems have fine worn embroidery. |
 | [origins/starved_seer](../site/model-catalog/views/origins-starved_seer.webp) | P0 | [`d95203c20f`](animation/starved-seer.gif) | The small lens at his chest repeats the ring on the fork. The lower lids and the deep folds of his scarf are visible over his hand. Split locks fall onto a scalloped collar. The cloak tapers towards a torn edge at the calves. From the side the lens hangs clear of the belt. |
 | [cast/maela_voss](../site/model-catalog/views/cast-maela_voss.webp) | P0 | [`30a1c9dfcb`](animation/maela-voss.gif) | The high collar frames a continuous cheek and jaw. Her hands close around a red-brown ledger and a slender stylus. Seals hang beside a long narrow list. A second leather case sits clear of the book in profile. A pleated mantle falls above a full belt and an open split at the back of the coat. |
+| [cast/avren_doss](../site/model-catalog/views/cast-avren_doss.webp) | P1 | [`b901453255`](animation/avren-doss.gif) | Bent brass beam, suspended pan and bob, satchel strap crossing the cape Back pleats, satchel flap and the fall of the scale chains |
+| [cast/bera_claymother](../site/model-catalog/views/cast-bera_claymother.webp) | P1 | [`f020a940c5`](animation/bera-claymother.gif) | Squared clay parcel, striped sleeves and tool roll at the hip Crossed apron straps, rolled hair and scalloped hem |
 | [cast/dessa_mirel](../site/model-catalog/views/cast-dessa_mirel.webp) | P0 | [`c13769dd17`](animation/dessa-mirel.gif) | A small iron stamp sits above turning fingertips. A clasp joins the coat at the throat. The jaw continues cleanly into the shaded neck. The lined cape hangs behind both arms and breaks in long vertical folds at the hem. The weight and ledger hang from separate points on the belt. |
 | [cast/torren_vale](../site/model-catalog/views/cast-torren_vale.webp) | P0 | [`be8d3a5c7a`](animation/torren-vale.gif) | The open hand loop hangs in two strands beneath a bearded face. Layered pauldrons enclose the scarf and separate from the banded sleeves. Beads settle along the lower bend of the rope. Crossed straps run over the back plate and the coat splits at the knee. |
 | [cast/alda_rime](../site/model-catalog/views/cast-alda_rime.webp) | P0 | [`8013b03151`](animation/alda-rime.gif) | Fingers rest at the breastplate. Bells fall in a straight row above the fans at her belt. Short dark hair leaves the neck clear. Brass studs follow the spine above the tattered red hem. |

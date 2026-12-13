@@ -51,6 +51,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  orven_tack:{Head:[.267,.47,.12]},
   nett_ower:{Head:[-.115,.427,.174]},
   pal_aster:{Head:[.136,.481,.118]},
   jeth_bow:{Head:[.126,.482,.123]},

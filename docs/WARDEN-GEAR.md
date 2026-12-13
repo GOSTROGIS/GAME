@@ -226,6 +226,18 @@ The circlet rests at the base of Grell’s gnawed spoons. A crust braid, napkins
 
 ![Grandmother Grell in both sets from the front and back, attacking and moving](grell-gear.jpg)
 
+### [Avren Doss](https://gostrogis.github.io/GAME/fight/?player=avren_doss&opponent=knucklelatch)
+
+Avren wears his keys on the shoulder guards and the locks on his wrists. His cord, knots and tokens add 14 health and 4 damage at 15 load. The counting crown, treasury guards and vault locks weigh 46.
+
+![Avren Doss in both sets from the front and back, attacking and moving](avren-gear.jpg)
+
+### [Bera Claymother](https://gostrogis.github.io/GAME/fight/?player=bera_claymother&opponent=knucklelatch)
+
+Bera’s braid, coils and slip cuffs add 16 health and 4 damage at 15 load. The kiln crown, glazed guards and pottery stamps weigh 45. Her gloves can still cradle the slab in either set.
+
+![Bera Claymother in both sets from the front and back, attacking and moving](bera-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

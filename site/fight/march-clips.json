@@ -1528,6 +1528,28 @@
       "Yield": 56
     }
   },
+  "b901453255907dd49400731a296346379a085086a5a399a2bd4ccb5b27884ed6": {
+    "key": "cast/avren_doss",
+    "frames": {
+      "Idle": 96,
+      "Move": 38,
+      "Attack": 78,
+      "Hit": 22,
+      "Victory": 88,
+      "Yield": 63
+    }
+  },
+  "f020a940c50a3f11c1abfda131bd05946cebcf2f09d361f47d775469079bfc64": {
+    "key": "cast/bera_claymother",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 84,
+      "Hit": 26,
+      "Victory": 94,
+      "Yield": 76
+    }
+  },
   "139c5d85b2b478bbc150c4f140ef8d9ed599ca66ae5c9bf1744591d5dc486efc": {
     "key": "cast/bess_arn",
     "frames": {
@@ -2507,7 +2529,7 @@
       "Yield": 56
     }
   },
-  "c7fbd41a4c1ac7dd007ccbbe99b197fb6368981fa3d684034ac8f6d0ab27070c": {
+  "c09bf007dbdd58ba0b8d44edd2de4896b54be58c19063b798028c535c1aa9577": {
     "key": "cast/orven_tack",
     "frames": {
       "Idle": 100,

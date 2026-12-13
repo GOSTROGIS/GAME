@@ -1090,5 +1090,33 @@
       "combat": "e0f2ca2f09947cb7e5e80ce188fe73193306a1ebd385adf6decae7e63b79ada3"
     },
     "sheetSha256": "755dbf7b02f1ab6a3c28209670e8a3ded78e49599610243c1660516ee05b359d"
+  },
+  "cast/avren_doss": {
+    "sha256": "b901453255907dd49400731a296346379a085086a5a399a2bd4ccb5b27884ed6",
+    "portrait": "assets/characters/npcs/ember-ledger/avren-doss-v1.png",
+    "portraitSha256": "a5725e59d3c4a45b4243beb20bc236c226d1c563ad1998fa0f994599415eebd8",
+    "silhouette": "Bent brass beam, suspended pan and bob, satchel strap crossing the cape",
+    "rear": "Back pleats, satchel flap and the fall of the scale chains",
+    "views": {
+      "study": "8fb813b2bd3776f03b22cd7059f7260c5e9b019bc4c846da5f3f5f843fc0c7f4",
+      "side": "56a1dc30838ac8abfd3009c4d373add58af10e4dbd59af5907a3a76b96ce0161",
+      "rear": "ec7a7d38eae137e08fc8bfd497de486321262b393ed1d38f45c7a4d816d0f4ec",
+      "combat": "fd0cb9d2c1d98ff0adbed2a38ca8c5ee03a86c4f4da002e22ec854b378dcefc1"
+    },
+    "sheetSha256": "0e2b880d571d85631be31113097230b1edc3157a8814b495908763553711c118"
+  },
+  "cast/bera_claymother": {
+    "sha256": "f020a940c50a3f11c1abfda131bd05946cebcf2f09d361f47d775469079bfc64",
+    "portrait": "assets/characters/npcs/ember-ledger/bera-claymother-v1.png",
+    "portraitSha256": "8201b688abba650841f01c7f08f16ad55b91f5afc860914dcb2e424a98b9fb3b",
+    "silhouette": "Squared clay parcel, striped sleeves and tool roll at the hip",
+    "rear": "Crossed apron straps, rolled hair and scalloped hem",
+    "views": {
+      "study": "bf58de31d245cd0366ef0ab5ccfce9e3ccec05d07ded56489c61f0bb3306a84e",
+      "side": "a19e73ed53ca67d96cba3631dafbbcb1188f2fb1993164e7fe9cac341902e1cd",
+      "rear": "7066acf19a6b70f82d9cb6fcae1bf71fb162816a71bd253abcb0f116df1deece",
+      "combat": "99097c6176a52c0fdcb99fa43208c5849e2e871627e2bf12c9cea9c1611448e3"
+    },
+    "sheetSha256": "d04a105658869dc21945201f927846c764e05d9b9e3477d4f77b6efaa5432d94"
   }
 }

@@ -600,6 +600,61 @@ for side in (-1, 1):
             16,
         )
     form(crest, (0.036, 0.036, 0.032), knot)
+    # Shreds of rawhide are still laced through the rib that runs
+    # from the top of each drum to the elbow drapery.
+    tear = random.Random(59 + side)
+    outward = (X * side + Z).normalized()
+    for j in range(12):
+        v0 = j * 0.071
+        length = tear.uniform(0.043, 0.115)
+        curl = tear.uniform(-0.036, 0.039)
+
+        def shred(u, v):
+            origin = bridge(0.25 + 0.12 * (u - 0.5), v0 + 0.14 * u)
+            taper = 0.77 + 0.13 * cos(9 * u + j) + 0.1 * cos(22 * u)
+            return (
+                origin
+                + outward * length * v * taper
+                + Y * (curl * v + 0.011 * sin(7 * u + 3 * v) * v)
+                + X * side * (0.017 * sin(v * pi) + v * v * 0.024)
+                - Z * length * v * v * (0.26 + 0.091 * (j % 5))
+            )
+
+        surface(
+            "Spar fray",
+            shred,
+            16,
+            9,
+            back,
+            lambda u, v: (0.5 - side * (0.21 + u * 0.03), 0.856 - 0.072 * v),
+        )
+        tube(
+            lambda t: shred(0.22, t),
+            lambda t: 0.0039 - 0.0026 * t,
+            wine if j % 3 else hemp,
+            11,
+        )
+        q = shred(0.22, 1)
+        tube(
+            lambda t: q
+            + X * side * 0.024 * t
+            + Y * 0.009 * sin(t * 7)
+            - Z * t * t * length * 0.49,
+            lambda t: 0.0026 - 0.0022 * t,
+            knot,
+            9,
+        )
+    for j in range(5):
+        p = crest + X * (j - 2) * 0.011
+        tube(
+            lambda t: p
+            + Z * (0.046 + 0.006 * j) * sin(2.25 * t)
+            + X * side * (0.011 * j - 0.031) * t
+            + Y * t * 0.024,
+            lambda t: 0.009 - 0.007 * t,
+            wine if j % 2 else knot,
+            12,
+        )
     upper = "Wrist drapery" + d + ".proximal"
     train = "Wrist drapery" + d + ".distal"
     fore = "Beating arm" + d + ".proximal"
@@ -821,6 +876,58 @@ tree = BVHTree.FromPolygons(
 )
 for side in (-1, 1):
     b.bone = "Rib drum" + str(side)
+    # Trace the outer fold from the actual shell so that torn tags
+    # stay seated when the drum tilts. Vary the direction of each split.
+    fringe = random.Random(940 + side)
+    for j in range(26):
+        angle = 0.42 + j * 0.091
+        radial = side * X * sin(angle) + Z * cos(angle)
+        tangent = side * X * cos(angle) - Z * sin(angle)
+        for k in range(85, 23, -1):
+            origin = V((side * 0.263, 0.51, 1.515)) + radial * (0.0062 * k)
+            seat, *_ = tree.ray_cast(origin, -Y)
+            if seat is not None:
+                break
+        if seat is None:
+            continue
+        extent = fringe.uniform(0.027, 0.075)
+        drift = fringe.uniform(-0.009, 0.035)
+        bend = fringe.uniform(-0.023, 0.018)
+
+        def tag(u, v):
+            cut = 0.84 + 0.16 * cos(11 * u + j)
+            return (
+                seat
+                + radial * (extent * v * cut - 0.007)
+                + tangent * ((u - 0.5) * 0.034 * (1 - 0.81 * v) + drift * v)
+                + Y * (bend * v + 0.006 * sin(6 * u + 5 * v))
+                - Z * extent * 0.76 * v * v
+            )
+
+        surface(
+            "Torn rim",
+            tag,
+            11,
+            9,
+            back,
+            lambda u, v: (0.5 - side * (0.225 + 0.035 * u), 0.89 - 0.23 * v),
+        )
+        tube(
+            lambda t: tag(0.18, t),
+            lambda t: 0.0033 * (1 - 0.78 * t),
+            knot if j % 4 else hemp,
+            10,
+        )
+        start = tag(0.18, 1)
+        tube(
+            lambda t: start
+            + radial * 0.013 * t
+            - Z * (0.021 + 0.006 * (j % 5)) * t * t
+            + tangent * 0.004 * sin(8 * t),
+            lambda t: 0.0017 * (1 - 0.86 * t),
+            wine,
+            9,
+        )
     for i, (x, z) in enumerate(
         (
             (0.336, 1.907),
@@ -1004,7 +1111,9 @@ def pose(name, t, p, key, beat):
             Z,
             side
             * (
-                0.041 * breath
+                0.117
+                + side * 0.025
+                + 0.041 * breath
                 + 0.049 * stride * side
                 + 0.125 * lift
                 - 0.166 * drop
@@ -1017,7 +1126,9 @@ def pose(name, t, p, key, beat):
             Y,
             side
             * (
-                0.037 * stride * side
+                0.052
+                - side * 0.037
+                + 0.037 * stride * side
                 - 0.086 * lift
                 + 0.079 * drop
                 + 0.118 * fold

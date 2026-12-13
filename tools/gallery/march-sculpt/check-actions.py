@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "bera_claymother": (114, 46, 84, 26, 94, 76),
+    "avren_doss": (96, 38, 78, 22, 88, 63),
     "grandmother_grell": (117, 52, 86, 23, 101, 74),
     "tithe_sow": (92, 28, 80, 24, 96, 76),
     "pall_courser": (108, 32, 90, 23, 96, 82),
@@ -326,6 +328,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "bera_claymother",
+    "avren_doss",
     "grandmother_grell",
     "tithe_sow",
     "pall_courser",
@@ -638,6 +642,7 @@ else:
 
 
 grips = {
+    "avren_doss": [("Hand.-1", "Hook")],
     "bram_caul": [("Hand.1", "Writs"), ("Hand.-1", "Staff")],
     "oris_clegg": [("Hand.1", "Grip.1"), ("Hand.-1", "Grip.-1")],
     "alda_rime": [("Spine", "Hand.1"), ("Hand.-1", "Mallet")],
@@ -1292,6 +1297,69 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "bera_claymother":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        slab = track("Slab")
+        for s in (-1, 1):
+            joint = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(joint[:, :3, 3] - joint[0, :3, 3])) < 0.0001
+            grip = np.linalg.inv(slab) @ track(f"Hand.{s}")
+            assert np.max(abs(grip - grip[0])) < 0.0001
+            if name == "Attack":
+                boots = track(f"Boot.{s}")
+                assert np.max(abs(boots - boots[0])) < 0.0001
+        if name == "Attack":
+            assert slab[35, 2, 3] - slab[50, 2, 3] > 0.54
+            assert (
+                np.max(abs(track("Tools")[:, :3, :3] - track("Tools")[0, :3, :3]))
+                > 0.16
+            )
+        for i in range(12):
+            plate = track(f"Tile.{i}")
+            sizes = np.linalg.norm(plate[:, :3, 0], axis=1)
+            if name == "Attack":
+                k = 0 if i >= 9 else 2 + i % 3
+                assert np.argmax(sizes > 0.002) == 44 + k
+                assert abs(sizes[54] - (0.001 + 1 / 0.021)) < 0.001
+                assert sizes[66 + k] < 0.002
+                lateral, depth = plate[54, :2, 3] @ np.array(
+                    [[0.956304756, -0.292371705], [-0.292371705, -0.956304756]]
+                )
+                assert (
+                    abs(np.hypot(lateral, depth - 2.183) - (0.129 if i >= 9 else 0.452))
+                    < 0.001
+                )
+                assert np.max(abs(plate[43 + k : 67 + k, 2, 3] - 0.003)) < 0.001
+            else:
+                assert np.max(sizes) < 0.002
+        if name == "Victory":
+            assert np.max(slab[:, 2, 3]) - slab[0, 2, 3] > 0.28
+
+    if actor == "avren_doss":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [
+            ("Spine", "Head"),
+            ("Hook", "Beam"),
+            ("Beam", "Tray"),
+            ("Beam", "Chain"),
+            ("Chain", "Weight"),
+        ] + [(f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        if name == "Attack":
+            tip = M["Weight"][:, :3, 3]
+            print("Counterweight", tip[40], tip[:, 1].argmin())
+            assert (
+                tip[:, 1].argmin() == 40
+                and abs(tip[40, 0]) < 0.01
+                and tip[40, 1] < -1.64
+            )
+            assert np.ptp(M["Tray"][:, 2, 3] - M["Chain"][:, 2, 3]) > 0.23
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
 
     if actor == "grandmother_grell":
         bowl = np.array([f["Bowl"] for f in frames]).reshape(-1, 4, 4)

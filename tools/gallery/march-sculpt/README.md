@@ -868,3 +868,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Tithe Sow](../../../docs/animation/tithe-sow.gif) | tithesow.py | Head and Tray |
 | [Grandmother Grell](../../../docs/animation/grandmother-grell.gif) | grell.py | Head and Bowl |
+
+### The weight of the tithe
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Avren Doss](../../../docs/animation/avren-doss.gif) | avren.py | Head and Weight |
+| [Bera Claymother](../../../docs/animation/bera-claymother.gif) | bera.py | Head and Slab |

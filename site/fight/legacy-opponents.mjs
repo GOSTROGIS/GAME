@@ -357,6 +357,16 @@ export const legacyProfiles={
     move:[51, 2.38, 0, 3.13, 'The tray turns under her chin. Step aside before she offers the platter.', .54],
     recovery:1.08
   },
+  avren_doss:{
+    group:'cast',name:'Avren Doss',region:'Hearthmere',
+    move:[40, 2.18, 0, 2.29, 'The scale tips. Sidestep the swinging counterweight.', .47],
+    recovery:1.06
+  },
+  bera_claymother:{
+    group:'cast',name:'Bera Claymother',region:'Hearthmere',
+    move:[54, 2.77, -17, 2.12, 'She presses the clay level. Leave the marked circle before the earth rises.', {radius:.66,engage:2.11}],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

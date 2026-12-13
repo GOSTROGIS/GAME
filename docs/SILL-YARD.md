@@ -428,6 +428,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-tithe-sow.jpg) · [Player views](yard-tithe-sow-players.jpg)
 
+## The weight of the tithe
+
+[Avren Doss](animation/avren-doss.gif) · Watch the scale dip before the counterweight swings through the middle at frame 40.
+
+[Bera Claymother](animation/bera-claymother.gif) · As she presses the slab flat, leave the mark on the ground. The clay rises at frame 54.
+
+[Impact frames](yard-avren-doss.jpg) · [Player views](yard-avren-doss-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

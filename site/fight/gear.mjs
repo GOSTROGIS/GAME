@@ -448,6 +448,40 @@ export const fittings=new Map([
       {id:'candle',name:'Supper lights',hp:5,damage:6,speed:-0.144,weight:12}
     ]}
   ]}],
+  ['avren_doss',{name:'Avren Doss',file:'avren-gear.glb',center:[0,1.633,.099],span:1.69,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Combed hair'},
+      {id:'night',name:'Midnight cord',hp:4,damage:1,speed:0.109,weight:4},
+      {id:'bank',name:'Counting crown',hp:12,damage:2,speed:-0.087,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Oilskin cape'},
+      {id:'purse',name:'Purse knots',hp:9,speed:0.114,weight:7},
+      {id:'chest',name:'Treasury guards',hp:22,damage:1,speed:-0.17,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Leather cuffs'},
+      {id:'rent',name:'Rent tokens',hp:1,damage:3,speed:0.057,weight:4},
+      {id:'vault',name:'Vault locks',hp:5,damage:6,speed:-0.118,weight:13}
+    ]}
+  ]}],
+  ['bera_claymother',{name:'Bera Claymother',file:'bera-gear.glb',center:[0,1.637,.082],span:1.76,yaw:-Math.PI*17/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Pinned hair'},
+      {id:'tile',name:'Clay braid',hp:5,speed:0.111,weight:4},
+      {id:'kiln',name:'Kiln crown',hp:11,damage:2,speed:-0.092,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Work shawl'},
+      {id:'coil',name:'Clay coils',hp:9,damage:1,speed:0.13,weight:7},
+      {id:'shard',name:'Glazed guards',hp:24,damage:1,speed:-0.192,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Gloves'},
+      {id:'slip',name:'Slip cuffs',hp:2,damage:3,speed:0.051,weight:4},
+      {id:'stamp',name:'Pottery stamps',hp:4,damage:6,speed:-0.125,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},
