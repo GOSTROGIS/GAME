@@ -1,0 +1,13 @@
+{
+  "sha256": "0efaf4fa34fdf789468cb9645a37481754fdfc2c1f44ea33f66c6759a6c1f05d",
+  "portrait": "site/factions/ninth_hour/kethran.png",
+  "portraitSha256": "74735d9a80b983f8d495624bff6d2d0cae15fa4c282b7abb08cbd075d3fd28d9",
+  "silhouette": "Four riders sit above the bowed head. Torn sleeves frame the iron wheel.",
+  "rear": "The bindings cross a high pack beneath the yoke.",
+  "views": {
+    "study": "c3e54bee43e60152ae7cb60018259fd2eef3a734e0311b9f0fd341e4dfed80e1",
+    "side": "3af249431f133ce130d8c6fad2d94799b95c9b1d554afb78a891edcc4aeef22e",
+    "rear": "a410054a65af7e678702ca850be223b9696bde0cce485056526b3f25dc8a6eb6",
+    "combat": "2912a11ea416e61ccef5e104e2e18a0851b78e841c2a41e075674bd46be676c4"
+  }
+}
