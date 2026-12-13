@@ -550,6 +550,18 @@ Etty turns a bottle until the last bubble meets her ear. The foreman’s voice a
 
 ![Etty Glasswick in both sets from the front and back, attacking and moving](etty-gear.jpg)
 
+### [Brant Glasswick](https://gostrogis.github.io/GAME/fight/?player=brant_glasswick&opponent=knucklelatch)
+
+Brant sleeps between two cases of six bottles. On cold nights he can hear his father asking to be let out. Tears, cases and slips add 14 health and 4 damage at 14 load. Crown, bottles and wheels weigh 46.
+
+![Brant Glasswick in both sets from the front and back, attacking and moving](brant-gear.jpg)
+
+### [Kaia Whet](https://gostrogis.github.io/GAME/fight/?player=kaia_whet&opponent=knucklelatch)
+
+Kaia keeps a cot by the cooling arch. When the fire dies she listens for the bottle that told her to make room. Felt, tiles and knots add 15 health and 4 damage at 14 load. Arch, cradles and hoops weigh 47.
+
+![Kaia Whet in both sets from the front and back, attacking and moving](kaia-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -1366,6 +1366,40 @@ export const fittings=new Map([
       {id:'stamp',name:'Maker’s stamps',hp:5,damage:6,speed:-0.137,weight:13}
     ]}
   ]}],
+  ['brant_glasswick',{name:'Brant Glasswick',file:'brant-gear.glb',center:[0,1.516,.118],span:1.898,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Summer coat'},
+      {id:'drop',name:'Glass tears',hp:4,speed:0.123,weight:3},
+      {id:'cut',name:'Cutter’s crown',hp:12,damage:2,speed:-0.091,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Fur mantle'},
+      {id:'wool',name:'Padded cases',hp:8,damage:1,speed:0.132,weight:7},
+      {id:'dozen',name:'First dozen',hp:23,damage:1,speed:-0.186,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'felt',name:'Felt slips',hp:2,damage:3,speed:0.057,weight:4},
+      {id:'wheel',name:'Diamond wheels',hp:5,damage:6,speed:-0.136,weight:12}
+    ]}
+  ]}],
+  ['kaia_whet',{name:'Kaia Whet',file:'kaia-gear.glb',center:[0,1.505,.142],span:1.949,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare crown'},
+      {id:'wick',name:'Wet felt',hp:5,damage:1,speed:0.12,weight:4},
+      {id:'arch',name:'Cooling arch',hp:12,damage:1,speed:-0.086,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Steam robe'},
+      {id:'tile',name:'Hearth tiles',hp:8,speed:0.127,weight:7},
+      {id:'cot',name:'Stone cradles',hp:24,damage:2,speed:-0.191,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Stone mitts'},
+      {id:'ash',name:'Ash knots',hp:2,damage:3,speed:0.058,weight:3},
+      {id:'glow',name:'Annealing hoops',hp:5,damage:6,speed:-0.14,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

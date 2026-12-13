@@ -692,6 +692,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-perris-hake.jpg) · [Player views](yard-perris-hake-players.jpg)
 
+## Glass and stone
+
+[Brant Glasswick](animation/brant-glasswick.gif) · Leave the line of the reflection as the wheel turns on frame 39.
+
+[Kaia Whet](animation/kaia-whet.gif) · Back away before the raised mitt drops on frame 49.
+
+[Impact frames](yard-brant-glasswick.jpg) · [Player views](yard-brant-glasswick-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

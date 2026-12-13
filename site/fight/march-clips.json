@@ -3398,6 +3398,17 @@
       "Yield": 68
     }
   },
+  "7fc75e93fda5b6651819298091e954757b53b87044c29a50f2337fac7852eca6": {
+    "key": "register/brant_glasswick",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 74,
+      "Hit": 24,
+      "Victory": 90,
+      "Yield": 78
+    }
+  },
   "f5d27688869810ea751eb567bc648e253e4ad0c46b4f70c39246d377de111b29": {
     "key": "register/briar_ibex",
     "frames": {
@@ -3649,6 +3660,17 @@
       "Hit": 23,
       "Victory": 95,
       "Yield": 78
+    }
+  },
+  "5af780023ad9be2a3308783dd4ee79938545e91db517bc52e9bc7b1ca278a40d": {
+    "key": "register/kaia_whet",
+    "frames": {
+      "Idle": 127,
+      "Move": 56,
+      "Attack": 96,
+      "Hit": 28,
+      "Victory": 111,
+      "Yield": 86
     }
   },
   "0efaf4fa34fdf789468cb9645a37481754fdfc2c1f44ea33f66c6759a6c1f05d": {

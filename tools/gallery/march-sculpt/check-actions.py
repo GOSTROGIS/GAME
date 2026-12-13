@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "brant_glasswick": (108, 40, 74, 24, 90, 78),
+    "kaia_whet": (127, 56, 96, 28, 111, 86),
     "etty_glasswick": (114, 42, 82, 22, 94, 73),
     "perris_hake": (124, 46, 94, 24, 93, 83),
     "marn_upland": (132, 46, 88, 26, 104, 84),
@@ -392,6 +394,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "brant_glasswick",
+    "kaia_whet",
     "etty_glasswick",
     "perris_hake",
     "marn_upland",
@@ -1453,6 +1457,63 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "brant_glasswick":
+
+        def posed_cut(k):
+            return np.array([f[k] for f in frames]).reshape(-1, 4, 4)
+
+        tray = posed_cut("Box")
+        for s in (-1, 1):
+            wrist = posed_cut(f"Hand.{s}")
+            local = np.linalg.inv(tray) @ wrist
+            assert abs(local - local[0]).max() < 1e-4
+            lengths = np.stack(
+                [posed_cut(f"{n}.{s}")[:, :3, 3] for n in ("Arm", "Forearm", "Hand")]
+            )
+            assert (
+                np.ptp(np.linalg.norm(np.diff(lengths, axis=0), axis=2), axis=1).max()
+                < 1e-4
+            )
+            if name != "Move":
+                foot = posed_cut(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 1e-4
+        glint = posed_cut("Glint")
+        size = np.linalg.norm(glint[:, :3, 0], axis=1)
+        if name == "Attack":
+            beam = posed_cut("Reflection")
+            assert abs(glint[39, :3, 3] - [0, -2.48, 1.83]).max() < 0.0005
+            assert (
+                abs(beam[39, :3, 3] + beam[39, :3, 1] - glint[39, :3, 3]).max() < 0.0005
+            )
+            assert size[27] < 0.001 and size[39] > 0.99 and size[47] < 0.001
+            lid = np.linalg.inv(tray) @ posed_cut("Lid")
+            assert (lid[0, :3, 1] @ lid[22, :3, 1]) < -0.1
+            wheel = np.linalg.inv(posed_cut("Axle")) @ posed_cut("Wheel")
+            assert (wheel[25, :3, 1] @ wheel[34, :3, 1]) < -0.999
+            assert (wheel[25, :3, 1] @ wheel[43, :3, 1]) > 0.999
+        else:
+            assert size.max() < 0.001
+
+    if actor == "kaia_whet":
+
+        def mitt_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        for side in ("1", "-1"):
+            grip = np.linalg.inv(mitt_track("Hand." + side)) @ mitt_track(
+                "Mitt." + side
+            )
+            assert np.abs(grip - grip[0]).max() < 0.00001
+        if name == "Attack":
+            mitt = mitt_track("Mitt.-1")
+            toe = (
+                mitt
+                @ np.linalg.inv(mitt[0])
+                @ np.array([-16.886 / 543, -314 / 543, 617 / 543, 1])
+            )
+            assert np.linalg.norm(toe[49, :3] - [0, -1.38, 0.81]) < 0.002
+            assert toe[:, 1].argmin() == 49
 
     if actor == "etty_glasswick":
         assert "neutral_bone" not in rig.pose.bones

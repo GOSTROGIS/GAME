@@ -1099,3 +1099,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Perris Hake](../../../docs/animation/perris-hake.gif) | perris.py | Head and Book |
 | [Etty Glasswick](../../../docs/animation/etty-glasswick.gif) | etty.py | Head and Pipe |
+
+### Glass and stone
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Brant Glasswick](../../../docs/animation/brant-glasswick.gif) | brant.py | Head and Box |
+| [Kaia Whet](../../../docs/animation/kaia-whet.gif) | kaia.py | Head and Mitt.-1 |

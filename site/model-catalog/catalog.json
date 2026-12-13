@@ -7469,6 +7469,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/brant_glasswick": {
+      "model": "work/actor-drafts/register/brant_glasswick/courtyard/model.glb",
+      "sha256": "7fc75e93fda5b6651819298091e954757b53b87044c29a50f2337fac7852eca6",
+      "bytes": 9875480,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/kaia_whet": {
+      "model": "work/actor-drafts/register/kaia_whet/courtyard/model.glb",
+      "sha256": "5af780023ad9be2a3308783dd4ee79938545e91db517bc52e9bc7b1ca278a40d",
+      "bytes": 10388932,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }

@@ -702,6 +702,16 @@ export const legacyProfiles={
     move:[43, 2.55, 0, 2.22, 'Etty sights along the blowpipe. Move aside as the tip comes forward.', .46],
     recovery:1.04
   },
+  brant_glasswick:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Brant Glasswick',region:'Ember Gate',
+    move:[39, 2.94, 0, 2.17, 'The padded box opens. Step out of the narrow reflection when the wheel turns.', .35],
+    recovery:1.04
+  },
+  kaia_whet:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Kaia Whet',region:'Cinderward',
+    move:[49, 1.64, 0, 2.15, 'Kaia raises the stone mitt. Back away before it drops.', .59],
+    recovery:1.04
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

@@ -10,6 +10,8 @@ import math
 from mathutils import Vector
 
 s = bpy.context.scene
+if path.name == "brant_glasswick":
+    s.frame_set(25)
 if path.name in {"hearth_draft", "pump_leech", "tinder_prowler", "barrow_breaker"}:
     # Start before any sparks or droplets leave the body.
     s.frame_set(0)
@@ -2807,6 +2809,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
                     (-1.431, 0.16, (0, -0.082, 1.148), 2.546),
                     (2.758, 0.22, (0, -0.082, 1.148), 2.567),
                     (0.406, 0.242, (0, -0.082, 1.076), 2.396),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "kaia_whet":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.061, 0.097, (0, 0.002, 1.103), 2.53),
+                    (1.308, 0.097, (0, 0.002, 1.103), 2.53),
+                    (3.381, 0.097, (0, 0.002, 1.103), 2.53),
+                    (0.49, 0.153, (0, 0.002, 1.103), 2.53),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "brant_glasswick":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.046, (-0.058, 0, 1.07), 2.37),
+                    (1.347, 0.092, (-0.01, -0.046, 1.07), 2.37),
+                    (3.252, 0.084, (-0.047, -0.006, 1.074), 2.37),
+                    (0.618, 0.14, (-0.062, -0.042, 1.064), 2.37),
                 ],
             )
         )[name]
