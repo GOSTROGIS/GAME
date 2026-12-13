@@ -1,0 +1,50 @@
+{
+  "sha256": "c1c705b67748bcc4f15a593d87470b437ba5a7cb8b91fc0db44cbc103c256043",
+  "joint": "Conch",
+  "stats": {
+    "Attack": [
+      9651,
+      15730,
+      14173,
+      8290
+    ],
+    "Hit": [
+      10763,
+      10331,
+      8901,
+      3901
+    ],
+    "Idle": [
+      8325,
+      6337,
+      7728,
+      7681
+    ],
+    "Move": [
+      10957,
+      10524,
+      11341,
+      11598
+    ],
+    "Victory": [
+      9034,
+      9386,
+      8798,
+      3901
+    ],
+    "Yield": [
+      11167,
+      13848,
+      14592,
+      14478
+    ]
+  },
+  "bones": 46,
+  "meshes": 5,
+  "sampledVertices": 18885,
+  "movedVertices": 891,
+  "peakTravelInModelDiagonals": 0.03980272381996765,
+  "changedPixels": 497,
+  "modelPixels": 12215,
+  "animationClips": 6
+}

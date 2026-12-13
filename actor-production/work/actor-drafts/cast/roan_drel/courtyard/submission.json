@@ -1,0 +1,13 @@
+{
+  "sha256": "c1c705b67748bcc4f15a593d87470b437ba5a7cb8b91fc0db44cbc103c256043",
+  "portrait": "assets/characters/npcs/reed-sisters/roan-drel-v1.png",
+  "portraitSha256": "696e8d7bd288e6eef9907618f619551ec87a23532900e958884927dcf1a53e2a",
+  "silhouette": "The raised shell brushes one ear. The other hand holds a shallow bowl beneath the cloak.",
+  "rear": "Loose rushes separate the mantle from long vertical pleats.",
+  "views": {
+    "study": "dd5f9083fc1c73817fe13ceb91a64afbc8d571d8e8dfbf205c4aa05e49a15cd0",
+    "side": "082ffc566c0601c838499d79b9d96e42ad5c7eeaf350e8f0818c6ff6719d426e",
+    "rear": "939557477ea137f9c44cf0c66f7c28ff9d98a845772ef253a2dd648120f51597",
+    "combat": "90dd8bb169091a1f1b54f1dee3b1460e674bdd77b8b9162e3a423d70434c5799"
+  }
+}
