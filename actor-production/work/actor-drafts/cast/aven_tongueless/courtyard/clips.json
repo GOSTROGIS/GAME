@@ -1,0 +1,50 @@
+{
+  "sha256": "ec4a7c39426939d59b887b7bc14bbd6325340ac3c8bb031d03c70d4f2f078775",
+  "joint": "Coffer",
+  "stats": {
+    "Attack": [
+      10449,
+      16375,
+      15012,
+      5152
+    ],
+    "Hit": [
+      11491,
+      11575,
+      10523,
+      7877
+    ],
+    "Idle": [
+      8151,
+      6760,
+      7632,
+      7602
+    ],
+    "Move": [
+      12516,
+      11692,
+      11928,
+      12114
+    ],
+    "Victory": [
+      9461,
+      9619,
+      9633,
+      5953
+    ],
+    "Yield": [
+      11824,
+      14854,
+      16214,
+      16454
+    ]
+  },
+  "bones": 41,
+  "meshes": 5,
+  "sampledVertices": 19973,
+  "movedVertices": 639,
+  "peakTravelInModelDiagonals": 0.02259666017005359,
+  "changedPixels": 699,
+  "modelPixels": 13628,
+  "animationClips": 6
+}

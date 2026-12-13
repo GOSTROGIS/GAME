@@ -1,0 +1,13 @@
+{
+  "sha256": "ec4a7c39426939d59b887b7bc14bbd6325340ac3c8bb031d03c70d4f2f078775",
+  "portrait": "assets/characters/npcs/exact-word/aven-tongueless-v1.png",
+  "portraitSha256": "105e4c01e21301ab526778bdd5b3d2ea21b8acf1e89e0d6fd1509878cd836369",
+  "silhouette": "Aven raises an open hand and carries a small brass-clasped coffer.",
+  "rear": "A loose end of the black face wrap falls over the fitted coat.",
+  "views": {
+    "study": "3b86a48886228231d27434a9c31a70d0710a1717cfc3489cfbaf5245701bcfa6",
+    "side": "13ee60bf07096339fdf04ab5fc6da448f362718d71042b74c2f25b567f8a908e",
+    "rear": "6febfe4244180270e12c90650b99fa393eb63d439b8f730ddc4f327cfdd64ae8",
+    "combat": "678105877eff319c4f4f0739b42ed757a7b29e1412d4d2dbee27752a19d9db01"
+  }
+}
