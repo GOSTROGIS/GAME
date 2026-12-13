@@ -1,0 +1,13 @@
+{
+  "sha256": "2d156d8514913d1ce4edd01a8bea4becccebc6fc758e3425fac2a53b31a4b49d",
+  "portrait": "assets/characters/npcs/reed-sisters/iva-pell-v1.png",
+  "portraitSha256": "6cb3923be8dc81aa367cda9d0fb3162fc784986c2f813ee5c11e7783986e089e",
+  "silhouette": "Two bright pins hold the cape closed above a fan of folded slips.",
+  "rear": "The split cape reveals a row of gathers over a double hem.",
+  "views": {
+    "study": "e51f861d9d4f45c74d8e12bb3c66844b488dcd742efa684ce10f75d80768188c",
+    "side": "791e065515d75c9a0a47b4235907887af57798030cfa2d16ccdcddb71e88313a",
+    "rear": "2475dc6f5c5c63024fb489e360d605ebdcf102f4d56a320e0c6c94b23b8f9018",
+    "combat": "de198a69bbc16c51111ab2cf366c9a713284eb8e6a2054ed7179ee0f44e3f834"
+  }
+}

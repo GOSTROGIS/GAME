@@ -1,0 +1,50 @@
+{
+  "sha256": "2d156d8514913d1ce4edd01a8bea4becccebc6fc758e3425fac2a53b31a4b49d",
+  "joint": "Knot",
+  "stats": {
+    "Attack": [
+      11734,
+      16512,
+      16761,
+      6546
+    ],
+    "Hit": [
+      11574,
+      10921,
+      7923,
+      1952
+    ],
+    "Idle": [
+      9118,
+      5882,
+      8258,
+      8176
+    ],
+    "Move": [
+      12668,
+      12155,
+      12843,
+      13031
+    ],
+    "Victory": [
+      10174,
+      10286,
+      9532,
+      1952
+    ],
+    "Yield": [
+      11886,
+      16140,
+      17770,
+      17750
+    ]
+  },
+  "bones": 43,
+  "meshes": 5,
+  "sampledVertices": 14437,
+  "movedVertices": 298,
+  "peakTravelInModelDiagonals": 0.007667838183214572,
+  "changedPixels": 167,
+  "modelPixels": 14270,
+  "animationClips": 6
+}
