@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;background:#101517;color:#f0e5cf;font:1rem/1.5 Georgia,serif}
+main{width:min(1060px,92vw);margin:auto}
+a{color:#e5c893;text-decoration:none}
+a:hover{text-decoration:underline}
+header,nav,.paths,.accounts a{display:flex;align-items:center;gap:1rem}
+header{justify-content:space-between;border-bottom:1px solid #534b3e;padding:1.2rem 0}
+strong{font:normal 1.55rem Georgia}
+header span,header a,small,footer,h2{font:.8rem/1.5 system-ui,sans-serif;color:#c2bba6}
+nav{margin:2rem 0}
+button,select,.hunt{border:1px solid #8d7854;color:#e5d5b2;background:transparent;cursor:pointer;padding:.6em 1em;font:500 .92rem system-ui;border-radius:3px}
+select{flex:1;min-width:0;background:#212926}
+button:hover{background:#292d29}
+button:disabled{opacity:.5}
+article:not([hidden]){display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw}
+figure{margin:0;position:relative;border:1px solid #635b4a;background:#191f22;box-shadow:inset 0 0 5rem #1117}
+img{width:100%;height:auto;display:block}
+figcaption{text-align:center;font:italic 1rem Georgia;padding:.8rem;border-top:1px solid #43463f}
+h1,h2,p{margin:0}
+h1{font:normal clamp(2rem,4vw,4rem)/1.05 Georgia;margin:.35em 0}
+p{font-size:1.22rem;line-height:1.48;margin-bottom:1.15em}
+h2,.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:#d7b87c}
+.paths{margin:.5rem 0 1.4rem;flex-wrap:wrap}
+.hunt{background:#dfc89b;color:#131a1b}
+.accounts a{padding:.65rem 0;border-bottom:1px solid #43463f}
+.accounts small{display:block}
+svg{width:2.3rem;stroke:currentColor;fill:none;stroke-width:2;flex-shrink:0}
+footer{margin:2rem 0;border-top:1px solid #43463f;padding:1rem 0}
+@media(max-width:710px){
+  article:not([hidden]){display:flex;flex-direction:column;align-items:stretch;gap:1rem}
+  figure{max-width:245px;align-self:center}
+  header{padding:.75rem 0;gap:.45rem}
+  strong{font-size:1.12rem}
+  nav{display:grid;grid-template-columns:auto 1fr auto;gap:.35rem;margin:1rem 0}
+  #unseen{grid-column:1/-1}
+  p{font-size:1.07rem}
+  header span,header a{font-size:.71rem}
+  figcaption{font-size:.82rem}
+}

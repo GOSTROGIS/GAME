@@ -1,3 +1,4 @@
+import {publishJournal} from './field-journal.mjs';
 import { currentFaction, currentFactionProse } from '../../packages/content/src/faction-names.js';
 import {publishRegisters,verifyRegisters,registerLink,registers,registerPath} from './factions.mjs';
 import { marchOpponents } from '../../site/fight/march-opponents.mjs';
@@ -205,6 +206,7 @@ const rolls=await publishRegisters({registerStudy,image,link,e,section,shell,par
 await file('factions/index.html',shell('Factions',`<section class="hero"><div class="shell"><span class="eyebrow">Allegiances and tensions</span><h1>Factions</h1></div></section>`+rolls+'<section class="section shell">'+orderPanel+'</section>','Factions'));
 await file('404.html',shell('Page not found',`<section class="section shell"><h1>Road lost</h1><p>The road no longer leads here. <a href="${base}">Return to the archive</a>.</p></section>`));
 await publishFight(root,out);
+await publishJournal({file,e,cast});
 const namedCastIds=new Set(CHARACTERS.map(item=>item.id));
 await publishModelCatalog({root,out,base,yardPath,catalog:modelCatalog,comparisons,link,e,file,shell,entries:[
   ...ORIGINS.map(x=>({key:'origins/'+x.id,name:x.label,profile:'characters/origins/'+x.id+'/',spoiler:false})),

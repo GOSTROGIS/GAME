@@ -102,6 +102,11 @@ let world=fresh(),ready=false,shown='',selectFighter;
 const sound=find('sound');
 const whistle=createWhistle(sound,()=>world);
 function describe(){
+  const journal=new URL('journal/',location.href);
+  journal.searchParams.set('player',world.playerId);
+  journal.searchParams.set('place',world.region);
+  if(route)journal.searchParams.set('dungeon',route);
+  find('journal').href=journal;
   whistle.select(world.opponent);
   const {player:p,enemy:e}=world;
   find('player-name').textContent=p.stats.name;

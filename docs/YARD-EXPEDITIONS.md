@@ -29,3 +29,9 @@ node tools/gallery/test-beast-arts.mjs ../GAME-production/actor-production
 ```
 
 After building and serving the gallery, run `CHROME_PATH=/usr/bin/chromium node tools/gallery/check-expeditions-browser.mjs http://127.0.0.1:8344/` with your server address. The test creates an isolated save, wins with Dart, enters the second floor, reloads and returns to free selection.
+
+## Field journal
+
+The [field journal](https://gostrogis.github.io/GAME/fight/journal/) lists a sighting for each of the 22 regions, with links to every local leader. Choose **Next unvisited** to find a discovery for your current fighter. Each illustration shows the original coat. **Face** opens a free duel with the listed regional coat and threat tier. The return link preserves an expedition if you opened the journal during one. Only victories in Earned mode count towards regional discovery.
+
+When adding a region, choose a distinct reviewed beast in [field-journal.mjs](../tools/gallery/field-journal.mjs). Run `CHROME_PATH=/usr/bin/chromium node tools/gallery/check-journal-browser.mjs http://127.0.0.1:8344/` against a served gallery to check portrait loading, regional links, discovery state and mobile fit.

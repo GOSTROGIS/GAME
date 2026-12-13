@@ -116,3 +116,4 @@ body:not([data-route=""]) #stage[data-phase=ready]~#banner p{margin:0 0 7px;font
  body:not([data-route=""]) #stage{height:clamp(333px,45vh,490px)}
  body:not([data-route=""]) #stage[data-phase=ready]~#banner p{font-size:.8rem}
 }
+@media(max-width:560px){header{font-size:.63rem;letter-spacing:.04em;gap:.45rem}header svg{display:none}}
