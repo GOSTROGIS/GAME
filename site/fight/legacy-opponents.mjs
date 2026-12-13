@@ -430,6 +430,16 @@ export const legacyProfiles={
     move:[49, 2.78, 0, 3.06, 'The brass weight rises between his flues. Sidestep before the soot rolls out.', .652],
     recovery:1.08
   },
+  kett_sable:{
+    group:'cast',name:'Kett Sable',region:'Hearthmere',
+    move:[43, 2.58, 0, 2.18, 'The lantern dips across the account book. Sidestep the gold spark as it skids along the stones.', .57],
+    recovery:1.06
+  },
+  neris_thorn:{
+    group:'cast',name:'Neris Thorn',region:'Dunmire',
+    move:[51, 2.56, 0, 2.29, 'The crook plants and the lantern rises. Move to one side of the four rings of light.', .89],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

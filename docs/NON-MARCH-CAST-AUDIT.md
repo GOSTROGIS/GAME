@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 27 · Still open 111. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 29 · Still open 109. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -221,8 +221,10 @@ Original findings 138 · Reviewed replacements 27 · Still open 111. Select a na
 | [cast/bera_claymother](../site/model-catalog/views/cast-bera_claymother.webp) | P1 | [`f020a940c5`](animation/bera-claymother.gif) | Squared clay parcel, striped sleeves and tool roll at the hip Crossed apron straps, rolled hair and scalloped hem |
 | [cast/fenn_joryn](../site/model-catalog/views/cast-fenn_joryn.webp) | P1 | [`550d51c956`](animation/fenn-joryn.gif) | Openwork key and a hanging rope coil at the belt Double stitched mantle projects over both shoulders and clears the forearms |
 | [cast/dessa_mirel](../site/model-catalog/views/cast-dessa_mirel.webp) | P0 | [`c13769dd17`](animation/dessa-mirel.gif) | A small iron stamp sits above turning fingertips. A clasp joins the coat at the throat. The jaw continues cleanly into the shaded neck. The lined cape hangs behind both arms and breaks in long vertical folds at the hem. The weight and ledger hang from separate points on the belt. |
+| [cast/kett_sable](../site/model-catalog/views/cast-kett_sable.webp) | P1 | [`963a07263c`](animation/kett-sable.gif) | A narrow forelock crosses the brow. The lantern hangs at knee height by the account books. A strap crosses the shoulder cape beneath the raised open collar. |
 | [cast/torren_vale](../site/model-catalog/views/cast-torren_vale.webp) | P0 | [`be8d3a5c7a`](animation/torren-vale.gif) | The open hand loop hangs in two strands beneath a bearded face. Layered pauldrons enclose the scarf and separate from the banded sleeves. Beads settle along the lower bend of the rope. Crossed straps run over the back plate and the coat splits at the knee. |
 | [cast/alda_rime](../site/model-catalog/views/cast-alda_rime.webp) | P0 | [`8013b03151`](animation/alda-rime.gif) | Fingers rest at the breastplate. Bells fall in a straight row above the fans at her belt. Short dark hair leaves the neck clear. Brass studs follow the spine above the tattered red hem. |
+| [cast/neris_thorn](../site/model-catalog/views/cast-neris_thorn.webp) | P1 | [`2d31055758`](animation/neris-thorn.gif) | Lantern and crook balance across the iron mantle. A loop of rope hangs by the chimes. A strap crosses the cape between the fringes of the shoulder plates. |
 | [cast/edda_quill](../site/model-catalog/views/cast-edda_quill.webp) | P0 | [`d64b3624b4`](animation/edda-quill.gif) | Pewter hair and cheek creases read above the raised shell. The thumbs hold its lip. Shoulder plates overlap the mantle. The belt tools sit clear of the split hem. |
 | [cast/bram_caul](../site/model-catalog/views/cast-bram_caul.webp) | P0 | [`a1bfe93595`](animation/bram-caul.gif) | The folded writs hang clear of the boots. The hands keep their grip as the shaft swings across the chest. The back pouch lies across the mantle. Split coat panels frame the planted foot. |
 | [cast/olan_vey](../site/model-catalog/views/cast-olan_vey.webp) | P0 | [`9400c00248`](animation/olan-vey.gif) | The plumb bob hangs clear of the hand and three small pendants spread below the measuring frame. Pale hair leaves both eyes visible. Straps cross between separate pauldrons. The high collar wraps above the joint of the straps. |

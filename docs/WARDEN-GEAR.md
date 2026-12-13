@@ -286,6 +286,18 @@ Avar’s rent pin fastens below the soot. With the cornices and watch chains it 
 
 ![Avar Smoke in both sets from the front and back, attacking and moving](avar-gear.jpg)
 
+### [Kett Sable](https://gostrogis.github.io/GAME/fight/?player=kett_sable&opponent=knucklelatch)
+
+When a bridge vanishes from Vellin’s map, Kett can still find its knot in his cord. Each gate adds a clay pass to his cuff. The cord, rain folds and route knots add 15 health and 4 damage at 14 load. The timer, tablet cases and passes weigh 46.
+
+![Kett Sable in both sets from the front and back, attacking and moving](kett-gear.jpg)
+
+### [Neris Thorn](https://gostrogis.github.io/GAME/fight/?player=neris_thorn&opponent=knucklelatch)
+
+Neris keeps one depth peg in her cuff for the crossing below Reedward Bridge. At new moon she leaves it where the drowned parishioner can see it. The reed circlet, rush fringe and pegs add 14 health and 4 damage at 15 load. The lens, pier caps and floats weigh 46.
+
+![Neris Thorn in both sets from the front and back, attacking and moving](neris-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -1286,5 +1286,33 @@
       "combat": "6e0f183d74d7fa6c7adacf5adf3220464cce689afa20df31e448beeb9c8673a5"
     },
     "sheetSha256": "67b1547ac83339c935dc58c90ac130d03807b0648e869e9acb1c84a3320746c6"
+  },
+  "cast/kett_sable": {
+    "sha256": "963a07263cb530c2f42a250527b3a393299bd03e60328fb347f1fdb205423be4",
+    "portrait": "assets/characters/npcs/ember-ledger/kett-sable-v1.png",
+    "portraitSha256": "173c9c44907898aefb13ec198681236abcdd21b0844619ef83d23e874474b722",
+    "silhouette": "A narrow forelock crosses the brow. The lantern hangs at knee height by the account books.",
+    "rear": "A strap crosses the shoulder cape beneath the raised open collar.",
+    "views": {
+      "study": "a26e0d53d5461e5821ced423e8216095ac4c06b7b587e568bc2bd597947d0eaf",
+      "side": "7c9dd1f9f668267221ff3ea15e641ac7c6e079e8e9c6c1d5757325d642ce3d4c",
+      "rear": "96c6a5d0a8037581025a8b2f1d30afebd7ef76cae547e523525b36a9b6722c9c",
+      "combat": "0d6284642e18c8e92c84c276d14240b147ba4211d5aa3dcd42c50c6d39bc9774"
+    },
+    "sheetSha256": "f0a69216c1c0f33a6f9a69b099157ff4e61e1cca061b040c87ea6698303aa2ef"
+  },
+  "cast/neris_thorn": {
+    "sha256": "2d31055758ed9e84a7decb98092a86c8eb77ce8fd48d786268e9eccd8c863156",
+    "portrait": "assets/characters/npcs/bell-wardens/neris-thorn-v1.png",
+    "portraitSha256": "e28b70fe0dd6a7daaa8c6a55228a51eceba88c7ac54678b7c03d583a8f399020",
+    "silhouette": "Lantern and crook balance across the iron mantle. A loop of rope hangs by the chimes.",
+    "rear": "A strap crosses the cape between the fringes of the shoulder plates.",
+    "views": {
+      "study": "7609a5020344d3ec8b445362ef440603a7faa12496170abefec300d4aa8cd211",
+      "side": "18a3ff53a2e1ed9be495fc85390bf4c85b42707c04a69245328476e39c901a8c",
+      "rear": "c126ab06b2133632796fdfeba5a21292c53f89848725cc5bea0ce23ef5ec8d02",
+      "combat": "7a0ab34be60cefa8908192e10944f19c2b82f9c87f4d54dfccc17b99ea60979c"
+    },
+    "sheetSha256": "2e48691fdb3073e12a5a9170e0742d098025edaa15a1db652be32ccca8839257"
   }
 }

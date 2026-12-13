@@ -1847,7 +1847,7 @@
       "Yield": 74
     }
   },
-  "401ff4a0ab64936a6450ea7d72b227c45c389fde0c0fc67137c09fb8544882a3": {
+  "50cfb59866f87f10200e8f8b241fa1106d2797ccf6e5faab0b28d2787e410a8d": {
     "key": "cast/elior_thimble",
     "frames": {
       "Idle": 104,
@@ -2254,6 +2254,17 @@
       "Yield": 52
     }
   },
+  "963a07263cb530c2f42a250527b3a393299bd03e60328fb347f1fdb205423be4": {
+    "key": "cast/kett_sable",
+    "frames": {
+      "Idle": 102,
+      "Move": 36,
+      "Attack": 74,
+      "Hit": 22,
+      "Victory": 85,
+      "Yield": 66
+    }
+  },
   "b36c5946662048e58cf3e9533126d823f1ba270576201d2e452a01b7d0b974c4": {
     "key": "cast/kito_varn",
     "frames": {
@@ -2449,6 +2460,17 @@
       "Attack": 82,
       "Hit": 24,
       "Victory": 108,
+      "Yield": 78
+    }
+  },
+  "2d31055758ed9e84a7decb98092a86c8eb77ce8fd48d786268e9eccd8c863156": {
+    "key": "cast/neris_thorn",
+    "frames": {
+      "Idle": 110,
+      "Move": 44,
+      "Attack": 82,
+      "Hit": 26,
+      "Victory": 88,
       "Yield": 78
     }
   },

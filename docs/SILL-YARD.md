@@ -484,6 +484,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-flue-lynx.jpg) · [Player views](yard-flue-lynx-players.jpg)
 
+## Two lights at the crossing
+
+[Kett Sable](animation/kett-sable.gif) · Step clear before the spark flares on frame 43.
+
+[Neris Thorn](animation/neris-thorn.gif) · When the crook plants, leave the lantern beam before the first ring on frame 51.
+
+[Impact frames](yard-kett-sable.jpg) · [Player views](yard-kett-sable-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

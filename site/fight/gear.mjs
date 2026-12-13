@@ -618,6 +618,40 @@ export const fittings=new Map([
       {id:'plumb',name:'Plumb bobs',hp:5,damage:6,speed:-0.145,weight:13}
     ]}
   ]}],
+  ['kett_sable',{name:'Kett Sable',file:'kett-gear.glb',center:[0,1.655,.098],span:1.73,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose hair'},
+      {id:'cord',name:'Distance cord',hp:5,damage:1,speed:0.099,weight:4},
+      {id:'timer',name:'Timer band',hp:11,damage:2,speed:-0.089,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Courier mantle'},
+      {id:'fold',name:'Rain folds',hp:8,damage:1,speed:0.139,weight:7},
+      {id:'pouch',name:'Tablet cases',hp:23,damage:1,speed:-0.169,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Wrapped sleeves'},
+      {id:'tally',name:'Route knots',hp:2,damage:2,speed:0.053,weight:3},
+      {id:'seal',name:'Clay passes',hp:5,damage:6,speed:-0.127,weight:13}
+    ]}
+  ]}],
+  ['neris_thorn',{name:'Neris Thorn',file:'neris-gear.glb',center:[0,1.655,.098],span:1.73,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Short hair'},
+      {id:'reed',name:'Reed circlet',hp:4,speed:0.118,weight:4},
+      {id:'lens',name:'Watch lens',hp:13,damage:2,speed:-0.084,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Iron plates'},
+      {id:'rush',name:'Rush fringe',hp:8,damage:1,speed:0.117,weight:7},
+      {id:'pier',name:'Pier caps',hp:22,damage:1,speed:-0.197,weight:24}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Wool cuffs'},
+      {id:'peg',name:'Depth pegs',hp:2,damage:3,speed:0.043,weight:4},
+      {id:'buoy',name:'Brass floats',hp:5,damage:6,speed:-0.119,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

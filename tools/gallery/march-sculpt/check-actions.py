@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "neris_thorn": (110, 44, 82, 26, 88, 78),
+    "kett_sable": (102, 36, 74, 22, 85, 66),
     "avar_smoke": (112, 52, 89, 23, 102, 74),
     "flue_lynx": (100, 32, 84, 22, 96, 74),
     "fenn_joryn": (112, 46, 78, 26, 88, 76),
@@ -340,6 +342,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "neris_thorn",
+    "kett_sable",
     "avar_smoke",
     "flue_lynx",
     "fenn_joryn",
@@ -666,6 +670,8 @@ else:
 
 
 grips = {
+    "kett_sable": [("Hand.-1", "Bail")],
+    "neris_thorn": [("Hand.1", "Bail"), ("Hand.-1", "Crook")],
     "thorn_poacher": [("Hand.1", "Briar")],
     "grave_tithe_runner": [("Hand.-1", "Hook")],
     "gloamfarer": [("Hand.-1", "Hilt")],
@@ -1326,6 +1332,43 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "neris_thorn":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Head"), ("Bail", "Lantern")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.max(np.abs(local[:, :3, 3] - local[0, :3, 3])) < 1e-4
+        tip = M["Wave.3"]
+        size = np.linalg.norm(tip[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert np.max(abs(M["Crook"][34:55] - M["Crook"][34])) < 1e-4
+            print("Lantern", tip[51, :3, 3], size.argmax())
+            assert size.argmax() == 51 and size[51] > 0.95
+            assert abs(tip[51, 0, 3]) < 0.001 and abs(tip[51, 1, 3] + 1.947) < 0.001
+            assert np.ptp(M["Lantern"][:, 2, 3]) > 0.263
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
+        else:
+            assert size.max() < 0.001
+
+    if actor == "kett_sable":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Head"), ("Bail", "Lantern")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.max(np.abs(local[:, :3, 3] - local[0, :3, 3])) < 1e-4
+        tip = M["Spark"]
+        size = np.linalg.norm(tip[:, :3, 0], axis=1)
+        if name == "Attack":
+            print("Lantern", tip[43, :3, 3], size.argmax())
+            assert size.argmax() == 43 and size[43] > 0.95
+            assert abs(tip[43, 0, 3]) < 0.001 and abs(tip[43, 1, 3] + 2.087) < 0.001
+            assert np.ptp(M["Lantern"][:, 2, 3]) > 0.263
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
+        else:
+            assert size.max() < 0.001
 
     if actor == "avar_smoke":
 

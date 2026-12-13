@@ -245,12 +245,12 @@ def look(measured, gaze, opening):
     iris = bpy.data.materials["Hazel"]
     light = bpy.data.materials["Catchlight"]
     white = bpy.data.materials["Warm sclera"]
-    iris.diffuse_color = (0.046, 0.021, 0.011, 1)
+    iris.diffuse_color = (0.023, 0.011, 0.006, 1)
     lash.diffuse_color = (0.007, 0.004, 0.003, 1)
     light.diffuse_color = (0.716, 0.621, 0.462, 1)
     for mat in (iris, lash, white):
         mat.roughness = 0.881
-    white.diffuse_color = (0.388, 0.291, 0.222, 1)
+    white.diffuse_color = (0.225, 0.172, 0.142, 1)
     for s, (i, j) in [(-1, (33, 133)), (1, (362, 263))]:
         a, b = [measured.vertices[k].co.copy() + view @ toward * 0.0026 for k in (i, j)]
         dx = (b - a).normalized()
@@ -358,6 +358,17 @@ def orient(measured, **options):
         # Preserve the nose bridge but compress the false chin depth.
         q.z *= 1.039
         q.y *= 0.936
+        # Draw the lower jaw in below the cheekbone and hollow the cheek
+        # below the rim of each spectacle. Leave the measured eye line.
+        q.x *= 1 - 0.134 * smooth((-q.z - 0.031) / 0.074)
+        hollow = exp(
+            -(((abs(q.x) - 0.052) / 0.019) ** 2) - ((q.z + 0.047) / 0.023) ** 2
+        )
+        q.y += (
+            0.009 * hollow
+            - 0.005 * exp(-(((q.z + 0.022) / 0.012) ** 2)) * abs(q.x) / 0.057
+        )
+        q.z += 0.006 * abs(q.x / 0.072) * smooth((-q.z - 0.043) / 0.047)
         v.co = origin + view @ q
     look(measured, **options)
     matches.update(pairs)
@@ -450,9 +461,9 @@ def temple(u, v):
     p = face[rim[round(u * (len(rim) - 1))]]
     return p.lerp(
         pt(
-            0.058 * sin(pi * (u - 0.5)) + 0.005,
-            0.061 * cos(pi * (u - 0.5)),
-            1.821 - 0.049 * abs(u - 0.5),
+            0.069 * sin(pi * (u - 0.5)) + 0.009,
+            0.051 * cos(pi * (u - 0.5)),
+            1.813 - 0.037 * abs(u - 0.5),
         ),
         v,
     )
@@ -530,10 +541,25 @@ for s in (-1, 1):
 
     oval(ear - X * s * 0.011, X * 0.023, Y * 0.019, Z * 0.028, skin, 18)
     # Rim and concha are visible edge-on over the cheek in profile.
-    ring(ear + X * s * 0.012, Y * 0.015, Z * 0.024, 0.0031, skin)
-    oval(ear + X * s * 0.013, 0.002 * X, 0.011 * Y, 0.019 * Z, shadow)
-    ring(ear + X * s * 0.015, Y * 0.008, Z * 0.014, 0.0022, skin)
-    oval(ear, 0.012 * X, 0.016 * Y, 0.026 * Z, skin)
+    oval(ear + X * s * 0.003, 0.013 * X, 0.018 * Y, 0.03 * Z, skin, 19)
+    oval(ear + X * s * 0.014, 0.003 * X, 0.009 * Y, 0.015 * Z, shadow, 19)
+
+    def helix(t):
+        a = -1.83 + t * 5.066
+        return ear + pt(
+            s * (0.014 + 0.005 * sin(t * pi)),
+            0.014 * cos(a) + 0.003 * sin(a),
+            0.025 * sin(a) + 0.002,
+        )
+
+    tube(helix, lambda t: 0.0013 + 0.0038 * sin(t * pi), skin, 28)
+    tube(
+        lambda t: helix(0.13 + 0.738 * t).lerp(ear + X * s * 0.017, 0.48),
+        lambda t: 0.0026 * sin(pi * t),
+        shade,
+        19,
+    )
+    oval(ear + pt(s * 0.014, 0.008, -0.019), X * 0.007, Y * 0.008, Z * 0.011, skin, 12)
 
 
 for indices in [(107, 66, 105, 63, 70), (336, 296, 334, 293, 300)]:
@@ -629,13 +655,17 @@ def complexion(mesh):
         (362, 263, 327, 291, 346, 334, 454),
     ]:
         eye = (point(a) + point(b)) * 0.5
-        dab(eye, 0.028, 0.014, [0.083, 0.041, 0.034], 0.81)
+        dab(eye, 0.039, 0.024, [0.063, 0.029, 0.022], 0.86)
+        dab(eye, 0.022, 0.019, [0.038, 0.019, 0.015], 0.83)
+        dab(eye - [0, 0.015], 0.017, 0.003, [0.067, 0.021, 0.012], 0.86)
         dab(eye + [0.001, 0.007], 0.021, 0.007, [0.05, 0.024, 0.017], 0.69)
         dab(point(brow), 0.021, 0.008, [0.124, 0.057, 0.036], 0.77)
-        dab(eye - [0, 0.007], 0.016, 0.0027, [0.313, 0.166, 0.12], 0.54)
-        dab(eye - [0, 0.012], 0.016, 0.0028, [0.137, 0.058, 0.043], 0.67)
+        dab(eye - [0, 0.007], 0.016, 0.0027, [0.212, 0.102, 0.061], 0.41)
+        dab(eye - [0, 0.012], 0.016, 0.0028, [0.071, 0.029, 0.022], 0.75)
         dab(point(cheek) - [0, 0.011], 0.028, 0.016, [0.317, 0.088, 0.062], 0.41)
         dab(point(cheek) + [0.001, 0.002], 0.016, 0.006, [0.346, 0.19, 0.097], 0.48)
+        dab(point(cheek) - [0, 0.031], 0.021, 0.016, [0.09, 0.032, 0.019], 0.45)
+        dab(point(cheek) - [0.003, 0.004], 0.014, 0.007, [0.419, 0.209, 0.147], 0.42)
         dab(point(c), 0.007, 0.0041, [0.089, 0.039, 0.025], 0.64)
         dab(point(c) + [0, 0.011], 0.006, 0.014, [0.176, 0.073, 0.041], 0.47)
         dab(point(d), 0.009, 0.006, [0.089, 0.039, 0.022], 0.71)
@@ -670,7 +700,16 @@ def complexion(mesh):
     for j in range(71):
         p = noise.normal(0, 0.028), noise.normal(-0.02, 0.006)
         dab(p, 0.00079, 0.00064, [0.071, 0.027, 0.017], noise.uniform(0.12, 0.44))
-    grain = noise.normal(0, 0.009, (n, n, 1))
+    for j in range(157):
+        p = noise.uniform(-0.077, 0.077), noise.uniform(-0.072, 0.052)
+        dab(
+            p,
+            0.0005 + 0.0017 * noise.random(),
+            0.0017,
+            [0.068, 0.028, 0.012],
+            noise.uniform(0.06, 0.28),
+        )
+    grain = noise.normal(0, 0.012, (n, n, 1))
     rgba = np.ones((n, n, 4), dtype=np.float32)
     rgba[:, :, :3] = np.clip(color + grain, 0, 1) ** (1 / 2.2)
     img = bpy.data.images.new("Underpass light", width=n, height=n, alpha=False)
@@ -745,6 +784,28 @@ for j in range(119):
         rng.choice(greys),
         23,
     )
+    # Follow each main lock outwards, with separate tips breaking the
+    # outline. Do not consume the stream that places his existing curls.
+    for strand in range(2):
+        spread = 0.013 + 0.028 * abs(sin(3.1 * a + phase + 0.39 * strand))
+
+        def wisp(t):
+            f = t * 14 + phase + strand * 0.913
+            reach = spread * abs(t) ** 1.43 + 0.012 * sin(pi * t)
+            return lock(0.901 * t) + pt(
+                reach * sin(a) + 0.013 * sin(f) * t,
+                -reach * cos(a) + 0.013 * cos(f * 1.27) * t - 0.026 * t * t,
+                0.017 * sin(t * pi)
+                + 0.016 * cos(f + 0.72) * t
+                + 0.031 * t * t * sin(j * 5.4),
+            )
+
+        tube(
+            wisp,
+            lambda t: 0.00023 + (0.00177 - 0.00055 * strand) * (1 - 0.99 * t * t),
+            greys[(j + 2 * strand) % 5],
+            25,
+        )
 for i in range(47):
     a = rng.uniform(-2.61, 2.17)
 
@@ -804,6 +865,74 @@ for lip in ([61, 40, 37, 0], [291, 270, 267, 0]):
             lambda t: 0.00036 + 0.00161 * sin(t * pi),
             rng.choice(greys),
             19,
+        )
+# Fine sideburns follow the measured cheek back towards the hairline.
+for side in (-1, 1):
+    ear = skull + pt(0.081 * side, 0.009 - 0.032 * side, -0.011)
+    ids = [127, 234, 93, 132, 58, 172] if side < 0 else [356, 454, 323, 361, 288, 397]
+    for j in range(54):
+        f = j / 53
+        root = ear + pt(
+            side * (0.012 + 0.009 * sin(8 * j)), 0.047 - 0.053 * f, 0.086 - 0.017 * f
+        )
+        mid = ear + pt(
+            side * (0.033 + 0.012 * sin(4 * j)), 0.015 - 0.054 * f, 0.021 + 0.032 * f
+        )
+        end = (
+            wave([face[i] for i in ids], 0.192 + 0.688 * (1 - f))
+            if f < 0.42
+            else ear + pt(side * 0.047, -0.036 - 0.062 * f, 0.021 - 0.013 * sin(j))
+        )
+
+        def side_wave(t):
+            k = j * 2.43 + t * 12.67
+            return root.lerp(mid, t).lerp(mid.lerp(end, t), t) + pt(
+                side * 0.007 * cos(k), 0.012 * sin(k + 0.4), 0.011 * sin(k + 1.7)
+            ) * sin(pi * t)
+
+        tube(
+            side_wave,
+            lambda t: 0.00029 + (0.0021 + 0.0015 * sin(4 * j) ** 2) * sin(pi * t),
+            greys[(j * 7 % 17) % 5],
+            22,
+        )
+    # Curl fine strands across the join of the scalp and temples.
+    for j in range(28):
+        f = j / 27
+        x = 0.019 + 0.059 * f
+        root = cap + pt(side * x, 0.078 - 0.042 * f, 0.047 + 0.013 * sin(4 * f))
+        tip = ear + pt(side * (0.018 + 0.035 * f), -0.062 + 0.036 * f, 0.05 - 0.055 * f)
+        mid = cap + pt(side * x * 1.42, 0.001, 0.117 - 0.053 * f + 0.016 * sin(j * 2))
+
+        def stray(t):
+            q = 13 * t + j * 1.29
+            return root.lerp(mid, t).lerp(mid.lerp(tip, t), t) + pt(
+                side * 0.01 * sin(q), 0.011 * sin(q + 0.421), 0.012 * cos(q)
+            ) * sin(pi * t)
+
+        tube(
+            stray,
+            lambda t: 0.00039 + 0.00156 * (1 - t * t),
+            greys[(j * 11 % 17) % 5],
+            31,
+        )
+    for i in range(38):
+        f = i / 37
+        start = face[2] + view @ pt(side * 0.014 * f, 0.005, -0.007 * f)
+        tip = face[61 if side < 0 else 291] + view @ pt(
+            side * (0.005 + 0.009 * sin(3.77 * i)), 0.009, -0.018 * f
+        )
+        tube(
+            lambda t: start.lerp(tip, t)
+            + view
+            @ pt(
+                0.005 * sin(11 * t + i) * t,
+                0.011 * sin(pi * t),
+                0.003 * cos(t * 7 + i) + 0.007 * sin(pi * t) * (1 - f),
+            ),
+            lambda t: 0.00027 + 0.0017 * (1 - t * t),
+            greys[(i * 3) % 5],
+            17,
         )
 # Open lenses, deep turned rims, adjustable side screws and a wire
 # bridge. A fine reflected arc crosses the upper bevel of each glass.
@@ -956,7 +1085,7 @@ for s in (-1, 1):
     tube(lambda t: facing(0.989, t), 0.0033, reed[4])
     for side in (-1, 1):
 
-        def leather(u, v):
+        def leather(u, v, side=side):
             a = (0.25 if side == 1 else 0.75) + s * (
                 0.123 + 0.041 * (u - 0.5) - (0.014 if side > 0 else 0.237) * v
             )
@@ -978,16 +1107,43 @@ for s in (-1, 1):
         ring(p, X * 0.021, Z * 0.028, 0.0048, iron)
         for j in range(6):
             bead(leather(0.41, 0.117 * j + 0.092), 0.0037, brassy)
-    tube(
-        lambda u: pt(
-            s * (0.071 + 0.127 * u),
-            0.107 - 0.239 * u,
-            1.507 - 0.031 * u + 0.012 * sin(pi * u),
-        ),
-        0.021,
-        buck,
-        14,
+
+    # Lay a stitched saddle from the front strap to the crossing on
+    # his back. Riveted ends overlap the straps as his arms rise.
+    def shoulder(t, v):
+        # The bodice's front and back use opposite winding along X.
+        # Follow the actual strap borders to seat the saddle at either end.
+        a = 0.25 - s * (0.123 + 0.041 * (v - 0.5) - 0.014 * 0.074)
+        p = bodice(a, 0.929 - 0.888 * 0.074) + pt(
+            -0.023 * s * 0.926, 0.019 - 0.007 * s, 0.013
+        )
+        q = pt(s * (0.124 + (v - 0.5) * 0.042), 0.008, 1.582)
+        r = leather(v, 0.075, side=-1)
+        bow = p.lerp(q, t).lerp(q.lerp(r, t), t)
+        return bow + pt(
+            0, 0.003 * cos(pi * t), 0.002 + 0.003 * sin(pi * v)
+        )
+
+    patch(
+        "Shoulder leather",
+        shoulder,
+        31,
+        8,
+        rear,
+        lambda t, v: (337 + 7 * v, 183 + 24 * t),
     )
+    for edge in (0.016, 0.984):
+        tube(lambda t: shoulder(t, edge), 0.0033, buck, 26)
+        for j in range(15):
+            tube(
+                lambda t: shoulder((j + 0.55 * t) / 15, 0.12 + 0.75 * edge)
+                + Z * 0.0021,
+                0.00135,
+                straw,
+                5,
+            )
+    for end in (0.038, 0.941):
+        bead(shoulder(end, 0.5), 0.0068, brassy)
 brush.bone = "Breastplate"
 
 

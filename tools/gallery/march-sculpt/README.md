@@ -917,3 +917,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Flue Lynx](../../../docs/animation/flue-lynx.gif) | flue.py | Head and Bib |
 | [Avar Smoke](../../../docs/animation/avar-smoke.gif) | avar.py | Head and Bob |
+
+### Two lights at the crossing
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Kett Sable](../../../docs/animation/kett-sable.gif) | kett.py | Head and Spark |
+| [Neris Thorn](../../../docs/animation/neris-thorn.gif) | thorn.py | Head and Lantern |

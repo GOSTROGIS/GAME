@@ -1,5 +1,5 @@
 {
-  "revision": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
+  "revision": "4b9c316a08e66d716af08750dda579e95665e079",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -145,14 +145,14 @@
       }
     },
     "cast/kett_sable": {
-      "model": "work/actor-drafts/cast/kett_sable/landmark-distal-torso-inset-rig.glb",
-      "sha256": "4dfbc2b08a3c56aec3960a71e946a0fb52eba1af094bb91254eb2a83288656bc",
-      "bytes": 3597808,
+      "model": "work/actor-drafts/cast/kett_sable/courtyard/model.glb",
+      "sha256": "963a07263cb530c2f42a250527b3a393299bd03e60328fb347f1fdb205423be4",
+      "bytes": 11473140,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
       }
     },
     "cast/torren_vale": {
@@ -178,14 +178,14 @@
       }
     },
     "cast/neris_thorn": {
-      "model": "work/actor-drafts/cast/neris_thorn/neris-thorn-cast-rig.glb",
-      "sha256": "603e803519af11544f1784ed95d8e78af05a7eece2b322277dbb0e627b23b64f",
-      "bytes": 6108632,
+      "model": "work/actor-drafts/cast/neris_thorn/courtyard/model.glb",
+      "sha256": "2d31055758ed9e84a7decb98092a86c8eb77ce8fd48d786268e9eccd8c863156",
+      "bytes": 12546952,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
       }
     },
     "cast/edda_quill": {
@@ -6411,15 +6411,14 @@
     },
     "cast/elior_thimble": {
       "model": "work/actor-drafts/cast/elior_thimble/elior-thimble.glb",
-      "bytes": 14686624,
-      "sha256": "401ff4a0ab64936a6450ea7d72b227c45c389fde0c0fc67137c09fb8544882a3",
+      "bytes": 21641344,
+      "sha256": "50cfb59866f87f10200e8f8b241fa1106d2797ccf6e5faab0b28d2787e410a8d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
-        "timestamp": 1797112202
-      },
-      "archiveRevision": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e"
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
+      }
     },
     "bestiary/grate_shadow": {
       "model": "work/actor-drafts/bestiary/grate_shadow/grate-shadow.glb",
