@@ -44989,6 +44989,42 @@
     "work/actor-drafts/cast/avren_doss/courtyard/submission.json": {
       "bytes": 745,
       "sha256": "af9146f486e498b84f92981b3dc686242f67494ba0ebadc0eb9987f1538e42ba"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/model.glb": {
+      "bytes": 6390104,
+      "sha256": "f020a940c50a3f11c1abfda131bd05946cebcf2f09d361f47d775469079bfc64"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/review.json": {
+      "bytes": 258,
+      "sha256": "1ea80bad2e9d78c63997c1d9957850317e73e6650b4ce33ee662995f115b0031"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "7f1b19748d802fc0cdbef412bb8bf6609daa35ce9c2a47e3f3fb9592bf25ff48"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/clips.json": {
+      "bytes": 749,
+      "sha256": "1dc8711d28d8be15877adf72552bc15f831a6918f7772607bdbb2cfa2f61a17f"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/front.webp": {
+      "bytes": 53850,
+      "sha256": "bf58de31d245cd0366ef0ab5ccfce9e3ccec05d07ded56489c61f0bb3306a84e"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/side.webp": {
+      "bytes": 46022,
+      "sha256": "a19e73ed53ca67d96cba3631dafbbcb1188f2fb1993164e7fe9cac341902e1cd"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/rear.webp": {
+      "bytes": 51784,
+      "sha256": "7066acf19a6b70f82d9cb6fcae1bf71fb162816a71bd253abcb0f116df1deece"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/combat.webp": {
+      "bytes": 50748,
+      "sha256": "99097c6176a52c0fdcb99fa43208c5849e2e871627e2bf12c9cea9c1611448e3"
+    },
+    "work/actor-drafts/cast/bera_claymother/courtyard/submission.json": {
+      "bytes": 733,
+      "sha256": "3d276c1dc4d93eb671733d256a0802407a5cb261dc155e0ea7580213ea6e1144"
     }
   }
 }

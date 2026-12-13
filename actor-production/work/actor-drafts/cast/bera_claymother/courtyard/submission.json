@@ -1,0 +1,13 @@
+{
+  "sha256": "f020a940c50a3f11c1abfda131bd05946cebcf2f09d361f47d775469079bfc64",
+  "portrait": "assets/characters/npcs/ember-ledger/bera-claymother-v1.png",
+  "portraitSha256": "8201b688abba650841f01c7f08f16ad55b91f5afc860914dcb2e424a98b9fb3b",
+  "silhouette": "Squared clay parcel, striped sleeves and tool roll at the hip",
+  "rear": "Crossed apron straps, rolled hair and scalloped hem",
+  "views": {
+    "study": "bf58de31d245cd0366ef0ab5ccfce9e3ccec05d07ded56489c61f0bb3306a84e",
+    "side": "a19e73ed53ca67d96cba3631dafbbcb1188f2fb1993164e7fe9cac341902e1cd",
+    "rear": "7066acf19a6b70f82d9cb6fcae1bf71fb162816a71bd253abcb0f116df1deece",
+    "combat": "99097c6176a52c0fdcb99fa43208c5849e2e871627e2bf12c9cea9c1611448e3"
+  }
+}
