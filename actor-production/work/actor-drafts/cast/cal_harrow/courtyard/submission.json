@@ -1,0 +1,13 @@
+{
+  "sha256": "7b69e89b871a962db5b7e78fcabec9de317d994981e4ffa77d2e9e821c5b5d5f",
+  "portrait": "assets/characters/npcs/reed-sisters/cal-harrow-v1.png",
+  "portraitSha256": "1d7ce01a6c06d4b81bccdaa0dc4071e09581941d52dd994f9275a5d8e2ddc01d",
+  "silhouette": "The brass sieve hangs opposite the long teeth of the rake. Salt vials circle the belt.",
+  "rear": "The hood stands away from his neck. Striped folds of cloth fall below the belt.",
+  "views": {
+    "study": "2f31b6549bffaa97c2313c7d5ded2d9be3f67f9dbd2c722f2092a3e0e950c8ba",
+    "side": "e4532f60779021afdb46b5328a7c3b9fa1ec8fa1e9fb67c969e0630a259da763",
+    "rear": "52ddf5f8b785b180ce274c6d17202fef30d0251cbd74958bc7dd7ba063d1cf83",
+    "combat": "1f2083bea70e6ccdb8f1cbf0c1a15d5fb815c1ec9e23af4c96a35fc7474fd7db"
+  }
+}
