@@ -1,3 +1,4 @@
+import { bundle } from './bundled-fighters.mjs';
 // Keep the original findings intact. Only count a changed export with matching
 // review evidence and a full playable action set as a replacement.
 import {access, readFile, writeFile} from 'node:fs/promises';
@@ -31,13 +32,12 @@ for (const audit of audits) {
     if (sha256.startsWith(old)) continue;
     const review = reviews[key];
     let clip = clips[sha256];
-    // The local starter has its own seven-action file outside the opponent ledger.
-    if (key==='origins/bell_warden') {
-      const glb = await readFile(new URL('../../site/fight/assets/bell-warden.glb',import.meta.url));
-      if (createHash('sha256').update(glb).digest('hex')!==sha256) throw Error('Stale Bell Warden');
+    if (bundle[key]) {
+      const glb = await readFile(new URL('../../site/fight/assets/'+bundle[key]+'.glb',import.meta.url));
+      if (createHash('sha256').update(glb).digest('hex')!==sha256) throw Error('Stale local model '+key);
       const {animations} = JSON.parse(glb.toString('utf8',20,20+glb.readUInt32LE(12)));
       clip = {key,frames:Object.fromEntries(animations.map(a=>[a.name,a.channels.length]))};
-      if (!clip.frames.Dodge) throw Error('Missing Dodge');
+      if (key==='origins/bell_warden' && !clip.frames.Dodge) throw Error('Missing Dodge');
     }
     if (review?.sha256!==sha256 || clip?.key!==key ||
         !['Idle','Move','Attack','Hit','Victory','Yield'].every(n=>clip.frames[n]>0))

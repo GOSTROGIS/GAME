@@ -1,5 +1,5 @@
 {
-  "revision": "9fedffe9fc7f08657750023144727af323769c45",
+  "revision": "77fdf4bef14da301c5bc420468840fa1001b26e4",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -3324,14 +3324,14 @@
       }
     },
     "bestiary/knucklelatch": {
-      "model": "work/actor-drafts/bestiary/knucklelatch/knucklelatch-authored.glb",
-      "sha256": "bd903d4d1c920a1afeaa2a9103b5a527c1c4f15da1aec68e5abcaffa4851a436",
-      "bytes": 4709904,
+      "model": "work/actor-drafts/bestiary/knucklelatch/courtyard/model.glb",
+      "sha256": "d814a12afb28a09a5ae876f4abc3b5dd9c048a65c905be8609f0a9d5005cb0e5",
+      "bytes": 5647952,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796976593,
-        "commit": "2ce5d5f12d0cb07b80251fefca0a9eeeeda53ed2"
+        "commit": "77fdf4bef14da301c5bc420468840fa1001b26e4",
+        "timestamp": 1797202022
       }
     },
     "bestiary/hinge_widow": {
@@ -4369,14 +4369,14 @@
       }
     },
     "cast/vesper_cant": {
-      "model": "work/actor-drafts/cast/vesper_cant/vesper-cant.glb",
-      "sha256": "8e6236db3252d363aab5197962a169ff88ecc122163778e78bb5fdb331740753",
-      "bytes": 8891240,
+      "model": "work/actor-drafts/cast/vesper_cant/courtyard/model.glb",
+      "sha256": "d8b7e7c191e9a5e01369039253f0b15617515c918a8cac11321beeb846d9e1bf",
+      "bytes": 11543396,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "77fdf4bef14da301c5bc420468840fa1001b26e4",
+        "timestamp": 1797202022
       }
     },
     "cast/sister_sile": {

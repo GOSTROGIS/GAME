@@ -67,6 +67,7 @@ def publish(mode, prod, folder):
     elif not source.is_relative_to(game / "assets") and not (
         (key.startswith(("bestiary/", "cast/")) and source == procession)
         or (key.startswith("cast/") and source == catalog_portrait)
+        or (key == "cast/vesper_cant" and source == game / "site/infirmary/vesper_cant.webp")
     ):
         raise ValueError(portrait)
     raw = (folder / "model.glb").read_bytes()
@@ -195,8 +196,13 @@ def publish(mode, prod, folder):
     )
     cat["revision"] = rev
     (catalog_dir / "catalog.json").write_bytes(encode(cat))
-    if key == "origins/bell_warden":
-        (game / "site/fight/assets/bell-warden.glb").write_bytes(raw)
+    local = {
+        "origins/bell_warden": "bell-warden",
+        "cast/vesper_cant": "vesper-cant",
+        "bestiary/knucklelatch": "knucklelatch",
+    }.get(key)
+    if local:
+        (game / "site/fight/assets" / f"{local}.glb").write_bytes(raw)
 
 
 if __name__ == "__main__":

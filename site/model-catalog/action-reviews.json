@@ -2252,5 +2252,33 @@
       "combat": "6e595baf40d9eb6c47434863aa5fe6c45d0e3e3a24ef00bcf9b5ff814feac632"
     },
     "sheetSha256": "8dc7608f9d7b5c8d75c3c32f1398b9f29727f57bcbdc7f742aabf4610cecc264"
+  },
+  "bestiary/knucklelatch": {
+    "sha256": "d814a12afb28a09a5ae876f4abc3b5dd9c048a65c905be8609f0a9d5005cb0e5",
+    "portrait": "assets/bestiary/forms/threshold_crabs/knucklelatch-v1.png",
+    "portraitSha256": "ea96f993878071bcbed8df7f0d5ee877c395ae0ba5a688b2a98fcfc6243db8a2",
+    "silhouette": "The slate bends around the mantle. Six overlapping scales carry the two barrel hinges below the top slates.",
+    "rear": "The curved lip wraps over the lower shell, with a dark underlayer visible between the borders. The claws and six legs retain independent movement.",
+    "views": {
+      "study": "0f504a151f478bd9f7db95b739db6170bbf1591d658447841fb16e931805af21",
+      "side": "be4b65297deaa270e8b8e594f03032e0cd69f19ed56d3fa7ecc779127b476309",
+      "rear": "30967c414cd718c7dade17451b640d64de637dfcd30aea6e44debd89214b7e49",
+      "combat": "148b165a8f84cf18c8854eda8c4c28241875f442c61a36377876c502f4d68631"
+    },
+    "sheetSha256": "47858d7c457b5538fd57ae33409ce449d814ec2448f597737224a0a28a005e13"
+  },
+  "cast/vesper_cant": {
+    "sha256": "d8b7e7c191e9a5e01369039253f0b15617515c918a8cac11321beeb846d9e1bf",
+    "portrait": "site/infirmary/vesper_cant.webp",
+    "portraitSha256": "8bc54208b8c45f9fe19397835a65d661a82ae61416618541a507eea93e57d7c8",
+    "silhouette": "Rebuilt the head in rounded cross sections with closed lids and gold seams. Separate fingers open above both sleeves. Twenty knots follow the new centre band where the printed hand used to be.",
+    "rear": "The fluted collar runs behind the jaw and under the veil. Both outer wings retain their own moving tips.",
+    "views": {
+      "study": "e91e4bed13aaefab99669dc636af9dc14601462b79dc1933ba392f6f56f3612d",
+      "side": "292e40c4c5f4f8b2e4a6c87f5b3ae499943ac12bfc70af92d77676b0e59bce43",
+      "rear": "745018191d1bbdce28da46f76e9cccfe85d263bb7fb35cba5b38ea6c46faa8ac",
+      "combat": "2ea4bbc983fd6d53d7658d6902d34a1690efd5e1ceb0f5b3f3f2871313204111"
+    },
+    "sheetSha256": "e9b9ea0d96368c0f16526b254cc64a9b83bb8066a15e838f604d3e945c27ccdd"
   }
 }

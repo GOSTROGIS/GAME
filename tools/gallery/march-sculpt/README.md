@@ -1160,3 +1160,18 @@ Use Blender with the destination GLB after `--` for each of the three studies. C
 * [Bessie Surl](../../../docs/animation/bessie-surl.gif) · `bessie.py` · Check the bell and its tongue against the ring.
 * [Harlowe Nitt](../../../docs/animation/harlowe-nitt.gif) · `harlowe.py` · Check the lantern’s grip and the forward limit of the wick.
 * [Liria Whelp](../../../docs/animation/liria-whelp.gif) · `liria.py` · Check both grips on the cord and the knot nearest its centre.
+
+### Restoring the local pair
+
+[Knucklelatch](../../../docs/animation/knucklelatch.gif) and [Vesper Cant](../../../docs/animation/vesper-cant.gif) have local copies for the opening duel. Reproduce their repairs from the preceding rigged masters in `ac76753` using Blender 4.3.2. The recipe verifies the animation samplers and inverse bind matrices against the source before it writes the result.
+
+```sh
+work=$(mktemp -d)
+for id in knucklelatch vesper-cant; do
+  git show "ac76753:site/fight/assets/$id.glb" | git lfs smudge > "$work/$id.glb"
+  blender -b -t 4 --python-exit-code 1 -P tools/gallery/march-sculpt/restore.py -- "$work/$id.glb" "$work/$id/model.glb"
+  cmp "$work/$id/model.glb" "site/fight/assets/$id.glb"
+done
+```
+
+Promote a new revision through `archive-action.py`. The integration step also writes the local GLB. Update its pointer claim in the LFS repair manifest and remeasure the travelling wardrobe before building the gallery. Vesper’s attack uses 30 samples per second and reaches contact at one second.

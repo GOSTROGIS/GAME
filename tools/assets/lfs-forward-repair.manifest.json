@@ -6,7 +6,7 @@
     "pointerClaims": 221,
     "exactPayloadsRecovered": 221,
     "unresolved": 0,
-    "expectedBytes": 216262467,
+    "expectedBytes": 219625327,
     "byClass": {
       "bridge_runtime": 96,
       "bridge_seed": 24,
@@ -1363,8 +1363,8 @@
     },
     {
       "path": "site/fight/assets/knucklelatch.glb",
-      "oidSha256": "a9b58c0e679a8404736e470301bc154c16f5f84e9d62a44c8a8b6092415de650",
-      "bytes": 4916988,
+      "oidSha256": "d814a12afb28a09a5ae876f4abc3b5dd9c048a65c905be8609f0a9d5005cb0e5",
+      "bytes": 5647952,
       "assetClass": "fight_pilot",
       "status": "recovered_exact_payload",
       "forwardAction": "Verify this authored animation export against its published Git LFS payload in acceptance."
@@ -1723,8 +1723,8 @@
     },
     {
       "path": "site/fight/assets/vesper-cant.glb",
-      "oidSha256": "d60c985454ae700d96e46a17efd7589326458bfb0efcbb281d1238d9e51a5366",
-      "bytes": 8911500,
+      "oidSha256": "d8b7e7c191e9a5e01369039253f0b15617515c918a8cac11321beeb846d9e1bf",
+      "bytes": 11543396,
       "assetClass": "infirmary_cast",
       "status": "recovered_exact_payload",
       "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."

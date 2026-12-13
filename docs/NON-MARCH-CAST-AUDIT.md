@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 52 · Still open 86. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 53 · Still open 85. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -260,3 +260,4 @@ Original findings 138 · Reviewed replacements 52 · Still open 86. Select a nam
 | [cast/mara_wick](../site/model-catalog/views/cast-mara_wick.webp) | P0 | [`03c560c9d9`](animation/mara-wick.gif) | A narrow taper and a hanging lantern give two points of light against the gown. The raised hands separate from the folded flight feathers. A train trails behind the profile. Individual rows of feathers overlap below the shoulder hinges and leave the central braid visible. |
 | [cast/iolan_reed](../site/model-catalog/views/cast-iolan_reed.webp) | P0 | [`3881b8e379`](animation/iolan-reed.gif) | One wing carries rows of pale feathers. The other stretches a torn membrane across long fingers. A little lamp hangs below the outstretched palm. The perforated golden disk sits clear of the wing joints. A bronze bell hangs beneath the leaf-shaped blade and the small seed lies on curled fingers. |
 | [cast/nerin_veil](../site/model-catalog/views/cast-nerin_veil.webp) | P0 | [`cf98070d17`](animation/nerin-veil.gif) | A pearl halo glows behind the horns and swept hair. A gold thread reaches from the raised needle to the open red mouth in her lap. The skirt covers the seat and breaks visibly around the knees. A heavy braid hangs in the opening between two rows of flight feathers. |
+| [cast/vesper_cant](../site/model-catalog/views/cast-vesper_cant.webp) | P1 | [`d8b7e7c191`](animation/vesper-cant.gif) | Rebuilt the head in rounded cross sections with closed lids and gold seams. Separate fingers open above both sleeves. Twenty knots follow the new centre band where the printed hand used to be. The fluted collar runs behind the jaw and under the veil. Both outer wings retain their own moving tips. |

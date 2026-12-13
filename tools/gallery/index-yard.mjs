@@ -1,3 +1,4 @@
+import { bundle } from './bundled-fighters.mjs';
 // Refresh the clip ledger on promotion, from the exact bytes released by the studio.
 import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
@@ -18,10 +19,10 @@ for (const key of Object.keys({...reviews,...actionReviews}).sort()) {
   const hash = createHash('sha256').update(bytes).digest('hex');
   if (hash !== actor.sha256 || bytes.length !== actor.bytes || bytes.readUInt32LE(8) !== bytes.length ||
       bytes.toString('ascii', 0, 4) !== 'glTF') throw Error('Wrong or unresolved GLB for '+key);
-  // The default player ships locally and has a seventh clip for dodging.
-  if (key === 'origins/bell_warden') {
-    const local = await readFile(new URL('../../site/fight/assets/bell-warden.glb',import.meta.url));
-    if (!bytes.equals(local)) throw Error('Bundled Bell Warden differs from the reviewed archive');
+  // Vesper has 30 Hz attack samples. The local rigs bypass the 24 Hz stream ledger.
+  if (bundle[key]) {
+    const local = await readFile(new URL('../../site/fight/assets/'+bundle[key]+'.glb',import.meta.url));
+    if (!bytes.equals(local)) throw Error('Bundled fighter differs from the reviewed archive: '+key);
     continue;
   }
   const doc = JSON.parse(bytes.toString('utf8',20,20+bytes.readUInt32LE(12)));

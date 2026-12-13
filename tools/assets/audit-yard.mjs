@@ -64,11 +64,7 @@ function checkGLB(b) {
   const { animations = [] } = JSON.parse(b.subarray(20, 20 + b.readUInt32LE(12)));
   return actions.every((name) => animations.some((a) => a.name === name && a.channels.length));
 }
-const bundle = {
-  'cast/vesper_cant': 'vesper-cant',
-  'bestiary/knucklelatch': 'knucklelatch',
-  'origins/bell_warden': 'bell-warden',
-};
+const { bundle } = await load('tools/gallery/bundled-fighters.mjs');
 const unchecked = [],
   pending = [];
 let verifiedDrafts = 0;
