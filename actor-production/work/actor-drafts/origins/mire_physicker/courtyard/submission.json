@@ -1,0 +1,13 @@
+{
+  "sha256": "583d2751d74a1ded979887e70bb77098187f52127b1c465690ceae6c4fafa59f",
+  "portrait": "assets/characters/mire-physicker-v2.png",
+  "portraitSha256": "2d740c7fbd14874a51eab945a8c87deef975e938e354cac0b9b46ade884fa725",
+  "silhouette": "Metal face above the breathing tube, green bottles in the carrier",
+  "rear": "Copper coil and twin green reservoirs under a high collar",
+  "views": {
+    "study": "42de5497a073cb98f6aa57958d6b73a7fb2434ec4c0a1be483ca5bf304c2073d",
+    "side": "72216ec10c048622666f8bccfb88cc0af0c8271d86e48168be46879d8ca35af3",
+    "rear": "7bd7b5b132ef6d9c9e991b2cbbc09a704e227e1ff94ebfd049d1ddd54535e935",
+    "combat": "1c95c438bc252153add5554a87c70f39de76030c8c838e8e81b5725c929e03f7"
+  }
+}
