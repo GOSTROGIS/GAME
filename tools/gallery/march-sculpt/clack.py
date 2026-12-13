@@ -561,19 +561,30 @@ for i, (a, k, h, tip) in limbs.items():
     palmpos = h + axis * 0.041 - Z * 0.04
     oval(palmpos, across * 0.051, axis * 0.067, Z * 0.03, front, s, 20, 15)
     for j in range(4):
+        # Land all crowns on the plane, in an arc from index to little
+        # finger. The weight shifts to the middle fingers of the lead pair.
+        rank = j if side > 0 else 3 - j
+        span = 1.0 if i in ("2", "4") else (0.46 if rear else 0.72)
+        reach = span * (-0.002, 0.018, 0.004, -0.021)[rank]
+        arch = span * (0.001, 0.009, 0.004, -0.006)[rank]
         spread = j - 1.5
         base = h + axis * 0.023 + across * (0.011 * spread) - Z * 0.011
-        joint1 = palmpos + axis * 0.03 + across * (0.023 * spread) + Z * 0.008
+        joint1 = (
+            palmpos
+            + axis * (0.03 + reach * 0.32)
+            + across * (0.023 * spread)
+            + Z * (0.008 + arch)
+        )
         joint2 = (
             palmpos
-            + axis * (0.065 - 0.005 * abs(spread))
+            + axis * (0.065 - 0.005 * abs(spread) + reach * 0.64)
             + across * (0.026 * spread)
-            - Z * 0.01
+            - Z * (0.01 - arch * 0.8)
         )
         end = (
             V((h.x, h.y, 0.034))
-            + axis * (0.134 - 0.009 * abs(spread))
-            + across * (0.028 * spread)
+            + axis * (0.134 - 0.009 * abs(spread) + reach)
+            + across * ((0.028 + 0.005 * span) * spread)
         )
         curve = [base, joint1, joint2, end]
 

@@ -420,6 +420,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-pail-newt.jpg) · [Player views](yard-pail-newt-players.jpg)
 
+## A place at the table
+
+[Tithe Sow](animation/tithe-sow.gif) · The mouths shut one by one from tail to snout. The dish rises on frame 39.
+
+[Grandmother Grell](animation/grandmother-grell.gif) · The halo under her chin begins to turn. Cross the line of her offering before frame 51.
+
+[Impact frames](yard-tithe-sow.jpg) · [Player views](yard-tithe-sow-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

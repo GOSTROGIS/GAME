@@ -19,7 +19,7 @@ const fieldForms = {
   heron:'folio_heron candlewake_crane',
   marten:'dripping_marten',
   pike:'ferry_pike',
-  otter:'rime_ferret', boar:'sleet_tusker lintel_sow oathstone_boar',
+  otter:'rime_ferret', boar:'tithe_sow sleet_tusker lintel_sow oathstone_boar',
   cicada:'choir_cicada',
   beetle:'yardling clasp_burr pew_auger shard_tick mirror_beetle furnace_louse charm_mite',
   bison:'pace_ox ironroot_auroch lichen_back sump_ox', courser:'falsewater_camel',

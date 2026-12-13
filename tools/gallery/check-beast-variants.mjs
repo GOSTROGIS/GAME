@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        tithe_sow:['Cleft','Raw lip','Saliva','Gullet','Palate','Tooth','Clouded eye','Iris','Eye glint','Pore','Stubble','Pewter','Gilded edge','Muzzle','Ivory dish','Soup spoons','Dulled bronze'],
         pail_newt:['Lacquer eye','Lip','Iris','Brass','Pupil','Glint','Mouth','Pail','Heartwood','Stave ends','Hoop','Rivet','Rust','Handle','Key'],
         pall_courser:['Rib','Nasal bone','Rift','Wine eye','Dulled bronze','Jet','Eye glint','Maw','Ivory hoof','Umber','Struck brass','Prayer light','Gauze','Chased gold','Smoke'],
         knell_crab:['Old copper','Fire under ash','Ash vents','Dulled bronze','Struck brass','Maw','Cardinal eye','Jet','Eye glint','Cast bell','Bitumen','Gold thread','Ochre','Black velvet','Velour'],

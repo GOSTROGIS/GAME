@@ -1062,5 +1062,33 @@
       "combat": "6b8267954a271a692ba516b3f5b52a43812c213713e4a5410482940fc37e885b"
     },
     "sheetSha256": "9600ab6c6aef0248b33fa9efd1f56c3fa12d8d0dc833fd49f13917446badeccc"
+  },
+  "register/tithe_sow": {
+    "sha256": "795e144c1137fc53535e6447dfd72beaa373285bae65784ada7a0e7ba5294b75",
+    "portrait": "site/factions/ninth_hour/tithe_sow.png",
+    "portraitSha256": "4e2ef06f3ee41a78feac982736af436b44c4741c740ca90a264d3d51d607d919",
+    "silhouette": "Gold ear hoops above a coin tray tucked under the snout",
+    "rear": "Hooked tail, scored hide and open mouths along both flanks",
+    "views": {
+      "study": "e4dfa37976e5db2451a85ceff1a29c812ec70c12940cf609e64a3d1c0d6502c8",
+      "side": "b31b9b9eebd9a8b29ceee3aac7ec0f276d2d8a34a84b9ca655d84032efa8dd95",
+      "rear": "24aaf2a5586331a7f0d3ad5002ed0698e7b28a14674e12314f2a70e03750b7c2",
+      "combat": "1f905f92f6ba9a66b1fe1211096dd159a0ce3538f11c67012323deb88a0d8d43"
+    },
+    "sheetSha256": "5d59794abd3fea2b4b7ac015203642565cc1ae2a8207f2719b2f09573565e4bc"
+  },
+  "register/grandmother_grell": {
+    "sha256": "56fe2773eb7c8e6de90c2063da5abad2ab56cf3db10cd96144e6808c0a4de5b4",
+    "portrait": "site/factions/ninth_hour/grandmother_grell.png",
+    "portraitSha256": "730ee949603114d19c3bc2faeca65707c2df638b86f5a3a5b36eb767a31819c6",
+    "silhouette": "Crown of spoons and a broad grin above a bowl held in both palms",
+    "rear": "The iron ring sits level over the folds of the apron and the raised elbows",
+    "views": {
+      "study": "9472bbda42950abe6b7fa126664af0f1c6be3b7adfcd0f70ab5c146c4f2f8f58",
+      "side": "4ef41d17d234bac87ffe92c7590dd55011c6877853ae8fe82fb01330f15d83c2",
+      "rear": "c41fd8484aac295dc6d0d5579c303447c1ce11b24b98bd52565b498e0fbfd8ba",
+      "combat": "e0f2ca2f09947cb7e5e80ce188fe73193306a1ebd385adf6decae7e63b79ada3"
+    },
+    "sheetSha256": "755dbf7b02f1ab6a3c28209670e8a3ded78e49599610243c1660516ee05b359d"
   }
 }

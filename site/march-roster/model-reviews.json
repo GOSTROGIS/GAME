@@ -364,17 +364,17 @@
     "sheetSha256": "a9681c9e86776dbfa18d1da3e07572b9d9a893bbbe29f91a4744a72df6720a63"
   },
   "cast/dorra_clack": {
-    "sha256": "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8",
+    "sha256": "63b648b3dd6e0b5eec5c40140eac906dbda871cfbd37a6d6286719b78e0e7599",
     "portraitSha256": "3b7ef3d5f4c2ff75c4778a7a74bb49cbba6eea0f45fd2ff41e674f9a77bdb276",
-    "silhouette": "Measured face with a parted fringe, six articulated arms, teeth at the ends of the fingers and a swinging tally. The low camera shows the changing hand support through the double tap.",
-    "rear": "Stacked quilt panels carry over the folded body. I checked the six elbow paths and the silhouettes from behind. Some side areas of the sleeves retain stretched paint.",
+    "silhouette": "The middle digit reaches ahead of each bent index finger.",
+    "rear": "The rear pair brace the edge of the patchwork coverlet.",
     "views": {
-      "study": "2abf5d11e35c94cdf48fedef73c29f232b9016771f92dadfe934be41cf41305b",
-      "side": "eecd6239a775febdffee096a9da6aec527f05bcbb3e8216324f599f0c2219e06",
-      "rear": "1653d64504c7f2b78f39fe26dd51224ebfeff582a293f8256300d9c37c7d4bdf",
-      "combat": "34d94d78d7671b6706706e669d1323d64893df4c3333d6e77b72fd492f1eed86"
+      "study": "70416ad1e7770d41859ed042e493a4418b2af2c396f8b0cd6bfa30ba31785fb5",
+      "side": "e1a70275c8df3fa6da4d4538d8e2995f539ecb206a5908e8f515e3fda4619e5e",
+      "rear": "3f84dc4740778db6958eb3e82728306b12a116f5b80e81c9116266787ada8b06",
+      "combat": "0151557b35d14f51b923b0196497454b255160651dbf4fc6a873853bbe20b5f9"
     },
-    "sheetSha256": "0e88420eab51d1a903d4a27f1cb11d686faecba4a6934f5bfc10768849e92ae5"
+    "sheetSha256": "80b8175831a93991b5ce359f31879d18fa3ecd263001ac83481dfc13baf8098f"
   },
   "cast/owey_rasp": {
     "sha256": "338395eb314a2fa620166bb0bf4b212cd6de85212c448255220f9fc8c0c233ed",

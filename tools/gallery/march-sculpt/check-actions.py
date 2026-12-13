@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "grandmother_grell": (117, 52, 86, 23, 101, 74),
+    "tithe_sow": (92, 28, 80, 24, 96, 76),
     "pall_courser": (108, 32, 90, 23, 96, 82),
     "pail_newt": (102, 42, 69, 18, 77, 57),
     "olan_vey": (106, 50, 82, 26, 92, 74),
@@ -324,6 +326,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "grandmother_grell",
+    "tithe_sow",
     "pall_courser",
     "pail_newt",
     "olan_vey",
@@ -1288,6 +1292,43 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "grandmother_grell":
+        bowl = np.array([f["Bowl"] for f in frames]).reshape(-1, 4, 4)
+        for side in (-1, 1):
+            hand = np.array([f[f"Hand.{side}"] for f in frames]).reshape(-1, 4, 4)
+            grip = np.linalg.inv(bowl) @ hand
+            assert np.max(np.abs(grip - grip[0])) < 1e-5
+        if name == "Attack":
+            assert np.linalg.norm(bowl[51, :3, 3] - [0, -1.145, 0.8]) < 0.004
+
+    if actor == "tithe_sow":
+
+        def sow(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for leg in ("Fore", "Hind"):
+                n = f"{leg}.{s}"
+                chain = np.stack(
+                    [sow(k)[:, :3, 3] for k in ("Root", n, n + ".Lower", n + ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+            if name == "Attack":
+                for i in range(6):
+                    n = f"Gueule.{i}.{s}"
+                    gap = np.linalg.norm(
+                        sow(n + ".1")[:, :3, 3] - sow(n + ".-1")[:, :3, 3], axis=1
+                    )
+                    assert np.flatnonzero(gap < 0.021)[0] == 8 + 3 * i
+                    assert gap[39] < 0.021 and gap[76] > 0.15
+        if name == "Attack":
+            bowl = sow("Tray")
+            assert bowl[39, 1, 3] < -1.9 and abs(bowl[39, 0, 3]) < 0.05
+            assert bowl[42, 2, 3] - bowl[32, 2, 3] > 0.18
 
     if actor == "pall_courser":
 

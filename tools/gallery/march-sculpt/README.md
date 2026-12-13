@@ -861,3 +861,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Pail Newt](../../../docs/animation/pail-newt.gif) | pailnewt.py | Head and Key |
 | [Pall Courser](../../../docs/animation/pall-courser.gif) | pall.py | Head and Thurible |
+
+### A place at the table
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Tithe Sow](../../../docs/animation/tithe-sow.gif) | tithesow.py | Head and Tray |
+| [Grandmother Grell](../../../docs/animation/grandmother-grell.gif) | grell.py | Head and Bowl |

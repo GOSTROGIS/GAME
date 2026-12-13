@@ -144,6 +144,10 @@ test('register citizens, rolling companions and trained bosses use separate grow
     }
   }
   assert(hasBeastVariants('register/ferry_pike'));
+  assert.equal(battleStats('register/tithe_sow').anatomy.form,'boar');
+  assert(hasBeastVariants('register/tithe_sow'));
+  assert.equal(battleStats('register/grandmother_grell',{tier:4}).level,41);
+  assert(!hasBeastVariants('register/grandmother_grell'));
   assert.equal(battleStats('register/knell_crab').anatomy.form,'crab');
   assert(hasBeastVariants('register/knell_crab'));
   assert.equal(battleStats('register/gorath_of_the_glove',{tier:4}).level,41);

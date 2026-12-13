@@ -346,6 +346,17 @@ export const legacyProfiles={
     move:[42, 2.76, 0, 2.767, 'The censer swings high. Step out of the ivory hoofprint.', {radius:.62,engage:2.14}],
     recovery:1.06
   },
+  tithe_sow:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Tithe Sow',region:'Hearthmere',
+    move:[39, 2.88, 0, 1.48, 'The mouths close from tail to snout. Dodge the rising ivory dish.', .55],
+    recovery:.66
+  },
+  grandmother_grell:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Grandmother Grell',region:'Hearthmere',
+    training:{vigor:3,endurance:2,strength:2,resolve:2,focus:1},
+    move:[51, 2.38, 0, 3.13, 'The tray turns under her chin. Step aside before she offers the platter.', .54],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

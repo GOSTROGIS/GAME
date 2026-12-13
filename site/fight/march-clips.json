@@ -1759,7 +1759,7 @@
       "Yield": 62
     }
   },
-  "ed8f5f2e7b8fcfd4711dbbe4a50d5fa2db43bdc904071cedef78ec104ea759c8": {
+  "63b648b3dd6e0b5eec5c40140eac906dbda871cfbd37a6d6286719b78e0e7599": {
     "key": "cast/dorra_clack",
     "frames": {
       "Idle": 84,
@@ -3079,6 +3079,17 @@
       "Yield": 74
     }
   },
+  "56fe2773eb7c8e6de90c2063da5abad2ab56cf3db10cd96144e6808c0a4de5b4": {
+    "key": "register/grandmother_grell",
+    "frames": {
+      "Idle": 117,
+      "Move": 52,
+      "Attack": 86,
+      "Hit": 23,
+      "Victory": 101,
+      "Yield": 74
+    }
+  },
   "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7": {
     "key": "register/halon_breck",
     "frames": {
@@ -3220,6 +3231,17 @@
       "Hit": 23,
       "Victory": 108,
       "Yield": 86
+    }
+  },
+  "795e144c1137fc53535e6447dfd72beaa373285bae65784ada7a0e7ba5294b75": {
+    "key": "register/tithe_sow",
+    "frames": {
+      "Idle": 92,
+      "Move": 28,
+      "Attack": 80,
+      "Hit": 24,
+      "Victory": 96,
+      "Yield": 76
     }
   },
   "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f": {

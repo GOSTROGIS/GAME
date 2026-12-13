@@ -220,6 +220,12 @@ Olan wears a miniature set of scales at the shoulders and small weights on his w
 
 ![Olan Vey in both sets from the front and back, attacking and moving](olan-gear.jpg)
 
+### [Grandmother Grell](https://gostrogis.github.io/GAME/fight/?player=grandmother_grell&opponent=knucklelatch)
+
+The circlet rests at the base of Grell’s gnawed spoons. A crust braid, napkins and wheat ties add 15 health and 4 damage at 14 load. The banquet set weighs 46.
+
+![Grandmother Grell in both sets from the front and back, attacking and moving](grell-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['ferran_wheal', {
+    house: 'pelt_court',
+    alt: 'A musk ox smith with twin braids and a split leather apron holds a square oil bottle.',
+  }],
+  ['nelle_latchford', {
+    house: 'pelt_court',
+    alt: 'A brown hare in a faded rose gown holds a black kettle in both paws. One ear bends above her veil.',
+  }],
   ['esh_of_the_last_amen', {
     house: 'ninth_hour',
     alt: 'Esh raises a finger to his mouth between the pleats of a great fan. A red seal hangs from the roll in his hand.',
