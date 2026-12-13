@@ -44557,6 +44557,42 @@
     "work/actor-drafts/register/sister_orra/courtyard/submission.json": {
       "bytes": 789,
       "sha256": "cc090d795289f9e128b47a17947287514888521b58e2dfda854aaa8d9644d941"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/model.glb": {
+      "bytes": 11258888,
+      "sha256": "8013b03151d00eeea9c45dcb50793db8349079e679bd34c6c6a19a9d3e19ad3c"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/review.json": {
+      "bytes": 318,
+      "sha256": "7b8b262ed68cc44a8c65a31172adbada2390f4b6f548bc4ba054fcd708b98a58"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "e0eb00cd5e72d76d9ee88c22216331f64d9ef58be1cedffd0429319881a57d1d"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/clips.json": {
+      "bytes": 755,
+      "sha256": "616a3000c5dcfedc1c356316d0f074843a6e9e42d276a0e33ca2d3caf835106b"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/front.webp": {
+      "bytes": 49948,
+      "sha256": "3058d4fc32d1513e3de1de0f1fe277efc629e3243d57835e3faa8a41ea755291"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/side.webp": {
+      "bytes": 38784,
+      "sha256": "b933a941c04fc41076aebbf44508e74a15ec1606cff14254c28f0f19abdfd7b0"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/rear.webp": {
+      "bytes": 43486,
+      "sha256": "2d91e0b4a939c24dbe47dd1add5c1675c3f501a9ffb35fdc2aef4083810361a3"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/combat.webp": {
+      "bytes": 49634,
+      "sha256": "01f5c3a33a88da720eabe4ae288cd537b34553e0a31c783152eef7a21b9281c7"
+    },
+    "work/actor-drafts/cast/alda_rime/courtyard/submission.json": {
+      "bytes": 799,
+      "sha256": "a208fd3d2f9e336b38d19f2c83cc3ce9d79bd236b83517c886a16b05de6f651b"
     }
   }
 }
