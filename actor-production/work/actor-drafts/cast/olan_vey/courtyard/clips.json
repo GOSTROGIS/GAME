@@ -1,0 +1,50 @@
+{
+  "sha256": "9400c002489b53e31b730fdf800278910d23d33e0f1501d2d95629b15c9704e3",
+  "joint": "Plumb",
+  "stats": {
+    "Attack": [
+      8464,
+      9358,
+      11525,
+      8329
+    ],
+    "Hit": [
+      9800,
+      8975,
+      6612,
+      6241
+    ],
+    "Idle": [
+      5906,
+      7276,
+      7619,
+      7528
+    ],
+    "Move": [
+      9541,
+      9133,
+      9795,
+      9872
+    ],
+    "Victory": [
+      7752,
+      9650,
+      9797,
+      7835
+    ],
+    "Yield": [
+      8977,
+      11485,
+      12410,
+      12449
+    ]
+  },
+  "bones": 50,
+  "meshes": 25,
+  "sampledVertices": 46748,
+  "movedVertices": 1426,
+  "peakTravelInModelDiagonals": 0.005730414060046646,
+  "changedPixels": 90,
+  "modelPixels": 11803,
+  "animationClips": 6
+}
