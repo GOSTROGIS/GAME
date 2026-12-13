@@ -1,5 +1,5 @@
 {
-  "revision": "20af7549de21af860055f6e7eba6e96fdf9ee9ee",
+  "revision": "e90197daac0f9adca5f4a3f30df19202df59d293",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7501,6 +7501,17 @@
       "studio": {
         "commit": "20af7549de21af860055f6e7eba6e96fdf9ee9ee",
         "timestamp": 1797194175
+      }
+    },
+    "register/merrit_knoxall": {
+      "model": "work/actor-drafts/register/merrit_knoxall/courtyard/model.glb",
+      "sha256": "d15562a4957d7d89a7bdf2ce5a9ae1f90e796fa28493fca1674a7c03de391c04",
+      "bytes": 10065016,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "e90197daac0f9adca5f4a3f30df19202df59d293",
+        "timestamp": 1797194666
       }
     }
   }

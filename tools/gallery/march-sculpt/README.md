@@ -1132,3 +1132,7 @@ See each script for the source study and output arguments.
 ### The Second Ten
 
 [Gorse Waylan](../../../docs/animation/gorse-waylan.gif) uses `waylan.py`. Pass the destination GLB after `--` in Blender. Reimport with `check-actions.py` to check that both ends of the bead strand stay in his hands, both feet stay planted and the middle bead reaches its greatest extension at frame 37 of Attack.
+
+### A Furnace Cough
+
+[Merrit Knoxall](../../../docs/animation/merrit-knoxall.gif) uses `knoxall.py`. Pass the destination GLB after `--` in Blender. Reimport it with `check-actions.py` and compare frame 41 of Attack with the Yard warning before pinning the export.

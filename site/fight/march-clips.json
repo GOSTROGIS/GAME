@@ -3794,6 +3794,17 @@
       "Yield": 60
     }
   },
+  "d15562a4957d7d89a7bdf2ce5a9ae1f90e796fa28493fca1674a7c03de391c04": {
+    "key": "register/merrit_knoxall",
+    "frames": {
+      "Idle": 120,
+      "Move": 42,
+      "Attack": 82,
+      "Hit": 22,
+      "Victory": 94,
+      "Yield": 76
+    }
+  },
   "2eefb34efdb6162565dd4f695e002ad5c72f1735c992570fabe91d865167188d": {
     "key": "register/mother_ossua",
     "frames": {

@@ -2950,6 +2950,21 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "merrit_knoxall":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.045, (0, -0.086, 1.063), 2.391),
+                    (1.414, 0.064, (0, -0.086, 1.063), 2.391),
+                    (3.14, 0.05, (0, -0.086, 1.063), 2.391),
+                    (-0.476, 0.142, (0, -0.086, 1.063), 2.391),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

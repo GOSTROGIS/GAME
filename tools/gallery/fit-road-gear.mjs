@@ -50,6 +50,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  merrit_knoxall:{Head:[.34,.48,.08]},
   ludo_quay:{Head:[.081,.146,.325]},
   elior_thimble:{Head:[.173,.475,.135]},
   orven_tack:{Head:[.267,.47,.12]},

@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "merrit_knoxall": (120, 42, 82, 22, 94, 76),
     "gorse_waylan": (114, 46, 74, 24, 90, 78),
     "brackish_mimic": (118, 44, 88, 24, 96, 74),
     "ash_tenant": (114, 46, 84, 24, 92, 72),
@@ -401,6 +402,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "merrit_knoxall",
     "gorse_waylan",
     "brackish_mimic",
     "ash_tenant",
@@ -1468,6 +1470,23 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "merrit_knoxall":
+
+        def kiln_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Bellows", "Board", "Sack", "Belt jar"} <= moving
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = kiln_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                a = kiln_track("Board" if s < 0 else "Bellows")
+                hand = np.linalg.inv(a) @ kiln_track(f"Hand.{s}")
+                assert abs(hand - hand[0]).max() < 0.0001
+            assert np.linalg.norm(kiln_track("Sack")[22, :3, 1]) > 1.2
+            plume = kiln_track("Exhale")
+            assert np.linalg.norm(plume[41, :3, 1]) > 0.99
+
     if actor == "gorse_waylan":
         assert {"Station.7", "Ribbon.1", "Ear.-1", "Whisker.1"} <= moving
 

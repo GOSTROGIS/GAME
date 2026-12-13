@@ -702,6 +702,11 @@ export const legacyProfiles={
     move:[43, 2.55, 0, 2.22, 'Etty sights along the blowpipe. Move aside as the tip comes forward.', .46],
     recovery:1.04
   },
+  merrit_knoxall:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Merrit Knoxall',region:'Smothered Kiln',
+    move:[41, 2.68, 0, 2.22, 'His throat swells blue as the boards open. Slip to the side when the nozzle dips.', .44],
+    recovery:1.18
+  },
   gorse_waylan:{
     group:'register',catalog:'register',register:'pelt_court',name:'Gorse Waylan',region:'Ember Gate',
     move:[37, 2.13, 0, 2.28, 'Gorse draws the cord back. Step aside before the two tens ring together.', .49],

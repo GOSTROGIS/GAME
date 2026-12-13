@@ -738,6 +738,12 @@ The last thing a lost ferryman sees is his own jetty, close enough to step ashor
 
 Gorse examined the glassworkers at Ember Gate. He let a registrar’s nephew through without a heat trial and stamped two beads with the number ten. Now he draws the ribbon taut to show the apprentice’s burned palms caught inside the glass. Step clear as the middle bead swings forward. The strand reaches its limit on frame 37.
 
+## A Furnace Cough
+
+[Merrit Knoxall](animation/merrit-knoxall.gif) · [Four views](../site/model-catalog/views/register-merrit_knoxall.webp) · [Face study](merrit-knoxall-face.jpg)
+
+Merrit jars the last breath of a furnace before the brickwork goes cold. One jar under his bed coughs in the night. Watch the blue throat swell, then step sideways as the bellows dip. The blast lands on frame 41.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

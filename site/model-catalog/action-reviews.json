@@ -2140,5 +2140,19 @@
       "combat": "99c287794bd9ba320412a5761a2301653df75950ab821e09c01ba5e2ce683bb7"
     },
     "sheetSha256": "1004f7d5257a6954245fb84d5f84739511ed6119777af7324c1d5f2e75772c29"
+  },
+  "register/merrit_knoxall": {
+    "sha256": "d15562a4957d7d89a7bdf2ce5a9ae1f90e796fa28493fca1674a7c03de391c04",
+    "portrait": "site/factions/pelt_court/merrit_knoxall.png",
+    "portraitSha256": "a3551408498ff7407d5a36f7661228a43a464807bd0c95f5661f3d8ea1f71ae4",
+    "silhouette": "Bronze lids rise over a wide, ridged lip and an expanding blue throat. Webbed feet brace below the short pink waistcoat. The bellows open between his hands.",
+    "rear": "A buckled sling crosses the mended pink back, passing the notched hem to the glass jar on the left hip. Rows of warts follow the ridge behind each eye.",
+    "views": {
+      "study": "fc2543845bd6bde7eb3275f6e5e786480c652f40cead26a95f980df2ee1a68c4",
+      "side": "a1b577d27bd781c064365eedaee0cbf9192927c7d0779affef5d3b2e4b31de10",
+      "rear": "d70eaea749b41dc15c304c8becad1350e31c13b2b519ea6e87a0a60fb1b4ccb8",
+      "combat": "144aaeb69f8d0d77af89703478c239f6c4cfbc2823767ab3d82fa9629603d9ff"
+    },
+    "sheetSha256": "3f2719b5f6a95408461da2e29a6fadb3aa9b3eec4c2e1f8c5d77419d0d7743a1"
   }
 }
