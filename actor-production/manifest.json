@@ -47113,6 +47113,42 @@
     "work/actor-drafts/cast/aven_tongueless/courtyard/submission.json": {
       "bytes": 747,
       "sha256": "2e2798e2dd1cc4d61dec62232deefa8cd07d2d0a79d1f77358a5a29a236fc3de"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/model.glb": {
+      "bytes": 9875480,
+      "sha256": "7fc75e93fda5b6651819298091e954757b53b87044c29a50f2337fac7852eca6"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/review.json": {
+      "bytes": 280,
+      "sha256": "3971b535b9a947532b5c14694a70e6adf88834da0acc212a1c0e529e0940df6e"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "a0c30fc25b6d5a412a52cf257afd9117f3581fc3f94829306cb03da8700044ee"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/clips.json": {
+      "bytes": 738,
+      "sha256": "70fc036a9d9add9f1a76e046595ad3f611f282ca980ab64751dee399875cc8d3"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/front.webp": {
+      "bytes": 58214,
+      "sha256": "fe9f1c97f2cd005cecfe82999c18d98df43a8f81f3a186a3095db2f0a63e5ffc"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/side.webp": {
+      "bytes": 54996,
+      "sha256": "ef4f224ecfbb5379b1aef4b958b05ca6a4fec65849d80df06b41b3815c9f5c8d"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/rear.webp": {
+      "bytes": 50756,
+      "sha256": "a4b076ca3d393110e8f11136176e8241caac08133dde7627604e709a1edc4400"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/combat.webp": {
+      "bytes": 52076,
+      "sha256": "e372629cf7540de6fd012d7e0e5b612b2d72a4cde246196fa8864d7297494e32"
+    },
+    "work/actor-drafts/register/brant_glasswick/courtyard/submission.json": {
+      "bytes": 751,
+      "sha256": "51417756b902f2cf08bdb337a20bfb6442a9c76597c2338689fcc81d1386c1b8"
     }
   }
 }
