@@ -147,6 +147,7 @@ test('register citizens, rolling companions and trained bosses use separate grow
   assert(!hasBeastVariants('register/merrit_knoxall'));
   assert(!hasBeastVariants('register/sime_brockden'));
   assert(!hasBeastVariants('register/reva_sinter'));
+  assert(!hasBeastVariants('register/dolly_warmwell'));
   assert(!hasBeastVariants('register/gorse_waylan'));
   assert(!hasBeastVariants('register/brant_glasswick'));
   assert(!hasBeastVariants('register/kaia_whet'));

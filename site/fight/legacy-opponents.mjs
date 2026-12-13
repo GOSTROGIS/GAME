@@ -717,6 +717,11 @@ export const legacyProfiles={
     move:[42,2.57,0,2.08,'Sparks rise from the cup. Cross the stream before the milk strikes.',.51],
     recovery:.94
   },
+  dolly_warmwell:{
+    group:'register',catalog:'register',register:'mile_widows',name:'Dolly Warmwell',region:'The Graven Road',
+    move:[45, 1.94, 0, 2.24, 'Dolly draws the broth to her heart. Step aside before she presses the hot bowl forward.', .59],
+    recovery:.98
+  },
   gorse_waylan:{
     group:'register',catalog:'register',register:'pelt_court',name:'Gorse Waylan',region:'Ember Gate',
     move:[37, 2.13, 0, 2.28, 'Gorse draws the cord back. Step aside before the two tens ring together.', .49],

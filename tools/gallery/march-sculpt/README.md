@@ -1144,3 +1144,7 @@ See each script for the source study and output arguments.
 ### The Ninth Cup
 
 [Reva Sinter](../../../docs/animation/reva-sinter.gif) uses `revasinter.py`. Pass the destination GLB after `--` in Blender. Reimport it with `check-actions.py` and compare frame 42 of Attack with the Yard warning before pinning the export.
+
+### The Empty Place
+
+[Dolly Warmwell](../../../docs/animation/dolly-warmwell.gif) uses `dolly.py`. Pass the destination GLB after `--` in Blender. Reimport it with `check-actions.py` and compare frame 45 of Attack with the Yard warning before pinning the export.

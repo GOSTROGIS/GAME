@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "dolly_warmwell": (114, 48, 82, 23, 106, 78),
     "reva_sinter": (118, 48, 86, 26, 96, 74),
     "sime_brockden": (112, 44, 76, 22, 88, 80),
     "merrit_knoxall": (120, 42, 82, 22, 94, 76),
@@ -404,6 +405,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "dolly_warmwell",
     "reva_sinter",
     "sime_brockden",
     "merrit_knoxall",
@@ -1474,6 +1476,21 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "dolly_warmwell":
+        assert {"Bowl", "Keys", "Ticket", "Broth"} <= moving
+
+        def dolly_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        bowl = dolly_track("Bowl")
+        for s in (-1, 1):
+            hold = np.linalg.inv(bowl) @ dolly_track(f"Hand.{s}")
+            assert abs(hold - hold[0]).max() < 0.0001
+            if name == "Attack":
+                foot = dolly_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                assert bowl[:, 1, 3].argmin() == 45
+
     if actor == "reva_sinter":
 
         def reva_track(bone):

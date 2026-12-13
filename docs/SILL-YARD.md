@@ -756,6 +756,12 @@ Sime used to slide a warm brick under the feet of the dying. One night the paper
 
 Nine children in Cinderward can sing the tune Reva used at feeding time. The hospice lists a pantry at her address and no children at all. Step across the narrow line as the milk leaves the cup. The sparks land on frame 42.
 
+## The Empty Place
+
+[Dolly Warmwell](animation/dolly-warmwell.gif) · [Four views](../site/model-catalog/views/register-dolly_warmwell.webp) · [Face study](dolly-warmwell-face.jpg)
+
+The mistress of the Widows of the Ninth Mile keeps a place for her missing husband. Thirty strangers have eaten from his bowl. One returned with a ticket for the first ship Bessie Surl lost, and the broth at the Ninth Mile has stayed hot ever since. When Dolly draws the bowl to her heart, step to either side. Both hands press forward on frame 45. The ticket and keys follow.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -3530,6 +3530,17 @@
       "Yield": 80
     }
   },
+  "9462162672018490348f1fce2fcab51a9eae1e2e4f4ccebe2094cb37865f2944": {
+    "key": "register/dolly_warmwell",
+    "frames": {
+      "Idle": 114,
+      "Move": 48,
+      "Attack": 82,
+      "Hit": 23,
+      "Victory": 106,
+      "Yield": 78
+    }
+  },
   "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50": {
     "key": "register/dripping_marten",
     "frames": {
