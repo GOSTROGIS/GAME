@@ -348,5 +348,33 @@
       "combat": "9647ac9683bf116523e4bb388bfc8cb840919d05a154e019d3a6c794226b25d1"
     },
     "sheetSha256": "ce207823dd3a8f217bb20e091864bbcdca447e27bdb587208ba0c3348c3a48fa"
+  },
+  "bestiary/paten_tortoise": {
+    "sha256": "f896c45590c67c15722e95a9201924a32bde00967737a52c16f1087ddb7dd814",
+    "portrait": "site/infirmary/procession/paten_tortoise.webp",
+    "portraitSha256": "fc33e4716bcbca2e88b8adc196da088b261dceea5fdb2d84e70187e1cf67f73c",
+    "silhouette": "Torn bread sits in the top dish with vapour rising through the two halves. Small offering bowls and a folded cloth sit clear of the shell.",
+    "rear": "The rear shows overlapping nacre scutes under the dishes. A long linen end hangs near the foreleg and all four feet stay under the shell during the lift.",
+    "views": {
+      "study": "42916025f177e2fe40ead31a4b12dab0a43e7b32cba464ffd5711e8dc1c0d26c",
+      "side": "380c1d937eacaf57fe01fb4667b619773f0dcae7ddf7bddca583e5226a3ff75a",
+      "rear": "7e3833aff5135bedb3c0c81c3df083f22f8eee632207ddffd2a92dc146e0aa31",
+      "combat": "d7f34369e323878db9bec026c59b8314060da5d50399807534c5fe9d27d12875"
+    },
+    "sheetSha256": "4fd1c53bdac71c4ec30f6875fd76da400f03904681517bbbfe4c7a6f35ea967a"
+  },
+  "bestiary/vellum_tortoise": {
+    "sha256": "acd9fcba1c97f2c9222692977c49fe986db442e917f871e58b25f33759f72adf",
+    "portrait": "assets/bestiary/forms/appeal_masons/vellum-tortoise-v1.png",
+    "portraitSha256": "b3beef26af97851f2dc17aa360c9fe6cb9359838ba5de766c6ab612e89f1a7d3",
+    "silhouette": "The beak projects beneath an arch of overlapping plaques. Folded blue leaves sit beneath the flowers. Pebble scales reach from the knees to the feet.",
+    "rear": "From behind the shell, individual leaves flank the narrow tail. The profile exposes the lower scrolls and layered outer plates.",
+    "views": {
+      "study": "f027181b988ef38fb76305f3937ececef72c8c4fe730ff3a734aa7a81913f543",
+      "side": "3a1c478054c7d97bad9a5602eb8b6190f1a6f057f79865b475c6d68603fe2a19",
+      "rear": "90c6c1471e5ebf8c9f411954f2c6eb52a9e358b16273ee282879b9b872cc885f",
+      "combat": "035ca6d578b9fd356a6d1106fd6e747c221ae016f8ae35caf4b1ae5535a49f78"
+    },
+    "sheetSha256": "2d0a46b0abe65295d046e5570279afee4901d86d3d7d78923044a796a8e7511f"
   }
 }

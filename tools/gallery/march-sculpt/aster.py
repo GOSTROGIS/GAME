@@ -2,7 +2,7 @@
 
 import bpy, sys, random, json, tempfile
 from pathlib import Path
-from math import sin, cos, pi, tau, sqrt
+from math import asin, sin, cos, pi, tau, sqrt
 
 sys.path.insert(0, str(Path(__file__).parent))
 from performance import X, Y, Z, Q, V, bake
@@ -1227,6 +1227,10 @@ for side in (-1, 1):
         )
     sphere(e, (0.057, 0.058, 0.057), flesh, 18)
     b.bone = "Forearm" + s
+    # Carry the wrist to the corner of the seat and flatten the underside
+    # of the forearm slightly where it rests against the oak.
+    if side < 0:
+        w = w + V((-0.018, 0.027, -0.008))
     axis = (w - e).normalized()
     across = axis.cross(Z).normalized()
     depth = axis.cross(across)
@@ -1234,7 +1238,10 @@ for side in (-1, 1):
     def forearm(t, v):
         u = t * tau
         r = 0.056 - 0.024 * v + 0.012 * sin(pi * v) + 0.004 * sin(4 * u + v)
-        return e.lerp(w, v) + r * (across * sin(u) + depth * cos(u))
+        p = e.lerp(w, v) + r * (across * sin(u) + depth * cos(u))
+        if side < 0 and p.z < 1.304:
+            p.z = 1.304 - (1.304 - p.z) * 0.32
+        return p
 
     cloth(
         forearm,
@@ -1243,6 +1250,15 @@ for side in (-1, 1):
         front,
         lambda t, v: px(432 - 26 * v + 4 * sin(t * tau), 211 + 29 * v),
     )
+
+    # A tapered carpal dome seals the elliptical distal opening even
+    # at maximum forearm pronation in the forward palm strike.
+    def carpal(t, v):
+        return w.lerp(forearm(t, 1), cos(0.5 * pi * v)) + axis * (
+            0.024 * sin(0.5 * pi * v)
+        )
+
+    b.grid("Carpal arch", carpal, 42, 10, flesh)
     for j in range(6):
         tube(
             lambda t: forearm(0.147 * j + 0.021 * sin(t * 6 + j), 0.164 + 0.799 * t),
@@ -1250,63 +1266,111 @@ for side in (-1, 1):
             skin,
             15,
         )
-nail = material("Sawdust", (0.253, 0.147, 0.096))
-crease = material("Crease", (0.116, 0.048, 0.032))
+nail = material("Sawdust", (0.302, 0.157, 0.086))
+crease = material("Crease", (0.104, 0.043, 0.029))
+knuckle = material("Sun on the knuckles", (0.212, 0.106, 0.065))
 for side in (-1, 1):
     s = "." + str(side)
     a, e, w, c = arms[side]
     b.bone = "Hand" + s
-    sphere(w, (0.038, 0.033, 0.04), skin, 17)
-    rows = digits[side]
+    # The outside edge of the little finger just grazes the oak in the
+    # resting pose. Tuck the thumb behind the radial side of the palm.
+    rows = [list(path) for path in digits[side]]
+    if side < 0:
+        w = w + V((-0.018, 0.027, -0.008))
+        for j, path in enumerate(rows):
+            for k, p in enumerate(path):
+                delta = V((-0.024, 0.033 + 0.003 * k + 0.0046 * j, -0.0007 * k))
+                if j == 0:
+                    delta += V((0.012, 0.019 + 0.003 * k, 0.011 * k))
+                path[k] = p + delta
+    if side < 0:
+        anchors = [p[0] for p in rows]
+    sphere(w, (0.032, 0.029, 0.029), flesh, 18)
+    # Follow the arc under the four measured knuckles. Allow the dorsal
+    # tendons to disappear into a continuous skin as the hand bends.
+    d = (rows[4][0] - rows[1][0]).normalized()
+    sign = -side
 
-    # Construct the metacarpal fan over the measured knuckles rather
-    # than closing the hand around a generic cylindrical grip.
     def palm(t, v):
-        a = t * tau
-        u = (1 + sin(a)) * 0.5
-        j = min(2, int(3 * u))
-        p = rows[1 + j][0].lerp(rows[2 + j][0], u * 3 - j)
-        d = (rows[4][0] - rows[1][0]).normalized()
+        turn = t * tau
+        x = (1 + sin(turn)) * 0.5
+        u = min(2, int(3 * x))
+        edge = rows[1 + u][0].lerp(rows[2 + u][0], 3 * x - u)
+        edge += V((0, 0, 0.006 * sin(3 * pi * x) ** 2 - 0.009)) if side < 0 else V()
+        collar = 1 - 0.39 * max(0, 1 - v * 6) ** 2
+        arch = (0.026 - 0.014 * v + 0.004 * sin(pi * v)) * collar
         return (
-            w.lerp(p, v)
-            + d * (0.034 - 0.024 * v) * sin(a)
-            - Y * (0.026 - 0.01 * v) * cos(a)
+            w.lerp(edge, v)
+            + d * (0.033 - 0.023 * v) * collar * sin(turn)
+            - sign * Y * arch * cos(turn)
+            - Y * 0.004 * sin(pi * v)
         )
 
-    b.grid("Palm", palm, 37, 13, flesh)
-    tube(lambda t: w.lerp(rows[0][0], t), 0.022, flesh, 13)
+    b.grid("Palm", palm, 44, 15, flesh)
+    tube(lambda t: w.lerp(rows[0][0], t), lambda t: 0.023 - 0.006 * t, flesh, 13)
     for j, path in enumerate(rows):
-        knuckle = path[0]
+        node = path[0]
         if j:
+            lane = (j - 1) / 3
+            angle = (
+                asin(2 * lane - 1) / tau if sign > 0 else 0.5 - asin(2 * lane - 1) / tau
+            )
             tube(
-                lambda t: w.lerp(knuckle, t) - Y * (0.018 + 0.006 * sin(pi * t)),
-                lambda t: 0.0023 * sin(pi * t),
-                skin,
-                11,
+                lambda t: palm(
+                    angle * 0.82 + (0.09 if sign < 0 else 0), 0.16 + 0.78 * t
+                ),
+                lambda t: 0.00136 * sin(pi * t),
+                knuckle,
+                12,
             )
         b.bone = names[j] + s
 
         def finger(t):
-            i = max(0, min(2, int(3 * t)))
-            return path[i].lerp(path[i + 1], 3 * t - i) - Y * 0.004 * sin(t * pi)
+            i = min(2, max(0, int(3 * t)))
+            r = 3 * t - i
+            start, end = path[i], path[i + 1]
+            ta = (end - path[i - 1]) * 0.5 if i else end - start
+            tb = (path[i + 2] - start) * 0.5 if i < 2 else end - start
+            return (
+                start.lerp(end, r * r * (3 - 2 * r))
+                + ta * r * (1 - r) ** 2
+                - tb * r * r * (1 - r)
+                - Y * 0.003 * sin(t * pi)
+            )
 
-        radius = 0.0138 - 0.00062 * j
-        tube(
-            finger,
-            lambda t: radius * (1 - 0.264 * t + 0.06 * cos(6 * pi * t)),
-            flesh,
-            18,
-        )
-        sphere(knuckle, (radius * 1.033,) * 3, flesh, 11)
-        sphere(path[-1], (radius * 0.747,) * 3, flesh, 11)
-        sphere(finger(0.913) - Y * radius * 0.702, (0.005, 0.0025, 0.006), nail, 10)
-        for k in (0.315, 0.364, 0.651):
-            d = (path[-1] - knuckle).cross(Y).normalized()
+        radius = 0.0131 - 0.00049 * j
+
+        def profile(t):
+            return radius * (1.01 - 0.264 * t + 0.08 * cos(6 * pi * t))
+
+        tube(finger, profile, flesh, 24)
+        sphere(node, (radius * 1.12,) * 3, knuckle, 12)
+        sphere(path[-1], (radius * 0.813,) * 3, flesh, 12)
+        tangent = (path[-1] - path[-2]).normalized()
+        across = tangent.cross(Y).normalized()
+        normal = tangent.cross(across)
+
+        def nailcap(u, v):
+            a = tau * u
+            return (
+                finger(0.917)
+                + normal * (radius * 0.752 + 0.0013 * sin(pi * v) * cos(a))
+                + across * (0.005 * sin(pi * v) * sin(a))
+                + tangent * (0.0065 * cos(pi * v))
+            )
+
+        b.grid("Paring", nailcap, 13, 8, nail)
+        for k in (0.312, 0.356, 0.638, 0.679):
+            tangent = (finger(k + 0.02) - finger(k - 0.02)).normalized()
+            across = tangent.cross(Y).normalized()
+            normal = tangent.cross(across)
             tube(
-                lambda t: finger(k) - Y * (0.848 * radius) + d * (0.011 * t - 0.005),
-                0.00081,
+                lambda t: finger(k)
+                + profile(k) * (normal * cos(t - 0.5) + across * sin(t - 0.5)),
+                lambda t: 0.00074 * sin(pi * t),
                 crease,
-                5,
+                7,
             )
         b.bone = "Hand" + s
 # The oak seat is being rejoined. Plane marks, paired dowels, checks
@@ -1405,6 +1469,19 @@ finish(body, rig, None)
 for v in body.data.vertices:
     x, y, z = v.co
     name = body.vertex_groups[v.groups[0].group].name
+    # Let the wrist and the intervening skin flex with both bones. The
+    # hanging fingers spring from the palm before curling under its edge.
+    if name in ("Forearm.-1", "Hand.-1"):
+        wrist = V((-0.363, -0.305, 1.383))
+        bend = ease((0.066 - (v.co - wrist).length) / 0.04)
+        if bend > 0:
+            weight = 1 - 0.32 * bend if name == "Hand.-1" else 0.68 * bend
+            bind(v, {"Hand.-1": weight, "Forearm.-1": 1 - weight})
+    if name in {label + ".-1" for label in names}:
+        j = names.index(name.split(".")[0])
+        start = anchors[j]
+        flex = ease(((v.co - start).length - 0.009) / 0.053)
+        bind(v, {"Hand.-1": 1 - flex, name: flex})
     if name.startswith("Thigh"):
         s = name[5:]
         a, k, h = legs[s]

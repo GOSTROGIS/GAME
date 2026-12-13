@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['sister_orra', {
+    house: 'ninth_hour',
+    alt: 'An eyeless cantor raises two ringed hands in a burnt choir loft. Red leather bellows open behind her like a second pair of lungs.',
+  }],
+  ['choir_cicada', {
+    house: 'ninth_hour',
+    alt: 'Two red air sacs swell below a black linen hood. Hinged wings fold like chapel shutters over the insect’s ivory legs.',
+  }],
   ['sahr_the_red', {
     house: 'ninth_hour',
     alt: 'A four-armed devil holds out a quill and a sealed discharge slip. A black iron halo hangs from his beak and two strips of parchment fall from his eyes.',

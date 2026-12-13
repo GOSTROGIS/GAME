@@ -725,6 +725,17 @@
       "Yield": 52
     }
   },
+  "f896c45590c67c15722e95a9201924a32bde00967737a52c16f1087ddb7dd814": {
+    "key": "bestiary/paten_tortoise",
+    "frames": {
+      "Idle": 108,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 22,
+      "Victory": 82,
+      "Yield": 66
+    }
+  },
   "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4": {
     "key": "bestiary/peatback_groundling",
     "frames": {
@@ -1196,6 +1207,17 @@
       "Hit": 20,
       "Victory": 78,
       "Yield": 54
+    }
+  },
+  "acd9fcba1c97f2c9222692977c49fe986db442e917f871e58b25f33759f72adf": {
+    "key": "bestiary/vellum_tortoise",
+    "frames": {
+      "Idle": 124,
+      "Move": 60,
+      "Attack": 81,
+      "Hit": 28,
+      "Victory": 104,
+      "Yield": 74
     }
   },
   "57b82d10671ab4e6d8c8507c87d9239690ee1b7ff4402ec3a62d9163cb0497bc": {
@@ -1880,7 +1902,7 @@
       "Yield": 50
     }
   },
-  "fdc4df252a0686d24a9c371a8041b9427cf876628f698455aac1965104ce8a7a": {
+  "2b882a6595f339f796e9ab9239087f654e7062599237999e26293cc915f9a25e": {
     "key": "cast/jori_wale",
     "frames": {
       "Idle": 96,
@@ -2221,7 +2243,7 @@
       "Yield": 46
     }
   },
-  "748ebc298507d487354fb92ac765a30e375a6a3120ea0d6f044fb444c95c90b9": {
+  "301f5cae061abb9977069d5f64b8f61f80d51a21cdc60c9185f459307d647821": {
     "key": "cast/pal_aster",
     "frames": {
       "Idle": 116,

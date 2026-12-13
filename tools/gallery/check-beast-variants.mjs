@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        paten_tortoise:['Torn crust','Soft bread','Crust light','Bread steam','White vapour','Worn edge','Cup','Old christening linen','Twine','Dark plait','Pearl','Worn beak','Eye light','Outer iris'],
+        vellum_tortoise:['Tarnished brass','Vitreous','Illuminated petition'],
         mist_hare:['Second shadow','Silver lining','Outline eye','Salt paper','Fold reverse','Faded size','Tarnished edge','Leather','Moonstone','Evening paper'],
         winding_hare:['Gilt','Vitreous','Mother of pearl'],
         sump_ox:['Cloister glass','Bottle rim','Window light','Deep green','Waterline','Rolled linen','Sleeve','Cataract','Patinated brass'],

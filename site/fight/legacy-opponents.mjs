@@ -68,6 +68,16 @@ export const legacyProfiles={
     move:[34, 1.96, 0, 2.16, 'The clock hands meet. Step aside before the raised paw lands.', .63],
     recovery:.67
   },
+  paten_tortoise:{
+    group:'bestiary',name:'Paten Tortoise',region:'Veil Coast Frontier',
+    move:[47, 2.97, 0, 1.94, 'The dishes tilt and the neck coils. Step clear before the snap.', .64],
+    recovery:1.04
+  },
+  vellum_tortoise:{
+    group:'bestiary',name:'Vellum Tortoise',region:'Hearthmere',
+    move:[44, 2.177, 0, 1.43, 'The front plaque rattles. Circle toward the quiet plates.', .91],
+    recovery:.93
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

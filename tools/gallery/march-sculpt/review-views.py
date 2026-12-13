@@ -1148,6 +1148,22 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector((-0.112, -0.661, 1.263))
         c.data.ortho_scale = 3.08
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.137)) * 3
+    if path.name == "vellum_tortoise":
+        p = Vector((0.06, -0.201, 0.645))
+        c.data.ortho_scale = 3.107
+        if name == "combat":
+            a = 0.961
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.168)) * 3
+    if path.name == "paten_tortoise":
+        p = Vector((0, -0.371, 0.813) if name == "combat" else (0, -0.084, 0.862))
+        c.data.ortho_scale = 3.364 if name == "combat" else 3.073
+        a, z = {
+            "front": (-0.816, 0.506),
+            "side": (1.57, 0.294),
+            "rear": (2.842, 0.565),
+            "combat": (-0.757, 0.339),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

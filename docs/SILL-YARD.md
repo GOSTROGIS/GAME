@@ -214,6 +214,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-mist-hare.jpg) · [Player views](yard-mist-hare-players.jpg)
 
+## Bread and petitions
+
+[Paten Tortoise](animation/paten-tortoise.gif) · Steam lifts off the bread as the dishes tilt. The beak snaps forward on frame 47.
+
+[Vellum Tortoise](animation/vellum-tortoise.gif) · The front plaque rattles. The petitions spread over the shell as the head extends on frame 44.
+
+[Impact frames](yard-paten-tortoise.jpg) · [Player views](yard-paten-tortoise-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

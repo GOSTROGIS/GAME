@@ -256,16 +256,94 @@ for i, j in mirror.items():
             avg = (fitted[i][k] + fitted[j][k]) / 2
             for m in (i, j):
                 fitted[m][k] = 0.88 * avg + 0.12 * fitted[m][k]
-eye_sculpt = b.eyes
 
 
-def windward(mesh, **options):
-    corners = [33, 133, 362, 263]
-    for i in corners:
-        mesh.vertices[i].co.y -= 0.00374
-    eye_sculpt(mesh, **options)
-    for i in corners:
-        mesh.vertices[i].co.y += 0.00374
+# Tip the gaze under the lifted brows. Project both irises onto the
+# almond-shaped surface so neither crosses a lid from below.
+def windward(mesh, gaze, opening):
+    charcoal = bpy.data.materials["Lash charcoal"]
+    charcoal.roughness = 0.844
+    charcoal.diffuse_color = (0.006, 0.0024, 0.0015, 1)
+    glint = bpy.data.materials["Catchlight"]
+    shadow = material("Crease at brow", (0.046, 0.019, 0.012))
+    for side, (i, j) in ((-1, (33, 133)), (1, (362, 263))):
+        left = mesh.vertices[i].co - V((0, 0.00329, 0))
+        right = mesh.vertices[j].co - V((0, 0.00329, 0))
+        width = (right - left).length
+        axis = (right - left).normalized()
+        normal = axis.cross(Z).normalized()
+        rise = normal.cross(axis)
+
+        def cornea(t, y):
+            span = sin(pi * t)
+            return (
+                left.lerp(right, t)
+                + normal * (0.00045 + 0.0043 * span * (1 - 0.31 * y * y))
+                + rise
+                * ((0.0006 + 0.00038 * side * (t - 0.5)) * span + opening * y * span)
+            )
+
+        b.grid(
+            "Globe",
+            lambda u, v: cornea(u, 2 * v - 1),
+            37,
+            15,
+            bpy.data.materials["Warm sclera"],
+        )
+        for radius, depth, mat in (
+            (0.0062, 0.00014, charcoal),
+            (0.00548, 0.00026, bpy.data.materials["Hazel"]),
+            (0.0032, 0.00041, charcoal),
+            (0.00071, 0.00053, glint),
+        ):
+
+            def iris(t, v):
+                r = radius * v
+                u = (
+                    gaze
+                    + (
+                        0.00095 * -side
+                        + r * cos(t * tau)
+                        - (0.00145 if mat == glint else 0)
+                    )
+                    / width
+                )
+                y = r * sin(t * tau) + (0.00105 if mat == glint else -0.00072)
+                return (
+                    cornea(u, max(-1, min(1, y / (opening * sin(pi * u)))))
+                    + normal * depth
+                )
+
+            b.grid(mat.name, iris, 37, 11, mat)
+        for sign in (-1, 1):
+
+            def lid(t, v):
+                span = sin(pi * t)
+                return (
+                    cornea(t, sign)
+                    + rise * sign * v * (0.0005 + 0.00345 * span)
+                    + normal * (0.00062 + 0.00083 * sin(v * pi) - 0.0045 * v * v) * span
+                )
+
+            b.grid(
+                "Fold",
+                lambda t, v: lid(t, v if sign > 0 else 1 - v),
+                37,
+                7,
+                bpy.data.materials["Lid rose"],
+            )
+        b.tube(
+            "Lash line",
+            lambda u: cornea(u, 1) + normal * 0.00095,
+            lambda u: 0.00016 + 0.00075 * sin(pi * u),
+            charcoal,
+        )
+        b.tube(
+            "Ciliary crease",
+            lambda u: cornea(u, 1) + rise * 0.0031 * sin(pi * u) - normal * 0.00073,
+            lambda u: 0.00032 * sin(pi * u),
+            shadow,
+        )
 
 
 b.eyes = windward
@@ -288,9 +366,9 @@ with tempfile.TemporaryDirectory() as tmp:
         landmarks=coords,
     )
 for name, rgb, rough in [
-    ("Warm sclera", (0.257, 0.187, 0.134), 0.72),
-    ("Hazel", (0.058, 0.031, 0.014), 0.47),
-    ("Lid rose", (0.207, 0.097, 0.071), 0.804),
+    ("Warm sclera", (0.155, 0.102, 0.077), 0.84),
+    ("Hazel", (0.022, 0.010, 0.005), 0.74),
+    ("Lid rose", (0.129, 0.056, 0.039), 0.85),
     ("Shadowed sienna", (0.148, 0.082, 0.064), 0.879),
 ]:
     mat = bpy.data.materials[name]

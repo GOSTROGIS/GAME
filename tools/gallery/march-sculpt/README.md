@@ -656,3 +656,12 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Mist Hare](../../../docs/animation/mist-hare.gif) | misthare.py | Head and Outline |
 | [Winding Hare](../../../docs/animation/winding-hare.gif) | windinghare.py | Head and Ear.1 |
+
+### Bread and petitions
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Paten Tortoise](../../../docs/animation/paten-tortoise.gif) | patentortoise.py | Head and Jaw |
+| [Vellum Tortoise](../../../docs/animation/vellum-tortoise.gif) | vellumtortoise.py | Head and Plaque.1.0 |

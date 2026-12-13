@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "paten_tortoise": (108, 44, 92, 22, 82, 66),
+    "vellum_tortoise": (124, 60, 81, 28, 104, 74),
     "mother_ossua": (124, 44, 82, 20, 98, 78),
     "mist_hare": (96, 28, 82, 18, 70, 56),
     "winding_hare": (96, 36, 65, 21, 89, 62),
@@ -273,6 +275,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "paten_tortoise",
+    "vellum_tortoise",
     "mother_ossua",
     "sump_ox",
     "vathriel",
@@ -4076,3 +4080,63 @@ for name, count in timings.items():
             assert 1.09 < tip[34, 2] < 1.27
             dial = np.linalg.inv(matrices["Ear.1"]) @ matrices["Hand.1"]
             assert np.abs(dial - dial[0]).max() > 0.13
+
+    if actor == "vellum_tortoise":
+        matrices = {
+            n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first
+        }
+        for s in (-1, 1):
+            for j in (-1, 1):
+                root = matrices[f"Foot.{s}.{j}"]
+                for i in range(4):
+                    digit = matrices[f"Toe.{s}.{j}.{i}"]
+                    delta = np.linalg.inv(root) @ digit
+                    assert np.abs(delta[:, :3, 3] - delta[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            tip = matrices["Beak"][:, :3, 3]
+            print("Vellum Tortoise beak", tip[44])
+            assert (
+                tip[:, 1].argmin() == 44
+                and abs(tip[44, 0]) < 0.023
+                and tip[44, 1] < -1.73
+            )
+            assert 0.464 < tip[44, 2] < 0.891
+            relative = np.linalg.inv(matrices["Body"]) @ matrices["Plaque.1.0"]
+            assert np.abs(relative[10:25] - relative[0]).max() > 0.211
+
+    if actor == "paten_tortoise":
+
+        def tortoise(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for prefix in ("Front.", "Rear."):
+            for s in ("-1", "1"):
+                limb = np.array(
+                    [tortoise(prefix + s + l)[:, :3, 3] for l in ("", ".Shin", ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(limb, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+                if name == "Attack":
+                    assert np.ptp(limb[-1, 46:52], axis=0).max() < 1e-4
+                    assert np.ptp(limb[-1, :19], axis=0).max() < 1e-4
+                    assert limb[-1, 0, 1] - limb[-1, 47, 1] > 0.49
+        neck = np.array(
+            [tortoise(n)[:, :3, 3] for n in ("Neck.0", "Neck.1", "Neck.2", "Head")]
+        )
+        assert (
+            np.ptp(np.linalg.norm(np.diff(neck, axis=0), axis=2), axis=1).max() < 1e-4
+        )
+        if name == "Attack":
+            head = tortoise("Head")
+            beak = (head @ np.linalg.inv(head[0]) @ [0, -1.397, 1.225, 1])[:, :3]
+            assert (
+                beak[:, 1].argmin() == 47
+                and beak[47, 1] < -2.12
+                and abs(beak[47, 0]) < 0.012
+            )
+            for i in range(14):
+                paten = np.linalg.inv(tortoise("Carapace")) @ tortoise(f"Rim.{i}")
+                assert np.ptp(paten[:, :3, 3], axis=0).max() < 1e-4
+                assert np.ptp(paten[:, :3, :3], axis=0).max() > 0.086
