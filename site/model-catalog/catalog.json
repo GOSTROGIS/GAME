@@ -1,5 +1,5 @@
 {
-  "revision": "c4180b625b136a65c39c8645fabb8bb6a01163ff",
+  "revision": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3830,14 +3830,14 @@
       }
     },
     "bestiary/pail_newt": {
-      "model": "work/actor-drafts/bestiary/pail_newt/pail-newt-authored.glb",
-      "sha256": "f4ca72db6685802ee1fbb38cf218f8caa2873ec97eb6c83c2ec60e582778003d",
-      "bytes": 5228752,
+      "model": "work/actor-drafts/bestiary/pail_newt/courtyard/model.glb",
+      "sha256": "fef547f3b1e172d5cb8793c4848bdf43fc8af10a894a3998433bd9736d4a505f",
+      "bytes": 10762020,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978812,
-        "commit": "d6020d0dd290c8ca9509d9941077cbd91b0626d2"
+        "commit": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
+        "timestamp": 1797131077
       }
     },
     "bestiary/counterpoise_frog": {
@@ -4149,14 +4149,14 @@
       }
     },
     "bestiary/pall_courser": {
-      "model": "work/actor-drafts/bestiary/pall_courser/pall-courser.glb",
-      "sha256": "262796f0f4b476cfca500da6ee98c683073ec7d6948a9237d2e4d5930d0f197b",
-      "bytes": 3632288,
+      "model": "work/actor-drafts/bestiary/pall_courser/courtyard/model.glb",
+      "sha256": "572390d0bdd9ca30bec9e161a0ef9dc5b5f33df01e0500189730a8c0ab20c59d",
+      "bytes": 8396420,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
+        "timestamp": 1797131077
       }
     },
     "bestiary/vigil_stag": {
@@ -4768,15 +4768,14 @@
     },
     "cast/mila_thrum": {
       "model": "work/actor-drafts/cast/mila_thrum/mila-thrum.glb",
-      "bytes": 6796124,
-      "sha256": "f4fb5586317b7bc97456fd0ede7adfd456f53190105aa6bb391c794ee8c75183",
+      "bytes": 7346964,
+      "sha256": "9c5594a87bec306c0dd036d87af0f9988f08a408b77b0a4f5313980dfedbd3b0",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "580cdccf8b13f7dd545084370fbe74a974b79af0",
-        "timestamp": 1797086388
-      },
-      "archiveRevision": "580cdccf8b13f7dd545084370fbe74a974b79af0"
+        "commit": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
+        "timestamp": 1797131077
+      }
     },
     "cast/hesta_moor": {
       "model": "work/actor-drafts/cast/hesta_moor/hesta-moor.glb",
@@ -5744,7 +5743,8 @@
       "studio": {
         "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
         "timestamp": 1797102609
-      }
+      },
+      "archiveRevision": "be885e33613b9bb8355c8a0ed3333526baca3c97"
     },
     "cast/brami_dove": {
       "model": "work/actor-drafts/cast/brami_dove/brami-dove.glb",
@@ -5877,7 +5877,8 @@
       "studio": {
         "commit": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6",
         "timestamp": 1797104740
-      }
+      },
+      "archiveRevision": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6"
     },
     "cast/dov_hearn": {
       "model": "work/actor-drafts/cast/dov_hearn/dov-hearn.glb",
@@ -5910,7 +5911,8 @@
       "studio": {
         "commit": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6",
         "timestamp": 1797104740
-      }
+      },
+      "archiveRevision": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6"
     },
     "bestiary/gnomon_stalker": {
       "model": "work/actor-drafts/bestiary/gnomon_stalker/gnomon-stalker.glb",
@@ -6009,7 +6011,8 @@
       "studio": {
         "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
         "timestamp": 1797105097
-      }
+      },
+      "archiveRevision": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1"
     },
     "cast/orrel_lash": {
       "model": "work/actor-drafts/cast/orrel_lash/orrel-lash.glb",
@@ -6053,7 +6056,8 @@
       "studio": {
         "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
         "timestamp": 1797106448
-      }
+      },
+      "archiveRevision": "b468b1caaa5707f4c7cfab25a4020b84c0404a78"
     },
     "bestiary/paddlejaw_diver": {
       "model": "work/actor-drafts/bestiary/paddlejaw_diver/paddlejaw-diver.glb",
@@ -6691,7 +6695,8 @@
       "studio": {
         "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
         "timestamp": 1797116955
-      }
+      },
+      "archiveRevision": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318"
     },
     "cast/tollin_fern": {
       "model": "work/actor-drafts/cast/tollin_fern/tollin-fern.glb",

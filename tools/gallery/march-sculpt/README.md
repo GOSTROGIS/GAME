@@ -854,3 +854,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Bram Caul](../../../docs/animation/bram-caul.gif) | caul.py | Head and Staff |
 | [Olan Vey](../../../docs/animation/olan-vey.gif) | olan.py | Head and Plumb |
+
+### The well at the hospice
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Pail Newt](../../../docs/animation/pail-newt.gif) | pailnewt.py | Head and Key |
+| [Pall Courser](../../../docs/animation/pall-courser.gif) | pall.py | Head and Thurible |

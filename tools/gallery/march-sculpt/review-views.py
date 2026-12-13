@@ -1763,6 +1763,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pail_newt":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-1.057, 0.158, (0, -0.075, 0.923), 3.32),
+                    (0.09, 0.158, (0, -0.075, 0.923), 3.32),
+                    (2.982, 0.158, (0, -0.075, 0.923), 3.32),
+                    (0.811, 0.312, (0, -0.075, 0.923), 3.32),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pall_courser":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.344, 0.191, (0, -0.023, 1.347), 3.536),
+                    (-1.467, 0.147, (0, 0.31, 1.333), 4.273),
+                    (2.56, 0.252, (0, 0.04, 1.33), 3.955),
+                    (0.751, 0.19, (0, 0.005, 1.377), 4.173),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

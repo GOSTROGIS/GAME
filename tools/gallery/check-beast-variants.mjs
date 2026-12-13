@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        pail_newt:['Lacquer eye','Lip','Iris','Brass','Pupil','Glint','Mouth','Pail','Heartwood','Stave ends','Hoop','Rivet','Rust','Handle','Key'],
+        pall_courser:['Rib','Nasal bone','Rift','Wine eye','Dulled bronze','Jet','Eye glint','Maw','Ivory hoof','Umber','Struck brass','Prayer light','Gauze','Chased gold','Smoke'],
         knell_crab:['Old copper','Fire under ash','Ash vents','Dulled bronze','Struck brass','Maw','Cardinal eye','Jet','Eye glint','Cast bell','Bitumen','Gold thread','Ochre','Black velvet','Velour'],
         oathstone_boar:['Dark socket','Amber eye','Jet','Eye glint','Inscribed tusk','Amber seam','Furrow light'],
         pace_ox:['Flax','Twine','Warm nose','Fold','Hazel','Jet','Eye glint','Mile marker','Marker stripe','Milestone numerals','Yellow lichen','Madder cloth','Madder','Oiled hide','Dulled bronze','Struck brass','Worn felt','Travellers lamp','Wick','Hoofprint','Measure'],

@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "pall_courser": (108, 32, 90, 23, 96, 82),
+    "pail_newt": (102, 42, 69, 18, 77, 57),
     "olan_vey": (106, 50, 82, 26, 92, 74),
     "bram_caul": (92, 36, 74, 21, 86, 62),
     "gorath_of_the_glove": (109, 46, 93, 22, 88, 74),
@@ -322,6 +324,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "pall_courser",
+    "pail_newt",
     "olan_vey",
     "bram_caul",
     "gorath_of_the_glove",
@@ -1284,6 +1288,41 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "pall_courser":
+
+        def horse(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for leg in ("Fore", "Hind"):
+                n = f"{leg}.{s}"
+                chain = np.stack(
+                    [horse(k)[:, :3, 3] for k in ("Root", n, n + ".Lower", n + ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        if name == "Attack":
+            foot = horse("Fore.-1.Foot")
+            assert foot[21, 2, 3] > 0.92
+            assert np.abs(foot[42:46, :3, 3] - [0, -2.062, 0.166]).max() < 1e-4
+            mark = horse("Print")
+            assert (
+                np.linalg.norm(mark[40, :3, 0]) < 0.03
+                and np.linalg.norm(mark[42, :3, 0]) > 19.99
+            )
+            assert np.abs(mark[42:66, :3, 3] - [0, -2.14, 0.061]).max() < 1e-4
+
+    if actor == "pail_newt" and name == "Attack":
+        tooth = np.array([f["Bit"] for f in frames]).reshape(-1, 4, 4)
+        handle = np.array([f["Handle"] for f in frames]).reshape(-1, 4, 4)
+        relative = np.linalg.inv(handle) @ tooth
+        assert np.max(np.abs(relative - relative[0])) < 1e-5
+        assert 1.41 < -tooth[38, 1, 3] < 1.62
+        assert 0.59 < tooth[38, 2, 3] < 0.897
+        assert tooth[17, 2, 3] - tooth[38, 2, 3] > 0.626
 
     if actor == "olan_vey":
 

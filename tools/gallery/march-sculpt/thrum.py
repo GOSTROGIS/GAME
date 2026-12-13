@@ -264,6 +264,63 @@ for j in range(3):
     )
 
 cord("Axle", lambda t: hub + Z * (t - 0.5) * 0.435, 0.012, brass, 18)
+# Two worn lengths of selvage drape down from the ribs on either side
+# of the winding drum. Keep the central gap open as the spindle turns.
+b.bone = "Body"
+for s in (-1, 1):
+    for j in range(2):
+        drop = (0.289 if s < 0 else 0.167) - 0.059 * j
+
+        def ribbon(t, v):
+            x = 0.161 + 0.036 * j + 0.045 * (t - 0.5) + 0.024 * sin(3.6 * v + 0.18 * j)
+            end = drop + 0.027 * t * s + 0.006 * sin(14 * t + j) + 0.004 * sin(27 * t)
+            return V(
+                (
+                    s * x,
+                    -0.047
+                    - 0.035 * v
+                    - 0.013 * sin(t * 9 + v * 3 + j)
+                    - 0.007 * sin(t * 18 + j),
+                    1.47 - 0.029 * j - end * v,
+                )
+            )
+
+        selvage = b.grid("Torn selvedge", ribbon, 22, 24, rear)
+        uv(
+            selvage,
+            lambda n: (
+                0.494 + s * (0.093 - 0.031 * (n % 23) / 22),
+                0.55 - 0.163 * (n // 23) / 24,
+            ),
+        )
+        for side in (0, 1):
+            cord("Rolled hem", lambda v: ribbon(side, v), 0.0018, earth, 20)
+        for end in range(16):
+            t = end / 15
+            tip = ribbon(t, 1)
+            cord(
+                "Loose end",
+                lambda u: tip
+                + V(
+                    (
+                        0.005 * sin(5 * u) * sin(end),
+                        -0.004 * u,
+                        -u * (0.014 + 0.011 * cos(18 * t + j)),
+                    )
+                ),
+                0.00068,
+                thread if end % 4 == 0 else earth,
+                6,
+            )
+        for i in range(6):
+            cord(
+                "Running stitch",
+                lambda u: ribbon(0.06 + 0.877 * (i + u * 0.6) / 6, 0.941) - Y * 0.0015,
+                0.0011,
+                flax,
+                4,
+            )
+
 for s in [-1, 1]:
     # A split overskirt breaks the scan's horizontal bands around the side seams.
     b.bone = "Train" + str(s)
@@ -279,6 +336,7 @@ for s in [-1, 1]:
             hem = (
                 0.202
                 + 0.135 * j
+                + (0.089 + 0.052 * t if s > 0 else 0.018 * sin(pi * t))
                 + 0.025 * cos(t * 17)
                 + 0.023 * sin(t * 29)
                 + 0.01 * sin(73 * t)

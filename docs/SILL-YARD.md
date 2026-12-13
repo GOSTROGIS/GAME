@@ -412,6 +412,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-bram-caul.jpg) · [Player views](yard-bram-caul-players.jpg)
 
+## The well at the hospice
+
+[Pail Newt](animation/pail-newt.gif) · Follow the creak of the handle. Move inside the swinging key before frame 38.
+
+[Pall Courser](animation/pall-courser.gif) · Step clear of the hoofprint when the censer rises. The stamp lands on frame 42.
+
+[Impact frames](yard-pail-newt.jpg) · [Player views](yard-pail-newt-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

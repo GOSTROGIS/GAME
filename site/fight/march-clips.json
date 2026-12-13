@@ -835,6 +835,28 @@
       "Yield": 52
     }
   },
+  "fef547f3b1e172d5cb8793c4848bdf43fc8af10a894a3998433bd9736d4a505f": {
+    "key": "bestiary/pail_newt",
+    "frames": {
+      "Idle": 102,
+      "Move": 42,
+      "Attack": 69,
+      "Hit": 18,
+      "Victory": 77,
+      "Yield": 57
+    }
+  },
+  "572390d0bdd9ca30bec9e161a0ef9dc5b5f33df01e0500189730a8c0ab20c59d": {
+    "key": "bestiary/pall_courser",
+    "frames": {
+      "Idle": 108,
+      "Move": 32,
+      "Attack": 90,
+      "Hit": 23,
+      "Victory": 96,
+      "Yield": 82
+    }
+  },
   "f896c45590c67c15722e95a9201924a32bde00967737a52c16f1087ddb7dd814": {
     "key": "bestiary/paten_tortoise",
     "frames": {
@@ -2309,7 +2331,7 @@
       "Yield": 70
     }
   },
-  "f4fb5586317b7bc97456fd0ede7adfd456f53190105aa6bb391c794ee8c75183": {
+  "9c5594a87bec306c0dd036d87af0f9988f08a408b77b0a4f5313980dfedbd3b0": {
     "key": "cast/mila_thrum",
     "frames": {
       "Idle": 90,

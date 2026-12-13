@@ -390,17 +390,17 @@
     "sheetSha256": "da0c1db6b37d2818b8b5eb5b8abb7163d2bedc83df8c323dd7d837e0360135f0"
   },
   "cast/mila_thrum": {
-    "sha256": "f4fb5586317b7bc97456fd0ede7adfd456f53190105aa6bb391c794ee8c75183",
+    "sha256": "9c5594a87bec306c0dd036d87af0f9988f08a408b77b0a4f5313980dfedbd3b0",
     "portraitSha256": "6868559308319c703faa25e490c02ba992378d02b2753d51529b07cebb8e94ca",
-    "silhouette": "The braids wrap the new raised portrait. Side view separates jaw threads, arm loops and hanging shears. The spindle turns between her two trunks.",
-    "rear": "Crossed waist wraps and the spool stay legible behind the arms. The trailing threads bow with each wrist. Some streaks remain in the skirt paint near the side seam.",
+    "silhouette": "Uneven drapes cross beneath the exposed spindle.",
+    "rear": "A rolled hem breaks the straight fall of the skirt.",
     "views": {
-      "study": "8693310ede9ebe9fb03eaf49f4ccfa7451303cca942205b2b9d23d52d44c3fb7",
-      "side": "2c04dfc4ab5fff031f03c00b5f37628bd80584a66b86f5921d6f224b79a2e9e1",
-      "rear": "b8213c3755b01f083a6e699da091dbea732d942e5db7d47eb7b24948ce55f2ef",
-      "combat": "c70b3e1507db2042f803bde9c8adf94f18da365ce023945eb5d83dcf63e5b651"
+      "study": "8828a963406d3d035a84749496febb0fa567313616931c2c1eb74ead2ea073a4",
+      "side": "89d485014f11f752ce0a876123771d63fafcd2b987e8e51cd03bee5cbb4564dc",
+      "rear": "6cb3a43b6b740875349d94e4e73520e395cd83dd1b78b8b414ff50cca0a42bfc",
+      "combat": "31679dfac25749d7bba27c1559c8dde09b52d349c9df24c4e31782038dd6d94c"
     },
-    "sheetSha256": "8fed6d13b68e67c8bebe82b3369d3002400288c9ef9ae51ccee57b74150ff220"
+    "sheetSha256": "71b24431aea7351597dfc0fcdb07319e554c74c4599a9fa70c1e722cfa770f7f"
   },
   "cast/darr_woad": {
     "sha256": "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a",

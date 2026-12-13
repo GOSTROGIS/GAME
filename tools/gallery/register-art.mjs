@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['esh_of_the_last_amen', {
+    house: 'ninth_hour',
+    alt: 'Esh raises a finger to his mouth between the pleats of a great fan. A red seal hangs from the roll in his hand.',
+  }],
+  ['vellum_wolf', {
+    house: 'ninth_hour',
+    alt: 'A paper wolf trails red silk from its jaws and leaves paw prints of wax.',
+  }],
   ['zaroth_the_gardener', {
     house: 'ninth_hour',
     alt: 'Five fleshy petals curl above an iron halo whose roots lie in the horned gardener’s hands.',

@@ -336,6 +336,16 @@ export const legacyProfiles={
     move:[50, 2.22, 0, 2.29, 'The plumb bob drops. Cross the line before the staff darts forward.', .4],
     recovery:1.06
   },
+  pail_newt:{
+    group:'bestiary',name:'Pail Newt',region:'Dunmire Frontier',
+    move:[38, 2.34, 0, 2.02, 'The handle creaks. Move inside the swing to avoid the key.', {radius:.65,engage:1.69}],
+    recovery:1.06
+  },
+  pall_courser:{
+    group:'bestiary',name:'Pall Courser',region:'Hearthmere',
+    move:[42, 2.76, 0, 2.767, 'The censer swings high. Step out of the ivory hoofprint.', {radius:.62,engage:2.14}],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],
