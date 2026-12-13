@@ -707,6 +707,11 @@ export const legacyProfiles={
     move:[41, 2.68, 0, 2.22, 'His throat swells blue as the boards open. Slip to the side when the nozzle dips.', .44],
     recovery:1.18
   },
+  sime_brockden:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Sime Brockden',region:'Hollow Abbey',
+    move:[38, 1.99, 0, 2.12, 'Sime hugs the parcel close. Sidestep the thrust before the paper lifts.', .53],
+    recovery:1.04
+  },
   gorse_waylan:{
     group:'register',catalog:'register',register:'pelt_court',name:'Gorse Waylan',region:'Ember Gate',
     move:[37, 2.13, 0, 2.28, 'Gorse draws the cord back. Step aside before the two tens ring together.', .49],

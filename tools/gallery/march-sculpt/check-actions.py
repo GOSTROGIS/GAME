@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "sime_brockden": (112, 44, 76, 22, 88, 80),
     "merrit_knoxall": (120, 42, 82, 22, 94, 76),
     "gorse_waylan": (114, 46, 74, 24, 90, 78),
     "brackish_mimic": (118, 44, 88, 24, 96, 74),
@@ -402,6 +403,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "sime_brockden",
     "merrit_knoxall",
     "gorse_waylan",
     "brackish_mimic",
@@ -1470,6 +1472,21 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "sime_brockden":
+        assert {"Brick", "Nose", "Whisker.1", "Paper"} <= moving
+
+        def sime_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        parcel = sime_track("Brick")
+        for s in (-1, 1):
+            hold = np.linalg.inv(parcel) @ sime_track(f"Hand.{s}")
+            assert abs(hold - hold[0]).max() < 0.0001
+            if name == "Attack":
+                foot = sime_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                assert parcel[:, 1, 3].argmin() == 38
+
     if actor == "merrit_knoxall":
 
         def kiln_track(bone):

@@ -2154,5 +2154,19 @@
       "combat": "144aaeb69f8d0d77af89703478c239f6c4cfbc2823767ab3d82fa9629603d9ff"
     },
     "sheetSha256": "3f2719b5f6a95408461da2e29a6fadb3aa9b3eec4c2e1f8c5d77419d0d7743a1"
+  },
+  "register/sime_brockden": {
+    "sha256": "f8e84e7f92e1aed10ebd4c0f7422f89dcac2ebdd256e26f0884c081b039551b2",
+    "portrait": "site/factions/pelt_court/sime_brockden.png",
+    "portraitSha256": "ca5869fc4f69a639147435b648bde74ec034367eff9dc2734eb7eabe5b60d83b",
+    "silhouette": "The ridged pink snout projects beyond a hooded pair of dark eyes. Ten curved digging claws close around a paper parcel. The loose edge lifts as the orderly drives the exposed brick forward.",
+    "rear": "Apron straps cross behind the velvet nape. Two cord belts hold the gathered blue coat above bare five-toed feet. The paper is a continuous fold around the underside of the brick.",
+    "views": {
+      "study": "443612dc4cfa66149de1c90aa246a188f78fc35472f77527e871a18f904a6d4a",
+      "side": "fe837b8febbaa39f9cbd52234d5ed4f71c66224a1c809abf32df0e693f5875d8",
+      "rear": "9afb8c56800d5cabbf752257996d2279d07cedfb758a857d0ef99dd69636a8b5",
+      "combat": "0a7f1a00b5c1b0cfcbae825ac7a5cad3a561b044a1192c2ebfeb39749932172f"
+    },
+    "sheetSha256": "c19a5ae217b0d6c76547af7adb116e78de08d2d05836fcd757ceff34c2eb3012"
   }
 }

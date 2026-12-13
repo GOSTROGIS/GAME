@@ -1136,3 +1136,7 @@ See each script for the source study and output arguments.
 ### A Furnace Cough
 
 [Merrit Knoxall](../../../docs/animation/merrit-knoxall.gif) uses `knoxall.py`. Pass the destination GLB after `--` in Blender. Reimport it with `check-actions.py` and compare frame 41 of Attack with the Yard warning before pinning the export.
+
+### The Warm Brick
+
+[Sime Brockden](../../../docs/animation/sime-brockden.gif) uses `sime.py`. Pass the destination GLB after `--` in Blender. Reimport it with `check-actions.py` and compare frame 38 of Attack with the Yard warning before pinning the export.

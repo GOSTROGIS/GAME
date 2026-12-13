@@ -744,6 +744,12 @@ Gorse examined the glassworkers at Ember Gate. He let a registrar’s nephew thr
 
 Merrit jars the last breath of a furnace before the brickwork goes cold. One jar under his bed coughs in the night. Watch the blue throat swell, then step sideways as the bellows dip. The blast lands on frame 41.
 
+## The Warm Brick
+
+[Sime Brockden](animation/sime-brockden.gif) · [Four views](../site/model-catalog/views/register-sime_brockden.webp) · [Face study](sime-brockden-face.jpg)
+
+Sime used to slide a warm brick under the feet of the dying. One night the paper around it carried the missing hospice roll. He holds the parcel against his apron before pushing it straight out. Sidestep before the paper lifts on frame 38.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

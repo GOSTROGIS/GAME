@@ -3959,6 +3959,17 @@
       "Yield": 66
     }
   },
+  "f8e84e7f92e1aed10ebd4c0f7422f89dcac2ebdd256e26f0884c081b039551b2": {
+    "key": "register/sime_brockden",
+    "frames": {
+      "Idle": 112,
+      "Move": 44,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 88,
+      "Yield": 80
+    }
+  },
   "e054705c032944f0303826a93088e81e7984178f79a1376bdbbc09dcef9fbd8c": {
     "key": "register/sister_orra",
     "frames": {

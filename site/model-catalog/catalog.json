@@ -1,5 +1,5 @@
 {
-  "revision": "e90197daac0f9adca5f4a3f30df19202df59d293",
+  "revision": "174dc6dd4d4cf0526ee6219f92a85be91afac101",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7512,6 +7512,17 @@
       "studio": {
         "commit": "e90197daac0f9adca5f4a3f30df19202df59d293",
         "timestamp": 1797194666
+      }
+    },
+    "register/sime_brockden": {
+      "model": "work/actor-drafts/register/sime_brockden/courtyard/model.glb",
+      "sha256": "f8e84e7f92e1aed10ebd4c0f7422f89dcac2ebdd256e26f0884c081b039551b2",
+      "bytes": 8417148,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "174dc6dd4d4cf0526ee6219f92a85be91afac101",
+        "timestamp": 1797194732
       }
     }
   }
