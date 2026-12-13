@@ -124,6 +124,31 @@ def coat(t, v):
 
 
 grid(72, 52, coat, front)
+# Clumped shoulder guard hairs rise between the blades, fading into the tabby bars.
+state = rng.getstate()
+for i in range(156):
+    station = r(0.49, 0.89)
+    angle = r(0.108, 0.392)
+    bar = sin(16 * pi * station + 1.52 * sin(tau * 2 * angle))
+    height = (
+        (0.03 + 0.087 * sin((station - 0.49) * pi / 0.4))
+        * sin(tau * angle) ** 2
+        * r(0.78, 1.27)
+    )
+    sweep = r(0.075, 0.147)
+    for j in range(5):
+        p, w, _ = coat(station + r(-0.009, 0.009), angle + r(-0.016, 0.016))
+        d = P(
+            0.061 * cos(tau * angle) + r(-0.008, 0.008), -sweep, height * r(0.8, 1.13)
+        )
+        tuft(
+            p - Z * 0.005,
+            d,
+            w,
+            rng.choice(fur[:3] if bar < 0 else fur[1:5]),
+            r(0.003, 0.008),
+        )
+rng.setstate(state)
 for _ in range(3380):
     t = r(0.014, 0.98)
     a = r(0, tau)

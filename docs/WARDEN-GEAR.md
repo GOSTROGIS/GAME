@@ -364,6 +364,12 @@ The shells remember every name Roan speaks to them. Only Neris has heard what ha
 
 ![Roan Drel in both sets from the front and back, attacking and moving](roan-gear.jpg)
 
+### [Mardek Twice Paid](https://gostrogis.github.io/GAME/fight/?player=mardek_twice_paid&opponent=knucklelatch)
+
+The physician pays once in gold and again with a tooth. Mardek seals the dose inside one cuff and wears the empty bottle on the other. The bands, salt weights and toll rings add 14 health and 4 damage at 14 load. The crowns, molars and phials weigh 46.
+
+![Mardek Twice Paid in both sets from the front and back, attacking and moving](mardek-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

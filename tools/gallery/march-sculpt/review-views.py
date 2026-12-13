@@ -2273,6 +2273,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "brine_camel":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.3785, 0.0917, (0, -0.147, 1.233), 2.965),
+                    (1.4787, 0.1962, (0, -0.102, 1.234), 3.307),
+                    (2.6093, 0.2941, (0, -0.102, 1.234), 3.368),
+                    (-0.5241, 0.2444, (0, -0.114, 1.211), 3.241),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "mardek_twice_paid":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.301, 0.097, (0, -0.018, 1.071), 2.49),
+                    (1.361, 0.097, (0, -0.018, 1.071), 2.49),
+                    (3.47, 0.097, (0, -0.018, 1.071), 2.49),
+                    (0.432, 0.153, (0, -0.018, 1.071), 2.49),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

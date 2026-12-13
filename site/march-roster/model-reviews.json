@@ -2379,17 +2379,17 @@
     "sheetSha256": "88de7f754ca2fc56029d1ef87eede59b911bb29ba72c135fcb0b7277a44c8886"
   },
   "bestiary/grate_shadow": {
-    "sha256": "a13714680d95123915eb7ce5e6eb220ee21cba33111333d7742cb46ae53e2a43",
+    "sha256": "9e1fd8cb7124931ed4fa19d62a1b69e14c623f374c56b6d4e8e59e37036eb6e6",
     "portraitSha256": "a7f50c1cefc55e33974c36e31806f6152a5c88b66193db50aa1316edb17889bb",
-    "silhouette": "The shadow passes through the bars before the paws move. The whiskers fan out for the leap on 36.",
-    "rear": "The tail curls beneath the striped haunches and lifts clear as the cat crouches.",
+    "silhouette": "A ridge of damp guard hairs rises between the shoulders.",
+    "rear": "The dark stripes carry through to the tips of the lifted coat.",
     "views": {
-      "study": "3199c50dbeb7020b9ee9889343643b0fdfdc8fbbef6e453e0854f76fdab224fc",
-      "side": "2be1f9c289000afc7691db41cb91824d2c0f52ef7b9d0a0c783fccb3eaf91b43",
-      "rear": "d8a960e5df512f6d88d88cda2ea676b37cda6472065fafdb0ee0380d06b007a7",
-      "combat": "f42382b2182a5781e1d96fbb54ab9dfccdd5cdb8061eedc0fd4e682d628617c2"
+      "study": "892a2041370a374985b0ea3100cff7cf78a7ec545cab78d4e2cf24e39a3ae3fb",
+      "side": "10b054cde052f1f53881fc3ca4e97cb8918c66f448b1d3c0f3aad67008331cfc",
+      "rear": "9610e9ad5953fb73d395e31dc6b4a7ec9e119a5e34dd04dfbd72e1773300e2c4",
+      "combat": "625db09e9d1da21e0a49d34b4f38a3ade973e2f81e712297ae8f6ba922c306c8"
     },
-    "sheetSha256": "3365956da13485974181d009a5066b745fa4d82b172e1c8a1fcb7036b40df28b"
+    "sheetSha256": "217d332d17d9bdc99e2fdca9bd7afd3eac748c5a1b4d85ae598c6b57e55163fd"
   },
   "bestiary/copper_pipe_crawler": {
     "sha256": "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c",

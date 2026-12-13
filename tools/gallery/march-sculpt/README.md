@@ -973,3 +973,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Tess Fen](../../../docs/animation/tess-fen.gif) | tessfen.py | Head and Spade |
 | [Roan Drel](../../../docs/animation/roan-drel.gif) | roandrel.py | Head and Conch |
+
+### The bitter road
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Brine Camel](../../../docs/animation/brine-camel.gif) | brinecamel.py | Head and Medicine |
+| [Mardek Twice Paid](../../../docs/animation/mardek-twice-paid.gif) | mardek.py | Head and Scale.1 |

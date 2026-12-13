@@ -548,6 +548,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-tess-fen.jpg) · [Player views](yard-tess-fen-players.jpg)
 
+## The bitter road
+
+[Brine Camel](animation/brine-camel.gif) · A pillar sheds its crust. Circle away from the shoulder before frame 46.
+
+[Mardek Twice Paid](animation/mardek-twice-paid.gif) · The pans tip as his head rolls back. Leave the path of the tooth before frame 53.
+
+[Impact frames](yard-brine-camel.jpg) · [Player views](yard-brine-camel-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

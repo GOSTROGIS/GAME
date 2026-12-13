@@ -514,6 +514,18 @@ export const legacyProfiles={
     move:[52, 2.72, 0, 2.18, 'Watch the bowl while Roan listens to the shell. Dodge the current when he tips it.', .74],
     recovery:1.06
   },
+  brine_camel:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Brine Camel',region:'Hearthmere',
+    finalOffset:.41,
+    move:[46, 2.54, 0, 2.62, 'A pillar sheds its salt. Circle away from the falling crust and the shoulder beneath it.', .72],
+    recovery:.66
+  },
+  mardek_twice_paid:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Mardek Twice Paid',region:'Hearthmere',
+    training:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:1,focus:2},
+    move:[53, 3.07, 0, 3.18, 'Watch the scales tilt. As his head goes back, step off the path of the gold tooth.', .46],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

@@ -549,7 +549,7 @@
       "Yield": 68
     }
   },
-  "a13714680d95123915eb7ce5e6eb220ee21cba33111333d7742cb46ae53e2a43": {
+  "9e1fd8cb7124931ed4fa19d62a1b69e14c623f374c56b6d4e8e59e37036eb6e6": {
     "key": "bestiary/grate_shadow",
     "frames": {
       "Idle": 92,
@@ -3233,6 +3233,17 @@
       "Yield": 68
     }
   },
+  "8f9ab313a5aba9bc63f8756349ac990f92114eed9bcf71d2506946e9effd8b41": {
+    "key": "register/brine_camel",
+    "frames": {
+      "Idle": 110,
+      "Move": 40,
+      "Attack": 90,
+      "Hit": 26,
+      "Victory": 88,
+      "Yield": 74
+    }
+  },
   "e7cd32be9c31692e16d1aed0955b42eea9ec0edb9970845edf61cd51bf571146": {
     "key": "register/choir_cicada",
     "frames": {
@@ -3396,6 +3407,17 @@
       "Hit": 21,
       "Victory": 88,
       "Yield": 69
+    }
+  },
+  "88fd4e9dffece60a7807dba03ad8d1aba0c83b386de5ebf7fece915a4bf17950": {
+    "key": "register/mardek_twice_paid",
+    "frames": {
+      "Idle": 114,
+      "Move": 54,
+      "Attack": 96,
+      "Hit": 26,
+      "Victory": 101,
+      "Yield": 79
     }
   },
   "3eb6cb22d2ddf1e17480323a738f27bbdef5bb8a858228e16ffe83aecca2ad84": {

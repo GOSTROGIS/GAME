@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "mardek_twice_paid": (114, 54, 96, 26, 101, 79),
+    "brine_camel": (110, 40, 90, 26, 88, 74),
     "roan_drel": (114, 46, 88, 27, 96, 78),
     "tess_fen": (95, 38, 76, 22, 88, 66),
     "vesca_shortcloth": (108, 58, 99, 26, 103, 79),
@@ -356,6 +358,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "mardek_twice_paid",
+    "brine_camel",
     "roan_drel",
     "tess_fen",
     "vesca_shortcloth",
@@ -1366,6 +1370,65 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "mardek_twice_paid":
+
+        def tax_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        for suffix in (".-1", ".1"):
+            hanger = np.linalg.inv(tax_track("Halo")) @ tax_track("Scale" + suffix)
+            assert np.abs(hanger[:, :3, 3] - hanger[0, :3, 3]).max() < 0.00001
+            if name == "Move":
+                foot = tax_track("Foot" + suffix)
+                assert np.ptp(foot[:, 0, 3]) > 0.21 and np.ptp(foot[:, 2, 3]) > 0.1
+        tooth = tax_track("Tooth")
+        width = np.linalg.norm(tooth[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert np.linalg.norm(tooth[53, :3, 3] - [0, -1.5, 0.87]) < 0.002
+            assert width[53] > 0.99 and width[40] < 0.001 and width[61] < 0.001
+        else:
+            assert width.max() < 0.001
+
+    if actor == "brine_camel":
+
+        def camel(k):
+            return np.array([f[k] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for label in ("Fore", "Hind"):
+                n = label + f".{s}"
+                chain = np.stack(
+                    [camel(k)[:, :3, 3] for k in ("Root", n, n + ".Shin", n + ".Pad")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        for a, b in [("Neck", "Medicine"), ("Jaw", "Pouch")] + [
+            ("Pouch", f"Tithe.{i}") for i in range(11)
+        ]:
+            joint = np.linalg.inv(camel(a)) @ camel(b)
+            assert np.ptp(joint[:, :3, 3], axis=0).max() < 1e-4
+            if name == "Attack":
+                assert np.ptp(joint[:, :3, :3], axis=0).max() > 0.15
+        for i in range(19):
+            crust = (
+                camel("Root")[0] @ np.linalg.inv(camel("Root")) @ camel(f"Flake.{i}")
+            )
+            size = np.linalg.norm(crust[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert np.flatnonzero(size < 0.001)[0] == 24 + i % 7
+                assert crust[20 + i % 7, 2, 3] < crust[0, 2, 3] - 0.71
+                assert crust[20 + i % 7, 0, 3] > crust[0, 0, 3] + 0.26
+                assert size[46] < 0.001 and size[-1] > 0.999
+            else:
+                assert np.ptp(size) < 1e-4
+        if name == "Attack":
+            shoulder = camel("Fore.1")[:, :3, 3]
+            assert shoulder[26, 2] > 1.1 and shoulder[46, 2] < 0.99
+            assert shoulder[46, 0] > 0.38 and shoulder[46, 1] < -1.42
+            assert camel("Fore.-1")[46, 2, 3] > shoulder[46, 2] + 0.1
 
     if actor == "roan_drel":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

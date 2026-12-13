@@ -839,6 +839,23 @@ export const fittings=new Map([
       {id:'glass',name:'Ripple glass',hp:6,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
+  ['mardek_twice_paid',{name:'Mardek Twice Paid',file:'mardek-gear.glb',center:[0,1.582,.156],span:2.078,slots:[
+    {key:'head',label:'Horns',items:[
+      {id:'bare',name:'Three horns'},
+      {id:'clink',name:'Salt road bands',hp:4,speed:0.113,weight:3},
+      {id:'toll',name:'Tooth crowns',hp:11,damage:2,speed:-0.092,weight:11}
+    ]},
+    {key:'shoulders',label:'Scales',items:[
+      {id:'mantle',name:'Chipped teeth'},
+      {id:'grain',name:'Salt counterweights',hp:8,damage:1,speed:0.135,weight:7},
+      {id:'tooth',name:'Molar weights',hp:24,damage:1,speed:-0.192,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Folded cuffs'},
+      {id:'coin',name:'Toll rings',hp:2,damage:3,speed:0.054,weight:4},
+      {id:'phial',name:'Fever phials',hp:5,damage:6,speed:-0.122,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},
