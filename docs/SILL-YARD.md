@@ -308,6 +308,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-hobb-marr-shade-driver.jpg) · [Player views](yard-hobb-marr-shade-driver-players.jpg)
 
+## The lower crossing
+
+[Ferry Pike](animation/ferry-pike.gif) · Follow the coins from gill to tail. The first breach lands on frame 39. Wait for the second splash on frame 52 before approaching.
+
+[Nabroth](animation/nabroth.gif) · When the ferryman closes his toll hand, step aside. The prow meets the crossing on frame 47.
+
+[Impact frames](yard-ferry-pike.jpg) · [Player views](yard-ferry-pike-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

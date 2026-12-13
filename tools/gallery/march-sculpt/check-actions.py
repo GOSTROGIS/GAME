@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "nabroth": (128, 46, 92, 24, 108, 76),
+    "ferry_pike": (104, 36, 88, 21, 76, 58),
     "hobb_marr_shade_driver": (116, 40, 70, 22, 94, 78),
     "minn_ash_public_route_witness": (104, 40, 76, 22, 78, 68),
     "bel_surn": (96, 40, 84, 22, 88, 68),
@@ -296,6 +298,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "nabroth",
+    "ferry_pike",
     "hobb_marr_shade_driver",
     "minn_ash_public_route_witness",
     "bel_surn",
@@ -578,6 +582,7 @@ else:
 
 
 grips = {
+    "nabroth": [("Hand.-1", "Pole")],
     "hobb_marr_shade_driver": [("Hand.-1", "Wheel"), ("Hand.1", "Wheel")],
     "bel_surn": [("Hand.-1", "Taper"), ("Hand.1", "Pan")],
     "vellin_the_unwritten": [("Hand.-1", "Chalk"), ("Hand.1", "Compass")],
@@ -4743,3 +4748,71 @@ for name, count in timings.items():
             assert np.linalg.norm(track("Burn")[24, :3, 0]) > 1.41
             line = cords[:, 6, :2] @ np.array([0.292371705, -0.956304756])
             assert line.argmax() == 46 and 1.78 < line[46] < 1.84
+
+    if actor == "ferry_pike":
+
+        def pike(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for label in (
+            "Head",
+            "Oar.0.-1",
+            "Oar.0.1",
+            "Oar.1.-1",
+            "Oar.1.1",
+            "Tail.0",
+            "Dorsal",
+        ):
+            parent = pike(
+                "Tail.1" if label.startswith("Oar.1") or label == "Dorsal" else "Body"
+            )
+            local = np.linalg.inv(parent) @ pike(label)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+            assert np.ptp(local[:, :3, :3], axis=0).max() > 0.015
+        for i in range(7):
+            coin = pike(f"Toll.{i}")
+            flash = np.linalg.norm(coin[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert np.flatnonzero(flash > 1)[0] == 7 + 2 * i
+                assert abs(coin[9 + 2 * i, 1, 3] + 0.516 + 0.299 * i) < 1e-4
+                assert coin[9 + 2 * i, 2, 3] > 0.10
+            else:
+                assert flash.max() < 1
+        head = pike("Head")
+        tip = (head @ np.linalg.inv(head[0]) @ [0, -1.3699, 0.794, 1])[:, :3]
+        for i, impact in enumerate([39, 52]):
+            splash = pike(f"Splash.{i}")
+            size = np.linalg.norm(splash[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert np.flatnonzero(size > 99)[0] == impact
+                assert abs(splash[impact, :3, 3] - [0, -2.303, 0.013]).max() < 1e-4
+                assert (
+                    abs(tip[impact, 0]) < 0.006 and abs(tip[impact, 1] + 2.317) < 0.004
+                )
+                assert (
+                    tip[impact, 2] < 0.56 and tip[46, 2] > 0.85 and tip[46, 1] > -2.15
+                )
+            else:
+                assert size.max() < 1
+
+    if actor == "nabroth":
+        matrices = {
+            n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first
+        }
+        for parent, child in [
+            ("Spine", "Prow"),
+            ("Prow", "Keel"),
+            ("Head", "Chin"),
+            ("Hand.-1", "Pole"),
+            ("Pole", "Heel"),
+        ] + [(f"Finger.{j}", f"Distal.{j}") for j in range(5)]:
+            local = np.linalg.inv(matrices[parent]) @ matrices[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        if name == "Attack":
+            tip = matrices["Keel"][:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 47
+                and abs(tip[47, 0]) < 0.058
+                and tip[47, 1] < -1.79
+            ), tip
+            print("Crossing", tip[47])

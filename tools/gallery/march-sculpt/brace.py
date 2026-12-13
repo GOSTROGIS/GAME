@@ -305,7 +305,7 @@ cloth(
     front,
     lambda t, v: (lm[rim[round(t * 14)]][0], 1 - lm[rim[round(t * 14)]][1] + 0.006 * v),
 )
-sphere(loc(0, -0.016, 0.004), (0.084, 0.095, 0.113), night, 31)
+sphere(loc(0, -0.016, 0.004), (0.084, 0.095, 0.113), skin, 35)
 hair = [
     material("Soot", rgb)
     for rgb in [
@@ -379,7 +379,7 @@ for side in (-1, 1):
                 0.11 - 0.024 * t * t + 0.002 * sin(pi * t),
                 -0.027 - h * 0.011 - 0.003 * t - 0.023 * t * t,
             ),
-            lambda t: 0.0033 * (1 - 0.61 * t),
+            lambda t: 0.0026 * (1 - 0.84 * t),
             grey if j % 5 == 0 else hair[j % 3],
             11,
         )
@@ -400,7 +400,10 @@ for side in (-1, 1):
             )
 
         tube(
-            beard, lambda t: 0.007 * (1 - 0.835 * t), hair[j % 3] if j % 5 else grey, 12
+            beard,
+            lambda t: 0.0047 * (1 - 0.879 * t),
+            hair[j % 3] if j % 5 else grey,
+            12,
         )
         tube(
             lambda t: beard(t) + 0.0035 * forward + 0.002 * right * sin(15 * t + j),
@@ -416,7 +419,7 @@ for side in (-1, 1):
                 0.005 + 0.033 * h + 0.018 * t,
                 -0.008 - 0.019 * h - 0.084 * t,
             ),
-            lambda t: 0.0053 * (1 - 0.89 * t),
+            lambda t: 0.0032 * (1 - 0.922 * t),
             hair[k % 3] if k % 4 else grey,
             13,
         )
@@ -435,9 +438,74 @@ for side in (-1, 1):
 
     tube(brow, lambda t: 0.001 + 0.0027 * sin(t * 2.78), hair[0], 22)
     tube(lambda t: brow(t) + up * 0.003, 0.0007, grey, 22)
+# When he looks away, the darker undercut and the cheek side of the
+# ear turn into the light. Allow for both profiles in the silhouette.
+for mat in bpy.data.materials:
+    if mat.name.startswith("Warm sclera"):
+        mat.diffuse_color = (0.254, 0.203, 0.148, 1)
+for s in (-1, 1):
+    ear = loc(0.091 * s, 0.003, -0.014)
+    sphere(ear, (0.005, 0.012, 0.019), material("Concha", (0.125, 0.043, 0.023)), 17)
+    tube(
+        lambda t: ear
+        + right * (0.004 * s)
+        + forward * (0.006 * cos(1.18 * t * pi))
+        + up * (0.014 * sin(1.89 * t * pi)),
+        lambda t: 0.0022 * sin(pi * t),
+        skin,
+        12,
+    )
+    for j in range(52):
+        h = j / 51
+
+        def curl(t):
+            a = 0.892 + h * 2.213 + 0.161 * t + 0.071 * sin(13 * t + j)
+            r = 0.089 - 0.015 * t * t + 0.008 * cos(14 * t + j * 0.771)
+            return loc(
+                s * r * sin(a),
+                -0.018 + r * 1.217 * cos(a),
+                0.031
+                - (0.082 + 0.059 * h + 0.021 * abs(cos(j))) * t
+                + 0.007 * sin(17 * t - j),
+            )
+
+        tube(curl, lambda t: 0.0058 * (1 - 0.962 * t**1.37), hair[j % 3], 21)
+        tube(
+            lambda t: curl(t)
+            + right * 0.005 * s * sin(j + 8 * t)
+            + forward * 0.005 * cos(14 * t + j),
+            lambda t: 0.00123 * (1 - 0.89 * t),
+            hair[j % 4] if j % 5 else grey,
+            21,
+        )
+    for j in range(27):
+        h = j / 26
+        tube(
+            lambda t: loc(
+                s * (0.003 + 0.042 * t),
+                0.111 - 0.026 * t * t + 0.002 * sin(7 * t + j),
+                -0.027 - 0.014 * h - (0.017 + 0.012 * h) * max(0,t)**1.76 + 0.0018 * cos(j),
+            ),
+            lambda t: 0.0012 * (1 - 0.922 * t),
+            grey if j % 4 else hair[j % 3],
+            14,
+        )
+    for j in range(13):
+        v = j / 12
+        tube(
+            lambda t: loc(
+                s * (0.019 + 0.049 * t + 0.008 * sin(12 * t + j * 0.29)),
+                0.062 + 0.011 * cos(t * 11 + j * 0.122),
+                0.101 + 0.022 * sin(7 * t + j * 0.136) - t * (0.053 + 0.043 * v),
+            ),
+            lambda t: 0.0025 * (1 - 0.922 * t),
+            hair[j % 4],
+            21,
+        )
+
 # Restore the nape underneath the chin.
 b.bone = "Spine"
-sphere(V((0, -0.035, 1.586)), (0.084, 0.091, 0.136), skin, 21)
+sphere(V((0, -0.035, 1.586)), (0.076, 0.083, 0.136), skin, 42)
 for side in (-1, 1):
     suffix = "." + str(side)
     base = legs[suffix][2] - Z * 0.125
@@ -590,7 +658,7 @@ def collar(t, v):
         (
             r * sin(a),
             -0.021 - r * cos(a),
-            1.534 + 0.062 * v - 0.038 * cos(a) ** 3 + 0.005 * sin(10 * a),
+            1.534 + 0.071 * v - 0.031 * cos(a) ** 3 + 0.005 * sin(10 * a),
         )
     )
 
@@ -1046,7 +1114,11 @@ def pose(name, t, p, key, beat):
     walk = name == "Move"
     stride = sin(p) * walk
     breath = sin(p) * (name == "Idle")
-    listen = beat("Idle", 0.114, 0.368, 0.472, 0.787)
+    # An abrupt glance beyond the right shoulder. The shoulders follow
+    # late, checking the twist against the hands braced on the handle.
+    listen = beat("Idle", 0.106, 0.287, 0.517, 0.729)
+    follow = beat("Idle", 0.172, 0.387, 0.53, 0.817)
+    settle = beat("Idle", 0.491, 0.561, 0.568, 0.672)
     check = beat("Attack", 0.024, 0.18, 0.242, 0.389)
     hoist = beat("Attack", 0.156, 0.388, 0.439, 34 / 60)
     blow = beat("Attack", 0.424, 34 / 60, 0.631, 0.956)
@@ -1089,6 +1161,7 @@ def pose(name, t, p, key, beat):
     yaw = (
         0.099 * stride
         + 0.058 * breath
+        + 0.177 * follow
         - 0.15 * check
         + 0.348 * hoist
         - 0.18 * blow
@@ -1131,7 +1204,9 @@ def pose(name, t, p, key, beat):
         Q(
             Z,
             -0.68 * yaw
-            + 0.352 * listen
+            + 1.057 * listen
+            + 0.091 * follow
+            - 0.048 * settle
             - 0.242 * check
             + 0.147 * ring
             - 0.168 * proud
@@ -1139,7 +1214,9 @@ def pose(name, t, p, key, beat):
         )
         @ Q(
             X,
-            0.162 * listen
+            0.052 * listen
+            - 0.113 * follow
+            + 0.05 * settle
             - 0.117 * hoist
             + 0.111 * blow
             + 0.139 * ring
@@ -1153,7 +1230,8 @@ def pose(name, t, p, key, beat):
         @ Q(
             Y,
             0.037 * breath
-            + 0.19 * listen
+            + 0.076 * listen
+            - 0.062 * follow
             + 0.172 * check
             - 0.087 * blow
             + 0.144 * catch

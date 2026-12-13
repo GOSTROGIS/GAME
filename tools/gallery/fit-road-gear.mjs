@@ -14,6 +14,7 @@ const arms=(a,b)=>[pair(a),pair(b)];
 // Names here are the names after GLTFLoader sanitizes Blender punctuation.
 // A vacant sleeve can carry a moth. It cannot wear a wrist seal.
 const rigging={
+  nabroth:arms('Sleeve#','Forearm#'),
   halon_breck:arms('Arm#','Cuff#'),
   vessa_spurway:arms('Arm#','Sleeve#'),
   kiln_thrall:arms('Arm#','Arm#Lower'),

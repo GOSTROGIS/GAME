@@ -670,5 +670,33 @@
       "combat": "3dee5a302f1990af5cca740801703cce9ea1503b19ae5982945435fece164357"
     },
     "sheetSha256": "79239c8b541f1a849bcd1453e1cdb81ba33736acf6f90aca5cdf539bb9d394a1"
+  },
+  "register/ferry_pike": {
+    "sha256": "540db68c5282e5c4a7f9fd36ad398ce0602dfe2179d3d162ff7262c60eeb738f",
+    "portrait": "site/factions/ninth_hour/ferry_pike.png",
+    "portraitSha256": "a6361e22f33688022d4cf75d797eb55ac533f2fed6061bf8f2df5f7177b13ce8",
+    "silhouette": "A row of brass coins runs back from a long jaw with two banks of teeth. Individual wooden blades spread above the rippling wake.",
+    "rear": "The keel sits deep between the oar locks. Scales taper along the back to a forked tail. Air between the blades shows both pairs of fins.",
+    "views": {
+      "study": "121fe67fd9269b6905f5bf22014a269aa08a27eb567a428c9739a4145525e395",
+      "side": "be609dc5291272519920e69941fdd25f5414df46c238a80522ddbd084539c225",
+      "rear": "e6488566f89aae9f4d76eadc03b14b0c8a88d7187756248ad43b58009a0105c4",
+      "combat": "e2efad436c1f2c598f660dc3d425fdf34ff887d73507f6aa7e97e2336c7dddd2"
+    },
+    "sheetSha256": "38bcf0c42d2a640df5e752473b6c1fb700fbfefe069d3890438e7ffa77515845"
+  },
+  "register/nabroth": {
+    "sha256": "24ef855bab38f1613a8d0dee032445d103531446a5324ea14fc42ab8cbe6f65e",
+    "portrait": "site/factions/ninth_hour/nabroth.png",
+    "portraitSha256": "00814397fb4200ebe9a6d6e3e22ef5090179d27b8328a590314058861c11d3c2",
+    "silhouette": "A coin-studded jaw frames the uneven wood teeth. A blue-green prow points toward the rope belt beneath the grin.",
+    "rear": "The outstretched acorn hand clears the prow in profile. Crossed straps run beneath wet hair and the shredded hems fall in separate layers.",
+    "views": {
+      "study": "93da4b4e5bb428435c88bc59048cb5e9061dcaa059706d8359b1ab706a9f4734",
+      "side": "82796ab3cd85cef7e63bd501eeedadec72c01ff7eabd0635e3ba0e45fd090ded",
+      "rear": "25d01d417b7652c3ccd52f6f025aa62a58eba63f78762b10af5e78ba1c374ee8",
+      "combat": "17886934b4339ed8e6edebfae95eaeefc0ff73fc1992734ed6d68207d3459a72"
+    },
+    "sheetSha256": "c40fb7fd5ce20a2c8f1e9675e364c33fea9a6c1079fb8b58a42dea096e77439d"
   }
 }

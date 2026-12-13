@@ -763,3 +763,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Hobb Marr](../../../docs/animation/hobb-marr-shade-driver.gif) | hobb.py | Head and Wheel |
 | [Minn Ash](../../../docs/animation/minn-ash-public-route-witness.gif) | minn.py | Head and Cord.6 |
+
+### The lower crossing
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Ferry Pike](../../../docs/animation/ferry-pike.gif) | ferrypike.py | Head and Oar.0.1 |
+| [Nabroth](../../../docs/animation/nabroth.gif) | nabroth.py | Head and Prow |

@@ -1,5 +1,5 @@
 {
-  "revision": "4dc3f0b18ddebf19b3625079990c84a2ea92ed14",
+  "revision": "04695fc6d0f245afea48136666400c766037da1c",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4931,15 +4931,14 @@
     },
     "cast/noll_brace": {
       "model": "work/actor-drafts/cast/noll_brace/noll-brace.glb",
-      "bytes": 12157664,
-      "sha256": "68fcd8c4b71d310693b3ea32eaedc383d2d66162dd04a6c028a4d9d27ce67dea",
+      "bytes": 15578980,
+      "sha256": "482d951a7a587e9aa25238719d8bc696fa74287d1e4a8cd04f90c344b245853d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "c2af07c4357ad2eb31a4a96e4bbb29fff286e698",
-        "timestamp": 1797089698
-      },
-      "archiveRevision": "c2af07c4357ad2eb31a4a96e4bbb29fff286e698"
+        "commit": "04695fc6d0f245afea48136666400c766037da1c",
+        "timestamp": 1797126016
+      }
     },
     "bestiary/fence_runner": {
       "model": "work/actor-drafts/bestiary/fence_runner/fence-runner.glb",
@@ -6944,6 +6943,28 @@
       "studio": {
         "commit": "c78458d5daae9355bb5707d79ef2ccfac171de73",
         "timestamp": 1797125579
+      }
+    },
+    "register/ferry_pike": {
+      "model": "work/actor-drafts/register/ferry_pike/courtyard/model.glb",
+      "sha256": "540db68c5282e5c4a7f9fd36ad398ce0602dfe2179d3d162ff7262c60eeb738f",
+      "bytes": 12873828,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "04695fc6d0f245afea48136666400c766037da1c",
+        "timestamp": 1797126016
+      }
+    },
+    "register/nabroth": {
+      "model": "work/actor-drafts/register/nabroth/courtyard/model.glb",
+      "sha256": "24ef855bab38f1613a8d0dee032445d103531446a5324ea14fc42ab8cbe6f65e",
+      "bytes": 12191948,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "04695fc6d0f245afea48136666400c766037da1c",
+        "timestamp": 1797126016
       }
     }
   }

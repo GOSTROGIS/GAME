@@ -1390,6 +1390,27 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.098 if name != "combat" else 0.296))
             * 3
         )
+    if path.name == "ferry_pike":
+        y, z, a, h, w = {
+            "front": (0.029, 0.545, -0.66, 0.231, 2.561),
+            "side": (0.031, 0.527, 1.467, 0.147, 3.151),
+            "rear": (0.001, 0.523, 2.549, 0.252, 2.337),
+            "combat": (0.025, 0.532, 0.85, 0.345, 2.846),
+        }[name]
+        p = Vector((0, y, z))
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "nabroth":
+        p = Vector((0, -0.146, 1.304))
+        c.data.ortho_scale = 3.076
+        c.location = p + Vector(
+            {
+                "front": (0, -3, 0.12),
+                "side": (3, 0, 0.09),
+                "rear": (0, 3, 0.08),
+                "combat": (1.55, -3, 0.4),
+            }[name]
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

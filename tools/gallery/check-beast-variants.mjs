@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        ferry_pike:['Jet','Maw','Blood gill','Inner lips','Bone','Fare','Dulled bronze','Struck brass','Tarred chine','Wet oars','Coin light','Reflected toll','Brackish water','Spray','Bubble','Eye glint'],
         dripping_marten:['Blue flame','Candle flame','Candle heart','Chandler reflection','Beeswax','Cooling wax','Liquid wax'],
         grainshell:['Midnight grain','Hourglass','Inner chamber','Amber lip','Reflection.001','Gold sand','Sunlit sand','Old gold'],
         falsewater_camel:['Mineral glass','Mirage','Brine','Turquoise','Opaline','Spray','Sun glare','Calcite'],

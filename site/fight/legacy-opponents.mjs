@@ -191,6 +191,17 @@ export const legacyProfiles={
     move:[46, 2.21, 17, 2.24, 'The lantern lights. Step clear as the cord unwinds.', .51],
     recovery:.92
   },
+  ferry_pike:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Ferry Pike',region:'Dunmire',
+    move:[52, 2.83, 0, .989, 'Coins flash. Sidestep the bite and stay clear for the second splash.', .55],
+    recovery:.66,grazes:[[39,.55]]
+  },
+  nabroth:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Nabroth',region:'Dunmire',
+    training:{vigor:2,endurance:1,strength:1,resolve:3,focus:3},
+    move:[47, 2.34, 0, 2.67, 'The toll hand closes. Sidestep before the prow drives forward.', .71],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

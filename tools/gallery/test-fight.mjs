@@ -153,6 +153,60 @@ for(const id of roster){
       assert.equal(b.hp,hp,id+' duplicate tap');
     }
   }
+  if(id==='ferry_pike'){
+    // Either side can miss either contact independently. The player can
+    // also dodge between the bite and the second splash.
+    for(const controlled of [false,true])for(let mask=0;mask<4;mask++){
+      const w=controlled?encounter(id,{playerId:id}):opening();
+      const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
+      if(controlled){
+        w.phase='playing';b.cooldown=10;b.stats.speed=0;
+        b.x=a.x+move.engage;b.z=a.z;
+        advance(w,1,{...neutral,attack:true});
+      }
+      const bite=Math.round(a.stats.damage*.55);
+      assert.deepEqual(a.strikes.map(s=>[s.time*24,s.damage]),[[39,bite],[52,a.stats.damage-bite]]);
+      let hp=b.hp;
+      for(const [i,strike] of a.strikes.entries()){
+        const contact=mask&(1<<i);
+        if(controlled)b.z=a.z+(contact?0:1);
+        else b.x=a.x+(contact?0:1);
+        while(a.age+1/60<strike.time)advance(w,1);
+        assert.equal(b.hp,hp);
+        w.phase='paused';const frozen=JSON.stringify(w);
+        advance(w,40);assert.equal(JSON.stringify(w),frozen);
+        w.phase='playing';advance(w,1);
+        if(contact)hp-=strike.damage;
+        assert.equal(b.hp,hp);
+        assert.equal(a.hitDone,i===1);
+        advance(w,4);assert.equal(b.hp,hp);
+      }
+    }
+    const w=opening(),a=w.enemy;
+    advance(w,100);
+    assert.equal(w.player.hp,100-a.strikes[0].damage);
+    assert.equal(w.player.clip,'Idle');
+    advance(w,27);
+    advance(w,1,{...neutral,dodge:true,x:1});
+    advance(w,12);
+    assert.equal(a.strike,2);
+    assert.equal(w.player.hp,100-a.strikes[0].damage);
+    // Crossing OR interrupts the Abbot alone, never the pike's own attack.
+    if(marchOpponents.abbot_of_exact_words){
+      const match=encounter('abbot_of_exact_words',{playerId:id});
+      match.phase='playing';
+      const p=match.player,e=match.enemy;
+      p.x=p.z=e.x=0;e.z=2;
+      advance(match,1,{...neutral,attack:true});
+      assert(e.sentence&&!p.sentence);
+      const mark=e.sentence;
+      p.x=mark.x;p.z=mark.z;advance(match,1);
+      assert(mark.broken&&e.hitDone&&!p.hitDone);
+      p.x=p.z=0;advance(match,135);
+      assert.equal(p.hp,p.stats.hp);
+      assert.equal(e.hp,e.stats.hp-p.stats.damage);
+    }
+  }
   if(id==='chapel_echo'){
     // Each footfall has its own lane. Cross its outer edge to miss just
     // that pulse, or change sides to escape both. Pause before each beat.

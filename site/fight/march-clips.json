@@ -2276,7 +2276,7 @@
       "Yield": 48
     }
   },
-  "68fcd8c4b71d310693b3ea32eaedc383d2d66162dd04a6c028a4d9d27ce67dea": {
+  "482d951a7a587e9aa25238719d8bc696fa74287d1e4a8cd04f90c344b245853d": {
     "key": "cast/noll_brace",
     "frames": {
       "Idle": 108,
@@ -2837,6 +2837,17 @@
       "Yield": 56
     }
   },
+  "540db68c5282e5c4a7f9fd36ad398ce0602dfe2179d3d162ff7262c60eeb738f": {
+    "key": "register/ferry_pike",
+    "frames": {
+      "Idle": 104,
+      "Move": 36,
+      "Attack": 88,
+      "Hit": 21,
+      "Victory": 76,
+      "Yield": 58
+    }
+  },
   "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7": {
     "key": "register/halon_breck",
     "frames": {
@@ -2890,6 +2901,17 @@
       "Hit": 20,
       "Victory": 98,
       "Yield": 78
+    }
+  },
+  "24ef855bab38f1613a8d0dee032445d103531446a5324ea14fc42ab8cbe6f65e": {
+    "key": "register/nabroth",
+    "frames": {
+      "Idle": 128,
+      "Move": 46,
+      "Attack": 92,
+      "Hit": 24,
+      "Victory": 108,
+      "Yield": 76
     }
   },
   "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8": {
