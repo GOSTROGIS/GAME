@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "pace_ox": (116, 48, 96, 25, 104, 76),
+    "oathstone_boar": (94, 32, 84, 22, 84, 64),
     "alda_rime": (98, 38, 72, 22, 88, 68),
     "edda_quill": (116, 46, 80, 26, 86, 74),
     "sister_orra": (112, 50, 98, 22, 94, 76),
@@ -314,6 +316,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "pace_ox",
+    "oathstone_boar",
     "alda_rime",
     "edda_quill",
     "sister_orra",
@@ -1266,6 +1270,67 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "pace_ox":
+
+        def pace(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for side in (-1, 1):
+            for leg in ("Fore", "Hind"):
+                base = f"{leg}.{side}"
+                chain = np.array(
+                    [pace(base + j)[:, :3, 3] for j in ("", ".Lower", ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        if name == "Attack":
+            stones = np.stack([pace(f"Mile.{i+1}")[:, :3, 3] for i in range(4)])
+            d = np.linalg.norm(np.diff(stones, axis=0), axis=2)
+            assert d[:, 18].max() < 0.227 and d[:, 0].min() > 0.286
+            for i, f in enumerate([21, 26, 31, 36]):
+                printbone = pace(f"Print.{i+1}")
+                assert np.linalg.norm(printbone[f, :3, 0]) > 19.99
+                assert np.linalg.norm(printbone[f - 3, :3, 0]) < 0.03
+                assert (
+                    abs(
+                        printbone[f, :3, 3]
+                        - [-0.14 if i % 2 == 0 else 0.14, -1.28 - 0.41 * i, 0.055]
+                    ).max()
+                    < 1e-4
+                )
+
+    if actor == "oathstone_boar":
+
+        def oath(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for side in (-1, 1):
+            for leg in ("Fore", "Hind"):
+                base = f"{leg}.{side}"
+                chain = np.array(
+                    [oath(base + j)[:, :3, 3] for j in ("", ".Lower", ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+            if name == "Attack":
+                hinge = oath(f"Jaw.{side}")
+                tip = (
+                    hinge @ np.linalg.inv(hinge[0]) @ [0.287 * side, -1.806, 0.549, 1]
+                )[:, :3]
+                assert tip[39, 1] < -2.55 and abs(tip[39, 0] - 0.347 * side) < 0.024
+                assert tip[18, 0] * side > 0.44 and tip[47, 0] * side > 0.49
+        if name == "Attack":
+            line = oath("Vow.12")
+            assert (
+                np.linalg.norm(line[10, :3, 0]) < 0.09
+                and np.linalg.norm(line[27, :3, 0]) > 52
+            )
+            assert abs(line[27, :3, 3] - [0, -2.502, 0.056]).max() < 1e-4
 
     if actor == "alda_rime":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

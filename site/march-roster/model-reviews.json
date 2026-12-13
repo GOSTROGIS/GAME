@@ -1599,17 +1599,17 @@
     "sheetSha256": "073847d7ce425aa29693a059f2f971fd8cf7627f87f6f67fa2ce3187829e24b9"
   },
   "bestiary/whitepan_viper": {
-    "sha256": "6248541d993624582dda6579e05215f975d2f92d0ef311ebc807c8d68648b359",
+    "sha256": "be3fd37fe3a9839556b22966d3d0a2c4c13c66c709f9599873cf60c5b8d4b40f",
     "portraitSha256": "187a89d0b14d2b58e832def3de0062e8f432265156a62a342a0de7e28d374148",
-    "silhouette": "A crown of arrowhead crystals rises above gold eyes and a forked tongue. Salt falls before the head snaps forward at 38.",
-    "rear": "Overlapping scales wrap the winding neck and continue down into the resting coils.",
+    "silhouette": "The mandible now sits evenly between both cheeks.",
+    "rear": "Stepped salt crystals run down the neck under an uneven crown.",
     "views": {
-      "study": "46223971f1e6aae599074a099c6d6ecacb9bda84483b57bcfaf01a88151e8444",
-      "side": "dcb3fcad1916d7b9f0dc039dd580d628c25c2a00c0cb8c2257f6e22cb21a9236",
-      "rear": "031f94661c852ee87a9b22642f4d058d4d84099194bbf0dcd62e0f38f226a6f1",
-      "combat": "c1907097d66e831e830a5873535ac2e4033e4c7de1e08bd95f029e6ea673d712"
+      "study": "d90fe4d0b305f0618f284d37ba16a125492bfdf64b813de9e9c9933c873b6421",
+      "side": "1f3504ba58776365e3200931d13335bb79d595bcc6218c3fb3713eaf7e31c217",
+      "rear": "575b9066532a44ebbd042629e8937614c3deb64fd752563a27b370066c12fed6",
+      "combat": "a63124533fbf37fb435631944547b928561f705297147d0a90403884348d8e44"
     },
-    "sheetSha256": "504d96aac6185eaa9ee32d2661c7c4ff880ccedb05ef2a82513b0ce35c7bcdf6"
+    "sheetSha256": "9279c452a482bdc79d682c86a9262a83dcebdd3ca6a17c1755f5fbb9785cda92"
   },
   "bestiary/crust_stepper": {
     "sha256": "d5097b2f185f838ee4a3f947bf1400dde44e463ea67ece7c2f330605d319ec5f",

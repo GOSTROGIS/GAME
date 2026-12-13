@@ -293,6 +293,16 @@ export const legacyProfiles={
     move:[52, 2.22, -29, 2.24, 'The dented shell swings forward. Move out of the spreading wave.', .97],
     recovery:1.06
   },
+  oathstone_boar:{
+    group:'bestiary',name:'Oathstone Boar',region:'Graven March',
+    move:[39, 3.06, 0, 1.748, 'An oath glows under the tusks. Cross the line before the jaws close.', .55],
+    recovery:1.06
+  },
+  pace_ox:{
+    group:'bestiary',name:'Pace Ox',region:'Hearthmere Frontier',
+    move:[47, 3.12, 0, 2.26, 'Four stones click. Step off the track between the second and third prints.', .74],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

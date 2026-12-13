@@ -633,7 +633,8 @@ for s in (-1, 1):
 def palate(t, v):
     c = seam(t * 0.803 + 0.129, 1)
     p = c.copy()
-    p.x *= 2 * v - 1
+    # Keep the mouth concentric with the off-axis head throughout the strike.
+    p.x = head.x + (p.x - head.x) * (2 * v - 1)
     p.z -= 0.009 * sin(pi * v)
     return p, skull, (t, v)
 
@@ -644,7 +645,13 @@ grid(41, 16, palate, dark)
 def chin(t, u):
     a = tau * u
     c = seam(0.182 + 0.727 * t, 1)
-    p = V((c.x * 0.901 * sin(a), c.y + 0.008, c.z - 0.048 + 0.031 * cos(a)))
+    p = V(
+        (
+            head.x + (c.x - head.x) * 0.901 * sin(a),
+            c.y + 0.008,
+            c.z - 0.048 + 0.031 * cos(a),
+        )
+    )
     p.z -= 0.013 * sin(pi * t)
     return p, jaw, tex(367 + 18 * t + 7 * sin(a), 131 + 5 * cos(a))
 
@@ -730,11 +737,11 @@ def leatherloop(p, q, w, r=0.007, mat=leather):
 anchors = []
 for j, (sx, y, z, h, wide, slope) in enumerate(
     [
-        (0, -0.139, 0.162, 0.179, 0.067, 0.399),
-        (0.111, -0.081, 0.129, 0.183, 0.074, 0.913),
-        (-0.111, -0.081, 0.129, 0.183, 0.074, 0.913),
-        (0.112, 0.027, 0.077, 0.161, 0.065, 1.218),
-        (-0.112, 0.027, 0.077, 0.161, 0.065, 1.218),
+        (0, -0.139, 0.162, 0.163, 0.054, 0.284),
+        (0.111, -0.063, 0.128, 0.242, 0.089, 0.682),
+        (-0.111, -0.046, 0.137, 0.209, 0.078, 0.543),
+        (0.074, 0.061, 0.092, 0.182, 0.064, 1.062),
+        (-0.132, 0.091, 0.089, 0.211, 0.071, 1.174),
     ]
 ):
     sign = 0 if sx == 0 else (1 if sx > 0 else -1)
@@ -776,6 +783,17 @@ for j, (sx, y, z, h, wide, slope) in enumerate(
         (0.082, 0.568),
         (0.142, 0.359),
         (0.062, 0.271),
+    ]
+    # Hand-cut silhouettes. One point has lost its apex and the longest
+    # carries a deep flake scar part way down the trailing edge.
+    if j == 2:
+        outline[11:14] = [(0.887, -0.164), (0.863, 0.073), (0.927, 0.094)]
+    elif j == 1:
+        outline[9:12] = [(0.57, -0.21), (0.68, -0.347), (0.831, -0.201)]
+    elif j == 4:
+        outline[14:17] = [(0.646, 0.126), (0.577, 0.392), (0.492, 0.422)]
+    outline = [
+        (t, u + (0.12, -0.17, 0.13, -0.263, 0.224)[j] * t**2) for t, u in outline
     ]
     rim = [point(t, u, rng.uniform(-0.041, 0.041)) for t, u in outline]
     for face_sign in (-1, 1):
@@ -832,6 +850,70 @@ for s in (-1, 1):
             5,
         )
 leatherloop(anchors[1] - Z * 0.021, anchors[2] - Z * 0.021, skull, 0.011)
+# Hopper salt. The outer rim grows fastest, leaving progressively
+# smaller square terraces descending to an iron-stained core.
+brine = random.Random(32171)
+
+
+def hopper(p, normal, radius, rise, w):
+    h = normal.normalized()
+    x = Q(h, brine.uniform(-1.47, 1.47)) @ h.orthogonal().normalized()
+    y = h.cross(x)
+    aspect = brine.uniform(0.693, 1.117)
+    run = x * brine.uniform(-0.26, 0.32) + y * brine.uniform(-0.36, 0.23)
+    corners = [x * a + y * aspect * b for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+    old = None
+    for size, level, tone in [
+        (0.799, -0.39, chip),
+        (1, 0.937, crust),
+        (0.92, 1, flake),
+        (0.728, 1, flake),
+        (0.728, 0.831, chip),
+        (0.426, 0.831, crust),
+        (0.426, 0.738, shadow),
+    ]:
+        ring = [
+            p + (run + h) * (rise * level) + corner * (size * radius)
+            for corner in corners
+        ]
+        if old is None:
+            facet(ring[::-1], chip, w)
+        else:
+            for k in range(4):
+                a, b, c, d = old[k - 1], old[k], ring[k], ring[k - 1]
+                facet((a, b, c), tone, w)
+                facet((a, c, d), tone, w)
+        old = ring
+    facet(ring, chip, w)
+
+
+# Mineral growth follows the moving keel, clustered where the bridle
+# rubs the neck. End each seam in progressively finer salt grains.
+for t, a, r in [
+    (18.41, 0.761, 0.029),
+    (18.24, -0.74, 0.022),
+    (18.061, 0.176, 0.036),
+    (17.849, 1.113, 0.018),
+    (17.619, -0.948, 0.029),
+    (17.487, -0.211, 0.024),
+    (17.129, 0.746, 0.025),
+    (16.711, 0.039, 0.021),
+    (16.374, -0.476, 0.016),
+    (15.477, 0.284, 0.01),
+]:
+    for i in range(8):
+        q = t - i * r * 1.44 + brine.uniform(-0.032, 0.032)
+        v = a + brine.uniform(-0.251, 0.241)
+        size = r * (1 - 0.098 * i)
+        normal = (skin(q, v) - path(q)).normalized()
+        hopper(
+            skin(q, v, 0.009),
+            normal - tangent(q) * 0.42,
+            size,
+            size * brine.uniform(0.783, 1.978),
+            weight(q),
+        )
+
 # Salt plates slide off the back as the compressed neck clears the pan.
 # Cluster at the base in the rest mesh, scale and arc separately in motion.
 for i, p in crystals.items():
@@ -886,7 +968,7 @@ for side in (-1, 1):
 def throat(u, v):
     # Skin between both folds and the soft palate as the jaw opens.
     p = seam(0.281, 1)
-    p.x = (p.x - 0.02) * (u * 2 - 1)
+    p.x = head.x + (p.x - head.x - 0.02) * (u * 2 - 1)
     p.z -= 0.043 * v
     p.y += 0.014 * sin(pi * u)
     return p, mix("Head", "Jaw", v), (u, v)

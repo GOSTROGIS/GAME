@@ -780,6 +780,17 @@
       "Yield": 54
     }
   },
+  "799a61f7049b9913f9e53e34f2ad991b504ef15b8a91c31f718ad545b3690bff": {
+    "key": "bestiary/oathstone_boar",
+    "frames": {
+      "Idle": 94,
+      "Move": 32,
+      "Attack": 84,
+      "Hit": 22,
+      "Victory": 84,
+      "Yield": 64
+    }
+  },
   "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9": {
     "key": "bestiary/orderless_pikeman",
     "frames": {
@@ -800,6 +811,17 @@
       "Hit": 21,
       "Victory": 82,
       "Yield": 58
+    }
+  },
+  "b0ab89288360962ecc4a8488329d0a28c491807aac96a6604d2e9211701be0a6": {
+    "key": "bestiary/pace_ox",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 96,
+      "Hit": 25,
+      "Victory": 104,
+      "Yield": 76
     }
   },
   "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b": {
@@ -1363,7 +1385,7 @@
       "Yield": 58
     }
   },
-  "6248541d993624582dda6579e05215f975d2f92d0ef311ebc807c8d68648b359": {
+  "be3fd37fe3a9839556b22966d3d0a2c4c13c66c709f9599873cf60c5b8d4b40f": {
     "key": "bestiary/whitepan_viper",
     "frames": {
       "Idle": 88,

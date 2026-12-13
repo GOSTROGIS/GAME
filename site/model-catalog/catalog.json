@@ -1,5 +1,5 @@
 {
-  "revision": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
+  "revision": "d8047b664cf4b2ac83caca57c3611169cf8e3cf0",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -2301,14 +2301,14 @@
       }
     },
     "bestiary/oathstone_boar": {
-      "model": "work/actor-drafts/bestiary/oathstone_boar/rig-draft.glb",
-      "sha256": "daff1a8c9ff34fb48657278b84a1518c1b22da7ff4e1a4650a7764e79aa85f55",
-      "bytes": 5424848,
+      "model": "work/actor-drafts/bestiary/oathstone_boar/courtyard/model.glb",
+      "sha256": "799a61f7049b9913f9e53e34f2ad991b504ef15b8a91c31f718ad545b3690bff",
+      "bytes": 7712792,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "d8047b664cf4b2ac83caca57c3611169cf8e3cf0",
+        "timestamp": 1797128611
       }
     },
     "bestiary/receipt_soldier": {
@@ -3489,14 +3489,14 @@
       }
     },
     "bestiary/pace_ox": {
-      "model": "work/actor-drafts/bestiary/pace_ox/pace-ox-authored.glb",
-      "sha256": "e254fdea7a938c23709bc8d5451bb5c190378cb05c91291d81a81934694d398f",
-      "bytes": 6338788,
+      "model": "work/actor-drafts/bestiary/pace_ox/courtyard/model.glb",
+      "sha256": "b0ab89288360962ecc4a8488329d0a28c491807aac96a6604d2e9211701be0a6",
+      "bytes": 11057544,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796977739,
-        "commit": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608"
+        "commit": "d8047b664cf4b2ac83caca57c3611169cf8e3cf0",
+        "timestamp": 1797128611
       }
     },
     "bestiary/sleet_tusker": {
@@ -4774,7 +4774,8 @@
       "studio": {
         "commit": "580cdccf8b13f7dd545084370fbe74a974b79af0",
         "timestamp": 1797086388
-      }
+      },
+      "archiveRevision": "580cdccf8b13f7dd545084370fbe74a974b79af0"
     },
     "cast/hesta_moor": {
       "model": "work/actor-drafts/cast/hesta_moor/hesta-moor.glb",
@@ -5757,15 +5758,14 @@
     },
     "bestiary/whitepan_viper": {
       "model": "work/actor-drafts/bestiary/whitepan_viper/whitepan-viper.glb",
-      "bytes": 13701012,
-      "sha256": "6248541d993624582dda6579e05215f975d2f92d0ef311ebc807c8d68648b359",
+      "bytes": 14824924,
+      "sha256": "be3fd37fe3a9839556b22966d3d0a2c4c13c66c709f9599873cf60c5b8d4b40f",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
-        "timestamp": 1797102609
-      },
-      "archiveRevision": "be885e33613b9bb8355c8a0ed3333526baca3c97"
+        "commit": "d8047b664cf4b2ac83caca57c3611169cf8e3cf0",
+        "timestamp": 1797128611
+      }
     },
     "bestiary/crust_stepper": {
       "model": "work/actor-drafts/bestiary/crust_stepper/crust-stepper.glb",

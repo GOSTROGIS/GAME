@@ -922,5 +922,33 @@
       "combat": "61fee54ce6e9feb3df9598b82f5305d5cbfa1ddf085aa7c986ef3f2bc5feca87"
     },
     "sheetSha256": "b13846a8a999f361cc306f888aa91204f25209114a8cadacaa34de78a3544daf"
+  },
+  "bestiary/oathstone_boar": {
+    "sha256": "799a61f7049b9913f9e53e34f2ad991b504ef15b8a91c31f718ad545b3690bff",
+    "portrait": "assets/bestiary/forms/cairn-beasts/oathstone-boar-v1.png",
+    "portraitSha256": "65afbc80f6fa11c0710faa80bbd00922814fa53ebd756789640c1e572ca97c92",
+    "silhouette": "Amber eyes shine beneath a broken brow. The curled tusks leave the snout clear.",
+    "rear": "The tail hangs free of the heavy slabs over each hip. The stone tablets step down behind the shoulders.",
+    "views": {
+      "study": "e4424b4b2d32bb64c72d0977eff33ddcb2b59c6be42d6437e42b49130b77d40d",
+      "side": "176efe0ea92f0cb4df6c237dac20dff18e44c46f6302a129e3d6bef529ecf1e8",
+      "rear": "82d6057e78a12e5c7733bf3c33f05c8c7e61c2136d9e87ce59f40a9520738562",
+      "combat": "ee57c314166ad3bed1faa5919965b523cc320138a30ec9aea04feb93d2781733"
+    },
+    "sheetSha256": "e2aadbccc23b7217ac44c9ddae5de45f5e99218bf2888127d575e86dab5c37dd"
+  },
+  "bestiary/pace_ox": {
+    "sha256": "b0ab89288360962ecc4a8488329d0a28c491807aac96a6604d2e9211701be0a6",
+    "portrait": "assets/bestiary/forms/milestone_sleeper_colony/pace-ox-v1.png",
+    "portraitSha256": "f13e44d2bbbe843f036469fb544f67c1dc2f33159c39c9c86da563dd352a345e",
+    "silhouette": "The four numbered slabs rise above the fringe. Both eyes sit under the first and fourth stones.",
+    "rear": "A rolled hide sits above the arched madder cloth. The tail and hanging lamp both clear the rim.",
+    "views": {
+      "study": "667ffc03bfceba382b261a3460abbbff8574132f0e1da25cce51ef36cd7106a8",
+      "side": "711d71e1e6c3889541d877792a835ff7c34fcf0b291eca4642980caafb928203",
+      "rear": "1b770cc373af00a687638b5f1be8d85d706638b0e5102e93b96d53a6d9f59039",
+      "combat": "6b1f80bc94e2ff20a294e0bd7b8203fee6ce854e430772cd40ad1b842547fe67"
+    },
+    "sheetSha256": "c0f3c31af5a48219076a75b050a0abb8d63c7b0cb66721a13a0cd97711115f3c"
   }
 }

@@ -826,3 +826,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Alda Rime](../../../docs/animation/alda-rime.gif) | rime.py | Head and Mallet |
 | [Edda Quill](../../../docs/animation/edda-quill.gif) | quill.py | Head and Shell |
+
+### The weight of a promise
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Oathstone Boar](../../../docs/animation/oathstone-boar.gif) | oathstone.py | Head and Jaw.1 |
+| [Pace Ox](../../../docs/animation/pace-ox.gif) | paceox.py | Head and Mile.1 |

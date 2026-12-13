@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        oathstone_boar:['Dark socket','Amber eye','Jet','Eye glint','Inscribed tusk','Amber seam','Furrow light'],
+        pace_ox:['Flax','Twine','Warm nose','Fold','Hazel','Jet','Eye glint','Mile marker','Marker stripe','Milestone numerals','Yellow lichen','Madder cloth','Madder','Oiled hide','Dulled bronze','Struck brass','Worn felt','Travellers lamp','Wick','Hoofprint','Measure'],
         choir_cicada:['Jet','Eye glint','Scarlet tymbal','Veins','Wet red','Shutter frame','Struck brass','Wrought iron','Choir motes','Choir dust','Exhalation','Husk'],
         drowned_nave:['Marbled skin','Fissure','Faded brass','Calcite','Air in water','Compline','Dripping rain','Runoff','Gilt thread','Procession rain','Bay shade','Bay reflection'],
         rasp_snail:['Dulled bronze','Amber eye','Jet','Eye glint','Laid paper','Vermilion edge','Scorched oak','Struck brass','Bitumen','Carmine seal','Pewter','Radula','Aged silver'],

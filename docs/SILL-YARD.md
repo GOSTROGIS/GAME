@@ -380,6 +380,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-alda-rime.jpg) · [Player views](yard-alda-rime-players.jpg)
 
+## The weight of a promise
+
+[Oathstone Boar](animation/oathstone-boar.gif) · The inscription lights from the root of each tusk. Leave the line between them before they close on frame 39.
+
+[Pace Ox](animation/pace-ox.gif) · The four mileposts click together. Cross the trail between prints two and three, before the rush lands on frame 47.
+
+[Impact frames](yard-oathstone-boar.jpg) · [Player views](yard-oathstone-boar-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
