@@ -1,0 +1,13 @@
+{
+  "sha256": "df0d5f5ea2cb779208623b1a726f7501d2bbc76c2471f633730c800be066f978",
+  "portrait": "assets/characters/npcs/cinder-compact/orik-senn-v1.png",
+  "portraitSha256": "b1e93012610b5c17aab30103bd94fe404f207a963859988357571cf2aadc313d",
+  "silhouette": "The open calipers curve away from the thigh under the plated shoulder.",
+  "rear": "Crossed leather straps and the raised collar break up the back of the coat.",
+  "views": {
+    "study": "175b0ad01bdbf346ea0e5144c1a6edea25591b6e05d5ebd231d199f7b91fb0f2",
+    "side": "73b76ae3477faa5f51ef43b79ec61f861e126115828fa2646ad2448acb90757f",
+    "rear": "cf205e73ecd231885c38d000fd39308da1411407d60607382e0fe56e4abd3cde",
+    "combat": "42e99a3b8eb770507f5ba344bc40d04f3ee086bb8904433fa73a0e5968c450de"
+  }
+}
