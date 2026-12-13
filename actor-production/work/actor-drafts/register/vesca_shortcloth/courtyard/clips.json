@@ -1,0 +1,50 @@
+{
+  "sha256": "9808915d096b40ae30ed10f8b174e994c25fdd69789a5a3fc69912692bd24b38",
+  "joint": "Tip",
+  "stats": {
+    "Attack": [
+      15191,
+      13639,
+      12810,
+      6311
+    ],
+    "Hit": [
+      16232,
+      15807,
+      11008,
+      2996
+    ],
+    "Idle": [
+      12882,
+      8521,
+      12206,
+      12145
+    ],
+    "Move": [
+      16209,
+      12249,
+      16142,
+      15971
+    ],
+    "Victory": [
+      14772,
+      13880,
+      15721,
+      14040
+    ],
+    "Yield": [
+      7264,
+      15697,
+      16928,
+      17226
+    ]
+  },
+  "bones": 39,
+  "meshes": 17,
+  "sampledVertices": 53320,
+  "movedVertices": 1149,
+  "peakTravelInModelDiagonals": 0.016896469891851236,
+  "changedPixels": 406,
+  "modelPixels": 19403,
+  "animationClips": 6
+}
