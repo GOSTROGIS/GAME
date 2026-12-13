@@ -130,17 +130,17 @@
     "sheetSha256": "7705d96bb63f626e1c0363f44958898e6463ce7647eab0c8bcb635d385e34333"
   },
   "bestiary/bread_mite_swarm": {
-    "sha256": "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372",
+    "sha256": "5d25f25fb1f5b4c909998b45916d12fe63f7e8f79f3719fe4f91037315e79ae2",
     "portraitSha256": "56a7467d7b9c5d34637eb86e2711d3378d613c9a64dfc88a3aa54a1e53ca4f4a",
-    "silhouette": "Six articulated, spined legs support a flour-dusted adult with serrated twin horns and paired palps. Eleven juvenile mites gather in staggered groups and surge after the adult.",
-    "rear": "The shell rolls down to a fringe over a segmented belly. The reverse uses a remapped patch of the original shell painting. Juveniles pivot and travel separately but their legs are rigid at this scale.",
+    "silhouette": "Eleven juveniles surround an ochre queen with paired feelers and a fan of feeding brushes. Articulated feet support the brood through Move.",
+    "rear": "The mottled shell hangs above folded legs. Gaps between the juveniles keep the smallest bodies visible from behind.",
     "views": {
-      "study": "c93d8715966890dab9d0b9fd3c00d52dc9ee26ba2beeb2f45597c8b9b7906e2d",
-      "side": "499ae512c56297c413de28ab17c6b7b84b4d1a51b69e514694b765ef9c53d703",
-      "rear": "54e94c37c68b409baa1cdea1a41c0cc94a4e1d0511bf8e67b59b37b397a1a8eb",
-      "combat": "e0bba18fd1963f05658aa74fb33a5f060cf546be757131e4b7b9f1828f1b93b7"
+      "study": "69a44a17c86a7d0fd37a09a5c9fbcc38ef940cf540cad286599f3228b1c6b557",
+      "side": "a8d10fcdb6e2fd30eb87396b35af4af27bf56f2d350e3b29b3270c84a7409022",
+      "rear": "bcc72f3af550faad44bb1c66e034424713c9e5a40be71c383356ec9ec1ad0459",
+      "combat": "d1b96fe36d020a41ca383b7bd844044a17bdb64dab13b4082983588c5f95a55c"
     },
-    "sheetSha256": "459a2331cce6b15e5bf94a4ca9531b16994aa671353a31d8473bba8c7d813e7c"
+    "sheetSha256": "91af28ffb1cf5298efce6320d13dbef8e084ec9f6fc8e0aabb5d6deb6b4eb53d"
   },
   "bestiary/shutter_gnawer": {
     "sha256": "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983",

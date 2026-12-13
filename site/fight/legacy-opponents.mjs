@@ -58,6 +58,16 @@ export const legacyProfiles={
     move:[27, 2.06, 0, 1.33, 'The key turns three times. Sidestep on the pause before the dive.', .58],
     recovery:.64
   },
+  mist_hare:{
+    group:'bestiary',name:'Mist Hare',region:'Veil Coast',
+    move:[31, 2.56, 0, 1.63, 'The shadow lands first. Sidestep its outline and cross through the pale body.', .51],
+    recovery:.71
+  },
+  winding_hare:{
+    group:'bestiary',name:'Winding Hare',region:'Salt Waste Frontier',
+    move:[34, 1.96, 0, 2.16, 'The clock hands meet. Step aside before the raised paw lands.', .63],
+    recovery:.67
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

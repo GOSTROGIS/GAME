@@ -52,6 +52,13 @@ for i, (x, y, angle, scale) in enumerate(brood):
     b = bones.new(f"Nymph_{i}")
     b.head = (x, y, 0.24 * scale)
     b.tail = (x + scale * 0.4 * cos(angle), y + scale * 0.4 * sin(angle), 0.24 * scale)
+    # Front and rear ipsilateral feet move with the opposing middle foot.
+    # Group each tripod at the juvenile pivot, inheriting the full body turn.
+    for j in (0, 1):
+        ankle = bones.new(f"Tripod_{i}.{j}")
+        ankle.head = b.head
+        ankle.tail = b.tail
+        ankle.parent = b
 bpy.ops.object.mode_set(mode="OBJECT")
 for g in o.vertex_groups:
     g.remove(list(range(len(o.data.vertices))))
@@ -299,14 +306,40 @@ for i, (x, y, angle, scale) in enumerate(brood):
             0.059 * scale,
             crust,
         )
-    for a, k, h in joints.values():
+    for leg, (a, k, h) in joints.items():
+        _, pair, side = leg.split(".")
+        brush.bone = f"Nymph_{i}"
         a, k, h = map(place, (a, k, h))
         brush.tube(
             "Juvenile leg", lambda t: a.lerp(k, t), lambda t: scale * 0.053, chitin, 3
         )
-        bar(k, h, scale * 0.055, dark, 4)
+        brush.bone = f"Tripod_{i}.{(int(pair)+(int(side)>0))%2}"
+        h.z = 0.021 * scale
+        brush.tube(
+            "Tarsus",
+            lambda t: k.lerp(h, t),
+            lambda t: scale * (0.054 - 0.037 * t),
+            dark,
+            5,
+        )
+        # Terminal pad below each spur. Its lowest pole is the planted point.
+        bead(h, (0.028 * scale, 0.024 * scale, 0.021 * scale), dark, 6)
 bpy.data.objects.remove(shell, do_unlink=True)
 finish(o, rig, None)
+# Blend the shin from the unshifted femur into the lifting foot.
+for v in o.data.vertices:
+    if not v.groups:
+        continue
+    group = o.vertex_groups[v.groups[0].group]
+    if not group.name.startswith("Tripod_"):
+        continue
+    i = int(group.name.split("_")[1].split(".")[0])
+    z = v.co.z / brood[i][3]
+    w = max(0, min(1, (z - 0.048) / 0.32))
+    if w:
+        group.add([v.index], 1 - w, "REPLACE")
+        o.vertex_groups[f"Nymph_{i}"].add([v.index], w, "REPLACE")
+
 
 # Stagger the ring so the brood leads the lunge and scatters on a hit.
 scene = bpy.context.scene
@@ -327,6 +360,36 @@ def key(name, shift=(0, 0, 0), pitch=0, yaw=0, roll=0):
     b.rotation_quaternion = basis.inverted() @ delta @ basis
     for attr in ["location", "rotation_quaternion"]:
         b.keyframe_insert(attr, frame=f)
+
+
+# Fit the adult to the floor using the last few millimetres of each claw
+# rather than the centre of its ankle. The parent yaw has no effect on Z.
+tips = {limb: [] for limb in joints}
+for v in o.data.vertices:
+    if v.co.z > 0.13 or not v.groups:
+        continue
+    group = o.vertex_groups[v.groups[0].group].name
+    if group.endswith(".Tarsus"):
+        limb = group.removesuffix(".Tarsus")
+        tips[limb].append(v.co - joints[limb][1])
+assert all(tips.values())
+
+
+def plant(limb, side, upper, pitch, shift):
+    a, knee, _ = joints[limb]
+    up = Quaternion((1, 0, 0), upper)
+    base = a.z + (up @ (knee - a)).z + shift
+    target = min(pt.z for pt in tips[limb]) + knee.z
+    # Bend away from the body, staying on the outward-facing solution.
+    lo, hi = -0.19, 1.26
+    for _ in range(19):
+        q = (lo + hi) / 2
+        turn = up @ Quaternion((0, 1, 0), pitch) @ Quaternion((1, 0, 0), side * q)
+        if base + min((turn @ pt).z for pt in tips[limb]) < target:
+            lo = q
+        else:
+            hi = q
+    return side * hi
 
 
 def ramp(a, b):
@@ -370,12 +433,14 @@ for name, length in [
             - 0.26 * wind
             - 0.28 * hit
             - 0.184 * win
-            + 0.33 * fall,
+            + 0.148 * fall,
             yaw=0.067 * sin(p * 2) * rest + 0.252 * hit,
         )
         for s in [-1, 1]:
             key(
                 f"Palp.{s}",
+                # Fold the feeding brushes up as the chin approaches the floor.
+                pitch=-0.18 * bite - 0.44 * fall,
                 yaw=s
                 * (0.112 * sin(p * 5) * rest + 0.24 * wind - 0.31 * bite + 0.18 * win),
             )
@@ -388,12 +453,19 @@ for name, length in [
                     0.24 * move * cos(phase) + 0.18 * wind - 0.224 * bite + 0.14 * hit
                 )
                 limb = f"Leg.{i}.{s}"
-                key(limb, roll=s * (0.41 * lift + free - 0.21 * fall), yaw=-s * sweep)
-                key(
-                    limb + ".Tarsus",
-                    roll=s * (0.56 * fall - 0.224 * lift + 0.12 * free),
-                    pitch=0.12 * sin(phase) * move,
-                )
+                upper = s * (0.41 * lift + free - 0.21 * fall)
+                pitch = 0.12 * sin(phase) * move
+                roll = s * (0.56 * fall - 0.224 * lift + 0.12 * free)
+                if fall or (move and lift < 0.00001):
+                    roll = plant(
+                        limb,
+                        s,
+                        upper,
+                        pitch,
+                        -0.142 * fall + 0.013 * sin(2 * p) ** 2 * move,
+                    )
+                key(limb, roll=upper, yaw=-s * sweep)
+                key(limb + ".Tarsus", roll=roll, pitch=pitch)
         for i, (x, y, angle, scale) in enumerate(brood):
             wave = (i % 4) * 0.034
             phase = p * (4 + i % 3) + i
@@ -421,6 +493,27 @@ for name, length in [
                 + 0.37 * hit * sin(i)
                 + flee * (1.4 if y > 0 else -1.4),
             )
+            # Body bounce must not translate the supporting tripod. Two gaits per
+            # Move loop allow several samples for each transfer of weight.
+            beat = p * (2 if move else 1) + i
+            for j in (0, 1):
+                theta = beat + j * pi
+                stride = (0.116 if move else 0.043) * scale * rest
+                lift = (
+                    (0.109 if move else 0.048)
+                    * scale
+                    * rest
+                    * (max(0, sin(theta) - 0.35) / 0.65) ** 2
+                )
+                sweep = -stride * cos(theta)
+                key(
+                    f"Tripod_{i}.{j}",
+                    (
+                        sweep * cos(angle),
+                        sweep * sin(angle),
+                        lift - 0.009 * abs(sin(phase)) * rest,
+                    ),
+                )
 rig.animation_data.action = None
 for b in rig.pose.bones:
     b.matrix_basis.identity()

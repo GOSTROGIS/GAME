@@ -197,6 +197,8 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 // warning steam, eye highlights, and the original metals at the wing tips.
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 const warningMaterials = {
+  'Veil haunch': ['Second shadow', 'Silver lining', 'Outline eye', 'Salt paper', 'Fold reverse', 'Faded size', 'Tarnished edge', 'Leather', 'Moonstone', 'Evening paper'],
+  'March flax': ['Gilt', 'Vitreous', 'Mother of pearl'],
   'Brindled coat': ['Cloister glass', 'Bottle rim', 'Window light', 'Deep green', 'Waterline', 'Rolled linen', 'Sleeve', 'Cataract', 'Patinated brass'],
   'Lime plumage': ['Chalk', 'Steel trowel', 'Mason stripe', 'Mason tabard', 'Mottled parchment', 'Seal wax', 'Seal pattern', 'Sealing tape', 'Gilt edge', 'Worn gold'],
   'Blackthorn': ['Fire copper', 'Vitreous'],
@@ -309,6 +311,11 @@ function createCoat(model) {
     coatAspect: {value:scale/Math.max(size.y,1e-5)},
     coatCrest: {value:crest},
   };
+  // Mist Hare uses dim emission for moonlight across the fur. Its bright
+  // whiskers, luminous tips and separate shadow still keep their own light.
+  const moonlitFur = names.has('Veil haunch') ? new Set([
+    'Veil haunch','Marbled veil','Gossamer','Tidal blue','Guard hairs','Moonlit face',
+  ]) : null;
   const clones = [];
   for (const {mesh,original,transform} of parts) {
     transform.setPosition(center.clone().setFromMatrixPosition(transform).sub(center));
@@ -316,7 +323,7 @@ function createCoat(model) {
     const dye = material => {
       if (!material?.isMeshStandardMaterial || detail.test(material.name) ||
           accent.test(material.name) || keep.has(material.name) ||
-          material.emissive.getHex() || material.emissiveMap) return material;
+          (material.emissive.getHex() && !moonlitFur?.has(material.name)) || material.emissiveMap) return material;
       const clone = paint(material,uniforms,transform,jointMask(mesh,protect.get(material.name)));
       clones.push(clone);
       return clone;

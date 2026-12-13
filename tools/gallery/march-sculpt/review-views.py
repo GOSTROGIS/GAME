@@ -1126,6 +1126,24 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.175 if name != "combat" else 0.443))
             * 3
         )
+    if path.name == "winding_hare":
+        c.data.ortho_scale = 2.485
+        p = Vector((0, -0.112, 1.083))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.066 if name != "combat" else 0.26))
+            * 3
+        )
+    if path.name == "mist_hare":
+        p = Vector((0, -0.535, 0.811) if name == "combat" else (0, 0.172, 0.754))
+        c.data.ortho_scale = 3.241 if name == "combat" else 2.985
+        a, z = {
+            "front": (-1.022, 0.466),
+            "side": (1.57, 0.203),
+            "rear": (2.842, 0.598),
+            "combat": (-0.757, 0.486),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "mother_ossua":
         p = Vector((-0.112, -0.661, 1.263))
         c.data.ortho_scale = 3.08

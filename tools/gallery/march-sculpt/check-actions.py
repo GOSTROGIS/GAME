@@ -9,6 +9,8 @@ from math import isfinite
 asset = Path(sys.argv[-1]).resolve()
 expected = {
     "mother_ossua": (124, 44, 82, 20, 98, 78),
+    "mist_hare": (96, 28, 82, 18, 70, 56),
+    "winding_hare": (96, 36, 65, 21, 89, 62),
     "sump_ox": (108, 40, 84, 24, 82, 70),
     "tick_wren": (84, 28, 51, 18, 77, 54),
     "vathriel": (128, 48, 88, 21, 104, 84),
@@ -494,6 +496,8 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "mist_hare",
+    "winding_hare",
     "tick_wren",
     "sunsplit_glider",
     "vault_waxwing",
@@ -514,7 +518,11 @@ if grounded or actor in {
     bodies = [
         (o, np.empty(len(o.data.vertices) * 3, dtype=np.float32))
         for o in scene.objects
-        if o.type == "MESH" and (o.find_armature() == rig or (actor == "bell_warden" and o.parent == rig and o.parent_bone))
+        if o.type == "MESH"
+        and (
+            o.find_armature() == rig
+            or (actor == "bell_warden" and o.parent == rig and o.parent_bone)
+        )
     ]
     assert bodies
     if actor == "bell_warden":
@@ -679,10 +687,34 @@ if actor == "ash_ladle_golem":
     ]
 
 
+if actor == "bread_mite_swarm":
+    brood = next(
+        o for o in scene.objects if o.type == "MESH" and o.find_armature() == rig
+    )
+    pads = {f"Tripod_{i}.{side}": [] for i in range(11) for side in (0, 1)}
+    for vertex in brood.data.vertices:
+        if abs(vertex.co.z) < 1e-5:
+            for group in vertex.groups:
+                joint = brood.vertex_groups[group.group].name
+                if joint in pads and group.weight > 0.999:
+                    pads[joint].append(vertex.index)
+    assert all(len(v) >= 3 for v in pads.values())
+    tripod_z = np.empty(len(brood.data.vertices) * 3, dtype=np.float32)
+
+
 def sample(frame):
     scene.frame_set(frame)
     graph = bpy.context.evaluated_depsgraph_get()
     evaluated = rig.evaluated_get(graph)
+    if actor == "bread_mite_swarm":
+        brood.evaluated_get(graph).data.vertices.foreach_get("co", tripod_z)
+        z = tripod_z[2::3]
+        assert z.min() > -1e-5, (name, frame, z.min())
+        for i in range(11):
+            # All three feet of at least one tripod hold each juvenile up.
+            clearance = min(z[pads[f"Tripod_{i}.{s}"]].max() for s in (0, 1))
+            assert clearance < 1e-5, (name, frame, i, clearance)
+
     # Independently keyed hands and hinged props must share a rigid transform.
     for hand, prop in grips:
         a, b = evaluated.pose.bones[hand], evaluated.pose.bones[prop]
@@ -845,6 +877,32 @@ def sample(frame):
             and 5 <= frame <= 70
         ):
             assert low > 0.001, (name, frame, low)
+        elif actor == "mist_hare":
+            # Only the silvered second impression remains on the ground.
+            if not hasattr(sample, "outline"):
+                sample.outline = np.array(
+                    [
+                        any(
+                            body.vertex_groups[g.group].name == "Outline"
+                            and g.weight > 0.99
+                            for g in v.groups
+                        )
+                        for v in body.data.vertices
+                    ]
+                )
+            outline = coords[2::3][sample.outline]
+            assert 0.038 < outline.min() <= outline.max() < 0.057
+            live = coords[2::3][~sample.outline].min()
+            airborne = (name == "Move" and 6 <= frame <= 17) or (
+                name == "Attack" and 21 <= frame <= 42
+            )
+            assert (live > 0.001) == airborne, (name, frame, live)
+            if name == "Attack" and frame == 31:
+                assert live > 0.54
+                points = coords.reshape(-1, 3)[sample.outline]
+                x, y, z = points[points[:, 1].argmin()]
+                assert abs(x) < 0.012 and y < -2.08 and z > 0.04
+
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -1079,6 +1137,7 @@ for name, count in timings.items():
     if actor == "bell_warden":
         assert {"head", "Bell", "Clapper", "hand.L", "hand.R"} <= moving, (name, moving)
         if name in ("Attack", "Victory"):
+
             def path(label):
                 return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
 
@@ -3965,3 +4024,55 @@ for name, count in timings.items():
                 for s in (-1, 1):
                     foot = track(f"Leg.{i}.{s}.Foot")
                     assert np.max(abs(foot - foot[0])) < 0.0001
+
+    if actor == "mist_hare":
+
+        def hare(label):
+            return np.array([row[label] for row in frames]).reshape(-1, 4, 4)
+
+        for s in ("-1", "1"):
+            for labels in [
+                [f"Ear.{s}", f"Fold.{s}", f"Leaf.{s}"],
+                [f"Fore.{s}" + suffix for suffix in ("", ".Lower", ".Foot")],
+                [f"Hind.{s}" + suffix for suffix in ("", ".Lower", ".Hock", ".Foot")],
+            ]:
+                chain = np.array([hare(k)[:, :3, 3] for k in labels])
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+            if name == "Attack":
+                assert np.ptp(hare(f"Hind.{s}.Foot")[:21], axis=0).max() < 1e-4
+                assert np.ptp(hare(f"Fore.{s}.Foot")[43:52], axis=0).max() < 1e-4
+                assert np.ptp(hare(f"Hind.{s}.Foot")[47:63], axis=0).max() < 1e-4
+        if name == "Attack":
+            dark = hare("Outline")
+            assert dark[0, 1, 3] - dark[31, 1, 3] > 1.91
+            assert np.ptp(dark[31:48], axis=0).max() < 1e-4
+            assert hare("Root")[31, 2, 3] - hare("Root")[43, 2, 3] > 0.49
+
+    if actor == "winding_hare":
+        matrices = {
+            n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first
+        }
+        for parent, child in (
+            [(f"Ear.{s}", f"Hand.{s}") for s in (-1, 1)]
+            + [(f"Paw.{s}", f"Digit.{s}.{j}") for j in range(4) for s in (-1, 1)]
+            + [(f"Foot.{s}", f"Pad.{s}.{j}") for j in range(4) for s in (-1, 1)]
+        ):
+            relative = np.linalg.inv(matrices[parent]) @ matrices[child]
+            assert np.abs(relative[:, :3, 3] - relative[0, :3, 3]).max() < 0.0001, (
+                parent,
+                child,
+            )
+        if name == "Attack":
+            tip = matrices["Tap"][:, :3, 3]
+            print("Winding Hare tap", tip[34])
+            assert (
+                tip[:, 1].argmin() == 34
+                and abs(tip[34, 0]) < 0.024
+                and tip[34, 1] < -1.57
+            ), tip
+            assert 1.09 < tip[34, 2] < 1.27
+            dial = np.linalg.inv(matrices["Ear.1"]) @ matrices["Hand.1"]
+            assert np.abs(dial - dial[0]).max() > 0.13

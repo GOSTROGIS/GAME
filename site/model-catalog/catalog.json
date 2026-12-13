@@ -1,5 +1,5 @@
 {
-  "revision": "7bd5ad12c6b69263b1492959b0fe163b514ca6b1",
+  "revision": "8ccf9b84849a38ec4e3c64023ab17e1d6e922ed0",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3786,14 +3786,14 @@
       }
     },
     "bestiary/mist_hare": {
-      "model": "work/actor-drafts/bestiary/mist_hare/mist-hare-authored.glb",
-      "sha256": "bea3ad99576bddebdb4b09f0e740215fd5b90fa4f3155496bc3380f4175e3362",
-      "bytes": 2981152,
+      "model": "work/actor-drafts/bestiary/mist_hare/courtyard/model.glb",
+      "sha256": "7a493ae2b002cf7603170a70a3b2d60226c71523e9863104ca5c792004f7e9f8",
+      "bytes": 7332308,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978812,
-        "commit": "d6020d0dd290c8ca9509d9941077cbd91b0626d2"
+        "commit": "8ccf9b84849a38ec4e3c64023ab17e1d6e922ed0",
+        "timestamp": 1797120441
       }
     },
     "bestiary/silhouette_press": {
@@ -4237,14 +4237,14 @@
       }
     },
     "bestiary/winding_hare": {
-      "model": "work/actor-drafts/bestiary/winding_hare/winding-hare.glb",
-      "sha256": "d3758db4faf32418e72a1f418445bb1d179922e739bacf4463710870cc944575",
-      "bytes": 2320616,
+      "model": "work/actor-drafts/bestiary/winding_hare/courtyard/model.glb",
+      "sha256": "8da1de906f90c89ef3c9b22bd42f7a2ab439ab0cd9c5a6321afcf743e11c64a2",
+      "bytes": 10088116,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "8ccf9b84849a38ec4e3c64023ab17e1d6e922ed0",
+        "timestamp": 1797120441
       }
     },
     "bestiary/paten_tortoise": {
@@ -4480,13 +4480,13 @@
     },
     "bestiary/bread_mite_swarm": {
       "model": "work/actor-drafts/bestiary/bread_mite_swarm/bread-mite-swarm.glb",
-      "bytes": 6757892,
-      "sha256": "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372",
+      "bytes": 7058248,
+      "sha256": "5d25f25fb1f5b4c909998b45916d12fe63f7e8f79f3719fe4f91037315e79ae2",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "b6ed6b4e26bbc30e78bde4a78bb0061c8cf230b3",
-        "timestamp": 1797077466
+        "commit": "8ccf9b84849a38ec4e3c64023ab17e1d6e922ed0",
+        "timestamp": 1797120441
       }
     },
     "cast/una_dorr": {

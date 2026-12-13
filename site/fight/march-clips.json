@@ -120,7 +120,7 @@
       "Yield": 54
     }
   },
-  "647c3ba9b659c3d4bb997820d3c529955b71e94a4a60b9353d55d2ab6f4d2372": {
+  "5d25f25fb1f5b4c909998b45916d12fe63f7e8f79f3719fe4f91037315e79ae2": {
     "key": "bestiary/bread_mite_swarm",
     "frames": {
       "Idle": 72,
@@ -635,6 +635,17 @@
       "Hit": 20,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "7a493ae2b002cf7603170a70a3b2d60226c71523e9863104ca5c792004f7e9f8": {
+    "key": "bestiary/mist_hare",
+    "frames": {
+      "Idle": 96,
+      "Move": 28,
+      "Attack": 82,
+      "Hit": 18,
+      "Victory": 70,
+      "Yield": 56
     }
   },
   "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca": {
@@ -1229,6 +1240,17 @@
       "Hit": 20,
       "Victory": 74,
       "Yield": 54
+    }
+  },
+  "8da1de906f90c89ef3c9b22bd42f7a2ab439ab0cd9c5a6321afcf743e11c64a2": {
+    "key": "bestiary/winding_hare",
+    "frames": {
+      "Idle": 96,
+      "Move": 36,
+      "Attack": 65,
+      "Hit": 21,
+      "Victory": 89,
+      "Yield": 62
     }
   },
   "8ceb90ba39c44f41375da79dc7c9eb7331e131acf32d73c2b7b235d57e227704": {

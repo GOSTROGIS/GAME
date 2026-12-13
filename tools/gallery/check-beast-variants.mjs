@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        mist_hare:['Second shadow','Silver lining','Outline eye','Salt paper','Fold reverse','Faded size','Tarnished edge','Leather','Moonstone','Evening paper'],
+        winding_hare:['Gilt','Vitreous','Mother of pearl'],
         sump_ox:['Cloister glass','Bottle rim','Window light','Deep green','Waterline','Rolled linen','Sleeve','Cataract','Patinated brass'],
         plaster_finch:['Chalk','Steel trowel','Mason stripe','Mason tabard','Mottled parchment','Seal wax','Seal pattern','Sealing tape','Gilt edge','Worn gold'],
         tick_wren:['Fire copper','Vitreous'],
@@ -226,6 +228,8 @@ try {
         if(minDiff<50) throw Error('Missing or duplicate coat at '+label+' ('+minDiff+')');
         samples.push(pixels);
       }
+      // A few isolated hairs once passed the generic threshold while the coat stayed blue.
+      if(name==="mist_hare" && minDiff<2000) throw Error("Mist Hare lost its regional fur");
       const ranks = [samples[0]];
       for(const {id,label} of beastTiers.slice(1)) {
         apply(model,beastRegions[1].id,id);

@@ -206,6 +206,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-sump-ox.jpg) · [Player views](yard-sump-ox-players.jpg)
 
+## A shadow and a clock
+
+[Mist Hare](animation/mist-hare.gif) · The outline leaps ahead of the paws on frame 31. [Compare the 22 coats and four ranks](mist-hare-coats.webp).
+
+[Winding Hare](animation/winding-hare.gif) · The clock hands cross before the foot comes down on frame 34.
+
+[Impact frames](yard-mist-hare.jpg) · [Player views](yard-mist-hare-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

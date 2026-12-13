@@ -217,10 +217,12 @@ For each replacement, compare the same four angles, add a face or mechanism clos
 
 ## Reviewed replacements
 
-Original findings 124 · Reviewed replacements 3 · Still open 121. Select a name for the current views or a hash for motion evidence.
+Original findings 124 · Reviewed replacements 5 · Still open 119. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
 | [mirror_beetle](../site/model-catalog/views/bestiary-mirror_beetle.webp) | P0 | [`31808b7916`](animation/mirror-beetle.gif) | The cracked silver disc carries a dark figure. Six jointed legs spread wide of the narrow jaws and leave open space beneath the stepped rim. The profile exposes the tilt of the glass. Three chased courses step down the back to a rounded belly. The arena angle keeps the reflection and far claws clear. |
+| [mist_hare](../site/model-catalog/views/bestiary-mist_hare.webp) | P0 | [`7a493ae2b0`](animation/mist-hare.gif) | Chalk blue veins trace the chest and thighs. Clear faceted ears allow the dark air through. The shadow peels away at the paws. The side shows space between the trailing foot and the outline. Fine white guard hairs frame the rump and both back legs. |
 | [plaster_finch](../site/model-catalog/views/bestiary-plaster_finch.webp) | P0 | [`600b96ea7a`](animation/plaster-finch.gif) | Split primary fans, umber shafts and a brass shoulder boss stand clear of the body. The bill carries folded paper and a raised wax seal. From behind the feather tips fan over the tail and the shoulders enclose the harness. In profile the leaf clears the toes and the paper sits on the blade. |
 | [tick_wren](../site/model-catalog/views/bestiary-tick_wren.webp) | P0 | [`638e86be25`](animation/tick-wren.gif) | A raised brass key and twin copper wing fans frame the dark face. Each feather meets a pinion and the splayed toes stand clear. The crossed back feathers taper into a dark tail. Both wing hinges carry exposed wheels and link arms. The side shows the projection of the winding key. |
+| [winding_hare](../site/model-catalog/views/bestiary-winding_hare.webp) | P0 | [`8da1de906f`](animation/winding-hare.gif) | Opal ears bracket two hands on a brass dial. The raised forepaw and cream cheek tufts remain distinct. Stepped plates follow the spine. The dial projects above the nape and the lifted paw clears the chin in profile. |

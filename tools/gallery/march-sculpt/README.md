@@ -647,3 +647,12 @@ These Blender scripts take an output GLB path after `--`.
 | --- | --- | --- |
 | [Sump Ox](../../../docs/animation/sump-ox.gif) | sumpox.py | Head and Flood.1 |
 | [Mother Ossua](../../../docs/animation/mother-ossua.gif) | ossua.py | Head and Lock.4 |
+
+### A shadow and a clock
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Mist Hare](../../../docs/animation/mist-hare.gif) | misthare.py | Head and Outline |
+| [Winding Hare](../../../docs/animation/winding-hare.gif) | windinghare.py | Head and Ear.1 |
