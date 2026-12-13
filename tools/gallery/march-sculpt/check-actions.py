@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "arch_lumen_seraphel_orr": (116, 42, 86, 22, 104, 74),
+    "torren_vale": (104, 32, 76, 22, 74, 58),
     "mara_wick": (112, 54, 88, 26, 96, 82),
     "iolan_reed": (118, 44, 84, 23, 99, 82),
     "nabroth": (128, 46, 92, 24, 108, 76),
@@ -300,6 +302,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "arch_lumen_seraphel_orr",
+    "torren_vale",
     "mara_wick",
     "iolan_reed",
     "nabroth",
@@ -1232,6 +1236,55 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "arch_lumen_seraphel_orr":
+        matrices = {
+            n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first
+        }
+        for parent, child in [
+            ("Spine", "Rose"),
+            ("Spine", "Head"),
+            ("Head", "Mantle"),
+        ] + [(f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)]:
+            local = np.linalg.inv(matrices[parent]) @ matrices[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        if name == "Attack":
+            sun = matrices["Sun"][:, :3, 3]
+            assert (
+                sun[:, 1].argmin() == 44
+                and abs(sun[44, 0]) < 0.01
+                and sun[44, 1] < -1.9
+            )
+            assert np.linalg.norm(matrices["Rose"][0] - matrices["Rose"][35]) > 0.55
+            print("Noon", sun[44])
+
+    if actor == "torren_vale":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for a, b in [("Hand.-1", "Implement")]:
+            assert np.ptp(np.linalg.inv(posed(a)) @ posed(b), axis=0).max() < 1e-4
+        for s in (-1, 1):
+            for chain in [("Arm", "Forearm", "Hand"), ("Thigh", "Shin", "Foot")]:
+                joints = np.array([posed(f"{j}.{s}")[:, :3, 3] for j in chain])
+                assert (
+                    np.ptp(
+                        np.linalg.norm(np.diff(joints, axis=0), axis=2), axis=1
+                    ).max()
+                    < 1e-4
+                )
+            if name == "Attack":
+                assert np.ptp(posed(f"Foot.{s}")[38:46], axis=0).max() < 1e-4
+        if name == "Attack":
+            palm = posed("Hand.-1")
+            sole = (palm @ np.linalg.inv(palm[0]) @ [-0.327, -0.226, 0.0342, 1])[:, :3]
+            assert abs(sole[[6, 13], 2]).max() < 0.001 and sole[[3, 10], 2].min() > 0.11
+            assert (
+                abs(sole[39, 0]) < 0.02
+                and sole[39, 1] < -2.06
+                and 0.68 < sole[39, 2] < 0.74
+            )
 
     if actor == "mara_wick":
 

@@ -777,3 +777,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Mara Wick](../../../docs/animation/mara-wick.gif) | marawick.py | Head and Wing.1 |
 | [Iolan Reed](../../../docs/animation/iolan-reed.gif) | iolan.py | Head and Wing.1 |
+
+### The clapper and the rose
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Torren Vale](../../../docs/animation/torren-vale.gif) | torren.py | Head and Implement |
+| [Arch-Lumen Seraphel Orr](../../../docs/animation/arch-lumen-seraphel-orr.gif) | seraphel.py | Head and Rose |

@@ -726,5 +726,33 @@
       "combat": "114e608cb113f8e0d8d6ad724d0965efa81db1e3776f5eb9ff482e766231cd50"
     },
     "sheetSha256": "2fe4210ca74f9372dbd4723ffd6997a8088f33731bda73125d151c2eb274fd22"
+  },
+  "cast/torren_vale": {
+    "sha256": "be8d3a5c7a4152bd7d77ae055fca3824e3c79ab779ba51644ad42727a8ee416f",
+    "portrait": "assets/characters/npcs/bell-wardens/torren-vale-v1.png",
+    "portraitSha256": "847eef83071d2a818e50902594600e055bd25c235985190421a399f94c151fbf",
+    "silhouette": "The open hand loop hangs in two strands beneath a bearded face. Layered pauldrons enclose the scarf and separate from the banded sleeves.",
+    "rear": "Beads settle along the lower bend of the rope. Crossed straps run over the back plate and the coat splits at the knee.",
+    "views": {
+      "study": "413c99037c1ca4d6f0abc60efdbba36983a444071944926ba3de5ece6a9c800a",
+      "side": "b73450894b399479156593110398cfa9d3e1691af30bfb59dbd9e2f7dcbdcd49",
+      "rear": "da80cc10645d5a5b7767b691ee1ebd24ffe5052593b08a89037a90abd1fb552b",
+      "combat": "3903a9f2624a2d08c83ca9d90aab4c073ed33a12a909ab0924b8b4302d409db1"
+    },
+    "sheetSha256": "88fcfbc019aa2b5ef8529ea78cc86968518e6d43f9ceae57572ddc525a284335"
+  },
+  "cast/arch_lumen_seraphel_orr": {
+    "sha256": "0b9e6c122195b7be10659febc7d034746b80a61fc8dcbc683f8c5a95aa102c1a",
+    "portrait": "assets/characters/npcs/lucent-synod/arch-lumen-seraphel-orr-v1.png",
+    "portraitSha256": "734211d497574ad74bc2e3cb4c09ecd4bb2d2133b5bed383b26018a4b2c18c96",
+    "silhouette": "The white veil separates from the dark grille. A missing length of tracery breaks the upper arc of the gilded rose. Fine jointed gloves fall beside the greaves.",
+    "rear": "The rose stands off the back of the hood in profile. Fluting at the toes, strips of gold edging and a pleated train remain visible from the side.",
+    "views": {
+      "study": "0d70863d1db5645c0b7ba0ed2a7be10abacff7835e01daefa226656868612970",
+      "side": "7a6e2df520f312465b3e50c4b41e2ae14bb7f494907468e9867244c1e4684609",
+      "rear": "51a0f7d6d91b2050b270248a2fb693c4cd9b8e45dc8d8f4149154c645aa9816d",
+      "combat": "1f49725ba458ffea7f029605a2b88641bae6cd28413e23c3cbf8f046095aa8fb"
+    },
+    "sheetSha256": "a8a617f033ddc81a162717ce95fcfea024f17bbeb63894390aa7148b41969e2d"
   }
 }

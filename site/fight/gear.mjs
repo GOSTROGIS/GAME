@@ -159,6 +159,40 @@ export const fittings=new Map([
       {id:'ember',name:'Ember seals',hp:4,damage:5,speed:-0.136,weight:13}
     ]}
   ]}],
+  ['torren_vale',{name:'Torren Vale',file:'torren-gear.glb',center:[0,1.451,.081],span:1.486,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Close crop'},
+      {id:'knot',name:'Ringer’s knot',hp:6,speed:0.128,weight:4},
+      {id:'watch',name:'Watch helm',hp:11,damage:3,speed:-0.089,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Black plate'},
+      {id:'braid',name:'Braided guards',hp:8,speed:0.143,weight:7},
+      {id:'bells',name:'Twin bells',hp:24,speed:-0.218,weight:24}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bindings'},
+      {id:'lay',name:'Rope cuffs',hp:1,damage:3,speed:0.044,weight:4},
+      {id:'links',name:'Chain cuffs',hp:2,damage:6,speed:-0.117,weight:12}
+    ]}
+  ]}],
+  ['arch_lumen_seraphel_orr',{name:'Arch-Lumen Seraphel Orr',file:'seraphel-gear.glb',center:[0,1.929,.042],span:2.066,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Funerary veil'},
+      {id:'rose',name:'Rose chaplet',hp:4,damage:2,speed:0.087,weight:4},
+      {id:'solar',name:'Corona',hp:9,damage:4,speed:-0.071,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Ivory plate'},
+      {id:'window',name:'Choir windows',hp:12,speed:0.119,weight:8},
+      {id:'dawn',name:'First dawn',hp:22,speed:-0.211,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Gauntlets'},
+      {id:'orbit',name:'Orbit bracelets',damage:3,speed:0.081,weight:3},
+      {id:'eclipse',name:'Eclipse flanges',hp:4,damage:5,speed:-0.127,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

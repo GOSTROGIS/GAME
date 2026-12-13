@@ -215,6 +215,18 @@ export const legacyProfiles={
     move:[44, 3.15, 0, 2.68, 'The white wing folds over the acorn. Sidestep as his palm opens.', .52],
     recovery:1.06
   },
+  torren_vale:{
+    group:'cast',name:'Torren Vale',region:'Hearthmere',
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:3},
+    move:[39, 2.55, 0, 1.90, 'Two short taps. Sidestep as the clapper rises overhead.', .58],
+    recovery:1.06
+  },
+  arch_lumen_seraphel_orr:{
+    group:'cast',name:'Arch-Lumen Seraphel Orr',region:'Hearthmere',
+    opponentTraining:{vigor:2,resolve:3,endurance:1,focus:4},
+    move:[44, 2.66, 0, 2.84, 'The rose turns. Sidestep as the palms close around the sun.', .54],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

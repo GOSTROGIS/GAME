@@ -135,7 +135,7 @@ test('register citizens, rolling companions and trained bosses use separate grow
   assert(hasBeastVariants('register/hearthworm'));
   assert(hasBeastVariants('register/sump_ox'));
   assert(hasBeastVariants('register/hush_ape'));
-  for(const saint of ['mara_wick','iolan_reed']){
+  for(const saint of ['mara_wick','iolan_reed','torren_vale','arch_lumen_seraphel_orr']){
     for(let tier=1;tier<=4;tier++){
       const preset=legacyProfiles[saint].opponentTraining;
       const growth=Object.fromEntries(attributes.map(k=>[k,(preset[k]??0)*(tier-1)]));

@@ -109,7 +109,7 @@
       "Yield": 66
     }
   },
-  "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c": {
+  "bdc1125c2120969ff2d7915339b4479a46bb6ad11a2298ddbcbdeda335e13049": {
     "key": "bestiary/blackwater_slink",
     "frames": {
       "Idle": 88,
@@ -1429,6 +1429,17 @@
       "Yield": 58
     }
   },
+  "0b9e6c122195b7be10659febc7d034746b80a61fc8dcbc683f8c5a95aa102c1a": {
+    "key": "cast/arch_lumen_seraphel_orr",
+    "frames": {
+      "Idle": 116,
+      "Move": 42,
+      "Attack": 86,
+      "Hit": 22,
+      "Victory": 104,
+      "Yield": 74
+    }
+  },
   "b002d12f502b190fe5726b0c58299a6223b3bd074c058c67b8ccff1eb8c86d78": {
     "key": "cast/asha_burr",
     "frames": {
@@ -2670,6 +2681,17 @@
       "Hit": 18,
       "Victory": 76,
       "Yield": 56
+    }
+  },
+  "be8d3a5c7a4152bd7d77ae055fca3824e3c79ab779ba51644ad42727a8ee416f": {
+    "key": "cast/torren_vale",
+    "frames": {
+      "Idle": 104,
+      "Move": 32,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 74,
+      "Yield": 58
     }
   },
   "0378896591cc9e7e68d72fd33e1839eeac4a83d3d031bc0589754c26c17d3bd6": {

@@ -1001,17 +1001,17 @@
     "sheetSha256": "1fe253b20b949a02a79f67552bbd635f277492583edda26d83de3e9441f337f1"
   },
   "bestiary/blackwater_slink": {
-    "sha256": "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c",
+    "sha256": "bdc1125c2120969ff2d7915339b4479a46bb6ad11a2298ddbcbdeda335e13049",
     "portraitSha256": "8654d555f4eca28275f48b0601c67422064e4c81f4e80660a564320a19edd868",
-    "silhouette": "Separate whiskers, raised nose and a rounded chest in front of four low paws. The tail dips on 15 and sweeps to the outside at 38. The widened combat view includes both fin tips.",
-    "rear": "The segmented back curves into a long forked tail. The rear shows the planted paw and distinct shoulders. Check the hind ankles as the body turns.",
+    "silhouette": "Cream guard hairs run from below the chin down into the wet bib.",
+    "rear": "Short dark locks break up the reflected bands around the shoulders.",
     "views": {
-      "study": "a9edda77a65d1c1db29c26c8a225db59cc5a335a84147beb9e4686689d1a723b",
-      "side": "bac7abd4592d3763faada7bbc2de499c4267b66419b356934e00659ff39df65a",
-      "rear": "ac9e8fb74222220b565f3e0507a237b117bb3189466a6a31386fd940e87b27f1",
-      "combat": "9ccd987e2655bde6d570f40979a64a23e6bbaedc01dc50ce338b8ecdfe723121"
+      "study": "ffe1ee299e449fcfa7d2a5d69dc57b86c4dcd7b8cdeaaa41482d5d9b34e65179",
+      "side": "95eddc7f419fd791092208d8d87209fa2469628a6fd85fd990a819ec779ecb11",
+      "rear": "5d8fb46b30a3ceb3fbf3597c6b52299c6e3247bcf88dc0e5b827bf908eed114e",
+      "combat": "3c8a13a39adf83a9bd45722227f036241dcf3f33c410e73588d92508205ffe79"
     },
-    "sheetSha256": "39b71025c3d48797547c0bd7e8ecd259ae301d261189337984815aea3c9a7f4a"
+    "sheetSha256": "c82eb7105bf35edfdb9da4849a25839dd9c21815b988d049ef8eec612cff42d3"
   },
   "bestiary/peatback_groundling": {
     "sha256": "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4",

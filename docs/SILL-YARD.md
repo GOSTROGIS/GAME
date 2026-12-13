@@ -324,6 +324,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-mara-wick.jpg) · [Player views](yard-mara-wick-players.jpg)
 
+## The clapper and the rose
+
+[Torren Vale](animation/torren-vale.gif) · Listen for the second tap. The clapper descends on frame 39.
+
+[Arch-Lumen Seraphel Orr](animation/arch-lumen-seraphel-orr.gif) · The rose turns between his palms. Leave the arc before frame 44.
+
+[Impact frames](yard-torren-vale.jpg) · [Player views](yard-torren-vale-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

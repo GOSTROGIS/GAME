@@ -322,7 +322,7 @@ def pelt(t, v):
     return (
         p,
         w,
-        uv(311 + 71 * sin(6 * t) + 31 * cos(a), 254 + 34 * cos(12 * t) + 32 * sin(a)),
+        uv(324 - 131 * t + 11 * cos(a), 208 + 17 * sin(7 * t) + 18 * sin(a)),
     )
 
 
@@ -746,6 +746,40 @@ for s in (-1, 1):
         5,
     )
     oval(P(0.014 * s, 0.932, 0.684), R * 0.009, F * 0.006, Z * 0.002, mink, skull, 9, 5)
+# Wet undercoat follows the throat and shoulder weights. Keep the
+# darker roots visible through the sparser long guard hairs.
+for i in range(1360):
+    t = rng.uniform(0.568, 0.964) if i < 890 else rng.uniform(0.124, 0.605)
+    a = rng.uniform(-pi, pi) if i < 890 else rng.uniform(-1.976, 1.976)
+    p, w, out, grain = trunk(t, a)
+    fullness = ease((t - 0.45) / 0.35)
+    lightness = ease((abs(a) - 1.74) / 1.18) * fullness
+    lean = R * cos(a) * 0.009 * sin(t * 32 + 3 * a)
+    r = rng.uniform(0.004, 0.012)
+    q = (
+        p
+        - grain * rng.uniform(0.032, 0.112)
+        + out * (0.011 + 0.022 * fullness)
+        + lean
+        - Z * (0.012 + 0.019 * fullness)
+    )
+    shade = (
+        rng.choice((silt, mink, rust, mink))
+        if rng.random() < lightness
+        else rng.choice(dark)
+    )
+    lock(p - out * 0.003, q, r, out, w, shade)
+    if i % 5 == 0:
+        lock(
+            p,
+            q - grain * 0.033 + out * 0.006,
+            0.0023,
+            out,
+            w,
+            mink if lightness > 0.4 else gloss,
+        )
+    if i % 51 == 0:
+        wet(q, out, w, rng.uniform(0.002, 0.004))
 mesh = bpy.data.meshes.new("Oil and quill")
 mesh.from_pydata(verts, [], faces)
 mesh.update()

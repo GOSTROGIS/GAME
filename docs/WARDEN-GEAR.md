@@ -124,6 +124,18 @@ Each taper in Mara’s crown marks one winter in the ward. Her vigil pearls, wax
 
 ![Mara Wick in both sets from the front and back, attacking and moving](mara-gear.jpg)
 
+### [Torren Vale](https://gostrogis.github.io/GAME/fight/?player=torren_vale&opponent=knucklelatch)
+
+Both sets leave the clapper and rope in his hands. The ringer’s knot, braided guards and rope cuffs add 15 health and 3 damage at 15 load. Switch to the watch helm for 3 more damage.
+
+![Torren Vale in both sets from the front and back, attacking and moving](torren-gear.jpg)
+
+### [Arch-Lumen Seraphel Orr](https://gostrogis.github.io/GAME/fight/?player=arch_lumen_seraphel_orr&opponent=knucklelatch)
+
+The rose chaplet and choir windows repeat the tracery of the halo. Wear both with orbit bracelets for 16 health and 5 damage at 15 load. The corona, first dawn and eclipse flanges weigh 47.
+
+![Arch-Lumen Seraphel Orr in both sets from the front and back, attacking and moving](seraphel-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -1438,6 +1438,31 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
                 "combat": (-2.9, -2, 0.41),
             }[name]
         )
+    if path.name == "torren_vale":
+        (a, h), center = {
+            "front": ((-0.18, 0.114), (-0.063, 0.032, 0.953)),
+            "side": ((1.467, 0.085), (0.019, 0.025, 0.951)),
+            "rear": ((2.971, 0.186), (0.034, 0.033, 0.97)),
+            "combat": ((0.500, 0.223), (0.02, 0.01, 0.965)),
+        }[name]
+        p = Vector(center)
+        c.data.ortho_scale = 2.219
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "arch_lumen_seraphel_orr":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.024, (0, 0.035, 1.34), 3.027),
+                    (1.38, 0.057, (0, 0.035, 1.34), 3.027),
+                    (3.14, 0.094, (0, 0.035, 1.34), 3.027),
+                    (0.506, 0.19, (0, 0.035, 1.34), 3.027),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

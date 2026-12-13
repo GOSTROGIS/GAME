@@ -1,5 +1,5 @@
 {
-  "revision": "f65ce51c44fcccd2a9509fa8f2a4362aa444bf13",
+  "revision": "1656147ae8c5d6dbfed18e4426c2c7d663baf29f",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -156,14 +156,14 @@
       }
     },
     "cast/torren_vale": {
-      "model": "work/actor-drafts/cast/torren_vale/torren-vale-cast-rig.glb",
-      "sha256": "3b31e574b74d936fe213b01563298a0123388899e8610b1cbd1864e169a70d81",
-      "bytes": 6032752,
+      "model": "work/actor-drafts/cast/torren_vale/courtyard/model.glb",
+      "sha256": "be8d3a5c7a4152bd7d77ae055fca3824e3c79ab779ba51644ad42727a8ee416f",
+      "bytes": 8663728,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "1656147ae8c5d6dbfed18e4426c2c7d663baf29f",
+        "timestamp": 1797127014
       }
     },
     "cast/alda_rime": {
@@ -552,14 +552,14 @@
       }
     },
     "cast/arch_lumen_seraphel_orr": {
-      "model": "work/actor-drafts/cast/arch_lumen_seraphel_orr/arch-lumen-seraphel-orr-authored.glb",
-      "sha256": "f9842525dfedbb5e3bad642204b601279f73407da15812d1d824814d0867bfff",
-      "bytes": 6767032,
+      "model": "work/actor-drafts/cast/arch_lumen_seraphel_orr/courtyard/model.glb",
+      "sha256": "0b9e6c122195b7be10659febc7d034746b80a61fc8dcbc683f8c5a95aa102c1a",
+      "bytes": 11240136,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955848,
-        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
+        "commit": "1656147ae8c5d6dbfed18e4426c2c7d663baf29f",
+        "timestamp": 1797127014
       }
     },
     "cast/canoness_vael_kindly_knife": {
@@ -5250,15 +5250,14 @@
     },
     "bestiary/blackwater_slink": {
       "model": "work/actor-drafts/bestiary/blackwater_slink/blackwater-slink.glb",
-      "bytes": 6173012,
-      "sha256": "3ae323c72a44d9b27ad828549cb78876055fce7b989eeacc86dac76ffaaa095c",
+      "bytes": 8625680,
+      "sha256": "bdc1125c2120969ff2d7915339b4479a46bb6ad11a2298ddbcbdeda335e13049",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e",
-        "timestamp": 1797093518
-      },
-      "archiveRevision": "5b863cfd7640fcd07356b76c2bd92d0ee188ea7e"
+        "commit": "1656147ae8c5d6dbfed18e4426c2c7d663baf29f",
+        "timestamp": 1797127014
+      }
     },
     "bestiary/peatback_groundling": {
       "model": "work/actor-drafts/bestiary/peatback_groundling/peatback-groundling.glb",
@@ -5302,7 +5301,8 @@
       "studio": {
         "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
         "timestamp": 1797094896
-      }
+      },
+      "archiveRevision": "4c3456b6907153f070e24dd0db5bde9692b11c7b"
     },
     "cast/tova_lye": {
       "model": "work/actor-drafts/cast/tova_lye/tova-lye.glb",
