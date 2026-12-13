@@ -44521,6 +44521,42 @@
     "work/actor-drafts/cast/edda_quill/courtyard/submission.json": {
       "bytes": 777,
       "sha256": "66cb73dc988ca591ecf77291981030a3e210ae3e815db48067c9e6c02532e782"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/model.glb": {
+      "bytes": 13182736,
+      "sha256": "e054705c032944f0303826a93088e81e7984178f79a1376bdbbc09dcef9fbd8c"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/review.json": {
+      "bytes": 314,
+      "sha256": "1bdf6e5a571108b17dbf374ab1095100cbed3cc9f98d2c36c9a8e624ecb3ae11"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "bbbfc4b572fcab433af11e9ba3504df90b3e229dcc238b5b1445d9c5fdc8ce74"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/clips.json": {
+      "bytes": 759,
+      "sha256": "88b90e8a1b6eac027aa0cdc5a1395e3963134b25617f87c1f3556ca16273d64d"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/front.webp": {
+      "bytes": 79998,
+      "sha256": "91baca9dae8599876759d6745b219ad20bcc89552272ed29a2336e66072640f6"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/side.webp": {
+      "bytes": 53808,
+      "sha256": "22d3e906492cf5ac1cbbd48ab43b851fb708f9bdcfc6f2a78dcacc38745e08cf"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/rear.webp": {
+      "bytes": 80810,
+      "sha256": "a0687b4674aaf7f1db6cde981f9aa9b9d2c85ab5708152debf075f754d2b0d67"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/combat.webp": {
+      "bytes": 76650,
+      "sha256": "1ad1ece3068bbe35385a2e498eadb319a18d6598ab2804754d4a5f26f491d48b"
+    },
+    "work/actor-drafts/register/sister_orra/courtyard/submission.json": {
+      "bytes": 789,
+      "sha256": "cc090d795289f9e128b47a17947287514888521b58e2dfda854aaa8d9644d941"
     }
   }
 }
