@@ -1,14 +1,14 @@
 {
   "actor": "hett_sorn",
   "group": "people",
-  "modelSha256": "6c51523d68767ea7d87db640fb2fddce869c1fc0a9a58495c32c56b22819ef0e",
+  "modelSha256": "a5fc7aaaa31f93275a3805e55eacebaca76e220a660f00d3e58e9d66c75a5b94",
   "portraitSha256": "d45090db8900d35be75b96b5b694335b75dd88374c7691b0cb6d5d1b04d61917",
   "views": {
-    "front": "fbb1f8fd74cc8e05095dd1bb73b859107b3e930ea3d94171d1c60f2ae48a784a",
-    "side": "85d9dde66c1689779b8452525dc8df924cf8cde5f05db1f9c8e952d3ab7b6aaf",
-    "rear": "e8d6b96c5b1b9824141e37fa34d443b6fe6ae15f148052658454b79a70b10896",
-    "combat": "ce28de48b87357f779a88f385a266afbafb22c8f16fe9ba3ff2ee7bd9a62c1ff"
+    "front": "34a03d9e8d1c569f6bd4ed34afe0bb086d15ec5165e4f9feebf6efc3864cc7c8",
+    "side": "2f812cc315f334f7a64f428a64f52947a5bca07fe0ec828e41553d42589b272f",
+    "rear": "36d3dfec4f554c6b09555894f9cfbd1c94722fb86487463d92ac2665411f35ec",
+    "combat": "357044e3c44aa30958ea87b891ffd6b83e40b7c8583d0f2ac41b9f81cf41260a"
   },
-  "reviewSha256": "2d92630b1c73addddbe6e1c2b5dc3e07a9d013e380a444d068af6cb19d2248f8",
-  "webglSha256": "3bf29dcf6bd3e9d429ffb5a0fe5a3472bd5f504f0954e587a949bd9b101cbdc3"
+  "reviewSha256": "b34566645cab57c3223bea61e952ce64784b1784bedc5df7de1f5bc3a936a743",
+  "webglSha256": "ee1241c45f4f38e12e3ea315eec6aaf9a21f1eaa0a479f9209e815937254dfbd"
 }
