@@ -1,0 +1,13 @@
+{
+  "sha256": "d64b3624b45c73ce9ecabc5848822d64e4bff3d26bceba987252ea069b0fdf07",
+  "portrait": "assets/characters/npcs/bell-wardens/edda-quill-v1.png",
+  "portraitSha256": "3a19565faf0dfcccf0001fcf312430d336e9cd9f2344aa6fce44ffbd84c27160",
+  "silhouette": "Pewter hair and cheek creases read above the raised shell. The thumbs hold its lip.",
+  "rear": "Shoulder plates overlap the mantle. The belt tools sit clear of the split hem.",
+  "views": {
+    "study": "194c936b7867c10c2ab4e2a256a6448fa02749210c42f614467505f5c4c46164",
+    "side": "e0f05361fa4702de7422d4dff0a624db73333a67013ecca370e120f089e4e7e2",
+    "rear": "9dfc0ef4b8d14d9361c3998826ef8317561ad81f4c8918394e659c5f33e389e5",
+    "combat": "61fee54ce6e9feb3df9598b82f5305d5cbfa1ddf085aa7c986ef3f2bc5feca87"
+  }
+}
