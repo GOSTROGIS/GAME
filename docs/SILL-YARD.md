@@ -388,6 +388,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-oathstone-boar.jpg) · [Player views](yard-oathstone-boar-players.jpg)
 
+## A hearing for the dead
+
+[Oris Clegg](animation/oris-clegg.gif) · Both fists lift the rope that marks the edge of the court. Step outside its loop before frame 37.
+
+[Dilla Crimp](animation/dilla-crimp.gif) · Watch the tail. When it curls over her head, leave the circle of coals before frame 47.
+
+[Impact frames](yard-oris-clegg.jpg) · [Player views](yard-oris-clegg-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

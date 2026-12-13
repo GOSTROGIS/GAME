@@ -485,8 +485,8 @@ for side in (-1, 1):
             (0.061, 0.074, 0.151, -0.067),
             (0.089, 0.07, 0.133, -0.052),
             (0.124, 0.059, 0.089, -0.021),
-            (0.158, 0.057, 0.07, 0),
-            (0.208, 0.061, 0.069, 0),
+            (0.158, 0.055, 0.057, -0.008),
+            (0.191, 0.047, 0.049, -0.018),
         ][round(v * 6)]
         return base + V(
             (
@@ -516,31 +516,88 @@ for side in (-1, 1):
     def gaiter(t, v):
         a = tau * t
         r = 0.076 + 0.016 * cos(tau * v) - 0.006 * v
-        return base.lerp(top, 0.232 + 0.763 * v) + V(
-            (r * sin(a), -r * cos(a), 0.005 * sin(14 * a))
+        # Keep the gaiter centred on the ankle pivot while walking.
+        return (base + Z * 0.125).lerp(top, 0.995 * v) + V(
+            (
+                r * sin(a),
+                -r * cos(a),
+                0.0031 * sin(9 * a + 1.3 * side) + 0.002 * sin(14 * a - v),
+            )
         )
 
     cloth(
-        gaiter,
-        44,
+        lambda t, v: gaiter(t, 0.092 + 0.838 * v),
+        60,
         18,
         front,
         lambda t, v: (0.421 + 0.071 * side + 0.023 * sin(t * tau), 0.161 + 0.119 * v),
     )
+    # The tied bundles have broken to different lengths. Let them spring
+    # clear of the boot at the front, and turn in at the inside ankle.
+    field = random.Random(951 + side)
     for j in range(64):
-        u = j / 64
+        u = (j + field.uniform(-0.34, 0.34)) / 64
         lo = rng.uniform(0.054, 0.139)
         hi = rng.uniform(0.019, 0.087)
         drift = rng.uniform(-0.049, 0.047)
 
+        lo = lo * 1.37 - 0.065 + 0.031 * cos(5 * tau * u + side)
+        hi = hi * 1.79 - 0.081 + 0.028 * sin(7 * tau * u - side)
+        sweep = field.uniform(-0.088, 0.083)
+        outer = 1 - 0.79 * max(0, -side * sin(tau * u))
+        flex = field.uniform(0.006, 0.05) * outer
+        kink = field.uniform(-0.01, 0.013)
+
         def straw(t):
             v = -lo + t * (1 + hi + lo)
-            a = tau * (u + drift * t)
-            return gaiter(a / tau, v) + V((sin(a), -cos(a), 0)) * (
-                0.004 + 0.012 * cos(pi * t) ** 6 + 0.004 * sin(9 * t + j)
+            s = max(0, (0.25 - v) / 0.37)
+            top = max(0, (v - 0.79) / 0.295)
+            a = tau * (
+                u + drift * t + sweep * s * s + 0.016 * sin(9 * t + j) * sin(pi * t)
+            )
+            normal = V((sin(a), -cos(a), 0))
+            slip = V((cos(a), sin(a), 0))
+            return (
+                gaiter(a / tau, v)
+                + normal
+                * (0.005 + flex * s**1.54 + 0.016 * top**2 + 0.0031 * sin(9 * t + j))
+                + slip * kink * max(0, s - 0.47)
             )
 
-        tube(straw, lambda t: 0.0016 + 0.0019 * sin(pi * t), hay[rng.randrange(4)], 10)
+        shade = hay[rng.randrange(4)]
+        width = field.uniform(0.0021, 0.0038)
+        tube(
+            straw,
+            lambda t: width
+            * (0.921 + 0.14 * sin(12 * t + j) - 0.375 * cos(pi * t) ** 10),
+            shade,
+            20,
+        )
+        if j % 4 == 0:
+            tube(
+                lambda t: straw(0.156 * t)
+                + V((0.006 * cos(3 * t + j), 0.012 * sin(j + t), -0.017))
+                * (1 - t) ** 2,
+                lambda t: 0.00036 + 0.00089 * t,
+                hay[j % 3],
+                7,
+            )
+    # Fine chaff and bent splints emerge from beneath the lower tie.
+    for j in range(39):
+        a = tau * ((j + field.random()) / 39)
+        sidewind = field.uniform(-0.341, 0.301)
+        reach = field.uniform(0.089, 0.179)
+        length = field.uniform(0.012, 0.053) * (1 - 0.742 * max(0, -side * sin(a)))
+
+        def blade(t):
+            phi = a + sidewind * t + 0.035 * sin(t * 5 + j)
+            return (
+                gaiter(phi / tau, 0.294 - reach * t / 0.393)
+                + V((sin(phi), -cos(phi), 0)) * (0.0073 + length * t * t)
+                + Z * (0.005 * sin(11 * t + j))
+            )
+
+        tube(blade, lambda t: 0.00199 * (1 - 0.936 * t * t), field.choice(hay), 13)
     for v in (0.262, 0.749):
         for j in range(3):
             tube(
@@ -562,6 +619,52 @@ for side in (-1, 1):
             wood,
             11,
         )
+        # Loose ends of the twisted binding, knotted on the outside.
+        anchor = gaiter(0.134 * side, v) + V((0.012 * side, -0.009, 0.002))
+        tangent = V((0.667 * side, 0.745, 0))
+        outward = V((0.745 * side, -0.667, 0))
+        for j in range(2):
+
+            def loop_end(t):
+                p = tau * t
+                return (
+                    anchor
+                    + tangent * (0.029 * sin(p) + 0.014 * j)
+                    + Z * (0.014 * cos(p) - 0.002)
+                    + outward * (0.008 + 0.011 * sin(2 * p + j))
+                )
+
+            tube(loop_end, 0.0037, hemp if j else knot, 24)
+        for j in range(3):
+            distance = (0.105 if v < 0.5 else 0.072) * field.uniform(0.61, 1.23)
+
+            def tail(t):
+                return (
+                    anchor
+                    + outward * (0.041 * t + 0.016 * sin(pi * t))
+                    + tangent * (0.038 * (j - 1) * t + 0.009 * sin(7 * t + j) * t)
+                    - Z * (distance * t)
+                )
+
+            for k in range(2):
+                tube(
+                    lambda t: tail(t)
+                    + 0.0022
+                    * (outward * sin(26 * t + pi * k) + tangent * cos(26 * t + pi * k)),
+                    lambda t: 0.00247 * (1 - 0.42 * t),
+                    hemp if k else knot,
+                    24,
+                )
+            for k in range(5):
+                tube(
+                    lambda t: tail(1)
+                    + outward * 0.014 * sin(k) * t
+                    + tangent * 0.017 * cos(k * 3) * t
+                    - Z * t * (0.014 + 0.009 * sin(k)),
+                    lambda t: 0.0013 * (1 - 0.92 * t),
+                    hay[k % 4],
+                    6,
+                )
     sphere(top - Z * 0.032, (0.068, 0.067, 0.079), knot, 17)
     b.bone = "Thigh" + suffix
     start, knee, ankle = legs[suffix]
@@ -1069,6 +1172,11 @@ finish(body, rig, None)
 for v in body.data.vertices:
     x, y, z = v.co
     name = body.vertex_groups[v.groups[0].group].name
+    # The frayed stalks brush the boot as the shin bows forward.
+    # Ease the loose ends onto the planted boot below the ankle.
+    if name.startswith("Shin.") and z < 0.181:
+        weight = 0.47 * ease((0.181 - z) / 0.117)
+        bind(v, {name: 1 - weight, "Foot" + name[4:]: weight})
     if name.startswith("Thigh"):
         s = name[5:]
         start, knee, ankle = legs[s]

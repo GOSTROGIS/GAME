@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "oris_clegg": (90, 34, 76, 19, 84, 64),
+    "dilla_crimp": (108, 40, 76, 22, 88, 68),
     "pace_ox": (116, 48, 96, 25, 104, 76),
     "oathstone_boar": (94, 32, 84, 22, 84, 64),
     "alda_rime": (98, 38, 72, 22, 88, 68),
@@ -316,6 +318,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "oris_clegg",
+    "dilla_crimp",
     "pace_ox",
     "oathstone_boar",
     "alda_rime",
@@ -618,6 +622,7 @@ else:
 
 
 grips = {
+    "oris_clegg": [("Hand.1", "Grip.1"), ("Hand.-1", "Grip.-1")],
     "alda_rime": [("Spine", "Hand.1"), ("Hand.-1", "Mallet")],
     "maela_voss": [("Hand.1", "Ledger"), ("Hand.-1", "Stylus")],
     "sahr_the_red": [("Hand.-1", "Quill"), ("Hand.1", "Paper")],
@@ -1270,6 +1275,81 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "oris_clegg":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Head"), ("Spine", "Coil")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        for side, line in [(-1, "Line.0"), (1, "Line.48")]:
+            assert (
+                np.linalg.norm(
+                    M[f"Grip.{side}"][:, :3, 3] - M[line][:, :3, 3], axis=1
+                ).max()
+                < 1e-4
+            )
+        if name == "Attack":
+            tip = M["Bight"][:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 37
+                and abs(tip[37, 0]) < 0.01
+                and tip[37, 1] < -1.9
+            )
+            # Count both coils and the entire standing span, including the
+            # center joint. The rest and strike lengths must agree.
+            line = [M["Bight" if j == 24 else f"Line.{j}"][:, :3, 3] for j in range(49)]
+            paths = [line] + [
+                [M[f"Feed.{s}.{j%12}"][:, :3, 3] for j in range(13)] for s in range(2)
+            ]
+            rope = sum(
+                np.linalg.norm(np.diff(path, axis=0), axis=2).sum(axis=0)
+                for path in paths
+            )
+            assert np.ptp(rope) < 1e-4, np.ptp(rope)
+            print("Paid rope", rope[37], np.ptp(rope))
+            print("Bight", tip[37])
+
+    if actor == "dilla_crimp":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for prop, hand in (("Tin", "Hand.1"), ("Wax", "Hand.-1")):
+            grip = np.linalg.inv(track(hand)) @ track(prop)
+            assert np.max(abs(grip - grip[0])) < 0.0001
+        for s in (-1, 1):
+            joint = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(joint[:, :3, 3] - joint[0, :3, 3])) < 0.0001
+            if name == "Attack":
+                boots = track(f"Boot.{s}")
+                assert np.max(abs(boots - boots[0])) < 0.0001
+        tail = np.linalg.inv(track("Pelvis")) @ track("Brush.8")
+        assert np.max(abs(tail - tail[0])) > 0.02
+        for i in range(9):
+            coal = track(f"Coals.{i}")
+            sizes = np.linalg.norm(coal[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert (
+                    sizes[29 + i % 3] < 0.002
+                    and sizes[47] > 1.73
+                    and sizes[53 + i % 3] < 0.002
+                )
+                x, d = coal[47, :2, 3] @ np.array(
+                    [[0.951056516, 0.309016994], [0.309016994, -0.951056516]]
+                )
+                radius = np.hypot(x, d - 2.866)
+                assert 0.693 < radius < 0.714 if i < 8 else radius < 0.001
+                assert (
+                    abs(coal[47, 2, 3] - 0.076) < 0.001
+                    and coal[49 + i % 3, 2, 3] > 0.215
+                )
+            else:
+                assert np.max(sizes) < 0.002
+        if name == "Yield":
+            lid = np.linalg.inv(track("Tin")) @ track("Hinge")
+            assert np.max(abs(lid[-1, :3, :3] - lid[0, :3, :3])) > 1
 
     if actor == "pace_ox":
 

@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['the_lord_of_the_minute', {
+    house: 'ninth_hour',
+    alt: 'A pallid lord in an empty red robe licks the screaming masks around a clock dial.',
+  }],
+  ['noon_shrike', {
+    house: 'ninth_hour',
+    alt: 'A tawny shrike with a brass beak poises above a circle of red on the floor.',
+  }],
   ['mardek_twice_paid', {
     house: 'ninth_hour',
     alt: 'Two brass pans sway from a black hoop above a three-horned devil in red brocade on thin stork legs.',

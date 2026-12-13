@@ -303,6 +303,16 @@ export const legacyProfiles={
     move:[47, 3.12, 0, 2.26, 'Four stones click. Step off the track between the second and third prints.', .74],
     recovery:1.06
   },
+  oris_clegg:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Oris Clegg',region:'Graven March',
+    move:[37, 2.4, 0, 2.38, 'His fists lift. Sidestep the loop of black rope.', .54],
+    recovery:.88
+  },
+  dilla_crimp:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Dilla Crimp',region:'The Graven Road',
+    move:[47, 2.52, 18, 1.76, 'Her tail curls overhead. Leave the circle before the embers land.', {radius:.55, engage:1.97}],
+    recovery:.88
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

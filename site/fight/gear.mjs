@@ -346,6 +346,40 @@ export const fittings=new Map([
       {id:'anvil',name:'Riveted plates',hp:4,damage:6,speed:-0.123,weight:13}
     ]}
   ]}],
+  ['oris_clegg',{name:'Oris Clegg',file:'oris-gear.glb',center:[0,1.74,.091],span:1.996,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Brindled ears'},
+      {id:'coil',name:'Rope fillet',hp:5,damage:1,speed:0.109,weight:4},
+      {id:'cairn',name:'Stone circlet',hp:12,damage:2,speed:-0.081,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Waistcoat'},
+      {id:'braid',name:'Spliced cord',hp:9,damage:1,speed:0.116,weight:7},
+      {id:'marker',name:'Grave markers',hp:24,damage:1,speed:-0.192,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Shirt sleeves'},
+      {id:'fob',name:'Knot cuffs',hp:2,damage:3,speed:0.041,weight:4},
+      {id:'hub',name:'Wagon hubs',hp:4,damage:6,speed:-0.121,weight:13}
+    ]}
+  ]}],
+  ['dilla_crimp',{name:'Dilla Crimp',file:'dilla-gear.glb',center:[.081,1.681,.077],span:1.852,yaw:Math.PI*18/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Tipped ears'},
+      {id:'pip',name:'Apple pips',hp:6,damage:1,speed:0.117,weight:4},
+      {id:'stove',name:'Stove crown',hp:10,damage:2,speed:-0.067,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Quilted sleeves'},
+      {id:'leaf',name:'Orchard leaves',hp:9,speed:0.121,weight:7},
+      {id:'tile',name:'Enamel tiles',hp:22,damage:1,speed:-0.171,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Mittens'},
+      {id:'twig',name:'Charcoal ties',hp:2,damage:3,speed:0.057,weight:4},
+      {id:'grate',name:'Damper guards',hp:6,damage:6,speed:-0.143,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

@@ -190,6 +190,18 @@ Edda keeps the maker’s marks on the outer edges of the cuffs, clear of the bro
 
 ![Edda Quill in both sets from the front and back, attacking and moving](edda-gear.jpg)
 
+### [Oris Clegg](https://gostrogis.github.io/GAME/fight/?player=oris_clegg&opponent=knucklelatch)
+
+Oris wears a wheel for his half of the wagon, and one for his husband’s. The rope fillet, spliced cord and knot cuffs add 16 health and 5 damage at 15 load. The stone circlet, markers and hubs weigh 47.
+
+![Oris Clegg in both sets from the front and back, attacking and moving](oris-gear.jpg)
+
+### [Dilla Crimp](https://gostrogis.github.io/GAME/fight/?player=dilla_crimp&opponent=knucklelatch)
+
+Dilla wears apple leaves on both shoulders and ties small sticks of charcoal at her cuffs. With the apple pips, leaves and ties she gains 17 health and 4 damage at 15 load. The stove crown, tiles and damper guards weigh 45.
+
+![Dilla Crimp in both sets from the front and back, attacking and moving](dilla-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

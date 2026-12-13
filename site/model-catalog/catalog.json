@@ -1,5 +1,5 @@
 {
-  "revision": "d8047b664cf4b2ac83caca57c3611169cf8e3cf0",
+  "revision": "4c60470ab8843ee81cb1feb6f517b83195676b04",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5054,13 +5054,13 @@
     },
     "cast/kell_oren": {
       "model": "work/actor-drafts/cast/kell_oren/kell-oren.glb",
-      "bytes": 10845136,
-      "sha256": "534b3c9b3b8a15dd860ff0f223003f9c0770379c0ce78f7868fd0fe5d1c13073",
+      "bytes": 13034608,
+      "sha256": "fe0cd9b8f357f29a026678250940eac40844568e3438e1bc3f66f6821811136a",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "2c3573723fee4668ebb39593b9c1248195becfbe",
-        "timestamp": 1797091054
+        "commit": "4c60470ab8843ee81cb1feb6f517b83195676b04",
+        "timestamp": 1797129271
       }
     },
     "bestiary/mire_bucket_crab": {
@@ -7008,6 +7008,28 @@
       "studio": {
         "commit": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
         "timestamp": 1797128414
+      }
+    },
+    "register/oris_clegg": {
+      "model": "work/actor-drafts/register/oris_clegg/courtyard/model.glb",
+      "sha256": "3546c0f8e8dfc46273547e0f25c685617f4a561b50571f785437ed54047ac6ef",
+      "bytes": 10973876,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4c60470ab8843ee81cb1feb6f517b83195676b04",
+        "timestamp": 1797129271
+      }
+    },
+    "register/dilla_crimp": {
+      "model": "work/actor-drafts/register/dilla_crimp/courtyard/model.glb",
+      "sha256": "d22f51f8aa9c3afdea0be4f9cf8058756d69ec429b847e0e0ec14ae6a22d9d46",
+      "bytes": 8208264,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4c60470ab8843ee81cb1feb6f517b83195676b04",
+        "timestamp": 1797129271
       }
     }
   }

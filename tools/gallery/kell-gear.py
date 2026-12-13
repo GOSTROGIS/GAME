@@ -124,6 +124,19 @@ def brim(u, v):
     )
 
 
+# A turned sweatband closes the gap from the broad brim to the curls.
+def sweatband(u, v):
+    a = tau * u
+    drop = 1 - cos(v * pi / 2)
+    return (
+        band
+        + roundel(u, 0.129 - 0.036 * v, 0.147 - 0.039 * v)
+        + Z * (0.007 * cos(a) - drop * (0.021 + 0.006 * sin(a) ** 2))
+    )
+
+
+p.grid(sweatband, 68, 9, oxblood)
+p.rim(lambda t: sweatband(t, 1), 0.0031, reed, 66)
 p.grid(brim, 72, 14, lambda u, v: straw if int(96 * u + 14 * v) % 3 else reed)
 for j in range(1, 15):
     p.rim(lambda t: brim(t, j / 14), 0.0031, straw if j % 3 else reed, 80)
@@ -172,6 +185,15 @@ p.grid(
     120,
     16,
     lambda u, v: oxblood if v < 0.18 else bronze if v > 0.838 else sage,
+)
+# A soft felt roll under the bronze edge bears the weight of the ears.
+p.grid(
+    lambda u, v: circlet(u, 0.074)
+    - roundel(u, 0.028 * v, 0.027 * v)
+    + Z * 0.006 * sin(v * pi),
+    68,
+    7,
+    oxblood,
 )
 for t in (0, 0.181, 0.832, 1):
     p.rim(lambda u: circlet(u, t), 0.0034, gold if t in (0, 1) else copper, 120)
@@ -334,6 +356,15 @@ for side in (-1, 1):
     finish()
     p = Piece("tally", bone)
     p.grid(wrist, 40, 12, oxblood)
+    for edge in (0.08, 0.926):
+        p.grid(
+            lambda u, v: wrist(u, edge)
+            - 0.006 * v * (x * cos(tau * u) + y * sin(tau * u))
+            + 0.003 * axis * sin(pi * v),
+            42,
+            4,
+            oxblood,
+        )
     for j in range(10):
 
         def tally(u, v):

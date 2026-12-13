@@ -767,17 +767,17 @@
     "sheetSha256": "22740208ebf12a84be4c17dd39181ac593e234662cf23eec89b9d37b53b67364"
   },
   "cast/kell_oren": {
-    "sha256": "534b3c9b3b8a15dd860ff0f223003f9c0770379c0ce78f7868fd0fe5d1c13073",
+    "sha256": "fe0cd9b8f357f29a026678250940eac40844568e3438e1bc3f66f6821811136a",
     "portraitSha256": "b05757790b2f43839bdfff66c5909547c37ae6356a9bb6280194a48628b7bb86",
-    "silhouette": "Raised the chin and wrapped a knotted collar over the neckline. The two tips withdraw between the short and long measures. The woven basket swings behind the elbow.",
-    "rear": "The collar wraps the nape and the shoulder seams lead to the basket strap. Each shin has its own tied rush guards and the boot tips remain visible.",
+    "silhouette": "Broken straw ends escape the cords at each ankle.",
+    "rear": "Tapered boots clear both gaiters above the heel.",
     "views": {
-      "study": "beb1fe3f7fa92aef1532072270975524ae0ecb45bdc04fbe8c5ee222e2622bbf",
-      "side": "d6b2dfc8b91eb5b83f99771d57e5feb1988d4e2cb1cb52e9832e2bc3db6b9583",
-      "rear": "b842ec9a8b20faa6b994b5c3a64c2a252c2d211f79e707bcce78bcc0954af16d",
-      "combat": "66a34cf6b8b7c930cb69838d638e0817463eff364c6081287e1951fea86c0c7b"
+      "study": "ddaf699d8ff86499ae36ddcc95158b94df857937a609e456874fb89864917c98",
+      "side": "d3bb038cc7f9b89a99398e0d6cff78d452eee959be535b62055ad28b155499ba",
+      "rear": "7204f88d8f7d2411b40fc31d5ca690191131a8dac6c9980e48275f5c364f0167",
+      "combat": "9b32b6c6936b9fe9021b2345f18264e277a196e89a4f7697d627846d03221c4b"
     },
-    "sheetSha256": "56ed38c3066f1edc6cb53446a15dfa5eebb2b236708288429fb82c2cfc6b821b"
+    "sheetSha256": "15d1beaa599a1d152b80d8dbe065a25ac167aaec6a5040d17ef096a6283441c8"
   },
   "bestiary/mire_bucket_crab": {
     "sha256": "a3a6f1a30429c1cc189eb3852558435c0be8acf44cc837d9964d7283bac316d3",

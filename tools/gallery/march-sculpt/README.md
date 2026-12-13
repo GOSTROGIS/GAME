@@ -833,3 +833,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Oathstone Boar](../../../docs/animation/oathstone-boar.gif) | oathstone.py | Head and Jaw.1 |
 | [Pace Ox](../../../docs/animation/pace-ox.gif) | paceox.py | Head and Mile.1 |
+
+### A hearing for the dead
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Oris Clegg](../../../docs/animation/oris-clegg.gif) | oris.py | Head and Bight |
+| [Dilla Crimp](../../../docs/animation/dilla-crimp.gif) | dilla.py | Head and Brush.7 |
