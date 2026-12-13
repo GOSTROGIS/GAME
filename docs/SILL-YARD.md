@@ -492,6 +492,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-kett-sable.jpg) · [Player views](yard-kett-sable-players.jpg)
 
+## A witness at the well
+
+[Gallows Peacock](animation/gallows-peacock.gif) · The mirrors show the peck on frame 30. The beak arrives on frame 46.
+
+[Dol Veyra](animation/dol-veyra.gif) · Watch the six eyes close in turn. Step aside before the tear reaches you on frame 52.
+
+[Impact frames](yard-gallows-peacock.jpg) · [Player views](yard-gallows-peacock-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

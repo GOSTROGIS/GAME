@@ -197,6 +197,7 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 // warning steam, eye highlights, and the original metals at the wing tips.
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 const warningMaterials = {
+  'Oil feathers': ['Dulled bronze', 'Struck brass', 'Hollow crown', 'Witness', 'Mercury', 'Glass flare', 'First peck', 'Last light', 'Iria sleeve', 'Bleached bone', 'Chalk', 'Horn', 'Bitumen', 'Cardinal eye', 'Jet', 'Eye glint', 'Old blood'],
   'Charcoal ruff': ['Hollow', 'Coals', 'Burnt ribs', 'Whisker', 'Clean air', 'White tile', 'Nose', 'Blind blue', 'Moonlit eye', 'Dogtooth', 'Horn claw', 'Paw pad', 'Smoke', 'Smoke edge', 'Black smoke', 'Maw', 'Tongue', 'Eye glint'],
   'Unlit silk': ['Cochineal', 'Garnet', 'Gold stitch', 'Lash', 'Eye white', 'Honey iris', 'Dulled bronze', 'Reflected red', 'Jet', 'Eye glint', 'Tear', 'Thread', 'Silver needle', 'Needle shadow', 'Struck brass', 'Taut loop'],
   'Coastal hide': ['Socket', 'Oxide teeth', 'Enamel points', 'Nacre.001', 'Foam', 'Tide', 'Receding water', 'Gothic fret', 'Thin water', 'Meniscus', 'Drain'],

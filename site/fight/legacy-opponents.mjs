@@ -440,6 +440,17 @@ export const legacyProfiles={
     move:[51, 2.56, 0, 2.29, 'The crook plants and the lantern rises. Move to one side of the four rings of light.', .89],
     recovery:1.06
   },
+  gallows_peacock:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Gallows Peacock',region:'Hearthmere',
+    move:[46, 2.54, 0, 2.82, 'The mirrors show the peck a heartbeat early. Step out of the reflected path.', .55],
+    recovery:.66
+  },
+  dol_veyra:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Dol Veyra',region:'Hearthmere',
+    training:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[52, 2.10, 0, 3.08, 'When the last eye closes, step out of the line of the glass.', .60],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

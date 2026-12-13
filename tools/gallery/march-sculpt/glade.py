@@ -1342,18 +1342,47 @@ b.bone = "Shawl"
 # where the lower return folds double.
 navyweave = back.copy()
 navyweave.name = "Midnight damask"
-loom = bpy.data.images.new("Diamond twill", 192, 768, alpha=False)
-v, u = np.mgrid[:768, :192]
-warp = np.abs(np.cos(u * pi / 52 + v * pi / 82) * np.cos(u * pi / 52 - v * pi / 82))
-dye = np.random.default_rng(854).normal(1, 0.113, u.shape)
-dye *= 1 + 0.082 * np.sin(2.9 * u) + 0.093 * np.sin(2.4 * v)
-dye += (
-    0.357 * np.exp(-(((warp - 0.451) / 0.062) ** 2))
-    + 0.551 * np.exp(-(((v - 41) / 4.11) ** 2))
-    + 0.444 * np.exp(-(((v - 53) / 2.1) ** 2))
+# Lay a continuous field of sun-faded diagonal twill across the panels.
+# The high side of each fold wears through first, especially at the hem.
+n = 768
+loom = bpy.data.images.new("Diamond twill", n, n, alpha=False)
+v, u = np.mgrid[:n, :n]
+x = u / n
+h = 1 - v / n
+grain = np.random.default_rng(129)
+a = pi * (0.518 + 0.969 * x)
+crest = np.clip(
+    0.47 + 0.43 * np.sin(15 * a + 3 * h) + 0.27 * np.cos(9 * a + 5 * h), 0, 1
 )
-rgba = np.ones((768, 192, 4), np.float32)
-rgba[:, :, :3] = np.array([0.081, 0.094, 0.143]) * dye[:, :, None]
+cloud = sum(
+    np.sin(u * f + np.cos(v * f * 0.75) + 0.4 * np.sin(v * f * 2.4))
+    * np.sin(v * f * 0.61 + np.cos(u * f * 0.24))
+    for f in [0.058, 0.17, 0.291, 0.53]
+)
+nap = np.clip(
+    crest**1.7 * (0.55 + 0.21 * cloud + 0.15 * np.sin(36 * x - 12 * h))
+    + 0.17 * cloud
+    + 0.34 * h**5,
+    0,
+    1,
+)
+thread = np.cos(2.8 * u + 0.5 * v) * np.sin(2.6 * v - 0.31 * u)
+dye = grain.normal(1, 0.132, u.shape) + 0.105 * thread
+diamond = np.abs(np.sin(u * pi / 23 + np.sin(v * 0.03))) + np.abs(np.sin(v * pi / 36))
+dye += 0.295 * np.exp(-(((diamond - 0.872) / 0.097) ** 2))
+dye += 0.56 * np.exp(-(((v - 44) / 3.2) ** 2)) + 0.39 * np.exp(
+    -(((v - 51) / 2.13) ** 2)
+)
+rgba = np.ones((n, n, 4), np.float32)
+rgba[:, :, :3] = np.clip(
+    dye[:, :, None]
+    * (
+        np.array([0.084, 0.098, 0.154])
+        + nap[:, :, None] * np.array([0.132, 0.123, 0.126])
+    ),
+    0,
+    1,
+)
 loom.pixels.foreach_set(rgba.ravel())
 loom.update()
 loom.pack()
@@ -1362,7 +1391,23 @@ next(n for n in navyweave.node_tree.nodes if n.type == "TEX_IMAGE").image = loom
 
 def cloak(t, v):
     a = pi * (0.518 + 0.969 * t)
-    r = 0.226 + 0.144 * v + 0.021 * sin(15 * a + v * 3) + 0.012 * cos(9 * a + v * 5)
+    # Draw the cape under the shoulder wrap. Damp the pleats around
+    # the gathered neckline to keep their open ends under the fold.
+    fall = ease(v / 0.316)
+    r = (
+        0.142
+        + 0.144 * v
+        + 0.084 * fall
+        + 0.018 * sin(pi * v) ** 2
+        + 0.018 * sin(2 * pi * v) ** 2
+        + fall
+        * (
+            0.026 * sin(15 * a + 3 * v)
+            + 0.014 * cos(9 * a + 5 * v)
+            + 0.004 * sin(27 * a + v * 9)
+            + 0.0021 * sin(23 * v + 43 * a)
+        )
+    )
     return V(
         (
             r * sin(a),
@@ -1372,16 +1417,66 @@ def cloak(t, v):
     )
 
 
-b.grid("Indigo back", cloak, 57, 21, navy)
+b.grid("Indigo back", lambda t, v: cloak(1 - t, v), 101, 34, navy)
+pale_indigo = material("Scuffed thread", (0.08, 0.086, 0.116))
+fray = random.Random(2017)
 for j in range(11):
 
     def pleat(t, v):
         u = (j + t * 1.167) / 11
         return cloak(u, v) + V(
-            (0.009 * cos(t * 3), 0.014 * sin(t * pi), 0.039 * cos(t * 4 + j) * v)
+            (
+                0.009 * cos(t * 3),
+                0.017 * sin(t * pi) + 0.004 * sin(32 * v + 13 * t + j),
+                0.039 * cos(t * 4 + j) * v,
+            )
         )
 
-    cloth(pleat, 11, 21, navyweave, lambda t, v: (t, v))
+    cloth(
+        lambda t, v: pleat(1 - t, v),
+        19,
+        42,
+        navyweave,
+        lambda t, v: ((j + 1 - t) / 11, 1 - v),
+    )
+    # Loose yarns along abrasion lines, split into short, uneven runs.
+    for k in range(17):
+        x = fray.uniform(0.17, 0.832)
+        y = fray.uniform(0.241, 0.956)
+        length = fray.uniform(0.009, 0.061)
+        for strand in range(2):
+
+            def fuzz(t):
+                return pleat(
+                    x + 0.013 * strand + 0.023 * sin(4 * t + k), y + length * t
+                ) + Y * (0.0016 + 0.003 * sin(pi * t))
+
+            tube(
+                fuzz,
+                lambda t: 0.00137 * (1 - 0.91 * t),
+                pale_indigo if k % 3 == 0 else edge,
+                9,
+            )
+    # Two repaired pulls in the outer weave.
+    if j in (3, 7):
+        y = 0.417 if j == 3 else 0.731
+        for k in range(13):
+            w = 0.096 + 0.118 * sin(pi * k / 13)
+            tube(
+                lambda t: pleat(0.465 + w * (2 * t - 1), y + 0.005 * k + 0.004 * t)
+                + Y * 0.0037,
+                0.00156,
+                pale_indigo if k % 4 else hemp,
+                8,
+            )
+        for k in range(8):
+            tube(
+                lambda t: pleat(0.361 + 0.031 * k, y - 0.007 + 0.084 * t)
+                + Y * (0.0039 + 0.002 * sin(t * 9 * pi)),
+                0.00124,
+                edge,
+                19,
+            )
     tube(lambda t: pleat(1, t), 0.0038, edge, 25)
     tube(lambda t: pleat(t, 0.936), 0.0024, edge, 14)
     for k in range(4):
@@ -1692,7 +1787,10 @@ finish(body, rig, None)
 for v in body.data.vertices:
     x, y, z = v.co
     name = body.vertex_groups[v.groups[0].group].name
-    if name == "Hem.1":
+    if name == "Shawl" and z > 1.168:
+        f = ease((1.425 - z) / 0.257)
+        bind(v, {"Spine": 1 - f, "Shawl": f})
+    elif name == "Hem.1":
         f = ease((1.124 - z) / 0.542)
         left = ease((0.181 - x) / 0.362)
         bind(v, {"Hem.1": f * (1 - left), "Hem.-1": f * left, "Root": 1 - f})

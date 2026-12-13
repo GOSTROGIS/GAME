@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['brant_glasswick', {
+    house: 'pelt_court',
+    alt: 'A grey fox with a black tear mark displays a diamond wheel nested in red velvet.',
+  }],
+  ['kaia_whet', {
+    house: 'pelt_court',
+    alt: 'A black salamander with yellow freckles wears wet felt robes and a pair of carved stone mitts.',
+  }],
   ['perris_hake', {
     house: 'pelt_court',
     alt: 'A grey heron in gold spectacles carries a rent book above a ring of keys.',

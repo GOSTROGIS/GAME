@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        gallows_peacock:['Dulled bronze','Struck brass','Hollow crown','Witness','Mercury','Glass flare','First peck','Last light','Iria sleeve','Bleached bone','Chalk','Horn','Bitumen','Cardinal eye','Jet','Eye glint','Old blood'],
         flue_lynx:['Hollow','Coals','Burnt ribs','Whisker','Clean air','White tile','Nose','Blind blue','Moonlit eye','Dogtooth','Horn claw','Paw pad','Smoke','Smoke edge','Black smoke','Maw','Tongue','Eye glint'],
         seam_eel:['Cochineal','Garnet','Gold stitch','Lash','Eye white','Honey iris','Dulled bronze','Reflected red','Jet','Eye glint','Tear','Thread','Silver needle','Needle shadow','Struck brass','Taut loop'],
         pearl_lamprey:['Socket','Oxide teeth','Enamel points','Nacre.001','Foam','Tide','Receding water','Gothic fret','Thin water','Meniscus','Drain'],

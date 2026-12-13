@@ -15,7 +15,7 @@ const fieldForms = {
   stag:'lanternhind gantry_elk writ_stag glasswood_hart splinter_doe cathedral_stag',
   ram:'tallow_kid chimney_ram warm_cairn_ram',
   spider:'gutter_shuttle spoutback widow_in_the_glass',
-  bird:'notchbill ridgecock tick_wren plaster_finch shade_kite reflection_finch ribcage_screecher tooth_rook',
+  bird:'gallows_peacock notchbill ridgecock tick_wren plaster_finch shade_kite reflection_finch ribcage_screecher tooth_rook',
   heron:'folio_heron candlewake_crane',
   marten:'dripping_marten',
   pike:'ferry_pike',

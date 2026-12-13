@@ -1314,5 +1314,33 @@
       "combat": "7a0ab34be60cefa8908192e10944f19c2b82f9c87f4d54dfccc17b99ea60979c"
     },
     "sheetSha256": "2e48691fdb3073e12a5a9170e0742d098025edaa15a1db652be32ccca8839257"
+  },
+  "register/gallows_peacock": {
+    "sha256": "8c8a2aec5087503f33b95555b48f8c4c0826e60f0cdf021f856a8bae3b84a656",
+    "portrait": "site/factions/ninth_hour/gallows_peacock.png",
+    "portraitSha256": "939c4cf1cde5dd980d962b0cdf95e35cc402daa6048208799c3ab43ded740824",
+    "silhouette": "One mirror hangs under a rag amid twenty-three panes of glass. Watch for the beak inside them.",
+    "rear": "Blue quills support the gold housings in two fans that fold around the neck.",
+    "views": {
+      "study": "5cc61bed106b74cc58ac55cabac922e80281cf6f7b6d7cc782fb5a43b92163fc",
+      "side": "b181ac238c03ac2fc54401076a1cbd6f348f618e284d867b1e28b89271a42268",
+      "rear": "ed804cd3c031ae3d71b9f9a191bb654e77bc92672926fcf8ac387eb01d7b8559",
+      "combat": "a53ee56c76c5bdf2290bfd0577d6baa9de8f1401c481608fff4a145c78c39e5f"
+    },
+    "sheetSha256": "d1a92f6db7b4965b3be485aadf0e1fccab098d8d51025d8405f50be59e123a91"
+  },
+  "register/dol_veyra": {
+    "sha256": "b586d75c139755c8062dd618a4a785c8981e70261ac35348da52f346c7d36b40",
+    "portrait": "site/factions/ninth_hour/dol_veyra.png",
+    "portraitSha256": "f6bd0af472fd13875c141a8365c6d262bde47a97fbcfb99a6d59d398bf521c06",
+    "silhouette": "Six open eyes look out over the blindfold. Both hands draw up a single loop of hemp.",
+    "rear": "The curls gather between her horns. The parted train trails behind her heels.",
+    "views": {
+      "study": "c28488eb77d3e47fd47e6094aeb8acec9b1b2c5bd279e9e0ac9b29b05fcd95e3",
+      "side": "8fb380dea8a8ce4447e89dfdfd384675817c677c61a780b2dd6b7cc3a1b5ff47",
+      "rear": "7881b29938d918bc1d66c160cb53f76f4c0a8371b37a7d916826006b82f52b39",
+      "combat": "b44bd28391eb5f92c5259b439ffdddd1e0d90ca870607efb0835c621b67588bc"
+    },
+    "sheetSha256": "ab4f1d37dabba33cbbacca0321bbd7f191d87c3c1a8fa2fe4a5216096d06e100"
   }
 }

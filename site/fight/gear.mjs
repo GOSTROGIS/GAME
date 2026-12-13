@@ -652,6 +652,23 @@ export const fittings=new Map([
       {id:'buoy',name:'Brass floats',hp:5,damage:6,speed:-0.119,weight:12}
     ]}
   ]}],
+  ['dol_veyra',{name:'Dol Veyra',file:'dol-gear.glb',center:[0,1.347,.108],span:1.63,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Polished horn'},
+      {id:'drops',name:'Glass tears',hp:5,speed:0.12,weight:4},
+      {id:'pendants',name:'Witness pendants',hp:11,damage:2,speed:-0.079,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Silk sleeves'},
+      {id:'veil',name:'Pearl veils',hp:9,damage:1,speed:0.125,weight:7},
+      {id:'well',name:'Well arcades',hp:24,damage:1,speed:-0.178,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Lace cuffs'},
+      {id:'ripple',name:'Ripple cuffs',hp:2,damage:3,speed:0.057,weight:4},
+      {id:'watch',name:'Watchful eyes',hp:5,damage:6,speed:-0.14,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

@@ -2386,7 +2386,7 @@
       "Yield": 42
     }
   },
-  "608575648c482829dedc71fa38d6917ec06056660e397df6f1073ae9e3f7fcfb": {
+  "653d86523c99d2f189ddfaa34513084873325f5a4207a771a867599882180678": {
     "key": "cast/mera_glade",
     "frames": {
       "Idle": 132,
@@ -3189,6 +3189,17 @@
       "Yield": 68
     }
   },
+  "b586d75c139755c8062dd618a4a785c8981e70261ac35348da52f346c7d36b40": {
+    "key": "register/dol_veyra",
+    "frames": {
+      "Idle": 112,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 22,
+      "Victory": 96,
+      "Yield": 80
+    }
+  },
   "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50": {
     "key": "register/dripping_marten",
     "frames": {
@@ -3220,6 +3231,17 @@
       "Hit": 22,
       "Victory": 96,
       "Yield": 74
+    }
+  },
+  "8c8a2aec5087503f33b95555b48f8c4c0826e60f0cdf021f856a8bae3b84a656": {
+    "key": "register/gallows_peacock",
+    "frames": {
+      "Idle": 120,
+      "Move": 38,
+      "Attack": 90,
+      "Hit": 24,
+      "Victory": 100,
+      "Yield": 76
     }
   },
   "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495": {

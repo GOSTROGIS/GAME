@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "dol_veyra": (112, 44, 92, 22, 96, 80),
+    "gallows_peacock": (120, 38, 90, 24, 100, 76),
     "neris_thorn": (110, 44, 82, 26, 88, 78),
     "kett_sable": (102, 36, 74, 22, 85, 66),
     "avar_smoke": (112, 52, 89, 23, 102, 74),
@@ -342,6 +344,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "dol_veyra",
+    "gallows_peacock",
     "neris_thorn",
     "kett_sable",
     "avar_smoke",
@@ -1332,6 +1336,60 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "dol_veyra":
+
+        def matrix(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            hand = np.linalg.inv(matrix(f"Forearm.{s}")) @ matrix(f"Hand.{s}")
+            assert abs(hand[:, :3, 3] - hand[0, :3, 3]).max() < 0.0001
+        tear = matrix("Tear")
+        if name == "Attack":
+            print("Tear", tear[52, :3, 3])
+            assert np.linalg.norm(tear[52, :3, 3] - [0, -1.013, 0.701]) < 0.002
+            for i in range(6):
+                lid = np.linalg.inv(matrix("Head")) @ matrix(f"Lid.{i}")
+                assert (
+                    np.flatnonzero(np.linalg.norm(lid[:, :3, 1], axis=1) > 5.42)[0]
+                    == 11 + 5 * i
+                )
+        else:
+            assert np.max(abs(tear[:, :3, :3])) < 0.001
+
+    if actor == "gallows_peacock":
+
+        def bird(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            n = f"Shin.{s}"
+            chain = np.stack(
+                [bird(k)[:, :3, 3] for k in ("Root", n, n + ".Lower", n + ".Foot")]
+            )
+            assert (
+                np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                < 1e-4
+            )
+            for j in range(12):
+                k = f".{s}.{j}"
+                if k == ".-1.10":
+                    continue
+                displacement = np.linalg.inv(bird("Iris" + k)) @ bird("Vision" + k)
+                travel = np.linalg.norm(
+                    displacement[:, :3, 3] - displacement[0, :3, 3], axis=1
+                )
+                if name == "Attack":
+                    assert np.max(travel[30:32]) > 0.058 and np.max(travel[39:]) < 1e-4
+                else:
+                    assert np.max(travel) < 1e-4
+        if name == "Attack":
+            beak = bird("Beak")[:, :3, 3]
+            assert (
+                beak[:, 1].argmin() == 46
+                and np.max(abs(beak[46] - [0, -2.1949, 0.508])) < 0.002
+            )
 
     if actor == "neris_thorn":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

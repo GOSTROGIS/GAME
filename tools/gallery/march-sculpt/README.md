@@ -924,3 +924,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Kett Sable](../../../docs/animation/kett-sable.gif) | kett.py | Head and Spark |
 | [Neris Thorn](../../../docs/animation/neris-thorn.gif) | thorn.py | Head and Lantern |
+
+### A witness at the well
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Gallows Peacock](../../../docs/animation/gallows-peacock.gif) | gallows.py | Head and Fan.1 |
+| [Dol Veyra](../../../docs/animation/dol-veyra.gif) | dol.py | Head and Halo |

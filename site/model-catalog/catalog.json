@@ -6689,15 +6689,14 @@
     },
     "cast/mera_glade": {
       "model": "work/actor-drafts/cast/mera_glade/mera-glade.glb",
-      "bytes": 9835316,
-      "sha256": "608575648c482829dedc71fa38d6917ec06056660e397df6f1073ae9e3f7fcfb",
+      "bytes": 12059360,
+      "sha256": "653d86523c99d2f189ddfaa34513084873325f5a4207a771a867599882180678",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
-        "timestamp": 1797116955
-      },
-      "archiveRevision": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318"
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
+      }
     },
     "cast/tollin_fern": {
       "model": "work/actor-drafts/cast/tollin_fern/tollin-fern.glb",
@@ -7128,6 +7127,28 @@
       "studio": {
         "commit": "ab5c6ad6c2e2982053ee0c3d3b9156b9f6862682",
         "timestamp": 1797133342
+      }
+    },
+    "register/gallows_peacock": {
+      "model": "work/actor-drafts/register/gallows_peacock/courtyard/model.glb",
+      "sha256": "8c8a2aec5087503f33b95555b48f8c4c0826e60f0cdf021f856a8bae3b84a656",
+      "bytes": 13289776,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
+      }
+    },
+    "register/dol_veyra": {
+      "model": "work/actor-drafts/register/dol_veyra/courtyard/model.glb",
+      "sha256": "b586d75c139755c8062dd618a4a785c8981e70261ac35348da52f346c7d36b40",
+      "bytes": 13550848,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
       }
     }
   }
