@@ -1332,6 +1332,40 @@ export const fittings=new Map([
       {id:'heat',name:'Hearth cages',hp:5,damage:6,speed:-0.143,weight:13}
     ]}
   ]}],
+  ['perris_hake',{name:'Perris Hake',file:'perris-gear.glb',center:[0,1.615,.166],span:1.926,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Black crest'},
+      {id:'pen',name:'Crest pen',hp:4,damage:1,speed:0.124,weight:3},
+      {id:'writ',name:'Brass writ',hp:12,damage:2,speed:-0.09,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Bailiff’s coat'},
+      {id:'coin',name:'Water pennies',hp:8,damage:1,speed:0.133,weight:7},
+      {id:'roll',name:'Rent books',hp:23,damage:1,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'rule',name:'Waterlines',hp:2,damage:3,speed:0.051,weight:4},
+      {id:'lens',name:'Reading lenses',hp:5,damage:6,speed:-0.134,weight:12}
+    ]}
+  ]}],
+  ['etty_glasswick',{name:'Etty Glasswick',file:'etty-gear.glb',center:[0,1.502,.112],span:1.873,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'White star'},
+      {id:'coal',name:'Ember pins',hp:4,damage:1,speed:0.127,weight:3},
+      {id:'fire',name:'Fire screen',hp:11,damage:1,speed:-0.085,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Hide bib'},
+      {id:'bubbles',name:'Glass bubbles',hp:8,damage:1,speed:0.138,weight:7},
+      {id:'voice',name:'Voice bottles',hp:23,damage:2,speed:-0.189,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'rod',name:'Glass canes',hp:2,damage:3,speed:0.059,weight:4},
+      {id:'stamp',name:'Maker’s stamps',hp:5,damage:6,speed:-0.137,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

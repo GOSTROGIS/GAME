@@ -1092,3 +1092,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Kora Path](../../../docs/animation/kora-path.gif) | korapath.py | Head and Staff |
 | [Marn Upland](../../../docs/animation/marn-upland.gif) | marnupland.py | Head and Stone |
+
+### The glass accounts
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Perris Hake](../../../docs/animation/perris-hake.gif) | perris.py | Head and Book |
+| [Etty Glasswick](../../../docs/animation/etty-glasswick.gif) | etty.py | Head and Pipe |

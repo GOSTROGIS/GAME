@@ -3475,6 +3475,17 @@
       "Yield": 82
     }
   },
+  "79a338d160b27728e7656ebf9384ee93f0a5ce8dbadb337d0cc3895e7f56b5bf": {
+    "key": "register/etty_glasswick",
+    "frames": {
+      "Idle": 114,
+      "Move": 42,
+      "Attack": 82,
+      "Hit": 22,
+      "Victory": 94,
+      "Yield": 73
+    }
+  },
   "890f948cfc9c6aa3f721a1d62390336c1b9cf6812b3b8be42cbae1e1287329ec": {
     "key": "register/ferran_wheal",
     "frames": {
@@ -3770,6 +3781,17 @@
       "Hit": 24,
       "Victory": 78,
       "Yield": 68
+    }
+  },
+  "2bd58ac1c0efbbfc0fd80f7a89b61d8eef017dcaca09a3455dfbde8de7e059dd": {
+    "key": "register/perris_hake",
+    "frames": {
+      "Idle": 124,
+      "Move": 46,
+      "Attack": 94,
+      "Hit": 24,
+      "Victory": 93,
+      "Yield": 83
     }
   },
   "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe": {

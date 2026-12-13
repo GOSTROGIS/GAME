@@ -684,6 +684,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-kora-path.jpg) · [Player views](yard-kora-path-players.jpg)
 
+## The glass accounts
+
+[Perris Hake](animation/perris-hake.gif) · Step wide of the rising water as the pages open on frame 51.
+
+[Etty Glasswick](animation/etty-glasswick.gif) · Step aside when Etty sights along the pipe on frame 43.
+
+[Impact frames](yard-perris-hake.jpg) · [Player views](yard-perris-hake-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

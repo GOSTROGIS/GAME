@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "etty_glasswick": (114, 42, 82, 22, 94, 73),
+    "perris_hake": (124, 46, 94, 24, 93, 83),
     "marn_upland": (132, 46, 88, 26, 104, 84),
     "kora_path": (108, 38, 76, 22, 92, 72),
     "isca_peat": (116, 48, 89, 24, 101, 84),
@@ -390,6 +392,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "etty_glasswick",
+    "perris_hake",
     "marn_upland",
     "kora_path",
     "isca_peat",
@@ -766,6 +770,8 @@ else:
 
 
 grips = {
+    "etty_glasswick": [("Hand.-1", "Pipe"), ("Hand.1", "Flask")],
+    "perris_hake": [("Hand.-1", "Book")],
     "kora_path": [("Hand.-1", "Staff")],
     "marn_upland": [("Hand.-1", "Stone")],
     "brother_iven": [("Hand.1", "Coffer")],
@@ -1447,6 +1453,81 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "etty_glasswick":
+        assert "neutral_bone" not in rig.pose.bones
+
+        def glass(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for parent, child in [
+            ("Hand.-1", "Pipe"),
+            ("Pipe", "Bell mouth"),
+            ("Hand.1", "Flask"),
+        ]:
+            local = np.linalg.inv(glass(parent)) @ glass(child)
+            assert abs(local - local[0]).max() < 0.0001
+        start = glass("Pipe")[:, :3, 3]
+        axis = glass("Bell mouth")[:, :3, 3] - start
+        rel = glass("Flask")[:, :3, 3] - start
+        t = np.clip(np.sum(rel * axis, axis=1) / (1.322**2), -0.294, 1)
+        gap = np.linalg.norm(rel - t[:, None] * axis, axis=1)
+        assert gap.min() > 0.104, (name, gap.min(), gap.argmin())
+        shoulder = np.linalg.inv(glass("Chest")) @ glass("Arm.-1")
+        reach = np.linalg.norm(shoulder[:, :3, 3] - shoulder[0, :3, 3], axis=1)
+        assert reach.max() < 0.0001
+        if name == "Attack":
+            for side in (-1, 1):
+                foot = glass(f"Boot.{side}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            bell = glass("Bell mouth")[:, :3, 3]
+            assert abs(bell[43] - [0, -2.14, 1.21]).max() < 0.0001, bell[43]
+            assert bell[:, 1].argmin() == 43
+            assert bell[27, 1] > -1.82 and bell[59, 1] > -1.82
+
+    if actor == "perris_hake":
+
+        def registry(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for parent, child in (
+            [("Hand.-1", "Book"), ("Chest", "Keys")]
+            + [("Keys", f"Key.{i}") for i in range(3)]
+            + [("Book", f"Page.{i}") for i in range(6)]
+        ):
+            local = np.linalg.inv(registry(parent)) @ registry(child)
+            assert abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.0001
+            if child == "Book":
+                assert abs(local - local[0]).max() < 0.0001
+        if name == "Attack":
+            for side in (-1, 1):
+                foot = registry(f"Boot.{side}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            spread = np.linalg.inv(registry("Page.0")) @ registry("Page.5")
+            assert (
+                spread[0, 1, 1] > 0.99
+                and spread[51, 1, 1] < -0.77
+                and spread[-1, 1, 1] > 0.99
+            )
+        for i in range(11):
+            jet = registry(f"Surge.{i}")
+            scale = np.linalg.norm(jet[:, :3, 0], axis=1)
+            if name == "Attack":
+                delay = abs(i - 5)
+                assert (
+                    scale[34 + delay] < 0.001
+                    and scale[51 + delay] > 0.999
+                    and scale[63 + delay] < 0.001
+                )
+                assert (
+                    abs(
+                        jet[51 + delay, :3, 3]
+                        - [(i - 5) * 0.119, -2.23 + 0.041 * delay, 0.69]
+                    ).max()
+                    < 0.0001
+                )
+            else:
+                assert scale.max() < 0.001
 
     if actor == "marn_upland":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

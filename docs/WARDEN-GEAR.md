@@ -538,6 +538,18 @@ Marn returns a stone to every grave he can find. The ones he carries are still w
 
 ![Marn Upland in both sets from the front and back, attacking and moving](marn-gear.jpg)
 
+### [Perris Hake](https://gostrogis.github.io/GAME/fight/?player=perris_hake&opponent=knucklelatch)
+
+The waterline in Perris’s rent book runs through the name of the bride. Below it she made him write his own. Pen, pennies and waterlines add 14 health and 5 damage at 14 load. Writ, books and lenses weigh 46.
+
+![Perris Hake in both sets from the front and back, attacking and moving](perris-gear.jpg)
+
+### [Etty Glasswick](https://gostrogis.github.io/GAME/fight/?player=etty_glasswick&opponent=knucklelatch)
+
+Etty turns a bottle until the last bubble meets her ear. The foreman’s voice always stops at the same sum. Pins, bubbles and canes add 14 health and 5 damage at 14 load. Screen, bottles and stamps weigh 46.
+
+![Etty Glasswick in both sets from the front and back, attacking and moving](etty-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

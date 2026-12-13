@@ -2783,6 +2783,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "perris_hake":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.342, 0.161, (0, -0.071, 1.076), 2.332),
+                    (-1.431, 0.16, (0, -0.071, 1.076), 2.373),
+                    (2.758, 0.22, (0, -0.071, 1.076), 2.411),
+                    (0.406, 0.242, (0, -0.071, 1.076), 2.394),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "etty_glasswick":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.342, 0.161, (0, -0.082, 1.11), 2.422),
+                    (-1.431, 0.16, (0, -0.082, 1.148), 2.546),
+                    (2.758, 0.22, (0, -0.082, 1.148), 2.567),
+                    (0.406, 0.242, (0, -0.082, 1.076), 2.396),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

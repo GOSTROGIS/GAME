@@ -7447,6 +7447,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/perris_hake": {
+      "model": "work/actor-drafts/register/perris_hake/courtyard/model.glb",
+      "sha256": "2bd58ac1c0efbbfc0fd80f7a89b61d8eef017dcaca09a3455dfbde8de7e059dd",
+      "bytes": 8412164,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/etty_glasswick": {
+      "model": "work/actor-drafts/register/etty_glasswick/courtyard/model.glb",
+      "sha256": "79a338d160b27728e7656ebf9384ee93f0a5ce8dbadb337d0cc3895e7f56b5bf",
+      "bytes": 8079992,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }
