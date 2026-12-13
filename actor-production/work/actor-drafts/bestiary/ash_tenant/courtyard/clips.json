@@ -1,0 +1,50 @@
+{
+  "sha256": "1eed0750aa389614bda7804a18dbd72c9b282bd975b9223162a099b354a0653f",
+  "joint": "Door",
+  "stats": {
+    "Attack": [
+      11327,
+      12064,
+      11488,
+      9490
+    ],
+    "Hit": [
+      9891,
+      9799,
+      9434,
+      8563
+    ],
+    "Idle": [
+      8567,
+      8445,
+      8641,
+      8608
+    ],
+    "Move": [
+      9861,
+      11645,
+      11171,
+      10882
+    ],
+    "Victory": [
+      8747,
+      10013,
+      10188,
+      9054
+    ],
+    "Yield": [
+      9406,
+      11029,
+      11587,
+      11768
+    ]
+  },
+  "bones": 22,
+  "meshes": 8,
+  "sampledVertices": 19941,
+  "movedVertices": 1437,
+  "peakTravelInModelDiagonals": 0.05865891566329528,
+  "changedPixels": 1626,
+  "modelPixels": 11889,
+  "animationClips": 6
+}
