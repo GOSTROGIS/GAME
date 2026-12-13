@@ -762,6 +762,12 @@ Nine children in Cinderward can sing the tune Reva used at feeding time. The hos
 
 The mistress of the Widows of the Ninth Mile keeps a place for her missing husband. Thirty strangers have eaten from his bowl. One returned with a ticket for the first ship Bessie Surl lost, and the broth at the Ninth Mile has stayed hot ever since. When Dolly draws the bowl to her heart, step to either side. Both hands press forward on frame 45. The ticket and keys follow.
 
+## The Buried Pear
+
+[Ulla Spadeley](animation/ulla-spadeley.gif) · [Four views](../site/model-catalog/views/register-ulla_spadeley.webp) · [Face study](ulla-spadeley-face.jpg)
+
+The Choir Beneath the Roots gave Ulla the pruning rights after she spared a pear that called her mother. Now the bakers find the prints of small fingers in their loaves, and Maela Voss has sent Ulla the crust of the first one. Cross the furrow when Ulla raises the pear. Her horn spade reaches the end of the stroke on frame 38.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

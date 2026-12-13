@@ -1,5 +1,5 @@
 {
-  "revision": "6f1d98c49520bdbce05e9a56020398434d220217",
+  "revision": "d10c1d30eaff6da9e2ee6b462e55acc2d5066c5e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7545,6 +7545,17 @@
       "studio": {
         "commit": "6f1d98c49520bdbce05e9a56020398434d220217",
         "timestamp": 1797195184
+      }
+    },
+    "register/ulla_spadeley": {
+      "model": "work/actor-drafts/register/ulla_spadeley/courtyard/model.glb",
+      "sha256": "c1df441ee92baf6a3140b5d986639103225725ff0eaa4fb84c5e5662058507dd",
+      "bytes": 13214348,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "d10c1d30eaff6da9e2ee6b462e55acc2d5066c5e",
+        "timestamp": 1797195219
       }
     }
   }

@@ -4069,6 +4069,17 @@
       "Yield": 76
     }
   },
+  "c1df441ee92baf6a3140b5d986639103225725ff0eaa4fb84c5e5662058507dd": {
+    "key": "register/ulla_spadeley",
+    "frames": {
+      "Idle": 112,
+      "Move": 44,
+      "Attack": 74,
+      "Hit": 24,
+      "Victory": 90,
+      "Yield": 78
+    }
+  },
   "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f": {
     "key": "register/vathriel",
     "frames": {

@@ -722,6 +722,11 @@ export const legacyProfiles={
     move:[45, 1.94, 0, 2.24, 'Dolly draws the broth to her heart. Step aside before she presses the hot bowl forward.', .59],
     recovery:.98
   },
+  ulla_spadeley:{
+    group:'register',catalog:'register',register:'root_choir',name:'Ulla Spadeley',region:'Hearthmere Underways',
+    move:[38, 2.30, 0, 2.12, 'Ulla lifts her pear and draws the horn spade back. Step across the amber furrow before it strikes.', .56],
+    recovery:1.04
+  },
   gorse_waylan:{
     group:'register',catalog:'register',register:'pelt_court',name:'Gorse Waylan',region:'Ember Gate',
     move:[37, 2.13, 0, 2.28, 'Gorse draws the cord back. Step aside before the two tens ring together.', .49],

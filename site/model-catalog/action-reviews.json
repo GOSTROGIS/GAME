@@ -2196,5 +2196,19 @@
       "combat": "bb7c96a7f0ebacdd6f746e49e42f5db20a11f94d27f1ced956e32d56727ea6e7"
     },
     "sheetSha256": "7a43a868045d1bb14763cee387e162649ff6830535e08a83908ccc4890faff0f"
+  },
+  "register/ulla_spadeley": {
+    "sha256": "c1df441ee92baf6a3140b5d986639103225725ff0eaa4fb84c5e5662058507dd",
+    "portrait": "site/factions/root_choir/ulla_spadeley.png",
+    "portraitSha256": "c69920be0b91fa238235b2abcef8af425f80dd2ac954e9d5af62eb5f9dff3c73",
+    "silhouette": "Silver plaits fall from an indigo kerchief. A leaf swings above the pear in her palm, opposite a long ash haft with a translucent brown horn blade. The apron carries seven pears on branching roots.",
+    "rear": "A folded kerchief falls to the back of the gathered bodice. Two willow baskets hang from a leather belt above the three scalloped skirts and low boots.",
+    "views": {
+      "study": "ddf0f509e33f5744087cf66fe90568d4c80e68d0937910f1a339172795614711",
+      "side": "e609c6784310bce0f598b977373df4b9321a855ff445c5450dfb5ad491d8d112",
+      "rear": "c773bd82519ea7d8d3b461062f44675d76d065cd156bc0f9a1ec3ad883b01dbd",
+      "combat": "c889656ccb976a20fa641542e0f1292b8a3fed293d06cbe14a0520c19b9cff52"
+    },
+    "sheetSha256": "8b53aa8ca3e661be728379153209eec56d28ac2f6cfa05779b7bf98f3084b09a"
   }
 }
