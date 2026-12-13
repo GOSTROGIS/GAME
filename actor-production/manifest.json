@@ -45853,6 +45853,42 @@
     "work/actor-drafts/register/jamb_lizard/courtyard/submission.json": {
       "bytes": 766,
       "sha256": "fae5b5f278b6a100d23ff8385799eac98e609baa8f02779b87daeadfb35e7cc1"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/model.glb": {
+      "bytes": 12233380,
+      "sha256": "3b4040dd2f2eb30b8166db8967fb08fbcbdbdaa48284430d53a3a0c8ba9f4818"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/review.json": {
+      "bytes": 328,
+      "sha256": "e0f5aeef7c0e9e9debbdc5e63063d2bd0b83fb19a7daa772eeca8d44f7f17946"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "ae757feb5a6d0ea6a265fe02694aec71be459e1f83c0bd656b8356e291915a9c"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "53a7b9fee1aa7eb4bca0516df46cb67b61e40715c6577e6a058b7122e82a321d"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/front.webp": {
+      "bytes": 85914,
+      "sha256": "69f5989b82a5b3b4d434617172b912190776b9e5ea8ad9d70e762b47379ccb61"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/side.webp": {
+      "bytes": 62754,
+      "sha256": "e3b9f3abc5dd344c67ee2a86615498778e9dec68c008023facd41b8f93a6e646"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/rear.webp": {
+      "bytes": 73398,
+      "sha256": "26f34ccc110fb8076ae91bc0c1d3229af5225be5ddfc47e72426cfd6a9c3a870"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/combat.webp": {
+      "bytes": 78350,
+      "sha256": "2d849253a8659a10d583ce9dea315451e07aca12f6e80a6a2f6afce505486882"
+    },
+    "work/actor-drafts/register/the_lodger_in_brass/courtyard/submission.json": {
+      "bytes": 795,
+      "sha256": "a351fc2dbd32575fed99f491466d09da121a7972c59f8358e179d2f7447c5c51"
     }
   }
 }
