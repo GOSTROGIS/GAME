@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "hobb_marr_shade_driver": (116, 40, 70, 22, 94, 78),
+    "minn_ash_public_route_witness": (104, 40, 76, 22, 78, 68),
     "bel_surn": (96, 40, 84, 22, 88, 68),
     "dripping_marten": (96, 28, 62, 18, 72, 56),
     "pritch_glass": (104, 32, 76, 22, 74, 58),
@@ -294,6 +296,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "hobb_marr_shade_driver",
+    "minn_ash_public_route_witness",
     "bel_surn",
     "dripping_marten",
     "vellin_the_unwritten",
@@ -574,6 +578,7 @@ else:
 
 
 grips = {
+    "hobb_marr_shade_driver": [("Hand.-1", "Wheel"), ("Hand.1", "Wheel")],
     "bel_surn": [("Hand.-1", "Taper"), ("Hand.1", "Pan")],
     "vellin_the_unwritten": [("Hand.-1", "Chalk"), ("Hand.1", "Compass")],
     "pritch_glass": [("Hand.-1", "Implement"), ("Hand.1", "Strap"), ("Chest", "Pack")],
@@ -4685,3 +4690,56 @@ for name, count in timings.items():
             assert width[46] < 0.001 and width[51] > 0.99 and width[62] < 0.001
             assert abs(surge[51, 1, 3] + 1.696) < 0.001
             assert frames[51]["Spark"][7] < -0.86
+
+    if actor == "hobb_marr_shade_driver":
+        for f in frames:
+            assert min(abs(f[f"Boot.{side}"][11] - 0.105) for side in (-1, 1)) < 1e-4
+            for side in (-1, 1):
+                forearm = f"Forearm.{side}"
+                transform = (
+                    rig.data.bones[forearm].matrix_local.inverted()
+                    @ rig.data.bones[f"Hand.{side}"].matrix_local
+                )
+                end = np.array(f[forearm]).reshape(4, 4) @ np.array(transform)[:, 3]
+                hand = np.array(f[f"Hand.{side}"]).reshape(4, 4)[:, 3]
+                assert np.max(np.abs(end - hand)) < 1e-4, (name, side, end, hand)
+        if name == "Attack":
+            hub = np.array([f["Hub"] for f in frames]).reshape(-1, 4, 4)
+            print("HUB", np.argmin(hub[:, 1, 3]), hub[36, :, 3])
+            assert np.argmin(hub[:, 1, 3]) == 36
+            assert abs(hub[36, 0, 3]) < 0.01 and hub[36, 1, 3] < -1.32
+            assert all(f"Tail.{j}" in moving for j in range(7))
+
+    if actor == "minn_ash_public_route_witness":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        carrier = track("Frame")
+        assert np.max(abs(track("Hand.-1") - track("Hand.-1")[0])) < 0.0001
+        for n, r in [("Wheel.1", 0.441), ("Wheel.-1", 0.441), ("Caster", 0.147)]:
+            wheel = np.linalg.inv(carrier) @ track(n)
+            assert np.max(abs(wheel[:, :3, 3] - wheel[0, :3, 3])) < 0.0001
+            delta = np.linalg.inv(wheel[:-1]) @ wheel[1:]
+            steps = np.arccos(
+                np.clip((np.trace(delta[:, :3, :3], axis1=1, axis2=2) - 1) * 0.5, -1, 1)
+            )
+            if name == "Move":
+                assert np.max(abs(steps * r - 2 * np.pi * 0.441 / 40)) < 0.0001
+            else:
+                assert np.max(abs(wheel - wheel[0])) < 0.0001
+        cords = np.stack([track(f"Cord.{j}")[:, :3, 3] for j in range(13)], axis=1)
+        assert (
+            np.max(np.ptp(np.linalg.norm(np.diff(cords, axis=1), axis=2), axis=0))
+            < 0.0001
+        )
+        assert np.max(abs(cords[:, 0] - cords[:, 12])) < 0.0001
+        grip = np.linalg.inv(track("Hand.1")) @ track("Cord.0")
+        assert np.max(abs(grip[:, :3, 3] - grip[0, :3, 3])) < 0.0001
+        if name == "Attack":
+            for j in (-1, 1):
+                boot = track(f"Boot.{j}")
+                assert np.max(abs(boot - boot[0])) < 0.0001
+            assert np.linalg.norm(track("Burn")[24, :3, 0]) > 1.41
+            line = cords[:, 6, :2] @ np.array([0.292371705, -0.956304756])
+            assert line.argmax() == 46 and 1.78 < line[46] < 1.84

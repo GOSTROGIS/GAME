@@ -1,5 +1,5 @@
 {
-  "revision": "c78458d5daae9355bb5707d79ef2ccfac171de73",
+  "revision": "4dc3f0b18ddebf19b3625079990c84a2ea92ed14",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -870,14 +870,14 @@
       "candidatePortrait": true
     },
     "cast/hobb_marr_shade_driver": {
-      "model": "work/actor-drafts/cast/hobb_marr_shade_driver/hobb-marr-shade-driver-cast-rig.glb",
-      "sha256": "d7cc05ce8e5b05517e191967b3a63d6bfb15f2dc4a8fad997a2bb42310dc6d99",
-      "bytes": 6032540,
+      "model": "work/actor-drafts/cast/hobb_marr_shade_driver/courtyard/model.glb",
+      "sha256": "fe55d52abb856c6bad113147858bf804739a653111febc53449a0b8525695a66",
+      "bytes": 14545020,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955848,
-        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
+        "commit": "4dc3f0b18ddebf19b3625079990c84a2ea92ed14",
+        "timestamp": 1797125782
       }
     },
     "cast/tima_vale_twice_born": {
@@ -1258,14 +1258,14 @@
       "candidatePortrait": true
     },
     "cast/minn_ash_public_route_witness": {
-      "model": "work/actor-drafts/cast/minn_ash_public_route_witness/landmark-rig.glb",
-      "sha256": "e874f41feedfe6c91e2ddc17c43c72e860c5c11a732ad653e571143318b6bd61",
-      "bytes": 6929364,
+      "model": "work/actor-drafts/cast/minn_ash_public_route_witness/courtyard/model.glb",
+      "sha256": "87a3e9d314e0640776dc659f4674e5a7c0e289238ccc9e3421557966f8a383fd",
+      "bytes": 6759320,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "4dc3f0b18ddebf19b3625079990c84a2ea92ed14",
+        "timestamp": 1797125782
       },
       "candidatePortrait": true
     },
@@ -5109,15 +5109,14 @@
     },
     "cast/etta_gorse": {
       "model": "work/actor-drafts/cast/etta_gorse/etta-gorse.glb",
-      "bytes": 7963880,
-      "sha256": "94bfa741873dcc4fc2fb82a4aeff7ba14661415d41128e7eb46fe02cbae2a37f",
+      "bytes": 9724504,
+      "sha256": "c05c3307ec5fe63657f5d261148b0976cb85337007c14280e558d1ea9a98d73b",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "41e717da5980b15c6efe82061856d984bda60ccb",
-        "timestamp": 1797091764
-      },
-      "archiveRevision": "41e717da5980b15c6efe82061856d984bda60ccb"
+        "commit": "4dc3f0b18ddebf19b3625079990c84a2ea92ed14",
+        "timestamp": 1797125782
+      }
     },
     "cast/lev_mote": {
       "model": "work/actor-drafts/cast/lev_mote/lev-mote.glb",
@@ -5558,7 +5557,8 @@
       "studio": {
         "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
         "timestamp": 1797098605
-      }
+      },
+      "archiveRevision": "284f0d98b526cd06b5e633612d4b0e648ef6e137"
     },
     "bestiary/organ_pipe_viper": {
       "model": "work/actor-drafts/bestiary/organ_pipe_viper/organ-pipe-viper.glb",

@@ -310,8 +310,11 @@ profile(
     V(),
     [
         (1.351, 0.126, 0.13, 0),
-        (1.459, 0.076, 0.076, -0.02),
-        (1.563, 0.071, 0.07, -0.031),
+        (1.456, 0.072, 0.074, -0.019),
+        (1.48, 0.067, 0.068, -0.022),
+        (1.503, 0.066, 0.069, -0.022),
+        (1.527, 0.063, 0.068, -0.021),
+        (1.556, 0.068, 0.068, -0.028),
         (1.589, 0.068, 0.068, -0.033),
     ],
     front,
@@ -553,7 +556,7 @@ for i in range(3):
             (
                 r * sin(a),
                 -0.019 - r * cos(a),
-                1.367 + 0.027 * i + 0.056 * v - 0.038 * cos(a) + 0.014 * sin(a * 3 + i),
+                1.37 + 0.031 * i + 0.063 * v - 0.035 * cos(a) + 0.014 * sin(a * 3 + i),
             )
         )
 
@@ -680,13 +683,21 @@ jaw = [
 def jowl(u, v):
     p = vs[jaw[round(u * 22)]]
     a = (u - 0.5) * pi
-    end = local(0.082 * sin(a), 0.028 - 0.037 * cos(a), -0.089 + 0.061 * abs(sin(a)))
-    return p.lerp(end, v) - Z * (0.011 * sin(pi * v))
+    end = local(0.063 * sin(a), 0.011 - 0.037 * cos(a), -0.096 + 0.034 * abs(sin(a)))
+    return p.lerp(end, v) - turn @ V((-0.005 * sin(a), 0.005 * cos(a), 0.009)) * sin(
+        pi * v
+    )
 
 
-cloth(
-    "Lower cheek", jowl, 22, 9, front, lambda u, v: (326 + 4 * sin(4 * u), 68 + 4 * v)
-)
+# Curl back under the chin with the winding of the original face.
+# Sample just inside the cheek to keep the source's edge shadow from
+# being stretched across the underside of the jaw.
+def cheek_dye(u, v):
+    cell = lm[jaw[round(22 * (1 - u))]]
+    return ((1 - v) * cell.x * 627 + v * 328, (1 - v) * cell.y * 627 + v * 71)
+
+
+cloth("Lower cheek", lambda u, v: jowl(1 - u, v), 22, 11, front, cheek_dye)
 lip = material("Lid rose", (0.227, 0.086, 0.066))
 for s in (-1, 1):
 
@@ -727,10 +738,33 @@ for s in (-1, 1):
 # the tied kerchief. Round the upper lid to follow each measured orbit.
 for i in (33, 133, 263, 362):
     mesh.vertices[i].co -= turn @ (Y * (0.0069 if i in (33, 133) else 0.0066))
-b.eyes(mesh, gaze=0.465, opening=0.00387)
+b.eyes(mesh, gaze=0.505, opening=0.00348)
+# The upper lid covers part of the limbus. Keep just a pin of light
+# on its surface, visible from the left and right approach.
+for eye_part in bpy.context.scene.objects:
+    if eye_part.type != "MESH" or not eye_part.name.startswith(
+        ("Catchlight", "Lash charcoal", "Hazel")
+    ):
+        continue
+    center = sum((v.co for v in eye_part.data.vertices), V()) / len(
+        eye_part.data.vertices
+    )
+    scale = (
+        0.818
+        if eye_part.name.startswith("Catchlight")
+        else 1.095 if eye_part.name.startswith("Hazel") else 1.159
+    )
+    for v in eye_part.data.vertices:
+        d = turn.inverted() @ (v.co - center)
+        d.x *= scale
+        if scale < 1:
+            d.z *= scale
+        v.co = center + turn @ d
+    eye_part.data.materials[0].roughness = 0.904
+
 for mat in bpy.data.materials:
     if mat.name.startswith("Warm sclera"):
-        mat.diffuse_color = (0.296, 0.231, 0.179, 1)
+        mat.diffuse_color = (0.237, 0.185, 0.14, 1)
 chestnut = material("Chestnut", (0.051, 0.024, 0.016))
 copper = material("Copper", (0.119, 0.069, 0.039))
 for s in (-1, 1):
@@ -780,21 +814,95 @@ for i in range(66):
     b.tube(
         "Wisp",
         curl,
-        lambda t: 0.0036 * (1 - t * t) + 0.00036,
+        lambda t: 0.0024 * (1 - t * t) + 0.00029,
         chestnut if i % 4 else copper,
         27,
     )
-for j in range(8):
-    b.tube(
-        "Stray hair",
-        lambda t: local(
-            -0.064 + 0.139 * t,
-            -0.081 - 0.013 * sin(15 * t + j * 0.471),
-            0.049 + 0.026 * sin(pi * t) + 0.009 * sin(9 * t + j * 0.4),
-        ),
-        lambda t: 0.0025 * sin(pi * t),
-        chestnut,
-        32,
+# The damp strands gather under the kerchief, catching the wind where
+# it opens behind her left ear. Work in the skull frame so the
+# wisps keep their clearance during the downward fork swing.
+chestnut.roughness = 0.911
+copper.roughness = 0.867
+charcoal = material("Smoked roots", (0.024, 0.012, 0.01))
+charcoal.roughness = 0.92
+breeze = Random(529)
+
+
+def stray(group, points, width, phase, shade, bend):
+    def path(t):
+        n = len(points) - 1
+        i = max(0, min(n - 1, int(t * n)))
+        v = t * n - i
+        a, p, q, d = (
+            points[max(0, i - 1)],
+            points[i],
+            points[i + 1],
+            points[min(n, i + 2)],
+        )
+        u = 0.5 * (
+            2 * p
+            + (q - a) * v
+            + (2 * a - 5 * p + 4 * q - d) * v**2
+            + (3 * p - a - 3 * q + d) * v**3
+        )
+        k = phase + 14 * t
+        return u + turn @ V((cos(k), sin(k), cos(k * 1.314))) * bend * (0.19 + 0.67 * t)
+
+    b.tube(group, path, lambda t: width * (1 - 0.976 * t**1.63), shade, 26)
+
+
+for s in (-1, 1):
+    for j in range(19):
+        v = j / 18
+        phase = breeze.uniform(0, tau)
+        shade = breeze.choice((charcoal, chestnut, chestnut, copper))
+        stray(
+            "Smoke curl",
+            [
+                local(0.023 * s, -0.063, 0.089),
+                local(s * (0.036 + 0.019 * v), -0.092, 0.075 + 0.011 * v),
+                local(s * 0.069, -0.077, 0.049 + 0.029 * v),
+                local(s * 0.094, -0.054, 0.051),
+                local(s * 0.115, -0.048, 0.021 + 0.022 * v),
+                local(s * (0.116 + 0.019 * v), -0.033, -0.013 - 0.051 * v),
+            ],
+            0.0011 + 0.00138 * sin(pi * v),
+            phase,
+            shade,
+            0.016,
+        )
+    for j in range(24):
+        v = j / 23
+        phase = breeze.uniform(0, tau)
+        stray(
+            "Temple wave",
+            [
+                local(0.048 * s, -0.074, 0.068),
+                local(0.076 * s, -0.071, 0.044),
+                local(0.095 * s, -0.053, 0.021),
+                local(0.087 * s, -0.041, -0.009),
+                local((0.081 + 0.016 * v) * s, -0.044, -0.034 - 0.039 * v),
+            ],
+            0.0012 + 0.0013 * sin(pi * v),
+            phase,
+            chestnut if j % 4 else charcoal,
+            0.009,
+        )
+for j in range(12):
+    v = j / 11
+    stray(
+        "Part",
+        [
+            local(-0.051, -0.059, 0.079),
+            local(-0.031, -0.09, 0.084),
+            local(-0.016 + 0.034 * v, -0.098, 0.073),
+            local(0.047, -0.085, 0.049 + 0.015 * v),
+            local(0.079, -0.068, 0.036 + 0.021 * v),
+        ],
+        0.00115 + 0.0009 * sin(pi * v),
+        v * 6,
+        chestnut if j % 3 else charcoal,
+        0.009,
     )
 # Gathered marsh-green kerchief, biased so the knot stands clear of
 # the silhouette when seen from the front.
@@ -810,7 +918,7 @@ def wrap(u, v):
     return local(
         w * sin(a) - 0.021 * v,
         0.047 - 0.997 * w * cos(a),
-        0.013 + 0.061 * cos(a) * cos(v * pi * 0.5) + 0.141 * sin(v * pi * 0.5),
+        0.013 + 0.071 * cos(a) * cos(v * pi * 0.5) + 0.141 * sin(v * pi * 0.5),
     )
 
 
@@ -818,12 +926,15 @@ def cloth_dye(u, v):
     return (332 + 24 * sin(6 * u), 47 - 28 * v + 6 * sin(4 * u))
 
 
-cloth("Kerchief", wrap, 73, 28, back, cloth_dye)
+kerchief = back.copy()
+kerchief.name = "Smoke-dark linen"
+kerchief.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.929
+cloth("Kerchief", wrap, 73, 28, kerchief, cloth_dye)
 for j in range(3):
     b.tube(
         "Kerchief seam",
         lambda t: wrap(t, 0.023 * j),
-        lambda t: 0.0038,
+        lambda t: 0.0029,
         reed if j == 1 else moss,
         93,
     )
@@ -851,6 +962,23 @@ for i in range(3):
         )
 
     cloth("Short tail", end, 15, 20, back, lambda u, v: (349 + 18 * u, 61 + 33 * v))
+for i in range(27):
+    phase = breeze.uniform(0, tau)
+    v = i / 26
+    stray(
+        "Bed of knot",
+        [
+            knot + Z * 0.026,
+            knot + Z * 0.061 - X * 0.029 + Y * 0.021,
+            knot + Y * 0.057 - Z * 0.009 - X * 0.052,
+            knot + Y * 0.049 - X * 0.038 - Z * 0.056,
+            knot + Y * 0.081 - Z * (0.066 + 0.047 * v),
+        ],
+        0.00179,
+        phase,
+        charcoal if i % 2 else chestnut,
+        0.018,
+    )
 b.bone = "Tail"
 for s in (-1, 1):
 

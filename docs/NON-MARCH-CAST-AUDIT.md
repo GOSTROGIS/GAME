@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 5 · Still open 133. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 7 · Still open 131. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -213,3 +213,5 @@ Original findings 138 · Reviewed replacements 5 · Still open 133. Select a nam
 | [origins/starved_seer](../site/model-catalog/views/origins-starved_seer.webp) | P0 | [`d95203c20f`](animation/starved-seer.gif) | The small lens at his chest repeats the ring on the fork. The lower lids and the deep folds of his scarf are visible over his hand. Split locks fall onto a scalloped collar. The cloak tapers towards a torn edge at the calves. From the side the lens hangs clear of the belt. |
 | [cast/pritch_glass](../site/model-catalog/views/cast-pritch_glass.webp) | P0 | [`30389b379e`](animation/pritch-glass.gif) | Brass goggles sit above the furrowed brow. One fist holds the strap, the other the curved tool. A row of phials hangs above the split coat. Blue grey glass samples rise through brass sleeves at different angles above the woven pack. The roll strapped along the side clears the hem. |
 | [cast/vellin_the_unwritten](../site/model-catalog/views/cast-vellin_the_unwritten.webp) | P0 | [`7f295d13cf`](animation/vellin-the-unwritten.gif) | The brass compass stands open in the left hand and a line of chalk curves above the right. Scrolls hang at two heights across a mended coat. A tipped wooden frame crosses the leather back straps. Its split corners and a few strands of cloth project above the shoulders. The dark panels fall clear of the boots. |
+| [cast/hobb_marr_shade_driver](../site/model-catalog/views/cast-hobb_marr_shade_driver.webp) | P0 | [`fe55d52abb`](animation/hobb-marr-shade-driver.gif) | Two bare hands grip a single weathered rim. Short dark hairs trace the chin below a stitched cap. Long open spokes show clear ground through the wheel. The rim remains upright in profile while the bent forearms run forward to meet it. A dark scarf drops along the shoulder above the flared tails. |
+| [cast/minn_ash_public_route_witness](../site/model-catalog/views/cast-minn_ash_public_route_witness.webp) | P0 | [`87a3e9d314`](animation/minn-ash-public-route-witness.gif) | A hanging loop of brass links echoes the light on the chair. Her cropped cape falls clear of the satchels and both of her hands. The chair has a complete rim on each side, fine spokes, a turning front caster and separate footplates. A strapped pouch sits below a padded back roll. |

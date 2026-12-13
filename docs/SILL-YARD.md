@@ -300,6 +300,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-dripping-marten.jpg) · [Player views](yard-dripping-marten-players.jpg)
 
+## The wheel and the road
+
+[Hobb Marr](animation/hobb-marr-shade-driver.gif) · The wheel rocks back between both hands. Leave its path before the shove on frame 36.
+
+[Minn Ash](animation/minn-ash-public-route-witness.gif) · The lantern lights the turning cord. Cross the slack before it draws taut on frame 46.
+
+[Impact frames](yard-hobb-marr-shade-driver.jpg) · [Player views](yard-hobb-marr-shade-driver-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

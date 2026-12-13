@@ -91,6 +91,40 @@ export const fittings=new Map([
       {id:'plumb',name:'Plumb cuffs',hp:3,damage:5,speed:-0.11,weight:12}
     ]}
   ]}],
+  ['hobb_marr_shade_driver',{name:'Hobb Marr',file:'hobb-gear.glb',center:[0,1.329,.462],span:1.476,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Road cap'},
+      {id:'badge',name:'Driver’s badge',hp:5,speed:0.114,weight:4},
+      {id:'hood',name:'Storm hood',hp:11,damage:2,speed:-0.069,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Patched coat'},
+      {id:'route',name:'Route fringe',hp:7,speed:0.137,weight:7},
+      {id:'axle',name:'Axle guards',hp:19,damage:2,speed:-0.193,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Leather cuffs'},
+      {id:'tickets',name:'Fare sleeves',hp:1,damage:3,speed:0.042,weight:3},
+      {id:'clamp',name:'Wheel clamps',hp:6,damage:4,speed:-0.113,weight:12}
+    ]}
+  ]}],
+  ['minn_ash_public_route_witness',{name:'Minn Ash',file:'minn-gear.glb',center:[0,1.776,.039],span:1.811,yaw:Math.PI*17/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose hair'},
+      {id:'lantern',name:'Ferry light',hp:4,damage:1,speed:0.089,weight:3},
+      {id:'canopy',name:'Witness canopy',hp:10,damage:3,speed:-0.077,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Frayed cape'},
+      {id:'hours',name:'Hour ribbons',hp:9,speed:0.147,weight:7},
+      {id:'lamps',name:'Way lamps',hp:23,speed:-0.19,weight:24}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bound gloves'},
+      {id:'cord',name:'Bell pulls',damage:3,speed:0.056,weight:4},
+      {id:'lens',name:'Beacon cuffs',hp:4,damage:5,speed:-0.121,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

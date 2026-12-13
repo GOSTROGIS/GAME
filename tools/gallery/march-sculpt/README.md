@@ -754,3 +754,12 @@ These Blender scripts take an output GLB path after `--`.
 | --- | --- | --- |
 | [Dripping Marten](../../../docs/animation/dripping-marten.gif) | marten.py | Head and Wick |
 | [Bel Surn](../../../docs/animation/bel-surn.gif) | bel.py | Head and Spark |
+
+### The wheel and the road
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Hobb Marr](../../../docs/animation/hobb-marr-shade-driver.gif) | hobb.py | Head and Wheel |
+| [Minn Ash](../../../docs/animation/minn-ash-public-route-witness.gif) | minn.py | Head and Cord.6 |

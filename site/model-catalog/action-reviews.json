@@ -642,5 +642,33 @@
       "combat": "37d5f0e340dd7b9e29adbc9f5e51f5932c5a6a80c9f18cd08bd8840f865b9a11"
     },
     "sheetSha256": "591d0ea2fc72a99d3b53eaa03cf85e786b4a23ac9de10cfff9c7898b67ece4db"
+  },
+  "cast/hobb_marr_shade_driver": {
+    "sha256": "fe55d52abb856c6bad113147858bf804739a653111febc53449a0b8525695a66",
+    "portrait": "assets/characters/npcs/remaining-hands/hobb-marr-shade-driver-v1.png",
+    "portraitSha256": "b9fc2968269eec7b07b41bda68ba6364c7ba6b9291dd734b03c657f6004e48b3",
+    "silhouette": "Two bare hands grip a single weathered rim. Short dark hairs trace the chin below a stitched cap. Long open spokes show clear ground through the wheel.",
+    "rear": "The rim remains upright in profile while the bent forearms run forward to meet it. A dark scarf drops along the shoulder above the flared tails.",
+    "views": {
+      "study": "ddb9a6ff3ffa7bb5f11130fed11d59de2d1921be4d45fd9fd3ea192387566a09",
+      "side": "3ad717934fd87f6dd4716bba2d6c3afb34bd3c73eb71d7a12e4fef7b191a3fe8",
+      "rear": "68f4a814b7f1e9b50ec3ba8b7624d6662ac533d453113c8369bb0f1a1a806c9b",
+      "combat": "9e34d7ff4d3223a53ed62f56fa062f690ec1be627028051d33b0cbeaf7eaf76b"
+    },
+    "sheetSha256": "1270134743c8dc1891f10597aeb2e30381f85e3ede2fd1983864df2634cdd8ff"
+  },
+  "cast/minn_ash_public_route_witness": {
+    "sha256": "87a3e9d314e0640776dc659f4674e5a7c0e289238ccc9e3421557966f8a383fd",
+    "portrait": "site/model-catalog/portraits/cast-minn_ash_public_route_witness.webp",
+    "portraitSha256": "df9cb205d1687114143e791399c8e6363ff851fdad1373a88e1ee8398a407a33",
+    "silhouette": "A hanging loop of brass links echoes the light on the chair. Her cropped cape falls clear of the satchels and both of her hands.",
+    "rear": "The chair has a complete rim on each side, fine spokes, a turning front caster and separate footplates. A strapped pouch sits below a padded back roll.",
+    "views": {
+      "study": "ec2de015de9ca6ad69eb950428856231202dd18deb993578a7e7b9a73dd33d85",
+      "side": "179e9a19d554265308e5edc0993d412dc9afe27ab6c55f1031d0afdcab55fdd6",
+      "rear": "fa88b2300b3c504e55193e99a2aa39cd62229b4185eee78a6b4ca2840e2a1d94",
+      "combat": "3dee5a302f1990af5cca740801703cce9ea1503b19ae5982945435fece164357"
+    },
+    "sheetSha256": "79239c8b541f1a849bcd1453e1cdb81ba33736acf6f90aca5cdf539bb9d394a1"
   }
 }

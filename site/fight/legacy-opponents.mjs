@@ -181,6 +181,16 @@ export const legacyProfiles={
     move:[51, 2.68, 0, 2.48, 'A blue taper rises over the bowl. Step away from the doorway before it fills.', .77],
     recovery:1.08
   },
+  hobb_marr_shade_driver:{
+    group:'cast',name:'Hobb Marr',region:'Hearthmere',
+    move:[36, 2.07, 0, 2.12, 'The wheel rocks back. Sidestep before the axle comes forward.', .68],
+    recovery:.85
+  },
+  minn_ash_public_route_witness:{
+    group:'cast',name:'Minn Ash',region:'Nullstreet',
+    move:[46, 2.21, 17, 2.24, 'The lantern lights. Step clear as the cord unwinds.', .51],
+    recovery:.92
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

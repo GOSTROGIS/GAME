@@ -1370,6 +1370,26 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.056 if name != "combat" else 0.11))
             * 3
         )
+    if path.name == "hobb_marr_shade_driver":
+        p = Vector((0.156, -0.466, 0.876) if name == "combat" else (0, -0.34, 0.894))
+        c.data.ortho_scale = 2.22
+        c.location = p + Vector(
+            {
+                "front": (0.12, -3, 0.1),
+                "side": (3, -0.48, 0.36),
+                "rear": (0, 3, 0.36),
+                "combat": (-2.9, -2, 0.41),
+            }[name]
+        )
+    if path.name == "minn_ash_public_route_witness":
+        a = {"front": 0, "side": -1.241, "rear": 3.381, "combat": -0.637}[name]
+        c.data.ortho_scale = 2.754
+        p = Vector((-0.319, -0.082, 1.129))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.098 if name != "combat" else 0.296))
+            * 3
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

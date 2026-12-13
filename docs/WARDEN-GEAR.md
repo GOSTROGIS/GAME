@@ -100,6 +100,18 @@ The plume, map rolls and folding rules add 13 health and 3 damage at 14 load. Me
 
 ![Vellin the Unwritten in both sets from the front and back, attacking and moving](vellin-gear.jpg)
 
+### [Hobb Marr](https://gostrogis.github.io/GAME/fight/?player=hobb_marr_shade_driver&opponent=knucklelatch)
+
+The badge, route fringe and fare sleeves give Hobb 13 extra health and 3 damage at 14 load. Miniature wheels with amber hubs mark his route. The heavier guards keep both elbows free as he turns the rim.
+
+![Hobb Marr in both sets from the front and back, attacking and moving](hobb-gear.jpg)
+
+### [Minn Ash](https://gostrogis.github.io/GAME/fight/?player=minn_ash_public_route_witness&opponent=knucklelatch)
+
+The ferry light, hour ribbons and bell pulls give Minn 13 extra health and 4 damage at 14 load. The canopy, way lamps and beacon cuffs bring the load up to 46. Switch to hour ribbons to save 17 load.
+
+![Minn Ash in both sets from the front and back, attacking and moving](minn-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -1737,7 +1737,7 @@
       "Yield": 56
     }
   },
-  "94bfa741873dcc4fc2fb82a4aeff7ba14661415d41128e7eb46fe02cbae2a37f": {
+  "c05c3307ec5fe63657f5d261148b0976cb85337007c14280e558d1ea9a98d73b": {
     "key": "cast/etta_gorse",
     "frames": {
       "Idle": 88,
@@ -1900,6 +1900,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 59
+    }
+  },
+  "fe55d52abb856c6bad113147858bf804739a653111febc53449a0b8525695a66": {
+    "key": "cast/hobb_marr_shade_driver",
+    "frames": {
+      "Idle": 116,
+      "Move": 40,
+      "Attack": 70,
+      "Hit": 22,
+      "Victory": 94,
+      "Yield": 78
     }
   },
   "e3665a78530a59fd5774e55254eda708a75d40b4438bcaaeb426142696fd08fb": {
@@ -2175,6 +2186,17 @@
       "Hit": 17,
       "Victory": 64,
       "Yield": 46
+    }
+  },
+  "87a3e9d314e0640776dc659f4674e5a7c0e289238ccc9e3421557966f8a383fd": {
+    "key": "cast/minn_ash_public_route_witness",
+    "frames": {
+      "Idle": 104,
+      "Move": 40,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 78,
+      "Yield": 68
     }
   },
   "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8": {
