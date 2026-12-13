@@ -700,6 +700,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-brant-glasswick.jpg) · [Player views](yard-brant-glasswick-players.jpg)
 
+## The cairn and the censer
+
+[Cairn Maggot](animation/cairn-maggot.gif) · The plates compress before the head springs through the inner whorl. Eight planted feet take the strain.
+
+[Censer Bat](animation/censer-bat.gif) · Follow the arc of the hanging censer through the smoke.
+
+[Impact frames](yard-cairn-maggot.jpg) · [Player views](yard-cairn-maggot-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

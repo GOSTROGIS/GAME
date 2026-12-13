@@ -2268,14 +2268,14 @@
       }
     },
     "bestiary/cairn_maggot": {
-      "model": "work/actor-drafts/bestiary/cairn_maggot/rig-draft.glb",
-      "sha256": "57f485e8eb3c7e4099dba70b0982348607cd0f7d9d46a763e17d15bea372f99f",
-      "bytes": 2400828,
+      "model": "work/actor-drafts/bestiary/cairn_maggot/courtyard/model.glb",
+      "sha256": "c2c23188121e823313e945272a35848d2de1d44427da0d057641f8b781101fa9",
+      "bytes": 13186908,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "bestiary/flint_pelt": {
@@ -4259,14 +4259,14 @@
       }
     },
     "bestiary/censer_bat": {
-      "model": "work/actor-drafts/bestiary/censer_bat/censer-bat.glb",
-      "sha256": "9ed92d96a69c3650a01a09e3cdd273be2eb3063a24bb6fe2c4a803e47bef5b36",
-      "bytes": 1806112,
+      "model": "work/actor-drafts/bestiary/censer_bat/courtyard/model.glb",
+      "sha256": "87816211ddbde237c479f32967a66935ee1468685ada039fbdf90a580dde1a52",
+      "bytes": 6167344,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "bestiary/gilt_lamprey": {

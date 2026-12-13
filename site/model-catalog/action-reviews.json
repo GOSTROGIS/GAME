@@ -2042,5 +2042,33 @@
       "combat": "27268217a3d43c38d00f4cfaa7b90133af09edfd6eec705e01b8bbd54ff16d8e"
     },
     "sheetSha256": "6061273e7010d5fdda25c8f190f4be557d3014eb2986cc0edb02e966d404f420"
+  },
+  "bestiary/cairn_maggot": {
+    "sha256": "c2c23188121e823313e945272a35848d2de1d44427da0d057641f8b781101fa9",
+    "portrait": "assets/bestiary/forms/cairn-beasts/cairn-maggot-v1.png",
+    "portraitSha256": "6752885d2f9030de13db41f30a6cfbc9728222a9976c89d2c84a98a76d79f59c",
+    "silhouette": "Amber eyes sit beneath the inner coil of the fractured shale shell.",
+    "rear": "The plated tail narrows to a single dark barb above eight low feet.",
+    "views": {
+      "study": "1e21e93ba377328169f4be8fe2ce907f07b76efcea111e31ab7995c573868b06",
+      "side": "1df2a981bc1f1548bfb2285f5871cba595c41a6910639d0ebee189041a14d461",
+      "rear": "92d8a94145dd4e1636def42802b78b2b13a279450b80bb81f152801f4b9cfcc1",
+      "combat": "dee96f5e3c5ac3157893b71695e0f668a19e4429cecdfe1622b133d7b8f286e8"
+    },
+    "sheetSha256": "089f625bf58bf435e694a183029547720576f855cc47956252e24861958073c9"
+  },
+  "bestiary/censer_bat": {
+    "sha256": "87816211ddbde237c479f32967a66935ee1468685ada039fbdf90a580dde1a52",
+    "portrait": "site/infirmary/procession/censer_bat.webp",
+    "portraitSha256": "f08e264e3ea7630b4d3f2d37d5740decdf150c3a52ea77f36797643505398148",
+    "silhouette": "Long whiskers and amber eyes rise above the openwork censer. The membranes spread between gilded joints.",
+    "rear": "The wing ribs radiate from the wrists, with incense streaming below the suspended burner.",
+    "views": {
+      "study": "e11bb6fc033c5c815de3fdf9dd34dd43ed9134a775ed1fd4f57c682d4e6e5376",
+      "side": "dc23269f7e19f283b964dc34c1a7f157bf3db78cc39cca5af268de66b89db839",
+      "rear": "3059491ccae6c9956e6cdf1c4a4bdc27179edbe80355e02f600ff45d38e6e4d2",
+      "combat": "85a2637ecff6ff8718f9a04dd1095c7f9484afb3e2f8c10fedbd2d2149d22b6c"
+    },
+    "sheetSha256": "067438870df0433b952d04992e0c9b9335d854311afd6c754a99177a22e42271"
   }
 }

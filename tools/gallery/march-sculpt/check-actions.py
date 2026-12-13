@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "censer_bat": (116, 44, 94, 26, 92, 78),
+    "cairn_maggot": (108, 40, 86, 24, 88, 70),
     "brant_glasswick": (108, 40, 74, 24, 90, 78),
     "kaia_whet": (127, 56, 96, 28, 111, 86),
     "etty_glasswick": (114, 42, 82, 22, 94, 73),
@@ -394,6 +396,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "cairn_maggot",
     "brant_glasswick",
     "kaia_whet",
     "etty_glasswick",
@@ -748,6 +751,7 @@ if grounded or actor in {
     "tide_tassel",
     "bell_dust_bat",
     "noon_shrike",
+    "censer_bat",
     "razorwing_moth",
     "deacon_halix_bell_of_noon",
     "mother_nacre_open_rib",
@@ -1028,6 +1032,14 @@ def sample(frame):
                     assert abs(x) < 0.04 and -0.95 < y < -0.92 and 0.59 < z < 0.62
             else:
                 low = min(low, float(coords[2::3].min()))
+            if actor == "cairn_maggot" and name == "Attack" and frame == 44:
+                tip = coords.reshape(-1, 3)[coords[1::3].argmin()]
+                assert (
+                    abs(tip[0]) < 0.035
+                    and abs(tip[1] + 2.162) < 0.002
+                    and abs(tip[2] - 0.674) < 0.002
+                )
+
             if actor == "thirst_wicker" and name == "Attack" and frame in (37, 39, 41):
                 points = coords.reshape(-1, 3)
                 x, y, z = points[points[:, 1].argmin()]
@@ -1075,6 +1087,7 @@ def sample(frame):
             "mildew_lantern",
             "bell_dust_bat",
             "noon_shrike",
+            "censer_bat",
             "razorwing_moth",
             "bog_lantern_fly",
             "tide_tassel",
@@ -1457,6 +1470,39 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "censer_bat":
+
+        def airborne_joint(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        pivot = airborne_joint("Root")[:, :3, 3]
+        bell = airborne_joint("Censer")[:, :3, 3]
+        assert abs(np.linalg.norm(pivot - bell, axis=1) - 1.08).max() < 0.0001
+        for side in (-1, 1):
+            wrist = airborne_joint(f"Wrist.{side}")
+            elbow = wrist[:, :3, 3]
+            for i in range(5):
+                ray = airborne_joint(f"Ray.{side}.{i}")[:, :3, 3]
+                assert np.ptp(np.linalg.norm(ray - elbow, axis=1)) < 0.0001
+            assert np.ptp(ray[:, 2]) > 0.24
+        if name == "Attack":
+            assert abs(bell[50] - [0, -2.38, 1.00]).max() < 0.001
+            assert bell[22, 1] > 0.95 and bell[70, 1] > -0.065
+
+    if actor == "cairn_maggot":
+
+        def cairn_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Attack":
+            jaw = cairn_track("Head")[:, :3, 3]
+            assert np.linalg.norm(jaw[44] - [0, -1.847, 0.685]) < 0.015
+            assert jaw[25, 1] > -0.4 and jaw[44, 1] < -1.84
+            for i in range(4):
+                for side in (-1, 1):
+                    foot = cairn_track(f"Crag.{i}.{side}.Foot")
+                    assert abs(foot - foot[0]).max() < 0.0001
 
     if actor == "brant_glasswick":
 

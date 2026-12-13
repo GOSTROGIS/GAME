@@ -2845,6 +2845,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "cairn_maggot":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.21, 0.18, (0.19, 0.03, 1.0), 2.91),
+                    (1.53, 0.18, (0.19, 0.03, 1.0), 2.91),
+                    (3.36, 0.18, (0.19, 0.03, 1.0), 2.91),
+                    (-0.58, 0.18, (0.19, 0.03, 1.0), 3.2),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "censer_bat":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.02, (0, 0, 1.29), 4.62),
+                    (1.26, 0.07, (0.085, 0.252, 1.34), 2.68),
+                    (2.96, 0.168, (-0.069, 0.013, 1.32), 4.61),
+                    (-0.85, 0.21, (-0.14, 0.16, 1.39), 3.34),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

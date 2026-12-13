@@ -712,6 +712,16 @@ export const legacyProfiles={
     move:[49, 1.64, 0, 2.15, 'Kaia raises the stone mitt. Back away before it drops.', .59],
     recovery:1.04
   },
+  cairn_maggot:{
+    group:'bestiary',name:'Cairn Maggot',region:'Graven March',
+    move:[44, 2.56, 0, 1.88, 'The stone rings draw tight. Step aside as the inner coil springs open.', .52],
+    recovery:.84
+  },
+  censer_bat:{
+    group:'bestiary',name:'Censer Bat',region:'Hollow Abbey',
+    viewHeight:3.45, move:[50, 2.84, 0, 2.11, 'The amber censer flares. Step clear of the frankincense trail before it swings back.', .62],
+    recovery:.84
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

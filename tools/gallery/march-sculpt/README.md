@@ -1106,3 +1106,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Brant Glasswick](../../../docs/animation/brant-glasswick.gif) | brant.py | Head and Box |
 | [Kaia Whet](../../../docs/animation/kaia-whet.gif) | kaia.py | Head and Mitt.-1 |
+
+### The cairn and the censer
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Cairn Maggot](../../../docs/animation/cairn-maggot.gif) | cairnmaggot.py | Head and Fang.1 |
+| [Censer Bat](../../../docs/animation/censer-bat.gif) | censerbat.py | Head and Censer |

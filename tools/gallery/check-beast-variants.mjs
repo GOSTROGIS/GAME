@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        cairn_maggot:['Coal vein','Quartz','Beak','Crevice'],
+        censer_bat:['Repousse','Embers','Benzoin','Myrrh','Ormolu','Moonstone','Cornea','Reflection'],
         vellum_wolf:['Court silk','Woven edge','Seal wax','Hot print','Throat pleats','Bellows light','Vellum mask','Amber'],
         briar_ibex:['Cleft hoof','Root bark','Splintered wood','Ibex velvet','Sable lids','Maw','Goat iris','Struck brass','Eye glint','Bitumen','Horn ridge','Horn growth','Crown wear','Briar red','Dark thorn','Dulled bronze','Fresh shoot'],
         rut_hyena:['Hackle tips','White hackles','Ridge','Nose pad','Snarling cheeks','Angry brow','Maw','Threat','Eye glint','Bitumen','Throat','Gum','Yellow enamel','Dulled bronze','Rim iron','Struck brass','Spoke wheel'],

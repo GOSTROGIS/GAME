@@ -164,6 +164,17 @@
       "Yield": 62
     }
   },
+  "c2c23188121e823313e945272a35848d2de1d44427da0d057641f8b781101fa9": {
+    "key": "bestiary/cairn_maggot",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 86,
+      "Hit": 24,
+      "Victory": 88,
+      "Yield": 70
+    }
+  },
   "8d246748c9832776e88f20dea81c003c86118ae70bf67a6f040043d5de20bd70": {
     "key": "bestiary/cairn_rack",
     "frames": {
@@ -195,6 +206,17 @@
       "Hit": 19,
       "Victory": 70,
       "Yield": 56
+    }
+  },
+  "87816211ddbde237c479f32967a66935ee1468685ada039fbdf90a580dde1a52": {
+    "key": "bestiary/censer_bat",
+    "frames": {
+      "Idle": 116,
+      "Move": 44,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 92,
+      "Yield": 78
     }
   },
   "f935ddf3264a23f071c55c0fe79677551222fbe2d49a741cbc62b53107d6e009": {
