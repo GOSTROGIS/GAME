@@ -670,7 +670,7 @@ for label, (a, e, h, q) in legs.items():
             a = tau * u
 
             def square(t):
-                return (1 if t > 0 else -1) * abs(t) ** 0.391
+                return (1 if t > 0 else -1) * abs(t) ** 0.63
 
             t = (
                 smooth(v / 0.151) * 0.109
@@ -683,7 +683,7 @@ for label, (a, e, h, q) in legs.items():
                 (
                     q.x + square(sin(a)) * (0.082 * t + r),
                     q.y - 0.013 - square(cos(a)) * (0.063 * t + r),
-                    0.104 * v + 0.006 * sin(pi * v) * sin(9 * a),
+                    0.098 * v + 0.006 * sin(pi * v) * sin(9 * a),
                 )
             )
 
@@ -694,7 +694,7 @@ for label, (a, e, h, q) in legs.items():
         for top in (0, 1):
             cloth(
                 "Chipped sole",
-                lambda u, v: block(u, top).lerp(V((q.x, q.y - 0.012, 0.104 * top)), v),
+                lambda u, v: block(u, top).lerp(V((q.x, q.y - 0.012, 0.098 * top)), v),
                 60,
                 5,
                 front,
@@ -742,38 +742,97 @@ for label, (a, e, h, q) in legs.items():
                 ash if i % 3 else horn,
                 11,
             )
+        # Four short digits curl over the lip of each striker. Preserve
+        # the mineral sole as the only point of contact on the stamp.
+        for finger in range(4):
+            spread = (finger - 1.5) * s
+            length = 0.084 - 0.009 * abs(spread) + 0.004 * sin(finger + 2 * s)
+
+            def knuckle(t):
+                return V(
+                    (
+                        q.x + spread * (0.018 + 0.021 * t + 0.006 * sin(pi * t)),
+                        q.y - 0.012 - length * t,
+                        0.127 - 0.074 * t + 0.011 * sin(t * pi) - 0.007 * abs(spread),
+                    )
+                )
+
+            def pad(u, v):
+                a = u * tau
+                radius = (0.017 + 0.006 * sin(pi * v) + 0.003 * cos(4 * pi * v)) * sin(
+                    pi * v
+                ) ** 0.36
+                return knuckle(v) + radius * (X * sin(a) + V((0, -0.72, 0.83)) * cos(a))
+
+            cloth(
+                "Stone grip",
+                pad,
+                19,
+                17,
+                front,
+                lambda u, v: (329 + 12 * finger + 9 * sin(tau * u), 452 + v * 29),
+            )
+            end = knuckle(0.89)
+
+            def nail(t):
+                return end + V(
+                    (
+                        0.004 * spread * t,
+                        -0.016 * sin(t * 2.12),
+                        -0.029 * t - 0.003 * cos(finger * 2 + s) * t,
+                    )
+                )
+
+            tube(nail, lambda t: 0.0073 * (1 - t) ** 0.81 + 0.0006, horn, 12)
+            for whisk in range(11):
+                a = 0.28 + 0.041 * whisk
+                u = (whisk - 5) * 0.037
+                start = pad(u, a)
+                tube(
+                    lambda t: start
+                    + V(
+                        (
+                            0.003 * (whisk - 5) * t,
+                            -0.024 * t,
+                            0.009 * sin(pi * t) - 0.024 * t * t,
+                        )
+                    ),
+                    lambda t: 0.0016 * (1 - t) + 0.00011,
+                    ash if whisk % 3 else dark,
+                    5,
+                )
     else:
 
+        # A long sloped heel replaces the round plug behind the hock.
+        # Fan the metatarsals outwards to meet the four toes.
         def heel(u, v):
             a = tau * u
+            radius = sin(pi * v) ** 0.58
+            width = (0.042 + 0.012 * sin(pi * v)) * radius
             return V(
                 (
-                    q.x + 0.051 * sin(a) * (1 - 0.32 * v) + s * 0.031 * cos(a),
-                    q.y - 0.039 - 0.081 * cos(a) * (1 - 0.32 * v),
-                    0.071 * v,
+                    q.x + width * sin(a) + s * 0.023 * (1 - v),
+                    q.y - 0.042 - 0.088 * cos(a) * radius + 0.044 * v,
+                    0.082 * v + 0.014 * sin(pi * v) * (0.39 + cos(a)) + 0.003,
                 )
             )
 
-        cloth(
-            "Hare pad",
-            heel,
-            23,
-            8,
-            front,
-            lambda u, v: (98 + 19 * sin(u * tau), 511 - v * 28),
-        )
+        def heel_uv(u, v):
+            return (103 + 21 * sin(tau * u), 512 - 44 * v)
+
+        cloth("Hare pad", heel, 34, 17, front, heel_uv)
+        saved = rng.getstate()
         guard(
-            "Long toe hairs",
+            "Heel feathering",
             heel,
-            lambda u, v: (98 + 19 * sin(u * tau), 510 - 24 * v),
+            heel_uv,
             front,
-            62,
-            lambda u, v: V((0.15 * sin(u * tau), -0.67, -0.086)),
-            0.028,
-            0.005,
-            lambda u, v: v > 0.48,
+            218,
+            lambda u, v: V((0.35 * sin(tau * u), -0.34 * cos(tau * u) - 0.36, -0.36)),
+            0.027,
+            0.0047,
+            lambda u, v: v > 0.46,
         )
-        orb(q - Z * 0.018, (0.042, 0.056, 0.036), ash)
         for j in range(4):
             p = V(
                 (
@@ -786,9 +845,12 @@ for label, (a, e, h, q) in legs.items():
             def toe(u, v):
                 return p + V(
                     (
-                        0.016 * sin(tau * u) * sin(pi * v),
+                        (0.016 + 0.0013 * sin(tau * u * 4))
+                        * sin(tau * u)
+                        * sin(pi * v),
                         0.044 * cos(tau * u) * sin(pi * v),
-                        0.021 * cos(pi * v),
+                        0.021 * cos(pi * v)
+                        + 0.003 * sin(tau * u * 4) * sin(pi * v) ** 2,
                     )
                 )
 
@@ -798,7 +860,7 @@ for label, (a, e, h, q) in legs.items():
                 14,
                 10,
                 front,
-                lambda u, v: (90 + j * 9 + 7 * sin(u * tau), 497 + 13 * v),
+                lambda u, v: (104 + j * 6 + 7 * sin(u * tau), 455 + 22 * v),
             )
             tube(
                 lambda t: p
@@ -807,7 +869,19 @@ for label, (a, e, h, q) in legs.items():
                 horn,
                 8,
             )
-            tube(lambda t: p.lerp(q, t) + Z * 0.018 * sin(pi * t), 0.005, ash, 9)
+            guard(
+                "Toe feathering",
+                toe,
+                lambda u, v: (91 + j * 9 + 7 * sin(u * tau), 493 + 12 * v),
+                front,
+                95,
+                lambda u, v: V((s * 0.106, -0.92, -0.24)),
+                0.021,
+                0.0034,
+                lambda u, v: v < 0.56,
+            )
+            tube(lambda t: p.lerp(q, t) + Z * 0.019 * sin(pi * t), 0.004, ash, 9)
+        rng.setstate(saved)
 bpy.ops.object.select_all(action="DESELECT")
 for obj in bpy.context.scene.objects:
     if obj.type == "MESH" and obj.find_armature() == rig:

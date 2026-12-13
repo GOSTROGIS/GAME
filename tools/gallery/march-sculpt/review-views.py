@@ -1286,6 +1286,23 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
                 "combat": (-1.83, -2.6, 0.38),
             }[name]
         )
+    if path.name == "abbot_of_exact_words":
+        p = Vector(
+            {
+                "front": (0.016, 0.032, 1.158),
+                "side": (0.019, 0.025, 1.154),
+                "rear": (0.034, 0.033, 1.166),
+                "combat": (0.128, -0.619, 1.329),
+            }[name]
+        )
+        c.data.ortho_scale = 2.804 if name == "combat" else 2.774
+        a, z = {
+            "front": (-0.180, 0.113),
+            "side": (1.467, 0.085),
+            "rear": (2.971, 0.186),
+            "combat": (-0.815, 0.344),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

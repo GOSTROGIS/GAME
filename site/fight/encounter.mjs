@@ -31,6 +31,7 @@ export function encounter(opponent='knucklelatch',{playerId='bell-warden',player
 function change(a,clip,force=false) {
   if(a.clip===clip&&!force)return;
   a.landing=null;
+  a.sentence=null;
   a.clip=clip;a.age=0;a.version++;a.strike=0;a.hitDone=false;
 }
 const distance=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
@@ -61,11 +62,29 @@ function listen(a,b,fromX,fromZ){
     face(a,b);markLanding(a);
   }
 }
+// The halo reads BE STILL AND BOW. The false conjunction is on the
+// nearest rail from the start of the cast, well before its turn to glow.
+function sentence(target,caster){
+  // If either rail is reachable, prefer the one away from the caster.
+  const z=Math.abs(target.z)<.65?(caster.z>target.z?-2.35:2.35):Math.sign(target.z)*2.35;
+  let x=Math.min(3.35,Math.max(-2.35,target.x));
+  // Never put the interrupt directly under a stationary target.
+  if(Math.hypot(x-target.x,z-target.z)<.92)x+=x>0?-1.1:1.1;
+  return {x,z,broken:false};
+}
+function checkWord(a,b){
+  if(!a.sentence||a.hitDone)return;
+  if(Math.abs(a.sentence.x-b.x)<=.46&&Math.abs(a.sentence.z-b.z)<=.44){
+    a.sentence.broken=true;
+    a.hitDone=true;
+  }
+}
 function attack(a,b){
   a.stamina-=20;
   face(a,b);change(a,'Attack',true);
   // Anchor the landing to the ground even if the bodies push one another.
   if(a.stats.circle)markLanding(a);
+  if(a.stats.key==='bestiary/abbot_of_exact_words')a.sentence=sentence(b,a);
 }
 function impact(world,a,b){
   const {damage,offset}=a.strikes[a.strike++];
@@ -131,6 +150,8 @@ export function step(world,input,dt){
   if(gap<.93){const nx=gap>.001?(p.x-e.x)/gap:1,nz=gap>.001?(p.z-e.z)/gap:0;
     walk(p,nx,nz,(.93-gap)*.5,1);walk(e,-nx,-nz,(.93-gap)*.5,1);}
   for(const [a,b] of [[p,e],[e,p]]){
-    if(world.phase==='playing'&&a.clip==='Attack'&&!a.hitDone&&a.age>=a.strikes[a.strike].time)impact(world,a,b);
+    if(world.phase!=='playing')break;
+    checkWord(a,b);
+    if(a.clip==='Attack'&&!a.hitDone&&a.age>=a.strikes[a.strike].time)impact(world,a,b);
   }
 }

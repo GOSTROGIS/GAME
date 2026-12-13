@@ -186,6 +186,44 @@ async function boot(){
     };
   }
   const enemyLanding=landingMarker(0xffbd63,.034), playerLanding=landingMarker(0x81e9eb,.031);
+  // Create the four inscriptions only when the Abbot first casts. Their
+  // brightening follows the four groups of engraved letters on his halo.
+  function inscription(){
+    let tablets;
+    return (actor,player)=>{
+      const mark=actor.sentence;
+      if(!mark&&!tablets)return;
+      if(!tablets){
+        tablets=['BE','STILL','OR','BOW'].map((word,i)=>{
+          const canvas=document.createElement('canvas');
+          canvas.width=256;canvas.height=160;
+          const ctx=canvas.getContext('2d');
+          ctx.fillStyle='#17191c';ctx.fillRect(0,0,256,160);
+          ctx.strokeStyle=ctx.fillStyle=i===2?(player?'#91ecec':'#ffd067'):'#efe1bc';
+          ctx.lineWidth=i===2?11:4;
+          ctx.strokeRect(7,7,242,146);
+          if(i===2){ctx.lineWidth=3;ctx.strokeRect(21,21,214,118);}
+          ctx.font='bold '+(word==='STILL'?63:83)+'px Georgia, serif';
+          ctx.textAlign='center';ctx.textBaseline='middle';
+          ctx.fillText(word,128,85,222);
+          const map=new T.CanvasTexture(canvas);map.colorSpace=T.SRGBColorSpace;
+          const tile=new T.Mesh(new T.PlaneGeometry(.92,.88),new T.MeshBasicMaterial({
+            map,transparent:true,depthWrite:false,toneMapped:false
+          }));
+          tile.rotation.x=-Math.PI/2;
+          scene.add(tile);
+          return tile;
+        });
+      }
+      tablets.forEach((tile,i)=>{
+        tile.visible=!!mark&&world.phase==='playing'&&actor.age<actor.stats.impact+.18;
+        if(!tile.visible)return;
+        tile.position.set(mark.x+i-2,player ? .054 : .058,mark.z);
+        tile.material.opacity=mark.broken ? .36 : actor.age*24>=[6,12,19,26][i] ? 1 : i===2 ? .85 : .28;
+      });
+    };
+  }
+  const enemyWords=inscription(), playerWords=inscription();
   const saint=opponents['vesper-cant'];
   const lane=new T.Group();
   const stripe=(width,length,color,opacity,x,z)=>{
@@ -329,7 +367,16 @@ async function boot(){
     // Center the entire silhouette, including tails behind the opponent.
     const radius=e.stats.viewRadius??1.6;
     const body=p.stats.viewRadius??1.6;
-    const left=Math.min(p.x-body,e.x-radius),right=Math.max(p.x+body,e.x+radius);
+    let left=Math.min(p.x-body,e.x-radius),right=Math.max(p.x+body,e.x+radius);
+    // Fit the full inscription on narrow screens. Ease in before the
+    // first word lights up and return to the duel after the tiles fade.
+    for(const actor of [p,e]){
+      const mark=actor.sentence;
+      if(!mark)continue;
+      const t=T.MathUtils.smoothstep(Math.min(actor.age,actor.stats.impact+.42-actor.age),0,.22);
+      left+=t*Math.min(0,mark.x-2.65-left);
+      right+=t*Math.max(0,mark.x+1.65-right);
+    }
     const midX=(left+right)*.5,midZ=(p.z+e.z)*.5;
     const span=(right-left)*.5;
     // Keep the back of the ward in frame while preserving a close view of the duel.
@@ -364,7 +411,8 @@ async function boot(){
     const vertical=lift*weight-overhead*.20*(1-weight);
     camera.top=half-vertical;camera.bottom=-half-vertical;camera.updateProjectionMatrix();
     camera.position.set(midX,7.2,focusZ+8.9);camera.lookAt(midX,eyeHeight,focusZ);
-    lane.visible=!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
+    enemyWords(e,false);playerWords(p,true);
+    lane.visible=!e.sentence?.broken&&!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
     if(lane.visible){
       // Flash the lane that just connected or missed, then reveal the next one.
       const last=e.strikes[e.strike-1];
@@ -382,7 +430,8 @@ async function boot(){
     const heard=e.stats.circle?.lockAt;
     const warning=(e.clip==='Attack'&&(e.strike>0||(heard&&e.age>=heard))?e.stats.response:null)
       ??e.stats.cue??(holy?'Last Absolution · leave the gold lane':'Claw winding up');
-    const cue=world.phase==='playing'?(lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
+    const broken=e.sentence?.broken||p.sentence?.broken;
+    const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
     if(world.phase==='won'&&awarded!==world){
       awarded=world;marks=progression.award(world.opponent);

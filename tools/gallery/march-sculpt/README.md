@@ -719,3 +719,11 @@ These Blender scripts take an output GLB path after `--`.
 | --- | --- | --- |
 | [Halon Breck](../../../docs/animation/halon-breck.gif) | breck.py | Head and Wax |
 | [Vessa Spurway](../../../docs/animation/vessa-spurway.gif) | spurway.py | Head and Horn |
+
+### The wrong conjunction
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Abbot Of Exact Words](../../../docs/animation/abbot-of-exact-words.gif) | abbot.py | Head and Stop |

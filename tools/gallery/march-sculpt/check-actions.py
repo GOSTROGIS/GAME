@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "abbot_of_exact_words": (90, 36, 88, 22, 80, 60),
     "vessa_spurway": (112, 44, 84, 24, 90, 78),
     "halon_breck": (92, 30, 50, 17, 76, 62),
     "grainshell": (108, 42, 66, 20, 80, 68),
@@ -287,6 +288,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "abbot_of_exact_words",
     "vessa_spurway",
     "halon_breck",
     "grainshell",
@@ -4470,3 +4472,39 @@ for name, count in timings.items():
             assert np.argmin(wax[:, 1, 3]) == 26
             assert abs(wax[26, 0, 3]) < 0.01 and wax[26, 1, 3] < -1.211
             assert all(f"Brush.{j}" in moving for j in range(6))
+
+    if actor == "abbot_of_exact_words":
+
+        def abbot(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        root = abbot("Root")
+        for s in (-1, 1):
+            shoulder = abbot(f"Shoulder.{s}")
+            assert (
+                np.ptp((np.linalg.inv(root) @ shoulder)[:, :3, 3], axis=0).max() < 1e-4
+            )
+            for labels in [("Shoulder", "Elbow", "Knot"), ("Shin", "Bight", "Knot")]:
+                rope = np.array([abbot(f"{j}.{s}")[:, :3, 3] for j in labels])
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(rope, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+            foot = abbot(f"Foot.{s}")
+            assert abs(foot[:, :3, 3] - abbot(f"Shin.{s}")[:, :3, 3]).max() < 1e-4
+            assert (
+                abs(foot[:, :3, 3] - abbot(f"Loop.{0 if s<0 else 6}")[:, :3, 3]).max()
+                < 1e-4
+            )
+            if name == "Attack" and s < 0:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        if name == "Attack":
+            stop = abbot("Stop")
+            assert stop[:, 1, 3].argmin() == 43
+            assert abs(stop[43, :3, 3] - [0, -2.181, 1.146]).max() < 1e-4
+            for i, start in enumerate([6] * 2 + [12] * 5 + [19] * 3 + [26] * 3 + [32]):
+                local = np.linalg.inv(
+                    stop if i == 13 else abbot(f"Letter.{i}")
+                ) @ abbot(f"Ink.{i}")
+                lit = np.linalg.norm(local[:, :3, 3], axis=1)
+                assert np.nonzero(lit > 0.01)[0][0] == start

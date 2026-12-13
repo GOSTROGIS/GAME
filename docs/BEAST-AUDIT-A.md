@@ -178,10 +178,11 @@ Each row compares the linked art with the existing front, side, rear and combat-
 
 ## Reviewed replacements
 
-Original findings 121 · Reviewed replacements 6 · Still open 115. Select a name for the current views or a hash for motion evidence.
+Original findings 121 · Reviewed replacements 7 · Still open 114. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
+| [bestiary/abbot_of_exact_words](../site/model-catalog/views/bestiary-abbot_of_exact_words.webp) | P0 | [`951d9a5c69`](animation/abbot-of-exact-words.gif) | The command is engraved in separate tiles above the open cowl. Seven ivory teeth hang under it. A rope passes beneath the white feet and rises to each shoulder, leaving a window through the torso. Sideways, the halo sits well behind the rim of the hood. Both forearms bow forward, with knotted palms turned up. The folded cloth falls over the upper rope from behind. |
 | [bestiary/drowned_deacon](../site/model-catalog/views/bestiary-drowned_deacon.webp) | P0 | [`4b4bf7446a`](animation/drowned-deacon.gif) | Silver fish turn above a round porcelain mask. An open rib cage frames another school in blue water. The floating hands hang below wide cuffs. Gold trim crosses separate strands of black cloth swept back by the current. The side reveals air between the halo and the cracked head and the long curve of each rib. |
 | [bestiary/falsewater_camel](../site/model-catalog/views/bestiary-falsewater_camel.webp) | P0 | [`221f2dfff6`](animation/falsewater-camel.gif) | The projecting lip, flared nostrils and coarse beard stand clear of the shaggy neck. A turquoise pool stretches between the shining humps. Rounded pads under the rear hocks take the weight of the trough. A line of tassels frames the exposed water seen from the high quarter view. |
 | [bestiary/gilt_lamprey](../site/model-catalog/views/bestiary-gilt_lamprey.webp) | P0 | [`07d032aced`](animation/gilt-lamprey.gif) | A toothed mouth opens below the hammered cup. Its loop carries a linen tuft and a pilgrim shell. Dark radial scars travel along the flank. The hollow vessel turns toward the viewer across the curl of the body. Behind the hanging charms the thin fin folds into overlapping scallops. |

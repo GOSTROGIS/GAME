@@ -243,6 +243,41 @@ for(const id of roster){
       assert(Math.abs(w.player.angle-Math.PI/60)<1e-6);
       assert(Math.abs(w.enemy.angle+Math.PI/60)<1e-6);
     }
+    if(id==='abbot_of_exact_words'){
+      // The wrong word is marked immediately. Wait 600ms, then walk to
+      // the tile with no dodge, cancel the attack and leave it cancelled.
+      const w=opening(),a=w.enemy,b=w.player;
+      assert(a.sentence&&!a.sentence.broken);
+      assert(a.sentence.z<0);
+      w.phase='paused';const saved=JSON.stringify(w);
+      advance(w,60,{...neutral,z:-1});assert.equal(JSON.stringify(w),saved);
+      w.phase='playing';advance(w,36);
+      advance(w,42,{...neutral,z:-1});assert(a.sentence.broken&&a.hitDone);
+      advance(w,42,{...neutral,z:1});assert.equal(b.hp,100);
+      // A correct word does nothing. Walk off OR once broken, or place the
+      // defender back in the lane after touching another word.
+      for(const controlled of [false,true])for(const correct of [false,true]){
+        const m=controlled?encounter('knucklelatch',{playerId:id}):encounter(id);
+        const [cast,target]=controlled?[m.player,m.enemy]:[m.enemy,m.player];
+        m.phase='playing';cast.x=target.x=target.z=0;cast.z=move.engage;
+        target.cooldown=2;
+        advance(m,1,{...neutral,attack:controlled});
+        const hp=target.hp,mark=cast.sentence;
+        target.x=mark.x+(correct?-1:0);target.z=mark.z;
+        advance(m,1);assert.equal(mark.broken,!correct);
+        target.x=target.z=0;advance(m,120);
+        assert.equal(target.hp,hp-(correct?cast.stats.damage:0));
+      }
+      // Keep all four inscriptions inside the rails at both extremes.
+      for(const x of [-4.6,0,4.6])for(const z of [-2.8,0,2.8]){
+        const edge=encounter(id);edge.phase='playing';
+        edge.player.x=x;edge.player.z=edge.enemy.z=z;
+        edge.enemy.x=x+(x>0?-2:2);advance(edge,2);
+        const tile=edge.enemy.sentence;
+        assert(tile&&!tile.broken&&tile.x>=-2.5&&tile.x<=3.5);
+        assert(Math.hypot(tile.x-x,tile.z-z)<3.4);
+      }
+    }
     if(id==='hush_ape'){
       const a=opening(),circle=a.enemy.stats.circle;
       const footprint={...a.enemy.landing};

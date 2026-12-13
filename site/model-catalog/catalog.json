@@ -1883,14 +1883,14 @@
       }
     },
     "bestiary/abbot_of_exact_words": {
-      "model": "work/actor-drafts/bestiary/abbot_of_exact_words/abbot-of-exact-words-rope.glb",
-      "sha256": "ae1be5382203353397c8ea44cc16495c6fd040d8c363daccc5b701d187d8e0b2",
-      "bytes": 2231468,
+      "model": "work/actor-drafts/bestiary/abbot_of_exact_words/courtyard/model.glb",
+      "sha256": "951d9a5c69741b84e36d6ae43928c0e7875518c3adacabe55c570f41f4fbe75b",
+      "bytes": 10422568,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+        "timestamp": 1797124830
       }
     },
     "bestiary/urn_whisper": {
@@ -4854,15 +4854,14 @@
     },
     "bestiary/mound_knocker": {
       "model": "work/actor-drafts/bestiary/mound_knocker/mound-knocker.glb",
-      "bytes": 9802188,
-      "sha256": "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3",
+      "bytes": 11069844,
+      "sha256": "83eb933917f881625272c46d567c372ae4b0abef7d457c2dd5f6b3aa19fc12fa",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "fb30c5cd13f686b04cf4f1d604c2f3988130751a",
-        "timestamp": 1797088904
-      },
-      "archiveRevision": "fb30c5cd13f686b04cf4f1d604c2f3988130751a"
+        "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+        "timestamp": 1797124830
+      }
     },
     "cast/perrin_lark": {
       "model": "work/actor-drafts/cast/perrin_lark/perrin-lark.glb",

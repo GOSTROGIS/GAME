@@ -270,6 +270,12 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-halon-breck.jpg) · [Player views](yard-halon-breck-players.jpg)
 
+## The wrong conjunction
+
+[Abbot Of Exact Words](animation/abbot-of-exact-words.gif) · The halo reads BE STILL AND BOW. The paving says OR. Step on the amber word to break the sentence before frame 43.
+
+[Impact frames](yard-maud-trefoil.jpg) · [Player views](yard-maud-trefoil-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

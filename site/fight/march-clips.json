@@ -1,4 +1,15 @@
 {
+  "951d9a5c69741b84e36d6ae43928c0e7875518c3adacabe55c570f41f4fbe75b": {
+    "key": "bestiary/abbot_of_exact_words",
+    "frames": {
+      "Idle": 90,
+      "Move": 36,
+      "Attack": 88,
+      "Hit": 22,
+      "Victory": 80,
+      "Yield": 60
+    }
+  },
   "0e2ff059274b90ed7e4025148b8d89dfa81ff1f70a6116fc285ef6714666a95d": {
     "key": "bestiary/aisle_floater",
     "frames": {
@@ -714,7 +725,7 @@
       "Yield": 74
     }
   },
-  "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3": {
+  "83eb933917f881625272c46d567c372ae4b0abef7d457c2dd5f6b3aa19fc12fa": {
     "key": "bestiary/mound_knocker",
     "frames": {
       "Idle": 84,

@@ -63,7 +63,9 @@ const fieldForms = {
   // Two sliding elbow supports steady the Father but resist quick turns.
   braced:'the_long_father',
   // Long arms and padded palms lend weight to a landing without a hard shell.
-  ape:'hush_ape'
+  ape:'hush_ape',
+  // A loop of rope has little mass or armour and turns without a rigid torso.
+  rope:'abbot_of_exact_words'
 };
 for (const [form,ids] of Object.entries(fieldForms)) {
   for (const id of ids.split(' ')) forms.set(id,form);
@@ -114,6 +116,7 @@ rate('font',4,2,-2,3);
 rate('reeds',-1,2,1,-1);
 rate('braced',4,2,-1,3);
 rate('ape',2,0,2,4);
+rate('rope',-2,0,3,1);
 
 function actorId(actor){
   const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;

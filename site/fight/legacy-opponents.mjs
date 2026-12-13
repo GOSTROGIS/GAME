@@ -144,6 +144,12 @@ export const legacyProfiles={
     move:[54, 2.88, -11, 2.68, 'She lifts a nail. Cross the golden call when the trumpet touches her muzzle.', .52],
     recovery:.98
   },
+  abbot_of_exact_words:{
+    group:'bosses',catalog:'bestiary',name:'Abbot of Exact Words',region:'Hollow Abbey',
+    training:{vigor:2,endurance:1,resolve:3,focus:4},
+    move:[43, 2.73, 0, 2.36, 'Step on the amber OR to break the sentence, or dodge the last tile.', .56],
+    recovery:1.02
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

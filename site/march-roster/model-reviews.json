@@ -533,17 +533,17 @@
     "sheetSha256": "4631fc66eadfaa4301970e028ffd539f6df003fb2f2dcd7c61cf26e731b972f7"
   },
   "bestiary/mound_knocker": {
-    "sha256": "23c61fcd7fdc5752a5e3789485d06fc281f185a49cc2f74f1d01ef3e07427fe3",
+    "sha256": "83eb933917f881625272c46d567c372ae4b0abef7d457c2dd5f6b3aa19fc12fa",
     "portraitSha256": "8ffb33f95493c2b890f19db0f64f8a849188090cb947fe2aee6a957b0a2061a5",
-    "silhouette": "Split ears, amber eyes and whiskers stand off the muzzle. From the side the front blocks land together before two staggered hind kicks.",
-    "rear": "The fur flows over both haunches and around the tail. Broad hind toes fold clear at takeoff.",
+    "silhouette": "Four digits grip each chamfered stone. The short claws curl in above the striking surfaces.",
+    "rear": "A tapered heel and shorter tufts over the toes follow the long back foot through the split kicks.",
     "views": {
-      "study": "2a194672825dc802c1f01cbe14b7b1c46eb0f2e1bdb77b5b20e3e9a6411453c8",
-      "side": "3a5aca595dc9875357b9f0c522d55c31bd765b54c4073e06e739ac829fca4e35",
-      "rear": "f4c179fa09266d0fb7cd00e912ccb913058475dd8357d301d8c765911cf3fe7d",
-      "combat": "6cf9749bf7566c40477d7487aa380958c9de9ef26c49311f72ecef3032b03cd3"
+      "study": "bff8706eb412fefb32c26d777a10dfcb37802fd7b613e216e19d37d76b75a48f",
+      "side": "c92893403dc5348a47de4d9498dfc963980f335d20fb3b08b4bf4941e8916945",
+      "rear": "057735996539e5e6b2965c8090246d9baf6dbae431e26bba7aca9e084cbeed48",
+      "combat": "c6a4102c6a0b4fb16ac99519c37a047c93304e1760dfd2f8978f5fb3f171de67"
     },
-    "sheetSha256": "63bc300ab559f608baa871a87c1766166703f94234b3dd0830ff22ebd63c27ad"
+    "sheetSha256": "74670f69a236d1770495c727eff5895f4373178a5385fde09238f7534726f63e"
   },
   "cast/perrin_lark": {
     "sha256": "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4",
