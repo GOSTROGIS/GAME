@@ -672,6 +672,16 @@ export const legacyProfiles={
     move:[42, 1.85, 0, 2.20, 'The clay tablet tilts upright. Step back before Sarette shoves it forward.', .62],
     recovery:1.04
   },
+  hobb_yarroway:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Hobb Yarroway',region:'Sluice Chapel',
+    move:[46, 3.07, 0, 2.14, 'The hose straightens under its weight. Step aside before the foam rushes out.', .51],
+    recovery:1.04
+  },
+  isca_peat:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Isca Peat',region:'Dunmire',
+    move:[46, 2.14, 0, 2.14, 'Isca draws the measuring cord taut. Slip past the loose end when it snaps forward.', .48],
+    recovery:1.04
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

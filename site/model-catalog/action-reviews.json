@@ -1930,5 +1930,33 @@
       "combat": "d085a4ae19b80461c21a7892f9ff9446197e3ae6cbab3689839b5617df6e5793"
     },
     "sheetSha256": "0fc22dd816129e3689763f60109f9f01c606c62ce19cedb0a39e4edb8a681816"
+  },
+  "register/hobb_yarroway": {
+    "sha256": "ec94b43ea7baeb38cf01307662bef6240890fe178daa71ee0689af72e8386b18",
+    "portrait": "site/factions/pelt_court/hobb_yarroway.png",
+    "portraitSha256": "f97eaa424577d16590e4800b1367c90105d35c31d06c9242b6df858c45321794",
+    "silhouette": "A double crest rises over red eyes and a white throat. Both hands grip the weighted hose.",
+    "rear": "Split oilskin skirts and a diagonal leather strap sit above a short brush tail.",
+    "views": {
+      "study": "aeacd8920185e9a5f10efc7d312a43ce1777faa0af2d1d08bfa82523c2d2cf06",
+      "side": "dbee36ade006656ac4c1bfcb4d92e8e4898687cf133b468bb429f1a53dacb849",
+      "rear": "9418ed3014c5b8ee9b0eaf931064a6937c2c0beb87488b7ef4788bcd1b3af462",
+      "combat": "ff18fb7dcc67e83daf127b41488549346de3b2867fd5ab6624b6438704bb0f68"
+    },
+    "sheetSha256": "25ad144026e4f55c512b3a4b4d1c51aeaf4a6677e099daeec1a38bffaea39870"
+  },
+  "register/isca_peat": {
+    "sha256": "3ff8b261f52c76835ae5bd0a57d4c4e307e5de09c913baf7aab99d086e4177cb",
+    "portrait": "site/factions/pelt_court/isca_peat.png",
+    "portraitSha256": "6a091a4fcdf04d4f9e5c173da4a2c72452b19d0071f369e0077efa7b6763431c",
+    "silhouette": "Knots mark the hanging cord between both paws. A pair of brass tubes rests against the split coat.",
+    "rear": "A long otter tail emerges below the worked border of the mantle.",
+    "views": {
+      "study": "f41f17be6c3d7d43ec943baecf0ed694cf62ddd4f4dda5b7e5b4aa3fce750803",
+      "side": "4a8039f24412da7f3c46e985eddbe65ea02b485607bd74e08e270f9597429b78",
+      "rear": "213372812c16c20be72f77fad1bcf1ae035e24a7e5e395606adbed956e5086e4",
+      "combat": "2a5d001cf3fba31b4c6ecb2f08cec01dc3ed598d434863bf8febfb69d2721283"
+    },
+    "sheetSha256": "92a8bba2fea25eaf298a38192cb37d0f7bbc0b62b5b7dfb5d4bf68fe791487ff"
   }
 }

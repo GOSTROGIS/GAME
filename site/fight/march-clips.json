@@ -3563,6 +3563,17 @@
       "Yield": 72
     }
   },
+  "ec94b43ea7baeb38cf01307662bef6240890fe178daa71ee0689af72e8386b18": {
+    "key": "register/hobb_yarroway",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 86,
+      "Hit": 24,
+      "Victory": 94,
+      "Yield": 74
+    }
+  },
   "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee": {
     "key": "register/hush_ape",
     "frames": {
@@ -3572,6 +3583,17 @@
       "Hit": 24,
       "Victory": 110,
       "Yield": 80
+    }
+  },
+  "3ff8b261f52c76835ae5bd0a57d4c4e307e5de09c913baf7aab99d086e4177cb": {
+    "key": "register/isca_peat",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 89,
+      "Hit": 24,
+      "Victory": 101,
+      "Yield": 84
     }
   },
   "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e": {

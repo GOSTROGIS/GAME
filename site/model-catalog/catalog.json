@@ -7425,6 +7425,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/hobb_yarroway": {
+      "model": "work/actor-drafts/register/hobb_yarroway/courtyard/model.glb",
+      "sha256": "ec94b43ea7baeb38cf01307662bef6240890fe178daa71ee0689af72e8386b18",
+      "bytes": 18685336,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/isca_peat": {
+      "model": "work/actor-drafts/register/isca_peat/courtyard/model.glb",
+      "sha256": "3ff8b261f52c76835ae5bd0a57d4c4e307e5de09c913baf7aab99d086e4177cb",
+      "bytes": 10957808,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }

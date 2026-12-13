@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "isca_peat": (116, 48, 89, 24, 101, 84),
+    "hobb_yarroway": (108, 40, 86, 24, 94, 74),
     "sarette_plash": (107, 51, 93, 26, 104, 81),
     "noll_ducket": (97, 44, 90, 24, 99, 73),
     "arda_ducket": (102, 54, 87, 25, 101, 79),
@@ -386,6 +388,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "isca_peat",
+    "hobb_yarroway",
     "sarette_plash",
     "noll_ducket",
     "arda_ducket",
@@ -1437,6 +1441,45 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "isca_peat":
+
+        def rush_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        for joint in ("Hand.-1", "Hand.1", "Rush.0"):
+            contact = np.linalg.inv(rush_track("Cord")) @ rush_track(joint)
+            assert np.abs(contact[:, :3, 3] - contact[0, :3, 3]).max() < 0.00001
+        if name == "Attack":
+            tip = rush_track("Rush.6")
+            knot = (
+                tip
+                @ np.linalg.inv(tip[0])
+                @ np.array([214 / 550, -288 / 550, 428 / 550, 1])
+            )
+            assert np.linalg.norm(knot[46, :3] - [0, -1.77, 1.19]) < 0.002
+            assert knot[:, 1].argmin() == 46
+
+    if actor == "hobb_yarroway":
+
+        def diver_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        nozzle = np.linalg.inv(diver_track("Hand.1")) @ diver_track("Hose")
+        assert np.max(abs(nozzle - nozzle[0])) < 0.0001
+        plume = diver_track("Foam.9")
+        pressure = np.linalg.norm(plume[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert np.flatnonzero(pressure > 2.629)[0] == 46
+            assert np.linalg.norm(plume[46, :3, 3] - [0, -2.497, 1.092]) < 0.001, plume[
+                46, :3, 3
+            ]
+            assert np.max(pressure[65:]) < 0.001
+            for side in (-1, 1):
+                foot = diver_track(f"Foot.{side}")
+                assert np.max(abs(foot - foot[0])) < 0.0001
+        else:
+            assert pressure.max() < 0.001
 
     if actor == "sarette_plash":
 

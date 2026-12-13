@@ -668,6 +668,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-noll-ducket.jpg) · [Player views](yard-noll-ducket-players.jpg)
 
+## Beyond the sluice
+
+[Hobb Yarroway](animation/hobb-yarroway.gif) · Step aside as the weighted hose straightens. Foam follows on frame 46.
+
+[Isca Peat](animation/isca-peat.gif) · Pass the loose end of the cord before the knots snap forward on frame 46.
+
+[Impact frames](yard-hobb-yarroway.jpg) · [Player views](yard-hobb-yarroway-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

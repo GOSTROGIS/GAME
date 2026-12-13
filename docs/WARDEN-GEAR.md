@@ -514,6 +514,18 @@ Sarette cut the dam deed into clay while the swan slept. Its waking footprint st
 
 ![Sarette Plash in both sets from the front and back, attacking and moving](sarette-gear.jpg)
 
+### [Hobb Yarroway](https://gostrogis.github.io/GAME/fight/?player=hobb_yarroway&opponent=knucklelatch)
+
+A man below the water gets one breath for each stroke of the bellows. On the third tide Hobb counted two stones. Ties, coils and tide marks add 14 health and 5 damage at 14 load. Manifold, stones and valves weigh 46.
+
+![Hobb Yarroway in both sets from the front and back, attacking and moving](yarroway-gear.jpg)
+
+### [Isca Peat](https://gostrogis.github.io/GAME/fight/?player=isca_peat&opponent=knucklelatch)
+
+Each spring Isca undoes a knot in the cord and gives the river back an inch of land. Cord, charts and knots add 14 health and 4 damage at 13 load. Arc, banks and reels weigh 46.
+
+![Isca Peat in both sets from the front and back, attacking and moving](isca-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

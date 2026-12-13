@@ -1078,3 +1078,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Noll Ducket](../../../docs/animation/noll-ducket.gif) | noll.py | Head and Beam |
 | [Sarette Plash](../../../docs/animation/sarette-plash.gif) | sarette.py | Head and Tablet |
+
+### Beyond the sluice
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Hobb Yarroway](../../../docs/animation/hobb-yarroway.gif) | yarroway.py | Head and Hose |
+| [Isca Peat](../../../docs/animation/isca-peat.gif) | isca.py | Head and Cord |

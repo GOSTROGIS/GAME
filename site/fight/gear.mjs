@@ -1264,6 +1264,40 @@ export const fittings=new Map([
       {id:'seal',name:'Swan seals',hp:5,damage:6,speed:-0.139,weight:12}
     ]}
   ]}],
+  ['hobb_yarroway',{name:'Hobb Yarroway',file:'yarroway-gear.glb',center:[0,1.562,.148],span:1.886,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Crest'},
+      {id:'rust',name:'Ruff ties',hp:4,damage:1,speed:0.127,weight:4},
+      {id:'duct',name:'Air manifold',hp:12,damage:2,speed:-0.085,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Oilskin'},
+      {id:'hose',name:'Hose coils',hp:7,damage:1,speed:0.142,weight:6},
+      {id:'stone',name:'Boundary stones',hp:23,damage:1,speed:-0.181,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'mark',name:'Tide marks',hp:3,damage:3,speed:0.053,weight:4},
+      {id:'valve',name:'Brass valves',hp:5,damage:6,speed:-0.144,weight:12}
+    ]}
+  ]}],
+  ['isca_peat',{name:'Isca Peat',file:'isca-gear.glb',center:[0,1.503,.108],span:1.811,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare brow'},
+      {id:'rush',name:'Survey cord',hp:3,damage:1,speed:0.144,weight:3},
+      {id:'arc',name:'Measuring arc',hp:11,damage:2,speed:-0.078,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Green coat'},
+      {id:'map',name:'Summer charts',hp:8,speed:0.138,weight:7},
+      {id:'bank',name:'Folding banks',hp:22,damage:2,speed:-0.179,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'knot',name:'Pace knots',hp:3,damage:3,speed:0.067,weight:3},
+      {id:'line',name:'Line reels',hp:5,damage:6,speed:-0.135,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},
