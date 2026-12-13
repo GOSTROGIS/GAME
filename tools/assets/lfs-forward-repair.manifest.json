@@ -1,18 +1,19 @@
 {
   "schema": "LfsForwardRepairManifestV1",
-  "auditedOn": "2026-12-11",
+  "auditedOn": "2026-12-13",
   "scope": "current tracked historical LFS pointer claims and verified repair state",
   "summary": {
-    "pointerClaims": 130,
-    "exactPayloadsRecovered": 130,
+    "pointerClaims": 221,
+    "exactPayloadsRecovered": 221,
     "unresolved": 0,
-    "expectedBytes": 103977399,
+    "expectedBytes": 216262467,
     "byClass": {
       "bridge_runtime": 96,
       "bridge_seed": 24,
       "worldgen_source": 5,
       "fight_pilot": 2,
-      "infirmary_cast": 3
+      "infirmary_cast": 3,
+      "fight_gear": 91
     }
   },
   "sourceAudits": [
@@ -1017,6 +1018,774 @@
       "forwardAction": "preserve the verified exact payload and require authenticated upload plus clean-clone checkout before release"
     },
     {
+      "path": "site/fight/assets/alda-gear.glb",
+      "oidSha256": "5833dc13f475d97f4fb3b40ec58c313e79e46740e1059dfa76912fa145506f51",
+      "bytes": 850784,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/alma-gear.glb",
+      "oidSha256": "5a2ce12a10d8347db58081d9c0a7e59333351fc87c962255d255c3af1b1670c9",
+      "bytes": 1456140,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/arda-gear.glb",
+      "oidSha256": "0646987a7d0e9ceb0d4258a215218ce4f6d346bed19486b308c9554c63a6e1ac",
+      "bytes": 1255940,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/avar-gear.glb",
+      "oidSha256": "720e157827e51e80dfdfab80467dd5c4cc60f4ff11e2aa721cbd61cafabc3c4b",
+      "bytes": 357824,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/aven-gear.glb",
+      "oidSha256": "46d443f67eaed76798c28344db0fecd3afd951be104a8c03e4392e86ba91245f",
+      "bytes": 1078208,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/avren-gear.glb",
+      "oidSha256": "2d5ae08c91e7eaa28655e93f75c12ed60283a2eedce4cd5b45e4b04304ba0f9d",
+      "bytes": 1061168,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/batty-gear.glb",
+      "oidSha256": "d7bc3a63fc1fd7695376a4cf54b3c1aed10e703fe5a098c1cc68a8d927761347",
+      "bytes": 804460,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/bell-warden.glb",
+      "oidSha256": "2ce174af4af12b3ef1f948461f4eba95bc428cef1a7ea1c8fc859b0c7c258fce",
+      "bytes": 9530440,
+      "assetClass": "fight_pilot",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify this authored animation export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/bera-gear.glb",
+      "oidSha256": "268f8cf3826225c961e577a79eb0285306dc52cdbf453e2acdc3e154c1e71d09",
+      "bytes": 870192,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/bram-gear.glb",
+      "oidSha256": "a45e13185cbb66d0788c38a2d8a5d21fcadc991139b9192bbaf11aa0fd0d3625",
+      "bytes": 736632,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/brant-gear.glb",
+      "oidSha256": "8bbd9714c57954f446b81ac4190b66de234ad4e746a99b3507437bfe96d28576",
+      "bytes": 1038580,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/cal-gear.glb",
+      "oidSha256": "ac4170f754a0e3bb1f4b21758611ac41ec898fd2f37cead06653b00bee9fa7ef",
+      "bytes": 952804,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/dain-gear.glb",
+      "oidSha256": "2f0139c61756d4dce9860f0b356708439bb95ec7c46749e0e353d36eae4d130c",
+      "bytes": 1582488,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/dessa-gear.glb",
+      "oidSha256": "65d20afee5c8898b0929edafe3e7d54fd361164e1458ab6a5266d824e502900f",
+      "bytes": 614548,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/dilla-gear.glb",
+      "oidSha256": "ff2ddce62d6e5d0e98d2ee638054b60c16fdccf044549a4b503bf821ecc46bb7",
+      "bytes": 767900,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/dol-gear.glb",
+      "oidSha256": "fd728cba0df10dab02f418cef1139cc3ee05cd7bfcb9007cc66bb813a037df65",
+      "bytes": 1205136,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/ducket-gear.glb",
+      "oidSha256": "c8c092034029f5c0b350d7eabb3dd75426f65301ceaf9b06572faf0865ba287b",
+      "bytes": 922112,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/edda-gear.glb",
+      "oidSha256": "597e6e3eaae1535dabf02a9737a3ab2c56c027a63b478091ad8cb71a2f6cc1e1",
+      "bytes": 795836,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/esh-gear.glb",
+      "oidSha256": "58e8d9a2de56111c421c6aa45a67bf5b621f83144d99b3421673babc43d709c2",
+      "bytes": 877536,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/etty-gear.glb",
+      "oidSha256": "c09738c795c1ee34d1f4b31f5ff424cbe0bdb7045169a656912304e4e1b6769e",
+      "bytes": 1896860,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/fenning-gear.glb",
+      "oidSha256": "9411649337e1df8d0187ad3c473201561075abb24e5b1418d551ce3ca8aba805",
+      "bytes": 1593204,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/ferran-gear.glb",
+      "oidSha256": "dfc78f69b2b50d99ba65a84f10ba28e72044531374fc3af8e69a7c9b2f74eabc",
+      "bytes": 749448,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/font-gear.glb",
+      "oidSha256": "486677b21cf68854ef465aa616dbb99a0f0acdd54b3de94a2f8dd78912547b0e",
+      "bytes": 591468,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/gear.glb",
+      "oidSha256": "82b73f412fe783ec1ee41fd022f708ecee308a2437d076d960a02978d79436cf",
+      "bytes": 1183888,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/gloam-gear.glb",
+      "oidSha256": "5911a3549b25c26ad5d8e047c08900b396326371b737472d0145399842688943",
+      "bytes": 1239928,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/gorath-gear.glb",
+      "oidSha256": "2c85da74f04e4ed60d9aa3a5bba2a36d7f43410d2004d247e566dbed74a851fc",
+      "bytes": 776576,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/grell-gear.glb",
+      "oidSha256": "cf0051f901b46b9ff773dc288dd240869dad120b79473507c84436501c1f3b4b",
+      "bytes": 1118260,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/griff-gear.glb",
+      "oidSha256": "fcbc58a04c3b1ce7c8b77ead8b72496a640080df95384b5a6be0d0bf86ce3b26",
+      "bytes": 2292504,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/halric-gear.glb",
+      "oidSha256": "6de50c8709664caee4ba4f9aa618baf5b625c4e6ca6dc6139e85425cd31f40d3",
+      "bytes": 1913780,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/heth-gear.glb",
+      "oidSha256": "a6ccb9bdabae7c7673b01f7aa4223577fc90ed69dfb8b3790ec837b39a766abc",
+      "bytes": 1372800,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/hobb-gear.glb",
+      "oidSha256": "b723b23e7eb9a605ca55eced0f190a2b253b3092cff6a47f403d42bf3fa9e852",
+      "bytes": 817244,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/iolan-gear.glb",
+      "oidSha256": "93c96a7e8ba83680e8227a3d48ada3eae52c2ce3f64e726871325a1fc2828272",
+      "bytes": 854132,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/iri-gear.glb",
+      "oidSha256": "44d6fda22f081fc3f2746abac4cfad34706cbebd00f1ffe386d5dd93db2e2972",
+      "bytes": 1214396,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/isca-gear.glb",
+      "oidSha256": "11b508e7d5a6be733a4fa3f72be1fbd4200c5d9608126cf896a0ef5be456c8e4",
+      "bytes": 1715712,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/iva-gear.glb",
+      "oidSha256": "e562ca65bdf4c42ac8692297b8bff0206a809a37da3eae3a2ad4df0acb24f147",
+      "bytes": 1215256,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/iven-gear.glb",
+      "oidSha256": "3a5767f4927af98fc98fc9d16f374493dfb9b4502a5e84e244683b17eb2af3a2",
+      "bytes": 1204592,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/joric-gear.glb",
+      "oidSha256": "93f67a64a47e94ceb9498ff65b9c3cce5b57c7def73604db052b435d622a070f",
+      "bytes": 1305440,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/joryn-gear.glb",
+      "oidSha256": "ddb2b6c2940b22491fbc51344d29ef9210a26ce6c0b38740393fbcff23cd1318",
+      "bytes": 686196,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/joss-gear.glb",
+      "oidSha256": "19545877dee127caf872bbcd3383f0408330e900f3c89594711e02543905fbac",
+      "bytes": 1867960,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/kaia-gear.glb",
+      "oidSha256": "68134879d07a01864f351bb6203b56e76878d8e307a1a55e7c48b74561727af0",
+      "bytes": 969644,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/kell-gear.glb",
+      "oidSha256": "86be81d131cc213c760ece9fd21a98b7163ec6885498ff75c1521bf6a9ddbb05",
+      "bytes": 3404484,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/kethran-gear.glb",
+      "oidSha256": "1c0ce4ea55c6db6e8fe0d46e73c0238e3b10b438cd74d76ed6d5bff181a7f4cf",
+      "bytes": 537688,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/kett-gear.glb",
+      "oidSha256": "7f61026e59de81707993d08b7813400058b9516c0c9e9b459084fee2553c04f6",
+      "bytes": 578420,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/knucklelatch.glb",
+      "oidSha256": "a9b58c0e679a8404736e470301bc154c16f5f84e9d62a44c8a8b6092415de650",
+      "bytes": 4916988,
+      "assetClass": "fight_pilot",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify this authored animation export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/kora-gear.glb",
+      "oidSha256": "63f8545a2c8997dca311db8a2563bfa246b44d4673e44a949b6df5ca029ed348",
+      "bytes": 1311720,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/lodger-gear.glb",
+      "oidSha256": "e67590e9a2c62ba8d41d1a07b05dad85f639a5e8ad862e777bc64a70e728dffc",
+      "bytes": 421216,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/maela-gear.glb",
+      "oidSha256": "45f99714e0dc80c653d2f223269b7f7f192ce47af21a16d67c85d7b95cc64041",
+      "bytes": 1130744,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/mara-gear.glb",
+      "oidSha256": "f18a01979cd2a97c984ab597ee5ac3a84397ed0672ca582287173d5a9e0c254c",
+      "bytes": 891648,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/mardek-gear.glb",
+      "oidSha256": "4da49eec2e19f2a0eacb4ef932bbb11f4848caa7ff5f1e40818a06a3c6022c32",
+      "bytes": 966756,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/marn-gear.glb",
+      "oidSha256": "3b861ad207a3fcf3c828bb42f54c084e179a0ecbae1c165b460744b898ff8e50",
+      "bytes": 1901172,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/mason-gear.glb",
+      "oidSha256": "2db6b013489ec7860cfcb7e4482156730df5b4a75cef183fbcbefa28be6c0591",
+      "bytes": 710080,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/mavis-gear.glb",
+      "oidSha256": "76f27245d63ec2a7330cec24a602b614a16be59c4c91f5eb3ca9c62d633b0471",
+      "bytes": 2016312,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/merab-gear.glb",
+      "oidSha256": "03344c3921c897a4b3b72a8614ce1c5d3496ea521bf2e77088cc04e8af54856d",
+      "bytes": 1349188,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/minn-gear.glb",
+      "oidSha256": "5d3f2de6eab2e269dd9f5b0a4a6fb701389b08fb7e7b06a95f0aa83573f39c79",
+      "bytes": 840344,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/minute-gear.glb",
+      "oidSha256": "60dc58e774f3ed1c6749914a015ffb9f3e08beaad98deaf5e69fe54859cfb6de",
+      "bytes": 910512,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/moira-gear.glb",
+      "oidSha256": "f527e5c67bae81f2dbf4188717580cd378486dccb505b6ea484d45e61d8ac15f",
+      "bytes": 1009980,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/nabroth-gear.glb",
+      "oidSha256": "f9be80aadc28b8af0343ffabf2e3a4d3308b245b7be0e48495cc353c1dbbc474",
+      "bytes": 1292300,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/nelle-gear.glb",
+      "oidSha256": "a47e90f8ca5a9416541eac865904de2830ce42c77b5ae4a91992b0889c13d0ca",
+      "bytes": 980820,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/nerin-gear.glb",
+      "oidSha256": "06282bd4be7dc85b27b23a6a66d110a16152558484bbea994bcd045e9b640c56",
+      "bytes": 695932,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/neris-gear.glb",
+      "oidSha256": "87e71a38f4a53f84e2079b6e378c41fe6aa780482bf0478768558f67ea1a5a5a",
+      "bytes": 852532,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/netta-gear.glb",
+      "oidSha256": "71c922ad1143f6b2cc8eb1059d7bd17e482665c514faf075a08efb38d05ed61a",
+      "bytes": 1483520,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/nhal-gear.glb",
+      "oidSha256": "51b65101c0ba17cfede4a8b2206ec8a9e47f5799b1e1fbed07f2d54c972e851f",
+      "bytes": 1286372,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/nimar-gear.glb",
+      "oidSha256": "d7461cba586e428a6338a0bca57011b79221374046040e3e3b951b5291b0eba4",
+      "bytes": 1422368,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/olan-gear.glb",
+      "oidSha256": "e6554f126091b8a6ba5ed05692bba2791d247850a60d52d4851eb2d4b3f41a4d",
+      "bytes": 838684,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/orik-gear.glb",
+      "oidSha256": "f91c6d8f937c2a20bb6bd7e0283ba96f2a1af2cccbb1affc038dce09d1a7d419",
+      "bytes": 985976,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/oris-gear.glb",
+      "oidSha256": "4d9791290a6452eeb11d7fa09d71340d23c9b5d7151050415d7d8b9bc83febd7",
+      "bytes": 711168,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/orra-gear.glb",
+      "oidSha256": "e2c0eb598d9ca346dd7a61012b2958ac08d8ccff727988ac7e87b2baa74ca108",
+      "bytes": 838464,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/orrabas-gear.glb",
+      "oidSha256": "c153b63c2f35ea89c4f331924cf4dcd3cab375ea3cb4eb89818bb409e2ea3789",
+      "bytes": 1048124,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/perrin-gear.glb",
+      "oidSha256": "c70f20a21a0fe65c27671fb02acaa96cead6b41bb13b7ec837997e2771b8f2c0",
+      "bytes": 2344412,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/perris-gear.glb",
+      "oidSha256": "1876aeb062171d49fd31084136336b305c6f5f6dc078acbe9e34ca7eafb0cbbe",
+      "bytes": 1651020,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/physicker-gear.glb",
+      "oidSha256": "9c077aa48c5f561e99de969e0fa5d46da3414e98f24d5341690a6f000d388e3c",
+      "bytes": 1272348,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/pritch-gear.glb",
+      "oidSha256": "65cccc439039d381b356212a5e66c0ff52c7f990ca6cf96d495cff613125d659",
+      "bytes": 857660,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/road-gear.glb",
+      "oidSha256": "f1383a63b1851fdf47212ef33859a0a131b6bcac1d5bfca44fd4b9adb6027658",
+      "bytes": 527600,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/roan-gear.glb",
+      "oidSha256": "77794d767b755552b84749c7411ac6dac90287ae68fd2ebb365b5a16cce8635c",
+      "bytes": 3198684,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/runner-gear.glb",
+      "oidSha256": "7dade1548a5ba0dd8a5c39e7e388250ca2354c7a182b359da27b2937ea664e6e",
+      "bytes": 606828,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/sahr-gear.glb",
+      "oidSha256": "841020e3a26a71c688ceb5590cf893c2635da702f1043f1d2063b57f024a2907",
+      "bytes": 853344,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/sarette-gear.glb",
+      "oidSha256": "3418d86ec03dc954f84da0f13d02a42c9b509d29fe7952a904d4d6c568a8efe2",
+      "bytes": 1328288,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/sava-gear.glb",
+      "oidSha256": "1bddd1b598bbf111528638ef31fc5dc68948911e50329a2568cd4592088ef7c0",
+      "bytes": 1470212,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/scion-gear.glb",
+      "oidSha256": "e526ca4bb21a3438d6c56103a31f211dca329d81acf0293317184e196ac4ba90",
+      "bytes": 937136,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/seer-gear.glb",
+      "oidSha256": "94d84331c39379344225ef434696f8b0e7bbbf1f4d2181aa9255589191c925bf",
+      "bytes": 900072,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/seln-gear.glb",
+      "oidSha256": "9034ba91cc476314773559f0e4cdcd7d98ef12171364b4c6fe50cef632303f4e",
+      "bytes": 897720,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/seraphel-gear.glb",
+      "oidSha256": "fb4315610c6abc57bc2266ced94d04568ee8a9e85af5f08c24b787ad7bc397a3",
+      "bytes": 1474624,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/tarn-gear.glb",
+      "oidSha256": "6febcbac8607b4640dd618e1f99c51a9cc50bc1d5a72262eda66f989700d7265",
+      "bytes": 769640,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/tess-gear.glb",
+      "oidSha256": "a8e39a7c917ad12ea248a7dc1ec6e1be43f08f269b68de355088322d999b62cb",
+      "bytes": 1812572,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/thorn-gear.glb",
+      "oidSha256": "463ddc5958a751b0ce2692825e83873e7f86cb328844b0573ce97724937dd3f5",
+      "bytes": 1437112,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/torren-gear.glb",
+      "oidSha256": "a79cd652ee48017b55f728b5d03012d4c2e8e47850729c1fd46eb92c7bc7f65c",
+      "bytes": 978452,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/vellin-gear.glb",
+      "oidSha256": "a4369c0414425bd968f972c6e3e652a43a506cee512856157085b9f76e9645c7",
+      "bytes": 871752,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/vesca-gear.glb",
+      "oidSha256": "15687437ea532a2cce1c62b67be53b12909b73f2e334aa5671cfdfe69fea9cba",
+      "bytes": 859116,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/vesper-cant.glb",
+      "oidSha256": "d60c985454ae700d96e46a17efd7589326458bfb0efcbb281d1238d9e51a5366",
+      "bytes": 8911500,
+      "assetClass": "infirmary_cast",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/vespera-gear.glb",
+      "oidSha256": "fae14f3e1f3cb317d8235e1965d1d321d74cd310598259c8bcae66a2331dd045",
+      "bytes": 1051452,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/winna-gear.glb",
+      "oidSha256": "3375cf883f0bf12023cb69fb31dad9aab9ec8983650b3f45c8c0810da7290dbf",
+      "bytes": 1559452,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/yarroway-gear.glb",
+      "oidSha256": "4e290ccc267de1966cd891e86eab5ea743e12f17f13a9a9803fcb9d72c87e475",
+      "bytes": 1339988,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/ysra-gear.glb",
+      "oidSha256": "290c7cc4aa7ebd583c4104965c2ceaab718afa16a022af6ebf5eee2e4670bb73",
+      "bytes": 1805412,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/fight/assets/zaroth-gear.glb",
+      "oidSha256": "048520ff038f4635665a904ffe6f0f4ded4af8a2d8258d4a1f8626be7ce533ba",
+      "bytes": 1136632,
+      "assetClass": "fight_gear",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the fitted armour export against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/infirmary/saints/orrin-wake.glb",
+      "oidSha256": "ed47c15636c820174be4b94dddf642232375d8bc9140044bd9a942adcdee654d",
+      "bytes": 8570328,
+      "assetClass": "infirmary_cast",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "site/infirmary/saints/sister-sile.glb",
+      "oidSha256": "91bd63c3970e460f4e579acf9f3393a643cf4e5ba97873489b345ad7a4c2c7a8",
+      "bytes": 8706164,
+      "assetClass": "infirmary_cast",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
+    },
+    {
       "path": "tools/worldgen/generated/source/dtm-conditioned.tif",
       "oidSha256": "4ee5308d557f1dc26a1c41d9ee3cfa089d92f3a1a1d70d64c641fab688a3cb9e",
       "bytes": 6727313,
@@ -1055,46 +1824,6 @@
       "assetClass": "worldgen_source",
       "status": "recovered_exact_payload",
       "forwardAction": "preserve the verified exact payload and require authenticated upload plus clean-clone checkout before release"
-    },
-    {
-      "path": "site/fight/assets/bell-warden.glb",
-      "oidSha256": "fd6522b172a8cba922d883cf0815ea4c949840ab7c350ee5b65b20a6ab645fdc",
-      "bytes": 3449424,
-      "assetClass": "fight_pilot",
-      "status": "recovered_exact_payload",
-      "forwardAction": "Verify this authored animation export against its published Git LFS payload in acceptance."
-    },
-    {
-      "path": "site/fight/assets/knucklelatch.glb",
-      "oidSha256": "90ef409c588ada4ac3b9313b31d4c5febdf1092c366fa599ef46088317be2ac7",
-      "bytes": 4898824,
-      "assetClass": "fight_pilot",
-      "status": "recovered_exact_payload",
-      "forwardAction": "Verify this authored animation export against its published Git LFS payload in acceptance."
-    },
-    {
-      "path": "site/fight/assets/vesper-cant.glb",
-      "oidSha256": "8e6236db3252d363aab5197962a169ff88ecc122163778e78bb5fdb331740753",
-      "bytes": 8891240,
-      "assetClass": "infirmary_cast",
-      "status": "recovered_exact_payload",
-      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
-    },
-    {
-      "path": "site/infirmary/saints/orrin-wake.glb",
-      "oidSha256": "ed47c15636c820174be4b94dddf642232375d8bc9140044bd9a942adcdee654d",
-      "bytes": 8570328,
-      "assetClass": "infirmary_cast",
-      "status": "recovered_exact_payload",
-      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
-    },
-    {
-      "path": "site/infirmary/saints/sister-sile.glb",
-      "oidSha256": "91bd63c3970e460f4e579acf9f3393a643cf4e5ba97873489b345ad7a4c2c7a8",
-      "bytes": 8706164,
-      "assetClass": "infirmary_cast",
-      "status": "recovered_exact_payload",
-      "forwardAction": "Verify the authored saint model against its published Git LFS payload in acceptance."
     }
   ]
 }
