@@ -1,0 +1,50 @@
+{
+  "sha256": "d15562a4957d7d89a7bdf2ce5a9ae1f90e796fa28493fca1674a7c03de391c04",
+  "joint": "Bellows",
+  "stats": {
+    "Attack": [
+      8801,
+      9487,
+      8453,
+      7656
+    ],
+    "Hit": [
+      9380,
+      9367,
+      9509,
+      8895
+    ],
+    "Idle": [
+      8487,
+      7818,
+      7631,
+      7813
+    ],
+    "Move": [
+      10169,
+      10416,
+      10203,
+      10417
+    ],
+    "Victory": [
+      8506,
+      8562,
+      8555,
+      8518
+    ],
+    "Yield": [
+      9312,
+      10065,
+      10374,
+      10603
+    ]
+  },
+  "bones": 22,
+  "meshes": 20,
+  "sampledVertices": 51398,
+  "movedVertices": 10637,
+  "peakTravelInModelDiagonals": 0.03232920548158187,
+  "changedPixels": 1423,
+  "modelPixels": 10836,
+  "animationClips": 6
+}
