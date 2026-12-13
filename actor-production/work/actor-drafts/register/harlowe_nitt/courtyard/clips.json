@@ -1,0 +1,50 @@
+{
+  "sha256": "9339fb0ef301a03d193ae0aeb77229fbc033230f1a29ceda7314e69eb5a150b6",
+  "joint": "Lantern",
+  "stats": {
+    "Attack": [
+      14791,
+      13843,
+      11540,
+      9867
+    ],
+    "Hit": [
+      14688,
+      14464,
+      13332,
+      11996
+    ],
+    "Idle": [
+      11930,
+      10632,
+      10100,
+      9982
+    ],
+    "Move": [
+      15270,
+      14252,
+      15152,
+      15102
+    ],
+    "Victory": [
+      13258,
+      12921,
+      13380,
+      12546
+    ],
+    "Yield": [
+      12874,
+      15481,
+      16514,
+      17104
+    ]
+  },
+  "bones": 21,
+  "meshes": 30,
+  "sampledVertices": 78742,
+  "movedVertices": 8570,
+  "peakTravelInModelDiagonals": 0.024180972708051442,
+  "changedPixels": 1234,
+  "modelPixels": 14983,
+  "animationClips": 6
+}
