@@ -1,0 +1,50 @@
+{
+  "sha256": "79a338d160b27728e7656ebf9384ee93f0a5ce8dbadb337d0cc3895e7f56b5bf",
+  "joint": "Pipe",
+  "stats": {
+    "Attack": [
+      7482,
+      9250,
+      8151,
+      6464
+    ],
+    "Hit": [
+      9403,
+      8463,
+      7782,
+      6267
+    ],
+    "Idle": [
+      5126,
+      5257,
+      4605,
+      4490
+    ],
+    "Move": [
+      7684,
+      6013,
+      7800,
+      7452
+    ],
+    "Victory": [
+      7593,
+      7097,
+      6960,
+      4753
+    ],
+    "Yield": [
+      6209,
+      7422,
+      8610,
+      9014
+    ]
+  },
+  "bones": 37,
+  "meshes": 28,
+  "sampledVertices": 75432,
+  "movedVertices": 4708,
+  "peakTravelInModelDiagonals": 0.006950827562199694,
+  "changedPixels": 234,
+  "modelPixels": 8861,
+  "animationClips": 6
+}
