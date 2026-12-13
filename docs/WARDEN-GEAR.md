@@ -262,6 +262,12 @@ Coal studs, slate strips and marking chalk add 17 health and 4 damage at 14 load
 
 ![Cinder Mason in both sets from the front and back, attacking and moving](mason-gear.jpg)
 
+### [Heth Ninefingers](https://gostrogis.github.io/GAME/fight/?player=heth_ninefingers&opponent=knucklelatch)
+
+Heth keeps the spools on his wrists to free his hands for the wheel. The braid, tassels and thimbles add 15 health and 4 damage at 15 load. The spindle crown, pocket looms and bobbins weigh 46.
+
+![Heth Ninefingers in both sets from the front and back, attacking and moving](heth-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

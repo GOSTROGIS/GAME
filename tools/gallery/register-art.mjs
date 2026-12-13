@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['griff_thatcham', {
+    house: 'pelt_court',
+    alt: 'A brindled bulldog holds a brass balance. Lead weights hang from his cuffs.',
+  }],
+  ['arda_ducket', {
+    house: 'pelt_court',
+    alt: 'A beaver in a patched green mill smock holds a dripping wooden rule.',
+  }],
   ['joric_loam', {
     house: 'pelt_court',
     alt: 'A blue-eyed jackdaw in a feathered hood and yellow sash grips a folding chimney brush.',

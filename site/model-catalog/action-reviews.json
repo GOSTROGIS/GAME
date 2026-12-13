@@ -1202,5 +1202,33 @@
       "combat": "b6179d289f71e2219e954733f34061ef3f32659053538a0c48de8c48e6204571"
     },
     "sheetSha256": "c29a677d360ca29353d1b966ab9de713ed06276d1219532cccad5b48063d9a85"
+  },
+  "register/seam_eel": {
+    "sha256": "86b2dff50a72d714e8b9afe5644de36d1a165d5fff0a80cd3c7898e1150fd60c",
+    "portrait": "site/factions/ninth_hour/seam_eel.png",
+    "portraitSha256": "de4715680de64c54eb4995706f9c5d4ae07c1464503590464a632b18886a1c7b",
+    "silhouette": "A red thread runs through the needle above a file of blinking eyes",
+    "rear": "Fine herringbone stitches cross the dark ribbon between the fins",
+    "views": {
+      "study": "a690ad35715a102675b4a22b3a9fe781374618e166cd1a24dccd0e145ecbcde7",
+      "side": "d07635367bd9fde131b3b0c0d89ffbe338fdfac828c4d2c2697ff5caf400fc07",
+      "rear": "1e00a680bbc8cfc1f90679b917acea75fd05acfa6cb480913a046acc09d43f0c",
+      "combat": "a21688e4746d97a5948d87587f3ebdeeef50f7137500a3a44342e66e7720d3c4"
+    },
+    "sheetSha256": "6cfdb6588587a48393f4743791b16deda9dc18e73f6e3fe38add34221ef38006"
+  },
+  "register/heth_ninefingers": {
+    "sha256": "ac482d42393cec8a88507113739b44d18fb8270a3d0ba52b2fca1313c3e66791",
+    "portrait": "site/factions/ninth_hour/heth_ninefingers.png",
+    "portraitSha256": "9d518653f2de2503c2000314dd17df8a993782b731a26fa336a0f346c3a07ddb",
+    "silhouette": "The stooped tailor leans over his wheel with one hand on the crank",
+    "rear": "Warp threads stretch from a row of spindles to the high rail of the loom",
+    "views": {
+      "study": "d6aad15dcdd6e881097b9e3ae9652ad40fe4cc5284aee4e00a68b4ecafd9d293",
+      "side": "c0a55ac0e058f74b17add2e93367b820d2b1f756e3ce854a7c6543d24aff57e8",
+      "rear": "6d4acdc794ddc1b256baf307b3b4c96b3e609d0c0c2ac563fef3b454cdd1f6ab",
+      "combat": "21ee1f4969ec1ccf16aa55c6f54868b843b83053f07d3994b5015dec2aa9522b"
+    },
+    "sheetSha256": "c11c0dcad5166928c70531eb0856c1d7d93ca31b9163b648451ca5bf8a2bb88f"
   }
 }

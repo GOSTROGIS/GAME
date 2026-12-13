@@ -197,6 +197,7 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 // warning steam, eye highlights, and the original metals at the wing tips.
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 const warningMaterials = {
+  'Unlit silk': ['Cochineal', 'Garnet', 'Gold stitch', 'Lash', 'Eye white', 'Honey iris', 'Dulled bronze', 'Reflected red', 'Jet', 'Eye glint', 'Tear', 'Thread', 'Silver needle', 'Needle shadow', 'Struck brass', 'Taut loop'],
   'Coastal hide': ['Socket', 'Oxide teeth', 'Enamel points', 'Nacre.001', 'Foam', 'Tide', 'Receding water', 'Gothic fret', 'Thin water', 'Meniscus', 'Drain'],
   'Pearl shell': ['Patina', 'Struck brass', 'Dulled bronze', 'Seal wax', 'Opal', 'Inner light', 'Living flame', 'Crystal', 'Rim enamel', 'Dark well', 'Amber eye', 'Jet', 'Eye glint'],
   'Red sow': ['Cleft', 'Raw lip', 'Saliva', 'Gullet', 'Palate', 'Tooth', 'Clouded eye', 'Iris', 'Eye glint', 'Pore', 'Stubble', 'Pewter', 'Gilded edge', 'Muzzle', 'Ivory dish', 'Soup spoons', 'Dulled bronze'],

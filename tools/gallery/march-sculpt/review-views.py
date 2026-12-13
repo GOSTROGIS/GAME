@@ -1943,6 +1943,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "seam_eel":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.586, 0.046, (0, -0.046, 0.623), 1.669),
+                    (-1.467, 0.147, (0, -0.083, 0.612), 1.678),
+                    (2.095, 0.141, (0, -0.046, 0.639), 1.734),
+                    (-1.026, 0.159, (0, -0.084, 0.631), 1.68),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "heth_ninefingers":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.508, 0.097, (0, -0.048, 0.934), 2.142),
+                    (-1.394, 0.097, (0, -0.048, 0.934), 2.142),
+                    (3.38, 0.097, (0, -0.048, 0.934), 2.142),
+                    (-0.164, 0.153, (0, -0.048, 0.934), 2.142),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

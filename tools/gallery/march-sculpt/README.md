@@ -896,3 +896,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Pearl Lamprey](../../../docs/animation/pearl-lamprey.gif) | pearl.py | Head and Pearl |
 | [Pearl Nautilus](../../../docs/animation/pearl-nautilus.gif) | pearlnautilus.py | Head and Shell |
+
+### The thread in the witness coat
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Seam Eel](../../../docs/animation/seam-eel.gif) | seameel.py | Head and Needle |
+| [Heth Ninefingers](../../../docs/animation/heth-ninefingers.gif) | heth.py | Head and Wheel |

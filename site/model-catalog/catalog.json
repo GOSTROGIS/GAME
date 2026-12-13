@@ -1,5 +1,5 @@
 {
-  "revision": "d72841fa2b6cca4f4c11b9d312f4102df9c27815",
+  "revision": "3001e674f70f29b7f4ae292d534a12110403b313",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -5899,15 +5899,14 @@
     },
     "bestiary/thirst_wicker": {
       "model": "work/actor-drafts/bestiary/thirst_wicker/thirst-wicker.glb",
-      "bytes": 2916020,
-      "sha256": "9f6482a4b50b44b6ea9c21388a0e74459007554adecc0f97018d85325ea417af",
+      "bytes": 3015952,
+      "sha256": "05564e8a4295262f11efe382efc3b43f1e527f61a20ba3ff61882782898630de",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6",
-        "timestamp": 1797104740
-      },
-      "archiveRevision": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6"
+        "commit": "3001e674f70f29b7f4ae292d534a12110403b313",
+        "timestamp": 1797133284
+      }
     },
     "bestiary/gnomon_stalker": {
       "model": "work/actor-drafts/bestiary/gnomon_stalker/gnomon-stalker.glb",
@@ -5962,7 +5961,8 @@
       "studio": {
         "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
         "timestamp": 1797105097
-      }
+      },
+      "archiveRevision": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1"
     },
     "cast/sae_dune": {
       "model": "work/actor-drafts/cast/sae_dune/sae-dune.glb",
@@ -6175,7 +6175,8 @@
       "studio": {
         "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
         "timestamp": 1797108910
-      }
+      },
+      "archiveRevision": "7a30ade90e6381c2f8ce83730e3172ca63b447a8"
     },
     "cast/tess_drail": {
       "model": "work/actor-drafts/cast/tess_drail/tess-drail.glb",
@@ -6208,7 +6209,8 @@
       "studio": {
         "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
         "timestamp": 1797108910
-      }
+      },
+      "archiveRevision": "7a30ade90e6381c2f8ce83730e3172ca63b447a8"
     },
     "bestiary/ballast_brawler": {
       "model": "work/actor-drafts/bestiary/ballast_brawler/ballast-brawler.glb",
@@ -6373,7 +6375,8 @@
       "studio": {
         "commit": "2115e766cd59af2011a656eee0b64371a5248195",
         "timestamp": 1797110434
-      }
+      },
+      "archiveRevision": "2115e766cd59af2011a656eee0b64371a5248195"
     },
     "bestiary/hull_rasp": {
       "model": "work/actor-drafts/bestiary/hull_rasp/hull-rasp.glb",
@@ -6429,7 +6432,8 @@
       "studio": {
         "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
         "timestamp": 1797112202
-      }
+      },
+      "archiveRevision": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e"
     },
     "bestiary/copper_pipe_crawler": {
       "model": "work/actor-drafts/bestiary/copper_pipe_crawler/copper-pipe-crawler.glb",
@@ -6517,7 +6521,8 @@
       "studio": {
         "commit": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
         "timestamp": 1797113292
-      }
+      },
+      "archiveRevision": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de"
     },
     "cast/lissi_dell": {
       "model": "work/actor-drafts/cast/lissi_dell/lissi-dell.glb",
@@ -6572,7 +6577,8 @@
       "studio": {
         "commit": "ce37e32a5864cdce55ff1da7eb46ef31f2225c89",
         "timestamp": 1797114691
-      }
+      },
+      "archiveRevision": "ce37e32a5864cdce55ff1da7eb46ef31f2225c89"
     },
     "bestiary/understep_flitter": {
       "model": "work/actor-drafts/bestiary/understep_flitter/understep-flitter.glb",
@@ -6793,7 +6799,8 @@
       "studio": {
         "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
         "timestamp": 1797117768
-      }
+      },
+      "archiveRevision": "50f43c8b80501b7f04507e69d12298a929a36a5e"
     },
     "bestiary/saddleburr_clinger": {
       "model": "work/actor-drafts/bestiary/saddleburr_clinger/saddleburr-clinger.glb",
@@ -6815,7 +6822,8 @@
       "studio": {
         "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
         "timestamp": 1797117768
-      }
+      },
+      "archiveRevision": "50f43c8b80501b7f04507e69d12298a929a36a5e"
     },
     "bestiary/wayside_shoveller": {
       "model": "work/actor-drafts/bestiary/wayside_shoveller/wayside-shoveller.glb",
@@ -7079,6 +7087,28 @@
       "studio": {
         "commit": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
         "timestamp": 1797131077
+      }
+    },
+    "register/seam_eel": {
+      "model": "work/actor-drafts/register/seam_eel/courtyard/model.glb",
+      "sha256": "86b2dff50a72d714e8b9afe5644de36d1a165d5fff0a80cd3c7898e1150fd60c",
+      "bytes": 9316216,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "3001e674f70f29b7f4ae292d534a12110403b313",
+        "timestamp": 1797133284
+      }
+    },
+    "register/heth_ninefingers": {
+      "model": "work/actor-drafts/register/heth_ninefingers/courtyard/model.glb",
+      "sha256": "ac482d42393cec8a88507113739b44d18fb8270a3d0ba52b2fca1313c3e66791",
+      "bytes": 14819376,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "3001e674f70f29b7f4ae292d534a12110403b313",
+        "timestamp": 1797133284
       }
     }
   }

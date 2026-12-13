@@ -550,6 +550,23 @@ export const fittings=new Map([
       {id:'brazier',name:'Braziers',hp:5,damage:6,speed:-0.128,weight:12}
     ]}
   ]}],
+  ['heth_ninefingers',{name:'Heth Ninefingers',file:'heth-gear.glb',center:[0,1.431,.415],span:1.674,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare head'},
+      {id:'silk',name:'Choir braid',hp:5,damage:1,speed:0.102,weight:4},
+      {id:'spindle',name:'Spindle crown',hp:12,damage:2,speed:-0.093,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Tailor’s smock'},
+      {id:'tassel',name:'Silk tassels',hp:9,speed:0.131,weight:7},
+      {id:'loom',name:'Pocket looms',hp:24,damage:1,speed:-0.176,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bare cuffs'},
+      {id:'thimble',name:'Thimbles',hp:1,damage:3,speed:0.054,weight:4},
+      {id:'spool',name:'Bobbins',hp:5,damage:6,speed:-0.123,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

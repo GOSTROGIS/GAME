@@ -460,6 +460,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-pearl-lamprey.jpg) · [Player views](yard-pearl-lamprey-players.jpg)
 
+## The thread in the witness coat
+
+[Seam Eel](animation/seam-eel.gif) · The eyes shut in pairs. Slip out before the loop closes on frame 41.
+
+[Heth Ninefingers](animation/heth-ninefingers.gif) · Watch for the first turn of the wheel. The thread sweeps the floor on frame 46.
+
+[Impact frames](yard-seam-eel.jpg) · [Player views](yard-seam-eel-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

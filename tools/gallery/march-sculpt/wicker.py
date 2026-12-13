@@ -292,6 +292,41 @@ for s in sides:
     bundle(a, e, 0.096, group(n), (0.224, 0.751))
     bundle(e, h, 0.081, group(n + ".Lower"), (0.096, 0.388, 0.874))
     bundle(h, d, 0.083, group(n + ".Hand"), (0.413, 0.832), 9)
+    if s == -1:
+        # The willow on the outer wrist has worked loose beneath the
+        # binding. The pale split ends point away from the gripping tips.
+        state = rng.getstate()
+        w = group(n + ".Hand")
+        for j in range(13):
+            phi = 0.19 * j - 1.03
+            out = s * X * cos(phi) + F * sin(phi)
+            width = r(0.005, 0.011)
+            start = h.lerp(d, 0.43) + out * 0.069
+            turn = start + out * r(0.042, 0.089) - Z * r(0.019, 0.091)
+            end = start + out * r(0.083, 0.197) - Z * r(0.193, 0.352)
+            hook = end + s * X * r(-0.013, 0.051) - Z * r(0.028, 0.079)
+            rod(
+                [start, turn, end, hook],
+                width,
+                w,
+                [fiber, straw, tar, rear][j % 4],
+                n=15,
+                end=0.21,
+            )
+            if j % 3:
+                rod(
+                    [
+                        end,
+                        end.lerp(hook, 0.68) + out * 0.012,
+                        hook + out * 0.033 - Z * 0.021,
+                    ],
+                    width * 0.41,
+                    w,
+                    straw,
+                    n=7,
+                    end=0.15,
+                )
+        rng.setstate(state)
     for j in range(-2, 3):
         w = group(n + ".Tips")
         v = d + P(0.036 * j, 0.021 * cos(j), 0.071)

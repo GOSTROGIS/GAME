@@ -397,6 +397,17 @@ export const legacyProfiles={
     move:[44, 2.68, 0, 2.244, 'The newest chamber flashes three times. Sidestep the paired lashes.', .50],
     recovery:.88
   },
+  seam_eel:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Seam Eel',region:'Hearthmere',
+    move:[41, 2.92, 0, 1.245, 'The eyes close in a wave. Cross out of the loop before the last eye shuts.', {radius:.76,engage:2.16}],
+    recovery:.66
+  },
+  heth_ninefingers:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Heth Ninefingers',region:'Hearthmere',
+    training:{vigor:1,endurance:1,dexterity:3,resolve:2,focus:3},
+    move:[46, 2.67, 0, 2.97, 'The wheel turns. Sidestep the sweep of red thread.', .67],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

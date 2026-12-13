@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        seam_eel:['Cochineal','Garnet','Gold stitch','Lash','Eye white','Honey iris','Dulled bronze','Reflected red','Jet','Eye glint','Tear','Thread','Silver needle','Needle shadow','Struck brass','Taut loop'],
         pearl_lamprey:['Socket','Oxide teeth','Enamel points','Nacre.001','Foam','Tide','Receding water','Gothic fret','Thin water','Meniscus','Drain'],
         pearl_nautilus:['Patina','Struck brass','Dulled bronze','Seal wax','Opal','Inner light','Living flame','Crystal','Rim enamel','Dark well','Amber eye','Jet','Eye glint'],
         tithe_sow:['Cleft','Raw lip','Saliva','Gullet','Palate','Tooth','Clouded eye','Iris','Eye glint','Pore','Stubble','Pewter','Gilded edge','Muzzle','Ivory dish','Soup spoons','Dulled bronze'],

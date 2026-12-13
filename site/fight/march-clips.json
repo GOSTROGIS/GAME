@@ -1275,7 +1275,7 @@
       "Yield": 66
     }
   },
-  "9f6482a4b50b44b6ea9c21388a0e74459007554adecc0f97018d85325ea417af": {
+  "05564e8a4295262f11efe382efc3b43f1e527f61a20ba3ff61882782898630de": {
     "key": "bestiary/thirst_wicker",
     "frames": {
       "Idle": 116,
@@ -3200,6 +3200,17 @@
       "Yield": 68
     }
   },
+  "ac482d42393cec8a88507113739b44d18fb8270a3d0ba52b2fca1313c3e66791": {
+    "key": "register/heth_ninefingers",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 84,
+      "Hit": 22,
+      "Victory": 93,
+      "Yield": 72
+    }
+  },
   "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee": {
     "key": "register/hush_ape",
     "frames": {
@@ -3286,6 +3297,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 74
+    }
+  },
+  "86b2dff50a72d714e8b9afe5644de36d1a165d5fff0a80cd3c7898e1150fd60c": {
+    "key": "register/seam_eel",
+    "frames": {
+      "Idle": 88,
+      "Move": 38,
+      "Attack": 78,
+      "Hit": 22,
+      "Victory": 94,
+      "Yield": 66
     }
   },
   "e054705c032944f0303826a93088e81e7984178f79a1376bdbbc09dcef9fbd8c": {

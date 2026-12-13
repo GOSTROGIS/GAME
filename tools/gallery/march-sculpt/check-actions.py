@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "heth_ninefingers": (116, 48, 84, 22, 93, 72),
+    "seam_eel": (88, 38, 78, 22, 94, 66),
     "pearl_nautilus": (102, 44, 88, 24, 96, 80),
     "pearl_lamprey": (98, 38, 63, 17, 82, 58),
     "cinder_mason": (106, 42, 72, 24, 90, 74),
@@ -334,6 +336,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "heth_ninefingers",
+    "seam_eel",
     "pearl_nautilus",
     "pearl_lamprey",
     "cinder_mason",
@@ -1311,6 +1315,46 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "heth_ninefingers":
+
+        def joint_pose(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        for socket, hand in [("Frame", "Hand.-1"), ("Handle", "Hand.1")]:
+            held = np.linalg.inv(joint_pose(socket)) @ joint_pose(hand)
+            assert np.max(np.abs(held - held[0])) < 0.00001
+        if name == "Attack":
+            assert (
+                np.linalg.norm(joint_pose("Thread")[46, :3, 3] - [0, -1.385, 0.759])
+                < 0.003
+            )
+        for side in ("1", "-1"):
+            for parent, child in [
+                ("Spine", "Arm." + side),
+                ("Forearm." + side, "Hand." + side),
+            ]:
+                reach = np.linalg.inv(joint_pose(parent)) @ joint_pose(child)
+                assert np.abs(reach[:, :3, 3] - reach[0, :3, 3]).max() < 1.0e-5
+
+    if actor == "seam_eel":
+
+        def eel(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        nodes = [f"Seam.{i:02}" for i in range(31)] + ["Head", "Needle"]
+        chain = np.array([eel(k)[:, :3, 3] for k in nodes])
+        assert (
+            np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max() < 1e-4
+        )
+        if name == "Attack":
+            for i in range(16):
+                height = np.linalg.norm(eel(f"Eye.{i:02d}")[:, :3, 1], axis=1)
+                assert np.flatnonzero(height < 0.05)[0] == 8 + 3 * (i // 2)
+            loop = eel("Loop")
+            assert np.abs(loop[22:44, :3, 3] - [0, -2.16, 0.066]).max() < 1e-4
+            radius = 0.016 * np.linalg.norm(loop[:, :3, 0], axis=1)
+            assert radius[29] > 0.757 and radius[40] > 0.05 and radius[41] < 0.045
 
     if actor == "pearl_nautilus":
 
