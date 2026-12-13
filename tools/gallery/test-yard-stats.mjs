@@ -5,45 +5,20 @@ import roster from '../../packages/content/src/march-roster.json' with {type:'js
 import order from '../../packages/content/src/saint-procession.json' with {type:'json'};
 import frontier from '../../packages/content/src/frontier-bestiary.json' with {type:'json'};
 import catalog from '../../site/model-catalog/catalog.json' with {type:'json'};
+import {EXPANSION_CHARACTERS} from '../../packages/content/src/narrative.data.js';
 import {INFIRMARY_CAST} from '../../packages/content/src/last-infirmary.data.js';
 import {BESTIARY} from '../../packages/content/src/bestiary.data.js';
 import {attributes, baseRank, maxRank, battleStats, hasBeastVariants} from '../../site/fight/stats.mjs';
 import {disciplines} from '../../site/fight/disciplines.mjs';
 import {progression, allocate, cost} from '../../site/fight/growth.mjs';
 
-test('Rivet Hospice and Black Signal leaders use distinct training without changing player growth',()=>{
-  const presets=new Set();
-  for(const [id,house] of [['dravik_soot','brass_ward'],['nyx_vey','black_signal']]){
-    const {group,catalog,register,opponentTraining}=legacyProfiles[id];
-    assert.equal(group,'register');
-    assert.equal(catalog,'register');
-    assert.equal(register,house);
-    assert.deepEqual(disciplines(id),['melee','ranged','magic']);
-    assert.equal(battleStats(id).anatomy,null);
-    assert(!hasBeastVariants('register/'+id));
-    const points=attributes.map(a=>opponentTraining[a]??0);
-    assert.equal(points.reduce((sum,n)=>sum+n,0),ranksPerTier);
-    presets.add(points.join(','));
-    for(let tier=1;tier<=4;tier++){
-      const growth=Object.fromEntries(attributes.map((a,i)=>[a,points[i]*(tier-1)]));
-      assert.deepEqual(battleStats(id,{tier,opponentPreset:true}),{...battleStats('alma_tern',{growth}),tier});
-      assert.deepEqual(battleStats(id,{tier,growth,controlled:true,opponentPreset:true}),
-        battleStats('alma_tern',{growth,controlled:true}));
-    }
-  }
-  assert.equal(presets.size,2);
-});
-
-test('Infirmary recruits spend the same ten ranks per challenge tier and share player growth',()=>{
-  const recruits=INFIRMARY_CAST.filter(actor=>actor.factionId!=='order_of_the_last_bed');
-  assert.equal(recruits.length,10);
+function checkOpponentPresets(ids){
   const builds=new Set();
-  for(const {id,name} of recruits){
-    const {opponentTraining,group}=legacyProfiles[id];
-    assert.equal(group,'cast');
-    assert.equal(legacyProfiles[id].name,name);
+  for(const id of ids){
+    const {opponentTraining}=legacyProfiles[id];
     assert.deepEqual(disciplines(id),['melee','ranged','magic']);
     assert.equal(battleStats(id).anatomy,null);
+    assert(!hasBeastVariants(id));
     const points=attributes.map(a=>opponentTraining[a]??0);
     assert.equal(points.reduce((sum,n)=>sum+n,0),ranksPerTier);
     builds.add(points.join(','));
@@ -54,7 +29,46 @@ test('Infirmary recruits spend the same ten ranks per challenge tier and share p
         battleStats('alma_tern',{growth,controlled:true}));
     }
   }
-  assert.equal(builds.size,recruits.length);
+  assert.equal(builds.size,ids.length);
+}
+
+test('Rivet Hospice and Black Signal leaders use distinct training without changing player growth',()=>{
+  const leaders={dravik_soot:'brass_ward',nyx_vey:'black_signal'};
+  for(const [id,house] of Object.entries(leaders)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(leaders));
+});
+
+test('Infirmary recruits spend the same ten ranks per challenge tier and share player growth',()=>{
+  const recruits=INFIRMARY_CAST.filter(actor=>actor.factionId!=='order_of_the_last_bed');
+  assert.equal(recruits.length,10);
+  for(const {id,name} of recruits){
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].name,name);
+  }
+  checkOpponentPresets(recruits.map(actor=>actor.id));
+});
+
+test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
+  const king='king_ash_without_country';
+  const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',
+    'ilyen_doorborn_outer_age','orra_rain_in_ribs'];
+  for(const id of [king,...witnesses]){
+    const actor=EXPANSION_CHARACTERS.find(person=>person.id===id);
+    assert.equal(legacyProfiles[id].name,actor.name);
+    assert.equal(legacyProfiles[id].group,id===king?'bosses':'cast');
+    const options={custom:true,controlled:true,growth:{resolve:28,dexterity:51}};
+    assert.deepEqual(battleStats(id,options),battleStats('bell-warden',options));
+  }
+  checkOpponentPresets(witnesses);
+  assert.equal(battleStats(king).anatomy,null);
+  assert.deepEqual(disciplines(king),['melee','ranged','magic']);
+  assert.equal(battleStats(king,{tier:4}).level,41);
 });
 
 test('the Prince keeps humanoid skills and equipment beneath the halo',()=>{

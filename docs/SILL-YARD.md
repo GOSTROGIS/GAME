@@ -1000,6 +1000,48 @@ Nyx keeps the first prisoner’s refusal inside her mask. She plays it back agai
 
 The fan folds and the two colours meet. Step across the signal before the crown opens. Contact falls on frame 43.
 
+## The empty chair
+
+### The King of Ash Without a Country
+
+[Strike](animation/king-ash-without-country.gif) · [Four views](../site/model-catalog/views/cast-king_ash_without_country.webp) · [Face study](king-ash-without-country-face.jpg)
+
+The King put a chair outside each house the ash had spared. When Eri brought her petition for the empty fields he sat in the road to hear it. “We refuse,” he said. From a split seal in his crown a woman asked which field.
+
+The chairs turn for two successive votes. Leave the aisle before the first and stay clear through the second. The chairs strike on frames 53 and 57 at 24 fps.
+
+### Sava Quiet
+
+[Strike](animation/sava-quiet-thirteenth-auditor.gif) · [Four views](../site/model-catalog/views/cast-sava_quiet_thirteenth_auditor.webp) · [Face study](sava-quiet-thirteenth-auditor-face.jpg)
+
+Sava knew that voice from the vote inside the Prince. The woman had once asked for a window seat. Sava signed the question twice and waited through the thirteenth rest. At her elbow a single ballot stirred. She gave Eri the name of a street.
+
+Her two counting fingers split apart. Step across the open palm as the last ballot rises. Contact falls on frame 48 at 24 fps.
+
+### Eri Cinderglass
+
+[Strike](animation/eri-cinderglass-descendant-in-dispute.gif) · [Four views](../site/model-catalog/views/cast-eri_cinderglass_descendant_in_dispute.webp) · [Face study](eri-cinderglass-descendant-in-dispute-face.jpg)
+
+Eri had a key for every house on that street. None of them turned. She sat with the children on the steps and let them pass her glass seal from hand to hand. A little girl pressed it against her ear and heard rain on a roof.
+
+Seven keys rise. Step aside before the oak leaves the glass. Contact falls on frame 53 at 24 fps.
+
+### Ilyen Doorborn
+
+[Strike](animation/ilyen-doorborn-outer-age.gif) · [Four views](../site/model-catalog/views/cast-ilyen_doorborn_outer_age.webp) · [Face study](ilyen-doorborn-outer-age-face.jpg)
+
+The rain came through the door in Ilyen’s coat. She found the child’s height cut into the lintel beside a mark her grandmother had made. Ilyen asked the village inside Mother Nacre to leave one chair open at the next meeting.
+
+Light spills through the door in her coat. Sidestep the reaching hand. Contact falls on frame 34 at 24 fps.
+
+### Orra Rain-in-Ribs
+
+[Strike](animation/orra-rain-in-ribs.gif) · [Four views](../site/model-catalog/views/cast-orra_rain_in_ribs.webp) · [Face study](orra-rain-in-ribs-face.jpg)
+
+Orra knew what the empty chair meant. Every time the village voted on departure, he had let a little pressure build behind his ribs. This time he held the weather back. Through the sudden quiet the woman in the crown could hear the girl knocking.
+
+The eaves lift as the lungs fill. Sidestep before Orra releases the rain. Contact falls on frame 47 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

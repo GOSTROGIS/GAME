@@ -908,6 +908,37 @@ export const legacyProfiles={
     move:[48,2.85,0,2.13,'The cup tips forward. Leave the circle before the water hits the ground.',{radius:.673,engage:2.177}],
     recovery:1.09
   },
+  king_ash_without_country:{
+    group:'bosses',name:'The King of Ash Without a Country',
+    training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},
+    grazes:[[53,.27]],
+    move:[57,2.87,0,2.43,'The chairs turn for two successive votes. Leave the aisle before the first and stay clear through the second.',.68],
+    recovery:1.19
+  },
+  sava_quiet_thirteenth_auditor:{
+    group:'cast',name:'Sava Quiet',region:'Hearthmere',
+    opponentTraining:{endurance:2,dexterity:3,resolve:1,focus:4},
+    move:[48,2.22,0,2.12,'Her two counting fingers split apart. Step across the open palm as the last ballot rises.',.53],
+    recovery:.96
+  },
+  eri_cinderglass_descendant_in_dispute:{
+    group:'cast',name:'Eri Cinderglass',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:3,resolve:2},
+    move:[53,2.920,0,2.117,'Seven keys rise. Step aside before the oak leaves the glass.',{radius:.603,engage:2.317}],
+    recovery:1.083
+  },
+  ilyen_doorborn_outer_age:{
+    group:'cast',name:'Ilyen Doorborn',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:1,dexterity:1,resolve:4,focus:2},
+    move:[34,1.42,0,2.096,'Light spills through the door in her coat. Sidestep the reaching hand.',.55],
+    recovery:.95
+  },
+  orra_rain_in_ribs:{
+    group:'cast',name:'Orra Rain-in-Ribs',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:2,focus:1},
+    move:[47,2.251,0,2.029,'The eaves lift as the lungs fill. Sidestep before Orra releases the rain.',.667],
+    recovery:1.12
+  },
   prince_thirteen_throats:{
     group:'bosses',name:'The Prince of Thirteen Throats',
     training:{vigor:2,endurance:1,strength:1,resolve:2,focus:4},

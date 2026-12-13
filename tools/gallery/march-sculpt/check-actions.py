@@ -8,6 +8,11 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "orra_rain_in_ribs": (104, 46, 96, 23, 110, 83),
+    "eri_cinderglass_descendant_in_dispute": (108, 46, 92, 26, 92, 79),
+    "ilyen_doorborn_outer_age": (114, 40, 78, 24, 106, 74),
+    "sava_quiet_thirteenth_auditor": (108, 46, 90, 26, 100, 78),
+    "king_ash_without_country": (112, 48, 106, 34, 118, 88),
     "nyx_vey": (96, 40, 82, 28, 92, 76),
     "dravik_soot": (122, 52, 106, 29, 102, 92),
     "prince_thirteen_throats": (120, 56, 104, 29, 108, 94),
@@ -433,6 +438,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "orra_rain_in_ribs",
+    "eri_cinderglass_descendant_in_dispute",
+    "ilyen_doorborn_outer_age",
+    "sava_quiet_thirteenth_auditor",
+    "king_ash_without_country",
     "nyx_vey",
     "dravik_soot",
     "prince_thirteen_throats",
@@ -1559,6 +1569,163 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "orra_rain_in_ribs":
+        assert {"Nape", "Laces", "Temple.1", "Temple.-1", "Tail.1", "Tail.-1"} <= moving
+
+        def orra_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+
+            def arm(part):
+                return orra_track(f"{part}.{s}")
+
+            assert {
+                f"{part}.{s}"
+                for part in ["Socket", "Lung", "Eave", "Pin", "Hand", "Talon"]
+            } <= moving
+            for a, b in [
+                ("Socket", "Eave"),
+                ("Eave", "Pin"),
+                ("Hand", "Talon"),
+                ("Forearm", "Hand"),
+            ]:
+                rel = np.linalg.inv(arm(a)) @ arm(b)
+                assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Move":
+                foot = arm("Foot")
+                assert np.ptp(foot[:, 2, 3]) > 0.10 and np.ptp(foot[:, 1, 3]) > 0.39
+            pulse = np.linalg.norm(arm("Shower")[:, :3, 0], axis=1)
+            if name == "Attack":
+                foot = arm("Foot")
+                assert abs(foot - foot[0]).max() < 0.0001
+                assert arm("Talon")[:, 1, 3].argmin() == 47
+                assert pulse.argmax() == 47 and pulse[47] > 0.999
+                assert (
+                    np.ptp(
+                        (np.linalg.inv(arm("Socket")) @ arm("Eave"))[:, :3, :3], axis=0
+                    ).max()
+                    > 0.65
+                )
+            else:
+                assert pulse.max() < 0.001
+
+    if actor == "eri_cinderglass_descendant_in_dispute":
+
+        def eri_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Seal"), ("Hand.1", "Keyring")]:
+            hold = np.linalg.inv(eri_track(hand)) @ eri_track(prop)
+            assert abs(hold - hold[0]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = eri_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert (
+                np.linalg.norm(eri_track("Oak")[53, :3, 3] - [0, -2.317, 1.155]) < 0.001
+            )
+        if name == "Move":
+            left, right = [eri_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.112
+            for ankle in [left, right]:
+                assert np.ptp(ankle[:, 1, 3]) > 0.338
+                assert np.ptp(ankle[:, 2, 3]) > 0.089
+
+    if actor == "ilyen_doorborn_outer_age":
+
+        def door_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for i in range(4):
+                finger = f"Finger.{s}.{i}"
+                assert finger in moving
+                hold = np.linalg.inv(door_track(f"Hand.{s}")) @ door_track(finger)
+                assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+            if name == "Attack":
+                foot = door_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Move":
+            l, r = [door_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(l[:, 2, 3] - r[:, 2, 3]) > 0.075
+            assert np.min(l[:, 2, 3] - r[:, 2, 3]) < -0.075
+        # The door hinge is embedded in the chest. Check that the strike
+        # arrives only after the door has opened past a right angle.
+        hinge = np.linalg.inv(door_track("Chest")) @ door_track("Lintel")
+        assert abs(hinge[:, :3, 3] - hinge[0, :3, 3]).max() < 0.0001
+        for s in (-1, 1):
+            wrist = f"Hand.{s}"
+            forearm = f"Forearm.{s}"
+            anchor = (
+                rig.data.bones[forearm].matrix_local.inverted()
+                @ rig.data.bones[wrist].head_local
+            )
+            end = door_track(forearm) @ np.array([*anchor, 1])
+            assert abs(end[:, :3] - door_track(wrist)[:, :3, 3]).max() < 0.0003
+        if name == "Attack":
+            assert np.dot(hinge[0, :3, 0], hinge[24, :3, 0]) < 0
+            reach = door_track("Finger.1.2")[:, 1, 3]
+            assert reach[34] < -1.04 and reach[34] < reach.min() + 0.001
+
+    if actor == "sava_quiet_thirteenth_auditor":
+
+        def quiet_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Dissent", "Hand.-1", "Hand.1"} <= moving
+        for s in [-1, 1]:
+            hand = quiet_track(f"Hand.{s}")
+            wrist = np.linalg.inv(quiet_track(f"Forearm.{s}")) @ hand
+            assert np.ptp(wrist[:, :3, 3], axis=0).max() < 1e-4
+            for i in range(5):
+                finger = quiet_track(f"Sign{s}_{i}")
+                rel = np.linalg.inv(hand) @ finger
+                assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
+                assert np.ptp(rel[:, :3, :3], axis=0).max() > 0.015
+            foot = quiet_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.370) < 0.001
+                assert 0.082 < np.ptp(foot[:, 2]) < 0.084
+                assert np.ptp(foot[:, 0]) < 0.0001
+                assert (
+                    (abs(foot[:24, 2] - foot[0, 2]) < 0.0001).all()
+                    if s < 0
+                    else (abs(foot[23:, 2] - foot[0, 2]) < 0.0001).all()
+                )
+            else:
+                assert np.ptp(foot, axis=0).max() < 0.0001
+        for i in range(13):
+            label = f"Ballot{i}"
+            assert label in moving
+            parent = "Arm.1" if i < 7 else "Forearm.1"
+            rel = np.linalg.inv(quiet_track(parent)) @ quiet_track(label)
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
+            if name == "Attack":
+                assert np.ptp(rel[:, :3, :3], axis=0).max() > 0.081
+        tip = quiet_track("Sign1_1")[:, :3, 3]
+        if name == "Attack":
+            assert tip[:, 1].argmin() == 48 and abs(tip[48, 0]) < 0.025
+            assert tip[48, 1] < -1.05 and 1.56 < tip[48, 2] < 1.61
+
+    if actor == "king_ash_without_country":
+        assert {"Crown", *[f"Chair.{i}" for i in range(9)]} <= moving
+        if name == "Attack":
+
+            def court_track(b):
+                return np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+            for s in (-1, 1):
+                foot = court_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            for i, k in enumerate((53, 57)):
+                tip = court_track(f"Chair.{i}")[:, :3, 3]
+                assert (
+                    tip[:, 1].argmin() == k
+                    and abs(tip[k, 0]) < 0.066
+                    and tip[k, 1] < (-1.76 if i == 0 else -2.07)
+                )
+
     if actor == "nyx_vey":
         assert {
             "Mandible",

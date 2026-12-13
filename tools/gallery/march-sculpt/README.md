@@ -1281,3 +1281,13 @@ Export each leader with Blender and a destination GLB after `--`. Review both be
 
 * [Dravik Soot](../../../docs/animation/dravik-soot.gif) · `dravik.py` · The piston strikes on frame 28. The wrench lands on frame 57.
 * [Nyx Vey](../../../docs/animation/nyx-vey.gif) · `nyx.py` · Contact falls on frame 43.
+
+### The empty chair
+
+Compare the old studies in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+
+* [The King of Ash Without a Country](../../../docs/animation/king-ash-without-country.gif) · `king.py` · The chairs strike on frames 53 and 57 at 24 fps.
+* [Sava Quiet](../../../docs/animation/sava-quiet-thirteenth-auditor.gif) · `savaquiet.py` · Contact falls on frame 48 at 24 fps.
+* [Eri Cinderglass](../../../docs/animation/eri-cinderglass-descendant-in-dispute.gif) · `eri.py` · Contact falls on frame 53 at 24 fps.
+* [Ilyen Doorborn](../../../docs/animation/ilyen-doorborn-outer-age.gif) · `ilyen.py` · Contact falls on frame 34 at 24 fps.
+* [Orra Rain-in-Ribs](../../../docs/animation/orra-rain-in-ribs.gif) · `orrarain.py` · Contact falls on frame 47 at 24 fps.

@@ -1,5 +1,5 @@
 {
-  "revision": "ae81e25d0fc4fb276d0306540ba4d830c1c4aa4e",
+  "revision": "617180c10a86ff647fcefafae0a3303bad0c54f5",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -673,14 +673,14 @@
       }
     },
     "cast/king_ash_without_country": {
-      "model": "work/actor-drafts/cast/king_ash_without_country/king-ash-without-country-authored.glb",
-      "sha256": "0511cd4701e7d7262d7ff31224c09a620abe8096db3860cf96f824ba85aa70d8",
-      "bytes": 6471884,
+      "model": "work/actor-drafts/cast/king_ash_without_country/courtyard/model.glb",
+      "sha256": "32d523278720d8f1bbf0dd8640123a66c1f101afaa42329748e7f5be13dbb304",
+      "bytes": 17986936,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796956375,
-        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
+        "commit": "617180c10a86ff647fcefafae0a3303bad0c54f5",
+        "timestamp": 1797206181
       }
     },
     "cast/nima_sorn_keeper_of_one_shadow": {
@@ -717,25 +717,25 @@
       }
     },
     "cast/ilyen_doorborn_outer_age": {
-      "model": "work/actor-drafts/cast/ilyen_doorborn_outer_age/ilyen-doorborn-outer-age-authored.glb",
-      "sha256": "4c3dcaab84ef4a49401eaac0689ae67b8e46580b0d4b16c03b7b95d4080a76ea",
-      "bytes": 6325672,
+      "model": "work/actor-drafts/cast/ilyen_doorborn_outer_age/courtyard/model.glb",
+      "sha256": "13dd57d37b967610998bfe3ad907f39ac58be30aa3555ed524715fe1dd387861",
+      "bytes": 10411716,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796971861,
-        "commit": "3b617ef7c6c7ec6d07b1dff9f0b6a58c43ff740f"
+        "commit": "617180c10a86ff647fcefafae0a3303bad0c54f5",
+        "timestamp": 1797206181
       }
     },
     "cast/sava_quiet_thirteenth_auditor": {
-      "model": "work/actor-drafts/cast/sava_quiet_thirteenth_auditor/landmark-torso-inset-rig.glb",
-      "sha256": "37800c1bdb909da85a9c7392b4be3d5ca22c2b677e1505ebf4efe38ae5170d22",
-      "bytes": 3708472,
+      "model": "work/actor-drafts/cast/sava_quiet_thirteenth_auditor/courtyard/model.glb",
+      "sha256": "a923c0c0e0c806fed91e8a62f40299dcdfc9a0cf0cd6faa646b885ac60c8cd2e",
+      "bytes": 12432528,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "617180c10a86ff647fcefafae0a3303bad0c54f5",
+        "timestamp": 1797206181
       },
       "candidatePortrait": true
     },
@@ -824,14 +824,14 @@
       "candidatePortrait": true
     },
     "cast/eri_cinderglass_descendant_in_dispute": {
-      "model": "work/actor-drafts/cast/eri_cinderglass_descendant_in_dispute/landmark-distal-torso-inset-rig.glb",
-      "sha256": "bb9ea9d26149e5842893faed6d5cde6b5ef937cc31240e9a884b8b31faffc182",
-      "bytes": 4483048,
+      "model": "work/actor-drafts/cast/eri_cinderglass_descendant_in_dispute/courtyard/model.glb",
+      "sha256": "2f545de911a4327f806c4cf733be85b7af353630a247f9f42238199dc052c0b5",
+      "bytes": 10507276,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "617180c10a86ff647fcefafae0a3303bad0c54f5",
+        "timestamp": 1797206181
       },
       "candidatePortrait": true
     },
@@ -903,14 +903,14 @@
       }
     },
     "cast/orra_rain_in_ribs": {
-      "model": "work/actor-drafts/cast/orra_rain_in_ribs/orra-rain-in-ribs-authored.glb",
-      "sha256": "f933b03403dd856b9474a110cbd3a975c27af9c39313501b0dd1dafe8ca3a32e",
-      "bytes": 18165512,
+      "model": "work/actor-drafts/cast/orra_rain_in_ribs/courtyard/model.glb",
+      "sha256": "2db6e3b6037fd791f1538ed49902da87142d2543ffe9c482318208a5eb7ca388",
+      "bytes": 17140104,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796965153,
-        "commit": "e165a58601156071456a4b051681b7704855d395"
+        "commit": "617180c10a86ff647fcefafae0a3303bad0c54f5",
+        "timestamp": 1797206181
       }
     },
     "cast/pell_nacreyear_road_witness": {

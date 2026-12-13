@@ -2616,5 +2616,75 @@
       "combat": "8fd21b2841e7331b7b4a4b4e5ddbc14be967bd54839d262d2be095a8e29ad5ac"
     },
     "sheetSha256": "e4effff39520331bd8ffcd0841b41687600392511878a60359baa33fd38a4f65"
+  },
+  "cast/king_ash_without_country": {
+    "sha256": "32d523278720d8f1bbf0dd8640123a66c1f101afaa42329748e7f5be13dbb304",
+    "portrait": "assets/characters/npcs/remaining-hands/king-ash-without-country-v1.png",
+    "portraitSha256": "73396a77c4e01c009dc3e6155967fc36049f9a8e086a927fe121a65c8e19be05",
+    "silhouette": "Thirteen broken civic seals float above a narrow face and a raised double collar. The nine empty chairs orbit on separate pivots. Two fall into the aisle as the King calls for a vote.",
+    "rear": "A sweep of hair meets the stand collar. Silver stitches run into the split dark tails. The chairs open all the way through the seats and the arched backs.",
+    "views": {
+      "study": "834558accf0c096169f7b629bc80140be45a7d2060ec6470caf0d1afa4551933",
+      "side": "af6df7e52e0a3a2479b8e2ac6a074e886c052671c63c3b4557bdc8e395a98c08",
+      "rear": "39fa35c03f375428cc18d80abc8ff2505cb6ad3746c1f22a681a02c98e8de52b",
+      "combat": "a2ec3106b690c71515a719ad8567ec5cb64eb9a522716f339f9ed101df4e254d"
+    },
+    "sheetSha256": "ec9ad75e12a3bcdd1d731ef2f8b88a4c6bc48e1944a5c4777ee79364db6d10cf"
+  },
+  "cast/sava_quiet_thirteenth_auditor": {
+    "sha256": "a923c0c0e0c806fed91e8a62f40299dcdfc9a0cf0cd6faa646b885ac60c8cd2e",
+    "portrait": "site/model-catalog/portraits/cast-sava_quiet_thirteenth_auditor.webp",
+    "portraitSha256": "fac60b097bfdd1f3d2c9a4a870eb34c0434197ed213a97d40cda4ff4578bcac6",
+    "silhouette": "A raised chin and open eyes above a blank porcelain throat seal. Two bare fingers count the vote. The opposite palm opens below two tiers of hinged petitions, seven above the elbow and six beneath it.",
+    "rear": "Pewter hair sweeps into a pinned coil. Twin lines of piping run from the high collar down the spine into a gathered, split charcoal coat. The long front folds move clear of the stride.",
+    "views": {
+      "study": "7e2faa99221951c762a9f22c89ae1ec8e7f9fadf156b875dcfc4add7b6bf1db7",
+      "side": "de245f1d77d094996fe965cd9e254a17251985645a8e3f6b410d5251ade64549",
+      "rear": "b7840c0880365c1b71d918adfe9a3d55be57c9b014a6dc951ba0602d8a131ec0",
+      "combat": "420031849f2303cff519c90674950ee7ada671474f5cb9cd01ac6344f29fc703"
+    },
+    "sheetSha256": "e5cd92c47e56a9f7df6d07268e50b9eea9fe632af97e60b7864386f8d31c0071"
+  },
+  "cast/ilyen_doorborn_outer_age": {
+    "sha256": "13dd57d37b967610998bfe3ad907f39ac58be30aa3555ed524715fe1dd387861",
+    "portrait": "assets/characters/npcs/charnel-households/ilyen-doorborn-outer-age-v1.png",
+    "portraitSha256": "07d9a6a5061c5bc0df5a2ecf24e8f57a8585cb571a8cdeb0c112704761ab65dd",
+    "silhouette": "Black nacre catches light along the cheekbones, fingertips and thumb. A high collar frames the jaw. The silver hinge opens on a ribbed village door, its jambs nicked at a dozen different heights.",
+    "rear": "Tight coils gather above the raised nape. The fitted back has princess seams and falls into a deep pleated train with independently weighted fronts.",
+    "views": {
+      "study": "6ac91de18d2028667068c6979443f9bb28b4914e0b1104db1d6961371bcf8a81",
+      "side": "4ff4dbed8ff2b915183360fd52b75cd523480aac3471d9369e4a683fd0480f14",
+      "rear": "67d93cb6eb563a77a9ddbcdf52caefb459e13bee96d32b3bfd533b8953c4d489",
+      "combat": "c6a6bf4afe601c9d559c12ed0db71f0c33de9069f33e3ca7055d8e65e792fd32"
+    },
+    "sheetSha256": "17175a2ef38be1bf656ff03bf02cf8b767ba39b5fdbc203caa3c0b332811269b"
+  },
+  "cast/eri_cinderglass_descendant_in_dispute": {
+    "sha256": "2f545de911a4327f806c4cf733be85b7af353630a247f9f42238199dc052c0b5",
+    "portrait": "site/model-catalog/portraits/cast-eri_cinderglass_descendant_in_dispute.webp",
+    "portraitSha256": "14c5ee1ef261c61509e042d0a35b1c1aacd092a62eb0e03d2da8d2514d530bef",
+    "silhouette": "Eri carries a split glass seal and seven unmatched keys in wrapped gloves. A black braid crosses the wine scarf. The oak on her ash mantle repeats inside the seal.",
+    "rear": "A wine cowl turns over the shoulder. The ash cape falls lower on the satchel side. Stitched borders frame a central split in the walking skirt.",
+    "views": {
+      "study": "a2485dd2b9eb607f8342095a47f2ac16f2dad46ae8a073d281ac62f88025195b",
+      "side": "f1f854ffdc8fca6342d30b44d72b2d81b0ef8f925a31ae78257308b6d7a45cfa",
+      "rear": "03e2ac5658416842f37e9f4159191dd1958f47b75ba1a4f3fb1649c837bc2be4",
+      "combat": "2aab882d307203bf3eb796de55113c2d47588eb251ca38defae33c5356badd6b"
+    },
+    "sheetSha256": "cbf830aa6aa354a07adb393ceeb19d6e6c2b9707be188be3442a1bc861486143"
+  },
+  "cast/orra_rain_in_ribs": {
+    "sha256": "2db6e3b6037fd791f1538ed49902da87142d2543ffe9c482318208a5eb7ca388",
+    "portrait": "assets/characters/npcs/charnel-households/orra-rain-in-ribs-v1.png",
+    "portraitSha256": "435031c8e9c0538ee785c3562f14d7227901f7ff1455de0483b2dd2d8311a8fa",
+    "silhouette": "Two smoked-glass lungs lift against a layered hide coat. A separate hinged eave and drop pin open on each shoulder. The fingertip reach and the silver pressure jets peak together as the roof folds out.",
+    "rear": "Rain-dark hair follows the skull behind both ears, then gathers in a loose tail over the rolled hood. A crossed harness braces the shoulder sockets. Pleated oilskin opens at the knees and breaks into torn hems.",
+    "views": {
+      "study": "1c8c00aed14864f85eaf58d78851f05cfb762dccd293792b7745eff17c07c8be",
+      "side": "b39ec4e6b244f3e215e6f3f707732837d3847ab5d3dc48b194b95fb079c58de6",
+      "rear": "264a912a647f3ed35e25d3d9331ee0226addeaf591e87b3246ba4620e4f4d0e4",
+      "combat": "ff2402880dacfe1b8713ffb26729958805346e6fbf49b7f11006234f7dbee195"
+    },
+    "sheetSha256": "e0a043f834195885d4a172100c99776125809be3c34cb16904deac5f8430f6cc"
   }
 }

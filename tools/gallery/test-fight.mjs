@@ -72,6 +72,12 @@ for(const [id,profile] of Object.entries(legacyProfiles)){
   assert.ok(trial(model,{key,frames}).url.endsWith("/"+model.archiveRevision+"/actor-production/fixture.glb"));
   if(marchOpponents[id])assert.equal(marchOpponents[id].key,key);
 }
+const pairedStrikes={
+  sister_orra:{frames:[39,59],share:.4},
+  knell_crab:{frames:[34,52],share:.4},
+  gorath_of_the_glove:{frames:[41,54],share:.4},
+  king_ash_without_country:{frames:[53,57],share:.27},
+};
 for(const id of roster){
   const move=marchOpponents[id];
   function opening(){
@@ -282,8 +288,9 @@ for(const id of roster){
     assert(close.enemy.z>.75);
     advance(close,180);assert(close.player.hp<100);
   }
-  if(id==='sister_orra'||id==='gorath_of_the_glove'||id==='knell_crab'){
-    const frames=id==='sister_orra'?[39,59]:id==='knell_crab'?[34,52]:[41,54];
+  const pair=pairedStrikes[id];
+  if(pair){
+    const {frames,share}=pair;
     for(const controlled of [false,true])for(let mask=0;mask<4;mask++){
       const w=controlled?encounter(id,{playerId:id}):opening();
       const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
@@ -293,7 +300,7 @@ for(const id of roster){
         advance(w,1,{...neutral,attack:true});
       }
       let hp=b.hp;
-      const first=Math.round(.4*a.stats.damage);
+      const first=Math.round(share*a.stats.damage);
       assert.deepEqual(a.strikes.map(s=>[s.time*24,s.damage]),[[frames[0],first],[frames[1],a.stats.damage-first]]);
       for(const [i,strike] of a.strikes.entries()){
         const contact=mask&(1<<i);
@@ -313,9 +320,16 @@ for(const id of roster){
         assert.equal(b.hp,hp);
         assert.equal(a.hitDone,i===1);
       }
+      if(id==='king_ash_without_country'){
+        if(controlled)b.z=a.z;else b.x=a.x;
+        advance(w,Math.floor((move.attack-a.age)*60)-1);
+        assert.equal(a.strike,2);
+        assert.equal(b.hp,hp,'the chairs cannot deal damage on the return');
+      }
     }
     const w=opening();
-    advance(w,Math.floor(frames[1]*60/24)-10);
+    // Dodge between the strikes even when the votes are only four frames apart.
+    advance(w,Math.max(Math.ceil(frames[0]*60/24)+1,Math.floor(frames[1]*60/24)-10));
     advance(w,1,{...neutral,dodge:true,x:1});
     advance(w,32);
     assert.equal(w.enemy.strike,2);

@@ -2089,6 +2089,17 @@
       "Yield": 84
     }
   },
+  "2f545de911a4327f806c4cf733be85b7af353630a247f9f42238199dc052c0b5": {
+    "key": "cast/eri_cinderglass_descendant_in_dispute",
+    "frames": {
+      "Idle": 108,
+      "Move": 46,
+      "Attack": 92,
+      "Hit": 26,
+      "Victory": 92,
+      "Yield": 79
+    }
+  },
   "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d": {
     "key": "cast/eris_holt",
     "frames": {
@@ -2342,6 +2353,17 @@
       "Yield": 46
     }
   },
+  "13dd57d37b967610998bfe3ad907f39ac58be30aa3555ed524715fe1dd387861": {
+    "key": "cast/ilyen_doorborn_outer_age",
+    "frames": {
+      "Idle": 114,
+      "Move": 40,
+      "Attack": 78,
+      "Hit": 24,
+      "Victory": 106,
+      "Yield": 74
+    }
+  },
   "015c2780d0ce937a7fb9c4c51534b013b38060e1da294899b55f43e268b9668c": {
     "key": "cast/inder_clay",
     "frames": {
@@ -2538,6 +2560,17 @@
       "Hit": 22,
       "Victory": 85,
       "Yield": 66
+    }
+  },
+  "32d523278720d8f1bbf0dd8640123a66c1f101afaa42329748e7f5be13dbb304": {
+    "key": "cast/king_ash_without_country",
+    "frames": {
+      "Idle": 112,
+      "Move": 48,
+      "Attack": 106,
+      "Hit": 34,
+      "Victory": 118,
+      "Yield": 88
     }
   },
   "b36c5946662048e58cf3e9533126d823f1ba270576201d2e452a01b7d0b974c4": {
@@ -2925,6 +2958,17 @@
       "Yield": 72
     }
   },
+  "2db6e3b6037fd791f1538ed49902da87142d2543ffe9c482318208a5eb7ca388": {
+    "key": "cast/orra_rain_in_ribs",
+    "frames": {
+      "Idle": 104,
+      "Move": 46,
+      "Attack": 96,
+      "Hit": 23,
+      "Victory": 110,
+      "Yield": 83
+    }
+  },
   "be4f8639940439d8975b6ab1477006e099ef9d2b4bbdec7c6a59f2a36cce86f5": {
     "key": "cast/orrel_lash",
     "frames": {
@@ -3220,6 +3264,17 @@
       "Hit": 25,
       "Victory": 96,
       "Yield": 79
+    }
+  },
+  "a923c0c0e0c806fed91e8a62f40299dcdfc9a0cf0cd6faa646b885ac60c8cd2e": {
+    "key": "cast/sava_quiet_thirteenth_auditor",
+    "frames": {
+      "Idle": 108,
+      "Move": 46,
+      "Attack": 90,
+      "Hit": 26,
+      "Victory": 100,
+      "Yield": 78
     }
   },
   "318e87cb2c76d6698309e9dc543d7e33310cb3eb84227300009f351f544fa3ac": {
