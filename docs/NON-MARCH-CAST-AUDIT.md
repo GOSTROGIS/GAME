@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 17 · Still open 121. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 19 · Still open 119. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -216,6 +216,8 @@ Original findings 138 · Reviewed replacements 17 · Still open 121. Select a na
 | [cast/torren_vale](../site/model-catalog/views/cast-torren_vale.webp) | P0 | [`be8d3a5c7a`](animation/torren-vale.gif) | The open hand loop hangs in two strands beneath a bearded face. Layered pauldrons enclose the scarf and separate from the banded sleeves. Beads settle along the lower bend of the rope. Crossed straps run over the back plate and the coat splits at the knee. |
 | [cast/alda_rime](../site/model-catalog/views/cast-alda_rime.webp) | P0 | [`8013b03151`](animation/alda-rime.gif) | Fingers rest at the breastplate. Bells fall in a straight row above the fans at her belt. Short dark hair leaves the neck clear. Brass studs follow the spine above the tattered red hem. |
 | [cast/edda_quill](../site/model-catalog/views/cast-edda_quill.webp) | P0 | [`d64b3624b4`](animation/edda-quill.gif) | Pewter hair and cheek creases read above the raised shell. The thumbs hold its lip. Shoulder plates overlap the mantle. The belt tools sit clear of the split hem. |
+| [cast/bram_caul](../site/model-catalog/views/cast-bram_caul.webp) | P0 | [`a1bfe93595`](animation/bram-caul.gif) | The folded writs hang clear of the boots. The hands keep their grip as the shaft swings across the chest. The back pouch lies across the mantle. Split coat panels frame the planted foot. |
+| [cast/olan_vey](../site/model-catalog/views/cast-olan_vey.webp) | P0 | [`9400c00248`](animation/olan-vey.gif) | The plumb bob hangs clear of the hand and three small pendants spread below the measuring frame. Pale hair leaves both eyes visible. Straps cross between separate pauldrons. The high collar wraps above the joint of the straps. |
 | [cast/pritch_glass](../site/model-catalog/views/cast-pritch_glass.webp) | P0 | [`30389b379e`](animation/pritch-glass.gif) | Brass goggles sit above the furrowed brow. One fist holds the strap, the other the curved tool. A row of phials hangs above the split coat. Blue grey glass samples rise through brass sleeves at different angles above the woven pack. The roll strapped along the side clears the hem. |
 | [cast/vellin_the_unwritten](../site/model-catalog/views/cast-vellin_the_unwritten.webp) | P0 | [`7f295d13cf`](animation/vellin-the-unwritten.gif) | The brass compass stands open in the left hand and a line of chalk curves above the right. Scrolls hang at two heights across a mended coat. A tipped wooden frame crosses the leather back straps. Its split corners and a few strands of cloth project above the shoulders. The dark panels fall clear of the boots. |
 | [cast/arch_lumen_seraphel_orr](../site/model-catalog/views/cast-arch_lumen_seraphel_orr.webp) | P0 | [`0b9e6c1221`](animation/arch-lumen-seraphel-orr.gif) | The white veil separates from the dark grille. A missing length of tracery breaks the upper arc of the gilded rose. Fine jointed gloves fall beside the greaves. The rose stands off the back of the hood in profile. Fluting at the toes, strips of gold edging and a pleated train remain visible from the side. |

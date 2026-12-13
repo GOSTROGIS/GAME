@@ -1539,6 +1539,17 @@
       "Yield": 67
     }
   },
+  "a1bfe935950218d977999321c60c76bf4f350782ccfa920ea21ef333425f65b9": {
+    "key": "cast/bram_caul",
+    "frames": {
+      "Idle": 92,
+      "Move": 36,
+      "Attack": 74,
+      "Hit": 21,
+      "Victory": 86,
+      "Yield": 62
+    }
+  },
   "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca": {
     "key": "cast/brami_dove",
     "frames": {
@@ -2364,7 +2375,7 @@
       "Yield": 78
     }
   },
-  "8b7de9e52cc0371b718728566769a434cca71bd0209a5694a871abccb45c055a": {
+  "68696c83131046d2288b452a1de14f50f4aa6a5e7febe3ba2dc3714c879d1d4a": {
     "key": "cast/nett_ower",
     "frames": {
       "Idle": 112,
@@ -2439,6 +2450,17 @@
       "Hit": 20,
       "Victory": 77,
       "Yield": 55
+    }
+  },
+  "9400c002489b53e31b730fdf800278910d23d33e0f1501d2d95629b15c9704e3": {
+    "key": "cast/olan_vey",
+    "frames": {
+      "Idle": 106,
+      "Move": 50,
+      "Attack": 82,
+      "Hit": 26,
+      "Victory": 92,
+      "Yield": 74
     }
   },
   "be4f8639940439d8975b6ab1477006e099ef9d2b4bbdec7c6a59f2a36cce86f5": {

@@ -1006,5 +1006,33 @@
       "combat": "2680200b8d9a37d2bc6426a2d077b74dc4af32f838ce6269debb37937dd3677e"
     },
     "sheetSha256": "533209d88f5a4bcfdf7826054f86f69df996dea0398668cd65b83aada36f4743"
+  },
+  "cast/bram_caul": {
+    "sha256": "a1bfe935950218d977999321c60c76bf4f350782ccfa920ea21ef333425f65b9",
+    "portrait": "assets/characters/npcs/bell-wardens/bram-caul-v1.png",
+    "portraitSha256": "0029afd0253b21330292ab2bca9614f7f45aae929146af4bd2a498fec3c6cadd",
+    "silhouette": "The folded writs hang clear of the boots. The hands keep their grip as the shaft swings across the chest.",
+    "rear": "The back pouch lies across the mantle. Split coat panels frame the planted foot.",
+    "views": {
+      "study": "68b1e7f5ecd83ab26f06dd50faf76239616be143ca1160e2d433e62db75c4e5b",
+      "side": "2906fedefb8dd2072539957b15df8eaf2dd60e98a253f17be14bcc91fba2e9ae",
+      "rear": "82971559ae81df5be81417f024bff96c62cfdf8b456112e4c4981b000978158b",
+      "combat": "4e637cf169db094f359c5d077c4a40bfc3f2f0885d3f61e926f2b75f6e159085"
+    },
+    "sheetSha256": "3ea250d183c26e0c142a0ed64e66089c348c601e9948335630ca8cc8d9490237"
+  },
+  "cast/olan_vey": {
+    "sha256": "9400c002489b53e31b730fdf800278910d23d33e0f1501d2d95629b15c9704e3",
+    "portrait": "assets/characters/npcs/bell-wardens/olan-vey-v1.png",
+    "portraitSha256": "29338c7e86e0da2b309bda40f58432fa0607d252cb1e089e909f4ba63401d9e3",
+    "silhouette": "The plumb bob hangs clear of the hand and three small pendants spread below the measuring frame. Pale hair leaves both eyes visible.",
+    "rear": "Straps cross between separate pauldrons. The high collar wraps above the joint of the straps.",
+    "views": {
+      "study": "e98f17807fc6d75a19983e746fe3f6f520dec07d359959a963a42b0bc579622f",
+      "side": "caf022ec75a42b312325c57ef023f1a5a4fea86040b099df1c4352c20d636a2a",
+      "rear": "3d0f181dafd004c2ceef710895aebf7e61bc8c724d5312832b93d3632dd3b7e2",
+      "combat": "ac1775a395d83a6499826b8fe854b4416d6f52d20976dbf97b7983d513f0f71c"
+    },
+    "sheetSha256": "4797aa49b8ef8d927a418dfeab058edb5faf47b972fb31999b4cac55877a4e2c"
   }
 }

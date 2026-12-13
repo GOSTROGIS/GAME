@@ -143,7 +143,7 @@ def shine(name, rgb, energy):
     return mat
 
 
-coal = shine("Amber haze", (0.78, 0.184, 0.023), 2.2)
+coal = shine("Amber haze", (0.78, 0.184, 0.023), 3.6)
 gold = shine("Tallow glow", (1, 0.492, 0.102), 5.1)
 honey = shine("Deep iris", (0.42, 0.167, 0.049), 0.92)
 core = shine("Candle glint", (0.74, 0.456, 0.206), 0.86)
@@ -820,11 +820,58 @@ b.grid(
     iron,
 )
 form(flame - 0.022 * Z, (0.041, 0.04, 0.024), copper)
+
+
+# Aged horn panes let the moving taper show between lead rails.
+# Heat gathers above the burner. Thin broken seams pick up the light
+# below the vent cap even at the lowest gallery exposure.
+def pane(label, rgb, power, alpha):
+    mat = shine(label, rgb, power)
+    bsdf = mat.node_tree.nodes.get("Principled BSDF")
+    bsdf.inputs["Base Color"].default_value = (*rgb, 1)
+    bsdf.inputs["Alpha"].default_value = alpha
+    bsdf.inputs["Roughness"].default_value = 0.246
+    mat.surface_render_method = "BLENDED"
+    return mat
+
+
+reflection = pane("Lit brass", (0.79, 0.287, 0.05), 1.28, 1)
+horn = pane("Lantern horn", (0.98, 0.331, 0.037), 1.37, 0.21)
+rose = pane("Burner", (0.98, 0.178, 0.014), 1.62, 0.46)
+o = flame + Y * 0.003
+for i in range(8):
+    a = i * tau / 8
+    n = X * cos(a) + Y * sin(a)
+    left = X * cos(a + tau / 8) + Y * sin(a + tau / 8)
+    for j in range(2):
+        b.grid(
+            "Horn window",
+            lambda u, v: o
+            + n.lerp(left, u) * 0.077
+            + Z * (-0.008 + 0.122 * (0.22 * j + v * (0.22 if j == 0 else 0.78))),
+            5,
+            4,
+            rose if j == 0 else horn,
+        )
+    tube(
+        lambda t: o + n * 0.079 + Z * (-0.007 + t * 0.119) + (left - n) * 0.005,
+        lambda t: 0.0016 * sin(pi * t) + 0.0003,
+        reflection,
+        10,
+    )
+    for j in range(3):
+        t = (j + 1) * 0.25
+        form(
+            o + n.lerp(left, t) * 0.081 + Z * 0.13, (0.003, 0.003, 0.005), reflection, 8
+        )
+for z in (0.897, 1.029):
+    ring(V((-0.203, -0.506, z)), X * 0.078, Y * 0.078, 0.002, reflection, 36)
+
 b.bone = "Lamp flame"
-form(flame + Z * 0.038, (0.022, 0.023, 0.049), coal, 16)
+form(flame + Z * 0.038, (0.028, 0.028, 0.055), coal, 16)
 tube(
     lambda t: flame + Z * 0.119 * t + X * 0.009 * sin(8 * t) - Y * 0.017,
-    lambda t: 0.012 * (1 - t**2) + 0.0008,
+    lambda t: 0.016 * (1 - t**2) + 0.0008,
     gold,
     15,
 )

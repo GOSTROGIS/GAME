@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "olan_vey": (106, 50, 82, 26, 92, 74),
+    "bram_caul": (92, 36, 74, 21, 86, 62),
     "gorath_of_the_glove": (109, 46, 93, 22, 88, 74),
     "knell_crab": (90, 32, 86, 21, 88, 69),
     "oris_clegg": (90, 34, 76, 19, 84, 64),
@@ -320,6 +322,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "olan_vey",
+    "bram_caul",
     "gorath_of_the_glove",
     "knell_crab",
     "oris_clegg",
@@ -626,6 +630,7 @@ else:
 
 
 grips = {
+    "bram_caul": [("Hand.1", "Writs"), ("Hand.-1", "Staff")],
     "oris_clegg": [("Hand.1", "Grip.1"), ("Hand.-1", "Grip.-1")],
     "alda_rime": [("Spine", "Hand.1"), ("Hand.-1", "Mallet")],
     "maela_voss": [("Hand.1", "Ledger"), ("Hand.-1", "Stylus")],
@@ -1279,6 +1284,56 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "olan_vey":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for prop, hand, children in (
+            ("Staff", "Hand.1", ["Plumb"]),
+            ("Frame", "Hand.-1", [f"Weight.{i}" for i in range(3)]),
+        ):
+            grip = np.linalg.inv(track(hand)) @ track(prop)
+            assert np.max(abs(grip - grip[0])) < 0.0001
+            for child in children:
+                hinge = np.linalg.inv(track(prop)) @ track(child)
+                assert np.max(abs(hinge[:, :3, 3] - hinge[0, :3, 3])) < 0.0001
+                assert np.max(abs(hinge[:, :3, :3] - hinge[0, :3, :3])) > 0.01
+        for s in (-1, 1):
+            socket = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(socket[:, :3, 3] - socket[0, :3, 3])) < 0.0001
+            if name == "Attack":
+                boots = track(f"Boot.{s}")
+                assert np.max(abs(boots - boots[0])) < 0.0001
+        if name == "Attack":
+            staff = track("Staff")
+            point = (
+                staff @ np.linalg.inv(staff[0]) @ np.array([0.349, -0.359, 0.004, 1])
+            )
+            assert np.max(abs(point[50, :3] - [0, -1.758, 0.553])) < 0.0001
+            assert np.max(abs(point[1:13, 2] - 0.004)) < 0.0001
+            assert np.min(point[:, 2]) > 0.0039
+
+    if actor == "bram_caul":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [
+            ("Spine", "Head"),
+            ("Staff", "Crest"),
+            ("Writs", "Linen"),
+        ] + [(f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        if name == "Attack":
+            tip = M["Crest"][:, :3, 3]
+            print("Watch", tip[36], tip[:, 1].argmin())
+            assert (
+                tip[:, 1].argmin() == 36
+                and abs(tip[36, 0]) < 0.01
+                and tip[36, 1] < -1.85
+            )
+            assert np.ptp(M["Writs"][:, 2, 3]) > 0.31
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
 
     if actor == "gorath_of_the_glove" and name == "Attack":
         for i, frame in enumerate((41, 54)):

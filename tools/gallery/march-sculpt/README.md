@@ -847,3 +847,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Knell Crab](../../../docs/animation/knell-crab.gif) | knellcrab.py | Head and Bell |
 | [Gorath Of The Glove](../../../docs/animation/gorath-of-the-glove.gif) | gorath.py | Head and Glove |
+
+### The survey of the graves
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Bram Caul](../../../docs/animation/bram-caul.gif) | caul.py | Head and Staff |
+| [Olan Vey](../../../docs/animation/olan-vey.gif) | olan.py | Head and Plumb |

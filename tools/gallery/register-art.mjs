@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['zaroth_the_gardener', {
+    house: 'ninth_hour',
+    alt: 'Five fleshy petals curl above an iron halo whose roots lie in the horned gardener’s hands.',
+  }],
+  ['briar_ibex', {
+    house: 'ninth_hour',
+    alt: 'Red thorn coils and little brass bells hang from the black goat’s curved horns.',
+  }],
   ['kethran', {
     house: 'ninth_hour',
     alt: 'Four tiny horned men cling to a yoke above the devil rolling an iron wheel on its spikes.',

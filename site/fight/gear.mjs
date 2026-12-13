@@ -397,6 +397,40 @@ export const fittings=new Map([
       {id:'toll',name:'Toll bracelets',hp:5,damage:6,speed:-0.149,weight:13}
     ]}
   ]}],
+  ['bram_caul',{name:'Bram Caul',file:'bram-gear.glb',center:[0,1.69,.09],span:1.72,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Close crop'},
+      {id:'guard',name:'Watch braid',hp:5,speed:0.113,weight:4},
+      {id:'crest',name:'Brass comb',hp:11,damage:2,speed:-0.089,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Mail'},
+      {id:'flap',name:'Guard tabs',hp:8,damage:1,speed:0.123,weight:7},
+      {id:'ridge',name:'Fluted guards',hp:23,damage:1,speed:-0.189,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Leather sleeves'},
+      {id:'stud',name:'Studded cuffs',hp:2,damage:3,speed:0.054,weight:3},
+      {id:'scale',name:'Scale guards',hp:5,damage:6,speed:-0.126,weight:12}
+    ]}
+  ]}],
+  ['olan_vey',{name:'Olan Vey',file:'olan-gear.glb',center:[0,1.682,.079],span:1.745,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Grey hair'},
+      {id:'plumb',name:'Measure chain',hp:6,speed:0.106,weight:4},
+      {id:'assay',name:'Assay crown',hp:12,damage:2,speed:-0.073,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Mantle'},
+      {id:'strings',name:'Balance cords',hp:9,damage:1,speed:0.137,weight:7},
+      {id:'pans',name:'Brass pans',hp:23,damage:1,speed:-0.201,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Black cuffs'},
+      {id:'scruple',name:'Scruple weights',hp:1,damage:3,speed:0.057,weight:4},
+      {id:'stone',name:'Stone weights',hp:4,damage:6,speed:-0.116,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

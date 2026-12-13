@@ -208,6 +208,18 @@ Gorath wears the loop or belfry on his neck stump. Both leave the face in his pa
 
 ![Gorath of the Glove in both sets from the front and back, attacking and moving](gorath-gear.jpg)
 
+### [Bram Caul](https://gostrogis.github.io/GAME/fight/?player=bram_caul&opponent=knucklelatch)
+
+Bram’s braid, tabs and studded cuffs add 15 health and 4 damage at 14 load. His comb, fluted guards and scales weigh 46. The guard on his right shoulder gives him room to lift the pole.
+
+![Bram Caul in both sets from the front and back, attacking and moving](bram-gear.jpg)
+
+### [Olan Vey](https://gostrogis.github.io/GAME/fight/?player=olan_vey&opponent=knucklelatch)
+
+Olan wears a miniature set of scales at the shoulders and small weights on his wrists. The chain, cords and scruples add 16 health and 4 damage at 15 load. The crown, pans and stone weights weigh 46.
+
+![Olan Vey in both sets from the front and back, attacking and moving](olan-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -51,16 +51,21 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  nett_ower:{Head:[-.115,.427,.174]},
+  pal_aster:{Head:[.136,.481,.118]},
+  jeth_bow:{Head:[.126,.482,.123]},
+  irin_baleen:{Head:[.176,.491,.066]},
+  eska_rill:{Visor:[.161,.214,.485]},
   cor_rindle:{Head:[.219,.288,.249]},
  bel_surn:{Head:[-.19,.15,.15]},
   // Fasten the pin to the combed lock above Amos’s temple, clear of the outer flyaway.
   amos_bracken:{Head:[.181,.286,.239]},
   dilan_mire:{Arm1:[-.17,.39,.11],Forearm1:[.10,-.33,.01]},
   kiln_thrall:{'Arm-1Lower':[-.14,-.39,.49]},
-  bodil_knell:{'Forearm-1':[-.12,.50,.41],Forearm1:[.25,.50,.47]},
+  bodil_knell:{Head:[.214,-.248,.281],'Forearm-1':[-.12,.50,.41],Forearm1:[.25,.50,.47]},
   brami_dove:{Arm1:[-.18,.46,.01],'Forearm-1':[-.02,-.21,.12]},
   iben_rusk:{Forearm1:[-.02,-.33,.28]},
-  jori_wale:{Arm1:[-.20,.26,.23]},
+  jori_wale:{Head:[.107,.474,.172],Arm1:[-.20,.26,.23]},
   juna_hem:{Arm1:[-.32,.34,.15],Forearm1:[-.37,.35,.47]},
   pavo_silt:{Arm1:[-.37,.37,.02],Forearm1:[-.01,-.18,.17]},
   rik_vial:{'Forearm-1':[.40,.20,.45]},
@@ -70,7 +75,7 @@ const seams={
 const Y=new T.Vector3(0,1,0),round=x=>Number(x.toFixed(6));
 function measure(id,spec,scene){
  const [shoulders,wrists]=rigging[id]??arms('Arm#','Forearm#');
- const head=({'vesper-cant':'head',drowned_deacon:'Halo',veksa_nine_masks:'Mask8',halon_breck:'Ear1',vessa_spurway:'Ear1'})[id]??'Head';
+ const head=({eska_rill:'Visor','vesper-cant':'head',drowned_deacon:'Halo',veksa_nine_masks:'Mask8',halon_breck:'Ear1',vessa_spurway:'Ear1'})[id]??'Head';
  const headings={head:[head],shoulders,wrists};
  const yaw=(spec.yaw??0)*Math.PI/180;
  let index=0;
@@ -116,9 +121,8 @@ function measure(id,spec,scene){
    const slope=hat ? .545:arm ? .21:.095;
    // The draped forequarters, kettle and parcels need individual clearance.
    if(id==='dorra_clack'&&arm)target.y=center.y-span.y*.19;
-   if(id==='bodil_knell'&&hat)target.y=center.y+span.y*.142;
    if(id==='deni_hush'&&name==='Forearm1')target.x=center.x+span.x*.55;
-   if(['fara_winn','jeth_bow','irin_baleen','sera_tillow'].includes(id)&&hat)target.y=center.y+span.y*.61;
+   if(['fara_winn','sera_tillow'].includes(id)&&hat)target.y=center.y+span.y*.61;
    // Curated as fractions of the rigid garment bounds so revised exports
    // can be measured without depending on Blender vertex or primitive order.
    const aim=seams[id]?.[name];

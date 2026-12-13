@@ -200,25 +200,25 @@
       }
     },
     "cast/bram_caul": {
-      "model": "work/actor-drafts/cast/bram_caul/bram-caul-authored.glb",
-      "sha256": "8ae6b2214e03bf335df23310185696b868cd0234c415358822979b3b250bf39c",
-      "bytes": 3986052,
+      "model": "work/actor-drafts/cast/bram_caul/courtyard/model.glb",
+      "sha256": "a1bfe935950218d977999321c60c76bf4f350782ccfa920ea21ef333425f65b9",
+      "bytes": 11438432,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "c4180b625b136a65c39c8645fabb8bb6a01163ff",
+        "timestamp": 1797130161
       }
     },
     "cast/olan_vey": {
-      "model": "work/actor-drafts/cast/olan_vey/landmark-distal-torso-inset-rig.glb",
-      "sha256": "3b3918c4af02899d9749856aa906255af52f47e21443eb590fd3e76b15a66bf3",
-      "bytes": 3906392,
+      "model": "work/actor-drafts/cast/olan_vey/courtyard/model.glb",
+      "sha256": "9400c002489b53e31b730fdf800278910d23d33e0f1501d2d95629b15c9704e3",
+      "bytes": 6221804,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "c4180b625b136a65c39c8645fabb8bb6a01163ff",
+        "timestamp": 1797130161
       }
     },
     "cast/ysra_pell": {
@@ -4657,15 +4657,14 @@
     },
     "cast/nett_ower": {
       "model": "work/actor-drafts/cast/nett_ower/nett-ower.glb",
-      "bytes": 10573980,
-      "sha256": "8b7de9e52cc0371b718728566769a434cca71bd0209a5694a871abccb45c055a",
+      "bytes": 10760828,
+      "sha256": "68696c83131046d2288b452a1de14f50f4aa6a5e7febe3ba2dc3714c879d1d4a",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "65d09a57fe5cab6b5d7169104be002064ce18b49",
-        "timestamp": 1797085624
-      },
-      "archiveRevision": "65d09a57fe5cab6b5d7169104be002064ce18b49"
+        "commit": "c4180b625b136a65c39c8645fabb8bb6a01163ff",
+        "timestamp": 1797130161
+      }
     },
     "cast/ebin_yoke": {
       "model": "work/actor-drafts/cast/ebin_yoke/ebin-yoke.glb",

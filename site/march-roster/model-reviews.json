@@ -325,17 +325,17 @@
     "sheetSha256": "86b8840a58cef6a0eddcc9798a1395028dcfa673bef3aa1b30f5df5cc13cf518"
   },
   "cast/nett_ower": {
-    "sha256": "8b7de9e52cc0371b718728566769a434cca71bd0209a5694a871abccb45c055a",
+    "sha256": "68696c83131046d2288b452a1de14f50f4aa6a5e7febe3ba2dc3714c879d1d4a",
     "portraitSha256": "4eebae676948c9844d36484a0014e249d0b013fe87dd6cfa284c038763660e1c",
-    "silhouette": "Rebuilt the sunken face, high eyelids, watch lantern, linked chains and holding fingers. I checked six staggered blinks and the lamp extending at frame 34.",
-    "rear": "The reverse lids mirror the front hinges. The falling hood, flask, cords and overlapping coat hang separately. The thinnest cords fade at battle distance.",
+    "silhouette": "Amber light catches the upper lantern cage and side panes.",
+    "rear": "Twin shells shelter the torn layers of the cloak.",
     "views": {
-      "study": "064eff78406be42922a06aa22cbcf21a3449a111d9c8070f7e1e760ad9ad5a76",
-      "side": "177fcc58d4c882d8c197b3ea6cb809728b0112d7a3621e42db66887bd92b16ef",
-      "rear": "34c0c17ba8952cc9f50faf877d1b5ee12e434c4847714e5852ca16f25eb523a6",
-      "combat": "cd12fa04b2dbb654dc1da5d5725431e02b7db8dc3d5a52e45a9f1ec97a408664"
+      "study": "f6733c23f60ffd952b91fdbbba4eb8d4e9cee069489aa2b2919802f1291169d9",
+      "side": "67d2cb9d4c46cba2ef5b725a995840bd4a7f968e9e3dbaf3aa58cc6610c1bf10",
+      "rear": "8d1dd3ed72ea73244fa07036fae811cfd8f1112ec8532e518c562e57318392ed",
+      "combat": "2db230671624fcd034aaedb76100a60b5fb64e4611f946c7628059363f22b872"
     },
-    "sheetSha256": "f75b8c59b4d9bf17a79b36f6d5f8199447c15413f70d2becdb044473c62c50ae"
+    "sheetSha256": "e4c4db81e81a5c023a9f565cba98de4d4501abcf753f396f0e058a105126cb62"
   },
   "cast/illa_rung": {
     "sha256": "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43",

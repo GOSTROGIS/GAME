@@ -326,6 +326,16 @@ export const legacyProfiles={
     move:[54, 2.72, 0, 3.15, 'His palm rises. Step out of the lane for two tolls.', .61],
     recovery:1.08
   },
+  bram_caul:{
+    group:'cast',name:'Bram Caul',region:'Graven March',
+    move:[36, 2.46, 0, 2.33, 'The writs swing out. Sidestep the watch haft as the cloth lifts.', .55],
+    recovery:1.06
+  },
+  olan_vey:{
+    group:'cast',name:'Olan Vey',region:'Graven March',
+    move:[50, 2.22, 0, 2.29, 'The plumb bob drops. Cross the line before the staff darts forward.', .4],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

@@ -404,6 +404,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-knell-crab.jpg) · [Player views](yard-knell-crab-players.jpg)
 
+## The survey of the graves
+
+[Bram Caul](animation/bram-caul.gif) · The writs flap free of the staff before the haft swings on frame 36.
+
+[Olan Vey](animation/olan-vey.gif) · Look for the sudden drop of the plumb bob. The staff follows its line at frame 50.
+
+[Impact frames](yard-bram-caul.jpg) · [Player views](yard-bram-caul-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
