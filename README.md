@@ -54,7 +54,7 @@ pnpm dev:client
 
 Open `http://127.0.0.1:4173/?renderer=webgl`. Add `&network=1` to connect to a local authoritative server at port 2567. Opening `index.html` directly is not supported.
 
-For server-backed development, copy `infra/.env.example` to an appropriate local environment file and run `pnpm dev:server`. PostgreSQL, Redis, Mailpit, and the server are also described by `docker-compose.yml`; development defaults permit guest joins and in-memory persistence when the external services are absent.
+For server-backed development, copy `infra/.env.example` to an appropriate local environment file and run `pnpm dev:server`. PostgreSQL, Redis and the server are also described by `docker-compose.yml`; development defaults permit guest joins and in-memory persistence when the external services are absent.
 
 ## 3D and shared-world foundation
 
@@ -66,8 +66,8 @@ For server-backed development, copy `infra/.env.example` to an appropriate local
 - Asset validation fails undeclared assets, missing provenance, scale/pivot/socket/morph/clip faults, broken navigation, duplicate IDs, and budget violations. The strict-production gate currently fails by design because the first 59 runtime assets remain labeled prototypes pending original Blender/GLB/KTX2 production work.
 - The fictional `veyl_local_grid_v1` engineering CRS drives a 2048×1536-cell, eight-meter DTM, separately conditioned hydrology, D8/MFD derivatives, six exclusive territories, 768 hashed macro cells, Dijkstra routes, modeled bridges, habitats, placements, and the nested 96-meter Hearthmere site. It deliberately has no EPSG code or surveyed-accuracy claim.
 - Seven distinct ecology-proof location arenas expose one server-authoritative representative encounter from every one of the 21 families. Their 21 creature and seven location assets are hashed project-original procedural prototypes, not production models or finished seamless world spaces.
-- Protocol-v2 simultaneous-plan combat contracts, a pure deterministic two-beat kernel, server-save v6 migration, and PostgreSQL idempotency/outcome ledgers are present as a tested foundation. The shared room and clients still use their retained real-time combat path until the next integration gate; active turn encounters are deliberately room-resident and are not crash-recoverable in this slice.
-- The normalized Claude reference library contains 59 JSX reference primitives in 11 groups, with matching type and accessibility specifications. It is development reference material only: React and the fallback shim are not imported by the production client.
+- Protocol-v2 simultaneous-plan combat contracts, a pure deterministic two-beat kernel, server-save v6 migration, and PostgreSQL idempotency/outcome ledgers are present as a tested foundation. The shared client and server handle encounter starts and submitted turn plans. Active turns live in room memory and are lost on a crash.
+- The normalized Claude reference library contains 60 JSX reference primitives in 12 groups, with matching type and accessibility specifications. It is development reference material only: React and the fallback shim are not imported by the production client.
 
 ## Hearthmere controls
 
@@ -90,11 +90,11 @@ For server-backed development, copy `infra/.env.example` to an appropriate local
 - 71 economy items, 24 resource definitions, 38 general recipes, and 2 integrated story recipes.
 - A retained 32×24 isometric compatibility map plus the continuous Sable Reach atlas: six exclusive territories, nested sites, 14 stable landmarks, 42 explicitly atlas-placed characters, seven quests, seven gathering nodes, 24 legacy encounter spawns, and 21 routed ecology showcases.
 - A canonical bestiary of 178 enemies in 21 ecological families: 68 regulars, 37 specialists, 31 elites, 21 minibosses, and 21 bosses. Every entry has a complete V3 anatomy, pathology, locomotion, senses, horror language, lifecycle, behavior/mechanic contract, production brief, codex reveals, habitat profile, and GIS-reachable placement.
-- 42 named characters, seven factions, and 48 relationship hooks, exposed through the in-game lore codex; the current vertical slice physically places six of them.
+- 42 named characters, seven factions, and 48 relationship hooks, exposed through the in-game lore codex; Canvas places six NPCs. The WebGL site places Maela, Torren and Ysra.
 - Seven structured quests: a four-part main chain and three side stories.
 - Click-to-move pathfinding, keyboard movement, stamina/focus/health, light and heavy attacks, dodging, healing, role-aware enemy ranges, move-specific telegraphs, health phases, status buildup, damage affinities, structured drops, death/respawn, and wayshrines.
 - Named-coordinate-space save schema v6 on the server, byte-exact v4/v5 Hearthmere transform migration, guarded one-time v3 import/replay protection, retained local-v4 compatibility saves, recursive transient-combat removal, and a world-event ledger that prevents retroactive quest softlocks.
-- Four original environment keyframes plus production manifests for five regional material, structure, prop, VFX, audio, lighting, and performance kits. The playable canvas layers those keyframes beneath upgraded terrain materials, roofs, trees, light pools, fog, and rain.
+- Thirteen approved environment concepts plus production manifests for five regional material, structure, prop, VFX, audio, lighting, and performance kits. The playable canvas layers those keyframes beneath upgraded terrain materials, roofs, trees, light pools, fog, and rain.
 - Responsive full-screen title, creator, HUD, technique trees, inventory/crafting, journal, world atlas, bestiary, lore codex, character sheet, dialogue, quest tracker, notifications, and accessibility focus states.
 
 ## Project map
@@ -155,7 +155,7 @@ The capability matrix intentionally distinguishes authored, validated, habitat-v
 
 ## GitHub integration
 
-The repository uses Git LFS for large GIS and 3D authoring/runtime binaries. `.github/workflows/acceptance.yml` reproduces the pinned GIS environment and complete Windows browser/WebGL acceptance suite on pushes and pull requests to `main`. Dependabot covers pnpm, Python GIS requirements, and GitHub Actions; the pull-request template requires stable-ID, provenance, GIS, authority, navigation, and maturity evidence.
+Git LFS holds large GIS and 3D binaries. [Acceptance](.github/workflows/acceptance.yml) runs the Windows checks with Node 24 and `pnpm test:ci` for pushes and pull requests to main. The [full asset workflow](.github/workflows/full-slipcurve-asset-audit.yml) runs `pnpm test:all` including WebGL. [Gallery Pages](.github/workflows/gallery-pages.yml) has a separate Node 22 build, combat checks and deployment. Check each relevant workflow for the revision under review.
 
 ## Local coding assistant
 
