@@ -1,0 +1,50 @@
+{
+  "sha256": "890f948cfc9c6aa3f721a1d62390336c1b9cf6812b3b8be42cbae1e1287329ec",
+  "joint": "Grip-1",
+  "stats": {
+    "Attack": [
+      12406,
+      16745,
+      13780,
+      5258
+    ],
+    "Hit": [
+      13973,
+      12544,
+      12557,
+      10961
+    ],
+    "Idle": [
+      8850,
+      9640,
+      9944,
+      8201
+    ],
+    "Move": [
+      13469,
+      11019,
+      13567,
+      13362
+    ],
+    "Victory": [
+      9656,
+      13027,
+      13495,
+      9338
+    ],
+    "Yield": [
+      13488,
+      14692,
+      15836,
+      16014
+    ]
+  },
+  "bones": 56,
+  "meshes": 18,
+  "sampledVertices": 52125,
+  "movedVertices": 2619,
+  "peakTravelInModelDiagonals": 0.010237224439320854,
+  "changedPixels": 153,
+  "modelPixels": 15422,
+  "animationClips": 6
+}
