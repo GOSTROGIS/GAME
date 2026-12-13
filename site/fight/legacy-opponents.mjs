@@ -3,6 +3,18 @@
 // Each boss tier buys ten ordinary ranks, without drawing on the player's marks.
 export const ranksPerTier=10;
 export const legacyProfiles={
+  the_long_father:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'The Long Father',region:'Smothered Kiln',
+    training:{vigor:2,endurance:2,strength:3,resolve:3},viewHeight:3.9,
+    move:[47, 2.89, 0, 3.88, 'The supports scrape together. Step aside as the muzzle splits.', .84],
+    recovery:1.16
+  },
+  hush_ape:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Hush Ape',region:'Smothered Kiln',
+    response:'Ears folded. Move out of the circle now!',
+    move:[64, 2.92, 0, 2.32, 'Hold still. The ears track footsteps.', {radius:.72,engage:2.2,listenFrom:22/24,lockAt:45/24}],
+    recovery:.95
+  },
   sump_ox:{
     group:'register',catalog:'register',register:'ninth_hour',name:'Sump Ox',region:'Smothered Kiln',
     finalOffset:.33,

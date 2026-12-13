@@ -40,15 +40,32 @@ function walk(a,x,z,speed,dt){
   a.x=Math.max(-wallX,Math.min(wallX,a.x+x*speed*dt));
   a.z=Math.max(-wallZ,Math.min(wallZ,a.z+z*speed*dt));
 }
+// Only locomotion is turn-limited. Dodges and attack aim stay responsive.
+function turn(a,heading,dt){
+  if(!a.stats.turnRate){a.angle=heading;return;}
+  const limit=a.stats.turnRate*dt;
+  const delta=heading-a.angle;
+  const angle=Math.atan2(Math.sin(delta),Math.cos(delta));
+  a.angle=Math.abs(angle)<=limit?heading:a.angle+Math.sign(angle)*limit;
+}
+function markLanding(a){
+  const {radius}=a.stats.circle;
+  const ahead=a.stats.reach-radius;
+  a.landing={x:a.x+Math.sin(a.angle)*ahead,z:a.z+Math.cos(a.angle)*ahead,radius};
+}
+function listen(a,b,fromX,fromZ){
+  const circle=a.stats.circle;
+  if(!a.landing||!circle.lockAt||a.age<circle.listenFrom||a.age>=circle.lockAt)return;
+  // A collision or a blocked attempt to move is not a footfall.
+  if((b.clip==='Move'||b.clip==='Dodge')&&(b.x!==fromX||b.z!==fromZ)){
+    face(a,b);markLanding(a);
+  }
+}
 function attack(a,b){
   a.stamina-=20;
   face(a,b);change(a,'Attack',true);
   // Anchor the landing to the ground even if the bodies push one another.
-  if(a.stats.circle){
-    const {radius}=a.stats.circle;
-    const ahead=a.stats.reach-radius;
-    a.landing={x:a.x+Math.sin(a.angle)*ahead,z:a.z+Math.cos(a.angle)*ahead,radius};
-  }
+  if(a.stats.circle)markLanding(a);
 }
 function impact(world,a,b){
   const {damage,offset}=a.strikes[a.strike++];
@@ -78,18 +95,19 @@ function tick(a,dt){
 export function step(world,input,dt){
   if(world.phase!=='playing')return;
   const p=world.player,e=world.enemy;
+  const px=p.x,pz=p.z,ex=e.x,ez=e.z;
   tick(p,dt);tick(e,dt);world.flash=Math.max(0,world.flash-dt);
   const len=Math.hypot(input.x,input.z),x=len?input.x/len:0,z=len?input.z/len:0;
   if(p.clip!=='Hit'&&p.clip!=='Attack'){
     if(input.dodge&&!p.evadeCooldown&&p.stamina>=25){p.stamina-=25;p.evade=.25;p.evadeCooldown=.95;p.dx=len?x:-Math.sin(p.angle);p.dz=len?z:-Math.cos(p.angle);}
     if(p.evade){p.angle=Math.atan2(p.dx,p.dz);walk(p,p.dx,p.dz,7,dt);change(p,'Dodge');}
     else if(input.attack&&!p.cooldown&&p.stamina>=20)attack(p,e);
-    else if(len){p.angle=Math.atan2(x,z);walk(p,x,z,p.stats.speed,dt);change(p,'Move');}
+    else if(len){turn(p,Math.atan2(x,z),dt);walk(p,x,z,p.stats.speed,dt);change(p,'Move');}
     else change(p,'Idle');
   }
   const d=distance(p,e);
   if(e.clip!=='Attack'&&e.clip!=='Hit'){
-    face(e,p);
+    turn(e,Math.atan2(p.x-e.x,p.z-e.z),dt);
     // Back out of the blind spot before committing to another burrow.
     if(e.stats.circle && d<e.stats.reach-2*e.stats.circle.radius+.05){
       // Pick the nearest usable attack position, even when pinned in a corner.
@@ -108,6 +126,7 @@ export function step(world,input,dt){
     else if(d>e.stats.engage){walk(e,Math.sin(e.angle),Math.cos(e.angle),e.stats.speed,dt);change(e,'Move');}
     else if(!e.cooldown&&e.stamina>=20)attack(e,p);else change(e,'Idle');
   }
+  listen(e,p,px,pz);listen(p,e,ex,ez);
   const gap=distance(p,e);
   if(gap<.93){const nx=gap>.001?(p.x-e.x)/gap:1,nz=gap>.001?(p.z-e.z)/gap:0;
     walk(p,nx,nz,(.93-gap)*.5,1);walk(e,-nx,-nz,(.93-gap)*.5,1);}

@@ -132,6 +132,11 @@ test('register citizens, rolling companions and trained bosses use separate grow
   assert(!hasBeastVariants('maud_trefoil'));
   assert(hasBeastVariants('register/hearthworm'));
   assert(hasBeastVariants('register/sump_ox'));
+  assert(hasBeastVariants('register/hush_ape'));
+  assert(!hasBeastVariants('register/the_long_father'));
+  const father=battleStats('the_long_father');
+  assert(father.poise>battleStats('bell-warden').poise);
+  assert.equal(father.turnRate,Math.PI);
   assert(!hasBeastVariants('register/mother_ossua'));
   for(const boss of ['veksa_nine_masks','mother_of_reeds']){
     assert(!hasBeastVariants('bestiary/'+boss));

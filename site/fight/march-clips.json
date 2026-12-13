@@ -153,7 +153,7 @@
       "Yield": 62
     }
   },
-  "35788975b4bc16559bf5bdf00297641f443786fbe3597eefb3568a0a0179c9fb": {
+  "8d246748c9832776e88f20dea81c003c86118ae70bf67a6f040043d5de20bd70": {
     "key": "bestiary/cairn_rack",
     "frames": {
       "Idle": 72,
@@ -2705,6 +2705,17 @@
       "Yield": 68
     }
   },
+  "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee": {
+    "key": "register/hush_ape",
+    "frames": {
+      "Idle": 132,
+      "Move": 44,
+      "Attack": 102,
+      "Hit": 24,
+      "Victory": 110,
+      "Yield": 80
+    }
+  },
   "3eb6cb22d2ddf1e17480323a738f27bbdef5bb8a858228e16ffe83aecca2ad84": {
     "key": "register/maud_trefoil",
     "frames": {
@@ -2736,6 +2747,17 @@
       "Hit": 24,
       "Victory": 82,
       "Yield": 70
+    }
+  },
+  "6df61b44fe7edf20a2306f62ed82c1dcec6ca555ba17639c51f3362ad713ad3a": {
+    "key": "register/the_long_father",
+    "frames": {
+      "Idle": 136,
+      "Move": 52,
+      "Attack": 92,
+      "Hit": 23,
+      "Victory": 108,
+      "Yield": 86
     }
   },
   "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f": {

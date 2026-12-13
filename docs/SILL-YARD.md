@@ -238,6 +238,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-writ-stag.jpg) · [Player views](yard-writ-stag-players.jpg)
 
+## The empty ward
+
+[Hush Ape](animation/hush-ape.gif) · Stand still as the ears on the palms touch the earth. Move clear when they close on frame 45. The leap lands on frame 64.
+
+[The Long Father](animation/the-long-father.gif) · Watch the red cords tighten between the thorned arms. The muzzle parts when the halo swings out on frame 47.
+
+[Impact frames](yard-hush-ape.jpg) · [Player views](yard-hush-ape-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

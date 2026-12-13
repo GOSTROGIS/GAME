@@ -1,5 +1,5 @@
 {
-  "revision": "cb62951b2294816a0be1856f07710f7499125b32",
+  "revision": "1e76cc31bbbcc10d4e9223ec2a80bc6b235a5c0f",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4609,7 +4609,8 @@
       "studio": {
         "commit": "f0c8c7bf9b72b7d7057574498c5675a99a3e34ff",
         "timestamp": 1797084836
-      }
+      },
+      "archiveRevision": "f0c8c7bf9b72b7d7057574498c5675a99a3e34ff"
     },
     "bestiary/tallow_flutter": {
       "model": "work/actor-drafts/bestiary/tallow_flutter/tallow-flutter.glb",
@@ -4844,15 +4845,14 @@
     },
     "bestiary/cairn_rack": {
       "model": "work/actor-drafts/bestiary/cairn_rack/cairn-rack.glb",
-      "bytes": 7182472,
-      "sha256": "35788975b4bc16559bf5bdf00297641f443786fbe3597eefb3568a0a0179c9fb",
+      "bytes": 10281852,
+      "sha256": "8d246748c9832776e88f20dea81c003c86118ae70bf67a6f040043d5de20bd70",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "371725ed97bbb97ae71f9106818eb4f5c2cf87fe",
-        "timestamp": 1797077084
-      },
-      "archiveRevision": "371725ed97bbb97ae71f9106818eb4f5c2cf87fe"
+        "commit": "1e76cc31bbbcc10d4e9223ec2a80bc6b235a5c0f",
+        "timestamp": 1797122981
+      }
     },
     "bestiary/mound_knocker": {
       "model": "work/actor-drafts/bestiary/mound_knocker/mound-knocker.glb",
@@ -6876,6 +6876,28 @@
       "studio": {
         "commit": "7bd5ad12c6b69263b1492959b0fe163b514ca6b1",
         "timestamp": 1797119614
+      }
+    },
+    "register/hush_ape": {
+      "model": "work/actor-drafts/register/hush_ape/courtyard/model.glb",
+      "sha256": "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee",
+      "bytes": 13715180,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "1e76cc31bbbcc10d4e9223ec2a80bc6b235a5c0f",
+        "timestamp": 1797122981
+      }
+    },
+    "register/the_long_father": {
+      "model": "work/actor-drafts/register/the_long_father/courtyard/model.glb",
+      "sha256": "6df61b44fe7edf20a2306f62ed82c1dcec6ca555ba17639c51f3362ad713ad3a",
+      "bytes": 22830192,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "1e76cc31bbbcc10d4e9223ec2a80bc6b235a5c0f",
+        "timestamp": 1797122981
       }
     }
   }

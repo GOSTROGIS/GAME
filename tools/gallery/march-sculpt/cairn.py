@@ -103,7 +103,7 @@ brush = portrait(rig)
 horn = material("Peat antler", (0.094, 0.061, 0.043))
 ridge = material("Worn ridges", (0.201, 0.144, 0.093))
 black = material("Wet muzzle", (0.025, 0.017, 0.012))
-amber = material("Lantern iris", (0.985, 0.75, 0.376))
+amber = material("Lantern iris", (0.267, 0.124, 0.037))
 moss = material("Ochre moss", (0.183, 0.115, 0.019))
 lichen = material("Hanging lichen", (0.057, 0.048, 0.027))
 slate = [
@@ -189,15 +189,15 @@ for side in [-1, 1]:
             (
                 x,
                 0.2 + y * side * (0.73 if side > 0 else 1),
-                z - (0.156 if side > 0 else 0) * y,
+                z - (0.118 if side > 0 else 0) * y,
             )
         )
 
     main = limb(
         [
             pt(0.611, 0.05, 2.057),
-            pt(0.34, 0.413, 2.44),
-            pt(-0.292, 0.755, 2.028),
+            pt(0.384, 0.474, 2.54),
+            pt(-0.225, 0.79, 2.105),
             pt(-0.368, 0.87, 2.545),
         ],
         0.061,
@@ -233,19 +233,414 @@ brush.bone = "Root"
 stack((0.151, 0.229, 1.837), 0.113, 4)
 stack((-0.21, -0.15, 1.485), 0.078, 3)
 brush.bone = "Head"
-pebble((0.936, 0.123, 2.006), (0.041, 0.06, 0.033), black, 0.3)
-for s in [-1, 1]:
-    eye = V((0.764, 0.19 + s * 0.133, 2.048))
-    pebble(eye - V((0.016, s * 0.051, 0.016)), (0.093, 0.073, 0.061), horn, 0.57)
-    pebble(eye, (0.042, 0.027, 0.032), black)
-    pebble(eye + V((0.014, s * 0.026, 0.003)), (0.02, 0.013, 0.02), amber)
-    pebble(eye + V((0.018, s * 0.035, 0.005)), (0.013, 0.006, 0.004), black)
+# Use a local frame along the raised snout. The original photogrammetric
+# muzzle and its stray planes fold inside the cheek and throat.
+origin = V((0.62, 0.207, 1.951))
+forward = V((0.963, -0.27, 0)).normalized()
+across = V((-forward.y, forward.x, 0))
+up = V((0, 0, 1))
+
+
+def local(x, y, z):
+    return origin + x * forward + y * across + z * up
+
+
+# From the poll through the orbit to the nostrils. Each ring has its own
+# width and crown and a flatter underside along the jaw.
+rings = [
+    (-0.153, 0, 0.055, 0.035),
+    (-0.105, 0.009, 0.134, 0.125),
+    (-0.037, 0.014, 0.174, 0.166),
+    (0.026, 0.012, 0.171, 0.175),
+    (0.105, 0.012, 0.146, 0.152),
+    (0.154, 0.012, 0.121, 0.126),
+    (0.202, 0.019, 0.091, 0.102),
+    (0.285, 0.046, 0.077, 0.083),
+    (0.365, 0.071, 0.076, 0.067),
+    (0.399, 0.08, 0.056, 0.05),
+    (0.413, 0.087, 0.001, 0.001),
+]
+
+
+def section(x):
+    i = next((i for i in range(len(rings) - 1) if x <= rings[i + 1][0]), len(rings) - 2)
+    a, b = rings[i : i + 2]
+    t = min(1, max(0, (x - a[0]) / (b[0] - a[0])))
+    return tuple(a[j] * (1 - t) + b[j] * t for j in (1, 2, 3))
+
+
+for obj in list(bpy.context.scene.objects):
+    if obj.type != "MESH" or obj.find_armature() != rig or len(obj.vertex_groups) == 1:
+        continue
+    for v in obj.data.vertices:
+        p = v.co - origin
+        x = p.dot(forward)
+        if x < -0.2 or p.z < -0.225:
+            continue
+        m = ease((p.z + 0.225) / 0.143) * ease((x + 0.2) / 0.139)
+        x = min(0.306, x * 0.78)
+        z, w, h = section(x)
+        v.co = v.co.lerp(
+            local(
+                x,
+                max(-w * 0.68, min(w * 0.68, p.dot(across))),
+                z + max(-h * 0.68, min(h * 0.68, p.z - z)),
+            ),
+            m,
+        )
+fur = material("Moor brindle", (0.068, 0.051, 0.042))
+cream = material("Fallow", (0.145, 0.103, 0.078))
+dark = material("Charcoal socket", (0.009, 0.006, 0.005))
+light = material("Eye glint", (0.84, 0.77, 0.59))
+pelt = random.Random(620)
+
+
+def face(x, a, extra=0):
+    z, w, h = section(x)
+    return local(x, (w + extra) * cos(a), z + (h + extra) * sin(a))
+
+
+brush.grid(
+    "Cervine skull", lambda u, v: face(-0.153 + 0.566 * v, 2 * pi * u), 52, 60, fur
+)
+
+
+def oval(label, center, radii, mat, ax=forward, ay=across, az=up):
+    def pt(u, v):
+        a = 2 * pi * u
+        b = pi * (v - 0.5)
+        return (
+            center
+            + ax * (radii[0] * cos(a) * cos(b))
+            + ay * (radii[1] * sin(a) * cos(b))
+            + az * (radii[2] * sin(b))
+        )
+
+    brush.grid(label, pt, 24, 14, mat)
+
+
+oval("Rhinarium", local(0.383, 0, 0.092), (0.048, 0.079, 0.049), black)
+for s in (-1, 1):
+    oval("Nostril", local(0.411, 0.045 * s, 0.107), (0.014, 0.023, 0.012), dark)
     brush.tube(
-        "Brow",
-        lambda t: eye + V((0.081 * (t - 0.5), s * 0.023, 0.019 + 0.018 * sin(t * pi))),
-        lambda t: 0.013 * sin(t * pi),
-        horn,
+        "Lip",
+        lambda t: local(
+            0.252 + 0.143 * t,
+            s * (0.076 - 0.021 * t**5),
+            0.012 + 0.019 * t - 0.011 * sin(pi * t),
+        ),
+        lambda t: 0.004 * sin(pi * t),
+        dark,
+        18,
     )
+    center = local(0.108, s * 0.124, 0.057)
+    normal = 0.415 * forward + 0.875 * s * across + 0.25 * up
+    normal.normalize()
+    side = normal.cross(up).normalized() * s
+    vertical = side.cross(normal) * s
+    oval("Orbit", center, (0.072, 0.027, 0.059), black, side, normal, vertical)
+    oval(
+        "Cornea",
+        center + normal * 0.011,
+        (0.044, 0.024, 0.026),
+        dark,
+        side,
+        normal,
+        vertical,
+    )
+    oval(
+        "Iris",
+        center + normal * 0.026,
+        (0.019, 0.011, 0.016),
+        amber,
+        side,
+        normal,
+        vertical,
+    )
+    oval(
+        "Pupil",
+        center + normal * 0.035,
+        (0.016, 0.004, 0.009),
+        dark,
+        side,
+        normal,
+        vertical,
+    )
+    oval(
+        "Dew",
+        center + normal * 0.037 + vertical * 0.006 + side * 0.007,
+        (0.003, 0.002, 0.003),
+        light,
+    )
+    for sign in (-1, 1):
+
+        def lid(t):
+            return (
+                center
+                + side * (0.094 * (t - 0.5))
+                + normal * (0.017 + 0.007 * sin(pi * t))
+                + vertical * (sign * 0.017 * sin(pi * t) - 0.011 * (t - 0.5))
+            )
+
+        brush.tube("Lid", lid, lambda t: 0.008 * sin(pi * t), black, 20)
+        brush.tube(
+            "Orbital stripe",
+            lambda t: lid(t) + vertical * sign * 0.014 - normal * 0.006,
+            lambda t: 0.012 * sin(pi * t),
+            cream,
+            20,
+        )
+
+    def pinna(t, u):
+        q = sin(pi * t) ** 0.82
+        return local(
+            0.008 - 0.071 * t + 0.053 * q * u,
+            s * (0.115 + 0.195 * t),
+            0.046 + 0.109 * t + 0.073 * q * u + 0.019 * sin(pi * t),
+        ) + forward * (0.07 * q * u * u)
+
+    brush.grid("Ear", lambda u, v: pinna(v, 2 * u - 1), 18, 32, horn)
+    brush.grid(
+        "Ear cup",
+        lambda u, v: pinna(0.1 + v * 0.81, (2 * u - 1) * 0.72) + forward * 0.002,
+        16,
+        28,
+        cream,
+    )
+    for sign in (-1, 1):
+        brush.tube(
+            "Ear rim",
+            lambda t: pinna(max(0, min(1, t)), sign),
+            lambda t: 0.011 * sin(pi * t),
+            fur,
+            18,
+        )
+# Break the join into the scanned neck with small overlapping locks of
+# guard hair. The muzzle and eye margins stay clear of the longer tufts.
+umber = material("Rain-dark hair", (0.042, 0.032, 0.026))
+silver = material("Grey ruff", (0.172, 0.151, 0.128))
+fawn = material("Driftwood", (0.098, 0.082, 0.069))
+for i in range(1190):
+    a = pelt.uniform(0, 2 * pi)
+    x = pelt.uniform(-0.131, 0.342)
+    z, w, h = section(x)
+    patch = sin(52 * x + sin(a * 5)) * cos(7 * a - 11 * x)
+    t = ease((0.187 - x) / 0.203)
+    root = face(x, a, -0.005)
+    if 0.037 < x < 0.171 and 0.018 < root.z - origin.z < 0.091 and abs(cos(a)) > 0.52:
+        continue
+    if x > 0.24 and root.z < 1.997:
+        continue
+    normal = cos(a) * across + sin(a) * up
+    tangent = -sin(a) * across + cos(a) * up
+    reach = pelt.uniform(0.028, 0.057) + t * pelt.uniform(0.041, 0.113)
+    r = pelt.uniform(0.002, 0.008) + t * 0.007
+    drift = pelt.uniform(-0.017, 0.017)
+    direction = (-forward - up * (0.21 + 1.26 * t)).normalized()
+
+    def lock(u, v):
+        mid = (
+            root
+            + direction * (v * reach)
+            + normal * (v * (0.006 + t * 0.025) + 0.007 * sin(v * pi))
+            + tangent * (drift * v)
+            + up * (0.04 * t * v * (1 - 2 * v))
+        )
+        return mid + (1 - v) * r * (
+            tangent * cos(2 * pi * u) + 0.43 * normal * sin(2 * pi * u)
+        )
+
+    pigment = pelt.choice(
+        [
+            umber,
+            fur,
+            fawn,
+            silver if patch > 0.23 else fur,
+            fawn if patch < 0.25 else cream,
+        ]
+    )
+    brush.grid("Matted winter hair", lock, 3, 2, pigment)
+
+
+def strand(label, curve, radius, mat, segments=3):
+    # Triangular section, tapered at both ends. Use the same frame
+    # along a strand to prevent flipping near the tip.
+    axis = (curve(1) - curve(0)).normalized()
+    x = axis.orthogonal().normalized()
+    y = axis.cross(x)
+
+    def point(u, v):
+        a = u * 2 * pi
+        return curve(v) + radius(v) * (cos(a) * x + sin(a) * y)
+
+    brush.grid(label, point, 3, segments, mat)
+
+
+for s in (-1, 1):
+    for j in range(28):
+        start = local(pelt.uniform(0.32, 0.38), s * 0.064, pelt.uniform(0.043, 0.09))
+        delta = V(
+            (
+                pelt.uniform(-0.035, 0.048),
+                s * pelt.uniform(0.025, 0.068),
+                pelt.uniform(-0.056, 0.012),
+            )
+        )
+        strand(
+            "Whisker",
+            lambda t: start + delta * t - up * 0.017 * t * t,
+            lambda t: 0.0014 * (1 - t),
+            silver,
+        )
+for s in (-1, 1):
+    normal = (0.415 * forward + 0.875 * s * across + 0.25 * up).normalized()
+    side = normal.cross(up).normalized() * s
+    vertical = side.cross(normal) * s
+    center = local(0.108, s * 0.124, 0.057)
+    for sign in (-1, 1):
+        for i in range(105):
+            t = pelt.random()
+            length = pelt.uniform(0.024, 0.053)
+            r = pelt.uniform(0.002, 0.0055)
+            base = (
+                center
+                + side * (0.101 * (t - 0.5))
+                + normal * 0.015
+                + vertical
+                * (
+                    sign * (0.032 * sin(pi * t) + pelt.uniform(0.004, 0.014))
+                    - 0.011 * (t - 0.5)
+                )
+            )
+            delta = (-side * 0.8 + sign * vertical * pelt.uniform(0.24, 0.85)) * length
+            strand(
+                "Brow hair",
+                lambda u: base
+                + delta * u
+                + normal * (0.007 * sin(pi * u) - 0.014 * u * u),
+                lambda u: r * (1 - u),
+                pelt.choice([umber, fur, fawn, silver if sign == 1 else cream]),
+            )
+    for j in range(42):
+        t = pelt.random()
+        root = local(0.005 - 0.07 * t, s * (0.128 + 0.166 * t), 0.044 + 0.109 * t)
+        delta = (
+            forward * 0.025
+            + across * s * pelt.uniform(0.016, 0.061)
+            + up * pelt.uniform(-0.024, 0.033)
+        )
+        strand(
+            "Pinna tuft",
+            lambda u: root + delta * u - forward * 0.009 * u * u,
+            lambda u: 0.005 * (1 - u),
+            pelt.choice([fawn, cream, silver]),
+        )
+# A tapered broken blaze on the bridge and shorter fur across the forehead.
+for i in range(530):
+    x = pelt.uniform(-0.065, 0.351)
+    spread = 0.44 - 0.19 * ease((x - 0.03) / 0.17) + 0.09 * sin(41 * x)
+    a = 0.5 * pi + pelt.uniform(-1.06, 1.06)
+    offset = abs(a - 0.5 * pi)
+    root = face(x, a, -0.001)
+    n = cos(a) * across + sin(a) * up
+    width = pelt.uniform(0.0016, 0.0044)
+    pigment = pelt.choice(
+        [silver, cream, fawn] if offset < spread else [umber, fawn, fur]
+    )
+    end = face(x - pelt.uniform(0.015, 0.049), a + 0.037 * sin(a * 4), 0.004)
+    strand(
+        "Winter blaze",
+        lambda t: root.lerp(end, t) + n * 0.005 * sin(t * pi),
+        lambda t: width * sin(t * pi),
+        pigment,
+    )
+for s in (-1, 1):
+    for i in range(16):
+        t = i / 15
+        start = local(0.272 + 0.024 * t, s * (0.073 - 0.008 * t), 0.021 - 0.015 * t)
+        strand(
+            "Lower lip",
+            lambda u: start
+            + forward * (0.087 * u)
+            + up * (0.021 * u)
+            - across * s * (0.014 * u * u),
+            lambda u: 0.0024 * sin(pi * u),
+            cream,
+        )
+strand(
+    "Nasal groove",
+    lambda t: local(0.432 - 0.016 * t * t, 0, 0.094 - 0.046 * t),
+    lambda t: 0.003 * sin(t * pi),
+    dark,
+    9,
+)
+
+
+# Overlap the bright, stretched neck pixels with a wet ruff. Root each
+# lock at a surface sample, inheriting that point's skeletal weights so
+# it cannot detach during the crown sweep.
+def ruff():
+    verts, faces, weights, slots = [], [], [], []
+    mats = [umber, fur, fawn, silver, cream]
+    for v in body.data.vertices:
+        x, y, z = v.co
+        if not (1.065 < z < 1.94 and x > 0.37 and (x > 0.635 or z < 1.57)):
+            continue
+        if v.normal.x < 0.13 or pelt.random() > 0.24:
+            continue
+        anchor = v.co.copy()
+        sway = pelt.uniform(-0.046, 0.046)
+        length = pelt.uniform(0.076, 0.235)
+        r = pelt.uniform(0.009, 0.028)
+        tone = pelt.choice([0, 1, 2, 2, 3, 4])
+        influence = [
+            (body.vertex_groups[g.group].name, g.weight)
+            for g in v.groups
+            if g.weight > 0.001
+        ]
+        if not influence:
+            continue
+        base = len(verts)
+        for row in range(3):
+            t = row / 2
+            size = r * (1 - t**1.3)
+            pos = anchor + V(
+                (
+                    -0.012 + 0.045 * sin(pi * t) + 0.021 * t,
+                    sway * t + 0.009 * sin(6 * t),
+                    -length * t,
+                )
+            )
+            for col in range(3):
+                a = 2 * pi * col / 3
+                verts.append(
+                    pos + V((0.46 * size * cos(a), size * sin(a), 0.17 * size * cos(a)))
+                )
+                if row:
+                    j = base + 3 * row + col
+                    k = base + 3 * row + (col + 1) % 3
+                    faces.append((j - 3, j, k, k - 3))
+                    slots.append(tone)
+        weights.append((base, influence))
+    mesh = bpy.data.meshes.new("Neck hackles")
+    mesh.from_pydata(verts, [], faces)
+    obj = bpy.data.objects.new(mesh.name, mesh)
+    bpy.context.collection.objects.link(obj)
+    obj.parent = rig
+    obj.modifiers.new("Follow throat", "ARMATURE").object = rig
+    for mat in mats:
+        mesh.materials.append(mat)
+    for f, slot in zip(mesh.polygons, slots):
+        f.material_index = slot
+        f.use_smooth = True
+    for base, items in weights:
+        for joint, w in items:
+            group = obj.vertex_groups.get(joint) or obj.vertex_groups.new(name=joint)
+            group.add(list(range(base, base + 9)), w, "REPLACE")
+    print("Ruff locks", len(weights))
+
+
+ruff()
 for i in range(56):
     root = V((rng.uniform(0.71, 0.826), rng.uniform(0.094, 0.239), 1.954))
     fall = rng.uniform(0.094, 0.31)
@@ -269,7 +664,7 @@ rig.animation_data_create()
 pose = rig.pose.bones
 
 
-def turn(name, pitch=0, yaw=0, roll=0):
+def turn(name, pitch=0, yaw=0, roll=0, dip=0, curve=0, parent=None):
     b = pose[name]
     r = b.bone.matrix_local.to_quaternion()
     delta = (
@@ -277,9 +672,18 @@ def turn(name, pitch=0, yaw=0, roll=0):
         @ Quaternion((0, 1, 0), radians(pitch))
         @ Quaternion((1, 0, 0), radians(roll))
     )
+    if dip or curve:
+        adjust = Quaternion((0, 0, 1), radians(curve)) @ Quaternion(
+            (0, 1, 0), radians(dip)
+        )
+        if parent is not None:
+            # Keep the pitch in the plane of travel through the yaw of the neck.
+            adjust = parent.inverted() @ adjust @ parent
+        delta = adjust @ delta
     b.rotation_mode = "QUATERNION"
     b.rotation_quaternion = r.inverted() @ delta @ r
     b.keyframe_insert("rotation_quaternion", frame=frame)
+    return delta
 
 
 def stride(name, offset, sink):
@@ -336,12 +740,42 @@ for action, frames in [
             ready = ramp(0, 0.4) - ramp(0.42, 0.64)
             strike = ramp(0.4, 0.62) - ramp(0.71, 1)
             sweep = ramp(0.45, 0.71) - ramp(0.72, 1)
-            turn("Neck", -9 * ready + 46 * strike, -18 * ready + 39 * strike)
+            # Lower the long tine into the occupied space on contact at 28.
+            keys = [
+                (21, 0, 0),
+                (23, 0.27, 5),
+                (25, 0.54, 6),
+                (26, 0.75, 5),
+                (27, 0.91, 2),
+                (28, 1, 0),
+                (29, 0.94, 1),
+                (30, 0.82, 2),
+                (31, 0.72, 3),
+                (33, 0.38, 2),
+                (36, 0, 0),
+            ]
+            dip = offset_yaw = 0
+            for (a, x, y), (b, u, v) in zip(keys, keys[1:]):
+                if a <= frame <= b:
+                    w = (frame - a) / (b - a)
+                    dip = x + (u - x) * w
+                    offset_yaw = y + (v - y) * w
+                    break
+            neck_turn = turn(
+                "Neck",
+                -9 * ready + 46 * strike,
+                -18 * ready + 39 * strike,
+                dip=26.4 * dip,
+                curve=24.6 * dip + offset_yaw,
+            )
             turn(
                 "Head",
                 -4 * ready - 19 * sweep,
                 -11 * ready + 43 * sweep,
                 12 * ready - 44 * sweep,
+                dip=26.0 * dip,
+                curve=-22.0 * dip - offset_yaw,
+                parent=neck_turn,
             )
             turn("Tail", -11 * strike, 29 * ready - 20 * sweep)
             sink = 0.113 * strike

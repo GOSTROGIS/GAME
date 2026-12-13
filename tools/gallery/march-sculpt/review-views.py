@@ -1199,6 +1199,28 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector((0.127, -0.398, 1.578))
         c.data.ortho_scale = 3.6
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.119)) * 3
+    if path.name == "hush_ape":
+        p = Vector((0, -0.22, 1.126))
+        c.data.ortho_scale = 2.652
+        c.location = p + Vector(
+            {
+                "front": (0, -3, 0.12),
+                "side": (3, 0, 0.09),
+                "rear": (0, 3, 0.08),
+                "combat": (-2.1, -3, 0.61),
+            }[name]
+        )
+    if path.name == "the_long_father":
+        p = Vector((-0.002, -0.307, 1.837) if name == "combat" else (0, 0, 1.885))
+        c.data.ortho_scale = 4.39
+        c.location = p + Vector(
+            {
+                "front": (0.32, -3, 0.1),
+                "side": (-3, -1, 0.46),
+                "rear": (0, 3, 0.36),
+                "combat": (-1.83, -2.6, 0.38),
+            }[name]
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

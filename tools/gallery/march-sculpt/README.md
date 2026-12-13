@@ -218,7 +218,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Sootpot Brute | enemy | sootpot.py | Head and Grate |
 | Pump Leech | enemy | leech.py | Head and Segment.15 |
 | Cinder Snout | enemy | cinder.py | Head and Fore.1.Foot |
-| Cairn Rack | enemy | cairn.py | Head |
+| Cairn Rack | enemy | cairn.py | Head and Neck |
 | Bread Mite Swarm | enemy | mites.py | Nymph_4 and Head |
 | Shutter Gnawer | enemy | gnawer.py | Head and Tail curl |
 | Rooftile Lurker | enemy | lurker.py | Alarm.1 and Hook |
@@ -484,7 +484,7 @@ Open the separate `afterward-studio/harl_tench/model.glb` with the studio editor
 
 ## Bread Mite Swarm
 
-[Watch the swarm attack](../../../docs/animation/bread-mite-swarm.gif) rendered from the exported GLB. The adult plants alternating groups of three legs. Eleven smaller animals have separate controls and converge in four waves. Each juvenile moves as a unit. The 30-frame Attack draws the group in before the adult lunges and the juveniles follow. The other clips are Idle, Move, Hit, Victory and Yield. These actions ship in the gallery download.
+[Watch the swarm move](../../../docs/animation/bread-mite-swarm.gif) rendered from the exported GLB. The adult plants alternating groups of three legs. Eleven smaller animals have separate controls and converge in four waves. Each juvenile plants alternating sets of three feet. The 30-frame Attack draws the group in before the adult lunges and the juveniles follow. The other clips are Idle, Move, Hit, Victory and Yield. These actions ship in the gallery download.
 
 ## Shutter Gnawer
 
@@ -683,3 +683,12 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Writ Stag](../../../docs/animation/writ-stag.gif) | writstag.py | Head and Harvest |
 | [Shade Kite](../../../docs/animation/shade-kite.gif) | shadekite.py | Head and Talons.1 |
+
+### The empty ward
+
+These Blender scripts take an output GLB path after `--`.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Hush Ape](../../../docs/animation/hush-ape.gif) | hushape.py | Head and Ear.-1 |
+| [The Long Father](../../../docs/animation/the-long-father.gif) | father.py | Head and Muzzle.1 |

@@ -281,8 +281,10 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   if(circle && !(Number.isFinite(circle.radius) && Number.isFinite(circle.engage) && circle.radius>0 &&
     reach>2*circle.radius && circle.engage>reach-2*circle.radius && circle.engage<reach))
     throw Error('Invalid landing circle for '+key);
+  if(circle?.lockAt!=null && !(circle.listenFrom>=0 && circle.listenFrom<circle.lockAt && circle.lockAt<contact/24))
+    throw Error('Invalid listening window for '+key);
   const brief = cue+' '+(grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each strike.' : halfWidth ? 'The gold lane locks when the attack begins.' :
-    circle ? 'The amber circle locks when the attack begins.' : pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
+    circle?.lockAt ? 'When the ears fold, leave the circle before the leap lands.' : circle ? 'The amber circle locks when the attack begins.' : pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
     viewRadius,grazes,finalOffset,response:series?.response,

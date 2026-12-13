@@ -379,7 +379,8 @@ async function boot(){
     arc.visible=!e.landing&&!e.stats.halfWidth&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';
     arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
     hud(p,e);
-    const warning=(e.clip==='Attack'&&e.strike>0?e.stats.response:null)
+    const heard=e.stats.circle?.lockAt;
+    const warning=(e.clip==='Attack'&&(e.strike>0||(heard&&e.age>=heard))?e.stats.response:null)
       ??e.stats.cue??(holy?'Last Absolution · leave the gold lane':'Claw winding up');
     const cue=world.phase==='playing'?(lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;

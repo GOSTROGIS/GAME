@@ -236,6 +236,44 @@ for(const id of roster){
   advance(escape,1,{...neutral,dodge:true,z:-1});
   advance(escape,Math.ceil((move.impact-escape.enemy.strikes[0].time)*60)+8);assert.equal(escape.player.hp,100,id+' unavoidable');
   if(legacyProfiles[id]){
+    if(id==='the_long_father'){
+      const w=encounter(id,{playerId:id});
+      w.phase='playing';w.enemy.z=2;w.enemy.angle=w.player.angle=0;
+      step(w,{x:1,z:0},1/60);
+      assert(Math.abs(w.player.angle-Math.PI/60)<1e-6);
+      assert(Math.abs(w.enemy.angle+Math.PI/60)<1e-6);
+    }
+    if(id==='hush_ape'){
+      const a=opening(),circle=a.enemy.stats.circle;
+      const footprint={...a.enemy.landing};
+      advance(a,4,{...neutral,x:1});
+      assert.deepEqual(a.enemy.landing,footprint);
+      advance(a,Math.ceil(circle.listenFrom*60));
+      advance(a,8,{...neutral,x:1});
+      assert(a.enemy.landing.x>footprint.x+.4,'footsteps move the mark');
+      const locked={...a.enemy.landing};
+      a.phase='paused';const age=a.enemy.age;
+      advance(a,12,{...neutral,x:1});assert.equal(a.enemy.age,age);
+      a.phase='playing';
+      advance(a,Math.ceil((circle.lockAt-age)*60)+1);
+      advance(a,18,{...neutral,x:-1});
+      assert.deepEqual(a.enemy.landing,locked);
+      advance(a,Math.ceil((move.impact-a.enemy.age)*60)+3);
+      assert.equal(a.player.hp,100,'left the last footfall before landing');
+      // A player ape also tracks movement while listening and locks its aim.
+      const mirror=encounter('knucklelatch',{playerId:id});
+      mirror.phase='playing';mirror.enemy.cooldown=8;
+      step(mirror,{...neutral,attack:true},1/60);
+      advance(mirror,Math.ceil(circle.listenFrom*60)-2);
+      const first=mirror.player.angle;
+      mirror.enemy.z+=1;
+      advance(mirror,4);
+      assert.notEqual(mirror.player.angle,first);
+      advance(mirror,Math.ceil((circle.lockAt-mirror.player.age)*60)+1);
+      const last=mirror.player.angle;
+      mirror.enemy.z-=1;advance(mirror,8);
+      assert.equal(mirror.player.angle,last);
+    }
     if(id==='sump_ox'){
       // The player faces +X and the enemy faces −Z. Test the same
       // lateral positions relative to each actor's own right side.

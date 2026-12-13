@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['gorath_of_the_glove', {
+    house: 'ninth_hour',
+    alt: 'A weathered face peers through a slit in a huge mourning glove. A leaning belfry rises from the opposite shoulder.',
+  }],
+  ['knell_crab', {
+    house: 'ninth_hour',
+    alt: 'A land crab holds one black velvet claw beside a cracked bronze bell. Its shell rises into a row of Gothic arches.',
+  }],
   ['oris_clegg', {
     house: 'pelt_court',
     alt: 'A brindled boar in an oxblood waistcoat uncoils a black rope around the graves. A ring hangs from his neck.',

@@ -432,5 +432,33 @@
       "combat": "153498395db7a782e5bd7fe774f349ad44aed5a76ef8fc66effbb3b22ec4bacd"
     },
     "sheetSha256": "cb96a92899a9b3adcaff85e03ea56c42272ade8eefa43ebd99110f913e2ca4ed"
+  },
+  "register/hush_ape": {
+    "sha256": "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee",
+    "portrait": "site/factions/ninth_hour/hush_ape.png",
+    "portraitSha256": "0a12344172c8a495066ba557256171c9a9b675d63c12c057006a203619b1c3bd",
+    "silhouette": "The two ears show against the flattened palms. Cream tufts frame the dark face and a latchkey dangles from the raised wrist.",
+    "rear": "The layered mane breaks over the broad shoulder blades and narrows into the dark coat. The long arms clear the haunches and both heels carry weight in profile.",
+    "views": {
+      "study": "91655d297a44da9cf81575041fbcfb7a4756bcd1929ab044f68a1378cfab945b",
+      "side": "4260796b1e889215dc4e1f31e5686695b5e3abf0d960e6c89c4466345387dd41",
+      "rear": "32f57d369cbb082e6f021b1cd95f46ea1af3660997a352aff380d97328269286",
+      "combat": "4e4c327e740b9e3524aca9d8496074b2577e4c884a6e9cfbb5c6212e95bc80eb"
+    },
+    "sheetSha256": "f0827fc415886c909e2847975b3712ee67ae9c4b3a600c55dfd5691d5c8c34fe"
+  },
+  "register/the_long_father": {
+    "sha256": "6df61b44fe7edf20a2306f62ed82c1dcec6ca555ba17639c51f3362ad713ad3a",
+    "portrait": "site/factions/ninth_hour/the_long_father.png",
+    "portraitSha256": "0bcbf4b323a87b4c9cfe8b9bd2a8c93115a9654f85321df2054a61c808a369b0",
+    "silhouette": "A face grins between the two halves of the muzzle. Twin horns curl above a scalloped stole. Thin cords hold the ring between two thorny supports.",
+    "rear": "The dark chasuble gathers into folds below a broad embroidered collar. In profile the forward tilt of the supports carries the weight past the toes and the ring hangs clear.",
+    "views": {
+      "study": "e43a0de8d6edbc31350a95f97fae68ee1b2518cfabb9d672497039aa9dfe113e",
+      "side": "f4e9f2ed0b032388f7da641246fc6e0fa3503d3d9fdd51b263dabc7a5636f1f8",
+      "rear": "bdb95436355a7bf6e9fce304b571d2330fd017241a650fc82fd0437e5d9f96a7",
+      "combat": "e3b67a4d76ce75908ed255f5357bf3739e0851f9b9881cb92801e52e6b6d22fb"
+    },
+    "sheetSha256": "3ad4f990a83c64371ddb40db1a658a7ca70951b988ce3f5c01122dc769cd7b78"
   }
 }

@@ -59,7 +59,11 @@ const fieldForms = {
   font:'mother_ossua',
   // Marsh reeds replace every bone. They flex under a blow, but the
   // lighter frame gives up some health and striking force.
-  reeds:'mother_of_reeds'
+  reeds:'mother_of_reeds',
+  // Two sliding elbow supports steady the Father but resist quick turns.
+  braced:'the_long_father',
+  // Long arms and padded palms lend weight to a landing without a hard shell.
+  ape:'hush_ape'
 };
 for (const [form,ids] of Object.entries(fieldForms)) {
   for (const id of ids.split(' ')) forms.set(id,form);
@@ -108,6 +112,8 @@ rate('grub',3,3,-1,5);
 rate('hexapod',3,0,2,3);
 rate('font',4,2,-2,3);
 rate('reeds',-1,2,1,-1);
+rate('braced',4,2,-1,3);
+rate('ape',2,0,2,4);
 
 function actorId(actor){
   const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;
@@ -168,6 +174,7 @@ export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,cus
   const positive=n=>Math.max(1,Math.round(n));
   return {
     level,attributes:ranks,anatomy,tier,loadLimit,weight,
+    ...(anatomy?.form==='braced'?{turnRate:Math.PI}:{}),
     hp:positive((100+4*vigor+2*resolve+5*(mass+plating))*(1+.12*rank)+bonus('hp')),
     damage:positive((23+strength+.5*dexterity+.5*focus+impact)*(1+.08*rank)+bonus('damage')),
     speed:Number(Math.max(.5,(pace+.03*dexterity+.1*(agility-mass)+bonus('speed'))*mobility).toFixed(2)),

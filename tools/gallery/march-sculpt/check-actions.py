@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "hush_ape": (132, 44, 102, 24, 110, 80),
+    "the_long_father": (136, 52, 92, 23, 108, 86),
     "veksa_nine_masks": (112, 46, 84, 22, 92, 78),
     "writ_stag": (110, 44, 88, 24, 86, 76),
     "shade_kite": (96, 34, 90, 23, 78, 62),
@@ -279,6 +281,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "hush_ape",
+    "the_long_father",
     "veksa_nine_masks",
     "writ_stag",
     "shade_kite",
@@ -544,6 +548,7 @@ else:
 
 
 grips = {
+    "the_long_father": [("Hand.-1", "Bobbin.-1"), ("Hand.1", "Bobbin.1")],
     "veksa_nine_masks": [("Hand.-1", "Sceptre"), ("Hand.1", "Censer")],
     "mother_ossua": [("Hand.-1", "Pinch"), ("Hand.1", "Font")],
     "vathriel": [("Hand.1", "Register")],
@@ -918,6 +923,8 @@ def sample(frame):
 
         elif actor == "shade_kite" and name == "Attack" and 23 <= frame <= 68:
             assert low > 0.001, (name, frame, low)
+        elif actor == "hush_ape" and name == "Attack" and 50 <= frame <= 65:
+            assert low > 0.001, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -1162,6 +1169,13 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "cairn_rack" and name == "Attack":
+        # Track the leading tine in rig space (+X forward), before Yard scaling.
+        head = np.array([f["Head"] for f in frames]).reshape(-1, 4, 4)
+        tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
+        assert tine[:, 0].argmax() == 28, tine[26:31]
+        assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
     if actor == "ivo_nesset":
         if name != "Move":
             assert all(distance(f["Foot.1"], first["Foot.1"]) < 0.0001 for f in frames)
@@ -4235,3 +4249,60 @@ for name, count in timings.items():
             size = np.linalg.norm(patch[:, :3, 0], axis=1)
             assert np.array_equal(np.nonzero(size > 0.01)[0], np.arange(16, 33))
             assert np.linalg.norm(kite_pose("Glare")[19, :3, 0]) > 0.55
+
+    if actor == "hush_ape":
+        matrices = {
+            n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first
+        }
+        for parent, child in (
+            [("Forearm.1", "Latchkey"), ("Chest", "Head")]
+            + [(f"Palm.{s}", f"Finger.{s}.{j}") for j in range(5) for s in (-1, 1)]
+            + [(f"Finger.{s}.{j}", f"Tip.{s}.{j}") for j in range(5) for s in (-1, 1)]
+        ):
+            relative = np.linalg.inv(matrices[parent]) @ matrices[child]
+            assert np.abs(relative[:, :3, 3] - relative[0, :3, 3]).max() < 0.0001, (
+                parent,
+                child,
+            )
+        if name == "Attack":
+            assert np.max(np.abs(matrices["Foot.1"][:49, 2, 3] - 0.148)) < 0.0001
+            tip = matrices["Ear.-1"][:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 64
+                and abs(tip[64, 0]) < 0.038
+                and tip[64, 1] < -2.1
+            ), tip
+            for side in ("-1", "1"):
+                ear = matrices["Ear." + side]
+                assert np.max(ear[22:37, 2, 3]) < 0.05
+                relative = np.linalg.inv(matrices["Palm." + side]) @ ear
+                assert np.abs(relative[45] - relative[38]).max() > 0.81
+                assert matrices["Foot." + side][57, 2, 3] > 0.56
+            print("Hush Ape ear and feet", tip[64], matrices["Foot.1"][57, :3, 3])
+
+    if actor == "the_long_father":
+        for f in frames:
+
+            def origin(bone):
+                return np.array(f[bone]).reshape(4, 4)[:3, 3]
+
+            assert min(abs(origin(f"Hoof.{j}")[2] - 0.154) for j in (-1, 1)) < 1e-4
+            for j in (-1, 1):
+                assert abs(origin(f"Hook.{j}")[2] - 0.109) < 1e-4
+                for a, b in [(f"Line.{j}.0", f"Hand.{j}"), (f"Line.{j}.3", "Halo")]:
+                    rest = (
+                        rig.data.bones[b].matrix_local.inverted()
+                        @ rig.data.bones[a].head_local
+                    )
+                    local = (
+                        np.linalg.inv(np.array(f[b]).reshape(4, 4))
+                        @ np.r_[origin(a), 1.0]
+                    )
+                    assert np.linalg.norm(local[:3] - np.array(rest)) < 1e-4
+        if name == "Attack":
+            point = np.linalg.inv(
+                np.array(rig.data.bones["Halo"].matrix_local)
+            ) @ np.array([0, -0.641, 1.116, 1.0])
+            wheel = np.array([f["Halo"] for f in frames]).reshape(-1, 4, 4) @ point
+            assert np.argmin(wheel[:, 1]) == 47
+            assert abs(wheel[47, 0]) < 0.01 and wheel[47, 1] < -2.30

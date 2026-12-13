@@ -4,7 +4,7 @@ Review each portrait beside the front, side, rear and combat views. The hash ide
 
 | Actor | Reviewed GLB | Decision | Observation |
 | --- | --- | --- | --- |
-| [Cairn Rack](../site/march-roster/portraits/cairn_rack.webp) | [`35788975`](../site/model-catalog/views/bestiary-cairn_rack.webp) | Polish | Angle the rack to keep the head readable between the antlers from directly ahead. |
+| [Cairn Rack](../site/march-roster/portraits/cairn_rack.webp) | [`8d246748`](../site/model-catalog/views/bestiary-cairn_rack.webp) | Refit | [Rebuilt the muzzle, ears and orbits](cairn-rack-face.jpg). Separate locks follow the throat. Raised the beams to clear the face through [the crown sweep](animation/cairn-rack.gif). |
 | [Bread Mite Swarm](../site/march-roster/portraits/bread_mite_swarm.webp) | [`5d25f25f`](../site/model-catalog/views/bestiary-bread_mite_swarm.webp) | Refit | Formerly all 11 juveniles floated through Move. Checked all 206 frames after fitting articulated feet. Every mite plants at least three feet. The queen also folds her feeding brushes clear of the ground. [See the gait](animation/bread-mite-swarm.gif). |
 | [Shutter Gnawer](../site/march-roster/portraits/shutter_gnawer.webp) | [`50c24a5d`](../site/model-catalog/views/bestiary-shutter_gnawer.webp) | Keep | Overlapping shutters give the spine a strong stepped outline. |
 | [Halric Penn](../site/march-roster/portraits/halric_penn.webp) | [`b41f08a8`](../site/model-catalog/views/cast-halric_penn.webp) | Refit | Rebuilt the grip, boot soles and beard. The lenses now sit over the eyes. |
