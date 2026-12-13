@@ -1,14 +1,14 @@
 {
   "actor": "orven_tack",
   "group": "mutants",
-  "modelSha256": "c7fbd41a4c1ac7dd007ccbbe99b197fb6368981fa3d684034ac8f6d0ab27070c",
+  "modelSha256": "c09bf007dbdd58ba0b8d44edd2de4896b54be58c19063b798028c535c1aa9577",
   "portraitSha256": "6f00f67a842a5178cf490f834ffbd37a8aa732dcfadfa17f8ce4e02719b66a94",
   "views": {
-    "front": "5463484df8d92ea838ec6b218ab1d5306f3fc0bebf6cfb1984347434f2448ac3",
-    "side": "886d2dbca14272bbb045716d5a3a82702eea33280f089cdea58e0d009fb291b4",
-    "rear": "cb24cb902d94b9b4756687838ba1fe1ff834fdcd9a546c23875371892c42d189",
-    "combat": "468d81bd93e2f6467dcb3fd0d31b055ce1ba93254ab34ab46a0b3d67db3c7627"
+    "front": "b131dafb22887dbb5782bfbe29c3c6ef497fb242c9a8826e79dfccaee3b5c270",
+    "side": "006eff8d13825a37e0d5d50e66dcfaca4933af7cb3fab2c46bda8cec28c5f699",
+    "rear": "70b672a362ad82e4870e7de99e188bef2bbb2d169d28ba369f8f591bca2112c9",
+    "combat": "8be74fa62fd864c169cdb0615b4fbc27db6ecd95e2ba149f36a114605363e54a"
   },
-  "reviewSha256": "65f25b71259e9706eca4edbaf2cf3fb0253e99fc2b1c162d6bb5256e4c0c1155",
-  "webglSha256": "b9c49ba93f826e26c31cfda028fdc8db9e544ed55cd857682d3ecf80c3333f9a"
+  "reviewSha256": "a3c53222b950a444626a0454aafbe93f5b627df4aeb1b76b3506f864ab4e39c0",
+  "webglSha256": "03b6bbb2a3dec20a70f7ee98c6e9505a2443893dc3f2345ff4a3309e23641edb"
 }
