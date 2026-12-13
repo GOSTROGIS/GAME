@@ -160,6 +160,16 @@ export const legacyProfiles={
     move:[49, 2.58, 10, 2.33, 'Black glass covers one eye. Step beyond the violet eclipse.', .41],
     recovery:.97
   },
+  pritch_glass:{
+    group:'cast',name:'Pritch Glass',region:'Cinderward',
+    move:[36, 2.32, 0, 1.92, 'The basket tilts. Sidestep the hook as it sweeps down.', .68],
+    recovery:.85
+  },
+  vellin_the_unwritten:{
+    group:'cast',name:'Vellin the Unwritten',region:'Graven March',
+    move:[39, 2.51, 0, 2.22, 'A dotted line curls around the compass. Sidestep before it straightens.', .47],
+    recovery:.92
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

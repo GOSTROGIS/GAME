@@ -88,6 +88,18 @@ The oracle halo frames the seer’s face. Each orrery carries a violet crystal b
 
 ![Starved Seer in both sets from the front and back, attacking and moving](seer-gear.jpg)
 
+### [Pritch Glass](https://gostrogis.github.io/GAME/fight/?player=pritch_glass&opponent=knucklelatch)
+
+His goggles remain in place under both headpieces. The sample rack and gauge tapes add 4 damage at 10 load. Use the crucible guards for 23 extra health at the cost of movement speed.
+
+![Pritch Glass in both sets from the front and back, attacking and moving](pritch-gear.jpg)
+
+### [Vellin the Unwritten](https://gostrogis.github.io/GAME/fight/?player=vellin_the_unwritten&opponent=knucklelatch)
+
+The plume, map rolls and folding rules add 13 health and 3 damage at 14 load. Meridian arch, horizon dials and plumb cuffs bring the total to 45 load. The chalk and compass stay in his hands throughout.
+
+![Vellin the Unwritten in both sets from the front and back, attacking and moving](vellin-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

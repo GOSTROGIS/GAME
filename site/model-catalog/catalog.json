@@ -343,14 +343,14 @@
       }
     },
     "cast/pritch_glass": {
-      "model": "work/actor-drafts/cast/pritch_glass/pritch-glass-cast-rig.glb",
-      "sha256": "5d65d944ade2b905edc0ec98dc3537fea459441734d9782487448bdf955861df",
-      "bytes": 4703352,
+      "model": "work/actor-drafts/cast/pritch_glass/courtyard/model.glb",
+      "sha256": "30389b379eb88717bf4e5749c2b93c3dddcede06dd95f1b17b6f36d83c148d52",
+      "bytes": 8413232,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+        "timestamp": 1797124830
       }
     },
     "cast/gatewarden_nhal": {
@@ -420,14 +420,14 @@
       }
     },
     "cast/vellin_the_unwritten": {
-      "model": "work/actor-drafts/cast/vellin_the_unwritten/landmark-distal-torso-inset-rig.glb",
-      "sha256": "8420c48bc1eb81cbafd242b78eb23bba79bd05f1140772f2957290b354d55edd",
-      "bytes": 4996744,
+      "model": "work/actor-drafts/cast/vellin_the_unwritten/courtyard/model.glb",
+      "sha256": "7f295d13cf7124933419ea76af4403d4f2ced601a5488059cd7a43c55e718531",
+      "bytes": 13288844,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+        "timestamp": 1797124830
       }
     },
     "cast/kora_path": {
@@ -5064,15 +5064,14 @@
     },
     "bestiary/mire_bucket_crab": {
       "model": "work/actor-drafts/bestiary/mire_bucket_crab/mire-bucket-crab.glb",
-      "bytes": 4925772,
-      "sha256": "0844b217eed3e67160961cd91ffab1a4c967ddd0ee6408833affae3b5a08d0e9",
+      "bytes": 5103856,
+      "sha256": "a3a6f1a30429c1cc189eb3852558435c0be8acf44cc837d9964d7283bac316d3",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "72bcfb1ab7c384df1e9a5b4cf5f35daa60a40854",
-        "timestamp": 1797091667
-      },
-      "archiveRevision": "72bcfb1ab7c384df1e9a5b4cf5f35daa60a40854"
+        "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+        "timestamp": 1797124830
+      }
     },
     "bestiary/reedjaw_skulker": {
       "model": "work/actor-drafts/bestiary/reedjaw_skulker/reedjaw-skulker.glb",

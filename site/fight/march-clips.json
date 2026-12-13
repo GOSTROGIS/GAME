@@ -670,7 +670,7 @@
       "Yield": 64
     }
   },
-  "0844b217eed3e67160961cd91ffab1a4c967ddd0ee6408833affae3b5a08d0e9": {
+  "a3a6f1a30429c1cc189eb3852558435c0be8acf44cc837d9964d7283bac316d3": {
     "key": "bestiary/mire_bucket_crab",
     "frames": {
       "Idle": 96,
@@ -2397,6 +2397,17 @@
       "Yield": 54
     }
   },
+  "30389b379eb88717bf4e5749c2b93c3dddcede06dd95f1b17b6f36d83c148d52": {
+    "key": "cast/pritch_glass",
+    "frames": {
+      "Idle": 104,
+      "Move": 32,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 74,
+      "Yield": 58
+    }
+  },
   "f6d058e99c4e08d69289bb589e02dfd7802ea3f87a6c455e74bcb58ed89b581a": {
     "key": "cast/rem_vell",
     "frames": {
@@ -2669,6 +2680,17 @@
       "Attack": 60,
       "Hit": 19,
       "Victory": 76,
+      "Yield": 64
+    }
+  },
+  "7f295d13cf7124933419ea76af4403d4f2ced601a5488059cd7a43c55e718531": {
+    "key": "cast/vellin_the_unwritten",
+    "frames": {
+      "Idle": 112,
+      "Move": 38,
+      "Attack": 72,
+      "Hit": 22,
+      "Victory": 96,
       "Yield": 64
     }
   },

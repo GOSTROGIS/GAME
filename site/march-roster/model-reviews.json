@@ -780,17 +780,17 @@
     "sheetSha256": "56ed38c3066f1edc6cb53446a15dfa5eebb2b236708288429fb82c2cfc6b821b"
   },
   "bestiary/mire_bucket_crab": {
-    "sha256": "0844b217eed3e67160961cd91ffab1a4c967ddd0ee6408833affae3b5a08d0e9",
+    "sha256": "a3a6f1a30429c1cc189eb3852558435c0be8acf44cc837d9964d7283bac316d3",
     "portraitSha256": "047593234dc1e9bcbd69e37bb6e5e5b22a9a2bccd2f86f7482ac6afeab159f39",
-    "silhouette": "Rebuilt eight missing walking legs and a fringed paddle around the eye stalks, jaws and rusted overturned bucket. In the revised wind-up the paddle turns outward and clears the ground.",
-    "rear": "The bail straddles a sloped pail with a scalloped lip. The layered abdomen projects between two rows of planted legs. Rear paint is softer along the leg joints.",
+    "silhouette": "Two polished eyes project below the scalloped rim. Rings follow the taper of each stalk.",
+    "rear": "The sloping lid meets the rear hoop. The handle rotates on the line between the two rivets.",
     "views": {
-      "study": "77c3e05dc035743725066ab73462f0d42cacd102c8d832d8d12bf7e26294726a",
-      "side": "8c50a092845d9fbab328e2962821cc03f154120e2637724789b78d2c148b10b2",
-      "rear": "5b7322a93d49505509db6c34cb597bc8fa2d93d23b4a144dc432c67971406079",
-      "combat": "142cae79dd2b014425189a30f34dcdf5fc253eea59a77790566d12f610fa69de"
+      "study": "042a55770ed7ef60610ee8e32b59d9f93c6ca8453bbee85adbca4632279e11a8",
+      "side": "bf0d9cf2fdddd390ad6b3c858b72ff6dd78b0f14b6b11cb11d98a4312b888fb5",
+      "rear": "5c75a5e68ebede44b0d65ad248ba327a11dfe615d842a95b648c0dccfb00788c",
+      "combat": "6a40d282bfd8765bac67b930e1a7b20a7c2ccc21fa3f343de807f27e2290cc07"
     },
-    "sheetSha256": "59c5f7344e8cdc049c26136b7774d1ef3fcb0c47c50b1d29066109a39426408e"
+    "sheetSha256": "7b3f512dd05d92a9c87e6817471cdd78b27e326b49f01e5e1182fee413dc494d"
   },
   "bestiary/reedjaw_skulker": {
     "sha256": "c7e977107ce26a0386455379611317051496e216b2f1a6d3a6c74fb0d70842b6",

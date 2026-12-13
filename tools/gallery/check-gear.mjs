@@ -153,7 +153,7 @@ for(const [actor,fitting] of fittings){
     assert(!mounts.get(item).has(bone));
     mounts.get(item).add(bone);
   }
-  const joints={head:['Head'],shoulders:['Arm.-1','Arm.1'],wrists:['Forearm.-1','Forearm.1']};
+  const joints={head:['Head'],shoulders:actor==='vellin_the_unwritten'?['Sleeve.-1','Sleeve.1']:['Arm.-1','Arm.1'],wrists:['Forearm.-1','Forearm.1']};
   for(const {key,items} of fitting.slots){
     for(const {id} of items.slice(1))assert.deepEqual(mounts.get(id),new Set(joints[key]));
   }

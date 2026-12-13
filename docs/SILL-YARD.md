@@ -284,6 +284,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-oathless-scion.jpg) · [Player views](yard-oathless-scion-players.jpg)
 
+## The glazier and the surveyor
+
+[Pritch Glass](animation/pritch-glass.gif) · Watch the basket tilt before the hook crosses the lane on frame 36.
+
+[Vellin The Unwritten](animation/vellin-the-unwritten.gif) · Leave the dotted line before it straightens on frame 39.
+
+[Impact frames](yard-pritch-glass.jpg) · [Player views](yard-pritch-glass-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

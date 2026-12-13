@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "pritch_glass": (104, 32, 76, 22, 74, 58),
+    "vellin_the_unwritten": (112, 38, 72, 22, 96, 64),
     "oathless_scion": (114, 38, 66, 20, 92, 74),
     "starved_seer": (108, 40, 78, 24, 82, 70),
     "abbot_of_exact_words": (90, 36, 88, 22, 80, 60),
@@ -290,6 +292,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "vellin_the_unwritten",
+    "pritch_glass",
     "oathless_scion",
     "starved_seer",
     "abbot_of_exact_words",
@@ -566,6 +570,8 @@ else:
 
 
 grips = {
+    "vellin_the_unwritten": [("Hand.-1", "Chalk"), ("Hand.1", "Compass")],
+    "pritch_glass": [("Hand.-1", "Implement"), ("Hand.1", "Strap"), ("Chest", "Pack")],
     "oathless_scion": [("Hand.-1", "Insignia"), ("Hand.1", "Dispatches")],
     "vessa_spurway": [("Hand.-1", "Nail"), ("Hand.1", "Horn")],
     "halon_breck": [("Hand.-1", "Wax"), ("Hand.1", "Roll")],
@@ -1192,6 +1198,14 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "mire_bucket_crab":
+        # Check both pins in bind space. Re-import can reorient bone axes.
+        bucket = np.array([f["Bucket"] for f in frames]).reshape(-1, 4, 4)
+        handle = np.array([f["Handle"] for f in frames]).reshape(-1, 4, 4)
+        # Blender local Y joins the two rivets.
+        pins = np.linalg.inv(bucket) @ handle
+        assert np.max(abs(pins[:, :, [1, 3]] - pins[0][:, [1, 3]])) < 0.0001, name
+
     if actor == "cairn_rack" and name == "Attack":
         # Track the leading tine in rig space (+X forward), before Yard scaling.
         head = np.array([f["Head"] for f in frames]).reshape(-1, 4, 4)
@@ -4569,3 +4583,57 @@ for name, count in timings.items():
             )
             assert abs(np.linalg.norm(e[49, :2, 3]) - 2.074) < 0.001
             assert np.linalg.norm(e[49, :3, 3] - track("Fork")[49, :3, 3]) > 0.8
+
+    if actor == "pritch_glass":
+
+        def posed(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for a, b in [("Chest", "Pack"), ("Hand.1", "Strap"), ("Hand.-1", "Implement")]:
+            assert np.ptp(np.linalg.inv(posed(a)) @ posed(b), axis=0).max() < 1e-4
+        for s in (-1, 1):
+            for chain in [("Arm", "Forearm", "Hand"), ("Thigh", "Shin", "Foot")]:
+                joints = np.array([posed(f"{j}.{s}")[:, :3, 3] for j in chain])
+                assert (
+                    np.ptp(
+                        np.linalg.norm(np.diff(joints, axis=0), axis=2), axis=1
+                    ).max()
+                    < 1e-4
+                )
+            if name == "Attack":
+                assert np.ptp(posed(f"Foot.{s}")[36:44], axis=0).max() < 1e-4
+        if name == "Attack":
+            palm = posed("Hand.-1")
+            assert abs(palm[36, :3, 3] - [-0.191, -1.236, 0.918]).max() < 0.004
+            hook = (palm @ np.linalg.inv(palm[0]) @ [-0.476, -0.531, 0.322, 1])[:, :3]
+            assert abs(hook[36, 0]) < 0.09 and hook[36, 1] < -1.88
+
+    if actor == "vellin_the_unwritten":
+        matrices = {
+            n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first
+        }
+        chain = ["Chalk", "Line"] + ["Dash." + str(i) for i in range(1, 8)] + ["Mark"]
+        for parent, child in [
+            ("Hand.-1", "Chalk"),
+            ("Hand.1", "Compass"),
+            ("Compass", "Sight"),
+            ("Compass", "Needle"),
+            ("Spine", "Frame"),
+        ] + list(zip(chain, chain[1:])):
+            relative = np.linalg.inv(matrices[parent]) @ matrices[child]
+            assert np.abs(relative[:, :3, 3] - relative[0, :3, 3]).max() < 0.0001, (
+                parent,
+                child,
+            )
+        if name == "Attack":
+            tip = matrices["Mark"][:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 39
+                and abs(tip[39, 0]) < 0.04
+                and tip[39, 1] < -1.65
+            ), tip
+            assert (
+                abs(np.linalg.norm(tip[39] - matrices["Line"][39, :3, 3]) - 0.68)
+                < 0.0001
+            )
+            print("Unwritten road", tip[39])

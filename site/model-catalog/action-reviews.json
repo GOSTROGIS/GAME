@@ -586,5 +586,33 @@
       "combat": "ac13be56edd83988d40d07a65e4b4598d0b2c2fffa8c28aa12c7aacd03b7e823"
     },
     "sheetSha256": "ce6f83e4d851e46f0b53ae4c6ce55fbb62274bcba4f90589e51ca942092a978a"
+  },
+  "cast/pritch_glass": {
+    "sha256": "30389b379eb88717bf4e5749c2b93c3dddcede06dd95f1b17b6f36d83c148d52",
+    "portrait": "assets/characters/npcs/cinder-compact/pritch-glass-v1.png",
+    "portraitSha256": "62781b59a269c93b56aa35fbf0115791c85083cd2204bcb12e5a6f8c503c734d",
+    "silhouette": "Brass goggles sit above the furrowed brow. One fist holds the strap, the other the curved tool. A row of phials hangs above the split coat.",
+    "rear": "Blue grey glass samples rise through brass sleeves at different angles above the woven pack. The roll strapped along the side clears the hem.",
+    "views": {
+      "study": "26ae0a6b2f1279b3c365ab756e990001bf3131d32bc8ef63e226dcb7b1cce461",
+      "side": "38c56adf3be235e4bf43e5c7dbe581643447135ec5ad113cf97f8d32a825e251",
+      "rear": "c719f3e9d719b1c5452e8d3086a84e586ab729db4cf259a4fe9102e3788a2a4c",
+      "combat": "6f69930f3c2aaca7579f2da6d06f4a40c58ecab415f6d6a9fb7901786b07cc46"
+    },
+    "sheetSha256": "23775864326fdff46b46ab10ecb37c772282d2c7aedce29a6f75f37de03f184b"
+  },
+  "cast/vellin_the_unwritten": {
+    "sha256": "7f295d13cf7124933419ea76af4403d4f2ced601a5488059cd7a43c55e718531",
+    "portrait": "assets/characters/npcs/unwritten-roads/vellin-the-unwritten-v1.png",
+    "portraitSha256": "d4e47a5aaae1d0bb2fa5cfa290aa5b276c1e1d2b36da498520e0989886b5440b",
+    "silhouette": "The brass compass stands open in the left hand and a line of chalk curves above the right. Scrolls hang at two heights across a mended coat.",
+    "rear": "A tipped wooden frame crosses the leather back straps. Its split corners and a few strands of cloth project above the shoulders. The dark panels fall clear of the boots.",
+    "views": {
+      "study": "c891ccdb592016f0eb5aa0bf3b53d3b9dde4f16f81ed058f22b9c769674e2b9c",
+      "side": "f719609c9ea6837af3bde80305ca07ea4c31d494e4005307d33cf119f3835d39",
+      "rear": "aa0bd8138c5390f10163f8034b1f6273ea4da70aba00e4145ab3811a58902d03",
+      "combat": "a5c281728b1a4e524f31a39c015695e386dee44f0249a96720721011dd596e90"
+    },
+    "sheetSha256": "c74ebb6a6818908cc639309f7e0dc9a31e21055132f498c992f266fd6d1c4d9b"
   }
 }

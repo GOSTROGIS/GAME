@@ -736,3 +736,12 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Oathless Scion](../../../docs/animation/oathless-scion.gif) | scion.py | Head and Signet |
 | [Starved Seer](../../../docs/animation/starved-seer.gif) | seer.py | Head and Lens |
+
+### The glazier and the surveyor
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Pritch Glass](../../../docs/animation/pritch-glass.gif) | pritch.py | Head and Implement |
+| [Vellin The Unwritten](../../../docs/animation/vellin-the-unwritten.gif) | vellin.py | Head and Line |

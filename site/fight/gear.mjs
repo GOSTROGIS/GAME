@@ -57,6 +57,40 @@ export const fittings=new Map([
       {id:'glass',name:'Hourglass cuffs',hp:3,damage:5,speed:-0.16,weight:13}
     ]}
   ]}],
+  ['pritch_glass',{name:'Pritch Glass',file:'pritch-gear.glb',center:[0,1.466,.073],span:1.267,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Goggles'},
+      {id:'visor',name:'Furnace shade',hp:6,speed:0.1,weight:4},
+      {id:'miner',name:'Smelter’s helm',hp:10,damage:2,speed:-0.04,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Leather mantle'},
+      {id:'flasks',name:'Sample rack',hp:7,damage:1,speed:0.12,weight:7},
+      {id:'crucible',name:'Crucible guards',hp:23,speed:-0.23,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Working gloves'},
+      {id:'tape',name:'Gauge tapes',damage:3,speed:0.04,weight:3},
+      {id:'tongs',name:'Caliper cuffs',hp:3,damage:6,speed:-0.12,weight:12}
+    ]}
+  ]}],
+  ['vellin_the_unwritten',{name:'Vellin the Unwritten',file:'vellin-gear.glb',center:[.048,1.551,.069],span:1.234,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose hair'},
+      {id:'quill',name:'Surveyor’s plume',hp:4,damage:1,speed:0.12,weight:4},
+      {id:'atlas',name:'Meridian arch',hp:11,damage:2,speed:-0.06,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Linen sleeves'},
+      {id:'charts',name:'Map rolls',hp:8,speed:0.16,weight:6},
+      {id:'horizon',name:'Horizon dials',hp:21,damage:1,speed:-0.18,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Plain sleeves'},
+      {id:'rule',name:'Folding rules',hp:1,damage:2,speed:0.05,weight:4},
+      {id:'plumb',name:'Plumb cuffs',hp:3,damage:5,speed:-0.11,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

@@ -1323,6 +1323,35 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.026 if name != "combat" else 0.296))
             * 3
         )
+    if path.name == "pritch_glass":
+        p = Vector(
+            {
+                "front": (-0.063, 0.032, 0.953),
+                "side": (0.019, 0.025, 0.951),
+                "rear": (0.034, 0.033, 0.97),
+                "combat": (0.02, 0.01, 0.965),
+            }[name]
+        )
+        c.data.ortho_scale = 2.219
+        c.location = p + Vector(
+            {
+                "front": (-0.547, -3, 0.346),
+                "side": (3, -0.314, 0.257),
+                "rear": (0.516, 3, 0.574),
+                "combat": (1.64, -3, 0.777),
+            }[name]
+        )
+    if path.name == "vellin_the_unwritten":
+        p = Vector((0, -0.031, 0.98))
+        c.data.ortho_scale = 2.24
+        c.location = p + Vector(
+            {
+                "front": (0, -3, 0.12),
+                "side": (3, 0, 0.09),
+                "rear": (0, 3, 0.08),
+                "combat": (-2.1, -3, 0.61),
+            }[name]
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

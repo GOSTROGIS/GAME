@@ -49,8 +49,30 @@ center = V((0, 0, 0.287))
 joint("Root", center, center + Z * 0.104, None)
 joint("Head", (0, -0.127, 0.272), (0, -0.247, 0.239), "Root")
 joint("Bucket", center, center + Z * 0.332, "Root")
-joint("Handle", (0, 0, 0.533), (0, 0, 0.783), "Bucket")
-joint("Kelp", (-0.131, -0.089, 0.554), (-0.161, -0.11, 0.325), "Bucket")
+lean = Q(Y, -0.197) @ Q(X, -0.314)
+
+
+def pail(u, v):
+    a = tau * u
+    radius = (
+        0.259 - 0.084 * v + 0.004 * cos(11 * a + 2 * v) + 0.002 * sin(53 * a + 4 * v)
+    )
+    return center + lean @ V(
+        (
+            radius * cos(a),
+            radius * sin(a),
+            0.067 + 0.281 * v + 0.012 * cos(19 * a) * (1 - v) ** 6,
+        )
+    )
+
+
+# The swinging bail pivots on the line between the two rusty pins.
+a = pail(0.656, 0.644) - Y * 0.026
+b = pail(0.844, 0.644) - Y * 0.026
+joint("Handle", a, b, "Bucket")
+bail_axis = (b - a).normalized()
+root = pail(0.637, 0.958)
+joint("Kelp", root, root - Z * 0.21, "Bucket")
 legs = {}
 for s in (-1, 1):
     for j in range(4):
@@ -77,7 +99,7 @@ for s in (-1, 1):
         "Jaw." + str(s), (s * 0.051, -0.21, 0.221), (s * 0.031, -0.291, 0.159), "Head"
     )
     joint(
-        "Eye." + str(s), (s * 0.078, -0.183, 0.309), (s * 0.119, -0.259, 0.348), "Head"
+        "Eye." + str(s), (s * 0.078, -0.183, 0.309), (s * 0.126, -0.286, 0.344), "Head"
     )
 joint("Paddle", (0.307, -0.412, 0.213), (0.23, -0.718, 0.164), "Palp.1.Grip")
 joint("Nip", (-0.307, -0.412, 0.213), (-0.238, -0.536, 0.153), "Palp.-1.Grip")
@@ -154,23 +176,6 @@ def shellpiece(a, b, width):
 
 # The bucket and rim lean as a unit. Half cylinders use separate paintings.
 brush.bone = "Bucket"
-lean = Q(Y, -0.236) @ Q(X, 0.056)
-
-
-def pail(u, v):
-    a = tau * u
-    radius = (
-        0.259 - 0.084 * v + 0.004 * cos(11 * a + 2 * v) + 0.002 * sin(53 * a + 4 * v)
-    )
-    return center + lean @ V(
-        (
-            radius * cos(a),
-            radius * sin(a),
-            0.067 + 0.281 * v + 0.012 * cos(19 * a) * (1 - v) ** 6,
-        )
-    )
-
-
 for j in range(2):
     obj = brush.grid(
         "Flaked pail",
@@ -198,7 +203,14 @@ for v in (0, 0.046, 0.55, 0.993):
         "Hoop", lambda u: pail(u, v), lambda u: 0.007 if v != 0.55 else 0.003, rim, 122
     )
 grain(
-    ball(pail(0.5, 1) + lean @ X * 0.179, (0.172, 0.172, 0.026), back),
+    brush.grid(
+        "Dished lid",
+        lambda u, v: pail(u, 1).lerp(center + lean @ Z * 0.34, v)
+        + lean @ Z * (0.006 * sin(9 * pi * v)),
+        80,
+        22,
+        back,
+    ),
     (0.5, 0.307),
     0.08,
     0.041,
@@ -274,11 +286,24 @@ for s in (-1, 1):
         0.035,
     )
     brush.bone = "Eye" + t
-    p = V((s * 0.119, -0.259, 0.347))
+    p = V((s * 0.126, -0.286, 0.344))
     tube(V((s * 0.058, -0.186, 0.284)), p, 0.021, 0.012, shell)
-    ball(p, (0.022, 0.023, 0.021), rust)
+    # Growth bands taper towards the polished cornea.
+    stalk = V((s * 0.058, -0.186, 0.284))
+    for ring in range(5):
+        band = 0.32 + ring * 0.116
+        tube(
+            stalk.lerp(p, band),
+            stalk.lerp(p, band + 0.035),
+            0.020 - 0.006 * band,
+            0.019 - 0.006 * band,
+            ink,
+            8,
+        )
+    ball(p, (0.025, 0.024, 0.025), rim)
+    ball(p - Y * 0.005, (0.021, 0.023, 0.022), rust)
     ball(p - Y * 0.008, (0.018, 0.021, 0.018), eye)
-    ball(p - Y * 0.025 - X * 0.004 + Z * 0.008, (0.0036,) * 3, glint)
+    ball(p - Y * 0.026 - X * 0.004 + Z * 0.008, (0.004,) * 3, glint)
     for j in range(3):
         tube(
             p - Y * 0.009 + Z * 0.013,
@@ -406,15 +431,15 @@ def pose(name, t, p, key, beat):
     key(
         "Handle",
         Q(
-            X,
-            0.162 * idle
-            + 0.24 * run * sin(p)
-            + 0.431 * hit
-            + 0.863 * tuck
-            - 0.422 * swipe
-            + 0.562 * hide,
-        )
-        @ Q(Y, -0.306 * tuck + 0.263 * swipe),
+            bail_axis,
+            0.14
+            + 0.075 * idle
+            + 0.136 * run * sin(p)
+            + 0.37 * hit
+            + 0.46 * tuck
+            + 0.225 * swipe
+            + 0.314 * hide,
+        ),
     )
     key(
         "Kelp",
