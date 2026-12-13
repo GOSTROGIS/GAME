@@ -585,14 +585,14 @@
       }
     },
     "cast/saint_vespera_second_shadow": {
-      "model": "work/actor-drafts/cast/saint_vespera_second_shadow/saint-vespera-second-shadow-authored.glb",
-      "sha256": "b160ec60fbb38202bd8ad42e118712f54ab0b6944a3e198a55ca518351cedb36",
-      "bytes": 4784772,
+      "model": "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/model.glb",
+      "sha256": "e77235475385360f57188eebee29c4ae1f1b33645ec6ab2c9f2f6a2642894145",
+      "bytes": 6466288,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "1656147ae8c5d6dbfed18e4426c2c7d663baf29f",
+        "timestamp": 1797127014
       }
     },
     "cast/mother_nacre_open_rib": {
@@ -3995,14 +3995,14 @@
       }
     },
     "cast/nerin_veil": {
-      "model": "work/actor-drafts/cast/nerin_veil/nerin-veil.glb",
-      "sha256": "4c9ee78d8356f4179aa98cc8a524b3117f05428bb3ef10a928a8b2ccea7d7f27",
-      "bytes": 5663088,
+      "model": "work/actor-drafts/cast/nerin_veil/courtyard/model.glb",
+      "sha256": "cf98070d171c59fe6dcf73572c880215d6f666d40b4085d27cbedeadacfcda54",
+      "bytes": 12008068,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "1656147ae8c5d6dbfed18e4426c2c7d663baf29f",
+        "timestamp": 1797127014
       }
     },
     "cast/elian_toll": {
@@ -5550,15 +5550,14 @@
     },
     "bestiary/chapel_echo": {
       "model": "work/actor-drafts/bestiary/chapel_echo/chapel-echo.glb",
-      "bytes": 5418668,
-      "sha256": "3daf2d4ea1bf0772f4aadfd83971d9c9af671f986708d77ad05d6f2777b9c12e",
+      "bytes": 5505100,
+      "sha256": "fd9cdabddd76f294e16d0795b256aea408ec628d932f2a6effd943aff802852d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
-        "timestamp": 1797098605
-      },
-      "archiveRevision": "284f0d98b526cd06b5e633612d4b0e648ef6e137"
+        "commit": "1656147ae8c5d6dbfed18e4426c2c7d663baf29f",
+        "timestamp": 1797127014
+      }
     },
     "bestiary/organ_pipe_viper": {
       "model": "work/actor-drafts/bestiary/organ_pipe_viper/organ-pipe-viper.glb",

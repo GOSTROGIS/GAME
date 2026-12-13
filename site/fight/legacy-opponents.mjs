@@ -227,6 +227,17 @@ export const legacyProfiles={
     move:[44, 2.66, 0, 2.84, 'The rose turns. Sidestep as the palms close around the sun.', .54],
     recovery:1.06
   },
+  nerin_veil:{
+    group:'cast',name:'Nerin Veil',region:'Hearthmere',
+    move:[41, 2.37, 0, 2.05, 'The wings open. Sidestep the golden stitch as the mask cries out.', .5],
+    recovery:1.06
+  },
+  saint_vespera_second_shadow:{
+    group:'cast',name:'Saint Vespera',region:'Hearthmere',
+    grazes:[[38,.4]],
+    move:[51, 2.73, -21, 3.18, 'The shadow opens the doors. Stay clear until the light follows.', .55],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

@@ -1463,6 +1463,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "saint_vespera_second_shadow":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.026, (-0.197, 0.085, 1.281), 3.022),
+                    (1.117, 0.026, (-0.197, 0.085, 1.281), 3.022),
+                    (2.884, 0.026, (-0.197, 0.085, 1.281), 3.022),
+                    (-0.829, 0.296, (-0.197, 0.085, 1.281), 3.022),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "nerin_veil":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.04, (0, 0.021, 1.209), 2.789),
+                    (1.571, 0.03, (0, 0.021, 1.209), 2.789),
+                    (3.142, 0.027, (0, 0.021, 1.209), 2.789),
+                    (-0.611, 0.167, (0, 0.021, 1.209), 2.789),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

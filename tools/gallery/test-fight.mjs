@@ -461,6 +461,20 @@ advance(tired,61);advance(tired,1,{...neutral,dodge:true});assert.equal(tired.pl
 assert(tired.player.stamina<2);
 console.log(roster.length+' catalog opponents passed impact, evasion and both outcomes. Growth, gear, stamina and tier modifiers passed.');
 
+// Optional training belongs only to the opponent, including mirror duels.
+import {opponents} from '../../site/fight/encounter.mjs';
+for(const id of Object.keys(opponents)){
+  const base=encounter(id,{playerId:id});
+  if(base.enemy.stats.anatomy||base.enemy.stats.group==='bosses')continue;
+  for(let tier=1;tier<=4;tier++){
+    const w=encounter(id,{tier,playerId:id,playerTier:4});
+    assert.deepEqual(w.player.stats,base.player.stats,id);
+    assert.equal(w.enemy.stats.level,base.enemy.stats.level+10*(tier-1),id);
+    assert.equal(w.enemy.stats.tier,tier,id);
+    assert.equal(w.enemy.stats.hp>base.enemy.stats.hp,tier>1,id);
+  }
+}
+
 // Every released body can take the controls, including mirrors. Disable
 // retaliation here to isolate each authored strike and its recovery.
 import {fighters} from '../../site/fight/encounter.mjs';

@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "nerin_veil": (104, 48, 82, 24, 108, 78),
+    "saint_vespera_second_shadow": (114, 48, 86, 24, 92, 76),
     "arch_lumen_seraphel_orr": (116, 42, 86, 22, 104, 74),
     "torren_vale": (104, 32, 76, 22, 74, 58),
     "mara_wick": (112, 54, 88, 26, 96, 82),
@@ -302,6 +304,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "nerin_veil",
+    "saint_vespera_second_shadow",
     "arch_lumen_seraphel_orr",
     "torren_vale",
     "mara_wick",
@@ -590,6 +594,7 @@ else:
 
 
 grips = {
+    "nerin_veil": [("Hand.1", "Mask"), ("Hand.-1", "Needle")],
     "iolan_reed": [("Hand.-1", "Acorn"), ("Hand.1", "Oar")],
     "nabroth": [("Hand.-1", "Pole")],
     "hobb_marr_shade_driver": [("Hand.-1", "Wheel"), ("Hand.1", "Wheel")],
@@ -1236,6 +1241,81 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "nerin_veil":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Halo"), ("Spine", "Head"), ("Mask", "Jaw")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        thread = M["Thread"][:, :3, 3]
+        endpoint = thread + 0.1 * M["Thread"][:, :3, 1]
+        assert (
+            np.linalg.norm(
+                thread - (M["Mask"] @ np.array([-0.041, 0.139, 0.064, 1]))[:, :3],
+                axis=1,
+            ).max()
+            < 1e-4
+        )
+        assert (
+            np.linalg.norm(
+                endpoint
+                - (M["Needle"] @ np.array([-0.019448, 0.0429, -0.010868, 1]))[:, :3],
+                axis=1,
+            ).max()
+            < 1e-4
+        )
+        if name == "Attack":
+            tip = M["Knot"][:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 41
+                and abs(tip[41, 0]) < 0.01
+                and tip[41, 1] < -2.18
+            )
+            assert np.linalg.norm(M["Wing.1"][0] - M["Wing.1"][35]) > 0.55
+            print("Suture", tip[41])
+
+    if actor == "saint_vespera_second_shadow":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            joint = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(joint[:, :3, 3] - joint[0, :3, 3])) < 0.0001
+            if name == "Attack":
+                paw = track(f"Boot.{s}")
+                assert np.max(abs(paw - paw[0])) < 0.0001
+        for n, impact in (("First", 38), ("Second", 51)):
+            arch = track(n)
+            sizes = np.linalg.norm(arch[:, :3, 0], axis=1)
+            if name != "Attack":
+                assert np.max(sizes) < 0.002
+                continue
+            assert sizes[impact - 14] < 0.002 and sizes[impact + 9] < 0.002
+            assert np.argmax(sizes > 20.79) == impact - 2
+            offset, depth = arch[impact, :2, 3] @ np.array(
+                [[0.93358043, -0.35836795], [-0.35836795, -0.93358043]]
+            )
+            assert (
+                abs(offset) < 0.001
+                and abs(depth - 1.8215) < 0.001
+                and abs(arch[impact, 2, 3] - 1.146) < 0.001
+            )
+        if name == "Attack":
+            hatch = np.linalg.inv(track("Shadow")) @ track("Threshold")
+            assert np.max(abs(hatch[38, :3, :3] - hatch[0, :3, :3])) > 0.8
+            assert (
+                np.max(
+                    abs(track("Echo.Hand")[38, :3, 3] - track("Echo.Hand")[0, :3, 3])
+                )
+                > 0.36
+            )
+            assert (
+                np.max(abs(track("Hand.-1")[51, :3, 3] - track("Hand.-1")[0, :3, 3]))
+                > 0.32
+            )
 
     if actor == "arch_lumen_seraphel_orr":
         matrices = {

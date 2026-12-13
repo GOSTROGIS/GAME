@@ -4,7 +4,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { encounter,step,opponents,fighters } from './encounter.mjs';
 
 import { createWhistle } from './whistle.mjs';
-import { hasBeastVariants } from './stats.mjs';
+import { hasBeastVariants, challengerTraining } from './stats.mjs';
 import { legacyProfiles, ranksPerTier } from './legacy-opponents.mjs';
 import { createWardrobe } from './gear-ui.mjs';
 import { createGrowth } from './growth.mjs';
@@ -30,9 +30,15 @@ let selected=params.get('player');
 try{selected??=localStorage.getItem(saveKey);}catch{}
 if(Object.hasOwn(fighters,selected))player.value=selected;
 if(Object.hasOwn(opponents,params.get('opponent')))chooser.value=params.get('opponent');
+// Older links can include an ignored beast tier on a person. Only
+// opt these opponents into training through an explicit training value.
+function trainingKey(id){
+  return challengerTraining(id)&&!legacyProfiles[id]?.opponentTraining?'training':'tier';
+}
 for(const [select,options] of [[region,beastRegions],[tier,beastTiers],[playerRegion,beastRegions],[playerTier,beastTiers]]){
   for(const {id,label} of options)select.append(new Option(label,id));
-  if(options.some(o=>String(o.id)===params.get(select.id)))select.value=params.get(select.id);
+  const value=params.get(select===tier?trainingKey(chooser.value):select.id);
+  if(options.some(o=>String(o.id)===value))select.value=value;
 }
 const progression=createGrowth({onChange:refit});
 progression.select(player.value);
@@ -53,7 +59,8 @@ function describe(){
   find('player-variants').hidden=!playerCoats;
   if(!playerCoats)playerTier.selectedIndex=0;
   find('foe-name').textContent=e.stats.name;
-  const preset=!!legacyProfiles[world.opponent]?.opponentTraining;
+  const preset=!!challengerTraining(world.opponent);
+  const baseLevel=world.opponent==='vesper-cant'?20:1;
   const boss=preset||e.stats.group==='bosses';
   const controls=find('variants');
   controls.hidden=!e.stats.anatomy&&!boss;
@@ -61,9 +68,9 @@ function describe(){
   region.hidden=find('region-label').hidden=boss;
   find('tier-label').textContent=boss?'Training':'Tier';
   find('tier-help').hidden=!boss;
-  if(boss)find('tier-help').textContent=preset?'The opponent starts at level 1. Each higher tier adds 10 ranks.':'Each tier gives the boss 10 growth ranks.';
+  if(boss)find('tier-help').textContent=preset?'The opponent starts at level '+baseLevel+'. Each higher tier adds 10 ranks.':'Each tier gives the boss 10 growth ranks.';
   for(const {id,label} of beastTiers){
-    tier.options[id-1].textContent=boss?'Tier '+id+' · Level '+(1+ranksPerTier*(preset?id-1:id)):label;
+    tier.options[id-1].textContent=boss?'Tier '+id+' · Level '+(baseLevel+ranksPerTier*(preset?id-1:id)):label;
   }
   const profile=find('profile');
   profile.hidden=!e.stats.key;
@@ -100,12 +107,14 @@ function configure(){
     try{localStorage.setItem(saveKey,player.value);}catch{}
   }
   // Training ranks and beast markings have independent meanings.
-  if(!!legacyProfiles[world.opponent]?.opponentTraining!==!!legacyProfiles[chooser.value]?.opponentTraining||(world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses'))tier.selectedIndex=0;
+  if(!!challengerTraining(world.opponent)!==!!challengerTraining(chooser.value)||(world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses'))tier.selectedIndex=0;
   refit();
   const url=new URL(location.href);
+  url.searchParams.delete('tier');
+  url.searchParams.delete('training');
   for(const select of [player,chooser,playerRegion,playerTier,region,tier]){
     if(select!==chooser&&select!==player&&(select.parentElement.hidden||select.hidden||select.selectedIndex===0))url.searchParams.delete(select.id);
-    else url.searchParams.set(select.id,select.value);
+    else url.searchParams.set(select===tier?trainingKey(chooser.value):select.id,select.value);
   }
   history.replaceState(null,'',url);
   selectFighter?.();

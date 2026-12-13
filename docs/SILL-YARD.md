@@ -332,6 +332,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-torren-vale.jpg) · [Player views](yard-torren-vale-players.jpg)
 
+## The stitch and the shadow
+
+[Nerin Veil](animation/nerin-veil.gif) · Her mask cries out as the wings open. Sidestep the golden stitch before frame 41.
+
+[Saint Vespera Second Shadow](animation/saint-vespera-second-shadow.gif) · The first shadow crosses on frame 38. Stay clear of the doors until the light follows on frame 51.
+
+[Impact frames](yard-nerin-veil.jpg) · [Player views](yard-nerin-veil-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

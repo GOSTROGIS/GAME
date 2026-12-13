@@ -784,3 +784,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Torren Vale](../../../docs/animation/torren-vale.gif) | torren.py | Head and Implement |
 | [Arch-Lumen Seraphel Orr](../../../docs/animation/arch-lumen-seraphel-orr.gif) | seraphel.py | Head and Rose |
+
+### The stitch and the shadow
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Nerin Veil](../../../docs/animation/nerin-veil.gif) | nerin.py | Head and Wing.1 |
+| [Saint Vespera Second Shadow](../../../docs/animation/saint-vespera-second-shadow.gif) | vespera.py | Head and Echo.Hand |

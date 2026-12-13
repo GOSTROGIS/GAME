@@ -193,6 +193,40 @@ export const fittings=new Map([
       {id:'eclipse',name:'Eclipse flanges',hp:4,damage:5,speed:-0.127,weight:13}
     ]}
   ]}],
+  ['nerin_veil',{name:'Nerin Veil',file:'nerin-gear.glb',center:[0,1.81,.136],span:1.845,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose curls'},
+      {id:'loom',name:'Threaded silk',hp:6,speed:0.087,weight:4},
+      {id:'mask',name:'Mother’s mask',hp:10,damage:2,speed:-0.063,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Linen drapes'},
+      {id:'loops',name:'Open stitches',hp:9,damage:1,speed:0.125,weight:7},
+      {id:'spool',name:'Spool guards',hp:21,speed:-0.177,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bare wrists'},
+      {id:'hems',name:'Rolled hems',hp:2,damage:3,speed:0.039,weight:3},
+      {id:'needle',name:'Needle cases',hp:5,damage:6,speed:-0.111,weight:12}
+    ]}
+  ]}],
+  ['saint_vespera_second_shadow',{name:'Saint Vespera',file:'vespera-gear.glb',center:[0,1.955,.073],span:1.848,yaw:-Math.PI*21/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Pale hood'},
+      {id:'crescent',name:'Divided moon',hp:5,damage:1,speed:0.112,weight:4},
+      {id:'doors',name:'Thirteen doors',hp:9,damage:3,speed:-0.084,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Ivory plate'},
+      {id:'twilight',name:'Evening veil',hp:8,speed:0.138,weight:7},
+      {id:'chapel',name:'Chapel guards',hp:24,damage:1,speed:-0.209,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Gold bindings'},
+      {id:'dusk',name:'Dusk bracelets',hp:1,damage:3,speed:0.054,weight:3},
+      {id:'lock',name:'Warded locks',hp:4,damage:5,speed:-0.119,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

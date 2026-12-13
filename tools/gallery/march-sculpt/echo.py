@@ -135,10 +135,10 @@ def breath_material(name, alpha, emission):
     return m
 
 
-air = breath_material("Standing air", 0.036, 0.21)
-edge = breath_material("Refracted rim", 0.226, 0.416)
-lace = breath_material("Harmonic", 0.127, 0.396)
-gleam = breath_material("Broken wave", 0.479, 0.631)
+air = breath_material("Standing air", 0.017, 0.15)
+edge = breath_material("Refracted rim", 0.112, 0.237)
+lace = breath_material("Harmonic", 0.064, 0.197)
+gleam = breath_material("Broken wave", 0.284, 0.502)
 
 root = P(0, 0, 1.643)
 chest = P(0, 0.021, 1.982)
@@ -221,10 +221,38 @@ for i in range(18):
 bpy.ops.object.mode_set(mode="OBJECT")
 
 
+# Looser weave near the edges and tips of the outer train.
+gauze = []
+for name, opacity in [("Spun linen", 0.83), ("Thin warp", 0.59), ("Last fibres", 0.32)]:
+    m = reverse.copy()
+    m.name = name
+    m.surface_render_method = "BLENDED"
+    m.node_tree.nodes["Principled BSDF"].inputs["Alpha"].default_value = opacity
+    gauze.append(m)
+    materials.append(m)
+
+
 def hem(rows, cols, holes, fn, mat, reverse=False, stitch=thread, thickness=0.002):
     # Missing cells are actual open holes, narrow braids trace the
     # longer runs of ripped warp and weft along the exposed edges.
+    first = len(indices)
     grid(rows, cols, fn, mat, reverse, holes)
+    if mat.name == "Reverse and shoulder" and rows == 39:
+        for row in range(rows):
+            for col in range(cols):
+                if (row, col) in holes:
+                    continue
+                fringe = abs(2 * (col + 0.5) / cols - 1)
+                thin = (
+                    (row + 0.5) / rows
+                    + 0.36 * fringe**4
+                    + 0.07 * sin(row * 0.51 + col * 0.6)
+                )
+                if thin > 0.37:
+                    indices[first] = materials.index(
+                        gauze[int(thin > 0.68) + int(thin > 0.93)]
+                    )
+                first += 1
     for j in [0, 1]:
         tube(lambda t: fn(t, j)[0], thickness, lambda t: fn(t, j)[1], stitch, rows, 4)
     runs = []
@@ -530,7 +558,7 @@ for i, (z, r) in enumerate(rings):
     for j in range(3):
         tube(
             lambda v: wave(j * 0.5, v)[0],
-            0.0041 if j == 0 else 0.0018,
+            0.0031 if j == 0 else 0.0013,
             w,
             edge if j == 0 else lace,
             104,
