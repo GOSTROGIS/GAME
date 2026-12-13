@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['ulla_spadeley', {
+    house: 'root_choir',
+    alt: 'The white-browed orchardist studies a pear with tiny roots. Her other hand rests on a polished horn spade.',
+  }],
+  ['dolly_warmwell', {
+    house: 'mile_widows',
+    alt: 'Dolly offers a steaming bowl. A ship ticket and the keys to the inn hang over her red apron.',
+  }],
   ['reva_sinter', {
     house: 'pelt_court',
     alt: 'A striped hyena with a white mane cradles a chipped blue cup. A wooden horse peeks out of her apron.',
