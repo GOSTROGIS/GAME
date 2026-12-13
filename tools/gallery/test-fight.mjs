@@ -226,7 +226,8 @@ for(const id of roster){
     assert(close.enemy.z>.75);
     advance(close,180);assert(close.player.hp<100);
   }
-  if(id==='sister_orra'){
+  if(id==='sister_orra'||id==='gorath_of_the_glove'||id==='knell_crab'){
+    const frames=id==='sister_orra'?[39,59]:id==='knell_crab'?[34,52]:[41,54];
     for(const controlled of [false,true])for(let mask=0;mask<4;mask++){
       const w=controlled?encounter(id,{playerId:id}):opening();
       const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
@@ -237,10 +238,17 @@ for(const id of roster){
       }
       let hp=b.hp;
       const first=Math.round(.4*a.stats.damage);
-      assert.deepEqual(a.strikes.map(s=>[s.time*24,s.damage]),[[39,first],[59,a.stats.damage-first]]);
+      assert.deepEqual(a.strikes.map(s=>[s.time*24,s.damage]),[[frames[0],first],[frames[1],a.stats.damage-first]]);
       for(const [i,strike] of a.strikes.entries()){
         const contact=mask&(1<<i);
-        if(controlled)b.z=a.z+(contact?0:1);
+        if(id==='knell_crab'){
+          const [side,depth]=[[-.25,2.19],[.37,2.10]][i];
+          assert(Math.abs(a.landing.x-a.x-(controlled?depth:-side))<1e-6);
+          assert(Math.abs(a.landing.z-a.z-(controlled?-side:-depth))<1e-6);
+          assert.equal(a.landing.radius,.67);
+          b.z=a.landing.z;
+          b.x=a.landing.x+(contact ? .66 : .68);
+        }else if(controlled)b.z=a.z+(contact?0:1);
         else b.x=a.x+(contact?0:1);
         while(a.age+1/60<strike.time)advance(w,1);
         assert.equal(b.hp,hp);
@@ -251,7 +259,7 @@ for(const id of roster){
       }
     }
     const w=opening();
-    advance(w,119);
+    advance(w,Math.floor(frames[1]*60/24)-10);
     advance(w,1,{...neutral,dodge:true,x:1});
     advance(w,32);
     assert.equal(w.enemy.strike,2);

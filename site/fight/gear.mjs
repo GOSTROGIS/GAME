@@ -380,6 +380,23 @@ export const fittings=new Map([
       {id:'grate',name:'Damper guards',hp:6,damage:6,speed:-0.143,weight:13}
     ]}
   ]}],
+  ['gorath_of_the_glove',{name:'Gorath of the Glove',file:'gorath-gear.glb',center:[0,1.063,.145],span:1.957,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare stump'},
+      {id:'loop',name:'Mourner’s loop',hp:6,speed:0.111,weight:4},
+      {id:'tower',name:'Second belfry',hp:13,damage:2,speed:-0.086,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Frayed cope'},
+      {id:'sash',name:'Funeral ribbons',hp:8,damage:1,speed:0.12,weight:7},
+      {id:'peal',name:'Peal guards',hp:23,damage:1,speed:-0.184,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Torn sleeves'},
+      {id:'vow',name:'Vow cords',hp:2,damage:3,speed:0.047,weight:4},
+      {id:'toll',name:'Toll bracelets',hp:5,damage:6,speed:-0.149,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

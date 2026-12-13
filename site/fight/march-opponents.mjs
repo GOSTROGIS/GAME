@@ -283,6 +283,13 @@ export function yardEntry(row, group, model, review, ledger, revision) {
     throw Error('Invalid landing circle for '+key);
   if(circle?.lockAt!=null && !(circle.listenFrom>=0 && circle.listenFrom<circle.lockAt && circle.lockAt<contact/24))
     throw Error('Invalid listening window for '+key);
+  if(circle?.centers){
+    const {centers,radius}=circle;
+    if(circle.lockAt!=null||!Array.isArray(centers)||centers.length!==(grazes?.length??0)+1||
+      !centers.every(point=>Array.isArray(point)&&point.length===2&&point.every(Number.isFinite)&&
+        point[1]>radius&&point[1]+radius<=reach+.0001))
+      throw Error('Review landing sequence for '+key);
+  }
   const cone=legacy?.cone;
   if(cone && !(cone.start>=0 && cone.start<cone.engage && cone.engage<reach &&
     cone.halfWidth>0 && cone.halfWidth<halfWidth))
@@ -291,7 +298,7 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   if(splitOffset!=null && !(Number.isFinite(splitOffset)&&halfWidth>0&&splitOffset>halfWidth&&splitOffset<reach*.82))
     throw Error('Split lanes must leave an open center for '+key);
   const brief = cue+' '+(cone?'The dust spreads out from the hood.':splitOffset?'Both bands lock when the candles rise.':grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each strike.' : halfWidth ? 'The gold lane locks when the attack begins.' :
-    circle?.lockAt ? 'When the ears fold, leave the circle before the leap lands.' : circle ? 'The amber circle locks when the attack begins.' : pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
+    circle?.centers ? 'A new circle marks each impact.' : circle?.lockAt ? 'When the ears fold, leave the circle before the leap lands.' : circle ? 'The amber circle locks when the attack begins.' : pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,
     viewRadius,grazes,finalOffset,splitOffset,response:series?.response,

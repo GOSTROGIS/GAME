@@ -2661,7 +2661,7 @@
       "Yield": 58
     }
   },
-  "89de10f52495d8b41a9d7c098b1854d89c8c3d218e690fe729777e16e308aa64": {
+  "318e87cb2c76d6698309e9dc543d7e33310cb3eb84227300009f351f544fa3ac": {
     "key": "cast/sel_ard",
     "frames": {
       "Idle": 96,
@@ -3024,6 +3024,17 @@
       "Yield": 58
     }
   },
+  "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495": {
+    "key": "register/gorath_of_the_glove",
+    "frames": {
+      "Idle": 109,
+      "Move": 46,
+      "Attack": 93,
+      "Hit": 22,
+      "Victory": 88,
+      "Yield": 74
+    }
+  },
   "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7": {
     "key": "register/halon_breck",
     "frames": {
@@ -3055,6 +3066,17 @@
       "Hit": 24,
       "Victory": 110,
       "Yield": 80
+    }
+  },
+  "a3f8ef83ee5d9b7297af6a8f2fce9218600bb44326163deb2a12716ac3369ecd": {
+    "key": "register/knell_crab",
+    "frames": {
+      "Idle": 90,
+      "Move": 32,
+      "Attack": 86,
+      "Hit": 21,
+      "Victory": 88,
+      "Yield": 69
     }
   },
   "3eb6cb22d2ddf1e17480323a738f27bbdef5bb8a858228e16ffe83aecca2ad84": {

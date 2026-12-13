@@ -463,26 +463,75 @@ def mantle(u, v):
         - v * (0.209 - 0.081 * max(0, cos(a)) ** 3 + 0.111 * max(0, -cos(a)) ** 4)
         + 0.012 * cos(8 * a + 3 * v)
     )
-    return V((w * sin(a), -0.013 - r * cos(a), h))
+    # The throat pin pulls the cut edge up in front. The narrow pleats
+    # radiate from it, broadening over each shoulder under the hood.
+    front_weight = max(0, cos(a)) ** 2
+    dist = abs(sin(a))
+    front_pull = exp(-((sin(a) / 0.313) ** 2)) * front_weight
+    h += 0.039 * front_pull * v**2 - 0.056 * dist**2 * v**2
+    fullness = 0.004 * sin(17 * a + 5 * v) + 0.0025 * cos(23 * a - 3 * v)
+    for i, spread in enumerate((-0.491, -0.254, -0.047, 0.188, 0.423)):
+        axis = 0.574 + spread * (0.352 + 0.713 * dist) + 0.029 * sin(6 * a + i) * dist
+        d = (v - axis) / (0.037 + 0.024 * dist)
+        fullness += (
+            (0.011 + 0.004 * sin(a * 3 + i))
+            * (exp(-d * d) - 0.435 * exp(-((d - 1.33) ** 2)))
+            * (0.55 + 0.45 * max(0, cos(a)))
+        )
+    fullness += (
+        front_pull * (0.011 + 0.006 * cos(38 * a)) + 0.003 * sin(35 * a + 8 * v) * v
+    )
+    return V(
+        (
+            (w + fullness) * sin(a),
+            -0.013 - (r + fullness) * cos(a),
+            h + fullness * (0.49 + 0.23 * sin(a) ** 2),
+        )
+    )
 
 
 cloth(
     "Mantle",
-    mantle,
-    83,
-    26,
+    lambda u, v: mantle(1 - u, v),
+    164,
+    55,
     front,
-    lambda u, v: (284 + 11 * sin(tau * u), 124 + 29 * v),
+    lambda u, v: (284 - 11 * sin(tau * u), 124 + 29 * v),
 )
-for i in range(3):
-    b.tube(
-        "Wool band",
-        lambda t: mantle(t, 0.171 + i * 0.285),
-        lambda t: 0.011 if i == 0 else 0.0065,
-        blue if i != 1 else ash,
-        83,
+for i in range(2):
+
+    def welt(t):
+        return mantle(t, 0.126 + i * 0.63 + 0.031 * sin(tau * t * 4 + i))
+
+    b.tube("Rolled wool", welt, lambda t: 0.0068 if i == 0 else 0.0027, blue, 164)
+
+
+# Turn the edge under, then lay staggered stitches just above the fold.
+def hem(u, v):
+    return mantle(u, 1 - 0.061 * v) + V((sin(tau * u), -cos(tau * u), 0.16)) * (
+        0.002 + 0.0017 * sin(v * pi)
     )
-b.tube("Piping", lambda t: mantle(t, 1), lambda t: 0.0049, blue, 79)
+
+
+cloth(
+    "Turned facing",
+    lambda u, v: hem(1 - u, v),
+    164,
+    6,
+    front,
+    lambda u, v: (286 - 10 * sin(tau * u), 147 + 5 * v),
+)
+b.tube("Piping", lambda t: hem(t, 0), lambda t: 0.0037, blue, 164)
+for j in range(116):
+    if j % 17 == 2:
+        continue
+    b.tube(
+        "Running stitch",
+        lambda t: hem((j + 0.624 * t) / 116, 0.32 + 0.31 * t) + 0.00094 * Z,
+        lambda t: 0.00112,
+        ash,
+        4,
+    )
 
 
 # The folded hood rolls forward over the back of the neck, then drapes
@@ -490,16 +539,23 @@ b.tube("Piping", lambda t: mantle(t, 1), lambda t: 0.0049, blue, 79)
 def hood(u, v):
     a = (u - 0.5) * pi
     r = cos(a)
+    # Alternate deep and shallow channels in the hanging wool. The
+    # channels curl outward as the hood spreads over the back.
+    crease = 0.008 * sin(17 * a + 2.7 * v) + 0.005 * cos(24 * a - 4 * v)
+    for i, axis in enumerate((-0.89, -0.59, -0.244, 0.143, 0.41, 0.853)):
+        d = (a - axis * (0.692 + 0.51 * v) - 0.043 * sin(i + 5 * v)) / 0.069
+        crease += 0.014 * exp(-d * d) - 0.009 * exp(-((d - 1.39) ** 2))
     return V(
         (
             (0.147 + 0.172 * v) * sin(a),
             0.027
             + (0.106 + 0.328 * v - 0.167 * v * v) * r
-            + 0.004 * cos(a * 12 + 4 * v) * r,
+            + (0.004 * cos(a * 12 + 4 * v) + crease) * r,
             1.471
             + 0.008 * cos(7 * a)
             - (0.093 + 0.242 * r**3) * v
-            + 0.012 * sin(14 * a + 4 * v) * v,
+            + 0.012 * sin(14 * a + 4 * v) * v
+            + 0.61 * r * crease,
         )
     )
 
@@ -507,7 +563,7 @@ def hood(u, v):
 cloth(
     "Hanging hood",
     hood,
-    54,
+    106,
     28,
     back,
     lambda u, v: (314 + 108 * (u - 0.5), 109 + 77 * v),
@@ -524,7 +580,7 @@ for j in range(3):
     cloth(
         "Hood pleat",
         pleat,
-        49,
+        106,
         9,
         back,
         lambda u, v: (315 + 140 * (u - 0.5), 128 + 18 * j + 24 * v),
@@ -532,16 +588,16 @@ for j in range(3):
     b.tube(
         "Wool roll",
         lambda t: pleat(t, 0.977),
-        lambda t: 0.013 + 0.004 * sin(pi * t),
+        lambda t: 0.009 + 0.003 * sin(pi * t),
         ash,
-        55,
+        106,
     )
     b.tube(
         "Herringbone trim",
         lambda t: pleat(t, 0.904) + 0.011 * Y,
         lambda t: 0.0021,
         hemp if j == 2 else blue,
-        54,
+        106,
     )
 b.tube("Hood collar", lambda t: hood(t, 0), lambda t: 0.018, ash, 53)
 b.bone = "Clasp"
@@ -781,7 +837,15 @@ def jowl(u, v):
 
 
 cloth(
-    "Lower cheek", jowl, 22, 9, front, lambda u, v: (346 + 4 * sin(4 * u), 61 + 5 * v)
+    "Lower cheek",
+    lambda u, v: jowl(1 - u, v),
+    22,
+    9,
+    front,
+    lambda u, v: (
+        lm[jaw[round(22 * (1 - u))]].x * 627 * (1 - v) + 346 * v,
+        lm[jaw[round(22 * (1 - u))]].y * 627 * (1 - v) + 66 * v,
+    ),
 )
 lip = material("Lid rose", (0.227, 0.086, 0.066))
 for s in (-1, 1):
@@ -822,11 +886,11 @@ for s in (-1, 1):
 # A determined high chin, subtle squint and the ringlets escaping from
 # the forehead. Round the upper lid to follow each measured orbit.
 for i in (33, 133, 263, 362):
-    mesh.vertices[i].co -= turn @ (Y * (0.0089 if i in (33, 133) else 0.0106))
-b.eyes(mesh, gaze=0.541, opening=0.00521)
+    mesh.vertices[i].co -= turn @ (Y * (0.0068 if i in (33, 133) else 0.0082))
+b.eyes(mesh, gaze=0.534, opening=0.00438)
 for mat in bpy.data.materials:
     if mat.name.startswith("Warm sclera"):
-        mat.diffuse_color = (0.328, 0.270, 0.214, 1)
+        mat.diffuse_color = (0.231, 0.186, 0.152, 1)
 chestnut = material("Chestnut", (0.021, 0.013, 0.011))
 copper = material("Copper", (0.065, 0.032, 0.018))
 for s in (-1, 1):

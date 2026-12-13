@@ -1404,17 +1404,17 @@
     "sheetSha256": "852a3dea2e32f9ef9d2244cbcbbf68a1f4341088085483682198c954507ace59"
   },
   "cast/sel_ard": {
-    "sha256": "89de10f52495d8b41a9d7c098b1854d89c8c3d218e690fe729777e16e308aa64",
+    "sha256": "318e87cb2c76d6698309e9dc543d7e33310cb3eb84227300009f351f544fa3ac",
     "portraitSha256": "09eb8acc1906b5113e00f85ffe6385c8d2a4502054bed11b2d83ca3718c7bdcc",
-    "silhouette": "Her gaze turns over the bound stack of seven slates. Both hands tip the stack to release the first chime at 34.",
-    "rear": "The chignon clears a folded hood. Its rim and the lower edge of the flared cape are separately embroidered.",
+    "silhouette": "The cloak gathers at the clasp below the softened chin.",
+    "rear": "Pleats fan out from the nape to the hood hem.",
     "views": {
-      "study": "e279155c55bb1e7c463ddf1bb8a1edc2d9bca9f95a160e71f41f4a1bb6f1647b",
-      "side": "b23a0c4f825316d28047bace469b2578c42126bd978d4f457327b33117a2c2e2",
-      "rear": "e99692b5c56629635e525a3e1813b8946656978ab7a067bff32cdcd3d11ccfd3",
-      "combat": "28e63d31648c648f8edf1ec3b4c1afd219052f3d370cfbd8f46f9149ec3eace1"
+      "study": "68d27d79473d1aea79763c022bae543038021772b522c078599ad349f0789ba4",
+      "side": "5372e707499f33f69592b1ef08031535795d96381e596789ce7d529d98c58e4e",
+      "rear": "ac3e8a590ab016540d3fc5b8c06deb080538cf789c6d7059646446982011c4f5",
+      "combat": "f6dd7a9691742d3badd860c4ae53bfbe809a0b857093f332a25e274b33aebf80"
     },
-    "sheetSha256": "d85e0488f0f5a1cac5105bda1ad29483ba214e4899ef1aad347a28a41989f49a"
+    "sheetSha256": "e6fe54b7436cc160d657334a1e205ec4f7e690939dcc5cf940b3537a579b1151"
   },
   "bestiary/vault_waxwing": {
     "sha256": "13e6045cb19232dc5a0559bee21a451c50e49165fde8fd91a3219c1ae25a9495",

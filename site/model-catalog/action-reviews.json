@@ -978,5 +978,33 @@
       "combat": "711ac3b6bdbb7a2b43d73b0bc37008fd58cc0df2997f1e12b5d5b0e9ca807b83"
     },
     "sheetSha256": "2eaed1bf74a3ee1e5a26bd3d1147a3dbac22fdb4d1cf6c2f05580e79d8cc6a3b"
+  },
+  "register/knell_crab": {
+    "sha256": "a3f8ef83ee5d9b7297af6a8f2fce9218600bb44326163deb2a12716ac3369ecd",
+    "portrait": "site/factions/ninth_hour/knell_crab.png",
+    "portraitSha256": "2533a5980ed6ee31d75f7ddb9c47d44fd5537e749ea5881cff4ad3aaeb0b6f6e",
+    "silhouette": "The bell opens onto a swinging clapper. The soft pincer carries a gold cuff below the stalked eyes.",
+    "rear": "Spines break the ridge of the shell over eight grounded legs. The open arches lead down to ember seams.",
+    "views": {
+      "study": "630d85b7c1837d33a12f9f2d00dd1536f3cd9496f8869c075f5a7bb3f763ce22",
+      "side": "387efa5e783e423a8354b762a3816462de859c7479627810517f17a2684bc209",
+      "rear": "8707e10e2749946157b85aaf0ef6c127a30a43b7e4544a09d3ac74ac70343603",
+      "combat": "108f1e6bdeb407058035ad775817c74b27aabfc6a48d5f574ac6ca272c5db348"
+    },
+    "sheetSha256": "01f5f91d1b312f960525dca83616929dd333a8ab0d43e57ac337ab6e1d5b83fb"
+  },
+  "register/gorath_of_the_glove": {
+    "sha256": "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495",
+    "portrait": "site/factions/ninth_hour/gorath_of_the_glove.png",
+    "portraitSha256": "d6e14f2cdfd0b3886bef492c80ce44f2971d964c0f38d379a346886f49fa4857",
+    "silhouette": "A tiny face inside the glove looks through the iron halo below his knees. The crooked tower exposes a second bell.",
+    "rear": "Split embroidered panels carry the broken edge of the mantle down to the floor. The rope coil rests below the belfry.",
+    "views": {
+      "study": "6ed78596d19b819b2dabf33ac1407a64e3ff9619e3da2e980b2849ebf1fb0d7f",
+      "side": "63439a5467143623cbb188baa88b17038b7026c545278f0b12f06fc4a59bd3c8",
+      "rear": "90709e4f3a70638f87dd67a6244e4d22a989847e07414b7ec0fe2de3bf3056a1",
+      "combat": "2680200b8d9a37d2bc6426a2d077b74dc4af32f838ce6269debb37937dd3677e"
+    },
+    "sheetSha256": "533209d88f5a4bcfdf7826054f86f69df996dea0398668cd65b83aada36f4743"
   }
 }

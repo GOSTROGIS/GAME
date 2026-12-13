@@ -313,6 +313,19 @@ export const legacyProfiles={
     move:[47, 2.52, 18, 1.76, 'Her tail curls overhead. Leave the circle before the embers land.', {radius:.55, engage:1.97}],
     recovery:.88
   },
+  knell_crab:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Knell Crab',region:'Hearthmere',
+    grazes:[[34,.4]], response:'Watch the second circle. Keep moving past the bronze claw.',
+    move:[52, 2.86, 0, 1.284, 'The velvet claw taps. Leave the first circle before the bronze claw lands.', {radius:.67,engage:2.15,centers:[[-.25,2.19],[.37,2.10]]}],
+    recovery:.66
+  },
+  gorath_of_the_glove:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Gorath of the Glove',region:'Hearthmere',
+    training:{vigor:2,endurance:1,strength:1,resolve:3,focus:3},
+    grazes:[[41,.4]], response:'The belfry answers. Keep clear of the lane.',
+    move:[54, 2.72, 0, 3.15, 'His palm rises. Step out of the lane for two tolls.', .61],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

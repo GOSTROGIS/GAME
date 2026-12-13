@@ -840,3 +840,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Oris Clegg](../../../docs/animation/oris-clegg.gif) | oris.py | Head and Bight |
 | [Dilla Crimp](../../../docs/animation/dilla-crimp.gif) | dilla.py | Head and Brush.7 |
+
+### An answer from below
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Knell Crab](../../../docs/animation/knell-crab.gif) | knellcrab.py | Head and Bell |
+| [Gorath Of The Glove](../../../docs/animation/gorath-of-the-glove.gif) | gorath.py | Head and Glove |

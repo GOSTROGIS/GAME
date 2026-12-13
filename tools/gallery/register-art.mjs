@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['kethran', {
+    house: 'ninth_hour',
+    alt: 'Four tiny horned men cling to a yoke above the devil rolling an iron wheel on its spikes.',
+  }],
+  ['rut_hyena', {
+    house: 'ninth_hour',
+    alt: 'A white stripe follows the bent back of a hyena with two wooden wheels for ears.',
+  }],
   ['the_lord_of_the_minute', {
     house: 'ninth_hour',
     alt: 'A pallid lord in an empty red robe licks the screaming masks around a clock dial.',

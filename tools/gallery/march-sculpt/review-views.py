@@ -1703,6 +1703,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "knell_crab":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.116, 0.431, (0, -0.238, 0.658), 3.626),
+                    (1.467, 0.147, (0, -0.429, 0.647), 3.461),
+                    (2.56, 0.252, (0, -0.288, 0.68), 3.998),
+                    (-0.498, 0.489, (0, -0.274, 0.641), 3.933),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "gorath_of_the_glove":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.018, 0.097, (0, -0.167, 0.923), 2.142),
+                    (1.536, 0.097, (0, -0.167, 0.923), 2.142),
+                    (3.38, 0.097, (0, -0.167, 0.923), 2.142),
+                    (-0.448, 0.153, (0, -0.167, 0.923), 2.142),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

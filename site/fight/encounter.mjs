@@ -50,9 +50,13 @@ function turn(a,heading,dt){
   a.angle=Math.abs(angle)<=limit?heading:a.angle+Math.sign(angle)*limit;
 }
 function markLanding(a){
-  const {radius}=a.stats.circle;
-  const ahead=a.stats.reach-radius;
-  a.landing={x:a.x+Math.sin(a.angle)*ahead,z:a.z+Math.cos(a.angle)*ahead,radius};
+  const {radius,centers}=a.stats.circle;
+  const sin=Math.sin(a.angle),cos=Math.cos(a.angle);
+  // Lock every mark at windup so a miss or a sidestep never retargets the next blow.
+  const marks=centers??[[0,a.stats.reach-radius]];
+  a.landing=marks.reduceRight((next,[side,ahead])=>({
+    x:a.x+sin*ahead+cos*side,z:a.z+cos*ahead-sin*side,radius,next
+  }),null);
 }
 function listen(a,b,fromX,fromZ){
   const circle=a.stats.circle;
@@ -103,6 +107,7 @@ function impact(world,a,b){
   const lateral=a.stats.splitOffset?Math.abs(side)-a.stats.splitOffset:side-offset;
   const inside=a.stats.cone ? inCone(a.stats,forward,side) :
     a.landing ? distance(a.landing,b)<=a.landing.radius : a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(lateral)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
+  if(a.landing?.next)a.landing=a.landing.next;
   if(!inside||b.evade>0||!damage)return;
   b.hp=Math.max(0,b.hp-damage);
   // The first tap opens a counter window through the rest of a flurry.

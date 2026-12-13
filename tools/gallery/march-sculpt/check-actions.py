@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "gorath_of_the_glove": (109, 46, 93, 22, 88, 74),
+    "knell_crab": (90, 32, 86, 21, 88, 69),
     "oris_clegg": (90, 34, 76, 19, 84, 64),
     "dilla_crimp": (108, 40, 76, 22, 88, 68),
     "pace_ox": (116, 48, 96, 25, 104, 76),
@@ -318,6 +320,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "gorath_of_the_glove",
+    "knell_crab",
     "oris_clegg",
     "dilla_crimp",
     "pace_ox",
@@ -1275,6 +1279,39 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "gorath_of_the_glove" and name == "Attack":
+        for i, frame in enumerate((41, 54)):
+            pulse = np.array([f[f"Echo.{i}"] for f in frames]).reshape(-1, 4, 4)
+            assert np.linalg.norm(pulse[frame, :3, 3] - [0, -1.315, 0.651]) < 0.0001
+            assert np.linalg.norm(pulse[frame, :3, 0]) > 0.925
+            for off in (frame - 13, frame + 8):
+                assert np.linalg.norm(pulse[off, :3, 0]) < 0.001
+        glove = np.array([f["Glove"] for f in frames]).reshape(-1, 4, 4)
+        head = np.array([f["Head"] for f in frames]).reshape(-1, 4, 4)
+        halo = np.array([f["Halo"] for f in frames]).reshape(-1, 4, 4)
+        for hinge in (head, halo):
+            mount = np.linalg.inv(glove) @ hinge
+            assert np.max(np.abs(mount[:, :3, 3] - mount[0, :3, 3])) < 1e-5
+        assert head[30, 1, 3] < head[0, 1, 3] - 0.22
+
+    if actor == "knell_crab":
+
+        def claw(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for i in range(4):
+                n = f"Stride.{i}.{s}"
+                l = claw(n)[:, :3, 3] - claw(n + ".Toe")[:, :3, 3]
+                assert np.ptp(np.linalg.norm(l, axis=1)) < 1e-4
+        if name == "Attack":
+            bell = claw("Bell")
+            for f, x, d in ((34, -0.25, 2.19), (52, 0.37, 2.10)):
+                assert abs(bell[f, :3, 3] - [x, -d, 0.812]).max() < 1e-4
+                assert bell[f, 2, 1] < -0.999
+            assert bell[26, 2, 3] > 1.18 and bell[43, 2, 3] > 1
+            assert abs(claw("Velvet")[13, :3, 3] - [0.896, -0.539, 0.5928]).max() < 1e-4
 
     if actor == "oris_clegg":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

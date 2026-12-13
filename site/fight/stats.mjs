@@ -11,7 +11,7 @@ const forms = new Map([...march.enemies, ...order.beasts].map(({id,form})=>[id,f
 // Earlier catalogs include animals in humanoid families, and humanoids in
 // beast families. Resolve the actual body from the individual field notes.
 const fieldForms = {
-  crab:'knucklelatch hinge_widow heel_crab',
+  crab:'knell_crab knucklelatch hinge_widow heel_crab',
   stag:'lanternhind gantry_elk writ_stag glasswood_hart splinter_doe cathedral_stag',
   ram:'tallow_kid chimney_ram warm_cairn_ram',
   spider:'gutter_shuttle spoutback widow_in_the_glass',

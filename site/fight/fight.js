@@ -194,7 +194,9 @@ async function boot(){
       if(!marker.visible)return;
       marker.position.set(spot.x,y,spot.z);
       marker.scale.setScalar(spot.radius);
-      marker.children[0].material.opacity=actor.hitDone ? .68 : .17+.22*actor.age/actor.stats.impact;
+      const since=actor.strikes[actor.strike-1]?.time??0;
+      const next=actor.strikes[actor.strike]?.time;
+      marker.children[0].material.opacity=actor.hitDone ? .68 : .17+.22*(actor.age-since)/(next-since);
     };
   }
   const enemyLanding=landingMarker(0xffbd63,.034), playerLanding=landingMarker(0x81e9eb,.031);

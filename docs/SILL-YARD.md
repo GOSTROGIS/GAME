@@ -396,6 +396,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-oris-clegg.jpg) · [Player views](yard-oris-clegg-players.jpg)
 
+## An answer from below
+
+[Knell Crab](animation/knell-crab.gif) · The velvet claw taps without sound. Leave the first circle by frame 34 and keep moving past the answering blow at 52.
+
+[Gorath Of The Glove](animation/gorath-of-the-glove.gif) · When the palm turns out, step off the line. The shoulder bell marks the second blow, thirteen frames after the first.
+
+[Impact frames](yard-knell-crab.jpg) · [Player views](yard-knell-crab-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

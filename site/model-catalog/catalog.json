@@ -1,5 +1,5 @@
 {
-  "revision": "4c60470ab8843ee81cb1feb6f517b83195676b04",
+  "revision": "c4180b625b136a65c39c8645fabb8bb6a01163ff",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4652,7 +4652,8 @@
       "studio": {
         "commit": "52ee3465758bcb887799a63830b60ecbc4534b57",
         "timestamp": 1797085751
-      }
+      },
+      "archiveRevision": "52ee3465758bcb887799a63830b60ecbc4534b57"
     },
     "cast/nett_ower": {
       "model": "work/actor-drafts/cast/nett_ower/nett-ower.glb",
@@ -4763,7 +4764,8 @@
       "studio": {
         "commit": "939a0aded7ea626249ad8ac816a2e6ea3027bb68",
         "timestamp": 1797086557
-      }
+      },
+      "archiveRevision": "939a0aded7ea626249ad8ac816a2e6ea3027bb68"
     },
     "cast/mila_thrum": {
       "model": "work/actor-drafts/cast/mila_thrum/mila-thrum.glb",
@@ -5593,13 +5595,13 @@
     },
     "cast/sel_ard": {
       "model": "work/actor-drafts/cast/sel_ard/sel-ard.glb",
-      "bytes": 9927828,
-      "sha256": "89de10f52495d8b41a9d7c098b1854d89c8c3d218e690fe729777e16e308aa64",
+      "bytes": 11210808,
+      "sha256": "318e87cb2c76d6698309e9dc543d7e33310cb3eb84227300009f351f544fa3ac",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "fa27648205579ec3cf0f7ca2c5023e7e9a6ae41a",
-        "timestamp": 1797100087
+        "commit": "c4180b625b136a65c39c8645fabb8bb6a01163ff",
+        "timestamp": 1797130161
       }
     },
     "bestiary/vault_waxwing": {
@@ -5842,7 +5844,8 @@
       "studio": {
         "commit": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
         "timestamp": 1797103448
-      }
+      },
+      "archiveRevision": "8f2194084eaafcf80a31087fc4e772c76d198b6b"
     },
     "bestiary/rattle_husk": {
       "model": "work/actor-drafts/bestiary/rattle_husk/rattle-husk.glb",
@@ -7030,6 +7033,28 @@
       "studio": {
         "commit": "4c60470ab8843ee81cb1feb6f517b83195676b04",
         "timestamp": 1797129271
+      }
+    },
+    "register/knell_crab": {
+      "model": "work/actor-drafts/register/knell_crab/courtyard/model.glb",
+      "sha256": "a3f8ef83ee5d9b7297af6a8f2fce9218600bb44326163deb2a12716ac3369ecd",
+      "bytes": 10109508,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c4180b625b136a65c39c8645fabb8bb6a01163ff",
+        "timestamp": 1797130161
+      }
+    },
+    "register/gorath_of_the_glove": {
+      "model": "work/actor-drafts/register/gorath_of_the_glove/courtyard/model.glb",
+      "sha256": "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495",
+      "bytes": 14378912,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c4180b625b136a65c39c8645fabb8bb6a01163ff",
+        "timestamp": 1797130161
       }
     }
   }
