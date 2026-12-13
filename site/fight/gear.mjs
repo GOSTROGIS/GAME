@@ -805,6 +805,40 @@ export const fittings=new Map([
       {id:'measure',name:'Folding rules',hp:5,damage:6,speed:-0.129,weight:12}
     ]}
   ]}],
+  ['tess_fen',{name:'Tess Fen',file:'tess-gear.glb',center:[0,1.61,.122],span:1.69,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Gathered hair'},
+      {id:'lace',name:'Grave ribbon',hp:4,speed:0.125,weight:3},
+      {id:'bell',name:'Warning bells',hp:11,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Black mantle'},
+      {id:'moth',name:'Night moths',hp:8,damage:1,speed:0.123,weight:7},
+      {id:'lid',name:'Willow lids',hp:24,damage:1,speed:-0.17,weight:24}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Gloves'},
+      {id:'cord',name:'Name cords',hp:2,damage:3,speed:0.049,weight:4},
+      {id:'lock',name:'Burial clasps',hp:5,damage:6,speed:-0.145,weight:12}
+    ]}
+  ]}],
+  ['roan_drel',{name:'Roan Drel',file:'roan-gear.glb',center:[0,1.622,.102],span:1.72,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Wet hair'},
+      {id:'shell',name:'River shell',hp:5,damage:1,speed:0.122,weight:4},
+      {id:'echo',name:'Echo band',hp:11,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Rush mantle'},
+      {id:'float',name:'Listening floats',hp:8,speed:0.135,weight:7},
+      {id:'spiral',name:'Silt shells',hp:23,damage:1,speed:-0.181,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Wet sleeves'},
+      {id:'drops',name:'Dew beads',hp:2,damage:3,speed:0.053,weight:3},
+      {id:'glass',name:'Ripple glass',hp:6,damage:6,speed:-0.135,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

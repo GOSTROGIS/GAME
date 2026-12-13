@@ -352,6 +352,18 @@ Aurel measures out the last handspan by touch. Vesca winds it around her comb, o
 
 ![Vesca Shortcloth in both sets from the front and back, attacking and moving](vesca-gear.jpg)
 
+### [Tess Fen](https://gostrogis.github.io/GAME/fight/?player=tess_fen&opponent=knucklelatch)
+
+Tess tied a warning bell to the woman’s wrist. Still the grave spoke before the bell rang. Ribbon, moths and name cords add 14 health and 4 damage at 14 load. Bells, willow lids and clasps weigh 46.
+
+![Tess Fen in both sets from the front and back, attacking and moving](tess-gear.jpg)
+
+### [Roan Drel](https://gostrogis.github.io/GAME/fight/?player=roan_drel&opponent=knucklelatch)
+
+The shells remember every name Roan speaks to them. Only Neris has heard what happens when he whispers his own. River shell, floats and dew beads add 15 health and 4 damage at 14 load. Echo band, silt shells and ripple glass weigh 46.
+
+![Roan Drel in both sets from the front and back, attacking and moving](roan-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

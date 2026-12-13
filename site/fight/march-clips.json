@@ -461,7 +461,7 @@
       "Yield": 54
     }
   },
-  "2f5e213395cf37c9e4e3f33b714336190df1ab181aa48697bbb1d61524809d7d": {
+  "a0bcfee1402d6533622ab1045475eaca07562db1aac14f55d998bc0ff413e5ed": {
     "key": "bestiary/foghorn_wailer",
     "frames": {
       "Idle": 120,
@@ -2749,6 +2749,17 @@
       "Yield": 63
     }
   },
+  "c1c705b67748bcc4f15a593d87470b437ba5a7cb8b91fc0db44cbc103c256043": {
+    "key": "cast/roan_drel",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 27,
+      "Victory": 96,
+      "Yield": 78
+    }
+  },
   "4223c1ce63bc1b2be21b4e967bc9c0c91fc2a44fd80bb837fe56761dfaa29812": {
     "key": "cast/rolm_thaw",
     "frames": {
@@ -2901,6 +2912,17 @@
       "Hit": 18,
       "Victory": 82,
       "Yield": 58
+    }
+  },
+  "47cd28012d89098dd3c978704bd23530f66c7d84792edb45e575b5e48c9028a3": {
+    "key": "cast/tess_fen",
+    "frames": {
+      "Idle": 95,
+      "Move": 38,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 88,
+      "Yield": 66
     }
   },
   "1c904afa253e8edf032b0eb2ff3520348a6a08671386d6ba7754ff3cc2ddbfb4": {

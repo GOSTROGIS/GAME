@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 33 · Still open 105. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 35 · Still open 103. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -232,6 +232,8 @@ Original findings 138 · Reviewed replacements 33 · Still open 105. Select a na
 | [cast/nima_reed](../site/model-catalog/views/cast-nima_reed.webp) | P1 | [`0df07e4d17`](animation/nima-reed.gif) | The framed loom sits between her hands under two open wicker shoulders. The straps and woven belt meet over deep folds of dark cloth. |
 | [cast/cal_harrow](../site/model-catalog/views/cast-cal_harrow.webp) | P0 | [`7b69e89b87`](animation/cal-harrow.gif) | The brass sieve hangs opposite the long teeth of the rake. Salt vials circle the belt. The hood stands away from his neck. Striped folds of cloth fall below the belt. |
 | [cast/iva_pell](../site/model-catalog/views/cast-iva_pell.webp) | P1 | [`2d156d8514`](animation/iva-pell.gif) | Two bright pins hold the cape closed above a fan of folded slips. The split cape reveals a row of gathers over a double hem. |
+| [cast/tess_fen](../site/model-catalog/views/cast-tess_fen.webp) | P1 | [`47cd28012d`](animation/tess-fen.gif) | The thumb hooks over the brass handle while the other hand anchors the spade. A cylindrical roll spans the top of the squared pack. The hem falls in long folds below it. |
+| [cast/roan_drel](../site/model-catalog/views/cast-roan_drel.webp) | P1 | [`c1c705b677`](animation/roan-drel.gif) | The raised shell brushes one ear. The other hand holds a shallow bowl beneath the cloak. Loose rushes separate the mantle from long vertical pleats. |
 | [cast/pritch_glass](../site/model-catalog/views/cast-pritch_glass.webp) | P0 | [`30389b379e`](animation/pritch-glass.gif) | Brass goggles sit above the furrowed brow. One fist holds the strap, the other the curved tool. A row of phials hangs above the split coat. Blue grey glass samples rise through brass sleeves at different angles above the woven pack. The roll strapped along the side clears the hem. |
 | [cast/vellin_the_unwritten](../site/model-catalog/views/cast-vellin_the_unwritten.webp) | P0 | [`7f295d13cf`](animation/vellin-the-unwritten.gif) | The brass compass stands open in the left hand and a line of chalk curves above the right. Scrolls hang at two heights across a mended coat. A tipped wooden frame crosses the leather back straps. Its split corners and a few strands of cloth project above the shoulders. The dark panels fall clear of the boots. |
 | [cast/arch_lumen_seraphel_orr](../site/model-catalog/views/cast-arch_lumen_seraphel_orr.webp) | P0 | [`0b9e6c1221`](animation/arch-lumen-seraphel-orr.gif) | The white veil separates from the dark grille. A missing length of tracery breaks the upper arc of the gilded rose. Fine jointed gloves fall beside the greaves. The rose stands off the back of the hood in profile. Fluting at the toes, strips of gold edging and a pleated train remain visible from the side. |

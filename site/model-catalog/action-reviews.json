@@ -1482,5 +1482,33 @@
       "combat": "31501528fce29c202b5d8dc6f1618d17da83b0ffa959732744cf5666357bad4b"
     },
     "sheetSha256": "291a2ee905b9b9a47d68a113c5418f8532a7e4de652ccd5bf35072e3718f7090"
+  },
+  "cast/tess_fen": {
+    "sha256": "47cd28012d89098dd3c978704bd23530f66c7d84792edb45e575b5e48c9028a3",
+    "portrait": "assets/characters/npcs/reed-sisters/tess-fen-v1.png",
+    "portraitSha256": "727350257204d3cc76edb5263062deee9879780ff6fa084843a02b8d8b5009f0",
+    "silhouette": "The thumb hooks over the brass handle while the other hand anchors the spade.",
+    "rear": "A cylindrical roll spans the top of the squared pack. The hem falls in long folds below it.",
+    "views": {
+      "study": "076ed460e04b0a650e55da648015f9f1c70eb254685bb7a1d426b4486438966c",
+      "side": "8b71fc346aa17b5a46ca431e9f7054e97b16481ec3970e7909bd559ce23a1b30",
+      "rear": "891c3e63b3101928524a0134473a1dfeee8dd563af8a0517993a95ee2f72bdcc",
+      "combat": "53a8ff8d9a313e2b248d89cff98976d9f9d946f49ac2c310a22cf8bc76a44b21"
+    },
+    "sheetSha256": "ae9651740f8b5bb227088d5d6cb4ab4f1e2eac589459de91913763d13417a6fc"
+  },
+  "cast/roan_drel": {
+    "sha256": "c1c705b67748bcc4f15a593d87470b437ba5a7cb8b91fc0db44cbc103c256043",
+    "portrait": "assets/characters/npcs/reed-sisters/roan-drel-v1.png",
+    "portraitSha256": "696e8d7bd288e6eef9907618f619551ec87a23532900e958884927dcf1a53e2a",
+    "silhouette": "The raised shell brushes one ear. The other hand holds a shallow bowl beneath the cloak.",
+    "rear": "Loose rushes separate the mantle from long vertical pleats.",
+    "views": {
+      "study": "dd5f9083fc1c73817fe13ceb91a64afbc8d571d8e8dfbf205c4aa05e49a15cd0",
+      "side": "082ffc566c0601c838499d79b9d96e42ad5c7eeaf350e8f0818c6ff6719d426e",
+      "rear": "939557477ea137f9c44cf0c66f7c28ff9d98a845772ef253a2dd648120f51597",
+      "combat": "90dd8bb169091a1f1b54f1dee3b1460e674bdd77b8b9162e3a423d70434c5799"
+    },
+    "sheetSha256": "012ff912dc5ae9fbafbd27737b58581f9b494fd2cbe3836def1bc19f4d635d97"
   }
 }

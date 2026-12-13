@@ -266,25 +266,25 @@
       }
     },
     "cast/tess_fen": {
-      "model": "work/actor-drafts/cast/tess_fen/landmark-distal-torso-inset-rig.glb",
-      "sha256": "9f27224f0e07e9efbe68e327d9a02732b109ad804068b6f048836eaf73307a64",
-      "bytes": 4126624,
+      "model": "work/actor-drafts/cast/tess_fen/courtyard/model.glb",
+      "sha256": "47cd28012d89098dd3c978704bd23530f66c7d84792edb45e575b5e48c9028a3",
+      "bytes": 12144524,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "51d88adac0777c167a92cb104a37e5abebd0db9b",
+        "timestamp": 1797183064
       }
     },
     "cast/roan_drel": {
-      "model": "work/actor-drafts/cast/roan_drel/landmark-rig.glb",
-      "sha256": "882388bf4f914f5bc9135e62489467aec4877bd2bb831fc08a2e886e08b660a9",
-      "bytes": 3983288,
+      "model": "work/actor-drafts/cast/roan_drel/courtyard/model.glb",
+      "sha256": "c1c705b67748bcc4f15a593d87470b437ba5a7cb8b91fc0db44cbc103c256043",
+      "bytes": 13455468,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "51d88adac0777c167a92cb104a37e5abebd0db9b",
+        "timestamp": 1797183064
       }
     },
     "cast/orik_senn": {
@@ -6361,15 +6361,14 @@
     },
     "bestiary/foghorn_wailer": {
       "model": "work/actor-drafts/bestiary/foghorn_wailer/foghorn-wailer.glb",
-      "bytes": 8979000,
-      "sha256": "2f5e213395cf37c9e4e3f33b714336190df1ab181aa48697bbb1d61524809d7d",
+      "bytes": 8979008,
+      "sha256": "a0bcfee1402d6533622ab1045475eaca07562db1aac14f55d998bc0ff413e5ed",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "2115e766cd59af2011a656eee0b64371a5248195",
-        "timestamp": 1797110434
-      },
-      "archiveRevision": "2115e766cd59af2011a656eee0b64371a5248195"
+        "commit": "51d88adac0777c167a92cb104a37e5abebd0db9b",
+        "timestamp": 1797183064
+      }
     },
     "bestiary/hull_rasp": {
       "model": "work/actor-drafts/bestiary/hull_rasp/hull-rasp.glb",

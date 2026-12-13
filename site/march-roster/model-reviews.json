@@ -2314,17 +2314,17 @@
     "sheetSha256": "92f802e2ccda516f4df1658f11bed2deb3ede56f0c78d9211a241f4bfdfff9c6"
   },
   "bestiary/foghorn_wailer": {
-    "sha256": "2f5e213395cf37c9e4e3f33b714336190df1ab181aa48697bbb1d61524809d7d",
+    "sha256": "a0bcfee1402d6533622ab1045475eaca07562db1aac14f55d998bc0ff413e5ed",
     "portraitSha256": "d0f8057e180822d7c586fa06803adb65c14e384e332f6a4268237ffdb0b1aaf3",
-    "silhouette": "Three copper throats open in sequence. The mist reaches the far side on 48.",
-    "rear": "Pleats gather over the hood and separate into streamers that rise with the call.",
+    "silhouette": "Thin grey streamers fall past the hem beneath the three voices.",
+    "rear": "Broad folds break up the fine strands of trailing mist.",
     "views": {
-      "study": "3c2d2cb1eef8ec02006f8cad26becea8b6abe254b4adc507ec982e989e7ddc79",
-      "side": "cba4f1c472377c591980e4dd6116d144440236790d6152e36c901aa1a0da1e68",
-      "rear": "003fde729f6ea5b027e87c40250806c2e458f9fa750c90f18060633f1bea6d41",
-      "combat": "2ed36c9ff67fb293c9207cc37b8267f18be8051df827ebf26bb0c0f67c99e0a7"
+      "study": "a32b52e672272742136bf3cf616d49b85215c4423317e219781545cae7aafe6f",
+      "side": "75bb43f7516ee089af892165dd11f8b4672c7c367ffab717ad458314fc292bf1",
+      "rear": "a7b84d391c2830c116218f53b4bd599e8be035f6f08d1eff8372716f71edafd3",
+      "combat": "109d3bae95363bddf2de86fb0a95ea2bac413e56e353297258b1e14621fd1120"
     },
-    "sheetSha256": "ea4e86aabe0cfb8ea9d2ef8e1133718c8a2d6792d975c3b46edf0fc19b3b4779"
+    "sheetSha256": "7cf0cb4737ea631f9870918f4bc252253aaa0c480c0e2bd5cbc0a8923097334a"
   },
   "bestiary/hull_rasp": {
     "sha256": "9668766475cf578dbaee8074f3da9ee4bb460c10f56764e8391a3a1840440d8f",

@@ -966,3 +966,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Pall Mole](../../../docs/animation/pall-mole.gif) | pallmole.py | Head and Selvedge.1.5 |
 | [Vesca Shortcloth](../../../docs/animation/vesca-shortcloth.gif) | vesca.py | Head and Tip |
+
+### The listening bank
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Tess Fen](../../../docs/animation/tess-fen.gif) | tessfen.py | Head and Spade |
+| [Roan Drel](../../../docs/animation/roan-drel.gif) | roandrel.py | Head and Conch |

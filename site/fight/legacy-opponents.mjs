@@ -504,6 +504,16 @@ export const legacyProfiles={
     move:[54, 2.57, 0, 3.20, 'She gathers the cloth in her lap. Step aside when both hands rise.', .50],
     recovery:1.08
   },
+  tess_fen:{
+    group:'cast',name:'Tess Fen',region:'Dunmire',
+    move:[44, 2.38, 0, 2.17, 'Tess lowers the case and raises her spade. Step aside before the burial stones rise.', .64],
+    recovery:1.06
+  },
+  roan_drel:{
+    group:'cast',name:'Roan Drel',region:'Dunmire',
+    move:[52, 2.72, 0, 2.18, 'Watch the bowl while Roan listens to the shell. Dodge the current when he tips it.', .74],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

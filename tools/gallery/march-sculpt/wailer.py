@@ -257,21 +257,23 @@ grid(57, 101, shroud, rear)
 for i in range(93):
     v = i / 93
     start = r(0.01, 0.37)
-    end = r(0.771, 1)
+    end = r(0.649, 0.969) if i % 7 else 1.0
 
     def strand(u):
         t = start + (end - start) * u
         a = tau * v
-        scale = 0.171 * u + 0.052 * sin(11 * u + i)
-        return shroud(t, v + 0.013 * sin(9 * t + i))[0] + P(
+        scale = (0.15 + 0.069 * cos(i * 7.2)) * u + 0.052 * sin(11 * u + i)
+        point = shroud(t, v + 0.013 * sin(9 * t + i))[0] + P(
             scale * cos(a) - 0.277 * u * u,
             scale * sin(a) - 0.204 * u * u,
-            0.041 * sin(u * 12 + i),
+            0.041 * sin(u * 12 + i) - (0.135 * u**5 if i % 7 == 0 else 0),
         )
+        point.z = max(0.024, point.z)
+        return point
 
     tatters(
         strand,
-        r(0.021, 0.117),
+        r(0.014, 0.069) if i % 3 else r(0.093, 0.143),
         lambda t: blend("Shroud", start + (end - start) * t, 6),
         rng.choice([pall, front, rear, vapor]),
         i,

@@ -540,6 +540,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-pall-mole.jpg) · [Player views](yard-pall-mole-players.jpg)
 
+## The listening bank
+
+[Tess Fen](animation/tess-fen.gif) · The case dips as the spade rises. Move off the line of stones before frame 44.
+
+[Roan Drel](animation/roan-drel.gif) · Watch the lip of the basin while Roan listens to the shell. The current reaches you on frame 52.
+
+[Impact frames](yard-tess-fen.jpg) · [Player views](yard-tess-fen-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
