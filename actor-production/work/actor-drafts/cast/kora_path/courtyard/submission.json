@@ -1,0 +1,13 @@
+{
+  "sha256": "8932ff61ce01f87075c9c6970ca5b9d9eb2f0e5d13f37c68c1b999f4bc0fd44a",
+  "portrait": "assets/characters/npcs/unwritten-roads/kora-path-v1.png",
+  "portraitSha256": "f257425ae55b22e0bee9ea83b9b54ff8afd80c6720009d7a866184554fe5b741",
+  "silhouette": "The surveyor carries a long pointed staff beside the folded front panels of a grey coat.",
+  "rear": "Rolled maps fan out above the leather pack. A striped measure hangs loose beside it.",
+  "views": {
+    "study": "e8b6887d5bf1fe1b9fa050a8b3a101e5427f14c189d11f396dd783ca30bd2046",
+    "side": "5d4476ebcd830fe0bb707b7c3a35ff0e9b41be80b81a95bf8fc2ba02204a85a3",
+    "rear": "bd601cc3dd6696e81d661c5f30e1860bab9c228a61c0891b841572cf501cd394",
+    "combat": "d958c2dfa8399505feb7c90d8a36a0eec03787b96d11c210ff97acecb30d2e3b"
+  }
+}

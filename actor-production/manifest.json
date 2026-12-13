@@ -47257,6 +47257,42 @@
     "work/actor-drafts/register/kaia_whet/courtyard/submission.json": {
       "bytes": 722,
       "sha256": "2f284f9912aaa185d72f42da11ad482d2ea7e831cfffbd5fe672fc2ea863a7ef"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/model.glb": {
+      "bytes": 13615088,
+      "sha256": "8932ff61ce01f87075c9c6970ca5b9d9eb2f0e5d13f37c68c1b999f4bc0fd44a"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/review.json": {
+      "bytes": 309,
+      "sha256": "3a76da07f8b5aa75030fc97dafa08f729d26d46fd6e4834babb530a954eb95e9"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "2ee290a240f8704fe5117b242302cb06debf8a252eee0aa3a4cab34391988249"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/clips.json": {
+      "bytes": 754,
+      "sha256": "caffe67baf57f23987d9dce192aba4c7b3e8bd2c243357eab5c74bdfb1662394"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/front.webp": {
+      "bytes": 53694,
+      "sha256": "e8b6887d5bf1fe1b9fa050a8b3a101e5427f14c189d11f396dd783ca30bd2046"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/side.webp": {
+      "bytes": 45882,
+      "sha256": "5d4476ebcd830fe0bb707b7c3a35ff0e9b41be80b81a95bf8fc2ba02204a85a3"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/rear.webp": {
+      "bytes": 47842,
+      "sha256": "bd601cc3dd6696e81d661c5f30e1860bab9c228a61c0891b841572cf501cd394"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/combat.webp": {
+      "bytes": 55852,
+      "sha256": "d958c2dfa8399505feb7c90d8a36a0eec03787b96d11c210ff97acecb30d2e3b"
+    },
+    "work/actor-drafts/cast/kora_path/courtyard/submission.json": {
+      "bytes": 790,
+      "sha256": "f360ff4aa73caadf28612a1eb0c5c76109ae7b4cf081086d7e8e686413313fdb"
     }
   }
 }
