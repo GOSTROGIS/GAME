@@ -788,6 +788,23 @@ export const fittings=new Map([
       {id:'shut',name:'Deadbolts',hp:6,damage:6,speed:-0.143,weight:13}
     ]}
   ]}],
+  ['vesca_shortcloth',{name:'Vesca Shortcloth',file:'vesca-gear.glb',center:[0,1.55,.14],span:1.79,slots:[
+    {key:'head',label:'Halo',items:[
+      {id:'bare',name:'Iron comb'},
+      {id:'bobbin',name:'Shroud bobbin',hp:4,speed:0.134,weight:3},
+      {id:'hours',name:'Hourglass finial',hp:11,damage:2,speed:-0.086,weight:10}
+    ]},
+    {key:'shoulders',label:'Knees',items:[
+      {id:'mantle',name:'Mourning veils'},
+      {id:'roses',name:'Blackwork roses',hp:9,damage:1,speed:0.122,weight:8},
+      {id:'frame',name:'Grave frames',hp:24,damage:1,speed:-0.169,weight:24}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Frayed sleeves'},
+      {id:'thread',name:'Linen winding',hp:2,damage:3,speed:0.061,weight:3},
+      {id:'measure',name:'Folding rules',hp:5,damage:6,speed:-0.129,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

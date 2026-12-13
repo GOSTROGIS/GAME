@@ -144,6 +144,10 @@ test('register citizens, rolling companions and trained bosses use separate grow
     }
   }
   assert(hasBeastVariants('register/ferry_pike'));
+  assert.equal(battleStats('register/pall_mole').anatomy.form,'mole');
+  assert(hasBeastVariants('register/pall_mole'));
+  assert.equal(battleStats('register/vesca_shortcloth',{tier:4}).level,41);
+  assert(!hasBeastVariants('register/vesca_shortcloth'));
   assert.equal(battleStats('register/jamb_lizard').anatomy.form,'brassLizard');
   assert(hasBeastVariants('register/jamb_lizard'));
   assert.equal(battleStats('register/the_lodger_in_brass',{tier:4}).level,41);

@@ -493,6 +493,17 @@ export const legacyProfiles={
     move:[51, 2.39, 0, 3.28, 'He draws the finials to his chest. Dodge to either side as the doorposts swing up.', .62],
     recovery:1.08
   },
+  pall_mole:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Pall Mole',region:'Hearthmere',
+    move:[44, 2.98, 0, 1.30, 'Watch the ridge of linen. When it stops moving, slip sideways before the head breaks through.', .56],
+    recovery:.66
+  },
+  vesca_shortcloth:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Vesca Shortcloth',region:'Hearthmere',
+    training:{vigor:2,endurance:2,dexterity:2,resolve:1,focus:3},
+    move:[54, 2.57, 0, 3.20, 'She gathers the cloth in her lap. Step aside when both hands rise.', .50],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

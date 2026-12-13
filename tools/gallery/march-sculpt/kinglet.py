@@ -610,6 +610,48 @@ for j in range(3):
             tailweight(t),
             rng.choice([bone, umber, ash]),
         )
+    # The three unlaid ends separate into small kinks of tarred hemp.
+    for k in range(18):
+        t0 = r(0.889, 0.989)
+        p = strand(t0)
+        q = strand(1)
+        sweep = P(r(-0.136, 0.156), r(0.041, 0.184), r(-0.039, 0.149))
+        bend = P(r(-0.046, 0.046), 0, r(-0.03, 0.05))
+        tube(
+            lambda t: path([p, q + bend * 0.31, q + sweep * 0.52 + bend, q + sweep], t),
+            lambda t: (0.008 if k % 4 == 0 else 0.004) * (1 - 0.91 * t),
+            lambda t: tailweight(min(1, t0 + (1 - t0) * 3 * t)),
+            rng.choice([ash, umber, bone]),
+            16,
+            5,
+        )
+# Fibres pulled from the lashings cling to the wet ridge of the spine.
+for i in range(9):
+    t0 = r(0.34, 0.665)
+    v = r(0.115, 0.38)
+    rise = r(0.038, 0.087)
+    length = r(0.104, 0.278)
+    kink = r(-0.05, 0.061)
+    twist = r(3.8, 9.2)
+    for k in range(3):
+
+        def loose(t):
+            root = coat(t0 - length * t, v + kink * sin(t * twist + i) + k * 0.004)[0]
+            return root + Z * (
+                rise * sin(pi * t) ** 1.24
+                - 0.009
+                + 0.026 * t
+                + 0.022 * t * sin(i + twist * t)
+            )
+
+        tube(
+            loose,
+            lambda t: (0.0049 - k * 0.0012) * (1 - 0.87 * t),
+            lambda t: spine_weight(t0 - length * t),
+            [bone if i % 2 else ash, umber, ash][k],
+            17,
+            5,
+        )
 for j in [0, 0.21, 0.423, 0.671]:
 
     def wrap(t):

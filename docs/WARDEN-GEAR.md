@@ -346,6 +346,12 @@ Edda sees a light in each little house on the Lodger’s doorposts. Neither hous
 
 ![The Lodger in Brass in both sets from the front and back, attacking and moving](lodger-gear.jpg)
 
+### [Vesca Shortcloth](https://gostrogis.github.io/GAME/fight/?player=vesca_shortcloth&opponent=knucklelatch)
+
+Aurel measures out the last handspan by touch. Vesca winds it around her comb, one turn for every hour the buried woman spends writing her name. The bobbin, roses and linen add 15 health and 4 damage at 14 load. The hourglass, frames and rules weigh 46.
+
+![Vesca Shortcloth in both sets from the front and back, attacking and moving](vesca-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

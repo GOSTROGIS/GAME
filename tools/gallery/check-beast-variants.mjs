@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        pall_mole:['Muzzle skin','Eye fold','Coffin lettering','Maw','Eye glint','Nose rays','Sensitive ridges','Velvet gloves','Dark guard hairs','Digging claws','Horn lamellae','Worn ivory','Funeral linen','Linen weft'],
         jamb_lizard:['Brass hinges','Gilt pin','Dark seams','Umber','Jet','Topaz','Catchlight'],
         snow_bellwether:['Frost','Clear ice','Frost wool','Clouded ice','Wet fur','Blind pearl','Maw','Rose hide','Ear','Snout','Eye glint','Black horn','Dulled bronze','Struck brass','Bell metal','Melted gold','Bitumen','Shed snow'],
         gallows_peacock:['Dulled bronze','Struck brass','Hollow crown','Witness','Mercury','Glass flare','First peck','Last light','Iria sleeve','Bleached bone','Chalk','Horn','Bitumen','Cardinal eye','Jet','Eye glint','Old blood'],

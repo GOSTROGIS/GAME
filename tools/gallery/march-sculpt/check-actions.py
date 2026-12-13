@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "vesca_shortcloth": (108, 58, 99, 26, 103, 79),
+    "pall_mole": (96, 38, 84, 24, 78, 68),
     "the_lodger_in_brass": (104, 50, 92, 24, 102, 76),
     "jamb_lizard": (99, 32, 76, 19, 81, 69),
     "iva_pell": (121, 48, 90, 28, 97, 81),
@@ -352,6 +354,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "vesca_shortcloth",
+    "pall_mole",
     "the_lodger_in_brass",
     "jamb_lizard",
     "iva_pell",
@@ -1356,6 +1360,70 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "vesca_shortcloth":
+
+        def pall_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        for suffix in (".-1", ".1"):
+            grip = np.linalg.inv(pall_track("Kerchief")) @ pall_track("Hand" + suffix)
+            assert np.abs(grip - grip[0]).max() < 0.00001
+            raised = pall_track("Knee" + suffix)[:, 2, 3]
+            assert (raised > pall_track("Head")[:, 2, 3]).all()
+            chain = pall_track("Chain" + suffix)
+            hoop = pall_track("Halo")
+            s = int(suffix[1:])
+            contact = np.array([126 * s / 540, 71 / 540, 1088 / 540, 1])
+            bead = chain @ np.linalg.inv(chain[0]) @ contact
+            ring = hoop @ np.linalg.inv(hoop[0]) @ contact
+            assert np.abs(bead - ring).max() < 0.00001
+        if name == "Attack":
+            tip = pall_track("Tip")
+            edge = (
+                tip
+                @ np.linalg.inv(tip[0])
+                @ np.array([-33 / 540, -404 / 540, 59 / 540, 1])
+            )
+            assert np.argmin(edge[:, 1]) == 54
+            assert np.linalg.norm(edge[54, :3] - [-0.00955, -1.44039, 0.53775]) < 0.002
+
+    if actor == "pall_mole":
+
+        def mole(k):
+            return np.array([f[k] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for fore in (True, False):
+                n = ("Arm" if fore else "Leg") + f".{s}"
+                chain = np.stack(
+                    [
+                        mole(k)[:, :3, 3]
+                        for k in (
+                            "Chest" if fore else "Root",
+                            n,
+                            n + ".Lower",
+                            n + ".Foot",
+                        )
+                    ]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+                if name == "Attack" and not fore:
+                    assert np.ptp(chain[-1], axis=0).max() < 1e-4
+            if name == "Attack":
+                cloth = mole(f"Selvedge.{s}.5")[:, :3, 3]
+                assert np.ptp(cloth[30:37], axis=0).max() < 1e-4
+                assert cloth[30, 2] > 0.63 and cloth[30, 1] < -1.93
+                assert cloth[45, 0] * s > 0.37 and cloth[45, 2] < 0.42
+        if name == "Attack":
+            nose = mole("Snout")[:, :3, 3]
+            assert nose[30, 2] < 0.24 and nose[30, 1] > -1.31
+            assert (
+                abs(nose[44, 0]) < 0.001 and nose[44, 1] < -2.17 and nose[44, 2] > 0.92
+            )
 
     if actor == "the_lodger_in_brass":
 

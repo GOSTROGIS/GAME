@@ -532,6 +532,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-jamb-lizard.jpg) · [Player views](yard-jamb-lizard-players.jpg)
 
+## A handspan of linen
+
+[Pall Mole](animation/pall-mole.gif) · The cloth bunches over its nose. Leave the ridge before the mole rises on frame 44.
+
+[Vesca Shortcloth](animation/vesca-shortcloth.gif) · Both hands lift the strip of shroud. Step aside before frame 54.
+
+[Impact frames](yard-pall-mole.jpg) · [Player views](yard-pall-mole-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

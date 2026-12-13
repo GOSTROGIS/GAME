@@ -959,3 +959,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Jamb Lizard](../../../docs/animation/jamb-lizard.gif) | jamb.py | Head and Tail.15 |
 | [The Lodger in Brass](../../../docs/animation/the-lodger-in-brass.gif) | lodger.py | Head and Post.1 |
+
+### A handspan of linen
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Pall Mole](../../../docs/animation/pall-mole.gif) | pallmole.py | Head and Selvedge.1.5 |
+| [Vesca Shortcloth](../../../docs/animation/vesca-shortcloth.gif) | vesca.py | Head and Tip |

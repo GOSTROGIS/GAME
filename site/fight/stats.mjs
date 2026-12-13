@@ -64,6 +64,9 @@ const fieldForms = {
   // The thin body carries square brass scales. Hinged toes keep
   // the lizard nimble, but its flat tail has little weight.
   brassLizard:'jamb_lizard',
+  // Broad shoulders drive the head upward. Powerful digging arms
+  // give it a strong burst, but velvet offers no armour.
+  mole:'pall_mole',
   // The stone font fused to her hips resists stagger but slows each step.
   font:'mother_ossua',
   // Marsh reeds replace every bone. They flex under a blow, but the
@@ -125,6 +128,7 @@ rate('grub',3,3,-1,5);
 rate('hexapod',3,0,2,3);
 rate('bellwether',3,1,1,4);
 rate('brassLizard',-2,3,2,-1);
+rate('mole',1,0,1,3);
 rate('font',4,2,-2,3);
 rate('reeds',-1,2,1,-1);
 rate('braced',4,2,-1,3);

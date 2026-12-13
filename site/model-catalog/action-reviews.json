@@ -1454,5 +1454,33 @@
       "combat": "2d849253a8659a10d583ce9dea315451e07aca12f6e80a6a2f6afce505486882"
     },
     "sheetSha256": "d9dd7942d86d01a857c01318b4161046e084dff347c836ed0ea76be761a27ce1"
+  },
+  "register/pall_mole": {
+    "sha256": "9295dc31b41b32d9c3322849e93da0aa1654b0c8d4e44297e7f59f1747860e8f",
+    "portrait": "site/factions/ninth_hour/pall_mole.png",
+    "portraitSha256": "47d0393237bf707ca958996a8825514a5756c57e8bf54cfec77f3d9ff393c0c0",
+    "silhouette": "The pink rays spread over a hole in the unravelling linen, between two rows of curved claws.",
+    "rear": "Pale guard hairs break the outline of the rump and gather above the heels.",
+    "views": {
+      "study": "f2c395f11b6c8ec91634aaa47dfe37f7e83d8ae8cd382d83d9a2a3b3d6420b25",
+      "side": "63434a611c481d1826158a62ccb7b833c4a246e6b1aca2e160be39e303c228d0",
+      "rear": "15e8c1eec3dfcccc7680d19dfba3ee7a16ae0935ac6f5d5973539e71ff578497",
+      "combat": "a0fd73388d9526d5f5ce5bdb2cadeac56e6009ae591196556af57a50e85a03ef"
+    },
+    "sheetSha256": "e517431992fbc71d7d9991ea08feafc36795d31d39444928a3a9ad5760300cf6"
+  },
+  "register/vesca_shortcloth": {
+    "sha256": "9808915d096b40ae30ed10f8b174e994c25fdd69789a5a3fc69912692bd24b38",
+    "portrait": "site/factions/ninth_hour/vesca_shortcloth.png",
+    "portraitSha256": "233b8822c8e23bc67d9c41fec173ceb9dc3f1ac3cbb03273db9afb8f999f04e6",
+    "silhouette": "The hands crease the shroud below a three-tiered ruff. Two knees rise past the iron halo.",
+    "rear": "The halo hangs above a strand of lace and a pale train between the black drapes.",
+    "views": {
+      "study": "e65cac5976cb739688a3abe8e432db0976df4beca13b388a447d82878547c751",
+      "side": "3962b107cab55b2c4cff8b1949681a00ae636e92ba5d9757a8a6fdd1bc7e2910",
+      "rear": "52b89841b859dc327a2c8c71fc4a1b0ea54262ea236ebdbccb79ef5401ca3deb",
+      "combat": "31501528fce29c202b5d8dc6f1618d17da83b0ffa959732744cf5666357bad4b"
+    },
+    "sheetSha256": "291a2ee905b9b9a47d68a113c5418f8532a7e4de652ccd5bf35072e3718f7090"
   }
 }

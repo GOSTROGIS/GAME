@@ -1,5 +1,5 @@
 {
-  "revision": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+  "revision": "51d88adac0777c167a92cb104a37e5abebd0db9b",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -6196,15 +6196,14 @@
     },
     "bestiary/rope_rat_kinglet": {
       "model": "work/actor-drafts/bestiary/rope_rat_kinglet/rope-rat-kinglet.glb",
-      "bytes": 10435932,
-      "sha256": "2c11ae9ff01b3dd452ec265d0e86263d73b8929ac393263a68ec5a55707ac083",
+      "bytes": 10953364,
+      "sha256": "f697f4f1804bf46fe0d55c2cc430ba57083cd53ed353a64cdd64994efcec6ca0",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
-        "timestamp": 1797108910
-      },
-      "archiveRevision": "7a30ade90e6381c2f8ce83730e3172ca63b447a8"
+        "commit": "51d88adac0777c167a92cb104a37e5abebd0db9b",
+        "timestamp": 1797183064
+      }
     },
     "bestiary/ballast_brawler": {
       "model": "work/actor-drafts/bestiary/ballast_brawler/ballast-brawler.glb",
@@ -7189,6 +7188,28 @@
       "studio": {
         "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
         "timestamp": 1797182234
+      }
+    },
+    "register/pall_mole": {
+      "model": "work/actor-drafts/register/pall_mole/courtyard/model.glb",
+      "sha256": "9295dc31b41b32d9c3322849e93da0aa1654b0c8d4e44297e7f59f1747860e8f",
+      "bytes": 12454332,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "51d88adac0777c167a92cb104a37e5abebd0db9b",
+        "timestamp": 1797183064
+      }
+    },
+    "register/vesca_shortcloth": {
+      "model": "work/actor-drafts/register/vesca_shortcloth/courtyard/model.glb",
+      "sha256": "9808915d096b40ae30ed10f8b174e994c25fdd69789a5a3fc69912692bd24b38",
+      "bytes": 16049200,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "51d88adac0777c167a92cb104a37e5abebd0db9b",
+        "timestamp": 1797183064
       }
     }
   }

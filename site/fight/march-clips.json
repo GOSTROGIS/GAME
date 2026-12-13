@@ -1011,7 +1011,7 @@
       "Yield": 30
     }
   },
-  "2c11ae9ff01b3dd452ec265d0e86263d73b8929ac393263a68ec5a55707ac083": {
+  "f697f4f1804bf46fe0d55c2cc430ba57083cd53ed353a64cdd64994efcec6ca0": {
     "key": "bestiary/rope_rat_kinglet",
     "frames": {
       "Idle": 96,
@@ -3431,6 +3431,17 @@
       "Yield": 81
     }
   },
+  "9295dc31b41b32d9c3322849e93da0aa1654b0c8d4e44297e7f59f1747860e8f": {
+    "key": "register/pall_mole",
+    "frames": {
+      "Idle": 96,
+      "Move": 38,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 78,
+      "Yield": 68
+    }
+  },
   "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe": {
     "key": "register/rasp_snail",
     "frames": {
@@ -3539,6 +3550,17 @@
       "Hit": 21,
       "Victory": 104,
       "Yield": 84
+    }
+  },
+  "9808915d096b40ae30ed10f8b174e994c25fdd69789a5a3fc69912692bd24b38": {
+    "key": "register/vesca_shortcloth",
+    "frames": {
+      "Idle": 108,
+      "Move": 58,
+      "Attack": 99,
+      "Hit": 26,
+      "Victory": 103,
+      "Yield": 79
     }
   },
   "911c54598b59f44b9dfc694a0b12d9761a648fb5034eef03a96d805c3c64d619": {
