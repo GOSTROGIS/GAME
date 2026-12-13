@@ -12,6 +12,14 @@
 <body>
 <header><a href="../">THE HOLLOW MARCH</a><a href="../models/">Model archive ↗</a></header>
 <main>
+  <nav id="routes" aria-label="Choose a duel or dungeon">
+    <button type="button" data-route="">Free duel</button>
+  </nav>
+  <section id="trail" hidden>
+    <div><span class="kicker" id="land"></span><h2 id="room"></h2></div>
+    <p id="story"></p>
+    <div><ol id="steps" aria-label="Floors"></ol><small id="record-route"></small></div>
+  </section>
   <div class="heading">
     <div class="title"><span class="kicker">HEARTHMERE / COMBAT STUDY</span><h1>The Sill Yard</h1></div>
     <div class="preparation">
@@ -54,7 +62,7 @@
       <div><label id="foe-name" for="crab">Knucklelatch</label><progress id="crab" max="115" value="115"></progress><small id="phase"></small><small id="crab-v">115 / 115</small></div>
     </div>
     <div id="banner">
-      <span class="kicker">PRACTICE ENCOUNTER</span><h2 id="title">Hold the yard</h2>
+      <span class="kicker">FREE DUEL</span><h2 id="title">Hold the yard</h2>
       <p id="brief">Watch the hinge claw. Step aside when the ground turns amber, then close in during recovery.</p>
       <button id="start" disabled>Loading fighters…</button>
     </div>

@@ -1,0 +1,128 @@
+// Every floor is a full Yard encounter. Floor numbers double as mastery depths,
+// so preserve route IDs and order across content updates.
+function route(id,name,region,lore,hazard,stages){
+  const floors=stages.map(([opponent,name,lore],i)=>({
+    opponent,name,lore,region,tier:i+1,hazard
+  }));
+  return {id,name,region,lore,floors};
+}
+
+export const dungeons=[
+  route('reed-tithe','The Reed Tithe','Dunmire',
+    'Sister Sile lost a patient at the sluice. The ferryman still collects a fare for the empty seat.',
+    'Bog gas blooms underfoot. Leave the red pool before it bursts.',[
+      ['ferry_pike','The Empty Seat','A coin in the pike’s cheek bears the date of tomorrow’s crossing.'],
+      ['rush_loom_spider','The Sail Loft','A strand of wet silk runs through the holes left by a stolen page.'],
+      ['drowned_deacon','Choir Below Water','Each fish in the halo carries one letter from the discharge book.'],
+      ['mother_of_reeds','The First Bundle','The Mother keeps the page rolled inside her oldest rib. It bears the seal of Hollow Abbey.']
+    ]),
+  route('silent-index','The Silent Index','Hollow Abbey',
+    'The page arrived blank. Hold it to a bell and the names come back, one peal at a time.',
+    'Two bells strike the same spot. Stay clear for the wider echo.',[
+      ['lacquer_centipede','Binding Room','A hundred lacquer feet have walked the missing line into the wax.'],
+      ['pew_rail_ram','Aisle of Witnesses','The pews are cut from the ferry that brought the first fever upriver.'],
+      ['gatewarden_nhal','The Unlit Door','Nhal’s key casts a shadow of its own. It points beneath the travelling ward.'],
+      ['abbot_of_exact_words','The Last Clause','Between the Abbot’s teeth lies the order to send every discharged name to the Kiln.']
+    ]),
+  route('second-fever','The Second Fever','Smothered Kiln',
+    'Vesper hears a patient calling from a cold hearth. His name is the last on the Abbey’s list.',
+    'A line of grates flares. Cross the red row before ignition.',[
+      ['hearthworm','The Empty Chair','Under the chair a child has drawn the house as it stood before the fever.'],
+      ['sump_ox','The Glass Drain','A strip of Sile’s sleeve floats in the horn. The patient has stitched his name into its hem.'],
+      ['hush_ape','Listening Gallery','Each footfall wakes the voice beneath the floorboards. Vesper knows the voice now.'],
+      ['vathriel','The Answering Bell','The prince opens his second mouth. The patient asks Vesper to strike his name from the book.']
+    ])
+];
+
+const prefix='hollow-march:expeditions:v1:';
+
+// A checkpoint identifies the next floor. Completing a route opens a new
+// circuit, while mastery retains first-clear records across all circuits.
+export function createExpeditions(storage){
+  const records=new Map();
+  const attempts=new WeakMap();
+  function status(playerId,id){
+    const dungeon=dungeons.find(route=>route.id===id);
+    if(!dungeon)return null;
+    const key=prefix+playerId+':'+id;
+    if(!records.has(key)){
+      let data,saved=true;
+      try{
+        data=JSON.parse((storage??globalThis.localStorage).getItem(key));
+      }catch{saved=false;}
+      const depth=Number.isInteger(data?.depth)&&data.depth>=1&&data.depth<=dungeon.floors.length?data.depth:1;
+      const clears=Number.isSafeInteger(data?.clears)&&data.clears>=0?data.clears:0;
+      records.set(key,{depth,clears,saved});
+    }
+    const record=records.get(key);
+    return {...record,dungeon,floor:dungeon.floors[record.depth-1]};
+  }
+
+  function prepare(world,id,custom){
+    const state=status(world.playerId,id);
+    if(!state||attempts.has(world))return world;
+    const {depth,floor,clears}=state;
+    // A changed selector or stale load must never credit a different encounter.
+    if(world.opponent!==floor.opponent||world.enemy.stats.tier!==floor.tier)return world;
+    world.region=floor.region;
+    world.dungeon=id;
+    world.depth=depth;
+    attempts.set(world,{playerId:world.playerId,id,depth,clears,custom,timer:4.5-.45*depth,wave:0});
+    return world;
+  }
+
+  function finish(world){
+    const attempt=attempts.get(world);
+    if(!attempt||world.phase!=='won')return '';
+    attempts.delete(world);
+    const {playerId,id,depth,clears,custom}=attempt;
+    if(custom)return 'Practice · Checkpoint unchanged';
+    const state=status(playerId,id);
+    if(state.depth!==depth||state.clears!==clears||world.playerId!==playerId||
+      world.opponent!==state.floor.opponent||world.dungeon!==id||world.depth!==depth)return '';
+    const final=depth===state.dungeon.floors.length;
+    const next={depth:final?1:depth+1,clears:final?Math.min(Number.MAX_SAFE_INTEGER,clears+1):clears};
+    const key=prefix+playerId+':'+id;
+    let saved=true;
+    try{
+      (storage??globalThis.localStorage).setItem(key,JSON.stringify(next));
+    }catch{saved=false;}
+    records.set(key,{...next,saved});
+    const result=final?state.dungeon.name+' cleared ×'+next.clears:'Next · '+state.dungeon.floors[depth].name;
+    return result+(saved?'':' · Session only');
+  }
+
+  // Use the same red seals, hit checks, resistances, guard and dodge windows
+  // as boss rites. The target is recorded once, including for delayed echoes.
+  function tick(world,dt){
+    const attempt=attempts.get(world);
+    if(!attempt||world.phase!=='playing')return;
+    attempt.timer-=dt;
+    if(attempt.timer>0)return;
+    const {depth,id}=attempt;
+    attempt.timer+=7-.65*depth;
+    const {x,z}=world.player;
+    const damage=6+depth*2;
+    function seal(x,z,radius,duration){
+      world.sigils.push({x,z,radius,duration,remaining:duration,damage,hostile:true});
+    }
+    if(id==='reed-tithe'){
+      seal(x,z,1.1+.21*depth,1.9-.1*depth);
+    }else if(id==='silent-index'){
+      seal(x,z,.86,1.3);
+      seal(x,z,1.32+.16*depth,2.3);
+    }else{
+      // Alternate rows with columns. Keep the centres one diameter apart
+      // so touching two neighbouring grates cannot double the burn.
+      const vertical=attempt.wave++%2===0;
+      const radius=.76+.045*depth;
+      const span=vertical?2.8:4.6;
+      const count=Math.ceil(span/radius);
+      for(let i=0;i<count;i++){
+        const offset=(i-(count-1)/2)*(2*radius+.02);
+        seal(vertical?x:offset,vertical?offset:z,radius,1.8-.08*depth);
+      }
+    }
+  }
+  return {status,prepare,finish,tick};
+}

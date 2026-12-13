@@ -1,0 +1,169 @@
+import { AnimationClip, Quaternion, QuaternionKeyframeTrack, Vector3 } from 'three';
+import { fighters } from './encounter.mjs';
+import { beastAnatomy } from './stats.mjs';
+import { disciplines } from './disciplines.mjs';
+
+// Angles are in the animal’s frame. Positive pitch bows the head, positive
+// roll raises the right wing. GLTFLoader strips Blender's dots from bone names.
+const fliers=new Set(['bird','crow','heron','crane','moth','cicada','wasp','bat','ray']);
+const horns=new Set(['stag','ram','ibex','bellwether','bison','boar']);
+const coils=new Set(['eel','snake','adder','worm','lamprey','leech','centipede']);
+const claws=new Set(['crab','mantis','scorpion','spider']);
+const casters=new Set(['wraith','hexapod','font','reeds','rope','bastion','relic','golem','paired']);
+// Measured on low-slung skins. The jamb lizard’s tail alone spans
+// several body heights, so even a small turn at its base travels far.
+const clearance={
+  jamb_lizard:.38,rip_current_eel:.28,razorwing_moth:.29,copper_pipe_crawler:.3,
+  surf_scraper:.35,shale_pincer:.45,grainshell:.45,choir_cicada:.46,
+  rattle_husk:.48,oathstone_boar:.5
+};
+const up=new Vector3(0,1,0);
+const rad=Math.PI/180;
+
+function bind(model,yaw,form){
+  model.updateMatrixWorld(true);
+  const facing=new Quaternion().setFromAxisAngle(up,yaw*rad);
+  const bones=[], supports=new Set(), bindings=new Map();
+  model.traverse(b=>{
+    if(!b.isBone)return;
+    bones.push(b);
+    // Some chest and shoulder joints also carry the forelegs.
+    if(/foot|hoof|leg|thigh|shin|tarsus|walk|paw|pad/i.test(b.name))
+      for(let p=b;p?.isBone;p=p.parent)supports.add(p);
+  });
+  for(const bone of bones){
+    if(supports.has(bone))continue;
+    const n=bone.name.toLowerCase();
+    const pos=bone.getWorldPosition(new Vector3()).applyQuaternion(facing.clone().invert());
+    const side=Math.sign(pos.x)||1;
+    let part;
+    if(n==='head')part='head';
+    else if(/^(neck|neck0|nape)$/.test(n))part='neck';
+    else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
+    else if(/^(ear|fang|mandible|jaw|gill|hook)-?1$/.test(n))part='flap';
+    else if(fliers.has(form)&&(/^(forewing|wing)(-?1[0]?|l|r)$/.test(n)||
+      (form==='ray'&&/^shoulder-?1$/.test(n))||
+      (form==='moth'&&/^fan-?10$/.test(n))))part='wing';
+    else if(claws.has(form)&&/^(hingearm|fararm|pincer|(palp|arm|palm)-?1)$/.test(n))part='claw';
+    else if(casters.has(form)&&/^(arm|arm[01]0|(arm|shoulder)-?1)$/.test(n))part='arm';
+    else if(/^(halo|bell|chimes|grate|lantern|clapper|spindle|loom|sting|crown)$/.test(n))part='focus';
+    else if(/^(tail|tail0|abdomen|gaster)$/.test(n))part='tail';
+    else if(/^(tendril|veil|pipe)-?\d+$/.test(n))part='fringe';
+    else continue;
+    // Conjugate the authored pitch/yaw/roll into the joint's parent space.
+    // This keeps a mirrored wing and a forwards-pointing neck independent of
+    // Blender bone roll and the mesh’s original angle on the turntable.
+    const basis=bone.parent.getWorldQuaternion(new Quaternion()).invert().multiply(facing);
+    bindings.set(bone.name+'.quaternion',{part,side,rest:bone.quaternion,basis,inverse:basis.clone().invert()});
+  }
+  return bindings;
+}
+
+// Each wave eases into and out of its extremum. Peaks fall on frame 12 of
+// 24, with an earlier draw and a delayed rebound for the trailing joints.
+function wave(t,start,peak,end){
+  if(t<=start||t>=end)return 0;
+  const u=t<=peak?(t-start)/(peak-start):(end-t)/(end-peak);
+  return u*u*(3-2*u);
+}
+function motion(name,body,t,{part,side:s}){
+  const {form,mass}=body;
+  const wind=wave(t,0,1/3,.5),hit=wave(t,1/3,.5,2/3);
+  const echo=wave(t,.5,2/3,1),breath=.5-.5*Math.cos(2*Math.PI*t);
+  let pitch,turn,spread,bite,reach;
+  switch(name){
+    case 'Guard':
+      pitch=(horns.has(form)?18:coils.has(form)?-12:12)+3*breath;
+      turn=3*breath;
+      spread=-18+4*breath;
+      bite=0;
+      reach=18+4*breath;
+      break;
+    case 'Crush':
+      // The native lunge supplies travel, footfalls and any leaps. More
+      // massive animals put their weight behind a shorter recovery arc.
+      pitch=(-10*wind+8*hit-4*echo)*(1+mass*.05);
+      turn=(horns.has(form)?3:8)*(wind-hit);
+      spread=15*wind-9*hit+5*echo;
+      bite=8*wind+3*echo;
+      reach=-9*wind+13*hit-4*echo;
+      break;
+    case 'Dart':
+      pitch=(coils.has(form)?1.25:1)*(-16*wind+13*hit-9*echo);
+      turn=9*wind-4*echo;
+      spread=23*wind-12*hit+8*echo;
+      bite=6*wind+22*hit;
+      reach=-14*wind+21*hit-7*echo;
+      break;
+    case 'Sigil':
+      pitch=9*wind-24*hit+6*echo;
+      turn=-14*wind+10*echo;
+      spread=-12*wind+30*hit-5*echo;
+      bite=14*hit;
+      reach=16*wind+41*hit+14*echo;
+      break;
+  }
+  // A long muzzle cannot bow as far as a raised neck. These animals
+  // guard sideways and spit upwards to clear the stone under the jaw.
+  if(['crocodile','brassLizard','otter','lizard','beetle'].includes(form)){
+    if(name==='Guard'){turn+=pitch*.72;pitch=-pitch*.3;}
+    if(name==='Dart'){pitch-=hit*26;bite*=.6;}
+  }
+  switch(part){
+    case 'head':return [pitch,turn,turn*.24];
+    case 'neck':return [pitch*.48,turn*.5,0];
+    case 'jaw':return [bite,0,0];
+    case 'flap':return [0,s*(bite*.6+spread*.35),s*spread*.4];
+    case 'wing':return [pitch*.25,-s*spread*.5,s*(form==='ray'?Math.abs(spread):spread)];
+    case 'claw':return [-reach*.7,-s*reach*.75,s*turn];
+    case 'arm':return [-reach,s*turn,s*spread*.65];
+    case 'focus':return [-pitch*.6,spread,turn];
+    case 'tail':return [0,turn*.6,0];
+    case 'fringe':return [pitch*.3,turn,-s*spread*.5];
+  }
+}
+
+export function beastArts(id,model,clips){
+  const body=beastAnatomy(id);
+  if(!body)return [];
+  const spec=fighters[id];
+  const idle=AnimationClip.findByName(clips,'Idle'),attack=AnimationClip.findByName(clips,'Attack');
+  const bindings=bind(model,spec.yaw??0,body.form);
+  const skills=disciplines(id),names=['Crush','Guard'];
+  if(skills.includes('ranged'))names.push('Dart');
+  if(skills.includes('magic'))names.push('Sigil');
+  const x=new Vector3(1,0,0),z=new Vector3(0,0,1);
+  const q=new Quaternion(),axis=new Quaternion();
+  return names.map(name=>{
+    const crush=name==='Crush',source=crush?attack:idle;
+    const contact=spec.impact;
+    const angle=rad*(clearance[id]??1);
+    const tracks=[];
+    const normalize=t=>t<=contact ? .5*t/contact : .5+.5*(t-contact)/(attack.duration-contact);
+    for(const track of source.tracks){
+      const b=bindings.get(track.name);
+      if(!b&&!crush)continue;
+      // Retain every source key, including discontinuities on visibility
+      // controls. Only split the timeline around the actual contact frame.
+      if(!b){
+        const copy=track.clone();
+        copy.times=track.times.map(normalize);
+        tracks.push(copy);
+        continue;
+      }
+      const times=new Set(Array.from({length:25},(_,i)=>Math.fround(i/24)));
+      if(crush)for(const t of track.times)times.add(Math.fround(normalize(t)));
+      const keys=Array.from(times).sort((a,b)=>a-b);
+      const poses=[],sample=track.createInterpolant();
+      for(const t of keys){
+        const t0=crush?(t<=.5?t*2*contact:contact+(t-.5)*2*(attack.duration-contact)):0;
+        const [pitch,turn,roll]=motion(name,body,t,b);
+        q.setFromAxisAngle(up,turn*angle).multiply(axis.setFromAxisAngle(x,pitch*angle))
+          .multiply(axis.setFromAxisAngle(z,roll*angle)).premultiply(b.basis).multiply(b.inverse)
+          .multiply(crush?axis.fromArray(sample.evaluate(t0)):b.rest).normalize().toArray(poses,poses.length);
+      }
+      tracks.push(new QuaternionKeyframeTrack(track.name,keys,poses));
+    }
+    return new AnimationClip(name,1,tracks);
+  });
+}

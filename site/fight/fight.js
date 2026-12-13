@@ -1,3 +1,7 @@
+import { createExpeditions, dungeons } from './expeditions.mjs';
+import { createScenery } from './scenery.mjs';
+import { humanArts } from './human-arts.mjs';
+import { beastArts } from './beast-arts.mjs';
 import { disciplines } from './disciplines.mjs';
 import { combatView } from './combat-view.mjs';
 import * as T from 'three';
@@ -45,12 +49,55 @@ for(const [select,options] of [[region,beastRegions],[tier,beastTiers],[playerRe
 const progression=createGrowth({onChange:refit});
 progression.select(player.value);
 const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth,getCustom:()=>progression.custom,getTier:()=>Number(tier.value)});
-const fresh=()=>({...encounter(chooser.value,{
+const journeys=createExpeditions();
+const routes=find('routes');
+let route=dungeons.find(d=>d.id===params.get('dungeon'))?.id??'';
+let checkpoint,report='',advance=false;
+let duel=[chooser.value,region.value,tier.value];
+for(const dungeon of dungeons){
+  const button=document.createElement('button');
+  button.type='button';button.dataset.route=dungeon.id;button.textContent=dungeon.name;
+  routes.append(button);
+}
+routes.addEventListener('click',event=>{
+  const button=event.target.closest('button');
+  if(!button||route===button.dataset.route)return;
+  if(!route)duel=[chooser.value,region.value,tier.value];
+  route=button.dataset.route;
+  if(!route)[chooser.value,region.value,tier.value]=duel;
+  configure();
+});
+function chooseFloor(){
+  checkpoint=journeys.status(player.value,route);
+  advance=false;report='';
+  for(const b of routes.children)b.setAttribute('aria-pressed',String(route===b.dataset.route));
+  for(const field of [chooser,region,tier])field.disabled=!!checkpoint;
+  find('trail').hidden=!checkpoint;
+  document.body.dataset.route=route;
+  find('banner').querySelector('.kicker').textContent=checkpoint?'DUNGEON ENCOUNTER':'FREE DUEL';
+  if(!checkpoint)return;
+  const {dungeon,floor,depth,clears,saved}=checkpoint;
+  chooser.value=floor.opponent;region.value=floor.region;tier.value=String(floor.tier);
+  find('land').textContent=dungeon.region+' / FLOOR '+depth+' OF '+dungeon.floors.length;
+  find('room').textContent=floor.name;
+  find('story').textContent=(depth===1?dungeon.lore+' ':'')+floor.lore;
+  find('record-route').textContent=progression.custom?'Practice · No progress':
+    (saved?'Checkpoint · ':'Session only · ')+clears+' clear'+(clears===1?'':'s');
+  find('steps').replaceChildren(...dungeon.floors.map((room,i)=>{
+    const step=document.createElement('li');
+    step.title=room.name;step.setAttribute('aria-label',room.name);
+    step.textContent=i+1<depth?'✓':i===dungeon.floors.length-1?'♛':String(i+1);
+    if(i+1===depth)step.setAttribute('aria-current','step');
+    return step;
+  }));
+}
+chooseFloor();
+const fresh=()=>journeys.prepare({...encounter(chooser.value,{
   playerId:player.value,playerTier:Number(playerTier.value),custom:progression.custom,
   skills:progression.skills,growth:progression.growth,gear:gear.bonuses(player.value,'player'),
   enemyGear:gear.bonuses(chooser.value,'enemy'),tier:Number(tier.value)
 }),region:hasBeastVariants(chooser.value)&&region.value!=='original'
-    ?region.value:opponents[chooser.value].region??'Hearthmere'});
+    ?region.value:opponents[chooser.value].region??'Hearthmere'},route,progression.custom);
 let world=fresh(),ready=false,shown='',selectFighter;
 const sound=find('sound');
 const whistle=createWhistle(sound,()=>world);
@@ -119,24 +166,29 @@ function hud(p,e){
     find(id).classList.toggle('lit',!!active);
   }
 }
-function refit(){
+function refit(configuring=false){
   whistle.stop();
+  chooseFloor();
+  const old=world.opponent;
   world=fresh();describe();clearInput();pause.hidden=true;shown='';
+  if(configuring!==true&&old!==world.opponent&&selectFighter&&ready){selectFighter();return;}
   progression.setPhase(world.phase);gear.setPhase(world.phase);
   if(ready)dialog('Hold the yard',world.enemy.stats.brief,'Enter the yard');
 }
-function configure(){
+function configure(event){
   if(world.playerId!==player.value){
     progression.select(player.value);
     try{localStorage.setItem(saveKey,player.value);}catch{}
   }
   // Training ranks and beast markings have independent meanings.
-  if(!!challengerTraining(world.opponent)!==!!challengerTraining(chooser.value)||(world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses'))tier.selectedIndex=0;
-  refit();
+  if(event?.target===chooser&&(!!challengerTraining(world.opponent)!==!!challengerTraining(chooser.value)||(world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses')))tier.selectedIndex=0;
+  refit(true);
   const url=new URL(location.href);
+  if(route)url.searchParams.set('dungeon',route);else url.searchParams.delete('dungeon');
   url.searchParams.delete('tier');
   url.searchParams.delete('training');
   for(const select of [player,chooser,playerRegion,playerTier,region,tier]){
+    if(route&&[chooser,region,tier].includes(select)){url.searchParams.delete(select.id);continue;}
     if(select!==chooser&&select!==player&&(select.parentElement.hidden||select.hidden||select.selectedIndex===0))url.searchParams.delete(select.id);
     else url.searchParams.set(select===tier?trainingKey(chooser.value):select.id,select.value);
   }
@@ -147,10 +199,16 @@ describe();
 find('brief').textContent=world.enemy.stats.brief;
 player.onchange=playerRegion.onchange=playerTier.onchange=chooser.onchange=region.onchange=tier.onchange=configure;
 function clearInput(){keys.clear();held.clear();for(const key in queued)queued[key]=false;}
-function dialog(title,brief,action){banner.hidden=false;find('title').textContent=title;find('brief').textContent=brief;start.textContent=action;if(!document.querySelector("dialog[open]")&&!start.disabled)start.focus({preventScroll:true});}
-function play(){if(!ready)return;if(world.phase!=='paused')world=fresh();world.phase='playing';whistle.start();gear.setPhase(world.phase);progression.setPhase(world.phase);clearInput();banner.hidden=true;pause.hidden=false;stage.focus();shown='';}
+function dialog(title,brief,action){
+  if(checkpoint&&title==='Hold the yard'){
+    title=checkpoint.floor.name;
+    brief=checkpoint.floor.hazard+' '+brief;
+    if(action==='Enter the yard')action='Enter floor '+checkpoint.depth;
+  }
+  banner.hidden=false;find('title').textContent=title;find('brief').textContent=brief;start.textContent=action;if(!document.querySelector("dialog[open]")&&!start.disabled)start.focus({preventScroll:true});}
+function play(){if(!ready)return;if(advance){configure();return;}if(world.phase!=='paused')world=fresh();world.phase='playing';whistle.start();gear.setPhase(world.phase);progression.setPhase(world.phase);clearInput();banner.hidden=true;pause.hidden=false;stage.focus();shown='';}
 function stop(){if(world.phase!=='playing')return;world.phase='paused';whistle.stop();clearInput();pause.hidden=true;dialog('A moment’s rest','The fight is paused.','Resume fight');}
-start.onclick=play;reset.onclick=()=>{world=fresh();play();};pause.onclick=stop;
+start.onclick=play;reset.onclick=()=>{if(advance){configure();return;}world=fresh();play();};pause.onclick=stop;
 const actions={Space:'attack',ShiftLeft:'dodge',ShiftRight:'dodge',KeyQ:'melee',KeyE:'ranged',KeyR:'magic'};
 const inputs={KeyF:'guard',ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down'};
 window.addEventListener('keydown',e=>{
@@ -201,6 +259,7 @@ async function boot(){
     stone(.6,1.1,.64,x,.45,z,0x292d2b);stone(.76,.13,.8,x,1,z,0x49463d);
     const flame=new T.Mesh(new T.OctahedronGeometry(.18),new T.MeshBasicMaterial({color:0xffcf86}));flame.scale.y=1.7;flame.position.set(x,1.26,z);scene.add(flame);
   }
+  const scenery=createScenery(scene,floor,rim);
   const arc=new T.Mesh(new T.BufferGeometry(),new T.MeshBasicMaterial({color:0xe99e4a,transparent:true,opacity:.54,depthWrite:false,side:T.DoubleSide}));
   scene.add(arc);
   // Both actors can burrow in a mirror match. The two markers share unit geometry.
@@ -343,6 +402,10 @@ async function boot(){
     const root=new T.Group(),model=g.scene;
     const mixer=new T.AnimationMixer(model),actions={};
     for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
+    if(id==='player'){
+      const extra=disciplines(name).length===3?humanArts(name,model,spec.yaw,g.animations):beastArts(name,model,g.animations);
+      for(const c of extra)actions[c.name]=mixer.clipAction(c);
+    }
     for(const n of ['Idle','Move','Attack','Hit','Victory','Yield',...(name==='bell-warden'?['Dodge']:[])]){
       if(!actions[n])throw Error('Missing '+n+' clip for '+name);
       if(spec?.frames&&Math.abs(actions[n].getClip().duration*24-spec.frames[n])>.001)
@@ -384,21 +447,28 @@ async function boot(){
     model.scale.multiplyScalar(scale);model.position.set((index?2.8:-2.8)-center.x*scale,-bounds.min.y*scale,-3.68-center.z*scale);
     scene.add(model);model.visible=false;return model;
   }));
+  const techniques={melee:'Crush',ranged:'Dart',magic:'Sigil'};
   function pose(view,a,dt){
     view.root.position.set(a.x,0,a.z);view.root.rotation.y=a.angle-(a.stats.yaw??0)*Math.PI/180;
-    if(view.actor!==a||view.version!==a.version){// Only the Warden has a dedicated dodge take. Compress a full
+    const style=a.clip==='Attack'?techniques[a.style]:null;
+    const guard=a.guarding&&a.clip==='Idle';
+    if(view.actor!==a||view.version!==a.version||view.guard!==guard){
+      view.guard=guard;
+      // Only the Warden has a dedicated dodge take. Compress a full
       // stride into the evasion window on the six-action rigs.
       const stride=a.clip==='Dodge'&&!view.actions.Dodge;
-      const act=view.actions[stride?'Move':a.clip];
+      const act=view.actions[guard?'Guard':style??(stride?'Move':a.clip)];
       if(view.previous!==act)view.previous?.fadeOut(.075);
-      act.reset().setEffectiveTimeScale(stride?act.getClip().duration/.25:1);
+      act.reset().setEffectiveTimeScale(stride?act.getClip().duration/.25:guard?.5:1);
       const once=a.clip!=='Idle'&&a.clip!=='Move';act.setLoop(once?T.LoopOnce:T.LoopRepeat,once?1:Infinity);act.clampWhenFinished=once;
       act.fadeIn(view.previous ? .075 : 0).play();view.previous=act;view.actor=a;view.version=a.version;}
     // The simulation advances through authored frames at each art's tempo.
     // Preserve real-time fades without advancing the attack twice.
     if(a.clip==='Attack'&&view.previous){
       view.previous.setEffectiveTimeScale(0);
-      view.previous.time=Math.min(a.age,view.previous.getClip().duration);
+      const {impact,attack}=a.stats;
+      const fraction=a.age<impact?.5*a.age/impact:.5+.5*(a.age-impact)/Math.max(1/60,attack-impact);
+      view.previous.time=style?Math.min(1,fraction):Math.min(a.age,view.previous.getClip().duration);
     }
     view.mixer.update(dt);
   }
@@ -421,6 +491,7 @@ async function boot(){
     controller=new AbortController();
     const {signal}=controller;
     const {opponent,playerId}=world;
+    scenery.select(checkpoint);
     ready=false;reset.disabled=start.disabled=true;
     dialog('Hold the yard',world.enemy.stats.brief,'Loading fighters…');
     try{
@@ -454,7 +525,7 @@ async function boot(){
     // Leave the arena still under either modal. Slider input and the
     // wardrobe preview should not compete with two animated fighters.
     if(ready&&(gear.open||progression.open)){requestAnimationFrame(frame);return;}
-    if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);for(const key in queued)queued[key]=false;acc-=1/60;}}
+    if(world.phase==='playing'){acc+=dt;while(acc>=1/60){journeys.tick(world,1/60);step(world,input(),1/60);for(const key in queued)queued[key]=false;acc-=1/60;}}
     else acc=0;
     whistle.update();
     const p=world.player,e=world.enemy,paused=world.phase==='paused';
@@ -528,6 +599,7 @@ async function boot(){
     enemyLanding(e);playerLanding(p);
     arc.visible=!e.landing&&!e.stats.halfWidth&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';
     arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
+    scenery.update(animationStep);
     drawCombat(world);
     hud(p,e);
     const heard=e.stats.circle?.lockAt;
@@ -538,7 +610,10 @@ async function boot(){
     const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':((e.stats.cone||e.stats.splitOffset)&&e.clip==='Attack'&&!e.hitDone)||lane.visible||arc.visible||e.landing&&!e.hitDone?warning:seal?'Leave the red seal':world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
     if(world.phase==='won'&&awarded!==world){
-      awarded=world;marks=progression.award(world.opponent,world);showArts();
+      awarded=world;marks=progression.award(world.opponent,world);
+      report=journeys.finish(world);
+      advance=!!report&&!progression.custom;
+      showArts();
     }
     outcomeTime=ended?outcomeTime+elapsed:0;
     const duration=Math.max(1.5,(p.stats.frames?.[p.clip]??0)/24,(e.stats.frames?.[e.clip]??0)/24);
@@ -548,7 +623,8 @@ async function boot(){
     if(ended&&outcomeTime>=duration&&shown!==world.phase){
       shown=world.phase;clearInput();
       const loss=holy?'The last light falls':e.stats.key?p.stats.name+' yields':'The hinge closes';
-      dialog(world.phase==='won'?'The yard is yours':loss,world.phase==='won'?e.stats.name+' yields.'+(marks?' You earned '+marks+' marks.':'')+' '+progression.summary:e.stats.brief,'Fight again');
+      const next=advance?(world.depth===checkpoint.dungeon.floors.length?'Begin another descent':'Continue to floor '+(world.depth+1)):'Fight again';
+      dialog(world.phase==='won'?(world.dungeon?'Floor cleared':'The yard is yours'):loss,world.phase==='won'?e.stats.name+' yields.'+(marks?' You earned '+marks+' marks.':'')+' '+progression.summary+(report?' · '+report:''):e.stats.brief,next);
     }
     stage.dataset.player=world.playerId;stage.dataset.playerClip=p.clip;
     stage.dataset.playerMotion=hero?.previous?.getClip().name??'';

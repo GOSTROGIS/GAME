@@ -21,7 +21,7 @@ Every humanoid can reach 999 in melee, ranged and magic. Beast skills follow the
 
 The blue bar holds 100 casting focus. Land melee hits to restore eight, or move or rest to restore five per second. At two thirds health, bosses start marking the ground. Watch for paired flanks, a delayed echo, a circle around the boss or a mark underfoot. At one third, an extra seal cuts off an escape route. The shrinking inner ring counts down to impact.
 
-A win splits a single XP pool by actual damage, excluding overkill. A first kill adds 50% of base XP and discovering a region adds 25%. Training, tier and bosses increase the base. For example, a first win over an untrained tier-one foe in an undiscovered region is worth 175 XP. Each skill multiplies its own damage by 1 + log₁₀(rank) / 6. Earning rank 2 costs 100 XP. The [mastery module](../site/fight/mastery.mjs) stores lifetime XP and can track first clears by dungeon and depth when supplied by a future dungeon. The Yard itself has no dungeon floors.
+A win splits a single XP pool by actual damage, excluding overkill. A first kill adds 50% of base XP and discovering a region adds 25%. Training, tier and bosses increase the base. For example, a first win over an untrained tier-one foe in an undiscovered region is worth 175 XP. Each skill multiplies its own damage by 1 + log₁₀(rank) / 6. Earning rank 2 costs 100 XP. The [mastery module](../site/fight/mastery.mjs) stores lifetime XP and tracks first clears by dungeon and depth on [three expeditions](YARD-EXPEDITIONS.md).
 
 ## Shared attributes
 
