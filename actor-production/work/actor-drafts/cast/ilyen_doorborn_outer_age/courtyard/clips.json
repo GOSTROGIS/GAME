@@ -1,0 +1,20 @@
+{
+  "sha256": "13dd57d37b967610998bfe3ad907f39ac58be30aa3555ed524715fe1dd387861",
+  "joint": "Lintel",
+  "bones": 27,
+  "meshes": 15,
+  "animationClips": 6,
+  "sampledVertices": 43761,
+  "movedVertices": 24,
+  "peakTravelInModelDiagonals": 0.012669760498216071,
+  "changedPixels": 45,
+  "modelPixels": 6886,
+  "stats": {
+    "Attack": 7807,
+    "Hit": 5867,
+    "Idle": 2726,
+    "Move": 7505,
+    "Victory": 3559,
+    "Yield": 7701
+  }
+}

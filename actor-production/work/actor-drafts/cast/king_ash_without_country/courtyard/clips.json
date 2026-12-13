@@ -1,0 +1,20 @@
+{
+  "sha256": "32d523278720d8f1bbf0dd8640123a66c1f101afaa42329748e7f5be13dbb304",
+  "joint": "Chair1",
+  "bones": 30,
+  "meshes": 20,
+  "animationClips": 6,
+  "sampledVertices": 76745,
+  "movedVertices": 1208,
+  "peakTravelInModelDiagonals": 0.019514119597479195,
+  "changedPixels": 322,
+  "modelPixels": 5633,
+  "stats": {
+    "Attack": 5441,
+    "Hit": 5080,
+    "Idle": 4106,
+    "Move": 6064,
+    "Victory": 4783,
+    "Yield": 5514
+  }
+}
