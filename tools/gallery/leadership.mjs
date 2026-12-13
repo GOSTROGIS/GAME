@@ -45,7 +45,7 @@ const testimony = {
     'Istel sold her cabin fittings to pay the crew who sank her boat. They gave her a length of the public chain for a belt. The bell tongue they hauled up calls for [drowned_pilots] whenever it touches a link. In the salt pane of [glass_witnesses] she saw the matching bell and a man beating on the inside with his fists.'],
 
   glass_witnesses: ['stellan_kay', 'First witness under glass',
-    'Stellan’s silent reflection won him the deciding seat in cases where both sides had sworn to the same lie. The man behind the pane tapped out the caravan distress call on the day [brine_caravan] brought his empty wagon in. Stellan tapped back. Each reply widens the crack by a nail’s breadth. He has moved the bench outside and stayed to take the last statement.'],
+    'Stellan’s silent reflection won him the deciding seat in cases where both sides had sworn to the same lie. The man behind the pane tapped out the caravan distress call on the day [brine_caravan] brought his empty wagon in. Stellan tapped back. Each reply widens the crack by a nail’s breadth. He has moved the bench outside and stayed to take the last statement. Through the crack he can see [black_signal] lifting a hand for silence. His own hand rises with hers.'],
   brine_caravan: ['garth_mora', 'Master of the noon train',
     'Garth won the lead by bringing seven wagons home in a whiteout to the sound of one loose axle. He can still hear it turning under the private cistern of [white_wells]. The wagon that went silent carried the winter ration for [bitter_guard]. He has ordered the train to turn back and pay the driver’s wife a full share for every day the wheel still turns.'],
   white_wells: ['vesta_sill', 'Keeper of the common depth',
@@ -65,11 +65,16 @@ const testimony = {
   grave_tithe: ['sera_dusk', 'Marshal of the letter cart',
     'Sera lets the bearers dismiss her at any crossroads by setting down their end of the cart. They nearly did when she traded the memory of a debtor’s face for the fare on two mismatched shoes. In one shoe she found a commission for a wedding ring. She wants [cinder_compact] to finish it while she still remembers the size of the hand.'],
   cinder_compact: ['orik_senn', 'Master of the cold furnace',
-    'Orik inherited a cupboard full of orders from the dead. The first was for two rings cut from one bell. He delivered one to [cinder_vigil] and kept the other locked in the royal furnace until a porter let it out for a breath. Now [ash_porters] wants him to identify six workers by the mark the same ring has left on each hand.'],
+    'Orik inherited a cupboard full of orders from the dead. The first was for two rings cut from one bell. He delivered one to [cinder_vigil] and kept the other locked in the royal furnace until a porter let it out for a breath. Now [ash_porters] wants him to identify six workers by the mark the same ring has left on each hand. He gave the old casting mould to [brass_ward] in payment for their care.'],
   ash_porters: ['mirla_seton', 'First basket through the gate',
     'Mirla carries the oldest passenger first. Her crew remember the day she lifted a child and felt a lifetime settle on her shoulders. The six workers weigh exactly as much together as that old woman did. She has asked [cinder_vigil] to lend her a wedding quilt for a seventh passenger, the one whose voice comes from the empty basket on the return journey.'],
   cinder_vigil: ['luthra_sift', 'Bride of the night watch',
     'The sleepers chose Luthra because she could wake them by pulling a single thread of her quilt. Each night [ninth_hour] speaks her wedding vows through the crack and waits for the answering promise. She has worked a new line into the hem in the tiny stitches taught her by [penny_mourners]. If she must take him, she takes every soul in his keeping too.'],
+
+  brass_ward: ['dravik_soot', 'First fitter',
+    'Dravik held the furnace door open for six men. When [ash_porters] brought the empty basket back he heard his own voice calling from it. He left a hand in the door and came home with the basket. The six elected him at their bedsides. He spent the fee from [cinder_compact] on brass and cast a little of the old bell into each new wrist so the men could feel the shift change. His own arm was a gift from [black_signal]. It fits him badly. Every night it writes out a ward full of names while his good hand fights to hold the paper still. Eira has shown him where the borrowed tune misses a beat. In that instant he can put down the wrench.'],
+  black_signal: ['nyx_vey', 'Conductor of the Black Signal',
+    'Nyx began as an interpreter for people trapped behind the salt. She could read a plea through a fingertip laid against the pane. When [glass_witnesses] answered a distress call, she felt the hand on the other side answer too. She kept the passage open and sold the first seat beside it to a man who wanted to feel his debtor beg. Now a crown of living nerves lets her conduct the whole theatre. She offered [ninth_hour] twenty willing signatures in exchange for the voices of the Saints. The six brass wrists obey her, but the seventh patient still knows how to refuse. She can make [brass_ward] write his name. She cannot make him finish his song.'],
 };
 
 export function readLeadership(registers, cast) {

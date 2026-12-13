@@ -11202,5 +11202,783 @@
         "story": "He walks backward at the end of the line to give the choir an audience."
       }
     ]
+  },
+  {
+    "id": "brass_ward",
+    "name": "The Rivet Hospice",
+    "region": "Cinderward",
+    "opening": "Six workers came out of the royal furnace with the same burn on the same hand. The fitters made each a different hand in brass. At the ninth stroke all six began to write.",
+    "secret": "The wet ink shows twenty signatures from the missing discharge roll. A seventh hand signed for the work. It belongs to Dravik Soot, who lost it in the rescue.",
+    "thread": "black_signal",
+    "mark": "M24 16H40V23L46 28V45H18V28L24 23ZM24 34A8 8 0 1 1 40 34A8 8 0 1 1 24 34ZM32 34L37 29M28 12V16M36 12V16M26 45V51H38V45",
+    "members": [
+      {
+        "id": "dravik_soot",
+        "name": "Dravik Soot",
+        "role": "First fitter",
+        "look": "Clouded brass goggles, a boiler strapped to a scarred back, a long piston arm and a wrench as tall as a child",
+        "story": "His missing hand used to drum a little tune when his wife combed his hair. Last night the wrench tapped it out against the boiler while he slept."
+      },
+      {
+        "id": "avice_quoin",
+        "name": "Avice Quoin",
+        "role": "Admissions clerk",
+        "look": "A hinged brass jaw and a queue of green ribbons",
+        "story": "She asks each arrival which hand they used to sign with. Three men held up the same hand from different beds."
+      },
+      {
+        "id": "hesk_runnel",
+        "name": "Hesk Runnel",
+        "role": "Boiler tender",
+        "look": "A tin collar powdered with red scale",
+        "story": "When the boiler began to sigh in its sleep he pulled his hammock up beside it. The sigh comes a moment before any pressure shows on the dial."
+      },
+      {
+        "id": "linny_ternock",
+        "name": "Linny Ternock",
+        "role": "Sleeve tailor",
+        "look": "Seven chalk fingers on a black wool apron",
+        "story": "She leaves room in every sleeve for the day the arm comes home. One customer has begun to fill it out."
+      },
+      {
+        "id": "bardel_pith",
+        "name": "Bardel Pith",
+        "role": "Limb porter",
+        "look": "A padded yoke with one velvet hook",
+        "story": "He is carrying a miner’s legs back to the mountain so they can learn the slope before the man tries them."
+      },
+      {
+        "id": "marrit_anvil",
+        "name": "Marrit Anvil",
+        "role": "Socket maker",
+        "look": "A red band of scar tissue above each elbow",
+        "story": "She threw her best mould into the canal when a stranger ordered fifty right hands in her size."
+      },
+      {
+        "id": "tove_brail",
+        "name": "Tove Brail",
+        "role": "Night listener",
+        "look": "A saucer of blue enamel cupped to her ear",
+        "story": "Tove hears a darkroom full of people taking turns to breathe. One counts in the old furnace dialect."
+      },
+      {
+        "id": "iskar_fettle",
+        "name": "Iskar Fettle",
+        "role": "Wrench bearer",
+        "look": "A leather sling worn shiny down the spine",
+        "story": "He carried Dravik’s wrench through a winter of empty shifts. Now it rocks his cradle whenever a child cries across the yard."
+      },
+      {
+        "id": "una_tillot",
+        "name": "Una Tillot",
+        "role": "Cold ward sister",
+        "look": "A silver thimble in the hollow of her throat",
+        "story": "She chills the drinking cups in snow. Only at the seventh place does the water come to a boil."
+      },
+      {
+        "id": "clem_arbour",
+        "name": "Clem Arbour",
+        "role": "Bed carpenter",
+        "look": "Oak curls caught in a leather cheek patch",
+        "story": "He carved the bedposts to show the view from home. The sixth patient asked him to put a door in the sky."
+      },
+      {
+        "id": "rozel_hook",
+        "name": "Rozel Hook",
+        "role": "Foundry midwife",
+        "look": "Frosted spectacles on a chain of milk teeth",
+        "story": "She keeps newborns away from the pipes until they have cried in their own voices. Her grandson went straight to a whistle."
+      },
+      {
+        "id": "gann_orlop",
+        "name": "Gann Orlop",
+        "role": "Wheelchair runner",
+        "look": "Two broad wheels banded in sailcloth",
+        "story": "He knows which cobbles jar a tender stump. He can cross Cinderward in the dark by the complaints of one old captain."
+      },
+      {
+        "id": "adra_pinch",
+        "name": "Adra Pinch",
+        "role": "Gauge painter",
+        "look": "Amber pupils behind a lens ground flat on one side",
+        "story": "She painted a violet line beyond the last number for a pressure she felt in her teeth. The needle reaches it at dusk."
+      },
+      {
+        "id": "yorn_brisk",
+        "name": "Yorn Brisk",
+        "role": "Coal steward",
+        "look": "An iron shovel in place of his left palm",
+        "story": "He trades the hottest lumps for letters from the workers’ families, then burns the envelopes to keep the ward warm."
+      },
+      {
+        "id": "pella_lusk",
+        "name": "Pella Lusk",
+        "role": "Ash bath keeper",
+        "look": "Black crescents under pale fingernails",
+        "story": "She found six signet impressions in the sifted ash. None of the bathers could afford a ring."
+      },
+      {
+        "id": "borun_cleat",
+        "name": "Borun Cleat",
+        "role": "Crutch turner",
+        "look": "A cherrywood shin with a hoop of copper",
+        "story": "He has cut a notch for every stair to his daughter’s house. There is a new one each time he visits."
+      },
+      {
+        "id": "tessil_vint",
+        "name": "Tessil Vint",
+        "role": "Breath counter",
+        "look": "A double row of white knots on a red cord",
+        "story": "She counts for two beds at once. On quiet nights a third rhythm unties the knots from the other end."
+      },
+      {
+        "id": "haldo_spur",
+        "name": "Haldo Spur",
+        "role": "Millwright",
+        "look": "A rusted wheel turns slowly at his hip",
+        "story": "He stopped the mill for a funeral and heard the dead man finish the verse they had started over breakfast."
+      },
+      {
+        "id": "enna_cavil",
+        "name": "Enna Cavil",
+        "role": "Rivet sorter",
+        "look": "A magnet sewn into the heel of each glove",
+        "story": "She draws the iron teeth out of the wash before anyone sees how many patients have begun to bite their sleeves."
+      },
+      {
+        "id": "marn_fulley",
+        "name": "Marn Fulley",
+        "role": "Ward bellows",
+        "look": "A canvas chest patched with a flour sack",
+        "story": "He can hold one note from matins to the soup bell. The fever ward sleeps best when he sings a little flat."
+      },
+      {
+        "id": "judda_rill",
+        "name": "Judda Rill",
+        "role": "Canal ferrier",
+        "look": "A bronze ankle stained by green water",
+        "story": "She brings the workers over one at a time. The weight on her return fare has been climbing since the furnace opened."
+      },
+      {
+        "id": "greve_shuck",
+        "name": "Greve Shuck",
+        "role": "Piston examiner",
+        "look": "A lacquered eye beneath a nest of split pins",
+        "story": "The maker’s plate inside Dravik’s elbow bears the name of a woman who never worked a day in Cinderward."
+      },
+      {
+        "id": "nera_blint",
+        "name": "Nera Blint",
+        "role": "Hinge nurse",
+        "look": "Thin white gloves dotted with black oil",
+        "story": "She nurses stiff joints by dealing cards. Her worst patient has started cheating with the hand he cannot feel."
+      },
+      {
+        "id": "silas_breckle",
+        "name": "Silas Breckle",
+        "role": "Tea boiler",
+        "look": "Three dented kettles slung from a copper belt",
+        "story": "He knows who has gone back to work by the cups left full. Six went cold together and six men still sat at the table."
+      },
+      {
+        "id": "ketha_darn",
+        "name": "Ketha Darn",
+        "role": "Palm embroiderer",
+        "look": "A brass thumb pierced for blue thread",
+        "story": "She stitches the lines of old palms onto the new leather. A court witness recognised his own future in a stranger’s glove."
+      },
+      {
+        "id": "davin_soot",
+        "name": "Davin Soot",
+        "role": "Visitor at the rail",
+        "look": "A small brass key in the split of his lower lip",
+        "story": "His father once swore never to sign a fitting order for a child. Davin came of age yesterday and still cannot make him do it."
+      },
+      {
+        "id": "roan_whitlock",
+        "name": "Roan Whitlock",
+        "role": "Chapel attendant",
+        "look": "A black veil wired clear of a turning cheek gear",
+        "story": "She asks the congregation to pray with their eyes open so that anyone moving against their will can be seen."
+      },
+      {
+        "id": "mina_plumb",
+        "name": "Mina Plumb",
+        "role": "Balance teacher",
+        "look": "A weight of polished lead at each wrist",
+        "story": "She teaches new legs to catch a fall. Six men in the practice hall leaned toward the same distant light."
+      },
+      {
+        "id": "cair_vossel",
+        "name": "Cair Vossel",
+        "role": "Lamp trimmer",
+        "look": "A half moon of smoke across his brow",
+        "story": "He covered the lamp with a blue bottle and a patient felt rain. Through a red bottle the whole ward stood up."
+      },
+      {
+        "id": "edith_rowk",
+        "name": "Edith Rowk",
+        "role": "Sheet keeper",
+        "look": "Hot linen folded over a porcelain forearm",
+        "story": "She embroidered the beds by number. In the wash the seventh sheet takes the colour of every fever it has covered."
+      },
+      {
+        "id": "rook_lintel",
+        "name": "Rook Lintel",
+        "role": "Door warden",
+        "look": "A square shoulder plate scratched by passing chairs",
+        "story": "He lets old hands in after closing. Last night a pair came alone, dragging a petition down the steps."
+      },
+      {
+        "id": "fara_strain",
+        "name": "Fara Strain",
+        "role": "Pipe singer",
+        "look": "A throat of concertina folds beneath a white scarf",
+        "story": "She can sing a little air down the pipes and have it back in harmony. One night the second singer begged her to leave a gap."
+      },
+      {
+        "id": "ullo_fenwick",
+        "name": "Ullo Fenwick",
+        "role": "Furnace survivor",
+        "look": "A wedding band burnt into a clenched fist",
+        "story": "He remembers carrying five other men on his back. His wife believes him because the scars match their boot soles."
+      },
+      {
+        "id": "brena_skive",
+        "name": "Brena Skive",
+        "role": "Leather dresser",
+        "look": "A row of tiny buckles up a shaved scalp",
+        "story": "She saves the softest hide for the places where a new leg rubs. Dravik keeps sending his back with a stranger’s blisters."
+      },
+      {
+        "id": "talbert_wim",
+        "name": "Talbert Wim",
+        "role": "Pension advocate",
+        "look": "A minister’s wig and two feet of different metals",
+        "story": "He won a pension for the part of a woman still clocking in at the mill. The mill wants her other half to pay rent."
+      },
+      {
+        "id": "olma_dredge",
+        "name": "Olma Dredge",
+        "role": "Intake diver",
+        "look": "Copper fins folded up her calves",
+        "story": "She went under for a lost wedding band and found a bell rope running straight down through the silt."
+      },
+      {
+        "id": "jorren_fath",
+        "name": "Jorren Fath",
+        "role": "Carriage fitter",
+        "look": "A broad waxed moustache and a leather chest brace",
+        "story": "He fashioned a wheeled bed for the longest road home. The wheels keep turning east toward the salt."
+      },
+      {
+        "id": "viola_drest",
+        "name": "Viola Drest",
+        "role": "Soot reader",
+        "look": "Black tears above a strip of white gauze",
+        "story": "She reads the soot on each lung plate before cleaning it. The last one carried a clear view of a window full of stars."
+      },
+      {
+        "id": "harro_dint",
+        "name": "Harro Dint",
+        "role": "Tin hand model",
+        "look": "Finger joints chased with dancing birds",
+        "story": "He earns a penny for each hand he shakes at market. He paid it all back when his fingers began taking rings."
+      },
+      {
+        "id": "sevra_huck",
+        "name": "Sevra Huck",
+        "role": "Laundry porter",
+        "look": "A red kettle scar and a load of steaming shifts",
+        "story": "She heard the seventh passenger speaking inside the empty basket. It knew the rude name her sister once gave a magistrate."
+      },
+      {
+        "id": "emmet_loose",
+        "name": "Emmet Loose",
+        "role": "Workshop cook",
+        "look": "A stove door in a heavy apron of mail",
+        "story": "He warms a loaf on the way to the ward. One crust always bears the thumbprint of the clerk who denied him flour."
+      },
+      {
+        "id": "lisbet_pry",
+        "name": "Lisbet Pry",
+        "role": "Goggle grinder",
+        "look": "Three glass circles nested over an empty socket",
+        "story": "She can see the violet current in Dravik’s lens even when it lies on her bench. It points to a crack in the eastern wall."
+      },
+      {
+        "id": "kobb_ferrule",
+        "name": "Kobb Ferrule",
+        "role": "Heat collector",
+        "look": "A pack of hammered flasks and a scalded ear",
+        "story": "He buys the last warmth from the furnaces each evening. A porter paid him double to leave one kiln cold."
+      },
+      {
+        "id": "idra_copper",
+        "name": "Idra Copper",
+        "role": "Ward mapmaker",
+        "look": "A chalked floor plan across a broad hinged fan",
+        "story": "She cannot fit the seventh bed on the plan without drawing one wall through another. The join falls under the governor’s chair."
+      },
+      {
+        "id": "hugh_oxbow",
+        "name": "Hugh Oxbow",
+        "role": "Salt courier",
+        "look": "A salt crust on the seams of his riding coat",
+        "story": "He took a crate of trial hands into the Waste and came back with six signed receipts. Each bore a different print of the same thumb."
+      },
+      {
+        "id": "dessa_gilt",
+        "name": "Dessa Gilt",
+        "role": "Varnish tester",
+        "look": "A shining black tongue and a gold tooth",
+        "story": "She can taste the false brass brought in by the noon train. It leaves a word on her tongue that takes a day to say."
+      },
+      {
+        "id": "yan_tallowby",
+        "name": "Yan Tallowby",
+        "role": "Convalescent dancer",
+        "look": "A bronze foot with a bell at the heel",
+        "story": "His first dance was for a patient whose eyes were bandaged. Now she knows him by the moment the bell leaves the floor."
+      },
+      {
+        "id": "meris_leach",
+        "name": "Meris Leach",
+        "role": "Wage clerk",
+        "look": "A pencil stump pressed behind a metal ear",
+        "story": "She has traced the money for the new ward to a salary paid out to the empty basket at Ember Gate."
+      },
+      {
+        "id": "fennel_dole",
+        "name": "Fennel Dole",
+        "role": "Linen mask maker",
+        "look": "A washable face with a stitched smile",
+        "story": "He gives each patient two expressions to choose from. A woman from the salt court asked what it cost to buy them all."
+      },
+      {
+        "id": "quillan_reese",
+        "name": "Quillan Reese",
+        "role": "Fine spring maker",
+        "look": "A brass locket beating against his throat",
+        "story": "He hid a piece of the old shift whistle inside Dravik’s arm. It sounds only when the arm is pulling against its owner."
+      },
+      {
+        "id": "bette_undershaw",
+        "name": "Bette Undershaw",
+        "role": "Discharge witness",
+        "look": "A palm of plain wood with a single line of ink",
+        "story": "She stands beside each departing patient until they can open the street door themselves. One has been standing there for a year."
+      },
+      {
+        "id": "dorrin_sluice",
+        "name": "Dorrin Sluice",
+        "role": "Overflow keeper",
+        "look": "A dripping hat and a coat patched in lead",
+        "story": "The sump began to answer the ward bell in a woman’s voice. He gave it his own name and has been waiting to hear what it does with it."
+      },
+      {
+        "id": "eira_soot",
+        "name": "Eira Soot",
+        "role": "Retired seamstress",
+        "look": "A tortoiseshell comb tucked into a grey braid",
+        "story": "She has counted every beat of the tune Dravik plays for her. The copy coming through his arm always leaves out the pause for a kiss."
+      },
+      {
+        "id": "venn_arkwright",
+        "name": "Venn Arkwright",
+        "role": "Keeper of the quiet bed",
+        "look": "A coat quilted with the felt from old piano keys",
+        "story": "He sits with the patient no one can see. On the night of the stolen roll a hand reached out of the blanket and took his own."
+      }
+    ]
+  },
+  {
+    "id": "black_signal",
+    "name": "The Black Signal",
+    "region": "Mirror-Salt Waste",
+    "opening": "In the theatre behind the cracked salt pane a ribbon of cyan light brings in the touch of a hundred distant hands. A second ribbon carries the audience’s commands back in a flash of fuchsia.",
+    "secret": "The price of a seat is a single heartbeat. Nyx has collected enough to keep the seventh patient alive through a thousand performances. Each ends with a hand in Cinderward signing away another night.",
+    "thread": "brass_ward",
+    "mark": "M19 25L15 14L26 21L32 10L38 21L49 14L45 25M18 28V41L32 54L46 41V28ZM10 35H23L27 30L32 43L37 30L41 35H54",
+    "members": [
+      {
+        "id": "nyx_vey",
+        "name": "Nyx Vey",
+        "role": "Conductor of the Black Signal",
+        "look": "A slit in a black face, a radiant crown of cyan and fuchsia nerves, a blade of singing light",
+        "story": "She keeps the sound of her first prisoner saying no in a loop behind her teeth. It is the only part of his voice she never learned to imitate."
+      },
+      {
+        "id": "vexen_orris",
+        "name": "Vexen Orris",
+        "role": "Choir of one",
+        "look": "A fan of little pink mouths under a glass chin",
+        "story": "He performed a funeral in all seven voices of the bereaved. The mourners sat through it in perfect silence, feeling their own lips move against the glass."
+      },
+      {
+        "id": "sethra_flux",
+        "name": "Sethra Flux",
+        "role": "Keeper of the first pulse",
+        "look": "Two cyan bands revolve around her empty rib cage",
+        "story": "She keeps the city’s first heartbeat in a vial and makes prisoners take turns missing it."
+      },
+      {
+        "id": "cyr_malvek",
+        "name": "Cyr Malvek",
+        "role": "Mirror bailiff",
+        "look": "A violet grille across a face of polished jet",
+        "story": "He makes the accused face a salt pane until their reflections confess. He takes the reflection home and leaves the body to serve the sentence."
+      },
+      {
+        "id": "vira_axil",
+        "name": "Vira Axil",
+        "role": "Master of borrowed hands",
+        "look": "Six black fingers on each long wrist",
+        "story": "She conducts a string quartet with the hands of debtors in Cinderward. Each mistake costs the players a memory of home."
+      },
+      {
+        "id": "iven_coil",
+        "name": "Iven Coil",
+        "role": "Confessor of the lower gallery",
+        "look": "A white priest’s collar lit from beneath in pink",
+        "story": "He keeps a mouthful of other people’s last words for weddings. He likes to see which guests recognise the speaker."
+      },
+      {
+        "id": "sable_trine",
+        "name": "Sable Trine",
+        "role": "Keeper of the blue return",
+        "look": "A crown of three cold arcs and an unblinking eye",
+        "story": "She can taste rain on a dozen tongues at once. For a month she let the hospice feel it while the cisterns ran dry."
+      },
+      {
+        "id": "orxa_null",
+        "name": "Orxa Null",
+        "role": "Surgeon of echoes",
+        "look": "A dark gap between her painted lips and the light of her teeth",
+        "story": "She takes the pain out of a scream and leaves it in a familiar song. Her patients find out which one on the road home."
+      },
+      {
+        "id": "brenz_gloam",
+        "name": "Brenz Gloam",
+        "role": "Late bell tuner",
+        "look": "A crescent of smoked glass lodged behind one ear",
+        "story": "He delays the ninth stroke by the length of a prayer. His sister has been trying to reach the last word since winter."
+      },
+      {
+        "id": "zella_krait",
+        "name": "Zella Krait",
+        "role": "Dancer in the wire",
+        "look": "Long fuchsia joints and slippers of black salt",
+        "story": "She rehearses on an empty stage while six injured workers stumble in time behind a locked door in Cinderward."
+      },
+      {
+        "id": "drex_vanta",
+        "name": "Drex Vanta",
+        "role": "Gate of the black stair",
+        "look": "A tall lacquered mask with two blue notches",
+        "story": "He allows the captives to count the stairs on the way out. At the hundredth he quietly returns the sensation of the first step."
+      },
+      {
+        "id": "loxley_nix",
+        "name": "Loxley Nix",
+        "role": "Cage singer",
+        "look": "A violet throat in a cage of ivory ribs",
+        "story": "He teaches the caged voices to beg in pairs. Their families can afford to ransom only one."
+      },
+      {
+        "id": "asta_splice",
+        "name": "Asta Splice",
+        "role": "Bride of the false dawn",
+        "look": "A veil of charged filaments falling through her shoulders",
+        "story": "She invited the widows to watch the sunrise in the glass. Each sees a different man walking toward her across the salt."
+      },
+      {
+        "id": "yevra_glass",
+        "name": "Yevra Glass",
+        "role": "Seam witness",
+        "look": "A silver fracture crossing both eyes",
+        "story": "She heard a wagoner tap for help from the other side. She traced the rhythm on her wrist and sold it to Nyx as a dance."
+      },
+      {
+        "id": "odinel_vossik",
+        "name": "Odinel Vossik",
+        "role": "Attendant of the still hour",
+        "look": "A single pink hand circles a black dial in his chest",
+        "story": "He holds an hour open for inspection. Sometimes he keeps the people inside a little longer to see which of them turns on the rest."
+      },
+      {
+        "id": "xara_kett",
+        "name": "Xara Kett",
+        "role": "Caller of names",
+        "look": "A cyan halo cut into twenty narrow wedges",
+        "story": "She reads the stolen signatures in the voices of the Saints. The last voice always answers before she calls."
+      },
+      {
+        "id": "daim_sever",
+        "name": "Daim Sever",
+        "role": "Salt theatre impresario",
+        "look": "A high black coat with a luminous magenta lining",
+        "story": "His best seats look out through the eyes of a man in a cell. He charges extra when the man’s family comes to visit."
+      },
+      {
+        "id": "leda_vey",
+        "name": "Leda Vey",
+        "role": "First apprentice",
+        "look": "A split black visor showing one pale living eye",
+        "story": "She still calls Nyx her elder sister. Nyx has let her keep the memory of a childhood they never shared."
+      },
+      {
+        "id": "vaust_tine",
+        "name": "Vaust Tine",
+        "role": "Carrier of the empty note",
+        "look": "A tuning fork of dark glass rising from his spine",
+        "story": "He put a silence in the middle of a street. No one could hear the families calling from behind the shutters when the carts arrived."
+      },
+      {
+        "id": "iriex_dane",
+        "name": "Iriex Dane",
+        "role": "Broker of dreams",
+        "look": "Pockets sewn shut with blue sparks",
+        "story": "He sells the same safe night to both sides of a siege. Every sleeper wakes with the knowledge of what the other side did at dawn."
+      },
+      {
+        "id": "morva_prism",
+        "name": "Morva Prism",
+        "role": "Prison portraitist",
+        "look": "A smoky lens in place of her lower face",
+        "story": "She paints prisoners as they would have aged in freedom. The likeness goes to the family each spring."
+      },
+      {
+        "id": "kest_voro",
+        "name": "Kest Voro",
+        "role": "Taster of sparks",
+        "look": "Pink teeth visible through a clear black jaw",
+        "story": "She can tell which ward a cry came from. Her favourite is the room where a new leg first takes weight."
+      },
+      {
+        "id": "tavian_slate",
+        "name": "Tavian Slate",
+        "role": "Rector of the borrowed choir",
+        "look": "Two extra shadows with bright edges",
+        "story": "His choristers must hold a note until their shadows run out of breath. One shadow has begun singing the old furnace songs."
+      },
+      {
+        "id": "syrin_olt",
+        "name": "Syrin Olt",
+        "role": "Matron of the return",
+        "look": "A high collar of cyan needles and a mirrored bib",
+        "story": "She gives each prisoner one pleasant sensation on the eve of judgement. Years afterward a warm loaf can still bring them to their knees."
+      },
+      {
+        "id": "bexel_vane",
+        "name": "Bexel Vane",
+        "role": "Glassway toll keeper",
+        "look": "A lacquered thumb the colour of hot wire",
+        "story": "He asks for one moment of attention at the crossing. He keeps it for the next time the traveller needs to recognise a friend."
+      },
+      {
+        "id": "maeva_hush",
+        "name": "Maeva Hush",
+        "role": "Mother of the listening room",
+        "look": "A black hood full of tiny blue lights",
+        "story": "She rocks the chairs in the empty nursery. On the other shore every parent awake at that hour feels a child slipping from their arms."
+      },
+      {
+        "id": "ursa_drail",
+        "name": "Ursa Drail",
+        "role": "Fuchsia marshal",
+        "look": "A red line of light bisecting a heavy obsidian breastplate",
+        "story": "She made the prisoners raise their own hands to vote for her. The one man who resisted became the first exhibit in her parade."
+      },
+      {
+        "id": "hazen_giltwire",
+        "name": "Hazen Giltwire",
+        "role": "Pulse engraver",
+        "look": "A thin violet signature circles each nail",
+        "story": "He engraved the rhythm of a porter’s grief on six brass rings. A seventh lies inside the furnace, too hot to collect."
+      },
+      {
+        "id": "nox_ardel",
+        "name": "Nox Ardel",
+        "role": "Custodian of the pink tide",
+        "look": "A robe trailing motionless waves of light",
+        "story": "He sends commands out on the fuchsia tide. At dawn he bathes in the cyan wash that brings the consequences back."
+      },
+      {
+        "id": "iola_fellix",
+        "name": "Iola Fellix",
+        "role": "Head of the living archive",
+        "look": "A tall stack of glass plates where her heart should be",
+        "story": "She keeps every refusal made under oath. The court buys them from her one by one to put in the mouths of the missing."
+      },
+      {
+        "id": "varr_lens",
+        "name": "Varr Lens",
+        "role": "Herald of the second body",
+        "look": "A white smile beneath an opaque violet brow",
+        "story": "He promises the condemned another life. The body they wake in belongs to the person who signed the sentence."
+      },
+      {
+        "id": "tirza_voln",
+        "name": "Tirza Voln",
+        "role": "Crown gardener",
+        "look": "Thin blue roots trail from a cracked stone basin",
+        "story": "She feeds the roots on a hundred versions of one goodbye. The new growth curls toward a boiler in the west."
+      },
+      {
+        "id": "daxen_mirr",
+        "name": "Daxen Mirr",
+        "role": "Counterfeit mourner",
+        "look": "A row of violet pearls set into one cheek",
+        "story": "He grieved at a pauper’s grave in the voice of a queen. By morning her guards were digging up every name on the hill."
+      },
+      {
+        "id": "helia_quell",
+        "name": "Helia Quell",
+        "role": "Midnight weaver",
+        "look": "A web of glowing thread between her knuckles",
+        "story": "She knits a shroud from the shivers of men in the snow. The shroud tightens when their families draw near."
+      },
+      {
+        "id": "kael_umbren",
+        "name": "Kael Umbren",
+        "role": "Warden of the open door",
+        "look": "A keyhole of cyan light over an empty breast",
+        "story": "He leaves every door in his prison open. A prisoner who steps outside hears the person they love best take their place."
+      },
+      {
+        "id": "fexa_orm",
+        "name": "Fexa Orm",
+        "role": "Cistern oracle",
+        "look": "A floating visor dripping violet brine",
+        "story": "She offered the thirsty a vision of fresh water. When they bent to drink she let the governors feel their relief."
+      },
+      {
+        "id": "remyx_thorn",
+        "name": "Remyx Thorn",
+        "role": "Binder of the sixth chair",
+        "look": "A belt of black wrist cuffs with pink seams",
+        "story": "He fastened an empty chair to the floor of the theatre. Six people in the cheap seats felt the same buckle close."
+      },
+      {
+        "id": "solven_gash",
+        "name": "Solven Gash",
+        "role": "Undertone reader",
+        "look": "A translucent throat with a blue note suspended inside",
+        "story": "He can hear the words a speaker swallowed. He repeats them a breath too late for anyone to take them back."
+      },
+      {
+        "id": "vanna_syx",
+        "name": "Vanna Syx",
+        "role": "Maker of the little suns",
+        "look": "A dozen pink discs turning in a dark headdress",
+        "story": "She hung a false dawn in every cell and made the days a minute long. The guards charge a week’s rent before breakfast."
+      },
+      {
+        "id": "ciro_hexley",
+        "name": "Ciro Hexley",
+        "role": "Keeper of the west pane",
+        "look": "A smooth black face above a salt-stained coat",
+        "story": "He polishes the pane until he can see the Cinderward stoves. Once he saw his mother lay a plate for him and covered the glass for a day."
+      },
+      {
+        "id": "nimra_phase",
+        "name": "Nimra Phase",
+        "role": "Vigil caller",
+        "look": "A chalk circle broken by a cyan heel",
+        "story": "She wakes the sleepers under the kiln one at a time so that none can confirm the hour the others heard."
+      },
+      {
+        "id": "orren_arc",
+        "name": "Orren Arc",
+        "role": "Judge of borrowed breath",
+        "look": "A silver cage revolving about an absent mouth",
+        "story": "He tells each petitioner how many breaths are left in the hearing. He never mentions whose lungs must supply them."
+      },
+      {
+        "id": "selka_brill",
+        "name": "Selka Brill",
+        "role": "Fifth interval",
+        "look": "One long finger alight with a violet spark",
+        "story": "She holds a musician’s wrist at the instant before the final chord. The audience has grown old waiting to go home."
+      },
+      {
+        "id": "vespera_linnet",
+        "name": "Vespera Linnet",
+        "role": "Master of ceremonies",
+        "look": "A high black comb with teeth of fuchsia light",
+        "story": "She invited the last survivors of a fire to a banquet. Each course restored a different part of the smell."
+      },
+      {
+        "id": "otho_vire",
+        "name": "Otho Vire",
+        "role": "Keeper of the rent skin",
+        "look": "Two cyan seams running from hairline to heel",
+        "story": "He lends his surface to fugitives crossing the salt. On the far side he sells their fingerprints back to the court."
+      },
+      {
+        "id": "avelix_cryne",
+        "name": "Avelix Cryne",
+        "role": "Night surveyor",
+        "look": "A gridded cloak of blue light over black velvet",
+        "story": "She laid the city out in squares the size of a prison cell. The inhabitants feel the walls only after dark."
+      },
+      {
+        "id": "sennix_vaul",
+        "name": "Sennix Vaul",
+        "role": "Host of the inward gallery",
+        "look": "Violet eyes on the insides of his palms",
+        "story": "He sells a seat behind a victim’s eyes for the length of a confession. He takes the seat himself when the victim asks for mercy."
+      },
+      {
+        "id": "liora_quench",
+        "name": "Liora Quench",
+        "role": "Bell thief",
+        "look": "A soundless chain with a single blue link",
+        "story": "She borrowed the sound of the harbour warning bell for a private performance. No one on the quay heard the third ship come in."
+      },
+      {
+        "id": "torr_valeck",
+        "name": "Torr Valeck",
+        "role": "Ash mouth",
+        "look": "A steel jaw that leaks warm black dust",
+        "story": "He offered the porters a fortune for their seventh passenger. The voice inside the basket offered twice as much for him."
+      },
+      {
+        "id": "avra_vellum",
+        "name": "Avra Vellum",
+        "role": "Mirror notary",
+        "look": "Writing moves beneath the black glass of her forearms",
+        "story": "She can sign with a hand three provinces away. A man in Cinderward keeps spoiling the final stroke of her name."
+      },
+      {
+        "id": "pax_dross",
+        "name": "Pax Dross",
+        "role": "Keeper of the severed line",
+        "look": "A loose end of copper burns blue at his temple",
+        "story": "He cut a line to spare his brother the last performance. The silence on the far end cost him what remained of his face."
+      },
+      {
+        "id": "iskra_fane",
+        "name": "Iskra Fane",
+        "role": "Keeper of the royal box",
+        "look": "An empty throne reflected in both eyes",
+        "story": "She seats the families of the accused in perfect darkness. At the verdict a single pulse shows them who was watching from the throne."
+      },
+      {
+        "id": "mavren_silt",
+        "name": "Mavren Silt",
+        "role": "Runner of the last mile",
+        "look": "Two dark legs tipped with points of cyan light",
+        "story": "He delivered a white glove to the Hospice before dawn. He has been trying to prise the receiving hand off his wrist ever since."
+      },
+      {
+        "id": "ydra_vox",
+        "name": "Ydra Vox",
+        "role": "The unvoiced",
+        "look": "A bar of dead black cuts across her shining throat",
+        "story": "She can hear the pause in Eira’s tune where the copy carries on playing. Each night she makes the pause a fraction longer."
+      }
+    ]
   }
 ]

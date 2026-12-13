@@ -106,6 +106,8 @@ export async function publishRegisters({registerStudy,image,link,e,section,shell
       '<a href="'+href(pit.id)+'#vathriel">The stolen book →</a>',
       '<a href="'+profile('vesper_cant')+'">Vesper Cant’s testimony →</a>',
       '<a href="'+href(court.id)+'#maud_trefoil">The circuit justice →</a>',
+      '<a href="'+href('brass_ward')+'#dravik_soot">The seventh hand →</a>',
+      '<a href="'+href('black_signal')+'#nyx_vey">The theatre behind the glass →</a>',
     ].join(' ')+'</p>')+
     section('Factions of the Reach',tools([...new Set(directory.map(x=>x.region))].sort())+'<div class="register">'+tiles.join('')+'</div>','Find a faction, a leader by office, a member or a companion beast across 22 regions.');
 }

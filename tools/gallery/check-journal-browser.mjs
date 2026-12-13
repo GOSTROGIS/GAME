@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {opponents} from '../../site/fight/encounter.mjs';
 import {hasBeastVariants} from '../../site/fight/stats.mjs';
 import {beastRegions} from '../../site/fight/beast-variants.mjs';
+import {registers,registerPath} from './factions.mjs';
 
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||undefined});
 try{
@@ -34,17 +35,21 @@ try{
     assert.equal(entry.searchParams.get('region'),id);
     assert(opponents[foe]&&hasBeastVariants(foe));
     targets.add(foe);
+    const expected=new Set(registers.filter(h=>h.region===id).map(h=>
+      new URL('../../'+registerPath(h.id)+'#leadership',page.url()).href));
     for(const link of await current.locator('.accounts a').all()){
       const href=await link.evaluate(a=>a.href);
+      assert(expected.delete(href),'Unexpected or duplicate account in '+id+': '+href);
       const response=await page.request.get(href);
       assert(response.ok()&&(await response.text()).includes('id="leadership"'),href);
       leaders.add(href);
     }
+    assert.equal(expected.size,0,'Missing accounts in '+id+': '+[...expected].join(', '));
     for(const link of await current.locator('.paths a:not(.hunt)').all()){
       routes.add(new URL(await link.getAttribute('href')).searchParams.get('dungeon'));
     }
   }
-  assert.deepEqual([targets.size,leaders.size,routes.size],[22,31,4]);
+  assert.deepEqual([targets.size,leaders.size,routes.size],[22,registers.length,4]);
   assert.deepEqual(errors,[]);
-  console.log('Journal passed for all 22 regions, 31 leaders and 4 dungeons on a 350px screen.');
+  console.log(`Journal passed for all ${targets.size} regions, ${leaders.size} leaders and ${routes.size} dungeons on a 350px screen.`);
 }finally{await browser.close()}

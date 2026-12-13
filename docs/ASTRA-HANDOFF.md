@@ -1,12 +1,12 @@
 # Cloud handoff for The Hollow March
 
-## Prompt for Astra 6.3
+## Current production queue
 
-Continue The Hollow March's Blender model production and GitHub Pages gallery entirely from GitHub. Start with [the live gallery](https://gostrogis.github.io/GAME/), [the Sill Yard](https://gostrogis.github.io/GAME/fight/?opponent=vesper-cant), and the three studio repositories below. Clone with Git LFS, run each studio's `python3 studio.py verify`, then restore one actor and open its editable Blender scene using the README. All source art, rigged candidates and review evidence needed for this workflow are downloadable. Use the cloud environment's own GitHub credentials for writes.
+Check [the Yard](https://gostrogis.github.io/GAME/fight/) and [the public gallery](https://gostrogis.github.io/GAME/) against the coverage audit below. The original March assignment of 100 unaffiliated people, 100 generic enemies and 20 mutants is playable. Its studio workspaces and checkpoints below record earlier deliveries. New work covers the wider cast and faction registers.
 
-Prioritize Alma Tern, Joss Ell and Mavis Latch. Compare each candidate with its painted design, the earlier polished sculpts, and the best available custom stage. Correct the silhouette from the side and behind, facial structure and hair, fingers gripping props, and clothing deformation. Pose the actual exported GLB in the game loader. Publish each actor when its four rendered views and joint test pass and you have inspected its appearance. Continue through all 100 factionless people, 100 generic enemies, and 20 Afterward mutants. Give each beast a distinct anatomy within its family. Preserve all 20 saints, their 20 beasts, and both selectable Sill Yard opponents, including Vesper's animated wing tell and dodgeable attack.
+The Rivet Hospice in Cinderward and the Black Signal in the Mirror-Salt Waste each have 54 members. Follow Dravik Soot and Nyx Vey through the seventh hand and the salt pane. Keep the colour language consistent. Cyan carries sensation from the Hospice and fuchsia transmits orders back.
 
-Commit as you go. Use each studio's `studio.py submit` and `promote.py` to pass approved submissions into GAME's `actor-production` branch and prepare a pull request against GAME main. Synchronize with other contributors before updating shared manifests. Run the gallery and project checks, watch the Pages deployment, and open each published profile, art sheet and model at its public URL. Report commit IDs, tested behavior and remaining visual issues after each batch.
+Use [the Blender production notes](../tools/gallery/march-sculpt/README.md) for review. Compare each sculpt with its portrait and inspect all four views. Verify the exported animation, equipment and live encounter before counting the actor as playable. Keep main and the production archive in sync.
 
 ## GitHub workspaces
 
@@ -36,7 +36,7 @@ Choose **Play as** for any courtyard fighter. Open **Stats · Growth** and switc
 
 ## The stolen discharge roll
 
-The [faction registers](../packages/content/src/faction-registers.json) add 1,512 written characters to the 162 members in the existing cast. Each of the 31 factions has 54 members. Each of the 22 Yard locations has a local faction. Keep the 100 factionless people independent. Former names in the registers connect older quest dialogue, art briefs and place names to current allegiances. Keep the IDs used by saves.
+The [faction registers](../packages/content/src/faction-registers.json) add 1,620 written characters to the 162 members in the existing cast. Each of the 33 factions has 54 members. Each of the 22 Yard locations has a local faction. Keep the 100 factionless people independent. Former names in the registers connect older quest dialogue, art briefs and place names to current allegiances. Keep the IDs used by saves.
 
 The Saints and the Pit each have 20 principals, 34 attendants and 20 separate beasts. Follow each demon’s `saintId` and the corresponding Saint’s keeper relationship to find the two opposing beasts. The Court of Hide and Horn has 54 upright beastfolk. Their anatomy should guide the faces, equipment and gait. Give them the same growth potential as other humanoids.
 
@@ -46,6 +46,6 @@ The registers record stories and appearance directions. The [concept ledger](../
 
 From the GAME root, run `node tools/assets/audit-yard.mjs` for totals or `node tools/assets/audit-yard.mjs --csv > yard-coverage.csv` for the actor queue. Count the three bundled fighters once. An indexed fighter must match the catalog digest and have six clip lengths and a Yard entry. A catalog record alone says nothing about animation quality.
 
-The Yard now has 405 of 2,158 actors playable. That includes 242 humanoids with three disciplines and 163 creatures with one or two. Another 291 have catalog models awaiting Yard work. All illustrated actors now have models. The remaining 1,462 actors need portraits and sculpts. Continue with the existing sculpt audits and the register art briefs. Inspect every candidate before promotion.
+The Yard now has 405 of 2,266 actors playable. That includes 242 humanoids with three disciplines and 163 creatures with one or two. Another 291 have catalog models awaiting Yard work. All illustrated actors now have models. The remaining 1,570 actors need portraits and sculpts. Continue with the existing sculpt audits and the register art briefs. Inspect every candidate before promotion.
 
 Set `PRODUCTION` to the directory containing `work/actor-drafts` to inspect available off-roster GLBs. The audit checks size and SHA before reading actions. A sparse checkout can report zero verified drafts, which leaves their animation status unknown. To verify armour bindings separately, run `node tools/gallery/check-armour.mjs ../GAME-production/actor-production` with the production rigs present.

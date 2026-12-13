@@ -215,6 +215,8 @@ await publishModelCatalog({root,out,base,yardPath,catalog:modelCatalog,compariso
   ...BESTIARY.map(x=>({key:'bestiary/'+x.id,name:x.name,family:x.familyId,familyName:families.get(x.familyId)?.name,profile:'bestiary/forms/'+x.id+'/',spoiler:x.rank==='boss'}))
 ]});
 await file('.nojekyll','');
-await file('manifest.json',JSON.stringify({factions:registers.length,registeredMembers:registers.length*54,factionless:marchPeople.length,genericEnemies:marchEnemies.length,plagueMutants:marchMutants.length,origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:cast.length-CHARACTERS.length,creatures:creatureCount,families:familyCount,models:Object.keys(modelCatalog.actors).length,quests:allQuests.length,images:images.size,base},null,2));
+const registeredMembers = cast.filter(person => person.factionId).length +
+  registers.reduce((total, house) => total + house.members.length, 0);
+await file('manifest.json',JSON.stringify({factions:registers.length,registeredMembers,factionless:marchPeople.length,genericEnemies:marchEnemies.length,plagueMutants:marchMutants.length,origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:cast.length-CHARACTERS.length,creatures:creatureCount,families:familyCount,models:Object.keys(modelCatalog.actors).length,quests:allQuests.length,images:images.size,base},null,2));
 await saveImageLedger();
 console.log(`Gallery built: ${cast.length} characters, ${creatureCount} forms, ${images.size} optimized images`);

@@ -24,7 +24,7 @@ const manifest = JSON.parse(await readFile(resolve(out,'manifest.json'),'utf8'))
 const base = manifest.base;
 const uniqueCast = new Set([...CHARACTERS,...EXPANSION_CHARACTERS].map(x=>x.id));
 const frontierForms=frontierFamilies.flatMap(f=>f.forms);
-const expected = {factionless:marchPeople.length,genericEnemies:marchEnemies.length,plagueMutants:marchMutants.length,origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:marchCast.length+processionCast.length+wardCast.length+uniqueCast.size-CHARACTERS.length,creatures:marchEnemies.length+saintBeasts.length+BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
+const expected = {factions:registers.length,factionless:marchPeople.length,genericEnemies:marchEnemies.length,plagueMutants:marchMutants.length,origins:ORIGINS.length,namedCharacters:CHARACTERS.length,expansionCharacters:marchCast.length+processionCast.length+wardCast.length+uniqueCast.size-CHARACTERS.length,creatures:marchEnemies.length+saintBeasts.length+BESTIARY.length+frontierForms.length,families:ENEMY_FAMILIES.length+frontierFamilies.length};
 for (const [key,value] of Object.entries(expected)) if(manifest[key]!==value) throw Error(`${key}: expected ${value}, found ${manifest[key]}`);
 const paths = [...registers.map(h=>registerPath(h.id)+'index.html'),'march/index.html','factions/the_afterward/index.html','fight/index.html','factions/order_of_the_last_bed/index.html',...[...wardCast,...processionCast,...marchCast].map(x=>'characters/cast/'+x.id+'/index.html'),'index.html','characters/index.html','bestiary/index.html','storyboard/index.html','factions/index.html','404.html','models/index.html',...ORIGINS.map(x=>`characters/origins/${x.id}/index.html`),...[...uniqueCast].map(x=>`characters/cast/${x}/index.html`),...[...BESTIARY,...frontierForms,...saintBeasts,...marchEnemies].map(x=>`bestiary/forms/${x.id}/index.html`),...[...ENEMY_FAMILIES,...frontierFamilies].map(x=>`bestiary/families/${x.id}/index.html`)];
 let links=0;
@@ -125,10 +125,13 @@ for(const faction of [...FACTIONS,...COSMIC_FACTIONS,order].map(currentFaction))
     if(!personal.includes(recruit.tie)||!other.includes(recruit.reverseTie)||!personal.includes('Character concept'))throw Error('Incomplete chapter profile '+recruit.id);
   }
 }
+let publishedMembers = 0;
 for(const house of registers){
   const page=await readFile(resolve(out,registerPath(house.id),'index.html'),'utf8');
+  const folios = (page.match(/class="folio"/g)||[]).length;
+  publishedMembers += folios;
   if(!factionPage.includes(base+registerPath(house.id))||!factionPage.includes(house.name)||
-      (page.match(/class="folio"/g)||[]).length!==54)throw Error('Bad faction register '+house.id);
+      folios!==54)throw Error('Bad faction register '+house.id);
   for(const [id, art] of registerArt){
     if(art.house!==house.id)continue;
     const article=page.split('id="'+id+'"')[1]?.split('</'+(house.members.some(m=>m.id===id)?'article':'aside')+'>')[0];
@@ -140,6 +143,9 @@ for(const house of registers){
     const saint=await readFile(resolve(out,'characters/cast',member.saintId,'index.html'),'utf8');
     if(!saint.includes(base+registerPath(house.id)+'#'+member.id)||!page.includes('id="'+member.beast.id+'"'))throw Error('Missing adversary '+member.id);
   }
+}
+if(manifest.registeredMembers !== publishedMembers) {
+  throw Error(`registeredMembers: published ${publishedMembers}, found ${manifest.registeredMembers} in manifest`);
 }
 console.log('Verified '+registers.length+' registers of 54 members, 20 opposing pairs and the original hospice ties.');
 

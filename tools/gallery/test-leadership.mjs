@@ -15,12 +15,31 @@ const cast = [...merge(CHARACTERS, EXPANSION_CHARACTERS), ...wardCast, ...proces
 
 test('each register elevates one existing member and retains its full cohort', () => {
   verifyRegisters(cast, factions);
-  assert.equal(readLeadership(registers, cast).size, 31);
+  assert.equal(registers.length, 33);
+  assert.equal(readLeadership(registers, cast).size, registers.length);
   const reassigned = cast.map(x => x.id === 'vesper_cant' ? {...x, factionId:'ninth_hour'} : x);
   assert.throws(() => readLeadership(registers, reassigned), /Missing leader for order_of_the_last_bed/);
 });
 
-test('readers can reach all 31 leaders and follow every reference back', async () => {
+test('the Rivet Hospice and Black Signal link to each other and to local witnesses', () => {
+  const leaders = readLeadership(registers, cast);
+  for (const [id, leader, region, other, witness] of [
+    ['brass_ward', 'dravik_soot', 'Cinderward', 'black_signal', 'cinder_compact'],
+    ['black_signal', 'nyx_vey', 'Mirror-Salt Waste', 'brass_ward', 'glass_witnesses'],
+  ]) {
+    const house = registers.find(h => h.id === id);
+    assert.equal(house?.region, region, id);
+    assert.equal(registers.find(h => h.id === witness)?.region, region, witness);
+    assert.equal(house.thread, other);
+    assert.equal(house.members.length, 54);
+    const account = leaders.get(id);
+    assert.equal(account.member.id, leader);
+    assert(account.witnesses.includes(other), id + ' missing reciprocal account');
+    assert(account.witnesses.includes(witness), id + ' missing witness ' + witness);
+  }
+});
+
+test('readers can reach all leaders and follow every reference back', async () => {
   const pages = new Map();
   const link = path => '/archive/' + path;
   const content = (_, body) => body;
@@ -29,8 +48,13 @@ test('readers can reach all 31 leaders and follow every reference back', async (
     tools: () => '', registerStudy: () => '', para: x => x || '',
     file: (path, html) => pages.set(link(path), html),
   }, cast, factions);
+  const leaders = readLeadership(registers, cast);
+  for (const id of ['brass_ward', 'black_signal']) {
+    const {member} = leaders.get(id);
+    assert(index.includes('href="' + link(registerPath(id)) + '#' + member.id + '"'), id + ' investigation link');
+  }
   const graph = new Map();
-  for (const [id, {member, office}] of readLeadership(registers, cast)) {
+  for (const [id, {member, office}] of leaders) {
     const html = pages.get(link(registerPath(id) + 'index.html'));
     assert(index.includes(member.name + ' · ' + office));
     assert(html.includes('href="#' + member.id + '"'));
