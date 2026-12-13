@@ -254,6 +254,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-falsewater-camel.jpg) · [Player views](yard-falsewater-camel-players.jpg)
 
+## The passing of the hour
+
+[Grainshell](animation/grainshell.gif) · The dark grain reaches the neck on frame 26. Turn past the lower chamber before the dart on frame 39.
+
+[Drowned Deacon](animation/drowned-deacon.gif) · A ring of twelve silver fish hangs around the hollow chest on frame 24. Step outside the line of the leading fish before frame 44.
+
+[Impact frames](yard-grainshell.jpg) · [Player views](yard-grainshell-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

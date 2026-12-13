@@ -124,6 +124,16 @@ export const legacyProfiles={
     move:[41, 2.74, 0, 1.96, 'The lamprey tugs at the cup. Sidestep the opening jaws.', .54],
     recovery:.86
   },
+  grainshell:{
+    group:'bestiary',name:'Grainshell',region:'Hollow Abbey',
+    move:[39, 1.87, 55, .63, 'The dark grain drops into the neck. Cross behind the empty chamber.', .39],
+    recovery:.69
+  },
+  drowned_deacon:{
+    group:'bestiary',name:'Drowned Deacon',region:'Dunmire',
+    move:[44, 2.75, 0, 2.36, 'The fish turn as one. Step aside before the halo breaks.', .51],
+    recovery:1.04
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

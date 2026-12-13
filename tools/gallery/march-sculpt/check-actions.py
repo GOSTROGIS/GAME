@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "grainshell": (108, 42, 66, 20, 80, 68),
+    "drowned_deacon": (108, 44, 92, 24, 86, 68),
     "falsewater_camel": (116, 48, 90, 24, 92, 78),
     "gilt_lamprey": (96, 42, 82, 22, 76, 64),
     "hush_ape": (132, 44, 102, 24, 110, 80),
@@ -283,6 +285,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "grainshell",
     "falsewater_camel",
     "gilt_lamprey",
     "hush_ape",
@@ -516,6 +519,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "drowned_deacon",
     "mist_hare",
     "winding_hare",
     "tick_wren",
@@ -929,6 +933,8 @@ def sample(frame):
             assert low > 0.001, (name, frame, low)
         elif actor == "hush_ape" and name == "Attack" and 50 <= frame <= 65:
             assert low > 0.001, (name, frame, low)
+        elif actor == "drowned_deacon":
+            assert low > 0.01, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -4371,3 +4377,55 @@ for name, count in timings.items():
                 hook = np.linalg.inv(jaw) @ lamp(f"Hook.{i}")
                 assert np.ptp(hook[:, :3, 3], axis=0).max() < 1e-4
                 assert np.linalg.norm(hook[46, :3, :3] - hook[34, :3, :3]) > 1
+
+    if actor == "grainshell":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        local = np.linalg.inv(track("Shell"))
+        drop = (local @ track("Grain.3"))[:, :3, 3]
+        assert np.linalg.norm(drop.max(axis=0) - drop.min(axis=0)) > 0.189
+        if name == "Attack":
+            gate = track("Upper")[:, :3, 3]
+            grain = track("Midnight")[:, :3, 3]
+            assert np.linalg.norm(grain[0] - gate[0]) > 0.243
+            assert np.linalg.norm(grain[26] - gate[26]) < 0.001
+            assert grain[34, 2] < gate[34, 2] - 0.15
+            assert np.linalg.norm(track("Midnight")[39, :3, 0]) < 0.003
+            burst = track("Root")[:, :3, 3]
+            assert np.linalg.norm(burst[39] - burst[0]) > 1.7
+            assert np.linalg.norm(burst[26] - burst[0]) < 0.18
+        if name == "Move":
+            for i in range(9):
+                pad = track(f"Sole.{i}")
+                assert np.ptp(pad[:, 2, 3]) < 0.001
+                assert np.ptp(np.linalg.norm(pad[:, :3, 1], axis=1)) > 0.26
+
+    if actor == "drowned_deacon":
+
+        def deacon(label):
+            return np.array([frame[label] for frame in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for labels in [
+                [f"{j}.{s}" for j in ["Arm", "Fore", "Hand", "Fingers"]],
+                [f"{j}.{s}" for j in ["Thigh", "Shin", "Foot"]],
+                [f"Train.{s}.{i}" for i in range(5)],
+                [f"Cuff.{s}.{i}" for i in range(4)],
+            ]:
+                joints = np.array([deacon(j)[:, :3, 3] for j in labels])
+                assert (
+                    np.ptp(
+                        np.linalg.norm(np.diff(joints, axis=0), axis=2), axis=1
+                    ).max()
+                    < 1e-4
+                )
+        if name == "Attack":
+            school = np.array([deacon(f"Shoal.{i}")[:, :3, 3] for i in range(12)])
+            assert school[0, :, 1].argmin() == 44
+            assert abs(school[0, 44] - [0, -2.159, 1.218]).max() < 1e-4
+            ring = school[:, 24][:, [0, 2]]
+            assert np.ptp(np.linalg.norm(ring - ring.mean(axis=0), axis=1)) < 1e-4
+            assert np.ptp(ring[:, 0]) > 0.42 and np.ptp(ring[:, 1]) > 0.42
+            assert np.all(school[:, :, 1].min(axis=1) < -1.42)

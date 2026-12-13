@@ -568,7 +568,7 @@ After integrating the promoted GLB, run `node tools/gallery/pin-models.mjs ../GA
 
 After building the gallery, run `python3 tools/gallery/march-sculpt/catalog-sheets.py /tmp/catalog-review` with Pillow installed. Each row has the design painting, front, side, rear and combat angle. Use a fresh output folder per run. Add `--blockouts` to isolate public March GLBs whose bytes still match the original studies. That filter misses poor sculpts outside March and any model that changed without a visual improvement. Use the full sheets for the broader review and verify suspect silhouettes in Blender.
 
-On the December 12 pass the first repairs outside the original handoff priorities include Mira Croft, Fenn Kiver and Bread Mite Swarm. Next compare Sootpot Brute and Tinder Prowler. Check the custom Afterward stages before starting from any mutant blockout.
+On the December 12 pass the first repairs outside the original handoff priorities include Mira Croft, Fenn Kiver and Bread Mite Swarm. Sootpot Brute now carries a different crust of cooled slag on each arm. Compare Tinder Prowler next. Check the custom Afterward stages before starting from any mutant blockout.
 
 Outside March, inspect Orderless Pikeman, Deacon Halix, Canoness Vael, Cathedral Stag and Mother Nacre in profile. Their sampled skinned mesh depths in the Blender rest pose were 9.5%, 11.9%, 12.6%, 14.8% and 15.5% of height respectively. A narrow bounding box can reflect orientation, props or the painted design. Compare the anatomy under motion before changing these assets.
 
@@ -701,3 +701,12 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Falsewater Camel](../../../docs/animation/falsewater-camel.gif) | camel.py | Head and Pool |
 | [Gilt Lamprey](../../../docs/animation/gilt-lamprey.gif) | giltlamprey.py | Head and Sucker |
+
+### The passing of the hour
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Grainshell](../../../docs/animation/grainshell.gif) | grainshell.py | Head and Midnight |
+| [Drowned Deacon](../../../docs/animation/drowned-deacon.gif) | deacon.py | Head and Shoal.0 |

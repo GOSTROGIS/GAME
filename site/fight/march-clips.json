@@ -340,6 +340,17 @@
       "Yield": 52
     }
   },
+  "4b4bf7446a45d866d7e8891c30e5e04fe2186a3891c57683839216a455b130c7": {
+    "key": "bestiary/drowned_deacon",
+    "frames": {
+      "Idle": 108,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 24,
+      "Victory": 86,
+      "Yield": 68
+    }
+  },
   "6fb710514bc533d4d0f070c57a117f78de8b7d0b5f44e3337f98a89781653377": {
     "key": "bestiary/drownlight_drifter",
     "frames": {
@@ -492,6 +503,17 @@
       "Hit": 20,
       "Victory": 78,
       "Yield": 56
+    }
+  },
+  "1f42be7835c2ee7242b3940cf1823e9482ef42006341263080d6253e6d44d8c0": {
+    "key": "bestiary/grainshell",
+    "frames": {
+      "Idle": 108,
+      "Move": 42,
+      "Attack": 66,
+      "Hit": 20,
+      "Victory": 80,
+      "Yield": 68
     }
   },
   "a13714680d95123915eb7ce5e6eb220ee21cba33111333d7742cb46ae53e2a43": {
@@ -1066,7 +1088,7 @@
       "Yield": 54
     }
   },
-  "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b": {
+  "b1905bdebf6117252a633f22602aabe4432bb2913367567b94b299f407b1bf3e": {
     "key": "bestiary/sootpot_brute",
     "frames": {
       "Idle": 84,

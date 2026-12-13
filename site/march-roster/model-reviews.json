@@ -273,17 +273,17 @@
     "sheetSha256": "94c09a9cbc0ed3605db7c696efe951b3067a3bbdc30c47071540fa9ca097ed7f"
   },
   "bestiary/sootpot_brute": {
-    "sha256": "9425d1f3cab07157699b0150cac2f0b35e213ba4bb8d921ce226cc695961215b",
+    "sha256": "b1905bdebf6117252a633f22602aabe4432bb2913367567b94b299f407b1bf3e",
     "portraitSha256": "9415e3de27c7495abb345a31ed182ed80706b9f5029890f7a4b8a9a6799cede7",
-    "silhouette": "Hinged iron grate on the curved firebox, two visible rattles at frames 15 and 28 as alternating fists rise. Observed the planted two-handed slam at frame 39.",
-    "rear": "The seam and riveted rings continue around the boiler. The painted boot textures are still soft but the pointed trim now clears the floor.",
+    "silhouette": "Clinker overlaps the cuffs in two offset rows above the knuckles. The bright seams at the base leave the larger light of the firebox distinct.",
+    "rear": "A broken edge of scale runs across each shoulder. Uneven fragments wrap around the struts with a gap at each elbow.",
     "views": {
-      "study": "e805dcbb911ad4e2516d74272e76e61bfde7a085b08d684486f42a1342375662",
-      "side": "05b03f09b1bd65307e92a0c6c4e4cce5d78c41477ae7cf085f5c2892ecafdb87",
-      "rear": "44d4a2163ed93ab16346e315ae4435edd5846dfb04d3882ad261c7d9c87c5a6f",
-      "combat": "3e16771e78d84254b396c1edacaa6d8fa4d07740a72431fef994ae7788ecb7ee"
+      "study": "05f9e4d10a96403b9f426d15a86d3e8d1a56021522e2a4667b13004840a8981c",
+      "side": "6d13c4ccfd04fb2010ccb1bbd498d5f49ae7fe9b4e658bd7504349fdbb0e9835",
+      "rear": "14667e8d24a291c905413a65bd1cb6dff521b946a752e48555b6bf143eade7d3",
+      "combat": "e7c273113be6aa4a65ae1a648a859592ada82f895735ef4ad9ffb7888c2991dc"
     },
-    "sheetSha256": "10a03ca085cb88cb24bfd1fc1689b2c7a249086cb57908fac5ce01566c9dce2c"
+    "sheetSha256": "eb183869f2cc5bbdcca6c3805f53cc931975c2fb07d482e6f91bdee37cf125b3"
   },
   "cast/noam_flint": {
     "sha256": "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683",

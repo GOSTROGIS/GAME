@@ -363,6 +363,86 @@ def sheathe(a, b, r, rows, count):
             )
 
 
+# Fractured clinker. Rings contract unevenly around a raised charcoal ridge.
+# Keep the variation independent of the rivet and boiler texture samples.
+slag = random.Random(374)
+
+
+def clinker(p, normal, axis, width, length, depth, lit=False):
+    n = normal.normalized()
+    u = axis.cross(n).normalized()
+    v = n.cross(u)
+    count = slag.randint(6, 10)
+    rim = []
+    for i in range(count):
+        angle = tau * (i + slag.uniform(-0.23, 0.23)) / count
+        rim.append(
+            (
+                cos(angle) * slag.uniform(0.68, 1.16),
+                sin(angle) * slag.uniform(0.72, 1.19),
+            )
+        )
+    j, k = slag.uniform(0.245, 0.327), slag.uniform(0.408, 0.515)
+    last = []
+    for size, z in [(0.62, -0.82), (1, -0.12), (0.88, 0.27), (0.48, 0.81)]:
+        ring = []
+        for x, y in rim:
+            a = x * size + slag.uniform(-0.1, 0.1) + 0.17 * z
+            b = y * size + slag.uniform(-0.075, 0.075) - 0.28 * z
+            q = (
+                p
+                + u * (a * width)
+                + v * (b * length)
+                + n * ((z + slag.uniform(-0.16, 0.16)) * depth)
+            )
+            ring.append(vert(q, (j + a * 0.043, 1 - k + b * 0.038)))
+        if last:
+            for i in range(count):
+                side = front
+                if z < 0:
+                    side = coals if lit and i % 3 else soot
+                elif z < 0.4 and slag.random() < 0.42:
+                    side = iron
+                face((last[i - 1], last[i], ring[i]), side, False)
+                face(
+                    (last[i - 1], ring[i], ring[i - 1]),
+                    front if z > 0.4 else side,
+                    False,
+                )
+        else:
+            face(ring[::-1], soot, False)
+        last = ring
+    cap = vert(p + n * depth + u * width * 0.17 - v * length * 0.31, (j, 1 - k))
+    for i in range(count):
+        face((last[i - 1], last[i], cap), front, False)
+
+
+def crust(a, b, r, count):
+    axis = (b - a).normalized()
+    x, y = basis(axis)
+    for i in range(count):
+        n = radial(x, y, tau * (i + slag.uniform(-0.22, 0.22)) / count)
+        p = a.lerp(b, slag.uniform(0.29, 0.66)) + n * r
+        clinker(
+            p,
+            n,
+            axis,
+            slag.uniform(0.041, 0.071),
+            slag.uniform(0.054, 0.104),
+            slag.uniform(0.024, 0.056),
+            i % 4 == 0,
+        )
+        if i % 3:
+            clinker(
+                p + axis * 0.044 + n * 0.027 + n.cross(axis) * 0.031,
+                n,
+                axis,
+                0.028,
+                0.04,
+                0.023,
+            )
+
+
 def struts(a, b, r):
     d = (b - a).normalized()
     x, y = basis(d)
@@ -433,12 +513,53 @@ for s in (-1, 1):
         v = V((s, -0.5 + i * 0.29, 0.37)).normalized()
         q = shoulder + v * 0.144 + Z * (0.076 - 0.025 * i)
         scale(q, Z.cross(v) * 0.083, Z * 0.111 - X * s * 0.054, v, 0.056)
+    crust(shoulder, elbow, 0.09, 6 if s == 1 else 8)
+    for i in range(8):
+        a = tau * (i + slag.random() * 0.46) / 8
+        normal = radial(X, Y, a)
+        clinker(
+            shoulder + normal * 0.168 + Z * slag.uniform(-0.042, 0.094),
+            normal,
+            Z,
+            0.073,
+            slag.uniform(0.065, 0.128),
+            0.046,
+        )
     bone = f"Forearm.{s}"
     struts(elbow, wrist, 0.116)
     sheathe(wrist, elbow.lerp(wrist, 0.48), 0.121, 1, 7)
+    crust(elbow, wrist, 0.127, 9 if s == 1 else 7)
     bone = f"Hand.{s}"
     bulb(wrist, (0.129, 0.125, 0.085), iron)
     cuff(wrist, Z, 0.139, 0.063)
+    for row in range(2):
+        for i in range(10):
+            a = tau * (i + row * 0.42 + slag.uniform(-0.18, 0.18)) / 10
+            normal = radial(X, Y, a)
+            p = (
+                fist
+                + normal * 0.132
+                + Z * (0.091 - 0.092 * row + slag.uniform(-0.028, 0.026))
+            )
+            clinker(
+                p,
+                normal,
+                Z,
+                slag.uniform(0.044, 0.074),
+                slag.uniform(0.051, 0.087),
+                slag.uniform(0.027, 0.059),
+                i % 3 != 0,
+            )
+            if (i + row) % 2:
+                clinker(
+                    p + normal * 0.035 + Z * 0.028 + normal.cross(Z) * 0.026,
+                    normal,
+                    Z,
+                    0.032,
+                    0.037,
+                    0.027,
+                    True,
+                )
     for i in range(4):
         p = fist + X * (i - 1.5) * 0.064 - Y * 0.131 - Z * (0.068 + 0.018 * cos(i))
         scale(p, X * 0.042, Z * 0.067, -Y, 0.042)

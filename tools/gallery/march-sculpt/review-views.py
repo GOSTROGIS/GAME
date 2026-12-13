@@ -1240,6 +1240,32 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             "combat": (-0.859, 0.379),
         }[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "grainshell":
+        p = Vector((0.105, -0.073, 0.543))
+        c.data.ortho_scale = 1.782
+        a = {"front": 0, "side": 2.531, "rear": 3.645, "combat": 0.493}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.088 if name != "combat" else 0.393))
+            * 3
+        )
+    if path.name == "drowned_deacon":
+        p = Vector(
+            {
+                "front": (0.126, 0.102, 1.238),
+                "side": (0.028, 0.416, 1.233),
+                "rear": (0.13, 0.1, 1.181),
+                "combat": (0.027, -0.376, 1.49),
+            }[name]
+        )
+        c.data.ortho_scale = 3.056 if name == "combat" else 2.594
+        a, z = {
+            "front": (-0.180, 0.113),
+            "side": (1.467, 0.085),
+            "rear": (2.971, 0.186),
+            "combat": (-0.815, 0.272),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        grainshell:['Midnight grain','Hourglass','Inner chamber','Amber lip','Reflection.001','Gold sand','Sunlit sand','Old gold'],
         falsewater_camel:['Mineral glass','Mirage','Brine','Turquoise','Opaline','Spray','Sun glare','Calcite'],
         gilt_lamprey:['Hammered chalice','Gilded edge','Old solder','Gold pool','Conch enamel','Rosette','Pilgrim shell','Vermilion cross','Sanctuary linen','Seal pits','Seal rays','Wet folds','Cavity'],
         hush_ape:['Hide','Vitreous','Warded key'],
@@ -237,6 +238,7 @@ try {
       }
       // A few isolated hairs once passed the generic threshold while the coat stayed blue.
       if(name==="mist_hare" && minDiff<2000) throw Error("Mist Hare lost its regional fur");
+      if(name==="grainshell" && minDiff<2000) throw Error("Grainshell lost its regional mantle");
       const ranks = [samples[0]];
       for(const {id,label} of beastTiers.slice(1)) {
         apply(model,beastRegions[1].id,id);
