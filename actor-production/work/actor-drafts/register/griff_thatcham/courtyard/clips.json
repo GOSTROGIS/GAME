@@ -1,0 +1,50 @@
+{
+  "sha256": "c730dd5ad235820a1eaad250ce40c576248a9b2c9ee5bb25d5facf2933cb5460",
+  "joint": "Yoke",
+  "stats": {
+    "Attack": [
+      10859,
+      14447,
+      10636,
+      8792
+    ],
+    "Hit": [
+      13367,
+      12018,
+      11872,
+      10349
+    ],
+    "Idle": [
+      8032,
+      8820,
+      7272,
+      7225
+    ],
+    "Move": [
+      11465,
+      9319,
+      11644,
+      11071
+    ],
+    "Victory": [
+      11809,
+      10967,
+      10660,
+      8342
+    ],
+    "Yield": [
+      11463,
+      13325,
+      14698,
+      15251
+    ]
+  },
+  "bones": 61,
+  "meshes": 20,
+  "sampledVertices": 71887,
+  "movedVertices": 4203,
+  "peakTravelInModelDiagonals": 0.03379168807245698,
+  "changedPixels": 457,
+  "modelPixels": 13994,
+  "animationClips": 6
+}

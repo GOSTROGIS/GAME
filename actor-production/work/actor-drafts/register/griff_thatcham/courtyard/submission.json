@@ -1,0 +1,13 @@
+{
+  "sha256": "c730dd5ad235820a1eaad250ce40c576248a9b2c9ee5bb25d5facf2933cb5460",
+  "portrait": "site/factions/pelt_court/griff_thatcham.png",
+  "portraitSha256": "a6c1c33145976105ce65a25cbb9f8850715e2485be4d06e2d9282d8f9d171733",
+  "silhouette": "A low brow and folded jowls rise above a knotted stock. Two brass pans hang beneath the beam.",
+  "rear": "The paneled doublet opens into a scalloped peplum above the gathered breeches.",
+  "views": {
+    "study": "579f0fde2aad66925feed3946576388cce0844172735f3a234345b993d773d0d",
+    "side": "959da81c0fede103edddf44905faf3c71792f863c4f87c47f3856b1ddc368f1f",
+    "rear": "999c2a425ddba4946543dbda2916e8f21f3b8784fdc41fc139cb715daf1161fe",
+    "combat": "9ab56b9a264fd169a805473dac04c0248f37660393e6ea10817a9fd11da7fd29"
+  }
+}
