@@ -44269,6 +44269,42 @@
     "work/actor-drafts/bestiary/drowned_nave/courtyard/submission.json": {
       "bytes": 875,
       "sha256": "e543ccd2638faa49bca4f90d47b5f78f6a45656162af2383557d2b0f48cc0e8d"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/model.glb": {
+      "bytes": 12008068,
+      "sha256": "cf98070d171c59fe6dcf73572c880215d6f666d40b4085d27cbedeadacfcda54"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/review.json": {
+      "bytes": 388,
+      "sha256": "b6e2efceb8e6fe9f917854d01c829134731764782685640c88f35f141353445e"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "6e5ac3f77474c79215264ac98488a1fbc2b6586697dd0742d6730fb72b6958cf"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/clips.json": {
+      "bytes": 748,
+      "sha256": "3995deed740b4afa30c6a18d4a3ec0b10c96c44586de2e2611758e6292c23031"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/front.webp": {
+      "bytes": 128446,
+      "sha256": "29121c345a6b2c7cb2c13d01412f760864c109a213b4eaf3e0f57f039883de6f"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/side.webp": {
+      "bytes": 110824,
+      "sha256": "6d2aa05e58209ba46e957f5bb4da1444645ce08fb96ade6f5be09614ded181ed"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/rear.webp": {
+      "bytes": 124444,
+      "sha256": "7a230e6c63a5cebe1f65deb77a42052fdb17e06154ef1e56358a8a71e47f8a14"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/combat.webp": {
+      "bytes": 123034,
+      "sha256": "9a44aadb13f9d6bb09ef267e083bb965e7b0834bf4e14d62275396543e98f5e7"
+    },
+    "work/actor-drafts/cast/nerin_veil/courtyard/submission.json": {
+      "bytes": 868,
+      "sha256": "7a8b1da52bca55165a5b50253dc453370c6ceb833d5ba0012eca739859655268"
     }
   }
 }
