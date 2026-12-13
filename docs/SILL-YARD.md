@@ -340,6 +340,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-nerin-veil.jpg) · [Player views](yard-nerin-veil-players.jpg)
 
+## The blank inch
+
+[Rasp Snail](animation/rasp-snail.gif) · The paper winds tight around the spool. Move across the track as it tears, before the tongue extends on frame 41.
+
+[Sahr the Red](animation/sahr-the-red.gif) · Watch the two upper hands. When the quill touches the wax, leave the path of the unfolding writ. It lands on frame 53.
+
+[Impact frames](yard-rasp-snail.jpg) · [Player views](yard-rasp-snail-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

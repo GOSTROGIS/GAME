@@ -1493,6 +1493,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "rasp_snail":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.084, 0.326, (0.03, -0.374, 0.68), 2.743),
+                    (1.467, 0.147, (0, -0.319, 0.69), 3.027),
+                    (2.56, 0.252, (0, -0.331, 0.663), 2.543),
+                    (0.692, 0.307, (0, -0.321, 0.675), 2.661),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "sahr_the_red":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.045, (0.06, -0.05, 0.94), 2.135),
+                    (1.56, 0.045, (0.06, -0.05, 0.94), 2.135),
+                    (3.26, 0.045, (0.06, -0.05, 0.94), 2.135),
+                    (-0.47, 0.12, (0.06, -0.05, 0.94), 2.135),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

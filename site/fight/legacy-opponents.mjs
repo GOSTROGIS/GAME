@@ -238,6 +238,17 @@ export const legacyProfiles={
     move:[51, 2.73, -21, 3.18, 'The shadow opens the doors. Stay clear until the light follows.', .55],
     recovery:1.06
   },
+  rasp_snail:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Rasp Snail',region:'Hearthmere',
+    move:[41, 2.83, 0, 1.53, 'The spool winds tight. Step aside as the paper tears.', .42],
+    recovery:.66
+  },
+  sahr_the_red:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Sahr the Red',region:'Hearthmere',
+    training:{vigor:2,endurance:1,strength:1,resolve:3,focus:3},
+    move:[53, 2.79, 0, 2.86, 'The quill meets the seal. Step aside before the paper unfolds.', .54],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

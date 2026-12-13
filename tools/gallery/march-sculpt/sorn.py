@@ -490,6 +490,27 @@ for j in range(3):
         leather if j != 1 else umber,
         52,
     )
+# The turned coat opens onto the gathered, worn linen of his shirt.
+for side in (-1, 1):
+
+    def stock(t, v):
+        a = side * (
+            0.133 + 0.13 * v + (pi - 0.133 - 0.13 * v) * (t if side > 0 else 1 - t)
+        )
+        r = 0.087 + 0.02 * (1 - v) + 0.003 * cos(15 * a + v * 3)
+        return V(
+            (
+                r * sin(a),
+                -0.014 - r * cos(a),
+                1.479
+                + 0.081 * v
+                - (0.047 - 0.018 * v) * cos(a)
+                + 0.005 * sin(6 * a + v),
+            )
+        )
+
+    cloth("Shirt stand", stock, 39, 10, front, lambda t, v: (302 + 4 * t, 94 - 7 * v))
+    b.tube("Piping", lambda t: stock(t, 1), lambda t: 0.0023, olive, 38)
 b.bone = "Cravat"
 globe("Knot", points[b.bone], (0.026, 0.027, 0.031), umber)
 
@@ -741,12 +762,20 @@ jaw = [
 def jowl(u, v):
     p = vs[jaw[round(u * 22)]]
     a = (u - 0.5) * pi
-    end = local(0.089 * sin(a), 0.028 - 0.037 * cos(a), -0.102 + 0.069 * abs(sin(a)))
+    end = local(0.075 * sin(a), 0.018 - 0.039 * cos(a), -0.102 + 0.058 * abs(sin(a)))
     return p.lerp(end, v) - Z * (0.011 * sin(pi * v))
 
 
 cloth(
-    "Lower cheek", jowl, 22, 9, front, lambda u, v: (325 + 4 * sin(4 * u), 42 + 5 * v)
+    "Lower cheek",
+    lambda u, v: jowl(1 - u, v),
+    22,
+    9,
+    front,
+    lambda u, v: (
+        lm[jaw[round((1 - u) * 22)]].x * 627 * (1 - v) + 325 * v,
+        lm[jaw[round((1 - u) * 22)]].y * 627 * (1 - v) + 48 * v,
+    ),
 )
 lip = material("Lid rose", (0.227, 0.086, 0.066))
 for s in (-1, 1):
@@ -787,11 +816,13 @@ for s in (-1, 1):
 # A determined high chin, subtle squint and the ringlets escaping from
 # the forehead. Round the upper lid to follow each measured orbit.
 for i in (33, 133, 263, 362):
-    mesh.vertices[i].co -= turn @ (Y * (0.006 if i in (33, 133) else 0.0078))
-b.eyes(mesh, gaze=0.526, opening=0.00367)
+    mesh.vertices[i].co -= turn @ (Y * (0.0056 if i in (33, 133) else 0.0068))
+b.eyes(mesh, gaze=0.515, opening=0.00341)
 for mat in bpy.data.materials:
     if mat.name.startswith("Warm sclera"):
-        mat.diffuse_color = (0.301, 0.255, 0.207, 1)
+        mat.diffuse_color = (0.132, 0.096, 0.074, 1)
+    if mat.name.startswith("Hazel"):
+        mat.diffuse_color = (0.019, 0.011, 0.007, 1)
 chestnut = material("Chestnut", (0.017, 0.013, 0.011))
 copper = material("Copper", (0.049, 0.031, 0.025))
 for s in (-1, 1):
@@ -815,26 +846,37 @@ for s in (-1, 1):
             copper if i % 8 == 0 else chestnut,
         )
 salt = material("Salt grey", (0.168, 0.14, 0.123))
-# Sparse whiskers give way to a short, greying chin beard.
+ash = material("Tempered ash", (0.083, 0.066, 0.055))
+# Shorter groups start at different points on the upper lip. Split and
+# thin the ends where the greying moustache meets the beard.
+groom = Random(2573)
 for s in (-1, 1):
-    for i in range(19):
-        c = vs[61 if s < 0 else 291]
+    c = vs[61 if s < 0 else 291]
+    for i in range(44):
+        start = groom.uniform(0.018, 0.47)
+        end = groom.uniform(0.54, 1.18) if i % 4 else groom.uniform(0.26, 0.83)
+        lift = groom.uniform(0.004, 0.013)
+        curl = groom.uniform(0.006, 0.025)
+        projection = groom.uniform(0.004, 0.011)
+        sweep = groom.uniform(0.004, 0.016)
+        width = groom.uniform(0.00063, 0.00168)
 
         def whisker(t):
-            return vs[13].lerp(c, t) + turn @ V(
+            u = start + (end - start) * t
+            return vs[13].lerp(c, u) + turn @ V(
                 (
-                    s * (0.003 + 0.018 * t * t),
-                    -0.008 + 0.00036 * i - 0.007 * sin(pi * t),
-                    0.006 + 0.00054 * i - 0.017 * t**3 + 0.004 * sin(pi * t),
+                    s * (0.001 + sweep * t * abs(t) ** 0.2),
+                    -0.001 - projection * sin(t * 2.4) - 0.004 * sin(pi * u),
+                    lift + 0.002 * sin(6 * t + i) - curl * t * t + 0.003 * sin(pi * u),
                 )
             )
 
         b.tube(
             "Moustache",
             whisker,
-            lambda t: 0.0023 * (1 - 0.82 * t),
-            salt if i % 13 == 0 else chestnut if i % 3 else copper,
-            16,
+            lambda t: width * (1 - 0.93 * t**1.6),
+            groom.choice([salt, ash, ash, chestnut, copper, chestnut]),
+            10,
         )
     for j in range(13):
 
@@ -873,7 +915,7 @@ for tri in faces:
         b.tube(
             "Stubble",
             tuft,
-            lambda t: 0.0031 * (1 - 0.944 * t),
+            lambda t: 0.00235 * (1 - 0.944 * t),
             rng.choice([salt, copper, chestnut, chestnut]),
             8,
         )
@@ -891,7 +933,7 @@ for i in range(48):
                 -(0.034 + 0.009 * cos(a * 3)) * t,
             )
         ),
-        lambda t: 0.0037 * (1 - 0.92 * t),
+        lambda t: 0.00271 * (1 - 0.92 * t),
         salt if i % 5 == 0 else copper if i % 2 else chestnut,
         14,
     )
@@ -936,10 +978,48 @@ for s in (-1, 1):
         b.tube(
             "Loose wave",
             wave,
-            lambda t: 0.0062 * (0.173 + 0.827 * max(0, sin(pi * t)) ** 0.56),
+            lambda t: 0.00537 * (0.173 + 0.827 * max(0, sin(pi * t)) ** 0.56),
             chestnut if i % 4 else copper,
             25,
         )
+        # Thin hairs lift away from the broad locks along each wave.
+        for j in range(3):
+            root = groom.uniform(0.035, 0.54)
+            span = groom.uniform(0.212, 0.444)
+            twist = groom.uniform(0.007, 0.022)
+            spread = groom.uniform(-0.008, 0.008)
+            radius = groom.uniform(0.00055, 0.00158)
+
+            def stray(t):
+                f = root + span * t
+                angle = s * pi * f - 0.164
+                bow = twist * sin(t * 2.44)
+                return wave(f) + turn @ V(
+                    (
+                        bow * sin(angle) + 0.003 * t * cos(12 * t + i),
+                        -bow * cos(angle) + 0.004 * t * sin(8 * t + i),
+                        spread + bow * u + 0.005 * t * sin(11 * t + j),
+                    )
+                )
+
+            b.tube(
+                "Soot curl",
+                stray,
+                lambda t: radius * (1 - 0.94 * t * t),
+                groom.choice([chestnut, chestnut, copper, ash]),
+                11,
+            )
+for j in range(19):
+    a = (j - 9) * 0.081
+
+    def sweep(t):
+        return local(
+            0.101 * sin(a + 0.063 * sin(7 * t + j)),
+            -0.093 * cos(a) + 0.009 * cos(6 * t + j),
+            0.091 - 0.029 * sin(pi * t) + 0.006 * sin(j + 7 * t),
+        )
+
+    b.tube("Widow lock", sweep, lambda t: 0.0027 * (1 - 0.93 * t), chestnut, 12)
 for i in range(52):
     a = 1.017 + 4.199 * i / 51
     h = rng.uniform(0.119, 0.189)
@@ -956,10 +1036,27 @@ for i in range(52):
     b.tube(
         "Nape",
         lock,
-        lambda t: 0.0073 * (1 - t * t) + 0.00057,
+        lambda t: 0.0064 * (1 - t * t) + 0.00057,
         chestnut if i % 4 else copper,
         22,
     )
+    for k in range(2):
+        gap = groom.uniform(0.013, 0.029)
+        radius = groom.uniform(0.00057, 0.00149)
+
+        def wisp(t):
+            lift = gap * t * sin(2.93 * t)
+            return lock(t) + turn @ V(
+                (lift * sin(a), -lift * cos(a), 0.011 * t * sin(12 * t + k + i))
+            )
+
+        b.tube(
+            "Nape flyaway",
+            wisp,
+            lambda t: radius * (1 - 0.96 * t),
+            groom.choice([ash, chestnut, copper, chestnut]),
+            13,
+        )
 b.bone = "Locks"
 for s in (-1, 1):
     for i in range(18):

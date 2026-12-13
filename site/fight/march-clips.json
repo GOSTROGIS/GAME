@@ -1891,7 +1891,7 @@
       "Yield": 54
     }
   },
-  "6c51523d68767ea7d87db640fb2fddce869c1fc0a9a58495c32c56b22819ef0e": {
+  "a5fc7aaaa31f93275a3805e55eacebaca76e220a660f00d3e58e9d66c75a5b94": {
     "key": "cast/hett_sorn",
     "frames": {
       "Idle": 102,
@@ -2978,6 +2978,28 @@
       "Hit": 24,
       "Victory": 108,
       "Yield": 76
+    }
+  },
+  "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe": {
+    "key": "register/rasp_snail",
+    "frames": {
+      "Idle": 112,
+      "Move": 44,
+      "Attack": 84,
+      "Hit": 26,
+      "Victory": 88,
+      "Yield": 62
+    }
+  },
+  "39c01a115c7dc250a7692d1c378349dc099333ca83cab2716b26053171ba6dc7": {
+    "key": "register/sahr_the_red",
+    "frames": {
+      "Idle": 96,
+      "Move": 48,
+      "Attack": 88,
+      "Hit": 24,
+      "Victory": 90,
+      "Yield": 74
     }
   },
   "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8": {

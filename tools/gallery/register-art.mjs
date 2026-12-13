@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['the_lodger_in_brass', {
+    house: 'ninth_hour',
+    alt: 'A brass knob fills one eye socket of a grinning gaoler. His hands clutch the doorposts hinged to his belt.',
+  }],
+  ['jamb_lizard', {
+    house: 'ninth_hour',
+    alt: 'Rows of brass nameplates run from the ochre head of a lizard to the tip of its long curved tail.',
+  }],
   ['orrabas', {
     house: 'ninth_hour',
     alt: 'Orrabas stoops on his knuckles, chewing grass beneath the split skull of a ram. Bells hang from his sleeves.',

@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "sahr_the_red": (96, 48, 88, 24, 90, 74),
+    "rasp_snail": (112, 44, 84, 26, 88, 62),
     "nerin_veil": (104, 48, 82, 24, 108, 78),
     "saint_vespera_second_shadow": (114, 48, 86, 24, 92, 76),
     "arch_lumen_seraphel_orr": (116, 42, 86, 22, 104, 74),
@@ -304,6 +306,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "sahr_the_red",
+    "rasp_snail",
     "nerin_veil",
     "saint_vespera_second_shadow",
     "arch_lumen_seraphel_orr",
@@ -594,6 +598,7 @@ else:
 
 
 grips = {
+    "sahr_the_red": [("Hand.-1", "Quill"), ("Hand.1", "Paper")],
     "nerin_veil": [("Hand.1", "Mask"), ("Hand.-1", "Needle")],
     "iolan_reed": [("Hand.-1", "Acorn"), ("Hand.1", "Oar")],
     "nabroth": [("Hand.-1", "Pole")],
@@ -1241,6 +1246,41 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "sahr_the_red" and name == "Attack":
+
+        def sahr_tip(bone, xyz):
+            matrices = np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+            return (matrices @ np.linalg.inv(matrices[0]) @ [*xyz, 1])[:, :3]
+
+        nib = sahr_tip("Quill", (-325 / 775, -230 / 775, 1091 / 775))
+        seal = sahr_tip("Paper", (479 / 775, -147 / 775, 1033 / 775))
+        assert np.max(np.linalg.norm(nib[28:35] - seal[28:35], axis=1)) < 0.0001
+        writ = np.array([f["Writ"] for f in frames]).reshape(-1, 4, 4)
+        assert np.linalg.norm(writ[53, :3, 3] - [0, -1.515, 0.922]) < 1e-5
+        assert np.linalg.norm(writ[53, :3, 0]) > 0.99
+        assert np.linalg.norm(writ[67, :3, 0]) < 0.001
+        assert all(f"Tear.{s}.8" in moving for s in (-1, 1))
+
+    if actor == "rasp_snail":
+
+        def rasp(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        seam = np.linalg.norm((rasp("Leaf.4") - rasp("Leaf.5"))[:, :3, 3], axis=1)
+        if name == "Attack":
+            rim = rasp("Spindle")[:, :3, 0]
+            assert rim[0] @ rim[29] < -0.94
+            tip = rasp("Rasp.18")[:, :3, 3]
+            assert tip[29, 1] > -1.43 and tip[41, 1] < -2.31 and tip[59, 1] > -1.55
+            assert abs(tip[41, 0]) < 0.01 and 0.21 < tip[41, 2] < 0.26
+            assert seam[29] < 1e-4 and seam[34] > 0.30 and seam[-1] < 1e-4
+        else:
+            assert seam.max() < 1e-4
+        if name == "Move":
+            p = np.array([rasp(f"Sole.{i}")[:, :3, 3] for i in range(1, 7)])
+            assert np.ptp(p[:, :, 2], axis=1).min() > 0.012
+            assert np.ptp(p[:, :, 1], axis=1).min() > 0.083
 
     if actor == "nerin_veil":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

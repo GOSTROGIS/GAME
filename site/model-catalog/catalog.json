@@ -1,5 +1,5 @@
 {
-  "revision": "1656147ae8c5d6dbfed18e4426c2c7d663baf29f",
+  "revision": "eb70158bdcd36b403344d79e45e1071db458b498",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -5427,15 +5427,14 @@
     },
     "cast/hett_sorn": {
       "model": "work/actor-drafts/cast/hett_sorn/hett-sorn.glb",
-      "bytes": 9289472,
-      "sha256": "6c51523d68767ea7d87db640fb2fddce869c1fc0a9a58495c32c56b22819ef0e",
+      "bytes": 11515548,
+      "sha256": "a5fc7aaaa31f93275a3805e55eacebaca76e220a660f00d3e58e9d66c75a5b94",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
-        "timestamp": 1797097423
-      },
-      "archiveRevision": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa"
+        "commit": "eb70158bdcd36b403344d79e45e1071db458b498",
+        "timestamp": 1797127571
+      }
     },
     "cast/nima_cinder": {
       "model": "work/actor-drafts/cast/nima_cinder/nima-cinder.glb",
@@ -5457,7 +5456,8 @@
       "studio": {
         "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
         "timestamp": 1797097423
-      }
+      },
+      "archiveRevision": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa"
     },
     "bestiary/ash_ladle_golem": {
       "model": "work/actor-drafts/bestiary/ash_ladle_golem/ash-ladle-golem.glb",
@@ -5689,7 +5689,8 @@
       "studio": {
         "commit": "81191f17af9ddfcc30b57d3ab5201be0943206b6",
         "timestamp": 1797100810
-      }
+      },
+      "archiveRevision": "81191f17af9ddfcc30b57d3ab5201be0943206b6"
     },
     "bestiary/folio_stalker": {
       "model": "work/actor-drafts/bestiary/folio_stalker/folio-stalker.glb",
@@ -5766,7 +5767,8 @@
       "studio": {
         "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
         "timestamp": 1797102609
-      }
+      },
+      "archiveRevision": "be885e33613b9bb8355c8a0ed3333526baca3c97"
     },
     "bestiary/crust_stepper": {
       "model": "work/actor-drafts/bestiary/crust_stepper/crust-stepper.glb",
@@ -6965,6 +6967,28 @@
       "studio": {
         "commit": "04695fc6d0f245afea48136666400c766037da1c",
         "timestamp": 1797126016
+      }
+    },
+    "register/rasp_snail": {
+      "model": "work/actor-drafts/register/rasp_snail/courtyard/model.glb",
+      "sha256": "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe",
+      "bytes": 9834932,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "eb70158bdcd36b403344d79e45e1071db458b498",
+        "timestamp": 1797127571
+      }
+    },
+    "register/sahr_the_red": {
+      "model": "work/actor-drafts/register/sahr_the_red/courtyard/model.glb",
+      "sha256": "39c01a115c7dc250a7692d1c378349dc099333ca83cab2716b26053171ba6dc7",
+      "bytes": 13668496,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "eb70158bdcd36b403344d79e45e1071db458b498",
+        "timestamp": 1797127571
       }
     }
   }

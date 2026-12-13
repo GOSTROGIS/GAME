@@ -28,7 +28,7 @@ const fieldForms = {
   mantis:'pollen_skater cantor_in_oak gloam_cricket', tortoise:'anther_barge vellum_tortoise pail_newt rain_gable',
   eel:'vowel_eel knotjaw hymn_eel', lizard:'mortar_lung shuttleback',
   moth:'quench_dancer vitrifier razorwing_moth urn_moth',
-  snail:'grainshell keelseed compass_slug', nautilus:'escapement_nautilus',
+  snail:'rasp_snail grainshell keelseed compass_slug', nautilus:'escapement_nautilus',
   badger:'snuffcap halo_mole', octopus:'capstan_octopus silhouette_press',
   rat:'warp_shrew marrow_mouse finger_mice', fox:'graft_fox stonejaw_vixen barrow_listener',
   hound:'recess_hound cairn_hound graveheat_matron flint_pelt',

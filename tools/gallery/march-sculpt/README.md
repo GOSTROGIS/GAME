@@ -791,3 +791,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Nerin Veil](../../../docs/animation/nerin-veil.gif) | nerin.py | Head and Wing.1 |
 | [Saint Vespera Second Shadow](../../../docs/animation/saint-vespera-second-shadow.gif) | vespera.py | Head and Echo.Hand |
+
+### The blank inch
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Rasp Snail](../../../docs/animation/rasp-snail.gif) | raspsnail.py | Head and Spindle |
+| [Sahr the Red](../../../docs/animation/sahr-the-red.gif) | sahr.py | Head and Halo |

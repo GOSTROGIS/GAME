@@ -227,6 +227,23 @@ export const fittings=new Map([
       {id:'lock',name:'Warded locks',hp:4,damage:5,speed:-0.119,weight:13}
     ]}
   ]}],
+  ['sahr_the_red',{name:'Sahr the Red',file:'sahr-gear.glb',center:[.056,1.488,.221],span:1.621,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Antlers'},
+      {id:'scribe',name:'Scrivener’s quills',hp:6,damage:1,speed:0.081,weight:4},
+      {id:'press',name:'Printing crown',hp:11,damage:2,speed:-0.078,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Red cope'},
+      {id:'wax',name:'Wax seals',hp:10,speed:0.115,weight:7},
+      {id:'edict',name:'Roll guards',hp:22,damage:1,speed:-0.207,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bare wrists'},
+      {id:'ink',name:'Ink bands',hp:1,damage:3,speed:0.058,weight:4},
+      {id:'scar',name:'Scar clasps',hp:5,damage:6,speed:-0.147,weight:14}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

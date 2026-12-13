@@ -782,5 +782,33 @@
       "combat": "72def6d605353efa4d0320ceefdd92d4a0835183cb9abe073ec12d36a3e55ae0"
     },
     "sheetSha256": "d0cf037c0c4f4cc3dc5141320d6dd0fd19cc0c678a3a6ad7e3740a2a6f47b38c"
+  },
+  "register/rasp_snail": {
+    "sha256": "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe",
+    "portrait": "site/factions/ninth_hour/rasp_snail.png",
+    "portraitSha256": "7c8937b7c1c718eb000616d83d182abfeb39696de21b7140269d81f9ca099407",
+    "silhouette": "Two eyes rise against the paper on the spool. A silver tongue extends past the ring of teeth and curves back toward the red wax.",
+    "rear": "Gold studs frame a carved rosette on each end of the spindle. The red edge of the paper falls clear of the folded foot and reaches the ground.",
+    "views": {
+      "study": "ea2c1560a25a6a79ca733a17c4109e914bf8728f810246bebf7c2bcfba3ffee8",
+      "side": "f657bb750791a720ae0648f9849ef2f2a91f3c4f60ffe6891ec2c49ab8140dc6",
+      "rear": "e76f6e822e3a4e3f2fa3c1bb1bd8da5f7ac34c564f8a39fd26f6f537231e4d89",
+      "combat": "76f78d125b184197d51054d50e13cd3c2829e91b35372136a46ed49789a895f3"
+    },
+    "sheetSha256": "b2206cba699f261c9b58eeed20571b43e68c25c38e5c3e7445d13d155b02d955"
+  },
+  "register/sahr_the_red": {
+    "sha256": "39c01a115c7dc250a7692d1c378349dc099333ca83cab2716b26053171ba6dc7",
+    "portrait": "site/factions/ninth_hour/sahr_the_red.png",
+    "portraitSha256": "98dd7af439ddfb3806c97db6d9cde69ca33b8445e53a855b3de1ec1bf3761db5",
+    "silhouette": "Twin strips of parchment run from the lower lids to the floor. The top pair of arms offers a feather and a sealed writ while the lower palms open below them.",
+    "rear": "The beak bears an iron ring clear of the robe in profile. The two sets of sleeves fall separately and the brocade runs down to a ragged train.",
+    "views": {
+      "study": "64cd2a90afa6ed841ee8896058771d88faf9654911ec59784eb72120fa950a39",
+      "side": "30f5387fce145b5e9d26b01ad551092002e26fba113e499d449e861f84ef3438",
+      "rear": "6284876f93c0771463f3004485848d659c92e3902344d09b64164790073f3920",
+      "combat": "a889a46c6d5e07519da2a99686c0677b52f4c7aa966d0c6a86abab416e91da26"
+    },
+    "sheetSha256": "566c436e8387dc39bc82632e802b17804b24cafba842b076afd7ff2789860327"
   }
 }

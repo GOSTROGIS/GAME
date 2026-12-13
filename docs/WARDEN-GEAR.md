@@ -148,6 +148,12 @@ The doors in Vespera’s crown match those cut into her second shadow. The moon,
 
 ![Saint Vespera in both sets from the front and back, attacking and moving](vespera-gear.jpg)
 
+### [Sahr the Red](https://gostrogis.github.io/GAME/fight/?player=sahr_the_red&opponent=knucklelatch)
+
+Sahr wears each wrist selection on all four forearms. The bands count once toward his load, just as a pair of cuffs would. The printing crown, roll guards and four scar clasps add 38 health and 9 damage at 47 load.
+
+![Sahr the Red in both sets from the front and back, attacking and moving](sahr-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.
