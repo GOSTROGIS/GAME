@@ -1,50 +1,50 @@
 {
-  "sha256": "99f81451db19277c5600349a38ecd1130102c4dbc06673acb3798c5d061678a5",
-  "joint": "Jaw",
+  "sha256": "e6ab438ff299baa6534adbceb17a5e3c163f8adb1843d935de20bf59e885006e",
+  "joint": "Fingers1",
   "stats": {
     "Attack": [
-      15471,
-      14294,
-      13829,
-      13096
+      14620,
+      13948,
+      13263,
+      12602
     ],
     "Hit": [
-      14790,
-      12260,
-      12257,
-      9213
+      14488,
+      11711,
+      11440,
+      8553
     ],
     "Idle": [
-      10712,
-      8440,
-      10523,
-      9554
+      10205,
+      8166,
+      10228,
+      9158
     ],
     "Move": [
-      12459,
-      8986,
-      13457,
-      13220
+      12072,
+      8402,
+      12796,
+      12549
     ],
     "Victory": [
-      10345,
-      10744,
-      12508,
-      11012
+      9963,
+      10269,
+      10821,
+      10302
     ],
     "Yield": [
-      7979,
-      12613,
-      13114,
-      13168
+      7605,
+      11986,
+      12750,
+      12773
     ]
   },
   "bones": 24,
-  "meshes": 19,
-  "sampledVertices": 69165,
-  "movedVertices": 1311,
-  "peakTravelInModelDiagonals": 0.020758776684197934,
-  "changedPixels": 62,
-  "modelPixels": 15542,
+  "meshes": 25,
+  "sampledVertices": 86776,
+  "movedVertices": 2712,
+  "peakTravelInModelDiagonals": 0.01268075575464695,
+  "changedPixels": 128,
+  "modelPixels": 15304,
   "animationClips": 6
 }

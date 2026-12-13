@@ -1,13 +1,13 @@
 {
-  "sha256": "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4",
+  "sha256": "5b3ee35f73eb69111cf9f413f6d9a2f0c3fa983ba385b2d3e194656e83e38478",
   "portrait": "assets/characters/npcs/lucent-synod/canoness-vael-kindly-knife-v2.png",
   "portraitSha256": "82968872a1f807d516f3c456ad1b02711385d8a26e89648d57279ed153326ee4",
-  "silhouette": "Fluted fabric conceals the face as in the portrait. The lifted palm collects six lights. The three rear leaf pivots on each side allow distinct arcs in profile.",
-  "rear": "Window panels ride on staggered round hinges over a plated spine. Neighboring leaves in the revised export were checked for intersections across all 394 samples.",
+  "silhouette": "The closed nacre veil falls in scalloped pleats below the shoulders. Fine rows of gilt stitching lead into a fitted breastpiece. A long embroidered point hangs between the greaves above the ankles.",
+  "rear": "Six lancet windows retain their staggered hinges and inset tracery. Both hip plates clear the turned edges of the stole across all 394 frames. The lifted glove gathers all six lights back into the palm.",
   "views": {
-    "study": "746ca036c41a4b18f54fd3e32f5e85fb77a78813b6544262e06cb002e41417e4",
-    "side": "62639d0cae1885d8229e45a3cd8d99c4257000c7e752e95ed52ba514971e1916",
-    "rear": "15b6a4005529574b007219ced9690e1c98bab93f1f62856ad94b999d5ecd8fa0",
-    "combat": "008f2a18bca109fde25c8c2dd6c6014c025e3fd471aedfd3291dd1371c145c86"
+    "study": "f38691b32ecc6992da8b31c784ae89ab6c19c6f4dbaf05f9d3a97bc369d310f8",
+    "side": "779274fa965e9f90b164003daff3b1268c261879216c115992c03047bd8af7d9",
+    "rear": "7fccb9405f5e291278975160005f24b7635d321a308c29b31432b74c891127be",
+    "combat": "ffcdf5da0023a0bc2ab4d78c1da52d0cfbae7703112120996122b6927f003752"
   }
 }

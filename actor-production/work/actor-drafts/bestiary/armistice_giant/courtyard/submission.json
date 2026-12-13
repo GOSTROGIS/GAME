@@ -1,13 +1,13 @@
 {
-  "sha256": "891c677ee570bc559c139d28789ba67e1fb87aa84466e37efbffcab453443174",
+  "sha256": "ff5a7f948ae79ae947a31fdf3d00b85f84de2dfef4af18ada64a1b852694ed17",
   "portrait": "assets/bestiary/forms/march-deserters/armistice-giant-v1.png",
   "portraitSha256": "3d71103df5e943a13a5b57ce7fc9c8f74e89696edb9f74d9bc1c41aed5f25112",
-  "silhouette": "Two masks turn in opposition above separate collars. From the side the shared banner and curved breastplate carry their depth through both turns. Minor cloth overlap at full extension.",
-  "rear": "The braided medallion and border trim give the joined back a centerline below the two necks. Shared hem settles after the lunge.",
+  "silhouette": "A gilded border separates the pale standard from the two dark collars. Twelve uneven streamers part over the masks as the envoys turn. Red end ties hang free of both shoulders.",
+  "rear": "The braided waist drum sits below the two halves of the standard. The folded linen shows both stitched seals on the reverse. Narrow threads trail the longer strips.",
   "views": {
-    "study": "568712b5dbc5b853d9fc228c5767ce9f0a38f5bba8ae891915cc23077266cd75",
-    "side": "0529d26e5949ef24a8d137167a44561ccbec358cab9acb5f60f8a772134a6bcb",
-    "rear": "c936fb3d1d0db673259e7bb183425888553109fe78dca7be918027b8307738c4",
-    "combat": "0520e927ab6ad0fed85580dd78bd8729e897dd7f7b27522a0941f3a71b9d6c4a"
+    "study": "adb3f8c11961585ad999284344448e744ffffaf09a9d1cb7d9ef24ee7dfee14c",
+    "side": "412e882729640c4d3abb434a56774fb68ede69c322534ab0bb6aba7ae57affd5",
+    "rear": "63b74d36142a610dcac94cc095f2cd480491c2860a2ef05e3449e494e48f2260",
+    "combat": "43fc1bfec0478ad459918b6ba215f4955bc17496651b7f132e7d5736453fc8e3"
   }
 }
