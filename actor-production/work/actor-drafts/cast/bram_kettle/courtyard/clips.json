@@ -1,0 +1,20 @@
+{
+  "sha256": "735e56dd19fd9f954e4cb10aa6cc8a8166391ad5dbf34dbad26eb601dca9ccc4",
+  "joint": "Kettle",
+  "bones": 26,
+  "meshes": 29,
+  "animationClips": 6,
+  "sampledVertices": 82535,
+  "movedVertices": 8584,
+  "peakTravelInModelDiagonals": 0.05109639259314376,
+  "changedPixels": 777,
+  "modelPixels": 8284,
+  "stats": {
+    "Attack": 8993,
+    "Hit": 7428,
+    "Idle": 4989,
+    "Move": 8535,
+    "Victory": 5600,
+    "Yield": 8875
+  }
+}

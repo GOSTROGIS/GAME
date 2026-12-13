@@ -1,0 +1,20 @@
+{
+  "sha256": "1a041a05ba2299df5e21d66d6d00c201881cead93d2d5b695ccd8e5ef6ab55b3",
+  "joint": "Road5",
+  "bones": 37,
+  "meshes": 22,
+  "animationClips": 6,
+  "sampledVertices": 70466,
+  "movedVertices": 2215,
+  "peakTravelInModelDiagonals": 0.011229073272248067,
+  "changedPixels": 381,
+  "modelPixels": 8723,
+  "stats": {
+    "Attack": 8299,
+    "Hit": 8121,
+    "Idle": 5695,
+    "Move": 8858,
+    "Victory": 6511,
+    "Yield": 8078
+  }
+}
