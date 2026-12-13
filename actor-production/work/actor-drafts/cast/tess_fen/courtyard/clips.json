@@ -1,0 +1,50 @@
+{
+  "sha256": "47cd28012d89098dd3c978704bd23530f66c7d84792edb45e575b5e48c9028a3",
+  "joint": "Spade",
+  "stats": {
+    "Attack": [
+      11483,
+      18399,
+      15897,
+      4505
+    ],
+    "Hit": [
+      12546,
+      12663,
+      11345,
+      7361
+    ],
+    "Idle": [
+      8246,
+      5705,
+      7941,
+      7853
+    ],
+    "Move": [
+      12472,
+      11039,
+      12781,
+      13115
+    ],
+    "Victory": [
+      10840,
+      11412,
+      11161,
+      3502
+    ],
+    "Yield": [
+      11117,
+      15434,
+      17416,
+      17893
+    ]
+  },
+  "bones": 44,
+  "meshes": 5,
+  "sampledVertices": 14309,
+  "movedVertices": 436,
+  "peakTravelInModelDiagonals": 0.016695777287826574,
+  "changedPixels": 673,
+  "modelPixels": 14754,
+  "animationClips": 6
+}
