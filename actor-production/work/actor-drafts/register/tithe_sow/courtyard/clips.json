@@ -1,0 +1,50 @@
+{
+  "sha256": "795e144c1137fc53535e6447dfd72beaa373285bae65784ada7a0e7ba5294b75",
+  "joint": "Tray",
+  "stats": {
+    "Attack": [
+      7807,
+      12217,
+      11984,
+      7521
+    ],
+    "Hit": [
+      8135,
+      10530,
+      10019,
+      7369
+    ],
+    "Idle": [
+      6345,
+      6269,
+      6294,
+      6213
+    ],
+    "Move": [
+      8613,
+      8336,
+      8037,
+      8595
+    ],
+    "Victory": [
+      9532,
+      7759,
+      7727,
+      1373
+    ],
+    "Yield": [
+      8216,
+      10428,
+      10806,
+      10779
+    ]
+  },
+  "bones": 62,
+  "meshes": 22,
+  "sampledVertices": 57743,
+  "movedVertices": 10388,
+  "peakTravelInModelDiagonals": 0.040390772983849174,
+  "changedPixels": 897,
+  "modelPixels": 10751,
+  "animationClips": 6
+}
