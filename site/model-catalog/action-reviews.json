@@ -1874,5 +1874,33 @@
       "combat": "a2e293c10d2b054a2692bb39d8349ba9b65e56e28dce7f94da71416bd28efd42"
     },
     "sheetSha256": "23c4189cd12513ed953f449ba452dc88723a9c3cf7d8f26a3637beadfe54c467"
+  },
+  "register/griff_thatcham": {
+    "sha256": "c730dd5ad235820a1eaad250ce40c576248a9b2c9ee5bb25d5facf2933cb5460",
+    "portrait": "site/factions/pelt_court/griff_thatcham.png",
+    "portraitSha256": "a6c1c33145976105ce65a25cbb9f8850715e2485be4d06e2d9282d8f9d171733",
+    "silhouette": "A low brow and folded jowls rise above a knotted stock. Two brass pans hang beneath the beam.",
+    "rear": "The paneled doublet opens into a scalloped peplum above the gathered breeches.",
+    "views": {
+      "study": "579f0fde2aad66925feed3946576388cce0844172735f3a234345b993d773d0d",
+      "side": "959da81c0fede103edddf44905faf3c71792f863c4f87c47f3856b1ddc368f1f",
+      "rear": "999c2a425ddba4946543dbda2916e8f21f3b8784fdc41fc139cb715daf1161fe",
+      "combat": "9ab56b9a264fd169a805473dac04c0248f37660393e6ea10817a9fd11da7fd29"
+    },
+    "sheetSha256": "8fa744f78594dc384a77ca2cf807fada2e9d27bebeede9961812f4d9a00c0611"
+  },
+  "register/arda_ducket": {
+    "sha256": "87a0ccb2203e15ffc61e3d5c80d3f3c7bff0390382e6214cf2a7d30dda34ed10",
+    "portrait": "site/factions/pelt_court/arda_ducket.png",
+    "portraitSha256": "8d2edc624b042a2a33e4e1aab05193cf5e04827263a43ab56c6e761f63b71969",
+    "silhouette": "A brass mill rule rests between the forepaws above an apron tied with hemp.",
+    "rear": "A crosshatched paddle tail breaks through the gathered folds of the moss-green gown.",
+    "views": {
+      "study": "e7dee44d311f1c0bd384c3296a6f60a0fac4f08334f80321cd114c46c11dfc41",
+      "side": "0eb39e6785b94f58e1e3440ff6ccdf998f8cff8044945351a8f30e05e6d7651d",
+      "rear": "ba005aa27a8489e31eb3f2e60406d19f539b65ce85df28233ee112f44c30ab7a",
+      "combat": "5fe472567ae761b1f81d64866caa30ac4263e6641e351b899595a9217fd9e8c3"
+    },
+    "sheetSha256": "6cc9a6b902da557b07dfdf8bb30945d101c78848f5328827c4a6c8e2b54c4600"
   }
 }

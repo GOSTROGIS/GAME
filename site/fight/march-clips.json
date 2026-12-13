@@ -3332,6 +3332,17 @@
       "Yield": 81
     }
   },
+  "87a0ccb2203e15ffc61e3d5c80d3f3c7bff0390382e6214cf2a7d30dda34ed10": {
+    "key": "register/arda_ducket",
+    "frames": {
+      "Idle": 102,
+      "Move": 54,
+      "Attack": 87,
+      "Hit": 25,
+      "Victory": 101,
+      "Yield": 79
+    }
+  },
   "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07": {
     "key": "register/avar_smoke",
     "frames": {
@@ -3506,6 +3517,17 @@
       "Hit": 23,
       "Victory": 101,
       "Yield": 74
+    }
+  },
+  "c730dd5ad235820a1eaad250ce40c576248a9b2c9ee5bb25d5facf2933cb5460": {
+    "key": "register/griff_thatcham",
+    "frames": {
+      "Idle": 108,
+      "Move": 36,
+      "Attack": 82,
+      "Hit": 24,
+      "Victory": 87,
+      "Yield": 71
     }
   },
   "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7": {

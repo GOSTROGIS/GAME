@@ -652,6 +652,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-joric-loam.jpg) · [Player views](yard-joric-loam-players.jpg)
 
+## Measures of debt
+
+[Griff Thatcham](animation/griff-thatcham.gif) · Leave the arc of the bronze pans before they clash on frame 43.
+
+[Arda Ducket](animation/arda-ducket.gif) · Step to one side when Arda levels the mill rule on frame 44.
+
+[Impact frames](yard-griff-thatcham.jpg) · [Player views](yard-griff-thatcham-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

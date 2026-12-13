@@ -490,6 +490,18 @@ Alma kept both spoons on the books for seventeen winters. The marks inside the b
 
 ![Alma Fenning in both sets from the front and back, attacking and moving](fenning-gear.jpg)
 
+### [Griff Thatcham](https://gostrogis.github.io/GAME/fight/?player=griff_thatcham&opponent=knucklelatch)
+
+The loaf Griff confiscates at noon never reaches the scales. His children collect it by the side door after dark. Knot, weights and cord add 15 health and 4 damage at 14 load. Balance, scales and stamps weigh 47.
+
+![Griff Thatcham in both sets from the front and back, attacking and moving](griff-gear.jpg)
+
+### [Arda Ducket](https://gostrogis.github.io/GAME/fight/?player=arda_ducket&opponent=knucklelatch)
+
+Arda marks the height of each chapel step on the rule she inherited from her mother. Only the top notch is dry. Rushes, sacks and rules add 15 health and 4 damage at 14 load. Gates, wheels and cogs weigh 46.
+
+![Arda Ducket in both sets from the front and back, attacking and moving](arda-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

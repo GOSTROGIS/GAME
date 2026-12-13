@@ -1196,6 +1196,40 @@ export const fittings=new Map([
       {id:'spoon',name:'Silver spoons',hp:4,damage:6,speed:-0.14,weight:13}
     ]}
   ]}],
+  ['griff_thatcham',{name:'Griff Thatcham',file:'griff-gear.glb',center:[0,1.457,.118],span:1.969,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare brow'},
+      {id:'blue',name:'Guild knot',hp:5,damage:1,speed:0.107,weight:4},
+      {id:'scale',name:'Bread balance',hp:13,damage:1,speed:-0.091,weight:12}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Silk stock'},
+      {id:'lead',name:'Half weights',hp:8,speed:0.124,weight:7},
+      {id:'pan',name:'Scales of office',hp:24,damage:1,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'twine',name:'Parcel cord',hp:2,damage:3,speed:0.057,weight:3},
+      {id:'loaf',name:'Loaf stamps',hp:5,damage:6,speed:-0.134,weight:12}
+    ]}
+  ]}],
+  ['arda_ducket',{name:'Arda Ducket',file:'arda-gear.glb',center:[0,1.416,.097],span:1.954,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare brow'},
+      {id:'rush',name:'Bound rushes',hp:4,speed:0.121,weight:3},
+      {id:'sluice',name:'Lower gates',hp:11,damage:2,speed:-0.086,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Mill smock'},
+      {id:'sack',name:'Meal sacks',hp:9,damage:1,speed:0.127,weight:8},
+      {id:'wheel',name:'Water wheels',hp:23,damage:1,speed:-0.193,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'rule',name:'Flood rules',hp:2,damage:3,speed:0.06,weight:3},
+      {id:'cog',name:'Pawl wheels',hp:5,damage:6,speed:-0.137,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

@@ -652,6 +652,16 @@ export const legacyProfiles={
     move:[49, 1.63, 0, 2.14, 'The purse swings out. Step away before the sling snaps forward.', .51],
     recovery:1.04
   },
+  griff_thatcham:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Griff Thatcham',region:'Hearthmere',
+    move:[43, 2.55, 0, 1.89, 'Griff lifts the scales. Step aside before the bronze pans clash.', .53],
+    recovery:1.04
+  },
+  arda_ducket:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Arda Ducket',region:'Sluice Chapel',
+    move:[44, 1.78, 0, 2.14, 'Arda levels the mill rule. Step off its line as she reaches forward.', .54],
+    recovery:1.04
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

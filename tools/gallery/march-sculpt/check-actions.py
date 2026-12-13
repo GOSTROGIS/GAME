@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "arda_ducket": (102, 54, 87, 25, 101, 79),
+    "griff_thatcham": (108, 36, 82, 24, 87, 71),
     "alma_fenning": (107, 51, 93, 26, 104, 81),
     "joric_loam": (112, 38, 92, 23, 95, 78),
     "batty_latchford": (108, 53, 94, 24, 109, 83),
@@ -382,6 +384,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "arda_ducket",
+    "griff_thatcham",
     "alma_fenning",
     "joric_loam",
     "batty_latchford",
@@ -1429,6 +1433,60 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "arda_ducket":
+
+        def sluice_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        rule = sluice_track("Rule")
+        for joint in ("Hand.-1", "Hand.1", "Cord"):
+            contact = np.linalg.inv(rule) @ sluice_track(joint)
+            assert np.abs(contact[:, :3, 3] - contact[0, :3, 3]).max() < 0.00001
+        if name == "Attack":
+            endpoint = (
+                rule
+                @ np.linalg.inv(rule[0])
+                @ np.array([199 / 533, -317 / 533, 926 / 533, 1])
+            )
+            assert np.linalg.norm(endpoint[44, :3] - [0, -1.51, 1.16]) < 0.002
+            assert endpoint[:, 1].argmin() == 44
+
+    if actor == "griff_thatcham":
+
+        def guild(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        beam = np.linalg.inv(guild("Grip.-1")) @ guild("Handle")
+        assert abs(beam[:, :3, 3]).max() < 0.0001
+        for s in (-1, 1):
+            for parent, child in (
+                ("Chest", f"Arm.{s}"),
+                (f"Arm.{s}", f"Forearm.{s}"),
+                (f"Forearm.{s}", f"Hand.{s}"),
+                ("Yoke", f"Pan.{s}"),
+                (f"Cuff.{s}", f"Weight.{s}.-1"),
+                (f"Cuff.{s}", f"Weight.{s}.1"),
+            ):
+                local = np.linalg.inv(guild(parent)) @ guild(child)
+                assert abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.0001
+            assert guild(f"Pan.{s}")[:, 2, 1].max() < -0.89
+            measure = guild(f"Measure.{s}")
+            scale = np.linalg.norm(measure[:, :3, 0], axis=1)
+            if name == "Attack":
+                foot = guild(f"Boot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                assert scale[25] < 0.001 and scale[43] > 3.999 and scale[57] < 0.001
+                assert abs(measure[43, :3, 3] - [s * 0.011, -2.02, 1.04]).max() < 0.0001
+                assert s * measure[37, 0, 3] > 0.56
+            else:
+                assert scale.max() < 0.001
+            for i in range(6):
+                size = np.linalg.norm(guild(f"Crumb.{s}.{i}")[:, :3, 0], axis=1)
+                if name == "Attack":
+                    assert size[42] < 0.001 and size[46] > 0.999 and size[63] < 0.001
+                else:
+                    assert size.max() < 0.001
 
     if actor == "alma_fenning":
 

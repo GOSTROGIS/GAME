@@ -7381,6 +7381,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/griff_thatcham": {
+      "model": "work/actor-drafts/register/griff_thatcham/courtyard/model.glb",
+      "sha256": "c730dd5ad235820a1eaad250ce40c576248a9b2c9ee5bb25d5facf2933cb5460",
+      "bytes": 8974724,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/arda_ducket": {
+      "model": "work/actor-drafts/register/arda_ducket/courtyard/model.glb",
+      "sha256": "87a0ccb2203e15ffc61e3d5c80d3f3c7bff0390382e6214cf2a7d30dda34ed10",
+      "bytes": 10888884,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }

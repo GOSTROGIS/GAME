@@ -2663,6 +2663,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "griff_thatcham":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.34231, 0.16108, (0, -0.069, 0.949), 2.18),
+                    (-1.43137, 0.15977, (0, -0.09, 0.949), 2.201),
+                    (2.75736, 0.22003, (0, -0.09, 0.949), 2.274),
+                    (0.40582, 0.24103, (0, -0.071, 0.952), 2.232),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "arda_ducket":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.061, 0.097, (0, 0.002, 1.103), 2.53),
+                    (1.308, 0.097, (0, 0.002, 1.103), 2.53),
+                    (3.381, 0.097, (0, 0.002, 1.103), 2.53),
+                    (0.49, 0.153, (0, 0.002, 1.103), 2.53),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

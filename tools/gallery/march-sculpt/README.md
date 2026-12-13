@@ -1064,3 +1064,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Joric Loam](../../../docs/animation/joric-loam.gif) | joric.py | Head and Brush.2 |
 | [Alma Fenning](../../../docs/animation/alma-fenning.gif) | almafenning.py | Head and Purse |
+
+### Measures of debt
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Griff Thatcham](../../../docs/animation/griff-thatcham.gif) | griff.py | Head and Yoke |
+| [Arda Ducket](../../../docs/animation/arda-ducket.gif) | arda.py | Head and Rule |
