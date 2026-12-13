@@ -1,0 +1,50 @@
+{
+  "sha256": "9295dc31b41b32d9c3322849e93da0aa1654b0c8d4e44297e7f59f1747860e8f",
+  "joint": "Selvedge15",
+  "stats": {
+    "Attack": [
+      10553,
+      11180,
+      11679,
+      7603
+    ],
+    "Hit": [
+      9685,
+      8739,
+      7239,
+      4688
+    ],
+    "Idle": [
+      9114,
+      9417,
+      9131,
+      6789
+    ],
+    "Move": [
+      9600,
+      8958,
+      9800,
+      9846
+    ],
+    "Victory": [
+      9101,
+      10000,
+      10116,
+      8108
+    ],
+    "Yield": [
+      7345,
+      8627,
+      9058,
+      9585
+    ]
+  },
+  "bones": 53,
+  "meshes": 17,
+  "sampledVertices": 65893,
+  "movedVertices": 2092,
+  "peakTravelInModelDiagonals": 0.03144511789586088,
+  "changedPixels": 211,
+  "modelPixels": 10767,
+  "animationClips": 6
+}
