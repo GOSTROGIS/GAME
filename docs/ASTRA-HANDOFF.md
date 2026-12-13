@@ -40,7 +40,7 @@ The [faction registers](../packages/content/src/faction-registers.json) add 1,51
 
 The Saints and the Pit each have 20 principals, 34 attendants and 20 separate beasts. Follow each demon’s `saintId` and the corresponding Saint’s keeper relationship to find the two opposing beasts. The Court of Hide and Horn has 54 upright beastfolk. Their anatomy should guide the faces, equipment and gait. Give them the same growth potential as other humanoids.
 
-The registers record stories and appearance directions. The [concept ledger](../tools/gallery/register-art.mjs) lists 47 new members and 20 infernal beasts with paintings. Of those, 67 have four reviewed Blender views, six animations and playable Yard encounters. Each illustrated register entry links to the original painting. Add its fight and model links only after the reviewed export is indexed.
+The registers record stories and appearance directions. The [concept ledger](../tools/gallery/register-art.mjs) lists 50 new members and 20 infernal beasts with paintings. Of those, 67 have four reviewed Blender views, six animations and playable Yard encounters. Bessie Surl, Harlowe Nitt and Liria Whelp await sculpts. Each illustrated register entry links to the original painting. Add its fight and model links only after the reviewed export is indexed.
 
 ## Reconcile the whole roster
 

@@ -1,5 +1,17 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['bessie_surl', {
+    house: 'drowned_pilots',
+    alt: 'A silver braid falls over Bessie’s ochre storm coat. She holds a reel of line and a little bell beneath a shipwreck.',
+  }],
+  ['harlowe_nitt', {
+    house: 'rime_watch',
+    alt: 'The bearded warden shields his eyes against the snow. A green mitten carries a wick burning inside a sleeve of ice.',
+  }],
+  ['liria_whelp', {
+    house: 'tide_mothers',
+    alt: 'A grey-haired midwife in a red shawl counts the knots in a birth cord. Many more hang from her belt.',
+  }],
   ['ulla_spadeley', {
     house: 'root_choir',
     alt: 'The white-browed orchardist studies a pear with tiny roots. Her other hand rests on a polished horn spade.',
