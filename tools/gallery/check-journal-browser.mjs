@@ -44,7 +44,7 @@ try{
       routes.add(new URL(await link.getAttribute('href')).searchParams.get('dungeon'));
     }
   }
-  assert.deepEqual([targets.size,leaders.size,routes.size],[22,31,3]);
+  assert.deepEqual([targets.size,leaders.size,routes.size],[22,31,4]);
   assert.deepEqual(errors,[]);
-  console.log('Journal passed for all 22 regions, 31 leaders and 3 dungeons on a 350px screen.');
+  console.log('Journal passed for all 22 regions, 31 leaders and 4 dungeons on a 350px screen.');
 }finally{await browser.close()}

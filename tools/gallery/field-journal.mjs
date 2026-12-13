@@ -41,7 +41,7 @@ export async function publishJournal({file,e,cast}){
     const animal=opponents[key],houses=registers.filter(h=>h.region===id);
     if(!animal?.key||seen.has(key)||!hasBeastVariants(key)||!houses.length)throw Error('Check sighting in '+id);
     seen.add(key);
-    const dungeon=dungeons.find(d=>d.region===id);
+    const dungeon=dungeons.find(d=>d.floors.some(f=>f.region===id));
     const links=houses.map(h=>{
       const leader=leaders.get(h.id);
       return `<a href="../../factions/${h.id}/register/#leadership"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="${e(h.mark)}"/></svg><span>${e(h.name)}<small>${e(leader.member.name)} · ${e(leader.office)}</small></span></a>`;

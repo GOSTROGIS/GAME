@@ -1,8 +1,8 @@
 // Every floor is a full Yard encounter. Floor numbers double as mastery depths,
 // so preserve route IDs and order across content updates.
 function route(id,name,region,lore,hazard,stages){
-  const floors=stages.map(([opponent,name,lore],i)=>({
-    opponent,name,lore,region,tier:i+1,hazard
+  const floors=stages.map(([opponent,name,lore,place=region],i)=>({
+    opponent,name,lore,region:place,tier:i+1,hazard
   }));
   return {id,name,region,lore,floors};
 }
@@ -31,6 +31,14 @@ export const dungeons=[
       ['sump_ox','The Glass Drain','A strip of Sile’s sleeve floats in the horn. The patient has stitched his name into its hem.'],
       ['hush_ape','Listening Gallery','Each footfall wakes the voice beneath the floorboards. Vesper knows the voice now.'],
       ['vathriel','The Answering Bell','The prince opens his second mouth. The patient asks Vesper to strike his name from the book.']
+    ]),
+  route('third-knot','The Third Knot','Veil Coast',
+    'Dolly set one bowl aside for the lost traveller. Come morning, three wet spoons lay beside it.',
+    'Three tide marks burst in turn. Move towards the blue lamps to escape.',[
+      ['brackish_mimic','A Harbour in Miniature','Three little boats knock against the quay on its back. One carries a reel of line.'],
+      ['bessie_surl','The Seventh Tide','Bessie unwinds her line. Each arm’s length gives her another breath and puts out a light on the winter shore.','Gloamharbor'],
+      ['harlowe_nitt','The Inland Light','Harlowe lifts his lantern. The wrecks spell his son’s name three times. Only the oldest hull still has a keel.','Veil Coast Frontier'],
+      ['liria_whelp','The Birth Cord','Liria ties a third knot. Three voices call her Mother. The middle one remembers what Dolly put in the broth.']
     ])
 ];
 
@@ -64,6 +72,12 @@ export function createExpeditions(storage){
     const {depth,floor,clears}=state;
     // A changed selector or stale load must never credit a different encounter.
     if(world.opponent!==floor.opponent||world.enemy.stats.tier!==floor.tier)return world;
+    // The last witness guards the cord here. A free duel against her
+    // retains her ordinary register stats and awards no boss premium.
+    if(id==='third-knot'&&depth===state.dungeon.floors.length){
+      world.enemy.bossPhase=1;
+      world.enemy.stats.group='bosses';
+    }
     world.region=floor.region;
     world.dungeon=id;
     world.depth=depth;
@@ -108,6 +122,11 @@ export function createExpeditions(storage){
     }
     if(id==='reed-tithe'){
       seal(x,z,1.1+.21*depth,1.9-.1*depth);
+    }else if(id==='third-knot'){
+      // Start where the traveller stands, then pull towards open ground.
+      // Space the three circles a little over one diameter apart.
+      const side=x>0?-1:1;
+      for(let i=0;i<3;i++)seal(x+side*1.52*i,z,.74,1.18+i*.58);
     }else if(id==='silent-index'){
       seal(x,z,.86,1.3);
       seal(x,z,1.32+.16*depth,2.3);

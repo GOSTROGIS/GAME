@@ -23,11 +23,10 @@ test('complete every authored floor through the actual simulation and resume aft
     assert(floors.length>=3&&floors.length<=5);
     for(const [index,floor] of floors.entries()){
       const routes=createExpeditions(store);
-      const {opponent,tier,region}=floor;
+      const {opponent,tier}=floor;
       assert(!seen.has(opponent));
       seen.add(opponent);
-      assert.equal(opponents[opponent].region,region);
-      assert.equal(opponents[opponent].group==='bosses',index===floors.length-1);
+      assert.equal(opponents[opponent].region,floor.region);
       assert.equal(routes.status(player,id).floor,floor);
       const world=routes.prepare(encounter(opponent,{tier,
         growth:{vigor:100,strength:80,dexterity:40,endurance:50},
@@ -35,7 +34,9 @@ test('complete every authored floor through the actual simulation and resume aft
       }),id,false);
       assert.equal(world.depth,index+1);
       assert.equal(world.dungeon,id);
-      assert.equal(world.region,region);
+      assert.equal(world.region,floor.region);
+      assert.equal(world.enemy.stats.group==='bosses',index===floors.length-1);
+      assert.equal(world.enemy.bossPhase,index===floors.length-1?1:0);
       world.phase='playing';
       for(let frame=0;frame<5400&&world.phase==='playing';frame++){
         routes.tick(world,1/60);
@@ -122,4 +123,46 @@ test('bad or unavailable storage keeps a working session and reports unsaved pro
     assert.equal(routes.status(player,first).saved,false);
     assert.equal(routes.status(player,first).depth,2);
   }
+});
+
+test('the three coastal witnesses keep their own regions and the last guards only her dungeon',()=>{
+  const store=memory(),id='third-knot',routes=createExpeditions(store);
+  for(const place of ['Veil Coast','Gloamharbor','Veil Coast Frontier','Veil Coast']){
+    const world=ready(routes,id);
+    assert.equal(world.region,place);
+    if(world.depth===4){
+      assert.equal(world.enemy.bossPhase,1);
+      assert.equal(encounter('liria_whelp').enemy.bossPhase,0);
+      assert.equal(opponents.liria_whelp.group,'register');
+      world.phase='playing';
+      routes.tick(world,3);
+      assert.deepEqual(world.sigils.map(m=>Math.round(m.duration*1000)),[1180,1760,2340]);
+    }
+    world.phase='won';
+    routes.finish(world);
+  }
+  assert.equal(routes.status(player,id).clears,1);
+});
+
+test('Liria leaves a safe gap in the cord until the last phase',()=>{
+  const world=encounter('liria_whelp');
+  world.enemy.bossPhase=1;
+  world.phase='playing';
+  world.enemy.stats.speed=0;
+  world.enemy.hp=world.enemy.stats.hp/2;
+  const tick=()=>step(world,{x:0,z:0},1/60);
+  tick();
+  assert.equal(world.sigils.length,2);
+  const {x,z}=world.player;
+  assert(world.sigils.every(m=>Math.hypot(m.x-x,m.z-z)>m.radius));
+  for(let i=0;i<100;i++)tick();
+  assert.equal(world.player.hp,world.player.stats.hp);
+  world.enemy.hp=1;
+  tick();
+  assert.equal(world.sigils.length,3);
+  const last=world.sigils.at(-1);
+  assert.deepEqual([last.x,last.z],[x,z]);
+  assert(last.remaining>world.sigils[0].remaining);
+  for(let i=0;i<140;i++)tick();
+  assert(world.player.hp<world.player.stats.hp);
 });

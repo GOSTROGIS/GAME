@@ -248,7 +248,18 @@ function pressure(world,p,e,dt){
   if(e.curseTimer>0)return;
   e.curseTimer=phase===2?5:3.6;
   const id=world.opponent;
-  if(echo.has(id)){
+  if(id==='liria_whelp'){
+    // The cord is measured once. Both ends tighten first, leaving a gap
+    // in the middle until she ties the third knot in the last phase.
+    const d=Math.max(.01,distance(e,p));
+    const dx=(e.x-p.x)/d,dz=(e.z-p.z)/d;
+    const spread=Math.max(1.13,Math.min(2.2,d*.5));
+    for(const side of [-1,1]){
+      const x=p.x+side*spread*dx,z=p.z+side*spread*dz;
+      sealAt(world,x,z,.86,1.44,.5);
+    }
+    if(phase===3)mark(world,p,1.18,2.18,e.stats.damage*.76,true);
+  }else if(echo.has(id)){
     // The second toll is wider. Stay out until the last inscription fades.
     mark(world,p,.95,1.05,e.stats.damage*.45,true);
     if(phase===3)mark(world,p,1.85,2.05,e.stats.damage*.7,true);

@@ -78,7 +78,7 @@ function chooseFloor(){
   if(!checkpoint)return;
   const {dungeon,floor,depth,clears,saved}=checkpoint;
   chooser.value=floor.opponent;region.value=floor.region;tier.value=String(floor.tier);
-  find('land').textContent=dungeon.region+' / FLOOR '+depth+' OF '+dungeon.floors.length;
+  find('land').textContent=floor.region+' / FLOOR '+depth+' OF '+dungeon.floors.length;
   find('room').textContent=floor.name;
   find('story').textContent=(depth===1?dungeon.lore+' ':'')+floor.lore;
   find('record-route').textContent=progression.custom?'Practice · No progress':
