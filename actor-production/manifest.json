@@ -46501,6 +46501,42 @@
     "work/actor-drafts/register/vellum_wolf/courtyard/submission.json": {
       "bytes": 745,
       "sha256": "0bf48c3331a1d836aa99f51241bd57411393e13b563478344183708e8898b3dc"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/model.glb": {
+      "bytes": 12080756,
+      "sha256": "757e70d7a33b8ffdf5f1a2acb6163a51e124fc28cc80a7dc988b546454486c99"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/review.json": {
+      "bytes": 286,
+      "sha256": "cc8b744027e04974739a9e7b36ef42bcbe865acc321ee72557bdb4ef4b7b0033"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "c84afacfbd32ab49ff585a2a6c1fc4cf98aeb999edf88f1eb9922f82c9ee8e86"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/clips.json": {
+      "bytes": 758,
+      "sha256": "8796f480da462046bc391a114b30e98dd2460b6109086a9428a806440bb907c9"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/front.webp": {
+      "bytes": 52884,
+      "sha256": "3ab409209498f909033314371f197dd8437e5734f7fdde168cfa292529d60842"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/side.webp": {
+      "bytes": 37686,
+      "sha256": "7f15fe039ea172bddc82d643a9213ecd8f6620d596dcae1fa9b684999a3e0344"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/rear.webp": {
+      "bytes": 45988,
+      "sha256": "c8734ca2b2387d1be42f72e2ec70fb5f18e46480b08284460331207d8f4153e1"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/combat.webp": {
+      "bytes": 49290,
+      "sha256": "43f4c1db41e0fe91c8310e88013a6250d4127bb88244cec679bfa8f66e4c3a47"
+    },
+    "work/actor-drafts/cast/dain_coal/courtyard/submission.json": {
+      "bytes": 767,
+      "sha256": "c07556ce4e6bafae52672e3355ae54f030eb5233306cfbd38c8c52451eede821"
     }
   }
 }

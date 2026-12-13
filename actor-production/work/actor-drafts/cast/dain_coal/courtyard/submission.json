@@ -1,0 +1,13 @@
+{
+  "sha256": "757e70d7a33b8ffdf5f1a2acb6163a51e124fc28cc80a7dc988b546454486c99",
+  "portrait": "assets/characters/npcs/cinder-compact/dain-coal-v1.png",
+  "portraitSha256": "c7c294a3918afabea4b962c66e1fc8d5b9a615032cd4bcd25a228e3546777161",
+  "silhouette": "Brass rings hang from the belt above a striped apron. The sieve rests opposite the hooked rod.",
+  "rear": "Red piping runs under the split mantle above the pleats.",
+  "views": {
+    "study": "3ab409209498f909033314371f197dd8437e5734f7fdde168cfa292529d60842",
+    "side": "7f15fe039ea172bddc82d643a9213ecd8f6620d596dcae1fa9b684999a3e0344",
+    "rear": "c8734ca2b2387d1be42f72e2ec70fb5f18e46480b08284460331207d8f4153e1",
+    "combat": "43f4c1db41e0fe91c8310e88013a6250d4127bb88244cec679bfa8f66e4c3a47"
+  }
+}
