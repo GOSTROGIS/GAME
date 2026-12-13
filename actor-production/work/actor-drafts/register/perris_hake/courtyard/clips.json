@@ -1,0 +1,50 @@
+{
+  "sha256": "2bd58ac1c0efbbfc0fd80f7a89b61d8eef017dcaca09a3455dfbde8de7e059dd",
+  "joint": "Book",
+  "stats": {
+    "Attack": [
+      10487,
+      13579,
+      11261,
+      8787
+    ],
+    "Hit": [
+      13114,
+      12015,
+      10567,
+      8940
+    ],
+    "Idle": [
+      7856,
+      7513,
+      7085,
+      6970
+    ],
+    "Move": [
+      10483,
+      8657,
+      11286,
+      10972
+    ],
+    "Victory": [
+      10571,
+      12363,
+      12438,
+      7961
+    ],
+    "Yield": [
+      10193,
+      11755,
+      13356,
+      13963
+    ]
+  },
+  "bones": 49,
+  "meshes": 23,
+  "sampledVertices": 77397,
+  "movedVertices": 10213,
+  "peakTravelInModelDiagonals": 0.048639408752323726,
+  "changedPixels": 1154,
+  "modelPixels": 11823,
+  "animationClips": 6
+}

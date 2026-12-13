@@ -1,0 +1,13 @@
+{
+  "sha256": "2bd58ac1c0efbbfc0fd80f7a89b61d8eef017dcaca09a3455dfbde8de7e059dd",
+  "portrait": "site/factions/pelt_court/perris_hake.png",
+  "portraitSha256": "186e6f44cc19395d6a1af52684512764740d647f701e456c1a6ff6cd9cd381dd",
+  "silhouette": "A brass eyepiece frames the heron’s gaze above a heavy book and a ring of keys.",
+  "rear": "Long crest feathers fall behind the crossed straps and split rust robe.",
+  "views": {
+    "study": "4cf9b0a69855b654fca98f2d6582f6a5d8f75ddec5bbd6a6d7927d563191b8d2",
+    "side": "79f300ba82a7fd896e3ebecff1b4a493953d46f85d00cdd536296208b349b6d2",
+    "rear": "594dafb1e7501dde8f8d3e98d4e2b0d858cc9685f1bfbd3ad48786a550acc40c",
+    "combat": "31c6ca120735b82d934e5f0932c1ff6a0b200d57bb77302efeacb3f2c2091a4b"
+  }
+}

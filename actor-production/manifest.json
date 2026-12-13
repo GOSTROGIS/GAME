@@ -47437,6 +47437,42 @@
     "work/actor-drafts/cast/netta_aster/courtyard/submission.json": {
       "bytes": 781,
       "sha256": "39c06dae4dbbeb8c6991485e07b3ba4b60ef48dab8140df5d77e96af4412a661"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/model.glb": {
+      "bytes": 8412164,
+      "sha256": "2bd58ac1c0efbbfc0fd80f7a89b61d8eef017dcaca09a3455dfbde8de7e059dd"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/review.json": {
+      "bytes": 280,
+      "sha256": "abba961c587cddc4c685b087113c306a85a289aaff8d9573a44bcecad3bc054d"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/webgl.json": {
+      "bytes": 313,
+      "sha256": "2c95374b5d9851bfab63d9ff58c91dcba5fe278a216d6fa1f51b2a9dce8afabb"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/clips.json": {
+      "bytes": 759,
+      "sha256": "9208ce9e277332c4542550d1e563f0aed7104c4841e4769928beb9a7693547cc"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/front.webp": {
+      "bytes": 57844,
+      "sha256": "4cf9b0a69855b654fca98f2d6582f6a5d8f75ddec5bbd6a6d7927d563191b8d2"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/side.webp": {
+      "bytes": 47210,
+      "sha256": "79f300ba82a7fd896e3ebecff1b4a493953d46f85d00cdd536296208b349b6d2"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/rear.webp": {
+      "bytes": 49534,
+      "sha256": "594dafb1e7501dde8f8d3e98d4e2b0d858cc9685f1bfbd3ad48786a550acc40c"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/combat.webp": {
+      "bytes": 57270,
+      "sha256": "31c6ca120735b82d934e5f0932c1ff6a0b200d57bb77302efeacb3f2c2091a4b"
+    },
+    "work/actor-drafts/register/perris_hake/courtyard/submission.json": {
+      "bytes": 755,
+      "sha256": "4b6539d41ed2cb55f69eed816228cc13894670d0f18fe2b8394b579713915f44"
     }
   }
 }
