@@ -1085,3 +1085,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Hobb Yarroway](../../../docs/animation/hobb-yarroway.gif) | yarroway.py | Head and Hose |
 | [Isca Peat](../../../docs/animation/isca-peat.gif) | isca.py | Head and Cord |
+
+### Cairns on the high road
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Kora Path](../../../docs/animation/kora-path.gif) | korapath.py | Head and Staff |
+| [Marn Upland](../../../docs/animation/marn-upland.gif) | marnupland.py | Head and Stone |

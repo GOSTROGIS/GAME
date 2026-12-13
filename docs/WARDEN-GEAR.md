@@ -526,6 +526,18 @@ Each spring Isca undoes a knot in the cord and gives the river back an inch of l
 
 ![Isca Peat in both sets from the front and back, attacking and moving](isca-gear.jpg)
 
+### [Kora Path](https://gostrogis.github.io/GAME/fight/?player=kora_path&opponent=knucklelatch)
+
+The road knows the fall of Kora’s heels. She learns to whistle it away from houses where she means to sleep. Whistle, stripes and cords add 13 health and 5 damage at 13 load. Forks, signs and plates weigh 46.
+
+![Kora Path in both sets from the front and back, attacking and moving](kora-gear.jpg)
+
+### [Marn Upland](https://gostrogis.github.io/GAME/fight/?player=marn_upland&opponent=knucklelatch)
+
+Marn returns a stone to every grave he can find. The ones he carries are still warm enough to draw a beast off course. Stones, shale and cords add 15 health and 4 damage at 14 load. Crown, borrowed stones and cages weigh 47.
+
+![Marn Upland in both sets from the front and back, attacking and moving](marn-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

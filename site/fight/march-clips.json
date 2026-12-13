@@ -2342,6 +2342,17 @@
       "Yield": 54
     }
   },
+  "8932ff61ce01f87075c9c6970ca5b9d9eb2f0e5d13f37c68c1b999f4bc0fd44a": {
+    "key": "cast/kora_path",
+    "frames": {
+      "Idle": 108,
+      "Move": 38,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 92,
+      "Yield": 72
+    }
+  },
   "5168cd1cb8e07052005333f2dea96478742b554abf92d0554350c6ccc7923702": {
     "key": "cast/las_marr",
     "frames": {
@@ -2417,6 +2428,17 @@
       "Hit": 26,
       "Victory": 96,
       "Yield": 82
+    }
+  },
+  "eb3b0807822d7739b55db4233c2dec8229d30b823b95b928d3a8bfac2fff0e5c": {
+    "key": "cast/marn_upland",
+    "frames": {
+      "Idle": 132,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 26,
+      "Victory": 104,
+      "Yield": 84
     }
   },
   "595038c641732422f07a18424ed8b6daaac22981b8f79a83f8ae5804906a87ef": {

@@ -682,6 +682,16 @@ export const legacyProfiles={
     move:[46, 2.14, 0, 2.14, 'Isca draws the measuring cord taut. Slip past the loose end when it snaps forward.', .48],
     recovery:1.04
   },
+  kora_path:{
+    group:'cast',name:'Kora Path',region:'Graven March',
+    move:[44, 2.28, 0, 2.14, 'The staff touches down. Move off the path taking shape at your feet.', .61],
+    recovery:1.06
+  },
+  marn_upland:{
+    group:'cast',name:'Marn Upland',region:'Graven March',
+    move:[52, 2.18, 0, 2.17, 'Heat gathers in the stone. Step clear before the shimmer reaches you.', .56],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

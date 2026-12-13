@@ -1958,5 +1958,33 @@
       "combat": "2a5d001cf3fba31b4c6ecb2f08cec01dc3ed598d434863bf8febfb69d2721283"
     },
     "sheetSha256": "92a8bba2fea25eaf298a38192cb37d0f7bbc0b62b5b7dfb5d4bf68fe791487ff"
+  },
+  "cast/kora_path": {
+    "sha256": "8932ff61ce01f87075c9c6970ca5b9d9eb2f0e5d13f37c68c1b999f4bc0fd44a",
+    "portrait": "assets/characters/npcs/unwritten-roads/kora-path-v1.png",
+    "portraitSha256": "f257425ae55b22e0bee9ea83b9b54ff8afd80c6720009d7a866184554fe5b741",
+    "silhouette": "The surveyor carries a long pointed staff beside the folded front panels of a grey coat.",
+    "rear": "Rolled maps fan out above the leather pack. A striped measure hangs loose beside it.",
+    "views": {
+      "study": "e8b6887d5bf1fe1b9fa050a8b3a101e5427f14c189d11f396dd783ca30bd2046",
+      "side": "5d4476ebcd830fe0bb707b7c3a35ff0e9b41be80b81a95bf8fc2ba02204a85a3",
+      "rear": "bd601cc3dd6696e81d661c5f30e1860bab9c228a61c0891b841572cf501cd394",
+      "combat": "d958c2dfa8399505feb7c90d8a36a0eec03787b96d11c210ff97acecb30d2e3b"
+    },
+    "sheetSha256": "428494c295bf1fdddd4101cbcf2e7c0d032254fe9c93d1aaad408bad1ecf8ac0"
+  },
+  "cast/marn_upland": {
+    "sha256": "eb3b0807822d7739b55db4233c2dec8229d30b823b95b928d3a8bfac2fff0e5c",
+    "portrait": "assets/characters/npcs/unwritten-roads/marn-upland-v1.png",
+    "portraitSha256": "9c29cbcd66d49afdb1cc2edc4383ca8315efa65801cd437110193cc851a0d888",
+    "silhouette": "Marn holds the warm stone palm up below a row of leather pouches.",
+    "rear": "A brass carrying frame keeps the stones stacked above the satchel.",
+    "views": {
+      "study": "bdde953d7f26379b1a9b149623158d8d7d68c23d4cbedf207076f7fb097e5a96",
+      "side": "ce13fc5d97765d1110c880c682e84362def6ec364358cca8fe2d856baa2e8056",
+      "rear": "3d9ead95184ffbecd7a611aa19803c27afbd8fe5b5f65ec9fb32367ffb940f36",
+      "combat": "b45395a62673faa13cbc1b5244edaa13e999be05e9861fa10b2f0da3ed5e6a84"
+    },
+    "sheetSha256": "9b2d4c7a5cebfb3a4721885f5a9306413c4d441de1722d4b7b453947e00e4889"
   }
 }

@@ -431,25 +431,25 @@
       }
     },
     "cast/kora_path": {
-      "model": "work/actor-drafts/cast/kora_path/landmark-surface-rig.glb",
-      "sha256": "183172b94fbdffe4ba770310ade876726092110487b6c12d01873ccec3923ce6",
-      "bytes": 4182516,
+      "model": "work/actor-drafts/cast/kora_path/courtyard/model.glb",
+      "sha256": "8932ff61ce01f87075c9c6970ca5b9d9eb2f0e5d13f37c68c1b999f4bc0fd44a",
+      "bytes": 13615088,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "cast/marn_upland": {
-      "model": "work/actor-drafts/cast/marn_upland/landmark-rig.glb",
-      "sha256": "7ed2f192327ab76a7a1e3b54a07dd9581b557fc0d5638ebce9308f25ca64d282",
-      "bytes": 5054104,
+      "model": "work/actor-drafts/cast/marn_upland/courtyard/model.glb",
+      "sha256": "eb3b0807822d7739b55db4233c2dec8229d30b823b95b928d3a8bfac2fff0e5c",
+      "bytes": 17974968,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "cast/iri_north": {

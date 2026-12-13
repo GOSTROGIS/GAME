@@ -1298,6 +1298,40 @@ export const fittings=new Map([
       {id:'line',name:'Line reels',hp:5,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
+  ['kora_path',{name:'Kora Path',file:'kora-gear.glb',center:[0,1.528,.111],span:1.842,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Pinned hair'},
+      {id:'whistle',name:'Road whistle',hp:4,damage:1,speed:0.132,weight:3},
+      {id:'turn',name:'Wayside forks',hp:11,damage:2,speed:-0.084,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Road coat'},
+      {id:'mark',name:'Trail stripes',hp:7,damage:1,speed:0.147,weight:7},
+      {id:'sign',name:'Folding signs',hp:23,damage:1,speed:-0.189,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'lead',name:'Taming cords',hp:2,damage:3,speed:0.066,weight:3},
+      {id:'heel',name:'Heel plates',hp:5,damage:6,speed:-0.134,weight:12}
+    ]}
+  ]}],
+  ['marn_upland',{name:'Marn Upland',file:'marn-gear.glb',center:[0,1.531,.103],span:1.862,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose curls'},
+      {id:'coal',name:'Warm stones',hp:5,damage:1,speed:0.116,weight:4},
+      {id:'stack',name:'Cairn crown',hp:12,damage:2,speed:-0.094,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Cairn coat'},
+      {id:'flake',name:'Shale scales',hp:8,speed:0.124,weight:7},
+      {id:'grave',name:'Borrowed stones',hp:24,damage:1,speed:-0.194,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'name',name:'Name cords',hp:2,damage:3,speed:0.054,weight:3},
+      {id:'heat',name:'Hearth cages',hp:5,damage:6,speed:-0.143,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

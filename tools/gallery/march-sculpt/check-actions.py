@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "marn_upland": (132, 46, 88, 26, 104, 84),
+    "kora_path": (108, 38, 76, 22, 92, 72),
     "isca_peat": (116, 48, 89, 24, 101, 84),
     "hobb_yarroway": (108, 40, 86, 24, 94, 74),
     "sarette_plash": (107, 51, 93, 26, 104, 81),
@@ -388,6 +390,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "marn_upland",
+    "kora_path",
     "isca_peat",
     "hobb_yarroway",
     "sarette_plash",
@@ -762,6 +766,8 @@ else:
 
 
 grips = {
+    "kora_path": [("Hand.-1", "Staff")],
+    "marn_upland": [("Hand.-1", "Stone")],
     "brother_iven": [("Hand.1", "Coffer")],
     "aven_tongueless": [("Hand.1", "Coffer")],
     "moira_quiet": [("Hand.1", "Dividers"), ("Hand.-1", "Ledger")],
@@ -1441,6 +1447,54 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "marn_upland":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Head"), ("Body", "Spine")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.max(np.abs(local[:, :3, 3] - local[0, :3, 3])) < 1e-4
+        tip = M["Heat.6"]
+        size = np.linalg.norm(tip[:, :3, 0], axis=1)
+        if name == "Attack":
+            print("Contact", tip[52, :3, 3], size.argmax())
+            assert np.flatnonzero(size > 0.999)[0] == 52
+            assert np.max(abs(tip[52, :3, 3] - [0, -1.83, 0.94])) < 0.001
+            for i in range(7):
+                marker = M["Heat." + str(i)]
+                assert (
+                    np.flatnonzero(np.linalg.norm(marker[:, :3, 0], axis=1) > 0.999)[0]
+                    == 40 + 2 * i
+                )
+            assert np.ptp(M["Stone"][:, 2, 3]) > 0.11
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
+        else:
+            assert size.max() < 0.001
+
+    if actor == "kora_path":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Head"), ("Body", "Spine")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.max(np.abs(local[:, :3, 3] - local[0, :3, 3])) < 1e-4
+        tip = M["Route.7"]
+        size = np.linalg.norm(tip[:, :3, 0], axis=1)
+        if name == "Attack":
+            print("Contact", tip[44, :3, 3], size.argmax())
+            assert np.flatnonzero(size > 0.999)[0] == 44
+            assert np.max(abs(tip[44, :3, 3] - [0, -1.92, 0.19])) < 0.001
+            for i in range(8):
+                marker = M["Route." + str(i)]
+                assert (
+                    np.flatnonzero(np.linalg.norm(marker[:, :3, 0], axis=1) > 0.999)[0]
+                    == 30 + 2 * i
+                )
+            assert np.ptp(M["Staff"][:, 2, 3]) > 0.11
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
+        else:
+            assert size.max() < 0.001
 
     if actor == "isca_peat":
 

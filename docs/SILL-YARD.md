@@ -676,6 +676,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-hobb-yarroway.jpg) · [Player views](yard-hobb-yarroway-players.jpg)
 
+## Cairns on the high road
+
+[Kora Path](animation/kora-path.gif) · Step out of the trail before the last marker rises on frame 44.
+
+[Marn Upland](animation/marn-upland.gif) · Leave the hot stone as it flares on frame 52.
+
+[Impact frames](yard-kora-path.jpg) · [Player views](yard-kora-path-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
