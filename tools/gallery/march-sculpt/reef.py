@@ -524,16 +524,47 @@ for j in range(3):
     b.tube("Bound cord", rope, lambda t: 0.0085, hemp if j == 0 else umber, 118)
 
 
-def kelp(section, n, wide, seed):
-    # Ripple each thinning blade edge independently of the tougher midrib.
+bladder = material("Wrack • amber air sacs", (0.21, 0.098, 0.019))
+bladder.roughness = 0.325
+
+
+def kelp(section, n, wide, seed, hanging=False):
+    # Damp wrack twists about a stout midrib. Cuts on one margin pull
+    # the blade in without also pinching its opposite edge.
+    tide = Random(501 + seed)
+    losses = [
+        (
+            tide.uniform(0.22, 0.99),
+            tide.uniform(0.011, 0.034),
+            tide.uniform(0.22, 0.75),
+            tide.choice((-1, 1)),
+        )
+        for _ in range(10)
+    ]
+
     def strip(u, v):
         k = u - 0.5
         wobble = 0.011 * sin(36 * v + seed + 5 * u) + 0.005 * cos(69 * v - seed + 7 * u)
         w = wide * (1 - 0.91 * v**7) * (0.931 + 0.126 * sin(32 * v + seed))
+        if hanging:
+            torn = max(
+                (
+                    amount * max(0, 1 - abs(v - start) / span)
+                    for start, span, amount, side in losses
+                    if k * side > 0
+                ),
+                default=0,
+            )
+            w *= (1 - torn) * (1 - 0.32 * v + 0.171 * sin(42 * v + 11 * u + seed))
+            angle = 0.88 * sin(11 * v + seed * 3) * v + 0.42 * cos(22 * v + seed)
+        else:
+            angle = 0
+        x = w * k
+        y = 0.103 * k * k + 0.011 * sin(v * 9 + seed) * k + wobble
         return section(v) + V(
             (
-                w * k,
-                0.103 * k * k + 0.011 * sin(v * 9 + seed) * k + wobble,
+                cos(angle) * x - sin(angle) * y,
+                sin(angle) * x + cos(angle) * y,
                 0.014 * sin(21 * v + 7 * u + seed),
             )
         )
@@ -552,6 +583,12 @@ def kelp(section, n, wide, seed):
     for j in range(6):
         p = strip(rng.uniform(0.119, 0.891), rng.uniform(0.013, 0.923))
         spot(p, rng.uniform(0.0021, 0.0046), dew)
+    if hanging:
+        for v in (tide.uniform(0.25, 0.39), tide.uniform(0.54, 0.8)):
+            for u in (0.365, 0.635):
+                p = strip(u, v)
+                globe("Air sac", p, (0.005, 0.006, 0.012), bladder, 8)
+                spot(p + V((0, -0.005, 0.004)), 0.0018, dew)
     return obj
 
 
@@ -574,21 +611,37 @@ for j in range(9):
     length = 0.537 + 0.327 * rng.random()
     h = -1 if j < 5 else 1
 
+    # Use separate fall, lateral curl and exposed length for each leaf.
+    # Keep the long wet ends on the outside of the boot.
+    fall = (0.812, 0.714, 0.658, 0.549, 0.432, 0.631, 0.709, 0.535, 0.484)[j] + 0.13 * (
+        length - 0.696
+    )
+    spread = (0.213, 0.158, 0.101, 0.076, 0.065, 0.19, 0.141, 0.092, 0.059)[j]
+
     def tail(t):
         return V(
             (
                 -0.11
-                - 0.157 * t
-                - 0.059 * sin(4 * t)
-                + 0.05 * ((j % 5) - 2)
-                + 0.022 * sin(13 * t + j),
-                h * (0.204 + 0.077 * t + 0.043 * sin(7 * t + j) + 0.009 * (j % 5)),
-                1.076 - length * t,
+                - spread * t
+                - 0.072 * sin(2.62 * t)
+                + 0.047 * ((j % 5) - 2)
+                + (0.013 + 0.019 * t) * sin(12 * t + j * 2.7)
+                + 0.043 * t * t * sin(7 * t + j),
+                h
+                * (
+                    0.228
+                    - 0.091 * max(0, 1 - t / 0.182) ** 2
+                    + 0.072 * t
+                    + 0.049 * sin(7 * t + j)
+                    + 0.011 * (j % 5)
+                    + 0.047 * t * sin(10 * t + 2.4 * j)
+                ),
+                1.076 - fall * t + 0.013 * sin(8 * t + 2 * j) * t,
             )
         )
 
     first = set(bpy.context.scene.objects)
-    obj = kelp(tail, 41, 0.121, j)
+    obj = kelp(tail, 68, 0.107, j, hanging=True)
     if j < 5:
         # Flex the lower half behind the leading leg; use the same weights
         # for the rib and glints born on this blade.
@@ -621,7 +674,7 @@ for s in (-1, 1):
         a = s * (0.139 + t * 3.003)
         return collar(a / tau, 0.193)
 
-    b.tube("Rolled edge", roll, lambda t: 0.012, hemp, 37)
+    b.tube("Rolled edge", roll, lambda t: 0.0075 + 0.0012 * cos(33 * t), hemp, 37)
     for j in range(3):
         spot(roll(0.067 + 0.025 * j), 0.005, brass)
 b.bone = "Head"
@@ -768,23 +821,40 @@ for s in (-1, 1):
         15,
     )
 for s in (-1, 1):
-    p = local(s * 0.092, -0.005, -0.024)
-    globe("Ear", p, (0.019, 0.023, 0.034), flesh)
-    globe("Concha", p + V((0.011 * s, -0.01, 0)), (0.009, 0.014, 0.019), lip)
-    band(
-        "Helix",
-        p + V((0.014 * s, -0.012, 0)),
-        0.026,
-        0.016,
-        0.004,
+    p = local(0.088 * s, -0.004, -0.019)
+    globe("Ear", p, (0.017, 0.023, 0.032), flesh, 19, turn)
+    globe(
+        "Concha",
+        p + turn @ V((0.012 * s, -0.007, 0)),
+        (0.006, 0.011, 0.018),
+        lip,
+        17,
+        turn,
+    )
+
+    def helix_arc(t):
+        a = -0.69 + 4.71 * t
+        return p + turn @ V(
+            (
+                s * (0.009 + 0.007 * sin(pi * t)),
+                0.019 * cos(a) - 0.004,
+                0.026 * sin(a) + 0.002,
+            )
+        )
+
+    b.tube("Helix", helix_arc, lambda t: 0.001 + 0.0036 * sin(pi * t), flesh, 22)
+    b.tube(
+        "Antihelix",
+        lambda t: p + turn @ V((s * 0.017, 0.004 * cos(t * pi), -0.013 + 0.03 * t)),
+        lambda t: 0.0027 * sin(pi * t),
         flesh,
-        Q(Z, -s * 0.66) @ Q(Y, pi / 2),
+        12,
     )
 # A determined high chin, subtle squint and the ringlets escaping from
 # the forehead. Round the upper lid to follow each measured orbit.
 for i in (33, 133, 263, 362):
-    mesh.vertices[i].co -= turn @ (Y * (0.0085 if i in (33, 133) else 0.0112))
-b.eyes(mesh, gaze=0.568, opening=0.00466)
+    mesh.vertices[i].co -= turn @ (Y * (0.0093 if i in (33, 133) else 0.0133))
+b.eyes(mesh, gaze=0.568, opening=0.00516)
 for mat in bpy.data.materials:
     if mat.name.startswith("Warm sclera"):
         mat.diffuse_color = (0.184, 0.141, 0.104, 1)
@@ -841,14 +911,17 @@ for s in (-1, 1):
                 (
                     s * (0.002 + 0.022 * t * t),
                     -0.009 + 0.00039 * i - 0.006 * sin(pi * t),
-                    0.009 + 0.00053 * i - 0.007 * t**3 + 0.004 * sin(pi * t),
+                    0.009
+                    + 0.00053 * i
+                    - (0.009 + 0.007 * sin(7 * i)) * t**3
+                    + 0.004 * sin(pi * t),
                 )
             )
 
         b.tube(
             "Moustache",
             whisker,
-            lambda t: 0.0023 * (1 - 0.78 * t),
+            lambda t: 0.00164 * (1 - 0.88 * t),
             salt if i % 8 == 0 else chestnut if i % 3 else copper,
             17,
         )
@@ -886,7 +959,7 @@ for i in range(41):
         + turn
         @ V(
             (
-                0.003 * sin(t * 5 + a),
+                0.006 * sin(t * 5 + a),
                 -0.004 * sin(pi * t),
                 -(0.018 + 0.008 * cos(a * 3)) * t,
             )
@@ -927,26 +1000,43 @@ for s in (-1, 1):
         b.tube(
             "Loose curl",
             curl,
-            lambda t: 0.0057 * (0.16 + 0.84 * max(0, sin(pi * t)) ** 0.47),
+            lambda t: 0.0047 * (0.16 + 0.84 * max(0, sin(pi * t)) ** 0.47),
             copper if j % 6 == 0 else chestnut,
             26,
         )
+        # Fine flyaways separate from the wet lock where it twists.
+        for k in range(2):
+            b.tube(
+                "Windblown strands",
+                lambda t: curl(t)
+                + turn
+                @ V(
+                    (
+                        s * 0.014 * sin(19 * t + 3 * k + j) * sin(pi * t),
+                        -0.008 * cos(t * 18 + j + k),
+                        0.008 + 0.009 * sin(11 * t + 7 * j + 4 * k),
+                    )
+                ),
+                lambda t: 0.00096 * (1 - 0.81 * t),
+                copper if k else chestnut,
+                32,
+            )
     b.bone = "Locks"
-    for j in range(12):
+    for j in range(24):
 
         def strand(t):
             return local(
-                s * (0.039 + 0.081 * t + 0.008 * cos(13 * t + j)),
+                s * (0.039 + 0.094 * t + 0.016 * cos(13 * t + j)),
                 -0.107 + 0.05 * t * t + 0.012 * sin(11 * t + j),
                 0.098
-                - (0.116 + 0.024 * cos(j * 3)) * t
+                - (0.111 + 0.042 * cos(j * 3)) * t
                 + 0.016 * sin(t * 8 + j * 0.216),
             )
 
         b.tube(
             "Ringlet",
             strand,
-            lambda t: 0.0021 * (1 - 0.91 * t),
+            lambda t: 0.00187 * (1 - 0.94 * t),
             chestnut if j % 4 else copper,
             19,
         )

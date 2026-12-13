@@ -1833,17 +1833,17 @@
     "sheetSha256": "bef34c3ce75ad2ed0837103578f6762a7249ee860a8f4b93e26515905d8a69ce"
   },
   "cast/tomis_reef": {
-    "sha256": "4fe8ba64cf3b2f25e0176e9344e32d52de343aaa57a3d16c1b548d9bd3b8b980",
+    "sha256": "fee672f13b3124374e6090ccd358890d5a8322895385fe354baddb0c848fbd6d",
     "portraitSha256": "ce92b87fb4d2596b2075275776c327133b1185f8e3588786ababcab0a7170b55",
-    "silhouette": "The woven screen dips and rises. Six wet slips come loose and the first crosses the lane on 37.",
-    "rear": "Long kelp leaves drape over the shoulder and around the sash. The paper maker keeps his frame close when he recovers.",
+    "silhouette": "Wet curls separate over the ears. Uneven whiskers frame the mouth.",
+    "rear": "Twisted wrack hangs from the belt with small amber bladders along the stems.",
     "views": {
-      "study": "629505f4c49d1f1d7e17752cd7a21b7251cbb1514d895dcb2da0c87adfc9645b",
-      "side": "d4d524a4755e49b0cc79147c5b270af5b5dc31a10b8c2891693bd2fd8d8f9c71",
-      "rear": "c9452a1dc99b22a09ee5a2f426b8f6d9e4560d83769f98eef8cf8a8c4bbeca26",
-      "combat": "9114b962347e6c1cd13e9279b886ca1b955ecd395faf670f76cecf07129f5702"
+      "study": "76b69bd7f74aa732b5e9103bd8ba86e41a752f53feb54cac52041ed9a189df97",
+      "side": "bfe1871cb6ed2f9273e6ace77cfa2d53816e29f4c2a1d0798eb4fd7c063026d1",
+      "rear": "01e4d4fb4c5733a76294d61afce628a8f67927bc2b5a4179c7ef8f8e0b2d7c34",
+      "combat": "0858d166d4f887e7081f036276dfe454696a8669039801d6ef29723ae9104a31"
     },
-    "sheetSha256": "003dcd7c939c85e146bae06f2e19418c8d5821bc1cdb8c28d73f2c0d6a250993"
+    "sheetSha256": "fa7b66309b2123e287a71e9f565d2ee5987fbea36c61e2bb6a5cbda61e8613b7"
   },
   "cast/sae_dune": {
     "sha256": "f3af3216e7a0b5ffc5397d8e1557fb3644e47233981bde9955b803b6beda20b5",

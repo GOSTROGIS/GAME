@@ -222,25 +222,25 @@
       }
     },
     "cast/ysra_pell": {
-      "model": "work/actor-drafts/cast/ysra_pell/landmark-distal-torso-inset-rig.glb",
-      "sha256": "a868c817e307401add9737ae0ebe83a7884843e9a61573f27126ddfc5dc59f21",
-      "bytes": 3905828,
+      "model": "work/actor-drafts/cast/ysra_pell/courtyard/model.glb",
+      "sha256": "881a6560e3944031e7d8d3b778b67e295146a640a6feafcd695225a953c42b42",
+      "bytes": 11278968,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
       }
     },
     "cast/nima_reed": {
-      "model": "work/actor-drafts/cast/nima_reed/landmark-rig.glb",
-      "sha256": "a26b14d30992ae537b3598ce471425ced940cb4ba5206444f4ad9c59233a18ce",
-      "bytes": 3610516,
+      "model": "work/actor-drafts/cast/nima_reed/courtyard/model.glb",
+      "sha256": "0df07e4d173ddc67ca612a3d99be7c42749526f20384eb1711af460388cce8a5",
+      "bytes": 11507444,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
       }
     },
     "cast/cal_harrow": {
@@ -5954,15 +5954,14 @@
     },
     "cast/tomis_reef": {
       "model": "work/actor-drafts/cast/tomis_reef/tomis-reef.glb",
-      "bytes": 9992236,
-      "sha256": "4fe8ba64cf3b2f25e0176e9344e32d52de343aaa57a3d16c1b548d9bd3b8b980",
+      "bytes": 12307392,
+      "sha256": "fee672f13b3124374e6090ccd358890d5a8322895385fe354baddb0c848fbd6d",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1",
-        "timestamp": 1797105097
-      },
-      "archiveRevision": "5bbaafab78a16fc078a7a07d32c722bb04c2dfb1"
+        "commit": "4b9c316a08e66d716af08750dda579e95665e079",
+        "timestamp": 1797133455
+      }
     },
     "cast/sae_dune": {
       "model": "work/actor-drafts/cast/sae_dune/sae-dune.glb",

@@ -451,6 +451,16 @@ export const legacyProfiles={
     move:[52, 2.10, 0, 3.08, 'When the last eye closes, step out of the line of the glass.', .60],
     recovery:1.08
   },
+  ysra_pell:{
+    group:'cast',name:'Ysra Pell',region:'Dunmire',
+    move:[46, 2.22, 0, 2.14, 'Watch the hand at the satchel. Step aside when the seeds fall to the stones.', .61],
+    recovery:1.06
+  },
+  nima_reed:{
+    group:'cast',name:'Nima Reed',region:'Dunmire',
+    move:[38, 2.73, 0, 2.14, 'The loom tilts and the warp pulls tight. Dodge the woven bird as it leaves the star.', .46],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

@@ -2507,6 +2507,17 @@
       "Yield": 54
     }
   },
+  "0df07e4d173ddc67ca612a3d99be7c42749526f20384eb1711af460388cce8a5": {
+    "key": "cast/nima_reed",
+    "frames": {
+      "Idle": 91,
+      "Move": 34,
+      "Attack": 66,
+      "Hit": 21,
+      "Victory": 79,
+      "Yield": 60
+    }
+  },
   "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683": {
     "key": "cast/noam_flint",
     "frames": {
@@ -2903,7 +2914,7 @@
       "Yield": 60
     }
   },
-  "4fe8ba64cf3b2f25e0176e9344e32d52de343aaa57a3d16c1b548d9bd3b8b980": {
+  "fee672f13b3124374e6090ccd358890d5a8322895385fe354baddb0c848fbd6d": {
     "key": "cast/tomis_reef",
     "frames": {
       "Idle": 96,
@@ -3055,6 +3066,17 @@
       "Hit": 19,
       "Victory": 72,
       "Yield": 57
+    }
+  },
+  "881a6560e3944031e7d8d3b778b67e295146a640a6feafcd695225a953c42b42": {
+    "key": "cast/ysra_pell",
+    "frames": {
+      "Idle": 106,
+      "Move": 40,
+      "Attack": 78,
+      "Hit": 24,
+      "Victory": 84,
+      "Yield": 70
     }
   },
   "e4e57f0013437236b02bf8f12cb1a4535e0c3f59b6826c932d675a7242f5d440": {

@@ -1342,5 +1342,33 @@
       "combat": "b44bd28391eb5f92c5259b439ffdddd1e0d90ca870607efb0835c621b67588bc"
     },
     "sheetSha256": "ab4f1d37dabba33cbbacca0321bbd7f191d87c3c1a8fa2fe4a5216096d06e100"
+  },
+  "cast/ysra_pell": {
+    "sha256": "881a6560e3944031e7d8d3b778b67e295146a640a6feafcd695225a953c42b42",
+    "portrait": "assets/characters/npcs/reed-sisters/ysra-pell-v1.png",
+    "portraitSha256": "ba3668ae3e530bf0e8cbaae2ec147d3d6a931cecb16da3a3005f7aa545b26c87",
+    "silhouette": "The leaves fan out from behind her wrapped hair. One hand holds the reeds at her waist.",
+    "rear": "A leather flap closes the square satchel between her shoulders.",
+    "views": {
+      "study": "982d817084e3b331b4ef03edaab0f180eaefdb743d9a71255e942ec14fe1c609",
+      "side": "bbe51d76a7cc51eb1205be495f53d2031d196a267e2b18ce7101d391dae21aeb",
+      "rear": "7e235dd1b6b07e43538a397ef39eb249cd04cf70848add35840afc6dd6c63b0d",
+      "combat": "56f8efa0f5bcf3f21a0540053481fabedbab5db2350a1216bf1ccc6ee7a54024"
+    },
+    "sheetSha256": "2a72746a288bdf4ba8d8bbdafa762e92d1c02c37202bc209ec87d52755fed717"
+  },
+  "cast/nima_reed": {
+    "sha256": "0df07e4d173ddc67ca612a3d99be7c42749526f20384eb1711af460388cce8a5",
+    "portrait": "assets/characters/npcs/reed-sisters/nima-reed-v1.png",
+    "portraitSha256": "e5b9beec7e40e66757c864443bc0943ed30a4177af71940f0df5e3800d642158",
+    "silhouette": "The framed loom sits between her hands under two open wicker shoulders.",
+    "rear": "The straps and woven belt meet over deep folds of dark cloth.",
+    "views": {
+      "study": "ffd5a5ea7c30d0188fb262c4753e2dfa0c96ecbceee4ce79623729f78444e0a5",
+      "side": "422af3f136947b7d38cefb0032555444bfd504a635199f14afe530cbc17566c9",
+      "rear": "4c7d40a19c1cbc6f61307b2bf018463fe75558af4a9764054226d3a86b88cb94",
+      "combat": "d947e9134e1f9e70ba5b9674def203e72d7814dd1c45082ae3648efce94dff6c"
+    },
+    "sheetSha256": "64d4919a024973407528a78d24df352972df9e022ba821995afee29acb6725de"
   }
 }

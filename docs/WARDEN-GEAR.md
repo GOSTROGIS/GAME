@@ -304,6 +304,18 @@ Dol wears three glass tears on each horn. In the middle pair, Iria can still see
 
 ![Dol Veyra in both sets from the front and back, attacking and moving](dol-gear.jpg)
 
+### [Ysra Pell](https://gostrogis.github.io/GAME/fight/?player=ysra_pell&opponent=knucklelatch)
+
+Ysra crushes stitchwort in her palm when she hears her brother knock. The marsh rose, waterlilies and stitchwort add 15 health and 4 damage at 14 load. The wreath, balm jars and root lens weigh 46.
+
+![Ysra Pell in both sets from the front and back, attacking and moving](ysra-gear.jpg)
+
+### [Nima Reed](https://gostrogis.github.io/GAME/fight/?player=nima_reed&opponent=knucklelatch)
+
+Nima ties a loose knot in each charm so the wren can fly home. Only one jar has a stopper she dares not lift. The rush, streamers and loose ends add 14 health and 4 damage at 14 load. The circlet, roosts and voice jars weigh 45.
+
+![Nima Reed in both sets from the front and back, attacking and moving](nimar-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

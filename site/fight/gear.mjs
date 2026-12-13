@@ -669,6 +669,40 @@ export const fittings=new Map([
       {id:'watch',name:'Watchful eyes',hp:5,damage:6,speed:-0.14,weight:12}
     ]}
   ]}],
+  ['ysra_pell',{name:'Ysra Pell',file:'ysra-gear.glb',center:[0,1.636,.10],span:1.65,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Linen wrap'},
+      {id:'bloom',name:'Marsh rose',hp:4,speed:0.134,weight:3},
+      {id:'herb',name:'Physic wreath',hp:11,damage:2,speed:-0.071,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Gathered linen'},
+      {id:'petals',name:'Waterlilies',hp:9,damage:1,speed:0.122,weight:8},
+      {id:'balm',name:'Balm jars',hp:23,damage:1,speed:-0.181,weight:24}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Open sleeves'},
+      {id:'sprig',name:'Stitchwort',hp:2,damage:3,speed:0.069,weight:3},
+      {id:'lens',name:'Root lens',hp:6,damage:6,speed:-0.146,weight:12}
+    ]}
+  ]}],
+  ['nima_reed',{name:'Nima Reed',file:'nimar-gear.glb',center:[0,1.625,.107],span:1.69,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Dark curls'},
+      {id:'twist',name:'Twined rush',hp:5,damage:1,speed:0.127,weight:4},
+      {id:'flight',name:'Wren circlet',hp:12,damage:2,speed:-0.091,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Reed mantle'},
+      {id:'ribbon',name:'Woven streamers',hp:7,speed:0.131,weight:7},
+      {id:'roost',name:'Gilded roosts',hp:22,damage:1,speed:-0.185,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Tied sleeves'},
+      {id:'knot',name:'Loose ends',hp:2,damage:3,speed:0.058,weight:3},
+      {id:'cage',name:'Voice jars',hp:5,damage:6,speed:-0.118,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

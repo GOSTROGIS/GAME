@@ -931,3 +931,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Gallows Peacock](../../../docs/animation/gallows-peacock.gif) | gallows.py | Head and Fan.1 |
 | [Dol Veyra](../../../docs/animation/dol-veyra.gif) | dol.py | Head and Halo |
+
+### The price of passage
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Ysra Pell](../../../docs/animation/ysra-pell.gif) | ysra.py | Head and Sedge.5 |
+| [Nima Reed](../../../docs/animation/nima-reed.gif) | nimareed.py | Head and Wren |

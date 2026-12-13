@@ -500,6 +500,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-gallows-peacock.jpg) · [Player views](yard-gallows-peacock-players.jpg)
 
+## The price of passage
+
+[Ysra Pell](animation/ysra-pell.gif) · Leave the reeds before the flowers open on frame 46.
+
+[Nima Reed](animation/nima-reed.gif) · Watch the woven bird. It reaches the far bank on frame 38.
+
+[Impact frames](yard-ysra-pell.jpg) · [Player views](yard-ysra-pell-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
