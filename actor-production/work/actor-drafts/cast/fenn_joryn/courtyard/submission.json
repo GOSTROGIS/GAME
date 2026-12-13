@@ -1,0 +1,13 @@
+{
+  "sha256": "550d51c956d77f41277f6793947090599a63f59a659eb0b6b234b63b79f4989a",
+  "portrait": "assets/characters/npcs/ember-ledger/fenn-joryn-v1.png",
+  "portraitSha256": "57ba9f313a9b3b7f96432e523913a99e0912523a126613fccbcf8dc9c7443912",
+  "silhouette": "Openwork key and a hanging rope coil at the belt",
+  "rear": "Double stitched mantle projects over both shoulders and clears the forearms",
+  "views": {
+    "study": "49e532702249f147bdf0cabda336fadae93090b8286c66c159676d432300308b",
+    "side": "475cdc02da93008e03124e2fb3bc6ad96796cae32e2e983047518777c2c909c2",
+    "rear": "187714e71e686484c104346e75a724da1fd64ad4166a93ed2db193c03a3aa1f3",
+    "combat": "c7c435acbc99f4bdab5d74bd7e8a6b3e7bdb5b2b5a31f693c6a2517cf314be34"
+  }
+}

@@ -45385,6 +45385,42 @@
     "work/actor-drafts/origins/cinder_mason/courtyard/submission.json": {
       "bytes": 733,
       "sha256": "1edbc935d2c2f630dcb56019c2da751d8748cb6cd4caeb5a109c75cf4e1c950b"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/model.glb": {
+      "bytes": 8748480,
+      "sha256": "550d51c956d77f41277f6793947090599a63f59a659eb0b6b234b63b79f4989a"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/review.json": {
+      "bytes": 259,
+      "sha256": "0ea0648e267564027aa673bfca164e5200cc88f8487525037c1c842292723ff9"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "44b90446e5fb7386f6658a685fc836637894dc511af16eb94c9187531181812e"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/clips.json": {
+      "bytes": 758,
+      "sha256": "4fafa049995ea7bb926af15a314faa837e0016082a1f9d86490d627294fe396b"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/front.webp": {
+      "bytes": 53102,
+      "sha256": "49e532702249f147bdf0cabda336fadae93090b8286c66c159676d432300308b"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/side.webp": {
+      "bytes": 38292,
+      "sha256": "475cdc02da93008e03124e2fb3bc6ad96796cae32e2e983047518777c2c909c2"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/rear.webp": {
+      "bytes": 44232,
+      "sha256": "187714e71e686484c104346e75a724da1fd64ad4166a93ed2db193c03a3aa1f3"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/combat.webp": {
+      "bytes": 47582,
+      "sha256": "c7c435acbc99f4bdab5d74bd7e8a6b3e7bdb5b2b5a31f693c6a2517cf314be34"
+    },
+    "work/actor-drafts/cast/fenn_joryn/courtyard/submission.json": {
+      "bytes": 739,
+      "sha256": "43a3e248ad0854616e854d52bb286d453796f3c392d5d64e2888bf605ac6e3a1"
     }
   }
 }
