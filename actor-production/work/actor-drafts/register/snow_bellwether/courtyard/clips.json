@@ -1,0 +1,50 @@
+{
+  "sha256": "f8dc38731dd79bd312c2363c7b583fb8e1057854deeeedb7175ae37311ba3dc3",
+  "joint": "Bell",
+  "stats": {
+    "Attack": [
+      11092,
+      10488,
+      9169,
+      3485
+    ],
+    "Hit": [
+      11192,
+      10310,
+      9956,
+      9015
+    ],
+    "Idle": [
+      8862,
+      8717,
+      8772,
+      8438
+    ],
+    "Move": [
+      10204,
+      10425,
+      10479,
+      10909
+    ],
+    "Victory": [
+      9673,
+      10058,
+      9907,
+      6270
+    ],
+    "Yield": [
+      10213,
+      11104,
+      11222,
+      11409
+    ]
+  },
+  "bones": 62,
+  "meshes": 23,
+  "sampledVertices": 71009,
+  "movedVertices": 9606,
+  "peakTravelInModelDiagonals": 0.030644364186412452,
+  "changedPixels": 986,
+  "modelPixels": 11820,
+  "animationClips": 6
+}
