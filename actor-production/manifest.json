@@ -47005,6 +47005,42 @@
     "work/actor-drafts/register/batty_latchford/courtyard/submission.json": {
       "bytes": 774,
       "sha256": "645288476f05862baafec9e9eedfd32efb44447d9e3d66e11bbcd6eca20a68e5"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/model.glb": {
+      "bytes": 6167344,
+      "sha256": "87816211ddbde237c479f32967a66935ee1468685ada039fbdf90a580dde1a52"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/review.json": {
+      "bytes": 321,
+      "sha256": "fe53885c990b11b1bf81f5f32331e2f1e2fa7db15f29ec77e74af66ea0db58c1"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "83fc297aaa75282787e347812652b9de3ee6b8920b9e4d306a9e887d19b81f49"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/clips.json": {
+      "bytes": 745,
+      "sha256": "c93565a4e7efb24e7207da3aa7a1761fb3024e8ba3e0a889ce647ea59c205f64"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/front.webp": {
+      "bytes": 61934,
+      "sha256": "e11bb6fc033c5c815de3fdf9dd34dd43ed9134a775ed1fd4f57c682d4e6e5376"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/side.webp": {
+      "bytes": 84992,
+      "sha256": "dc23269f7e19f283b964dc34c1a7f157bf3db78cc39cca5af268de66b89db839"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/rear.webp": {
+      "bytes": 73086,
+      "sha256": "3059491ccae6c9956e6cdf1c4a4bdc27179edbe80355e02f600ff45d38e6e4d2"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/combat.webp": {
+      "bytes": 76416,
+      "sha256": "85a2637ecff6ff8718f9a04dd1095c7f9484afb3e2f8c10fedbd2d2149d22b6c"
+    },
+    "work/actor-drafts/bestiary/censer_bat/courtyard/submission.json": {
+      "bytes": 797,
+      "sha256": "1848d2bc94bc65b63628f5f04cc6a5fca52eb8338d184086aa1f0c863572ddbc"
     }
   }
 }
