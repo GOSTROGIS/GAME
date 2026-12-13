@@ -45709,6 +45709,42 @@
     "work/actor-drafts/cast/ysra_pell/courtyard/submission.json": {
       "bytes": 765,
       "sha256": "5264f3a8492973f1f3bf56001b15bba99ef02f3502e64cbc7df934832823f5c5"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/model.glb": {
+      "bytes": 11507444,
+      "sha256": "0df07e4d173ddc67ca612a3d99be7c42749526f20384eb1711af460388cce8a5"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/review.json": {
+      "bytes": 266,
+      "sha256": "96b38b6094882ed287e7d08fe6a62e2c6162a89b298b57ab35cce097b45d17d4"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "d818b97f009578ca335a4533d7ad424d69264a0b65a216e9dcdf70620f0d5174"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/clips.json": {
+      "bytes": 752,
+      "sha256": "c7d257160f371df601697e9ac35a2bea43b757f2455318aec8e775db7b8f1f0b"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/front.webp": {
+      "bytes": 63856,
+      "sha256": "ffd5a5ea7c30d0188fb262c4753e2dfa0c96ecbceee4ce79623729f78444e0a5"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/side.webp": {
+      "bytes": 46334,
+      "sha256": "422af3f136947b7d38cefb0032555444bfd504a635199f14afe530cbc17566c9"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/rear.webp": {
+      "bytes": 49858,
+      "sha256": "4c7d40a19c1cbc6f61307b2bf018463fe75558af4a9764054226d3a86b88cb94"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/combat.webp": {
+      "bytes": 62398,
+      "sha256": "d947e9134e1f9e70ba5b9674def203e72d7814dd1c45082ae3648efce94dff6c"
+    },
+    "work/actor-drafts/cast/nima_reed/courtyard/submission.json": {
+      "bytes": 747,
+      "sha256": "264f95f702399539c2c417e98969e1644aee9e6a7f1120c14cf5debac3d1478f"
     }
   }
 }

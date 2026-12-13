@@ -1,0 +1,50 @@
+{
+  "sha256": "0df07e4d173ddc67ca612a3d99be7c42749526f20384eb1711af460388cce8a5",
+  "joint": "Wren",
+  "stats": {
+    "Attack": [
+      10701,
+      14750,
+      13510,
+      7891
+    ],
+    "Hit": [
+      10770,
+      10917,
+      10287,
+      8784
+    ],
+    "Idle": [
+      8595,
+      6299,
+      7868,
+      7826
+    ],
+    "Move": [
+      11361,
+      10961,
+      11453,
+      11484
+    ],
+    "Victory": [
+      8773,
+      9222,
+      9322,
+      7577
+    ],
+    "Yield": [
+      11327,
+      14273,
+      14952,
+      15024
+    ]
+  },
+  "bones": 40,
+  "meshes": 5,
+  "sampledVertices": 14356,
+  "movedVertices": 550,
+  "peakTravelInModelDiagonals": 0.05152219633694449,
+  "changedPixels": 454,
+  "modelPixels": 12486,
+  "animationClips": 6
+}

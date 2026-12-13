@@ -1,0 +1,13 @@
+{
+  "sha256": "0df07e4d173ddc67ca612a3d99be7c42749526f20384eb1711af460388cce8a5",
+  "portrait": "assets/characters/npcs/reed-sisters/nima-reed-v1.png",
+  "portraitSha256": "e5b9beec7e40e66757c864443bc0943ed30a4177af71940f0df5e3800d642158",
+  "silhouette": "The framed loom sits between her hands under two open wicker shoulders.",
+  "rear": "The straps and woven belt meet over deep folds of dark cloth.",
+  "views": {
+    "study": "ffd5a5ea7c30d0188fb262c4753e2dfa0c96ecbceee4ce79623729f78444e0a5",
+    "side": "422af3f136947b7d38cefb0032555444bfd504a635199f14afe530cbc17566c9",
+    "rear": "4c7d40a19c1cbc6f61307b2bf018463fe75558af4a9764054226d3a86b88cb94",
+    "combat": "d947e9134e1f9e70ba5b9674def203e72d7814dd1c45082ae3648efce94dff6c"
+  }
+}
