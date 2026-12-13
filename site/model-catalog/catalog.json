@@ -365,25 +365,25 @@
       }
     },
     "cast/moira_quiet": {
-      "model": "work/actor-drafts/cast/moira_quiet/landmark-surface-rig.glb",
-      "sha256": "0828321e439ae0ec528a38dbc28221eeba694c7721b0b0891bccff92f04f72ec",
-      "bytes": 3423752,
+      "model": "work/actor-drafts/cast/moira_quiet/courtyard/model.glb",
+      "sha256": "97fadf4a7fcdebc61edc1c922aa12440c2da4b89ef4fa78eafeffb31e6474fb0",
+      "bytes": 13387280,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "cast/seln_clause": {
-      "model": "work/actor-drafts/cast/seln_clause/seln-clause-authored.glb",
-      "sha256": "1ec02587459e5a044e6c11a9839141bf14c288548dee8eba038dad8f748cb2d7",
-      "bytes": 3098408,
+      "model": "work/actor-drafts/cast/seln_clause/courtyard/model.glb",
+      "sha256": "3bdb3852e88a6570d063f7e03528298f8372adfc215599625272b46599ee7ad6",
+      "bytes": 13760636,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "cast/brother_iven": {

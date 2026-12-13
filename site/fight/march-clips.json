@@ -2485,6 +2485,17 @@
       "Yield": 42
     }
   },
+  "97fadf4a7fcdebc61edc1c922aa12440c2da4b89ef4fa78eafeffb31e6474fb0": {
+    "key": "cast/moira_quiet",
+    "frames": {
+      "Idle": 117,
+      "Move": 42,
+      "Attack": 84,
+      "Hit": 25,
+      "Victory": 102,
+      "Yield": 81
+    }
+  },
   "08aaa84d9ec285457df2ea587bcd5609174fa764817d2940eccd90f063572d72": {
     "key": "cast/mother_nacre_open_rib",
     "frames": {
@@ -2890,6 +2901,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "3bdb3852e88a6570d063f7e03528298f8372adfc215599625272b46599ee7ad6": {
+    "key": "cast/seln_clause",
+    "frames": {
+      "Idle": 101,
+      "Move": 40,
+      "Attack": 78,
+      "Hit": 23,
+      "Victory": 92,
+      "Yield": 74
     }
   },
   "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8": {

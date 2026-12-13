@@ -1009,6 +1009,40 @@ export const fittings=new Map([
       {id:'stone',name:'Root stones',hp:5,damage:6,speed:-0.122,weight:12}
     ]}
   ]}],
+  ['moira_quiet',{name:'Moira Quiet',file:'moira-gear.glb',center:[0,1.611,.09],span:1.642,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Archival braid'},
+      {id:'ink',name:'Ink ribbon',hp:4,speed:0.126,weight:3},
+      {id:'vow',name:'Three vows',hp:12,damage:1,speed:-0.087,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Wool mantle'},
+      {id:'leaf',name:'Book leaves',hp:8,damage:1,speed:0.132,weight:7},
+      {id:'stack',name:'Vow ledgers',hp:23,damage:2,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Gloves'},
+      {id:'tip',name:'Pen nibs',hp:2,damage:3,speed:0.055,weight:4},
+      {id:'seal',name:'Dry seals',hp:5,damage:6,speed:-0.139,weight:12}
+    ]}
+  ]}],
+  ['seln_clause',{name:'Seln Clause',file:'seln-gear.glb',center:[0,1.628,.115],span:1.71,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Close hair'},
+      {id:'blank',name:'Blank clause',hp:5,damage:1,speed:0.122,weight:4},
+      {id:'bind',name:'Binding frame',hp:11,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Court coat'},
+      {id:'line',name:'Ledger cords',hp:8,speed:0.135,weight:7},
+      {id:'rack',name:'Record racks',hp:23,damage:1,speed:-0.181,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Gloves'},
+      {id:'rub',name:'Rubbing pads',hp:2,damage:3,speed:0.053,weight:3},
+      {id:'case',name:'Archive cases',hp:6,damage:6,speed:-0.135,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

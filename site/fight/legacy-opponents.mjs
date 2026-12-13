@@ -591,6 +591,16 @@ export const legacyProfiles={
     move:[52, 2.57, 0, 3.24, 'He plants the ring in both palms. Step clear when his face blooms.', .63],
     recovery:1.08
   },
+  moira_quiet:{
+    group:'cast',name:'Moira Quiet',region:'Hollow Abbey',
+    move:[50, 2.70, 0, 2.17, 'Moira opens the ledger. Sidestep the flight of seals when the dividers flick.', .66],
+    recovery:1.06
+  },
+  seln_clause:{
+    group:'cast',name:'Seln Clause',region:'Hollow Abbey',
+    move:[48, 2.95, 0, 2.25, 'The staff stands upright. Clear the iron brackets before Seln snaps the case shut.', .74],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

@@ -604,6 +604,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-briar-ibex.jpg) · [Player views](yard-briar-ibex-players.jpg)
 
+## Under seal
+
+[Moira Quiet](animation/moira-quiet.gif) · When Moira opens the ledger, step aside before the seals fly on frame 50.
+
+[Seln Clause](animation/seln-clause.gif) · Step out of the iron brackets before the case closes on frame 48.
+
+[Impact frames](yard-moira-quiet.jpg) · [Player views](yard-moira-quiet-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

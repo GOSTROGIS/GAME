@@ -1022,3 +1022,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Briar Ibex](../../../docs/animation/briar-ibex.gif) | briaribex.py | Head and Beard |
 | [Zaroth the Gardener](../../../docs/animation/zaroth-the-gardener.gif) | zaroth.py | Head and Ring |
+
+### Under seal
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Moira Quiet](../../../docs/animation/moira-quiet.gif) | moiraquiet.py | Head and Dividers |
+| [Seln Clause](../../../docs/animation/seln-clause.gif) | selnclause.py | Head and Bracket |

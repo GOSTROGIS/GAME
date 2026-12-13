@@ -1706,5 +1706,33 @@
       "combat": "1c6d150a6d2e8251de1fad9d5a1cd70fb5a3d1d5e59c002dcc2732e57fa9012f"
     },
     "sheetSha256": "0ecefc78b3dae2db5971dc8278602a8167410593170f40fce21c2d238de9b08c"
+  },
+  "cast/moira_quiet": {
+    "sha256": "97fadf4a7fcdebc61edc1c922aa12440c2da4b89ef4fa78eafeffb31e6474fb0",
+    "portrait": "assets/characters/npcs/exact-word/moira-quiet-v1.png",
+    "portraitSha256": "5f5c7225048877896aae3ded583ef2ecaf1e59cd9b771448f0dc9baeb72433b0",
+    "silhouette": "Moira Quiet grips a bound ledger and dividers beneath a row of small indexed books.",
+    "rear": "Twin straps cross the pleated coat below the grey mantle.",
+    "views": {
+      "study": "e28679d6d2066a4193c827864f9bf425f70256aa249875b9b9d055be5ee5f5f7",
+      "side": "2a82e8af145231b2ba7f549acce8308a612b3fab787f04714fd64e9757b0c480",
+      "rear": "e825aa3df176c5728c06960183a95e6e5e81dd4c9ce2e9224fa6723c0e08950b",
+      "combat": "0a0f1f9dcb2ca05b17156c30fcd30bf12d35e487112aa29aee154ea87149ac25"
+    },
+    "sheetSha256": "6e9ac24f1f1296370d6de61465a614c7eb39a00ba23ffce9a6dbdfaf2fe54e4b"
+  },
+  "cast/seln_clause": {
+    "sha256": "3bdb3852e88a6570d063f7e03528298f8372adfc215599625272b46599ee7ad6",
+    "portrait": "assets/characters/npcs/exact-word/seln-clause-v1.png",
+    "portraitSha256": "4bc0f60dfcc85eb71552288dad7e7fe54518faacd6ff3841bdbd39a95fef0069",
+    "silhouette": "Seln Clause holds a square open frame and a red leather case beneath his high collar.",
+    "rear": "Red piping marks the edge of the long pleated coat.",
+    "views": {
+      "study": "df979d4f32ce491e18f7aae37e0287a1fd9c158266df9129247b83977d0e459f",
+      "side": "5e780cea514cfa0907f215da91d7185d70542db51ecf8c2fa1f43035ee9244d5",
+      "rear": "52b3661bf50cabca4713f2964d1ec1418862ff369fda84f63c2bd34e2c911de6",
+      "combat": "0f2c96860725d9f68c81d7b0014376be5ac0f3ddc26ade9efbe9d19de58852b2"
+    },
+    "sheetSha256": "e064e01c51e3d6d09c1a7e6a40ec185b6d29eec91c38a1966bce65a2ae0042b0"
   }
 }
