@@ -57,3 +57,10 @@ The [March roster](../packages/content/src/march-roster.json) records the reside
 1. Produce the remaining 167 individual bestiary transparent cutouts family by family.
 2. Use the reviewed GLBs for animation, performance testing and combat integration.
 3. Continue strict provenance and rights review before larger art batches.
+
+## The seventh hand
+
+Both portraits are original 1024 × 1536 PNGs generated with OpenAI image generation using this project's Blender renders as design references. The directions below document the approved paintings. Neither painting supplies animation or geometry. Use the [register art ledger](../tools/gallery/register-art.mjs) for placement and the table above for model status.
+
+- [Dravik Soot](../site/factions/brass_ward/dravik_soot.png) stands among the Cinderward furnaces. Keep the smaller cracked turquoise lens on the viewer’s left, the orange lens on the right, the patched scalp, strapped jaw, chest grate, wrench and mismatched piston fist. Use a worn oil surface and amber furnace light. SHA-256 `7025d4eef70da61076e55a206bf2cb489f01c0e4c696d566a06b745f5c20900d`.
+- [Nyx Vey](../site/factions/black_signal/nyx_vey.png) conducts from the salt plain beneath a ruined cathedral. Preserve the split visor and exposed teeth, the thirteen spiked nerve vanes, the dark rib plates and the divided light blade. Keep cyan and fuchsia distinct against the grey ash. SHA-256 `fbc6654d03301fd7d650e615774f6e3bdaa2a6771215d128da86a7912fcdd699`.

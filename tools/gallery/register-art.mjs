@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['dravik_soot', {
+    house: 'brass_ward',
+    alt: 'A cracked turquoise goggle and an amber one sit above Dravik’s wire-bound jaw. A furnace glows between his enormous wrench and piston hand.',
+  }],
+  ['nyx_vey', {
+    house: 'black_signal',
+    alt: 'Nyx conducts with a divided blade. Pink and cyan wires fan out behind the split black mask above a row of teeth.',
+  }],
   ['bessie_surl', {
     house: 'drowned_pilots',
     alt: 'A silver braid falls over Bessie’s ochre storm coat. She holds a reel of line and a little bell beneath a shipwreck.',
