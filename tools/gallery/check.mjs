@@ -72,6 +72,12 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   const front = 'models/front/'+key.replace('/','-')+'.webp';
   if (sources.length!==2 || sources[0]===sources[1] || sources[1]!==base+front || !profilePath?.startsWith(base)) throw Error('Invalid art pair for '+key);
   const profileHtml = await readFile(resolve(out,profilePath.slice(base.length).split('#')[0],'index.html'),'utf8');
+  if (key.startsWith('cast/') && wardCast.some(x=>key==='cast/'+x.id) && !saintIds.includes(key.slice(5))) {
+    const id=key.slice(5);
+    if(actionReviews[key]?.portrait!=='site/infirmary/'+id+'.webp' ||
+        !profileHtml.includes('fight/?opponent='+id) || !profileHtml.includes('models/?entry='+encodeURIComponent(key)))
+      throw Error('Broken Infirmary model or Yard link for '+key);
+  }
   if (key.startsWith('register/')) {
     const id = key.slice('register/'.length);
     const art = registerArt.get(id);
@@ -93,6 +99,7 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
 }
 const expectedActors = [
   ...[...registerArt.keys()].filter(id=>actionReviews['register/'+id]).map(id=>'register/'+id),
+  ...wardCast.filter(x=>!saintIds.includes(x.id)&&actionReviews['cast/'+x.id]).map(x=>'cast/'+x.id),
   ...ORIGINS.map(x=>'origins/'+x.id),
   ...[...uniqueCast,...saintIds,...marchCast.map(x=>x.id)].map(id=>'cast/'+id),
   ...[...BESTIARY,...frontierForms,...saintBeasts,...marchEnemies].map(x=>'bestiary/'+x.id)

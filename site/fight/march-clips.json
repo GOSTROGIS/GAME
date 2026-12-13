@@ -659,6 +659,17 @@
       "Yield": 78
     }
   },
+  "8a9d3f71eb9242e9671950582a416cee2efce9812eb2164b96448581b4c11666": {
+    "key": "bestiary/ironroot_auroch",
+    "frames": {
+      "Idle": 120,
+      "Move": 36,
+      "Attack": 90,
+      "Hit": 26,
+      "Victory": 104,
+      "Yield": 74
+    }
+  },
   "d99002fc88ff2263d85efebc53b2d18b7e5ee3c5ecbb4706f4554c8d35e7bf69": {
     "key": "bestiary/keel_cat",
     "frames": {
@@ -1165,6 +1176,17 @@
       "Yield": 58
     }
   },
+  "8fa6a0659029f0cb065c51675065975ba0eafd8dbbb17a5272dc38507222813f": {
+    "key": "bestiary/sapmirror_lynx",
+    "frames": {
+      "Idle": 118,
+      "Move": 34,
+      "Attack": 76,
+      "Hit": 24,
+      "Victory": 104,
+      "Yield": 80
+    }
+  },
   "8c4352e02b2ab62d2d00598976a15606d6ac51e42fa1b04e5e45217cac4c57ad": {
     "key": "bestiary/scoria_mauler",
     "frames": {
@@ -1504,6 +1526,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 49
+    }
+  },
+  "bea1cd143d8cb0809bbde06f3e10d13a50d676173dd71ab44f61f46a93074f3e": {
+    "key": "bestiary/warm_cairn_ram",
+    "frames": {
+      "Idle": 106,
+      "Move": 38,
+      "Attack": 88,
+      "Hit": 24,
+      "Victory": 91,
+      "Yield": 68
     }
   },
   "179fdc4e56ca7d16213a63874a7425dcb73f6cb2c5805492b5c777d60641d878": {
@@ -1990,6 +2023,17 @@
       "Yield": 74
     }
   },
+  "78ae72a3f3855935c9a62cc747510d6008de80cb5ef89a942939d6d6bc038a24": {
+    "key": "cast/edris_fold",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 80,
+      "Hit": 24,
+      "Victory": 104,
+      "Yield": 84
+    }
+  },
   "50cfb59866f87f10200e8f8b241fa1106d2797ccf6e5faab0b28d2787e410a8d": {
     "key": "cast/elior_thimble",
     "frames": {
@@ -2441,6 +2485,17 @@
       "Yield": 52
     }
   },
+  "ef1fc101578a85037b586b3d9f101fa0e4a592067f18bf7c184c72122f3ca4cf": {
+    "key": "cast/kessa_pale_absence_clerk",
+    "frames": {
+      "Idle": 112,
+      "Move": 46,
+      "Attack": 78,
+      "Hit": 23,
+      "Victory": 98,
+      "Yield": 80
+    }
+  },
   "963a07263cb530c2f42a250527b3a393299bd03e60328fb347f1fdb205423be4": {
     "key": "cast/kett_sable",
     "frames": {
@@ -2593,6 +2648,17 @@
       "Hit": 17,
       "Victory": 60,
       "Yield": 42
+    }
+  },
+  "9864cac3fef90073309d89142464ba90ee079205bff3873fac1ab61c7c339657": {
+    "key": "cast/maw_behind_mercy",
+    "frames": {
+      "Idle": 128,
+      "Move": 54,
+      "Attack": 98,
+      "Hit": 27,
+      "Victory": 112,
+      "Yield": 84
     }
   },
   "3de3dca802b971e917bf750f3234c17aa6d93edf566419a67e6b5e288bcccb93": {

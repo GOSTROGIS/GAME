@@ -10,6 +10,33 @@ import {attributes, baseRank, maxRank, battleStats, hasBeastVariants} from '../.
 import {disciplines} from '../../site/fight/disciplines.mjs';
 import {progression, allocate, cost} from '../../site/fight/growth.mjs';
 
+test('the absent queue separates armour, regional hides and the trained Maw',()=>{
+  const clerk='kessa_pale_absence_clerk',maw='maw_behind_mercy';
+  assert.equal(legacyProfiles.edris_fold.group,'cast');
+  assert.equal(battleStats('edris_fold').anatomy,null);
+  assert.deepEqual(disciplines('edris_fold'),['melee','ranged','magic']);
+  assert.equal(legacyProfiles[clerk].group,'cast');
+  assert.equal(battleStats(clerk).anatomy,null);
+  assert.deepEqual(disciplines(clerk),['melee','ranged','magic']);
+  assert.equal(legacyProfiles[maw].group,'bosses');
+  assert.equal(battleStats(maw).anatomy.form,'cocoon');
+  assert.deepEqual(disciplines(maw),['melee','magic']);
+  assert(!hasBeastVariants(maw));
+  assert.equal(battleStats(maw,{tier:4}).level,41);
+  for(const [id,form,skills] of [
+    ['sapmirror_lynx','glassLynx',['melee','magic']],
+    ['warm_cairn_ram','cairnRam',['melee']],
+    ['ironroot_auroch','ironroot',['melee']]
+  ]){
+    assert.equal(battleStats(id).anatomy.form,form);
+    assert.deepEqual(disciplines(id),skills);
+    assert(hasBeastVariants(id));
+  }
+  const bull=battleStats('ironroot_auroch'),ram=battleStats('warm_cairn_ram'),cat=battleStats('sapmirror_lynx');
+  assert(bull.poise>ram.poise&&ram.poise>cat.poise);
+  assert(bull.speed<ram.speed&&ram.speed<cat.speed);
+});
+
 test('the seventh lamp encounters keep their own anatomy, disciplines and coat rules',()=>{
   const enoch='enoch_last_lamplighter';
   assert.equal(legacyProfiles[enoch].group,'cast');

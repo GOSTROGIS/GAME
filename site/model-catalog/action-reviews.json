@@ -2364,5 +2364,89 @@
       "combat": "cd0f1b43115bc3e2c421f439fa90d781be10e62b1c9f441959aae7106122abb5"
     },
     "sheetSha256": "a264bf5a0bd3f87144ba075f8595e0938a24868333c98ad310000edb4f62723e"
+  },
+  "cast/kessa_pale_absence_clerk": {
+    "sha256": "ef1fc101578a85037b586b3d9f101fa0e4a592067f18bf7c184c72122f3ca4cf",
+    "portrait": "assets/characters/npcs/remaining-hands/kessa-pale-absence-clerk-v1.png",
+    "portraitSha256": "298ecbd7190adbb960aa4834e131ef4b01e4d3b087ebefb87be4408d845d9ce2",
+    "silhouette": "A close scarf gathers around the continuous neck under a narrow jaw. One hand closes around the roll, and the ink-stained index hovers over its third blank. Four tide marks spread inward before Kessa points past the parchment.",
+    "rear": "Crossed bone pins bind the dark bun above the scarf. Four empty brass frames mark the back of the belt. The long open coat splits at the front and swings independently from the strapped pen case.",
+    "views": {
+      "study": "a05b9cfd34d28ecf8d9e37ebf0b4772b6030b5645ce5610144b151dc456e20b9",
+      "side": "3d61a13cc23ffa3f4a17d95abac8faae2edcf17c8293b1990d19a4f68ea22848",
+      "rear": "1cd918ec6a04eea08e109350de6cf8c414f3f7099e1ea8c7a6bc639c97a51663",
+      "combat": "9c6761600e7698fe63a812de48deb3be3056b3e211ea1cecf54934d899ef5e95"
+    },
+    "sheetSha256": "b75b524c2e1ce2ac7b4b78cd7decfb28c9b9bfde4c9fd6937d673484b1929886"
+  },
+  "bestiary/sapmirror_lynx": {
+    "sha256": "8fa6a0659029f0cb065c51675065975ba0eafd8dbbb17a5272dc38507222813f",
+    "portrait": "assets/bestiary/forms/glasswood/sapmirror-lynx-v4.png",
+    "portraitSha256": "4d37966b8a9a8a20b208917ec7362b3632a7941c4153fcd9dcb69c8deba161c4",
+    "silhouette": "A curved beak and two hollow crests rise from the tapering neck. Glass fans arch over a reflective amber flank. The figure inside surges twelve frames before the right forepaw crosses the body.",
+    "rear": "Two branching sails fork over the hips. Each hind paw ends in four hooked toes. On both sides the figure and its seven sparks show through the amber.",
+    "views": {
+      "study": "2f461b80f11a1428b2e65412b266b9ba148b5cfd6a3100b647cd3a5cea3198f0",
+      "side": "a067d43b867a232645693c9e18c1a4bf7c2abca3cd2222b745adae3e13d90f3b",
+      "rear": "9813705a0bc2fd39697495044754cc64a46280378953e341c0bea8b962d17c72",
+      "combat": "ec58bca9697f33793ed25a519ca3cab8116779da8f084218d6acf154cd5276cf"
+    },
+    "sheetSha256": "f9cceea874192649c8852566f734df7cc33cf250c6532222ecf82130209e0b17"
+  },
+  "bestiary/ironroot_auroch": {
+    "sha256": "8a9d3f71eb9242e9671950582a416cee2efce9812eb2164b96448581b4c11666",
+    "portrait": "assets/bestiary/forms/glasswood/ironroot-auroch-v5.png",
+    "portraitSha256": "510dc64be56a37dae47ad2c6b890ebd7a26fa879911fb331a0987de72acc5f09",
+    "silhouette": "The paired iron horns sweep past the elbows and curl up above a long, narrow muzzle. A ridge of splintered iron runs down the high shoulders. The cloven hooves score separate copper lines into the soil.",
+    "rear": "Short spines continue over the narrow croup. The jointed root tail ends in five hooked splinters. Orange heat shows between moving ribs.",
+    "views": {
+      "study": "008223de77796fe68c9b376e2cd96ffbdb1459cc92e43de6133505fc58c7eef2",
+      "side": "a774bd7f4bd4505866a88fc40cde42468dbd0541d4ffe748b221c4d6f7038949",
+      "rear": "f9c3a5ff0eed7d4e42924eb06ba0ccc74b656cfa4b4b06f6e2b96b4c24b70c5c",
+      "combat": "d1c5fea54dfe94d76509ab02dcf0cf6cc697096d9d102d18253ea1dc8dd42c12"
+    },
+    "sheetSha256": "a7cd6c69596b71a295c63c1fae31f4227da6f753d3628f4bfbce88b3da1ae5a9"
+  },
+  "bestiary/warm_cairn_ram": {
+    "sha256": "bea1cd143d8cb0809bbde06f3e10d13a50d676173dd71ab44f61f46a93074f3e",
+    "portrait": "assets/bestiary/forms/cairn-beasts/warm-cairn-ram-v1.png",
+    "portraitSha256": "59f548f7ce0be89c590e4a933b088dc9a97b2cfa4e39c949917e72b580fd145f",
+    "silhouette": "Split hooves scrape the ground in turn. Fissures light along both spirals from the brow to the tips before the lowered crown drives forward. Horizontal amber pupils sit under a keystone brow.",
+    "rear": "Pale cup lichens cross the high withers. Chipped slate plates overlap above each hock and part around the short black tail.",
+    "views": {
+      "study": "92329be9dca01751935771a795bc74d5393254d4ce762416d507702393436eeb",
+      "side": "a5abc08d899890f2d3804dac6f46a270e3f74faba23568fbd7015fbdb237712e",
+      "rear": "834cd83c853531d359deae6d2de2fb6f64f4c4f0ef6e02840d73ac9d11995adb",
+      "combat": "224c1ca2e036ccfa411ba99a1d21ad9b527a12b01a7817bfc7ee8cd94c99a2a5"
+    },
+    "sheetSha256": "0781e132b111310bc6c83363cc3b6d830d8924e085ab0fbcbe50949f47adb0af"
+  },
+  "cast/maw_behind_mercy": {
+    "sha256": "9864cac3fef90073309d89142464ba90ee079205bff3873fac1ab61c7c339657",
+    "portrait": "assets/characters/npcs/charnel-princes/maw-behind-mercy-v1.png",
+    "portraitSha256": "4c6549c1abdf42960fb3473236dd6e8592568c58a23e5b2b897c07d9d82fd942",
+    "silhouette": "Seven black hands bar the opening of a pointed shell. The upper pair lace together. As the middle pair reach out, a sliver of the lost half of the First Light turns in the cleft. When the Maw recoils, the hands cover it again.",
+    "rear": "Eleven pairs of hooked plates wrap around the flanks into raised chevrons on the back. A double row of spines converges above a fringe of torn black silk. The long openwork keel swings beneath the shifting folds.",
+    "views": {
+      "study": "f49a09c7c0c0c81196781b7106a63a40ba7e259a395da9c1979160b2581ee37b",
+      "side": "bcf26cad085830f34cf17a9c3a1506053c26e55a9af8b4672e9e9ae207a2d993",
+      "rear": "d4e748f07d15fe01033909de72716880c06a9254e1e1a0a95add5a25568e5393",
+      "combat": "98e5a4b753dd1a36e41b4f5532ca42102b30a630dd634605e22ba0d3b51ae5cf"
+    },
+    "sheetSha256": "03b48428a836babc1f5352482c01e0d6f50cf26c617bc5b2c456ca734adad135"
+  },
+  "cast/edris_fold": {
+    "sha256": "78ae72a3f3855935c9a62cc747510d6008de80cb5ef89a942939d6d6bc038a24",
+    "portrait": "site/infirmary/edris_fold.webp",
+    "portraitSha256": "27b5adefac5fabe18df53c6d1852ed30e130ea8111849364e1c00e51d3717517",
+    "silhouette": "Fine round spectacles, amber drops and silver curls under a gathered headwrap. The ledger mender braces a heavy book with eleven hinged leaves in one hand and a tall cut quill in the other.",
+    "rear": "Eleven cross stitches span the burgundy shoulder wrap. Frayed ends lead into hanging skirts, a leather strap and a studded satchel.",
+    "views": {
+      "study": "f5924b3322d87beaa22c9b0a8c6f5982a933cbd0313401e072e2d10e7e54a781",
+      "side": "094bd22f3547f84559ccca955b69ce7afe16a5159cdb9bc90e09a5320e3732b2",
+      "rear": "56511465712dd2af51406fd7eac41d922c5c2ccc24993c80070c3e22ed810771",
+      "combat": "b64e1eec2355d38bac3f3b11e96c30a4740debd44288533afb5d9ae11066c817"
+    },
+    "sheetSha256": "974737ec28fadfcb0fd3413ccd19c0a990dc9aabc9ccf4fc357ea6a4bf0ff481"
   }
 }

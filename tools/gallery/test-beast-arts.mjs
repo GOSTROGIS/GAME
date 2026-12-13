@@ -61,17 +61,28 @@ for(const [id,spec] of Object.entries(fighters)){
         assert(Math.abs(q(.5).length()-1)<.0001,why+' invalid contact rotation');
       }
     }
-    if(id==='prism_larva'&&clip.name==='Sigil'){
-      // The seven shadows turn in order as the flash crosses the shell.
-      for(let i=0;i<7;i++){
-        const wave=clip.tracks.find(track=>track.name==='Shadow'+i+'.quaternion');
-        assert(wave,why+' missing shadow '+i);
+    if(clip.name==='Sigil'){
+      // Each turn is sampled at 24 Hz. The signals must remain staggered,
+      // even when a native clip is retimed for its own impact.
+      const checkPeak=(joint,frame)=>{
+        const wave=clip.tracks.find(track=>track.name===joint+'.quaternion');
+        assert(wave,why+' missing '+joint);
         const pose=wave.createInterpolant(),at=t=>new T.Quaternion().fromArray(pose.evaluate(t));
         const rest=at(0);
         const distances=[...wave.times].map(t=>rest.angleTo(at(t)));
-        assert(Math.max(...distances)>.1,why+' shadow '+i+' did not turn');
-        assert.equal(distances.indexOf(Math.max(...distances)),6+i*2,why+' shadow timing '+i);
+        assert(Math.max(...distances)>.1,why+' static '+joint);
+        assert.equal(distances.indexOf(Math.max(...distances)),frame,why+' timing '+joint);
+      };
+      if(id==='prism_larva')for(let i=0;i<7;i++)checkPeak('Shadow'+i,6+i*2);
+      if(id==='maw_behind_mercy'){
+        for(const side of [1,-1]){
+          checkPeak('Brace2'+side,9);
+          checkPeak('Arm'+side,11);
+          checkPeak('Brace3'+side,13);
+        }
+        checkPeak('Brace41',15);
       }
+      if(id==='sapmirror_lynx')for(const side of [1,-1])checkPeak('Mirror'+side,12);
     }
     assert(travel>.01,why+' no motion');
     const action=mixer.clipAction(clip).play();

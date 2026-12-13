@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "edris_fold": (114, 44, 80, 24, 104, 84),
+    "maw_behind_mercy": (128, 54, 98, 27, 112, 84),
+    "warm_cairn_ram": (106, 38, 88, 24, 91, 68),
+    "ironroot_auroch": (120, 36, 90, 26, 104, 74),
+    "sapmirror_lynx": (118, 34, 76, 24, 104, 80),
+    "kessa_pale_absence_clerk": (112, 46, 78, 23, 98, 80),
     "prism_larva": (96, 42, 84, 24, 84, 72),
     "rime_ferret": (102, 30, 72, 19, 83, 54),
     "stonejaw_vixen": (114, 38, 78, 22, 92, 76),
@@ -415,6 +421,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "edris_fold",
+    "warm_cairn_ram",
+    "ironroot_auroch",
+    "sapmirror_lynx",
+    "kessa_pale_absence_clerk",
     "prism_larva",
     "rime_ferret",
     "stonejaw_vixen",
@@ -775,6 +786,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "maw_behind_mercy",
     "hymn_eel",
     "the_lord_of_the_minute",
     "drowned_deacon",
@@ -1149,6 +1161,7 @@ def sample(frame):
         assert low >= -0.001, (name, frame, low)
         if actor in (
             "hymn_eel",
+            "maw_behind_mercy",
             "foghorn_wailer",
             "mildew_lantern",
             "bell_dust_bat",
@@ -1522,6 +1535,170 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "edris_fold":
+        assert {
+            "Ledger",
+            "Pen",
+            "Satchel",
+            "Tail.1",
+            *[f"Leaf.{i}" for i in range(11)],
+        } <= moving
+
+        def edris_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Ledger"), ("Hand.1", "Pen")]:
+            hold = np.linalg.inv(edris_track(hand)) @ edris_track(prop)
+            assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = edris_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert edris_track("Leaf.10")[40, 0, 0] < -0.45
+
+    if actor == "maw_behind_mercy":
+
+        def grasp(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Jaw", "Eclipse", "Tendril.1", "Fold.1", "Fray.-1"} <= moving
+        for i, side in [(1, -1), (1, 1), (2, -1), (2, 1), (3, -1), (3, 1), (4, 1)]:
+            stem = f"{i}.{side}"
+            palm = grasp(f"Palm.{stem}")
+            for j in range(5):
+                nameplate = f"Clasp.{stem}.{j}"
+                assert nameplate in moving
+                local = np.linalg.inv(palm) @ grasp(nameplate)
+                assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+                assert np.ptp(local[:, :3, :3], axis=0).max() > 0.05
+        if name == "Attack":
+            for side in [-1, 1]:
+                tip = grasp(f"Clasp.1.{side}.2")[:, :3, 3]
+                print("Tip", side, tip[:, 1].argmin(), tip[:, 1].min(), tip[51])
+                assert tip[:, 1].argmin() == 51
+                assert tip[51, 1] < -1.8 and 1.8 < tip[51, 2] < 2.15
+                assert 0.16 < side * tip[51, 0] < 0.38
+            reveal = np.linalg.inv(grasp("Head")) @ grasp("Eclipse")
+            assert np.linalg.norm(reveal[51, :3, 3] - reveal[0, :3, 3]) > 0.21
+
+    if actor == "warm_cairn_ram":
+
+        def ram(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for index, f in enumerate(frames):
+            assert (
+                min(
+                    abs(f[a + "." + str(s) + ".Hoof"][11] - 0.149)
+                    for a in ("Fore", "Rear")
+                    for s in (-1, 1)
+                )
+                < 0.0001
+            ), (name, index)
+        if name == "Attack":
+            skull = ram("Head")
+            assert skull[46, 1, 3] < -2.57
+            assert abs(skull[46, 0, 3]) < 0.01
+            for side, beat in ((-1, 12), (1, 20)):
+                raised = ram(f"Fore.{side}.Hoof")[:, 2, 3]
+                other = ram(f"Fore.{-side}.Hoof")[:, 2, 3]
+                assert raised[beat] > 0.25 and other[beat] < 0.15
+                assert raised[20 if side < 0 else 30] < 0.15
+            for s in (-1, 1):
+                for i in range(5):
+                    fault = np.linalg.inv(skull) @ ram(f"Fault.{s}.{i}")
+                    glow = np.linalg.norm(fault[:, :3, 3] - fault[0, :3, 3], axis=1)
+                    assert (
+                        glow[6 + 3 * i] < 0.0001
+                        and glow[11 + 3 * i] > 0.018
+                        and glow[46] > 0.018
+                        and glow[57 + i] < 0.0001
+                    )
+
+    if actor == "ironroot_auroch":
+
+        def auroch_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        steps = [
+            auroch_track(f"{end}.{s}.Hoof") for s in (-1, 1) for end in ("Fore", "Hind")
+        ]
+        assert (
+            np.array([abs(foot[:, 2, 3] - 0.183) < 0.0001 for foot in steps])
+            .sum(axis=0)
+            .min()
+            >= 2
+        )
+        if name == "Attack":
+            assert auroch_track("Root")[:, 1, 3].argmin() == 46
+            for foot in steps:
+                assert np.ptp(foot[42:56, :3, 3], axis=0).max() < 0.0001
+                assert abs(foot[46, 1, 3] - foot[0, 1, 3] + 0.666) < 0.0001
+            assert (
+                auroch_track("Head")[54, 2, 3] - auroch_track("Head")[40, 2, 3] > 0.26
+            )
+            # Check both horn tips in the world-space contact lanes.
+            skull = auroch_track("Head")
+            for frame, s, offset in [(35, -1, -0.78), (46, 1, 0.46)]:
+                tip = (
+                    skull[frame]
+                    @ np.linalg.inv(skull[0])
+                    @ np.array([1.514 * s, -1.557, 2.282, 1])
+                )
+                assert abs(tip[0] - offset) < 0.85 and 2.25 < -tip[1] < 3.071, (
+                    frame,
+                    tip,
+                )
+
+    if actor == "sapmirror_lynx":
+        assert {"Sail.2", "Mirror.-1", "Plume.1"} <= moving
+        if name == "Attack":
+            assert "Fore.1.Paw" in moving
+
+            def lynx_track(n):
+                return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+            wave = np.linalg.inv(lynx_track("Root")) @ lynx_track("Undertow")
+            assert wave[26, 1, 3] - wave[0, 1, 3] < -0.116
+            swipe = lynx_track("Fore.1.Paw")
+            assert swipe[26, 2, 3] > 0.57 and swipe[38, 1, 3] < -1.248
+            assert swipe[26, 0, 3] - swipe[41, 0, 3] > 0.54
+            assert lynx_track("Fore.-1.Paw")[38, 2, 3] < 0.10
+
+    if actor == "kessa_pale_absence_clerk":
+        assert {
+            "Index",
+            "Page.0",
+            "Page.16",
+            "Pen case",
+            "Tail.1",
+            *[f"Exclusion.{i}" for i in range(4)],
+        } <= moving
+
+        def kessa_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Index"), ("Hand.1", "Page.0")]:
+            hold = np.linalg.inv(kessa_track(hand)) @ kessa_track(prop)
+            assert abs(hold[:, :3, :] - hold[0, :3, :]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = kessa_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            point = kessa_track("Index")
+            blank = kessa_track("Exclusion.2")
+            dx, dy, dz = point[0, :3, 3] - blank[0, :3, 3]
+            assert abs(dx) < 0.115 and dy < -0.008 and abs(dz) < 0.066
+            assert point[:, 1, 3].argmin() == 37
+            for j in range(4):
+                mark = kessa_track(f"Exclusion.{j}")
+                scale = np.linalg.norm(mark[:, :3, 0], axis=1)
+                assert scale[0] < 0.04 and scale[38] > 0.95
+        for j in range(16):
+            a = kessa_track(f"Page.{j}")[:, :3, 3]
+            b = kessa_track(f"Page.{j+1}")[:, :3, 3]
+            assert abs(np.linalg.norm(a - b, axis=1) - 0.759 / 16).max() < 0.001
+
     if actor == "prism_larva":
         assert {f"Shadow.{i}" for i in range(7)} <= moving
         if name == "Attack":

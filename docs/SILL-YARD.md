@@ -844,6 +844,58 @@ At the far end of the washing line, seven pools of light crept over the linen. I
 
 The dark band dips before the jaws surge. Step sideways across the line of light. Contact falls on frame 42 at 24 fps.
 
+## The absent queue
+
+[The seventh lamp](#the-seventh-lamp) left Kessa with one more ration to explain. Six encounters follow the ticket from Nullstreet to the hospice ledger.
+
+### Kessa Pale
+
+[Strike](animation/kessa-pale-absence-clerk.gif) · [Four views](../site/model-catalog/views/cast-kessa_pale_absence_clerk.webp) · [Face study](kessa-pale-absence-clerk-face.jpg)
+
+Kessa counted the six shadows on Enoch’s washing line and the seventh walking away. Her own had been missing since noon. She issued seven bread tickets to Nullstreet and left the space beside her name blank.
+
+Ink spreads over the roll. Step out of line before Kessa points. Contact falls on frame 37 at 24 fps.
+
+### Sap-Mirror Lynx
+
+[Strike](animation/sapmirror-lynx.gif) · [Four views](../site/model-catalog/views/bestiary-sapmirror_lynx.webp)
+
+The baker followed the seventh shadow to Glasswood. A lynx was drinking at the kiln runnel. In the amber of its flank he saw himself turn and run, loaf in hand. He waited for his reflection to pass, then put down the loaf.
+
+The figure under the amber runs half a second ahead. Dodge across the raised claw as the reflection stops. Contact falls on frame 38 at 24 fps.
+
+### Ironroot Auroch
+
+[Strike](animation/ironroot-auroch.gif) · [Four views](../site/model-catalog/views/bestiary-ironroot_auroch.webp)
+
+By morning a thicket of iron had sprung up around the bread. A bull stood inside it. With each breath another root worked through the crust. When the animal charged, it dragged up a line of paving stones that led all the way to the March.
+
+A forehoof scores the ground. Step clear of both horn sweeps. Contact falls on frame 46 at 24 fps.
+
+### Warm-Cairn Ram
+
+[Strike](animation/warm-cairn-ram.gif) · [Four views](../site/model-catalog/views/bestiary-warm_cairn_ram.webp)
+
+Every turn in that lost road ran around the horns of one ram. Kessa laid a strip of paper against the warm stone and rubbed it with the heel of her hand. Seven houses appeared. In the last doorway someone held out a bread ticket.
+
+Gold roads run out along both horns. Cross the lane as the second hoof lands. Contact falls on frame 46 at 24 fps.
+
+### The Maw Behind Mercy
+
+[Strike](animation/maw-behind-mercy.gif) · [Four views](../site/model-catalog/views/cast-maw_behind_mercy.webp)
+
+The Maw had kept a whole street in the dark half of the sun. Seven hands passed out a single unbroken loaf. One family offered a prayer. Kessa spoke over them, counting mouths until the hands withdrew. She kept the ticket. The signature was hers.
+
+The fingers part around a dark sun. Move sideways before the middle hands close. Contact falls on frame 51 at 24 fps.
+
+### Edris Fold
+
+[Strike](animation/edris-fold.gif) · [Four views](../site/model-catalog/views/cast-edris_fold.webp) · [Face study](edris-fold-face.jpg)
+
+Edris held the ticket against a burn mark in the hospice ledger. The holes fitted. Eleven leaves fanned out, one for each bed she had kept empty under her own name. A woman waited at the last bed. Edris brought the ticket and the ledger to Maela Voss and set down a clean nib.
+
+The ledger opens to eleven entries. Back away before the scorched pages fan out. Contact falls on frame 40 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

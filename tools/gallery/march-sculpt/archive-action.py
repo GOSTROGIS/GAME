@@ -32,6 +32,21 @@ def publish(mode, prod, folder):
     key = notes["key"]
     cat = read(catalog_dir / "catalog.json")
     register = key.startswith("register/")
+    # Ward portraits predate the model catalog. Only canonical ward members
+    # can enter directly with their first animated study.
+    actor = key.removeprefix("cast/")
+    ward = False
+    if key.startswith("cast/") and actor.isidentifier():
+        portrait_path = f"site/infirmary/{actor}.webp"
+        if notes["portrait"] == portrait_path:
+            members = json.loads(subprocess.check_output([
+                "node", "--input-type=module", "-e",
+                "import {INFIRMARY_CAST} from './packages/content/src/last-infirmary.data.js';"
+                "console.log(JSON.stringify(INFIRMARY_CAST.map(x=>x.id)));",
+            ], cwd=game))
+            if actor not in members:
+                raise ValueError(key)
+            ward = True
     if register:
         actor = key.removeprefix("register/")
         houses = read(game / "packages/content/src/faction-registers.json")
@@ -43,6 +58,7 @@ def publish(mode, prod, folder):
         )
         if not actor.isidentifier() or not house.isidentifier():
             raise ValueError(key)
+    if register or ward:
         # First publication has no static study in the old model archive.
         row = cat["actors"].setdefault(
             key, {"model": f"work/actor-drafts/{key}/courtyard/model.glb"}
@@ -67,7 +83,7 @@ def publish(mode, prod, folder):
     elif not source.is_relative_to(game / "assets") and not (
         (key.startswith(("bestiary/", "cast/")) and source == procession)
         or (key.startswith("cast/") and source == catalog_portrait)
-        or (key == "cast/vesper_cant" and source == game / "site/infirmary/vesper_cant.webp")
+        or (ward and source == game / portrait_path)
     ):
         raise ValueError(portrait)
     raw = (folder / "model.glb").read_bytes()

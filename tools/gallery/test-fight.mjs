@@ -553,8 +553,32 @@ for(const id of roster){
         assert.equal(b.hp,before-(connects?a.stats.damage:0));
       }
     }
+    if(id==='ironroot_auroch'){
+      // The first horn sweeps the player's right, the second hooks left.
+      // Check both edges of each pass in the striker's local coordinates.
+      for(const controlled of [false,true]){
+        for(const [side,first,last] of [[-1.68,0,0],[-1.58,1,0],[-.44,1,0],[-.34,1,1],
+          [.02,1,1],[.12,0,1],[1.26,0,1],[1.36,0,0]]){
+          const w=controlled?encounter('knucklelatch',{playerId:id}):opening();
+          const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
+          if(controlled){
+            w.phase='playing';a.x=a.z=b.z=0;b.x=move.engage;b.cooldown=8;b.stats.speed=0;
+            step(w,{...neutral,attack:true},1/60);
+            b.z=-side;
+          }else b.x=-side;
+          assert.deepEqual(a.strikes.map(s=>[s.time*24,s.offset]),[[35,-.78],[46,.46]]);
+          const hp=b.hp-first*a.strikes[0].damage;
+          advance(w,pre);
+          assert.equal(b.hp,hp,'first horn at '+side);
+          advance(w,2);
+          assert.equal(b.hp,hp-last*a.strikes[1].damage,'second horn at '+side);
+        }
+      }
+    }
     const flank=opening();
-    flank.player.x=move.halfWidth?move.halfWidth+.05:0;
+    // The flank is outside every offset lane, including earlier grazes.
+    const rightEdge=-Math.min(0,...flank.enemy.strikes.map(s=>s.offset));
+    flank.player.x=move.halfWidth?rightEdge+move.halfWidth+.05:0;
     if(!move.halfWidth)flank.player.z=move.engage+move.reach*.8;
     advance(flank,pre+2);
     assert.equal(flank.player.hp,move.pool?100-flank.enemy.stats.damage:100,id+' flank');

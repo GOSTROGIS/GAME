@@ -3160,6 +3160,96 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "kessa_pale_absence_clerk":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.018), 2.278),
+                    (1.454, 0.047, (0, -0.053, 1.018), 2.278),
+                    (3.14, 0.037, (0, -0.053, 1.018), 2.278),
+                    (-0.524, 0.107, (0, -0.053, 1.018), 2.278),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "sapmirror_lynx":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.321, 0.147, (0, 0.057, 0.948), 2.488),
+                    (1.471, 0.105, (0, 0.057, 0.948), 3.56),
+                    (3.568, 0.124, (0, 0.057, 0.948), 2.515),
+                    (0.785, 0.241, (0, 0.057, 0.948), 3.064),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "ironroot_auroch":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.094, (0, 0, 1.221), 3.54),
+                    (1.427, 0.113, (0, 0.173, 1.167), 4.342),
+                    (3.14, 0.145, (0, 0.124, 1.213), 3.485),
+                    (0.616, 0.301, (0, -0.336, 1.17), 4.48),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "warm_cairn_ram":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.01, 0.069, (0, -0.21, 1.021), 2.252),
+                    (1.571, 0.121, (0, -0.133, 0.973), 3.059),
+                    (3.141, 0.156, (0, -0.082, 1.002), 2.368),
+                    (-0.688, 0.102, (0.012, -0.147, 1.011), 2.886),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "maw_behind_mercy":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.03, (0, 0.02, 1.865), 3.829),
+                    (1.571, 0.045, (0, 0.02, 1.865), 3.829),
+                    (3.142, 0.03, (0, 0.02, 1.865), 3.829),
+                    (-0.685, 0.147, (0, 0.02, 1.865), 3.829),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "edris_fold":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.056), 2.42),
+                    (1.454, 0.047, (0, -0.053, 1.056), 2.42),
+                    (3.14, 0.037, (0, -0.053, 1.056), 2.42),
+                    (0.548, 0.151, (0, -0.053, 1.056), 2.42),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

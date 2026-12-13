@@ -1,5 +1,5 @@
 {
-  "revision": "2fd726a4af489fba8d1a5602af0dac9abfc2dab8",
+  "revision": "98ccabca5a251933d202dd661f3d2127152cb30f",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -629,14 +629,14 @@
       }
     },
     "cast/maw_behind_mercy": {
-      "model": "work/actor-drafts/cast/maw_behind_mercy/maw-behind-mercy-authored.glb",
-      "sha256": "dbc998db38e9b03c2e9735fef6c5b08f9169b2a4c3b9d5540f8ed8382233c715",
-      "bytes": 7654980,
+      "model": "work/actor-drafts/cast/maw_behind_mercy/courtyard/model.glb",
+      "sha256": "9864cac3fef90073309d89142464ba90ee079205bff3873fac1ab61c7c339657",
+      "bytes": 11547464,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "98ccabca5a251933d202dd661f3d2127152cb30f",
+        "timestamp": 1797203605
       }
     },
     "cast/enoch_last_lamplighter": {
@@ -847,14 +847,14 @@
       }
     },
     "cast/kessa_pale_absence_clerk": {
-      "model": "work/actor-drafts/cast/kessa_pale_absence_clerk/kessa-pale-absence-clerk-cast-rig.glb",
-      "sha256": "3c2c9320edae9a36ccfcdcef475b559f6a81f39310e08d56d0f32cda2022edcf",
-      "bytes": 5568668,
+      "model": "work/actor-drafts/cast/kessa_pale_absence_clerk/courtyard/model.glb",
+      "sha256": "ef1fc101578a85037b586b3d9f101fa0e4a592067f18bf7c184c72122f3ca4cf",
+      "bytes": 15623052,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796956375,
-        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
+        "commit": "98ccabca5a251933d202dd661f3d2127152cb30f",
+        "timestamp": 1797203605
       }
     },
     "cast/roen_fitch_dusk_gardener": {
@@ -1465,14 +1465,14 @@
       }
     },
     "bestiary/warm_cairn_ram": {
-      "model": "work/actor-drafts/bestiary/warm_cairn_ram/warm-cairn-ram-authored.glb",
-      "sha256": "35fe3cafefeb9c53c77e1c1ebd9cbc3f94a8edca2416483bdcffc95bcf057d9a",
-      "bytes": 9743976,
+      "model": "work/actor-drafts/bestiary/warm_cairn_ram/courtyard/model.glb",
+      "sha256": "bea1cd143d8cb0809bbde06f3e10d13a50d676173dd71ab44f61f46a93074f3e",
+      "bytes": 15834968,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "98ccabca5a251933d202dd661f3d2127152cb30f",
+        "timestamp": 1797203605
       }
     },
     "bestiary/graveheat_matron": {
@@ -1795,25 +1795,25 @@
       }
     },
     "bestiary/sapmirror_lynx": {
-      "model": "work/actor-drafts/bestiary/sapmirror_lynx/sapmirror-lynx-authored.glb",
-      "sha256": "7bab416370e438d5e46ece10d2d811c717eab57168a67d56b761f2b9885d2929",
-      "bytes": 5628564,
+      "model": "work/actor-drafts/bestiary/sapmirror_lynx/courtyard/model.glb",
+      "sha256": "8fa6a0659029f0cb065c51675065975ba0eafd8dbbb17a5272dc38507222813f",
+      "bytes": 11990284,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "98ccabca5a251933d202dd661f3d2127152cb30f",
+        "timestamp": 1797203605
       }
     },
     "bestiary/ironroot_auroch": {
-      "model": "work/actor-drafts/bestiary/ironroot_auroch/ironroot-auroch-authored.glb",
-      "sha256": "a45b5cdf85d3014d90958bf721a49cca8873922814a7667283d27bc061eaabaf",
-      "bytes": 11406820,
+      "model": "work/actor-drafts/bestiary/ironroot_auroch/courtyard/model.glb",
+      "sha256": "8a9d3f71eb9242e9671950582a416cee2efce9812eb2164b96448581b4c11666",
+      "bytes": 10300360,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796961414,
-        "commit": "463d72b7ecd5bab0eb68113b1c816dc1b13cd060"
+        "commit": "98ccabca5a251933d202dd661f3d2127152cb30f",
+        "timestamp": 1797203605
       }
     },
     "bestiary/widow_in_the_glass": {
@@ -7589,6 +7589,17 @@
       "studio": {
         "commit": "ff1b27588b8fa152c15de2b9698b20b23cba6917",
         "timestamp": 1797196026
+      }
+    },
+    "cast/edris_fold": {
+      "model": "work/actor-drafts/cast/edris_fold/courtyard/model.glb",
+      "sha256": "78ae72a3f3855935c9a62cc747510d6008de80cb5ef89a942939d6d6bc038a24",
+      "bytes": 13644268,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "98ccabca5a251933d202dd661f3d2127152cb30f",
+        "timestamp": 1797203605
       }
     }
   }

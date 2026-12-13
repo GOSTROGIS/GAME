@@ -1188,3 +1188,16 @@ Run `check-actions.py` on the exported model before `review-views.py`. Test the 
 * [Stonejaw Vixen](../../../docs/animation/stonejaw-vixen.gif) · `stonejaw.py` · Contact on frame 41.
 * [Rime Ferret](../../../docs/animation/rime-ferret.gif) · `rimeferret.py` · Contact on frame 40.
 * [Prism Larva](../../../docs/animation/prism-larva.gif) · `prism.py` · Contact on frame 42.
+
+### The absent queue
+
+Pass the output GLB after `--` in Blender. Two scripts also take an input before the destination. Use the archive’s `work/actor-drafts/bestiary/ironroot_auroch/ironroot-auroch-authored.glb` with `ironroot.py` and `assets/characters/npcs/charnel-princes/maw-behind-mercy-v1.png` with `maw.py`.
+
+Run `check-actions.py` and `review-views.py` before indexing. Check Kessa’s and Edris’s sockets with `check-road-gear.mjs` and the three regional creatures with `check-beast-variants.mjs`. The Maw uses boss training and keeps its black shell. Verify its seven arm pivots with `test-beast-arts.mjs`.
+
+* [Kessa Pale](../../../docs/animation/kessa-pale-absence-clerk.gif) · `kessa.py` · Contact on frame 37.
+* [Sap-Mirror Lynx](../../../docs/animation/sapmirror-lynx.gif) · `sapmirror.py` · Contact on frame 38.
+* [Ironroot Auroch](../../../docs/animation/ironroot-auroch.gif) · `ironroot.py` · Contact on frame 46.
+* [Warm-Cairn Ram](../../../docs/animation/warm-cairn-ram.gif) · `warmcairn.py` · Contact on frame 46.
+* [The Maw Behind Mercy](../../../docs/animation/maw-behind-mercy.gif) · `maw.py` · Contact on frame 51.
+* [Edris Fold](../../../docs/animation/edris-fold.gif) · `edris.py` · Contact on frame 40.

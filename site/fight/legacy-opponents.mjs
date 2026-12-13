@@ -812,6 +812,39 @@ export const legacyProfiles={
     move:[42,2.41,0,1.24,'The dark band dips before the jaws surge. Step sideways across the line of light.',.54],
     recovery:.94
   },
+  kessa_pale_absence_clerk:{
+    group:'cast',name:'Kessa Pale',region:'Hearthmere',
+    move:[37,2.41,0,2.32,'Ink spreads over the roll. Step out of line before Kessa points.',.53],
+    recovery:.94
+  },
+  sapmirror_lynx:{
+    group:'bestiary',name:'Sap-Mirror Lynx',region:'Cinderward',
+    move:[38, 1.95, 0, 1.98, 'The figure under the amber runs half a second ahead. Dodge across the raised claw as the reflection stops.', .56],
+    recovery:.86
+  },
+  ironroot_auroch:{
+    group:'bestiary',name:'Ironroot Auroch',region:'Cinderward',
+    grazes:[[35,.32,-.78]], finalOffset:.46,
+    response:'The second horn hooks upward. Wait for the head to rise before you close in.',
+    move:[46,3.07,0,2.547,'A forehoof scores the ground. Step clear of both horn sweeps.',.85],
+    recovery:1.14
+  },
+  warm_cairn_ram:{
+    group:'bestiary',name:'Warm-Cairn Ram',region:'Graven March',
+    move:[46,3.19,0,1.98,'Gold roads run out along both horns. Cross the lane as the second hoof lands.',.62],
+    recovery:1.14
+  },
+  maw_behind_mercy:{
+    group:'bosses',name:'The Maw Behind Mercy',
+    training:{vigor:2,endurance:1,strength:2,resolve:2,focus:3},
+    move:[51, 2.60, 0, 3.54, 'The fingers part around a dark sun. Move sideways before the middle hands close.', .81],
+    recovery:1.14
+  },
+  edris_fold:{
+    group:'cast',name:'Edris Fold',region:'Hearthmere',
+    move:[40,2.53,0,2.12,'The ledger opens to eleven entries. Back away before the scorched pages fan out.',.57],
+    recovery:1.02
+  },
   brackish_mimic:{
     group:'bestiary',name:'Brackish Mimic',region:'Veil Coast',
     move:[42,2.84,0,2.66,'Foam climbs its back. Step out of the forked shadow.',.54],

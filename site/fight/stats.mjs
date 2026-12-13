@@ -13,7 +13,7 @@ const forms = new Map([...march.enemies, ...order.beasts].map(({id,form})=>[id,f
 const fieldForms = {
   crab:'knell_crab knucklelatch hinge_widow heel_crab',
   stag:'lanternhind gantry_elk writ_stag glasswood_hart splinter_doe cathedral_stag',
-  ram:'tallow_kid chimney_ram warm_cairn_ram',
+  ram:'tallow_kid chimney_ram', cairnRam:'warm_cairn_ram',
   spider:'gutter_shuttle spoutback widow_in_the_glass',
   bird:'noon_shrike gallows_peacock notchbill ridgecock tick_wren plaster_finch shade_kite reflection_finch ribcage_screecher tooth_rook',
   heron:'folio_heron candlewake_crane',
@@ -23,7 +23,7 @@ const fieldForms = {
   boar:'tithe_sow sleet_tusker lintel_sow oathstone_boar',
   cicada:'choir_cicada',
   beetle:'yardling clasp_burr pew_auger shard_tick mirror_beetle furnace_louse charm_mite',
-  bison:'pace_ox ironroot_auroch lichen_back sump_ox', courser:'falsewater_camel',
+  ironroot:'ironroot_auroch', bison:'pace_ox lichen_back sump_ox', courser:'falsewater_camel',
   golem:'pikeflower crucible_pear ladle_bough antlered_cairn',
   hare:'bootlace_leveret satchel_jack mist_hare',
   ray:'castfin plummet_ray', toad:'weir_mother counterpoise_frog',
@@ -34,7 +34,7 @@ const fieldForms = {
   badger:'snuffcap halo_mole', octopus:'capstan_octopus silhouette_press',
   rat:'warp_shrew marrow_mouse finger_mice', fox:'graft_fox barrow_listener',
   hound:'recess_hound cairn_hound graveheat_matron flint_pelt',
-  cat:'flue_lynx sapmirror_lynx', worm:'cairn_maggot rope_larva', prism:'prism_larva',
+  cat:'flue_lynx', glassLynx:'sapmirror_lynx', worm:'cairn_maggot rope_larva', prism:'prism_larva',
   leech:'pearl_lamprey', centipede:'reliquary_millipede draft_taster',
   // The early bestiary's silhouette tags describe whole families. Use the
   // painted body and notes to distinguish a transformed creature from a
@@ -56,6 +56,7 @@ const fieldForms = {
   // Two envoys share one coat and a knotted spine. Their combined weight
   // resists stagger and their opposing strides slow each change of direction.
   paired:'armistice_giant',
+  cocoon:'maw_behind_mercy',
   // The six feet carry an ox-sized grub. Its tiled belly absorbs blows,
   // while a full roll hits harder than an unarmoured worm.
   grub:'hearthworm',
@@ -113,6 +114,14 @@ rate('beetle',-2,3,0,-3);
 rate('cicada',-3,0,3,1);
 rate('centipede scorpion',-1,2,2,0);
 rate('boar ram bison',3,1,2,5);
+// Stone scutes stiffen the ram’s back. The auroch runs on iron roots
+// that carry a heavier blow but resist every change in direction.
+rate('cairnRam',3,2,1,5);
+rate('ironroot',5,3,0,6);
+// Amber shields the flanks without taking the spring out of the hind legs.
+rate('glassLynx',0,1,4,2);
+// Seven interlocked arms and a rigid shell make the Maw hard to stagger.
+rate('cocoon',4,3,-2,3);
 rate('stag courser',2,0,4,4);
 rate('badger',1,1,1,1);
 rate('hound wolf cat',0,0,4,2);

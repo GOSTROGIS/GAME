@@ -6,7 +6,7 @@ import { disciplines } from './disciplines.mjs';
 // Angles are in the animal’s frame. Positive pitch bows the head, positive
 // roll raises the right wing. GLTFLoader strips Blender's dots from bone names.
 const fliers=new Set(['bird','crow','heron','crane','moth','cicada','wasp','bat','ray']);
-const horns=new Set(['stag','ram','ibex','bellwether','bison','boar']);
+const horns=new Set(['stag','ram','ibex','bellwether','cairnRam','ironroot','bison','boar']);
 const coils=new Set(['eel','prism','snake','adder','worm','lamprey','leech','centipede']);
 const claws=new Set(['crab','mantis','scorpion','spider']);
 const casters=new Set(['wraith','hexapod','font','reeds','rope','bastion','relic','golem','paired']);
@@ -35,8 +35,8 @@ function bind(model,yaw,form){
     if(supports.has(bone))continue;
     const n=bone.name.toLowerCase();
     const pos=bone.getWorldPosition(new Vector3()).applyQuaternion(facing.clone().invert());
-    const side=Math.sign(pos.x)||1;
-    let part;
+    let side=Math.sign(pos.x)||1;
+    let part,band;
     if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -46,7 +46,17 @@ function bind(model,yaw,form){
       (form==='moth'&&/^fan-?10$/.test(n))))part='wing';
     else if(claws.has(form)&&/^(hingearm|fararm|pincer|(palp|arm|palm)-?1)$/.test(n))part='claw';
     else if(casters.has(form)&&/^(arm|arm[01]0|(arm|shoulder)-?1)$/.test(n))part='arm';
-    else if(form==='prism'&&/^shadow[0-6]$/.test(n))part='shadow';
+    else if(form==='prism'&&/^shadow[0-6]$/.test(n)){
+      part='shadow';
+      band=Number(n.at(-1));
+    }
+    else if(form==='cocoon'&&/^(arm|brace[234])-?1$/.test(n)){
+      // Upper pair, central pair, lower pair, single clasp.
+      part='clasp';
+      side=n.endsWith('-1')?-1:1;
+      band=n.startsWith('arm')?1:({2:0,3:2,4:3})[n[5]];
+    }
+    else if(form==='glassLynx'&&/^mirror-?1$/.test(n))part='mirror';
     else if(/^(halo|bell|chimes|grate|lantern|clapper|spindle|loom|sting|crown)$/.test(n))part='focus';
     else if(/^(tail|tail0|abdomen|gaster)$/.test(n))part='tail';
     else if(/^(tendril|veil|pipe)-?\d+$/.test(n))part='fringe';
@@ -55,7 +65,7 @@ function bind(model,yaw,form){
     // This keeps a mirrored wing and a forwards-pointing neck independent of
     // Blender bone roll and the mesh’s original angle on the turntable.
     const basis=bone.parent.getWorldQuaternion(new Quaternion()).invert().multiply(facing);
-    bindings.set(bone.name+'.quaternion',{part,side,band:part==='shadow'?Number(n.at(-1)):undefined,rest:bone.quaternion,basis,inverse:basis.clone().invert()});
+    bindings.set(bone.name+'.quaternion',{part,side,band,rest:bone.quaternion,basis,inverse:basis.clone().invert()});
   }
   return bindings;
 }
@@ -118,6 +128,15 @@ function motion(name,body,t,{part,side:s,band}){
     case 'wing':return [pitch*.25,-s*spread*.5,s*(form==='ray'?Math.abs(spread):spread)];
     case 'claw':return [-reach*.7,-s*reach*.75,s*turn];
     case 'arm':return [-reach,s*turn,s*spread*.65];
+    case 'clasp':{
+      // The native attack closes the hands around the eclipse. The spell
+      // opens each successive pair, leaving the seventh hand to let go last.
+      if(name==='Crush')return [0,0,0];
+      if(name==='Guard')return [0,-s*breath*3,0];
+      const peak=(9+band*2)/24;
+      return [0,s*10*wave(t,peak-.25,peak,peak+.25),0];
+    }
+    case 'mirror':return [0,0,name==='Sigil'?s*(9*hit-4*wind):0];
     case 'shadow':{
       // Keep the original lunge intact. For Sigil a ripple travels from
       // the first window to the last, crossing the centre at contact.
