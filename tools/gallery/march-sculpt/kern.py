@@ -379,12 +379,12 @@ with tempfile.TemporaryDirectory() as tmp:
         1,
         False,
         0.486,
-        0.00488,
+        0.00431,
         landmarks=coords,
     )
 for name, rgb, rough in [
-    ("Warm sclera", (0.236, 0.157, 0.11), 0.72),
-    ("Hazel", (0.021, 0.011, 0.005), 0.47),
+    ("Warm sclera", (0.154, 0.104, 0.084), 0.72),
+    ("Hazel", (0.015, 0.008, 0.004), 0.47),
     ("Lid rose", (0.167, 0.082, 0.059), 0.804),
     ("Shadowed sienna", (0.156, 0.073, 0.044), 0.879),
 ]:
@@ -496,7 +496,27 @@ t, v = np.meshgrid(np.linspace(0, 1, width), np.linspace(0, 1, height))
 a = t * tau
 rc = np.array([lm[mirror[i] if fitted[i][0] > 0.5 else i][:2] for i in rim + [rim[0]]])
 u, y = [np.interp(t * 36, np.arange(37), col) * 627 for col in rc.T]
-edge = plate(front)(u, y)
+
+
+# The source portrait already has a cast shadow under the brim.
+# Lift the painted midtones before the woven hat casts its own shadow.
+def under_brim(rgb):
+    return rgb * (1 + 0.736 * np.exp(-2.4 * rgb))
+
+
+lit = front.copy()
+lit.name = "Salt light"
+albedo = bpy.data.images.new("Ola complexion", 627, 627, alpha=False)
+rgba0 = np.ones((627, 627, 4), dtype=np.float32)
+sx, sy = np.meshgrid(np.arange(627), np.arange(626, -1, -1))
+col = plate(front)(np.minimum(625.99, sx), np.minimum(625.99, sy))
+rgba0[:, :, :3] = np.clip(1.055 * under_brim(col) ** (1 / 2.4) - 0.055, 0, 1)
+albedo.pixels.foreach_set(rgba0.ravel())
+albedo.update()
+albedo.pack()
+next(n for n in lit.node_tree.nodes if n.type == "TEX_IMAGE").image = albedo
+portrait_mesh.materials[0] = lit
+edge = under_brim(plate(front)(u, y))
 # Wrap a strip across the temple. Sample the upper cheek in a radial
 # fan and scatter fine mottling under the parietal ridge.
 r = smoothstep((v - 0.321) / 0.679)
@@ -748,7 +768,12 @@ for side in (-1, 1):
         )
     for i in range(18):
         a = i / 17
-        p = points[2] + forward * 0.003 - right * side * 0.003 + up * 0.002
+        p = (
+            points[2]
+            + forward * 0.002
+            + right * side * (0.013 * a - 0.002)
+            - up * 0.002 * cos(17 * a)
+        )
         r = (
             points[61 if side < 0 else 291]
             + right * side * (0.006 + a * 0.011)
@@ -758,7 +783,7 @@ for side in (-1, 1):
         q = p.lerp(r, 0.42) + forward * (0.007 + 0.008 * a) + up * (0.006 - 0.011 * a)
         locks(
             lambda t: arc(p, q, r, t) + up * 0.0018 * sin(t * 9 + i * 0.55),
-            0.0051,
+            0.0039,
             i % 4,
             19,
         )
@@ -798,6 +823,28 @@ for i in range(26):
         0.0094,
         i % 4,
         22,
+    )
+# Grow the central tuft forward from the lower lip, blending the
+# chin into the longer grey curls around the jaw.
+for i in range(57):
+    f = (i - 28) / 28
+    start = (
+        points[17]
+        + right * (0.021 * f)
+        - up * (0.003 + 0.009 * f * f)
+        - forward * 0.002
+    )
+    tip = loc(
+        0.026 * f + 0.003 * sin(i), 0.089 + 0.006 * cos(5 * i), -0.104 + 0.013 * cos(i)
+    )
+    mid = (start + tip) * 0.5 + forward * (0.024 + 0.003 * sin(i))
+    tube(
+        lambda t: arc(start, mid, tip, t)
+        + right * (0.0025 * sin(16 * t + i) * t)
+        + up * 0.002 * sin(11 * t + i),
+        lambda t: (0.00235 + 0.00066 * cos(i)) * (1 - 0.94 * t * t),
+        fibres[(i * 7 % 13) % 5],
+        17,
     )
 # Broad woven brim shielding an upturned face, with a frayed edge
 # and a doubled cord on one side of the crown.
@@ -848,20 +895,38 @@ def brim(t, v):
         - 0.033 * sin(a) * v
         + 0.004 * cos(31 * a + v * 2) * v
     )
-    return loc(r * sin(a), 0.892 * r * cos(a) - 0.017, z)
+    # A thumb-worn upturn over the working eye. Keep the turned-down
+    # back and the doubled cord tied at the original crown.
+    flare = max(0, cos(a + 0.136))
+    z += 0.055 * flare**2 * ease((v - 0.058) / 0.911) + 0.012 * v**4 * flare * sin(
+        5 * a - 0.37
+    )
+    z += 0.009 * v**2 * sin(3 * a + 0.43) + 0.003 * v * cos(12 * a - 2 * v)
+    return loc(r * sin(a), (0.892 - 0.112 * flare**2 * v) * r * cos(a) - 0.017, z)
 
 
-cloth(brim, 112, 23, weave, lambda t, v: (t, v))
+cloth(lambda t, v: brim(1 - t, v), 112, 23, weave, lambda t, v: (1 - t, v))
 cloth(
     lambda t, v: brim(t, v) - Z * 0.009,
-    104,
+    112,
     14,
     front,
-    lambda t, v: px(263 + 22 * sin(t * tau), 71 + 11 * v + 5 * cos(t * 29)),
+    lambda t, v: px(263 + 22 * sin(t * tau), 71 + 11 * v + 5 * cos(t * tau * 5)),
 )
 tube(lambda t: brim(t, 1) - Z * 0.005, 0.0072, straw, 132)
 for i in (1, 3, 5, 8, 13):
     tube(lambda t: brim(t, i / 14) - Z * 0.008, 0.003, felt, 94)
+# Overcast the rim where the plait has worn through. A handful of
+# broken runs expose the cane edge and release the longer wisps.
+for i in range(94):
+    if i % 21 in (6, 7, 9):
+        continue
+
+    def stitch(t):
+        u = (i + 0.38 * t) / 94
+        return brim(u, 0.967 + 0.049 * sin(pi * t)) + Z * (-0.004 + 0.008 * cos(pi * t))
+
+    tube(stitch, 0.00165, twist if i % 4 else straw, 9)
 for i in range(141):
     a = rng.random()
     direction = (brim(a, 1) - brim(a, 0.86)).normalized()
@@ -878,13 +943,15 @@ def crown(t, v):
     a = t * tau
     r = 0.142 - 0.041 * v + 0.003 * cos(a * 11 + v * 3) + 0.003 * sin(a * 21 - v * 6)
     return loc(
-        r * sin(a), r * cos(a) - 0.014, 0.091 + 0.113 * v + 0.003 * sin(7 * a + v)
+        r * sin(a),
+        r * cos(a) - 0.014,
+        0.091 + 0.113 * v + 0.029 * ease((v - 0.36) / 0.64) + 0.005 * sin(7 * a + v),
     )
 
 
 cloth(crown, 70, 16, weave, lambda t, v: (t, v))
 cloth(
-    lambda t, v: crown(t, 1).lerp(loc(0, -0.012, 0.207), v),
+    lambda t, v: crown(t, 1).lerp(loc(0, -0.012, 0.237), v),
     70,
     7,
     weave,

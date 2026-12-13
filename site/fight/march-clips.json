@@ -2485,7 +2485,7 @@
       "Yield": 56
     }
   },
-  "74fd798ff08d428d0e44bf59979e0fec55779865bcb2ec6ae727968ce6680302": {
+  "554f81ad04528155f4954913fbda6251f40e3f2ac9dafa9cb1474c8e83509542": {
     "key": "cast/ola_kern",
     "frames": {
       "Idle": 103,
@@ -3011,6 +3011,28 @@
       "Hit": 21,
       "Victory": 88,
       "Yield": 63
+    }
+  },
+  "d080695fe004c21938e1fde488fb4b949635da93fcd54a645c84c6dc1c0d2cb9": {
+    "key": "origins/gloamfarer",
+    "frames": {
+      "Idle": 95,
+      "Move": 36,
+      "Attack": 76,
+      "Hit": 20,
+      "Victory": 86,
+      "Yield": 62
+    }
+  },
+  "583d2751d74a1ded979887e70bb77098187f52127b1c465690ceae6c4fafa59f": {
+    "key": "origins/mire_physicker",
+    "frames": {
+      "Idle": 108,
+      "Move": 44,
+      "Attack": 78,
+      "Hit": 24,
+      "Victory": 86,
+      "Yield": 72
     }
   },
   "f4719ca3b10186ce9a0255c7e63518a854239e7e2b15e374cb56900e56a932d6": {

@@ -238,6 +238,18 @@ Bera’s braid, coils and slip cuffs add 16 health and 4 damage at 15 load. The 
 
 ![Bera Claymother in both sets from the front and back, attacking and moving](bera-gear.jpg)
 
+### [Gloamfarer](https://gostrogis.github.io/GAME/fight/?player=gloamfarer&opponent=knucklelatch)
+
+Silver stitches, star charts and needles add 15 health and 4 damage at 15 load. The eclipse crown, night domes and astrolabes weigh 45. The astral sight stays above the edge of the hood.
+
+![Gloamfarer in both sets from the front and back, attacking and moving](gloam-gear.jpg)
+
+### [Mire Physicker](https://gostrogis.github.io/GAME/fight/?player=mire_physicker&opponent=knucklelatch)
+
+Leechwort, tied herbs and doses add 17 health and 4 damage at 14 load. The condenser, green flasks and pressure dials weigh 45. Glassware and gauges fit clear of the pack and carrier.
+
+![Mire Physicker in both sets from the front and back, attacking and moving](physicker-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

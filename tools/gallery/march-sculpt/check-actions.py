@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "mire_physicker": (108, 44, 78, 24, 86, 72),
+    "gloamfarer": (95, 36, 76, 20, 86, 62),
     "bera_claymother": (114, 46, 84, 26, 94, 76),
     "avren_doss": (96, 38, 78, 22, 88, 63),
     "grandmother_grell": (117, 52, 86, 23, 101, 74),
@@ -328,6 +330,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "mire_physicker",
+    "gloamfarer",
     "bera_claymother",
     "avren_doss",
     "grandmother_grell",
@@ -642,6 +646,7 @@ else:
 
 
 grips = {
+    "gloamfarer": [("Hand.-1", "Hilt")],
     "avren_doss": [("Hand.-1", "Hook")],
     "bram_caul": [("Hand.1", "Writs"), ("Hand.-1", "Staff")],
     "oris_clegg": [("Hand.1", "Grip.1"), ("Hand.-1", "Grip.-1")],
@@ -1297,6 +1302,71 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "mire_physicker":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            joint = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(joint[:, :3, 3] - joint[0, :3, 3])) < 0.0001
+            grip = np.linalg.inv(track(f"Hand.{s}")) @ track(
+                "Reed" if s < 0 else "Carrier"
+            )
+            assert np.max(abs(grip[:, :3, 3] - grip[0, :3, 3])) < 0.0001
+            if name == "Attack":
+                boots = track(f"Boot.{s}")
+                assert np.max(abs(boots - boots[0])) < 0.0001
+        case = track("Carrier")
+        orb = track("Orb")
+        fluid = np.linalg.norm(orb[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert np.max(abs(case[37, :3, :3] - case[0, :3, :3])) > 0.83
+            assert fluid[36] > 15 and fluid[46] < 0.002 and orb[36, 2, 3] > 1.11
+            assert abs(orb[46, 2, 3] - 0.046) < 0.001
+        else:
+            assert np.max(fluid) < 0.002
+        for i in range(9):
+            reeds = track(f"Bud.{i}")
+            heights = np.linalg.norm(reeds[:, :3, 0], axis=1)
+            if name == "Attack":
+                k = i % 4 if i < 8 else -1
+                assert np.argmax(heights > 0.002) == 43 + k
+                assert abs(heights[48] - 31.001) < 0.001 and heights[59 + k] < 0.002
+                lateral, depth = reeds[48, :2, 3] @ np.array(
+                    [[0.970295726, 0.241921896], [0.241921896, -0.970295726]]
+                )
+                assert (
+                    abs(np.hypot(lateral, depth - 2.078) - (0.414 if i < 8 else 0))
+                    < 0.001
+                )
+                assert np.max(abs(reeds[42 + k : 60 + k, 2, 3] - 0.005)) < 0.001
+            else:
+                assert np.max(heights) < 0.002
+        if name == "Victory":
+            assert np.max(case[:, 2, 3]) - case[0, 2, 3] > 0.34
+
+    if actor == "gloamfarer":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [
+            ("Spine", "Head"),
+            ("Hilt", "Glint"),
+            ("Spine", "Bell"),
+            ("Spine", "Vow"),
+        ] + [(f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        if name == "Attack":
+            tip = M["Glint"][:, :3, 3]
+            print("Glint", tip[39], tip[:, 1].argmin())
+            assert (
+                tip[:, 1].argmin() == 39
+                and abs(tip[39, 0]) < 0.02
+                and tip[39, 1] < -2.1
+            )
+            assert np.ptp(M["Hand.1"][:, 2, 3]) > 0.58
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
 
     if actor == "bera_claymother":
 

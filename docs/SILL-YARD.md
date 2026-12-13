@@ -436,6 +436,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-avren-doss.jpg) · [Player views](yard-avren-doss-players.jpg)
 
+## A lamp in the rushes
+
+[Gloamfarer](animation/gloamfarer.gif) · The cloak flares and the hand at the collar opens. Cross the silver arc before frame 39.
+
+[Mire Physicker](animation/mire-physicker.gif) · The copper pack rises. Leave the circle under the green drop before the reeds break the surface at frame 48.
+
+[Impact frames](yard-gloamfarer.jpg) · [Player views](yard-gloamfarer-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

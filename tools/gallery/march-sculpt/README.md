@@ -875,3 +875,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Avren Doss](../../../docs/animation/avren-doss.gif) | avren.py | Head and Weight |
 | [Bera Claymother](../../../docs/animation/bera-claymother.gif) | bera.py | Head and Slab |
+
+### A lamp in the rushes
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Gloamfarer](../../../docs/animation/gloamfarer.gif) | gloamfarer.py | Head and Hilt |
+| [Mire Physicker](../../../docs/animation/mire-physicker.gif) | physicker.py | Head and Carrier |

@@ -1118,5 +1118,33 @@
       "combat": "99097c6176a52c0fdcb99fa43208c5849e2e871627e2bf12c9cea9c1611448e3"
     },
     "sheetSha256": "d04a105658869dc21945201f927846c764e05d9b9e3477d4f77b6efaa5432d94"
+  },
+  "origins/gloamfarer": {
+    "sha256": "d080695fe004c21938e1fde488fb4b949635da93fcd54a645c84c6dc1c0d2cb9",
+    "portrait": "assets/characters/gloamfarer-v3.png",
+    "portraitSha256": "12c1dbb0318261f9dc8876e426064bedcfab9eb85c0176c528080834d9267335",
+    "silhouette": "Pale eyes under the hood and three brass tags falling across the chest",
+    "rear": "Rolled bedding behind the torn cloak and a bell over the shoulder",
+    "views": {
+      "study": "6499503ec2d1ca69c7a8955b955098deefb6a29109e3a62ce4d30915adcc8bc9",
+      "side": "7c078678f8a456d74bced1cb1613fca81721ae777e58c140ec2f2a2ec69d068d",
+      "rear": "bb9294c6e5c79ef5eb78f303a7d4e1beaf3733abefc869436a795b4d5b61dc5a",
+      "combat": "008d98dcb7b06f4767d85876079581dff023339d5ebb1dc09e6ef3c681fd563f"
+    },
+    "sheetSha256": "547008ae5ef6a66af3fc457809a873ea5498d3bbbf7a68f7c6b0d93fa9496a27"
+  },
+  "origins/mire_physicker": {
+    "sha256": "583d2751d74a1ded979887e70bb77098187f52127b1c465690ceae6c4fafa59f",
+    "portrait": "assets/characters/mire-physicker-v2.png",
+    "portraitSha256": "2d740c7fbd14874a51eab945a8c87deef975e938e354cac0b9b46ade884fa725",
+    "silhouette": "Metal face above the breathing tube, green bottles in the carrier",
+    "rear": "Copper coil and twin green reservoirs under a high collar",
+    "views": {
+      "study": "42de5497a073cb98f6aa57958d6b73a7fb2434ec4c0a1be483ca5bf304c2073d",
+      "side": "72216ec10c048622666f8bccfb88cc0af0c8271d86e48168be46879d8ca35af3",
+      "rear": "7bd7b5b132ef6d9c9e991b2cbbc09a704e227e1ff94ebfd049d1ddd54535e935",
+      "combat": "1c95c438bc252153add5554a87c70f39de76030c8c838e8e81b5725c929e03f7"
+    },
+    "sheetSha256": "cb80e47057d04f0e6f4ad148ff3ab3dd91565d0ed0c623fe7694e91a16703941"
   }
 }

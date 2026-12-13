@@ -367,6 +367,16 @@ export const legacyProfiles={
     move:[54, 2.77, -17, 2.12, 'She presses the clay level. Leave the marked circle before the earth rises.', {radius:.66,engage:2.11}],
     recovery:1.06
   },
+  gloamfarer:{
+    group:'origins',catalog:'origins',name:'Gloamfarer',
+    move:[39, 2.79, 0, 2.31, 'The cloak flares. Sidestep the silver arc when the hand at the collar opens.', .42],
+    recovery:.91
+  },
+  mire_physicker:{
+    group:'origins',catalog:'origins',name:'Mire Physicker',
+    move:[48, 2.83, 14, 2.33, 'The copper pack rises. Leave the circle before the green drop bursts.', {radius:.64,engage:2.19}],
+    recovery:.91
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

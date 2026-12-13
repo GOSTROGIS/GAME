@@ -1573,17 +1573,17 @@
     "sheetSha256": "d4de133f82a1a3ccb38f699f44f727c88df8d3abc291c5fd83317182c22b4b6f"
   },
   "cast/ola_kern": {
-    "sha256": "74fd798ff08d428d0e44bf59979e0fec55779865bcb2ec6ae727968ce6680302",
+    "sha256": "554f81ad04528155f4954913fbda6251f40e3f2ac9dafa9cb1474c8e83509542",
     "portraitSha256": "50ddf058d769ad786fbfe97310e80702016f81f75aed2710f9765a32ba52cfca",
-    "silhouette": "The wide straw brim shades the beard. Ola keeps hold of the spare sole as a lifted foot sends salt forward on 34.",
-    "rear": "The woven brim projects beyond the shoulders above a tied apron and worn sandals.",
+    "silhouette": "The raised brim opens a wedge of light across both eyes.",
+    "rear": "A seam follows the hat around the preserved crown.",
     "views": {
-      "study": "20fc17a8f97f0a02f23efdb37720f2a283cc79827f20fcc54b99ff42cb6f6338",
-      "side": "e5005b25932bd9a3cf2d2e4452247e1868f48d89de4255fe020707326bfbf496",
-      "rear": "91d8a0f73da3036457f7e9a6d1c81f36b31e07d47ea80ac67fc83b01b5d6543c",
-      "combat": "9f245473e47ea80775306cef40eaa95bef86b956e9e8d582f83053b5cbe9cded"
+      "study": "c87a45a0b07cccc730e21bca182238ce1eb2eea3ce57675d7857637bd060599b",
+      "side": "61ecad283071fa3b7d16f443d5eb62640d6023b35bdde93807cdb86f0bbc17e0",
+      "rear": "0d613120918a43f19fa80bd46e0226a82b1f049f6c06980db849161afd4a2a9a",
+      "combat": "6694f79fc6397ccf6fff95c7149c7b18d53fbc5bf13863ee45006a766c5cadf5"
     },
-    "sheetSha256": "23f30db6f942104d9ecbab32926bfb5ac92f419a233bb708e4c1dc891d0a6770"
+    "sheetSha256": "5e8aa43c7a312e572730cfb81460e813a7e8e279b605b9dbabc08f9fee024356"
   },
   "cast/brami_dove": {
     "sha256": "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca",

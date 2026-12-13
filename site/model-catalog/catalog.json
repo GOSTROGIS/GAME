@@ -1,15 +1,15 @@
 {
-  "revision": "e149be85c4a4f4218e6fb27a141f0b8293ad61f7",
+  "revision": "57624471f2ab2fe42d4b926b8b63404b6091515c",
   "actors": {
     "origins/gloamfarer": {
-      "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
-      "sha256": "66c4e3ae3bb5ab6a8dc907f7947bc5d03f0ca56804cd8338ca1a86900493aac4",
-      "bytes": 9301796,
+      "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
+      "sha256": "d080695fe004c21938e1fde488fb4b949635da93fcd54a645c84c6dc1c0d2cb9",
+      "bytes": 10644832,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948496,
-        "commit": "5b74e5624f208d0d6660700b7867312c26dc2469"
+        "commit": "57624471f2ab2fe42d4b926b8b63404b6091515c",
+        "timestamp": 1797132423
       }
     },
     "origins/bell_warden": {
@@ -35,14 +35,14 @@
       }
     },
     "origins/mire_physicker": {
-      "model": "work/actor-drafts/origins/mire_physicker/mire-physicker-authored.glb",
-      "sha256": "70cf3bf1b8c3999e91e3c747f3a8561b7ca76ca556867373233da366ed914bad",
-      "bytes": 4215552,
+      "model": "work/actor-drafts/origins/mire_physicker/courtyard/model.glb",
+      "sha256": "583d2751d74a1ded979887e70bb77098187f52127b1c465690ceae6c4fafa59f",
+      "bytes": 8137872,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "commit": "57624471f2ab2fe42d4b926b8b63404b6091515c",
+        "timestamp": 1797132423
       }
     },
     "origins/oathless_scion": {
@@ -5734,15 +5734,14 @@
     },
     "cast/ola_kern": {
       "model": "work/actor-drafts/cast/ola_kern/ola-kern.glb",
-      "bytes": 8169996,
-      "sha256": "74fd798ff08d428d0e44bf59979e0fec55779865bcb2ec6ae727968ce6680302",
+      "bytes": 9237976,
+      "sha256": "554f81ad04528155f4954913fbda6251f40e3f2ac9dafa9cb1474c8e83509542",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "be885e33613b9bb8355c8a0ed3333526baca3c97",
-        "timestamp": 1797102609
-      },
-      "archiveRevision": "be885e33613b9bb8355c8a0ed3333526baca3c97"
+        "commit": "57624471f2ab2fe42d4b926b8b63404b6091515c",
+        "timestamp": 1797132423
+      }
     },
     "cast/brami_dove": {
       "model": "work/actor-drafts/cast/brami_dove/brami-dove.glb",
@@ -6066,7 +6065,8 @@
       "studio": {
         "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
         "timestamp": 1797106448
-      }
+      },
+      "archiveRevision": "b468b1caaa5707f4c7cfab25a4020b84c0404a78"
     },
     "bestiary/kelp_cloak_crane": {
       "model": "work/actor-drafts/bestiary/kelp_cloak_crane/kelp-cloak-crane.glb",
@@ -6143,7 +6143,8 @@
       "studio": {
         "commit": "545097df9757e74082653148ec4c27bec7e8aa16",
         "timestamp": 1797107378
-      }
+      },
+      "archiveRevision": "545097df9757e74082653148ec4c27bec7e8aa16"
     },
     "bestiary/brineglass_limpet": {
       "model": "work/actor-drafts/bestiary/brineglass_limpet/brineglass-limpet.glb",
@@ -6418,7 +6419,8 @@
       "studio": {
         "commit": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e",
         "timestamp": 1797112202
-      }
+      },
+      "archiveRevision": "e066a7442ba6dec9503e6207afc9ce5ee0f7184e"
     },
     "bestiary/grate_shadow": {
       "model": "work/actor-drafts/bestiary/grate_shadow/grate-shadow.glb",

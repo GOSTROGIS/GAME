@@ -1853,6 +1853,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "gloamfarer":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.04, (0, 0.021, 1.096), 2.562),
+                    (1.571, 0.03, (0, 0.021, 1.096), 2.562),
+                    (3.142, 0.027, (0, 0.021, 1.096), 2.562),
+                    (0.477, 0.119, (0, 0.021, 1.096), 2.562),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "mire_physicker":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.413, 0.026, (0, 0.024, 1.112), 2.657),
+                    (1.81, 0.026, (0, 0.024, 1.112), 2.657),
+                    (3.51, 0.026, (0, 0.024, 1.112), 2.657),
+                    (-0.621, 0.296, (0, 0.024, 1.112), 2.657),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

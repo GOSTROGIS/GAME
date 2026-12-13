@@ -482,6 +482,40 @@ export const fittings=new Map([
       {id:'stamp',name:'Pottery stamps',hp:4,damage:6,speed:-0.125,weight:12}
     ]}
   ]}],
+  ['gloamfarer',{name:'Gloamfarer',file:'gloam-gear.glb',center:[0,1.644,.146],span:1.73,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare hood'},
+      {id:'twilight',name:'Dusk stitching',hp:5,speed:0.123,weight:4},
+      {id:'zenith',name:'Eclipse crown',hp:12,damage:2,speed:-0.078,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Travel cloak'},
+      {id:'map',name:'Star charts',hp:8,damage:1,speed:0.134,weight:7},
+      {id:'dome',name:'Night domes',hp:22,damage:1,speed:-0.166,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Wraps'},
+      {id:'bearings',name:'Needles',hp:2,damage:3,speed:0.053,weight:4},
+      {id:'astrolabe',name:'Astrolabes',hp:5,damage:6,speed:-0.124,weight:12}
+    ]}
+  ]}],
+  ['mire_physicker',{name:'Mire Physicker',file:'physicker-gear.glb',center:[0,1.678,.117],span:1.66,yaw:Math.PI*14/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose hair'},
+      {id:'bud',name:'Leechwort garland',hp:6,speed:0.115,weight:4},
+      {id:'still',name:'Copper condenser',hp:13,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Apron'},
+      {id:'bunch',name:'Tied herbs',hp:9,damage:1,speed:0.126,weight:7},
+      {id:'flask',name:'Green flasks',hp:23,damage:1,speed:-0.182,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bare sleeves'},
+      {id:'draught',name:'Doses',hp:2,damage:3,speed:0.051,weight:3},
+      {id:'dial',name:'Pressure dials',hp:5,damage:6,speed:-0.13,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},
