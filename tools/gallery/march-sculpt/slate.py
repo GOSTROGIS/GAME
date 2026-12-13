@@ -333,6 +333,13 @@ for i in range(31):
                 * r
                 * (1.15 - 0.113 * abs(j))
             )
+            # Shoulder and hip shelves break away at different angles.
+            ledge = max(0, 1 - min(abs(t - 2.84), abs(t - 5.06)) / 1.17)
+            if abs(j) in (2, 3, 4):
+                depth += (
+                    r * ledge * u**1.52 * (0.23 + 0.17 * seed) * (1 - 0.26 * abs(edge))
+                )
+                angle += (0.091 if j < 0 else -0.091) * ledge * u
             return trunk(z, angle, depth), tendon(z), tex(x0 + 12 * edge, y0 + 22 * u)
 
         grid(8, 9, sheet, rear, True)

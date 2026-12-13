@@ -536,6 +536,17 @@ export const legacyProfiles={
     move:[50, 2.89, 0, 2.18, 'Watch the basket rise. Step wide when Sava tips it and the steam rolls out.', .85],
     recovery:1.06
   },
+  noon_shrike:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Noon Shrike',region:'Hearthmere',
+    move:[39, 2.54, 0, 2.42, 'The red shadow shrinks to a point. Leave it when the tail feathers spread.', .45],
+    recovery:.66
+  },
+  the_lord_of_the_minute:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'The Lord of the Minute',region:'Hearthmere',
+    training:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[57, 2.90, 0, 3.21, 'He twists the clock hand. Step aside when the mouths open above him.', .49],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

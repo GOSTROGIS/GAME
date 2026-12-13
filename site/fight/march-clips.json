@@ -1165,7 +1165,7 @@
       "Yield": 58
     }
   },
-  "9d8ea1d3fae6146711abb740efaafd94cf2d21d37c7d161068a955cccc1acce6": {
+  "63834d37e8b10dd75f735cf9471048fdad863b71a21241a34115a9d1a201c4c7": {
     "key": "bestiary/slate_vein_skitter",
     "frames": {
       "Idle": 90,
@@ -3475,6 +3475,17 @@
       "Yield": 76
     }
   },
+  "432fe594933330be61f55c75b04b8b98e72d7293b166e891795ef0061d9dd5d8": {
+    "key": "register/noon_shrike",
+    "frames": {
+      "Idle": 100,
+      "Move": 32,
+      "Attack": 80,
+      "Hit": 24,
+      "Victory": 90,
+      "Yield": 74
+    }
+  },
   "3546c0f8e8dfc46273547e0f25c685617f4a561b50571f785437ed54047ac6ef": {
     "key": "register/oris_clegg",
     "frames": {
@@ -3594,6 +3605,17 @@
       "Hit": 23,
       "Victory": 108,
       "Yield": 86
+    }
+  },
+  "99432002ff09d46fd37dabd952ea163c0c74b7ba4b1e27d7ac457db079c76e51": {
+    "key": "register/the_lord_of_the_minute",
+    "frames": {
+      "Idle": 111,
+      "Move": 60,
+      "Attack": 98,
+      "Hit": 24,
+      "Victory": 103,
+      "Yield": 78
     }
   },
   "795e144c1137fc53535e6447dfd72beaa373285bae65784ada7a0e7ba5294b75": {

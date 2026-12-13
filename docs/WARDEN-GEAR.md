@@ -382,6 +382,12 @@ Sava fired six clay tiles before Cinderward’s last quench. Each holds a differ
 
 ![Sava Quench in both sets from the front and back, attacking and moving](sava-gear.jpg)
 
+### [The Lord of the Minute](https://gostrogis.github.io/GAME/fight/?player=the_lord_of_the_minute&opponent=knucklelatch)
+
+The baker knows a new day has come when a bird dies on his roof. The Lord keeps three cages ready. Markers, feathers and chains add 14 health and 4 damage at 14 load. Cages, swallows and hours weigh 46.
+
+![The Lord of the Minute in both sets from the front and back, attacking and moving](minute-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

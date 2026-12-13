@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "the_lord_of_the_minute": (111, 60, 98, 24, 103, 78),
+    "noon_shrike": (100, 32, 80, 24, 90, 74),
     "sava_quench": (102, 43, 84, 25, 96, 79),
     "orik_senn": (109, 40, 72, 24, 86, 72),
     "mardek_twice_paid": (114, 54, 96, 26, 101, 79),
@@ -669,6 +671,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "the_lord_of_the_minute",
     "drowned_deacon",
     "mist_hare",
     "winding_hare",
@@ -680,6 +683,7 @@ if grounded or actor in {
     "bog_lantern_fly",
     "tide_tassel",
     "bell_dust_bat",
+    "noon_shrike",
     "razorwing_moth",
     "deacon_halix_bell_of_noon",
     "mother_nacre_open_rib",
@@ -994,6 +998,7 @@ def sample(frame):
             "foghorn_wailer",
             "mildew_lantern",
             "bell_dust_bat",
+            "noon_shrike",
             "razorwing_moth",
             "bog_lantern_fly",
             "tide_tassel",
@@ -1376,6 +1381,61 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "the_lord_of_the_minute":
+
+        def noon_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        root = noon_track("Tongue.0")
+        at_lip = np.linalg.inv(noon_track("Head")) @ root
+        assert np.abs(at_lip[:, :3, 3] - at_lip[0, :3, 3]).max() < 0.00001
+        fork = noon_track("Fork.1")
+        assert np.abs(fork[:, :3, 3] - noon_track("Fork.-1")[:, :3, 3]).max() < 0.00001
+        if name == "Attack":
+            assert np.linalg.norm(fork[57, :3, 3] - [0, -1.47, 1.07]) < 0.002
+            assert fork[:, 1, 3].argmin() == 57
+        for joint in ("Hour", "Minute"):
+            hand = np.linalg.inv(noon_track("Dial")) @ noon_track(joint)
+            assert np.abs(hand[:, :3, 3] - hand[0, :3, 3]).max() < 0.00001
+            assert np.abs(hand[:, :3, :3] - hand[0, :3, :3]).max() > 0.03
+
+    if actor == "noon_shrike":
+
+        def shrike(k):
+            return np.array([f[k] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            side = f".{s}"
+            chain = np.stack(
+                [
+                    shrike(k)[:, :3, 3]
+                    for k in [
+                        "Root",
+                        "Wing" + side,
+                        "Elbow" + side,
+                        "Wrist" + side,
+                        f"Primary.{s}.8",
+                    ]
+                ]
+            )
+            assert (
+                np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                < 1e-4
+            )
+        mark = shrike("Shadow")
+        assert np.abs(mark[:, 2, 3] - 0.021).max() < 1e-4
+        radius = np.linalg.norm(mark[:, :3, 0], axis=1)
+        if name == "Attack":
+            tip = shrike("Point")[:, :3, 3]
+            assert np.abs(mark[14:49, :3, 3] - [0, -1.87, 0.021]).max() < 1e-4
+            assert radius[14] > 0.999 and radius[24:44].max() < 0.08
+            assert np.abs(tip[39] - [0, -1.87, 0.84]).max() < 1e-4
+            assert np.abs(tip[43] - [0, -1.87, 0.058]).max() < 1e-4
+            fan = np.linalg.inv(shrike("Tail")) @ shrike("Fan.5")
+            assert np.abs(fan[34, :3, :3] - fan[0, :3, :3]).max() > 0.31
+        else:
+            assert np.ptp(mark, axis=0).max() < 1e-4
 
     if actor == "sava_quench":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

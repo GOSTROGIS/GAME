@@ -1566,5 +1566,33 @@
       "combat": "91dce14251084bc858b8d48e1b0ef27af913a8a6d4c62dc4ec2ba5bf4b3085e1"
     },
     "sheetSha256": "8e947dcdaabd6ed9c739a6366c3ba88546237d0314d5977820b1e8f435adfcf1"
+  },
+  "register/noon_shrike": {
+    "sha256": "432fe594933330be61f55c75b04b8b98e72d7293b166e891795ef0061d9dd5d8",
+    "portrait": "site/factions/ninth_hour/noon_shrike.png",
+    "portraitSha256": "bfe4bfc57c0523a45084ad32e65e65137a7f428c2a720c63d02871a1c97c5a57",
+    "silhouette": "A dark stripe crosses the eye and ends at the brass beak. The red shadow sits below both feet.",
+    "rear": "The cinnamon tail spreads beneath the fanned tips of the flight feathers.",
+    "views": {
+      "study": "0f5adc3a11a9872a3f12ec4d9ea217f46f6aacb5788ba38088476c75645619a9",
+      "side": "b2c2dad4aefeb878dfbdb52dafb32c3507f334f8e3c7cfa75a30ed605eab0993",
+      "rear": "637ca28389ef2035e7db346c81b134794fbe61b1483502a55fb97fc5631467fe",
+      "combat": "6abd4d0b0b56d7664135584644f8431189c740332152df6e46425c16e24dad3f"
+    },
+    "sheetSha256": "158b4e3c500065303df0de9ebb67da3ff95bf5179e709961331fb98f739d3d28"
+  },
+  "register/the_lord_of_the_minute": {
+    "sha256": "99432002ff09d46fd37dabd952ea163c0c74b7ba4b1e27d7ac457db079c76e51",
+    "portrait": "site/factions/ninth_hour/the_lord_of_the_minute.png",
+    "portraitSha256": "a4d47e7dda1fb4b651a5acff0b2136c62f55d794e851eb829a6affceb1646757",
+    "silhouette": "Two clock hands pivot above the upturned face and forked tongue, between the sharp curls of his fingers.",
+    "rear": "The dial stands proud of the red hood above the empty hem of the gown.",
+    "views": {
+      "study": "d02dab569fda720156e461913ccc7eb5a582641ffe1c48e3c2f976f8b60d7bb3",
+      "side": "9996d61f5d6d47da73ea341111605b0a6a1ff6dea1982e74a3ef9f8b6e7a1539",
+      "rear": "cf075a5e90137453b736a74f6685cefc33f7e1a1d7447f5556718b900634a64b",
+      "combat": "5afb6a287af11999536a274ced558b5a19e332d5d221946c9aad1dc1f9a8b743"
+    },
+    "sheetSha256": "b5a63d21c1e30d57305b9760234fc57ecf7f8ec20231535db336f8e7199e723c"
   }
 }

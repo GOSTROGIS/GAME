@@ -197,6 +197,7 @@ const detail = /\b(eyes?|iris|pupil|cornea|reflection|socket|nostril|tongue|enam
 // warning steam, eye highlights, and the original metals at the wing tips.
 const accent = /^(Compound violet|Upper facet|Black lacquer|Droplet|Wet nose|Worn ivory|Sulphur vapour|Sea glass|Copper growth|Worn copper|Hammered copper|Copper rim|Unfired china|Bill|Mouth|Gullet|Lip)$/i;
 const warningMaterials = {
+  'Tawny mantle': ['Red shadow', 'Unstruck noon', 'Breast feathers', 'Feather spine', 'Soft down', 'Eye stripe', 'Cream tips', 'Blood iris', 'Maw', 'Eye glint', 'Bitumen', 'Brass beak', 'Cutting edge', 'Dulled bronze', 'Struck brass', 'Flight barbs', 'Scaly toes'],
   'Bitter Road coat': ['Dry hide', 'Mink', 'Horn', 'Velvet muzzle', 'Eye socket', 'Maw', 'Camel iris', 'Cinnamon', 'Eye glint', 'Bitumen', 'Tooth pouch', 'Braided cords', 'Bone', 'Quill', 'Carmine rope', 'Burnt glass', 'Last dose', 'Struck brass', 'Brine pillars', 'Salt edge', 'White crust'],
   'Tunnel fur': ['Muzzle skin', 'Eye fold', 'Coffin lettering', 'Maw', 'Eye glint', 'Nose rays', 'Sensitive ridges', 'Velvet gloves', 'Dark guard hairs', 'Digging claws', 'Horn lamellae', 'Worn ivory', 'Funeral linen', 'Linen weft'],
   'Ochre skin': ['Brass hinges', 'Gilt pin', 'Dark seams', 'Umber', 'Jet', 'Topaz', 'Catchlight'],
