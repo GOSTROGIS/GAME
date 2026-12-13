@@ -1,0 +1,50 @@
+{
+  "sha256": "3de3dca802b971e917bf750f3234c17aa6d93edf566419a67e6b5e288bcccb93",
+  "joint": "Jack",
+  "stats": {
+    "Attack": [
+      12019,
+      16009,
+      15497,
+      4303
+    ],
+    "Hit": [
+      11754,
+      12157,
+      11350,
+      9523
+    ],
+    "Idle": [
+      9223,
+      6633,
+      7880,
+      7820
+    ],
+    "Move": [
+      12678,
+      11769,
+      12273,
+      12312
+    ],
+    "Victory": [
+      8818,
+      9319,
+      9454,
+      8608
+    ],
+    "Yield": [
+      12281,
+      15063,
+      16015,
+      16129
+    ]
+  },
+  "bones": 45,
+  "meshes": 5,
+  "sampledVertices": 16681,
+  "movedVertices": 397,
+  "peakTravelInModelDiagonals": 0.03768150163943931,
+  "changedPixels": 1622,
+  "modelPixels": 13172,
+  "animationClips": 6
+}

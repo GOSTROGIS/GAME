@@ -1,0 +1,13 @@
+{
+  "sha256": "3de3dca802b971e917bf750f3234c17aa6d93edf566419a67e6b5e288bcccb93",
+  "portrait": "assets/characters/npcs/cinder-compact/mera-bolt-v1.png",
+  "portraitSha256": "bcbca3cfd373db41f2496ebed9582df6d262fb6342116a717f2b31d850c792be",
+  "silhouette": "The folded jack sits opposite a low spanner and a belt of brass bolts.",
+  "rear": "The red scarf stands clear of the high collar and pleated back.",
+  "views": {
+    "study": "ab5d96a1ec43345a503c64b9a35f6561efdf80abcab2e2b64c78cb7c7547a295",
+    "side": "44476b4b1a796982b1d8a2413f4f11feab1b30678d3cbf2072a018c5507b769f",
+    "rear": "8382cc46c9b9af102c3655d0fb043b29e5e6901005a059d3f723634cbbd76f01",
+    "combat": "18530c3db7fc26311eb073e9b28db29663d55634f1c2d0eb8102e1c337e2b787"
+  }
+}
