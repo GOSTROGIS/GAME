@@ -44053,6 +44053,42 @@
     "work/actor-drafts/cast/torren_vale/courtyard/submission.json": {
       "bytes": 872,
       "sha256": "c576980de320e372fcd38a074165fa2627445fe9f0675d65657527ac4d243445"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/model.glb": {
+      "bytes": 7614224,
+      "sha256": "03c560c9d94407496d1777dfc0a8f33c83c56502d5acb9d893f25ba4dfbc6cdc"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/review.json": {
+      "bytes": 393,
+      "sha256": "cd1e6c0ee5b2da06572f3114a9cee32f1195307cf0cf2715b76ce6bdee29893e"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "32de16bea68e8c0108f30c1a558fae0bec4531e8e606d72cd01a380696286e20"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/clips.json": {
+      "bytes": 766,
+      "sha256": "6bd96d6c0b35d04bf8d2f93da7d6d5cf8481df0698b12a409ba011ac452c0151"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/front.webp": {
+      "bytes": 105600,
+      "sha256": "e8ece292a8304e0d5b8cef602523e7bb39be71dd1c082cc39f9c776243ee03c8"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/side.webp": {
+      "bytes": 67096,
+      "sha256": "ed225564219f4ed29e5318a3abed353ca20bdc58ae8b3c286bff519ccac56142"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/rear.webp": {
+      "bytes": 98018,
+      "sha256": "32cbbd041ae8c99ce82dcc28f86a89d29d9937cf9b8655feb4530615d8fcb985"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/combat.webp": {
+      "bytes": 91502,
+      "sha256": "d9b6e1cd60cd04f5f25d641439af9770a2de67c9465d4103b043d821c18cb0a1"
+    },
+    "work/actor-drafts/cast/mara_wick/courtyard/submission.json": {
+      "bytes": 874,
+      "sha256": "7b3d5574fd7af59be0e867ee2bd0497ef1a42ca3ba3c072b025811cdc7ab6579"
     }
   }
 }

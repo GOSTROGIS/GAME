@@ -1,0 +1,50 @@
+{
+  "sha256": "03c560c9d94407496d1777dfc0a8f33c83c56502d5acb9d893f25ba4dfbc6cdc",
+  "joint": "Wing1",
+  "stats": {
+    "Attack": [
+      12581,
+      19206,
+      19435,
+      15243
+    ],
+    "Hit": [
+      16173,
+      16707,
+      14109,
+      11357
+    ],
+    "Idle": [
+      10585,
+      10252,
+      11243,
+      11127
+    ],
+    "Move": [
+      14929,
+      14314,
+      15067,
+      15396
+    ],
+    "Victory": [
+      14691,
+      17886,
+      17467,
+      13242
+    ],
+    "Yield": [
+      16394,
+      19375,
+      19620,
+      19326
+    ]
+  },
+  "bones": 54,
+  "meshes": 29,
+  "sampledVertices": 51224,
+  "movedVertices": 2312,
+  "peakTravelInModelDiagonals": 0.08340340640239573,
+  "changedPixels": 3137,
+  "modelPixels": 16888,
+  "animationClips": 6
+}
