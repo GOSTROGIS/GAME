@@ -1,0 +1,50 @@
+{
+  "sha256": "f8e84e7f92e1aed10ebd4c0f7422f89dcac2ebdd256e26f0884c081b039551b2",
+  "joint": "Brick",
+  "stats": {
+    "Attack": [
+      12732,
+      15932,
+      15159,
+      11643
+    ],
+    "Hit": [
+      14419,
+      13868,
+      12508,
+      11421
+    ],
+    "Idle": [
+      10127,
+      9517,
+      11572,
+      11412
+    ],
+    "Move": [
+      14507,
+      14481,
+      14981,
+      14925
+    ],
+    "Victory": [
+      11813,
+      11837,
+      12018,
+      12066
+    ],
+    "Yield": [
+      11810,
+      14834,
+      16226,
+      16644
+    ]
+  },
+  "bones": 21,
+  "meshes": 13,
+  "sampledVertices": 34065,
+  "movedVertices": 6377,
+  "peakTravelInModelDiagonals": 0.04061099854936535,
+  "changedPixels": 2760,
+  "modelPixels": 16836,
+  "animationClips": 6
+}
