@@ -44305,6 +44305,42 @@
     "work/actor-drafts/cast/nerin_veil/courtyard/submission.json": {
       "bytes": 868,
       "sha256": "7a8b1da52bca55165a5b50253dc453370c6ceb833d5ba0012eca739859655268"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/model.glb": {
+      "bytes": 13668496,
+      "sha256": "39c01a115c7dc250a7692d1c378349dc099333ca83cab2716b26053171ba6dc7"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/review.json": {
+      "bytes": 429,
+      "sha256": "9d3e16c9b9dc2b8259619658041e2d25c46a2f4c20d69e11be24b7196fba217b"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "d06911fba26164d231f6bda35e51ef28c0fdb03361c58bc35a98aaba20fa9508"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/clips.json": {
+      "bytes": 761,
+      "sha256": "b4518249d9b820c032328e350fa8654c313f678169d99b51eef135c4d781828b"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/front.webp": {
+      "bytes": 99520,
+      "sha256": "64cd2a90afa6ed841ee8896058771d88faf9654911ec59784eb72120fa950a39"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/side.webp": {
+      "bytes": 85334,
+      "sha256": "30f5387fce145b5e9d26b01ad551092002e26fba113e499d449e861f84ef3438"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/rear.webp": {
+      "bytes": 90416,
+      "sha256": "6284876f93c0771463f3004485848d659c92e3902344d09b64164790073f3920"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/combat.webp": {
+      "bytes": 96628,
+      "sha256": "a889a46c6d5e07519da2a99686c0677b52f4c7aa966d0c6a86abab416e91da26"
+    },
+    "work/actor-drafts/register/sahr_the_red/courtyard/submission.json": {
+      "bytes": 903,
+      "sha256": "a9a213292bbdfc977d9a20cd285270393f0547628975f0624e07951782ff8f5e"
     }
   }
 }
