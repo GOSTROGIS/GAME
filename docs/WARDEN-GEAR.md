@@ -340,6 +340,12 @@ Iva wears three folded petitions at each shoulder. The six missing names are saf
 
 ![Iva Pell in both sets from the front and back, attacking and moving](iva-gear.jpg)
 
+### [The Lodger in Brass](https://gostrogis.github.io/GAME/fight/?player=the_lodger_in_brass&opponent=knucklelatch)
+
+Edda sees a light in each little house on the Lodger’s doorposts. Neither house has an outside handle. The escutcheons, peepholes and hinge bolts add 15 health and 4 damage at 15 load. The keys, houses and deadbolts weigh 46.
+
+![The Lodger in Brass in both sets from the front and back, attacking and moving](lodger-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

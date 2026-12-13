@@ -243,6 +243,23 @@ def dorsal(u, v):
 
 
 grid(358, 14, dorsal, veil)
+brine = material("Brine glint", (0.33, 0.69, 0.86))
+# Short paired streaks follow the crests, fading into thinner rays.
+for ridge in (6, 11, 19, 23, 32, 38, 46, 55, 61, 70, 76, 82):
+    for delta in (0, 1):
+
+        def streak(t):
+            v = (0.12 + delta * 0.23) * (1 - t) + (0.99 - 0.032 * (ridge % 4)) * t
+            return dorsal((ridge + delta) / 88 + 0.009 * v, v)
+
+        tube(
+            lambda t: streak(t)[0],
+            lambda t: (0.0095 - delta * 0.004) * (0.2 + sin(pi * t) ** 0.65),
+            lambda t: streak(t)[1],
+            brine,
+            14,
+            7,
+        )
 for i in range(1, 88):
     u = i / 88
 

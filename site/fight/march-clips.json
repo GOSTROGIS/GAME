@@ -978,7 +978,7 @@
       "Yield": 49
     }
   },
-  "d02775e97597043b9775a8cb6ca71c46625bb174dec7d26450d4ff701afa3e78": {
+  "e466176572fbd50735b3aa7f161ada09394825c0b4ece736c61b1d1730e3f665": {
     "key": "bestiary/rip_current_eel",
     "frames": {
       "Idle": 108,
@@ -3354,6 +3354,17 @@
       "Yield": 80
     }
   },
+  "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e": {
+    "key": "register/jamb_lizard",
+    "frames": {
+      "Idle": 99,
+      "Move": 32,
+      "Attack": 76,
+      "Hit": 19,
+      "Victory": 81,
+      "Yield": 69
+    }
+  },
   "a3f8ef83ee5d9b7297af6a8f2fce9218600bb44326163deb2a12716ac3369ecd": {
     "key": "register/knell_crab",
     "frames": {
@@ -3484,6 +3495,17 @@
       "Hit": 24,
       "Victory": 82,
       "Yield": 70
+    }
+  },
+  "3b4040dd2f2eb30b8166db8967fb08fbcbdbdaa48284430d53a3a0c8ba9f4818": {
+    "key": "register/the_lodger_in_brass",
+    "frames": {
+      "Idle": 104,
+      "Move": 50,
+      "Attack": 92,
+      "Hit": 24,
+      "Victory": 102,
+      "Yield": 76
     }
   },
   "6df61b44fe7edf20a2306f62ed82c1dcec6ca555ba17639c51f3362ad713ad3a": {

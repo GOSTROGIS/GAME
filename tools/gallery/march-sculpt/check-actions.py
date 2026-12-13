@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "the_lodger_in_brass": (104, 50, 92, 24, 102, 76),
+    "jamb_lizard": (99, 32, 76, 19, 81, 69),
     "iva_pell": (121, 48, 90, 28, 97, 81),
     "cal_harrow": (104, 42, 72, 23, 84, 71),
     "orrabas": (98, 56, 95, 25, 106, 81),
@@ -350,6 +352,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "the_lodger_in_brass",
+    "jamb_lizard",
     "iva_pell",
     "cal_harrow",
     "orrabas",
@@ -1352,6 +1356,50 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "the_lodger_in_brass":
+
+        def door_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        # Both wrists hold the same spot on each post throughout the swing.
+        for suffix, x in ((".-1", 220), (".1", 571)):
+            post = door_track("Post" + suffix)
+            wrist = np.linalg.inv(post) @ door_track("Hand" + suffix)
+            assert np.abs(wrist - wrist[0]).max() < 0.00001
+            if name == "Attack":
+                toe = (
+                    post
+                    @ np.linalg.inv(post[0])
+                    @ np.array([(x - 400) / 545, -164 / 545, 96 / 545, 1])
+                )
+                assert np.argmin(toe[:, 1]) == 51
+                assert (
+                    abs(toe[51, 1] + 1.3225) < 0.002
+                    and abs(abs(toe[51, 0]) - 0.236) < 0.002
+                )
+                assert abs(toe[51, 2] - 0.799) < 0.002
+        keyring = door_track("Keyring")
+        loose = np.linalg.inv(keyring) @ door_track("Key.4")
+        assert np.abs(loose - loose[0]).max() > 0.04
+
+    if actor == "jamb_lizard":
+
+        def trail(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(1, 22):
+            delta = np.linalg.inv(trail(f"Tail.{i-1}")) @ trail(f"Tail.{i}")
+            assert np.max(abs(delta[:, :3, 3] - delta[0, :3, 3])) < 0.0001
+        if name == "Attack":
+            center = trail("Tail.21")[41, :3, 3]
+            print("Tip base", center)
+            assert abs(center[0]) < 0.09 and center[1] < -1.72 and center[2] > 0.35
+            palm = trail("Front.1.Palm")
+            for i in range(4):
+                turn = np.linalg.inv(palm) @ trail(f"Front.1.Toe.{i}")
+                assert np.max(abs(turn[: 5 + i * 4] - turn[0])) < 0.0001
+                assert np.max(abs(turn[12 + i * 4] - turn[0])) > 0.15
 
     if actor == "iva_pell":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

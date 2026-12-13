@@ -482,6 +482,17 @@ export const legacyProfiles={
     move:[56, 2.68, 0, 2.14, 'She traces the ivory knot with one hand. Step wide of the six paper leaves.', .68],
     recovery:1.06
   },
+  jamb_lizard:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Jamb Lizard',region:'Hearthmere',
+    move:[41, 2.28, 0, 0.37174, 'The toes turn out one after another. Back away before the tail sweeps the threshold.', .89],
+    recovery:.66
+  },
+  the_lodger_in_brass:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'The Lodger in Brass',region:'Hearthmere',
+    training:{vigor:1,endurance:1,dexterity:3,resolve:2,focus:3},
+    move:[51, 2.39, 0, 3.28, 'He draws the finials to his chest. Dodge to either side as the doorposts swing up.', .62],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

@@ -524,6 +524,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-cal-harrow.jpg) · [Player views](yard-cal-harrow-players.jpg)
 
+## The homeward door
+
+[Jamb Lizard](animation/jamb-lizard.gif) · The toes turn in sequence. Retreat before the tail crosses the threshold on frame 41.
+
+[The Lodger in Brass](animation/the-lodger-in-brass.gif) · As the finials draw together, sidestep the rising doorposts before frame 51.
+
+[Impact frames](yard-jamb-lizard.jpg) · [Player views](yard-jamb-lizard-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

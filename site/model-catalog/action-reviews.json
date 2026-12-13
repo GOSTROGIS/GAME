@@ -1426,5 +1426,33 @@
       "combat": "de198a69bbc16c51111ab2cf366c9a713284eb8e6a2054ed7179ee0f44e3f834"
     },
     "sheetSha256": "99a9b43847e6bef02808741c77c3bb014017054548cf693d397ae47a5542a1b9"
+  },
+  "register/jamb_lizard": {
+    "sha256": "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e",
+    "portrait": "site/factions/ninth_hour/jamb_lizard.png",
+    "portraitSha256": "18e0f3cbd825f098ea7dd6e5cc8a3ec6ebc96188202fd8ca919789e3af13cc3b",
+    "silhouette": "Four hinged toes fan out beneath the low shoulders. The eyes have dark vertical pupils.",
+    "rear": "Riveted nameplates follow the bends of the long tail all the way to the tip.",
+    "views": {
+      "study": "0bd061bceb0644d4a432fd4d9d6b3fe44b06124265eb79fa5f052f9ac26f4c71",
+      "side": "a99bf9fad91ecd2b3c58ee9eec4227dcca3e4838977277814e456d1078bd4547",
+      "rear": "bf592ea4987a45d63095b955aed7946056257b7a291a15be099d38b6827dde0b",
+      "combat": "4e631af2f098cd0ab9684f56fb501e21fa97299b39f5500cf23067bedf62a5fb"
+    },
+    "sheetSha256": "676381d6b0e0a02afbde1a10e6e96aad217fed3a78a04a62c0624b645547a272"
+  },
+  "register/the_lodger_in_brass": {
+    "sha256": "3b4040dd2f2eb30b8166db8967fb08fbcbdbdaa48284430d53a3a0c8ba9f4818",
+    "portrait": "site/factions/ninth_hour/the_lodger_in_brass.png",
+    "portraitSha256": "a8a6f8efcc211f9393b08dde664f5519fedba9a5298da57528b564c29f795517",
+    "silhouette": "The one bright eye faces out beside a tarnished brass knob. Fingers hold fast around both posts.",
+    "rear": "The torn tails split around the key belt and the hinge plates ride just below the cuffs.",
+    "views": {
+      "study": "69f5989b82a5b3b4d434617172b912190776b9e5ea8ad9d70e762b47379ccb61",
+      "side": "e3b9f3abc5dd344c67ee2a86615498778e9dec68c008023facd41b8f93a6e646",
+      "rear": "26f34ccc110fb8076ae91bc0c1d3229af5225be5ddfc47e72426cfd6a9c3a870",
+      "combat": "2d849253a8659a10d583ce9dea315451e07aca12f6e80a6a2f6afce505486882"
+    },
+    "sheetSha256": "d9dd7942d86d01a857c01318b4161046e084dff347c836ed0ea76be761a27ce1"
   }
 }

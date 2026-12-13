@@ -2041,17 +2041,17 @@
     "sheetSha256": "0478dbeb107740d35d4ec49d6e324b3a0ca9350627ca2cd04978e8cdb41545a8"
   },
   "bestiary/rip_current_eel": {
-    "sha256": "d02775e97597043b9775a8cb6ca71c46625bb174dec7d26450d4ff701afa3e78",
+    "sha256": "e466176572fbd50735b3aa7f161ada09394825c0b4ece736c61b1d1730e3f665",
     "portraitSha256": "4671055cff8d2d9b9608c16add20d2caa384115f6a2e7d710aabb8b1a1e81766",
-    "silhouette": "Silver-rimmed eyes sit above a webbed jaw. The fins narrow to a line before the bite on 40.",
-    "rear": "Fine rays run from the dark spine through the translucent fin. Two bends carry the wave into the tail.",
+    "silhouette": "Tapered blue streaks cross the darker rays of the dorsal veil.",
+    "rear": "Paired stripes climb the two folds behind the head.",
     "views": {
-      "study": "2c9e047450437a30e97b50ba78068ec90fe875b9cb8a2eaf5fb63515e55a5b7d",
-      "side": "86817a9f55154b0430531f0bce25a12412e06bb540a3a05ea3fbb94d6d1c0324",
-      "rear": "e0c56f8e242d4660b16d1b84a52a77d111cd6a0de19fd22a2b21efb880bc31e9",
-      "combat": "b6e7ee37cce6f152bffee70b3207421028cbf9c7443b39b87a79cedf74757605"
+      "study": "19d5cde219be6d3a51402e443de82c92d7649f65ae82d30bdaad364776e2c61a",
+      "side": "a2db25629d3323d9c4fdc106dc47a77eb5f2ffa812a15b76b7f53daeb73b80d5",
+      "rear": "b061d6f342c495f556c093dedd17fc0ce552af373ac8325840bdd373f9b558c7",
+      "combat": "02f953b396a1352821864c12254e385fdbc379293d907f6a56c4cfe1b21ca43f"
     },
-    "sheetSha256": "b7d32c704b6e1a297343c6418c8b9ee8ca998fa75016be68bb0905823777b633"
+    "sheetSha256": "edac446af06555d16fb69cfabc0c30e59275d98366effc48db6fe2e78f61d2cd"
   },
   "bestiary/brineglass_limpet": {
     "sha256": "bb88d949006673e8066a199cb2f8782bb7b9361debb996decde50bda21379670",

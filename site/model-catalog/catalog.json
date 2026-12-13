@@ -6130,15 +6130,14 @@
     },
     "bestiary/rip_current_eel": {
       "model": "work/actor-drafts/bestiary/rip_current_eel/rip-current-eel.glb",
-      "bytes": 3883028,
-      "sha256": "d02775e97597043b9775a8cb6ca71c46625bb174dec7d26450d4ff701afa3e78",
+      "bytes": 4062284,
+      "sha256": "e466176572fbd50735b3aa7f161ada09394825c0b4ece736c61b1d1730e3f665",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "545097df9757e74082653148ec4c27bec7e8aa16",
-        "timestamp": 1797107378
-      },
-      "archiveRevision": "545097df9757e74082653148ec4c27bec7e8aa16"
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
+      }
     },
     "bestiary/brineglass_limpet": {
       "model": "work/actor-drafts/bestiary/brineglass_limpet/brineglass-limpet.glb",
@@ -7163,6 +7162,28 @@
       "model": "work/actor-drafts/register/orrabas/courtyard/model.glb",
       "sha256": "2913299017a2ad0fa0134853cef646a083b3e5e76a7fd1235656083007a4bf48",
       "bytes": 14744512,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
+      }
+    },
+    "register/jamb_lizard": {
+      "model": "work/actor-drafts/register/jamb_lizard/courtyard/model.glb",
+      "sha256": "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e",
+      "bytes": 11211992,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
+      }
+    },
+    "register/the_lodger_in_brass": {
+      "model": "work/actor-drafts/register/the_lodger_in_brass/courtyard/model.glb",
+      "sha256": "3b4040dd2f2eb30b8166db8967fb08fbcbdbdaa48284430d53a3a0c8ba9f4818",
+      "bytes": 12233380,
       "webgl": true,
       "view": "render",
       "studio": {

@@ -952,3 +952,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Cal Harrow](../../../docs/animation/cal-harrow.gif) | calharrow.py | Head and Sieve |
 | [Iva Pell](../../../docs/animation/iva-pell.gif) | ivapell.py | Head and Knot |
+
+### The homeward door
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Jamb Lizard](../../../docs/animation/jamb-lizard.gif) | jamb.py | Head and Tail.15 |
+| [The Lodger in Brass](../../../docs/animation/the-lodger-in-brass.gif) | lodger.py | Head and Post.1 |
