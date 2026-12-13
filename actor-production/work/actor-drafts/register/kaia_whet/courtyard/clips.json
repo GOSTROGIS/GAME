@@ -1,0 +1,50 @@
+{
+  "sha256": "5af780023ad9be2a3308783dd4ee79938545e91db517bc52e9bc7b1ca278a40d",
+  "joint": "Mitt-1",
+  "stats": {
+    "Attack": [
+      13949,
+      16004,
+      15267,
+      13141
+    ],
+    "Hit": [
+      13156,
+      10918,
+      13559,
+      10249
+    ],
+    "Idle": [
+      11014,
+      9139,
+      11056,
+      9761
+    ],
+    "Move": [
+      14014,
+      12724,
+      13579,
+      13770
+    ],
+    "Victory": [
+      13822,
+      13016,
+      14083,
+      13500
+    ],
+    "Yield": [
+      13499,
+      14454,
+      14388,
+      14193
+    ]
+  },
+  "bones": 40,
+  "meshes": 12,
+  "sampledVertices": 38818,
+  "movedVertices": 491,
+  "peakTravelInModelDiagonals": 0.033686555852761146,
+  "changedPixels": 661,
+  "modelPixels": 15661,
+  "animationClips": 6
+}

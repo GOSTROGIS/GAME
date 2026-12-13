@@ -1,0 +1,13 @@
+{
+  "sha256": "5af780023ad9be2a3308783dd4ee79938545e91db517bc52e9bc7b1ca278a40d",
+  "portrait": "site/factions/pelt_court/kaia_whet.png",
+  "portraitSha256": "548502bde7540e5f1987f2a7ca0daec36478951eb232959c46b811295639773a",
+  "silhouette": "Golden spots shine inside the hood above a pair of stone mitts.",
+  "rear": "The smooth dark tail emerges below a ragged fall of cloth.",
+  "views": {
+    "study": "ab0dff1cdeb9944cc7257e56f77b35bdbe56e339c772ce675d42574c2baa42a6",
+    "side": "07b0fddfe8ee77b53277a97c3e96c74b07c5e18021aa5f86a625f5e23a2392d4",
+    "rear": "2f3802eb5c82d644ccd1140c716dce11ae6d634dd2ff57fe361b66972a53660f",
+    "combat": "27268217a3d43c38d00f4cfaa7b90133af09edfd6eec705e01b8bbd54ff16d8e"
+  }
+}
