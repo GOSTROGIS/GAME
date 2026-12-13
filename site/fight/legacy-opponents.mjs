@@ -387,6 +387,16 @@ export const legacyProfiles={
     move:[43, 2.01, -14, 2.31, 'A short tap sounds overhead. Step aside before the next blow.', .41],
     recovery:.78
   },
+  pearl_lamprey:{
+    group:'bestiary',name:'Pearl Lamprey',region:'Veil Coast',
+    move:[34, 2.51, 0, 1.68, 'The reflection drains into one pearl. Leave the puddle before the mouth dives.', {radius:.57,engage:1.94}],
+    recovery:.88
+  },
+  pearl_nautilus:{
+    group:'bestiary',name:'Pearl Nautilus',region:'Veil Coast',
+    move:[44, 2.68, 0, 2.244, 'The newest chamber flashes three times. Sidestep the paired lashes.', .50],
+    recovery:.88
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

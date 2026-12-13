@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "pearl_nautilus": (102, 44, 88, 24, 96, 80),
+    "pearl_lamprey": (98, 38, 63, 17, 82, 58),
     "cinder_mason": (106, 42, 72, 24, 90, 74),
     "grave_tithe_runner": (84, 32, 66, 19, 80, 61),
     "mire_physicker": (108, 44, 78, 24, 86, 72),
@@ -332,6 +334,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "pearl_nautilus",
+    "pearl_lamprey",
     "cinder_mason",
     "grave_tithe_runner",
     "mire_physicker",
@@ -1307,6 +1311,26 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "pearl_nautilus":
+
+        def nacre(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            if name == "Attack":
+                light = nacre(f"Light.{s}")
+                peaks = np.linalg.norm(light[:, :3, 0], axis=1)
+                assert np.flatnonzero(peaks > 1.43).tolist() == [9, 19, 29]
+                tip = nacre(f"Arm.2.{s}.3")
+                assert tip[44, 1, 3] < -1.8
+
+    if actor == "pearl_lamprey" and name == "Attack":
+        ring = np.array([f["Mouth"] for f in frames]).reshape(-1, 4, 4)
+        core = np.array([f["Pearl"] for f in frames]).reshape(-1, 4, 4)
+        assert np.linalg.norm(ring[34, :3, 3] - [0, -1.852, 0.513]) < 0.003
+        assert ring[18, 1, 3] - ring[34, 1, 3] > 1
+        assert np.linalg.norm(core[34, :3, 3] - ring[34, :3, 3]) < 0.03
 
     if actor == "cinder_mason":
 

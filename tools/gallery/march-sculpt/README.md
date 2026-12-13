@@ -889,3 +889,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Grave Tithe Runner](../../../docs/animation/grave-tithe-runner.gif) | titherunner.py | Head and Seal |
 | [Cinder Mason](../../../docs/animation/cinder-mason.gif) | mason.py | Head and Mallet |
+
+### Two pearls of the Veil Coast
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Pearl Lamprey](../../../docs/animation/pearl-lamprey.gif) | pearl.py | Head and Pearl |
+| [Pearl Nautilus](../../../docs/animation/pearl-nautilus.gif) | pearlnautilus.py | Head and Shell |

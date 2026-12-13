@@ -1913,6 +1913,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pearl_lamprey":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.874, 0.158, (0, 0.372, 0.788), 3.614),
+                    (-1.479, 0.158, (0, 0.372, 0.788), 3.614),
+                    (2.771, 0.158, (0, 0.372, 0.788), 3.614),
+                    (-0.419, 0.312, (0, 0.372, 0.788), 3.614),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pearl_nautilus":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.361, 0.038, (0, -0.046, 1.114), 2.84),
+                    (-1.467, 0.147, (0, 0.033, 1.092), 2.841),
+                    (2.56, 0.252, (0, 0.04, 1.109), 2.83),
+                    (1.095, 0.144, (0, 0.017, 1.131), 2.869),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

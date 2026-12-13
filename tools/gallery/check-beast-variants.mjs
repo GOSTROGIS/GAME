@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        pearl_lamprey:['Socket','Oxide teeth','Enamel points','Nacre.001','Foam','Tide','Receding water','Gothic fret','Thin water','Meniscus','Drain'],
+        pearl_nautilus:['Patina','Struck brass','Dulled bronze','Seal wax','Opal','Inner light','Living flame','Crystal','Rim enamel','Dark well','Amber eye','Jet','Eye glint'],
         tithe_sow:['Cleft','Raw lip','Saliva','Gullet','Palate','Tooth','Clouded eye','Iris','Eye glint','Pore','Stubble','Pewter','Gilded edge','Muzzle','Ivory dish','Soup spoons','Dulled bronze'],
         pail_newt:['Lacquer eye','Lip','Iris','Brass','Pupil','Glint','Mouth','Pail','Heartwood','Stave ends','Hoop','Rivet','Rust','Handle','Key'],
         pall_courser:['Rib','Nasal bone','Rift','Wine eye','Dulled bronze','Jet','Eye glint','Maw','Ivory hoof','Umber','Struck brass','Prayer light','Gauze','Chased gold','Smoke'],

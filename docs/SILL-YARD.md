@@ -452,6 +452,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-grave-tithe-runner.jpg) · [Player views](yard-grave-tithe-runner-players.jpg)
 
+## Two pearls of the Veil Coast
+
+[Pearl Lamprey](animation/pearl-lamprey.gif) · The receding pool leaves one pearl. Leave the water before the dive on frame 34.
+
+[Pearl Nautilus](animation/pearl-nautilus.gif) · Count the flashes on frames 9, 19 and 29. Both arms strike on frame 44.
+
+[Impact frames](yard-pearl-lamprey.jpg) · [Player views](yard-pearl-lamprey-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

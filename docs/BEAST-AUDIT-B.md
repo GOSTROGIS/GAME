@@ -217,7 +217,7 @@ For each replacement, compare the same four angles, add a face or mechanism clos
 
 ## Reviewed replacements
 
-Original findings 124 · Reviewed replacements 15 · Still open 109. Select a name for the current views or a hash for motion evidence.
+Original findings 124 · Reviewed replacements 17 · Still open 107. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -229,6 +229,8 @@ Original findings 124 · Reviewed replacements 15 · Still open 109. Select a na
 | [pail_newt](../site/model-catalog/views/bestiary-pail_newt.webp) | P1 | [`fef547f3b1`](animation/pail-newt.gif) | Broken staves frame the gills. The loop of tail raises a key with an open clover bow and two teeth. Metal hoops sit on the end grain of the pail. The handle pivots between two round bosses clear of the raised tail. |
 | [pall_courser](../site/model-catalog/views/bestiary-pall_courser.webp) | P1 | [`572390d0bd`](animation/pall-courser.gif) | The narrow skull turns inside the nimbus. The lead hoof lifts clear of the censer. Separate ribbons of shroud stream over the tail. Brass chains drop between them and the hind legs. |
 | [paten_tortoise](../site/model-catalog/views/bestiary-paten_tortoise.webp) | P0 | [`f896c45590`](animation/paten-tortoise.gif) | Torn bread sits in the top dish with vapour rising through the two halves. Small offering bowls and a folded cloth sit clear of the shell. The rear shows overlapping nacre scutes under the dishes. A long linen end hangs near the foreleg and all four feet stay under the shell during the lift. |
+| [pearl_lamprey](../site/model-catalog/views/bestiary-pearl_lamprey.webp) | P1 | [`a08d6e361c`](animation/pearl-lamprey.gif) | Three rows of hooked teeth circle a pearl set deep in a wet socket The keel tapers past the caged lights, with faint ripples in the clear pane |
+| [pearl_nautilus](../site/model-catalog/views/bestiary-pearl_nautilus.webp) | P0 | [`981882504a`](animation/pearl-nautilus.gif) | Glowing inlay across the spiral above the hood and raised pearl cups Shell ribs encircle both sides with a lamp in each new chamber |
 | [plaster_finch](../site/model-catalog/views/bestiary-plaster_finch.webp) | P0 | [`600b96ea7a`](animation/plaster-finch.gif) | Split primary fans, umber shafts and a brass shoulder boss stand clear of the body. The bill carries folded paper and a raised wax seal. From behind the feather tips fan over the tail and the shoulders enclose the harness. In profile the leaf clears the toes and the paper sits on the blade. |
 | [shade_kite](../site/model-catalog/views/bestiary-shade_kite.webp) | P0 | [`f827fc3c5a`](animation/shade-kite.gif) | Silver breast and crested face sit between layered black primaries. Each wing changes depth at the wrist. A raised foot brings the talons into view. Across the back, flight feathers follow the jointed fans. Two narrow streamers trail below. The side view shows the convex mirror ahead of the legs. |
 | [tick_wren](../site/model-catalog/views/bestiary-tick_wren.webp) | P0 | [`638e86be25`](animation/tick-wren.gif) | A raised brass key and twin copper wing fans frame the dark face. Each feather meets a pinion and the splayed toes stand clear. The crossed back feathers taper into a dark tail. Both wing hinges carry exposed wheels and link arms. The side shows the projection of the winding key. |

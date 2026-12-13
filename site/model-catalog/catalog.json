@@ -1,5 +1,5 @@
 {
-  "revision": "57624471f2ab2fe42d4b926b8b63404b6091515c",
+  "revision": "d72841fa2b6cca4f4c11b9d312f4102df9c27815",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2752,14 +2752,14 @@
       }
     },
     "bestiary/pearl_lamprey": {
-      "model": "work/actor-drafts/bestiary/pearl_lamprey/pearl-lamprey-authored.glb",
-      "sha256": "1646c3bdf79de74de30cdce63f1bd3ccc1211491b53feeffa8a905116965cb8a",
-      "bytes": 2413676,
+      "model": "work/actor-drafts/bestiary/pearl_lamprey/courtyard/model.glb",
+      "sha256": "a08d6e361c778374e482909e7b272aae403acbb3a416fbeffad9e58f74219aaf",
+      "bytes": 13366260,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "d72841fa2b6cca4f4c11b9d312f4102df9c27815",
+        "timestamp": 1797132751
       }
     },
     "bestiary/keel_crawler": {
@@ -4314,14 +4314,14 @@
       }
     },
     "bestiary/pearl_nautilus": {
-      "model": "work/actor-drafts/bestiary/pearl_nautilus/pearl-nautilus.glb",
-      "sha256": "a31033b25c8ffec1b0f0e71dbddcd5de2347c6787460a11c5fc7a3cc016e153a",
-      "bytes": 2568092,
+      "model": "work/actor-drafts/bestiary/pearl_nautilus/courtyard/model.glb",
+      "sha256": "981882504a4623f982acdb90db0b533202051d7465b2b81723d24e7d30bc81b2",
+      "bytes": 8201456,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "d72841fa2b6cca4f4c11b9d312f4102df9c27815",
+        "timestamp": 1797132751
       }
     },
     "bestiary/testament_crane": {
@@ -5833,15 +5833,14 @@
     },
     "bestiary/drywell_skink": {
       "model": "work/actor-drafts/bestiary/drywell_skink/drywell-skink.glb",
-      "bytes": 9947804,
-      "sha256": "efc706ed1cb9add67f630347e6bd67f380c92fee9184227e3e215f3fbbd0493a",
+      "bytes": 10052120,
+      "sha256": "0754aeaa9dd2fcafad4f4b387cdd0832e5da1467b5503e18ffe305f832bf8849",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "8f2194084eaafcf80a31087fc4e772c76d198b6b",
-        "timestamp": 1797103448
-      },
-      "archiveRevision": "8f2194084eaafcf80a31087fc4e772c76d198b6b"
+        "commit": "d72841fa2b6cca4f4c11b9d312f4102df9c27815",
+        "timestamp": 1797132751
+      }
     },
     "bestiary/rattle_husk": {
       "model": "work/actor-drafts/bestiary/rattle_husk/rattle-husk.glb",

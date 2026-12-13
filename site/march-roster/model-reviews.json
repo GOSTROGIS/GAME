@@ -1690,17 +1690,17 @@
     "sheetSha256": "94b5c85174352069f3d113aee46ed406debfca9ee94137d9934ebdc537581f13"
   },
   "bestiary/drywell_skink": {
-    "sha256": "efc706ed1cb9add67f630347e6bd67f380c92fee9184227e3e215f3fbbd0493a",
+    "sha256": "0754aeaa9dd2fcafad4f4b387cdd0832e5da1467b5503e18ffe305f832bf8849",
     "portraitSha256": "6fc479be72c0ddc533da655628bd9ef692164a037f1b3aa063d3c337191e7513",
-    "silhouette": "Both forefeet brace below a broad frill. The copper fan rattles, opens on 26 and tips forward as the head reaches its target on 35.",
-    "rear": "Raised scales run from the base of the orange frill into a long curved tail.",
+    "silhouette": "The two tallest ribs rise clear of the folded sails.",
+    "rear": "An uneven split opens near the lower edge of each frill.",
     "views": {
-      "study": "7fee351e60cf342a555272030ca5b86cd64766e27ed48ffac81d363efc1611e9",
-      "side": "78ab05a9cefd2df8b4fa74795530f558a5493f971031776345bf73d1d0bc1d3d",
-      "rear": "12817ab8d061fc4d65420b559c166e3ba3ecb8323ebba0ebdd78970fa5862a8b",
-      "combat": "d4067f27ea5917e0b31211ef7153376d376bfcc52515484aee4d7d433759a43a"
+      "study": "f8fc3384d9f2165982afb7c45803c464f1a2b8056a53db5d0d4da457f59ae301",
+      "side": "a72e50510ec9900ddc37652f78a6404e67bf71a8ab8ffc0120f71797bf97166f",
+      "rear": "ae65e04ee0c7705d75232c70c9ca57037be0b9ebe8a8a59c00b549d846da93d5",
+      "combat": "a4551f489b27f65433fd04298c20c5e4dcc272c7bc3033ff736cec5b10ff8d4e"
     },
-    "sheetSha256": "fa8822c371822a9caebeaa0ae48eb60b2a384467b6618cdbdf0f0722e9226e59"
+    "sheetSha256": "90dcb76e1fca1d975ffefe1632b59a7d33995a00c70301e337ee390347a13c7f"
   },
   "bestiary/rattle_husk": {
     "sha256": "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436",

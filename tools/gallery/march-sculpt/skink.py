@@ -267,6 +267,8 @@ for s in sides:
         end = rootpoint + V(
             (radial.x * length, 0.127 + 0.143 * cos(theta), radial.z * length * 0.692)
         )
+        # High folded dorsal ribs overlap the lower scallops.
+        end.z += (0.091, 0.076, 0.031)[i] * (1 + s * 0.096) if i < 3 else 0
         label = f"Frill.{i}.{s}"
         joint(label, rootpoint, end, "Neck")
         rays[label] = (rootpoint, end, radial, s, i)
@@ -444,9 +446,15 @@ for s in sides:
             p = rng.randint(3, 17)
             breaks[p] -= rngf(0.044, 0.098)
 
+        torn = j == (7 if s > 0 else 8)
+        if torn:
+            breaks[8:13] = [-0.031, -0.048, -0.404, -0.121, 0.011]
+
         def surface(t, v):
             z = t + t**4 * (smooth(breaks, 20 * v) - 0.099 * sin(pi * v) ** 0.734)
             q = spar(z).lerp(c.lerp(e, z) + Y * 0.039 * sin(pi * z), v)
+            if torn:
+                q.y += 0.047 * t**3 * sin(2 * pi * v)
             fold = sin(pi * v)
             q.y += (
                 fold
@@ -463,8 +471,15 @@ for s in sides:
                 ),
             )
 
-        grid(15, 20, surface, fan, s > 0)
-        tube(lambda v: surface(1, v)[0], 0.004, lambda v: surface(1, v)[1], red, 22, 4)
+        grid(15, 60 if torn else 20, surface, fan, s > 0)
+        tube(
+            lambda v: surface(1, v)[0],
+            0.004,
+            lambda v: surface(1, v)[1],
+            red,
+            60 if torn else 22,
+            4,
+        )
         for m in range(4):
             v = 0.136 + 0.228 * m
 

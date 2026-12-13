@@ -384,7 +384,7 @@
       "Yield": 66
     }
   },
-  "efc706ed1cb9add67f630347e6bd67f380c92fee9184227e3e215f3fbbd0493a": {
+  "0754aeaa9dd2fcafad4f4b387cdd0832e5da1467b5503e18ffe305f832bf8849": {
     "key": "bestiary/drywell_skink",
     "frames": {
       "Idle": 88,
@@ -866,6 +866,28 @@
       "Hit": 22,
       "Victory": 82,
       "Yield": 66
+    }
+  },
+  "a08d6e361c778374e482909e7b272aae403acbb3a416fbeffad9e58f74219aaf": {
+    "key": "bestiary/pearl_lamprey",
+    "frames": {
+      "Idle": 98,
+      "Move": 38,
+      "Attack": 63,
+      "Hit": 17,
+      "Victory": 82,
+      "Yield": 58
+    }
+  },
+  "981882504a4623f982acdb90db0b533202051d7465b2b81723d24e7d30bc81b2": {
+    "key": "bestiary/pearl_nautilus",
+    "frames": {
+      "Idle": 102,
+      "Move": 44,
+      "Attack": 88,
+      "Hit": 24,
+      "Victory": 96,
+      "Yield": 80
     }
   },
   "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4": {

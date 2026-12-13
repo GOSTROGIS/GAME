@@ -1174,5 +1174,33 @@
       "combat": "cee3d549102b2407113c6b59bf140d3373531d72485e3bafcb6c7c8746f6517c"
     },
     "sheetSha256": "ad75b44a639ae611d1f06dd9af867bde2b7100caa43e4c57db0e5e8061373c3c"
+  },
+  "bestiary/pearl_lamprey": {
+    "sha256": "a08d6e361c778374e482909e7b272aae403acbb3a416fbeffad9e58f74219aaf",
+    "portrait": "assets/bestiary/forms/veil-coast/pearl-lamprey-v1.png",
+    "portraitSha256": "fb5cc80f9210847c876dbe0a8728c77b39beb14489a3b56ebe0706712095ace4",
+    "silhouette": "Three rows of hooked teeth circle a pearl set deep in a wet socket",
+    "rear": "The keel tapers past the caged lights, with faint ripples in the clear pane",
+    "views": {
+      "study": "e6e8a9a64a835f6550d9fcbc2839a5176c12c05d10a28cb7f016613af1cee09b",
+      "side": "09718d8b9208e45f49b2a87d2c507a74be2fbbf53cf1252f1d455ca372e1cb2c",
+      "rear": "4d123932956e3f42fe4c4c9afabd05ce4d37c6b6421982ab504219072f0d3bdf",
+      "combat": "05d11b2ae130e2b846547c8c36801f0904aa443446ae555b36ca3150a8667a7d"
+    },
+    "sheetSha256": "b2f6364e2fb8d5f696ec3000cec8fcd079218ccfc217afc270409ab3f307fe63"
+  },
+  "bestiary/pearl_nautilus": {
+    "sha256": "981882504a4623f982acdb90db0b533202051d7465b2b81723d24e7d30bc81b2",
+    "portrait": "site/infirmary/procession/pearl_nautilus.webp",
+    "portraitSha256": "8afd1f8a549c662dd8b20946f4fdd09dda769b60ce441e7ec0cdc893f5afbab3",
+    "silhouette": "Glowing inlay across the spiral above the hood and raised pearl cups",
+    "rear": "Shell ribs encircle both sides with a lamp in each new chamber",
+    "views": {
+      "study": "3997617376fbbdea1e2ff372901167d27211b269a0911b042817b39c1627fd26",
+      "side": "40be0a9e46ee8b4b6ee13598cef2d673ecb0db1d8fc75f48b93beeb7b149c261",
+      "rear": "09764c6dcb7ccfbd0abf8296767a84540f1962a1a2035992eeced821961becd3",
+      "combat": "b6179d289f71e2219e954733f34061ef3f32659053538a0c48de8c48e6204571"
+    },
+    "sheetSha256": "c29a677d360ca29353d1b966ab9de713ed06276d1219532cccad5b48063d9a85"
   }
 }
