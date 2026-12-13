@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "vessa_spurway": (112, 44, 84, 24, 90, 78),
+    "halon_breck": (92, 30, 50, 17, 76, 62),
     "grainshell": (108, 42, 66, 20, 80, 68),
     "drowned_deacon": (108, 44, 92, 24, 86, 68),
     "falsewater_camel": (116, 48, 90, 24, 92, 78),
@@ -285,6 +287,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "vessa_spurway",
+    "halon_breck",
     "grainshell",
     "falsewater_camel",
     "gilt_lamprey",
@@ -556,6 +560,8 @@ else:
 
 
 grips = {
+    "vessa_spurway": [("Hand.-1", "Nail"), ("Hand.1", "Horn")],
+    "halon_breck": [("Hand.-1", "Wax"), ("Hand.1", "Roll")],
     "the_long_father": [("Hand.-1", "Bobbin.-1"), ("Hand.1", "Bobbin.1")],
     "veksa_nine_masks": [("Hand.-1", "Sceptre"), ("Hand.1", "Censer")],
     "mother_ossua": [("Hand.-1", "Pinch"), ("Hand.1", "Font")],
@@ -4429,3 +4435,38 @@ for name, count in timings.items():
             assert np.ptp(np.linalg.norm(ring - ring.mean(axis=0), axis=1)) < 1e-4
             assert np.ptp(ring[:, 0]) > 0.42 and np.ptp(ring[:, 1]) > 0.42
             assert np.all(school[:, :, 1].min(axis=1) < -1.42)
+
+    if actor == "vessa_spurway":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for prop, side in (("Nail", -1), ("Horn", 1)):
+            grip = np.linalg.inv(track(prop)) @ track(f"Hand.{side}")
+            assert np.max(abs(grip - grip[0])) < 0.0001
+            join = np.linalg.inv(track("Chest")) @ track(f"Arm.{side}")
+            assert np.max(abs(join[:, :3, 3] - join[0, :3, 3])) < 0.0001
+            if name == "Attack":
+                hoof = track(f"Hoof.{side}")
+                assert np.max(abs(hoof - hoof[0])) < 0.0001
+        if name in ("Attack", "Victory"):
+            a, b = (38, 60) if name == "Attack" else (31, 65)
+            lips = track("Lip")[a : b + 1, :3, 3]
+            mouthpiece = track("Horn")[a : b + 1, :3, 3]
+            assert np.max(abs(lips - mouthpiece)) < 0.0001
+        if name == "Attack":
+            point = track("Call.0")
+            assert np.linalg.norm(point[38, :3, 0]) < 0.002
+            assert np.linalg.norm(point[54, :3, 0]) > 21.9
+            assert abs(np.linalg.norm(point[54, :2, 3]) - 2.292) < 0.001
+            assert abs(point[54, 2, 3] - 1.138) < 0.001
+            assert np.linalg.norm(point[54, :2, 3] - track("Call.3")[54, :2, 3]) > 0.28
+
+    if actor == "halon_breck":
+        for f in frames:
+            assert min(abs(f[f"Paw.{side}"][11] - 0.076) for side in (-1, 1)) < 1e-4
+        if name == "Attack":
+            wax = np.array([f["Wax"] for f in frames]).reshape(-1, 4, 4)
+            assert np.argmin(wax[:, 1, 3]) == 26
+            assert abs(wax[26, 0, 3]) < 0.01 and wax[26, 1, 3] < -1.211
+            assert all(f"Brush.{j}" in moving for j in range(6))

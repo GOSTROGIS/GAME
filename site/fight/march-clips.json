@@ -2496,7 +2496,7 @@
       "Yield": 52
     }
   },
-  "954158232e233a5886a1cac8ee448896dc769ddf68edef0f27eb9b0d4b971849": {
+  "c3a07f13d41b334e358cbef3a41bc56cab171130027a719c36a5a7938dbe187f": {
     "key": "cast/siv_harrow",
     "frames": {
       "Idle": 88,
@@ -2738,6 +2738,17 @@
       "Yield": 63
     }
   },
+  "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7": {
+    "key": "register/halon_breck",
+    "frames": {
+      "Idle": 92,
+      "Move": 30,
+      "Attack": 50,
+      "Hit": 17,
+      "Victory": 76,
+      "Yield": 62
+    }
+  },
   "0a50f92c08f46411a0e57d1416522bb469e7404055455454b964e8220f0a4a3b": {
     "key": "register/hearthworm",
     "frames": {
@@ -2813,6 +2824,17 @@
       "Hit": 21,
       "Victory": 104,
       "Yield": 84
+    }
+  },
+  "911c54598b59f44b9dfc694a0b12d9761a648fb5034eef03a96d805c3c64d619": {
+    "key": "register/vessa_spurway",
+    "frames": {
+      "Idle": 112,
+      "Move": 44,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 90,
+      "Yield": 78
     }
   }
 }

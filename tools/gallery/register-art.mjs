@@ -1,5 +1,21 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['heth_ninefingers', {
+    house: 'ninth_hour',
+    alt: 'A red tailor stoops beneath the loom on his back. One long hand works the crank while the other spans the wheel.',
+  }],
+  ['seam_eel', {
+    house: 'ninth_hour',
+    alt: 'A needle draws red sewing thread through the air. Eyes blink down the black ribbon of the eel’s body.',
+  }],
+  ['avar_smoke', {
+    house: 'ninth_hour',
+    alt: 'Black smoke pours across the eyes of a red-coated marquis. A white shirt hangs between the flues on his iron halo.',
+  }],
+  ['flue_lynx', {
+    house: 'ninth_hour',
+    alt: 'Smoke curls from both ear tufts of a lynx with a white square on its chest. Embers glow between its ribs.',
+  }],
   ['grandmother_grell', {
     house: 'ninth_hour',
     alt: 'Grell offers an empty bowl. Little elbows press through her yellow apron under a crown of spoons.',

@@ -516,5 +516,33 @@
       "combat": "0889833bfa18117ff65552850c6b8c7ac3e5bd8371212258eb5a40331ade0573"
     },
     "sheetSha256": "21c5f62ec28b0c34231c9cd4994c40df1dabafc7d8320fe50bbc2b1983ae9518"
+  },
+  "register/halon_breck": {
+    "sha256": "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7",
+    "portrait": "site/factions/pelt_court/halon_breck.png",
+    "portraitSha256": "a48af94ccb88dd38b266bdefd947244f9e2d72cdf75a6aa1f0414f2a11f60c6a",
+    "silhouette": "The clerk holds a red wax print beside the dark eyes and grips a roll at his waist. Three copper thimbles hang from the folds of each turned sleeve.",
+    "rear": "A long brush projects from the back of the green robe and curls forward above the stones. The profile separates the raised nose from the wax, with the parchment upright at the far wrist.",
+    "views": {
+      "study": "77cfe2ea0e36142cd61a4748eb82c4680203bc0dd7791fac012c370888ec775f",
+      "side": "1116fca6576364dd956044c09d313024204221b57330621e0a469bcf57776f7c",
+      "rear": "c457d354489507e1242a404db30ec9381a194d1f6afd8789e4b7ade035893234",
+      "combat": "cad1961e27312588bf5181cd8220ea971f11f13474f7f7734e47d2fa3c77e012"
+    },
+    "sheetSha256": "04f51f9354a604bdefa19f63c12eaaa789ba86e8fcde222a7df8371d8caa6ea0"
+  },
+  "register/vessa_spurway": {
+    "sha256": "911c54598b59f44b9dfc694a0b12d9761a648fb5034eef03a96d805c3c64d619",
+    "portrait": "site/factions/pelt_court/vessa_spurway.png",
+    "portraitSha256": "049722ecfc2b10b8c6fd505194543998165d6271e6eeeaaa8e8fd70c7277c34e",
+    "silhouette": "A mourning ribbon streams from the ear above the hand displaying a nail. A gloved hand closes on the trumpet and the flared bell clears the skirt.",
+    "rear": "The nape rises between gold-edged folds of the cape. From the side the high collar encloses the neck and the folds of each sleeve settle over the glove.",
+    "views": {
+      "study": "62808376ce82a4b42de34a6f53d47e5513b91e650f17319f8957e091fe89e529",
+      "side": "c6b5322b57534f5c138792cc0e34717401782e2b2bcb5b232a2932b3070bd0c7",
+      "rear": "0be2ef7da4a9cf4094080272aede798804e2810882f953a47caff0112358bb54",
+      "combat": "b516985a325b149e625a9698bddc8a9e9a0184ec40db7f531f428a1eee8b8495"
+    },
+    "sheetSha256": "c13671253191b5c76d2019fe161b279f9977c98cf2afffa8b09dab681a786f66"
   }
 }

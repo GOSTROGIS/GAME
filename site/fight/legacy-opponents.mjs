@@ -134,6 +134,16 @@ export const legacyProfiles={
     move:[44, 2.75, 0, 2.36, 'The fish turn as one. Step aside before the halo breaks.', .51],
     recovery:1.04
   },
+  halon_breck:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Halon Breck',region:'The Graven Road',
+    move:[26, 1.57, 0, 1.86, 'The thimbles drop. Sidestep before the seal presses flat.', .48],
+    recovery:.64
+  },
+  vessa_spurway:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Vessa Spurway',region:'The Graven Road',
+    move:[54, 2.88, -11, 2.68, 'She lifts a nail. Cross the golden call when the trumpet touches her muzzle.', .52],
+    recovery:.98
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

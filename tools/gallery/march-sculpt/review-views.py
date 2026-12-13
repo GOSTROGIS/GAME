@@ -1266,6 +1266,26 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             "combat": (-0.815, 0.272),
         }[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "vessa_spurway":
+        p = Vector((-0.038, -0.064, 1.328))
+        c.data.ortho_scale = 2.976
+        a = {"front": 0, "side": 1.379, "rear": 2.95, "combat": -0.816}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.059 if name != "combat" else 0.379))
+            * 3
+        )
+    if path.name == "halon_breck":
+        p = Vector((-0.148, -0.079, 0.877) if name == "combat" else (0, 0, 0.91))
+        c.data.ortho_scale = 2.12
+        c.location = p + Vector(
+            {
+                "front": (0.32, -3, 0.1),
+                "side": (-3, -1, 0.46),
+                "rear": (0, 3, 0.36),
+                "combat": (-1.83, -2.6, 0.38),
+            }[name]
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

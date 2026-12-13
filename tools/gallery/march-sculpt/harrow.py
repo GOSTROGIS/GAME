@@ -114,7 +114,7 @@ def arc(a, b, r, direction=right):
 
 red = material("Madder", (0.113, 0.022, 0.019))
 lip = material("Lip", (0.181, 0.063, 0.044))
-ivory = material("Warm ivory", (0.314, 0.249, 0.183))
+ivory = material("Warm ivory", (0.27, 0.217, 0.167))
 dark = material("Pupil", (0.008, 0.006, 0.006))
 amber = material("Hazel", (0.083, 0.035, 0.011))
 shine = material("Sky", (0.802, 0.767, 0.643))
@@ -211,8 +211,8 @@ rows = [
     (-0.05, 0.064, 0.089, 0, 307, 59, 340, 58),
     (-0.057, 0.061, 0.094, 0, 308, 62, 340, 60),
     (-0.066, 0.057, 0.088, 0, 308, 64, 340, 63),
-    (-0.08, 0.049, 0.096, 0, 311, 68, 339, 68),
-    (-0.092, 0.038, 0.085, 0, 316, 71, 338, 72),
+    (-0.08, 0.049, 0.089, 0, 311, 68, 339, 68),
+    (-0.092, 0.038, 0.079, 0, 316, 71, 338, 72),
     (-0.098, 0.018, 0.056, 0, 323, 73, 337, 74),
 ]
 brush.bone = "Head"
@@ -236,7 +236,7 @@ def face(u, v):
     y = d * cos(a) + n * 0.71 * exp(-((x / 0.0145) ** 2))
     y += 0.009 * exp(-((abs(x) - 0.046) ** 2 / 0.00067 + (z + 0.012) ** 2 / 0.0004))
     y -= 0.006 * exp(-((abs(x) - 0.035) ** 2 / 0.00055 + (z - 0.017) ** 2 / 0.000119))
-    y += 0.004 * exp(-((x / 0.021) ** 2 + (z + 0.081) ** 2 / 0.000235))
+    y += 0.002 * exp(-((x / 0.021) ** 2 + (z + 0.081) ** 2 / 0.000235))
     return head(x, y, z)
 
 
@@ -254,8 +254,8 @@ oval(head(0, -0.021, 0.012), 0.081 * R, 0.088 * F, 0.095 * Z, skin, 32)
 # Blend the lower jaw back into the nape.
 patch(
     "Jaw return",
-    lambda u, v: face(u, 0.904 + 0.09 * (1 - abs(2 * u - 1))).lerp(
-        head(0.044 * sin((u - 0.5) * pi), -0.009, -0.062), v
+    lambda u, v: face(u, 0.997).lerp(
+        head(0.039 * sin((u - 0.5) * pi), -0.021, -0.063), v
     )
     - Z * 0.009 * sin(v * pi),
     40,
@@ -274,23 +274,34 @@ for s in (-1, 1):
         return (
             face(0.5 + s * (0.064 + 0.121 * t), 5 / 18)
             + F * (0.001 + 0.004 * sin(pi * t))
-            + Z * (0.005 * (t - 0.5) + h * 0.005 * sin(t * pi))
+            + Z * (0.0024 * (t - 0.5) + h * 0.0051 * sin(t * pi))
         )
 
     brush.grid("Sunken eye", lambda u, v: eye(u, 2 * v - 1), 22, 6, ivory)
-    gaze = eye(0.452) - Z * 0.00042 + F * 0.0017
-    oval(gaze, R * 0.0052, F * 0.0018, Z * 0.0048, amber)
-    oval(gaze + F * 0.0011, R * 0.0034, F * 0.0015, Z * 0.004, dark)
-    bead(gaze + F * 0.0025 + Z * 0.0016 - R * 0.001, 0.001, shine)
+    gaze = 0.508 + 0.015 * s
+
+    # Both irises hug the eye surface and terminate under the upper lid.
+    def lens(t, h, r, offset):
+        a = (2 * t - 1) * r
+        u = gaze + a
+        limit = 0.985 * sin(pi * u)
+        half = 5.95 * (r * r - a * a) ** 0.5
+        lo = max(-limit, -0.04 - half)
+        hi = min(limit, -0.04 + half)
+        return eye(u, (lo + h * (hi - lo)) / sin(pi * u)) + F * offset
+
+    brush.grid("Hazel iris", lambda u, v: lens(u, v, 0.223, 0.00038), 26, 8, amber)
+    brush.grid("Pupil", lambda u, v: lens(u, v, 0.139, 0.00072), 20, 7, dark)
+    bead(eye(gaze - 0.065 * s, 0.351) + F * 0.0011, 0.0008, shine)
     for side in (-1, 1):
         tube(
             lambda t: eye(t, side) + Z * side * 0.0013,
-            lambda t: 0.0006 + 0.002 * sin(pi * t),
+            lambda t: 0.00039 + 0.00118 * sin(pi * t),
             shadow,
             18,
         )
     for j in range(14):
-        spread = rng.uniform(-0.005, 0.005)
+        spread = rng.uniform(-0.0034, 0.0034)
 
         def eyebrow(t):
             return (
@@ -300,7 +311,7 @@ for s in (-1, 1):
                 + Z * (0.005 * sin(pi * t) - 0.011 * t * t - 0.004 + spread * (0.5 + t))
             )
 
-        tube(eyebrow, lambda t: 0.00093 * sin(pi * t) + 0.00026, rng.choice(wisps), 10)
+        tube(eyebrow, lambda t: 0.00067 * sin(pi * t) + 0.00015, rng.choice(wisps), 10)
     p = face(0.5 + s * 0.037, 9 / 18)
     oval(p, R * 0.0046, F * 0.003, Z * 0.0023, shadow)
 tube(
@@ -324,7 +335,7 @@ for side in (-1, 1):
     )
     tube(
         lambda t: face(0.5 + side * (0.141 + 0.127 * t), 0.37 + 0.117 * t) + F * 0.0004,
-        0.00032,
+        lambda t: 0.00019 * sin(t * pi),
         shadow,
         12,
     )
@@ -332,12 +343,18 @@ for side in (-1, 1):
 
 # Flyaway locks lift from a twisted side part at different heights.
 def crown(u, v):
-    a = tau * u
-    b = (1.856 - 0.924 * cos(a) + 0.058 * cos(3 * a)) * v
+    a = tau * u + 0.051 * sin(tau * 2 * u + 1.7 * v)
+    b = (
+        1.856
+        - 0.924 * cos(a)
+        + 0.036 * cos(3 * a)
+        + 0.047 * sin(8 * a)
+        + 0.023 * cos(13 * a)
+    ) * v
     return head(
         0.099 * sin(a) * sin(b),
         (0.127 - 0.016 * v**6 - 0.008 * max(0, cos(a)) ** 6) * cos(a) * sin(b) - 0.019,
-        0.126 * cos(b) + 0.007,
+        0.126 * cos(b) + 0.007 + 0.004 * sin(5 * a) * v,
     )
 
 
@@ -361,61 +378,154 @@ for side in (-1, 1):
             )
 
         tube(lock, lambda t: 0.00027 + 0.0048 * (1 - t**1.61), rng.choice(wisps), 18)
-    for j in range(23):
-        length = rng.uniform(0.064, 0.168)
-        a = rng.uniform(0.057, 0.151)
+    for _ in range(23):
+        rng.uniform(0.064, 0.168)
+        rng.uniform(0.057, 0.151)
+        rng.choice(wisps)
+# Draw one side of the part further back. The painted hair has only
+# a handful of loose temple locks, with a loop falling over the ear.
+comb_rng = random.Random(1162)
 
-        def wisp(t):
-            return (
-                crown(
-                    side * (a + 0.121 * t + 0.014 * cos(10 * t + j)), 0.574 + 0.419 * t
-                )
-                + R * side * (0.011 + 0.014 * sin(14 * t + j))
-                + Z * (0.019 * sin(11 * t + j) - length * t * t)
-                + F * (0.016 + 0.009 * sin(17 * t + j))
-            )
 
-        tube(wisp, lambda t: 0.0021 * (1 - t) + 0.0001, rng.choice(wisps), 19)
-    for j in range(32):
+def wave(points, strength, phase, radius):
+    def path(t):
+        f = max(0, min(1, t)) * (len(points) - 1)
+        i = min(int(f), len(points) - 2)
+        u = f - i
+        a, b, c, d = (
+            points[max(i - 1, 0)],
+            points[i],
+            points[i + 1],
+            points[min(i + 2, len(points) - 1)],
+        )
+        return 0.5 * (
+            (2 * b)
+            + (c - a) * u
+            + (2 * a - 5 * b + 4 * c - d) * u**2
+            + (3 * b - a - 3 * c + d) * u**3
+        )
 
-        def part(t):
-            a = 0.001 + 0.004 * j + 0.066 * t + 0.004 * sin(12 * t + j)
-            return (
-                crown(side * a, 0.44 + 0.572 * t + 0.043 * cos(6 * t + j))
-                + F * 0.004
-                + Z * 0.004 * sin(j + 7 * t)
-            )
+    def curl(t):
+        a = phase + 18 * t
+        return path(t) + strength * (
+            R * sin(a) + F * cos(a) + Z * 0.57 * sin(a * 1.43)
+        ) * (0.38 + 0.62 * sin(t * pi))
 
-        tube(part, lambda t: 0.0032 * (1 - t) + 0.0002, wisps[j % 4], 15)
-    for j in range(24):
+    tube(curl, lambda t: radius * (1 - 0.971 * t**1.65), comb_rng.choice(wisps), 26)
+    if radius > 0.0027:
+        tube(
+            lambda t: curl(t) + radius * (R * cos(t * 19) + F * sin(t * 19)),
+            lambda t: radius * 0.234 * (1 - t),
+            wisps[3],
+            26,
+        )
 
-        def comb(t):
-            return crown(
-                side * (0.44 + 0.003 * j + 0.009 * sin(6 * t + j)), 0.026 + 0.934 * t
-            ) + pt(0.007 * sin(5 * t + j), -0.006, 0.005)
 
-        tube(comb, lambda t: 0.0042 * (1 - t) + 0.0005, wisps[j % 4], 21)
-    # Loose hairs on the temple and a few falling across the part
-    for j in range(16):
+for s in (-1, 1):
+    for j in range(26):
+        f = j / 25
+        a = 0.108 * f
+        start = crown(s * a, 0.73 + 0.14 * f)
+        phase = comb_rng.uniform(0, tau)
+        shift = 0.009 * sin(phase)
+        wave(
+            [
+                start,
+                head(
+                    s * (0.018 + 0.043 * f),
+                    0.082 - 0.017 * f,
+                    0.092 - 0.019 * f + shift,
+                ),
+                head(
+                    s * (0.052 + 0.026 * f),
+                    0.082 - 0.014 * f,
+                    0.088 - 0.026 * f + shift,
+                ),
+                head(s * (0.079 + 0.019 * f), 0.047, 0.049 - 0.036 * f + shift),
+                head(s * 0.092, 0.007, 0.035 - 0.051 * f),
+                head(s * 0.086, -0.047, 0.016 - 0.062 * f),
+            ],
+            0.0075,
+            phase,
+            0.0028 + 0.0018 * cos(f * pi * 0.6),
+        )
+    for j in range(11):
+        f = j / 10
+        phase = comb_rng.uniform(0, tau)
+        wave(
+            [
+                head(0.064 * s, 0.04, 0.06),
+                head(0.091 * s, 0.051, 0.07),
+                head((0.096 + 0.005 * f) * s, 0.053, 0.031),
+                head(0.091 * s, 0.048, -0.006),
+                head(0.087 * s, 0.034, -0.025),
+                head(s * (0.097 + 0.012 * cos(phase)), 0.051, -0.056 - 0.043 * f),
+            ],
+            0.008,
+            phase,
+            0.00125 + 0.0016 * sin(f * pi),
+        )
+    for j in range(11):
+        f = j / 10
+        wave(
+            [
+                crown(s * 0.165, 0.66),
+                head(s * 0.091, -0.012, 0.062),
+                head(s * 0.102, -0.021, 0.01),
+                head(s * 0.096, -0.021, -0.054),
+                head(s * 0.098, -0.035, -0.086 - 0.044 * f),
+            ],
+            0.012,
+            2 * j,
+            0.0017,
+        )
+# Gather the crown at the base of the long plait. Each lock sweeps
+# from a different point on the part behind the head.
+for j in range(43):
+    h = j / 42
+    phase = comb_rng.uniform(0, tau)
 
-        def parting(t):
-            a = 0.0032 * j + 0.0007 + 0.036 * t + 0.005 * sin(7 * t + j)
-            return (
-                crown(side * a, 0.36 + 0.73 * t + 0.063 * cos(6 * t + j))
-                + F * (0.013 + 0.003 * sin(8 * t + j))
-                + Z * 0.003 * sin(j + 7 * t)
-            )
+    def nape(t):
+        theta = (
+            0.5
+            + (h - 0.5) * (0.187 - 0.103 * t * t)
+            + 0.009 * sin(5 * t + phase)
+            + 0.035 * sin(3 * t)
+        )
+        u = 0.056 + 0.719 * t + 0.026 * sin(9 * t + phase)
+        return (
+            crown(theta, u)
+            - F * (0.0035 + 0.004 * cos(13 * t + phase))
+            + Z * 0.003 * sin(7 * t + phase)
+        )
 
-        tube(parting, lambda t: 0.003 * (1 - t) + 0.00024, wisps[j % 4], 17)
-for j in range(4):
     tube(
-        lambda t: crown(-0.037 - 0.091 * t, 0.493 + 0.497 * t)
-        + F * 0.018
-        + R * 0.006 * sin(8 * t + j)
-        - Z * 0.066 * t * t,
-        lambda t: 0.0026 * (1 - t) + 0.0002,
-        wisps[j],
-        18,
+        nape,
+        lambda t: 0.00016 + 0.00431 * sin(pi * t) ** 0.69,
+        comb_rng.choice(wisps),
+        27,
+    )
+    if j % 2:
+        tube(
+            lambda t: nape(t) - F * 0.0049 + R * 0.0021 * sin(12 * t + phase),
+            lambda t: 0.0009 * sin(t * pi),
+            wisps[j % 3],
+            23,
+        )
+
+# An off-centre forelock crosses the high forehead and turns out before the lid.
+for j in range(8):
+    wave(
+        [
+            head(0.023, 0.071, 0.093),
+            head(0.001, 0.089, 0.088),
+            head(-0.029, 0.095, 0.076),
+            head(-0.059, 0.078, 0.057),
+            head(-0.057 - 0.002 * j, 0.069, 0.032),
+        ],
+        0.004,
+        0.43 * j,
+        0.0026 - 0.00016 * j,
     )
 ring(head(-0.086, 0.006, -0.031), R * 0.009, Z * 0.013, 0.0019, iron, 16)
 

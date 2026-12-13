@@ -256,11 +256,19 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 ## The passing of the hour
 
-[Grainshell](animation/grainshell.gif) · The dark grain reaches the neck on frame 26. Turn past the lower chamber before the dart on frame 39.
+[Grainshell](animation/grainshell.gif) · The dark grain reaches the neck on frame 26. Turn past the lower chamber before the dart on frame 39. [Compare the 22 coats and four ranks](grainshell-regions.webp).
 
 [Drowned Deacon](animation/drowned-deacon.gif) · A ring of twelve silver fish hangs around the hollow chest on frame 24. Step outside the line of the leading fish before frame 44.
 
 [Impact frames](yard-grainshell.jpg) · [Player views](yard-grainshell-players.jpg)
+
+## The court at the ford
+
+[Halon Breck](animation/halon-breck.gif) · Watch the clerk lift the seal. He stamps the wax on frame 26.
+
+[Vessa Spurway](animation/vessa-spurway.gif) · A ribbon trails behind the raised bell of the trumpet. The call sounds on frame 54.
+
+[Impact frames](yard-halon-breck.jpg) · [Player views](yard-halon-breck-players.jpg)
 
 ## Bring a reviewed fighter into the yard
 

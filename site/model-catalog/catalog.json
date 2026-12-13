@@ -1,5 +1,5 @@
 {
-  "revision": "315bd743cc9c0a79f26e98e1189ab293e15877fd",
+  "revision": "c7a5fe640ad938d7f260325171ac22eadf84808f",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -4899,15 +4899,14 @@
     },
     "cast/siv_harrow": {
       "model": "work/actor-drafts/cast/siv_harrow/siv-harrow.glb",
-      "bytes": 11036636,
-      "sha256": "954158232e233a5886a1cac8ee448896dc769ddf68edef0f27eb9b0d4b971849",
+      "bytes": 12313648,
+      "sha256": "c3a07f13d41b334e358cbef3a41bc56cab171130027a719c36a5a7938dbe187f",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "4ee8f444feed5c8fd819a04ced4569459d5acc9a",
-        "timestamp": 1797088999
-      },
-      "archiveRevision": "4ee8f444feed5c8fd819a04ced4569459d5acc9a"
+        "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+        "timestamp": 1797124830
+      }
     },
     "bestiary/barrow_breaker": {
       "model": "work/actor-drafts/bestiary/barrow_breaker/barrow-breaker.glb",
@@ -4995,7 +4994,8 @@
       "studio": {
         "commit": "7c46a14a3e58bad79b3f8b9f15dca92b8abc4dfb",
         "timestamp": 1797090562
-      }
+      },
+      "archiveRevision": "7c46a14a3e58bad79b3f8b9f15dca92b8abc4dfb"
     },
     "cast/tilla_dane": {
       "model": "work/actor-drafts/cast/tilla_dane/tilla-dane.glb",
@@ -6900,6 +6900,28 @@
       "studio": {
         "commit": "1e76cc31bbbcc10d4e9223ec2a80bc6b235a5c0f",
         "timestamp": 1797122981
+      }
+    },
+    "register/halon_breck": {
+      "model": "work/actor-drafts/register/halon_breck/courtyard/model.glb",
+      "sha256": "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7",
+      "bytes": 16292644,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+        "timestamp": 1797124830
+      }
+    },
+    "register/vessa_spurway": {
+      "model": "work/actor-drafts/register/vessa_spurway/courtyard/model.glb",
+      "sha256": "911c54598b59f44b9dfc694a0b12d9761a648fb5034eef03a96d805c3c64d619",
+      "bytes": 7115444,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c7a5fe640ad938d7f260325171ac22eadf84808f",
+        "timestamp": 1797124830
       }
     }
   }

@@ -710,3 +710,12 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Grainshell](../../../docs/animation/grainshell.gif) | grainshell.py | Head and Midnight |
 | [Drowned Deacon](../../../docs/animation/drowned-deacon.gif) | deacon.py | Head and Shoal.0 |
+
+### The court at the ford
+
+These Blender scripts take an output GLB path after `--`.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Halon Breck](../../../docs/animation/halon-breck.gif) | breck.py | Head and Wax |
+| [Vessa Spurway](../../../docs/animation/vessa-spurway.gif) | spurway.py | Head and Horn |

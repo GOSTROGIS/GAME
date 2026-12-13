@@ -585,17 +585,17 @@
     "sheetSha256": "346bf48dd1e337ae0bd4e5be58759d7d94959dfc2bc9b369ff187e9a2fe1bfcb"
   },
   "cast/siv_harrow": {
-    "sha256": "954158232e233a5886a1cac8ee448896dc769ddf68edef0f27eb9b0d4b971849",
+    "sha256": "c3a07f13d41b334e358cbef3a41bc56cab171130027a719c36a5a7938dbe187f",
     "portraitSha256": "a049aa9a0e3cab65c7947b82f862ea172f6d4558fc3ba57f7ca3d4138f47956e",
-    "silhouette": "Lifted chin, kerchief and loose braid over the chest. The free hand leaves the belt as the spade rises. Leg wraps align on both legs.",
-    "rear": "Back straps cross between the raised sleeves above a fan of torn panels. The braid curves forward so it appears shorter from the back than in the painting.",
+    "silhouette": "A lock crosses the brow and turns past the ear. The eyes sit under softened brows and the chin draws closer to the kerchief.",
+    "rear": "The loose curls tuck under the larger sweep at the back of the head. The braid still falls clear of the shoulder.",
     "views": {
-      "study": "363ae195392f9801f4492869328d8c5dc4eb6bdb318eec36c2dea94ae6867fd9",
-      "side": "1fba5de27042e8cb7056c4e3c2196e538f2984a22bf4863b438f638b12afa666",
-      "rear": "8f4c75b539fd77c982e1c566539dcde6be149e62d1843373d13d53da586ac51d",
-      "combat": "2f1ed1749450bee4f32adace94f824041b854e23ce0a40d8f6bcfebce6e076b6"
+      "study": "ab76394325acb61097ad17809363ed5d0fb11833a383b108eb6c9aacee058dea",
+      "side": "f53d936dad1539108fb13ebaa07d67aa7622dd0b11e052e695576dacf19632ca",
+      "rear": "6aa658c81447b4641c843be5605934461482bcca035536b897963234c8011e31",
+      "combat": "63b2610a144fc633e60d46cd9f0532247ec682bf5d71a7461641621d5508489d"
     },
-    "sheetSha256": "68145386dfbfc1fac495d5d934e027cfc1989762dbc019689303a7a701fd437d"
+    "sheetSha256": "d3a8de6f0e19fef66b84605986b1e27d9f3825533c0a9a09054b270bc9d2794c"
   },
   "bestiary/barrow_breaker": {
     "sha256": "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e",
