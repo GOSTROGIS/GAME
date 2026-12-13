@@ -1,14 +1,14 @@
 {
   "actor": "slate_vein_skitter",
   "group": "enemies",
-  "modelSha256": "9d8ea1d3fae6146711abb740efaafd94cf2d21d37c7d161068a955cccc1acce6",
+  "modelSha256": "63834d37e8b10dd75f735cf9471048fdad863b71a21241a34115a9d1a201c4c7",
   "portraitSha256": "fff8288b8c8241333a6c4e9ef6a6939bd266fa6c2cd6b8649135081dbd329cb7",
   "views": {
-    "front": "740ecac9cf52246aa38f5d3951585d9e3d3332fbf422c8ec0d7484a0fe4daa9f",
-    "side": "d2c225785ccbc1c743794e6e787c3272511dc535e8e1f0dc822da334171acad2",
-    "rear": "2fe9f1b119ac32375b1f58b8e5ee45ea59403feaf5812edb6eea0a3a565e5374",
-    "combat": "1e22e93a3af82e5c31a605d0a2ce25b7dc41bc8a983a4f86ed4d3dd0a66c46a3"
+    "front": "e0a429d64b4ce54f663d6b07a79f316b401212a6a90b6350fc90168feb4b0dee",
+    "side": "c609ef85e3ff5d71e41965d36424b45d20b64b189b0cb42e5d8c3b949487cef4",
+    "rear": "a588433127ab65a7d77d0fecd7e52c41e17e72879d15204e76ec5086ebf666e9",
+    "combat": "484fab54c521d0152691c47922076c5ba1c26d8f0742bf992e205be828d00f9d"
   },
-  "reviewSha256": "78e674dc02eee3ba87f27d5decb67c2220062e5f6eda4c13bfbad1f544c22d19",
-  "webglSha256": "bd6182b923b1ee82f40e2b4e251b09d2a906a06418c5a53a92ad36406c5e1079"
+  "reviewSha256": "0dde653c7ae2aa10080875a0b1df2b6924a3e8c2f0e8aa51f63dea4cba7e673d",
+  "webglSha256": "5a50bc0ff30bb5c780ea6791bfb68daa9e6646be016fa81f20ac9ff8363ea0d5"
 }
