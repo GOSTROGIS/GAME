@@ -560,7 +560,7 @@
       "Yield": 54
     }
   },
-  "be3cf8ddd27cf4ef973a6316e5cd17a662efdb5a33661f9963498cf2d9b3d244": {
+  "1035a402fc96e9e5cfd2fb7188b7d546e77f69dacb3330ee779263bf7b37f9dd": {
     "key": "bestiary/gravel_fan_moth",
     "frames": {
       "Idle": 88,
@@ -1715,6 +1715,17 @@
       "Yield": 54
     }
   },
+  "757e70d7a33b8ffdf5f1a2acb6163a51e124fc28cc80a7dc988b546454486c99": {
+    "key": "cast/dain_coal",
+    "frames": {
+      "Idle": 115,
+      "Move": 41,
+      "Attack": 80,
+      "Hit": 24,
+      "Victory": 91,
+      "Yield": 75
+    }
+  },
   "db9a4808f4880a34ede649e59ed36c7f952bbb246af28cae08370a4affb2b2f4": {
     "key": "cast/damar_root",
     "frames": {
@@ -2010,6 +2021,17 @@
       "Hit": 20,
       "Victory": 117,
       "Yield": 66
+    }
+  },
+  "02b26c60c00f6814688bfd0dc7265351b35f10061956762afd42592744e30a68": {
+    "key": "cast/gatewarden_nhal",
+    "frames": {
+      "Idle": 128,
+      "Move": 47,
+      "Attack": 94,
+      "Hit": 27,
+      "Victory": 109,
+      "Yield": 85
     }
   },
   "a2f3556ed1b3b7f04619822c44c510f66c0c4a2a6f93f4c593619837be49dd80": {

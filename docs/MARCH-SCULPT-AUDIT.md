@@ -222,7 +222,7 @@ Review each portrait beside the front, side, rear and combat views. The hash ide
 | [Soren Rooke](../site/march-roster/portraits/soren_rooke.webp) | [`a23d1d9c`](../site/model-catalog/views/cast-soren_rooke.webp) | Keep | The patterned cape hangs in heavy red pleats. The little weight and a long bag remain visible below the crossed straps. |
 | [Cartshade Harrier](../site/march-roster/portraits/cartshade_harrier.webp) | [`afd85eaa`](../site/model-catalog/views/bestiary-cartshade_harrier.webp) | Refit | [Raised the outer wing tips to open the painted folds of canvas.](animation/cartshade-harrier.gif) |
 | [Saddleburr Clinger](../site/march-roster/portraits/saddleburr_clinger.webp) | [`95599b54`](../site/model-catalog/views/bestiary-saddleburr_clinger.webp) | Keep | The round burr has radiating hooks and a visible seam. Eight coarse legs spread beyond its lower edge. |
-| [Gravel Fan Moth](../site/march-roster/portraits/gravel_fan_moth.webp) | [`be3cf8dd`](../site/model-catalog/views/bestiary-gravel_fan_moth.webp) | Polish | The angular folded wings carry convincing specks of gravel. Taper the pale feelers and break up their blunt ends. |
+| [Gravel Fan Moth](../site/march-roster/portraits/gravel_fan_moth.webp) | [`1035a402`](../site/model-catalog/views/bestiary-gravel_fan_moth.webp) | Refit | [Tapered the pale shafts and staggered the fine teeth of each comb.](animation/gravel-fan-moth.gif) |
 | [Wayside Shoveller](../site/march-roster/portraits/wayside_shoveller.webp) | [`179fdc4e`](../site/model-catalog/views/bestiary-wayside_shoveller.webp) | Keep | Two pale stripes run back into rough guard hairs. Heavy foreclaws and low shoulders carry the weight of the digging pose. |
 
 ## Hearthmere refits

@@ -569,6 +569,16 @@ export const legacyProfiles={
     move:[48, 2.68, 0, 3.15, 'The little devils crouch as the wheel rolls back. Step clear of the spokes.', .58],
     recovery:1.08
   },
+  dain_coal:{
+    group:'cast',name:'Dain Coal',region:'Cinderward',
+    move:[46, 2.61, 0, 2.23, 'The mesh fills with embers. Move aside when the rod sweeps ash through the sieve.', .69],
+    recovery:1.06
+  },
+  gatewarden_nhal:{
+    group:'cast',name:'Nhal Without Shadow',region:'Hollow Abbey',
+    move:[56, 3.13, 0, 2.33, 'Nhal raises the key. Step wide of the rain as it turns in the lock.', .79],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

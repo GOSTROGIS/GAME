@@ -1008,3 +1008,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Rut Hyena](../../../docs/animation/rut-hyena.gif) | ruthyena.py | Head and Wheel.1 |
 | [Kethran](../../../docs/animation/kethran.gif) | kethran.py | Head and Wheel |
+
+### The gate in the rain
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Dain Coal](../../../docs/animation/dain-coal.gif) | daincoal.py | Head and Filter |
+| [Nhal Without Shadow](../../../docs/animation/gatewarden-nhal.gif) | nhal.py | Head and Key |

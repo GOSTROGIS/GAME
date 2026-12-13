@@ -958,6 +958,40 @@ export const fittings=new Map([
       {id:'knock',name:'Door knockers',hp:5,damage:6,speed:-0.122,weight:12}
     ]}
   ]}],
+  ['dain_coal',{name:'Dain Coal',file:'dain-gear.glb',center:[0,1.612,.098],span:1.709,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Ash hair'},
+      {id:'filter',name:'Mesh band',hp:4,speed:0.126,weight:3},
+      {id:'hood',name:'Chimney cap',hp:12,damage:1,speed:-0.087,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Wool cape'},
+      {id:'sieve',name:'Sifter plates',hp:8,damage:1,speed:0.132,weight:7},
+      {id:'flue',name:'Flue guards',hp:23,damage:2,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Canvas wraps'},
+      {id:'dust',name:'Filter pads',hp:2,damage:3,speed:0.055,weight:4},
+      {id:'jar',name:'Dust jars',hp:5,damage:6,speed:-0.139,weight:12}
+    ]}
+  ]}],
+  ['gatewarden_nhal',{name:'Nhal Without Shadow',file:'nhal-gear.glb',center:[0,1.664,.106],span:1.79,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Empty helm'},
+      {id:'rain',name:'Rain channels',hp:5,damage:1,speed:0.122,weight:4},
+      {id:'gate',name:'Mercy arch',hp:11,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Verdigris plate'},
+      {id:'tear',name:'Catch basins',hp:8,speed:0.135,weight:7},
+      {id:'roof',name:'Gate roofs',hp:23,damage:1,speed:-0.181,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bracers'},
+      {id:'link',name:'Token chains',hp:2,damage:3,speed:0.053,weight:3},
+      {id:'ward',name:'Word locks',hp:6,damage:6,speed:-0.135,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

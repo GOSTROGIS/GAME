@@ -83,19 +83,24 @@ for s in sides:
 
     def comb(t):
         return head + P(
-            s * (0.058 + 0.308 * t**1.38),
+            s * (0.058 + 0.308 * t**1.38 + 0.076 * t**7),
             0.057 + 0.192 * t,
-            0.086 + 0.525 * t - 0.098 * t**3,
+            0.086 + 0.525 * t - 0.098 * t**3 - 0.061 * t**8,
         )
 
-    tube(comb, lambda u: 0.014 - 0.011 * u, w, pale, 25, 8)
+    tube(comb, lambda u: 0.014 - 0.0134 * u, w, pale, 25, 8)
     for j in range(46):
         t = 0.07 + 0.91 * j / 46
         for side in sides:
-            length = (0.022 + 0.072 * sin(pi * t) ** 0.55) * side
+            length = (0.006 + 0.098 * sin(pi * t) ** 0.79) * side
             tube(
                 lambda u: comb(t)
-                + P(s * length * u, 0.036 * u, 0.061 * u * u - 0.64 * length * u),
+                + P(
+                    s * length * u,
+                    0.036 * u,
+                    (0.056 + 0.011 * sin(j * 2.41)) * u * u * (1 - 0.73 * t**3)
+                    - 0.64 * length * u,
+                ),
                 lambda u: 0.0031 * (1 - 0.9 * u),
                 w,
                 pale,
@@ -151,7 +156,7 @@ for s in sides:
             z = (
                 0.531
                 - 0.072 * j
-                + u * (0.81 - 0.362 * j - (1.088 - .301*j) * v)
+                + u * (0.81 - 0.362 * j - (1.088 - 0.301 * j) * v)
                 + 0.064 * sin(pi * u)
                 + 0.054 * sin(pi * v) * u
             )

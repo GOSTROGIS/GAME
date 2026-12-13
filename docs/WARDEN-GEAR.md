@@ -406,6 +406,18 @@ The discharged driver wears the mark of the Passing Cart. He has heard the knock
 
 ![Kethran in both sets from the front and back, attacking and moving](kethran-gear.jpg)
 
+### [Dain Coal](https://gostrogis.github.io/GAME/fight/?player=dain_coal&opponent=knucklelatch)
+
+Dain seals one jar from every shift. The day the grate went cold he set an empty jar beside the others. The mesh band, plates and pads add 14 health and 4 damage at 14 load. The cap, guards and jars weigh 46.
+
+![Dain Coal in both sets from the front and back, attacking and moving](dain-gear.jpg)
+
+### [Nhal Without Shadow](https://gostrogis.github.io/GAME/fight/?player=gatewarden_nhal&opponent=knucklelatch)
+
+Rain gathers in the basins beneath Nhal’s empty helm. At a plea for mercy it climbs back to the arch. Channels, basins and chains add 15 health and 4 damage at 14 load. Arch, roofs and locks weigh 46.
+
+![Nhal Without Shadow in both sets from the front and back, attacking and moving](nhal-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

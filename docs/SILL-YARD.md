@@ -588,6 +588,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-rut-hyena.jpg) · [Player views](yard-rut-hyena-players.jpg)
 
+## The gate in the rain
+
+[Dain Coal](animation/dain-coal.gif) · Red embers fill the mesh. Step aside as the rod scatters ash on frame 46.
+
+[Nhal Without Shadow](animation/gatewarden-nhal.gif) · The key turns on frame 56. Leave the curtain of rain before it locks.
+
+[Impact frames](yard-dain-coal.jpg) · [Player views](yard-dain-coal-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "gatewarden_nhal": (128, 47, 94, 27, 109, 85),
+    "dain_coal": (115, 41, 80, 24, 91, 75),
     "kethran": (109, 55, 91, 25, 102, 80),
     "rut_hyena": (96, 28, 108, 26, 79, 68),
     "mera_bolt": (96, 36, 68, 21, 78, 63),
@@ -366,6 +368,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "gatewarden_nhal",
+    "dain_coal",
     "kethran",
     "rut_hyena",
     "mera_bolt",
@@ -718,6 +722,8 @@ else:
 
 
 grips = {
+    "dain_coal": [("Hand.1", "Filter"), ("Hand.-1", "Rod")],
+    "gatewarden_nhal": [("Hand.-1", "Key")],
     "tarn_widow": [("Hand.1", "Lever"), ("Hand.-1", "Wheel")],
     "mera_bolt": [("Hand.1", "Spanner"), ("Hand.-1", "Jack")],
     "orik_senn": [("Hand.1", "Caliper"), ("Hand.-1", "Planisher")],
@@ -1391,6 +1397,59 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "gatewarden_nhal":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Head"), ("Body", "Spine")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.max(np.abs(local[:, :3, 3] - local[0, :3, 3])) < 1e-4
+        # Both palms close around the same key. Check the entire performance.
+        local = np.linalg.inv(M["Key"]) @ M["Hand.1"]
+        assert np.max(abs(local - local[0])) < 1e-4
+        for s in ("-1", "1"):
+            upper = np.linalg.inv(M["Spine"]) @ M["Sleeve." + s]
+            assert np.max(abs(upper[:, :3, 3] - upper[0, :3, 3])) < 1e-4
+        tip = M["Rain.8"]
+        size = np.linalg.norm(tip[:, :3, 0], axis=1)
+        if name == "Attack":
+            print("Charm", tip[56, :3, 3], size.argmax())
+            assert np.flatnonzero(size > 0.999)[0] == 56 and size[56] > 0.95
+            assert abs(tip[56, 0, 3]) < 0.001 and abs(tip[56, 1, 3] + 2.478) < 0.001
+            for i in range(9):
+                wave = M["Rain." + str(i)]
+                assert (
+                    np.flatnonzero(np.linalg.norm(wave[:, :3, 0], axis=1) > 0.999)[0]
+                    == 48 + i
+                )
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
+        else:
+            assert size.max() < 0.001
+
+    if actor == "dain_coal":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Head"), ("Body", "Spine")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.max(np.abs(local[:, :3, 3] - local[0, :3, 3])) < 1e-4
+        tip = M["Cinder.6"]
+        size = np.linalg.norm(tip[:, :3, 0], axis=1)
+        if name == "Attack":
+            print("Charm", tip[46, :3, 3], size.argmax())
+            assert np.flatnonzero(size > 0.999)[0] == 46 and size[46] > 0.95
+            assert abs(tip[46, 0, 3]) < 0.001 and abs(tip[46, 1, 3] + 2.061) < 0.001
+            for i in range(7):
+                marker = M["Cinder." + str(i)]
+                assert (
+                    np.flatnonzero(np.linalg.norm(marker[:, :3, 0], axis=1) > 0.999)[0]
+                    == 34 + 2 * i
+                )
+            assert np.ptp(M["Filter"][:, 2, 3]) > 0.24
+            assert abs(M["Foot.1"] - M["Foot.1"][0]).max() < 1e-4
+        else:
+            assert size.max() < 0.001
 
     if actor == "kethran":
 

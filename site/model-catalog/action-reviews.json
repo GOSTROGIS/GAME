@@ -1650,5 +1650,33 @@
       "combat": "2912a11ea416e61ccef5e104e2e18a0851b78e841c2a41e075674bd46be676c4"
     },
     "sheetSha256": "f629f6746252c9702681655d91aac50fabe326df7b9a80c832c608298c41ff7c"
+  },
+  "cast/dain_coal": {
+    "sha256": "757e70d7a33b8ffdf5f1a2acb6163a51e124fc28cc80a7dc988b546454486c99",
+    "portrait": "assets/characters/npcs/cinder-compact/dain-coal-v1.png",
+    "portraitSha256": "c7c294a3918afabea4b962c66e1fc8d5b9a615032cd4bcd25a228e3546777161",
+    "silhouette": "Brass rings hang from the belt above a striped apron. The sieve rests opposite the hooked rod.",
+    "rear": "Red piping runs under the split mantle above the pleats.",
+    "views": {
+      "study": "3ab409209498f909033314371f197dd8437e5734f7fdde168cfa292529d60842",
+      "side": "7f15fe039ea172bddc82d643a9213ecd8f6620d596dcae1fa9b684999a3e0344",
+      "rear": "c8734ca2b2387d1be42f72e2ec70fb5f18e46480b08284460331207d8f4153e1",
+      "combat": "43f4c1db41e0fe91c8310e88013a6250d4127bb88244cec679bfa8f66e4c3a47"
+    },
+    "sheetSha256": "c5793c83237bf1b77f7ab683ac821c5c6dc0a2014a35f6230d8ad1f32425f562"
+  },
+  "cast/gatewarden_nhal": {
+    "sha256": "02b26c60c00f6814688bfd0dc7265351b35f10061956762afd42592744e30a68",
+    "portrait": "assets/characters/npcs/exact-word/nhal-without-shadow-v1.png",
+    "portraitSha256": "1ffd628343a714bd77a5c0e7d28b94ed521ece0d94e88296e93e91edda1435d5",
+    "silhouette": "Both hands close around the long key below the slotted visor.",
+    "rear": "A split row of shoulder plates rests over the trailing rain cloak.",
+    "views": {
+      "study": "a6a11160862892d5a57a4903b032a7493e5145a452877cde5bcff2b08148eb1d",
+      "side": "06c5dde9c123dd78bcd670e29ce0964edfdd49ddbf587ec4f0ebf1cde2fbe379",
+      "rear": "1f728d6e90677e77b4ecfa248c0acfa46bc8372ad761b1f763580ce00583949b",
+      "combat": "c8737a7b89516e11b203d5f0a02f9655aa34534d39bd57b3795495e179f90d10"
+    },
+    "sheetSha256": "8d3909fe7d494ecbae4c5b892087e2858d42550e30acd9ceaf405d853a4413b4"
   }
 }

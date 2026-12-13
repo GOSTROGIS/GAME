@@ -156,6 +156,8 @@ const customMounts={
   sahr_the_red:{wrists:[...pairOf('Forearm'),...pairOf('Lower Forearm')]}
 };
 const sleeved=new Set([
+  'gatewarden_nhal',
+  'dain_coal',
   'mera_bolt',
   'tarn_widow',
   'sava_quench',

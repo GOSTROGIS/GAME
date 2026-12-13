@@ -2834,17 +2834,17 @@
     "sheetSha256": "e71f82bc6ed720cc95af6f47b42a66fc0d92ada13437431b98247ed70af0169a"
   },
   "bestiary/gravel_fan_moth": {
-    "sha256": "be3cf8ddd27cf4ef973a6316e5cd17a662efdb5a33661f9963498cf2d9b3d244",
+    "sha256": "1035a402fc96e9e5cfd2fb7188b7d546e77f69dacb3330ee779263bf7b37f9dd",
     "portraitSha256": "4f8290c548e423181d1d5763de09aed9316dde99b0f8ef36891a21e4d32e27ed",
-    "silhouette": "The antennae emerge from the gravel before the dive on 41.",
-    "rear": "The two short fans sit inside the large wings. The six feet leave the gravel together and set down after the dive.",
+    "silhouette": "The pale combs curve apart above the head.",
+    "rear": "Uneven teeth narrow into fine tips on both feelers.",
     "views": {
-      "study": "b3e1acd04bb2078d635e4f62c7482ed6175af432664eb0fd4831202a27376bd4",
-      "side": "d1df44598b882bc30a3d88424567d71268bacfe63365c93b9f35029824a983c0",
-      "rear": "55877e24794d8284b33bcb70d72ce9ac511e4182b72749edac9517cef9ae4354",
-      "combat": "12e157a2a547923226b6ee364f8ddb08c9e3ed36422de05f179c00eafe3e7559"
+      "study": "d3d2b2b953676e28860ec1b04d3372204ede379fbbc3e2945df0e976a2ff41f8",
+      "side": "25774535a9237491e219983c475ad57963e5bb9c34e34923291bf9e67ae33f61",
+      "rear": "f8d4a4e8127f946f8a44090c42747b0033bb5d9d84dd68c5729fea582b308ff7",
+      "combat": "e551a376d3fc1e5b29c1f5eda8a44552f691754145c5b3a6cea78e4db422c84b"
     },
-    "sheetSha256": "2a7b6141e3022924e6765540be97011bdffe56a35749cd7d53583b618ede84b4"
+    "sheetSha256": "60ede063896093c3de62541bd5ec11955ccc1c3501447996f197f1ef2b53947f"
   },
   "bestiary/wayside_shoveller": {
     "sha256": "179fdc4e56ca7d16213a63874a7425dcb73f6cb2c5805492b5c777d60641d878",
