@@ -105,6 +105,33 @@ function audit(k) {
   };
 }
 const result = new Map([...all.keys()].map((k) => [k, audit(k)]));
+// Compare the original sculpt reviews to the current catalog independently
+// of fight eligibility. A playable bundle may still have an open finding.
+const findings = new Map();
+for (const name of ['NON-MARCH-CAST-AUDIT', 'BEAST-AUDIT-A', 'BEAST-AUDIT-B']) {
+  const baseline = readFileSync('docs/' + name + '.md', 'utf8').split('## Reviewed replacements')[0];
+  for (const [index, line] of baseline.split('\n').entries()) {
+    const match = line.match(/^\| `([\w/]+)` \| (P[0-3]|OK) \|/);
+    if (!match) continue;
+    const [, id, grade] = match;
+    const key = id.includes('/') ? id : 'bestiary/' + id;
+    const original = line.match(/`([a-f0-9]{8,12})`/)?.[1];
+    if (!original || !actors[key] || findings.has(key)) throw Error('Check sculpt finding for ' + key);
+    const changed = !actors[key].sha256.startsWith(original);
+    const { yard, review, sheet } = result.get(key);
+    const status = ['OK', 'P3'].includes(grade)
+      ? 'Retain'
+      : changed && yard && review && sheet
+        ? 'Reviewed replacement'
+        : 'Open';
+    findings.set(key, {
+      grade,
+      status,
+      source: 'https://github.com/GOSTROGIS/GAME/blob/main/docs/' + name + '.md#L' + (index + 1),
+    });
+  }
+}
+if (findings.size !== 396) throw Error('Check original sculpt audit coverage');
 const olderCatalog = new Map([...legacy].filter(([k]) => actors[k]));
 const nonCatalogProfiles = new Map([...legacy].filter(([k]) => !actors[k]));
 const summary = {};
@@ -120,6 +147,15 @@ if (!process.argv.includes('--csv')) {
   );
   console.table(summary);
   console.log({
+    openSculptReviews: Object.fromEntries(
+      ['P0', 'P1', 'P2'].map((grade) => [
+        grade,
+        [...findings.values()].filter((f) => f.grade === grade && f.status === 'Open').length,
+      ]),
+    ),
+    playableWithOpenReviews: [...findings.keys()].filter(
+      (k) => result.get(k).yard && findings.get(k).status === 'Open',
+    ),
     fighters: Object.keys(fighters).length,
     opponents: Object.keys(opponents).length,
     extraCatalogKeys: Object.keys(actors).filter((k) => !all.has(k)),
@@ -133,11 +169,12 @@ const { disciplines } = await load('site/fight/disciplines.mjs');
 const { armourOptions } = await load('site/fight/armour.mjs');
 const csv = process.argv.includes('--csv');
 const lines = [
-  'Actor,Portrait,Catalog model,Four views,Yard,Combat skills in Yard,Armour choices including original,Next stage',
+  'Actor,Portrait,Catalog model,Four views,Yard,Combat skills in Yard,Armour choices including original,Next stage,Original grade,Sculpt review,Original review link',
 ];
 const counts = {};
 for (const [k, row] of result) {
   const id = bundle[k] || k.split('/')[1];
+  const finding = findings.get(k);
   const skills = row.yard ? disciplines(id).join(' / ') : '';
   if (skills) counts[skills] = (counts[skills] || 0) + 1;
   lines.push(
@@ -152,7 +189,12 @@ for (const [k, row] of result) {
           ? 'Sculpt'
           : !row.yard
             ? 'Sculpt review and animation'
-            : 'Playable',
+            : finding?.status === 'Open'
+              ? 'Playable with open sculpt review'
+              : 'Playable',
+      finding?.grade || '',
+      finding?.status || '',
+      finding?.source || '',
     ].join(','),
   );
 }
