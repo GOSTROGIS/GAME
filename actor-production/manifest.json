@@ -46393,6 +46393,42 @@
     "work/actor-drafts/cast/tarn_widow/courtyard/submission.json": {
       "bytes": 794,
       "sha256": "3703a26e3b0a44ed4f398bb0048422848eec6cd477f1270d5ca76f8b51c03ea0"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/model.glb": {
+      "bytes": 11493128,
+      "sha256": "55622cfed0eb7c7c6c57b759e08e1aaac9f636e08547049e92b2d6bfe2ed4f31"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/review.json": {
+      "bytes": 270,
+      "sha256": "453ecf6a1dc70da9a559137cbaf0c51f6fa5a203b5881bd86fe9b8a0c3a83f15"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/webgl.json": {
+      "bytes": 313,
+      "sha256": "5e52c4fb49fc11893a72b9c89f09d961392a26556ff41ae066f5b88dbe41aaf5"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/clips.json": {
+      "bytes": 761,
+      "sha256": "2e1d8b45b0d3b756a923a2267d500f6a8d701f6c7b18f38e30ba01927ec33813"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/front.webp": {
+      "bytes": 86328,
+      "sha256": "0c225d449f794d27dbaf0a5280cc4613923803eaac37313a56fb37f9b329cab5"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/side.webp": {
+      "bytes": 84382,
+      "sha256": "b715e4c9a887536398cf6c9c94bb780f386ac778ce642285c96e60175d44da9d"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/rear.webp": {
+      "bytes": 76644,
+      "sha256": "3dbd512b38761b27b7829568bc44d7e8754921fdece330313f594e18a5da2feb"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/combat.webp": {
+      "bytes": 83610,
+      "sha256": "1c6d150a6d2e8251de1fad9d5a1cd70fb5a3d1d5e59c002dcc2732e57fa9012f"
+    },
+    "work/actor-drafts/register/zaroth_the_gardener/courtyard/submission.json": {
+      "bytes": 737,
+      "sha256": "16bdcd4e3356e11197a010e821220132379e6231bddec0b9a94e25f3e130ed61"
     }
   }
 }
