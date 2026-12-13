@@ -1622,5 +1622,33 @@
       "combat": "18530c3db7fc26311eb073e9b28db29663d55634f1c2d0eb8102e1c337e2b787"
     },
     "sheetSha256": "a9dd635755143ead7ecc9464997ed379e8c13e459f816a55f3d03396075392b2"
+  },
+  "register/rut_hyena": {
+    "sha256": "c4aa4c352d313720fcf569559edffe64ee73c18479f5b121f5a6c9d59ea764c7",
+    "portrait": "site/factions/ninth_hour/rut_hyena.png",
+    "portraitSha256": "a1cc9f6c1d6444d6c1f3c123c8c9960998a5fc7be7c08c5d73038c24e7588e4e",
+    "silhouette": "Two iron-rimmed wheel ears stand above a broad muzzle and exposed teeth.",
+    "rear": "A pale ridge breaks up the brindled coat along the arched spine.",
+    "views": {
+      "study": "17e1c17d6e8ab526e1acaab1a25d5ccd31f0d1bdb4aa498214f2c2722cba86b7",
+      "side": "1888c01e6f9712b20c3b1eb1361be5da609df4b9e608332a16678aba6383bab6",
+      "rear": "a34a2b768a36b945f81701c9671cf74b5fb85718d19604eec90c5c0b50740f74",
+      "combat": "4869e1f69d04bd7a7e36ee7866c6ff5e363d2fb5dfe8a8385cc05210769bbb27"
+    },
+    "sheetSha256": "7310085908f4005e924695ced08ba9fa770a917e2918b01fb5c4fee27b5dcadf"
+  },
+  "register/kethran": {
+    "sha256": "0efaf4fa34fdf789468cb9645a37481754fdfc2c1f44ea33f66c6759a6c1f05d",
+    "portrait": "site/factions/ninth_hour/kethran.png",
+    "portraitSha256": "74735d9a80b983f8d495624bff6d2d0cae15fa4c282b7abb08cbd075d3fd28d9",
+    "silhouette": "Four riders sit above the bowed head. Torn sleeves frame the iron wheel.",
+    "rear": "The bindings cross a high pack beneath the yoke.",
+    "views": {
+      "study": "c3e54bee43e60152ae7cb60018259fd2eef3a734e0311b9f0fd341e4dfed80e1",
+      "side": "3af249431f133ce130d8c6fad2d94799b95c9b1d554afb78a891edcc4aeef22e",
+      "rear": "a410054a65af7e678702ca850be223b9696bde0cce485056526b3f25dc8a6eb6",
+      "combat": "2912a11ea416e61ccef5e104e2e18a0851b78e841c2a41e075674bd46be676c4"
+    },
+    "sheetSha256": "f629f6746252c9702681655d91aac50fabe326df7b9a80c832c608298c41ff7c"
   }
 }

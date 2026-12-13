@@ -70,6 +70,9 @@ const fieldForms = {
   // Salt pillars put weight behind a shoulder charge and slow
   // the turn. Their brittle crust shields only the back.
   camel:'brine_camel',
+  // Heavy forequarters strengthen the bite. The high shoulders
+  // let it pivot quickly, even on the second pass.
+  hyena:'rut_hyena',
   // The stone font fused to her hips resists stagger but slows each step.
   font:'mother_ossua',
   // Marsh reeds replace every bone. They flex under a blow, but the
@@ -133,6 +136,7 @@ rate('bellwether',3,1,1,4);
 rate('brassLizard',-2,3,2,-1);
 rate('mole',1,0,1,3);
 rate('camel',4,1,-1,5);
+rate('hyena',1,0,3,3);
 rate('font',4,2,-2,3);
 rate('reeds',-1,2,1,-1);
 rate('braced',4,2,-1,3);

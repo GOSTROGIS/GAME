@@ -580,6 +580,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-tarn-widow.jpg) · [Player views](yard-tarn-widow-players.jpg)
 
+## The cart that never stopped
+
+[Rut Hyena](animation/rut-hyena.gif) · Leave the rut before the first pass on frame 34 and wait for the return on frame 71.
+
+[Kethran](animation/kethran.gif) · The four devils crouch as the wheel rolls back. Clear the spokes before frame 48.
+
+[Impact frames](yard-rut-hyena.jpg) · [Player views](yard-rut-hyena-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

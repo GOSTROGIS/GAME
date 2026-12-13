@@ -198,7 +198,7 @@ for s in sides:
     shoulder = root + V((s * 0.129, -0.139, 0.087))
     elbow = V((s * 0.453, 0.132, 1.381))
     wrist = V((s * 0.572, -0.156, 1.884))
-    tip = V((s * 1.188, 0.789, 1.089))
+    tip = V((s * 1.256, 0.861, 1.319))
     wings[s] = shoulder, elbow, wrist, tip
     joint("Wing" + k, shoulder, elbow)
     joint("Spar" + k, elbow, wrist, "Wing" + k)

@@ -557,6 +557,18 @@ export const legacyProfiles={
     move:[38, 2.35, 0, 2.14, 'The jack comes loose. Step out of the path of the red scrap as the spanner falls.', .56],
     recovery:1.06
   },
+  rut_hyena:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Rut Hyena',region:'Hearthmere',
+    grazes:[[34,.4]], response:'Keep clear of the crossing. It doubles back.',
+    move:[71, 2.20, 0, 1.56, 'Both ears spin. Leave the wheel rut and wait for the return pass before crossing.', .54],
+    recovery:.66
+  },
+  kethran:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Kethran',region:'Hearthmere',
+    training:{vigor:2,endurance:2,strength:2,dexterity:2,resolve:1,focus:1},
+    move:[48, 2.68, 0, 3.15, 'The little devils crouch as the wheel rolls back. Step clear of the spokes.', .58],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

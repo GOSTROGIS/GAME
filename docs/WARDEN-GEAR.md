@@ -400,6 +400,12 @@ Mera pulled the first clamp from a fallen roof. She still wears it on the days s
 
 ![Mera Bolt in both sets from the front and back, attacking and moving](merab-gear.jpg)
 
+### [Kethran](https://gostrogis.github.io/GAME/fight/?player=kethran&opponent=knucklelatch)
+
+The discharged driver wears the mark of the Passing Cart. He has heard the knock inside his wrists every night since the cart passed Linn. Seals, felloe guards and knots add 14 health and 4 damage at 14 load. Cart doors, wheels and knockers weigh 46.
+
+![Kethran in both sets from the front and back, attacking and moving](kethran-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -2393,6 +2393,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "rut_hyena":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.4309, 0.1006, (0, -0.139, 0.773), 2.069),
+                    (1.4983, 0.1243, (0, -0.121, 0.756), 2.887),
+                    (2.6208, 0.2755, (0, -0.121, 0.756), 2.941),
+                    (-0.5841, 0.2714, (0, -0.154, 0.76), 2.56),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "kethran":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.061, 0.097, (0, 0.002, 1.103), 2.53),
+                    (1.308, 0.097, (0, 0.002, 1.103), 2.53),
+                    (3.381, 0.097, (0, 0.002, 1.103), 2.53),
+                    (0.49, 0.153, (0, 0.002, 1.103), 2.53),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

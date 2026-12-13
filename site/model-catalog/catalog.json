@@ -6779,15 +6779,14 @@
     },
     "bestiary/cartshade_harrier": {
       "model": "work/actor-drafts/bestiary/cartshade_harrier/cartshade-harrier.glb",
-      "bytes": 8185912,
-      "sha256": "7a6892c10470aecff35fa342c7c58f0648c1e01ba374924f733f4692629879b5",
+      "bytes": 8185896,
+      "sha256": "afd85eaadc2b93d816c02e88226206e36009dc4ee89a7e308e368f320f67fa9e",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "50f43c8b80501b7f04507e69d12298a929a36a5e",
-        "timestamp": 1797117768
-      },
-      "archiveRevision": "50f43c8b80501b7f04507e69d12298a929a36a5e"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     },
     "bestiary/saddleburr_clinger": {
       "model": "work/actor-drafts/bestiary/saddleburr_clinger/saddleburr-clinger.glb",
@@ -7250,6 +7249,28 @@
       "studio": {
         "commit": "2c90b460420a6bb13080c357a929e4b6058cad02",
         "timestamp": 1797184180
+      }
+    },
+    "register/rut_hyena": {
+      "model": "work/actor-drafts/register/rut_hyena/courtyard/model.glb",
+      "sha256": "c4aa4c352d313720fcf569559edffe64ee73c18479f5b121f5a6c9d59ea764c7",
+      "bytes": 14071376,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/kethran": {
+      "model": "work/actor-drafts/register/kethran/courtyard/model.glb",
+      "sha256": "0efaf4fa34fdf789468cb9645a37481754fdfc2c1f44ea33f66c6759a6c1f05d",
+      "bytes": 11502500,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     }
   }

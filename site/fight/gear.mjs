@@ -941,6 +941,23 @@ export const fittings=new Map([
       {id:'pawl',name:'Ratchet plates',hp:6,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
+  ['kethran',{name:'Kethran',file:'kethran-gear.glb',center:[0,1.54,.092],span:2.074,slots:[
+    {key:'head',label:'Yoke',items:[
+      {id:'bare',name:'Passing yoke'},
+      {id:'fare',name:'Toll seals',hp:4,speed:0.113,weight:3},
+      {id:'gate',name:'Cart doors',hp:11,damage:2,speed:-0.092,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Bent shoulders'},
+      {id:'wood',name:'Felloe guards',hp:8,damage:1,speed:0.135,weight:7},
+      {id:'spoke',name:'Spoked wheels',hp:24,damage:1,speed:-0.192,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Reins'},
+      {id:'cord',name:'Trace knots',hp:2,damage:3,speed:0.054,weight:4},
+      {id:'knock',name:'Door knockers',hp:5,damage:6,speed:-0.122,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

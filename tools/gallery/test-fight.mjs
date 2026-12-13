@@ -121,6 +121,35 @@ for(const id of roster){
       advance(close,210);assert.equal(close.player.hp,100-close.enemy.stats.damage);
     }
   }
+  if(id==='rut_hyena'){
+    // A missed pass cannot add its share of damage to the other pass.
+    for(const controlled of [false,true])for(let mask=0;mask<4;mask++){
+      const w=controlled?encounter(id,{playerId:id}):opening();
+      const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
+      if(controlled){
+        w.phase='playing';b.stats.speed=0;b.cooldown=10;
+        b.x=a.x+move.engage;b.z=a.z;
+        advance(w,1,{...neutral,attack:true});
+      }
+      const first=Math.round(a.stats.damage*.4);
+      assert.deepEqual(a.strikes.map(s=>s.time*24),[34,71]);
+      assert.deepEqual(a.strikes.map(s=>s.damage),[first,a.stats.damage-first]);
+      let hp=b.hp;
+      for(const [i,strike] of a.strikes.entries()){
+        const hit=mask&(1<<i),side=hit?0:move.halfWidth+.15;
+        b.x=a.x+(controlled?move.engage:side);
+        b.z=a.z+(controlled?side:-move.engage);
+        while(a.age+1/60<strike.time){
+          advance(w,1);
+          assert.equal(b.hp,hp);
+        }
+        advance(w,1);
+        if(hit)hp-=strike.damage;
+        assert.equal(b.hp,hp);
+      }
+      advance(w,15);assert.equal(b.hp,hp);
+    }
+  }
   if(id==='slag_tapper'){
     // The enemy faces -Z, the player +X. A graze's local +X therefore
     // maps to world -X or -Z respectively. Check every hit/miss sequence.

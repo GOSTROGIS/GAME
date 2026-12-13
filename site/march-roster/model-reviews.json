@@ -2808,17 +2808,17 @@
     "sheetSha256": "51e5501a3f449f6dd7dba7667a5c1ea324581e5bb0a5ced59fbd3c7851583bf9"
   },
   "bestiary/cartshade_harrier": {
-    "sha256": "7a6892c10470aecff35fa342c7c58f0648c1e01ba374924f733f4692629879b5",
+    "sha256": "afd85eaadc2b93d816c02e88226206e36009dc4ee89a7e308e368f320f67fa9e",
     "portraitSha256": "f4e513b78982e161eab2a8d21cc6a2039b031ce3060cb87d49a3e6c73c243aa4",
-    "silhouette": "The ragged awning folds over the back as the neck straightens on 37.",
-    "rear": "Layered coverts continue into the ragged canopy and the hem lifts behind the neck.",
+    "silhouette": "Raised spars open the torn bands of painted canvas.",
+    "rear": "The separate trails of ragged cloth now hang from higher tips.",
     "views": {
-      "study": "a0265ef7ad8ecad7c32eb8d8a1b1532555b4fe1c9d896970184e3dd8d8484c65",
-      "side": "6bc23089f696bdcd773ddc13b98dee8f1853f9a12437500dd76c0bd1168dedfa",
-      "rear": "7a5dc5cd17d980d37e774a04c70daf588b2a0db7de75fc571f14cbb8590ff984",
-      "combat": "42030e62a0f8b32c25643e7b0fcd8ec3677c9b25e262648dad3e1b78d81e7140"
+      "study": "67ecf5de5353c097c51d2beb64e3af56d396bd8b2832e66c0129dbf3e7a3bbdd",
+      "side": "2d22de60fc386fc59609e6d79e12497a6ac7d3ca9f0a574e20f972c44dd43042",
+      "rear": "68e107244f97db4facf74168cf660531466a3b16368a9d36642041133835fd3a",
+      "combat": "48bcd28a2119fda01d60749bb878b46691454a87f5e44b721659f9418a1aab88"
     },
-    "sheetSha256": "5b014a4ecf27d91bd28a6bd9bfbfa60f2cd1847e46d716a21162cde6826d29c9"
+    "sheetSha256": "edb7d0dac6a72a5007236dd4b8810b421c8406488f249137d7bf5a73e0e518ee"
   },
   "bestiary/saddleburr_clinger": {
     "sha256": "95599b54445b06d91952e625470370e973cf41145d84e127319bec2d09230826",

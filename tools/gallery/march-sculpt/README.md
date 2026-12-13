@@ -1001,3 +1001,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Tarn Widow](../../../docs/animation/tarn-widow.gif) | tarnwidow.py | Head and Wheel |
 | [Mera Bolt](../../../docs/animation/mera-bolt.gif) | merabolt.py | Head and Jack |
+
+### The cart that never stopped
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Rut Hyena](../../../docs/animation/rut-hyena.gif) | ruthyena.py | Head and Wheel.1 |
+| [Kethran](../../../docs/animation/kethran.gif) | kethran.py | Head and Wheel |

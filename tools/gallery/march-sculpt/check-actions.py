@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "kethran": (109, 55, 91, 25, 102, 80),
+    "rut_hyena": (96, 28, 108, 26, 79, 68),
     "mera_bolt": (96, 36, 68, 21, 78, 63),
     "tarn_widow": (122, 42, 90, 26, 93, 81),
     "the_lord_of_the_minute": (111, 60, 98, 24, 103, 78),
@@ -364,6 +366,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "kethran",
+    "rut_hyena",
     "mera_bolt",
     "tarn_widow",
     "sava_quench",
@@ -1387,6 +1391,59 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "kethran":
+
+        def yoke_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        for i in range(4):
+            local = np.linalg.inv(yoke_track("Rider." + str(i))) @ yoke_track(
+                "RiderHead." + str(i)
+            )
+            assert np.abs(local[:, :3, :3] - local[0, :3, :3]).max() > 0.02
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.00001
+        wheel = yoke_track("Wheel")
+        spikes = []
+        for j in range(12):
+            a = 2 * np.pi * j / 12
+            x = 132 + np.sin(0.266) * 267 * np.sin(a) - 34 * np.cos(0.266)
+            y = 887 + 267 * np.cos(a)
+            d = 103 + np.cos(0.266) * 267 * np.sin(a) + 34 * np.sin(0.266)
+            point = np.array([(x - 400) / 535, -d / 535, (1154 - y) / 535, 1])
+            spikes.append(wheel @ np.linalg.inv(wheel[0]) @ point)
+        assert np.abs(np.min(np.array(spikes)[:, :, 2], axis=0)).max() < 0.0001
+        if name == "Attack":
+            assert np.linalg.norm(spikes[7][48, :3] - [0, -1.560, 0.499]) < 0.002
+            assert wheel[:, 1, 3].argmin() == 48
+
+    if actor == "rut_hyena":
+
+        def rut(k):
+            return np.array([f[k] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for label in ("Fore", "Hind"):
+                n = label + f".{s}"
+                chain = np.stack(
+                    [rut(k)[:, :3, 3] for k in ("Root", n, n + ".Lower", n + ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+                if name == "Attack":
+                    for i in range(2 if (s > 0) != (label == "Fore") else 6, 104, 8):
+                        assert np.ptp(chain[-1, i : i + 5], axis=0).max() < 1e-4
+            if name == "Attack":
+                rim = np.linalg.inv(rut(f"Ear.{s}")) @ rut(f"Wheel.{s}")
+                assert np.ptp(rim[:, :3, 3], axis=0).max() < 1e-4
+                assert np.ptp(rim[3:20, :3, :3], axis=0).max() > 1.85
+        if name == "Attack":
+            muzzle = rut("Muzzle")[:, :3, 3]
+            for f in (34, 71):
+                assert abs(muzzle[f, 0]) < 0.005 and abs(muzzle[f, 1] + 1.865) < 0.005
+                assert 0.89 < muzzle[f, 2] < 0.96
 
     if actor == "mera_bolt":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

@@ -175,7 +175,7 @@
       "Yield": 30
     }
   },
-  "7a6892c10470aecff35fa342c7c58f0648c1e01ba374924f733f4692629879b5": {
+  "afd85eaadc2b93d816c02e88226206e36009dc4ee89a7e308e368f320f67fa9e": {
     "key": "bestiary/cartshade_harrier",
     "frames": {
       "Idle": 94,
@@ -3442,6 +3442,17 @@
       "Yield": 69
     }
   },
+  "0efaf4fa34fdf789468cb9645a37481754fdfc2c1f44ea33f66c6759a6c1f05d": {
+    "key": "register/kethran",
+    "frames": {
+      "Idle": 109,
+      "Move": 55,
+      "Attack": 91,
+      "Hit": 25,
+      "Victory": 102,
+      "Yield": 80
+    }
+  },
   "a3f8ef83ee5d9b7297af6a8f2fce9218600bb44326163deb2a12716ac3369ecd": {
     "key": "register/knell_crab",
     "frames": {
@@ -3550,6 +3561,17 @@
       "Hit": 26,
       "Victory": 88,
       "Yield": 62
+    }
+  },
+  "c4aa4c352d313720fcf569559edffe64ee73c18479f5b121f5a6c9d59ea764c7": {
+    "key": "register/rut_hyena",
+    "frames": {
+      "Idle": 96,
+      "Move": 28,
+      "Attack": 108,
+      "Hit": 26,
+      "Victory": 79,
+      "Yield": 68
     }
   },
   "39c01a115c7dc250a7692d1c378349dc099333ca83cab2716b26053171ba6dc7": {
