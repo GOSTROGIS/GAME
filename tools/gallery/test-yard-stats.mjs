@@ -12,8 +12,8 @@ import {disciplines} from '../../site/fight/disciplines.mjs';
 import {progression, allocate, cost} from '../../site/fight/growth.mjs';
 
 test('Infirmary recruits spend the same ten ranks per challenge tier and share player growth',()=>{
-  const recruits=INFIRMARY_CAST.filter(actor=>actor.factionId!=='order_of_the_last_bed'&&legacyProfiles[actor.id]);
-  assert.equal(recruits.length,6);
+  const recruits=INFIRMARY_CAST.filter(actor=>actor.factionId!=='order_of_the_last_bed');
+  assert.equal(recruits.length,10);
   const builds=new Set();
   for(const {id,name} of recruits){
     const {opponentTraining,group}=legacyProfiles[id];
@@ -32,6 +32,17 @@ test('Infirmary recruits spend the same ten ranks per challenge tier and share p
     }
   }
   assert.equal(builds.size,recruits.length);
+});
+
+test('the Prince keeps humanoid skills and equipment beneath the halo',()=>{
+  const id='prince_thirteen_throats';
+  assert.equal(legacyProfiles[id].group,'bosses');
+  assert.equal(battleStats(id).anatomy,null);
+  assert.deepEqual(disciplines(id),['melee','ranged','magic']);
+  assert(!hasBeastVariants(id));
+  assert.equal(battleStats(id,{tier:4}).level,41);
+  const options={custom:true,controlled:true,growth:{strength:31,focus:42}};
+  assert.deepEqual(battleStats(id,options),battleStats('bell-warden',options));
 });
 
 test('the absent queue separates armour, regional hides and the trained Maw',()=>{

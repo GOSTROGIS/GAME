@@ -8,6 +8,11 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "prince_thirteen_throats": (120, 56, 104, 29, 108, 94),
+    "pellin_tin": (118, 48, 90, 26, 102, 84),
+    "ruun_mallow": (122, 42, 88, 26, 112, 86),
+    "elva_lehr": (108, 46, 90, 26, 100, 78),
+    "osric_pair": (117, 48, 88, 25, 106, 86),
     "tavi_spool": (96, 40, 82, 28, 92, 76),
     "ren_venn": (114, 44, 86, 24, 100, 82),
     "bram_kettle": (112, 48, 82, 23, 102, 79),
@@ -426,6 +431,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "prince_thirteen_throats",
+    "pellin_tin",
+    "ruun_mallow",
+    "elva_lehr",
+    "osric_pair",
     "tavi_spool",
     "ren_venn",
     "bram_kettle",
@@ -1545,6 +1555,148 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "prince_thirteen_throats":
+        assert {
+            f"{part}.{i}" for i in range(13) for part in ("Neck", "Vote", "Jaw")
+        } <= moving
+        if name == "Attack":
+
+            def vote_track(b):
+                return np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+            for side in (-1, 1):
+                foot = vote_track(f"Foot.{side}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert vote_track("Jaw.12")[55, 1, 3] < -1.31
+            assert (
+                vote_track("Jaw.12")[:, 1, 3].argmin() == 55
+                and abs(vote_track("Jaw.12")[55, 0, 3]) < 0.10
+            )
+
+    if actor == "pellin_tin":
+
+        def tin_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Cup"), ("Hand.1", "Pipette")]:
+            hold = np.linalg.inv(tin_track(hand)) @ tin_track(prop)
+            assert np.ptp(hold, axis=0).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = tin_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            for i in range(9):
+                j = i - 4
+                water = tin_track(f"Water.{i}")
+                assert abs(water[48 + abs(j), 1, 3] + 2.177 - abs(j) * 0.047) < 0.0001
+                assert abs(water[48 + abs(j), 0, 3] - 0.143 * j) < 0.0001
+            assert (
+                np.linalg.norm(tin_track("Water.4")[48, :3, 3] - [0, -2.177, 0.043])
+                < 0.001
+            )
+            ripple = tin_track("Ripple")
+            assert np.linalg.norm(ripple[51, :3, 3] - [0, -2.177, 0.007]) < 0.001
+            assert np.linalg.norm(ripple[51, :3, 0]) > 0.99
+            mug = np.linalg.inv(tin_track("Cup")) @ tin_track("Reservoir")
+            assert np.linalg.norm(mug[48, :3, 3] - mug[0, :3, 3]) > 0.13
+
+    if actor == "ruun_mallow":
+
+        def ruun_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            prop = f"Fan.{s}"
+            assert {
+                prop,
+                f"Ribbon.{s}",
+                f"Braid.{s}",
+                *[f"Quill.{s}.{i}" for i in range(7)],
+            } <= moving
+            hold = np.linalg.inv(ruun_track(f"Hand.{s}")) @ ruun_track(prop)
+            assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+            if name == "Attack":
+                foot = ruun_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                left, right = [ruun_track(f"Quill.{s}.{i}")[44, :3, 1] for i in [0, 6]]
+                assert np.dot(left, right) < 0.11
+        if name == "Attack":
+            assert ruun_track("Fan.1")[44, 1, 3] < -0.646
+            middle = ruun_track("Quill.1.3")
+            reach = middle[:, 1, 3] + 0.394 * middle[:, 1, 1]
+            assert int(np.argmin(reach)) in range(40, 45)
+            assert reach[42] < -1.39
+        if name == "Victory":
+            # Keep both sets of feather vanes clear when the arms rise.
+            tips = []
+            for s in (-1, 1):
+                tracks = [ruun_track(f"Quill.{s}.{i}") for i in range(7)]
+                tips.append(
+                    np.stack(
+                        [
+                            m[:, :3, 3] + (0.394 - 0.021 * abs(3 - i)) * m[:, :3, 1]
+                            for i, m in enumerate(tracks)
+                        ],
+                        axis=1,
+                    )
+                )
+            gap = np.linalg.norm(
+                tips[0][:, :, None, :] - tips[1][:, None, :, :], axis=3
+            )
+            assert gap.min() > 0.123
+
+    if actor == "elva_lehr":
+
+        def lehr_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Lens", "Sample", "Bubble", "Star.1", "Braid.-1", "Apron"} <= moving
+        for s, label in [(-1, "Sample"), (1, "Lens")]:
+            hand = lehr_track(f"Hand.{s}")
+            rel = np.linalg.inv(hand) @ lehr_track(label)
+            assert abs(rel[:, :3, 3] - rel[0, :3, 3]).max() < 0.0001
+            if name == "Attack":
+                foot = lehr_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        rim = lehr_track("Bubble")[:, :3, 3]
+        refract = np.linalg.norm(lehr_track("Prism")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert rim[:, 1].argmin() == 48 and abs(rim[48, 0]) < 0.025
+            assert rim[48, 1] < -1.386 and 1.598 < rim[48, 2] < 1.662
+            assert refract.argmax() == 48 and 15.99 < refract.max() < 16.01
+        else:
+            assert refract.max() < (9.01 if name == "Victory" else 1.01)
+        # The glass stays away from her face when she checks the flaw.
+        assert np.linalg.norm(lehr_track("Head")[:, :3, 3] - rim, axis=1).min() > 0.57
+
+    if actor == "osric_pair":
+        assert {
+            "Elm",
+            "Ash",
+            "Skirt.1",
+            "Queue",
+            "Tippet",
+            "Fringe.-1",
+            "Sprig.-1",
+            "Sprig.1",
+        } <= moving
+
+        def osric_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for s, prop in [(-1, "Ash"), (1, "Elm")]:
+            hold = np.linalg.inv(osric_track(f"Hand.{s}")) @ osric_track(prop)
+            assert abs(hold[:, :3, :] - hold[0, :3, :]).max() < 0.0001
+            if name == "Attack":
+                foot = osric_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                sprig = osric_track(f"Sprig.{s}")
+                assert (
+                    np.linalg.norm(sprig[43, :3, 0]) > 0.99
+                    and np.linalg.norm(sprig[0, :3, 0]) < 0.001
+                )
+                assert osric_track(prop)[:, 1, 3].argmin() == 45
+
     if actor == "tavi_spool":
         assert {
             "Winder",

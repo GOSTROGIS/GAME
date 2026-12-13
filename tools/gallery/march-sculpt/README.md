@@ -1211,3 +1211,13 @@ Use Blender with the destination GLB after `--`. The cast recipes read the corre
 * [Bram Kettle](../../../docs/animation/bram-kettle.gif) · `kettle.py` · Contact on frame 42.
 * [Ren Venn](../../../docs/animation/ren-venn.gif) · `renvenn.py` · Contact on frame 43.
 * [Tavi Spool](../../../docs/animation/tavi-spool.gif) · `tavi.py` · Contact on frame 43.
+
+### Two cups in the square
+
+Use Blender with the destination GLB after `--`. The four ward recruits use their portraits in `site/infirmary/`. The Prince uses the existing Charnel Court portrait at `assets/characters/npcs/charnel-princes/prince-thirteen-throats-v1.png`. Fit head gear to the first silver tick clockwise from the opening at the top of his halo. Check the six actions on the exported GLB and render all four views. The two joint receipts must reference the same SHA-256 digest.
+
+* [Osric Pair](../../../docs/animation/osric-pair.gif) · `osric.py` · Contact on frame 45.
+* [Elva Lehr](../../../docs/animation/elva-lehr.gif) · `elva.py` · Contact on frame 48.
+* [Ruun Mallow](../../../docs/animation/ruun-mallow.gif) · `mallow.py` · Contact on frame 42.
+* [Pellin Tin](../../../docs/animation/pellin-tin.gif) · `pellintin.py` · Contact on frame 48.
+* [The Prince of Thirteen Throats](../../../docs/animation/prince-thirteen-throats.gif) · `prince.py` · Contact on frame 55.

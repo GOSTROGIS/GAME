@@ -2056,6 +2056,17 @@
       "Yield": 55
     }
   },
+  "4b24b22acf1a2acc5ca42d0d8b8cd7df31209ea8fccc4d32826e14d60ad1e0ed": {
+    "key": "cast/elva_lehr",
+    "frames": {
+      "Idle": 108,
+      "Move": 46,
+      "Attack": 90,
+      "Hit": 26,
+      "Victory": 100,
+      "Yield": 78
+    }
+  },
   "e8b0e99e9f8c6b93dec79d13f0f874dc5d1ea8da46f4c10ab68bff38a6240418": {
     "key": "cast/enna_hake",
     "frames": {
@@ -2947,6 +2958,17 @@
       "Yield": 48
     }
   },
+  "25ceca57408c84a26a2abd63a19a00b663639056f8b393a39f357d03be5ae921": {
+    "key": "cast/osric_pair",
+    "frames": {
+      "Idle": 117,
+      "Move": 48,
+      "Attack": 88,
+      "Hit": 25,
+      "Victory": 106,
+      "Yield": 86
+    }
+  },
   "93df0cb4e521bd4ddf1a8f859dcf7a682487607164fb9173904400522a1576cc": {
     "key": "cast/otto_lint",
     "frames": {
@@ -2991,6 +3013,17 @@
       "Yield": 57
     }
   },
+  "8d6dbdeebf7fdd6849927957762efcc2c87cce4641fcd767c36500af77537274": {
+    "key": "cast/pellin_tin",
+    "frames": {
+      "Idle": 118,
+      "Move": 48,
+      "Attack": 90,
+      "Hit": 26,
+      "Victory": 102,
+      "Yield": 84
+    }
+  },
   "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4": {
     "key": "cast/perrin_lark",
     "frames": {
@@ -3022,6 +3055,17 @@
       "Hit": 19,
       "Victory": 70,
       "Yield": 54
+    }
+  },
+  "3c01314f93610b3d95e4a97778d07b9b4c6a49a295375763b11377bf2c770a5c": {
+    "key": "cast/prince_thirteen_throats",
+    "frames": {
+      "Idle": 120,
+      "Move": 56,
+      "Attack": 104,
+      "Hit": 29,
+      "Victory": 108,
+      "Yield": 94
     }
   },
   "30389b379eb88717bf4e5749c2b93c3dddcede06dd95f1b17b6f36d83c148d52": {
@@ -3121,6 +3165,17 @@
       "Hit": 20,
       "Victory": 78,
       "Yield": 58
+    }
+  },
+  "9e56169249750e9fb0bb88cb233a49eec71303b0c35a9fcd30f8c9828a7da555": {
+    "key": "cast/ruun_mallow",
+    "frames": {
+      "Idle": 122,
+      "Move": 42,
+      "Attack": 88,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 86
     }
   },
   "f3af3216e7a0b5ffc5397d8e1557fb3644e47233981bde9955b803b6beda20b5": {

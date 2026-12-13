@@ -99,7 +99,7 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
 }
 const expectedActors = [
   ...[...registerArt.keys()].filter(id=>actionReviews['register/'+id]).map(id=>'register/'+id),
-  ...wardCast.filter(x=>!saintIds.includes(x.id)&&actionReviews['cast/'+x.id]).map(x=>'cast/'+x.id),
+  ...wardCast.filter(x=>!saintIds.includes(x.id)).map(x=>'cast/'+x.id),
   ...ORIGINS.map(x=>'origins/'+x.id),
   ...[...uniqueCast,...saintIds,...marchCast.map(x=>x.id)].map(id=>'cast/'+id),
   ...[...BESTIARY,...frontierForms,...saintBeasts,...marchEnemies].map(x=>'bestiary/'+x.id)

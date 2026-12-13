@@ -870,6 +870,36 @@ export const legacyProfiles={
     move:[43,2.29,0,2.19,'The brass wheel turns in reverse. Step across the cloth road before the hem snaps taut.',.49],
     recovery:1.04
   },
+  osric_pair:{
+    group:'cast',name:'Osric Pair',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:2,resolve:1},
+    move:[45,2.39,0,2.26,'Osric separates the pair. Step aside before both sprigs flare.',.65],
+    recovery:1.03
+  },
+  elva_lehr:{
+    group:'cast',name:'Elva Lehr',region:'Hearthmere',
+    opponentTraining:{endurance:1,dexterity:3,resolve:2,focus:4},
+    move:[48, 2.49, 0, 2.14, 'The flawed glass rises into the light. Sidestep as the sunburst forms.', .56],
+    recovery:.98
+  },
+  ruun_mallow:{
+    group:'cast',name:'Ruun Mallow',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:3,focus:1},
+    move:[42,1.86,0,2.21,'The feathers open wide. Step across his path as the right hand sweeps inward.',.56],
+    recovery:.97
+  },
+  pellin_tin:{
+    group:'cast',name:'Pellin Tin',region:'Hearthmere',
+    opponentTraining:{vigor:3,endurance:1,dexterity:1,resolve:4,focus:1},
+    move:[48,2.85,0,2.13,'The cup tips forward. Leave the circle before the water hits the ground.',{radius:.673,engage:2.177}],
+    recovery:1.09
+  },
+  prince_thirteen_throats:{
+    group:'bosses',name:'The Prince of Thirteen Throats',
+    training:{vigor:2,endurance:1,strength:1,resolve:2,focus:4},
+    move:[55,2.46,0,3.91,'Twelve silver mouths draw breath. Step out of the gold lane when the circle tips.',.69],
+    recovery:1.12
+  },
   edris_fold:{
     group:'cast',name:'Edris Fold',region:'Hearthmere',
     opponentTraining:{vigor:1,dexterity:2,resolve:3,focus:4},

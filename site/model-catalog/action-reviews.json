@@ -2518,5 +2518,75 @@
       "combat": "e08d0cf16c3cf4d59c3c38d6c954e130c2669dada04d77b79a58930030b1bfc0"
     },
     "sheetSha256": "f1bea298a466fab962d45dc21902cc2c25635a1dda5a35beb5f785cd3f9cd8a3"
+  },
+  "cast/osric_pair": {
+    "sha256": "25ceca57408c84a26a2abd63a19a00b663639056f8b393a39f357d03be5ae921",
+    "portrait": "site/infirmary/osric_pair.webp",
+    "portraitSha256": "2e8209aa09d9473a61ecd43398fcad4a9c6953d44d84d4f12cb689a40e325577",
+    "silhouette": "The keeper holds two unclaimed clogs against his linen stole. One toe is worn through to the footbed. The intact elm shoe carries a branching inlay. He parts the shoes and presents both as shoots rise out of the cavities.",
+    "rear": "Loose flax-grey locks gather into a low tail over the scarf. A single copper-tipped sprig marks the frayed shoulder cape above a long, split grave coat.",
+    "views": {
+      "study": "bb432c3296d7dda3e9be73697373c14220227a2a5116eeb7082fafed0267c812",
+      "side": "1ad3b3ef19e3be90b7417896d1d1e7d7242cac6c8fbcfd9424e5ea58da47d3a3",
+      "rear": "1de090701e51a4886e76dd5a5b27568e778ae1b8cb1dbb4c5cb902be9bf58df2",
+      "combat": "dece3626e9aa23592197c3148853b8cd1196f13c3e3e60a34a5dd89e04b9b325"
+    },
+    "sheetSha256": "5ece1ac2c9ac2c3c56c0070d51d48aa278bae476e4b2bb465272ba03a7858753"
+  },
+  "cast/elva_lehr": {
+    "sha256": "4b24b22acf1a2acc5ca42d0d8b8cd7df31209ea8fccc4d32826e14d60ad1e0ed",
+    "portrait": "site/infirmary/elva_lehr.webp",
+    "portraitSha256": "95f702db37588501eb81d5329657fd7455ad020fdafe1f414aec17072cbe23c0",
+    "silhouette": "A cracked amber visor rests on her brow above a split, scorched collar. The annealer carries a clean disc and a flawed globe. A trapped bubble catches the light as she brings the globe forward.",
+    "rear": "Paired ash-blonde plaits fall between the crossed straps of her kiln apron. Fine gold stars hang from the temples. A split linen train carries burn marks along both edges.",
+    "views": {
+      "study": "8613a913f954c092f4cb3d65901c19d01bcaa3af50026bdd46a515dad84d7195",
+      "side": "dd12ae3b1c631b33514c56bfc5cb4ece035b37ffa4604890ac3ed1d2f8330c5e",
+      "rear": "46b8f211b8b8997b2da801e15db69e071d8dfa0f95506e162aa635f429f42995",
+      "combat": "2573187b86f8fadc6a4145d77e61d709f99e30f0eb3199d7817daf6253dce15f"
+    },
+    "sheetSha256": "bbda300bd8bf914eadb1422aade005480ff12a98eac0f146f5f2a50588742e23"
+  },
+  "cast/ruun_mallow": {
+    "sha256": "9e56169249750e9fb0bb88cb233a49eec71303b0c35a9fcd30f8c9828a7da555",
+    "portrait": "site/infirmary/ruun_mallow.webp",
+    "portraitSha256": "f50cd16f1123d4ddb2c7e333b7b5ae97a07796d31dc7d996f3dedacbf8d844de",
+    "silhouette": "Pale forked antlers frame dark braids, copper cuffs and a healed score beneath the left eye. Each bobbin carries seven separately hinged pearl feathers. Ruun wears the empty nursery wrap over a quilted plum coat.",
+    "rear": "Both spare sleeves swing free behind the mantle. Embroidered branches cross the oatmeal binding below the curls. A split hem lets the back foot shift without hauling the coat.",
+    "views": {
+      "study": "ebcbf2bdc68f16130bac93ccc16c93cef04ecfba32e6517944ac2cdde4d32c62",
+      "side": "ca6b1ff2aa209f1c3e779038995c76aacea19f37b8477035f5f83464c6f3fc54",
+      "rear": "c5b4dc7eaccb97ca83be9bbe1a985a6c551fa3b9e10a9087a2338c84a1827408",
+      "combat": "d1f51cab6f7ebbdc571b68ec5dcb8d3516e51b9fbffc32f716b641ae5eec17b9"
+    },
+    "sheetSha256": "3240dd6eae3e694bc9f423227683f49c37a4aa9e18defd42ea4f7109bac1ab13"
+  },
+  "cast/pellin_tin": {
+    "sha256": "8d6dbdeebf7fdd6849927957762efcc2c87cce4641fcd767c36500af77537274",
+    "portrait": "site/infirmary/pellin_tin.webp",
+    "portraitSha256": "5b580cec6de86dc0eb0e003354629e6eff06c302153292aba0d8039d21e3c72b",
+    "silhouette": "Silver curls frame a sun-freckled face. The water taster carries a dented tin mug and a narrow dropper. A sample tube hangs from the high collar.",
+    "rear": "The two pump straps cross at a round brass seal behind her shoulders. Four assay tags hang from the belt over a worn, double-stitched hem.",
+    "views": {
+      "study": "3d6f3e6e9e11ecd05e293542eced565e4bf7c6ba16774e5d266f62cb3bf497fa",
+      "side": "f55215f5fa3a71e59247b649ec897b972ab5a82c77185db76290db88e6275148",
+      "rear": "5a8ef764d4ff27793874dc92c9636c157573830546726cdd2e15283d6a4c3cc3",
+      "combat": "e1c2c9f29f659b93601caf8a589c91b0fb1a0ba28f14a8b06bbae2e9b3c11c26"
+    },
+    "sheetSha256": "9f3e8b7ca1c87461a9772997489866d190f3f6340566d2fa61b64e20ec84b520"
+  },
+  "cast/prince_thirteen_throats": {
+    "sha256": "3c01314f93610b3d95e4a97778d07b9b4c6a49a295375763b11377bf2c770a5c",
+    "portrait": "assets/characters/npcs/charnel-princes/prince-thirteen-throats-v1.png",
+    "portraitSha256": "666167e20725e8aa044971cb59cb9fd9f7f0ccbe40ff40e2d87dc83b0c959010",
+    "silhouette": "A black halo split at noon and six frames the absent head. Twelve stolen voices curl forward on silver collars. The thirteenth, taken from the vanished sun, votes in gold.",
+    "rear": "An exposed vertebral ladder runs inside a double arch. Gold ridges taper down the eight fluted train panels over the trailing black velvet.",
+    "views": {
+      "study": "caf46ef3621caa720c9cc529518e6e54b97471e60fd30971a857072e346c3a04",
+      "side": "34a3e02723d1883842ecdfe9bc38c5d086e5e1ab569e5ba0ae254d467c91cffe",
+      "rear": "eebdc1bc8bf871264a57f76b7fb112f597e90eb7da92ee9b70b7426f6d3e2029",
+      "combat": "ecac04459e0d9a9fde5c93f06a95a471f79edf47e8e7ea0dab92822892682441"
+    },
+    "sheetSha256": "44560117b0f3c3af7b248d7f4d3d88eca186da75c1562daec3e1342589be433a"
   }
 }

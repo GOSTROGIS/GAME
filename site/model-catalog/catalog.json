@@ -1,5 +1,5 @@
 {
-  "revision": "2315b03dc5595ab7d3ff11ae84451fc1fffe536c",
+  "revision": "395f75636b1ebe820f3523b4ee8e653cba289621",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -607,14 +607,14 @@
       }
     },
     "cast/prince_thirteen_throats": {
-      "model": "work/actor-drafts/cast/prince_thirteen_throats/prince-thirteen-throats-authored.glb",
-      "sha256": "2e798f5675ac4ade150dd7c77eaf7a69e0b63df3c650d218b230a7ac1d264a23",
-      "bytes": 5438284,
+      "model": "work/actor-drafts/cast/prince_thirteen_throats/courtyard/model.glb",
+      "sha256": "3c01314f93610b3d95e4a97778d07b9b4c6a49a295375763b11377bf2c770a5c",
+      "bytes": 13100608,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "395f75636b1ebe820f3523b4ee8e653cba289621",
+        "timestamp": 1797204985
       }
     },
     "cast/wound_scribe_keth": {
@@ -7655,6 +7655,50 @@
       "studio": {
         "commit": "2315b03dc5595ab7d3ff11ae84451fc1fffe536c",
         "timestamp": 1797204409
+      }
+    },
+    "cast/osric_pair": {
+      "model": "work/actor-drafts/cast/osric_pair/courtyard/model.glb",
+      "sha256": "25ceca57408c84a26a2abd63a19a00b663639056f8b393a39f357d03be5ae921",
+      "bytes": 16907108,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "395f75636b1ebe820f3523b4ee8e653cba289621",
+        "timestamp": 1797204985
+      }
+    },
+    "cast/elva_lehr": {
+      "model": "work/actor-drafts/cast/elva_lehr/courtyard/model.glb",
+      "sha256": "4b24b22acf1a2acc5ca42d0d8b8cd7df31209ea8fccc4d32826e14d60ad1e0ed",
+      "bytes": 10408680,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "395f75636b1ebe820f3523b4ee8e653cba289621",
+        "timestamp": 1797204985
+      }
+    },
+    "cast/ruun_mallow": {
+      "model": "work/actor-drafts/cast/ruun_mallow/courtyard/model.glb",
+      "sha256": "9e56169249750e9fb0bb88cb233a49eec71303b0c35a9fcd30f8c9828a7da555",
+      "bytes": 16802876,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "395f75636b1ebe820f3523b4ee8e653cba289621",
+        "timestamp": 1797204985
+      }
+    },
+    "cast/pellin_tin": {
+      "model": "work/actor-drafts/cast/pellin_tin/courtyard/model.glb",
+      "sha256": "8d6dbdeebf7fdd6849927957762efcc2c87cce4641fcd767c36500af77537274",
+      "bytes": 12822548,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "395f75636b1ebe820f3523b4ee8e653cba289621",
+        "timestamp": 1797204985
       }
     }
   }

@@ -3325,6 +3325,81 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "osric_pair":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.056), 2.306),
+                    (1.454, 0.047, (0, -0.053, 1.056), 2.306),
+                    (3.14, 0.037, (0, -0.053, 1.056), 2.306),
+                    (0.548, 0.151, (0, -0.053, 1.056), 2.306),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "elva_lehr":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.085), 2.457),
+                    (1.454, 0.047, (0, -0.053, 1.085), 2.457),
+                    (3.14, 0.037, (0, -0.053, 1.085), 2.457),
+                    (-0.513, 0.174, (0, -0.053, 1.085), 2.457),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "ruun_mallow":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.096, 1.094), 2.525),
+                    (1.431, 0.064, (0, -0.096, 1.094), 2.525),
+                    (3.14, 0.037, (0, -0.096, 1.094), 2.525),
+                    (-0.617, 0.141, (0, -0.096, 1.094), 2.525),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pellin_tin":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.056), 2.42),
+                    (1.454, 0.047, (0, -0.053, 1.056), 2.42),
+                    (3.14, 0.037, (0, -0.053, 1.056), 2.42),
+                    (0.548, 0.151, (0, -0.053, 1.056), 2.42),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "prince_thirteen_throats":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.928), 4.48),
+                    (1.454, 0.047, (0, -0.053, 1.928), 4.48),
+                    (3.14, 0.037, (0, -0.053, 1.928), 4.48),
+                    (-0.71, 0.153, (0, -0.053, 1.928), 4.48),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

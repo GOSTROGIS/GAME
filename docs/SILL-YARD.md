@@ -940,6 +940,50 @@ Tavi laid the wax against a road she had drawn for the hospice. The cut went all
 
 The brass wheel turns in reverse. Step across the cloth road before the hem snaps taut. Contact falls on frame 43 at 24 fps.
 
+## Two cups in the square
+
+[The second beat](#the-second-beat) follows a water carrier through the hospice. Four witnesses saw him come home. The Prince heard the bell.
+
+### Osric Pair
+
+[Strike](animation/osric-pair.gif) · [Four views](../site/model-catalog/views/cast-osric_pair.webp) · [Face study](osric-pair-face.jpg)
+
+The kitchen boy left two deep prints by the grave cart. Osric knew the soles. He had laced those shoes on a body the week before. When a woman came to collect them he asked Sera to hold the cart until he could see the feet beneath the blanket.
+
+Osric separates the pair. Step aside before both sprigs flare. Contact falls on frame 45 at 24 fps.
+
+### Elva Lehr
+
+[Strike](animation/elva-lehr.gif) · [Four views](../site/model-catalog/views/cast-elva_lehr.webp) · [Face study](elva-lehr-face.jpg)
+
+Through Elva’s clear lens, the feet under the cloth looked whole. Through the bubble in her rejected lens, old scars drifted across them like writing. She left both lenses with Orr. A scar he remembered from childhood had just appeared on the wrong palm.
+
+The flawed glass rises into the light. Sidestep as the sunburst forms. Contact falls on frame 48 at 24 fps.
+
+### Ruun Mallow
+
+[Strike](animation/ruun-mallow.gif) · [Four views](../site/model-catalog/views/cast-ruun_mallow.webp) · [Face study](ruun-mallow-face.jpg)
+
+Ruun cut a viewing hole in the quilt so the child could look through the flawed glass. Under each new pinion lay a narrow scar. The child still wanted to see the physician. Mother Nacre sat beside the bed while Ruun sewed two more openings and waited for an answer.
+
+The feathers open wide. Step across his path as the right hand sweeps inward. Contact falls on frame 42 at 24 fps.
+
+### Pellin Tin
+
+[Strike](animation/pellin-tin.gif) · [Four views](../site/model-catalog/views/cast-pellin_tin.webp) · [Face study](pellin-tin-face.jpg)
+
+Pellin brought the kitchen boy’s water to the square. She filled one cup from his pail, another from the cistern she had kept for her wife. The readings matched. She wrote her name beside the second source and drank from both cups. Across the square, Iven opened his hand.
+
+The cup tips forward. Leave the circle before the water hits the ground. Contact falls on frame 48 at 24 fps.
+
+### The Prince of Thirteen Throats
+
+[Strike](animation/prince-thirteen-throats.gif) · [Four views](../site/model-catalog/views/cast-prince_thirteen_throats.webp) · [Face study](prince-thirteen-throats-face.jpg)
+
+The bell struck once. Thirteen mouths answered from inside the bronze. Twelve wanted to know who had given Iven leave to speak for his brother. The last pronounced a name. Elva knew it at once. Every bubble she had ever blown into a lens held a little of that sound.
+
+Twelve silver mouths draw breath. Step out of the gold lane when the circle tips. Contact falls on frame 55 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

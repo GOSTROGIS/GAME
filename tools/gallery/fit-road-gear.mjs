@@ -50,6 +50,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Fasten the stud to the first silver tick clockwise from the halo split.
+  prince_thirteen_throats:{Head:[.176,.421,.48]},
   merrit_knoxall:{Head:[.34,.48,.08]},
   ludo_quay:{Head:[.081,.146,.325]},
   elior_thimble:{Head:[.173,.475,.135]},
