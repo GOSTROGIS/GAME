@@ -44593,6 +44593,42 @@
     "work/actor-drafts/cast/alda_rime/courtyard/submission.json": {
       "bytes": 799,
       "sha256": "a208fd3d2f9e336b38d19f2c83cc3ce9d79bd236b83517c886a16b05de6f651b"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/model.glb": {
+      "bytes": 7712792,
+      "sha256": "799a61f7049b9913f9e53e34f2ad991b504ef15b8a91c31f718ad545b3690bff"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/review.json": {
+      "bytes": 329,
+      "sha256": "d1b520f256824eda6d28a21523a5b7cb30fc8af95bd2f9953fdde4c20a0839d4"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "e05fcc22615c817b3734cdaeb3813bc56d160a64043f020f0093d8327fd7d08b"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/clips.json": {
+      "bytes": 741,
+      "sha256": "0e0e23704f22d9d38d4fd583ca3ee4cca797550dbfcb52f28f3feebb704d9e30"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/front.webp": {
+      "bytes": 101512,
+      "sha256": "e4424b4b2d32bb64c72d0977eff33ddcb2b59c6be42d6437e42b49130b77d40d"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/side.webp": {
+      "bytes": 67772,
+      "sha256": "176efe0ea92f0cb4df6c237dac20dff18e44c46f6302a129e3d6bef529ecf1e8"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/rear.webp": {
+      "bytes": 91436,
+      "sha256": "82d6057e78a12e5c7733bf3c33f05c8c7e61c2136d9e87ce59f40a9520738562"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/combat.webp": {
+      "bytes": 89246,
+      "sha256": "ee57c314166ad3bed1faa5919965b523cc320138a30ec9aea04feb93d2781733"
+    },
+    "work/actor-drafts/bestiary/oathstone_boar/courtyard/submission.json": {
+      "bytes": 801,
+      "sha256": "1b07f08da8024ffecb2d7638ce45e0d73ef25ba74606fa28bbe9620063723bf2"
     }
   }
 }
