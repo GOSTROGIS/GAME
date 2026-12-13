@@ -1,0 +1,50 @@
+{
+  "sha256": "8c8a2aec5087503f33b95555b48f8c4c0826e60f0cdf021f856a8bae3b84a656",
+  "joint": "Fan1",
+  "stats": {
+    "Attack": [
+      12948,
+      15622,
+      13226,
+      2157
+    ],
+    "Hit": [
+      13130,
+      12929,
+      10126,
+      240
+    ],
+    "Idle": [
+      8747,
+      9624,
+      8911,
+      8253
+    ],
+    "Move": [
+      10735,
+      10718,
+      11176,
+      12209
+    ],
+    "Victory": [
+      12334,
+      14399,
+      14467,
+      10467
+    ],
+    "Yield": [
+      11507,
+      13516,
+      14373,
+      14702
+    ]
+  },
+  "bones": 69,
+  "meshes": 21,
+  "sampledVertices": 68762,
+  "movedVertices": 18932,
+  "peakTravelInModelDiagonals": 0.11071122196594882,
+  "changedPixels": 6758,
+  "modelPixels": 13087,
+  "animationClips": 6
+}

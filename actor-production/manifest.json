@@ -45493,6 +45493,42 @@
     "work/actor-drafts/register/heth_ninefingers/courtyard/submission.json": {
       "bytes": 746,
       "sha256": "44c4caabd3b54de7ffd17e69a34efbd404f2a7e5f24dd5ae1580390b156fc892"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/model.glb": {
+      "bytes": 13289776,
+      "sha256": "8c8a2aec5087503f33b95555b48f8c4c0826e60f0cdf021f856a8bae3b84a656"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/review.json": {
+      "bytes": 306,
+      "sha256": "6929f06f04a07e191b3af511868df1eb3da4d971c3724086c19ca7bcc4c66543"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "fa0ba0623ab9dd415c7f003d8d11dd13f1cf5bc6e4a01633e72292fd67eaad8f"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/clips.json": {
+      "bytes": 759,
+      "sha256": "2fb16f9092b40f739428eaf6ba7449c97b4e47206ad231e8bd814e08be7ee4ab"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/front.webp": {
+      "bytes": 152078,
+      "sha256": "5cc61bed106b74cc58ac55cabac922e80281cf6f7b6d7cc782fb5a43b92163fc"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/side.webp": {
+      "bytes": 87008,
+      "sha256": "b181ac238c03ac2fc54401076a1cbd6f348f618e284d867b1e28b89271a42268"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/rear.webp": {
+      "bytes": 113372,
+      "sha256": "ed804cd3c031ae3d71b9f9a191bb654e77bc92672926fcf8ac387eb01d7b8559"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/combat.webp": {
+      "bytes": 116014,
+      "sha256": "a53ee56c76c5bdf2290bfd0577d6baa9de8f1401c481608fff4a145c78c39e5f"
+    },
+    "work/actor-drafts/register/gallows_peacock/courtyard/submission.json": {
+      "bytes": 777,
+      "sha256": "d967cc63d8d113d85dccd69899ffb3c9ffb9c826075ab80e18be5265687ca8b8"
     }
   }
 }
