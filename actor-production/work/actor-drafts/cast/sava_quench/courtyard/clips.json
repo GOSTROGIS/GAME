@@ -1,0 +1,50 @@
+{
+  "sha256": "18099126565198cfcd6cd7f732a9199474cf18d2af4137a5603572e272835b3e",
+  "joint": "Basket",
+  "stats": {
+    "Attack": [
+      12684,
+      15590,
+      16208,
+      9275
+    ],
+    "Hit": [
+      12442,
+      12257,
+      10718,
+      5220
+    ],
+    "Idle": [
+      9751,
+      7582,
+      8351,
+      8303
+    ],
+    "Move": [
+      12659,
+      11816,
+      11739,
+      11564
+    ],
+    "Victory": [
+      10228,
+      11312,
+      10225,
+      5220
+    ],
+    "Yield": [
+      12054,
+      14739,
+      15892,
+      15914
+    ]
+  },
+  "bones": 46,
+  "meshes": 5,
+  "sampledVertices": 21512,
+  "movedVertices": 891,
+  "peakTravelInModelDiagonals": 0.020339523229055276,
+  "changedPixels": 1016,
+  "modelPixels": 13337,
+  "animationClips": 6
+}
