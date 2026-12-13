@@ -461,6 +461,17 @@ export const legacyProfiles={
     move:[38, 2.73, 0, 2.14, 'The loom tilts and the warp pulls tight. Dodge the woven bird as it leaves the star.', .46],
     recovery:1.06
   },
+  snow_bellwether:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Snow Bellwether',region:'Hearthmere',
+    move:[49, 3.40, 0, 2.18, 'Watch the middle legs kneel. Move behind the hind pair before the bell sheds its ice.', .63],
+    recovery:.66
+  },
+  orrabas:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Orrabas',region:'Hearthmere',
+    training:{vigor:2,endurance:2,strength:3,resolve:2,focus:1},
+    move:[57, 2.68, 0, 3.42, 'Both knuckles plant. Leave the path of the ring as his skull dips.', .80],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

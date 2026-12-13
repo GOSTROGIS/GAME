@@ -938,3 +938,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Ysra Pell](../../../docs/animation/ysra-pell.gif) | ysra.py | Head and Sedge.5 |
 | [Nima Reed](../../../docs/animation/nima-reed.gif) | nimareed.py | Head and Wren |
+
+### Lost sheep
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Snow Bellwether](../../../docs/animation/snow-bellwether.gif) | bellwether.py | Head and Bell |
+| [Orrabas](../../../docs/animation/orrabas.gif) | orrabas.py | Head and Halo |

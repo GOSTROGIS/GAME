@@ -703,6 +703,40 @@ export const fittings=new Map([
       {id:'cage',name:'Voice jars',hp:5,damage:6,speed:-0.118,weight:12}
     ]}
   ]}],
+  ['nabroth',{name:'Nabroth',file:'nabroth-gear.glb',center:[0,1.92,.246],span:2.26,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'plain',name:'Tarred brow'},
+      {id:'plumes',name:'Oak leaves',hp:6,speed:0.12,weight:4},
+      {id:'daywheel',name:'Fare crown',hp:-4,damage:5,speed:-0.06,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'unfastened',name:'Salt cloak'},
+      {id:'silkmoth',name:'Oar blades',hp:-6,speed:0.27,weight:7},
+      {id:'pavise',name:'Ferry rails',hp:23,speed:-0.21,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'unsealed',name:'Sleeves'},
+      {id:'waxseal',name:'Acorn seals',damage:2,speed:0.05,weight:4},
+      {id:'tideclock',name:'Toll purses',damage:6,speed:-0.12,weight:12}
+    ]}
+  ]}],
+  ['orrabas',{name:'Orrabas',file:'orrabas-gear.glb',center:[0,1.51,.336],span:2.44,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Ram horns'},
+      {id:'cord',name:'Shepherd cords',hp:5,damage:1,speed:0.123,weight:4},
+      {id:'crook',name:'Horn crooks',hp:13,damage:2,speed:-0.104,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Matted fleece'},
+      {id:'frost',name:'Ice combs',hp:8,speed:0.114,weight:7},
+      {id:'knell',name:'Fold bells',hp:22,damage:1,speed:-0.174,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bare wrists'},
+      {id:'knot',name:'Wool knots',hp:2,damage:3,speed:0.064,weight:4},
+      {id:'name',name:'Name plates',hp:5,damage:6,speed:-0.139,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

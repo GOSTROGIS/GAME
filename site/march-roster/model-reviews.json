@@ -2080,17 +2080,17 @@
     "sheetSha256": "e52a8a3ae486b7029b5708001d7248814ccd176a5b4e60dcc9a5eb721bbd8c32"
   },
   "cast/ludo_quay": {
-    "sha256": "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad",
+    "sha256": "91adb6ff78f5bd536acd4b00b7481e237db00d85e73690925e0c6c42d5e701b8",
     "portraitSha256": "0b8e3052776c9b457526990f14dfa277baeffa9916996342f33d02712ab65b38",
-    "silhouette": "Five hinged keys hang from the ring. A turn of the key lets the letters loose on 29.",
-    "rear": "The leather strap carries nine stamped tags that kick up on the turn.",
+    "silhouette": "A crooked cap frames the brow above a broken moustache.",
+    "rear": "Stitched storm flaps cover the shoulders beneath the raised cap.",
     "views": {
-      "study": "e527e6974021138121bbb779fcd9390d72e88ab84ec61a03d016fcfa70285472",
-      "side": "c28338a8816944e785868ea8edeaaedf5c244200316967cc830b3984c48e7c2b",
-      "rear": "636485029c1fced07c8f2cfc2eba581f28fcf11c1e1843998bef80fe753f0df0",
-      "combat": "367ebb1334bcbd34bc0e03d8d83a6449405f5335e75ba58fc7107aa801ecfe19"
+      "study": "061fa8db3e6bf9ef2e06aa5f92c422235da0074d1bd5a754921cf2aea94e495e",
+      "side": "83300a3c8604ec3434877229554f63925069446dbef3a3fbea4825c8f4334ce2",
+      "rear": "332b484ba664c6d0bcbae54c771e761e97db35303a3124ef92a75fd26cdfdca6",
+      "combat": "4547eaa948f9c2cb9ea46f843dfd62d431c28f79abdc11503f672a6831bbb7df"
     },
-    "sheetSha256": "61e241aff4135de50da34059053aa962400ec5c1fbf93e0216f330af66fc9d4e"
+    "sheetSha256": "67990da7b091c1708f274f950339d7b8377ed002a955dbd794de0593edf3d1ff"
   },
   "cast/tess_drail": {
     "sha256": "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4",

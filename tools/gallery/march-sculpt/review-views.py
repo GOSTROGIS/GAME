@@ -2123,6 +2123,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "snow_bellwether":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.303, 0.0735, (0, -0.091, 1.021), 2.36),
+                    (1.4665, 0.1482, (0, -0.064, 1.008), 3.28),
+                    (2.5603, 0.258, (0, -0.064, 1.008), 3.19),
+                    (-0.5414, 0.2551, (0, -0.087, 0.999), 3.17),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "orrabas":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.128, 0.097, (0, 0.021, 1.11), 2.63),
+                    (-1.451, 0.097, (0, 0.021, 1.11), 2.63),
+                    (3.332, 0.097, (0, 0.021, 1.11), 2.63),
+                    (-0.584, 0.153, (0, 0.021, 1.11), 2.63),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

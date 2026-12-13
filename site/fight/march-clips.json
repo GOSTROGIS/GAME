@@ -2320,7 +2320,7 @@
       "Yield": 54
     }
   },
-  "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad": {
+  "91adb6ff78f5bd536acd4b00b7481e237db00d85e73690925e0c6c42d5e701b8": {
     "key": "cast/ludo_quay",
     "frames": {
       "Idle": 96,
@@ -3387,6 +3387,17 @@
       "Yield": 64
     }
   },
+  "2913299017a2ad0fa0134853cef646a083b3e5e76a7fd1235656083007a4bf48": {
+    "key": "register/orrabas",
+    "frames": {
+      "Idle": 98,
+      "Move": 56,
+      "Attack": 95,
+      "Hit": 25,
+      "Victory": 106,
+      "Yield": 81
+    }
+  },
   "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe": {
     "key": "register/rasp_snail",
     "frames": {
@@ -3429,6 +3440,17 @@
       "Hit": 22,
       "Victory": 94,
       "Yield": 76
+    }
+  },
+  "f8dc38731dd79bd312c2363c7b583fb8e1057854deeeedb7175ae37311ba3dc3": {
+    "key": "register/snow_bellwether",
+    "frames": {
+      "Idle": 108,
+      "Move": 42,
+      "Attack": 92,
+      "Hit": 26,
+      "Victory": 90,
+      "Yield": 81
     }
   },
   "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8": {

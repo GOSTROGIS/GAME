@@ -316,6 +316,18 @@ Nima ties a loose knot in each charm so the wren can fly home. Only one jar has 
 
 ![Nima Reed in both sets from the front and back, attacking and moving](nimar-gear.jpg)
 
+### [Nabroth](https://gostrogis.github.io/GAME/fight/?player=nabroth&opponent=knucklelatch)
+
+Every purse on the ferry is heavy except the one reserved for Iolan’s acorn. The oak leaves, oar blades and acorn seals add 2 damage at 15 load. The crown, rails and purses add 19 health and 11 damage at 44 load. His earlier travelling outfits retain the same bonuses and saved choices.
+
+![Nabroth in both sets from the front and back, attacking and moving](nabroth-gear.jpg)
+
+### [Orrabas](https://gostrogis.github.io/GAME/fight/?player=orrabas&opponent=knucklelatch)
+
+Dane can still hear his flock in the bells. When Orrabas turns his wrist to ring them, a different shepherd’s name appears on each plate. The cords, combs and knots add 15 health and 4 damage at 15 load. The crooks, bells and plates weigh 46.
+
+![Orrabas in both sets from the front and back, attacking and moving](orrabas-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

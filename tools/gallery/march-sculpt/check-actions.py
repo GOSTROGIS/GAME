@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "orrabas": (98, 56, 95, 25, 106, 81),
+    "snow_bellwether": (108, 42, 92, 26, 90, 81),
     "nima_reed": (91, 34, 66, 21, 79, 60),
     "ysra_pell": (106, 40, 78, 24, 84, 70),
     "dol_veyra": (112, 44, 92, 22, 96, 80),
@@ -346,6 +348,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "orrabas",
+    "snow_bellwether",
     "nima_reed",
     "ysra_pell",
     "dol_veyra",
@@ -1342,6 +1346,73 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "orrabas":
+
+        def fold_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        # The septum pivot follows the head even when the halo flings out.
+        halo = fold_track("Halo")
+        joint = np.linalg.inv(fold_track("Head")) @ halo
+        assert np.abs(joint[:, :3, 3] - joint[0, :3, 3]).max() < 0.00001
+        for suffix in (".-1", ".1"):
+            hand = fold_track("Hand" + suffix)
+            foot = fold_track("Foot" + suffix)
+            assert hand[:, 2, 3].min() >= hand[0, 2, 3] - 0.00001
+            assert foot[:, 2, 3].min() >= foot[0, 2, 3] - 0.00001
+            if name == "Move":
+                assert hand[:, 2, 3].max() > hand[0, 2, 3] + 0.1
+                assert foot[:, 2, 3].max() > foot[0, 2, 3] + 0.07
+            if name == "Attack":
+                assert hand[41, 2, 3] > hand[0, 2, 3] + 0.18
+                assert abs(hand[57, 2, 3] - hand[0, 2, 3]) < 0.00001
+        if name == "Attack":
+            fang = halo @ np.linalg.inv(halo[0]) @ np.array([0.092, -0.87136, 1.082, 1])
+            assert np.argmin(fang[:, 1]) == 57
+            assert np.linalg.norm(fang[57, :3] - [0.043, -1.507, 1.152]) < 0.004
+
+    if actor == "snow_bellwether":
+
+        def flock(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for label in ("Fore", "Middle", "Hind"):
+                n = f"{label}.{s}"
+                chain = np.stack(
+                    [flock(k)[:, :3, 3] for k in ("Root", n, n + ".Lower", n + ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+                if name == "Attack":
+                    if label == "Middle":
+                        assert chain[2, 23:32, 2].max() < 0.15
+                    else:
+                        assert np.ptp(chain[3], axis=0).max() < 1e-4
+                    voice = np.linalg.inv(flock("Witness." + n)) @ flock("Voice." + n)
+                    assert np.ptp(voice[:, :3, :3], axis=0).max() > 0.2
+        bell = flock("Bell")
+        clapper = np.linalg.inv(bell) @ flock("Clapper")
+        assert np.ptp(clapper[:, :3, 3], axis=0).max() < 1e-4
+        for j in range(15):
+            flake = flock(f"Floe.{j}")
+            size = np.linalg.norm(flake[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert (
+                    size[:38].max() < 0.001
+                    and size[49] > 0.999
+                    and size[58:].max() < 0.001
+                )
+                if j == 7:
+                    assert abs(flake[49, 1, 3] + 2.48) < 0.001
+            else:
+                assert size.max() < 0.001
+        if name == "Attack":
+            rim = (bell @ np.linalg.inv(bell[0]) @ [0, -1.128, 0.778, 1])[:, 1]
+            assert rim[23] > -1.13 and rim[44] < -1.66
 
     if actor == "nima_reed":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

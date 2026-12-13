@@ -1,5 +1,5 @@
 {
-  "revision": "4b9c316a08e66d716af08750dda579e95665e079",
+  "revision": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -6165,15 +6165,14 @@
     },
     "cast/ludo_quay": {
       "model": "work/actor-drafts/cast/ludo_quay/ludo-quay.glb",
-      "bytes": 7555236,
-      "sha256": "9bd2f3d2b23c61d4870766673b8284a680c49a6bfe81405a4bfbeda55b87c9ad",
+      "bytes": 8469844,
+      "sha256": "91adb6ff78f5bd536acd4b00b7481e237db00d85e73690925e0c6c42d5e701b8",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "7a30ade90e6381c2f8ce83730e3172ca63b447a8",
-        "timestamp": 1797108910
-      },
-      "archiveRevision": "7a30ade90e6381c2f8ce83730e3172ca63b447a8"
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
+      }
     },
     "cast/tess_drail": {
       "model": "work/actor-drafts/cast/tess_drail/tess-drail.glb",
@@ -7148,6 +7147,28 @@
       "studio": {
         "commit": "4b9c316a08e66d716af08750dda579e95665e079",
         "timestamp": 1797133455
+      }
+    },
+    "register/snow_bellwether": {
+      "model": "work/actor-drafts/register/snow_bellwether/courtyard/model.glb",
+      "sha256": "f8dc38731dd79bd312c2363c7b583fb8e1057854deeeedb7175ae37311ba3dc3",
+      "bytes": 13542788,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
+      }
+    },
+    "register/orrabas": {
+      "model": "work/actor-drafts/register/orrabas/courtyard/model.glb",
+      "sha256": "2913299017a2ad0fa0134853cef646a083b3e5e76a7fd1235656083007a4bf48",
+      "bytes": 14744512,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
       }
     }
   }

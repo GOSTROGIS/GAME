@@ -516,6 +516,35 @@ for s in (-1, 1):
         "Turned collar", collar, 27, 13, front, lambda u, v: (258 + 8 * u, 142 + 44 * v)
     )
     b.tube("Facing", lambda t: collar(t, 1), lambda t: 0.007, leather, 34)
+
+    # Rolled wool yokes slope down onto the gathered sleeve.
+    # A heavy piped lip and staggered tacks break the straight shoulder.
+    def yoke(u, v):
+        a = pi * (u - 0.5)
+        fold = sin(12 * a + v * 3) * 0.005 + cos(8 * a - v * 4) * 0.007
+        return V(
+            (
+                s * (0.111 + (0.045 + 0.164 * v) * cos(a) + fold * v),
+                -0.012 + (0.119 + 0.1 * v) * sin(a),
+                1.448
+                - 0.113 * v * v
+                + 0.034 * sin(pi * v)
+                - 0.071 * sin(a) ** 2
+                + fold * v
+                + 0.016 * cos(a * 5) * v**3,
+            )
+        )
+
+    cloth("Storm flap", yoke, 46, 21, back, lambda u, v: (229 + 37 * u, 148 + 35 * v))
+    b.tube("Turned lip", lambda t: yoke(t, 1), lambda t: 0.006, leather, 46)
+    for j in range(24):
+        b.tube(
+            "Tack",
+            lambda t: yoke((j + 0.29 + 0.48 * t) / 24, 0.947) + Z * 0.003,
+            lambda t: 0.00175,
+            hemp,
+            4,
+        )
     b.bone = "Forearm" + f".{s}"
     p = points[b.bone]
     q = Z.rotation_difference((points["Hand" + f".{s}"] - p).normalized())
@@ -535,9 +564,59 @@ for s in (-1, 1):
         q,
     )
     b.bone = "Spine"
+
+
+# Wind the scarf into the upper lip of the greatcoat.
+def scarf(u, v):
+    a = u * tau
+    r = 0.104 + 0.089 * v + 0.015 * sin(v * 16 - a * 2)
+    return V(
+        (
+            r * sin(a),
+            -0.033 - (r + 0.03 * v) * cos(a),
+            1.461
+            - 0.083 * v
+            - 0.044 * v * cos(a)
+            + 0.014 * sin(4 * a + v)
+            + 0.016 * cos(a * 2 + v * 4),
+        )
+    )
+
+
+cloth(
+    "Wrapped foulard",
+    scarf,
+    54,
+    24,
+    front,
+    lambda u, v: (330 + 6 * sin(tau * u), 124 + 8 * v + 3 * sin(tau * u)),
+)
+for v in (0.075, 0.272, 0.941):
+    b.tube("Welt", lambda t: scarf(t, v), lambda t: 0.0045, leather, 44)
 b.bone = "Tie"
 p = points["Tie"] - 0.014 * Y
-globe("Knot", p, (0.04, 0.043, 0.032), clay)
+
+
+def knot(u, v):
+    a = tau * u
+    r = (0.032 + 0.008 * cos(5 * a - v * 6)) * sin(pi * v)
+    return p + V(
+        (
+            r * sin(a) + 0.022 * (v - 0.5),
+            -r * cos(a),
+            0.063 * (v - 0.5) + 0.005 * sin(a * 2) * sin(pi * v),
+        )
+    )
+
+
+cloth(
+    "Silk knot",
+    knot,
+    29,
+    15,
+    front,
+    lambda u, v: (354 + 6 * sin(tau * u), 131 + 11 * v),
+)
 for s in (-1, 1):
 
     def silk(u, v):
@@ -549,7 +628,14 @@ for s in (-1, 1):
             )
         )
 
-    cloth("Neckerchief", silk, 14, 16, front, lambda u, v: (348 + 14 * u, 129 + 13 * v))
+    cloth(
+        "Neckerchief",
+        silk,
+        14,
+        16,
+        front,
+        lambda u, v: (360 + 12 * u, 145 + 10 * v + 3 * u),
+    )
 b.bone = "Spine"
 
 
@@ -572,28 +658,30 @@ for edge in (0, 1):
 
 
 def strap(u, v):
-    return V(
-        (
-            -0.176 + 0.387 * v + 0.083 * (u - 0.5),
-            0.181 + 0.157 * sin(pi * v),
-            1.379 - 0.377 * v + 0.018 * (u - 0.5),
-        )
-    )
+    # Clear the coat's fullest pleats across both sides of the back.
+    # Fade the contact radius at the shoulder into the folded yoke.
+    x = -0.176 + 0.387 * v + 0.083 * (u - 0.5)
+    z = 1.379 - 0.377 * v + 0.052 * (u - 0.5)
+    h = min(1, max(0, (z - 1.033) / 0.386))
+    radius = 0.309 + 0.053 * sin(pi * h) - 0.134 * h**9
+    seat = 0.886 * sqrt(max(0, radius**2 - x**2))
+    arc = 0.205 + 0.119 * sin(pi * v) - 0.026 * (u - 0.5) * (2 * v - 1)
+    return V((x, max(arc, seat), z))
 
 
 cloth(
     "Shoulder belt",
     strap,
     12,
-    27,
+    52,
     back,
     lambda u, v: (351 + 20 * u - 96 * v, 111 + 108 * v),
 )
 for j in range(2):
-    b.tube("Piping", lambda t: strap(j, t), lambda t: 0.005, umber, 32)
+    b.tube("Piping", lambda t: strap(j, t), lambda t: 0.005, umber, 52)
     b.tube(
         "Shoulder",
-        lambda t: belt(j, 0).lerp(strap(j, 0), t) + Z * 0.041 * sin(pi * t),
+        lambda t: belt(j, 0).lerp(strap(j, 0), t) + Z * 0.072 * sin(pi * t),
         lambda t: 0.008,
         umber,
         21,
@@ -605,7 +693,15 @@ for j in range(2):
         leather,
         19,
     )
+# Each tag's steel ring hooks onto a riveted leather tab. The tab
+# stays on the belt while the stamped blanks swing on their own joints.
 for i in range(9):
+    b.bone = "Spine"
+    v = (i + 0.43) / 9
+    p = points[f"Tag.{i}"]
+    anchor = belt(0.384, v) - 0.007 * Y
+    line(anchor, p, 0.007, leather)
+    spot(anchor, 0.007, brass)
     b.bone = f"Tag.{i}"
     p = points[b.bone]
     r = 0.025 + 0.005 * sin(i * 2.36)
@@ -678,12 +774,38 @@ b.bone = "Spine"
 
 
 def bridge(u, v):
-    return belt(u, 0).lerp(strap(u, 0), v) + Z * 0.041 * sin(pi * v)
+    return belt(u, 0).lerp(strap(u, 0), v) + Z * 0.072 * sin(pi * v)
 
 
 cloth("Tanned bridge", bridge, 9, 19, back, lambda u, v: (371 + 12 * u, 146 - 44 * v))
 for j in range(3):
-    spot(bridge(0.48, 0.169 + j * 0.09), 0.008, brass)
+    spot(bridge(0.48, 0.11 + j * 0.073), 0.006, brass)
+for e in (0.085, 0.915):
+    b.tube(
+        "Shoulder buckle",
+        lambda t: bridge(e, 0.052 + 0.192 * t) + Z * 0.006,
+        lambda t: 0.0042,
+        brass,
+        10,
+    )
+for e in (0.052, 0.244):
+    b.tube(
+        "Shoulder buckle",
+        lambda t: bridge(0.085 + 0.83 * t, e) + Z * 0.006,
+        lambda t: 0.0042,
+        brass,
+        10,
+    )
+for edge in (0.085, 0.915):
+    for j in range(32):
+        b.tube(
+            "Ledger stitching",
+            lambda t: belt(edge, (j + 0.15 + 0.53 * t) / 32) - Y * 0.004,
+            lambda t: 0.00152,
+            hemp,
+            4,
+        )
+
 cloth(
     "Side clasp",
     lambda u, v: belt(u, 1).lerp(strap(u, 1), v) + X * 0.062 * sin(pi * v),
@@ -852,17 +974,34 @@ for s in (-1, 1):
         15,
     )
 for s in (-1, 1):
-    p = local(s * 0.092, -0.005, -0.024)
-    globe("Ear", p, (0.019, 0.023, 0.034), flesh)
-    globe("Concha", p + V((0.011 * s, -0.01, 0)), (0.009, 0.014, 0.019), lip)
-    band(
-        "Helix",
-        p + V((0.014 * s, -0.012, 0)),
-        0.026,
-        0.016,
-        0.004,
+    p = local(0.088 * s, -0.004, -0.019)
+    globe("Ear", p, (0.017, 0.023, 0.032), flesh, 19, turn)
+    globe(
+        "Concha",
+        p + turn @ V((0.012 * s, -0.007, 0)),
+        (0.006, 0.011, 0.018),
+        lip,
+        17,
+        turn,
+    )
+
+    def helix_arc(t):
+        a = -0.69 + 4.71 * t
+        return p + turn @ V(
+            (
+                s * (0.009 + 0.007 * sin(pi * t)),
+                0.019 * cos(a) - 0.004,
+                0.026 * sin(a) + 0.002,
+            )
+        )
+
+    b.tube("Helix", helix_arc, lambda t: 0.001 + 0.0036 * sin(pi * t), flesh, 22)
+    b.tube(
+        "Antihelix",
+        lambda t: p + turn @ V((s * 0.017, 0.004 * cos(t * pi), -0.013 + 0.03 * t)),
+        lambda t: 0.0027 * sin(pi * t),
         flesh,
-        Q(Z, -s * 0.66) @ Q(Y, pi / 2),
+        12,
     )
 # A determined high chin, subtle squint and the ringlets escaping from
 # the forehead. Round the upper lid to follow each measured orbit.
@@ -912,7 +1051,7 @@ for i in range(39):
         "Tousled lock",
         curl,
         lambda t: 0.0063 * (1 - t * t) + 0.00061,
-        salt if i % 3 else copper,
+        salt if i % 4 == 0 else copper if i % 2 else chestnut,
         26,
     )
 # Weathered moustache and beard, seeded on the measured jaw planes.
@@ -925,14 +1064,17 @@ for s in (-1, 1):
                 (
                     s * (0.002 + 0.022 * t * t),
                     -0.009 + 0.00039 * i - 0.006 * sin(pi * t),
-                    0.009 + 0.00053 * i - 0.007 * t**3 + 0.004 * sin(pi * t),
+                    0.009
+                    + 0.00053 * i
+                    - (0.009 + 0.007 * sin(7 * i)) * t**3
+                    + 0.004 * sin(pi * t),
                 )
             )
 
         b.tube(
             "Moustache",
             whisker,
-            lambda t: 0.0023 * (1 - 0.78 * t),
+            lambda t: 0.00164 * (1 - 0.88 * t),
             salt if i % 8 == 0 else chestnut if i % 3 else copper,
             17,
         )
@@ -970,7 +1112,7 @@ for i in range(41):
         + turn
         @ V(
             (
-                0.003 * sin(t * 5 + a),
+                0.006 * sin(t * 5 + a),
                 -0.004 * sin(pi * t),
                 -(0.022 + 0.009 * cos(a * 3)) * t,
             )
@@ -1000,7 +1142,7 @@ for s in (-1, 1):
             19,
         )
 b.bone = "Head"
-hat = turn @ Q(Y, -0.121) @ Q(Z, 0.232)
+hat = turn @ Q(Y, -0.169) @ Q(Z, 0.32)
 c = pivot + turn @ Z * 0.091
 profile(
     "Black cap",
@@ -1008,8 +1150,7 @@ profile(
     [
         (-0.041, 0.111, 0.129, 0),
         (0.021, 0.122, 0.134, 0),
-        (0.072, 0.13, 0.127, 0),
-        (0.077, 0, 0, 0),
+        (0.041, 0.124, 0.131, 0),
     ],
     black,
     n=38,
@@ -1022,17 +1163,43 @@ for z in (-0.032, 0.014):
 def flat(u, v):
     return c + hat @ V(
         (
-            0.384 * (u - 0.5),
-            0.327 * (v - 0.5),
-            0.062 + 0.031 * (u - 0.5) ** 2 + 0.024 * sin(v * pi),
+            0.406 * (u - 0.5) + 0.006 * sin(4 * v + u),
+            0.347 * (v - 0.5) - 0.011 * sin(4 * u + v),
+            0.061
+            + 0.026 * (u - 0.5) ** 2
+            + 0.023 * sin(v * pi)
+            + 0.049 * u**3 * (1 - v) ** 3
+            - 0.031 * (1 - u) ** 3 * (1 - v) ** 2
+            + 0.005 * sin(9 * v - 4 * u),
         )
     )
 
 
+# Sew the oval crown directly under the warped board, leaving the
+# lifted corner uninterrupted on top even when viewed from behind.
+def hat_side(u, v):
+    a = tau * u
+    low = c + hat @ V((0.124 * sin(a), -0.131 * cos(a), 0.041))
+    edge = flat(0.5 + 0.319 * sin(a), 0.5 - 0.372 * cos(a)) - hat @ Z * 0.0007
+    return low.lerp(edge, v)
+
+
+b.grid("Wool crown", hat_side, 38, 8, black)
 cloth("Square", flat, 28, 21, front, lambda u, v: (292 + 42 * u, 31 + 9 * v))
 for i in (0, 1):
     b.tube("Welt", lambda t: flat(t, i), lambda t: 0.008, black, 27)
     b.tube("Welt", lambda t: flat(i, t), lambda t: 0.008, black, 27)
+    for edge in [
+        lambda t: flat(t, 0.046 + 0.908 * i),
+        lambda t: flat(0.046 + 0.908 * i, t),
+    ]:
+        b.tube(
+            "Hat binding",
+            lambda t: edge(t) - hat @ Z * 0.0018,
+            lambda t: 0.0029,
+            leather,
+            35,
+        )
     for j in (0, 1):
         spot(flat(i, j), 0.007, brass)
 b.bone = "Ring"

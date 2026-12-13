@@ -58,6 +58,9 @@ const fieldForms = {
   grub:'hearthworm',
   // Six hooves brace a narrow torso. The cope adds no armour.
   hexapod:'vathriel',
+  // Six hooves brace the ewe as she swings the bell. Frozen fleece
+  // takes the edge off a blow but slows her turn.
+  bellwether:'snow_bellwether',
   // The stone font fused to her hips resists stagger but slows each step.
   font:'mother_ossua',
   // Marsh reeds replace every bone. They flex under a blow, but the
@@ -117,6 +120,7 @@ rate('vessel',4,1,1,3);
 rate('paired',4,2,-1,5);
 rate('grub',3,3,-1,5);
 rate('hexapod',3,0,2,3);
+rate('bellwether',3,1,1,4);
 rate('font',4,2,-2,3);
 rate('reeds',-1,2,1,-1);
 rate('braced',4,2,-1,3);

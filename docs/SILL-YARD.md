@@ -508,6 +508,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-ysra-pell.jpg) · [Player views](yard-ysra-pell-players.jpg)
 
+## Lost sheep
+
+[Snow Bellwether](animation/snow-bellwether.gif) · Watch the middle legs kneel. The bell sheds its ice on frame 49.
+
+[Orrabas](animation/orrabas.gif) · The Baron plants both knuckles. Leave the path of his halo before it falls on frame 57.
+
+[Impact frames](yard-snow-bellwether.jpg) · [Player views](yard-snow-bellwether-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
