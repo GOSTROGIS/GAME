@@ -7403,6 +7403,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/noll_ducket": {
+      "model": "work/actor-drafts/register/noll_ducket/courtyard/model.glb",
+      "sha256": "d0c6e389f8193975ad47e7815563300ff8da61b65bc50b14f3e480748a95263b",
+      "bytes": 11892436,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/sarette_plash": {
+      "model": "work/actor-drafts/register/sarette_plash/courtyard/model.glb",
+      "sha256": "e2a026d1eefb450820c4d08f3ab7d10326d3d74c3447e549abdfb564699b4986",
+      "bytes": 11406224,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }

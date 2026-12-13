@@ -502,6 +502,18 @@ Arda marks the height of each chapel step on the rule she inherited from her mot
 
 ![Arda Ducket in both sets from the front and back, attacking and moving](arda-gear.jpg)
 
+### [Noll Ducket](https://gostrogis.github.io/GAME/fight/?player=noll_ducket&opponent=knucklelatch)
+
+Rain turns the cuts in Noll’s beam dark. His grandmother’s bite shows pale beneath them. Splints, hooks and rings add 13 health and 5 damage at 13 load. Jig, beams and gauges weigh 46.
+
+![Noll Ducket in both sets from the front and back, attacking and moving](ducket-gear.jpg)
+
+### [Sarette Plash](https://gostrogis.github.io/GAME/fight/?player=sarette_plash&opponent=knucklelatch)
+
+Sarette cut the dam deed into clay while the swan slept. Its waking footprint stands beside the river’s vote. Braid, sheaves and tassels add 15 health and 4 damage at 14 load. Ballot, deeds and seals weigh 46.
+
+![Sarette Plash in both sets from the front and back, attacking and moving](sarette-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

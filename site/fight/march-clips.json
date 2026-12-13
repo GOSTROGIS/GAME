@@ -3673,6 +3673,17 @@
       "Yield": 78
     }
   },
+  "d0c6e389f8193975ad47e7815563300ff8da61b65bc50b14f3e480748a95263b": {
+    "key": "register/noll_ducket",
+    "frames": {
+      "Idle": 97,
+      "Move": 44,
+      "Attack": 90,
+      "Hit": 24,
+      "Victory": 99,
+      "Yield": 73
+    }
+  },
   "432fe594933330be61f55c75b04b8b98e72d7293b166e891795ef0061d9dd5d8": {
     "key": "register/noon_shrike",
     "frames": {
@@ -3748,6 +3759,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 74
+    }
+  },
+  "e2a026d1eefb450820c4d08f3ab7d10326d3d74c3447e549abdfb564699b4986": {
+    "key": "register/sarette_plash",
+    "frames": {
+      "Idle": 107,
+      "Move": 51,
+      "Attack": 93,
+      "Hit": 26,
+      "Victory": 104,
+      "Yield": 81
     }
   },
   "86b2dff50a72d714e8b9afe5644de36d1a165d5fff0a80cd3c7898e1150fd60c": {

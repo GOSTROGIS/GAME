@@ -1902,5 +1902,33 @@
       "combat": "5fe472567ae761b1f81d64866caa30ac4263e6641e351b899595a9217fd9e8c3"
     },
     "sheetSha256": "6cc9a6b902da557b07dfdf8bb30945d101c78848f5328827c4a6c8e2b54c4600"
+  },
+  "register/noll_ducket": {
+    "sha256": "d0c6e389f8193975ad47e7815563300ff8da61b65bc50b14f3e480748a95263b",
+    "portrait": "site/factions/pelt_court/noll_ducket.png",
+    "portraitSha256": "11a2f6a3ead48ebc69978107241d17ca0d2b4e24c0facd8d9ee39c42930184c1",
+    "silhouette": "Curls catch on the brass spoke gauge. Noll braces the curved timber across his red straps.",
+    "rear": "The paddle tail swings low below crossed braces and patched trousers.",
+    "views": {
+      "study": "73b9ea79bc5ffd92f98d7ee5cbeb40232cb7c81f648cc4b8bb547a72aad8d91f",
+      "side": "a8d5aeee932ef05c736f6210467124db9a1971fc27f9d847b40cd421d0bd246d",
+      "rear": "bd5c3600d125f9e1a1e1ccdabf9aa49b328e5ab2a996747ecdd97ffe0fe16015",
+      "combat": "c8a07e13aa4037c5f6e896baa82557b3e9f48d50b0a528dae43f3e341ec48af0"
+    },
+    "sheetSha256": "f0b5cf0dc06e2982038c1e59b4c651393b44c33934d0b1606b0a0ac8778ca6fd"
+  },
+  "register/sarette_plash": {
+    "sha256": "e2a026d1eefb450820c4d08f3ab7d10326d3d74c3447e549abdfb564699b4986",
+    "portrait": "site/factions/pelt_court/sarette_plash.png",
+    "portraitSha256": "3a884edec01c7ae91d1160a5e3402746295686c0bf5ea52f9417db53254ab1c6",
+    "silhouette": "A small water vole clutches the wrapped tablet against an indigo coat. One eye clouds blue.",
+    "rear": "A thin waist cord gathers the frayed coat over the reed sandals.",
+    "views": {
+      "study": "4701f26152d4cba4fff7d94eea612c0c2e56bd126ccd37f02fa63207b32625c3",
+      "side": "9a5d136b0e6f8b4535e116f021402c9606430aae0e6758a8d36806fb866b0882",
+      "rear": "cf33348514893966360d0f4fc1382e86f19c75e5872b8e9891843ab7663357d7",
+      "combat": "d085a4ae19b80461c21a7892f9ff9446197e3ae6cbab3689839b5617df6e5793"
+    },
+    "sheetSha256": "0fc22dd816129e3689763f60109f9f01c606c62ce19cedb0a39e4edb8a681816"
   }
 }

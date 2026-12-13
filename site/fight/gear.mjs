@@ -1230,6 +1230,40 @@ export const fittings=new Map([
       {id:'cog',name:'Pawl wheels',hp:5,damage:6,speed:-0.137,weight:12}
     ]}
   ]}],
+  ['noll_ducket',{name:'Noll Ducket',file:'ducket-gear.glb',center:[0,1.467,.112],span:1.884,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Damp curls'},
+      {id:'splint',name:'Wood splints',hp:3,damage:1,speed:0.129,weight:3},
+      {id:'jig',name:'Spoke jig',hp:10,damage:1,speed:-0.075,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Scarlet braces'},
+      {id:'hook',name:'Timber hooks',hp:8,damage:1,speed:0.134,weight:7},
+      {id:'beam',name:'Notched beams',hp:23,damage:2,speed:-0.192,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'ring',name:'Setting rings',hp:2,damage:3,speed:0.057,weight:3},
+      {id:'gauge',name:'Spoke gauges',hp:5,damage:6,speed:-0.14,weight:13}
+    ]}
+  ]}],
+  ['sarette_plash',{name:'Sarette Plash',file:'sarette-gear.glb',center:[0,1.412,.094],span:1.748,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bare brow'},
+      {id:'reed',name:'Barley braid',hp:5,speed:0.126,weight:3},
+      {id:'vote',name:'River ballot',hp:12,damage:1,speed:-0.092,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Barley sack'},
+      {id:'rush',name:'Reed sheaves',hp:8,speed:0.138,weight:7},
+      {id:'deed',name:'Clay deeds',hp:23,damage:2,speed:-0.182,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'grain',name:'Grain tassels',hp:2,damage:4,speed:0.061,weight:4},
+      {id:'seal',name:'Swan seals',hp:5,damage:6,speed:-0.139,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

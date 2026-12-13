@@ -1071,3 +1071,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Griff Thatcham](../../../docs/animation/griff-thatcham.gif) | griff.py | Head and Yoke |
 | [Arda Ducket](../../../docs/animation/arda-ducket.gif) | arda.py | Head and Rule |
+
+### A vote for the river
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Noll Ducket](../../../docs/animation/noll-ducket.gif) | noll.py | Head and Beam |
+| [Sarette Plash](../../../docs/animation/sarette-plash.gif) | sarette.py | Head and Tablet |

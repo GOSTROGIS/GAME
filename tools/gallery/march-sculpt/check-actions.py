@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "sarette_plash": (107, 51, 93, 26, 104, 81),
+    "noll_ducket": (97, 44, 90, 24, 99, 73),
     "arda_ducket": (102, 54, 87, 25, 101, 79),
     "griff_thatcham": (108, 36, 82, 24, 87, 71),
     "alma_fenning": (107, 51, 93, 26, 104, 81),
@@ -384,6 +386,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "sarette_plash",
+    "noll_ducket",
     "arda_ducket",
     "griff_thatcham",
     "alma_fenning",
@@ -1433,6 +1437,48 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "sarette_plash":
+
+        def deed_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        tablet = deed_track("Tablet")
+        for joint in ("Hand.-1", "Hand.1", "Flap"):
+            contact = np.linalg.inv(tablet) @ deed_track(joint)
+            assert np.abs(contact[:, :3, 3] - contact[0, :3, 3]).max() < 0.00001
+        if name == "Attack":
+            endpoint = (
+                tablet
+                @ np.linalg.inv(tablet[0])
+                @ np.array([134 / 512, -303 / 512, 875 / 512, 1])
+            )
+            assert np.linalg.norm(endpoint[42, :3] - [0, -1.55, 1.32]) < 0.002
+            assert endpoint[:, 1].argmin() == 42
+
+    if actor == "noll_ducket":
+
+        def wheel_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        beam = wheel_track("Beam")
+        for joint in ("Hand.-1", "Hand.1"):
+            contact = np.linalg.inv(beam) @ wheel_track(joint)
+            assert np.abs(contact[:, :3, 3] - contact[0, :3, 3]).max() < 0.00001
+        for i in range(19):
+            chip = wheel_track(f"Shaving.{i}")
+            size = np.linalg.norm(chip[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert size[29] < 0.001 and size[42] > 0.999 and size[56] < 0.001
+                if not i:
+                    assert np.linalg.norm(chip[42, :3, 3] - [0, -1.78, 0.61]) < 0.002
+            else:
+                assert size.max() < 0.001
+        for side in (-1, 1):
+            arm = wheel_track(f"Forearm.{side}")
+            palm = wheel_track(f"Hand.{side}")
+            wrist = np.linalg.inv(arm[0]) @ palm[0, :, 3]
+            assert np.max(np.abs(arm @ wrist - palm[:, :, 3])) < 0.0001
 
     if actor == "arda_ducket":
 

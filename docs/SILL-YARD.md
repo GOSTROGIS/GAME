@@ -660,6 +660,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-griff-thatcham.jpg) · [Player views](yard-griff-thatcham-players.jpg)
 
+## A vote for the river
+
+[Noll Ducket](animation/noll-ducket.gif) · Watch the tail rise. Dodge the spray of wood shavings on frame 42.
+
+[Sarette Plash](animation/sarette-plash.gif) · Retreat as the tablet turns upright on frame 42.
+
+[Impact frames](yard-noll-ducket.jpg) · [Player views](yard-noll-ducket-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

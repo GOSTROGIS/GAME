@@ -662,6 +662,16 @@ export const legacyProfiles={
     move:[44, 1.78, 0, 2.14, 'Arda levels the mill rule. Step off its line as she reaches forward.', .54],
     recovery:1.04
   },
+  noll_ducket:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Noll Ducket',region:'Sluice Chapel',
+    move:[42, 2.16, 0, 2.14, 'Watch the tail rise. Move wide of the shavings when it hits the water.', .61],
+    recovery:1.04
+  },
+  sarette_plash:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Sarette Plash',region:'Dunmire',
+    move:[42, 1.85, 0, 2.20, 'The clay tablet tilts upright. Step back before Sarette shoves it forward.', .62],
+    recovery:1.04
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],
