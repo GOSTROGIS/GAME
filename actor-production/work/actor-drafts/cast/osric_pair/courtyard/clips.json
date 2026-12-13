@@ -1,0 +1,20 @@
+{
+  "sha256": "25ceca57408c84a26a2abd63a19a00b663639056f8b393a39f357d03be5ae921",
+  "joint": "Elm",
+  "bones": 26,
+  "meshes": 33,
+  "animationClips": 6,
+  "sampledVertices": 107887,
+  "movedVertices": 12641,
+  "peakTravelInModelDiagonals": 0.05194778287248129,
+  "changedPixels": 611,
+  "modelPixels": 8543,
+  "stats": {
+    "Attack": 9749,
+    "Hit": 8921,
+    "Idle": 5798,
+    "Move": 9857,
+    "Victory": 6673,
+    "Yield": 9738
+  }
+}

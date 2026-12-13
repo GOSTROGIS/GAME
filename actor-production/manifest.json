@@ -48697,6 +48697,186 @@
     "work/actor-drafts/cast/tavi_spool/courtyard/submission.json": {
       "bytes": 953,
       "sha256": "45611b3b45c90e4db2762136a755c4a887eb20035026170d9e36486d98f41de8"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/model.glb": {
+      "bytes": 16907108,
+      "sha256": "25ceca57408c84a26a2abd63a19a00b663639056f8b393a39f357d03be5ae921"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/review.json": {
+      "bytes": 486,
+      "sha256": "515d1a86692e5d1a980f94ec518197cf9192fb6885ed54f97160bf6ee5d6af03"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/webgl.json": {
+      "bytes": 441,
+      "sha256": "6b4340b7a853dfd3455518a8b21ccb02a974fde15ea953df43ebd353aecd4ee2"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/clips.json": {
+      "bytes": 440,
+      "sha256": "6c63383a6229678f11194e9351e00cf28c40ed96933ea17cff74dcec3f048f04"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/front.webp": {
+      "bytes": 77486,
+      "sha256": "bb432c3296d7dda3e9be73697373c14220227a2a5116eeb7082fafed0267c812"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/side.webp": {
+      "bytes": 63744,
+      "sha256": "1ad3b3ef19e3be90b7417896d1d1e7d7242cac6c8fbcfd9424e5ea58da47d3a3"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/rear.webp": {
+      "bytes": 66062,
+      "sha256": "1de090701e51a4886e76dd5a5b27568e778ae1b8cb1dbb4c5cb902be9bf58df2"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/combat.webp": {
+      "bytes": 76270,
+      "sha256": "dece3626e9aa23592197c3148853b8cd1196f13c3e3e60a34a5dd89e04b9b325"
+    },
+    "work/actor-drafts/cast/osric_pair/courtyard/submission.json": {
+      "bytes": 966,
+      "sha256": "740ace7c11945c01714ad1ba3ca2db8daed4c37cdc5b982b13fca0ac627717e5"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/model.glb": {
+      "bytes": 10408680,
+      "sha256": "4b24b22acf1a2acc5ca42d0d8b8cd7df31209ea8fccc4d32826e14d60ad1e0ed"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/review.json": {
+      "bytes": 475,
+      "sha256": "53f30b2e87e814092c8df3882227bf5ebd152ebe2b49dc8f8874dc97ca93c988"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/webgl.json": {
+      "bytes": 439,
+      "sha256": "9af6161b3211ba264663e4852a008a24cfff8e2f8281f9cb67915556875e002c"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/clips.json": {
+      "bytes": 440,
+      "sha256": "dd4d6fb077a687112d50f82e34ee9994f257dfe6c2a95f6cb099792b6f99a307"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/front.webp": {
+      "bytes": 61384,
+      "sha256": "8613a913f954c092f4cb3d65901c19d01bcaa3af50026bdd46a515dad84d7195"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/side.webp": {
+      "bytes": 57322,
+      "sha256": "dd12ae3b1c631b33514c56bfc5cb4ece035b37ffa4604890ac3ed1d2f8330c5e"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/rear.webp": {
+      "bytes": 64928,
+      "sha256": "46b8f211b8b8997b2da801e15db69e071d8dfa0f95506e162aa635f429f42995"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/combat.webp": {
+      "bytes": 62386,
+      "sha256": "2573187b86f8fadc6a4145d77e61d709f99e30f0eb3199d7817daf6253dce15f"
+    },
+    "work/actor-drafts/cast/elva_lehr/courtyard/submission.json": {
+      "bytes": 956,
+      "sha256": "6c3476e888f806554b2805e4fc76e9108e5cb6973dc9aa4a11a3e72a06b9675a"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/model.glb": {
+      "bytes": 16802876,
+      "sha256": "9e56169249750e9fb0bb88cb233a49eec71303b0c35a9fcd30f8c9828a7da555"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/review.json": {
+      "bytes": 502,
+      "sha256": "0d269b4d59ef10020115536c98f542a152e6bc225822fea4e5fd32cb9e9aee60"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/webgl.json": {
+      "bytes": 445,
+      "sha256": "46feb9cd51d4e4017a5601f18e161f82814c1f7756e1248855ad4c97191d5181"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/clips.json": {
+      "bytes": 442,
+      "sha256": "47b816a17e35046a88631725fd6550302b1cf8e2cb034dcdb1a8a167afeaa934"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/front.webp": {
+      "bytes": 69874,
+      "sha256": "ebcbf2bdc68f16130bac93ccc16c93cef04ecfba32e6517944ac2cdde4d32c62"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/side.webp": {
+      "bytes": 65862,
+      "sha256": "ca6b1ff2aa209f1c3e779038995c76aacea19f37b8477035f5f83464c6f3fc54"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/rear.webp": {
+      "bytes": 64998,
+      "sha256": "c5b4dc7eaccb97ca83be9bbe1a985a6c551fa3b9e10a9087a2338c84a1827408"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/combat.webp": {
+      "bytes": 68576,
+      "sha256": "d1f51cab6f7ebbdc571b68ec5dcb8d3516e51b9fbffc32f716b641ae5eec17b9"
+    },
+    "work/actor-drafts/cast/ruun_mallow/courtyard/submission.json": {
+      "bytes": 981,
+      "sha256": "9eae523dcbda4869c36d4f7c596549a54a5ca101d39bea15882806a24df30ebb"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/model.glb": {
+      "bytes": 12822548,
+      "sha256": "8d6dbdeebf7fdd6849927957762efcc2c87cce4641fcd767c36500af77537274"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/review.json": {
+      "bytes": 396,
+      "sha256": "a155a4414067daa7046ba327bf382d2fec0ecae8e2595b5a4670b3cf3fae4629"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/webgl.json": {
+      "bytes": 440,
+      "sha256": "a669b235483e3083f760ff5b7366876897d7be0827692721c4cdb3813b32cd61"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/clips.json": {
+      "bytes": 438,
+      "sha256": "72e2b58e7b4b53dc074b27726b688261683b4b3b752a516f2c3506b076a9a1f8"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/front.webp": {
+      "bytes": 51946,
+      "sha256": "3d6f3e6e9e11ecd05e293542eced565e4bf7c6ba16774e5d266f62cb3bf497fa"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/side.webp": {
+      "bytes": 45300,
+      "sha256": "f55215f5fa3a71e59247b649ec897b972ab5a82c77185db76290db88e6275148"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/rear.webp": {
+      "bytes": 47470,
+      "sha256": "5a8ef764d4ff27793874dc92c9636c157573830546726cdd2e15283d6a4c3cc3"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/combat.webp": {
+      "bytes": 53170,
+      "sha256": "e1c2c9f29f659b93601caf8a589c91b0fb1a0ba28f14a8b06bbae2e9b3c11c26"
+    },
+    "work/actor-drafts/cast/pellin_tin/courtyard/submission.json": {
+      "bytes": 876,
+      "sha256": "9be17963764aa5e1caa1443af80ca468aaec722a73afe0e449fb9d35e9960432"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/model.glb": {
+      "bytes": 13100608,
+      "sha256": "3c01314f93610b3d95e4a97778d07b9b4c6a49a295375763b11377bf2c770a5c"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/review.json": {
+      "bytes": 475,
+      "sha256": "b1afe68c197d493a33fae4bac5e9dc58fcc258e902eea295a1ba6104cc81cada"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/webgl.json": {
+      "bytes": 438,
+      "sha256": "71aef10b2bb9f8aba8463168dbeb961e9dccea5871957b76ba61aff3b8279ad0"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/clips.json": {
+      "bytes": 440,
+      "sha256": "1c5ed05d4f320cdba8240e6e461a3809c0d384073fffc14282aac11595272a20"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/front.webp": {
+      "bytes": 63874,
+      "sha256": "caf46ef3621caa720c9cc529518e6e54b97471e60fd30971a857072e346c3a04"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/side.webp": {
+      "bytes": 50358,
+      "sha256": "34a3e02723d1883842ecdfe9bc38c5d086e5e1ab569e5ba0ae254d467c91cffe"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/rear.webp": {
+      "bytes": 59618,
+      "sha256": "eebdc1bc8bf871264a57f76b7fb112f597e90eb7da92ee9b70b7426f6d3e2029"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/combat.webp": {
+      "bytes": 58764,
+      "sha256": "ecac04459e0d9a9fde5c93f06a95a471f79edf47e8e7ea0dab92822892682441"
+    },
+    "work/actor-drafts/cast/prince_thirteen_throats/courtyard/submission.json": {
+      "bytes": 942,
+      "sha256": "b6fe7d00fc26ef5ce7b8e03c995d8364cea927d91fc1d504d23b59064ef6b904"
     }
   }
 }

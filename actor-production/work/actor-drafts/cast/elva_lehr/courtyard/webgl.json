@@ -1,0 +1,20 @@
+{
+  "sha256": "4b24b22acf1a2acc5ca42d0d8b8cd7df31209ea8fccc4d32826e14d60ad1e0ed",
+  "joint": "Head",
+  "bones": 30,
+  "meshes": 27,
+  "animationClips": 6,
+  "sampledVertices": 84129,
+  "movedVertices": 31560,
+  "peakTravelInModelDiagonals": 0.0428457972127293,
+  "changedPixels": 697,
+  "modelPixels": 7802,
+  "stats": {
+    "Attack": 6790,
+    "Hit": 8151,
+    "Idle": 4788,
+    "Move": 8423,
+    "Victory": 5085,
+    "Yield": 8003
+  }
+}
