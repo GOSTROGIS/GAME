@@ -44197,6 +44197,42 @@
     "work/actor-drafts/register/rasp_snail/courtyard/submission.json": {
       "bytes": 872,
       "sha256": "397092ca37173ab7262471c34e4140369d27da1b3babba9092a3adebd3d9ddeb"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/model.glb": {
+      "bytes": 6466288,
+      "sha256": "e77235475385360f57188eebee29c4ae1f1b33645ec6ab2c9f2f6a2642894145"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/review.json": {
+      "bytes": 480,
+      "sha256": "cdae9c5818481f50f43400561a969f61308fc4622c83ce15dd71f64052fef721"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "9426f211f67afdbce390437ae634bdffa9660b48d2bdb187174864018c077d45"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/clips.json": {
+      "bytes": 757,
+      "sha256": "83cde4f2fb0106799a5049bb32653843da550f4c1b4cb8b070f12ee14e94e23f"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/front.webp": {
+      "bytes": 85358,
+      "sha256": "3437be812cc922364fb1a5d44bfb10934171a7f908e53a3b1bd69de426416dbf"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/side.webp": {
+      "bytes": 62466,
+      "sha256": "10574f8c91ffb0393e53e161ae03b4c7a3157cea1002cd29e8112bc26b0c7a41"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/rear.webp": {
+      "bytes": 78996,
+      "sha256": "608bacc049f9f780bab28188b2cf5997991d1d7105b2a3e6282fde033199478c"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/combat.webp": {
+      "bytes": 78586,
+      "sha256": "72def6d605353efa4d0320ceefdd92d4a0835183cb9abe073ec12d36a3e55ae0"
+    },
+    "work/actor-drafts/cast/saint_vespera_second_shadow/courtyard/submission.json": {
+      "bytes": 943,
+      "sha256": "ad74444bd2fa7efbf801d5bd99ba2662b961b9a56bfeae4ff7ff6a598655f3e2"
     }
   }
 }
