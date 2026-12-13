@@ -1,0 +1,50 @@
+{
+  "sha256": "8cb3ed72947c39cbfd7eeb4c0067609ecae967a8c9ca2b4a131806d6a506fc28",
+  "joint": "Kettle",
+  "stats": {
+    "Attack": [
+      10561,
+      11785,
+      10160,
+      9494
+    ],
+    "Hit": [
+      10816,
+      9204,
+      9897,
+      8692
+    ],
+    "Idle": [
+      8332,
+      5884,
+      8082,
+      7842
+    ],
+    "Move": [
+      10904,
+      9310,
+      10537,
+      10507
+    ],
+    "Victory": [
+      9849,
+      8554,
+      9381,
+      8972
+    ],
+    "Yield": [
+      10448,
+      10173,
+      10318,
+      10371
+    ]
+  },
+  "bones": 38,
+  "meshes": 19,
+  "sampledVertices": 56920,
+  "movedVertices": 7612,
+  "peakTravelInModelDiagonals": 0.02226599204173962,
+  "changedPixels": 465,
+  "modelPixels": 10570,
+  "animationClips": 6
+}
