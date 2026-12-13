@@ -1,0 +1,20 @@
+{
+  "sha256": "ad5f63665647a23ef1de603d8c54493bf188740843c31cc6be88f0e1f4afae0f",
+  "joint": "Wrench",
+  "bones": 32,
+  "meshes": 20,
+  "animationClips": 6,
+  "sampledVertices": 71567,
+  "movedVertices": 4348,
+  "peakTravelInModelDiagonals": 0.03388400925187445,
+  "changedPixels": 988,
+  "modelPixels": 9499,
+  "stats": {
+    "Attack": 9562,
+    "Hit": 10314,
+    "Idle": 6997,
+    "Move": 10027,
+    "Victory": 8334,
+    "Yield": 9421
+  }
+}

@@ -48877,6 +48877,78 @@
     "work/actor-drafts/cast/prince_thirteen_throats/courtyard/submission.json": {
       "bytes": 942,
       "sha256": "b6fe7d00fc26ef5ce7b8e03c995d8364cea927d91fc1d504d23b59064ef6b904"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/model.glb": {
+      "bytes": 10370180,
+      "sha256": "ad5f63665647a23ef1de603d8c54493bf188740843c31cc6be88f0e1f4afae0f"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/review.json": {
+      "bytes": 462,
+      "sha256": "ea3a60b798dd0e769d44fd609b6e431651fb7599bc60c9134e5df7a8ff3ea9fe"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/webgl.json": {
+      "bytes": 442,
+      "sha256": "1edf8c158f1ad0cd4472cc3c46766d51c3282ec9e41df16a181a84af886ff7fb"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/clips.json": {
+      "bytes": 443,
+      "sha256": "6d08549f68e0e9c1e86c193c0242f3a14d67537911a1e3ccc205c557cf8b559b"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/front.webp": {
+      "bytes": 87786,
+      "sha256": "043ed185d58ac9c72333333bd2b98f5f671617c3404983e52a48a05351d5ba47"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/side.webp": {
+      "bytes": 74140,
+      "sha256": "9e4d0874fd9375b7152b4210a4d89cd6ea47f12f1125b96d90dba21d4e93e7fb"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/rear.webp": {
+      "bytes": 79322,
+      "sha256": "7540c9e68e7640175c65e0cf0046e6fb361d1befc80559deb07d7cf15abb8aab"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/combat.webp": {
+      "bytes": 94166,
+      "sha256": "a9b00c5b8c6be168280640bc76166c016e86eceda908f227f4bddcddcd963ca1"
+    },
+    "work/actor-drafts/register/dravik_soot/courtyard/submission.json": {
+      "bytes": 937,
+      "sha256": "5d0ec6868b3f2229adccbd3f68ff52e878e98e6790bf5387ce0c22439cb865a8"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/model.glb": {
+      "bytes": 8218948,
+      "sha256": "f3c029892b36b6bdc407e1c04d12eaceb1a09808f7ddc412d588155bdf45c316"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/review.json": {
+      "bytes": 444,
+      "sha256": "6d123d1a17de8f6502c1df105ca972c46c2301294bfb39b63a634d9e6fde25aa"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/webgl.json": {
+      "bytes": 441,
+      "sha256": "0c9ed404598e6878759758bfb927dff61f72a3381fb4af1b7f3fe2df3985dcaa"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/clips.json": {
+      "bytes": 441,
+      "sha256": "3d8b887a2a133c93f983445cbe5c7dfc58bddd2246094c1a32f353c7697be7f3"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/front.webp": {
+      "bytes": 74028,
+      "sha256": "fc60857bf2105f6bc54b553988e71dd74459b3ad7d06d6c94dc4fb09b7b9aeb6"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/side.webp": {
+      "bytes": 58686,
+      "sha256": "50368457149e02eb8d0a8536af155a80c1cdc3e160e8e17ee3c638acb25a5849"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/rear.webp": {
+      "bytes": 66828,
+      "sha256": "f3182bb17094eeeec0f974ed30118f658eb899bef48bae14a66066d0c878fc1c"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/combat.webp": {
+      "bytes": 61238,
+      "sha256": "8fd21b2841e7331b7b4a4b4e5ddbc14be967bd54839d262d2be095a8e29ad5ac"
+    },
+    "work/actor-drafts/register/nyx_vey/courtyard/submission.json": {
+      "bytes": 923,
+      "sha256": "84271d14b64a70dc83054a03a79f9092f9a357bdd346b75077a20d2e04e34e7c"
     }
   }
 }
