@@ -45313,6 +45313,42 @@
     "work/actor-drafts/register/grandmother_grell/courtyard/submission.json": {
       "bytes": 747,
       "sha256": "d2cf7505303355ec46b642b5c88389c99232aae2e2506894c47c0c43e4442d97"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/model.glb": {
+      "bytes": 11950364,
+      "sha256": "2ebea6e11eb3049e115cd17dc1a72a287ec1c8bfc431817ec82f74ae42f67524"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/review.json": {
+      "bytes": 252,
+      "sha256": "2cbf70cc0c368acbfcf1befbf83f36155b344afce9fc3a5021f1187a18c6b6af"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "00e02950e9c2b11b8057fc769a7aac1d280e056f3d01e0be5ad2ba65e3041d0b"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/clips.json": {
+      "bytes": 752,
+      "sha256": "e92d047fcc23f949da55f146a67a62308d7f5eb5c207c7bbb75c3a56d0f68808"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/front.webp": {
+      "bytes": 60512,
+      "sha256": "391a815af267582a456d743baf95350d474633966571d1d9c65d6ae29702528d"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/side.webp": {
+      "bytes": 42772,
+      "sha256": "997e4af756142dab9bc006a1e9259eddb781d22757162c5a0a389caaba297a73"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/rear.webp": {
+      "bytes": 52580,
+      "sha256": "0bb8ee25e0a5f9b54f244a68ae73ca2abc703714c3ab8cc3d2b7158db8543393"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/combat.webp": {
+      "bytes": 58066,
+      "sha256": "0c4b710cf9737e0a9abd6636476dfdfa45faea7b933bab1165f4b453137016dc"
+    },
+    "work/actor-drafts/origins/thorn_poacher/courtyard/submission.json": {
+      "bytes": 726,
+      "sha256": "304d577b8682fc0bbe097078eb120e65d4221b05ae837147f00ebff7e443f901"
     }
   }
 }

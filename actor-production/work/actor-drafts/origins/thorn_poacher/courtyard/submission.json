@@ -1,0 +1,13 @@
+{
+  "sha256": "2ebea6e11eb3049e115cd17dc1a72a287ec1c8bfc431817ec82f74ae42f67524",
+  "portrait": "assets/characters/thorn-poacher-v2.png",
+  "portraitSha256": "3161787061085012bf73f34ef7134d1a9be0b917385963456fdca1bc5b7424a0",
+  "silhouette": "Briar ends and amber seed below the leaf-edged mantle",
+  "rear": "Feathered shafts clear the leather quiver above the trailing green cloak",
+  "views": {
+    "study": "391a815af267582a456d743baf95350d474633966571d1d9c65d6ae29702528d",
+    "side": "997e4af756142dab9bc006a1e9259eddb781d22757162c5a0a389caaba297a73",
+    "rear": "0bb8ee25e0a5f9b54f244a68ae73ca2abc703714c3ab8cc3d2b7158db8543393",
+    "combat": "0c4b710cf9737e0a9abd6636476dfdfa45faea7b933bab1165f4b453137016dc"
+  }
+}
