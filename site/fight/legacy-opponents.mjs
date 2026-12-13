@@ -472,6 +472,16 @@ export const legacyProfiles={
     move:[57, 2.68, 0, 3.42, 'Both knuckles plant. Leave the path of the ring as his skull dips.', .80],
     recovery:1.08
   },
+  cal_harrow:{
+    group:'cast',name:'Cal Harrow',region:'Dunmire',
+    move:[42, 2.26, 0, 2.21, 'Cal rakes the sieve once. Get behind him before the pale salt fans out.', .83],
+    recovery:1.06
+  },
+  iva_pell:{
+    group:'cast',name:'Iva Pell',region:'Hearthmere',
+    move:[56, 2.68, 0, 2.14, 'She traces the ivory knot with one hand. Step wide of the six paper leaves.', .68],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

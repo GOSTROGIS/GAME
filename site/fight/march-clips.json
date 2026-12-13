@@ -824,7 +824,7 @@
       "Yield": 76
     }
   },
-  "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b": {
+  "ae029b1324aed8c75243dd923074e74ff77b06f2de557b62ba5e41301b8f5d49": {
     "key": "bestiary/paddlejaw_diver",
     "frames": {
       "Idle": 90,
@@ -1638,6 +1638,17 @@
       "Yield": 56
     }
   },
+  "7b69e89b871a962db5b7e78fcabec9de317d994981e4ffa77d2e9e821c5b5d5f": {
+    "key": "cast/cal_harrow",
+    "frames": {
+      "Idle": 104,
+      "Move": 42,
+      "Attack": 72,
+      "Hit": 23,
+      "Victory": 84,
+      "Yield": 71
+    }
+  },
   "027d259b9e893d9c22dac928ae0b28b88a4f65fc1899a28d8a2f2baa29b2d3f4": {
     "key": "cast/canoness_vael_kindly_knife",
     "frames": {
@@ -2164,6 +2175,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "2d156d8514913d1ce4edd01a8bea4becccebc6fc758e3425fac2a53b31a4b49d": {
+    "key": "cast/iva_pell",
+    "frames": {
+      "Idle": 121,
+      "Move": 48,
+      "Attack": 90,
+      "Hit": 28,
+      "Victory": 97,
+      "Yield": 81
     }
   },
   "461d5f5da56699e435ca6bc7309f0bb190ff94e4b569c4c87f92ff3ffe05f634": {

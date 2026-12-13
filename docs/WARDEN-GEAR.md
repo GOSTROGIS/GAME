@@ -328,6 +328,18 @@ Dane can still hear his flock in the bells. When Orrabas turns his wrist to ring
 
 ![Orrabas in both sets from the front and back, attacking and moving](orrabas-gear.jpg)
 
+### [Cal Harrow](https://gostrogis.github.io/GAME/fight/?player=cal_harrow&opponent=knucklelatch)
+
+Cal can still hear the last words of the drowned when he shakes the white crystals onto his scales. The rope, sieves and sachets add 14 health and 4 damage at 14 load. The chaplet, pans and balances weigh 46.
+
+![Cal Harrow in both sets from the front and back, attacking and moving](cal-gear.jpg)
+
+### [Iva Pell](https://gostrogis.github.io/GAME/fight/?player=iva_pell&opponent=knucklelatch)
+
+Iva wears three folded petitions at each shoulder. The six missing names are safe inside the hems while Maela searches the ledgers. Comb, lace and knots add 15 health and 4 damage at 14 load. The coronet, petitions and scrolls weigh 45.
+
+![Iva Pell in both sets from the front and back, attacking and moving](iva-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

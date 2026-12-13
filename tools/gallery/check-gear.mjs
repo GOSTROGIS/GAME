@@ -140,6 +140,22 @@ for(const [actor,fitting] of fittings){
   }
   assert.equal(choices.size,27);
 }
+// Names are checked against Blender bind joints before the Yard sanitizes
+// punctuation. A paired shoulder slot can move with sleeves or props.
+const pairOf=joint=>[joint+'.-1',joint+'.1'];
+const customMounts={
+  avar_smoke:{head:['Lace'],shoulders:pairOf('Flue')},
+  grandmother_grell:{head:['Crown']},
+  gorath_of_the_glove:{head:['Stump']},
+  orrabas:{shoulders:pairOf('Mane')},
+  sahr_the_red:{wrists:[...pairOf('Forearm'),...pairOf('Lower Forearm')]}
+};
+const sleeved=new Set([
+  'vellin_the_unwritten','arch_lumen_seraphel_orr','nerin_veil','maela_voss',
+  'alda_rime','oris_clegg','bram_caul','avren_doss','gloamfarer','grave_tithe_runner',
+  'thorn_poacher','kett_sable','neris_thorn','ysra_pell','nima_reed','nabroth',
+  'cal_harrow','iva_pell'
+]);
 // Each fitted opponent has its own digest, mount points, bonuses and save.
 for(const [actor,fitting] of fittings){
   if(actor==='bell-warden'||fitting.sockets)continue;
@@ -153,7 +169,12 @@ for(const [actor,fitting] of fittings){
     assert(!mounts.get(item).has(bone));
     mounts.get(item).add(bone);
   }
-  const joints={head:actor==='avar_smoke'?['Lace']:actor==='grandmother_grell'?['Crown']:actor==='gorath_of_the_glove'?['Stump']:['Head'],shoulders:actor==='orrabas'?['Mane.-1','Mane.1']:actor==='avar_smoke'?['Flue.-1','Flue.1']:['vellin_the_unwritten','arch_lumen_seraphel_orr','nerin_veil','maela_voss','alda_rime','oris_clegg','bram_caul','avren_doss','gloamfarer','grave_tithe_runner','thorn_poacher','kett_sable','neris_thorn','ysra_pell','nima_reed','nabroth'].includes(actor)?['Sleeve.-1','Sleeve.1']:['Arm.-1','Arm.1'],wrists:actor==='sahr_the_red'?['Forearm.-1','Forearm.1','Lower Forearm.-1','Lower Forearm.1']:['Forearm.-1','Forearm.1']};
+  const joints={
+    head:['Head'],
+    shoulders:pairOf(sleeved.has(actor)?'Sleeve':'Arm'),
+    wrists:pairOf('Forearm'),
+    ...customMounts[actor]
+  };
   for(const {key,items} of fitting.slots){
     for(const {id} of items.slice(1))assert.deepEqual(mounts.get(id),new Set(joints[key]));
   }

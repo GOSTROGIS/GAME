@@ -1950,17 +1950,17 @@
     "sheetSha256": "9d79685ad17a115666c06d3d33881e92e3f8121cb75d6d7e408e3b78dc939df0"
   },
   "bestiary/paddlejaw_diver": {
-    "sha256": "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b",
+    "sha256": "ae029b1324aed8c75243dd923074e74ff77b06f2de557b62ba5e41301b8f5d49",
     "portraitSha256": "acfd0118ef22f6762f2c211f73a2334da219a50ef3e5f2afe05a491c99737830",
-    "silhouette": "Beads of water hang from the long jaw. The tail slap on 30 gives way to a bite on 49.",
-    "rear": "The forefeet brace against the sand. The brush flattens and curves around behind the hind legs.",
+    "silhouette": "The paddle projects beyond the upper teeth and cups upward at the lip.",
+    "rear": "Water trails from the broader tip as the jaws swing.",
     "views": {
-      "study": "423881ccb71b8fe7c6d2c31819bf7ce59d830710ca456a0b5b3324ce1d509591",
-      "side": "a572f7829ac20b0d4da806019d96cd0c93d4cb8da5ae2539fb24a1d86638df89",
-      "rear": "4f83bf6497ef58cc273e206c2046a9a86a2304c1584c2dcf6438bad0275fd167",
-      "combat": "9789ee9030eb4a8f7b064d4fa8897f5f18fe0758255cedd914b38db0b1aa034b"
+      "study": "760a3e340af1766d1ff1ac005dc0d5552bc8d0a6ddef26de94258dd5324f07b5",
+      "side": "41023617c246661870b0831ef80cb93b081344e406126a0cc074efaa76f982c0",
+      "rear": "cd4ba86755f904ac1acb0551d2cd690bd69e6601714300d19619a52ed33fa31c",
+      "combat": "e2799e98bc3f3081f8630d00c1c98684fb464b14a8256ea575e360c8a55988bf"
     },
-    "sheetSha256": "698c12686fb24c574a63ac85d938abd1d3c03035ebd4aedaf097fb23cbb08e7c"
+    "sheetSha256": "a9a5ee72cf753463824deadfc4c4e723e54a62e49eda272bc6429c4c13f9b06b"
   },
   "bestiary/kelp_cloak_crane": {
     "sha256": "2aeadd79b925bad61a8a0528b23c89a917cc0f592593543a7ad8e9a5b8a80ace",

@@ -737,6 +737,40 @@ export const fittings=new Map([
       {id:'name',name:'Name plates',hp:5,damage:6,speed:-0.139,weight:12}
     ]}
   ]}],
+  ['cal_harrow',{name:'Cal Harrow',file:'cal-gear.glb',center:[0,1.635,.10],span:1.72,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Parted hair'},
+      {id:'brine',name:'Brine rope',hp:4,speed:0.124,weight:4},
+      {id:'salt',name:'Halite chaplet',hp:11,damage:2,speed:-0.093,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Salt coat'},
+      {id:'sieve',name:'Reed sieves',hp:8,damage:1,speed:0.121,weight:7},
+      {id:'pan',name:'Drying pans',hp:23,damage:1,speed:-0.182,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Rolled linen'},
+      {id:'bag',name:'Salt sachets',hp:2,damage:3,speed:0.048,weight:3},
+      {id:'scale',name:'Assay balances',hp:6,damage:6,speed:-0.128,weight:12}
+    ]}
+  ]}],
+  ['iva_pell',{name:'Iva Pell',file:'iva-gear.glb',center:[0,1.64,.10],span:1.68,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Swept hair'},
+      {id:'pin',name:'Ivory comb',hp:4,damage:1,speed:0.119,weight:4},
+      {id:'seal',name:'Seal coronet',hp:12,damage:2,speed:-0.082,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Wool cape'},
+      {id:'lace',name:'Swaddling lace',hp:9,speed:0.133,weight:7},
+      {id:'names',name:'Six names',hp:22,damage:1,speed:-0.196,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Wool sleeves'},
+      {id:'knot',name:'Cradle knots',hp:2,damage:3,speed:0.05,weight:3},
+      {id:'copy',name:'Petition scrolls',hp:6,damage:6,speed:-0.113,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

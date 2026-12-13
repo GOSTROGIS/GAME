@@ -516,6 +516,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-snow-bellwether.jpg) · [Player views](yard-snow-bellwether-players.jpg)
 
+## An ivory knot
+
+[Cal Harrow](animation/cal-harrow.gif) · When Cal rakes the sieve, move behind him before the salt fans out on frame 42.
+
+[Iva Pell](animation/iva-pell.gif) · Watch her trace the knot. Step outside the paper leaves before frame 56.
+
+[Impact frames](yard-cal-harrow.jpg) · [Player views](yard-cal-harrow-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

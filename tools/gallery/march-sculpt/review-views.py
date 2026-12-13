@@ -751,7 +751,7 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.364)) * 3
     if path.name == "paddlejaw_diver":
         p = Vector((-0.042, 0.044, 0.616))
-        c.data.ortho_scale = 3.086
+        c.data.ortho_scale = 3.29 if name == "combat" else 3.086
         c.location = p + Vector((math.sin(a), -math.cos(a), 0.193)) * 3
     if path.name == "kelp_cloak_crane":
         a, z = {
@@ -2147,6 +2147,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
                     (-1.451, 0.097, (0, 0.021, 1.11), 2.63),
                     (3.332, 0.097, (0, 0.021, 1.11), 2.63),
                     (-0.584, 0.153, (0, 0.021, 1.11), 2.63),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "cal_harrow":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.04, (0, 0.021, 1.067), 2.463),
+                    (1.571, 0.03, (0, 0.021, 1.067), 2.463),
+                    (3.142, 0.027, (0, 0.021, 1.067), 2.463),
+                    (0.477, 0.119, (0, 0.021, 1.067), 2.463),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "iva_pell":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.04, (0, 0.021, 1.067), 2.463),
+                    (1.571, 0.03, (0, 0.021, 1.067), 2.463),
+                    (3.142, 0.027, (0, 0.021, 1.067), 2.463),
+                    (0.477, 0.119, (0, 0.021, 1.067), 2.463),
                 ],
             )
         )[name]

@@ -1398,5 +1398,33 @@
       "combat": "70509674d7d3f1da21d45377a34a64d6c8ed2bff3e894d2a1df98d126c45fe32"
     },
     "sheetSha256": "9cbf53e7ae199f5b870f19aabd49645dc6d7754b5683409321c7c6f3fc921f87"
+  },
+  "cast/cal_harrow": {
+    "sha256": "7b69e89b871a962db5b7e78fcabec9de317d994981e4ffa77d2e9e821c5b5d5f",
+    "portrait": "assets/characters/npcs/reed-sisters/cal-harrow-v1.png",
+    "portraitSha256": "1d7ce01a6c06d4b81bccdaa0dc4071e09581941d52dd994f9275a5d8e2ddc01d",
+    "silhouette": "The brass sieve hangs opposite the long teeth of the rake. Salt vials circle the belt.",
+    "rear": "The hood stands away from his neck. Striped folds of cloth fall below the belt.",
+    "views": {
+      "study": "2f31b6549bffaa97c2313c7d5ded2d9be3f67f9dbd2c722f2092a3e0e950c8ba",
+      "side": "e4532f60779021afdb46b5328a7c3b9fa1ec8fa1e9fb67c969e0630a259da763",
+      "rear": "52ddf5f8b785b180ce274c6d17202fef30d0251cbd74958bc7dd7ba063d1cf83",
+      "combat": "1f2083bea70e6ccdb8f1cbf0c1a15d5fb815c1ec9e23af4c96a35fc7474fd7db"
+    },
+    "sheetSha256": "7110cb85746f778691b560d653e9928cef8098a833b1ffeab24756be1fc96708"
+  },
+  "cast/iva_pell": {
+    "sha256": "2d156d8514913d1ce4edd01a8bea4becccebc6fc758e3425fac2a53b31a4b49d",
+    "portrait": "assets/characters/npcs/reed-sisters/iva-pell-v1.png",
+    "portraitSha256": "6cb3923be8dc81aa367cda9d0fb3162fc784986c2f813ee5c11e7783986e089e",
+    "silhouette": "Two bright pins hold the cape closed above a fan of folded slips.",
+    "rear": "The split cape reveals a row of gathers over a double hem.",
+    "views": {
+      "study": "e51f861d9d4f45c74d8e12bb3c66844b488dcd742efa684ce10f75d80768188c",
+      "side": "791e065515d75c9a0a47b4235907887af57798030cfa2d16ccdcddb71e88313a",
+      "rear": "2475dc6f5c5c63024fb489e360d605ebdcf102f4d56a320e0c6c94b23b8f9018",
+      "combat": "de198a69bbc16c51111ab2cf366c9a713284eb8e6a2054ed7179ee0f44e3f834"
+    },
+    "sheetSha256": "99a9b43847e6bef02808741c77c3bb014017054548cf693d397ae47a5542a1b9"
   }
 }

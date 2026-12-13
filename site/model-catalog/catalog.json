@@ -244,25 +244,25 @@
       }
     },
     "cast/cal_harrow": {
-      "model": "work/actor-drafts/cast/cal_harrow/cal-harrow-cast-rig.glb",
-      "sha256": "106cafca9d3a2a762f59dfa31e88fa4e846197faab9672be2c8b287a88053c18",
-      "bytes": 4330908,
+      "model": "work/actor-drafts/cast/cal_harrow/courtyard/model.glb",
+      "sha256": "7b69e89b871a962db5b7e78fcabec9de317d994981e4ffa77d2e9e821c5b5d5f",
+      "bytes": 12561360,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
       }
     },
     "cast/iva_pell": {
-      "model": "work/actor-drafts/cast/iva_pell/iva-pell-cast-rig.glb",
-      "sha256": "85bec4bd761cca61817c31e95a332233f293f5a6a0030b97653e306eda89bab6",
-      "bytes": 3725440,
+      "model": "work/actor-drafts/cast/iva_pell/courtyard/model.glb",
+      "sha256": "2d156d8514913d1ce4edd01a8bea4becccebc6fc758e3425fac2a53b31a4b49d",
+      "bytes": 12425576,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
       }
     },
     "cast/tess_fen": {
@@ -6053,15 +6053,14 @@
     },
     "bestiary/paddlejaw_diver": {
       "model": "work/actor-drafts/bestiary/paddlejaw_diver/paddlejaw-diver.glb",
-      "bytes": 12555120,
-      "sha256": "48be207289e7568ab7bf149204ea43f6b2ca41b54ec8f0e46471381feb9f482b",
+      "bytes": 12555124,
+      "sha256": "ae029b1324aed8c75243dd923074e74ff77b06f2de557b62ba5e41301b8f5d49",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "b468b1caaa5707f4c7cfab25a4020b84c0404a78",
-        "timestamp": 1797106448
-      },
-      "archiveRevision": "b468b1caaa5707f4c7cfab25a4020b84c0404a78"
+        "commit": "eeb4371dbd43246fb8f89ffce0fdc09ed44aa87c",
+        "timestamp": 1797182234
+      }
     },
     "bestiary/kelp_cloak_crane": {
       "model": "work/actor-drafts/bestiary/kelp_cloak_crane/kelp-cloak-crane.glb",

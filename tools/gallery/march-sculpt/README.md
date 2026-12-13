@@ -945,3 +945,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Snow Bellwether](../../../docs/animation/snow-bellwether.gif) | bellwether.py | Head and Bell |
 | [Orrabas](../../../docs/animation/orrabas.gif) | orrabas.py | Head and Halo |
+
+### An ivory knot
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Cal Harrow](../../../docs/animation/cal-harrow.gif) | calharrow.py | Head and Sieve |
+| [Iva Pell](../../../docs/animation/iva-pell.gif) | ivapell.py | Head and Knot |
