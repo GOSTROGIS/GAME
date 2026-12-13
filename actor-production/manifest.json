@@ -45781,6 +45781,42 @@
     "work/actor-drafts/register/snow_bellwether/courtyard/submission.json": {
       "bytes": 746,
       "sha256": "884aa86e0c26cd1eb2b1b24fa76447c1d6a5bfc04471c6ac62a81dbd7ab3b7d1"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/model.glb": {
+      "bytes": 14744512,
+      "sha256": "2913299017a2ad0fa0134853cef646a083b3e5e76a7fd1235656083007a4bf48"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/review.json": {
+      "bytes": 282,
+      "sha256": "666e9ff84466fee5ffa5a467cf60537b08d92f594f8f2d55ebb4f2a5daec2980"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "c786738c930643c1d0e309d695949186439f62b7098909bd5951e0f7a24b323e"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/clips.json": {
+      "bytes": 761,
+      "sha256": "18250c92bc5576ac9b1e83dfd2071e7ba00d4755a742ce3dba496a04725d6792"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/front.webp": {
+      "bytes": 136696,
+      "sha256": "4a6e1c2c8816e131a2f23b3af4374ba8593a1b5447f5a098c4da7c8ad616af7e"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/side.webp": {
+      "bytes": 110772,
+      "sha256": "1d5d8f2843d4c95b96890f45c3ebd61aecd4e956d90e1d4b27fd2aa1958dec89"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/rear.webp": {
+      "bytes": 132052,
+      "sha256": "6d9f07180cad05d3b879e3b0df951db332a67c647e9a950eaf081a7faaded30f"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/combat.webp": {
+      "bytes": 117356,
+      "sha256": "70509674d7d3f1da21d45377a34a64d6c8ed2bff3e894d2a1df98d126c45fe32"
+    },
+    "work/actor-drafts/register/orrabas/courtyard/submission.json": {
+      "bytes": 761,
+      "sha256": "b0658ea6f6e2f2c2ce880545ab504a7b366ae60c8ef95da64d88815433637ae1"
     }
   }
 }
