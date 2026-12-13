@@ -404,5 +404,33 @@
       "combat": "e340c34fed5af9f1520a0c651af88c431b292b6d0380aefaeb6ea7ada60984b8"
     },
     "sheetSha256": "084b2b5a89d0c741dc7ab387529cb49f3a0681f097dfe00a35a516ec4b389efc"
+  },
+  "bestiary/writ_stag": {
+    "sha256": "90dbeb015ba5b9efa6d3c1c6c2f5009eea4fb621af0f7ff92886db3a5ab7318f",
+    "portrait": "assets/bestiary/forms/orchard_witnesses/writ-stag-v1.png",
+    "portraitSha256": "a9c54190f7d4f362729dddeecfea855045f402becfded8f8e99983b87f60ae3f",
+    "silhouette": "Spring blossom and red fruit frame the dark brow on opposite sides. A lined bronze boundary ring projects beyond the breast. The roots curve inward under its outer rim.",
+    "rear": "From behind, leaf clusters spread above the branch forks. A short tail lifts away from the spine. The ring clears the legs as the head turns across the lane.",
+    "views": {
+      "study": "a945c495d01b5ce64bb500e09744c7dc6766a1fcb3f95cd25e1adda16cff8037",
+      "side": "5f63d6c2d85fc97c6500d56ca808f59bafa81ec6846e28d6d8ef0a362737b529",
+      "rear": "ff64098722e624a4f7efee92a03b7f179ec2184552dc9d505a4daf5de3926e7b",
+      "combat": "53e799570458b34319643c9f8a6bdd236a28826e46825a1232fbd0eee911d354"
+    },
+    "sheetSha256": "e7722270588d44b8972150bea988ce541b6297bf62c69af24c69ba12203393a1"
+  },
+  "bestiary/shade_kite": {
+    "sha256": "f827fc3c5af6f657145996c658fece88e99beb2bc42772a77dc798a14a21268c",
+    "portrait": "assets/bestiary/forms/mirage_carriers/shade-kite-v1.png",
+    "portraitSha256": "b458052fd7a8157bd1bac2712805e7f2c1fc25cb52c090b34aefe1309131bece",
+    "silhouette": "Silver breast and crested face sit between layered black primaries. Each wing changes depth at the wrist. A raised foot brings the talons into view.",
+    "rear": "Across the back, flight feathers follow the jointed fans. Two narrow streamers trail below. The side view shows the convex mirror ahead of the legs.",
+    "views": {
+      "study": "da465a3a60e9da10920a45adfda39c27d9a453d4467d54765f4b865a8ec11e15",
+      "side": "9ecc1bcb535fe27664b62a9050bba49073eca223fe7fd82f1687ecc9f6157b5f",
+      "rear": "ecada38dd5abac0398aa7bda1862cef86352fca533de81dcdf5d66f4d88ec228",
+      "combat": "153498395db7a782e5bd7fe774f349ad44aed5a76ef8fc66effbb3b22ec4bacd"
+    },
+    "sheetSha256": "cb96a92899a9b3adcaff85e03ea56c42272ade8eefa43ebd99110f913e2ca4ed"
   }
 }

@@ -9,6 +9,7 @@ export async function loadModelCatalog(root) {
   const data=JSON.parse(await readFile(resolve(root,'site/model-catalog/catalog.json'),'utf8'));
   if(!/^[a-f\d]{40}$/.test(data.revision))throw Error('Invalid model catalog revision');
   for(const [key,rec] of Object.entries(data.actors)){
+    if(rec.archiveRevision!==undefined && !/^[a-f0-9]{40}$/.test(rec.archiveRevision))throw Error('Invalid archive revision for '+key);
     if(!/^(origins|cast|bestiary|register)\/[a-z0-9_]+$/.test(key)||
        rec.model!==`work/actor-drafts/${key}/courtyard/model.glb` && !/^work\/(actor-drafts\/(origins|cast|bestiary)\/[a-z0-9_]+\/[a-z0-9._-]+|bell-warden-rig-draft)\.glb$/.test(rec.model)||
        !/^[a-f\d]{64}$/.test(rec.sha256)||!Number.isSafeInteger(rec.bytes)||rec.bytes<20)throw Error('Invalid model record '+key);
@@ -48,7 +49,7 @@ export async function publishModelCatalog({root,out,base,yardPath,catalog,compar
     const history=item.studio?` <a href="https://github.com/GOSTROGIS/GAME/commit/${item.studio.commit}">Render commit</a>`:'';
     if(family)families.set(family,familyName);
     const type=familyName||(group==='origins'?'Playable origin':'Character');
-    const url='https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+catalog.revision+'/actor-production/'+item.model;
+    const url='https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+(item.archiveRevision??catalog.revision)+'/actor-production/'+item.model;
     return `<article class="card model-card" data-model-card data-key="${e(key)}" data-yard="${e(yardPath(key))}" data-beast="${+!!hasBeastVariants(key)}" data-name="${e(name.toLocaleLowerCase())}" data-roster="${group}" data-family="${e(family||'')}" data-tested="${+item.webgl}" data-studio="${+!!item.studio}" data-rendered="${+(item.view==='render')}" data-spoiler="${+spoiler}" ${spoiler?'hidden':''}>
     ${comparisons.get(key)}
     <div class="card-body"><span class="eyebrow">${e(type)}</span><h2>${e(name)}</h2><p>${item.webgl?'WebGL joint checked':'First-pass 3D draft'}</p>

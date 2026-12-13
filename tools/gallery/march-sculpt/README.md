@@ -209,7 +209,7 @@ These scripts use Blender 4.3.2 and the corresponding restored studio candidate.
 | Mira Croft | factionless | seed_and_soot.py | Head and Hand.-1 |
 | Una Dorr | factionless | market.py | Head and Implement |
 | Halric Penn | factionless | market.py | Head and Mailbag |
-| Fenn Kiver | factionless | seed_and_soot.py | Head and Sweep brush |
+| Fenn Kiver | factionless | kiver.py | Head and Sweep brush |
 | Joss Ell | factionless | hearthmere.py | Head and Glazier sash |
 | Mavis Latch | afterward | latch.py | Head and Shutter.1 |
 | Bodil Knell | afterward | knell.py | Head and Clapper |
@@ -526,7 +526,7 @@ Both hearth.py and cinder.py call reverse_paint.py to resample their rear painti
 
 [Bess Arn](../../../docs/animation/bess-arn.gif) braces her copper elbow against her hip as the other hand brings the forked pump key forward. Check the rolled cuff and hand contact at frame 22. Use pump.py on the original candidate.
 
-Run seed_and_soot.py on the restored scene of [Mira Croft](../../../docs/animation/mira-croft.gif) or [Fenn Kiver](../../../docs/animation/fenn-kiver.gif). It runs trades.py before binding the props. Mira’s seventeen kernels leave her open palm in a fan and reach the ground between frames 38 and 45. The individual grains are visual details. Fenn’s three straps swing from the brush grip and settle at different times. Check the tips at full extension.
+Run seed_and_soot.py on the restored scene of [Mira Croft](../../../docs/animation/mira-croft.gif) or use kiver.py for [Fenn Kiver](../../../docs/animation/fenn-kiver.gif). It runs trades.py before binding the props. Mira’s seventeen kernels leave her open palm in a fan and reach the ground between frames 38 and 45. The individual grains are visual details. Fenn’s three straps swing from the brush grip and settle at different times. Check the tips at full extension.
 
 Run hearthmere.py on each restored studio scene. It builds on alma.py and studio-heads.py. [Alma’s sweep](../../../docs/animation/alma-tern.gif) takes 38 frames. Inspect her cuff at the high point and the heel of the peel during recovery. [Joss’s brace](../../../docs/animation/joss-ell.gif) takes 32 frames. Check the grip along the sloping rail, the turned coat edge behind the window and the rear calf beneath the hem.
 
@@ -674,3 +674,12 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Veksa Nine Masks](../../../docs/animation/veksa-nine-masks.gif) | veksa.py | Head and Jaw.4 |
 | [Mother Of Reeds](../../../docs/animation/mother-of-reeds.gif) | reeds.py | Head and Living mask |
+
+### The orchard and the mirror
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Writ Stag](../../../docs/animation/writ-stag.gif) | writstag.py | Head and Harvest |
+| [Shade Kite](../../../docs/animation/shade-kite.gif) | shadekite.py | Head and Talons.1 |

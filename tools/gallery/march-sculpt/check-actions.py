@@ -9,6 +9,8 @@ from math import isfinite
 asset = Path(sys.argv[-1]).resolve()
 expected = {
     "veksa_nine_masks": (112, 46, 84, 22, 92, 78),
+    "writ_stag": (110, 44, 88, 24, 86, 76),
+    "shade_kite": (96, 34, 90, 23, 78, 62),
     "mother_of_reeds": (116, 44, 86, 22, 88, 74),
     "paten_tortoise": (108, 44, 92, 22, 82, 66),
     "vellum_tortoise": (124, 60, 81, 28, 104, 74),
@@ -278,6 +280,8 @@ for track in rig.animation_data.nla_tracks:
 
 grounded = actor in {
     "veksa_nine_masks",
+    "writ_stag",
+    "shade_kite",
     "mother_of_reeds",
     "paten_tortoise",
     "vellum_tortoise",
@@ -912,6 +916,8 @@ def sample(frame):
                 x, y, z = points[points[:, 1].argmin()]
                 assert abs(x) < 0.012 and y < -2.08 and z > 0.04
 
+        elif actor == "shade_kite" and name == "Attack" and 23 <= frame <= 68:
+            assert low > 0.001, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
     return {
@@ -4172,3 +4178,60 @@ for name, count in timings.items():
             assert track("Crook")[26, 2, 3] > 0.225
             for i in range(8):
                 assert np.max(abs(track(f"Hem.{i}") - track(f"Hem.{i}")[0])) < 0.0001
+
+    if actor == "writ_stag":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        ring = np.linalg.inv(track("Root")) @ track("Boundary")
+        assert np.max(abs(ring[:, :3, 3] - ring[0, :3, 3])) < 0.034
+        for i in range(2):
+            for s in (-1, 1):
+                foot = track(f"Leg.{i}.{s}.Foot")
+                if name == "Move":
+                    assert foot[:, 2, 3].max() > 0.298
+                elif name == "Attack" and (i, s) != (0, 1):
+                    assert np.max(abs(foot - foot[0])) < 0.0001
+        if name == "Attack":
+            cue = track("Leaf")[:, :3, 3]
+            assert cue[14, 2] > 2.4 and cue[29, 2] > 0.441
+            assert np.max(abs(cue[38:65, 2] - cue[38, 2])) < 0.001
+            assert track("Leg.0.1.Foot")[16, 2, 3] > 0.34
+            fruit = track("Harvest")[:, :3, 3]
+            a = np.radians(44)
+            side = fruit[:, 0] * np.cos(a) + fruit[:, 1] * np.sin(a)
+            ahead = fruit[:, 0] * np.sin(a) - fruit[:, 1] * np.cos(a)
+            assert side[43] > 0.813 and side[61] < -0.368 and ahead[55] > 1.734
+
+    if actor == "shade_kite":
+
+        def kite_pose(label):
+            return np.array([f[label] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for labels in [
+                [f"Wing{s}.{i}" for i in range(4)],
+                [f"Cloth{s}.{i}" for i in range(5)],
+                [f"{part}.{s}" for part in ("Leg", "Hock", "Foot", "Talons")],
+            ]:
+                joints = np.array([kite_pose(label)[:, :3, 3] for label in labels])
+                assert (
+                    np.ptp(
+                        np.linalg.norm(np.diff(joints, axis=0), axis=2), axis=1
+                    ).max()
+                    < 1e-4
+                )
+            if name == "Attack":
+                foot = kite_pose(f"Foot.{s}")[:, :3, 3]
+                assert np.ptp(foot[:23], axis=0).max() < 1e-4
+                assert np.ptp(foot[69:], axis=0).max() < 1e-4
+                toe = kite_pose(f"Talons.{s}")[:, :3, 3]
+                assert toe[:, 1].argmin() == 48 and toe[48, 1] < -1.95
+                assert 0.1 < toe[48, 2] < 0.14 and 0.15 < s * toe[48, 0] < 0.22
+        if name == "Attack":
+            patch = kite_pose("Patch")
+            assert abs(patch[15:34, :3, 3] - [0, -2.15, 0.069]).max() < 1e-4
+            size = np.linalg.norm(patch[:, :3, 0], axis=1)
+            assert np.array_equal(np.nonzero(size > 0.01)[0], np.arange(16, 33))
+            assert np.linalg.norm(kite_pose("Glare")[19, :3, 0]) > 0.55

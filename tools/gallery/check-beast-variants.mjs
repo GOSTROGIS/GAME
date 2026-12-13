@@ -92,6 +92,8 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        writ_stag:['Copper bloom','Heartwood','Rim light','Boundary','Patinated brass','Gorge','Dew','Bottle rim','Apple blossoms','Stamens','Cider'],
+        shade_kite:['Mirage sky','Mirror rim','Auburn iris','Kohl','Dark pupil','Light in eyes','Obsidian bill','Suncloth','Madder','Sun gold','High sun','Sun halo'],
         paten_tortoise:['Torn crust','Soft bread','Crust light','Bread steam','White vapour','Worn edge','Cup','Old christening linen','Twine','Dark plait','Pearl','Worn beak','Eye light','Outer iris'],
         vellum_tortoise:['Tarnished brass','Vitreous','Illuminated petition'],
         mist_hare:['Second shadow','Silver lining','Outline eye','Salt paper','Fold reverse','Faded size','Tarnished edge','Leather','Moonstone','Evening paper'],

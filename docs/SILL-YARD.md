@@ -230,6 +230,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-veksa-nine-masks.jpg) · [Player views](yard-veksa-nine-masks-players.jpg)
 
+## The orchard and the mirror
+
+[Writ Stag](animation/writ-stag.gif) · A single leaf drops on frame 37 before the autumn bough swings across the lane on frame 56.
+
+[Shade Kite](animation/shade-kite.gif) · Step out of the patch of reflected light before the bird drops its talons on frame 48.
+
+[Impact frames](yard-writ-stag.jpg) · [Player views](yard-writ-stag-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

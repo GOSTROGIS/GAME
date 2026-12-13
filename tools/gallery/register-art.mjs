@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['oris_clegg', {
+    house: 'pelt_court',
+    alt: 'A brindled boar in an oxblood waistcoat uncoils a black rope around the graves. A ring hangs from his neck.',
+  }],
+  ['dilla_crimp', {
+    house: 'pelt_court',
+    alt: 'A squirrel with black ear tufts tests the scent of red sealing wax beside a stove. One quilted glove cradles an open tin of charcoal.',
+  }],
   ['sister_orra', {
     house: 'ninth_hour',
     alt: 'An eyeless cantor raises two ringed hands in a burnt choir loft. Red leather bellows open behind her like a second pair of lungs.',

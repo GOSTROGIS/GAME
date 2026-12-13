@@ -61,6 +61,9 @@ for(const [id,profile] of Object.entries(legacyProfiles)){
   assert.equal(yardEntry({id,...profile},'people',model,model,{key,frames},'test'),null);
   assert.equal(trial(model,{key,frames:{...frames,Victory:0}}),null);
   assert.equal(trial(model,{key,frames}).impact,profile.move[0]/24);
+  assert.ok(trial(model,{key,frames}).url.endsWith("/test/actor-production/fixture.glb"));
+  model.archiveRevision="a".repeat(40);
+  assert.ok(trial(model,{key,frames}).url.endsWith("/"+model.archiveRevision+"/actor-production/fixture.glb"));
   if(marchOpponents[id])assert.equal(marchOpponents[id].key,key);
 }
 for(const id of roster){

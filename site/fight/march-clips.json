@@ -956,6 +956,17 @@
       "Yield": 54
     }
   },
+  "f827fc3c5af6f657145996c658fece88e99beb2bc42772a77dc798a14a21268c": {
+    "key": "bestiary/shade_kite",
+    "frames": {
+      "Idle": 96,
+      "Move": 34,
+      "Attack": 90,
+      "Hit": 23,
+      "Victory": 78,
+      "Yield": 62
+    }
+  },
   "12112d47d575f8e4c99cc44fed35ebb63557eb6f234e3dfba2568bf9d3cb8850": {
     "key": "bestiary/shale_pincer",
     "frames": {
@@ -1306,6 +1317,17 @@
       "Hit": 17,
       "Victory": 62,
       "Yield": 44
+    }
+  },
+  "90dbeb015ba5b9efa6d3c1c6c2f5009eea4fb621af0f7ff92886db3a5ab7318f": {
+    "key": "bestiary/writ_stag",
+    "frames": {
+      "Idle": 110,
+      "Move": 44,
+      "Attack": 88,
+      "Hit": 24,
+      "Victory": 86,
+      "Yield": 76
     }
   },
   "24d11f938c1327506f5c385cff9d7dd9a4bdc1de5ebe0fb3a6cc4b37aeb7f085": {
@@ -1715,7 +1737,7 @@
       "Yield": 67
     }
   },
-  "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282": {
+  "e0ccfacf2f5e649fcc5ef16f3bb19d98f2a236c750377c5ca741c83568e56f8b": {
     "key": "cast/fenn_kiver",
     "frames": {
       "Idle": 72,

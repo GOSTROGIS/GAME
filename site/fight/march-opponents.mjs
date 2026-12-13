@@ -250,6 +250,7 @@ function catalogKey(id,group){
 
 export function yardEntry(row, group, model, review, ledger, revision) {
   const key = catalogKey(row.id,group);
+  revision=model?.archiveRevision??revision;
   if (!model?.webgl || review?.sha256 !== model.sha256 || ledger?.key !== key) return null;
   const legacy=legacyProfiles[row.id];
   if(legacy ? legacy.group!==group : ['bosses','bestiary','cast','register'].includes(group))return null;

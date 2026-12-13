@@ -1,5 +1,5 @@
 {
-  "revision": "b8dd32d1e69bc3556c5b8d84809f617c54e9ce5b",
+  "revision": "cb62951b2294816a0be1856f07710f7499125b32",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3643,14 +3643,14 @@
       }
     },
     "bestiary/writ_stag": {
-      "model": "work/actor-drafts/bestiary/writ_stag/writ-stag-authored.glb",
-      "sha256": "aa0b0e228a3c5da086989792bd90c472a6a0102ac906dea444e9c00534159d15",
-      "bytes": 5569336,
+      "model": "work/actor-drafts/bestiary/writ_stag/courtyard/model.glb",
+      "sha256": "90dbeb015ba5b9efa6d3c1c6c2f5009eea4fb621af0f7ff92886db3a5ab7318f",
+      "bytes": 7081500,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978812,
-        "commit": "d6020d0dd290c8ca9509d9941077cbd91b0626d2"
+        "commit": "cb62951b2294816a0be1856f07710f7499125b32",
+        "timestamp": 1797122382
       }
     },
     "bestiary/pew_auger": {
@@ -3896,14 +3896,14 @@
       }
     },
     "bestiary/shade_kite": {
-      "model": "work/actor-drafts/bestiary/shade_kite/shade-kite-authored.glb",
-      "sha256": "fed6372c3d1b3eaed0861044673619a1fde03b2e5f1e7ec5e6007e141b216376",
-      "bytes": 3348852,
+      "model": "work/actor-drafts/bestiary/shade_kite/courtyard/model.glb",
+      "sha256": "f827fc3c5af6f657145996c658fece88e99beb2bc42772a77dc798a14a21268c",
+      "bytes": 9198872,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978812,
-        "commit": "d6020d0dd290c8ca9509d9941077cbd91b0626d2"
+        "commit": "cb62951b2294816a0be1856f07710f7499125b32",
+        "timestamp": 1797122382
       }
     },
     "bestiary/falsewater_camel": {
@@ -4458,13 +4458,13 @@
     },
     "cast/fenn_kiver": {
       "model": "work/actor-drafts/cast/fenn_kiver/fenn-kiver.glb",
-      "bytes": 8824524,
-      "sha256": "f626029821c496206bf11bef472f087c74e635ac3b18e12061eaafbc9f88a282",
+      "bytes": 10867716,
+      "sha256": "e0ccfacf2f5e649fcc5ef16f3bb19d98f2a236c750377c5ca741c83568e56f8b",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "e905892e52a0b8c75afc655f784ca8844f4dcb6f",
-        "timestamp": 1797083477
+        "commit": "cb62951b2294816a0be1856f07710f7499125b32",
+        "timestamp": 1797122382
       }
     },
     "bestiary/hearth_draft": {
@@ -4542,7 +4542,8 @@
       "studio": {
         "commit": "a664ca6b2fbe5078133dc81b631816f53661de37",
         "timestamp": 1797083704
-      }
+      },
+      "archiveRevision": "a664ca6b2fbe5078133dc81b631816f53661de37"
     },
     "cast/cato_cress": {
       "model": "work/actor-drafts/cast/cato_cress/cato-cress.glb",
@@ -4850,7 +4851,8 @@
       "studio": {
         "commit": "371725ed97bbb97ae71f9106818eb4f5c2cf87fe",
         "timestamp": 1797077084
-      }
+      },
+      "archiveRevision": "371725ed97bbb97ae71f9106818eb4f5c2cf87fe"
     },
     "bestiary/mound_knocker": {
       "model": "work/actor-drafts/bestiary/mound_knocker/mound-knocker.glb",

@@ -1173,6 +1173,28 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.069 if name != "combat" else 0.236))
             * 3
         )
+    if path.name == "writ_stag":
+        p = Vector((0.157, -0.172, 1.692))
+        c.data.ortho_scale = 4.386
+        a = {"front": 0, "side": 2.339, "rear": 3.91, "combat": 1.071}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.101 if name != "combat" else 0.44))
+            * 3
+        )
+    if path.name == "shade_kite":
+        p = Vector(
+            (-0.186, 0.168, 1.525)
+            if name == "combat"
+            else (0, 0.737 if name == "side" else 0.367, 1.155)
+        )
+        a, z, c.data.ortho_scale = {
+            "front": (-0.445, 0.23, 5.633),
+            "side": (1.249, -0.057, 4.566),
+            "rear": (2.64, 0.732, 5.856),
+            "combat": (-0.902, 0.351, 5.583),
+        }[name]
+        c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
     if path.name == "veksa_nine_masks":
         p = Vector((0.127, -0.398, 1.578))
         c.data.ortho_scale = 3.6

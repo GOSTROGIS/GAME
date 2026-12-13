@@ -90,6 +90,18 @@ export const legacyProfiles={
     move:[56, 2.87, -18, 2.86, 'The staff rises and roots circle your shadow. Step beyond the knot.', {radius:.76,engage:2.11}],
     recovery:1.12
   },
+  writ_stag:{
+    group:'bestiary',name:'Writ Stag',region:'Graven March',
+    viewHeight:3.4,
+    move:[56, 3.33, 44, 3.38, 'A bough drops one leaf. Cross behind it before the antlers sweep.', 1.14],
+    recovery:1.01
+  },
+  shade_kite:{
+    group:'bestiary',name:'Shade Kite',region:'Salt Waste',
+    viewHeight:3.9,
+    move:[48, 2.83, 0, 2, 'Light flashes on the ground. Walk out of the reflection before the dive.', {radius:.63,engage:2.2}],
+    recovery:.94
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],
