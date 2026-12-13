@@ -1297,7 +1297,7 @@
       "Yield": 58
     }
   },
-  "a68d0a83aaf5bb3e9737d75585a7a130e6f710e6654db79c473e2280afe967ef": {
+  "21da2d564c20c6d103cec1cbb360e771388ff20b68ae603278dff0eb9bd3f322": {
     "key": "bestiary/threadbare_mouser",
     "frames": {
       "Idle": 104,
@@ -2595,6 +2595,17 @@
       "Yield": 74
     }
   },
+  "df0d5f5ea2cb779208623b1a726f7501d2bbc76c2471f633730c800be066f978": {
+    "key": "cast/orik_senn",
+    "frames": {
+      "Idle": 109,
+      "Move": 40,
+      "Attack": 72,
+      "Hit": 24,
+      "Victory": 86,
+      "Yield": 72
+    }
+  },
   "be4f8639940439d8975b6ab1477006e099ef9d2b4bbdec7c6a59f2a36cce86f5": {
     "key": "cast/orrel_lash",
     "frames": {
@@ -2824,6 +2835,17 @@
       "Hit": 17,
       "Victory": 78,
       "Yield": 58
+    }
+  },
+  "18099126565198cfcd6cd7f732a9199474cf18d2af4137a5603572e272835b3e": {
+    "key": "cast/sava_quench",
+    "frames": {
+      "Idle": 102,
+      "Move": 43,
+      "Attack": 84,
+      "Hit": 25,
+      "Victory": 96,
+      "Yield": 79
     }
   },
   "318e87cb2c76d6698309e9dc543d7e33310cb3eb84227300009f351f544fa3ac": {

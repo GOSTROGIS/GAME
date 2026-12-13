@@ -856,6 +856,40 @@ export const fittings=new Map([
       {id:'phial',name:'Fever phials',hp:5,damage:6,speed:-0.122,weight:12}
     ]}
   ]}],
+  ['orik_senn',{name:'Orik Senn',file:'orik-gear.glb',center:[0,1.611,.092],span:1.68,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Forge hair'},
+      {id:'span',name:'Span gauge',hp:4,speed:0.126,weight:3},
+      {id:'loupe',name:'Smith’s loupes',hp:12,damage:1,speed:-0.087,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Charcoal wool'},
+      {id:'scale',name:'Graduated plates',hp:8,damage:1,speed:0.132,weight:7},
+      {id:'square',name:'Folding squares',hp:23,damage:2,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Leather guards'},
+      {id:'pins',name:'Pattern studs',hp:2,damage:3,speed:0.055,weight:4},
+      {id:'bow',name:'Bow calipers',hp:5,damage:6,speed:-0.139,weight:12}
+    ]}
+  ]}],
+  ['sava_quench',{name:'Sava Quench',file:'sava-gear.glb',center:[0,1.637,.118],span:1.66,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Swept hair'},
+      {id:'steam',name:'Mist veil',hp:5,damage:1,speed:0.122,weight:4},
+      {id:'salt',name:'Blue salt crown',hp:11,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Waxed wool'},
+      {id:'dish',name:'Copper basins',hp:8,speed:0.135,weight:7},
+      {id:'basket',name:'Quench baskets',hp:23,damage:1,speed:-0.181,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Heat cloth'},
+      {id:'tile',name:'Glaze tests',hp:2,damage:3,speed:0.053,weight:3},
+      {id:'flask',name:'Cooling flasks',hp:6,damage:6,speed:-0.135,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

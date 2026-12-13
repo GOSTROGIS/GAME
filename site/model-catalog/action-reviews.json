@@ -1538,5 +1538,33 @@
       "combat": "9184737553adf0bb55c7bcce598a758da12322f8563e33ffa053347b7a533d68"
     },
     "sheetSha256": "d8334b7ea6b4ad34eb8be04dd89b5bbd01ae58c2f0ad1447de8dedb0a8225221"
+  },
+  "cast/orik_senn": {
+    "sha256": "df0d5f5ea2cb779208623b1a726f7501d2bbc76c2471f633730c800be066f978",
+    "portrait": "assets/characters/npcs/cinder-compact/orik-senn-v1.png",
+    "portraitSha256": "b1e93012610b5c17aab30103bd94fe404f207a963859988357571cf2aadc313d",
+    "silhouette": "The open calipers curve away from the thigh under the plated shoulder.",
+    "rear": "Crossed leather straps and the raised collar break up the back of the coat.",
+    "views": {
+      "study": "175b0ad01bdbf346ea0e5144c1a6edea25591b6e05d5ebd231d199f7b91fb0f2",
+      "side": "73b76ae3477faa5f51ef43b79ec61f861e126115828fa2646ad2448acb90757f",
+      "rear": "cf205e73ecd231885c38d000fd39308da1411407d60607382e0fe56e4abd3cde",
+      "combat": "42e99a3b8eb770507f5ba344bc40d04f3ee086bb8904433fa73a0e5968c450de"
+    },
+    "sheetSha256": "32775755199e9181680c909025cfc8fa841334f1be84d5643c32c891da53383f"
+  },
+  "cast/sava_quench": {
+    "sha256": "18099126565198cfcd6cd7f732a9199474cf18d2af4137a5603572e272835b3e",
+    "portrait": "assets/characters/npcs/cinder-compact/sava-quench-v1.png",
+    "portraitSha256": "b3f9118d3f19648c70dc87d6867bcb2a8c57aa1135c21477158f53edc1706ee6",
+    "silhouette": "An open row of samples catches the light beside the bowed basket handle. Each hand closes around its own carrier.",
+    "rear": "The braid wraps around the bun above a red scarf and the crossed straps.",
+    "views": {
+      "study": "eda1236fd4d02d282fa70f20e9b79dad6468b590d726eb53419e99c0dc81f121",
+      "side": "bae472e7c932d5f852e12f57667ccb21ad0b92f015f5a540f3c69a1e534f0821",
+      "rear": "b43bcda00c1b18683d6703fe5b41f9efb75d600462212a38d9ee251add16bf43",
+      "combat": "91dce14251084bc858b8d48e1b0ef27af913a8a6d4c62dc4ec2ba5bf4b3085e1"
+    },
+    "sheetSha256": "8e947dcdaabd6ed9c739a6366c3ba88546237d0314d5977820b1e8f435adfcf1"
   }
 }

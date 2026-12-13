@@ -370,6 +370,18 @@ The physician pays once in gold and again with a tooth. Mardek seals the dose in
 
 ![Mardek Twice Paid in both sets from the front and back, attacking and moving](mardek-gear.jpg)
 
+### [Orik Senn](https://gostrogis.github.io/GAME/fight/?player=orik_senn&opponent=knucklelatch)
+
+The Last Smith keeps the town’s lawful inch on a brass strip above his brow. Sava uses the old measure. The span gauge, plates and studs add 14 health and 4 damage at 14 load. Loupes, squares and calipers weigh 46.
+
+![Orik Senn in both sets from the front and back, attacking and moving](orik-gear.jpg)
+
+### [Sava Quench](https://gostrogis.github.io/GAME/fight/?player=sava_quench&opponent=knucklelatch)
+
+Sava fired six clay tiles before Cinderward’s last quench. Each holds a different shade of blue. The veil, basins and tests add 15 health and 4 damage at 14 load. Crown, baskets and flasks weigh 46.
+
+![Sava Quench in both sets from the front and back, attacking and moving](sava-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

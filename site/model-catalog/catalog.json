@@ -1,5 +1,5 @@
 {
-  "revision": "4338d96da5ceed91d2b9f23ecf6f90ade83d993e",
+  "revision": "46a40d97742ca45c9e89edd41621a3a4eccadbb4",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -288,25 +288,25 @@
       }
     },
     "cast/orik_senn": {
-      "model": "work/actor-drafts/cast/orik_senn/landmark-distal-torso-inset-rig.glb",
-      "sha256": "e1e02caddb3c401a69005307aa1365ec6b7f8a6b2e58d07ecf210b51e444deb8",
-      "bytes": 3753984,
+      "model": "work/actor-drafts/cast/orik_senn/courtyard/model.glb",
+      "sha256": "df0d5f5ea2cb779208623b1a726f7501d2bbc76c2471f633730c800be066f978",
+      "bytes": 12713436,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "46a40d97742ca45c9e89edd41621a3a4eccadbb4",
+        "timestamp": 1797183875
       }
     },
     "cast/sava_quench": {
-      "model": "work/actor-drafts/cast/sava_quench/landmark-distal-torso-inset-rig.glb",
-      "sha256": "7a566343cfa0a3d5e211b61394ac2dd69f641ef33dfb10c1ec2adda2e94fa036",
-      "bytes": 3942644,
+      "model": "work/actor-drafts/cast/sava_quench/courtyard/model.glb",
+      "sha256": "18099126565198cfcd6cd7f732a9199474cf18d2af4137a5603572e272835b3e",
+      "bytes": 14018368,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "46a40d97742ca45c9e89edd41621a3a4eccadbb4",
+        "timestamp": 1797183875
       }
     },
     "cast/tarn_widow": {
@@ -6504,15 +6504,14 @@
     },
     "bestiary/threadbare_mouser": {
       "model": "work/actor-drafts/bestiary/threadbare_mouser/threadbare-mouser.glb",
-      "bytes": 7738216,
-      "sha256": "a68d0a83aaf5bb3e9737d75585a7a130e6f710e6654db79c473e2280afe967ef",
+      "bytes": 8440792,
+      "sha256": "21da2d564c20c6d103cec1cbb360e771388ff20b68ae603278dff0eb9bd3f322",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de",
-        "timestamp": 1797113292
-      },
-      "archiveRevision": "14b7195342d9ab9f68efde0ac6d7d245aa93d7de"
+        "commit": "46a40d97742ca45c9e89edd41621a3a4eccadbb4",
+        "timestamp": 1797183875
+      }
     },
     "cast/lissi_dell": {
       "model": "work/actor-drafts/cast/lissi_dell/lissi-dell.glb",

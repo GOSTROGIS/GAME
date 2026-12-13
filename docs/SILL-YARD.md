@@ -556,6 +556,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-brine-camel.jpg) · [Player views](yard-brine-camel-players.jpg)
 
+## A furnace in the rain
+
+[Orik Senn](animation/orik-senn.gif) · Watch the calipers open. Clear the sparks on frame 42.
+
+[Sava Quench](animation/sava-quench.gif) · The lifted basket spills a rolling cloud of steam on frame 50.
+
+[Impact frames](yard-orik-senn.jpg) · [Player views](yard-orik-senn-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

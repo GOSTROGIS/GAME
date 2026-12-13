@@ -526,6 +526,16 @@ export const legacyProfiles={
     move:[53, 3.07, 0, 3.18, 'Watch the scales tilt. As his head goes back, step off the path of the gold tooth.', .46],
     recovery:1.08
   },
+  orik_senn:{
+    group:'cast',name:'Orik Senn',region:'Cinderward',
+    move:[42, 2.62, 0, 2.22, 'The calipers open. Move behind Orik before the hammer fans sparks across the stones.', .77],
+    recovery:1.06
+  },
+  sava_quench:{
+    group:'cast',name:'Sava Quench',region:'Cinderward',
+    move:[50, 2.89, 0, 2.18, 'Watch the basket rise. Step wide when Sava tips it and the steam rolls out.', .85],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

@@ -129,6 +129,23 @@ for _ in range(1270):
         pick(tow),
         r(0.003, 0.012),
     )
+# Clumps of damp tow spill out behind the last strap.
+state = m.rng.getstate()
+for i in range(82):
+    t = r(0.047, 0.188)
+    a = r(-0.57, pi + 0.57)
+    fall = r(0.041, 0.175)
+    drag = r(0.111, 0.217)
+    for j in range(6):
+        q, w, _ = hide(t + r(-0.011, 0.011), (a + r(-0.071, 0.071)) / tau)
+        fibre(
+            q,
+            P(0.091 * cos(a), -drag, 0.119 * sin(a) - fall) * r(0.72, 1.23),
+            w,
+            pick(tow),
+            r(0.004, 0.009),
+        )
+m.rng.setstate(state)
 # Salvaged lifting straps cross the back in four places, with loose yarn at the hems.
 for i, (mid, col) in enumerate(
     [(0.226, red), (0.345, m.back), (0.569, red), (0.684, m.front)]

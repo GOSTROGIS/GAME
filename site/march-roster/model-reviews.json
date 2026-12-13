@@ -2483,17 +2483,17 @@
     "sheetSha256": "db8775f332a74c2d8d05886e4b337cc9ee8c32009b830456a77f5d195a34e0d3"
   },
   "bestiary/threadbare_mouser": {
-    "sha256": "a68d0a83aaf5bb3e9737d75585a7a130e6f710e6654db79c473e2280afe967ef",
+    "sha256": "21da2d564c20c6d103cec1cbb360e771388ff20b68ae603278dff0eb9bd3f322",
     "portraitSha256": "cef06ef3ba770ca07efa75b76757f617fd499defc59c658453c6626442490372",
-    "silhouette": "The head dips below the shoulder line. Both forefeet reach out on 39.",
-    "rear": "The tail coils to one side before the pounce and unrolls on landing.",
+    "silhouette": "Coarse tow projects past the last red fastening.",
+    "rear": "Loose clumps hang at different lengths over the hind legs.",
     "views": {
-      "study": "226ee3927043835bf6593c74eeaf75b6f0cb027a257a8f3d3e6880e9ab329517",
-      "side": "d0670f8945530d35b4ed59f84c9e9a8fed93180f7060a02784462a341bc53ea1",
-      "rear": "ecdd21f9d9e97b6c0d914e9d600149fdc64783fca0edd340707c5b830a7d0938",
-      "combat": "b42fdbbb15b6dfcca8c45bf3dc6e9829bdde150ef528b79290170533406ba7bc"
+      "study": "74a15fe98df0c32f325885a7ef578fa18b506f7889ee5628f001b91a324035cf",
+      "side": "1e78e2c596b4235b19e8cbcebf306416086250afbb08e6c30d3caa4a17139856",
+      "rear": "8f6036973882850a286b3d292604dfda474cb5c4d48e21210a04b2bbd184bffc",
+      "combat": "ea50884cbeacb616c38d5d630c564a5904a228e7c5efdf7897731db90bd16e37"
     },
-    "sheetSha256": "53ade1c52632504806afd5bea429c7b7b2feade7216766da94249a89a19937ae"
+    "sheetSha256": "968283c74535b15c86043c4f896721927d98af64a0db9a58deb32b11170d6bdf"
   },
   "cast/lissi_dell": {
     "sha256": "b8d4a10c598a87adaeb0d2a5c1c953ad007d0668a79bc6849b2a642974f5f6fc",

@@ -980,3 +980,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Brine Camel](../../../docs/animation/brine-camel.gif) | brinecamel.py | Head and Medicine |
 | [Mardek Twice Paid](../../../docs/animation/mardek-twice-paid.gif) | mardek.py | Head and Scale.1 |
+
+### A furnace in the rain
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Orik Senn](../../../docs/animation/orik-senn.gif) | oriksenn.py | Head and Caliper |
+| [Sava Quench](../../../docs/animation/sava-quench.gif) | savaquench.py | Head and Basket |
