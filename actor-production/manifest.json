@@ -46969,6 +46969,42 @@
     "work/actor-drafts/register/griff_thatcham/courtyard/submission.json": {
       "bytes": 777,
       "sha256": "f6740e9f27209574caec965f5b0e9080bd8d916a5be1b07f87009d8e265eade0"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/model.glb": {
+      "bytes": 9900856,
+      "sha256": "3ba35d6a7395893a731bf9063293dd8e224e66e123451f9becc7e36c69c93fb5"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/review.json": {
+      "bytes": 303,
+      "sha256": "2771d233e76aa2ef27b7071a5bf97972e5dcc1ef309430207c9525461e26d998"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "a7d90a384f032cd1a7e368200f66b4a522420d962ece10c4893b9cc854d6a6a8"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/clips.json": {
+      "bytes": 758,
+      "sha256": "a47b1184e5f422c23245a034dc3525937cf9e82148e5da6f3fc3564025af691b"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/front.webp": {
+      "bytes": 59262,
+      "sha256": "d56ffe6d43ff35410f8b20c467e2e52c4d417f24dacfdc334436f18eabc01a67"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/side.webp": {
+      "bytes": 58544,
+      "sha256": "7bbb2b6e686a7290f3b13c349f19c01da8d2b3db0a4e10b301cadb846a0fd8b8"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/rear.webp": {
+      "bytes": 52562,
+      "sha256": "1bcdeeb88802f86638a358bf4e7611697079e8b3fe53e1275c59e43f48534d0b"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/combat.webp": {
+      "bytes": 61104,
+      "sha256": "c53c39e8e485e8091c2e772226649e270e41f585fbfbc50a37811f129e466e8d"
+    },
+    "work/actor-drafts/register/batty_latchford/courtyard/submission.json": {
+      "bytes": 774,
+      "sha256": "645288476f05862baafec9e9eedfd32efb44447d9e3d66e11bbcd6eca20a68e5"
     }
   }
 }
