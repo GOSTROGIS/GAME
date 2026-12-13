@@ -681,7 +681,7 @@
       "Yield": 62
     }
   },
-  "155adf2cd5e5839ae05d4836bac6fd905b59932be0b62c69f035f9ff82af3503": {
+  "bfd6b61da3a6b1f943c478a142e620661bf72647f374bb7fce7f259334acc9c6": {
     "key": "bestiary/milepost_mimic",
     "frames": {
       "Idle": 108,
@@ -2408,6 +2408,17 @@
       "Yield": 42
     }
   },
+  "3de3dca802b971e917bf750f3234c17aa6d93edf566419a67e6b5e288bcccb93": {
+    "key": "cast/mera_bolt",
+    "frames": {
+      "Idle": 96,
+      "Move": 36,
+      "Attack": 68,
+      "Hit": 21,
+      "Victory": 78,
+      "Yield": 63
+    }
+  },
   "653d86523c99d2f189ddfaa34513084873325f5a4207a771a867599882180678": {
     "key": "cast/mera_glade",
     "frames": {
@@ -2923,6 +2934,17 @@
       "Hit": 17,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "658b0ed478b936dcacf8b7e2bb78fbe2ba5412053b22c842732dce756f133722": {
+    "key": "cast/tarn_widow",
+    "frames": {
+      "Idle": 122,
+      "Move": 42,
+      "Attack": 90,
+      "Hit": 26,
+      "Victory": 93,
+      "Yield": 81
     }
   },
   "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4": {

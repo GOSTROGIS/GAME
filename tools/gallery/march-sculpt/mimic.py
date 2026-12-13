@@ -342,6 +342,28 @@ for s in sides:
         )
     beam(P(-0.082 * s, -0.05, 1.263), P(0.486 * s, 0.066, 2.207), 0.058, frame)
     stonepiece(P(0.461 * s, 0.109, 2.063), R * 0.133, -F * 0.129, Z * 0.257, frame)
+    # Crustose lichen colonises the damp upper corner and creeps onto the front.
+    state = rng.getstate()
+    for j in range(9 if s < 0 else 6):
+        center = P(s * rng.uniform(0.412, 0.531), 0.214, rng.uniform(2.105, 2.26))
+        for k in range(11):
+            ang = k * 2.4
+            p = center + P(
+                s * 0.011 * k**0.6 * cos(ang), 0.01, 0.014 * k**0.6 * sin(ang)
+            )
+            size = rng.uniform(0.012, 0.033)
+            oval(p, R * size, -F * 0.021, Z * size * 0.9, moss, frame, 9, 5)
+            oval(
+                p + F * 0.019,
+                R * size * 0.62,
+                -F * 0.005,
+                Z * size * 0.53,
+                pollen if k % 3 == 0 else stone,
+                frame,
+                7,
+                4,
+            )
+    rng.setstate(state)
     tie(P(0.293 * s, 0.093, 2.186), R, 0.141, frame)
 beam(P(-0.344, -0.06, 1.173), P(0.344, -0.06, 1.173), 0.124, body)
 tie(P(0, -0.03, 1.281), Z, 0.278, body)
@@ -364,7 +386,19 @@ for s, (n, a, k, h, q) in legs.items():
         tie(k.lerp(h, t), k - h, 0.138, shin)
     for j in range(4):
         p = h + A(0.093 * (j - 1.5), 0.159 - 0.031 * abs(j - 1.5), -0.068)
-        block(p, R * 0.083, -F * 0.196, Z * 0.091, foot, back, (254, 551), True)
+        length = ([0.19, 0.148, 0.2, 0.125] if s < 0 else [0.133, 0.203, 0.174, 0.182])[
+            j
+        ]
+        block(
+            p - F * (0.196 - length) * 0.36,
+            R * 0.083,
+            -F * length,
+            Z * (0.08 + 0.011 * cos(j + s)),
+            foot,
+            back,
+            (254, 551),
+            True,
+        )
         block(
             p + A(0, -0.091, 0.097),
             R * 0.077,

@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 37 · Still open 101. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 39 · Still open 99. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -236,6 +236,8 @@ Original findings 138 · Reviewed replacements 37 · Still open 101. Select a na
 | [cast/roan_drel](../site/model-catalog/views/cast-roan_drel.webp) | P1 | [`c1c705b677`](animation/roan-drel.gif) | The raised shell brushes one ear. The other hand holds a shallow bowl beneath the cloak. Loose rushes separate the mantle from long vertical pleats. |
 | [cast/orik_senn](../site/model-catalog/views/cast-orik_senn.webp) | P1 | [`df0d5f5ea2`](animation/orik-senn.gif) | The open calipers curve away from the thigh under the plated shoulder. Crossed leather straps and the raised collar break up the back of the coat. |
 | [cast/sava_quench](../site/model-catalog/views/cast-sava_quench.webp) | P0 | [`1809912656`](animation/sava-quench.gif) | An open row of samples catches the light beside the bowed basket handle. Each hand closes around its own carrier. The braid wraps around the bun above a red scarf and the crossed straps. |
+| [cast/tarn_widow](../site/model-catalog/views/cast-tarn_widow.webp) | P1 | [`658b0ed478`](animation/tarn-widow.gif) | Individual iron keys hang beside the wheel, opposite the lever. The lifted chin clears the high collar. The short mantle parts above long tapered coat panels and a weighted hem. |
+| [cast/mera_bolt](../site/model-catalog/views/cast-mera_bolt.webp) | P1 | [`3de3dca802`](animation/mera-bolt.gif) | The folded jack sits opposite a low spanner and a belt of brass bolts. The red scarf stands clear of the high collar and pleated back. |
 | [cast/pritch_glass](../site/model-catalog/views/cast-pritch_glass.webp) | P0 | [`30389b379e`](animation/pritch-glass.gif) | Brass goggles sit above the furrowed brow. One fist holds the strap, the other the curved tool. A row of phials hangs above the split coat. Blue grey glass samples rise through brass sleeves at different angles above the woven pack. The roll strapped along the side clears the hem. |
 | [cast/vellin_the_unwritten](../site/model-catalog/views/cast-vellin_the_unwritten.webp) | P0 | [`7f295d13cf`](animation/vellin-the-unwritten.gif) | The brass compass stands open in the left hand and a line of chalk curves above the right. Scrolls hang at two heights across a mended coat. A tipped wooden frame crosses the leather back straps. Its split corners and a few strands of cloth project above the shoulders. The dark panels fall clear of the boots. |
 | [cast/arch_lumen_seraphel_orr](../site/model-catalog/views/cast-arch_lumen_seraphel_orr.webp) | P0 | [`0b9e6c1221`](animation/arch-lumen-seraphel-orr.gif) | The white veil separates from the dark grille. A missing length of tracery breaks the upper arc of the gilded rose. Fine jointed gloves fall beside the greaves. The rose stands off the back of the hood in profile. Fluting at the toes, strips of gold edging and a pleated train remain visible from the side. |

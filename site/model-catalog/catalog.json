@@ -1,5 +1,5 @@
 {
-  "revision": "2c90b460420a6bb13080c357a929e4b6058cad02",
+  "revision": "a3266ba0b113553a7e8c3b74b933e323fa895685",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -310,25 +310,25 @@
       }
     },
     "cast/tarn_widow": {
-      "model": "work/actor-drafts/cast/tarn_widow/landmark-distal-torso-inset-rig.glb",
-      "sha256": "90134d95077b7775b869ea17ca1c262bf41cf1b4c756b9de228b2450ed76153b",
-      "bytes": 4076560,
+      "model": "work/actor-drafts/cast/tarn_widow/courtyard/model.glb",
+      "sha256": "658b0ed478b936dcacf8b7e2bb78fbe2ba5412053b22c842732dce756f133722",
+      "bytes": 14242492,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "4ce0b113accd55778a6fd42f8ad76ef0ffe9dbe1",
+        "timestamp": 1797189518
       }
     },
     "cast/mera_bolt": {
-      "model": "work/actor-drafts/cast/mera_bolt/mera-bolt-cast-rig.glb",
-      "sha256": "7d95f0e013db481b32a644031e4f94a6f5da9ec978b61023a4e325a3b72cbf78",
-      "bytes": 4891684,
+      "model": "work/actor-drafts/cast/mera_bolt/courtyard/model.glb",
+      "sha256": "3de3dca802b971e917bf750f3234c17aa6d93edf566419a67e6b5e288bcccb93",
+      "bytes": 13634456,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "4ce0b113accd55778a6fd42f8ad76ef0ffe9dbe1",
+        "timestamp": 1797189518
       }
     },
     "cast/dain_coal": {
@@ -6702,13 +6702,13 @@
     },
     "bestiary/milepost_mimic": {
       "model": "work/actor-drafts/bestiary/milepost_mimic/milepost-mimic.glb",
-      "bytes": 7936092,
-      "sha256": "155adf2cd5e5839ae05d4836bac6fd905b59932be0b62c69f035f9ff82af3503",
+      "bytes": 8950120,
+      "sha256": "bfd6b61da3a6b1f943c478a142e620661bf72647f374bb7fce7f259334acc9c6",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "59fbb9a406c9c78f1ce06bb8995f7308d3c65318",
-        "timestamp": 1797116955
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "bestiary/thistle_charger": {

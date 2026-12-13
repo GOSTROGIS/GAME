@@ -572,6 +572,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-noon-shrike.jpg) · [Player views](yard-noon-shrike-players.jpg)
 
+## The lock works
+
+[Tarn Widow](animation/tarn-widow.gif) · The wheel turns before the pull. Clear the furnace gates before frame 54.
+
+[Mera Bolt](animation/mera-bolt.gif) · Watch the spindle inside the cage. The scrap flies out on frame 38.
+
+[Impact frames](yard-tarn-widow.jpg) · [Player views](yard-tarn-widow-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

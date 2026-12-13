@@ -388,6 +388,18 @@ The baker knows a new day has come when a bird dies on his roof. The Lord keeps 
 
 ![The Lord of the Minute in both sets from the front and back, attacking and moving](minute-gear.jpg)
 
+### [Tarn Widow](https://gostrogis.github.io/GAME/fight/?player=tarn_widow&opponent=knucklelatch)
+
+Tarn puts on the black wreath when she takes command of the Widow Forge. At dawn she passes it to the next keeper. Band, tokens and keys add 14 health and 4 damage at 14 load. Wreath, shutters and wheels weigh 46.
+
+![Tarn Widow in both sets from the front and back, attacking and moving](tarn-gear.jpg)
+
+### [Mera Bolt](https://gostrogis.github.io/GAME/fight/?player=mera_bolt&opponent=knucklelatch)
+
+Mera pulled the first clamp from a fallen roof. She still wears it on the days she works below ground. Band, chains and fasteners add 15 health and 4 damage at 14 load. Pendants, blocks and plates weigh 46.
+
+![Mera Bolt in both sets from the front and back, attacking and moving](merab-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

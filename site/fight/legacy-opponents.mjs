@@ -547,6 +547,16 @@ export const legacyProfiles={
     move:[57, 2.90, 0, 3.21, 'He twists the clock hand. Step aside when the mouths open above him.', .49],
     recovery:1.08
   },
+  tarn_widow:{
+    group:'cast',name:'Tarn Widow',region:'Cinderward',
+    move:[54, 3.02, 0, 2.20, 'The valve turns. Step wide of the furnace gates before Tarn pulls the lever.', .87],
+    recovery:1.06
+  },
+  mera_bolt:{
+    group:'cast',name:'Mera Bolt',region:'Cinderward',
+    move:[38, 2.35, 0, 2.14, 'The jack comes loose. Step out of the path of the red scrap as the spanner falls.', .56],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

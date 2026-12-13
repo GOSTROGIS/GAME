@@ -994,3 +994,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Noon Shrike](../../../docs/animation/noon-shrike.gif) | noonshrike.py | Head and Wing.1 |
 | [The Lord of the Minute](../../../docs/animation/the-lord-of-the-minute.gif) | minute.py | Head and Minute |
+
+### The lock works
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Tarn Widow](../../../docs/animation/tarn-widow.gif) | tarnwidow.py | Head and Wheel |
+| [Mera Bolt](../../../docs/animation/mera-bolt.gif) | merabolt.py | Head and Jack |
