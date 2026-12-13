@@ -535,7 +535,11 @@ function summarizeStateSnapshot(snapshot) {
       renderer: page.renderer,
       closed: page.closed,
       documentReadyState: page.documentReadyState ?? null,
+      visibilityState: page.visibilityState ?? null,
+      hasFocus: page.hasFocus ?? null,
       connected: page.network?.connected ?? null,
+      inputsSuppressed: page.network?.inputsSuppressed ?? null,
+      transform: page.network?.localActor?.transform ?? null,
       roomId: page.network?.roomId ?? null,
       remoteCount: page.network?.remoteCount ?? null,
       worldMode: page.world?.mode ?? null,
@@ -582,12 +586,26 @@ async function pulseMoveToAxis(page, axis, target, tolerance, label) {
     const delta = target - transform[axis];
     if (Math.abs(delta) <= tolerance) return transform;
     const key = delta > 0 ? positiveKey : negativeKey;
-    const pulseDurationMs = Math.max(60, Math.min(300, Math.round((Math.abs(delta) - tolerance / 2) / 4.2 * 1_000)));
+    // The authority samples only the latest input each tick. A keydown and
+    // keyup delivered together cancel out, leaving no motion to observe after
+    // release. Drive each pulse by replicated distance (at most the old 300 ms
+    // walk), stopping at the near edge of the tolerance to accommodate keyup.
+    const step = Math.min(4.2 * 0.3, Math.abs(delta) - tolerance);
     const before = transform[axis];
     const token = `${axis}-${pulse += 1}-${Date.now()}`;
     try {
       await withTimeout(page.keyboard.down(key), Math.min(10_000, Math.max(1, deadline - Date.now())), `${label} pulse ${pulse} keydown`);
-      await new Promise((resolvePulse) => setTimeout(resolvePulse, pulseDurationMs));
+      try {
+        await page.waitForFunction(({ trackedAxis, prior, direction, distance }) => {
+          const current = window.__HOLLOW_MARCH_NETWORK__?.localActor?.transform?.[trackedAxis];
+          return Number.isFinite(current) && (current - prior) * direction >= distance;
+        }, { trackedAxis: axis, prior: before, direction: Math.sign(delta), distance: step },
+        { polling: 25, timeout: Math.min(2_000, Math.max(1, deadline - Date.now())) });
+      } catch (error) {
+        // Bound a stalled key hold. A late patch still has to pass the normal
+        // post-release motion and stability checks below.
+        if (error?.name !== "TimeoutError") throw error;
+      }
     } finally {
       await withTimeout(page.keyboard.up(key), Math.min(10_000, Math.max(1, deadline - Date.now())), `${label} pulse ${pulse} keyup`);
     }
@@ -610,7 +628,7 @@ async function pulseMoveToAxis(page, axis, target, tolerance, label) {
       }, { trackedAxis: axis, prior: before, trackerToken: token }, { polling: 50, timeout: observationBudget });
     } catch (error) {
       if (!(error instanceof Error) || !error.message.includes("Timeout")) throw error;
-      if (Date.now() >= deadline) throw new Error(`Timed out trying to ${label}: ${error instanceof Error ? error.message : error}`);
+      if (Date.now() >= deadline) throw new Error(`Timed out trying to ${label}: pulse ${pulse} key ${key} from ${axis}=${before}, target=${target}±${tolerance}; ${error.message}`, { cause: error });
     }
   }
   let finalTransform = lastObservedTransform;
