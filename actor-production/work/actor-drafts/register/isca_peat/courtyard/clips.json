@@ -1,0 +1,50 @@
+{
+  "sha256": "3ff8b261f52c76835ae5bd0a57d4c4e307e5de09c913baf7aab99d086e4177cb",
+  "joint": "Cord",
+  "stats": {
+    "Attack": [
+      10102,
+      13515,
+      12516,
+      10550
+    ],
+    "Hit": [
+      9736,
+      7569,
+      9693,
+      7374
+    ],
+    "Idle": [
+      7317,
+      5950,
+      7897,
+      6876
+    ],
+    "Move": [
+      11733,
+      9813,
+      11061,
+      10879
+    ],
+    "Victory": [
+      10421,
+      8806,
+      9880,
+      9177
+    ],
+    "Yield": [
+      10295,
+      11245,
+      11595,
+      11635
+    ]
+  },
+  "bones": 48,
+  "meshes": 19,
+  "sampledVertices": 65003,
+  "movedVertices": 15927,
+  "peakTravelInModelDiagonals": 0.06657187798441981,
+  "changedPixels": 1498,
+  "modelPixels": 12762,
+  "animationClips": 6
+}
