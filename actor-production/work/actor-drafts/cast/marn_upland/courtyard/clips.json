@@ -1,0 +1,50 @@
+{
+  "sha256": "eb3b0807822d7739b55db4233c2dec8229d30b823b95b928d3a8bfac2fff0e5c",
+  "joint": "Stone",
+  "stats": {
+    "Attack": [
+      8298,
+      14092,
+      13392,
+      8823
+    ],
+    "Hit": [
+      10043,
+      9818,
+      8455,
+      2698
+    ],
+    "Idle": [
+      7468,
+      5411,
+      6884,
+      6823
+    ],
+    "Move": [
+      10516,
+      10158,
+      10479,
+      10653
+    ],
+    "Victory": [
+      7798,
+      8537,
+      8759,
+      7370
+    ],
+    "Yield": [
+      10516,
+      13425,
+      14298,
+      14331
+    ]
+  },
+  "bones": 41,
+  "meshes": 5,
+  "sampledVertices": 16692,
+  "movedVertices": 495,
+  "peakTravelInModelDiagonals": 0.010070604217236379,
+  "changedPixels": 24,
+  "modelPixels": 11713,
+  "animationClips": 6
+}

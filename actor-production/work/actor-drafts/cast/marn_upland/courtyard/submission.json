@@ -1,0 +1,13 @@
+{
+  "sha256": "eb3b0807822d7739b55db4233c2dec8229d30b823b95b928d3a8bfac2fff0e5c",
+  "portrait": "assets/characters/npcs/unwritten-roads/marn-upland-v1.png",
+  "portraitSha256": "9c29cbcd66d49afdb1cc2edc4383ca8315efa65801cd437110193cc851a0d888",
+  "silhouette": "Marn holds the warm stone palm up below a row of leather pouches.",
+  "rear": "A brass carrying frame keeps the stones stacked above the satchel.",
+  "views": {
+    "study": "bdde953d7f26379b1a9b149623158d8d7d68c23d4cbedf207076f7fb097e5a96",
+    "side": "ce13fc5d97765d1110c880c682e84362def6ec364358cca8fe2d856baa2e8056",
+    "rear": "3d9ead95184ffbecd7a611aa19803c27afbd8fe5b5f65ec9fb32367ffb940f36",
+    "combat": "b45395a62673faa13cbc1b5244edaa13e999be05e9861fa10b2f0da3ed5e6a84"
+  }
+}
