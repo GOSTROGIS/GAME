@@ -1,0 +1,13 @@
+{
+  "sha256": "d080695fe004c21938e1fde488fb4b949635da93fcd54a645c84c6dc1c0d2cb9",
+  "portrait": "assets/characters/gloamfarer-v3.png",
+  "portraitSha256": "12c1dbb0318261f9dc8876e426064bedcfab9eb85c0176c528080834d9267335",
+  "silhouette": "Pale eyes under the hood and three brass tags falling across the chest",
+  "rear": "Rolled bedding behind the torn cloak and a bell over the shoulder",
+  "views": {
+    "study": "6499503ec2d1ca69c7a8955b955098deefb6a29109e3a62ce4d30915adcc8bc9",
+    "side": "7c078678f8a456d74bced1cb1613fca81721ae777e58c140ec2f2a2ec69d068d",
+    "rear": "bb9294c6e5c79ef5eb78f303a7d4e1beaf3733abefc869436a795b4d5b61dc5a",
+    "combat": "008d98dcb7b06f4767d85876079581dff023339d5ebb1dc09e6ef3c681fd563f"
+  }
+}

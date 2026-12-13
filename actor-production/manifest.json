@@ -45097,6 +45097,42 @@
     "work/actor-drafts/origins/mire_physicker/courtyard/submission.json": {
       "bytes": 724,
       "sha256": "3891719e230daeecf008bad7ee9bcf944172d06c26adf7a06f83f51994640a26"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/model.glb": {
+      "bytes": 10644832,
+      "sha256": "d080695fe004c21938e1fde488fb4b949635da93fcd54a645c84c6dc1c0d2cb9"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/review.json": {
+      "bytes": 256,
+      "sha256": "8569b8f4d28751686c392fa070272b869695000be5151f118c32899e59a1dddd"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "6a042ae21184bc7f9838e6456d77e4387cf93ad4d1b63d6d9c55649eff7a8146"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/clips.json": {
+      "bytes": 752,
+      "sha256": "2878576cd2a155ff63cf19b7ed7aca9195b0ad3c7bbd6a26fe067b59ac56ead5"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/front.webp": {
+      "bytes": 48164,
+      "sha256": "6499503ec2d1ca69c7a8955b955098deefb6a29109e3a62ce4d30915adcc8bc9"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/side.webp": {
+      "bytes": 41766,
+      "sha256": "7c078678f8a456d74bced1cb1613fca81721ae777e58c140ec2f2a2ec69d068d"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/rear.webp": {
+      "bytes": 42756,
+      "sha256": "bb9294c6e5c79ef5eb78f303a7d4e1beaf3733abefc869436a795b4d5b61dc5a"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/combat.webp": {
+      "bytes": 49664,
+      "sha256": "008d98dcb7b06f4767d85876079581dff023339d5ebb1dc09e6ef3c681fd563f"
+    },
+    "work/actor-drafts/origins/gloamfarer/courtyard/submission.json": {
+      "bytes": 733,
+      "sha256": "c45e317ca60adcbc04c205246b5905b5192993a585645bf5cfbaebbc2a09dfbe"
     }
   }
 }
