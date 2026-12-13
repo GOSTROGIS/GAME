@@ -45637,6 +45637,42 @@
     "work/actor-drafts/register/dol_veyra/courtyard/submission.json": {
       "bytes": 762,
       "sha256": "1c3e7ec8f355ff5ea2d0a69de5147e8f93c01c9dad21f8e0fa7032b626f8de37"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/model.glb": {
+      "bytes": 12546952,
+      "sha256": "2d31055758ed9e84a7decb98092a86c8eb77ce8fd48d786268e9eccd8c863156"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/review.json": {
+      "bytes": 291,
+      "sha256": "8bbd1fb4636e94b39415817c9f989432c406270f910e454e96bc007bc6bd9b47"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "c1a1f80f8f8ed5848a2277c0703417c5a18452107f07afb40bc9541f9dbe0337"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/clips.json": {
+      "bytes": 753,
+      "sha256": "5d0277a1c8055f8f72a5e82bbbc1abfecf44379d2fb57fe9636269ab6548660e"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/front.webp": {
+      "bytes": 62218,
+      "sha256": "7609a5020344d3ec8b445362ef440603a7faa12496170abefec300d4aa8cd211"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/side.webp": {
+      "bytes": 51208,
+      "sha256": "18a3ff53a2e1ed9be495fc85390bf4c85b42707c04a69245328476e39c901a8c"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/rear.webp": {
+      "bytes": 56494,
+      "sha256": "c126ab06b2133632796fdfeba5a21292c53f89848725cc5bea0ce23ef5ec8d02"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/combat.webp": {
+      "bytes": 63994,
+      "sha256": "7a0ab34be60cefa8908192e10944f19c2b82f9c87f4d54dfccc17b99ea60979c"
+    },
+    "work/actor-drafts/cast/neris_thorn/courtyard/submission.json": {
+      "bytes": 770,
+      "sha256": "0edb8d56979da876756a2862c5ad7adc599475826e9f1dee8e5fcd27c0647f9b"
     }
   }
 }

@@ -1,0 +1,13 @@
+{
+  "sha256": "2d31055758ed9e84a7decb98092a86c8eb77ce8fd48d786268e9eccd8c863156",
+  "portrait": "assets/characters/npcs/bell-wardens/neris-thorn-v1.png",
+  "portraitSha256": "e28b70fe0dd6a7daaa8c6a55228a51eceba88c7ac54678b7c03d583a8f399020",
+  "silhouette": "Lantern and crook balance across the iron mantle. A loop of rope hangs by the chimes.",
+  "rear": "A strap crosses the cape between the fringes of the shoulder plates.",
+  "views": {
+    "study": "7609a5020344d3ec8b445362ef440603a7faa12496170abefec300d4aa8cd211",
+    "side": "18a3ff53a2e1ed9be495fc85390bf4c85b42707c04a69245328476e39c901a8c",
+    "rear": "c126ab06b2133632796fdfeba5a21292c53f89848725cc5bea0ce23ef5ec8d02",
+    "combat": "7a0ab34be60cefa8908192e10944f19c2b82f9c87f4d54dfccc17b99ea60979c"
+  }
+}
