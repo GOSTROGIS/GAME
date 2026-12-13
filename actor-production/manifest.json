@@ -46861,6 +46861,42 @@
     "work/actor-drafts/cast/brother_iven/courtyard/submission.json": {
       "bytes": 760,
       "sha256": "5e5fed701d6eb7853201f69e7494d81f8fb259871bca950941cd633ed7ebb113"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/model.glb": {
+      "bytes": 11406224,
+      "sha256": "e2a026d1eefb450820c4d08f3ab7d10326d3d74c3447e549abdfb564699b4986"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/review.json": {
+      "bytes": 287,
+      "sha256": "b687402fd5efd9c91203b864087604bcef157c1a9e68fb6387f71b7c0dace931"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "02c7e941ef27305960763eb3a838a15fbcd8005cd6e1fee568c2d739f9e722e1"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/clips.json": {
+      "bytes": 761,
+      "sha256": "adf94109a85678a6760c16136796230f1cc6a1a15ed07f9f2fa826c20211fef8"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/front.webp": {
+      "bytes": 65630,
+      "sha256": "4701f26152d4cba4fff7d94eea612c0c2e56bd126ccd37f02fa63207b32625c3"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/side.webp": {
+      "bytes": 68132,
+      "sha256": "9a5d136b0e6f8b4535e116f021402c9606430aae0e6758a8d36806fb866b0882"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/rear.webp": {
+      "bytes": 55780,
+      "sha256": "cf33348514893966360d0f4fc1382e86f19c75e5872b8e9891843ab7663357d7"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/combat.webp": {
+      "bytes": 67310,
+      "sha256": "d085a4ae19b80461c21a7892f9ff9446197e3ae6cbab3689839b5617df6e5793"
+    },
+    "work/actor-drafts/register/sarette_plash/courtyard/submission.json": {
+      "bytes": 760,
+      "sha256": "7041c0bc47f34b65f393fff6583bc6768a421b868f5e72c1c383857d0fe35019"
     }
   }
 }
