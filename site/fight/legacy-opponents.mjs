@@ -722,6 +722,16 @@ export const legacyProfiles={
     viewHeight:3.45, move:[50, 2.84, 0, 2.11, 'The amber censer flares. Step clear of the frankincense trail before it swings back.', .62],
     recovery:.84
   },
+  iri_north:{
+    group:'cast',name:'Iri North',region:'Cinderward',
+    move:[47, 2.61, 0, 2.14, 'Iri turns her mirror. Step wide before the bright horizon opens.', .62],
+    recovery:1.06
+  },
+  netta_aster:{
+    group:'cast',name:'Netta Aster',region:'Hollow Abbey',
+    move:[47, 2.01, 0, 2.13, 'The little bells fall silent as Netta draws back her case. Slip past the brass corners.', .57],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

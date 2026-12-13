@@ -1113,3 +1113,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Cairn Maggot](../../../docs/animation/cairn-maggot.gif) | cairnmaggot.py | Head and Fang.1 |
 | [Censer Bat](../../../docs/animation/censer-bat.gif) | censerbat.py | Head and Censer |
+
+### The unwritten road and the tithe
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Iri North](../../../docs/animation/iri-north.gif) | irinorth.py | Head and Mirror |
+| [Netta Aster](../../../docs/animation/netta-aster.gif) | nettaaster.py | Head and Case |

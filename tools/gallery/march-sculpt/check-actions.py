@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "iri_north": (118, 44, 86, 24, 102, 78),
+    "netta_aster": (113, 44, 92, 26, 106, 79),
     "censer_bat": (116, 44, 94, 26, 92, 78),
     "cairn_maggot": (108, 40, 86, 24, 88, 70),
     "brant_glasswick": (108, 40, 74, 24, 90, 78),
@@ -396,6 +398,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "iri_north",
+    "netta_aster",
     "cairn_maggot",
     "brant_glasswick",
     "kaia_whet",
@@ -778,6 +782,8 @@ else:
 
 
 grips = {
+    "iri_north": [("Hand.-1", "Mirror")],
+    "netta_aster": [("Hand.-1", "Case")],
     "etty_glasswick": [("Hand.-1", "Pipe"), ("Hand.1", "Flask")],
     "perris_hake": [("Hand.-1", "Book")],
     "kora_path": [("Hand.-1", "Staff")],
@@ -1470,6 +1476,63 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "iri_north":
+
+        def glasswood(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert "neutral_bone" not in rig.pose.bones
+        for parent, child in [
+            ("Hand.-1", "Mirror"),
+            ("Mirror", "Horizon"),
+            ("Body", "Case"),
+            ("Body", "Watch"),
+            ("Head", "Lock"),
+        ]:
+            local = np.linalg.inv(glasswood(parent)) @ glasswood(child)
+            assert abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.0001
+            if child == "Mirror":
+                assert abs(local - local[0]).max() < 0.0001
+        if name == "Attack":
+            for side in (-1, 1):
+                foot = glasswood(f"Foot.{side}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert np.ptp(glasswood("Horizon")[:, 2, 3]) > 0.41
+        for i in range(7):
+            road = glasswood(f"Road.{i}")
+            size = np.linalg.norm(road[:, :3, 0], axis=1) / 10.24
+            if name == "Attack":
+                assert np.flatnonzero(size > 0.999)[0] == 35 + 2 * i
+                assert size[49 + 2 * i] < 0.001
+                assert (
+                    abs(
+                        road[35 + 2 * i, :3, 3]
+                        - [0, -1.13 - i * 0.175, 0.98 - 0.023 * (6 - i)]
+                    ).max()
+                    < 0.0001
+                )
+            else:
+                assert size.max() < 0.001
+
+    if actor == "netta_aster":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [("Spine", "Head"), ("Body", "Spine")] + [
+            (f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)
+        ]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.max(np.abs(local[:, :3, 3] - local[0, :3, 3])) < 1e-4
+        case = M["Case"]
+        grip = np.linalg.inv(case) @ M["Hand.-1"]
+        assert np.abs(grip - grip[0]).max() < 1e-5
+        if name == "Attack":
+            corner = (
+                case @ np.linalg.inv(case[0]) @ np.array([-0.325, -0.342, 0.514, 1])
+            )
+            print("Case", corner[47], corner[:, 1].argmin())
+            assert np.linalg.norm(corner[47, :3] - [0, -1.69, 0.99]) < 0.002
+            assert corner[:, 1].argmin() == 47
+            assert np.ptp(M["Bell.2"][:, 2, 3]) > 0.171
 
     if actor == "censer_bat":
 

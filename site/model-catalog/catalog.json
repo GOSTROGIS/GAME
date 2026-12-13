@@ -1,5 +1,5 @@
 {
-  "revision": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+  "revision": "c333db38fa59bb4b6dcbf65ca6d51d1fccceabc6",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -453,14 +453,14 @@
       }
     },
     "cast/iri_north": {
-      "model": "work/actor-drafts/cast/iri_north/iri-north-cast-rig.glb",
-      "sha256": "728f8853d24c2dc3b80e165871b2727b1e4b969de07209d5ad17c0776f0a15eb",
-      "bytes": 4041920,
+      "model": "work/actor-drafts/cast/iri_north/courtyard/model.glb",
+      "sha256": "05e7900ba26cc6cf502477fce38c2c2dd76220382dffa8c4f35ce5ce5d0d9fcd",
+      "bytes": 14220916,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "c333db38fa59bb4b6dcbf65ca6d51d1fccceabc6",
+        "timestamp": 1797190108
       }
     },
     "cast/rin_waymark": {
@@ -530,14 +530,14 @@
       }
     },
     "cast/netta_aster": {
-      "model": "work/actor-drafts/cast/netta_aster/netta-aster-cast-rig.glb",
-      "sha256": "87a788c41ffb26ca5a3c579612e0dc0d495ae9c5b2877a76fb254db82aba90de",
-      "bytes": 3221384,
+      "model": "work/actor-drafts/cast/netta_aster/courtyard/model.glb",
+      "sha256": "e9e8835640ccbf426fac257522dc19a3be3464f0f5a0d10f1f60b54bd78d9a23",
+      "bytes": 17003560,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "c333db38fa59bb4b6dcbf65ca6d51d1fccceabc6",
+        "timestamp": 1797190108
       }
     },
     "cast/orris_pale": {

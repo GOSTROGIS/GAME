@@ -1400,6 +1400,40 @@ export const fittings=new Map([
       {id:'glow',name:'Annealing hoops',hp:5,damage:6,speed:-0.14,weight:13}
     ]}
   ]}],
+  ['iri_north',{name:'Iri North',file:'iri-gear.glb',center:[0,1.592,.096],span:1.722,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Swept hair'},
+      {id:'glint',name:'Glasswood thread',hp:4,damage:1,speed:0.127,weight:3},
+      {id:'arc',name:'Horizon quadrant',hp:11,damage:2,speed:-0.083,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Travel coat'},
+      {id:'atlas',name:'Folded routes',hp:8,speed:0.135,weight:7},
+      {id:'meridian',name:'Mirror fans',hp:24,damage:1,speed:-0.197,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Gloves'},
+      {id:'star',name:'Polar roses',hp:2,damage:3,speed:0.059,weight:4},
+      {id:'orbit',name:'Twin orreries',hp:5,damage:6,speed:-0.133,weight:12}
+    ]}
+  ]}],
+  ['netta_aster',{name:'Netta Aster',file:'netta-gear.glb',center:[0,1.614,.085],span:1.709,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Bound hair'},
+      {id:'mute',name:'Quiet braid',hp:5,speed:0.118,weight:4},
+      {id:'chime',name:'Bone bells',hp:12,damage:1,speed:-0.091,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Red scarf'},
+      {id:'dust',name:'Intake tags',hp:7,damage:1,speed:0.143,weight:6},
+      {id:'ark',name:'Votive cases',hp:23,damage:2,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'vent',name:'Vent covers',hp:3,damage:3,speed:0.064,weight:3},
+      {id:'hush',name:'Bell mufflers',hp:5,damage:6,speed:-0.138,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

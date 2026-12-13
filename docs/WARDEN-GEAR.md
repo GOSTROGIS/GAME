@@ -562,6 +562,18 @@ Kaia keeps a cot by the cooling arch. When the fire dies she listens for the bot
 
 ![Kaia Whet in both sets from the front and back, attacking and moving](kaia-gear.jpg)
 
+### [Iri North](https://gostrogis.github.io/GAME/fight/?player=iri_north&opponent=knucklelatch)
+
+Pritch held the glass still while Iri drew the road. A hand spotted with age reached up from the other side and folded the map shut. Thread, routes and roses add 14 health and 4 damage at 14 load. Quadrant, fans and orreries weigh 46.
+
+![Iri North in both sets from the front and back, attacking and moving](iri-gear.jpg)
+
+### [Netta Aster](https://gostrogis.github.io/GAME/fight/?player=netta_aster&opponent=knucklelatch)
+
+The Abbey weighed Aven’s crate twice. When the clerk leaned down to listen, Netta let the bells in her wrist ring just once. Braid, tags and covers add 15 health and 4 damage at 13 load. Bells, cases and mufflers weigh 46.
+
+![Netta Aster in both sets from the front and back, attacking and moving](netta-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

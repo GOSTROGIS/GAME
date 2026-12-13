@@ -708,6 +708,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-cairn-maggot.jpg) · [Player views](yard-cairn-maggot-players.jpg)
 
+## The unwritten road and the tithe
+
+[Iri North](animation/iri-north.gif) · Step wide as the horizon opens in her brass mirror.
+
+[Netta Aster](animation/netta-aster.gif) · Watch the travelling case.
+
+[Impact frames](yard-iri-north.jpg) · [Player views](yard-iri-north-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

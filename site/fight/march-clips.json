@@ -2221,6 +2221,17 @@
       "Yield": 54
     }
   },
+  "05e7900ba26cc6cf502477fce38c2c2dd76220382dffa8c4f35ce5ce5d0d9fcd": {
+    "key": "cast/iri_north",
+    "frames": {
+      "Idle": 118,
+      "Move": 44,
+      "Attack": 86,
+      "Hit": 24,
+      "Victory": 102,
+      "Yield": 78
+    }
+  },
   "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f": {
     "key": "cast/irin_baleen",
     "frames": {
@@ -2615,6 +2626,17 @@
       "Hit": 19,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "e9e8835640ccbf426fac257522dc19a3be3464f0f5a0d10f1f60b54bd78d9a23": {
+    "key": "cast/netta_aster",
+    "frames": {
+      "Idle": 113,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 26,
+      "Victory": 106,
+      "Yield": 79
     }
   },
   "47ab6572ec8f71e4f10732c20931cfda94a6faca067b6d8bebe154ae93295e8a": {

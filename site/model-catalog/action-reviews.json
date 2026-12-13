@@ -2070,5 +2070,33 @@
       "combat": "85a2637ecff6ff8718f9a04dd1095c7f9484afb3e2f8c10fedbd2d2149d22b6c"
     },
     "sheetSha256": "067438870df0433b952d04992e0c9b9335d854311afd6c754a99177a22e42271"
+  },
+  "cast/iri_north": {
+    "sha256": "05e7900ba26cc6cf502477fce38c2c2dd76220382dffa8c4f35ce5ce5d0d9fcd",
+    "portrait": "assets/characters/npcs/unwritten-roads/iri-north-v1.png",
+    "portraitSha256": "f04e98cfabe4ff81852c409836c08ca5f9accbe900b9ececca00db6e55a06548",
+    "silhouette": "Iri holds the brass mirror by its ring, clear of the long crossed panels and the hard case.",
+    "rear": "Gilt edging picks out a pair of eyes at the back vents beneath the blue shoulder cloth.",
+    "views": {
+      "study": "458baf075ba980a6a67c8133b8845583050ad412c5777cdcc94eb795bff20c74",
+      "side": "6994d6362fccbfe92d75d855315d45fc7421186be05e15466809c400fcdf7f06",
+      "rear": "4e1e76a827be8ef80f71cca2e15ba32658eba954e8fc98aa828b6f495e5d0d0b",
+      "combat": "87161d719e1bed4db3e1d05a3322d66226367a57877d86d0c209c9811cbb1fe0"
+    },
+    "sheetSha256": "7b01ef461b84b70f832230b5f00680350edbc9d192d7a0224045b084a85f04c8"
+  },
+  "cast/netta_aster": {
+    "sha256": "e9e8835640ccbf426fac257522dc19a3be3464f0f5a0d10f1f60b54bd78d9a23",
+    "portrait": "assets/characters/npcs/grave-tithe/netta-aster-v1.png",
+    "portraitSha256": "c009cbb50dde9ad9867727908bf7a03a312cf1779b9e46a861d7b6dbf500d897",
+    "silhouette": "Netta lifts her gaze above the red scarf and carries a latched case by its handle.",
+    "rear": "A diagonal strap crosses the top of a rigid pack above a pair of worn riding boots.",
+    "views": {
+      "study": "9643e76ca58d598b720f4cea33fd15b375abfb4d97fdb359cb8c053ef6815689",
+      "side": "b2901674761f8e81f8b3d52906021356cb4997b3a88152e16a5f3fc4377ab0cd",
+      "rear": "202e2398cffaebf82ed75a166095b56cc80677451ee8ee7ae791bf03e22ada94",
+      "combat": "0ba6ebeeda8f008426d4a569049a90087de5e2b2fc05fcde80faaefbaacec700"
+    },
+    "sheetSha256": "014bcbcdcd4dea5b9966ced0b19c9d110ebc69541a41fcd4073b9fb7bb9d1347"
   }
 }
