@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "mother_ossua": (124, 44, 82, 20, 98, 78),
+    "sump_ox": (108, 40, 84, 24, 82, 70),
     "tick_wren": (84, 28, 51, 18, 77, 54),
     "vathriel": (128, 48, 88, 21, 104, 84),
     "plaster_finch": (92, 30, 84, 18, 66, 56),
@@ -269,6 +271,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "mother_ossua",
+    "sump_ox",
     "vathriel",
     "plaster_finch",
     "kiln_thrall",
@@ -520,6 +524,7 @@ else:
 
 
 grips = {
+    "mother_ossua": [("Hand.-1", "Pinch"), ("Hand.1", "Font")],
     "vathriel": [("Hand.1", "Register")],
     "maud_trefoil": [("Hand.1", "Bail"), ("Hand.-1", "Writs")],
     "romi_hay": [("Hand.-1", "Bail"), ("Hand.1", "Rack")],
@@ -3929,3 +3934,34 @@ for name, count in timings.items():
             keywheel = np.linalg.inv(matrices["Breast"]) @ matrices["Key"]
             assert np.abs(keywheel - keywheel[0]).max() > 1.4
             print("Wren beak and feet", tip[27], matrices["Foot.1"][27, :3, 3])
+
+    if actor == "sump_ox":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        wet = np.linalg.norm(track("Flood.1")[:, :3, 1], axis=1)
+        dry = np.linalg.norm(track("Flood.-1")[:, :3, 1], axis=1)
+        assert dry.max() < 0.34 and np.ptp(wet) > 0.045
+        cloth = np.linalg.inv(track("Head")) @ track("Sleeve")
+        assert (
+            np.ptp(cloth[:, 2, 3]) > 0.009
+            or np.ptp(cloth[:, :3, :3], axis=0).max() > 0.04
+        )
+        if name == "Attack":
+            assert wet[31] > 0.92 and wet[53] > 0.91 and wet[0] < 0.51
+            b = np.radians(29)
+            lower = track("Flood.1")[:, :3, 3]
+            across = lower[:, 0] * np.cos(b) + lower[:, 1] * np.sin(b)
+            depth = lower[:, 0] * np.sin(b) - lower[:, 1] * np.cos(b)
+            assert lower[38, 2] < 0.61 and lower[53, 2] < 0.383
+            assert (
+                across[38] - across[53] > 0.68
+                and abs(across[53]) < 0.08
+                and depth[53] > 1.55
+            )
+            assert track("Flood.-1")[53, 2, 3] > 2
+            for i in range(2):
+                for s in (-1, 1):
+                    foot = track(f"Leg.{i}.{s}.Foot")
+                    assert np.max(abs(foot - foot[0])) < 0.0001

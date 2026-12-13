@@ -292,5 +292,33 @@
       "combat": "1631a77f6dc05cbef8a5c0408fa469b0771626f02ac893577ac4ace0c965b73f"
     },
     "sheetSha256": "e288ad8fe1abbb5b1a6dbe4498fe546197b12545285d0233974b69758ff522ac"
+  },
+  "register/sump_ox": {
+    "sha256": "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8",
+    "portrait": "site/factions/ninth_hour/sump_ox.png",
+    "portraitSha256": "6dbdebcf9a2ab1e866b65e62662f9e96416c51240898e22f6a52d8dbd247be83",
+    "silhouette": "The shoulders rise above the clouded eyes and glass horns. Dark liquid falls from the chest drain. A curled white sleeve sits inside the opposite chamber.",
+    "rear": "From the rear, the water line follows the inner wall of the horn. The side shows the steep withers and low brisket, and both horn ends stay within the arena view.",
+    "views": {
+      "study": "cbf78e99037886831f18c4ea5970f6df840b00dd143406c980e302bddc332d81",
+      "side": "71b45af6aa06b60d04c1eea78de2b1de9f058f7d2459540170ee90db932e0628",
+      "rear": "6b97d78a0820fbbb26c06e4a1673b7431e9d00b2f76f94dd32bf5084f3809fd1",
+      "combat": "a67bf6b260f587bb9136578d98facc2c1a2b06f5e636902e8e6a4cee6035714a"
+    },
+    "sheetSha256": "5b52155642242bf14b5d1f838d7b9e8cee6508545f4e31386c4b5208b0c75c83"
+  },
+  "register/mother_ossua": {
+    "sha256": "2eefb34efdb6162565dd4f695e002ad5c72f1735c992570fabe91d865167188d",
+    "portrait": "site/factions/ninth_hour/mother_ossua.png",
+    "portraitSha256": "3f49c2c33f97cc420cac725f6003d1788fb74416e2cae9666811bc2754e652c6",
+    "silhouette": "A wet braid hangs behind each carved niche. Separate fingers hook onto the rim as the other hand raises a white cloth. The lace follows the horns over the eyes.",
+    "rear": "The continuous veil folds over the shoulder panels with a light hem. In profile the two sleeves curve past the projecting font and the long wet locks hang above the ground.",
+    "views": {
+      "study": "7130237507000b1bf47ef3eedd06ab7be211675ec813cf99d25ea09773e460ef",
+      "side": "e3d7ca2edf7e1c40671a5ba37ef80e96a34caa95c06bc859055353974a6c99c8",
+      "rear": "2cd279f542732352b6b5dc33ceaac11d735b3dcebe15fe48745f690675b04c15",
+      "combat": "e6939ce6f160b8ba9657e752f11da52965e461b49f513befa1747f29da9694b0"
+    },
+    "sheetSha256": "7a0feb8410e9e148c02cfa9cdb0b2a0b1d1f3782b5d417c4151c01a05dd5401c"
   }
 }

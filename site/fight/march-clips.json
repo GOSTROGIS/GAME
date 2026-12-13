@@ -1242,7 +1242,7 @@
       "Yield": 44
     }
   },
-  "114af25e0f37e48c65b0e7b659bacfd4acc57439bd7265e45524130292a7b6ca": {
+  "24d11f938c1327506f5c385cff9d7dd9a4bdc1de5ebe0fb3a6cc4b37aeb7f085": {
     "key": "cast/aden_gull",
     "frames": {
       "Idle": 94,
@@ -2626,6 +2626,28 @@
       "Hit": 20,
       "Victory": 72,
       "Yield": 60
+    }
+  },
+  "2eefb34efdb6162565dd4f695e002ad5c72f1735c992570fabe91d865167188d": {
+    "key": "register/mother_ossua",
+    "frames": {
+      "Idle": 124,
+      "Move": 44,
+      "Attack": 82,
+      "Hit": 20,
+      "Victory": 98,
+      "Yield": 78
+    }
+  },
+  "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8": {
+    "key": "register/sump_ox",
+    "frames": {
+      "Idle": 108,
+      "Move": 40,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 82,
+      "Yield": 70
     }
   },
   "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f": {

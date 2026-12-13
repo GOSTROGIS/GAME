@@ -175,3 +175,12 @@ Each row compares the linked art with the existing front, side, rear and combat-
 | `bestiary/master_cubit` | P1 | [Art](../assets/bestiary/forms/charnel-measures/master-cubit-v1.png) · [Views](../site/model-catalog/views/bestiary-master_cubit.webp) | The long measuring arm is clear, though the rear struts, tower and legs almost coincide in the second view. | Widen the chassis with cross braces and set the two long legs on distinct pivots. | `12e87beb0b` |
 | `bestiary/matron_empty_beds` | P1 | [Art](../assets/bestiary/forms/shuttered-ward/matron-empty-beds-v3.png) · [Views](../site/model-catalog/views/bestiary-matron_empty_beds.webp) | The beds have visible depth and supports, but side view obscures the shallow hooded figure behind the array. | Push the central hood and hands forward and stagger the outer bed spokes behind the shoulders. | `9bdea63cc3` |
 | `bestiary/memory_carillonneur` | P1 | [Art](../assets/bestiary/forms/bell-revenants/memory-carillonneur-v2.png) · [Views](../site/model-catalog/views/bestiary-memory_carillonneur.webp) | The small bells survive in the front. The head loses its open flared lip and the back is an undivided cloak. | Undercut the bell hood, separate the claw fingers and frame the back of the rack with visible straps. | `ebaa5f2a91` |
+
+## Reviewed replacements
+
+Original findings 121 · Reviewed replacements 2 · Still open 119. Select a name for the current views or a hash for motion evidence.
+
+| Model | Original priority | Replacement | Review notes |
+| --- | --- | --- | --- |
+| [bestiary/kiln_thrall](../site/model-catalog/views/bestiary-kiln_thrall.webp) | P0 | [`3178e69ff5`](animation/kiln-thrall.gif) | Both hands now encircle a single continuous haft. The three suspended chambers show orange heat between black ribs. A narrow chevron lights up the face grille. The side reveals the projecting chambers, heavy boots and both grips. The rear shows three stacked vent doors with open space around their suspension rods. |
+| [bestiary/lacquer_centipede](../site/model-catalog/views/bestiary-lacquer_centipede.webp) | P0 | [`9787747bc1`](animation/lacquer-centipede.gif) | Curving feelers and paired jaws project from the low mask. Brass-tipped legs step out beneath overlapping lacquer plates along the full arc. The uneven rise of the back reads in profile. At the tail the ridged plates taper to two points. The diagonal view keeps the belly and row of feet clear of the crop. |

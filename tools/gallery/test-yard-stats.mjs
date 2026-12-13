@@ -131,6 +131,12 @@ test('register citizens, rolling companions and trained bosses use separate grow
   }
   assert(!hasBeastVariants('maud_trefoil'));
   assert(hasBeastVariants('register/hearthworm'));
+  assert(hasBeastVariants('register/sump_ox'));
+  assert(!hasBeastVariants('register/mother_ossua'));
+  const font=battleStats('mother_ossua');
+  assert.equal(font.anatomy.form,'font');
+  assert(font.poise>battleStats('vathriel').poise);
+  assert(font.speed<battleStats('vathriel').speed);
   assert(!hasBeastVariants('register/vathriel'));
   const grub=battleStats('hearthworm'),prince=battleStats('vathriel');
   assert.equal(grub.anatomy.form,'grub');

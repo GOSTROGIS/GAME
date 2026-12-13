@@ -1,5 +1,5 @@
 {
-  "revision": "f1ce50949cb96ea5f2cd9450ba8b9c2dfc39e830",
+  "revision": "7bd5ad12c6b69263b1492959b0fe163b514ca6b1",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -6075,13 +6075,13 @@
     },
     "cast/aden_gull": {
       "model": "work/actor-drafts/cast/aden_gull/aden-gull.glb",
-      "bytes": 7408820,
-      "sha256": "114af25e0f37e48c65b0e7b659bacfd4acc57439bd7265e45524130292a7b6ca",
+      "bytes": 12388496,
+      "sha256": "24d11f938c1327506f5c385cff9d7dd9a4bdc1de5ebe0fb3a6cc4b37aeb7f085",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "545097df9757e74082653148ec4c27bec7e8aa16",
-        "timestamp": 1797107378
+        "commit": "7bd5ad12c6b69263b1492959b0fe163b514ca6b1",
+        "timestamp": 1797119614
       }
     },
     "cast/marnie_bale": {
@@ -6852,6 +6852,28 @@
       "studio": {
         "commit": "3c44adc540dad58e0064d919ea636cf2507996c3",
         "timestamp": 1797119035
+      }
+    },
+    "register/sump_ox": {
+      "model": "work/actor-drafts/register/sump_ox/courtyard/model.glb",
+      "sha256": "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8",
+      "bytes": 7150972,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "7bd5ad12c6b69263b1492959b0fe163b514ca6b1",
+        "timestamp": 1797119614
+      }
+    },
+    "register/mother_ossua": {
+      "model": "work/actor-drafts/register/mother_ossua/courtyard/model.glb",
+      "sha256": "2eefb34efdb6162565dd4f695e002ad5c72f1735c992570fabe91d865167188d",
+      "bytes": 28587408,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "7bd5ad12c6b69263b1492959b0fe163b514ca6b1",
+        "timestamp": 1797119614
       }
     }
   }

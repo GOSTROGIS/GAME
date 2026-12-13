@@ -201,3 +201,11 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 | `cast/vesper_cant` | P1 | `8e6236db3252` | [Art](../site/infirmary/vesper_cant.webp) · [Side and front](../site/model-catalog/views/cast-vesper_cant.webp) | Vesper has fuller wings, but a hand and sleeve are painted across the lower robe beneath the two modeled hands. Her head has a horizontal cut at the throat. | Remove the duplicated limb from the cloth, build a high collar behind the jaw and shape individual open fingers under the long fringes. |
 | `cast/sister_sile` | P1 | `91bd63c3970e` | [Art](../site/infirmary/sister_sile.webp) · [Front and side](../site/model-catalog/views/cast-sister_sile.webp) | Sile's curved porous crest spreads sideways in rigid bars. The slim arms reach a bowl held well away from the trunk and lose the enclosing drape. | Sweep the crest backward behind a visible ear, bring the elbows in and lay a loose cloth over the near rim of the basin. |
 | `cast/orrin_wake` | P0 | `ed47c15636c8` | [Art](../site/infirmary/orrin_wake.webp) · [Front and rear](../site/model-catalog/views/cast-orrin_wake.webp) | Orrin has an extra painted hand below the cradle. The cradle is a shallow basket with a bright arch, the head has a comb of blunt prongs and the nape is a flat wedge. | Replace the projected robe painting, rebuild the lifted head with swept spines and seat a deep rectangular crib across both forearms. |
+
+## Reviewed replacements
+
+Original findings 138 · Reviewed replacements 1 · Still open 137. Select a name for the current views or a hash for motion evidence.
+
+| Model | Original priority | Replacement | Review notes |
+| --- | --- | --- | --- |
+| [origins/bell_warden](../site/model-catalog/views/origins-bell_warden.webp) | P0 | [`2ce174af4a`](BELL-WARDEN.md) | The Warden has a hollow-cheeked portrait, receding silver hair, separate dark leather fingers, overlapping shoulder plates and three wax seals. The open bell has a braided bail and an independently swinging clapper. The staff remains in the original hand socket. A madder mantle hangs from a stitched yoke. The gold bell embroidery follows its folds. The hair tapers behind the ears into the raised gorget, with space between the cape and arms in profile. |

@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        sump_ox:['Cloister glass','Bottle rim','Window light','Deep green','Waterline','Rolled linen','Sleeve','Cataract','Patinated brass'],
         plaster_finch:['Chalk','Steel trowel','Mason stripe','Mason tabard','Mottled parchment','Seal wax','Seal pattern','Sealing tape','Gilt edge','Worn gold'],
         tick_wren:['Fire copper','Vitreous'],
         hearthworm:['Fever','Toll','Hob','Cinders','A cold grate'],

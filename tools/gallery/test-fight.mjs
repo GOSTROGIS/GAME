@@ -233,6 +233,22 @@ for(const id of roster){
   advance(escape,1,{...neutral,dodge:true,z:-1});
   advance(escape,Math.ceil((move.impact-escape.enemy.strikes[0].time)*60)+8);assert.equal(escape.player.hp,100,id+' unavoidable');
   if(legacyProfiles[id]){
+    if(id==='sump_ox'){
+      // The player faces +X and the enemy faces −Z. Test the same
+      // lateral positions relative to each actor's own right side.
+      for(const controlled of [false,true])for(const [offset,connects] of [[-.65,false],[.65,true],[1.2,false]]){
+        const w=controlled?encounter('knucklelatch',{playerId:id}):opening();
+        const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
+        if(controlled){
+          w.phase='playing';a.x=a.z=b.z=0;b.x=move.engage;b.cooldown=8;b.stats.speed=0;
+          step(w,{...neutral,attack:true},1/60);
+          b.z=-offset;
+        }else b.x=-offset;
+        const before=b.hp;
+        advance(w,Math.ceil(move.impact*60)+10);
+        assert.equal(b.hp,before-(connects?a.stats.damage:0));
+      }
+    }
     const flank=opening();
     flank.player.x=move.halfWidth?move.halfWidth+.05:0;
     if(!move.halfWidth)flank.player.z=move.engage+move.reach*.8;

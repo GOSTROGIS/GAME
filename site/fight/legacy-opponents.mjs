@@ -3,6 +3,18 @@
 // Each boss tier buys ten ordinary ranks, without drawing on the player's marks.
 export const ranksPerTier=10;
 export const legacyProfiles={
+  sump_ox:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Sump Ox',region:'Smothered Kiln',
+    finalOffset:.33,
+    move:[53, 2.78, 29, 2.54, 'One glass horn fills and dips. Dodge toward the empty horn.', .84],
+    recovery:.86
+  },
+  mother_ossua:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Mother Ossua',region:'Smothered Kiln',
+    training:{vigor:2,endurance:1,resolve:3,focus:4},
+    move:[43, 3.02, 0, 2.67, 'The water rises. Cross the line of the hand when the towel snaps.', .74],
+    recovery:1.02
+  },
   hearthworm:{
     group:'register',catalog:'register',register:'ninth_hour',name:'Hearthworm',region:'Smothered Kiln',
     viewHeight:3.9, // The tapering tail rises over the head during the roll.

@@ -1117,6 +1117,19 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
                 "combat": (-2.1, -3, 0.61),
             }[name]
         )
+    if path.name == "sump_ox":
+        a = {"front": 0, "side": 2.077, "rear": 3.721, "combat": 1.148}[name]
+        c.data.ortho_scale = 4.43
+        p = Vector((0, 0.018, 1.21))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.175 if name != "combat" else 0.443))
+            * 3
+        )
+    if path.name == "mother_ossua":
+        p = Vector((-0.112, -0.661, 1.263))
+        c.data.ortho_scale = 3.08
+        c.location = p + Vector((math.sin(a), -math.cos(a), 0.137)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

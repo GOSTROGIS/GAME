@@ -198,6 +198,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-plaster-finch.jpg) · [Player views](yard-plaster-finch-players.jpg)
 
+## The drowned hand
+
+[Sump Ox](animation/sump-ox.gif) · The liquid settles in one horn before the swing on frame 53.
+
+[Mother Ossua](animation/mother-ossua.gif) · Watch the cloth above the font. A hand breaks the surface and reaches the lane on frame 43.
+
+[Impact frames](yard-sump-ox.jpg) · [Player views](yard-sump-ox-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

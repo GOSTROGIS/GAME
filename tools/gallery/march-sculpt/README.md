@@ -638,3 +638,12 @@ See each script for the source study and output arguments.
 | [Kiln Thrall](../../../docs/animation/kiln-thrall.gif) | kilnthrall.py | Head and Hammer |
 | [Plaster Finch](../../../docs/animation/plaster-finch.gif) | plasterfinch.py | Head and Jaw |
 | [Tick Wren](../../../docs/animation/tick-wren.gif) | tickwren.py | Head and Key |
+
+### The drowned hand
+
+These Blender scripts take an output GLB path after `--`.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Sump Ox](../../../docs/animation/sump-ox.gif) | sumpox.py | Head and Flood.1 |
+| [Mother Ossua](../../../docs/animation/mother-ossua.gif) | ossua.py | Head and Lock.4 |

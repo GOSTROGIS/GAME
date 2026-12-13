@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['sahr_the_red', {
+    house: 'ninth_hour',
+    alt: 'A four-armed devil holds out a quill and a sealed discharge slip. A black iron halo hangs from his beak and two strips of parchment fall from his eyes.',
+  }],
+  ['rasp_snail', {
+    house: 'ninth_hour',
+    alt: 'A silver tongue curls over wet tiles beside a strip of red-edged paper. A carved spool rests on the back of the slate snail.',
+  }],
   ['nabroth', {
     house: 'ninth_hour',
     alt: 'A ferryman with coins spilling between wooden teeth offers an acorn in his palm. A green iron prow curves out from his chest.',

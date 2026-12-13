@@ -19,7 +19,7 @@ const fieldForms = {
   heron:'folio_heron candlewake_crane',
   otter:'rime_ferret', boar:'sleet_tusker lintel_sow oathstone_boar',
   beetle:'yardling clasp_burr pew_auger shard_tick mirror_beetle furnace_louse charm_mite',
-  bison:'pace_ox ironroot_auroch lichen_back', courser:'falsewater_camel',
+  bison:'pace_ox ironroot_auroch lichen_back sump_ox', courser:'falsewater_camel',
   golem:'pikeflower crucible_pear ladle_bough antlered_cairn',
   hare:'bootlace_leveret satchel_jack mist_hare',
   ray:'castfin plummet_ray', toad:'weir_mother counterpoise_frog',
@@ -54,7 +54,9 @@ const fieldForms = {
   // while a full roll hits harder than an unarmoured worm.
   grub:'hearthworm',
   // Six hooves brace a narrow torso. The cope adds no armour.
-  hexapod:'vathriel'
+  hexapod:'vathriel',
+  // The stone font fused to her hips resists stagger but slows each step.
+  font:'mother_ossua'
 };
 for (const [form,ids] of Object.entries(fieldForms)) {
   for (const id of ids.split(' ')) forms.set(id,form);
@@ -101,6 +103,7 @@ rate('vessel',4,1,1,3);
 rate('paired',4,2,-1,5);
 rate('grub',3,3,-1,5);
 rate('hexapod',3,0,2,3);
+rate('font',4,2,-2,3);
 
 function actorId(actor){
   const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;

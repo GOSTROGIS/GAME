@@ -188,6 +188,63 @@ for s in (-1, 1):
 
             b.tube("Criss-cross tie", lace, lambda t: 0.0038, leather, 13)
             globe("Eyelet", lace(0), (0.006, 0.006, 0.006), iron, 10)
+
+    def welt(t):
+        return p + q @ V((0.0824 * sin(t * tau), -0.073 - 0.166 * cos(t * tau), 0.038))
+
+    b.tube("Heel welt", welt, lambda t: 0.00421, umber, 44)
+    for j in range(34):
+        b.tube(
+            "Hand stitch",
+            lambda t: welt((j + 0.574 * t) / 34) + Z * 0.0041,
+            lambda t: 0.00161,
+            hemp,
+            4,
+        )
+    # A quarter seam curving up from the toe, two scuffed welt lines
+    # and a doubled cord around the boot shaft.
+    for i in (-1, 1):
+
+        def quarter(t):
+            return p + q @ V(
+                (i * (0.071 - 0.021 * t * t), -0.037 - 0.076 * t, 0.047 + 0.056 * t)
+            )
+
+        b.tube(
+            "Toe cap edge", quarter, lambda t: 0.004 * max(0, sin(t * pi)), umber, 14
+        )
+        for j in range(3):
+            b.tube(
+                "Instep wrinkle",
+                lambda t: p
+                + q
+                @ V(
+                    (
+                        i * 0.071 * t,
+                        -0.197 + 0.024 * j + 0.063 * t * t,
+                        0.086 + 0.011 * j - 0.021 * t * t,
+                    )
+                ),
+                lambda t: 0.0024 * sin(t * pi),
+                leather,
+                12,
+            )
+    for i in (-1, 1):
+        b.tube(
+            "Laced shaft",
+            lambda t: p
+            + q
+            @ V(
+                (
+                    0.073 * sin(t * tau),
+                    -0.082 * cos(t * tau),
+                    0.211 + 0.018 * i * sin(t * tau),
+                )
+            ),
+            lambda t: 0.0051,
+            umber,
+            29,
+        )
     for n, limb in enumerate(("Thigh", "Shin")):
         b.bone = limb + k
         a = points[b.bone]
@@ -450,15 +507,8 @@ for s in (-1, 1):
         )
     b.tube("Inner seam", lambda t: cuff(t, 0.01), lambda t: 0.014, umber, 47)
     b.tube("Linen hem", lambda t: cuff(t, 1), lambda t: 0.007, linen, 52)
-    globe("Wrist", wrist, (0.035, 0.036, 0.036), flesh, 15)
-    for i in (-1, 1):
-        b.tube(
-            "Wrist tendon",
-            lambda t: c.lerp(wrist, t) + q @ V((i * 0.012, -0.046 + 0.013 * t, 0)),
-            lambda t: 0.0038 * sin(t * pi),
-            flesh,
-            15,
-        )
+    globe("Wrist", wrist, (0.0374, 0.0381, 0.0348), flesh, 17, q)
+
 # A fitted vest with a whipstitched spine and open throat.
 b.bone = "Spine"
 
@@ -501,16 +551,48 @@ for s in (-1, 1):
     b.bone = "Shin" + f".{s}"
     p = points["Foot" + f".{s}"]
     q = Z.rotation_difference((points[b.bone] - p).normalized())
-    for j in range(5):
-        band(
-            "Puttee",
-            p + q @ Z * (0.137 + 0.023 * j),
-            0.097,
-            0.095,
-            0.017,
-            hemp if j % 2 else linen,
-            q @ Q(X, 0.071 * (-1) ** j),
+
+    # A flat, overlapping spiral with a tucked tail. Its helical selvage
+    # follows the upper calf instead of separate round cords.
+    def swathe(u, v):
+        a = 4.73 * tau * u
+        radius = (
+            0.103 + 0.0036 * cos(12 * a + v * 2) + 0.0029 * sin(7 * a - v) - 0.002 * v
         )
+        return p + q @ V(
+            (
+                radius * sin(a),
+                -radius * cos(a),
+                0.119 + 0.11 * u + 0.037 * v + 0.011 * sin(a * 2 + u * 6),
+            )
+        )
+
+    cloth(
+        "Salted puttee",
+        swathe,
+        164,
+        7,
+        front,
+        lambda u, v: (251 + 9 * sin(13 * u), 528 + 16 * v),
+    )
+    for v in (0.039, 0.895):
+        b.tube("Selvage", lambda t: swathe(t, v), lambda t: 0.00226, hemp, 142)
+    tab = swathe(0.873, 0.517)
+    for j in range(2):
+
+        def tail(u, v):
+            return tab + q @ V(
+                (
+                    -0.029 * v + 0.024 * u,
+                    0.018 * v,
+                    -0.013 * u - 0.074 * v + 0.007 * sin(14 * u) * v,
+                )
+            )
+
+        cloth(
+            "Tucked end", tail, 11, 8, front, lambda u, v: (251 + 8 * u, 524 + 13 * v)
+        )
+        tab += q @ V((0.017, 0.002, 0.005))
     b.bone = "Spine"
 b.bone = "Root"
 for j in range(2):
@@ -620,18 +702,6 @@ cloth("Collar", stand, 47, 12, front, lambda u, v: (314 + 6 * sin(6 * u), 99 + 2
 b.tube("Collar trim", lambda t: stand(t, 0.04), lambda t: 0.0054, leather, 46)
 for s in (-1, 1):
     line(V((0.032 * s, -0.127, 1.457)), V((-0.027 * s, -0.16, 1.388)), 0.004, hemp)
-    b.bone = "Forearm" + f".{s}"
-    p = points[b.bone]
-    q = points["Hand" + f".{s}"]
-    wrist = Z.rotation_difference((q - p).normalized())
-    for i in range(4):
-
-        def spiral(t):
-            a = tau * t * 1.53 + i * 1.67
-            r = 0.056 - 0.015 * t
-            return p.lerp(q, 0.338 + 0.398 * t) + wrist @ V((r * sin(a), r * cos(a), 0))
-
-        b.tube("Rope mark", spiral, lambda t: 0.0019 * sin(pi * t), umber, 26)
     b.bone = "Spine"
 b.bone = "Apron.1"
 
@@ -697,7 +767,38 @@ face.vertex_groups.new(name="Head").add(list(range(468)), 1, "REPLACE")
 face.modifiers.new("Portrait", "ARMATURE").object = rig
 for f in mesh.polygons:
     f.use_smooth = True
-uv(face, lambda i: (lm[i].x, 1 - lm[i].y))
+# The painting loses the far cheek at the skyline. Use the near cheek
+# pigment at anatomically corresponding points, keeping the expression,
+# eyes and mouth directly from the portrait.
+basis = [turn.inverted() @ (pt - pivot) for pt in vs]
+
+
+def ramp(x, a, c):
+    u = min(1, max(0, (x - a) / (c - a)))
+    return u * u * (3 - 2 * u)
+
+
+def shade(index):
+    x, y, z = basis[index]
+    amount = ramp(x, 0.026, 0.053) * ramp(z, 0.017, -0.001)
+    if not amount:
+        return lm[index]
+    q = V((-x + 0.006, y, z - 0.003))
+    close = sorted((p - q).length_squared for p in basis)[3] + 0.000001
+    mix = V()
+    weight = 0
+    for k, p in enumerate(basis):
+        r = (p - q).length_squared
+        if r < close:
+            f = 1 / (r + 0.00005)
+            mix += lm[k] * f
+            weight += f
+    return lm[index].lerp(mix / weight, amount)
+
+
+complexion = list(map(shade, range(len(lm))))
+uv(face, lambda i: (complexion[i].x, 1 - complexion[i].y))
+
 rim = [127, 162, 21, 54, 103, 67, 109, 10, 338, 297, 332, 284, 251, 389, 356]
 
 
@@ -806,15 +907,38 @@ for s in (-1, 1):
     p = local(s * 0.092, -0.005, -0.024)
     globe("Ear", p, (0.019, 0.023, 0.034), flesh)
     globe("Concha", p + V((0.011 * s, -0.01, 0)), (0.009, 0.014, 0.019), lip)
-    band(
-        "Helix",
-        p + V((0.014 * s, -0.012, 0)),
-        0.026,
-        0.016,
-        0.004,
-        flesh,
-        Q(Z, -s * 0.66) @ Q(Y, pi / 2),
+
+    # Curl the helix into the tragus rather than a continuous hard ring.
+    def helix(t):
+        a = t * 4.971 - 0.83
+        return p + turn @ V(
+            (
+                s * (0.011 + 0.006 * sin(pi * t)),
+                -0.003 - 0.014 * cos(a),
+                0.003 + 0.024 * sin(a),
+            )
+        )
+
+    b.tube(
+        "Helix", helix, lambda t: 0.00016 + 0.00389 * sin(pi * t) ** 0.521, flesh, 23
     )
+    b.tube(
+        "Antihelix",
+        lambda t: p
+        + turn @ V((s * 0.018, -0.009 + 0.01 * sin(pi * t), -0.013 + 0.028 * t)),
+        lambda t: 0.0026 * sin(pi * t),
+        flesh,
+        11,
+    )
+    globe(
+        "Lobe",
+        p + turn @ V((0.003 * s, -0.003, -0.022)),
+        (0.011, 0.014, 0.014),
+        flesh,
+        14,
+        turn,
+    )
+
 # A determined high chin, subtle squint and the ringlets escaping from
 # the forehead. Round the upper lid to follow each measured orbit.
 for i in (33, 133, 263, 362):
@@ -862,7 +986,7 @@ for i in range(45):
     b.tube(
         "Tousled lock",
         curl,
-        lambda t: 0.0063 * (1 - t * t) + 0.00061,
+        lambda t: 0.0049 * (1 - t * t) + 0.00011,
         chestnut if i % 4 else copper,
         26,
     )
@@ -872,13 +996,13 @@ for tri in faces:
     if (
         z < -0.089 or (z < -0.021 and abs(x) > 0.068) or (z < -0.064 and abs(x) > 0.053)
     ) and y < -0.027:
-        h = rng.uniform(0.003, 0.009)
+        h = rng.uniform(0.003, 0.007)
 
         def tuft(t):
             return p + turn @ V(
                 (
                     (0.0007 + 0.00035 * cos(x * 211)) * sin(t * 5 + z * 97)
-                    + 0.017 * x * sin(pi * t),
+                    + 0.008 * x * sin(pi * t),
                     -0.002 * sin(pi * t),
                     -h * t,
                 )
@@ -887,7 +1011,7 @@ for tri in faces:
         b.tube(
             "Whiskers",
             tuft,
-            lambda t: 0.0011 * (1 - t * t) + 0.00027,
+            lambda t: 0.00073 * (1 - t * t) + 0.000082,
             rng.choice([salt, copper, copper, chestnut, chestnut, chestnut]),
             9,
         )
@@ -972,6 +1096,16 @@ cloth(
 )
 for v in (0, 1):
     b.tube("Rib", lambda t: brim(t, v), lambda t: 0.0053, purl, 92)
+# Dark folded underside under the Watch cap.
+for edge in (0, 1):
+    cloth(
+        "Foldback",
+        lambda u, v: brim(u, edge).lerp(cap(u, 0.009 + 0.194 * edge), v),
+        93,
+        5,
+        front,
+        lambda u, v: (307 + 9 * sin(7 * u), 29 - 6 * v),
+    )
 for j in range(53):
     b.tube(
         "Knit",
@@ -1071,72 +1205,184 @@ for j in range(5):
         12,
     )
     globe("Bead", p - Z * l, (0.006, 0.006, 0.011), drip, 9)
-b.bone = "Hand.1"
-p = block(0.151, -0.053, -0.083)
-globe("Supporting palm", p, (0.039, 0.061, 0.055), flesh, 18, yaw)
-line(points[b.bone], p, 0.032, flesh)
-nail = material("Nail", (0.421, 0.231, 0.129))
-for j in range(4):
+# Shape both hands in the oblique coordinate system of the wax drum.
+# Local x follows the axle. Radial clearance stays independent of the
+# wheel spin and the pinched cloth along the sleeve.
 
-    def press(t):
-        return block(
-            0.153 - 0.081 * t * t,
-            -0.065 - 0.103 * t + 0.013 * j,
-            -0.055 - 0.021 * j + 0.015 * sin(t * pi),
+dry = material("Work creases", (0.159, 0.071, 0.037))
+nail = material("Waxed nail", (0.404, 0.203, 0.128))
+
+
+def sample(nodes, t):
+    u = t * (len(nodes) - 1)
+    j = min(len(nodes) - 2, max(0, int(u)))
+    a, d, e, f = [nodes[min(len(nodes) - 1, max(0, i))] for i in range(j - 1, j + 3)]
+    u -= j
+    return d + 0.5 * u * (
+        e - a + u * (2 * a - 5 * d + 4 * e - f + u * (3 * (d - e) + f - a))
+    )
+
+
+def touch(name, path, width, mat=flesh, steps=17):
+    b.tube(name, lambda t: sample(path, t), lambda t: sample(width, t), mat, steps)
+
+
+def crease(path, r=0.0011, mat=dry):
+    touch("Flexure", path, [0.00015, r, 0.00012], mat, 9)
+
+
+def digit(nodes, normal, width, stain=False):
+    # Knuckles are fuller than the midshaft.
+    radii = [width * x for x in (0.061, 1.161, 0.926, 1.017, 0.856, 0.934, 0.776)]
+    touch("Phalanges", nodes, radii, flesh, 26)
+    globe("Pulp", nodes[-1], (0.863 * width,) * 3, flesh, 13)
+    tip = sample(nodes, 0.962)
+    ahead = (nodes[-1] - nodes[-2]).normalized()
+    across = ahead.cross(normal).normalized()
+    top = across.cross(ahead)
+
+    def plate(u, v):
+        s = 2 * u - 1
+        k = 0.581 * width * s * (0.831 + 0.169 * sin(pi * v))
+        return (
+            tip
+            + across * k
+            + ahead * ((v - 0.5) * 0.99 - 0.119 * s * s) * width
+            + top * width * (0.828 - 0.213 * s * s + 0.074 * sin(pi * v))
         )
 
-    b.tube(
-        "Grip",
-        press,
-        lambda t: 0.0121 * (1 - 0.139 * t + 0.083 * cos(t * 13)),
-        flesh,
-        16,
-    )
-    globe("Finger", press(1), (0.011, 0.011, 0.011), flesh, 12)
-    globe("Nail", press(0.944) - yaw @ Y * 0.009, (0.009, 0.0032, 0.007), nail, 10, yaw)
-    line(press(0.143), points[b.bone], 0.008, flesh)
-b.tube(
-    "Thumb",
-    lambda t: block(0.149 - 0.018 * t, -0.051 - 0.034 * sin(t * pi), -0.048 + 0.11 * t),
-    lambda t: 0.015 - 0.004 * t,
-    flesh,
-    15,
+    b.grid("Nail", plate, 8, 7, nail)
+
+    if stain:
+        crease([plate(i / 6, 0.755 + 0.105 * cos(i)) for i in range(7)], 0.0016, wax)
+        globe("Wax under nail", plate(0.772, 0.617), (0.0023, 0.0022, 0.0025), drip, 8)
+
+
+def palm(name, rows):
+    def section(u, v):
+        a = tau * u
+        x, y, z, w, h, r = [sample(vals, v) for vals in zip(*rows)]
+        # The little-finger edge rolls inward into a cupped grip.
+        return block(
+            x + w * cos(a),
+            y + r * cos(a),
+            z + h * sin(a) + 0.004 * cos(2 * a) * sin(pi * v),
+        )
+
+    b.grid(name, section, 35, 25, flesh)
+
+
+b.bone = "Hand.1"
+palm(
+    "Bracing palm",
+    [
+        (0.127, 0.098, -0.086, 0.022, 0.029, 0),
+        (0.132, 0.072, -0.087, 0.036, 0.037, 0),
+        (0.144, 0.036, -0.082, 0.032, 0.04, 0.006),
+        (0.148, -0.018, -0.079, 0.029, 0.049, 0.008),
+        (0.145, -0.061, -0.078, 0.025, 0.045, 0.005),
+        (0.143, -0.082, -0.081, 0.013, 0.037, 0.001),
+        (0.144, -0.088, -0.082, 0.003, 0.024, 0),
+    ],
 )
-globe("Thumb tip", block(0.131, -0.051, 0.062), (0.012, 0.012, 0.012), flesh, 12)
+globe("Thenar", block(0.148, -0.025, -0.048), (0.024, 0.041, 0.028), flesh, 19, yaw)
+for j in range(4):
+    a = 0.344 + 0.196 * j
+    z = -0.047 - 0.0214 * j
+    length = (0.057, 0.048, 0.051, 0.075)[j]
+
+    def grip(x, r, b):
+        return block(x, -r * cos(b), -r * sin(b))
+
+    digit(
+        [
+            block(0.144, -0.046, z),
+            block(0.148, -0.078 + 0.006 * j, z + 0.003),
+            block(0.143, -0.119 + 0.011 * j, z),
+            grip(0.129, 0.162, a - 0.027),
+            grip(0.105, 0.167, a - 0.042),
+            grip(length + 0.019, 0.166, a - 0.038),
+            grip(length, 0.16, a - 0.033),
+        ],
+        yaw @ V((0, -cos(a), -sin(a))),
+        (0.012, 0.0123, 0.0117, 0.0105)[j],
+    )
+digit(
+    [
+        block(0.149, 0.004, -0.065),
+        block(0.156, -0.036, -0.042),
+        block(0.156, -0.063, -0.019),
+        block(0.147, -0.072, 0.001),
+        block(0.136, -0.067, 0.017),
+        block(0.13, -0.054, 0.025),
+        block(0.125, -0.044, 0.029),
+    ],
+    yaw @ X,
+    0.0159,
+)
+# Bone Knuckle rocks over the near flange. Its tendons disappear into
+# the wrist pad before the free fingers turn out on the backswing.
 b.bone = "Hand.-1"
-p = points["Knuckle"]
-line(points[b.bone], p, 0.032, flesh)
-globe("Free palm", p, (0.052, 0.032, 0.044), flesh, 18, Q(Y, -0.351))
+path = [
+    points["Hand.-1"] + yaw @ V((-0.023, 0.004, -0.009)),
+    points["Hand.-1"],
+    block(-0.145, -0.153, 0.069),
+    block(-0.125, -0.162, 0.077),
+]
+touch("Heel of hand", path, [0.028, 0.036, 0.031, 0.028])
+
+
+def free_palm(u, v):
+    a = tau * u
+    radius = sample([0.031, 0.034, 0.029, 0.024, 0.018, 0.006], v)
+    h = sample([0.026, 0.035, 0.042, 0.043, 0.039, 0.027], v)
+    return block(
+        -0.18 + 0.096 * v,
+        -0.141 - 0.016 * sin(pi * 0.613 * v) + radius * cos(a),
+        0.049 + 0.029 * sin(v * 1.916) + h * sin(a) + 0.005 * v * cos(2 * a),
+    )
+
+
+b.grid("Free palm", free_palm, 36, 22, flesh)
+globe("Thenar", block(-0.113, -0.153, 0.048), (0.038, 0.017, 0.022), flesh, 17, yaw)
+digit(
+    [
+        block(-0.134, -0.156, 0.057),
+        block(-0.116, -0.154, 0.044),
+        block(-0.107, -0.155, 0.026),
+        block(-0.096, -0.16, 0.018),
+        block(-0.083, -0.162, 0.013),
+        block(-0.069, -0.16, 0.012),
+        block(-0.056, -0.156, 0.015),
+    ],
+    yaw @ V((0, -0.64, -0.76)),
+    0.0139,
+    True,
+)
 b.bone = "Knuckle"
 for j in range(4):
-
-    def rub(t):
-        return p + V(
-            (
-                0.024 + 0.088 * t - 0.003 * abs(j - 1),
-                -0.009 - 0.025 * sin(t * pi),
-                0.038 - 0.021 * j + 0.022 * sin(pi * t) - 0.021 * t * t,
-            )
-        )
-
-    b.tube(
-        "Wax finger",
-        rub,
-        lambda t: 0.0113 * (1 - 0.093 * t + 0.12 * sin(t * 13)),
-        flesh,
-        16,
+    x = (-0.018, -0.007, -0.018, -0.038)[j]
+    z = 0.105 - 0.0189 * j
+    y = (-0.129, -0.141, -0.149, -0.155)[j]
+    path = [
+        block(-0.128 - 0.004 * j, -0.154, 0.074 + 0.622 * (z - 0.074)),
+        block(-0.101 - 0.003 * j, -0.166, z + 0.003),
+        block(-0.082, -0.167, z + 0.009),
+        block(x - 0.04, -0.163, z + 0.009),
+        block(x - 0.022, -0.159, z + 0.005),
+        block(x - 0.007, (y - 0.156) / 2, z),
+        block(x, y, z - 0.006),
+    ]
+    path = [
+        p
+        + yaw
+        @ Y
+        * (0.0059 * min(1, max(0, ((yaw.inverted() @ (p - origin)).x + 0.09) / 0.05)))
+        for p in path
+    ]
+    digit(
+        path, yaw @ V((0.28, -0.904, 0.334)), (0.0119, 0.0122, 0.0116, 0.0104)[j], j < 3
     )
-    globe("Finger", rub(1), (0.011, 0.011, 0.011), flesh, 11)
-    globe("Wax stain", rub(0.96) - Y * 0.009, (0.009, 0.003, 0.007), wax, 10)
-    line(rub(0.21), points["Hand.-1"], 0.008, flesh)
-b.tube(
-    "Thumb",
-    lambda t: p + V((0.061 * t, 0.021 * sin(pi * t), -0.023 - 0.041 * t)),
-    lambda t: 0.015 - 0.004 * t,
-    flesh,
-    13,
-)
-globe("Thumb pad", p + V((0.061, 0, -0.064)), (0.012, 0.013, 0.012), flesh, 11)
 for j in range(11):
     b.bone = f"Wax.{j}"
     p = points[b.bone]
@@ -1157,6 +1403,122 @@ for j in range(11):
         drip,
         11,
     )
+# Unite the moving skin of each forearm, palm and digits before weighting.
+# Bracelets and tubular joint lines cannot bridge the moving wrist cleanly.
+# Use a closed voxel skin, then feather the original rig across the wrist
+# and the knuckles. Nail plates and grains of amber retain their sharp edges.
+import bmesh
+
+
+def unite_skin(s):
+    chain = [f"Forearm.{s}", f"Hand.{s}"]
+    if s < 0:
+        chain.append("Knuckle")
+    current = [
+        o
+        for o in bpy.context.scene.objects
+        if o.type == "MESH"
+        and len(o.vertex_groups) == 1
+        and o.vertex_groups[0].name in chain
+        and (
+            o.active_material == flesh
+            or o.name == "Forearm"
+            or o.name.startswith("Forearm.")
+        )
+    ]
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in current:
+        o.select_set(True)
+    skin = next(o for o in current if o.name.startswith("Forearm"))
+    bpy.context.view_layer.objects.active = skin
+    bpy.ops.object.join()
+    bm = bmesh.new()
+    bm.from_mesh(skin.data)
+    bmesh.ops.remove_doubles(bm, verts=list(bm.verts), dist=0.00001)
+    bmesh.ops.holes_fill(bm, edges=[e for e in bm.edges if e.is_boundary], sides=0)
+    bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))
+    bm.to_mesh(skin.data)
+    bm.free()
+    skin.vertex_groups.clear()
+    skin.data.materials.clear()
+    skin.data.materials.append(front)
+    skin.data.remesh_voxel_size = 0.00261
+    skin.data.use_remesh_preserve_volume = True
+    bpy.ops.object.voxel_remesh()
+    m = bmesh.new()
+    m.from_mesh(skin.data)
+    for _ in range(4):
+        bmesh.ops.smooth_vert(
+            m,
+            verts=list(m.verts),
+            factor=0.591,
+            use_axis_x=True,
+            use_axis_y=True,
+            use_axis_z=True,
+        )
+    m.to_mesh(skin.data)
+    m.free()
+    collapse = skin.modifiers.new("Skin topology", "DECIMATE")
+    collapse.ratio = 0.623
+    bpy.ops.object.modifier_move_to_index(modifier=collapse.name, index=0)
+    bpy.ops.object.modifier_apply(modifier=collapse.name)
+    for f in skin.data.polygons:
+        f.use_smooth = True
+    if not skin.find_armature():
+        skin.modifiers.new("Follow wrist", "ARMATURE").object = rig
+    fore, wrist = [points[k] for k in chain[:2]]
+    axis = (wrist - fore).normalized()
+    groups = [skin.vertex_groups.new(name=n) for n in chain]
+    painted = []
+    for v in skin.data.vertices:
+        d = v.co - wrist
+        z = d.dot(axis)
+        x, y, h = yaw.inverted() @ (v.co - origin)
+        bend = ramp(z, -0.039, 0.032)
+        distal = ramp(x, -0.144, -0.083) * ramp(h, 0.025, 0.035) if s < 0 else 0
+        for g, w in zip(groups, (1 - bend, bend * (1 - distal), bend * distal)):
+            if w > 0.000001:
+                g.add([v.index], w, "REPLACE")
+        # Paint along the forearm into a quiet patch of sunlit skin. Keep
+        # the tone continuous as the hands clear the turning drum.
+        t = ramp(z, -0.287, 0.006)
+        u = 269 + 69 * t
+        vcol = (
+            205
+            - 24 * t
+            + (1 - t) * d.dot(axis.cross(Z)) * 114
+            + 1.9 * sin(x * 56) * sin(h * 72)
+        )
+        vcol -= 4.05 * exp(-(((u - 326.4) / 4.2) ** 2))
+        painted.append((u / 627, 1 - vcol / 627))
+    while len(skin.data.uv_layers):
+        skin.data.uv_layers.remove(skin.data.uv_layers[0])
+    uv(skin, lambda i: painted[i])
+    skin.name = "Waxer's hands " + str(s)
+    # Project the old spiral rope scars onto the unified forearm.
+    from mathutils.bvhtree import BVHTree
+
+    skin.data.update()
+    tree = BVHTree.FromPolygons(
+        [v.co for v in skin.data.vertices], [f.vertices for f in skin.data.polygons]
+    )
+    b.bone = chain[0]
+    orientation = Z.rotation_difference(axis)
+    for i in range(4):
+
+        def spiral(t):
+            a = tau * t * 1.53 + i * 1.67
+            radial = orientation @ V((sin(a), cos(a), 0))
+            p = fore.lerp(wrist, 0.338 + 0.398 * t)
+            hit, _, _, _ = tree.ray_cast(p, radial, 0.091)
+            return hit - radial * 0.00054
+
+        b.tube("Rope mark", spiral, lambda t: 0.00156 * sin(pi * t), umber, 39)
+
+
+for side in (-1, 1):
+    unite_skin(side)
+
 # The skirt folds and woven ties include blended weights. Consolidate both
 # those and the rigid pieces, preserving vertex group names and UV seams.
 bpy.ops.object.select_all(action="DESELECT")

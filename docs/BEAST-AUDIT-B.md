@@ -214,3 +214,13 @@ For each replacement, compare the same four angles, add a face or mechanism clos
 | Catalog ID | Priority | Evidence | Finding and repair |
 | --- | --- | --- | --- |
 | `yardling` | P0 | [Art](../assets/bestiary/forms/milestone_sleeper_colony/yardling-v1.png) · [Views](../site/model-catalog/views/bestiary-yardling.webp) · `e2ba4549` | The overlapping plates dissolve into a deeply striped mass behind the head. Separate each limestone plate and supporting leg, center the grip around the brass survey pin and restore the tied sash. |
+
+## Reviewed replacements
+
+Original findings 124 · Reviewed replacements 3 · Still open 121. Select a name for the current views or a hash for motion evidence.
+
+| Model | Original priority | Replacement | Review notes |
+| --- | --- | --- | --- |
+| [mirror_beetle](../site/model-catalog/views/bestiary-mirror_beetle.webp) | P0 | [`31808b7916`](animation/mirror-beetle.gif) | The cracked silver disc carries a dark figure. Six jointed legs spread wide of the narrow jaws and leave open space beneath the stepped rim. The profile exposes the tilt of the glass. Three chased courses step down the back to a rounded belly. The arena angle keeps the reflection and far claws clear. |
+| [plaster_finch](../site/model-catalog/views/bestiary-plaster_finch.webp) | P0 | [`600b96ea7a`](animation/plaster-finch.gif) | Split primary fans, umber shafts and a brass shoulder boss stand clear of the body. The bill carries folded paper and a raised wax seal. From behind the feather tips fan over the tail and the shoulders enclose the harness. In profile the leaf clears the toes and the paper sits on the blade. |
+| [tick_wren](../site/model-catalog/views/bestiary-tick_wren.webp) | P0 | [`638e86be25`](animation/tick-wren.gif) | A raised brass key and twin copper wing fans frame the dark face. Each feather meets a pinion and the splayed toes stand clear. The crossed back feathers taper into a dark tail. Both wing hinges carry exposed wheels and link arms. The side shows the projection of the winding key. |
