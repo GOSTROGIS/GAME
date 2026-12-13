@@ -44341,6 +44341,42 @@
     "work/actor-drafts/register/sahr_the_red/courtyard/submission.json": {
       "bytes": 903,
       "sha256": "a9a213292bbdfc977d9a20cd285270393f0547628975f0624e07951782ff8f5e"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/model.glb": {
+      "bytes": 5344708,
+      "sha256": "c13769dd179823ebebf883a6a258212d480d4653aa79c25446053f0652bd3bad"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/review.json": {
+      "bytes": 417,
+      "sha256": "233bf68f7ade6d31dcbcf902d91f9af977559bff471341a003d36f16cfae5308"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "a463f9135a0e4d068a2394865703b6d5c285adec134aba50ddd1742d7c8c8f7f"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/clips.json": {
+      "bytes": 752,
+      "sha256": "83edff522ebd91628160a6f0b0123abe278b59b875635ce8439b83c1b111e0d5"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/front.webp": {
+      "bytes": 55298,
+      "sha256": "c42e3e05c270597d20b4cae2a0e3b2d225fb6cde7a2f312740614ecb91920320"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/side.webp": {
+      "bytes": 44008,
+      "sha256": "890854ad57d254bbf0be3396a7f151e3ed3a3899ea64ff086471a205f8705a7d"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/rear.webp": {
+      "bytes": 42716,
+      "sha256": "d16508f6df38f44ad380431162e446e2306586949231d987c7441f73b508c888"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/combat.webp": {
+      "bytes": 50764,
+      "sha256": "3a697453a97bc04cf0ce71b3523cc50e218cf70bac2443fd8ceb5b4be18f2317"
+    },
+    "work/actor-drafts/cast/dessa_mirel/courtyard/submission.json": {
+      "bytes": 896,
+      "sha256": "4bcd86d2f9e8fe5131354bdbcd5d16cff610e309840e305711be507accb020c1"
     }
   }
 }
