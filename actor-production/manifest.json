@@ -46357,6 +46357,42 @@
     "work/actor-drafts/register/the_lord_of_the_minute/courtyard/submission.json": {
       "bytes": 788,
       "sha256": "3ba47c826d7b7d3a7c82eab95bda7a2e7361e2eeab4394d660c07fe496061572"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/model.glb": {
+      "bytes": 14242492,
+      "sha256": "658b0ed478b936dcacf8b7e2bb78fbe2ba5412053b22c842732dce756f133722"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/review.json": {
+      "bytes": 314,
+      "sha256": "4593459666fec7cb68958490daca2ac2c07afc329c59ec886beef0536698b9ac"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "74d585953545cca61e0f6fddca08546481080b31fe1e14a6c01675e84d68a6e6"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/clips.json": {
+      "bytes": 753,
+      "sha256": "62fed64936f18b277dc493af3c83c2cb79781de8560b5ebbaad300bcd63c629b"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/front.webp": {
+      "bytes": 55624,
+      "sha256": "abc0799d6a0c749dd6c1d1c6c63479f7c428bdaedbc8855eec71ccfe369bb618"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/side.webp": {
+      "bytes": 44554,
+      "sha256": "c2f7517fc627e3079346472bc0b3db6deb722b90a6ee8751a0909a763d2071b8"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/rear.webp": {
+      "bytes": 48046,
+      "sha256": "cf45cf5a5c4a34b7ae7913545d03628f484d8b3da4ff2c9deec054b48d7d7789"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/combat.webp": {
+      "bytes": 53608,
+      "sha256": "953b5f95ed234510451b47acd6fd3123d8c4195499010fec11101d79fc0b388b"
+    },
+    "work/actor-drafts/cast/tarn_widow/courtyard/submission.json": {
+      "bytes": 794,
+      "sha256": "3703a26e3b0a44ed4f398bb0048422848eec6cd477f1270d5ca76f8b51c03ea0"
     }
   }
 }
