@@ -1550,6 +1550,17 @@
       "Yield": 56
     }
   },
+  "ec4a7c39426939d59b887b7bc14bbd6325340ac3c8bb031d03c70d4f2f078775": {
+    "key": "cast/aven_tongueless",
+    "frames": {
+      "Idle": 113,
+      "Move": 38,
+      "Attack": 76,
+      "Hit": 22,
+      "Victory": 86,
+      "Yield": 72
+    }
+  },
   "b901453255907dd49400731a296346379a085086a5a399a2bd4ccb5b27884ed6": {
     "key": "cast/avren_doss",
     "frames": {
@@ -1636,6 +1647,17 @@
       "Hit": 17,
       "Victory": 74,
       "Yield": 56
+    }
+  },
+  "5051a8a0bfae1c0454aae4d744475aa365f301c962b5f81b187b2975451201a9": {
+    "key": "cast/brother_iven",
+    "frames": {
+      "Idle": 121,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 26,
+      "Victory": 104,
+      "Yield": 81
     }
   },
   "7b69e89b871a962db5b7e78fcabec9de317d994981e4ffa77d2e9e821c5b5d5f": {

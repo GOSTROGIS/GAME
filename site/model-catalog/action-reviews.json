@@ -1790,5 +1790,33 @@
       "combat": "cd0a4e836971fa71dd785bbd1aa7117909d1d727d93b10823a8b75a8ea09fa61"
     },
     "sheetSha256": "9491c475e945231a1e0c8291a40637c32483002cc86070c81700afe020618e03"
+  },
+  "cast/brother_iven": {
+    "sha256": "5051a8a0bfae1c0454aae4d744475aa365f301c962b5f81b187b2975451201a9",
+    "portrait": "assets/characters/npcs/exact-word/brother-iven-v1.png",
+    "portraitSha256": "004097c0ef36c82cadf6a56c2f5e77d868e0e87258446839f0a6e2c40f2f5a70",
+    "silhouette": "Iven extends an unwrapped palm above the dark coat and keeps the coffer level.",
+    "rear": "The scuffed leather strap crosses the folds of his greying mantle.",
+    "views": {
+      "study": "7ff0ec0829cf4dfcedd70b066110799e3ff0f769c77480296975b9af3eb8b3c6",
+      "side": "2ffdde229d1ff75786214967a0adcef9cff653a90bd51d2f0c2490722329e98e",
+      "rear": "74d888d90b24ebd2ce4508606ece57e404c8d48ff7cb768c6b0202deccb2d56b",
+      "combat": "bf1cb2ba037bb0f8856d7c47d7445961b199a4eb1e2b661b8014b999301c225b"
+    },
+    "sheetSha256": "0a4bd139f971ef01faf48d73f522ccabecd76fe7f7b5e55a3980a153410e559e"
+  },
+  "cast/aven_tongueless": {
+    "sha256": "ec4a7c39426939d59b887b7bc14bbd6325340ac3c8bb031d03c70d4f2f078775",
+    "portrait": "assets/characters/npcs/exact-word/aven-tongueless-v1.png",
+    "portraitSha256": "105e4c01e21301ab526778bdd5b3d2ea21b8acf1e89e0d6fd1509878cd836369",
+    "silhouette": "Aven raises an open hand and carries a small brass-clasped coffer.",
+    "rear": "A loose end of the black face wrap falls over the fitted coat.",
+    "views": {
+      "study": "3b86a48886228231d27434a9c31a70d0710a1717cfc3489cfbaf5245701bcfa6",
+      "side": "13ee60bf07096339fdf04ab5fc6da448f362718d71042b74c2f25b567f8a908e",
+      "rear": "6febfe4244180270e12c90650b99fa393eb63d439b8f730ddc4f327cfdd64ae8",
+      "combat": "678105877eff319c4f4f0739b42ed757a7b29e1412d4d2dbee27752a19d9db01"
+    },
+    "sheetSha256": "b2f14593b3da832dcb767e91ac1d17163a0e39c525b17f4da590d4e1c1b03504"
   }
 }

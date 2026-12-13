@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 43 · Still open 95. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 45 · Still open 93. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -243,6 +243,8 @@ Original findings 138 · Reviewed replacements 43 · Still open 95. Select a nam
 | [cast/gatewarden_nhal](../site/model-catalog/views/cast-gatewarden_nhal.webp) | P1 | [`02b26c60c0`](animation/gatewarden-nhal.gif) | Both hands close around the long key below the slotted visor. A split row of shoulder plates rests over the trailing rain cloak. |
 | [cast/moira_quiet](../site/model-catalog/views/cast-moira_quiet.webp) | P1 | [`97fadf4a7f`](animation/moira-quiet.gif) | Moira Quiet grips a bound ledger and dividers beneath a row of small indexed books. Twin straps cross the pleated coat below the grey mantle. |
 | [cast/seln_clause](../site/model-catalog/views/cast-seln_clause.webp) | P0 | [`3bdb3852e8`](animation/seln-clause.gif) | Seln Clause holds a square open frame and a red leather case beneath his high collar. Red piping marks the edge of the long pleated coat. |
+| [cast/brother_iven](../site/model-catalog/views/cast-brother_iven.webp) | P1 | [`5051a8a0bf`](animation/brother-iven.gif) | Iven extends an unwrapped palm above the dark coat and keeps the coffer level. The scuffed leather strap crosses the folds of his greying mantle. |
+| [cast/aven_tongueless](../site/model-catalog/views/cast-aven_tongueless.webp) | P1 | [`ec4a7c3942`](animation/aven-tongueless.gif) | Aven raises an open hand and carries a small brass-clasped coffer. A loose end of the black face wrap falls over the fitted coat. |
 | [cast/vellin_the_unwritten](../site/model-catalog/views/cast-vellin_the_unwritten.webp) | P0 | [`7f295d13cf`](animation/vellin-the-unwritten.gif) | The brass compass stands open in the left hand and a line of chalk curves above the right. Scrolls hang at two heights across a mended coat. A tipped wooden frame crosses the leather back straps. Its split corners and a few strands of cloth project above the shoulders. The dark panels fall clear of the boots. |
 | [cast/arch_lumen_seraphel_orr](../site/model-catalog/views/cast-arch_lumen_seraphel_orr.webp) | P0 | [`0b9e6c1221`](animation/arch-lumen-seraphel-orr.gif) | The white veil separates from the dark grille. A missing length of tracery breaks the upper arc of the gilded rose. Fine jointed gloves fall beside the greaves. The rose stands off the back of the hood in profile. Fluting at the toes, strips of gold edging and a pleated train remain visible from the side. |
 | [cast/saint_vespera_second_shadow](../site/model-catalog/views/cast-saint_vespera_second_shadow.webp) | P0 | [`e772354753`](animation/saint-vespera-second-shadow.gif) | An open ring with projecting spokes surrounds the barred veil. A narrow figure covered in tiny doors stands apart from the ivory saint and raises one arm. The thin shadow nearly vanishes in profile while the saint retains the full depth of a chest, bent arm and trailing skirt. A gold hem crosses the dark cape. |

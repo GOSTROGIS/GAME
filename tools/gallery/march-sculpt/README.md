@@ -1043,3 +1043,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Ferran Wheal](../../../docs/animation/ferran-wheal.gif) | ferran.py | Head and Grip.-1 |
 | [Nelle Latchford](../../../docs/animation/nelle-latchford.gif) | nelle.py | Head and Kettle |
+
+### Vows at Hollow Abbey
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Brother Iven](../../../docs/animation/brother-iven.gif) | brotheriven.py | Head and Coffer |
+| [Aven Tongueless](../../../docs/animation/aven-tongueless.gif) | aventongueless.py | Head and Coffer |

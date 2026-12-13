@@ -1094,6 +1094,40 @@ export const fittings=new Map([
       {id:'kettle',name:'Kettle charms',hp:6,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
+  ['brother_iven',{name:'Brother Iven',file:'iven-gear.glb',center:[0,1.619,.122],span:1.685,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Infirmary dress'},
+      {id:'linen',name:'Linen band',hp:4,speed:0.126,weight:3},
+      {id:'chime',name:'Listening bells',hp:12,damage:1,speed:-0.087,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Wool cape'},
+      {id:'roll',name:'Dressing rolls',hp:8,damage:1,speed:0.132,weight:7},
+      {id:'bowl',name:'Wash bowls',hp:23,damage:2,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'pin',name:'Brass clips',hp:2,damage:3,speed:0.055,weight:4},
+      {id:'case',name:'Medicine cases',hp:5,damage:6,speed:-0.139,weight:12}
+    ]}
+  ]}],
+  ['aven_tongueless',{name:'Aven Tongueless',file:'aven-gear.glb',center:[0,1.632,.117],span:1.722,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Hood'},
+      {id:'echo',name:'Echo cord',hp:5,damage:1,speed:0.122,weight:4},
+      {id:'shut',name:'Closed arches',hp:11,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Road coat'},
+      {id:'mark',name:'Sign tabs',hp:8,speed:0.135,weight:7},
+      {id:'slate',name:'Writing slates',hp:23,damage:1,speed:-0.181,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'loop',name:'Finger cords',hp:2,damage:3,speed:0.053,weight:3},
+      {id:'stylus',name:'Stylus cases',hp:6,damage:6,speed:-0.135,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

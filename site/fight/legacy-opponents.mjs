@@ -622,6 +622,16 @@ export const legacyProfiles={
     move:[47, 1.70, 0, 2.16, 'Watch the kettle swing back. Step out of reach as the handle turns.', .57],
     recovery:1.04
   },
+  brother_iven:{
+    group:'cast',name:'Brother Iven',region:'Hollow Abbey',
+    move:[52, 2.61, 0, 2.16, 'Iven opens his palm. Slip to one side before the bandages spiral out.', .64],
+    recovery:1.06
+  },
+  aven_tongueless:{
+    group:'cast',name:'Aven Tongueless',region:'Hollow Abbey',
+    move:[44, 3.01, 0, 2.19, 'Aven turns his palm outward. Move wide when five dark echoes break from the fingers.', .73],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

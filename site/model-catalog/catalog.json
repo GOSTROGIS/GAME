@@ -387,25 +387,25 @@
       }
     },
     "cast/brother_iven": {
-      "model": "work/actor-drafts/cast/brother_iven/brother-iven-cast-rig.glb",
-      "sha256": "b94150c7ca70eb1cffb45f61271639e8ee559f748b4f793ff7115f038010a27d",
-      "bytes": 3930896,
+      "model": "work/actor-drafts/cast/brother_iven/courtyard/model.glb",
+      "sha256": "5051a8a0bfae1c0454aae4d744475aa365f301c962b5f81b187b2975451201a9",
+      "bytes": 11986236,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "cast/aven_tongueless": {
-      "model": "work/actor-drafts/cast/aven_tongueless/landmark-rig.glb",
-      "sha256": "7558aaaaffc7e1ad126cfeb17a22062760877a59f8d339cdc649edce1c474017",
-      "bytes": 3841892,
+      "model": "work/actor-drafts/cast/aven_tongueless/courtyard/model.glb",
+      "sha256": "ec4a7c39426939d59b887b7bc14bbd6325340ac3c8bb031d03c70d4f2f078775",
+      "bytes": 14270928,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
       }
     },
     "cast/teth_varo": {
