@@ -1,0 +1,50 @@
+{
+  "sha256": "c2c23188121e823313e945272a35848d2de1d44427da0d057641f8b781101fa9",
+  "joint": "Fang1",
+  "stats": {
+    "Attack": [
+      10741,
+      10773,
+      10233,
+      7484
+    ],
+    "Hit": [
+      10289,
+      10410,
+      8725,
+      8471
+    ],
+    "Idle": [
+      6993,
+      7113,
+      6834,
+      7584
+    ],
+    "Move": [
+      9261,
+      9204,
+      8668,
+      9491
+    ],
+    "Victory": [
+      6878,
+      9166,
+      9327,
+      8604
+    ],
+    "Yield": [
+      7758,
+      11790,
+      12207,
+      12398
+    ]
+  },
+  "bones": 53,
+  "meshes": 8,
+  "sampledVertices": 40986,
+  "movedVertices": 264,
+  "peakTravelInModelDiagonals": 0.022370997270136334,
+  "changedPixels": 119,
+  "modelPixels": 12641,
+  "animationClips": 6
+}

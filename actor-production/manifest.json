@@ -46897,6 +46897,42 @@
     "work/actor-drafts/register/sarette_plash/courtyard/submission.json": {
       "bytes": 760,
       "sha256": "7041c0bc47f34b65f393fff6583bc6768a421b868f5e72c1c383857d0fe35019"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/model.glb": {
+      "bytes": 13186908,
+      "sha256": "c2c23188121e823313e945272a35848d2de1d44427da0d057641f8b781101fa9"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/review.json": {
+      "bytes": 277,
+      "sha256": "3dd3ef61a81e92cf628abeb7e091b9705fc5f3f4145392e524623ded02029ad6"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "014b849fc153543dfb4f56cfe2d43e577428c84269ea48edaed335f14d779167"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/clips.json": {
+      "bytes": 748,
+      "sha256": "596b1ae42245c8950fa09766c2692cf08cfac1b9071540774c597fad71aeff83"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/front.webp": {
+      "bytes": 86166,
+      "sha256": "1e21e93ba377328169f4be8fe2ce907f07b76efcea111e31ab7995c573868b06"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/side.webp": {
+      "bytes": 60904,
+      "sha256": "1df2a981bc1f1548bfb2285f5871cba595c41a6910639d0ebee189041a14d461"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/rear.webp": {
+      "bytes": 86956,
+      "sha256": "92d8a94145dd4e1636def42802b78b2b13a279450b80bb81f152801f4b9cfcc1"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/combat.webp": {
+      "bytes": 65292,
+      "sha256": "dee96f5e3c5ac3157893b71695e0f668a19e4429cecdfe1622b133d7b8f286e8"
+    },
+    "work/actor-drafts/bestiary/cairn_maggot/courtyard/submission.json": {
+      "bytes": 751,
+      "sha256": "8580d105cab90a222d956b23d51d7b2c92a864f26dcacec171eff5e4ae1fe14b"
     }
   }
 }
