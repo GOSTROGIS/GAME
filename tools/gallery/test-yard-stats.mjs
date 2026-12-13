@@ -144,6 +144,8 @@ test('register citizens, rolling companions and trained bosses use separate grow
     }
   }
   assert(hasBeastVariants('register/ferry_pike'));
+  assert(!hasBeastVariants('register/joric_loam'));
+  assert(!hasBeastVariants('register/alma_fenning'));
   assert(!hasBeastVariants('register/batty_latchford'));
   assert(!hasBeastVariants('register/winna_chett'));
   assert(!hasBeastVariants('register/ferran_wheal'));

@@ -3321,6 +3321,17 @@
       "Yield": 64
     }
   },
+  "20b38844af3cc55f260a8d6b65ea79f5beb301b0180126b2ac518519f4dbacc2": {
+    "key": "register/alma_fenning",
+    "frames": {
+      "Idle": 107,
+      "Move": 51,
+      "Attack": 93,
+      "Hit": 26,
+      "Victory": 104,
+      "Yield": 81
+    }
+  },
   "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07": {
     "key": "register/avar_smoke",
     "frames": {
@@ -3550,6 +3561,17 @@
       "Hit": 19,
       "Victory": 81,
       "Yield": 69
+    }
+  },
+  "27e69c15b3df422c2d945c59725e1b557e99f4179f5545fb190b57583d07da0b": {
+    "key": "register/joric_loam",
+    "frames": {
+      "Idle": 112,
+      "Move": 38,
+      "Attack": 92,
+      "Hit": 23,
+      "Victory": 95,
+      "Yield": 78
     }
   },
   "0efaf4fa34fdf789468cb9645a37481754fdfc2c1f44ea33f66c6759a6c1f05d": {

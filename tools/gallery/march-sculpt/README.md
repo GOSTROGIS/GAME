@@ -1057,3 +1057,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Batty Latchford](../../../docs/animation/batty-latchford.gif) | batty.py | Head and Peel |
 | [Winna Chett](../../../docs/animation/winna-chett.gif) | winna.py | Head and Linen |
+
+### Two witnesses in Hearthmere
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Joric Loam](../../../docs/animation/joric-loam.gif) | joric.py | Head and Brush.2 |
+| [Alma Fenning](../../../docs/animation/alma-fenning.gif) | almafenning.py | Head and Purse |

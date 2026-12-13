@@ -1846,5 +1846,33 @@
       "combat": "8950de850a84f648eb50c4f7677062ff5c4064fa982e9c87cef6d3551bd34c8b"
     },
     "sheetSha256": "f385147bb7a496df8a620a02f8b69cc35b358134ed280db4517e9e868531a606"
+  },
+  "register/joric_loam": {
+    "sha256": "27e69c15b3df422c2d945c59725e1b557e99f4179f5545fb190b57583d07da0b",
+    "portrait": "site/factions/pelt_court/joric_loam.png",
+    "portraitSha256": "e946371492e754247bd493e0bf7a070e41360bb75be22a475542d42aa1091fbf",
+    "silhouette": "A pale eye shines under the hood. The two hands frame the knotted sash and folded brush.",
+    "rear": "The slate feathers overlap the collar and part around the trailing coat.",
+    "views": {
+      "study": "0e3ca26a22c55a61e9aa59ae8764b1f8a8ae403368d5f1bc1c8aff6413d6681d",
+      "side": "3141fca4c9901af71985d3378d04dbf35e4bc4001e53e117671c2a45b160bc2c",
+      "rear": "288714dc0438954205749f7bb980498d2a96b6b8de10533841526095b20cf571",
+      "combat": "9825b8140f330d9cbed69a64dcd3e0919816a01a17bfd51849709e85761146d6"
+    },
+    "sheetSha256": "0f51dbad8b838bede06b41035bf978af6d1c5ad24a8be5ccf6bc2c5d9db2647b"
+  },
+  "register/alma_fenning": {
+    "sha256": "20b38844af3cc55f260a8d6b65ea79f5beb301b0180126b2ac518519f4dbacc2",
+    "portrait": "site/factions/pelt_court/alma_fenning.png",
+    "portraitSha256": "6559bdfc33ca89b9812e74f5c702aeeccf6d5d1713cabcd98e933338b8c2d8b5",
+    "silhouette": "Alma clasps a gathered purse with two spoons crossed against its face.",
+    "rear": "A hooked tail curves around the pleated rust skirt below a high green collar.",
+    "views": {
+      "study": "6f5b608695e576c66d88e63b6f7f3577d5bbcc1188b6f74f42077b4f77efc4ff",
+      "side": "1f19a30017c7d4fbaa39e0738c85851da510ac5805f8a43067e9d0e8fc9a7d74",
+      "rear": "49412954dad79b27879c203872462a3f6c1bf35a3133a12fe25982a6dca3fb7b",
+      "combat": "a2e293c10d2b054a2692bb39d8349ba9b65e56e28dce7f94da71416bd28efd42"
+    },
+    "sheetSha256": "23c4189cd12513ed953f449ba452dc88723a9c3cf7d8f26a3637beadfe54c467"
   }
 }

@@ -644,6 +644,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-batty-latchford.jpg) · [Player views](yard-batty-latchford-players.jpg)
 
+## Two witnesses in Hearthmere
+
+[Joric Loam](animation/joric-loam.gif) · Get behind Joric as the brush opens a second time on frame 49.
+
+[Alma Fenning](animation/alma-fenning.gif) · Step away before the tally purse snaps forward on frame 49.
+
+[Impact frames](yard-joric-loam.jpg) · [Player views](yard-joric-loam-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

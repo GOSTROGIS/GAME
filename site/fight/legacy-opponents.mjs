@@ -642,6 +642,16 @@ export const legacyProfiles={
     move:[47, 2.96, 0, 1.96, 'Threads slip from the pillow seams. Move wide before the veil closes.', .47],
     recovery:1.04
   },
+  joric_loam:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Joric Loam',region:'Hearthmere',
+    move:[49, 2.61, 0, 1.948, 'The chimney brush opens twice. Get behind Joric before the soot sweeps across the yard.', .69],
+    recovery:1.04
+  },
+  alma_fenning:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Alma Fenning',region:'Hearthmere',
+    move:[49, 1.63, 0, 2.14, 'The purse swings out. Step away before the sling snaps forward.', .51],
+    recovery:1.04
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

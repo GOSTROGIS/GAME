@@ -1162,6 +1162,40 @@ export const fittings=new Map([
       {id:'shear',name:'Sewing cases',hp:6,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
+  ['joric_loam',{name:'Joric Loam',file:'joric-gear.glb',center:[0,1.532,.082],span:1.793,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Feather hood'},
+      {id:'ash',name:'Soot comb',hp:3,damage:1,speed:0.133,weight:3},
+      {id:'spark',name:'Spark guard',hp:10,damage:2,speed:-0.081,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Yellow sash'},
+      {id:'tile',name:'Slate shingles',hp:7,damage:1,speed:0.144,weight:6},
+      {id:'flue',name:'Chimney cowls',hp:23,damage:1,speed:-0.189,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'quill',name:'Witness quills',hp:3,damage:3,speed:0.053,weight:4},
+      {id:'scrape',name:'Sweep brushes',hp:5,damage:6,speed:-0.129,weight:12}
+    ]}
+  ]}],
+  ['alma_fenning',{name:'Alma Fenning',file:'fenning-gear.glb',center:[0,1.51,.101],span:1.827,slots:[
+    {key:'head',label:'Ears',items:[
+      {id:'bare',name:'Bare ears'},
+      {id:'coin',name:'Board pennies',hp:5,speed:0.116,weight:4},
+      {id:'crown',name:'Six streets',hp:12,damage:2,speed:-0.092,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Velvet collar'},
+      {id:'purse',name:'Tally purses',hp:9,damage:1,speed:0.134,weight:7},
+      {id:'bowl',name:'Shared bowls',hp:24,damage:1,speed:-0.184,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'dues',name:'Receipt rolls',hp:2,damage:3,speed:0.061,weight:3},
+      {id:'spoon',name:'Silver spoons',hp:4,damage:6,speed:-0.14,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

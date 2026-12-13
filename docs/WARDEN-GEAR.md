@@ -478,6 +478,18 @@ Winna unpicks the seam of a wedding pillow every time a name goes missing. This 
 
 ![Winna Chett in both sets from the front and back, attacking and moving](winna-gear.jpg)
 
+### [Joric Loam](https://gostrogis.github.io/GAME/fight/?player=joric_loam&opponent=knucklelatch)
+
+Joric knows the scratch a dry quill makes. From the chimney he heard the registrar sign twice after Nelle left. Comb, shingles and quills add 13 health and 5 damage at 13 load. Guard, cowls and brushes weigh 46.
+
+![Joric Loam in both sets from the front and back, attacking and moving](joric-gear.jpg)
+
+### [Alma Fenning](https://gostrogis.github.io/GAME/fight/?player=alma_fenning&opponent=knucklelatch)
+
+Alma kept both spoons on the books for seventeen winters. The marks inside the bowls record who sat across from whom. Pennies, purses and receipts add 16 health and 4 damage at 14 load. Crown, bowls and spoons weigh 46.
+
+![Alma Fenning in both sets from the front and back, attacking and moving](fenning-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

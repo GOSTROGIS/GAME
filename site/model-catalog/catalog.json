@@ -7359,6 +7359,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/joric_loam": {
+      "model": "work/actor-drafts/register/joric_loam/courtyard/model.glb",
+      "sha256": "27e69c15b3df422c2d945c59725e1b557e99f4179f5545fb190b57583d07da0b",
+      "bytes": 10893540,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/alma_fenning": {
+      "model": "work/actor-drafts/register/alma_fenning/courtyard/model.glb",
+      "sha256": "20b38844af3cc55f260a8d6b65ea79f5beb301b0180126b2ac518519f4dbacc2",
+      "bytes": 11154500,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }

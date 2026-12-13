@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "alma_fenning": (107, 51, 93, 26, 104, 81),
+    "joric_loam": (112, 38, 92, 23, 95, 78),
     "batty_latchford": (108, 53, 94, 24, 109, 83),
     "winna_chett": (110, 40, 88, 24, 93, 79),
     "aven_tongueless": (113, 38, 76, 22, 86, 72),
@@ -380,6 +382,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "alma_fenning",
+    "joric_loam",
     "batty_latchford",
     "winna_chett",
     "aven_tongueless",
@@ -1425,6 +1429,65 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "alma_fenning":
+
+        def ledger_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        bag = ledger_track("Purse")
+        for joint in ("Hand.-1", "Hand.1", "Spoons"):
+            contact = np.linalg.inv(bag) @ ledger_track(joint)
+            assert np.abs(contact[:, :3, 3] - contact[0, :3, 3]).max() < 0.00001
+        if name == "Attack":
+            edge = (
+                bag
+                @ np.linalg.inv(bag[0])
+                @ np.array([84 / 552, -397 / 552, 515 / 552, 1])
+            )
+            assert np.linalg.norm(edge[49, :3] - [0, -1.37, 0.94]) < 0.002
+            assert edge[:, 1].argmin() == 49
+
+    if actor == "joric_loam":
+
+        def sweep(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for parent, child in (
+                ("Chest", f"Arm.{s}"),
+                (f"Arm.{s}", f"Forearm.{s}"),
+                (f"Forearm.{s}", f"Hand.{s}"),
+                (f"Hand.{s}", f"Grip.{s}"),
+            ):
+                local = np.linalg.inv(sweep(parent)) @ sweep(child)
+                assert abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.0001
+            if name == "Attack":
+                foot = sweep(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        rods = np.stack(
+            [
+                sweep(n)[:, :3, 3]
+                for n in ("Grip.1", "Brush.0", "Brush.1", "Brush.2", "Soot")
+            ]
+        )
+        assert (
+            np.ptp(np.linalg.norm(np.diff(rods, axis=0), axis=2), axis=1).max() < 0.0001
+        )
+        span = np.linalg.norm(rods[1] - rods[-1], axis=1)
+        if name == "Attack":
+            assert abs(rods[-1, 49] - [0, -2.17, 1.16]).max() < 0.0001
+            assert rods[-1, 42, 0] > 0.55 and rods[-1, 56, 0] < -0.32
+            assert span[49] > 1.49 and span[15] < 0.53 and span[75] < 0.53
+        else:
+            assert span.max() < 0.53
+        for i in range(9):
+            ash = sweep(f"Cinder.{i}")
+            size = np.linalg.norm(ash[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert size[45] < 0.001 and size[51] > 0.999 and size[66] < 0.001
+            else:
+                assert size.max() < 0.001
 
     if actor == "batty_latchford":
 
