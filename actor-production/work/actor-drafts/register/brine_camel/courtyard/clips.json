@@ -1,0 +1,50 @@
+{
+  "sha256": "8f9ab313a5aba9bc63f8756349ac990f92114eed9bcf71d2506946e9effd8b41",
+  "joint": "Medicine",
+  "stats": {
+    "Attack": [
+      9155,
+      13789,
+      14567,
+      6965
+    ],
+    "Hit": [
+      9985,
+      9552,
+      6874,
+      4223
+    ],
+    "Idle": [
+      6962,
+      6946,
+      7220,
+      6585
+    ],
+    "Move": [
+      9484,
+      9124,
+      9843,
+      10015
+    ],
+    "Victory": [
+      9381,
+      10091,
+      9749,
+      3302
+    ],
+    "Yield": [
+      10049,
+      12058,
+      12998,
+      13476
+    ]
+  },
+  "bones": 53,
+  "meshes": 25,
+  "sampledVertices": 62771,
+  "movedVertices": 1964,
+  "peakTravelInModelDiagonals": 0.007070059281765792,
+  "changedPixels": 44,
+  "modelPixels": 11803,
+  "animationClips": 6
+}
