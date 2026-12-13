@@ -2126,5 +2126,19 @@
       "combat": "1fc944cdaa45392b7625af949a7711f30f8da124793d1bdcdb968eb044bd61d9"
     },
     "sheetSha256": "bb8e18d40b04c2b68c7b79fc1b9c74d07ee97aeb401fbd9e8734d097f2079d5f"
+  },
+  "register/gorse_waylan": {
+    "sha256": "30768f620e7f55a9c24f47c1fd02523fad080538f13790cb57c574a617efdc02",
+    "portrait": "site/factions/pelt_court/gorse_waylan.png",
+    "portraitSha256": "654212e1c22e4e1a67f9e99ea0d139772b456c7430e07a1803bf0e4f2971e1f7",
+    "silhouette": "The examiner carries thirteen stamped glass drops on a curved red cord. The broken curl frames a copper eye above his chalk moustache. The burnished apron falls over the knees.",
+    "rear": "Layered locks of fleece cover his nape. Two straps descend to the round brass clasp at the back, over wrapped shins and split hooves.",
+    "views": {
+      "study": "73c9f9cca7b7f626bd3dad6f2c97387410461224dcf658f04bc8492e64aa3868",
+      "side": "28988665bfebf1dabca0e3b586c2c0ada45109889125986cf1a15d3d942495a3",
+      "rear": "1c4aab462eb9685bbaaf95287a44be5bcc7d72a55acd27fa5f556de3bb51583d",
+      "combat": "99c287794bd9ba320412a5761a2301653df75950ab821e09c01ba5e2ce683bb7"
+    },
+    "sheetSha256": "1004f7d5257a6954245fb84d5f84739511ed6119777af7324c1d5f2e75772c29"
   }
 }

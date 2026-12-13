@@ -702,6 +702,11 @@ export const legacyProfiles={
     move:[43, 2.55, 0, 2.22, 'Etty sights along the blowpipe. Move aside as the tip comes forward.', .46],
     recovery:1.04
   },
+  gorse_waylan:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Gorse Waylan',region:'Ember Gate',
+    move:[37, 2.13, 0, 2.28, 'Gorse draws the cord back. Step aside before the two tens ring together.', .49],
+    recovery:1.08
+  },
   brant_glasswick:{
     group:'register',catalog:'register',register:'pelt_court',name:'Brant Glasswick',region:'Ember Gate',
     move:[39, 2.94, 0, 2.17, 'The padded box opens. Step out of the narrow reflection when the wheel turns.', .35],

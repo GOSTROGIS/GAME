@@ -1128,3 +1128,7 @@ See each script for the source study and output arguments.
 ### Reversed Shore
 
 [Brackish Mimic](../../../docs/animation/brackish-mimic.gif) uses `brackishmimic.py`. Reimport the GLB with `check-actions.py` and inspect the forked shadow on attack frame 42. Run `check-beast-variants.mjs` against the export to verify that the false coast and its rising foam remain visible under all 22 regional coats and four ranks.
+
+### The Second Ten
+
+[Gorse Waylan](../../../docs/animation/gorse-waylan.gif) uses `waylan.py`. Pass the destination GLB after `--` in Blender. Reimport with `check-actions.py` to check that both ends of the bead strand stay in his hands, both feet stay planted and the middle bead reaches its greatest extension at frame 37 of Attack.

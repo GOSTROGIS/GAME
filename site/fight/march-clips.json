@@ -3618,6 +3618,17 @@
       "Yield": 74
     }
   },
+  "30768f620e7f55a9c24f47c1fd02523fad080538f13790cb57c574a617efdc02": {
+    "key": "register/gorse_waylan",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 74,
+      "Hit": 24,
+      "Victory": 90,
+      "Yield": 78
+    }
+  },
   "56fe2773eb7c8e6de90c2063da5abad2ab56cf3db10cd96144e6808c0a4de5b4": {
     "key": "register/grandmother_grell",
     "frames": {

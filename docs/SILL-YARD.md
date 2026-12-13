@@ -730,6 +730,12 @@ The address survived the house fire. It still knocks for the people who lived th
 
 The last thing a lost ferryman sees is his own jetty, close enough to step ashore. The Mimic carries that stretch of coast on its back. Watch the foam climb, then step across the forked shadow before the surf breaks on frame 42. Its webbed feet turn quickly, but the exposed flank takes a full blow.
 
+## The Second Ten
+
+[Gorse Waylan](animation/gorse-waylan.gif) · [Four views](../site/model-catalog/views/register-gorse_waylan.webp) · [Face study](gorse-waylan-face.jpg)
+
+Gorse examined the glassworkers at Ember Gate. He let a registrar’s nephew through without a heat trial and stamped two beads with the number ten. Now he draws the ribbon taut to show the apprentice’s burned palms caught inside the glass. Step clear as the middle bead swings forward. The strand reaches its limit on frame 37.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

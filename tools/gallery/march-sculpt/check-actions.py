@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "gorse_waylan": (114, 46, 74, 24, 90, 78),
     "brackish_mimic": (118, 44, 88, 24, 96, 74),
     "ash_tenant": (114, 46, 84, 24, 92, 72),
     "iri_north": (118, 44, 86, 24, 102, 78),
@@ -400,6 +401,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "gorse_waylan",
     "brackish_mimic",
     "ash_tenant",
     "iri_north",
@@ -1466,6 +1468,21 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "gorse_waylan":
+        assert {"Station.7", "Ribbon.1", "Ear.-1", "Whisker.1"} <= moving
+
+        def gorse_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        if name == "Attack":
+            assert gorse_track("Station.7")[:, 1, 3].argmin() == 37
+            for s in (-1, 1):
+                foot = gorse_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                a = gorse_track(f"Hand.{s}")[:, :3, 3]
+                b = gorse_track(f"Station.{7+s*7}")[:, :3, 3]
+                assert np.ptp(b - a, axis=0).max() < 0.0001
+
     if actor == "brackish_mimic":
 
         def brackish_track(bone):
