@@ -3332,6 +3332,17 @@
       "Yield": 74
     }
   },
+  "3ba35d6a7395893a731bf9063293dd8e224e66e123451f9becc7e36c69c93fb5": {
+    "key": "register/batty_latchford",
+    "frames": {
+      "Idle": 108,
+      "Move": 53,
+      "Attack": 94,
+      "Hit": 24,
+      "Victory": 109,
+      "Yield": 83
+    }
+  },
   "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487": {
     "key": "register/bel_surn",
     "frames": {
@@ -3825,6 +3836,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 78
+    }
+  },
+  "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4": {
+    "key": "register/winna_chett",
+    "frames": {
+      "Idle": 110,
+      "Move": 40,
+      "Attack": 88,
+      "Hit": 24,
+      "Victory": 93,
+      "Yield": 79
     }
   },
   "55622cfed0eb7c7c6c57b759e08e1aaac9f636e08547049e92b2d6bfe2ed4f31": {

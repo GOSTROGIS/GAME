@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "batty_latchford": (108, 53, 94, 24, 109, 83),
+    "winna_chett": (110, 40, 88, 24, 93, 79),
     "aven_tongueless": (113, 38, 76, 22, 86, 72),
     "brother_iven": (121, 46, 88, 26, 104, 81),
     "nelle_latchford": (113, 56, 92, 26, 101, 78),
@@ -378,6 +380,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "batty_latchford",
+    "winna_chett",
     "aven_tongueless",
     "brother_iven",
     "nelle_latchford",
@@ -1421,6 +1425,67 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "batty_latchford":
+
+        def baker_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        for joint, side in (("Peel", "-1"), ("Crust", "1")):
+            contact = np.linalg.inv(baker_track(joint)) @ baker_track("Hand." + side)
+            assert np.abs(contact - contact[0]).max() < 0.00001
+        if name == "Attack":
+            peel = baker_track("Peel")
+            blade = (
+                peel
+                @ np.linalg.inv(peel[0])
+                @ np.array([-204 / 537, -241 / 537, 1163 / 537, 1])
+            )
+            assert np.linalg.norm(blade[50, :3] - [0, -1.62, 1.13]) < 0.002
+            assert blade[:, 1].argmin() == 50
+
+    if actor == "winna_chett":
+
+        def bridal(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for parent, child in (
+                ("Chest", f"Arm.{s}"),
+                (f"Arm.{s}", f"Forearm.{s}"),
+                (f"Forearm.{s}", f"Hand.{s}"),
+                ("Linen", f"Hand.{s}"),
+            ):
+                local = np.linalg.inv(bridal(parent)) @ bridal(child)
+                assert abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.0001
+                if parent == "Linen":
+                    assert abs(local - local[0]).max() < 0.0001
+            if name == "Attack":
+                foot = bridal(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        for i in range(29):
+            strand = bridal(f"Thread.{i}")
+            size = np.linalg.norm(strand[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert size[23] < 0.001 and size[47] > 0.999 and size[72] < 0.001
+                tip = strand[24:72, :3, 3] + 0.186 * strand[24:72, :3, 1]
+                assert (
+                    abs(
+                        tip - bridal(f"Thread.{i+1 if i<28 else 9}")[24:72, :3, 3]
+                    ).max()
+                    < 0.0001
+                )
+                if i >= 9:
+                    x, y, z = strand[47, :3, 3]
+                    assert (
+                        abs(y + 2.47) < 0.0001
+                        and abs(np.hypot(x, z - 1.08) - 0.471) < 0.0001
+                    )
+            else:
+                assert size.max() < 0.001
+        if name == "Attack":
+            seam = np.linalg.inv(bridal("Linen")[24:72]) @ bridal("Thread.0")[24:72]
+            assert abs(seam[:, :3, 3] - seam[0, :3, 3]).max() < 0.0001
 
     if actor == "aven_tongueless":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

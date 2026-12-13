@@ -636,6 +636,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-brother-iven.jpg) · [Player views](yard-brother-iven-players.jpg)
 
+## An oven and a linen chest
+
+[Batty Latchford](animation/batty-latchford.gif) · Watch the broad end of the bread peel and dodge as it tips forward on frame 50.
+
+[Winna Chett](animation/winna-chett.gif) · Move wide when the seams unwind. The threads close on frame 47.
+
+[Impact frames](yard-batty-latchford.jpg) · [Player views](yard-batty-latchford-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -1128,6 +1128,40 @@ export const fittings=new Map([
       {id:'stylus',name:'Stylus cases',hp:6,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
+  ['batty_latchford',{name:'Batty Latchford',file:'batty-gear.glb',center:[0,1.575,.097],span:2.002,slots:[
+    {key:'head',label:'Ears',items:[
+      {id:'bare',name:'Baker’s cap'},
+      {id:'flour',name:'Flour ties',hp:4,damage:1,speed:0.126,weight:3},
+      {id:'seal',name:'Date seals',hp:12,damage:1,speed:-0.087,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Dust coat'},
+      {id:'crust',name:'Wedding loaves',hp:8,speed:0.132,weight:7},
+      {id:'oven',name:'Oven doors',hp:23,damage:2,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Oven mitts'},
+      {id:'knot',name:'Apron knots',hp:2,damage:3,speed:0.055,weight:4},
+      {id:'block',name:'Letter blocks',hp:5,damage:6,speed:-0.139,weight:12}
+    ]}
+  ]}],
+  ['winna_chett',{name:'Winna Chett',file:'winna-gear.glb',center:[0,1.435,.107],span:1.911,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Linen hood'},
+      {id:'bird',name:'Bone aigrette',hp:5,speed:0.122,weight:4},
+      {id:'vow',name:'Bridal comb',hp:11,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Grey mantle'},
+      {id:'hem',name:'Hem rolls',hp:8,damage:1,speed:0.135,weight:7},
+      {id:'seam',name:'Pillow seams',hp:23,damage:1,speed:-0.181,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Sleeves'},
+      {id:'spool',name:'Spool pins',hp:2,damage:3,speed:0.053,weight:3},
+      {id:'shear',name:'Sewing cases',hp:6,damage:6,speed:-0.135,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

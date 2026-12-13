@@ -7337,6 +7337,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/batty_latchford": {
+      "model": "work/actor-drafts/register/batty_latchford/courtyard/model.glb",
+      "sha256": "3ba35d6a7395893a731bf9063293dd8e224e66e123451f9becc7e36c69c93fb5",
+      "bytes": 9900856,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/winna_chett": {
+      "model": "work/actor-drafts/register/winna_chett/courtyard/model.glb",
+      "sha256": "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4",
+      "bytes": 10943100,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }

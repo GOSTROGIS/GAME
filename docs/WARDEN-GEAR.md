@@ -466,6 +466,18 @@ Aven teaches the children signs that an echo cannot repeat. A slate can be wiped
 
 ![Aven Tongueless in both sets from the front and back, attacking and moving](aven-gear.jpg)
 
+### [Batty Latchford](https://gostrogis.github.io/GAME/fight/?player=batty_latchford&opponent=knucklelatch)
+
+Batty prints a date on each loaf before the first rise. Nelle had to show the court a stale heel to prove the wedding. Ties, loaves and knots add 14 health and 4 damage at 14 load. Seals, doors and blocks weigh 46.
+
+![Batty Latchford in both sets from the front and back, attacking and moving](batty-gear.jpg)
+
+### [Winna Chett](https://gostrogis.github.io/GAME/fight/?player=winna_chett&opponent=knucklelatch)
+
+Winna unpicks the seam of a wedding pillow every time a name goes missing. This time she knows the bride. Bone, rolls and pins add 15 health and 4 damage at 14 load. Comb, seams and cases weigh 46.
+
+![Winna Chett in both sets from the front and back, attacking and moving](winna-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

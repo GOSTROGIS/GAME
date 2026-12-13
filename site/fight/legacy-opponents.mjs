@@ -632,6 +632,16 @@ export const legacyProfiles={
     move:[44, 3.01, 0, 2.19, 'Aven turns his palm outward. Move wide when five dark echoes break from the fingers.', .73],
     recovery:1.06
   },
+  batty_latchford:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Batty Latchford',region:'Hearthmere',
+    move:[50, 1.95, 0, 2.16, 'Watch the broad end of the bread peel. Step aside as Batty tips it forward.', .57],
+    recovery:1.04
+  },
+  winna_chett:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Winna Chett',region:'Hearthmere',
+    move:[47, 2.96, 0, 1.96, 'Threads slip from the pillow seams. Move wide before the veil closes.', .47],
+    recovery:1.04
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

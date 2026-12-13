@@ -144,6 +144,7 @@ for(const [actor,fitting] of fittings){
 // punctuation. A paired shoulder slot can move with sleeves or props.
 const pairOf=joint=>[joint+'.-1',joint+'.1'];
 const customMounts={
+  batty_latchford:{head:pairOf('Ear')},
   nelle_latchford:{head:pairOf('Ear')},
   esh_of_the_last_amen:{head:pairOf('Fold')},
   kethran:{head:['Yoke']},

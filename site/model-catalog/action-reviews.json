@@ -1818,5 +1818,33 @@
       "combat": "678105877eff319c4f4f0739b42ed757a7b29e1412d4d2dbee27752a19d9db01"
     },
     "sheetSha256": "b2f14593b3da832dcb767e91ac1d17163a0e39c525b17f4da590d4e1c1b03504"
+  },
+  "register/batty_latchford": {
+    "sha256": "3ba35d6a7395893a731bf9063293dd8e224e66e123451f9becc7e36c69c93fb5",
+    "portrait": "site/factions/pelt_court/batty_latchford.png",
+    "portraitSha256": "1b8b6b8a800814cc34363bebfd4520167d578bb1c6655934a5157df3e50800d5",
+    "silhouette": "A floury apron hangs below the blindfold. Batty balances two loaves beside the high wooden peel.",
+    "rear": "The split hem of the vest falls over russet breeches and wrapped boots.",
+    "views": {
+      "study": "d56ffe6d43ff35410f8b20c467e2e52c4d417f24dacfdc334436f18eabc01a67",
+      "side": "7bbb2b6e686a7290f3b13c349f19c01da8d2b3db0a4e10b301cadb846a0fd8b8",
+      "rear": "1bcdeeb88802f86638a358bf4e7611697079e8b3fe53e1275c59e43f48534d0b",
+      "combat": "c53c39e8e485e8091c2e772226649e270e41f585fbfbc50a37811f129e466e8d"
+    },
+    "sheetSha256": "bf82f43947c0d5cee34fd13de03abecc06e932ad3c1d5916b1bae150d8abbd14"
+  },
+  "register/winna_chett": {
+    "sha256": "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4",
+    "portrait": "site/factions/pelt_court/winna_chett.png",
+    "portraitSha256": "d9cd81f8929c0335b03eb9a221d825d53aad361da7a74f589dd1c82ccc260127",
+    "silhouette": "A narrow strip of lace unravels over the stack of linen. Both eyes clear the veil.",
+    "rear": "A scalloped veil hangs above the fluted blue skirt and its lace border.",
+    "views": {
+      "study": "58c494ab54f1e14d28c8c882c84b4661c02ac36990c5dbe6f86d49388915433b",
+      "side": "3f16a8ad36191fd80daf0c93605a10f57f5b1fc08caf660ed3b25f544358e277",
+      "rear": "a8ba057cd78c88a61c44cbf8472c3c3030d818352eb2755d466e6aabd4dec348",
+      "combat": "8950de850a84f648eb50c4f7677062ff5c4064fa982e9c87cef6d3551bd34c8b"
+    },
+    "sheetSha256": "f385147bb7a496df8a620a02f8b69cc35b358134ed280db4517e9e868531a606"
   }
 }

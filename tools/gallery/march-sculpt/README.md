@@ -1050,3 +1050,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Brother Iven](../../../docs/animation/brother-iven.gif) | brotheriven.py | Head and Coffer |
 | [Aven Tongueless](../../../docs/animation/aven-tongueless.gif) | aventongueless.py | Head and Coffer |
+
+### An oven and a linen chest
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Batty Latchford](../../../docs/animation/batty-latchford.gif) | batty.py | Head and Peel |
+| [Winna Chett](../../../docs/animation/winna-chett.gif) | winna.py | Head and Linen |
