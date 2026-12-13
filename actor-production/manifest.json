@@ -46213,6 +46213,42 @@
     "work/actor-drafts/cast/orik_senn/courtyard/submission.json": {
       "bytes": 762,
       "sha256": "841443cb1f3868ddf643bf0ab0ae755e923648f57197483fd96f04eb216b4d1b"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/model.glb": {
+      "bytes": 11571184,
+      "sha256": "432fe594933330be61f55c75b04b8b98e72d7293b166e891795ef0061d9dd5d8"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/review.json": {
+      "bytes": 295,
+      "sha256": "9e8bba5a4e96ba77735b9ed9adecfa98187f14fbc357a7ba837b3941f1a6d77b"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "5a150b9716f52cafd5259a635c4ab4bf2f7f3e856617fd8e61f8661111b5412d"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/clips.json": {
+      "bytes": 742,
+      "sha256": "d2496f41bdf9fac7beb462e0e814488f3496dc9e71ea9cd6da15204934549cc2"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/front.webp": {
+      "bytes": 42170,
+      "sha256": "0f5adc3a11a9872a3f12ec4d9ea217f46f6aacb5788ba38088476c75645619a9"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/side.webp": {
+      "bytes": 64484,
+      "sha256": "b2c2dad4aefeb878dfbdb52dafb32c3507f334f8e3c7cfa75a30ed605eab0993"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/rear.webp": {
+      "bytes": 69562,
+      "sha256": "637ca28389ef2035e7db346c81b134794fbe61b1483502a55fb97fc5631467fe"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/combat.webp": {
+      "bytes": 52080,
+      "sha256": "6abd4d0b0b56d7664135584644f8431189c740332152df6e46425c16e24dad3f"
+    },
+    "work/actor-drafts/register/noon_shrike/courtyard/submission.json": {
+      "bytes": 770,
+      "sha256": "5f9c319f8eaf8e36b551fef51090822010a4ecf5d0a18f3f1bed8072e83216a3"
     }
   }
 }
