@@ -612,6 +612,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-moira-quiet.jpg) · [Player views](yard-moira-quiet-players.jpg)
 
+## The last name on the roll
+
+[Vellum Wolf](animation/vellum-wolf.gif) · Leave the line of the silk tongue when the paper throat swells. The wolf exhales on frame 45.
+
+[Esh of the Last Amen](animation/esh-of-the-last-amen.gif) · The discharge roll unfurls on frame 43. Follow the edge of the paper.
+
+[Impact frames](yard-vellum-wolf.jpg) · [Player views](yard-vellum-wolf-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -3387,6 +3387,17 @@
       "Yield": 56
     }
   },
+  "cfdaf1bb731373453824ef6525bbf920da7be4a8abce1a4a20b49d6883f754ed": {
+    "key": "register/esh_of_the_last_amen",
+    "frames": {
+      "Idle": 103,
+      "Move": 52,
+      "Attack": 86,
+      "Hit": 23,
+      "Victory": 105,
+      "Yield": 82
+    }
+  },
   "540db68c5282e5c4a7f9fd36ad398ce0602dfe2179d3d162ff7262c60eeb738f": {
     "key": "register/ferry_pike",
     "frames": {
@@ -3737,6 +3748,17 @@
       "Hit": 21,
       "Victory": 104,
       "Yield": 84
+    }
+  },
+  "8ad62e3b19d417f4652bceb643f3e734fed5f6df7d35e19d9d7bc169f5769fc9": {
+    "key": "register/vellum_wolf",
+    "frames": {
+      "Idle": 104,
+      "Move": 38,
+      "Attack": 90,
+      "Hit": 26,
+      "Victory": 85,
+      "Yield": 75
     }
   },
   "9808915d096b40ae30ed10f8b174e994c25fdd69789a5a3fc69912692bd24b38": {

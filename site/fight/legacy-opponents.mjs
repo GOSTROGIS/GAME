@@ -601,6 +601,17 @@ export const legacyProfiles={
     move:[48, 2.95, 0, 2.25, 'The staff stands upright. Clear the iron brackets before Seln snaps the case shut.', .74],
     recovery:1.06
   },
+  vellum_wolf:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Vellum Wolf',region:'Smothered Kiln',
+    move:[45, 2.75, 0, 1.94, 'The paper throat swells. Move off the line of the red tongue before the wolf exhales.', .52],
+    recovery:.66
+  },
+  esh_of_the_last_amen:{
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Esh of the Last Amen',region:'Smothered Kiln',
+    training:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[43, 2.44, 0, 3.22, 'Watch the scroll. Step aside as the paper unrolls toward you.', .56],
+    recovery:1.08
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

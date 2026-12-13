@@ -92,6 +92,7 @@ try {
       const originals = new Map();
       model.traverse(o=>{if(o.isMesh) originals.set(o,o.material);});
       const cues = {
+        vellum_wolf:['Court silk','Woven edge','Seal wax','Hot print','Throat pleats','Bellows light','Vellum mask','Amber'],
         briar_ibex:['Cleft hoof','Root bark','Splintered wood','Ibex velvet','Sable lids','Maw','Goat iris','Struck brass','Eye glint','Bitumen','Horn ridge','Horn growth','Crown wear','Briar red','Dark thorn','Dulled bronze','Fresh shoot'],
         rut_hyena:['Hackle tips','White hackles','Ridge','Nose pad','Snarling cheeks','Angry brow','Maw','Threat','Eye glint','Bitumen','Throat','Gum','Yellow enamel','Dulled bronze','Rim iron','Struck brass','Spoke wheel'],
         noon_shrike:['Red shadow','Unstruck noon','Breast feathers','Feather spine','Soft down','Eye stripe','Cream tips','Blood iris','Maw','Eye glint','Bitumen','Brass beak','Cutting edge','Dulled bronze','Struck brass','Flight barbs','Scaly toes'],

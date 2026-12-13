@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "esh_of_the_last_amen": (103, 52, 86, 23, 105, 82),
+    "vellum_wolf": (104, 38, 90, 26, 85, 75),
     "seln_clause": (101, 40, 78, 23, 92, 74),
     "moira_quiet": (117, 42, 84, 25, 102, 81),
     "zaroth_the_gardener": (112, 57, 96, 27, 107, 79),
@@ -372,6 +374,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "esh_of_the_last_amen",
+    "vellum_wolf",
     "seln_clause",
     "moira_quiet",
     "zaroth_the_gardener",
@@ -1407,6 +1411,63 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "esh_of_the_last_amen":
+
+        def plea_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        for parent, child in (("Head", "Hand.-1"), ("Scroll", "Hand.1")):
+            wrist = np.linalg.inv(plea_track(parent)) @ plea_track(child)
+            assert np.abs(wrist - wrist[0]).max() < 0.00001
+        if name == "Attack":
+            roll = plea_track("Scroll")
+            tip = (
+                roll
+                @ np.linalg.inv(roll[0])
+                @ np.array([170 / 556, -269 / 556, 837 / 556, 1])
+            )
+            assert np.linalg.norm(tip[43, :3] - [0, -1.42, 1.23]) < 0.002
+            assert tip[:, 1].argmin() == 43
+            for side in ("-1", "1"):
+                fan = np.linalg.inv(plea_track("Spine")) @ plea_track("Fan." + side)
+                assert np.abs(fan[:, :3, :3] - fan[0, :3, :3]).max() > 0.24
+
+    if actor == "vellum_wolf":
+
+        def reed(k):
+            return np.array([f[k] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for side in ("Fore", "Hind"):
+                n = f"{side}.{s}"
+                chain = np.stack(
+                    [reed(k)[:, :3, 3] for k in ("Root", n, n + ".Lower", n + ".Foot")]
+                )
+                assert (
+                    np.ptp(np.linalg.norm(np.diff(chain, axis=0), axis=2), axis=1).max()
+                    < 1e-4
+                )
+        for j in range(6):
+            wax = reed(f"Wax.{j}")
+            assert np.ptp(wax[:, :3, 3], axis=0).max() < 1e-4
+            size = np.linalg.norm(wax[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert np.flatnonzero(size > 0.999)[0] == 11 + 5 * j
+                assert size[72] > 0.99 and size[-1] < 0.04
+        for j in range(12):
+            gust = reed(f"Air.{j}")
+            size = np.linalg.norm(gust[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert size[30] < 0.001 and size[45] > 0.99 and size[56] < 0.001
+                if j == 0:
+                    assert np.abs(gust[45, :3, 3] - [0, -2.27, 0.83]).max() < 0.002
+            else:
+                assert size.max() < 0.001
+        if name == "Attack":
+            pleat = np.linalg.norm(reed("Bellows")[:, :3, 0], axis=1)
+            assert pleat[29] > 1.31 and pleat[45] < 0.741 and pleat[66] < 0.71
+            assert np.abs(reed("Silk.8")[45, :3, 3] - [0, -2.251, 0.829]).max() < 0.001
 
     if actor == "seln_clause":
         M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}

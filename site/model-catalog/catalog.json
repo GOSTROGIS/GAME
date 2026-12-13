@@ -7293,6 +7293,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/vellum_wolf": {
+      "model": "work/actor-drafts/register/vellum_wolf/courtyard/model.glb",
+      "sha256": "8ad62e3b19d417f4652bceb643f3e734fed5f6df7d35e19d9d7bc169f5769fc9",
+      "bytes": 15597868,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/esh_of_the_last_amen": {
+      "model": "work/actor-drafts/register/esh_of_the_last_amen/courtyard/model.glb",
+      "sha256": "cfdaf1bb731373453824ef6525bbf920da7be4a8abce1a4a20b49d6883f754ed",
+      "bytes": 11073920,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }

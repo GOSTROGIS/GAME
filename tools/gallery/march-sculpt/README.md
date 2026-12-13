@@ -1029,3 +1029,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Moira Quiet](../../../docs/animation/moira-quiet.gif) | moiraquiet.py | Head and Dividers |
 | [Seln Clause](../../../docs/animation/seln-clause.gif) | selnclause.py | Head and Bracket |
+
+### The last name on the roll
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Vellum Wolf](../../../docs/animation/vellum-wolf.gif) | vellumwolf.py | Head and Jaw |
+| [Esh of the Last Amen](../../../docs/animation/esh-of-the-last-amen.gif) | esh.py | Head and Scroll |

@@ -1043,6 +1043,23 @@ export const fittings=new Map([
       {id:'case',name:'Archive cases',hp:6,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
+  ['esh_of_the_last_amen',{name:'Esh of the Last Amen',file:'esh-gear.glb',center:[0,1.561,.122],span:2.134,slots:[
+    {key:'head',label:'Fan',items:[
+      {id:'bare',name:'Court fan'},
+      {id:'reed',name:'Reed tips',hp:4,speed:0.113,weight:3},
+      {id:'red',name:'Witness seals',hp:11,damage:2,speed:-0.092,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Gown'},
+      {id:'fold',name:'Loose folds',hp:8,damage:1,speed:0.135,weight:7},
+      {id:'script',name:'Writ fans',hp:24,damage:1,speed:-0.192,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Sleeves'},
+      {id:'wax',name:'Wax buttons',hp:2,damage:3,speed:0.054,weight:4},
+      {id:'plea',name:'Closed pleas',hp:5,damage:6,speed:-0.122,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

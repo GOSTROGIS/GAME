@@ -76,6 +76,9 @@ const fieldForms = {
   // Rooted hooves brace the horns. The mountain goat keeps its
   // balance on a turn but the briars add weight to its brow.
   ibex:'briar_ibex',
+  // Folded paper keeps the wolf light. Wax pads grip the floor,
+  // while the bellows in its throat drive a stronger blast.
+  vellum:'vellum_wolf',
   // The stone font fused to her hips resists stagger but slows each step.
   font:'mother_ossua',
   // Marsh reeds replace every bone. They flex under a blow, but the
@@ -141,6 +144,7 @@ rate('mole',1,0,1,3);
 rate('camel',4,1,-1,5);
 rate('hyena',1,0,3,3);
 rate('ibex',2,1,2,4);
+rate('vellum',-2,0,4,2);
 rate('font',4,2,-2,3);
 rate('reeds',-1,2,1,-1);
 rate('braced',4,2,-1,3);

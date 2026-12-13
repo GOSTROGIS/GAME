@@ -436,6 +436,12 @@ Seln leaves a space at the end of the binding sentence. His home in Hearthmere w
 
 ![Seln Clause in both sets from the front and back, attacking and moving](seln-gear.jpg)
 
+### [Esh of the Last Amen](https://gostrogis.github.io/GAME/fight/?player=esh_of_the_last_amen&opponent=knucklelatch)
+
+Ansa found a loose fold in the advocate’s fan. The seal on it still waits for the last word of a living witness. Tips, folds and buttons add 14 health and 4 damage at 14 load. Seals, fans and pleas weigh 46.
+
+![Esh of the Last Amen in both sets from the front and back, attacking and moving](esh-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.
