@@ -1,8 +1,9 @@
-import { bonuses, loadout, readGear, saveGear, fittings, wardenId, originalRole, wardrobeKey } from './gear.mjs';
+import { armourOptions, protection, outfit, readOutfit, saveOutfit } from './armour.mjs';
+import { fittings, wardenId, originalRole, wardrobeKey } from './gear.mjs';
 import { fit, pieces, preview, turntable } from './gear-view.mjs';
 import { battleStats } from './stats.mjs';
 
-export function createWardrobe({onChange,getGrowth=()=>({})}){
+export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,getTier=()=>1}){
   const live=new Map(), saved=new Map();
   let selected='player',id,saveKey,draft,yaw,locked=false;
   let render=turntable();
@@ -26,7 +27,10 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
           <button type="button" class="subtle" data-turn="-1" aria-label="Turn left">↶</button>
           <button type="button" class="subtle" data-turn="1" aria-label="Turn right">↷</button>
         </div>
-        <div class="gear-slots"><div class="gear-options"></div>
+        <div class="gear-slots">
+          <label>Armour<select name="armour" aria-describedby="armour-description"></select></label>
+          <p id="armour-description"></p>
+          <div class="gear-options"></div>
           <button type="button" class="original">Restore original outfit</button>
         </div>
       </div>
@@ -54,6 +58,7 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
     const {slots,name}=fittings.get(id);
     wearer.value=optionValue(selected);
     canvas.setAttribute('aria-label',name+' wearing selected gear');
+    get('[name=armour]').replaceChildren(...armourOptions(id).map(a=>new Option(a.name,a.id)));
     get('.gear-options').innerHTML=slots.map(({key,label,items})=>`
           <label>${label}<select name="${key}">${items.map(item=>`<option value="${item.id}">${item.name}</option>`).join('')}</select></label>`).join('');
     draft={...saved.get(saveKey)};
@@ -63,14 +68,23 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
   function show(){
     const {slots}=fittings.get(id);
     for(const {key} of slots) get('[name='+key+']').value=draft[key];
+    get('[name=armour]').value=draft.armour;
+    get('#armour-description').textContent=armourOptions(id).find(a=>a.id===draft.armour).description;
     const growth=selected==='player'?getGrowth():{};
-    const stats=gear=>battleStats(id,{gear:bonuses(gear,id),growth,controlled:selected==='player'});
+    const stats=set=>{
+      const gear=protection(set,id);
+      return {...battleStats(id,{gear,growth,controlled:selected==='player',custom:selected==='player'&&getCustom(),
+          tier:selected==='player'?1:getTier(),opponentPreset:selected==='enemy'}),
+        physical:Math.round(gear.physicalResist*100),magic:Math.round(gear.magicResist*100)};
+    };
     const before=stats(saved.get(saveKey)),after=stats(draft);
-    get('.gear-stats').innerHTML=[['hp','Health'],['damage','Damage'],['speed','Speed'],['weight','Load']].map(([key,label])=>{
-      const value=after[key]+(key==='weight'?' / '+after.loadLimit:'');
+    get('.gear-stats').innerHTML=[['hp','Health'],['damage','Damage'],['speed','Speed'],['weight','Load'],
+      ['stamina','Stamina'],['poise','Poise'],['physical','Physical resist'],['magic','Magic resist']].map(([key,label])=>{
+      const suffix=['physical','magic'].includes(key)?'%':'';
+      const value=after[key]+suffix+(key==='weight'?' / '+after.loadLimit:'');
       const changed=before[key]!==after[key];
       const higher=before[key]<after[key];
-      return `<div>${label}<strong>${changed?before[key]+' → ':''}<span class="${!changed?'':higher===(key!=='weight')?'gain':'cost'}">${value}</span></strong></div>`;
+      return `<div>${label}<strong>${changed?before[key]+suffix+' → ':''}<span class="${!changed?'':higher===(key!=='weight')?'gain':'cost'}">${value}</span></strong></div>`;
     }).join('');
     get('.gear-bottom p').textContent=after.weight>after.loadLimit?'Over the load limit. Movement speed reduced.':'Changes apply to your next fight.';
     draw();
@@ -100,30 +114,31 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
   };
   sheet.onchange=e=>{
     if(e.target===wearer)return choose(roles.find(role=>live.has(role)&&optionValue(role)===wearer.value));
-    draft=loadout({...draft,[e.target.name]:e.target.value},id);
+    draft=outfit({...draft,[e.target.name]:e.target.value},id);
     show();
   };
   for(const button of sheet.querySelectorAll('[data-turn]')){
     button.onclick=()=>{yaw+=Number(button.dataset.turn)*Math.PI/4; draw();};
   }
-  get('.original').onclick=()=>{draft=loadout(null,id);show();};
+  get('.original').onclick=()=>{draft=outfit(null,id);show();};
   get('.equip').onclick=()=>{
     if(locked || !sheet.open) return;
     saved.set(saveKey,draft);
     live.get(selected).apply(draft);
-    opener.textContent=saveGear(id,draft,selected)?'Gear':'Gear · session only';
+    opener.textContent=saveOutfit(id,draft,selected)?'Gear':'Gear · session only';
     sheet.close();
     onChange();
   };
   return {
     get open(){return sheet.open;},
     bonuses(key=wardenId,role=originalRole(key)){
-      if(live.get(role)?.key===key)return bonuses(saved.get(wardrobeKey(key,role)),key);
+      if(live.get(role)?.key===key)return protection(saved.get(wardrobeKey(key,role)),key);
     },
     detach(key,model){
       const role=roles.find(role=>live.get(role)?.model===model&&live.get(role)?.key===key);
       if(!role)return;
       if(selected===role && sheet.open)sheet.close();
+      live.get(role).apply.dispose();
       live.get(role).preview.dispose();
       live.delete(role);
       refresh();
@@ -136,7 +151,7 @@ export function createWardrobe({onChange,getGrowth=()=>({})}){
         const parts=await pieces(fitting,key===wardenId?undefined:digest);
         if(signal?.aborted)return;
         const slot=wardrobeKey(key,role);
-        if(!saved.has(slot))saved.set(slot,readGear(key,role));
+        if(!saved.has(slot))saved.set(slot,readOutfit(key,role));
         const portrait=preview(model,parts,fitting);
         const apply=fit(model,parts,fitting);
         apply(saved.get(slot));

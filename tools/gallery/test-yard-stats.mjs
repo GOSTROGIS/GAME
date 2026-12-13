@@ -33,7 +33,7 @@ test('the catalog and complete March roster accept the same battle API',()=>{
 });
 
 test('every humanoid can buy an identical build, including a trained saint',()=>{
-  const final=battleStats('bell_warden',{growth:Object.fromEntries(attributes.map(k=>[k,50]))});
+  const final=battleStats('bell_warden',{growth:Object.fromEntries(attributes.map(k=>[k,maxRank-baseRank]))});
   for(const actor of [...roster.people,...roster.mutants,...order.saints,'vesper_cant','orderless_pikeman','teth_varo','ash_husk','marshlight_midwife']){
     const initial=battleStats(actor);
     assert.equal(initial.anatomy,null);
@@ -41,7 +41,7 @@ test('every humanoid can buy an identical build, including a trained saint',()=>
     const stats=battleStats(actor,{growth,tier:4});
     // The Yard assigns pursuit and player movement different base speeds.
     assert.deepEqual({...stats,speed:final.speed},final);
-    assert.equal((stats.speed-initial.speed).toFixed(2),'0.75');
+    assert.equal((stats.speed-initial.speed).toFixed(2),'2.02');
     assert.throws(()=>battleStats(actor,{growth:{...growth,strength:growth.strength+1}}),RangeError);
   }
 });
@@ -106,7 +106,7 @@ test('soft caps taper at 20 and 40, growth never changes equipped gear',()=>{
 
 test('rank costs are reversible, bounded and cannot overspend the victory balance',()=>{
   const empty=progression();
-  for(const invalid of [null,{}, {earned:99,growth:{focus:1}},{earned:99999,growth:{vigor:51}}]){
+  for(const invalid of [null,{}, {earned:99,growth:{focus:1}},{earned:99999,growth:{vigor:maxRank-baseRank+1}}]){
     assert.deepEqual(progression(invalid),empty);
   }
   let wallet=progression({earned:205,growth:{}});

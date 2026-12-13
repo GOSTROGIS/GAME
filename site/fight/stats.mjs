@@ -5,7 +5,7 @@ import order from '../../packages/content/src/saint-procession.json' with {type:
 
 export const attributes = Object.freeze(['vigor', 'endurance', 'strength', 'dexterity', 'resolve', 'focus']);
 export const baseRank = 10;
-export const maxRank = 60;
+export const maxRank = 999;
 const forms = new Map([...march.enemies, ...order.beasts].map(({id,form})=>[id,form]));
 
 // Earlier catalogs include animals in humanoid families, and humanoids in
@@ -170,9 +170,10 @@ export function hasBeastVariants(actor){
 }
 
 // The first ten investments pay in full, the next twenty at half value,
-// then the last twenty at a quarter. The same rank always buys the same result.
+// then twenty at a quarter. Beyond rank 60, compress another 939 ranks
+// into roughly 44 effective points so movement stays inside the arena.
 function investment(rank){
-  return Math.min(rank,10) + Math.min(20,Math.max(0,rank-10))*.5 + Math.max(0,rank-30)*.25;
+  return Math.min(rank,10) + Math.min(20,Math.max(0,rank-10))*.5 + Math.min(20,Math.max(0,rank-30))*.25 + 15*Math.log1p(Math.max(0,rank-50)/60);
 }
 
 // A shared, balanced build for challengers without their own preset.
@@ -221,6 +222,8 @@ export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,cus
   const positive=n=>Math.max(1,Math.round(n));
   return {
     level,attributes:ranks,anatomy,tier,loadLimit,weight,
+    physicalResist:Math.max(0,Math.min(.8,bonus("physicalResist"))),
+    magicResist:Math.max(0,Math.min(.8,bonus("magicResist"))),
     ...(anatomy?.form==='braced'?{turnRate:Math.PI}:{}),
     hp:positive((100+4*vigor+2*resolve+5*(mass+plating))*(1+.12*rank)+bonus('hp')),
     damage:positive((23+strength+.5*dexterity+.5*focus+impact)*(1+.08*rank)+bonus('damage')),

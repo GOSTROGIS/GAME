@@ -1,3 +1,5 @@
+import { disciplines } from './disciplines.mjs';
+import { combatView } from './combat-view.mjs';
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
@@ -12,7 +14,7 @@ import { beastRegions, beastTiers, applyBeastVariant } from './beast-variants.mj
 
 const find=id=>document.getElementById(id);
 const stage=find('stage'), banner=find('banner'), start=find('start'), pause=find('pause'), reset=find('reset');
-const keys=new Set(),held=new Map(),queued={attack:false,dodge:false};
+const keys=new Set(),held=new Map(),queued={};
 const chooser=find('opponent'),region=find('region'),tier=find('tier');
 const player=find('player'),playerRegion=find('player-region'),playerTier=find('player-tier');
 const saveKey='hollow-march:yard-player:v1';
@@ -42,12 +44,13 @@ for(const [select,options] of [[region,beastRegions],[tier,beastTiers],[playerRe
 }
 const progression=createGrowth({onChange:refit});
 progression.select(player.value);
-const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth});
-const fresh=()=>encounter(chooser.value,{
+const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth,getCustom:()=>progression.custom,getTier:()=>Number(tier.value)});
+const fresh=()=>({...encounter(chooser.value,{
   playerId:player.value,playerTier:Number(playerTier.value),custom:progression.custom,
-  growth:progression.growth,gear:gear.bonuses(player.value,'player'),
+  skills:progression.skills,growth:progression.growth,gear:gear.bonuses(player.value,'player'),
   enemyGear:gear.bonuses(chooser.value,'enemy'),tier:Number(tier.value)
-});
+}),region:hasBeastVariants(chooser.value)&&region.value!=='original'
+    ?region.value:opponents[chooser.value].region??'Hearthmere'});
 let world=fresh(),ready=false,shown='',selectFighter;
 const sound=find('sound');
 const whistle=createWhistle(sound,()=>world);
@@ -84,8 +87,19 @@ function describe(){
   find('warden').max=p.stats.hp;
   find('crab').max=e.stats.hp;
   find('stamina').max=p.stats.stamina;
+  showArts();
   hud(p,e);
   progression.update(p.stats,e.stats);
+}
+function showArts(){
+  const available=disciplines(world.playerId);
+  const ranks=progression.skills;
+  for(const button of document.querySelectorAll('[data-school]')){
+    const school=button.dataset.school;
+    button.hidden=!available.includes(school);
+    button.querySelector('small').textContent=school+' · '+ranks[school];
+  }
+  find('focus').hidden=!available.includes('magic');
 }
 function hud(p,e){
   for(const [id,a] of [['warden',p],['crab',e]]){
@@ -94,6 +108,16 @@ function hud(p,e){
     if(find(id+'-v').textContent!==label)find(id+'-v').textContent=label;
   }
   find('stamina').value=p.stamina;
+  find('focus').max=p.maxFocus;
+  find('focus').value=p.focus;
+  const phase=e.bossPhase;
+  const state=phase?['','I · Watchful','II · Wrath','III · Reckoning'][phase]:'';
+  if(find('phase').textContent!==state)find('phase').textContent=state;
+  const defense=p.counter>0?'Counter · Q':p.guarding?'Guarding':'';
+  if(find('defense').textContent!==defense)find('defense').textContent=defense;
+  for(const [id,active] of [['guard',p.guarding],['melee',p.counter>0]]){
+    find(id).classList.toggle('lit',!!active);
+  }
 }
 function refit(){
   whistle.stop();
@@ -122,19 +146,20 @@ function configure(){
 describe();
 find('brief').textContent=world.enemy.stats.brief;
 player.onchange=playerRegion.onchange=playerTier.onchange=chooser.onchange=region.onchange=tier.onchange=configure;
-function clearInput(){keys.clear();held.clear();queued.attack=queued.dodge=false;}
+function clearInput(){keys.clear();held.clear();for(const key in queued)queued[key]=false;}
 function dialog(title,brief,action){banner.hidden=false;find('title').textContent=title;find('brief').textContent=brief;start.textContent=action;if(!document.querySelector("dialog[open]")&&!start.disabled)start.focus({preventScroll:true});}
 function play(){if(!ready)return;if(world.phase!=='paused')world=fresh();world.phase='playing';whistle.start();gear.setPhase(world.phase);progression.setPhase(world.phase);clearInput();banner.hidden=true;pause.hidden=false;stage.focus();shown='';}
 function stop(){if(world.phase!=='playing')return;world.phase='paused';whistle.stop();clearInput();pause.hidden=true;dialog('A moment’s rest','The fight is paused.','Resume fight');}
 start.onclick=play;reset.onclick=()=>{world=fresh();play();};pause.onclick=stop;
-const inputs={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down'};
+const actions={Space:'attack',ShiftLeft:'dodge',ShiftRight:'dodge',KeyQ:'melee',KeyE:'ranged',KeyR:'magic'};
+const inputs={KeyF:'guard',ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'up',KeyW:'up',ArrowDown:'down',KeyS:'down'};
 window.addEventListener('keydown',e=>{
   if(document.querySelector('dialog[open]')||e.target.tagName==='SELECT')return;
   if(e.code==='KeyP'&&!e.repeat&&['playing','paused'].includes(world.phase)){e.preventDefault();world.phase==='paused'?play():stop();return;}
-  if(e.target===chooser||world.phase!=='playing'||!(e.code in inputs||['Space','ShiftLeft','ShiftRight'].includes(e.code)))return;
+  if(e.target===chooser||world.phase!=='playing'||!(e.code in inputs||e.code in actions))return;
   if(e.target.tagName==='BUTTON'&&e.code==='Space')return;
   e.preventDefault();if(inputs[e.code])keys.add(e.code);
-  else if(!e.repeat)queued[e.code==='Space'?'attack':'dodge']=true;
+  else if(!e.repeat)queued[actions[e.code]]=true;
 });
 window.addEventListener('keyup',e=>keys.delete(e.code));window.addEventListener('blur',stop);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
@@ -145,12 +170,14 @@ for(const b of document.querySelectorAll('[data-dir],[data-act]')){
   b.addEventListener('click',e=>{if(!e.detail&&world.phase==='playing'&&b.dataset.act)queued[b.dataset.act]=true;});
 }
 function input(){const dirs=new Set([...keys].map(k=>inputs[k]).concat([...held.values()]));
-  return {x:Number(dirs.has('right'))-Number(dirs.has('left')),z:Number(dirs.has('down'))-Number(dirs.has('up')),...queued};}
+  return {guard:dirs.has('guard'),x:Number(dirs.has('right'))-Number(dirs.has('left')),z:Number(dirs.has('down'))-Number(dirs.has('up')),...queued};}
 async function boot(){
   const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
   renderer.setPixelRatio(Math.min(devicePixelRatio,1.65));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
   renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.18;stage.append(renderer.domElement);
-  const scene=new T.Scene();scene.background=new T.Color(0x252b2a);scene.fog=new T.FogExp2(0x252b2a,.037);
+  const scene=new T.Scene();
+  const drawCombat=combatView(scene);
+  scene.background=new T.Color(0x252b2a);scene.fog=new T.FogExp2(0x252b2a,.037);
   const room=new RoomEnvironment(),pm=new T.PMREMGenerator(renderer),env=pm.fromScene(room,.06);scene.environment=env.texture;scene.environmentIntensity=.48;room.dispose();pm.dispose();
   const camera=new T.OrthographicCamera(-6,6,4,-4,.1,70);
   const sun=new T.DirectionalLight(0xffe2b0,3.1);sun.position.set(-4,8,3);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
@@ -260,7 +287,7 @@ async function boot(){
       danger:strip(player?0x75b7fe:0xff963f,.38),edge:strip(0xffffe1,.95)}));
     return actor=>{
       const {splitOffset,halfWidth,reach,impact}=actor.stats;
-      group.visible=!!splitOffset&&actor.clip==='Attack'&&actor.age<impact+.19&&world.phase==='playing';
+      group.visible=!!splitOffset&&(!player||actor.style==='attack')&&actor.clip==='Attack'&&actor.age<impact+.19&&world.phase==='playing';
       if(!group.visible)return;
       group.position.set(actor.x,player ? .044 : .039,actor.z);group.rotation.y=actor.angle;
       const gap=splitOffset-halfWidth;
@@ -281,7 +308,7 @@ async function boot(){
     let last;
     return actor=>{
       const {cone,reach,halfWidth,impact}=actor.stats;
-      dust.visible=!!cone&&actor.clip==='Attack'&&actor.age<impact+.19&&world.phase==='playing';
+      dust.visible=!!cone&&(!player||actor.style==='attack')&&actor.clip==='Attack'&&actor.age<impact+.19&&world.phase==='playing';
       if(!dust.visible)return;
       if(last!==actor.stats){
         // Two cross sections. Keep the narrow end at the hood.
@@ -367,6 +394,12 @@ async function boot(){
       act.reset().setEffectiveTimeScale(stride?act.getClip().duration/.25:1);
       const once=a.clip!=='Idle'&&a.clip!=='Move';act.setLoop(once?T.LoopOnce:T.LoopRepeat,once?1:Infinity);act.clampWhenFinished=once;
       act.fadeIn(view.previous ? .075 : 0).play();view.previous=act;view.actor=a;view.version=a.version;}
+    // The simulation advances through authored frames at each art's tempo.
+    // Preserve real-time fades without advancing the attack twice.
+    if(a.clip==='Attack'&&view.previous){
+      view.previous.setEffectiveTimeScale(0);
+      view.previous.time=Math.min(a.age,view.previous.getClip().duration);
+    }
     view.mixer.update(dt);
   }
   let aspect=1;new ResizeObserver(()=>{const {width,height}=stage.getBoundingClientRect();aspect=width/height;renderer.setSize(width,height,false);}).observe(stage);
@@ -421,7 +454,7 @@ async function boot(){
     // Leave the arena still under either modal. Slider input and the
     // wardrobe preview should not compete with two animated fighters.
     if(ready&&(gear.open||progression.open)){requestAnimationFrame(frame);return;}
-    if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);queued.attack=queued.dodge=false;acc-=1/60;}}
+    if(world.phase==='playing'){acc+=dt;while(acc>=1/60){step(world,input(),1/60);for(const key in queued)queued[key]=false;acc-=1/60;}}
     else acc=0;
     whistle.update();
     const p=world.player,e=world.enemy,paused=world.phase==='paused';
@@ -495,15 +528,17 @@ async function boot(){
     enemyLanding(e);playerLanding(p);
     arc.visible=!e.landing&&!e.stats.halfWidth&&e.clip==='Attack'&&!e.hitDone&&world.phase==='playing';
     arc.position.set(e.x,.025,e.z);arc.rotation.y=e.angle;
+    drawCombat(world);
     hud(p,e);
     const heard=e.stats.circle?.lockAt;
     const warning=(e.clip==='Attack'&&(e.strike>0||(heard&&e.age>=heard))?e.stats.response:null)
       ??e.stats.cue??(holy?'Last Absolution · leave the gold lane':'Claw winding up');
     const broken=e.sentence?.broken||p.sentence?.broken;
-    const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':((e.stats.cone||e.stats.splitOffset)&&e.clip==='Attack'&&!e.hitDone)||lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
+    const seal=world.sigils.some(mark=>mark.hostile);
+    const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':((e.stats.cone||e.stats.splitOffset)&&e.clip==='Attack'&&!e.hitDone)||lane.visible||arc.visible||e.landing&&!e.hitDone?warning:seal?'Leave the red seal':world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
     if(world.phase==='won'&&awarded!==world){
-      awarded=world;marks=progression.award(world.opponent);
+      awarded=world;marks=progression.award(world.opponent,world);showArts();
     }
     outcomeTime=ended?outcomeTime+elapsed:0;
     const duration=Math.max(1.5,(p.stats.frames?.[p.clip]??0)/24,(e.stats.frames?.[e.clip]??0)/24);
@@ -513,10 +548,13 @@ async function boot(){
     if(ended&&outcomeTime>=duration&&shown!==world.phase){
       shown=world.phase;clearInput();
       const loss=holy?'The last light falls':e.stats.key?p.stats.name+' yields':'The hinge closes';
-      dialog(world.phase==='won'?'The yard is yours':loss,world.phase==='won'?e.stats.name+' yields.'+(marks?' You earned '+marks+' marks.':''):e.stats.brief,'Fight again');
+      dialog(world.phase==='won'?'The yard is yours':loss,world.phase==='won'?e.stats.name+' yields.'+(marks?' You earned '+marks+' marks.':'')+' '+progression.summary:e.stats.brief,'Fight again');
     }
     stage.dataset.player=world.playerId;stage.dataset.playerClip=p.clip;
     stage.dataset.playerMotion=hero?.previous?.getClip().name??'';
+    stage.dataset.style=p.style??'';
+    stage.dataset.marks=world.sigils.length;
+    stage.dataset.shots=world.projectiles.length;
     stage.dataset.phase=world.phase;stage.dataset.warden=p.clip;stage.dataset.opponent=world.opponent;
     stage.dataset.enemy=e.clip;stage.dataset.knucklelatch=world.opponent==='knucklelatch'?e.clip:'';
     renderer.render(scene,camera);requestAnimationFrame(frame);

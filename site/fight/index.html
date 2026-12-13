@@ -43,14 +43,15 @@
     </div>
   </div>
   <section id="yard" aria-label="Playable fight">
-    <div id="stage" tabindex="0" aria-label="Combat arena. Use WASD or arrows to move, space to strike, shift to evade, P to pause."></div>
+    <div id="stage" tabindex="0" aria-label="Combat arena. Use WASD or arrows to move, space to strike, shift to evade, Q for heavy melee, E for ranged, R for magic where available, hold F to guard, P to pause."></div>
     <div class="hud">
       <div><label id="player-name" for="warden">Bell Warden</label>
         <progress id="warden" max="100" value="100"></progress>
         <progress id="stamina" aria-label="Stamina" max="100" value="100"></progress>
-        <small id="warden-v">100 / 100</small>
+        <progress id="focus" aria-label="Magic focus" max="100" value="100"></progress>
+        <small id="defense"></small><small id="warden-v">100 / 100</small>
       </div>
-      <div><label id="foe-name" for="crab">Knucklelatch</label><progress id="crab" max="115" value="115"></progress><small id="crab-v">115 / 115</small></div>
+      <div><label id="foe-name" for="crab">Knucklelatch</label><progress id="crab" max="115" value="115"></progress><small id="phase"></small><small id="crab-v">115 / 115</small></div>
     </div>
     <div id="banner">
       <span class="kicker">PRACTICE ENCOUNTER</span><h2 id="title">Hold the yard</h2>
@@ -59,13 +60,20 @@
     </div>
     <button id="pause" hidden>Pause</button><div id="cue" role="status" aria-live="polite"></div>
   </section>
-  <div class="controls">
-    <p><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move &nbsp; <kbd>Space</kbd> Strike &nbsp; <kbd>Shift</kbd> Evade &nbsp; <kbd>P</kbd> Pause</p>
-    <button id="reset" disabled>Restart fight</button>
-  </div>
-  <div class="touch" aria-label="Touch controls">
+  <div class="touch" aria-label="Fight controls">
     <div class="pad"><button data-dir="up" aria-label="Move forward">↑</button><button data-dir="left" aria-label="Move left">←</button><button data-dir="down" aria-label="Move back">↓</button><button data-dir="right" aria-label="Move right">→</button></div>
-    <button data-act="attack">Strike</button><button data-act="dodge">Evade</button>
+    <div class="arts">
+      <button data-act="attack"><kbd>Space</kbd> Strike<small>20 stamina</small></button>
+      <button data-act="melee" id="melee" data-school="melee" title="34 stamina · Break poise or counter after a timed guard"><kbd>Q</kbd> Crush<small></small></button>
+      <button data-act="ranged" data-school="ranged" title="16 stamina · Fire a dart along your line of sight"><kbd>E</kbd> Dart<small></small></button>
+      <button data-act="magic" data-school="magic" title="36 focus · Mark the ground beneath your foe"><kbd>R</kbd> Sigil<small></small></button>
+      <button data-dir="guard" id="guard"><kbd>F</kbd> Guard<small>hold</small></button>
+      <button data-act="dodge"><kbd>Shift</kbd> Evade<small>move + roll</small></button>
+    </div>
+  </div>
+  <div class="controls">
+    <p><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move &nbsp; <kbd>P</kbd> Pause &nbsp; Guard just before impact for a free Crush.</p>
+    <button id="reset" disabled>Restart fight</button>
   </div>
   <footer>
     <a href="../characters/origins/bell_warden/">Bell Warden profile</a>

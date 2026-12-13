@@ -1,3 +1,5 @@
+import { disciplines } from './disciplines.mjs';
+import { readMastery, levels, threshold, skillCap, victory } from './mastery.mjs';
 import { attributes, battleStats, baseRank, maxRank } from './stats.mjs';
 
 const saveKey='hollow-march:yard-growth:v1';
@@ -80,6 +82,18 @@ export function createGrowth({onChange}){
     </div>
     <p id="balance" role="status"></p>
     <p id="player-trait" class="note"></p>
+    <section id="mastery" aria-label="Combat skills">
+      <div class="mastery-heading"><h3>Combat skills</h3><small id="record"></small></div>
+      ${['melee','ranged','magic'].map(key=>`
+        <div class="skill" data-skill="${key}">
+          <div>${label(key)} <b></b></div>
+          <progress aria-label="${label(key)} XP"></progress>
+          <small></small>
+          <input hidden type="range" data-train="${key}" aria-label="Practice ${key}" min="1" max="${skillCap}">
+          <input hidden type="number" data-level="${key}" aria-label="Exact ${key} level" min="1" max="${skillCap}" inputmode="numeric">
+        </div>`).join('')}
+      <p id="skill-help" class="note"></p>
+    </section>
     <div class="ranks">${attributes.map(key=>`
       <div><div>${label(key)}<small>${hints[key]}</small></div>
         <input hidden type="range" data-practice="${key}" aria-label="Practice ${key}" min="${baseRank}" max="${maxRank}">
@@ -88,7 +102,7 @@ export function createGrowth({onChange}){
         <button data-up="${key}" aria-label="Raise ${key}">+</button>
       </div>`).join('')}
     </div>
-    <button id="practice-reset" hidden>Copy earned ranks</button>
+    <button id="practice-reset" hidden>Copy earned ranks and skills</button>
     <p class="note" id="rank-help"></p>
     <div class="comparison"></div>
     <p class="note" id="trait"></p>
@@ -96,7 +110,8 @@ export function createGrowth({onChange}){
   document.body.append(sheet);
   const get=selector=>sheet.querySelector(selector);
   const builds=new Map();
-  let build,player,enemy,locked=false;
+  const paid=new WeakSet();
+  let build,player,enemy,locked=false,summary='';
 
   function read(key){
     try {return JSON.parse(localStorage.getItem(key));}
@@ -114,14 +129,17 @@ export function createGrowth({onChange}){
       const walletKey=id===warden?saveKey:saveKey+':'+id;
       const practiceKey=saveKey+':practice:'+id;
       const baseline=battleStats(id);
-      const wallet=progression(read(walletKey));
+      const saved=read(walletKey);
+      const wallet=progression(saved);
+      const mastery=readMastery(disciplines(id),saved?.mastery);
       const practice=read(practiceKey);
       for(const key of attributes){
         if(wallet.growth[key]>maxRank-baseline.attributes[key])
           wallet.growth[key]=maxRank-baseline.attributes[key];
       }
       builds.set(id,{
-        id,walletKey,practiceKey,wallet,
+        id,walletKey,practiceKey,wallet,mastery,
+        training:levels(mastery,practice?.skills),
         base:baseline.attributes,
         cap:attributes.reduce((sum,key)=>sum+maxRank-baseline.attributes[key],0),
         custom:practice?.active===true,
@@ -129,6 +147,7 @@ export function createGrowth({onChange}){
       });
     }
     build=builds.get(id);
+    summary='';
     if(build.custom&&!build.practice) build.practice=copyEarned();
     player=battleStats(id,{growth:current(),custom:build.custom});
     show();
@@ -138,13 +157,41 @@ export function createGrowth({onChange}){
   }
   function current(){return build.custom?build.practice:build.wallet.growth;}
   function savePractice(){
-    write(build.practiceKey,{active:build.custom,growth:build.practice});
+    write(build.practiceKey,{active:build.custom,growth:build.practice,skills:build.training});
   }
   function saveWallet(next){
     build.wallet=next;
-    write(build.walletKey,next);
+    write(build.walletKey,{...next,mastery:build.mastery});
+  }
+  function showSkills(){
+    const {custom,mastery,training}=build;
+    const ranks=custom?training:levels(mastery);
+    get('#record').textContent=custom?'Practice · 1–'+skillCap:
+      mastery.victories+' wins · '+mastery.foes.length+' foes · '+mastery.regions.length+' regions';
+    for(const row of sheet.querySelectorAll('[data-skill]')){
+      const key=row.dataset.skill;
+      const rank=ranks[key];
+      row.hidden=!rank;
+      if(!rank) continue;
+      const meter=row.querySelector('progress');
+      const note=row.querySelector('small');
+      row.querySelector('b').textContent=custom?'':rank;
+      meter.hidden=note.hidden=custom;
+      for(const input of row.querySelectorAll('input')){
+        input.hidden=!custom;
+        input.disabled=locked;
+        input.value=rank;
+      }
+      const full=rank===skillCap;
+      meter.max=full?1:threshold(rank+1)-threshold(rank);
+      meter.value=full?1:mastery.xp[key]-threshold(rank);
+      note.textContent=full?'Mastered':meter.value+' / '+meter.max+' XP';
+    }
+    get('#skill-help').textContent=custom?'Set a skill by dragging or typing. Practice grants no XP.':
+      'Win to train the skills you used, in proportion to damage dealt. Stronger foes, first kills and new regions grant extra XP. Skill limit '+skillCap+'.';
   }
   function show(){
+    showSkills();
     const {custom,wallet,cap}=build;
     const points=total(wallet.growth);
     const balance=wallet.earned-cost(points);
@@ -207,7 +254,22 @@ export function createGrowth({onChange}){
     show();
     sheet.showModal();
   });
+  function train(input,key){
+    if(locked||!build.custom||!Object.hasOwn(build.training,key)) return;
+    const rank=input.valueAsNumber;
+    if(!input.validity.valid||!Number.isInteger(rank)||rank<1||rank>skillCap){
+      input.value=build.training[key];
+      return;
+    }
+    build.training[key]=rank;
+    savePractice();
+    onChange();
+  }
+  sheet.addEventListener('change',event=>{
+    if(event.target.dataset.level) train(event.target,event.target.dataset.level);
+  });
   sheet.addEventListener('input',event=>{
+    if(event.target.dataset.train) return train(event.target,event.target.dataset.train);
     const key=event.target.dataset.practice;
     if(locked||!build.custom||!attributes.includes(key)) return;
     changePractice(key,event.target.valueAsNumber);
@@ -218,7 +280,10 @@ export function createGrowth({onChange}){
     if(id==='practice-mode'||id==='earned-mode'||id==='practice-reset'){
       const custom=id!=='earned-mode';
       if(custom===build.custom&&id!=='practice-reset') return;
-      if(custom&&(!build.practice||id==='practice-reset')) build.practice=copyEarned();
+      if(custom&&(!build.practice||id==='practice-reset')){
+        build.practice=copyEarned();
+        build.training=levels(build.mastery);
+      }
       build.custom=custom;
       savePractice();
       onChange();
@@ -240,6 +305,8 @@ export function createGrowth({onChange}){
   return {
     select,
     get growth(){return {...current()};},
+    get skills(){return build.custom?{...build.training}:levels(build.mastery);},
+    get summary(){return summary;},
     get custom(){return build.custom;},
     get open(){return sheet.open;},
     update(playerStats,enemyStats){
@@ -253,11 +320,19 @@ export function createGrowth({onChange}){
       button.disabled=locked=busy;
       if(locked&&sheet.open) sheet.close();
     },
-    award(opponent){
-      if(build.custom) return 0;
-      const reward=(opponent==='vesper-cant'?160:120)+30*((enemy?.tier??1)-1);
-      const {wallet,cap}=build;
-      const gain=Math.max(0,Math.min(cost(cap)-wallet.earned,reward));
+    award(opponent,world){
+      if(world?.phase!=='won'||world.playerId!==build.id||world.opponent!==opponent||paid.has(world)) return 0;
+      paid.add(world);
+      if(build.custom){
+        summary='Practice · No rewards';
+        return 0;
+      }
+      const {wallet,cap,mastery}=build;
+      const reward=victory(mastery,{opponent,enemy:world.enemy?.stats??enemy,
+        usage:world.usage,region:world.region,dungeon:world.dungeon,depth:world.depth});
+      const gain=Math.max(0,Math.min(cost(cap)-wallet.earned,reward.marks));
+      summary=reward.summary;
+      build.mastery=reward.next;
       saveWallet({...wallet,earned:wallet.earned+gain});
       show();
       return gain;

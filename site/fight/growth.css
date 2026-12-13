@@ -43,3 +43,15 @@
   #yard-growth .ranks.practice>div {grid-template-columns:1fr 2.65rem 2.6rem 2.65rem}
   #yard-growth .ranks.practice input {grid-row:2;grid-column:1/-1;width:100%}
 }
+#yard-growth #mastery {border-top:1px solid #776c52;padding:.65rem 0 .9rem}
+#yard-growth .mastery-heading {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.3rem;margin-bottom:.5rem}
+#yard-growth .mastery-heading h3 {font:400 1.1rem Georgia,serif;color:#e6cca1;margin:0}
+#yard-growth .skill {display:grid;grid-template-columns:6rem 1fr auto;align-items:center;gap:.35rem;min-height:1.7rem}
+#yard-growth .skill small {width:6.6rem;text-align:right}
+#yard-growth .skill b {font-weight:400;color:#ecd7a9}
+#yard-growth .skill progress {height:.4rem;min-width:0;accent-color:var(--track)}
+#yard-growth .skill progress::-webkit-progress-value {background:var(--track)}
+#yard-growth [data-skill=melee] {--track:#d99570}
+#yard-growth [data-skill=ranged] {--track:#a9cc98}
+#yard-growth [data-skill=magic] {--track:#9fbde3}
+#yard-growth input[type=number] {width:4.5rem;padding:.4rem;color:#f0e5cf;background:#101517;border:1px solid #94835f;font:inherit}

@@ -570,6 +570,9 @@ for(const id of roster){
   const win=Object.assign(encounter(id),{phase:'playing'});
   for(let i=0;i<2400&&win.phase==='playing';i++){
     const x=win.enemy.x-win.player.x,z=win.enemy.z-win.player.z;
+    // Open against bosses with a seal while they approach. Returning to
+    // melee restores focus and allows a further cast during escalation.
+    if(win.enemy.bossPhase&&win.player.focus>=36){step(win,{...neutral,magic:true},1/60);continue;}
     step(win,Math.hypot(x,z)>1.47?{...neutral,x,z}:{...neutral,attack:true},1/60);
   }
   assert.deepEqual([win.phase,win.enemy.clip,win.player.clip],['won','Yield','Victory'],id);

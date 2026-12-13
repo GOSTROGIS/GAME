@@ -42,3 +42,16 @@
 #yard-gear .gear-actor {display:grid;grid-template-columns:5rem 1fr;align-items:center;margin-top:.45rem}
 #yard-gear .gear-actor select {margin:0}
 #yard-gear .gear-actor select:disabled {color:inherit;border-color:transparent;opacity:1;appearance:none}
+#yard-gear #armour-description {
+  font-size:.77rem;
+  line-height:1.35;
+  color:#ddd0b1;
+  margin:-.45rem 0 .65rem;
+  min-height:2.7em;
+}
+#yard-gear .gear-slots {min-width:0}
+@media(max-width:560px){
+  #yard-gear #armour-description {margin:.2rem 0 .45rem}
+  #yard-gear .gear-stats {column-gap:.8rem}
+  #yard-gear .gear-stats div {flex-wrap:wrap;gap:.05rem .25rem}
+}
