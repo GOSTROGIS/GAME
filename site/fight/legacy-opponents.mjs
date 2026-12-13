@@ -259,6 +259,16 @@ export const legacyProfiles={
     move:[49, 2.52, 0, 2.54, 'Clouds race across the basin. Step under the rim to avoid the downpour.', {radius:.67, engage:1.85}],
     recovery:.88
   },
+  maela_voss:{
+    group:'cast',name:'Maela Voss',region:'Hearthmere',
+    move:[34, 2.30, 0, 2.25, 'The ledger opens. Sidestep before the burning signature appears.', .53],
+    recovery:1.06
+  },
+  dessa_mirel:{
+    group:'cast',name:'Dessa Mirel',region:'Hearthmere',
+    move:[48, 2.50, -19, 2.23, 'The iron weight rises. Leave the mark before its imprint falls.', {radius:.54, engage:1.96}],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

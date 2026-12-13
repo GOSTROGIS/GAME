@@ -623,56 +623,114 @@ for side in (-1, 1):
     def foot(x, y, z):
         return base + turnout @ V((x, y, z))
 
+    # Model extensor ridges in the arch surface. Keep the tendons embedded
+    # through the changing section from ankle to metatarsals.
     def instep(t, v):
-        a = t * tau
-        y, w, lo, hi, off = [
-            (0.074, 0.004, 0.011, 0.062, 0),
-            (0.056, 0.033, 0.003, 0.124, 0),
-            (0.018, 0.045, 0, 0.157, 0),
-            (-0.027, 0.046, 0.003, 0.157, 0),
-            (-0.061, 0.043, 0.007, 0.098, 0.003),
+        a = -t * tau
+        rows = [
+            (0.069, 0.001, 0.038, 0.039, 0),
+            (0.061, 0.029, 0.009, 0.091, 0),
+            (0.047, 0.039, 0.001, 0.124, 0),
+            (0.018, 0.045, 0, 0.139, 0),
+            (-0.027, 0.046, 0.003, 0.128, 0),
+            (-0.061, 0.043, 0.007, 0.094, 0.003),
             (-0.092, 0.044, 0.006, 0.077, 0.005),
-            (-0.133, 0.061, 0, 0.063, 0.003),
-            (-0.164, 0.063, 0.001, 0.052, 0.002),
-            (-0.18, 0.054, 0.003, 0.044, 0),
-            (-0.186, 0.008, 0.006, 0.031, 0),
-        ][round(9 * v)]
-        arch = 0.017 * exp(-(((y + 0.077) / 0.04) ** 2)) * max(0, -side * sin(a))
-        return foot(
-            w * sin(a) + side * off, y, lo + (hi - lo) * (0.5 + 0.5 * cos(a)) + arch
+            (-0.133, 0.061, 0, 0.061, 0.003),
+            (-0.155, 0.064, 0.001, 0.051, 0.002),
+            (-0.169, 0.059, 0.003, 0.044, 0),
+            (-0.181, 0.045, 0.006, 0.036, -0.006),
+            (-0.187, 0.007, 0.013, 0.023, -0.014),
+        ]
+        k = min(int(v * 11), 10)
+        y, w, lo, hi, off = (
+            p + (q - p) * (v * 11 - k) for p, q in zip(rows[k], rows[k + 1])
         )
+        arch = 0.017 * exp(-(((y + 0.077) / 0.04) ** 2)) * max(0, -side * sin(a))
+        x = w * sin(a) + side * off
+        tendons = sum(
+            exp(-(((side * x - r * (0.43 - 2.6 * y)) / 0.0044) ** 2))
+            for r in (-0.043, -0.011, 0.014, 0.036, 0.054)
+        )
+        relief = 0.0043 * tendons * max(0, cos(a)) * exp(-(((y + 0.091) / 0.068) ** 2))
+        return foot(x, y, lo + (hi - lo) * (0.5 + 0.5 * cos(a)) + arch + relief)
 
     cloth(
         instep,
-        38,
-        9,
+        76,
+        33,
         front,
-        lambda t, v: px((252 if side < 0 else 328) + 5 * sin(t * tau), 433 + 18 * v),
+        lambda t, v: px((254 if side < 0 else 325) - 5 * sin(t * tau), 430 + 12 * v),
     )
-    for y, r in [(0.012, 0.04), (-0.141, 0.054)]:
-        loop(foot(0, y, 0.011), turnout @ (X * r), turnout @ (Y * r * 0.8), 0.006, sole)
-    for i in range(5):
-        x = side * [-0.043, -0.012, 0.013, 0.035, 0.054][i]
-        r = [0.018, 0.0137, 0.012, 0.011, 0.009][i]
-        length = [0.063, 0.068, 0.059, 0.047, 0.033][i]
-        tip = foot(x + side * 0.004, -0.159 - length, 0.001 + r)
-        root = foot(x * 0.82, -0.146, 0.02)
-        sphere(tip, (r, r, r), flesh, 13)
-        tube(
-            lambda t: root.lerp(tip, t) + Z * 0.006 * sin(pi * t),
-            lambda t: r * (0.86 + 0.169 * cos(7 * t)),
-            flesh,
-            13,
-        )
-        sphere(tip + Z * r * 0.84, (r * 0.607, r * 0.64, 0.0024), nail, 11)
-        sphere(tip - Z * (r - 0.003), (r * 0.76, r * 0.81, 0.0038), sole, 10)
-        tube(
-            lambda t: foot(
-                x * (0.397 + 0.51 * t), -0.049 - 0.095 * t, 0.112 - 0.068 * t
+    for y, w, l in [(0.023, 0.033, 0.031), (-0.139, 0.052, 0.029)]:
+        b.grid(
+            "Ground pad",
+            lambda u, v: foot(
+                w * cos(u * tau) * sin(pi * v),
+                y - l * sin(u * tau) * sin(pi * v),
+                0.006 + 0.006 * cos(pi * v),
             ),
-            lambda t: 0.0026 * sin(pi * t),
-            skin,
-            14,
+            24,
+            10,
+            sole,
+        )
+    # Stagger lengths and angles. The first joint bends up, the pad flattens
+    # at ground contact and the nail follows the curvature of the distal toe.
+    for i, (x, r, length) in enumerate(
+        [
+            (-0.049, 0.0168, 0.089),
+            (-0.013, 0.0127, 0.087),
+            (0.016, 0.0115, 0.077),
+            (0.042, 0.0103, 0.062),
+            (0.065, 0.0089, 0.045),
+        ]
+    ):
+
+        def toe(u, v):
+            q = -u * tau
+            spread = x * (0.713 + 0.287 * ease(v * 1.42)) + 0.0025 * sin(
+                pi * v + i
+            ) * sin(pi * v)
+            lift = (0.007 + 0.0009 * i) * sin(pi * v) ** 2
+            breadth = (
+                0.92
+                + 0.24 * (1 - v) ** 3
+                + 0.093 * exp(-(((v - 0.41) / 0.12) ** 2))
+                - 0.122 * exp(-(((v - 0.59) / 0.098) ** 2))
+                + 0.07 * exp(-(((v - 0.79) / 0.14) ** 2))
+            )
+            radius = r * breadth * sqrt(max(0, 1 - max(0, (v - 0.78) / 0.22) ** 2))
+            height = 0.0006 + 0.97 * r + 0.003 * (1 - v) + lift
+            return foot(
+                side * spread + radius * sin(q),
+                -0.149 - length * v,
+                height + 0.886 * radius * cos(q),
+            )
+
+        b.grid("Toe", toe, 20, 24, flesh)
+
+        def plate(u, v):
+            k = u * 2 - 1
+            return toe(
+                0.118 * k, 0.658 + 0.047 * k * k + (0.217 - 0.084 * k * k) * v
+            ) + Z * (0.0007 + 0.0005 * (1 - k * k))
+
+        b.grid("Cut nail", plate, 13, 7, nail)
+        tube(lambda t: plate(t, 0.98), 0.00058, pink, 12)
+        for j in range(2):
+            tube(
+                lambda t: toe(
+                    0.214 * (t - 0.5), 0.422 + 0.044 * j - 0.057 * (t - 0.5) ** 2
+                ),
+                lambda t: 0.00067 * sin(pi * t),
+                sole,
+                11,
+            )
+        b.grid(
+            "Toe pad",
+            lambda u, v: toe(0.5 + 0.33 * (u - 0.5), 0.61 + 0.283 * v) - Z * 0.00064,
+            10,
+            8,
+            sole,
         )
     for sign in (-1, 1):
         sphere(
@@ -724,7 +782,12 @@ for side in (-1, 1):
         )
         p = k.lerp(a, -0.301 + 1.534 * v)
         tear = (
-            0.023 * cos(11 * angle) + 0.017 * sin(17 * angle) + 0.027 * cos(4 * angle)
+            0.032 * sin(2 * angle + side * 0.93)
+            + 0.013 * cos(5 * angle + side)
+            + 0.011 * sin(11 * angle)
+            + 0.008 * cos(19 * angle + side)
+            + 0.004 * sin(31 * angle)
+            + 0.038 * exp(-((sin((angle - side * 0.24) * 0.5) / 0.192) ** 2))
         )
         return p + V(
             (
@@ -736,7 +799,7 @@ for side in (-1, 1):
 
     cloth(
         breeches,
-        54,
+        104,
         37,
         back,
         lambda t, v: px(
@@ -747,10 +810,42 @@ for side in (-1, 1):
     b.grid(
         "Trouser lining",
         lambda t, v: breeches(t, 0).lerp(k - Z * 0.111, v),
-        54,
+        104,
         4,
         night,
     )
+
+    # Fold back a scalloped facing, broken by small missing runs of weft.
+    def facing(u, v):
+        a = u * tau
+        width = 0.019 + 0.009 * cos(9 * a) + 0.008 * sin(7 * a + side)
+        return breeches(u, v * width) + V((sin(a), -cos(a), 0)) * (
+            0.002 + 0.003 * sin(v * pi)
+        )
+
+    cloth(
+        facing,
+        104,
+        6,
+        back,
+        lambda u, v: px((312 if side < 0 else 227) + 13 * sin(u * tau), 352 + 4 * v),
+    )
+    for j in range(25):
+        if j % 6 == 1:
+            continue
+        tube(lambda t: facing((j + t * 0.84) / 25, 0.81), 0.0011, knot, 8)
+        for kthread in range(3):
+            u = (j + 0.21 * kthread) / 25
+            phi = tau * u
+            wind = V((sin(phi), -cos(phi), 0))
+            tube(
+                lambda t: facing(u, 0)
+                + wind * (0.01 * sin(3.7 * t) + 0.004 * sin(t * 9 + j))
+                - Z * t * (0.011 + 0.014 * sin(5 * phi) ** 2 + 0.009 * kthread),
+                lambda t: 0.00131 * (1 - 0.86 * t),
+                knot if kthread else hemp,
+                10,
+            )
     for j in range(32):
         u = rng.random()
         l = rng.uniform(0.009, 0.054)

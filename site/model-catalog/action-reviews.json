@@ -838,5 +838,33 @@
       "combat": "02887ae7e6ea2f4eabc6f8d01305ed21e03c3976c807c64a4a85993fbe5e5ecb"
     },
     "sheetSha256": "d3b703402e0f191b458e8a49237f5e53884c6f3e977971e2b6d67f1bdf053a5e"
+  },
+  "cast/maela_voss": {
+    "sha256": "30a1c9dfcbad40af20cd84c73221b0e9bd67887b1b78c8f00b36cfeaa4dddf7c",
+    "portrait": "assets/characters/npcs/ember-ledger/maela-voss-v1.png",
+    "portraitSha256": "70a284ddd835c59f6dc0dce7a9f06285d5fe9b7f7f42029b75d35b0c972a1121",
+    "silhouette": "The high collar frames a continuous cheek and jaw. Her hands close around a red-brown ledger and a slender stylus. Seals hang beside a long narrow list.",
+    "rear": "A second leather case sits clear of the book in profile. A pleated mantle falls above a full belt and an open split at the back of the coat.",
+    "views": {
+      "study": "62c1795d703068e8ae78c51a1c35a2e1538bf7c537320987fa86fd716dc7bf19",
+      "side": "ebbefb5744e68488c27f7933d9972958938c40cffeb708941a9f3a765ac69785",
+      "rear": "83152932413661bdb3aadf55098fc8609e49add78ea4477ef6c3609f10133532",
+      "combat": "6aa1b5c27cb9052e1f391f5376f376c1fa9ea7e66a16903ddc274ed75e5c24b7"
+    },
+    "sheetSha256": "9eeca7255c74019ad43f4b734ea9352c01a1c570d7c7e4ca0bdb75eba3f47373"
+  },
+  "cast/dessa_mirel": {
+    "sha256": "c13769dd179823ebebf883a6a258212d480d4653aa79c25446053f0652bd3bad",
+    "portrait": "assets/characters/npcs/ember-ledger/dessa-mirel-v1.png",
+    "portraitSha256": "b0ea847009fb87ad613398f8431e9b3c5e906abdf85cfd6aaf4aaba8f217f40c",
+    "silhouette": "A small iron stamp sits above turning fingertips. A clasp joins the coat at the throat. The jaw continues cleanly into the shaded neck.",
+    "rear": "The lined cape hangs behind both arms and breaks in long vertical folds at the hem. The weight and ledger hang from separate points on the belt.",
+    "views": {
+      "study": "c42e3e05c270597d20b4cae2a0e3b2d225fb6cde7a2f312740614ecb91920320",
+      "side": "890854ad57d254bbf0be3396a7f151e3ed3a3899ea64ff086471a205f8705a7d",
+      "rear": "d16508f6df38f44ad380431162e446e2306586949231d987c7441f73b508c888",
+      "combat": "3a697453a97bc04cf0ce71b3523cc50e218cf70bac2443fd8ceb5b4be18f2317"
+    },
+    "sheetSha256": "b628b6ccf55172a2ee1afee4390fc6be8d0ed1f3ddcb15ccf5eefce5240174e0"
   }
 }

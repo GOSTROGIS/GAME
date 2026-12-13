@@ -90,14 +90,14 @@
       }
     },
     "cast/maela_voss": {
-      "model": "work/actor-drafts/cast/maela_voss/maela-voss-cast-rig.glb",
-      "sha256": "a1476192e6c2dd66711823c6289c1ad86d45d1c1742d1da2cc3fe980882e594c",
-      "bytes": 3289128,
+      "model": "work/actor-drafts/cast/maela_voss/courtyard/model.glb",
+      "sha256": "30a1c9dfcbad40af20cd84c73221b0e9bd67887b1b78c8f00b36cfeaa4dddf7c",
+      "bytes": 10858744,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "3eb13fc2875b078d5059c160583bb045267b9fc0",
+        "timestamp": 1797127775
       }
     },
     "cast/avren_doss": {
@@ -134,14 +134,14 @@
       }
     },
     "cast/dessa_mirel": {
-      "model": "work/actor-drafts/cast/dessa_mirel/dessa-mirel-cast-rig.glb",
-      "sha256": "30280efdd27b12b2cb58ed7219195225108382e7f1d511502932f0c6aa71b1ed",
-      "bytes": 3401024,
+      "model": "work/actor-drafts/cast/dessa_mirel/courtyard/model.glb",
+      "sha256": "c13769dd179823ebebf883a6a258212d480d4653aa79c25446053f0652bd3bad",
+      "bytes": 5344708,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "3eb13fc2875b078d5059c160583bb045267b9fc0",
+        "timestamp": 1797127775
       }
     },
     "cast/kett_sable": {
@@ -5294,15 +5294,14 @@
     },
     "cast/cor_rindle": {
       "model": "work/actor-drafts/cast/cor_rindle/cor-rindle.glb",
-      "bytes": 7940240,
-      "sha256": "bb8ce8f9f0d7ce8714f80680c411349aa4df74687ea02288f947a93d83a86f9f",
+      "bytes": 9351440,
+      "sha256": "5b49eaf44d05b9a35668c8f53a94417235a2bf5619946e109742ab14eb763e10",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "4c3456b6907153f070e24dd0db5bde9692b11c7b",
-        "timestamp": 1797094896
-      },
-      "archiveRevision": "4c3456b6907153f070e24dd0db5bde9692b11c7b"
+        "commit": "3eb13fc2875b078d5059c160583bb045267b9fc0",
+        "timestamp": 1797127775
+      }
     },
     "cast/tova_lye": {
       "model": "work/actor-drafts/cast/tova_lye/tova-lye.glb",

@@ -356,6 +356,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-drowned-nave.jpg) · [Player views](yard-drowned-nave-players.jpg)
 
+## The ledger and the weight
+
+[Maela Voss](animation/maela-voss.gif) · The ledger opens at her side. Sidestep before the burning signature appears on frame 34.
+
+[Dessa Mirel](animation/dessa-mirel.gif) · Watch the iron weight rise. Leave the mark before the imprint falls on frame 48.
+
+[Impact frames](yard-maela-voss.jpg) · [Player views](yard-maela-voss-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

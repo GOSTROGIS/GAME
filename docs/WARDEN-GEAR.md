@@ -160,6 +160,18 @@ The Sunken Font-Bearer wears the collars below the bowl, leaving the surface of 
 
 ![Sunken Font-Bearer in both sets from the front and back, attacking and moving](font-gear.jpg)
 
+### [Maela Voss](https://gostrogis.github.io/GAME/fight/?player=maela_voss&opponent=knucklelatch)
+
+Maela’s bookmarks trail down from the shoulders. The carbon braid, bookmarks and nib holders add 15 health and 5 damage at 14 load. The ledger crown, folio guards and register plates weigh 46.
+
+![Maela Voss in both sets from the front and back, attacking and moving](maela-gear.jpg)
+
+### [Dessa Mirel](https://gostrogis.github.io/GAME/fight/?player=dessa_mirel&opponent=knucklelatch)
+
+Dessa keeps a spare set of keys on each shoulder. With the chain, keys and wards she gains 16 health and 4 damage at 15 load. The vault diadem, sliding bolts and hinge guards weigh 46.
+
+![Dessa Mirel in both sets from the front and back, attacking and moving](dessa-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -51,6 +51,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  cor_rindle:{Head:[.219,.288,.249]},
  bel_surn:{Head:[-.19,.15,.15]},
   // Fasten the pin to the combed lock above Amos’s temple, clear of the outer flyaway.
   amos_bracken:{Head:[.181,.286,.239]},

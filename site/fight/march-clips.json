@@ -1583,7 +1583,7 @@
       "Yield": 58
     }
   },
-  "bb8ce8f9f0d7ce8714f80680c411349aa4df74687ea02288f947a93d83a86f9f": {
+  "5b49eaf44d05b9a35668c8f53a94417235a2bf5619946e109742ab14eb763e10": {
     "key": "cast/cor_rindle",
     "frames": {
       "Idle": 104,
@@ -1669,6 +1669,17 @@
       "Hit": 18,
       "Victory": 76,
       "Yield": 52
+    }
+  },
+  "c13769dd179823ebebf883a6a258212d480d4653aa79c25446053f0652bd3bad": {
+    "key": "cast/dessa_mirel",
+    "frames": {
+      "Idle": 112,
+      "Move": 42,
+      "Attack": 76,
+      "Hit": 24,
+      "Victory": 86,
+      "Yield": 72
     }
   },
   "1acd4a3ea1df1cabf7e8b51e70f27d38690ff9da0a81b9da33a3c48cc8b59665": {
@@ -2175,6 +2186,17 @@
       "Hit": 19,
       "Victory": 76,
       "Yield": 58
+    }
+  },
+  "30a1c9dfcbad40af20cd84c73221b0e9bd67887b1b78c8f00b36cfeaa4dddf7c": {
+    "key": "cast/maela_voss",
+    "frames": {
+      "Idle": 94,
+      "Move": 36,
+      "Attack": 68,
+      "Hit": 20,
+      "Victory": 96,
+      "Yield": 62
     }
   },
   "03c560c9d94407496d1777dfc0a8f33c83c56502d5acb9d893f25ba4dfbc6cdc": {

@@ -153,7 +153,7 @@ for(const [actor,fitting] of fittings){
     assert(!mounts.get(item).has(bone));
     mounts.get(item).add(bone);
   }
-  const joints={head:['Head'],shoulders:['vellin_the_unwritten','arch_lumen_seraphel_orr','nerin_veil'].includes(actor)?['Sleeve.-1','Sleeve.1']:['Arm.-1','Arm.1'],wrists:actor==='sahr_the_red'?['Forearm.-1','Forearm.1','Lower Forearm.-1','Lower Forearm.1']:['Forearm.-1','Forearm.1']};
+  const joints={head:['Head'],shoulders:['vellin_the_unwritten','arch_lumen_seraphel_orr','nerin_veil','maela_voss'].includes(actor)?['Sleeve.-1','Sleeve.1']:['Arm.-1','Arm.1'],wrists:actor==='sahr_the_red'?['Forearm.-1','Forearm.1','Lower Forearm.-1','Lower Forearm.1']:['Forearm.-1','Forearm.1']};
   for(const {key,items} of fitting.slots){
     for(const {id} of items.slice(1))assert.deepEqual(mounts.get(id),new Set(joints[key]));
   }
@@ -174,7 +174,9 @@ for(const [actor,fitting] of fittings){
     step(world,{x:0,z:0},1/60);
     assert(Math.abs(enemy.x-x+expected.speed/60)<1e-8);
     const expectedImpact=opponents[actor].impact;
-    enemy.x=player.x+1.35;
+    // A ground circle can miss from too close. Stand just inside its trigger.
+    const aim=opponents[actor].circle;
+    enemy.x=player.x+(aim?aim.engage-.01:1.35);
     for(let frame=0;frame<Math.ceil(expectedImpact*60)+3;frame++)step(world,{x:0,z:0},1/60);
     assert.equal(player.hp,118-expected.damage);
   }

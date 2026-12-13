@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "maela_voss": (94, 36, 68, 20, 96, 62),
+    "dessa_mirel": (112, 42, 76, 24, 86, 72),
     "font_bearer": (106, 42, 82, 20, 84, 63),
     "drowned_nave": (116, 52, 94, 24, 96, 76),
     "sahr_the_red": (96, 48, 88, 24, 90, 74),
@@ -308,6 +310,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "maela_voss",
+    "dessa_mirel",
     "font_bearer",
     "drowned_nave",
     "sahr_the_red",
@@ -602,6 +606,7 @@ else:
 
 
 grips = {
+    "maela_voss": [("Hand.1", "Ledger"), ("Hand.-1", "Stylus")],
     "sahr_the_red": [("Hand.-1", "Quill"), ("Hand.1", "Paper")],
     "nerin_veil": [("Hand.1", "Mask"), ("Hand.-1", "Needle")],
     "iolan_reed": [("Hand.-1", "Acorn"), ("Hand.1", "Oar")],
@@ -1252,6 +1257,56 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "maela_voss":
+        M = {n: np.array([f[n] for f in frames]).reshape(-1, 4, 4) for n in first}
+        for parent, child in [
+            ("Spine", "Cape.1"),
+            ("Spine", "Head"),
+            ("Ledger", "Cover"),
+        ] + [(f"Hand.{s}", f"Finger.{s}.{i}") for s in (-1, 1) for i in range(5)]:
+            local = np.linalg.inv(M[parent]) @ M[child]
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 1e-4
+        if name == "Attack":
+            tip = M["Entry"][:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 34
+                and abs(tip[34, 0]) < 0.01
+                and tip[34, 1] < -1.79
+            )
+            lid = np.linalg.inv(M["Ledger"]) @ M["Cover"]
+            assert np.linalg.norm(lid[0] - lid[22]) > 1.5
+            print("Signature", tip[34])
+
+    if actor == "dessa_mirel":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        grip = np.linalg.inv(track("Hand.-1")) @ track("Measure")
+        assert np.max(abs(grip - grip[0])) < 0.0001
+        for s in (-1, 1):
+            joint = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(joint[:, :3, 3] - joint[0, :3, 3])) < 0.0001
+            if name == "Attack":
+                paw = track(f"Boot.{s}")
+                assert np.max(abs(paw - paw[0])) < 0.0001
+        stamp = track("Imprint")
+        sizes = np.linalg.norm(stamp[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert sizes[31] < 0.002 and sizes[61] < 0.002
+            assert np.argmax(sizes > 36.99) == 48
+            offset, depth = stamp[48, :2, 3] @ np.array(
+                [[0.945518576, -0.325568154], [-0.325568154, -0.945518576]]
+            )
+            assert abs(offset) < 0.001 and abs(depth - 1.9376) < 0.001
+            assert abs(stamp[48, 2, 3] - 0.045) < 0.001
+            assert track("Measure")[32, 2, 3] > track("Measure")[48, 2, 3] + 0.392
+        else:
+            assert np.max(sizes) < 0.002
+        if name == "Move":
+            keys = np.linalg.inv(track("Pelvis")) @ track("Keys")
+            assert np.max(abs(keys - keys[0])) > 0.21
 
     if actor == "font_bearer" and name == "Attack":
         pool = np.array([f["Pool.0"] for f in frames]).reshape(-1, 4, 4)

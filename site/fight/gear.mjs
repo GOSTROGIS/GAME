@@ -261,6 +261,40 @@ export const fittings=new Map([
       {id:'drain',name:'Drain grilles',hp:4,damage:6,speed:-0.097,weight:13}
     ]}
   ]}],
+  ['maela_voss',{name:'Maela Voss',file:'maela-gear.glb',center:[0,1.593,.047],span:1.629,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Pinned hair'},
+      {id:'carbon',name:'Carbon braid',hp:5,damage:1,speed:0.109,weight:4},
+      {id:'quarto',name:'Ledger crown',hp:12,damage:2,speed:-0.069,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Black mantle'},
+      {id:'ribbon',name:'Bookmarks',hp:9,damage:1,speed:0.119,weight:7},
+      {id:'folio',name:'Folio guards',hp:23,speed:-0.212,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Black leather'},
+      {id:'nib',name:'Nib holders',hp:1,damage:3,speed:0.056,weight:3},
+      {id:'register',name:'Register plates',hp:3,damage:6,speed:-0.128,weight:13}
+    ]}
+  ]}],
+  ['dessa_mirel',{name:'Dessa Mirel',file:'dessa-gear.glb',center:[0,1.68,.081],span:1.672,yaw:-Math.PI*19/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose hair'},
+      {id:'chain',name:'Keeper’s chain',hp:6,speed:0.116,weight:4},
+      {id:'vault',name:'Vault diadem',hp:11,damage:2,speed:-0.078,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Brown cape'},
+      {id:'keys',name:'Spare keys',hp:9,damage:1,speed:0.129,weight:7},
+      {id:'bolt',name:'Sliding bolts',hp:22,damage:1,speed:-0.209,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Leather cuffs'},
+      {id:'ward',name:'Lock wards',hp:1,damage:3,speed:0.064,weight:4},
+      {id:'hinge',name:'Hinge guards',hp:4,damage:6,speed:-0.126,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

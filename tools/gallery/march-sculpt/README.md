@@ -805,3 +805,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Drowned Nave](../../../docs/animation/drowned-nave.gif) | nave.py | Head and Halo |
 | [Sunken Font-Bearer](../../../docs/animation/font-bearer.gif) | font.py | Head and Font |
+
+### The ledger and the weight
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Maela Voss](../../../docs/animation/maela-voss.gif) | voss.py | Head and Ledger |
+| [Dessa Mirel](../../../docs/animation/dessa-mirel.gif) | dessa.py | Head and Measure |
