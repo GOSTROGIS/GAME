@@ -879,7 +879,7 @@
       "Yield": 48
     }
   },
-  "c7e977107ce26a0386455379611317051496e216b2f1a6d3a6c74fb0d70842b6": {
+  "6fbb223082adc6e976e66f1025d8a3e82243345c5f5966bf3cf02eb26e08e63f": {
     "key": "bestiary/reedjaw_skulker",
     "frames": {
       "Idle": 104,
@@ -1946,6 +1946,17 @@
       "Yield": 54
     }
   },
+  "3881b8e3799b7d46e08d4af5b92dbbd8b4f14afd51b54d2b9d77d1c8b657dde2": {
+    "key": "cast/iolan_reed",
+    "frames": {
+      "Idle": 118,
+      "Move": 44,
+      "Attack": 84,
+      "Hit": 23,
+      "Victory": 99,
+      "Yield": 82
+    }
+  },
   "f6e2e9deffad5c027f159a197f713e4c2afc694645460a29b560dae9f94cdb85": {
     "key": "cast/iona_ness",
     "frames": {
@@ -2131,6 +2142,17 @@
       "Hit": 19,
       "Victory": 76,
       "Yield": 58
+    }
+  },
+  "03c560c9d94407496d1777dfc0a8f33c83c56502d5acb9d893f25ba4dfbc6cdc": {
+    "key": "cast/mara_wick",
+    "frames": {
+      "Idle": 112,
+      "Move": 54,
+      "Attack": 88,
+      "Hit": 26,
+      "Victory": 96,
+      "Yield": 82
     }
   },
   "595038c641732422f07a18424ed8b6daaac22981b8f79a83f8ae5804906a87ef": {

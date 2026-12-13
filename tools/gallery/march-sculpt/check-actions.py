@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "mara_wick": (112, 54, 88, 26, 96, 82),
+    "iolan_reed": (118, 44, 84, 23, 99, 82),
     "nabroth": (128, 46, 92, 24, 108, 76),
     "ferry_pike": (104, 36, 88, 21, 76, 58),
     "hobb_marr_shade_driver": (116, 40, 70, 22, 94, 78),
@@ -298,6 +300,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "mara_wick",
+    "iolan_reed",
     "nabroth",
     "ferry_pike",
     "hobb_marr_shade_driver",
@@ -582,6 +586,7 @@ else:
 
 
 grips = {
+    "iolan_reed": [("Hand.-1", "Acorn"), ("Hand.1", "Oar")],
     "nabroth": [("Hand.-1", "Pole")],
     "hobb_marr_shade_driver": [("Hand.-1", "Wheel"), ("Hand.1", "Wheel")],
     "bel_surn": [("Hand.-1", "Taper"), ("Hand.1", "Pan")],
@@ -1227,6 +1232,59 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "mara_wick":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        grip = np.linalg.inv(track("Candle")) @ track("Hand.-1")
+        assert np.max(abs(grip - grip[0])) < 0.0001
+        for s in (-1, 1):
+            joint = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(joint[:, :3, 3] - joint[0, :3, 3])) < 0.0001
+            if name == "Attack":
+                paw = track(f"Boot.{s}")
+                assert np.max(abs(paw - paw[0])) < 0.0001
+                wing = track(f"Flight.{s}")
+                assert np.max(abs(wing[54, :3, :3] - wing[0, :3, :3])) > 0.51
+                p = track(f"Votive.{s}")
+                assert (
+                    np.linalg.norm(p[31, :3, 0]) < 0.01
+                    and np.linalg.norm(p[54, :3, 0]) > 63.9
+                )
+                offset, depth = p[54, :2, 3] @ np.array(
+                    [[0.945518576, 0.325568154], [0.325568154, -0.945518576]]
+                )
+                assert abs(offset - 0.797 * s) < 0.001 and abs(depth - 1.859) < 0.001
+        if name == "Attack":
+            marks = np.stack([track(f"Beacon.{i}") for i in range(9)])
+            firsts = np.argmax(
+                np.linalg.norm(marks[:, :, :3, 0], axis=2) > 63.9, axis=1
+            )
+            assert firsts.tolist() == list(range(21, 38, 2))
+            assert np.max(abs(marks[:, 54, 2, 3] - 0.021)) < 0.0001
+            assert (
+                np.max(abs(marks[:, 54, :2, 3] @ np.array([0.945518576, 0.325568154])))
+                < 0.0001
+            )
+        if name == "Victory":
+            wick = track("Wick")
+            assert np.linalg.norm(wick[50, :3, 0]) < 0.45
+
+    if actor == "iolan_reed":
+        for f in frames:
+            assert min(abs(f[f"Foot.{side}"][11] - 0.091) for side in (-1, 1)) < 1e-4
+        shoot = np.array([f["Sprout"] for f in frames]).reshape(-1, 4, 4)
+        seed = np.array([f["Acorn"] for f in frames]).reshape(-1, 4, 4)
+        for side in (-1, 1):
+            assert {f"Wing.{side}", f"Elbow.{side}", f"Fan.{side}"} <= moving
+        if name == "Attack":
+            assert np.argmin(shoot[:, 1, 3]) == 44
+            assert abs(shoot[44, 0, 3]) < 0.01 and shoot[44, 1, 3] < -2.03
+            assert all(f"Leaf.{i}" in moving for i in range(8))
+        else:
+            assert np.max(np.abs(seed[:, :3, 3] - shoot[:, :3, 3])) < 1e-4
 
     if actor == "ivo_nesset":
         if name != "Move":

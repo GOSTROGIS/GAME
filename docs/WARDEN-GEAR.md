@@ -112,6 +112,18 @@ The ferry light, hour ribbons and bell pulls give Minn 13 extra health and 4 dam
 
 ![Minn Ash in both sets from the front and back, attacking and moving](minn-gear.jpg)
 
+### [Iolan Reed](https://gostrogis.github.io/GAME/fight/?player=iolan_reed&opponent=knucklelatch)
+
+The acorns in Nabroth’s crown are decoys. The child’s fare stays in Iolan’s hand, even when he wears the crown, portage guards and fare cups for 36 extra health and 8 damage at 45 load.
+
+![Iolan Reed in both sets from the front and back, attacking and moving](iolan-gear.jpg)
+
+### [Mara Wick](https://gostrogis.github.io/GAME/fight/?player=mara_wick&opponent=knucklelatch)
+
+Each taper in Mara’s crown marks one winter in the ward. Her vigil pearls, wax petals and promise knots add 16 health and 4 damage at 14 load. The full winter set weighs 47.
+
+![Mara Wick in both sets from the front and back, attacking and moving](mara-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

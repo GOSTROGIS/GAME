@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 7 · Still open 131. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 9 · Still open 129. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -215,3 +215,5 @@ Original findings 138 · Reviewed replacements 7 · Still open 131. Select a nam
 | [cast/vellin_the_unwritten](../site/model-catalog/views/cast-vellin_the_unwritten.webp) | P0 | [`7f295d13cf`](animation/vellin-the-unwritten.gif) | The brass compass stands open in the left hand and a line of chalk curves above the right. Scrolls hang at two heights across a mended coat. A tipped wooden frame crosses the leather back straps. Its split corners and a few strands of cloth project above the shoulders. The dark panels fall clear of the boots. |
 | [cast/hobb_marr_shade_driver](../site/model-catalog/views/cast-hobb_marr_shade_driver.webp) | P0 | [`fe55d52abb`](animation/hobb-marr-shade-driver.gif) | Two bare hands grip a single weathered rim. Short dark hairs trace the chin below a stitched cap. Long open spokes show clear ground through the wheel. The rim remains upright in profile while the bent forearms run forward to meet it. A dark scarf drops along the shoulder above the flared tails. |
 | [cast/minn_ash_public_route_witness](../site/model-catalog/views/cast-minn_ash_public_route_witness.webp) | P0 | [`87a3e9d314`](animation/minn-ash-public-route-witness.gif) | A hanging loop of brass links echoes the light on the chair. Her cropped cape falls clear of the satchels and both of her hands. The chair has a complete rim on each side, fine spokes, a turning front caster and separate footplates. A strapped pouch sits below a padded back roll. |
+| [cast/mara_wick](../site/model-catalog/views/cast-mara_wick.webp) | P0 | [`03c560c9d9`](animation/mara-wick.gif) | A narrow taper and a hanging lantern give two points of light against the gown. The raised hands separate from the folded flight feathers. A train trails behind the profile. Individual rows of feathers overlap below the shoulder hinges and leave the central braid visible. |
+| [cast/iolan_reed](../site/model-catalog/views/cast-iolan_reed.webp) | P0 | [`3881b8e379`](animation/iolan-reed.gif) | One wing carries rows of pale feathers. The other stretches a torn membrane across long fingers. A little lamp hangs below the outstretched palm. The perforated golden disk sits clear of the wing joints. A bronze bell hangs beneath the leaf-shaped blade and the small seed lies on curled fingers. |

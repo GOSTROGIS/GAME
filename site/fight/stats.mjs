@@ -144,17 +144,19 @@ function investment(rank){
   return Math.min(rank,10) + Math.min(20,Math.max(0,rank-10))*.5 + Math.max(0,rank-30)*.25;
 }
 
-export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,custom=false}={}){
+export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,custom=false,opponentPreset=false}={}){
   const id=actorId(actor);
   const anatomy=beastAnatomy(actor);
   if(!Number.isInteger(tier)||tier<1||tier>4) throw RangeError('Tier must be 1–4');
-  const training=legacyProfiles[id]?.training;
+  // Saints open at level one. Opponent presets never enter the player's build.
+  const preset=opponentPreset&&!controlled&&!custom&&legacyProfiles[id]?.opponentTraining;
+  const training=preset||legacyProfiles[id]?.training;
   if(!anatomy&&!training)tier=1;
   const ranks={}, points={};
   let level=1;
   for(const key of attributes){
     // All trained humanoids still stop at the Warden's cap.
-    const start=custom ? 0 : training ? (training[key]??0)*tier :
+    const start=custom ? 0 : training ? (training[key]??0)*(preset?tier-1:tier) :
       id==='vesper_cant' ? ({vigor:9,strength:9,resolve:1}[key]??0) : 0;
     const spent=growth[key]??0;
     if(!Number.isInteger(spent)||spent<0||spent+start>maxRank-baseRank) throw RangeError('Invalid investment in '+key);

@@ -770,3 +770,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Ferry Pike](../../../docs/animation/ferry-pike.gif) | ferrypike.py | Head and Oar.0.1 |
 | [Nabroth](../../../docs/animation/nabroth.gif) | nabroth.py | Head and Prow |
+
+### The promise and the fare
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Mara Wick](../../../docs/animation/mara-wick.gif) | marawick.py | Head and Wing.1 |
+| [Iolan Reed](../../../docs/animation/iolan-reed.gif) | iolan.py | Head and Wing.1 |

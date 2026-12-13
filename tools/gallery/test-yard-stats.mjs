@@ -135,6 +135,14 @@ test('register citizens, rolling companions and trained bosses use separate grow
   assert(hasBeastVariants('register/hearthworm'));
   assert(hasBeastVariants('register/sump_ox'));
   assert(hasBeastVariants('register/hush_ape'));
+  for(const saint of ['mara_wick','iolan_reed']){
+    for(let tier=1;tier<=4;tier++){
+      const preset=legacyProfiles[saint].opponentTraining;
+      const growth=Object.fromEntries(attributes.map(k=>[k,(preset[k]??0)*(tier-1)]));
+      assert.deepEqual(battleStats(saint,{tier,opponentPreset:true}),{...battleStats('alma_tern',{growth}),tier});
+      assert.deepEqual(battleStats(saint,{tier,controlled:true,opponentPreset:true}),battleStats('alma_tern',{controlled:true}));
+    }
+  }
   assert(hasBeastVariants('register/ferry_pike'));
   assert.equal(battleStats('register/ferry_pike').anatomy.form,'pike');
   const ferryman=battleStats('register/nabroth',{tier:4});

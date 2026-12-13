@@ -316,6 +316,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-ferry-pike.jpg) · [Player views](yard-ferry-pike-players.jpg)
 
+## The promise and the fare
+
+[Mara Wick](animation/mara-wick.gif) · When the candles divide, follow the lit path. Both bands close on frame 54.
+
+[Iolan Reed](animation/iolan-reed.gif) · Watch the wing fold over the acorn. Move across his palm before frame 44.
+
+[Impact frames](yard-mara-wick.jpg) · [Player views](yard-mara-wick-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

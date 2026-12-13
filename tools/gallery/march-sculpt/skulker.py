@@ -767,6 +767,82 @@ for s in (-1, 1):
                     5,
                     5,
                 )
+# Trailing sedges snag on the dorsal ridges. Share the wet rush pivots
+# so they peel back on the lunge and collapse on the same side in Yield.
+silt = material("Soaked sedge", (0.051, 0.052, 0.009))
+edge = material("Flax fibre", (0.271, 0.194, 0.056))
+stream = random.Random(118)
+for s in (-1, 1):
+    for j in range(3):
+        anchor = -0.407 + 0.424 * j
+        w = group(f"Weed.{j}.{s}")
+        for i in range(9):
+            phase = stream.uniform(-pi, pi)
+            d = anchor + 0.026 * (i - 4) + 0.043 * sin(phase)
+            span = stream.uniform(0.424, 0.497)
+            drag = stream.uniform(0.144, 0.312)
+            bottom = stream.uniform(0.157, 0.255)
+            if j == 1:
+                bottom -= 0.033
+            path = [
+                P(-s * 0.041, d + 0.096, 0.502),
+                P(s * 0.112, d + 0.065, 0.563 + 0.043 * cos(phase)),
+                P(s * 0.26, d, 0.52),
+                P(s * (span - 0.053), d - 0.056, 0.42),
+                P(s * span, d - 0.39 * drag, 0.348),
+                P(s * (span + 0.079), d - 0.69 * drag, bottom + 0.064),
+                P(s * (span + 0.042), d - drag, bottom),
+            ]
+
+            def strand(t):
+                return arc(path, t) + P(
+                    0.017 * sin(15 * t + phase),
+                    0.021 * cos(21 * t - phase),
+                    0.011 * cos(23 * t + phase),
+                )
+
+            tube(
+                strand,
+                lambda t: 0.009 * (1 - 0.87 * t),
+                w,
+                (silt, weed, olive)[i % 3],
+                27,
+                5,
+            )
+            for leaf_index in range(5):
+                start = 0.13 + 0.143 * leaf_index + stream.uniform(-0.04, 0.04)
+                sign = (-1) ** leaf_index
+
+                def flag(t, v):
+                    u = start + 0.219 * t
+                    rib = strand(u)
+                    drift = t * t * P(s * 0.024, sign * 0.043, -0.032)
+                    side = F * sign * cos(phase + t * 2) + R * sin(phase + t * 2)
+                    breadth = 0.021 * sin(pi * (0.037 + 0.953 * t)) ** 0.68
+                    p = (
+                        rib
+                        + drift
+                        + side * (2 * v - 1) * breadth
+                        + Z * 0.006 * sin(pi * v)
+                    )
+                    return p, w, uv(248 + v * 14, 245 + 137 * u)
+
+                grid(
+                    8,
+                    3,
+                    flag,
+                    [weed, silt, olive, front][(i + leaf_index) % 4],
+                    sign < 0,
+                )
+                if (i + leaf_index) % 3 == 0:
+                    tube(
+                        lambda t: flag(t, 0.5)[0],
+                        lambda t: 0.0034 * (1 - 0.93 * t),
+                        w,
+                        edge,
+                        9,
+                        4,
+                    )
 mesh = bpy.data.meshes.new("Armoured hide")
 mesh.from_pydata(verts, [], faces)
 mesh.update()

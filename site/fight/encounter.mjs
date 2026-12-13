@@ -25,7 +25,7 @@ export function encounter(opponent='knucklelatch',{playerId='bell-warden',player
   if(!Object.hasOwn(opponents,opponent))throw Error('Unknown opponent '+opponent);
   if(!Object.hasOwn(fighters,playerId))throw Error('Unknown player '+playerId);
   const player={...fighters[playerId],...battleStats(playerId,{growth,gear,tier:hasBeastVariants(playerId)?playerTier:1,controlled:true,custom})};
-  const enemy={...opponents[opponent],...battleStats(opponent,{tier,gear:enemyGear})};
+  const enemy={...opponents[opponent],...battleStats(opponent,{tier,gear:enemyGear,opponentPreset:true})};
   return {playerId,opponent,player:actor('player',-2.4,.35,player),enemy:actor('enemy',2.4,-.35,enemy),phase:'ready',message:'',flash:0};
 }
 function change(a,clip,force=false) {
@@ -83,6 +83,10 @@ function attack(a,b){
   a.stamina-=20;
   face(a,b);change(a,'Attack',true);
   // Anchor the landing to the ground even if the bodies push one another.
+  // Aim one candle at the target. Both bands and the path between
+  // them keep this bearing until impact, even if the target moves.
+  const split=a.stats.splitOffset;
+  if(split)a.angle+=Math.asin(Math.min(.8,split/distance(a,b)));
   if(a.stats.circle)markLanding(a);
   if(a.stats.key==='bestiary/abbot_of_exact_words')a.sentence=sentence(b,a);
 }
@@ -91,7 +95,8 @@ function impact(world,a,b){
   a.hitDone=a.strike===a.strikes.length;
   const d=distance(a,b),alignment=((b.x-a.x)*Math.sin(a.angle)+(b.z-a.z)*Math.cos(a.angle))/Math.max(.001,d);
   const forward=d*alignment,side=(b.x-a.x)*Math.cos(a.angle)-(b.z-a.z)*Math.sin(a.angle);
-  const inside=a.landing ? distance(a.landing,b)<=a.landing.radius : a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(side-offset)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
+  const lateral=a.stats.splitOffset?Math.abs(side)-a.stats.splitOffset:side-offset;
+  const inside=a.landing ? distance(a.landing,b)<=a.landing.radius : a.stats.pool ? d<=a.stats.reach : a.stats.halfWidth ? forward>=0 && forward<=a.stats.reach && Math.abs(lateral)<=a.stats.halfWidth : d<=a.stats.reach && alignment>=.3;
   if(!inside||b.evade>0||!damage)return;
   b.hp=Math.max(0,b.hp-damage);
   // The first tap opens a counter window through the rest of a flurry.

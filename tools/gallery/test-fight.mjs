@@ -153,6 +153,51 @@ for(const id of roster){
       assert.equal(b.hp,hp,id+' duplicate tap');
     }
   }
+  if(id==='mara_wick'){
+    assert.equal(move.splitOffset,.93);
+    assert.equal(move.halfWidth,.49);
+    // All points are relative to the locked cast, including the lit path.
+    for(const controlled of [false,true])for(const side of [-1,1]){
+      for(const [x,z,hits] of [[0,2,false],[.43,2,false],[.45,2,true],[.93,2,true],[1.41,2,true],[1.43,2,false],[.93,3,false],[.93,-2,false]]){
+        const w=controlled?encounter(id,{playerId:id}):opening();
+        const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
+        if(controlled){
+          w.phase='playing';b.stats.speed=0;b.cooldown=10;
+          b.x=a.x+move.engage;b.z=a.z;
+          advance(w,1,{...neutral,attack:true});
+        }
+        const {angle}=a,hp=b.hp;
+        b.x=a.x+z*Math.sin(angle)+side*x*Math.cos(angle);
+        b.z=a.z+z*Math.cos(angle)-side*x*Math.sin(angle);
+        advance(w,134);assert.equal(b.hp,hp);
+        w.phase='paused';const frozen=JSON.stringify(w);
+        advance(w,6);assert.equal(JSON.stringify(w),frozen);
+        w.phase='playing';advance(w,2);
+        assert.equal(a.angle,angle);
+        assert.equal(b.hp,hp-(hits?a.stats.damage:0));
+        advance(w,7);assert.equal(b.hp,hp-(hits?a.stats.damage:0));
+      }
+    }
+    // Wait a second, then walk (no evade) into the pale path.
+    const w=opening(),a=w.enemy,b=w.player;
+    advance(w,60);
+    const ticks=Math.round(60*.93/b.stats.speed);
+    advance(w,ticks,{...neutral,x:Math.cos(a.angle),z:-Math.sin(a.angle)});
+    advance(w,90);
+    assert(a.hitDone);assert.equal(b.hp,b.stats.hp);
+    // A simultaneous cast still uses the opponent's own geometry.
+    if(marchOpponents.iolan_reed)for(const own of [true,false]){
+      const ally='iolan_reed',e=encounter(own?ally:id,{playerId:own?id:ally});
+      e.phase='playing';e.player.x=e.enemy.x=e.player.z=0;e.enemy.z=2.2;
+      advance(e,1,{...neutral,attack:true});
+      assert([e.player,e.enemy].every(actor=>actor.clip==='Attack'));
+      const wick=own?e.player:e.enemy,reed=own?e.enemy:e.player;
+      assert.equal(wick.stats.splitOffset,.93);
+      assert.equal(reed.stats.splitOffset,undefined);
+      advance(e,111);
+      assert.equal(wick.hp,wick.stats.hp-reed.stats.damage);
+    }
+  }
   if(id==='ferry_pike'){
     // Either side can miss either contact independently. The player can
     // also dodge between the bite and the second splash.

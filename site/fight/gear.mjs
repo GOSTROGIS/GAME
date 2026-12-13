@@ -125,6 +125,40 @@ export const fittings=new Map([
       {id:'lens',name:'Beacon cuffs',hp:4,damage:5,speed:-0.121,weight:12}
     ]}
   ]}],
+  ['iolan_reed',{name:'Iolan Reed',file:'iolan-gear.glb',center:[0,1.537,.088],span:1.463,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'The ferryman’s curls'},
+      {id:'bough',name:'Oak bough',hp:6,speed:0.119,weight:4},
+      {id:'payment',name:'Nabroth’s offer',hp:12,damage:2,speed:-0.108,weight:12}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Linen'},
+      {id:'shell',name:'Pearl scales',hp:8,damage:1,speed:0.137,weight:7},
+      {id:'portage',name:'Portage guards',hp:21,speed:-0.181,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Free hems'},
+      {id:'current',name:'River cuffs',hp:1,damage:3,speed:0.038,weight:3},
+      {id:'fare',name:'Fare cups',hp:3,damage:6,speed:-0.101,weight:11}
+    ]}
+  ]}],
+  ['mara_wick',{name:'Mara Wick',file:'mara-gear.glb',center:[0,1.948,.086],span:1.612,yaw:Math.PI*19/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose curls'},
+      {id:'halolet',name:'Vigil pearls',hp:5,damage:1,speed:0.09,weight:3},
+      {id:'winter',name:'Nineteen winters',hp:9,damage:3,speed:-0.067,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Winged robe'},
+      {id:'petals',name:'Wax petals',hp:11,speed:0.104,weight:8},
+      {id:'tapers',name:'Ward lights',hp:23,speed:-0.197,weight:24}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Plain cloth'},
+      {id:'vow',name:'Promise knots',damage:3,speed:0.051,weight:3},
+      {id:'ember',name:'Ember seals',hp:4,damage:5,speed:-0.136,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

@@ -793,17 +793,17 @@
     "sheetSha256": "7b3f512dd05d92a9c87e6817471cdd78b27e326b49f01e5e1182fee413dc494d"
   },
   "bestiary/reedjaw_skulker": {
-    "sha256": "c7e977107ce26a0386455379611317051496e216b2f1a6d3a6c74fb0d70842b6",
+    "sha256": "6fbb223082adc6e976e66f1025d8a3e82243345c5f5966bf3cf02eb26e08e63f",
     "portraitSha256": "dbf49f0a4a7f78ac687a389df18f330c020b6f23f218aac286d08a150d5b6588",
-    "silhouette": "A recessed eye and reed whiskers rise above the split jaw. The long low body stands on four distinct clawed feet. The profile shows the length of the rush-covered tail.",
-    "rear": "Overlapping scutes continue to the tapered tail. From above, the reed strands separate from the flanks and the hind toes frame the tail base.",
+    "silhouette": "The tangled sedge fans away from the rush knot when the jaws open.",
+    "rear": "Long rushes run across the dorsal ridges and hang outside the hind legs.",
     "views": {
-      "study": "fcbcb145d3ec515b519490aa61754de57e0b5298ff9ef85999ed621f658df340",
-      "side": "32c119c0d84065025005de7f763993fb622a1e187001fb473fd7f049078aea6f",
-      "rear": "d5250c285f2c66d83743c6e1a51c1ea9cd071ad9106acdf03529f195288a7aeb",
-      "combat": "4dfbf89810cd8dc7942f329fa4a4b06410928655d4cee831a771a27e4f80fe15"
+      "study": "ffda3fab5f35bbf4c02399740c82fe8977fcc3fba2455ef7c2c619f1130d08c9",
+      "side": "0af782d67fb02d2254b5d2d69ca1e807c67daea60c6c353d4cf2c4179fa83c06",
+      "rear": "121ee2ca816cbeb14b2d18c8ed5b27915f139a5c693321e141910df99300fb45",
+      "combat": "14ffad1ddc1a205832916419ee93b6bdcfd8f6a515e0c41122c7b0ef8275cfc5"
     },
-    "sheetSha256": "7cbf8ce800ce7cfb72332ee1ddf59ba7d70527dbfcec3ae86545e92c4438d799"
+    "sheetSha256": "b2f82aebad27804c0fc6be1f773711732c9c18f27eb50de2a3944b9e53dd0585"
   },
   "bestiary/bog_lantern_fly": {
     "sha256": "a8832c0f5aaba4d441bd7e100912a3b6df0a606339ae673d61a44c13a1bf9fda",

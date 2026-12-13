@@ -1411,6 +1411,33 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
                 "combat": (1.55, -3, 0.4),
             }[name]
         )
+    if path.name == "mara_wick":
+        p = Vector((-0.024, 0.064, 1.293))
+        c.data.ortho_scale = 3.082
+        a = {"front": 0, "side": 1.906, "rear": 3.298, "combat": -0.518}[name]
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.296 if name == "combat" else 0.026))
+            * 3
+        )
+    if path.name == "iolan_reed":
+        p = Vector(
+            {
+                "front": (-0.049, 0.006, 1.05),
+                "side": (-0.003, 0.008, 1.046),
+                "rear": (-0.042, 0.007, 1.03),
+                "combat": (0.301, -0.442, 1.033),
+            }[name]
+        )
+        c.data.ortho_scale = 2.704 if name == "combat" else 2.37
+        c.location = p + Vector(
+            {
+                "front": (-0.361, -3, 0.082),
+                "side": (-3, -0.62, 0.27),
+                "rear": (0.201, 3, 0.41),
+                "combat": (-2.9, -2, 0.41),
+            }[name]
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

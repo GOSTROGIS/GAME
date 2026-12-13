@@ -202,6 +202,19 @@ export const legacyProfiles={
     move:[47, 2.34, 0, 2.67, 'The toll hand closes. Sidestep before the prow drives forward.', .71],
     recovery:1.08
   },
+  mara_wick:{
+    group:'cast',name:'Mara Wick',region:'Hearthmere',
+    opponentTraining:{vigor:2,resolve:3,endurance:1,focus:4},
+    splitOffset:.93,
+    move:[54, 2.88, 19, 3.04, 'The candles part. Walk between the amber bands into the bright path.', .49],
+    recovery:1.06
+  },
+  iolan_reed:{
+    group:'cast',name:'Iolan Reed',region:'Hearthmere',
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:3},
+    move:[44, 3.15, 0, 2.68, 'The white wing folds over the acorn. Sidestep as his palm opens.', .52],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

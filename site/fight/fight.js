@@ -53,15 +53,17 @@ function describe(){
   find('player-variants').hidden=!playerCoats;
   if(!playerCoats)playerTier.selectedIndex=0;
   find('foe-name').textContent=e.stats.name;
-  const boss=e.stats.group==='bosses';
+  const preset=!!legacyProfiles[world.opponent]?.opponentTraining;
+  const boss=preset||e.stats.group==='bosses';
   const controls=find('variants');
   controls.hidden=!e.stats.anatomy&&!boss;
   for(const menu of [playerRegion,region])menu.title=menu.selectedOptions[0].text;
   region.hidden=find('region-label').hidden=boss;
   find('tier-label').textContent=boss?'Training':'Tier';
   find('tier-help').hidden=!boss;
+  if(boss)find('tier-help').textContent=preset?'The opponent starts at level 1. Each higher tier adds 10 ranks.':'Each tier gives the boss 10 growth ranks.';
   for(const {id,label} of beastTiers){
-    tier.options[id-1].textContent=boss?'Tier '+id+' · Level '+(1+ranksPerTier*id):label;
+    tier.options[id-1].textContent=boss?'Tier '+id+' · Level '+(1+ranksPerTier*(preset?id-1:id)):label;
   }
   const profile=find('profile');
   profile.hidden=!e.stats.key;
@@ -98,7 +100,7 @@ function configure(){
     try{localStorage.setItem(saveKey,player.value);}catch{}
   }
   // Training ranks and beast markings have independent meanings.
-  if((world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses'))tier.selectedIndex=0;
+  if(!!legacyProfiles[world.opponent]?.opponentTraining!==!!legacyProfiles[chooser.value]?.opponentTraining||(world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses'))tier.selectedIndex=0;
   refit();
   const url=new URL(location.href);
   for(const select of [player,chooser,playerRegion,playerTier,region,tier]){
@@ -234,6 +236,31 @@ async function boot(){
   const fill=stripe(saint.halfWidth*2,saint.reach,0xffd17c,.30,0,saint.reach/2);
   for(const side of [-1,1])stripe(.045,saint.reach,0xffefac,.98,side*saint.halfWidth,saint.reach/2);
   scene.add(lane);
+  // Render both attacks independently. Amber shows a threat, pale
+  // lines bracket the open path. A player's own cast uses cool blue.
+  function splitWarning(player){
+    const group=new T.Group();scene.add(group);
+    const strip=(color,opacity)=>{
+      const m=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({color,transparent:true,opacity,depthWrite:false}));
+      m.rotation.x=-Math.PI/2;group.add(m);return m;
+    };
+    const path=strip(0xfff7c6,.24);
+    const bands=[-1,1].map(sign=>({sign,
+      danger:strip(player?0x75b7fe:0xff963f,.38),edge:strip(0xffffe1,.95)}));
+    return actor=>{
+      const {splitOffset,halfWidth,reach,impact}=actor.stats;
+      group.visible=!!splitOffset&&actor.clip==='Attack'&&actor.age<impact+.19&&world.phase==='playing';
+      if(!group.visible)return;
+      group.position.set(actor.x,player ? .044 : .039,actor.z);group.rotation.y=actor.angle;
+      const gap=splitOffset-halfWidth;
+      path.position.z=reach/2;path.scale.set(2*gap,reach,1);
+      for(const {sign,danger,edge} of bands){
+        danger.position.set(sign*splitOffset,0,reach/2);danger.scale.set(2*halfWidth,reach,1);
+        edge.position.set(sign*gap,.001,reach/2);edge.scale.set(.04,reach,1);
+      }
+    };
+  }
+  const splitPlayer=splitWarning(true),splitEnemy=splitWarning(false);
   const loader=new GLTFLoader();
   async function load(name,id,signal){
     const spec=fighters[name];
@@ -413,7 +440,8 @@ async function boot(){
     camera.top=half-vertical;camera.bottom=-half-vertical;camera.updateProjectionMatrix();
     camera.position.set(midX,7.2,focusZ+8.9);camera.lookAt(midX,eyeHeight,focusZ);
     enemyWords(e,false);playerWords(p,true);
-    lane.visible=!e.sentence?.broken&&!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
+    splitPlayer(p);splitEnemy(e);
+    lane.visible=!e.stats.splitOffset&&!e.sentence?.broken&&!!e.stats.halfWidth&&e.clip==='Attack'&&e.age<e.stats.impact+.19&&world.phase==='playing';
     if(lane.visible){
       // Flash the lane that just connected or missed, then reveal the next one.
       const last=e.strikes[e.strike-1];
@@ -432,7 +460,7 @@ async function boot(){
     const warning=(e.clip==='Attack'&&(e.strike>0||(heard&&e.age>=heard))?e.stats.response:null)
       ??e.stats.cue??(holy?'Last Absolution · leave the gold lane':'Claw winding up');
     const broken=e.sentence?.broken||p.sentence?.broken;
-    const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
+    const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':(e.stats.splitOffset&&e.clip==='Attack'&&!e.hitDone)||lane.visible||arc.visible||e.landing&&!e.hitDone?warning:world.flash>0?world.message:''):'';
     if(find('cue').textContent!==cue)find('cue').textContent=cue;
     if(world.phase==='won'&&awarded!==world){
       awarded=world;marks=progression.award(world.opponent);

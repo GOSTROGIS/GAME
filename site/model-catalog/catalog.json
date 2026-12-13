@@ -1,5 +1,5 @@
 {
-  "revision": "04695fc6d0f245afea48136666400c766037da1c",
+  "revision": "f65ce51c44fcccd2a9509fa8f2a4362aa444bf13",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/landmark-distal-torso-inset-rig.glb",
@@ -3962,25 +3962,25 @@
       }
     },
     "cast/mara_wick": {
-      "model": "work/actor-drafts/cast/mara_wick/mara-wick.glb",
-      "sha256": "4196ec7b33195e8064fc9222bc65bdb21d59ff1d8edbd79655f6183991d49ea2",
-      "bytes": 5822964,
+      "model": "work/actor-drafts/cast/mara_wick/courtyard/model.glb",
+      "sha256": "03c560c9d94407496d1777dfc0a8f33c83c56502d5acb9d893f25ba4dfbc6cdc",
+      "bytes": 7614224,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "f65ce51c44fcccd2a9509fa8f2a4362aa444bf13",
+        "timestamp": 1797126586
       }
     },
     "cast/iolan_reed": {
-      "model": "work/actor-drafts/cast/iolan_reed/iolan-reed.glb",
-      "sha256": "d72b386aa86754a0224d57e9e9525148904e136611b544b561109d3967823781",
-      "bytes": 5049176,
+      "model": "work/actor-drafts/cast/iolan_reed/courtyard/model.glb",
+      "sha256": "3881b8e3799b7d46e08d4af5b92dbbd8b4f14afd51b54d2b9d77d1c8b657dde2",
+      "bytes": 14592812,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "f65ce51c44fcccd2a9509fa8f2a4362aa444bf13",
+        "timestamp": 1797126586
       }
     },
     "cast/ada_quill": {
@@ -5074,15 +5074,14 @@
     },
     "bestiary/reedjaw_skulker": {
       "model": "work/actor-drafts/bestiary/reedjaw_skulker/reedjaw-skulker.glb",
-      "bytes": 6954504,
-      "sha256": "c7e977107ce26a0386455379611317051496e216b2f1a6d3a6c74fb0d70842b6",
+      "bytes": 8372468,
+      "sha256": "6fbb223082adc6e976e66f1025d8a3e82243345c5f5966bf3cf02eb26e08e63f",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "a7dc638f71ae3a1a317a5f5c53870948f498f238",
-        "timestamp": 1797091679
-      },
-      "archiveRevision": "a7dc638f71ae3a1a317a5f5c53870948f498f238"
+        "commit": "f65ce51c44fcccd2a9509fa8f2a4362aa444bf13",
+        "timestamp": 1797126586
+      }
     },
     "bestiary/bog_lantern_fly": {
       "model": "work/actor-drafts/bestiary/bog_lantern_fly/bog-lantern-fly.glb",
@@ -5435,7 +5434,8 @@
       "studio": {
         "commit": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa",
         "timestamp": 1797097423
-      }
+      },
+      "archiveRevision": "57aaf0b4a7ba40c4ac81a68ed96e4ddc5dcfa8fa"
     },
     "cast/nima_cinder": {
       "model": "work/actor-drafts/cast/nima_cinder/nima-cinder.glb",
@@ -5534,7 +5534,8 @@
       "studio": {
         "commit": "284f0d98b526cd06b5e633612d4b0e648ef6e137",
         "timestamp": 1797098605
-      }
+      },
+      "archiveRevision": "284f0d98b526cd06b5e633612d4b0e648ef6e137"
     },
     "bestiary/margin_nibbler": {
       "model": "work/actor-drafts/bestiary/margin_nibbler/margin-nibbler.glb",
