@@ -1,3 +1,4 @@
+import { procession, dressShadows } from './procession.mjs';
 import { createExpeditions, dungeons } from './expeditions.mjs';
 import { createScenery } from './scenery.mjs';
 import { humanArts } from './human-arts.mjs';
@@ -423,7 +424,7 @@ async function boot(){
     model.scale.multiplyScalar(scale);
     if(!spec?.key)model.position.set(-center.x*scale,-box.min.y*scale,-center.z*scale);
     root.add(model);
-    model.traverse(n=>{if(n.isMesh){n.castShadow=true;n.receiveShadow=false;n.frustumCulled=false;}});
+    model.traverse(n=>{if(n.isMesh){n.receiveShadow=false;n.frustumCulled=false;}});
     const marker=new T.Mesh(new T.RingGeometry(.49,.52,48),new T.MeshBasicMaterial({color:id==='player'?0xaacfc3:0xc58d68,side:T.DoubleSide}));
     marker.rotation.x=-Math.PI/2;marker.position.y=.018;root.add(marker);
     return {name,model,root,mixer,actions,previous:null,version:-1,actor:null};
@@ -446,12 +447,13 @@ async function boot(){
     });
     for(const r of resources){r.dispose();if(r.isTexture)r.image?.close?.();}
   }
-  const witnesses=await Promise.all(['sister-sile','orrin-wake'].map(async(name,index)=>{
+  let witnesses=[];
+  const loadWitnesses=procession(async(name,index)=>{
     const {scene:model}=await loader.loadAsync('assets/'+name+'.glb');
     const bounds=new T.Box3().setFromObject(model),scale=2.05/(bounds.max.y-bounds.min.y),center=bounds.getCenter(new T.Vector3());
     model.scale.multiplyScalar(scale);model.position.set((index?2.8:-2.8)-center.x*scale,-bounds.min.y*scale,-3.68-center.z*scale);
     scene.add(model);model.visible=false;return model;
-  }));
+  });
   const techniques={melee:'Crush',ranged:'Dart',magic:'Sigil'};
   function pose(view,a,dt){
     view.root.position.set(a.x,0,a.z);view.root.rotation.y=a.angle-(a.stats.yaw??0)*Math.PI/180;
@@ -488,6 +490,7 @@ async function boot(){
     const next=await load(id,role,signal);
     await gear.attach(next.model,id,fighters[id].sha256,signal,role);
     if(signal.aborted){release(next);return;}
+    dressShadows(id,next.model);
     views[role]=next;
     scene.add(next.root);
   }
@@ -500,8 +503,10 @@ async function boot(){
     ready=false;reset.disabled=start.disabled=true;
     dialog('Hold the yard',world.enemy.stats.brief,'Loading fighters…');
     try{
-      await Promise.all([mount('player',playerId,signal),mount('enemy',opponent,signal)]);
+      const [saints]=await Promise.all([loadWitnesses(opponent),
+        mount('player',playerId,signal),mount('enemy',opponent,signal)]);
       if(signal.aborted)return;
+      if(saints.length)witnesses=saints;
       const fighter=views.enemy;
       if(hasBeastVariants(world.playerId))applyBeastVariant(views.player.model,playerRegion.value,Number(playerTier.value));
       const stats=world.enemy.stats;

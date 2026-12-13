@@ -637,3 +637,28 @@ for(const [playerId,kit] of Object.entries(fighters)){
   assert.deepEqual([w.phase,p.clip,e.clip],['won','Victory','Yield'],playerId);
 }
 console.log('Verified player builds, authored strikes, evasion and victory on '+Object.keys(fighters).length+' playable rigs.');
+
+// Ordinary fights don't download either of Vesper's witnesses. A selection
+// change while the files are loading must not duplicate the two models.
+{
+  const {procession,dressShadows}=await import('../../site/fight/procession.mjs');
+  const requests=[];
+  const summon=procession(async (name,index)=>{
+    requests.push(name);
+    if(index===1&&requests.length===2)throw Error('interrupted');
+    return {name};
+  });
+  assert.deepEqual(await summon('knucklelatch'),[]);
+  assert.deepEqual(requests,[]);
+  await assert.rejects(summon('vesper-cant'),/interrupted/);
+  const [first,next]=await Promise.all([summon('vesper-cant'),summon('vesper-cant')]);
+  assert.deepEqual(requests,['sister-sile','orrin-wake','orrin-wake']);
+  assert.equal(first[0],next[0]);
+  assert.equal(first[1],next[1]);
+  const nodes=[{isMesh:true},{isMesh:true,visible:false,castShadow:true},{isBone:true}];
+  const model={traverse:visit=>nodes.forEach(visit)};
+  dressShadows('kessa_pale_absence_clerk',model);
+  assert.deepEqual(nodes.map(n=>n.castShadow),[false,false,undefined]);
+  dressShadows('bell-warden',model);
+  assert.deepEqual(nodes.map(n=>n.castShadow),[true,true,undefined]);
+}
