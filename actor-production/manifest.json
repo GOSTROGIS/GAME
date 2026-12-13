@@ -47329,6 +47329,42 @@
     "work/actor-drafts/register/isca_peat/courtyard/submission.json": {
       "bytes": 763,
       "sha256": "471c12d55177b040283fca662e3e0194bcf84e98145cb30cda0ed549f1c501d8"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/model.glb": {
+      "bytes": 11154500,
+      "sha256": "20b38844af3cc55f260a8d6b65ea79f5beb301b0180126b2ac518519f4dbacc2"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/review.json": {
+      "bytes": 277,
+      "sha256": "2545e9de558e15dda8fc0aa32659f7ba64ff9b7343f4677b92a59ba5f3bf1490"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "b1678dd4285f809af81904b6e5792aba40e46b714ed33e8a05f330e91e7d8653"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/clips.json": {
+      "bytes": 762,
+      "sha256": "f27832649ed1c0618910d275bc2cbdd0ee84978c8629aafeb4fdc628e4615610"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/front.webp": {
+      "bytes": 68928,
+      "sha256": "6f5b608695e576c66d88e63b6f7f3577d5bbcc1188b6f74f42077b4f77efc4ff"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/side.webp": {
+      "bytes": 71312,
+      "sha256": "1f19a30017c7d4fbaa39e0738c85851da510ac5805f8a43067e9d0e8fc9a7d74"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/rear.webp": {
+      "bytes": 68556,
+      "sha256": "49412954dad79b27879c203872462a3f6c1bf35a3133a12fe25982a6dca3fb7b"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/combat.webp": {
+      "bytes": 68264,
+      "sha256": "a2e293c10d2b054a2692bb39d8349ba9b65e56e28dce7f94da71416bd28efd42"
+    },
+    "work/actor-drafts/register/alma_fenning/courtyard/submission.json": {
+      "bytes": 751,
+      "sha256": "bf8f34f70ee5361e3868f18c26599fcde8065ca54c9f1fb4b1f307012a05de97"
     }
   }
 }
