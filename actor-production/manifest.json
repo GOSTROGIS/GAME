@@ -44017,6 +44017,42 @@
     "work/actor-drafts/register/nabroth/courtyard/submission.json": {
       "bytes": 849,
       "sha256": "c9f49f43d4531193d9a00c82b3f2e1d327862af5404d85178612a293f18d7be1"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/model.glb": {
+      "bytes": 8663728,
+      "sha256": "be8d3a5c7a4152bd7d77ae055fca3824e3c79ab779ba51644ad42727a8ee416f"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/review.json": {
+      "bytes": 393,
+      "sha256": "e9aca2b934cbf8fe59680df4115d725b42d3daeef41ce5960521ec2f6f9e9056"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/webgl.json": {
+      "bytes": 311,
+      "sha256": "c5f2b87d03f5607bb1611b057dfbc36cfa8f897b2dec013554f64b693fd90b87"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/clips.json": {
+      "bytes": 764,
+      "sha256": "cb880845da6da3c17309d395e85f98931f0be470ec8261a1e9002a6cf80681f4"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/front.webp": {
+      "bytes": 53964,
+      "sha256": "413c99037c1ca4d6f0abc60efdbba36983a444071944926ba3de5ece6a9c800a"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/side.webp": {
+      "bytes": 42344,
+      "sha256": "b73450894b399479156593110398cfa9d3e1691af30bfb59dbd9e2f7dcbdcd49"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/rear.webp": {
+      "bytes": 52082,
+      "sha256": "da80cc10645d5a5b7767b691ee1ebd24ffe5052593b08a89037a90abd1fb552b"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/combat.webp": {
+      "bytes": 54966,
+      "sha256": "3903a9f2624a2d08c83ca9d90aab4c073ed33a12a909ab0924b8b4302d409db1"
+    },
+    "work/actor-drafts/cast/torren_vale/courtyard/submission.json": {
+      "bytes": 872,
+      "sha256": "c576980de320e372fcd38a074165fa2627445fe9f0675d65657527ac4d243445"
     }
   }
 }
