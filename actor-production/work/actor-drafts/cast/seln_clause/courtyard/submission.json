@@ -1,0 +1,13 @@
+{
+  "sha256": "3bdb3852e88a6570d063f7e03528298f8372adfc215599625272b46599ee7ad6",
+  "portrait": "assets/characters/npcs/exact-word/seln-clause-v1.png",
+  "portraitSha256": "4bc0f60dfcc85eb71552288dad7e7fe54518faacd6ff3841bdbd39a95fef0069",
+  "silhouette": "Seln Clause holds a square open frame and a red leather case beneath his high collar.",
+  "rear": "Red piping marks the edge of the long pleated coat.",
+  "views": {
+    "study": "df979d4f32ce491e18f7aae37e0287a1fd9c158266df9129247b83977d0e459f",
+    "side": "5e780cea514cfa0907f215da91d7185d70542db51ecf8c2fa1f43035ee9244d5",
+    "rear": "52b3661bf50cabca4713f2964d1ec1418862ff369fda84f63c2bd34e2c911de6",
+    "combat": "0f2c96860725d9f68c81d7b0014376be5ac0f3ddc26ade9efbe9d19de58852b2"
+  }
+}
