@@ -1,4 +1,4 @@
-import { SKILLS, ITEMS, RESOURCES, RECIPES, xpForLevel, levelFromXp } from "../src/data/skills.js";
+import { SKILLS, MAX_SKILL_LEVEL, skillPower, ITEMS, RESOURCES, RECIPES, xpForLevel, levelFromXp } from "../src/data/skills.js";
 import { WORLD, MAP_ROWS, NPCS, ENEMIES, GATHER_NODES, regionAtPosition } from "../src/data/world.js";
 import { QUESTS } from "../src/data/quests.js";
 import { DEFAULT_CHARACTER, validateCharacter, characterSilhouette } from "../src/data/character.js";
@@ -35,7 +35,14 @@ check(Object.keys(WORLD.tileLegend).every((symbol) => MAP_ROWS.some((row) => row
 check(validateCharacter(DEFAULT_CHARACTER).valid, "Default character does not validate");
 check(JSON.stringify(characterSilhouette(DEFAULT_CHARACTER)) === JSON.stringify(characterSilhouette(DEFAULT_CHARACTER)), "Silhouette is not deterministic");
 check(xpForLevel(99) === 13034431, "Level-99 XP contract changed");
-for (let level = 1; level <= 99; level += 1) check(levelFromXp(xpForLevel(level)) === level, `XP inverse failed at level ${level}`);
+check(MAX_SKILL_LEVEL === 999 && SKILLS.every(s => s.maxLevel === 999), "Inconsistent world discipline caps");
+check(skillPower(99) === 99 && skillPower(999) > 99 && skillPower(999) < 180, "Mastery power outside range");
+check(xpForLevel(1000) === xpForLevel(999) && levelFromXp(Number.MAX_SAFE_INTEGER) === 999, "Mastery cap overflow");
+for (let level = 1; level <= MAX_SKILL_LEVEL; level++) {
+  const xp = xpForLevel(level);
+  check(Number.isSafeInteger(xp) && levelFromXp(xp) === level, `XP inverse failed at level ${level}`);
+  if (level > 1) check(levelFromXp(xp - 1) === level - 1, `Early promotion at level ${level}`);
+}
 check(validateBestiary().valid, `Bestiary validator failed: ${JSON.stringify(validateBestiary().errors)}`);
 check(validateCharacters().valid, `Character validator failed: ${JSON.stringify(validateCharacters().errors)}`);
 check(validateSkillTrees().valid, `Skill tree validator failed: ${JSON.stringify(validateSkillTrees().errors)}`);
@@ -149,6 +156,17 @@ check(WORLD_CONCEPT_ASSETS.find(({ id }) => id === "concept_graven_march_black_p
 check(REGION_ASSET_KITS.find(({ id }) => id === "hollow_abbey")?.reference === "concept_hollow_abbey_nave", "Cathedral quest art must not replace Hollow Abbey's regional keyframe");
 check(WORLD_CONCEPT_ASSETS.find(({ id }) => id === "concept_cathedral_six_rehearsed_dawns")?.referenceScope === "quest_location", "Cathedral art must remain quest-location direction");
 check(WORLD_CONCEPT_ASSETS.find(({ id }) => id === "concept_cathedral_six_rehearsed_dawns")?.runtimeIntegrated === false, "Cathedral direction must not claim runtime integration");
+
+for (const rank of [99, 100, 999]) {
+  const old = migrateSave({
+    version: 1, character: DEFAULT_CHARACTER, player: { ...WORLD.map.startingPosition },
+    inventory: {}, quests: {}, enemies: [], skills: { swordsmanship: xpForLevel(rank) },
+  });
+  check(old.ok && levelFromXp(old.save.skills.swordsmanship) === rank, 'Lost rank on migration '+rank);
+  const again = migrateSave(old.save);
+  check(again.ok && again.save.progression.techniquePoints.swordsmanship === old.save.progression.techniquePoints.swordsmanship,
+    'Technique points duplicated on reload '+rank);
+}
 
 const migration = migrateSave({
   version: 1,

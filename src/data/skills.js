@@ -2,6 +2,8 @@
 // Everything is deliberately data-driven so UI, combat, gathering, and save
 // systems can share the same source of truth without importing game logic.
 
+export const MAX_SKILL_LEVEL = 999;
+
 export const SKILLS = Object.freeze([
   {
     id: "swordsmanship",
@@ -10,7 +12,7 @@ export const SKILLS = Object.freeze([
     category: "combat",
     color: "#c96d55",
     description: "Master quick blades, measured combos, ripostes, and execution attacks.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 12,
     milestones: [
       { level: 5, name: "Measured Cut", effect: "+3% light-attack stamina efficiency." },
@@ -26,7 +28,7 @@ export const SKILLS = Object.freeze([
     category: "combat",
     color: "#b9815d",
     description: "Wield hammers, axes, and great weapons that break armor and enemy poise.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 14,
     milestones: [
       { level: 5, name: "Shoulder the Weight", effect: "Heavy weapons impose 5% less equip burden." },
@@ -42,7 +44,7 @@ export const SKILLS = Object.freeze([
     category: "combat",
     color: "#c39b4a",
     description: "Place arrows and bolts into exposed targets while managing aim, range, and ammunition.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 13,
     milestones: [
       { level: 5, name: "Steady Breath", effect: "Aim sway settles 15% faster." },
@@ -58,7 +60,7 @@ export const SKILLS = Object.freeze([
     category: "combat",
     color: "#6687a3",
     description: "Improve blocking, parrying, armor handling, and resistance to stagger.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 11,
     milestones: [
       { level: 5, name: "Braced", effect: "+4% guard stability." },
@@ -74,7 +76,7 @@ export const SKILLS = Object.freeze([
     category: "combat",
     color: "#a9474f",
     description: "Harden body and nerve through peril, increasing health, recovery, and affliction tolerance.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 10,
     milestones: [
       { level: 5, name: "Deep Lung", effect: "+3% maximum stamina." },
@@ -90,7 +92,7 @@ export const SKILLS = Object.freeze([
     category: "mystic",
     color: "#8e6ac7",
     description: "Shape dangerous rites from memory, focus, and the lingering names of dead things.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 15,
     milestones: [
       { level: 5, name: "Kindled Word", effect: "Minor hexes cost 4% less focus." },
@@ -106,7 +108,7 @@ export const SKILLS = Object.freeze([
     category: "gathering",
     color: "#89909a",
     description: "Read old stone, expose buried veins, and recover metals from dangerous workings.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 10,
     milestones: [
       { level: 5, name: "Stone Ear", effect: "Nearby ore gives off a faint chime." },
@@ -122,7 +124,7 @@ export const SKILLS = Object.freeze([
     category: "gathering",
     color: "#617c50",
     description: "Harvest warped timber and resin without waking everything rooted nearby.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 10,
     milestones: [
       { level: 5, name: "Sure Swing", effect: "+5% chopping speed." },
@@ -138,7 +140,7 @@ export const SKILLS = Object.freeze([
     category: "gathering",
     color: "#779f61",
     description: "Recognize useful herbs, fungi, salts, and other fragile materials in the wild.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 9,
     milestones: [
       { level: 5, name: "Field Nose", effect: "Harvestable plants remain highlighted longer." },
@@ -154,7 +156,7 @@ export const SKILLS = Object.freeze([
     category: "gathering",
     color: "#4d8d9b",
     description: "Draw food and stranger catches from rivers, flooded crypts, and lightless depths.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 9,
     milestones: [
       { level: 5, name: "Patient Line", effect: "The catch window is slightly wider." },
@@ -170,7 +172,7 @@ export const SKILLS = Object.freeze([
     category: "gathering",
     color: "#a27858",
     description: "Track wary prey, set traps, and dress carcasses for meat, hide, and bone.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 11,
     milestones: [
       { level: 5, name: "Bent Grass", effect: "Tracks persist 20% longer." },
@@ -186,7 +188,7 @@ export const SKILLS = Object.freeze([
     category: "artisan",
     color: "#d27a42",
     description: "Smelt tainted ore and forge weapons, armor, and tools with deliberate strengths.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 13,
     milestones: [
       { level: 5, name: "Even Heat", effect: "Low-tier smelting occasionally saves fuel." },
@@ -202,7 +204,7 @@ export const SKILLS = Object.freeze([
     category: "artisan",
     color: "#9b754b",
     description: "Shape bows, hafts, shields, camp tools, and sturdy fittings from strange timber.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 11,
     milestones: [
       { level: 5, name: "True Grain", effect: "Plank recipes occasionally yield a spare." },
@@ -218,7 +220,7 @@ export const SKILLS = Object.freeze([
     category: "artisan",
     color: "#a96e52",
     description: "Cure hides and stitch flexible armor, packs, wraps, and warded linings.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 11,
     milestones: [
       { level: 5, name: "Waxed Thread", effect: "Leather gear degrades 8% slower." },
@@ -234,7 +236,7 @@ export const SKILLS = Object.freeze([
     category: "artisan",
     color: "#6ca778",
     description: "Refine plants, organs, and minerals into tonics, oils, bombs, and antidotes.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 12,
     milestones: [
       { level: 5, name: "Clean Decant", effect: "Basic draughts last 5% longer." },
@@ -250,7 +252,7 @@ export const SKILLS = Object.freeze([
     category: "artisan",
     color: "#d89a55",
     description: "Turn hard-won meat, fish, and herbs into restorative meals and camp provisions.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 9,
     milestones: [
       { level: 5, name: "Low Flame", effect: "Reduced chance to spoil simple food." },
@@ -266,7 +268,7 @@ export const SKILLS = Object.freeze([
     category: "mystic",
     color: "#7770bd",
     description: "Inscribe single-use sigils that bend space, flame, protection, and memory.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 14,
     milestones: [
       { level: 5, name: "Legible Hand", effect: "Minor sigils have a small chance not to break." },
@@ -282,7 +284,7 @@ export const SKILLS = Object.freeze([
     category: "exploration",
     color: "#d2b865",
     description: "Grow through discovery: map ruins, open forgotten routes, survive hazards, and reach hidden shrines.",
-    maxLevel: 99,
+    maxLevel: MAX_SKILL_LEVEL,
     baseXp: 12,
     milestones: [
       { level: 5, name: "Road Memory", effect: "Recently visited paths remain visible through fog." },
@@ -457,7 +459,7 @@ export const RECIPES = Object.freeze([
   { id: "inscribe_dawn_sigil", name: "Inscribe Dawn Sigil", icon: "ᛞ", skillId: "runecrafting", levelRequired: 68, tier: 4, xp: 290, station: "sun_altar", craftSeconds: 17, ingredients: [{ itemId: "sunmoss", quantity: 2 }, { itemId: "starsteel_ingot", quantity: 1 }, { itemId: "ember_core", quantity: 1 }], outputs: [{ itemId: "dawn_sigil", quantity: 1 }] },
 ]);
 
-const MAX_LEVEL = 99;
+
 const TIER_MULTIPLIERS = Object.freeze([0, 1, 2.15, 4.9, 10.8, 22]);
 const NAMED_TIERS = Object.freeze({
   common: 1,
@@ -468,23 +470,35 @@ const NAMED_TIERS = Object.freeze({
   mythic: 5,
 });
 
-/** Return the cumulative XP required to begin a level (level 1 starts at 0 XP). */
-export function xpForLevel(level) {
-  const targetLevel = Math.max(1, Math.min(MAX_LEVEL, Math.floor(Number(level) || 1)));
-  let points = 0;
-
-  for (let current = 1; current < targetLevel; current += 1) {
+// Preserve historical thresholds and the final technique point at 99.
+// The following 900 ranks are shorter mastery steps. A quadratic price
+// keeps cumulative XP inside the safe integer range for every save.
+const thresholds = [0, 0];
+let points = 0;
+for (let current = 1; current < MAX_SKILL_LEVEL; current++) {
+  if (current < 99) {
     points += Math.floor(current + 300 * 2 ** (current / 7));
+    thresholds.push(Math.floor(points / 4));
+  } else {
+    const extra = current - 99;
+    thresholds.push(thresholds[current] + 10000 + Math.floor(extra * extra / 50));
   }
-
-  return Math.floor(points / 4);
 }
 
-/** Convert cumulative XP into a clamped 1-99 level. */
+/** Cumulative XP required to begin a discipline level. */
+export function xpForLevel(level) {
+  return thresholds[Math.max(1, Math.min(MAX_SKILL_LEVEL, Math.floor(Number(level) || 1)))];
+}
+
+/** Keep existing damage through 99 and taper further gains. */
+export function skillPower(level) {
+  return Math.min(level, 99) + 18 * Math.log1p(Math.max(0, level - 99) / 18);
+}
+
 export function levelFromXp(xp) {
   const totalXp = Math.max(0, Math.floor(Number(xp) || 0));
   let low = 1;
-  let high = MAX_LEVEL;
+  let high = MAX_SKILL_LEVEL;
 
   while (low < high) {
     const middle = Math.ceil((low + high) / 2);

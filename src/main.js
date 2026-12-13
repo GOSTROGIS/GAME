@@ -1,4 +1,4 @@
-import { SKILLS, RECIPES, xpForLevel, levelFromXp, xpRewardForAction } from "./data/skills.js";
+import { SKILLS, RECIPES, MAX_SKILL_LEVEL, skillPower, xpForLevel, levelFromXp, xpRewardForAction } from "./data/skills.js";
 import { WORLD, MAP_ROWS, GATHER_NODES, regionAtPosition } from "./data/world.js";
 import { QUESTS } from "./data/quests.js";
 import { BODY_OPTIONS, ORIGINS, VOWS, ATTRIBUTES, DEFAULT_CHARACTER, APPEARANCE_PALETTES, validateCharacter, characterSilhouette } from "./data/character.js";
@@ -517,7 +517,7 @@ function attack(kind = "light") {
   const base = kind === "heavy" ? 16 + stats.might * 1.45 : 8 + stats.finesse * .95;
   const targetDef = ENEMIES.find((entry) => entry.id === target.defId);
   const damageTag = kind === "heavy" ? "strike" : "slash";
-  const damage = Math.round(base * (1 + skillLevel * .018) * (.88 + Math.random() * .22) * damageAffinityMultiplier(targetDef, damageTag));
+  const damage = Math.round(base * (1 + skillPower(skillLevel) * .018) * (.88 + Math.random() * .22) * damageAffinityMultiplier(targetDef, damageTag));
   target.hp -= damage; target.hitFlash = .18; camera.shake = kind === "heavy" ? .28 : .12;
   setTarget(target); floatText(`${damage}`, kind === "heavy" ? "#e2bd72" : "#d8d0bd");
   addActionXp(skillId, kind === "heavy" ? "heavy_arms.charged_impact" : "swordsmanship.mixed_chain", { difficultyRatio: target.level / Math.max(1, skillLevel), timing: 1, quality: kind === "heavy" ? 1.08 : 1 });
@@ -566,7 +566,7 @@ function addItem(id, quantity) { game.inventory[id] = (game.inventory[id] || 0) 
 function addSkillXp(id, amount) {
   if (!(id in game.skills)) return;
   const before = levelFromXp(game.skills[id]);
-  game.skills[id] += amount;
+  game.skills[id] = Math.min(xpForLevel(MAX_SKILL_LEVEL), game.skills[id] + amount);
   const after = levelFromXp(game.skills[id]);
   if (after > before) {
     const awarded = game.progression.awardedTechniqueLevels[id] ||= [];
@@ -965,7 +965,7 @@ function renderSkillTree(skillId) {
   const owned = purchasedTechniques(skillId);
   const points = game.progression.techniquePoints[skillId] || 0;
   const level = levelFromXp(game.skills[skillId] || 0);
-  $("#panel-kicker").textContent = `${tree.category} discipline · level ${level}`;
+  $("#panel-kicker").textContent = `${tree.category} discipline · level ${level} / ${skill.maxLevel}`;
   $("#panel-title").textContent = `${skill.name} techniques`;
   $("#panel-content").innerHTML = `<button class="codex-back" data-skill-back>← All disciplines</button>
     <div class="technique-summary"><span class="skill-icon" style="color:${skill.color}">${skill.icon}</span><div><b>${points}</b><small>Technique points</small></div><p>${skill.description}</p></div>
@@ -986,7 +986,7 @@ function openPanel(name){currentPanel=currentPanel===name?null:name;dispatchEven
 function renderPanel(name){
   currentPanel=name;dispatchEvent(new CustomEvent("world-panel-change",{detail:{name}}));const titles={skills:["Pilgrim's disciplines","Skills"],inventory:["What the road allowed","Pack & craft"],quests:["Promises made and broken","Journal"],world:["Places the Reach remembers","World atlas"],bestiary:["Predators, penitents, and worse","Bestiary"],lore:["Allegiances written in ash","People & factions"],character:["Oathbound record","Character"],help:["Survive the Reach","Controls"]};[$("#panel-kicker").textContent,$("#panel-title").textContent]=titles[name];const content=$("#panel-content");
   if(name==="skills"){
-    const total=SKILLS.reduce((sum,s)=>sum+levelFromXp(game.skills[s.id]||0),0);content.innerHTML=`<div class="skill-summary"><b>${total}</b><span>Total discipline<br>18 trees · 216 techniques · 144 actions</span></div><div class="skills-grid">${SKILLS.map(s=>{const xp=game.skills[s.id]||0,lvl=levelFromXp(xp),start=xpForLevel(lvl),end=xpForLevel(Math.min(99,lvl+1)),pct=lvl===99?100:(xp-start)/(end-start)*100,points=game.progression.techniquePoints[s.id]||0;return `<button class="skill-tile" data-skill-detail="${s.id}" title="${s.description}"><span class="skill-icon" style="color:${s.color}">${s.icon}</span><strong>${s.name}</strong><b>${lvl}</b><small>${xp.toLocaleString()} XP · ${points} TP</small><div class="xp-line"><i style="width:${pct}%"></i></div></button>`}).join("")}</div>`;$$('[data-skill-detail]',content).forEach((button) => button.onclick = () => renderSkillTree(button.dataset.skillDetail));
+    const total=SKILLS.reduce((sum,s)=>sum+levelFromXp(game.skills[s.id]||0),0);content.innerHTML=`<div class="skill-summary"><b>${total}</b><span>Total discipline<br>18 trees · 216 techniques · 144 actions</span></div><div class="skills-grid">${SKILLS.map(s=>{const xp=game.skills[s.id]||0,lvl=levelFromXp(xp),start=xpForLevel(lvl),end=xpForLevel(lvl+1),pct=lvl===s.maxLevel?100:(xp-start)/(end-start)*100,points=game.progression.techniquePoints[s.id]||0;return `<button class="skill-tile" data-skill-detail="${s.id}" title="${s.description}"><span class="skill-icon" style="color:${s.color}">${s.icon}</span><strong>${s.name}</strong><b>${lvl}</b><small>${lvl === s.maxLevel ? "Mastered" : (end-xp).toLocaleString()+" XP to next"} · ${points} TP</small><div class="xp-line"><i style="width:${pct}%"></i></div></button>`}).join("")}</div>`;$$('[data-skill-detail]',content).forEach((button) => button.onclick = () => renderSkillTree(button.dataset.skillDetail));
   }
   if(name==="inventory"){
     const entries=Object.entries(game.inventory).filter(([,q])=>q>0);const craftable=ALL_RECIPES.filter(r=>r.levelRequired<=Math.max(10,levelFromXp(game.skills[r.skillId]||0))).slice(0,10);content.innerHTML=`<p class="eyebrow">${game.player.sableMarks} sable marks · ${entries.length}/36 slots</p><div class="inventory-grid">${entries.map(([id,q])=>{const item=itemDef(id);return `<button class="item-slot"><span class="icon">${item.icon}</span><b>${q}</b><small><strong>${item.name}</strong><br>${item.description}</small></button>`}).join("")}${Array.from({length:Math.max(0,18-entries.length)},()=>`<div class="item-slot"></div>`).join("")}</div><p class="field-label">Field recipes</p>${craftable.map(r=>`<div class="journal-entry"><i></i><div><strong>${r.icon} ${r.name}</strong><p>${r.ingredients.map(i=>`${i.quantity} ${itemDef(i.itemId).name}`).join(" · ")}</p></div><button class="ghost" data-craft="${r.id}">Craft</button></div>`).join("")}`;$$('[data-craft]',content).forEach(b=>b.onclick=()=>craft(b.dataset.craft));
