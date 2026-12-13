@@ -46753,6 +46753,42 @@
     "work/actor-drafts/register/nelle_latchford/courtyard/submission.json": {
       "bytes": 755,
       "sha256": "e32cbc54dde1e60c8c3f3806f031c9224d7c0e994721c968c1e910d6fc7a6591"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/model.glb": {
+      "bytes": 13387280,
+      "sha256": "97fadf4a7fcdebc61edc1c922aa12440c2da4b89ef4fa78eafeffb31e6474fb0"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/review.json": {
+      "bytes": 276,
+      "sha256": "7413fbe9ea2d1dc3683d441350c8caa69dba330a39dfbd52a9eccad5be97bb34"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/webgl.json": {
+      "bytes": 309,
+      "sha256": "b0fa5eeb3f3929fa554d2c8933cfdff7676f0ceba0f9d9e848777c936674396b"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/clips.json": {
+      "bytes": 756,
+      "sha256": "32852aa31720e3eb3d8435c7041495d23212a75a868d1758c6391dea54ecc3e5"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/front.webp": {
+      "bytes": 49524,
+      "sha256": "e28679d6d2066a4193c827864f9bf425f70256aa249875b9b9d055be5ee5f5f7"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/side.webp": {
+      "bytes": 40904,
+      "sha256": "2a82e8af145231b2ba7f549acce8308a612b3fab787f04714fd64e9757b0c480"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/rear.webp": {
+      "bytes": 41212,
+      "sha256": "e825aa3df176c5728c06960183a95e6e5e81dd4c9ce2e9224fa6723c0e08950b"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/combat.webp": {
+      "bytes": 49392,
+      "sha256": "0a0f1f9dcb2ca05b17156c30fcd30bf12d35e487112aa29aee154ea87149ac25"
+    },
+    "work/actor-drafts/cast/moira_quiet/courtyard/submission.json": {
+      "bytes": 755,
+      "sha256": "b7f85519cc62124c816ccd080c90f5dd2230fe0bd3052bc5b1106b337a4b3c77"
     }
   }
 }

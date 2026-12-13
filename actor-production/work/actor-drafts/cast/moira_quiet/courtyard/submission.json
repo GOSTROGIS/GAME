@@ -1,0 +1,13 @@
+{
+  "sha256": "97fadf4a7fcdebc61edc1c922aa12440c2da4b89ef4fa78eafeffb31e6474fb0",
+  "portrait": "assets/characters/npcs/exact-word/moira-quiet-v1.png",
+  "portraitSha256": "5f5c7225048877896aae3ded583ef2ecaf1e59cd9b771448f0dc9baeb72433b0",
+  "silhouette": "Moira Quiet grips a bound ledger and dividers beneath a row of small indexed books.",
+  "rear": "Twin straps cross the pleated coat below the grey mantle.",
+  "views": {
+    "study": "e28679d6d2066a4193c827864f9bf425f70256aa249875b9b9d055be5ee5f5f7",
+    "side": "2a82e8af145231b2ba7f549acce8308a612b3fab787f04714fd64e9757b0c480",
+    "rear": "e825aa3df176c5728c06960183a95e6e5e81dd4c9ce2e9224fa6723c0e08950b",
+    "combat": "0a0f1f9dcb2ca05b17156c30fcd30bf12d35e487112aa29aee154ea87149ac25"
+  }
+}
