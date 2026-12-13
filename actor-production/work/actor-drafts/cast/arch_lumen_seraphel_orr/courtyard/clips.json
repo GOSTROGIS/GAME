@@ -1,0 +1,50 @@
+{
+  "sha256": "0b9e6c122195b7be10659febc7d034746b80a61fc8dcbc683f8c5a95aa102c1a",
+  "joint": "Rose",
+  "stats": {
+    "Attack": [
+      13930,
+      14671,
+      14441,
+      13195
+    ],
+    "Hit": [
+      13749,
+      13343,
+      12069,
+      8195
+    ],
+    "Idle": [
+      9163,
+      9223,
+      9891,
+      8864
+    ],
+    "Move": [
+      12936,
+      11592,
+      13614,
+      13209
+    ],
+    "Victory": [
+      6106,
+      9351,
+      9539,
+      6430
+    ],
+    "Yield": [
+      12311,
+      14085,
+      14631,
+      14799
+    ]
+  },
+  "bones": 37,
+  "meshes": 5,
+  "sampledVertices": 22421,
+  "movedVertices": 6014,
+  "peakTravelInModelDiagonals": 0.062233510943701095,
+  "changedPixels": 3331,
+  "modelPixels": 13005,
+  "animationClips": 6
+}
