@@ -1,0 +1,50 @@
+{
+  "sha256": "d0c6e389f8193975ad47e7815563300ff8da61b65bc50b14f3e480748a95263b",
+  "joint": "Beam",
+  "stats": {
+    "Attack": [
+      11953,
+      13338,
+      9526,
+      1009
+    ],
+    "Hit": [
+      10863,
+      10379,
+      10411,
+      8553
+    ],
+    "Idle": [
+      6987,
+      4006,
+      7694,
+      7608
+    ],
+    "Move": [
+      10606,
+      9497,
+      10878,
+      10515
+    ],
+    "Victory": [
+      11219,
+      10570,
+      10853,
+      8824
+    ],
+    "Yield": [
+      10422,
+      11367,
+      11908,
+      12010
+    ]
+  },
+  "bones": 53,
+  "meshes": 25,
+  "sampledVertices": 60690,
+  "movedVertices": 6128,
+  "peakTravelInModelDiagonals": 0.08904742951488001,
+  "changedPixels": 2177,
+  "modelPixels": 12064,
+  "animationClips": 6
+}

@@ -47149,6 +47149,42 @@
     "work/actor-drafts/register/brant_glasswick/courtyard/submission.json": {
       "bytes": 751,
       "sha256": "51417756b902f2cf08bdb337a20bfb6442a9c76597c2338689fcc81d1386c1b8"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/model.glb": {
+      "bytes": 11892436,
+      "sha256": "d0c6e389f8193975ad47e7815563300ff8da61b65bc50b14f3e480748a95263b"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/review.json": {
+      "bytes": 287,
+      "sha256": "35a9e7d5561ac9660e25a4ceb58184da84daa64f2beee0fea6f57f158bf4eb3f"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "b47b82c206232bc5aa8bb5dad7776d210b362fb40decab6088e746a23caccc3a"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/clips.json": {
+      "bytes": 756,
+      "sha256": "cb0fb6ba57da1a2dc21e2812d200494645fd53cbde60067afc37756998bf15e8"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/front.webp": {
+      "bytes": 67708,
+      "sha256": "73b9ea79bc5ffd92f98d7ee5cbeb40232cb7c81f648cc4b8bb547a72aad8d91f"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/side.webp": {
+      "bytes": 60844,
+      "sha256": "a8d5aeee932ef05c736f6210467124db9a1971fc27f9d847b40cd421d0bd246d"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/rear.webp": {
+      "bytes": 62326,
+      "sha256": "bd5c3600d125f9e1a1e1ccdabf9aa49b328e5ab2a996747ecdd97ffe0fe16015"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/combat.webp": {
+      "bytes": 66304,
+      "sha256": "c8a07e13aa4037c5f6e896baa82557b3e9f48d50b0a528dae43f3e341ec48af0"
+    },
+    "work/actor-drafts/register/noll_ducket/courtyard/submission.json": {
+      "bytes": 762,
+      "sha256": "495cce5e80e5effd7dc48a5eacc3ab96f1d0222b9fdd45b2d54f40129370147d"
     }
   }
 }
