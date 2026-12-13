@@ -727,6 +727,20 @@ export const legacyProfiles={
     move:[38, 2.30, 0, 2.12, 'Ulla lifts her pear and draws the horn spade back. Step across the amber furrow before it strikes.', .56],
     recovery:1.04
   },
+  dravik_soot:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
+    grazes:[[28,.31,.452]],finalOffset:-.245,
+    opponentTraining:{vigor:2,endurance:2,strength:4,resolve:2},
+    move:[57,2.166,0,2.33,'The gauge spins. Sidestep the piston and cross back before the wrench falls.',.579,3.43],
+    response:'Wait for the wrench to fall before you close in.',
+    recovery:1.24
+  },
+  nyx_vey:{
+    group:'register',catalog:'register',register:'black_signal',name:'Nyx Vey',region:'Mirror-Salt Waste',
+    opponentTraining:{endurance:1,dexterity:3,resolve:1,focus:5},
+    move:[43,2.26,0,2.45,'The fan folds and the two colours meet. Step across the signal before the crown opens.',.62],
+    recovery:1.04
+  },
   bessie_surl:{
     group:'register',catalog:'register',register:'drowned_pilots',name:'Bessie Surl',region:'Gloamharbor',
     move:[42, 2.47, 0, 2.16, 'Bessie winds in the line and catches her breath. Retreat beyond the ring before the bell sounds.', 'ring'],

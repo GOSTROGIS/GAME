@@ -3794,6 +3794,17 @@
       "Yield": 78
     }
   },
+  "ad5f63665647a23ef1de603d8c54493bf188740843c31cc6be88f0e1f4afae0f": {
+    "key": "register/dravik_soot",
+    "frames": {
+      "Idle": 122,
+      "Move": 52,
+      "Attack": 106,
+      "Hit": 29,
+      "Victory": 102,
+      "Yield": 92
+    }
+  },
   "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50": {
     "key": "register/dripping_marten",
     "frames": {
@@ -4144,6 +4155,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 74
+    }
+  },
+  "f3c029892b36b6bdc407e1c04d12eaceb1a09808f7ddc412d588155bdf45c316": {
+    "key": "register/nyx_vey",
+    "frames": {
+      "Idle": 96,
+      "Move": 40,
+      "Attack": 82,
+      "Hit": 28,
+      "Victory": 92,
+      "Yield": 76
     }
   },
   "3546c0f8e8dfc46273547e0f25c685617f4a561b50571f785437ed54047ac6ef": {

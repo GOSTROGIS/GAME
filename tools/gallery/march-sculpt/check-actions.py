@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "nyx_vey": (96, 40, 82, 28, 92, 76),
+    "dravik_soot": (122, 52, 106, 29, 102, 92),
     "prince_thirteen_throats": (120, 56, 104, 29, 108, 94),
     "pellin_tin": (118, 48, 90, 26, 102, 84),
     "ruun_mallow": (122, 42, 88, 26, 112, 86),
@@ -431,6 +433,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "nyx_vey",
+    "dravik_soot",
     "prince_thirteen_throats",
     "pellin_tin",
     "ruun_mallow",
@@ -1555,6 +1559,56 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "nyx_vey":
+        assert {
+            "Mandible",
+            "Edict",
+            "Fang",
+            *[f"Ray.{i}" for i in range(13)],
+            *[f"Nerve.{s}.{j}" for s in (-1, 1) for j in range(5)],
+        } <= moving
+
+        def signal_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        hold = np.linalg.inv(signal_track("Hand.-1")) @ signal_track("Edict")
+        assert abs(hold[:, :3, 3] - hold[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = signal_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            tip = signal_track("Fang")[:, :3, 3]
+            assert (
+                tip[:, 1].argmin() == 43
+                and abs(tip[43, 0]) < 0.06
+                and tip[43, 1] < -1.76
+            )
+
+    if actor == "dravik_soot":
+
+        def dravik_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        hold = np.linalg.inv(dravik_track("Hand.-1")) @ dravik_track("Wrench")
+        assert np.ptp(hold, axis=0).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = dravik_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            press = np.linalg.inv(dravik_track("Hand.1")) @ dravik_track("Ram")
+            assert np.linalg.norm(press[28, :3, 3] - press[0, :3, 3]) > 0.19
+            fist = dravik_track("Ram")[28] @ np.array([0, 0.2, 0, 1])
+            tip = dravik_track("Wrench")[57] @ np.array([0.178, 1.114, 0, 1])
+            assert abs(fist[0] - 0.452) < 0.579 and 1.56 < -fist[1] < 2.166, fist
+            assert (
+                abs(tip[0] + 0.245) < 0.579
+                and 2.0 < -tip[1] < 2.166
+                and 0.1 < tip[2] < 0.24
+            ), tip
+            assert (
+                dravik_track("Wrench")[43, 2, 3] - dravik_track("Wrench")[57, 2, 3] > 1
+            )
+
     if actor == "prince_thirteen_throats":
         assert {
             f"{part}.{i}" for i in range(13) for part in ("Neck", "Vote", "Jaw")

@@ -1274,3 +1274,10 @@ Use Blender with the destination GLB after `--`. The four ward recruits use thei
 * [Ruun Mallow](../../../docs/animation/ruun-mallow.gif) · `mallow.py` · Contact on frame 42.
 * [Pellin Tin](../../../docs/animation/pellin-tin.gif) · `pellintin.py` · Contact on frame 48.
 * [The Prince of Thirteen Throats](../../../docs/animation/prince-thirteen-throats.gif) · `prince.py` · Contact on frame 55.
+
+### The Rivet Hospice and the Black Signal
+
+Export each leader with Blender and a destination GLB after `--`. Review both beats of the piston and wrench at 24 fps. Check the colour change on the return signal in WebGL.
+
+* [Dravik Soot](../../../docs/animation/dravik-soot.gif) · `dravik.py` · The piston strikes on frame 28. The wrench lands on frame 57.
+* [Nyx Vey](../../../docs/animation/nyx-vey.gif) · `nyx.py` · Contact falls on frame 43.

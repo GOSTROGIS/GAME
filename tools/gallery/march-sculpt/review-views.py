@@ -3400,6 +3400,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "dravik_soot":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.154, 1.251), 3.078),
+                    (1.454, 0.047, (0, -0.154, 1.251), 3.078),
+                    (3.14, 0.037, (0, -0.154, 1.251), 3.078),
+                    (0.548, 0.151, (0, -0.154, 1.251), 3.078),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "nyx_vey":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.21), 2.86),
+                    (1.454, 0.047, (0, -0.053, 1.21), 2.86),
+                    (3.14, 0.037, (0, -0.053, 1.21), 2.86),
+                    (-0.71, 0.153, (0, -0.053, 1.21), 2.86),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

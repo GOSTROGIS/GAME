@@ -984,6 +984,22 @@ The bell struck once. Thirteen mouths answered from inside the bronze. Twelve wa
 
 Twelve silver mouths draw breath. Step out of the gold lane when the circle tips. Contact falls on frame 55 at 24 fps.
 
+## The missing rest
+
+[Dravik Soot](animation/dravik-soot.gif) · [Four views](../site/model-catalog/views/register-dravik_soot.webp) · [Face study](dravik-soot-face.jpg)
+
+When the Rivet Hospice opened, Eira found Dravik at the forge tapping their tune with his new hand. Two knocks, a rest for a kiss, two more. The night the roll went missing, the piston played straight through. Eira laid her ear to the boiler and heard a woman counting in the steam.
+
+The gauge spins. Sidestep the piston and cross back before the wrench falls. The piston strikes on frame 28. The wrench lands on frame 57.
+
+## The first refusal
+
+[Nyx Vey](animation/nyx-vey.gif) · [Four views](../site/model-catalog/views/register-nyx_vey.webp) · [Face study](nyx-vey-face.jpg)
+
+Nyx keeps the first prisoner’s refusal inside her mask. She plays it back against every signature on the stolen roll. The Black Signal carries sensation out of the Hospice in cyan light and commands back in fuchsia. One fitter’s hand keeps sending the same tune. On the night she counts it aloud, a second voice answers from the forge.
+
+The fan folds and the two colours meet. Step across the signal before the crown opens. Contact falls on frame 43.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

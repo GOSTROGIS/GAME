@@ -11,6 +11,29 @@ import {attributes, baseRank, maxRank, battleStats, hasBeastVariants} from '../.
 import {disciplines} from '../../site/fight/disciplines.mjs';
 import {progression, allocate, cost} from '../../site/fight/growth.mjs';
 
+test('Rivet Hospice and Black Signal leaders use distinct training without changing player growth',()=>{
+  const presets=new Set();
+  for(const [id,house] of [['dravik_soot','brass_ward'],['nyx_vey','black_signal']]){
+    const {group,catalog,register,opponentTraining}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert.deepEqual(disciplines(id),['melee','ranged','magic']);
+    assert.equal(battleStats(id).anatomy,null);
+    assert(!hasBeastVariants('register/'+id));
+    const points=attributes.map(a=>opponentTraining[a]??0);
+    assert.equal(points.reduce((sum,n)=>sum+n,0),ranksPerTier);
+    presets.add(points.join(','));
+    for(let tier=1;tier<=4;tier++){
+      const growth=Object.fromEntries(attributes.map((a,i)=>[a,points[i]*(tier-1)]));
+      assert.deepEqual(battleStats(id,{tier,opponentPreset:true}),{...battleStats('alma_tern',{growth}),tier});
+      assert.deepEqual(battleStats(id,{tier,growth,controlled:true,opponentPreset:true}),
+        battleStats('alma_tern',{growth,controlled:true}));
+    }
+  }
+  assert.equal(presets.size,2);
+});
+
 test('Infirmary recruits spend the same ten ranks per challenge tier and share player growth',()=>{
   const recruits=INFIRMARY_CAST.filter(actor=>actor.factionId!=='order_of_the_last_bed');
   assert.equal(recruits.length,10);

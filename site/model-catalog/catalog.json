@@ -1,5 +1,5 @@
 {
-  "revision": "395f75636b1ebe820f3523b4ee8e653cba289621",
+  "revision": "ae81e25d0fc4fb276d0306540ba4d830c1c4aa4e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7699,6 +7699,28 @@
       "studio": {
         "commit": "395f75636b1ebe820f3523b4ee8e653cba289621",
         "timestamp": 1797204985
+      }
+    },
+    "register/dravik_soot": {
+      "model": "work/actor-drafts/register/dravik_soot/courtyard/model.glb",
+      "sha256": "ad5f63665647a23ef1de603d8c54493bf188740843c31cc6be88f0e1f4afae0f",
+      "bytes": 10370180,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "ae81e25d0fc4fb276d0306540ba4d830c1c4aa4e",
+        "timestamp": 1797205412
+      }
+    },
+    "register/nyx_vey": {
+      "model": "work/actor-drafts/register/nyx_vey/courtyard/model.glb",
+      "sha256": "f3c029892b36b6bdc407e1c04d12eaceb1a09808f7ddc412d588155bdf45c316",
+      "bytes": 8218948,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "ae81e25d0fc4fb276d0306540ba4d830c1c4aa4e",
+        "timestamp": 1797205412
       }
     }
   }
