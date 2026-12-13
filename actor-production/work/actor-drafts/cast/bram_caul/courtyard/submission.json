@@ -1,0 +1,13 @@
+{
+  "sha256": "a1bfe935950218d977999321c60c76bf4f350782ccfa920ea21ef333425f65b9",
+  "portrait": "assets/characters/npcs/bell-wardens/bram-caul-v1.png",
+  "portraitSha256": "0029afd0253b21330292ab2bca9614f7f45aae929146af4bd2a498fec3c6cadd",
+  "silhouette": "The folded writs hang clear of the boots. The hands keep their grip as the shaft swings across the chest.",
+  "rear": "The back pouch lies across the mantle. Split coat panels frame the planted foot.",
+  "views": {
+    "study": "68b1e7f5ecd83ab26f06dd50faf76239616be143ca1160e2d433e62db75c4e5b",
+    "side": "2906fedefb8dd2072539957b15df8eaf2dd60e98a253f17be14bcc91fba2e9ae",
+    "rear": "82971559ae81df5be81417f024bff96c62cfdf8b456112e4c4981b000978158b",
+    "combat": "4e637cf169db094f359c5d077c4a40bfc3f2f0885d3f61e926f2b75f6e159085"
+  }
+}
