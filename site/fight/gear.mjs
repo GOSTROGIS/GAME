@@ -23,6 +23,40 @@ export const slots = [
 export const wardenId='bell-warden';
 export const fittings=new Map([
   [wardenId,{name:'Bell Warden',file:'gear.glb',center:[-.05,.735,0],span:.7,slots}],
+  ['oathless_scion',{name:'Oathless Scion',file:'scion-gear.glb',center:[0,1.461,.018],span:1.207,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose hair'},
+      {id:'vowband',name:'Mourning ribbon',hp:6,speed:0.12,weight:4},
+      {id:'exile',name:'Exile’s crown',hp:9,damage:3,speed:-0.07,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Court cloak'},
+      {id:'braids',name:'Processional braid',hp:9,speed:0.14,weight:6},
+      {id:'eclipse',name:'Eclipse plates',hp:22,speed:-0.18,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Lace cuffs'},
+      {id:'relic',name:'Reliquary cuffs',damage:3,speed:0.03,weight:3},
+      {id:'crest',name:'Herald’s vambraces',hp:5,damage:5,speed:-0.13,weight:12}
+    ]}
+  ]}],
+  ['starved_seer',{name:'Starved Seer',file:'seer-gear.glb',center:[0,1.766,.087],span:1.642,yaw:Math.PI/18,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Loose hair'},
+      {id:'vesper',name:'Vesper circlet',hp:4,damage:1,speed:0.09,weight:4},
+      {id:'oracle',name:'Oracle halo',hp:8,damage:4,speed:-0.07,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Ashen cloak'},
+      {id:'fringe',name:'Pearl fringe',hp:11,speed:0.13,weight:8},
+      {id:'zodiac',name:'Zodiac orreries',hp:24,speed:-0.21,weight:22}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Plain bindings'},
+      {id:'beads',name:'Counting beads',hp:2,damage:2,speed:0.06,weight:3},
+      {id:'glass',name:'Hourglass cuffs',hp:3,damage:5,speed:-0.16,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

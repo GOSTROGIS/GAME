@@ -127,7 +127,9 @@ test('rank costs are reversible, bounded and cannot overspend the victory balanc
 
 test('register citizens, rolling companions and trained bosses use separate growth rules',()=>{
   for(const growth of [{},{vigor:14,dexterity:8},{strength:50,endurance:50}]){
-    assert.deepEqual(battleStats('register/maud_trefoil',{growth,tier:4}),battleStats('alma_tern',{growth}));
+    for(const key of ['register/maud_trefoil','origins/oathless_scion','origins/starved_seer']){
+      assert.deepEqual(battleStats(key,{growth,tier:4}),battleStats('alma_tern',{growth}));
+    }
   }
   assert(!hasBeastVariants('maud_trefoil'));
   assert(hasBeastVariants('register/hearthworm'));

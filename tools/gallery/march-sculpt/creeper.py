@@ -316,6 +316,74 @@ for j in range(N):
         return p, w, tex
 
     grid(19, 32, mantle, front if j % 2 else back, True)
+    # Flood debris snags at irregular intervals. Anchor each bundle to a
+    # single ring so the tips fan apart with the wave through the spine.
+    snag = random.Random(2486 + j)
+    for tuft in range([0, 2, 1, 0, 2, 3, 1, 1, 0, 3, 2, 0, 1, 2][j]):
+        side_sign = snag.choice((-1, 1))
+        u0 = snag.uniform(0.25, 0.81)
+        v0 = 0.5 + side_sign * snag.uniform(0.012, 0.26)
+        origin = mantle(u0, v0)[0]
+        a = side(j) * side_sign
+        f = forward(j)
+        lift = snag.uniform(0.022, 0.052)
+        rake = snag.uniform(0.083, 0.193)
+        for i in range(7):
+            point = (
+                origin
+                + a * snag.uniform(-0.036, 0.036)
+                + f * snag.uniform(-0.046, 0.046)
+            )
+            r = snag.uniform(0.021, 0.046)
+            oval(
+                point,
+                a * r,
+                f * (r * 0.84),
+                Z * lift * snag.uniform(0.38, 0.85),
+                back if i % 3 else brown,
+                w,
+                8,
+                5,
+                uv(353, 268),
+            )
+        for i in range(19):
+            lateral = snag.uniform(-0.07, 0.09)
+            bend = snag.uniform(0.29, 1.18)
+            length = rake * snag.uniform(0.68, 1.39)
+            width = snag.uniform(0.002, 0.009)
+            start = origin + a * lateral * 0.33
+
+            def rush(t):
+                return (
+                    start
+                    + a * (bend * length * t + 0.012 * sin(t * 6 + i) * t)
+                    - f * (length * t + lateral * sin(t * 3))
+                    + Z
+                    * (
+                        lift * (sin(pi * t) + t * 0.8)
+                        - (0.06 + bend * 0.072) * t * t * t
+                    )
+                )
+
+            tube(
+                rush,
+                lambda t: width * (1 - 0.93 * t),
+                w,
+                snag.choice((brown, reed, reedlight, luster, reed)),
+                8,
+                3,
+            )
+            if i % 4 == 0:
+
+                def flake(t, v):
+                    pos = (
+                        rush(t)
+                        + f * ((v - 0.5) * 0.038 * (1 - t))
+                        + Z * 0.005 * sin(pi * v)
+                    )
+                    return pos, w, uv(285 + v * 15, 293 + t * 47)
+
+                grid(8, 3, flake, front, side_sign < 0)
 
     def torn(t, v):
         point = mantle(1, v)[0]

@@ -76,6 +76,18 @@ Select [Perrin Lark](https://gostrogis.github.io/GAME/fight/?opponent=perrin_lar
 
 The indigo outfit carries a chalk pencil in the cap band, folded tracing cloth on the shoulders and measuring marks on each wrist. It gives Perrin 109 health at 14 load. The stone outfit repeats his surname across the brow and wrists. Its 132 health and 8 extra damage come with 45 load. Replace the type guards with measuring bands to keep the health bonus and bring the load down to 36.
 
+### [Oathless Scion](https://gostrogis.github.io/GAME/fight/?player=oathless_scion&opponent=knucklelatch)
+
+The mourning ribbon, shoulder braids and reliquaries add 15 health and 3 damage at 13 load. His heavier suit repeats the red star of his dispatches on the crown, plates and arms. The seal can still leave the page and return in every outfit.
+
+![Oathless Scion in both sets from the front and back, attacking and moving](scion-gear.jpg)
+
+### [Starved Seer](https://gostrogis.github.io/GAME/fight/?player=starved_seer&opponent=knucklelatch)
+
+The oracle halo frames the seer’s face. Each orrery carries a violet crystal between three rings. Wear both with the hourglass cuffs for 35 health and 9 damage at 46 load. Switching to counting beads brings the load down to 36.
+
+![Starved Seer in both sets from the front and back, attacking and moving](seer-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.
@@ -107,7 +119,7 @@ The lighter outfit takes its straw and green bindings from the field. It gives K
 
 ## Fitting another character
 
-The Bell Warden, Alma, Joss, Perrin, Kell, Mavis and Halric have custom fittings. Other bodies need their own fitted meshes. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
+The custom sets above use meshes fitted to each body. To rebuild a set, pass the matching reviewed GLB to its Blender script, for example `blender -b -t 1 --python-exit-code 1 -P tools/gallery/scion-gear.py -- /path/to/oathless-scion.glb`. The [generator](../tools/gallery/warden-gear.py) uses a character’s Blender rest pose and local body coordinates. It preserves the original rig and clips. Each separate mesh carries glTF extras named `item` and `bone`. The [runtime](../site/fight/gear-view.mjs) applies the inverse bind and original scene placement once, then attaches the piece to its joint. A paired piece has one mesh per side.
 
 1. Inspect the character’s actual neutral head, shoulders, forearms and cuffs in Blender. Measure cross sections in mesh coordinates, including drapes or raised hair. Use each rig’s bone names. Check that the model has one shared skin and that its first skinned mesh and fitted pieces use the same coordinate space.
 2. Refit the rings and lofts to those sections. Follow [Alma’s generator](../tools/gallery/alma-gear.py) to bind the gear to the reviewed actor hash. Register the actor ID, attachment file, camera framing and choices in [fittings](../site/fight/gear.mjs). Keep the default costume available.

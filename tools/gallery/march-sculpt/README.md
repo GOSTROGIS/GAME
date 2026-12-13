@@ -727,3 +727,12 @@ See each script for the source study and output arguments.
 | Actor | Blender source | Loader joints |
 | --- | --- | --- |
 | [Abbot Of Exact Words](../../../docs/animation/abbot-of-exact-words.gif) | abbot.py | Head and Stop |
+
+### The signet and the eclipse
+
+See each script for the source study and output arguments.
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Oathless Scion](../../../docs/animation/oathless-scion.gif) | scion.py | Head and Signet |
+| [Starved Seer](../../../docs/animation/starved-seer.gif) | seer.py | Head and Lens |

@@ -276,6 +276,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-maud-trefoil.jpg) · [Player views](yard-maud-trefoil-players.jpg)
 
+## The signet and the eclipse
+
+[Oathless Scion](animation/oathless-scion.gif) · The dispatches lift on their own before the signet strikes on frame 34.
+
+[Starved Seer](animation/starved-seer.gif) · Black glass covers one eye. The eclipse reaches its mark on frame 49.
+
+[Impact frames](yard-oathless-scion.jpg) · [Player views](yard-oathless-scion-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -253,7 +253,7 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   revision=model?.archiveRevision??revision;
   if (!model?.webgl || review?.sha256 !== model.sha256 || ledger?.key !== key) return null;
   const legacy=legacyProfiles[row.id];
-  if(legacy ? legacy.group!==group : ['bosses','bestiary','cast','register'].includes(group))return null;
+  if(legacy ? legacy.group!==group : ['bosses','bestiary','cast','register','origins'].includes(group))return null;
   const frames = ledger.frames;
   if (!['Idle','Move','Attack','Hit','Victory','Yield'].every(n => Number.isInteger(frames?.[n]) && frames[n]>0))
     return null;

@@ -1303,6 +1303,26 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             "combat": (-0.815, 0.344),
         }[name]
         c.location = p + Vector((math.sin(a), -math.cos(a), z)) * 3
+    if path.name == "oathless_scion":
+        p = Vector((-0.023, -0.209, 0.955) if name == "combat" else (0, 0, 0.956))
+        c.data.ortho_scale = 2.41
+        c.location = p + Vector(
+            {
+                "front": (0.32, -3, 0.1),
+                "side": (-3, -1, 0.46),
+                "rear": (0, 3, 0.36),
+                "combat": (-1.83, -2.6, 0.38),
+            }[name]
+        )
+    if path.name == "starved_seer":
+        a = {"front": 0, "side": 1.745, "rear": 3.315, "combat": -0.515}[name]
+        c.data.ortho_scale = 2.615
+        p = Vector((-0.033, -0.041, 1.142))
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.026 if name != "combat" else 0.296))
+            * 3
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

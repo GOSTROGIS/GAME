@@ -558,5 +558,33 @@
       "combat": "6d84de6fa6046402ef05cf2ddb5a0d60c04a7d5aa08872db4257ffd2dec58084"
     },
     "sheetSha256": "335d8674a479f380bfed5907d7c70c2f5e553d84229abf91a7521ab1b005b0e7"
+  },
+  "origins/oathless_scion": {
+    "sha256": "f4719ca3b10186ce9a0255c7e63518a854239e7e2b15e374cb56900e56a932d6",
+    "portrait": "assets/characters/oathless-scion-v2.png",
+    "portraitSha256": "04e551792a6d25382f04669b4ee95db7b398c82f6fdaa83e7eb506c972a1086f",
+    "silhouette": "Heavier lids sit beneath the long forehead. Brass fastenings, articulated gloves and a bright red seal break up the dark coat.",
+    "rear": "The back falls into deep pleats between two tarnished straps. A shorter layer of cloth crosses the shoulders and both hems have fine worn embroidery.",
+    "views": {
+      "study": "6fe650e25da43d565ecbb2d7ea31f1e87f691a2ea14f59686a2f825734601cf3",
+      "side": "07e5adeb43c2d9d6ecd8d174911e7486fb6df133682d46effcee58cfff42f1a3",
+      "rear": "6bb5bb6928a6caa37934c1502794aa76617ede89001264ac38a77ffadba32132",
+      "combat": "4f1731e3631f1e1b2a52ff80d1f21253c9097fbdcef45b151df1e8c6d7efe5b0"
+    },
+    "sheetSha256": "06cf879d42e251ad3e85be83735ba03f34adec41355b618249c1326d4b6af28a"
+  },
+  "origins/starved_seer": {
+    "sha256": "d95203c20fcf26d905dbe84fefc2842f2dbbe82ac0ede3f60b1ca5c05a2cd3e5",
+    "portrait": "assets/characters/starved-seer-v2.png",
+    "portraitSha256": "ee9bf70ece3538bc1e4830073b249613057a07356597c1930e9971a6b75cb22f",
+    "silhouette": "The small lens at his chest repeats the ring on the fork. The lower lids and the deep folds of his scarf are visible over his hand.",
+    "rear": "Split locks fall onto a scalloped collar. The cloak tapers towards a torn edge at the calves. From the side the lens hangs clear of the belt.",
+    "views": {
+      "study": "731913751bcb06eaf74d47f2a84df1ce0904b1cc095102bf96902b1269aef110",
+      "side": "f93f743f7bfdf46e87cee71d3af7b64d584838af7317806603287991064d89f8",
+      "rear": "b6ec3e3dde4bd66e7a9a4fd16f2db145497784a5a7b94622dadeffe907c2fd0e",
+      "combat": "ac13be56edd83988d40d07a65e4b4598d0b2c2fffa8c28aa12c7aacd03b7e823"
+    },
+    "sheetSha256": "ce6f83e4d851e46f0b53ae4c6ce55fbb62274bcba4f90589e51ca942092a978a"
   }
 }

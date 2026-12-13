@@ -150,6 +150,16 @@ export const legacyProfiles={
     move:[43, 2.73, 0, 2.36, 'Step on the amber OR to break the sentence, or dodge the last tile.', .56],
     recovery:1.02
   },
+  oathless_scion:{
+    group:'origins',catalog:'origins',name:'Oathless Scion',
+    move:[34, 2.66, 0, 2.26, 'Sealed letters rise. Sidestep the red signet.', .59],
+    recovery:.76
+  },
+  starved_seer:{
+    group:'origins',catalog:'origins',name:'Starved Seer',
+    move:[49, 2.58, 10, 2.33, 'Black glass covers one eye. Step beyond the violet eclipse.', .41],
+    recovery:.97
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

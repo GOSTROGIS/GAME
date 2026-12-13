@@ -237,8 +237,7 @@ assert.deepEqual(readGear('halric_penn','enemy'),postal);
 assert.deepEqual(bonuses(courier,'halric_penn'),{hp:12,damage:3,speed:.27,weight:15});
 assert.deepEqual(bonuses(postal,'halric_penn'),{hp:34,damage:8,speed:-.38,weight:45});
 assert.deepEqual(bonuses(postal,'mavis_latch'),bonuses());
-for(const [id,{sockets,slots}] of fittings){
-  if(!sockets)continue;
+for(const [id,{slots}] of fittings){
   for(const [role,i] of [['player',1],['enemy',2]]){
     const kit=Object.fromEntries(slots.map(s=>[s.key,s.items[i].id]));
     assert(saveGear(id,kit,role));

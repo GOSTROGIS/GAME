@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "oathless_scion": (114, 38, 66, 20, 92, 74),
+    "starved_seer": (108, 40, 78, 24, 82, 70),
     "abbot_of_exact_words": (90, 36, 88, 22, 80, 60),
     "vessa_spurway": (112, 44, 84, 24, 90, 78),
     "halon_breck": (92, 30, 50, 17, 76, 62),
@@ -288,6 +290,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "oathless_scion",
+    "starved_seer",
     "abbot_of_exact_words",
     "vessa_spurway",
     "halon_breck",
@@ -562,6 +566,7 @@ else:
 
 
 grips = {
+    "oathless_scion": [("Hand.-1", "Insignia"), ("Hand.1", "Dispatches")],
     "vessa_spurway": [("Hand.-1", "Nail"), ("Hand.1", "Horn")],
     "halon_breck": [("Hand.-1", "Wax"), ("Hand.1", "Roll")],
     "the_long_father": [("Hand.-1", "Bobbin.-1"), ("Hand.1", "Bobbin.1")],
@@ -4508,3 +4513,59 @@ for name, count in timings.items():
                 ) @ abbot(f"Ink.{i}")
                 lit = np.linalg.norm(local[:, :3, 3], axis=1)
                 assert np.nonzero(lit > 0.01)[0][0] == start
+
+    if actor == "oathless_scion":
+        for f in frames:
+            assert min(abs(f[f"Boot.{side}"][11] - 0.105) for side in (-1, 1)) < 1e-4
+        if name == "Attack":
+            signet = np.array([f["Signet"] for f in frames]).reshape(-1, 4, 4)
+            assert np.argmin(signet[:, 1, 3]) == 34
+            assert abs(signet[34, 0, 3]) < 0.01 and signet[34, 1, 3] < -1.88
+            assert all(f"Cape.{j}" in moving for j in range(5))
+        else:
+            for f in frames:
+                offset = np.linalg.inv(
+                    np.array(f["Dispatches"]).reshape(4, 4)
+                ) @ np.array(f["Signet"]).reshape(4, 4)
+                rest = (
+                    rig.data.bones["Dispatches"].matrix_local.inverted()
+                    @ rig.data.bones["Signet"].matrix_local
+                )
+                assert np.max(np.abs(offset - np.array(rest))) < 1e-4
+
+    if actor == "starved_seer":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        grip = np.linalg.inv(track("Rod")) @ track("Hand.-1")
+        assert np.max(abs(grip - grip[0])) < 0.0001
+        for s in (-1, 1):
+            joint = np.linalg.inv(track("Chest")) @ track(f"Arm.{s}")
+            assert np.max(abs(joint[:, :3, 3] - joint[0, :3, 3])) < 0.0001
+            clasp = np.linalg.inv(track("Chest")) @ track(f"Chain.{s}.0")
+            assert np.max(abs(clasp[:, :3, 3] - clasp[0, :3, 3])) < 0.0001
+            strand = track(f"Chain.{s}.5")[:, :3, 3]
+            assert (
+                np.max(
+                    abs(
+                        np.linalg.norm(strand - track("Lens")[:, :3, 3], axis=1) - 0.067
+                    )
+                )
+                < 0.0001
+            )
+            if name == "Attack":
+                boot = track(f"Boot.{s}")
+                assert np.max(abs(boot - boot[0])) < 0.0001
+        if name == "Attack":
+            grip = (np.linalg.inv(track("Hand.1")) @ track("Lens"))[20:64]
+            assert np.max(abs(grip - grip[0])) < 0.0001
+            gaze = (np.linalg.inv(track("Head")) @ track("Lens"))[36:54]
+            assert np.max(abs(gaze - gaze[0])) < 0.0001
+            e = track("Shadow.0")
+            assert (
+                np.linalg.norm(e[34, :3, 0]) < 0.002
+                and np.linalg.norm(e[49, :3, 0]) > 12.8
+            )
+            assert abs(np.linalg.norm(e[49, :2, 3]) - 2.074) < 0.001
+            assert np.linalg.norm(e[49, :3, 3] - track("Fork")[49, :3, 3]) > 0.8
