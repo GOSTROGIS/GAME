@@ -47545,6 +47545,42 @@
     "work/actor-drafts/register/arda_ducket/courtyard/submission.json": {
       "bytes": 762,
       "sha256": "e097323fdb83cb46bfa9e11b44e8222af0136b98afce6286c9c3561c87afb420"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/model.glb": {
+      "bytes": 8918692,
+      "sha256": "02b26c60c00f6814688bfd0dc7265351b35f10061956762afd42592744e30a68"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/review.json": {
+      "bytes": 275,
+      "sha256": "8e2e2bf8d9159df3122e8c42b4a330e81f597378620931b65ec888ab5d5ad1e3"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/webgl.json": {
+      "bytes": 310,
+      "sha256": "62e869bf8e99ee84992456866d831f561b71aefa837567d5655a93cced4bcc53"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/clips.json": {
+      "bytes": 752,
+      "sha256": "b597ce352a9dc4b32084f9794afe9fec20615a3ad5147e123294d1e0b0add229"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/front.webp": {
+      "bytes": 60282,
+      "sha256": "a6a11160862892d5a57a4903b032a7493e5145a452877cde5bcff2b08148eb1d"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/side.webp": {
+      "bytes": 49758,
+      "sha256": "06c5dde9c123dd78bcd670e29ce0964edfdd49ddbf587ec4f0ebf1cde2fbe379"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/rear.webp": {
+      "bytes": 46596,
+      "sha256": "1f728d6e90677e77b4ecfa248c0acfa46bc8372ad761b1f763580ce00583949b"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/combat.webp": {
+      "bytes": 60978,
+      "sha256": "c8737a7b89516e11b203d5f0a02f9655aa34534d39bd57b3795495e179f90d10"
+    },
+    "work/actor-drafts/cast/gatewarden_nhal/courtyard/submission.json": {
+      "bytes": 750,
+      "sha256": "6df809aaba4711cb3d58d981911081d948fe972772874a6e09b4198e421bc96c"
     }
   }
 }

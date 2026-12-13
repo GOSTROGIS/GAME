@@ -1,0 +1,13 @@
+{
+  "sha256": "02b26c60c00f6814688bfd0dc7265351b35f10061956762afd42592744e30a68",
+  "portrait": "assets/characters/npcs/exact-word/nhal-without-shadow-v1.png",
+  "portraitSha256": "1ffd628343a714bd77a5c0e7d28b94ed521ece0d94e88296e93e91edda1435d5",
+  "silhouette": "Both hands close around the long key below the slotted visor.",
+  "rear": "A split row of shoulder plates rests over the trailing rain cloak.",
+  "views": {
+    "study": "a6a11160862892d5a57a4903b032a7493e5145a452877cde5bcff2b08148eb1d",
+    "side": "06c5dde9c123dd78bcd670e29ce0964edfdd49ddbf587ec4f0ebf1cde2fbe379",
+    "rear": "1f728d6e90677e77b4ecfa248c0acfa46bc8372ad761b1f763580ce00583949b",
+    "combat": "c8737a7b89516e11b203d5f0a02f9655aa34534d39bd57b3795495e179f90d10"
+  }
+}
