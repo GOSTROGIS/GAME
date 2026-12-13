@@ -44629,6 +44629,42 @@
     "work/actor-drafts/bestiary/oathstone_boar/courtyard/submission.json": {
       "bytes": 801,
       "sha256": "1b07f08da8024ffecb2d7638ce45e0d73ef25ba74606fa28bbe9620063723bf2"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/model.glb": {
+      "bytes": 11057544,
+      "sha256": "b0ab89288360962ecc4a8488329d0a28c491807aac96a6604d2e9211701be0a6"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/review.json": {
+      "bytes": 335,
+      "sha256": "24026d0a8752a16eb459f93b248b918c315276bdd76b4c07a809b21fc78d78d0"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "27a470defef22c31a060ead5cbd316d248ac79579ba9c323a55363f1ebb2ba84"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/clips.json": {
+      "bytes": 754,
+      "sha256": "8319e39e7939377b24200636e89112d1256e05b1dfa7bf2cc2eabf2331928c2e"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/front.webp": {
+      "bytes": 68154,
+      "sha256": "667ffc03bfceba382b261a3460abbbff8574132f0e1da25cce51ef36cd7106a8"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/side.webp": {
+      "bytes": 89174,
+      "sha256": "711d71e1e6c3889541d877792a835ff7c34fcf0b291eca4642980caafb928203"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/rear.webp": {
+      "bytes": 96808,
+      "sha256": "1b770cc373af00a687638b5f1be8d85d706638b0e5102e93b96d53a6d9f59039"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/combat.webp": {
+      "bytes": 81780,
+      "sha256": "6b1f80bc94e2ff20a294e0bd7b8203fee6ce854e430772cd40ad1b842547fe67"
+    },
+    "work/actor-drafts/bestiary/pace_ox/courtyard/submission.json": {
+      "bytes": 814,
+      "sha256": "ab98a79596d08b0c1861bb76c617edbc0003b6883eb8c009dd42ae4f0c6e1bd3"
     }
   }
 }
