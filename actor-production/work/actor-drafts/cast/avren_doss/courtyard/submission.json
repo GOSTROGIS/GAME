@@ -1,0 +1,13 @@
+{
+  "sha256": "b901453255907dd49400731a296346379a085086a5a399a2bd4ccb5b27884ed6",
+  "portrait": "assets/characters/npcs/ember-ledger/avren-doss-v1.png",
+  "portraitSha256": "a5725e59d3c4a45b4243beb20bc236c226d1c563ad1998fa0f994599415eebd8",
+  "silhouette": "Bent brass beam, suspended pan and bob, satchel strap crossing the cape",
+  "rear": "Back pleats, satchel flap and the fall of the scale chains",
+  "views": {
+    "study": "8fb813b2bd3776f03b22cd7059f7260c5e9b019bc4c846da5f3f5f843fc0c7f4",
+    "side": "56a1dc30838ac8abfd3009c4d373add58af10e4dbd59af5907a3a76b96ce0161",
+    "rear": "ec7a7d38eae137e08fc8bfd497de486321262b393ed1d38f45c7a4d816d0f4ec",
+    "combat": "fd0cb9d2c1d98ff0adbed2a38ca8c5ee03a86c4f4da002e22ec854b378dcefc1"
+  }
+}
