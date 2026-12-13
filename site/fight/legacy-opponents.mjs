@@ -737,6 +737,11 @@ export const legacyProfiles={
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],
     recovery:.78
   },
+  ash_tenant:{
+    group:'bestiary',name:'Ash Tenant',region:'Graven March',
+    move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
+    recovery:1.08
+  },
   ash_husk:{
     group:'bestiary',name:'Ash Husk',region:'Graven March',
     move:[41,1.8,0,2.58,'The arms spread. Two grazes precede the final blow.'],

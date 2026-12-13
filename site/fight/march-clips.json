@@ -54,6 +54,17 @@
       "Yield": 58
     }
   },
+  "1eed0750aa389614bda7804a18dbd72c9b282bd975b9223162a099b354a0653f": {
+    "key": "bestiary/ash_tenant",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 92,
+      "Yield": 72
+    }
+  },
   "90fcccc6dd0dee8343e3d52f2d24196298db7268b6949478b0171028252a28df": {
     "key": "bestiary/axle_crook",
     "frames": {

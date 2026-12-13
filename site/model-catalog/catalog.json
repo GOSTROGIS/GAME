@@ -2224,14 +2224,14 @@
       }
     },
     "bestiary/ash_tenant": {
-      "model": "work/actor-drafts/bestiary/ash_tenant/ash-tenant-authored.glb",
-      "sha256": "b1659f14ed328fc9bba4ab1b5503316a97dc64ea937a938961f28aac48845748",
-      "bytes": 3091284,
+      "model": "work/actor-drafts/bestiary/ash_tenant/courtyard/model.glb",
+      "sha256": "1eed0750aa389614bda7804a18dbd72c9b282bd975b9223162a099b354a0653f",
+      "bytes": 6596080,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "c333db38fa59bb4b6dcbf65ca6d51d1fccceabc6",
+        "timestamp": 1797190108
       }
     },
     "bestiary/wicket_eater": {

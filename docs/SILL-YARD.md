@@ -718,6 +718,12 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-iri-north.jpg) · [Player views](yard-iri-north-players.jpg)
 
+## Vacant Threshold
+
+[Ash Tenant](animation/ash-tenant.gif) · [Four views](../site/model-catalog/views/bestiary-ash_tenant.webp)
+
+The address survived the house fire. It still knocks for the people who lived there. When the iron door swings open, step sideways. Both hands close around the old doorstep on frame 42. The feet stay planted until the latch drops.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

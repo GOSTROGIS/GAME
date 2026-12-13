@@ -178,11 +178,12 @@ Each row compares the linked art with the existing front, side, rear and combat-
 
 ## Reviewed replacements
 
-Original findings 121 · Reviewed replacements 11 · Still open 110. Select a name for the current views or a hash for motion evidence.
+Original findings 121 · Reviewed replacements 12 · Still open 109. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
 | [bestiary/abbot_of_exact_words](../site/model-catalog/views/bestiary-abbot_of_exact_words.webp) | P0 | [`951d9a5c69`](animation/abbot-of-exact-words.gif) | The command is engraved in separate tiles above the open cowl. Seven ivory teeth hang under it. A rope passes beneath the white feet and rises to each shoulder, leaving a window through the torso. Sideways, the halo sits well behind the rim of the hood. Both forearms bow forward, with knotted palms turned up. The folded cloth falls over the upper rope from behind. |
+| [bestiary/ash_tenant](../site/model-catalog/views/bestiary-ash_tenant.webp) | P0 | [`1eed0750aa`](animation/ash-tenant.gif) | A hinged door opens onto banked coals. Thirteen pairs of ribs wrap the sides, visible between the torn panels on the back. The clawed feet brace the reach. |
 | [bestiary/cairn_maggot](../site/model-catalog/views/bestiary-cairn_maggot.webp) | P0 | [`c2c2318812`](animation/cairn-maggot.gif) | Amber eyes sit beneath the inner coil of the fractured shale shell. The plated tail narrows to a single dark barb above eight low feet. |
 | [bestiary/censer_bat](../site/model-catalog/views/bestiary-censer_bat.webp) | P0 | [`87816211dd`](animation/censer-bat.gif) | Long whiskers and amber eyes rise above the openwork censer. The membranes spread between gilded joints. The wing ribs radiate from the wrists, with incense streaming below the suspended burner. |
 | [bestiary/drowned_deacon](../site/model-catalog/views/bestiary-drowned_deacon.webp) | P0 | [`4b4bf7446a`](animation/drowned-deacon.gif) | Silver fish turn above a round porcelain mask. An open rib cage frames another school in blue water. The floating hands hang below wide cuffs. Gold trim crosses separate strands of black cloth swept back by the current. The side reveals air between the halo and the cracked head and the long curve of each rib. |

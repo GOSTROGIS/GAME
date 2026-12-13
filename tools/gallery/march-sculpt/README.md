@@ -1120,3 +1120,7 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Iri North](../../../docs/animation/iri-north.gif) | irinorth.py | Head and Mirror |
 | [Netta Aster](../../../docs/animation/netta-aster.gif) | nettaaster.py | Head and Case |
+
+### Vacant Threshold
+
+[Ash Tenant](../../../docs/animation/ash-tenant.gif) uses `ashtenant.py`. Run Blender with the original study and a separate output path after `--`. Check Head and Door through the client loader. The action check follows the hinge relative to the kiln and the grip of each hand through frame 42, with both feet fixed.

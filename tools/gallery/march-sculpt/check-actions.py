@@ -8,6 +8,7 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "ash_tenant": (114, 46, 84, 24, 92, 72),
     "iri_north": (118, 44, 86, 24, 102, 78),
     "netta_aster": (113, 44, 92, 26, 106, 79),
     "censer_bat": (116, 44, 94, 26, 92, 78),
@@ -398,6 +399,7 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "ash_tenant",
     "iri_north",
     "netta_aster",
     "cairn_maggot",
@@ -1462,6 +1464,24 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "ash_tenant":
+
+        def tenant_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Door", "Grip.-1", "Grip.1"} <= moving
+        if name == "Attack":
+            hatch = np.linalg.inv(tenant_track("Kiln")) @ tenant_track("Door")
+            assert np.ptp(hatch[:, :3, 3], axis=0).max() < 0.0001
+            assert np.linalg.norm(hatch[31, :3, :3] - hatch[60, :3, :3]) > 2.1
+            for s in (-1, 1):
+                foot = tenant_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                hand = tenant_track(f"Grip.{s}")[:, :3, 3]
+                assert s * hand[21, 0] > 1.15 and hand[:, 1].argmin() == 42
+                assert 0.12 < s * hand[42, 0] < 0.14 and hand[42, 1] < -1.54
+                assert 1.62 < hand[42, 2] < 1.66
+
     if actor == "mire_bucket_crab":
         # Check both pins in bind space. Re-import can reorient bone axes.
         bucket = np.array([f["Bucket"] for f in frames]).reshape(-1, 4, 4)

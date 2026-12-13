@@ -2098,5 +2098,19 @@
       "combat": "0ba6ebeeda8f008426d4a569049a90087de5e2b2fc05fcde80faaefbaacec700"
     },
     "sheetSha256": "014bcbcdcd4dea5b9966ced0b19c9d110ebc69541a41fcd4073b9fb7bb9d1347"
+  },
+  "bestiary/ash_tenant": {
+    "sha256": "1eed0750aa389614bda7804a18dbd72c9b282bd975b9223162a099b354a0653f",
+    "portrait": "assets/bestiary/forms/ashbound/ash-tenant-v1.png",
+    "portraitSha256": "ccc4e4140841b4bfacc7e680deba592f9db3dfa90cda500e645ddbd79abf9fe5",
+    "silhouette": "The bowed, cracked skull sits above a brick arch. The iron hatch opens onto banked coals.",
+    "rear": "Split strips of charred cloth expose thirteen pairs of ribs and the hooked tips of the spine.",
+    "views": {
+      "study": "0cc1d88d095695ccfa2b5bb090107f8708e7186370ca197465669d449ce30b40",
+      "side": "1d99b2cec305274f34bf25bdd55b13487f795b7eb598294dc9fcf67f41c8af8c",
+      "rear": "cd62b0b6adeb488156d83081bddaad275bc8ba46a2eaa2ca03459173733b0fdf",
+      "combat": "2da5f1f64ed67c396f1ac339624d471182f9423cb22665de846b2bbb3fb086ce"
+    },
+    "sheetSha256": "c77330c0c47c2fb0a1035de8e47435bcc0a222ced596393d05a9d1ff08877e8a"
   }
 }
