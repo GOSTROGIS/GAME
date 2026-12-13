@@ -3398,6 +3398,17 @@
       "Yield": 82
     }
   },
+  "890f948cfc9c6aa3f721a1d62390336c1b9cf6812b3b8be42cbae1e1287329ec": {
+    "key": "register/ferran_wheal",
+    "frames": {
+      "Idle": 106,
+      "Move": 36,
+      "Attack": 84,
+      "Hit": 26,
+      "Victory": 90,
+      "Yield": 77
+    }
+  },
   "540db68c5282e5c4a7f9fd36ad398ce0602dfe2179d3d162ff7262c60eeb738f": {
     "key": "register/ferry_pike",
     "frames": {
@@ -3572,6 +3583,17 @@
       "Hit": 24,
       "Victory": 108,
       "Yield": 76
+    }
+  },
+  "8cb3ed72947c39cbfd7eeb4c0067609ecae967a8c9ca2b4a131806d6a506fc28": {
+    "key": "register/nelle_latchford",
+    "frames": {
+      "Idle": 113,
+      "Move": 56,
+      "Attack": 92,
+      "Hit": 26,
+      "Victory": 101,
+      "Yield": 78
     }
   },
   "432fe594933330be61f55c75b04b8b98e72d7293b166e891795ef0061d9dd5d8": {

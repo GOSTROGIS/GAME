@@ -8,6 +8,8 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "nelle_latchford": (113, 56, 92, 26, 101, 78),
+    "ferran_wheal": (106, 36, 84, 26, 90, 77),
     "esh_of_the_last_amen": (103, 52, 86, 23, 105, 82),
     "vellum_wolf": (104, 38, 90, 26, 85, 75),
     "seln_clause": (101, 40, 78, 23, 92, 74),
@@ -374,6 +376,8 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "nelle_latchford",
+    "ferran_wheal",
     "esh_of_the_last_amen",
     "vellum_wolf",
     "seln_clause",
@@ -1411,6 +1415,67 @@ for name, count in timings.items():
         tine = (head @ np.linalg.inv(head[0]) @ [-0.368, -0.67, 2.545, 1])[:, :3]
         assert tine[:, 0].argmax() == 28, tine[26:31]
         assert np.allclose(tine[28], [1.906, 0, 1.251], atol=0.01), tine[28]
+
+    if actor == "nelle_latchford":
+
+        def hearth_track(joint):
+            return np.array([frame[joint] for frame in frames]).reshape(-1, 4, 4)
+
+        handle = hearth_track("Handle")
+        for child in ("Hand.-1", "Hand.1", "Kettle"):
+            local = np.linalg.inv(handle) @ hearth_track(child)
+            assert np.abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.00001
+        if name == "Attack":
+            kettle = hearth_track("Kettle")
+            hit = (
+                kettle
+                @ np.linalg.inv(kettle[0])
+                @ np.array([36 / 548, -366 / 548, 428 / 548, 1])
+            )
+            assert np.linalg.norm(hit[47, :3] - [0.02, -1.42, 0.81]) < 0.002
+            assert hit[:, 1].argmin() == 47
+            lid = np.linalg.inv(kettle) @ hearth_track("Lid")
+            assert np.linalg.norm(lid[53, :3, 3] - lid[0, :3, 3]) > 0.04
+
+    if actor == "ferran_wheal":
+
+        def axle(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for parent, child in (
+                ("Chest", f"Arm.{s}"),
+                (f"Arm.{s}", f"Forearm.{s}"),
+                (f"Forearm.{s}", f"Hand.{s}"),
+                (f"Hand.{s}", f"Grip.{s}"),
+            ):
+                local = np.linalg.inv(axle(parent)) @ axle(child)
+                assert abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.0001
+                if child.startswith("Grip."):
+                    assert abs(local - local[0]).max() < 0.0001
+            if name == "Attack":
+                boot = axle(f"Boot.{s}")
+                assert abs(boot - boot[0]).max() < 0.0001
+        for i in range(15):
+            leaf = axle(f"Leaf.{i}")
+            size = np.linalg.norm(leaf[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert (
+                    size[31 + i % 7] < 0.001 and size[44] > 0.999 and size[59] < 0.001
+                )
+                x, y, z = leaf[44, :3, 3]
+                assert (
+                    abs(y + 2.13) < 0.0001
+                    and abs(np.hypot(x, z - 0.91) - (0.53 if i else 0)) < 0.0001
+                )
+            else:
+                assert size.max() < 0.001
+        if name == "Attack":
+            cork = np.linalg.inv(axle("Grip.-1")) @ axle("Bung")
+            assert (
+                abs(cork[31] - cork[0]).max() > 1.5
+                and abs(cork[78] - cork[0]).max() < 0.0001
+            )
 
     if actor == "esh_of_the_last_amen":
 

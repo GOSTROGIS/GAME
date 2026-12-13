@@ -1762,5 +1762,33 @@
       "combat": "bbfaa9c87befcfa365df489f75ae42f25d5e74cea0f647ba63c5110be471ac59"
     },
     "sheetSha256": "c268b30d986937e19d2d23fb5ab41cd33788eda3ecc307622a09be97d88b9f66"
+  },
+  "register/ferran_wheal": {
+    "sha256": "890f948cfc9c6aa3f721a1d62390336c1b9cf6812b3b8be42cbae1e1287329ec",
+    "portrait": "site/factions/pelt_court/ferran_wheal.png",
+    "portraitSha256": "8fdd00f823b1fbd124f13b8f4a6799e09583a1ce3aa3af4c1a567eeb8d3423f8",
+    "silhouette": "Two ringed braids hang over the split apron beside a stoppered bottle.",
+    "rear": "Long locks run down the spine between the horns and the cloven heels.",
+    "views": {
+      "study": "2d73dec5c3143b05d23f73dee8f412ff02a3938fd6cf1f9a5f16bd6c77f413b5",
+      "side": "f860344d1ff68620b745ede468b62e5b857a211ba40eb11b7170a25e21501905",
+      "rear": "37a5662ede39ea5ab8405748fad9898d0879f611dedf7ba3fb4968f2bba42d97",
+      "combat": "3d041869eb2f8d252e62f57571bb245bef92f8f5a8990ebf3c6028a1f4e71c4e"
+    },
+    "sheetSha256": "54fe096d1912ccf0df058b7ebee08678f34bf07662e06f114b05e5d3e4a425f5"
+  },
+  "register/nelle_latchford": {
+    "sha256": "8cb3ed72947c39cbfd7eeb4c0067609ecae967a8c9ca2b4a131806d6a506fc28",
+    "portrait": "site/factions/pelt_court/nelle_latchford.png",
+    "portraitSha256": "cb0d132107fb0a499d3a41ee29919d3fb39e26aa021fe849c4184ea889a36e24",
+    "silhouette": "One long ear folds above the brown face. Both paws curl over the kettle handle.",
+    "rear": "Long folds of the veil contrast with the ragged hem of the rose gown.",
+    "views": {
+      "study": "78d729f349751748b982b005d91d751884bfea35b8e67fb56b409fa54d8b6fc6",
+      "side": "4568a9c54d4af78fc52d25297c4aaf04d79c58f69ce55f0a0181a8ec2e44c7e6",
+      "rear": "0b524f2efddeb53d56f95f9d6d8d98ffb698cc184d4efdc6d69090c00ed91f83",
+      "combat": "cd0a4e836971fa71dd785bbd1aa7117909d1d727d93b10823a8b75a8ea09fa61"
+    },
+    "sheetSha256": "9491c475e945231a1e0c8291a40637c32483002cc86070c81700afe020618e03"
   }
 }

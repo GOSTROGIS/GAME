@@ -144,6 +144,8 @@ test('register citizens, rolling companions and trained bosses use separate grow
     }
   }
   assert(hasBeastVariants('register/ferry_pike'));
+  assert(!hasBeastVariants('register/ferran_wheal'));
+  assert(!hasBeastVariants('register/nelle_latchford'));
   assert.equal(battleStats('register/vellum_wolf').anatomy.form,'vellum');
   assert(hasBeastVariants('register/vellum_wolf'));
   assert.equal(battleStats('register/esh_of_the_last_amen',{tier:4}).level,41);

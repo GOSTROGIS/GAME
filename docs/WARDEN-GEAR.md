@@ -442,6 +442,18 @@ Ansa found a loose fold in the advocate’s fan. The seal on it still waits for 
 
 ![Esh of the Last Amen in both sets from the front and back, attacking and moving](esh-gear.jpg)
 
+### [Ferran Wheal](https://gostrogis.github.io/GAME/fight/?player=ferran_wheal&opponent=knucklelatch)
+
+Ferran hollowed the axle to hide the marriage leaves. When the cart rolled downhill the two rings inside it began to sing. Collars, rims and pins add 14 health and 4 damage at 14 load. Leaves, hubs and oil squares weigh 46.
+
+![Ferran Wheal in both sets from the front and back, attacking and moving](ferran-gear.jpg)
+
+### [Nelle Latchford](https://gostrogis.github.io/GAME/fight/?player=nelle_latchford&opponent=knucklelatch)
+
+The hospice kept Nelle’s stove. She brought the kettle and a cup for each name the roll had lost. Ribbons, cups and lace add 15 health and 4 damage at 14 load. Rings, tiles and charms weigh 46.
+
+![Nelle Latchford in both sets from the front and back, attacking and moving](nelle-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

@@ -612,6 +612,16 @@ export const legacyProfiles={
     move:[43, 2.44, 0, 3.22, 'Watch the scroll. Step aside as the paper unrolls toward you.', .56],
     recovery:1.08
   },
+  ferran_wheal:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Ferran Wheal',region:'The Graven Road',
+    move:[44, 2.53, 0, 2.19, 'Ferran tips the oil bottle. Leave the splash before the marriage leaves rise in a ring.', .53],
+    recovery:1.04
+  },
+  nelle_latchford:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Nelle Latchford',region:'Hearthmere',
+    move:[47, 1.70, 0, 2.16, 'Watch the kettle swing back. Step out of reach as the handle turns.', .57],
+    recovery:1.04
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

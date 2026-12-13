@@ -620,6 +620,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-vellum-wolf.jpg) · [Player views](yard-vellum-wolf-players.jpg)
 
+## A marriage on the road
+
+[Ferran Wheal](animation/ferran-wheal.gif) · Leave the splash before the marriage leaves rise on frame 44.
+
+[Nelle Latchford](animation/nelle-latchford.gif) · Step clear as the kettle handle turns on frame 47.
+
+[Impact frames](yard-ferran-wheal.jpg) · [Player views](yard-ferran-wheal-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

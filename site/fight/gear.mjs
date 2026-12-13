@@ -1060,6 +1060,40 @@ export const fittings=new Map([
       {id:'plea',name:'Closed pleas',hp:5,damage:6,speed:-0.122,weight:12}
     ]}
   ]}],
+  ['ferran_wheal',{name:'Ferran Wheal',file:'ferran-gear.glb',center:[0,1.569,.151],span:2.101,slots:[
+    {key:'head',label:'Horns',items:[
+      {id:'bare',name:'Horn boss'},
+      {id:'brass',name:'Axle collars',hp:4,speed:0.126,weight:3},
+      {id:'leaf',name:'Marriage leaves',hp:12,damage:1,speed:-0.087,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Smith’s apron'},
+      {id:'oak',name:'Wheel rims',hp:8,damage:1,speed:0.132,weight:7},
+      {id:'hub',name:'Hollow hubs',hp:23,damage:2,speed:-0.188,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Leather cuffs'},
+      {id:'pin',name:'Axle pins',hp:2,damage:3,speed:0.055,weight:4},
+      {id:'oil',name:'Oil squares',hp:5,damage:6,speed:-0.139,weight:12}
+    ]}
+  ]}],
+  ['nelle_latchford',{name:'Nelle Latchford',file:'nelle-gear.glb',center:[0,1.632,.097],span:2.009,slots:[
+    {key:'head',label:'Ears',items:[
+      {id:'bare',name:'Pale ears'},
+      {id:'ribbon',name:'Rose ribbons',hp:5,damage:1,speed:0.122,weight:4},
+      {id:'ring',name:'Wedding rings',hp:11,damage:2,speed:-0.079,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Rose dress'},
+      {id:'cup',name:'Tea cups',hp:8,speed:0.135,weight:7},
+      {id:'stove',name:'Stove tiles',hp:23,damage:1,speed:-0.181,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Cuffs'},
+      {id:'lace',name:'Kitchen lace',hp:2,damage:3,speed:0.053,weight:3},
+      {id:'kettle',name:'Kettle charms',hp:6,damage:6,speed:-0.135,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

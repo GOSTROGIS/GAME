@@ -1036,3 +1036,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Vellum Wolf](../../../docs/animation/vellum-wolf.gif) | vellumwolf.py | Head and Jaw |
 | [Esh of the Last Amen](../../../docs/animation/esh-of-the-last-amen.gif) | esh.py | Head and Scroll |
+
+### A marriage on the road
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Ferran Wheal](../../../docs/animation/ferran-wheal.gif) | ferran.py | Head and Grip.-1 |
+| [Nelle Latchford](../../../docs/animation/nelle-latchford.gif) | nelle.py | Head and Kettle |

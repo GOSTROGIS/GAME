@@ -7315,6 +7315,28 @@
         "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
         "timestamp": 1797189606
       }
+    },
+    "register/ferran_wheal": {
+      "model": "work/actor-drafts/register/ferran_wheal/courtyard/model.glb",
+      "sha256": "890f948cfc9c6aa3f721a1d62390336c1b9cf6812b3b8be42cbae1e1287329ec",
+      "bytes": 9805464,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
+    },
+    "register/nelle_latchford": {
+      "model": "work/actor-drafts/register/nelle_latchford/courtyard/model.glb",
+      "sha256": "8cb3ed72947c39cbfd7eeb4c0067609ecae967a8c9ca2b4a131806d6a506fc28",
+      "bytes": 10131632,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a3266ba0b113553a7e8c3b74b933e323fa895685",
+        "timestamp": 1797189606
+      }
     }
   }
 }
