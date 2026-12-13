@@ -90,6 +90,9 @@ label[for=opponent]{color:#e3b183}
 #routes button[aria-pressed=true]{box-shadow:inset 0 -2px #e2ba75;background:linear-gradient(transparent,#d9a45613);color:#ffe0a0}
 #routes button[aria-pressed=true]::after{content:"";position:absolute;bottom:-4px;left:calc(50% - 4px);width:8px;height:8px;transform:rotate(45deg);background:#e2ba75}
 #trail{display:grid;grid-template-columns:minmax(180px,1fr) 2.4fr auto;align-items:center;gap:1.8rem;padding:1rem 1.2rem;background:linear-gradient(110deg,var(--wash),transparent);border-bottom:1px solid #43463f}
+body[data-route=missing-rest]{--wash:#281c37;--glow:#81f7fa}
+body[data-route=missing-rest] #cue{white-space:pre-line;background:#111322dc;padding:.2em .5em;border-left:2px solid var(--glow)}
+body[data-route=missing-rest] #cue:empty{display:none}
 body[data-route=third-knot]{--wash:#102d40;--glow:#9deaff}
 body[data-route=reed-tithe]{--wash:#1a3531;--glow:#a2dbc3}
 body[data-route=silent-index]{--wash:#272838;--glow:#c2cdfa}
@@ -107,6 +110,7 @@ body:not([data-route=""]) #stage[data-phase=ready]~#banner{padding:10px 15px;bot
 body:not([data-route=""]) #stage[data-phase=ready]~#banner :is(.kicker,h2){display:none}
 body:not([data-route=""]) #stage[data-phase=ready]~#banner p{margin:0 0 7px;font-size:.92rem}
 @media(max-width:760px){
+ #routes{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}
  #routes button{font-size:clamp(.75rem,3.5vw,.85rem);padding-inline:.12em}
  #trail{padding:10px 4px;grid-template-columns:1fr auto;gap:6px}
  #trail h2{font-size:1.09rem}

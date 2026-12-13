@@ -1,6 +1,7 @@
 import * as T from 'three';
 
 const places={
+  'missing-rest':{slate:0x786c87,sky:0x18132c,glow:0x59f5fe,edge:0x3c2e46},
   'third-knot':{slate:0x688898,sky:0x102532,glow:0x9aefff,edge:0x304453},
   'reed-tithe':{slate:0x668f78,sky:0x152c29,glow:0xa9e4b3,edge:0x304436},
   'silent-index':{slate:0x9299b1,sky:0x1b1e30,glow:0xbcbcff,edge:0x38394b},
@@ -32,7 +33,57 @@ function build(id){
     }
     for(let i=-5;i<=5;i++)bar(stone,side*5,.01,i*.59,.29,.05,.57);
   }
-  if(coast){
+  if(id==='missing-rest'){
+    // The six brass cradles share a central pane. Its crack divides the two
+    // colours of Nyx’s signal. Keep the light sources beyond the playfield.
+    for(const side of [-1,1]){
+      const color=side<0?palette.glow:0xff458f;
+      const enamel=side<0?0x0d4352:0x54203a;
+      for(let n=1;n<=3;n++){
+        const x=1.48*n*side,z=-4.11+.069*n*n,h=1.92-.15*n;
+        bar(stone,x,h/2,z,1.14,h,.38);
+        bar(0x151524,x,h/2,z+.193,1,h-.14,.065);
+        for(const y of [.099,h-.09]){
+          bar(0x493028,x,y,z,1.26,.173,.52);
+          bar(copper,x,y,z+.27,1.26,.048,.026);
+        }
+        for(const u of [-1,1]){
+          piece('rod',copper,x+.51*u,h/2,z+.18,.048,h,.048);
+          for(const y of [.089,.212,h-.21,h-.088])piece('rod',copper,x+.51*u,y,z+.18,.075,.069,.075);
+        }
+        // Three segments per finger. Light shows through slots in the
+        // knuckles, with a heavier angled thumb beside the brass palm.
+        bar(copper,x,.273,z+.299,.268,.182,.072);
+        bar(enamel,x,.394,z+.29,.519,.308,.078);
+        bar(copper,x,.388,z+.336,.294,.294,.045,0,0,Math.PI/4);
+        piece('rod',0x302031,x,.389,z+.362,.107,.055,.107,Math.PI/2);
+        piece('light',color,x,.389,z+.398,.082,.082,.018,0,0,Math.PI/4);
+        for(let j=0;j<5;j++){
+          const thumb=j===4;
+          const step=thumb?.096:(.193-.018*n)*(1-Math.abs(j-2)*.122);
+          const lean=side*(thumb?-.659:(1.5-j)*.131);
+          for(let k=0;k<3;k++){
+            const xx=x+side*(thumb?.278:(j-1.5)*.127)-step*(k+.5)*Math.sin(lean);
+            const yy=(thumb?.349:.523)+step*(k+.5)*Math.cos(lean);
+            bar(copper,xx,yy,z+.318,.096,step*.893,.069,0,0,lean);
+            piece('light',color,xx,yy,z+.357,.034,step*.698,.011,0,0,lean);
+          }
+        }
+      }
+      for(let i=-5;i<=5;i++){
+        const x=5.24*side,z=.59*i;
+        const h=.24+random()*.43;
+        bar(stone,x,h/2,z,.38,h,.54);
+        piece('light',color,x,h,z,.26,.045,.32,0,.4);
+      }
+      for(let i=0;i<42;i++){
+        const y=.033+i*.059,x=.123*Math.sin(.523*i)+.08*Math.cos(.27*i);
+        const span=.882-side*x;
+        bar(0x352341,x+side*span/2,y,-4.06,span,.06,.18);
+        piece('light',color,x+.059*side,y,-3.956,.03,.097,.028,0,0,.27*Math.sin(i));
+      }
+    }
+  }else if(coast){
     // Ribs of three wrecks rising through the ice, with one lit stern each.
     for(let ship=-1;ship<=1;ship++){
       const cx=ship*3.72;

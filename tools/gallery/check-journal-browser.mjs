@@ -1,3 +1,4 @@
+import {dungeons} from "../../site/fight/expeditions.mjs";
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {opponents} from '../../site/fight/encounter.mjs';
@@ -49,7 +50,8 @@ try{
       routes.add(new URL(await link.getAttribute('href')).searchParams.get('dungeon'));
     }
   }
-  assert.deepEqual([targets.size,leaders.size,routes.size],[22,registers.length,4]);
+  assert.deepEqual([targets.size,leaders.size,routes.size],[22,registers.length,dungeons.length]);
+  assert.deepEqual(routes,new Set(dungeons.map(d=>d.id)));
   assert.deepEqual(errors,[]);
   console.log(`Journal passed for all ${targets.size} regions, ${leaders.size} leaders and ${routes.size} dungeons on a 350px screen.`);
 }finally{await browser.close()}

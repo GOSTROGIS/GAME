@@ -84,7 +84,7 @@ test('practice, losses, free duels, mismatched tiers and stale attempts cannot a
   }
 });
 
-test('red hazards pause, lock on windup and resolve through the normal damage path',()=>{
+test('hazards pause, lock on windup and resolve through the normal damage path',()=>{
   const routes=createExpeditions(memory());
   for(const {id} of dungeons){
     const world=ready(routes,id);
@@ -165,4 +165,72 @@ test('Liria leaves a safe gap in the cord until the last phase',()=>{
   assert(last.remaining>world.sigils[0].remaining);
   for(let i=0;i<140;i++)tick();
   assert(world.player.hp<world.player.stats.hp);
+});
+
+test('the missing rest rewards leaving and returning, or clearing both pulses',()=>{
+  const routes=createExpeditions(memory());
+  const play=plan=>{
+    const world=ready(routes,'missing-rest');
+    const p=world.player;
+    world.phase='playing';
+    world.enemy.stats.speed=0;
+    routes.tick(world,4.1);
+    const [record,command]=world.sigils;
+    assert.deepEqual([record.signal,command.signal],['record','command']);
+    assert.equal(command.inner,record.radius);
+    assert.equal(command.delay,record.duration);
+    assert(command.duration>record.duration+1);
+    const hp=p.hp;
+    let first;
+    for(let i=0;i<155;i++){
+      // An ordinary walk, with neither guard nor invulnerability.
+      const z=i<26&&plan!=='wait'?1:i>=86&&i<112&&plan==='return'?-1:0;
+      step(world,{x:plan==='sprint'?1:0,z},1/60);
+      if(i===82){
+        first=hp-p.hp;
+        assert.deepEqual(world.sigils,[command]);
+        world.phase='paused';
+        const left=command.remaining;
+        step(world,{x:0,z:0},5);
+        assert.equal(command.remaining,left);
+        world.phase='playing';
+      }
+    }
+    assert.deepEqual(world.sigils,[]);
+    return [first,hp-p.hp-first];
+  };
+  assert.deepEqual(play('return'),[0,0]);
+  assert.deepEqual(play('sprint'),[0,0]);
+  assert.deepEqual(play('wait'),[8,0]);
+  assert.deepEqual(play('linger'),[0,8]);
+});
+
+test('the pane opens only in the expedition and its crossing notes spare the recorded centre',()=>{
+  const routes=createExpeditions(memory());
+  for(const id of ['bram_kettle','orik_senn','dravik_soot']){
+    const floor=ready(routes,'missing-rest');
+    assert.equal(floor.opponent,id);
+    floor.phase='won';
+    assert(routes.finish(floor));
+  }
+  const world=ready(routes,'missing-rest');
+  assert.equal(world.opponent,'nyx_vey');
+  assert.equal(world.enemy.bossPhase,1);
+  const free=encounter('nyx_vey',{tier:4});
+  assert.equal(free.enemy.bossPhase,0);
+  assert.equal(free.enemy.stats.group,'register');
+  assert.equal(free.enemy.stats.level,world.enemy.stats.level);
+  world.enemy.stats.speed=0;
+  world.phase='playing';
+  for(const [hp,count] of [[world.enemy.stats.hp/2,2],[1,4]]){
+    world.enemy.hp=hp;
+    step(world,{x:0,z:0},1/60);
+    assert.equal(world.sigils.length,count);
+    const {x,z}=world.player;
+    assert(world.sigils.every(m=>Math.hypot(x-m.x,z-m.z)>m.radius));
+    if(count===4)assert.deepEqual(world.sigils.map(s=>s.duration).sort(),[1.36,1.36,2.22,2.22]);
+    for(let i=0;i<150;i++)step(world,{x:0,z:0},1/60);
+    assert.equal(world.sigils.length,0);
+    assert.equal(world.player.hp,world.player.stats.hp);
+  }
 });

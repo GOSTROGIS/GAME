@@ -10,6 +10,7 @@ Choose any fighter and a route above the Yard. Each route has four fights. Your 
 | [The Silent Index](https://gostrogis.github.io/GAME/fight/?dungeon=silent-index) | The second bell reaches further. Wait for both rings to disappear before returning. | Abbot of Exact Words |
 | [The Second Fever](https://gostrogis.github.io/GAME/fight/?dungeon=second-fever) | Furnace grates alternate across and along the floor. Cross the line at right angles. | Vathriel |
 | [The Third Knot](https://gostrogis.github.io/GAME/fight/?dungeon=third-knot) | Three knots close in sequence along the shore. Move towards the blue lamps. | Liria Whelp |
+| [The Missing Rest](https://gostrogis.github.io/GAME/fight/?dungeon=missing-rest) | Leave the cyan disc, then step inside the pink ring or clear its outer edge. | Nyx Vey |
 
 Dolly Warmwell’s empty place leads to the Brackish Mimic in the Veil Coast, Commodore Bessie Surl in Gloamharbor and Harlowe Nitt on the Veil Coast Frontier. Back on the coast, Liria guards the cord. Below two thirds health, she ties two marks along the line between you. Stay in the gap until both ends tighten. At one third, the middle knot follows shortly afterwards. Her free duel keeps the usual training and rewards.
 
@@ -24,7 +25,7 @@ These are arena encounters. The routes share the Yard’s movement bounds. Each 
 
 ## Verify a release
 
-Run `node --test tools/gallery/test-expeditions.mjs` for all 16 fights, hazard timing, checkpoint isolation and unlocks. The two rig checks need the production worktree with its GLB files present.
+Run `node --test tools/gallery/test-expeditions.mjs` for all 20 fights, hazard timing, checkpoint isolation and unlocks. The two rig checks need the production worktree with its GLB files present.
 
 ```sh
 node tools/gallery/test-human-arts.mjs ../GAME-production/actor-production

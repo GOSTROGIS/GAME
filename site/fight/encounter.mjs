@@ -223,7 +223,8 @@ function resolveEffects(world,p,e,dt){
     seal.remaining-=dt;
     if(seal.remaining>0)return true;
     const target=seal.hostile?p:e;
-    if(distance(seal,target)<=seal.radius)
+    const d=distance(seal,target);
+    if(d<=seal.radius&&(seal.inner==null||d>seal.inner))
       connect(world,seal.hostile?e:p,target,seal.damage,'magic',true);
     return false;
   });
@@ -248,7 +249,16 @@ function pressure(world,p,e,dt){
   if(e.curseTimer>0)return;
   e.curseTimer=phase===2?5:3.6;
   const id=world.opponent;
-  if(id==='liria_whelp'){
+  if(id==='nyx_vey'){
+    // Two staves of a tune: first across the player’s path, then along it.
+    // Leave the original centre free for the return after a cyan pulse.
+    const d=distance(e,p);
+    const dx=d?(e.x-p.x)/d:1,dz=d?(e.z-p.z)/d:0;
+    for(const side of [-1,1]){
+      sealAt(world,p.x+side*dz*1.79,p.z-side*dx*1.79,.77,1.36,.47);
+      if(phase===3)sealAt(world,p.x+side*dx*1.79,p.z+side*dz*1.79,.77,2.22,.56);
+    }
+  }else if(id==='liria_whelp'){
     // The cord is measured once. Both ends tighten first, leaving a gap
     // in the middle until she ties the third knot in the last phase.
     const d=Math.max(.01,distance(e,p));

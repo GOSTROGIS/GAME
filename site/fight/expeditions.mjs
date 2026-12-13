@@ -39,6 +39,14 @@ export const dungeons=[
       ['bessie_surl','The Seventh Tide','Bessie unwinds her line. Each arm’s length gives her another breath and puts out a light on the winter shore.','Gloamharbor'],
       ['harlowe_nitt','The Inland Light','Harlowe lifts his lantern. The wrecks spell his son’s name three times. Only the oldest hull still has a keel.','Veil Coast Frontier'],
       ['liria_whelp','The Birth Cord','Liria ties a third knot. Three voices call her Mother. The middle one remembers what Dolly put in the broth.']
+    ]),
+  route('missing-rest','The Missing Rest','Cinderward',
+    'Dolly’s middle voice asks for Bram’s stew. In the hearth of the old ward, six spoons start tapping in time.',
+    'Leave the cyan disc. Once it fades, step back into the hollow or clear the pink ring.',[
+      ['bram_kettle','Supper for Seven','Bram serves six furnace hands. A seventh spoon taps against the gold tooth in his crucible.'],
+      ['orik_senn','The Cold Crucible','Orik pries the tooth free. Every new hand at the Rivet Hospice writes the same name in the ash. Vathriel.'],
+      ['dravik_soot','The Fitting Room','Dravik plays the tune he wrote for Eira. The brass fingers play it back without the pause where he leans in to kiss her.'],
+      ['nyx_vey','The Cracked Pane','Nyx is one stroke from copying the last saint’s name. Eira kisses Dravik in the missing rest. Six workers lift their own hands and close the shutter.','Mirror-Salt Waste']
     ])
 ];
 
@@ -72,9 +80,9 @@ export function createExpeditions(storage){
     const {depth,floor,clears}=state;
     // A changed selector or stale load must never credit a different encounter.
     if(world.opponent!==floor.opponent||world.enemy.stats.tier!==floor.tier)return world;
-    // The last witness guards the cord here. A free duel against her
-    // retains her ordinary register stats and awards no boss premium.
-    if(id==='third-knot'&&depth===state.dungeon.floors.length){
+    // Register leaders guard the last floor only on their own routes.
+    // Copying the boss role onto this encounter keeps free duels unchanged.
+    if((id==='third-knot'||id==='missing-rest')&&depth===state.dungeon.floors.length){
       world.enemy.bossPhase=1;
       world.enemy.stats.group='bosses';
     }
@@ -122,6 +130,17 @@ export function createExpeditions(storage){
     }
     if(id==='reed-tithe'){
       seal(x,z,1.1+.21*depth,1.9-.1*depth);
+    }else if(id==='missing-rest'){
+      // Nyx records a position in cyan, then commands the ring around it.
+      // The second mark is visible from the outset. The rest is long enough
+      // for an overloaded fighter to walk one radius back to the centre.
+      const beat=1.42-.08*depth;
+      const radius=.87+.07*depth;
+      world.sigils.push(
+        {x,z,radius,duration:beat,remaining:beat,damage,hostile:true,signal:'record'},
+        {x,z,radius:radius*8/3,inner:radius,duration:beat+1.14,remaining:beat+1.14,
+          damage,hostile:true,signal:'command',delay:beat}
+      );
     }else if(id==='third-knot'){
       // Start where the traveller stands, then pull towards open ground.
       // Space the three circles a little over one diameter apart.

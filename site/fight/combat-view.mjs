@@ -41,6 +41,32 @@ export function combatView(scene){
       glow.material.opacity=.08+.5*t*t*t;
     };
   }
+  // The centre and the band resolve independently. Keep the unlit centre
+  // open as the second pulse shrinks, matching the collision boundary.
+  function band(){
+    const root=group(),pink=0xff3388;
+    const outer=ring(root,1,.018,pink),inner=ring(root,1,.033,pink);
+    const pulse=ring(root,1,.04,pink);
+    let fill,ratio;
+    return mark=>{
+      root.visible=!!mark;
+      if(!mark)return;
+      const cut=mark.inner/mark.radius;
+      if(ratio==null||Math.abs(ratio-cut)>1e-6){
+        if(fill){root.remove(fill);fill.geometry.dispose();fill.material.dispose();}
+        fill=ring(root,1,1-cut,pink);
+        ratio=cut;
+      }
+      const t=Math.max(0,1-mark.remaining/(mark.duration-mark.delay));
+      root.position.set(mark.x,.047,mark.z);
+      root.scale.setScalar(mark.radius);
+      inner.scale.setScalar(cut);
+      pulse.scale.setScalar(1-(1-cut)*t);
+      pulse.visible=t>0;
+      inner.material.opacity=outer.material.opacity=t>0?1:.45;
+      fill.material.opacity=t>0?.12+.35*t*t:.038;
+    };
+  }
   function dart(){
     const root=group();
     const tip=mesh(root,new T.OctahedronGeometry(.12),0xffefbd);
@@ -62,6 +88,7 @@ export function combatView(scene){
     };
   }
   const shots=pool(dart),hostile=pool(()=>seal(ember)),friendly=pool(()=>seal(blue));
+  const record=pool(()=>seal(0x11e9e9)),command=pool(band);
   const ward=group();
   ring(ward,.76,.035,gold);
   ring(ward,.70,.025,gold,6);
@@ -80,7 +107,9 @@ export function combatView(scene){
   return ({player:p,enemy:e,phase,projectiles,sigils})=>{
     const active=phase==='playing'||phase==='paused';
     shots(active?projectiles:[]);
-    hostile(active?sigils.filter(m=>m.hostile):[]);
+    hostile(active?sigils.filter(m=>m.hostile&&!m.signal):[]);
+    record(active?sigils.filter(m=>m.signal==='record'):[]);
+    command(active?sigils.filter(m=>m.signal==='command'):[]);
     friendly(active?sigils.filter(m=>!m.hostile):[]);
     ward.visible=active&&(p.guarding||p.counter>0);
     ward.position.set(p.x,.04,p.z);
