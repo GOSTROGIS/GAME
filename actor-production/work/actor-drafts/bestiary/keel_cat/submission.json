@@ -1,14 +1,14 @@
 {
   "actor": "keel_cat",
   "group": "enemies",
-  "modelSha256": "4c265c3051c639974453c15d35144c92ca6050b76085c85e60dd7e16b52420ce",
+  "modelSha256": "d99002fc88ff2263d85efebc53b2d18b7e5ee3c5ecbb4706f4554c8d35e7bf69",
   "portraitSha256": "be53da0af9beec40733bbcc530f4c394b02d3abffffed329dc261dec248be8b9",
   "views": {
-    "front": "2df134bdebeb2eb81953ddff49a6103f8c8c2e2dfc46d673729414595ffe5312",
-    "side": "e85b4a277f6d68af09f95cd5023e57d66fbed26569be73f878fa4068e95eaf3e",
-    "rear": "aefdf427b187f255fe7c3c60473ce545241698e7cf93d81e5c339cd8bc6dea23",
-    "combat": "141a2c2e3f46e61b15b308b87e403fe2d80955b5979ca46c6c0de57f9b20c0ce"
+    "front": "74d7aaaf447f1e11ff5bcc686e059bf991bcee6e21fa4a4d09cac1174b889460",
+    "side": "e12f0a9962326d0a4d78ed5f8c0c5cf7fdeae82e0d3926e24dbbb5c34f0f260e",
+    "rear": "d7b2d9f0801e1358b61457ebd2b118966eda09bdf9e56c138fcdd67ba0d9cee0",
+    "combat": "4c1a4294c92c091298bf385ea14e14f1a044f5de7cf871f374013917de7d979e"
   },
-  "reviewSha256": "2aaa6a583ccd359b9cf7393caef4d7ffc55ebc9e2469811a224e918ab345dd0b",
-  "webglSha256": "b74fb3a638e26e3260b947c8fbaec8fb2a1e129a0cd86ad103738c545525feca"
+  "reviewSha256": "504c6d8b2bd977593b831ab72f75097d0b4ae53ec14b2ea42ea9350fed55a7a5",
+  "webglSha256": "cfb5c7f61c34fed8e8f90bd3e179dd679afcd915319e894a609ce4b49e2ff406"
 }
