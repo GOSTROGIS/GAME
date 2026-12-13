@@ -24,14 +24,14 @@
       }
     },
     "origins/grave_tithe_runner": {
-      "model": "work/actor-drafts/origins/grave_tithe_runner/grave-tithe-runner-authored.glb",
-      "sha256": "def51f8bf58f5bdf3d8369466710a49080c0a05c954d0a8d9f8c064dea18e7ee",
-      "bytes": 4368532,
+      "model": "work/actor-drafts/origins/grave_tithe_runner/courtyard/model.glb",
+      "sha256": "34e0921042edd21c7758bbc3728bc68a03e3d1f8d61cc54bcfb1729d522a4325",
+      "bytes": 11137800,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "commit": "57624471f2ab2fe42d4b926b8b63404b6091515c",
+        "timestamp": 1797132423
       }
     },
     "origins/mire_physicker": {
@@ -57,14 +57,14 @@
       }
     },
     "origins/cinder_mason": {
-      "model": "work/actor-drafts/origins/cinder_mason/cinder-mason-authored.glb",
-      "sha256": "5f015d297fdf86b64ee851bd69034d859c6214ed4fcffab743662066b1b97b55",
-      "bytes": 5850664,
+      "model": "work/actor-drafts/origins/cinder_mason/courtyard/model.glb",
+      "sha256": "dae27f26f9eece83abd8609229904f50604b748985654ef3792d4633f18e6949",
+      "bytes": 7824400,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "57624471f2ab2fe42d4b926b8b63404b6091515c",
+        "timestamp": 1797132423
       }
     },
     "origins/starved_seer": {
@@ -5867,15 +5867,14 @@
     },
     "cast/yara_speargrass": {
       "model": "work/actor-drafts/cast/yara_speargrass/yara-speargrass.glb",
-      "bytes": 8973896,
-      "sha256": "3993220c351ea274490c0a9b5918a31df7c15dec06662c30e7b8431671ce5c21",
+      "bytes": 9289480,
+      "sha256": "997f3ec20ad40cc7142f1be61828bf30b60a374eb6f539257ebbc422af451997",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6",
-        "timestamp": 1797104740
-      },
-      "archiveRevision": "f0fa21bfc872a7d0caa0726d1223fb813bb1daf6"
+        "commit": "57624471f2ab2fe42d4b926b8b63404b6091515c",
+        "timestamp": 1797132423
+      }
     },
     "cast/dov_hearn": {
       "model": "work/actor-drafts/cast/dov_hearn/dov-hearn.glb",

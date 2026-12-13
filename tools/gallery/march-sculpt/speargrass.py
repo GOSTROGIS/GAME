@@ -471,12 +471,12 @@ with tempfile.TemporaryDirectory() as tmp:
         -0.155,
         1,
         False,
-        0.564,
-        0.00413,
+        0.543,
+        0.00368,
         landmarks=coords,
     )
 for name, rgb, rough in [
-    ("Warm sclera", (0.306, 0.204, 0.158), 0.72),
+    ("Warm sclera", (0.193, 0.145, 0.119), 0.72),
     ("Hazel", (0.046, 0.024, 0.013), 0.47),
     ("Lid rose", (0.237, 0.099, 0.059), 0.804),
     ("Shadowed sienna", (0.23, 0.094, 0.046), 0.879),
@@ -1558,8 +1558,33 @@ for side in (-1, 1):
     sphere(w, (0.034, 0.037, 0.033), glove, 14)
     rows = digits[side]
     palm = w.lerp(rows[2][0], 0.606)
-    sphere(palm, (0.049, 0.043, 0.047), glove, 17)
+    # Follow the rise from the gauntlet to the four knuckles with a
+    # continuous worn hide patch instead of a ball between the digits.
+    ridge = (rows[1][0] + rows[4][0]) * 0.5
+    palm_axis = (ridge - w).normalized()
+    normal = palm_axis.cross(rows[1][0] - rows[4][0]).normalized()
+    span = normal.cross(palm_axis)
+
+    def gauntlet(t, v):
+        q = tau * t
+        width = 0.03 + 0.016 * ease(v * 1.5) - 0.005 * v**4
+        depth = (
+            0.029
+            + 0.005 * sin(pi * v)
+            - 0.016 * v**3
+            + 0.0017 * sin(10 * q + 5 * v) * sin(pi * v)
+        )
+        return w.lerp(ridge, v) + normal * depth * sin(q) + span * width * cos(q)
+
+    b.grid("Grafting glove", gauntlet, 38, 17, glove)
+    for edge in (0.024, 0.493):
+        tube(lambda t: gauntlet(edge + 0.008 * sin(6 * t), t), 0.0018, worn, 17)
+    for i in range(14):
+        tube(
+            lambda t: gauntlet((i + 0.57 * t) / 14, 0.323 + 0.029 * t), 0.00123, hemp, 5
+        )
     for j, path in enumerate(rows):
+        b.bone = "Hand" + s
         knuckle = path[0]
         tube(lambda t: w.lerp(knuckle, t), 0.018 if j else 0.021, glove, 9)
         if j:
@@ -1669,6 +1694,54 @@ stem(grip + axis * 0.111, axis * 0.203, 0.036, True)
 for side in (-1, 1):
     p = grip + axis * 0.108 + right0 * side * 0.044
     stem(p, axis * (0.14 - 0.018 * side) + right0 * 0.039 * side, 0.024, False)
+# A young flattened paddle at the outer graft. Its axis angles away
+# from the ten opening petals, with a low scar at the graft union.
+root = grip + axis * 0.186 + right0 * 0.069 - across * 0.006
+rise = (right0 * 0.857 + axis * 0.524 - across * 0.182).normalized()
+span = rise.cross(across).normalized()
+normal = rise.cross(span)
+glaucous = material("Young pad", (0.143, 0.201, 0.067))
+cork = material("Cork scar", (0.233, 0.136, 0.057))
+
+
+def paddle(t, v):
+    q = tau * t
+    wave = sin(pi * v) ** 0.57 if 0 < v < 1 else 0
+    width = 0.031 * wave * (0.71 + 0.511 * v + 0.036 * cos(18 * v))
+    thickness = 0.0134 * wave * (1 + 0.046 * cos(9 * q + v * 3))
+    return (
+        root
+        + rise * (0.091 * v)
+        + span * (width * cos(q) + 0.006 * sin(v * pi))
+        + normal * (thickness * sin(q) + 0.009 * v * v)
+    )
+
+
+b.grid("New growth", paddle, 38, 25, glaucous)
+for t in (0, 0.5):
+    tube(
+        lambda v: paddle(t, 0.119 + 0.796 * v),
+        lambda v: 0.00121 * sin(pi * v),
+        olive,
+        21,
+    )
+for j in range(9):
+    q = j / 9
+    for k in range(3):
+        v = 0.281 + 0.239 * k + 0.062 * (j % 2)
+        p = paddle(q, v)
+        radial = (span * cos(tau * q) + normal * sin(tau * q)).normalized()
+        sphere(p, (0.00228,) * 3, tip if k else cork, 7)
+        for i in (-1, 1):
+            tip_dir = (
+                radial * (0.007 + 0.0022 * sin(j * 2 + k))
+                + rise * (0.006 + 0.002 * i)
+                + span * 0.0042 * i
+            )
+            tube(
+                lambda t: p + tip_dir * t, lambda t: 0.00091 * (1 - 0.98 * t), straw, 5
+            )
+tube(lambda t: paddle(t, 0.222), 0.00143, cork, 31)
 sphere(flower, (0.024, 0.024, 0.021), anther, 11)
 for i in range(11):
     d = right0 * cos(i * 7) + across * sin(i * 7)

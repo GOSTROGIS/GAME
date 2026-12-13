@@ -516,6 +516,40 @@ export const fittings=new Map([
       {id:'dial',name:'Pressure dials',hp:5,damage:6,speed:-0.13,weight:12}
     ]}
   ]}],
+  ['grave_tithe_runner',{name:'Grave-Tithe Runner',file:'runner-gear.glb',center:[0,1.628,.099],span:1.67,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Short hair'},
+      {id:'wax',name:'Seal braid',hp:4,damage:1,speed:0.137,weight:4},
+      {id:'writ',name:'Red crown',hp:11,damage:2,speed:-0.083,weight:10}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Travelling coat'},
+      {id:'passes',name:'Grave passes',hp:9,speed:0.117,weight:7},
+      {id:'press',name:'Seal presses',hp:22,damage:1,speed:-0.187,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Sleeves'},
+      {id:'letters',name:'Tiny letters',hp:2,damage:3,speed:0.062,weight:3},
+      {id:'urn',name:'Reliquaries',hp:5,damage:6,speed:-0.119,weight:13}
+    ]}
+  ]}],
+  ['cinder_mason',{name:'Cinder Mason',file:'mason-gear.glb',center:[0,1.637,.084],span:1.737,yaw:-Math.PI*14/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Shaved head'},
+      {id:'slag',name:'Coal studs',hp:6,speed:0.102,weight:4},
+      {id:'brick',name:'Arch crown',hp:12,damage:2,speed:-0.092,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Work coat'},
+      {id:'shingle',name:'Slate strips',hp:9,damage:1,speed:0.121,weight:7},
+      {id:'vault',name:'Brick vaults',hp:24,damage:1,speed:-0.19,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Bare cuffs'},
+      {id:'pit',name:'Marking chalk',hp:2,damage:3,speed:0.048,weight:3},
+      {id:'brazier',name:'Braziers',hp:5,damage:6,speed:-0.128,weight:12}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

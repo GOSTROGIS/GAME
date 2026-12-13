@@ -2969,7 +2969,7 @@
       "Yield": 65
     }
   },
-  "3993220c351ea274490c0a9b5918a31df7c15dec06662c30e7b8431671ce5c21": {
+  "997f3ec20ad40cc7142f1be61828bf30b60a374eb6f539257ebbc422af451997": {
     "key": "cast/yara_speargrass",
     "frames": {
       "Idle": 121,
@@ -3013,6 +3013,17 @@
       "Yield": 63
     }
   },
+  "dae27f26f9eece83abd8609229904f50604b748985654ef3792d4633f18e6949": {
+    "key": "origins/cinder_mason",
+    "frames": {
+      "Idle": 106,
+      "Move": 42,
+      "Attack": 72,
+      "Hit": 24,
+      "Victory": 90,
+      "Yield": 74
+    }
+  },
   "d080695fe004c21938e1fde488fb4b949635da93fcd54a645c84c6dc1c0d2cb9": {
     "key": "origins/gloamfarer",
     "frames": {
@@ -3022,6 +3033,17 @@
       "Hit": 20,
       "Victory": 86,
       "Yield": 62
+    }
+  },
+  "34e0921042edd21c7758bbc3728bc68a03e3d1f8d61cc54bcfb1729d522a4325": {
+    "key": "origins/grave_tithe_runner",
+    "frames": {
+      "Idle": 84,
+      "Move": 32,
+      "Attack": 66,
+      "Hit": 19,
+      "Victory": 80,
+      "Yield": 61
     }
   },
   "583d2751d74a1ded979887e70bb77098187f52127b1c465690ceae6c4fafa59f": {

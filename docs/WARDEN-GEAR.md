@@ -250,6 +250,18 @@ Leechwort, tied herbs and doses add 17 health and 4 damage at 14 load. The conde
 
 ![Mire Physicker in both sets from the front and back, attacking and moving](physicker-gear.jpg)
 
+### [Grave-Tithe Runner](https://gostrogis.github.io/GAME/fight/?player=grave_tithe_runner&opponent=knucklelatch)
+
+The braid, passes and letters add 15 health and 4 damage at 14 load. The red crown, presses and reliquaries weigh 46. Each little letter carries a wax seal.
+
+![Grave-Tithe Runner in both sets from the front and back, attacking and moving](runner-gear.jpg)
+
+### [Cinder Mason](https://gostrogis.github.io/GAME/fight/?player=cinder_mason&opponent=knucklelatch)
+
+Coal studs, slate strips and marking chalk add 17 health and 4 damage at 14 load. The arch crown, brick vaults and wrist braziers weigh 46.
+
+![Cinder Mason in both sets from the front and back, attacking and moving](mason-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

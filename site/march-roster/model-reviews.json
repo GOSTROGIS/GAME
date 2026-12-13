@@ -1729,17 +1729,17 @@
     "sheetSha256": "2d63cf2599163ca6846ee132de5050c65244e67040f14bf5996ccf1e6816c98b"
   },
   "cast/yara_speargrass": {
-    "sha256": "3993220c351ea274490c0a9b5918a31df7c15dec06662c30e7b8431671ce5c21",
+    "sha256": "997f3ec20ad40cc7142f1be61828bf30b60a374eb6f539257ebbc422af451997",
     "portraitSha256": "e47867409d4a0e080d36beaabdeb0e4a81c02079022ec2980343a5847d45f6d1",
-    "silhouette": "Both hands lift the cactus. A coral flower unfolds and pollen spirals forward on 37.",
-    "rear": "The braid follows the turn with a delay while both hands keep their spacing.",
+    "silhouette": "The smaller pad branches away from the orange flowers above the basket.",
+    "rear": "The new graft and its needles stand clear of the petals.",
     "views": {
-      "study": "ce6bd74f69a5218b82ec466c94813d7c4c2156b6398e960913b0d9185e597149",
-      "side": "ce03cdf9d93b46699179b1a2112eb36dfea57dcd2870afffcb145e1e6d09138e",
-      "rear": "4e52cc824da7aa5fb192f19e1bc3f8dc4222be66a4c8b2747f10307a3c6fea96",
-      "combat": "921ef85b84e5cd0f89d8457cc21228d3ca034e11d5b003342d85cd63e4c25d4e"
+      "study": "dd6a3674720ed8dc874f283dcf94422813e7858409b4205fc150e25de2eaace2",
+      "side": "b4cb3a39162cc47983c91945588a810f2da2be5bc5b4022c83f4af1d176c2826",
+      "rear": "7b2910b37761c9207991edc5ee0bc8c20fb172e31d23c2f28a9f9b0c440fab88",
+      "combat": "66c95ef4ed0ce7232ee445256c89ec2591b89ab1d8fab0d2ea4b3e3e859f5bab"
     },
-    "sheetSha256": "0e89482c01f8321ab4e005fdeed03156a3da40ac5981721c7609715adfa394b1"
+    "sheetSha256": "f29163c09bba2b141ea5ee97721d72cf1cf00110e563d82b003b9284b11bccff"
   },
   "cast/dov_hearn": {
     "sha256": "fcd9b689c77c97b0af08f6bbaa22d84b7af7704241fe0fb13e66a61b7bb6a90c",

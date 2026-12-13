@@ -1146,5 +1146,33 @@
       "combat": "1c95c438bc252153add5554a87c70f39de76030c8c838e8e81b5725c929e03f7"
     },
     "sheetSha256": "cb80e47057d04f0e6f4ad148ff3ab3dd91565d0ed0c623fe7694e91a16703941"
+  },
+  "origins/grave_tithe_runner": {
+    "sha256": "34e0921042edd21c7758bbc3728bc68a03e3d1f8d61cc54bcfb1729d522a4325",
+    "portrait": "assets/characters/grave-tithe-runner-v2.png",
+    "portraitSha256": "5a5adc892cee507d202af714bd791c06d21acbb60ccea0278b50fdbf396cb400",
+    "silhouette": "Two sealed notes under the crossed straps and a wax pendant on the hook",
+    "rear": "Crossed harness above a divided hem and wrappings around both wrists",
+    "views": {
+      "study": "907985ddfba5d7f5c47383e821cd567b16c444212a3838ca60a118109a982082",
+      "side": "f251dffe1110b6ca62362142abf74d57bcb45efa93eac888efd557c17826c4f2",
+      "rear": "445dc3b84d8e8ccff45192b5d41ab16a3487b2d4f372f0d26d3a7f120b788dca",
+      "combat": "ec07cda9368457d6336d874fda492da3324c9cd32d507a6e122db0a1a7dbb7db"
+    },
+    "sheetSha256": "2d30ae5e25b7976d3d13179afb85b0be7a7ee1b3b1dea5af800bafd59b338738"
+  },
+  "origins/cinder_mason": {
+    "sha256": "dae27f26f9eece83abd8609229904f50604b748985654ef3792d4633f18e6949",
+    "portrait": "assets/characters/cinder-mason-v2.png",
+    "portraitSha256": "b20b52dbd878368086acc56410211144b75083013f82cbf69cc9a7fabf32ccf0",
+    "silhouette": "Ash on the brow, scored leather apron and a coiled line at the hip",
+    "rear": "Diagonal strap on worn shoulders and the mallet lowered by his side",
+    "views": {
+      "study": "3d9ed69b2d9067fe4b9e34f7a79d6c09d30016cb198d3c5f6028f0bff6dc7f2e",
+      "side": "559da80d43e8675ebf3559db8cb48abfc7e4f1e8192c005535d7ad28b55d38cd",
+      "rear": "dbd327d3e2df71e9b72ca8941f4d0fdd132a150e6b90650009c094bb74cbf3e8",
+      "combat": "cee3d549102b2407113c6b59bf140d3373531d72485e3bafcb6c7c8746f6517c"
+    },
+    "sheetSha256": "ad75b44a639ae611d1f06dd9af867bde2b7100caa43e4c57db0e5e8061373c3c"
   }
 }

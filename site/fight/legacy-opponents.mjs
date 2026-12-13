@@ -377,6 +377,16 @@ export const legacyProfiles={
     move:[48, 2.83, 14, 2.33, 'The copper pack rises. Leave the circle before the green drop bursts.', {radius:.64,engage:2.19}],
     recovery:.91
   },
+  grave_tithe_runner:{
+    group:'origins',catalog:'origins',name:'Grave-Tithe Runner',
+    move:[33, 1.99, 0, 2.21, 'The red seal lifts. Sidestep the hooked writ.', .47],
+    recovery:.78
+  },
+  cinder_mason:{
+    group:'origins',catalog:'origins',name:'Cinder Mason',
+    move:[43, 2.01, -14, 2.31, 'A short tap sounds overhead. Step aside before the next blow.', .41],
+    recovery:.78
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

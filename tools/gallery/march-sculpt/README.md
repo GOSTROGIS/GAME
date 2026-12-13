@@ -882,3 +882,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Gloamfarer](../../../docs/animation/gloamfarer.gif) | gloamfarer.py | Head and Hilt |
 | [Mire Physicker](../../../docs/animation/mire-physicker.gif) | physicker.py | Head and Carrier |
+
+### A seal in the ash
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Grave Tithe Runner](../../../docs/animation/grave-tithe-runner.gif) | titherunner.py | Head and Seal |
+| [Cinder Mason](../../../docs/animation/cinder-mason.gif) | mason.py | Head and Mallet |

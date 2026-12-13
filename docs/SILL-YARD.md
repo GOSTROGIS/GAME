@@ -444,6 +444,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-gloamfarer.jpg) · [Player views](yard-gloamfarer-players.jpg)
 
+## A seal in the ash
+
+[Grave Tithe Runner](animation/grave-tithe-runner.gif) · When the seal lifts away from the writ, sidestep the hook before frame 33.
+
+[Cinder Mason](animation/cinder-mason.gif) · A short tap overhead gives the measure of the next blow. Step off its line before frame 43.
+
+[Impact frames](yard-grave-tithe-runner.jpg) · [Player views](yard-grave-tithe-runner-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
