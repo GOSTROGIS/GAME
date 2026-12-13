@@ -1,14 +1,14 @@
 {
   "actor": "ditchfold_creeper",
   "group": "enemies",
-  "modelSha256": "cb6dfab6b81b68c56111de2e11925b798c7b4534d4b8d7a31ebc74b2aad59a33",
+  "modelSha256": "5203384b79f79421f300421e136fac2a05e7a45ea14057c49ced7556c131b382",
   "portraitSha256": "4ca5a79833fadde8bbd3a68065968e7f3ce9d911b981ec37e738741bbc5ebe8b",
   "views": {
-    "front": "d338f3f2c7fe3f0e095cc83f757980fa0ef6dfd641b0a310fa3f10d3af554871",
-    "side": "714a357626066f1ad4c6f955dc823b57bbb6ac51bd35ba96a8b42eff2b9af481",
-    "rear": "dcffcbfe3b01494aabe911c7a0c77556429a3b3c4a4040a174ed9b152c5aa2a5",
-    "combat": "86aab8ffa0ad80dbc09254acc82e97a18b378ffc3c998f529797760d3b3777a0"
+    "front": "531d153fc075784b4eafa2e50d103acac6d004268a3edf181d85298306a7cd9a",
+    "side": "4902e8dd3adea16f9e2278ee5d1ca09e02d07c0c560b567ef9ddc98f35ed085e",
+    "rear": "e461349581b74756f318087cf43bb42ea9ac27fc6b997c163b075dafa7374414",
+    "combat": "97b033e843f732b1630ae721b78311a2e0a369f715ac1c4b642758953f64ebb6"
   },
-  "reviewSha256": "e657d5e51eecd0c4bdceb255a089c4bf5dd227b24ce79a7bfc2ec07a1e1d81f2",
-  "webglSha256": "6422e966f9e04297f5720e1fdfdbe5ad673ec14e2502fb6fb9414fc2dc5d4817"
+  "reviewSha256": "4c0c601ab90ed32bd84bd12f15aa5f29dc60dbb0b91e0e453fcde9c3c960fca3",
+  "webglSha256": "6d521ecc2d0d899d9c004b237ac956cd27719b3657191583beaf58f7195ae6d2"
 }
