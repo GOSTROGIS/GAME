@@ -1,0 +1,13 @@
+{
+  "sha256": "27e69c15b3df422c2d945c59725e1b557e99f4179f5545fb190b57583d07da0b",
+  "portrait": "site/factions/pelt_court/joric_loam.png",
+  "portraitSha256": "e946371492e754247bd493e0bf7a070e41360bb75be22a475542d42aa1091fbf",
+  "silhouette": "A pale eye shines under the hood. The two hands frame the knotted sash and folded brush.",
+  "rear": "The slate feathers overlap the collar and part around the trailing coat.",
+  "views": {
+    "study": "0e3ca26a22c55a61e9aa59ae8764b1f8a8ae403368d5f1bc1c8aff6413d6681d",
+    "side": "3141fca4c9901af71985d3378d04dbf35e4bc4001e53e117671c2a45b160bc2c",
+    "rear": "288714dc0438954205749f7bb980498d2a96b6b8de10533841526095b20cf571",
+    "combat": "9825b8140f330d9cbed69a64dcd3e0919816a01a17bfd51849709e85761146d6"
+  }
+}

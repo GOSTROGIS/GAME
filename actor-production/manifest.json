@@ -46609,6 +46609,42 @@
     "work/actor-drafts/cast/mera_bolt/courtyard/submission.json": {
       "bytes": 750,
       "sha256": "33dc198ffa3241660d2c09510df4ab49ca50ffab40cff2045a48fc39f38ecf45"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/model.glb": {
+      "bytes": 10893540,
+      "sha256": "27e69c15b3df422c2d945c59725e1b557e99f4179f5545fb190b57583d07da0b"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/review.json": {
+      "bytes": 286,
+      "sha256": "9542bf7fac328437f0334bd3d69fabcbc228da640a257cb3655dd09a2f8e8209"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/webgl.json": {
+      "bytes": 312,
+      "sha256": "56e6b5ef3d8f8d5ba9525336cf71a37a84718c585de04950a822182c0d99ab32"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/clips.json": {
+      "bytes": 755,
+      "sha256": "c3c6447485ce8784ae70246f7282b4a9a72488e9e7ca6da85268769873dfe9b1"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/front.webp": {
+      "bytes": 65164,
+      "sha256": "0e3ca26a22c55a61e9aa59ae8764b1f8a8ae403368d5f1bc1c8aff6413d6681d"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/side.webp": {
+      "bytes": 58298,
+      "sha256": "3141fca4c9901af71985d3378d04dbf35e4bc4001e53e117671c2a45b160bc2c"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/rear.webp": {
+      "bytes": 55620,
+      "sha256": "288714dc0438954205749f7bb980498d2a96b6b8de10533841526095b20cf571"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/combat.webp": {
+      "bytes": 63990,
+      "sha256": "9825b8140f330d9cbed69a64dcd3e0919816a01a17bfd51849709e85761146d6"
+    },
+    "work/actor-drafts/register/joric_loam/courtyard/submission.json": {
+      "bytes": 762,
+      "sha256": "7e7c752df592e90a550424bf1d3f5ca5cf1bf43cfe8c54fbcfd2dbb0af6b8ce5"
     }
   }
 }
