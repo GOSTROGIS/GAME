@@ -1,0 +1,50 @@
+{
+  "sha256": "cfdaf1bb731373453824ef6525bbf920da7be4a8abce1a4a20b49d6883f754ed",
+  "joint": "Scroll",
+  "stats": {
+    "Attack": [
+      13822,
+      14904,
+      13198,
+      10761
+    ],
+    "Hit": [
+      14423,
+      11338,
+      13584,
+      11094
+    ],
+    "Idle": [
+      10972,
+      9019,
+      10952,
+      10175
+    ],
+    "Move": [
+      11247,
+      11277,
+      11135,
+      11016
+    ],
+    "Victory": [
+      13543,
+      13398,
+      13990,
+      13662
+    ],
+    "Yield": [
+      11829,
+      13198,
+      13363,
+      13677
+    ]
+  },
+  "bones": 37,
+  "meshes": 18,
+  "sampledVertices": 48864,
+  "movedVertices": 8916,
+  "peakTravelInModelDiagonals": 0.026626341728812626,
+  "changedPixels": 584,
+  "modelPixels": 15684,
+  "animationClips": 6
+}
