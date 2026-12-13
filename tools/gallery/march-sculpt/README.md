@@ -819,3 +819,10 @@ See each script for the source study and output arguments.
 | --- | --- | --- |
 | [Choir Cicada](../../../docs/animation/choir-cicada.gif) | choircicada.py | Head and Sac.1 |
 | [Sister Orra](../../../docs/animation/sister-orra.gif) | orra.py | Head and Prow |
+
+### A signal through the fog
+
+| Actor | Blender source | Loader joints |
+| --- | --- | --- |
+| [Alda Rime](../../../docs/animation/alda-rime.gif) | rime.py | Head and Mallet |
+| [Edda Quill](../../../docs/animation/edda-quill.gif) | quill.py | Head and Shell |

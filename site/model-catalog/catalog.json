@@ -167,14 +167,14 @@
       }
     },
     "cast/alda_rime": {
-      "model": "work/actor-drafts/cast/alda_rime/landmark-surface-rig.glb",
-      "sha256": "5e04098a3f909d19a820c5d4af95e71c857797fdc420ad66c9a7ea46ba2c8e2b",
-      "bytes": 3689272,
+      "model": "work/actor-drafts/cast/alda_rime/courtyard/model.glb",
+      "sha256": "8013b03151d00eeea9c45dcb50793db8349079e679bd34c6c6a19a9d3e19ad3c",
+      "bytes": 11258888,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
+        "timestamp": 1797128414
       }
     },
     "cast/neris_thorn": {
@@ -189,14 +189,14 @@
       }
     },
     "cast/edda_quill": {
-      "model": "work/actor-drafts/cast/edda_quill/edda-quill-cast-rig.glb",
-      "sha256": "2b972e5851459e09ff7f7d192bd68468ebe3a854b5092246bda7888d9adbb11a",
-      "bytes": 3538832,
+      "model": "work/actor-drafts/cast/edda_quill/courtyard/model.glb",
+      "sha256": "d64b3624b45c73ce9ecabc5848822d64e4bff3d26bceba987252ea069b0fdf07",
+      "bytes": 5942564,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
+        "timestamp": 1797128414
       }
     },
     "cast/bram_caul": {
@@ -5680,15 +5680,14 @@
     },
     "bestiary/bell_dust_bat": {
       "model": "work/actor-drafts/bestiary/bell_dust_bat/bell-dust-bat.glb",
-      "bytes": 9674500,
-      "sha256": "affb24245e9cc888ef0f80fda7d8845471b69740c305c10bbb77759dc44885bc",
+      "bytes": 10447660,
+      "sha256": "2b98a6ffddedb620c10b42b5db2815fd348bbe9097cd98fee2a110d2e5cfffc8",
       "view": "render",
       "webgl": true,
       "studio": {
-        "commit": "81191f17af9ddfcc30b57d3ab5201be0943206b6",
-        "timestamp": 1797100810
-      },
-      "archiveRevision": "81191f17af9ddfcc30b57d3ab5201be0943206b6"
+        "commit": "5abac8ed16fdafcc86fe4e8294cd260068e3637e",
+        "timestamp": 1797128414
+      }
     },
     "bestiary/folio_stalker": {
       "model": "work/actor-drafts/bestiary/folio_stalker/folio-stalker.glb",

@@ -1613,6 +1613,36 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "edda_quill":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.026, (-0.028, -0.054, 1.102), 2.571),
+                    (1.064, 0.026, (-0.028, -0.054, 1.102), 2.571),
+                    (2.664, 0.026, (-0.028, -0.054, 1.102), 2.571),
+                    (-0.987, 0.296, (-0.028, -0.054, 1.102), 2.571),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "alda_rime":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.04, (0, 0.021, 1.131), 2.557),
+                    (1.571, 0.03, (0, 0.021, 1.131), 2.557),
+                    (3.142, 0.027, (0, 0.021, 1.131), 2.557),
+                    (0.477, 0.119, (0, 0.021, 1.131), 2.557),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

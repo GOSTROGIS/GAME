@@ -1,5 +1,13 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['mardek_twice_paid', {
+    house: 'ninth_hour',
+    alt: 'Two brass pans sway from a black hoop above a three-horned devil in red brocade on thin stork legs.',
+  }],
+  ['brine_camel', {
+    house: 'ninth_hour',
+    alt: 'A black camel carries two pillars of salt. Teeth hang from its chin above a tiny bottle.',
+  }],
   ['vesca_shortcloth', {
     house: 'ninth_hour',
     alt: 'Vesca folds a length of shroud below her mourning collars. A black halo hangs between her raised knees.',

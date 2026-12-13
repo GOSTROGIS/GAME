@@ -372,6 +372,14 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Impact frames](yard-choir-cicada.jpg) · [Player views](yard-choir-cicada-players.jpg)
 
+## A signal through the fog
+
+[Alda Rime](animation/alda-rime.gif) · The hand over her heart stays still. Watch the other hand rise toward the hanging bars. The sound carries on frame 38.
+
+[Edda Quill](animation/edda-quill.gif) · Step past the edge of the widening wave when the shell swings forward on frame 52.
+
+[Impact frames](yard-alda-rime.jpg) · [Player views](yard-alda-rime-players.jpg)
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

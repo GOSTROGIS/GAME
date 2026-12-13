@@ -894,5 +894,33 @@
       "combat": "1ad1ece3068bbe35385a2e498eadb319a18d6598ab2804754d4a5f26f491d48b"
     },
     "sheetSha256": "3b9a5d8660ae49d4098b4e44fe3088a6655cbc65dc2bbd5eb031fd1116aa10ce"
+  },
+  "cast/alda_rime": {
+    "sha256": "8013b03151d00eeea9c45dcb50793db8349079e679bd34c6c6a19a9d3e19ad3c",
+    "portrait": "assets/characters/npcs/bell-wardens/alda-rime-v1.png",
+    "portraitSha256": "14e2f2b11e71014edb1dcacaaa4a5da72cbb15fb690a896059671dd04758ad90",
+    "silhouette": "Fingers rest at the breastplate. Bells fall in a straight row above the fans at her belt.",
+    "rear": "Short dark hair leaves the neck clear. Brass studs follow the spine above the tattered red hem.",
+    "views": {
+      "study": "3058d4fc32d1513e3de1de0f1fe277efc629e3243d57835e3faa8a41ea755291",
+      "side": "b933a941c04fc41076aebbf44508e74a15ec1606cff14254c28f0f19abdfd7b0",
+      "rear": "2d91e0b4a939c24dbe47dd1add5c1675c3f501a9ffb35fdc2aef4083810361a3",
+      "combat": "01f5c3a33a88da720eabe4ae288cd537b34553e0a31c783152eef7a21b9281c7"
+    },
+    "sheetSha256": "ba01dbb4f8e042600a7a5f459cc4b7fdd2d8a3d87f006edfe8abf3b3343ff69d"
+  },
+  "cast/edda_quill": {
+    "sha256": "d64b3624b45c73ce9ecabc5848822d64e4bff3d26bceba987252ea069b0fdf07",
+    "portrait": "assets/characters/npcs/bell-wardens/edda-quill-v1.png",
+    "portraitSha256": "3a19565faf0dfcccf0001fcf312430d336e9cd9f2344aa6fce44ffbd84c27160",
+    "silhouette": "Pewter hair and cheek creases read above the raised shell. The thumbs hold its lip.",
+    "rear": "Shoulder plates overlap the mantle. The belt tools sit clear of the split hem.",
+    "views": {
+      "study": "194c936b7867c10c2ab4e2a256a6448fa02749210c42f614467505f5c4c46164",
+      "side": "e0f05361fa4702de7422d4dff0a624db73333a67013ecca370e120f089e4e7e2",
+      "rear": "9dfc0ef4b8d14d9361c3998826ef8317561ad81f4c8918394e659c5f33e389e5",
+      "combat": "61fee54ce6e9feb3df9598b82f5305d5cbfa1ddf085aa7c986ef3f2bc5feca87"
+    },
+    "sheetSha256": "b13846a8a999f361cc306f888aa91204f25209114a8cadacaa34de78a3544daf"
   }
 }

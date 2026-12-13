@@ -312,6 +312,40 @@ export const fittings=new Map([
       {id:'wind',name:'Wind chests',hp:5,damage:6,speed:-0.133,weight:13}
     ]}
   ]}],
+  ['alda_rime',{name:'Alda Rime',file:'alda-gear.glb',center:[0,1.676,.065],span:1.714,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Grey braid'},
+      {id:'treble',name:'Treble fillet',hp:6,speed:0.097,weight:4},
+      {id:'belfry',name:'Belfry crown',hp:11,damage:2,speed:-0.072,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Black pauldrons'},
+      {id:'lark',name:'Lark feathers',hp:9,damage:1,speed:0.128,weight:7},
+      {id:'bars',name:'Hanging bars',hp:23,damage:1,speed:-0.179,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Iron cuffs'},
+      {id:'echo',name:'Echo bands',hp:2,damage:3,speed:0.053,weight:4},
+      {id:'chord',name:'Chord braces',hp:4,damage:6,speed:-0.129,weight:12}
+    ]}
+  ]}],
+  ['edda_quill',{name:'Edda Quill',file:'edda-gear.glb',center:[0,1.695,.092],span:1.693,yaw:-Math.PI*29/180,slots:[
+    {key:'head',label:'Head',items:[
+      {id:'bare',name:'Silver hair'},
+      {id:'wire',name:'Bell wire',hp:6,speed:0.108,weight:4},
+      {id:'foundry',name:'Founder’s crest',hp:12,damage:2,speed:-0.076,weight:11}
+    ]},
+    {key:'shoulders',label:'Shoulders',items:[
+      {id:'mantle',name:'Iron plates'},
+      {id:'patina',name:'Patina scales',hp:10,damage:1,speed:0.123,weight:7},
+      {id:'mould',name:'Casting moulds',hp:24,damage:1,speed:-0.193,weight:23}
+    ]},
+    {key:'wrists',label:'Wrists',items:[
+      {id:'plain',name:'Worn gloves'},
+      {id:'stamp',name:'Maker’s marks',hp:1,damage:3,speed:0.056,weight:4},
+      {id:'anvil',name:'Riveted plates',hp:4,damage:6,speed:-0.123,weight:13}
+    ]}
+  ]}],
   ['kell_oren',{name:'Kell Oren',file:'kell-gear.glb',center:[.01,1.407,.033],span:1.218,slots:[
     {key:'head',label:'Head',items:[
       {id:'bare',name:'Uncovered'},

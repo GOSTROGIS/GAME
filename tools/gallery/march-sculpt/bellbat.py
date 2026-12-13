@@ -167,6 +167,7 @@ silver = material("Powder", (0.464, 0.489, 0.534))
 pink = material("Tongue", (0.282, 0.058, 0.049))
 nose = material("Nose", (0.092, 0.046, 0.041))
 ear = material("Tragus", (0.198, 0.084, 0.051))
+down = material("Abbey frost", (0.59, 0.51, 0.411))
 ash = material("Dove", (0.221, 0.189, 0.169))
 center = V((0, 0.011, 1.212))
 head = V((0, -0.338, 1.471))
@@ -530,7 +531,7 @@ for s in sides:
             5,
             Z * (0.014 - 0.023 * i),
         )
-    eye = head + V((s * 0.101, -0.136, 0.022))
+    eye = head + V((s * 0.098, -0.128, 0.022))
     d = V((s * 0.471, -0.873, 0.187)).normalized()
     bead(eye, 0.047, nose, skull, 19)
     bead(eye + d * 0.008, 0.043, gloss, skull, 23)
@@ -538,6 +539,36 @@ for s in sides:
     bead(eye + d * 0.026, 0.027, gloss, skull, 21)
     bead(eye + d * 0.051 + Z * 0.011 - X * 0.008, 0.0069, white, skull)
     bead(eye + d * 0.05 + Z * 0.017 + X * 0.005, 0.0027, white, skull)
+    # A rolled orbital margin meets the brow and tucks into the cheek.
+    outward = V((s * 0.88, 0.47, 0)).normalized()
+    vertical = (outward.cross(d) * -s).normalized()
+    for side in (-1, 1):
+
+        def orbit(t):
+            a = pi * t
+            return (
+                eye
+                + d * (0.016 + 0.015 * sin(a))
+                + outward * (0.045 * cos(a))
+                + vertical * (side * 0.032 * sin(a) + 0.006 * cos(a))
+            )
+
+        tube(
+            orbit,
+            lambda t: 0.007 + 0.005 * sin(pi * t),
+            skull,
+            edge if side > 0 else nose,
+            22,
+            7,
+        )
+        tube(
+            lambda t: orbit(t) + d * 0.007 - vertical * (side * 0.004),
+            0.0035,
+            skull,
+            dark,
+            22,
+            5,
+        )
     brow = eye + Z * 0.036
     line(
         brow - X * s * 0.043,
@@ -715,6 +746,54 @@ for s in sides:
         9,
         -X * s * 0.027,
     )
+    # The powder catches in a short moustache, with long silver tips above
+    # the cheeks. Keep its random stream independent of the flight motes.
+    guard = random.Random(85 + s)
+    roll = guard.uniform
+    for j in range(80):
+        a = roll(-0.7, 1.36)
+        b = roll(-0.71, 0.55)
+        normal = V((s * sin(a) * cos(b), -cos(a) * cos(b), sin(b)))
+        pad = head + V((s * 0.066, -0.157, -0.041))
+        anchor = pad + V((0.047 * normal.x, 0.057 * normal.y, 0.034 * normal.z))
+        shaft = V((s * roll(0.018, 0.046), -0.016 - 0.004 * a, 0.016 * b - 0.003))
+        bristle(
+            anchor,
+            shaft,
+            roll(0.0016, 0.0042),
+            skull,
+            guard.choice((flake, ash, ash, down, edge)),
+            normal * 0.004,
+        )
+    for j in range(94):
+        t = roll(0, 1)
+        start = head + V(
+            (s * (0.116 + 0.028 * t), -0.113 + 0.065 * t, roll(-0.068, -0.031))
+        )
+        shaft = V((s * roll(0.036, 0.104), roll(-0.008, 0.058), roll(-0.064, -0.013)))
+        bristle(
+            start,
+            shaft,
+            roll(0.003, 0.009),
+            skull,
+            guard.choice((flake, ash, down, edge)),
+            V((s * 0.004, -0.009, 0.008)),
+        )
+    # Silky guard hairs grow out of the outer helix and follow both ear joints.
+    for j in range(118):
+        t = roll(0.062, 0.54)
+        start = pinna(t, 1) - Y * 0.003
+        shaft = V(
+            (s * roll(0.013, 0.045) * (1 - t), roll(-0.014, 0.021), roll(0.019, 0.067))
+        )
+        bristle(
+            start,
+            shaft,
+            roll(0.0014, 0.0038),
+            ew(t),
+            guard.choice((ash, down, flake)),
+            X * s * 0.005,
+        )
     for i in range(87):
         t = rngf(0.077, 0.975)
         v = rng.choice([0, 1])

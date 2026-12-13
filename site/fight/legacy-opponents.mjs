@@ -282,6 +282,17 @@ export const legacyProfiles={
     move:[59, 2.85, 0, 3.22, 'The bellows open. Leave the lane for both notes.', .61],
     recovery:1.08
   },
+  alda_rime:{
+    group:'cast',name:'Alda Rime',region:'Hearthmere',
+    move:[38, 2.2, 0, 2.27, 'Sidestep as the mallet rises to sound the hanging bars.', .53],
+    recovery:1.06
+  },
+  edda_quill:{
+    group:'cast',name:'Edda Quill',region:'Cinderward',
+    cone:{start:.93,halfWidth:.3,engage:2.14},
+    move:[52, 2.22, -29, 2.24, 'The dented shell swings forward. Move out of the spreading wave.', .97],
+    recovery:1.06
+  },
   marshlight_midwife:{
     group:'bestiary',name:'Marshlight Midwife',region:'Dunmire',
     move:[40,3.41,0,2.68,'The reed mask opens. Sidestep the three lights.',.68],

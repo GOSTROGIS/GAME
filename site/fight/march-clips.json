@@ -87,7 +87,7 @@
       "Yield": 50
     }
   },
-  "affb24245e9cc888ef0f80fda7d8845471b69740c305c10bbb77759dc44885bc": {
+  "2b98a6ffddedb620c10b42b5db2815fd348bbe9097cd98fee2a110d2e5cfffc8": {
     "key": "bestiary/bell_dust_bat",
     "frames": {
       "Idle": 84,
@@ -1418,6 +1418,17 @@
       "Yield": 56
     }
   },
+  "8013b03151d00eeea9c45dcb50793db8349079e679bd34c6c6a19a9d3e19ad3c": {
+    "key": "cast/alda_rime",
+    "frames": {
+      "Idle": 98,
+      "Move": 38,
+      "Attack": 72,
+      "Hit": 22,
+      "Victory": 88,
+      "Yield": 68
+    }
+  },
   "c83e3be0d11f90e46354fc4c979f5fd99647379aabc7341b83ef3878a5045f4e": {
     "key": "cast/alma_tern",
     "frames": {
@@ -1724,6 +1735,17 @@
       "Hit": 20,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "d64b3624b45c73ce9ecabc5848822d64e4bff3d26bceba987252ea069b0fdf07": {
+    "key": "cast/edda_quill",
+    "frames": {
+      "Idle": 116,
+      "Move": 46,
+      "Attack": 80,
+      "Hit": 26,
+      "Victory": 86,
+      "Yield": 74
     }
   },
   "401ff4a0ab64936a6450ea7d72b227c45c389fde0c0fc67137c09fb8544882a3": {

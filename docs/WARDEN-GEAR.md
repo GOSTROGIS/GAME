@@ -178,6 +178,18 @@ The red pleats on the breath veil follow the folds of Orra’s bellows. The veil
 
 ![Sister Orra in both sets from the front and back, attacking and moving](orra-gear.jpg)
 
+### [Alda Rime](https://gostrogis.github.io/GAME/fight/?player=alda_rime&opponent=knucklelatch)
+
+Alda’s lark feathers leave her hand free to rest over her heart. The treble fillet, feathers and echo bands add 17 health and 4 damage at 15 load. The belfry crown, hanging bars and chord braces weigh 46.
+
+![Alda Rime in both sets from the front and back, attacking and moving](alda-gear.jpg)
+
+### [Edda Quill](https://gostrogis.github.io/GAME/fight/?player=edda_quill&opponent=knucklelatch)
+
+Edda keeps the maker’s marks on the outer edges of the cuffs, clear of the broken bell. The wire, scales and marks add 17 health and 4 damage at 15 load. The crest, moulds and plates weigh 47.
+
+![Edda Quill in both sets from the front and back, attacking and moving](edda-gear.jpg)
+
 ### Halric Penn
 
 [Play as Halric](https://gostrogis.github.io/GAME/fight/?player=halric_penn&opponent=mavis_latch). His spectacles and letter case stay in place. The kingfisher cap, waxcloth capelets and dispatch bands add 12 health and 3 damage at 15 load. The lockbox helm, letter plates and seal press cuffs add 34 health and 8 damage at 45 load. Check the speed penalty against your carry limit before committing to the full set.

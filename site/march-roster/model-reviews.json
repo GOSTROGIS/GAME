@@ -1508,17 +1508,17 @@
     "sheetSha256": "c0731d9fd35dd37cf9fa52eefe0d3127efcad7a77904726bc8a77cdd5110f386"
   },
   "bestiary/bell_dust_bat": {
-    "sha256": "affb24245e9cc888ef0f80fda7d8845471b69740c305c10bbb77759dc44885bc",
+    "sha256": "2b98a6ffddedb620c10b42b5db2815fd348bbe9097cd98fee2a110d2e5cfffc8",
     "portraitSha256": "6e9dd6e45e3a7bfbd104b1bcddb9e77842ff4c5078faec2d429eb0608f8c8949",
-    "silhouette": "The silver dust shakes loose from two upright ears as the mouth opens. The bite lands on 34.",
-    "rear": "The silver flecks on both membranes follow the ribs to their scalloped tips. The fur is drawn down between the wings.",
+    "silhouette": "Pale hairs ring the muzzle below the new upper and lower eyelid rims.",
+    "rear": "The light outer tufts follow both joints of each ear.",
     "views": {
-      "study": "113b176151b22d163abba2d75262e48ee7992c4242c77ab8f8ad1532ff3d63cd",
-      "side": "793be0dc7da3c4583ef0223a842372ff7507c94f6153c775744798f460adf54f",
-      "rear": "d989df49ddf109ba689d40f7570e7c7839f531b47a89f7c1c4d12026b57f0a41",
-      "combat": "678e8cc7077cd08927ebceb08f87a2f25d8467ba882ea67ff8313f4c6a92e42f"
+      "study": "f344f2918bbf6ccad2db549a16e13bdb203e469920080318bd4250eef6368e13",
+      "side": "5ffce7fa13503277c54ad26a9e19d0b97c4d30dfdb4592b2916d4bce70a56582",
+      "rear": "b24ed55d031afc48cb7e75bb3a137d68fc04e32e792b84ef0302dd6ba9fdbdcd",
+      "combat": "c448ea4891a8eec7e34a7578860e64fe44cdf2f33c5f42cf7e99b274939cbd0a"
     },
-    "sheetSha256": "a6a430d2109b5e0af99bfe7de78c6071e7fead6d63b5f1b235d882289bca0bda"
+    "sheetSha256": "a80f40f00f6f42469eedae29d96205b898d6d9a4e3578d40a3e0800982b20aa9"
   },
   "bestiary/folio_stalker": {
     "sha256": "02700dad6ba4f327c2c156e7522e3859d86f5c297fca2e5cf89b260e477a3cc7",
