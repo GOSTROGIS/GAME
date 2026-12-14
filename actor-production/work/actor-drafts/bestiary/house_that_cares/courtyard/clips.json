@@ -1,0 +1,20 @@
+{
+  "sha256": "711b4374c7480e55d8eaee5ab5e23bdf56aee437a0a3d0ca2751534cdae896af",
+  "joint": "Porch",
+  "bones": 33,
+  "meshes": 8,
+  "animationClips": 6,
+  "sampledVertices": 32334,
+  "movedVertices": 244,
+  "peakTravelInModelDiagonals": 0.03396570554016889,
+  "changedPixels": 473,
+  "modelPixels": 13136,
+  "stats": {
+    "Attack": 11175,
+    "Hit": 10410,
+    "Idle": 7970,
+    "Move": 10660,
+    "Victory": 10632,
+    "Yield": 11285
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "a76f7fb863bf96e2f69ca45e8e4b85865df5035236c7c97cac4674aa49077dc3",
+  "joint": "Mandible1",
+  "bones": 41,
+  "meshes": 9,
+  "animationClips": 6,
+  "sampledVertices": 43057,
+  "movedVertices": 584,
+  "peakTravelInModelDiagonals": 0.035818933135608036,
+  "changedPixels": 125,
+  "modelPixels": 4643,
+  "stats": {
+    "Attack": 5712,
+    "Hit": 5989,
+    "Idle": 4334,
+    "Move": 6122,
+    "Victory": 6339,
+    "Yield": 6187
+  }
+}
