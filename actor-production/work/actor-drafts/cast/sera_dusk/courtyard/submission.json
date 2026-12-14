@@ -1,0 +1,13 @@
+{
+  "sha256": "62dd0fa48b5edc9274ed28a1fc49be7b6d74622f96e78840c651219f5acdc8da",
+  "portrait": "assets/characters/npcs/grave-tithe/sera-dusk-v1.png",
+  "portraitSha256": "1105c2365afef821b895757c04c0b869ae6076e6c6fac72e65d40124940219ee",
+  "silhouette": "Sera rests articulated gloved fingers beside the ledger satchel. Two brass scopes sit under a narrow crossbelt with a pair of brass death tags at its crossing.",
+  "rear": "The black mantle rises to a lined standing collar. A diagonal strap crosses the shoulder and four worn coat panels move apart at the side and center vents.",
+  "views": {
+    "study": "1100ae60c7b9d3466539a9d9ef99b196f9ce0908c059eb51174c5328d0d5d967",
+    "side": "97f8067473d5181f63650da2dc657ab5d3f4779e6f576b01892c1f4d5b361c05",
+    "rear": "e6b04a93b4779e428655828d3c9290c59a5f7d048537451ad18e081d27f6ad49",
+    "combat": "e7af8182b6e15197df154cc8d6ec01d0585823204a6b8f01ff57941ef5a26fe5"
+  }
+}
