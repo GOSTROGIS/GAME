@@ -1,0 +1,20 @@
+{
+  "sha256": "1e4ad095c751881a2739169c989b77102caae3772dfc652a5167bed86764ae64",
+  "joint": "Clapper1",
+  "bones": 22,
+  "meshes": 6,
+  "animationClips": 6,
+  "sampledVertices": 25427,
+  "movedVertices": 536,
+  "peakTravelInModelDiagonals": 0.008006871479390392,
+  "changedPixels": 39,
+  "modelPixels": 4051,
+  "stats": {
+    "Attack": 5341,
+    "Hit": 4686,
+    "Idle": 2861,
+    "Move": 4461,
+    "Victory": 4877,
+    "Yield": 4329
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "a1c306f238d9389b7375be8659a7b522401ba9555897b67233c113cc31f31038",
+  "joint": "Wisp",
+  "bones": 9,
+  "meshes": 6,
+  "animationClips": 6,
+  "sampledVertices": 24071,
+  "movedVertices": 1715,
+  "peakTravelInModelDiagonals": 0.06279528025757282,
+  "changedPixels": 369,
+  "modelPixels": 3993,
+  "stats": {
+    "Attack": 6060,
+    "Hit": 5793,
+    "Idle": 4830,
+    "Move": 6541,
+    "Victory": 5385,
+    "Yield": 4751
+  }
+}
