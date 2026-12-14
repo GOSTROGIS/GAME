@@ -1792,6 +1792,56 @@ The Warehouse woke with its inventory out by one. It opened drawer after drawer,
 
 Five drawers slide out in order. Dodge toward the staff before the chain snaps straight. Contact falls on frame 56 at 24 fps.
 
+## A berth for a city
+
+### Upstream Widow
+
+[Strike](animation/upstream-widow.gif) · [Four views](../site/model-catalog/views/bestiary-upstream_widow.webp) · [Face study](upstream-widow-face.jpg)
+
+The widow went upstream with a length of black silk. Each time a ripple carried a name downriver she knotted the silk. By morning it held the entire roll of the Ninth.
+
+When the sentence runs backward, leave the ring of bubbles before the first word closes it. Contact falls on frame 63 at 24 fps.
+
+### Culvert Bishop
+
+[Strike](animation/culvert-bishop.gif) · [Four views](../site/model-catalog/views/bestiary-culvert_bishop.webp) · [Face study](culvert-bishop-face.jpg)
+
+The Bishop recognized the order of the knots. They were the notes of the sluice hymn, the one he sang when the Warehouse first opened. He gave her the last verse through the pipes.
+
+Watch the arch. Move to the dry side when its crossing waters rush forward. Contact falls on frame 50 at 24 fps.
+
+### Keeper Beneath the Grate
+
+[Strike](animation/keeper-beneath-grate.gif) · [Four views](../site/model-catalog/views/bestiary-keeper_beneath_grate.webp) · [Face study](keeper-beneath-grate-face.jpg)
+
+The Keeper caught the hymn between two bars of his grate. With each new voice the gap widened. A little salt blew in from the other side.
+
+Close as the brass key shines. Slip across the grate when the key trades places. Contact falls on frame 60 at 24 fps.
+
+### Direction Eater
+
+[Strike](animation/direction-eater.gif) · [Four views](../site/model-catalog/views/bestiary-direction_eater.webp) · [Face study](direction-eater-face.jpg)
+
+The Eater came through the gap backward, biting the road off behind it. In its ribs the widow saw a line of houses, each with a little square of water where the door should be.
+
+The chest teeth fold back. Step aside when the dark point turns towards you. Contact falls on frame 44 at 24 fps.
+
+### Destination Without Land
+
+[Strike](animation/destination-without-land.gif) · [Four views](../site/model-catalog/views/bestiary-destination_without_land.webp) · [Face study](destination-without-land-face.jpg)
+
+The city had walked so long that its inhabitants paid the toll to stop it. Four coins still hang in the square. Each time they ring, the streets take another step away from home.
+
+Watch the four silver tolls. Leave the arch as the cords swing into line. Contact falls on frame 54 at 24 fps.
+
+### Signal Mate
+
+[Strike](animation/signal-mate.gif) · [Four views](../site/model-catalog/views/bestiary-signal_mate.webp) · [Face study](signal-mate-face.jpg)
+
+On the far coast the Mate saw four flashes out at sea. He answered with the signal for a safe berth. At dawn the first street had reached the pier.
+
+The flags lift in turn. Interrupt a flag or leave the path of the answering shadows. Contact falls on frame 49 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

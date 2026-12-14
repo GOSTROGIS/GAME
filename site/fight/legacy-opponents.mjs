@@ -1208,6 +1208,38 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  upstream_widow:{
+    group:'bestiary',name:'Upstream Widow',region:'Dunmire',
+    move:[63,2.90,0,2.561,'When the sentence runs backward, leave the ring of bubbles before the first word closes it.',{radius:.689,engage:2.211}],
+    recovery:1.17
+  },
+  culvert_bishop:{
+    group:'bestiary',name:'Culvert Bishop',region:'Dunmire',
+    move:[50,1.99,0,2.999,'Watch the arch. Move to the dry side when its crossing waters rush forward.',.624],
+    recovery:1.22
+  },
+  keeper_beneath_grate:{
+    group:'bestiary',name:'Keeper Beneath the Grate',region:'Dunmire',
+    move:[60,3.299,0,3.116,'Close as the brass key shines. Slip across the grate when the key trades places.',{radius:.724,engage:2.575,centers:[[.318,2.575]]}],
+    recovery:1.416
+  },
+  direction_eater:{
+    group:'bestiary',name:'Direction Eater',region:'Salt Waste Frontier',
+    move:[44,2.88,0,2.476,'The chest teeth fold back. Step aside when the dark point turns towards you.',.57],
+    recovery:.98
+  },
+  destination_without_land:{
+    group:'bosses',catalog:'bestiary',name:'Destination Without Land',region:'Salt Waste Frontier',
+    regionalCoats:true,training:{vigor:2,endurance:1,strength:1,resolve:2,focus:4},
+    move:[54,3.16,0,3.26,'Watch the four silver tolls. Leave the arch as the cords swing into line.',.66],
+    recovery:1.18
+  },
+  signal_mate:{
+    group:'bestiary',name:'Signal Mate',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[49,3.103,0,2.483,'The flags lift in turn. Interrupt a flag or leave the path of the answering shadows.',.67],
+    recovery:1.15
+  },
   tally_corpse:{
     group:'bestiary',name:'Tally Corpse',region:'Graven March',
     opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:4,resolve:1},

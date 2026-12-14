@@ -1,5 +1,5 @@
 {
-  "revision": "eb0e365e1c83219de951728540f4f51000fdc084",
+  "revision": "5be572e39c67cbfc87df1517ca4877071662ccf3",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2950,36 +2950,36 @@
       }
     },
     "bestiary/upstream_widow": {
-      "model": "work/actor-drafts/bestiary/upstream_widow/upstream-widow-authored.glb",
-      "sha256": "ce1e322dac954fb2526341bd640d19bccb9a6b59d50dea2e0ea15428e3480e08",
-      "bytes": 4405580,
+      "model": "work/actor-drafts/bestiary/upstream_widow/courtyard/model.glb",
+      "sha256": "ed34af4ee952e72f4dbe83c2ae5f4d8150839beafb39942ad04de3e495fb1e13",
+      "bytes": 11239980,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "commit": "5be572e39c67cbfc87df1517ca4877071662ccf3",
+        "timestamp": 1797215304
       }
     },
     "bestiary/culvert_bishop": {
-      "model": "work/actor-drafts/bestiary/culvert_bishop/culvert-bishop-authored.glb",
-      "sha256": "40f2ec71a63963fbadf6fa2b6194f05bb082c8d8beb11e212d2950612b5e0bd3",
-      "bytes": 10010784,
+      "model": "work/actor-drafts/bestiary/culvert_bishop/courtyard/model.glb",
+      "sha256": "8b62f3c32402c93c690bf4792b1676148e54c5bf5d01444d5098355794fc22ed",
+      "bytes": 16191888,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796960754,
-        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
+        "commit": "5be572e39c67cbfc87df1517ca4877071662ccf3",
+        "timestamp": 1797215304
       }
     },
     "bestiary/keeper_beneath_grate": {
-      "model": "work/actor-drafts/bestiary/keeper_beneath_grate/keeper-beneath-grate-authored.glb",
-      "sha256": "2d039ab9620df46560a2bfa1fdc5a688e50c83e58c65356a437c97f4eaccf435",
-      "bytes": 7403032,
+      "model": "work/actor-drafts/bestiary/keeper_beneath_grate/courtyard/model.glb",
+      "sha256": "e838af162aa1b1c1e1769ad4fd2b056a086301c305e7646255c9e1a758f60292",
+      "bytes": 7013712,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796957716,
-        "commit": "e27b836261cd92ff5ded68d6d354aaec200c3d0c"
+        "commit": "5be572e39c67cbfc87df1517ca4877071662ccf3",
+        "timestamp": 1797215304
       }
     },
     "bestiary/river_remembers_backward": {
@@ -3148,14 +3148,14 @@
       }
     },
     "bestiary/direction_eater": {
-      "model": "work/actor-drafts/bestiary/direction_eater/direction-eater-authored.glb",
-      "sha256": "14235862e7c8af1024ecc24a26572da213a340202d1fac020ee505a60bd56b68",
-      "bytes": 5680120,
+      "model": "work/actor-drafts/bestiary/direction_eater/courtyard/model.glb",
+      "sha256": "e2be649f3039b0299763dc1baa112ab8705bf9ca76851a98c533d5b3d6f72dfa",
+      "bytes": 10142456,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796964105,
-        "commit": "d1488da2733a525cba2ff3ba3ad5bab0292dbe28"
+        "commit": "5be572e39c67cbfc87df1517ca4877071662ccf3",
+        "timestamp": 1797215304
       }
     },
     "bestiary/meridian_widow": {
@@ -3181,14 +3181,14 @@
       }
     },
     "bestiary/destination_without_land": {
-      "model": "work/actor-drafts/bestiary/destination_without_land/destination-without-land-authored.glb",
-      "sha256": "15c599b5a9a352c98dcb30ab23b42d27a9e0a5554ff5b1336be1689e893a0d2f",
-      "bytes": 12665808,
+      "model": "work/actor-drafts/bestiary/destination_without_land/courtyard/model.glb",
+      "sha256": "fa70fe5c9b11c4b8d79bf7c3469bc02cc368ab8b3a34429deb2b836ff5c2ca37",
+      "bytes": 2405956,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796964587,
-        "commit": "bd78626358fb51601b627ac2948727cc6158f0e6"
+        "commit": "5be572e39c67cbfc87df1517ca4877071662ccf3",
+        "timestamp": 1797215304
       }
     },
     "bestiary/root_fingerling": {
@@ -3280,14 +3280,14 @@
       }
     },
     "bestiary/signal_mate": {
-      "model": "work/actor-drafts/bestiary/signal_mate/signal-mate-authored.glb",
-      "sha256": "b03fd9ab216e760e3913423ba8b28c7b17f084705de816c8edee4a0590c04203",
-      "bytes": 5491268,
+      "model": "work/actor-drafts/bestiary/signal_mate/courtyard/model.glb",
+      "sha256": "5c112245cbd10d177db0818ebbeede06e1880b98b0f258cb7d14a6e8a0dadcab",
+      "bytes": 7510940,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "commit": "5be572e39c67cbfc87df1517ca4877071662ccf3",
+        "timestamp": 1797215304
       }
     },
     "bestiary/quarantine_bosun": {

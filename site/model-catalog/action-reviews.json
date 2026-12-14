@@ -3932,5 +3932,89 @@
       "combat": "0daca8ae269a4c335cb5b99005eb9f0ab2d64704500c5e39d7dbe6e72fcccd52"
     },
     "sheetSha256": "bae185736117b6bcbbcb7b3acffca9e686ba8bbf60dd01c2c9483eaa70845cee"
+  },
+  "bestiary/upstream_widow": {
+    "sha256": "ed34af4ee952e72f4dbe83c2ae5f4d8150839beafb39942ad04de3e495fb1e13",
+    "portrait": "assets/bestiary/forms/black-sluice/upstream-widow-v2.png",
+    "portraitSha256": "2b88293ede54452dd9a386cc3342ccd8eaefba93b1a1d30aa2c41bf2cc95acea",
+    "silhouette": "Silver cheekbones frame a hollow mouth drawing in a loop of veil. Braided streams cross both shoulders and separate into long strands behind her. Thirteen bubbles leave the veil in reverse order before drawing a circle.",
+    "rear": "The back of the rounded skull lies beneath a fan of water threads. Ten independent hem currents fold past the hips and two longer sheets of water hang below the open hands.",
+    "views": {
+      "study": "577a1b36a649483f2a15eb5a10235f9ef910d17e23511a651e7bbca8d6237f24",
+      "side": "7ce649e566ed91f153dbcafb1140dc86b2305f0f229125721d0d8cc9e5126058",
+      "rear": "fd7f38b96e7b0c9b50a7e279753de84bdaafbeefa61f20570a281c3306da0656",
+      "combat": "fe14f12405b53a37549a1e74f13f54e166af8f52d83c2e30dd5b1fb5aaa76e33"
+    },
+    "sheetSha256": "ac04abb1adca12494e60c6c7d9c0f8eb696870bd531075b832f10785f59abc6a"
+  },
+  "bestiary/culvert_bishop": {
+    "sha256": "8b62f3c32402c93c690bf4792b1676148e54c5bf5d01444d5098355794fc22ed",
+    "portrait": "assets/bestiary/forms/black-sluice/culvert-bishop-v1.png",
+    "portraitSha256": "c74b5e2db87f03e6886daba8cfde82886ddba32d4855393e138ca7dd5b2e93e3",
+    "silhouette": "Stone blocks rise through the shoulders to meet under a jagged, eyeless crown. Two luminous streams seem to cross beneath the arch. When they split forward the bishop opens both palms and the water takes a different course.",
+    "rear": "A hollow brick tunnel opens through the ribs. Eight sets of ribs line it from front to back. Brass-veined tendrils sweep behind the rear arch and a second set breaks around the stepping feet.",
+    "views": {
+      "study": "4147c660b080ccf285c801986222bf6086c487a212100d511619fbfd8addb571",
+      "side": "23fb18772e4b40a9da47176e2fba3635ff223978e635ee2fc08ad41a3b2c7e01",
+      "rear": "d037199a3cff76385da248971f6cab448cbd11a76d6960f28991d42fc9b099cd",
+      "combat": "b7f5af44d691cf2ce39e040565caa261befe5f59bfab38e289ae76c828943064"
+    },
+    "sheetSha256": "698db4024cb9ec707670928e0ad15a0c88e358b3570b1bc0b62f63f00a18a852"
+  },
+  "bestiary/keeper_beneath_grate": {
+    "sha256": "e838af162aa1b1c1e1769ad4fd2b056a086301c305e7646255c9e1a758f60292",
+    "portrait": "assets/bestiary/forms/black-sluice/keeper-beneath-grate-v1.png",
+    "portraitSha256": "30b99ce38152abfdc9c54a9951698734ab66675153af23fa109e2c17652ea185",
+    "silhouette": "A freestanding grid stands forward of sixteen moving squares of black water. Two extra sets of fingers hook over separate rails. The brass key rises from one square and trades places diagonally before the long frozen hand lashes out.",
+    "rear": "Two flows of runoff move independently down the back and around the shins. Ripples crest above the drowned mask, over the flared shoulder cuffs and through the bars.",
+    "views": {
+      "study": "b2eb1532b8f1809d9fda6772aab11da7f04b2a7f465ceabfd6014a81685cab59",
+      "side": "b7f882b939b5428155faad9bc3af4d70971d9101064d637668306d2af47935e8",
+      "rear": "56218c78859d971798ef55876f092d36734767e983777dec26031bdefc762826",
+      "combat": "2e48c3f1fea36994202e5d420cf79fab1fcea67924b73abb6cfd9b94077725b2"
+    },
+    "sheetSha256": "fc1aa1f5598fa71690c5fce62498ca6338fbcc0a597194844a936a0ddcc42c46"
+  },
+  "bestiary/direction_eater": {
+    "sha256": "e2be649f3039b0299763dc1baa112ab8705bf9ca76851a98c533d5b3d6f72dfa",
+    "portrait": "assets/bestiary/forms/white-ague/direction-eater-v1.png",
+    "portraitSha256": "60de65b23a7959b4577db21f1e2838ffebc7c624be85903dc9f6244a4c3fa2db",
+    "silhouette": "A blank salt skull bows above the open chest. Twenty-four wedges fold back into the throat to release the last north mark. The three toes splay beneath a high backward ankle.",
+    "rear": "Separate fans of shoulder plates overhang the deep rim. The opening passes all the way through. Brine beads on the chin and runs down the crumbling forearms.",
+    "views": {
+      "study": "3cdfdf4beb95ed2c91ad2f2d1a1bd94b8a0e4fa7a846c50c58ec2c09cdded0b1",
+      "side": "d5f04c2747f68cc8e7e03085170eebed90ba79737d7d6f6ba047afccf05f9d00",
+      "rear": "b2a3a46742704c24fd6f5463b231b52729735281842a1bfca6f15cb9b0885b1f",
+      "combat": "4c321110e5a903a805e47beeac95cf1849e0cc18ba25d9aa11afbcba70b0567e"
+    },
+    "sheetSha256": "c9d66d689736fb8060a901b656ff316f4a045cd212f6b99cb3bc452de2ae3e79"
+  },
+  "bestiary/destination_without_land": {
+    "sha256": "fa70fe5c9b11c4b8d79bf7c3469bc02cc368ab8b3a34429deb2b836ff5c2ca37",
+    "portrait": "assets/bestiary/forms/white-ague/destination-without-land-v3.png",
+    "portraitSha256": "9f9245042a35f8d11930aaad429938b6982914d38f5ec85fdf7606b1811117bc",
+    "silhouette": "A broken salt arch bends over two staggered three-toed feet. Four pierced silver tolls swing from twisted wires at different depths.",
+    "rear": "Overlapping courses of pointed salt curl around the arch and down the knees. Deep violet seams run behind the hocks.",
+    "views": {
+      "study": "427182cad33d2b38d430d271ea6052c5afb215c170d72ef9f579945e20a6b66f",
+      "side": "b55fb897edee795681fa79241a61c11e31af93c22277a37efb9e7f7c0a0b4dd3",
+      "rear": "127c8b3084b69576b0e4db7bc340044236ddd8414ad2156c10a9ed34fd031500",
+      "combat": "e33e11f6bc2812c36dbbcb18eab42e14e62b7c9d9cf03894daee27fe6772682a"
+    },
+    "sheetSha256": "3e268b91fc529ffc9de8a202c91aa87c3b2357ed596bb7e0530b4b6990673791"
+  },
+  "bestiary/signal_mate": {
+    "sha256": "5c112245cbd10d177db0818ebbeede06e1880b98b0f258cb7d14a6e8a0dadcab",
+    "portrait": "assets/bestiary/forms/anchored-quarantine/signal-mate-v1.png",
+    "portraitSha256": "99a8f0269f2f9be4bb21d4b201cd85dcd262812cb12d77a03b6eed2d86082aeb",
+    "silhouette": "A perforated bell cage surrounds a skull with a hinged jaw. Bone vanes lift one after the other at the shoulders, each bearing two red bars on an open frame. Anchor-shaped shoes hook up beneath the shins.",
+    "rear": "Twin winding drums trail ropes behind the rib cage. Thin chains run from both shoulder axles to the frame corners. A crimson pilot lamp shows through the bars between the shoulders.",
+    "views": {
+      "study": "69057941ce7f8c3012ab9ff2118dfab454743655e8c4e9d6bfee3fb5a9b25198",
+      "side": "ed20926aad9fc1234ed148de627aafa92904794d34f3b6d0b9aa740ffaa2d2c9",
+      "rear": "6288e852ad7ad74916861c1ee1ce303cd033811dff20c0a0fa5601b5c1dfdcad",
+      "combat": "363fe821e433a0571577f1850ab41b137808c3520c5ff91d72d4244e25581775"
+    },
+    "sheetSha256": "d857a78002981618f97a5e7a98b8e5a37a277cdb9feee28ea8f6f42775d60cf3"
   }
 }

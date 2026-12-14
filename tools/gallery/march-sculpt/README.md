@@ -1467,3 +1467,14 @@ Fit three wardrobes with `check-road-gear.mjs`. On the three creatures, run `che
 * [Root Fingerling](../../../docs/animation/root-fingerling.gif) · `rootfingerling.py` · Contact falls on frame 46 at 24 fps.
 * [Gutter Double](../../../docs/animation/gutter-double.gif) · `gutterdouble.py` · Contact falls on frame 50 at 24 fps.
 * [Warehouse of One Body](../../../docs/animation/warehouse-one-body.gif) · `warehouseonebody.py` · Contact falls on frame 56 at 24 fps.
+
+### A berth for a city
+
+Fit the Signal Mate wardrobe with `check-road-gear.mjs`. On the five creatures, run `check-beast-variants.mjs` with WebGL and verify the colours of the silk, shale, grate, scales and shingles in each region.
+
+* [Upstream Widow](../../../docs/animation/upstream-widow.gif) · `upstream_widow.py` · Contact falls on frame 63 at 24 fps.
+* [Culvert Bishop](../../../docs/animation/culvert-bishop.gif) · `culvertbishop.py` · Contact falls on frame 50 at 24 fps.
+* [Keeper Beneath the Grate](../../../docs/animation/keeper-beneath-grate.gif) · `keeperbeneathgrate.py` · Contact falls on frame 60 at 24 fps.
+* [Direction Eater](../../../docs/animation/direction-eater.gif) · `directioneater.py` · Contact falls on frame 44 at 24 fps.
+* [Destination Without Land](../../../docs/animation/destination-without-land.gif) · `destinationwithoutland.py` · Contact falls on frame 54 at 24 fps.
+* [Signal Mate](../../../docs/animation/signal-mate.gif) · `signalmate.py` · Contact falls on frame 49 at 24 fps.

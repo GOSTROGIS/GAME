@@ -483,6 +483,39 @@
       "Yield": 96
     }
   },
+  "8b62f3c32402c93c690bf4792b1676148e54c5bf5d01444d5098355794fc22ed": {
+    "key": "bestiary/culvert_bishop",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
+  "fa70fe5c9b11c4b8d79bf7c3469bc02cc368ab8b3a34429deb2b836ff5c2ca37": {
+    "key": "bestiary/destination_without_land",
+    "frames": {
+      "Idle": 122,
+      "Move": 56,
+      "Attack": 108,
+      "Hit": 34,
+      "Victory": 128,
+      "Yield": 98
+    }
+  },
+  "e2be649f3039b0299763dc1baa112ab8705bf9ca76851a98c533d5b3d6f72dfa": {
+    "key": "bestiary/direction_eater",
+    "frames": {
+      "Idle": 109,
+      "Move": 38,
+      "Attack": 88,
+      "Hit": 26,
+      "Victory": 99,
+      "Yield": 89
+    }
+  },
   "5203384b79f79421f300421e136fac2a05e7a45ea14057c49ced7556c131b382": {
     "key": "bestiary/ditchfold_creeper",
     "frames": {
@@ -877,6 +910,17 @@
       "Hit": 20,
       "Victory": 84,
       "Yield": 57
+    }
+  },
+  "e838af162aa1b1c1e1769ad4fd2b056a086301c305e7646255c9e1a758f60292": {
+    "key": "bestiary/keeper_beneath_grate",
+    "frames": {
+      "Idle": 124,
+      "Move": 52,
+      "Attack": 98,
+      "Hit": 33,
+      "Victory": 108,
+      "Yield": 92
     }
   },
   "2aeadd79b925bad61a8a0528b23c89a917cc0f592593543a7ad8e9a5b8a80ace": {
@@ -1693,6 +1737,17 @@
       "Yield": 30
     }
   },
+  "5c112245cbd10d177db0818ebbeede06e1880b98b0f258cb7d14a6e8a0dadcab": {
+    "key": "bestiary/signal_mate",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "cfa040b84ecf0b8e56e018e60f29cafc2e7ee6e47a3cd031d6523307897e07a1": {
     "key": "bestiary/slag_foreman",
     "frames": {
@@ -1944,6 +1999,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "ed34af4ee952e72f4dbe83c2ae5f4d8150839beafb39942ad04de3e495fb1e13": {
+    "key": "bestiary/upstream_widow",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 114,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
     }
   },
   "3a89055efd19faac69d19f80cf553753b19fd1aafee55234198abe6bacea5a93": {

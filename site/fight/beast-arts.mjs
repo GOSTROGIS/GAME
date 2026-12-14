@@ -52,6 +52,10 @@ function bind(model,yaw,form,id){
     }
     else if((id==='coral_reeve'||id==='warehouse_one_body')&&n==='lamp')part='focus';
     else if(id==='moonless_netling'&&n==='net3')part='web';
+    else if(id==='destination_without_land'&&/^token[0-3]$/.test(n)){
+      part='toll';
+      band=Number(n.at(-1));
+    }
     else if(id==='root_fingerling'&&/^finger[0-4]$/.test(n)){
       part='digit';
       band=Number(n.at(-1));
@@ -181,6 +185,12 @@ function motion(name,body,t,{part,side:s,band}){
       // Fold across the opening to ward, then focus inwards to cast.
       if(name==='Guard')return [0,-s*(6+breath*2),0];
       return [0,s*(14*hit-5*wind-3*echo),0];
+    }
+    case 'toll':{
+      if(name!=='Sigil')return [0,0,0];
+      // Quarter-second envelopes keep the four pendants inside the arch.
+      const peak=(9+2*band)/24;
+      return [0,8*wave(t,peak-.25,peak,peak+.25),0];
     }
     case 'digit':{
       if(name!=='Dart')return [0,0,0];

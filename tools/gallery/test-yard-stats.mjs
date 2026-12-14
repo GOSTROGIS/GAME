@@ -291,6 +291,21 @@ test('the warehouse unlocks three gear sets, a reaching hand, a reflection and a
   for(const id of [shade,store])assert.deepEqual(disciplines(id),['melee','magic']);
 });
 
+test('the sluice carries four wraiths to a walking city and a single signaler',()=>{
+  checkOpponentPresets(['signal_mate']);
+  const shades=['upstream_widow','culvert_bishop','keeper_beneath_grate','direction_eater'];
+  const city='destination_without_land';
+  for(const id of [...shades,city,'signal_mate']){
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(a=>a.id===id).name);
+    assert.equal(hasBeastVariants('bestiary/'+id),id!=='signal_mate');
+  }
+  for(const id of shades)assert.equal(battleStats(id).anatomy.form,'wraith');
+  assert.equal(battleStats(city).anatomy.form,'cityGolem');
+  assert.equal(legacyProfiles[city].group,'bosses');
+  assert.equal(battleStats(city,{tier:4}).level,41);
+  for(const id of [...shades,city])assert.deepEqual(disciplines(id),['melee','magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',
