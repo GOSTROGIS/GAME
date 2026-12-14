@@ -27,7 +27,7 @@ const fieldForms = {
   // The riderless shadow gallops at the same pace as a courser, but
   // the suspended bells carry its summons beyond the hoof strike.
   spectralCourser:'last_outrider',
-  golem:'pikeflower crucible_pear ladle_bough antlered_cairn',
+  golem:'eastmost_penitent pikeflower crucible_pear ladle_bough antlered_cairn',
   hare:'bootlace_leveret satchel_jack mist_hare',
   ray:'castfin plummet_ray', toad:'weir_mother counterpoise_frog',
   mantis:'pollen_skater gloam_cricket', tortoise:'anther_barge vellum_tortoise pail_newt',
@@ -50,7 +50,7 @@ const fieldForms = {
   colony:'the_borrowed_saint parish_that_walks crypt_assembler communion_walker orchard_below',
   creeper:'root_fingerling hawser_hand sleeve_crawler',
   wraith:'needle_pilgrim captain_under_keel upstream_widow culvert_bishop keeper_beneath_grate direction_eater gutter_double urn_whisper choirmaster_without_lungs breathless_note interval_thief aisle_floater puddle_face river_remembers_backward exhale_rag',
-  relic:'bog_charm_tender wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
+  relic:'ninth_breath_collector bog_charm_tender wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
   bell:'bell_without_tower vesper_engine',
   carapace:'crucible_centurion pelvis_paladin',
   // The upright shell carries enough glass for a second reflective

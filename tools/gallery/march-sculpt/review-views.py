@@ -6712,6 +6712,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "destination_erased":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.118, (0, -0.055, 1.463), 3.47),
+                    (1.454, 0.047, (0, 0.0, 1.463), 3.47),
+                    (3.14, 0.037, (0, -0.055, 1.463), 3.47),
+                    (0.67, 0.191, (0, -0.055, 1.463), 3.47),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "sleeve_crawler":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.043, 0.959), 3.399),
+                    (1.47, 0.166, (0, -0.043, 0.959), 3.399),
+                    (3.14, 0.037, (0, -0.043, 0.959), 3.399),
+                    (0.563, 0.177, (0, -0.043, 0.959), 3.399),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "hollow_smelter":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.181, 0.091, (0, -0.046, 1.441), 3.361),
+                    (1.431, 0.064, (0, -0.046, 1.441), 3.361),
+                    (3.14, 0.037, (0, -0.046, 1.441), 3.361),
+                    (-0.617, 0.141, (0, -0.046, 1.441), 3.361),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "ninth_breath_collector":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.073, (0, 0, 1.236), 2.769),
+                    (1.571, 0.144, (0, 0, 1.236), 2.769),
+                    (3.14, 0.152, (0, 0, 1.236), 2.769),
+                    (0.764, 0.316, (0, 0, 1.236), 2.769),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "lung_tax_office":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 1.294))
+        c.data.ortho_scale = 4.21
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.411 if name == "combat" else 0.139))
+            * 3
+        )
+    if path.name == "eastmost_penitent":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (1.048, 0.29, (0, -1.117, 0.72), 4.51),
+                    (1.559, 0.107, (0, -1.117, 0.72), 4.51),
+                    (4.301, 0.317, (0, -1.117, 0.72), 4.51),
+                    (-0.849, 0.427, (0, -1.117, 0.72), 4.51),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

@@ -58,6 +58,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Pin the sleeve into the leather beside the cinder lining.
+  hollow_smelter:{Forearm1:[.139,-.1041,.4823]},
   // Fasten the handle at the crown of the weave, above both drawstrings.
   wicker_child:{Head:[-.1582,.4167,-.0997]},
   // The brow fastening sits on the skull, clear of the Drifter’s bronze nimbus.

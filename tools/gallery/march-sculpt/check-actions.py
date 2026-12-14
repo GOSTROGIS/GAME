@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "eastmost_penitent": (146, 48, 112, 38, 127, 119),
+    "lung_tax_office": (120, 46, 88, 28, 112, 96),
+    "ninth_breath_collector": (116, 48, 94, 26, 112, 76),
+    "hollow_smelter": (122, 48, 92, 32, 114, 88),
+    "sleeve_crawler": (132, 54, 97, 28, 114, 91),
+    "destination_erased": (114, 46, 100, 30, 116, 84),
     "empty_caravan": (154, 52, 128, 43, 143, 122),
     "river_remembers_backward": (120, 46, 88, 28, 112, 96),
     "puddle_face": (116, 48, 94, 26, 112, 76),
@@ -663,6 +669,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "eastmost_penitent",
+    "lung_tax_office",
+    "hollow_smelter",
+    "sleeve_crawler",
+    "destination_erased",
     "empty_caravan",
     "puddle_face",
     "master_cubit",
@@ -1251,6 +1262,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "ninth_breath_collector",
     "river_remembers_backward",
     "needle_pilgrim",
     "marrow_factor",
@@ -1659,6 +1671,7 @@ def sample(frame):
             "basin_skate",
             "needle_pilgrim",
             "resonance_beadle",
+            "ninth_breath_collector",
             "foghorn_wailer",
             "mildew_lantern",
             "bell_dust_bat",
@@ -1788,6 +1801,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
             assert low > 0.001, (name, frame, low)
+        elif actor == "destination_erased":
+            assert low > -0.008, (name, frame, low)
         elif actor == "folded_registrar":
             assert low > 0.01, (name, frame, low)
         elif actor == "rope_larva":
@@ -2058,6 +2073,129 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "eastmost_penitent":
+
+        def pilgrim(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            assert np.ptp(pilgrim(f"Shin.{s}"), axis=0).max() < 0.0001
+            assert np.ptp(pilgrim(f"Foot.{s}"), axis=0).max() < 0.0001
+        if name == "Move":
+            assert np.ptp(pilgrim("Root")[:, 1, 3]) > 0.251
+        if name == "Attack":
+            tip = (
+                pilgrim("Last")
+                @ np.linalg.inv(np.array(rig.data.bones["Last"].matrix_local))
+                @ np.array([0, -2.72, 1.078, 1])
+            )
+            assert np.allclose(tip[58, :3], [0.033, -3.008, 0.691], atol=0.001)
+
+    if actor == "lung_tax_office":
+
+        def tax(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Crown", "Refund"} | {f"Stack.{j}" for j in range(4)} | {
+            f"Rack.{j}" for j in range(4)
+        } <= moving
+        for j in range(6):
+            foot = tax(f"Foot.{j}")[:, :3, 3]
+            if name == "Move":
+                assert np.ptp(foot[:, 2]) > 0.184
+            else:
+                assert np.ptp(foot, axis=0).max() < 0.0001
+        if name == "Attack":
+            stream = tax("Refund")[:, :3, 3]
+            assert (
+                stream[:, 1].argmin() == 48
+                and np.linalg.norm(stream[48] - [0, -2.26, 1.314]) < 0.001
+            )
+    if actor == "ninth_breath_collector":
+
+        def tithe_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Bowl", "Base", "Lung", "Ghost", "Mask.1", "Mask.-1"} <= moving
+        for i in range(9):
+            n = (
+                "Head"
+                if i == 0
+                else "Mask.1" if i == 1 else "Mask.-1" if i == 8 else f"Mask.{i}"
+            )
+            local = np.linalg.inv(tithe_track(n)) @ tithe_track(f"Line.{i}")
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+            if name == "Attack":
+                scale = np.linalg.norm(tithe_track(f"Glow.{i}")[:, :3, 0], axis=1)
+                assert np.flatnonzero(scale > 0.92)[0] == 5 + 4 * ((i - 1) % 9)
+        if name == "Attack":
+            assert (
+                np.linalg.norm(tithe_track("Ghost")[50, :3, 3] - [0, -1.884, 1.177])
+                < 0.0001
+            )
+
+    if actor == "hollow_smelter":
+
+        def pressure(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for j in range(14):
+            assert np.ptp(pressure(f"Tail.{j}")[:, :3, :3], axis=0).max() > 0.081
+        for s in [-1, 1]:
+            if name == "Move":
+                assert np.ptp(pressure(f"Foot.{s}")[:, 2, 3]) > 0.127
+            if name == "Attack":
+                assert np.ptp(pressure(f"Foot.{s}"), axis=0).max() < 0.0001
+        size = np.linalg.norm(pressure("Jet")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert (
+                np.linalg.norm(pressure("Flare")[46, :3, 3] - [0, -0.926, 1.124])
+                < 0.001
+            )
+            assert (
+                np.linalg.norm(pressure("Jet")[46, :3, 3] - [0, -2.374, 1.124]) < 0.001
+            )
+            assert size[46] > 0.999 and size[66] < 0.004
+        else:
+            assert size.max() < 0.004
+
+    if actor == "sleeve_crawler":
+
+        def sleeve_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for j in (0, 1):
+                foot = sleeve_track(f"Lip.{s}.{j}")
+                if name == "Move":
+                    assert (
+                        np.ptp(foot[:, 2, 3]) > 0.141 and np.ptp(foot[:, 1, 3]) > 0.341
+                    )
+                if name == "Attack":
+                    assert abs(foot - foot[0]).max() < 0.0001
+        for i in range(3):
+            smoke = sleeve_track(f"Breath.{i}")
+            assert f"Breath.{i}" in moving
+            anchor = np.linalg.inv(sleeve_track("Head")) @ smoke
+            assert np.ptp(anchor[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Attack":
+                assert np.linalg.norm(smoke[49, :3, 0]) > 1.101
+
+    if actor == "destination_erased":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for k in ("Knell", "Road", "Axle"):
+                for i in range(6 if k == "Axle" else 3):
+                    n = f"{k}.{s}.{i}"
+                    assert n in moving, n
+                    if k == "Axle":
+                        assert np.ptp(track(n)[:, 2, 3]) < 0.001
+                    if k == "Road" and name == "Attack":
+                        size = np.linalg.norm(track(n)[:, :3, 2], axis=1)
+                        assert size.argmax() == 54 and size[54] > 4.37
     if actor == "empty_caravan":
 
         def convoy(n):

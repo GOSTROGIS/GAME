@@ -71,6 +71,11 @@ function bind(model,yaw,form,id){
     else if(id==='puddle_face'&&/^eye-?1$/.test(n))part='turnpuddleface';
     else if(id==='river_remembers_backward'&&/^ebb-?1$/.test(n))part='turnriverremembersbackward';
     else if(id==='empty_caravan'&&n==='cart1')part='turnemptycaravan';
+    else if(id==='sleeve_crawler'&&n==='breath1')part='turnsleevecrawler';
+    else if(id==='ninth_breath_collector'&&/^mask-?1$/.test(n))part='turnninthbreathcollector';
+    else if(id==='destination_erased'&&n==='knell10')part='turndestinationerased';
+    else if(id==='lung_tax_office'&&/^stack[0-3]$/.test(n))part='turnlungtaxoffice';
+    else if(id==='eastmost_penitent'&&n==='point')part='turneastmostpenitent';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -291,6 +296,11 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turnpuddleface':return [0,name==='Sigil'?s*5*hit:0,0];
     case 'turnriverremembersbackward':return [0,name==='Sigil'?s*7*hit:0,0];
     case 'turnemptycaravan':return [0,name==='Guard'?4*breath:0,0];
+    case 'turnsleevecrawler':return [0,name==='Dart'?11*hit:0,0];
+    case 'turnninthbreathcollector':return [0,name==='Sigil'?s*6*hit:0,0];
+    case 'turndestinationerased':return [name==='Sigil'?6*hit:0,0,0];
+    case 'turnlungtaxoffice':return [name==='Sigil'?7*hit:0,0,0];
+    case 'turneastmostpenitent':return [name==='Guard'?5*breath:0,0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

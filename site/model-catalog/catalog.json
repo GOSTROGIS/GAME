@@ -1,5 +1,5 @@
 {
-  "revision": "d2f23fe1df7c2a7254131da5834d66eaa2eec3ee",
+  "revision": "d9230757087c8ffa8743f94ff789a2b7bfc966aa",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -3049,25 +3049,25 @@
       }
     },
     "bestiary/destination_erased": {
-      "model": "work/actor-drafts/bestiary/destination_erased/destination-erased-authored.glb",
-      "sha256": "b8a6be8d1dc0c2bc089cc3feb8c97a5498efa25bc314b74dfad8e202b9bd5cbb",
-      "bytes": 11891208,
+      "model": "work/actor-drafts/bestiary/destination_erased/courtyard/model.glb",
+      "sha256": "43dbcf8a104dcabc31d2948c881689ead6ca7bb5dc6efe954f79c0037893293f",
+      "bytes": 4834792,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796968799,
-        "commit": "b83a26703712cad9e2c4f916d9b46cab96542b33"
+        "commit": "d9230757087c8ffa8743f94ff789a2b7bfc966aa",
+        "timestamp": 1797226632
       }
     },
     "bestiary/sleeve_crawler": {
-      "model": "work/actor-drafts/bestiary/sleeve_crawler/sleeve-crawler-authored.glb",
-      "sha256": "92af4e29c3405d61055eb6bc76e056b71695117ba9d343ee481f19b1281a669a",
-      "bytes": 5117196,
+      "model": "work/actor-drafts/bestiary/sleeve_crawler/courtyard/model.glb",
+      "sha256": "8533a3eeadabdb11f59c86c43a58619c315c9c348d10d4dd6e7c44d40247b3b0",
+      "bytes": 6985252,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948496,
-        "commit": "5b74e5624f208d0d6660700b7867312c26dc2469"
+        "commit": "d9230757087c8ffa8743f94ff789a2b7bfc966aa",
+        "timestamp": 1797226632
       }
     },
     "bestiary/exhale_rag": {
@@ -3093,36 +3093,36 @@
       }
     },
     "bestiary/hollow_smelter": {
-      "model": "work/actor-drafts/bestiary/hollow_smelter/hollow-smelter-authored.glb",
-      "sha256": "d4c8d34c73fe3a799c2d2e0e19601d13a40d71c632bef8b6286194f4fa1010d1",
-      "bytes": 5642676,
+      "model": "work/actor-drafts/bestiary/hollow_smelter/courtyard/model.glb",
+      "sha256": "e860c6ae563ac811ff75221018deaae02d9e1ab6cde6cda9ffc60cef194b518c",
+      "bytes": 6106724,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796967632,
-        "commit": "6279c6093ffe17ce54e2cc4d17de42dfa21dfe20"
+        "commit": "d9230757087c8ffa8743f94ff789a2b7bfc966aa",
+        "timestamp": 1797226632
       }
     },
     "bestiary/ninth_breath_collector": {
-      "model": "work/actor-drafts/bestiary/ninth_breath_collector/ninth-breath-collector-authored.glb",
-      "sha256": "7efc0f01fbdcf65457bbd0b849c4948ec0b3d84fb6495e896b22f04967fa0eb4",
-      "bytes": 8947268,
+      "model": "work/actor-drafts/bestiary/ninth_breath_collector/courtyard/model.glb",
+      "sha256": "63e500b9d4d089938d13fd1fcdef493d9d2505000635a78df1a4963d1c28da49",
+      "bytes": 7683016,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796967632,
-        "commit": "6279c6093ffe17ce54e2cc4d17de42dfa21dfe20"
+        "commit": "d9230757087c8ffa8743f94ff789a2b7bfc966aa",
+        "timestamp": 1797226632
       }
     },
     "bestiary/lung_tax_office": {
-      "model": "work/actor-drafts/bestiary/lung_tax_office/lung-tax-office-authored.glb",
-      "sha256": "060dbadfb745a6ca54ed9000190818148560be108f391b8bd9ba158583ce2a2d",
-      "bytes": 13265564,
+      "model": "work/actor-drafts/bestiary/lung_tax_office/courtyard/model.glb",
+      "sha256": "bd97d270b1b69cf955fffff0db390091645ecafad78412b308b512292220255e",
+      "bytes": 6968488,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796967632,
-        "commit": "6279c6093ffe17ce54e2cc4d17de42dfa21dfe20"
+        "commit": "d9230757087c8ffa8743f94ff789a2b7bfc966aa",
+        "timestamp": 1797226632
       }
     },
     "bestiary/salt_compass": {
@@ -3170,14 +3170,14 @@
       }
     },
     "bestiary/eastmost_penitent": {
-      "model": "work/actor-drafts/bestiary/eastmost_penitent/eastmost-penitent-authored.glb",
-      "sha256": "37d1866e127efbc902161253f13b11f9208b29dfbebc8227606ea7aec91f66fe",
-      "bytes": 7493904,
+      "model": "work/actor-drafts/bestiary/eastmost_penitent/courtyard/model.glb",
+      "sha256": "406e5091c5f215f9bcaa8179c2f10bd31b84acb351d1a1e8953d91ef7a20d826",
+      "bytes": 5900104,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796964587,
-        "commit": "bd78626358fb51601b627ac2948727cc6158f0e6"
+        "commit": "d9230757087c8ffa8743f94ff789a2b7bfc966aa",
+        "timestamp": 1797226632
       }
     },
     "bestiary/destination_without_land": {

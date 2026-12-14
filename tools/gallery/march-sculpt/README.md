@@ -1718,3 +1718,14 @@ Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../
 * [Puddle Face](../../../docs/animation/puddle-face.gif) · `puddleface.py` · Contact falls on frame 50 at 24 fps.
 * [The River That Remembers Backward](../../../docs/animation/river-remembers-backward.gif) · `riverremembersbackward.py` · Contact falls on frame 48 at 24 fps.
 * [The Empty Caravan](../../../docs/animation/empty-caravan.gif) · `emptycaravan.py` · Contact falls on frame 69 at 24 fps.
+
+### The last breath east
+
+Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Destination Erased](../../../docs/animation/destination-erased.gif) · `destinationerased.py` · Contact falls on frame 54 at 24 fps.
+* [Sleeve Crawler](../../../docs/animation/sleeve-crawler.gif) · `sleevecrawler.py` · Contact falls on frame 49 at 24 fps.
+* [Hollow Smelter](../../../docs/animation/hollow-smelter.gif) · `hollowsmelter.py` · Contact falls on frame 46 at 24 fps.
+* [Collector of the Ninth Breath](../../../docs/animation/ninth-breath-collector.gif) · `ninthbreathcollector.py` · Contact falls on frame 50 at 24 fps.
+* [The Lung-Tax Office](../../../docs/animation/lung-tax-office.gif) · `lungtaxoffice.py` · Contact falls on frame 48 at 24 fps.
+* [Eastmost Penitent](../../../docs/animation/eastmost-penitent.gif) · `eastmostpenitent.py` · Contact falls on frame 58 at 24 fps.

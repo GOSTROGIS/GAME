@@ -633,6 +633,33 @@ test('the measure of the river reaches the march',()=>{
   assert.deepEqual(disciplines('empty_caravan'),['melee']);
 });
 
+test('two bosses and the last pilgrim carry the eastern road',()=>{
+  for(const id of ['destination_erased', 'lung_tax_office']){
+    const boss=legacyProfiles[id];
+    assert.equal(boss.group,'bosses');
+    assert.equal(boss.catalog,'bestiary');
+    assert.equal(Object.values(boss.training).reduce((sum,n)=>sum+n,0),ranksPerTier);
+    assert(hasBeastVariants('bestiary/'+id));
+    assert.deepEqual(disciplines(id),['melee','magic']);
+  }
+  checkOpponentPresets(['hollow_smelter']);
+  assert.equal(battleStats('sleeve_crawler').anatomy.form,'creeper');
+  assert(hasBeastVariants('bestiary/sleeve_crawler'));
+  assert.deepEqual(disciplines('sleeve_crawler'),['melee', 'ranged']);
+  assert.equal(battleStats('ninth_breath_collector').anatomy.form,'relic');
+  assert(hasBeastVariants('bestiary/ninth_breath_collector'));
+  assert.deepEqual(disciplines('ninth_breath_collector'),['melee', 'magic']);
+  assert.equal(battleStats('destination_erased').anatomy.form,'bastion');
+  assert(hasBeastVariants('bestiary/destination_erased'));
+  assert.deepEqual(disciplines('destination_erased'),['melee', 'magic']);
+  assert.equal(battleStats('lung_tax_office').anatomy.form,'bastion');
+  assert(hasBeastVariants('bestiary/lung_tax_office'));
+  assert.deepEqual(disciplines('lung_tax_office'),['melee', 'magic']);
+  assert.equal(battleStats('eastmost_penitent').anatomy.form,'golem');
+  assert(hasBeastVariants('bestiary/eastmost_penitent'));
+  assert.deepEqual(disciplines('eastmost_penitent'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

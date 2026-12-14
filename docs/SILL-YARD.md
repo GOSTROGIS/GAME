@@ -2926,6 +2926,56 @@ At dawn a line of empty carts carried the sound of the water over the next hill.
 
 Watch for the red line under the rising canvas. Move clear of the lead wheel as the lantern swings. Contact falls on frame 69 at 24 fps.
 
+## The last breath east
+
+### Destination Erased
+
+[Strike](animation/destination-erased.gif) · [Four views](../site/model-catalog/views/bestiary-destination_erased.webp) · [Face study](destination-erased-face.jpg)
+
+Someone had scraped the end of the road off the map. The last cart kept going. Its wheels were still audible when the lamps came on.
+
+The bells swing back as the road lifts. Leave the lane before the six markings stretch toward you. Contact falls on frame 54 at 24 fps.
+
+### Sleeve Crawler
+
+[Strike](animation/sleeve-crawler.gif) · [Four views](../site/model-catalog/views/bestiary-sleeve_crawler.webp) · [Face study](sleeve-crawler-face.jpg)
+
+A worker rolled up a sleeve and watched it crawl away along the bench. The puff of air it left behind tasted of coal.
+
+Smoke coils over the cuff. Cross the stream as the copper tilts. Contact falls on frame 49 at 24 fps.
+
+### Hollow Smelter
+
+[Strike](animation/hollow-smelter.gif) · [Four views](../site/model-catalog/views/bestiary-hollow_smelter.webp) · [Face study](hollow-smelter-face.jpg)
+
+The Smelter picked up the sleeve and tried it on. Every seam swelled with the sound of a bellows.
+
+Sidestep when the pipe draws the blue flame tight. Contact falls on frame 46 at 24 fps.
+
+### Collector of the Ninth Breath
+
+[Strike](animation/ninth-breath-collector.gif) · [Four views](../site/model-catalog/views/bestiary-ninth_breath_collector.webp) · [Face study](ninth-breath-collector-face.jpg)
+
+The Collector waited for the ninth breath. By the eighth, the workers had learned to count with their hands.
+
+Move behind cover before the ninth mask lights. Contact falls on frame 50 at 24 fps.
+
+### The Lung-Tax Office
+
+[Strike](animation/lung-tax-office.gif) · [Four views](../site/model-catalog/views/bestiary-lung_tax_office.webp) · [Face study](lung-tax-office-face.jpg)
+
+Four chimneys took turns exhaling. In the office below, a clerk divided the day’s air into equal shares.
+
+The stacks draw inward. Leave the blue windows as the counting house exhales. Contact falls on frame 48 at 24 fps.
+
+### Eastmost Penitent
+
+[Strike](animation/eastmost-penitent.gif) · [Four views](../site/model-catalog/views/bestiary-eastmost_penitent.webp) · [Face study](eastmost-penitent-face.jpg)
+
+The Penitent carried one share east across the salt and opened it at the end of the road. In the distance a wheel began to turn.
+
+Watch the purple collar. Leave the straight shadow of the taper as the shoulders draw back. Contact falls on frame 58 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

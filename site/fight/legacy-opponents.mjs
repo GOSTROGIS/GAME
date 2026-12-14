@@ -2077,6 +2077,39 @@ export const legacyProfiles={
     move:[69,3.450,0,1.182,'Watch for the red line under the rising canvas. Move clear of the lead wheel as the lantern swings.',{radius:0.924,engage:2.526,centers:[[0.267,2.526]]}],
     recovery:1.932
   },
+  destination_erased:{
+    group:'bosses',catalog:'bestiary',regionalCoats:true,name:'Destination Erased',region:'Hearthmere',
+    training:{vigor:3,endurance:2,resolve:2,focus:3},
+    move:[54,2.89,0,2.867,'The bells swing back as the road lifts. Leave the lane before the six markings stretch toward you.',.92],
+    recovery:1.22
+  },
+  sleeve_crawler:{
+    group:'bestiary',name:'Sleeve Crawler',region:'Cinderward',
+    move:[49,2.771,0,1.310,'Smoke coils over the cuff. Cross the stream as the copper tilts.',.58],
+    recovery:1.23
+  },
+  hollow_smelter:{
+    group:'bestiary',name:'Hollow Smelter',region:'Cinderward',
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:2,focus:1},
+    move:[46,2.398,0,2.924,'Sidestep when the pipe draws the blue flame tight.',.297],
+    recovery:1.22
+  },
+  ninth_breath_collector:{
+    group:'bestiary',regionalCoats:true,name:'Collector of the Ninth Breath',region:'Cinderward',
+    move:[50,2.032,0,2.232,'Move behind cover before the ninth mask lights.',.554],
+    recovery:1.16
+  },
+  lung_tax_office:{
+    group:'bosses',catalog:'bestiary',name:'The Lung-Tax Office',region:'Cinderward',
+    regionalCoats:true,training:{vigor:3,endurance:1,strength:2,resolve:2,focus:2},
+    move:[48,2.98,0,2.696,'The stacks draw inward. Leave the blue windows as the counting house exhales.',.72],
+    recovery:1.27
+  },
+  eastmost_penitent:{
+    group:'bestiary',name:'Eastmost Penitent',region:'Salt Waste Frontier',
+    move:[58,3.792,0,1.305,'Watch the purple collar. Leave the straight shadow of the taper as the shoulders draw back.',{radius:0.784,engage:3.008,centers:[[0.033,3.008]]}],
+    recovery:1.863
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

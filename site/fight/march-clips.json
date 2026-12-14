@@ -626,6 +626,17 @@
       "Yield": 76
     }
   },
+  "43dbcf8a104dcabc31d2948c881689ead6ca7bb5dc6efe954f79c0037893293f": {
+    "key": "bestiary/destination_erased",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "fa70fe5c9b11c4b8d79bf7c3469bc02cc368ab8b3a34429deb2b836ff5c2ca37": {
     "key": "bestiary/destination_without_land",
     "frames": {
@@ -756,6 +767,17 @@
       "Hit": 28,
       "Victory": 118,
       "Yield": 88
+    }
+  },
+  "406e5091c5f215f9bcaa8179c2f10bd31b84acb351d1a1e8953d91ef7a20d826": {
+    "key": "bestiary/eastmost_penitent",
+    "frames": {
+      "Idle": 146,
+      "Move": 48,
+      "Attack": 112,
+      "Hit": 38,
+      "Victory": 127,
+      "Yield": 119
     }
   },
   "699ca237e4265c19bd88ed8b8b668d10286e09bb6c71184f0e85435de3da915f": {
@@ -1088,6 +1110,17 @@
       "Yield": 68
     }
   },
+  "e860c6ae563ac811ff75221018deaae02d9e1ab6cde6cda9ffc60cef194b518c": {
+    "key": "bestiary/hollow_smelter",
+    "frames": {
+      "Idle": 122,
+      "Move": 48,
+      "Attack": 92,
+      "Hit": 32,
+      "Victory": 114,
+      "Yield": 88
+    }
+  },
   "711b4374c7480e55d8eaee5ab5e23bdf56aee437a0a3d0ca2751534cdae896af": {
     "key": "bestiary/house_that_cares",
     "frames": {
@@ -1328,6 +1361,17 @@
       "Hit": 29,
       "Victory": 131,
       "Yield": 86
+    }
+  },
+  "bd97d270b1b69cf955fffff0db390091645ecafad78412b308b512292220255e": {
+    "key": "bestiary/lung_tax_office",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "74b36b2f506756ae5133af68e4e22465e56b44860cf7fe4cb1b2fd369ee3667a": {
@@ -1581,6 +1625,17 @@
       "Hit": 28,
       "Victory": 118,
       "Yield": 88
+    }
+  },
+  "63e500b9d4d089938d13fd1fcdef493d9d2505000635a78df1a4963d1c28da49": {
+    "key": "bestiary/ninth_breath_collector",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "ba4286e591000722063792bd54dd0cb85e767d7868822ea5c8df3ddcb070c72b": {
@@ -2450,6 +2505,17 @@
       "Hit": 31,
       "Victory": 112,
       "Yield": 79
+    }
+  },
+  "8533a3eeadabdb11f59c86c43a58619c315c9c348d10d4dd6e7c44d40247b3b0": {
+    "key": "bestiary/sleeve_crawler",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f": {

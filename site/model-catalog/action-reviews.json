@@ -5836,5 +5836,89 @@
       "combat": "00808a814bfc8b15787f6bc87fe4cabb688c6e39ac00c8975643c7111bd782a5"
     },
     "sheetSha256": "1f56bcf91fe6b07ff8e6985ac47b2febeaa9e229d992e758ba444aad4262e52d"
+  },
+  "bestiary/destination_erased": {
+    "sha256": "43dbcf8a104dcabc31d2948c881689ead6ca7bb5dc6efe954f79c0037893293f",
+    "portrait": "assets/bestiary/forms/last-pest-cart/destination-erased-v1.png",
+    "portraitSha256": "021da3750943ec7f4294585e35591013338e9fded1d794e9ac930ca685c3c6ba",
+    "silhouette": "Five rib frames carry a continuous vaulted pall over a twelve-wheel carriage. Six separate bells swing on outriggers as the white road unspools.",
+    "rear": "A sealed double door carries a sixteen-point brass compass with a ring pull, paired hinge straps and twin pinnacles.",
+    "views": {
+      "study": "557e8dbe0ee714cc3a5cdf8fa543ffe380f549806b5c7a65646a061c98a167e4",
+      "side": "7528818e3e5dd6b748914c254b29133cd798b18a5bffc478c866b97478b2689e",
+      "rear": "4f504da4e4fee2f011fe672280213de1ed84a87f5f1a97baebcfab2f2d616850",
+      "combat": "e14525e305362d069131a33a98713fe4627e002937152114edd70c4732f7c092"
+    },
+    "sheetSha256": "b52b32d725941635e4d34366c1297937c8fcd27294f1675f4d3c2b0dcd5affbc"
+  },
+  "bestiary/sleeve_crawler": {
+    "sha256": "8533a3eeadabdb11f59c86c43a58619c315c9c348d10d4dd6e7c44d40247b3b0",
+    "portrait": "assets/bestiary/forms/breath-tithe/sleeve-crawler-v2.png",
+    "portraitSha256": "ec0eb5e7560f96fc05dc62d41f63a045e00d26e2aabcd727969a71b49b256118",
+    "silhouette": "Two open cuff mouths scuttle ahead of a breathing knot. Smoke bends into the chased copper ring before it reaches out.",
+    "rear": "Herringbone weaves through the back bends, gathered between gold thread seams and paired loops of folded wool.",
+    "views": {
+      "study": "bb58591a62520f0544d8cea0dc81f514a169dabdff4b806252b57d308bcaf4ae",
+      "side": "a6db31bffa65858e213fda8ac8e56d47cdc80861d12420846019363e95cb7dc0",
+      "rear": "1f09fad835f34c5710487a3977ff3d63737f17365ea9cd93344cf7bdb82f946a",
+      "combat": "e04e6123fe32d19f6cefcb39553836d624502077a794eeb71d823495e7ad15e8"
+    },
+    "sheetSha256": "eaac39f3273ff51f1656e99b851952f631bd34ade99dee058af2ff771dd5e5fb"
+  },
+  "bestiary/hollow_smelter": {
+    "sha256": "e860c6ae563ac811ff75221018deaae02d9e1ab6cde6cda9ffc60cef194b518c",
+    "portrait": "assets/bestiary/forms/breath-tithe/hollow-smelter-v2.png",
+    "portraitSha256": "251db4eb1cecde4ff64fd37815ef29c89c0491675a76037250c061e113106a37",
+    "silhouette": "A hollow leather hood and an open apron surround twisted blue flame. Bronze bellows and trailing scorched wrist wraps flank the opening.",
+    "rear": "A double spine of raised stitching runs down the deeply folded leather. Fourteen oscillating split tails fall in two lengths.",
+    "views": {
+      "study": "e486e03f08e7bc63ca96d7f49736c118f24b536b57d728cdb75155b0a2f8fa01",
+      "side": "8f5ae279ec9f9bb1cf7dc4e5791d0df350f57a4e5e25bc02d1df986602622e3f",
+      "rear": "7ab5d15aa2eff913786af64602caee8ccd37f42810fa3043617fd7b321eb8628",
+      "combat": "556135eea83fcf14a4d51a8e4d359be727f91185e26768cfb7a106d55743b9dd"
+    },
+    "sheetSha256": "59b779fd1c9337bbd24b5d5e69fe3222d29cf9f80c2a881cf25f331dd0b9ba25"
+  },
+  "bestiary/ninth_breath_collector": {
+    "sha256": "63e500b9d4d089938d13fd1fcdef493d9d2505000635a78df1a4963d1c28da49",
+    "portrait": "assets/bestiary/forms/breath-tithe/ninth-breath-collector-v1.png",
+    "portraitSha256": "9be272e4ad0ebe6ba72bbc076928e8c29e90a10ccd4230a64d78f04212ca6504",
+    "silhouette": "Eight empty coroners orbit the hourglass bellows. The ninth mask lights last and steals the air down the centre.",
+    "rear": "Hammered shells have closed backs, a deep facial recess and paired bronze filters. Separate chains and vent tubes hang free beneath the cage.",
+    "views": {
+      "study": "66e91ff304e080fc19348246902e2a405ec55911d97c02c695d088d673aa06c4",
+      "side": "4c585cccd28a647e41baf7b0019b26d4bfb277ea896381b61a476a0f414252f2",
+      "rear": "94bdaa4154ef7133f33e9e8668f8580ebed125bdebdbdda4045ca9575a5ca6b1",
+      "combat": "8605beca32b6d7f7a8592e21d230f59267853c81058142cf3de17a0d04b40a52"
+    },
+    "sheetSha256": "7823d8cca4de1a163b4aa408dff6d5d559c718496de98cd43eef17c2594259f5"
+  },
+  "bestiary/lung_tax_office": {
+    "sha256": "bd97d270b1b69cf955fffff0db390091645ecafad78412b308b512292220255e",
+    "portrait": "assets/bestiary/forms/breath-tithe/lung-tax-office-v1.png",
+    "portraitSha256": "0b1eab813f2261ff0baa8a8d62601963fd24b043359e9be5a7c7de988ff4519b",
+    "silhouette": "Four curved vents draw in as thirty-two empty coats lift from the walls. Blue breath gathers in three tiers of pointed windows above six flared copper feet.",
+    "rear": "Straps and copper rivets converge at the roof funnel. A second counting bay faces back across the ash road, framed by two rows of coats.",
+    "views": {
+      "study": "a1878014f9c8d49062b88c20d29827ed69f3f2006c177472a0e8fc210e8b6eaf",
+      "side": "25eb33f3333dd422a0a40d09de9462f04573f9ed100c22100285b4ee36754d8b",
+      "rear": "28067737f2ec1021f3d9de08b8e52d2f3ec630becb7da5e74e91ecdf0760603d",
+      "combat": "f01a188cb1b5c253854f07d2df0dde9c2feb017ab1d27d329fb13cd59685809d"
+    },
+    "sheetSha256": "8cb391e370f78885d0998206993d5af057bed1ff7833edf7f7009f2d0830ccbd"
+  },
+  "bestiary/eastmost_penitent": {
+    "sha256": "406e5091c5f215f9bcaa8179c2f10bd31b84acb351d1a1e8953d91ef7a20d826",
+    "portrait": "assets/bestiary/forms/white-ague/eastmost-penitent-v3.png",
+    "portraitSha256": "77b74ff5c0cc16c885cd8eb26273c01eb8ddae404fc029ae47add88750a4e867",
+    "silhouette": "Offset knees stay fixed while the back draws the long taper across the salt. Angular shoulder plates frame a violet joint ring. Pale flakes diminish toward the distant point.",
+    "rear": "Frayed tendons join the splayed shoulders. Two distinct shins fold past one another at different depths with the heel ridges exposed.",
+    "views": {
+      "study": "1aafe9596b2577f1a1c9d1d2791d70b6935cbcf0e2fd2bee87da68c39192f030",
+      "side": "20d4dd78c270637c13a0002184ffbe01dbb4725bc4343742275637934ecc9076",
+      "rear": "3730a3cbffd2f08b3a1611df1082753d870f989e2432be630108a788052022f7",
+      "combat": "307040f22473075d11b8417563997452def1fee5d9a6490e001b25bdb4d26470"
+    },
+    "sheetSha256": "8013310c987092bc83e5fefe8e9b6a3f737908e5f17e68b5fd70be7466ea74d8"
   }
 }
