@@ -1,0 +1,20 @@
+{
+  "sha256": "a65104e4c6a6a12127cda15e751c5b1afa94a3882c5d5220a2eda815533a7e57",
+  "joint": "Parasol",
+  "bones": 27,
+  "meshes": 18,
+  "animationClips": 6,
+  "sampledVertices": 54786,
+  "movedVertices": 11823,
+  "peakTravelInModelDiagonals": 0.07036667110348652,
+  "changedPixels": 1227,
+  "modelPixels": 5873,
+  "stats": {
+    "Attack": 7985,
+    "Hit": 7177,
+    "Idle": 5027,
+    "Move": 7214,
+    "Victory": 6241,
+    "Yield": 7464
+  }
+}
