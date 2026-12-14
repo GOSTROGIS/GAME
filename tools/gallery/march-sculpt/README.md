@@ -1320,3 +1320,12 @@ Check the bucket rim and spoon from the combat camera, then follow the last gour
 * [Vesta Sill](../../../docs/animation/vesta-sill.gif) · `vesta.py` · Contact falls on frame 39 at 24 fps.
 * [Calder Vestry](../../../docs/animation/calder-vestry.gif) · `calder.py` · Contact falls on frame 55 at 24 fps.
 * [Istel Hake](../../../docs/animation/istel-hake.gif) · `istel.py` · Contact falls on frame 42 at 24 fps.
+
+### The bed at the floodgate
+
+Check the bellows of Anka’s pipes and the pages of the hymn book. Belda’s coins should meet at the centre of the marked circle. After publishing, open each leader’s account and test both Yard links on a narrow screen.
+
+* [Dorcas Wrenlow](../../../docs/animation/dorcas-wrenlow.gif) · `dorcas.py` · Contact falls on frame 50 at 24 fps.
+* [Anka Mire](../../../docs/animation/anka-mire.gif) · `anka.py` · Contact falls on frame 49 at 24 fps.
+* [Belda Strake](../../../docs/animation/belda-strake.gif) · `belda.py` · Contact falls on frame 49 at 24 fps.
+* [Lida Parry](../../../docs/animation/lida-parry.gif) · `lida.py` · Contact falls on frame 47 at 24 fps.

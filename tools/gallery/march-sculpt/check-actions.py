@@ -8,6 +8,10 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "lida_parry": (137, 46, 97, 25, 123, 87),
+    "belda_strake": (116, 48, 92, 28, 112, 90),
+    "anka_mire": (118, 48, 102, 26, 122, 88),
+    "dorcas_wrenlow": (116, 48, 94, 26, 112, 76),
     "istel_hake": (128, 54, 88, 28, 117, 89),
     "calder_vestry": (118, 46, 96, 27, 108, 84),
     "vesta_sill": (126, 44, 88, 26, 108, 86),
@@ -452,6 +456,10 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "lida_parry",
+    "belda_strake",
+    "anka_mire",
+    "dorcas_wrenlow",
     "istel_hake",
     "calder_vestry",
     "vesta_sill",
@@ -1597,6 +1605,152 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "lida_parry":
+        assert {
+            "Dial",
+            "Braid",
+            "Lamp",
+            "Shadow",
+            "Ring",
+            "Gnomon",
+            "Temple.1",
+            "Temple.-1",
+            "Fan.1",
+            "Fan.-1",
+            "Wind.1",
+            "Wind.-1",
+        } <= moving
+
+        def lida_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for parent, child in (
+            ("Hand.1", "Gnomon"),
+            ("Hand.-1", "Ring"),
+            ("Head", "Dial"),
+        ):
+            rel = np.linalg.inv(lida_track(parent)) @ lida_track(child)
+            assert abs(rel - rel[0]).max() < 0.0001
+        for s in (-1, 1):
+            forearm = np.linalg.inv(lida_track(f"Forearm.{s}")) @ lida_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = lida_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.12 and np.ptp(foot[:, 1, 3]) > 0.349
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        hinge = np.linalg.inv(lida_track("Ring")) @ lida_track("Lamp")
+        assert np.ptp(hinge[:, :3, 3], axis=0).max() < 0.0001
+        road = np.linalg.norm(lida_track("Road")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert road.argmax() == 47 and road[47] > 0.999
+        else:
+            assert road.max() < 0.001
+
+    if actor == "belda_strake":
+
+        def belda_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Knell"), ("Hand.1", "Abacus")]:
+            hold = np.linalg.inv(belda_track(hand)) @ belda_track(prop)
+            assert abs(hold - hold[0]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = belda_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Move":
+            left, right = [belda_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.112
+            for ankle in [left, right]:
+                assert np.ptp(ankle[:, 1, 3]) > 0.338
+                assert np.ptp(ankle[:, 2, 3]) > 0.089
+        if name == "Attack":
+            for i in range(6):
+                track = belda_track(f"Penny.{i}")[46 + i, :3, 3]
+                assert abs(track[1] + 2.202) < 0.001
+                assert abs(np.linalg.norm(track[[0, 2]] - [0, 1.19]) - 0.267) < 0.001
+                bead = np.linalg.inv(belda_track("Abacus")) @ belda_track(f"Pearl.{i}")
+                assert np.ptp(bead[:, :3, 3], axis=0).max() > 0.113
+
+    if actor == "anka_mire":
+
+        def choir(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for s, item in [(-1, "Spine"), (1, "Cantor")]:
+            assert {item, f"Stole.{s}", f"Pipe.{s}"} <= moving
+            hold = np.linalg.inv(choir(f"Hand.{s}")) @ choir(item)
+            assert abs(hold - hold[0]).max() < 0.0001
+            if name == "Attack":
+                foot = choir(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Move":
+            l, r = [choir(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(l[:, 2, 3] - r[:, 2, 3]) > 0.075
+            assert np.min(l[:, 2, 3] - r[:, 2, 3]) < -0.075
+        if name == "Attack":
+            for i in range(7):
+                joint = f"Leaf.{i}"
+                relation = np.linalg.inv(choir("Spine")) @ choir(joint)
+                assert abs(relation[:, :3, 3] - relation[0, :3, 3]).max() < 0.0001
+            tips = []
+            for s in (-1, 1):
+                fork = f"Fork.{s}"
+                local = rig.data.bones[fork].matrix_local
+                pos = np.array([*rig.data.bones[fork].head_local, 1]) + [
+                    0.013 * s,
+                    0,
+                    0.311,
+                    0,
+                ]
+                tips.append((choir(fork) @ np.linalg.inv(np.array(local)) @ pos)[:, :3])
+            assert np.argmin(tips[1][:, 1]) == 49 and tips[1][49, 1] < -1.52
+            assert np.linalg.norm(tips[1] - tips[0], axis=1).min() > 0.04
+
+    if actor == "dorcas_wrenlow":
+
+        def post_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Flame",
+            "Rushlight",
+            "Ember",
+            "Writ",
+            "Seal",
+            "Bag",
+            "Tippet",
+        } <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(post_track(parent)) @ post_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            pinned(f"Hand.{s}", "Writ" if s < 0 else "Rushlight")
+            foot = post_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        pinned("Rushlight", "Flame")
+        pinned("Writ", "Seal")
+        for i in range(4):
+            label = f"Fingers{i}"
+            assert label in moving
+            pinned("Hand.-1", label)
+        if name == "Attack":
+            tip = post_track("Flame")[:, :3, 3]
+            assert tip[:, 1].argmin() == 50 and abs(tip[50, 0]) < 0.042
+            assert tip[50, 1] < -1.33 and 1.40 < tip[50, 2] < 1.42
+
     if actor == "istel_hake":
         assert {
             "Hood",

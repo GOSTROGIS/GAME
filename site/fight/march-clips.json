@@ -3783,6 +3783,17 @@
       "Yield": 81
     }
   },
+  "28fdd8975de6724e41e7c6c1576b573369a8db62f19c56c7c372443ce1cf9732": {
+    "key": "register/anka_mire",
+    "frames": {
+      "Idle": 118,
+      "Move": 48,
+      "Attack": 102,
+      "Hit": 26,
+      "Victory": 122,
+      "Yield": 88
+    }
+  },
   "87a0ccb2203e15ffc61e3d5c80d3f3c7bff0390382e6214cf2a7d30dda34ed10": {
     "key": "register/arda_ducket",
     "frames": {
@@ -3825,6 +3836,17 @@
       "Hit": 22,
       "Victory": 88,
       "Yield": 68
+    }
+  },
+  "fbb1d3629e2521811d0dd4bd4d8fd40f8d06e439106623603c1550675c79877f": {
+    "key": "register/belda_strake",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 92,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 90
     }
   },
   "1c1e8c078a4af58b13df6e9a4593eb18f152577eaf1dca7d787e8b9b4fa82927": {
@@ -3924,6 +3946,17 @@
       "Hit": 23,
       "Victory": 106,
       "Yield": 78
+    }
+  },
+  "c3eb07b2bb47703ef19691258fb94d165eade8d0bc09d190c50dbb5f5e039d6f": {
+    "key": "register/dorcas_wrenlow",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "ad5f63665647a23ef1de603d8c54493bf188740843c31cc6be88f0e1f4afae0f": {
@@ -4210,6 +4243,17 @@
       "Hit": 21,
       "Victory": 88,
       "Yield": 69
+    }
+  },
+  "381738f681d5b991f0d07545c4d0e67949371c858e0ea4eef250600e82e4d65e": {
+    "key": "register/lida_parry",
+    "frames": {
+      "Idle": 137,
+      "Move": 46,
+      "Attack": 97,
+      "Hit": 25,
+      "Victory": 123,
+      "Yield": 87
     }
   },
   "455d6379771550cc2d0a54859b8a64adec3230bb66968fbdae0e1df286c37acd": {

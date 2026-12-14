@@ -76,8 +76,12 @@ export async function publishRegisters({registerStudy,image,link,e,section,shell
     const indexed=[...members,...h.members];
     const {member,office,parts,witnesses}=leaders.get(h.id);
     const account=parts.map((part,i)=>i%2?leaderLink(part):e(part)).join('');
+    // Vesper's bundled fight predates the catalog's underscore IDs.
+    const fighter=encodeURIComponent(member.id==='vesper_cant'?'vesper-cant':member.id);
+    const matches='<p><a href="'+e(link('fight/?player='+fighter))+'">Play as '+e(member.name)+'</a> · '+
+      '<a href="'+e(link('fight/?opponent='+fighter))+'">Challenge '+e(member.name)+'</a></p>';
     const leadership='<div class="chapter" id="leadership"><div><span class="eyebrow">Faction leader · '+e(office)+'</span>'+
-      '<h2><a href="#'+member.id+'">'+e(member.name)+'</a></h2><p>'+account+'</p></div>'+
+      '<h2><a href="#'+member.id+'">'+e(member.name)+'</a></h2><p>'+account+'</p>'+matches+'</div>'+
       '<div><span class="eyebrow">Named in the accounts of</span>'+witnesses.map(id=>
         '<p>'+leaderLink(id)+' · '+e(houses.get(id).name)+'</p>').join('')+'</div></div>';
     const words=[h.name,office,h.region,h.formerly,h.opening,...indexed.flatMap(x=>[x.name,x.role,x.kind,x.beast?.name])];

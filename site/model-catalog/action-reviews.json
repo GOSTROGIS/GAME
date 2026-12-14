@@ -2882,5 +2882,61 @@
       "combat": "1763b4bd44aeaf4a28102f3fb334460765938f41038094f204d0dff0f46d9808"
     },
     "sheetSha256": "198ed80bacc46f13f72aeee1ae47334081081978cb2d577492dc0ea078d4a0fa"
+  },
+  "register/dorcas_wrenlow": {
+    "sha256": "c3eb07b2bb47703ef19691258fb94d165eade8d0bc09d190c50dbb5f5e039d6f",
+    "portrait": "site/factions/fen_post/dorcas_wrenlow.png",
+    "portraitSha256": "e51252414c9bc37d8e400bb7fdbf6689bc4c661f72539791197bfd7b1093a464",
+    "silhouette": "Nine brass lamp caps crown a sweep of penny-red and silver curls. Ink stains both hands and traces one cheek. As the pardon swings clear, the rushlight flares.",
+    "rear": "The pleated parchment collar rises above a scalloped blackberry cape. Stitched flames run in columns between its folds. Spare writs ride at her hip.",
+    "views": {
+      "study": "453b39572e9a42520dca330e06df12093ee2b232690c897e28cdd0a4e7a7a0e0",
+      "side": "7ea1e8988c9ad6759fffe55c4ee9256cf8b81eafdb7040943352272bc3f99fa6",
+      "rear": "7d9440ab3198e3fb1c8d62260bc04479b2a019f0e00ed44ef5b651b00ab732c5",
+      "combat": "8f37c5b552c907cbac7bc1d9e66828d06cf89ac8ddba6e27df86ed7efe1b0dce"
+    },
+    "sheetSha256": "cf59fee5d896d2138793127e031a93a378c07c3c33b3fecc1d386e7cff52edcc"
+  },
+  "register/anka_mire": {
+    "sha256": "28fdd8975de6724e41e7c6c1576b573369a8db62f19c56c7c372443ce1cf9732",
+    "portrait": "site/factions/lock_brethren/anka_mire.png",
+    "portraitSha256": "b005b8584df67693702d3517709b6c2638e0efa79aa6101d5885bd235704e953",
+    "silhouette": "Grey eyes above an embroidered chin strap, with a silver headband and a braided knot. Ten iron pipes open behind the precentor. Her seven-leaf hymnal retains a luminous note on its hinge. A resonant fork rises in the other hand.",
+    "rear": "Two racks of stepped organ pipes sit on a brass cradle. The tallest flank her hair above a dark choir cope edged in a double row of gold and silver.",
+    "views": {
+      "study": "86f47e33061803f5ba31bbacaee09eff007def88ca65f8689d74cc2a1af6ba6f",
+      "side": "7b7b50d971834094647212faa6aae808fa2cbf86f542f7d6fbb4b7503d897283",
+      "rear": "e391995b6d78d01a67820be28b23920fcdee3e432ed94013b9e0ecac76becc02",
+      "combat": "005ccf58b886445302959b8075b076bc3879d6201f2462cc5344c74890469f92"
+    },
+    "sheetSha256": "cb23846af4b0745de17fc24170c9136b48d96d15c1f23dcc87f03c5649a4f319"
+  },
+  "register/belda_strake": {
+    "sha256": "fbb1d3629e2521811d0dd4bd4d8fd40f8d06e439106623603c1550675c79877f",
+    "portrait": "site/factions/penny_mourners/belda_strake.png",
+    "portraitSha256": "375e35e403ace78236c1e4e344060002f48119ad6e52ff4e924c92c75d3f976c",
+    "silhouette": "A gold molar flashes under Belda’s tall, pearl-bound black veil. Six black keys swing above a six-row funeral abacus. A gilded penny crowns her staff.",
+    "rear": "Six mourning pins form a fan above the scalloped veil. Plum skirts part to reveal black pleats and chains of pennies.",
+    "views": {
+      "study": "ba5d6956868c46d8ab20bbd1919b85da481ec1f3c1e83a5d19e65104204611d0",
+      "side": "f252bf456e9397093b0e8f7503a5622d9518f9ed7b5f21e416febce12044149d",
+      "rear": "eb65060a582d3bd1df1c0f745f46f7387099126c9a3a23fd2f38a3af1ccc7ccc",
+      "combat": "e27a8915ef861616a10131b3744be1b2172bb180399da280ca8c76ff975fe135"
+    },
+    "sheetSha256": "129d51fb40f554fa85cb7dc6c7f256a5084a58d43859f822c1412c28dad67002"
+  },
+  "register/lida_parry": {
+    "sha256": "381738f681d5b991f0d07545c4d0e67949371c858e0ea4eef250600e82e4d65e",
+    "portrait": "site/factions/noon_exiles/lida_parry.png",
+    "portraitSha256": "824dc16dbcdb2fcbe461a76d390b76c7820d7c8b4acdadb8f6485452de216bcf",
+    "silhouette": "A broken dial follows the thin black profile. The lantern swings beneath her fist and a tiny silhouette turns inside it. Lida points the lost road with a brass gnomon and follows barefoot.",
+    "rear": "Two sand-coloured silk falls separate under the dial. An ink braid banded in gold hangs between them. Behind the bright lantern face a blind disk shields the road from view.",
+    "views": {
+      "study": "e9c3fcfc31f9588ce017447ccc1d39b45c8d932d24cbd940320bca4cd424bd27",
+      "side": "c4e7811a7d244a7b556f772d729be8be3fc5143cf6693ca710e9a5f4b187cf8d",
+      "rear": "7d922cb5349fc2d127a67474a23c0d28b4d33e0135f0b6fced0c4f44b8f87f52",
+      "combat": "05f607b735b95059bb43a897a3973ccd5ba86cbde621fa3e9bca2a1eae2afeff"
+    },
+    "sheetSha256": "33da5f9204a01374fab7a07486a7c890ff137c6adec2b9f23a240028ada3a9d2"
   }
 }

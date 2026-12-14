@@ -944,6 +944,30 @@ export const legacyProfiles={
     move:[42,2.617,0,2.136,'Istel raises the salt pane. Step clear of the chain before the bell sounds.',.55],
     recovery:1.07
   },
+  dorcas_wrenlow:{
+    group:'register',catalog:'register',register:'fen_post',name:'Dorcas Wrenlow',region:'Warden Reed',
+    opponentTraining:{vigor:1,endurance:3,dexterity:3,resolve:1,focus:2},
+    move:[50,2.42,0,2.23,'She reads the pardon by rushlight. Step outside the flare when the seal swings away.',.56],
+    recovery:1.02
+  },
+  anka_mire:{
+    group:'register',catalog:'register',register:'lock_brethren',name:'Anka Mire',region:'Sluice Chapel',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:3,focus:2},
+    move:[49,1.769,0,2.201,'The pipes spread as the hymn book opens. Move across her path when the fork starts to ring.',.62],
+    recovery:1.084
+  },
+  belda_strake:{
+    group:'register',catalog:'register',register:'penny_mourners',name:'Belda Strake',region:'Cairnmarket',
+    opponentTraining:{vigor:3,endurance:1,dexterity:1,resolve:3,focus:2},
+    move:[49,2.864,0,2.289,'The last bead crosses the frame. Leave the circle before the pennies gather.',{radius:.662,engage:2.202}],
+    recovery:1.167
+  },
+  lida_parry:{
+    group:'register',catalog:'register',register:'noon_exiles',name:'Lida Parry',region:'White Meridian',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,focus:3},
+    move:[47,3.357,0,2.402,'Lida lifts the lantern above her eyes. Leave the golden road before the shadow arrives.',.61],
+    recovery:1.18
+  },
   sera_dusk:{
     group:'cast',name:'Sera Dusk',region:'Graven March',
     opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:2,resolve:3},

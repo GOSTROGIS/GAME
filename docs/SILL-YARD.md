@@ -10,6 +10,8 @@ March fighters stream individually from the same production revision as their ga
 
 A gold lane fixes its direction as soon as it appears. [Slag Tapper](https://gostrogis.github.io/GAME/fight/?player=slag_tapper&opponent=slag_tapper&player-region=Dunmire&region=Veil%20Coast%20Frontier&player-tier=4&tier=2) shifts the lane sideways between taps. Each early hit deals a fifth of the total damage before rounding. The double blow lands in the middle and deals the remaining share. A missed tap loses its share. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax or sparks will spread in all directions. Your fighter spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
 
+Visit the [faction registers](https://gostrogis.github.io/GAME/factions/) to follow the testimony of all 33 leaders. In any leader’s account, **Play as** selects that fighter and **Challenge** puts them across the Yard from you. Try [Dorcas Wrenlow against Anka Mire](https://gostrogis.github.io/GAME/fight/?player=dorcas_wrenlow&opponent=anka_mire) to play through the dispute at the floodgate.
+
 [Combat skills and armour](YARD-STATS.md) cover melee, ranged and magic, with shared humanoid growth up to 999 and narrower beast skills. Use Q for Crush, E for Dart, R for Sigil and hold F to guard. Guard just before impact for a free counter. The [combat motion guide](YARD-EXPEDITIONS.md) covers the Blender gestures, linked grips and creature poses. Every faction register now opens with a leader whose account links to the other witnesses.
 
 Under **Stats · Growth**, choose **Practice** to set all six ranks immediately. Choose **Earned** and win to earn marks for the selected fighter. Open Growth between fights to compare both fighters, invest marks or refund ranks. Choose **Gear** and select either wearer. A [travelling outfit](TRAVELLING-GEAR.md) has 27 combinations of head, shoulder and wrist pieces. The preview shows how equipment changes health, damage and speed. **Equip** saves the choices for that fighter and side. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/GAME/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
@@ -1159,6 +1161,40 @@ He tips the spoon. Leave the ring before the five salt clusters fall. Contact fa
 The key fitted a lock on Istel’s public chain. She opened it underwater. On the far side of the glass, a driver lay beating time against the pane. She held up the spoon so he could see the reflection of his wife.
 
 Istel raises the salt pane. Step clear of the chain before the bell sounds. Contact falls on frame 42 at 24 fps.
+
+## The bed at the floodgate
+
+### Dorcas Wrenlow
+
+[Strike](animation/dorcas-wrenlow.gif) · [Four views](../site/model-catalog/views/register-dorcas_wrenlow.webp) · [Face study](dorcas-wrenlow-face.jpg)
+
+Calder brought the wet rushlight to Dorcas. When she lit it again, the boy she had failed to pardon spoke the address of the lowest gate. She put the wick between her teeth and swam.
+
+She reads the pardon by rushlight. Step outside the flare when the seal swings away. Contact falls on frame 50 at 24 fps.
+
+### Anka Mire
+
+[Strike](animation/anka-mire.gif) · [Four views](../site/model-catalog/views/register-anka_mire.webp) · [Face study](anka-mire-face.jpg)
+
+Anka knew the boy’s hand on the scrap of music beneath the pillow. His last note rose out of the stave like a curl of smoke. She sang it with the gate ajar, and a shoe came through the bars.
+
+The pipes spread as the hymn book opens. Move across her path when the fork starts to ring. Contact falls on frame 49 at 24 fps.
+
+### Belda Strake
+
+[Strike](animation/belda-strake.gif) · [Four views](../site/model-catalog/views/register-belda_strake.webp) · [Face study](belda-strake-face.jpg)
+
+Belda found the receipt she had hidden in the heel. Heat from the sixth stool had eaten the debtor’s name. A second line of ink, visible only in the shadow of the paper, named the man who had bought him.
+
+The last bead crosses the frame. Leave the circle before the pennies gather. Contact falls on frame 49 at 24 fps.
+
+### Lida Parry
+
+[Strike](animation/lida-parry.gif) · [Four views](../site/model-catalog/views/register-lida_parry.webp) · [Face study](lida-parry-face.jpg)
+
+Lida turned the lantern away from the wall. For the first time her own shadow stood still. It laid one finger beside the buyer’s name and traced the little mark he made every winter she survived.
+
+Lida lifts the lantern above her eyes. Leave the golden road before the shadow arrives. Contact falls on frame 47 at 24 fps.
 
 ## Bring a reviewed fighter into the yard
 

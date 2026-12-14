@@ -54,7 +54,7 @@ try{
   assert.deepEqual(routes,new Set(dungeons.map(d=>d.id)));
   const foes=await page.locator('.duel').evaluateAll(links=>links.map(a=>a.dataset.foe));
   assert.equal(new Set(foes).size,foes.length);
-  assert(foes.length>=25);
+  assert.equal(foes.length,registers.length);
   assert(foes.includes('vesper-cant'));
   assert.equal(await page.locator('#defeated').textContent(),`0 / ${foes.length} leaders beaten`);
   const seen=new Set();

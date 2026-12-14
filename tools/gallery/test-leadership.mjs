@@ -7,6 +7,7 @@ import march from '../../packages/content/src/march-roster.json' with {type:'jso
 import {wardCast, order} from './infirmary.mjs';
 import {processionCast} from './procession.mjs';
 import {publishRegisters, registers, registerPath, verifyRegisters} from './factions.mjs';
+import {encounter} from '../../site/fight/encounter.mjs';
 import {readLeadership} from './leadership.mjs';
 
 const merge = (base, extra) => [...base, ...extra.filter(x => !base.some(y => y.id === x.id))];
@@ -54,9 +55,20 @@ test('readers can reach all leaders and follow every reference back', async () =
     assert(index.includes('href="' + link(registerPath(id)) + '#' + member.id + '"'), id + ' investigation link');
   }
   const graph = new Map();
+  const playable = new Set();
   for (const [id, {member, office}] of leaders) {
     const html = pages.get(link(registerPath(id) + 'index.html'));
     assert(index.includes(member.name + ' · ' + office));
+    const fighter = member.id === 'vesper_cant' ? 'vesper-cant' : member.id;
+    const chapter = html.split('id="leadership"')[1].split('</div>')[0];
+    const play = 'fight/?player=' + encodeURIComponent(fighter);
+    const challenge = 'fight/?opponent=' + encodeURIComponent(fighter);
+    assert(chapter.includes('href="' + link(play) + '"'), id + ' player link');
+    assert(chapter.includes('href="' + link(challenge) + '"'), id + ' challenge link');
+    const duel = encounter(fighter, {playerId: fighter});
+    assert.equal(duel.playerId, fighter);
+    assert.equal(duel.opponent, fighter);
+    playable.add(fighter);
     assert(html.includes('href="#' + member.id + '"'));
     assert(html.includes('<article id="' + member.id + '"'));
     assert.equal(html.match(/class="folio"/g)?.length, 54);
@@ -66,6 +78,7 @@ test('readers can reach all leaders and follow every reference back', async () =
     assert(!edges.includes(id));
     graph.set(id, new Set(edges));
   }
+  assert.equal(playable.size, registers.length);
   const reached = new Set(['order_of_the_last_bed']);
   for (const id of reached) {
     for (const target of graph.get(id)) {
