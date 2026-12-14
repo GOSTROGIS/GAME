@@ -5080,5 +5080,89 @@
       "combat": "d0ad2dbac0f7044909cd2f09443105f10cd6446bdfc068145b63c1b656e402ae"
     },
     "sheetSha256": "118f9b9461f2bac4fe04f804d3da7783c60e00f158a0e44fcf926b2145ca87b9"
+  },
+  "bestiary/ledger_crawler": {
+    "sha256": "91bf9a622548e05767bde450e1fd3203cb580c305b8a5c438e9c874a04c4e8d8",
+    "portrait": "assets/bestiary/forms/ashbound/ledger-crawler-v1.png",
+    "portraitSha256": "b60057fe8906e7689135ff60f87413a2a2a2efa6d9058eefb68b8ed3bfd8d860",
+    "silhouette": "Eight cuffed boots carry a scorched ledger. Each knee has a raised clasp. Uneven signatures sit clear of the leather covers and a strip of lit writing slides out before the stamp.",
+    "rear": "Five bands close the spine. Two loops of interlocked iron cross the boards. Eight hanging debt tags answer the footfall at different times.",
+    "views": {
+      "study": "dee1ed69c36d9963161e6b2dc076568aab69a00066702e9842b573ab145c241c",
+      "side": "6c8524254fa1013616f3215ccc61d9002d8992b7662cb1116aa404509e4c8167",
+      "rear": "0ac0518f9357a92e12ae67525b549db0c1ee91c44dbdf476426246716ef13f6d",
+      "combat": "d9171a91cea045abe892d5c636e9b802e944ea79d000116e6d36d80d153042b9"
+    },
+    "sheetSha256": "8f66094965f03e91614a73d2b4b3430c0e12dc69bafba19d3b0cf0fe35ebd36e"
+  },
+  "bestiary/cinder_mourner": {
+    "sha256": "712f7c9290ff91de7b95266541045ddc439f7e589d6553eb50cb66d23aaf2915",
+    "portrait": "assets/bestiary/forms/ashbound/cinder-mourner-v1.png",
+    "portraitSha256": "bb7687ab0d1352a496974cac99d88ba58b238a1cc416a5aa61e49e990aa5ef8a",
+    "silhouette": "An arched hood encloses the mourning veil. The funeral attendant cups a clay tag, parting both hands to let two unfinished farewells pass.",
+    "rear": "Three separate lengths of burned cloth break the back silhouette with ember-flecked fringes. Openings on both sides clear two layers of bound sleeves.",
+    "views": {
+      "study": "57036df641beefee75e055ecfdf9d8fcb5ad0799704fdb44b8435ef9e307827c",
+      "side": "1fd031082e904776d6f3406db77ac06000408f2c9a8e524f3aa378b5ecb0bc27",
+      "rear": "21226113359e42c8d465144cfee0066efd80062ddd24d39ad90ce2b93ece1e24",
+      "combat": "4c76c0c1d9248cd2e34aa1c4d4683a309ad1a1d60b2d7fc360f1ef358858dcb8"
+    },
+    "sheetSha256": "eca66d3357560b52510d2e61e47e56f1fc5dddee023c868bbbd34d2094cc714e"
+  },
+  "bestiary/tagless_stalker": {
+    "sha256": "296e53a04e39bee19869e336add088e734a0e4dd420d14c88f2b6a815c9b5547",
+    "portrait": "assets/bestiary/forms/ashbound/tagless-stalker-v1.png",
+    "portraitSha256": "a40fb4719df18b0e276813bc79e13c15908a9010f83171d160fd469ddd2bb2bc",
+    "silhouette": "A smooth flint mask tapers above crossed scarf loops. Long articulated fingers hang beside independent pleats with frayed hems.",
+    "rear": "A two-joint wake rises from the lower spine and connects to the scarf. Layers of translucent curls and sparks move through its volume.",
+    "views": {
+      "study": "7c0b5cda8f463f6b2866dc82778d76c7ecf63d7179c780fb1897a1d8f22ddb26",
+      "side": "cf9bdf1dfad282e32a43424d0761e60ef439704408ee1c9531f2209f3ec9eb66",
+      "rear": "be1c18ec3176d5e049047dd5ce830c79c9750ac17a704acdb1b9f179aa9dd83b",
+      "combat": "23dcb5f1ff8efde363c8e10f2435c30d0813f49f75424f420d6ee229f05404ed"
+    },
+    "sheetSha256": "2b57ab15c0a7962524c533a4d228ed2ef6ded4ce2d2cc44cf19dd7e21c2fb469"
+  },
+  "bestiary/cairn_hound": {
+    "sha256": "3d200024ca6683f92698809b98218e0de41de66c8d9fcfd69e5f1e1643edaadb",
+    "portrait": "assets/bestiary/forms/cairn-beasts/cairn-hound-v1.png",
+    "portraitSha256": "a265db97395c4c7b95426c1f9397a5921045c07a0914649601bc19e113d9ce3a",
+    "silhouette": "The bridge descends in four stepped facets, above a hinged jaw and staggered teeth. Feet split into four clawed toes apiece.",
+    "rear": "Asymmetric burial slates overlap the shoulders and hips. Thin seams of amber break through lichen and smoke-grey pelage.",
+    "views": {
+      "study": "5aa11a1d445d8fd2827228a8311ff361c37f02de78bbc91f60a2cddd675a2041",
+      "side": "87b33ec508af6f3aa9b38d98d77cf1a0a2ecb53905f2600fedbb2d68c8279c52",
+      "rear": "c1cc2611361bdaac74edf0b5786c9d38ca2a5ec2da5e1b7eab006cf695076a98",
+      "combat": "4f199214f2f9c525e524aa08fe64c98d7e780b609f445e960e166229f123b7be"
+    },
+    "sheetSha256": "f52e9bdb4b4363f9d0b09932819d1a85f489bcd98c974ac76535a1cf3412b0cc"
+  },
+  "bestiary/mirebound": {
+    "sha256": "5d6506b9d5e223aab0a2555a62a045e18d8f92f5efea2b98a9c855624f9e17b6",
+    "portrait": "assets/bestiary/forms/drowned-parish/mirebound-v2.png",
+    "portraitSha256": "3cb5eee5a04403d80a4becdd2b242c7b86d7dfa83502793db54a3b610254b713",
+    "silhouette": "Four woven reed rings frame a narrow funeral mask. The ribs curve from the spine into an open sternum. One fist carries three pale ripples, the other hand trails a spiral of thorns.",
+    "rear": "The upper streamers part behind the exposed spine. Twelve weighted strips fall in pairs from the reed girdle, leaving the long bony feet visible.",
+    "views": {
+      "study": "d016445b908ad5a764f4a37448543f187fb7f43c08bdfa5e31d88b3497000fad",
+      "side": "3aea4fcfd6914f279683319905bef73ed20df9a31f6886f96ba321585ff95bdd",
+      "rear": "5e81e8a4f9cb0deefbbf5ace0f497107acefe83d8db038adf3104dd05a9ae4f6",
+      "combat": "f0dc7fd2f78f200cea54eb1906c40bcc43a82dfff9717b771616271baa42ec37"
+    },
+    "sheetSha256": "5f80c915650f3d44f2d1764fb9de9128f4bd824ef8d8a055da804249dd562df0"
+  },
+  "bestiary/vestry_drifter": {
+    "sha256": "8c0598fa04d4a4893eb68b55c58ec5de76131e4223f1947514e7e01413e738ed",
+    "portrait": "assets/bestiary/forms/drowned-parish/vestry-drifter-v1.png",
+    "portraitSha256": "687167b501b614608957225364be09eb2a84889bbcb8ddf98cfbb57224afccb8",
+    "silhouette": "Light gathers between two curling arms of water. The jaw drops beneath a triple nimbus as the wake sweeps forward.",
+    "rear": "The open ribs gather at a segmented spine. Two trains of torn vestry silk lift separately from the shoulders.",
+    "views": {
+      "study": "88b016b8185d45cfd1544565cef4bbb0df479dc322acaba1fcce7426fe3634f7",
+      "side": "3c0b6d53d9b85cd8b2a4a0b1cf46236069734e4d0badb276d5e7dcce9fc91ea1",
+      "rear": "6cad717d6dbd97f785fd614d6fc6e7d5d1b007bc803a9c1bc0f3c271cd6723a8",
+      "combat": "2edb29f6672c0fa5625fe0cac2a8a4bfff4cbd546d934e0ed83c0d9f43bf1f45"
+    },
+    "sheetSha256": "4aa29e21af077bc2e179b4966db7b5f86e91be2b70a0798862305de3d9611afa"
   }
 }

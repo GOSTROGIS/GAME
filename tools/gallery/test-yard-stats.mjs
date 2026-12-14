@@ -499,6 +499,19 @@ test('the five travelers at the farther bank keep the same growth rules across t
   checkOpponentPresets(ids);
 });
 
+test('the ledger and hound retain their own anatomy beside four equipped parish fighters',()=>{
+  const people=['cinder_mourner','tagless_stalker','mirebound','vestry_drifter'];
+  checkOpponentPresets(people);
+  for(const [id,form] of [['ledger_crawler','crawler'],['cairn_hound','hound']]){
+    assert.equal(battleStats(id).anatomy.form,form);
+    assert(hasBeastVariants('bestiary/'+id));
+    assert.deepEqual(disciplines(id),['melee']);
+  }
+  for(const id of [...people,'ledger_crawler','cairn_hound']){
+    assert.equal(legacyProfiles[id].group,'bestiary');
+  }
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

@@ -1778,6 +1778,40 @@ export const legacyProfiles={
     move:[53,2.35,0,1.74,'The two urns tip back. Step outside the silver arcs when they fold together.',.86],
     recovery:.94
   },
+  ledger_crawler:{
+    group:'bestiary',name:'Ledger Crawler',region:'Hearthmere',
+    move:[43,2.216,0,1.496,'Letters spill from the margin. Leave the line they trace before all eight boots plant.',{radius:0.71,engage:1.506,centers:[[-0.187,1.506]]}],
+    recovery:1.312
+  },
+  cinder_mourner:{
+    group:'bestiary',name:'Cinder Mourner',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:2,focus:2},
+    move:[50,1.52,0,2.155,'Move as the palms part. A second voice follows the first.',.411],
+    recovery:1.23
+  },
+  tagless_stalker:{
+    group:'bestiary',name:'Tagless Stalker',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:4,resolve:1,focus:1},
+    move:[46,1.91,0,2.363,'When the smoke folds behind the shoulder, leave the path of the cinders.',.332],
+    recovery:1.17
+  },
+  cairn_hound:{
+    group:'bestiary',name:'Cairn Hound',region:'Graven March',
+    move:[49,1.609,0,1.455,'Its shoulder stones lift. Slip past the snapping muzzle as its brow drops.',.67],
+    recovery:1.15
+  },
+  mirebound:{
+    group:'bestiary',name:'Mirebound Parishioner',region:'Dunmire',
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:1,focus:1},
+    move:[48,2.79,0,2.52,'The ribs draw shut. Cross the path of the raised fist before the three circles meet.',.57],
+    recovery:1.07
+  },
+  vestry_drifter:{
+    group:'bestiary',name:'Vestry Drifter',region:'Dunmire',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:3,resolve:1,focus:1},
+    move:[51,1.92,0,2.196,'Watch for the wake to fold inward. Step across the widening fork before it reaches you.',.84],
+    recovery:1.10
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

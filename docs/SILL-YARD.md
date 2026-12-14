@@ -2476,6 +2476,56 @@ Orris filled a vial from the shallow dish and sealed it. In the last drop Rin co
 
 Orris lifts the vial to his eye. Slip past the bottle as the ash leaves the dish. Contact falls on frame 50 at 24 fps.
 
+## The empty line
+
+### Ledger Crawler
+
+[Strike](animation/ledger-crawler.gif) · [Four views](../site/model-catalog/views/bestiary-ledger_crawler.webp) · [Face study](ledger-crawler-face.jpg)
+
+Rin’s markers turned up in the municipal accounts. A creature in stolen boots dragged the ledger from door to door. It had left a space between the entries just wide enough for itself.
+
+Letters spill from the margin. Leave the line they trace before all eight boots plant. Contact falls on frame 43 at 24 fps.
+
+### Cinder Mourner
+
+[Strike](animation/cinder-mourner.gif) · [Four views](../site/model-catalog/views/bestiary-cinder_mourner.webp) · [Face study](cinder-mourner-face.jpg)
+
+The Mourner kept a farewell folded inside the veil for each name on the page. At the blank line a voice asked for another minute.
+
+Move as the palms part. A second voice follows the first. Contact falls on frame 50 at 24 fps.
+
+### Tagless Stalker
+
+[Strike](animation/tagless-stalker.gif) · [Four views](../site/model-catalog/views/bestiary-tagless_stalker.webp) · [Face study](tagless-stalker-face.jpg)
+
+A shadow crossed the camp without disturbing the fire. It paused beside each sleeping soldier until it found an outline that fit.
+
+When the smoke folds behind the shoulder, leave the path of the cinders. Contact falls on frame 46 at 24 fps.
+
+### Cairn Hound
+
+[Strike](animation/cairn-hound.gif) · [Four views](../site/model-catalog/views/bestiary-cairn_hound.webp) · [Face study](cairn-hound-face.jpg)
+
+The hound heard the stones in its shoulders tapping in time with the stranger’s steps. It followed the sound to the edge of the marsh.
+
+Its shoulder stones lift. Slip past the snapping muzzle as its brow drops. Contact falls on frame 49 at 24 fps.
+
+### Mirebound Parishioner
+
+[Strike](animation/mirebound.gif) · [Four views](../site/model-catalog/views/bestiary-mirebound.webp) · [Face study](mirebound-face.jpg)
+
+The parishioner answered the tapping with a knock learned in childhood. There was a space in the last pew. The stranger could still make the service.
+
+The ribs draw shut. Cross the path of the raised fist before the three circles meet. Contact falls on frame 48 at 24 fps.
+
+### Vestry Drifter
+
+[Strike](animation/vestry-drifter.gif) · [Four views](../site/model-catalog/views/bestiary-vestry_drifter.webp) · [Face study](vestry-drifter-face.jpg)
+
+The Drifter came out of the vestry with a pocket of air caught in each sleeve. A wet page in its keeping held the first complete line of the morning.
+
+Watch for the wake to fold inward. Step across the widening fork before it reaches you. Contact falls on frame 51 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

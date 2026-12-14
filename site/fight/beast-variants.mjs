@@ -253,6 +253,8 @@ const warningMaterials = {
   'Ablution scale': ['Nacre','Cup gold','Copper iris','Wakewater','Dark pupil','Fang','Rose mouth','Fork tongue','Flange','Fissure'],
   'Cradle nacre': ['Sleeper gold','Wick','Pinhole','Seed pearl'],
   'Opal mantle': ['Liquid amber','Cornea','Guild gilt'],
+  'Soot hide': ['Oiled chain','Broken brass','Paper edges','Clasp','Glyph'],
+  'Cairn rough': ['Ash','Claw','Rose','Clock pearl','Whisker','Living fissure','Lichen','Crown slate','Fog quartz','Slate shade'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],

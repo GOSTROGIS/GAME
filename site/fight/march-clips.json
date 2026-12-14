@@ -230,6 +230,17 @@
       "Yield": 62
     }
   },
+  "3d200024ca6683f92698809b98218e0de41de66c8d9fcfd69e5f1e1643edaadb": {
+    "key": "bestiary/cairn_hound",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "c2c23188121e823313e945272a35848d2de1d44427da0d057641f8b781101fa9": {
     "key": "bestiary/cairn_maggot",
     "frames": {
@@ -404,6 +415,17 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "712f7c9290ff91de7b95266541045ddc439f7e589d6553eb50cb66d23aaf2915": {
+    "key": "bestiary/cinder_mourner",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "988936fe7f1ffe3b27de12e1afc4505259cc842a364c3ec7c0ab949ee98aaa5f": {
@@ -1088,6 +1110,17 @@
       "Yield": 112
     }
   },
+  "91bf9a622548e05767bde450e1fd3203cb580c305b8a5c438e9c874a04c4e8d8": {
+    "key": "bestiary/ledger_crawler",
+    "frames": {
+      "Idle": 127,
+      "Move": 36,
+      "Attack": 84,
+      "Hit": 26,
+      "Victory": 109,
+      "Yield": 83
+    }
+  },
   "592e3a29afa5e02a7330a264217b67ecd0bb2240613c0521f4476ec4e27cdff0": {
     "key": "bestiary/linen_moth",
     "frames": {
@@ -1174,6 +1207,17 @@
       "Hit": 18,
       "Victory": 63,
       "Yield": 52
+    }
+  },
+  "5d6506b9d5e223aab0a2555a62a045e18d8f92f5efea2b98a9c855624f9e17b6": {
+    "key": "bestiary/mirebound",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "31808b791633a63b146d4cc74ef666026d5a434f3c41f3e68a7c95c1c71d7eaf": {
@@ -2133,6 +2177,17 @@
       "Yield": 85
     }
   },
+  "296e53a04e39bee19869e336add088e734a0e4dd420d14c88f2b6a815c9b5547": {
+    "key": "bestiary/tagless_stalker",
+    "frames": {
+      "Idle": 126,
+      "Move": 48,
+      "Attack": 96,
+      "Hit": 26,
+      "Victory": 118,
+      "Yield": 88
+    }
+  },
   "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9": {
     "key": "bestiary/tallow_flutter",
     "frames": {
@@ -2362,6 +2417,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 49
+    }
+  },
+  "8c0598fa04d4a4893eb68b55c58ec5de76131e4223f1947514e7e01413e738ed": {
+    "key": "bestiary/vestry_drifter",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "24cf18027dc8f22931bda57a75ce77a9bc7f1d28290c6a7f33598936af841e8e": {

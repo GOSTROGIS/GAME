@@ -148,6 +148,8 @@ try {
         chalice_adder:['Nacre','Cup gold','Copper iris','Wakewater','Dark pupil','Fang','Rose mouth','Fork tongue','Flange','Fissure'],
         cradle_spider:['Sleeper gold','Wick','Pinhole','Seed pearl'],
         mercy_heron:['Liquid amber','Cornea','Guild gilt'],
+        ledger_crawler:['Oiled chain','Broken brass','Paper edges','Clasp','Glyph'],
+        cairn_hound:['Ash','Claw','Rose','Clock pearl','Whisker','Living fissure','Lichen','Crown slate','Fog quartz','Slate shade'],
         brackish_mimic:['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
         ash_tenant:['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
         cairn_maggot:['Coal vein','Quartz','Beak','Crevice'],

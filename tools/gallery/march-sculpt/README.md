@@ -1619,3 +1619,14 @@ This group completes the 68 P1 entries for the cast. The [roster test](../test-y
 * [Ilse Crow](../../../docs/animation/ilse-crow.gif) · `ilsecrow.py` · Contact falls on frame 44 at 24 fps.
 * [Garran Low](../../../docs/animation/garran-low.gif) · `garranlow.py` · Contact falls on frame 48 at 24 fps.
 * [Orris Pale](../../../docs/animation/orris-pale.gif) · `orrispale.py` · Contact falls on frame 50 at 24 fps.
+
+### The empty line
+
+Check the original [cairn and ash portraits](../../../docs/BEAST-AUDIT-A.md) and [parish and stalker studies](../../../docs/BEAST-AUDIT-B.md). Four of these six bestiary entries use humanoid gear. Fit them with `check-road-gear.mjs`. Use `check-beast-variants.mjs` on the Crawler and Hound, then check the Ledger hinge and the right ear during Guard.
+
+* [Ledger Crawler](../../../docs/animation/ledger-crawler.gif) · `ledgercrawler.py` · Contact falls on frame 43 at 24 fps.
+* [Cinder Mourner](../../../docs/animation/cinder-mourner.gif) · `cindermourner.py` · Contact falls on frame 50 at 24 fps.
+* [Tagless Stalker](../../../docs/animation/tagless-stalker.gif) · `taglessstalker.py` · Contact falls on frame 46 at 24 fps.
+* [Cairn Hound](../../../docs/animation/cairn-hound.gif) · `cairnhound.py` · Contact falls on frame 49 at 24 fps.
+* [Mirebound Parishioner](../../../docs/animation/mirebound.gif) · `mirebound.py` · Contact falls on frame 48 at 24 fps.
+* [Vestry Drifter](../../../docs/animation/vestry-drifter.gif) · `vestrydrifter.py` · Contact falls on frame 51 at 24 fps.

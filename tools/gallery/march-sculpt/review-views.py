@@ -5950,6 +5950,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "ledger_crawler":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.541, 0.446, (0, -0.021, 0.766), 3.16),
+                    (1.387, 0.226, (0, -0.021, 0.766), 3.16),
+                    (3.543, 0.336, (0, -0.021, 0.766), 3.16),
+                    (-0.681, 0.552, (0, -0.021, 0.766), 3.16),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "cinder_mourner":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (0.056, 0, 1.061), 2.51),
+                    (1.571, 0.074, (0.056, 0, 1.061), 2.51),
+                    (3.14, 0.057, (0.056, 0, 1.061), 2.51),
+                    (-0.574, 0.115, (0.056, 0, 1.061), 2.51),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "tagless_stalker":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.181, 0.091, (0.187, 0.113, 1.069), 2.849),
+                    (1.431, 0.064, (0.187, 0.113, 1.069), 2.849),
+                    (3.14, 0.037, (0.187, 0.113, 1.069), 2.849),
+                    (-0.617, 0.141, (0.187, 0.113, 1.207), 2.978),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "cairn_hound":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.173, 0.093, (0, -0.149, 0.769), 2.174),
+                    (1.444, 0.132, (0, 0.07, 0.787), 3.214),
+                    (3.028, 0.193, (0, 0.371, 0.751), 2.334),
+                    (0.891, 0.211, (0, 0.046, 0.793), 2.891),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "mirebound":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 1.259))
+        c.data.ortho_scale = 2.958
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "vestry_drifter":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.055, 1.063), 2.389),
+                    (1.454, 0.047, (0, 0.19, 1.063), 2.46),
+                    (3.14, 0.037, (0, -0.055, 1.063), 2.389),
+                    (-0.46, 0.139, (0, -0.055, 1.063), 2.389),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

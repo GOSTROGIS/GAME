@@ -54,6 +54,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // The brow fastening sits on the skull, clear of the Drifter’s bronze nimbus.
+  vestry_drifter:{Head:[.3198,.1365,.3211]},
   nerin_quay_diver_missing_toll:{'Net-1':[.1133,.2409,.4108],Net1:[-.173,.1089,.4271]},
   // Seat the brow clip on the gilt upper rim, clear of both lenses.
   meret_spall_night_engineer:{Head:[.228,.434,.329]},

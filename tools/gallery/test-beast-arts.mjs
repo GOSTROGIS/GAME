@@ -61,6 +61,14 @@ for(const [id,spec] of Object.entries(fighters)){
         assert(Math.abs(q(.5).length()-1)<.0001,why+' invalid contact rotation');
       }
     }
+    if(clip.name==='Guard'&&(id==='ledger_crawler'||id==='cairn_hound')){
+      const [joint,degrees]=id==='ledger_crawler'?['Ledger',4]:['Ear1',6];
+      const track=clip.tracks.find(t=>t.name===joint+'.quaternion');
+      assert(track,why+' missing '+joint);
+      const sample=track.createInterpolant();
+      const pose=t=>new T.Quaternion().fromArray(sample.evaluate(t));
+      assert(Math.abs(pose(0).angleTo(pose(.5))-degrees*Math.PI/180)<.0001,why+' guard angle '+joint);
+    }
     if(clip.name==='Sigil'||clip.name==='Dart'){
       // Each turn is sampled at 24 Hz. The signals must remain staggered,
       // even when a native clip is retimed for its own impact.

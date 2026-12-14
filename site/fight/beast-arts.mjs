@@ -38,6 +38,8 @@ function bind(model,yaw,form,id){
     let side=Math.sign(pos.x)||1;
     let part,band;
     if(id==='snuffcap'&&n==='head')part='muzzle';
+    else if(id==='ledger_crawler'&&n==='ledger')part='ledger';
+    else if(id==='cairn_hound'&&n==='ear1')part='cairnEar';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -229,6 +231,8 @@ function motion(name,body,t,{part,side:s,band}){
     case 'snuffer':return [0,0,name==='Guard'?4*breath:0];
     case 'lateral':return [0,name==='Sigil'?s*8*hit:0,0];
     case 'pin':return [0,0,name==='Guard'?2*breath:0];
+    case 'ledger':return [0,name==='Guard'?4*breath:0,0];
+    case 'cairnEar':return [0,0,name==='Guard'?-s*6*breath:0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the
