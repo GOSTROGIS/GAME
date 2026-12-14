@@ -234,3 +234,30 @@ test('the pane opens only in the expedition and its crossing notes spare the rec
     assert.equal(world.player.hp,world.player.stats.hp);
   }
 });
+
+test('the Wax Chart turns the safe gaps and keeps Tallow’s guardian role in the kitchen',()=>{
+  const routes=createExpeditions(memory());
+  for(let depth=1;depth<=4;depth++){
+    const world=ready(routes,'wax-chart');
+    assert.equal(world.depth,depth);
+    assert.equal(world.enemy.stats.group,depth===4?'bosses':'cast');
+    world.phase='playing';
+    for(const rotation of [0,Math.PI/4]){
+      routes.tick(world,rotation?7-.65*depth:4.5-.45*depth);
+      const [centre,...candles]=world.sigils;
+      assert.equal(candles.length,4);
+      const gap=rotation+Math.PI/4;
+      for(const mark of candles){
+        assert(mark.remaining<centre.remaining);
+        assert(Math.hypot(mark.x-centre.x,mark.z-centre.z)>mark.radius+centre.radius);
+        assert(Math.hypot(mark.x-centre.x-1.61*Math.cos(gap),mark.z-centre.z-1.61*Math.sin(gap))>mark.radius);
+      }
+      assert(Math.abs(candles[0].x-centre.x-1.61*Math.cos(rotation))<1e-6);
+      world.sigils.length=0;
+    }
+    world.phase='won';
+    routes.finish(world);
+  }
+  assert.equal(routes.status(player,'wax-chart').clears,1);
+  assert.equal(encounter('mother_tallow').enemy.stats.group,'cast');
+});

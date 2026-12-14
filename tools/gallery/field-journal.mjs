@@ -41,7 +41,7 @@ export async function publishJournal({file,e,cast}){
     const animal=opponents[key],houses=registers.filter(h=>h.region===id);
     if(!animal?.key||seen.has(key)||!hasBeastVariants(key)||!houses.length)throw Error('Check sighting in '+id);
     seen.add(key);
-    const dungeon=dungeons.find(d=>d.floors.some(f=>f.region===id));
+    const routes=dungeons.filter(d=>d.floors.some(f=>f.region===id));
     const links=houses.map(h=>{
       const leader=leaders.get(h.id);
       const {id:actor,name}=leader.member;
@@ -57,7 +57,7 @@ export async function publishJournal({file,e,cast}){
         <h1>${e(id)}</h1><p>${e(story)}</p>
         <small>Tier ${tier} · ${e(label.split(' · ')[1])}</small>
         <div class="paths"><a class="hunt" href="../?opponent=${key}&amp;region=${encodeURIComponent(id)}&amp;tier=${tier}">Face ${e(animal.name)} →</a>
-        ${dungeon?`<a href="../?dungeon=${dungeon.id}">${e(dungeon.name)} ↗</a>`:''}</div>
+        ${routes.map(d=>`<a href="../?dungeon=${d.id}">${e(d.name)} ↗</a>`).join('')}</div>
         <h2>Local accounts</h2><div class="accounts">${links}</div>
       </div></article>`);
   }

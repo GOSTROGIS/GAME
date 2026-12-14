@@ -40,6 +40,14 @@ export const dungeons=[
       ['harlowe_nitt','The Inland Light','Harlowe lifts his lantern. The wrecks spell his son’s name three times. Only the oldest hull still has a keel.','Veil Coast Frontier'],
       ['liria_whelp','The Birth Cord','Liria ties a third knot. Three voices call her Mother. The middle one remembers what Dolly put in the broth.']
     ]),
+  route('wax-chart','The Wax Chart','Hollow Abbey',
+    'The seventh patient asked for a way home. Ada copied the streets from his palm onto a page still warm from the press.',
+    'Four candle marks surround your feet. Leave through a gap before the centre flares.',[
+      ['ada_quill','The Palm Reader','Ada wrote an address in the margin. The ink is dry, but a tiny door opens when the bell sounds.'],
+      ['elian_toll','One Peal Short','Elian holds the clapper still on the seventh stroke. Through the open door you can hear someone setting a table.'],
+      ['tomas_vane','The Paper Bridge','A river runs off the map onto the floor. A trail of warm drops leads upstream to the infirmary kitchen.'],
+      ['mother_tallow','Supper for Seven','Tallow has set seven places. She lifts the spoon to her lips. Six candles go out. The seventh burns in a house you can now find without the map.']
+    ]),
   route('missing-rest','The Missing Rest','Cinderward',
     'Dolly’s middle voice asks for Bram’s stew. In the hearth of the old ward, six spoons start tapping in time.',
     'Leave the cyan disc. Once it fades, step back into the hollow or clear the pink ring.',[
@@ -80,9 +88,9 @@ export function createExpeditions(storage){
     const {depth,floor,clears}=state;
     // A changed selector or stale load must never credit a different encounter.
     if(world.opponent!==floor.opponent||world.enemy.stats.tier!==floor.tier)return world;
-    // Register leaders guard the last floor only on their own routes.
+    // Named fighters guard the last floor only on their own routes.
     // Copying the boss role onto this encounter keeps free duels unchanged.
-    if((id==='third-knot'||id==='missing-rest')&&depth===state.dungeon.floors.length){
+    if((id==='third-knot'||id==='missing-rest'||id==='wax-chart')&&depth===state.dungeon.floors.length){
       world.enemy.bossPhase=1;
       world.enemy.stats.group='bosses';
     }
@@ -130,6 +138,16 @@ export function createExpeditions(storage){
     }
     if(id==='reed-tithe'){
       seal(x,z,1.1+.21*depth,1.9-.1*depth);
+    }else if(id==='wax-chart'){
+      // Anchor the candle cross to one footprint. The next cross rotates
+      // by half a gap. Separate the discs so one step costs at most one hit.
+      const angle=(attempt.wave++%2)*Math.PI/4;
+      const fuse=1.72-.12*depth;
+      seal(x,z,.84,fuse+.41);
+      for(let i=0;i<4;i++){
+        const a=angle+i*Math.PI/2;
+        seal(x+1.61*Math.cos(a),z+1.61*Math.sin(a),.55+.041*depth,fuse);
+      }
     }else if(id==='missing-rest'){
       // Nyx records a position in cyan, then commands the ring around it.
       // The second mark is visible from the outset. The rest is long enough
