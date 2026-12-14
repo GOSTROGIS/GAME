@@ -1,0 +1,20 @@
+{
+  "sha256": "c80f7fe316160cce372103e3c82012520152fdeebebd6f88c60044d9848ffe1e",
+  "joint": "Pot",
+  "bones": 33,
+  "meshes": 30,
+  "animationClips": 6,
+  "sampledVertices": 78132,
+  "movedVertices": 1932,
+  "peakTravelInModelDiagonals": 0.01820090622418118,
+  "changedPixels": 253,
+  "modelPixels": 6423,
+  "stats": {
+    "Attack": 6893,
+    "Hit": 6413,
+    "Idle": 4584,
+    "Move": 6292,
+    "Victory": 5161,
+    "Yield": 5683
+  }
+}
