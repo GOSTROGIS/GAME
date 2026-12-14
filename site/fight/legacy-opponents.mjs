@@ -1846,6 +1846,38 @@ export const legacyProfiles={
     move:[49,2.210,0,2.546,'The two fans spread apart. Leave the centre before the crown folds forward.',.67],
     recovery:1.15
   },
+  vow_sweeper:{
+    group:'bestiary',name:'Vow Sweeper',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:3,focus:1},
+    move:[51,1.84,0,2.082,'The broom lifts before the dust spirals outward. Cut inside its path as the bristles pass.',.85],
+    recovery:1.10
+  },
+  urn_whisper:{
+    group:'bestiary',name:'Urn Whisper',region:'Hollow Abbey',
+    move:[49,2.89,0,2.250,'Listen for the long gap after three notes. Break the line before the final ring.',.58],
+    recovery:1.23
+  },
+  wall_canticle:{
+    group:'bestiary',name:'Wall Canticle',region:'Hollow Abbey',
+    move:[61,1.913,0,2.763,'When the wall turns its face away, move past the chipped edge before the mouths open together.',{radius:0.771,engage:1.142,centers:[[-0.367,1.142]]}],
+    recovery:1.712
+  },
+  resonance_beadle:{
+    group:'bestiary',name:'Resonance Beadle',region:'Hollow Abbey',
+    move:[50,1.77,0,2.131,'When the glowing key turns, move out of the note’s path.',.554],
+    recovery:1.16
+  },
+  stone_soprano:{
+    group:'bestiary',name:'Stone Soprano',region:'Hollow Abbey',
+    move:[45,2.286,0,2.573,'When the arcs open, step clear of the singing pin.',.26],
+    recovery:1.19
+  },
+  cantor_oss:{
+    group:'bosses',catalog:'bestiary',name:'Cantor Oss, Voice Beneath Stone',region:'Hollow Abbey',
+    regionalCoats:true,training:{vigor:3,endurance:1,strength:2,resolve:2,focus:2},
+    move:[48,2.61,0,2.532,'The urns answer clockwise. Dodge past the outside voice as the bell pitches forward.',1.02],
+    recovery:1.11
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

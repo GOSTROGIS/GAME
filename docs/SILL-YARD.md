@@ -2576,6 +2576,56 @@ The Hart stepped into the light and rang its antlers against the branches. For t
 
 The two fans spread apart. Leave the centre before the crown folds forward. Contact falls on frame 49 at 24 fps.
 
+## The name in the bell
+
+### Vow Sweeper
+
+[Strike](animation/vow-sweeper.gif) · [Four views](../site/model-catalog/views/bestiary-vow_sweeper.webp) · [Face study](vow-sweeper-face.jpg)
+
+When the answering bell reached the abbey a line of dust leapt across the floor. The Sweeper knelt and traced it back to the burial wall.
+
+The broom lifts before the dust spirals outward. Cut inside its path as the bristles pass. Contact falls on frame 51 at 24 fps.
+
+### Urn Whisper
+
+[Strike](animation/urn-whisper.gif) · [Four views](../site/model-catalog/views/bestiary-urn_whisper.webp) · [Face study](urn-whisper-face.jpg)
+
+From a crack in the first urn came a question, sung on a single note. The Sweeper could remember the tune. The words belonged to someone else.
+
+Listen for the long gap after three notes. Break the line before the final ring. Contact falls on frame 49 at 24 fps.
+
+### Wall Canticle
+
+[Strike](animation/wall-canticle.gif) · [Four views](../site/model-catalog/views/bestiary-wall_canticle.webp) · [Face study](wall-canticle-face.jpg)
+
+A hundred mouths in the mortar went still as the Sweeper looked up. A voice in the far corner took up the tune whenever the broom crossed a patch of light.
+
+When the wall turns its face away, move past the chipped edge before the mouths open together. Contact falls on frame 61 at 24 fps.
+
+### Resonance Beadle
+
+[Strike](animation/resonance-beadle.gif) · [Four views](../site/model-catalog/views/bestiary-resonance_beadle.webp) · [Face study](resonance-beadle-face.jpg)
+
+The Beadle tried a different key for every missing word. One turned in empty air. A child’s laugh came through.
+
+When the glowing key turns, move out of the note’s path. Contact falls on frame 50 at 24 fps.
+
+### Stone Soprano
+
+[Strike](animation/stone-soprano.gif) · [Four views](../site/model-catalog/views/bestiary-stone_soprano.webp) · [Face study](stone-soprano-face.jpg)
+
+The laugh made a fine crack in the shell around the singer. She felt the weight of her breath after so many years and held it for one more beat.
+
+When the arcs open, step clear of the singing pin. Contact falls on frame 45 at 24 fps.
+
+### Cantor Oss, Voice Beneath Stone
+
+[Strike](animation/cantor-oss.gif) · [Four views](../site/model-catalog/views/bestiary-cantor_oss.webp) · [Face study](cantor-oss-face.jpg)
+
+Beneath her feet Oss kept a list of names for the Last Bell. He recognized the laugh before the first note had faded. That name was already on the list.
+
+The urns answer clockwise. Dodge past the outside voice as the bell pitches forward. Contact falls on frame 48 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

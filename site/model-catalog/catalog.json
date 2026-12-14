@@ -1,5 +1,5 @@
 {
-  "revision": "9fe706986558da286a297716544dc8bf7e46f431",
+  "revision": "fcdcb9e2bbb0dc3bb448401fe708fe7e85345ac1",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1839,14 +1839,14 @@
       }
     },
     "bestiary/vow_sweeper": {
-      "model": "work/actor-drafts/bestiary/vow_sweeper/vow-sweeper-rope.glb",
-      "sha256": "aa5881e11daa6acb0463a7ee0a8d7f07d63e8cbc93053d446a56cf89c7996b8d",
-      "bytes": 2247964,
+      "model": "work/actor-drafts/bestiary/vow_sweeper/courtyard/model.glb",
+      "sha256": "a7e04183aaff916fbb331ca2cfc4ab489371da4c4c3e47945e6b87b750ee57b6",
+      "bytes": 7145676,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "fcdcb9e2bbb0dc3bb448401fe708fe7e85345ac1",
+        "timestamp": 1797223370
       }
     },
     "bestiary/exact_word_adept": {
@@ -1894,47 +1894,47 @@
       }
     },
     "bestiary/urn_whisper": {
-      "model": "work/actor-drafts/bestiary/urn_whisper/urn-whisper-authored.glb",
-      "sha256": "f8e2a6812221c6f31d25d8710555f7df7ad62d39c83924783958309cc8b00697",
-      "bytes": 2155808,
+      "model": "work/actor-drafts/bestiary/urn_whisper/courtyard/model.glb",
+      "sha256": "1e6e26ccfd04d536b198e1662b59eaaab10c860873e484eac03db457cc9c370e",
+      "bytes": 8863808,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "fcdcb9e2bbb0dc3bb448401fe708fe7e85345ac1",
+        "timestamp": 1797223370
       }
     },
     "bestiary/wall_canticle": {
-      "model": "work/actor-drafts/bestiary/wall_canticle/wall-canticle-authored.glb",
-      "sha256": "eaf5b403ac0c8061620cdca4ecbb3a70db6a45de19e4c28548b5dc770ee4de74",
-      "bytes": 3515824,
+      "model": "work/actor-drafts/bestiary/wall_canticle/courtyard/model.glb",
+      "sha256": "a77326b4395de05e918642829b30dbb09ba700e7198325aeb923125e62d052be",
+      "bytes": 7337064,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "fcdcb9e2bbb0dc3bb448401fe708fe7e85345ac1",
+        "timestamp": 1797223370
       }
     },
     "bestiary/resonance_beadle": {
-      "model": "work/actor-drafts/bestiary/resonance_beadle/resonance-beadle-authored.glb",
-      "sha256": "0a8106cd18f5ffe4b65ae088e2dff1d1d0e8a8f9cb85ca59450b0ada48350838",
-      "bytes": 4846112,
+      "model": "work/actor-drafts/bestiary/resonance_beadle/courtyard/model.glb",
+      "sha256": "92acd22967f62372fec0ee2a98ac6b98ccae57a3b6832349bf0e9d4cee1a4485",
+      "bytes": 6713984,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "commit": "fcdcb9e2bbb0dc3bb448401fe708fe7e85345ac1",
+        "timestamp": 1797223370
       }
     },
     "bestiary/stone_soprano": {
-      "model": "work/actor-drafts/bestiary/stone_soprano/stone-soprano-authored.glb",
-      "sha256": "218a07e64326685b0a35cfae92bfc174c8af10c14d4ac36ed0d868a7ceba2e86",
-      "bytes": 5288852,
+      "model": "work/actor-drafts/bestiary/stone_soprano/courtyard/model.glb",
+      "sha256": "b90bb4cf7b5efb178ac29a059bfbbc569ee2f788cc4c9f871cd4e8b981190b0b",
+      "bytes": 6129148,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796960754,
-        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
+        "commit": "fcdcb9e2bbb0dc3bb448401fe708fe7e85345ac1",
+        "timestamp": 1797223370
       }
     },
     "bestiary/choirmaster_without_lungs": {
@@ -1949,14 +1949,14 @@
       }
     },
     "bestiary/cantor_oss": {
-      "model": "work/actor-drafts/bestiary/cantor_oss/cantor-oss-authored.glb",
-      "sha256": "a0e2548684eed0ce761ce135ad09c5111ca6673ccfb418a0835934813c8b20fb",
-      "bytes": 6066840,
+      "model": "work/actor-drafts/bestiary/cantor_oss/courtyard/model.glb",
+      "sha256": "8ffd8b62911c31ad6a2457f4d9e278e767e71668ddfb663224c271ad02e9041b",
+      "bytes": 8164096,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796960754,
-        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
+        "commit": "fcdcb9e2bbb0dc3bb448401fe708fe7e85345ac1",
+        "timestamp": 1797223370
       }
     },
     "bestiary/finger_mice": {

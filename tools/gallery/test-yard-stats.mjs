@@ -527,6 +527,19 @@ test('the two bosses carry their ranks across the parish and Glasswood road',()=
   }
 });
 
+test('the five voices of the Echo Choir have regional coats and a magic art',()=>{
+  checkOpponentPresets(['vow_sweeper']);
+  const choir=['urn_whisper','wall_canticle','resonance_beadle','stone_soprano','cantor_oss'];
+  for(const id of choir){
+    assert.equal(legacyProfiles[id].region,'Hollow Abbey');
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(row=>row.id===id).name);
+    assert.equal(battleStats(id).anatomy.form,id==='urn_whisper'?'wraith':'relic');
+    assert(hasBeastVariants('bestiary/'+id));
+    assert.deepEqual(disciplines(id),['melee','magic']);
+  }
+  assert.equal(legacyProfiles.cantor_oss.group,'bosses');
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

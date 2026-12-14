@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "cantor_oss": (120, 46, 88, 28, 112, 96),
+    "stone_soprano": (126, 48, 94, 32, 122, 96),
+    "resonance_beadle": (116, 48, 94, 26, 112, 76),
+    "wall_canticle": (144, 52, 117, 36, 122, 104),
+    "urn_whisper": (132, 54, 97, 28, 114, 91),
+    "vow_sweeper": (114, 46, 100, 30, 116, 84),
     "glasswood_hart": (132, 54, 97, 28, 114, 91),
     "shard_tick": (120, 46, 88, 28, 112, 96),
     "kiln_knight_rusk": (132, 54, 126, 34, 126, 92),
@@ -621,6 +627,9 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "wall_canticle",
+    "urn_whisper",
+    "vow_sweeper",
     "glasswood_hart",
     "shard_tick",
     "kiln_knight_rusk",
@@ -1175,6 +1184,9 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "cantor_oss",
+    "stone_soprano",
+    "resonance_beadle",
     "basin_skate",
     "fleet_one_shadow",
     "captain_under_keel",
@@ -1557,6 +1569,8 @@ def sample(frame):
                 assert grounded_tips >= (
                     16 if name == "Attack" and frame == 34 else 8
                 ), (name, frame, grounded_tips)
+        if actor == "stone_soprano":
+            assert low > 0.01, (name, frame, low)
         assert low >= -0.001, (name, frame, low)
         if actor in (
             "root_fingerling",
@@ -1571,6 +1585,7 @@ def sample(frame):
             "captain_under_keel",
             "gutter_double",
             "basin_skate",
+            "resonance_beadle",
             "foghorn_wailer",
             "mildew_lantern",
             "bell_dust_bat",
@@ -1700,7 +1715,11 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
             assert low > 0.001, (name, frame, low)
+        elif actor == "urn_whisper":
+            assert low > 0.01, (name, frame, low)
         elif actor == "choirmaster_without_lungs":
+            assert low > 0.01, (name, frame, low)
+        elif actor == "cantor_oss":
             assert low > 0.01, (name, frame, low)
         elif grounded:
             assert low < 0.001, (name, frame, low)
@@ -1946,6 +1965,153 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "cantor_oss":
+
+        def litany(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Maw",
+            "Eye",
+            "Gaze",
+            "Chalice",
+            "Fang.1",
+            "Fang.-1",
+            "Ring",
+        } | {f"Urn.{j}" for j in range(11)} | {f"Name.{j}" for j in range(11)} <= moving
+        if name == "Attack":
+            pulses = []
+            for j in range(11):
+                track = litany(f"Name.{j}")
+                answer = np.linalg.inv(litany(f"Urn.{j}")) @ track
+                pulses.append(
+                    int(
+                        np.where(np.linalg.norm(answer[:37, :3, 3], axis=1) > 0.21)[0][
+                            0
+                        ]
+                    )
+                )
+                target = [
+                    (j - 5) * 0.19,
+                    -2.223 + 0.022 * (j - 5) ** 2,
+                    1.167 + 0.141 * np.sin(j * 1.671),
+                ]
+                assert np.linalg.norm(track[48, :3, 3] - target) < 0.001
+            assert np.all(np.diff(pulses) > 0)
+    if actor == "stone_soprano":
+
+        def sing(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        rel = np.linalg.inv(sing("Pin")) @ sing("Needle")
+        assert np.ptp(rel, axis=0).max() < 0.0001
+        for s in [-1, 1]:
+            hinge = np.linalg.inv(sing("Root")) @ sing(f"Hinge.{s}")
+            assert np.ptp(hinge, axis=0).max() > 0.041
+        if name == "Attack":
+            assert (
+                np.linalg.norm(sing("Needle")[45, :3, 3] - [0, -2.26278, 1.35681])
+                < 0.001
+            )
+
+    if actor == "resonance_beadle":
+
+        def choir_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Halo",
+            "Key.0",
+            "Crescent.1",
+            "Crescent.-1",
+            "Bore.2",
+        } <= moving
+        for i in range(7):
+            local = np.linalg.inv(choir_track("Root")) @ choir_track(f"Key.{i}")
+            assert np.ptp(local[:, :3, :3], axis=0).max() > 0.131
+        for i in range(4):
+            bore = np.linalg.inv(choir_track("Halo")) @ choir_track(f"Bore.{i}")
+            assert np.ptp(bore[:, 1, 3]) > 0.068
+        note = choir_track("Note")
+        if name == "Attack":
+            assert np.linalg.norm(note[50, :3, 3] - [0, -1.541, 1.182]) < 0.0001
+        else:
+            assert (
+                np.ptp(
+                    (np.linalg.inv(choir_track("Head")) @ note)[:, :3, 3], axis=0
+                ).max()
+                < 0.0001
+            )
+
+    if actor == "wall_canticle":
+
+        def masonry(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        upper = masonry("Stone.1")
+        lower = masonry("Stone.-1")
+        assert np.max(abs(upper[:, :3, 3] - lower[:, :3, 3])) < 0.0001
+        if name == "Move":
+            assert np.ptp(masonry("Head")[:, 0, 3]) > 0.34
+        if name == "Attack":
+            for i in range(12):
+                lips = np.linalg.norm(
+                    (masonry(f"Lip.{i}.1") - masonry(f"Lip.{i}.-1"))[:, :3, 3], axis=1
+                )
+                assert lips.max() > 0.031
+            assert (
+                np.ptp((np.linalg.inv(upper) @ lower)[:, :3, :3], axis=0).max() > 0.283
+            )
+            tip = (
+                masonry("Mouth.3")
+                @ np.linalg.inv(np.array(rig.data.bones["Mouth.3"].matrix_local))
+                @ np.array([0.207, -0.266, 1.899, 1])
+            )
+            assert np.allclose(tip[61, :3], [-0.367, -1.142, 1.7], atol=0.001)
+
+    if actor == "urn_whisper":
+        assert {
+            "Head",
+            "Lips",
+            "Jaw",
+            "Lid",
+            *(f"Orbit.{j}" for j in range(4)),
+        } <= moving
+
+        def urn_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for i, toll in enumerate([13, 22, 31, 49]):
+            orbit = urn_track(f"Orbit.{i}") - urn_track("Root")
+            assert np.ptp(orbit[:, 1, 3]) > 0.037
+            pulse = np.linalg.norm(urn_track(f"Note.{i}")[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert pulse.argmax() == toll and pulse[toll] > 0.999
+            else:
+                assert pulse.max() < 0.001
+
+    if actor == "vow_sweeper":
+
+        def margin(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ("Head", "Broom", "Dust", "Bristle", "Cord", "Hand.1", "Hand.-1"):
+            assert n in moving, n
+        for s in (-1, 1):
+            foot = margin(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.089
+            else:
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            for sign in (-1, 1):
+                local = np.linalg.inv(margin("Broom")) @ margin(f"Hand.{sign}")
+                assert abs(local - local[0]).max() < 0.0001
+            touch = margin("Dust")[:, 1, 3]
+            print("Dust", touch.argmin(), touch.min())
+            assert touch.argmin() == 51 and touch[51] < -0.70
     if actor == "glasswood_hart":
         assert {
             "Neck",

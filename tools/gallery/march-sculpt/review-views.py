@@ -6118,6 +6118,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "vow_sweeper":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.055, 1.063), 2.389),
+                    (1.454, 0.047, (0, 0.19, 1.063), 2.46),
+                    (3.14, 0.037, (0, -0.055, 1.063), 2.389),
+                    (-0.46, 0.139, (0, -0.055, 1.063), 2.389),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "urn_whisper":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.043, 1.394), 3.126),
+                    (1.84, 0.166, (0, -0.043, 1.394), 3.126),
+                    (3.14, 0.037, (0, -0.043, 1.394), 3.126),
+                    (0.563, 0.177, (0, -0.043, 1.394), 3.126),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "wall_canticle":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.347, 0.123, (0, 0.021, 1.372), 3.4),
+                    (1.257, 0.174, (0, 0.021, 1.372), 3.4),
+                    (3.581, 0.149, (0, 0.021, 1.372), 3.4),
+                    (-0.681, 0.552, (0, 0.021, 1.372), 3.4),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "resonance_beadle":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.073, (0, 0, 1.191), 2.641),
+                    (1.571, 0.144, (0, 0, 1.191), 2.641),
+                    (3.14, 0.152, (0, 0, 1.191), 2.641),
+                    (0.764, 0.316, (0, 0, 1.191), 2.641),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "stone_soprano":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.465, 0.129, (0, -0.059, 1.487), 3.033),
+                    (1.431, 0.064, (0, -0.059, 1.487), 3.033),
+                    (3.14, 0.037, (0, -0.059, 1.487), 3.033),
+                    (-0.617, 0.141, (0, -0.059, 1.487), 3.033),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "cantor_oss":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 1.443))
+        c.data.ortho_scale = 3.39
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

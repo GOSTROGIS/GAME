@@ -43,6 +43,14 @@ function bind(model,yaw,form,id){
     else if(id==='shard_tick'&&/^hinges-?1$/.test(n))part='palp';
     else if(id==='glasswood_hart'&&/^crown-?1$/.test(n))part='prism';
     else if(id==='parish_that_walks'&&n==='bell')part='parishBell';
+    else if(id==='urn_whisper'&&n==='lid')part='urnLid';
+    else if(id==='wall_canticle'&&/^stone-?1$/.test(n)){
+      part='choirStone';
+      side=n.endsWith('-1')?-1:1;
+    }
+    else if((id==='resonance_beadle'&&/^crescent-?1$/.test(n))||
+            (id==='stone_soprano'&&/^hinge-?1$/.test(n)))part='choirShell';
+    else if(id==='cantor_oss'&&n==='eye')part='bellEye';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -239,6 +247,10 @@ function motion(name,body,t,{part,side:s,band}){
     case 'palp':return [0,name==='Guard'?s*5*breath:0,0];
     case 'prism':return [0,0,name==='Sigil'?-s*8*hit:0];
     case 'parishBell':return [name==='Sigil'?8*hit:0,0,0];
+    case 'urnLid':return [name==='Sigil'?-8*hit:0,0,0];
+    case 'choirStone':return [name==='Sigil'?-s*8*hit:0,0,0];
+    case 'choirShell':return [0,0,name==='Sigil'?-s*8*hit:0];
+    case 'bellEye':return [0,name==='Sigil'?8*hit:0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

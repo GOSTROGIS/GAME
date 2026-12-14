@@ -1641,3 +1641,14 @@ Match the six new studies to the [first](../../../docs/BEAST-AUDIT-A.md) and [se
 * [Rusk, the Kiln Knight](../../../docs/animation/kiln-knight-rusk.gif) · `kilnknightrusk.py` · Contact falls on frame 61 at 24 fps.
 * [Shard Tick](../../../docs/animation/shard-tick.gif) · `shardtick.py` · Contact falls on frame 48 at 24 fps.
 * [Glasswood Hart](../../../docs/animation/glasswood-hart.gif) · `glasswoodhart.py` · Contact falls on frame 49 at 24 fps.
+
+### The name in the bell
+
+Fit the Vow Sweeper with `check-road-gear.mjs`. Check the five [Echo Choir models](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during Sigil, then compare each warning with the released strike.
+
+* [Vow Sweeper](../../../docs/animation/vow-sweeper.gif) · `vowsweeper.py` · Contact falls on frame 51 at 24 fps.
+* [Urn Whisper](../../../docs/animation/urn-whisper.gif) · `urnwhisper.py` · Contact falls on frame 49 at 24 fps.
+* [Wall Canticle](../../../docs/animation/wall-canticle.gif) · `wallcanticle.py` · Contact falls on frame 61 at 24 fps.
+* [Resonance Beadle](../../../docs/animation/resonance-beadle.gif) · `resonancebeadle.py` · Contact falls on frame 50 at 24 fps.
+* [Stone Soprano](../../../docs/animation/stone-soprano.gif) · `stonesoprano.py` · Contact falls on frame 45 at 24 fps.
+* [Cantor Oss, Voice Beneath Stone](../../../docs/animation/cantor-oss.gif) · `cantoross.py` · Contact falls on frame 48 at 24 fps.

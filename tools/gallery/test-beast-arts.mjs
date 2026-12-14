@@ -102,6 +102,11 @@ for(const [id,spec] of Object.entries(fighters)){
       if(id==='cradle_spider')checkPeak('Sac',12);
       if(id==='parish_that_walks')checkPeak('Bell',12);
       if(id==='glasswood_hart')for(const sign of [-1,1])checkPeak('Crown'+sign,12);
+      if(id==='urn_whisper')checkPeak('Lid',12);
+      if(id==='wall_canticle')for(const sign of [-1,1])checkPeak('Stone'+sign,12);
+      if(id==='resonance_beadle')for(const sign of [-1,1])checkPeak('Crescent'+sign,12);
+      if(id==='stone_soprano')for(const sign of [-1,1])checkPeak('Hinge'+sign,12);
+      if(id==='cantor_oss')checkPeak('Eye',12);
       if(id==='vigil_stag')for(let i=0;i<16;i++)checkPeak('Tag'+i,4+i);
       if(id==='suture_scorpion')for(const sign of [-1,1])checkPeak('Pincer'+sign,12);
       if(id==='wick_fox')for(const sign of [-1,1])checkPeak('Tail'+sign,12);

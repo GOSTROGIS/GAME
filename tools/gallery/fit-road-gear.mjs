@@ -14,6 +14,9 @@ const arms=(a,b)=>[pair(a),pair(b)];
 // Names here are the names after GLTFLoader sanitizes Blender punctuation.
 // A vacant sleeve can carry a moth. It cannot wear a wrist seal.
 const rigging={
+  // The Sweeper's two shoulder knots share the chest. A single brooch
+  // fastens the left braid, while both waxed gloves carry their own cuffs.
+  vow_sweeper:[['Chest'],pair('Hand#')],
   // The knots and listening shells swing independently over Nerin’s sleeves.
   nerin_quay_diver_missing_toll:[pair('Net#'),pair('Forearm#')],
   // Sethra's layered pauldrons move independently of both upper arms.

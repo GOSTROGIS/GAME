@@ -274,6 +274,17 @@
       "Yield": 92
     }
   },
+  "8ffd8b62911c31ad6a2457f4d9e278e767e71668ddfb663224c271ad02e9041b": {
+    "key": "bestiary/cantor_oss",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "fbe1ae72c333323988d6e0577d79ff8f2fb87e6a46b14004581a001e1222c7a9": {
     "key": "bestiary/captain_ninth_blank",
     "frames": {
@@ -1737,6 +1748,17 @@
       "Yield": 88
     }
   },
+  "92acd22967f62372fec0ee2a98ac6b98ccae57a3b6832349bf0e9d4cee1a4485": {
+    "key": "bestiary/resonance_beadle",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "725f57db9a66a75e635da3274ccc0285c49a7ec268be6b3c2117b488cd9aeb80": {
     "key": "bestiary/ridgecock",
     "frames": {
@@ -2188,6 +2210,17 @@
       "Yield": 72
     }
   },
+  "b90bb4cf7b5efb178ac29a059bfbbc569ee2f788cc4c9f871cd4e8b981190b0b": {
+    "key": "bestiary/stone_soprano",
+    "frames": {
+      "Idle": 126,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 32,
+      "Victory": 122,
+      "Yield": 96
+    }
+  },
   "7816db45d6c737d90a151ed8a47154bda6054c63073902cdaf9c7f9fb2c66ed7": {
     "key": "bestiary/stonejaw_vixen",
     "frames": {
@@ -2430,6 +2463,17 @@
       "Yield": 80
     }
   },
+  "1e6e26ccfd04d536b198e1662b59eaaab10c860873e484eac03db457cc9c370e": {
+    "key": "bestiary/urn_whisper",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "13e6045cb19232dc5a0559bee21a451c50e49165fde8fd91a3219c1ae25a9495": {
     "key": "bestiary/vault_waxwing",
     "frames": {
@@ -2527,6 +2571,28 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "a7e04183aaff916fbb331ca2cfc4ab489371da4c4c3e47945e6b87b750ee57b6": {
+    "key": "bestiary/vow_sweeper",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
+  "a77326b4395de05e918642829b30dbb09ba700e7198325aeb923125e62d052be": {
+    "key": "bestiary/wall_canticle",
+    "frames": {
+      "Idle": 144,
+      "Move": 52,
+      "Attack": 117,
+      "Hit": 36,
+      "Victory": 122,
+      "Yield": 104
     }
   },
   "a1e1454c6b12cde2cf84fdae4bf643d68113c6088c4f58015e088ec5cabf7607": {

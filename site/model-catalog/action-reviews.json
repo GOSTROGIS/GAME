@@ -5248,5 +5248,89 @@
       "combat": "13bd67e66c83e4c1dd05f47deafecf4206738b711b6fe712c59da7c3049c2c8e"
     },
     "sheetSha256": "d831c540bab8afd5cd65ed6c883716225f0bc3296812828ee871ed63df8e90dc"
+  },
+  "bestiary/vow_sweeper": {
+    "sha256": "a7e04183aaff916fbb331ca2cfc4ab489371da4c4c3e47945e6b87b750ee57b6",
+    "portrait": "assets/bestiary/forms/hush-order/vow-sweeper-v1.png",
+    "portraitSha256": "4798d65530872dc006fdd5c0b9a4bf5654cfc7dfac37af9d7b8622b72af9cf29",
+    "silhouette": "A dark hood hangs above an open rope torso. Both fists keep their purchase while the broom draws a spiral of suspended ash.",
+    "rear": "Twisted flax bows out from the ankles into a continuous oval. The upper knot stays clear of the deep folds in the cowl.",
+    "views": {
+      "study": "1a7bd78bc51114de69f9fdc489fb7ad523af35a1541079503bc276054cf17de4",
+      "side": "3915491727ef4baeabad689f3ae16be96c88d887adeb8b5b18f84e34c3399a4f",
+      "rear": "29058df26bfea03c837bc719168d8edb544e7aee00edfd1dc9388be4a236f87b",
+      "combat": "d55b0d97506d4f1c11a427c94562cda24cca3564fa7faa1b8458ac8fd5435f3e"
+    },
+    "sheetSha256": "a0b82be549b142bb81944454f93f7dbba44e5c06fd6316c08a7c47db79618e41"
+  },
+  "bestiary/urn_whisper": {
+    "sha256": "1e6e26ccfd04d536b198e1662b59eaaab10c860873e484eac03db457cc9c370e",
+    "portrait": "assets/bestiary/forms/echo-choir/urn-whisper-v2.png",
+    "portraitSha256": "6ae259ee9a8fa3eb46b879ea7d92f6bb12674e83b4ccff1e0c4e8b7d365c1788",
+    "silhouette": "A fractured clay socket above an independent pair of bronze lips. Four gilded crescents trace staggered arcs around the missing voice.",
+    "rear": "Unequal fired shards and hairline mends continue around the vessel, framing a raised lip and a floating gilded lid.",
+    "views": {
+      "study": "89f0ebac874647eb5361823ad4bcb619f2b78a33d0bbf4c7b73927a6a0dcc3f7",
+      "side": "bc437bc6e6226551baaa181acf8560f9aeff481b6c94f6a62b740502b91d000a",
+      "rear": "f3c939a83798e0c756ab060f960125bf0a58cae33af829aac5a01c39fb05a745",
+      "combat": "45355da18d00b0a40bdc802b1fed348d3c8c8664534d9c1d04260b99ce8b87ad"
+    },
+    "sheetSha256": "a5d05a61885616a77e8edb1ae0778a76b6df92430e18541d2dc641c67e36487b"
+  },
+  "bestiary/wall_canticle": {
+    "sha256": "a77326b4395de05e918642829b30dbb09ba700e7198325aeb923125e62d052be",
+    "portrait": "assets/bestiary/forms/echo-choir/wall-canticle-v1.png",
+    "portraitSha256": "dc513c2c3e8414f4fddc4195949fc5028bb0322767090fdbce5a7b8308bbb6af",
+    "silhouette": "A cleft divides two pieces of basalt. Twelve sets of gilded lips draw breath in succession before the hymn. Eight thorned tendrils curl clear of the row.",
+    "rear": "The fault and chipped lip run through the depth of the slab. Veins cross a pitted reverse that rocks on one worn corner.",
+    "views": {
+      "study": "01ad721dfd0f2b09158eef521ebd76f0e278d70af7c945e5f882e798aa102281",
+      "side": "1af38efee6bb12b9c24c4d730e93e0494e6ebdd44aa62a2183183fe8de10e387",
+      "rear": "d9a2a129e05f68617063d0de810ff60738ab85edac0ac59768bb69af4f8b3280",
+      "combat": "4adc985d0de4b2316b38f347f578d8fc35f8fd5b59e2b8896807a363df92c2a6"
+    },
+    "sheetSha256": "2c6f76fddb66e8ec15af085997ab4bcefbac3b96a4e13b9a0867c73a5cb566be"
+  },
+  "bestiary/resonance_beadle": {
+    "sha256": "92acd22967f62372fec0ee2a98ac6b98ccae57a3b6832349bf0e9d4cee1a4485",
+    "portrait": "assets/bestiary/forms/echo-choir/resonance-beadle-v1.png",
+    "portraitSha256": "374beaa63e9f635b119096745cdb1166a253bf69d36acfa2a5a4cbfc9bab316f",
+    "silhouette": "An open keyhole and seven brass keys. Watch the uppermost silver pin turn before the choir sends a violet note through the aperture.",
+    "rear": "Four deep sockets stand apart from the open lock, each with an inner sleeve. Twelve chipped crescents travel in opposing arcs at different depths.",
+    "views": {
+      "study": "e674aec439655ab663856bb501ee938647c72cd28dbe67d0383d03771079bff1",
+      "side": "5d6daf8a7949cf42ecd606c4b9a2f1e42a1f12c79d94c1438e753e1423086640",
+      "rear": "213e883f40cc1d5a0c318a2976ffe715ba3e3226bd9561ece00021a2f366feb5",
+      "combat": "cd509c3d4b540786fd9ca6927241d14de6fbc247c8be88081c07f4bdd7debfc8"
+    },
+    "sheetSha256": "33ea01a7f30816377d716912e7433a7befa54e1c6c1d7d94666a487398acee45"
+  },
+  "bestiary/stone_soprano": {
+    "sha256": "b90bb4cf7b5efb178ac29a059bfbbc569ee2f788cc4c9f871cd4e8b981190b0b",
+    "portrait": "assets/bestiary/forms/echo-choir/stone-soprano-v1.png",
+    "portraitSha256": "d7da41d0ebed89a2290623d8fe5f7b7db96c6520047f394fdb4ace5371e9114e",
+    "silhouette": "Paired sound holes narrow at a common throat above the projecting fluted pin. Brass urns and jagged crescents spin on eight separate hinges.",
+    "rear": "An open return lip exposes the dark interior chamber through the rear shell. One splintered arc hangs ahead of the pin socket and another turns behind it.",
+    "views": {
+      "study": "58a7ca865ed28d2acd9e9b17249e232c4567d71507d84c6019fe494e4de19dfd",
+      "side": "d488eef031c6f72a463458eac02241c4c925644ec19bcdd9ca1a81ce6e1726aa",
+      "rear": "ede696ef9b87bd0dd625119c86735e3358c5f82417395479948b893f5b7ea669",
+      "combat": "5a4e31f563ca46e47fbb06d0a6422c02aa0904fa79beac49ffd147e7c0a5329c"
+    },
+    "sheetSha256": "d0ea39d5ce0f96c19faf12a2356c9f52e3aa9ee5299cba65c19ffb4ca804e5be"
+  },
+  "bestiary/cantor_oss": {
+    "sha256": "8ffd8b62911c31ad6a2457f4d9e278e767e71668ddfb663224c271ad02e9041b",
+    "portrait": "assets/bestiary/forms/echo-choir/cantor-oss-v1.png",
+    "portraitSha256": "a8fffc91566e42e3dab9a5d43c52f40ae1bc709c42b6d355d332c4eb2719e3fa",
+    "silhouette": "The broken bell opens onto four throats. Eleven urns answer clockwise before sending out a spreading chord. Below them, the eye turns within a cup of twenty-eight stone wedges.",
+    "rear": "A woven orbit carries the urns behind the bronze and back around its shoulders. Twin stone hooks frame the underside of the eye.",
+    "views": {
+      "study": "25c0e76011b1fb23c744cc0f77852f3334b86706cb8fa6d7893326efa689da9b",
+      "side": "bed3f329a977701230cb2f6303f1bbe834c0c2ee036f513c4463d830c623403b",
+      "rear": "b240e36f105d93a26e90e8b4ae55d7b6be1cb4307ee4e5ab94a7aa45379e7ee6",
+      "combat": "7055c6f2f900c4ac335a57eee81bfa50386d5fc198bc7131aa38a0e170a3e561"
+    },
+    "sheetSha256": "3f4e6e364fa38f3ea3dd77cd069a1c002b79d93bbac41b10808d933217ca567a"
   }
 }
