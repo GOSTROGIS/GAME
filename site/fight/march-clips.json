@@ -7127,6 +7127,17 @@
       "Yield": 66
     }
   },
+  "c2a61c4ab8ee1f71aaf5599cb87a758ce99dc66f01e29e873d5e885e7d9ece21": {
+    "key": "register/clem_arbour",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "7a735da8d0bf7cbd7606737b450078e7d38235e3e950014ed06e3473b3bfe839": {
     "key": "register/cyr_malvek",
     "frames": {
@@ -7213,6 +7224,17 @@
       "Hit": 29,
       "Victory": 102,
       "Yield": 92
+    }
+  },
+  "524577a714e1ab7c440bedb7b32e73bf675d4ac0d8a9732320cd25f9760427fe": {
+    "key": "register/drex_vanta",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50": {
@@ -7323,6 +7345,17 @@
       "Hit": 24,
       "Victory": 100,
       "Yield": 76
+    }
+  },
+  "c1481c67de96642c29425b70b3365c3cc604f737da9b38f6bc8ec22cac237257": {
+    "key": "register/gann_orlop",
+    "frames": {
+      "Idle": 164,
+      "Move": 64,
+      "Attack": 126,
+      "Hit": 37,
+      "Victory": 181,
+      "Yield": 108
     }
   },
   "cfde79adee28c46ee5225e5497b9315cb4f639174e9e247a83d06a5e0d8e65e4": {
@@ -7675,6 +7708,17 @@
       "Hit": 21,
       "Victory": 97,
       "Yield": 76
+    }
+  },
+  "2571233766687d6147d6167110f9a518892d77b07641375ecd4250a948d87d37": {
+    "key": "register/loxley_nix",
+    "frames": {
+      "Idle": 131,
+      "Move": 56,
+      "Attack": 101,
+      "Hit": 35,
+      "Victory": 124,
+      "Yield": 95
     }
   },
   "6a64ae42c8218dc8530e5a0ddbdcdb7f49f385094fe4e0b8db30888861a59dac": {
@@ -8128,6 +8172,17 @@
       "Yield": 91
     }
   },
+  "1afb25f1cb431603d6f3103dbe1a8efa082c7f78eb17d098b3fe50a4c3dd4940": {
+    "key": "register/rozel_hook",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "c4aa4c352d313720fcf569559edffe64ee73c18479f5b121f5a6c9d59ea764c7": {
     "key": "register/rut_hyena",
     "frames": {
@@ -8544,6 +8599,17 @@
       "Hit": 27,
       "Victory": 107,
       "Yield": 79
+    }
+  },
+  "d6513e80a04cf2e0db260596ecccb33c1330530540ddda523d73880626c7acbc": {
+    "key": "register/zella_krait",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   }
 }

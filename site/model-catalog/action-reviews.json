@@ -7838,5 +7838,89 @@
       "combat": "f213ebea65bbe7930b1d434169eb52198deec780c70dbf63725f3f1bc3013da2"
     },
     "sheetSha256": "a3ecfb459a8efb6a8adb91f79593543d01ded3fa2cdbe0236e3630590ddefa3c"
+  },
+  "register/zella_krait": {
+    "sha256": "d6513e80a04cf2e0db260596ecccb33c1330530540ddda523d73880626c7acbc",
+    "portrait": "site/factions/black_signal/zella_krait.png",
+    "portraitSha256": "c36da9c304f07ec731e305dc51cfab05318f20e6a58bf0409ece4ab951e90c7a",
+    "silhouette": "Split porcelain mask under a thorn crown. Black salt slippers carry her through a full turn before two hot pink crescents cross.",
+    "rear": "Six arches spring from the backplate. Sixteen hinged pendants flare out from the pleated metal skirt as she turns.",
+    "views": {
+      "study": "df19d887a3993d232058389714b06aeef246242d3789435c755c957e38fdd20a",
+      "side": "f989c35ff0c073f29b131d69adc5b7cfe7a20d101857a4d6b62073f59f0099fd",
+      "rear": "738934f2a6536cd5c7bdfd04f7d04c8970556b0dfa7d54f71a2cf307fc7da65f",
+      "combat": "5a2c34deae9ad3f88a760497edd14f38079ea239f6be301e932fe27e7c914969"
+    },
+    "sheetSha256": "0cd1ffce4dc72bf44cfaa3beb8c806e96a4802527ed74d05fa9111b072d523f1"
+  },
+  "register/drex_vanta": {
+    "sha256": "524577a714e1ab7c440bedb7b32e73bf675d4ac0d8a9732320cd25f9760427fe",
+    "portrait": "site/factions/black_signal/drex_vanta.png",
+    "portraitSha256": "be7eac7b55d876252b6770da8a0baaf1c066289d9494d3eb0a39f4c875a388ff",
+    "silhouette": "Two cobalt notches blaze above a hinged black laugh. The right gauntlet holds a broken fuchsia crescent opposite a chain of ten cyan beads.",
+    "rear": "A lacquered needle and spiked pauldrons break the outline. The two signal tracks circle the embroidered stair hems in opposite directions.",
+    "views": {
+      "study": "89da6994255ffd927eea4c240db3343b0510cb4cf6bcb2bb6cd447b70e92fb7e",
+      "side": "246393eadb6f6513554154e20487a024db6e2a09c988bb2e72b06e60d58ce17d",
+      "rear": "2db57d52fd6bee83978ea2d825afaa650fe907698461daeff8b958c52e59cee4",
+      "combat": "8d17081b2dd20ed5714b12d176a25fa10b7a560ec8fcf377e9277052432b000c"
+    },
+    "sheetSha256": "67b1701a1dee28e5e4a6f6c53bc95fe659cfb933899d25b02cd33458aa09d42f"
+  },
+  "register/loxley_nix": {
+    "sha256": "2571233766687d6147d6167110f9a518892d77b07641375ecd4250a948d87d37",
+    "portrait": "site/factions/black_signal/loxley_nix.png",
+    "portraitSha256": "11c13d7911fc58ae58e702e531950acca84039b048bdb5124835d3b4a5798972",
+    "silhouette": "A luminous violet throat held open between the tips of ivory ribs. The theatre masks repeat the notes of his two-colour fork.",
+    "rear": "The parted tails of a ribbed black coat flash a fuchsia lining below a long row of exposed ivory vertebrae.",
+    "views": {
+      "study": "40516474a1bf9360531e205ed0e5cc1eb8239eb6e1a97b1a23b861272704227f",
+      "side": "c5d11a3fa55320d0a6f640d4068d4ea3df51bec656e8ac1c8a3db43c3b2ec3c1",
+      "rear": "f3699f543ca4ee38742be547577c3903b9028a5d90e74b366432aa1a604f7485",
+      "combat": "90a877beba8bc1072c4fafd88e8c113bb8a0031f292693443e254dabee4b059c"
+    },
+    "sheetSha256": "a3d1fff252be060e69d34dcebbdafd5985598f80592f6d6c8eb2d8203eb58ebc"
+  },
+  "register/clem_arbour": {
+    "sha256": "c2a61c4ab8ee1f71aaf5599cb87a758ce99dc66f01e29e873d5e885e7d9ece21",
+    "portrait": "site/factions/brass_ward/clem_arbour.png",
+    "portraitSha256": "63cb971fb7e6c3e13e36714d15f2e19e3460e7c78ca867d278f864e60aa5ffd1",
+    "silhouette": "One red lens and one green lens look past the oak curls caught on the stitched patch. A tiny door opens to blue sky above a road on the bedpost.",
+    "rear": "Curved brass arches carry the apothecary bottles. Five wire fingers work beneath an exposed cylinder and a flared apron.",
+    "views": {
+      "study": "8b01bbf15c978638b47470ea6693a42b7999243e02f9cc16632d2439e3cff867",
+      "side": "0c68ef1a09024a08b757a9ae5edba95cdbadd820ce5ffe7eff9fa61f7e11a4b8",
+      "rear": "744879863ac28bd64c245629c9cdcfd0671d0e6372241870febc1a4f5da28bee",
+      "combat": "92dbbf1a7cb26ba6ad3be76b745b559d8c0869ec4cf82492a93df6a09b866703"
+    },
+    "sheetSha256": "3a9c5a76a23c9199ea937ff294ae4c140d87354aa1447df914a81779311bbb71"
+  },
+  "register/rozel_hook": {
+    "sha256": "1afb25f1cb431603d6f3103dbe1a8efa082c7f78eb17d098b3fe50a4c3dd4940",
+    "portrait": "site/factions/brass_ward/rozel_hook.png",
+    "portraitSha256": "bfd0ca2101c8db172e5ae0d047401b0d4526b452689b5f8dbf3fb2af83ffcfe0",
+    "silhouette": "Frosted spectacles and a chain of teeth surround Rozel’s lined face. A silver whistle hangs from a brass finger as she holds an empty blanket.",
+    "rear": "Folded wings of starched linen become a trailing veil. Pipes bend around the leather straps and one iron shin shows beneath the hem.",
+    "views": {
+      "study": "78445e8f9f1f8090fb727b4d5abadb29251b8c77b3cb2da074b59df6cc9b2efb",
+      "side": "e9258b2922c9858ed0727757913ced4811e8cb6bac294731ed54bec3e8eef378",
+      "rear": "a53c2fea4f25c71c21604a385dde6404ee401c45428a36a04f0b08acee1e4d56",
+      "combat": "0a401f3eb3b3da7c4d95cf90d39ee9cb252222fb31dd85f42816ad29ec4e588a"
+    },
+    "sheetSha256": "da088b3584b9bc4875b10249e92aeae1dd27125a2ac151c9d9563550e82e5192"
+  },
+  "register/gann_orlop": {
+    "sha256": "c1481c67de96642c29425b70b3365c3cc604f737da9b38f6bc8ec22cac237257",
+    "portrait": "site/factions/brass_ward/gann_orlop.png",
+    "portraitSha256": "b46090a59e86f36da43a396e88d287d240370d9b0b75a72718502bd08fc2b176",
+    "silhouette": "Green goggles above a hinged jaw. Riveted forearms bear on a pair of polished brass handles. The empty tricorn sits above a little bell.",
+    "rear": "An apron sling crosses a torn blue hospital coat under a copper boiler. Sailcloth winds around the two tall wheels, each with twelve red bindings.",
+    "views": {
+      "study": "e1d3577377d5a14c4d5087953dcf16dbe7692fa54f32baff8e03740567db31bd",
+      "side": "1185504cae2e107835b7fc98f260071376cf0d2fb8eff0629dd0e32bdd025a5d",
+      "rear": "523c53dc5aaede49020f4205890bea94c764ad40809afa01c8e56dde9437b362",
+      "combat": "0971d16a740b4133e781cd282c73763a6cf8b24317d550b169e2c7e0c21ce9c0"
+    },
+    "sheetSha256": "3fafec73f3960c67aa9fed6f104849dba3587370ffa506ad5d026bcf7758529c"
   }
 }

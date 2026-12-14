@@ -4118,6 +4118,56 @@ Orvis recognized his mother by the way she tilted her head to read his slate. He
 
 Watch the quill. When the drop lifts away, clear the path of the book. Contact falls on frame 80 at 24 fps.
 
+## A door in the sky
+
+### Zella Krait
+
+[Strike](animation/zella-krait.gif) · [Four views](../site/model-catalog/views/register-zella_krait.webp) · [Face study](zella-krait-face.jpg)
+
+Zella lifted her heel and waited. On the other side of the locked door six pairs of boots stayed still, long enough for her to miss the next beat.
+
+She rises on one foot and turns. Cross the first crescent as her heel comes down and keep moving through the second. Contacts fall on frames 54 and 59 at 24 fps.
+
+### Drex Vanta
+
+[Strike](animation/drex-vanta.gif) · [Four views](../site/model-catalog/views/register-drex_vanta.webp) · [Face study](drex-vanta-face.jpg)
+
+Drex counted with the prisoners until they reached a hundred. When he put a hand on the rail, every ankle remembered the bottom step.
+
+Watch the cyan beads rise. Roll sideways as the crescent tips forward and the two ribbons reverse. Contact falls on frame 49 at 24 fps.
+
+### Loxley Nix
+
+[Strike](animation/loxley-nix.gif) · [Four views](../site/model-catalog/views/register-loxley_nix.webp) · [Face study](loxley-nix-face.jpg)
+
+Loxley told the two voices to sing as one. At the wicket a mother laid down a single coin and asked for the whole song.
+
+Back away from the fork before the second voice answers. Contacts fall on frames 39 and 59 at 24 fps.
+
+### Clem Arbour
+
+[Strike](animation/clem-arbour.gif) · [Four views](../site/model-catalog/views/register-clem_arbour.webp) · [Face study](clem-arbour-face.jpg)
+
+Clem cut a door into the sky above the pillow. He kept the sliver of oak in his pocket until the patient asked for a handle.
+
+Watch the sky door open on the oak. Contact falls on frame 50 at 24 fps.
+
+### Rozel Hook
+
+[Strike](animation/rozel-hook.gif) · [Four views](../site/model-catalog/views/register-rozel_hook.webp) · [Face study](rozel-hook-face.jpg)
+
+Rozel wrapped her grandson in wool and carried him beyond the last pipe. He whistled again, and this time the foundry answered.
+
+The whistle rises to her cheek. Cross the line of frost before the second breath. Contact falls on frame 48 at 24 fps.
+
+### Gann Orlop
+
+[Strike](animation/gann-orlop.gif) · [Four views](../site/model-catalog/views/register-gann_orlop.webp) · [Face study](gann-orlop-face.jpg)
+
+Gann knew the turn for the hospital by the captain’s sharp intake of breath. He lifted the front of the chair a finger’s breadth and rolled on in silence.
+
+Wait for both wheels to reverse. Step clear of the chair before the bell swings. Contact falls on frame 74 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

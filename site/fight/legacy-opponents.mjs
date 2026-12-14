@@ -1158,6 +1158,44 @@ export const legacyProfiles={
     move:[80,2.460,0,2.119,'Watch the quill. When the drop lifts away, clear the path of the book.',{radius:0.781,engage:1.679,centers:[[-0.221,1.679]]}],
     recovery:1.677
   },
+  zella_krait:{
+    group:'register',catalog:'register',register:'black_signal',name:'Zella Krait',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:2,dexterity:4,resolve:1,focus:2},
+    move:[59,2.944,0,2.431,'She rises on one foot and turns. Cross the first crescent as her heel comes down and keep moving through the second.',.451],
+    grazes:[[54,.39]],
+    recovery:1.37
+  },
+  drex_vanta:{
+    group:'register',catalog:'register',register:'black_signal',name:'Drex Vanta',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:3,endurance:1,strength:2,resolve:2,focus:2},
+    move:[49,1.868,0,2.623,'Watch the cyan beads rise. Roll sideways as the crescent tips forward and the two ribbons reverse.',.58],
+    recovery:1.23
+  },
+  loxley_nix:{
+    group:'register',catalog:'register',register:'black_signal',name:'Loxley Nix',region:'Mirror-Salt Waste',
+    grazes:[[39,.37]],
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:3,focus:3},
+    move:[59,2.747,0,2.421,'Back away from the fork before the second voice answers.',{radius:0.465,engage:2.282,centers:[[-.331,2.282],[.331,2.282]]}],
+    recovery:1.41
+  },
+  clem_arbour:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Clem Arbour',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:2,resolve:1},
+    move:[50,1.545,0,2.156,'Watch the sky door open on the oak.',.411],
+    recovery:1.23
+  },
+  rozel_hook:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Rozel Hook',region:'Cinderward',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:3,focus:1},
+    move:[48,2.66,0,1.985,'The whistle rises to her cheek. Cross the line of frost before the second breath.',.5],
+    recovery:1.23
+  },
+  gann_orlop:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Gann Orlop',region:'Cinderward',
+    opponentTraining:{vigor:3,endurance:3,strength:1,dexterity:2,resolve:1},
+    move:[74,2.923,0,2.121,'Wait for both wheels to reverse. Step clear of the chair before the bell swings.',{radius:0.741,engage:2.182,centers:[[0.0,2.182]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

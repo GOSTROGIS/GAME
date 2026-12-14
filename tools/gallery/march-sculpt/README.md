@@ -2062,3 +2062,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Iva Suttle](../../../docs/animation/iva-suttle.gif) · `ivasuttle.py` · Contact falls on frame 50 at 24 fps.
 * [Olo Bestwick](../../../docs/animation/olo-bestwick.gif) · `olobestwick.py` · Contact falls on frame 48 at 24 fps.
 * [Orvis Cole](../../../docs/animation/orvis-cole.gif) · `orviscole.py` · Contact falls on frame 80 at 24 fps.
+
+### A door in the sky
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#a-door-in-the-sky). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Zella Krait](../../../docs/animation/zella-krait.gif) · `zellakrait.py` · Contacts fall on frames 54 and 59 at 24 fps.
+* [Drex Vanta](../../../docs/animation/drex-vanta.gif) · `drexvanta.py` · Contact falls on frame 49 at 24 fps.
+* [Loxley Nix](../../../docs/animation/loxley-nix.gif) · `loxleynix.py` · Contacts fall on frames 39 and 59 at 24 fps.
+* [Clem Arbour](../../../docs/animation/clem-arbour.gif) · `clemarbour.py` · Contact falls on frame 50 at 24 fps.
+* [Rozel Hook](../../../docs/animation/rozel-hook.gif) · `rozelhook.py` · Contact falls on frame 48 at 24 fps.
+* [Gann Orlop](../../../docs/animation/gann-orlop.gif) · `gannorlop.py` · Contact falls on frame 74 at 24 fps.

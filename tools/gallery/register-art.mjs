@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['zella_krait', {
+    house: 'black_signal',
+    alt: "Zella Krait balances on black salt slippers, long magenta joints and hooked crescent lights reflected in the mirrors hanging from her skirt.",
+  }],
+  ['drex_vanta', {
+    house: 'black_signal',
+    alt: "The lacquered mask of Drex Vanta rises like a black spire above his violet robes. He holds a fuchsia crescent and dangling cyan tally beads.",
+  }],
+  ['loxley_nix', {
+    house: 'black_signal',
+    alt: "A cage of ivory ribs surrounds Loxley’s violet throat. Two pale masks wail beneath glowing cyan and fuchsia prongs.",
+  }],
+  ['clem_arbour', {
+    house: 'brass_ward',
+    alt: "Oak curls hang from Clem Arbour’s patched cheek. Beside the long brass fingers a tiny blue doorway opens in a carved bedpost.",
+  }],
+  ['rozel_hook', {
+    house: 'brass_ward',
+    alt: "Rozel wears frosted goggles on a chain of ivory teeth. Her mechanical fingers hold a whistle and her other arm cradles a red blanket.",
+  }],
+  ['gann_orlop', {
+    house: 'brass_ward',
+    alt: "Gann Orlop peers through green goggles as he pushes his empty wheelchair on sailcloth tyres. A tricorn rests on the seat.",
+  }],
   ['saela_ryne', {
     house: 'brine_caravan',
     alt: "Saela Ryne holds six brass mule bells and a seventh crystal bell suspended inside a wagon wheel. Salt has cracked her blue goggles.",

@@ -1,5 +1,5 @@
 {
-  "revision": "f4c66ee324cf763af98991ed671847b1261eaae4",
+  "revision": "37a54e17593505af04454010c496afa8bacc65a6",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -8623,6 +8623,72 @@
       "studio": {
         "commit": "f4c66ee324cf763af98991ed671847b1261eaae4",
         "timestamp": 1797238687
+      }
+    },
+    "register/zella_krait": {
+      "model": "work/actor-drafts/register/zella_krait/courtyard/model.glb",
+      "sha256": "d6513e80a04cf2e0db260596ecccb33c1330530540ddda523d73880626c7acbc",
+      "bytes": 7212976,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37a54e17593505af04454010c496afa8bacc65a6",
+        "timestamp": 1797239000
+      }
+    },
+    "register/drex_vanta": {
+      "model": "work/actor-drafts/register/drex_vanta/courtyard/model.glb",
+      "sha256": "524577a714e1ab7c440bedb7b32e73bf675d4ac0d8a9732320cd25f9760427fe",
+      "bytes": 5528500,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37a54e17593505af04454010c496afa8bacc65a6",
+        "timestamp": 1797239000
+      }
+    },
+    "register/loxley_nix": {
+      "model": "work/actor-drafts/register/loxley_nix/courtyard/model.glb",
+      "sha256": "2571233766687d6147d6167110f9a518892d77b07641375ecd4250a948d87d37",
+      "bytes": 7518580,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37a54e17593505af04454010c496afa8bacc65a6",
+        "timestamp": 1797239000
+      }
+    },
+    "register/clem_arbour": {
+      "model": "work/actor-drafts/register/clem_arbour/courtyard/model.glb",
+      "sha256": "c2a61c4ab8ee1f71aaf5599cb87a758ce99dc66f01e29e873d5e885e7d9ece21",
+      "bytes": 7510400,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37a54e17593505af04454010c496afa8bacc65a6",
+        "timestamp": 1797239000
+      }
+    },
+    "register/rozel_hook": {
+      "model": "work/actor-drafts/register/rozel_hook/courtyard/model.glb",
+      "sha256": "1afb25f1cb431603d6f3103dbe1a8efa082c7f78eb17d098b3fe50a4c3dd4940",
+      "bytes": 7785960,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37a54e17593505af04454010c496afa8bacc65a6",
+        "timestamp": 1797239000
+      }
+    },
+    "register/gann_orlop": {
+      "model": "work/actor-drafts/register/gann_orlop/courtyard/model.glb",
+      "sha256": "c1481c67de96642c29425b70b3365c3cc604f737da9b38f6bc8ec22cac237257",
+      "bytes": 7933740,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37a54e17593505af04454010c496afa8bacc65a6",
+        "timestamp": 1797239000
       }
     }
   }
