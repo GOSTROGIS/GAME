@@ -1,20 +1,20 @@
 {
-  "sha256": "42405c42ac1b79caacd54a678f05f5de71056f86d90f236d824c220400aa2410",
+  "sha256": "cae3ccb8bee8dbfcaa0a3d71d0226ba528fed933e57ac1ba54ac4625929c29a0",
   "joint": "Portal",
   "bones": 30,
   "meshes": 19,
   "animationClips": 6,
   "sampledVertices": 56508,
   "movedVertices": 515,
-  "peakTravelInModelDiagonals": 0.008384425939016355,
-  "changedPixels": 56,
-  "modelPixels": 5847,
+  "peakTravelInModelDiagonals": 0.008520435218071701,
+  "changedPixels": 61,
+  "modelPixels": 6165,
   "stats": {
-    "Attack": 7531,
-    "Hit": 6208,
-    "Idle": 4496,
-    "Move": 6910,
-    "Victory": 5870,
-    "Yield": 7092
+    "Attack": 7931,
+    "Hit": 6821,
+    "Idle": 4822,
+    "Move": 7016,
+    "Victory": 6232,
+    "Yield": 7271
   }
 }
