@@ -1,5 +1,5 @@
 {
-  "revision": "cf01529399b4fc492c91bb39760dc54289107751",
+  "revision": "f4c66ee324cf763af98991ed671847b1261eaae4",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -8557,6 +8557,72 @@
       "studio": {
         "commit": "cf01529399b4fc492c91bb39760dc54289107751",
         "timestamp": 1797238214
+      }
+    },
+    "register/saela_ryne": {
+      "model": "work/actor-drafts/register/saela_ryne/courtyard/model.glb",
+      "sha256": "9a2211d62cda57e0fc1cd9acd3838d5351af3458bc591267dd460485dd0be33e",
+      "bytes": 12860576,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f4c66ee324cf763af98991ed671847b1261eaae4",
+        "timestamp": 1797238687
+      }
+    },
+    "register/idra_keat": {
+      "model": "work/actor-drafts/register/idra_keat/courtyard/model.glb",
+      "sha256": "6b9cf370987b31fa4d5d422453e27825ee7e94bd5b319dd5964c18bd5966617c",
+      "bytes": 9230588,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f4c66ee324cf763af98991ed671847b1261eaae4",
+        "timestamp": 1797238687
+      }
+    },
+    "register/wendell_vick": {
+      "model": "work/actor-drafts/register/wendell_vick/courtyard/model.glb",
+      "sha256": "d067232287ca0dd7907cac5533bc798eff8824018c52497e85c2f42bffa71b92",
+      "bytes": 8141000,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f4c66ee324cf763af98991ed671847b1261eaae4",
+        "timestamp": 1797238687
+      }
+    },
+    "register/iva_suttle": {
+      "model": "work/actor-drafts/register/iva_suttle/courtyard/model.glb",
+      "sha256": "27d98ecb2b15643dd106458b90885b98f80171684e1b70d03a584227d80b6121",
+      "bytes": 8491464,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f4c66ee324cf763af98991ed671847b1261eaae4",
+        "timestamp": 1797238687
+      }
+    },
+    "register/olo_bestwick": {
+      "model": "work/actor-drafts/register/olo_bestwick/courtyard/model.glb",
+      "sha256": "a871a59a50d5bae7024f0e9c95f95f09983ea86dc50cd87f1cf1802b7280a376",
+      "bytes": 9446968,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f4c66ee324cf763af98991ed671847b1261eaae4",
+        "timestamp": 1797238687
+      }
+    },
+    "register/orvis_cole": {
+      "model": "work/actor-drafts/register/orvis_cole/courtyard/model.glb",
+      "sha256": "99904cef5d06dac50b42ae0911e7c9a32b82217202862558833a7781e6b3979c",
+      "bytes": 10654272,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f4c66ee324cf763af98991ed671847b1261eaae4",
+        "timestamp": 1797238687
       }
     }
   }

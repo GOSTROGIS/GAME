@@ -226,6 +226,18 @@ test('six fighters in under the waterline train distinct builds at equal cost',(
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the seventh horizon train distinct builds at equal cost',()=>{
+  const witnesses={"saela_ryne": "brine_caravan", "idra_keat": "glass_witnesses", "wendell_vick": "fen_post", "iva_suttle": "penny_mourners", "olo_bestwick": "bitter_guard", "orvis_cole": "ash_porters"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

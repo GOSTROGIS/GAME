@@ -2051,3 +2051,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#u
 * [Nel Hartwood](../../../docs/animation/nel-hartwood.gif) · `nelhartwood.py` · Contact falls on frame 50 at 24 fps.
 * [Alwynn Rusk](../../../docs/animation/alwynn-rusk.gif) · `alwynnrusk.py` · Contact falls on frame 48 at 24 fps.
 * [Renna Vale](../../../docs/animation/renna-vale.gif) · `rennavale.py` · Contact falls on frame 74 at 24 fps.
+
+### The seventh horizon
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-seventh-horizon). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Saela Ryne](../../../docs/animation/saela-ryne.gif) · `saelaryne.py` · Contact falls on frame 56 at 24 fps.
+* [Idra Keat](../../../docs/animation/idra-keat.gif) · `idrakeat.py` · Contact falls on frame 49 at 24 fps.
+* [Wendell Vick](../../../docs/animation/wendell-vick.gif) · `wendellvick.py` · Contacts fall on frames 31, 38, 45, 52, 59 and 66 at 24 fps.
+* [Iva Suttle](../../../docs/animation/iva-suttle.gif) · `ivasuttle.py` · Contact falls on frame 50 at 24 fps.
+* [Olo Bestwick](../../../docs/animation/olo-bestwick.gif) · `olobestwick.py` · Contact falls on frame 48 at 24 fps.
+* [Orvis Cole](../../../docs/animation/orvis-cole.gif) · `orviscole.py` · Contact falls on frame 80 at 24 fps.

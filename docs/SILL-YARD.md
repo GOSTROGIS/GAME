@@ -4068,6 +4068,56 @@ All six men at the door called the cooper by the name his mother had used. Renna
 
 Wait for the keys to vanish behind her shoulder. Step out under the raised hand. Contact falls on frame 74 at 24 fps.
 
+## The seventh horizon
+
+### Saela Ryne
+
+[Strike](animation/saela-ryne.gif) · [Four views](../site/model-catalog/views/register-saela_ryne.webp) · [Face study](saela-ryne-face.jpg)
+
+Saela cut a notch into the wagon’s axle each time she passed. On the seventh horizon she found a row of six cuts and a knife waiting in the dust.
+
+Watch the crystal bell inside the wheel. When it catches the light, step across the ruts. Contact falls on frame 56 at 24 fps.
+
+### Idra Keat
+
+[Strike](animation/idra-keat.gif) · [Four views](../site/model-catalog/views/register-idra_keat.webp) · [Face study](idra-keat-face.jpg)
+
+One line of raised ink warmed under Idra’s fingers. She read the rest of the recipe twice, then turned the nearest mirror to the wall.
+
+She lifts the vellum and turns the cracked glass. Leave the line as the silver peels away. Contact falls on frame 49 at 24 fps.
+
+### Wendell Vick
+
+[Strike](animation/wendell-vick.gif) · [Four views](../site/model-catalog/views/register-wendell_vick.webp) · [Face study](wendell-vick-face.jpg)
+
+Wendell scraped the wax from beneath his nails. Six envelopes lay open on his desk and the date of his wedding shone through every sheet.
+
+Slip away before the six seals close in. Contacts fall on frames 31, 38, 45, 52, 59 and 66 at 24 fps.
+
+### Iva Suttle
+
+[Strike](animation/iva-suttle.gif) · [Four views](../site/model-catalog/views/register-iva_suttle.webp) · [Face study](iva-suttle-face.jpg)
+
+Iva stood the sixth cup on its own saucer. When the tea froze, she wrapped the cup in the slip of paper that bore the debt.
+
+Watch for the sixth cup to frost over. Contact falls on frame 50 at 24 fps.
+
+### Olo Bestwick
+
+[Strike](animation/olo-bestwick.gif) · [Four views](../site/model-catalog/views/register-olo_bestwick.webp) · [Face study](olo-bestwick-face.jpg)
+
+Olo listened for the clink of the captain’s spoon. A good petition took just long enough to read for a bowl of broth to go cold.
+
+The dinner bell swings and a scroll comes loose. Dodge the red seal before it finds its reader. Contact falls on frame 48 at 24 fps.
+
+### Orvis Cole
+
+[Strike](animation/orvis-cole.gif) · [Four views](../site/model-catalog/views/register-orvis_cole.webp) · [Face study](orvis-cole-face.jpg)
+
+Orvis recognized his mother by the way she tilted her head to read his slate. He covered the age column with his thumb until she had passed through the gate.
+
+Watch the quill. When the drop lifts away, clear the path of the book. Contact falls on frame 80 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['saela_ryne', {
+    house: 'brine_caravan',
+    alt: "Saela Ryne holds six brass mule bells and a seventh crystal bell suspended inside a wagon wheel. Salt has cracked her blue goggles.",
+  }],
+  ['idra_keat', {
+    house: 'glass_witnesses',
+    alt: "Ivory-eyed Idra Keat smiles under her crystal-studded braids, holding a cracked silver mirror and reading beads of raised ink by touch.",
+  }],
+  ['wendell_vick', {
+    house: 'fen_post',
+    alt: "Wendell Vick inspects a fan of six letters by the chapel canal, red sealing wax still clinging to his fingernails.",
+  }],
+  ['iva_suttle', {
+    house: 'penny_mourners',
+    alt: "One cup of blue ice rests on Iva Suttle’s tray, five others at her waist. A green cord secures her cracked spectacles.",
+  }],
+  ['olo_bestwick', {
+    house: 'bitter_guard',
+    alt: "Olo grips the shoulder strap of his sack of waxed petitions and raises one scroll over his bandaged feet.",
+  }],
+  ['orvis_cole', {
+    house: 'ash_porters',
+    alt: "Orvis Cole looks up from a blank ledger through a wide slit in his slate visor. Ink hangs from the nib of his red quill.",
+  }],
   ['prent_lowes', {
     house: 'root_choir',
     alt: "Prent Lowes holds a candlelit pear beside his smoky spectacles, with a brass horn at his ear and a basket of singing fruit beneath his scales.",

@@ -1121,6 +1121,43 @@ export const legacyProfiles={
     move:[74,2.166,0,2.102,'Wait for the keys to vanish behind her shoulder. Step out under the raised hand.',{radius:0.682,engage:1.484,centers:[[0.184,1.484]]}],
     recovery:1.677
   },
+  saela_ryne:{
+    group:'register',catalog:'register',register:'brine_caravan',name:'Saela Ryne',region:'Salt Waste',
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:3,resolve:1},
+    move:[56,2.89,0,1.914,'Watch the crystal bell inside the wheel. When it catches the light, step across the ruts.',.933],
+    recovery:1.31
+  },
+  idra_keat:{
+    group:'register',catalog:'register',register:'glass_witnesses',name:'Idra Keat',region:'Mirror-Salt Waste',
+    opponentTraining:{endurance:1,strength:1,dexterity:3,resolve:2,focus:3},
+    move:[49,2.505,0,2.260,'She lifts the vellum and turns the cracked glass. Leave the line as the silver peels away.',.58],
+    recovery:1.23
+  },
+  wendell_vick:{
+    group:'register',catalog:'register',register:'fen_post',name:'Wendell Vick',region:'Warden Reed',
+    grazes:[[31,.09],[38,.11],[45,.13],[52,.16],[59,.18]],
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[66,2.54,0,2.103,'Slip away before the six seals close in.',{radius:0.499,engage:2.041,centers:[[-.29,2.041],[.29,2.041],[-.18,2.041],[.18,2.041],[-.08,2.041],[.08,2.041]]}],
+    recovery:1.307
+  },
+  iva_suttle:{
+    group:'register',catalog:'register',register:'penny_mourners',name:'Iva Suttle',region:'Cairnmarket',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:3,focus:1},
+    move:[50,1.368,0,2.093,'Watch for the sixth cup to frost over.',.411],
+    recovery:1.23
+  },
+  olo_bestwick:{
+    group:'register',catalog:'register',register:'bitter_guard',name:'Olo Bestwick',region:'Salt Watch',
+    opponentTraining:{vigor:3,endurance:3,strength:2,resolve:2},
+    move:[48,2.54,0,2.041,'The dinner bell swings and a scroll comes loose. Dodge the red seal before it finds its reader.',.58],
+    recovery:1.29
+  },
+  orvis_cole:{
+    group:'register',catalog:'register',register:'ash_porters',name:'Orvis Cole',region:'Ember Gate',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:2,resolve:1,focus:4},
+    move:[80,2.460,0,2.119,'Watch the quill. When the drop lifts away, clear the path of the book.',{radius:0.781,engage:1.679,centers:[[-0.221,1.679]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

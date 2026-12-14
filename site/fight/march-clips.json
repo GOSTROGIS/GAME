@@ -7479,6 +7479,17 @@
       "Yield": 80
     }
   },
+  "6b9cf370987b31fa4d5d422453e27825ee7e94bd5b319dd5964c18bd5966617c": {
+    "key": "register/idra_keat",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "3ff8b261f52c76835ae5bd0a57d4c4e307e5de09c913baf7aab99d086e4177cb": {
     "key": "register/isca_peat",
     "frames": {
@@ -7510,6 +7521,17 @@
       "Hit": 28,
       "Victory": 117,
       "Yield": 89
+    }
+  },
+  "27d98ecb2b15643dd106458b90885b98f80171684e1b70d03a584227d80b6121": {
+    "key": "register/iva_suttle",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "2f9ed7e6124b95129a96233856f549f66a0bdbf081f9bad3f499911d4ef7ada2": {
@@ -7875,6 +7897,17 @@
       "Yield": 109
     }
   },
+  "a871a59a50d5bae7024f0e9c95f95f09983ea86dc50cd87f1cf1802b7280a376": {
+    "key": "register/olo_bestwick",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "3546c0f8e8dfc46273547e0f25c685617f4a561b50571f785437ed54047ac6ef": {
     "key": "register/oris_clegg",
     "frames": {
@@ -7906,6 +7939,17 @@
       "Hit": 25,
       "Victory": 106,
       "Yield": 81
+    }
+  },
+  "99904cef5d06dac50b42ae0911e7c9a32b82217202862558833a7781e6b3979c": {
+    "key": "register/orvis_cole",
+    "frames": {
+      "Idle": 156,
+      "Move": 53,
+      "Attack": 138,
+      "Hit": 38,
+      "Victory": 197,
+      "Yield": 115
     }
   },
   "19d38b5c331ceace8c8482d8becf76d0dd357810a622cc836dc1875b5ed08653": {
@@ -8104,6 +8148,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "9a2211d62cda57e0fc1cd9acd3838d5351af3458bc591267dd460485dd0be33e": {
+    "key": "register/saela_ryne",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "39c01a115c7dc250a7692d1c378349dc099333ca83cab2716b26053171ba6dc7": {
@@ -8434,6 +8489,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "d067232287ca0dd7907cac5533bc798eff8824018c52497e85c2f42bffa71b92": {
+    "key": "register/wendell_vick",
+    "frames": {
+      "Idle": 128,
+      "Move": 53,
+      "Attack": 105,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "c51045e6459ec2173450f8161611fcdd88ab8f2bc803bc0e96c379420476a607": {

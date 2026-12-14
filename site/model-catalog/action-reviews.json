@@ -7754,5 +7754,89 @@
       "combat": "0ba8934e64d47118a462f3d651716003a68537d34d4ba58b5d0f8575f42ac57a"
     },
     "sheetSha256": "7726fc8453d87e22f620aa5d55cfc39d815733ddc4bdcbfa087c310723ffee49"
+  },
+  "register/saela_ryne": {
+    "sha256": "9a2211d62cda57e0fc1cd9acd3838d5351af3458bc591267dd460485dd0be33e",
+    "portrait": "site/factions/brine_caravan/saela_ryne.png",
+    "portraitSha256": "b5391048ff35a2f9d8efbd5b52f0e4eff77a676c698fbe0ceb8efc3889c917b9",
+    "silhouette": "Saela carries six mule bells opposite a wheel with a suspended crystal chime. On the seventh note a ring of salt races down the road.",
+    "rear": "Brass beads run between the locks at her nape and two trailing lengths of indigo cloth crest over the orange quilted jacket.",
+    "views": {
+      "study": "37b9ec24279fe8f03b84a543c075d7d7636a9072ee9bb8c10d55a527ce8dc705",
+      "side": "6d2b8924b305b0fc6fbf0bd01658b8fee001c8a628bd104a9d93e6f39d13ecab",
+      "rear": "1b766078e10c1552a42e75ad3194bf046dfd5f9916997f8be6aeca293a2ca6f3",
+      "combat": "8991731deda12408365db866bd70f5ed90f478a78a6a6a690332a8e8229c507a"
+    },
+    "sheetSha256": "fe0902d77d95bb0554582144f42f40e19689ca7d072166954693fe2e408de32b"
+  },
+  "register/idra_keat": {
+    "sha256": "6b9cf370987b31fa4d5d422453e27825ee7e94bd5b319dd5964c18bd5966617c",
+    "portrait": "site/factions/glass_witnesses/idra_keat.png",
+    "portraitSha256": "f06ab8f2803e6667c8e332f38b25ef3b6fe3163c3bfb225c85a7c077f7aac222",
+    "silhouette": "Crystal plaits frame a wide smile and blank white eyes. Her fingers trace a recipe in raised ink opposite a cracked octagonal mirror.",
+    "rear": "Two fluted panels fall below overlapping silver scales. Crystals wrap the crown above a pleated, tarnished silver ruff.",
+    "views": {
+      "study": "bedac005e576d384fb58d6d633f9960461ad01d2742260283a1795da6d53a3f8",
+      "side": "f5900dffd9d67f66796a18a7bb5ba03a2fe7f969132d0f183d9a39c1fc85d088",
+      "rear": "4bb1e5c551bf37d3f4922cdfeb950828ba0b36dae3aae8d42b6250ff3d68ceb6",
+      "combat": "2eef8b5ac7271d2dc33953ce3d88b2b633d6e1fe412b416492683a0922f042c1"
+    },
+    "sheetSha256": "d01324b17eccc3b355f5c5c8e00464a06ffc08ae1c5a9fdaed3ed7ec47340046"
+  },
+  "register/wendell_vick": {
+    "sha256": "d067232287ca0dd7907cac5533bc798eff8824018c52497e85c2f42bffa71b92",
+    "portrait": "site/factions/fen_post/wendell_vick.png",
+    "portraitSha256": "6fe77c7c07b27cd3a811b4529b0672fa8636750f302a557a06d502173173f08d",
+    "silhouette": "Red wax clings to his fingertips. Six sealed letters spread in a fan below his trembling lip and tiny spectacles.",
+    "rear": "A high linen collar frames his receding pageboy cut. A brass envelope closes the satchel beneath the cross-body strap.",
+    "views": {
+      "study": "703914e432657b183ff7bfcd50d9dd5b82a8f1edecdb12e33e184ff1fc0a9a6a",
+      "side": "3a8c196b740de498fb0af4bc00d475efd1af4a008912198269cfab174013ea0e",
+      "rear": "9e657bf2592ff2602fbae34b659bb09ae55891a887cbab156ad5a4c4a9331be2",
+      "combat": "8eb8b09978786625323411c682cbe79177eff22ab95f6866739fb5769e2088e7"
+    },
+    "sheetSha256": "41b93a648273884690430b999644f80ccdd7c6381d6a62d9af9e338e3a108d47"
+  },
+  "register/iva_suttle": {
+    "sha256": "27d98ecb2b15643dd106458b90885b98f80171684e1b70d03a584227d80b6121",
+    "portrait": "site/factions/penny_mourners/iva_suttle.png",
+    "portraitSha256": "ec2db963300b72404b2d43dfe97381efab4c2b79ba8c3bece0fd44b93445c7bf",
+    "silhouette": "Cracks split her round lenses behind twin green cords. A sixth cup rests on her tray, frozen before the copper kettle boils.",
+    "rear": "A mantle of dark velvet swings beneath the hair sticks. Copper pennies edge the shawl and swing from each raised cuff.",
+    "views": {
+      "study": "a31aebbf8bc54f5624e8f5d05a27e39fd87f93410fc1edf7edb565fb08ce642d",
+      "side": "a91249f66441aa17a44984f102fecab3842e835bc65747c76129fadd3d8d1bf3",
+      "rear": "6148d37cce39a5e1ff1d5644bf42dd09a26f23dc853215f7f33505c1d50ca892",
+      "combat": "ad060648235b44a628f10e7cadb0a17f59c6a33167ebbf7a6837b8a60d170430"
+    },
+    "sheetSha256": "339d0e6dbf54a1d2cde3cb7bfa366548be52aa94588ae7d995b976e41dabc9d8"
+  },
+  "register/olo_bestwick": {
+    "sha256": "a871a59a50d5bae7024f0e9c95f95f09983ea86dc50cd87f1cf1802b7280a376",
+    "portrait": "site/factions/bitter_guard/olo_bestwick.png",
+    "portraitSha256": "d94bd5bfbd6b179b4baf1cfdcfa351451b72d60a741eea854748544bede28d14",
+    "silhouette": "The porter leans into a sagging sack with one hand locked on the strap. One sealed petition is held high.",
+    "rear": "Tied rolls push against the torn sack and carry streamers of red ribbon. Old patches cross the weave. His bare heels lie beneath layers of bandage.",
+    "views": {
+      "study": "362a1a83a7255ac7b09ae667a0916e089c68b1ec2bc7708ee158316bee4c82eb",
+      "side": "9c1fcdc0406342d92f90e2d71b97ecde841ffc53f667cdcab4c6bbb6d7187d33",
+      "rear": "1e3cf91dbf17151edd1e8652415d41f3c69dc12db7659916ba21c8a8d0ac7dbe",
+      "combat": "bdd8b8e953f9eaaa3aa7e2c4b066aadaf168ed5a0f8bc760afc9657f84e68b54"
+    },
+    "sheetSha256": "859d8b99811d900390198eaa410ce07b5f6d61f8e8c6601e78433e726140a763"
+  },
+  "register/orvis_cole": {
+    "sha256": "99904cef5d06dac50b42ae0911e7c9a32b82217202862558833a7781e6b3979c",
+    "portrait": "site/factions/ash_porters/orvis_cole.png",
+    "portraitSha256": "23bc68c072fb9f8db58e998306a7676f6a7da7d2a53edf95920291421f5d2679",
+    "silhouette": "Brown eyes beneath a wide mineral visor. The last drop hangs on a red quill as the clerk stares past an empty age column.",
+    "rear": "A woven ash basket sits between two load ropes above a striped coat. Three brass weights hang opposite a flask below the belt.",
+    "views": {
+      "study": "50d0163e8fd4ef798664a20f9a7344bb6d6960362f5ac5ea893fbb9f81873933",
+      "side": "ce05bcd1ccad9ab13f94419a84e1b08485c2c7250764e58d3d42b6f58059eab6",
+      "rear": "5ef11b1e5cabb1f0e7532b55d4ac25ef9198b3715ebe4902e8449fc7cb4fe5f3",
+      "combat": "f213ebea65bbe7930b1d434169eb52198deec780c70dbf63725f3f1bc3013da2"
+    },
+    "sheetSha256": "a3ecfb459a8efb6a8adb91f79593543d01ded3fa2cdbe0236e3630590ddefa3c"
   }
 }

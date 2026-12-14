@@ -58,6 +58,9 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  iva_suttle:{Head:[-.0467,.1517,.2153]},
+  idra_keat:{Head:[.1386,.3306,.2275]},
+  olo_bestwick:{Head:[-.0017,.4891,.0014]},
   alwynn_rusk:{Arm1:[.0951,.3155,.1415],'Arm-1':[-.1998,.1524,.337],'Forearm-1':[-.1682,-.1221,.4445]},
   roderick_guile:{Forearm1:[.3423,.005,.23]},
   // Pin the canary above the cracked bill and keep the seals on the lace cuffs.
