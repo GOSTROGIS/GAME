@@ -1,0 +1,20 @@
+{
+  "sha256": "1470e3846bc914e4242c0b6ff2e9d093eb7c89e71e7b19f8632eafbdfb7c4ca8",
+  "joint": "Tabor",
+  "bones": 30,
+  "meshes": 24,
+  "animationClips": 6,
+  "sampledVertices": 67021,
+  "movedVertices": 11392,
+  "peakTravelInModelDiagonals": 0.08327129197214242,
+  "changedPixels": 1519,
+  "modelPixels": 7520,
+  "stats": {
+    "Attack": 7873,
+    "Hit": 8107,
+    "Idle": 6136,
+    "Move": 8486,
+    "Victory": 6496,
+    "Yield": 7027
+  }
+}
