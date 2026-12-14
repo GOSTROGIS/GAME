@@ -1,0 +1,20 @@
+{
+  "sha256": "d666584a0b2e77e5e86de4fda9b802f223fbb5960d5cd9abc40073f771da88bf",
+  "joint": "Valve",
+  "bones": 41,
+  "meshes": 8,
+  "animationClips": 6,
+  "sampledVertices": 34374,
+  "movedVertices": 480,
+  "peakTravelInModelDiagonals": 0.04303391779967465,
+  "changedPixels": 110,
+  "modelPixels": 5637,
+  "stats": {
+    "Attack": 3593,
+    "Hit": 3999,
+    "Idle": 2342,
+    "Move": 5689,
+    "Victory": 3824,
+    "Yield": 3992
+  }
+}

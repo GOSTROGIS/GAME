@@ -1,0 +1,20 @@
+{
+  "sha256": "9fe7dd41047926d1f51a61fe92d75754096c0c928883ac9f31c0e07bee4c4b94",
+  "joint": "Pinna",
+  "bones": 31,
+  "meshes": 8,
+  "animationClips": 6,
+  "sampledVertices": 26358,
+  "movedVertices": 5527,
+  "peakTravelInModelDiagonals": 0.05543971948050472,
+  "changedPixels": 1597,
+  "modelPixels": 4356,
+  "stats": {
+    "Attack": 4161,
+    "Hit": 3828,
+    "Idle": 3139,
+    "Move": 4585,
+    "Victory": 3608,
+    "Yield": 4472
+  }
+}
