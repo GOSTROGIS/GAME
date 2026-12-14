@@ -3260,5 +3260,89 @@
       "combat": "7702016aa489b79aa98f677a48e9087a7a117b9814e80cc8b5d994f0a3f3701a"
     },
     "sheetSha256": "bfee0935b1a33aefa293449df3362d89512379cbe5c47ab871541fd39146088b"
+  },
+  "bestiary/pyre_bailiff": {
+    "sha256": "cd49a8a359eb4a92ba2f1bd906e45d3043c7deb640067eaa7cded22521fcbc91",
+    "portrait": "assets/bestiary/forms/ashbound/pyre-bailiff-v1.png",
+    "portraitSha256": "65fb9b25c9f7518de525bb6cbaf4823311121b58f90e2631344a4ea6895a32eb",
+    "silhouette": "A copper blank sits beneath a chimney cap. Three courses of shoulder plates shield a barrel chest, and a leather glove closes around the seal. Watch for its bright face to turn away before it strikes the ground.",
+    "rear": "Deep ash-grey wool folds over a cinched belt, then flares into a heavy skirt. The two front panels lift independently of the back as each boot advances. A hanging hook and three tax dies sway at the hips.",
+    "views": {
+      "study": "ab5c03ee8c0a590046415aa2ec44496240077c20c64a8af86a15560dbe1c983f",
+      "side": "746fd18ad282dbe24d21e038cdd0541d1f4f7546bde0789c6d23281ad1966df2",
+      "rear": "d828d78a2b265c02b32dff49f1848f95e7ab9434a63988e5b39785c8e8fafdfe",
+      "combat": "a0ad60a7f020761ec988de7de2820ab90964ff63b1f558b858d2a8d0368cda1b"
+    },
+    "sheetSha256": "514b3768ec182e07825948d31f178bd0798b43c09cfaba07d905afa9282969dd"
+  },
+  "bestiary/wax_seal_archer": {
+    "sha256": "90e06083ff0e774e7e69af45ea1bf2bdc92559dfdafe64f4e133f8276596ea0d",
+    "portrait": "assets/bestiary/forms/march-deserters/wax-seal-archer-v5.png",
+    "portraitSha256": "f4eca8e8928aa6a22611eb1a3b9f718bc785be3e195b7419212156ee73034c21",
+    "silhouette": "Streaks of wax run down a blind iron mask. Three marked orders hang below the crescent. The forward elbow and trailing wrist bracket a tapered, riveted cuirass. Red seals rise from three bronze mounts in a high-to-low sequence.",
+    "rear": "A deep diamond-ribbed kite shield hangs from two articulated straps under a torn linen standard. Paired back rails and a row of clasps follow a segmented spine. The two bone legs now stand almost half a metre apart in profile.",
+    "views": {
+      "study": "37cadfb835a1d62726810cadfb81ed939804eceb3c956c59f9572530b51b72b7",
+      "side": "67d1cb8f592b1a87fefb6d0e3fff2e53b99437399aadea723a25d65cd92bf444",
+      "rear": "7747580b689f1dc4e0d9fdfe1c7d76d05d2aec44d857b5cf1c8b1eaed5413c6e",
+      "combat": "16a28b051b593992c3350223f1ff1e69d7678f63a8cb12f3f0c85843d796dc74"
+    },
+    "sheetSha256": "bae6a2d4d10afbd8ecb7de905fb1055f8c00c75e950db6b6077aac0deb85139d"
+  },
+  "bestiary/bannerless_scout": {
+    "sha256": "3328440ba75fce2f9ef5c7b5c13bb12c7e13e9c3e8d6660e2a6de344e789d464",
+    "portrait": "assets/bestiary/forms/march-deserters/bannerless-scout-v4.png",
+    "portraitSha256": "9496a7d38e3e142a3b01c9fffeda44f80997b23b5233729912ffce7fadce24fb",
+    "silhouette": "Windblown ash traces a human shape in the missing torso. The helmet lists over the empty space. One broken ivory collarbone leads down to a string of little metal men. The gauntlets hold a short pin and a riveted kite shield.",
+    "rear": "Two poles spread above a torn standard on a separate rear bracket. A loose pennant trails to the right of the canted shield. The bent elbows and articulated boots are staggered.",
+    "views": {
+      "study": "04f09c2881fb9ebacbafdef7a22cb81c11f86e777e21196811a8972f75bf58cb",
+      "side": "783a58b38d18a42be8d76624eb0d98e5b5943864f1d899c1d883483870f8f32b",
+      "rear": "9582aaf2c46cc6d68d02bab6c8cb71fa80f86cf852bd9dfb828f35c0a4935e21",
+      "combat": "d827b8f498d04599389c16151c02758967d7de027b491abf2f2bd758c0ae53ac"
+    },
+    "sheetSha256": "a3a9c7d8446c0075b77874d07d7d83936d1b9bd1407b0d19a7a606d715867876"
+  },
+  "bestiary/sealed_sapper": {
+    "sha256": "f55190c44b53514afe0592ab000d9c2cc5a7dd4b4f7f9e94e36534b3251eda3a",
+    "portrait": "assets/bestiary/forms/march-deserters/sealed-sapper-v7.png",
+    "portraitSha256": "2796d684ea7aa7e37a7e5bde848ee009493b0f70b5a271c4c5c34ea37303afaa",
+    "silhouette": "The bowed helm hides a slotted visor. One long hand presses a page against the earth while the other grips a kite shield. Every limb has a stitched linen seam.",
+    "rear": "A chipped field standard rises from two leather straps across a closed iron back. One triangular pennon hangs between the rods. The other trails from the right finial.",
+    "views": {
+      "study": "80ab61b6963ce62a5b5d23df06c0c8e5259d72d184c37359512a8747716e04ec",
+      "side": "4a7f7b129f442fdc04f35a724f47b1fb873159b79eb8b1eca1ed9a50354d1218",
+      "rear": "298fa31e1ba0991549d5226d64d076752f1bc112efdce037e3d735221d40c519",
+      "combat": "82ec4830bf368cd0080cf361fd82edba250c924ea194be60bdc3d340c181611e"
+    },
+    "sheetSha256": "76ca299eb70a07b96d67e4b5712fba1d975ef6b4d658a32b443d9ca9f55f0ce6"
+  },
+  "bestiary/captain_ninth_blank": {
+    "sha256": "fbe1ae72c333323988d6e0577d79ff8f2fb87e6a46b14004581a001e1222c7a9",
+    "portrait": "assets/bestiary/forms/march-deserters/captain-ninth-blank-v7.png",
+    "portraitSha256": "b3a11883e93d404f643bebd37e3b147fe1b4c62a9b017339c88a7b325913cb5b",
+    "silhouette": "Two strips of parchment cross the air between the breastplate and the hip cups. A charred hand points beyond the dark shoulder, opposite the canted shield and its nine empty seals. A bronze brow closes over a visor with no eyes.",
+    "rear": "The paired uprights lean away from the back plate. Unpicked scarlet stitching frames an empty field of linen with seven trailing strips. Dark rails flank the hollow waist above staggered iron shoes.",
+    "views": {
+      "study": "4094848dda6205125c1d23ebd8a1f48d33a3d56e21806401e28a52c8f6b57de2",
+      "side": "dfc74223d8b343c7774450c6f7df67eb8c7986dd205ea4a5cd0842a56993167a",
+      "rear": "bb5d04ac099858c1ec35c9b11f4b25ed1fd9e1b8bfc855bbcb6d5d4721bffbd9",
+      "combat": "d96d530e0ca3d8e26c982fb21127f4b9e04c903ae258a12d9c11a3e0b50377e3"
+    },
+    "sheetSha256": "7e4911c52e94317e2e9a03634b13af2b997fc5d2a5b5cc5e442fcd113688fdf0"
+  },
+  "bestiary/marshal_vesk_unreported": {
+    "sha256": "ba3c4207f9282dde6353098a928b7b4ac537a92de3b67a9573b704ee3abc41f7",
+    "portrait": "assets/bestiary/forms/march-deserters/marshal-vesk-unreported-v4.png",
+    "portraitSha256": "e2d0730f7dc7e7fe8445e70f00534028eef4798806cd25f96d749dfa97244465",
+    "silhouette": "Four embers shine behind the tilted visor. Vesk guards a hollow chest with a sealed kite shield and levels a narrow iron point as the shield swings aside.",
+    "rear": "Six loops of open chain fall in unequal arcs from the two standards. The torn parchment streams out behind the helmet, above two rows of links that trace the missing torso.",
+    "views": {
+      "study": "8ea347eab22e4ec6433a018ad3aa10c0ce93707684507890b99dc4d579315e6e",
+      "side": "26df804c6ad2b060d768a9524b885dde8b5859ce87abd8e93a828a561f2156f6",
+      "rear": "64b3e838b78530e2621d99081ed93025a5b0abe9499fd79d0e0486436010d42f",
+      "combat": "6f9a805accddd363f279cac89f9050f9e5ae6efa59a414dac5e777b43401d679"
+    },
+    "sheetSha256": "5005dfda19b30d6b68c4c1309fac4f8ab55d6ca81f653a7c9991f31b8bdd3e8b"
   }
 }

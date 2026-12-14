@@ -1377,3 +1377,14 @@ Check the ribbons on Avice’s wrists and the moving parts on Hesk’s collar. K
 * [Hesk Runnel](../../../docs/animation/hesk-runnel.gif) · `heskrunnel.py` · Contact falls on frame 50 at 24 fps.
 * [Vexen Orris](../../../docs/animation/vexen-orris.gif) · `vexen_orris.py` · Contact falls on frame 42 at 24 fps.
 * [Sethra Flux](../../../docs/animation/sethra-flux.gif) · `sethraflux.py` · Contact falls on frame 49 at 24 fps.
+
+### The winter levy
+
+The [first](../../../docs/BEAST-AUDIT-A.md) and [second](../../../docs/BEAST-AUDIT-B.md) bestiary audits cover the six soldiers and officials. They use human armour sockets and all three skills. Check the seals from the rear, then inspect the hands from the combat camera.
+
+* [Pyre Bailiff](../../../docs/animation/pyre-bailiff.gif) · `pyrebailiff.py` · Contact falls on frame 50 at 24 fps.
+* [Wax-Seal Archer](../../../docs/animation/wax-seal-archer.gif) · `wax_seal_archer.py` · The three wax seals land on frames 37, 50 and 63 at 24 fps. Each leaves its mark in the lane fixed at windup.
+* [Bannerless Scout](../../../docs/animation/bannerless-scout.gif) · `bannerlessscout.py` · Contact falls on frame 42 at 24 fps.
+* [Sealed Sapper](../../../docs/animation/sealed-sapper.gif) · `sealedsapper.py` · Contact falls on frame 49 at 24 fps.
+* [Captain of the Ninth Blank](../../../docs/animation/captain-ninth-blank.gif) · `captainninthblank.py` · Contact falls on frame 48 at 24 fps.
+* [Marshal Vesk, Unreported](../../../docs/animation/marshal-vesk-unreported.gif) · `marshalveskunreported.py` · Contact falls on frame 52 at 24 fps.

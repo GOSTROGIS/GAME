@@ -1392,6 +1392,56 @@ Sethra fitted the missing beat between the two notes in Dravik’s tune. Avice s
 
 Sethra raises the vial. Leave the line of her open palm before the pulse escapes. Contact falls on frame 49 at 24 fps.
 
+## The winter levy
+
+### Pyre Bailiff
+
+[Strike](animation/pyre-bailiff.gif) · [Four views](../site/model-catalog/views/bestiary-pyre_bailiff.webp) · [Face study](pyre-bailiff-face.jpg)
+
+At the crematory the Bailiff still collected fuel for the Ninth. Six wagons a winter went out to the March. This time a green ribbon from the Hospice came back under the seal. He broke it and found a list of men who had never died.
+
+The hot seal rises. Sidestep before its glowing face turns down. Contact falls on frame 50 at 24 fps.
+
+### Wax-Seal Archer
+
+[Strike](animation/wax-seal-archer.gif) · [Four views](../site/model-catalog/views/bestiary-wax_seal_archer.webp) · [Face study](wax-seal-archer-face.jpg)
+
+The archer knew the grain of the wax by touch. Her first order named a scout. Her second named the man who had sent him. The third bore the print of a hand she had last held at the gates of the crematory.
+
+The three orders crack from high to low. Circle away from the last seal. The three wax seals land on frames 37, 50 and 63 at 24 fps. Each leaves its mark in the lane fixed at windup.
+
+### Bannerless Scout
+
+[Strike](animation/bannerless-scout.gif) · [Four views](../site/model-catalog/views/bestiary-bannerless_scout.webp) · [Face study](bannerless-scout-face.jpg)
+
+The scout had spent a year taking the colours out of his banner. He could walk between two friends without turning a head. When the archer called his name he stopped and asked her to say it again.
+
+Watch the ash outline vanish behind the shield. Pass on the shield side as the pin darts out. Contact falls on frame 42 at 24 fps.
+
+### Sealed Sapper
+
+[Strike](animation/sealed-sapper.gif) · [Four views](../site/model-catalog/views/bestiary-sealed_sapper.webp) · [Face study](sealed-sapper-face.jpg)
+
+The sapper kept the scout’s name in the lining of his coat. Beneath the other seam lay the order to destroy it. All winter he slept sitting up so the two would never touch.
+
+The long hand sets the writ down. Sidestep before the wax border ignites. Contact falls on frame 49 at 24 fps.
+
+### Captain of the Ninth Blank
+
+[Strike](animation/captain-ninth-blank.gif) · [Four views](../site/model-catalog/views/bestiary-captain_ninth_blank.webp) · [Face study](captain-ninth-blank-face.jpg)
+
+The captain held the blank standard over the smoke. For the length of a single toll the whole company appeared on it, down to the stitch in the sapper’s coat. There was a space where the marshal should have stood.
+
+The captain raises his empty hand. Step aside before the nine marks form a line. Contact falls on frame 48 at 24 fps.
+
+### Marshal Vesk, Unreported
+
+[Strike](animation/marshal-vesk-unreported.gif) · [Four views](../site/model-catalog/views/bestiary-marshal_vesk_unreported.webp) · [Face study](marshal-vesk-unreported-face.jpg)
+
+Vesk wore every dispatch that declared the road secure. Under the last seal was his own account of the defeat, signed and never sent. He could have gone home that night. Instead he asked the Bailiff for another winter’s fuel.
+
+Vesk covers the empty ribs with a seal. Move across the march as the shield opens. Contact falls on frame 52 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -1,5 +1,5 @@
 {
-  "revision": "37b3a2d4e2edac90a0cb0842872cce2d227eb664",
+  "revision": "121fd2e43b1d0c2829e578cb622d7686997e1438",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1410,14 +1410,14 @@
       }
     },
     "bestiary/pyre_bailiff": {
-      "model": "work/actor-drafts/bestiary/pyre_bailiff/pyre-bailiff-authored.glb",
-      "sha256": "482fc4695fdcbe6a20e11f1702ae6868b5f78b65e2c628137e8d6bcbc8c34e12",
-      "bytes": 3399464,
+      "model": "work/actor-drafts/bestiary/pyre_bailiff/courtyard/model.glb",
+      "sha256": "cd49a8a359eb4a92ba2f1bd906e45d3043c7deb640067eaa7cded22521fcbc91",
+      "bytes": 11418748,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "121fd2e43b1d0c2829e578cb622d7686997e1438",
+        "timestamp": 1797210919
       }
     },
     "bestiary/the_unentered": {
@@ -1509,58 +1509,58 @@
       }
     },
     "bestiary/wax_seal_archer": {
-      "model": "work/actor-drafts/bestiary/wax_seal_archer/wax-seal-archer-authored.glb",
-      "sha256": "9cf78bc0bc830458ae5d8b5ffdee4783147160ef09118eae2c4a4cfa360c6711",
-      "bytes": 5353848,
+      "model": "work/actor-drafts/bestiary/wax_seal_archer/courtyard/model.glb",
+      "sha256": "90e06083ff0e774e7e69af45ea1bf2bdc92559dfdafe64f4e133f8276596ea0d",
+      "bytes": 9886420,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "121fd2e43b1d0c2829e578cb622d7686997e1438",
+        "timestamp": 1797210919
       }
     },
     "bestiary/bannerless_scout": {
-      "model": "work/actor-drafts/bestiary/bannerless_scout/bannerless-scout-authored.glb",
-      "sha256": "a9640321395ce0cde436fce745de53c5b77ea923caf3c1a6795412149b9ed06a",
-      "bytes": 4109460,
+      "model": "work/actor-drafts/bestiary/bannerless_scout/courtyard/model.glb",
+      "sha256": "3328440ba75fce2f9ef5c7b5c13bb12c7e13e9c3e8d6660e2a6de344e789d464",
+      "bytes": 8230636,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "121fd2e43b1d0c2829e578cb622d7686997e1438",
+        "timestamp": 1797210919
       }
     },
     "bestiary/sealed_sapper": {
-      "model": "work/actor-drafts/bestiary/sealed_sapper/sealed-sapper-authored.glb",
-      "sha256": "4b80647706b12e61e876481b12539856056375e6972ef65918cad68c3bba5dac",
-      "bytes": 4929704,
+      "model": "work/actor-drafts/bestiary/sealed_sapper/courtyard/model.glb",
+      "sha256": "f55190c44b53514afe0592ab000d9c2cc5a7dd4b4f7f9e94e36534b3251eda3a",
+      "bytes": 10835244,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "121fd2e43b1d0c2829e578cb622d7686997e1438",
+        "timestamp": 1797210919
       }
     },
     "bestiary/captain_ninth_blank": {
-      "model": "work/actor-drafts/bestiary/captain_ninth_blank/captain-ninth-blank-authored.glb",
-      "sha256": "a5f6e3a617a03ec502c1f80e2de50183286fa2b60a82693d133d5422494ecf4b",
-      "bytes": 4715332,
+      "model": "work/actor-drafts/bestiary/captain_ninth_blank/courtyard/model.glb",
+      "sha256": "fbe1ae72c333323988d6e0577d79ff8f2fb87e6a46b14004581a001e1222c7a9",
+      "bytes": 7786260,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "121fd2e43b1d0c2829e578cb622d7686997e1438",
+        "timestamp": 1797210919
       }
     },
     "bestiary/marshal_vesk_unreported": {
-      "model": "work/actor-drafts/bestiary/marshal_vesk_unreported/marshal-vesk-unreported-authored.glb",
-      "sha256": "37cf439aafa1cced657be84df19f83ef3b17107640a3528e331c63b5d4c35d78",
-      "bytes": 5185412,
+      "model": "work/actor-drafts/bestiary/marshal_vesk_unreported/courtyard/model.glb",
+      "sha256": "ba3c4207f9282dde6353098a928b7b4ac537a92de3b67a9573b704ee3abc41f7",
+      "bytes": 8906496,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "121fd2e43b1d0c2829e578cb622d7686997e1438",
+        "timestamp": 1797210919
       }
     },
     "bestiary/mirebound": {

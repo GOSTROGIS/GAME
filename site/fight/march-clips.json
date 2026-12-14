@@ -87,6 +87,17 @@
       "Yield": 64
     }
   },
+  "3328440ba75fce2f9ef5c7b5c13bb12c7e13e9c3e8d6660e2a6de344e789d464": {
+    "key": "bestiary/bannerless_scout",
+    "frames": {
+      "Idle": 121,
+      "Move": 39,
+      "Attack": 82,
+      "Hit": 27,
+      "Victory": 104,
+      "Yield": 89
+    }
+  },
   "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e": {
     "key": "bestiary/barrow_breaker",
     "frames": {
@@ -206,6 +217,17 @@
       "Hit": 15,
       "Victory": 36,
       "Yield": 30
+    }
+  },
+  "fbe1ae72c333323988d6e0577d79ff8f2fb87e6a46b14004581a001e1222c7a9": {
+    "key": "bestiary/captain_ninth_blank",
+    "frames": {
+      "Idle": 112,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 28,
+      "Victory": 104,
+      "Yield": 86
     }
   },
   "afd85eaadc2b93d816c02e88226206e36009dc4ee89a7e308e368f320f67fa9e": {
@@ -736,6 +758,17 @@
       "Yield": 49
     }
   },
+  "ba3c4207f9282dde6353098a928b7b4ac537a92de3b67a9573b704ee3abc41f7": {
+    "key": "bestiary/marshal_vesk_unreported",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "ad7abd2693105a636bfb199a16ab2ef6b737f02aa67fefe72927c991ad212e61": {
     "key": "bestiary/marshlight_midwife",
     "frames": {
@@ -1033,6 +1066,17 @@
       "Yield": 44
     }
   },
+  "cd49a8a359eb4a92ba2f1bd906e45d3043c7deb640067eaa7cded22521fcbc91": {
+    "key": "bestiary/pyre_bailiff",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436": {
     "key": "bestiary/rattle_husk",
     "frames": {
@@ -1196,6 +1240,17 @@
       "Hit": 23,
       "Victory": 84,
       "Yield": 62
+    }
+  },
+  "f55190c44b53514afe0592ab000d9c2cc5a7dd4b4f7f9e94e36534b3251eda3a": {
+    "key": "bestiary/sealed_sapper",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "be05985a4e4770b8d0a6570d2bb736154adf1193d7101bef0adfc82c297e3187": {
@@ -1537,6 +1592,17 @@
       "Hit": 24,
       "Victory": 91,
       "Yield": 68
+    }
+  },
+  "90e06083ff0e774e7e69af45ea1bf2bdc92559dfdafe64f4e133f8276596ea0d": {
+    "key": "bestiary/wax_seal_archer",
+    "frames": {
+      "Idle": 122,
+      "Move": 46,
+      "Attack": 104,
+      "Hit": 32,
+      "Victory": 112,
+      "Yield": 94
     }
   },
   "179fdc4e56ca7d16213a63874a7425dcb73f6cb2c5805492b5c777d60641d878": {

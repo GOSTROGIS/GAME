@@ -1208,6 +1208,43 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  pyre_bailiff:{
+    group:'bestiary',name:'Pyre Bailiff',region:'Hearthmere',
+    opponentTraining:{vigor:3,endurance:2,strength:3,resolve:2},
+    move:[50,1.30,0,2.36,'The hot seal rises. Sidestep before its glowing face turns down.',.52],
+    recovery:1.08
+  },
+  wax_seal_archer:{
+    group:'bestiary',name:'Wax-Seal Archer',region:'Graven March',
+    grazes:[[37,.25],[50,.30]],
+    opponentTraining:{vigor:1,endurance:1,dexterity:4,resolve:1,focus:3},
+    move:[63,2.547,0,2.601,'The three orders crack from high to low. Circle away from the last seal.',{radius:.41,engage:2.137,centers:[[-.375,2.137],[0,2.137],[.375,2.137]]}],
+    recovery:1.05
+  },
+  bannerless_scout:{
+    group:'bestiary',name:'Bannerless Scout',region:'Graven March',
+    opponentTraining:{vigor:1,endurance:3,dexterity:3,resolve:2,focus:1},
+    move:[42,2.352,0,2.973,'Watch the ash outline vanish behind the shield. Pass on the shield side as the pin darts out.',{radius:.503,engage:1.849,centers:[[-.502,1.849]]}],
+    recovery:1.125
+  },
+  sealed_sapper:{
+    group:'bestiary',name:'Sealed Sapper',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:2,resolve:2,focus:1},
+    move:[49,2.401,0,2.53,'The long hand sets the writ down. Sidestep before the wax border ignites.',.68],
+    recovery:1.24
+  },
+  captain_ninth_blank:{
+    group:'bestiary',name:'Captain of the Ninth Blank',region:'Graven March',
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:2},
+    move:[48,2.31,0,2.53,'The captain raises his empty hand. Step aside before the nine marks form a line.',.51],
+    recovery:1.09
+  },
+  marshal_vesk_unreported:{
+    group:'bosses',catalog:'bestiary',name:'Marshal Vesk, Unreported',region:'Graven March',
+    training:{vigor:3,endurance:2,strength:2,resolve:3},
+    move:[52,1.70,0,2.63,'Vesk covers the empty ribs with a seal. Move across the march as the shield opens.',.49],
+    recovery:1.14
+  },
   ash_husk:{
     group:'bestiary',name:'Ash Husk',region:'Graven March',
     move:[41,1.8,0,2.58,'The arms spread. Two grazes precede the final blow.'],

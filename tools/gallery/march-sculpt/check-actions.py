@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "marshal_vesk_unreported": (114, 46, 100, 30, 116, 84),
+    "captain_ninth_blank": (112, 48, 94, 28, 104, 86),
+    "sealed_sapper": (132, 54, 97, 28, 114, 91),
+    "bannerless_scout": (121, 39, 82, 27, 104, 89),
+    "wax_seal_archer": (122, 46, 104, 32, 112, 94),
+    "pyre_bailiff": (116, 48, 94, 26, 112, 76),
     "sethra_flux": (132, 54, 97, 28, 114, 91),
     "vexen_orris": (126, 44, 92, 30, 122, 94),
     "hesk_runnel": (116, 48, 94, 26, 112, 76),
@@ -479,6 +485,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "marshal_vesk_unreported",
+    "captain_ninth_blank",
+    "sealed_sapper",
+    "bannerless_scout",
+    "wax_seal_archer",
+    "pyre_bailiff",
     "sethra_flux",
     "vexen_orris",
     "hesk_runnel",
@@ -1651,6 +1663,239 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "marshal_vesk_unreported":
+        assert {
+            "Writ",
+            "Seal",
+            "Chain",
+            "Banner.-1",
+            "Banner.1",
+            "Rags.1",
+            "Rags.-1",
+            "Wake.1",
+            "Wake.-1",
+        } <= moving
+
+        def vesk_track(b):
+            return np.array([f[b] for f in frames]).reshape(-1, 4, 4)
+
+        for parent, child in [
+            ("Hand.1", "Seal"),
+            ("Hand.-1", "Writ"),
+            ("Banner.-1", "Rags.-1"),
+            ("Banner.1", "Rags.1"),
+        ]:
+            pin = np.linalg.inv(vesk_track(parent)) @ vesk_track(child)
+            assert abs(pin[:, :3, 3] - pin[0, :3, 3]).max() < 0.0001
+        for s in (-1, 1):
+            fore = vesk_track(f"Forearm.{s}")
+            hand = vesk_track(f"Hand.{s}")
+            hold = (np.linalg.inv(fore) @ hand)[:, :3, 3]
+            assert abs(hold - hold[0]).max() < 0.0001, (
+                s,
+                name,
+                abs(hold - hold[0]).max(),
+            )
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = vesk_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            tip = (vesk_track("Writ") @ np.array([0, 0.489, 0, 1]))[:, :3]
+            assert (
+                tip[:, 1].argmin() == 52
+                and tip[52, 1] < -1.36
+                and abs(tip[52, 0]) < 0.024
+            )
+    if actor == "captain_ninth_blank":
+
+        def ninth_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Muster", "Cloth.3", "Hand.-1", "Hand.1"} <= moving
+        for i in range(4):
+            local = np.linalg.inv(
+                ninth_track(f"Cloth.{i-1}" if i else "Muster")
+            ) @ ninth_track(f"Cloth.{i}")
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(local[:, :3, :3], axis=0).max() > 0.015
+        for side in (-1, 1):
+            wrist = np.linalg.inv(ninth_track(f"Forearm.{side}")) @ ninth_track(
+                f"Hand.{side}"
+            )
+            assert np.ptp(wrist[:, :3, 3], axis=0).max() < 0.0001
+            if name != "Move":
+                assert (
+                    np.ptp(ninth_track(f"Foot.{side}")[:, :3, 3], axis=0).max() < 0.0001
+                )
+        if name == "Attack":
+            written = np.stack(
+                [ninth_track(f"Writ.{i}")[:, :3, 3] for i in range(9)], axis=1
+            )
+            tip = written[:, 4]
+            assert tip[:, 1].argmin() == 48
+            assert abs(tip[48] - [0, -1.932, 1.064]).max() < 0.001, tip[48]
+            assert np.ptp(written[48, :, 0]) > 0.83
+            assert np.diff(written[48, :, 0]).min() > 0.10
+    if actor == "sealed_sapper":
+        assert {
+            "Standard",
+            "Visor",
+            "Tail",
+            "Shield",
+            "Hip.1",
+            "Hip.-1",
+            "Order",
+        } <= moving
+
+        def sap_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        rel = np.linalg.inv(sap_track("Hand.1")) @ sap_track("Shield")
+        assert abs(rel - rel[0]).max() < 0.0001
+        for s in (-1, 1):
+            forearm = np.linalg.inv(sap_track(f"Forearm.{s}")) @ sap_track(f"Hand.{s}")
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = sap_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.118 and np.ptp(foot[:, 1, 3]) > 0.406
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        ring = np.linalg.norm(sap_track("Seal")[:, :3, 0], axis=1)
+        orders = sap_track("Order")
+        grip = np.linalg.inv(sap_track("Hand.-1")) @ orders
+        assert abs(grip[:50] - grip[0]).max() < 0.0001
+        if name == "Attack":
+            assert ring.argmax() == 49 and ring[49] > 0.999
+            assert abs(orders[41:64, 2, 3] - 0.016).max() < 0.0001
+            assert np.ptp(orders[41:65, :3, 3], axis=0).max() < 0.0001
+            assert np.linalg.norm(orders[65, :3, 0]) < 0.001
+        else:
+            assert ring.max() < 0.001
+            assert abs(grip - grip[0]).max() < 0.0001
+
+    if actor == "bannerless_scout":
+
+        def void_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Pin"), ("Hand.1", "Kite")]:
+            assert (
+                np.ptp(np.linalg.inv(void_track(hand)) @ void_track(prop), axis=0).max()
+                < 0.0001
+            )
+        assert (
+            np.ptp(
+                np.linalg.inv(void_track("Standard")) @ void_track("Streamer"), axis=0
+            ).max()
+            > 0.198
+        )
+        assert (
+            np.ptp(
+                np.linalg.inv(void_track("Streamer")) @ void_track("Wake"), axis=0
+            ).max()
+            > 0.251
+        )
+        if name == "Move":
+            left, right = [void_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.137
+            assert np.ptp(left[:, 1, 3]) > 0.399 and np.ptp(right[:, 1, 3]) > 0.399
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(void_track(f"Foot.{s}"), axis=0).max() < 0.0001
+            point = (
+                void_track("Pin")
+                @ np.linalg.inv(np.array(rig.data.bones["Pin"].matrix_local))
+                @ np.array(
+                    [
+                        -0.521 - 0.319 * 0.528,
+                        -0.359 + 0.037 * 0.528,
+                        1.356 + 0.9469 * 0.528,
+                        1,
+                    ]
+                )
+            )
+            assert np.linalg.norm(point[42, :3] - [-0.502, -1.849, 1.854]) < 0.002
+            assert point[42, 1] - point[:, 1].min() < 0.004
+
+    if actor == "wax_seal_archer":
+
+        def edict(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Kite", "Crescent", "Decrees", "Fray"} <= moving
+        for s, prop in [(-1, "Crescent"), (1, "Decrees")]:
+            hold = np.linalg.inv(edict(f"Hand.{s}")) @ edict(prop)
+            assert abs(hold - hold[0]).max() < 0.0001
+            if name == "Attack":
+                foot = edict(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Move":
+            l, r = [edict(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(l[:, 2, 3] - r[:, 2, 3]) > 0.122
+            assert np.min(l[:, 2, 3] - r[:, 2, 3]) < -0.122
+        for j in range(3):
+            pin = np.linalg.inv(edict("Decrees")) @ edict(f"Order.{j}")
+            assert abs(pin[:, :3, 3] - pin[0, :3, 3]).max() < 0.0001
+            if name == "Attack":
+                seal = edict(f"Seal.{j}")[:, :3, 3]
+                assert np.argmin(seal[:, 1]) == 37 + 13 * j
+                assert (
+                    np.linalg.norm(
+                        seal[37 + 13 * j] - [(j - 1) * 0.375, -2.137, 1.873 - 0.531 * j]
+                    )
+                    < 0.001
+                )
+        if name == "Idle":
+            heels = [edict(f"Foot.{s}")[:, 1, 3] for s in [-1, 1]]
+            hands = [edict(f"Hand.{s}")[:, 1, 3] for s in [-1, 1]]
+            assert np.min(abs(heels[0] - heels[1])) > 0.47
+            assert np.min(abs(hands[0] - hands[1])) > 0.26
+
+    if actor == "pyre_bailiff":
+
+        def levy_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Staff",
+            "Seal",
+            "Heat",
+            "Lapels.1",
+            "Lapels.-1",
+            "Dies",
+            "Hook",
+            "Back",
+            "Finger0",
+            "Finger1",
+            "Finger2",
+            "Finger3",
+        } <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(levy_track(parent)) @ levy_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            foot = levy_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        pinned("Hand.-1", "Staff")
+        pinned("Staff", "Seal")
+        pinned("Seal", "Heat")
+        for j in range(4):
+            pinned("Hand.1", f"Finger{j}")
+        if name == "Attack":
+            center = levy_track("Seal")[:, :3, 3]
+            assert center[:, 2].argmin() == 50 and abs(center[50, 0]) < 0.015
+            assert -1.112 < center[50, 1] < -1.085 and 0.04 < center[50, 2] < 0.045
+            assert levy_track("Seal")[50, 2, 1] < -0.999
+
     if actor == "sethra_flux":
         assert {
             "Systole",

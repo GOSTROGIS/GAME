@@ -176,6 +176,22 @@ test('all twenty Saint keepers can be challenged and played with three independe
   }
 });
 
+test('the winter levy keeps human skills and gear across regular, specialist and boss encounters',()=>{
+  const people=BESTIARY;
+  const ids=['pyre_bailiff','wax_seal_archer','bannerless_scout','sealed_sapper','captain_ninth_blank','marshal_vesk_unreported'];
+  for(const id of ids){
+    assert.equal(legacyProfiles[id].name,people.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].group,people.find(a=>a.id===id).rank==='boss'?'bosses':'bestiary');
+    assert.deepEqual(disciplines(id),['melee','ranged','magic']);
+    assert(!hasBeastVariants('bestiary/'+id));
+  }
+  const marshal=ids.pop();
+  assert.equal(legacyProfiles[marshal].catalog,'bestiary');
+  assert.equal(battleStats(marshal,{tier:4}).level,41);
+  assert.deepEqual(battleStats(marshal,{controlled:true,custom:true}),battleStats('bell-warden',{controlled:true,custom:true}));
+  checkOpponentPresets(ids);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

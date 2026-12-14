@@ -52,6 +52,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Mount above the helmet rim so both wax eye seals remain visible.
+  wax_seal_archer:{Head:[0,.5,-.05]},
   sethra_flux:{'Epaulette-1':[-.03,-.237,.476],Epaulette1:[.004,-.246,.446]},
   belda_strake:{Head:[.307,.155,.403]},
   stellan_kay:{Head:[.355,.427,.173]},

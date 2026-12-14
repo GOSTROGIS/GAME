@@ -86,9 +86,12 @@ for(const id of roster){
     advance(w,1);assert.equal(w.enemy.clip,'Attack',id);
     return w;
   }
-  if(id==='avice_quoin'){
-    // Every hand locks at windup. Missing any subset keeps its damage out
-    // of the other signatures, even where two circles overlap.
+  if(id==='avice_quoin'||id==='wax_seal_archer'){
+    // All three marks lock at windup. Missing a circle never carries its
+    // damage into the next one, even where their edges overlap.
+    const {frames,shares,gap,depth,radius}=id==='avice_quoin'
+      ? {frames:[42,50,58],shares:[.26,.33],gap:.396,depth:1.689,radius:.45}
+      : {frames:[37,50,63],shares:[.25,.30],gap:.375,depth:2.137,radius:.41};
     for(const controlled of [false,true])for(let mask=0;mask<8;mask++){
       const w=controlled?encounter(id,{playerId:id}):opening();
       const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
@@ -97,16 +100,16 @@ for(const id of roster){
         b.x=a.x+move.engage;b.z=a.z;
         advance(w,1,{...neutral,attack:true});
       }
-      assert.deepEqual(a.strikes.map(s=>s.time),[42/24,50/24,58/24]);
-      const first=Math.round(a.stats.damage*.26),second=Math.round(a.stats.damage*.33);
+      assert.deepEqual(a.strikes.map(s=>s.time),frames.map(frame=>frame/24));
+      const first=Math.round(a.stats.damage*shares[0]),second=Math.round(a.stats.damage*shares[1]);
       assert.deepEqual(a.strikes.map(s=>s.damage),[first,second,a.stats.damage-first-second]);
       let hp=b.hp;
       for(const [i,strike] of a.strikes.entries()){
-        const side=(i-1)*.396,hit=mask&(1<<i);
-        assert(Math.abs(a.landing.x-a.x-(controlled?1.689:-side))<1e-6);
-        assert(Math.abs(a.landing.z-a.z-(controlled?-side:-1.689))<1e-6);
-        assert.equal(a.landing.radius,.45);
-        b.x=a.landing.x+(hit ? .44 : .46);b.z=a.landing.z;
+        const side=(i-1)*gap,hit=mask&(1<<i);
+        assert(Math.abs(a.landing.x-a.x-(controlled?depth:-side))<1e-6);
+        assert(Math.abs(a.landing.z-a.z-(controlled?-side:-depth))<1e-6);
+        assert.equal(a.landing.radius,radius);
+        b.x=a.landing.x+radius+(hit ? -.01 : .01);b.z=a.landing.z;
         while(a.age+1/60<strike.time)advance(w,1);
         assert.equal(b.hp,hp);
         advance(w,1);
