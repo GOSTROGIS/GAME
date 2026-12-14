@@ -1663,3 +1663,14 @@ Check all five humanoid fittings with `check-road-gear.mjs`. Check the [regional
 * [Dusk-Toll Collector](../../../docs/animation/dusk-toll-collector.gif) · `dusktollcollector.py` · Contact falls on frame 47 at 24 fps.
 * [Admiral of the Inland Tide](../../../docs/animation/admiral-of-the-inland-tide.gif) · `inlandadmiral.py` · Contact falls on frame 48 at 24 fps.
 * [Wicket Eater](../../../docs/animation/wicket-eater.gif) · `wicketeater.py` · Contact falls on frame 54 at 24 fps.
+
+### The ticket home
+
+Check all five humanoid fittings with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during Guard, then compare each warning with the released strike.
+
+* [Smoke Notary](../../../docs/animation/smoke-notary.gif) · `smokenotary.py` · Contact falls on frame 51 at 24 fps.
+* [Trench Waif](../../../docs/animation/trench-waif.gif) · `trenchwaif.py` · Contact falls on frame 51 at 24 fps.
+* [Tide Sacristan](../../../docs/animation/tide-sacristan.gif) · `tidesacristan.py` · Contact falls on frame 50 at 24 fps.
+* [Wicker Child](../../../docs/animation/wicker-child.gif) · `wickerchild.py` · Contact falls on frame 69 at 24 fps.
+* [Knot-Leg Magus](../../../docs/animation/knot-leg-magus.gif) · `knotlegmagus.py` · Contact falls on frame 48 at 24 fps.
+* [Furnace Louse](../../../docs/animation/furnace-louse.gif) · `furnacelouse.py` · Contact falls on frame 49 at 24 fps.

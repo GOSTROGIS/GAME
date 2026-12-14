@@ -1913,6 +1913,41 @@ export const legacyProfiles={
     move:[54,2.261,0,2.426,'The shutter prints a number. Step behind the book before the empty glove reaches for you.',{radius:0.68,engage:1.581,centers:[[-0.068,1.581]]}],
     recovery:1.386
   },
+  smoke_notary:{
+    group:'bestiary',name:'Smoke Notary',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:2,resolve:2,focus:2},
+    move:[51,1.77,0,2.154,'The seals turn inward as the chimney bows. Cross the edge of the red mark before it falls.',.81],
+    recovery:1.08
+  },
+  trench_waif:{
+    group:'bestiary',name:'Trench Waif',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:3,resolve:2},
+    move:[51,2.529,0,2.055,'Sidestep the furrow when the spade bites the ground.',{radius:.397,engage:2.132}],
+    recovery:1.23
+  },
+  tide_sacristan:{
+    group:'bestiary',name:'Tide Sacristan',region:'Dunmire',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:3,focus:1},
+    move:[50,1.66,0,2.202,'Count five blue flames. Move when both thumbs light.',.411],
+    recovery:1.23
+  },
+  wicker_child:{
+    group:'bestiary',name:'Wicker Child',region:'Dunmire',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[69,2.326,0,1.629,'Count the eight taps. Move under the arch on the ninth, away from the iron seed.',{radius:0.649,engage:1.677,centers:[[-0.097,1.677]]}],
+    recovery:1.569
+  },
+  knot_leg_magus:{
+    group:'bestiary',name:'Knot-Leg Magus',region:'Dunmire',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:2,focus:3},
+    move:[48,2.56,0,2.487,'One scale tips as the green knot flares. Step outside its line before the pans level.',.52],
+    recovery:1.02
+  },
+  furnace_louse:{
+    group:'bestiary',name:'Furnace Louse',region:'Cinderward',
+    move:[49,1.538,0,1.108,'Heat runs down the tooth fins. Dodge the jaws on the final flare and close in during recoil.',.58],
+    recovery:1.23
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

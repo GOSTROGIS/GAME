@@ -57,6 +57,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Fasten the handle at the crown of the weave, above both drawstrings.
+  wicker_child:{Head:[-.1582,.4167,-.0997]},
   // The brow fastening sits on the skull, clear of the Drifter’s bronze nimbus.
   vestry_drifter:{Head:[.3198,.1365,.3211]},
   nerin_quay_diver_missing_toll:{'Net-1':[.1133,.2409,.4108],Net1:[-.173,.1089,.4271]},
@@ -102,7 +104,7 @@ const seams={
 const Y=new T.Vector3(0,1,0),round=x=>Number(x.toFixed(6));
 function measure(id,spec,scene){
  const [shoulders,wrists]=rigging[id]??arms('Arm#','Forearm#');
- const head=({istel_hake:'Hood',eska_rill:'Visor','vesper-cant':'head',drowned_deacon:'Halo',veksa_nine_masks:'Mask8',halon_breck:'Ear1',vessa_spurway:'Ear1'})[id]??'Head';
+ const head=({smoke_notary:'Flue',istel_hake:'Hood',eska_rill:'Visor','vesper-cant':'head',drowned_deacon:'Halo',veksa_nine_masks:'Mask8',halon_breck:'Ear1',vessa_spurway:'Ear1'})[id]??'Head';
  const headings={head:[head],shoulders,wrists};
  const yaw=(spec.yaw??0)*Math.PI/180;
  let index=0;

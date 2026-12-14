@@ -5416,5 +5416,89 @@
       "combat": "b1a44bff96f98a7c5f62a34840643f9acc1bca51c1f6ef01a35c1206d3b8e796"
     },
     "sheetSha256": "7142cbd5adec6167451b85d9f930f04712c41ddf8cea7c130774d307c6eae98e"
+  },
+  "bestiary/smoke_notary": {
+    "sha256": "becd4f6c0a67b4c0b3bba1466f3a6e56f2ca658e75e74b3a4804e6d6012e514f",
+    "portrait": "assets/bestiary/forms/ashbound/smoke-notary-v1.png",
+    "portraitSha256": "328a0319d9c7661497df6c5e7d1c2bc1546344c5ce88ae317c7522faf20d50cc",
+    "silhouette": "A hollow tin flue slants above the mantle. Each wrist carries three turning brass dies, their engraved faces pointing out beneath the cuffs.",
+    "rear": "The cap rises above a stack of separate shoulder panels. The two frayed halves of the coat expose the boot heels as the Notary glides.",
+    "views": {
+      "study": "2c8a406b77431f12319d6529914cfd5787deb852e1e7756b99521b0d0f2802b9",
+      "side": "3627e98b23f08f061b04db98d8204cb5bb639e36f90222ebcee3259971e0d220",
+      "rear": "c1a4624e4297f83e61c06336f5bccbdbe1194741ca2c627910d6d2d08a207dce",
+      "combat": "9781c85b187ee0f779bba3a23aa57f192c5fef778b0706374b3aed9d5b0e6a3a"
+    },
+    "sheetSha256": "3585849bcda0a5c41b23f4a5fb14866aac91bce6b218e58f438de775d14cbf40"
+  },
+  "bestiary/trench_waif": {
+    "sha256": "937533245a3bb8e5694e874ca363c215282cccaf1389c41ad758700dc74ada43",
+    "portrait": "assets/bestiary/forms/march-deserters/trench-waif-v1.png",
+    "portraitSha256": "c2aa494e0816a926f487153300e470c881b0f06456afc4ae2c11912b6a03e16a",
+    "silhouette": "Five marchers pass the lantern in a timber-lined trench. A battered domed lid rests over the opening, above separated round boots with worn treads.",
+    "rear": "An exposed spiral bedroll sits on two lashed straps above weathered rails. The shovel lifts from its muddy edge to cut a running furrow.",
+    "views": {
+      "study": "d231e10cbec6633496e71928fe32367767ff285564006f509307a331d3c00175",
+      "side": "c9d548eda577234e3712d9e99560d0e187c36594e6f915c00186c672172f4dc1",
+      "rear": "bd77aad5e31e58134dcfad880769239b6904d017d0035f144950bb7e71c0dcec",
+      "combat": "b068e5bebf1e6839c8204489dcfc9bde1a573f1693325265fd95ec864226fe74"
+    },
+    "sheetSha256": "9541ba6e63f38fec063e3f13789225782873891ad8b919a27c4b7abf73a19921"
+  },
+  "bestiary/tide_sacristan": {
+    "sha256": "c1826247b8ceba00a0857b837b8470ee529df30144854cc93de0a0c6aa1e81d2",
+    "portrait": "assets/bestiary/forms/drowned-parish/tide-sacristan-v5.png",
+    "portraitSha256": "a664f3544d3c06bf113c69e567e42e625aa76c1c88398f387b0c18698d8977bc",
+    "silhouette": "Five blue flames ignite from little finger to thumb on each hand. A cold column shines through twelve open pairs of ribs before the central water pulse.",
+    "rear": "The pierced nimbus trails bronze wires. Separate lengths of wet linen hang from either elbow, clear of the bare feet stepping backward.",
+    "views": {
+      "study": "3e83109eb16d2ca483578888bd156da78fb9ba60c80109d4fbd15ab63258c084",
+      "side": "99ad9ed8526aa3103900b55a765590948310836508dfc12d811b2f9ca0b88ac6",
+      "rear": "fd8747d68fc7b865bbbd11b2a7ee363cba355fa8d17dee40cfe053b49f11a41d",
+      "combat": "3cfabc6df02cf11256151c60e10a679322d0ab711278ae913647dbb545ca8245"
+    },
+    "sheetSha256": "169967788c0b96856d6b5f2a7642901f61423981bc5f2fee92707666a1c4cc86"
+  },
+  "bestiary/wicker_child": {
+    "sha256": "e88cc68145d6e257a2715e232c9ef5b0254da92c2aaa007e5d4bd839f2044c50",
+    "portrait": "assets/bestiary/forms/reed-coven/wicker-child-v1.png",
+    "portraitSha256": "a82ab8d3cbbc3ce32c431fe1a6fd19c390d88625b222845bc033fd8e26b2dc0f",
+    "silhouette": "A woven pear opens onto an empty glowing chamber. A sounding weight hangs from the hollow handle. Eight threads carry the iron seed from separate knots in the legs, shell and hand.",
+    "rear": "Twisting spokes meet across the back. The bent knees skip above the mud at different depths. Each wrist and ankle ends in five tied sprigs.",
+    "views": {
+      "study": "0fbe7a4a7bf390e2276365359c30d9284cbe0dcce6578699edb9ee3179fd799b",
+      "side": "55ad64bba3a6088b8f96bd5949b5352aaeb00e1bcab75e272d2d3a1a6afe04e5",
+      "rear": "d9666c17e3add52b5752fa8fc79949ccd74549b96220dcdf0b762c50d846e0d3",
+      "combat": "229604595cfb0813feed13f5ed6bb9f240cbe1f8ec1ef3165f217a4d42989635"
+    },
+    "sheetSha256": "cb3bba207fdc081c591a746555d801036c4cc9ffcafd0bf723c8b829f5fdbdc0"
+  },
+  "bestiary/knot_leg_magus": {
+    "sha256": "8f8b042a62a916eca719a4b9449b5b702ce121a7dded788879acf95c177b40d2",
+    "portrait": "assets/bestiary/forms/reed-coven/knot-leg-magus-v1.png",
+    "portraitSha256": "4a1e3d61330181abff8b0dd6be2a130adf557619470472f58d3a8c3517cc88ff",
+    "silhouette": "The Magus balances two pans of reed scrolls from hooked fingers. Coiled bindings, double knots and free ends wrap each of the long diviner’s knees.",
+    "rear": "Long loose cords descend from ten separate shoulder ties. Weighted tokens and bronze sleeves interrupt the hanging mantle.",
+    "views": {
+      "study": "56cb1a83f9cabdfccd4dd0c8528068e73d8e3d32bfdd69d0e5cf9ccae4266e05",
+      "side": "9c9de2450b0d83ff07588fa9cd7d5ee4ddc6d40771d108104ca7b1af1aba55dc",
+      "rear": "5f2e5f7e4cbc48c7e0b1749aea8f7c47ec47d2ad7cbec47de5a6943448dcda45",
+      "combat": "476bccd70db4e696f25d95036e9d478e8b59050abc57f5bfebd62ffbf85789ba"
+    },
+    "sheetSha256": "8fdb4414c32570452472fe6aae8fc3500fd344c30f3e6f57dadd9183d9a0b906"
+  },
+  "bestiary/furnace_louse": {
+    "sha256": "0be42df04890035d038be4b4a9effb7402ebfe49337cef03fc20ea83e66c65a5",
+    "portrait": "assets/bestiary/forms/kilnforged/furnace-louse-v1.png",
+    "portraitSha256": "a9659d7b5b8fb78600334576bee2471bce8fe628256bd9808c9de0161ec40740",
+    "silhouette": "Two rows of salvaged incisors rise from ember vents in a plated boiler. Each foreclaw opens separately.",
+    "rear": "Ten ball sockets meet copper-rimmed leg segments. Curved belly plates continue beneath the arched armour and raised channels.",
+    "views": {
+      "study": "0114fd9616e5c1e70de282f188cec854d89a4fe6b05b69159b4c23c08392948b",
+      "side": "dc7a4d5f650b379a073091a100733efb62cf54b749c81a23d21322cf67367713",
+      "rear": "ca2c34f58ca01624fe9599682293f320d8eb2bc4466afd2fa1ccd1c79b08ce28",
+      "combat": "24762f83e11e64d6f096f500676b0c9f9cf1143b95ca3ff038c2a544ef50fddd"
+    },
+    "sheetSha256": "52c9ac6674d36ab119454ac0b3a6881c466c16faa52a3b53469369ff98214b37"
   }
 }

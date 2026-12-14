@@ -868,6 +868,17 @@
       "Yield": 56
     }
   },
+  "0be42df04890035d038be4b4a9effb7402ebfe49337cef03fc20ea83e66c65a5": {
+    "key": "bestiary/furnace_louse",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "a6a4c10b3cd8d05af9c543d92cd97c9181c89906f9bcd126ae1840aa75f4f71c": {
     "key": "bestiary/furnace_shield_guard",
     "frames": {
@@ -1119,6 +1130,17 @@
       "Hit": 19,
       "Victory": 90,
       "Yield": 64
+    }
+  },
+  "8f8b042a62a916eca719a4b9449b5b702ce121a7dded788879acf95c177b40d2": {
+    "key": "bestiary/knot_leg_magus",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "bf6ad41809c6c686478e38425b68e983ab910072614876f188dd8f54df4d6956": {
@@ -2210,6 +2232,17 @@
       "Yield": 54
     }
   },
+  "becd4f6c0a67b4c0b3bba1466f3a6e56f2ca658e75e74b3a4804e6d6012e514f": {
+    "key": "bestiary/smoke_notary",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "7dbf33a048e65ff0eedda6a9de63f396fc5db6ea6c12f448f6fbe5e26ebc841b": {
     "key": "bestiary/snuffcap",
     "frames": {
@@ -2441,6 +2474,17 @@
       "Yield": 54
     }
   },
+  "c1826247b8ceba00a0857b837b8470ee529df30144854cc93de0a0c6aa1e81d2": {
+    "key": "bestiary/tide_sacristan",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "ea6e81c41847fb4cad76926bc48f9bd5c44731f428cb7a71f949e5e66666aa5f": {
     "key": "bestiary/tide_tassel",
     "frames": {
@@ -2461,6 +2505,17 @@
       "Hit": 15,
       "Victory": 48,
       "Yield": 44
+    }
+  },
+  "937533245a3bb8e5694e874ca363c215282cccaf1389c41ad758700dc74ada43": {
+    "key": "bestiary/trench_waif",
+    "frames": {
+      "Idle": 108,
+      "Move": 42,
+      "Attack": 88,
+      "Hit": 34,
+      "Victory": 112,
+      "Yield": 94
     }
   },
   "c33f5c85c97806e1e1dad6e8187a3de22359384baa0bb2231a7c1824f0b9300d": {
@@ -2736,6 +2791,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "e88cc68145d6e257a2715e232c9ef5b0254da92c2aaa007e5d4bd839f2044c50": {
+    "key": "bestiary/wicker_child",
+    "frames": {
+      "Idle": 119,
+      "Move": 36,
+      "Attack": 116,
+      "Hit": 32,
+      "Victory": 127,
+      "Yield": 98
     }
   },
   "b1d12b90d25b90d9e15d90fb71dcc1d16665bb7267150e6e45d2815f85fd02cd": {

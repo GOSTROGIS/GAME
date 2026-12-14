@@ -264,6 +264,7 @@ const warningMaterials = {
   'Choir basalt': ['Void','Moon brass','Pitch','Crazing'],
   'Basilica bronze': ['Violet core','Choir flame','Litany','Ink'],
   'Knuckle': ['Bone soot','Old ivory','Ossuary brass','Tarnish','Tooth tip','Silver down'],
+  'Fire iron': ['Soot.001','Copper rim','Pit tooth','Ember gap','White heat','Carbon','Rust welt'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],

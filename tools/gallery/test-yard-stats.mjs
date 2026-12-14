@@ -551,6 +551,13 @@ test('the five mice and four toll keepers follow the inland tide',()=>{
   assert.equal(Object.values(admiral.training).reduce((sum,n)=>sum+n,0),ranksPerTier);
 });
 
+test('five crossed roads lead to the furnace',()=>{
+  checkOpponentPresets(['smoke_notary', 'trench_waif', 'tide_sacristan', 'wicker_child', 'knot_leg_magus']);
+  assert.equal(battleStats('furnace_louse').anatomy.form,'beetle');
+  assert(hasBeastVariants('bestiary/furnace_louse'));
+  assert.deepEqual(disciplines('furnace_louse'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

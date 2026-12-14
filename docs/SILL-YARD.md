@@ -2676,6 +2676,56 @@ By morning all that remained of the crossing was a torn ticket in the teeth of a
 
 The shutter prints a number. Step behind the book before the empty glove reaches for you. Contact falls on frame 54 at 24 fps.
 
+## The ticket home
+
+### Smoke Notary
+
+[Strike](animation/smoke-notary.gif) · [Four views](../site/model-catalog/views/bestiary-smoke_notary.webp) · [Face study](smoke-notary-face.jpg)
+
+The Notary turned a hand over the torn ticket. Six seals bloomed where a single signature belonged.
+
+The seals turn inward as the chimney bows. Cross the edge of the red mark before it falls. Contact falls on frame 51 at 24 fps.
+
+### Trench Waif
+
+[Strike](animation/trench-waif.gif) · [Four views](../site/model-catalog/views/bestiary-trench_waif.webp) · [Face study](trench-waif-face.jpg)
+
+A column of tiny figures stopped inside the Waif’s ribs. Their captain had found a road on the back of the ticket.
+
+Sidestep the furrow when the spade bites the ground. Contact falls on frame 51 at 24 fps.
+
+### Tide Sacristan
+
+[Strike](animation/tide-sacristan.gif) · [Four views](../site/model-catalog/views/bestiary-tide_sacristan.webp) · [Face study](tide-sacristan-face.jpg)
+
+The Sacristan bent low enough for the captain to read by candlelight. A wet thumb had smudged the last turn.
+
+Count five blue flames. Move when both thumbs light. Contact falls on frame 50 at 24 fps.
+
+### Wicker Child
+
+[Strike](animation/wicker-child.gif) · [Four views](../site/model-catalog/views/bestiary-wicker_child.webp) · [Face study](wicker-child-face.jpg)
+
+The wicker shell rang hollow when the captain tapped it. From inside came the sound of a train crossing a bridge.
+
+Count the eight taps. Move under the arch on the ninth, away from the iron seed. Contact falls on frame 69 at 24 fps.
+
+### Knot-Leg Magus
+
+[Strike](animation/knot-leg-magus.gif) · [Four views](../site/model-catalog/views/bestiary-knot_leg_magus.webp) · [Face study](knot-leg-magus-face.jpg)
+
+The Magus knotted a pair of reeds into a handrail and taught the little column how to cross.
+
+One scale tips as the green knot flares. Step outside its line before the pans level. Contact falls on frame 48 at 24 fps.
+
+### Furnace Louse
+
+[Strike](animation/furnace-louse.gif) · [Four views](../site/model-catalog/views/bestiary-furnace_louse.webp) · [Face study](furnace-louse-face.jpg)
+
+At the far end a furnace louse tapped out the rhythm of a hundred marching feet with a mouth full of borrowed teeth.
+
+Heat runs down the tooth fins. Dodge the jaws on the final flare and close in during recoil. Contact falls on frame 49 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
