@@ -1,0 +1,20 @@
+{
+  "sha256": "a6cee7e3d3cbc9062cd92116777723c8bdd9c3e4096e2f2246813e6030259637",
+  "joint": "Canopy",
+  "bones": 33,
+  "meshes": 10,
+  "animationClips": 6,
+  "sampledVertices": 45927,
+  "movedVertices": 14215,
+  "peakTravelInModelDiagonals": 0.05961467185366949,
+  "changedPixels": 1156,
+  "modelPixels": 5858,
+  "stats": {
+    "Attack": 5751,
+    "Hit": 5066,
+    "Idle": 3549,
+    "Move": 4843,
+    "Victory": 4149,
+    "Yield": 4710
+  }
+}
