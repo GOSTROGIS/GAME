@@ -1,5 +1,21 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['dorcas_wrenlow', {
+    house: 'fen_post',
+    alt: 'Dorcas clutches sealed letters against a blackberry coat. Ink runs down her cheek under a crown of tiny post lamps.',
+  }],
+  ['anka_mire', {
+    house: 'lock_brethren',
+    alt: 'Anka raises a tuning fork over a gilt hymnal beside the lock. Black organ pipes frame her braided hair.',
+  }],
+  ['belda_strake', {
+    house: 'penny_mourners',
+    alt: 'Six pennies rise from Belda’s black veil as she counts a funeral procession on a brass abacus.',
+  }],
+  ['lida_parry', {
+    house: 'noon_exiles',
+    alt: 'Lida carries a living shadow in a lantern under an eclipsed sun. Her amber eyes shine beneath the arch of a sundial.',
+  }],
   ['garth_mora', {
     house: 'brine_caravan',
     alt: 'Garth wears hammered brass over his eyes. A hollow gourd hangs from his crook above the salt flats.',

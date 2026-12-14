@@ -82,3 +82,12 @@ Original portraits generated with OpenAI image generation from the project’s B
 - [Vesta Sill](../site/factions/white_wells/vesta_sill.png) — Vesta carries a copper pail and graduated measuring rod beside a flooded cloister. River glass edges her veil. SHA-256 `0471c942c29c2351bd61515922d21843549c883a504ee9588c27608b6535a4ff`.
 - [Calder Vestry](../site/factions/bitter_guard/calder_vestry.png) — Calder measures salt under a bent felt peak. His scarred eye catches the light beneath the watchtower badge. SHA-256 `2dd47d3c36cd34c4032a5765daab21659d51b862f12174bc29b7a90b1aee8269`.
 - [Istel Hake](../site/factions/chain_divers/istel_hake.png) — Istel lifts a luminous pane beside a drowned church. Corroded copper frames her face above a suit of green canvas. SHA-256 `591ca4dfdf1d3b675bde311b7dede032821e97a97269be13a4a8feb3fd718fd9`.
+
+## The four who keep the hour
+
+Original portraits generated with OpenAI image generation from the project’s Blender studies. The figures and their motion are authored separately in Blender. Preserve the following details in the painted register.
+
+- [Dorcas Wrenlow](../site/factions/fen_post/dorcas_wrenlow.png) — Dorcas clutches sealed letters against a blackberry coat. Ink runs down her cheek under a crown of tiny post lamps. SHA-256 `e51252414c9bc37d8e400bb7fdbf6689bc4c661f72539791197bfd7b1093a464`.
+- [Anka Mire](../site/factions/lock_brethren/anka_mire.png) — Anka raises a tuning fork over a gilt hymnal beside the lock. Black organ pipes frame her braided hair. SHA-256 `b005b8584df67693702d3517709b6c2638e0efa79aa6101d5885bd235704e953`.
+- [Belda Strake](../site/factions/penny_mourners/belda_strake.png) — Six pennies rise from Belda’s black veil as she counts a funeral procession on a brass abacus. SHA-256 `375e35e403ace78236c1e4e344060002f48119ad6e52ff4e924c92c75d3f976c`.
+- [Lida Parry](../site/factions/noon_exiles/lida_parry.png) — Lida carries a living shadow in a lantern under an eclipsed sun. Her amber eyes shine beneath the arch of a sundial. SHA-256 `824dc16dbcdb2fcbe461a76d390b76c7820d7c8b4acdadb8f6485452de216bcf`.
