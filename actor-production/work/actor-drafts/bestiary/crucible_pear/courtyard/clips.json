@@ -1,0 +1,20 @@
+{
+  "sha256": "fd3339a2e0a0935e3a7d20e703c696314b141bf2a599ef8da9b8d549ff429d82",
+  "joint": "Leaf",
+  "bones": 19,
+  "meshes": 9,
+  "animationClips": 6,
+  "sampledVertices": 39501,
+  "movedVertices": 4050,
+  "peakTravelInModelDiagonals": 0.04040328637213612,
+  "changedPixels": 1053,
+  "modelPixels": 5371,
+  "stats": {
+    "Attack": 5975,
+    "Hit": 6561,
+    "Idle": 4673,
+    "Move": 6940,
+    "Victory": 6486,
+    "Yield": 6711
+  }
+}
