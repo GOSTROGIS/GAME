@@ -1,0 +1,20 @@
+{
+  "sha256": "97b773f1e9b8778182d3f16f838c3074969186cf2ae37a7fa1967958550a16b0",
+  "joint": "Anther",
+  "bones": 38,
+  "meshes": 8,
+  "animationClips": 6,
+  "sampledVertices": 35073,
+  "movedVertices": 1204,
+  "peakTravelInModelDiagonals": 0.04501402400609156,
+  "changedPixels": 298,
+  "modelPixels": 7801,
+  "stats": {
+    "Attack": 8603,
+    "Hit": 7368,
+    "Idle": 5647,
+    "Move": 8028,
+    "Victory": 6485,
+    "Yield": 7444
+  }
+}

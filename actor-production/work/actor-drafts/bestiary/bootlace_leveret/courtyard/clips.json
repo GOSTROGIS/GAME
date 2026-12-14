@@ -1,0 +1,20 @@
+{
+  "sha256": "8499966d778ca434949ab5cba6d5a7758047cd2574ba80e197e1947998024715",
+  "joint": "Ear1",
+  "bones": 29,
+  "meshes": 9,
+  "animationClips": 6,
+  "sampledVertices": 22028,
+  "movedVertices": 989,
+  "peakTravelInModelDiagonals": 0.05875858439901025,
+  "changedPixels": 888,
+  "modelPixels": 5638,
+  "stats": {
+    "Attack": 7527,
+    "Hit": 4475,
+    "Idle": 4306,
+    "Move": 6089,
+    "Victory": 5533,
+    "Yield": 6881
+  }
+}
