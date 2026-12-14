@@ -1,0 +1,20 @@
+{
+  "sha256": "1851845b0493c62b94fbff0c82436d4e615334360eb4a158c19967dcf8d3de47",
+  "joint": "Vertebra21",
+  "bones": 45,
+  "meshes": 6,
+  "animationClips": 6,
+  "sampledVertices": 31934,
+  "movedVertices": 1362,
+  "peakTravelInModelDiagonals": 0.008985613479727443,
+  "changedPixels": 76,
+  "modelPixels": 4420,
+  "stats": {
+    "Attack": 6011,
+    "Hit": 5862,
+    "Idle": 5534,
+    "Move": 5720,
+    "Victory": 6134,
+    "Yield": 6722
+  }
+}
