@@ -1,0 +1,20 @@
+{
+  "sha256": "de65a5b528491b3867c78bcb1b6828a94567b8f8bd35302e48c719f2a5ba3865",
+  "joint": "Cup",
+  "bones": 30,
+  "meshes": 12,
+  "animationClips": 6,
+  "sampledVertices": 43452,
+  "movedVertices": 12197,
+  "peakTravelInModelDiagonals": 0.057431588415168634,
+  "changedPixels": 868,
+  "modelPixels": 6364,
+  "stats": {
+    "Attack": 6982,
+    "Hit": 6170,
+    "Idle": 5659,
+    "Move": 6762,
+    "Victory": 5982,
+    "Yield": 6341
+  }
+}
