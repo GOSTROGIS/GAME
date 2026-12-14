@@ -1,5 +1,21 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['garth_mora', {
+    house: 'brine_caravan',
+    alt: 'Garth wears hammered brass over his eyes. A hollow gourd hangs from his crook above the salt flats.',
+  }],
+  ['vesta_sill', {
+    house: 'white_wells',
+    alt: 'Vesta carries a copper pail and graduated measuring rod beside a flooded cloister. River glass edges her veil.',
+  }],
+  ['calder_vestry', {
+    house: 'bitter_guard',
+    alt: 'Calder measures salt under a bent felt peak. His scarred eye catches the light beneath the watchtower badge.',
+  }],
+  ['istel_hake', {
+    house: 'chain_divers',
+    alt: 'Istel lifts a luminous pane beside a drowned church. Corroded copper frames her face above a suit of green canvas.',
+  }],
   ['mirla_seton', {
     house: 'ash_porters',
     alt: 'Mirla shoulders an ash pannier at the burning gate. Her padded red shoulder and high twists stand out against the soot.',

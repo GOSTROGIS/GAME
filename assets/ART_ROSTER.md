@@ -73,3 +73,12 @@ Original portraits generated with OpenAI image generation from the project’s B
 - [Stellan Kay](../site/factions/glass_witnesses/stellan_kay.png) — Three cracked mirrors frame Stellan on the salt flats. Silver stitches mark his brow above a teal stole embroidered with gold eyes. SHA-256 `0354db19687fb0810d37ba9b4e30376b5b1f282d853cade7a830bb56ca114509`.
 - [Luthra Sift](../site/factions/cinder_vigil/luthra_sift.png) — Luthra draws a glowing thread between a bronze hoop and bobbin. A soot ring marks her forehead above a quilt of wedding stars. SHA-256 `14730cf3776598215ea059d06df329a2c2ed7d84372058f16b97376189e5ef13`.
 - [Ursella Finch](../site/factions/pale_assize/ursella_finch.png) — Ursella weighs a mouse against a wax paw seal as she holds a bitten loaf. Gold wheat rises from her black court cap. SHA-256 `ba4b7640d904a964c51f1ffc898084aee3365e2d2cf58e108ebd62d68077fecd`.
+
+## Salt and sounding lines
+
+Original portraits generated with OpenAI image generation from the project’s Blender studies. The figures and their motion are authored separately in Blender. Preserve the following details in the painted register.
+
+- [Garth Mora](../site/factions/brine_caravan/garth_mora.png) — Garth wears hammered brass over his eyes. A hollow gourd hangs from his crook above the salt flats. SHA-256 `96a9a3946afb7631d8afccfa33741264a21dde40a6655124d5c8f69f553b5393`.
+- [Vesta Sill](../site/factions/white_wells/vesta_sill.png) — Vesta carries a copper pail and graduated measuring rod beside a flooded cloister. River glass edges her veil. SHA-256 `0471c942c29c2351bd61515922d21843549c883a504ee9588c27608b6535a4ff`.
+- [Calder Vestry](../site/factions/bitter_guard/calder_vestry.png) — Calder measures salt under a bent felt peak. His scarred eye catches the light beneath the watchtower badge. SHA-256 `2dd47d3c36cd34c4032a5765daab21659d51b862f12174bc29b7a90b1aee8269`.
+- [Istel Hake](../site/factions/chain_divers/istel_hake.png) — Istel lifts a luminous pane beside a drowned church. Corroded copper frames her face above a suit of green canvas. SHA-256 `591ca4dfdf1d3b675bde311b7dede032821e97a97269be13a4a8feb3fd718fd9`.
