@@ -3200,6 +3200,17 @@
       "Yield": 38
     }
   },
+  "cde8fa264629153bd7fcd4a835447939e272a677aac044d9843fa170cd30127d": {
+    "key": "cast/fenn_vargo_counter_of_teeth",
+    "frames": {
+      "Idle": 116,
+      "Move": 42,
+      "Attack": 86,
+      "Hit": 28,
+      "Victory": 104,
+      "Yield": 84
+    }
+  },
   "9af28f785c4b4f71f7f470cd28d3a82683e969ea1599cf6b09b8627930d56356": {
     "key": "cast/fira_clove",
     "frames": {
@@ -3805,6 +3816,17 @@
       "Yield": 42
     }
   },
+  "ec4efb9d46934db783693b9a5aaf960203b57bfaf35ceb10532a514f925fedea": {
+    "key": "cast/mira_drel_bearer_of_margin_four",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "97fadf4a7fcdebc61edc1c922aa12440c2da4b89ef4fa78eafeffb31e6474fb0": {
     "key": "cast/moira_quiet",
     "frames": {
@@ -3926,6 +3948,17 @@
       "Yield": 60
     }
   },
+  "bc51cf35ddeb391fe2c2438142cb35fddaed7fb2137a754ca91e15af164b75af": {
+    "key": "cast/nima_sorn_keeper_of_one_shadow",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683": {
     "key": "cast/noam_flint",
     "frames": {
@@ -3990,6 +4023,17 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "b6cb40a8c152775837364cec62d4e563b4d5d93bd3f1837a1ece873eff9c26b4": {
+    "key": "cast/oren_lusk_last_calendarer",
+    "frames": {
+      "Idle": 121,
+      "Move": 50,
+      "Attack": 96,
+      "Hit": 24,
+      "Victory": 110,
+      "Yield": 93
     }
   },
   "df0d5f5ea2cb779208623b1a726f7501d2bbc76c2471f633730c800be066f978": {
@@ -4399,6 +4443,17 @@
       "Yield": 52
     }
   },
+  "cdceb1af729ecff0971168eb45057d34f873ece74c97b94e450c0b40d4fa55a6": {
+    "key": "cast/sister_calve_unlit_hospice",
+    "frames": {
+      "Idle": 117,
+      "Move": 41,
+      "Attack": 87,
+      "Hit": 26,
+      "Victory": 107,
+      "Yield": 91
+    }
+  },
   "d87f8b1356e6cc2de8eba2bb122c48ac33bd35b707eba7932ad328fa1a943e47": {
     "key": "cast/sister_sile",
     "frames": {
@@ -4606,6 +4661,17 @@
       "Hit": 18,
       "Victory": 76,
       "Yield": 56
+    }
+  },
+  "efca43db6227cc76dec8c97ca017273e83db260c0686a6f5b6ff8eead3403117": {
+    "key": "cast/tor_vannic_defector_of_dawn",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "be8d3a5c7a4152bd7d77ae055fca3824e3c79ab779ba51644ad42727a8ee416f": {

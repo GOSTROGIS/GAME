@@ -1,5 +1,5 @@
 {
-  "revision": "20e88433ecb4212a79151e9625a89a14d68402e5",
+  "revision": "d4df938a2f64ded94953700d4bf03d0de95c2046",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -651,25 +651,25 @@
       }
     },
     "cast/sister_calve_unlit_hospice": {
-      "model": "work/actor-drafts/cast/sister_calve_unlit_hospice/landmark-distal-torso-inset-rig.glb",
-      "sha256": "860c3ad3edbd35c9cfcfb27c6d778a8f7f19b4c99f10f382f577a7c40788d665",
-      "bytes": 3478164,
+      "model": "work/actor-drafts/cast/sister_calve_unlit_hospice/courtyard/model.glb",
+      "sha256": "cdceb1af729ecff0971168eb45057d34f873ece74c97b94e450c0b40d4fa55a6",
+      "bytes": 9386592,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "d4df938a2f64ded94953700d4bf03d0de95c2046",
+        "timestamp": 1797217991
       }
     },
     "cast/tor_vannic_defector_of_dawn": {
-      "model": "work/actor-drafts/cast/tor_vannic_defector_of_dawn/landmark-distal-torso-inset-rig.glb",
-      "sha256": "eb68e89f2aeb871ec9a526aefde1f35279c64c2faa6ee7b1ae425c5aacb2e566",
-      "bytes": 3818304,
+      "model": "work/actor-drafts/cast/tor_vannic_defector_of_dawn/courtyard/model.glb",
+      "sha256": "efca43db6227cc76dec8c97ca017273e83db260c0686a6f5b6ff8eead3403117",
+      "bytes": 15145472,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "d4df938a2f64ded94953700d4bf03d0de95c2046",
+        "timestamp": 1797217991
       }
     },
     "cast/king_ash_without_country": {
@@ -684,14 +684,14 @@
       }
     },
     "cast/nima_sorn_keeper_of_one_shadow": {
-      "model": "work/actor-drafts/cast/nima_sorn_keeper_of_one_shadow/nima-sorn-keeper-of-one-shadow-authored.glb",
-      "sha256": "081e64611f858afb433e45ee6c608294c3cb2cd9afa7dcfa6d46a7e42af9621c",
-      "bytes": 3716832,
+      "model": "work/actor-drafts/cast/nima_sorn_keeper_of_one_shadow/courtyard/model.glb",
+      "sha256": "bc51cf35ddeb391fe2c2438142cb35fddaed7fb2137a754ca91e15af164b75af",
+      "bytes": 13376356,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "d4df938a2f64ded94953700d4bf03d0de95c2046",
+        "timestamp": 1797217991
       }
     },
     "cast/ilar_rook_unhoused_shadow": {
@@ -706,14 +706,14 @@
       }
     },
     "cast/oren_lusk_last_calendarer": {
-      "model": "work/actor-drafts/cast/oren_lusk_last_calendarer/landmark-distal-torso-inset-rig.glb",
-      "sha256": "60c76c5edd1432871ee5ca80c8591379b4a9269fd8a22f74bd91fc720c154247",
-      "bytes": 4160156,
+      "model": "work/actor-drafts/cast/oren_lusk_last_calendarer/courtyard/model.glb",
+      "sha256": "b6cb40a8c152775837364cec62d4e563b4d5d93bd3f1837a1ece873eff9c26b4",
+      "bytes": 13565740,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "d4df938a2f64ded94953700d4bf03d0de95c2046",
+        "timestamp": 1797217991
       }
     },
     "cast/ilyen_doorborn_outer_age": {
@@ -740,26 +740,26 @@
       "candidatePortrait": true
     },
     "cast/mira_drel_bearer_of_margin_four": {
-      "model": "work/actor-drafts/cast/mira_drel_bearer_of_margin_four/landmark-distal-torso-inset-rig.glb",
-      "sha256": "ea8ced50f467804dbbf11d4240ae11b9137d80d5bc18780b3c945cfcb39bf0c1",
-      "bytes": 3469008,
+      "model": "work/actor-drafts/cast/mira_drel_bearer_of_margin_four/courtyard/model.glb",
+      "sha256": "ec4efb9d46934db783693b9a5aaf960203b57bfaf35ceb10532a514f925fedea",
+      "bytes": 9613964,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "d4df938a2f64ded94953700d4bf03d0de95c2046",
+        "timestamp": 1797217991
       },
       "candidatePortrait": true
     },
     "cast/fenn_vargo_counter_of_teeth": {
-      "model": "work/actor-drafts/cast/fenn_vargo_counter_of_teeth/landmark-distal-torso-inset-rig.glb",
-      "sha256": "b15f36f29fee84edb23e59fa8e710cb9da0f3d46a1c3da5792ba6fed7363c0dd",
-      "bytes": 3687776,
+      "model": "work/actor-drafts/cast/fenn_vargo_counter_of_teeth/courtyard/model.glb",
+      "sha256": "cde8fa264629153bd7fcd4a835447939e272a677aac044d9843fa170cd30127d",
+      "bytes": 7751140,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "d4df938a2f64ded94953700d4bf03d0de95c2046",
+        "timestamp": 1797217991
       },
       "candidatePortrait": true
     },

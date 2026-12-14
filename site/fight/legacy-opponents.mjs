@@ -1155,6 +1155,42 @@ export const legacyProfiles={
     move:[50,2.36,0,2.13,'The landscapes fold away, one pair at a time. Step aside as the glass opens and her palm rises.',.54],
     recovery:1.04
   },
+  sister_calve_unlit_hospice:{
+    group:'cast',name:'Sister Calve',region:'Hearthmere',
+    opponentTraining:{vigor:3,endurance:2,dexterity:1,resolve:2,focus:2},
+    move:[45,2.129,0,2.106,'Watch the pans rise. Slip inside the swing as the brass case comes down.',{radius:.594,engage:1.535,centers:[[-.139,1.535]]}],
+    recovery:1.421
+  },
+  tor_vannic_defector_of_dawn:{
+    group:'cast',name:'Tor Vannic',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:1,resolve:1,focus:3},
+    move:[49,2.639,0,2.098,'The shutters open behind his shoulders. Leave the line of dawn as he turns his wrist.',.67],
+    recovery:1.15
+  },
+  nima_sorn_keeper_of_one_shadow:{
+    group:'cast',name:'Nima Sorn',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:3,resolve:2,focus:2},
+    move:[50,1.32,0,2.479,'Watch the brass pointer wind back. Circle away before the gauge swings forward.',.391],
+    recovery:1.23
+  },
+  oren_lusk_last_calendarer:{
+    group:'cast',name:'Oren Lusk',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:3,focus:2},
+    move:[51,2.55,0,2.00,'Oren checks the middle dial. Step aside as the loose pages snap together.',.49],
+    recovery:.98
+  },
+  mira_drel_bearer_of_margin_four:{
+    group:'cast',name:'Mira Drel',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[54,1.52,0,2.091,'Mira draws her bracer to her chest. Pass her open hand as the fourth band turns.',.82],
+    recovery:.96
+  },
+  fenn_vargo_counter_of_teeth:{
+    group:'cast',name:'Fenn Vargo',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:1,resolve:2},
+    move:[47,2.65,0,2.079,'When the counters flare, step out before he names the eleventh ration.',{radius:.559,engage:2.091}],
+    recovery:1.02
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

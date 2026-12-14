@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "fenn_vargo_counter_of_teeth": (116, 42, 86, 28, 104, 84),
+    "mira_drel_bearer_of_margin_four": (114, 46, 100, 30, 116, 84),
+    "oren_lusk_last_calendarer": (121, 50, 96, 24, 110, 93),
+    "nima_sorn_keeper_of_one_shadow": (116, 48, 94, 26, 112, 76),
+    "tor_vannic_defector_of_dawn": (132, 54, 97, 28, 114, 91),
+    "sister_calve_unlit_hospice": (117, 41, 87, 26, 107, 91),
     "shrine_bison": (126, 56, 102, 36, 128, 98),
     "suture_scorpion": (108, 46, 89, 23, 101, 85),
     "wick_fox": (116, 48, 94, 26, 112, 76),
@@ -558,6 +564,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "fenn_vargo_counter_of_teeth",
+    "mira_drel_bearer_of_margin_four",
+    "oren_lusk_last_calendarer",
+    "nima_sorn_keeper_of_one_shadow",
+    "tor_vannic_defector_of_dawn",
+    "sister_calve_unlit_hospice",
     "shrine_bison",
     "suture_scorpion",
     "wick_fox",
@@ -1819,6 +1831,181 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "fenn_vargo_counter_of_teeth":
+
+        def ration(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            for i in range(4):
+                rel = np.linalg.inv(ration(f"Hand.{s}")) @ ration(f"Finger.{s}.{i}")
+                assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+                assert np.ptp(rel[:, :3, :3], axis=0).max() > 0.067
+            if name == "Move":
+                assert np.ptp(ration(f"Foot.{s}")[:, 2, 3]) > 0.13
+            if name == "Attack":
+                assert np.ptp(ration(f"Foot.{s}"), axis=0).max() < 0.0001
+        for i in range(11):
+            rel = np.linalg.inv(ration("Count")) @ ration(f"Tag.{i}")
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            echoes = np.array([ration(f"Echo.{i}") for i in range(11)])
+            marks = echoes[:, 47, :2, 3]
+            assert np.linalg.norm(marks.mean(axis=0) - [0, -2.091]) < 0.0001
+            assert (
+                abs(np.linalg.norm(marks - [0, -2.091], axis=1) - 0.559).max() < 0.0001
+            )
+            assert np.all(
+                np.argmax(np.linalg.norm(echoes[:, :, :3, 0], axis=2) > 0.999, axis=1)
+                == 47
+            )
+
+    if actor == "mira_drel_bearer_of_margin_four":
+
+        def margin(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ("Head", "Flap", "Satchel", "Hand.1", "Hand.-1"):
+            assert n in moving, n
+        for s in (-1, 1):
+            foot = margin(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.089
+            else:
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            touch = margin("Hand.1")[:, 1, 3]
+            print("Fourth", touch.argmin(), touch.min())
+            assert touch.argmin() == 54 and touch[54] < -0.64
+    if actor == "oren_lusk_last_calendarer":
+
+        def year_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Pouch",
+            "Calendar.0",
+            "Calendar.1",
+            "Calendar.2",
+            "Shawl.1",
+            "Shawl.-1",
+        } <= moving
+        for s in (-1, 1):
+            foot = year_track(f"Foot.{s}")[:, :3, 3]
+            if name != "Move":
+                assert np.ptp(foot, axis=0).max() < 0.0001
+            else:
+                assert np.ptp(foot[:, 2]) > 0.12
+        for j in range(3):
+            dial = year_track(f"Calendar.{j}")
+            leaf = year_track(f"Month.{j}")
+            local = np.linalg.inv(dial) @ leaf
+            if name != "Attack":
+                assert np.ptp(local, axis=0).max() < 0.0001
+            elif j == 1:
+                assert (
+                    leaf[:, 1, 3].argmin() == 51
+                    and np.linalg.norm(leaf[51, :3, 3] - [0, -2.127, 1.169]) < 0.0001
+                )
+    if actor == "nima_sorn_keeper_of_one_shadow":
+
+        def sorn_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Gauge", "Handwheel", "Screen", "Pack", "Shadow", "Roof"} <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(sorn_track(parent)) @ sorn_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            foot = sorn_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        for parent, child in [
+            ("Hand.-1", "Gauge"),
+            ("Gauge", "Handwheel"),
+            ("Chest", "Pack"),
+            ("Pack", "Screen"),
+            ("Screen", "Shadow"),
+            ("Pack", "Roof"),
+        ]:
+            pinned(parent, child)
+        # Measure headroom to the roof's underside in local canopy space.
+        roof_space = np.linalg.inv(sorn_track("Roof")) @ sorn_track("Head")
+        assert roof_space[:, 2, 3].max() < -0.216
+        if name == "Attack":
+            tip = sorn_track("Handwheel")[:, :3, 3]
+            assert tip[:, 1].argmin() == 50
+
+    if actor == "tor_vannic_defector_of_dawn":
+        assert {
+            "Spanner",
+            "Apron.-1",
+            "Apron.1",
+            "Shutter.1",
+            "Shutter.-1",
+            "Thumb.1",
+            "Thumb.-1",
+        } <= moving
+
+        def dawn_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            forearm = np.linalg.inv(dawn_track(f"Forearm.{s}")) @ dawn_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = dawn_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.118 and np.ptp(foot[:, 1, 3]) > 0.406
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+            rel = np.linalg.inv(dawn_track("Chest")) @ dawn_track(f"Shutter.{s}")
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(rel[:, :3, :3], axis=0).max() > 0.046
+            if name == "Attack":
+                assert abs(rel[49] - rel[22 + s * 6]).max() > 0.651
+        grip = np.linalg.inv(dawn_track("Hand.-1")) @ dawn_track("Spanner")
+        assert np.ptp(grip[:, :3, 3], axis=0).max() < 0.0001
+        pulse = np.linalg.norm(dawn_track("Beam")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert pulse.argmax() == 49 and pulse.max() > 0.999
+            assert abs(dawn_track("Beam")[49, 1, 3] + 0.512) < 0.005
+        else:
+            assert pulse.max() < 0.001
+
+    if actor == "sister_calve_unlit_hospice":
+
+        def pans(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s, prop in [(-1, "Case"), (1, "Pans")]:
+            grip = np.linalg.inv(pans(f"Hand.{s}")) @ pans(prop)
+            assert np.ptp(grip, axis=0).max() < 0.0001
+        if name == "Move":
+            left, right = [pans(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.112
+            assert np.ptp(left[:, 1, 3]) > 0.344 and np.ptp(right[:, 1, 3]) > 0.344
+        if name == "Attack":
+            assert np.ptp(pans("Foot.1"), axis=0).max() < 0.0001
+            assert np.ptp(pans("Foot.-1"), axis=0).max() < 0.0001
+            assert pans("Pans")[27, 2, 3] - pans("Pans")[0, 2, 3] > 0.227
+            tip = (
+                pans("Case")
+                @ np.linalg.inv(np.array(rig.data.bones["Case"].matrix_local))
+                @ np.array([-0.473, -0.215, 0.627, 1])
+            )
+            assert np.allclose(tip[45, :3], [-0.139, -1.535, 1.524], atol=0.001)
+
     if actor == "shrine_bison":
 
         def herd(n):

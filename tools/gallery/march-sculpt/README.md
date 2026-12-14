@@ -1523,3 +1523,14 @@ Test each of the seven Order beasts in `check-beast-variants.mjs`. Match the kee
 * [Wick Fox](../../../docs/animation/wick-fox.gif) · `wickfox.py` · Contact falls on frame 50 at 24 fps.
 * [Suture Scorpion](../../../docs/animation/suture-scorpion.gif) · `suturescorpion.py` · Contact falls on frame 47 at 24 fps.
 * [Shrine Bison](../../../docs/animation/shrine-bison.gif) · `shrinebison.py` · Contact falls on frame 51 at 24 fps.
+
+### The seventh name
+
+Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+
+* [Sister Calve](../../../docs/animation/sister-calve-unlit-hospice.gif) · `sistercalve.py` · Contact falls on frame 45 at 24 fps.
+* [Tor Vannic](../../../docs/animation/tor-vannic-defector-of-dawn.gif) · `torvannic.py` · Contact falls on frame 49 at 24 fps.
+* [Nima Sorn](../../../docs/animation/nima-sorn-keeper-of-one-shadow.gif) · `nimasorn.py` · Contact falls on frame 50 at 24 fps.
+* [Oren Lusk](../../../docs/animation/oren-lusk-last-calendarer.gif) · `orenlusk.py` · Contact falls on frame 51 at 24 fps.
+* [Mira Drel](../../../docs/animation/mira-drel-bearer-of-margin-four.gif) · `miradrel.py` · Contact falls on frame 54 at 24 fps.
+* [Fenn Vargo](../../../docs/animation/fenn-vargo-counter-of-teeth.gif) · `fennvargo.py` · Contact falls on frame 47 at 24 fps.

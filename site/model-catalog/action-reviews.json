@@ -4366,5 +4366,89 @@
       "combat": "facf587150e178fa20dafc745611a44981f6097cb667a09c146be18c8ec8f562"
     },
     "sheetSha256": "bfdf0a3e37cec78be3c5b4a46ba241f9fd4accba1daea5759927382f9f6bce94"
+  },
+  "cast/sister_calve_unlit_hospice": {
+    "sha256": "cdceb1af729ecff0971168eb45057d34f873ece74c97b94e450c0b40d4fa55a6",
+    "portrait": "assets/characters/npcs/remaining-hands/sister-calve-unlit-hospice-v1.png",
+    "portraitSha256": "fcd9f552c08716e6cd3322c81bfb9098264ac95d34c9f9d89f964211e45c0fc9",
+    "silhouette": "A tired, angular face with brown eyes, sculpted lids and fine brow lines. The hair tucks above the ear before a few strands fall loose. Six turned pan rims hang opposite a long brass medical case.",
+    "rear": "Individual locks sweep into a low asymmetric knot. The bandolier crosses the back and the apron ties knot over a divided, ragged coat. Wound dressings reach from the elbows to the heels of the hands.",
+    "views": {
+      "study": "d903c8e710a971080595b0027ce6fab310b05cbb2f84a1eec5c83bf677dc39a2",
+      "side": "60a458446669d5e6377697aea1f7fc0de8e3ff8e7b6e4f90ff3cbf7f775231de",
+      "rear": "29eca72bbeb23a40d5c76db95be2fe7c5230664c12e6fa084c6ac23817dc028f",
+      "combat": "1679dbc656f462add828acdd4de96c639d2a2d16c898bd0c409476b02ab2d6b7"
+    },
+    "sheetSha256": "a92b90c97cd5ac8689d60a7b73c78216d3cb634623fc1cff31dfa7cd35e97ec1"
+  },
+  "cast/tor_vannic_defector_of_dawn": {
+    "sha256": "efca43db6227cc76dec8c97ca017273e83db260c0686a6f5b6ff8eead3403117",
+    "portrait": "assets/characters/npcs/remaining-hands/tor-vannic-defector-of-dawn-v1.png",
+    "portraitSha256": "a10fc2c3f402049437163eb6ce71713523f13d0f366da0973341eedf2b1d4da0",
+    "silhouette": "A dawn-lit right eye peers from a lined face with a dark beard and early silver. One curled fist holds a short spanner, its open jaw hanging clear of the scorched hem.",
+    "rear": "Crossed straps support the two axles of the dismantled halo. Three pinned, metal-edged sections turn on each side. The shutters open as Tor tests his switch.",
+    "views": {
+      "study": "b9c5d9911f3f5e631af33edbdedbe6b1cd5a6f00377436ac7a3473688866521e",
+      "side": "7b7b8bd25afc91648254f5f71221668ac8a719dd621059d714b5e3fb838105df",
+      "rear": "3d504b462808c3dc32d1021bac3011f6c246eace69b7fc37082b50e82a375324",
+      "combat": "bf536ec2881097a121c4ad1cc6a05bdf378c51865ab30fb77e6b8571bd722868"
+    },
+    "sheetSha256": "3e9062d20d91e2483a95638a9b3fa9f62b57a2c061ec05e1abf7f3fce4c67e97"
+  },
+  "cast/nima_sorn_keeper_of_one_shadow": {
+    "sha256": "bc51cf35ddeb391fe2c2438142cb35fddaed7fb2137a754ca91e15af164b75af",
+    "portrait": "assets/characters/npcs/remaining-hands/nima-sorn-keeper-of-one-shadow-v1.png",
+    "portraitSha256": "db9056d7dba31776eb0e9d2e22588f73af0472610b7cb3635eb3e823d8ea1366",
+    "silhouette": "Black canopy ribs clear the engineer's topknot. Five fingers curl around a separate brass bar above the swinging noon gauge. The dial turns forward as she lunges.",
+    "rear": "A brass drive drum sits between two leather traces on the pack. A single pinned silhouette points across the curtain as the hinges pivot. Two small exposure dials sit to the left of the pack.",
+    "views": {
+      "study": "ccaf5d572b4962f4b309d6aab455efab5e16ec85a25c1b353fd83463ee426be2",
+      "side": "7ce4b1d5dadede8ed709af7a5a1618dc1337f5cce59ea96aade9f2df225a6c58",
+      "rear": "a698bca2b7ef496416ed75e4bda672d5568366570358320083d888ec892234a8",
+      "combat": "72e90f1566bd81e90942071037692ad0de081e0c7e48eac4c437b89c7e1caafb"
+    },
+    "sheetSha256": "ff8e409c549c0de71a1647d1a4c1f7a2f0253c56771ffb2c9eecc3fe52b6d2ce"
+  },
+  "cast/oren_lusk_last_calendarer": {
+    "sha256": "b6cb40a8c152775837364cec62d4e563b4d5d93bd3f1837a1ece873eff9c26b4",
+    "portrait": "assets/characters/npcs/remaining-hands/oren-lusk-last-calendarer-v1.png",
+    "portraitSha256": "2b9d9acd89f9a2781d3ca099ca097fa601098b59ca6cbd3b31a2b991988715e8",
+    "silhouette": "Oren’s three calendars hang one below another over a staggered mantle of seed paper. His silver beard, hooked nose and deep-set eyes turn down to study the erased faces in the middle dial.",
+    "rear": "A seam of overlapping seed-paper leaves falls from the felt scarf. Ragged edges show the leather undercoat and rolled calendars tucked in the pouch.",
+    "views": {
+      "study": "e9708b024818c2cb7c2d459d45a06480a631350f503513209d641e01dad56df7",
+      "side": "95b594d9ed48b3521c7278b97fb12c1b7f4ca478644a9d1cdf7264cc08ceb9e4",
+      "rear": "b841892f5cd3ff76f47bb55dc672537f138f6bffa28eea1a1b82cbccbbbe2ec1",
+      "combat": "99712f47206a53693d23616fc6791132ed73c60ee0bcf01d08edefe1d66855dc"
+    },
+    "sheetSha256": "f6481da3190731865a756297b9a52a65b3a6689ddd025d7f7b6f6536719b0156"
+  },
+  "cast/mira_drel_bearer_of_margin_four": {
+    "sha256": "ec4efb9d46934db783693b9a5aaf960203b57bfaf35ceb10532a514f925fedea",
+    "portrait": "site/model-catalog/portraits/cast-mira_drel_bearer_of_margin_four.webp",
+    "portraitSha256": "9c48c6641e9a320574e6fcbb7982719bf599fa08df9b8518a200b69054dc670f",
+    "silhouette": "Short loose curls frame tapered cheeks and a softened nasal bridge. Four brass bands encircle her reaching forearm above separated fingers.",
+    "rear": "The shoulder mantle closes across the back of the neck. Thin overlapping panels end at different heights beneath the bound sash, clear of the suspended satchel.",
+    "views": {
+      "study": "1d306f784134a50ebf0ae67fb99216921c427599fe112be3b60d1916472d96bd",
+      "side": "df603ec3502442a50d26a959374765c64c8873877b5d98b65f0b5c78d51a2459",
+      "rear": "aae4a502a8a021283c79ba3c58452e926b9f488e893214884267f4793861c66d",
+      "combat": "c391744a85b02e2904bbce040bf0faacede5806ad5104ab03e8535e0d9f31b10"
+    },
+    "sheetSha256": "8b9fe761724db3766659e8bfec9b0a3245421dbe07898cb594f3be21d13edd38"
+  },
+  "cast/fenn_vargo_counter_of_teeth": {
+    "sha256": "cde8fa264629153bd7fcd4a835447939e272a677aac044d9843fa170cd30127d",
+    "portrait": "site/model-catalog/portraits/cast-fenn_vargo_counter_of_teeth.webp",
+    "portraitSha256": "4422cb385f46501a54ded0172a08b3e87ee7848b37bd59854a23e944323997ff",
+    "silhouette": "A shaved provisioner in a split wool coat. Eleven numbered teeth hang from a brass ring at his sternum. The sealed black ration hangs opposite his coil of rope.",
+    "rear": "Two scalloped layers fall across the shoulder blades. The waist belt disappears under the tied hemp, while repaired panels and frayed edges follow the step.",
+    "views": {
+      "study": "9c3c48376f3dad2cdced4d549133feb5535dce88af399b78b2065d140fdaa783",
+      "side": "b1b32bef6cf6ed5fb985f525deb29a32d062e47f07f752d271dce971ed3a5366",
+      "rear": "553522fcf76e35cef3dd9d76ad29a9cafd3e729f098fb18a0a8326a28d72fd72",
+      "combat": "93ec24ef60ac42fa2defe291e319b976724fc23c8f3d30e0d65144408a6201a5"
+    },
+    "sheetSha256": "6e2985b556cded0d53dbbe4145456a1bff3c04470f2587e84f898f6f659d8f0c"
   }
 }

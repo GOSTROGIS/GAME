@@ -394,6 +394,16 @@ test('the eight recovered Order beasts and their keepers can face each other fro
   }
 });
 
+test('the six League witnesses keep the same growth rules across their different callings',()=>{
+  const ids=['sister_calve_unlit_hospice', 'tor_vannic_defector_of_dawn', 'nima_sorn_keeper_of_one_shadow', 'oren_lusk_last_calendarer', 'mira_drel_bearer_of_margin_four', 'fenn_vargo_counter_of_teeth'];
+  for(const id of ids){
+    assert.equal(legacyProfiles[id].name,EXPANSION_CHARACTERS.find(person=>person.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,'Hearthmere');
+  }
+  checkOpponentPresets(ids);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

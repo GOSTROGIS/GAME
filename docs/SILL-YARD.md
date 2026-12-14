@@ -2050,6 +2050,56 @@ Ansa Fan tied the mended petition beneath the oldest ribbon on the great pearl h
 
 The sealed notes swing forward as the horns dip. Step across the charge before the pearl rolls. Contact falls on frame 51 at 24 fps.
 
+## The seventh name
+
+### Sister Calve
+
+[Strike](animation/sister-calve-unlit-hospice.gif) · [Four views](../site/model-catalog/views/cast-sister_calve_unlit_hospice.webp) · [Face study](sister-calve-unlit-hospice-face.jpg)
+
+At the Unlit Hospice, Calve weighed the petition against a strip of dressing. The two pans balanced until the paper began to breathe. She made a bed for the messenger and kept the petition under observation.
+
+Watch the pans rise. Slip inside the swing as the brass case comes down. Contact falls on frame 45 at 24 fps.
+
+### Tor Vannic
+
+[Strike](animation/tor-vannic-defector-of-dawn.gif) · [Four views](../site/model-catalog/views/cast-tor_vannic_defector_of_dawn.webp) · [Face study](tor-vannic-defector-of-dawn-face.jpg)
+
+Tor fitted a shutter to the hospice window. Each morning he tested the hinge before letting in the light. Once, a flock of migrating birds appeared in the glass. He kept the shutter closed for a week.
+
+The shutters open behind his shoulders. Leave the line of dawn as he turns his wrist. Contact falls on frame 49 at 24 fps.
+
+### Nima Sorn
+
+[Strike](animation/nima-sorn-keeper-of-one-shadow.gif) · [Four views](../site/model-catalog/views/cast-nima_sorn_keeper_of_one_shadow.webp) · [Face study](nima-sorn-keeper-of-one-shadow-face.jpg)
+
+Nima rolled the shade cart up to the darkened window. At noon the single shadow pinned beneath it reached past the glass and pointed down the procession road. She knew the shape of that little hand.
+
+Watch the brass pointer wind back. Circle away before the gauge swings forward. Contact falls on frame 50 at 24 fps.
+
+### Oren Lusk
+
+[Strike](animation/oren-lusk-last-calendarer.gif) · [Four views](../site/model-catalog/views/cast-oren_lusk_last_calendarer.webp) · [Face study](oren-lusk-last-calendarer-face.jpg)
+
+Oren checked the shadow against three village calendars. All three showed the same afternoon. Outside the hospice a bell spoke his name in the voice of Halix, and one leaf turned.
+
+Oren checks the middle dial. Step aside as the loose pages snap together. Contact falls on frame 51 at 24 fps.
+
+### Mira Drel
+
+[Strike](animation/mira-drel-bearer-of-margin-four.gif) · [Four views](../site/model-catalog/views/cast-mira_drel_bearer_of_margin_four.webp) · [Face study](mira-drel-bearer-of-margin-four-face.jpg)
+
+Mira held the blank leaf to the wound on her arm. Four lines appeared, with space below for a vote. She looked for the initials of her ancestors until the light went out.
+
+Mira draws her bracer to her chest. Pass her open hand as the fourth band turns. Contact falls on frame 54 at 24 fps.
+
+### Fenn Vargo
+
+[Strike](animation/fenn-vargo-counter-of-teeth.gif) · [Four views](../site/model-catalog/views/cast-fenn_vargo_counter_of_teeth.webp) · [Face study](fenn-vargo-counter-of-teeth-face.jpg)
+
+At the crossing Fenn laid out six rations. The Maw counted seven names. On the wrapper of his own portion he found the careful handwriting of a child he almost remembered.
+
+When the counters flare, step out before he names the eleventh ration. Contact falls on frame 47 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
