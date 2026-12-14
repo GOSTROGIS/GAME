@@ -1,0 +1,20 @@
+{
+  "sha256": "d3bd02e5c4bb34de07dc62f4115e7001cc01438ec3c8a75e0f02c56d9e722db4",
+  "joint": "Antler1",
+  "bones": 24,
+  "meshes": 4,
+  "animationClips": 6,
+  "sampledVertices": 7347,
+  "movedVertices": 1063,
+  "peakTravelInModelDiagonals": 0.0713395500705083,
+  "changedPixels": 814,
+  "modelPixels": 5668,
+  "stats": {
+    "Attack": 5880,
+    "Hit": 5852,
+    "Idle": 4355,
+    "Move": 6821,
+    "Victory": 5335,
+    "Yield": 6568
+  }
+}
