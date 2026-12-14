@@ -1,0 +1,20 @@
+{
+  "sha256": "2e9d5e2dcdc7e6c73fe38b8a599f353baa6420b6827981ca31133c1e2e45a3ca",
+  "joint": "Mallet",
+  "bones": 26,
+  "meshes": 27,
+  "animationClips": 6,
+  "sampledVertices": 70168,
+  "movedVertices": 3100,
+  "peakTravelInModelDiagonals": 0.02570611075988853,
+  "changedPixels": 387,
+  "modelPixels": 8785,
+  "stats": {
+    "Attack": 8611,
+    "Hit": 9279,
+    "Idle": 5872,
+    "Move": 9248,
+    "Victory": 6697,
+    "Yield": 8326
+  }
+}

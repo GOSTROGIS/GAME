@@ -1,0 +1,20 @@
+{
+  "sha256": "e04da63f6844bda56aeaf976ca5e81d069dba3647a1217c62bc245f705698f42",
+  "joint": "Paddle",
+  "bones": 48,
+  "meshes": 25,
+  "animationClips": 6,
+  "sampledVertices": 72734,
+  "movedVertices": 2058,
+  "peakTravelInModelDiagonals": 0.01606038230841782,
+  "changedPixels": 515,
+  "modelPixels": 9200,
+  "stats": {
+    "Attack": 10750,
+    "Hit": 9305,
+    "Idle": 7946,
+    "Move": 10436,
+    "Victory": 9833,
+    "Yield": 9942
+  }
+}
