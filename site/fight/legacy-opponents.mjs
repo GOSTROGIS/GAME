@@ -860,6 +860,43 @@ export const legacyProfiles={
     move:[67,2.418,0,2.396,'Slip past the swinging purse when the heel of the loaf rises above her shoulder.',{radius:0.702,engage:1.716,centers:[[-0.073,1.716]]}],
     recovery:1.677
   },
+  burnie_vell:{
+    group:'register',catalog:'register',register:'chain_divers',name:'Burnie Vell',region:'Anchor Field',
+    opponentTraining:{vigor:3,endurance:2,strength:3,dexterity:1,focus:1},
+    move:[48,2.81,0,1.955,'The cook draws his ladle past his shoulder. Step outside the fan of boiling broth.',.8],
+    recovery:1.26
+  },
+  amon_pleat:{
+    group:'register',catalog:'register',register:'cinder_vigil',name:'Amon Pleat',region:'Smothered Kiln',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:4,resolve:1,focus:1},
+    move:[49,2.124,0,2.081,'The tattooed hand closes as the card crosses his chest. Leave the line when his fingers spread.',.58],
+    recovery:1.23
+  },
+  altan_beech:{
+    group:'register',catalog:'register',register:'noon_exiles',name:'Altan Beech',region:'White Meridian',
+    grazes:[[31,.26],[39,.33]],
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:4},
+    move:[47,2.72,0,2.14,'Step across the toll line before the last branch rises.',{radius:0.457,engage:1.878,centers:[[0,1.493],[0,1.878],[0,2.263]]}],
+    recovery:1.33
+  },
+  jonquil_berrin:{
+    group:'register',catalog:'register',register:'root_choir',name:'Jonquil Berrin',region:'Hearthmere Underways',
+    opponentTraining:{vigor:2,endurance:2,dexterity:1,resolve:2,focus:3},
+    move:[50,1.649,0,2.372,'Count the six voices before the tree bows down.',.411],
+    recovery:1.23
+  },
+  selda_ditch:{
+    group:'register',catalog:'register',register:'mile_widows',name:'Selda Ditch',region:'The Graven Road',
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:3,focus:3},
+    move:[48,2.47,0,2.145,'Selda calls a name over the tureen. Pass the broken rim before the steam answers.',.56],
+    recovery:1.29
+  },
+  gwen_skerry:{
+    group:'register',catalog:'register',register:'drowned_pilots',name:'Gwen Skerry',region:'Gloamharbor',
+    opponentTraining:{endurance:3,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[69,2.400,0,2.191,'Count the four rows. When the last slides across, slip behind the hanging bell.',{radius:0.637,engage:1.763,centers:[[-0.346,1.763]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

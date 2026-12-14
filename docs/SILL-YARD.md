@@ -3718,6 +3718,56 @@ The court counts every crumb against the baker’s family. Bel sweeps the table 
 
 Slip past the swinging purse when the heel of the loaf rises above her shoulder. Contact falls on frame 67 at 24 fps.
 
+## The last place at the table
+
+### Burnie Vell
+
+[Strike](animation/burnie-vell.gif) · [Four views](../site/model-catalog/views/register-burnie_vell.webp) · [Face study](burnie-vell-face.jpg)
+
+Burnie wrapped the soup bones in a clean cloth before he put them in the captain’s strongbox. When she dropped it over the rail the crew could still smell supper.
+
+The cook draws his ladle past his shoulder. Step outside the fan of boiling broth. Contact falls on frame 48 at 24 fps.
+
+### Amon Pleat
+
+[Strike](animation/amon-pleat.gif) · [Four views](../site/model-catalog/views/register-amon_pleat.webp) · [Face study](amon-pleat-face.jpg)
+
+Amon knows which terrace the sheep grazed by the wool caught in his cards. Today the fleece smells of pipe ash and pears. He folds it into a pillow for the widow at the gate.
+
+The tattooed hand closes as the card crosses his chest. Leave the line when his fingers spread. Contact falls on frame 49 at 24 fps.
+
+### Altan Beech
+
+[Strike](animation/altan-beech.gif) · [Four views](../site/model-catalog/views/register-altan_beech.webp) · [Face study](altan-beech-face.jpg)
+
+Altan lets a shadow through the stripe for free if it can name its first tree. One morning his own shadow said beech and crossed before him.
+
+Step across the toll line before the last branch rises. Contact falls on frame 47 at 24 fps.
+
+### Jonquil Berrin
+
+[Strike](animation/jonquil-berrin.gif) · [Four views](../site/model-catalog/views/register-jonquil_berrin.webp) · [Face study](jonquil-berrin-face.jpg)
+
+Jonquil bound the talking pear to a thorn with a strip of linen from her wrist. Six voices asked for water. She carried six cups out to the orchard.
+
+Count the six voices before the tree bows down. Contact falls on frame 50 at 24 fps.
+
+### Selda Ditch
+
+[Strike](animation/selda-ditch.gif) · [Four views](../site/model-catalog/views/register-selda_ditch.webp) · [Face study](selda-ditch-face.jpg)
+
+Selda calls out the names of the empty seats as she fills the bowls. A voice under the floorboards answered to the last name. She slid the chipped tureen beneath the table.
+
+Selda calls a name over the tureen. Pass the broken rim before the steam answers. Contact falls on frame 48 at 24 fps.
+
+### Gwen Skerry
+
+[Strike](animation/gwen-skerry.gif) · [Four views](../site/model-catalog/views/register-gwen_skerry.webp) · [Face study](gwen-skerry-face.jpg)
+
+Gwen lets one pearl slip from her belt when a child needs another night ashore. She keeps the count with her thumb until the lights along the quay go out.
+
+Count the four rows. When the last slides across, slip behind the hanging bell. Contact falls on frame 69 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

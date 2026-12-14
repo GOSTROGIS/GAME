@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['burnie_vell', {
+    house: 'chain_divers',
+    alt: "Burnie steadies his steaming copper pot in the anchor field, a long ladle held high over a patchwork apron.",
+  }],
+  ['amon_pleat', {
+    house: 'cinder_vigil',
+    alt: "Amon Pleat raises a striped palm above a ram fleece and carries a carding brush full of grave wool.",
+  }],
+  ['altan_beech', {
+    house: 'noon_exiles',
+    alt: "Altan raises a sundial on a striped pole, yellow eyes shining from beneath his immense flat hat.",
+  }],
+  ['jonquil_berrin', {
+    house: 'root_choir',
+    alt: "Jonquil cradles a thorn tree bearing six golden singing pears beneath the vaults of Hearthmere.",
+  }],
+  ['selda_ditch', {
+    house: 'mile_widows',
+    alt: "Selda Ditch carries a chipped blue and white tureen, ringing a bronze bell above her mourning skirts.",
+  }],
+  ['gwen_skerry', {
+    house: 'drowned_pilots',
+    alt: "Gwen Skerry holds a pearl aside from the counters at her waist as lanterns light the harbour behind her.",
+  }],
   ['matty_wickes', {
     house: 'fen_post',
     alt: "Three drops hang above the blue cup Matty Wickes holds in the marsh. Letters fill his pockets below a basket of four burning lamps.",

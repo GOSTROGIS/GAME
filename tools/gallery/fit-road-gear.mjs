@@ -58,6 +58,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  amon_pleat:{Head:[-.0004,.4094,.3427]},
+  altan_beech:{Head:[.0022,.4322,-.0177]},
   len_hodges:{Head:[-.0091,.3619,.309]},
   bolette_venn:{Head:[-.002,.2748,.245]},
   willow_quay:{Head:[.0003,.0095,.3281]},

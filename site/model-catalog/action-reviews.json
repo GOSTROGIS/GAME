@@ -7166,5 +7166,89 @@
       "combat": "dcbebb17678fd2d57fb04e7caff300d1cc12abce83a58c1405b205297766b00f"
     },
     "sheetSha256": "c96ff6d8861dbaecf8b01d166799ead6fe269514a54758438284236dec6ddf41"
+  },
+  "register/burnie_vell": {
+    "sha256": "e4e3afdc63b069690562795e06c3301f7467afd2334557f6a524c38ff63fa2d0",
+    "portrait": "site/factions/chain_divers/burnie_vell.png",
+    "portraitSha256": "ee4fc74710eab3f92495f6a46acf52d2af99367caf78739d0df1aa402ed94718",
+    "silhouette": "A red watch cap over a hooked nose and a horseshoe moustache. The cook braces a copper stockpot against his hip and flicks five drops of broth from the hooked ladle.",
+    "rear": "Two leather straps cross at a brass ring. A trailing chain hangs over the dark jersey, while the copper pot handles rock on their own pivots.",
+    "views": {
+      "study": "c1da47445d0ec65d83f83445dee65c25da09c2eeda249cab23ee939b675a3955",
+      "side": "3cd66f2826841d429b38420f5e82377c14b9bf30d0061b65dfac19d4f7dd7702",
+      "rear": "896f98b531ff1ddc81a2f30c51a7883d583dde94580280abc6b76540bb1ec3ca",
+      "combat": "78d6782be88a9d30514674becba83207940fe4faf42cedbe46bd92a9d6a6f44d"
+    },
+    "sheetSha256": "c34bcc1937d8a09f76b895271b138b7f99a958ea6b535af092e8bc0e3f693a8f"
+  },
+  "register/amon_pleat": {
+    "sha256": "752f080d92eed036b6781d62c48b1bee081258ee88488ab581b91cc0700dd8e6",
+    "portrait": "site/factions/cinder_vigil/amon_pleat.png",
+    "portraitSha256": "ca864d1928d153cebe1b264e14af3995cd50d2059a96436f230a790796315bc4",
+    "silhouette": "Twin black bars cross each palm. A fleece hangs off one shoulder beneath a curling horn and the carder gathers the wool around a dark face.",
+    "rear": "Spiralling locks run the length of the mantle. A split coat falls to the bound calves with burnt orange lining, copper fastenings and cross stitches.",
+    "views": {
+      "study": "df77527d6e5543dae548b02ec60f6dd9b632323f9fb3b5f2db6b463a0a83abfd",
+      "side": "4cc172d755e072d9484ea7bb13f719432c600ccfe64121035ce1196ecf479de4",
+      "rear": "c47e5f00acf8b9d3424b347c133f2624ce793c0e2c0204f0e93fd1ae8555c0db",
+      "combat": "175fc3d61ad28da6b383fbca56eb03d3daaccc50cc9859ebc97823bd03ba8b80"
+    },
+    "sheetSha256": "95779f3df758bab782bb5ab8f19ad6550bf44a7ef93d29fa376757b746c91eb4"
+  },
+  "register/altan_beech": {
+    "sha256": "358b16c2a95a1dc2093f7cd27ecafc21241d67dbc1dbfc32fa81094ad600c413",
+    "portrait": "site/factions/noon_exiles/altan_beech.png",
+    "portraitSha256": "c560ca19f2741df9555be7b6b941955242ed5cc1ab89c71977bc07f590babb61",
+    "silhouette": "Unblinking yellow eyes beneath a broad level brim. His shadow sprouts the first tree.",
+    "rear": "An exile’s missing road runs down the spine as a procession of noon marks.",
+    "views": {
+      "study": "7a25ba9492318134f1d0a6e1822d4b3d510f1a20b53ec9fda41ec6944e3b89ae",
+      "side": "d345b83ebbbe24edbdfd23f3129ad70b50e35c6355e99f3085f943b430719007",
+      "rear": "053f395d80b2959636b2a708529ae9a91af2a58cb5c89940b26bac2574de54f9",
+      "combat": "aa9431e99ee713e4dcc6d78da2caedc56a4d854f046d9ab397c35c303880dd7e"
+    },
+    "sheetSha256": "d80baf05dbd4e2af10c5d4be01fcc2df5d41e4081d9e03eac2f00ecf6e4b41d9"
+  },
+  "register/jonquil_berrin": {
+    "sha256": "3f3c8c352e6a23858e9648612c1f58d5e09054e8b9f41f9bebae72a8bea23551",
+    "portrait": "site/factions/root_choir/jonquil_berrin.png",
+    "portraitSha256": "e044a87128f964d6aaecb77b4a17ca4d3ade3c166b129d1a93c03c4b184025e3",
+    "silhouette": "Both bound wrists support the root ball. Six mouths open in succession and sing together as the sapling bows forward.",
+    "rear": "A tied kit of living grafts rests on the green overskirt. Separate walking panels clear both shoes, with a free embroidered apron and trailing linen ties.",
+    "views": {
+      "study": "416fdc45189fa60ba2495215b9fc5d4b6b71174caddd780ccf886d8a0ad592e1",
+      "side": "f77f71a5f745cb2567d1064497042c78c28538066c4b57cbce3c9f6210ff19ca",
+      "rear": "07ee9cad8bbf76c577769ea1c76ca0a77e41eaed0f8c8a77a47f73542e90e03e",
+      "combat": "2d09028b1a8b6d61f34b52fee54609e99a9dee0365b0a63a192b0fca2f02041f"
+    },
+    "sheetSha256": "6c478b836ca8f1d08d513c49c72db87f0d6691556c87d7aee09d05661afec962"
+  },
+  "register/selda_ditch": {
+    "sha256": "25ccfc17804ad95ede41c8240613f951154af708b2700cbfd8e30b2dfc45e20e",
+    "portrait": "site/factions/mile_widows/selda_ditch.png",
+    "portraitSha256": "2eac7fcc4bb1e08e69734822f524ed74397be7fce5376b3532bb36f36a478745",
+    "silhouette": "Selda rings for the missing diners and calls into a chipped tureen. A face gathers in the steam over the cobalt flowers and leaps from the broken edge.",
+    "rear": "The starched fan opens into thirty-three pleats around the pearl net. A ring of spoons, loose keys and a napkin follow the skirts.",
+    "views": {
+      "study": "0f6eaf1472bfe380a19f4e5d446404062f92aae25cacbb060e6b1a0fda5c6dab",
+      "side": "ee79a132c0221ea3965f690b9c84f8732c365d8b02a9f27620893f3d8a043bb1",
+      "rear": "ba18832ed26582225315a8ac9ead0c0e0c29082dbd8ec0e6a3d6ef650688b263",
+      "combat": "a3c59aa9cb319b5bb32be70c99d8d203217fd21f824caa9fbaf014fd0a2bd9a7"
+    },
+    "sheetSha256": "f3290705352e4d42b9b04181698bfa03ff88fbd6acf516e5f49a39c9c08dc5e1"
+  },
+  "register/gwen_skerry": {
+    "sha256": "abdf29083bbbf9ec0b2de3b41b6cd6c104f59ee22744bd8d1970b08eddbd0450",
+    "portrait": "site/factions/drowned_pilots/gwen_skerry.png",
+    "portraitSha256": "9cf57a9e53c87de6728dcbbcd6fb2dcececa21e9a264b8aab085b1f1e2f07273",
+    "silhouette": "A crooked grin, short wet curls and a broken length of rope ladder gripped above the brass tackle. Sixteen pearls slide along four independent rods. The seventeenth drops out of the pilot’s fingers after the count.",
+    "rear": "Paired hip nets and two small bells fall against parted oilskin tails. Ochre scarves cross above the back seam. Salt furrows and overlapping braid carry around the ladder.",
+    "views": {
+      "study": "9f4f619057a4a40724868ed8f174d20d2b6e7c1f0db808efc58d7c1609e58c5e",
+      "side": "dba1f503958e12df7c364db520d6cb3b233096914800b8a69cdbb2573165e730",
+      "rear": "798774939d1f513fedf3e8cc2cccf09a34836b6971fd256b9c1450944b518b3d",
+      "combat": "69ff328795235a4181c80d48f382a2fc5ffbca1b13bd599755146159661196aa"
+    },
+    "sheetSha256": "16cd34ec780f44d4b0394dfebea2c8188ba9fb05a6a21c59e782fee3dc857591"
   }
 }

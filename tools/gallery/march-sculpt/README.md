@@ -1974,3 +1974,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Pello March](../../../docs/animation/pello-march.gif) · `pellomarch.py` · Contact falls on frame 50 at 24 fps.
 * [Len Hodges](../../../docs/animation/len-hodges.gif) · `lenhodges.py` · Contact falls on frame 48 at 24 fps.
 * [Bel Crowfoot](../../../docs/animation/bel-crowfoot.gif) · `belcrowfoot.py` · Contact falls on frame 67 at 24 fps.
+
+### The last place at the table
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-last-place-at-the-table). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Burnie Vell](../../../docs/animation/burnie-vell.gif) · `burnievell.py` · Contact falls on frame 48 at 24 fps.
+* [Amon Pleat](../../../docs/animation/amon-pleat.gif) · `amonpleat.py` · Contact falls on frame 49 at 24 fps.
+* [Altan Beech](../../../docs/animation/altan-beech.gif) · `altanbeech.py` · Contact falls on frame 47 at 24 fps.
+* [Jonquil Berrin](../../../docs/animation/jonquil-berrin.gif) · `jonquilberrin.py` · Contact falls on frame 50 at 24 fps.
+* [Selda Ditch](../../../docs/animation/selda-ditch.gif) · `seldaditch.py` · Contact falls on frame 48 at 24 fps.
+* [Gwen Skerry](../../../docs/animation/gwen-skerry.gif) · `gwenskerry.py` · Contact falls on frame 69 at 24 fps.

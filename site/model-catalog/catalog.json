@@ -1,5 +1,5 @@
 {
-  "revision": "f6542d979f76851164d5af8878ca5ff13f2a45b5",
+  "revision": "4a911d26a40180659dd7ab1e1387df417731d7af",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -8095,6 +8095,72 @@
       "studio": {
         "commit": "f6542d979f76851164d5af8878ca5ff13f2a45b5",
         "timestamp": 1797234053
+      }
+    },
+    "register/burnie_vell": {
+      "model": "work/actor-drafts/register/burnie_vell/courtyard/model.glb",
+      "sha256": "e4e3afdc63b069690562795e06c3301f7467afd2334557f6a524c38ff63fa2d0",
+      "bytes": 10637852,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4a911d26a40180659dd7ab1e1387df417731d7af",
+        "timestamp": 1797234445
+      }
+    },
+    "register/amon_pleat": {
+      "model": "work/actor-drafts/register/amon_pleat/courtyard/model.glb",
+      "sha256": "752f080d92eed036b6781d62c48b1bee081258ee88488ab581b91cc0700dd8e6",
+      "bytes": 17050644,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4a911d26a40180659dd7ab1e1387df417731d7af",
+        "timestamp": 1797234445
+      }
+    },
+    "register/altan_beech": {
+      "model": "work/actor-drafts/register/altan_beech/courtyard/model.glb",
+      "sha256": "358b16c2a95a1dc2093f7cd27ecafc21241d67dbc1dbfc32fa81094ad600c413",
+      "bytes": 9011244,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4a911d26a40180659dd7ab1e1387df417731d7af",
+        "timestamp": 1797234445
+      }
+    },
+    "register/jonquil_berrin": {
+      "model": "work/actor-drafts/register/jonquil_berrin/courtyard/model.glb",
+      "sha256": "3f3c8c352e6a23858e9648612c1f58d5e09054e8b9f41f9bebae72a8bea23551",
+      "bytes": 8325552,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4a911d26a40180659dd7ab1e1387df417731d7af",
+        "timestamp": 1797234445
+      }
+    },
+    "register/selda_ditch": {
+      "model": "work/actor-drafts/register/selda_ditch/courtyard/model.glb",
+      "sha256": "25ccfc17804ad95ede41c8240613f951154af708b2700cbfd8e30b2dfc45e20e",
+      "bytes": 8864816,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4a911d26a40180659dd7ab1e1387df417731d7af",
+        "timestamp": 1797234445
+      }
+    },
+    "register/gwen_skerry": {
+      "model": "work/actor-drafts/register/gwen_skerry/courtyard/model.glb",
+      "sha256": "abdf29083bbbf9ec0b2de3b41b6cd6c104f59ee22744bd8d1970b08eddbd0450",
+      "bytes": 8208656,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "4a911d26a40180659dd7ab1e1387df417731d7af",
+        "timestamp": 1797234445
       }
     }
   }
