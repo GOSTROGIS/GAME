@@ -1,0 +1,20 @@
+{
+  "sha256": "54603e2f092c2b674c1d62aae0ac753f547aa2c5b9547882809421f3e340cc62",
+  "joint": "Tablet1",
+  "bones": 28,
+  "meshes": 8,
+  "animationClips": 6,
+  "sampledVertices": 27207,
+  "movedVertices": 1103,
+  "peakTravelInModelDiagonals": 0.018784371979025556,
+  "changedPixels": 209,
+  "modelPixels": 8203,
+  "stats": {
+    "Attack": 12820,
+    "Hit": 10990,
+    "Idle": 10621,
+    "Move": 9931,
+    "Victory": 11593,
+    "Yield": 10222
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "4f19644bf0f94cd880c29f61df846ec2af6a8d880d701444ca7106c1a0471e15",
+  "joint": "Baton",
+  "bones": 28,
+  "meshes": 9,
+  "animationClips": 6,
+  "sampledVertices": 38505,
+  "movedVertices": 815,
+  "peakTravelInModelDiagonals": 0.006222147689957873,
+  "changedPixels": 30,
+  "modelPixels": 3158,
+  "stats": {
+    "Attack": 3976,
+    "Hit": 3834,
+    "Idle": 3091,
+    "Move": 3732,
+    "Victory": 3908,
+    "Yield": 3492
+  }
+}
