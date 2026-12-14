@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "tooth_rook": (132, 54, 97, 28, 114, 91),
+    "interval_thief": (120, 46, 88, 28, 112, 96),
+    "breathless_note": (132, 44, 114, 28, 117, 104),
+    "pause_inquisitor": (114, 46, 100, 30, 116, 84),
+    "mute_porter": (116, 48, 94, 26, 112, 76),
+    "clinker_page": (116, 42, 96, 32, 102, 91),
     "furnace_louse": (132, 54, 97, 28, 114, 91),
     "knot_leg_magus": (120, 46, 88, 28, 112, 96),
     "wicker_child": (119, 36, 116, 32, 127, 98),
@@ -639,6 +645,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "tooth_rook",
+    "breathless_note",
+    "pause_inquisitor",
+    "mute_porter",
+    "clinker_page",
     "furnace_louse",
     "knot_leg_magus",
     "wicker_child",
@@ -1207,6 +1218,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "interval_thief",
     "admiral_of_the_inland_tide",
     "cantor_oss",
     "stone_soprano",
@@ -1745,6 +1757,11 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "choirmaster_without_lungs":
             assert low > 0.01, (name, frame, low)
+        elif actor == "interval_thief":
+            assert low > 0.01, (name, frame, low)
+        elif actor == "breathless_note":
+            # This unvoiced musical mark hangs in the air.
+            assert 0.01 < low < 0.82, (name, frame, low)
         elif actor == "wicker_child":
             # This empty reed puppet skips above the mud, even at rest.
             assert 0.01 < low < 0.65, (name, frame, low)
@@ -1996,6 +2013,170 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "tooth_rook":
+
+        def beak_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Bite",
+            "Head",
+            "Jaw",
+            "Neck",
+            "Chest",
+            "Wing.1",
+            "Wing.-1",
+            "Tail",
+        } <= moving
+        for s in (-1, 1):
+            heel = beak_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(heel[:, 2, 3]) > 0.13 and np.ptp(heel[:, 1, 3]) > 0.39
+            if name == "Attack":
+                assert abs(heel - heel[0]).max() < 0.0001
+                quill = np.linalg.inv(beak_track(f"Wing.{s}")) @ beak_track(
+                    f"Quill.{s}"
+                )
+                assert np.ptp(quill[:, :3, 3], axis=0).max() < 0.0001
+                assert np.ptp(quill[:, :3, :3], axis=0).max() > 0.35
+        if name == "Attack":
+            bite = np.linalg.inv(beak_track("Chest")) @ beak_track("Bite")
+            assert np.linalg.norm(bite[29, :3, 3] - bite[49, :3, 3]) > 0.071
+
+    if actor == "interval_thief":
+
+        def thief(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Iris.1", "Iris.-1", "Bridge", "Rest"} | {
+            f"Arc.{s}.{h}" for s in (-1, 1) for h in (-1, 1)
+        } <= moving
+        separation = thief("Orbit.1")[:, :3, 3] - thief("Orbit.-1")[:, :3, 3]
+        assert np.max(abs(np.linalg.norm(separation, axis=1) - 1.374)) < 0.0001
+        if name == "Attack":
+            rest = thief("Rest")[:, :3, 3]
+            assert (
+                rest[:, 1].argmin() == 48
+                and np.linalg.norm(rest[48] - [0, -2.197, 1.046]) < 0.001
+            )
+    if actor == "breathless_note":
+
+        def decay(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert (
+            np.ptp(
+                (np.linalg.inv(decay("Curl")) @ decay("Tip"))[:, :3, 3], axis=0
+            ).max()
+            < 0.0001
+        )
+        if name == "Attack":
+            tip = decay("Echo.0")
+            assert np.ptp(tip[:, 1, 3]) > 1.51
+            arrival = []
+            for i in range(9):
+                y = decay(f"Echo.{i}")[:, 1, 3] - decay("Root")[:, 1, 3]
+                arrival.append(np.flatnonzero(y < -0.39)[0])
+            assert arrival[-1] - arrival[0] >= 7
+            assert np.allclose(tip[49, :3, 3], [0.095, -1.703, 0.957], atol=0.001)
+
+    if actor == "pause_inquisitor":
+
+        def margin(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in (
+            "Head",
+            "Pause",
+            "Half.1",
+            "Half.-1",
+            "Digits.1",
+            "Digits.-1",
+            "Cord",
+            "Hand.1",
+            "Hand.-1",
+        ):
+            assert n in moving, n
+        for s in (-1, 1):
+            foot = margin(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.089
+            else:
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            for sign in (-1, 1):
+                local = np.linalg.inv(margin("Pause")) @ margin(f"Half.{sign}")
+                assert abs(local[51, :3, :3] - local[0, :3, :3]).max() > 0.65
+            touch = margin("Pause")[:, 1, 3]
+            print("Intervening Mark", touch.argmin(), touch.min())
+            assert touch.argmin() == 51 and touch[51] < -1.47
+    if actor == "mute_porter":
+
+        def porter_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Veil", "Door", "Corridor.0", "Husk.1", "Rag.1"} <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(porter_track(parent)) @ porter_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            foot = porter_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 0]) - 0.192) < 0.001
+                assert 0.093 < np.ptp(foot[:, 2]) < 0.095
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        pinned("Head", "Veil")
+        pinned("Chest", "Door")
+        for s in [-1, 1]:
+            for i in range(5):
+                pinned(f"Hand.{s}", f"Finger.{s}.{i}")
+        if name == "Attack":
+            for i in range(4):
+                track = porter_track(f"Corridor.{i}")
+                assert (
+                    np.linalg.norm(
+                        track[50, :3, 3] - [0, -1.463 + i * 0.213, 0.908 + 0.047 * i]
+                    )
+                    < 0.0001
+                )
+                assert np.linalg.norm(track[7 + 5 * i, :3, 0]) < 0.01
+                assert np.linalg.norm(track[14 + 5 * i, :3, 0]) > 0.99
+
+    if actor == "clinker_page":
+
+        def absent(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            for a, b in [("Hand", "Shaft"), ("Shaft", "Grip")]:
+                assert (
+                    np.ptp(
+                        np.linalg.inv(absent(f"{a}.{s}")) @ absent(f"{b}.{s}"), axis=0
+                    ).max()
+                    < 0.0001
+                )
+            assert absent(f"Grip.{s}")[:, 2, 3].min() > 0.022
+            if name == "Move":
+                assert np.ptp(absent(f"Foot.{s}")[:, 2, 3]) > 0.127
+            if name == "Attack":
+                assert np.ptp(absent(f"Foot.{s}"), axis=0).max() < 0.0001
+        size = np.linalg.norm(absent("Shadow")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert (
+                np.linalg.norm(absent("Grip.1")[52, :3, 3] - [0, -2.091, 1.286]) < 0.001
+            )
+            assert size[16] > 1.21 and size[47] < 0.004
+            assert absent("Spur")[16, 2, 3] > absent("Head")[16, 2, 3] + 0.44
+            assert absent("Grip.1")[16, 2, 3] < 0.59
+        else:
+            assert size.max() < 0.004
+
     if actor == "furnace_louse":
 
         def heat_track(n):

@@ -2726,6 +2726,56 @@ At the far end a furnace louse tapped out the rhythm of a hundred marching feet 
 
 Heat runs down the tooth fins. Dodge the jaws on the final flare and close in during recoil. Contact falls on frame 49 at 24 fps.
 
+## A space in the music
+
+### Clinker Page
+
+[Strike](animation/clinker-page.gif) · [Four views](../site/model-catalog/views/bestiary-clinker_page.webp) · [Face study](clinker-page-face.jpg)
+
+A page came from Cinderward with a sentence glowing inside the visor. The last word had already cooled.
+
+Step aside as the shadow lowers its fork. Contact falls on frame 52 at 24 fps.
+
+### Mute Porter
+
+[Strike](animation/mute-porter.gif) · [Four views](../site/model-catalog/views/bestiary-mute_porter.webp) · [Face study](mute-porter-face.jpg)
+
+The Porter turned sideways to let the little suit through. A door of solid stone opened on a room of waiting singers.
+
+Cross the frame as the second doorway appears. Contact falls on frame 50 at 24 fps.
+
+### Pause Inquisitor
+
+[Strike](animation/pause-inquisitor.gif) · [Four views](../site/model-catalog/views/bestiary-pause_inquisitor.webp) · [Face study](pause-inquisitor-face.jpg)
+
+The Inquisitor read the glowing words and hung a mark of silence in the air. Every head bent to listen.
+
+Watch the gap between the palms. Step aside when the split mark rises and the fingers close. Contact falls on frame 51 at 24 fps.
+
+### Breathless Note
+
+[Strike](animation/breathless-note.gif) · [Four views](../site/model-catalog/views/bestiary-breathless_note.webp) · [Face study](breathless-note-face.jpg)
+
+A violet mouth took a breath. The last word of the message had survived as a single, shaking note.
+
+Leave the line of the glowing pearl as the gilt lips draw apart. Its trail comes back in reverse. Contact falls on frame 49 at 24 fps.
+
+### Interval Thief
+
+[Strike](animation/interval-thief.gif) · [Four views](../site/model-catalog/views/bestiary-interval_thief.webp) · [Face study](interval-thief-face.jpg)
+
+The Thief caught the note between two mouths and drew them apart. The room filled with a silence so long that candles burned down to their cups.
+
+Both mouths close at once. Escape the shrinking gap before the bright ring snaps shut. Contact falls on frame 48 at 24 fps.
+
+### Tooth Rook
+
+[Strike](animation/tooth-rook.gif) · [Four views](../site/model-catalog/views/bestiary-tooth_rook.webp) · [Face study](tooth-rook-face.jpg)
+
+At dawn a rook picked the cold word from the Page’s visor and carried it to the bone yard.
+
+Guard when the breast teeth part. Wait for the false bite to close. Contact falls on frame 49 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

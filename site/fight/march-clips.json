@@ -208,6 +208,17 @@
       "Yield": 30
     }
   },
+  "8e49776474c0928027d006fee290418001c42aabdefc5cf30efc5cf887a698a4": {
+    "key": "bestiary/breathless_note",
+    "frames": {
+      "Idle": 132,
+      "Move": 44,
+      "Attack": 114,
+      "Hit": 28,
+      "Victory": 117,
+      "Yield": 104
+    }
+  },
   "e8cc3687d18db06f773b2190ae9e00dc44ec61f553cc1ff95027f9e65522168e": {
     "key": "bestiary/brick_dust_borer",
     "frames": {
@@ -470,6 +481,17 @@
       "Hit": 15,
       "Victory": 50,
       "Yield": 38
+    }
+  },
+  "aa9848780420de09fe3ff1100d43f42096b545731b3d4c2f6c6eb017faa4e550": {
+    "key": "bestiary/clinker_page",
+    "frames": {
+      "Idle": 116,
+      "Move": 42,
+      "Attack": 96,
+      "Hit": 32,
+      "Victory": 102,
+      "Yield": 91
     }
   },
   "79e2b5fd81bb2bb03a26b567e20e2827cdc37474cb32a4de4e30ae873d6f8465": {
@@ -1055,6 +1077,17 @@
       "Yield": 88
     }
   },
+  "b39098be7f2862151647455e2cc97906854bd302b0c7d09a146348b9ff4a1834": {
+    "key": "bestiary/interval_thief",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "8a9d3f71eb9242e9671950582a416cee2efce9812eb2164b96448581b4c11666": {
     "key": "bestiary/ironroot_auroch",
     "frames": {
@@ -1396,6 +1429,17 @@
       "Yield": 54
     }
   },
+  "475a72f58f3997a710eecfcd5128657093bd6e5f75daa4030ce43f60b7f9bf29": {
+    "key": "bestiary/mute_porter",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "bcb31df04ec48f02a7af3edf4f53d167e27a8fae6b0ee2f94cbe108f5fadee86": {
     "key": "bestiary/nave_resonator",
     "frames": {
@@ -1548,6 +1592,17 @@
       "Hit": 22,
       "Victory": 82,
       "Yield": 66
+    }
+  },
+  "3ab03e4c6f8cee3d100fb12b2a700d4c06e0ad0a921620b3924d73a4f0510f4c": {
+    "key": "bestiary/pause_inquisitor",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "a08d6e361c778374e482909e7b272aae403acbb3a416fbeffad9e58f74219aaf": {
@@ -2505,6 +2560,17 @@
       "Hit": 15,
       "Victory": 48,
       "Yield": 44
+    }
+  },
+  "d91d81744724ae064ae76546f7def713d32ceddc819fd2c0281637661a59e88c": {
+    "key": "bestiary/tooth_rook",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "937533245a3bb8e5694e874ca363c215282cccaf1389c41ad758700dc74ada43": {

@@ -1,5 +1,5 @@
 {
-  "revision": "4dc67a29dc047ff6969ec5d296f54cf387f9591a",
+  "revision": "28bf54a041f7daa2223973e466582b076bcd4e12",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2455,14 +2455,14 @@
       }
     },
     "bestiary/clinker_page": {
-      "model": "work/actor-drafts/bestiary/clinker_page/clinker-page-authored.glb",
-      "sha256": "3c117e9cdcfb8a00019a68a56c97dbc0e082e585f3840718844f86187dbda0bb",
-      "bytes": 3552716,
+      "model": "work/actor-drafts/bestiary/clinker_page/courtyard/model.glb",
+      "sha256": "aa9848780420de09fe3ff1100d43f42096b545731b3d4c2f6c6eb017faa4e550",
+      "bytes": 5340264,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "28bf54a041f7daa2223973e466582b076bcd4e12",
+        "timestamp": 1797224502
       }
     },
     "bestiary/draft_taster": {
@@ -2543,25 +2543,25 @@
       }
     },
     "bestiary/mute_porter": {
-      "model": "work/actor-drafts/bestiary/mute_porter/mute-porter-rope.glb",
-      "sha256": "17f9268a3be62a63d452abf3dceedbc86fddd8942dd4c9eddb74d304ab7c88bd",
-      "bytes": 2305816,
+      "model": "work/actor-drafts/bestiary/mute_porter/courtyard/model.glb",
+      "sha256": "475a72f58f3997a710eecfcd5128657093bd6e5f75daa4030ce43f60b7f9bf29",
+      "bytes": 6898256,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "28bf54a041f7daa2223973e466582b076bcd4e12",
+        "timestamp": 1797224502
       }
     },
     "bestiary/pause_inquisitor": {
-      "model": "work/actor-drafts/bestiary/pause_inquisitor/pause-inquisitor-rope.glb",
-      "sha256": "635f39b0d073a8394775b4a5836f0f54a393f1bf66c126700c955794d71e7b61",
-      "bytes": 2115300,
+      "model": "work/actor-drafts/bestiary/pause_inquisitor/courtyard/model.glb",
+      "sha256": "3ab03e4c6f8cee3d100fb12b2a700d4c06e0ad0a921620b3924d73a4f0510f4c",
+      "bytes": 7556532,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "28bf54a041f7daa2223973e466582b076bcd4e12",
+        "timestamp": 1797224502
       }
     },
     "bestiary/comma_blade": {
@@ -2576,14 +2576,14 @@
       }
     },
     "bestiary/breathless_note": {
-      "model": "work/actor-drafts/bestiary/breathless_note/breathless-note-authored.glb",
-      "sha256": "11b34ee561796c834fc11c54bd240cc0ccfd76d803b3df6a1da7e9af34e675c9",
-      "bytes": 6374564,
+      "model": "work/actor-drafts/bestiary/breathless_note/courtyard/model.glb",
+      "sha256": "8e49776474c0928027d006fee290418001c42aabdefc5cf30efc5cf887a698a4",
+      "bytes": 4288096,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "28bf54a041f7daa2223973e466582b076bcd4e12",
+        "timestamp": 1797224502
       }
     },
     "bestiary/urn_moth": {
@@ -2598,14 +2598,14 @@
       }
     },
     "bestiary/interval_thief": {
-      "model": "work/actor-drafts/bestiary/interval_thief/interval-thief-authored.glb",
-      "sha256": "602f35acea66baed31f32a1e1e9312a30fe850f08d2d7e0386b61333e42a7565",
-      "bytes": 4640088,
+      "model": "work/actor-drafts/bestiary/interval_thief/courtyard/model.glb",
+      "sha256": "b39098be7f2862151647455e2cc97906854bd302b0c7d09a146348b9ff4a1834",
+      "bytes": 6290548,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796960754,
-        "commit": "d9f393e53f4f35e94b986ce3dfa238d5f911f8f5"
+        "commit": "28bf54a041f7daa2223973e466582b076bcd4e12",
+        "timestamp": 1797224502
       }
     },
     "bestiary/nave_resonator": {
@@ -2620,14 +2620,14 @@
       }
     },
     "bestiary/tooth_rook": {
-      "model": "work/actor-drafts/bestiary/tooth_rook/tooth-rook-authored.glb",
-      "sha256": "253f0e68608d31dae8e93144dde1f1734abb0cc876199787b4b550907ffa34e7",
-      "bytes": 5694700,
+      "model": "work/actor-drafts/bestiary/tooth_rook/courtyard/model.glb",
+      "sha256": "d91d81744724ae064ae76546f7def713d32ceddc819fd2c0281637661a59e88c",
+      "bytes": 13687952,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796961753,
-        "commit": "9cfa43fd7c881bddb9a6cbfccb2ac30e10d8bd9c"
+        "commit": "28bf54a041f7daa2223973e466582b076bcd4e12",
+        "timestamp": 1797224502
       }
     },
     "bestiary/heel_crab": {

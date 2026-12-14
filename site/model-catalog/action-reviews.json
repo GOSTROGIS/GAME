@@ -5500,5 +5500,89 @@
       "combat": "24762f83e11e64d6f096f500676b0c9f9cf1143b95ca3ff038c2a544ef50fddd"
     },
     "sheetSha256": "52c9ac6674d36ab119454ac0b3a6881c466c16faa52a3b53469369ff98214b37"
+  },
+  "bestiary/clinker_page": {
+    "sha256": "aa9848780420de09fe3ff1100d43f42096b545731b3d4c2f6c6eb017faa4e550",
+    "portrait": "assets/bestiary/forms/kilnforged/clinker-page-v6.png",
+    "portraitSha256": "b791748344be88cdce705dc36702f94014d3d1c24ef3d36b37fcb0cdc173ca78",
+    "silhouette": "Three coal cages hang from open chains below a ruff. A molten signature crosses the brick visor. An absent knight raises a fork before the smaller figure strikes.",
+    "rear": "Curved vertical irons enclose each brazier separately. Overlapping ribs and chain links leave open gaps all the way through.",
+    "views": {
+      "study": "9b6df7e40f4170ead8d21107ca66e056a09047f6cdbe708dac7ea7d1fba41827",
+      "side": "6256df423a656ca42691ea7650053f10beec2d7111a874e5d5fc9743c28363a1",
+      "rear": "89997a024569782039512ce058637c5051d02e0804c5dc359aee13a5c7f731e3",
+      "combat": "37cff69492fcbfe5d59a263ac0178626976ddcce79c34f2b7eb91eb04c1fe112"
+    },
+    "sheetSha256": "f28e02d96a6fb2215f7b6cc5c42b7239431f79a6a038b31f488cacae9a562d3f"
+  },
+  "bestiary/mute_porter": {
+    "sha256": "475a72f58f3997a710eecfcd5128657093bd6e5f75daa4030ce43f60b7f9bf29",
+    "portrait": "assets/bestiary/forms/hush-order/mute-porter-v1.png",
+    "portraitSha256": "4647d20a9cce4009aea6eaf3416db4688b56d6fd871a46b010caf5b6f0a1b37c",
+    "silhouette": "Braided hood, suspended bevelled doorway, two unequal pleading palms and a slack heel rope. Nested thresholds appear as the hands separate.",
+    "rear": "A side knot secures the empty hood. Bronze pins, chipped limestone and paired hangers keep the doorway readable from behind.",
+    "views": {
+      "study": "023d2cf7a19e3e4b9af4c99da7534fa01e37904e422a78ef4deb2465993a5a8f",
+      "side": "51d75f7a35a160d00ed18e2d4c3e04f5a17aedb44bf9a08ab4c4b2d27a7391cb",
+      "rear": "1ac7139adffd47b369e43af655a2dcb723dc94c9ead9e7744a6658b2cd6d8846",
+      "combat": "ef2d87744d1d4817495dd9b96b48e89572863323a74bbd56332d989f59501a08"
+    },
+    "sheetSha256": "d91a3ee373f8c80070d434474ba6737bb0e7066a45d8f924b71e6b670a4e812f"
+  },
+  "bestiary/pause_inquisitor": {
+    "sha256": "3ab03e4c6f8cee3d100fb12b2a700d4c06e0ad0a921620b3924d73a4f0510f4c",
+    "portrait": "assets/bestiary/forms/hush-order/pause-inquisitor-v1.png",
+    "portraitSha256": "df91ff831130b8689790ccffdcf191f58e6535b2a91bfdb41e80819b00feb9c1",
+    "silhouette": "Two raised palms occupy different depths inside a loop of twisted flax. A black stroke in two halves hinges into a pointed mark.",
+    "rear": "A dark hood is drawn under a braided binding. The rope bows back around the ink before it descends to the wrapped ankles.",
+    "views": {
+      "study": "3aca3db00b52e52e8bd937495f9eac1b99883d4ff91e3ac52d16124461651648",
+      "side": "8ea3cb504871ccb188d7eae9bdeab5edf218fc7853fde2d2dbef8808f753679d",
+      "rear": "0fe44400917c4b98a7ebc5e82e4fae76a6caeed1db775bf4b76130cd29f88f97",
+      "combat": "76daba344c4a33d64cfd9fb58b627f39ca31451a63fa7bd0783ce66fd4caff76"
+    },
+    "sheetSha256": "71b9b897628f6091f63fd585e2aaa1db994e0ee45a296357d2494ea46e53eea4"
+  },
+  "bestiary/breathless_note": {
+    "sha256": "8e49776474c0928027d006fee290418001c42aabdefc5cf30efc5cf887a698a4",
+    "portrait": "assets/bestiary/forms/echo-choir/breathless-note-v2.png",
+    "portraitSha256": "51d7d31f21db394cec12db03841cba9a4e8fa0bfd81536ea603a9d6dcd336280",
+    "silhouette": "A pair of gilt lips opens along the vertical axis of a broken violet note. Eight flecks trace the lead pearl on its way out and on the reverse path.",
+    "rear": "Unequal front and rear radii keep the smaller coils clear of the central loop in profile. Separate curled tips fold back above and below the mouth.",
+    "views": {
+      "study": "dd49f2a0e4f63612dd61b866643ebef33210bb573aa39d2f63462d482fe90338",
+      "side": "46d9303f2b8d8cfa921c422a1894c9e1c35a0ee359075a3f116164c135a57ec7",
+      "rear": "25a660078cc149e673aa5bd4e168b7b7d2db75ae62d1c67f44cf7b268b74d5e2",
+      "combat": "69af97b14515df4f3d364c76afd2e43626409834b93f3799062f8b891c37f032"
+    },
+    "sheetSha256": "e0fdeb198939c18747716e4e602fc9e0a4d586a89b061c2ff54a7e02727d94d8"
+  },
+  "bestiary/interval_thief": {
+    "sha256": "b39098be7f2862151647455e2cc97906854bd302b0c7d09a146348b9ff4a1834",
+    "portrait": "assets/bestiary/forms/echo-choir/interval-thief-v1.png",
+    "portraitSha256": "9f58f1f217eb1d7d73f30156bd7e394d2d64c593d8eaa944d131b7fa98c341c5",
+    "silhouette": "Two copper mouths open around inset pupils. Their centers remain a fixed distance apart as a smaller violet interval contracts between them.",
+    "rear": "The outer ribbons return behind the central bridge at alternating depths. Silver ends frame a twist of fine threads between the inner corners.",
+    "views": {
+      "study": "4ede3f562b2972e9207a6e19d87dadade4372dcd1c69cc02adf130b505f7a34b",
+      "side": "2513d9ca1ba0112ce4a33b583f63194a73fefff68d806ac022c508ab79f8b8a2",
+      "rear": "8b542a0282e676656ae4a9400a237193bb2157d31eaba908eca9199466475546",
+      "combat": "de812897045af7de879fc02adde929ddd03059b207f44b8ee653a2cb70343f29"
+    },
+    "sheetSha256": "af04bb17f2cbc1f05dc0f1042c0d8230a0a0119d9cd5570771eac48d01211241"
+  },
+  "bestiary/tooth_rook": {
+    "sha256": "d91d81744724ae064ae76546f7def713d32ceddc819fd2c0281637661a59e88c",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/tooth-rook-v1.png",
+    "portraitSha256": "dd7f50d320cc9b9c9f0156c7054661939db537e230355b96b4be282fd8c3f660",
+    "silhouette": "A gaping dental arch splits the full breast below a hooked beak. Two separate ranks of molars plant the feet.",
+    "rear": "The wings hinge outward at the elbow, carrying double fans of long canines behind the shoulder line. A third tail fan spreads below them.",
+    "views": {
+      "study": "42496678eb80f4bbc26c0cd2ce4bdb0a2fa263c270296736d89ce14af7941a3a",
+      "side": "ab2312fab48be2ddbaffc4fa57cf27a4e1d09a18a30df864b657bad6b5ee5ff2",
+      "rear": "981ca3acd004dc0e94bfa0c48ba7ec1c0a2792d7606ce46fdd14e6c6f4413015",
+      "combat": "757ac65f13cb08830db7ca6f3b99b3d36f67e3f014ec45940cbd0cf2c8330180"
+    },
+    "sheetSha256": "221bdaa75f32b27115c20307dd0b1d6890ce7a6e05144fd8480819d66bc7c93d"
   }
 }

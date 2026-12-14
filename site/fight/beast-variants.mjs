@@ -265,6 +265,9 @@ const warningMaterials = {
   'Basilica bronze': ['Violet core','Choir flame','Litany','Ink'],
   'Knuckle': ['Bone soot','Old ivory','Ossuary brass','Tarnish','Tooth tip','Silver down'],
   'Fire iron': ['Soot.001','Copper rim','Pit tooth','Ember gap','White heat','Carbon','Rust welt'],
+  'Silent nap': ['Gilded breath','Choir pearl','Undertone','Echostone'],
+  'Veil weave': ['Ink','Afterimage','Silence','Bronze lid'],
+  'Carrion enamel': ['Root dentin','Tarnished band','Suture','Black pulp','Crown stain'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],
@@ -425,7 +428,10 @@ function createCoat(model) {
     transform.setPosition(center.clone().setFromMatrixPosition(transform).sub(center));
     transform.multiplyScalar(1/scale);
     const dye = material => {
-      if (!material?.isMeshStandardMaterial || detail.test(material.name) ||
+      // The rook's entire wing and body are made of enamel. Its roots,
+      // sutures and stained crown are separate protected materials.
+      if (!material?.isMeshStandardMaterial ||
+          (detail.test(material.name) && material.name !== 'Carrion enamel') ||
           accent.test(material.name) || keep.has(material.name) ||
           (material.emissive.getHex() && !moonlitFur?.has(material.name)) || material.emissiveMap) return material;
       const clone = paint(material,uniforms,transform,jointMask(mesh,protect.get(material.name)));

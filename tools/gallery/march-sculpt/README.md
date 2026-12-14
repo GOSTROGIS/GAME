@@ -1674,3 +1674,14 @@ Check all five humanoid fittings with `check-road-gear.mjs`. Check the [regional
 * [Wicker Child](../../../docs/animation/wicker-child.gif) · `wickerchild.py` · Contact falls on frame 69 at 24 fps.
 * [Knot-Leg Magus](../../../docs/animation/knot-leg-magus.gif) · `knotlegmagus.py` · Contact falls on frame 48 at 24 fps.
 * [Furnace Louse](../../../docs/animation/furnace-louse.gif) · `furnacelouse.py` · Contact falls on frame 49 at 24 fps.
+
+### A space in the music
+
+Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Clinker Page](../../../docs/animation/clinker-page.gif) · `clinkerpage.py` · Contact falls on frame 52 at 24 fps.
+* [Mute Porter](../../../docs/animation/mute-porter.gif) · `muteporter.py` · Contact falls on frame 50 at 24 fps.
+* [Pause Inquisitor](../../../docs/animation/pause-inquisitor.gif) · `pauseinquisitor.py` · Contact falls on frame 51 at 24 fps.
+* [Breathless Note](../../../docs/animation/breathless-note.gif) · `breathlessnote.py` · Contact falls on frame 49 at 24 fps.
+* [Interval Thief](../../../docs/animation/interval-thief.gif) · `intervalthief.py` · Contact falls on frame 48 at 24 fps.
+* [Tooth Rook](../../../docs/animation/tooth-rook.gif) · `toothrook.py` · Contact falls on frame 49 at 24 fps.

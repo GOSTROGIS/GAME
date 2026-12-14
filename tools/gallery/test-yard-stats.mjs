@@ -558,6 +558,19 @@ test('five crossed roads lead to the furnace',()=>{
   assert.deepEqual(disciplines('furnace_louse'),['melee']);
 });
 
+test('the silent road opens to three voices at Hollow Abbey',()=>{
+  checkOpponentPresets(['clinker_page', 'mute_porter', 'pause_inquisitor']);
+  assert.equal(battleStats('breathless_note').anatomy.form,'wraith');
+  assert(hasBeastVariants('bestiary/breathless_note'));
+  assert.deepEqual(disciplines('breathless_note'),['melee', 'magic']);
+  assert.equal(battleStats('interval_thief').anatomy.form,'wraith');
+  assert(hasBeastVariants('bestiary/interval_thief'));
+  assert.deepEqual(disciplines('interval_thief'),['melee', 'magic']);
+  assert.equal(battleStats('tooth_rook').anatomy.form,'bird');
+  assert(hasBeastVariants('bestiary/tooth_rook'));
+  assert.deepEqual(disciplines('tooth_rook'),['melee', 'ranged']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

@@ -6370,6 +6370,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "clinker_page":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.181, 0.091, (0, -0.046, 1.171), 2.696),
+                    (1.431, 0.064, (0, -0.046, 1.171), 2.696),
+                    (3.14, 0.037, (0, -0.046, 1.171), 2.696),
+                    (-0.617, 0.141, (0, -0.046, 1.171), 2.696),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "mute_porter":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (0, 0, 1.065), 2.46),
+                    (1.571, 0.074, (0, 0, 1.065), 2.46),
+                    (3.14, 0.057, (0, 0, 1.065), 2.46),
+                    (-0.574, 0.115, (0, 0, 1.065), 2.46),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pause_inquisitor":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.055, 1.063), 2.389),
+                    (1.454, 0.047, (0, 0.19, 1.063), 2.46),
+                    (3.14, 0.037, (0, -0.055, 1.063), 2.389),
+                    (-0.46, 0.139, (0, -0.055, 1.063), 2.389),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "breathless_note":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.319, 0.091, (0.021, -0.021, 1.191), 2.836),
+                    (1.429, 0.171, (0.021, -0.021, 1.191), 2.836),
+                    (3.412, 0.137, (0.021, -0.021, 1.191), 2.836),
+                    (-0.546, 0.239, (0.021, -0.021, 1.191), 2.836),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "interval_thief":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 1.112))
+        c.data.ortho_scale = 3.154
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "tooth_rook":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.043, 0.968), 2.254),
+                    (1.422, 0.103, (0, -0.043, 0.968), 2.49),
+                    (3.14, 0.037, (0, -0.043, 0.968), 2.254),
+                    (-0.71, 0.199, (0, -0.043, 0.968), 2.254),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

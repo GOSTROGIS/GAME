@@ -16,6 +16,7 @@ const arms=(a,b)=>[pair(a),pair(b)];
 const rigging={
   // The Sweeper's two shoulder knots share the chest. A single brooch
   // fastens the left braid, while both waxed gloves carry their own cuffs.
+  pause_inquisitor:[['Chest'],pair('Hand#')],
   vow_sweeper:[['Chest'],pair('Hand#')],
   // The knots and listening shells swing independently over Nerin’s sleeves.
   nerin_quay_diver_missing_toll:[pair('Net#'),pair('Forearm#')],

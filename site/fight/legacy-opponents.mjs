@@ -1948,6 +1948,39 @@ export const legacyProfiles={
     move:[49,1.538,0,1.108,'Heat runs down the tooth fins. Dodge the jaws on the final flare and close in during recoil.',.58],
     recovery:1.23
   },
+  clinker_page:{
+    group:'bestiary',name:'Clinker Page',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:1,resolve:1,focus:1},
+    move:[52,2.286,0,2.365,'Step aside as the shadow lowers its fork.',.288],
+    recovery:1.26
+  },
+  mute_porter:{
+    group:'bestiary',name:'Mute Porter',region:'Hollow Abbey',
+    opponentTraining:{vigor:3,endurance:2,strength:3,resolve:2},
+    move:[50,1.47,0,2.132,'Cross the frame as the second doorway appears.',.411],
+    recovery:1.23
+  },
+  pause_inquisitor:{
+    group:'bestiary',name:'Pause Inquisitor',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[51,1.81,0,2.127,'Watch the gap between the palms. Step aside when the split mark rises and the fingers close.',.91],
+    recovery:1.12
+  },
+  breathless_note:{
+    group:'bestiary',name:'Breathless Note',region:'Hollow Abbey',
+    move:[49,2.321,0,2.100,'Leave the line of the glowing pearl as the gilt lips draw apart. Its trail comes back in reverse.',{radius:0.618,engage:1.703,centers:[[0.095,1.703]]}],
+    recovery:1.819
+  },
+  interval_thief:{
+    group:'bestiary',name:'Interval Thief',region:'Hollow Abbey',
+    move:[48,2.56,0,1.433,'Both mouths close at once. Escape the shrinking gap before the bright ring snaps shut.',.51],
+    recovery:.93
+  },
+  tooth_rook:{
+    group:'bestiary',name:'Tooth Rook',region:'Hollow Abbey',
+    move:[49,1.206,0,1.916,'Guard when the breast teeth part. Wait for the false bite to close.',.58],
+    recovery:1.23
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,
