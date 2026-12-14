@@ -106,6 +106,10 @@ const pairedStrikes={
   king_ash_without_country:{frames:[53,57],share:.27},
 };
 const markedStrikes={
+  drom_hesh_boundary_host:{
+    frames:[39,47,55,63],shares:[.18,.21,.24],radius:.475,
+    centers:[[-.29,1.872],[.29,1.872],[.29,2.291],[-.29,2.291]],
+  },
   bessa_vein_weather_bailiff:{
     frames:[39,48,57],shares:[.25,.30],radius:.53,
     centers:[[.377,2.172],[0,2.172],[-.377,2.172]],

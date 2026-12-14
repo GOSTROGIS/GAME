@@ -1,5 +1,5 @@
 {
-  "revision": "5a850dc5d23aead471f86f76cd88369f4c2f6fd8",
+  "revision": "31f55704e3c311f34bc396c4ea8b12f5f297d981",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1090,50 +1090,50 @@
       "candidatePortrait": true
     },
     "cast/ader_coil_deaf_bellwright": {
-      "model": "work/actor-drafts/cast/ader_coil_deaf_bellwright/landmark-torso-inset-rig.glb",
-      "sha256": "ab48a5e42c73b39d99fee0789ee57a6b4e8907f30c4c83abe13e7619c67a9928",
-      "bytes": 4474028,
+      "model": "work/actor-drafts/cast/ader_coil_deaf_bellwright/courtyard/model.glb",
+      "sha256": "acb1e4ed393ce17cb83ec243bdcb1e593729fee05c452649206d529b79fc6ad2",
+      "bytes": 7848996,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "31f55704e3c311f34bc396c4ea8b12f5f297d981",
+        "timestamp": 1797220489
       },
       "candidatePortrait": true
     },
     "cast/elian_brine_mirror_husband": {
-      "model": "work/actor-drafts/cast/elian_brine_mirror_husband/landmark-surface-rig.glb",
-      "sha256": "fcfa5f4ab6d094e8c0e7fa93478053bb8e5178b2d5198f7ee3abcabc973710fd",
-      "bytes": 5188356,
+      "model": "work/actor-drafts/cast/elian_brine_mirror_husband/courtyard/model.glb",
+      "sha256": "4411e69bb46caa1d8bc36416cba56e6cfc35426f9d1aad601793277c34c538be",
+      "bytes": 16851832,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "31f55704e3c311f34bc396c4ea8b12f5f297d981",
+        "timestamp": 1797220489
       },
       "candidatePortrait": true
     },
     "cast/latch_vey_counterfactual_lamplighter": {
-      "model": "work/actor-drafts/cast/latch_vey_counterfactual_lamplighter/landmark-distal-torso-inset-rig.glb",
-      "sha256": "dd0d9d37640f8cd71334b0ddb0b3a98e0cb62a556081bbdcb4d5a11313c1ffb8",
-      "bytes": 4510784,
+      "model": "work/actor-drafts/cast/latch_vey_counterfactual_lamplighter/courtyard/model.glb",
+      "sha256": "4e2bf0595cc98de7e1eb7f03a330fc781b871cf4c20b63b5df19c11d4c2febdc",
+      "bytes": 10671620,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "31f55704e3c311f34bc396c4ea8b12f5f297d981",
+        "timestamp": 1797220489
       },
       "candidatePortrait": true
     },
     "cast/leto_fain_custodian_unclaimed_symptoms": {
-      "model": "work/actor-drafts/cast/leto_fain_custodian_unclaimed_symptoms/landmark-surface-rig.glb",
-      "sha256": "a2ebca12feefd17f89ff4c99d3e88431759d9ef2517a0140411a95a00bce91a9",
-      "bytes": 4015164,
+      "model": "work/actor-drafts/cast/leto_fain_custodian_unclaimed_symptoms/courtyard/model.glb",
+      "sha256": "41783c7d4c4c30455b0054467b16438121f38efc0d949ca4d2b64011a5ee6d8c",
+      "bytes": 13920844,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "31f55704e3c311f34bc396c4ea8b12f5f297d981",
+        "timestamp": 1797220489
       },
       "candidatePortrait": true
     },
@@ -1150,26 +1150,26 @@
       "candidatePortrait": true
     },
     "cast/drom_hesh_boundary_host": {
-      "model": "work/actor-drafts/cast/drom_hesh_boundary_host/landmark-distal-torso-inset-rig.glb",
-      "sha256": "fe978687b73cde6b9c9f4ea49463476166da78941f5b3bf5ff9cdd0e1c2dd1f5",
-      "bytes": 5447912,
+      "model": "work/actor-drafts/cast/drom_hesh_boundary_host/courtyard/model.glb",
+      "sha256": "2b922b320383f648061b202fd5151478eca08eb54f70f09dee383636c571d044",
+      "bytes": 13528220,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "31f55704e3c311f34bc396c4ea8b12f5f297d981",
+        "timestamp": 1797220489
       },
       "candidatePortrait": true
     },
     "cast/sorel_vane_pilot_dry_anchors": {
-      "model": "work/actor-drafts/cast/sorel_vane_pilot_dry_anchors/landmark-torso-inset-rig.glb",
-      "sha256": "52cfcba131bbbb28c5fc09ceec117cfb02957f2fa4f62800ef8072a44046ac29",
-      "bytes": 4792860,
+      "model": "work/actor-drafts/cast/sorel_vane_pilot_dry_anchors/courtyard/model.glb",
+      "sha256": "9af87f060a52167887e027c76f25fcc797826fc634905787bdb88bd11454208f",
+      "bytes": 12885300,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "31f55704e3c311f34bc396c4ea8b12f5f297d981",
+        "timestamp": 1797220489
       },
       "candidatePortrait": true
     },

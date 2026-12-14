@@ -2551,6 +2551,17 @@
       "Yield": 56
     }
   },
+  "acb1e4ed393ce17cb83ec243bdcb1e593729fee05c452649206d529b79fc6ad2": {
+    "key": "cast/ader_coil_deaf_bellwright",
+    "frames": {
+      "Idle": 117,
+      "Move": 40,
+      "Attack": 102,
+      "Hit": 28,
+      "Victory": 143,
+      "Yield": 83
+    }
+  },
   "8013b03151d00eeea9c45dcb50793db8349079e679bd34c6c6a19a9d3e19ad3c": {
     "key": "cast/alda_rime",
     "frames": {
@@ -3079,6 +3090,17 @@
       "Yield": 60
     }
   },
+  "2b922b320383f648061b202fd5151478eca08eb54f70f09dee383636c571d044": {
+    "key": "cast/drom_hesh_boundary_host",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 106,
+      "Hit": 30,
+      "Victory": 114,
+      "Yield": 81
+    }
+  },
   "8d5dab4fccc71febaf7d5fbce4390ef7d319a6cc9cfd266c372c415f80a6783a": {
     "key": "cast/ebin_yoke",
     "frames": {
@@ -3121,6 +3143,17 @@
       "Hit": 24,
       "Victory": 104,
       "Yield": 84
+    }
+  },
+  "4411e69bb46caa1d8bc36416cba56e6cfc35426f9d1aad601793277c34c538be": {
+    "key": "cast/elian_brine_mirror_husband",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "147637c414cf9cdb85c576dd409763c1656b80063ec5f7c3442b566980d3a659": {
@@ -3750,6 +3783,17 @@
       "Yield": 54
     }
   },
+  "4e2bf0595cc98de7e1eb7f03a330fc781b871cf4c20b63b5df19c11d4c2febdc": {
+    "key": "cast/latch_vey_counterfactual_lamplighter",
+    "frames": {
+      "Idle": 116,
+      "Move": 44,
+      "Attack": 86,
+      "Hit": 26,
+      "Victory": 122,
+      "Yield": 96
+    }
+  },
   "f8f1d70b311586141f291ba8238468c5348f5beefdf45f88e841bdaff1c7c24f": {
     "key": "cast/leda_pike",
     "frames": {
@@ -3759,6 +3803,17 @@
       "Hit": 16,
       "Victory": 56,
       "Yield": 42
+    }
+  },
+  "41783c7d4c4c30455b0054467b16438121f38efc0d949ca4d2b64011a5ee6d8c": {
+    "key": "cast/leto_fain_custodian_unclaimed_symptoms",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "31d54a4b377946f73e936d4217c83a275141a2f4631a15b0903feb0ac050e21a": {
@@ -4716,6 +4771,17 @@
       "Hit": 23,
       "Victory": 89,
       "Yield": 67
+    }
+  },
+  "9af87f060a52167887e027c76f25fcc797826fc634905787bdb88bd11454208f": {
+    "key": "cast/sorel_vane_pilot_dry_anchors",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "a23d1d9ca0d498f48f1b7ec22ca70f3a2fbcd5205379dc220580d177f4e7ee49": {

@@ -1301,6 +1301,43 @@ export const legacyProfiles={
     move:[51,1.75,0,2.077,'Five ballots lift under the red plates. Step aside as Sile brings her palm down.',.81],
     recovery:1.04
   },
+  ader_coil_deaf_bellwright:{
+    group:'cast',name:'Ader Coil',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:1,strength:3,dexterity:1,resolve:2,focus:1},
+    move:[55,2.182,0,2.148,'He raises the hand with the cracked mallet. Move past his free hand before the downswing.',{radius:0.647,engage:1.535,centers:[[-0.192,1.535]]}],
+    recovery:1.499
+  },
+  elian_brine_mirror_husband:{
+    group:'cast',name:'Elian Brine',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:2,focus:2},
+    move:[50,1.73,0,2.110,'Sidestep as he turns the empty mirror toward you.',.411],
+    recovery:1.23
+  },
+  latch_vey_counterfactual_lamplighter:{
+    group:'cast',name:'Latch Vey',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[46,2.47,0,1.957,'Latch shields the lamp. Step sideways as the wick flashes through the open fingers.',.48],
+    recovery:1
+  },
+  leto_fain_custodian_unclaimed_symptoms:{
+    group:'cast',name:'Leto Fain',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[49,2.203,0,2.092,'Watch the raised palm. Break the line before the sixth seal opens.',.67],
+    recovery:1.15
+  },
+  drom_hesh_boundary_host:{
+    group:'cast',name:'Drom Hesh',region:'Hearthmere',
+    grazes:[[39,.18],[47,.21],[55,.24]],
+    opponentTraining:{vigor:3,endurance:2,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[63,2.766,0,2.126,'When the rods lift, clear the four corners of his survey.',{radius:.475,engage:2.081,centers:[[-.29,1.872],[.29,1.872],[.29,2.291],[-.29,2.291]]}],
+    recovery:1.24
+  },
+  sorel_vane_pilot_dry_anchors:{
+    group:'cast',name:'Sorel Vane',region:'Anchor Field',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:1,focus:2},
+    move:[50,1.64,0,2.082,'Sorel raises the chart. Cross behind her outstretched glove as the chains swing.',.84],
+    recovery:1.04
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

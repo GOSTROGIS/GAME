@@ -453,6 +453,17 @@ test('the six witnesses of the river crossing keep the same growth rules across 
   checkOpponentPresets(ids);
 });
 
+test('the six witnesses of the second knock keep the same growth rules across their different callings',()=>{
+  const ids=['ader_coil_deaf_bellwright', 'elian_brine_mirror_husband', 'latch_vey_counterfactual_lamplighter', 'leto_fain_custodian_unclaimed_symptoms', 'drom_hesh_boundary_host', 'sorel_vane_pilot_dry_anchors'];
+  const regions=['Hollow Abbey', 'Mirror-Salt Waste', 'Hearthmere', 'Hearthmere', 'Hearthmere', 'Anchor Field'];
+  for(const [i,id] of ids.entries()){
+    assert.equal(legacyProfiles[id].name,EXPANSION_CHARACTERS.find(person=>person.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,regions[i]);
+  }
+  checkOpponentPresets(ids);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

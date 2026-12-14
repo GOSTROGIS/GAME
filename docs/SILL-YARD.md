@@ -2292,6 +2292,56 @@ Beyond the ward, Nerin Veil found the strand caught in a heron’s beak. She wai
 
 The heron cups a bead of water in its bill. Cross the line of falling drops before the neck straightens. Contact falls on frame 48 at 24 fps.
 
+## The second knock
+
+### Ader Coil
+
+[Strike](animation/ader-coil-deaf-bellwright.gif) · [Four views](../site/model-catalog/views/cast-ader_coil_deaf_bellwright.webp) · [Face study](ader-coil-deaf-bellwright-face.jpg)
+
+The noon bell rang well past the end of the shift. Ader set his palm on the casting and felt a worker inside knock twice. He left his mallet on the floor and knocked back.
+
+He raises the hand with the cracked mallet. Move past his free hand before the downswing. Contact falls on frame 55 at 24 fps.
+
+### Elian Brine
+
+[Strike](animation/elian-brine-mirror-husband.gif) · [Four views](../site/model-catalog/views/cast-elian_brine_mirror_husband.webp) · [Face study](elian-brine-mirror-husband-face.jpg)
+
+Elian knew the request before the second knock. Once, the pilgrim mirror had asked him in just that way to break its seal. He held it to the bell and let them talk.
+
+Sidestep as he turns the empty mirror toward you. Contact falls on frame 50 at 24 fps.
+
+### Latch Vey
+
+[Strike](animation/latch-vey-counterfactual-lamplighter.gif) · [Four views](../site/model-catalog/views/cast-latch_vey_counterfactual_lamplighter.webp) · [Face study](latch-vey-counterfactual-lamplighter-face.jpg)
+
+In the drill yard Latch watched the lantern flag a new evacuation route. The line ran all the way to Nullstreet. She counted the lit windows twice before telling Enoch who had once marked them empty.
+
+Latch shields the lamp. Step sideways as the wick flashes through the open fingers. Contact falls on frame 46 at 24 fps.
+
+### Leto Fain
+
+[Strike](animation/leto-fain-custodian-unclaimed-symptoms.gif) · [Four views](../site/model-catalog/views/cast-leto_fain_custodian_unclaimed_symptoms.webp) · [Face study](leto-fain-custodian-unclaimed-symptoms-face.jpg)
+
+The lamp asked Leto for the record of a cough. He checked his own name beside the binding, authorized one replay and pulled the cord the instant it ended.
+
+Watch the raised palm. Break the line before the sixth seal opens. Contact falls on frame 49 at 24 fps.
+
+### Drom Hesh
+
+[Strike](animation/drom-hesh-boundary-host.gif) · [Four views](../site/model-catalog/views/cast-drom_hesh_boundary_host.webp) · [Face study](drom-hesh-boundary-host-face.jpg)
+
+Drom recognized a neighbor in the cough. Under his tongue the ink of a folded street began to spread. He measured four corners on the floor and opened his mouth.
+
+When the rods lift, clear the four corners of his survey. Contact falls on frame 63 at 24 fps.
+
+### Sorel Vane
+
+[Strike](animation/sorel-vane-pilot-dry-anchors.gif) · [Four views](../site/model-catalog/views/cast-sorel_vane_pilot_dry_anchors.webp) · [Face study](sorel-vane-pilot-dry-anchors-face.jpg)
+
+At the fourth corner Sorel found a bollard still warm from the hawser. She checked the refusal signal against the harbor book. The fleet had been turned away three days before the first cough.
+
+Sorel raises the chart. Cross behind her outstretched glove as the chains swing. Contact falls on frame 50 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -1577,3 +1577,14 @@ Compare each keeper with the [procession register](../../../packages/content/src
 * [Chalice Adder](../../../docs/animation/chalice-adder.gif) · `chaliceadder.py` · Contact falls on frame 49 at 24 fps.
 * [Cradle Spider](../../../docs/animation/cradle-spider.gif) · `cradlespider.py` · Contact falls on frame 51 at 24 fps.
 * [Mercy Heron](../../../docs/animation/mercy-heron.gif) · `mercyheron.py` · Contact falls on frame 48 at 24 fps.
+
+### The second knock
+
+Compare Ader’s veil and Elian’s frame against their [portrait records](../../../docs/NON-MARCH-CAST-AUDIT.md). Check Drom’s four corners in order at frames 39, 47, 55 and 63. The [combat test](../test-fight.mjs) steps through every combination of hits and misses.
+
+* [Ader Coil](../../../docs/animation/ader-coil-deaf-bellwright.gif) · `adercoil.py` · Contact falls on frame 55 at 24 fps.
+* [Elian Brine](../../../docs/animation/elian-brine-mirror-husband.gif) · `elianbrine.py` · Contact falls on frame 50 at 24 fps.
+* [Latch Vey](../../../docs/animation/latch-vey-counterfactual-lamplighter.gif) · `latchvey.py` · Contact falls on frame 46 at 24 fps.
+* [Leto Fain](../../../docs/animation/leto-fain-custodian-unclaimed-symptoms.gif) · `letofain.py` · Contact falls on frame 49 at 24 fps.
+* [Drom Hesh](../../../docs/animation/drom-hesh-boundary-host.gif) · `dromhesh.py` · Contact falls on frame 63 at 24 fps.
+* [Sorel Vane](../../../docs/animation/sorel-vane-pilot-dry-anchors.gif) · `sorelvane.py` · Contact falls on frame 50 at 24 fps.
