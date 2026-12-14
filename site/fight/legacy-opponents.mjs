@@ -1338,6 +1338,42 @@ export const legacyProfiles={
     move:[50,1.64,0,2.082,'Sorel raises the chart. Cross behind her outstretched glove as the chains swing.',.84],
     recovery:1.04
   },
+  mera_wold_keeper_borrowed_sight:{
+    group:'cast',name:'Mera Wold',region:'Warden Reed',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:1,focus:2},
+    move:[61,1.736,0,2.097,'Watch the reed fan. When the leaves part, cross behind the three mirrors.',{radius:0.618,engage:1.118,centers:[[0.182,1.118]]}],
+    recovery:1.581
+  },
+  pera_knell_architect_word_before:{
+    group:'cast',name:'Pera Knell',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:1,resolve:2,focus:1},
+    move:[50,1.59,0,2.109,'Follow her lifted fingers. Move as she brings the vessel forward.',.411],
+    recovery:1.23
+  },
+  nerin_quay_diver_missing_toll:{
+    group:'cast',name:'Nerin Quay',region:'Gloamharbor',
+    opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:2,resolve:1,focus:2},
+    move:[48,2.55,0,1.929,'Nerin listens to the three shells. Slip past the ring of foam when the bell answers.',.56],
+    recovery:1
+  },
+  vela_shale_surveyor_owns_no_ground:{
+    group:'cast',name:'Vela Shale',region:'The Graven Road',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:2,resolve:2,focus:1},
+    move:[49,1.975,0,2.105,'Vela sights the boundary. Sidestep the first marker before the far corner closes.',.67],
+    recovery:1.15
+  },
+  vara_oss_stiller_last_returns:{
+    group:'cast',name:'Vara Oss',region:'Salt Watch',
+    opponentTraining:{vigor:3,endurance:1,strength:1,dexterity:1,resolve:2,focus:2},
+    move:[53,2.962,0,2.092,'When the cup turns over, leave the ring of white brine.',{radius:.65,engage:2.312}],
+    recovery:1.23
+  },
+  senn_avir_residue_orderly:{
+    group:'cast',name:'Senn Avir',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:3,focus:2},
+    move:[51,1.62,0,2.099,'Senn covers the vial and raises a glove. Pass the red sleeve before the fingers open.',.83],
+    recovery:1.03
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

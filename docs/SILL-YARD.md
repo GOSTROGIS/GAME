@@ -2342,6 +2342,56 @@ At the fourth corner Sorel found a bollard still warm from the hawser. She check
 
 Sorel raises the chart. Cross behind her outstretched glove as the chains swing. Contact falls on frame 50 at 24 fps.
 
+## The return of the ringer
+
+### Mera Wold
+
+[Strike](animation/mera-wold-keeper-borrowed-sight.gif) · [Four views](../site/model-catalog/views/cast-mera_wold_keeper_borrowed_sight.webp) · [Face study](mera-wold-keeper-borrowed-sight-face.jpg)
+
+The message reached Warden Reed on a day of clear water. Mera counted the stranded travelers and then counted their reflections. One of the reflections was already walking back.
+
+Watch the reed fan. When the leaves part, cross behind the three mirrors. Contact falls on frame 61 at 24 fps.
+
+### Pera Knell
+
+[Strike](animation/pera-knell-architect-word-before.gif) · [Four views](../site/model-catalog/views/cast-pera_knell_architect_word_before.webp) · [Face study](pera-knell-architect-word-before-face.jpg)
+
+Pera heard the returning steps through a limestone arch. Before she could call out, her own voice came through the stone telling everyone to run. This time she waited to hear what came next.
+
+Follow her lifted fingers. Move as she brings the vessel forward. Contact falls on frame 50 at 24 fps.
+
+### Nerin Quay
+
+[Strike](animation/nerin-quay-diver-missing-toll.gif) · [Four views](../site/model-catalog/views/cast-nerin_quay_diver_missing_toll.webp) · [Face study](nerin-quay-diver-missing-toll-face.jpg)
+
+Under the bell floor Nerin caught a hand winding up the old sounding line. She knew the crooked finger and the knot it tied. The last ringer had grown old.
+
+Nerin listens to the three shells. Slip past the ring of foam when the bell answers. Contact falls on frame 48 at 24 fps.
+
+### Vela Shale
+
+[Strike](animation/vela-shale-surveyor-owns-no-ground.gif) · [Four views](../site/model-catalog/views/cast-vela_shale_surveyor_owns_no_ground.webp) · [Face study](vela-shale-surveyor-owns-no-ground-face.jpg)
+
+Vela led the ringer across a field that walked a little farther each night. At every fence she laid one hand on the earth. Each patch of ground under her fingers belonged to her.
+
+Vela sights the boundary. Sidestep the first marker before the far corner closes. Contact falls on frame 49 at 24 fps.
+
+### Vara Oss
+
+[Strike](animation/vara-oss-stiller-last-returns.gif) · [Four views](../site/model-catalog/views/cast-vara_oss_stiller_last_returns.webp) · [Face study](vara-oss-stiller-last-returns-face.jpg)
+
+Vara fed one of Vela’s deeds into the still. The ringer drank a cup of clear water. In the road behind him a handspan of earth went white with salt.
+
+When the cup turns over, leave the ring of white brine. Contact falls on frame 53 at 24 fps.
+
+### Senn Avir
+
+[Strike](animation/senn-avir-residue-orderly.gif) · [Four views](../site/model-catalog/views/cast-senn_avir_residue_orderly.webp) · [Face study](senn-avir-residue-orderly-face.jpg)
+
+The return left a taste of brine in the clinic. Senn wrote the interruption time beside the donor’s mark and handed back the record. The next sound came from outside the door.
+
+Senn covers the vial and raises a glove. Pass the red sleeve before the fingers open. Contact falls on frame 51 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

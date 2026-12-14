@@ -43,7 +43,7 @@ Open [the local Yard](http://127.0.0.1:4174/GAME/fight/) or [the local gallery](
 3. Publish approved binaries to the [actor archive](docs/ACTOR-ARCHIVE.md). Bind each gallery record to the exact revision and SHA-256. Keep the Yard profile, animation receipts and equipment sockets in step with that binary. Update illustration counts with `node tools/gallery/sync-art.mjs` and check them with `node tools/gallery/sync-art.mjs --check`.
 4. Rebuild and test the gallery. Verify a real duel on Pages after deployment. A rendered catalog entry alone does not establish that an actor can fight.
 
-For documentation changes, run `node tools/assets/check-readmes.mjs` from the repository root. It checks local Markdown links against tracked paths, direct Node, Python and Blender commands against tracked scripts, workspace scripts against `package.json`, and linked fighters and dungeons against the game registries. The Pages build runs this check before publishing.
+For documentation changes, run `node tools/assets/check-readmes.mjs` from the repository root. It checks local Markdown links against tracked paths, direct Node, Python and Blender commands against tracked scripts, workspace scripts against `package.json`, and linked fighters and dungeons against the game registries. The [Acceptance workflow](.github/workflows/acceptance.yml) runs the check on pull requests to main and all pushes to main, including documentation changes. The [Pages build](.github/workflows/gallery-pages.yml) repeats it before publishing.
 
 ### Coordinate parallel actor reviews
 

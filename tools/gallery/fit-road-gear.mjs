@@ -14,6 +14,8 @@ const arms=(a,b)=>[pair(a),pair(b)];
 // Names here are the names after GLTFLoader sanitizes Blender punctuation.
 // A vacant sleeve can carry a moth. It cannot wear a wrist seal.
 const rigging={
+  // The knots and listening shells swing independently over Nerin’s sleeves.
+  nerin_quay_diver_missing_toll:[pair('Net#'),pair('Forearm#')],
   // Sethra's layered pauldrons move independently of both upper arms.
   sethra_flux:arms('Epaulette#','Forearm#'),
   halon_breck:arms('Arm#','Cuff#'),
@@ -52,6 +54,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  nerin_quay_diver_missing_toll:{'Net-1':[.1133,.2409,.4108],Net1:[-.173,.1089,.4271]},
   // Seat the brow clip on the gilt upper rim, clear of both lenses.
   meret_spall_night_engineer:{Head:[.228,.434,.329]},
   // Use the central brow mount instead of a thin spur of coral.

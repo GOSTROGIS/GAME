@@ -1,5 +1,5 @@
 {
-  "revision": "31f55704e3c311f34bc396c4ea8b12f5f297d981",
+  "revision": "aea5b69430b9957f5b22814563be681d99167d79",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1174,14 +1174,14 @@
       "candidatePortrait": true
     },
     "cast/mera_wold_keeper_borrowed_sight": {
-      "model": "work/actor-drafts/cast/mera_wold_keeper_borrowed_sight/landmark-distal-torso-inset-rig.glb",
-      "sha256": "9f106c55f498cc385292c592c1d1a353090fd6bea4c48920b0660853d20ef6e0",
-      "bytes": 4790192,
+      "model": "work/actor-drafts/cast/mera_wold_keeper_borrowed_sight/courtyard/model.glb",
+      "sha256": "f75ca7637b276e5845dc89b492d1c2c367fb158246649e9acd3b5caa77a0a5e8",
+      "bytes": 7247876,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "aea5b69430b9957f5b22814563be681d99167d79",
+        "timestamp": 1797221048
       },
       "candidatePortrait": true
     },
@@ -1198,14 +1198,14 @@
       "candidatePortrait": true
     },
     "cast/pera_knell_architect_word_before": {
-      "model": "work/actor-drafts/cast/pera_knell_architect_word_before/pera-knell-architect-word-before-cast-rig.glb",
-      "sha256": "90a0407cf47a7dea840ab0ec16457bec3032be34ab5be192a59dd6c28257fb1f",
-      "bytes": 4553860,
+      "model": "work/actor-drafts/cast/pera_knell_architect_word_before/courtyard/model.glb",
+      "sha256": "468ca9bbd992610500d2fb14e9a28e26596c18aa6686528ffbc340c1400d1848",
+      "bytes": 14203228,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "aea5b69430b9957f5b22814563be681d99167d79",
+        "timestamp": 1797221048
       },
       "candidatePortrait": true
     },
@@ -1222,38 +1222,38 @@
       "candidatePortrait": true
     },
     "cast/nerin_quay_diver_missing_toll": {
-      "model": "work/actor-drafts/cast/nerin_quay_diver_missing_toll/landmark-distal-torso-inset-rig.glb",
-      "sha256": "70c86cf5043004c6931c01f16a0280031d5363cba133a34f5d6b00b9a8646ad7",
-      "bytes": 4327856,
+      "model": "work/actor-drafts/cast/nerin_quay_diver_missing_toll/courtyard/model.glb",
+      "sha256": "dc6eeb0c4ee3f54561283a6162e6dfd83b339db40109a4fc496ac9e5b702abca",
+      "bytes": 14938356,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "aea5b69430b9957f5b22814563be681d99167d79",
+        "timestamp": 1797221048
       },
       "candidatePortrait": true
     },
     "cast/vela_shale_surveyor_owns_no_ground": {
-      "model": "work/actor-drafts/cast/vela_shale_surveyor_owns_no_ground/landmark-surface-rig.glb",
-      "sha256": "716f90eed87875d5304d7a3af3bad0e4a647b87bc7ab6710d5b42ce4e9dee5ab",
-      "bytes": 4501784,
+      "model": "work/actor-drafts/cast/vela_shale_surveyor_owns_no_ground/courtyard/model.glb",
+      "sha256": "a54b07bd486f4f4ed328f6f9b7632295d8370ad3641f41715ff652cf1fd78531",
+      "bytes": 15068508,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "aea5b69430b9957f5b22814563be681d99167d79",
+        "timestamp": 1797221048
       },
       "candidatePortrait": true
     },
     "cast/vara_oss_stiller_last_returns": {
-      "model": "work/actor-drafts/cast/vara_oss_stiller_last_returns/landmark-surface-rig.glb",
-      "sha256": "fcc8319a712b9cafbcc46fb058a8df180575cea25d21bd1a66559cb917dcc47f",
-      "bytes": 4320360,
+      "model": "work/actor-drafts/cast/vara_oss_stiller_last_returns/courtyard/model.glb",
+      "sha256": "37f201cd7ef9eb7fa370b4d040c6dbf364da59c108ca474d9a11163612bc0961",
+      "bytes": 12723244,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "aea5b69430b9957f5b22814563be681d99167d79",
+        "timestamp": 1797221048
       },
       "candidatePortrait": true
     },
@@ -1270,14 +1270,14 @@
       "candidatePortrait": true
     },
     "cast/senn_avir_residue_orderly": {
-      "model": "work/actor-drafts/cast/senn_avir_residue_orderly/landmark-distal-torso-inset-rig.glb",
-      "sha256": "bd0581937e82090d1db9a6326354d4314f4bc391a1641290ee4c738d3843096e",
-      "bytes": 3863068,
+      "model": "work/actor-drafts/cast/senn_avir_residue_orderly/courtyard/model.glb",
+      "sha256": "49bc0ccf5fb2d65aacd33476412b842d7b41ebc7060129fa426dd9a4c885562b",
+      "bytes": 9963676,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "aea5b69430b9957f5b22814563be681d99167d79",
+        "timestamp": 1797221048
       },
       "candidatePortrait": true
     },

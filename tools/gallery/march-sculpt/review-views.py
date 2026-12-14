@@ -5728,6 +5728,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "mera_wold_keeper_borrowed_sight":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.016, 0.032, (0.143, 0.136, 1.056), 2.572),
+                    (1.346, 0.074, (0.143, 0.136, 1.056), 2.572),
+                    (3.042, 0.056, (0.143, 0.136, 1.056), 2.572),
+                    (-0.372, 0.168, (0.143, 0.136, 1.056), 2.572),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pera_knell_architect_word_before":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (0.056, 0, 1.061), 2.498),
+                    (1.571, 0.074, (0.056, 0, 1.061), 2.498),
+                    (3.14, 0.057, (0.056, 0, 1.061), 2.498),
+                    (-0.511, 0.28, (0.056, 0, 1.061), 2.498),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "nerin_quay_diver_missing_toll":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 0.985))
+        c.data.ortho_scale = 2.31
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "vela_shale_surveyor_owns_no_ground":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.096, 0.048, (0, -0.046, 1.049), 2.384),
+                    (1.454, 0.047, (0, -0.046, 1.049), 2.384),
+                    (3.14, 0.037, (0, -0.046, 1.049), 2.384),
+                    (-0.601, 0.169, (0, -0.046, 1.049), 2.384),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "vara_oss_stiller_last_returns":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.181, 0.091, (0.037, 0.064, 1.051), 2.516),
+                    (1.431, 0.064, (0.037, 0.064, 1.051), 2.516),
+                    (3.14, 0.037, (0.037, 0.064, 1.051), 2.516),
+                    (-0.617, 0.141, (0.037, 0.064, 1.051), 2.516),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "senn_avir_residue_orderly":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.055, 1.063), 2.389),
+                    (1.454, 0.047, (0, -0.055, 1.063), 2.389),
+                    (3.14, 0.037, (0, -0.055, 1.063), 2.389),
+                    (-0.46, 0.139, (0, -0.055, 1.063), 2.389),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

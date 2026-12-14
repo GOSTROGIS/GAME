@@ -464,6 +464,17 @@ test('the six witnesses of the second knock keep the same growth rules across th
   checkOpponentPresets(ids);
 });
 
+test('the six witnesses of the return keep the same growth rules across their different callings',()=>{
+  const ids=['mera_wold_keeper_borrowed_sight', 'pera_knell_architect_word_before', 'nerin_quay_diver_missing_toll', 'vela_shale_surveyor_owns_no_ground', 'vara_oss_stiller_last_returns', 'senn_avir_residue_orderly'];
+  const regions=['Warden Reed', 'Hollow Abbey', 'Gloamharbor', 'The Graven Road', 'Salt Watch', 'Hollow Abbey'];
+  for(const [i,id] of ids.entries()){
+    assert.equal(legacyProfiles[id].name,EXPANSION_CHARACTERS.find(person=>person.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,regions[i]);
+  }
+  checkOpponentPresets(ids);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

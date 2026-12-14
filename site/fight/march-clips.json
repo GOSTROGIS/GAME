@@ -3970,6 +3970,17 @@
       "Yield": 70
     }
   },
+  "f75ca7637b276e5845dc89b492d1c2c367fb158246649e9acd3b5caa77a0a5e8": {
+    "key": "cast/mera_wold_keeper_borrowed_sight",
+    "frames": {
+      "Idle": 125,
+      "Move": 44,
+      "Attack": 108,
+      "Hit": 33,
+      "Victory": 126,
+      "Yield": 96
+    }
+  },
   "0e379d8330c3fd1f24f29aaf1f43aab1608b290e9cce82e01cadc30d1f300197": {
     "key": "cast/meret_spall_night_engineer",
     "frames": {
@@ -4089,6 +4100,17 @@
       "Hit": 30,
       "Victory": 116,
       "Yield": 84
+    }
+  },
+  "dc6eeb0c4ee3f54561283a6162e6dfd83b339db40109a4fc496ac9e5b702abca": {
+    "key": "cast/nerin_quay_diver_missing_toll",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "cf98070d171c59fe6dcf73572c880215d6f666d40b4085d27cbedeadacfcda54": {
@@ -4432,6 +4454,17 @@
       "Yield": 84
     }
   },
+  "468ca9bbd992610500d2fb14e9a28e26596c18aa6686528ffbc340c1400d1848": {
+    "key": "cast/pera_knell_architect_word_before",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4": {
     "key": "cast/perrin_lark",
     "frames": {
@@ -4694,6 +4727,17 @@
       "Hit": 23,
       "Victory": 92,
       "Yield": 74
+    }
+  },
+  "49bc0ccf5fb2d65aacd33476412b842d7b41ebc7060129fa426dd9a4c885562b": {
+    "key": "cast/senn_avir_residue_orderly",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "62dd0fa48b5edc9274ed28a1fc49be7b6d74622f96e78840c651219f5acdc8da": {
@@ -5048,6 +5092,17 @@
       "Yield": 64
     }
   },
+  "37f201cd7ef9eb7fa370b4d040c6dbf364da59c108ca474d9a11163612bc0961": {
+    "key": "cast/vara_oss_stiller_last_returns",
+    "frames": {
+      "Idle": 118,
+      "Move": 46,
+      "Attack": 94,
+      "Hit": 30,
+      "Victory": 112,
+      "Yield": 86
+    }
+  },
   "5e083c633bcd2bdef332fd64fae1a212d65d9a64d624e24c4c86c406f990e574": {
     "key": "cast/vekh_tallowmouth_appetite_assessor",
     "frames": {
@@ -5057,6 +5112,17 @@
       "Hit": 27,
       "Victory": 139,
       "Yield": 93
+    }
+  },
+  "a54b07bd486f4f4ed328f6f9b7632295d8370ad3641f41715ff652cf1fd78531": {
+    "key": "cast/vela_shale_surveyor_owns_no_ground",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "7f295d13cf7124933419ea76af4403d4f2ced601a5488059cd7a43c55e718531": {

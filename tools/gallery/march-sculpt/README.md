@@ -1588,3 +1588,14 @@ Compare Ader’s veil and Elian’s frame against their [portrait records](../..
 * [Leto Fain](../../../docs/animation/leto-fain-custodian-unclaimed-symptoms.gif) · `letofain.py` · Contact falls on frame 49 at 24 fps.
 * [Drom Hesh](../../../docs/animation/drom-hesh-boundary-host.gif) · `dromhesh.py` · Contact falls on frame 63 at 24 fps.
 * [Sorel Vane](../../../docs/animation/sorel-vane-pilot-dry-anchors.gif) · `sorelvane.py` · Contact falls on frame 50 at 24 fps.
+
+### The return of the ringer
+
+Use the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) to trace each portrait to its model. Check how Vela’s belt moves as she turns, compare both forearm pins with the sleeve edges and check the fingers in each hand-held pose.
+
+* [Mera Wold](../../../docs/animation/mera-wold-keeper-borrowed-sight.gif) · `merawold.py` · Contact falls on frame 61 at 24 fps.
+* [Pera Knell](../../../docs/animation/pera-knell-architect-word-before.gif) · `peraknell.py` · Contact falls on frame 50 at 24 fps.
+* [Nerin Quay](../../../docs/animation/nerin-quay-diver-missing-toll.gif) · `nerinquay.py` · Contact falls on frame 48 at 24 fps.
+* [Vela Shale](../../../docs/animation/vela-shale-surveyor-owns-no-ground.gif) · `velashale.py` · Contact falls on frame 49 at 24 fps.
+* [Vara Oss](../../../docs/animation/vara-oss-stiller-last-returns.gif) · `varaoss.py` · Contact falls on frame 53 at 24 fps.
+* [Senn Avir](../../../docs/animation/senn-avir-residue-orderly.gif) · `sennavir.py` · Contact falls on frame 51 at 24 fps.

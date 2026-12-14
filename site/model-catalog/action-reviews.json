@@ -4856,5 +4856,89 @@
       "combat": "288b27c24b5d4f7377268cd05a54c5faa5c86f32f465ac30ebc724fe0d7aa7d7"
     },
     "sheetSha256": "abf078b135b63198a4f80ba2f8690e6976595af38b4ae90344bbc9b65eda9a5c"
+  },
+  "cast/mera_wold_keeper_borrowed_sight": {
+    "sha256": "f75ca7637b276e5845dc89b492d1c2c367fb158246649e9acd3b5caa77a0a5e8",
+    "portrait": "site/model-catalog/portraits/cast-mera_wold_keeper_borrowed_sight.webp",
+    "portraitSha256": "32ea559cf76fd4b77632cee61edf024f956ad13a1fe6652cf8e4899a005a3a06",
+    "silhouette": "Peat raincloth, a weighted side braid and three separately rimmed water mirrors. The lower disk swings forward after the gathered reed leaves fan open.",
+    "rear": "A pale borrower echoes the keeper eight frames late, one causeway post behind. Its own arms and head follow the call. The four hinged leaves of the occluder ride on a leather strap clear of the shoulder.",
+    "views": {
+      "study": "ae033bb929c12582f85ec4cf1b5367cd2d60697ccdf0dc6d0986febd1a07b4c7",
+      "side": "1123bfbca1e726f91a346e3b9b2c1af41f1b3efb7b2b5ce176f1e85705d1d23a",
+      "rear": "dcf0271e70bf1aae953fe312861fc2254e2d1b2038599647c99737c3d3f6622c",
+      "combat": "6b4849cc63568ab8e7f756670d9ceecfed3519a3ada238b50fb107dffd009d00"
+    },
+    "sheetSha256": "463d62cb9a1230be2f3cdcd5d88e342039760e51b38005616e6d38dea2c70aa2"
+  },
+  "cast/pera_knell_architect_word_before": {
+    "sha256": "468ca9bbd992610500d2fb14e9a28e26596c18aa6686528ffbc340c1400d1848",
+    "portrait": "site/model-catalog/portraits/cast-pera_knell_architect_word_before.webp",
+    "portraitSha256": "1d823e911b473b5c81bd141c308ba09b41493798eeb315907ce7a4d954499886",
+    "silhouette": "Grey hair sweeps behind two bronze earpieces. A veil falls on either side of the jaw. The thumb rests on the raised course of the speaking vessel as three ripples emerge from its open fluted throat.",
+    "rear": "The drawings on four suspended tablets share the pointed arches embroidered on her sleeves. Follow their staggered motion and the answering bell beneath the plans.",
+    "views": {
+      "study": "91ca6ad745acfd8764db42403fd4f2fd6ad0f855255057fdd15fec016feef328",
+      "side": "349b1d593163b360ed6757c25556ff04c7d0571aef61a6f5cbf8567cbe06b61a",
+      "rear": "fa7e26fd26f19d0fc0a5b629de49c13a092f4a12f0eada7f7b57f719c8264b9e",
+      "combat": "8dc2cbc5b15bd0062cac711909a0dcfd3ad29ac7a94d61dc4b7cedaeef7f420d"
+    },
+    "sheetSha256": "46d259036ab98c28a57abe44bf485357b2f4e74b4a80f2b505357462119314c3"
+  },
+  "cast/nerin_quay_diver_missing_toll": {
+    "sha256": "dc6eeb0c4ee3f54561283a6162e6dfd83b339db40109a4fc496ac9e5b702abca",
+    "portrait": "site/model-catalog/portraits/cast-nerin_quay_diver_missing_toll.webp",
+    "portraitSha256": "a214a78135f4b1abeca8863dd3166e7e517b1790bfb892c816a496f0e4f259f5",
+    "silhouette": "Three spiny listening shells over one shoulder face an open knot mesh over the other. A hollow clapper case hangs below the strap, clear of both hands. The vent in the diver’s collar releases the drowned warning.",
+    "rear": "A flexible breathing hose loops over the strapped back between pearl hairpins and drilled slate ballast. The listening shells wrap around the upper arm.",
+    "views": {
+      "study": "36e414c54b43a016615382c2e939fe9f95db8982e177e997792afa4172683f26",
+      "side": "fc0eb7c130b0897a6af641db244c1ee1e8dd5f4e8decba3310d1c9ef518e6355",
+      "rear": "e790f17525583da24cdae128157d2e93871abecac09f086a9a6d79f786b952f2",
+      "combat": "1f29ae5edc127a05f7918cb17a661dae3a266db36302257e19255793daccb585"
+    },
+    "sheetSha256": "fd9a0d2c3731271606d0a02a202fa6066f41d9e2de72225b21449e131d8b9fa0"
+  },
+  "cast/vela_shale_surveyor_owns_no_ground": {
+    "sha256": "a54b07bd486f4f4ed328f6f9b7632295d8370ad3641f41715ff652cf1fd78531",
+    "portrait": "site/model-catalog/portraits/cast-vela_shale_surveyor_owns_no_ground.webp",
+    "portraitSha256": "b65e040cd88b1d92f9268d54de1efb43e573ea758bae87c11574aaf24a645a34",
+    "silhouette": "Broad, open survey rack above split selvedges. Seven lead pendants fall clear of the bared wrist and the narrow sorrel collar turns below her jaw.",
+    "rear": "Twin grain sacks are suspended from corner posts. Cord wrappings bind the three traverses to the capped uprights.",
+    "views": {
+      "study": "4b9caf8acb47e7a17f4c7ff09209f3341414b188359e4b7fe8e80c91c5ca3e4e",
+      "side": "94968cbf93771da2b3b10273191c814cd2d50891e09ab15c09f53bd7e63caa47",
+      "rear": "6542887925e5ae21f31ab738f5d10133a59bb9d3f501131274ab6c8dc698db64",
+      "combat": "2ce7ca5df744b20076931095742aa2aa4db31ca22d56271780c023e83e5cf586"
+    },
+    "sheetSha256": "eb436d1996cb07e2c4076e1b26a6041ee66792c27ca3bb693c27e548a298fd5e"
+  },
+  "cast/vara_oss_stiller_last_returns": {
+    "sha256": "37f201cd7ef9eb7fa370b4d040c6dbf364da59c108ca474d9a11163612bc0961",
+    "portrait": "site/model-catalog/portraits/cast-vara_oss_stiller_last_returns.webp",
+    "portraitSha256": "e3b8f4e45a526c9ea55a279b0731ff2afb07f053e495afea19d3a04e63fcdacb",
+    "silhouette": "Pale salt streaks run across her cheek beside a brass-bound braid. Four fingers curve around a hollow fluted cup with a rolled rim. A loose frayed cord swings below the four waist coils.",
+    "rear": "Raised oak stays follow the copper still. A smooth pipe curves over the free shoulder and leads down to five and a half turns of copper and a suspended glass bulb.",
+    "views": {
+      "study": "5d09d804d6145574c56da40014fa76c86da635544e4a74ce992fd9c01b85cd93",
+      "side": "b2aaa429deb3af51fec8f6ca60b723e6d9dd1157879af1bd956e7983df82725c",
+      "rear": "fca8e05cf4f11b49e01ce52ef65c505cef262d37d0823d1175b65180b370ed6c",
+      "combat": "b8533e55d5d62e6bf9894cac00be2694f2f6f725bc8b7a860b91159d21073e07"
+    },
+    "sheetSha256": "b9174eedce5c618a63ddd1e8ac45b2e797f480ef55ea8930520bf34faa4cd65d"
+  },
+  "cast/senn_avir_residue_orderly": {
+    "sha256": "49bc0ccf5fb2d65aacd33476412b842d7b41ebc7060129fa426dd9a4c885562b",
+    "portrait": "site/model-catalog/portraits/cast-senn_avir_residue_orderly.webp",
+    "portraitSha256": "0b54d5824d2b2ba2ac2bf7e8d5cacfc0dd9cb2563881f56a540f1b2c9485149b",
+    "silhouette": "Separate gloved fingers close beside a leather apron with three residue bottles and five loops. A short red band circles the upper sleeve.",
+    "rear": "The pale coat returns beneath the scarf and flares behind the boots. The red band stops above the elbow.",
+    "views": {
+      "study": "aff9f830e604d2e4d7836367742791a356071f5dfa5bb203f3e796205a4424dc",
+      "side": "4bab17b412dfc7f4f8e782088ecb29058327011034f42157a1c0c8fa6e10439c",
+      "rear": "b62da20027ca9b951969193658c831d5747b4b3db4dc91d9e5aa0e6025c44297",
+      "combat": "adcc0a48c9c373d278000a4fb41c71b7448c2d3fcbd3d6eda0121dd876e088ef"
+    },
+    "sheetSha256": "ade000abc1d42b14186b1ae68b1082e972179a4cf1863a740ae94db7b8ea611e"
   }
 }
