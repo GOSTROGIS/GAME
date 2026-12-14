@@ -1,0 +1,20 @@
+{
+  "sha256": "a0f9a07db090eacac5724f4c11e72d868ea258a9221e5bbe59861bc9a3405072",
+  "joint": "Beak",
+  "bones": 16,
+  "meshes": 10,
+  "animationClips": 6,
+  "sampledVertices": 34627,
+  "movedVertices": 958,
+  "peakTravelInModelDiagonals": 0.01050708384029562,
+  "changedPixels": 66,
+  "modelPixels": 2109,
+  "stats": {
+    "Attack": 2489,
+    "Hit": 1909,
+    "Idle": 1864,
+    "Move": 2379,
+    "Victory": 1914,
+    "Yield": 2449
+  }
+}

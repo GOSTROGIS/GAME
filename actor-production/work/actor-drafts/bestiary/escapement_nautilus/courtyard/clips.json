@@ -1,0 +1,20 @@
+{
+  "sha256": "7f66035501122dfa47c5b687c952a6b5d041f3bcc3462adff5e843efb8bd8ede",
+  "joint": "Pendulum",
+  "bones": 33,
+  "meshes": 9,
+  "animationClips": 6,
+  "sampledVertices": 38972,
+  "movedVertices": 350,
+  "peakTravelInModelDiagonals": 0.016319778251588198,
+  "changedPixels": 62,
+  "modelPixels": 4820,
+  "stats": {
+    "Attack": 6148,
+    "Hit": 5394,
+    "Idle": 4578,
+    "Move": 5885,
+    "Victory": 5485,
+    "Yield": 5184
+  }
+}
