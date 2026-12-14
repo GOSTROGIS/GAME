@@ -1671,6 +1671,17 @@
       "Yield": 74
     }
   },
+  "bf31104fe59201a82b17686d495bec115fe3dc23763f29e8c9ebe882707599b4": {
+    "key": "cast/arden_pike_orchard_sexton",
+    "frames": {
+      "Idle": 124,
+      "Move": 48,
+      "Attack": 98,
+      "Hit": 29,
+      "Victory": 119,
+      "Yield": 96
+    }
+  },
   "b002d12f502b190fe5726b0c58299a6223b3bd074c058c67b8ccff1eb8c86d78": {
     "key": "cast/asha_burr",
     "frames": {
@@ -1801,6 +1812,17 @@
       "Hit": 26,
       "Victory": 104,
       "Yield": 81
+    }
+  },
+  "9fd7f271492be0bba14ebe063583f244bb36db4ed13118858e965aadc4523d12": {
+    "key": "cast/cail_orren_executor_face_without_body",
+    "frames": {
+      "Idle": 121,
+      "Move": 50,
+      "Attack": 91,
+      "Hit": 26,
+      "Victory": 116,
+      "Yield": 86
     }
   },
   "7b69e89b871a962db5b7e78fcabec9de317d994981e4ffa77d2e9e821c5b5d5f": {
@@ -1955,6 +1977,17 @@
       "Hit": 20,
       "Victory": 82,
       "Yield": 66
+    }
+  },
+  "739cfdf1a908d726471a541f9e30b3c81069d074a956f73225cab2612e0845eb": {
+    "key": "cast/della_quorum_unseated_cost",
+    "frames": {
+      "Idle": 104,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 31,
+      "Victory": 102,
+      "Yield": 83
     }
   },
   "708a1db0c0c888249f97369fc5a4f595f3dcc4ded5868762406444eca01b404e": {
@@ -3354,6 +3387,17 @@
       "Yield": 64
     }
   },
+  "f306e11365a91e58fa45ebe0f916abbab11e46306aa4d5c94d9c44aaae7bd8d9": {
+    "key": "cast/subcanon_liora_seventh_apology",
+    "frames": {
+      "Idle": 122,
+      "Move": 48,
+      "Attack": 96,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 80
+    }
+  },
   "f244fb9e8a5b5875648051c7bc399127dc58fc41c7774fe26df93bcf61a5f904": {
     "key": "cast/taney_bell",
     "frames": {
@@ -3418,6 +3462,17 @@
       "Hit": 22,
       "Victory": 88,
       "Yield": 66
+    }
+  },
+  "57ebbdf1a391a9e6e822993e515c5a9daaeca5e44b9346533351a9dc9eac7e10": {
+    "key": "cast/tesse_amble_shadow_midwife",
+    "frames": {
+      "Idle": 124,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 88
     }
   },
   "af827388e69a3f18882435dc9632e926d3bc6c4246df20e305289356e07a5621": {

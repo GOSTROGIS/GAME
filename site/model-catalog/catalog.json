@@ -1,5 +1,5 @@
 {
-  "revision": "617180c10a86ff647fcefafae0a3303bad0c54f5",
+  "revision": "e69ffac4bf9e8d82a54ff6d10e46866fca828510",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -959,25 +959,25 @@
       }
     },
     "cast/della_quorum_unseated_cost": {
-      "model": "work/actor-drafts/cast/della_quorum_unseated_cost/landmark-rig.glb",
-      "sha256": "52a1efe34bada2b8db06f411020eb94e64dc677c15e9ff067adcad4c2bc5ffc4",
-      "bytes": 3131544,
+      "model": "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/model.glb",
+      "sha256": "739cfdf1a908d726471a541f9e30b3c81069d074a956f73225cab2612e0845eb",
+      "bytes": 10803900,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "e69ffac4bf9e8d82a54ff6d10e46866fca828510",
+        "timestamp": 1797206831
       }
     },
     "cast/tesse_amble_shadow_midwife": {
-      "model": "work/actor-drafts/cast/tesse_amble_shadow_midwife/landmark-distal-torso-inset-rig.glb",
-      "sha256": "f26bd9766f6e358afdfd4ee9c9eb6c2e725ff3a02408358b0151ae34974f291d",
-      "bytes": 4606524,
+      "model": "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/model.glb",
+      "sha256": "57ebbdf1a391a9e6e822993e515c5a9daaeca5e44b9346533351a9dc9eac7e10",
+      "bytes": 11495268,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "e69ffac4bf9e8d82a54ff6d10e46866fca828510",
+        "timestamp": 1797206831
       },
       "candidatePortrait": true
     },
@@ -1006,14 +1006,14 @@
       "candidatePortrait": true
     },
     "cast/subcanon_liora_seventh_apology": {
-      "model": "work/actor-drafts/cast/subcanon_liora_seventh_apology/subcanon-liora-seventh-apology-cast-rig.glb",
-      "sha256": "d908269337ac66711f9cb7d7764366259460054530e81b7841b8e2e89d761112",
-      "bytes": 9579592,
+      "model": "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/model.glb",
+      "sha256": "f306e11365a91e58fa45ebe0f916abbab11e46306aa4d5c94d9c44aaae7bd8d9",
+      "bytes": 14020772,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955848,
-        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
+        "commit": "e69ffac4bf9e8d82a54ff6d10e46866fca828510",
+        "timestamp": 1797206831
       },
       "candidatePortrait": true
     },
@@ -1138,14 +1138,14 @@
       "candidatePortrait": true
     },
     "cast/cail_orren_executor_face_without_body": {
-      "model": "work/actor-drafts/cast/cail_orren_executor_face_without_body/landmark-rig.glb",
-      "sha256": "200932e049977c4fc5238ebf1ea5a8a542d6c05523ec5015b04c37eb99d7d572",
-      "bytes": 3870504,
+      "model": "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/model.glb",
+      "sha256": "9fd7f271492be0bba14ebe063583f244bb36db4ed13118858e965aadc4523d12",
+      "bytes": 12453632,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "e69ffac4bf9e8d82a54ff6d10e46866fca828510",
+        "timestamp": 1797206831
       },
       "candidatePortrait": true
     },
@@ -1186,14 +1186,14 @@
       "candidatePortrait": true
     },
     "cast/arden_pike_orchard_sexton": {
-      "model": "work/actor-drafts/cast/arden_pike_orchard_sexton/landmark-distal-torso-inset-rig.glb",
-      "sha256": "1906339a7db1e41b060c3504c743a61a184cfab7688333afb3bea6e98b056d0b",
-      "bytes": 4001064,
+      "model": "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/model.glb",
+      "sha256": "bf31104fe59201a82b17686d495bec115fe3dc23763f29e8c9ebe882707599b4",
+      "bytes": 10907528,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "e69ffac4bf9e8d82a54ff6d10e46866fca828510",
+        "timestamp": 1797206831
       },
       "candidatePortrait": true
     },

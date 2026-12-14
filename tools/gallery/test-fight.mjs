@@ -86,6 +86,31 @@ for(const id of roster){
     advance(w,1);assert.equal(w.enemy.clip,'Attack',id);
     return w;
   }
+  if(id==='arden_pike_orchard_sexton'){
+    // The spade lands off the centre line. Mirror its local X coordinate
+    // when rotating between the two opening stances.
+    assert.equal(move.impact,50/24);
+    for(const controlled of [false,true])for(const side of [-.93,-.92,.24,.25]){
+      const w=controlled?encounter(id,{playerId:id}):opening();
+      const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
+      if(controlled){
+        w.phase='playing';b.stats.speed=0;b.cooldown=10;
+        b.x=a.x+move.engage;b.z=a.z;
+        advance(w,1,{...neutral,attack:true});
+      }
+      const mark={...a.landing};
+      assert(Math.abs(mark.x-a.x-(controlled?1.659:.341))<1e-6);
+      assert(Math.abs(mark.z-a.z-(controlled?.341:-1.659))<1e-6);
+      assert.equal(mark.radius,.586);
+      if(controlled)b.z=a.z-side;else b.x=a.x-side;
+      const hp=b.hp;
+      while(a.age+1/60<move.impact)advance(w,1);
+      assert.deepEqual(a.landing,mark);
+      assert.equal(b.hp,hp);
+      advance(w,2);
+      assert.equal(b.hp,hp-(Math.abs(side+.341)<=.586?a.stats.damage:0));
+    }
+  }
   if(id==='brick_dust_borer'){
     assert.deepEqual(move.circle,{radius:.60,engage:2.16});
     assert.equal(move.impact,45/24);

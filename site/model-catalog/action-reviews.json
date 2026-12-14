@@ -2686,5 +2686,75 @@
       "combat": "ff2402880dacfe1b8713ffb26729958805346e6fbf49b7f11006234f7dbee195"
     },
     "sheetSha256": "e0a043f834195885d4a172100c99776125809be3c34cb16904deac5f8430f6cc"
+  },
+  "cast/della_quorum_unseated_cost": {
+    "sha256": "739cfdf1a908d726471a541f9e30b3c81069d074a956f73225cab2612e0845eb",
+    "portrait": "assets/characters/npcs/remaining-hands/della-quorum-unseated-cost-v1.png",
+    "portraitSha256": "042a185697b53a9457afdadc91e9c1bcea2dab24af941563eab373eb3d63dbdc",
+    "silhouette": "A centre part frames the tired eyes and narrow chin. Three conductive threads pass beneath each row of sleeve seals. A vote unwinds from the left of the painting, its mark suspended between brass rings.",
+    "rear": "A high fall of iron-black hair divides into individual strands above the raised collar. Double stitching borders the split ash-grey twill panels.",
+    "views": {
+      "study": "456ae756b9914198eff7983c31d7e7a9e88e1946e62e3a380d70f3e1d2cf46cd",
+      "side": "89f660f00580743dc2e9002f2ebe1a48d3bf04038e65f999d1d10ef02a726b75",
+      "rear": "26a710a837acb8ee489dd03774dd63bf21185b0d7f1d5bd88d295bd1689a120f",
+      "combat": "1dd37f375082b27b0f2de1b844b97f402fe24c9b2fed5d37b14b4650e0630ac7"
+    },
+    "sheetSha256": "ebf6ec31b8003561890e6cfebaf9a49d74b78742ef491da9243d95627efab8a3"
+  },
+  "cast/subcanon_liora_seventh_apology": {
+    "sha256": "f306e11365a91e58fa45ebe0f916abbab11e46306aa4d5c94d9c44aaae7bd8d9",
+    "portrait": "site/model-catalog/portraits/cast-subcanon_liora_seventh_apology.webp",
+    "portraitSha256": "14f1d8f432be35206dd4de311a3aaf6bc10f484e65075e9469564ab2aa387f7f",
+    "silhouette": "Two loose plaits fall through the broken halo at her throat. Pearl sleeves open in overlapping points. The six landscapes close in three beats and open across the lifted palm.",
+    "rear": "Paired rows of three gilt mounts sit on the shoulder girdle outside the falling black veil. Gold vines branch along its pleats. Three ivory trains with continuous stitched borders fall in staggered tiers beneath it.",
+    "views": {
+      "study": "7596930de8efc57a04ec480e427e694c50e8905db429444d0f9c408aebe896b6",
+      "side": "487e12abba5b527ed8273e1dc394bdf6579367332d611b51b781a895cd3b2303",
+      "rear": "c3379cbe7cc729022069c182ec458d2bd13fb892fcbccb7c937c429e70449f23",
+      "combat": "4ed26ecfd624df0e35857e4344cfd42fd0dcfe61d11b5c777c03d02a62f002ec"
+    },
+    "sheetSha256": "d346daa0d69bfd1fe5cbb2ae5eedcde577c90e59272331614820cb9a637cd81b"
+  },
+  "cast/tesse_amble_shadow_midwife": {
+    "sha256": "57ebbdf1a391a9e6e822993e515c5a9daaeca5e44b9346533351a9dc9eac7e10",
+    "portrait": "site/model-catalog/portraits/cast-tesse_amble_shadow_midwife.webp",
+    "portraitSha256": "8ae94e517839d52dbe65d2830b5c63e567d24a425854c29b3bc327d56db1af59",
+    "silhouette": "Two translucent profiles turn outwards behind Tesse’s temples. Two independent pairs of hands attend five recessed black-glass shutters, each with a brass frame and its own hinge. Lavender, a loop, vials and folded linen hang from the belt.",
+    "rear": "Grey plaits rest on a short embroidered mantle between the shadows. Bent elbows and fingers frame the upper back above a layered civic apron with an unbleached hem.",
+    "views": {
+      "study": "5b21da49a3df43b95c638f07bd54c6941fa4f334654bcbc289565261c7c2f565",
+      "side": "bfcab05449d35ae74c52d0b13a452bce1196a879cd5bcc237474a834afffa068",
+      "rear": "1ff6d394babaed5b68956aa907f2e9422721771ee0b018b243b9c2a493857be2",
+      "combat": "c14463e51a730256164830dfb77f900e6f2f6d7ca0f3f1910f6dfb62e017ac4b"
+    },
+    "sheetSha256": "852ffe6115fd7cccc2047bda4caffd36def9b6abc356908cf43ef91aa925429d"
+  },
+  "cast/arden_pike_orchard_sexton": {
+    "sha256": "bf31104fe59201a82b17686d495bec115fe3dc23763f29e8c9ebe882707599b4",
+    "portrait": "site/model-catalog/portraits/cast-arden_pike_orchard_sexton.webp",
+    "portraitSha256": "2d605cbbca696d72cf2d7760478349d332c5daebbebe5690eff7a87042f6fb64",
+    "silhouette": "Arden braces a straight D-gripped spade on its broad iron tip. Tied roots spill below the curled fingers. A lined mourning veil shelters a sunken, bearded face under tiny shelves of fungus.",
+    "rear": "The embroidered veil spreads over the shoulders above two layers of weathered wool. A cross-strap draws down to a seed pouch. The veil falls lower on the spade side.",
+    "views": {
+      "study": "051bb55d7be2f8bc6970c8a2f673ae7ae59f7333a6a85a0b870c6f8bbd93321e",
+      "side": "be2f1103bed3aef3bcaf5e87a6755a0f09f473d8a5c716347b242037a55c2051",
+      "rear": "ceaae48fb4dc800ccf2d85cfe5f76223fbab97f16f792a235a7cc6b05d285350",
+      "combat": "7e9a755d977cf510c734200b20f3a85f32b9c92e858b8cc9e560a3f8fa23d347"
+    },
+    "sheetSha256": "8e7b1405bfdc67fec54857b13cd7bb9412365ec322de0baf2aec87b968ceb1af"
+  },
+  "cast/cail_orren_executor_face_without_body": {
+    "sha256": "9fd7f271492be0bba14ebe063583f244bb36db4ed13118858e965aadc4523d12",
+    "portrait": "site/model-catalog/portraits/cast-cail_orren_executor_face_without_body.webp",
+    "portraitSha256": "d14a63daf751ed0a1d9bcf2095e0746e9ac3dcf2a43ae5719ba64c573e19bf8c",
+    "silhouette": "An unbroken convex silver mirror fills the gilt frame over the cravat. Cail opens both legs of the brass dividers, tracing a graduated arc from their central pivot.",
+    "rear": "A tied queue of grey hair overlaps the standing collar. The embroidered blue mantle splits over the valise, sealed documents and tube of deeds. Two offset hems spread when he turns.",
+    "views": {
+      "study": "07f05ddb2cc7e6e353d7c1996dff75b6fa0a3a1788f58fda45dd79710603008f",
+      "side": "4039aac0ceac7ff847a167e99ff71cb801366a0699dffa877a680f88ba237515",
+      "rear": "0e4cf5107d5abddc4ea407d388e525b524de5d3456ae1d6f2414eeca26b81f9a",
+      "combat": "2806cfbe8746df71848ba2f769976136ec2bb515ec60841e1314d774e5dab90b"
+    },
+    "sheetSha256": "56721bd4482ebfbfd95253f51ff99a006fc5361d962dc702e98ca2af42e9c4d9"
   }
 }

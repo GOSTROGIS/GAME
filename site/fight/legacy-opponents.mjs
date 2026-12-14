@@ -908,6 +908,36 @@ export const legacyProfiles={
     move:[48,2.85,0,2.13,'The cup tips forward. Leave the circle before the water hits the ground.',{radius:.673,engage:2.177}],
     recovery:1.09
   },
+  arden_pike_orchard_sexton:{
+    group:'cast',name:'Arden Pike',region:'Cairnmarket',
+    opponentTraining:{vigor:2,endurance:3,strength:3,dexterity:1,resolve:1},
+    move:[50,2.245,0,2.121,'Watch the tied roots. When they fan out above his veil, step past his free hand.',{radius:.586,engage:1.659,centers:[[-.341,1.659]]}],
+    recovery:1.188
+  },
+  tesse_amble_shadow_midwife:{
+    group:'cast',name:'Tesse Amble',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:3,focus:1},
+    move:[46,1.24,0,2.11,'Five shutters light in sequence. Step clear as both shadows turn to face you.',.59],
+    recovery:1.04
+  },
+  della_quorum_unseated_cost:{
+    group:'cast',name:'Della Quorum',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:3,focus:2},
+    move:[49,2.47,0,2.13,'Della lifts the dated seals on her sleeve. Slip aside as the three lines straighten.',.58],
+    recovery:1.08
+  },
+  cail_orren_executor_face_without_body:{
+    group:'cast',name:'Cail Orren',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[43,2.858,0,2.11,'Cail opens the brass dividers and draws an arc. Move across the line before the last mark appears.',.84],
+    recovery:1.14
+  },
+  subcanon_liora_seventh_apology:{
+    group:'cast',name:'Subcanon Liora',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[50,2.36,0,2.13,'The landscapes fold away, one pair at a time. Step aside as the glass opens and her palm rises.',.54],
+    recovery:1.04
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

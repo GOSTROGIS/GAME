@@ -1291,3 +1291,13 @@ Compare the old studies in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.m
 * [Eri Cinderglass](../../../docs/animation/eri-cinderglass-descendant-in-dispute.gif) · `eri.py` · Contact falls on frame 53 at 24 fps.
 * [Ilyen Doorborn](../../../docs/animation/ilyen-doorborn-outer-age.gif) · `ilyen.py` · Contact falls on frame 34 at 24 fps.
 * [Orra Rain-in-Ribs](../../../docs/animation/orra-rain-in-ribs.gif) · `orrarain.py` · Contact falls on frame 47 at 24 fps.
+
+### The shadow at the hearing
+
+Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+
+* [Arden Pike](../../../docs/animation/arden-pike-orchard-sexton.gif) · `arden.py` · Contact falls on frame 50 at 24 fps.
+* [Tesse Amble](../../../docs/animation/tesse-amble-shadow-midwife.gif) · `tesse.py` · Contact falls on frame 46 at 24 fps.
+* [Della Quorum](../../../docs/animation/della-quorum-unseated-cost.gif) · `della.py` · Contact falls on frame 49 at 24 fps.
+* [Cail Orren](../../../docs/animation/cail-orren-executor-face-without-body.gif) · `cail.py` · Contact falls on frame 43 at 24 fps.
+* [Subcanon Liora](../../../docs/animation/subcanon-liora-seventh-apology.gif) · `liora.py` · Contact falls on frame 50 at 24 fps.

@@ -1042,6 +1042,48 @@ Orra knew what the empty chair meant. Every time the village voted on departure,
 
 The eaves lift as the lungs fill. Sidestep before Orra releases the rain. Contact falls on frame 47 at 24 fps.
 
+## The shadow at the hearing
+
+### Arden Pike
+
+[Strike](animation/arden-pike-orchard-sexton.gif) · [Four views](../site/model-catalog/views/cast-arden_pike_orchard_sexton.webp) · [Face study](arden-pike-orchard-sexton-face.jpg)
+
+Arden brought a basket of pallid roots to the hearing. His funeral tag was blank. The clerk asked who had dug the roots. Arden pushed the basket under the table and waited until the floorboards began to answer.
+
+Watch the tied roots. When they fan out above his veil, step past his free hand. Contact falls on frame 50 at 24 fps.
+
+### Tesse Amble
+
+[Strike](animation/tesse-amble-shadow-midwife.gif) · [Four views](../site/model-catalog/views/cast-tesse_amble_shadow_midwife.webp) · [Face study](tesse-amble-shadow-midwife-face.jpg)
+
+Tesse caught the movement behind the clerk’s chair in her fifth shutter. Her shadow knelt down and lifted a root as carefully as a newborn. Two profiles bloomed in the glass. Only one belonged to Tesse.
+
+Five shutters light in sequence. Step clear as both shadows turn to face you. Contact falls on frame 46 at 24 fps.
+
+### Della Quorum
+
+[Strike](animation/della-quorum-unseated-cost.gif) · [Four views](../site/model-catalog/views/cast-della_quorum_unseated_cost.webp) · [Face study](della-quorum-unseated-cost-face.jpg)
+
+The second profile asked for a seat. Della knew the exact width of the chairs and the weight needed to lower one. She had written both requirements herself. While she looked for a clean page, the first seal on her sleeve expired.
+
+Della lifts the dated seals on her sleeve. Slip aside as the three lines straighten. Contact falls on frame 49 at 24 fps.
+
+### Cail Orren
+
+[Strike](animation/cail-orren-executor-face-without-body.gif) · [Four views](../site/model-catalog/views/cast-cail_orren_executor_face_without_body.webp) · [Face study](cail-orren-executor-face-without-body-face.jpg)
+
+Cail held his empty socket over the seal. It answered in the voice he had taught the glass to make. He told the clerk to strike the answer from the record. On the far side of the table, a woman in a black veil began to weep.
+
+Cail opens the brass dividers and draws an arc. Move across the line before the last mark appears. Contact falls on frame 43 at 24 fps.
+
+### Subcanon Liora
+
+[Strike](animation/subcanon-liora-seventh-apology.gif) · [Four views](../site/model-catalog/views/cast-subcanon_liora_seventh_apology.webp) · [Face study](subcanon-liora-seventh-apology-face.jpg)
+
+Liora lifted her veil to apologise. The first six apologies cast six shadows through her wings. The seventh spoke from the empty chair. Cail closed his instrument before the clerk could ask it to repeat the words.
+
+The landscapes fold away, one pair at a time. Step aside as the glass opens and her palm rises. Contact falls on frame 50 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
