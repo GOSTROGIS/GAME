@@ -7502,5 +7502,89 @@
       "combat": "2cf82aaf1f66a0b6c6cea6a166cd2962aac539578a01c0960512445e17d38512"
     },
     "sheetSha256": "fe46de145c40171e4563822ccffc06625ecb83dd2c9dfd6e3766a5ad6cd592c9"
+  },
+  "register/maisy_kepp": {
+    "sha256": "c97162530ba4a0d071fbbba448fe4857178c3e1f566b6651401726858bcc4b4e",
+    "portrait": "site/factions/order_of_the_last_bed/maisy_kepp.png",
+    "portraitSha256": "17387ce01569c76734bfc3c80d441ab50394c839193774681b4f07d3af2729fe",
+    "silhouette": "Eleven folded pillowcases tucked under a freckled chin. At the first light the linen lifts in sequence and the last warmth leaves the ninth fold.",
+    "rear": "Her red scarf tails stream past a broken brass sun on a leather support. Rope binding gathers the dark blue habit at the waist.",
+    "views": {
+      "study": "6e24279df4585bce5c38641a387a871fd921fae1fff213bb3ba643b36f9c327a",
+      "side": "d5d76fe81d071191f0b5ad1e7e86bbb285d0344016981f285c8f64d4c8aae282",
+      "rear": "ff72ac889bff7ccc2a7af290ad66127e489a0c6edec75c8a9a427bb0d22abadf",
+      "combat": "8f3850eba6893df1d06ff4d3008b10eaa78bb8bc1a7210388c7defd34e23f457"
+    },
+    "sheetSha256": "15cb02eb5baed816abf03c629eeb74a882c135225d785f0795cc6d42be378d51"
+  },
+  "register/fenn_docket": {
+    "sha256": "02d5b81816635dea23f41ad2b93c0f9f283abd188340ae715a27981802195253",
+    "portrait": "site/factions/order_of_the_last_bed/fenn_docket.png",
+    "portraitSha256": "065259ca1d0980773a19f9563dc4ce09295cb95d98e2f7668b030c6ca0027dc2",
+    "silhouette": "Two brass keys dangle from a ledger opposite a towering quill. The clerk curls a violet moustache under his spectacles. Two embroidered strips of silk flank the damask buttons.",
+    "rear": "A halo of soldered needles is visible between the high joints of the wings. Overlapping fans part to clear the embroidered hem.",
+    "views": {
+      "study": "d17087cb4a2a3f59e4e2b33c98a2664c6fc149d2eadc1af98522562ed64ec3c5",
+      "side": "58400c882c006219b75b233a82ec8ee151538fda4d92c272fb0dc0fa9764da6a",
+      "rear": "59fa64e9a299fe6f6a53ffa71a8d4930dfb7bd488f6807ef7e30360c2bc9a0ba",
+      "combat": "867d7a14d594e01ac8cf740939336cf6b56c8e4409f68f1d6fe171e552e8b268"
+    },
+    "sheetSha256": "cf7ede6d32639de9635863809caa2d15a1d6c7c3947d5da911d5047ffce63b2f"
+  },
+  "register/avice_carrow": {
+    "sha256": "fa52f4f19463fbdcc414f8c212aeeb8892f8b0ecf1cf5829594bf266df68cd12",
+    "portrait": "site/factions/order_of_the_last_bed/avice_carrow.png",
+    "portraitSha256": "76c65e6cf9896dab80807f8eb75d344c483b4438cd9441eee0b862d85819d61c",
+    "silhouette": "Gold and ice lanterns fall to different heights beside the pleated cape. A white scar divides her left brow.",
+    "rear": "Three courses of stitched pearl linen flare over a plum gown. White pins hold the coiled hair above her nape.",
+    "views": {
+      "study": "6b917848ce056750768d54c89f62d0800e6fcc7865e93dd4abc6dc5c9ddc0918",
+      "side": "edea884e72651b22ba5af0e7d698e659094f63126be26d43e72f5f320f692758",
+      "rear": "0fbad7da32131ad782c566741da6b093741e14d096e46d33912f1de2b699056f",
+      "combat": "d5c98152a1c2b6311edd9ef2bd14b55a180b0651620c5b612514708b119f590e"
+    },
+    "sheetSha256": "9921dee0dcb874e129fc7dcc775feac9e886c202d89d1133ebd56fe6a13915b5"
+  },
+  "register/sut_the_underclerk": {
+    "sha256": "29ce42c6841f7c85e15b0c73b57672c86b2383e212a403c47c0352f01ca8e1cb",
+    "portrait": "site/factions/ninth_hour/sut_the_underclerk.png",
+    "portraitSha256": "e356931713081296e9a1a7f6a37e0897950b7f64e2d331148bc32b6285abeb7b",
+    "silhouette": "The Underclerk measures time in drops of ink from his living quill. He holds three sealed hospice rolls opposite the seal of office.",
+    "rear": "A ring of nine inverted spikes floats above two ram horns. Tallied stoles, bells and oxblood cloth shift beneath his chapel armour.",
+    "views": {
+      "study": "f53278750cb30aaa3c71de9542d16002cfae379a135df19c35e31b9b2d5ebefa",
+      "side": "adbf63b7e0356a8f6afc8f1dcb1b44839db76deef3c67c250162a27f1c86beff",
+      "rear": "49d86455b755c77739cf40bf61338a0e846a9e5097feb9c850e8b82e9db1d0b8",
+      "combat": "4cc9b342a8d51ac509a501f6c9e84c17ba304499edfee61b45fe5e378f41e192"
+    },
+    "sheetSha256": "b040cc3c4e2411ef8935cf1c5ca9ce16ed86db87683464cc51b61f0963887275"
+  },
+  "register/hobbis_wax": {
+    "sha256": "102458db5234b217bcab728a517d4932692cffd1d7129ed2a35142a5f4fd72d4",
+    "portrait": "site/factions/ninth_hour/hobbis_wax.png",
+    "portraitSha256": "44f4257f9c6d545034ee3a16576fa32a11e9720981a125bacf819e851225a634",
+    "silhouette": "Two eyes look out of a scarlet palm. A halo hangs below the witch’s blind mouth, suspended by the chains on her horns.",
+    "rear": "Linen ribbons bearing old wax marks trail over a heavy mantle, its torn hem lined with red. The crooks of both horns turn inward.",
+    "views": {
+      "study": "9769bde6f471ad43e0f0b40e6eefa666c48c2d119d9a74b52f2aaf864bc8b812",
+      "side": "80f3b70b29ec4f0aef9c527459fc3cb6581ff1baaa845f339d89a8cc044db787",
+      "rear": "af7d82796093d4e9ef38bb9d37598356505c9150f7bb121340c65f2805de3267",
+      "combat": "e2f2db58f913bd989b8fd67716df100fc90a592bf724458290224c754cf2f508"
+    },
+    "sheetSha256": "d24d667cdc375b191ec6717096b45129aef1b030862af461b3386a0863fa0301"
+  },
+  "register/old_varkel": {
+    "sha256": "11f8790671ba4595be6aa427f73b11c775866a2ffd4af4ede7cb9d4c7cc0c280",
+    "portrait": "site/factions/ninth_hour/old_varkel.png",
+    "portraitSha256": "2da44e017df8f03b03bfbdf0a54e3f9d6a68e0230407c9d7f1dd79dadeee6a80",
+    "silhouette": "Mismatched oxhide work boot and blue slipper swing on separate strings beneath his fist. A split carpet shoe exposes each cloven hoof.",
+    "rear": "Lank plaits fall over a heavy steward coat under a crooked halo. Four borrowed shoes and a lantern pitch beneath the two rails.",
+    "views": {
+      "study": "29735b5af9065e4b8971c47163ff017d64508e6a4e78a6855994c60a6fec4824",
+      "side": "3e16bf6e4d6ed11b9681f93a5e5d2d0023ed6937e9350e5166cbd10c8845f11f",
+      "rear": "c003185e82e9217643c66cb5ed6b10a10b5741688bc6d11230a50642057a1ce1",
+      "combat": "30239fd50515e7b01f44c39abb5603a6401b1c25ffa30f1433a7e2b53c1cc845"
+    },
+    "sheetSha256": "d9a427b4442e6877795b1916d585dfb9ed83f64fcf706aa9011c75a683d73747"
   }
 }

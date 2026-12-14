@@ -2018,3 +2018,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Sable Trine](../../../docs/animation/sable-trine.gif) · `sabletrine.py` · Contact falls on frame 50 at 24 fps.
 * [Orxa Null](../../../docs/animation/orxa-null.gif) · `orxanull.py` · Contact falls on frame 48 at 24 fps.
 * [Brenz Gloam](../../../docs/animation/brenz-gloam.gif) · `brenzgloam.py` · Contact falls on frame 92 at 24 fps.
+
+### Eleven clean pillowcases
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#eleven-clean-pillowcases). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Maisy Kepp](../../../docs/animation/maisy-kepp.gif) · `maisykepp.py` · Contact falls on frame 52 at 24 fps.
+* [Fenn Docket](../../../docs/animation/fenn-docket.gif) · `fenndocket.py` · Contact falls on frame 49 at 24 fps.
+* [Avice Carrow](../../../docs/animation/avice-carrow.gif) · `avicecarrow.py` · Contacts fall on frames 39 and 52 at 24 fps.
+* [Sut the Underclerk](../../../docs/animation/sut-the-underclerk.gif) · `sutunderclerk.py` · Contact falls on frame 50 at 24 fps.
+* [Hobbis Wax](../../../docs/animation/hobbis-wax.gif) · `hobbiswax.py` · Contact falls on frame 48 at 24 fps.
+* [Old Varkel](../../../docs/animation/old-varkel.gif) · `oldvarkel.py` · Contact falls on frame 73 at 24 fps.

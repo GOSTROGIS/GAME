@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['maisy_kepp', {
+    house: 'order_of_the_last_bed',
+    alt: "Maisy carries eleven white pillowcases through the empty ward, one glowing warmly beneath her broken halo.",
+  }],
+  ['fenn_docket', {
+    house: 'order_of_the_last_bed',
+    alt: "Fenn Docket holds a quill and a violet ledger with two keys. His smiling violet moustache curls up beneath a thin gold halo.",
+  }],
+  ['avice_carrow', {
+    house: 'order_of_the_last_bed',
+    alt: "Avice Carrow holds an amber lantern high and a blue one low between two beds in the pearl ward.",
+  }],
+  ['sut_the_underclerk', {
+    house: 'ninth_hour',
+    alt: "Black ink drips from the feather growing out of Sut’s chin as he presents three wax seals beneath nine iron spikes.",
+  }],
+  ['hobbis_wax', {
+    house: 'ninth_hour',
+    alt: "Hobbis raises a dripping scarlet hand with two bright eyes. A wolf stamp hangs below her blind smile and rusted halo.",
+  }],
+  ['old_varkel', {
+    house: 'ninth_hour',
+    alt: "Black hooves split Old Varkel’s carpet slippers as he dangles an embroidered blue shoe and a single heavy work boot from the same lace.",
+  }],
   ['tove_brail', {
     house: 'brass_ward',
     alt: "Tove raises her blue saucer to the voices, the bellows at her back trailing steam over an iron hand.",

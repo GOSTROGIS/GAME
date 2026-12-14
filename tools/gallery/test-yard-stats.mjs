@@ -190,6 +190,18 @@ test('six fighters in the ninth stroke train distinct builds at equal cost',()=>
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in eleven clean pillowcases train distinct builds at equal cost',()=>{
+  const witnesses={"maisy_kepp": "order_of_the_last_bed", "fenn_docket": "order_of_the_last_bed", "avice_carrow": "order_of_the_last_bed", "sut_the_underclerk": "ninth_hour", "hobbis_wax": "ninth_hour", "old_varkel": "ninth_hour"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

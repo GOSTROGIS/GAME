@@ -1008,6 +1008,43 @@ export const legacyProfiles={
     move:[92,2.659,0,2.288,'Let the eighth bell pass. When the blue wire slips, move behind the fork.',{radius:0.736,engage:1.923,centers:[[0.183,1.923]]}],
     recovery:2.016
   },
+  maisy_kepp:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Maisy Kepp',region:'Hollow Abbey',
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:2,focus:1},
+    move:[52,2.574,0,1.992,'Wait for the top two pillowcases to lift. Step off the seam before the sun breaks through.',.867],
+    recovery:1.27
+  },
+  fenn_docket:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Fenn Docket',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[49,2.405,0,2.266,'The clerk raises his quill and lifts both wings. Sidestep the inkblot as the nib comes down.',.58],
+    recovery:1.23
+  },
+  avice_carrow:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Avice Carrow',region:'Hollow Abbey',
+    grazes:[[39,.37]],
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[52,2.506,0,2.215,'Leave the lantern pools before blue follows gold.',{radius:0.46,engage:2.046,centers:[[-.325,2.046],[.325,2.046]]}],
+    recovery:1.21
+  },
+  sut_the_underclerk:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Sut the Underclerk',region:'Smothered Kiln',
+    opponentTraining:{vigor:1,endurance:1,dexterity:4,resolve:1,focus:3},
+    move:[50,1.429,0,2.200,'Wait for the second drop of ink.',.411],
+    recovery:1.23
+  },
+  hobbis_wax:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Hobbis Wax',region:'Smothered Kiln',
+    opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:1,resolve:3,focus:1},
+    move:[48,2.46,0,2.312,'Hobbis turns the wolf stamp. Leave the line of her palm when its lower eye opens.',.49],
+    recovery:1.26
+  },
+  old_varkel:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Old Varkel',region:'Smothered Kiln',
+    opponentTraining:{vigor:2,endurance:3,strength:3,resolve:1,focus:1},
+    move:[73,2.756,0,2.310,'When he lifts the rack, slip inside the swinging blue slipper before the boot comes round.',{radius:0.759,engage:1.997,centers:[[0.119,1.997]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

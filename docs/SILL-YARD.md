@@ -3918,6 +3918,56 @@ Brenz let the hammer fall a hair later than yesterday. On the far side of the gl
 
 Let the eighth bell pass. When the blue wire slips, move behind the fork. Contact falls on frame 92 at 24 fps.
 
+## Eleven clean pillowcases
+
+### Maisy Kepp
+
+[Strike](animation/maisy-kepp.gif) · [Four views](../site/model-catalog/views/register-maisy_kepp.webp) · [Face study](maisy-kepp-face.jpg)
+
+Maisy folded the warm pillowcase around her hands. By the time she reached the laundry door, she could feel a pulse between her thumbs.
+
+Wait for the top two pillowcases to lift. Step off the seam before the sun breaks through. Contact falls on frame 52 at 24 fps.
+
+### Fenn Docket
+
+[Strike](animation/fenn-docket.gif) · [Four views](../site/model-catalog/views/register-fenn_docket.webp) · [Face study](fenn-docket-face.jpg)
+
+Fenn wrote two names against the same bed and left the book open. The first complaint came in a hand he had last seen on a burial slip.
+
+The clerk raises his quill and lifts both wings. Sidestep the inkblot as the nib comes down. Contact falls on frame 49 at 24 fps.
+
+### Avice Carrow
+
+[Strike](animation/avice-carrow.gif) · [Four views](../site/model-catalog/views/register-avice_carrow.webp) · [Face study](avice-carrow-face.jpg)
+
+Avice held a lamp over each sleeper. As Vesper passed between them both flames bent towards the empty space.
+
+Leave the lantern pools before blue follows gold. Contacts fall on frames 39 and 52 at 24 fps.
+
+### Sut the Underclerk
+
+[Strike](animation/sut-the-underclerk.gif) · [Four views](../site/model-catalog/views/register-sut_the_underclerk.webp) · [Face study](sut-the-underclerk-face.jpg)
+
+Sut signed the receipt and blew on the ink. When the parcel finally arrived, his signature was already dry on the inside of the wrapper.
+
+Wait for the second drop of ink. Contact falls on frame 50 at 24 fps.
+
+### Hobbis Wax
+
+[Strike](animation/hobbis-wax.gif) · [Four views](../site/model-catalog/views/register-hobbis_wax.webp) · [Face study](hobbis-wax-face.jpg)
+
+Hobbis turned her palm to the light. Both golden eyes closed as she laid a fingertip inside the print of the wolf.
+
+Hobbis turns the wolf stamp. Leave the line of her palm when its lower eye opens. Contact falls on frame 48 at 24 fps.
+
+### Old Varkel
+
+[Strike](animation/old-varkel.gif) · [Four views](../site/model-catalog/views/register-old_varkel.webp) · [Face study](old-varkel-face.jpg)
+
+Old Varkel tied a dancing shoe to a miner’s boot and slipped them under the bench. All night they tugged at the knot in opposite directions.
+
+When he lifts the rack, slip inside the swinging blue slipper before the boot comes round. Contact falls on frame 73 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

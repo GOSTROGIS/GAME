@@ -6929,6 +6929,17 @@
       "Yield": 74
     }
   },
+  "fa52f4f19463fbdcc414f8c212aeeb8892f8b0ecf1cf5829594bf266df68cd12": {
+    "key": "register/avice_carrow",
+    "frames": {
+      "Idle": 119,
+      "Move": 53,
+      "Attack": 96,
+      "Hit": 28,
+      "Victory": 111,
+      "Yield": 91
+    }
+  },
   "20db1568255a31ccea043aac6b93778801b608ee329fe860f73ec8953d4596a2": {
     "key": "register/avice_quoin",
     "frames": {
@@ -7226,6 +7237,17 @@
       "Yield": 73
     }
   },
+  "02d5b81816635dea23f41ad2b93c0f9f283abd188340ae715a27981802195253": {
+    "key": "register/fenn_docket",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "890f948cfc9c6aa3f721a1d62390336c1b9cf6812b3b8be42cbae1e1287329ec": {
     "key": "register/ferran_wheal",
     "frames": {
@@ -7400,6 +7422,17 @@
       "Hit": 24,
       "Victory": 94,
       "Yield": 74
+    }
+  },
+  "102458db5234b217bcab728a517d4932692cffd1d7129ed2a35142a5f4fd72d4": {
+    "key": "register/hobbis_wax",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee": {
@@ -7611,6 +7644,17 @@
       "Yield": 92
     }
   },
+  "c97162530ba4a0d071fbbba448fe4857178c3e1f566b6651401726858bcc4b4e": {
+    "key": "register/maisy_kepp",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "88fd4e9dffece60a7807dba03ad8d1aba0c83b386de5ebf7fece915a4bf17950": {
     "key": "register/mardek_twice_paid",
     "frames": {
@@ -7763,6 +7807,17 @@
       "Hit": 28,
       "Victory": 92,
       "Yield": 76
+    }
+  },
+  "11f8790671ba4595be6aa427f73b11c775866a2ffd4af4ede7cb9d4c7cc0c280": {
+    "key": "register/old_varkel",
+    "frames": {
+      "Idle": 161,
+      "Move": 49,
+      "Attack": 128,
+      "Hit": 39,
+      "Victory": 187,
+      "Yield": 109
     }
   },
   "3546c0f8e8dfc46273547e0f25c685617f4a561b50571f785437ed54047ac6ef": {
@@ -8071,6 +8126,17 @@
       "Hit": 24,
       "Victory": 82,
       "Yield": 70
+    }
+  },
+  "29ce42c6841f7c85e15b0c73b57672c86b2383e212a403c47c0352f01ca8e1cb": {
+    "key": "register/sut_the_underclerk",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "3b4040dd2f2eb30b8166db8967fb08fbcbdbdaa48284430d53a3a0c8ba9f4818": {
