@@ -1196,6 +1196,42 @@ export const legacyProfiles={
     move:[74,2.923,0,2.121,'Wait for both wheels to reverse. Step clear of the chair before the bell swings.',{radius:0.741,engage:2.182,centers:[[0.0,2.182]]}],
     recovery:1.677
   },
+  mott_sumner:{
+    group:'register',catalog:'register',register:'noon_exiles',name:'Mott Sumner',region:'White Meridian',
+    opponentTraining:{vigor:3,endurance:2,strength:1,resolve:3,focus:1},
+    move:[55,2.817,0,2.267,'Mott raises both broken shafts. Step across the rut as the hub turns white.',.48],
+    recovery:1.37
+  },
+  orin_wakefield:{
+    group:'register',catalog:'register',register:'lock_brethren',name:'Orin Wakefield',region:'Sluice Chapel',
+    opponentTraining:{vigor:2,endurance:2,dexterity:1,resolve:2,focus:3},
+    move:[49,2.326,0,2.106,'He raises the handkerchief and takes a breath. Step clear of the three rings as the pipe turns.',.58],
+    recovery:1.23
+  },
+  merrin_dale:{
+    group:'register',catalog:'register',register:'pale_assize',name:'Merrin Dale',region:'Pale Measure',
+    opponentTraining:{endurance:1,strength:1,dexterity:4,resolve:1,focus:3},
+    move:[54,2.639,0,2.122,'Clear the rosette when she raises the pastry mould.',{radius:0.514,engage:2.125}],
+    recovery:1.273
+  },
+  gill_yander:{
+    group:'register',catalog:'register',register:'chain_divers',name:'Gill Yander',region:'Anchor Field',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:2,resolve:1},
+    move:[50,1.769,0,2.047,'The sail fills as Gill hauls up the chain.',.411],
+    recovery:1.23
+  },
+  dissy_elder:{
+    group:'register',catalog:'register',register:'cinder_vigil',name:'Dissy Elder',region:'Smothered Kiln',
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:2,focus:1},
+    move:[48,2.37,0,1.812,'Dissy turns the rejection stamp toward you. Slip across the floor before she presses it down.',.51],
+    recovery:1.14
+  },
+  kessa_dulm:{
+    group:'register',catalog:'register',register:'root_choir',name:'Kessa Dulm',region:'Hearthmere Underways',
+    opponentTraining:{vigor:1,endurance:2,strength:3,dexterity:1,resolve:3},
+    move:[82,2.586,0,2.193,'Let the first swing pass. When the roots tighten over the light, step behind her.',{radius:0.774,engage:1.812,centers:[[0.03,1.812]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

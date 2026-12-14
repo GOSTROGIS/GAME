@@ -7171,6 +7171,17 @@
       "Yield": 68
     }
   },
+  "4e2927b15d69192d303f673b04b62cd0f37e08d10a90273d5b94677abcdecec1": {
+    "key": "register/dissy_elder",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "b586d75c139755c8062dd618a4a785c8981e70261ac35348da52f346c7d36b40": {
     "key": "register/dol_veyra",
     "frames": {
@@ -7367,6 +7378,17 @@
       "Hit": 24,
       "Victory": 98,
       "Yield": 82
+    }
+  },
+  "371f09dcaaac5d6b5a4933781f5bf92c0d6caa5fe7dca4b87628f5e2e2e04f0b": {
+    "key": "register/gill_yander",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495": {
@@ -7622,6 +7644,17 @@
       "Yield": 86
     }
   },
+  "9371aa32bcb6f8a28b5978bfe4772c1f65130664fa6825461a28874593f6ebdd": {
+    "key": "register/kessa_dulm",
+    "frames": {
+      "Idle": 172,
+      "Move": 56,
+      "Attack": 132,
+      "Hit": 36,
+      "Victory": 206,
+      "Yield": 107
+    }
+  },
   "0efaf4fa34fdf789468cb9645a37481754fdfc2c1f44ea33f66c6759a6c1f05d": {
     "key": "register/kethran",
     "frames": {
@@ -7798,6 +7831,17 @@
       "Yield": 60
     }
   },
+  "b53f4c8b43bbe42316cad6624937f952a370494594a7ede5786be366fe1c5a84": {
+    "key": "register/merrin_dale",
+    "frames": {
+      "Idle": 124,
+      "Move": 56,
+      "Attack": 94,
+      "Hit": 27,
+      "Victory": 127,
+      "Yield": 98
+    }
+  },
   "d15562a4957d7d89a7bdf2ce5a9ae1f90e796fa28493fca1674a7c03de391c04": {
     "key": "register/merrit_knoxall",
     "frames": {
@@ -7851,6 +7895,17 @@
       "Hit": 20,
       "Victory": 98,
       "Yield": 78
+    }
+  },
+  "24657ce5784e0984a3adfcdb72c7612031dfb7da130213042ff6d23ded734122": {
+    "key": "register/mott_sumner",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "24ef855bab38f1613a8d0dee032445d103531446a5324ea14fc42ab8cbe6f65e": {
@@ -7950,6 +8005,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "df484c67c8e7a8ea41965f6288a503d7673af9db03fb2864c42f190844a0bb2c": {
+    "key": "register/orin_wakefield",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "3546c0f8e8dfc46273547e0f25c685617f4a561b50571f785437ed54047ac6ef": {

@@ -2073,3 +2073,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#a
 * [Clem Arbour](../../../docs/animation/clem-arbour.gif) · `clemarbour.py` · Contact falls on frame 50 at 24 fps.
 * [Rozel Hook](../../../docs/animation/rozel-hook.gif) · `rozelhook.py` · Contact falls on frame 48 at 24 fps.
 * [Gann Orlop](../../../docs/animation/gann-orlop.gif) · `gannorlop.py` · Contact falls on frame 74 at 24 fps.
+
+### A place to sleep
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#a-place-to-sleep). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Mott Sumner](../../../docs/animation/mott-sumner.gif) · `mottsumner.py` · Contact falls on frame 55 at 24 fps.
+* [Orin Wakefield](../../../docs/animation/orin-wakefield.gif) · `orinwakefield.py` · Contact falls on frame 49 at 24 fps.
+* [Merrin Dale](../../../docs/animation/merrin-dale.gif) · `merrindale.py` · Contact falls on frame 54 at 24 fps.
+* [Gill Yander](../../../docs/animation/gill-yander.gif) · `gillyander.py` · Contact falls on frame 50 at 24 fps.
+* [Dissy Elder](../../../docs/animation/dissy-elder.gif) · `dissyelder.py` · Contact falls on frame 48 at 24 fps.
+* [Kessa Dulm](../../../docs/animation/kessa-dulm.gif) · `kessadulm.py` · Contact falls on frame 82 at 24 fps.

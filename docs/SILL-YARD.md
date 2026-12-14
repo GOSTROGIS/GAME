@@ -4168,6 +4168,56 @@ Gann knew the turn for the hospital by the captain’s sharp intake of breath. H
 
 Wait for both wheels to reverse. Step clear of the chair before the bell swings. Contact falls on frame 74 at 24 fps.
 
+## A place to sleep
+
+### Mott Sumner
+
+[Strike](animation/mott-sumner.gif) · [Four views](../site/model-catalog/views/register-mott_sumner.webp) · [Face study](mott-sumner-face.jpg)
+
+Mott laid a folded coat in the wheel rut and went to sleep. Across the horizon the cart came to rest, one wheel lifted just clear of the ground.
+
+Mott raises both broken shafts. Step across the rut as the hub turns white. Contact falls on frame 55 at 24 fps.
+
+### Orin Wakefield
+
+[Strike](animation/orin-wakefield.gif) · [Four views](../site/model-catalog/views/register-orin_wakefield.webp) · [Face study](orin-wakefield-face.jpg)
+
+Orin cleared his throat as the choir reached the gap. In the back pew a child picked up the middle part and carried it all the way home.
+
+He raises the handkerchief and takes a breath. Step clear of the three rings as the pipe turns. Contact falls on frame 49 at 24 fps.
+
+### Merrin Dale
+
+[Strike](animation/merrin-dale.gif) · [Four views](../site/model-catalog/views/register-merrin_dale.webp) · [Face study](merrin-dale-face.jpg)
+
+A grocer brought Merrin a brass ounce with a bite out of it. She filed away the little tooth marks and gave him two real biscuits for his trouble.
+
+Clear the rosette when she raises the pastry mould. Contact falls on frame 54 at 24 fps.
+
+### Gill Yander
+
+[Strike](animation/gill-yander.gif) · [Four views](../site/model-catalog/views/register-gill_yander.webp) · [Face study](gill-yander-face.jpg)
+
+At the first knock on the hull Gill hung his damp coat over the cabin lamp. The men on the quay counted one shadow and marked the Fallow empty except for the watch.
+
+The sail fills as Gill hauls up the chain. Contact falls on frame 50 at 24 fps.
+
+### Dissy Elder
+
+[Strike](animation/dissy-elder.gif) · [Four views](../site/model-catalog/views/register-dissy_elder.webp) · [Face study](dissy-elder-face.jpg)
+
+Dissy found a loose thread in every blanket the kiln sent up that winter. On the last cold night she taught the new inspector how to pull one.
+
+Dissy turns the rejection stamp toward you. Slip across the floor before she presses it down. Contact falls on frame 48 at 24 fps.
+
+### Kessa Dulm
+
+[Strike](animation/kessa-dulm.gif) · [Four views](../site/model-catalog/views/register-kessa_dulm.webp) · [Face study](kessa-dulm-face.jpg)
+
+At dawn Kessa put the Spadeleys’ key back in the lock. Their voices fell silent as she laid fresh straw, then started up again over who would get the bed by the stairs.
+
+Let the first swing pass. When the roots tighten over the light, step behind her. Contact falls on frame 82 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

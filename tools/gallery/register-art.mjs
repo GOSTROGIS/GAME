@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['mott_sumner', {
+    house: 'noon_exiles',
+    alt: "Mott Sumner stares skyward as a wooden wheel turns around a burning hub between the folds of his indigo cloak.",
+  }],
+  ['orin_wakefield', {
+    house: 'lock_brethren',
+    alt: "Orin Wakefield holds a long brass pipe and a lace handkerchief. His scarlet shoes show beneath his blue robe and gold wave trim.",
+  }],
+  ['merrin_dale', {
+    house: 'pale_assize',
+    alt: "Merrin Dale raises a brass flower between burnished fingers. Its pastry mould rests in her other hand beside a bundle of cinnamon.",
+  }],
+  ['gill_yander', {
+    house: 'chain_divers',
+    alt: "Gill Yander stands in the flooded hold, brass hoops around his ankles and the tiny blue cabin of the Fallow alight in his palm.",
+  }],
+  ['dissy_elder', {
+    house: 'cinder_vigil',
+    alt: "Dissy carries three rejected blankets and a cross stamp. Pink cheeks and tear tracks show through a mask of soot.",
+  }],
+  ['kessa_dulm', {
+    house: 'root_choir',
+    alt: "Kessa Dulm raises her hand to listen in the cellar orchard. Rows of iron keys are sewn into her green skirt below a golden sash.",
+  }],
   ['zella_krait', {
     house: 'black_signal',
     alt: "Zella Krait balances on black salt slippers, long magenta joints and hooked crescent lights reflected in the mirrors hanging from her skirt.",

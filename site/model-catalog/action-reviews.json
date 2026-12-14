@@ -7922,5 +7922,89 @@
       "combat": "0971d16a740b4133e781cd282c73763a6cf8b24317d550b169e2c7e0c21ce9c0"
     },
     "sheetSha256": "3fafec73f3960c67aa9fed6f104849dba3587370ffa506ad5d026bcf7758529c"
+  },
+  "register/mott_sumner": {
+    "sha256": "24657ce5784e0984a3adfcdb72c7612031dfb7da130213042ff6d23ded734122",
+    "portrait": "site/factions/noon_exiles/mott_sumner.png",
+    "portraitSha256": "aee3f7c84a985ea37a1229070e9bc199e16ce85b141ae7fb978b4ee4936f3fba",
+    "silhouette": "A hollow wheel turns between two striped sleeves, open to the sky on both sides. Light breaks free of the hub on the downstroke.",
+    "rear": "The two halves of the indigo mantle fall either side of the axle. A strip of linen twists behind the turban and the loose reins swing from each handle.",
+    "views": {
+      "study": "06ccf96be6c7c2b1a05b132e34f4d64673203c0e88394e6cd43a71ca04a8607e",
+      "side": "4abb7b332c4595857a73147c05b8aec0da60eb1b6d919300944e449813a85c3a",
+      "rear": "6107c55d64e7c7d1a291248315e0d063fc1980e366e402ad9a00de538f192d09",
+      "combat": "1c465de1ddf781f6c8afe039fcd68328159938020ecf104c8a4ebf317f510310"
+    },
+    "sheetSha256": "5a94cbb26fdda4b378fc72cccafb3c14116d1ba7c8bd78106a02f6dc7dea2c1d"
+  },
+  "register/orin_wakefield": {
+    "sha256": "df484c67c8e7a8ea41965f6288a503d7673af9db03fb2864c42f190844a0bb2c",
+    "portrait": "site/factions/lock_brethren/orin_wakefield.png",
+    "portraitSha256": "63ee16527d601914a0328de4b113f9c686108e1868f7343adffca0259ffd164e",
+    "silhouette": "The last alto presses a lace handkerchief to his throat while balancing a brass organ pipe. Scarlet shoes peek beneath the midnight hem.",
+    "rear": "Two white panels fall from the gold tippet over a midnight robe. Paired wave borders track the edges of the cloth.",
+    "views": {
+      "study": "10f5964aa51bbfa95a8ae2544b330d844a5c10c1b5c6bd7c856820acf3dfd308",
+      "side": "30ecda178a4b7b709c4f70ee5265f9ab83443c3d9921a2e5e18efd7776138126",
+      "rear": "562cc9c2252beaeddda5d04a1203d92cf2e5ec6b1d8b074e31a6dc234de20a2c",
+      "combat": "cc420bb8f0745504ebcc37dda928057de471cdcede895a48724dd4118c597696"
+    },
+    "sheetSha256": "ba74c11aee89f7b1e6bc01cd289dd2cb502a55cc6c03ff97eef513f08bc6d8cf"
+  },
+  "register/merrin_dale": {
+    "sha256": "b53f4c8b43bbe42316cad6624937f952a370494594a7ede5786be366fe1c5a84",
+    "portrait": "site/factions/pale_assize/merrin_dale.png",
+    "portraitSha256": "33c263ae66e5593aeb2d93a48aa08ed6194ffffcf6ac3dace683d22a166d59d6",
+    "silhouette": "A rosette weight gleams between brass fingertips opposite the same impression in a wooden mould. A hollow darkens her left cheek.",
+    "rear": "The two folded corners of a baker’s coif stand off grizzled curls, above cream apron ties and gathered kirtle pleats.",
+    "views": {
+      "study": "f20bd129826e2ef6c241be8edd5258a0611bda0ca4fe108ee3ae85bcadb138fb",
+      "side": "8dcf7581268618b0313ae91475d9a6a4c821a2c83a66570cc9ea95c76690284a",
+      "rear": "a1674ccaa2f13751182985838df184f5bb36359bf1da696ceb3d7821ab585454",
+      "combat": "eeacd785ad043b6474c4857ff52c7a21dbaa0e794ceaae147f64f9ac1249a8d3"
+    },
+    "sheetSha256": "278fe8c822c6bd3784d5a2b054049acfb21c6f56a1281242ce338d1547a40f19"
+  },
+  "register/gill_yander": {
+    "sha256": "371f09dcaaac5d6b5a4933781f5bf92c0d6caa5fe7dca4b87628f5e2e2e04f0b",
+    "portrait": "site/factions/chain_divers/gill_yander.png",
+    "portraitSha256": "9ce3b7655c0ca5a031cb5d18879c909ccb7482ef567d221f141ec5214b3ffa0f",
+    "silhouette": "A diver in ankle brass grips a trailing iron anchor and cradles the flooded Fallow, its cabin shining blue.",
+    "rear": "The anchor chain runs from hemp coils over the shoulder across a torn sea coat. Two ends of a sailcloth gag lift in the wind.",
+    "views": {
+      "study": "732fe1c4e5a1b759cc5f6edbc8919f7a552026f456670e65780a41dd32692e94",
+      "side": "0d4f9ff417415ebf58cf426ff6231dad91b030798ed9a071848071595874d8bc",
+      "rear": "44a2a30f0b6d15d7ba1e95f6bc8eb479c73ce45e9b12bc32f700e0d904b9b377",
+      "combat": "0c51aa83ffe7fc2090d82b74be4e69c436c89afebe2ae7717ff86c0bf35509f5"
+    },
+    "sheetSha256": "0d815bc6c167b6a32da2c75c6c9d9e799de551362a593500bd21edc4afa621f1"
+  },
+  "register/dissy_elder": {
+    "sha256": "4e2927b15d69192d303f673b04b62cd0f37e08d10a90273d5b94677abcdecec1",
+    "portrait": "site/factions/cinder_vigil/dissy_elder.png",
+    "portraitSha256": "8a6f1b92230020097e9f6986368131311270057e182fece05a6fc97814348500",
+    "silhouette": "Pink cheeks and two tears show through a mask of soot. Dissy carries three bundled blankets, each with its own rejected tag.",
+    "rear": "The ochre skirt gathers below an apron knot and a worn leather belt. Her kerchief wraps around a tangle of curls.",
+    "views": {
+      "study": "90bd6f06dd09d6ca96ae801a27fae575e41f84bd50817bd81397f676d2869861",
+      "side": "c5c747197fdad9ac8c108af2a1283b7c78b49a66b508c6e4a7d6cb537ff322ce",
+      "rear": "e564437bb33686e714a97f4de25322c0e4c746befd4d30e7afdd543c5647de8f",
+      "combat": "00c34afc9971fbdae42e6c85b4fd5b2cc7e1cd0d4285860265fec030b5a55aa1"
+    },
+    "sheetSha256": "8a36087a6ef0a2438462e551a04917f5a06ce79c65e12eba72e95401d68b93cc"
+  },
+  "register/kessa_dulm": {
+    "sha256": "9371aa32bcb6f8a28b5978bfe4772c1f65130664fa6825461a28874593f6ebdd",
+    "portrait": "site/factions/root_choir/kessa_dulm.png",
+    "portraitSha256": "5694096af30c03cfaee489f4cf0843e549f4fe69d6bd252a9744517713c5c6ef",
+    "silhouette": "Two pale roots meet in a knot below her jaw. One hand to her ear and a pear of spectral light offered in the other.",
+    "rear": "Mushroom pins rise out of plaits above a golden sash. Sixty-four iron keys ride on individual red stitches around the skirt.",
+    "views": {
+      "study": "ccef92fd48aeccc45aa7bc094c6b9c3a4fb58f9a71398a77ec35a489fbbaf487",
+      "side": "1ab6eabf3e0f4a8fe26aefd9c6e785b76bb0a97b0721b28ce19f9c9245b7ca81",
+      "rear": "2d750f38ddaef55a4e7147d7aa4d89acbc43522f7451ba7c2aa2534c7432c01b",
+      "combat": "c9dbdd72c62e77c012198d0a0600e58f4bfa9ed69e1d6eb7a48343ddf730b266"
+    },
+    "sheetSha256": "d443d9353987cb927bb633abe7b4ff19797e6baf3bc54523fc5e3813b0bd7699"
   }
 }
