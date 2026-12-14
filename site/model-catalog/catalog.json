@@ -1,5 +1,5 @@
 {
-  "revision": "f07e3b422d81c9ba8f50800ea2f87faf7c852a90",
+  "revision": "0cf058a46239745d72765cc05c6367828b245102",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -3654,14 +3654,14 @@
       }
     },
     "bestiary/pew_auger": {
-      "model": "work/actor-drafts/bestiary/pew_auger/pew-auger-authored.glb",
-      "sha256": "ec80d99bcac345631e4d656d01febe9a7c6c6aaa69484d72f0fab64e54dd28e1",
-      "bytes": 3544516,
+      "model": "work/actor-drafts/bestiary/pew_auger/courtyard/model.glb",
+      "sha256": "383bc0a333e56e95a998e6a5f24288338899ceec5c2c8ecc18df85ae25062a0e",
+      "bytes": 4597704,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978331,
-        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+        "commit": "0cf058a46239745d72765cc05c6367828b245102",
+        "timestamp": 1797228963
       }
     },
     "bestiary/cantor_in_oak": {
@@ -3687,14 +3687,14 @@
       }
     },
     "bestiary/escapement_nautilus": {
-      "model": "work/actor-drafts/bestiary/escapement_nautilus/escapement-nautilus-authored.glb",
-      "sha256": "d31d0997a9cb5a3f5b643acd3e6f7e2bb55dbf2c172a0b92ffe805f224696932",
-      "bytes": 5163048,
+      "model": "work/actor-drafts/bestiary/escapement_nautilus/courtyard/model.glb",
+      "sha256": "7f66035501122dfa47c5b687c952a6b5d041f3bcc3462adff5e843efb8bd8ede",
+      "bytes": 8241956,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978331,
-        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+        "commit": "0cf058a46239745d72765cc05c6367828b245102",
+        "timestamp": 1797228963
       }
     },
     "bestiary/snuffcap": {
@@ -3709,14 +3709,14 @@
       }
     },
     "bestiary/candlewake_crane": {
-      "model": "work/actor-drafts/bestiary/candlewake_crane/candlewake-crane-authored.glb",
-      "sha256": "b6c8376274e5ea2021ab84039b5a5098da1a24a67b8b6ce1b3e7efedf8ee7466",
-      "bytes": 2735384,
+      "model": "work/actor-drafts/bestiary/candlewake_crane/courtyard/model.glb",
+      "sha256": "a0f9a07db090eacac5724f4c11e72d868ea258a9221e5bbe59861bc9a3405072",
+      "bytes": 4723048,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978331,
-        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+        "commit": "0cf058a46239745d72765cc05c6367828b245102",
+        "timestamp": 1797228963
       }
     },
     "bestiary/keelseed": {
@@ -3808,14 +3808,14 @@
       }
     },
     "bestiary/warp_shrew": {
-      "model": "work/actor-drafts/bestiary/warp_shrew/warp-shrew-authored.glb",
-      "sha256": "30bacfac7499aa46c8a3d1829eed8917cc3f7911b966bf350a776ec9d62955bb",
-      "bytes": 3789348,
+      "model": "work/actor-drafts/bestiary/warp_shrew/courtyard/model.glb",
+      "sha256": "a3b788fcf0c5008cdef3c231b9fa5ee4218a1bac08ef0a5ff42ddddb41ef411a",
+      "bytes": 6652668,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978812,
-        "commit": "d6020d0dd290c8ca9509d9941077cbd91b0626d2"
+        "commit": "0cf058a46239745d72765cc05c6367828b245102",
+        "timestamp": 1797228963
       }
     },
     "bestiary/shuttleback": {
@@ -3918,14 +3918,14 @@
       }
     },
     "bestiary/gloam_cricket": {
-      "model": "work/actor-drafts/bestiary/gloam_cricket/gloam-cricket-authored.glb",
-      "sha256": "50599aa573b5834a15865220963a9be221667ff183ae772122f9bcbd0c93d8f1",
-      "bytes": 4277216,
+      "model": "work/actor-drafts/bestiary/gloam_cricket/courtyard/model.glb",
+      "sha256": "3ef88851feb7dbb09732cdc117f2e9d4725e0a10484a9f31eaaa7dc691a6d3a9",
+      "bytes": 3037240,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796979259,
-        "commit": "53b76079f37c094d4de53d7ff35715b0d295a1f4"
+        "commit": "0cf058a46239745d72765cc05c6367828b245102",
+        "timestamp": 1797228963
       }
     },
     "bestiary/marrow_mouse": {
@@ -3951,14 +3951,14 @@
       }
     },
     "bestiary/halo_mole": {
-      "model": "work/actor-drafts/bestiary/halo_mole/halo-mole-authored.glb",
-      "sha256": "a2fae075d5bc74501ec5b57eba0b66c94d471b6df7c08ecce99607e2bb2aa64d",
-      "bytes": 5054532,
+      "model": "work/actor-drafts/bestiary/halo_mole/courtyard/model.glb",
+      "sha256": "57c489fb7c07dcb5a0529909340590afbc33d75a12211fdbc084f31c8a078267",
+      "bytes": 9316264,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796979259,
-        "commit": "53b76079f37c094d4de53d7ff35715b0d295a1f4"
+        "commit": "0cf058a46239745d72765cc05c6367828b245102",
+        "timestamp": 1797228963
       }
     },
     "cast/mara_wick": {

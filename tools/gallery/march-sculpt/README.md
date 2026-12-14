@@ -1762,3 +1762,14 @@ Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast
 * [Chimney Ram](../../../docs/animation/chimney-ram.gif) · `chimneyram.py` · Contact falls on frame 50 at 24 fps.
 * [Quench Dancer](../../../docs/animation/quench-dancer.gif) · `quenchdancer.py` · Contact falls on frame 48 at 24 fps.
 * [Vitrifier](../../../docs/animation/vitrifier.gif) · `vitrifier.py` · Contact falls on frame 64 at 24 fps.
+
+### The hour under the floor
+
+Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Pew Auger](../../../docs/animation/pew-auger.gif) · `pewauger.py` · Contact falls on frame 50 at 24 fps.
+* [Escapement Nautilus](../../../docs/animation/escapement-nautilus.gif) · `escapementnautilus.py` · Contact falls on frame 49 at 24 fps.
+* [Candlewake Crane](../../../docs/animation/candlewake-crane.gif) · `candlewakecrane.py` · Contact falls on frame 53 at 24 fps.
+* [Gloam Cricket](../../../docs/animation/gloam-cricket.gif) · `gloamcricket.py` · Contact falls on frame 50 at 24 fps.
+* [Halo Mole](../../../docs/animation/halo-mole.gif) · `halomole.py` · Contact falls on frame 48 at 24 fps.
+* [Warp Shrew](../../../docs/animation/warp-shrew.gif) · `warpshrew.py` · Contact falls on frame 46 at 24 fps.

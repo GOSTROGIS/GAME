@@ -93,6 +93,12 @@ function bind(model,yaw,form,id){
     else if(id==='vowel_eel'&&n==='ray3')part='turnvoweleel';
     else if(id==='vitrifier'&&/^wing-?1$/.test(n))part='turnvitrifier';
     else if(id==='quench_dancer'&&/^wing-?1$/.test(n))part='turnquenchdancer';
+    else if(id==='pew_auger'&&/^antenna-?1$/.test(n))part='turnpewauger';
+    else if(id==='escapement_nautilus'&&n==='pendulum')part='turnescapementnautilus';
+    else if(id==='candlewake_crane'&&/^wing-?1$/.test(n))part='turncandlewakecrane';
+    else if(id==='gloam_cricket'&&/^wing-?1$/.test(n))part='turngloamcricket';
+    else if(id==='halo_mole'&&n==='halo')part='turnhalomole';
+    else if(id==='warp_shrew'&&n==='spindle1')part='turnwarpshrew';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -335,6 +341,12 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turnvoweleel':return [name==='Sigil'?6*hit:0,0,0];
     case 'turnvitrifier':return [0,0,name==='Sigil'?s*7*hit:0];
     case 'turnquenchdancer':return [0,0,name==='Sigil'?s*5*hit:0];
+    case 'turnpewauger':return [0,name==='Guard'?s*6*breath:0,0];
+    case 'turnescapementnautilus':return [name==='Guard'?8*breath:0,0,0];
+    case 'turncandlewakecrane':return [0,0,name==='Dart'?s*6*hit:0];
+    case 'turngloamcricket':return [0,0,name==='Guard'?s*4*breath:0];
+    case 'turnhalomole':return [0,name==='Guard'?6*breath:0,0];
+    case 'turnwarpshrew':return [name==='Guard'?5*breath:0,0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

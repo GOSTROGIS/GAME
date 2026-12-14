@@ -6172,5 +6172,89 @@
       "combat": "d767b52bead363a9f9edcbc8738e8f8b39373a94ff6ff0fa38e6e8fcd5993fe3"
     },
     "sheetSha256": "612ccb2de48bd5795d37f62ee9ad0118bb2998ffc25ca0537f7c00643e184141"
+  },
+  "bestiary/pew_auger": {
+    "sha256": "383bc0a333e56e95a998e6a5f24288338899ceec5c2c8ecc18df85ae25062a0e",
+    "portrait": "assets/bestiary/forms/choirstall_carvers/pew-auger-v1.png",
+    "portraitSha256": "0c8db1322d16092f5bafdb00d8adc9cd46cdec5edaa299421acfd830b2fe74cd",
+    "silhouette": "Two combs of feelers part over the curved jaws as the gilded auger spins. Broad oak shavings twist around six jointed legs.",
+    "rear": "Paired gilt fern inlays sit on rippled oak grain inside the raised brass margins of the wing covers.",
+    "views": {
+      "study": "37ee1c141ed45626635e5eea53ffc969f8c8df87a724be51b9d872f98b636909",
+      "side": "b3e8f7807cac1cedcb8340bd094bdf1a402cf2cd1164aab53c773af4648a64ad",
+      "rear": "b5d74934ce1efa26d05e5b319999d36ddc3720a991c318ca032d33e21c9dfdd0",
+      "combat": "7f1a005610f771e2710e3d5359444f62ff5a860684c406f5de46650db4b1b675"
+    },
+    "sheetSha256": "e5be4427ebfda321ded0c81dc78e4f28df005f7228b52041734fa1e7d717a21c"
+  },
+  "bestiary/escapement_nautilus": {
+    "sha256": "7f66035501122dfa47c5b687c952a6b5d041f3bcc3462adff5e843efb8bd8ede",
+    "portrait": "assets/bestiary/forms/hourglass_limpets/escapement-nautilus-v1.png",
+    "portraitSha256": "9f56e7231ce8b83487a4e59ea7f278834851aecc98fd15786ec06f36d462abc2",
+    "silhouette": "Ten curling arms reach beneath a chased metal hood. A hinged pendulum swings under the spiral and each rib holds a separate hourglass.",
+    "rear": "The clockwork is visible between open hoops. Each side carries raised spiral beading, shell striations and tiny rivets.",
+    "views": {
+      "study": "b9df7120c6535e185effc57650a7974b02aff41f5178bc6d3118d05aec6a02a1",
+      "side": "00a4f145023ba06a267f6f63397ac509131bfa37e311bbaf9281ce84789b555a",
+      "rear": "ce6acf841ce2f1dc1cde8b61236d96ca0ed9b024b4b0f1402ddefd66dbf3c58b",
+      "combat": "572ca125220af568269880736576cb379b10414615b6640dae586c6bb259f678"
+    },
+    "sheetSha256": "14abb6979a444694add52e425713b144761bbae82e594516c0503c60edad21db"
+  },
+  "bestiary/candlewake_crane": {
+    "sha256": "a0f9a07db090eacac5724f4c11e72d868ea258a9221e5bbe59861bc9a3405072",
+    "portrait": "assets/bestiary/forms/votive_snuffers/candlewake-crane-v1.png",
+    "portraitSha256": "a9af2230287a41b03d69fa741dd7a98bc80545c4d90be126c240fcfd7efae2aa",
+    "silhouette": "An S-curved neck supports a black taper and scarlet crest. Ivory feathers overlap from shoulder to tail. Six extinguished votives sit in individual brass cups.",
+    "rear": "Three crimson rib straps and six pairs of struts brace the curved rail against the body. Separate feather tiers and frayed streamers break up the trailing contour.",
+    "views": {
+      "study": "b84b95c43fb71523f1d0c377693e7e52aae1b249dc7528a2a552ee3db8c0a9ec",
+      "side": "a7ec5a5988627bb8362cc4364c7e77ff2f542f134dc52b081b04a79ba8bf4cea",
+      "rear": "2d9d76b76db6c4b3c0cd1b68bd676f03189ecbe4afac8238e249b59e3a30bf9d",
+      "combat": "23e5f5985ee574ae7cbb30821e8ad0667c2568d77b3591774f892f6bd84234fe"
+    },
+    "sheetSha256": "52fd1ded85463535c21a47ca845f82685e44496fb9edc1a479886a34c3d3b8dc"
+  },
+  "bestiary/gloam_cricket": {
+    "sha256": "3ef88851feb7dbb09732cdc117f2e9d4725e0a10484a9f31eaaa7dc691a6d3a9",
+    "portrait": "assets/bestiary/forms/sunseed_keepers/gloam-cricket-v1.png",
+    "portraitSha256": "88df3c860baba89ae51ed59ef06d82bf5ae84109f2dbf3f48c7bda2f05e9971e",
+    "silhouette": "A rolling sunseed glows under the lifted right wing. Six jointed legs fold clear of the abdomen and tuck under it for the jump.",
+    "rear": "Bronze-veined wings stand away from the plated haunches. Amber glows along the underside and between the fluted segments of the abdomen.",
+    "views": {
+      "study": "7ae031ae50b06947ecd1db811442ee0edf5814cf74330e9ab6a211a6f952d3b0",
+      "side": "b3a2876f3634f23c4bc660ba02033f5ac4dbd0212b557c7b131fef90f272f1ba",
+      "rear": "e5fba6a20a00627362fe2a5255fc1d6c663e21ce5fea4cba9fadeb0ded47f49b",
+      "combat": "b82692bc1642ac440177fdf94ed5857d46a64b5ccebc4dcd7e225a6137211a22"
+    },
+    "sheetSha256": "b8fbd93a7463262c246d67974fb0d4fc37b3f45fed90c2e04bd17621b3f5f8b2"
+  },
+  "bestiary/halo_mole": {
+    "sha256": "57c489fb7c07dcb5a0529909340590afbc33d75a12211fdbc084f31c8a078267",
+    "portrait": "assets/bestiary/forms/sunseed_keepers/halo-mole-v1.png",
+    "portraitSha256": "42fea086327ca17c5c459c46453d5d597d1793070738a23f0f60fa5e351824f4",
+    "silhouette": "Fine whiskers radiate from a pink rosette. A broken band of gold rests on three fine struts. Each front paw opens into five curved spades.",
+    "rear": "Dark velvet tufts sweep down the haunches to a bare tapered tail. The thinner hind toes brace the alternating dig.",
+    "views": {
+      "study": "8a2fea4ee8380c4590be43da1ed8b7db413fba9c0a077a1dec18965ca6d64730",
+      "side": "ae00038b6f7e23190cbef48aba64c44dfe49f46484c5d039089233fb110bb676",
+      "rear": "53ac76bb7d81f6572579da3a01fdde14e6fb4d567b04dc17b4674eac490898b0",
+      "combat": "5f5444c48f402a00fa8914a057c495c7b8c727a391a979e204dcb3ff96bd5459"
+    },
+    "sheetSha256": "058eb62f1fc4c02f28e7278a887c5973b5c1edf58f3ef5a94f7039115a425855"
+  },
+  "bestiary/warp_shrew": {
+    "sha256": "a3b788fcf0c5008cdef3c231b9fa5ee4218a1bac08ef0a5ff42ddddb41ef411a",
+    "portrait": "assets/bestiary/forms/salt_looms/warp-shrew-v1.png",
+    "portraitSha256": "afac533b81be72e4e467cc60fdad5e115fcb835372a175799d59b403354df72e",
+    "silhouette": "Two salt-crusted spindles rise from the shoulders. Red yarn connects both posts. Four five-toed feet spread under a narrow body with folded ears, rounded cheeks and fine whiskers.",
+    "rear": "A tapering six-joint tail curves behind the hips. Overlapping tufts follow the spine and the yarn ends trail from knots around each post.",
+    "views": {
+      "study": "5a2ad4a78b01827788959594faa80d7b29d741e5b4e0a03353162a6d4c83e2d6",
+      "side": "e229d082bef67f5a0f15cd871ab576dac709fffe786ceb502c58e525d639880f",
+      "rear": "7fa913129b89a117a7bc095ddd8a937db3b8671d8e01fb3e39bd94b615607615",
+      "combat": "261ea0cf99065f765f1feef598debed98b7f92f4b3fe81383b0736493df8421c"
+    },
+    "sheetSha256": "b1f6c83c95eaa3fc7aff6c8163909eddb575b105e68716a685feef9e582de455"
   }
 }

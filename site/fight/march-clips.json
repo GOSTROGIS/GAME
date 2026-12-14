@@ -307,6 +307,17 @@
       "Yield": 30
     }
   },
+  "a0f9a07db090eacac5724f4c11e72d868ea258a9221e5bbe59861bc9a3405072": {
+    "key": "bestiary/candlewake_crane",
+    "frames": {
+      "Idle": 126,
+      "Move": 52,
+      "Attack": 96,
+      "Hit": 32,
+      "Victory": 117,
+      "Yield": 91
+    }
+  },
   "7f989edc782d65190d3b585c6587c63fa998d7dd7c1c15c57f1284ecb39d7a90": {
     "key": "bestiary/cantor_in_oak",
     "frames": {
@@ -879,6 +890,17 @@
       "Yield": 122
     }
   },
+  "7f66035501122dfa47c5b687c952a6b5d041f3bcc3462adff5e843efb8bd8ede": {
+    "key": "bestiary/escapement_nautilus",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "55ccc3442dbae0e72fad64345992dd68147a4fa64ea49e59642f4e05746bee85": {
     "key": "bestiary/exact_word_adept",
     "frames": {
@@ -1099,6 +1121,17 @@
       "Yield": 48
     }
   },
+  "3ef88851feb7dbb09732cdc117f2e9d4725e0a10484a9f31eaaa7dc691a6d3a9": {
+    "key": "bestiary/gloam_cricket",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "0abd75d0bb0087909af3a1e46dbd45e18f2d8ea2b57d6e87752c46b0b77232b1": {
     "key": "bestiary/gnomon_stalker",
     "frames": {
@@ -1163,6 +1196,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "57c489fb7c07dcb5a0529909340590afbc33d75a12211fdbc084f31c8a078267": {
+    "key": "bestiary/halo_mole",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "1154406d4d585a9e2deb32f27ee493904a33eec52ada187c68861333ea032716": {
@@ -1977,6 +2021,17 @@
       "Hit": 36,
       "Victory": 112,
       "Yield": 92
+    }
+  },
+  "383bc0a333e56e95a998e6a5f24288338899ceec5c2c8ecc18df85ae25062a0e": {
+    "key": "bestiary/pew_auger",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "c7674cda76b048d8495a1a6372dbe4bbc33c38e9b650a79098ea6e4d315c63ea": {
@@ -3231,6 +3286,17 @@
       "Hit": 24,
       "Victory": 91,
       "Yield": 68
+    }
+  },
+  "a3b788fcf0c5008cdef3c231b9fa5ee4218a1bac08ef0a5ff42ddddb41ef411a": {
+    "key": "bestiary/warp_shrew",
+    "frames": {
+      "Idle": 99,
+      "Move": 26,
+      "Attack": 87,
+      "Hit": 24,
+      "Victory": 109,
+      "Yield": 84
     }
   },
   "be40a3d18ae1f1ccffb6c3836f1a4c49516e31db254c25797e296d4961e25f7f": {

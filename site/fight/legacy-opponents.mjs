@@ -2201,6 +2201,36 @@ export const legacyProfiles={
     move:[64,2.088,0,2.184,'Leave the line of the glass brood when the fourth clasp lifts away from the cradle.',{radius:0.741,engage:1.347,centers:[[-0.052,1.347]]}],
     recovery:1.823
   },
+  pew_auger:{
+    group:'bestiary',name:'Pew Auger',region:'Hollow Abbey',
+    move:[50,2.36,0,1.335,'The wing covers lift and the horn turns. Step off the line before the mandibles close.',.91],
+    recovery:1.18
+  },
+  escapement_nautilus:{
+    group:'bestiary',name:'Escapement Nautilus',region:'Hollow Abbey',
+    move:[49,2.634,0,2.064,'When the last chamber fills, follow the pendulum away from the lunge.',.58],
+    recovery:1.23
+  },
+  candlewake_crane:{
+    group:'bestiary',name:'Candlewake Crane',region:'Hollow Abbey',
+    move:[53,2.668,0,2.813,'Circle the candle as the crane lifts its beak.',{radius:.176,engage:2.492}],
+    recovery:1.29
+  },
+  gloam_cricket:{
+    group:'bestiary',name:'Gloam Cricket',region:'Hollow Abbey',
+    move:[50,1.580,0,1.632,'Move toward the folded wing as the seed rolls forward.',.554],
+    recovery:1.16
+  },
+  halo_mole:{
+    group:'bestiary',name:'Halo Mole',region:'Hollow Abbey',
+    move:[48,2.49,0,1.168,'The front paws dig in turn. Follow the raised end of the broken halo as the star drops.',.48],
+    recovery:1.02
+  },
+  warp_shrew:{
+    group:'bestiary',name:'Warp Shrew',region:'Salt Waste',
+    move:[46,2.120,0,1.419,'Watch the red threads tighten. Cross between the spindles before the turn.',{radius:0.639,engage:1.481,centers:[[-0.104,1.481]]}],
+    recovery:1.362
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

@@ -304,6 +304,12 @@ const warningMaterials = {
   'Soot fleece': ['Coal eye','Split hoof','Twisted horn','Firebrick','Coals','Smoke'],
   'Lacewing': ['Amber','Ice blue','Amber vein','Blue vein','Glass eye'],
   'Kiln panes': ['Hot eye','Brood glass','Brood core','Clasp iron'],
+  'Pew oak': ['Burnished horn','Borer black','Pale shavings','Bench grain','Pew wax'],
+  'Spiral pearl': ['Sand','Hour brass','Glazed copper','Aperture','Glass','Mantle','Tentacle','Iris'],
+  'Plumage': ['Carmine','Taper','Gold','Glint','Pupil','Beeswax'],
+  'Charcoal shell': ['Seed','Veined glass','Spurs','Obsidian','Glow','Eye'],
+  'Velvet coat': ['Dawn','Star','Claw','Ink'],
+  'Salt shrew': ['Red warp','Spindle','Rat eye','Halite'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],
@@ -449,7 +455,8 @@ function createCoat(model) {
   // Measure rank height on the shell or torso, away from extended wings
   // and fins. Use the same rest-space position throughout each animation.
   // Only the cap can carry all three rank bars above the protected gills.
-  const crest = names.has('Cemetery loam') ? .887 : names.has('Midnight grain') ? .402 : names.has('Black satin') ? .851 : names.has('Broken gray roofing slate') ? .795 :
+  // The nautilus carries rank on the spiral, above the brass aperture.
+  const crest = names.has('Spiral pearl') ? .725 : names.has('Cemetery loam') ? .887 : names.has('Midnight grain') ? .402 : names.has('Black satin') ? .851 : names.has('Broken gray roofing slate') ? .795 :
     names.has('Compound violet') ? .35 : names.has('Sea glass') ? .446 : .59;
   const uniforms = {
     coatAspect: {value:scale/Math.max(size.y,1e-5)},

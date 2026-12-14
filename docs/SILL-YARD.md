@@ -3126,6 +3126,56 @@ The Vitrifier settled on the globe and drew up its wings. Inside the glass, a ti
 
 Leave the line of the glass brood when the fourth clasp lifts away from the cradle. Contact falls on frame 64 at 24 fps.
 
+## The hour under the floor
+
+### Pew Auger
+
+[Strike](animation/pew-auger.gif) · [Four views](../site/model-catalog/views/bestiary-pew_auger.webp) · [Face study](pew-auger-face.jpg)
+
+A gap opened at the back of the last pew. Inside, the Auger turned slowly through the wood, cutting a spiral as neat as a watch spring.
+
+The wing covers lift and the horn turns. Step off the line before the mandibles close. Contact falls on frame 50 at 24 fps.
+
+### Escapement Nautilus
+
+[Strike](animation/escapement-nautilus.gif) · [Four views](../site/model-catalog/views/bestiary-escapement_nautilus.webp) · [Face study](escapement-nautilus-face.jpg)
+
+The Nautilus had found the missing hour. Each tick opened another chamber of its shell.
+
+When the last chamber fills, follow the pendulum away from the lunge. Contact falls on frame 49 at 24 fps.
+
+### Candlewake Crane
+
+[Strike](animation/candlewake-crane.gif) · [Four views](../site/model-catalog/views/bestiary-candlewake_crane.webp) · [Face study](candlewake-crane-face.jpg)
+
+A crane stepped over the sleeping congregation. In its wake the flames on the candles leaned toward the floor.
+
+Circle the candle as the crane lifts its beak. Contact falls on frame 53 at 24 fps.
+
+### Gloam Cricket
+
+[Strike](animation/gloam-cricket.gif) · [Four views](../site/model-catalog/views/bestiary-gloam_cricket.webp) · [Face study](gloam-cricket-face.jpg)
+
+A cricket tried the note of the hour bell. An answer came from somewhere under the flagstones.
+
+Move toward the folded wing as the seed rolls forward. Contact falls on frame 50 at 24 fps.
+
+### Halo Mole
+
+[Strike](animation/halo-mole.gif) · [Four views](../site/model-catalog/views/bestiary-halo_mole.webp) · [Face study](halo-mole-face.jpg)
+
+The mole rose through a ring of light with a strand of bright wool caught in its claws.
+
+The front paws dig in turn. Follow the raised end of the broken halo as the star drops. Contact falls on frame 48 at 24 fps.
+
+### Warp Shrew
+
+[Strike](animation/warp-shrew.gif) · [Four views](../site/model-catalog/views/bestiary-warp_shrew.webp) · [Face study](warp-shrew-face.jpg)
+
+Far away on the salt a shrew drew the other end of the strand through a loom. A new hour took shape between its paws.
+
+Watch the red threads tighten. Cross between the spindles before the turn. Contact falls on frame 46 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

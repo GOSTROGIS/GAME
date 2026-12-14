@@ -7048,6 +7048,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pew_auger":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.289, (0, -0.25, 0.784), 3.21),
+                    (1.58, 0.047, (0, -0.34, 0.784), 3.21),
+                    (3.14, 0.266, (0, -0.25, 0.784), 3.21),
+                    (1.028, 0.403, (0, -0.25, 0.784), 3.21),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "escapement_nautilus":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.288, 1.169), 3.179),
+                    (1.476, 0.166, (0, -0.288, 1.169), 3.179),
+                    (3.14, 0.037, (0, -0.288, 1.169), 3.179),
+                    (0.563, 0.177, (0, -0.288, 1.169), 3.179),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "candlewake_crane":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.512, 0.069, (0, -0.046, 1.387), 3.334),
+                    (1.412, 0.074, (0, -0.046, 1.387), 3.334),
+                    (3.501, 0.131, (0, -0.046, 1.387), 3.334),
+                    (-1.017, 0.157, (0, -0.046, 1.387), 3.334),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "gloam_cricket":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.093, (0, 0, 0.857), 3.394),
+                    (-1.571, 0.119, (0, 0, 0.857), 3.394),
+                    (3.14, 0.137, (0, 0, 0.857), 3.394),
+                    (-0.764, 0.316, (0, 0, 0.857), 3.394),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "halo_mole":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, 0.044, 0.567))
+        c.data.ortho_scale = 3.078
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.414 if name == "combat" else 0.218))
+            * 3
+        )
+    if path.name == "warp_shrew":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.861, 0.169, (0, 0.337, 0.686), 3.279),
+                    (1.417, 0.148, (0, 0.337, 0.686), 3.279),
+                    (3.739, 0.181, (0, 0.337, 0.686), 3.279),
+                    (-0.693, 0.289, (0, 0.337, 0.686), 3.279),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

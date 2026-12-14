@@ -739,6 +739,32 @@ test('the glassworks keep the river and furnace families distinct',()=>{
   assert.deepEqual(disciplines('quench_dancer'),['melee', 'magic']);
 });
 
+test('the abbey clock and salt loom follow the records of their six families',()=>{
+  for(const id of ['pew_auger', 'escapement_nautilus', 'candlewake_crane', 'gloam_cricket', 'halo_mole', 'warp_shrew']){
+    const family=frontier.find(f=>f.forms.some(a=>a.id===id));
+    assert.equal(legacyProfiles[id].name,family.forms.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].region,family.region);
+  }
+  assert.equal(battleStats('pew_auger').anatomy.form,'beetle');
+  assert(hasBeastVariants('bestiary/pew_auger'));
+  assert.deepEqual(disciplines('pew_auger'),['melee']);
+  assert.equal(battleStats('escapement_nautilus').anatomy.form,'nautilus');
+  assert(hasBeastVariants('bestiary/escapement_nautilus'));
+  assert.deepEqual(disciplines('escapement_nautilus'),['melee']);
+  assert.equal(battleStats('candlewake_crane').anatomy.form,'heron');
+  assert(hasBeastVariants('bestiary/candlewake_crane'));
+  assert.deepEqual(disciplines('candlewake_crane'),['melee', 'ranged']);
+  assert.equal(battleStats('gloam_cricket').anatomy.form,'mantis');
+  assert(hasBeastVariants('bestiary/gloam_cricket'));
+  assert.deepEqual(disciplines('gloam_cricket'),['melee']);
+  assert.equal(battleStats('halo_mole').anatomy.form,'badger');
+  assert(hasBeastVariants('bestiary/halo_mole'));
+  assert.deepEqual(disciplines('halo_mole'),['melee']);
+  assert.equal(battleStats('warp_shrew').anatomy.form,'rat');
+  assert(hasBeastVariants('bestiary/warp_shrew'));
+  assert.deepEqual(disciplines('warp_shrew'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',
