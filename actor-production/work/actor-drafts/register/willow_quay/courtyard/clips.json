@@ -1,0 +1,20 @@
+{
+  "sha256": "c51045e6459ec2173450f8161611fcdd88ab8f2bc803bc0e96c379420476a607",
+  "joint": "Kelp1",
+  "bones": 29,
+  "meshes": 20,
+  "animationClips": 6,
+  "sampledVertices": 53576,
+  "movedVertices": 1556,
+  "peakTravelInModelDiagonals": 0.047690480173183884,
+  "changedPixels": 594,
+  "modelPixels": 6965,
+  "stats": {
+    "Attack": 7648,
+    "Hit": 7770,
+    "Idle": 5867,
+    "Move": 8086,
+    "Victory": 6760,
+    "Yield": 7038
+  }
+}
