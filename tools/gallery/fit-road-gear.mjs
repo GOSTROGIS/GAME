@@ -58,6 +58,9 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  tella_pave:{Head:[.0386,.1822,.2953],'Forearm-1':[.0928,.0213,.2858]},
+  githa_sway:{Head:[.0558,.3773,.1843]},
+  taro_glen:{Head:[.1416,.356,.299]},
   tammie_bolt:{Forearm1:[.389,.0409,.3544]},
   innis_dove:{Head:[.0197,.3642,.4078],'Forearm-1':[-.0889,-.0701,.2432],Forearm1:[.0823,-.0897,.1564]},
   davy_ettle:{Arm1:[.1199,.2034,.2041]},

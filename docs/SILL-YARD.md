@@ -4468,6 +4468,56 @@ Ulan left a corner of each new pane thin enough to peel with a thumbnail. A cler
 
 Step behind the scraper as the bell catches the light. The open arm gives away his turn. Contact falls on frame 70 at 24 fps.
 
+## The keeping of small accounts
+
+### Cissy Creel
+
+[Strike](animation/cissy-creel.gif) · [Four views](../site/model-catalog/views/register-cissy_creel.webp) · [Face study](cissy-creel-face.jpg)
+
+Cissy wrote the address twice and sealed the letter. At the first fork in the road she felt the two halves of her satchel pull in opposite directions.
+
+Two voices rise from the rushes. Circle until the second has finished arguing. Contacts fall on frames 44 and 56 at 24 fps.
+
+### Ewan Prell
+
+[Strike](animation/ewan-prell.gif) · [Four views](../site/model-catalog/views/register-ewan_prell.webp) · [Face study](ewan-prell-face.jpg)
+
+Ewan rang the bent coin against the iron grate and dropped it into the fire. In the morning he had to pick it out of the till with tongs.
+
+Watch the counting frame. Dodge its forward sweep as the bent penny drops. Contact falls on frame 49 at 24 fps.
+
+### Wilma Gale
+
+[Strike](animation/wilma-gale.gif) · [Four views](../site/model-catalog/views/register-wilma_gale.webp) · [Face study](wilma-gale-face.jpg)
+
+Wilma set the prisoner’s bowl beside the best place at the table. She kept the ladle bright enough for him to see who was coming up behind him.
+
+When the ladle dips, clear the boiling circle. Contact falls on frame 48 at 24 fps.
+
+### Githa Sway
+
+[Strike](animation/githa-sway.gif) · [Four views](../site/model-catalog/views/register-githa_sway.webp) · [Face study](githa-sway-face.jpg)
+
+Githa rooted the cutting in an old tea tin. When it grew tall enough to lean on, she took it back to the woman who had made it bloom.
+
+The seven walking sticks lean as Githa pivots. Contact falls on frame 50 at 24 fps.
+
+### Tella Pave
+
+[Strike](animation/tella-pave.gif) · [Four views](../site/model-catalog/views/register-tella_pave.webp) · [Face study](tella-pave-face.jpg)
+
+Tella slid a bangle up her wrist at each cough. When the water reached the top of the glass she still had one bangle left to move.
+
+Tella lifts the clock to her ear. Move across the chimes before the dial falls. Contact falls on frame 48 at 24 fps.
+
+### Taro Glen
+
+[Strike](animation/taro-glen.gif) · [Four views](../site/model-catalog/views/register-taro_glen.webp) · [Face study](taro-glen-face.jpg)
+
+Taro lined the weights up on his sleeve and opened the smallest pocket. The mouse passed over every weight and climbed straight into the judge’s cuff.
+
+He raises his mouse to the weight. Duck away from the end of the stick as it dips. Contact falls on frame 54 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

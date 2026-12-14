@@ -7160,6 +7160,17 @@
       "Yield": 66
     }
   },
+  "f4c85531fe3ec3b17e89dd580b0edd40e3722f21c6eb76c63d12fb1cc9c9e61f": {
+    "key": "register/cissy_creel",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "c2a61c4ab8ee1f71aaf5599cb87a758ce99dc66f01e29e873d5e885e7d9ece21": {
     "key": "register/clem_arbour",
     "frames": {
@@ -7358,6 +7369,17 @@
       "Yield": 73
     }
   },
+  "7d74615d0a2f311a8e070f16481922f743b139606a1b6d78310fecb20fdf22dd": {
+    "key": "register/ewan_prell",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "02d5b81816635dea23f41ad2b93c0f9f283abd188340ae715a27981802195253": {
     "key": "register/fenn_docket",
     "frames": {
@@ -7459,6 +7481,17 @@
   },
   "371f09dcaaac5d6b5a4933781f5bf92c0d6caa5fe7dca4b87628f5e2e2e04f0b": {
     "key": "register/gill_yander",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
+  "bd66d5b7707c0b8a2521d351ca4798a46f7e1229a7ff38bc071596babaf611dc": {
+    "key": "register/githa_sway",
     "frames": {
       "Idle": 116,
       "Move": 48,
@@ -8711,6 +8744,17 @@
       "Yield": 76
     }
   },
+  "c4dd6599643c670e8944a07deaae37a2de6809ed867a35265d0a3bfcaa500305": {
+    "key": "register/taro_glen",
+    "frames": {
+      "Idle": 152,
+      "Move": 41,
+      "Attack": 101,
+      "Hit": 33,
+      "Victory": 183,
+      "Yield": 107
+    }
+  },
   "683787e59e5b4840449dd59bd4f0fff0037b8c6829e539b8d79fc47148952244": {
     "key": "register/tavia_rindle",
     "frames": {
@@ -8720,6 +8764,17 @@
       "Hit": 30,
       "Victory": 116,
       "Yield": 84
+    }
+  },
+  "c39b317a5cc71c554ea6ac39ed49b7b97a96abfdf07a3041d14215743bb072c0": {
+    "key": "register/tella_pave",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "3b4040dd2f2eb30b8166db8967fb08fbcbdbdaa48284430d53a3a0c8ba9f4818": {
@@ -8962,6 +9017,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "75128c35ac70bb486d9df64b8693e93791d5ca9fc368ae0ec52b35ddceb5731a": {
+    "key": "register/wilma_gale",
+    "frames": {
+      "Idle": 126,
+      "Move": 64,
+      "Attack": 98,
+      "Hit": 34,
+      "Victory": 117,
+      "Yield": 109
     }
   },
   "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4": {

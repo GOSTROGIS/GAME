@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['cissy_creel', {
+    house: 'fen_post',
+    alt: "Cissy grins between two lit rushes. A face rises from each flame and quarrels with its twin above her straw hood.",
+  }],
+  ['ewan_prell', {
+    house: 'penny_mourners',
+    alt: "Ewan Prell raises a bent penny in white gloves. A black tear crosses his cheek above a linen ruff, and his other hand steadies a seven-wire counting frame.",
+  }],
+  ['wilma_gale', {
+    house: 'bitter_guard',
+    alt: "Wilma Gale raises a spotless ladle above bloodshot eyes while keeping the captain’s covered meal steady on her palm.",
+  }],
+  ['githa_sway', {
+    house: 'ash_porters',
+    alt: "Githa Sway, the red-nosed cane lender, carries seven carved walking sticks on her back and cups a green cutting in a cracked pot.",
+  }],
+  ['tella_pave', {
+    house: 'lock_brethren',
+    alt: "Wearing a yellow rain cloak and glass bangles, Tella smiles through the gap in her teeth and lifts a brass water clock.",
+  }],
+  ['taro_glen', {
+    house: 'pale_assize',
+    alt: "Taro Glen holds a tiny white mouse on his palm beside a gold assay weight. Two more mice peer from his many-pocketed coat.",
+  }],
   ['ida_swanne', {
     house: 'drowned_pilots',
     alt: "Ida holds out empty hands in lace gloves while a gull balances on her wrist. Her traveling case hangs at her hip.",

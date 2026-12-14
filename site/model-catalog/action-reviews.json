@@ -8426,5 +8426,89 @@
       "combat": "0153f8d298be1baeaf33c40588123b4fc4970d86e87c9bd1b7ce864a19dc0c3c"
     },
     "sheetSha256": "1039802a0ad541e89bbffea6c6c49cf479fdf68ff5927ab650aa821c65df3654"
+  },
+  "register/cissy_creel": {
+    "sha256": "f4c85531fe3ec3b17e89dd580b0edd40e3722f21c6eb76c63d12fb1cc9c9e61f",
+    "portrait": "site/factions/fen_post/cissy_creel.png",
+    "portraitSha256": "15c3d72078ece66ccb5c12f73037c6793773826ff9f5c1e8c75b722b97ae226c",
+    "silhouette": "A red pompom and broken straw brim over a wide grin. Each fist holds a rushlight and each rushlight calls a separate smoke face.",
+    "rear": "Strips of woven reed cover the hood. A striped cotton bag hangs from a single strap across the crimson cape.",
+    "views": {
+      "study": "9cb6bff60651fb3ec622e2f70fb7c5ee0749809e29d19c7825c865cf932af412",
+      "side": "9a03fcb85a877d1b3baf46472178b7137ac754c99cbd1ad1946c613659d7e0ed",
+      "rear": "fec3adf22924b03cf3fe9905fb3d9a8696690b0f743bc2c0ed3a78615b34b6b4",
+      "combat": "9af157ec04e3883888121e9ec25e2338e90fee67d5c3fe38f1856161ca68c7a7"
+    },
+    "sheetSha256": "5e0ff9065c242eb695eef7efbedeee20af7c85f84fe15da7dfb99330983c0c16"
+  },
+  "register/ewan_prell": {
+    "sha256": "7d74615d0a2f311a8e070f16481922f743b139606a1b6d78310fecb20fdf22dd",
+    "portrait": "site/factions/penny_mourners/ewan_prell.png",
+    "portraitSha256": "2afbe22b705d3ca2f3c42bc197845cfc7bea07757a72e15c3262b8d8cf3634e8",
+    "silhouette": "Three copper pennies and a curled black feather on a slanted cap. A white glove presents the bent coin while the opposite hand counts with seven sliding beads.",
+    "rear": "Short pale curls above a three-tier linen ruff, velvet mantle with teal lining, puffed slashed sleeves and a purse on eight brass links.",
+    "views": {
+      "study": "1498e564160e3d7757e96860bdfa8edf9d573174d7c0df20276b07fed419e80b",
+      "side": "28045ba308414c10f074f9bee0de298d3c023a0a191e42149a57227019a02784",
+      "rear": "69311d3a99ba06a3ba79dff24603336e487be6ccf63bc40280a84d1772c4b36f",
+      "combat": "f7a43577900d00284ab82dcb34942f7389670ed7fd16c9271fa5297f3b4c092d"
+    },
+    "sheetSha256": "a9c19873eca7dea52041057edd3f8eb8a411db261c1eb757a21be6332d98a863"
+  },
+  "register/wilma_gale": {
+    "sha256": "75128c35ac70bb486d9df64b8693e93791d5ca9fc368ae0ec52b35ddceb5731a",
+    "portrait": "site/factions/bitter_guard/wilma_gale.png",
+    "portraitSha256": "aa1cdf6c9999f5ce6ea392c27fc52045c7c34c5c4ba1bb4015871fc119a5c1ca",
+    "silhouette": "The covered plate stays level as the silver ladle turns. The mess steward wears a spoon badge and keeps two cell keys next to a string of garlic.",
+    "rear": "An indigo head wrap twists around a silver bun above knotted apron ties and the mustard-coloured skirt.",
+    "views": {
+      "study": "ffdcebae27365fcd306046852c8dafa7cc3bb32bb9ae06993197672c52366c50",
+      "side": "b5d3d8c963f34fdc6854dcc6ddbdc0a5ae0656f5bee64e971c1319809841f486",
+      "rear": "e0a70a14fac2770ba19d60987b9f306c55029684d4875acf780ddf72b6d60c94",
+      "combat": "cf464517f4840ebefe2c83c212a65e04cf290d07c81a0682817b83b160b3cd73"
+    },
+    "sheetSha256": "7db4c6a7198caefee9d809e6bc6ab8d3b05e689a7457b4681d31b4051f076e8e"
+  },
+  "register/githa_sway": {
+    "sha256": "bd66d5b7707c0b8a2521d351ca4798a46f7e1229a7ff38bc071596babaf611dc",
+    "portrait": "site/factions/ash_porters/githa_sway.png",
+    "portraitSha256": "eb0c4b0d997531dffe4ecf2cf08c2198d5ba1488875a479b98be91e9bb8622d3",
+    "silhouette": "A red-nosed porter in quilted ochre lifts a cracked pot opposite a silver-handled cane. Green shoots unwind from the cutting.",
+    "rear": "The carrying rack holds seven walking sticks carved with knots, curled handles, twisted bark and a bird.",
+    "views": {
+      "study": "4d56d8a3a5570029292a1f744e253f96f24550869498c7c81ea619901da01803",
+      "side": "313247fa4ccc87106e3f44fe12b41eed523503e41f789f8cb1d8f8a587f74734",
+      "rear": "6aeba24d85006991790881b9ce58523ceb8b631021b573cc71434ad6509cffaf",
+      "combat": "fb94583857a349333dfa48cb1f54d58530cb496e02d575cf86043e2db4b70f4c"
+    },
+    "sheetSha256": "f1184193ce33c32d45cafc365b60ed2f378222ee02c282008207f246d90e21a1"
+  },
+  "register/tella_pave": {
+    "sha256": "c39b317a5cc71c554ea6ac39ed49b7b97a96abfdf07a3041d14215743bb072c0",
+    "portrait": "site/factions/lock_brethren/tella_pave.png",
+    "portraitSha256": "9c5dfaf4839fb01cd77d2c8fbb9ef56262c60e614537fb3fe1e30db6040a65a1",
+    "silhouette": "Glass bangles crowd both wrists below an hourglass clock. Water drips into a rising pool as the little chimes swing.",
+    "rear": "Oilskin spreads below a blue ribbon and long pins through twisted grey curls. The lower edge of the rain cloak is fraying.",
+    "views": {
+      "study": "5392addaa081eaeeaf050dbe31371f089f439955285c498682171b90d9470d57",
+      "side": "967f6651ce2221979071e56b228d4839dbabf5da49d816c5ecee4e292aa64918",
+      "rear": "07c95dc7158af4f3876780160b34c22ee38ab42336dac65457e932e536a31b71",
+      "combat": "ce7dd68fdb93201d26362e4dd83c4e17a9769208e0bc6489b47801e481e7b1af"
+    },
+    "sheetSha256": "c1b78471511adfa4e1a47b08298d47520a783ecce1cf6f085a8ef8d90fb14950"
+  },
+  "register/taro_glen": {
+    "sha256": "c4dd6599643c670e8944a07deaae37a2de6809ed867a35265d0a3bfcaa500305",
+    "portrait": "site/factions/pale_assize/taro_glen.png",
+    "portraitSha256": "e4234b765ec566d15f2a981311bb24453e6076c7c1a861addb81f1642c40b991",
+    "silhouette": "A slight, freckled apprentice balances a white mouse on his open palm. Two more noses peer from bulky olive pockets beside a twisted stick capped with an assay weight.",
+    "rear": "A ragged blue scarf trails over deep folds of corduroy beneath unruly tawny hair. Striped trousers gather into small riding boots.",
+    "views": {
+      "study": "01b3b87ce0cc6170a3e27ff9fb17a5da2456b4719617eb28f7a82ba07e877cd5",
+      "side": "27bc3df1678c0f8171dabc5e55350d11e5c98f28dfc264dba9e6524f2404f887",
+      "rear": "61c05df73e7cb9fe0e373cc0a78935bfe4b0a5d5fd9aa5415069be400bc571c9",
+      "combat": "86c84e87ee8265a04659771b2bd20eef731d8e8507437f185dd34fc6187d713b"
+    },
+    "sheetSha256": "11add552500e46cf0a1cbd23bfb4531d92d0da5dead8348de7803727e9fd1e62"
   }
 }

@@ -1419,6 +1419,43 @@ export const legacyProfiles={
     move:[70,2.385,0,2.259,'Step behind the scraper as the bell catches the light. The open arm gives away his turn.',{radius:0.547,engage:1.838,centers:[[0.106,1.838]]}],
     recovery:1.497
   },
+  cissy_creel:{
+    group:'register',catalog:'register',register:'fen_post',name:'Cissy Creel',region:'Warden Reed',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:2,focus:2},
+    move:[56,2.979,0,1.993,'Two voices rise from the rushes. Circle until the second has finished arguing.',.514],
+    grazes:[[44,.38]],
+    recovery:1.25
+  },
+  ewan_prell:{
+    group:'register',catalog:'register',register:'penny_mourners',name:'Ewan Prell',region:'Cairnmarket',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:4,focus:2},
+    move:[49,1.893,0,2.280,'Watch the counting frame. Dodge its forward sweep as the bent penny drops.',.58],
+    recovery:1.23
+  },
+  wilma_gale:{
+    group:'register',catalog:'register',register:'bitter_guard',name:'Wilma Gale',region:'Salt Watch',
+    opponentTraining:{vigor:3,endurance:2,strength:3,resolve:1,focus:1},
+    move:[48,2.667,0,2.189,'When the ladle dips, clear the boiling circle.',{radius:0.579,engage:2.088}],
+    recovery:1.477
+  },
+  githa_sway:{
+    group:'register',catalog:'register',register:'ash_porters',name:'Githa Sway',region:'Ember Gate',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:3,focus:1},
+    move:[50,2.192,0,2.343,'The seven walking sticks lean as Githa pivots.',.411],
+    recovery:1.23
+  },
+  tella_pave:{
+    group:'register',catalog:'register',register:'lock_brethren',name:'Tella Pave',region:'Sluice Chapel',
+    opponentTraining:{vigor:1,endurance:1,dexterity:3,resolve:2,focus:3},
+    move:[48,2.19,0,2.031,'Tella lifts the clock to her ear. Move across the chimes before the dial falls.',.48],
+    recovery:1.21
+  },
+  taro_glen:{
+    group:'register',catalog:'register',register:'pale_assize',name:'Taro Glen',region:'Pale Measure',
+    opponentTraining:{endurance:2,strength:1,dexterity:3,resolve:1,focus:3},
+    move:[54,2.876,0,1.691,'He raises his mouse to the weight. Duck away from the end of the stick as it dips.',{radius:0.559,engage:2.317,centers:[[0.308,2.317]]}],
+    recovery:1.372
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

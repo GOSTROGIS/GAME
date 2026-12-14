@@ -2139,3 +2139,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Tammie Bolt](../../../docs/animation/tammie-bolt.gif) · `tammiebolt.py` · Contact falls on frame 50 at 24 fps.
 * [Innis Dove](../../../docs/animation/innis-dove.gif) · `innisdove.py` · Contact falls on frame 48 at 24 fps.
 * [Ulan Wroth](../../../docs/animation/ulan-wroth.gif) · `ulanwroth.py` · Contact falls on frame 70 at 24 fps.
+
+### The keeping of small accounts
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-keeping-of-small-accounts). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Cissy Creel](../../../docs/animation/cissy-creel.gif) · `cissycreel.py` · Contacts fall on frames 44 and 56 at 24 fps.
+* [Ewan Prell](../../../docs/animation/ewan-prell.gif) · `ewanprell.py` · Contact falls on frame 49 at 24 fps.
+* [Wilma Gale](../../../docs/animation/wilma-gale.gif) · `wilmagale.py` · Contact falls on frame 48 at 24 fps.
+* [Githa Sway](../../../docs/animation/githa-sway.gif) · `githasway.py` · Contact falls on frame 50 at 24 fps.
+* [Tella Pave](../../../docs/animation/tella-pave.gif) · `tellapave.py` · Contact falls on frame 48 at 24 fps.
+* [Taro Glen](../../../docs/animation/taro-glen.gif) · `taroglen.py` · Contact falls on frame 54 at 24 fps.
