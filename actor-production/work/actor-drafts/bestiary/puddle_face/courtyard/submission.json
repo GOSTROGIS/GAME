@@ -1,0 +1,13 @@
+{
+  "sha256": "e900e521f58eac675141b53a655560f806472dea9f16b718039d6739e7527391",
+  "portrait": "assets/bestiary/forms/black-sluice/puddle-face-v1.png",
+  "portraitSha256": "454ebd514ec89f60cd327b42d6d8423462d48e70b1f1d6dababde521cfd579cb",
+  "silhouette": "A nose, mouth and scattered eyes sit flat in separate slicks. Only the destination eye stays open as the face passes through the drains.",
+  "rear": "Concentric ridges catch light at different heights. Each irregular bank, salt bead and thread of connected water remains visible from either side.",
+  "views": {
+    "study": "d4fe8268f3e9de10c2021f1ce7852e110764845027e59c6c28066189894f2e72",
+    "side": "d8af430df3342cfa6ffbd8d8f56b4fb47c796171e432009792799ef8b0cd4d82",
+    "rear": "da008fe8ec4f3fc966b28eb8b073e7c48e78ac41cdb1825f4f5478413c7c17c4",
+    "combat": "ffb33ae79e46fc22128932ab9acc7e728b6f334846f4ecb831687e8ca57a471b"
+  }
+}
