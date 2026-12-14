@@ -3064,5 +3064,61 @@
       "combat": "5afe72775f8c03cb06cc90c88bbe30cfd1a35a27c0055caa30c44e737b668d56"
     },
     "sheetSha256": "58d47fabf9f94a21c2184a781e438df5414d210880ed195467a616c26aa2c1e3"
+  },
+  "cast/iria_lens": {
+    "sha256": "03f968f25f971672b9b2b378273728180f4c4b285b08bf792008753bba073f0c",
+    "portrait": "site/infirmary/procession/iria_lens.webp",
+    "portraitSha256": "b53779b1127a314a40eec96e6f8d6b6cdafbecc85635f0cc9f65dc83ca171d57",
+    "silhouette": "Clouded eyes turn toward the convex lens. Iria raises one gilded frame and polishes a smaller disc in the other hand. Eight smoky pendants and a wet cloth hang free.",
+    "rear": "On her left a full pinion overlaps a train of gold-edged feathers. On her right, torn webbing stretches between the last ribs. Long curls fall through a pearl halo.",
+    "views": {
+      "study": "f2794a871afac24a9be938402bc36a94a9f4a782799b96e24b7eb7c043218561",
+      "side": "76d6edf867a3ca4011d1d5099ff5896ad00eaa3c8182dde74d3982f9e30632a3",
+      "rear": "0c6fdf463c6b24a176abfb0f89de0594b401a29366062214a780d9d1732221af",
+      "combat": "50a3d38d5edd2e51a28f12fe175c055013073461aa722e469073c594c6b27c0e"
+    },
+    "sheetSha256": "5145f2b60481f1d5506796831d3d1383a330a97d60f94d493209ae991c44ae29"
+  },
+  "cast/dane_crook": {
+    "sha256": "6e0b446b843a621b19b55343dd2cb27918f95c1017443a45629511389c2c8bad",
+    "portrait": "site/infirmary/procession/dane_crook.webp",
+    "portraitSha256": "c1a46a6c29202347d925bf25714506ca72c67ce5c30e5f77f53c3c28fe3a0137",
+    "silhouette": "One curved horn crosses a full disc of gold. A little bell, clapper and fraying pennants hang inside the crook. His raised palm opens to expose the light between his ribs.",
+    "rear": "The taller wing carries a branching membrane above white flight feathers and strands of glass drops. A woven mantle falls in three lengths beneath them.",
+    "views": {
+      "study": "869e58a14adc601d27d606eb3c471a37d62e98a6e70ac511854b609cbd9068e8",
+      "side": "e962096718caad4dc2089a9c559edfd476abcd6ea49bbea38eb1a73defb4c941",
+      "rear": "658806a6edbf6bde9bfc614420d4e235e006356eaaf3560464740e9afe659e77",
+      "combat": "0e26061bff1362033d3754b7776e2b4173732eb14bcfcc9abe3312f6cbdfdc6c"
+    },
+    "sheetSha256": "fb3e564e4814af83751c5f99403984081bc9cb3fc55fe6d64728c7d77619ea4d"
+  },
+  "cast/edda_key": {
+    "sha256": "f22378c0435b11ba0f551ff220d4e42cf01ff09596ed6f0cd58e182e32eb41c9",
+    "portrait": "site/infirmary/procession/edda_key.webp",
+    "portraitSha256": "4a2e5f50e5c10f5e73eb2a176281812dc1bd3b4cf5e679f9d528d90b182d0f1e",
+    "silhouette": "One horn crosses a double halo. The clover bow of a raised master key clears the feathers. Five shorter keys swing below the lowered hand, with three more buckled to the chain over parted folds.",
+    "rear": "The torn wing shows bare red arches against a fan of long opposite quills. Pearl shoulders and cascading chestnut curls frame the wing roots. A linked double belt encircles the pleated skirt.",
+    "views": {
+      "study": "34d914dc5c972a79e2d2b2a89ad76cdecab4ef28fc29117ccf12c2b82b4c2afb",
+      "side": "bcd9f68c9c7b143c2e5626cad0ef37075b8969f4f26c3b4c463869481c93cb29",
+      "rear": "5d5d02b624efc3f963534238268f008fbab19695d0d1f47f5ef648ba37544329",
+      "combat": "57640fe7c04086025938ea4b0efcf55ce99c6c0245c4efa12a8195f05993b912"
+    },
+    "sheetSha256": "d831d6b3d793fd173dea0104227dfa0d012016cf76de027aff423c1e3aa55139"
+  },
+  "cast/aurel_seam": {
+    "sha256": "fdcea06ac30cf961370ae9adc15d943706c06c699ebed82f11ff309529db4316",
+    "portrait": "site/infirmary/procession/aurel_seam.webp",
+    "portraitSha256": "64ed50bfd4d1411c992bd5261bea7a7a1af137f8339927e0964b47ab4ecf316b",
+    "silhouette": "Aurel holds the corner of a stitched shroud in one hand, the brass eyes of the tailor’s shears in the other. Seventeen animated folds run from his girdle to his fingertips. Dark curls frame two ribbed horns.",
+    "rear": "The shoulder plates overlap under a ring of gold. Four lengths of feathers sweep back from one side. The daylight comes through five ragged panels on the other.",
+    "views": {
+      "study": "0649f6dfc21de737c2f7e8d8b737acaa58a54b626dfdea83f27d0b4a032787f2",
+      "side": "64c314250d01a4fc012786f1f20c8dd6bc38c48afa62e77aac2899c31415ed17",
+      "rear": "33b215c3279903d2cc42ea701a9657057407afdca792977032aa73bb83c9336a",
+      "combat": "b4b0b95b3b57c13a24d8903bcafe0bfe8a7d5484a67c1f0aa05b936c38a1e032"
+    },
+    "sheetSha256": "4a461a4e925786e4daaf74d46cb3f3491343977c73f1d4c395b66ceba59fda72"
   }
 }

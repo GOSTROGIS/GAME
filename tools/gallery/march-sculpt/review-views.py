@@ -3910,6 +3910,66 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "iria_lens":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, 0.03, 1.157), 2.793),
+                    (1.369, 0.074, (0, 0.03, 1.157), 2.793),
+                    (3.042, 0.056, (0, 0.03, 1.157), 2.793),
+                    (0.784, 0.168, (0, 0.03, 1.157), 2.793),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "dane_crook":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0.019, -0.042, 1.138), 2.563),
+                    (1.514, 0.047, (0.019, -0.042, 1.138), 2.563),
+                    (3.14, 0.037, (0.019, -0.042, 1.138), 2.563),
+                    (0.583, 0.146, (0.019, -0.042, 1.138), 2.563),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "edda_key":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.013, 1.114), 2.789),
+                    (1.431, 0.064, (0, -0.013, 1.114), 2.789),
+                    (3.14, 0.037, (0, -0.013, 1.114), 2.789),
+                    (0.277, 0.109, (0, -0.013, 1.114), 2.789),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "aurel_seam":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.027, 1.214), 3.133),
+                    (1.454, 0.047, (0, -0.027, 1.214), 3.133),
+                    (3.14, 0.037, (0, -0.027, 1.214), 3.133),
+                    (-0.548, 0.151, (0, -0.027, 1.214), 3.133),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

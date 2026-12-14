@@ -1348,3 +1348,12 @@ Watch Ada’s writing hand and the cloth at Elian’s bell. Check the bowl at Ta
 * [Mother Tallow](../../../docs/animation/mother-tallow.gif) · `mother_tallow.py` · Contact falls on frame 43 at 24 fps.
 * [Cera Loom](../../../docs/animation/cera-loom.gif) · `ceraloom.py` · Contact falls on frame 45 at 24 fps.
 * [Tomas Vane](../../../docs/animation/tomas-vane.gif) · `tomasvane.py` · Contact falls on frame 52 at 24 fps.
+
+### The spare handspan
+
+Check Iria’s eye through the glass, the suspended bell on Dane’s crook, Edda’s waist chain and Aurel’s grip on the cloth against the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md).
+
+* [Iria Lens](../../../docs/animation/iria-lens.gif) · `irialens.py` · Contact falls on frame 54 at 24 fps.
+* [Dane Crook](../../../docs/animation/dane-crook.gif) · `danecrook.py` · Contact falls on frame 52 at 24 fps.
+* [Edda Key](../../../docs/animation/edda-key.gif) · `edda_key.py` · Contact falls on frame 37 at 24 fps.
+* [Aurel Seam](../../../docs/animation/aurel-seam.gif) · `aurelseam.py` · Contact falls on frame 47 at 24 fps.

@@ -1272,6 +1272,40 @@ Tomas drew a room on the clean corner of his smoke map and wrote his daughter’
 
 Tomas lifts the vane above his horn. Step across the pennant as he drives the standard down. Contact falls on frame 52 at 24 fps.
 
+## The spare handspan
+
+### Iria Lens
+
+[Strike](animation/iria-lens.gif) · [Four views](../site/model-catalog/views/cast-iria_lens.webp) · [Face study](iria-lens-face.jpg)
+
+Iria looked through her oldest lens at the door on the smoke map. Everyone she knew appeared ill through that glass. The man at the door looked well. She asked Dane to call him by name.
+
+She turns her gaze from the glass. Roll across the blue rosette. Contact falls on frame 54 at 24 fps.
+
+### Dane Crook
+
+[Strike](animation/dane-crook.gif) · [Four views](../site/model-catalog/views/cast-dane_crook.webp) · [Face study](dane-crook-face.jpg)
+
+Dane knew the voice from the roll of the discharged. He sounded the little bell on his crook. Footsteps crossed the room, passed between his boots and stopped outside Edda’s door.
+
+He closes the offering hand. Step inside the arc when the suspended bell swings back. Contact falls on frame 52 at 24 fps.
+
+### Edda Key
+
+[Strike](animation/edda-key.gif) · [Four views](../site/model-catalog/views/cast-edda_key.webp) · [Face study](edda-key-face.jpg)
+
+At dawn the lock in Edda’s room turned from inside. She slipped the wedding ring over the spindle before it could turn back. The door opened onto a rail of work coats, every one still warm.
+
+The master key rises. Circle the shaft before she drives it home and turns the lock. Contact falls on frame 37 at 24 fps.
+
+### Aurel Seam
+
+[Strike](animation/aurel-seam.gif) · [Four views](../site/model-catalog/views/cast-aurel_seam.webp) · [Face study](aurel-seam-face.jpg)
+
+Aurel found the missing name stitched a handspan inside the last hem. He unpicked it and sewed it into the blank line Ada kept beside her husband’s scar. The furnace at Ember Gate missed one breath.
+
+Aurel raises the corner of a shroud. Move outside the golden doorway when the linen unfolds. Contact falls on frame 47 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

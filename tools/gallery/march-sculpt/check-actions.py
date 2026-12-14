@@ -8,6 +8,10 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "aurel_seam": (119, 52, 95, 26, 123, 87),
+    "edda_key": (124, 44, 88, 28, 108, 86),
+    "dane_crook": (134, 48, 104, 26, 118, 78),
+    "iria_lens": (114, 44, 94, 27, 109, 83),
     "tomas_vane": (114, 46, 100, 30, 116, 84),
     "cera_loom": (124, 51, 93, 23, 115, 83),
     "mother_tallow": (132, 46, 96, 30, 114, 90),
@@ -465,6 +469,10 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "aurel_seam",
+    "edda_key",
+    "dane_crook",
+    "iria_lens",
     "tomas_vane",
     "cera_loom",
     "mother_tallow",
@@ -1623,6 +1631,168 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "aurel_seam":
+        assert {
+            "Halo",
+            "Shears",
+            "Pinch",
+            "Girdle",
+            "Wing.1",
+            "Wing.-1",
+            "Vane.1",
+            "Vane.-1",
+            "Stole.1",
+            "Stole.-1",
+        } <= moving
+
+        def seam_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for parent, child in (
+            ("Hand.1", "Pinch"),
+            ("Hand.-1", "Shears"),
+            ("Head", "Halo"),
+        ):
+            rel = np.linalg.inv(seam_track(parent)) @ seam_track(child)
+            assert abs(rel - rel[0]).max() < 0.0001
+        for s in (-1, 1):
+            forearm = np.linalg.inv(seam_track(f"Forearm.{s}")) @ seam_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = seam_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.107 and np.ptp(foot[:, 1, 3]) > 0.391
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        folds = np.stack([seam_track(f"Fold.{n}")[:, :3, 3] for n in range(17)])
+        assert abs(folds[0] - seam_track("Girdle")[:, :3, 3]).max() < 0.0001
+        assert abs(folds[16] - seam_track("Pinch")[:, :3, 3]).max() < 0.0001
+        assert np.linalg.norm(np.diff(folds, axis=0), axis=2).max() < 0.145
+        pall = np.linalg.norm(seam_track("Pall")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert pall.argmax() == 47 and pall[47] > 0.999
+        else:
+            assert pall.max() < 0.001
+
+    if actor == "edda_key":
+
+        def lock(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for s, item in [(-1, "Master"), (1, "Ring")]:
+            assert {item, f"Veil.{s}", f"Wing.{s}", f"Drape.{s}"} <= moving
+            hold = np.linalg.inv(lock(f"Hand.{s}")) @ lock(item)
+            assert abs(hold - hold[0]).max() < 0.0001
+            if name == "Attack":
+                foot = lock(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Move":
+            l, r = [lock(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(l[:, 2, 3] - r[:, 2, 3]) > 0.075
+            assert np.min(l[:, 2, 3] - r[:, 2, 3]) < -0.075
+        if name == "Attack":
+            assert "Keys" in moving
+            master = rig.data.bones["Master"]
+            bit = np.array([-0.422, -0.294, 0.723, 1])
+            reach = (
+                lock("Master") @ np.linalg.inv(np.array(master.matrix_local)) @ bit
+            )[:, 1]
+            assert reach.argmin() == 37 and reach[37] < -1.394
+        pivot = np.linalg.inv(lock("Ring")) @ lock("Keys")
+        assert abs(pivot[:, :3, 3] - pivot[0, :3, 3]).max() < 0.0001
+        assert abs(pivot[:, :3, :3] - pivot[0, :3, :3]).max() > 0.01
+
+    if actor == "dane_crook":
+
+        def crook_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Crook", "Chime", "Tongue", "Stream", "Heart", "Bag", "Apron"} <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(crook_track(parent)) @ crook_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            for section in ["Wing", "Fan", "Tine", "Sleeve", "Lock"]:
+                assert f"{section}.{s}" in moving
+            pinned(f"Wing.{s}", f"Fan.{s}")
+            pinned(f"Fan.{s}", f"Tine.{s}")
+            foot = crook_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        for parent, child in [
+            ("Hand.-1", "Crook"),
+            ("Crook", "Chime"),
+            ("Chime", "Tongue"),
+            ("Chime", "Stream"),
+            ("Chest", "Heart"),
+        ]:
+            pinned(parent, child)
+        for j in range(5):
+            assert f"Finger{j}" in moving
+            pinned("Hand.1", f"Finger{j}")
+        if name == "Attack":
+            tip = crook_track("Chime")[:, :3, 3]
+            assert tip[:, 1].argmin() == 52 and abs(tip[52, 0]) < 0.024
+            assert tip[52, 1] < -1.42 and 1.39 < tip[52, 2] < 1.42
+
+    if actor == "iria_lens":
+
+        def iria_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.1", "Lens")]:
+            local = np.linalg.inv(iria_track(hand)) @ iria_track(prop)
+            assert np.ptp(local, axis=0).max() < 0.0001
+        assert (
+            np.ptp(
+                np.linalg.inv(iria_track("Chain")) @ iria_track("Pendants"), axis=0
+            ).max()
+            > 0.131
+        )
+        if name == "Move":
+            left, right = [iria_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.112
+            assert np.ptp(left[:, 1, 3]) > 0.34 and np.ptp(right[:, 1, 3]) > 0.34
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(iria_track(f"Foot.{s}"), axis=0).max() < 0.0001
+                assert (
+                    np.ptp(
+                        (
+                            np.linalg.inv(iria_track(f"Pinion.{s}"))
+                            @ iria_track(f"Flight.{s}")
+                        )[:, :3, :3],
+                        axis=0,
+                    ).max()
+                    > 0.279
+                )
+            assert (
+                np.linalg.norm(iria_track("Ray")[54, :3, 3] - [0, -2.604, 1.492])
+                < 0.001
+            )
+        if name == "Idle":
+            # Reconstruct the head's forward ray and the centre of the raised glass.
+            head = iria_track("Head")
+            local = np.linalg.inv(np.array(rig.data.bones["Head"].matrix_local))
+            ray = (head @ local @ np.array([0, -1, 0, 0]))[:, :3]
+            lens = iria_track("Lens") @ np.linalg.inv(
+                np.array(rig.data.bones["Lens"].matrix_local)
+            )
+            direction = (lens @ np.array([0.362, -0.401, 1.965, 1]))[:, :3] - head[
+                :, :3, 3
+            ]
+            dot = np.sum(ray * direction, axis=1) / np.linalg.norm(direction, axis=1)
+            assert dot.min() > 0.955, (name, dot.min())
+
     if actor == "tomas_vane":
         assert {
             "Map",

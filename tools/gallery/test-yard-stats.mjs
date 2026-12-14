@@ -68,7 +68,7 @@ test('the five letter-cart leaders keep their house assignments and separate tra
   checkOpponentPresets(['sera_dusk',...Object.keys(leaders)]);
 });
 
-test('the the axle under the well leaders plan distinct builds at equal training cost',()=>{
+test('the leaders at the well plan distinct builds at equal training cost',()=>{
   const leaders={"garth_mora": "brine_caravan", "vesta_sill": "white_wells", "calder_vestry": "bitter_guard", "istel_hake": "chain_divers"};
   for(const [id,house] of Object.entries(leaders)){
     const {group,catalog,register}=legacyProfiles[id];
@@ -80,7 +80,7 @@ test('the the axle under the well leaders plan distinct builds at equal training
   checkOpponentPresets(Object.keys(leaders));
 });
 
-test('the the bed at the floodgate leaders plan distinct builds at equal training cost',()=>{
+test('the leaders at the floodgate plan distinct builds at equal training cost',()=>{
   const leaders={"dorcas_wrenlow": "fen_post", "anka_mire": "lock_brethren", "belda_strake": "penny_mourners", "lida_parry": "noon_exiles"};
   for(const [id,house] of Object.entries(leaders)){
     const {group,catalog,register}=legacyProfiles[id];
@@ -115,6 +115,17 @@ test('the two clerks, the steward and the warden keep their canonical roles and 
 test('The seventh sheet keeps the Saints’ names and individual builds',()=>{
   const people=order.saints;
   const ids=['ada_quill','elian_toll','mother_tallow','cera_loom','tomas_vane'];
+  for(const id of ids){
+    assert.equal(legacyProfiles[id].name,people.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,'Hollow Abbey');
+  }
+  checkOpponentPresets(ids);
+});
+
+test('The spare handspan keeps the Saints’ names and individual builds',()=>{
+  const people=order.saints;
+  const ids=['iria_lens','dane_crook','edda_key','aurel_seam'];
   for(const id of ids){
     assert.equal(legacyProfiles[id].name,people.find(a=>a.id===id).name);
     assert.equal(legacyProfiles[id].group,'cast');

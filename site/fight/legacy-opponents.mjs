@@ -1028,6 +1028,30 @@ export const legacyProfiles={
     move:[52,2.17,0,2.54,'Tomas lifts the vane above his horn. Step across the pennant as he drives the standard down.',.51],
     recovery:1.19
   },
+  iria_lens:{
+    group:'cast',name:'Iria Lens',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:1,dexterity:3,resolve:1,focus:4},
+    move:[54,3.157,0,2.29,'She turns her gaze from the glass. Roll across the blue rosette.',{radius:.553,engage:2.604}],
+    recovery:1.125
+  },
+  dane_crook:{
+    group:'cast',name:'Dane Crook',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:3,strength:3,resolve:1,focus:1},
+    move:[52,2.51,0,2.39,'He closes the offering hand. Step inside the arc when the suspended bell swings back.',.55],
+    recovery:1.09
+  },
+  edda_key:{
+    group:'cast',name:'Edda Key',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:3,resolve:3,focus:1},
+    move:[37,1.635,0,2.307,'The master key rises. Circle the shaft before she drives it home and turns the lock.',.58],
+    recovery:.94
+  },
+  aurel_seam:{
+    group:'cast',name:'Aurel Seam',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:3,resolve:1,focus:1},
+    move:[47,3.395,0,2.576,'Aurel raises the corner of a shroud. Move outside the golden doorway when the linen unfolds.',.53],
+    recovery:1.11
+  },
   kell_argo_steward_shared_exhale:{
     group:'cast',name:'Kell Argo',region:'Ember Gate',
     opponentTraining:{vigor:2,endurance:3,strength:3,dexterity:1,resolve:1},

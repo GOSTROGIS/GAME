@@ -1,5 +1,5 @@
 {
-  "revision": "3334481416ee6160ede64b1492f476fe856c5822",
+  "revision": "c2456a3f0d7031a266bf1bb5312bd0976f26a12e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -4050,47 +4050,47 @@
       }
     },
     "cast/iria_lens": {
-      "model": "work/actor-drafts/cast/iria_lens/iria-lens.glb",
-      "sha256": "36342c0e993362a7014bf88898620c5fee8ae74c5abeeb80d7316538d6229423",
-      "bytes": 5244844,
+      "model": "work/actor-drafts/cast/iria_lens/courtyard/model.glb",
+      "sha256": "03f968f25f971672b9b2b378273728180f4c4b285b08bf792008753bba073f0c",
+      "bytes": 10366920,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c2456a3f0d7031a266bf1bb5312bd0976f26a12e",
+        "timestamp": 1797209917
       }
     },
     "cast/dane_crook": {
-      "model": "work/actor-drafts/cast/dane_crook/dane-crook.glb",
-      "sha256": "7027a4b2a6ecc0edab915fb994a494faecc6b44292ffb25b7e4840adf588941f",
-      "bytes": 4996984,
+      "model": "work/actor-drafts/cast/dane_crook/courtyard/model.glb",
+      "sha256": "6e0b446b843a621b19b55343dd2cb27918f95c1017443a45629511389c2c8bad",
+      "bytes": 14279120,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c2456a3f0d7031a266bf1bb5312bd0976f26a12e",
+        "timestamp": 1797209917
       }
     },
     "cast/edda_key": {
-      "model": "work/actor-drafts/cast/edda_key/edda-key.glb",
-      "sha256": "7da0c0194629c19d562fe05b98838437cb36585039714a75c52c25671836ea51",
-      "bytes": 5279204,
+      "model": "work/actor-drafts/cast/edda_key/courtyard/model.glb",
+      "sha256": "f22378c0435b11ba0f551ff220d4e42cf01ff09596ed6f0cd58e182e32eb41c9",
+      "bytes": 14369008,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c2456a3f0d7031a266bf1bb5312bd0976f26a12e",
+        "timestamp": 1797209917
       }
     },
     "cast/aurel_seam": {
-      "model": "work/actor-drafts/cast/aurel_seam/aurel-seam.glb",
-      "sha256": "9ca6665fd9d359f4b38d4d9712d21559f56c05eeec25a74621927ab41d12eb3d",
-      "bytes": 5172980,
+      "model": "work/actor-drafts/cast/aurel_seam/courtyard/model.glb",
+      "sha256": "fdcea06ac30cf961370ae9adc15d943706c06c699ebed82f11ff309529db4316",
+      "bytes": 11756304,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c2456a3f0d7031a266bf1bb5312bd0976f26a12e",
+        "timestamp": 1797209917
       }
     },
     "cast/pella_salt": {

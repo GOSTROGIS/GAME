@@ -1704,6 +1704,17 @@
       "Yield": 56
     }
   },
+  "fdcea06ac30cf961370ae9adc15d943706c06c699ebed82f11ff309529db4316": {
+    "key": "cast/aurel_seam",
+    "frames": {
+      "Idle": 119,
+      "Move": 52,
+      "Attack": 95,
+      "Hit": 26,
+      "Victory": 123,
+      "Yield": 87
+    }
+  },
   "ec4a7c39426939d59b887b7bc14bbd6325340ac3c8bb031d03c70d4f2f078775": {
     "key": "cast/aven_tongueless",
     "frames": {
@@ -1946,6 +1957,17 @@
       "Yield": 58
     }
   },
+  "6e0b446b843a621b19b55343dd2cb27918f95c1017443a45629511389c2c8bad": {
+    "key": "cast/dane_crook",
+    "frames": {
+      "Idle": 134,
+      "Move": 48,
+      "Attack": 104,
+      "Hit": 26,
+      "Victory": 118,
+      "Yield": 78
+    }
+  },
   "a76ed508cc3d089516c05036af931e9cb771adcf26480110f4a1f7978394a458": {
     "key": "cast/dara_quin",
     "frames": {
@@ -2076,6 +2098,17 @@
       "Hit": 20,
       "Victory": 68,
       "Yield": 54
+    }
+  },
+  "f22378c0435b11ba0f551ff220d4e42cf01ff09596ed6f0cd58e182e32eb41c9": {
+    "key": "cast/edda_key",
+    "frames": {
+      "Idle": 124,
+      "Move": 44,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 108,
+      "Yield": 86
     }
   },
   "d64b3624b45c73ce9ecabc5848822d64e4bff3d26bceba987252ea069b0fdf07": {
@@ -2472,6 +2505,17 @@
       "Hit": 24,
       "Victory": 102,
       "Yield": 78
+    }
+  },
+  "03f968f25f971672b9b2b378273728180f4c4b285b08bf792008753bba073f0c": {
+    "key": "cast/iria_lens",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 94,
+      "Hit": 27,
+      "Victory": 109,
+      "Yield": 83
     }
   },
   "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f": {
