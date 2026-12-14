@@ -1882,3 +1882,20 @@ These recipes use the original GLBs from archive revision `28bf54a041f7daa222397
 | `wheelporter.py` | `actor-production/work/actor-drafts/bestiary/wheel_porter/wheel-porter-authored.glb` | `9628f947a8eb7d8b631325598405309d8e0b987f184782dd2bb3bd3476e9849d` |
 
 Run `reflectionfinch.py` from the GAME root. Keep the original [portrait](../../../assets/bestiary/forms/glasswood/reflection-finch-v3.png) available as the source texture.
+
+### The road to the tide line
+
+Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Salt Compass](../../../docs/animation/salt-compass.gif) · `saltcompass.py` · Contact falls on frame 49 at 24 fps.
+* [Horizon Kneeler](../../../docs/animation/horizon-kneeler.gif) · `horizonkneeler.py` · Contact falls on frame 49 at 24 fps.
+* [Meridian Widow](../../../docs/animation/meridian-widow.gif) · `meridianwidow.py` · Contact falls on frame 52 at 24 fps.
+* [Buoy Corpse](../../../docs/animation/buoy-corpse.gif) · `buoycorpse.py` · Contact falls on frame 50 at 24 fps.
+* [Gutter Shuttle](../../../docs/animation/gutter-shuttle.gif) · `guttershuttle.py` · Contact falls on frame 48 at 24 fps.
+
+These recipes use the original GLBs from archive revision `28bf54a041f7daa2223973e466582b076bcd4e12`. Check out that revision in a separate archive checkout with Git LFS, verify the model bytes and pass the listed file as `ORIGINAL.glb`.
+
+| Recipe | Original archive path | SHA-256 of the model |
+|---|---|---|
+| `saltcompass.py` | `actor-production/work/actor-drafts/bestiary/salt_compass/salt-compass-authored.glb` | `c5033d8bc007076bcf48e17450d4b31ec83c18c328aea6ecc43a11169eff24bf` |
+| `guttershuttle.py` | `actor-production/work/actor-drafts/bestiary/gutter_shuttle/gutter-shuttle-authored.glb` | `dc11a8b32e4387dd6d3944cb6c0b87e87da1cdaedfe5360d8229e804af189d3a` |

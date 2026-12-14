@@ -125,6 +125,10 @@ function bind(model,yaw,form,id){
     else if(id==='curtain_listener'&&/^ear-?1$/.test(n))part='turncurtainlistener';
     else if(id==='wheel_porter'&&n==='toll')part='turnwheelporter';
     else if(id==='exhale_rag'&&n==='wisp')part='turnexhalerag';
+    else if(id==='salt_compass'&&n==='palm1')part='turnsaltcompass';
+    else if(id==='meridian_widow'&&/^arc-?1$/.test(n))part='turnmeridianwidow';
+    else if(id==='buoy_corpse'&&/^chain-?1$/.test(n))part='turnbuoycorpse';
+    else if(id==='gutter_shuttle'&&n==='drop')part='turnguttershuttle';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -399,6 +403,10 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turncurtainlistener':return [0,name==='Guard'?s*8*breath:0,0];
     case 'turnwheelporter':return [0,name==='Guard'?5*breath:0,0];
     case 'turnexhalerag':return [0,0,name==='Sigil'?7*hit:0];
+    case 'turnsaltcompass':return [0,name==='Sigil'?5*hit:0,0];
+    case 'turnmeridianwidow':return [0,0,name==='Sigil'?s*8*hit:0];
+    case 'turnbuoycorpse':return [0,name==='Sigil'?s*7*hit:0,0];
+    case 'turnguttershuttle':return [0,name==='Dart'?5*hit:0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

@@ -893,6 +893,22 @@ test('the glass road gives each reflected body its own abilities',()=>{
   assert.deepEqual(disciplines('exhale_rag'),['melee', 'magic']);
 });
 
+test('the salt road separates the kneeling pilgrim from floating relics',()=>{
+  checkOpponentPresets(['horizon_kneeler']);
+  assert.equal(battleStats('salt_compass').anatomy.form,'relic');
+  assert(hasBeastVariants('bestiary/salt_compass'));
+  assert.deepEqual(disciplines('salt_compass'),['melee', 'magic']);
+  assert.equal(battleStats('meridian_widow').anatomy.form,'relic');
+  assert(hasBeastVariants('bestiary/meridian_widow'));
+  assert.deepEqual(disciplines('meridian_widow'),['melee', 'magic']);
+  assert.equal(battleStats('buoy_corpse').anatomy.form,'relic');
+  assert(hasBeastVariants('bestiary/buoy_corpse'));
+  assert.deepEqual(disciplines('buoy_corpse'),['melee', 'magic']);
+  assert.equal(battleStats('gutter_shuttle').anatomy.form,'spider');
+  assert(hasBeastVariants('bestiary/gutter_shuttle'));
+  assert.deepEqual(disciplines('gutter_shuttle'),['melee', 'ranged']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

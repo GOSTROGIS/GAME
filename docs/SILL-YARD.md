@@ -3484,6 +3484,48 @@ The rag filled once in the furnace draft and made the soft sound of someone turn
 
 The weight swings straight out before the breath follows it. Break the line under the blue seams. Contact falls on frame 57 at 24 fps.
 
+## The road to the tide line
+
+### Salt Compass
+
+[Strike](animation/salt-compass.gif) · [Four views](../site/model-catalog/views/bestiary-salt_compass.webp) · [Face study](salt-compass-face.jpg)
+
+All four arms pointed in different directions. The travelers waited for a shadow long enough to choose between them.
+
+All four wrists fold against the turn. Dodge through the spokes when the needle splits. Contact falls on frame 49 at 24 fps.
+
+### Horizon Kneeler
+
+[Strike](animation/horizon-kneeler.gif) · [Four views](../site/model-catalog/views/bestiary-horizon_kneeler.webp) · [Face study](horizon-kneeler-face.jpg)
+
+The pilgrim knelt where the road vanished. At eye level the last few stones still showed a way through.
+
+Sidestep the bright arc as the hanging weight drops. Strike after the bow. Contact falls on frame 49 at 24 fps.
+
+### Meridian Widow
+
+[Strike](animation/meridian-widow.gif) · [Four views](../site/model-catalog/views/bestiary-meridian_widow.webp) · [Face study](meridian-widow-face.jpg)
+
+At noon the Widow marked the salt with a line. The first wave reached it before sunset.
+
+Clear the shadow when both crescents turn inward. Contact falls on frame 52 at 24 fps.
+
+### Buoy Corpse
+
+[Strike](animation/buoy-corpse.gif) · [Four views](../site/model-catalog/views/bestiary-buoy_corpse.webp) · [Face study](buoy-corpse-face.jpg)
+
+A buoy drifted into the road. The rope beneath it pulled a visitor upright in the shallows.
+
+Move uphill before the third knock. Contact falls on frame 50 at 24 fps.
+
+### Gutter Shuttle
+
+[Strike](animation/gutter-shuttle.gif) · [Four views](../site/model-catalog/views/bestiary-gutter_shuttle.webp) · [Face study](gutter-shuttle-face.jpg)
+
+The little weaver caught a loose thread and ran it back through the gutters of Hearthmere.
+
+The front leg draws the web tight. Pass the anchor before the rain falls. Contact falls on frame 48 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

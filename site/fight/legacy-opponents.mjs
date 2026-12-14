@@ -2427,6 +2427,32 @@ export const legacyProfiles={
     move:[57,2.633,0,2.422,'The weight swings straight out before the breath follows it. Break the line under the blue seams.',{radius:0.726,engage:1.907,centers:[[0.151,1.907]]}],
     recovery:1.683
   },
+  salt_compass:{
+    group:'bestiary',name:'Salt Compass',region:'Salt Waste Frontier',
+    move:[49,2.63,0,1.955,'All four wrists fold against the turn. Dodge through the spokes when the needle splits.',.82],
+    recovery:1.21
+  },
+  horizon_kneeler:{
+    group:'bestiary',name:'Horizon Kneeler',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[49,2.048,0,1.883,'Sidestep the bright arc as the hanging weight drops. Strike after the bow.',.58],
+    recovery:1.23
+  },
+  meridian_widow:{
+    group:'bestiary',name:'Meridian Widow',region:'Salt Waste Frontier',
+    move:[52,2.467,0,2.778,'Clear the shadow when both crescents turn inward.',{radius:0.481,engage:1.986}],
+    recovery:1.36
+  },
+  buoy_corpse:{
+    group:'bestiary',name:'Buoy Corpse',region:'Veil Coast Frontier',
+    move:[50,2.257,0,2.493,'Move uphill before the third knock.',.554],
+    recovery:1.16
+  },
+  gutter_shuttle:{
+    group:'bestiary',name:'Gutter Shuttle',region:'Hearthmere',
+    move:[48,2.51,0,1.586,'The front leg draws the web tight. Pass the anchor before the rain falls.',.54],
+    recovery:1.03
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

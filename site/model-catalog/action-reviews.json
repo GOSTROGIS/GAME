@@ -6774,5 +6774,75 @@
       "combat": "5297c73fdb21f58de3733eea9657fa3ffe31e5a068c482def08b813832b7087a"
     },
     "sheetSha256": "69fa83a25e3f0f1dea90c1299d0b9649f9ed03009ccfc2402d58034ab84936fc"
+  },
+  "bestiary/salt_compass": {
+    "sha256": "3f1e5e5727555ce09bc73c57a343464f287fd9907316ef9b86843d27730432fc",
+    "portrait": "assets/bestiary/forms/white-ague/salt-compass-v1.png",
+    "portraitSha256": "a3007656c82e456afab49945af7ed400adee9066de7cecfc87ef14f14ad4a152",
+    "silhouette": "Four independent palms and angular crusts around the knuckles frame a dial with thirty-two incisions. Its blue needle breaks in four at the apex of a cartwheel.",
+    "rear": "The displaced shadow ribbons trail at three different angles beyond the painted arms. An empty ivory ring marks the back of the hub.",
+    "views": {
+      "study": "473a703f72168e2171422e5bf48f381a028deb6870defaa57fc2192083b393a0",
+      "side": "cbd7b35e360d02432eaa321d23cc82439bc5d34cbbe097aa2ba2ebb8279a6cda",
+      "rear": "fb0dfdb592d90deb72d231654db21a5edc8305a440dbccbec395fd36b6c8de8b",
+      "combat": "e671e7de8cf2374f26e1b0266eb145bb0b96614eacc01d3486e55af0649be6dd"
+    },
+    "sheetSha256": "d91234d19e63ce564e2d65cea1030da7a1bc109c5e3386633c32d69fd4f8d81c"
+  },
+  "bestiary/horizon_kneeler": {
+    "sha256": "c688b1eaaa190a0830bbfaec041ffdd1e8307dbb9a550e02e126e8dc7888f773",
+    "portrait": "assets/bestiary/forms/white-ague/horizon-kneeler-v2.png",
+    "portraitSha256": "90094f49d5c56ff788727804997b72783bc608656d34f26bb1b09e2e66037c25",
+    "silhouette": "The hanging mass swings between two long jointed arms. The forward palm fans open well ahead of its mate.",
+    "rear": "A complete orbit of salt crust and dangling calcium needles spans both shoulders. The rear palm stays planted while the first advances.",
+    "views": {
+      "study": "264c0792df3d5fbdc335e4d805666ebdd2c846b121c49d38f3bf367eab5b3815",
+      "side": "61d7595ee8535b505f5a87ba6f4f6b154004c2fec35400d2cc33ed8884843c10",
+      "rear": "74bdfafe1e686f4dcd26a2513967cd9d8e3fc83e4f7ba68effd55cfd353673fe",
+      "combat": "6c03306db791680a3863e20a0900113316dcf66ed11af14af953e81d75e7bf3b"
+    },
+    "sheetSha256": "3fba93cf00e606f3e19efede2ebeb2074f5778eb3d58c82ea40b09644448a34c"
+  },
+  "bestiary/meridian_widow": {
+    "sha256": "dc91b2f109357cf37293561005d0fea951dd75d9e3f860f05854589e02714bd3",
+    "portrait": "assets/bestiary/forms/white-ague/meridian-widow-v3.png",
+    "portraitSha256": "00cb099d7a40b4156a569f4736b2bd9610783e45ab68f6ec5223b8e3cc88b19b",
+    "silhouette": "Twin salt castings meet along a sinuous black incision. The right cheek breaks into a smooth crystal mask. Two blue arcs rise in opposite directions from one point.",
+    "rear": "Each course of overlapping salt plates continues behind the hips and shoulder fins. Long drops of brine pick out the pointed rear corners.",
+    "views": {
+      "study": "f04c36c5b52868a910c10c0454e1cba8506142a47cb3b157a00f72c7e319b45b",
+      "side": "0187fe9860e1b515347a757b55c2ebb28bd33f743f042aa5207988258a8cb056",
+      "rear": "6bfbc70e85eab608cbd520ffe4ce6feb9c50193d710d7364ce5b60a14d20d7dc",
+      "combat": "56cc0aa9bca5b52d02d880fb7396f812c862f571ef5b62ae8af251162ef61e20"
+    },
+    "sheetSha256": "a889f3ad5c91fa655de2f43c26aa30a8bcbc04c0b44cfe53b9cc003bedb1acce"
+  },
+  "bestiary/buoy_corpse": {
+    "sha256": "e09cca5a878084fd411281529195f70dea30c1c4fe2cd27a604d87e105f14380",
+    "portrait": "assets/bestiary/forms/anchored-quarantine/buoy-corpse-v1.png",
+    "portraitSha256": "fa4efea51e59a619ad53c8098405a011ad2019cd66a2f462f589ec6663f69829",
+    "silhouette": "Three knocks from sealed ports. The false waterline rises as iron spikes swing forward underneath a ringing bell.",
+    "rear": "Individual red paint chips turn the corner between bolted uprights. An uneven pair of chained weights and three riveted struts hang clear of the bottom.",
+    "views": {
+      "study": "6bf6469fc98ff151825603cd6cd4181891806b74ff8487a91a9886348b223eb4",
+      "side": "76a98be3f64119eb159465495c345570230269ac2c0894b1635b82cede8c6183",
+      "rear": "bdf55f7d9de2b16ea2d3a04a0893c547a928147fe665277a6f338705d9d2903b",
+      "combat": "55186c09f58279d5f03644fb2f197a93d6c4c04ba1a4e94483d0e08124fa026e"
+    },
+    "sheetSha256": "9925a0c7f95048d6e55287db5f6c361451b529959e07ebdb3caa8a79e9bf2682"
+  },
+  "bestiary/gutter_shuttle": {
+    "sha256": "e72f578f5501377602ba8f9bce77dbc3d0b4d0067a5d8d82ef9669ceb5f9f3a7",
+    "portrait": "assets/bestiary/forms/gutter_weavers/gutter-shuttle-v1.png",
+    "portraitSha256": "aea44683f4ec8554467e7591e86e997ac60d84e325431ae9ad768e7163e7201c",
+    "silhouette": "Dew gathers in the triangular web above the braced legs. The two raised anchors follow the tension of the sheet and the third foreleg lifts independently.",
+    "rear": "The copper bobbin turns about its sloping axis, with the source hollow and winding still open beneath the rain threads.",
+    "views": {
+      "study": "0360f4c36a28c543d6d5b4b984594bd1501ab7e6209124008967f87e972474cb",
+      "side": "21171102da9b7f46392e91e9bc4065ed3a6537f9012bfc8d4c46a40fbd5f79e6",
+      "rear": "0af857e93f37384a42db09b37fd6bb710ead0a62677f268aa4b4926517ba1db6",
+      "combat": "f49cf0183ab395b552a751cb107f3b4bc1c995415363a1c7dcbd380bda65fcbf"
+    },
+    "sheetSha256": "024ed6ab8d460618819ddca08343de3ad87e4dba878a66ebb0d7683602b3ec0a"
   }
 }

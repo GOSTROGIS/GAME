@@ -50,7 +50,7 @@ const fieldForms = {
   colony:'the_borrowed_saint parish_that_walks crypt_assembler grave_cap communion_walker orchard_below',
   creeper:'root_fingerling hawser_hand sleeve_crawler',
   wraith:'needle_pilgrim captain_under_keel upstream_widow culvert_bishop keeper_beneath_grate direction_eater gutter_double urn_whisper choirmaster_without_lungs breathless_note interval_thief aisle_floater puddle_face river_remembers_backward exhale_rag',
-  relic:'ropewalker ninth_breath_collector bog_charm_tender wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
+  relic:'salt_compass meridian_widow buoy_corpse ropewalker ninth_breath_collector bog_charm_tender wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
   bell:'bell_without_tower vesper_engine',
   carapace:'crucible_centurion pelvis_paladin',
   // The upright shell carries enough glass for a second reflective

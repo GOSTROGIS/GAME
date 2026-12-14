@@ -8,6 +8,11 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "gutter_shuttle": (120, 46, 88, 28, 112, 96),
+    "buoy_corpse": (116, 48, 94, 26, 112, 76),
+    "meridian_widow": (136, 62, 98, 31, 122, 97),
+    "horizon_kneeler": (132, 54, 97, 28, 114, 91),
+    "salt_compass": (114, 46, 100, 30, 116, 84),
     "exhale_rag": (147, 48, 109, 35, 156, 111),
     "wheel_porter": (120, 46, 88, 28, 112, 96),
     "curtain_listener": (116, 48, 94, 26, 112, 76),
@@ -730,6 +735,9 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "gutter_shuttle",
+    "horizon_kneeler",
+    "salt_compass",
     "exhale_rag",
     "wheel_porter",
     "curtain_listener",
@@ -1380,6 +1388,8 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "buoy_corpse",
+    "meridian_widow",
     "ropewalker",
     "widow_in_the_glass",
     "quench_dancer",
@@ -1794,6 +1804,7 @@ def sample(frame):
             "basin_skate",
             "needle_pilgrim",
             "resonance_beadle",
+            "buoy_corpse",
             "widow_in_the_glass",
             "orchard_below",
             "ninth_breath_collector",
@@ -1928,6 +1939,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
             assert low > 0.001, (name, frame, low)
+        elif actor == "salt_compass":
+            assert low > -0.008, (name, frame, low)
         elif actor == "reflection_finch":
             assert low > 0.01, (name, frame, low)
         elif actor == "splinter_doe":
@@ -1986,6 +1999,8 @@ def sample(frame):
         elif actor == "admiral_of_the_inland_tide":
             assert low > 0.01, (name, frame, low)
         elif actor == "cantor_oss":
+            assert low > 0.01, (name, frame, low)
+        elif actor == "meridian_widow":
             assert low > 0.01, (name, frame, low)
         elif actor == "ropewalker":
             assert low > 0.01, (name, frame, low)
@@ -2237,6 +2252,102 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "gutter_shuttle":
+
+        def eaves(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Sheet", "Drop", "Bobbin", "Fall"} <= moving
+        for j in (0, 1):
+            relative = np.linalg.inv(eaves("Sheet")) @ eaves(f"leg.{j}.3")
+            assert np.ptp(relative, axis=0).max() < 0.0001
+        for j in (2, 4, 5, 6, 7):
+            foot = eaves(f"leg.{j}.3")[:, :3, 3]
+            if name == "Move":
+                assert np.ptp(foot[:, 2]) > 0.109
+            else:
+                assert np.ptp(foot, axis=0).max() < 0.0001
+        if name == "Attack":
+            rain = eaves("Fall")[:, :3, 3]
+            assert (
+                rain[:, 1].argmin() == 48
+                and np.linalg.norm(rain[48] - [0, -2.117, 0.682]) < 0.001
+            )
+    if actor == "buoy_corpse":
+
+        def tide_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Bell", "Chain.1", "Chain.-1", "Waterline"} <= moving
+        for s in [-1, 1]:
+            item = np.linalg.inv(tide_track(f"Chain.{s}")) @ tide_track(f"Ballast.{s}")
+            assert np.ptp(item[:, :3, 3], axis=0).max() < 0.0001
+        for i in range(3):
+            joint = f"Spike.{i}"
+            assert joint in moving
+            item = np.linalg.inv(tide_track(f"Strut.{i}")) @ tide_track(joint)
+            assert np.ptp(item[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Attack":
+                knock = np.linalg.inv(tide_track("Head")) @ tide_track(f"Knock.{i}")
+                assert np.argmax(
+                    np.linalg.norm(knock[: 14 + 11 * i, :3, 3], axis=1)
+                ) in (6 + 11 * i, 7 + 11 * i)
+        if name == "Attack":
+            water = np.linalg.inv(tide_track("Root")) @ tide_track("Waterline")
+            assert np.ptp(water[:, :3, 3], axis=0).max() > 0.437
+
+    if actor == "meridian_widow":
+
+        def noon(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            assert (
+                np.ptp(np.linalg.inv(noon("Root")) @ noon(f"Arc.{s}"), axis=0).max()
+                > 0.11
+            )
+        size = np.linalg.norm(noon("Noon")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert np.linalg.norm(noon("Noon")[52, :3, 3] - [0, -1.986, 0.083]) < 0.001
+            assert size[52] > 0.999
+            width = np.linalg.norm(
+                noon("Face.1")[:, :3, 3] - noon("Face.-1")[:, :3, 3], axis=1
+            )
+            assert width[31] > 0.541 and width[52] < 0.193
+        else:
+            assert size.max() < 0.004
+
+    if actor == "horizon_kneeler":
+
+        def arc_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            wrist = np.linalg.inv(arc_track(f"Forearm.{s}")) @ arc_track(f"Hand.{s}")
+            assert np.ptp(wrist[:, :3, 3], axis=0).max() < 0.0001
+            palm = arc_track(f"Hand.{s}")
+            if name == "Move":
+                assert np.ptp(palm[:, 2, 3]) > 0.173 and np.ptp(palm[:, 1, 3]) > 0.481
+            if name == "Attack":
+                assert abs(palm - palm[0]).max() < 0.0001
+        pulse = np.linalg.norm(arc_track("Level")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert pulse.argmax() == 49 and pulse.max() > 0.999
+        else:
+            assert pulse.max() < 0.001
+
+    if actor == "salt_compass":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(4):
+            assert f"Palm.{i}" in moving
+            if name == "Attack":
+                a = track(f"Star.{i}")
+                assert a[49, 1, 3] < -1.92
+        if name == "Attack":
+            assert np.ptp(track("Palm.0")[:, 0, 3]) > 1.2
     if actor == "exhale_rag":
 
         def gale(n):

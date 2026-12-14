@@ -318,6 +318,17 @@
       "Yield": 62
     }
   },
+  "e09cca5a878084fd411281529195f70dea30c1c4fe2cd27a604d87e105f14380": {
+    "key": "bestiary/buoy_corpse",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "3d200024ca6683f92698809b98218e0de41de66c8d9fcfd69e5f1e1643edaadb": {
     "key": "bestiary/cairn_hound",
     "frames": {
@@ -1396,6 +1407,17 @@
       "Yield": 76
     }
   },
+  "e72f578f5501377602ba8f9bce77dbc3d0b4d0067a5d8d82ef9669ceb5f9f3a7": {
+    "key": "bestiary/gutter_shuttle",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "57c489fb7c07dcb5a0529909340590afbc33d75a12211fdbc084f31c8a078267": {
     "key": "bestiary/halo_mole",
     "frames": {
@@ -1460,6 +1482,17 @@
       "Hit": 32,
       "Victory": 114,
       "Yield": 88
+    }
+  },
+  "c688b1eaaa190a0830bbfaec041ffdd1e8307dbb9a550e02e126e8dc7888f773": {
+    "key": "bestiary/horizon_kneeler",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "711b4374c7480e55d8eaee5ab5e23bdf56aee437a0a3d0ca2751534cdae896af": {
@@ -1867,6 +1900,17 @@
       "Hit": 32,
       "Victory": 130,
       "Yield": 94
+    }
+  },
+  "dc91b2f109357cf37293561005d0fea951dd75d9e3f860f05854589e02714bd3": {
+    "key": "bestiary/meridian_widow",
+    "frames": {
+      "Idle": 136,
+      "Move": 62,
+      "Attack": 98,
+      "Hit": 31,
+      "Victory": 122,
+      "Yield": 97
     }
   },
   "38900456fd480245c049bc35655db8b43a31d1a04ad2bab604e82c8bf9253b63": {
@@ -2769,6 +2813,17 @@
       "Hit": 32,
       "Victory": 124,
       "Yield": 96
+    }
+  },
+  "3f1e5e5727555ce09bc73c57a343464f287fd9907316ef9b86843d27730432fc": {
+    "key": "bestiary/salt_compass",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "af68b9526e9d0a697e7c5743116e24c903d41b0e8e32b5aac32f0cd5f1adffd1": {
