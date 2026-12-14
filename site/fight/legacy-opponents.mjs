@@ -1354,6 +1354,31 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  linen_moth:{
+    group:'bestiary',name:'Linen Moth',region:'Hollow Abbey',
+    move:[47,2.306,0,2.397,'The upper wings draw back and the feelers lift. Pass beside the breast before the censer swings out.',{radius:.711,engage:1.595,centers:[[.147,1.595]]}],
+    recovery:1.387
+  },
+  basin_skate:{
+    group:'bestiary',name:'Basin Skate',region:'Hearthmere',
+    move:[50,1.61,0, .508,'Dodge the bead as both opals tilt inward.',.554],
+    recovery:1.16
+  },
+  chalice_adder:{
+    group:'bestiary',name:'Chalice Adder',region:'Hollow Abbey',
+    move:[49,1.795,0,1.644,'The flanges lift as the neck coils. Slip sideways before the rim tips forward.',.67],
+    recovery:1.15
+  },
+  cradle_spider:{
+    group:'bestiary',name:'Cradle Spider',region:'Hollow Abbey',
+    move:[51,3.029,0,2.241,'When the hooks spread, move past the edge of the golden web.',{radius:.569,engage:2.46}],
+    recovery:1.18
+  },
+  mercy_heron:{
+    group:'bestiary',name:'Mercy Heron',region:'Hearthmere',
+    move:[48,2.48,0,2.616,'The heron cups a bead of water in its bill. Cross the line of falling drops before the neck straightens.',.84],
+    recovery:1.03
+  },
   vigil_stag:{
     group:'bestiary',name:'Vigil Stag',region:'Hollow Abbey',
     move:[64,3.054,0,2.902,'When the tags stir, leave the ring before the last name sounds.',{radius:.673,engage:2.381}],

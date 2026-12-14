@@ -1567,3 +1567,13 @@ Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CA
 * [Dara Kest](../../../docs/animation/dara-kest-heat-mourner.gif) · `darakest.py` · Contact falls on frame 49 at 24 fps.
 * [Moth Winn](../../../docs/animation/moth-winn-surname-ferryman.gif) · `mothwinn.py` · Contact falls on frame 44 at 24 fps.
 * [Mayor Sile Rusk](../../../docs/animation/mayor-sile-rusk-chimney-elected.gif) · `silerusk.py` · Contact falls on frame 51 at 24 fps.
+
+### A thread through the ward
+
+Compare each keeper with the [procession register](../../../packages/content/src/last-infirmary.data.js). Run the regional WebGL check on the same export you reviewed in Blender. Inspect the Skate’s eye reflections, the Adder’s cup and the Spider’s grip in the victory pose. In the Yard, the [keeper tests](../test-yard-stats.mjs) load all 20 pairs from both sides of the encounter.
+
+* [Linen Moth](../../../docs/animation/linen-moth.gif) · `linenmoth.py` · Contact falls on frame 47 at 24 fps.
+* [Basin Skate](../../../docs/animation/basin-skate.gif) · `basinskate.py` · Contact falls on frame 50 at 24 fps.
+* [Chalice Adder](../../../docs/animation/chalice-adder.gif) · `chaliceadder.py` · Contact falls on frame 49 at 24 fps.
+* [Cradle Spider](../../../docs/animation/cradle-spider.gif) · `cradlespider.py` · Contact falls on frame 51 at 24 fps.
+* [Mercy Heron](../../../docs/animation/mercy-heron.gif) · `mercyheron.py` · Contact falls on frame 48 at 24 fps.

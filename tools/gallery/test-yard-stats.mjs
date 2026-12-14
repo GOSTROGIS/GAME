@@ -159,6 +159,23 @@ test('The village at noon keeps the Saints’ names and individual builds',()=>{
   checkOpponentPresets(ids);
 });
 
+test('all twenty Order beasts can challenge their own keepers and face them in return',()=>{
+  assert.equal(new Set(order.beasts.map(beast=>beast.id)).size,20);
+  for(const {id,keeper,name,form} of order.beasts){
+    const master=keeper==='vesper_cant'?'vesper-cant':keeper;
+    assert.equal(legacyProfiles[id].name,name);
+    assert.equal(battleStats(id).anatomy.form,form);
+    assert(hasBeastVariants('bestiary/'+id));
+    for(const [playerId,enemy] of [[id,master],[master,id]]){
+      const duel=encounter(enemy,{playerId});
+      assert.equal(duel.playerId,playerId);
+      assert.equal(duel.opponent,enemy);
+      assert.equal((playerId===id?duel.player:duel.enemy).stats.name,name);
+      assert.deepEqual(Object.keys(duel.player.skills),disciplines(playerId));
+    }
+  }
+});
+
 test('all twenty Saint keepers can be challenged and played with three independent skill ranks',()=>{
   const keepers=[...order.saints,...INFIRMARY_CAST.filter(actor=>actor.factionId==='order_of_the_last_bed')];
   const ids=new Set(keepers.map(actor=>actor.id));

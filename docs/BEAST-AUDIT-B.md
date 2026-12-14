@@ -217,10 +217,11 @@ For each replacement, compare the same four angles, add a face or mechanism clos
 
 ## Reviewed replacements
 
-Original findings 124 · Reviewed replacements 70 · Still open 54. Select a name for the current views or a hash for motion evidence.
+Original findings 124 · Reviewed replacements 71 · Still open 53. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
+| [mercy_heron](../site/model-catalog/views/bestiary-mercy_heron.webp) | P1 | [`9225f58298`](animation/mercy-heron.gif) | Two scooped gold mandibles end in a broad lip with suspended threads and individual droplets. Long breast filaments fall past the raised toes. Layered opal quills wrap the two bronze rib cages. The uneven train descends behind the moving wings with clearance below the tips. |
 | [mirror_beetle](../site/model-catalog/views/bestiary-mirror_beetle.webp) | P0 | [`31808b7916`](animation/mirror-beetle.gif) | The cracked silver disc carries a dark figure. Six jointed legs spread wide of the narrow jaws and leave open space beneath the stepped rim. The profile exposes the tilt of the glass. Three chased courses step down the back to a rounded belly. The arena angle keeps the reflection and far claws clear. |
 | [mist_hare](../site/model-catalog/views/bestiary-mist_hare.webp) | P0 | [`7a493ae2b0`](animation/mist-hare.gif) | Chalk blue veins trace the chest and thighs. Clear faceted ears allow the dark air through. The shadow peels away at the paws. The side shows space between the trailing foot and the outline. Fine white guard hairs frame the rump and both back legs. |
 | [moonless_netling](../site/model-catalog/views/bestiary-moonless_netling.webp) | P0 | [`ada809b554`](animation/moonless-netling.gif) | A stocky amphibian crouches over a knotted casting net. Branching red spines reinforce the crown and ear fins. The blue lamp below the jaw swings free of the chest ribs. Webbed feet spread under a curved back. Torn kelp drapes from the layered fins, and the knotted lower edge of the net trails forward over the floor. |

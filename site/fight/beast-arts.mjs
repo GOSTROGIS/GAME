@@ -45,6 +45,8 @@ function bind(model,yaw,form,id){
     else if(fliers.has(form)&&(/^(forewing|wing)(-?1[0]?|l|r)$/.test(n)||
       (form==='ray'&&/^shoulder-?1$/.test(n))||
       (form==='moth'&&/^fan-?10$/.test(n))))part='wing';
+    else if(id==='chalice_adder'&&n==='cup')part='chalice';
+    else if(id==='cradle_spider'&&n==='sac')part='cradle';
     else if(id==='vigil_stag'&&/^tag([0-9]|1[0-5])$/.test(n)){
       part='tag';
       band=Number(n.slice(3));
@@ -211,6 +213,8 @@ function motion(name,body,t,{part,side:s,band}){
       if(name==='Guard')return [0,-s*(6+breath*2),0];
       return [0,s*(14*hit-5*wind-3*echo),0];
     }
+    case 'cradle':return [name==='Dart'?-6*hit:0,0,0];
+    case 'chalice':return [name==='Dart'?9*hit:0,0,0];
     case 'tag':{
       if(name!=='Sigil')return [0,0,0];
       const peak=(4+band)/24;

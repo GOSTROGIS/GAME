@@ -1,5 +1,5 @@
 {
-  "revision": "43d15970bbe4f196a4923bb987522dc7c80c689e",
+  "revision": "5a850dc5d23aead471f86f76cd88369f4c2f6fd8",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -4171,25 +4171,25 @@
       }
     },
     "bestiary/linen_moth": {
-      "model": "work/actor-drafts/bestiary/linen_moth/linen-moth.glb",
-      "sha256": "8b49fd1703ed6693cc28c37f34c60c2e74bf284feea4f629deab893203b7d008",
-      "bytes": 2260204,
+      "model": "work/actor-drafts/bestiary/linen_moth/courtyard/model.glb",
+      "sha256": "592e3a29afa5e02a7330a264217b67ecd0bb2240613c0521f4476ec4e27cdff0",
+      "bytes": 9168272,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "5a850dc5d23aead471f86f76cd88369f4c2f6fd8",
+        "timestamp": 1797220117
       }
     },
     "bestiary/basin_skate": {
-      "model": "work/actor-drafts/bestiary/basin_skate/basin-skate.glb",
-      "sha256": "6af12d165c7e9589e375eeb650e7a75f06ef54f01f059bde1b560eb717c83f6b",
-      "bytes": 1603544,
+      "model": "work/actor-drafts/bestiary/basin_skate/courtyard/model.glb",
+      "sha256": "43de9799cd6c120c7be6f31585879db7e04ad800b2df37f9d66ea70bd0c83cb8",
+      "bytes": 6032264,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "5a850dc5d23aead471f86f76cd88369f4c2f6fd8",
+        "timestamp": 1797220117
       }
     },
     "bestiary/votive_hound": {
@@ -4215,25 +4215,25 @@
       }
     },
     "bestiary/mercy_heron": {
-      "model": "work/actor-drafts/bestiary/mercy_heron/mercy-heron.glb",
-      "sha256": "dc0a0c588372e4f2e5a1163ccb653ebffae36433f56a295ca124bf9800b0ce7d",
-      "bytes": 2921276,
+      "model": "work/actor-drafts/bestiary/mercy_heron/courtyard/model.glb",
+      "sha256": "9225f582983e984847edb96ada4bae653fb28dd499c3022bc543b536184ecf62",
+      "bytes": 7345340,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "5a850dc5d23aead471f86f76cd88369f4c2f6fd8",
+        "timestamp": 1797220117
       }
     },
     "bestiary/chalice_adder": {
-      "model": "work/actor-drafts/bestiary/chalice_adder/chalice-adder.glb",
-      "sha256": "5f09953d7fb533623e59446445f76c1d6d0d25a4b23dcc43fb61e3c393110236",
-      "bytes": 1672712,
+      "model": "work/actor-drafts/bestiary/chalice_adder/courtyard/model.glb",
+      "sha256": "de65a5b528491b3867c78bcb1b6828a94567b8f8bd35302e48c719f2a5ba3865",
+      "bytes": 7361984,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "5a850dc5d23aead471f86f76cd88369f4c2f6fd8",
+        "timestamp": 1797220117
       }
     },
     "bestiary/winding_hare": {
@@ -4303,14 +4303,14 @@
       }
     },
     "bestiary/cradle_spider": {
-      "model": "work/actor-drafts/bestiary/cradle_spider/cradle-spider.glb",
-      "sha256": "aa2a686d06d39ea9ccdba05fe957ce356efa9bb5b05be76cb4d290dcdbc340a9",
-      "bytes": 1895008,
+      "model": "work/actor-drafts/bestiary/cradle_spider/courtyard/model.glb",
+      "sha256": "b6057685d6dbc5d07bebab72cb78e3c4c5ab75c4dacfd40dbec8f60424a6d38f",
+      "bytes": 3996860,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "5a850dc5d23aead471f86f76cd88369f4c2f6fd8",
+        "timestamp": 1797220117
       }
     },
     "bestiary/pearl_nautilus": {

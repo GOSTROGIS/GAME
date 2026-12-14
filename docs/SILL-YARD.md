@@ -2250,6 +2250,48 @@ The boat reached Cinderward carrying a folded notice. Sile read out the address 
 
 Five ballots lift under the red plates. Step aside as Sile brings her palm down. Contact falls on frame 51 at 24 fps.
 
+## A thread through the ward
+
+### Linen Moth
+
+[Strike](animation/linen-moth.gif) · [Four views](../site/model-catalog/views/bestiary-linen_moth.webp) · [Face study](linen-moth-face.jpg)
+
+Orrin Wake spread the sheet under the torn curtain. The missing corner rose to meet it. For a moment the ward door had the wings of a moth.
+
+The upper wings draw back and the feelers lift. Pass beside the breast before the censer swings out. Contact falls on frame 47 at 24 fps.
+
+### Basin Skate
+
+[Strike](animation/basin-skate.gif) · [Four views](../site/model-catalog/views/bestiary-basin_skate.webp) · [Face study](basin-skate-face.jpg)
+
+A white thread fell into Mara Wick’s basin. Below the surface a skate followed it to the rim. Mara braced the bowl against her hip, but it tipped toward an empty bed.
+
+Dodge the bead as both opals tilt inward. Contact falls on frame 50 at 24 fps.
+
+### Chalice Adder
+
+[Strike](animation/chalice-adder.gif) · [Four views](../site/model-catalog/views/bestiary-chalice_adder.webp) · [Face study](chalice-adder-face.jpg)
+
+Elian Toll found a drop of wash water in the cup behind the adder’s jaw. He gave it to a feverish patient and read the long list of admissions aloud to keep her awake.
+
+The flanges lift as the neck coils. Slip sideways before the rim tips forward. Contact falls on frame 49 at 24 fps.
+
+### Cradle Spider
+
+[Strike](animation/cradle-spider.gif) · [Four views](../site/model-catalog/views/bestiary-cradle_spider.webp) · [Face study](cradle-spider-face.jpg)
+
+Aurel Seam heard the last name from beneath a cradle. Her shears hovered over a single gold strand. Before she could cut it, a small hand reached down to show her where.
+
+When the hooks spread, move past the edge of the golden web. Contact falls on frame 51 at 24 fps.
+
+### Mercy Heron
+
+[Strike](animation/mercy-heron.gif) · [Four views](../site/model-catalog/views/bestiary-mercy_heron.webp) · [Face study](mercy-heron-face.jpg)
+
+Beyond the ward, Nerin Veil found the strand caught in a heron’s beak. She waited for the frogs to sing again before taking another patient there. All night the marsh lay quiet.
+
+The heron cups a bead of water in its bill. Cross the line of falling drops before the neck straightens. Contact falls on frame 48 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

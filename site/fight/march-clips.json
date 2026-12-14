@@ -109,6 +109,17 @@
       "Yield": 50
     }
   },
+  "43de9799cd6c120c7be6f31585879db7e04ad800b2df37f9d66ea70bd0c83cb8": {
+    "key": "bestiary/basin_skate",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "2b98a6ffddedb620c10b42b5db2815fd348bbe9097cd98fee2a110d2e5cfffc8": {
     "key": "bestiary/bell_dust_bat",
     "frames": {
@@ -340,6 +351,17 @@
       "Yield": 56
     }
   },
+  "de65a5b528491b3867c78bcb1b6828a94567b8f8bd35302e48c719f2a5ba3865": {
+    "key": "bestiary/chalice_adder",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "d3fdce313324ec9d838198c1458db0c8f812b9356fdcd03a884150d22eab33ed": {
     "key": "bestiary/chantry_threadworm",
     "frames": {
@@ -470,6 +492,17 @@
       "Hit": 34,
       "Victory": 124,
       "Yield": 96
+    }
+  },
+  "b6057685d6dbc5d07bebab72cb78e3c4c5ab75c4dacfd40dbec8f60424a6d38f": {
+    "key": "bestiary/cradle_spider",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 114,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
     }
   },
   "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b": {
@@ -1055,6 +1088,17 @@
       "Yield": 112
     }
   },
+  "592e3a29afa5e02a7330a264217b67ecd0bb2240613c0521f4476ec4e27cdff0": {
+    "key": "bestiary/linen_moth",
+    "frames": {
+      "Idle": 117,
+      "Move": 38,
+      "Attack": 88,
+      "Hit": 29,
+      "Victory": 131,
+      "Yield": 86
+    }
+  },
   "74b36b2f506756ae5133af68e4e22465e56b44860cf7fe4cb1b2fd369ee3667a": {
     "key": "bestiary/margin_nibbler",
     "frames": {
@@ -1086,6 +1130,17 @@
       "Hit": 19,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "9225f582983e984847edb96ada4bae653fb28dd499c3022bc543b536184ecf62": {
+    "key": "bestiary/mercy_heron",
+    "frames": {
+      "Idle": 128,
+      "Move": 58,
+      "Attack": 96,
+      "Hit": 32,
+      "Victory": 130,
+      "Yield": 94
     }
   },
   "38900456fd480245c049bc35655db8b43a31d1a04ad2bab604e82c8bf9253b63": {

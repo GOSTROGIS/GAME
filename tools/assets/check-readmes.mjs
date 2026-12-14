@@ -21,12 +21,17 @@ for (const path of paths) {
 }
 const { actors } = JSON.parse(readFileSync('site/model-catalog/catalog.json', 'utf8'));
 const guides = [...paths].filter(file => /^readme(?:[. ]|$)/i.test(posix.basename(file)));
-let relative = 0, commands = 0, routes = 0, entries = 0;
+let relative = 0, programs = 0, commands = 0, routes = 0, entries = 0;
 const errors = [];
 for (const file of guides) {
   const lines = readFileSync(file, 'utf8').split(/\r?\n/);
   for (const [i, line] of lines.entries()) {
     const report = message => errors.push(file + ':' + (i + 1) + ' ' + message);
+    // A pasted command can break when a script moves even if every Markdown link resolves.
+    for (const [, program] of line.matchAll(/\b(?:node|python3?|blender\b[^\x60\n]*?\s(?:-P|--python))\s+((?:\.\/)?(?:tools|packages|apps|scripts)\/[\w./-]+\.(?:[cm]?js|py))\b/g)) {
+      if (!paths.has(posix.normalize(program))) report('Untracked script ' + program);
+      programs++;
+    }
     for (const [, command] of line.matchAll(/\bpnpm (?:run )?([\w-]+:[\w:-]+)/g)) {
       if (!Object.hasOwn(scripts, command)) report('Unknown root script ' + command);
       commands++;
@@ -58,4 +63,4 @@ for (const file of guides) {
   }
 }
 if (errors.length) throw Error(errors.join('\n'));
-console.log('Verified', guides.length, 'READMEs,', relative, 'local links,', commands, 'workspace script references,', routes, 'Yard links and', entries, 'catalog entries.');
+console.log('Verified', guides.length, 'READMEs,', relative, 'local links,', programs, 'direct script references,', commands, 'workspace script references,', routes, 'Yard links and', entries, 'catalog entries.');

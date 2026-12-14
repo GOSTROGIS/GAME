@@ -8,6 +8,11 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "mercy_heron": (128, 58, 96, 32, 130, 94),
+    "cradle_spider": (116, 48, 114, 28, 118, 88),
+    "chalice_adder": (132, 54, 97, 28, 114, 91),
+    "basin_skate": (116, 48, 94, 26, 112, 76),
+    "linen_moth": (117, 38, 88, 29, 131, 86),
     "mayor_sile_rusk_chimney_elected": (114, 46, 100, 30, 116, 84),
     "moth_winn_surname_ferryman": (116, 42, 86, 28, 104, 84),
     "dara_kest_heat_mourner": (132, 54, 97, 28, 114, 91),
@@ -582,6 +587,10 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "mercy_heron",
+    "cradle_spider",
+    "chalice_adder",
+    "linen_moth",
     "mayor_sile_rusk_chimney_elected",
     "moth_winn_surname_ferryman",
     "dara_kest_heat_mourner",
@@ -1098,6 +1107,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "basin_skate",
     "fleet_one_shadow",
     "captain_under_keel",
     "gutter_double",
@@ -1492,6 +1502,7 @@ def sample(frame):
             "undertow_harpooner",
             "captain_under_keel",
             "gutter_double",
+            "basin_skate",
             "foghorn_wailer",
             "mildew_lantern",
             "bell_dust_bat",
@@ -1867,6 +1878,144 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "mercy_heron":
+
+        def crane(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ("Head", "Jaw", "Rain", "Neck", "Tail", "Wing.1", "Wing.-1"):
+            assert n in moving, n
+            local = np.linalg.inv(crane(rig.data.bones[n].parent.name)) @ crane(n)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        foot = crane("Leg.1.Foot")
+        if name == "Move":
+            assert np.ptp(foot[:, 2, 3]) > 0.145
+            assert np.ptp(crane("Leg.-1.Foot")[:, 2, 3]) > 0.145
+        else:
+            assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            point = crane("Jaw")[:, 1, 3]
+            print("Basin", point.argmin(), point.min())
+            assert point.argmin() == 48 and point[48] < -1.24
+    if actor == "cradle_spider":
+
+        def cr(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            rel = np.linalg.inv(cr("Loom")) @ cr(f"Hand.0.{s}")
+            assert np.ptp(rel, axis=0).max() < 0.0001
+            assert np.ptp(cr(f"Claw.{s}"), axis=0).max() > 0.031
+            for i in [1, 2, 3]:
+                foot = cr(f"Foot.{i}.{s}")
+                if name == "Move":
+                    assert np.ptp(foot[:, 2, 3]) > 0.183
+                else:
+                    assert np.ptp(foot, axis=0).max() < 0.0001
+        if name == "Attack":
+            assert np.linalg.norm(cr("Loom")[51, :2, 3] - [0.01266, -2.46007]) < 0.001
+
+    if actor == "chalice_adder":
+        assert {
+            "Head",
+            "Jaw",
+            "Tongue",
+            "Tine",
+            "Cup",
+            "Dew",
+            "Fan.-1",
+            "Fan.1",
+            "Rain.-1",
+            "Rain.1",
+            "Tail",
+            *(f"Lift.{j}" for j in range(5)),
+            *(f"Coil.{j}" for j in range(1, 14)),
+        } <= moving
+
+        def chalice_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ["Tail", *(f"Coil.{j}" for j in range(1, 14))]:
+            u = chalice_track(n)
+            assert np.ptp(u[:, 2, 3]) < 0.0001
+        for child, parent in [
+            ("Cup", "Lift.4"),
+            ("Jaw", "Head"),
+            ("Fan.1", "Cup"),
+            ("Fan.-1", "Cup"),
+        ]:
+            h = np.linalg.inv(chalice_track(parent)) @ chalice_track(child)
+            assert np.ptp(h[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Move":
+            assert np.ptp(chalice_track("Tail")[:, 1, 3]) > 0.167
+        if name == "Attack":
+            assert chalice_track("Head")[49, 1, 3] < -1.05
+            assert np.ptp(chalice_track("Head")[:, 1, 3]) > 1.01
+
+    if actor == "basin_skate":
+
+        def skate_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Wing.1", "Wing.-1", "Jaw", "Tail", "Head", "Wake.7"} <= moving
+        for s in [-1, 1]:
+            wing = skate_track(f"Wing.{s}")
+            tip = skate_track(f"Tip.{s}")
+            local = np.linalg.inv(wing) @ tip
+            assert np.ptp(local[:, :3, :3], axis=0).max() > 0.15
+            assert f"Lid.{s}" in moving
+        assert (
+            np.ptp(
+                (np.linalg.inv(skate_track("Tail")) @ skate_track("Wake.7"))[:, :3, 3],
+                axis=0,
+            ).max()
+            > 0.083
+        )
+        drop = skate_track("Spill")
+        if name == "Attack":
+            assert np.linalg.norm(drop[50, :3, 3] - [0, -1.607, 0.663]) < 0.0001
+        else:
+            assert (
+                np.ptp(
+                    (np.linalg.inv(skate_track("Head")) @ drop)[:, :3, 3], axis=0
+                ).max()
+                < 0.0001
+            )
+
+    if actor == "linen_moth":
+
+        def moth(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        steps = [
+            moth(f"{end}.{s}.Foot")
+            for s in (-1, 1)
+            for end in ("Fore", "Middle", "Hind")
+        ]
+        assert (
+            np.array([abs(foot[:, 2, 3] - 0.074) < 0.0001 for foot in steps])
+            .sum(axis=0)
+            .min()
+            >= 3
+        )
+        pivot = np.linalg.inv(moth("Chest")) @ moth("Censer")
+        assert np.ptp(pivot[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Move":
+            for foot in steps:
+                assert np.ptp(foot[:, 1, 3]) > 0.416 and np.ptp(foot[:, 2, 3]) > 0.142
+        if name == "Attack":
+            for foot in steps:
+                assert np.ptp(foot[46:57, :3, 3], axis=0).max() < 0.0001
+            for s in (-1, 1):
+                mantle = np.linalg.inv(moth("Chest")) @ moth(f"Wing.{s}")
+                assert np.ptp(mantle, axis=0).max() > 1.06
+            tip = (
+                moth("Censer")
+                @ np.linalg.inv(np.array(rig.data.bones["Censer"].matrix_local))
+                @ np.array([0, -0.523, 0.495, 1])
+            )
+            assert np.allclose(tip[47, :3], [0.147, -1.595, 1.062], atol=0.001)
+
     if actor == "mayor_sile_rusk_chimney_elected":
 
         def margin(n):
