@@ -1,0 +1,13 @@
+{
+  "sha256": "d774d25d6ea15c7f7bb6a2e62f3337d2e2b40ca18801d3e1ae9b25810a63af57",
+  "portrait": "site/factions/brass_ward/iskar_fettle.png",
+  "portraitSha256": "30a7214f6908b7a31f8859b4b4ca0fd84ab719e7b700f8cb647243fbb31ab978",
+  "silhouette": "A gaunt fitter peers through two different watch glasses. A bare hand steadies Dravik’s wrench while the longer riveted arm hangs loose beside a brass shin.",
+  "rear": "A glossy red sling runs down the spine to a tool pouch. A corrugated line, soiled dressings and open cages expose the shoulder repairs.",
+  "views": {
+    "study": "7fd7f0c33ca232b1490d3894d159d79894a9dce45c867313e1d7f9b4decf071c",
+    "side": "4813fbf94ebe4e7081d69a9ceeff11451766ecb8ceb0b1134bc4853389a22549",
+    "rear": "9e46ffd249900f2fca8ef4d12ab33a6b5a276218694619dcefbf8628677dd2e0",
+    "combat": "dec3267db54223edb1a318ffc7db429818006005b8e01ad22cc01828ff5fd5fe"
+  }
+}
