@@ -4025,6 +4025,17 @@
       "Yield": 74
     }
   },
+  "20db1568255a31ccea043aac6b93778801b608ee329fe860f73ec8953d4596a2": {
+    "key": "register/avice_quoin",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 94,
+      "Hit": 27,
+      "Victory": 109,
+      "Yield": 83
+    }
+  },
   "3ba35d6a7395893a731bf9063293dd8e224e66e123451f9becc7e36c69c93fb5": {
     "key": "register/batty_latchford",
     "frames": {
@@ -4342,6 +4353,17 @@
       "Hit": 20,
       "Victory": 82,
       "Yield": 68
+    }
+  },
+  "fb47807d7fe8a58f8392ebe83b4e1ac0224f24f3bea46ab367aca93bc48e44d4": {
+    "key": "register/hesk_runnel",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "ac482d42393cec8a88507113739b44d18fb8270a3d0ba52b2fca1313c3e66791": {
@@ -4707,6 +4729,17 @@
       "Yield": 66
     }
   },
+  "c2538a4ea2fd3b884921f74bbb05f328c69e7826c359d58586319fb6a29cdb96": {
+    "key": "register/sethra_flux",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "f8e84e7f92e1aed10ebd4c0f7422f89dcac2ebdd256e26f0884c081b039551b2": {
     "key": "register/sime_brockden",
     "frames": {
@@ -4881,6 +4914,17 @@
       "Hit": 26,
       "Victory": 108,
       "Yield": 86
+    }
+  },
+  "6d6db700a815b693cd7da24ea5597a2a295a5598fa3b6e7ad6991dfcba31bc88": {
+    "key": "register/vexen_orris",
+    "frames": {
+      "Idle": 126,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 30,
+      "Victory": 122,
+      "Yield": 94
     }
   },
   "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4": {

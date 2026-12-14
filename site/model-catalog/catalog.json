@@ -1,5 +1,5 @@
 {
-  "revision": "c4c72cc4741953b752980f949736a18f19226dc6",
+  "revision": "37b3a2d4e2edac90a0cb0842872cce2d227eb664",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7853,6 +7853,50 @@
       "studio": {
         "commit": "1152cbf5da0bd4347aed91c9a73731de5c1811be",
         "timestamp": 1797208037
+      }
+    },
+    "register/avice_quoin": {
+      "model": "work/actor-drafts/register/avice_quoin/courtyard/model.glb",
+      "sha256": "20db1568255a31ccea043aac6b93778801b608ee329fe860f73ec8953d4596a2",
+      "bytes": 10691316,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37b3a2d4e2edac90a0cb0842872cce2d227eb664",
+        "timestamp": 1797210460
+      }
+    },
+    "register/hesk_runnel": {
+      "model": "work/actor-drafts/register/hesk_runnel/courtyard/model.glb",
+      "sha256": "fb47807d7fe8a58f8392ebe83b4e1ac0224f24f3bea46ab367aca93bc48e44d4",
+      "bytes": 12215864,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37b3a2d4e2edac90a0cb0842872cce2d227eb664",
+        "timestamp": 1797210460
+      }
+    },
+    "register/vexen_orris": {
+      "model": "work/actor-drafts/register/vexen_orris/courtyard/model.glb",
+      "sha256": "6d6db700a815b693cd7da24ea5597a2a295a5598fa3b6e7ad6991dfcba31bc88",
+      "bytes": 12108124,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37b3a2d4e2edac90a0cb0842872cce2d227eb664",
+        "timestamp": 1797210460
+      }
+    },
+    "register/sethra_flux": {
+      "model": "work/actor-drafts/register/sethra_flux/courtyard/model.glb",
+      "sha256": "c2538a4ea2fd3b884921f74bbb05f328c69e7826c359d58586319fb6a29cdb96",
+      "bytes": 9491792,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "37b3a2d4e2edac90a0cb0842872cce2d227eb664",
+        "timestamp": 1797210460
       }
     }
   }

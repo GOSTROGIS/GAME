@@ -4060,6 +4060,66 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "avice_quoin":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, 0.079, 1.326), 3.139),
+                    (1.346, 0.074, (0, 0.079, 1.326), 3.139),
+                    (3.042, 0.056, (0, 0.079, 1.326), 3.139),
+                    (-0.493, 0.168, (0, 0.079, 1.326), 3.139),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "hesk_runnel":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0.019, -0.042, 1.166), 2.671),
+                    (1.514, 0.047, (0.019, -0.042, 1.166), 2.671),
+                    (3.14, 0.037, (0.019, -0.042, 1.166), 2.671),
+                    (0.539, 0.174, (0.019, -0.042, 1.166), 2.671),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "vexen_orris":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.009, 1.144), 2.714),
+                    (1.431, 0.064, (0, -0.009, 1.144), 2.714),
+                    (3.14, 0.037, (0, -0.009, 1.144), 2.714),
+                    (-0.44, 0.141, (0, -0.009, 1.144), 2.714),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "sethra_flux":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.043, 1.289), 2.864),
+                    (1.454, 0.047, (0, -0.043, 1.289), 2.864),
+                    (3.14, 0.037, (0, -0.043, 1.289), 2.864),
+                    (0.554, 0.165, (0, -0.043, 1.289), 2.864),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

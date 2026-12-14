@@ -93,6 +93,18 @@ test('the leaders at the floodgate plan distinct builds at equal training cost',
   checkOpponentPresets(Object.keys(leaders));
 });
 
+test('the four witnesses to the shared hand plan distinct builds at equal training cost',()=>{
+  const witnesses={"avice_quoin": "brass_ward", "hesk_runnel": "brass_ward", "vexen_orris": "black_signal", "sethra_flux": "black_signal"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

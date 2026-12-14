@@ -727,6 +727,31 @@ export const legacyProfiles={
     move:[38, 2.30, 0, 2.12, 'Ulla lifts her pear and draws the horn spade back. Step across the amber furrow before it strikes.', .56],
     recovery:1.04
   },
+  avice_quoin:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Avice Quoin',region:'Cinderward',
+    grazes:[[42,.26],[50,.33]],
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[58,2.139,0,2.566,'She raises a finger. Sidestep the three signing hands.',{radius:.45,engage:1.689,centers:[[-.396,1.689],[0,1.689],[.396,1.689]]}],
+    recovery:1.125
+  },
+  hesk_runnel:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Hesk Runnel',region:'Cinderward',
+    opponentTraining:{vigor:3,endurance:3,strength:2,resolve:2},
+    move:[50,1.72,0,2.275,'The pumps sigh before the needle jumps. Follow the gauge hand away from the clamp.',.56],
+    recovery:1.07
+  },
+  vexen_orris:{
+    group:'register',catalog:'register',register:'black_signal',name:'Vexen Orris',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[42,2.013,0,2.359,'Seven mouths open in sequence. Break sideways as the last voice joins the chord.',.58],
+    recovery:1.05
+  },
+  sethra_flux:{
+    group:'register',catalog:'register',register:'black_signal',name:'Sethra Flux',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:1,focus:3},
+    move:[49,3.439,0,2.606,'Sethra raises the vial. Leave the line of her open palm before the pulse escapes.',.57],
+    recovery:1.09
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

@@ -1368,3 +1368,12 @@ Check the balance arm, the dial, the bedstead wheel, the wrist graft and the fol
 * [Orel Thorn](../../../docs/animation/orel-thorn.gif) · `orelthorn.py` · Contact falls on frame 49 at 24 fps.
 * [Ansa Fan](../../../docs/animation/ansa-fan.gif) · `ansafan.py` · Contact falls on frame 47 at 24 fps.
 * [Sister Sile](../../../docs/animation/sister-sile.gif) · `sistersile.py` · Contact falls on frame 56 at 24 fps.
+
+### The shared hand
+
+Check the ribbons on Avice’s wrists and the moving parts on Hesk’s collar. Keep the mouths under Vexen’s chin and the light inside Sethra’s chest visible from the combat angle.
+
+* [Avice Quoin](../../../docs/animation/avice-quoin.gif) · `avicequoin.py` · The three signatures land on frames 42, 50 and 58 at 24 fps. Each hand keeps its own share of damage even when an earlier mark misses.
+* [Hesk Runnel](../../../docs/animation/hesk-runnel.gif) · `heskrunnel.py` · Contact falls on frame 50 at 24 fps.
+* [Vexen Orris](../../../docs/animation/vexen-orris.gif) · `vexen_orris.py` · Contact falls on frame 42 at 24 fps.
+* [Sethra Flux](../../../docs/animation/sethra-flux.gif) · `sethraflux.py` · Contact falls on frame 49 at 24 fps.

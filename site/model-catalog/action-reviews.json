@@ -3204,5 +3204,61 @@
       "combat": "bc0c05ed59d3d84e5d49ec0dd8284831465db6aac89cf02d7a201a7d79bc9a46"
     },
     "sheetSha256": "308b0023a89e99be478593ea597ae4bbbecb22729189337c9cbc340a28f2c4b9"
+  },
+  "register/avice_quoin": {
+    "sha256": "20db1568255a31ccea043aac6b93778801b608ee329fe860f73ec8953d4596a2",
+    "portrait": "site/factions/brass_ward/avice_quoin.png",
+    "portraitSha256": "6c946c998f54ae45387cc0cf04881b2f91b8275fa7a4fb33881290070873bfee",
+    "silhouette": "A hinged jaw of vented brass clicks beneath two mismatched oculars. Avice raises a finger to ask which hand the patient signs with. Three prosthetic hands answer in sequence with the same mark. Five green admission ribbons unspool over a stained theatre apron.",
+    "rear": "Three independent articulated arms feed from a riveted manifold. The fist above her cap reaches over the other two. Dark curled hair ends above the crossed feed lines.",
+    "views": {
+      "study": "53e9888f17b269fba4194131f982d485e94b16426d1f4e3c6c10209827f0554f",
+      "side": "6f857ecc2fdcd655dfca1d49b9a2a2a008a27fdebeeef60afec2733074055939",
+      "rear": "0ee6e2cbfc8798a6761469aad538673901f3dd6b42b120edf4c21c3f894fcb42",
+      "combat": "36f9e2a2b9777614a5b55c5be776970fa1b52b10c1d618024766cc8ef8c950ea"
+    },
+    "sheetSha256": "c2cf7eb17fbe2741b98bc809ad0d289e7f02a14e30e468f9e8a53ad81b4c9543"
+  },
+  "register/hesk_runnel": {
+    "sha256": "fb47807d7fe8a58f8392ebe83b4e1ac0224f24f3bea46ab367aca93bc48e44d4",
+    "portrait": "site/factions/brass_ward/hesk_runnel.png",
+    "portraitSha256": "10ca08577cdf28ac323abb3c8421d1f3645fb8237ee0097ce105592dc084f503",
+    "silhouette": "One goggle burns amber. Rust from the tin collar freckles his coat. He lifts the gauge to his ear as the bellows draw breath, waiting for the needle to catch up.",
+    "rear": "Two ash stacks rise at different heights. He has slung his hammock between the struts of the boiler he used to sleep beside.",
+    "views": {
+      "study": "f0752f2b7c43f4f3eed49e858cb98bb4c2623160ef81c170ec611b98e5c59839",
+      "side": "b5ad8e3090ee7f8e14b5e5feed75f469b9177362f6c3f148543d25b942928c57",
+      "rear": "565f79f576c5cbbf7b1249a74867916b727cb0b66c1d7876dd6f7463a0270e39",
+      "combat": "636e7f3bcff7ad7a28df5b13a57a096a1ad26db921d781eb834110fed199d1f5"
+    },
+    "sheetSha256": "3154e60a60881f825ec0156364b902501f2febfe7f5ecd8cf7187d81f4eb12da"
+  },
+  "register/vexen_orris": {
+    "sha256": "6d6db700a815b693cd7da24ea5597a2a295a5598fa3b6e7ad6991dfcba31bc88",
+    "portrait": "site/factions/black_signal/vexen_orris.png",
+    "portraitSha256": "528908e8dda8267783b53f50c9af5df896580bd9256efeebe7a6179c8e46a0f7",
+    "silhouette": "Seven little pink mouths with separate jaws open in sequence beneath a cut-glass chin. A ring of cords caps his shaven scalp. The long fingers of one hand conduct the seven tines held in the other.",
+    "rear": "Eight polished sound horns frame the face above paired banks of luminous cables. A violet chasuble splits into twelve piped panels, each marked with a row of red signal lights.",
+    "views": {
+      "study": "0044f12f32c60b7c88a443fc6bc99dced7e5abe36002ab8fd0012fd00a163160",
+      "side": "6daa346ee1cdbe0edef07913854618049f2aff552901a5d8aed2f4e457cc63c3",
+      "rear": "6a48b3e789590998fc4108b6d91765b5fffdd74388b96b0b4962b9b05acf7afa",
+      "combat": "2bb97187ae4489f96441664971ca9b5f0028f69e4b819d4079d9ac164ebecc45"
+    },
+    "sheetSha256": "464c53380a04f1309646f15d54440dae0fdc8493185507cf79c7563f3aed3fa2"
+  },
+  "register/sethra_flux": {
+    "sha256": "c2538a4ea2fd3b884921f74bbb05f328c69e7826c359d58586319fb6a29cdb96",
+    "portrait": "site/factions/black_signal/sethra_flux.png",
+    "portraitSha256": "5f0fcef95d5a809b089ffa0b19ab02332949ffd44f19d9af5354bed07f8a33b6",
+    "silhouette": "Two cyan bands revolve in opposite directions around the open cage. A heart beats inside the vial she lifts. Six slits in her mask cast a divided light over the teeth.",
+    "rear": "Seven pairs of hooked ribs rise from an exposed spine. Cables trail from the two shoulder pylons over the shredded train. The bands carry two bright markers apiece to show the stolen rhythm.",
+    "views": {
+      "study": "cba15424c06b8121ad0d0b6aefe4aec03997055f9d95469cb266b25e7a987acf",
+      "side": "3befde0713dc8072099cdbce9401254beb11378486a5bcdbded078f155621732",
+      "rear": "59bc7cd355320a5de873d5aa1197f5dc654d4122214556ecde537f6612bd1f3a",
+      "combat": "7702016aa489b79aa98f677a48e9087a7a117b9814e80cc8b5d994f0a3f3701a"
+    },
+    "sheetSha256": "bfee0935b1a33aefa293449df3362d89512379cbe5c47ab871541fd39146088b"
   }
 }

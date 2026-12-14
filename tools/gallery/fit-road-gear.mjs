@@ -14,6 +14,8 @@ const arms=(a,b)=>[pair(a),pair(b)];
 // Names here are the names after GLTFLoader sanitizes Blender punctuation.
 // A vacant sleeve can carry a moth. It cannot wear a wrist seal.
 const rigging={
+  // Sethra's layered pauldrons move independently of both upper arms.
+  sethra_flux:arms('Epaulette#','Forearm#'),
   halon_breck:arms('Arm#','Cuff#'),
   vessa_spurway:arms('Arm#','Sleeve#'),
   kiln_thrall:arms('Arm#','Arm#Lower'),
@@ -50,6 +52,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  sethra_flux:{'Epaulette-1':[-.03,-.237,.476],Epaulette1:[.004,-.246,.446]},
   belda_strake:{Head:[.307,.155,.403]},
   stellan_kay:{Head:[.355,.427,.173]},
   nyx_vey:{Head:[.13,.313,.187]},

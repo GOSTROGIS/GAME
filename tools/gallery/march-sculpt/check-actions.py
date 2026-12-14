@@ -8,6 +8,10 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "sethra_flux": (132, 54, 97, 28, 114, 91),
+    "vexen_orris": (126, 44, 92, 30, 122, 94),
+    "hesk_runnel": (116, 48, 94, 26, 112, 76),
+    "avice_quoin": (114, 44, 94, 27, 109, 83),
     "sister_sile": (114, 46, 100, 30, 116, 84),
     "ansa_fan": (114, 46, 100, 30, 116, 84),
     "orel_thorn": (132, 54, 97, 28, 114, 91),
@@ -475,6 +479,10 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "sethra_flux",
+    "vexen_orris",
+    "hesk_runnel",
+    "avice_quoin",
     "sister_sile",
     "ansa_fan",
     "orel_thorn",
@@ -1643,6 +1651,177 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "sethra_flux":
+        assert {
+            "Systole",
+            "Diastole",
+            "Jaw",
+            "Vial",
+            "Heart",
+            "Cable.1",
+            "Cable.-1",
+            "Epaulette.1",
+            "Epaulette.-1",
+        } <= moving
+
+        def flux_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for parent, child in (("Hand.-1", "Vial"),):
+            rel = np.linalg.inv(flux_track(parent)) @ flux_track(child)
+            assert abs(rel - rel[0]).max() < 0.0001
+        for s in (-1, 1):
+            forearm = np.linalg.inv(flux_track(f"Forearm.{s}")) @ flux_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = flux_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.118 and np.ptp(foot[:, 1, 3]) > 0.406
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        ring = np.linalg.norm(flux_track("Ripple")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert ring.argmax() == 49 and ring[49] > 0.999
+        else:
+            assert ring.max() < 0.001
+        pulse = np.linalg.norm(flux_track("Heart")[:, :3, 0], axis=1)
+        assert pulse.max() - pulse.min() > 0.393
+        for band in ("Systole", "Diastole"):
+            rel = np.linalg.inv(flux_track("Chest")) @ flux_track(band)
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(rel[:, 0, 0]) > 1.92
+
+    if actor == "vexen_orris":
+
+        def orris(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        hold = np.linalg.inv(orris("Hand.1")) @ orris("Resonator")
+        assert abs(hold - hold[0]).max() < 0.0001
+        for s in [-1, 1]:
+            assert f"Wire.{s}" in moving
+            if name == "Attack":
+                foot = orris(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Move":
+            l, r = [orris(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(l[:, 2, 3] - r[:, 2, 3]) > 0.075
+            assert np.min(l[:, 2, 3] - r[:, 2, 3]) < -0.075
+        for j in range(4):
+            digit = np.linalg.inv(orris("Hand.-1")) @ orris(f"Finger.{j}")
+            assert abs(digit[:, :3, 3] - digit[0, :3, 3]).max() < 0.0001
+        for j in range(7):
+            assert {f"Lip.{j}", f"Jaw.{j}", f"Tine.{j}"} <= moving
+            hinge = orris(f"Lip.{j}")[:, :3, 3] - orris(f"Jaw.{j}")[:, :3, 3]
+            gap = np.linalg.norm(hinge, axis=1)
+            assert np.ptp(gap) > 0.003 and gap.max() < 0.016
+            if name == "Attack":
+                # Each jaw opens on a distinct beat, 3 frames apart.
+                assert np.argmax(gap > 0.009) == 10 + 3 * j
+        if name == "Attack":
+            tine = rig.data.bones["Tine.3"]
+            end = np.array([0.447, -0.346, 1.789, 1])
+            tip = orris("Tine.3") @ np.linalg.inv(np.array(tine.matrix_local)) @ end
+            assert (
+                np.argmin(tip[:, 1]) == 42
+                and tip[42, 1] < -1.77
+                and abs(tip[42, 0]) < 0.09
+            )
+
+    if actor == "hesk_runnel":
+
+        def hospice_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Piston",
+            "Carriage",
+            "Gauge",
+            "Needle",
+            "Stethoscope",
+            "Hammock",
+            "Apron",
+            "Respirator",
+            "Tube",
+            "Tag",
+        } <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(hospice_track(parent)) @ hospice_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            pinned(f"Hand.{s}", "Gauge" if s < 0 else "Piston")
+            foot = hospice_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        for s in [-1, 1]:
+            pinned("Chest", f"Pump.{s}")
+            pinned(f"Pump.{s}", f"Vane.{s}")
+            pinned("Carriage", f"Grasper.{s}")
+        pinned("Gauge", "Needle")
+        pinned("Gauge", "Stethoscope")
+        pinned("Head", "Respirator")
+        if name == "Attack":
+            tip = hospice_track("Carriage")[:, :3, 3]
+            assert tip[:, 1].argmin() == 50 and abs(tip[50, 0]) < 0.025
+            assert tip[50, 1] < -1.385 and 1.39 < tip[50, 2] < 1.42
+
+    if actor == "avice_quoin":
+
+        def avice_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        jaw = np.linalg.inv(avice_track("Head")) @ avice_track("Jaw")
+        assert np.ptp(jaw[:, :3, 3], axis=0).max() < 0.0001
+        assert np.ptp(jaw[:, :3, :3], axis=0).max() > 0.143
+        assert (
+            np.ptp(
+                np.linalg.inv(avice_track("Hand.-1")) @ avice_track("Ledger"), axis=0
+            ).max()
+            < 0.0001
+        )
+        for s in [-1, 0, 1]:
+            local = np.linalg.inv(avice_track(f"Extension.{s}")) @ avice_track(
+                f"Signature.{s}"
+            )
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Move":
+            left, right = [avice_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.112
+            assert np.ptp(left[:, 1, 3]) > 0.34 and np.ptp(right[:, 1, 3]) > 0.34
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(avice_track(f"Foot.{s}"), axis=0).max() < 0.0001
+            for s in (-1, 0, 1):
+                assert (
+                    np.linalg.norm(
+                        avice_track(f"Signature.{s}")[50 + 8 * s, :3, 3]
+                        - [s * 0.396, -1.689, 1.182 + 0.179 * (s == 0)]
+                    )
+                    < 0.001
+                )
+        h = avice_track("Head")[:, :3, 3]
+        for s in (-1, 0, 1):
+            a, k, b = [
+                avice_track(f"{part}.{s}")[:, :3, 3]
+                for part in ("Intake", "Extension", "Signature")
+            ]
+            for start, end in [(a, k), (k, b)]:
+                d = end - start
+                frac = np.clip(
+                    np.sum((h - start) * d, axis=1) / np.sum(d * d, axis=1), 0, 1
+                )
+                v = np.linalg.norm(h - start - d * frac[:, None], axis=1)
+                assert v.min() > 0.308, (name, s, v.min(), v.argmin())
+
     if actor == "sister_sile":
         assert {
             "Basin",

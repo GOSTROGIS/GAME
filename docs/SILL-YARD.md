@@ -1358,6 +1358,40 @@ Sile washed the blue bowl in her basin. The girl was the only patient whose bath
 
 Sile raises the basin. Cross the rising steam before five white drops fall. Contact falls on frame 56 at 24 fps.
 
+## The shared hand
+
+### Avice Quoin
+
+[Strike](animation/avice-quoin.gif) · [Four views](../site/model-catalog/views/register-avice_quoin.webp) · [Face study](avice-quoin-face.jpg)
+
+Avice tied a green ribbon to each of the three wrists raised at admission. All three men had the same scar in the same hand. When the boiler sighed, each hand wrote a different letter on the sheet.
+
+She raises a finger. Sidestep the three signing hands. The three signatures land on frames 42, 50 and 58 at 24 fps. Each hand keeps its own share of damage even when an earlier mark misses.
+
+### Hesk Runnel
+
+[Strike](animation/hesk-runnel.gif) · [Four views](../site/model-catalog/views/register-hesk_runnel.webp) · [Face study](hesk-runnel-face.jpg)
+
+Hesk knew the pause in the tune Dravik’s arm played for Eira. He shut the steam off for exactly that long. The dial kept climbing and the green ribbons drew tight.
+
+The pumps sigh before the needle jumps. Follow the gauge hand away from the clamp. Contact falls on frame 50 at 24 fps.
+
+### Vexen Orris
+
+[Strike](animation/vexen-orris.gif) · [Four views](../site/model-catalog/views/register-vexen_orris.webp) · [Face study](vexen-orris-face.jpg)
+
+Vexen held the three letters inside his glass chin. Seven mouths pronounced the beginning of a name and fell silent. A woman at the back of the funeral mouthed the last syllable. Eira.
+
+Seven mouths open in sequence. Break sideways as the last voice joins the chord. Contact falls on frame 42 at 24 fps.
+
+### Sethra Flux
+
+[Strike](animation/sethra-flux.gif) · [Four views](../site/model-catalog/views/register-sethra_flux.webp) · [Face study](sethra-flux-face.jpg)
+
+Sethra fitted the missing beat between the two notes in Dravik’s tune. Avice saw three men flex their hands and draw them back, one after another. She cut the ribbons and gave each man his own pen.
+
+Sethra raises the vial. Leave the line of her open palm before the pulse escapes. Contact falls on frame 49 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
