@@ -16,7 +16,7 @@
     const el = document.createElement('article');
     el.className = 'card';
     const home = f.settlement
-      ? `<p class="home">Home: <strong>${f.settlement.inWorldName}</strong></p><p>${f.settlement.whyItFits}</p><p>Leader: ${f.leader}</p>`
+      ? `<p class="home">Home: <strong>${f.settlement.inWorldName}</strong></p><p>Leader: ${f.leader}</p>`
       : '<p>Home: not yet assigned</p>';
     el.innerHTML = `<div class="meta">${f.canonRegion} · tier ${f.tier} · 54 members</div>
       <h3>${f.name}</h3>${f.formerly ? `<p>Formerly ${f.formerly}</p>` : ''}
