@@ -1,0 +1,20 @@
+{
+  "sha256": "4ee7873870ebf1382b3358d541b625d097b9978c2007621632f58eed93717c59",
+  "joint": "Compass",
+  "bones": 37,
+  "meshes": 23,
+  "animationClips": 6,
+  "sampledVertices": 63442,
+  "movedVertices": 6140,
+  "peakTravelInModelDiagonals": 0.013902142929646326,
+  "changedPixels": 255,
+  "modelPixels": 7144,
+  "stats": {
+    "Attack": 7895,
+    "Hit": 7282,
+    "Idle": 5826,
+    "Move": 8222,
+    "Victory": 8142,
+    "Yield": 7834
+  }
+}

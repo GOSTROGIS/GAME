@@ -1,0 +1,20 @@
+{
+  "sha256": "02417dee52ca1c77244c7cd4e523d6be0aea4b239eca1ac5178d5f3d7786df4d",
+  "joint": "Plumb",
+  "bones": 30,
+  "meshes": 26,
+  "animationClips": 6,
+  "sampledVertices": 72577,
+  "movedVertices": 1209,
+  "peakTravelInModelDiagonals": 0.005921985390976078,
+  "changedPixels": 47,
+  "modelPixels": 7991,
+  "stats": {
+    "Attack": 7761,
+    "Hit": 9033,
+    "Idle": 4821,
+    "Move": 9827,
+    "Victory": 6068,
+    "Yield": 8128
+  }
+}
