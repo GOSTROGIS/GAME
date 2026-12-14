@@ -61,6 +61,10 @@ function bind(model,yaw,form,id){
     else if(id==='needle_pilgrim'&&/^vane-?1$/.test(n))part='turnneedlepilgrim';
     else if(id==='rope_larva'&&n==='tail')part='turnropelarva';
     else if(id==='vesper_engine'&&n==='wheel')part='turnvesperengine';
+    else if(id==='compass_slug'&&n==='tail')part='turncompassslug';
+    else if(id==='keel_crawler'&&/^mandible-?1$/.test(n))part='turnkeelcrawler';
+    else if(id==='sheet_orderly'&&n==='lamp0')part='turnsheetorderly';
+    else if(id==='house_that_cares'&&n==='porch')part='turnhousethatcares';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -272,6 +276,10 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turnneedlepilgrim':return [0,0,name==='Sigil'?s*8*hit:0];
     case 'turnropelarva':return [0,name==='Guard'?8*breath:0,0];
     case 'turnvesperengine':return [name==='Sigil'?8*hit:0,0,0];
+    case 'turncompassslug':return [0,name==='Guard'?8*breath:0,0];
+    case 'turnkeelcrawler':return [0,name==='Guard'?s*7*breath:0,0];
+    case 'turnsheetorderly':return [0,name==='Guard'?9*breath:0,0];
+    case 'turnhousethatcares':return [name==='Sigil'?7*hit:0,0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

@@ -5668,5 +5668,89 @@
       "combat": "f3c1fe903c10dc7a82f9f1964f9bccd541d29f79730f10d338618dde4649124c"
     },
     "sheetSha256": "d4e8d1d867ee77bf30a29b4a3a15f138cbca02646ce7df132d222b3b26c6c7fe"
+  },
+  "bestiary/compass_slug": {
+    "sha256": "d06cdc2ed028c8ae834754732deaabdfb2c52e8c162ecc3d34bcb493a16f383a",
+    "portrait": "assets/bestiary/forms/salt-waste/compass-slug-v3.png",
+    "portraitSha256": "043a3c9179d3171bc469ff3051ad9b54a6f8a18dcf095c6cadb67630e849d60b",
+    "silhouette": "Four crossed eyestalks carry the dot, dash, crescent and missing bearing in individual brass sockets. Each symbol repeats along the flank.",
+    "rear": "A single ridged mantle covers the tail seam. Salt scutes, a brass-edged skirt and a draped survey chain continue aft.",
+    "views": {
+      "study": "effea4fb9bbdb6e8303ce2e052af9fa9e3bb2f16e426ccf32e9d1215d4080208",
+      "side": "d974ffc114dad213ba07ce8e7e7719e7a65f42e24f535d0bf25549345b1ed9b8",
+      "rear": "93cab85975637584ba55b5bce976d7813bc535325112d05513d23c04034dfe7d",
+      "combat": "1d68d54988d75f44e1e335fc7166a78afb45d998a57e6505140caad80323c43d"
+    },
+    "sheetSha256": "4b573ab12c8f4fb21f49095d4f1b1e9199c4d765630328f96249ba9e1e8493df"
+  },
+  "bestiary/keel_crawler": {
+    "sha256": "a76f7fb863bf96e2f69ca45e8e4b85865df5035236c7c97cac4674aa49077dc3",
+    "portrait": "assets/bestiary/forms/veil-coast/keel-crawler-v1.png",
+    "portraitSha256": "050cd13d44e931dcf445e34d83eb17ee9f5f3af87a353dbe5016cbba80b8f19f",
+    "silhouette": "Two clusters of blue eyes look out from deep recesses beneath the broken hull. Fourteen short feelers part between the hooked jaws. Webbing spreads across six planted feet.",
+    "rear": "A raised timber crosses two open ladders. Barnacles and coral cling to both halves of the shell, above the lower keel.",
+    "views": {
+      "study": "00c530c1249ee0f91eb6860f5044748a5e9af8ef3bb5a1235a057f317ca08da8",
+      "side": "8c09eb9769e1c43083c5a7412d72705c5a44a5d8b17ab28a65e595c62a192ed2",
+      "rear": "daf9ec4d4d11f5bc600f7e1cbc7bb3dd215ffaebbacf08b31fc816db83d21edd",
+      "combat": "7cdf04f648efc542f643a3b1beb9f820e4c0963f184822d6637c2bff945a9701"
+    },
+    "sheetSha256": "43d8e56478a0a200a77ca600b99d4776f55b79b3436ad12dd802c22362f3a72e"
+  },
+  "bestiary/sheet_orderly": {
+    "sha256": "44a201618fe10e0da0b313e49ecbb0a11270f3f456f3cdd99cf29daa40cdfefc",
+    "portrait": "assets/bestiary/forms/shuttered-ward/sheet-orderly-v2.png",
+    "portraitSha256": "3b5d5f0d0689715db7182993969ea7a37aa1965f885e625711213aac70766c86",
+    "silhouette": "Seven separately folded sheets descend into a loose triangular hem. Four jointed arms end in planted palms with individual fingers, knuckles and nail beds.",
+    "rear": "Two long leather straps pass over rippled folds. Four caged lanterns hang on separate chains beside the sleeves.",
+    "views": {
+      "study": "39018ff9dc6016fdf577a637fc5ffdeeebfba9b6b9974a2e37c2870df74f9b46",
+      "side": "abba96d5601b786b84a7df690671ad91e5112023d5deb46417d6378be8b4b05a",
+      "rear": "83f6d41f3f8bd010ba4de9a1457c62562ba495db08b997eae2a151c0e8f632a1",
+      "combat": "6798485713149f6b90077eda2592fd874d0e066fdd18b746c6162de01262c666"
+    },
+    "sheetSha256": "0716471dee71758b90bbc4813c73cc66e7a9e54fc8340f348eb7f60397527092"
+  },
+  "bestiary/wax_nurse": {
+    "sha256": "03b9154c8ad06cf279946a8c89c6a1ad8e001fee84206943bb49226fa72228d2",
+    "portrait": "assets/bestiary/forms/shuttered-ward/wax-nurse-v3.png",
+    "portraitSha256": "5b52b79792858f72e8c7c9c4c02b8e772a4a4c024cadfe39cc2257c88e502ebb",
+    "silhouette": "A vacant cowl and two open cuffs frame the inverted candle. Its wick burns down and swings before the outburst.",
+    "rear": "Tassels on shoulder seams, a braided belt and a second panel of latticed linen continue over the pleated train.",
+    "views": {
+      "study": "8581671c6d571bc41773c049f29c21b1331d41ca8eac1aa595b66c891f228301",
+      "side": "b28de9f44dd37571d0427d5b1ccfa7d79fc3a0925d303d7df73f16f4a1a9a805",
+      "rear": "8a408ae6c01eb92ce7430bb958156a56583e892864673e83c2c5c6221dd952d4",
+      "combat": "6ffb3392fc5658cef17c79af1857a8d6e3c20d05e722f63d477f729758dbcd3f"
+    },
+    "sheetSha256": "317c02a166f9203e46afba3bd37ae10b7f013b1af13d4249fbd8ede587eb5e7a"
+  },
+  "bestiary/matron_empty_beds": {
+    "sha256": "cb491f254cef85d94f12000cc85dc8c35f092384fb8e990d751d288df5003bb2",
+    "portrait": "assets/bestiary/forms/shuttered-ward/matron-empty-beds-v3.png",
+    "portraitSha256": "5869e0edea9095164c9ddce59624655b9daf4af4afed8ac9815ee1de754d691f",
+    "silhouette": "Twelve patterned mattresses turn on separate spokes. The hood and torn cuffs stand in front of the fan of iron rails.",
+    "rear": "Alternate depths of spokes expose the brass fittings and open slats behind every pillow. Separate linens indent on the third pair.",
+    "views": {
+      "study": "5dbcd89b17970cbbc5727fdd3d6db390d96703b564db6c247a8e5d80ab3808b4",
+      "side": "431b26e7d127fe13d1842c469cf727ddd19404d38fe1bcd72779a7e45f73ca43",
+      "rear": "90a4a17976a382b487661b9be872518b0f3193dddf522b373052e9ddacea79c5",
+      "combat": "bc58a5178f46074eb148353aec2997e229b4e758767047f923b08969e72750ce"
+    },
+    "sheetSha256": "b3a1c0e2be43655b6cbf63e14dfbe1a36d6c7830ddc0696bd28df922b3169a14"
+  },
+  "bestiary/house_that_cares": {
+    "sha256": "711b4374c7480e55d8eaee5ab5e23bdf56aee437a0a3d0ca2751534cdae896af",
+    "portrait": "assets/bestiary/forms/shuttered-ward/house-that-cares-v2.png",
+    "portraitSha256": "d212f80b6f01475e413e53ad2d3713025f4e827a0b7f801148094462f8ee0a8b",
+    "silhouette": "A numbered door opens above 192 curled hands. The door, admissions ramp and twelve oil lamps move independently. Sixteen banks of palms take turns carrying the building.",
+    "rear": "A second run of narrow arched windows under tied linen and loose fringes. Lamps continue under the rear eaves, around the chimney and over the plaster frame.",
+    "views": {
+      "study": "f9f89a0f8aa9c5f8aea215144a1626d2de4dfbb59e17d1cd942a1fbea908c33e",
+      "side": "722341a1854fdfe5c4a1cbc68b68ea8edafe0131bc5ddb469cacd662de86a878",
+      "rear": "f7d7596c1ec8a33bf7ddcaf5c47c2ef47317410cf47456d8aa7904f59af349bd",
+      "combat": "ffafa33137d60ebb05e932a00e3e531328a0cc132455cbb924046ee387e5d0de"
+    },
+    "sheetSha256": "f473dab756998b6340f97f487ca00d97c6d9960129b27d060ce7a9472c16fe84"
   }
 }

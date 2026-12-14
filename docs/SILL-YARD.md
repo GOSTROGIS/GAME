@@ -2826,6 +2826,56 @@ On a plain of salt the Pilgrim leaned toward the call. When the echo died, a nee
 
 Step west when the eastern robe edge lifts. Contact falls on frame 50 at 24 fps.
 
+## A bed by the window
+
+### Compass Slug
+
+[Strike](animation/compass-slug.gif) · [Four views](../site/model-catalog/views/bestiary-compass_slug.webp) · [Face study](compass-slug-face.jpg)
+
+A slug wrote a route across the salt with the tip of its tail. A day later a sailor found his home marked at the end.
+
+The blank dial dips forward. Move across the erased mark before the slide. Contact falls on frame 49 at 24 fps.
+
+### Keel Crawler
+
+[Strike](animation/keel-crawler.gif) · [Four views](../site/model-catalog/views/bestiary-keel_crawler.webp) · [Face study](keel-crawler-face.jpg)
+
+A light shone beneath a wreck. The sailor followed it into the hold and saw a clean bed waiting by a window.
+
+The shell parts around the keel. Cross the ridge as its bright crest starts to rise. Contact falls on frame 48 at 24 fps.
+
+### Sheet Orderly
+
+[Strike](animation/sheet-orderly.gif) · [Four views](../site/model-catalog/views/bestiary-sheet_orderly.webp) · [Face study](sheet-orderly-face.jpg)
+
+The sheet tucked itself around the sailor’s boots. Under his heels he felt a row of fingers counting.
+
+Slide out of the pale rectangle before the palms land. Contact falls on frame 48 at 24 fps.
+
+### Wax Nurse
+
+[Strike](animation/wax-nurse.gif) · [Four views](../site/model-catalog/views/bestiary-wax_nurse.webp) · [Face study](wax-nurse-face.jpg)
+
+The Nurse held a wax hand to his brow. A drop of warm wax ran down his cheek and hardened into a tear.
+
+Watch the hanging candle bend toward its target. Contact falls on frame 50 at 24 fps.
+
+### Matron of Empty Beds
+
+[Strike](animation/matron-empty-beds.gif) · [Four views](../site/model-catalog/views/bestiary-matron_empty_beds.webp) · [Face study](matron-empty-beds-face.jpg)
+
+The Matron found his name on the register. Beside it a careful hand had written the names of every ship he had sailed.
+
+Two pillows sink together. Leave the line between them before the Matron draws the thread tight. Contact falls on frame 51 at 24 fps.
+
+### The House That Cares
+
+[Strike](animation/house-that-cares.gif) · [Four views](../site/model-catalog/views/bestiary-house_that_cares.webp) · [Face study](house-that-cares-face.jpg)
+
+When the tide turned the whole house rose to follow him. In every window the sailor saw his own bed, still warm.
+
+The lamps swing in sequence. Leave the line of the numbered door before the admission step rushes out. Contact falls on frame 78 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

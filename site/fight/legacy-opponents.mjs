@@ -2012,6 +2012,39 @@ export const legacyProfiles={
     move:[50,1.604,0,2.165,'Step west when the eastern robe edge lifts.',.554],
     recovery:1.16
   },
+  compass_slug:{
+    group:'bestiary',name:'Compass Slug',region:'Salt Waste Frontier',
+    move:[49,1.923,0,1.758,'The blank dial dips forward. Move across the erased mark before the slide.',.58],
+    recovery:1.23
+  },
+  keel_crawler:{
+    group:'bestiary',name:'Keel Crawler',region:'Veil Coast Frontier',
+    move:[48,2.48,0,1.303,'The shell parts around the keel. Cross the ridge as its bright crest starts to rise.',.75],
+    recovery:1.08
+  },
+  sheet_orderly:{
+    group:'bestiary',name:'Sheet Orderly',region:'Hearthmere',
+    move:[48,2.334,0,1.812,'Slide out of the pale rectangle before the palms land.',.568],
+    recovery:1.31
+  },
+  wax_nurse:{
+    group:'bestiary',name:'Wax Nurse',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:2,resolve:3,focus:2},
+    move:[50,1.746,0,2.100,'Watch the hanging candle bend toward its target.',.411],
+    recovery:1.23
+  },
+  matron_empty_beds:{
+    group:'bestiary',name:'Matron of Empty Beds',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:1,resolve:2,focus:1},
+    move:[51,1.96,0,2.389,'Two pillows sink together. Leave the line between them before the Matron draws the thread tight.',.92],
+    recovery:1.31
+  },
+  house_that_cares:{
+    group:'bosses',catalog:'bestiary',name:'The House That Cares',region:'Hearthmere',regionalCoats:true,
+    training:{vigor:3,endurance:2,strength:2,resolve:1,focus:2},
+    move:[78,4.005,0,3.294,'The lamps swing in sequence. Leave the line of the numbered door before the admission step rushes out.',{radius:1.173,engage:2.832,centers:[[-0.388,2.832]]}],
+    recovery:2.167
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

@@ -1,5 +1,5 @@
 {
-  "revision": "d9cc53cfbfdcd82c7db6c0e97fc4b760397952b8",
+  "revision": "16e0e14f3f833ef127599749f9dbca11b5679cdb",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2719,14 +2719,14 @@
       }
     },
     "bestiary/compass_slug": {
-      "model": "work/actor-drafts/bestiary/compass_slug/compass-slug-authored.glb",
-      "sha256": "30c4fc85c1e8ea35b5fc9d379babcc91176f945172c3aba83335467fd9c86063",
-      "bytes": 4589520,
+      "model": "work/actor-drafts/bestiary/compass_slug/courtyard/model.glb",
+      "sha256": "d06cdc2ed028c8ae834754732deaabdfb2c52e8c162ecc3d34bcb493a16f383a",
+      "bytes": 8911608,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "commit": "16e0e14f3f833ef127599749f9dbca11b5679cdb",
+        "timestamp": 1797225746
       }
     },
     "bestiary/eastward_witness": {
@@ -2763,14 +2763,14 @@
       }
     },
     "bestiary/keel_crawler": {
-      "model": "work/actor-drafts/bestiary/keel_crawler/keel-crawler-authored.glb",
-      "sha256": "41fc466e594334811b63d944bb43ff363b1cf17e19cc9a2f739e85e88ea116de",
-      "bytes": 3703940,
+      "model": "work/actor-drafts/bestiary/keel_crawler/courtyard/model.glb",
+      "sha256": "a76f7fb863bf96e2f69ca45e8e4b85865df5035236c7c97cac4674aa49077dc3",
+      "bytes": 8652412,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "16e0e14f3f833ef127599749f9dbca11b5679cdb",
+        "timestamp": 1797225746
       }
     },
     "bestiary/brackish_mimic": {
@@ -2796,25 +2796,25 @@
       }
     },
     "bestiary/sheet_orderly": {
-      "model": "work/actor-drafts/bestiary/sheet_orderly/sheet-orderly-authored.glb",
-      "sha256": "7ad20fb9d28bf49f6760b46df7d69f3215badcafaa2b9b0d78d07ea749b011d2",
-      "bytes": 4015628,
+      "model": "work/actor-drafts/bestiary/sheet_orderly/courtyard/model.glb",
+      "sha256": "44a201618fe10e0da0b313e49ecbb0a11270f3f456f3cdd99cf29daa40cdfefc",
+      "bytes": 5280028,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796956375,
-        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
+        "commit": "16e0e14f3f833ef127599749f9dbca11b5679cdb",
+        "timestamp": 1797225746
       }
     },
     "bestiary/wax_nurse": {
-      "model": "work/actor-drafts/bestiary/wax_nurse/wax-nurse-authored.glb",
-      "sha256": "5469d93281e57973a0d6fdb447808d321ad7e410e0394cd6b7a2a1979dd70550",
-      "bytes": 2818148,
+      "model": "work/actor-drafts/bestiary/wax_nurse/courtyard/model.glb",
+      "sha256": "03b9154c8ad06cf279946a8c89c6a1ad8e001fee84206943bb49226fa72228d2",
+      "bytes": 7689960,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796962842,
-        "commit": "a5843bbf718909e3d1ffc5d54533933f9daacc8e"
+        "commit": "16e0e14f3f833ef127599749f9dbca11b5679cdb",
+        "timestamp": 1797225746
       }
     },
     "bestiary/curtain_listener": {
@@ -2840,25 +2840,25 @@
       }
     },
     "bestiary/matron_empty_beds": {
-      "model": "work/actor-drafts/bestiary/matron_empty_beds/matron-empty-beds-authored.glb",
-      "sha256": "9bdea63cc3d913037992bbbbd109c48e32b40145f42dfba0944e98ae73dd0197",
-      "bytes": 3620676,
+      "model": "work/actor-drafts/bestiary/matron_empty_beds/courtyard/model.glb",
+      "sha256": "cb491f254cef85d94f12000cc85dc8c35f092384fb8e990d751d288df5003bb2",
+      "bytes": 9654932,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796962403,
-        "commit": "db75038bbe66656cb166758dfc034606add7f7bb"
+        "commit": "16e0e14f3f833ef127599749f9dbca11b5679cdb",
+        "timestamp": 1797225746
       }
     },
     "bestiary/house_that_cares": {
-      "model": "work/actor-drafts/bestiary/house_that_cares/house-that-cares-authored.glb",
-      "sha256": "b607ee5eb15fea8ec5852e2a4302c15ce8e11ec430dedd3a732109bb36d003c2",
-      "bytes": 5962680,
+      "model": "work/actor-drafts/bestiary/house_that_cares/courtyard/model.glb",
+      "sha256": "711b4374c7480e55d8eaee5ab5e23bdf56aee437a0a3d0ca2751534cdae896af",
+      "bytes": 10708728,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796962403,
-        "commit": "db75038bbe66656cb166758dfc034606add7f7bb"
+        "commit": "16e0e14f3f833ef127599749f9dbca11b5679cdb",
+        "timestamp": 1797225746
       }
     },
     "bestiary/drawerling": {

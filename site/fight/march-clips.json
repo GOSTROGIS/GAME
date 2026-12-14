@@ -538,6 +538,17 @@
       "Yield": 84
     }
   },
+  "d06cdc2ed028c8ae834754732deaabdfb2c52e8c162ecc3d34bcb493a16f383a": {
+    "key": "bestiary/compass_slug",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c": {
     "key": "bestiary/copper_pipe_crawler",
     "frames": {
@@ -1044,6 +1055,17 @@
       "Yield": 68
     }
   },
+  "711b4374c7480e55d8eaee5ab5e23bdf56aee437a0a3d0ca2751534cdae896af": {
+    "key": "bestiary/house_that_cares",
+    "frames": {
+      "Idle": 162,
+      "Move": 56,
+      "Attack": 144,
+      "Hit": 39,
+      "Victory": 141,
+      "Yield": 117
+    }
+  },
   "9668766475cf578dbaee8074f3da9ee4bb460c10f56764e8391a3a1840440d8f": {
     "key": "bestiary/hull_rasp",
     "frames": {
@@ -1119,6 +1141,17 @@
       "Hit": 20,
       "Victory": 84,
       "Yield": 57
+    }
+  },
+  "a76f7fb863bf96e2f69ca45e8e4b85865df5035236c7c97cac4674aa49077dc3": {
+    "key": "bestiary/keel_crawler",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "e838af162aa1b1c1e1769ad4fd2b056a086301c305e7646255c9e1a758f60292": {
@@ -1306,6 +1339,17 @@
       "Hit": 19,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "cb491f254cef85d94f12000cc85dc8c35f092384fb8e990d751d288df5003bb2": {
+    "key": "bestiary/matron_empty_beds",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "9cf3151cbfaaac298688884b149077dbdb05a01440122dd088bee2855c8eb4b9": {
@@ -2210,6 +2254,17 @@
       "Yield": 96
     }
   },
+  "44a201618fe10e0da0b313e49ecbb0a11270f3f456f3cdd99cf29daa40cdfefc": {
+    "key": "bestiary/sheet_orderly",
+    "frames": {
+      "Idle": 102,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 31,
+      "Victory": 98,
+      "Yield": 83
+    }
+  },
   "f0e62c41091530ea3503dc684f2ffdf74062f5240f30942a954e041a459c4da7": {
     "key": "bestiary/shingle_snatcher",
     "frames": {
@@ -2868,6 +2923,17 @@
       "Hit": 31,
       "Victory": 119,
       "Yield": 92
+    }
+  },
+  "03b9154c8ad06cf279946a8c89c6a1ad8e001fee84206943bb49226fa72228d2": {
+    "key": "bestiary/wax_nurse",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "90e06083ff0e774e7e69af45ea1bf2bdc92559dfdafe64f4e133f8276596ea0d": {

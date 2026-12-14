@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "house_that_cares": (162, 56, 144, 39, 141, 117),
+    "matron_empty_beds": (114, 46, 100, 30, 116, 84),
+    "wax_nurse": (116, 48, 94, 26, 112, 76),
+    "sheet_orderly": (102, 48, 94, 31, 98, 83),
+    "keel_crawler": (120, 46, 88, 28, 112, 96),
+    "compass_slug": (132, 54, 97, 28, 114, 91),
     "needle_pilgrim": (116, 48, 94, 26, 112, 76),
     "vesper_engine": (152, 54, 138, 41, 149, 113),
     "echo_sutler": (114, 46, 100, 30, 116, 84),
@@ -651,6 +657,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "house_that_cares",
+    "matron_empty_beds",
+    "wax_nurse",
+    "sheet_orderly",
+    "keel_crawler",
+    "compass_slug",
     "vesper_engine",
     "echo_sutler",
     "rope_larva",
@@ -2030,6 +2042,157 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "house_that_cares":
+
+        def ward(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        tips = np.array([ward(f"Hands.{i}")[:, 2, 3] for i in range(16)])
+        assert (np.abs(tips - 0.584) < 0.0001).sum(axis=0).min() >= 8
+        if name == "Move":
+            assert np.min(np.ptp(tips, axis=1)) > 0.1
+        if name == "Attack":
+            door = np.linalg.inv(ward("Ward")) @ ward("Porch")
+            assert np.ptp(door[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(door[:, :3, :3], axis=0).max() > 1.12
+            lip = (
+                ward("Ramp")
+                @ np.linalg.inv(np.array(rig.data.bones["Ramp"].matrix_local))
+                @ np.array([-0.58, -1.32, 0.735, 1])
+            )
+            tip = lip
+            assert np.allclose(tip[78, :3], [-0.388, -2.832, 0.532], atol=0.001)
+
+    if actor == "matron_empty_beds":
+
+        def margin(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in (
+            "Head",
+            "Cowl",
+            "Thread",
+            "Hand.1",
+            "Hand.-1",
+            *[f"Cot.{s}.{j}" for s in (-1, 1) for j in range(6)],
+            *[f"Linen.{s}.{j}" for s in (-1, 1) for j in range(6)],
+        ):
+            assert n in moving, n
+        for s in (-1, 1):
+            foot = margin(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.089
+            else:
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            for sign in (-1, 1):
+                local = np.linalg.inv(margin(f"Cot.{sign}.2")) @ margin(
+                    f"Linen.{sign}.2"
+                )
+                assert np.linalg.norm(local[41, :3, 3] - local[0, :3, 3]) > 0.014
+            touch = margin("Thread")[:, 1, 3]
+            print("Mutual Pillows", touch.argmin(), touch.min())
+            assert touch.argmin() == 51 and touch[51] < -1.62
+    if actor == "wax_nurse":
+
+        def ward_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Lantern", "Wax", "Spark", "Skirt", "Tab.1"} <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(ward_track(parent)) @ ward_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            foot = ward_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.246) < 0.001
+                assert 0.060 < np.ptp(foot[:, 2]) < 0.062
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        pinned("Chest", "Lantern")
+        pinned("Lantern", "Wax")
+        if name == "Attack":
+            assert (
+                np.linalg.norm(ward_track("Spark")[50, :3, 3] - [0, -1.656, 1.172])
+                < 0.0001
+            )
+        assert np.ptp(ward_track("Skirt")[:, 2, 3]) < 0.0001
+
+    if actor == "sheet_orderly":
+
+        def infirmary(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        palms = []
+        for j in range(4):
+            hand = infirmary(f"Hand.{j}")
+            palms.append(hand[:, 2, 3])
+            assert np.ptp(hand[:, :3, :3], axis=0).max() < 0.0001
+            assert np.ptp(infirmary(f"Lamp.{j}")[:, :3, :3], axis=0).max() > 0.051
+            if name == "Move":
+                assert np.ptp(hand[:, 2, 3]) > 0.15
+            if name == "Attack" and j < 2:
+                assert abs(hand[48, 1, 3] + 2.024) < 0.001
+                assert abs(hand[48, 2, 3] - 0.151) < 0.001
+        assert np.min((np.abs(np.array(palms) - 0.151) < 0.001).sum(axis=0)) >= 2
+        size = np.linalg.norm(infirmary("Line")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert size[29] > 0.999 and size[72] < 0.004
+            assert abs(infirmary("Line")[48, 1, 3] + 2.316) < 0.001
+        else:
+            assert size.max() < 0.004
+
+    if actor == "keel_crawler":
+
+        def swell(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Mandible.1", "Mandible.-1", "Hull.-1", "Hull.1", "Ridge"} | {
+            f"Feeler.{s}.{j}" for s in (-1, 1) for j in range(7)
+        } <= moving
+        for i in range(6):
+            foot = swell(f"Foot.{i}")[:, :3, 3]
+            if name != "Move":
+                assert np.ptp(foot, axis=0).max() < 0.0001
+            else:
+                assert np.ptp(foot[:, 2]) > 0.144
+        if name == "Attack":
+            ridge = swell("Ridge")[:, :3, 3]
+            assert (
+                ridge[:, 1].argmin() == 48
+                and np.linalg.norm(ridge[48] - [0, -2.114, 0.273]) < 0.001
+            )
+    if actor == "compass_slug":
+
+        def compass_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Tail",
+            "Head",
+            "Mantle",
+            *(f"Dial.{i}" for i in range(4)),
+            *(f"Wave.{i}" for i in range(6)),
+        } <= moving
+        for j in range(4):
+            rel = np.linalg.inv(compass_track(f"Eye.{j}")) @ compass_track(f"Dial.{j}")
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Attack":
+                assert np.ptp(rel[:, :3, :3], axis=0).max() > 0.23
+        for i in range(6):
+            sole = compass_track(f"Wave.{i}")
+            assert np.ptp(sole[:, 2, 3]) < 0.0001
+            if name == "Move":
+                assert (
+                    np.ptp((np.linalg.inv(compass_track("Root")) @ sole)[:, 1, 3])
+                    > 0.116
+                )
+
     if actor == "needle_pilgrim":
 
         def compass_track(bone):

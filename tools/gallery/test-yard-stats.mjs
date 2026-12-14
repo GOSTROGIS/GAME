@@ -590,6 +590,26 @@ test('the evening bells and salt road keep their distinct rites',()=>{
   assert.deepEqual(disciplines('vesper_engine'),['melee', 'magic']);
 });
 
+test('the crossing from salt to the hospital retains its ward bosses',()=>{
+  const boss=legacyProfiles.house_that_cares;
+  assert.equal(boss.group,'bosses');
+  assert.equal(boss.catalog,'bestiary');
+  assert.equal(Object.values(boss.training).reduce((sum,n)=>sum+n,0),ranksPerTier);
+  checkOpponentPresets(['wax_nurse', 'matron_empty_beds']);
+  assert.equal(battleStats('compass_slug').anatomy.form,'snail');
+  assert(hasBeastVariants('bestiary/compass_slug'));
+  assert.deepEqual(disciplines('compass_slug'),['melee']);
+  assert.equal(battleStats('keel_crawler').anatomy.form,'crawler');
+  assert(hasBeastVariants('bestiary/keel_crawler'));
+  assert.deepEqual(disciplines('keel_crawler'),['melee']);
+  assert.equal(battleStats('sheet_orderly').anatomy.form,'crawler');
+  assert(hasBeastVariants('bestiary/sheet_orderly'));
+  assert.deepEqual(disciplines('sheet_orderly'),['melee']);
+  assert.equal(battleStats('house_that_cares').anatomy.form,'bastion');
+  assert(hasBeastVariants('bestiary/house_that_cares'));
+  assert.deepEqual(disciplines('house_that_cares'),['melee', 'magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

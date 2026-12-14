@@ -1696,3 +1696,14 @@ Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../
 * [Echo Sutler](../../../docs/animation/echo-sutler.gif) · `echosutler.py` · Contact falls on frame 51 at 24 fps.
 * [Vesper Engine](../../../docs/animation/vesper-engine.gif) · `vesperengine.py` · Contact falls on frame 86 at 24 fps.
 * [Needle Pilgrim](../../../docs/animation/needle-pilgrim.gif) · `needlepilgrim.py` · Contact falls on frame 50 at 24 fps.
+
+### A bed by the window
+
+Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Compass Slug](../../../docs/animation/compass-slug.gif) · `compassslug.py` · Contact falls on frame 49 at 24 fps.
+* [Keel Crawler](../../../docs/animation/keel-crawler.gif) · `keelcrawler.py` · Contact falls on frame 48 at 24 fps.
+* [Sheet Orderly](../../../docs/animation/sheet-orderly.gif) · `sheetorderly.py` · Contact falls on frame 48 at 24 fps.
+* [Wax Nurse](../../../docs/animation/wax-nurse.gif) · `waxnurse.py` · Contact falls on frame 50 at 24 fps.
+* [Matron of Empty Beds](../../../docs/animation/matron-empty-beds.gif) · `matronemptybeds.py` · Contact falls on frame 51 at 24 fps.
+* [The House That Cares](../../../docs/animation/house-that-cares.gif) · `housethatcares.py` · Contact falls on frame 78 at 24 fps.

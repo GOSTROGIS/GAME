@@ -6538,6 +6538,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "compass_slug":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.043, 0.873), 3.083),
+                    (1.467, 0.13, (0, -0.043, 0.873), 3.083),
+                    (3.14, 0.037, (0, -0.043, 0.873), 3.083),
+                    (-0.991, 0.221, (0, -0.043, 0.873), 3.083),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "keel_crawler":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 0.688))
+        c.data.ortho_scale = 3.814 if name == "combat" else 3.373
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.783 if name == "combat" else 0.426))
+            * 3
+        )
+    if path.name == "sheet_orderly":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.437, 0.229, (0, -0.046, 0.846), 3.096),
+                    (1.391, 0.191, (0, -0.046, 0.846), 3.096),
+                    (3.14, 0.037, (0, -0.046, 0.846), 3.096),
+                    (-1.083, 0.317, (0, -0.046, 0.846), 3.096),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "wax_nurse":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (0, 0, 1.046), 2.436),
+                    (1.571, 0.074, (0, 0, 1.046), 2.436),
+                    (3.14, 0.057, (0, 0, 1.046), 2.436),
+                    (-0.574, 0.115, (0, 0, 1.046), 2.436),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "matron_empty_beds":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.055, 1.231), 3.15),
+                    (1.454, 0.047, (0, 0.19, 1.231), 2.94),
+                    (3.14, 0.037, (0, -0.055, 1.231), 3.15),
+                    (-0.46, 0.139, (0, -0.055, 1.231), 3.15),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "house_that_cares":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.519, 0.073, (0, 0.037, 1.583), 5.462),
+                    (1.333, 0.161, (0, 0.037, 1.583), 5.462),
+                    (3.731, 0.166, (0, 0.037, 1.583), 5.462),
+                    (0.583, 0.293, (0, 0.037, 1.583), 5.462),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)
