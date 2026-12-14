@@ -43,6 +43,17 @@
       "Yield": 103
     }
   },
+  "d3bd02e5c4bb34de07dc62f4115e7001cc01438ec3c8a75e0f02c56d9e722db4": {
+    "key": "bestiary/antlered_cairn",
+    "frames": {
+      "Idle": 129,
+      "Move": 56,
+      "Attack": 104,
+      "Hit": 36,
+      "Victory": 118,
+      "Yield": 91
+    }
+  },
   "ff5a7f948ae79ae947a31fdf3d00b85f84de2dfef4af18ada64a1b852694ed17": {
     "key": "bestiary/armistice_giant",
     "frames": {
@@ -1209,6 +1220,17 @@
       "Yield": 84
     }
   },
+  "ba6c7ece9c7c6fedfe409f0abadde26fbbdd0f58706f85f6bfb64b0c3d914669": {
+    "key": "bestiary/graveheat_matron",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "1035a402fc96e9e5cfd2fb7188b7d546e77f69dacb3330ee779263bf7b37f9dd": {
     "key": "bestiary/gravel_fan_moth",
     "frames": {
@@ -1559,6 +1581,17 @@
       "Hit": 26,
       "Victory": 109,
       "Yield": 83
+    }
+  },
+  "98cd98fad109f5e86dae82781b288de98d308a32f3700a8de55d021a1a17d4ec": {
+    "key": "bestiary/lichen_back",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "592e3a29afa5e02a7330a264217b67ecd0bb2240613c0521f4476ec4e27cdff0": {
@@ -2155,6 +2188,17 @@
       "Yield": 91
     }
   },
+  "7bb94fcc9f31bebd69f7540d52a824cddf9654016fdf6ac716a925a96b076718": {
+    "key": "bestiary/prior_cord",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "e8771af658cae3c9d77eae2af06d8255aaa9c5a398bcb9ef573fa6fab8f9c3e9": {
     "key": "bestiary/prism_larva",
     "frames": {
@@ -2373,6 +2417,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "83ca973e7eeb6948d7ad532823c2ca9e48ad517c3f3763c993f18700da85c165": {
+    "key": "bestiary/ribcage_screecher",
+    "frames": {
+      "Idle": 132,
+      "Move": 38,
+      "Attack": 103,
+      "Hit": 29,
+      "Victory": 124,
+      "Yield": 88
     }
   },
   "725f57db9a66a75e635da3274ccc0285c49a7ec268be6b3c2117b488cd9aeb80": {
@@ -3484,6 +3539,17 @@
       "Hit": 34,
       "Victory": 128,
       "Yield": 103
+    }
+  },
+  "05a3544ae2d8faea1986560b0c8c5b2e64ef4f075e0c33a2e7e1dbdc6f2343f7": {
+    "key": "bestiary/widow_in_the_glass",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "8da1de906f90c89ef3c9b22bd42f7a2ab439ab0cd9c5a6321afcf743e11c64a2": {

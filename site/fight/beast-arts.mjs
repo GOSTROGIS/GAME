@@ -106,6 +106,11 @@ function bind(model,yaw,form,id){
     else if(id==='counterpoise_frog'&&n==='stone')part='turncounterpoisefrog';
     else if(id==='marrow_mouse'&&n==='key')part='turnmarrowmouse';
     else if(id==='lintel_sow'&&/^hinge-?1$/.test(n))part='turnlintelsow';
+    else if(id==='lichen_back'&&n==='cap0')part='turnlichenback';
+    else if(id==='graveheat_matron'&&n==='lid2')part='turngraveheatmatron';
+    else if(id==='antlered_cairn'&&/^antler-?1$/.test(n))part='turnantleredcairn';
+    else if(id==='widow_in_the_glass'&&/^mirror-?1$/.test(n))part='turnwidowintheglass';
+    else if(id==='ribcage_screecher'&&n==='resonance')part='turnribcagescreecher';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -361,6 +366,11 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turncounterpoisefrog':return [0,name==='Dart'?5*hit:0,0];
     case 'turnmarrowmouse':return [name==='Guard'?5*breath:0,0,0];
     case 'turnlintelsow':return [0,name==='Guard'?s*6*breath:0,0];
+    case 'turnlichenback':return [name==='Dart'?6*hit:0,0,0];
+    case 'turngraveheatmatron':return [name==='Guard'?8*breath:0,0,0];
+    case 'turnantleredcairn':return [name==='Guard'?s*5*breath:0,0,0];
+    case 'turnwidowintheglass':return [0,name==='Dart'?s*9*hit:0,0];
+    case 'turnribcagescreecher':return [name==='Dart'?5*hit:0,0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

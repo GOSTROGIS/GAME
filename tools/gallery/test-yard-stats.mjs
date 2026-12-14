@@ -813,6 +813,30 @@ test('the six remaining witnesses keep the same growth rules across their differ
   checkOpponentPresets(ids);
 });
 
+test('the lichen road ties the old cairns to the abbey',()=>{
+  checkOpponentPresets(['prior_cord']);
+  assert.equal(battleStats('lichen_back').anatomy.form,'bison');
+  assert(hasBeastVariants('bestiary/lichen_back'));
+  assert.deepEqual(disciplines('lichen_back'),['melee', 'ranged']);
+  assert.equal(battleStats('graveheat_matron').anatomy.form,'hound');
+  assert(hasBeastVariants('bestiary/graveheat_matron'));
+  assert.deepEqual(disciplines('graveheat_matron'),['melee']);
+  for (const id of ["antlered_cairn", "widow_in_the_glass"]) {
+    assert.equal(legacyProfiles[id].group,"bosses");
+    assert.equal(Object.values(legacyProfiles[id].training).reduce((sum,n)=>sum+n,0),10);
+    assert.equal(legacyProfiles[id].regionalCoats,true);
+  }
+  assert.equal(battleStats('antlered_cairn').anatomy.form,'golem');
+  assert(hasBeastVariants('bestiary/antlered_cairn'));
+  assert.deepEqual(disciplines('antlered_cairn'),['melee']);
+  assert.equal(battleStats('widow_in_the_glass').anatomy.form,'spider');
+  assert(hasBeastVariants('bestiary/widow_in_the_glass'));
+  assert.deepEqual(disciplines('widow_in_the_glass'),['melee', 'ranged']);
+  assert.equal(battleStats('ribcage_screecher').anatomy.form,'bird');
+  assert(hasBeastVariants('bestiary/ribcage_screecher'));
+  assert.deepEqual(disciplines('ribcage_screecher'),['melee', 'ranged']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',
@@ -927,7 +951,7 @@ test('every humanoid can buy an identical build, including a trained saint',()=>
   }
 });
 
-test('each beast has a body plan, a stable mobility profile and four rising tiers',()=>{
+test('beast tiers preserve mobility unless the boss trains dexterity',()=>{
   for(const beast of [
     ...roster.enemies,...order.beasts,...frontier.flatMap(family=>family.forms),
     ...BESTIARY.filter(b=>b.silhouette.shape==='beast')
@@ -939,7 +963,11 @@ test('each beast has a body plan, a stable mobility profile and four rising tier
       const stats=battleStats(beast,{tier});
       assert.equal(stats.tier,tier);
       assert(stats.hp>prev.hp && stats.poise>prev.poise && stats.damage>prev.damage);
-      assert.equal(stats.speed,prev.speed);
+      // Three dexterity ranks per tier reach the first soft cap at tier four.
+      if(beast.id==='widow_in_the_glass'){
+        assert.equal(stats.attributes.dexterity,baseRank+3*tier);
+        assert.equal(stats.speed,[2.34,2.43,2.52,2.58][tier-1]);
+      }else assert.equal(stats.speed,prev.speed,beast.id);
       prev=stats;
     }
   }

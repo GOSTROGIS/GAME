@@ -6438,5 +6438,89 @@
       "combat": "7a951127ddc4113bf737bd180be3b1bff772f0806e341a4cce39f0ca08de7ef2"
     },
     "sheetSha256": "9b841d7432df62fac437e7c7bff4400cf4c0007e00f7094909c08d6d39d4c33a"
+  },
+  "bestiary/lichen_back": {
+    "sha256": "98cd98fad109f5e86dae82781b288de98d308a32f3700a8de55d021a1a17d4ec",
+    "portrait": "assets/bestiary/forms/cairn-beasts/lichen-back-v1.png",
+    "portraitSha256": "6b5a5b65233a4b018e402f9b9c98bae6a6bc406d3a4115a1ccc0fbcac6d946ce",
+    "silhouette": "A separate basalt muzzle and hinged lower jaw project beyond the shoulders. Broken stone brows shelter amber eyes and hanging moss.",
+    "rear": "The old painted cairns rise above the sloping mantle. Seven patches of fruiting lichen rock independently before they shed spores.",
+    "views": {
+      "study": "5c476a4ff5d15700033e27a927f81a1078c4ae1ac48a15a5234195c9cec4fbb8",
+      "side": "4760f0d593f87b23ce199f55ccc36e61859587e644e4d4f6df6d97f054f4cd61",
+      "rear": "97c44cf3d25c264b7e2c20bf51a0ce9c8e895f93be33e60843cafbf7a03e81e8",
+      "combat": "971440e662196376c381a1b5450bdebb11076589e79efd40a80dce5035831a29"
+    },
+    "sheetSha256": "95a9787a4952fed8c8fb61d821eb2e0205e07e235673ac3e628fb929f3bb1cfd"
+  },
+  "bestiary/graveheat_matron": {
+    "sha256": "ba6c7ece9c7c6fedfe409f0abadde26fbbdd0f58706f85f6bfb64b0c3d914669",
+    "portrait": "assets/bestiary/forms/cairn-beasts/graveheat-matron-v1.png",
+    "portraitSha256": "2ff3db04c4dfcc54d34fa6a124896f3985110019c34c610c8bc1be64211aa7fd",
+    "silhouette": "The eye and the wet black nose break through the sloping rock plates. Five separate nursery lids uncover small amber eyes along the spine.",
+    "rear": "A stepped cairn rises over a heavy coat of broken shale, trailing fur and broad rounded paws.",
+    "views": {
+      "study": "22c617748fd94753369d00f3f99a1749f7033ecad7414afddd658da17096f38f",
+      "side": "0f7e00368ec2563ed3d594819e021335c4546fd84406a6b3c78c64f6aea2f104",
+      "rear": "458a7311dbffd00591eae89eaedddfbc00ebc9f386da544c1f1c8f306bbfabbe",
+      "combat": "11a6beeebaafb484c9bd63d59a986dcc3e79148da83738db9ec9a14c2e2515d4"
+    },
+    "sheetSha256": "842b1d8596ad39532f452870146e4c6deff35a7fa24244e086295c9096c42e5d"
+  },
+  "bestiary/antlered_cairn": {
+    "sha256": "d3bd02e5c4bb34de07dc62f4115e7001cc01438ec3c8a75e0f02c56d9e722db4",
+    "portrait": "assets/bestiary/forms/cairn-beasts/antlered-cairn-v1.png",
+    "portraitSha256": "65c622ed78bec5c712e4bf7faeaf00feace50178459665f0c547033d8963520b",
+    "silhouette": "Two forked crowns grow over a lowered flint mask, with open daylight between the innermost tines. Six stones leave the ridge to strike.",
+    "rear": "Overlapping shale falls from the crest in long courses, with a fan of broken tail stones between the rear pillars.",
+    "views": {
+      "study": "488ef53a33eda310d0b07b8c8a6ecb2792ff572efcebe079cffb2f93baac7057",
+      "side": "9b53037f409c5bc52c5dfdcf4a0aef24394cc6ee7927169618751bc46edec0c4",
+      "rear": "b08adbcda7ab1da3aadc5ad526486f97abc6f25b0d295236bb3631a85676b7b0",
+      "combat": "37006c5e21236accd2c0c6dcabf1d8aa4799e94fd57c91b5cfc4060115df7899"
+    },
+    "sheetSha256": "35a5c74639dd3badefe51ece944c442de110c0441c4382aaf36267c684097fef"
+  },
+  "bestiary/widow_in_the_glass": {
+    "sha256": "05a3544ae2d8faea1986560b0c8c5b2e64ef4f075e0c33a2e7e1dbdc6f2343f7",
+    "portrait": "assets/bestiary/forms/glasswood/widow-in-the-glass-v2.png",
+    "portraitSha256": "ccfb9269f26103d1f2fd55700a3a996119473f791c5d95c7d41564a4d58a047e",
+    "silhouette": "Velvet wound among six broken glasses. The other spiders shift on their faces as the real one draws its legs together and strikes.",
+    "rear": "Pale cracks cut through cold quicksilver along every return. Uneven bronze solder closes each chipped plate at the edge.",
+    "views": {
+      "study": "eec4b4cbd939c9ecb24b3f499a0408b4f3cc1b2c4fc793acdd261abb4940327b",
+      "side": "426fd044e8d7bc1107c1b7d90b930070819808751e5a28a1813923f4d4db7148",
+      "rear": "dd5e43175db70eae1f5e6b49d84047c69dc84371653f3925b8dfe1093d918eae",
+      "combat": "1262f57378beca306c0a8b70995ea3afc4a71218a4e5afb45b8121ed4be23452"
+    },
+    "sheetSha256": "d4edfb05bdc527b5faa83967fc727f7b2628bc47212f893e1b8347e31332070b"
+  },
+  "bestiary/prior_cord": {
+    "sha256": "7bb94fcc9f31bebd69f7540d52a824cddf9654016fdf6ac716a925a96b076718",
+    "portrait": "assets/bestiary/forms/hush-order/prior-cord-v1.png",
+    "portraitSha256": "82735bd882920f384b7325aa3c8a372bdce2e934264040c7cbc68df6985a0788",
+    "silhouette": "Thirteen knots hold an open mantle. Pale hands hang outside the cord with the wrists turned away from each other. The left foot stands forward in the loop.",
+    "rear": "Loose strands break away from each of the four-ply cords. The pale shoulder knot separates into three loops as the vow comes free.",
+    "views": {
+      "study": "bf77c4592fce131048c9f8cd098351ca34d04c541ab681d81af22f382fa641d9",
+      "side": "d04593497b35cc62803251b5e39d97cde73cd517cbd7317f9cbf93e6f41589f3",
+      "rear": "de77e5a488e1bd9f495551a62d2d1330b5c4497934472a35219df79b493cad44",
+      "combat": "2ae15c13d8da9c60fd4e6dec1b042bb59f0f9d9e4ce6c1d1abd16377eb681641"
+    },
+    "sheetSha256": "1138d0af7e694ce8ba9fd584691fa02b92f725e94fc3727bc7d1c5954f03ad57"
+  },
+  "bestiary/ribcage_screecher": {
+    "sha256": "83ca973e7eeb6948d7ad532823c2ca9e48ad517c3f3763c993f18700da85c165",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/ribcage-screecher-v1.png",
+    "portraitSha256": "f86c43d11facac7d81bc25ef992242c72301a2c0573da4fa5e58d763921a95ed",
+    "silhouette": "Seven knotted ribs enclose a crow with a mobile lower beak. A double fan of flight feathers opens through the breast ring before three rows of sound beads escape.",
+    "rear": "Three staggered pairs of ossuary hooks alternate in a tripod gait. Moss takes root at the rib joints and on the fluted leg bones. Vertebrae follow the curved spine behind the bird.",
+    "views": {
+      "study": "61674d7b813b6d92f55cf4999f203a4b06b738003a8798954d3bc53638df7567",
+      "side": "2f83569f7e3e2f404fab0641d1b397141ab87e304447b0cc26e4f8b5fe759511",
+      "rear": "e370af4f7262f40cb82f1d9edaa0fc6b0fe32f1904b44222ae25c98cebe04ec6",
+      "combat": "9fc489807451985ab3c08c1cc20a9519f5f24e2e76edac79f4fdffa19f900132"
+    },
+    "sheetSha256": "ef800defbf29b3f50e4eab7fc57d238422fa376319a38fb14b630d3fd83a285d"
   }
 }

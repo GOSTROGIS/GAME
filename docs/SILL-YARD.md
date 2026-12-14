@@ -3284,6 +3284,56 @@ Jorem wrote out a letter of resignation on his first day. He left the date blank
 
 He raises the cuff. Pass his empty hand before the jaws snap shut. Contact falls on frame 60 at 24 fps.
 
+## The cairn at daybreak
+
+### Lichen-Back Grazer
+
+[Strike](animation/lichen-back.gif) · [Four views](../site/model-catalog/views/bestiary-lichen_back.webp) · [Face study](lichen-back-face.jpg)
+
+The grazer brushed one flank against the cairn. Spores settled along the old road like a second line of milestones.
+
+Orange caps rise on the ridge. Dodge across the muzzle before the seven spores fan out. Contact falls on frame 52 at 24 fps.
+
+### Graveheat Matron
+
+[Strike](animation/graveheat-matron.gif) · [Four views](../site/model-catalog/views/bestiary-graveheat_matron.webp) · [Face study](graveheat-matron-face.jpg)
+
+At dawn the Matron found a warm patch in the frost. Beneath it a fire had been burning since the burial.
+
+Watch for eyes under the back stones. Retreat as the last lid lifts. Contact falls on frame 49 at 24 fps.
+
+### The Antlered Cairn
+
+[Strike](animation/antlered-cairn.gif) · [Four views](../site/model-catalog/views/bestiary-antlered_cairn.webp) · [Face study](antlered-cairn-face.jpg)
+
+The stones shifted. High above the ashes, two antlers lifted a length of torn mourning cloth.
+
+Clear the gap when the loose stones lean inward. Contact falls on frame 58 at 24 fps.
+
+### Widow in the Glass
+
+[Strike](animation/widow-in-the-glass.gif) · [Four views](../site/model-catalog/views/bestiary-widow_in_the_glass.webp) · [Face study](widow-in-the-glass-face.jpg)
+
+A web caught the cloth as it blew across the glass. Every strand gave back a different view of the same funeral.
+
+Find the reflection with no ember. Watch for the legs folding in. Contact falls on frame 50 at 24 fps.
+
+### Prior Cord
+
+[Strike](animation/prior-cord.gif) · [Four views](../site/model-catalog/views/bestiary-prior_cord.webp) · [Face study](prior-cord-face.jpg)
+
+Cord recognized the other mourners by the breaks in their singing. One voice had been missing for a year.
+
+The pale shoulder knot loosens. Cross to the dark side of the cord as it whispers. Contact falls on frame 48 at 24 fps.
+
+### Ribcage Screecher
+
+[Strike](animation/ribcage-screecher.gif) · [Four views](../site/model-catalog/views/bestiary-ribcage_screecher.webp) · [Face study](ribcage-screecher-face.jpg)
+
+When the flock took wing, the empty ribs sang the missing part back to him.
+
+The long feathers part before the first pulse. Step past the hooked feet to escape the cone. Contact falls on frame 53 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

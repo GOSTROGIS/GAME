@@ -7,6 +7,8 @@ const magic = new Set('choirMantis cityGolem archiveGolem spectralCourser mirror
 export function disciplines(id){
   const body=beastAnatomy(id);
   if(!body)return ['melee','ranged','magic'];
+  // The Grazer can scatter spores from its back as well as charge.
+  if(actorId(id)==='lichen_back')return ['melee','ranged'];
   if(ranged.has(body.form))return ['melee','ranged'];
   // The Wick Fox can draw a sign with its three flames while keeping a fox's gait.
   if(magic.has(body.form)||actorId(id)==='wick_fox')return ['melee','magic'];

@@ -1807,3 +1807,20 @@ Mott Vane and Ilar Rook retain parts of their original rigs. Use the models from
 | `ilarrook.py` | `actor-production/work/actor-drafts/cast/ilar_rook_unhoused_shadow/ilar-rook-unhoused-shadow-authored.glb` | `497325c1d48e70603a20141f89658f827c7542f9fcec0e425a65235087db8504` |
 
 In a separate archive checkout at that commit, run `git lfs pull` with `--include` set to the original archive path. Verify the downloaded bytes against the table. Pass that file as `ORIGINAL.glb` in the command at the top of the recipe and save the result to a separate output directory.
+
+### The cairn at daybreak
+
+Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Lichen-Back Grazer](../../../docs/animation/lichen-back.gif) · `lichenback.py` · Contact falls on frame 52 at 24 fps.
+* [Graveheat Matron](../../../docs/animation/graveheat-matron.gif) · `graveheatmatron.py` · Contact falls on frame 49 at 24 fps.
+* [The Antlered Cairn](../../../docs/animation/antlered-cairn.gif) · `antleredcairn.py` · Contact falls on frame 58 at 24 fps.
+* [Widow in the Glass](../../../docs/animation/widow-in-the-glass.gif) · `widowintheglass.py` · Contact falls on frame 50 at 24 fps.
+* [Prior Cord](../../../docs/animation/prior-cord.gif) · `priorcord.py` · Contact falls on frame 48 at 24 fps.
+* [Ribcage Screecher](../../../docs/animation/ribcage-screecher.gif) · `ribcagescreecher.py` · Contact falls on frame 53 at 24 fps.
+
+These recipes use the original GLBs from archive revision `28bf54a041f7daa2223973e466582b076bcd4e12`. Check out that revision in a separate archive checkout with Git LFS, verify the model bytes and pass the listed file as `ORIGINAL.glb`.
+
+| Recipe | Original archive path | SHA-256 of the model |
+|---|---|---|
+| `lichenback.py` | `actor-production/work/actor-drafts/bestiary/lichen_back/lichen-back-authored.glb` | `78bcfcdf09012ada51d751204e627963a16fe0464c50140060d9572d2af3ad0f` |

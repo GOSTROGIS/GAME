@@ -58,6 +58,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Keep the clasp on the top braid, above the glowing vows.
+  prior_cord:{Arm1:[-.0582,.1775,.2418]},
   // Anchor under the loose tuft of lichen, on the ash rib.
   nerve_gardener:{Arm1:[.3423,.3474,-.0833]},
   // Pin the sleeve into the leather beside the cinder lining.

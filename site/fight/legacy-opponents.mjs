@@ -2302,6 +2302,37 @@ export const legacyProfiles={
     move:[50,2.06,0,1.373,'The shoulder pins rise before the litter runs. Sidestep the tusks as the last piglet clears the arch.',.85],
     recovery:1.18
   },
+  lichen_back:{
+    group:'bestiary',name:'Lichen-Back Grazer',region:'Graven March',
+    move:[52,2.61,0,2.393,'Orange caps rise on the ridge. Dodge across the muzzle before the seven spores fan out.',.87],
+    recovery:1.21
+  },
+  graveheat_matron:{
+    group:'bestiary',name:'Graveheat Matron',region:'Graven March',
+    move:[49,1.892,0,2.315,'Watch for eyes under the back stones. Retreat as the last lid lifts.',.58],
+    recovery:1.23
+  },
+  antlered_cairn:{
+    group:'bosses',catalog:'bestiary',regionalCoats:true,training:{vigor:3,endurance:2,strength:4,resolve:1},name:'The Antlered Cairn',region:'Graven March',
+    move:[58,3.137,0,3.982,'Clear the gap when the loose stones lean inward.',{radius:0.754,engage:2.383}],
+    recovery:1.53
+  },
+  widow_in_the_glass:{
+    group:'bosses',catalog:'bestiary',regionalCoats:true,training:{vigor:2,endurance:1,dexterity:3,resolve:2,focus:2},name:'Widow in the Glass',region:'Cinderward',
+    move:[50,2.413,0,3.161,'Find the reflection with no ember. Watch for the legs folding in.',.554],
+    recovery:1.16
+  },
+  prior_cord:{
+    group:'bestiary',name:'Prior Cord',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[48,2.48,0,2.007,'The pale shoulder knot loosens. Cross to the dark side of the cord as it whispers.',.49],
+    recovery:1.18
+  },
+  ribcage_screecher:{
+    group:'bestiary',name:'Ribcage Screecher',region:'Graven March',
+    move:[53,2.822,0,1.765,'The long feathers part before the first pulse. Step past the hooked feet to escape the cone.',{radius:0.679,engage:2.143,centers:[[0.051,2.143]]}],
+    recovery:1.582
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

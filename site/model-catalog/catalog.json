@@ -1,5 +1,5 @@
 {
-  "revision": "584141a7e0eb79d9d2bc94e4721550f5622cb490",
+  "revision": "ff85c30bcbb530d7a636070ba4ac70b58137eba5",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1443,14 +1443,14 @@
       }
     },
     "bestiary/lichen_back": {
-      "model": "work/actor-drafts/bestiary/lichen_back/lichen-back-authored.glb",
-      "sha256": "78bcfcdf09012ada51d751204e627963a16fe0464c50140060d9572d2af3ad0f",
-      "bytes": 6220292,
+      "model": "work/actor-drafts/bestiary/lichen_back/courtyard/model.glb",
+      "sha256": "98cd98fad109f5e86dae82781b288de98d308a32f3700a8de55d021a1a17d4ec",
+      "bytes": 7755312,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "ff85c30bcbb530d7a636070ba4ac70b58137eba5",
+        "timestamp": 1797230209
       }
     },
     "bestiary/stonejaw_vixen": {
@@ -1476,25 +1476,25 @@
       }
     },
     "bestiary/graveheat_matron": {
-      "model": "work/actor-drafts/bestiary/graveheat_matron/graveheat-matron-authored.glb",
-      "sha256": "d8611da631f8fdd5b86aa01567cc66bd6a3eeb8f01d7757de9a510bb165c0dd0",
-      "bytes": 7504432,
+      "model": "work/actor-drafts/bestiary/graveheat_matron/courtyard/model.glb",
+      "sha256": "ba6c7ece9c7c6fedfe409f0abadde26fbbdd0f58706f85f6bfb64b0c3d914669",
+      "bytes": 11789872,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "ff85c30bcbb530d7a636070ba4ac70b58137eba5",
+        "timestamp": 1797230209
       }
     },
     "bestiary/antlered_cairn": {
-      "model": "work/actor-drafts/bestiary/antlered_cairn/antlered-cairn-authored.glb",
-      "sha256": "b0725ca72f78b97f67bea0725c4585b2b70cb1579e710fe0cdcf40d75578d7a4",
-      "bytes": 7018212,
+      "model": "work/actor-drafts/bestiary/antlered_cairn/courtyard/model.glb",
+      "sha256": "d3bd02e5c4bb34de07dc62f4115e7001cc01438ec3c8a75e0f02c56d9e722db4",
+      "bytes": 3787652,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "ff85c30bcbb530d7a636070ba4ac70b58137eba5",
+        "timestamp": 1797230209
       }
     },
     "bestiary/orderless_pikeman": {
@@ -1817,14 +1817,14 @@
       }
     },
     "bestiary/widow_in_the_glass": {
-      "model": "work/actor-drafts/bestiary/widow_in_the_glass/widow-in-the-glass-authored.glb",
-      "sha256": "8330481b145d6ba11d9a9f476200439e74243e72717c2d6f4085e89b4bf0875b",
-      "bytes": 6059640,
+      "model": "work/actor-drafts/bestiary/widow_in_the_glass/courtyard/model.glb",
+      "sha256": "05a3544ae2d8faea1986560b0c8c5b2e64ef4f075e0c33a2e7e1dbdc6f2343f7",
+      "bytes": 4753476,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796961414,
-        "commit": "463d72b7ecd5bab0eb68113b1c816dc1b13cd060"
+        "commit": "ff85c30bcbb530d7a636070ba4ac70b58137eba5",
+        "timestamp": 1797230209
       }
     },
     "bestiary/hush_monk": {
@@ -1872,14 +1872,14 @@
       }
     },
     "bestiary/prior_cord": {
-      "model": "work/actor-drafts/bestiary/prior_cord/prior-cord-rope.glb",
-      "sha256": "e1a52e7f07a9f0dc925693783cd97f80121eab438a0fb4182d506367fe3c709e",
-      "bytes": 1956024,
+      "model": "work/actor-drafts/bestiary/prior_cord/courtyard/model.glb",
+      "sha256": "7bb94fcc9f31bebd69f7540d52a824cddf9654016fdf6ac716a925a96b076718",
+      "bytes": 10885680,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "ff85c30bcbb530d7a636070ba4ac70b58137eba5",
+        "timestamp": 1797230209
       }
     },
     "bestiary/abbot_of_exact_words": {
@@ -1971,14 +1971,14 @@
       }
     },
     "bestiary/ribcage_screecher": {
-      "model": "work/actor-drafts/bestiary/ribcage_screecher/ribcage-screecher-authored.glb",
-      "sha256": "5f939a106b03ea4177147629d1288638daf9635cc644be66b3a34a63afb37f68",
-      "bytes": 6652472,
+      "model": "work/actor-drafts/bestiary/ribcage_screecher/courtyard/model.glb",
+      "sha256": "83ca973e7eeb6948d7ad532823c2ca9e48ad517c3f3763c993f18700da85c165",
+      "bytes": 5565904,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796958114,
-        "commit": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb"
+        "commit": "ff85c30bcbb530d7a636070ba4ac70b58137eba5",
+        "timestamp": 1797230209
       }
     },
     "bestiary/borrowed_spine": {
