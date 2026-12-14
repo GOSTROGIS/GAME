@@ -4368,6 +4368,56 @@ Tallis shifted the house half an inch on the map. By supper her mother had a dif
 
 She measures across the map before cutting in. Step past the ruler while she watches the house. Contact falls on frame 74 at 24 fps.
 
+## Forty suppers
+
+### Vesta Shore
+
+[Strike](animation/vesta-shore.gif) · [Four views](../site/model-catalog/views/register-vesta_shore.webp) · [Face study](vesta-shore-face.jpg)
+
+Vesta sent seven receipts to the court and carried the other thirty-three to the families herself. At each door she asked how to spell the name.
+
+When she lifts the mail, sidestep the fan of red seals. The fourth letter goes farthest. Contacts fall on frames 44, 50 and 55 at 24 fps.
+
+### Aurelian Ness
+
+[Strike](animation/aurelian-ness.gif) · [Four views](../site/model-catalog/views/register-aurelian_ness.webp) · [Face study](aurelian-ness-face.jpg)
+
+Aurelian set a plum on the sill to show the apprentice how small the sun had grown. By the time they finished feeding the oven the fruit was ripe.
+
+The sun rises from his palm. Slip aside as he thrusts his hand forward. Contact falls on frame 49 at 24 fps.
+
+### Vassu Pearl
+
+[Strike](animation/vassu-pearl.gif) · [Four views](../site/model-catalog/views/register-vassu_pearl.webp) · [Face study](vassu-pearl-face.jpg)
+
+Vassu waited at the edge of the marsh until the last little voice inside him called out a number. Then he counted again before he stepped into the light.
+
+Watch the light in the window and dodge all three echoes. Contacts fall on frames 37, 53 and 69 at 24 fps.
+
+### Elske Fray
+
+[Strike](animation/elske-fray.gif) · [Four views](../site/model-catalog/views/register-elske_fray.webp) · [Face study](elske-fray-face.jpg)
+
+Elske answered the second knock by tapping a fingernail against her collarbone. A wet pink pleat opened just far enough for her to see the washhouse door from the other side.
+
+The second knock opens the folds. Contact falls on frame 50 at 24 fps.
+
+### Davy Ettle
+
+[Strike](animation/davy-ettle.gif) · [Four views](../site/model-catalog/views/register-davy_ettle.webp) · [Face study](davy-ettle-face.jpg)
+
+Davy tried to whistle through the gap in his teeth. Out came the hiding place of the rest of the pears.
+
+The pear whispers to Davy. Dodge sideways before the teeth part again. Contact falls on frame 48 at 24 fps.
+
+### Horace Gild
+
+[Strike](animation/horace-gild.gif) · [Four views](../site/model-catalog/views/register-horace_gild.webp) · [Face study](horace-gild-face.jpg)
+
+On the fortieth evening Horace asked for a seat facing the wall. He wanted to see if he could still recognise her step.
+
+He keeps the broth level. Step past the silver eagle when his cane starts to rise. Contact falls on frame 64 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

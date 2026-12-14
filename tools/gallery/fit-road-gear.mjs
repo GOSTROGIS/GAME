@@ -58,6 +58,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  davy_ettle:{Arm1:[.1199,.2034,.2041]},
   rinna_cowl:{Head:[-.0073,.3097,.2065]},
   hilde_briar:{Head:[.0162,.2878,.3161]},
   pippa_valeglass:{Head:[.0272,.322,.0947]},

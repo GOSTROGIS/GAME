@@ -2117,3 +2117,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Theron Clout](../../../docs/animation/theron-clout.gif) · `theronclout.py` · Contact falls on frame 50 at 24 fps.
 * [Rinna Cowl](../../../docs/animation/rinna-cowl.gif) · `rinnacowl.py` · Contact falls on frame 48 at 24 fps.
 * [Tallis Grebe](../../../docs/animation/tallis-grebe.gif) · `tallisgrebe.py` · Contact falls on frame 74 at 24 fps.
+
+### Forty suppers
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#forty-suppers). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Vesta Shore](../../../docs/animation/vesta-shore.gif) · `vestashore.py` · Contacts fall on frames 44, 50 and 55 at 24 fps.
+* [Aurelian Ness](../../../docs/animation/aurelian-ness.gif) · `aurelianness.py` · Contact falls on frame 49 at 24 fps.
+* [Vassu Pearl](../../../docs/animation/vassu-pearl.gif) · `vassupearl.py` · Contacts fall on frames 37, 53 and 69 at 24 fps.
+* [Elske Fray](../../../docs/animation/elske-fray.gif) · `elskefray.py` · Contact falls on frame 50 at 24 fps.
+* [Davy Ettle](../../../docs/animation/davy-ettle.gif) · `davyettle.py` · Contact falls on frame 48 at 24 fps.
+* [Horace Gild](../../../docs/animation/horace-gild.gif) · `horacegild.py` · Contact falls on frame 64 at 24 fps.

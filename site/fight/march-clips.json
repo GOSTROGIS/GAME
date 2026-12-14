@@ -6929,6 +6929,17 @@
       "Yield": 84
     }
   },
+  "a6732ec215715b76ec33f750293ca13e1c904923fc64a64d1fe13021b5e668cf": {
+    "key": "register/aurelian_ness",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07": {
     "key": "register/avar_smoke",
     "frames": {
@@ -7182,6 +7193,17 @@
       "Yield": 98
     }
   },
+  "ae2b6dc1e17b520c81d1dad7c87306e0d2de2f4259ef5ba64d42aa9978e7692a": {
+    "key": "register/davy_ettle",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "d22f51f8aa9c3afdea0be4f9cf8058756d69ec429b847e0e0ec14ae6a22d9d46": {
     "key": "register/dilla_crimp",
     "frames": {
@@ -7301,6 +7323,17 @@
       "Hit": 33,
       "Victory": 172,
       "Yield": 92
+    }
+  },
+  "721f64d73c858883d0e0f5a4838f10c1272e03bee8c768acfcd3ed404e970aed": {
+    "key": "register/elske_fray",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "cfdaf1bb731373453824ef6525bbf920da7be4a8abce1a4a20b49d6883f754ed": {
@@ -7598,6 +7631,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "916b00fc92b042e5b4c7ef923b334892c369a824a27d131cb6fabc81de47a2ae": {
+    "key": "register/horace_gild",
+    "frames": {
+      "Idle": 181,
+      "Move": 54,
+      "Attack": 113,
+      "Hit": 42,
+      "Victory": 218,
+      "Yield": 127
     }
   },
   "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee": {
@@ -8722,6 +8766,17 @@
       "Yield": 86
     }
   },
+  "cbe8e7f0544fdad1d820eb989561a14753ab3861ecff9d24e235b3739d82fc4a": {
+    "key": "register/vassu_pearl",
+    "frames": {
+      "Idle": 148,
+      "Move": 68,
+      "Attack": 114,
+      "Hit": 37,
+      "Victory": 127,
+      "Yield": 104
+    }
+  },
   "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f": {
     "key": "register/vathriel",
     "frames": {
@@ -8775,6 +8830,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 78
+    }
+  },
+  "6f0c13609f337caa4826f279a621de73b9fc1c187cde64b73162b30b03f5711c": {
+    "key": "register/vesta_shore",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "3429c9da4104f43dfff01241bfc1ee936c882090f491128f41e8815ba4fcfc3f": {

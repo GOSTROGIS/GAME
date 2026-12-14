@@ -298,6 +298,18 @@ test('six fighters in the measure of a day train distinct builds at equal cost',
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in forty suppers train distinct builds at equal cost',()=>{
+  const witnesses={"vesta_shore": "grave_tithe", "aurelian_ness": "lucent_synod", "vassu_pearl": "charnel_night", "elske_fray": "the_afterward", "davy_ettle": "root_choir", "horace_gild": "mile_widows"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

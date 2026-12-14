@@ -1344,6 +1344,44 @@ export const legacyProfiles={
     move:[74,3.539,0,2.177,'She measures across the map before cutting in. Step past the ruler while she watches the house.',{radius:0.652,engage:2.887,centers:[[0.116,2.887]]}],
     recovery:1.447
   },
+  vesta_shore:{
+    group:'register',catalog:'register',register:'grave_tithe',name:'Vesta Shore',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:4,focus:1},
+    move:[55,2.965,0,2.036,'When she lifts the mail, sidestep the fan of red seals. The fourth letter goes farthest.',.619],
+    grazes:[[44,.19],[50,.59]],
+    recovery:1.33
+  },
+  aurelian_ness:{
+    group:'register',catalog:'register',register:'lucent_synod',name:'Aurelian Ness',region:'Pale Measure',
+    opponentTraining:{vigor:2,endurance:3,dexterity:2,resolve:1,focus:2},
+    move:[49,2.208,0,2.211,'The sun rises from his palm. Slip aside as he thrusts his hand forward.',.58],
+    recovery:1.23
+  },
+  vassu_pearl:{
+    group:'register',catalog:'register',register:'charnel_night',name:'Vassu Pearl',region:'Dunmire',
+    grazes:[[37,.24],[53,.32]],
+    opponentTraining:{vigor:3,endurance:3,strength:2,resolve:2},
+    move:[69,2.797,0,2.360,'Watch the light in the window and dodge all three echoes.',{radius:0.527,engage:2.27,centers:[[-.348,2.27],[.348,2.27],[0,2.27]]}],
+    recovery:1.43
+  },
+  elske_fray:{
+    group:'register',catalog:'register',register:'the_afterward',name:'Elske Fray',region:'Hearthmere Underways',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:1,focus:3},
+    move:[50,1.576,0,2.269,'The second knock opens the folds.',.411],
+    recovery:1.23
+  },
+  davy_ettle:{
+    group:'register',catalog:'register',register:'root_choir',name:'Davy Ettle',region:'Hearthmere Underways',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:4,focus:1},
+    move:[48,2.27,0,2.020,'The pear whispers to Davy. Dodge sideways before the teeth part again.',.48],
+    recovery:1.19
+  },
+  horace_gild:{
+    group:'register',catalog:'register',register:'mile_widows',name:'Horace Gild',region:'The Graven Road',
+    opponentTraining:{vigor:2,endurance:2,strength:1,resolve:3,focus:2},
+    move:[64,2.820,0,2.196,'He keeps the broth level. Step past the silver eagle when his cane starts to rise.',{radius:0.571,engage:2.249,centers:[[0.277,2.249]]}],
+    recovery:1.383
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

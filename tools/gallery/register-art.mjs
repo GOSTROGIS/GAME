@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['vesta_shore', {
+    house: 'grave_tithe',
+    alt: "Vesta balances a roll of shrouds on one shoulder and holds a fan of unsent letters. The company cart waits in the firelight.",
+  }],
+  ['aurelian_ness', {
+    house: 'lucent_synod',
+    alt: "Aurelian Ness cradles a tiny sun before the Synod furnace. A gilt mask frames his blistered nose, and rows of smoked copper pipes rise above his mantle.",
+  }],
+  ['vassu_pearl', {
+    house: 'charnel_night',
+    alt: "Vassu Pearl bears a village behind a doorway of wet black teeth and moonlit pearls. His other hand holds a mason’s trowel.",
+  }],
+  ['elske_fray', {
+    house: 'the_afterward',
+    alt: "Elske Fray cups her ear in the wet washhouse. A second hand presses out of a fan of pink pleats behind her.",
+  }],
+  ['davy_ettle', {
+    house: 'root_choir',
+    alt: "Davy raises a finger to his split lip and offers a bitten pear with rows of teeth in its golden flesh.",
+  }],
+  ['horace_gild', {
+    house: 'mile_widows',
+    alt: "Horace Gild holds a bowl of broth in his black riding coat, turning from his silver eagle cane to watch a woman in the rain.",
+  }],
   ['marda_fennel', {
     house: 'ember_ledger',
     alt: "Marda holds up a brass balance. A wedding band rests on one pan and a mound of flour fills the other.",
