@@ -1,0 +1,13 @@
+{
+  "sha256": "a6a4c10b3cd8d05af9c543d92cd97c9181c89906f9bcd126ae1840aa75f4f71c",
+  "portrait": "assets/bestiary/forms/kilnforged/furnace-shield-guard-v5.png",
+  "portraitSha256": "d33e5f7e8f2fa130cf14c240425bd3c004f22eec3897424796c38736556cfb5c",
+  "silhouette": "A narrow visor burns above three deep drums of iron and coals. Each door on the tower shield has a pivoting latch. Three separate embers leave the grates in sequence. Armoured kneecaps overlap a banded greave and two forged toes.",
+  "rear": "A gauntlet closes over the grip between two bracket plates. Rails and crossed iron braces stiffen the inner door. Two finned exhausts feed into the upper drum and short lengths of chain separate all three chambers.",
+  "views": {
+    "study": "1f57f930462db9d39184e31999eb990d6f3a0478c5b0e72bed984fc28ca02aae",
+    "side": "15b294c9304efa7e93bad63d19ace31c3df1d733ff7d116be50646ae787624a9",
+    "rear": "e65b788c8d9620d2aa88cc4edd5aa0cf20ff6358cc35cc66917c542755841985",
+    "combat": "df12ea65a8cefd4928e8ac46de1da2ba20aad1e8aa90d81e79991fe8b51bd49d"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "e9ddbb781386407a205e3ffc5b96d109dd9fb7103e34ceb5dd8f41fb612c5e18",
+  "joint": "Nave",
+  "bones": 23,
+  "meshes": 10,
+  "animationClips": 6,
+  "sampledVertices": 32571,
+  "movedVertices": 4816,
+  "peakTravelInModelDiagonals": 0.03354843512111535,
+  "changedPixels": 546,
+  "modelPixels": 5362,
+  "stats": {
+    "Attack": 5999,
+    "Hit": 5543,
+    "Idle": 5064,
+    "Move": 6572,
+    "Victory": 5285,
+    "Yield": 6370
+  }
+}

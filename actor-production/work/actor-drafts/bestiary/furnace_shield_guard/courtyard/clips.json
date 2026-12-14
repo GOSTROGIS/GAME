@@ -1,0 +1,20 @@
+{
+  "sha256": "a6a4c10b3cd8d05af9c543d92cd97c9181c89906f9bcd126ae1840aa75f4f71c",
+  "joint": "Bastion",
+  "bones": 39,
+  "meshes": 10,
+  "animationClips": 6,
+  "sampledVertices": 41564,
+  "movedVertices": 5451,
+  "peakTravelInModelDiagonals": 0.053128033531801185,
+  "changedPixels": 4842,
+  "modelPixels": 9583,
+  "stats": {
+    "Attack": 11055,
+    "Hit": 9716,
+    "Idle": 6786,
+    "Move": 9016,
+    "Victory": 8275,
+    "Yield": 8437
+  }
+}
