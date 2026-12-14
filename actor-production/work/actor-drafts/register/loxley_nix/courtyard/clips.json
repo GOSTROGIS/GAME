@@ -1,0 +1,20 @@
+{
+  "sha256": "2571233766687d6147d6167110f9a518892d77b07641375ecd4250a948d87d37",
+  "joint": "Fork",
+  "bones": 26,
+  "meshes": 23,
+  "animationClips": 6,
+  "sampledVertices": 60811,
+  "movedVertices": 2499,
+  "peakTravelInModelDiagonals": 0.010963435038175458,
+  "changedPixels": 167,
+  "modelPixels": 4178,
+  "stats": {
+    "Attack": 3976,
+    "Hit": 3709,
+    "Idle": 2974,
+    "Move": 3855,
+    "Victory": 2759,
+    "Yield": 3773
+  }
+}

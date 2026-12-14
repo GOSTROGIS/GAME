@@ -1,0 +1,20 @@
+{
+  "sha256": "d6513e80a04cf2e0db260596ecccb33c1330530540ddda523d73880626c7acbc",
+  "joint": "Moon1",
+  "bones": 49,
+  "meshes": 13,
+  "animationClips": 6,
+  "sampledVertices": 40905,
+  "movedVertices": 1903,
+  "peakTravelInModelDiagonals": 0.02234124883049341,
+  "changedPixels": 126,
+  "modelPixels": 4219,
+  "stats": {
+    "Attack": 4896,
+    "Hit": 4767,
+    "Idle": 4452,
+    "Move": 4786,
+    "Victory": 5841,
+    "Yield": 5050
+  }
+}
