@@ -6354,5 +6354,89 @@
       "combat": "0ebb1c1f9c616f3e5f0ad6c988a59c7b7eef66bb392585a90850b7cdb603c10f"
     },
     "sheetSha256": "4ac9b3893bba59c3a5b3b6b4e31696fd749928cc9f716a561005ebabc4877033"
+  },
+  "cast/mott_vane": {
+    "sha256": "8de1b82b0cd19201e7cc269176bf83a0b0920544766562bb26a7441d6ed4f8f3",
+    "portrait": "assets/characters/npcs/grave-tithe/mott-vane-v1.png",
+    "portraitSha256": "f606f88d1605be7db09d8ec988af427718ff4af38a8d49b36272db0968a7e254",
+    "silhouette": "A hand-stitched case swings from a brass handle below four separated knuckles. Its catch lifts with the swing.",
+    "rear": "A stitched waist seam opens into twin coat tails with separate buttons and a dark vent.",
+    "views": {
+      "study": "9a3e51bd5e3eb4dcdb1f1045641dce9c42e1e2b771a7e3c6af3ad90a514d571a",
+      "side": "b2fd4c8606ab45815c3962fbad1582997f0672f8614432114db2051ecfe7d984",
+      "rear": "ffd4ce5547abbd88d48f386a95fa864ce10e5bf899bcd9d3f81e661c62fea12d",
+      "combat": "f4f698855640321fe2c641c0af1e5e1d10f7e144abbd95315e81f6b9a203c61c"
+    },
+    "sheetSha256": "501369820527a91f4030fe8aecdb14fee39e3bd8fab158d52c63e8763aa48a3d"
+  },
+  "cast/wound_scribe_keth": {
+    "sha256": "d319a7a71e66c3829e32b185b4ca30cb88889f4f1118009fae3368c8b3b7563c",
+    "portrait": "assets/characters/npcs/charnel-princes/wound-scribe-keth-v1.png",
+    "portraitSha256": "fe7e35007a342def3a71790a2f82436852fc2b0a78a8f59e44c4d92fe6793fc5",
+    "silhouette": "Four sewn margins flex within an open archive of thorns. Each spine grows from a raised root that sits inside a rib.",
+    "rear": "Pressure marks on the backs of the sheets are pale and uninked. A second depth of crossing arches meets four separately planted crawling feet.",
+    "views": {
+      "study": "af05a387ffdf10fc834a49891354ec53f325d521f83efc3692cb000eefed8389",
+      "side": "94220544ed6b59e6598739aa3eaf8545851ea947c07eb27c35331955a1d128c8",
+      "rear": "fd6ff23f4c8710d9e4adc98f6dbb4adc250783ad3f9c864aa4e8594881a64581",
+      "combat": "c7924613f8288b91e61d2e400982b0f16f8a54275d2d3146456a49f41013cd19"
+    },
+    "sheetSha256": "2d5fffccdcbf1e57aff15b73164f1ed69ddc7d1e3c3d8de5248a1a4b10f611cb"
+  },
+  "cast/ilar_rook_unhoused_shadow": {
+    "sha256": "105f2188f5ae845a2199fc9b777fa4d9b0ebb514fb6eb7eaee839bb8c8d1b51a",
+    "portrait": "assets/characters/npcs/charnel-households/ilar-rook-unhoused-shadow-v1.png",
+    "portraitSha256": "ad56fbfb2749dc74d9895f23169dcba13560360d3f2dc7207fcecf105eb1852d",
+    "silhouette": "The archived charcoal figure retains its extreme thinness and single convex tenancy seal. Eight long fingers spread independently as he releases the threshold.",
+    "rear": "The doorway is a separate plane behind the body. Its angled lintel and unequal jambs now carry a fine bronze sill that strikes the ground.",
+    "views": {
+      "study": "ae2d54abe1f56097502bd2bd25715920a1ba0ff268fbe8106421a63dcdac5097",
+      "side": "f308bfbe1b4bdc4f7e7f3c0bbf10e1961781e2bf109ae43862df6508d9ea1b92",
+      "rear": "e14ecef011183d920b2b4e6e8720beca777cb1ddba241a2b8d66e59c8bbb0f19",
+      "combat": "bfe17a3d9997bfd7da3b341e9911e02bcab327f32000064a605be38514838c8f"
+    },
+    "sheetSha256": "2646fc9ed8347aa6f33ba4c1dee49d02f2eb654105e89bbb34caaeddd6bf4bd4"
+  },
+  "cast/davren_holt_widower_of_unrecorded_wife": {
+    "sha256": "c07512e4cf64ef17da84f046f15513db77086af9ca3f8637763a23782bbb29c1",
+    "portrait": "site/model-catalog/portraits/cast-davren_holt_widower_of_unrecorded_wife.webp",
+    "portraitSha256": "4c626efd476614ed3d75f93ca1fd85447a30a28b1e997e76b45c7db56ff38aaf",
+    "silhouette": "An older working man in frayed linen, a single loose sleeve sewn diagonally across his ribs. His fingers part and close around the absence beside his ring.",
+    "rear": "The sleeve seam continues around the back over unbroken drape. The belt end, patches, parted fingertips and heels remain readable from the reverse.",
+    "views": {
+      "study": "66c608dd0334aa1b52bab5b00cf06afa2c19d4ab071ffe69f6a48df4964fdf1e",
+      "side": "c9a0370f05ad6f5b2a94c5cad1fdba79ed0ecc243af4297e75113e012aace567",
+      "rear": "b57150ea7308a10271bd12775d59ff77753d1b8ad8ebc02f4f7605a3132c373d",
+      "combat": "40c49619f54eaf1dc8d2976e25e72ebb232cffdac40627dd170a574ba59a84f6"
+    },
+    "sheetSha256": "387c20d8dc043c07b6fb06d14980309b7715f69076f037ce0dffb57341bb2018"
+  },
+  "cast/mara_quoin_counter_deed": {
+    "sha256": "e414853fe64746090ef584aeac8ca1aa8e39bd497378bb450b29f835c88585b7",
+    "portrait": "assets/characters/npcs/remaining-hands/mara-quoin-counter-deed-v1.png",
+    "portraitSha256": "dccf62567d360f864daf8cd2f323eb1870281ecd06bacafac4d18135c9b503a1",
+    "silhouette": "Mara tests the old hinges at each knuckle before opening her palm. Separate thumbs turn against the pins. The high collar shelters a folded scarf under her jaw.",
+    "rear": "A single continuous seam joins the two tails of the patched coat above scuffed boots. Strands gather into a low knot at the neck.",
+    "views": {
+      "study": "7c4494f2b623f3be0d155d89c0e1f86a1814d5feedb170859f86eefa1353aa96",
+      "side": "ce239970238a09cdeca394a4c5053b8a8807721b760b9a9fdaa15f58244e087b",
+      "rear": "c8062c971f4e608412d37a718915b7bedf7360552712b8cefa9e5d78e838d97c",
+      "combat": "663d7a5e315a2fd35e915f45861b144034a1c49f0468765364c44f3691c669d9"
+    },
+    "sheetSha256": "e5cc3de9bf39c828f9a07cb2ae3a3b06acdb71df4b6ca710d039c87865c3f78a"
+  },
+  "cast/jorem_mortality_bearer": {
+    "sha256": "5c51ce6c9d7f636a37d3f959fdbef90e81838508abc4186d5377dc7fc3e12d06",
+    "portrait": "assets/characters/npcs/remaining-hands/jorem-mortality-bearer-v1.png",
+    "portraitSha256": "20a859c30de5ea562ebb8e005bd64ddbe3f29bf367712f7da979e685c42f0015",
+    "silhouette": "A hollow-eyed steward in a patched black frock coat balances a third, unfastened shackle on his palm. One jaw closes as he lunges. In victory he counts four pulse beats, then offers his resignation.",
+    "rear": "A split storm vent opens over repaired trousers and laced boots. Blackened brass collar and matching wrist iron, cross-stitched elbow patches, satchel flap and buckles catch the light as he bows.",
+    "views": {
+      "study": "c235edef69ea5a5f074081fc7a486109341b2ef9bbe9189d6dd6e2c0e32685d1",
+      "side": "26c5683764f90f37ade5009ffe4d390255b61d67006a4442ec64733c3aeacc43",
+      "rear": "b6756fe1d4521d91c7f0af7e623ad9793ea54a2be96bc53a1de4152af6478d96",
+      "combat": "7a951127ddc4113bf737bd180be3b1bff772f0806e341a4cce39f0ca08de7ef2"
+    },
+    "sheetSha256": "9b841d7432df62fac437e7c7bff4400cf4c0007e00f7094909c08d6d39d4c33a"
   }
 }

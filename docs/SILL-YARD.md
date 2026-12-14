@@ -3234,6 +3234,56 @@ A sow lifted the lintel on her shoulders. The key turned, and for the first time
 
 The shoulder pins rise before the litter runs. Sidestep the tusks as the last piglet clears the arch. Contact falls on frame 50 at 24 fps.
 
+## Names kept in trust
+
+### Mott Vane
+
+[Strike](animation/mott-vane.gif) · [Four views](../site/model-catalog/views/cast-mott_vane.webp) · [Face study](mott-vane-face.jpg)
+
+Mott shut his case on the last original deed. The copy on the table had already changed hands twice.
+
+Mott shifts his weight onto the back foot. Move past his empty hand as he swings the travelling case. Contact falls on frame 50 at 24 fps.
+
+### Wound-Scribe Keth
+
+[Strike](animation/wound-scribe-keth.gif) · [Four views](../site/model-catalog/views/cast-wound_scribe_keth.webp) · [Face study](wound-scribe-keth-face.jpg)
+
+Keth could still read the oldest cut. A little later, when it had closed, the victor would be free to write his account.
+
+The margins turn one at a time. Slip behind the open page before both thorns reach forward. Contact falls on frame 49 at 24 fps.
+
+### Ilar Rook
+
+[Strike](animation/ilar-rook-unhoused-shadow.gif) · [Four views](../site/model-catalog/views/cast-ilar_rook_unhoused_shadow.webp) · [Face study](ilar-rook-unhoused-shadow-face.jpg)
+
+Ilar stepped out of Vespera’s second shadow to count the refugees. He counted himself last, with one foot still inside.
+
+Slip aside when the bronze seal rises from his chest. Contact falls on frame 51 at 24 fps.
+
+### Davren Holt
+
+[Strike](animation/davren-holt-widower-of-unrecorded-wife.gif) · [Four views](../site/model-catalog/views/cast-davren_holt_widower_of_unrecorded_wife.webp) · [Face study](davren-holt-widower-of-unrecorded-wife-face.jpg)
+
+The hospice offered Davren a night without grief. He asked who would remember his wife while he slept.
+
+Watch the wedding hand as he reaches for the empty sleeve. Contact falls on frame 50 at 24 fps.
+
+### Mara Quoin
+
+[Strike](animation/mara-quoin-counter-deed.gif) · [Four views](../site/model-catalog/views/cast-mara_quoin_counter_deed.webp) · [Face study](mara-quoin-counter-deed-face.jpg)
+
+The deed named Mara. She fitted a new lock before the clerk arrived and gave every tenant a key.
+
+Mara turns the hinges of her glove. Step past the light that slips through her fingers. Contact falls on frame 48 at 24 fps.
+
+### Jorem Mortality-Bearer
+
+[Strike](animation/jorem-mortality-bearer.gif) · [Four views](../site/model-catalog/views/cast-jorem_mortality_bearer.webp) · [Face study](jorem-mortality-bearer-face.jpg)
+
+Jorem wrote out a letter of resignation on his first day. He left the date blank and made the next bearer a copy.
+
+He raises the cuff. Pass his empty hand before the jaws snap shut. Contact falls on frame 60 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

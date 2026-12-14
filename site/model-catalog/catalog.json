@@ -1,5 +1,5 @@
 {
-  "revision": "288734900e4e5440d69dafb3b822856192af8e23",
+  "revision": "584141a7e0eb79d9d2bc94e4721550f5622cb490",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -497,14 +497,14 @@
       }
     },
     "cast/mott_vane": {
-      "model": "work/actor-drafts/cast/mott_vane/landmark-distal-torso-inset-rig.glb",
-      "sha256": "6b26a0cd1a2cd1b3f883686de1bcee9a41152c89149af8e5ec2824797d778e73",
-      "bytes": 3263832,
+      "model": "work/actor-drafts/cast/mott_vane/courtyard/model.glb",
+      "sha256": "8de1b82b0cd19201e7cc269176bf83a0b0920544766562bb26a7441d6ed4f8f3",
+      "bytes": 3999252,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "584141a7e0eb79d9d2bc94e4721550f5622cb490",
+        "timestamp": 1797229620
       }
     },
     "cast/ilse_crow": {
@@ -618,14 +618,14 @@
       }
     },
     "cast/wound_scribe_keth": {
-      "model": "work/actor-drafts/cast/wound_scribe_keth/wound-scribe-keth-authored.glb",
-      "sha256": "e9d58cb688acb54b6a710f099641d2f5b52079d4e387f3ad03c81cd4373132b8",
-      "bytes": 10261588,
+      "model": "work/actor-drafts/cast/wound_scribe_keth/courtyard/model.glb",
+      "sha256": "d319a7a71e66c3829e32b185b4ca30cb88889f4f1118009fae3368c8b3b7563c",
+      "bytes": 10971292,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796956375,
-        "commit": "8b7d377124f22610ab6595fa24594ca120a3972d"
+        "commit": "584141a7e0eb79d9d2bc94e4721550f5622cb490",
+        "timestamp": 1797229620
       }
     },
     "cast/maw_behind_mercy": {
@@ -695,14 +695,14 @@
       }
     },
     "cast/ilar_rook_unhoused_shadow": {
-      "model": "work/actor-drafts/cast/ilar_rook_unhoused_shadow/ilar-rook-unhoused-shadow-authored.glb",
-      "sha256": "497325c1d48e70603a20141f89658f827c7542f9fcec0e425a65235087db8504",
-      "bytes": 3853524,
+      "model": "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/model.glb",
+      "sha256": "105f2188f5ae845a2199fc9b777fa4d9b0ebb514fb6eb7eaee839bb8c8d1b51a",
+      "bytes": 4179556,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955848,
-        "commit": "35a69bff3c18517cca870a3a617fdc77f8dab588"
+        "commit": "584141a7e0eb79d9d2bc94e4721550f5622cb490",
+        "timestamp": 1797229620
       }
     },
     "cast/oren_lusk_last_calendarer": {
@@ -788,14 +788,14 @@
       "candidatePortrait": true
     },
     "cast/davren_holt_widower_of_unrecorded_wife": {
-      "model": "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/landmark-distal-torso-inset-rig.glb",
-      "sha256": "1313195b3d97e3c96133613cb344622818d216bd7b7ecc3396839b48f687eb69",
-      "bytes": 3419500,
+      "model": "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/model.glb",
+      "sha256": "c07512e4cf64ef17da84f046f15513db77086af9ca3f8637763a23782bbb29c1",
+      "bytes": 9520108,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "584141a7e0eb79d9d2bc94e4721550f5622cb490",
+        "timestamp": 1797229620
       },
       "candidatePortrait": true
     },
@@ -836,14 +836,14 @@
       "candidatePortrait": true
     },
     "cast/mara_quoin_counter_deed": {
-      "model": "work/actor-drafts/cast/mara_quoin_counter_deed/landmark-torso-inset-rig.glb",
-      "sha256": "071fc88e3ce01ec031d57493df0a82f9ace6119da20ee8cea974345acac0217b",
-      "bytes": 3546956,
+      "model": "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/model.glb",
+      "sha256": "e414853fe64746090ef584aeac8ca1aa8e39bd497378bb450b29f835c88585b7",
+      "bytes": 11006984,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "584141a7e0eb79d9d2bc94e4721550f5622cb490",
+        "timestamp": 1797229620
       }
     },
     "cast/kessa_pale_absence_clerk": {
@@ -948,14 +948,14 @@
       "candidatePortrait": true
     },
     "cast/jorem_mortality_bearer": {
-      "model": "work/actor-drafts/cast/jorem_mortality_bearer/landmark-distal-torso-inset-rig.glb",
-      "sha256": "327e2b49b98e11e0a02b0ddefcc938d32a2d67cc60393b2e78110d363703a4ae",
-      "bytes": 2983356,
+      "model": "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/model.glb",
+      "sha256": "5c51ce6c9d7f636a37d3f959fdbef90e81838508abc4186d5377dc7fc3e12d06",
+      "bytes": 7922552,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "584141a7e0eb79d9d2bc94e4721550f5622cb490",
+        "timestamp": 1797229620
       }
     },
     "cast/della_quorum_unseated_cost": {

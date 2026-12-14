@@ -4014,6 +4014,17 @@
       "Yield": 50
     }
   },
+  "c07512e4cf64ef17da84f046f15513db77086af9ca3f8637763a23782bbb29c1": {
+    "key": "cast/davren_holt_widower_of_unrecorded_wife",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "0ef2409772edd115bc269d77d4db8c49045d38a9d43aef1a9e78b5824d3cb611": {
     "key": "cast/deacon_halix_bell_of_noon",
     "frames": {
@@ -4520,6 +4531,17 @@
       "Yield": 52
     }
   },
+  "105f2188f5ae845a2199fc9b777fa4d9b0ebb514fb6eb7eaee839bb8c8d1b51a": {
+    "key": "cast/ilar_rook_unhoused_shadow",
+    "frames": {
+      "Idle": 121,
+      "Move": 49,
+      "Attack": 92,
+      "Hit": 33,
+      "Victory": 112,
+      "Yield": 97
+    }
+  },
   "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43": {
     "key": "cast/illa_rung",
     "frames": {
@@ -4705,6 +4727,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 50
+    }
+  },
+  "5c51ce6c9d7f636a37d3f959fdbef90e81838508abc4186d5377dc7fc3e12d06": {
+    "key": "cast/jorem_mortality_bearer",
+    "frames": {
+      "Idle": 126,
+      "Move": 44,
+      "Attack": 106,
+      "Hit": 29,
+      "Victory": 159,
+      "Yield": 89
     }
   },
   "2b882a6595f339f796e9ab9239087f654e7062599237999e26293cc915f9a25e": {
@@ -4927,6 +4960,17 @@
       "Yield": 62
     }
   },
+  "e414853fe64746090ef584aeac8ca1aa8e39bd497378bb450b29f835c88585b7": {
+    "key": "cast/mara_quoin_counter_deed",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "03c560c9d94407496d1777dfc0a8f33c83c56502d5acb9d893f25ba4dfbc6cdc": {
     "key": "cast/mara_wick",
     "frames": {
@@ -5145,6 +5189,17 @@
       "Hit": 30,
       "Victory": 114,
       "Yield": 90
+    }
+  },
+  "8de1b82b0cd19201e7cc269176bf83a0b0920544766562bb26a7441d6ed4f8f3": {
+    "key": "cast/mott_vane",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "3ed4bfaf01f54891e3c4fd867ef2d1f2c1a8236b31cbb3dd357d567931f49ef6": {
@@ -6278,6 +6333,17 @@
       "Hit": 20,
       "Victory": 86,
       "Yield": 65
+    }
+  },
+  "d319a7a71e66c3829e32b185b4ca30cb88889f4f1118009fae3368c8b3b7563c": {
+    "key": "cast/wound_scribe_keth",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "997f3ec20ad40cc7142f1be61828bf30b60a374eb6f539257ebbc422af451997": {

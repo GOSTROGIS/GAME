@@ -1434,6 +1434,42 @@ export const legacyProfiles={
     move:[50,1.69,0,2.072,'Orris lifts the vial to his eye. Slip past the bottle as the ash leaves the dish.',.84],
     recovery:1.06
   },
+  mott_vane:{
+    group:'cast',name:'Mott Vane',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:2,focus:1},
+    move:[50,1.89,0,2.004,'Mott shifts his weight onto the back foot. Move past his empty hand as he swings the travelling case.',.88],
+    recovery:1.08
+  },
+  wound_scribe_keth:{
+    group:'cast',name:'Wound-Scribe Keth',region:'Dunmire',
+    opponentTraining:{vigor:2,endurance:1,dexterity:3,resolve:1,focus:3},
+    move:[49,1.377,0,1.844,'The margins turn one at a time. Slip behind the open page before both thorns reach forward.',.58],
+    recovery:1.23
+  },
+  ilar_rook_unhoused_shadow:{
+    group:'cast',name:'Ilar Rook',region:'Dunmire',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[51,2.619,0,2.133,'Slip aside when the bronze seal rises from his chest.',{radius:.427,engage:2.192}],
+    recovery:1.23
+  },
+  davren_holt_widower_of_unrecorded_wife:{
+    group:'cast',name:'Davren Holt',region:'Hearthmere',
+    opponentTraining:{vigor:3,endurance:1,strength:1,dexterity:1,resolve:3,focus:1},
+    move:[50,1.418,0,2.037,'Watch the wedding hand as he reaches for the empty sleeve.',.411],
+    recovery:1.23
+  },
+  mara_quoin_counter_deed:{
+    group:'cast',name:'Mara Quoin',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[48,2.37,0,1.941,'Mara turns the hinges of her glove. Step past the light that slips through her fingers.',.48],
+    recovery:1.09
+  },
+  jorem_mortality_bearer:{
+    group:'cast',name:'Jorem Mortality-Bearer',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:1,resolve:3,focus:1},
+    move:[60,1.967,0,2.117,'He raises the cuff. Pass his empty hand before the jaws snap shut.',{radius:0.623,engage:1.344,centers:[[-0.196,1.344]]}],
+    recovery:1.638
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

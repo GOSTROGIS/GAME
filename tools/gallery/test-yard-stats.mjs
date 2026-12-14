@@ -384,7 +384,13 @@ test('all 344 original P0 and P1 sculpts have reviewed replacements in the Yard'
   const grade=field('Original grade'),status=field('Sculpt review'),yard=field('Yard');
   const critical=lines.filter(row=>row[grade]==='P0');
   assert.equal(critical.length,170);
-  const cast=lines.filter(row=>row[0].startsWith('cast/') && row[grade]==='P1');
+  const castRows=lines.filter(row=>row[0].startsWith('cast/'));
+  assert.equal(castRows.length,262);
+  for(const row of castRows){
+    assert.equal(row[yard],'Yes',row[0]);
+    assert.notEqual(row[status],'Open',row[0]);
+  }
+  const cast=castRows.filter(row=>row[grade]==='P1');
   assert.equal(cast.length,68);
   const priority=lines.filter(row=>row[grade]==='P1');
   assert.equal(priority.length,174);
@@ -794,6 +800,17 @@ test('the last seven replacements come from the coast and inland crossings',()=>
   assert.equal(battleStats('lintel_sow').anatomy.form,'boar');
   assert(hasBeastVariants('bestiary/lintel_sow'));
   assert.deepEqual(disciplines('lintel_sow'),['melee']);
+});
+
+test('the six remaining witnesses keep the same growth rules across their different callings',()=>{
+  const ids=['mott_vane', 'wound_scribe_keth', 'ilar_rook_unhoused_shadow', 'davren_holt_widower_of_unrecorded_wife', 'mara_quoin_counter_deed', 'jorem_mortality_bearer'];
+  const regions=['Hollow Abbey', 'Dunmire', 'Dunmire', 'Hearthmere', 'Hearthmere', 'Hearthmere'];
+  for(const [i,id] of ids.entries()){
+    assert.equal(legacyProfiles[id].name,id==='mott_vane'?'Mott Vane':EXPANSION_CHARACTERS.find(person=>person.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,regions[i]);
+  }
+  checkOpponentPresets(ids);
 });
 
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{

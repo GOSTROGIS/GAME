@@ -1785,3 +1785,25 @@ Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast
 * [Counterpoise Frog](../../../docs/animation/counterpoise-frog.gif) · `counterpoisefrog.py` · Contact falls on frame 48 at 24 fps.
 * [Marrow Mouse](../../../docs/animation/marrow-mouse.gif) · `marrowmouse.py` · Contact falls on frame 55 at 24 fps.
 * [Lintel Sow](../../../docs/animation/lintel-sow.gif) · `lintelsow.py` · Contact falls on frame 50 at 24 fps.
+
+### Names kept in trust
+
+Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+
+* [Mott Vane](../../../docs/animation/mott-vane.gif) · `mottvane.py` · Contact falls on frame 50 at 24 fps.
+* [Wound-Scribe Keth](../../../docs/animation/wound-scribe-keth.gif) · `woundscribeketh.py` · Contact falls on frame 49 at 24 fps.
+* [Ilar Rook](../../../docs/animation/ilar-rook-unhoused-shadow.gif) · `ilarrook.py` · Contact falls on frame 51 at 24 fps.
+* [Davren Holt](../../../docs/animation/davren-holt-widower-of-unrecorded-wife.gif) · `davrenholt.py` · Contact falls on frame 50 at 24 fps.
+* [Mara Quoin](../../../docs/animation/mara-quoin-counter-deed.gif) · `maraquoin.py` · Contact falls on frame 48 at 24 fps.
+* [Jorem Mortality-Bearer](../../../docs/animation/jorem-mortality-bearer.gif) · `joremmortality.py` · Contact falls on frame 60 at 24 fps.
+
+### Restoring Mott and Ilar
+
+Mott Vane and Ilar Rook retain parts of their original rigs. Use the models from archive commit `28bf54a041f7daa2223973e466582b076bcd4e12` as the first input. These Git LFS pointers are relative to the archive checkout.
+
+| Recipe | Original archive path | SHA-256 of the model |
+|---|---|---|
+| `mottvane.py` | `actor-production/work/actor-drafts/cast/mott_vane/landmark-distal-torso-inset-rig.glb` | `6b26a0cd1a2cd1b3f883686de1bcee9a41152c89149af8e5ec2824797d778e73` |
+| `ilarrook.py` | `actor-production/work/actor-drafts/cast/ilar_rook_unhoused_shadow/ilar-rook-unhoused-shadow-authored.glb` | `497325c1d48e70603a20141f89658f827c7542f9fcec0e425a65235087db8504` |
+
+In a separate archive checkout at that commit, run `git lfs pull` with `--include` set to the original archive path. Verify the downloaded bytes against the table. Pass that file as `ORIGINAL.glb` in the command at the top of the recipe and save the result to a separate output directory.
