@@ -1,0 +1,13 @@
+{
+  "sha256": "b6cb40a8c152775837364cec62d4e563b4d5d93bd3f1837a1ece873eff9c26b4",
+  "portrait": "assets/characters/npcs/remaining-hands/oren-lusk-last-calendarer-v1.png",
+  "portraitSha256": "2b9d9acd89f9a2781d3ca099ca097fa601098b59ca6cbd3b31a2b991988715e8",
+  "silhouette": "Oren’s three calendars hang one below another over a staggered mantle of seed paper. His silver beard, hooked nose and deep-set eyes turn down to study the erased faces in the middle dial.",
+  "rear": "A seam of overlapping seed-paper leaves falls from the felt scarf. Ragged edges show the leather undercoat and rolled calendars tucked in the pouch.",
+  "views": {
+    "study": "e9708b024818c2cb7c2d459d45a06480a631350f503513209d641e01dad56df7",
+    "side": "95b594d9ed48b3521c7278b97fb12c1b7f4ca478644a9d1cdf7264cc08ceb9e4",
+    "rear": "b841892f5cd3ff76f47bb55dc672537f138f6bffa28eea1a1b82cbccbbbe2ec1",
+    "combat": "99712f47206a53693d23616fc6791132ed73c60ee0bcf01d08edefe1d66855dc"
+  }
+}

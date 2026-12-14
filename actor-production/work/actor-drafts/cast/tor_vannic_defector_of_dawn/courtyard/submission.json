@@ -1,0 +1,13 @@
+{
+  "sha256": "efca43db6227cc76dec8c97ca017273e83db260c0686a6f5b6ff8eead3403117",
+  "portrait": "assets/characters/npcs/remaining-hands/tor-vannic-defector-of-dawn-v1.png",
+  "portraitSha256": "a10fc2c3f402049437163eb6ce71713523f13d0f366da0973341eedf2b1d4da0",
+  "silhouette": "A dawn-lit right eye peers from a lined face with a dark beard and early silver. One curled fist holds a short spanner, its open jaw hanging clear of the scorched hem.",
+  "rear": "Crossed straps support the two axles of the dismantled halo. Three pinned, metal-edged sections turn on each side. The shutters open as Tor tests his switch.",
+  "views": {
+    "study": "b9c5d9911f3f5e631af33edbdedbe6b1cd5a6f00377436ac7a3473688866521e",
+    "side": "7b7b8bd25afc91648254f5f71221668ac8a719dd621059d714b5e3fb838105df",
+    "rear": "3d504b462808c3dc32d1021bac3011f6c246eace69b7fc37082b50e82a375324",
+    "combat": "bf536ec2881097a121c4ad1cc6a05bdf378c51865ab30fb77e6b8571bd722868"
+  }
+}
