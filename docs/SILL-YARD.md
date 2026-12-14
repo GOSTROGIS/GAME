@@ -4568,6 +4568,56 @@ Pella lifted six impressions from the ash on strips of damp linen. She pinned th
 
 She counts six marks in the ash. Circle outside the piston as her sieve turns over. Contact falls on frame 76 at 24 fps.
 
+## The road back
+
+### Numa Stile
+
+[Strike](animation/numa-stile.gif) · [Four views](../site/model-catalog/views/register-numa_stile.webp) · [Face study](numa-stile-face.jpg)
+
+Numa found a passenger sitting behind her desk. He handed her a receipt for the chair and asked how much freight she meant to charge for the view.
+
+When the ruby lens drops, sidestep the swinging plumb line. Contact falls on frame 48 at 24 fps.
+
+### Tolla Rusk
+
+[Strike](animation/tolla-rusk.gif) · [Four views](../site/model-catalog/views/register-tolla_rusk.webp) · [Face study](tolla-rusk-face.jpg)
+
+Tolla planted parsley around the hot graves and led her flock uphill. At the first frost she could see a green path stretching all the way to the kiln.
+
+The small bell swings inside the horn. Dodge as she levels the crook. Contact falls on frame 49 at 24 fps.
+
+### Janna Gooden
+
+[Strike](animation/janna-gooden.gif) · [Four views](../site/model-catalog/views/register-janna_gooden.webp) · [Face study](janna-gooden-face.jpg)
+
+Janna painted an arrow on the inside of the gate just before it closed. The watchman was still trying to turn the sign around when she slipped through.
+
+Cross the arrow before the brush sweeps back. Contacts fall on frames 39 and 61 at 24 fps.
+
+### Lewin Spall
+
+[Strike](animation/lewin-spall.gif) · [Four views](../site/model-catalog/views/register-lewin_spall.webp) · [Face study](lewin-spall-face.jpg)
+
+Lewin tapped his long teeth against the wheel as it turned. On every tenth click he slid a loaf down the chute to the waiting hands below.
+
+The tally skips a tooth as the flour falls. Contact falls on frame 50 at 24 fps.
+
+### Merrick Gull
+
+[Strike](animation/merrick-gull.gif) · [Four views](../site/model-catalog/views/register-merrick_gull.webp) · [Face study](merrick-gull-face.jpg)
+
+Merrick whistled the forbidden note into his scarf and held out a crust. The rook took it, flew to the Abbey roof and taught the rest of the flock.
+
+The rook lifts its head. Move aside before Merrick sounds the forbidden note. Contact falls on frame 48 at 24 fps.
+
+### Osa Kemp
+
+[Strike](animation/osa-kemp.gif) · [Four views](../site/model-catalog/views/register-osa_kemp.webp) · [Face study](osa-kemp-face.jpg)
+
+Osa marked each bend of the river in chalk along the sill. By morning the old leech had laid out a new course in little white teeth.
+
+The leech rears up first. Slip toward the jars when the rushes swing over her head. Contact falls on frame 72 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

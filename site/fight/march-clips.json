@@ -7809,6 +7809,17 @@
       "Yield": 69
     }
   },
+  "fe1e730b98372ec453a03731cbcad9434e01a4883148fd417fa6b1d850ca6cab": {
+    "key": "register/janna_gooden",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 102,
+      "Hit": 28,
+      "Victory": 119,
+      "Yield": 108
+    }
+  },
   "eba91a68a898cf1602abe3593eb6f0a246bd1c1c9d1136a22f7b357f519f6ee9": {
     "key": "register/jannic_bore",
     "frames": {
@@ -7928,6 +7939,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "6aec9747ab6a1176dbe19c238123ca8b615cfa77ec6fdf3585eeb9be533155cc": {
+    "key": "register/lewin_spall",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "381738f681d5b991f0d07545c4d0e67949371c858e0ea4eef250600e82e4d65e": {
@@ -8071,6 +8093,17 @@
       "Hit": 20,
       "Victory": 72,
       "Yield": 60
+    }
+  },
+  "ab80bf61512ea2a63c96701d4dc17c333023168af8e5836c51681c172ccb30c9": {
+    "key": "register/merrick_gull",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "b53f4c8b43bbe42316cad6624937f952a370494594a7ede5786be366fe1c5a84": {
@@ -8227,6 +8260,17 @@
       "Yield": 74
     }
   },
+  "382517ed7db9cbd428a9fcbf326db33288d7d77bf2806f94bf22f6ee2f2b905a": {
+    "key": "register/numa_stile",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "f3c029892b36b6bdc407e1c04d12eaceb1a09808f7ddc412d588155bdf45c316": {
     "key": "register/nyx_vey",
     "frames": {
@@ -8346,6 +8390,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "4c46928888d733e48af171559d7371cd25cf679877bcc02fcfe3a64b5853e439": {
+    "key": "register/osa_kemp",
+    "frames": {
+      "Idle": 189,
+      "Move": 57,
+      "Attack": 128,
+      "Hit": 36,
+      "Victory": 223,
+      "Yield": 125
     }
   },
   "e76adec33ea57993438be8511d92cb33e7cd99ec4e87412f1f2cdc8481b153ee": {
@@ -8874,6 +8929,17 @@
       "Hit": 24,
       "Victory": 96,
       "Yield": 76
+    }
+  },
+  "392c13a81aea9e81aad330462d1dcc4465ba58dda5e40c892643f9eb25e8d5b3": {
+    "key": "register/tolla_rusk",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "c8c9935cfbd8e1b5f4a6b808993c03b0eb7716aa194636c0a6404316881d9d6e": {

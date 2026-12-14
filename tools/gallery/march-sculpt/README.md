@@ -2161,3 +2161,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Adra Pinch](../../../docs/animation/adra-pinch.gif) · `adrapinch.py` · Contact falls on frame 50 at 24 fps.
 * [Yorn Brisk](../../../docs/animation/yorn-brisk.gif) · `yornbrisk.py` · Contact falls on frame 48 at 24 fps.
 * [Pella Lusk](../../../docs/animation/pella-lusk.gif) · `pellalusk.py` · Contact falls on frame 76 at 24 fps.
+
+### The road back
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-road-back). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Numa Stile](../../../docs/animation/numa-stile.gif) · `numastile.py` · Contact falls on frame 48 at 24 fps.
+* [Tolla Rusk](../../../docs/animation/tolla-rusk.gif) · `tollarusk.py` · Contact falls on frame 49 at 24 fps.
+* [Janna Gooden](../../../docs/animation/janna-gooden.gif) · `jannagooden.py` · Contacts fall on frames 39 and 61 at 24 fps.
+* [Lewin Spall](../../../docs/animation/lewin-spall.gif) · `lewinspall.py` · Contact falls on frame 50 at 24 fps.
+* [Merrick Gull](../../../docs/animation/merrick-gull.gif) · `merrickgull.py` · Contact falls on frame 48 at 24 fps.
+* [Osa Kemp](../../../docs/animation/osa-kemp.gif) · `osakemp.py` · Contact falls on frame 72 at 24 fps.

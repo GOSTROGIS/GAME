@@ -58,6 +58,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  janna_gooden:{Head:[.0051,.1444,.1505]},
   yevra_glass:{Head:[-.0146,.1534,.4357]},
   asta_splice:{Head:[.1242,.345,.3694]},
   yorn_brisk:{Head:[-.0092,.3807,.1835],Forearm1:[.0126,.1436,-.0496]},

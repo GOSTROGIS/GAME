@@ -8594,5 +8594,89 @@
       "combat": "163979b31bbcc245da188da93d975d1504227d5bf78ca1a3112179ce2b5e9fdc"
     },
     "sheetSha256": "a8c274190df64a488d7be7e6954f6a2dc295355acee85f0f5a92afd9bb7c82c8"
+  },
+  "register/numa_stile": {
+    "sha256": "382517ed7db9cbd428a9fcbf326db33288d7d77bf2806f94bf22f6ee2f2b905a",
+    "portrait": "site/factions/chain_divers/numa_stile.png",
+    "portraitSha256": "5e9cfd0bff7ab39eca5cf53bcb5687ddcd804bba0fd6db8ce730e16de881d119",
+    "silhouette": "A ruby lens covers the assessor’s clouded eye. Four cabin tags dangle opposite a swinging brass plumb line.",
+    "rear": "Combed pewter waves meet a knot at her nape. A reclaimed diving helmet rides above the barnacles on her yellow duster.",
+    "views": {
+      "study": "421d5d26a99170a9c6d3028a2f2fa7333f2fe1397d097c379600c7277e1b3b2b",
+      "side": "695a82332c623b71de52e400ec287aa0d76e635854cf4a39672864db7c45df08",
+      "rear": "de8a6d09cf2d2106f51a9fdf13d8ab27c9065a022aa29bf60e67210c321baac2",
+      "combat": "6aaa10fc0bd23935b33d45f388c2c2ffd92086442dcfe8e3b43a4f5e7b27c46d"
+    },
+    "sheetSha256": "82d8c7398149e2d40806df2771b2ebcd75ce6a03963c0e5596fae444a6026da0"
+  },
+  "register/tolla_rusk": {
+    "sha256": "392c13a81aea9e81aad330462d1dcc4465ba58dda5e40c892643f9eb25e8d5b3",
+    "portrait": "site/factions/cinder_vigil/tolla_rusk.png",
+    "portraitSha256": "bb070368913215fd78d431e3a46e1f181c81a97c1f407ccac49a2b9d2df6c868",
+    "silhouette": "Soot circles over both brows beneath a mourning cap. Bent ram horn with its own suspended bell and a bundle of curled parsley fronds.",
+    "rear": "Two drapes of crepe fall behind a woven plaid, bells and two cloven hooves. Ember motes pick out the burnt hem and cuffs.",
+    "views": {
+      "study": "a585df793f8bc265e8dd82a514091a814f4ff26af50320e9af7b913bb30acbf7",
+      "side": "ce8549e0bdd812e5dedf92a8100d7326ed36976f93652b74a738ea0a0891ee37",
+      "rear": "65a0c236eceae9dbca71fa0c6327e292f17bc34d53cf552b63abc971b24ea345",
+      "combat": "2fbc1f633d2b1ea90b432d4d3aaab5961bd664b68d3d6730dadca5f14f4928c2"
+    },
+    "sheetSha256": "8559f8a9a30229792e8962d76c09b0c5bff8455af909e2578110370fd80dd81f"
+  },
+  "register/janna_gooden": {
+    "sha256": "fe1e730b98372ec453a03731cbcad9434e01a4883148fd417fa6b1d850ca6cab",
+    "portrait": "site/factions/noon_exiles/janna_gooden.png",
+    "portraitSha256": "46d9aabbc8d5a45c08fc3f5a560a259d38d6da2b0de920b4942ef5ddba79596c",
+    "silhouette": "Five painted fingertips, a split reed hat and a long brush frame the silhouette of a wandering shadow. A pigment pot hangs at her hip.",
+    "rear": "A rough timber arrow sign rests against the golden cape above a long blue dress.",
+    "views": {
+      "study": "541b21859c0b71af69864f1b6c056ffa3b06e5c0d4d02f94be6135bc45b90fe1",
+      "side": "6f4a644887c32e865bedfafd3ff8a9f5c5640bbdbfbedbd2e22a7721ff055205",
+      "rear": "3b78018178065a883a5f5659d077c6bbcb8e552275401563906ba0175764ed10",
+      "combat": "bef8fc3f8249ff8d502822e73a71b5c821bbbb152b968e0a6d872ecd14e64e4b"
+    },
+    "sheetSha256": "983f1f1e2b18e9c7642acbce1fd209c4fee56aa8d5111a966c3c74a417425688"
+  },
+  "register/lewin_spall": {
+    "sha256": "6aec9747ab6a1176dbe19c238123ca8b615cfa77ec6fdf3585eeb9be533155cc",
+    "portrait": "site/factions/ember_ledger/lewin_spall.png",
+    "portraitSha256": "bf4249f13ceb7b50a970fcb86999ff22f17b6fafaf617ad23ce956b7535ec646",
+    "silhouette": "Long incisors below a drooping violet cap. A loaf hangs from the belt opposite a tally wheel with one tooth in ten filed away.",
+    "rear": "An iron-bound oak hopper spills white flour down one shoulder and floods the creases of the work apron.",
+    "views": {
+      "study": "114a4cf9302d55492e2ff5d3d99e2ba3d37708a8f716b58afec0315f9158e3f6",
+      "side": "6d64f0b872ed13fd504b29b1f4dde4d3440719fc16772bf573ed494ea8e78b61",
+      "rear": "440d4b2079da66f7e700afd9a7f9fab0824415dbd60b91f5c3af65bec6809999",
+      "combat": "41654f097bcbaf6bb1e2a8268e3e4c15f00a8dbecb03877d247ecc07e742e1d3"
+    },
+    "sheetSha256": "ae958d09961131d4018e9b1c04447472cedba629bd14015c1f2de80f240fc987"
+  },
+  "register/merrick_gull": {
+    "sha256": "ab80bf61512ea2a63c96701d4dc17c333023168af8e5836c51681c172ccb30c9",
+    "portrait": "site/factions/bell_wardens/merrick_gull.png",
+    "portraitSha256": "a79166d8014d94665136c069f39927735683f7345bc74c05c9044190af5d8893",
+    "silhouette": "A pointed chin and pursed lips emerge from a bright speckled scarf. The rook takes grain from Merrick’s glove.",
+    "rear": "Dark primary feathers spread beside the weathered leather cape. The long yellow tails fly over brass bells along the hem.",
+    "views": {
+      "study": "1d01a5f6f5ea99bb6d8138bdb7b1c010749adb59c699bc99a5ad8bc2aafa7d7e",
+      "side": "590950ec4fecd4f6f17c4806544be63a501cbdb26a875bc52b58ee8b4b0eb49b",
+      "rear": "dd0fbccfa3c83b44dcd275009023d1f4164dda31fdfd1b71404884a0028bc473",
+      "combat": "4f1aaf88af99da3b03f6e05e4b8ee99418389deeb6fa6d8a92d96dcdf60aa8ba"
+    },
+    "sheetSha256": "6d4b0d04e7717fbd3386c522e40c3385be357b37011222138d02d1813883e17e"
+  },
+  "register/osa_kemp": {
+    "sha256": "4c46928888d733e48af171559d7371cd25cf679877bcc02fcfe3a64b5853e439",
+    "portrait": "site/factions/reed_sisters/osa_kemp.png",
+    "portraitSha256": "3e082cadb6db653bd5dd1f1dc52b1d8e8ec2cf11efacf6af2d0c2d70177ec4a2",
+    "silhouette": "A tooth hangs from the black leech in Osa’s hand over a ring of pink scalloped scars. Two jars counterbalance the arch of a willow crook and its wet rushes.",
+    "rear": "A fish fastens the green veil over damp russet curls. Two curtains of coarse moss wool separate around the pleated apron above broad boots.",
+    "views": {
+      "study": "eb5a0dfc00e4f0806582aeccd232edc42fc497fa106632bc2efdec789460d75a",
+      "side": "ddeaf61928c8d3717f66ab6b525df958a9152f727266c5cfbe8c92de4035373a",
+      "rear": "71471852c9bff6151de3a9293861275cd0f74275776707f65c5bcf0a546a33a9",
+      "combat": "296f519ea4851bb8dd0724fa8f9131c328a6095c722115bd4ed8830a864fdf4a"
+    },
+    "sheetSha256": "a8fa0d6b1153e7294fa39fd3237475a755f2d825eae5d9917123a5534962da86"
   }
 }

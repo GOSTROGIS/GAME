@@ -1494,6 +1494,43 @@ export const legacyProfiles={
     move:[76,3.432,0,2.136,'She counts six marks in the ash. Circle outside the piston as her sieve turns over.',{radius:0.711,engage:2.721,centers:[[0.511,2.721]]}],
     recovery:1.527
   },
+  numa_stile:{
+    group:'register',catalog:'register',register:'chain_divers',name:'Numa Stile',region:'Anchor Field',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:2,focus:3},
+    move:[48,2.485,0,1.799,'When the ruby lens drops, sidestep the swinging plumb line.',.49],
+    recovery:1.32
+  },
+  tolla_rusk:{
+    group:'register',catalog:'register',register:'cinder_vigil',name:'Tolla Rusk',region:'Smothered Kiln',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:1,resolve:2},
+    move:[49,1.608,0,2.177,'The small bell swings inside the horn. Dodge as she levels the crook.',.58],
+    recovery:1.23
+  },
+  janna_gooden:{
+    group:'register',catalog:'register',register:'noon_exiles',name:'Janna Gooden',region:'White Meridian',
+    grazes:[[39,.41]],
+    opponentTraining:{endurance:1,strength:2,dexterity:3,resolve:1,focus:3},
+    move:[61,2.666,0,2.313,'Cross the arrow before the brush sweeps back.',{radius:0.533,engage:2.133,centers:[[-.327,2.133],[.327,2.133]]}],
+    recovery:1.411
+  },
+  lewin_spall:{
+    group:'register',catalog:'register',register:'ember_ledger',name:'Lewin Spall',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:4,resolve:1,focus:1},
+    move:[50,2.060,0,2.156,'The tally skips a tooth as the flour falls.',.411],
+    recovery:1.23
+  },
+  merrick_gull:{
+    group:'register',catalog:'register',register:'bell_wardens',name:'Merrick Gull',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:3,dexterity:2,resolve:3,focus:1},
+    move:[48,1.98,0,2.108,'The rook lifts its head. Move aside before Merrick sounds the forbidden note.',.46],
+    recovery:1.19
+  },
+  osa_kemp:{
+    group:'register',catalog:'register',register:'reed_sisters',name:'Osa Kemp',region:'Dunmire',
+    opponentTraining:{vigor:3,endurance:2,strength:1,dexterity:1,resolve:1,focus:2},
+    move:[72,3.307,0,2.130,'The leech rears up first. Slip toward the jars when the rushes swing over her head.',{radius:0.631,engage:2.676,centers:[[0.362,2.676]]}],
+    recovery:1.418
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['numa_stile', {
+    house: 'chain_divers',
+    alt: "Numa wears a red glass lens and a heavy brass diving helmet on her back. Four baggage tags hang opposite the plumb line.",
+  }],
+  ['tolla_rusk', {
+    house: 'cinder_vigil',
+    alt: "Soot rings mark Tolla Rusk’s brow. The veiled grave shepherd carries a horn crook, a bundle of fresh parsley and a scorched green coat.",
+  }],
+  ['janna_gooden', {
+    house: 'noon_exiles',
+    alt: "A shadow under the rush hat of Janna Gooden holds five bright red fingertips toward the sun. Her sign points away from the closed gate.",
+  }],
+  ['lewin_spall', {
+    house: 'ember_ledger',
+    alt: "Lewin Spall, a wiry miller with long teeth and a drooping violet cap, hugs a tally wheel. A loaf hangs from his belt.",
+  }],
+  ['merrick_gull', {
+    house: 'bell_wardens',
+    alt: "A crowned rook feeder whistles over his pointed chin and flying yellow scarf as the black bird eats from his glove.",
+  }],
+  ['osa_kemp', {
+    house: 'reed_sisters',
+    alt: "Osa Kemp raises a leech bearing a drowned tooth above the scalloped scars on her wrist. Two glass jars hang at her side.",
+  }],
   ['asta_splice', {
     house: 'black_signal',
     alt: "Asta stands on the salt with a black bouquet and a cyan crescent. A veil of charged filaments pours through her shoulders.",
