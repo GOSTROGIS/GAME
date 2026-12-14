@@ -1,0 +1,20 @@
+{
+  "sha256": "bcb31df04ec48f02a7af3edf4f53d167e27a8fae6b0ee2f94cbe108f5fadee86",
+  "joint": "Bell",
+  "bones": 5,
+  "meshes": 5,
+  "animationClips": 6,
+  "sampledVertices": 22286,
+  "movedVertices": 16562,
+  "peakTravelInModelDiagonals": 0.12756046488841258,
+  "changedPixels": 8224,
+  "modelPixels": 9342,
+  "stats": {
+    "Attack": 12980,
+    "Hit": 10968,
+    "Idle": 10995,
+    "Move": 11338,
+    "Victory": 11434,
+    "Yield": 11274
+  }
+}
