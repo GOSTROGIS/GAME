@@ -1,11 +1,34 @@
-# Actor production checkpoint
+# Working with the actor archive
 
-This branch stores local production snapshots for The Hollow March. The current playable game and Pages deployment use main. Drafts are organized under `work/actor-drafts/<group>/<canonical-id>/`. The roster and the production sequence, including the subsequent expansion to 50 families, are under `assets/3d/actors/`.
+[Current game](https://github.com/GOSTROGIS/GAME/tree/main) · [Playable Yard](https://gostrogis.github.io/GAME/fight/) · [Archive files](https://github.com/GOSTROGIS/GAME/tree/actor-production/actor-production) · [Release handoff](https://github.com/GOSTROGIS/GAME/blob/main/docs/ASTRA-HANDOFF.md)
 
-The files named `mesh.glb` are initial reconstructions. Textured, articulated and posed-review variants represent separate iterations. `outputs/` contains the selected review exports and reports. The Gloamfarer sleeve-separation experiment exposed gaps and has not replaced the selected rig. The Hush Monk's automatic solid-torso reconstruction was superseded by the open, authored design. No actor has passed full visual and combat acceptance.
+Use `main` for gameplay, Blender recipes, approved previews and the Pages deployment. The `actor-production` branch stores large files and their review evidence. Its older game sources and captured studio instructions describe the environment at acquisition. Follow the [current Blender guide](https://github.com/GOSTROGIS/GAME/blob/main/tools/gallery/march-sculpt/README.md) for new submissions.
 
-## Resume from a checkpoint
+## Find the version in a fight
 
-Check out the actor-production branch and hydrate `actor-production/**` using Git LFS. The manifest records SHA-256 and size for each captured artifact. To recover the original folder layout, place the snapshot's work and outputs folders under a common parent and put the game checkout at work/GAME. Portable Blender, the Python environments and downloadable inference weights live outside version control. The PC retains those tools in its existing work folder.
+From the root of the game checkout, run `node tools/assets/audit-yard.mjs --csv` to find a fighter's canonical ID and release status. For a downloaded model, look up its pinned URL and digest in the runtime registry. This example prints the values used for Pikeflower.
 
-Check live worker processes before restarting reconstruction or rendering. The reconstruction script skips finished mesh files. The render worker stores its selected source filename and timestamp with each set of views. Use the mobility JSON and side-by-side renders to decide whether a draft needs repair. File counts indicate production coverage, not acceptance.
+```sh
+node --input-type=module -e 'import { fighters } from "./site/fight/encounter.mjs"; const {url, sha256} = fighters.pikeflower; console.log(url, sha256)'
+```
+
+Use the revision from that URL to reproduce an earlier release. The latest archive can already contain candidates for the next one. Paths in `actor-production/manifest.json` are relative to the directory containing the manifest. Compare both the file length and SHA-256 after Git LFS hydration. An LFS pointer alone cannot be imported in Blender.
+
+## Inspect a catalog repair
+
+A repaired catalog actor keeps the original study alongside a `courtyard/` directory. For Pikeflower, start at `actor-production/work/actor-drafts/bestiary/pikeflower/courtyard/`. The submission contains the following evidence.
+
+| Files | Review |
+| --- | --- |
+| `model.glb`, `clips.json`, `webgl.json` | Inspect the exported animation and browser playback for two separate moving joints. |
+| `front.webp`, `side.webp`, `rear.webp`, `combat.webp` | Check face, silhouette, rear closures, contact pose and ground clearance. |
+| `review.json`, `submission.json` | Compare the original portrait, review notes and the hashes of the model and views. |
+
+## Publish in order
+
+1. Review the GLB and all its clips. Repeat the Blender and browser checks whenever the binary changes. Verify gear sockets or creature coats on the same export.
+2. For catalog repairs, run the Blender guide's `archive-action.py stage` step in a separate archive checkout. Review the manifest diff and commit the chosen directories and manifest together. Push the archive and verify the remote bytes.
+3. Run `archive-action.py integrate` against that published revision. Keep the archive checkout at that revision until integration finishes. Follow the guide for the Yard index, profile, contact frame, animation previews and gallery checks.
+4. Commit the game changes on `main`. Confirm both GitHub workflows, load the deployed duel and verify that the move connects. Record the revision, selected fighters and HP change.
+
+For historical reconstruction, keep the snapshot's `work` and `outputs` directories under a common parent. The captured tools expected the game under `work/GAME`. Blender, Python environments and inference weights were managed separately.
