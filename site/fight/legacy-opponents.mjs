@@ -1265,6 +1265,42 @@ export const legacyProfiles={
     move:[51,1.72,0,2.087,'Nell lifts the little sun. Step past her brass cuff as the three rings cross.',.81],
     recovery:1.01
   },
+  vekh_tallowmouth_appetite_assessor:{
+    group:'cast',name:'Vekh Tallowmouth',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:1,resolve:1,focus:2},
+    move:[54,1.844,0,2.078,'The rib counters slide and both palms open. Pass beneath either elbow before his hands meet.',{radius:.636,engage:1.208,centers:[[-.061,1.208]]}],
+    recovery:1.411
+  },
+  cera_invi_probate_advocate:{
+    group:'cast',name:'Cera Invi',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[50,1.31,0,2.125,'Watch the second ivory hinge. Step away as it unfolds.',.411],
+    recovery:1.23
+  },
+  iro_pennant_without_wind:{
+    group:'cast',name:'Iro',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[52,2.36,0,2.262,'The bells tilt as Iro lifts the pennant. Slip past the brass foot as it sweeps forward.',.48],
+    recovery:1
+  },
+  dara_kest_heat_mourner:{
+    group:'cast',name:'Dara Kest',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:3,focus:1},
+    move:[49,2.580,0,2.093,'The pale heel lifts. Clear the frost line before the sixth pine breaks through.',.67],
+    recovery:1.15
+  },
+  moth_winn_surname_ferryman:{
+    group:'cast',name:'Moth Winn',region:'Dunmire',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:2,resolve:1,focus:1},
+    move:[44,2.296,0,2.178,'When the lamp pitches back, leave the path of the dipping pole.',.327],
+    recovery:1.21
+  },
+  mayor_sile_rusk_chimney_elected:{
+    group:'cast',name:'Mayor Sile Rusk',region:'Cinderward',
+    opponentTraining:{vigor:3,endurance:2,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[51,1.75,0,2.077,'Five ballots lift under the red plates. Step aside as Sile brings her palm down.',.81],
+    recovery:1.04
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

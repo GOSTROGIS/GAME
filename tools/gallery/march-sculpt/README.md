@@ -1556,3 +1556,14 @@ Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CA
 * [Meret Spall](../../../docs/animation/meret-spall-night-engineer.gif) · `meretspall.py` · Contact falls on frame 49 at 24 fps.
 * [Bessa Vein](../../../docs/animation/bessa-vein-weather-bailiff.gif) · `bessavein.py` · Contact falls on frame 57 at 24 fps.
 * [Nell Orrery](../../../docs/animation/nell-orrery-minute-widow.gif) · `nellorrery.py` · Contact falls on frame 51 at 24 fps.
+
+### An address on the water
+
+Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+
+* [Vekh Tallowmouth](../../../docs/animation/vekh-tallowmouth-appetite-assessor.gif) · `vekhtallowmouth.py` · Contact falls on frame 54 at 24 fps.
+* [Cera Invi](../../../docs/animation/cera-invi-probate-advocate.gif) · `cerainvi.py` · Contact falls on frame 50 at 24 fps.
+* [Iro](../../../docs/animation/iro-pennant-without-wind.gif) · `iropennant.py` · Contact falls on frame 52 at 24 fps.
+* [Dara Kest](../../../docs/animation/dara-kest-heat-mourner.gif) · `darakest.py` · Contact falls on frame 49 at 24 fps.
+* [Moth Winn](../../../docs/animation/moth-winn-surname-ferryman.gif) · `mothwinn.py` · Contact falls on frame 44 at 24 fps.
+* [Mayor Sile Rusk](../../../docs/animation/mayor-sile-rusk-chimney-elected.gif) · `silerusk.py` · Contact falls on frame 51 at 24 fps.

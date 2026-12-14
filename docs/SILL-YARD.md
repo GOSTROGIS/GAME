@@ -2200,6 +2200,56 @@ Nell found the house inside the last drop. A neighbor was still leaning out to c
 
 Nell lifts the little sun. Step past her brass cuff as the three rings cross. Contact falls on frame 51 at 24 fps.
 
+## An address on the water
+
+### Vekh Tallowmouth
+
+[Strike](animation/vekh-tallowmouth-appetite-assessor.gif) · [Four views](../site/model-catalog/views/cast-vekh_tallowmouth_appetite_assessor.webp) · [Face study](vekh-tallowmouth-appetite-assessor-face.jpg)
+
+Vekh took Nell's stained dressing to the appetite office. He added a bite mark of his own with the tines of a fork. The clerk saw the depth of the teeth and sent him to the front of the line.
+
+The rib counters slide and both palms open. Pass beneath either elbow before his hands meet. Contact falls on frame 54 at 24 fps.
+
+### Cera Invi
+
+[Strike](animation/cera-invi-probate-advocate.gif) · [Four views](../site/model-catalog/views/cast-cera_invi_probate_advocate.webp) · [Face study](cera-invi-probate-advocate-face.jpg)
+
+Cera traced the marks onto a probate form. She recognized the space between them. It matched a hole in the first page she remembered drafting, long before she had a body of her own.
+
+Watch the second ivory hinge. Step away as it unfolds. Contact falls on frame 50 at 24 fps.
+
+### Iro
+
+[Strike](animation/iro-pennant-without-wind.gif) · [Four views](../site/model-catalog/views/cast-iro_pennant_without_wind.webp) · [Face study](iro-pennant-without-wind-face.jpg)
+
+Iro threaded her pennant through the holes. From the far bank a line of people saw their road lift into the air. Each took a different step. The cloth kept the measure of them all.
+
+The bells tilt as Iro lifts the pennant. Slip past the brass foot as it sweeps forward. Contact falls on frame 52 at 24 fps.
+
+### Dara Kest
+
+[Strike](animation/dara-kest-heat-mourner.gif) · [Four views](../site/model-catalog/views/cast-dara_kest_heat_mourner.webp) · [Face study](dara-kest-heat-mourner-face.jpg)
+
+Dara took her boots off at the cairn. She could feel her first set of tracks through the icy ground. Deep in the mound a calf turned in its sleep, and she waited for the slow breath that followed.
+
+The pale heel lifts. Clear the frost line before the sixth pine breaks through. Contact falls on frame 49 at 24 fps.
+
+### Moth Winn
+
+[Strike](animation/moth-winn-surname-ferryman.gif) · [Four views](../site/model-catalog/views/cast-moth_winn_surname_ferryman.webp) · [Face study](moth-winn-surname-ferryman-face.jpg)
+
+Moth laid the cloth across the bow and felt the current turn. The man in the water answered to Winn. Neither of them took the oar until the other promised to clear the blocked channel.
+
+When the lamp pitches back, leave the path of the dipping pole. Contact falls on frame 44 at 24 fps.
+
+### Mayor Sile Rusk
+
+[Strike](animation/mayor-sile-rusk-chimney-elected.gif) · [Four views](../site/model-catalog/views/cast-mayor_sile_rusk_chimney_elected.webp) · [Face study](mayor-sile-rusk-chimney-elected-face.jpg)
+
+The boat reached Cinderward carrying a folded notice. Sile read out the address of the office that owed the next sacrifice. Behind her, a child opened the very door she had named.
+
+Five ballots lift under the red plates. Step aside as Sile brings her palm down. Contact falls on frame 51 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

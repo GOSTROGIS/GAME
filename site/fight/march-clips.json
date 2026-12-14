@@ -2804,6 +2804,17 @@
       "Yield": 48
     }
   },
+  "0fedae0d2cffdddf7cedf6ca244623c72eb87367816f266fb4b12316612585f4": {
+    "key": "cast/cera_invi_probate_advocate",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "86f6101bf558be58418fd0270f63f86e39ef0fdc3885dfe939d9f48babca8c5e": {
     "key": "cast/cera_loom",
     "frames": {
@@ -2879,6 +2890,17 @@
       "Hit": 26,
       "Victory": 118,
       "Yield": 78
+    }
+  },
+  "e51c1547f15e47b4da9dacf5569112713700d016cbdf57cd7b8dc952cd91e404": {
+    "key": "cast/dara_kest_heat_mourner",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "a76ed508cc3d089516c05036af931e9cb771adcf26480110f4a1f7978394a458": {
@@ -3475,6 +3497,17 @@
       "Yield": 54
     }
   },
+  "309e43f9bab628607a4179fe851a776b3ec466cabf87a2aa2058d985697445fe": {
+    "key": "cast/iro_pennant_without_wind",
+    "frames": {
+      "Idle": 124,
+      "Move": 47,
+      "Attack": 98,
+      "Hit": 29,
+      "Victory": 119,
+      "Yield": 97
+    }
+  },
   "2d156d8514913d1ce4edd01a8bea4becccebc6fc758e3425fac2a53b31a4b49d": {
     "key": "cast/iva_pell",
     "frames": {
@@ -3794,6 +3827,17 @@
       "Yield": 84
     }
   },
+  "b35cbfca37a9d51fc212b451dc3588b80e91aee526be46674d8106869cd8c7a0": {
+    "key": "cast/mayor_sile_rusk_chimney_elected",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "3de3dca802b971e917bf750f3234c17aa6d93edf566419a67e6b5e288bcccb93": {
     "key": "cast/mera_bolt",
     "frames": {
@@ -3880,6 +3924,17 @@
       "Hit": 25,
       "Victory": 102,
       "Yield": 81
+    }
+  },
+  "43650d04f582d37f53a0367e5852b8ab5494517716a88d7f9775c885f24fbab1": {
+    "key": "cast/moth_winn_surname_ferryman",
+    "frames": {
+      "Idle": 116,
+      "Move": 42,
+      "Attack": 86,
+      "Hit": 28,
+      "Victory": 104,
+      "Yield": 84
     }
   },
   "4650095dce85777505dcb6844c74dbdf04ebb899746cd04aaa541c6673e22e39": {
@@ -4870,6 +4925,17 @@
       "Hit": 19,
       "Victory": 76,
       "Yield": 64
+    }
+  },
+  "5e083c633bcd2bdef332fd64fae1a212d65d9a64d624e24c4c86c406f990e574": {
+    "key": "cast/vekh_tallowmouth_appetite_assessor",
+    "frames": {
+      "Idle": 113,
+      "Move": 42,
+      "Attack": 96,
+      "Hit": 27,
+      "Victory": 139,
+      "Yield": 93
     }
   },
   "7f295d13cf7124933419ea76af4403d4f2ced601a5488059cd7a43c55e718531": {

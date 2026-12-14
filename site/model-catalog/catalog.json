@@ -1,5 +1,5 @@
 {
-  "revision": "1ffd5a30c15e657964a4c5457a8ed2170b9c7565",
+  "revision": "43d15970bbe4f196a4923bb987522dc7c80c689e",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1018,74 +1018,74 @@
       "candidatePortrait": true
     },
     "cast/vekh_tallowmouth_appetite_assessor": {
-      "model": "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/landmark-torso-inset-rig.glb",
-      "sha256": "ec53758c77fd2a2f8bcaae8c150947fc1d8de86a4014c92f4ed13aceedd8dc56",
-      "bytes": 4405948,
+      "model": "work/actor-drafts/cast/vekh_tallowmouth_appetite_assessor/courtyard/model.glb",
+      "sha256": "5e083c633bcd2bdef332fd64fae1a212d65d9a64d624e24c4c86c406f990e574",
+      "bytes": 7436620,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "43d15970bbe4f196a4923bb987522dc7c80c689e",
+        "timestamp": 1797219761
       },
       "candidatePortrait": true
     },
     "cast/cera_invi_probate_advocate": {
-      "model": "work/actor-drafts/cast/cera_invi_probate_advocate/cera-invi-probate-advocate-cast-rig.glb",
-      "sha256": "8902dbc021cf8aa75cd54bb24ce47a68db820d0fc592abe4aaf44e0e5d51d4b2",
-      "bytes": 4427800,
+      "model": "work/actor-drafts/cast/cera_invi_probate_advocate/courtyard/model.glb",
+      "sha256": "0fedae0d2cffdddf7cedf6ca244623c72eb87367816f266fb4b12316612585f4",
+      "bytes": 16217668,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "43d15970bbe4f196a4923bb987522dc7c80c689e",
+        "timestamp": 1797219761
       },
       "candidatePortrait": true
     },
     "cast/iro_pennant_without_wind": {
-      "model": "work/actor-drafts/cast/iro_pennant_without_wind/landmark-distal-torso-inset-rig.glb",
-      "sha256": "23174698725b15f090a8bda123e14e55a247e289fb620ef8dea00bf0b1386176",
-      "bytes": 4608444,
+      "model": "work/actor-drafts/cast/iro_pennant_without_wind/courtyard/model.glb",
+      "sha256": "309e43f9bab628607a4179fe851a776b3ec466cabf87a2aa2058d985697445fe",
+      "bytes": 11932276,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "43d15970bbe4f196a4923bb987522dc7c80c689e",
+        "timestamp": 1797219761
       },
       "candidatePortrait": true
     },
     "cast/dara_kest_heat_mourner": {
-      "model": "work/actor-drafts/cast/dara_kest_heat_mourner/landmark-rig.glb",
-      "sha256": "1b647e995922fbec7dd12d19a6202fb5fc78231847d8859f6e0417a21feaefec",
-      "bytes": 4357784,
+      "model": "work/actor-drafts/cast/dara_kest_heat_mourner/courtyard/model.glb",
+      "sha256": "e51c1547f15e47b4da9dacf5569112713700d016cbdf57cd7b8dc952cd91e404",
+      "bytes": 12326084,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "43d15970bbe4f196a4923bb987522dc7c80c689e",
+        "timestamp": 1797219761
       },
       "candidatePortrait": true
     },
     "cast/moth_winn_surname_ferryman": {
-      "model": "work/actor-drafts/cast/moth_winn_surname_ferryman/landmark-distal-torso-inset-rig.glb",
-      "sha256": "860fb88f2b10b146dde0b5c8054db3025ad9cb44adc1b787eef8120c221808a7",
-      "bytes": 4539692,
+      "model": "work/actor-drafts/cast/moth_winn_surname_ferryman/courtyard/model.glb",
+      "sha256": "43650d04f582d37f53a0367e5852b8ab5494517716a88d7f9775c885f24fbab1",
+      "bytes": 11183056,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "43d15970bbe4f196a4923bb987522dc7c80c689e",
+        "timestamp": 1797219761
       },
       "candidatePortrait": true
     },
     "cast/mayor_sile_rusk_chimney_elected": {
-      "model": "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/landmark-distal-torso-inset-rig.glb",
-      "sha256": "60e759fd509b20762ae5f81c35ec2772f7470de38330eabf590dfca01cd6996c",
-      "bytes": 5136936,
+      "model": "work/actor-drafts/cast/mayor_sile_rusk_chimney_elected/courtyard/model.glb",
+      "sha256": "b35cbfca37a9d51fc212b451dc3588b80e91aee526be46674d8106869cd8c7a0",
+      "bytes": 11460668,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "43d15970bbe4f196a4923bb987522dc7c80c689e",
+        "timestamp": 1797219761
       },
       "candidatePortrait": true
     },

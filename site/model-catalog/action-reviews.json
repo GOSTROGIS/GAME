@@ -4618,5 +4618,89 @@
       "combat": "222dbf2cffe6e92f22672b31fbbb63cc3f564db941f46fd88e051e61b0b7fca5"
     },
     "sheetSha256": "29740ee5c70599a7b2325d2d1daee6d281308f7238f84b985ae947a0bbb55556"
+  },
+  "cast/vekh_tallowmouth_appetite_assessor": {
+    "sha256": "5e083c633bcd2bdef332fd64fae1a212d65d9a64d624e24c4c86c406f990e574",
+    "portrait": "site/model-catalog/portraits/cast-vekh_tallowmouth_appetite_assessor.webp",
+    "portraitSha256": "9d032ce62d913e1cfff17973a3eeae276c56a1ae4d18dddc35a99f27e375869c",
+    "silhouette": "Balding appetite clerk with wet black vestments and a gold seal cast around a toothless mouth. Reversed thumbs point away from the palms. Rib counters slide as his hands rise to collect the toll.",
+    "rear": "Thin grey wisps spill over the stand collar. Three ridged layers cover the shoulders above the long torn skirts. Both heels lie under their shins.",
+    "views": {
+      "study": "84a52d8a7ad0df1ade0d5e2bfcd3075032b8a1b6250a5bfa6de33b1a73428690",
+      "side": "2204592003635ac83ca55a9d93fd8101f48d0082a53dfb03029d3864dee0ad38",
+      "rear": "f8e1ea750413b123cf36b6dde54cbec9ba65fa29974398e4702e8447b9fda971",
+      "combat": "4d28de195c3ab72b5d6370b33b82de6c4ac6659b523b6de27b58bca3c23da210"
+    },
+    "sheetSha256": "08edc3aa50fe5d3ccfb6b6b6d7665a443eef22091726fb577bfdd70d6449b635"
+  },
+  "cast/cera_invi_probate_advocate": {
+    "sha256": "0fedae0d2cffdddf7cedf6ca244623c72eb87367816f266fb4b12316612585f4",
+    "portrait": "site/model-catalog/portraits/cast-cera_invi_probate_advocate.webp",
+    "portraitSha256": "1a167313e93f4f02ecc889749a44aa8a9292e69613fbec5e8282a77d156a9e2a",
+    "silhouette": "Archival stitches cross the advocate’s temples. Four fingers curl under the probate screen, with the thumb over the centre cover. Two hinged leaves open to present three separate bound cases.",
+    "rear": "The long train falls to an uneven hem behind the boots. Two shorter layers of charcoal cloth clear the bent arm, and a third covers the free hand’s shoulder. At the opposite hip the keys and probate seal move with the purse.",
+    "views": {
+      "study": "bdae200e32e0f66ab276d8500d9ac1de78002fae5be735bc8e32137225d619d7",
+      "side": "830862d1f176c5abf09481cfcea10f740cbb0ada8699f6e482c2eaa5486bc3cd",
+      "rear": "5c554cfaed1b9a9d3de08030cbe41e76cfe045d43ace92da394e7c1eacc4f268",
+      "combat": "02724fdd671358a3f55fb172a0c270325b446e167e7c0d538348f068ccdb31d6"
+    },
+    "sheetSha256": "039aa65c0108b0fdd05d1f6ab2ae40b0611846dfed7365001bc126c4e937dbe9"
+  },
+  "cast/iro_pennant_without_wind": {
+    "sha256": "309e43f9bab628607a4179fe851a776b3ec466cabf87a2aa2058d985697445fe",
+    "portrait": "site/model-catalog/portraits/cast-iro_pennant_without_wind.webp",
+    "portraitSha256": "45cf53cebe8305cda5a05073b92314d39b7922492c80e0bb5c2663a24f8e675e",
+    "silhouette": "The envoy wears a double stole and a row of thirteen unlit bells. Each bell has a separate pivot. Iro’s grip closes around a straight staff with a ring finial, and a long ragged shadow hangs from its upper bindings.",
+    "rear": "A woven bun catches the swept hair behind one ear. The pale mantle falls above overlapping charcoal skirts, with a leather pouch and a rolled mandate on opposite hips.",
+    "views": {
+      "study": "26bc6de58fbf7589a719556030db62c4d338d8cbcfb61b87fdd25a6b4927015e",
+      "side": "0e8b428dac6c6c6cd2eeec1924563627966eb1bc4e635fe9bda461c88a1a888c",
+      "rear": "062cf5adb0dca0f78317d47c8c1a23c163632d19b297a7d4b28b83808043dd45",
+      "combat": "a7b1b5f9cf96ee16b86c4f2ee90ec15030ff3db2288db78228e1929d308f3216"
+    },
+    "sheetSha256": "67d3b71c687f0970de780e41b3739b32951b1fe41021c8ad74875d7dc2489e99"
+  },
+  "cast/dara_kest_heat_mourner": {
+    "sha256": "e51c1547f15e47b4da9dacf5569112713700d016cbdf57cd7b8dc952cd91e404",
+    "portrait": "site/model-catalog/portraits/cast-dara_kest_heat_mourner.webp",
+    "portraitSha256": "aa63459a1d96ebce4e411114f7df7f992a8ed5dcfc16a6f7d1c2dd2af377698d",
+    "silhouette": "A bronze-bound three-strand plait hangs to the chest opposite a fan of black pine vanes. Frost chalk catches the palm creases. Dara keeps her white boot raised as she marks the herd's crossing.",
+    "rear": "An embroidered, frayed wool cape overlaps the divided skirt. Seven separate vanes fasten through their own loops. The chalk overshoe has a raised cuff, crossed paw mark and dark heel.",
+    "views": {
+      "study": "e3d25f620050a2634c2397f7cb163a062e251bdeb5fcae5aa06c08617a0cbde7",
+      "side": "66c9c3b4abfd9fadf894f6cd73538ffd56b14c084486580013bd6c30aae0da00",
+      "rear": "bf13ec62ac0cbd8d064aca857ab609de9f57c68bd9723e57b1d54652be761964",
+      "combat": "3fded83f04b52e5a8dd7ef291168d500ae47e3baa33f955d03789eb8cedb7885"
+    },
+    "sheetSha256": "bd9130a50534875a07b1ab4f6795654b93e39118958ac52f05cb18a3000d743b"
+  },
+  "cast/moth_winn_surname_ferryman": {
+    "sha256": "43650d04f582d37f53a0367e5852b8ab5494517716a88d7f9775c885f24fbab1",
+    "portrait": "site/model-catalog/portraits/cast-moth_winn_surname_ferryman.webp",
+    "portraitSha256": "db08b9e3633cb30d6b1d4de790ceab8399db80bd220b90a5cb1e94f291a94377",
+    "silhouette": "A loose grey fringe frames one dark eye and one silver lens. The child reflected in the lens faces across the water. The ferryman carries a lamp, a duty bell and a pole wrapped with a surname chain.",
+    "rear": "Separate green rushes fall across the broad net on the shoulders. Long and short blades bend over the split coat, flanked by hanging hemp and the caged lamp.",
+    "views": {
+      "study": "836a51f83a75e44bf34a0c0f0e2f7afe21ecd84828797b3692886746a96808f8",
+      "side": "13f3ad56676eef426ed8f19e453650e114277e32f9f8f4c02f4fba31a265c054",
+      "rear": "d9f3e1877022c77a0e47453a94a4ce16a6645acab576a30aee8400cdbfe8e8bc",
+      "combat": "833d30e851e6e3d0eb91c2e6433b0fb24bf1479725899c5b19fde0c4b42188ad"
+    },
+    "sheetSha256": "8c159b0fd36bef8f87db98a515c67f8d363d5df037df89313908dbe8c5f33476"
+  },
+  "cast/mayor_sile_rusk_chimney_elected": {
+    "sha256": "b35cbfca37a9d51fc212b451dc3588b80e91aee526be46674d8106869cd8c7a0",
+    "portrait": "site/model-catalog/portraits/cast-mayor_sile_rusk_chimney_elected.webp",
+    "portraitSha256": "58e4f8edf2745505c51377232c3f5a9f3d6dd03138b4b929093fb7c1e82cc9e5",
+    "silhouette": "Five hanging ballots swing beneath the chain of office. A separate brass key pivots below the round stamped seal at the hip.",
+    "rear": "Swept coils meet at a woven knot above a continuous collar. Staggered crimson plates overlap the shoulders and break clear of the mantle and elbow.",
+    "views": {
+      "study": "b9b8b1af55e9ae75a2223badf50842b146fae8b9e46bbd348b23713da2e79175",
+      "side": "aa6a70a48e72f3c3048e6c661c51135c364658e0ec624b12eeb80e0f4126487d",
+      "rear": "62e98147c2ec1d37641c720b56d7e30f166779f5d4caf52878c6de2f395e2315",
+      "combat": "8f76561a9a91b2c24a18e60db6e510a02281d789f1176138cf5360ac31741204"
+    },
+    "sheetSha256": "7dc9f00ee82020087e0a855f98a2b9a0b85e2a6df840d68373306e105d3f457d"
   }
 }
