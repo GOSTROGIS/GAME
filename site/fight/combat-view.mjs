@@ -33,7 +33,7 @@ export function combatView(scene){
     return mark=>{
       root.visible=!!mark;
       if(!mark)return;
-      const t=1-mark.remaining/mark.duration;
+      const t=Math.max(0,1-mark.remaining/(mark.duration-(mark.delay??0)));
       root.position.set(mark.x,.048,mark.z);
       root.scale.setScalar(mark.radius);
       root.rotation.y=t*Math.PI/2;

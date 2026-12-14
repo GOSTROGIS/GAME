@@ -10,6 +10,7 @@ Choose any fighter and a route above the Yard. Each route has four fights. Your 
 | [The Silent Index](https://gostrogis.github.io/GAME/fight/?dungeon=silent-index) | The second bell reaches further. Wait for both rings to disappear before returning. | Abbot of Exact Words |
 | [The Second Fever](https://gostrogis.github.io/GAME/fight/?dungeon=second-fever) | Furnace grates alternate across and along the floor. Cross the line at right angles. | Vathriel |
 | [The Third Knot](https://gostrogis.github.io/GAME/fight/?dungeon=third-knot) | Three knots close in sequence along the shore. Move towards the blue lamps. | Liria Whelp |
+| [The Borrowed Pulse](https://gostrogis.github.io/GAME/fight/?dungeon=borrowed-pulse) | The Black Signal reverses the pulse. Hold the centre until pink fades, then leave the cyan disc. | Sethra Flux |
 | [The Wax Chart](https://gostrogis.github.io/GAME/fight/?dungeon=wax-chart) | Four candles flare just before the centre. Slip between two marks. The next cross turns an eighth of a circle. | Mother Tallow |
 | [The Missing Rest](https://gostrogis.github.io/GAME/fight/?dungeon=missing-rest) | Leave the cyan disc, then step inside the pink ring or clear its outer edge. | Nyx Vey |
 

@@ -17,7 +17,7 @@ Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://g
 
 Humanoids share the same growth potential and can use all three disciplines. A creature's anatomy determines its available attacks. Equip gear on humanoids and select regional coats and tiers for creatures. Earned levels come from lifetime XP up to **999**. Practice overrides leave earned XP intact. A first victory over a guardian records progress for that floor. Keep route IDs and floor order stable when editing expeditions.
 
-- [All 33 leader duels](docs/LEADER-DUELS.md) · [Dravik versus Nyx](https://gostrogis.github.io/GAME/fight/?player=dravik_soot&opponent=nyx_vey) · [The Wax Chart](https://gostrogis.github.io/GAME/fight/?dungeon=wax-chart) · [The Missing Rest](https://gostrogis.github.io/GAME/fight/?dungeon=missing-rest)
+- [All 33 leader duels](docs/LEADER-DUELS.md) · [Dravik versus Nyx](https://gostrogis.github.io/GAME/fight/?player=dravik_soot&opponent=nyx_vey) · [The Borrowed Pulse](https://gostrogis.github.io/GAME/fight/?dungeon=borrowed-pulse) · [The Wax Chart](https://gostrogis.github.io/GAME/fight/?dungeon=wax-chart) · [The Missing Rest](https://gostrogis.github.io/GAME/fight/?dungeon=missing-rest)
 - [Combat and encounters](docs/SILL-YARD.md) · [Progression](docs/YARD-STATS.md) · [Equipment](docs/WARDEN-GEAR.md) · [Coats](docs/BEAST-VARIANTS.md)
 - [Fighter registry](site/fight/encounter.mjs) · [XP curve](site/fight/mastery.mjs) · [Dungeon routes](site/fight/expeditions.mjs) · [Leadership accounts](tools/gallery/leadership.mjs)
 

@@ -40,6 +40,14 @@ export const dungeons=[
       ['harlowe_nitt','The Inland Light','Harlowe lifts his lantern. The wrecks spell his son’s name three times. Only the oldest hull still has a keel.','Veil Coast Frontier'],
       ['liria_whelp','The Birth Cord','Liria ties a third knot. Three voices call her Mother. The middle one remembers what Dolly put in the broth.']
     ]),
+  route('borrowed-pulse','The Borrowed Pulse','Cinderward',
+    'Three patients signed the same hand into the Hospice. The admission book lists three names and one heartbeat.',
+    'Wait inside the pink ring. Cross its rim as it fades, before the cyan heart bursts.',[
+      ['avice_quoin','Admission by Proxy','Avice opens her brass jaw. Three green ribbons unroll from it, each bearing the same pulse in a different hand.'],
+      ['hesk_runnel','The Sleeping Boiler','Hesk hears the sigh before the gauge moves. The pressure line runs all the way to the salt flats.'],
+      ['vexen_orris','Choir of One','Vexen sings the names in seven voices. In the glass three patients mouth the words. A fourth holds her breath.','Mirror-Salt Waste'],
+      ['sethra_flux','The Pulse Vault','The empty ribs turn. Behind them a woman in a green ribbon taps a beat on the pane. The city answers before the vial can.','Mirror-Salt Waste']
+    ]),
   route('wax-chart','The Wax Chart','Hollow Abbey',
     'The seventh patient asked for a way home. Ada copied the streets from his palm onto a page still warm from the press.',
     'Four candle marks surround your feet. Leave through a gap before the centre flares.',[
@@ -90,7 +98,7 @@ export function createExpeditions(storage){
     if(world.opponent!==floor.opponent||world.enemy.stats.tier!==floor.tier)return world;
     // Named fighters guard the last floor only on their own routes.
     // Copying the boss role onto this encounter keeps free duels unchanged.
-    if((id==='third-knot'||id==='missing-rest'||id==='wax-chart')&&depth===state.dungeon.floors.length){
+    if((id==='third-knot'||id==='missing-rest'||id==='wax-chart'||id==='borrowed-pulse')&&depth===state.dungeon.floors.length){
       world.enemy.bossPhase=1;
       world.enemy.stats.group='bosses';
     }
@@ -138,6 +146,15 @@ export function createExpeditions(storage){
     }
     if(id==='reed-tithe'){
       seal(x,z,1.1+.21*depth,1.9-.1*depth);
+    }else if(id==='borrowed-pulse'){
+      // The outer command lands first. The centre stays safe through
+      // that strike, then bursts one walking interval later.
+      const beat=1.42-.065*depth;
+      const radius=1.04+.075*depth;
+      world.sigils.push(
+        {x,z,inner:radius,radius:radius*2.9,duration:beat,remaining:beat,damage,hostile:true,signal:'command',delay:0},
+        {x,z,radius,duration:beat+1.13,remaining:beat+1.13,damage,hostile:true,signal:'record',delay:beat}
+      );
     }else if(id==='wax-chart'){
       // Anchor the candle cross to one footprint. The next cross rotates
       // by half a gap. Separate the discs so one step costs at most one hit.

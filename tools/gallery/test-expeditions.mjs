@@ -261,3 +261,28 @@ test('the Wax Chart turns the safe gaps and keeps Tallow’s guardian role in th
   assert.equal(routes.status(player,'wax-chart').clears,1);
   assert.equal(encounter('mother_tallow').enemy.stats.group,'cast');
 });
+
+test('the Borrowed Pulse punishes early exits and lets the player walk out on the second beat',()=>{
+  function play(start){
+    const routes=createExpeditions(memory());
+    const world=ready(routes,'borrowed-pulse');
+    world.phase='playing';
+    world.enemy.stats.speed=0;
+    routes.tick(world,4.1);
+    const [band,heart]=world.sigils;
+    assert.equal(band.inner,heart.radius);
+    assert.equal(heart.delay,band.duration);
+    assert.deepEqual([band.signal,heart.signal],['command','record']);
+    const hp=world.player.hp;
+    let first;
+    for(let i=0;i<154;i++){
+      step(world,{x:0,z:i>=start&&i<start+28?1:0},1/60);
+      if(i===83)first=hp-world.player.hp;
+    }
+    assert.equal(world.sigils.length,0);
+    return [first,hp-world.player.hp-first];
+  }
+  assert.deepEqual(play(0),[8,0]);
+  assert.deepEqual(play(85),[0,0]);
+  assert.deepEqual(play(Infinity),[0,8]);
+});

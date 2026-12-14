@@ -618,7 +618,7 @@ async function boot(){
     const broken=e.sentence?.broken||p.sentence?.broken;
     const seal=world.sigils.some(mark=>mark.hostile&&!mark.signal);
     const signal=world.phase==='playing'&&world.sigils.find(mark=>mark.signal)?.signal;
-    const call=signal==='record'?'Cyan · Leave the disc':signal==='command'?'Pink · Return to centre or clear the ring':'';
+    const call=signal==='record'?'Cyan · Leave the disc':signal==='command'?(world.dungeon==='borrowed-pulse'?'Pink · Hold centre until the ring fades':'Pink · Return to centre or clear the ring'):'';
     const cue=world.phase==='playing'?(broken?'Sentence broken · no damage':((e.stats.cone||e.stats.splitOffset)&&e.clip==='Attack'&&!e.hitDone)||lane.visible||arc.visible||e.landing&&!e.hitDone?warning:seal?'Leave the red seal':world.flash>0?world.message:''):'';
     const notice=call&&cue?call+'\n'+cue:call||cue;
     if(find('cue').textContent!==notice)find('cue').textContent=notice;
