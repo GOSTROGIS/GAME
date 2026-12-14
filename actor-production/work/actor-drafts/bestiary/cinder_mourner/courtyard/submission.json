@@ -1,0 +1,13 @@
+{
+  "sha256": "712f7c9290ff91de7b95266541045ddc439f7e589d6553eb50cb66d23aaf2915",
+  "portrait": "assets/bestiary/forms/ashbound/cinder-mourner-v1.png",
+  "portraitSha256": "bb7687ab0d1352a496974cac99d88ba58b238a1cc416a5aa61e49e990aa5ef8a",
+  "silhouette": "An arched hood encloses the mourning veil. The funeral attendant cups a clay tag, parting both hands to let two unfinished farewells pass.",
+  "rear": "Three separate lengths of burned cloth break the back silhouette with ember-flecked fringes. Openings on both sides clear two layers of bound sleeves.",
+  "views": {
+    "study": "57036df641beefee75e055ecfdf9d8fcb5ad0799704fdb44b8435ef9e307827c",
+    "side": "1fd031082e904776d6f3406db77ac06000408f2c9a8e524f3aa378b5ecb0bc27",
+    "rear": "21226113359e42c8d465144cfee0066efd80062ddd24d39ad90ce2b93ece1e24",
+    "combat": "4c76c0c1d9248cd2e34aa1c4d4683a309ad1a1d60b2d7fc360f1ef358858dcb8"
+  }
+}
