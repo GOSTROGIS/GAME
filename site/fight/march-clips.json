@@ -7182,6 +7182,17 @@
       "Yield": 76
     }
   },
+  "a4f062a4db16c49b54ea62dabc0486e59696b684c58e8aa9ce2f168b1c967bef": {
+    "key": "register/dorn_crofter",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "ad5f63665647a23ef1de603d8c54493bf188740843c31cc6be88f0e1f4afae0f": {
     "key": "register/dravik_soot",
     "frames": {
@@ -7202,6 +7213,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 56
+    }
+  },
+  "1423335affb65637e865209d0e084755dd3de67b302d2e5c17e3d1033e877ad3": {
+    "key": "register/eckel_tyne",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "d3a3dac0ef6a0f9cd128d8130730313f14cafbf504f5dc4721e673ca2757e1f9": {
@@ -7941,6 +7963,17 @@
       "Yield": 84
     }
   },
+  "51820f6684d687a2404cd85884170e97d506081bb7a2b4a47bdb293cad0e032e": {
+    "key": "register/polly_chimewell",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "470b2fb5a1176d1d2af9790e011c12098e38349b9fd9269b398adcf54fd09751": {
     "key": "register/polly_ven",
     "frames": {
@@ -8139,6 +8172,28 @@
       "Yield": 76
     }
   },
+  "b42b22432225e7f1333a7f9f77aa525a0a60ef72bb5c6d47c97349d883f8f346": {
+    "key": "register/sylva_churn",
+    "frames": {
+      "Idle": 127,
+      "Move": 54,
+      "Attack": 92,
+      "Hit": 31,
+      "Victory": 118,
+      "Yield": 94
+    }
+  },
+  "683787e59e5b4840449dd59bd4f0fff0037b8c6829e539b8d79fc47148952244": {
+    "key": "register/tavia_rindle",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "3b4040dd2f2eb30b8166db8967fb08fbcbdbdaa48284430d53a3a0c8ba9f4818": {
     "key": "register/the_lodger_in_brass",
     "frames": {
@@ -8247,6 +8302,17 @@
       "Hit": 26,
       "Victory": 85,
       "Yield": 75
+    }
+  },
+  "4893c947c7dc2f1032fd6a1d9179bbe7946169c75d05889efb7ba4308cc0b444": {
+    "key": "register/venna_sallow",
+    "frames": {
+      "Idle": 178,
+      "Move": 52,
+      "Attack": 144,
+      "Hit": 37,
+      "Victory": 203,
+      "Yield": 111
     }
   },
   "9808915d096b40ae30ed10f8b174e994c25fdd69789a5a3fc69912692bd24b38": {

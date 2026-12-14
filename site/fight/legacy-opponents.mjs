@@ -1045,6 +1045,44 @@ export const legacyProfiles={
     move:[73,2.756,0,2.310,'When he lifts the rack, slip inside the swinging blue slipper before the boot comes round.',{radius:0.759,engage:1.997,centers:[[0.119,1.997]]}],
     recovery:1.677
   },
+  tavia_rindle:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Tavia Rindle',region:'Hearthmere Underways',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[52,2.904,0,1.888,'When the little red shoe rises, cross behind the tub. The fifth splash travels farthest.',.625],
+    grazes:[[46,.23],[49,.24]],
+    recovery:1.24
+  },
+  dorn_crofter:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Dorn Crofter',region:'Hollow Abbey',
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:1,focus:1},
+    move:[49,1.493,0,1.793,'He steadies the green bowl and raises the ladle. Step outside the short downward swing.',.58],
+    recovery:1.23
+  },
+  sylva_churn:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Sylva Churn',region:'Hollow Abbey',
+    grazes:[[31,.24],[42,.32]],
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:2,resolve:1},
+    move:[53,2.471,0,2.156,'Clear the loose joint before the third knock.',{radius:0.452,engage:2.019}],
+    recovery:1.17
+  },
+  eckel_tyne:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Eckel Tyne',region:'Pale Measure',
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[50,1.259,0,2.211,'Count the beat of the moth against the glass.',.411],
+    recovery:1.23
+  },
+  polly_chimewell:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Polly Chimewell',region:'Hollow Abbey',
+    opponentTraining:{endurance:2,dexterity:2,resolve:3,focus:3},
+    move:[48,2.48,0,2.031,'The gilded page lifts. Move across the aisle before Polly sings the missing line.',.5],
+    recovery:1.16
+  },
+  venna_sallow:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Venna Sallow',region:'Salt Waste',
+    opponentTraining:{vigor:3,endurance:3,strength:1,dexterity:1,resolve:2},
+    move:[84,2.749,0,2.628,'Wait for her to weigh the boots. Dodge across the staff as the salt swings back.',{radius:0.816,engage:1.933,centers:[[-0.097,1.933]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

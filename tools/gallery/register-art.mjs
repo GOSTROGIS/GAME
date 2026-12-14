@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['tavia_rindle', {
+    house: 'pelt_court',
+    alt: "A grey raccoon in a violet smock holds mismatched shoes in a tub of luminous water. A rag doll hangs beside a worn brush.",
+  }],
+  ['dorn_crofter', {
+    house: 'pelt_court',
+    alt: "Dorn Crofter lifts a silver ladle above his extra green bowl. A knotted olive net holds back his white and brown hedgehog quills.",
+  }],
+  ['sylva_churn', {
+    house: 'pelt_court',
+    alt: "A woodpecker in a leather apron turns from a loose headboard, holding a mallet and a nail. A boxwood ruler folds across her breast.",
+  }],
+  ['eckel_tyne', {
+    house: 'pelt_court',
+    alt: "Eckel Tyne opens his leathery wings in a stranger’s room, holding a tiny moth in balance against blue grains of sleep.",
+  }],
+  ['polly_chimewell', {
+    house: 'pelt_court',
+    alt: "White plumes crown a singing yellow canary with a cracked bill. A black songbook is chained to her scarlet stole.",
+  }],
+  ['venna_sallow', {
+    house: 'pelt_court',
+    alt: "Venna Sallow, a white-lashed Bactrian camel in a torn crimson veil, carries a pair of empty boots beside a bronze scale piled with salt.",
+  }],
   ['maisy_kepp', {
     house: 'order_of_the_last_bed',
     alt: "Maisy carries eleven white pillowcases through the empty ward, one glowing warmly beneath her broken halo.",

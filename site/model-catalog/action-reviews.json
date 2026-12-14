@@ -7586,5 +7586,89 @@
       "combat": "30239fd50515e7b01f44c39abb5603a6401b1c25ffa30f1433a7e2b53c1cc845"
     },
     "sheetSha256": "d9a427b4442e6877795b1916d585dfb9ed83f64fcf706aa9011c75a683d73747"
+  },
+  "register/tavia_rindle": {
+    "sha256": "683787e59e5b4840449dd59bd4f0fff0037b8c6829e539b8d79fc47148952244",
+    "portrait": "site/factions/pelt_court/tavia_rindle.png",
+    "portraitSha256": "82de2139f0dccaf55bb9fa5e4c788d3ed6bf09c55bbf020e89dc2b974859fb35",
+    "silhouette": "The masked washer carries a brass-bound tub of mismatched shoes. A tear runs into her whiskers. The red shoe leaps with the others as six jets of water spill over the rim.",
+    "rear": "Six joints carry the striped tail in a slow curl across the violet smock. Her brush and the little doll hang under the tub on separate ties.",
+    "views": {
+      "study": "c9fa1b6a0ebb3800a47f5e6f8f51e7e2258d0d0eaadfb15b82c9dc463975f343",
+      "side": "7ddd1598ecd1a3d1c54a0b6d7eb23233e57f066538d6c2db62855d99a6c10144",
+      "rear": "6306c8b677c0dd8d2dddf281ac66e71e70a85b83f1611f5778a4cd8928bec845",
+      "combat": "7b9eb3d8dabe372be81c4866cd187b8da62b8bf949412953670227941d6106ed"
+    },
+    "sheetSha256": "fc3136c8145523d808683a499bebc05285ab67aa3bd30e05edb794495ec7560c"
+  },
+  "register/dorn_crofter": {
+    "sha256": "a4f062a4db16c49b54ea62dabc0486e59696b684c58e8aa9ce2f168b1c967bef",
+    "portrait": "site/factions/pelt_court/dorn_crofter.png",
+    "portraitSha256": "771fcbf724fe41a5c6c0d39a30269c57c3ce523c606172d4f240871a1f097df0",
+    "silhouette": "A stooped hedgehog in russet velvet holds a silver ladle opposite a bowl of broth. Dark claws break the rim and spice pots hang against the striped apron.",
+    "rear": "A green diamond net traps a winter coat of dark and pale quills above the cook’s hunched back.",
+    "views": {
+      "study": "51bc3b54f04dedc9bf48551fe6714c80fd5311f42aedd5b6f65ebca34468b583",
+      "side": "6ced21d465cdad28421ec9746c794634c61f0d6894648e215d442f291d1d39da",
+      "rear": "2343fda729df7197fb38caab18f4d5b704836e44533ba8ef486f6c4e1603ff91",
+      "combat": "4487307be38863ff77ffc7c80bad76d040ecf29f0af257f0d129e23b58089ee1"
+    },
+    "sheetSha256": "a8e0d257dc25987a0bdbd0899cae86abc7db9c7fa23259dd0049896d52cbb379"
+  },
+  "register/sylva_churn": {
+    "sha256": "b42b22432225e7f1333a7f9f77aa525a0a60ef72bb5c6d47c97349d883f8f346",
+    "portrait": "site/factions/pelt_court/sylva_churn.png",
+    "portraitSha256": "77ba12bce8969d13a10d057a7297e1741a1f2da85deb6ad98e7221c8927b9655",
+    "silhouette": "A swept crimson crown, ivory chisel bill, and brass-jointed rule at the breast of a worn joiner’s apron.",
+    "rear": "A black and green fan of barred tail feathers spreads below the crossed shoulder straps.",
+    "views": {
+      "study": "a70ca8cf2be79394dd0d17ea02ee4917cf3ac8bbcbc766dafa38a5448723f60d",
+      "side": "f096c37c75666e854f10f89f80b17390c03674e7716fe6bc23703d8a5279460f",
+      "rear": "83dd3306a2142f4fb40fedf904ddd67688434e0848945a70c840199fb4a709cf",
+      "combat": "f4f78a884882f075761f96b782d622160ba356e494157ab73164971d2e2a6f5a"
+    },
+    "sheetSha256": "9b8f4ab935782eff2a696c3dac1a9f0584e72e7c473cd38998b229caff1f3c1f"
+  },
+  "register/eckel_tyne": {
+    "sha256": "1423335affb65637e865209d0e084755dd3de67b302d2e5c17e3d1033e877ad3",
+    "portrait": "site/factions/pelt_court/eckel_tyne.png",
+    "portraitSha256": "815910fc67b43e36adec6dffd74e62d0c69621567623258919f2d6573053c0b3",
+    "silhouette": "The night apothecary listens with tall folded ears. A moth lifts from one brass pan while the other holds a measure of blue sleep.",
+    "rear": "Twin membranes fan through the shoulders of a long leather cape. Claws bend back above the darker wing fingers.",
+    "views": {
+      "study": "557fba1144967cc880076c0a0c27a7415a46da6195337659ad882ba9068c082a",
+      "side": "5b743a60acc0fce1f3530ad122635df5746b766b63f7e742fe80febed6fd3099",
+      "rear": "00a68555e7a4baf86b08c1bcf07ad6a364bd1b3c3de2025825a76950108e795c",
+      "combat": "3b49749a829a829eeaae0bdd73ce2f3550a0c6b0bb636f80e9a29a36e0c659ac"
+    },
+    "sheetSha256": "4c5c7365c6f09a7f9fcdf4396ce38d3385846a627dc12c1f957ef763313fc00c"
+  },
+  "register/polly_chimewell": {
+    "sha256": "51820f6684d687a2404cd85884170e97d506081bb7a2b4a47bdb293cad0e032e",
+    "portrait": "site/factions/pelt_court/polly_chimewell.png",
+    "portraitSha256": "0d51ccd11b5482be277c70e1a61265c95354144c0a40c08cac7043f26e5cf525",
+    "silhouette": "Polly fans her yellow wing and opens a cracked ivory bill. A gold chain runs from her scarlet stole to the songbook.",
+    "rear": "White crest plumes rise from the nape. The braided belt lies above a folded olive tail and a heavy pleated train.",
+    "views": {
+      "study": "ace89ce2e0932b851bd60b811580248efa70443273a08806ff65faa8ff232ec7",
+      "side": "e6648cc96334ba88d0c031c24c2e75eab8a3c3feef32977da3468257b55f089f",
+      "rear": "8cc2e2f0c75fc11cb930423c9ba3e7d4d86f2403dbc43ed982cb25986d5835a4",
+      "combat": "c0c0ce03a7daef0b8d9e9c842561b60aa36048325af317e3b071cc07d97bda20"
+    },
+    "sheetSha256": "7ee0c6dfa463ff6961dacb741b9ce47e3de6f478cc6bad81d86c4f6f8db71f3a"
+  },
+  "register/venna_sallow": {
+    "sha256": "4893c947c7dc2f1032fd6a1d9179bbe7946169c75d05889efb7ba4308cc0b444",
+    "portrait": "site/factions/pelt_court/venna_sallow.png",
+    "portraitSha256": "f7a70439b9fae9c7bed818d9380212a12b3d7993d4438f2f3c1651accd605e67",
+    "silhouette": "Split lips and long white lashes over tearful amber eyes. She weighs a pair of worn boots against the salt left in the last pan.",
+    "rear": "A torn cochineal veil catches between two distinct silken humps. Salt stains edge the layered mourning dress above the broad padded camel feet.",
+    "views": {
+      "study": "e69af20571bd036ca2de6f1c96557ced33b1ba75d0652d222ea646beeca62c76",
+      "side": "ef59813c227bc618127b798965406ba0622fb33b147da841caf09e13604120c5",
+      "rear": "7d96c80190c16ef5600b2995b28e95eee6b969c09184d13717c868ba70aecdcb",
+      "combat": "2c0d1d85c058d628c32149cfb109de1c938f2d38d85ed34e2c1b3f2936213102"
+    },
+    "sheetSha256": "841362401719997dced2516b1bd0380b27ee64bce775ba07bd4f70ff906a9da8"
   }
 }

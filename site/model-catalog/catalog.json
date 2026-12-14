@@ -1,5 +1,5 @@
 {
-  "revision": "9fbdfc5442f60d174ea84fe4ba51faa74f5c3216",
+  "revision": "0fbe49b84f5699bb9b9b4cef557cfb70566daede",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -8425,6 +8425,72 @@
       "studio": {
         "commit": "9fbdfc5442f60d174ea84fe4ba51faa74f5c3216",
         "timestamp": 1797236802
+      }
+    },
+    "register/tavia_rindle": {
+      "model": "work/actor-drafts/register/tavia_rindle/courtyard/model.glb",
+      "sha256": "683787e59e5b4840449dd59bd4f0fff0037b8c6829e539b8d79fc47148952244",
+      "bytes": 13940132,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0fbe49b84f5699bb9b9b4cef557cfb70566daede",
+        "timestamp": 1797237796
+      }
+    },
+    "register/dorn_crofter": {
+      "model": "work/actor-drafts/register/dorn_crofter/courtyard/model.glb",
+      "sha256": "a4f062a4db16c49b54ea62dabc0486e59696b684c58e8aa9ce2f168b1c967bef",
+      "bytes": 6493092,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0fbe49b84f5699bb9b9b4cef557cfb70566daede",
+        "timestamp": 1797237796
+      }
+    },
+    "register/sylva_churn": {
+      "model": "work/actor-drafts/register/sylva_churn/courtyard/model.glb",
+      "sha256": "b42b22432225e7f1333a7f9f77aa525a0a60ef72bb5c6d47c97349d883f8f346",
+      "bytes": 7157036,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0fbe49b84f5699bb9b9b4cef557cfb70566daede",
+        "timestamp": 1797237796
+      }
+    },
+    "register/eckel_tyne": {
+      "model": "work/actor-drafts/register/eckel_tyne/courtyard/model.glb",
+      "sha256": "1423335affb65637e865209d0e084755dd3de67b302d2e5c17e3d1033e877ad3",
+      "bytes": 6114220,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0fbe49b84f5699bb9b9b4cef557cfb70566daede",
+        "timestamp": 1797237796
+      }
+    },
+    "register/polly_chimewell": {
+      "model": "work/actor-drafts/register/polly_chimewell/courtyard/model.glb",
+      "sha256": "51820f6684d687a2404cd85884170e97d506081bb7a2b4a47bdb293cad0e032e",
+      "bytes": 9275480,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0fbe49b84f5699bb9b9b4cef557cfb70566daede",
+        "timestamp": 1797237796
+      }
+    },
+    "register/venna_sallow": {
+      "model": "work/actor-drafts/register/venna_sallow/courtyard/model.glb",
+      "sha256": "4893c947c7dc2f1032fd6a1d9179bbe7946169c75d05889efb7ba4308cc0b444",
+      "bytes": 8142416,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0fbe49b84f5699bb9b9b4cef557cfb70566daede",
+        "timestamp": 1797237796
       }
     }
   }

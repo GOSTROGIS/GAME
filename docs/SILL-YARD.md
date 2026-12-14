@@ -3968,6 +3968,56 @@ Old Varkel tied a dancing shoe to a miner’s boot and slipped them under the be
 
 When he lifts the rack, slip inside the swinging blue slipper before the boot comes round. Contact falls on frame 73 at 24 fps.
 
+## The last bowl
+
+### Tavia Rindle
+
+[Strike](animation/tavia-rindle.gif) · [Four views](../site/model-catalog/views/register-tavia_rindle.webp) · [Face study](tavia-rindle-face.jpg)
+
+Tavia laid the shoes in pairs to dry. She put the little one in her pocket and used its lace to sew a smile back onto the doll.
+
+When the little red shoe rises, cross behind the tub. The fifth splash travels farthest. Contacts fall on frames 46, 49 and 52 at 24 fps.
+
+### Dorn Crofter
+
+[Strike](animation/dorn-crofter.gif) · [Four views](../site/model-catalog/views/register-dorn_crofter.webp) · [Face study](dorn-crofter-face.jpg)
+
+Dorn leaves the spoon in yesterday’s bowl when he serves the ward. The bell has barely finished ringing before he hears it scrape the bottom.
+
+He steadies the green bowl and raises the ladle. Step outside the short downward swing. Contact falls on frame 49 at 24 fps.
+
+### Sylva Churn
+
+[Strike](animation/sylva-churn.gif) · [Four views](../site/model-catalog/views/register-sylva_churn.webp) · [Face study](sylva-churn-face.jpg)
+
+Sylva slid the headboard aside to let the runaway through. Years later she still measures the gap each morning before she sweeps the shavings away.
+
+Clear the loose joint before the third knock. Contacts fall on frames 31, 42 and 53 at 24 fps.
+
+### Eckel Tyne
+
+[Strike](animation/eckel-tyne.gif) · [Four views](../site/model-catalog/views/register-eckel_tyne.webp) · [Face study](eckel-tyne-face.jpg)
+
+Eckel weighed out an hour of his own sleep. He knows the stranger’s house by heart now, down to the loose board at the top of the stairs.
+
+Count the beat of the moth against the glass. Contact falls on frame 50 at 24 fps.
+
+### Polly Chimewell
+
+[Strike](animation/polly-chimewell.gif) · [Four views](../site/model-catalog/views/register-polly_chimewell.webp) · [Face study](polly-chimewell-face.jpg)
+
+Polly closed the songbook before the last verse. When the registrar demanded an encore her mother quietly took up the tune.
+
+The gilded page lifts. Move across the aisle before Polly sings the missing line. Contact falls on frame 48 at 24 fps.
+
+### Venna Sallow
+
+[Strike](animation/venna-sallow.gif) · [Four views](../site/model-catalog/views/register-venna_sallow.webp) · [Face study](venna-sallow-face.jpg)
+
+Venna set the boots on the scales herself. When the clerk asked for the owner’s name, she made him wait while she took the sand out of each heel.
+
+Wait for her to weigh the boots. Dodge across the staff as the salt swings back. Contact falls on frame 84 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

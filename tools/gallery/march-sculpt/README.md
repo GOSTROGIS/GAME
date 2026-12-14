@@ -2029,3 +2029,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#e
 * [Sut the Underclerk](../../../docs/animation/sut-the-underclerk.gif) · `sutunderclerk.py` · Contact falls on frame 50 at 24 fps.
 * [Hobbis Wax](../../../docs/animation/hobbis-wax.gif) · `hobbiswax.py` · Contact falls on frame 48 at 24 fps.
 * [Old Varkel](../../../docs/animation/old-varkel.gif) · `oldvarkel.py` · Contact falls on frame 73 at 24 fps.
+
+### The last bowl
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-last-bowl). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Tavia Rindle](../../../docs/animation/tavia-rindle.gif) · `taviarindle.py` · Contacts fall on frames 46, 49 and 52 at 24 fps.
+* [Dorn Crofter](../../../docs/animation/dorn-crofter.gif) · `dorncrofter.py` · Contact falls on frame 49 at 24 fps.
+* [Sylva Churn](../../../docs/animation/sylva-churn.gif) · `sylvachurn.py` · Contacts fall on frames 31, 42 and 53 at 24 fps.
+* [Eckel Tyne](../../../docs/animation/eckel-tyne.gif) · `eckeltyne.py` · Contact falls on frame 50 at 24 fps.
+* [Polly Chimewell](../../../docs/animation/polly-chimewell.gif) · `pollychimewell.py` · Contact falls on frame 48 at 24 fps.
+* [Venna Sallow](../../../docs/animation/venna-sallow.gif) · `vennasallow.py` · Contact falls on frame 84 at 24 fps.
