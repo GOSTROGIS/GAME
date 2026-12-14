@@ -6844,5 +6844,75 @@
       "combat": "f49cf0183ab395b552a751cb107f3b4bc1c995415363a1c7dcbd380bda65fcbf"
     },
     "sheetSha256": "024ed6ab8d460618819ddca08343de3ad87e4dba878a66ebb0d7683602b3ec0a"
+  },
+  "bestiary/spoutback": {
+    "sha256": "44b20f2197dd77e50cf58b2c18fac171edac1e64db3138af15c71803fe80ea06",
+    "portrait": "assets/bestiary/forms/gutter_weavers/spoutback-v1.png",
+    "portraitSha256": "17f1cf613f541138de6b3b1318a722466482df2119bea03d0e37c0c6bd54a05c",
+    "silhouette": "The first legs open away from two bristled mouthparts. A long drop of rain stretches below the crooked lip, then breaks into a stream.",
+    "rear": "A double turquoise waterline follows the bladder below the crossing cords. The legs reach a common floor on both sides.",
+    "views": {
+      "study": "8ef7ca4739629d84f81ca5f7390bae8e70542a54f536f1ec84ec49beec19364b",
+      "side": "eead6fa7b0a7387ae60d295f52a0b5f4f067ac3c715caa3c9aa9952b45111eff",
+      "rear": "6794e2b9c13b7b6b6e3abe21ff522baeba8fe3b0cd9f0c419e151e7d0a7e701b",
+      "combat": "b682f65290f9c07de3cdf0f40ad9fca7ee7119a5f31c110b4ed12e03cdce4161"
+    },
+    "sheetSha256": "f7507c0d42d8d403cf0be421f50c75c03698480c8446dd125b8b0ecb44f7286f"
+  },
+  "bestiary/notchbill": {
+    "sha256": "cdfd05d57e7ed37dbb51506b1f70b00dff030b1c78f79a447c481aaa13b13477",
+    "portrait": "assets/bestiary/forms/census_birds/notchbill-v1.png",
+    "portraitSha256": "a4684d2fea78caf55b61936f53b8c6793c92fc9b7b845de5c978d0366240bf60",
+    "silhouette": "An ivory stripe meets the eye above a notched brass bill. The raised toes make three separate prints.",
+    "rear": "Rows of paired brown coverts extend from the neck over the shoulder and meet the long tail fan.",
+    "views": {
+      "study": "b17644a066fa3c20d65d34e5011c512601d5893b06209f934f2201a59d4eb2a1",
+      "side": "083b28bcb95392f7cb077ac7a0d656100efe6465c5d09a190a154debf776e897",
+      "rear": "a923e6abde7ae04908ffe499e35df92ff7958a5f1a08b7c1463ffefd4508b4e0",
+      "combat": "ba0ccdd66121257351bb1af0fd876f3993d61d08db2ea1192bc77e235fa352de"
+    },
+    "sheetSha256": "c9922818adce3c2ca8c76c8c4eb3f9e3eda6518aa3f56a237138dbbd7f5b1f73"
+  },
+  "bestiary/clasp_burr": {
+    "sha256": "e6022e3dce9d94d98ede821cc4e12d240fe81361a6f5395113f4136ceb2dd09c",
+    "portrait": "assets/bestiary/forms/muster_thistles/clasp-burr-v1.png",
+    "portraitSha256": "69698bf0c1dc596da46bce59695d3d3b8d0999ae022e8c19b3970422bd2247b2",
+    "silhouette": "Tapered violet filaments rise in three layers above a ring of hooked green scales. Six articulated brass clasps open before the leap.",
+    "rear": "A dark central seam and two reinforced edges run the length of the plated shell. Each clasp has an inset tongue and a perforated leather strap.",
+    "views": {
+      "study": "1ffe9d5a9da1222fd6fab31151da1ae4807f27cb7149cf97e0816057eb73cbd3",
+      "side": "0487eee57e50065e52daccb3f78f8e15a87b081a9ab75a24407921c60fda29f5",
+      "rear": "ae8567e7409092c3c5cc70ca04f8e3dfdb0f91681524fec979b58bdd217b6e37",
+      "combat": "372c67258b75dc7af6591cacb38f04a05997bb0114139a1dfbf67f5496e61655"
+    },
+    "sheetSha256": "ce9ce0a07c74b29a83a8286f065983f34945622404da972316a33e2b67b3ce2b"
+  },
+  "bestiary/pollen_skater": {
+    "sha256": "605bbc8d3e8ac1df6eb4c785bf820d09d78446ebd432eeb9e58da5a42136feb1",
+    "portrait": "assets/bestiary/forms/pollen_ferrymen/pollen-skater-v1.png",
+    "portraitSha256": "c793282c0b93e6a56da5f06ee4dca6159af921fa06955b95e2316265f6cca0ef",
+    "silhouette": "Four fine feet skate while two forelimbs close around pointed black reeds. The suspended pollen sack swings opposite the active pole.",
+    "rear": "A lattice of fine veins crosses translucent wings. Individually curled digits secure each support and the net turns around the pollen grains.",
+    "views": {
+      "study": "26646a4087875a7bee7640fb2ac4bb1f70434336b9e9a56340d5bb73be9f09e4",
+      "side": "9a7421be996ce9220e99944a1eb4e0487488716f38abebcce8586f5e65d18b3b",
+      "rear": "171970d11a11cf4df469940d6aaf58063e25f30a7156d8db42df1ff0546dc3dd",
+      "combat": "63bca9d8db8d9f736c235ea137d802fa18e3366f7feb42e017c0449fe6b56c5a"
+    },
+    "sheetSha256": "136b3f017b6c2e13acbd2f507b43e5a7b8e3735a29c8318da20b2570997d5654"
+  },
+  "bestiary/crucible_pear": {
+    "sha256": "fd3339a2e0a0935e3a7d20e703c696314b141bf2a599ef8da9b8d549ff429d82",
+    "portrait": "assets/bestiary/forms/dross_orchard/crucible-pear-v1.png",
+    "portraitSha256": "700fcf7c5a9d2f107600bf0129e96870568af65804a613aa79dd71c508dac603",
+    "silhouette": "An uneven fissure separates two heavy cast shells. A hot seed turns behind the lip while four root clusters shift their weight.",
+    "rear": "The scorched copper leaf curls around its veins. Two bites interrupt the serrated edges and the bark divides into ten smaller forks under each heel.",
+    "views": {
+      "study": "8f2f5b50e96c418b2c733efb42c4840c16e6ff088943c8289fcdccbc91c1c0c6",
+      "side": "35f733407d0d4cdec65ad9b99def7ec5d1da729aec2407b802c1c72500485499",
+      "rear": "4c69ae865fb771fc8560cd777310b17555a93f0c9f3c5deba1c54d3d4381e810",
+      "combat": "f8ff4d2523d87f082debe921d620d04f66a9a00c370505db3104be64ca43f098"
+    },
+    "sheetSha256": "6d662d445fecba70950b6cc2a30ba8e410add4eb66141a44e13706218ec04aaa"
   }
 }

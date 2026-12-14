@@ -1,3 +1,4 @@
+import {receipts} from './production-receipts.mjs';
 import { registerHooks } from 'node:module';
 import assert from 'node:assert/strict';
 import { readActor, three, T } from './socket-body.mjs';
@@ -11,6 +12,11 @@ const hook=registerHooks({resolve(name,context,next){
 }});
 const {beastArts}=await import('../../site/fight/beast-arts.mjs');
 hook.deregister();
+const production=process.argv[2]??'../GAME-production/actor-production';
+const checked=await receipts('test-beast-arts',production,[
+  'socket-body.mjs','../../site/fight/beast-arts.mjs','../../site/fight/disciplines.mjs',
+  '../../site/fight/stats.mjs','../../site/fight/warden-arts.json'
+]);
 const total={Crush:0,Guard:0,Dart:0,Sigil:0};
 const supports=/foot|hoof|leg|thigh|shin|tarsus|walk|paw|pad/i;
 const forms=new Set();
@@ -18,7 +24,14 @@ for(const [id,spec] of Object.entries(fighters)){
   const body=beastAnatomy(id);
   if(!body)continue;
   forms.add(body.form);
-  const {scene,animations}=await readActor(id,spec,process.argv[2]??'../GAME-production/actor-production');
+  const {url,...details}=spec;
+  if(spec.key && checked.has(spec.key,[id,details,url.split('/actor-production/')[1],disciplines(id),body])){
+    total.Crush++;total.Guard++;
+    if(disciplines(id).includes('ranged'))total.Dart++;
+    if(disciplines(id).includes('magic'))total.Sigil++;
+    continue;
+  }
+  const {scene,animations}=await readActor(id,spec,production);
   const attack=T.AnimationClip.findByName(animations,'Attack');
   const clips=beastArts(id,scene,animations);
   const expected=['Crush','Guard'];
@@ -159,6 +172,8 @@ for(const [id,spec] of Object.entries(fighters)){
       if(id=='meridian_widow')for(const sign of [-1,1])checkPeak('Arc'+sign,12,7.9*Math.PI/180);
       if(id=='buoy_corpse')for(const sign of [-1,1])checkPeak('Chain'+sign,12,6.9*Math.PI/180);
       if(id=='gutter_shuttle')checkPeak('Drop',12,4.9*Math.PI/180);
+      if(id=='spoutback')checkPeak('Drop',12,4.9*Math.PI/180);
+      if(id=='notchbill')checkPeak('Jaw',12,8.9*Math.PI/180);
       if(id==='vigil_stag')for(let i=0;i<16;i++)checkPeak('Tag'+i,4+i);
       if(id==='suture_scorpion')for(const sign of [-1,1])checkPeak('Pincer'+sign,12);
       if(id==='wick_fox')for(const sign of [-1,1])checkPeak('Tail'+sign,12);
@@ -196,4 +211,5 @@ for(const [id,spec] of Object.entries(fighters)){
   mixer.uncacheRoot(scene);
 }
 assert(Object.values(total).every(n=>n>0));
+await checked.commit();
 console.log('Checked contact poses, support joints and guard loops across '+forms.size+' beast forms.',total);

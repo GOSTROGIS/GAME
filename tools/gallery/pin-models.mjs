@@ -51,7 +51,8 @@ if(process.argv.includes('--index')){
       await symlink(source,link);
     }
     for(const tool of ['index-yard.mjs','fit-road-gear.mjs']){
-      execFileSync(process.execPath,[fileURLToPath(new URL(tool,import.meta.url)),scratch],{stdio:'inherit'});
+      execFileSync(process.execPath,[fileURLToPath(new URL(tool,import.meta.url)),scratch,
+        ...(tool==='index-yard.mjs' ? [resolve(repo,'actor-production'),...process.argv.slice(3)] : [])],{stdio:'inherit'});
     }
   }finally{
     await rm(scratch,{recursive:true,force:true});

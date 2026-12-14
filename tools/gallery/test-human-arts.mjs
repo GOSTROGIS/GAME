@@ -1,3 +1,4 @@
+import {receipts} from './production-receipts.mjs';
 import {registerHooks} from 'node:module';
 import assert from 'node:assert/strict';
 import {readActor,three,T} from './socket-body.mjs';
@@ -10,10 +11,20 @@ const hook=registerHooks({resolve(name,context,next){
 }});
 const {humanArts}=await import('../../site/fight/human-arts.mjs');
 hook.deregister();
+const production=process.argv[2]??'../GAME-production/actor-production';
+const checked=await receipts('test-human-arts',production,[
+  'socket-body.mjs','../../site/fight/human-arts.mjs','../../site/fight/disciplines.mjs',
+  '../../site/fight/stats.mjs','../../site/fight/warden-arts.json'
+]);
 let total=0;
 for(const [id,spec] of Object.entries(fighters)){
   if(disciplines(id).length!==3)continue;
-  const {scene,animations}=await readActor(id,spec,process.argv[2]??'../GAME-production/actor-production');
+  const {url,...details}=spec;
+  if(spec.key && checked.has(spec.key,[id,details,url.split('/actor-production/')[1],disciplines(id)])){
+    total++;
+    continue;
+  }
+  const {scene,animations}=await readActor(id,spec,production);
   const baseline=JSON.stringify(animations.map(c=>T.AnimationClip.toJSON(c)));
   const clips=humanArts(id,scene,spec.yaw,animations);
   assert.equal(JSON.stringify(animations.map(c=>T.AnimationClip.toJSON(c))),baseline,id+" modified source clip");
@@ -45,4 +56,5 @@ for(const [id,spec] of Object.entries(fighters)){
   mixer.uncacheRoot(scene);
   total++;
 }
+await checked.commit();
 console.log('Distinct contact poses and normalized joint rotations on '+total+' humanoid rigs.');

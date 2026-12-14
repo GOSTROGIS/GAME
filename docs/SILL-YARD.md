@@ -3526,6 +3526,48 @@ The little weaver caught a loose thread and ran it back through the gutters of H
 
 The front leg draws the web tight. Pass the anchor before the rain falls. Contact falls on frame 48 at 24 fps.
 
+## Seeds of the next crossing
+
+### Spoutback
+
+[Strike](animation/spoutback.gif) · [Four views](../site/model-catalog/views/bestiary-spoutback.webp) · [Face study](spoutback-face.jpg)
+
+A rainspout emptied into the square. Halfway through the downpour it got up and walked away.
+
+Watch for two pulses in the cistern. Move across the spout as the second drop falls. Contact falls on frame 48 at 24 fps.
+
+### Notchbill
+
+[Strike](animation/notchbill.gif) · [Four views](../site/model-catalog/views/bestiary-notchbill.webp) · [Face study](notchbill-face.jpg)
+
+The bird tried every notch along the sill until one answered with the call of its mate.
+
+Count the inky footprints. Leave the line after the second mark. Contact falls on frame 49 at 24 fps.
+
+### Clasp Burr
+
+[Strike](animation/clasp-burr.gif) · [Four views](../site/model-catalog/views/bestiary-clasp_burr.webp) · [Face study](clasp-burr-face.jpg)
+
+One burr traveled the length of the march on a single coat. The next spring the whole hedgerow bloomed.
+
+Step past the spring when the six buckles open. Contact falls on frame 42 at 24 fps.
+
+### Pollen Skater
+
+[Strike](animation/pollen-skater.gif) · [Four views](../site/model-catalog/views/bestiary-pollen_skater.webp) · [Face study](pollen-skater-face.jpg)
+
+A skater carried pollen from flower to flower without once leaving the surface of the pond.
+
+Cross the wake on the sack side. Contact falls on frame 50 at 24 fps.
+
+### Crucible Pear
+
+[Strike](animation/crucible-pear.gif) · [Four views](../site/model-catalog/views/bestiary-crucible_pear.webp) · [Face study](crucible-pear-face.jpg)
+
+At the foundry a pear split down the middle. Inside the warm hollow, a seed had already begun to root.
+
+The split draws shut. Circle the unbroken side before the hot seed escapes. Contact falls on frame 48 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

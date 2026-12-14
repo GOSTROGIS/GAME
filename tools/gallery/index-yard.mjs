@@ -1,3 +1,4 @@
+import {receipts} from './production-receipts.mjs';
 import { bundle } from './bundled-fighters.mjs';
 // Refresh the clip ledger on promotion, from the exact bytes released by the studio.
 import { createHash } from 'node:crypto';
@@ -11,10 +12,17 @@ import { marchModelCaption, verifyMarchReviewImages } from './march-model-review
 const source = process.argv[2];
 if (!source) throw Error('Pass the actor-production directory of the production checkout.');
 await verifyMarchReviewImages(resolve(import.meta.dirname, '../..'));
+const ledger = new URL('../../site/fight/march-clips.json',import.meta.url);
+const previous = process.argv.includes('--changed-only') ? JSON.parse(await readFile(ledger,'utf8')) : {};
+const checked = await receipts('index-yard',process.argv[3]??source,['bundled-fighters.mjs','march-model-review.mjs']);
 const index = {};
 for (const key of Object.keys({...reviews,...actionReviews}).sort()) {
   const actor = catalog.actors[key];
   marchModelCaption(key, actor);
+  if (!bundle[key] && previous[actor.sha256]?.key===key && checked.has(key,previous[actor.sha256])) {
+    index[actor.sha256]=previous[actor.sha256];
+    continue;
+  }
   const bytes = await readFile(resolve(source, actor.model));
   const hash = createHash('sha256').update(bytes).digest('hex');
   if (hash !== actor.sha256 || bytes.length !== actor.bytes || bytes.readUInt32LE(8) !== bytes.length ||
@@ -43,6 +51,8 @@ for (const key of Object.keys({...reviews,...actionReviews}).sort()) {
     continue;
   }
   index[hash] = {key,frames};
+  checked.has(key,index[hash],true);
 }
-await writeFile(new URL('../../site/fight/march-clips.json',import.meta.url),JSON.stringify(index,null,2)+'\n');
+await writeFile(ledger,JSON.stringify(index,null,2)+'\n');
+await checked.commit();
 console.log(Object.keys(index).length+' reviewed courtyard fighters with six clips');

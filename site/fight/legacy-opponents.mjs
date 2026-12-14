@@ -2453,6 +2453,31 @@ export const legacyProfiles={
     move:[48,2.51,0,1.586,'The front leg draws the web tight. Pass the anchor before the rain falls.',.54],
     recovery:1.03
   },
+  spoutback:{
+    group:'bestiary',name:'Spoutback',region:'Hearthmere',
+    move:[48,2.64,0,1.559,'Watch for two pulses in the cistern. Move across the spout as the second drop falls.',.80],
+    recovery:1.18
+  },
+  notchbill:{
+    group:'bestiary',name:'Notchbill',region:'Hearthmere',
+    move:[49,1.921,0,1.519,'Count the inky footprints. Leave the line after the second mark.',.58],
+    recovery:1.23
+  },
+  clasp_burr:{
+    group:'bestiary',name:'Clasp Burr',region:'Graven March',
+    move:[42,2.407,0,1.859,'Step past the spring when the six buckles open.',{radius:0.479,engage:1.928}],
+    recovery:1.17
+  },
+  pollen_skater:{
+    group:'bestiary',name:'Pollen Skater',region:'Dunmire',
+    move:[50,2.215,0,1.441,'Cross the wake on the sack side.',.554],
+    recovery:1.16
+  },
+  crucible_pear:{
+    group:'bestiary',name:'Crucible Pear',region:'Cinderward',
+    move:[48,2.61,0,2.133,'The split draws shut. Circle the unbroken side before the hot seed escapes.',.53],
+    recovery:1.11
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

@@ -597,6 +597,32 @@ Build with `pnpm build:gallery`, then run `pnpm test:gallery`. In the
 check the selected equipment through the full action and compare the warning
 with visible contact. A catalog portrait alone does not unlock combat.
 
+### Repeat a production check after adding more actors
+
+The default commands above still read every reviewed model. If you have a clean
+`actor-production` checkout at the exact catalog revision, you can save local
+receipts for three costly checks. Start with a full run and hydrated GLBs.
+
+```sh
+node tools/gallery/pin-models.mjs ../GAME-production --index --record-verified
+node tools/gallery/test-human-arts.mjs ../GAME-production/actor-production --record-verified
+node tools/gallery/test-beast-arts.mjs ../GAME-production/actor-production --record-verified
+```
+
+On a later promotion, pass `--changed-only` in place of `--record-verified`
+to each command. The production checkout stores the three `yard-*.json` files
+locally in its Git directory. Keep those files private to the checkout where
+the checks succeeded. Each command checks the pinned manifest and the Git
+blob ID of the exact LFS pointer in HEAD. It can reuse a result only when
+the model digest, byte count, relevant inputs and validator versions match.
+New or changed actors still need their GLBs. Keep bundled actors, older
+revision pins and any actors needing new equipment fits available too.
+
+If the checker or runtime changes, hydrate the affected models before retrying.
+If you lose a receipt, run the full commands above to recreate it. Omit both
+flags to read the original files without relying on receipts. Continue the
+gallery, equipment, visual review and combat checks on every release.
+
 ## Compare the catalog
 
 After building the gallery, run `python3 tools/gallery/march-sculpt/catalog-sheets.py /tmp/catalog-review` with Pillow installed. Each row has the design painting, front, side, rear and combat angle. Use a fresh output folder per run. Add `--blockouts` to isolate public March GLBs whose bytes still match the original studies. That filter misses poor sculpts outside March and any model that changed without a visual improvement. Use the full sheets for the broader review and verify suspect silhouettes in Blender.
@@ -1899,3 +1925,19 @@ These recipes use the original GLBs from archive revision `28bf54a041f7daa222397
 |---|---|---|
 | `saltcompass.py` | `actor-production/work/actor-drafts/bestiary/salt_compass/salt-compass-authored.glb` | `c5033d8bc007076bcf48e17450d4b31ec83c18c328aea6ecc43a11169eff24bf` |
 | `guttershuttle.py` | `actor-production/work/actor-drafts/bestiary/gutter_shuttle/gutter-shuttle-authored.glb` | `dc11a8b32e4387dd6d3944cb6c0b87e87da1cdaedfe5360d8229e804af189d3a` |
+
+### Seeds of the next crossing
+
+Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Spoutback](../../../docs/animation/spoutback.gif) · `spoutback.py` · Contact falls on frame 48 at 24 fps.
+* [Notchbill](../../../docs/animation/notchbill.gif) · `notchbill.py` · Contact falls on frame 49 at 24 fps.
+* [Clasp Burr](../../../docs/animation/clasp-burr.gif) · `claspburr.py` · Contact falls on frame 42 at 24 fps.
+* [Pollen Skater](../../../docs/animation/pollen-skater.gif) · `pollenskater.py` · Contact falls on frame 50 at 24 fps.
+* [Crucible Pear](../../../docs/animation/crucible-pear.gif) · `cruciblepear.py` · Contact falls on frame 48 at 24 fps.
+
+These recipes use the original GLBs from archive revision `28bf54a041f7daa2223973e466582b076bcd4e12`. Check out that revision in a separate archive checkout with Git LFS, verify the model bytes and pass the listed file as `ORIGINAL.glb`.
+
+| Recipe | Original archive path | SHA-256 of the model |
+|---|---|---|
+| `spoutback.py` | `actor-production/work/actor-drafts/bestiary/spoutback/spoutback-authored.glb` | `beebe6df07efe3fc7008b81ab25632e5eda009ea5ef74ede15351405517b6668` |

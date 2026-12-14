@@ -626,6 +626,17 @@
       "Yield": 76
     }
   },
+  "e6022e3dce9d94d98ede821cc4e12d240fe81361a6f5395113f4136ceb2dd09c": {
+    "key": "bestiary/clasp_burr",
+    "frames": {
+      "Idle": 105,
+      "Move": 41,
+      "Attack": 82,
+      "Hit": 25,
+      "Victory": 96,
+      "Yield": 77
+    }
+  },
   "aa9848780420de09fe3ff1100d43f42096b545731b3d4c2f6c6eb017faa4e550": {
     "key": "bestiary/clinker_page",
     "frames": {
@@ -789,6 +800,17 @@
       "Hit": 39,
       "Victory": 128,
       "Yield": 106
+    }
+  },
+  "fd3339a2e0a0935e3a7d20e703c696314b141bf2a599ef8da9b8d549ff429d82": {
+    "key": "bestiary/crucible_pear",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b": {
@@ -2111,6 +2133,17 @@
       "Yield": 76
     }
   },
+  "cdfd05d57e7ed37dbb51506b1f70b00dff030b1c78f79a447c481aaa13b13477": {
+    "key": "bestiary/notchbill",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "ba4286e591000722063792bd54dd0cb85e767d7868822ea5c8df3ddcb070c72b": {
     "key": "bestiary/oasis_blister",
     "frames": {
@@ -2373,6 +2406,17 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "605bbc8d3e8ac1df6eb4c785bf820d09d78446ebd432eeb9e58da5a42136feb1": {
+    "key": "bestiary/pollen_skater",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "7bb94fcc9f31bebd69f7540d52a824cddf9654016fdf6ac716a925a96b076718": {
@@ -3147,6 +3191,17 @@
   },
   "94dcbc2a19c73c436ec24cc6b03ae086641a3a9f317bee9dbd559012d194ad2c": {
     "key": "bestiary/splinter_doe",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
+  "44b20f2197dd77e50cf58b2c18fac171edac1e64db3138af15c71803fe80ea06": {
+    "key": "bestiary/spoutback",
     "frames": {
       "Idle": 114,
       "Move": 46,

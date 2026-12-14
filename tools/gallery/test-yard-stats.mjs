@@ -382,6 +382,12 @@ test('all 344 original P0 and P1 sculpts have reviewed replacements in the Yard'
     return index;
   };
   const grade=field('Original grade'),status=field('Sculpt review'),yard=field('Yard');
+  const modeled=lines.filter(row=>row[field('Catalog model')]==='Yes');
+  assert.equal(modeled.length,714);
+  for(const row of modeled){
+    assert.equal(row[yard],'Yes',row[0]);
+    assert.notEqual(row[status],'Open',row[0]);
+  }
   const critical=lines.filter(row=>row[grade]==='P0');
   assert.equal(critical.length,170);
   const castRows=lines.filter(row=>row[0].startsWith('cast/'));
@@ -907,6 +913,24 @@ test('the salt road separates the kneeling pilgrim from floating relics',()=>{
   assert.equal(battleStats('gutter_shuttle').anatomy.form,'spider');
   assert(hasBeastVariants('bestiary/gutter_shuttle'));
   assert.deepEqual(disciplines('gutter_shuttle'),['melee', 'ranged']);
+});
+
+test('the last five illustrated forms carry the abilities of their bodies',()=>{
+  assert.equal(battleStats('spoutback').anatomy.form,'spider');
+  assert(hasBeastVariants('bestiary/spoutback'));
+  assert.deepEqual(disciplines('spoutback'),['melee', 'ranged']);
+  assert.equal(battleStats('notchbill').anatomy.form,'bird');
+  assert(hasBeastVariants('bestiary/notchbill'));
+  assert.deepEqual(disciplines('notchbill'),['melee', 'ranged']);
+  assert.equal(battleStats('clasp_burr').anatomy.form,'beetle');
+  assert(hasBeastVariants('bestiary/clasp_burr'));
+  assert.deepEqual(disciplines('clasp_burr'),['melee']);
+  assert.equal(battleStats('pollen_skater').anatomy.form,'mantis');
+  assert(hasBeastVariants('bestiary/pollen_skater'));
+  assert.deepEqual(disciplines('pollen_skater'),['melee']);
+  assert.equal(battleStats('crucible_pear').anatomy.form,'golem');
+  assert(hasBeastVariants('bestiary/crucible_pear'));
+  assert.deepEqual(disciplines('crucible_pear'),['melee']);
 });
 
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{

@@ -8,6 +8,11 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "crucible_pear": (120, 46, 88, 28, 112, 96),
+    "pollen_skater": (116, 48, 94, 26, 112, 76),
+    "clasp_burr": (105, 41, 82, 25, 96, 77),
+    "notchbill": (132, 54, 97, 28, 114, 91),
+    "spoutback": (114, 46, 100, 30, 116, 84),
     "gutter_shuttle": (120, 46, 88, 28, 112, 96),
     "buoy_corpse": (116, 48, 94, 26, 112, 76),
     "meridian_widow": (136, 62, 98, 31, 122, 97),
@@ -735,6 +740,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "crucible_pear",
+    "pollen_skater",
+    "clasp_burr",
+    "notchbill",
+    "spoutback",
     "gutter_shuttle",
     "horizon_kneeler",
     "salt_compass",
@@ -1939,6 +1949,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
             assert low > 0.001, (name, frame, low)
+        elif actor == "spoutback":
+            assert low > -0.008, (name, frame, low)
         elif actor == "salt_compass":
             assert low > -0.008, (name, frame, low)
         elif actor == "reflection_finch":
@@ -2000,6 +2012,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "cantor_oss":
             assert low > 0.01, (name, frame, low)
+        elif actor == "clasp_burr" and name == "Attack" and 28 <= frame <= 39:
+            assert low > 0.023, (name, frame, low)
         elif actor == "meridian_widow":
             assert low > 0.01, (name, frame, low)
         elif actor == "ropewalker":
@@ -2252,6 +2266,89 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "crucible_pear":
+
+        def windfall(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Leaf", "Stalk", "Seed", "Valve.-1", "Valve.1"} <= moving
+        for j in range(4):
+            foot = windfall(f"Toe.{j}")[:, :3, 3]
+            if name == "Move":
+                assert np.ptp(foot[:, 2]) > 0.14
+            else:
+                assert np.ptp(foot, axis=0).max() < 0.0001
+        if name == "Attack":
+            kernel = windfall("Seed")[:, :3, 3]
+            assert (
+                kernel[:, 1].argmin() == 48
+                and np.linalg.norm(kernel[48] - [0, -2.146, 0.886]) < 0.001
+            )
+    if actor == "pollen_skater":
+
+        def punt_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Wing.1", "Wing.-1", "Sack", "Pole.1", "Pole.-1"} <= moving
+        for s in [-1, 1]:
+            grip = np.linalg.inv(punt_track(f"Arm.{s}.Elbow")) @ punt_track(f"Pole.{s}")
+            assert np.ptp(grip[:, :3, 3], axis=0).max() < 0.0001
+            for i in range(2):
+                foot = punt_track(f"Leg.{s}.{i}.Foot")[:, :3, 3]
+                if name == "Move":
+                    assert abs(np.ptp(foot[:, 2]) - 0.119) < 0.0001
+                    assert (foot[:, 2] < 0.03101).sum() >= 23
+                else:
+                    assert np.ptp(foot, axis=0).max() < 0.0001
+        if name == "Attack":
+            assert np.argmin(punt_track("Pole.1")[:, 1, 3]) == 50
+            assert np.ptp(punt_track("Sack")[:, :3, :3], axis=0).max() > 0.91
+
+    if actor == "clasp_burr":
+
+        def snag(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(6):
+            z = snag(f"Foot.{i}")[:, 2, 3]
+            if name == "Move":
+                assert np.ptp(z) > 0.131
+            if name == "Attack":
+                assert z[33] > 0.611 and z[42] < 0.087
+                lock = np.linalg.inv(snag(f"Shin.{i}")) @ snag(f"Latch.{i}")
+                assert np.linalg.norm(lock[23, :3, :3] - lock[42, :3, :3]) > 1.291
+        if name == "Attack":
+            assert np.linalg.norm(snag("Clasp")[42, :3, 3] - [0, -1.928, 0.033]) < 0.001
+            assert np.linalg.norm(snag("Clasp")[42, :3, 0]) > 0.999
+
+    if actor == "notchbill":
+
+        def bill_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            heel = bill_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(heel[:, 2, 3]) > 0.27 and np.ptp(heel[:, 1, 3]) > 0.379
+        for i in range(3):
+            pulse = np.linalg.norm(bill_track(f"Print.{i}")[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert pulse.argmax() == 11 + i * 19 and pulse.max() > 0.999
+                assert bill_track("Foot.-1")[11 + i * 19, 2, 3] < 0.077
+            else:
+                assert pulse.max() < 0.001
+
+    if actor == "spoutback":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(8):
+            assert f"leg.{i}.3" in moving
+            if name == "Attack":
+                assert track(f"Rain.{i}")[:, 1, 3].min() < -1.96
+        if name == "Attack":
+            assert np.ptp(track("Drop")[:, 2, 3]) > 0.06
     if actor == "gutter_shuttle":
 
         def eaves(n):

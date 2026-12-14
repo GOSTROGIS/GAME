@@ -7720,6 +7720,75 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.346 if name == "combat" else 0.126))
             * 3
         )
+    if path.name == "spoutback":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.118, (0, -0.055, 0.85), 2.91),
+                    (1.454, 0.047, (0, 0.0, 0.85), 2.91),
+                    (3.14, 0.037, (0, -0.055, 0.85), 2.91),
+                    (0.67, 0.191, (0, -0.055, 0.85), 2.91),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "notchbill":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.327, 0.067, (0, -0.043, 0.779), 2.681),
+                    (1.45, 0.166, (0, -0.043, 0.779), 2.681),
+                    (3.14, 0.037, (0, -0.043, 0.779), 2.681),
+                    (0.96, 0.177, (0, -0.043, 0.779), 2.681),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "clasp_burr":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.248, 0.112, (0, -0.073, 0.873), 2.639),
+                    (1.457, 0.064, (0, -0.073, 0.873), 2.639),
+                    (3.14, 0.037, (0, -0.073, 0.873), 2.639),
+                    (-0.617, 0.141, (-0.03897, -0.05501, 0.81713), 2.848),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pollen_skater":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.194, 0.297, (0, 0, 0.916), 3.719),
+                    (-1.434, 0.157, (0, 0, 0.916), 3.719),
+                    (3.14, 0.137, (0, 0, 0.916), 3.719),
+                    (-0.973, 0.397, (0, 0, 0.916), 3.719),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "crucible_pear":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 1.043))
+        c.data.ortho_scale = 2.638
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)
