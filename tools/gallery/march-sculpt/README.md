@@ -1434,3 +1434,14 @@ Fit four wardrobes with `check-road-gear.mjs`. On the Reeve and Netling, run `ch
 * [Undertow Harpooner](../../../docs/animation/undertow-harpooner.gif) · `undertowharpooner.py` · Contact falls on frame 50 at 24 fps.
 * [Reefwife Karra](../../../docs/animation/reefwife-karra.gif) · `reefwifekarra.py` · Contact falls on frame 54 at 24 fps.
 * [Coral Reeve](../../../docs/animation/coral-reeve.gif) · `coral_reeve.py` · Contact falls on frame 68 at 24 fps.
+
+### The borrowed morning
+
+Fit five wardrobes with `check-road-gear.mjs`. On the Urn Moth, run `check-beast-variants.mjs` with WebGL and verify the colours of the bronze wire and plumes in each region.
+
+* [Redaction Warden](../../../docs/animation/redaction-warden.gif) · `redactionwarden.py` · The brackets hit on frames 36 and 54 at 24 fps.
+* [Receipt Soldier](../../../docs/animation/receipt-soldier.gif) · `receiptsoldier.py` · Contact falls on frame 50 at 24 fps.
+* [Fog Loaner](../../../docs/animation/fog-loaner.gif) · `fogloaner.py` · Contact falls on frame 49 at 24 fps.
+* [Dust Novice](../../../docs/animation/dust-novice.gif) · `dust_novice.py` · Contact falls on frame 56 at 24 fps.
+* [Comma-Blade Ascetic](../../../docs/animation/comma-blade.gif) · `commablade.py` · Contact falls on frame 42 at 24 fps.
+* [Urn Moth](../../../docs/animation/urn-moth.gif) · `urnmoth.py` · Contact falls on frame 53 at 24 fps.

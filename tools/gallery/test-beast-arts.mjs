@@ -80,6 +80,7 @@ for(const [id,spec] of Object.entries(fighters)){
       if(id==='choirmaster_without_lungs')checkPeak('Baton',12);
       if(id==='saint_of_closed_mirrors')for(const sign of [-1,1])checkPeak('Mirror'+sign,12);
       if(id==='coral_reeve')for(let i=0;i<8;i++)checkPeak('Polyp'+i,7+i);
+      if(id==='urn_moth')for(const sign of [-1,1])checkPeak('Wake'+sign,12);
       if(id==='prism_larva')for(let i=0;i<7;i++)checkPeak('Shadow'+i,6+i*2);
       if(id==='maw_behind_mercy'){
         for(const side of [1,-1]){

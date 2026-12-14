@@ -1208,6 +1208,42 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  redaction_warden:{
+    group:'bestiary',name:'Redaction Warden',region:'Hearthmere',
+    grazes:[[36,.32,-.596]],finalOffset:-.035,
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:2,focus:1},
+    move:[54,2.174,0,2.373,'The visor opens. Cross behind the seal before the brackets close.',.633],
+    recovery:1.167
+  },
+  receipt_soldier:{
+    group:'bestiary',name:'Receipt Soldier',region:'Graven March',
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:2},
+    move:[50,1.89,0,2.393,'Count the leaves on the case. Keep clear through the last numeral, then close in.',.452],
+    recovery:1.23
+  },
+  fog_loaner:{
+    group:'bestiary',name:'Fog Loaner',region:'Dunmire',
+    opponentTraining:{vigor:1,endurance:2,dexterity:1,resolve:2,focus:4},
+    move:[49,3.310,0,2.618,'The outline bulges from the cage. Step sideways as the glass seeds swing forward.',.67],
+    recovery:1.15
+  },
+  dust_novice:{
+    group:'bestiary',name:'Dust Novice',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:3,strength:1,dexterity:3,resolve:1,focus:1},
+    move:[56,2.743,0,2.389,'When the dust rings contract, step clear of the stolen footprint.',{radius:.53,engage:2.213,centers:[[-.231,2.213]]}],
+    recovery:1.09
+  },
+  comma_blade:{
+    group:'bestiary',name:'Comma-Blade Ascetic',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:4,resolve:1},
+    move:[42,2.01,0,2.31,'The palms close as the purple curve slips out of sight. Cross to the bare elbow before it sweeps back.',.54],
+    recovery:.91
+  },
+  urn_moth:{
+    group:'bestiary',name:'Urn Moth',region:'Hollow Abbey',
+    move:[53,2.35,0,1.74,'The two urns tip back. Step outside the silver arcs when they fold together.',.86],
+    recovery:.94
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

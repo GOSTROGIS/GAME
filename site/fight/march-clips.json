@@ -417,6 +417,17 @@
       "Yield": 58
     }
   },
+  "ad192e2caad4283f628744bac36551e8091cfa2c81c755d2a85c474b040a3625": {
+    "key": "bestiary/comma_blade",
+    "frames": {
+      "Idle": 111,
+      "Move": 41,
+      "Attack": 83,
+      "Hit": 23,
+      "Victory": 106,
+      "Yield": 84
+    }
+  },
   "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c": {
     "key": "bestiary/copper_pipe_crawler",
     "frames": {
@@ -549,6 +560,17 @@
       "Yield": 58
     }
   },
+  "144b97c5ff349bcd93407494d97593351c3ebd036a0659614f11689a15c44ac3": {
+    "key": "bestiary/dust_novice",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 100,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
+    }
+  },
   "699ca237e4265c19bd88ed8b8b668d10286e09bb6c71184f0e85435de3da915f": {
     "key": "bestiary/eastward_witness",
     "frames": {
@@ -624,6 +646,17 @@
       "Hit": 20,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "84779f63cabc92266c92a56485415312c90b88a503c8991d1c047fd17e455dba": {
+    "key": "bestiary/fog_loaner",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "a0bcfee1402d6533622ab1045475eaca07562db1aac14f55d998bc0ff413e5ed": {
@@ -1275,6 +1308,28 @@
       "Yield": 48
     }
   },
+  "aa56d63e2469a63ce8c31cf320d2fc28c0156e0327ea9be5c0559b7339036cb0": {
+    "key": "bestiary/receipt_soldier",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
+  "1f9115289e4a632ff6b208a72aae445a6187dfc69cbeaa9e1faabf8bc463f658": {
+    "key": "bestiary/redaction_warden",
+    "frames": {
+      "Idle": 118,
+      "Move": 42,
+      "Attack": 96,
+      "Hit": 31,
+      "Victory": 105,
+      "Yield": 99
+    }
+  },
   "e9ddbb781386407a205e3ffc5b96d109dd9fb7103e34ceb5dd8f41fb612c5e18": {
     "key": "bestiary/reed_witch",
     "frames": {
@@ -1790,6 +1845,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "3a89055efd19faac69d19f80cf553753b19fd1aafee55234198abe6bacea5a93": {
+    "key": "bestiary/urn_moth",
+    "frames": {
+      "Idle": 106,
+      "Move": 38,
+      "Attack": 100,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 80
     }
   },
   "13e6045cb19232dc5a0559bee21a451c50e49165fde8fd91a3219c1ae25a9495": {

@@ -1,5 +1,5 @@
 {
-  "revision": "56a9abe2cb6d2059bf6dc46f34f9a7ab818574ef",
+  "revision": "9e3f51ea26be7cab7c2ccd4ddaeed99e0b2062fd",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2257,14 +2257,14 @@
       }
     },
     "bestiary/redaction_warden": {
-      "model": "work/actor-drafts/bestiary/redaction_warden/redaction-warden-authored.glb",
-      "sha256": "0a3816657c1699ddd6902bf50fe78ba7f3faf06c38ab5b8546476a588d612970",
-      "bytes": 3265540,
+      "model": "work/actor-drafts/bestiary/redaction_warden/courtyard/model.glb",
+      "sha256": "1f9115289e4a632ff6b208a72aae445a6187dfc69cbeaa9e1faabf8bc463f658",
+      "bytes": 9377100,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "9e3f51ea26be7cab7c2ccd4ddaeed99e0b2062fd",
+        "timestamp": 1797213597
       }
     },
     "bestiary/cairn_maggot": {
@@ -2312,14 +2312,14 @@
       }
     },
     "bestiary/receipt_soldier": {
-      "model": "work/actor-drafts/bestiary/receipt_soldier/receipt-soldier-authored.glb",
-      "sha256": "b09ef15b435f9ab2caf5db5eec9390368f1b163e6d4480caa03d475741e51f4a",
-      "bytes": 6113140,
+      "model": "work/actor-drafts/bestiary/receipt_soldier/courtyard/model.glb",
+      "sha256": "aa56d63e2469a63ce8c31cf320d2fc28c0156e0327ea9be5c0559b7339036cb0",
+      "bytes": 11395972,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "9e3f51ea26be7cab7c2ccd4ddaeed99e0b2062fd",
+        "timestamp": 1797213597
       }
     },
     "bestiary/trench_waif": {
@@ -2422,14 +2422,14 @@
       }
     },
     "bestiary/fog_loaner": {
-      "model": "work/actor-drafts/bestiary/fog_loaner/fog-loaner-authored.glb",
-      "sha256": "441f2205c47549b481d718962667ecd475ceb829808b160c3ee717ad862a8564",
-      "bytes": 4463156,
+      "model": "work/actor-drafts/bestiary/fog_loaner/courtyard/model.glb",
+      "sha256": "84779f63cabc92266c92a56485415312c90b88a503c8991d1c047fd17e455dba",
+      "bytes": 9449868,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796970918,
-        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
+        "commit": "9e3f51ea26be7cab7c2ccd4ddaeed99e0b2062fd",
+        "timestamp": 1797213597
       }
     },
     "bestiary/knot_leg_magus": {
@@ -2532,14 +2532,14 @@
       }
     },
     "bestiary/dust_novice": {
-      "model": "work/actor-drafts/bestiary/dust_novice/dust-novice-rebuilt.glb",
-      "sha256": "34f38dc2c4aa9c6a803c0b92c20221f79a55a8310a10229b33f42af4ebc4e4a3",
-      "bytes": 6398044,
+      "model": "work/actor-drafts/bestiary/dust_novice/courtyard/model.glb",
+      "sha256": "144b97c5ff349bcd93407494d97593351c3ebd036a0659614f11689a15c44ac3",
+      "bytes": 8006940,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "9e3f51ea26be7cab7c2ccd4ddaeed99e0b2062fd",
+        "timestamp": 1797213597
       }
     },
     "bestiary/mute_porter": {
@@ -2565,14 +2565,14 @@
       }
     },
     "bestiary/comma_blade": {
-      "model": "work/actor-drafts/bestiary/comma_blade/comma-blade-rope.glb",
-      "sha256": "8c8a7d26bd05ab6979e211219790d04c871ae217ab7af276371986bdde2ed2a1",
-      "bytes": 2286012,
+      "model": "work/actor-drafts/bestiary/comma_blade/courtyard/model.glb",
+      "sha256": "ad192e2caad4283f628744bac36551e8091cfa2c81c755d2a85c474b040a3625",
+      "bytes": 10352164,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "9e3f51ea26be7cab7c2ccd4ddaeed99e0b2062fd",
+        "timestamp": 1797213597
       }
     },
     "bestiary/breathless_note": {
@@ -2587,14 +2587,14 @@
       }
     },
     "bestiary/urn_moth": {
-      "model": "work/actor-drafts/bestiary/urn_moth/urn-moth-authored.glb",
-      "sha256": "f08c60c8d255e3ba47361c331dd27f2b2d25e5ee356d4100a1235e91765e62bc",
-      "bytes": 6113108,
+      "model": "work/actor-drafts/bestiary/urn_moth/courtyard/model.glb",
+      "sha256": "3a89055efd19faac69d19f80cf553753b19fd1aafee55234198abe6bacea5a93",
+      "bytes": 5003000,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948496,
-        "commit": "5b74e5624f208d0d6660700b7867312c26dc2469"
+        "commit": "9e3f51ea26be7cab7c2ccd4ddaeed99e0b2062fd",
+        "timestamp": 1797213597
       }
     },
     "bestiary/interval_thief": {

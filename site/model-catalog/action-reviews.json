@@ -3680,5 +3680,89 @@
       "combat": "252da059cf1a18a18dc052b4721af4784918cb10ce627c9d3064d2837ca8ac73"
     },
     "sheetSha256": "a339b48f51cc6dae0e85902a19927869f4fae5a6e1e933c05fed56b4ce3c1220"
+  },
+  "bestiary/redaction_warden": {
+    "sha256": "1f9115289e4a632ff6b208a72aae445a6187dfc69cbeaa9e1faabf8bc463f658",
+    "portrait": "assets/bestiary/forms/ashbound/redaction-warden-v1.png",
+    "portraitSha256": "f1129a280cc24440bd887bf506ab1f95a11827993071c71cfdc6b7fb5cc9a9ef",
+    "silhouette": "A vertical gap divides the visor, collar and dark wool coat. The steel brackets widen with both halves of the helmet, then snap inward. A cylindrical archive seal tops the long staff.",
+    "rear": "Overlapping rounded pauldrons flank the split collar. Dark lining and ragged outer panels part around the boots. Three capped scrolls hang from the right hip.",
+    "views": {
+      "study": "eca09fd57a9e41b92e65b168897962e9f445e8b8492732739ed2feaea7f14175",
+      "side": "567f4d147b841f450839a05abb949648a34f84a7795fc10cde6e8cff563ae489",
+      "rear": "7d9ea640bbfb2dc4f825d3600afcd22ac955cf61a9376c9068c877c557c6bb9d",
+      "combat": "4e4dfd926abd83340df785eb4e131e4f297e87abea7b9869410f85108c5f5b61"
+    },
+    "sheetSha256": "75987a95fa80c8c8a7ead741fbd4d8cc874b597168136d937037641a2a895904"
+  },
+  "bestiary/receipt_soldier": {
+    "sha256": "aa56d63e2469a63ce8c31cf320d2fc28c0156e0327ea9be5c0559b7339036cb0",
+    "portrait": "assets/bestiary/forms/march-deserters/receipt-soldier-v1.png",
+    "portraitSha256": "c3a74e6fded66a80e84e1225f22ae012ffa46518b45a38b600400aec1195a175",
+    "silhouette": "A black slit divides the riveted helm. Stamped ration sheets peel from the elbows and shins below overlapping shoulder plates. Watch the exposed leaves on the dispatch case count down from III through II to I as the private turns.",
+    "rear": "Two studded straps cross the convex backplate towards a brass ration seal. A ring of overlapping steel panels covers the hips. The dispatch case swings separately from the raised forearm, with another printed receipt stitched down its side.",
+    "views": {
+      "study": "ba2d11d473fd6f86354f8d87e335d4480c13cc5ebdebb148ce47ca199dce339a",
+      "side": "fd9e0d76cef7f9cbaae1accc01df2ca470729cb80efeb75a3dfdfbfcb78bff04",
+      "rear": "41ca01822abae84484955890ca080ef20e14fc27a9d2216c42192274223d82f7",
+      "combat": "5e3e48bccd970b92a1809b0e4186971ac8d2c41050dfb7dff78f761c2e796377"
+    },
+    "sheetSha256": "429be83bc32c19cd20dc4150a99a14ef4dbcadcb944cb9a398cc7e810bbb1d93"
+  },
+  "bestiary/fog_loaner": {
+    "sha256": "84779f63cabc92266c92a56485415312c90b88a503c8991d1c047fd17e455dba",
+    "portrait": "assets/bestiary/forms/reed-coven/fog-loaner-v1.png",
+    "portraitSha256": "6d1f4af4858a708c64a3fbde668becd7e2aba6517874e4e5ae06a344d6526b9a",
+    "silhouette": "A thorned, hollow mask leans out over a wicker egg of luminous glass. The front debtor moves independently of the darker forms behind it. Each of the six bent fingertips suspends a separate glass seed on a swaying double cord.",
+    "rear": "Crossed lashings hold bowed willow staves over the barrel. Two knuckles hinge the brass door opposite its padlock. Shadows crowd the hatch under a collar of folded leaves. Splayed twig feet carry the weight.",
+    "views": {
+      "study": "057c5cf3c8a407997eeeb8aad778e45ff3b2ae56eaa0b2c97558904c2f70e120",
+      "side": "c827088c55641f4bfb1a591260fe9b18bc6527b66cf98f0e2b04cab3f383a080",
+      "rear": "ddf8d944da8ef8251ab8e5b2204ceb815f1f555ffda667b9f968f9f7ed2dfa45",
+      "combat": "d9e982bdd385f537acca8e2e94707d76f2d33badce6ce26a2ddd26e002ac985a"
+    },
+    "sheetSha256": "8436bccb5103245204c6fdabdf52b70ccad4ace882a0ea9cbbbcfb06279b9bc5"
+  },
+  "bestiary/dust_novice": {
+    "sha256": "144b97c5ff349bcd93407494d97593351c3ebd036a0659614f11689a15c44ac3",
+    "portrait": "assets/bestiary/forms/hush-order/dust-novice-v1.png",
+    "portraitSha256": "9068a6ec8110ac788104739f11fd764c2d645048d736ee59a7117fb304de61e9",
+    "silhouette": "A twisted three-ply rope outlines an absent body. Twelve rings of grit tighten as the upper hand releases a stolen footprint. Five individually shaped digits curl on each hand and five toes fan away from each heel.",
+    "rear": "The cowl is hollow at the front and ribbed over the back. The lower loop crosses behind the two staggered ankles. Fraying wrist tablets hang from separate pivots so the hands can pass one another in depth.",
+    "views": {
+      "study": "cc75c720cc43119ccaa3b823adcd87c2ced28cf19d3d68d00336d6fae1c50d13",
+      "side": "e8a0a0e59e4de61cdb55fce39bdc6a92053eedb5e678ad150bef537eeb54e796",
+      "rear": "bd7075d2c8a9a6ee4e2b769392fa18fc0924bbb5bd47deba256dc323ac843a30",
+      "combat": "1aa42c00ed167245faf1fb4899433f24db4f4e283d1c88ebf23e81d658e24ca3"
+    },
+    "sheetSha256": "e440180eaa4fe6e46ef8eb34398b2b5d15f2ed2f6c6db2dc6139cbb3d80fedd9"
+  },
+  "bestiary/comma_blade": {
+    "sha256": "ad192e2caad4283f628744bac36551e8091cfa2c81c755d2a85c474b040a3625",
+    "portrait": "assets/bestiary/forms/hush-order/comma-blade-v1.png",
+    "portraitSha256": "62d9960d8368bfa01d63c21bd323e9cc2a9269283941673775c19b0aca4143c4",
+    "silhouette": "A loop of plaited rope rises from the heels to the rim of a deep empty hood. The wrists meet the hips. Carved hands curl inward while an open violet crescent hangs behind one elbow.",
+    "rear": "Ribs of pumice linen fold across the arch. Sleeves wrap the shoulders in four tiers. The shift of the rope carries two loose strips of cloth at the calves.",
+    "views": {
+      "study": "7fbe79e37f96f7d0f3b5b0f70d133a78c67ae5b35c0c7dbce934cec293e7d067",
+      "side": "51fec36fa32df51bc8eeaa89e0e76a2914b0f4bc2d092e671e203adbe011880c",
+      "rear": "90aa1a8425975041d55cbe14a1979a8faa8b6f26459876da5332b92cd5b73dcb",
+      "combat": "b6a46584a6ee5eb7ccf345fb80f8f3d93cf4485f86d1ebfa7c194962ae3e0b6e"
+    },
+    "sheetSha256": "681fb78d45df5b946f35703cf1219828493e923c134707bb89d5a41944ed511c"
+  },
+  "bestiary/urn_moth": {
+    "sha256": "3a89055efd19faac69d19f80cf553753b19fd1aafee55234198abe6bacea5a93",
+    "portrait": "assets/bestiary/forms/echo-choir/urn-moth-v2.png",
+    "portraitSha256": "53463719724bf60ce1b155e6a72e24b1821521f4cbed1148433b0f73af359f27",
+    "silhouette": "Two hollow violet vessels open towards a ringed thorax. Layered limbs and bronze wires bridge both shoulders, with pale wakes curling from the narrow ends.",
+    "rear": "A row of bronze hoops crosses the back. Fine ridges follow each vase to its lip. An articulated tail of seventeen filaments falls away from the abdomen.",
+    "views": {
+      "study": "0f4b911fe661a8e2f33700a51ad505b6145dfc1173c72ae07454da4d1512d021",
+      "side": "cba6812bb4bb786c9f1e9fcb895b850d84ea048069715cb5855b304a51168fac",
+      "rear": "92ef83165df668fb662ddc74b2260a63eab2e500d838329707bf7b292d7da808",
+      "combat": "a058ddcf1a90c8f64cdb1f8e7f8c224299a472153dbbabdeea3a124b1fb5aa6a"
+    },
+    "sheetSha256": "69f672607fa9d5d1613f350c307595af1fb2ccf9151f2c271e8dd9afd55f9652"
   }
 }

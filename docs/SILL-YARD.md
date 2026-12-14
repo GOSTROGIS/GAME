@@ -1642,6 +1642,56 @@ The Reeve kept a separate mouth for every unpaid toll. When Karra rang the brass
 
 The reef votes clockwise. Move off the glowing mark when the last red mouth opens. Contact falls on frame 68 at 24 fps.
 
+## The borrowed morning
+
+### Redaction Warden
+
+[Strike](animation/redaction-warden.gif) · [Four views](../site/model-catalog/views/bestiary-redaction_warden.webp) · [Face study](redaction-warden-face.jpg)
+
+The Warden crossed Karra’s name from the duty roll. Two halves of his helmet read the page separately. The left saw an empty line. The right saw the name return in wet salt.
+
+The visor opens. Cross behind the seal before the brackets close. The brackets hit on frames 36 and 54 at 24 fps.
+
+### Receipt Soldier
+
+[Strike](animation/receipt-soldier.gif) · [Four views](../site/model-catalog/views/bestiary-receipt_soldier.webp) · [Face study](receipt-soldier-face.jpg)
+
+A soldier of the Ninth found the wet name on a receipt in his sleeve. Beneath it lay a full account of his wages. The sum ran to three roads, one bell and a day in the company of the living.
+
+Count the leaves on the case. Keep clear through the last numeral, then close in. Contact falls on frame 50 at 24 fps.
+
+### Fog Loaner
+
+[Strike](animation/fog-loaner.gif) · [Four views](../site/model-catalog/views/bestiary-fog_loaner.webp) · [Face study](fog-loaner-face.jpg)
+
+The Loaner offered the soldier one morning in a glass cage. He could take his old road home through the fog, provided he returned the morning before the service under the abbey floor.
+
+The outline bulges from the cage. Step sideways as the glass seeds swing forward. Contact falls on frame 49 at 24 fps.
+
+### Dust Novice
+
+[Strike](animation/dust-novice.gif) · [Four views](../site/model-catalog/views/bestiary-dust_novice.webp) · [Face study](dust-novice-face.jpg)
+
+The Novice pressed the missing soldier’s footprint into the dust. A second print appeared beside it. One pointed toward the Warden’s gate and the other pointed down the crypt stairs.
+
+When the dust rings contract, step clear of the stolen footprint. Contact falls on frame 56 at 24 fps.
+
+### Comma-Blade Ascetic
+
+[Strike](animation/comma-blade.gif) · [Four views](../site/model-catalog/views/bestiary-comma_blade.webp) · [Face study](comma-blade-face.jpg)
+
+The Blade studied the duty roll until she found a place to insert a pause. For the space of that breath the soldier could cross the abbey threshold and answer for himself.
+
+The palms close as the purple curve slips out of sight. Cross to the bare elbow before it sweeps back. Contact falls on frame 42 at 24 fps.
+
+### Urn Moth
+
+[Strike](animation/urn-moth.gif) · [Four views](../site/model-catalog/views/bestiary-urn_moth.webp) · [Face study](urn-moth-face.jpg)
+
+Every morning the moth passed between the two prints, tipping ash out of one urn and catching it in the other. When a voice answered the roll at last, both urns came back empty.
+
+The two urns tip back. Step outside the silver arcs when they fold together. Contact falls on frame 53 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

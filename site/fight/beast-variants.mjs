@@ -213,6 +213,7 @@ const warningMaterials = {
   'Salt crust': ['Smoked glass','White glint','Tarnished mounts','Dark backing','Lost horizon'],
   'Tide skin': ['Shadow knot','Blue chest light','Fish glass','Pupil','Flax'],
   'Red reef': ['Dissenter','Verdict','Ocean glass','Conch','Throat'],
+  'Violet stoneware': ['Bronze wire','Soot depth','Milk glass','Trail light'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],

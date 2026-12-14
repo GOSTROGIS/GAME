@@ -52,6 +52,7 @@ function bind(model,yaw,form,id){
     }
     else if(id==='coral_reeve'&&n==='lamp')part='focus';
     else if(id==='moonless_netling'&&n==='net3')part='web';
+    else if(id==='urn_moth'&&/^wake-?1$/.test(n))part='plume';
     else if(id==='the_borrowed_saint'&&/^arm-?[1-4]$/.test(n)){
       part='votive';
       band=Number(n.at(-1));
@@ -154,6 +155,7 @@ function motion(name,body,t,{part,side:s,band}){
       const peak=(7+band)/24;
       return [0,0,(band%2?-1:1)*11*wave(t,peak-.20,peak,peak+.20)];
     }
+    case 'plume':return [0,s*(name==='Sigil'?12*hit-5*wind:0),0];
     case 'baton':return [name==='Sigil'?28*wave(t,.18,.5,.72):0,0,0];
     case 'balance':return [0,0,name==='Sigil'?14*wave(t,.24,.5,.8):0];
     case 'votive':{

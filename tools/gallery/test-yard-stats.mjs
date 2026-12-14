@@ -249,6 +249,17 @@ test('Karra and the coastal patrol outfit independently of the Netling and Reeve
   assert.deepEqual(disciplines(reef),['melee','magic']);
 });
 
+test('the borrowed morning has five humanoid builds and a flying urn',()=>{
+  const guests=['redaction_warden','receipt_soldier','fog_loaner','dust_novice','comma_blade'];
+  checkOpponentPresets(guests);
+  for(const id of [...guests,'urn_moth']){
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(a=>a.id===id).name);
+    assert.equal(hasBeastVariants('bestiary/'+id),id==='urn_moth');
+  }
+  assert.equal(battleStats('urn_moth').anatomy.form,'moth');
+  assert.deepEqual(disciplines('urn_moth'),['melee','magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',
