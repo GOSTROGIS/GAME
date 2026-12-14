@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['sidra_weft', {
+    house: 'penny_mourners',
+    alt: "A face appears inside Sidra Weft’s caned chair seat as she lifts it above the candle lantern.",
+  }],
+  ['neris_cade', {
+    house: 'bitter_guard',
+    alt: "Neris Cade raises her salt-crusted skimmer beside boiling vats. A copper braid, five silver spoons and a sealed appeal hang over her oxblood apron.",
+  }],
+  ['lysa_odd', {
+    house: 'ash_porters',
+    alt: "Lysa Odd stands at Ember Gate in a spotless white apron, her dimples deepening as she holds up a tiny red bootie and leans on a walking stick.",
+  }],
+  ['kiva_meade', {
+    house: 'lock_brethren',
+    alt: "Kiva Meade holds three organ pipes above the flood and curls her plum-stained fingers toward the chapel door.",
+  }],
+  ['linnet_gowe', {
+    house: 'pale_assize',
+    alt: "Linnet Gowe raises his silver brush. Two brown mice peer over a crumb box and a white mouse rides his gold cape.",
+  }],
+  ['damra_kite', {
+    house: 'chain_divers',
+    alt: "Damra grips the ring chain in one hand and holds the cabin’s dry bread in the other, a tarnished lantern hanging below her crossed harness.",
+  }],
   ['petrel_wick', {
     house: 'rime_watch',
     alt: "Petrel Wick sings over a wreck, bracing a silver lyre against her sash as she lifts a knotted sounding line.",

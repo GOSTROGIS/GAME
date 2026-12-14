@@ -7334,5 +7334,89 @@
       "combat": "0af2670b71cee8eedefa6cb5f9ea02f29734033db803c5776ac35e95cb9a926e"
     },
     "sheetSha256": "67da7c78b931b9f3561e28447833fb050753a3e1ef1851cbea1ea907ac48ba38"
+  },
+  "register/sidra_weft": {
+    "sha256": "758d311e5daff5b9aa14f2672f27be3732af981ca72328497d4fa1e0ee1a043f",
+    "portrait": "site/factions/penny_mourners/sidra_weft.png",
+    "portraitSha256": "b2b6a5159b2e51c921dca0e77c9d6922cf273b4a33bcf47a2ea3c3ce23b190d8",
+    "silhouette": "Pale plaits studded with pennies above the woven chair seat. The lamp swings behind the lattice and the debtor’s confession takes the form of a face.",
+    "rear": "The loose ends of a cane coil hang from the three leather ties on her back. Each purse and each penny earring swings separately.",
+    "views": {
+      "study": "d256d63132df992e48e8f6656038ff480e7967b3ba4d09e7c64a493649337656",
+      "side": "8731a57bb550f40bd25bc776aaa57e83768d0f8ac0388f66762ae37ce2a466cb",
+      "rear": "d5c1f5cf9b13e2a40338fb698d66a621354fce6e94ea0d4ce439c4773f8f43ae",
+      "combat": "df8cf81e68a446617cbd3d398e56bc52f4027ae7b7cd022ad447ee5b55992a5c"
+    },
+    "sheetSha256": "759edbc44c01bd6c26dcf5551a207b149f320194ff57b79460dfec057474aa20"
+  },
+  "register/neris_cade": {
+    "sha256": "c80f7fe316160cce372103e3c82012520152fdeebebd6f88c60044d9848ffe1e",
+    "portrait": "site/factions/bitter_guard/neris_cade.png",
+    "portraitSha256": "9f934ceb9713d87e0e2cbe19d8d57c9811633937d76463828010c19d8ee1a4e5",
+    "silhouette": "A rope of copper hair hangs over the oxblood apron, braced between a pierced skimmer and a chained brine pot. Five spoons and a sealed writ hang from the waist.",
+    "rear": "Puffed sleeves turn back at the elbows. Layers of indigo wool and salt-encrusted seams clear the fur trim at the boots.",
+    "views": {
+      "study": "6a721cd91818e34598f1913651436f97821bd956a963bc0cda9b7dda4d5ee594",
+      "side": "cb3143faeed6b07f5fe21c7110a1ade038b8a8899cea921eb0cd48b0c7dd0ae0",
+      "rear": "2cc06636ef9c3a6c576b63089500ffa444b0f40614320cf685f43f82688ee42e",
+      "combat": "0a978a55fc6ca41cd9582f605700496a0c9bfce4e46e50ec7fcdafcef2548acd"
+    },
+    "sheetSha256": "a225fe1cc117fb3289518e795e0f58c8f42d3cb12c72bd4503c0d3339cfb8387"
+  },
+  "register/lysa_odd": {
+    "sha256": "6dd738e0a7c1bf7e5f4f66a4b131fa476d15208c13a11a0ea077c15c95383f84",
+    "portrait": "site/factions/ash_porters/lysa_odd.png",
+    "portraitSha256": "2d0e00385a5c625be1df9343fa40661c44795d98ac4152325fd1e7bd5e9beb95",
+    "silhouette": "A child’s red bootie in one hand and an old woman’s walking stick in the other. The same laugh leaves dark dimples in her face.",
+    "rear": "A woven willow basket full of cold ash rides between the crossed leather harness straps.",
+    "views": {
+      "study": "e6ed2a830e008330d53f436b410ddd27dbe1d3c7018459cd8acad4a30666f57a",
+      "side": "b5061eac5d6769107d8d9b3e14a1af32515d7d30559cde3de759df817be4440c",
+      "rear": "b47e34de2442c8d180618017399dc09d2bfc28335c845d6b72183544fe07a70c",
+      "combat": "352e9ef049fe79ef3d84f08bb9801eec43eb6ba7cfe861b50711c85e24ebbe39"
+    },
+    "sheetSha256": "5db46ea9f86d8b01d160458c733eecdfc4162dd48681a1d006e78f49dcdae129"
+  },
+  "register/kiva_meade": {
+    "sha256": "647a422c1aa0100369b3f0e8386414b8dadd3b3be923ad7a7145152bfcf7a722",
+    "portrait": "site/factions/lock_brethren/kiva_meade.png",
+    "portraitSha256": "abbe8e0026c215da0ba0fa6350c33b8ffe909984d0e1b5a45ccf6b11570d25ff",
+    "silhouette": "A scalloped gate frames the choir usher. Five plum-stained fingers beckon beside three open organ pipes.",
+    "rear": "Pleats of the long veil fan from a corroded gate. Gold welts, bell sleeves and a net of plums trail behind her call.",
+    "views": {
+      "study": "c1570d5cd776012780d99f0aeeb96af7987afe354d6afa63c00f9259f4c0fa03",
+      "side": "0a2854fe829797e0672f5121dbdad5dbe5fbd4988e5213e3f230d26b22713ec7",
+      "rear": "35d99188cb44f8d965afe971c4eb3b8084d046671317af1d72b518634997e472",
+      "combat": "f078cbe082228ee20021893fc3fa4889075527d07bc58b645a6e5a9c1a23da25"
+    },
+    "sheetSha256": "029f3dccd827cf514c5634e4d546025540392648a252987156c1025107307e2a"
+  },
+  "register/linnet_gowe": {
+    "sha256": "9e89fd7386adc7e5d7fbce27e312bf1e9550ac462e7b9d07f07b57d5d8c52292",
+    "portrait": "site/factions/pale_assize/linnet_gowe.png",
+    "portraitSha256": "1617ef1700392adb4a713ea2550d2f166b0dd16b7fd5c58395460edbf5fd9f8e",
+    "silhouette": "Linnet turns his silver brush across the crumb box. Two brown mice rise over its rim while a third, white mouse sniffs over the edge of his mantle.",
+    "rear": "A line of dark arches follows the uneven hem of the gold half cape. A curling tail catches the light over the right sleeve.",
+    "views": {
+      "study": "9406c09760b7abe1ad6c4f7038d78da00ad2e871ac28cefc66686aadc00890b6",
+      "side": "f27f6510e6db65e2a9e0e93230f783a140d894129189e3977ec35b1acf098fc2",
+      "rear": "d7cbe5d94f45c1ebb0351f1a9e7ab1ae63f4ff5ec1f0a810ea0db0f1afa6d57f",
+      "combat": "fc70fd87ebb0886315f5978c49d5f5a0ad7a14a350835b17e4c778640da979bc"
+    },
+    "sheetSha256": "b26118765ed6f9eb426414daf3e363de394c4f57bef654e95ec590239e87bec7"
+  },
+  "register/damra_kite": {
+    "sha256": "12082b72f81cf306e72be443acf778980ca4165808830d2cdf150cb94fa6b8d4",
+    "portrait": "site/factions/chain_divers/damra_kite.png",
+    "portraitSha256": "f5fe642c8488a17f30bfb8b50288d3ee99bbac4044d393d848e632c2f84e75f1",
+    "silhouette": "White lashes and a scarred brow over a loosened strip of sailcloth. A dry crust sits on one open hand. Six interlocked iron links swing a salvage ring from the other.",
+    "rear": "The two canvas straps cross again behind the shoulders. A short tether flicks backward with a sudden tug. Barnacles cling to the lead soles and the glass lamp hangs from her hip.",
+    "views": {
+      "study": "8e56fca8258de6a1271f7567346bd04cd1af8884212ce597bbb448ffc7848339",
+      "side": "09c4819ff092151576ea6fce5a049cdc5226c90a9e117e68d7f1ece8083ff780",
+      "rear": "ea5f19adc9da866781179c06793e1a40b621a3afe3eb7911f5c536a890e4bb92",
+      "combat": "380d1c4d0a3b6bd93a86025689825a264c63d5cd3d36d7953f943976e09e7392"
+    },
+    "sheetSha256": "f615dad4a6d99cab21e322ad093e632eb4fb9346447cbc3c828dc3110d12338b"
   }
 }

@@ -7105,6 +7105,17 @@
       "Yield": 76
     }
   },
+  "12082b72f81cf306e72be443acf778980ca4165808830d2cdf150cb94fa6b8d4": {
+    "key": "register/damra_kite",
+    "frames": {
+      "Idle": 156,
+      "Move": 46,
+      "Attack": 121,
+      "Hit": 32,
+      "Victory": 183,
+      "Yield": 98
+    }
+  },
   "d22f51f8aa9c3afdea0be4f9cf8058756d69ec429b847e0e0ec14ae6a22d9d46": {
     "key": "register/dilla_crimp",
     "frames": {
@@ -7479,6 +7490,17 @@
       "Yield": 80
     }
   },
+  "647a422c1aa0100369b3f0e8386414b8dadd3b3be923ad7a7145152bfcf7a722": {
+    "key": "register/kiva_meade",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "a3f8ef83ee5d9b7297af6a8f2fce9218600bb44326163deb2a12716ac3369ecd": {
     "key": "register/knell_crab",
     "frames": {
@@ -7512,6 +7534,17 @@
       "Yield": 87
     }
   },
+  "9e89fd7386adc7e5d7fbce27e312bf1e9550ac462e7b9d07f07b57d5d8c52292": {
+    "key": "register/linnet_gowe",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "f5de917087557a8b0441eedd743db90f72db603634b4a92ef676992dd8feca27": {
     "key": "register/linny_ternock",
     "frames": {
@@ -7543,6 +7576,17 @@
       "Hit": 30,
       "Victory": 114,
       "Yield": 90
+    }
+  },
+  "6dd738e0a7c1bf7e5f4f66a4b131fa476d15208c13a11a0ea077c15c95383f84": {
+    "key": "register/lysa_odd",
+    "frames": {
+      "Idle": 127,
+      "Move": 52,
+      "Attack": 93,
+      "Hit": 29,
+      "Victory": 109,
+      "Yield": 92
     }
   },
   "88fd4e9dffece60a7807dba03ad8d1aba0c83b386de5ebf7fece915a4bf17950": {
@@ -7653,6 +7697,17 @@
       "Hit": 26,
       "Victory": 101,
       "Yield": 78
+    }
+  },
+  "c80f7fe316160cce372103e3c82012520152fdeebebd6f88c60044d9848ffe1e": {
+    "key": "register/neris_cade",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "d0c6e389f8193975ad47e7815563300ff8da61b65bc50b14f3e480748a95263b": {
@@ -7906,6 +7961,17 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "758d311e5daff5b9aa14f2672f27be3732af981ca72328497d4fa1e0ee1a043f": {
+    "key": "register/sidra_weft",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "f8e84e7f92e1aed10ebd4c0f7422f89dcac2ebdd256e26f0884c081b039551b2": {

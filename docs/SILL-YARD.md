@@ -3818,6 +3818,56 @@ Petra strained a name from the oil and tried it softly against her belly. The ba
 
 Watch the dipping rim. Leave the path of the amber thread before it snaps forward. Contact falls on frame 72 at 24 fps.
 
+## Six places at the bench
+
+### Sidra Weft
+
+[Strike](animation/sidra-weft.gif) · [Four views](../site/model-catalog/views/register-sidra_weft.webp) · [Face study](sidra-weft-face.jpg)
+
+Sidra left a loose end beneath the seat. When the magistrate lifted it to the lamp, she pulled the one strand that spelt the debtor’s name.
+
+Sidra draws her lamp behind the woven seat. Slip to the side when a face appears in the cane. Contact falls on frame 55 at 24 fps.
+
+### Neris Cade
+
+[Strike](animation/neris-cade.gif) · [Four views](../site/model-catalog/views/register-neris_cade.webp) · [Face study](neris-cade-face.jpg)
+
+The brine clouded just as Neris was about to skim it. She washed out the condemned man’s bowl and filled it to the lip.
+
+The chain goes slack and the skimmer tilts back. Sidestep the spray before the brine turns cloudy. Contact falls on frame 49 at 24 fps.
+
+### Lysa Odd
+
+[Strike](animation/lysa-odd.gif) · [Four views](../site/model-catalog/views/register-lysa_odd.webp) · [Face study](lysa-odd-face.jpg)
+
+Lysa had heard that laugh at the gate for forty years. The baby made the same small catch of breath before the final note.
+
+The cane draws an arch. Leave its threshold before it closes. Contact falls on frame 46 at 24 fps.
+
+### Kiva Meade
+
+[Strike](animation/kiva-meade.gif) · [Four views](../site/model-catalog/views/register-kiva_meade.webp) · [Face study](kiva-meade-face.jpg)
+
+Kiva opened the door for the oldest singer. By the time he reached the street, someone two houses down had picked up the tune.
+
+Slip between the second and third notes. Contact falls on frame 50 at 24 fps.
+
+### Linnet Gowe
+
+[Strike](animation/linnet-gowe.gif) · [Four views](../site/model-catalog/views/register-linnet_gowe.webp) · [Face study](linnet-gowe-face.jpg)
+
+A stroke of Linnet’s brush sends the mice under the bench. Two taps bring the crumbs back, each in the order it fell.
+
+The white mouse sits up. Cross behind Linnet before he sweeps the crumbs into the air. Contact falls on frame 48 at 24 fps.
+
+### Damra Kite
+
+[Strike](animation/damra-kite.gif) · [Four views](../site/model-catalog/views/register-damra_kite.webp) · [Face study](damra-kite-face.jpg)
+
+On her third dive Damra slipped into a dry cabin and took the sixth seat. She felt a tug on her line just as someone passed her the bread.
+
+When the ring swings behind her lantern, wait for the last link to straighten and step aside. Contact falls on frame 67 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

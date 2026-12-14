@@ -1996,3 +1996,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Yule Appen](../../../docs/animation/yule-appen.gif) · `yuleappen.py` · Contact falls on frame 50 at 24 fps.
 * [Pavel Keat](../../../docs/animation/pavel-keat.gif) · `pavelkeat.py` · Contact falls on frame 48 at 24 fps.
 * [Petra Doff](../../../docs/animation/petra-doff.gif) · `petradoff.py` · Contact falls on frame 72 at 24 fps.
+
+### Six places at the bench
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#six-places-at-the-bench). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Sidra Weft](../../../docs/animation/sidra-weft.gif) · `sidraweft.py` · Contact falls on frame 55 at 24 fps.
+* [Neris Cade](../../../docs/animation/neris-cade.gif) · `neriscade.py` · Contact falls on frame 49 at 24 fps.
+* [Lysa Odd](../../../docs/animation/lysa-odd.gif) · `lysaodd.py` · Contact falls on frame 46 at 24 fps.
+* [Kiva Meade](../../../docs/animation/kiva-meade.gif) · `kivameade.py` · Contact falls on frame 50 at 24 fps.
+* [Linnet Gowe](../../../docs/animation/linnet-gowe.gif) · `linnetgowe.py` · Contact falls on frame 48 at 24 fps.
+* [Damra Kite](../../../docs/animation/damra-kite.gif) · `damrakite.py` · Contact falls on frame 67 at 24 fps.

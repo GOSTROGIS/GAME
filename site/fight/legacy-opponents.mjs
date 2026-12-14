@@ -934,6 +934,42 @@ export const legacyProfiles={
     move:[72,2.823,0,2.176,'Watch the dipping rim. Leave the path of the amber thread before it snaps forward.',{radius:0.771,engage:2.052,centers:[[0.042,2.052]]}],
     recovery:1.677
   },
+  sidra_weft:{
+    group:'register',catalog:'register',register:'penny_mourners',name:'Sidra Weft',region:'Cairnmarket',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:4,resolve:2},
+    move:[55,2.84,0,1.979,'Sidra draws her lamp behind the woven seat. Slip to the side when a face appears in the cane.',.917],
+    recovery:1.32
+  },
+  neris_cade:{
+    group:'register',catalog:'register',register:'bitter_guard',name:'Neris Cade',region:'Salt Watch',
+    opponentTraining:{vigor:2,endurance:2,strength:3,resolve:2,focus:1},
+    move:[49,2.137,0,2.127,'The chain goes slack and the skimmer tilts back. Sidestep the spray before the brine turns cloudy.',.58],
+    recovery:1.23
+  },
+  lysa_odd:{
+    group:'register',catalog:'register',register:'ash_porters',name:'Lysa Odd',region:'Ember Gate',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:3,focus:1},
+    move:[46,2.59,0,2.176,'The cane draws an arch. Leave its threshold before it closes.',{radius:0.473,engage:2.117}],
+    recovery:1.237
+  },
+  kiva_meade:{
+    group:'register',catalog:'register',register:'lock_brethren',name:'Kiva Meade',region:'Sluice Chapel',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:1,focus:3},
+    move:[50,1.581,0,2.173,'Slip between the second and third notes.',.411],
+    recovery:1.23
+  },
+  linnet_gowe:{
+    group:'register',catalog:'register',register:'pale_assize',name:'Linnet Gowe',region:'Pale Measure',
+    opponentTraining:{endurance:1,dexterity:4,resolve:2,focus:3},
+    move:[48,2.54,0,2.037,'The white mouse sits up. Cross behind Linnet before he sweeps the crumbs into the air.',.57],
+    recovery:1.18
+  },
+  damra_kite:{
+    group:'register',catalog:'register',register:'chain_divers',name:'Damra Kite',region:'Anchor Field',
+    opponentTraining:{vigor:3,endurance:3,strength:2,dexterity:1,resolve:1},
+    move:[67,2.612,0,2.116,'When the ring swings behind her lantern, wait for the last link to straighten and step aside.',{radius:0.769,engage:1.843,centers:[[0.224,1.843]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,
