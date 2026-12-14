@@ -1,0 +1,20 @@
+{
+  "sha256": "793990a1923710724153699d1a75e97184e5ca986cc4a00f3819d580a6aa711a",
+  "joint": "Cupboard",
+  "bones": 26,
+  "meshes": 22,
+  "animationClips": 6,
+  "sampledVertices": 52733,
+  "movedVertices": 2989,
+  "peakTravelInModelDiagonals": 0.04044354563195924,
+  "changedPixels": 865,
+  "modelPixels": 9215,
+  "stats": {
+    "Attack": 9742,
+    "Hit": 9861,
+    "Idle": 7784,
+    "Move": 10033,
+    "Victory": 8331,
+    "Yield": 9187
+  }
+}

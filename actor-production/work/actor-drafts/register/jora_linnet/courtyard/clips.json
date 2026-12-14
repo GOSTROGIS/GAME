@@ -1,0 +1,20 @@
+{
+  "sha256": "88a95ecb6567b960d3f53957c68d253ef86ae3a02d2588b24e0409a972d33fa0",
+  "joint": "Rook",
+  "bones": 28,
+  "meshes": 27,
+  "animationClips": 6,
+  "sampledVertices": 80838,
+  "movedVertices": 6936,
+  "peakTravelInModelDiagonals": 0.045299543192350515,
+  "changedPixels": 492,
+  "modelPixels": 8427,
+  "stats": {
+    "Attack": 8306,
+    "Hit": 8407,
+    "Idle": 6051,
+    "Move": 8641,
+    "Victory": 6836,
+    "Yield": 8230
+  }
+}
