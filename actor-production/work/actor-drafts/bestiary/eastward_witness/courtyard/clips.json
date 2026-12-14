@@ -1,0 +1,20 @@
+{
+  "sha256": "699ca237e4265c19bd88ed8b8b668d10286e09bb6c71184f0e85435de3da915f",
+  "joint": "Mirror",
+  "bones": 46,
+  "meshes": 10,
+  "animationClips": 6,
+  "sampledVertices": 35282,
+  "movedVertices": 3629,
+  "peakTravelInModelDiagonals": 0.028095701771183326,
+  "changedPixels": 451,
+  "modelPixels": 8531,
+  "stats": {
+    "Attack": 9425,
+    "Hit": 10473,
+    "Idle": 7862,
+    "Move": 9797,
+    "Victory": 9878,
+    "Yield": 9840
+  }
+}
