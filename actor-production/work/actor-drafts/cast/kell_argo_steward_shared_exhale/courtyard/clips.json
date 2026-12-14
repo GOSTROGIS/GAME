@@ -1,0 +1,20 @@
+{
+  "sha256": "6639d6320f9250127f27167f1817ce1c699cc015b050807fcd324829834a2b84",
+  "joint": "Hanger",
+  "bones": 29,
+  "meshes": 28,
+  "animationClips": 6,
+  "sampledVertices": 85291,
+  "movedVertices": 10223,
+  "peakTravelInModelDiagonals": 0.06056178947150765,
+  "changedPixels": 3112,
+  "modelPixels": 8451,
+  "stats": {
+    "Attack": 8983,
+    "Hit": 8276,
+    "Idle": 6937,
+    "Move": 9743,
+    "Victory": 7492,
+    "Yield": 8783
+  }
+}
