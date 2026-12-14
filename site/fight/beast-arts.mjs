@@ -52,6 +52,9 @@ function bind(model,yaw,form,id){
     }
     else if((id==='coral_reeve'||id==='warehouse_one_body')&&n==='lamp')part='focus';
     else if(id==='moonless_netling'&&n==='net3')part='web';
+    else if(id==='gantry_elk'&&/^antler-?1$/.test(n))part='fork';
+    else if(id==='silhouette_press'&&/^feeler-?1$/.test(n))part='feeler';
+    else if(id==='shuttleback'&&n==='shuttle')part='spool';
     else if(id==='destination_without_land'&&/^token[0-3]$/.test(n)){
       part='toll';
       band=Number(n.at(-1));
@@ -186,6 +189,11 @@ function motion(name,body,t,{part,side:s,band}){
       if(name==='Guard')return [0,-s*(6+breath*2),0];
       return [0,s*(14*hit-5*wind-3*echo),0];
     }
+    case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
+    // The four support arms and the two grips stay planted while the
+    // feelers fold over the mouth. The shuttle rotates around its axle.
+    case 'feeler':return [0,0,name==='Dart'?s*8*hit:0];
+    case 'spool':return [name==='Dart'?9*hit:0,0,0];
     case 'toll':{
       if(name!=='Sigil')return [0,0,0];
       // Quarter-second envelopes keep the four pendants inside the arch.

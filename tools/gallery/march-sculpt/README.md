@@ -1478,3 +1478,14 @@ Fit the Signal Mate wardrobe with `check-road-gear.mjs`. On the five creatures, 
 * [Direction Eater](../../../docs/animation/direction-eater.gif) · `directioneater.py` · Contact falls on frame 44 at 24 fps.
 * [Destination Without Land](../../../docs/animation/destination-without-land.gif) · `destinationwithoutland.py` · Contact falls on frame 54 at 24 fps.
 * [Signal Mate](../../../docs/animation/signal-mate.gif) · `signalmate.py` · Contact falls on frame 49 at 24 fps.
+
+### A ship beside each ship
+
+Fit the Bosun with `check-road-gear.mjs`. Test all five creature coats in every region with `check-beast-variants.mjs`. Check that the bell, sail and glass shuttle keep their colours.
+
+* [Quarantine Bosun](../../../docs/animation/quarantine-bosun.gif) · `quarantinebosun.py` · Contact falls on frame 59 at 24 fps.
+* [Captain Under the Keel](../../../docs/animation/captain-under-keel.gif) · `captainunderkeel.py` · Contact falls on frame 50 at 24 fps.
+* [The Fleet in One Shadow](../../../docs/animation/fleet-one-shadow.gif) · `fleetoneshadow.py` · Contact falls on frame 52 at 24 fps.
+* [Gantry Elk](../../../docs/animation/gantry-elk.gif) · `gantry_elk.py` · Contact falls on frame 59 at 24 fps.
+* [Silhouette Press](../../../docs/animation/silhouette-press.gif) · `silhouettepress.py` · Contact falls on frame 51 at 24 fps.
+* [Shuttleback](../../../docs/animation/shuttleback.gif) · `shuttleback.py` · Contact falls on frame 49 at 24 fps.

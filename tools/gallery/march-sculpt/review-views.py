@@ -4876,6 +4876,96 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "quarantine_bosun":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.146, 0.032, (-0.066, 0.047, 1.416), 3.332),
+                    (1.346, 0.074, (-0.066, 0.047, 1.416), 3.332),
+                    (3.042, 0.056, (-0.066, 0.047, 1.416), 3.332),
+                    (0.452, 0.168, (-0.066, 0.047, 1.416), 3.332),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "captain_under_keel":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.09, (0, 0.03, 1.627), 3.786),
+                    (-1.512, 0.083, (0, -0.031, 1.608), 3.799),
+                    (3.142, 0.14, (0, 0.048, 1.627), 3.786),
+                    (0.658, 0.165, (0, -0.122, 1.621), 3.811),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "fleet_one_shadow":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, 0, 1.511), 4.356),
+                    (1.19, 0.047, (0, 0, 1.511), 4.356),
+                    (3.14, 0.037, (0, 0, 1.511), 4.356),
+                    (0.548, 0.151, (0, 0, 1.511), 4.356),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "gantry_elk":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.279, 0.118, (0, -0.192, 1.346), 3.393),
+                    (-1.488, 0.084, (0, -0.192, 1.346), 3.393),
+                    (3.344, 0.182, (0, -0.192, 1.346), 3.393),
+                    (0.993, 0.213, (0, -0.192, 1.346), 3.393),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "silhouette_press":
+        a = {"front": 0.237, "side": 1.469, "rear": 3.142, "combat": -1.047}[name]
+        p = Vector((0, -0.141, 0.893))
+        c.data.ortho_scale = 2.447 if name in ("front", "rear") else 3.137
+        c.location = (
+            p
+            + Vector(
+                (
+                    math.sin(a),
+                    -math.cos(a),
+                    0.279 if name == "front" else 0.169 if name == "combat" else 0.035,
+                )
+            )
+            * 3
+        )
+    if path.name == "shuttleback":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.179, 0.169, (0, -0.389, 0.863), 2.437),
+                    (1.473, 0.179, (0, 0.391, 0.829), 4.289),
+                    (3.19, 0.437, (0, 0.221, 0.862), 3.127),
+                    (0.834, 0.291, (0, 0.391, 0.861), 3.726),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

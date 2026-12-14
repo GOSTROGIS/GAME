@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "shuttleback": (132, 54, 97, 28, 114, 91),
+    "silhouette_press": (123, 52, 97, 28, 115, 93),
+    "gantry_elk": (116, 48, 114, 28, 118, 88),
+    "fleet_one_shadow": (134, 62, 104, 38, 126, 94),
+    "captain_under_keel": (116, 48, 94, 26, 112, 76),
+    "quarantine_bosun": (111, 58, 96, 28, 107, 83),
     "signal_mate": (132, 54, 97, 28, 114, 91),
     "destination_without_land": (122, 56, 108, 34, 128, 98),
     "direction_eater": (109, 38, 88, 26, 99, 89),
@@ -533,6 +539,10 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "shuttleback",
+    "silhouette_press",
+    "gantry_elk",
+    "quarantine_bosun",
     "signal_mate",
     "destination_without_land",
     "direction_eater",
@@ -1002,6 +1012,8 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "fleet_one_shadow",
+    "captain_under_keel",
     "gutter_double",
     "root_fingerling",
     "nave_resonator",
@@ -1386,11 +1398,13 @@ def sample(frame):
             "root_fingerling",
             "hymn_eel",
             "maw_behind_mercy",
+            "fleet_one_shadow",
             "nave_resonator",
             "urn_moth",
             "the_borrowed_saint",
             "bog_charm_tender",
             "undertow_harpooner",
+            "captain_under_keel",
             "gutter_double",
             "foghorn_wailer",
             "mildew_lantern",
@@ -1767,6 +1781,202 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "shuttleback":
+        assert {
+            "Jaw",
+            "Neck",
+            "Shuttle",
+            "Tassel.1",
+            "Tassel.-1",
+            "Tail",
+            *(f"Tail.{i}" for i in range(1, 5)),
+            *(f"Yarn.{i}" for i in range(9)),
+        } <= moving
+
+        def warp_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for e in (-1, 1):
+            for s in (-1, 1):
+                foot = warp_track(f"Paw.{e}.{s}")
+                if name == "Move":
+                    assert np.ptp(foot[:, 2, 3]) > 0.13 and np.ptp(foot[:, 1, 3]) > 0.38
+                if name == "Attack":
+                    assert abs(foot - foot[0]).max() < 0.0001
+        grip = np.linalg.inv(warp_track("Head")) @ warp_track("Shuttle")
+        assert np.ptp(grip[:, :3, 3], axis=0).max() < 0.0001
+        assert (
+            abs(warp_track("Yarn.0")[:, :3, 3] - warp_track("Shuttle")[:, :3, 3]).max()
+            < 0.0001
+        )
+        thread = np.linalg.inv(warp_track("Loom")) @ warp_track("Yarn.8")
+        assert np.ptp(thread[:, :3, 3], axis=0).max() < 0.0001
+        pulse = np.linalg.norm(warp_track("Weave")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert pulse.argmax() == 49 and pulse.max() > 0.999
+        else:
+            assert pulse.max() < 0.001
+
+    if actor == "silhouette_press":
+
+        def press_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Chest",
+            "Feeler.-1",
+            "Feeler.1",
+            "Fin.1",
+            "Fin.-1",
+            "Mist.0",
+            "Mist.6",
+        } <= moving
+        for i in range(8):
+            assert {f"Tentacle.{i}", f"Curl.{i}"} <= moving
+            grip = press_track(f"Grip.{i}")
+            if i < 4:
+                if name != "Move":
+                    assert np.ptp(grip[:, :3, 3], axis=0).max() < 0.0001
+            else:
+                plate = press_track("Lower" if i < 6 else "Upper")
+                local = np.linalg.inv(plate) @ grip
+                assert np.ptp(local, axis=0).max() < 0.0001
+        upper_plate = press_track("Upper")
+        lower_plate = press_track("Lower")
+        clearance = np.linalg.norm(
+            upper_plate[:, :3, 3] - lower_plate[:, :3, 3], axis=1
+        )
+        assert clearance.min() > 0.103
+        if name == "Attack":
+            assert clearance[35] > 0.712 and clearance[51] < 0.105
+            assert upper_plate[51, 1, 3] < -1.72 and abs(upper_plate[51, 0, 3]) < 0.098
+            vapor = press_track("Mist.0")[:, :3, 3] - press_track("Mist.6")[:, :3, 3]
+            assert np.linalg.norm(vapor[51]) < 0.094 < np.linalg.norm(vapor[35])
+    if actor == "gantry_elk":
+
+        def elk(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            rel = np.linalg.inv(elk("Head")) @ elk(f"Antler.{s}")
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(rel[:, :3, :3], axis=0).max() > 0.045
+            for side in ["fore", "hind"]:
+                hoof = elk(f"Hoof.{side}.{s}")
+                if name == "Move":
+                    assert np.ptp(hoof[:, 2, 3]) > 0.155
+                    assert np.ptp(hoof[:, 1, 3]) > 0.511
+                else:
+                    assert np.ptp(hoof, axis=0).max() < 0.0001
+        if name == "Attack":
+            high = elk("Antler.-1")[59, :3, 3]
+            low = elk("Antler.1")[59, :3, 3]
+            assert high[2] - low[2] > 0.811
+            assert (
+                np.linalg.norm(elk("Rake")[59, :3, 3] - [0.110, -2.210, 1.011]) < 0.001
+            )
+            hold = np.linalg.inv(elk("Head")) @ elk("Rake")
+            assert np.ptp(hold, axis=0).max() < 0.0001
+
+    if actor == "fleet_one_shadow":
+
+        def fleet(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in (
+            "Head",
+            "Bell",
+            *[f"{b}.{s}" for s in (-1, 1) for b in ("Arm", "Fluke")],
+            *[f"Sound.{s}.{j}" for s in (-1, 1) for j in range(3)],
+        ):
+            assert n in moving, n
+            local = np.linalg.inv(fleet(rig.data.bones[n].parent.name)) @ fleet(n)
+            assert (
+                np.ptp(local[:, [0, 2] if n == "Bell" else [0, 1, 2], 3], axis=0).max()
+                < 0.0001
+            ), n
+        if name == "Attack":
+            for s in (-1, 1):
+                tip = fleet(f"Fluke.{s}")[:, :3, 3]
+                print("Anchor strike", tip[:, 1].argmin(), tip[52])
+                assert (
+                    tip[:, 1].argmin() == 52
+                    and tip[52, 1] < -2.19
+                    and s * tip[52, 0] > 0.134
+                )
+    if actor == "captain_under_keel":
+
+        def keel_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Jaw",
+            "Neck",
+            "Arm.1",
+            "Elbow.-1",
+            "Tendril.1",
+            "Veil.-1",
+            "Hand.1",
+        } <= moving
+        for s in (-1, 1):
+            track = keel_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(track[:, 2]) - 0.112) < 0.0001
+                assert (track[:, 2] > 2.9789).sum() >= 24
+            else:
+                assert np.ptp(track[:, 2]) < 0.0001
+            for child, parent in [
+                ("Arm", "Chest"),
+                ("Hand", "Elbow"),
+                ("Tendril", "Head"),
+                ("Veil", "Chest"),
+            ]:
+                a = keel_track(
+                    parent if parent in ["Chest", "Head"] else f"{parent}.{s}"
+                )
+                b = keel_track(f"{child}.{s}")
+                assert np.ptp((np.linalg.inv(a) @ b)[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            port = keel_track("Veil.1")[:, :3, 3]
+            assert port[:, 1].argmin() == 50 and abs(port[50, 0]) < 0.067
+
+    if actor == "quarantine_bosun":
+
+        def deck(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        seat = np.linalg.inv(deck("Hand.-1")) @ deck("Fluke")
+        assert np.ptp(seat, axis=0).max() < 0.0001
+        spindle = np.linalg.inv(deck("Chest")) @ deck("Capstan")
+        assert np.ptp(spindle[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Move":
+            left, right = [deck(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.177
+            assert min(np.ptp(foot[:, 1, 3]) for foot in [left, right]) > 0.421
+            assert min(np.ptp(foot[:, 0, 3]) for foot in [left, right]) > 0.197
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(deck(f"Foot.{s}"), axis=0).max() < 0.0001
+            assert np.ptp(spindle[:, :3, :3], axis=0).max() > 1.94
+            for i in range(5):
+                palm = np.linalg.inv(deck("Capstan")) @ deck(f"Bar.{i}")
+                assert np.ptp(palm[:, :3, 3], axis=0).max() < 0.0001
+                assert np.ptp(palm[:, :3, :3], axis=0).max() > 0.29
+            top = (
+                deck("Fluke")
+                @ np.linalg.inv(np.array(rig.data.bones["Fluke"].matrix_local))
+                @ np.r_[
+                    np.array([-0.673, -0.499, 1.846])
+                    + 0.762
+                    * np.array([-0.241, -0.072, 1])
+                    / np.linalg.norm([-0.241, -0.072, 1]),
+                    1,
+                ]
+            )
+            assert np.allclose(top[59, :3], [-0.165, -2.032, 1.507], atol=0.001)
+
     if actor == "signal_mate":
         assert {
             "Jaw",

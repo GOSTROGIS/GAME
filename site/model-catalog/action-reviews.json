@@ -4016,5 +4016,89 @@
       "combat": "363fe821e433a0571577f1850ab41b137808c3520c5ff91d72d4244e25581775"
     },
     "sheetSha256": "d857a78002981618f97a5e7a98b8e5a37a277cdb9feee28ea8f6f42775d60cf3"
+  },
+  "bestiary/quarantine_bosun": {
+    "sha256": "253ea3d86d2430031f680ae2f3c2c3784795f34d95fa8dd28c804873e784c671",
+    "portrait": "assets/bestiary/forms/anchored-quarantine/quarantine-bosun-v1.png",
+    "portraitSha256": "ab22aa88d6d65d2da2ae2aabe37404a50088661c1947592c39eefad3bff1755c",
+    "silhouette": "The crew reaches outward from a turning abdominal capstan, in front of a rounded green coat. Four of the five hands lock in order. The last goes slack. A ring of rope behind the stride frames the body.",
+    "rear": "A bearing cap emerges through the back of the coat. Shoulder chains fall from the inverted bell hood to the heavy hawser. Split panels swing free as the sailor circles.",
+    "views": {
+      "study": "e4e90f3499ce4918b5d909cfe67aa4b4275d6dcefb58eabec51aac0d94367f73",
+      "side": "617c0b66ecd5d9867ba8825a17d2e2834b7e5781839bc409cc5f97fe9f4758ce",
+      "rear": "dcc7a4360c10311febda6e9237ed0b7368777879cd8635611c6098491327099a",
+      "combat": "136bd9aae6bf88696a51a83f4804e8c2171a4b4d003b2aa4b9456eddc065c15d"
+    },
+    "sheetSha256": "4ada7a13f9bbcbe0e99f4eb17fb2ed839a7178e37a937bc56effd4701e0f1969"
+  },
+  "bestiary/captain_under_keel": {
+    "sha256": "854ae8e8e1bf0d8391b1140b59e1353d81d5923da8cc22b0d103bc0b6f9f334c",
+    "portrait": "assets/bestiary/forms/anchored-quarantine/captain-under-keel-v1.png",
+    "portraitSha256": "d7ba4b8f9a14d5b35631397106fc8040f36395deaebde21d788eb58fccdbcdad",
+    "silhouette": "Two banks of strakes and ribs emerge through the captain’s shoulders. A toothy shout opens the jaw as the keel tips, then turns broadside. The boots tread an invisible deck overhead.",
+    "rear": "A heavy coat spreads into three overlapping tails with raised seams and a salt-crusted hem. Two green trails are caught at the hat and move with the inverted head. From the side the keel curves away behind the arms.",
+    "views": {
+      "study": "31c26ba226885a0b623c98cca77c9e0ef3d39eade10802063fb35e13b66e5171",
+      "side": "72a34817eb10e2b04a962135dc704087e5dd36fb3717ac1e01e75bd230550277",
+      "rear": "cb3f7975a593b7d2fc029fc66e3dde0d8a0984f2ae2994c88a506599d72e4385",
+      "combat": "2efbd9a72f7516a7c4feaad7e6ff2cf628f58297b31c60c8845a7f71a503c6d7"
+    },
+    "sheetSha256": "dd1976131d0f2ce778f878ac18d1438b419b2df56edfecf3b02c943b598a8fae"
+  },
+  "bestiary/fleet_one_shadow": {
+    "sha256": "3c911d5dc0564d61ec716e34baadff72c22c2264a2206e98c4d335eea09edf77",
+    "portrait": "assets/bestiary/forms/anchored-quarantine/fleet-one-shadow-v1.png",
+    "portraitSha256": "df04e014e298b3d06d5b9e300d3cba3d69fcacc8a7ca907207bbb5f71e7615f7",
+    "silhouette": "Two hooked flukes fold forward from staggered curved rails under a thick anchor ring. Six brass sounding weights swing in the wake.",
+    "rear": "Cool sparks trace the timberwork behind a reinforced, banded shank. Hemp lines bow between separate rows of iron rails.",
+    "views": {
+      "study": "d4fb86529531a7fe35edd31f52164aa2fcc00c6fe5a15320e75bf0deebd0f9d1",
+      "side": "2ac106b906e4a763cc5d803927cd3b239558e17dd96533dd54c072c1c160fdf9",
+      "rear": "0b0a026e8555f67163806a16dbad259bfa02c651d14381ffd785149349cb9509",
+      "combat": "04d189f14a476361c0b868617a9fa7ef1d6cf14f455f146d7901e102ed79724e"
+    },
+    "sheetSha256": "27c5b15f707fc9982d7d701fd19439de268a28b5e6358b6a4507dffeb4c912e9"
+  },
+  "bestiary/gantry_elk": {
+    "sha256": "ec3f97693755b1d59f003740022fbb0c6b34666b303cb7e9d405c08542cbd24d",
+    "portrait": "assets/bestiary/forms/keel_orchard/gantry-elk-v1.png",
+    "portraitSha256": "f00d9bf238bbd61d577fbdf8d6bc0d46b35743334588c7e1e1a61644b083836d",
+    "silhouette": "A hollow crosswise fishing skiff between forked palms. Amber wrack fruit and separate blades of kelp hang off the throat, with a second dripping fringe under each outboard tine.",
+    "rear": "Offset gunwales, thwart boards and nail heads run behind the tines. A loose tail parts over the bent hocks. Split toes below shaggy fetlocks finish each planted leg.",
+    "views": {
+      "study": "bda95c1cef28d77224c19eadd1afa753b91d59fa0514bd4730d35782c5fe2754",
+      "side": "fdcf4e6e29cab68aaf06588a20c244621dd04404532f7da1b4ed8d896dd22a99",
+      "rear": "98b6c1594fe8a4c4d5d90443aed00326cc817f8db3c47f6e54e0d7870277a6fb",
+      "combat": "28c418847681b255862168520a064094da943a7f6fdf54de3e1df80503a117c1"
+    },
+    "sheetSha256": "093a582cb6dd5dd60457fd7f812ea5bfd5a0c4fc2e346e5e71580a41dc19cc39"
+  },
+  "bestiary/silhouette_press": {
+    "sha256": "589dd4d0009161bab15d8b6148bcc235c46ce069d224c185041484c7500ba635",
+    "portrait": "assets/bestiary/forms/fog_imprinters/silhouette-press-v1.png",
+    "portraitSha256": "cfeee2c60baaa1b12c11cca19de607d81fb21d3ae53e20a3c8a3b90e3966aad0",
+    "silhouette": "Four sucker-lined arms walk beneath a ruffled mantle. Two curls wrap the upper rail. A second pair braces the bronze base from below as sea mist folds between the jaws of the press.",
+    "rear": "Waves of rust and cream cross the mantle. A raised rim and branching veins trace the fins. Four separate grips keep both plates level through each stride.",
+    "views": {
+      "study": "ebca17902f1f8fcd6fceddc67d908c6a6beedd6a5a4286d9cdf9609d65bcf0fa",
+      "side": "e9fa5f6278107feb82ba910a44633d12822dd479c542399e3e6bf4284be1dc71",
+      "rear": "677a86631f029f60d7fad2ab1a6f139e456adb0c3ac718a8b87ba6527c375e7d",
+      "combat": "02b453d75f609c43060a887b2ad9a4cd547cc099ba79a3b3693e52c9072c9dfb"
+    },
+    "sheetSha256": "0a3f2689bfd3a3736b9ac1cc20edf7be2d9d1ce21f0d793285f655343b3c5e43"
+  },
+  "bestiary/shuttleback": {
+    "sha256": "b5d36a4ec944b774bd8cfe05d83b57c3e94d285b9051b71b26b03f67d0942ca3",
+    "portrait": "assets/bestiary/forms/salt_looms/shuttleback-v1.png",
+    "portraitSha256": "739e1f3cef4de4843da29c2adf33cc026e30c0d64d8ee9297b994b0171c01e02",
+    "silhouette": "A high crested neck bends over four broad planted paws. The blue spindle turns between the teeth, feeding a live line through the bentwood harness. Each rib carries an oval loom with open warp above a band of red and blue weft.",
+    "rear": "Seamed leather straps cross the saddle between two thick wooden frames. Bundles of yarn swing beyond the belly. A ribbon of rust-colored vanes follows the five joints of the tapering tail.",
+    "views": {
+      "study": "511d7e7690938beb82795bdc51197e9d40e5a2b29936e40cafda6b0916aaf1e6",
+      "side": "8c387a79c6ac798a9617fd15a76cb321d43d26c945b4fa3ddf94f369d0d74206",
+      "rear": "9ad48a37515ab868eeb69bc08d97f90122a8a07cc504c8526fbd5b082bedd779",
+      "combat": "2d843fc398df3c2957e45a08fbdfc4e4fd3e8b9b390bfc4fe10810a45a36ace7"
+    },
+    "sheetSha256": "6f1d261f32c6921e0592b2be46d61edc7af19e87f3d2ba42d4d70803d9b1c1e2"
   }
 }

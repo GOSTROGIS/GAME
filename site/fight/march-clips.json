@@ -252,6 +252,17 @@
       "Yield": 86
     }
   },
+  "854ae8e8e1bf0d8391b1140b59e1353d81d5923da8cc22b0d103bc0b6f9f334c": {
+    "key": "bestiary/captain_under_keel",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "130becedb699f2d851b18ff1b552dac3bd52b9f9338975ce53d90a368cd78d6b": {
     "key": "bestiary/caravan_of_one",
     "frames": {
@@ -659,6 +670,17 @@
       "Yield": 48
     }
   },
+  "3c911d5dc0564d61ec716e34baadff72c22c2264a2206e98c4d335eea09edf77": {
+    "key": "bestiary/fleet_one_shadow",
+    "frames": {
+      "Idle": 134,
+      "Move": 62,
+      "Attack": 104,
+      "Hit": 38,
+      "Victory": 126,
+      "Yield": 94
+    }
+  },
   "6801cc4776b7e7e6eb0f51691599d471dc15b701142794875e86f27fc57d8bd4": {
     "key": "bestiary/floodchain_haunt",
     "frames": {
@@ -745,6 +767,17 @@
       "Hit": 34,
       "Victory": 124,
       "Yield": 96
+    }
+  },
+  "ec3f97693755b1d59f003740022fbb0c6b34666b303cb7e9d405c08542cbd24d": {
+    "key": "bestiary/gantry_elk",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 114,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
     }
   },
   "07d032aceda76af7b3c95da00255c9b799b361ff6158f0768cfb8900c8d56534": {
@@ -1396,6 +1429,17 @@
       "Yield": 76
     }
   },
+  "253ea3d86d2430031f680ae2f3c2c3784795f34d95fa8dd28c804873e784c671": {
+    "key": "bestiary/quarantine_bosun",
+    "frames": {
+      "Idle": 111,
+      "Move": 58,
+      "Attack": 96,
+      "Hit": 28,
+      "Victory": 107,
+      "Yield": 83
+    }
+  },
   "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436": {
     "key": "bestiary/rattle_husk",
     "frames": {
@@ -1737,6 +1781,17 @@
       "Yield": 30
     }
   },
+  "b5d36a4ec944b774bd8cfe05d83b57c3e94d285b9051b71b26b03f67d0942ca3": {
+    "key": "bestiary/shuttleback",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "5c112245cbd10d177db0818ebbeede06e1880b98b0f258cb7d14a6e8a0dadcab": {
     "key": "bestiary/signal_mate",
     "frames": {
@@ -1746,6 +1801,17 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "589dd4d0009161bab15d8b6148bcc235c46ce069d224c185041484c7500ba635": {
+    "key": "bestiary/silhouette_press",
+    "frames": {
+      "Idle": 123,
+      "Move": 52,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 115,
+      "Yield": 93
     }
   },
   "cfa040b84ecf0b8e56e018e60f29cafc2e7ee6e47a3cd031d6523307897e07a1": {

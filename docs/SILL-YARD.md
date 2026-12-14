@@ -1842,6 +1842,56 @@ On the far coast the Mate saw four flashes out at sea. He answered with the sign
 
 The flags lift in turn. Interrupt a flag or leave the path of the answering shadows. Contact falls on frame 49 at 24 fps.
 
+## A ship beside each ship
+
+### Quarantine Bosun
+
+[Strike](animation/quarantine-bosun.gif) · [Four views](../site/model-catalog/views/bestiary-quarantine_bosun.webp) · [Face study](quarantine-bosun-face.jpg)
+
+A boarding hook caught the pier on the morning tide. The Bosun wound the town toward the ship, one wet turn at a time. All the streets he had just admitted were now under quarantine.
+
+Watch the capstan lock. Step inside the circle by the slack hand before the anchor falls. Contact falls on frame 59 at 24 fps.
+
+### Captain Under the Keel
+
+[Strike](animation/captain-under-keel.gif) · [Four views](../site/model-catalog/views/bestiary-captain_under_keel.webp) · [Face study](captain-under-keel-face.jpg)
+
+Below the keel the Captain read the reversed names on the hull. One had been painted over with the same black pitch the sluice wardens wore on their hands. He rang for his boats.
+
+Watch the captain’s mouth. Cross the keel as the two ends bank. Contact falls on frame 50 at 24 fps.
+
+### The Fleet in One Shadow
+
+[Strike](animation/fleet-one-shadow.gif) · [Four views](../site/model-catalog/views/bestiary-fleet_one_shadow.webp) · [Face study](fleet-one-shadow-face.jpg)
+
+One shadow crossed the sand in answer. Every ship in it carried the same sealed berth, and each crew swore the knocking came from the ship beside them. Only the bell could make them quiet.
+
+When the chain flashes, leave the center before the iron flukes fold together. Contact falls on frame 52 at 24 fps.
+
+### Gantry Elk
+
+[Strike](animation/gantry-elk.gif) · [Four views](../site/model-catalog/views/bestiary-gantry_elk.webp) · [Face study](gantry-elk-face.jpg)
+
+The knocking woke an elk in the orchard. Three broken yards hung in its antlers. When it scraped them against the hull, a little of the pitch came away on the velvet.
+
+The skiff lists before the antlers rake. Pass along the high side. Contact falls on frame 59 at 24 fps.
+
+### Silhouette Press
+
+[Strike](animation/silhouette-press.gif) · [Four views](../site/model-catalog/views/bestiary-silhouette_press.webp) · [Face study](silhouette-press-face.jpg)
+
+The Press took a print of the elk as it passed. Among the tines a narrow face looked out of the stain. The coast watch rolled up the print and sent it inland.
+
+Mist gathers between the bronze plates. Circle past the free arms before the plates snap shut. Contact falls on frame 51 at 24 fps.
+
+### Shuttleback
+
+[Strike](animation/shuttleback.gif) · [Four views](../site/model-catalog/views/bestiary-shuttleback.webp) · [Face study](shuttleback-face.jpg)
+
+A Shuttleback offered to weave the print into the sail that had carried the missing name. At the first crossing of the threads the cloth began to beat like a heart.
+
+The shuttle crosses its chest. Pass through the row it has just woven. Contact falls on frame 49 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

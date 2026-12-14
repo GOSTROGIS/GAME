@@ -306,6 +306,24 @@ test('the sluice carries four wraiths to a walking city and a single signaler',(
   for(const id of [...shades,city])assert.deepEqual(disciplines(id),['melee','magic']);
 });
 
+test('the fleet carries a ranged boss, a walking captain and three coastal beasts',()=>{
+  checkOpponentPresets(['quarantine_bosun']);
+  const shore=frontier.flatMap(f=>f.forms);
+  const marine=['captain_under_keel','fleet_one_shadow','gantry_elk','silhouette_press','shuttleback'];
+  for(const id of [...marine,'quarantine_bosun']){
+    const source=BESTIARY.find(a=>a.id===id)??shore.find(a=>a.id===id);
+    assert.equal(legacyProfiles[id].name,source.name);
+    assert.equal(hasBeastVariants('bestiary/'+id),id!=='quarantine_bosun');
+  }
+  assert.deepEqual(marine.map(id=>battleStats(id).anatomy.form),['wraith','vessel','stag','octopus','lizard']);
+  assert.equal(legacyProfiles.fleet_one_shadow.group,'bosses');
+  assert.equal(battleStats('fleet_one_shadow',{tier:4}).level,41);
+  for(const id of marine){
+    const casts=id==='captain_under_keel'||id==='gantry_elk';
+    assert.deepEqual(disciplines(id),['melee',casts?'magic':'ranged']);
+  }
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

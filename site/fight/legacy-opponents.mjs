@@ -1208,6 +1208,38 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  quarantine_bosun:{
+    group:'bestiary',name:'Quarantine Bosun',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:1,resolve:1,focus:1},
+    move:[59,2.649,0,2.795,'Watch the capstan lock. Step inside the circle by the slack hand before the anchor falls.',{radius:.617,engage:2.032,centers:[[-.165,2.032]]}],
+    recovery:1.374
+  },
+  captain_under_keel:{
+    group:'bestiary',name:'Captain Under the Keel',region:'Veil Coast Frontier',
+    move:[50,1.88,0,2.841,'Watch the captain’s mouth. Cross the keel as the two ends bank.',.585],
+    recovery:1.32
+  },
+  fleet_one_shadow:{
+    group:'bosses',catalog:'bestiary',name:'The Fleet in One Shadow',region:'Veil Coast Frontier',
+    regionalCoats:true,training:{vigor:2,endurance:2,strength:1,dexterity:3,resolve:2},
+    move:[52,3.04,0,2.696,'When the chain flashes, leave the center before the iron flukes fold together.',.71],
+    recovery:1.27
+  },
+  gantry_elk:{
+    group:'bestiary',name:'Gantry Elk',region:'Veil Coast',
+    move:[59,2.89,0,2.702,'The skiff lists before the antlers rake. Pass along the high side.',{radius:.68,engage:2.21,centers:[[.11,2.21]]}],
+    recovery:1.1
+  },
+  silhouette_press:{
+    group:'bestiary',name:'Silhouette Press',region:'Veil Coast',
+    move:[51,2.56,0,1.71,'Mist gathers between the bronze plates. Circle past the free arms before the plates snap shut.',.69],
+    recovery:1.05
+  },
+  shuttleback:{
+    group:'bestiary',name:'Shuttleback',region:'Salt Waste',
+    move:[49,2.966,0,1.743,'The shuttle crosses its chest. Pass through the row it has just woven.',.67],
+    recovery:1.15
+  },
   upstream_widow:{
     group:'bestiary',name:'Upstream Widow',region:'Dunmire',
     move:[63,2.90,0,2.561,'When the sentence runs backward, leave the ring of bubbles before the first word closes it.',{radius:.689,engage:2.211}],

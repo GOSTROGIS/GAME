@@ -1,5 +1,5 @@
 {
-  "revision": "5be572e39c67cbfc87df1517ca4877071662ccf3",
+  "revision": "6214aa47a50440112612edc0bde5f71ba8ae3f90",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -3291,36 +3291,36 @@
       }
     },
     "bestiary/quarantine_bosun": {
-      "model": "work/actor-drafts/bestiary/quarantine_bosun/quarantine-bosun-authored.glb",
-      "sha256": "4cf218fa12b09193254cfc2a9cec6ee1b2af98aa445a27cc1a536a4b85995e6c",
-      "bytes": 7219944,
+      "model": "work/actor-drafts/bestiary/quarantine_bosun/courtyard/model.glb",
+      "sha256": "253ea3d86d2430031f680ae2f3c2c3784795f34d95fa8dd28c804873e784c671",
+      "bytes": 8920228,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796953978,
-        "commit": "107fcf661c5e522e561f4565b1d86529fe452dfc"
+        "commit": "6214aa47a50440112612edc0bde5f71ba8ae3f90",
+        "timestamp": 1797215915
       }
     },
     "bestiary/captain_under_keel": {
-      "model": "work/actor-drafts/bestiary/captain_under_keel/captain-under-keel-authored.glb",
-      "sha256": "1655a9b2218d5e9825e472ed71042fc2933b2c8ee08a345428253a89581e570e",
-      "bytes": 16194796,
+      "model": "work/actor-drafts/bestiary/captain_under_keel/courtyard/model.glb",
+      "sha256": "854ae8e8e1bf0d8391b1140b59e1353d81d5923da8cc22b0d103bc0b6f9f334c",
+      "bytes": 7972252,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "6214aa47a50440112612edc0bde5f71ba8ae3f90",
+        "timestamp": 1797215915
       }
     },
     "bestiary/fleet_one_shadow": {
-      "model": "work/actor-drafts/bestiary/fleet_one_shadow/fleet-one-shadow-authored.glb",
-      "sha256": "448540b6802578bea871a40b1f64447ae31ee1602edfa17ef84fbbe7928e59c7",
-      "bytes": 6641856,
+      "model": "work/actor-drafts/bestiary/fleet_one_shadow/courtyard/model.glb",
+      "sha256": "3c911d5dc0564d61ec716e34baadff72c22c2264a2206e98c4d335eea09edf77",
+      "bytes": 2284080,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952776,
-        "commit": "2f0065cbaad909717f867daea1cb3f1bb345d6cc"
+        "commit": "6214aa47a50440112612edc0bde5f71ba8ae3f90",
+        "timestamp": 1797215915
       }
     },
     "bestiary/knucklelatch": {
@@ -3731,14 +3731,14 @@
       }
     },
     "bestiary/gantry_elk": {
-      "model": "work/actor-drafts/bestiary/gantry_elk/gantry-elk-authored.glb",
-      "sha256": "a23270de573e96e4de5b922559b66aaa7ef21684a8baa8704a6e8ea1a9cdd846",
-      "bytes": 3256228,
+      "model": "work/actor-drafts/bestiary/gantry_elk/courtyard/model.glb",
+      "sha256": "ec3f97693755b1d59f003740022fbb0c6b34666b303cb7e9d405c08542cbd24d",
+      "bytes": 7599220,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978331,
-        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+        "commit": "6214aa47a50440112612edc0bde5f71ba8ae3f90",
+        "timestamp": 1797215915
       }
     },
     "bestiary/quench_dancer": {
@@ -3797,14 +3797,14 @@
       }
     },
     "bestiary/silhouette_press": {
-      "model": "work/actor-drafts/bestiary/silhouette_press/silhouette-press-authored.glb",
-      "sha256": "8e79e56a0a0a9758148c55a7ab54b3ef3442be157c61ffb22d905c9013cb401d",
-      "bytes": 3801044,
+      "model": "work/actor-drafts/bestiary/silhouette_press/courtyard/model.glb",
+      "sha256": "589dd4d0009161bab15d8b6148bcc235c46ce069d224c185041484c7500ba635",
+      "bytes": 8630644,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978812,
-        "commit": "d6020d0dd290c8ca9509d9941077cbd91b0626d2"
+        "commit": "6214aa47a50440112612edc0bde5f71ba8ae3f90",
+        "timestamp": 1797215915
       }
     },
     "bestiary/warp_shrew": {
@@ -3819,14 +3819,14 @@
       }
     },
     "bestiary/shuttleback": {
-      "model": "work/actor-drafts/bestiary/shuttleback/shuttleback-authored.glb",
-      "sha256": "3da76c59328477a6f1a71bf709d70b514d41474466fbdf3abe568bf2707bab3c",
-      "bytes": 3136304,
+      "model": "work/actor-drafts/bestiary/shuttleback/courtyard/model.glb",
+      "sha256": "b5d36a4ec944b774bd8cfe05d83b57c3e94d285b9051b71b26b03f67d0942ca3",
+      "bytes": 7426732,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978812,
-        "commit": "d6020d0dd290c8ca9509d9941077cbd91b0626d2"
+        "commit": "6214aa47a50440112612edc0bde5f71ba8ae3f90",
+        "timestamp": 1797215915
       }
     },
     "bestiary/pail_newt": {
