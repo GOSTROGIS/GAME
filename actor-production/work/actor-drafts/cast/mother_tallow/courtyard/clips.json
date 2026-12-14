@@ -1,0 +1,20 @@
+{
+  "sha256": "2258daed40aa9b75075b7ff1b8817a356d6bb1d5302d1e5a15abdbe76ce0e691",
+  "joint": "Spoon",
+  "bones": 26,
+  "meshes": 22,
+  "animationClips": 6,
+  "sampledVertices": 68975,
+  "movedVertices": 1573,
+  "peakTravelInModelDiagonals": 0.04364859816476029,
+  "changedPixels": 119,
+  "modelPixels": 10498,
+  "stats": {
+    "Attack": 12654,
+    "Hit": 11757,
+    "Idle": 8622,
+    "Move": 10168,
+    "Victory": 11100,
+    "Yield": 11045
+  }
+}
