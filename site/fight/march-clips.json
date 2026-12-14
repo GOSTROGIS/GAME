@@ -1605,6 +1605,17 @@
       "Yield": 76
     }
   },
+  "ed907ab905d6ef013f5347babe322ab55ec671338364f411d6bfe85c8b8b259d": {
+    "key": "cast/ada_quill",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 94,
+      "Hit": 27,
+      "Victory": 109,
+      "Yield": 83
+    }
+  },
   "24d11f938c1327506f5c385cff9d7dd9a4bdc1de5ebe0fb3a6cc4b37aeb7f085": {
     "key": "cast/aden_gull",
     "frames": {
@@ -1880,6 +1891,17 @@
       "Yield": 48
     }
   },
+  "86f6101bf558be58418fd0270f63f86e39ef0fdc3885dfe939d9f48babca8c5e": {
+    "key": "cast/cera_loom",
+    "frames": {
+      "Idle": 124,
+      "Move": 51,
+      "Attack": 93,
+      "Hit": 23,
+      "Victory": 115,
+      "Yield": 83
+    }
+  },
   "b775c3fc45f1e2012b2c000a6d2cdc06bcaaf7f380fb6d56d559c5025632135c": {
     "key": "cast/clara_tuff",
     "frames": {
@@ -2075,6 +2097,17 @@
       "Attack": 80,
       "Hit": 24,
       "Victory": 104,
+      "Yield": 84
+    }
+  },
+  "147637c414cf9cdb85c576dd409763c1656b80063ec5f7c3442b566980d3a659": {
+    "key": "cast/elian_toll",
+    "frames": {
+      "Idle": 126,
+      "Move": 48,
+      "Attack": 102,
+      "Hit": 28,
+      "Victory": 116,
       "Yield": 84
     }
   },
@@ -2848,6 +2881,17 @@
       "Yield": 52
     }
   },
+  "2258daed40aa9b75075b7ff1b8817a356d6bb1d5302d1e5a15abdbe76ce0e691": {
+    "key": "cast/mother_tallow",
+    "frames": {
+      "Idle": 132,
+      "Move": 46,
+      "Attack": 96,
+      "Hit": 30,
+      "Victory": 114,
+      "Yield": 90
+    }
+  },
   "3ed4bfaf01f54891e3c4fd867ef2d1f2c1a8236b31cbb3dd357d567931f49ef6": {
     "key": "cast/nara_shale",
     "frames": {
@@ -3561,6 +3605,17 @@
       "Hit": 19,
       "Victory": 74,
       "Yield": 60
+    }
+  },
+  "baeca4a30093186928643ceb00e89a608f5701a0e41101b2909d0e3c140c56de": {
+    "key": "cast/tomas_vane",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "fee672f13b3124374e6090ccd358890d5a8322895385fe354baddb0c848fbd6d": {

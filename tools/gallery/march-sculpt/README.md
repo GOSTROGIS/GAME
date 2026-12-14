@@ -1338,3 +1338,13 @@ Compare each new study with the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.
 * [Tava Orr](../../../docs/animation/tava-orr-weight-clerk.gif) · `tavaorr.py` · Contact falls on frame 50 at 24 fps.
 * [Tesk Marrow](../../../docs/animation/tesk-marrow-ebb-counter.gif) · `tesk_marrow.py` · Contact falls on frame 40 at 24 fps.
 * [Orrin Wake](../../../docs/animation/orrin-wake.gif) · `orrinwake.py` · Contact falls on frame 53 at 24 fps.
+
+### The seventh sheet
+
+Watch Ada’s writing hand and the cloth at Elian’s bell. Check the bowl at Tallow’s elbow, Cera’s thread and the open folds of Tomas’s map against the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md).
+
+* [Ada Quill](../../../docs/animation/ada-quill.gif) · `adaquill.py` · Contact falls on frame 54 at 24 fps.
+* [Elian Toll](../../../docs/animation/elian-toll.gif) · `eliantoll.py` · Contact falls on frame 50 at 24 fps.
+* [Mother Tallow](../../../docs/animation/mother-tallow.gif) · `mother_tallow.py` · Contact falls on frame 43 at 24 fps.
+* [Cera Loom](../../../docs/animation/cera-loom.gif) · `ceraloom.py` · Contact falls on frame 45 at 24 fps.
+* [Tomas Vane](../../../docs/animation/tomas-vane.gif) · `tomasvane.py` · Contact falls on frame 52 at 24 fps.

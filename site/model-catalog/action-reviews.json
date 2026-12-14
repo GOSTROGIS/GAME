@@ -2994,5 +2994,75 @@
       "combat": "f76c50608e5e11cd39b14eb0125f10a33549c0a9a65723cf36507c83c2c1523b"
     },
     "sheetSha256": "bf0ef7dce21cf5b301832ef972faba69f37b834d98d71ec5d18ec5e3a00a1c9a"
+  },
+  "cast/ada_quill": {
+    "sha256": "ed907ab905d6ef013f5347babe322ab55ec671338364f411d6bfe85c8b8b259d",
+    "portrait": "site/infirmary/procession/ada_quill.webp",
+    "portraitSha256": "b3b542be63a6f84990fe3f66837c1b7cfc06bba4658c97aa23e5d1d0b86abd43",
+    "silhouette": "A torn white feather pinched between two fingers. The other hand supports an open book with a hinged leaf and four red sigils. Level eyes sit beneath dark waves and a single broken horn.",
+    "rear": "Two tiers of pinions and long outer feathers frame the trailing silk train. A ring of thirty-two thorns floats just behind her pointed ears.",
+    "views": {
+      "study": "d52580a1d79a39ba47ea23918e09c6fe6d5b495a438ca1124794028ca60137e4",
+      "side": "56df3a5e4e2bbd6aa816865ac2abaa17e6a0e18428dbdb89348db048d7ecd06e",
+      "rear": "833e15eabfa307cb4ba4ee75e51924f286a2fb16625d3fa02a3f09d0e01063fc",
+      "combat": "803eaadf770a8d67e13987f0905101ced642c637624681f6e585235847bdf0c2"
+    },
+    "sheetSha256": "998adeff6f1c8f553e451f901441493537b902fa4c4c7d21179e4c7737d9e798"
+  },
+  "cast/elian_toll": {
+    "sha256": "147637c414cf9cdb85c576dd409763c1656b80063ec5f7c3442b566980d3a659",
+    "portrait": "site/infirmary/procession/elian_toll.webp",
+    "portraitSha256": "7d21d3d319b1ba2c2178b988a169ba350c2ceaa728ba5c28201da456d462552e",
+    "silhouette": "A single horn crosses the wire halo. One hand quiets the bell in his ribs while the other carries a ring of three smaller bells, a hanging strip of lace and its embroidered sun.",
+    "rear": "Long overlapping flight feathers balance the bare spars and scalloped membrane opposite. Knotted stitches bind the opening between his wings, above a trailing train.",
+    "views": {
+      "study": "b99665ceb0601fcbbcd45977388fb6c45281bb2006a05fa905eb4ef38eb6cb71",
+      "side": "77265bd94cf70d929ec72408e7b58a092d3e74e560a83f1971a522b6e1009120",
+      "rear": "c59cbeb8627e35aad0e80ba94d447f9db23ca718aa01a3541e655c7229d5eb30",
+      "combat": "00783b2cee2ebdb1740589b5baf9d9544cbbb316a72c96a4c2b220c5a65ae9e9"
+    },
+    "sheetSha256": "f28274799a589c5692e0378da2f42fa9ddcbfd19c6e596362df720db751b24f0"
+  },
+  "cast/mother_tallow": {
+    "sha256": "2258daed40aa9b75075b7ff1b8817a356d6bb1d5302d1e5a15abdbe76ce0e691",
+    "portrait": "site/infirmary/procession/mother_tallow.webp",
+    "portraitSha256": "727a29239a1db44c3ae09073781daf89e01b04d8844decc9cdfd98af5bff8677",
+    "silhouette": "A wax bird reaches towards the raised spoon across Tallow’s turned profile. The fingers curl around a hooked handle. The other hand cradles a deep ribbed basin at the waist. Long sleeves swing freely from both elbows.",
+    "rear": "Four tiers of pointed quills under gilded chains. Individual wing roots spread on the intake before the spoon sweeps out. Ribbed horns, twin ribbons and a crown of alternating rays surround the wimple.",
+    "views": {
+      "study": "75eef80385259975e62a93fe8c5839394777d9cb251b34882b985c396fbe6c0c",
+      "side": "9d7a3d1536ccbb928af22c88b769cdd2b0dda570ff60901d1f61e8ae5ca326f3",
+      "rear": "ec5de2e7efcd2fd9021cb36b169271d51ee67a00476e163469910dbbc01dd74e",
+      "combat": "a9bcd1b35e56f2eab5fb902b3faf41ff03655324bde0ade8f27574eeca91736f"
+    },
+    "sheetSha256": "33cc6977feee3cdc01f045669553dc45ba98fd170c48e4a090ffb066be2204c8"
+  },
+  "cast/cera_loom": {
+    "sha256": "86f6101bf558be58418fd0270f63f86e39ef0fdc3885dfe939d9f48babca8c5e",
+    "portrait": "site/infirmary/procession/cera_loom.webp",
+    "portraitSha256": "100f30a4836d86e18017f01a6a112a4decf8881597678171c2c9143bf08d03b6",
+    "silhouette": "A fine thread runs from the suture mistress’s parted lips to her lifted fingertips. A second line picks up the stitch in her throat. The tall spindle turns its concentric brass cage as she draws the two ends together.",
+    "rear": "Four courses of pearl feathers cover one wing. The other keeps a ragged membrane between long finger bones. A dark fall of curls and a narrow gold aureole stand above the crossed linen robe.",
+    "views": {
+      "study": "e40f7c63bd05e0be958678312cd57ccac5bff065cbe27937dc82313496e40334",
+      "side": "23b5bcbdad88b6d6e0866d5d7b98433240b4267b56d954f8c10c49572bc30027",
+      "rear": "84424f68bd0ea596cb7ad2da48dbf5c5ae6cd8f17a351ed1968d6f40d5ae6d09",
+      "combat": "4639ed54444b9882d16a5b49857b18bf07383bed928dac4bd2f175ecca3a8b12"
+    },
+    "sheetSha256": "49714ad333659ec32fac6c785af8b71157dcefb0c5467e6385b4d2fe9846ce61"
+  },
+  "cast/tomas_vane": {
+    "sha256": "baeca4a30093186928643ceb00e89a608f5701a0e41101b2909d0e3c140c56de",
+    "portrait": "site/infirmary/procession/tomas_vane.webp",
+    "portraitSha256": "b672edb2c1701366bd7337a6a84825a537304e9b19012c4bb1d52ba2d6a0d9f2",
+    "silhouette": "Tomas turns under a thorned halo. His raised vane trails a forked pennant beside a feathered wing. Across the torn membrane he holds a curled town plan with bridges, roofs and a winding river.",
+    "rear": "Four overlapping ranks of ivory feathers hang opposite six bronze spars with ragged russet webbing. A belt closes the pleated back between the wing roots and the split hem.",
+    "views": {
+      "study": "5acc4c3ad4b9ea9ceff0c6b0fb8445dadeb17ee7f7b9e9b2936b91a354072062",
+      "side": "7ae607c060659679168b81a3ac679bb79b22da0a927d7529f179ab3b4dc09c44",
+      "rear": "fd92f624cd0b4260e37e25337783ec43058e256c5879288a3276f6b2b1474319",
+      "combat": "5afe72775f8c03cb06cc90c88bbe30cfd1a35a27c0055caa30c44e737b668d56"
+    },
+    "sheetSha256": "58d47fabf9f94a21c2184a781e438df5414d210880ed195467a616c26aa2c1e3"
   }
 }

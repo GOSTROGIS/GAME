@@ -3835,6 +3835,81 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "ada_quill":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, 0.03, 1.109), 2.596),
+                    (-1.319, 0.074, (0, 0.03, 1.109), 2.596),
+                    (3.042, 0.056, (0, 0.03, 1.109), 2.596),
+                    (0.397, 0.168, (0, 0.03, 1.109), 2.596),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "elian_toll":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0.019, -0.042, 1.137), 2.567),
+                    (1.514, 0.047, (0.019, -0.042, 1.137), 2.567),
+                    (3.14, 0.037, (0.019, -0.042, 1.137), 2.567),
+                    (-0.571, 0.142, (0.019, -0.042, 1.137), 2.567),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "mother_tallow":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.037, 1.118), 2.584),
+                    (-1.424, 0.064, (0, -0.037, 1.118), 2.584),
+                    (3.14, 0.037, (0, -0.037, 1.118), 2.584),
+                    (-0.441, 0.141, (0, -0.037, 1.118), 2.584),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "cera_loom":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.043, 1.175), 2.789),
+                    (1.454, 0.047, (0, -0.043, 1.175), 2.789),
+                    (3.14, 0.037, (0, -0.043, 1.175), 2.789),
+                    (-0.351, 0.163, (0, -0.043, 1.175), 2.789),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "tomas_vane":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.249), 3.66),
+                    (1.454, 0.047, (0, -0.053, 1.249), 3.66),
+                    (3.14, 0.037, (0, -0.053, 1.249), 3.66),
+                    (0.548, 0.151, (0, -0.053, 1.249), 3.66),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

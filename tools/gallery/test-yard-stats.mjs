@@ -112,6 +112,17 @@ test('the two clerks, the steward and the warden keep their canonical roles and 
   checkOpponentPresets(ids);
 });
 
+test('The seventh sheet keeps the Saints’ names and individual builds',()=>{
+  const people=order.saints;
+  const ids=['ada_quill','elian_toll','mother_tallow','cera_loom','tomas_vane'];
+  for(const id of ids){
+    assert.equal(legacyProfiles[id].name,people.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,'Hollow Abbey');
+  }
+  checkOpponentPresets(ids);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

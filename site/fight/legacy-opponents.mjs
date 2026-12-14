@@ -998,6 +998,36 @@ export const legacyProfiles={
     move:[49,3.192,0,2.09,'Ursella raises the bitten loaf. Sidestep the golden paw print when the wax pan drops.',.54],
     recovery:1.15
   },
+  ada_quill:{
+    group:'cast',name:'Ada Quill',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:1,dexterity:4,resolve:1,focus:3},
+    move:[54,2.937,0,2.214,'She raises the quill and fans her wings. Sidestep the red seal.',{radius:.536,engage:2.401}],
+    recovery:1.125
+  },
+  elian_toll:{
+    group:'cast',name:'Elian Toll',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,strength:3,resolve:2,focus:1},
+    move:[50,2.43,0,2.31,'His palm leaves the bell in his chest. Slip past the ribbons as the pinions open.',.57],
+    recovery:1.08
+  },
+  mother_tallow:{
+    group:'cast',name:'Mother Tallow',region:'Hollow Abbey',
+    opponentTraining:{vigor:3,endurance:1,strength:1,resolve:2,focus:3},
+    move:[43,1.58,0,2.261,'The wings rise over the halo. Slip past the cup as the quills fold.',.61],
+    recovery:.98
+  },
+  cera_loom:{
+    group:'cast',name:'Cera Loom',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:2,focus:2},
+    move:[45,3.428,0,2.324,'Cera draws a stitch from her throat. Step clear of the red cord before the gold loops tighten.',.49],
+    recovery:1.07
+  },
+  tomas_vane:{
+    group:'cast',name:'Tomas Vane',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,dexterity:2,resolve:1,focus:4},
+    move:[52,2.17,0,2.54,'Tomas lifts the vane above his horn. Step across the pennant as he drives the standard down.',.51],
+    recovery:1.19
+  },
   kell_argo_steward_shared_exhale:{
     group:'cast',name:'Kell Argo',region:'Ember Gate',
     opponentTraining:{vigor:2,endurance:3,strength:3,dexterity:1,resolve:1},

@@ -1230,6 +1230,48 @@ Orrin laid the coat over the empty cradle. The little wings inside his elbows fo
 
 Orrin draws the little wings over the cot. Step outside the flight of moths as they open. Contact falls on frame 53 at 24 fps.
 
+## The seventh sheet
+
+### Ada Quill
+
+[Strike](animation/ada-quill.gif) · [Four views](../site/model-catalog/views/cast-ada_quill.webp) · [Face study](ada-quill-face.jpg)
+
+Ada wrote down the scar left by the sleeve of Kell’s empty coat. The ink went through seven sheets. Six bore the same mark. On the last she found the blank line she had left for her husband.
+
+She raises the quill and fans her wings. Sidestep the red seal. Contact falls on frame 54 at 24 fps.
+
+### Elian Toll
+
+[Strike](animation/elian-toll.gif) · [Four views](../site/model-catalog/views/cast-elian_toll.webp) · [Face study](elian-toll-face.jpg)
+
+Elian wrapped the bell in his chest with the wedding glove before he read the seventh sheet aloud. Through the kid leather he felt a ring coming down the finger from the wrong end.
+
+His palm leaves the bell in his chest. Slip past the ribbons as the pinions open. Contact falls on frame 50 at 24 fps.
+
+### Mother Tallow
+
+[Strike](animation/mother-tallow.gif) · [Four views](../site/model-catalog/views/cast-mother_tallow.webp) · [Face study](mother-tallow-face.jpg)
+
+Tallow found the ring at the bottom of the broth pot. She knew better than to put it on. She held it under her tongue until the two salt wings had rubbed away the date inside.
+
+The wings rise over the halo. Slip past the cup as the quills fold. Contact falls on frame 43 at 24 fps.
+
+### Cera Loom
+
+[Strike](animation/cera-loom.gif) · [Four views](../site/model-catalog/views/cast-cera_loom.webp) · [Face study](cera-loom-face.jpg)
+
+Cera put one end of her throat stitch through the ring and tied the other to a window latch. Each time the empty coat breathed in, the thread turned north. She sent for Tomas.
+
+Cera draws a stitch from her throat. Step clear of the red cord before the gold loops tighten. Contact falls on frame 45 at 24 fps.
+
+### Tomas Vane
+
+[Strike](animation/tomas-vane.gif) · [Four views](../site/model-catalog/views/cast-tomas_vane.webp) · [Face study](tomas-vane-face.jpg)
+
+Tomas drew a room on the clean corner of his smoke map and wrote his daughter’s name against the bed. A second outline crept over the first. The ring fitted the circle where the door should have been.
+
+Tomas lifts the vane above his horn. Step across the pennant as he drives the standard down. Contact falls on frame 52 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
