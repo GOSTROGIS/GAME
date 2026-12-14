@@ -1,0 +1,20 @@
+{
+  "sha256": "f5de917087557a8b0441eedd743db90f72db603634b4a92ef676992dd8feca27",
+  "joint": "Bobbin",
+  "bones": 45,
+  "meshes": 20,
+  "animationClips": 6,
+  "sampledVertices": 65147,
+  "movedVertices": 10604,
+  "peakTravelInModelDiagonals": 0.032356596329225,
+  "changedPixels": 220,
+  "modelPixels": 7226,
+  "stats": {
+    "Attack": 9313,
+    "Hit": 8553,
+    "Idle": 6134,
+    "Move": 8539,
+    "Victory": 6861,
+    "Yield": 8298
+  }
+}
