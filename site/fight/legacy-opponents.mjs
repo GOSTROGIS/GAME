@@ -897,6 +897,43 @@ export const legacyProfiles={
     move:[69,2.400,0,2.191,'Count the four rows. When the last slides across, slip behind the hanging bell.',{radius:0.637,engage:1.763,centers:[[-0.346,1.763]]}],
     recovery:1.677
   },
+  petrel_wick:{
+    group:'register',catalog:'register',register:'rime_watch',name:'Petrel Wick',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:1,endurance:1,dexterity:1,resolve:3,focus:4},
+    move:[46,2.81,0,1.968,'The sounding line swings out and three notes travel down the shoal. Step across her line of sight on the first note.',.767],
+    recovery:1.24
+  },
+  ronnet_try:{
+    group:'register',catalog:'register',register:'white_wells',name:'Ronnet Try',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:3,endurance:2,strength:4,dexterity:1},
+    move:[49,2.211,0,2.144,'The bucket rocks away from the road. Dodge the white stone when the carter opens his palm.',.58],
+    recovery:1.23
+  },
+  osse_bellam:{
+    group:'register',catalog:'register',register:'tide_mothers',name:'Osse Bellam',region:'Veil Coast',
+    grazes:[[41,.39]],
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[53,2.374,0,2.118,'When his scroll unrolls, slip past both open palms.',{radius:0.426,engage:1.948,centers:[[-.302,1.948],[.302,1.948]]}],
+    recovery:1.271
+  },
+  yule_appen:{
+    group:'register',catalog:'register',register:'brine_caravan',name:'Yule Appen',region:'Salt Waste',
+    opponentTraining:{vigor:1,endurance:2,strength:3,dexterity:3,resolve:1},
+    move:[50,1.280,0,2.072,'Follow the higher stick on the third beat.',.411],
+    recovery:1.23
+  },
+  pavel_keat:{
+    group:'register',catalog:'register',register:'glass_witnesses',name:'Pavel Keat',region:'Mirror-Salt Waste',
+    opponentTraining:{endurance:1,dexterity:4,resolve:2,focus:3},
+    move:[48,2.42,0,1.546,'Pavel copies a gesture in the air. Step aside before the ink dries on the raised hand.',.45],
+    recovery:1.03
+  },
+  petra_doff:{
+    group:'register',catalog:'register',register:'fen_post',name:'Petra Doff',region:'Warden Reed',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:2,resolve:2,focus:3},
+    move:[72,2.823,0,2.176,'Watch the dipping rim. Leave the path of the amber thread before it snaps forward.',{radius:0.771,engage:2.052,centers:[[0.042,2.052]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

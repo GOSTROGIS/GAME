@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['petrel_wick', {
+    house: 'rime_watch',
+    alt: "Petrel Wick sings over a wreck, bracing a silver lyre against her sash as she lifts a knotted sounding line.",
+  }],
+  ['ronnet_try', {
+    house: 'white_wells',
+    alt: "Freckled Ronnet Try wears an inverted brass cup and offers a white stone as his empty cart settles into the salt orchard road.",
+  }],
+  ['osse_bellam', {
+    house: 'tide_mothers',
+    alt: "Laughing in the surf, grey-bearded Osse lifts a pink palm and carries a list of callers beneath two blood-red knots.",
+  }],
+  ['yule_appen', {
+    house: 'brine_caravan',
+    alt: "On the moonlit salt flats, Yule Appen raises one beater over his brass-bound drum, sunbursts of henna marking his arms.",
+  }],
+  ['pavel_keat', {
+    house: 'glass_witnesses',
+    alt: "Pavel Keat watches a raised hand through a hinged lens. A striped quill rests behind his knee and tiny gestures fill an open ledger beside two slabs of salt.",
+  }],
+  ['petra_doff', {
+    house: 'fen_post',
+    alt: "Petra Doff watches a golden strand of oil fall from a copper sieve, one hand resting on her belly beneath a loop of braided reed.",
+  }],
   ['burnie_vell', {
     house: 'chain_divers',
     alt: "Burnie steadies his steaming copper pot in the anchor field, a long ladle held high over a patchwork apron.",

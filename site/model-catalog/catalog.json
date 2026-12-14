@@ -1,5 +1,5 @@
 {
-  "revision": "4a911d26a40180659dd7ab1e1387df417731d7af",
+  "revision": "a6b48de25ec06fdbc04a02e243e17bb759db66c7",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -8161,6 +8161,72 @@
       "studio": {
         "commit": "4a911d26a40180659dd7ab1e1387df417731d7af",
         "timestamp": 1797234445
+      }
+    },
+    "register/petrel_wick": {
+      "model": "work/actor-drafts/register/petrel_wick/courtyard/model.glb",
+      "sha256": "0a5c058a58a34373835712f9bba3b14f5707cdc8e700d046b61f06fd52347dca",
+      "bytes": 12694960,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a6b48de25ec06fdbc04a02e243e17bb759db66c7",
+        "timestamp": 1797234958
+      }
+    },
+    "register/ronnet_try": {
+      "model": "work/actor-drafts/register/ronnet_try/courtyard/model.glb",
+      "sha256": "058a4d06c73419048e07b63b83b2cc5d1c3cba2b66f2056dfb5c53200b859f94",
+      "bytes": 10818992,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a6b48de25ec06fdbc04a02e243e17bb759db66c7",
+        "timestamp": 1797234958
+      }
+    },
+    "register/osse_bellam": {
+      "model": "work/actor-drafts/register/osse_bellam/courtyard/model.glb",
+      "sha256": "e76adec33ea57993438be8511d92cb33e7cd99ec4e87412f1f2cdc8481b153ee",
+      "bytes": 9000836,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a6b48de25ec06fdbc04a02e243e17bb759db66c7",
+        "timestamp": 1797234958
+      }
+    },
+    "register/yule_appen": {
+      "model": "work/actor-drafts/register/yule_appen/courtyard/model.glb",
+      "sha256": "1470e3846bc914e4242c0b6ff2e9d093eb7c89e71e7b19f8632eafbdfb7c4ca8",
+      "bytes": 10148444,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a6b48de25ec06fdbc04a02e243e17bb759db66c7",
+        "timestamp": 1797234958
+      }
+    },
+    "register/pavel_keat": {
+      "model": "work/actor-drafts/register/pavel_keat/courtyard/model.glb",
+      "sha256": "b6667f99041ef0ed7beca26e154e735c1b5be0cd4c7272a528e331b71aadf2e9",
+      "bytes": 6064136,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a6b48de25ec06fdbc04a02e243e17bb759db66c7",
+        "timestamp": 1797234958
+      }
+    },
+    "register/petra_doff": {
+      "model": "work/actor-drafts/register/petra_doff/courtyard/model.glb",
+      "sha256": "b826fad37091b3aa51b3aac438a15ae204337fcf71e2c110dd7f4b428e08d97e",
+      "bytes": 9541868,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "a6b48de25ec06fdbc04a02e243e17bb759db66c7",
+        "timestamp": 1797234958
       }
     }
   }

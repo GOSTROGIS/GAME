@@ -154,6 +154,18 @@ test('six fighters in the last place at the table train distinct builds at equal
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the song across the shoals train distinct builds at equal cost',()=>{
+  const witnesses={"petrel_wick": "rime_watch", "ronnet_try": "white_wells", "osse_bellam": "tide_mothers", "yule_appen": "brine_caravan", "pavel_keat": "glass_witnesses", "petra_doff": "fen_post"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

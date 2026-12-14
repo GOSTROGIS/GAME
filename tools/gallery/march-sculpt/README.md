@@ -1985,3 +1985,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Jonquil Berrin](../../../docs/animation/jonquil-berrin.gif) · `jonquilberrin.py` · Contact falls on frame 50 at 24 fps.
 * [Selda Ditch](../../../docs/animation/selda-ditch.gif) · `seldaditch.py` · Contact falls on frame 48 at 24 fps.
 * [Gwen Skerry](../../../docs/animation/gwen-skerry.gif) · `gwenskerry.py` · Contact falls on frame 69 at 24 fps.
+
+### The song across the shoals
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-song-across-the-shoals). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Petrel Wick](../../../docs/animation/petrel-wick.gif) · `petrelwick.py` · Contact falls on frame 46 at 24 fps.
+* [Ronnet Try](../../../docs/animation/ronnet-try.gif) · `ronnettry.py` · Contact falls on frame 49 at 24 fps.
+* [Osse Bellam](../../../docs/animation/osse-bellam.gif) · `ossebellam.py` · Contact falls on frame 53 at 24 fps.
+* [Yule Appen](../../../docs/animation/yule-appen.gif) · `yuleappen.py` · Contact falls on frame 50 at 24 fps.
+* [Pavel Keat](../../../docs/animation/pavel-keat.gif) · `pavelkeat.py` · Contact falls on frame 48 at 24 fps.
+* [Petra Doff](../../../docs/animation/petra-doff.gif) · `petradoff.py` · Contact falls on frame 72 at 24 fps.

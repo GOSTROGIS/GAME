@@ -3768,6 +3768,56 @@ Gwen lets one pearl slip from her belt when a child needs another night ashore. 
 
 Count the four rows. When the last slides across, slip behind the hanging bell. Contact falls on frame 69 at 24 fps.
 
+## The song across the shoals
+
+### Petrel Wick
+
+[Strike](animation/petrel-wick.gif) · [Four views](../site/model-catalog/views/register-petrel_wick.webp) · [Face study](petrel-wick-face.jpg)
+
+Petrel held the last note until the boy at the rail nodded. He had counted two fathoms under the keel and understood why she had left out the amen.
+
+The sounding line swings out and three notes travel down the shoal. Step across her line of sight on the first note. Contact falls on frame 46 at 24 fps.
+
+### Ronnet Try
+
+[Strike](animation/ronnet-try.gif) · [Four views](../site/model-catalog/views/register-ronnet_try.webp) · [Face study](ronnet-try-face.jpg)
+
+Ronnet marked the height of his cart on the orchard gate. On the way home his empty bed passed a hand below the mark.
+
+The bucket rocks away from the road. Dodge the white stone when the carter opens his palm. Contact falls on frame 49 at 24 fps.
+
+### Osse Bellam
+
+[Strike](animation/osse-bellam.gif) · [Four views](../site/model-catalog/views/register-osse_bellam.webp) · [Face study](osse-bellam-face.jpg)
+
+Osse asked the cooper next door to read the list out loud. He knew every name, but his new hands had forgotten how to shape the letters.
+
+When his scroll unrolls, slip past both open palms. Contact falls on frame 53 at 24 fps.
+
+### Yule Appen
+
+[Strike](animation/yule-appen.gif) · [Four views](../site/model-catalog/views/register-yule_appen.webp) · [Face study](yule-appen-face.jpg)
+
+The muleteers took the left fork when Yule struck the drum twice. He waited until the last cart was clear before he answered the beat from the right.
+
+Follow the higher stick on the third beat. Contact falls on frame 50 at 24 fps.
+
+### Pavel Keat
+
+[Strike](animation/pavel-keat.gif) · [Four views](../site/model-catalog/views/register-pavel_keat.webp) · [Face study](pavel-keat-face.jpg)
+
+Pavel cut a notch in the paper for every finger the judge lifted. At supper his sister ran a thumb down the margin and asked who had been begging.
+
+Pavel copies a gesture in the air. Step aside before the ink dries on the raised hand. Contact falls on frame 48 at 24 fps.
+
+### Petra Doff
+
+[Strike](animation/petra-doff.gif) · [Four views](../site/model-catalog/views/register-petra_doff.webp) · [Face study](petra-doff-face.jpg)
+
+Petra strained a name from the oil and tried it softly against her belly. The baby kicked once. She set the sieve over the pot again to find a second name.
+
+Watch the dipping rim. Leave the path of the amber thread before it snaps forward. Contact falls on frame 72 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

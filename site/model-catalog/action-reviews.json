@@ -7250,5 +7250,89 @@
       "combat": "69ff328795235a4181c80d48f382a2fc5ffbca1b13bd599755146159661196aa"
     },
     "sheetSha256": "16cd34ec780f44d4b0394dfebea2c8188ba9fb05a6a21c59e782fee3dc857591"
+  },
+  "register/petrel_wick": {
+    "sha256": "0a5c058a58a34373835712f9bba3b14f5707cdc8e700d046b61f06fd52347dca",
+    "portrait": "site/factions/rime_watch/petrel_wick.png",
+    "portraitSha256": "dd74f8d6628f99a15fcd897271f08779cfc3285f2ce8daedf2abbf86a2c6653a",
+    "silhouette": "Two ice-flecked braids and a wine stain on the cheek. The singer clutches a silver fish lyre and swings a six-section sounding line as three notes break over the water.",
+    "rear": "A close blue hood rises from the guard hairs of the seal mantle. The fringe follows each sleeve and the borders of the layered skirts are embroidered with silver shoals.",
+    "views": {
+      "study": "dac4172053d0981c4fcd8df7ec7787243608cf6cbcb3b059dd8c4fe92b5a8d7e",
+      "side": "2dba3e145565f5a26b3596f6030c2829ba895e74b31e4e526d4814ea4dd4f318",
+      "rear": "f445f6306f2041043925b5e039067e94117b5e51c199fcd7a0646900f2c5abf2",
+      "combat": "2bbd610577af44dedb50d068883874dc18c8c1bcdddadb8695e6e374eda196c5"
+    },
+    "sheetSha256": "489b8d8ab14abc7d99be9708015c0f8ea07360414b2a7365599bb11b2bf84a74"
+  },
+  "register/ronnet_try": {
+    "sha256": "058a4d06c73419048e07b63b83b2cc5d1c3cba2b66f2056dfb5c53200b859f94",
+    "portrait": "site/factions/white_wells/ronnet_try.png",
+    "portraitSha256": "e7b10b779f571da00ca50304da13ccaeb78b9c480e98217fa22c35eab84da0cc",
+    "silhouette": "The upturned brass cup sits at a tilt on a freckled crown. His free hand offers a single white stone while the small bucket swings from a high crook.",
+    "rear": "Embroidered teal and ochre wraps drape over salt-crusted gaiters. The bucket handle and three chain links clear the upper return of the hook.",
+    "views": {
+      "study": "4074f280e029e57cac632c30da69b3bfb829dc6212796bd2bbbde86fc38b8f9a",
+      "side": "39a030727606b9e0b2e0569a8665ed51b95cf328aff6fccbd33246ccf6832172",
+      "rear": "f7594943e1695aadf20029b79a1db52fe4b1952a886ca51beeeb67857d1bbc74",
+      "combat": "38345814ea6169439ac7a3d7d3ec1e4ec795ff03fa168dff474a1857377daddb"
+    },
+    "sheetSha256": "e8998dd38c9cd6d6e558ecf871f889d49bc35b15afb40493042995b5637673a0"
+  },
+  "register/osse_bellam": {
+    "sha256": "e76adec33ea57993438be8511d92cb33e7cd99ec4e87412f1f2cdc8481b153ee",
+    "portrait": "site/factions/tide_mothers/osse_bellam.png",
+    "portraitSha256": "a0f4eeb3100976a838bbee6ab02b1a666a084b5db58706096e9fedf3d9f7d64e",
+    "silhouette": "Grey beard above two knotted cords. A fresh pink palm greets the shore while his other hand offers up the names of the next two callers.",
+    "rear": "Cracked staves, bent iron hoops and ribbons of kelp hang below the cooper’s shoulders.",
+    "views": {
+      "study": "2783eb1578e51b8472da1b4ab8a51638993865775c7c2822de4c50ed3e71ea28",
+      "side": "702e26311fd55664d3333fc4cc1397334e79a3f31ccbbbf960e04182230df4ca",
+      "rear": "c63c13c785e7b41c7b98821d9e2d5cea3061aed1c8b48ce55c27abf5b384fef3",
+      "combat": "329a42c75465e0c6de93c27c768784b01dcfa9d4a85cab63bda998bdc75edc71"
+    },
+    "sheetSha256": "ad66e57220dffec256d0c7aedfa186f5e906f9c87060282df87a94dcf16bbb83"
+  },
+  "register/yule_appen": {
+    "sha256": "1470e3846bc914e4242c0b6ff2e9d093eb7c89e71e7b19f8632eafbdfb7c4ca8",
+    "portrait": "site/factions/brine_caravan/yule_appen.png",
+    "portraitSha256": "62aaf7c84d358688a6d99661328dffa14ac98b9159d97eefb42d2e148f617471",
+    "silhouette": "The white-eyed drummer leads with a padded beater. Henna suns stain both arms above a double-headed tabor.",
+    "rear": "A shredded blue shroud trails behind three hollow gourds and the brass rings of the drum harness.",
+    "views": {
+      "study": "44785453723630f692618612e19a3ab9191e5539def79e46194e24a207ef57f0",
+      "side": "7abf8b13280168c2ee4583e06efe7a71c2fd5d0e8395aeebd8089d1b20a25132",
+      "rear": "9deb427fb34524fd3247c0e3cb80fc978deac044b941f98194b8936901a9df5d",
+      "combat": "8c50c879e7962ad29ef432f39fbdda99ed147faec1b73b40f4a3daea5d495d30"
+    },
+    "sheetSha256": "eaadbe036ddd5958e25b3c4b623ad3006eb8132e28f7dd359583b092b4004d00"
+  },
+  "register/pavel_keat": {
+    "sha256": "b6667f99041ef0ed7beca26e154e735c1b5be0cd4c7272a528e331b71aadf2e9",
+    "portrait": "site/factions/glass_witnesses/pavel_keat.png",
+    "portraitSha256": "de46cae25f926d09ae289faae6bec9d58e887aa3fd3c84b7401faad14e4f0386",
+    "silhouette": "A little court writer counts off the signs with five separate fingers. A hooked nose and a hinged eyeglass line up with the page as he turns to read.",
+    "rear": "The long, roughly mended tail hangs off the left hip. A barred quill tucked behind the opposite knee flicks with each short stride.",
+    "views": {
+      "study": "9ded79084b7fb60f758b15859168414ac6e41a73e55925b629518317cbaad915",
+      "side": "2986c7d6a1a7138c1d0fed888d62e6ea87e0923aaefa2db5db5f234633cdbf77",
+      "rear": "6f0bc1ea73b04ef1b6b1bfbdf8547bbd9aa0c1083461cff5fcbb894f11fef1e6",
+      "combat": "d384df1f6d484d80f365e6cb4de78fad05a0bfc411ffafa60eef92a60172d53b"
+    },
+    "sheetSha256": "3240da981b2a74e94dfd7e7cef85cdf8632699fdbfb1483b7c35defd59f9b66e"
+  },
+  "register/petra_doff": {
+    "sha256": "b826fad37091b3aa51b3aac438a15ae204337fcf71e2c110dd7f4b428e08d97e",
+    "portrait": "site/factions/fen_post/petra_doff.png",
+    "portraitSha256": "b396fa9cae3418a5045eeb999b063bc3a1e4cce654bae0ef2251cbeac11c11b9",
+    "silhouette": "Reed-strung spectacles, a plaited crown and an open copper strainer with a fine wicker base. A thread of glowing oil whips out as the rim turns. Her palm follows a small kick, then she sifts for another name.",
+    "rear": "A parted oilskin coat wraps over the rust-coloured gown. Leather shoulder guards overlap the sleeves. A post horn, two bottles and eight bundled rushlights sway at the high belt.",
+    "views": {
+      "study": "7ee10ae7cdfc7941f8c192163cdf175bce0f302e62bf24a54ef9a9bde1990261",
+      "side": "4bdebb4444de57dcb67270cac3f70ac8a0f0d4aa3099cfe98c0b6071c41d11b1",
+      "rear": "0c02dae03593655d3cd5b128ceead2a370fa86ec6372d4dda194149e198ddd40",
+      "combat": "0af2670b71cee8eedefa6cb5f9ea02f29734033db803c5776ac35e95cb9a926e"
+    },
+    "sheetSha256": "67da7c78b931b9f3561e28447833fb050753a3e1ef1851cbea1ea907ac48ba38"
   }
 }

@@ -7721,6 +7721,17 @@
       "Yield": 81
     }
   },
+  "e76adec33ea57993438be8511d92cb33e7cd99ec4e87412f1f2cdc8481b153ee": {
+    "key": "register/osse_bellam",
+    "frames": {
+      "Idle": 118,
+      "Move": 53,
+      "Attack": 98,
+      "Hit": 27,
+      "Victory": 123,
+      "Yield": 92
+    }
+  },
   "9295dc31b41b32d9c3322849e93da0aa1654b0c8d4e44297e7f59f1747860e8f": {
     "key": "register/pall_mole",
     "frames": {
@@ -7730,6 +7741,17 @@
       "Hit": 24,
       "Victory": 78,
       "Yield": 68
+    }
+  },
+  "b6667f99041ef0ed7beca26e154e735c1b5be0cd4c7272a528e331b71aadf2e9": {
+    "key": "register/pavel_keat",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "e78df4b284836108c5d9d019a5acdadb2bf623450e3eed343141152cb65c3035": {
@@ -7752,6 +7774,28 @@
       "Hit": 24,
       "Victory": 93,
       "Yield": 83
+    }
+  },
+  "b826fad37091b3aa51b3aac438a15ae204337fcf71e2c110dd7f4b428e08d97e": {
+    "key": "register/petra_doff",
+    "frames": {
+      "Idle": 163,
+      "Move": 53,
+      "Attack": 131,
+      "Hit": 32,
+      "Victory": 182,
+      "Yield": 96
+    }
+  },
+  "0a5c058a58a34373835712f9bba3b14f5707cdc8e700d046b61f06fd52347dca": {
+    "key": "register/petrel_wick",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "470b2fb5a1176d1d2af9790e011c12098e38349b9fd9269b398adcf54fd09751": {
@@ -7785,6 +7829,17 @@
       "Hit": 26,
       "Victory": 96,
       "Yield": 74
+    }
+  },
+  "058a4d06c73419048e07b63b83b2cc5d1c3cba2b66f2056dfb5c53200b859f94": {
+    "key": "register/ronnet_try",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "c4aa4c352d313720fcf569559edffe64ee73c18479f5b121f5a6c9d59ea764c7": {
@@ -8071,6 +8126,17 @@
       "Hit": 24,
       "Victory": 93,
       "Yield": 79
+    }
+  },
+  "1470e3846bc914e4242c0b6ff2e9d093eb7c89e71e7b19f8632eafbdfb7c4ca8": {
+    "key": "register/yule_appen",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "55622cfed0eb7c7c6c57b759e08e1aaac9f636e08547049e92b2d6bfe2ed4f31": {
