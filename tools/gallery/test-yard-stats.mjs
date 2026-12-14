@@ -687,6 +687,32 @@ test('a choir of roots wakes on the march',()=>{
   assert.deepEqual(disciplines('hinge_widow'),['melee']);
 });
 
+test('the ferry road keeps its frontier names and regional coats',()=>{
+  for(const id of ['lanternhind', 'folio_heron', 'bootlace_leveret', 'castfin', 'weir_mother', 'anther_barge']){
+    const family=frontier.find(f=>f.forms.some(a=>a.id===id));
+    assert.equal(legacyProfiles[id].name,family.forms.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].region,family.region);
+  }
+  assert.equal(battleStats('bootlace_leveret').anatomy.form,'hare');
+  assert(hasBeastVariants('bestiary/bootlace_leveret'));
+  assert.deepEqual(disciplines('bootlace_leveret'),['melee']);
+  assert.equal(battleStats('castfin').anatomy.form,'ray');
+  assert(hasBeastVariants('bestiary/castfin'));
+  assert.deepEqual(disciplines('castfin'),['melee', 'ranged']);
+  assert.equal(battleStats('folio_heron').anatomy.form,'heron');
+  assert(hasBeastVariants('bestiary/folio_heron'));
+  assert.deepEqual(disciplines('folio_heron'),['melee', 'ranged']);
+  assert.equal(battleStats('lanternhind').anatomy.form,'stag');
+  assert(hasBeastVariants('bestiary/lanternhind'));
+  assert.deepEqual(disciplines('lanternhind'),['melee', 'magic']);
+  assert.equal(battleStats('anther_barge').anatomy.form,'tortoise');
+  assert(hasBeastVariants('bestiary/anther_barge'));
+  assert.deepEqual(disciplines('anther_barge'),['melee']);
+  assert.equal(battleStats('weir_mother').anatomy.form,'toad');
+  assert(hasBeastVariants('bestiary/weir_mother'));
+  assert.deepEqual(disciplines('weir_mother'),['melee', 'ranged']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

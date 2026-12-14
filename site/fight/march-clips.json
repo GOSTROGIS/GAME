@@ -32,6 +32,17 @@
       "Yield": 56
     }
   },
+  "97b773f1e9b8778182d3f16f838c3074969186cf2ae37a7fa1967958550a16b0": {
+    "key": "bestiary/anther_barge",
+    "frames": {
+      "Idle": 139,
+      "Move": 48,
+      "Attack": 112,
+      "Hit": 33,
+      "Victory": 129,
+      "Yield": 103
+    }
+  },
   "ff5a7f948ae79ae947a31fdf3d00b85f84de2dfef4af18ada64a1b852694ed17": {
     "key": "bestiary/armistice_giant",
     "frames": {
@@ -184,6 +195,17 @@
       "Hit": 18,
       "Victory": 66,
       "Yield": 54
+    }
+  },
+  "8499966d778ca434949ab5cba6d5a7758047cd2574ba80e197e1947998024715": {
+    "key": "bestiary/bootlace_leveret",
+    "frames": {
+      "Idle": 96,
+      "Move": 38,
+      "Attack": 82,
+      "Hit": 29,
+      "Victory": 98,
+      "Yield": 79
     }
   },
   "337a1758afee3ce0cb5c498f9650408803e1057398dedc1710432b1c34eecf80": {
@@ -349,6 +371,17 @@
       "Hit": 18,
       "Victory": 84,
       "Yield": 58
+    }
+  },
+  "977a93763ab51a736f6cdeae5030963c42bb9d0e6323df541777ff576c2a4990": {
+    "key": "bestiary/castfin",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e": {
@@ -945,6 +978,17 @@
       "Yield": 84
     }
   },
+  "646c8e62cd2d09562266bdda4f9cfc17d60cf16c1e367176f6833fdeb7a794d9": {
+    "key": "bestiary/folio_heron",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "02700dad6ba4f327c2c156e7522e3859d86f5c297fca2e5cf89b260e477a3cc7": {
     "key": "bestiary/folio_stalker",
     "frames": {
@@ -1361,6 +1405,17 @@
       "Hit": 25,
       "Victory": 97,
       "Yield": 81
+    }
+  },
+  "41b5250b07a3284dd2f3d760c9be2736dd736ae1faf62d38e2ac64b39addf874": {
+    "key": "bestiary/lanternhind",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "dea873d384b0dc517d24847c4568ec13357e4138d52d38dde81f5db028c60e26": {
@@ -3154,6 +3209,17 @@
       "Hit": 18,
       "Victory": 70,
       "Yield": 54
+    }
+  },
+  "a5496d79d9d7cde6dd183fef2db9b0c3de7fd05eafd55b9435f93989327db461": {
+    "key": "bestiary/weir_mother",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "e93f599db1c836c5ef4ede86c10958fe7cdad446b6cb28bd4c3c9c6f1be5e899": {

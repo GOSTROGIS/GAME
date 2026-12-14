@@ -3026,6 +3026,56 @@ The last thing to come up was a cottage door. A widow tucked the frame under one
 
 Pass behind the rear arch when the braces lower and the seven keys drop. Contact falls on frame 57 at 24 fps.
 
+## The night ferry
+
+### Lanternhind
+
+[Strike](animation/lanternhind.gif) · [Four views](../site/model-catalog/views/bestiary-lanternhind.webp) · [Face study](lanternhind-face.jpg)
+
+The ferryman knew the hind by the light that passed between the alder trunks. He lit a lamp to answer it.
+
+Watch the ears turn before the lamps. Cross her sightline as the last cage swings wide. Contact falls on frame 51 at 24 fps.
+
+### Folio Heron
+
+[Strike](animation/folio-heron.gif) · [Four views](../site/model-catalog/views/bestiary-folio_heron.webp) · [Face study](folio-heron-face.jpg)
+
+A heron landed on the gunwale. A page slipped from beneath its wing and the ferryman noticed that his own name was written on it twice.
+
+The wings hide one lane at a time. Cross on the blind side of the bill. Contact falls on frame 49 at 24 fps.
+
+### Bootlace Leveret
+
+[Strike](animation/bootlace-leveret.gif) · [Four views](../site/model-catalog/views/bestiary-bootlace_leveret.webp) · [Face study](bootlace-leveret-face.jpg)
+
+On the opposite bank a leveret tugged a bootlace tight around the mooring post. The boot at the other end was empty.
+
+Step toward the knot as the hare springs sideways. Contact falls on frame 42 at 24 fps.
+
+### Castfin
+
+[Strike](animation/castfin.gif) · [Four views](../site/model-catalog/views/bestiary-castfin.webp) · [Face study](castfin-face.jpg)
+
+Under the ferry the Castfin opened like a net. Through the slats the ferryman could see a second track of light on the riverbed.
+
+Leave along the last ray to hit the mud. Contact falls on frame 50 at 24 fps.
+
+### Weir Mother
+
+[Strike](animation/weir-mother.gif) · [Four views](../site/model-catalog/views/bestiary-weir_mother.webp) · [Face study](weir-mother-face.jpg)
+
+The Weir Mother closed her fan and the river fell still. A wooden platform rose into view among the reeds.
+
+The whiskers turn inward. Step toward the slack one as the trap spills its lights. Contact falls on frame 48 at 24 fps.
+
+### Anther Barge
+
+[Strike](animation/anther-barge.gif) · [Four views](../site/model-catalog/views/bestiary-anther_barge.webp) · [Face study](anther-barge-face.jpg)
+
+Yellow dust drifted down from the barge. In the morning the ferryman could read every footprint that had crossed his deck in the dark.
+
+Stay level with the last open flower. Leave the prow when the paddles turn. Contact falls on frame 61 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

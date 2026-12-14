@@ -81,6 +81,12 @@ function bind(model,yaw,form,id){
     else if(id==='hawser_hand'&&n==='hub')part='turnhawserhand';
     else if(id==='orchard_below'&&/^arbor-?1$/.test(n))part='turnorchardbelow';
     else if(id==='hinge_widow'&&n==='gate')part='turnhingewidow';
+    else if(id==='bootlace_leveret'&&/^ear-?1$/.test(n))part='turnbootlaceleveret';
+    else if(id==='castfin'&&/^wing-?1$/.test(n))part='turncastfin';
+    else if(id==='folio_heron'&&n==='wing1')part='turnfolioheron';
+    else if(id==='lanternhind'&&/^ear-?1$/.test(n))part='turnlanternhind';
+    else if(id==='anther_barge'&&n==='anther')part='turnantherbarge';
+    else if(id==='weir_mother'&&/^fan-?1$/.test(n))part='turnweirmother';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -311,6 +317,12 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turnhawserhand':return [0,name==='Dart'?15*hit:0,0];
     case 'turnorchardbelow':return [0,name==='Sigil'?s*6*hit:0,0];
     case 'turnhingewidow':return [0,name==='Guard'?6*breath:0,0];
+    case 'turnbootlaceleveret':return [0,name==='Guard'?s*5*breath:0,0];
+    case 'turncastfin':return [name==='Dart'?s*5*hit:0,0,0];
+    case 'turnfolioheron':return [0,name==='Dart'?7*hit:0,0];
+    case 'turnlanternhind':return [0,name==='Sigil'?s*7*hit:0,0];
+    case 'turnantherbarge':return [name==='Guard'?6*breath:0,0,0];
+    case 'turnweirmother':return [0,name==='Dart'?s*6*hit:0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

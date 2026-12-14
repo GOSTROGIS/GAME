@@ -2141,6 +2141,36 @@ export const legacyProfiles={
     move:[57,2.794,0,2.644,'Pass behind the rear arch when the braces lower and the seven keys drop.',{radius:0.814,engage:1.98,centers:[[0.14,1.98]]}],
     recovery:1.642
   },
+  lanternhind:{
+    group:'bestiary',name:'Lanternhind',region:'Hearthmere',
+    move:[51,2.33,0,2.677,'Watch the ears turn before the lamps. Cross her sightline as the last cage swings wide.',.84],
+    recovery:1.1
+  },
+  folio_heron:{
+    group:'bestiary',name:'Folio Heron',region:'Hearthmere',
+    move:[49,1.923,0,2.262,'The wings hide one lane at a time. Cross on the blind side of the bill.',.58],
+    recovery:1.23
+  },
+  bootlace_leveret:{
+    group:'bestiary',name:'Bootlace Leveret',region:'Graven March',
+    move:[42,2.358,0,1.502,'Step toward the knot as the hare springs sideways.',{radius:.424,engage:1.934,centers:[[.314,1.934]]}],
+    recovery:1.14
+  },
+  castfin:{
+    group:'bestiary',name:'Castfin',region:'Dunmire',
+    move:[50,1.787,0,.638,'Leave along the last ray to hit the mud.',.554],
+    recovery:1.16
+  },
+  weir_mother:{
+    group:'bestiary',name:'Weir Mother',region:'Dunmire',
+    move:[48,2.68,0,1.807,'The whiskers turn inward. Step toward the slack one as the trap spills its lights.',.63],
+    recovery:1.18
+  },
+  anther_barge:{
+    group:'bestiary',name:'Anther Barge',region:'Dunmire',
+    move:[61,2.811,0,1.632,'Stay level with the last open flower. Leave the prow when the paddles turn.',{radius:0.822,engage:1.989,centers:[[-0.057,1.989]]}],
+    recovery:1.612
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

@@ -6004,5 +6004,89 @@
       "combat": "142a6e692c77e82d781a34ed46028ac13765b464dd2c0a05e44b035ded1e4006"
     },
     "sheetSha256": "6ac7251885b55f697986dbdac497f7ba4872242cb1427beaaabe9ad8cd76a9a8"
+  },
+  "bestiary/lanternhind": {
+    "sha256": "41b5250b07a3284dd2f3d760c9be2736dd736ae1faf62d38e2ac64b39addf874",
+    "portrait": "assets/bestiary/forms/rushlight_browsers/lanternhind-v1.png",
+    "portraitSha256": "042030134b7a159f702f7193cd04e2a0bc208aa63e21da3d1608e377bb1a6b3e",
+    "silhouette": "A plaited rush coronet branches into six caged flames. Both ears turn out first and the six lights then swing and flare.",
+    "rear": "A split white tail brushes the high haunches. Strands of tallow drip over dark hocks and cleft hooves.",
+    "views": {
+      "study": "9b664a0bcc144fa70a51a4b9cc853e497b307071d1bdf3b03df4c0e9f42664ca",
+      "side": "8bf94363c36c562abac042ff67577bef289a5ed756c131839c775bb288040be8",
+      "rear": "2f5d2a976d8eff41486f1629214346b1311872ca14b1b44edec3fc48f08e2b4c",
+      "combat": "a8406c81dbc6fdb214ec8930d11fb594bb092904211e80435b90881a73ffcdd6"
+    },
+    "sheetSha256": "4567745f6143de514bb5671182cca1dc1f7e2df73a8bb30596c1bf7a8e8029e2"
+  },
+  "bestiary/folio_heron": {
+    "sha256": "646c8e62cd2d09562266bdda4f9cfc17d60cf16c1e367176f6833fdeb7a794d9",
+    "portrait": "assets/bestiary/forms/census_birds/folio-heron-v1.png",
+    "portraitSha256": "689d54555ada99538d887171a56303a10647106425c880ae4654368c774bf653",
+    "silhouette": "A celadon eye looks down a brass bill. Layered rows of ruled paper cover a rounded breast and the shoulder socket beneath each raised wing.",
+    "rear": "Ink-spattered lower leaves overlap under short coverts. Wax seals and dark talons finish the thin legs.",
+    "views": {
+      "study": "9e02f131423070fc45e2a05d02fdded511484a008e3c49742c88683f8df4e897",
+      "side": "7d2b9155e80db7c5fdfa390f41fd7247f5c44e78db77e2ade83ec22848e7f55f",
+      "rear": "230e22a6bc36ed4265550ea025a9e88ff2454d6ee6608880b2d63f815098b8e4",
+      "combat": "081674fcf5d0cb15c5007d7cb51203d638493e70221f271b77128a9401a8cc0e"
+    },
+    "sheetSha256": "2c3307dfaa31d64f2c643d96c475674ac6cffc731b54f3c5a678cec50fa34d7b"
+  },
+  "bestiary/bootlace_leveret": {
+    "sha256": "8499966d778ca434949ab5cba6d5a7758047cd2574ba80e197e1947998024715",
+    "portrait": "assets/bestiary/forms/furlough_hares/bootlace-leveret-v1.png",
+    "portraitSha256": "88c69df17ce793bed30a3671ac1152cfe6fe73bd8378c3661047c7df13253a78",
+    "silhouette": "The dun muzzle carries two lidded eyes, long whiskers and a dark nose. A single chest eyelet hangs between the forelegs.",
+    "rear": "Two separately articulated laces clear the shoulders. Long hocks meet four-toed hind feet with distinct pads.",
+    "views": {
+      "study": "6ef4bd2b6b0711fefd6f8f812538b53a0bd5c12faa5de5f4211f1a9c8c369ee8",
+      "side": "728af4f373af929a504ea2956953cd1c984ae821a7b508b3b97e60b29eb067a2",
+      "rear": "917ad015e77a76c0093f38f85fd64d79fa645a2710900e7396e57ccd88e0a8f2",
+      "combat": "686098946adc2de53f91b751f038691967056b9866cc32d32f7f16c78f882366"
+    },
+    "sheetSha256": "69a7179beee1838d759ac9c69e4a030d0caacc83872c6d93ca65b5d18e20d4f0"
+  },
+  "bestiary/castfin": {
+    "sha256": "977a93763ab51a736f6cdeae5030963c42bb9d0e6323df541777ff576c2a4990",
+    "portrait": "assets/bestiary/forms/tarn_netters/castfin-v1.png",
+    "portraitSha256": "4039d2e713682fcacb0a2ac73e857fce2fa8f2ae0e47b5c054f2e14bb71907f1",
+    "silhouette": "A dappled skate balances on lifted cartilage above a living net. Curved fin tips and mouth filaments respond separately to each cast.",
+    "rear": "Weighted knots draw scalloped webbing down toward the mud. A stepped ridge and split pennons follow the entire tail.",
+    "views": {
+      "study": "51bdabf6c9016b6a695f8729e815f9bc6f5c755559f7c814f4b4a38b94a0bcd7",
+      "side": "6d501bece06176fa95c74311e1ddae3962eb0b4f59456c310f6c57c7c3494acb",
+      "rear": "aa4a44ac0dc6e12eebbfb4628d861cb6e760c21b046644582594f580345275d1",
+      "combat": "ef0db79eaa40676ddc9f17cd63703e66ca37fbc302de54654d8969c5527732a4"
+    },
+    "sheetSha256": "0f0227778d4833a394d7f2444a24a8e1c28b60b08e35a37f8e238250e406946f"
+  },
+  "bestiary/weir_mother": {
+    "sha256": "a5496d79d9d7cde6dd183fef2db9b0c3de7fd05eafd55b9435f93989327db461",
+    "portrait": "assets/bestiary/forms/tarn_netters/weir-mother-v1.png",
+    "portraitSha256": "f5cd6fd4578f5c59a0ceb16a21af42291195b1d26b8694946a912338f12a412b",
+    "silhouette": "Two long barbels and four chin threads frame the catfish mouth. Four weight-bearing fins fan outward under a damp hide. Nine reflected lights gather inside the wicker trap.",
+    "rear": "A split tail sweeps below the tapering hoops. Belly cords join the basket and weighted side nets hang behind the gill folds.",
+    "views": {
+      "study": "12bc690111d819838723970619e15494563f16f4092176cf451c964724507d32",
+      "side": "c3bf50aadc97f5d55068279a6f7a2ddaca9bf08560310e1d0e4921d19b1292cc",
+      "rear": "4772127385d51b8ae76098c3ad132657c88458d788471bf10306a291e704bd5c",
+      "combat": "4816afe703bf0c0114f478b4cff63cffb1fa7b7697040b57c3d0724a42eba100"
+    },
+    "sheetSha256": "920ce46f6101c2b4b4bf6f81eda3b0de4b49193b4701617dc275167d111004e0"
+  },
+  "bestiary/anther_barge": {
+    "sha256": "97b773f1e9b8778182d3f16f838c3074969186cf2ae37a7fa1967958550a16b0",
+    "portrait": "assets/bestiary/forms/pollen_ferrymen/anther-barge-v1.png",
+    "portraitSha256": "1c1172171d2de7d9e4a9b6f2888fdbef1564bed7a82e1077ea146ea4eec0485a",
+    "silhouette": "Three pollen sacs above a low hollow shell. Raised petals unfold in order. Twelve miniature oars and four broad, splayed feet flank the shell below a hooded tortoise head.",
+    "rear": "Overlapping reed arches rise at the stern. Six strands twist along the gunwale behind the anthers. Four claws spread from each broad foot.",
+    "views": {
+      "study": "614682e3beef1426ba3ef87dd0f7c17dfaf77de5a5e70e5fbbf0f922cb40131d",
+      "side": "a5902223811efb1e023829b82c5705ac4643e3d3e724b7719ec7cd2905ff90d0",
+      "rear": "99952eb356cf83d4cc3818fac7a245059d4f1c82b1d8c68788e6563fcfe58a17",
+      "combat": "09f7e4f5716e7e401e03070a9fcc40ec9b5e8e6d9edfce7751cec9642c77a9c4"
+    },
+    "sheetSha256": "5e2ba65e4a6e2c89f1a10d641b9562887b80310003575dce39b88ed76eb330f6"
   }
 }

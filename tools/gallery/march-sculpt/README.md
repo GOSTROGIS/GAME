@@ -1740,3 +1740,14 @@ Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../
 * [The Orchard Below](../../../docs/animation/orchard-below.gif) · `orchardbelow.py` · Contact falls on frame 50 at 24 fps.
 * [Hawser Hand](../../../docs/animation/hawser-hand.gif) · `hawserhand.py` · Contact falls on frame 48 at 24 fps.
 * [Hinge Widow](../../../docs/animation/hinge-widow.gif) · `hingewidow.py` · Contact falls on frame 57 at 24 fps.
+
+### The night ferry
+
+Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Lanternhind](../../../docs/animation/lanternhind.gif) · `lanternhind.py` · Contact falls on frame 51 at 24 fps.
+* [Folio Heron](../../../docs/animation/folio-heron.gif) · `folioheron.py` · Contact falls on frame 49 at 24 fps.
+* [Bootlace Leveret](../../../docs/animation/bootlace-leveret.gif) · `bootlaceleveret.py` · Contact falls on frame 42 at 24 fps.
+* [Castfin](../../../docs/animation/castfin.gif) · `castfin.py` · Contact falls on frame 50 at 24 fps.
+* [Weir Mother](../../../docs/animation/weir-mother.gif) · `weirmother.py` · Contact falls on frame 48 at 24 fps.
+* [Anther Barge](../../../docs/animation/anther-barge.gif) · `antherbarge.py` · Contact falls on frame 61 at 24 fps.
