@@ -4318,6 +4318,56 @@ Jannic paid each widow her share of the well. When a man on the list turned up t
 
 He opens his mouth before the lunge. Roll past the empty cup as the coin turns. Contact falls on frame 84 at 24 fps.
 
+## The measure of a day
+
+### Marda Fennel
+
+[Strike](animation/marda-fennel.gif) · [Four views](../site/model-catalog/views/register-marda_fennel.webp) · [Face study](marda-fennel-face.jpg)
+
+Marda weighed the flour on the other set of scales and got the same answer. At dusk she took her husband’s share home and baked two small loaves.
+
+She dips the scales before the flour flies. Slip sideways as the pans swing up. Contact falls on frame 51 at 24 fps.
+
+### Jora Linnet
+
+[Strike](animation/jora-linnet.gif) · [Four views](../site/model-catalog/views/register-jora_linnet.webp) · [Face study](jora-linnet-face.jpg)
+
+Jora counted the rook’s calls until a second voice joined in from the east tower. The town got an extra hour of sleep while the pair settled the matter.
+
+When the rook spreads its wings, sidestep the falling bell hammer. Contact falls on frame 49 at 24 fps.
+
+### Hilde Briar
+
+[Strike](animation/hilde-briar.gif) · [Four views](../site/model-catalog/views/register-hilde_briar.webp) · [Face study](hilde-briar-face.jpg)
+
+The boy could remember a gate, a hedge and the sound of gravel under his boots. Hilde pulled a chair close and asked him to tell her about the road.
+
+Leave the patch of clay before the seedling flowers. Contacts fall on frames 34 and 56 at 24 fps.
+
+### Theron Clout
+
+[Strike](animation/theron-clout.gif) · [Four views](../site/model-catalog/views/register-theron_clout.webp) · [Face study](theron-clout-face.jpg)
+
+Theron pinned a new order to the lining of his coat every seventh day. One morning he found that Orik had finished the clasp while he slept.
+
+Watch for a red seal on the floating order. Contact falls on frame 50 at 24 fps.
+
+### Rinna Cowl
+
+[Strike](animation/rinna-cowl.gif) · [Four views](../site/model-catalog/views/register-rinna_cowl.webp) · [Face study](rinna-cowl-face.jpg)
+
+Rinna tilted the gutter to catch the drops from Nhal’s visor. She told the oldest joke she knew and waited for the rain to laugh again.
+
+She raises a drop to her ear. Step to the side as her fingers open. Contact falls on frame 48 at 24 fps.
+
+### Tallis Grebe
+
+[Strike](animation/tallis-grebe.gif) · [Four views](../site/model-catalog/views/register-tallis_grebe.webp) · [Face study](tallis-grebe-face.jpg)
+
+Tallis shifted the house half an inch on the map. By supper her mother had a different view from the kitchen and a long walk to the pump.
+
+She measures across the map before cutting in. Step past the ruler while she watches the house. Contact falls on frame 74 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

@@ -58,6 +58,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  rinna_cowl:{Head:[-.0073,.3097,.2065]},
+  hilde_briar:{Head:[.0162,.2878,.3161]},
   pippa_valeglass:{Head:[.0272,.322,.0947]},
   jannic_bore:{Head:[.0233,.3868,-.1045],Forearm1:[.0171,.2748,.4071],'Forearm-1':[-.1046,.2635,.396]},
   gannet_olvey:{Head:[.0021,-.063,.3308],Arm1:[.1395,.1408,.2446],'Arm-1':[-.0943,.1544,.2805],Forearm1:[-.032,-.0793,.4548],'Forearm-1':[-.0638,.0998,.319]},

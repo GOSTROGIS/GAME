@@ -7556,6 +7556,17 @@
       "Yield": 76
     }
   },
+  "27570292cef33b932c167e6d1f835cabd14ff1240d202b1d22d25202c1af5c5d": {
+    "key": "register/hilde_briar",
+    "frames": {
+      "Idle": 119,
+      "Move": 53,
+      "Attack": 96,
+      "Hit": 28,
+      "Victory": 111,
+      "Yield": 91
+    }
+  },
   "f838ef6af036602fee1bea3d3f71a6780e8d0b9d208d4194af757c1722307c9d": {
     "key": "register/hira_talc",
     "frames": {
@@ -7697,6 +7708,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "88a95ecb6567b960d3f53957c68d253ef86ae3a02d2588b24e0409a972d33fa0": {
+    "key": "register/jora_linnet",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "27e69c15b3df422c2d945c59725e1b557e99f4179f5545fb190b57583d07da0b": {
@@ -7855,6 +7877,17 @@
   },
   "c97162530ba4a0d071fbbba448fe4857178c3e1f566b6651401726858bcc4b4e": {
     "key": "register/maisy_kepp",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
+  "081c598e42a30f1ea7e2118bea80e3868b08087650209e638c72542ee5af0eb9": {
+    "key": "register/marda_fennel",
     "frames": {
       "Idle": 114,
       "Move": 46,
@@ -8337,6 +8370,17 @@
       "Yield": 74
     }
   },
+  "0e3f2941a72364b7cb7429a3744b144d454f9e71c3eb8539a58b31dd2cbc5a8f": {
+    "key": "register/rinna_cowl",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "105d43241159ab18ca05745237b3d20bb1dff15e71b044b8487292942cfec8d3": {
     "key": "register/roderick_guile",
     "frames": {
@@ -8557,6 +8601,17 @@
       "Yield": 96
     }
   },
+  "c8b1766302c328684d2a2e9bf3fa8d4663c7f8c1ce317a20dcc7486e72ceab86": {
+    "key": "register/tallis_grebe",
+    "frames": {
+      "Idle": 177,
+      "Move": 46,
+      "Attack": 126,
+      "Hit": 37,
+      "Victory": 221,
+      "Yield": 119
+    }
+  },
   "683787e59e5b4840449dd59bd4f0fff0037b8c6829e539b8d79fc47148952244": {
     "key": "register/tavia_rindle",
     "frames": {
@@ -8599,6 +8654,17 @@
       "Hit": 24,
       "Victory": 103,
       "Yield": 78
+    }
+  },
+  "793990a1923710724153699d1a75e97184e5ca986cc4a00f3819d580a6aa711a": {
+    "key": "register/theron_clout",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "795e144c1137fc53535e6447dfd72beaa373285bae65784ada7a0e7ba5294b75": {

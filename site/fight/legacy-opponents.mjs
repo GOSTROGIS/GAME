@@ -1307,6 +1307,43 @@ export const legacyProfiles={
     move:[84,3.543,0,2.335,'He opens his mouth before the lunge. Roll past the empty cup as the coin turns.',{radius:0.728,engage:2.815,centers:[[0.117,2.815]]}],
     recovery:1.842
   },
+  marda_fennel:{
+    group:'register',catalog:'register',register:'ember_ledger',name:'Marda Fennel',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:1,resolve:3,focus:1},
+    move:[51,2.927,0,1.968,'She dips the scales before the flour flies. Slip sideways as the pans swing up.',.653],
+    recovery:1.31
+  },
+  jora_linnet:{
+    group:'register',catalog:'register',register:'bell_wardens',name:'Jora Linnet',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:3,focus:2},
+    move:[49,1.565,0,2.124,'When the rook spreads its wings, sidestep the falling bell hammer.',.58],
+    recovery:1.23
+  },
+  hilde_briar:{
+    group:'register',catalog:'register',register:'reed_sisters',name:'Hilde Briar',region:'Dunmire',
+    grazes:[[34,.36]],
+    opponentTraining:{vigor:1,endurance:2,dexterity:2,resolve:2,focus:3},
+    move:[56,2.506,0,2.156,'Leave the patch of clay before the seedling flowers.',{radius:0.46,engage:2.046}],
+    recovery:1.21
+  },
+  theron_clout:{
+    group:'register',catalog:'register',register:'cinder_compact',name:'Theron Clout',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:1,strength:3,dexterity:1,resolve:2,focus:1},
+    move:[50,1.596,0,2.095,'Watch for a red seal on the floating order.',.411],
+    recovery:1.23
+  },
+  rinna_cowl:{
+    group:'register',catalog:'register',register:'exact_word',name:'Rinna Cowl',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,dexterity:1,resolve:1,focus:4},
+    move:[48,2.23,0,2.088,'She raises a drop to her ear. Step to the side as her fingers open.',.47],
+    recovery:1.16
+  },
+  tallis_grebe:{
+    group:'register',catalog:'register',register:'unwritten_roads',name:'Tallis Grebe',region:'Graven March',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:3,resolve:3,focus:1},
+    move:[74,3.539,0,2.177,'She measures across the map before cutting in. Step past the ruler while she watches the house.',{radius:0.652,engage:2.887,centers:[[0.116,2.887]]}],
+    recovery:1.447
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

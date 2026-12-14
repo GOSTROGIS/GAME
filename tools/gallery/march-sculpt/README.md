@@ -2106,3 +2106,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Pippa Valeglass](../../../docs/animation/pippa-valeglass.gif) · `pippavaleglass.py` · Contact falls on frame 50 at 24 fps.
 * [Gannet Olvey](../../../docs/animation/gannet-olvey.gif) · `gannetolvey.py` · Contact falls on frame 48 at 24 fps.
 * [Jannic Bore](../../../docs/animation/jannic-bore.gif) · `jannicbore.py` · Contact falls on frame 84 at 24 fps.
+
+### The measure of a day
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-measure-of-a-day). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Marda Fennel](../../../docs/animation/marda-fennel.gif) · `mardafennel.py` · Contact falls on frame 51 at 24 fps.
+* [Jora Linnet](../../../docs/animation/jora-linnet.gif) · `joralinnet.py` · Contact falls on frame 49 at 24 fps.
+* [Hilde Briar](../../../docs/animation/hilde-briar.gif) · `hildebriar.py` · Contacts fall on frames 34 and 56 at 24 fps.
+* [Theron Clout](../../../docs/animation/theron-clout.gif) · `theronclout.py` · Contact falls on frame 50 at 24 fps.
+* [Rinna Cowl](../../../docs/animation/rinna-cowl.gif) · `rinnacowl.py` · Contact falls on frame 48 at 24 fps.
+* [Tallis Grebe](../../../docs/animation/tallis-grebe.gif) · `tallisgrebe.py` · Contact falls on frame 74 at 24 fps.

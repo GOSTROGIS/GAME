@@ -286,6 +286,18 @@ test('six fighters in the absent husband train distinct builds at equal cost',()
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the measure of a day train distinct builds at equal cost',()=>{
+  const witnesses={"marda_fennel": "ember_ledger", "jora_linnet": "bell_wardens", "hilde_briar": "reed_sisters", "theron_clout": "cinder_compact", "rinna_cowl": "exact_word", "tallis_grebe": "unwritten_roads"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

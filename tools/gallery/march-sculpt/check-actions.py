@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "tallis_grebe": (177, 46, 126, 37, 221, 119),
+    "rinna_cowl": (120, 46, 88, 28, 112, 96),
+    "theron_clout": (116, 48, 94, 26, 112, 76),
+    "hilde_briar": (119, 53, 96, 28, 111, 91),
+    "jora_linnet": (132, 54, 97, 28, 114, 91),
+    "marda_fennel": (114, 46, 100, 30, 116, 84),
     "jannic_bore": (187, 60, 152, 44, 197, 131),
     "gannet_olvey": (120, 46, 88, 28, 112, 96),
     "pippa_valeglass": (116, 48, 94, 26, 112, 76),
@@ -830,6 +836,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "tallis_grebe",
+    "rinna_cowl",
+    "theron_clout",
+    "hilde_briar",
+    "jora_linnet",
+    "marda_fennel",
     "jannic_bore",
     "gannet_olvey",
     "pippa_valeglass",
@@ -1645,6 +1657,7 @@ else:
 
 
 grips = {
+    "marda_fennel": [("Hand.-1", "Hoop"), ("Hand.1", "Ledger")],
     "hira_talc": [("Hand.-1", "Silk"), ("Hand.1", "Penny")],
     "missus_dread": [("Hand.-1", "Silk.0"), ("Hand.1", "Silk.12")],
     "mott_sumner": [("Hand.-1", "Shaft.-1"), ("Hand.1", "Shaft.1")],
@@ -2144,6 +2157,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
             assert low > 0.001, (name, frame, low)
+        elif actor == "marda_fennel":
+            assert -0.001 <= low < 0.008, (name, frame, low)
         elif actor == "hira_talc":
             assert -0.001 <= low < 0.008, (name, frame, low)
         elif actor == "missus_dread":
@@ -2491,6 +2506,208 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "tallis_grebe":
+
+        def signed(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            b = signed(f"Forearm.{s}")
+            a = signed(f"Cuff.{s}")
+            assert np.ptp(np.linalg.inv(b) @ a, axis=0).max() < 0.0001
+        if name == "Move":
+            feet = [signed(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(feet[0][:, 2, 3], feet[1][:, 2, 3])) < 0.112
+            assert min(np.ptp(a[:, 1, 3]) for a in feet) > 0.358
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(signed(f"Foot.{s}"), axis=0).max() < 0.0001
+        for child, parent in [("House", "Hand.1"), ("Ruler", "Hand.-1")]:
+            assert (
+                np.ptp(np.linalg.inv(signed(parent)) @ signed(child), axis=0).max()
+                < 0.0001
+            )
+        if name == "Attack":
+            tip = (
+                signed("Ruler")
+                @ np.linalg.inv(np.array(rig.data.bones["Ruler"].matrix_local))
+                @ np.array([-0.481, -0.370, 0.162, 1])
+            )
+            assert np.allclose(tip[74, :3], [0.116, -2.887, 1.449], atol=0.001)
+        if name == "Victory":
+            assert np.ptp(signed("House")[:, 0, 3]) > 0.159
+
+    if actor == "rinna_cowl":
+
+        def toll(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Strap", "Marker", "Skirt", "Voice", "Hand.1", "Hand.-1"} | {
+            f"Finger.{j}" for j in range(4)
+        } <= moving
+        for s in (-1, 1):
+            foot = toll(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert np.ptp(foot[:, 2]) > 0.146
+            else:
+                assert np.ptp(foot, axis=0).max() < 0.0001
+            for part in ("Shawl", "Record", "Train", "Vial"):
+                assert f"{part}.{s}" in moving
+            vial = np.linalg.inv(toll("Head")) @ toll(f"Vial.{s}")
+            assert np.ptp(vial[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(vial[:, :3, :3], axis=0).max() > 0.064
+        if name == "Attack":
+            mark = toll("Voice")[:, :3, 3]
+            assert mark[:, 1].argmin() == 48
+            assert np.linalg.norm(mark[48] - [0, -2.174, 1.227]) < 0.001
+    if actor == "theron_clout":
+
+        def theronclout_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Cupboard",
+            "Latch",
+            "Receipt",
+            "Order",
+            "Quill",
+            "Curl.1",
+            "Curl.-1",
+        } <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(theronclout_track(parent)) @ theronclout_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            foot = theronclout_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.416) < 0.001
+                assert 0.085 < np.ptp(foot[:, 2]) < 0.087
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        pinned("Hand.1", "Quill")
+        pinned("Hand.-1", "Cupboard")
+        pinned("Cupboard", "Latch")
+        pinned("Quill", "Order")
+        if name == "Attack":
+            door = np.linalg.inv(theronclout_track("Cupboard")) @ theronclout_track(
+                "Latch"
+            )
+            assert np.ptp(door[:, 0, 0]) > 0.96
+
+    if actor == "hilde_briar":
+
+        def hilde_pose(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            grip_length = np.linalg.norm(
+                hilde_pose(f"Forearm.{s}")[:, :3, 3]
+                - hilde_pose(f"Hand.{s}")[:, :3, 3],
+                axis=1,
+            )
+            assert np.ptp(grip_length) < 0.001
+            if name == "Move":
+                assert np.ptp(hilde_pose(f"Foot.{s}")[:, 2, 3]) > 0.144
+            if name == "Attack":
+                assert np.ptp(hilde_pose(f"Foot.{s}"), axis=0).max() < 0.001
+            handle = np.linalg.inv(hilde_pose(f"Hand.{s}")) @ hilde_pose(
+                "Bowl" if s > 0 else "Reed"
+            )
+            assert np.ptp(handle, axis=0)[:3, 3].max() < 0.001
+            assert np.ptp(handle, axis=0)[:3, :3].max() > 0.041
+            vigil = hilde_pose(f"Memory.{s}")
+            flash = np.linalg.norm(vigil[:, :3, 0], axis=1)
+            if name == "Attack":
+                contact = 56 if s > 0 else 34
+                assert (
+                    np.linalg.norm(vigil[contact, :3, 3] - [0, -2.046, 0.046]) < 0.001
+                )
+                assert (
+                    flash[contact - 7] < 0.002
+                    and flash[contact] > 0.999
+                    and flash[contact + 17] < 0.002
+                )
+                assert hilde_pose("Bowl" if s > 0 else "Reed")[contact, 1, 3] < -0.789
+                assert (
+                    abs(hilde_pose("Bowl" if s > 0 else "Reed")[contact, 0, 3]) < 0.156
+                )
+            else:
+                assert flash.max() < 0.002
+        assert (
+            np.linalg.norm(
+                hilde_pose("Bowl")[:, :3, 3] - hilde_pose("Reed")[:, :3, 3], axis=1
+            ).min()
+            > 0.348
+        )
+
+    if actor == "jora_linnet":
+
+        def linnet_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            forearm = np.linalg.inv(linnet_track(f"Forearm.{s}")) @ linnet_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = linnet_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.118 and np.ptp(foot[:, 1, 3]) > 0.406
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert {f"Thumb.{s}", f"Apron.{s}"} <= moving
+        for parent, child in [("Hand.-1", "Hammer"), ("Hand.1", "Rook")]:
+            grip = np.linalg.inv(linnet_track(parent)) @ linnet_track(child)
+            assert np.ptp(grip[:, :3, 3], axis=0).max() < 0.0001
+        pivot = linnet_track("Hammer")
+        jaw = (pivot @ np.array([0, 0.56, 0, 1]))[:, :3]
+        if name == "Attack":
+            assert np.ptp(jaw[:, 1]) > 0.687
+            assert 46 <= jaw[:, 1].argmin() <= 53
+        assert {
+            "Pinion.1",
+            "Pinion.-1",
+            "Dial",
+            "Line",
+            "Beak",
+            "Cloak",
+            "Rook",
+            "Hammer",
+        } <= moving
+
+    if actor == "marda_fennel":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in [
+            "Balance",
+            "Scarf",
+            "End",
+            "Pan.1",
+            "Jaw",
+            "Eye.1",
+            "Leaf",
+            "Scoop",
+            "Plait",
+        ]:
+            assert n in moving, n
+        if name == "Attack":
+            for i in range(9):
+                a = track(f"Dust.{i}")
+                assert (
+                    a[:, 1, 3].min() < (-2.44 if i == 4 else -2.21)
+                    and a[:, 1, 3].argmin() == [48, 49, 50, 51, 51, 52, 53, 54, 55][i]
+                )
+        if name == "Move":
+            for n in ("Foot.-1", "Foot.1"):
+                assert np.ptp(track(n)[:, 2, 3]) > 0.103
     if actor == "jannic_bore":
 
         def signed(n):

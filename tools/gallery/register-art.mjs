@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['marda_fennel', {
+    house: 'ember_ledger',
+    alt: "Marda holds up a brass balance. A wedding band rests on one pan and a mound of flour fills the other.",
+  }],
+  ['jora_linnet', {
+    house: 'bell_wardens',
+    alt: "Jora Linnet balances a black rook above a brass sundial. A white streak crosses one brow, and red rope coils around her bell hammer.",
+  }],
+  ['hilde_briar', {
+    house: 'reed_sisters',
+    alt: "Hilde wears a crown of nettles above purple lips and carries a single golden reed beside a seedling in a bowl of dry clay.",
+  }],
+  ['theron_clout', {
+    house: 'cinder_compact',
+    alt: "Theron Clout wears two rings on a cord and a coat of sealed commissions. A red quill trails a long floating order while flame licks at an open cupboard.",
+  }],
+  ['rinna_cowl', {
+    house: 'exact_word',
+    alt: "Rinna listens to one suspended raindrop under a copper gutter while holding her book against an indigo robe.",
+  }],
+  ['tallis_grebe', {
+    house: 'unwritten_roads',
+    alt: "Tallis Grebe raises a small carved house in ink-stained fingers. Her other hand grips a silver ruler beside the long survey table.",
+  }],
   ['hira_talc', {
     house: 'pelt_court',
     alt: "Hira holds up a penny above the pair of occupied boots in her breast mirror. A blue polishing cloth falls from her other paw.",

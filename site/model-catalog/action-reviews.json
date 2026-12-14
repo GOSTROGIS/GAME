@@ -8174,5 +8174,89 @@
       "combat": "e6882292473826abfd63ce397c917e6c8c0228aa93e9dec03ca118f052e7540f"
     },
     "sheetSha256": "2ac32732dd0ab3d9677d856d544873d20d85ada36e756badafb30d96dbc38a64"
+  },
+  "register/marda_fennel": {
+    "sha256": "081c598e42a30f1ea7e2118bea80e3868b08087650209e638c72542ee5af0eb9",
+    "portrait": "site/factions/ember_ledger/marda_fennel.png",
+    "portraitSha256": "7a0611a4018e6a6d0b051258c504779d8fb80fff7aac5d34062859a0f5c88f6b",
+    "silhouette": "Flour clings to the cheek above a split lip. The raised balance weighs a band against a mound of flour while a page flutters in the open book.",
+    "rear": "Two crossed folds of russet kerchief sit above the broad linen apron straps. A darker underskirt peeks out below the pleats.",
+    "views": {
+      "study": "09f24bfea5f3dda9a22ce85fd666da0d9e2b1f4f02449fce4a31d66f5c2fb672",
+      "side": "dd3dc8ca8d6433c2d64f24cbbdbf45ac28c81030714f953f4680245b97cbb4ad",
+      "rear": "994f78c58e0a9de75a9a56bc6e7e1eca8158bafe32ed79550519ce6027e678ac",
+      "combat": "f5b0ded25142fc5fa3acd1c4b850eb3b9fc4140b28bd2747ed1ae01c03206fee"
+    },
+    "sheetSha256": "6b62477cab71296fef41e31f7cf159d220a139a36d61f449e1ffb5c31b541de7"
+  },
+  "register/jora_linnet": {
+    "sha256": "88a95ecb6567b960d3f53957c68d253ef86ae3a02d2588b24e0409a972d33fa0",
+    "portrait": "site/factions/bell_wardens/jora_linnet.png",
+    "portraitSha256": "fff2a9c6c29ee083b243754be5a54edfa52a9dda1d4e36c612eb1099f1d1df7c",
+    "silhouette": "White brow, twin braids, a belfry hammer hung with rope, a sundial on the belt and a perched rook that spreads its wings to choose the hour.",
+    "rear": "A singed mulberry mantle trails below the layered arm plates. Black braids coil above the brass rim.",
+    "views": {
+      "study": "1c3b992b5d035c2eadabf8c36bcb5eb2eed6134456a7d9c8710dd3e61f719189",
+      "side": "0111c5877ba52cdee9413efa98fe74a15255076898a754b25fb33a16e03fe537",
+      "rear": "0107f12c66541ebb45367b7606ecadc21e188d0698f7e1c7b118f7ed6b727e98",
+      "combat": "ef146052593f5d952e040b7b25f9d3e7ef4356fc1a05fa5e247397783b54983b"
+    },
+    "sheetSha256": "feed30c65b96ba33cedf8f270b4da78a0cae826e7fbd76a8e91133ccae8a58a8"
+  },
+  "register/hilde_briar": {
+    "sha256": "27570292cef33b932c167e6d1f835cabd14ff1240d202b1d22d25202c1af5c5d",
+    "portrait": "site/factions/reed_sisters/hilde_briar.png",
+    "portraitSha256": "5a88cb8eed054c5f723d38b18526b1fee5db534903506688bdeba99687e909fa",
+    "silhouette": "A tall reed in one hand and a fresh seedling raised on dry clay in the other. A garland of serrated nettles frames purple lips and a pleated linen bib.",
+    "rear": "Looped nettle stems with drooping catkins crown a folded veil over a mud-green pleated gown and russet belt.",
+    "views": {
+      "study": "454bf784a7c71252227a0c7b3555b30b42104f3ac137721a9c050b9b2ca32781",
+      "side": "1d9eb35863439755fb6f6c8d4c268c22ff73dd08ab01f7cbae24c9ac0cdaf113",
+      "rear": "a8bc6d6a08c4c2331aefb4ee19c73fa3c99dbab392cbaa862b494222245558ed",
+      "combat": "b8e1c98517ed62a614006dad6bce4d6aabe4bbd18e9f8e58a515b4eb53f261ec"
+    },
+    "sheetSha256": "79aa7f93d04e44ade82a21082e0348b5b92120bf7a559b901ec93202d37666ec"
+  },
+  "register/theron_clout": {
+    "sha256": "793990a1923710724153699d1a75e97184e5ca986cc4a00f3819d580a6aa711a",
+    "portrait": "site/factions/cinder_compact/theron_clout.png",
+    "portraitSha256": "1a13e63dd9fdf4ec4486e7130400dce1a1c0e05a6a344e56fc96e0ccf4ca4e0c",
+    "silhouette": "A crimson quill traces a floating commission while the cupboard latch swings open. Twin rings hang on a cord under a crown of drawers.",
+    "rear": "Overlapping sealed commissions ripple over a black coat. Two white locks lift beneath the iron crown.",
+    "views": {
+      "study": "66a1ef5b61d937eef7282c38696d227efa27d6dff028de0e8379a728fcca32a6",
+      "side": "6f9574257cb490f09b1275181860cac0eb0ad13c2ea034f7eea30ab6208873e1",
+      "rear": "47b7b959f289024d58d9fa9d2e8cee369fc74afc2d8c1b39b8ce54afefa1ab0e",
+      "combat": "80dd9830eb12b2cbd1d244d1c4a24395184f5a9008e6448ae2ba3b931d6809ed"
+    },
+    "sheetSha256": "b25ed6f1e99ae69b857541bf61b5beb5de3b0e02606476427f66e2daf5227fb0"
+  },
+  "register/rinna_cowl": {
+    "sha256": "0e3f2941a72364b7cb7429a3744b144d454f9e71c3eb8539a58b31dd2cbc5a8f",
+    "portrait": "site/factions/exact_word/rinna_cowl.png",
+    "portraitSha256": "5145d48ddb42ef7a09672bdb4eb6532e4232119b017bcdac9e04bac656052f15",
+    "silhouette": "A copper gutter curls toward two vials. Under the Abbey arch Rinna listens for her brother’s laugh in a single drop of rain.",
+    "rear": "The gathered indigo skirt falls between two long trains. Plum velvet lining gleams under the hanging sleeves.",
+    "views": {
+      "study": "df0bb0f6856cae011e72cc8bea8f8229167f5049432e9f120588bcf7054c5a6a",
+      "side": "1b7c7f119147fb1111576469ca4ad4d1ac1b96fb8436920dd48ed65b0a312bd8",
+      "rear": "361dac14ab5904203cdfc822ca342d6eec65c1fd5409d966f65444aa46d69cf9",
+      "combat": "8c08135ac196aa21c5aae5d118477b82742f1d79cfb059ed73fcfb0bc614476d"
+    },
+    "sheetSha256": "d48c11cfe7465810d53aeb8c522ab82332f4a37e98eca195627ef9bf751aa3af"
+  },
+  "register/tallis_grebe": {
+    "sha256": "c8b1766302c328684d2a2e9bf3fa8d4663c7f8c1ce317a20dcc7486e72ceab86",
+    "portrait": "site/factions/unwritten_roads/tallis_grebe.png",
+    "portraitSha256": "cbae9123120d766544d7c8018d2f611cd709449ce9090c2313f619d995cf3e4c",
+    "silhouette": "The master of the long table grips an incised silver ruler in one ink-stained hand. Her other thumb shelters a model house. Survey lines break into compass roses on the flared navy coat.",
+    "rear": "A pair of gilt pins holds the silvering rope braid above a raised collar. An ochre lining flashes between the skirts, and two phials hang opposite a long leather map case.",
+    "views": {
+      "study": "5d66e64f1aab608ec031c24c57823d854221ec3b627831eff795a80b5f907bfe",
+      "side": "b32ad3cc75df002f7d2c4b8dde284c5b64cf90c270abcac85c36bc2a89283a05",
+      "rear": "3a93f177713675da0ab4a5ef651b8f4b6084a8898d75f278436fad43de6935f5",
+      "combat": "284d86ed83367eceb185dfb2a155bf10d5c789b84dc688df1a27d0247a9ed525"
+    },
+    "sheetSha256": "fabd53e9bc54b3c06017af812ee831f1b6d4ec7ef434e6b25b32dacdf2270c39"
   }
 }
