@@ -1374,6 +1374,36 @@ export const legacyProfiles={
     move:[51,1.62,0,2.099,'Senn covers the vial and raises a glove. Pass the red sleeve before the fingers open.',.83],
     recovery:1.03
   },
+  orra_dell_night_invitations:{
+    group:'cast',name:'Orra Dell',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:1,resolve:2,focus:2},
+    move:[49,2.318,0,2.113,'Orra folds her hands at the hearth. Evade the outward line of coals before the fourth flare.',.67],
+    recovery:1.15
+  },
+  pel_reed_safe_cell_keeper:{
+    group:'cast',name:'Pel Reed',region:'Warden Reed',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:2,focus:2},
+    move:[50,1.23,0,2.122,'Move aside as his raised hand sweeps past the cell tags.',.411],
+    recovery:1.23
+  },
+  iress_pike_thaw_witness:{
+    group:'cast',name:'Iress Pike',region:'Cairnmarket',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[49,2.805,0,2.108,'When the bell tilts, step outside the flowers before they open.',{radius:.592,engage:2.213}],
+    recovery:1.19
+  },
+  mora_quay_dry_berth_steward:{
+    group:'cast',name:'Mora Quay',region:'Gloamharbor',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:2,focus:1},
+    move:[48,2.04,0,1.963,'Mora counts the four boat tags. Dodge when the bell swings back and the ferrule rises.',.51],
+    recovery:1
+  },
+  brin_oss_return_water_carrier:{
+    group:'cast',name:'Brin Oss',region:'Salt Watch',
+    opponentTraining:{vigor:3,endurance:1,strength:2,dexterity:1,resolve:1,focus:2},
+    move:[52,1.94,0,2.080,'The two weights fall together. Step to the side as Brin inclines the arch.',.82],
+    recovery:1.06
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

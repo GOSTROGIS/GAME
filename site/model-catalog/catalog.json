@@ -1,5 +1,5 @@
 {
-  "revision": "aea5b69430b9957f5b22814563be681d99167d79",
+  "revision": "f93b41b25f0ae5dae279f0b799e55c77d5083431",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1294,14 +1294,14 @@
       "candidatePortrait": true
     },
     "cast/orra_dell_night_invitations": {
-      "model": "work/actor-drafts/cast/orra_dell_night_invitations/landmark-distal-torso-inset-rig.glb",
-      "sha256": "d421a9804cb883252ed75a670b5e77faf50548bac6c3f1f659717bb4b85d8d7e",
-      "bytes": 4585376,
+      "model": "work/actor-drafts/cast/orra_dell_night_invitations/courtyard/model.glb",
+      "sha256": "37bbd668539da45a8a11ca739e2daf35e208b7d0535a6ac2bfe5a9260bd674f0",
+      "bytes": 14421096,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "f93b41b25f0ae5dae279f0b799e55c77d5083431",
+        "timestamp": 1797221410
       },
       "candidatePortrait": true
     },
@@ -1318,50 +1318,50 @@
       "candidatePortrait": true
     },
     "cast/pel_reed_safe_cell_keeper": {
-      "model": "work/actor-drafts/cast/pel_reed_safe_cell_keeper/landmark-torso-inset-rig.glb",
-      "sha256": "e14ebdfbcef842d51f9e512c2fa9fec0540256ee906b44e0740f284151dda23f",
-      "bytes": 4433864,
+      "model": "work/actor-drafts/cast/pel_reed_safe_cell_keeper/courtyard/model.glb",
+      "sha256": "c0feb15a813ab7ef9df392579c1fc2a2113bf9b9d9a2f7ada785d4259fe8fc00",
+      "bytes": 16152940,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "f93b41b25f0ae5dae279f0b799e55c77d5083431",
+        "timestamp": 1797221410
       },
       "candidatePortrait": true
     },
     "cast/iress_pike_thaw_witness": {
-      "model": "work/actor-drafts/cast/iress_pike_thaw_witness/landmark-distal-torso-inset-rig.glb",
-      "sha256": "d3eafa4fff8b7876399551b18817409ca13a66e14e590ecb703d1d7529d02b72",
-      "bytes": 4738556,
+      "model": "work/actor-drafts/cast/iress_pike_thaw_witness/courtyard/model.glb",
+      "sha256": "2468cc877517a6ebd27e7df4be195d778cd0f1ce454ca0bd119c135b3d747713",
+      "bytes": 12065816,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "f93b41b25f0ae5dae279f0b799e55c77d5083431",
+        "timestamp": 1797221410
       },
       "candidatePortrait": true
     },
     "cast/mora_quay_dry_berth_steward": {
-      "model": "work/actor-drafts/cast/mora_quay_dry_berth_steward/landmark-torso-inset-rig.glb",
-      "sha256": "adf6d6ec6a83b1083a52a36e1960174ac0b4e65bc45eefb198055856efb863a5",
-      "bytes": 4238936,
+      "model": "work/actor-drafts/cast/mora_quay_dry_berth_steward/courtyard/model.glb",
+      "sha256": "a543dca833394f105f11b8269b6a46212ff945adbbfd7663a6c59c1e9ed79f79",
+      "bytes": 11613616,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "f93b41b25f0ae5dae279f0b799e55c77d5083431",
+        "timestamp": 1797221410
       },
       "candidatePortrait": true
     },
     "cast/brin_oss_return_water_carrier": {
-      "model": "work/actor-drafts/cast/brin_oss_return_water_carrier/brin-oss-return-water-carrier-authored.glb",
-      "sha256": "1d2e4b29374b9e67494e6b0f17e7cd00a61218ce1092ea68b810e15a9a4c53e2",
-      "bytes": 5759488,
+      "model": "work/actor-drafts/cast/brin_oss_return_water_carrier/courtyard/model.glb",
+      "sha256": "e6c82f39198ed2444aad8553521e8193e18832b7c544647b92da7f076e339401",
+      "bytes": 11467116,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "f93b41b25f0ae5dae279f0b799e55c77d5083431",
+        "timestamp": 1797221410
       },
       "candidatePortrait": true
     },

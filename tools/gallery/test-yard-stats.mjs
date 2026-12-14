@@ -475,6 +475,17 @@ test('the six witnesses of the return keep the same growth rules across their di
   checkOpponentPresets(ids);
 });
 
+test('the five witnesses of the dry berth keep the same growth rules across their different callings',()=>{
+  const ids=['orra_dell_night_invitations', 'pel_reed_safe_cell_keeper', 'iress_pike_thaw_witness', 'mora_quay_dry_berth_steward', 'brin_oss_return_water_carrier'];
+  const regions=['Hearthmere', 'Warden Reed', 'Cairnmarket', 'Gloamharbor', 'Salt Watch'];
+  for(const [i,id] of ids.entries()){
+    assert.equal(legacyProfiles[id].name,EXPANSION_CHARACTERS.find(person=>person.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,regions[i]);
+  }
+  checkOpponentPresets(ids);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

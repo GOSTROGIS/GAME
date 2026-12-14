@@ -8,6 +8,11 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "brin_oss_return_water_carrier": (114, 46, 100, 30, 116, 84),
+    "mora_quay_dry_berth_steward": (120, 46, 88, 28, 112, 96),
+    "iress_pike_thaw_witness": (114, 44, 92, 28, 108, 84),
+    "pel_reed_safe_cell_keeper": (116, 48, 94, 26, 112, 76),
+    "orra_dell_night_invitations": (132, 54, 97, 28, 114, 91),
     "senn_avir_residue_orderly": (114, 46, 100, 30, 116, 84),
     "vara_oss_stiller_last_returns": (118, 46, 94, 30, 112, 86),
     "vela_shale_surveyor_owns_no_ground": (132, 54, 97, 28, 114, 91),
@@ -599,6 +604,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "brin_oss_return_water_carrier",
+    "mora_quay_dry_berth_steward",
+    "iress_pike_thaw_witness",
+    "pel_reed_safe_cell_keeper",
+    "orra_dell_night_invitations",
     "senn_avir_residue_orderly",
     "vara_oss_stiller_last_returns",
     "vela_shale_surveyor_owns_no_ground",
@@ -1902,6 +1912,157 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "brin_oss_return_water_carrier":
+
+        def margin(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in (
+            "Head",
+            "Crook",
+            "Fringe",
+            "Drop.1",
+            "Drop.-1",
+            "Flask.0",
+            "Flask.1",
+            "Flask.2",
+            "Hand.1",
+            "Hand.-1",
+        ):
+            assert n in moving, n
+        for s in (-1, 1):
+            foot = margin(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.089
+            else:
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            for sign in (-1, 1):
+                local = np.linalg.inv(margin("Crook")) @ margin(f"Drop.{sign}")
+                assert abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.0001
+                assert abs(local[:, :3, :3] - local[0, :3, :3]).max() > 0.46
+            touch = margin("Crook")[:, 1, 3]
+            print("Estuary", touch.argmin(), touch.min())
+            assert touch.argmin() == 52 and touch[52] < -0.865
+    if actor == "mora_quay_dry_berth_steward":
+
+        def steward(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Crook",
+            "Bell",
+            "Bead",
+            "Token",
+            "Book",
+            "Coil",
+            "Curl.1",
+            "Fingers",
+        } | {f"Berth.{j}" for j in range(4)} <= moving
+        for s in (-1, 1):
+            foot = steward(f"Foot.{s}")[:, :3, 3]
+            if name != "Move":
+                assert np.ptp(foot, axis=0).max() < 0.0001
+            else:
+                assert np.ptp(foot[:, 2]) > 0.13
+        for a, b in (("Hand.-1", "Crook"), ("Crook", "Bell"), ("Bell", "Bead")):
+            local = np.linalg.inv(steward(a)) @ steward(b)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            staff = steward("Crook")
+            contact = staff[:, :3, 3] - 0.984 * staff[:, :3, 1]
+            assert (
+                contact[:, 1].argmin() == 48
+                and np.linalg.norm(contact[48] - [0, -1.706, 1.14]) < 0.003
+            )
+    if actor == "iress_pike_thaw_witness":
+
+        def thaw(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for a, b in [("Bell", "Clapper"), ("Pack", "Bell"), ("Head", "Veil")]:
+            rel = np.linalg.inv(thaw(a)) @ thaw(b)
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(rel, axis=0).max() > 0.041
+        for s in [-1, 1]:
+            if name == "Move":
+                assert np.ptp(thaw(f"Foot.{s}")[:, 2, 3]) > 0.138
+            if name == "Attack":
+                assert np.ptp(thaw(f"Foot.{s}"), axis=0).max() < 0.0001
+        size = np.linalg.norm(thaw("Flower")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert (
+                np.linalg.norm(thaw("Flower")[49, :3, 3] - [0, -2.213, 0.061]) < 0.001
+            )
+            assert size[49] > 0.999 and size[32] < 0.004 and size[69] < 0.004
+        else:
+            assert size.max() < 0.004
+
+    if actor == "pel_reed_safe_cell_keeper":
+
+        def reed_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Hood", "Tassel.1", "Cell.0", "Purse", "Epaulet.1", "Train"} <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(reed_track(parent)) @ reed_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            foot = reed_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.402) < 0.001
+                assert 0.083 < np.ptp(foot[:, 2]) < 0.085
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        pinned("Root", "Hood")
+        for i in range(4):
+            pinned("Root", f"Cell.{i}")
+        for s in [-1, 1]:
+            pinned("Hood", f"Tassel.{s}")
+        if name == "Attack":
+            assert reed_track("Hand.-1")[:, 1, 3].argmin() == 50
+
+    if actor == "orra_dell_night_invitations":
+        assert {
+            "Rolls",
+            "Token",
+            "Bowls",
+            "Lock.1",
+            "Lock.-1",
+            "Grip.1",
+            "Grip.-1",
+            "Thumb.1",
+            "Thumb.-1",
+        } <= moving
+
+        def bowl_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            wrist = np.linalg.inv(bowl_track(f"Forearm.{s}")) @ bowl_track(f"Hand.{s}")
+            assert np.ptp(wrist[:, :3, 3], axis=0).max() < 0.0001
+            foot = bowl_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.124 and np.ptp(foot[:, 1, 3]) > 0.411
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        for tag in ["Token", "Rolls", "Bowls"]:
+            u = np.linalg.inv(bowl_track("Root")) @ bowl_track(tag)
+            assert np.ptp(u[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Attack":
+                assert np.ptp(u[:, :3, :3], axis=0).max() > 0.113
+        for i in range(4):
+            pulse = np.linalg.norm(bowl_track(f"Hearth.{i}")[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert pulse.argmax() == 22 + 9 * i and pulse.max() > 0.999
+            else:
+                assert pulse.max() < 0.001
+
     if actor == "senn_avir_residue_orderly":
 
         def margin(n):

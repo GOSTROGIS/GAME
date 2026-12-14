@@ -5812,6 +5812,75 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "orra_dell_night_invitations":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.096, 0.048, (0, -0.046, 1.049), 2.384),
+                    (1.454, 0.047, (0, -0.046, 1.049), 2.384),
+                    (3.14, 0.037, (0, -0.046, 1.049), 2.384),
+                    (-0.601, 0.169, (0, -0.046, 1.049), 2.384),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pel_reed_safe_cell_keeper":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (0.056, 0, 1.061), 2.51),
+                    (1.571, 0.074, (0.056, 0, 1.061), 2.51),
+                    (3.14, 0.057, (0.056, 0, 1.061), 2.51),
+                    (-0.574, 0.115, (0.056, 0, 1.061), 2.51),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "iress_pike_thaw_witness":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.181, 0.091, (0.042, 0.041, 1.073), 2.564),
+                    (1.431, 0.064, (0.042, 0.041, 1.073), 2.564),
+                    (3.14, 0.037, (0.042, 0.041, 1.073), 2.564),
+                    (-0.617, 0.141, (0.042, 0.041, 1.073), 2.564),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "mora_quay_dry_berth_steward":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 1.014))
+        c.data.ortho_scale = 2.435
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "brin_oss_return_water_carrier":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.055, 1.063), 2.389),
+                    (1.454, 0.047, (0, -0.055, 1.063), 2.389),
+                    (3.14, 0.037, (0, -0.055, 1.063), 2.389),
+                    (-0.46, 0.139, (0, -0.055, 1.063), 2.389),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

@@ -4940,5 +4940,75 @@
       "combat": "adcc0a48c9c373d278000a4fb41c71b7448c2d3fcbd3d6eda0121dd876e088ef"
     },
     "sheetSha256": "ade000abc1d42b14186b1ae68b1082e972179a4cf1863a740ae94db7b8ea611e"
+  },
+  "cast/orra_dell_night_invitations": {
+    "sha256": "37bbd668539da45a8a11ca739e2daf35e208b7d0535a6ac2bfe5a9260bd674f0",
+    "portrait": "site/model-catalog/portraits/cast-orra_dell_night_invitations.webp",
+    "portraitSha256": "a5ae7c6efdb43646e410fbf5edf47b188194c0d91c7a2b39ce7332776a6c6b59",
+    "silhouette": "A sorrel refusal stripe crosses the clasped mantle. Two separate spiral rolls hang beside a token and three nested clay bowls.",
+    "rear": "Cinch bands pass all the way round the dark bedrolls. Cords leave air between the glazed rims and ragged hems.",
+    "views": {
+      "study": "6179224474a5a7be262802232a1446a523a006644a4671ff72917d8e1b6dccd8",
+      "side": "d982e3a932df660b89732fb744db1778beef94477fbdbf4509b4fe7555076f4c",
+      "rear": "944a87b79fef8e8abfae56f7b227ad5137d2c6e31a4b1d305a77433f00bf3094",
+      "combat": "81f48cb3ea60881e69bd5d2c0edb372576d7698271e6aef2c89d7ad9787e963a"
+    },
+    "sheetSha256": "b8a8e77bb555f7e1c56f28b69516410b28dd99e62acdf60dec32c744647f12e1"
+  },
+  "cast/pel_reed_safe_cell_keeper": {
+    "sha256": "c0feb15a813ab7ef9df392579c1fc2a2113bf9b9d9a2f7ada785d4259fe8fc00",
+    "portrait": "site/model-catalog/portraits/cast-pel_reed_safe_cell_keeper.webp",
+    "portraitSha256": "5cbd740e68988cd058ada1f4462aea4e81fa48c9bb066b591313c499aee405bf",
+    "silhouette": "Downturned grey moustache, a long right epaulet and relaxed ring fingers. The safe-cell hood is hollow, with a shadow lining behind its bronze mouth and a swinging tassel on either side.",
+    "rear": "Two layers of frayed tobacco cloth frame his boots. The four hanging plaques repeat the apron reeds in relief, each with a moving chain.",
+    "views": {
+      "study": "713ca6da700767fac95c56612c3789d1351b1d1027ff89c842b3e6d866ca7573",
+      "side": "207f2b983c0dfd74ebd090d936fee436dae122a605a47e298d4b2b55d2dfaf4b",
+      "rear": "616bb2a31cf5642815969248901bc2b7e119115b41e24fa0c1d2c1cfb5141134",
+      "combat": "f41321bd393263985eb40f42abac185ec8b4c1bd9c2a24b2063b1c8d96f73a93"
+    },
+    "sheetSha256": "2540b35b156bcfe47d811fc2c87d2252c4d0457389848957e2b55d6b88344840"
+  },
+  "cast/iress_pike_thaw_witness": {
+    "sha256": "2468cc877517a6ebd27e7df4be195d778cd0f1ce454ca0bd119c135b3d747713",
+    "portrait": "site/model-catalog/portraits/cast-iress_pike_thaw_witness.webp",
+    "portraitSha256": "175b2fa9023603fefcbebc887de7fb32928222587532e7edb96fcf1dccda02ce",
+    "silhouette": "One hawthorn flower sits against an exposed hairline above the tiered veil. A flower press, magnifier, long kerchief and perforated bell surround the split skirts.",
+    "rear": "Four pale oak boards bear two, three, four and five pairs of leaves in ink. Two separate bindings hold them against a raised pack.",
+    "views": {
+      "study": "acba50080868412fe6d09b882e3add307e52a3892ac2f45a2d778aa59479d7c6",
+      "side": "dd1dcc06c8961fa9fd68e6f59de899cb50d387d81d562200adcd7aa30eb1bf04",
+      "rear": "5385cc32b7e2f1d297a126da52e8220993aff339ad7d941e0c3fe1ad1b1b25c6",
+      "combat": "78b592f8e880dd676d1c57755c4a1b7c160fdd0eee5eb25c81413a7ef5714bcd"
+    },
+    "sheetSha256": "d9bff13d34a92cc0bc7d6520e74cd2ce9de612a8576cb1c10ebb37fa6f1d8f9b"
+  },
+  "cast/mora_quay_dry_berth_steward": {
+    "sha256": "a543dca833394f105f11b8269b6a46212ff945adbbfd7663a6c59c1e9ed79f79",
+    "portrait": "site/model-catalog/portraits/cast-mora_quay_dry_berth_steward.webp",
+    "portraitSha256": "b30234b94ec8041c6b33bb9ff534b569b17fef26c7157e02b75b9492d9dc1e38",
+    "silhouette": "The forty notches on Mora’s crook divide between four boat tags at the belt. A suspended bronze bell and dark clapper swing from the open hook, clear of the carved wood.",
+    "rear": "The worn oilcloth parts over the boots. Sewn patches follow the curved hem, with the rope coil and clasped ledger riding above them.",
+    "views": {
+      "study": "653d5c60a6198bdb83f862b13d9dfbef8b2ea0d224c56afa13f9b4ffa6d2e687",
+      "side": "d17566757bc539c9ef94ad8b9ac009c5452fe72e29d3c0f6edc449196abd626b",
+      "rear": "289d673f1f5a3ce31b5abb08c46c16b084067aba12e3c2f672c765745e684dbd",
+      "combat": "14f28bcf42d89641653d040bb19e3650c168622f8299113f689a93b28f6679f4"
+    },
+    "sheetSha256": "8212323cc68ef6292733e07c0eec87bca8cc0b59cbf409a5d4d0ba8ec26ee369"
+  },
+  "cast/brin_oss_return_water_carrier": {
+    "sha256": "e6c82f39198ed2444aad8553521e8193e18832b7c544647b92da7f076e339401",
+    "portrait": "site/model-catalog/portraits/cast-brin_oss_return_water_carrier.webp",
+    "portraitSha256": "6fe5820c2b84066334deb5a01bb698bf88f19f4a3eea17e4eab52481a52da9d5",
+    "silhouette": "Two weights hang at either end of the open arch. Three separate flasks carry different water levels beneath a diagonal harness.",
+    "rear": "The blanket roll sits over a separate pack, secured with two straps. Short knotted fringe hangs clear of the moving coat.",
+    "views": {
+      "study": "eb9149fc427dc76b38b076743c18abfff8d348b4af5f78c602e82bbd8fd2c6e2",
+      "side": "dc7dacf717f003d43f8f6a1f7ae35e94828a067f5512ba6377b07d8b050b4f29",
+      "rear": "f7dd321b5f3e15c6f66e9512c33c156b38c458efe6d5a1f1dae8153b66049267",
+      "combat": "90c8232dc8d3728224ec5d6980f45151eb52f012e0174c1ad84f68425f31b6a3"
+    },
+    "sheetSha256": "9a277c86dbefb0fe5fbab1a877d9b995b1b43230a474ead83d736e5b5118618e"
   }
 }

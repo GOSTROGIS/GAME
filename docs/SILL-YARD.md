@@ -2392,6 +2392,48 @@ The return left a taste of brine in the clinic. Senn wrote the interruption time
 
 Senn covers the vial and raises a glove. Pass the red sleeve before the fingers open. Contact falls on frame 51 at 24 fps.
 
+## The empty berth
+
+### Orra Dell
+
+[Strike](animation/orra-dell-night-invitations.gif) · [Four views](../site/model-catalog/views/cast-orra_dell_night_invitations.webp) · [Face study](orra-dell-night-invitations-face.jpg)
+
+Orra answered the knock with an invitation for Hunger. Every invitation she wrote could be withdrawn at sunrise. The one bearing her own name had no date.
+
+Orra folds her hands at the hearth. Evade the outward line of coals before the fourth flare. Contact falls on frame 49 at 24 fps.
+
+### Pel Reed
+
+[Strike](animation/pel-reed-safe-cell-keeper.gif) · [Four views](../site/model-catalog/views/cast-pel_reed_safe_cell_keeper.webp) · [Face study](pel-reed-safe-cell-keeper-face.jpg)
+
+Pel hung the invitation in the fourth bank of reeds, where the prisoners could see it from their beds. His sister’s cell was still empty. He left the lamp burning.
+
+Move aside as his raised hand sweeps past the cell tags. Contact falls on frame 50 at 24 fps.
+
+### Iress Pike
+
+[Strike](animation/iress-pike-thaw-witness.gif) · [Four views](../site/model-catalog/views/cast-iress_pike_thaw_witness.webp) · [Face study](iress-pike-thaw-witness-face.jpg)
+
+Iress came to collect the lamp at thaw. By its light she counted the graves that had stopped feeding the orchard. A patch of ordinary barley grew over her family’s stone.
+
+When the bell tilts, step outside the flowers before they open. Contact falls on frame 49 at 24 fps.
+
+### Mora Quay
+
+[Strike](animation/mora-quay-dry-berth-steward.gif) · [Four views](../site/model-catalog/views/cast-mora_quay_dry_berth_steward.webp) · [Face study](mora-quay-dry-berth-steward-face.jpg)
+
+Mora took the barley aboard on a dry berth. She counted the forty names on her emergency manifest twice. From the hold a forty-first voice asked for water.
+
+Mora counts the four boat tags. Dodge when the bell swings back and the ferrule rises. Contact falls on frame 48 at 24 fps.
+
+### Brin Oss
+
+[Strike](animation/brin-oss-return-water-carrier.gif) · [Four views](../site/model-catalog/views/cast-brin_oss_return_water_carrier.webp) · [Face study](brin-oss-return-water-carrier-face.jpg)
+
+Brin drew a cup from each of the three supply loops. He tasted a spring that had vanished before he was born. By the time his instruments agreed he had already closed the return valve.
+
+The two weights fall together. Step to the side as Brin inclines the arch. Contact falls on frame 52 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

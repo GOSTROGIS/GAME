@@ -1599,3 +1599,13 @@ Use the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) to trace each portra
 * [Vela Shale](../../../docs/animation/vela-shale-surveyor-owns-no-ground.gif) · `velashale.py` · Contact falls on frame 49 at 24 fps.
 * [Vara Oss](../../../docs/animation/vara-oss-stiller-last-returns.gif) · `varaoss.py` · Contact falls on frame 53 at 24 fps.
 * [Senn Avir](../../../docs/animation/senn-avir-residue-orderly.gif) · `sennavir.py` · Contact falls on frame 51 at 24 fps.
+
+### The empty berth
+
+Match each keeper to the [original character entry](../../../packages/content/src/narrative.data.js). Use the side view to check the length of each reach, then compare the projected impact with the Yard warning while standing just inside the edge.
+
+* [Orra Dell](../../../docs/animation/orra-dell-night-invitations.gif) · `orradell.py` · Contact falls on frame 49 at 24 fps.
+* [Pel Reed](../../../docs/animation/pel-reed-safe-cell-keeper.gif) · `pelreed.py` · Contact falls on frame 50 at 24 fps.
+* [Iress Pike](../../../docs/animation/iress-pike-thaw-witness.gif) · `iresspike.py` · Contact falls on frame 49 at 24 fps.
+* [Mora Quay](../../../docs/animation/mora-quay-dry-berth-steward.gif) · `moraquay.py` · Contact falls on frame 48 at 24 fps.
+* [Brin Oss](../../../docs/animation/brin-oss-return-water-carrier.gif) · `brinoss.py` · Contact falls on frame 52 at 24 fps.

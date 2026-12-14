@@ -2782,6 +2782,17 @@
       "Yield": 58
     }
   },
+  "e6c82f39198ed2444aad8553521e8193e18832b7c544647b92da7f076e339401": {
+    "key": "cast/brin_oss_return_water_carrier",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "9dd8107062f556509ae4c88c85bd6f658b2053e6d4c553f96465ec5aeacc23a7": {
     "key": "cast/brina_shoal",
     "frames": {
@@ -3541,6 +3552,17 @@
       "Yield": 54
     }
   },
+  "2468cc877517a6ebd27e7df4be195d778cd0f1ce454ca0bd119c135b3d747713": {
+    "key": "cast/iress_pike_thaw_witness",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 28,
+      "Victory": 108,
+      "Yield": 84
+    }
+  },
   "05e7900ba26cc6cf502477fce38c2c2dd76220382dffa8c4f35ce5ce5d0d9fcd": {
     "key": "cast/iri_north",
     "frames": {
@@ -4047,6 +4069,17 @@
       "Yield": 81
     }
   },
+  "a543dca833394f105f11b8269b6a46212ff945adbbfd7663a6c59c1e9ed79f79": {
+    "key": "cast/mora_quay_dry_berth_steward",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "43650d04f582d37f53a0367e5852b8ab5494517716a88d7f9775c885f24fbab1": {
     "key": "cast/moth_winn_surname_ferryman",
     "frames": {
@@ -4289,6 +4322,17 @@
       "Yield": 72
     }
   },
+  "37bbd668539da45a8a11ca739e2daf35e208b7d0535a6ac2bfe5a9260bd674f0": {
+    "key": "cast/orra_dell_night_invitations",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "2db6e3b6037fd791f1538ed49902da87142d2543ffe9c482318208a5eb7ca388": {
     "key": "cast/orra_rain_in_ribs",
     "frames": {
@@ -4408,6 +4452,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 57
+    }
+  },
+  "c0feb15a813ab7ef9df392579c1fc2a2113bf9b9d9a2f7ada785d4259fe8fc00": {
+    "key": "cast/pel_reed_safe_cell_keeper",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "80b7635ac4da69aa38004036969b766ee190e112b299f2bd6a23db0519aae0ed": {
