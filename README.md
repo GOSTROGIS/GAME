@@ -28,6 +28,7 @@ Use Node 22, pnpm 11.19.0 and Git LFS. From the repository root, hydrate the sam
 ```sh
 git lfs pull --include="assets/characters/**,assets/bestiary/**,site/fight/assets/**,site/infirmary/saints/**" --exclude=""
 pnpm install --frozen-lockfile
+node tools/assets/check-readmes.mjs
 pnpm build:gallery
 pnpm test:gallery
 pnpm preview:gallery
@@ -41,6 +42,8 @@ Open [the local Yard](http://127.0.0.1:4174/GAME/fight/) or [the local gallery](
 2. Read the [production handoff](docs/ASTRA-HANDOFF.md) and [art ledger](assets/ART_ROSTER.md). Preserve IDs and lineage. In the [Blender workshop](tools/gallery/march-sculpt/README.md), inspect the face, profile, rear, gear and contact pose. Review idle, movement, attack, hit, victory and yield in the exported model.
 3. Publish approved binaries to `actor-production`. Bind each gallery record to the exact revision and SHA-256. Keep the Yard profile, animation receipts and equipment sockets in step with that binary. Update illustration counts with `node tools/gallery/sync-art.mjs` and check them with `node tools/gallery/sync-art.mjs --check`.
 4. Rebuild and test the gallery. Verify a real duel on Pages after deployment. A rendered catalog entry alone does not establish that an actor can fight.
+
+For documentation changes, run `node tools/assets/check-readmes.mjs` from the repository root. It checks local Markdown links against tracked paths, workspace scripts against `package.json`, and linked fighters and dungeons against the game registries. The Pages build runs this check before publishing.
 
 ## Run the Hearthmere prototype
 

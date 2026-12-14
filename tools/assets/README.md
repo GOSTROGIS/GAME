@@ -6,6 +6,7 @@ Run commands from the repository root.
 
 | Changed files | First check | Follow-up |
 | --- | --- | --- |
+| Repository READMEs | `node tools/assets/check-readmes.mjs` | Exercise edited instructions and check external destinations separately. |
 | Hearthmere recipes, delivery and rights | `node tools/assets/validate.mjs` | `node tests/assets3d.mjs` and the release gate below |
 | Indexed founding character and creature PNGs | `pnpm test:raster-art:metadata` | Hydrate the PNGs and run `pnpm test:raster-art` for full byte checks. |
 | World plates, spatial packets and quest projections | [World guide](../../assets/world/README.md) | `pnpm test:world-spatial` |

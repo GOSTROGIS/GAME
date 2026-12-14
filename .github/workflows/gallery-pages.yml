@@ -43,6 +43,7 @@ jobs:
           node-version: '22'
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: node tools/assets/check-readmes.mjs
       - run: pnpm build:gallery
       - run: pnpm test:gallery
       - uses: actions/configure-pages@v5
