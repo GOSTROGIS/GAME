@@ -1941,3 +1941,14 @@ These recipes use the original GLBs from archive revision `28bf54a041f7daa222397
 | Recipe | Original archive path | SHA-256 of the model |
 |---|---|---|
 | `spoutback.py` | `actor-production/work/actor-drafts/bestiary/spoutback/spoutback-authored.glb` | `beebe6df07efe3fc7008b81ab25632e5eda009ea5ef74ede15351405517b6668` |
+
+### Six trades on the other side of the mirror
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#six-trades-on-the-other-side-of-the-mirror). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Linny Ternock](../../../docs/animation/linny-ternock.gif) · `linny.py` · Contact falls on frame 49 at 24 fps.
+* [Bardel Pith](../../../docs/animation/bardel-pith.gif) · `bardel.py` · Contact falls on frame 49 at 24 fps.
+* [Marrit Anvil](../../../docs/animation/marrit-anvil.gif) · `marrit.py` · Contact falls on frame 49 at 24 fps.
+* [Cyr Malvek](../../../docs/animation/cyr-malvek.gif) · `cyr.py` · Contact falls on frame 50 at 24 fps.
+* [Vira Axil](../../../docs/animation/vira-axil.gif) · `vira.py` · Contact falls on frame 48 at 24 fps.
+* [Iven Coil](../../../docs/animation/iven-coil.gif) · `ivencoil.py` · Contact falls on frame 63 at 24 fps.

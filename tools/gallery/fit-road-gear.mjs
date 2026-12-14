@@ -58,6 +58,12 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // The cap sits between two silk pins that move above the brim.
+  // Center the brooch on the hairline, above the goggles.
+  // Use the bronze base of the forehead ornament.
+  vira_axil:{Head:[.0044,.1285,.2354]},
+  bardel_pith:{Head:[0,.4374,.1519]},
+  linny_ternock:{Head:[-.0663,.3823,.3037]},
   // Keep the clasp on the top braid, above the glowing vows.
   prior_cord:{Arm1:[-.0582,.1775,.2418]},
   // Anchor under the loose tuft of lichen, on the ash rib.

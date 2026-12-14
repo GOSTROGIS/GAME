@@ -106,6 +106,18 @@ test('the four witnesses to the shared hand plan distinct builds at equal traini
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the six trades across the mirror train distinct builds at equal cost',()=>{
+  const witnesses={"linny_ternock": "brass_ward", "bardel_pith": "brass_ward", "marrit_anvil": "brass_ward", "cyr_malvek": "black_signal", "vira_axil": "black_signal", "iven_coil": "black_signal"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];
@@ -383,7 +395,8 @@ test('all 344 original P0 and P1 sculpts have reviewed replacements in the Yard'
   };
   const grade=field('Original grade'),status=field('Sculpt review'),yard=field('Yard');
   const modeled=lines.filter(row=>row[field('Catalog model')]==='Yes');
-  assert.equal(modeled.length,714);
+  assert.equal(modeled.length,Object.keys(catalog.actors).length);
+  assert(modeled.length>=714);
   for(const row of modeled){
     assert.equal(row[yard],'Yes',row[0]);
     assert.notEqual(row[status],'Open',row[0]);

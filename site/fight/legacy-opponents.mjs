@@ -752,6 +752,42 @@ export const legacyProfiles={
     move:[49,3.439,0,2.606,'Sethra raises the vial. Leave the line of her open palm before the pulse escapes.',.57],
     recovery:1.09
   },
+  linny_ternock:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Linny Ternock',region:'Cinderward',
+    opponentTraining:{vigor:1,endurance:2,dexterity:4,resolve:2,focus:1},
+    move:[49,1.91,0,1.732,'The spool turns backwards as Linny lifts her hook. Slip past the empty sleeve on the downswing.',.8167],
+    recovery:1.14
+  },
+  bardel_pith:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Bardel Pith',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:4,strength:3,resolve:1},
+    move:[49,1.968,0,2.084,'The bell swings back when the brass knees fold. Step aside before the block sweeps level.',.58],
+    recovery:1.23
+  },
+  marrit_anvil:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Marrit Anvil',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:1,strength:4,dexterity:2,resolve:1},
+    move:[49,2.51,0,2.151,'When both pincers open, step clear of the rising hand.',{radius:0.442,engage:2.068}],
+    recovery:1.28
+  },
+  cyr_malvek:{
+    group:'register',catalog:'register',register:'black_signal',name:'Cyr Malvek',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:3,endurance:1,strength:1,resolve:3,focus:2},
+    move:[50,1.623,0,2.082,'Follow the face in the salt pane.',.411],
+    recovery:1.23
+  },
+  vira_axil:{
+    group:'register',catalog:'register',register:'black_signal',name:'Vira Axil',region:'Mirror-Salt Waste',
+    opponentTraining:{endurance:1,dexterity:4,resolve:2,focus:3},
+    move:[48,2.59,0,2.108,'Six fingers rise. Circle beyond the last string before the pale hands close.',.53],
+    recovery:1.21
+  },
+  iven_coil:{
+    group:'register',catalog:'register',register:'black_signal',name:'Iven Coil',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:1,dexterity:1,resolve:3,focus:4},
+    move:[63,2.463,0,2.278,'The mouths open in chorus. Circle toward the high crozier as the blue censer swings out.',{radius:0.706,engage:1.757,centers:[[0.014,1.757]]}],
+    recovery:1.799
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

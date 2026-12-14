@@ -6907,6 +6907,17 @@
       "Yield": 83
     }
   },
+  "c5779cd7c7d529b888a1381a44d931d9ca5d597fca9c75f95da94412f3097920": {
+    "key": "register/bardel_pith",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "3ba35d6a7395893a731bf9063293dd8e224e66e123451f9becc7e36c69c93fb5": {
     "key": "register/batty_latchford",
     "frames": {
@@ -7004,6 +7015,17 @@
       "Hit": 22,
       "Victory": 90,
       "Yield": 66
+    }
+  },
+  "7a735da8d0bf7cbd7606737b450078e7d38235e3e950014ed06e3473b3bfe839": {
+    "key": "register/cyr_malvek",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "d22f51f8aa9c3afdea0be4f9cf8058756d69ec429b847e0e0ec14ae6a22d9d46": {
@@ -7292,6 +7314,17 @@
       "Yield": 89
     }
   },
+  "2f9ed7e6124b95129a96233856f549f66a0bdbf081f9bad3f499911d4ef7ada2": {
+    "key": "register/iven_coil",
+    "frames": {
+      "Idle": 143,
+      "Move": 48,
+      "Attack": 114,
+      "Hit": 29,
+      "Victory": 163,
+      "Yield": 99
+    }
+  },
   "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e": {
     "key": "register/jamb_lizard",
     "frames": {
@@ -7358,6 +7391,17 @@
       "Yield": 87
     }
   },
+  "f5de917087557a8b0441eedd743db90f72db603634b4a92ef676992dd8feca27": {
+    "key": "register/linny_ternock",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "455d6379771550cc2d0a54859b8a64adec3230bb66968fbdae0e1df286c37acd": {
     "key": "register/liria_whelp",
     "frames": {
@@ -7389,6 +7433,17 @@
       "Hit": 26,
       "Victory": 101,
       "Yield": 79
+    }
+  },
+  "273d9fb18abf5e8ddd25d920c4dfefdd139fefc55ea73c2e5b59de1e1a93af26": {
+    "key": "register/marrit_anvil",
+    "frames": {
+      "Idle": 125,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 28,
+      "Victory": 104,
+      "Yield": 84
     }
   },
   "3eb6cb22d2ddf1e17480323a738f27bbdef5bb8a858228e16ffe83aecca2ad84": {
@@ -7796,6 +7851,17 @@
       "Hit": 30,
       "Victory": 122,
       "Yield": 94
+    }
+  },
+  "8295ce0fb955ced4b47e24d32551a4dd41926783b0a5083d36f38b1505460e1e": {
+    "key": "register/vira_axil",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4": {

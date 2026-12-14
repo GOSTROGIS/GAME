@@ -7789,6 +7789,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
             + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
             * 3
         )
+    if path.name == "linny_ternock":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.023, (0, -0.03, 0.879), 2.05),
+                    (1.454, 0.047, (0, 0.0, 0.879), 2.05),
+                    (3.14, 0.041, (0, -0.03, 0.879), 2.05),
+                    (-0.481, 0.105, (0, -0.03, 0.879), 2.05),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "bardel_pith":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.083, 1.071), 2.536),
+                    (1.84, 0.166, (0, -0.083, 1.071), 2.536),
+                    (3.14, 0.037, (0, -0.083, 1.071), 2.536),
+                    (0.563, 0.177, (0, -0.083, 1.071), 2.536),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "marrit_anvil":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.248, 0.112, (-0.04827, -0.0596, 1.00111), 2.67325),
+                    (1.457, 0.064, (-0.08891, -0.81515, 1.04927), 2.84728),
+                    (3.14, 0.037, (0, -0.043, 1.039), 2.493),
+                    (-0.617, 0.141, (0.2389, -0.21705, 1.01255), 2.71935),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "cyr_malvek":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (0, 0, 1.057), 2.46),
+                    (1.571, 0.074, (0, 0, 1.057), 2.46),
+                    (3.14, 0.057, (0, 0, 1.057), 2.46),
+                    (-0.391, 0.234, (0, 0, 1.057), 2.46),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "vira_axil":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 1.09))
+        c.data.ortho_scale = 2.714
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "iven_coil":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.143, 0.042, (0.01, -0.063, 1.106), 2.776),
+                    (1.346, 0.074, (0.01, -0.063, 1.106), 2.776),
+                    (3.042, 0.056, (0.01, -0.063, 1.106), 2.776),
+                    (0.452, 0.168, (0.01, -0.063, 1.106), 2.776),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

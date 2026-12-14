@@ -6914,5 +6914,89 @@
       "combat": "f8ff4d2523d87f082debe921d620d04f66a9a00c370505db3104be64ca43f098"
     },
     "sheetSha256": "6d662d445fecba70950b6cc2a30ba8e410add4eb66141a44e13706218ec04aaa"
+  },
+  "register/linny_ternock": {
+    "sha256": "f5de917087557a8b0441eedd743db90f72db603634b4a92ef676992dd8feca27",
+    "portrait": "site/factions/brass_ward/linny_ternock.png",
+    "portraitSha256": "59dbcd6487065ecbee7605059d0e260efefec4e352e1c4e3e7e42e169d0a216b",
+    "silhouette": "A tarnished loupe and a smaller amber lens sit at different depths on her face. The curved prosthetic draws a seam across the yard while a weighted sleeve hangs from her free hand.",
+    "rear": "A red bobbin turns between stamped plates and twin brass stays. Loose grey locks frame the neck below a cap pierced with dress pins.",
+    "views": {
+      "study": "f6d19b2b7d761df0f48458be766b0bcfc5f6ee6e04881af2797ef2c43d0e286c",
+      "side": "a7139162069eed133530bc008836cb2c16435ff0281cbfdff007c04a88792c13",
+      "rear": "7d2651769c75eaae8fc63f9eff1fb9c161bebf34ce01d38b04b9e75aecf03fad",
+      "combat": "4152a56d4495f670071b09246423f9a14ff5c399898357e4dbbb135d04b344d0"
+    },
+    "sheetSha256": "a6e8592f119f2fc2f7fd59f14e459f310a910b2517dc72567e0745754075d585"
+  },
+  "register/bardel_pith": {
+    "sha256": "c5779cd7c7d529b888a1381a44d931d9ca5d597fca9c75f95da94412f3097920",
+    "portrait": "site/factions/brass_ward/bardel_pith.png",
+    "portraitSha256": "ba8ca09d5901c75c77e91bd71f17f5df3888aed20bff39f334cd992e4da0fdb9",
+    "silhouette": "The bald porter braces a padded yoke with one hand. A bronze bell balances two copper legs on a velvet hook, with a third mechanism at his own knee.",
+    "rear": "Padded bindings over crossed leather straps, torn oilskin and an independently hinged pair of prosthetic knees.",
+    "views": {
+      "study": "d223a40ae3d6daa591e667f1ab06f9b34eca919c0b893ffc3b56b9ebdd57bd2a",
+      "side": "6253f430ee1ca6100cb248eb0396112067cd9c2e71da88b65a8250e731ffbc69",
+      "rear": "b6a05a0a210327534a0807714dcd9f73a2fbd5d3617739a6c4b5ac2f8725d7e9",
+      "combat": "e94c72d43c71b4d18ba90492ec57d56604977c9056be56a5a49b5911f7a32d65"
+    },
+    "sheetSha256": "6f91965f4139dcd3a9157fd5bff913e8acfd91518383d0c29b97d668367aaaad"
+  },
+  "register/marrit_anvil": {
+    "sha256": "273d9fb18abf5e8ddd25d920c4dfefdd139fefc55ea73c2e5b59de1e1a93af26",
+    "portrait": "site/factions/brass_ward/marrit_anvil.png",
+    "portraitSha256": "6bd7796b7ab8265f84098cb25a29905eec3ae7da4f40425cc4bedf08d45a6eb9",
+    "silhouette": "Stitched red bands encircle the upper arms. Clouded glass lenses flank an ash-white forelock. Both wrist sockets carry hinged iron pincers.",
+    "rear": "Crossed straps support four separate furnace stacks at staggered heights. Three smaller palm moulds hang from the hip.",
+    "views": {
+      "study": "08f07dfb1e930f734d9f01509c5124d841704368e4dc8cb7fcb57a3b357ade45",
+      "side": "71045f592bb8ab2f3f9a031e22e089eadaaba354c0572c80c2ab44cd700b3e35",
+      "rear": "dfad78e1bc8f07bb5d6f93aaed776e469f81c0a21bc272aa44fbebd584cc0dec",
+      "combat": "8967303f0f0c1b4a73fb7f1442e4a1e271adf260f21dd46cf5d0127aff6aa4bd"
+    },
+    "sheetSha256": "a13cf0ce87849cfe77d44abe9354c60351f6d375c3114c96212f65615b0a8254"
+  },
+  "register/cyr_malvek": {
+    "sha256": "7a735da8d0bf7cbd7606737b450078e7d38235e3e950014ed06e3473b3bfe839",
+    "portrait": "site/factions/black_signal/cyr_malvek.png",
+    "portraitSha256": "3592d64c97575fe434ea86c392e346a5be685adc3d2a3fc153084a59c09708d6",
+    "silhouette": "A polished jet face with three opening violet bars and looped rose conduits. The salt pane holds a witness who reaches out before the judgement.",
+    "rear": "Raised metal ribs run around the back, framing a pleated trailing coat. A double seal closes the back of the salt pane.",
+    "views": {
+      "study": "f38e6ec0cf610b6217345f6f3338f6589b79c3ddfad54fda5507e8b22d7e7ba8",
+      "side": "78bce555ba3e1e9510eda68194a5ece8bc5184070b080b629e10b60f61a7139e",
+      "rear": "81e98f44905dc2041077e4ec8cc1b4b38147e9d391b34fb663135a7f94736ee3",
+      "combat": "52a23afb8a770101b7a947f2495a05311c6727023f6eaa936deaf5e3aa460874"
+    },
+    "sheetSha256": "04aef714cbf65306e037cff44651c2614b447402e3e02983cf88a312869a50b5"
+  },
+  "register/vira_axil": {
+    "sha256": "8295ce0fb955ced4b47e24d32551a4dd41926783b0a5083d36f38b1505460e1e",
+    "portrait": "site/factions/black_signal/vira_axil.png",
+    "portraitSha256": "76b66a8b47c518b36b0dd63fe781d61f41432ff3556e6874d16e8ffeb04999e5",
+    "silhouette": "Six lacquered fingers fan from each wrist. Two strings per hand carry a quartet of pale hands. The second note of the descending phrase marks contact.",
+    "rear": "A copper spine emerges between the ribs above the split train. Hanging sleeves trail each sweeping gesture. Pins rise in an arc from the shaved crown.",
+    "views": {
+      "study": "36ee8ba6305232ed7bcdf17f6f38d629ea518aad415326fe055f7b137da1da80",
+      "side": "d6dd7443fb257b67d13bbe1dda766e0ef8200c0df96fef2e3d27f0eb844658ce",
+      "rear": "7106f10c08621d872bd31a9a1151d8127718544b9e8dda20890363ce4cc02295",
+      "combat": "f4d6b716431ebed5aadd13dbe62c07101471690e66c754fd9af4b48cc6d187f4"
+    },
+    "sheetSha256": "f3f55a98d0f76c917f0963de7f4123da0e89c74c603eba5312e814284fb2bc48"
+  },
+  "register/iven_coil": {
+    "sha256": "2f9ed7e6124b95129a96233856f549f66a0bdbf081f9bad3f499911d4ef7ada2",
+    "portrait": "site/factions/black_signal/iven_coil.png",
+    "portraitSha256": "d2987f2917aae827c116a07c4cca82e59ac1f26f206f20d1f5a56f5ab93414b2",
+    "silhouette": "A bald confessor looks up over a cage of mouths and a rose-lit linen collar. The spiral of his crozier frames a tiny swinging bell. His opposite hand swings a chained blue censer under the outstretched sleeve.",
+    "rear": "Four luminous signal lines return from his temples to the segmented shoulder plates. A black damask cope parts at the heels. Coloured vials and wax witness tabs hang from the belt.",
+    "views": {
+      "study": "d18de349357c2a39466d025d8d20b65e494373806e7600bab29cfc4d06cec04d",
+      "side": "e7358822b067482cd31c0caec8c5bf9d00d44e20c02b4f9cd2e7e9c3576afba3",
+      "rear": "c79aa9c9c3254bf43f8f4a614436539b15fb8de08729d53a29ffe9d8332d8b0a",
+      "combat": "5c5939936bf211364e9d16d50e6e50e08df645ad1e2e312767c9f1f20acedc04"
+    },
+    "sheetSha256": "fba3db74ab22fd6832aff3f8e94ea419564b5a2a7b5c05e9c3d6748b3bb0eb20"
   }
 }

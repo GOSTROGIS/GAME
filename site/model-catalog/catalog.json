@@ -1,5 +1,5 @@
 {
-  "revision": "80dfcb201361d3502b96b1201f317ad79dfd7e1b",
+  "revision": "6cc0e371139b171f14b5804518fce7a9e9deb94a",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7897,6 +7897,72 @@
       "studio": {
         "commit": "37b3a2d4e2edac90a0cb0842872cce2d227eb664",
         "timestamp": 1797210460
+      }
+    },
+    "register/linny_ternock": {
+      "model": "work/actor-drafts/register/linny_ternock/courtyard/model.glb",
+      "sha256": "f5de917087557a8b0441eedd743db90f72db603634b4a92ef676992dd8feca27",
+      "bytes": 8917824,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6cc0e371139b171f14b5804518fce7a9e9deb94a",
+        "timestamp": 1797233365
+      }
+    },
+    "register/bardel_pith": {
+      "model": "work/actor-drafts/register/bardel_pith/courtyard/model.glb",
+      "sha256": "c5779cd7c7d529b888a1381a44d931d9ca5d597fca9c75f95da94412f3097920",
+      "bytes": 12792448,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6cc0e371139b171f14b5804518fce7a9e9deb94a",
+        "timestamp": 1797233365
+      }
+    },
+    "register/marrit_anvil": {
+      "model": "work/actor-drafts/register/marrit_anvil/courtyard/model.glb",
+      "sha256": "273d9fb18abf5e8ddd25d920c4dfefdd139fefc55ea73c2e5b59de1e1a93af26",
+      "bytes": 8519892,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6cc0e371139b171f14b5804518fce7a9e9deb94a",
+        "timestamp": 1797233365
+      }
+    },
+    "register/cyr_malvek": {
+      "model": "work/actor-drafts/register/cyr_malvek/courtyard/model.glb",
+      "sha256": "7a735da8d0bf7cbd7606737b450078e7d38235e3e950014ed06e3473b3bfe839",
+      "bytes": 5148868,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6cc0e371139b171f14b5804518fce7a9e9deb94a",
+        "timestamp": 1797233365
+      }
+    },
+    "register/vira_axil": {
+      "model": "work/actor-drafts/register/vira_axil/courtyard/model.glb",
+      "sha256": "8295ce0fb955ced4b47e24d32551a4dd41926783b0a5083d36f38b1505460e1e",
+      "bytes": 5877908,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6cc0e371139b171f14b5804518fce7a9e9deb94a",
+        "timestamp": 1797233365
+      }
+    },
+    "register/iven_coil": {
+      "model": "work/actor-drafts/register/iven_coil/courtyard/model.glb",
+      "sha256": "2f9ed7e6124b95129a96233856f549f66a0bdbf081f9bad3f499911d4ef7ada2",
+      "bytes": 7683092,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6cc0e371139b171f14b5804518fce7a9e9deb94a",
+        "timestamp": 1797233365
       }
     }
   }

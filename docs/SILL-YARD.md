@@ -3568,6 +3568,56 @@ At the foundry a pear split down the middle. Inside the warm hollow, a seed had 
 
 The split draws shut. Circle the unbroken side before the hot seed escapes. Contact falls on frame 48 at 24 fps.
 
+## Six trades on the other side of the mirror
+
+### Linny Ternock
+
+[Strike](animation/linny-ternock.gif) · [Four views](../site/model-catalog/views/register-linny_ternock.webp) · [Face study](linny-ternock-face.jpg)
+
+Linny basted a spare cuff inside the miner’s empty sleeve. When he came back for the fitting, seven chalk marks circled the wrist. She found the missing needle between a thumb and finger she could feel through the wool.
+
+The spool turns backwards as Linny lifts her hook. Slip past the empty sleeve on the downswing. Contact falls on frame 49 at 24 fps.
+
+### Bardel Pith
+
+[Strike](animation/bardel-pith.gif) · [Four views](../site/model-catalog/views/register-bardel_pith.webp) · [Face study](bardel-pith-face.jpg)
+
+Bardel carried the miner’s legs up to the old cut on a padded yoke. Halfway home the boots began to kick at the air. He turned off the path and let the soles pick out the buried steps.
+
+The bell swings back when the brass knees fold. Step aside before the block sweeps level. Contact falls on frame 49 at 24 fps.
+
+### Marrit Anvil
+
+[Strike](animation/marrit-anvil.gif) · [Four views](../site/model-catalog/views/register-marrit_anvil.webp) · [Face study](marrit-anvil-face.jpg)
+
+A stranger laid fifty coins on Marrit’s bench and asked for fifty copies of her right hand. She dropped the mould into the canal. By evening the lock gates were knocking out the tune she tapped on her anvil.
+
+When both pincers open, step clear of the rising hand. Contact falls on frame 49 at 24 fps.
+
+### Cyr Malvek
+
+[Strike](animation/cyr-malvek.gif) · [Four views](../site/model-catalog/views/register-cyr_malvek.webp) · [Face study](cyr-malvek-face.jpg)
+
+Cyr brought a pane of salt to the lock house. In it the miner signed a confession with his missing hand. Cyr wrapped the pane in black felt and sent the miner back down the shaft.
+
+Follow the face in the salt pane. Contact falls on frame 50 at 24 fps.
+
+### Vira Axil
+
+[Strike](animation/vira-axil.gif) · [Four views](../site/model-catalog/views/register-vira_axil.webp) · [Face study](vira-axil-face.jpg)
+
+Vira heard the knocking halfway through the quartet. She held up six fingers for silence. In Cinderward four players lowered their bows and tried to remember the names of the streets where they lived.
+
+Six fingers rise. Circle beyond the last string before the pale hands close. Contact falls on frame 48 at 24 fps.
+
+### Iven Coil
+
+[Strike](animation/iven-coil.gif) · [Four views](../site/model-catalog/views/register-iven_coil.webp) · [Face study](iven-coil-face.jpg)
+
+At the wedding Iven spoke the miner’s last words into the bride’s ear. She leaned across the table and tapped out his answer on the rim of an empty glass.
+
+The mouths open in chorus. Circle toward the high crozier as the blue censer swings out. Contact falls on frame 63 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

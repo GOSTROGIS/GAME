@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['linny_ternock', {
+    house: 'brass_ward',
+    alt: "Linny Ternock holds an empty sleeve beside a copper thread spool. Seven carved chalk fingers hang across her apron beneath her mismatched lenses.",
+  }],
+  ['bardel_pith', {
+    house: 'brass_ward',
+    alt: "Bardel Pith balances a pair of mechanical legs on a velvet hook against a boiler at the far end of a padded wooden yoke.",
+  }],
+  ['marrit_anvil', {
+    house: 'brass_ward',
+    alt: "Marrit Anvil wears a stained green apron under a bank of exhaust pipes. Scarred upper arms end in brass hand moulds and rusted pincers.",
+  }],
+  ['cyr_malvek', {
+    house: 'black_signal',
+    alt: "Three violet lines run down the polished jet face of Cyr Malvek. He holds a cracked glass cleaver and a salt mirror trapping a screaming figure.",
+  }],
+  ['vira_axil', {
+    house: 'black_signal',
+    alt: "Vira Axil conducts four porcelain hands on threads of pink light. A fan of black needles crowns her shaven head.",
+  }],
+  ['iven_coil', {
+    house: 'black_signal',
+    alt: "Iven Coil raises a hooked black staff and a smoking censer. His white clerical collar throws pink light across a cage of open mouths.",
+  }],
   ['avice_quoin', {
     house: 'brass_ward',
     alt: 'Avice Quoin raises three brass stamp palms above a belt of green admission tickets. A metal grille hinges below her mismatched goggles.',
