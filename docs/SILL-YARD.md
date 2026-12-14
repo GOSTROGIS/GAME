@@ -2100,6 +2100,56 @@ At the crossing Fenn laid out six rations. The Maw counted seven names. On the w
 
 When the counters flare, step out before he names the eleventh ration. Contact falls on frame 47 at 24 fps.
 
+## Three hands at the well
+
+### Pella Vein
+
+[Strike](animation/pella-vein-keeper-of-last-failure.gif) · [Four views](../site/model-catalog/views/cast-pella_vein_keeper_of_last_failure.webp) · [Face study](pella-vein-keeper-of-last-failure-face.jpg)
+
+A second copy of the seventh name arrived at the engine works. Pella folded it into her brass palm and stood with her thumb on the stop. She had first seen this handwriting on the night Tor stole the dusk.
+
+She opens the hand one finger at a time. Pass behind the first spark. Contact falls on frame 64 at 24 fps.
+
+### Solenne Marrow
+
+[Strike](animation/solenne-marrow-child-of-both-skies.gif) · [Four views](../site/model-catalog/views/cast-solenne_marrow_child_of_both_skies.webp) · [Face study](solenne-marrow-child-of-both-skies-face.jpg)
+
+Pella asked Solenne to stand between the engine and a blank wall. The light drew the bones of one hand. Darkness filled in a second. Solenne joined the two with a chalk line and signed the page once.
+
+The light gathers under her hand. Step across the bright ribs before her palm opens. Contact falls on frame 50 at 24 fps.
+
+### Roa Nullstreet
+
+[Strike](animation/roa-nullstreet-seventh-tenant.gif) · [Four views](../site/model-catalog/views/cast-roa_nullstreet_seventh_tenant.webp) · [Face study](roa-nullstreet-seventh-tenant-face.jpg)
+
+The line led Roa home to a door the census could never find. She lifted a single number from the frame, rolled it under her tongue and waited for the road to swallow.
+
+Roa draws her bag aside. Slip past her reaching hand as the keys swing out. Contact falls on frame 50 at 24 fps.
+
+### Bek Tallow
+
+[Strike](animation/bek-tallow-patient-zero-of-policy.gif) · [Four views](../site/model-catalog/views/cast-bek_tallow_patient_zero_of_policy.webp) · [Face study](bek-tallow-patient-zero-of-policy-face.jpg)
+
+At the hospice, the heart called every bed in order. Bek held his breath through the last chime. From the floor beneath his cot came a seventh beat, quiet and stubborn as a knock.
+
+The clerk raises an empty hand. Slip past that shoulder as the tokens slide into place. Contact falls on frame 49 at 24 fps.
+
+### Pell Nacreyear
+
+[Strike](animation/pell-nacreyear-road-witness.gif) · [Four views](../site/model-catalog/views/cast-pell_nacreyear_road_witness.webp) · [Face study](pell-nacreyear-road-witness-face.jpg)
+
+Pell knew the rhythm of a road asking to speak. A path opened beneath the cot and stopped just short of the sanctuary. Pell thanked it for remembering how to forget.
+
+Watch the raised fingers. Step off the chalk road before the tenth turn. Contact falls on frame 49 at 24 fps.
+
+### Gannet Triune
+
+[Strike](animation/gannet-triune-veto-clerk.gif) · [Four views](../site/model-catalog/views/cast-gannet_triune_veto_clerk.webp) · [Face study](gannet-triune-veto-clerk-face.jpg)
+
+Gannet brought the petition to the well. Three councils read the name. Three hands rose together. When the rope came up, the bucket held six cups of water and a single strip of dressing.
+
+Gannet raises one glove, then the other. Step wide as the third swings free. Contact falls on frame 45 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

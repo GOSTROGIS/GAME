@@ -1,5 +1,5 @@
 {
-  "revision": "d4df938a2f64ded94953700d4bf03d0de95c2046",
+  "revision": "60158da3e38fc1cc4f8404b434e2a87978c11e62",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -764,26 +764,26 @@
       "candidatePortrait": true
     },
     "cast/pella_vein_keeper_of_last_failure": {
-      "model": "work/actor-drafts/cast/pella_vein_keeper_of_last_failure/landmark-surface-rig.glb",
-      "sha256": "c490d814c59a46da316a96dcae0a4a59d5239cb6102504588417c4284490ade8",
-      "bytes": 4736796,
+      "model": "work/actor-drafts/cast/pella_vein_keeper_of_last_failure/courtyard/model.glb",
+      "sha256": "e0126c935ecc7dec37dc857664bc3ea7e8f47b529dc3859d5cb555fa62ade2ab",
+      "bytes": 7519824,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "60158da3e38fc1cc4f8404b434e2a87978c11e62",
+        "timestamp": 1797218337
       },
       "candidatePortrait": true
     },
     "cast/solenne_marrow_child_of_both_skies": {
-      "model": "work/actor-drafts/cast/solenne_marrow_child_of_both_skies/landmark-surface-tunic-rig.glb",
-      "sha256": "66edf29674857458d93b5b48cfe6ee4536674b4cbd5babcaa4a043479546f96b",
-      "bytes": 2686288,
+      "model": "work/actor-drafts/cast/solenne_marrow_child_of_both_skies/courtyard/model.glb",
+      "sha256": "a65ef59c0c5573427258dec70f33e8f65a9ab3d9d2f98cc4f0fe9ef1824b52e3",
+      "bytes": 12316636,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "60158da3e38fc1cc4f8404b434e2a87978c11e62",
+        "timestamp": 1797218337
       },
       "candidatePortrait": true
     },
@@ -800,26 +800,26 @@
       "candidatePortrait": true
     },
     "cast/roa_nullstreet_seventh_tenant": {
-      "model": "work/actor-drafts/cast/roa_nullstreet_seventh_tenant/landmark-distal-torso-inset-rig.glb",
-      "sha256": "601eb62b43702b1c3261d262fdd4eca368f23f435ca14ce1751c7fd5d5220e8b",
-      "bytes": 4402580,
+      "model": "work/actor-drafts/cast/roa_nullstreet_seventh_tenant/courtyard/model.glb",
+      "sha256": "ddd1e6bfd76e16f4f462caa7afd8b982c6a56eb703f9ce9b6ada7190cdf628ec",
+      "bytes": 9547964,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "60158da3e38fc1cc4f8404b434e2a87978c11e62",
+        "timestamp": 1797218337
       },
       "candidatePortrait": true
     },
     "cast/bek_tallow_patient_zero_of_policy": {
-      "model": "work/actor-drafts/cast/bek_tallow_patient_zero_of_policy/landmark-distal-torso-inset-rig.glb",
-      "sha256": "f933bc641b0bfd851a8120238e40cc92079d21a983b230332b77a1eb92fdff7f",
-      "bytes": 4062160,
+      "model": "work/actor-drafts/cast/bek_tallow_patient_zero_of_policy/courtyard/model.glb",
+      "sha256": "b2c9373c601e7a8e4c6a86aa1fa51fb629eb1e102f9ea4d572ca6f572403eb32",
+      "bytes": 6542920,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "60158da3e38fc1cc4f8404b434e2a87978c11e62",
+        "timestamp": 1797218337
       },
       "candidatePortrait": true
     },
@@ -914,25 +914,25 @@
       }
     },
     "cast/pell_nacreyear_road_witness": {
-      "model": "work/actor-drafts/cast/pell_nacreyear_road_witness/landmark-torso-inset-rig.glb",
-      "sha256": "5d7af44415ca9d448d6695e35f1f28fed32a7149adebd3c12671e43beab0b01d",
-      "bytes": 2925756,
+      "model": "work/actor-drafts/cast/pell_nacreyear_road_witness/courtyard/model.glb",
+      "sha256": "80b7635ac4da69aa38004036969b766ee190e112b299f2bd6a23db0519aae0ed",
+      "bytes": 11021496,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "60158da3e38fc1cc4f8404b434e2a87978c11e62",
+        "timestamp": 1797218337
       }
     },
     "cast/gannet_triune_veto_clerk": {
-      "model": "work/actor-drafts/cast/gannet_triune_veto_clerk/landmark-distal-torso-inset-rig.glb",
-      "sha256": "0edb1c7b74a0fd4f4ed3948c58133f96322b234b4fb788f507e11ef6e2312ac6",
-      "bytes": 3247596,
+      "model": "work/actor-drafts/cast/gannet_triune_veto_clerk/courtyard/model.glb",
+      "sha256": "16d1208d1e2005d79010f0ebd2dfade2e912f1b7fc0c584cb0e5d0c2d1cca310",
+      "bytes": 9560576,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "60158da3e38fc1cc4f8404b434e2a87978c11e62",
+        "timestamp": 1797218337
       }
     },
     "cast/meret_spall_night_engineer": {

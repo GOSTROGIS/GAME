@@ -105,7 +105,11 @@ const pairedStrikes={
   gorath_of_the_glove:{frames:[41,54],share:.4},
   king_ash_without_country:{frames:[53,57],share:.27},
 };
-const tripleStrikes={
+const markedStrikes={
+  pella_vein_keeper_of_last_failure:{
+    frames:[36,43,50,57,64],shares:[.12,.14,.17,.21],radius:.495,
+    centers:[[-.44,1.995],[-.22,1.995],[0,1.995],[.22,1.995],[.44,1.995]],
+  },
   yardling:{frames:[44,52,60],shares:[.25,.30],centers:[[-.415,2.089],[-.004,2.11],[.414,2.11]],radius:.535},
   brine_oracle:{frames:[34,53,72],shares:[.23,.29],centers:[[-.529,1.762],[.529,1.762],[0,1.762]],radius:.601},
   reed_witch:{frames:[28,43,61],shares:[.19,.28],centers:[[.398,1.114],[.314,1.318],[.277,1.396]],radius:.532},
@@ -121,11 +125,11 @@ for(const id of roster){
     advance(w,1);assert.equal(w.enemy.clip,'Attack',id);
     return w;
   }
-  if(tripleStrikes[id]){
-    // All three marks lock at windup. Missing a circle never carries its
+  if(markedStrikes[id]){
+    // All marks lock at windup. Missing a circle never carries its
     // damage into the next one, even where their edges overlap.
-    const {frames,shares,gap,depth,centers,radius}=tripleStrikes[id];
-    for(const controlled of [false,true])for(let mask=0;mask<8;mask++){
+    const {frames,shares,gap,depth,centers,radius}=markedStrikes[id];
+    for(const controlled of [false,true])for(let mask=0;mask<2**frames.length;mask++){
       const w=controlled?encounter(id,{playerId:id}):opening();
       const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
       if(controlled){
@@ -134,8 +138,9 @@ for(const id of roster){
         advance(w,1,{...neutral,attack:true});
       }
       assert.deepEqual(a.strikes.map(s=>s.time),frames.map(frame=>frame/24));
-      const first=Math.round(a.stats.damage*shares[0]),second=Math.round(a.stats.damage*shares[1]);
-      assert.deepEqual(a.strikes.map(s=>s.damage),[first,second,a.stats.damage-first-second]);
+      const grazes=shares.map(share=>Math.round(a.stats.damage*share));
+      const remainder=a.stats.damage-grazes.reduce((sum,damage)=>sum+damage,0);
+      assert.deepEqual(a.strikes.map(s=>s.damage),[...grazes,remainder]);
       let hp=b.hp;
       for(const [i,strike] of a.strikes.entries()){
         const [side,forward]=centers?.[i]??[(i-1)*gap,depth],hit=mask&(1<<i);
@@ -150,7 +155,7 @@ for(const id of roster){
         advance(w,1);
         if(hit)hp-=strike.damage;
         assert.equal(b.hp,hp);
-        assert.equal(a.hitDone,i===2);
+        assert.equal(a.hitDone,i===frames.length-1);
       }
     }
   }
@@ -836,4 +841,6 @@ console.log('Verified player builds, authored strikes, evasion and victory on '+
   assert.deepEqual(nodes.map(n=>n.castShadow),[false,false,undefined]);
   dressShadows('bell-warden',model);
   assert.deepEqual(nodes.map(n=>n.castShadow),[true,true,undefined]);
+  dressShadows('solenne_marrow_child_of_both_skies',model);
+  assert.deepEqual(nodes.map(n=>n.castShadow),[false,false,undefined]);
 }

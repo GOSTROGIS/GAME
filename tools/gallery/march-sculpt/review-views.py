@@ -5317,6 +5317,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pella_vein_keeper_of_last_failure":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.101, 0.134, (0.107, -0.051, 1.049), 2.531),
+                    (1.431, 0.064, (0.107, -0.051, 1.049), 2.531),
+                    (3.132, 0.107, (0.107, -0.051, 1.049), 2.531),
+                    (-0.617, 0.141, (0.107, -0.051, 1.049), 2.531),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "solenne_marrow_child_of_both_skies":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.233, (0, 0.137, 0.913), 2.789),
+                    (1.571, 0.176, (0, 0.137, 0.913), 2.789),
+                    (3.14, 0.301, (0, 0.137, 0.913), 2.789),
+                    (0.425, 0.39, (0, 0.137, 0.913), 2.789),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "roa_nullstreet_seventh_tenant":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.055, 1.063), 2.389),
+                    (1.454, 0.047, (0, -0.055, 1.063), 2.389),
+                    (3.14, 0.037, (0, -0.055, 1.063), 2.389),
+                    (-0.46, 0.139, (0, -0.055, 1.063), 2.389),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "bek_tallow_patient_zero_of_policy":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.146, 0.032, (0.01, -0.076, 1.056), 2.462),
+                    (1.346, 0.074, (0.01, -0.076, 1.056), 2.462),
+                    (3.042, 0.056, (0.01, -0.076, 1.056), 2.462),
+                    (0.452, 0.168, (0.01, -0.076, 1.056), 2.462),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pell_nacreyear_road_witness":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.167, 0.058, (0, -0.116, 0.737), 1.723),
+                    (1.454, 0.047, (0, -0.116, 0.737), 1.723),
+                    (3.14, 0.037, (0, -0.116, 0.737), 1.723),
+                    (0.721, 0.166, (0, -0.116, 0.737), 1.723),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "gannet_triune_veto_clerk":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 1.046))
+        c.data.ortho_scale = 2.448
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

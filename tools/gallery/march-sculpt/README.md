@@ -1534,3 +1534,14 @@ Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CA
 * [Oren Lusk](../../../docs/animation/oren-lusk-last-calendarer.gif) · `orenlusk.py` · Contact falls on frame 51 at 24 fps.
 * [Mira Drel](../../../docs/animation/mira-drel-bearer-of-margin-four.gif) · `miradrel.py` · Contact falls on frame 54 at 24 fps.
 * [Fenn Vargo](../../../docs/animation/fenn-vargo-counter-of-teeth.gif) · `fennvargo.py` · Contact falls on frame 47 at 24 fps.
+
+### Three hands at the well
+
+Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+
+* [Pella Vein](../../../docs/animation/pella-vein-keeper-of-last-failure.gif) · `pellavein.py` · Contact falls on frame 64 at 24 fps.
+* [Solenne Marrow](../../../docs/animation/solenne-marrow-child-of-both-skies.gif) · `solennemarrow.py` · Contact falls on frame 50 at 24 fps.
+* [Roa Nullstreet](../../../docs/animation/roa-nullstreet-seventh-tenant.gif) · `roanullstreet.py` · Contact falls on frame 50 at 24 fps.
+* [Bek Tallow](../../../docs/animation/bek-tallow-patient-zero-of-policy.gif) · `bektallow.py` · Contact falls on frame 49 at 24 fps.
+* [Pell Nacreyear](../../../docs/animation/pell-nacreyear-road-witness.gif) · `pellnacreyear.py` · Contact falls on frame 49 at 24 fps.
+* [Gannet Triune](../../../docs/animation/gannet-triune-veto-clerk.gif) · `gannettriune.py` · Contact falls on frame 45 at 24 fps.

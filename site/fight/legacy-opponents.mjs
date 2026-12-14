@@ -1191,6 +1191,43 @@ export const legacyProfiles={
     move:[47,2.65,0,2.079,'When the counters flare, step out before he names the eleventh ration.',{radius:.559,engage:2.091}],
     recovery:1.02
   },
+  pella_vein_keeper_of_last_failure:{
+    group:'cast',name:'Pella Vein',region:'Hearthmere',
+    grazes:[[36,.12],[43,.14],[50,.17],[57,.21]],
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:1,resolve:1,focus:1},
+    move:[64,2.49,0,2.118,'She opens the hand one finger at a time. Pass behind the first spark.',{radius:.495,engage:1.995,centers:[[-.44,1.995],[-.22,1.995],[0,1.995],[.22,1.995],[.44,1.995]]}],
+    recovery:1.16
+  },
+  solenne_marrow_child_of_both_skies:{
+    group:'cast',name:'Solenne Marrow',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,dexterity:2,resolve:3,focus:2},
+    move:[50,1.11,0,2.134,'The light gathers under her hand. Step across the bright ribs before her palm opens.',.361],
+    recovery:1.23
+  },
+  roa_nullstreet_seventh_tenant:{
+    group:'cast',name:'Roa Nullstreet',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[50,1.63,0,2.098,'Roa draws her bag aside. Slip past her reaching hand as the keys swing out.',.81],
+    recovery:.99
+  },
+  bek_tallow_patient_zero_of_policy:{
+    group:'cast',name:'Bek Tallow',region:'Hearthmere',
+    opponentTraining:{vigor:3,endurance:2,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[49,1.683,0,2.101,'The clerk raises an empty hand. Slip past that shoulder as the tokens slide into place.',{radius:.651,engage:1.032,centers:[[.086,1.032]]}],
+    recovery:1.412
+  },
+  pell_nacreyear_road_witness:{
+    group:'cast',name:'Pell Nacreyear',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:2,resolve:2,focus:3},
+    move:[49,2.378,0,1.460,'Watch the raised fingers. Step off the chalk road before the tenth turn.',.67],
+    recovery:1.15
+  },
+  gannet_triune_veto_clerk:{
+    group:'cast',name:'Gannet Triune',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:1,resolve:2,focus:1},
+    move:[45,2.23,0,2.093,'Gannet raises one glove, then the other. Step wide as the third swings free.',.55],
+    recovery:.95
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

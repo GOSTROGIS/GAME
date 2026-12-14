@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "gannet_triune_veto_clerk": (117, 41, 85, 25, 124, 94),
+    "pell_nacreyear_road_witness": (132, 54, 97, 28, 114, 91),
+    "bek_tallow_patient_zero_of_policy": (126, 46, 91, 29, 118, 84),
+    "roa_nullstreet_seventh_tenant": (114, 46, 100, 30, 116, 84),
+    "solenne_marrow_child_of_both_skies": (116, 48, 94, 26, 112, 76),
+    "pella_vein_keeper_of_last_failure": (116, 42, 86, 28, 104, 84),
     "fenn_vargo_counter_of_teeth": (116, 42, 86, 28, 104, 84),
     "mira_drel_bearer_of_margin_four": (114, 46, 100, 30, 116, 84),
     "oren_lusk_last_calendarer": (121, 50, 96, 24, 110, 93),
@@ -564,6 +570,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "gannet_triune_veto_clerk",
+    "pell_nacreyear_road_witness",
+    "bek_tallow_patient_zero_of_policy",
+    "roa_nullstreet_seventh_tenant",
+    "solenne_marrow_child_of_both_skies",
+    "pella_vein_keeper_of_last_failure",
     "fenn_vargo_counter_of_teeth",
     "mira_drel_bearer_of_margin_four",
     "oren_lusk_last_calendarer",
@@ -1831,6 +1843,197 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "gannet_triune_veto_clerk":
+
+        def council_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Gauntlet",
+            "Vote",
+            "Fingers.1",
+            "Fingers.-1",
+            "Coat.1",
+            "Coat.-1",
+            "Rust",
+        } <= moving
+        for s in (-1, 1):
+            foot = council_track(f"Foot.{s}")[:, :3, 3]
+            if name != "Move":
+                assert np.ptp(foot, axis=0).max() < 0.0001
+            else:
+                assert np.ptp(foot[:, 2]) > 0.12
+            local = np.linalg.inv(council_track(f"Hand.{s}")) @ council_track(
+                f"Fingers.{s}"
+            )
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        local = np.linalg.inv(council_track("Gauntlet")) @ council_track("Vote")
+        assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            point = council_track("Vote")[:, :3, 3]
+            assert (
+                point[:, 1].argmin() == 45
+                and np.linalg.norm(point[45] - [0, -1.826, 1.137]) < 0.0001
+            )
+    if actor == "pell_nacreyear_road_witness":
+        assert {
+            "Thumb.1",
+            "Thumb.-1",
+            "Lap.1",
+            "Lap.-1",
+            "Hood.1",
+            "Hood.-1",
+            *(f"Finger.{s}.{j}" for s in (-1, 1) for j in range(4)),
+        } <= moving
+
+        def road_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            hand = road_track(f"Hand.{s}")
+            wrist = np.linalg.inv(road_track(f"Forearm.{s}")) @ hand
+            assert np.ptp(wrist[:, :3, 3], axis=0).max() < 0.0001
+            foot = road_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.095 and np.ptp(foot[:, 1, 3]) > 0.307
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+            for j in range(4):
+                finger = np.linalg.inv(hand) @ road_track(f"Finger.{s}.{j}")
+                assert np.ptp(finger[:, :3, 3], axis=0).max() < 0.0001
+        for j in range(10):
+            pulse = np.linalg.norm(road_track(f"Turn.{j}")[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert pulse.argmax() == 22 + j * 3 and pulse.max() > 0.999
+            else:
+                assert pulse.max() < 0.001
+
+    if actor == "bek_tallow_patient_zero_of_policy":
+
+        def clerk(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        pivot = np.linalg.inv(clerk("Forearm.1")) @ clerk("Tray")
+        assert np.ptp(pivot[:, :3, 3], axis=0).max() < 0.0001
+        wrist = (np.linalg.inv(clerk("Tray")) @ clerk("Hand.1"))[:, :3, 3]
+        assert np.min(np.linalg.norm(wrist, axis=1)) > 0.241
+        if name == "Move":
+            left, right = [clerk(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.112
+            assert min(np.ptp(foot[:, 1, 3]) for foot in [left, right]) > 0.398
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(clerk(f"Foot.{s}"), axis=0).max() < 0.0001
+            for j in range(5):
+                shift = np.linalg.inv(clerk("Tray")) @ clerk(f"Row.{j}")
+                assert np.ptp(shift[:, :3, 3], axis=0).max() > 0.029
+            assert np.allclose(
+                clerk("Tray")[49, :3, 3], [0.086, -1.032, 1.497], atol=0.001
+            )
+            assert np.allclose(
+                clerk("Hand.-1")[31, :3, 3], [-0.487, -0.373, 1.596], atol=0.001
+            )
+
+    if actor == "roa_nullstreet_seventh_tenant":
+
+        def margin(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in (
+            "Head",
+            "Braid",
+            "Flap",
+            "Satchel",
+            *[f"Key.{i}" for i in range(7)],
+            "Hand.1",
+            "Hand.-1",
+        ):
+            assert n in moving, n
+        for s in (-1, 1):
+            foot = margin(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.089
+            else:
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            for i in range(7):
+                local = np.linalg.inv(margin("Root")) @ margin(f"Key.{i}")
+                assert abs(local[:, :3, 3] - local[0, :3, 3]).max() < 0.0001
+                assert abs(local[51, :3, :3] - local[0, :3, :3]).max() > 0.61
+            touch = margin("Hand.-1")[:, 1, 3]
+            print("Seventh", touch.argmin(), touch.min())
+            assert touch.argmin() == 50 and touch[50] < -0.64
+    if actor == "solenne_marrow_child_of_both_skies":
+
+        def sky_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Scarf", "Tassel", "Knot", "Hand.-1", "Hand.1", "N1", "D1"} <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(sky_track(parent)) @ sky_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            foot = sky_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        pinned("Chest", "Scarf")
+        pinned("Scarf", "Tassel")
+        pinned("Root", "Knot")
+        root = sky_track("Root")[:, :3, 3]
+        for sign, prefix in [(-1, "D"), (1, "N")]:
+            for i in range(15):
+                ray = sky_track(prefix + str(i))
+                assert (
+                    np.max(
+                        np.abs(ray[:, 2, 3] - (0.004 + sign * 0.00067 + 0.000127 * i))
+                    )
+                    < 0.0001
+                )
+                assert np.max(np.abs(ray[:, 2, 1])) < 0.0001
+            base = sky_track(prefix + "0")[:, :3, 3]
+            assert (
+                np.max(np.abs(base[:, 0] - root[:, 0] - sign * 0.514 * root[:, 2]))
+                < 0.0001
+            )
+        if name == "Attack":
+            hand = sky_track("Hand.1")[:, :3, 3]
+            assert hand[:, 1].argmin() == 50
+
+    if actor == "pella_vein_keeper_of_last_failure":
+
+        def veto(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for j in range(5):
+            rel = np.linalg.inv(veto("Hand.1")) @ veto(f"Ceramic.{j}")
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            joint = np.linalg.inv(veto(f"Ceramic.{j}")) @ veto(f"Core.{j}")
+            assert np.ptp(joint[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(joint[:, :3, :3], axis=0).max() > 0.071
+            if name == "Attack":
+                arc = veto(f"Arc.{j}")
+                frame = 36 + 7 * j
+                assert (
+                    np.argmax(np.linalg.norm(arc[:, :3, 0], axis=1) > 1.0779) == frame
+                )
+                assert (
+                    np.linalg.norm(arc[frame, :2, 3] - [0.22 * (j - 2), -1.995])
+                    < 0.0001
+                )
+        for s in [-1, 1]:
+            if name == "Move":
+                assert np.ptp(veto(f"Foot.{s}")[:, 2, 3]) > 0.142
+            if name == "Attack":
+                assert np.ptp(veto(f"Foot.{s}"), axis=0).max() < 0.0001
+
     if actor == "fenn_vargo_counter_of_teeth":
 
         def ration(n):

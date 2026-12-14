@@ -2617,6 +2617,17 @@
       "Yield": 63
     }
   },
+  "b2c9373c601e7a8e4c6a86aa1fa51fb629eb1e102f9ea4d572ca6f572403eb32": {
+    "key": "cast/bek_tallow_patient_zero_of_policy",
+    "frames": {
+      "Idle": 126,
+      "Move": 46,
+      "Attack": 91,
+      "Hit": 29,
+      "Victory": 118,
+      "Yield": 84
+    }
+  },
   "f020a940c50a3f11c1abfda131bd05946cebcf2f09d361f47d775469079bfc64": {
     "key": "cast/bera_claymother",
     "frames": {
@@ -3231,6 +3242,17 @@
       "Hit": 20,
       "Victory": 117,
       "Yield": 66
+    }
+  },
+  "16d1208d1e2005d79010f0ebd2dfade2e912f1b7fc0c584cb0e5d0c2d1cca310": {
+    "key": "cast/gannet_triune_veto_clerk",
+    "frames": {
+      "Idle": 117,
+      "Move": 41,
+      "Attack": 85,
+      "Hit": 25,
+      "Victory": 124,
+      "Yield": 94
     }
   },
   "02b26c60c00f6814688bfd0dc7265351b35f10061956762afd42592744e30a68": {
@@ -4157,6 +4179,17 @@
       "Yield": 57
     }
   },
+  "80b7635ac4da69aa38004036969b766ee190e112b299f2bd6a23db0519aae0ed": {
+    "key": "cast/pell_nacreyear_road_witness",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "a8203071dca995115df2e8947fb7d9f43dcd534fa8e10a80afb29845d7e977da": {
     "key": "cast/pella_salt",
     "frames": {
@@ -4166,6 +4199,17 @@
       "Hit": 27,
       "Victory": 109,
       "Yield": 83
+    }
+  },
+  "e0126c935ecc7dec37dc857664bc3ea7e8f47b529dc3859d5cb555fa62ade2ab": {
+    "key": "cast/pella_vein_keeper_of_last_failure",
+    "frames": {
+      "Idle": 116,
+      "Move": 42,
+      "Attack": 86,
+      "Hit": 28,
+      "Victory": 104,
+      "Yield": 84
     }
   },
   "8d6dbdeebf7fdd6849927957762efcc2c87cce4641fcd767c36500af77537274": {
@@ -4276,6 +4320,17 @@
       "Hit": 20,
       "Victory": 81,
       "Yield": 63
+    }
+  },
+  "ddd1e6bfd76e16f4f462caa7afd8b982c6a56eb703f9ce9b6ada7190cdf628ec": {
+    "key": "cast/roa_nullstreet_seventh_tenant",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "c1c705b67748bcc4f15a593d87470b437ba5a7cb8b91fc0db44cbc103c256043": {
@@ -4474,6 +4529,17 @@
       "Hit": 17,
       "Victory": 65,
       "Yield": 51
+    }
+  },
+  "a65ef59c0c5573427258dec70f33e8f65a9ab3d9d2f98cc4f0fe9ef1824b52e3": {
+    "key": "cast/solenne_marrow_child_of_both_skies",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "e137b9a2aee74108a89a3a21d8170363f80489e0a324d484987f3b123da753de": {
