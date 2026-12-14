@@ -44,7 +44,10 @@ export async function publishJournal({file,e,cast}){
     const dungeon=dungeons.find(d=>d.floors.some(f=>f.region===id));
     const links=houses.map(h=>{
       const leader=leaders.get(h.id);
-      return `<a href="../../factions/${h.id}/register/#leadership"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="${e(h.mark)}"/></svg><span>${e(h.name)}<small>${e(leader.member.name)} · ${e(leader.office)}</small></span></a>`;
+      const {id:actor,name}=leader.member;
+      const foe=Object.hasOwn(opponents,actor)?actor:actor.replaceAll('_','-');
+      const duel=opponents[foe]?`<a class="duel" data-foe="${e(foe)}" href="../?opponent=${e(foe)}" aria-label="Challenge ${e(name)}">Duel →</a>`:'';
+      return `<div class="account"><a href="../../factions/${h.id}/register/#leadership"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="${e(h.mark)}"/></svg><span>${e(h.name)}<small>${e(leader.member.name)} · ${e(leader.office)}</small></span></a>${duel}</div>`;
     }).join('');
     options.push(`<option value="${e(id)}">${e(id)}</option>`);
     pages.push(`<article data-place="${e(id)}" hidden>
@@ -67,6 +70,7 @@ export async function publishJournal({file,e,cast}){
     <nav aria-label="Browse regions"><button id="prev" aria-label="Previous region">←</button>
       <select aria-label="Region" id="place">${options.join('')}</select><button id="next" aria-label="Next region">→</button>
       <button id="unseen">Next unvisited</button></nav>
+    <div id="ledger"><span id="defeated"></span><button id="rival">Next unbeaten leader</button></div>
     ${pages.join('')}
     <footer id="traveller"></footer>
     </main><script>${await asset('journal.js')}</script></body></html>`);

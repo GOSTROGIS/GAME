@@ -11,7 +11,7 @@ try{
   const page=await browser.newPage({viewport:{width:1090,height:815}});
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
-  await page.addInitScript(()=>localStorage.setItem('hollow-march:yard-growth:v1:alma_tern',
+  await page.addInitScript(()=>localStorage.getItem('hollow-march:yard-growth:v1:alma_tern')||localStorage.setItem('hollow-march:yard-growth:v1:alma_tern',
     JSON.stringify({earned:120,growth:{},mastery:{regions:['Dunmire']}})));
   await page.goto(new URL('fight/journal/?player=alma_tern&place=Dunmire&dungeon=reed-tithe',process.argv[2]).href);
   const current=page.locator('article:visible');
@@ -38,7 +38,7 @@ try{
     targets.add(foe);
     const expected=new Set(registers.filter(h=>h.region===id).map(h=>
       new URL('../../'+registerPath(h.id)+'#leadership',page.url()).href));
-    for(const link of await current.locator('.accounts a').all()){
+    for(const link of await current.locator('.account a:not(.duel)').all()){
       const href=await link.evaluate(a=>a.href);
       assert(expected.delete(href),'Unexpected or duplicate account in '+id+': '+href);
       const response=await page.request.get(href);
@@ -52,6 +52,31 @@ try{
   }
   assert.deepEqual([targets.size,leaders.size,routes.size],[22,registers.length,dungeons.length]);
   assert.deepEqual(routes,new Set(dungeons.map(d=>d.id)));
+  const foes=await page.locator('.duel').evaluateAll(links=>links.map(a=>a.dataset.foe));
+  assert.equal(new Set(foes).size,foes.length);
+  assert(foes.length>=25);
+  assert(foes.includes('vesper-cant'));
+  assert.equal(await page.locator('#defeated').textContent(),`0 / ${foes.length} leaders beaten`);
+  const seen=new Set();
+  for(const _ of foes){
+    await page.click('#rival');
+    const rival=current.locator('.duel:focus');
+    const key=await rival.getAttribute('data-foe');
+    const url=new URL(await rival.getAttribute('href'));
+    assert(opponents[key]&&!seen.has(key));
+    assert.equal(url.searchParams.get('player'),'alma_tern');
+    assert.equal(url.searchParams.get('opponent'),key);
+    assert(!url.searchParams.has('dungeon'));
+    seen.add(key);
+  }
+  await page.evaluate(foes=>localStorage.setItem('hollow-march:yard-growth:v1:alma_tern',
+    JSON.stringify({mastery:{foes:[...foes,foes[0],'unrelated']}})),foes);
+  await page.reload();
+  assert.equal(await page.locator('.duel.won').count(),foes.length);
+  assert(await page.isDisabled('#rival'));
+  assert.equal(await page.locator('#defeated').textContent(),`${foes.length} / ${foes.length} leaders beaten`);
+  await page.goto(new URL('fight/journal/?player=bell-warden',process.argv[2]).href);
+  assert.equal(await page.locator('.duel.won').count(),0);
   assert.deepEqual(errors,[]);
   console.log(`Journal passed for all ${targets.size} regions, ${leaders.size} leaders and ${routes.size} dungeons on a 350px screen.`);
 }finally{await browser.close()}

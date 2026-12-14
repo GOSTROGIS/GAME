@@ -6,7 +6,7 @@ The Hollow March is an original dark fantasy action RPG. The **Sill Yard** on Gi
 
 ## Fight in the Yard
 
-Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/GAME/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another.
+Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/GAME/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another. Choose **Next unbeaten leader** in the [field journal](https://gostrogis.github.io/GAME/fight/journal/) to find a duel. Wins in Earned mode count separately for each fighter.
 
 | Input | Action |
 | --- | --- |

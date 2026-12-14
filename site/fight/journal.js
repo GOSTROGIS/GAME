@@ -14,12 +14,32 @@
     if(visited.has(option.value))option.textContent+=' ✓';
     else unvisited.push(i);
   }
-  for(const a of document.querySelectorAll('.paths a,#back')){
+  for(const a of document.querySelectorAll('.paths a,.duel,#back')){
     const url=new URL(a.href);
     url.searchParams.set('player',id);
     if(a.id==='back'&&params.has('dungeon'))url.searchParams.set('dungeon',params.get('dungeon'));
     a.href=url;
   }
+  const wins=new Set(Array.isArray(record?.mastery?.foes)?record.mastery.foes:[]);
+  const duels=Array.from(document.querySelectorAll('.duel'));
+  const rivals=duels.filter(a=>!wins.has(a.dataset.foe));
+  for(const a of duels){
+    if(!wins.has(a.dataset.foe))continue;
+    a.classList.add('won');
+    a.textContent='✓ Rematch';
+    a.setAttribute('aria-label',a.getAttribute('aria-label').replace('Challenge','Rematch'));
+  }
+  byId('defeated').textContent=(duels.length-rivals.length)+' / '+duels.length+' leaders beaten';
+  byId('rival').disabled=!rivals.length;
+  let previous;
+  byId('rival').onclick=()=>{
+    const start=previous&&previous.closest('article')===pages[select.selectedIndex]
+      ?rivals.indexOf(previous)+1
+      :rivals.findIndex(a=>pages.indexOf(a.closest('article'))>=select.selectedIndex);
+    previous=rivals[start]??rivals[0];
+    show(pages.indexOf(previous.closest('article')));
+    previous.focus();
+  };
   byId('traveller').textContent=id.replace(/[-_]/g,' ').replace(/\b\w/g,c=>c.toUpperCase())+
     ' · Win in Earned mode to mark a region and collect its discovery bonus.';
   byId('tally').textContent=(pages.length-unvisited.length)+' / '+pages.length+' visited';

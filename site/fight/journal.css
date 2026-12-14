@@ -22,7 +22,12 @@ p{font-size:1.22rem;line-height:1.48;margin-bottom:1.15em}
 h2,.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:#d7b87c}
 .paths{margin:.5rem 0 1.4rem;flex-wrap:wrap}
 .hunt{background:#dfc89b;color:#131a1b}
-.accounts a{padding:.65rem 0;border-bottom:1px solid #43463f}
+.account,#ledger{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-bottom:1px solid #43463f}
+#ledger{margin-bottom:1.4rem;padding-bottom:.85rem;font:.88rem/1.45 system-ui;color:#c2bba6}
+#rival{font-size:.8rem}
+.accounts a{padding:.65rem 0}
+.accounts .duel{flex:none;font:500 .84rem system-ui;padding:.8rem .25rem}
+.duel.won{color:#a4ccba}
 .accounts small{display:block}
 svg{width:2.3rem;stroke:currentColor;fill:none;stroke-width:2;flex-shrink:0}
 footer{margin:2rem 0;border-top:1px solid #43463f;padding:1rem 0}
