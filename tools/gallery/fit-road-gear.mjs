@@ -58,6 +58,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  tammie_bolt:{Forearm1:[.389,.0409,.3544]},
+  innis_dove:{Head:[.0197,.3642,.4078],'Forearm-1':[-.0889,-.0701,.2432],Forearm1:[.0823,-.0897,.1564]},
   davy_ettle:{Arm1:[.1199,.2034,.2041]},
   rinna_cowl:{Head:[-.0073,.3097,.2065]},
   hilde_briar:{Head:[.0162,.2878,.3161]},

@@ -310,6 +310,18 @@ test('six fighters in forty suppers train distinct builds at equal cost',()=>{
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the waterline train distinct builds at equal cost',()=>{
+  const witnesses={"ida_swanne": "drowned_pilots", "sivert_coil": "rime_watch", "kilda_merren": "white_wells", "tammie_bolt": "tide_mothers", "innis_dove": "brine_caravan", "ulan_wroth": "glass_witnesses"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

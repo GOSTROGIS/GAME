@@ -8342,5 +8342,89 @@
       "combat": "c2834d42491330c801af601d4b234f78eea82e92939617c5d8b418d29fa893d8"
     },
     "sheetSha256": "84fccae827446a66e03095266a641e3e9b8d52cc389e5774ec94457f395e7085"
+  },
+  "register/ida_swanne": {
+    "sha256": "9d3afc45bff460b87edbe85fad1a78d6c1190f5d565befedcff7406e98ec5fe9",
+    "portrait": "site/factions/drowned_pilots/ida_swanne.png",
+    "portraitSha256": "4c5d4ca911d751f59d2722f7313834ea3ecd7c850868f7b2a6f73159259546a9",
+    "silhouette": "A gull rests above open blue hands threaded in ivory lace. A pearl net falls from a tilted hat above two damp coils of red hair.",
+    "rear": "The traveling strap runs from one shoulder to a round case. Wrack tangles in the three green hems below it.",
+    "views": {
+      "study": "3c7d6280c10138e5a08fe0a3c1f2f86cca7b41563f8f83cf85a3e27aba80c641",
+      "side": "0ac5c2ebb4ce39d7194d1c0c1d25dece58e54b998741529c673a4dc06deeab66",
+      "rear": "a3caac517992a79fdf49d275895180374630a1c256515480fb36d9e1954a1f90",
+      "combat": "3378375cb60f4f1709c0d8eb47de1ba009f9e4fe862f3ea8775941e9af084432"
+    },
+    "sheetSha256": "864cb99c543738289bd6e502643bb401c486d44842b6315603e88fbd38b7b25c"
+  },
+  "register/sivert_coil": {
+    "sha256": "249930964e5c1433d6c593fb7935dc326672cbbbe1aa9dbec2fa3d8d4788d2af",
+    "portrait": "site/factions/rime_watch/sivert_coil.png",
+    "portraitSha256": "7d80576e4e83e50495b88228f24e49aa187a2e1cca0d4e82e4bb113f00e87204",
+    "silhouette": "Chipped front tooth, red cap, oversized oilskins, tilted blue ice lantern and a split paddle. The adult sailor still carries orders under his tongue.",
+    "rear": "Five turns of the hawser over the left shoulder, a torn red streamer and the flared storm coat above striped sea wool.",
+    "views": {
+      "study": "fe1a28dc61d83342d8afc5173115b3619ab947389d6388f58adbb53bfe18fbeb",
+      "side": "d034474908ed23a82c68eb533db944d18881d0140148c3bc4288a4734feeca98",
+      "rear": "70eb50b687c931fe196bfaae9ac8d20fdf3dc15cad80dbeece788a5fdab26f4a",
+      "combat": "4114c11aac6eb8d7a499b8f1c31ada6cc9d89fbda770d5cf0243b80728fcf556"
+    },
+    "sheetSha256": "f250514cba0206905672dda7d7bf665ebfaa2427fe08ae991decd52edcfb0fbc"
+  },
+  "register/kilda_merren": {
+    "sha256": "e50df74dbfe361e5125496f3ce3719dca610324b11c040bd09ec093dae2a2596",
+    "portrait": "site/factions/white_wells/kilda_merren.png",
+    "portraitSha256": "e0ff342ec2504633df883be1dee6f0d119f159e9a389229a3d5d01e04766fd18",
+    "silhouette": "Oversized gilt spectacles above two thin braids, a red sun mantle and a belt pouch brimming with white stones. Kilda marks each lost measure with chalk beside an upright cedar staff.",
+    "rear": "A rumpled linen hood sits over the twin hems of an embroidered salt-stained cloak.",
+    "views": {
+      "study": "2ae88f582cb88d6ee5c591382ad60d94af3a441216ae67658f90a94db4f21e3e",
+      "side": "c4e6731ad7d1662e0f6a94b3c62b863c457b63f1c467c8ec70967c8ad0774793",
+      "rear": "2919f9d25832be29a89ceb28d838d2b11c8541b91bc208bad6079c9952bcb87b",
+      "combat": "d6370cd6a5a94be4923656c166ee265e69b5449de213e90a665dca432374a438"
+    },
+    "sheetSha256": "213bd0ae8e88dade9fb646892a012ba6636da65f03f856756e4146980b05a453"
+  },
+  "register/tammie_bolt": {
+    "sha256": "027deb5ba1f5b943857bc22fd50a5c4b25f728b906e9bfc53e3c836412b98c76",
+    "portrait": "site/factions/tide_mothers/tammie_bolt.png",
+    "portraitSha256": "3174dc9d199dd3c301ed58348ac76d40be047cf8ca8ae230435e9e508a968388",
+    "silhouette": "A gold boat crests the braids above red eyes. Fine rings hold the iron and a leaning stack of sheets, six damp silhouettes visible.",
+    "rear": "Sea green sleeves and knotwork surround the waterfall of pale linen.",
+    "views": {
+      "study": "568e96fb762605397b8e050f2be666c10dc949a8f5b267f7ffdbbe1a610b4032",
+      "side": "1c3ed24e0aee22ad616db7b0c93824947a4f02173c5a29d74fffc810e0f18fe5",
+      "rear": "bff0477dd188bb134023ae0b1939239efea31fdd4afbda3a70ad98c7dfaf0ae2",
+      "combat": "943980f7a793bd9a2ef53d02445f9bc4cd23abba9c3795fde062a7e45d4b5c15"
+    },
+    "sheetSha256": "acf7bbf43c70be5a01d33ced2f824ee22571f3dbf898bc9324155a91d956b201"
+  },
+  "register/innis_dove": {
+    "sha256": "0f67d37cc98bd30c75fe75662b71ca5545c9ba13c7611953b1314802fe967a39",
+    "portrait": "site/factions/brine_caravan/innis_dove.png",
+    "portraitSha256": "30301e291fe8ebd5c75a95ae77b677ae790f1bf8cae5d0dbaf812824dbdfeac8",
+    "silhouette": "A furrowed brow and bristling white moustache watch over a single bottle of spring water. Three gourds swing under his crook.",
+    "rear": "A broken rim and two splintered spokes interrupt the ring of salt on his back. The canvas mantle hangs in tatters.",
+    "views": {
+      "study": "69c3bbc8b2b92f1fba899de2e2dd7aa1178d9d788d8cbd855156cbf9870f850e",
+      "side": "8080a37f803129456ea6e270c6c0faf65f46fe8c00a4966f26927d4fda906582",
+      "rear": "50a6d0883b9de60a71ad67c2d275da4844def585451d1a6f965cf84ebbf6624b",
+      "combat": "e3959a93a447c331c8fe13358097e9a7da0727f51804b50f3980f0544e198ade"
+    },
+    "sheetSha256": "77222eff3e53216f02104c239a5b7045cabb402975e7eb560a2672d2b791dc87"
+  },
+  "register/ulan_wroth": {
+    "sha256": "9ba2b0648c3df113b4ddd76c0aa8ebac621c8c660516a5e2e5bc4ddab74653a2",
+    "portrait": "site/factions/glass_witnesses/ulan_wroth.png",
+    "portraitSha256": "a341615b9bd22811a643c305da4c7ad19829ab5c7009aa251704085f3500845c",
+    "silhouette": "The court silversmith raises a cracked hexagonal pane in long, grey-stained fingers. A bell catches in its surface. Salt crystals cover his other shoulder above a hanging scraper.",
+    "rear": "A filigree pin pierces his dark knot of curls. Leather straps cross the green doublet above three rows of eyelets, striped sleeves and loose work trousers.",
+    "views": {
+      "study": "e161c5ea6a70381e573959605fcc7d6cb2b237b95e3c196f8bd995ae043cfe1c",
+      "side": "cac3773039f3e582cdaa343bf123fbe67446ba3c65b8d9d0fa44463849e53b49",
+      "rear": "e13f7ce589af4b4f5d92e3ce768ed7d6550b99f714b31ea31b603e5459aabc9c",
+      "combat": "0153f8d298be1baeaf33c40588123b4fc4970d86e87c9bd1b7ce864a19dc0c3c"
+    },
+    "sheetSha256": "1039802a0ad541e89bbffea6c6c49cf479fdf68ff5927ab650aa821c65df3654"
   }
 }

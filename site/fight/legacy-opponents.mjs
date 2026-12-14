@@ -1382,6 +1382,43 @@ export const legacyProfiles={
     move:[64,2.820,0,2.196,'He keeps the broth level. Step past the silver eagle when his cane starts to rise.',{radius:0.571,engage:2.249,centers:[[0.277,2.249]]}],
     recovery:1.383
   },
+  ida_swanne:{
+    group:'register',catalog:'register',register:'drowned_pilots',name:'Ida Swanne',region:'Gloamharbor',
+    opponentTraining:{vigor:2,endurance:1,dexterity:3,resolve:1,focus:3},
+    move:[51,2.859,0,2.011,'Watch the gull lift from her wrist. Step across its path as it folds its wings to dive.',.519],
+    recovery:1.23
+  },
+  sivert_coil:{
+    group:'register',catalog:'register',register:'rime_watch',name:'Sivert Coil',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:3,focus:1},
+    move:[49,2.000,0,2.160,'Watch the oar behind his back. Step left when the blue lamp swings out.',.58],
+    recovery:1.23
+  },
+  kilda_merren:{
+    group:'register',catalog:'register',register:'white_wells',name:'Kilda Merren',region:'Salt Waste Frontier',
+    grazes:[[35,.14],[44,.15],[53,.18],[62,.22]],
+    opponentTraining:{endurance:2,strength:1,dexterity:2,resolve:3,focus:2},
+    move:[71,2.539,0,2.158,'Step out of the well as the five chalk lines descend.',{radius:0.497,engage:2.042}],
+    recovery:1.287
+  },
+  tammie_bolt:{
+    group:'register',catalog:'register',register:'tide_mothers',name:'Tammie Bolt',region:'Veil Coast',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:1,focus:2},
+    move:[50,1.411,0,2.212,'The iron swings as the six shadows stir.',.411],
+    recovery:1.23
+  },
+  innis_dove:{
+    group:'register',catalog:'register',register:'brine_caravan',name:'Innis Dove',region:'Salt Waste',
+    opponentTraining:{vigor:3,endurance:3,strength:2,resolve:2},
+    move:[48,2.12,0,2.055,'The gourds rattle as he lifts the stopper. Step aside before the blue light escapes.',.48],
+    recovery:1.22
+  },
+  ulan_wroth:{
+    group:'register',catalog:'register',register:'glass_witnesses',name:'Ulan Wroth',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:4,resolve:1,focus:2},
+    move:[70,2.385,0,2.259,'Step behind the scraper as the bell catches the light. The open arm gives away his turn.',{radius:0.547,engage:1.838,centers:[[0.106,1.838]]}],
+    recovery:1.497
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

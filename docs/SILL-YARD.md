@@ -4418,6 +4418,56 @@ On the fortieth evening Horace asked for a seat facing the wall. He wanted to se
 
 He keeps the broth level. Step past the silver eagle when his cane starts to rise. Contact falls on frame 64 at 24 fps.
 
+## The waterline
+
+### Ida Swanne
+
+[Strike](animation/ida-swanne.gif) · [Four views](../site/model-catalog/views/register-ida_swanne.webp) · [Face study](ida-swanne-face.jpg)
+
+Ida took off a lace glove and held out her hand for Arthur to read the old ring mark. Bessie knew the little blue hand before he did.
+
+Watch the gull lift from her wrist. Step across its path as it folds its wings to dive. Contact falls on frame 51 at 24 fps.
+
+### Sivert Coil
+
+[Strike](animation/sivert-coil.gif) · [Four views](../site/model-catalog/views/register-sivert_coil.webp) · [Face study](sivert-coil-face.jpg)
+
+Sivert had to roll the cuffs of the oilskins four times to free his hands. At the harbour office he pointed to his mouth and drew a needle in the air.
+
+Watch the oar behind his back. Step left when the blue lamp swings out. Contact falls on frame 49 at 24 fps.
+
+### Kilda Merren
+
+[Strike](animation/kilda-merren.gif) · [Four views](../site/model-catalog/views/register-kilda_merren.webp) · [Face study](kilda-merren-face.jpg)
+
+Kilda wore her mother’s spectacles to copy the morning mark onto the kitchen door. Today she had to kneel to see it.
+
+Step out of the well as the five chalk lines descend. Contacts fall on frames 35, 44, 53, 62 and 71 at 24 fps.
+
+### Tammie Bolt
+
+[Strike](animation/tammie-bolt.gif) · [Four views](../site/model-catalog/views/register-tammie_bolt.webp) · [Face study](tammie-bolt-face.jpg)
+
+Tammie stripped the bunks and laid the sheets over the rail. Downstairs, six guests stood up from breakfast at once and asked for towels.
+
+The iron swings as the six shadows stir. Contact falls on frame 50 at 24 fps.
+
+### Innis Dove
+
+[Strike](animation/innis-dove.gif) · [Four views](../site/model-catalog/views/register-innis_dove.webp) · [Face study](innis-dove-face.jpg)
+
+Innis hauled the wreck across the road before the first wagon reached the bend. While the drivers argued over the detour, he filled their water skins himself.
+
+The gourds rattle as he lifts the stopper. Step aside before the blue light escapes. Contact falls on frame 48 at 24 fps.
+
+### Ulan Wroth
+
+[Strike](animation/ulan-wroth.gif) · [Four views](../site/model-catalog/views/register-ulan_wroth.webp) · [Face study](ulan-wroth-face.jpg)
+
+Ulan left a corner of each new pane thin enough to peel with a thumbnail. A clerk came back the next morning with a roll of silver and a name written on its underside.
+
+Step behind the scraper as the bell catches the light. The open arm gives away his turn. Contact falls on frame 70 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

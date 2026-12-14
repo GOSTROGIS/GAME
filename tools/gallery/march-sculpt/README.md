@@ -2128,3 +2128,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#f
 * [Elske Fray](../../../docs/animation/elske-fray.gif) · `elskefray.py` · Contact falls on frame 50 at 24 fps.
 * [Davy Ettle](../../../docs/animation/davy-ettle.gif) · `davyettle.py` · Contact falls on frame 48 at 24 fps.
 * [Horace Gild](../../../docs/animation/horace-gild.gif) · `horacegild.py` · Contact falls on frame 64 at 24 fps.
+
+### The waterline
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-waterline). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Ida Swanne](../../../docs/animation/ida-swanne.gif) · `idaswanne.py` · Contact falls on frame 51 at 24 fps.
+* [Sivert Coil](../../../docs/animation/sivert-coil.gif) · `sivertcoil.py` · Contact falls on frame 49 at 24 fps.
+* [Kilda Merren](../../../docs/animation/kilda-merren.gif) · `kildamerren.py` · Contacts fall on frames 35, 44, 53, 62 and 71 at 24 fps.
+* [Tammie Bolt](../../../docs/animation/tammie-bolt.gif) · `tammiebolt.py` · Contact falls on frame 50 at 24 fps.
+* [Innis Dove](../../../docs/animation/innis-dove.gif) · `innisdove.py` · Contact falls on frame 48 at 24 fps.
+* [Ulan Wroth](../../../docs/animation/ulan-wroth.gif) · `ulanwroth.py` · Contact falls on frame 70 at 24 fps.

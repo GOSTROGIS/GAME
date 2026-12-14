@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['ida_swanne', {
+    house: 'drowned_pilots',
+    alt: "Ida holds out empty hands in lace gloves while a gull balances on her wrist. Her traveling case hangs at her hip.",
+  }],
+  ['sivert_coil', {
+    house: 'rime_watch',
+    alt: "Sivert Coil bares a chipped tooth under a red wool cap, with a blue ice lamp and splintered oar held against his oversized ochre oilskins.",
+  }],
+  ['kilda_merren', {
+    house: 'white_wells',
+    alt: "Kilda peers over her mother’s round spectacles, chalk in hand, between the falling water marks and her cedar rod.",
+  }],
+  ['tammie_bolt', {
+    house: 'tide_mothers',
+    alt: "Tammie Bolt of the Mothers of the Ebb wears fine gold rings and carries an ember iron as wet shadows creep across the white sheets.",
+  }],
+  ['innis_dove', {
+    house: 'brine_caravan',
+    alt: "Innis bows under a broken wagon wheel, one hand gripping a turquoise bottle and the other a crook strung with gourds.",
+  }],
+  ['ulan_wroth', {
+    house: 'glass_witnesses',
+    alt: "Ulan Wroth lifts a cracked mirror between long gray fingers. A bell hangs in the glass above his rolled leather apron and salt-dusted shoulder.",
+  }],
   ['vesta_shore', {
     house: 'grave_tithe',
     alt: "Vesta balances a roll of shrouds on one shoulder and holds a fan of unsent letters. The company cart waits in the firelight.",
