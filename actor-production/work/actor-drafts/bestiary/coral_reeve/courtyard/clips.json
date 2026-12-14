@@ -1,0 +1,20 @@
+{
+  "sha256": "5c556479ee0c78e3d320b0f4234957433cdcc63bfa4fbe24294711028ea71cc9",
+  "joint": "Reef",
+  "bones": 77,
+  "meshes": 10,
+  "animationClips": 6,
+  "sampledVertices": 32425,
+  "movedVertices": 15051,
+  "peakTravelInModelDiagonals": 0.08389400530827207,
+  "changedPixels": 5977,
+  "modelPixels": 9499,
+  "stats": {
+    "Attack": 9222,
+    "Hit": 8215,
+    "Idle": 7002,
+    "Move": 9485,
+    "Victory": 8825,
+    "Yield": 9172
+  }
+}

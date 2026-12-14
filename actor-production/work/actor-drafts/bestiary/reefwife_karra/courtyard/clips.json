@@ -1,0 +1,20 @@
+{
+  "sha256": "64d6e18717357300205660d4e7188c3abb08935b1d96316b1fa9bd55b49d15ab",
+  "joint": "Heart",
+  "bones": 35,
+  "meshes": 10,
+  "animationClips": 6,
+  "sampledVertices": 44953,
+  "movedVertices": 1101,
+  "peakTravelInModelDiagonals": 0.03189337970536294,
+  "changedPixels": 435,
+  "modelPixels": 6324,
+  "stats": {
+    "Attack": 7420,
+    "Hit": 7112,
+    "Idle": 5790,
+    "Move": 8155,
+    "Victory": 6256,
+    "Yield": 7615
+  }
+}
