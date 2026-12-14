@@ -1,0 +1,20 @@
+{
+  "sha256": "e50df74dbfe361e5125496f3ce3719dca610324b11c040bd09ec093dae2a2596",
+  "joint": "Rod",
+  "bones": 30,
+  "meshes": 22,
+  "animationClips": 6,
+  "sampledVertices": 62902,
+  "movedVertices": 1632,
+  "peakTravelInModelDiagonals": 0.0033270736409593228,
+  "changedPixels": 40,
+  "modelPixels": 4145,
+  "stats": {
+    "Attack": 4078,
+    "Hit": 3696,
+    "Idle": 2655,
+    "Move": 3807,
+    "Victory": 2826,
+    "Yield": 3876
+  }
+}
