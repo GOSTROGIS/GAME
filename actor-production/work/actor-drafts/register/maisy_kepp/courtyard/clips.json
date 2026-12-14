@@ -1,0 +1,20 @@
+{
+  "sha256": "c97162530ba4a0d071fbbba448fe4857178c3e1f566b6651401726858bcc4b4e",
+  "joint": "Linen",
+  "bones": 40,
+  "meshes": 23,
+  "animationClips": 6,
+  "sampledVertices": 67757,
+  "movedVertices": 16421,
+  "peakTravelInModelDiagonals": 0.05183018934291445,
+  "changedPixels": 2449,
+  "modelPixels": 7022,
+  "stats": {
+    "Attack": 8500,
+    "Hit": 7112,
+    "Idle": 6008,
+    "Move": 7734,
+    "Victory": 6507,
+    "Yield": 7638
+  }
+}
