@@ -49129,6 +49129,186 @@
     "work/actor-drafts/cast/orra_rain_in_ribs/courtyard/submission.json": {
       "bytes": 1040,
       "sha256": "c1008714f825decee60c5916ec0bc582343fa22d077fcdbbe8769365950a840a"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/model.glb": {
+      "bytes": 10803900,
+      "sha256": "739cfdf1a908d726471a541f9e30b3c81069d074a956f73225cab2612e0845eb"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/review.json": {
+      "bytes": 518,
+      "sha256": "baafac3ba84b65dc83ca20fe3a7113b3e5522803b7e7ba7c47872fc0eeae2312"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/webgl.json": {
+      "bytes": 440,
+      "sha256": "809031a19c839fcdc5ae6dbd358acde3d38e9544b05787f6677d93aea28b7597"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/clips.json": {
+      "bytes": 440,
+      "sha256": "91a792bb7450233a5b8216d096f3d04dd6e791a226f7a71b09694c61886ffbf1"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/front.webp": {
+      "bytes": 54104,
+      "sha256": "456ae756b9914198eff7983c31d7e7a9e88e1946e62e3a380d70f3e1d2cf46cd"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/side.webp": {
+      "bytes": 42624,
+      "sha256": "89f660f00580743dc2e9002f2ebe1a48d3bf04038e65f999d1d10ef02a726b75"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/rear.webp": {
+      "bytes": 45824,
+      "sha256": "26a710a837acb8ee489dd03774dd63bf21185b0d7f1d5bd88d295bd1689a120f"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/combat.webp": {
+      "bytes": 48752,
+      "sha256": "1dd37f375082b27b0f2de1b844b97f402fe24c9b2fed5d37b14b4650e0630ac7"
+    },
+    "work/actor-drafts/cast/della_quorum_unseated_cost/courtyard/submission.json": {
+      "bytes": 982,
+      "sha256": "8aa17014e470787da405856e889981847905030d8abbe782fa644046b93970ed"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/model.glb": {
+      "bytes": 14020772,
+      "sha256": "f306e11365a91e58fa45ebe0f916abbab11e46306aa4d5c94d9c44aaae7bd8d9"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/review.json": {
+      "bytes": 562,
+      "sha256": "d12cfe64df3508c45d5d9597007e1d5628714818b4e44572e7c9c13ead329bcb"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/webgl.json": {
+      "bytes": 442,
+      "sha256": "31795bd1548b9811235c41f8712ebde29e553ff22e1ee537d4d9dbe3e9355cfb"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/clips.json": {
+      "bytes": 446,
+      "sha256": "bf67eda0edb8638fa60efc5c8c0a78914e73d0621a7dbf1fb05d59b67d06d5f8"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/front.webp": {
+      "bytes": 108272,
+      "sha256": "7596930de8efc57a04ec480e427e694c50e8905db429444d0f9c408aebe896b6"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/side.webp": {
+      "bytes": 92760,
+      "sha256": "487e12abba5b527ed8273e1dc394bdf6579367332d611b51b781a895cd3b2303"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/rear.webp": {
+      "bytes": 101468,
+      "sha256": "c3379cbe7cc729022069c182ec458d2bd13fb892fcbccb7c937c429e70449f23"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/combat.webp": {
+      "bytes": 107818,
+      "sha256": "4ed26ecfd624df0e35857e4344cfd42fd0dcfe61d11b5c777c03d02a62f002ec"
+    },
+    "work/actor-drafts/cast/subcanon_liora_seventh_apology/courtyard/submission.json": {
+      "bytes": 1022,
+      "sha256": "ca1ded7d1abe38db59599322d9ce5e16f83a2b4e4ec16dc1d593cc0f811e79bc"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/model.glb": {
+      "bytes": 11495268,
+      "sha256": "57ebbdf1a391a9e6e822993e515c5a9daaeca5e44b9346533351a9dc9eac7e10"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/review.json": {
+      "bytes": 570,
+      "sha256": "3027c1dc7ca45e927dff9e1c91ad9bf0b205178dc03526277462c77cf63efbed"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/webgl.json": {
+      "bytes": 441,
+      "sha256": "08836e7297ec1fbfbbf93e3a8553f87045bfd9421a85e37503978abd977754e1"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/clips.json": {
+      "bytes": 444,
+      "sha256": "9c5a927ca1afd4efd65000202e16a02e8f3285304acb1d1f7a9177d9d4309985"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/front.webp": {
+      "bytes": 61816,
+      "sha256": "5b21da49a3df43b95c638f07bd54c6941fa4f334654bcbc289565261c7c2f565"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/side.webp": {
+      "bytes": 42980,
+      "sha256": "bfcab05449d35ae74c52d0b13a452bce1196a879cd5bcc237474a834afffa068"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/rear.webp": {
+      "bytes": 52106,
+      "sha256": "1ff6d394babaed5b68956aa907f2e9422721771ee0b018b243b9c2a493857be2"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/combat.webp": {
+      "bytes": 55208,
+      "sha256": "c14463e51a730256164830dfb77f900e6f2f6d7ca0f3f1910f6dfb62e017ac4b"
+    },
+    "work/actor-drafts/cast/tesse_amble_shadow_midwife/courtyard/submission.json": {
+      "bytes": 1034,
+      "sha256": "56be6b4b7e119783404408d5c29fe34e718579aadfeb5ae3ca15360c83c5c803"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/model.glb": {
+      "bytes": 10907528,
+      "sha256": "bf31104fe59201a82b17686d495bec115fe3dc23763f29e8c9ebe882707599b4"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/review.json": {
+      "bytes": 516,
+      "sha256": "1a098d569e24852fc519f40a5c0dd6352c824fca33aeabdbe97253820dde6707"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/webgl.json": {
+      "bytes": 442,
+      "sha256": "253f51d4e243f2c0ea0e3848bd0d8befbf679d6b9ae9001dc80399992cdc008e"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/clips.json": {
+      "bytes": 440,
+      "sha256": "956ad3d0b93f4820233917022b481def8dfcae8a33c48dc8087cfb23abec468d"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/front.webp": {
+      "bytes": 78478,
+      "sha256": "051bb55d7be2f8bc6970c8a2f673ae7ae59f7333a6a85a0b870c6f8bbd93321e"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/side.webp": {
+      "bytes": 70484,
+      "sha256": "be2f1103bed3aef3bcaf5e87a6755a0f09f473d8a5c716347b242037a55c2051"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/rear.webp": {
+      "bytes": 75562,
+      "sha256": "ceaae48fb4dc800ccf2d85cfe5f76223fbab97f16f792a235a7cc6b05d285350"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/combat.webp": {
+      "bytes": 79624,
+      "sha256": "7e9a755d977cf510c734200b20f3a85f32b9c92e858b8cc9e560a3f8fa23d347"
+    },
+    "work/actor-drafts/cast/arden_pike_orchard_sexton/courtyard/submission.json": {
+      "bytes": 981,
+      "sha256": "c99fa019069860e6e94e9ddb3cce5030c74edab5b591a4b2161f7b01af00e94e"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/model.glb": {
+      "bytes": 12453632,
+      "sha256": "9fd7f271492be0bba14ebe063583f244bb36db4ed13118858e965aadc4523d12"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/review.json": {
+      "bytes": 531,
+      "sha256": "a126909a2c370cebc15c1b71fa5f5eb62d48b0e17955a70faee7eb77fa60f8e3"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/webgl.json": {
+      "bytes": 441,
+      "sha256": "4b3c3d8dd47b9aa015c8c96257dee4a90373bbe58d8934e61625928f5f8a2d4b"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/clips.json": {
+      "bytes": 442,
+      "sha256": "8d4155196068bccf5880cf1cd12ad1a2ff0d9cbaca59c9c07e59d906e66c8dfb"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/front.webp": {
+      "bytes": 85112,
+      "sha256": "07f05ddb2cc7e6e353d7c1996dff75b6fa0a3a1788f58fda45dd79710603008f"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/side.webp": {
+      "bytes": 64176,
+      "sha256": "4039aac0ceac7ff847a167e99ff71cb801366a0699dffa877a680f88ba237515"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/rear.webp": {
+      "bytes": 67330,
+      "sha256": "0e4cf5107d5abddc4ea407d388e525b524de5d3456ae1d6f2414eeca26b81f9a"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/combat.webp": {
+      "bytes": 83462,
+      "sha256": "2806cfbe8746df71848ba2f769976136ec2bb515ec60841e1314d774e5dab90b"
+    },
+    "work/actor-drafts/cast/cail_orren_executor_face_without_body/courtyard/submission.json": {
+      "bytes": 984,
+      "sha256": "fad78da9632daeeb7c9ba3af285d8943d8aa0e76f3913f3fdf7eb7da9183c80a"
     }
   }
 }
