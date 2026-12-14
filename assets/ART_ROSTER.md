@@ -64,3 +64,12 @@ Both portraits are original 1024 × 1536 PNGs generated with OpenAI image genera
 
 - [Dravik Soot](../site/factions/brass_ward/dravik_soot.png) stands among the Cinderward furnaces. Keep the smaller cracked turquoise lens on the viewer’s left, the orange lens on the right, the patched scalp, strapped jaw, chest grate, wrench and mismatched piston fist. Use a worn oil surface and amber furnace light. SHA-256 `7025d4eef70da61076e55a206bf2cb489f01c0e4c696d566a06b745f5c20900d`.
 - [Nyx Vey](../site/factions/black_signal/nyx_vey.png) conducts from the salt plain beneath a ruined cathedral. Preserve the split visor and exposed teeth, the thirteen spiked nerve vanes, the dark rib plates and the divided light blade. Keep cyan and fuchsia distinct against the grey ash. SHA-256 `fbc6654d03301fd7d650e615774f6e3bdaa2a6771215d128da86a7912fcdd699`.
+
+## Witnesses of the stolen discharge roll
+
+Original portraits generated with OpenAI image generation from the project’s Blender studies. The figures and their motion are authored separately in Blender. Preserve the following details in the painted register.
+
+- [Mirla Seton](../site/factions/ash_porters/mirla_seton.png) — Mirla shoulders an ash pannier at the burning gate. Her padded red shoulder and high twists stand out against the soot. SHA-256 `3c5aa2dcdd3bc0a08ce1530d8554414bd5faf2d781ce729d5fcf0a5e66418128`.
+- [Stellan Kay](../site/factions/glass_witnesses/stellan_kay.png) — Three cracked mirrors frame Stellan on the salt flats. Silver stitches mark his brow above a teal stole embroidered with gold eyes. SHA-256 `0354db19687fb0810d37ba9b4e30376b5b1f282d853cade7a830bb56ca114509`.
+- [Luthra Sift](../site/factions/cinder_vigil/luthra_sift.png) — Luthra draws a glowing thread between a bronze hoop and bobbin. A soot ring marks her forehead above a quilt of wedding stars. SHA-256 `14730cf3776598215ea059d06df329a2c2ed7d84372058f16b97376189e5ef13`.
+- [Ursella Finch](../site/factions/pale_assize/ursella_finch.png) — Ursella weighs a mouse against a wax paw seal as she holds a bitten loaf. Gold wheat rises from her black court cap. SHA-256 `ba4b7640d904a964c51f1ffc898084aee3365e2d2cf58e108ebd62d68077fecd`.

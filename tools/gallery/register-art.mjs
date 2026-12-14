@@ -1,5 +1,21 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['mirla_seton', {
+    house: 'ash_porters',
+    alt: 'Mirla shoulders an ash pannier at the burning gate. Her padded red shoulder and high twists stand out against the soot.',
+  }],
+  ['stellan_kay', {
+    house: 'glass_witnesses',
+    alt: 'Three cracked mirrors frame Stellan on the salt flats. Silver stitches mark his brow above a teal stole embroidered with gold eyes.',
+  }],
+  ['luthra_sift', {
+    house: 'cinder_vigil',
+    alt: 'Luthra draws a glowing thread between a bronze hoop and bobbin. A soot ring marks her forehead above a quilt of wedding stars.',
+  }],
+  ['ursella_finch', {
+    house: 'pale_assize',
+    alt: 'Ursella weighs a mouse against a wax paw seal as she holds a bitten loaf. Gold wheat rises from her black court cap.',
+  }],
   ['dravik_soot', {
     house: 'brass_ward',
     alt: 'A cracked turquoise goggle and an amber one sit above Dravik’s wire-bound jaw. A furnace glows between his enormous wrench and piston hand.',

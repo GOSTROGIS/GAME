@@ -40,12 +40,12 @@ The [faction registers](../packages/content/src/faction-registers.json) add 1,62
 
 The Saints and the Pit each have 20 principals, 34 attendants and 20 separate beasts. Follow each demon’s `saintId` and the corresponding Saint’s keeper relationship to find the two opposing beasts. The Court of Hide and Horn has 54 upright beastfolk. Their anatomy should guide the faces, equipment and gait. Give them the same growth potential as other humanoids.
 
-The registers record stories and appearance directions. The [concept ledger](../tools/gallery/register-art.mjs) lists 52 new members and 20 infernal beasts with paintings. Of those, 72 have four reviewed Blender views, six animations and playable Yard encounters. Each illustrated register entry links to the original painting. Add its fight and model links only after the reviewed export is indexed.
+The registers record stories and appearance directions. The [concept ledger](../tools/gallery/register-art.mjs) lists 56 new members and 20 infernal beasts with paintings. Of those, 72 have four reviewed Blender views, six animations and playable Yard encounters. Each illustrated register entry links to the original painting. Add its fight and model links only after the reviewed export is indexed.
 
 ## Reconcile the whole roster
 
 From the GAME root, run `node tools/assets/audit-yard.mjs` for totals or `node tools/assets/audit-yard.mjs --csv > yard-coverage.csv` for the actor queue. Count the three bundled fighters once. An indexed fighter must match the catalog digest and have six clip lengths and a Yard entry. A catalog record alone says nothing about animation quality.
 
-The Yard now has 417 of 2,266 actors playable. That includes 254 humanoids with three disciplines and 163 creatures with one or two. Another 281 have catalog models awaiting Yard work. All illustrated actors now have models. The remaining 1,568 actors need portraits and sculpts. Continue with the existing sculpt audits and the register art briefs. Inspect every candidate before promotion.
+The Yard now has 417 of 2,266 actors playable. That includes 254 humanoids with three disciplines and 163 creatures with one or two. Another 281 have catalog models awaiting Yard work. Four illustrated leaders await model promotion. The remaining 1,564 actors need portraits and sculpts. Continue with the existing sculpt audits and the register art briefs. Inspect every candidate before promotion.
 
 Set `PRODUCTION` to the directory containing `work/actor-drafts` to inspect available off-roster GLBs. The audit checks size and SHA before reading actions. A sparse checkout can report zero verified drafts, which leaves their animation status unknown. To verify armour bindings separately, run `node tools/gallery/check-armour.mjs ../GAME-production/actor-production` with the production rigs present.
