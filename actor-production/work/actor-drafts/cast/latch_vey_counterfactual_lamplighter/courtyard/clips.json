@@ -1,0 +1,20 @@
+{
+  "sha256": "4e2bf0595cc98de7e1eb7f03a330fc781b871cf4c20b63b5df19c11d4c2febdc",
+  "joint": "Lantern-1",
+  "bones": 37,
+  "meshes": 23,
+  "animationClips": 6,
+  "sampledVertices": 67715,
+  "movedVertices": 4113,
+  "peakTravelInModelDiagonals": 0.012868190600811916,
+  "changedPixels": 220,
+  "modelPixels": 8101,
+  "stats": {
+    "Attack": 8596,
+    "Hit": 8471,
+    "Idle": 6664,
+    "Move": 9610,
+    "Victory": 8691,
+    "Yield": 9546
+  }
+}

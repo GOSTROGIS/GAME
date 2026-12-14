@@ -1,0 +1,20 @@
+{
+  "sha256": "4411e69bb46caa1d8bc36416cba56e6cfc35426f9d1aad601793277c34c538be",
+  "joint": "Wreath",
+  "bones": 32,
+  "meshes": 27,
+  "animationClips": 6,
+  "sampledVertices": 80025,
+  "movedVertices": 8752,
+  "peakTravelInModelDiagonals": 0.046873055214356495,
+  "changedPixels": 869,
+  "modelPixels": 8482,
+  "stats": {
+    "Attack": 9395,
+    "Hit": 9491,
+    "Idle": 7043,
+    "Move": 10134,
+    "Victory": 7697,
+    "Yield": 8728
+  }
+}
