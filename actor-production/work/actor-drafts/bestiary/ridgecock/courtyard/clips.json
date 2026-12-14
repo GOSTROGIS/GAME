@@ -1,0 +1,20 @@
+{
+  "sha256": "725f57db9a66a75e635da3274ccc0285c49a7ec268be6b3c2117b488cd9aeb80",
+  "joint": "Vane",
+  "bones": 17,
+  "meshes": 6,
+  "animationClips": 6,
+  "sampledVertices": 21188,
+  "movedVertices": 154,
+  "peakTravelInModelDiagonals": 0.06507386410569402,
+  "changedPixels": 205,
+  "modelPixels": 5301,
+  "stats": {
+    "Attack": 6379,
+    "Hit": 5777,
+    "Idle": 4324,
+    "Move": 5289,
+    "Victory": 5919,
+    "Yield": 5790
+  }
+}
