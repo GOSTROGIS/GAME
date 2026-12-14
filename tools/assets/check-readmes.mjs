@@ -13,8 +13,15 @@ for (const path of paths) {
   for (let dir = posix.dirname(path); dir !== '.'; dir = posix.dirname(dir)) destinations.add(dir);
 }
 const { scripts } = JSON.parse(readFileSync('package.json', 'utf8'));
+const workspaces = new Map();
+for (const path of paths) {
+  if (!/^(apps|packages)\/[^/]+\/package\.json$/.test(path)) continue;
+  const manifest = JSON.parse(readFileSync(path, 'utf8'));
+  workspaces.set(manifest.name, manifest.scripts ?? {});
+}
+const { actors } = JSON.parse(readFileSync('site/model-catalog/catalog.json', 'utf8'));
 const guides = [...paths].filter(file => /^readme(?:[. ]|$)/i.test(posix.basename(file)));
-let relative = 0, commands = 0, routes = 0;
+let relative = 0, commands = 0, routes = 0, entries = 0;
 const errors = [];
 for (const file of guides) {
   const lines = readFileSync(file, 'utf8').split(/\r?\n/);
@@ -24,7 +31,18 @@ for (const file of guides) {
       if (!Object.hasOwn(scripts, command)) report('Unknown root script ' + command);
       commands++;
     }
+    for (const [, workspace, command] of line.matchAll(/\bpnpm --filter ([@\w./-]+) (?:run )?([\w:-]+)/g)) {
+      if (!workspaces.has(workspace)) report('Unknown workspace ' + workspace);
+      else if (!Object.hasOwn(workspaces.get(workspace), command)) report('Unknown script ' + workspace + ' ' + command);
+      commands++;
+    }
     for (const [, href] of line.matchAll(/\]\(([^)\s]+)\)/g)) {
+      if (href.startsWith('https://gostrogis.github.io/GAME/models/?')) {
+        for (const entry of new URL(href).searchParams.getAll('entry')) {
+          if (!Object.hasOwn(actors, entry)) report('Unknown catalog entry ' + entry);
+          entries++;
+        }
+      }
       if (href.startsWith('https://gostrogis.github.io/GAME/fight/?')) {
         for (const [key, value] of new URL(href).searchParams) {
           if (key === 'dungeon' && !dungeons.some(route => route.id === value)) report('Unknown route ' + value);
@@ -40,4 +58,4 @@ for (const file of guides) {
   }
 }
 if (errors.length) throw Error(errors.join('\n'));
-console.log('Verified', guides.length, 'READMEs,', relative, 'local links,', commands, 'workspace script references and', routes, 'Yard links.');
+console.log('Verified', guides.length, 'READMEs,', relative, 'local links,', commands, 'workspace script references,', routes, 'Yard links and', entries, 'catalog entries.');
