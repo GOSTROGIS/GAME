@@ -6796,6 +6796,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "grave_cap":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.118, (0, -0.055, 1.21), 2.91),
+                    (1.454, 0.047, (0, 0.0, 1.21), 2.91),
+                    (3.14, 0.037, (0, -0.055, 1.21), 2.91),
+                    (0.67, 0.191, (0, -0.055, 1.21), 2.91),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "nerve_gardener":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.043, 1.113), 2.639),
+                    (1.387, 0.166, (0, -0.043, 1.113), 2.639),
+                    (3.14, 0.037, (0, -0.043, 1.113), 2.639),
+                    (0.563, 0.177, (0, -0.043, 1.113), 2.639),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "communion_walker":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.248, 0.112, (0, -0.046, 1.661), 3.936),
+                    (1.457, 0.064, (0, -0.046, 1.661), 3.936),
+                    (3.14, 0.037, (0, -0.046, 1.661), 3.936),
+                    (-0.617, 0.141, (0, -0.046, 1.661), 3.936),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "orchard_below":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.116, (0, 0, 1.394), 4.153),
+                    (1.571, 0.218, (0, 0, 1.394), 4.153),
+                    (3.14, 0.211, (0, 0, 1.394), 4.153),
+                    (0.764, 0.393, (0, 0, 1.394), 4.153),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "hawser_hand":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, 0.312, 0.509))
+        c.data.ortho_scale = 3.647
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.998 if name == "combat" else 0.596))
+            * 3
+        )
+    if path.name == "hinge_widow":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.428, 0.157, (0, -0.036, 1.271), 3.572),
+                    (1.384, 0.158, (0, -0.036, 1.271), 3.572),
+                    (3.481, 0.197, (0, -0.036, 1.271), 3.572),
+                    (0.562, 0.332, (0, -0.036, 1.271), 3.572),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

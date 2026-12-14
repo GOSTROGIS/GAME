@@ -2976,6 +2976,56 @@ The Penitent carried one share east across the salt and opened it at the end of 
 
 Watch the purple collar. Leave the straight shadow of the taper as the shoulders draw back. Contact falls on frame 58 at 24 fps.
 
+## A guest from below
+
+### Grave Cap
+
+[Strike](animation/grave-cap.gif) · [Four views](../site/model-catalog/views/bestiary-grave_cap.webp) · [Face study](grave-cap-face.jpg)
+
+In the first row of graves, a cap of earth rose a finger’s breadth. Something beneath it had begun to breathe.
+
+The upside-down face blinks. Step to one side as the roots spring free of the soil. Contact falls on frame 52 at 24 fps.
+
+### Nerve Gardener
+
+[Strike](animation/nerve-gardener.gif) · [Four views](../site/model-catalog/views/bestiary-nerve_gardener.webp) · [Face study](nerve-gardener-face.jpg)
+
+The Gardener felt for the thinnest root under the path and gave it a pluck. A whole row of mouths opened.
+
+Roots reach for each other. Cross the gap before the graft closes. Contact falls on frame 49 at 24 fps.
+
+### Communion Walker
+
+[Strike](animation/communion-walker.gif) · [Four views](../site/model-catalog/views/bestiary-communion_walker.webp) · [Face study](communion-walker-face.jpg)
+
+Eight voices took a single step. Loose soil fell from their shoulders with every note they sang.
+
+Sidestep the new root when the lead face looks down. Contact falls on frame 49 at 24 fps.
+
+### The Orchard Below
+
+[Strike](animation/orchard-below.gif) · [Four views](../site/model-catalog/views/bestiary-orchard_below.webp) · [Face study](orchard-below-face.jpg)
+
+Far below the path a second orchard leaned toward the sound. Its roots had grown around the foundations of a town.
+
+When the slabs rise, watch the three root grafts. Contact falls on frame 50 at 24 fps.
+
+### Hawser Hand
+
+[Strike](animation/hawser-hand.gif) · [Four views](../site/model-catalog/views/bestiary-hawser_hand.webp) · [Face study](hawser-hand-face.jpg)
+
+A harbor hand hauled on a cable that ran under the quay. Twigs and leaves broke the surface first.
+
+The rope wrist lifts toward a shadow. Change sides before the fingers brace to pull. Contact falls on frame 48 at 24 fps.
+
+### Hinge Widow
+
+[Strike](animation/hinge-widow.gif) · [Four views](../site/model-catalog/views/bestiary-hinge_widow.webp) · [Face study](hinge-widow-face.jpg)
+
+The last thing to come up was a cottage door. A widow tucked the frame under one claw and walked home with it.
+
+Pass behind the rear arch when the braces lower and the seven keys drop. Contact falls on frame 57 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

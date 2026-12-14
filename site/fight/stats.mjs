@@ -47,7 +47,7 @@ const fieldForms = {
   // Webbed feet and a flexible spine favour turns over heavy impacts.
   amphibian:'moonless_netling brackish_mimic',
   crawler:'ledger_crawler sheet_orderly drawerling keel_crawler command_leech',
-  colony:'the_borrowed_saint parish_that_walks crypt_assembler communion_walker orchard_below',
+  colony:'the_borrowed_saint parish_that_walks crypt_assembler grave_cap communion_walker orchard_below',
   creeper:'root_fingerling hawser_hand sleeve_crawler',
   wraith:'needle_pilgrim captain_under_keel upstream_widow culvert_bishop keeper_beneath_grate direction_eater gutter_double urn_whisper choirmaster_without_lungs breathless_note interval_thief aisle_floater puddle_face river_remembers_backward exhale_rag',
   relic:'ninth_breath_collector bog_charm_tender wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',

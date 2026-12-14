@@ -58,6 +58,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Anchor under the loose tuft of lichen, on the ash rib.
+  nerve_gardener:{Arm1:[.3423,.3474,-.0833]},
   // Pin the sleeve into the leather beside the cinder lining.
   hollow_smelter:{Forearm1:[.139,-.1041,.4823]},
   // Fasten the handle at the crown of the weave, above both drawstrings.

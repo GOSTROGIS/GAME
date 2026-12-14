@@ -538,6 +538,17 @@
       "Yield": 84
     }
   },
+  "3f6d06d1fc52200855ef94218f3a68c5b1df9bc448e8edd153c497be1edc398b": {
+    "key": "bestiary/communion_walker",
+    "frames": {
+      "Idle": 134,
+      "Move": 62,
+      "Attack": 98,
+      "Hit": 33,
+      "Victory": 127,
+      "Yield": 96
+    }
+  },
   "d06cdc2ed028c8ae834754732deaabdfb2c52e8c162ecc3d34bcb493a16f383a": {
     "key": "bestiary/compass_slug",
     "frames": {
@@ -1066,6 +1077,17 @@
       "Yield": 54
     }
   },
+  "eda4c9cc2186fe976e0031b7ea1557875dd61c77fc84761743ccd3775d480483": {
+    "key": "bestiary/grave_cap",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "1035a402fc96e9e5cfd2fb7188b7d546e77f69dacb3330ee779263bf7b37f9dd": {
     "key": "bestiary/gravel_fan_moth",
     "frames": {
@@ -1088,6 +1110,17 @@
       "Yield": 76
     }
   },
+  "1154406d4d585a9e2deb32f27ee493904a33eec52ada187c68861333ea032716": {
+    "key": "bestiary/hawser_hand",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e": {
     "key": "bestiary/hearth_draft",
     "frames": {
@@ -1108,6 +1141,17 @@
       "Hit": 24,
       "Victory": 86,
       "Yield": 68
+    }
+  },
+  "11e9d60c9e2250d1f7d3e9204266587abad2c50c5cd1c882b84ba7c6aa7aa4d5": {
+    "key": "bestiary/hinge_widow",
+    "frames": {
+      "Idle": 137,
+      "Move": 38,
+      "Attack": 106,
+      "Hit": 31,
+      "Victory": 138,
+      "Yield": 109
     }
   },
   "e860c6ae563ac811ff75221018deaae02d9e1ab6cde6cda9ffc60cef194b518c": {
@@ -1616,6 +1660,17 @@
       "Yield": 76
     }
   },
+  "7adb098b16b07c194df4443d7e7e317400d153833eed4c6150a250f130dc9bda": {
+    "key": "bestiary/nerve_gardener",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "4cc38f42aaac5091f18a6c26d28278adbe6def3540abc3ef91ec262a40dd1ed7": {
     "key": "bestiary/night_physician",
     "frames": {
@@ -1658,6 +1713,17 @@
       "Hit": 22,
       "Victory": 84,
       "Yield": 64
+    }
+  },
+  "6d43bba434881dde9b36e57ec0461f3fd63bea3d6406948d594e051dc186a51a": {
+    "key": "bestiary/orchard_below",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9": {

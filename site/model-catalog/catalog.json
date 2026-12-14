@@ -1,5 +1,5 @@
 {
-  "revision": "d9230757087c8ffa8743f94ff789a2b7bfc966aa",
+  "revision": "02db1a9627c1e713b4f12dab210514bbf0370f30",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -3203,36 +3203,36 @@
       }
     },
     "bestiary/grave_cap": {
-      "model": "work/actor-drafts/bestiary/grave_cap/grave-cap-authored.glb",
-      "sha256": "c77003d890201310df6e6501a78b4279c6d1c8dbb67b230d82e5e7da99082dcd",
-      "bytes": 3645272,
+      "model": "work/actor-drafts/bestiary/grave_cap/courtyard/model.glb",
+      "sha256": "eda4c9cc2186fe976e0031b7ea1557875dd61c77fc84761743ccd3775d480483",
+      "bytes": 4788144,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796969246,
-        "commit": "3a4bf66d0cde84d5c127c958d6f80d42f5a80ede"
+        "commit": "02db1a9627c1e713b4f12dab210514bbf0370f30",
+        "timestamp": 1797227000
       }
     },
     "bestiary/nerve_gardener": {
-      "model": "work/actor-drafts/bestiary/nerve_gardener/nerve-gardener-authored.glb",
-      "sha256": "4799159f808ecb2edbae462e2280ed2d2d6d3e6814b545b2a0daac46fbbc7d4f",
-      "bytes": 8848128,
+      "model": "work/actor-drafts/bestiary/nerve_gardener/courtyard/model.glb",
+      "sha256": "7adb098b16b07c194df4443d7e7e317400d153833eed4c6150a250f130dc9bda",
+      "bytes": 10038284,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796953978,
-        "commit": "107fcf661c5e522e561f4565b1d86529fe452dfc"
+        "commit": "02db1a9627c1e713b4f12dab210514bbf0370f30",
+        "timestamp": 1797227000
       }
     },
     "bestiary/communion_walker": {
-      "model": "work/actor-drafts/bestiary/communion_walker/communion-walker-authored.glb",
-      "sha256": "a83079b202120c6e127845eec028600a9e4f8c684334d46d58b36ec51a7dab43",
-      "bytes": 19103264,
+      "model": "work/actor-drafts/bestiary/communion_walker/courtyard/model.glb",
+      "sha256": "3f6d06d1fc52200855ef94218f3a68c5b1df9bc448e8edd153c497be1edc398b",
+      "bytes": 6807124,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796970346,
-        "commit": "9e27c0b69d21d6b643c48e2edd6400f64ecb59d8"
+        "commit": "02db1a9627c1e713b4f12dab210514bbf0370f30",
+        "timestamp": 1797227000
       }
     },
     "bestiary/pallid_sexton": {
@@ -3247,25 +3247,25 @@
       }
     },
     "bestiary/orchard_below": {
-      "model": "work/actor-drafts/bestiary/orchard_below/orchard-below-authored.glb",
-      "sha256": "af4f982c68b7a30029c61932ce7952b0db9892de44dad119eb110e4c033522b6",
-      "bytes": 16062512,
+      "model": "work/actor-drafts/bestiary/orchard_below/courtyard/model.glb",
+      "sha256": "6d43bba434881dde9b36e57ec0461f3fd63bea3d6406948d594e051dc186a51a",
+      "bytes": 6883076,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796970346,
-        "commit": "9e27c0b69d21d6b643c48e2edd6400f64ecb59d8"
+        "commit": "02db1a9627c1e713b4f12dab210514bbf0370f30",
+        "timestamp": 1797227000
       }
     },
     "bestiary/hawser_hand": {
-      "model": "work/actor-drafts/bestiary/hawser_hand/hawser-hand-authored.glb",
-      "sha256": "12dbd46a42d5f58efe84951471c2c1ab12c9bc5bfe38b7c0f75be33d7713923a",
-      "bytes": 3694452,
+      "model": "work/actor-drafts/bestiary/hawser_hand/courtyard/model.glb",
+      "sha256": "1154406d4d585a9e2deb32f27ee493904a33eec52ada187c68861333ea032716",
+      "bytes": 6821900,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "commit": "02db1a9627c1e713b4f12dab210514bbf0370f30",
+        "timestamp": 1797227000
       }
     },
     "bestiary/buoy_corpse": {
@@ -3335,14 +3335,14 @@
       }
     },
     "bestiary/hinge_widow": {
-      "model": "work/actor-drafts/bestiary/hinge_widow/hinge-widow-authored.glb",
-      "sha256": "4fbfb6edd064cf42d3710119116bb12da7c39d290ee428de9e906eee56a1d438",
-      "bytes": 4614268,
+      "model": "work/actor-drafts/bestiary/hinge_widow/courtyard/model.glb",
+      "sha256": "11e9d60c9e2250d1f7d3e9204266587abad2c50c5cd1c882b84ba7c6aa7aa4d5",
+      "bytes": 5701724,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796976593,
-        "commit": "2ce5d5f12d0cb07b80251fefca0a9eeeeda53ed2"
+        "commit": "02db1a9627c1e713b4f12dab210514bbf0370f30",
+        "timestamp": 1797227000
       }
     },
     "bestiary/tallow_kid": {

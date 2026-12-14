@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "hinge_widow": (137, 38, 106, 31, 138, 109),
+    "hawser_hand": (120, 46, 88, 28, 112, 96),
+    "orchard_below": (116, 48, 94, 26, 112, 76),
+    "communion_walker": (134, 62, 98, 33, 127, 96),
+    "nerve_gardener": (132, 54, 97, 28, 114, 91),
+    "grave_cap": (114, 46, 100, 30, 116, 84),
     "eastmost_penitent": (146, 48, 112, 38, 127, 119),
     "lung_tax_office": (120, 46, 88, 28, 112, 96),
     "ninth_breath_collector": (116, 48, 94, 26, 112, 76),
@@ -669,6 +675,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "hinge_widow",
+    "hawser_hand",
+    "communion_walker",
+    "nerve_gardener",
+    "grave_cap",
     "eastmost_penitent",
     "lung_tax_office",
     "hollow_smelter",
@@ -1262,6 +1273,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "orchard_below",
     "ninth_breath_collector",
     "river_remembers_backward",
     "needle_pilgrim",
@@ -1671,6 +1683,7 @@ def sample(frame):
             "basin_skate",
             "needle_pilgrim",
             "resonance_beadle",
+            "orchard_below",
             "ninth_breath_collector",
             "foghorn_wailer",
             "mildew_lantern",
@@ -1801,6 +1814,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
             assert low > 0.001, (name, frame, low)
+        elif actor == "grave_cap":
+            assert low > -0.008, (name, frame, low)
         elif actor == "destination_erased":
             assert low > -0.008, (name, frame, low)
         elif actor == "folded_registrar":
@@ -2073,6 +2088,147 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "hinge_widow":
+
+        def wardkey(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        feet = [wardkey(f"Stilt.{i}.Foot") for i in range(8)]
+        assert (
+            np.array([abs(foot[:, 2, 3] - 0.041) < 0.0001 for foot in feet])
+            .sum(axis=0)
+            .min()
+            >= 4
+        )
+        if name == "Move":
+            assert min(np.ptp(a[:, 1, 3]) for a in feet) > 0.448
+        if name == "Attack":
+            for i in range(7):
+                h = (np.linalg.inv(wardkey("Shell")) @ wardkey(f"Key.{i}"))[:, :3, 3]
+                assert np.ptp(h, axis=0).max() > 0.266
+            tip = (
+                wardkey("Gate")
+                @ np.linalg.inv(np.array(rig.data.bones["Gate"].matrix_local))
+                @ np.array([0, -0.49, 2.519, 1])
+            )
+            assert np.allclose(tip[57, :3], [0.14, -1.98, 1.623], atol=0.001)
+
+    if actor == "hawser_hand":
+
+        def tow(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Hub", "Tow"} | {f"Twist.{j}" for j in range(16)} <= moving
+        for j in range(5):
+            foot = tow(f"Pad.{j}")[:, :3, 3]
+            if name == "Move":
+                assert np.ptp(foot[:, 2]) > 0.126
+            else:
+                assert np.ptp(foot, axis=0).max() < 0.0001
+        if name == "Attack":
+            ring = tow("Tow")[:, :3, 3]
+            assert (
+                ring[:, 1].argmin() == 48
+                and np.linalg.norm(ring[48] - [0, -2.112, 0.863]) < 0.001
+            )
+            points = []
+            for j in range(3, 16):
+                points.append(int(np.argmax(tow(f"Twist.{j}")[:37, 2, 3])))
+            assert points[-1] - points[0] >= 8
+    if actor == "orchard_below":
+
+        def grove_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Arbor.1",
+            "Arbor.-1",
+            "Bundle.1",
+            "Graft.0",
+            "Plot.1",
+        } <= moving
+        root = np.linalg.inv(grove_track("Root"))
+        for i in range(3):
+            track = grove_track(f"Graft.{i}")
+            assert np.ptp((root @ track)[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Attack":
+                assert np.argmax(np.linalg.norm(track[:, :3, 1], axis=1)) == 50
+        for i in range(4):
+            track = np.linalg.inv(grove_track(f"Branch.{i}")) @ grove_track(f"Plot.{i}")
+            if name == "Attack":
+                assert np.ptp(track[:, :3, 3], axis=0).max() > 0.312
+
+    if actor == "communion_walker":
+
+        def gaze(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for j in range(8):
+            assert np.ptp(gaze(f"Singer.{j}")[:, :3, :3], axis=0).max() > 0.083
+        for s in [-1, 1]:
+            if name == "Move":
+                assert np.ptp(gaze(f"Foot.{s}")[:, 2, 3]) > 0.206
+            if name == "Attack":
+                assert np.ptp(gaze(f"Foot.{s}"), axis=0).max() < 0.0001
+        size = np.linalg.norm(gaze("Twig")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert np.linalg.norm(gaze("Twig")[49, :3, 3] - [0, -2.198, 0.023]) < 0.001
+            assert size[49] > 0.999 and size[40] < 0.004
+            assert (
+                np.linalg.norm(
+                    gaze("Shoot")[:, :3, 3] - gaze("Head")[:, :3, 3], axis=1
+                ).max()
+                < 0.001
+            )
+        else:
+            assert size.max() < 0.004
+
+    if actor == "nerve_gardener":
+
+        def vine_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            forearm = np.linalg.inv(vine_track(f"Forearm.{s}")) @ vine_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = vine_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.14 and np.ptp(foot[:, 1, 3]) > 0.43
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+            for i in range(5):
+                rel = np.linalg.inv(vine_track(f"Hand.{s}")) @ vine_track(
+                    f"Twig.{s}.{i}"
+                )
+                assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+                assert {f"Twig.{s}.{i}", f"Wire.{s}.{i}"} <= moving
+            pulse = np.linalg.norm(vine_track(f"Graft.{s}")[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert pulse.argmax() == 49 and pulse.max() > 0.999
+            else:
+                assert pulse.max() < 0.001
+
+    if actor == "grave_cap":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in [
+            *(f"Stilt.{i}" for i in range(3)),
+            *(f"Heel.{i}" for i in range(3)),
+            "Lid.1",
+            "Lid.-1",
+        ]:
+            assert n in moving, n
+        if name == "Attack":
+            assert track("Root")[37, 2, 3] - track("Root")[0, 2, 3] > 0.18
+            for i in range(9):
+                a = track(f"Spore.{i}")
+                assert np.linalg.norm(a[:, :3, 0], axis=1).argmax() == 52
+                assert a[52, 1, 3] < -1.5
     if actor == "eastmost_penitent":
 
         def pilgrim(n):

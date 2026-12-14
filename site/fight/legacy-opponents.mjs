@@ -2110,6 +2110,37 @@ export const legacyProfiles={
     move:[58,3.792,0,1.305,'Watch the purple collar. Leave the straight shadow of the taper as the shoulders draw back.',{radius:0.784,engage:3.008,centers:[[0.033,3.008]]}],
     recovery:1.863
   },
+  grave_cap:{
+    group:'bestiary',name:'Grave Cap',region:'Graven March',
+    move:[52,2.16,0,2.373,'The upside-down face blinks. Step to one side as the roots spring free of the soil.',.79],
+    recovery:1.07
+  },
+  nerve_gardener:{
+    group:'bestiary',name:'Nerve Gardener',region:'Graven March',
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:3,resolve:2,focus:1},
+    move:[49,2.048,0,2.199,'Roots reach for each other. Cross the gap before the graft closes.',.58],
+    recovery:1.23
+  },
+  communion_walker:{
+    group:'bestiary',name:'Communion Walker',region:'Graven March',
+    move:[49,2.592,0,3.304,'Sidestep the new root when the lead face looks down.',{radius:.394,engage:2.198}],
+    recovery:1.27
+  },
+  orchard_below:{
+    group:'bosses',catalog:'bestiary',regionalCoats:true,training:{vigor:3,endurance:1,strength:2,resolve:2,focus:2},name:'The Orchard Below',region:'Graven March',
+    move:[50,2.674,0,2.574,'When the slabs rise, watch the three root grafts.',.554],
+    recovery:1.16
+  },
+  hawser_hand:{
+    group:'bestiary',name:'Hawser Hand',region:'Veil Coast Frontier',
+    move:[48,2.51,0,.998,'The rope wrist lifts toward a shadow. Change sides before the fingers brace to pull.',.46],
+    recovery:1.09
+  },
+  hinge_widow:{
+    group:'bestiary',name:'Hinge Widow',region:'Hearthmere',
+    move:[57,2.794,0,2.644,'Pass behind the rear arch when the braces lower and the seven keys drop.',{radius:0.814,engage:1.98,centers:[[0.14,1.98]]}],
+    recovery:1.642
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

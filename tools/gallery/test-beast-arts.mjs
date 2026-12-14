@@ -120,6 +120,10 @@ for(const [id,spec] of Object.entries(fighters)){
       if(id=='ninth_breath_collector')for(const sign of [-1,1])checkPeak('Mask'+sign,12);
       if(id=='destination_erased')checkPeak('Knell10',12);
       if(id=='lung_tax_office')for(let i=0;i<4;i++)checkPeak('Stack'+i,12);
+      if(id=='communion_walker')for(let i=0;i<8;i++)checkPeak('Singer'+i,12);
+      if(id=='grave_cap')for(const sign of [-1,1])checkPeak('Lid'+sign,12);
+      if(id=='hawser_hand')checkPeak('Hub',12);
+      if(id=='orchard_below')for(const sign of [-1,1])checkPeak('Arbor'+sign,12);
       if(id==='vigil_stag')for(let i=0;i<16;i++)checkPeak('Tag'+i,4+i);
       if(id==='suture_scorpion')for(const sign of [-1,1])checkPeak('Pincer'+sign,12);
       if(id==='wick_fox')for(const sign of [-1,1])checkPeak('Tail'+sign,12);

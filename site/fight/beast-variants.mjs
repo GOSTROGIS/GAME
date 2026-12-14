@@ -287,6 +287,11 @@ const warningMaterials = {
   'Ashen respirator': ['Bore','Last breath','Smoke','Bellows','Tithe silver','Restitution'],
   'Blue slate': ['Soot.001','Breath','Ledger','Blue fire'],
   'Salt scale': ['Violet seam','Rim alloy','Parched tendon'],
+  'Cemetery loam': ['Root bark','Agaric ivory','Pale gill','Night soil','Spore pearl','Fungal vein'],
+  'Barrow bark': ['Void','Spore','Chalk','Russet','Resin'],
+  'Twisted willow': ['Tombstone','Silt','Names','Falling leaf','Saffron vein','Keeper light'],
+  'Riveted iron': ['Pitch','Copper wire','Signal','Glass'],
+  'Gate patina': ['Seven keys','Serrations','Escutcheon','Rust hinge'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],
@@ -431,7 +436,8 @@ function createCoat(model) {
   }
   // Measure rank height on the shell or torso, away from extended wings
   // and fins. Use the same rest-space position throughout each animation.
-  const crest = names.has('Midnight grain') ? .402 : names.has('Black satin') ? .851 : names.has('Broken gray roofing slate') ? .795 :
+  // Only the cap can carry all three rank bars above the protected gills.
+  const crest = names.has('Cemetery loam') ? .887 : names.has('Midnight grain') ? .402 : names.has('Black satin') ? .851 : names.has('Broken gray roofing slate') ? .795 :
     names.has('Compound violet') ? .35 : names.has('Sea glass') ? .446 : .59;
   const uniforms = {
     coatAspect: {value:scale/Math.max(size.y,1e-5)},

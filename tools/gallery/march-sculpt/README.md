@@ -1729,3 +1729,14 @@ Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../
 * [Collector of the Ninth Breath](../../../docs/animation/ninth-breath-collector.gif) · `ninthbreathcollector.py` · Contact falls on frame 50 at 24 fps.
 * [The Lung-Tax Office](../../../docs/animation/lung-tax-office.gif) · `lungtaxoffice.py` · Contact falls on frame 48 at 24 fps.
 * [Eastmost Penitent](../../../docs/animation/eastmost-penitent.gif) · `eastmostpenitent.py` · Contact falls on frame 58 at 24 fps.
+
+### A guest from below
+
+Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Grave Cap](../../../docs/animation/grave-cap.gif) · `gravecap.py` · Contact falls on frame 52 at 24 fps.
+* [Nerve Gardener](../../../docs/animation/nerve-gardener.gif) · `nervegardener.py` · Contact falls on frame 49 at 24 fps.
+* [Communion Walker](../../../docs/animation/communion-walker.gif) · `communionwalker.py` · Contact falls on frame 49 at 24 fps.
+* [The Orchard Below](../../../docs/animation/orchard-below.gif) · `orchardbelow.py` · Contact falls on frame 50 at 24 fps.
+* [Hawser Hand](../../../docs/animation/hawser-hand.gif) · `hawserhand.py` · Contact falls on frame 48 at 24 fps.
+* [Hinge Widow](../../../docs/animation/hinge-widow.gif) · `hingewidow.py` · Contact falls on frame 57 at 24 fps.

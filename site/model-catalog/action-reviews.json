@@ -5920,5 +5920,89 @@
       "combat": "307040f22473075d11b8417563997452def1fee5d9a6490e001b25bdb4d26470"
     },
     "sheetSha256": "8013310c987092bc83e5fefe8e9b6a3f737908e5f17e68b5fd70be7466ea74d8"
+  },
+  "bestiary/grave_cap": {
+    "sha256": "eda4c9cc2186fe976e0031b7ea1557875dd61c77fc84761743ccd3775d480483",
+    "portrait": "assets/bestiary/forms/pallid-root-communion/grave-cap-v2.png",
+    "portraitSha256": "f21f9535cbc2e964a5dd11997faa3e49804f060a7013d4731cc43ec9d2000d49",
+    "silhouette": "An inverted mourner hangs below the radial gills. Separate lids expose two pearls before the three roots spring and release nine spores.",
+    "rear": "Fibres follow a twisting stem to a split collar and three root fans. A thick tendril coils around the raised knee.",
+    "views": {
+      "study": "88f4cf217bf2c06b0a35fd0d75ac25d40667fb2432a254d1d2b9d56137ce52f3",
+      "side": "e1daa1539359ca4056c6c967df543575672119f5df1489c146a7e20d9fc68205",
+      "rear": "5452dccdf04662053dfe427ccf1c3ff40b639e20096eb568a2ba9accd9d2feec",
+      "combat": "0cc6849398b5aefb949f99164d257ba0476e42c402f56eb5f40d5346539c8ba6"
+    },
+    "sheetSha256": "6bb946aec1c8a64c2dddc59c0d3a064326237e86269325fd2ea4a59f17a8cf41"
+  },
+  "bestiary/nerve_gardener": {
+    "sha256": "7adb098b16b07c194df4443d7e7e317400d153833eed4c6150a250f130dc9bda",
+    "portrait": "assets/bestiary/forms/pallid-root-communion/nerve-gardener-v3.png",
+    "portraitSha256": "856bda22784646244b80da74650759a273884527c36522edb1e196df27f7fca2",
+    "silhouette": "Mushroom caps crown the carved gardener. Each of ten twig fingers fans out into separate nerve roots in front of the spread hips.",
+    "rear": "Six hanging graft loops spring from the shoulders at different heights. Dark split grain and new leaves return down the lengths of both knees.",
+    "views": {
+      "study": "2b1838418d89326dfa0e87d84f572657648c7e352fbb746d9a1fbb9b38ec6a79",
+      "side": "413046a92ccbf865fa065b0cef489aa2e26f23258a15d9391f65c32adcf80a53",
+      "rear": "baa8311c732afc8fe0bf904a4a10cb5243dfb6a6a46791454c2775feaf9b8492",
+      "combat": "64bcf76f617ae9ab600de93e5a27aa98661e2c60f668061f6c165297ad2047dd"
+    },
+    "sheetSha256": "a346fc93e0b7426a454a30879d33a124d2271c96bcbd438f240d6d9686364d34"
+  },
+  "bestiary/communion_walker": {
+    "sha256": "3f6d06d1fc52200855ef94218f3a68c5b1df9bc448e8edd153c497be1edc398b",
+    "portrait": "assets/bestiary/forms/pallid-root-communion/communion-walker-v1.png",
+    "portraitSha256": "d58ad9bee71afc1c2b8ebe13b1b0037902d79e2d1c7a6b5ba78bed53fffc8179",
+    "silhouette": "Eight hanging figures circle a central gaze beneath the woven crown. Round mushroom caps break the skyline above two long walking roots.",
+    "rear": "The canopy has deep radial ribs. The suspended figures turn independently on unequal stems and their roots branch into separate tassels.",
+    "views": {
+      "study": "4b851d7180fe9269fddde4ae6b59148c57cedb81313f8d51fb269594e69b9659",
+      "side": "f074e961eb223781d34921a27307a52c60f9f180f123999efddd045fac1bf807",
+      "rear": "99a92587c741ddbfad0842265e50c0d8c1213a224300bb799155dba8d9444eb2",
+      "combat": "2450fcc765cbd9338e9b37d0228b208184c53015e8933200826612cbd21e940d"
+    },
+    "sheetSha256": "76ac7f2d01377fddb21a7f18cb14d5a8b3059785866b52f10789693fe01d2e1b"
+  },
+  "bestiary/orchard_below": {
+    "sha256": "6d43bba434881dde9b36e57ec0461f3fd63bea3d6406948d594e051dc186a51a",
+    "portrait": "assets/bestiary/forms/pallid-root-communion/orchard-below-v4.png",
+    "portraitSha256": "ed025f4cd4c4f717dd7bf9d16953562474c6b4ceffc2d9a9f56d1581a4c0b4d5",
+    "silhouette": "An entire inverted grove carries open burial plots and hoists them high before three grafts erupt.",
+    "rear": "Separate interwoven root bundles support the downturned canopy. Knotted bark continues around each bough and over the forked crowns.",
+    "views": {
+      "study": "a64db34b0b2ab6e2ce7dfc408e1215ffcbaf903af16300b0f544bc9f032822a5",
+      "side": "df7e754353ec9f426bebade7b9d6094331b615f2ea48ed7b5b4d1d0d9c29eaed",
+      "rear": "4902d8fd11bac0775f5d08aeac4f17d1bd402be7ef0f49bad4c8d26257caa4cb",
+      "combat": "697be0da21b07ddbc5ef3f869af225f10058a538e1030ca10110f9ee80da682b"
+    },
+    "sheetSha256": "0381939a4fe8739cc3c3fadbb0ef0f02141c018ce2f80757a4f55cf037b98116"
+  },
+  "bestiary/hawser_hand": {
+    "sha256": "1154406d4d585a9e2deb32f27ee493904a33eec52ada187c68861333ea032716",
+    "portrait": "assets/bestiary/forms/anchored-quarantine/hawser-hand-v1.png",
+    "portraitSha256": "ba0dc7c24d43a26df0ef5fb6f83ec6411841abbfce850ea2c200e6c2ff82cc84",
+    "silhouette": "An inset signal glows behind thirteen bars in a raised copper dome. Five iron fingers turn on ringed knuckles and plant their rope-bound pads in a staggered gait.",
+    "rear": "A three-ply wrist curves over its own coils. The red serving travels with the wave in the rope as the palm braces for a tow.",
+    "views": {
+      "study": "4b18877e372fe9102f795f01fadf49acc7405f7ed53e079921d9b913f36779b3",
+      "side": "8cf9445a79160a1aa0a3933256e68ba063dbec3176bd8dbdaceb768865f3f978",
+      "rear": "47509f76336d18fd0e944b59a9c649dab5ed3f13a214c5e20b91bf42dcd5508d",
+      "combat": "b6f2ececcf25f58a99907f4981f54fbab0f7a0e00ae63bc474d13a3199c386fb"
+    },
+    "sheetSha256": "22dad10b49f1758154b5ca50c7d3bf9a667482e8ec7b9061d5e12014d26d2973"
+  },
+  "bestiary/hinge_widow": {
+    "sha256": "11e9d60c9e2250d1f7d3e9204266587abad2c50c5cd1c882b84ba7c6aa7aa4d5",
+    "portrait": "assets/bestiary/forms/threshold_crabs/hinge-widow-v1.png",
+    "portraitSha256": "5ecac19366e0d7870d29980c440a2c1762140ac0473df55853fdfde12bd6635d",
+    "silhouette": "A double arch of oak and green copper, with inward serrations and interlocking braces. Seven differently cut keys hang at staggered depths on individual pivots.",
+    "rear": "A second ribbed arch and curved lateral braces close the shell. Moss hangs from worn plates over the joints of eight narrow walking pins.",
+    "views": {
+      "study": "71e6d6b7992d750d88f194db2fd116ebe3ad1083d5297692f1c0f7704d8772af",
+      "side": "de06aeb8ec57ebc0642fc4c2fec68144531ea76e10878bf6d14c1ad3dad7cd05",
+      "rear": "433d7ed4b65fb961310eb3a993556d594641d5f54e09fa7d8488da5e9f308091",
+      "combat": "142a6e692c77e82d781a34ed46028ac13765b464dd2c0a05e44b035ded1e4006"
+    },
+    "sheetSha256": "6ac7251885b55f697986dbdac497f7ba4872242cb1427beaaabe9ad8cd76a9a8"
   }
 }

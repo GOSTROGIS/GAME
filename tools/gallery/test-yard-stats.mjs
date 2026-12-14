@@ -660,6 +660,33 @@ test('two bosses and the last pilgrim carry the eastern road',()=>{
   assert.deepEqual(disciplines('eastmost_penitent'),['melee']);
 });
 
+test('a choir of roots wakes on the march',()=>{
+  for(const id of ['orchard_below']){
+    const boss=legacyProfiles[id];
+    assert.equal(boss.group,'bosses');
+    assert.equal(boss.catalog,'bestiary');
+    assert.equal(Object.values(boss.training).reduce((sum,n)=>sum+n,0),ranksPerTier);
+    assert(hasBeastVariants('bestiary/'+id));
+    assert.deepEqual(disciplines(id),['melee','magic']);
+  }
+  checkOpponentPresets(['nerve_gardener']);
+  assert.equal(battleStats('communion_walker').anatomy.form,'colony');
+  assert(hasBeastVariants('bestiary/communion_walker'));
+  assert.deepEqual(disciplines('communion_walker'),['melee', 'magic']);
+  assert.equal(battleStats('grave_cap').anatomy.form,'colony');
+  assert(hasBeastVariants('bestiary/grave_cap'));
+  assert.deepEqual(disciplines('grave_cap'),['melee', 'magic']);
+  assert.equal(battleStats('hawser_hand').anatomy.form,'creeper');
+  assert(hasBeastVariants('bestiary/hawser_hand'));
+  assert.deepEqual(disciplines('hawser_hand'),['melee', 'ranged']);
+  assert.equal(battleStats('orchard_below').anatomy.form,'colony');
+  assert(hasBeastVariants('bestiary/orchard_below'));
+  assert.deepEqual(disciplines('orchard_below'),['melee', 'magic']);
+  assert.equal(battleStats('hinge_widow').anatomy.form,'crab');
+  assert(hasBeastVariants('bestiary/hinge_widow'));
+  assert.deepEqual(disciplines('hinge_widow'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',
