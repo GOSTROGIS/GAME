@@ -46,10 +46,10 @@ export async function publishModelCatalog({root,out,base,yardPath,catalog,compar
   const cards=latestFirst.map(({key,name,family,familyName,profile,spoiler})=>{
     const item=catalog.actors[key],id=key.replace('/','-'),group=key.split('/')[0];
     if(item.studio && (!/^[0-9a-f]{40}$/.test(item.studio.commit) || !Number.isSafeInteger(item.studio.timestamp)))throw Error('Invalid render commit for '+key);
-    const history=item.studio?` <a href="https://github.com/GOSTROGIS/GAME/commit/${item.studio.commit}">Render commit</a>`:'';
+    const history=item.studio?` <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB/commit/${item.studio.commit}">Render commit</a>`:'';
     if(family)families.set(family,familyName);
     const type=familyName||(group==='origins'?'Playable origin':'Character');
-    const url='https://media.githubusercontent.com/media/GOSTROGIS/GAME/'+(item.archiveRevision??catalog.revision)+'/actor-production/'+item.model;
+    const url='https://media.githubusercontent.com/media/GOSTROGIS/HOLLOW-MARCH-WEB/'+(item.archiveRevision??catalog.revision)+'/actor-production/'+item.model;
     return `<article class="card model-card" data-model-card data-key="${e(key)}" data-yard="${e(yardPath(key))}" data-beast="${+!!hasBeastVariants(key)}" data-name="${e(name.toLocaleLowerCase())}" data-roster="${group}" data-family="${e(family||'')}" data-tested="${+item.webgl}" data-studio="${+!!item.studio}" data-rendered="${+(item.view==='render')}" data-spoiler="${+spoiler}" ${spoiler?'hidden':''}>
     ${comparisons.get(key)}
     <div class="card-body"><span class="eyebrow">${e(type)}</span><h2>${e(name)}</h2><p>${item.webgl?'WebGL joint checked':'First-pass 3D draft'}</p>

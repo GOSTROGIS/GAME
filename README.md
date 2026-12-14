@@ -1,12 +1,12 @@
 # The Hollow March
 
-[Enter the Sill Yard](https://gostrogis.github.io/GAME/fight/) · [Browse the models](https://gostrogis.github.io/GAME/models/) · [Read the faction registers](https://gostrogis.github.io/GAME/factions/) · [Open the gallery](https://gostrogis.github.io/GAME/)
+[Enter the Sill Yard](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/) · [Browse the models](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/) · [Read the faction registers](https://gostrogis.github.io/HOLLOW-MARCH-WEB/factions/) · [Open the gallery](https://gostrogis.github.io/HOLLOW-MARCH-WEB/)
 
 The Hollow March is an original dark fantasy action RPG. The **Sill Yard** on GitHub Pages is the playable combat roster. The separate **Hearthmere client** runs the shared-world prototype with a Colyseus server, WebGL2 renderer and a retained Canvas slice. The two builds have different controls, save stores and progression rules.
 
 ## Fight in the Yard
 
-Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/GAME/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another. Choose **Next unbeaten leader** in the [field journal](https://gostrogis.github.io/GAME/fight/journal/) to find a duel. Wins in Earned mode count separately for each fighter.
+Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another. Choose **Next unbeaten leader** in the [field journal](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/journal/) to find a duel. Wins in Earned mode count separately for each fighter.
 
 | Input | Action |
 | --- | --- |
@@ -17,7 +17,7 @@ Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://g
 
 Humanoids share the same growth potential and can use all three disciplines. A creature's anatomy determines its available attacks. Equip gear on humanoids and select regional coats and tiers for creatures. Earned levels come from lifetime XP up to **999**. Practice overrides leave earned XP intact. A first victory over a guardian records progress for that floor. Keep route IDs and floor order stable when editing expeditions.
 
-- [All 33 leader duels](docs/LEADER-DUELS.md) · [Dravik versus Nyx](https://gostrogis.github.io/GAME/fight/?player=dravik_soot&opponent=nyx_vey) · [The Borrowed Pulse](https://gostrogis.github.io/GAME/fight/?dungeon=borrowed-pulse) · [The Wax Chart](https://gostrogis.github.io/GAME/fight/?dungeon=wax-chart) · [The Missing Rest](https://gostrogis.github.io/GAME/fight/?dungeon=missing-rest)
+- [All 33 leader duels](docs/LEADER-DUELS.md) · [Dravik versus Nyx](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=dravik_soot&opponent=nyx_vey) · [The Borrowed Pulse](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?dungeon=borrowed-pulse) · [The Wax Chart](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?dungeon=wax-chart) · [The Missing Rest](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?dungeon=missing-rest)
 - [Combat and encounters](docs/SILL-YARD.md) · [Progression](docs/YARD-STATS.md) · [Equipment](docs/WARDEN-GEAR.md) · [Coats](docs/BEAST-VARIANTS.md)
 - [Fighter registry](site/fight/encounter.mjs) · [XP curve](site/fight/mastery.mjs) · [Dungeon routes](site/fight/expeditions.mjs) · [Leadership accounts](tools/gallery/leadership.mjs)
 
@@ -34,7 +34,7 @@ pnpm test:gallery
 pnpm preview:gallery
 ```
 
-Open [the local Yard](http://127.0.0.1:4174/GAME/fight/) or [the local gallery](http://127.0.0.1:4174/GAME/). Pages publishes `dist/gallery` from main. A gallery preview needs network access for remote actor downloads.
+Open [the local Yard](http://127.0.0.1:4174/HOLLOW-MARCH-WEB/fight/) or [the local gallery](http://127.0.0.1:4174/HOLLOW-MARCH-WEB/). Pages publishes `dist/gallery` from main. A gallery preview needs network access for remote actor downloads.
 
 ## Take an actor from the register to a fight
 

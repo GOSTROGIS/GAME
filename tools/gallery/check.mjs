@@ -33,7 +33,7 @@ for(const path of paths){
   const html=await readFile(resolve(out,path),'utf8');
   if(!html.includes('<main>') || !html.includes('<h1>') || !html.includes('lang="en"')) throw Error(`Incomplete page: ${path}`);
   for(const match of html.matchAll(/(?:href|src)="(\/GAME\/[^"#?]*)"/g)){
-    const relative=match[1].slice('/GAME/'.length);
+    const relative=match[1].slice('/HOLLOW-MARCH-WEB/'.length);
     const target=resolve(out,relative.endsWith('/')?relative+'index.html':relative);
     try{await stat(target)}catch{throw Error(`Broken ${path} → ${match[1]}`)}
     links++;
