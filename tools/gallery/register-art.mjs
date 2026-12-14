@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['asta_splice', {
+    house: 'black_signal',
+    alt: "Asta stands on the salt with a black bouquet and a cyan crescent. A veil of charged filaments pours through her shoulders.",
+  }],
+  ['yevra_glass', {
+    house: 'black_signal',
+    alt: "A silver fracture crosses Yevra Glass’s eyes as she raises her pink-bangled wrist. Cyan and fuchsia ribbons wind around a serrated crescent and skirts of violet glass.",
+  }],
+  ['odinel_vossik', {
+    house: 'black_signal',
+    alt: "Odinel holds up his palm as a single pink hand circles the unnumbered black dial in his chest. A crystal hangs from his other fist.",
+  }],
+  ['adra_pinch', {
+    house: 'brass_ward',
+    alt: "Adra Pinch holds a dripping brush in one brass claw. A pressure gauge in the other points to a violet line beyond the final mark.",
+  }],
+  ['yorn_brisk', {
+    house: 'brass_ward',
+    alt: "Amber goggles catch firelight as Yorn presses letters to his chest and balances hot coals in a scoop replacing his left palm.",
+  }],
+  ['pella_lusk', {
+    house: 'brass_ward',
+    alt: "Pella Lusk rests pale nails tipped with soot over six signets pressed in ash. A piston arm grips the sieve under mismatched glowing goggles.",
+  }],
   ['cissy_creel', {
     house: 'fen_post',
     alt: "Cissy grins between two lit rushes. A face rises from each flame and quarrels with its twin above her straw hood.",

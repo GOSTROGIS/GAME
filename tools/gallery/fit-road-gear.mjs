@@ -58,6 +58,10 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  yevra_glass:{Head:[-.0146,.1534,.4357]},
+  asta_splice:{Head:[.1242,.345,.3694]},
+  yorn_brisk:{Head:[-.0092,.3807,.1835],Forearm1:[.0126,.1436,-.0496]},
+  odinel_vossik:{Head:[0,.0317,.3572]},
   tella_pave:{Head:[.0386,.1822,.2953],'Forearm-1':[.0928,.0213,.2858]},
   githa_sway:{Head:[.0558,.3773,.1843]},
   taro_glen:{Head:[.1416,.356,.299]},

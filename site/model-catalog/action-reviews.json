@@ -8510,5 +8510,89 @@
       "combat": "86c84e87ee8265a04659771b2bd20eef731d8e8507437f185dd34fc6187d713b"
     },
     "sheetSha256": "11add552500e46cf0a1cbd23bfb4531d92d0da5dead8348de7803727e9fd1e62"
+  },
+  "register/asta_splice": {
+    "sha256": "850dbbed32268be7e8ef19bbb60a89787c885ecabe55cd3f5e00bc03f4a160b0",
+    "portrait": "site/factions/black_signal/asta_splice.png",
+    "portraitSha256": "5f0d4cb23df670bbe81c31e5ea1a032d0d2d41c5e546a58105ca20d3e83b5066",
+    "silhouette": "A fuchsia fissure splits two different masks above three bright hearts. A crescent of cyan glass hangs opposite a bouquet of black roses.",
+    "rear": "Filaments divide at the crown and stream past the open ribs. Scales cascade from the waist in overlapping rows.",
+    "views": {
+      "study": "67cf0fec722f870cf5adcfb0d6ae8ba1a8ef8ba79433ae7577ed46e941d0ae30",
+      "side": "3221a7f67533fc081245c6e8b0fef6222eb71772211502b46c8437f853391374",
+      "rear": "8099b5c02fc957f73cb567b6680882ab97302bada4eff0f90d803c00d8c13ee4",
+      "combat": "6a9f4c82b644ab5d87ab49cea823ebf6678e760f3fabe83e15fdc4d3688d626a"
+    },
+    "sheetSha256": "c17423ee0764d215b645a7493a7b0b2c395a4086ccb1576ebddcdd046e8f7f7d"
+  },
+  "register/yevra_glass": {
+    "sha256": "3d6aa65a7b75ffad0611327d6250c4f07372f29884402f1bc4b9cfe6694e3957",
+    "portrait": "site/factions/black_signal/yevra_glass.png",
+    "portraitSha256": "0a80ff7e28beaa06ba7662299d6dc57ce34d98e6adc9cfe39c558a3cafeaab12",
+    "silhouette": "Silver fault across both eyes. Four articulated tapping fingers above fuchsia wrist rings. Serrated cyan crescent and seven points of fractured glass.",
+    "rear": "The mirror crown rises behind hooked black hair. Counter-rotating signal ribbons sweep around three separate tiers of silk with hanging prisms.",
+    "views": {
+      "study": "babd75e5cc3ce6c2aac9e83a663631c64558e96f5e91181b0866132533ac1d22",
+      "side": "38d704917950cfacfe9286fb5aa32ed78dda64c9c5a1804ce08cebcc4648e4c4",
+      "rear": "f8daeef86a5af70522e990757352e0aad3a50af3f3f9de5673bb70982fe707d3",
+      "combat": "aee599c92ee323cacfd6a03f1413ea1d759b269db871a74615d01f78e5bd2063"
+    },
+    "sheetSha256": "d4a2a23121d0aa3ac3b83e2cfcc9b160bc4295cd9fe2e21f40da92ceec84db9c"
+  },
+  "register/odinel_vossik": {
+    "sha256": "61f253919640f4487d169538796f2e426f72985aca1efc92ed72541cbe7bd8c9",
+    "portrait": "site/factions/black_signal/odinel_vossik.png",
+    "portraitSha256": "a2dc61d131dcb6821eb7fc187a25996fa47d6465278cd094d51b1e0f753b7b4a",
+    "silhouette": "A cyan gaze and the pink fingers of a clock. The attendant stops each quarter of an hour with one arm as his crystal swings from the other.",
+    "rear": "Violet gems and fine brass needles fan behind the bare skull, a trailing salt-dark cloak picks up the theatre lights.",
+    "views": {
+      "study": "a8281ad50c1a2d8826b19941de562c479543269b735f6903d08b4a6d8a0313a6",
+      "side": "092fb17976c326a7c1ec1c2a4dfbcb89882cfa7645c915f92d59b52de0b6e5ef",
+      "rear": "3d77050a4338195678dbd5645de1145bac7b72b76ebaf9aaabc7c8f7d1b16b39",
+      "combat": "42d7e4201db3ce3b3c8079009aec0bd3385feb5b55b0b7196ef93e5f6ad8fed6"
+    },
+    "sheetSha256": "0b7ed46d0a3c551b62556ad774a4ee41f290bb06c814ef37a6116b2a64b160c4"
+  },
+  "register/adra_pinch": {
+    "sha256": "c874a076b08c65e9f5e58a67cf6a74c169871380da1739eca9bd35ed9888375e",
+    "portrait": "site/factions/brass_ward/adra_pinch.png",
+    "portraitSha256": "f66e1f5dd9856d54efcaf3bddf4d745879c4f6554d6d97c036abe0fda16d29a5",
+    "silhouette": "The amber pupils track a violet needle. Brass claws hold a dripping brush and gauge above a spring-loaded talon.",
+    "rear": "An arc of corroded pipes and crimson hoses rises from a violet reservoir above the torn claret skirt.",
+    "views": {
+      "study": "bb5da743f0f65ca4d867d0ecfd7f9971b0fe548a4c77a12fc0930e40699109c0",
+      "side": "52bcb4c7b9a49d0d81c7ee03c99161e3f25cce042f971726302453ef1e6d59d1",
+      "rear": "1fb802ea3beb47c981ab0c4706c2d0b38a68a8172ab5e27d04925d718c5376b8",
+      "combat": "fd01bacd71061fcdc7a30980fe57b8412f4830d10fb436e55f57cea6bee538b3"
+    },
+    "sheetSha256": "ab1caf543867942eb0478b86d0c3c9779538807ffd6e2a1707a91fbb14e9a09c"
+  },
+  "register/yorn_brisk": {
+    "sha256": "23dfd304b0ed13cf552d80b339591bf926ea065929cfb12a2f5142aecaff2628",
+    "portrait": "site/factions/brass_ward/yorn_brisk.png",
+    "portraitSha256": "fa93b35a5c8278a8059acc2cc62c6d26e063d7a217f48b80c36d3f0d796a9d45",
+    "silhouette": "The furnace glows in the steward’s goggles. His left palm ends in a smoking scoop and his other hand holds the letters close.",
+    "rear": "Two ribbed brass hoses enter a pair of cylinders under the apron straps. A broken line of cloth gives way to the iron leg.",
+    "views": {
+      "study": "5291e52cc386bff6c2677e0bcde29448b0cf82b0881a5a05dbbec9e80912d292",
+      "side": "c43a77cf8c6900c2ce9b491811adc436fe48329ec2c7d7a8f2c3e8f76e375419",
+      "rear": "a4f0fa8523314b3e2429e82f9640e8973a7693fc93b8ccd9ff43ce269cb6fb9f",
+      "combat": "d63ad61d79e5a0dde594610383aaf38b3f2b59a621de7c56e61e7fc64759cf4f"
+    },
+    "sheetSha256": "3e79fee62e64c1fce4b8ccf6002895dbadc8824e004c74bf66f436075503e231"
+  },
+  "register/pella_lusk": {
+    "sha256": "4690486c989b7f97eee0b6bd10fd24642a1a1e0727c4cd423dfcb688396a9993",
+    "portrait": "site/factions/brass_ward/pella_lusk.png",
+    "portraitSha256": "bca0754dd0a88cadfbef0215b9d406d07d42b11f70038f8599be64846a3f5352",
+    "silhouette": "A broad sieve and a vast amber goggle draw the eye over a ratchet shoulder and replacement hand. Soot crescents mark the pale nails above six signets pressed into the ash pan.",
+    "rear": "Two chimneys and a glowing boiler rise above torn slate and linen skirts. A jointed brass bird foot supports the side opposite the piston arm.",
+    "views": {
+      "study": "ae2bab2571ce9413dd2b9368ddac1daf3db9dc92f8d5b77b706768a02b8dae19",
+      "side": "f0221e017efce8f8bebf0fffc7346f538784a94d1f1920d528329ca270d2af68",
+      "rear": "986c58faa1d5b37f6ce3fba52a49119d114ad14f09f2281b4c1f2fb727cf7a3c",
+      "combat": "163979b31bbcc245da188da93d975d1504227d5bf78ca1a3112179ce2b5e9fdc"
+    },
+    "sheetSha256": "a8c274190df64a488d7be7e6954f6a2dc295355acee85f0f5a92afd9bb7c82c8"
   }
 }

@@ -2150,3 +2150,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Githa Sway](../../../docs/animation/githa-sway.gif) · `githasway.py` · Contact falls on frame 50 at 24 fps.
 * [Tella Pave](../../../docs/animation/tella-pave.gif) · `tellapave.py` · Contact falls on frame 48 at 24 fps.
 * [Taro Glen](../../../docs/animation/taro-glen.gif) · `taroglen.py` · Contact falls on frame 54 at 24 fps.
+
+### The violet line
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-violet-line). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Asta Splice](../../../docs/animation/asta-splice.gif) · `astasplice.py` · Contacts fall on frames 41, 50 and 59 at 24 fps.
+* [Yevra Glass](../../../docs/animation/yevra-glass.gif) · `yevraglass.py` · Contact falls on frame 49 at 24 fps.
+* [Odinel Vossik](../../../docs/animation/odinel-vossik.gif) · `odinelvossik.py` · Contacts fall on frames 42, 54, 66 and 78 at 24 fps.
+* [Adra Pinch](../../../docs/animation/adra-pinch.gif) · `adrapinch.py` · Contact falls on frame 50 at 24 fps.
+* [Yorn Brisk](../../../docs/animation/yorn-brisk.gif) · `yornbrisk.py` · Contact falls on frame 48 at 24 fps.
+* [Pella Lusk](../../../docs/animation/pella-lusk.gif) · `pellalusk.py` · Contact falls on frame 76 at 24 fps.

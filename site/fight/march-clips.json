@@ -6852,6 +6852,17 @@
       "Yield": 64
     }
   },
+  "c874a076b08c65e9f5e58a67cf6a74c169871380da1739eca9bd35ed9888375e": {
+    "key": "register/adra_pinch",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "20b38844af3cc55f260a8d6b65ea79f5beb301b0180126b2ac518519f4dbacc2": {
     "key": "register/alma_fenning",
     "frames": {
@@ -6920,6 +6931,17 @@
   },
   "8227cec555ca888cdb7378957306a6f3a1a5a411c19fc018a057f097deb5484d": {
     "key": "register/arthur_pennel",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
+  "850dbbed32268be7e8ef19bbb60a89787c885ecabe55cd3f5e00bc03f4a160b0": {
+    "key": "register/asta_splice",
     "frames": {
       "Idle": 114,
       "Move": 46,
@@ -8216,6 +8238,17 @@
       "Yield": 76
     }
   },
+  "61f253919640f4487d169538796f2e426f72985aca1efc92ed72541cbe7bd8c9": {
+    "key": "register/odinel_vossik",
+    "frames": {
+      "Idle": 144,
+      "Move": 60,
+      "Attack": 120,
+      "Hit": 36,
+      "Victory": 144,
+      "Yield": 116
+    }
+  },
   "11f8790671ba4595be6aa427f73b11c775866a2ffd4af4ede7cb9d4c7cc0c280": {
     "key": "register/old_varkel",
     "frames": {
@@ -8346,6 +8379,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "4690486c989b7f97eee0b6bd10fd24642a1a1e0727c4cd423dfcb688396a9993": {
+    "key": "register/pella_lusk",
+    "frames": {
+      "Idle": 162,
+      "Move": 62,
+      "Attack": 132,
+      "Hit": 38,
+      "Victory": 195,
+      "Yield": 122
     }
   },
   "e78df4b284836108c5d9d019a5acdadb2bf623450e3eed343141152cb65c3035": {
@@ -9039,6 +9083,28 @@
       "Hit": 24,
       "Victory": 93,
       "Yield": 79
+    }
+  },
+  "3d6aa65a7b75ffad0611327d6250c4f07372f29884402f1bc4b9cfe6694e3957": {
+    "key": "register/yevra_glass",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
+  "23dfd304b0ed13cf552d80b339591bf926ea065929cfb12a2f5142aecaff2628": {
+    "key": "register/yorn_brisk",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "1470e3846bc914e4242c0b6ff2e9d093eb7c89e71e7b19f8632eafbdfb7c4ca8": {

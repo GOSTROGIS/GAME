@@ -4518,6 +4518,56 @@ Taro lined the weights up on his sleeve and opened the smallest pocket. The mous
 
 He raises his mouse to the weight. Duck away from the end of the stick as it dips. Contact falls on frame 54 at 24 fps.
 
+## The violet line
+
+### Asta Splice
+
+[Strike](animation/asta-splice.gif) · [Four views](../site/model-catalog/views/register-asta_splice.webp) · [Face study](asta-splice-face.jpg)
+
+Asta hung a strip of black silk between each widow and the next. When the men appeared at sunrise, she watched the women reach across the partitions and take each other’s hands.
+
+Watch the three hearts under her ribs. Move across the salt until the last pulse fades. Contacts fall on frames 41, 50 and 59 at 24 fps.
+
+### Yevra Glass
+
+[Strike](animation/yevra-glass.gif) · [Four views](../site/model-catalog/views/register-yevra_glass.webp) · [Face study](yevra-glass-face.jpg)
+
+Yevra showed Nyx how the wagoner tapped out the last turn of the dance. Neither of them knew what to do when the floor tapped back.
+
+Her fingers tap out a plea for help. Dodge the cyan crescent on the fourth beat. Contact falls on frame 49 at 24 fps.
+
+### Odinel Vossik
+
+[Strike](animation/odinel-vossik.gif) · [Four views](../site/model-catalog/views/register-odinel_vossik.webp) · [Face study](odinel-vossik-face.jpg)
+
+Odinel held the minute hand still until everyone in the room had chosen a culprit. On the other side of the door the kettle was still coming to the boil.
+
+Break away from the dial before the fourth quarter. Contacts fall on frames 42, 54, 66 and 78 at 24 fps.
+
+### Adra Pinch
+
+[Strike](animation/adra-pinch.gif) · [Four views](../site/model-catalog/views/register-adra_pinch.webp) · [Face study](adra-pinch-face.jpg)
+
+Adra drew the violet line with her jaw clenched tight. At dusk the needle touched the wet paint and left a tiny purple dot on the inside of the glass.
+
+The needle climbs past the final mark. Contact falls on frame 50 at 24 fps.
+
+### Yorn Brisk
+
+[Strike](animation/yorn-brisk.gif) · [Four views](../site/model-catalog/views/register-yorn_brisk.webp) · [Face study](yorn-brisk-face.jpg)
+
+Yorn read out the addresses before feeding the envelopes to the furnace. The night crew warmed their hands and called out the names of neighbours.
+
+Yorn hugs the letters tight. Step wide as the first coal leaves his iron palm. Contact falls on frame 48 at 24 fps.
+
+### Pella Lusk
+
+[Strike](animation/pella-lusk.gif) · [Four views](../site/model-catalog/views/register-pella_lusk.webp) · [Face study](pella-lusk-face.jpg)
+
+Pella lifted six impressions from the ash on strips of damp linen. She pinned them beside the towels and waited for somebody to claim the family silver.
+
+She counts six marks in the ash. Circle outside the piston as her sieve turns over. Contact falls on frame 76 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

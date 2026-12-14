@@ -9385,6 +9385,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "asta_splice":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.023, (0, -0.03, 1.127), 2.611),
+                    (1.454, 0.047, (0, 0.0, 1.127), 2.611),
+                    (3.14, 0.041, (0, -0.03, 1.127), 2.611),
+                    (-0.481, 0.105, (0, -0.03, 1.127), 2.611),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "yevra_glass":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.083, 1.227), 2.939),
+                    (1.54, 0.166, (0, -0.083, 1.227), 2.939),
+                    (3.14, 0.037, (0, -0.083, 1.227), 2.939),
+                    (0.563, 0.177, (0, -0.083, 1.227), 2.939),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "odinel_vossik":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.248, 0.112, (-0.04234, -0.04746, 1.14901), 3.10503),
+                    (1.457, 0.064, (0, 0.087, 1.238), 2.917),
+                    (3.14, 0.037, (0, -0.026, 1.242), 2.783),
+                    (-0.617, 0.141, (0.30091, -0.25865, 1.13097), 3.13119),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "adra_pinch":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (0, 0, 1.111), 2.671),
+                    (1.571, 0.074, (0, 0, 1.111), 2.671),
+                    (3.14, 0.057, (0, 0, 1.111), 2.671),
+                    (-0.391, 0.234, (0, 0, 1.111), 2.671),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "yorn_brisk":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.546}[name]
+        p = Vector((0, -0.046, 1.012))
+        c.data.ortho_scale = 2.486
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "pella_lusk":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.146, 0.032, (0.01, -0.063, 1.122), 3.074),
+                    (1.346, 0.074, (0.01, -0.063, 1.122), 3.074),
+                    (3.042, 0.056, (0.01, -0.063, 1.122), 3.074),
+                    (0.452, 0.168, (0.01, -0.063, 1.122), 3.074),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

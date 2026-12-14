@@ -334,6 +334,18 @@ test('six fighters in the keeping of small accounts train distinct builds at equ
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the violet line train distinct builds at equal cost',()=>{
+  const witnesses={"asta_splice": "black_signal", "yevra_glass": "black_signal", "odinel_vossik": "black_signal", "adra_pinch": "brass_ward", "yorn_brisk": "brass_ward", "pella_lusk": "brass_ward"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

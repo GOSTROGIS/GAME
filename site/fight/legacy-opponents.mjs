@@ -1456,6 +1456,44 @@ export const legacyProfiles={
     move:[54,2.876,0,1.691,'He raises his mouse to the weight. Duck away from the end of the stick as it dips.',{radius:0.559,engage:2.317,centers:[[0.308,2.317]]}],
     recovery:1.372
   },
+  asta_splice:{
+    group:'register',catalog:'register',register:'black_signal',name:'Asta Splice',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:1,dexterity:3,resolve:2,focus:3},
+    move:[59,3.019,0,2.239,'Watch the three hearts under her ribs. Move across the salt until the last pulse fades.',.568],
+    grazes:[[41,.21],[50,.31]],
+    recovery:1.21
+  },
+  yevra_glass:{
+    group:'register',catalog:'register',register:'black_signal',name:'Yevra Glass',region:'Mirror-Salt Waste',
+    opponentTraining:{endurance:2,strength:1,dexterity:4,resolve:1,focus:2},
+    move:[49,1.663,0,2.455,'Her fingers tap out a plea for help. Dodge the cyan crescent on the fourth beat.',.58],
+    recovery:1.23
+  },
+  odinel_vossik:{
+    group:'register',catalog:'register',register:'black_signal',name:'Odinel Vossik',region:'Mirror-Salt Waste',
+    grazes:[[42,.18],[54,.21],[66,.25]],
+    opponentTraining:{vigor:3,endurance:1,strength:2,resolve:3,focus:1},
+    move:[78,2.769,0,2.516,'Break away from the dial before the fourth quarter.',{radius:0.511,engage:2.258,centers:[[.39,2.258],[0,2.258],[-.39,2.258],[0,2.258]]}],
+    recovery:1.313
+  },
+  adra_pinch:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Adra Pinch',region:'Cinderward',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:1,focus:3},
+    move:[50,1.781,0,2.139,'The needle climbs past the final mark.',.411],
+    recovery:1.23
+  },
+  yorn_brisk:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Yorn Brisk',region:'Cinderward',
+    opponentTraining:{vigor:3,endurance:3,strength:2,resolve:1,focus:1},
+    move:[48,2.38,0,2.053,'Yorn hugs the letters tight. Step wide as the first coal leaves his iron palm.',.49],
+    recovery:1.14
+  },
+  pella_lusk:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Pella Lusk',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:2,resolve:2},
+    move:[76,3.432,0,2.136,'She counts six marks in the ash. Circle outside the piston as her sieve turns over.',{radius:0.711,engage:2.721,centers:[[0.511,2.721]]}],
+    recovery:1.527
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,
