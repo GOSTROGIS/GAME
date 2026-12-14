@@ -8,6 +8,28 @@ import {encounter,step} from '../../site/fight/encounter.mjs';
 const neutral={x:0,z:0,attack:false,dodge:false};
 const advance=(w,frames,input=neutral)=>{for(let i=0;i<frames;i++)step(w,input,1/60);};
 const begin=()=>Object.assign(encounter(),{phase:'playing'});
+// The moth can fly out of a stationary mark before it erupts. A projectile
+// fired from the same opening position should catch its approach.
+for(const art of ['magic','ranged']){
+  const duel=Object.assign(encounter('urn_moth',{playerId:'redaction_warden'}),{phase:'playing'});
+  const initial=duel.enemy.hp;
+  advance(duel,1,{...neutral,[art]:true});
+  if(art==='magic'){
+    advance(duel,30);
+    const [seal]=duel.sigils;
+    assert(seal && !seal.hostile);
+    const {x,z,radius}=seal;
+    for(let i=0;i<60 && duel.sigils.includes(seal);i++)advance(duel,1);
+    assert(!duel.sigils.includes(seal));
+    assert.equal(seal.x,x);
+    assert.equal(seal.z,z);
+    assert(Math.hypot(duel.enemy.x-x,duel.enemy.z-z)>radius);
+    assert.equal(duel.enemy.hp,initial);
+  }else{
+    advance(duel,90);
+    assert(duel.enemy.hp<initial);
+  }
+}
 const movement=begin();advance(movement,10,{...neutral,x:1});assert(movement.player.x>-2.4);assert.equal(movement.player.clip,'Move');
 movement.phase='paused';const frozen=JSON.stringify(movement);advance(movement,120);assert.equal(JSON.stringify(movement),frozen);
 const miss=begin();advance(miss,1,{...neutral,attack:true});advance(miss,36);assert.equal(miss.enemy.hp,115);
