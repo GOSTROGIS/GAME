@@ -1,0 +1,20 @@
+{
+  "sha256": "9c4cb1c56b4228720a255273318b114bdab7b1588966ee47eb76025785a30ea6",
+  "joint": "Winch",
+  "bones": 13,
+  "meshes": 9,
+  "animationClips": 6,
+  "sampledVertices": 26259,
+  "movedVertices": 11708,
+  "peakTravelInModelDiagonals": 0.09951690898011077,
+  "changedPixels": 1476,
+  "modelPixels": 3652,
+  "stats": {
+    "Attack": 4378,
+    "Hit": 3798,
+    "Idle": 3557,
+    "Move": 4272,
+    "Victory": 3826,
+    "Yield": 3853
+  }
+}
