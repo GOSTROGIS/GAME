@@ -86,7 +86,7 @@ The character register is generated from canonical content, not a hand-maintaine
 
 When an accepted PNG or model becomes available, its repository-relative path is written to the canonical pipeline record in the same batch. MODEL MAKER then displays it automatically for Claude Design. Files remain immutable after acceptance; replacements use a new version.
 
-Equivalent-depth variants are explicit, exceptional contracts. Senn Avir and Mora Quay use `equivalent-depth-without-secret-v1`; their authored desire, fear, contradiction, owned decision, voice, and alignment function replace a manufactured reveal. Leto Fain and Senn Avir currently have no visual brief. Their narrative records remain counted, but their concept-art, static-model, and animated-model work orders are blocked until reviewed briefs are added.
+Equivalent-depth variants are explicit, exceptional contracts. Senn Avir and Mora Quay use `equivalent-depth-without-secret-v1`; their authored desire, fear, contradiction, owned decision, voice, and alignment function replace a manufactured reveal. Leto Fain and Senn Avir currently have no visual brief. Wave 04 counts their narrative records and blocks new art and model work orders pending brief review. The [cast audit](../docs/NON-MARCH-CAST-AUDIT.md) tracks repairs to their existing catalog models separately.
 
 ## Creature and encounter law
 

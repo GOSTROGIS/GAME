@@ -233,7 +233,7 @@ Every expansion character and creature has an explicit pipeline record:
 
 MODEL MAKER reads those records directly. Empty fields display as unassessed or awaiting art; they are never inferred as ready. When an accepted PNG or model becomes available, its repository-relative path is linked in the canonical record and becomes visible in the same subject register.
 
-An `awaiting-art` status does not waive the visual-brief gate. In the current Wave 04 roster, Leto Fain and Senn Avir are explicitly blocked because `visualBrief` is absent; neither may enter prompt generation, concept review, static modeling, or animated modeling until that authored brief passes review.
+Wave 04 cannot issue new visual work orders for Leto Fain or Senn Avir until each missing `visualBrief` passes review. The [narrative tests](../packages/content/test/narrative.test.ts) track those omissions. The game catalog already contains [Leto’s portrait](../site/model-catalog/portraits/cast-leto_fain_custodian_unclaimed_symptoms.webp) and [Senn’s portrait](../site/model-catalog/portraits/cast-senn_avir_residue_orderly.webp). The [cast audit](../docs/NON-MARCH-CAST-AUDIT.md) documents both existing models and their repair needs. Use those portraits to preserve identity during repairs. A catalog repair leaves the Wave 04 brief status unchanged.
 
 Concept art must translate story mechanics into measurable form. A beautiful design that does not expose its cue, counterplay, load-bearing anatomy, or signature contradiction is not production-ready.
 
