@@ -1228,6 +1228,43 @@ export const legacyProfiles={
     move:[45,2.23,0,2.093,'Gannet raises one glove, then the other. Step wide as the third swings free.',.55],
     recovery:.95
   },
+  roen_fitch_dusk_gardener:{
+    group:'cast',name:'Roen Fitch',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[53,3.087,0,2.100,'When his palms part, the graft leaves the glass. Step across its path before the flower opens.',{radius:.614,engage:2.473,centers:[[-.273,2.473]]}],
+    recovery:1.394
+  },
+  tima_vale_twice_born:{
+    group:'cast',name:'Tima Vale Twice-Born',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:1,dexterity:2,resolve:3,focus:2},
+    move:[50,1.12,0,2.134,'The cuffs draw together. Step aside when the hand rises to close the door.',.377],
+    recovery:1.23
+  },
+  parn_exit_law:{
+    group:'cast',name:'Parn Exit-Law',region:'Graven March',
+    opponentTraining:{vigor:3,endurance:2,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[49,2.43,0,2.129,'The latch turns on Parn’s chest. Step sideways as the little door opens.',.64],
+    recovery:1.02
+  },
+  meret_spall_night_engineer:{
+    group:'cast',name:'Meret Spall',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:1,resolve:1,focus:1},
+    move:[49,2.379,0,2.086,'The lamps open one by one. Move sideways before the seventh lights.',.67],
+    recovery:1.15
+  },
+  bessa_vein_weather_bailiff:{
+    group:'cast',name:'Bessa Vein',region:'Hearthmere',
+    grazes:[[39,.25],[48,.30]],
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[57,2.702,0,2.094,'When the vane folds, move against the copper streamers. Three squalls land in succession.',{radius:.53,engage:2.172,centers:[[.377,2.172],[0,2.172],[-.377,2.172]]}],
+    recovery:1.12
+  },
+  nell_orrery_minute_widow:{
+    group:'cast',name:'Nell Orrery',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:2,focus:3},
+    move:[51,1.72,0,2.087,'Nell lifts the little sun. Step past her brass cuff as the three rings cross.',.81],
+    recovery:1.01
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

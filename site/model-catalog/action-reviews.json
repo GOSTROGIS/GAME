@@ -4534,5 +4534,89 @@
       "combat": "25a37dc2a7dc8d59879bddb375a05495f4939347e63737eb7ba07edd4408e7d9"
     },
     "sheetSha256": "27fdd92b7fb71fc87aa0ee6849af7b33e2f865533451676f61d56c9dc480c493"
+  },
+  "cast/roen_fitch_dusk_gardener": {
+    "sha256": "9b9efe71b7cccdefd1ec28287d8b52161826a82468fe0ba08f7c70d4ac122640",
+    "portrait": "site/model-catalog/portraits/cast-roen_fitch_dusk_gardener.webp",
+    "portraitSha256": "2e8bf2a60065b7ad2197de10a5357fac131ab752f33a227b812042a6881182c5",
+    "silhouette": "Short forked beard, sloping shoulders and rolled cuffs. A plaster-white graft rides a smoked lens between two perforated brass filters. Roen parts his hands and lets the flower fly before calling it back.",
+    "rear": "Hooped slat basket under a leather harness. Five swaying branches each carry a main blossom, bud and spray of pointed leaves. The split vestments trail behind the apron.",
+    "views": {
+      "study": "753e63052366ed4a5a70d8798976af232795315f5a0eff60a12cafc461413c53",
+      "side": "4676b1117a88268e213c3628e91316f10fdbfe89349496233e3fc3dc049c2d30",
+      "rear": "36147b559fb80ae74a585f742b7e3c57eca9a4ef101f62d697553d0715aa4c8e",
+      "combat": "4e1e0547c4d00c6aeb32ccef96df081ef90b52a7c248af8ab37f04b116731df8"
+    },
+    "sheetSha256": "6932a8aeae312f4f5a360b75c9fda17171cf96767492f5309cddb593d39091c2"
+  },
+  "cast/tima_vale_twice_born": {
+    "sha256": "59e1a8f69e0f3ed088c202c2d2dc9305e22cb3d2f4ef317b79404e94d31b7efd",
+    "portrait": "assets/characters/npcs/charnel-households/tima-vale-twice-born-v1.png",
+    "portraitSha256": "39854eeb3f6cd7d0de8e35f96d39a63604966890d2ab5ce6e70faa7201599956",
+    "silhouette": "The ancestor wears a patched blue shawl over a checked bodice, with tied linen cuffs and a split indigo apron. She pulls both hands together before turning one palm forward.",
+    "rear": "Plaits wind around a low knot. The shawl swings clear of the waist ties, with a second band of pale flax visible below the apron hem. Both layers follow the moving knees.",
+    "views": {
+      "study": "1158605c2da28e254cf9e639feb37c60a8a73623f5495d14eeb1c1ce685bb35e",
+      "side": "8c65405b47738a2194ce12d6905746f778b5763d6b7c810ed742620973fd49d0",
+      "rear": "2dd4dd010e168938ae69f9e6dc2f8a44edda12e829639d27e9728cd416b0ff90",
+      "combat": "a0a05c715c3438ae7481f0a3704cf6c9f9a2d356a35fadb7e9ce167758c69acf"
+    },
+    "sheetSha256": "67977dd2ecde8ebc884483f17ec4d93cdb15e28b0d87e150aab65f07056a069c"
+  },
+  "cast/parn_exit_law": {
+    "sha256": "cae3ccb8bee8dbfcaa0a3d71d0226ba528fed933e57ac1ba54ac4625929c29a0",
+    "portrait": "assets/characters/npcs/charnel-households/parn-exit-law-v1.png",
+    "portraitSha256": "2a746133437545c89be8bf05c541ba71a917f83ba3ab8366502ef4826be8678c",
+    "silhouette": "A high collar frames the jurist’s pale cheeks. A square enamel-lined door sits in a recess above the ribs. The hinged leaf opens outward as Parn draws his arm aside.",
+    "rear": "Separated curls hang above the nape. Narrow gold-edged seams mark each shoulder and two lines of piping fall to the hem of the fitted coat.",
+    "views": {
+      "study": "7e38baabca2ef5acd93a070f8bd3de7ed2ac8a0dcecab45401887ec025bea5b1",
+      "side": "6e9ad1f40ae02c5e12d063b82599e1032be8d0db60a4809999d2bfd91315dbfe",
+      "rear": "81f7a52ac1c900bc6ccd0d77edf78ea52e5e22f688bb8338b80742ad34079bc6",
+      "combat": "dba59c279b1b757154dc4a479409f8e6054bc1a18dab16e7c23458cfd55041ba"
+    },
+    "sheetSha256": "25e9170e1ccc172e100740a8a083026b4ff7822530b196d8c8fed071968d4df5"
+  },
+  "cast/meret_spall_night_engineer": {
+    "sha256": "0e379d8330c3fd1f24f29aaf1f43aab1608b290e9cce82e01cadc30d1f300197",
+    "portrait": "site/model-catalog/portraits/cast-meret_spall_night_engineer.webp",
+    "portraitSha256": "cc28978de479ef02b05f5c96ef4247bd87226b67fecf895979f544fb0404f666",
+    "silhouette": "Lenses in fine wire frames sit over a brow furrowed by night work. Daylight marks climb one cheek. Seven shutter lamps stand proud of a long split work coat, between a pouch of service keys and rolled inspection orders.",
+    "rear": "A double strap and low knot secure the goggle loops. Separate cables return from the lower lamps to the back. The shoulder feeds enter two brass junctions on the folded collar's lower yoke.",
+    "views": {
+      "study": "efad7f664551ba484facaca42ceab3f36d0c295ae1a4c92359ee9b8489ef0710",
+      "side": "2383a1e16a4b71df918e9deab494af8b0ed8076f941acc7c7e1ce5c2c2e75558",
+      "rear": "12137781797a6986c16a2442b6be49e0707e67008b2258e12be26ff234e860ea",
+      "combat": "9b44da0320dd87aecebf973d90fdbc632987e9eeecf6ea5794dd70511283ab98"
+    },
+    "sheetSha256": "80f57e6785f6076b4c89dd7666b286de8ab308a187c0ff614e3c5eb75c7a3aca"
+  },
+  "cast/bessa_vein_weather_bailiff": {
+    "sha256": "4b355dbfe9a46ee56ac9b0f32d26dcda7fbd18bbf9f3eee630f4732774084653",
+    "portrait": "site/model-catalog/portraits/cast-bessa_vein_weather_bailiff.webp",
+    "portraitSha256": "557ae42a4df01421ffc7ef6c375193c0d2775b669c62a49a33d818c3b4391ba2",
+    "silhouette": "The silver forelock sits above a clear chin and a cutaway stand collar. Six thin leaves on seven hinges close at her wrist. Three lengths of copper ribbon hang from the shoulder clasp.",
+    "rear": "A loose coil and curls sit over a raised collar. Twin cape edges, a shoulder strap and split tails fall between a working satchel and the chart tube.",
+    "views": {
+      "study": "b1ecd2e7cdbced8ec7b99fcd65aa8bca26a25c074de54f5b842f91a0ae3b91fd",
+      "side": "b7c629cbe44b41744381d71d73c65816c153f29c1299dd603f755ab191f80ab8",
+      "rear": "a2333a29890a4dee14d37634039c4db293b8b426f8e25cdb87fa2a6ff6dfce7a",
+      "combat": "91c0c8d95358a693ebc3c383c384382ffc35c708faf0cdacf85df54a9ceee64f"
+    },
+    "sheetSha256": "6c91481fc62edf1d620bc026c07a1850f2ae57dc58fe4c2bb8fb919a0d3f4a69"
+  },
+  "cast/nell_orrery_minute_widow": {
+    "sha256": "2402af199f7546aa0e2952a1873df8fb94aa405a77eca0f450b8a7509f04b8eb",
+    "portrait": "site/model-catalog/portraits/cast-nell_orrery_minute_widow.webp",
+    "portraitSha256": "78327fc5f1ac79d9042a8665ae9722828e3911d876ae117938c819f6bbfacb06",
+    "silhouette": "Brown and silver curls part above the open eyes. A sun and three independently turning brass arcs project from her cuff beneath four distinct scalloped scales.",
+    "rear": "Twists cover the part to the nape behind the earrings. A divided standing collar and notched mourning panels frame the belt and suspended brass lantern.",
+    "views": {
+      "study": "b60442b8df9d1f04df8e513e889fb29d9b38b3a4d8c59029297e0f6bd78983c3",
+      "side": "a9ebcd8ba25c51f48c9e8b2007759153763f4320fa6e97775a018c2ca4f060a6",
+      "rear": "4255fb00f63382099003e4e4f1f02c796d208f8c211f7286e80e784010149b88",
+      "combat": "222dbf2cffe6e92f22672b31fbbb63cc3f564db941f46fd88e051e61b0b7fca5"
+    },
+    "sheetSha256": "29740ee5c70599a7b2325d2d1daee6d281308f7238f84b985ae947a0bbb55556"
   }
 }

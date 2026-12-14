@@ -1,5 +1,5 @@
 {
-  "revision": "60158da3e38fc1cc4f8404b434e2a87978c11e62",
+  "revision": "1ffd5a30c15e657964a4c5457a8ed2170b9c7565",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -858,14 +858,14 @@
       }
     },
     "cast/roen_fitch_dusk_gardener": {
-      "model": "work/actor-drafts/cast/roen_fitch_dusk_gardener/landmark-distal-torso-inset-rig.glb",
-      "sha256": "9f5f91ec6020f87842ab23da621b62606fe4e2c3ccef1e39ce1cb825c6c959d4",
-      "bytes": 4212296,
+      "model": "work/actor-drafts/cast/roen_fitch_dusk_gardener/courtyard/model.glb",
+      "sha256": "9b9efe71b7cccdefd1ec28287d8b52161826a82468fe0ba08f7c70d4ac122640",
+      "bytes": 7553980,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "6bc31ad984838f726895654ee7031aee325adb44",
+        "timestamp": 1797218728
       },
       "candidatePortrait": true
     },
@@ -881,25 +881,25 @@
       }
     },
     "cast/tima_vale_twice_born": {
-      "model": "work/actor-drafts/cast/tima_vale_twice_born/tima-vale-twice-born-cast-rig.glb",
-      "sha256": "2670b7fd0dc3857fad70479117a14375929b578fa17d96927ee0195a8448c219",
-      "bytes": 3352328,
+      "model": "work/actor-drafts/cast/tima_vale_twice_born/courtyard/model.glb",
+      "sha256": "59e1a8f69e0f3ed088c202c2d2dc9305e22cb3d2f4ef317b79404e94d31b7efd",
+      "bytes": 16106688,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796955045,
-        "commit": "51b2d1b28ea6119ab0d7d90eb9bf1520c0eee2e3"
+        "commit": "6bc31ad984838f726895654ee7031aee325adb44",
+        "timestamp": 1797218728
       }
     },
     "cast/parn_exit_law": {
-      "model": "work/actor-drafts/cast/parn_exit_law/landmark-distal-torso-inset-rig.glb",
-      "sha256": "63ef400710a9599e4b37303386333d6f8c3c85bc6ac9e2d2c42c2c07e048ac37",
-      "bytes": 3133896,
+      "model": "work/actor-drafts/cast/parn_exit_law/courtyard/model.glb",
+      "sha256": "cae3ccb8bee8dbfcaa0a3d71d0226ba528fed933e57ac1ba54ac4625929c29a0",
+      "bytes": 9244020,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "1ffd5a30c15e657964a4c5457a8ed2170b9c7565",
+        "timestamp": 1797219355
       }
     },
     "cast/orra_rain_in_ribs": {
@@ -936,14 +936,14 @@
       }
     },
     "cast/meret_spall_night_engineer": {
-      "model": "work/actor-drafts/cast/meret_spall_night_engineer/landmark-surface-rig.glb",
-      "sha256": "f14f2d82ae6476c34436dfe6ffa9b51e53e656b270636b058d7351fa01d7b726",
-      "bytes": 4679580,
+      "model": "work/actor-drafts/cast/meret_spall_night_engineer/courtyard/model.glb",
+      "sha256": "0e379d8330c3fd1f24f29aaf1f43aab1608b290e9cce82e01cadc30d1f300197",
+      "bytes": 10929676,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "6bc31ad984838f726895654ee7031aee325adb44",
+        "timestamp": 1797218728
       },
       "candidatePortrait": true
     },
@@ -982,26 +982,26 @@
       "candidatePortrait": true
     },
     "cast/bessa_vein_weather_bailiff": {
-      "model": "work/actor-drafts/cast/bessa_vein_weather_bailiff/landmark-torso-inset-rig.glb",
-      "sha256": "a789d1a1650cacd5bb66bfbd6507cded3742389d8509735d1ac72faab0b50eca",
-      "bytes": 4136112,
+      "model": "work/actor-drafts/cast/bessa_vein_weather_bailiff/courtyard/model.glb",
+      "sha256": "4b355dbfe9a46ee56ac9b0f32d26dcda7fbd18bbf9f3eee630f4732774084653",
+      "bytes": 9175496,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "6bc31ad984838f726895654ee7031aee325adb44",
+        "timestamp": 1797218728
       },
       "candidatePortrait": true
     },
     "cast/nell_orrery_minute_widow": {
-      "model": "work/actor-drafts/cast/nell_orrery_minute_widow/landmark-torso-inset-rig.glb",
-      "sha256": "263fb3c5034f14fef388c9b33b4bb058058c8bde48b0ea8d0d3d8257eb8e7b0c",
-      "bytes": 4152600,
+      "model": "work/actor-drafts/cast/nell_orrery_minute_widow/courtyard/model.glb",
+      "sha256": "2402af199f7546aa0e2952a1873df8fb94aa405a77eca0f450b8a7509f04b8eb",
+      "bytes": 10187388,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949573,
-        "commit": "b07b88cd2a5abb9a404a85a9d56b56019f303d17"
+        "commit": "6bc31ad984838f726895654ee7031aee325adb44",
+        "timestamp": 1797218728
       },
       "candidatePortrait": true
     },

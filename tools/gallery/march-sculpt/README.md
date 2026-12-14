@@ -1545,3 +1545,14 @@ Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CA
 * [Bek Tallow](../../../docs/animation/bek-tallow-patient-zero-of-policy.gif) · `bektallow.py` · Contact falls on frame 49 at 24 fps.
 * [Pell Nacreyear](../../../docs/animation/pell-nacreyear-road-witness.gif) · `pellnacreyear.py` · Contact falls on frame 49 at 24 fps.
 * [Gannet Triune](../../../docs/animation/gannet-triune-veto-clerk.gif) · `gannettriune.py` · Contact falls on frame 45 at 24 fps.
+
+### The missing half hour
+
+Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+
+* [Roen Fitch](../../../docs/animation/roen-fitch-dusk-gardener.gif) · `roenfitch.py` · Contact falls on frame 53 at 24 fps.
+* [Tima Vale Twice-Born](../../../docs/animation/tima-vale-twice-born.gif) · `timavale.py` · Contact falls on frame 50 at 24 fps.
+* [Parn Exit-Law](../../../docs/animation/parn-exit-law.gif) · `parnexit.py` · Contact falls on frame 49 at 24 fps.
+* [Meret Spall](../../../docs/animation/meret-spall-night-engineer.gif) · `meretspall.py` · Contact falls on frame 49 at 24 fps.
+* [Bessa Vein](../../../docs/animation/bessa-vein-weather-bailiff.gif) · `bessavein.py` · Contact falls on frame 57 at 24 fps.
+* [Nell Orrery](../../../docs/animation/nell-orrery-minute-widow.gif) · `nellorrery.py` · Contact falls on frame 51 at 24 fps.

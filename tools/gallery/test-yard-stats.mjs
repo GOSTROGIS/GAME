@@ -414,6 +414,17 @@ test('the six petitioners at the well keep the same growth rules across their di
   checkOpponentPresets(ids);
 });
 
+test('the six witnesses of the missing half hour keep the same growth rules across their different callings',()=>{
+  const ids=['roen_fitch_dusk_gardener', 'tima_vale_twice_born', 'parn_exit_law', 'meret_spall_night_engineer', 'bessa_vein_weather_bailiff', 'nell_orrery_minute_widow'];
+  const regions=['Hollow Abbey', 'Graven March', 'Graven March', 'Hearthmere', 'Hearthmere', 'Hearthmere'];
+  for(const [i,id] of ids.entries()){
+    assert.equal(legacyProfiles[id].name,EXPANSION_CHARACTERS.find(person=>person.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,regions[i]);
+  }
+  checkOpponentPresets(ids);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

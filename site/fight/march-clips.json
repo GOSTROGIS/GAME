@@ -2650,6 +2650,17 @@
       "Yield": 36
     }
   },
+  "4b355dbfe9a46ee56ac9b0f32d26dcda7fbd18bbf9f3eee630f4732774084653": {
+    "key": "cast/bessa_vein_weather_bailiff",
+    "frames": {
+      "Idle": 116,
+      "Move": 42,
+      "Attack": 86,
+      "Hit": 28,
+      "Victory": 104,
+      "Yield": 84
+    }
+  },
   "23824439f899d35daf766ed2a92feddd58bf1aa1e09d5ab535eaffe482a6084e": {
     "key": "cast/bodil_knell",
     "frames": {
@@ -3805,6 +3816,17 @@
       "Yield": 70
     }
   },
+  "0e379d8330c3fd1f24f29aaf1f43aab1608b290e9cce82e01cadc30d1f300197": {
+    "key": "cast/meret_spall_night_engineer",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "9c5594a87bec306c0dd036d87af0f9988f08a408b77b0a4f5313980dfedbd3b0": {
     "key": "cast/mila_thrum",
     "frames": {
@@ -3891,6 +3913,17 @@
       "Hit": 19,
       "Victory": 78,
       "Yield": 56
+    }
+  },
+  "2402af199f7546aa0e2952a1873df8fb94aa405a77eca0f450b8a7509f04b8eb": {
+    "key": "cast/nell_orrery_minute_widow",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "cf98070d171c59fe6dcf73572c880215d6f666d40b4085d27cbedeadacfcda54": {
@@ -4168,6 +4201,17 @@
       "Yield": 61
     }
   },
+  "cae3ccb8bee8dbfcaa0a3d71d0226ba528fed933e57ac1ba54ac4625929c29a0": {
+    "key": "cast/parn_exit_law",
+    "frames": {
+      "Idle": 112,
+      "Move": 43,
+      "Attack": 92,
+      "Hit": 27,
+      "Victory": 118,
+      "Yield": 98
+    }
+  },
   "b507060daec3f7f31120d9301cbc259b307042d286c0b3e33ad11ed50cf6a876": {
     "key": "cast/pavo_silt",
     "frames": {
@@ -4342,6 +4386,17 @@
       "Hit": 27,
       "Victory": 96,
       "Yield": 78
+    }
+  },
+  "9b9efe71b7cccdefd1ec28287d8b52161826a82468fe0ba08f7c70d4ac122640": {
+    "key": "cast/roen_fitch_dusk_gardener",
+    "frames": {
+      "Idle": 104,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 31,
+      "Victory": 136,
+      "Yield": 91
     }
   },
   "4223c1ce63bc1b2be21b4e967bc9c0c91fc2a44fd80bb837fe56761dfaa29812": {
@@ -4694,6 +4749,17 @@
       "Hit": 18,
       "Victory": 74,
       "Yield": 54
+    }
+  },
+  "59e1a8f69e0f3ed088c202c2d2dc9305e22cb3d2f4ef317b79404e94d31b7efd": {
+    "key": "cast/tima_vale_twice_born",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "0ef40fae1372ce713768af830b2fe6dfba8967f2a1fcb34e64c36440635b53aa": {

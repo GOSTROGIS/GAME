@@ -2150,6 +2150,56 @@ Gannet brought the petition to the well. Three councils read the name. Three han
 
 Gannet raises one glove, then the other. Step wide as the third swings free. Contact falls on frame 45 at 24 fps.
 
+## The missing half hour
+
+### Roen Fitch
+
+[Strike](animation/roen-fitch-dusk-gardener.gif) · [Four views](../site/model-catalog/views/cast-roen_fitch_dusk_gardener.webp) · [Face study](roen-fitch-dusk-gardener-face.jpg)
+
+Roen rinsed the dressing in a jar of well water. By morning a thin white bloom had opened on the cloth. He recognized the petal scars of the cutting he had once planted in the ward.
+
+When his palms part, the graft leaves the glass. Step across its path before the flower opens. Contact falls on frame 53 at 24 fps.
+
+### Tima Vale Twice-Born
+
+[Strike](animation/tima-vale-twice-born.gif) · [Four views](../site/model-catalog/views/cast-tima_vale_twice_born.webp) · [Face study](tima-vale-twice-born-face.jpg)
+
+Tima pressed the bloom between two old census leaves. Beneath it lay the order sealing the village. She traced the letters with a finger too small for the ring that had made the mark.
+
+The cuffs draw together. Step aside when the hand rises to close the door. Contact falls on frame 50 at 24 fps.
+
+### Parn Exit-Law
+
+[Strike](animation/parn-exit-law.gif) · [Four views](../site/model-catalog/views/cast-parn_exit_law.webp) · [Face study](parn-exit-law-face.jpg)
+
+Parn took the order through the door in his ribs. On the far side a roomful of children reached up for the handle. He had written the law governing that door without ever standing on their side of it.
+
+The latch turns on Parn’s chest. Step sideways as the little door opens. Contact falls on frame 49 at 24 fps.
+
+### Meret Spall
+
+[Strike](animation/meret-spall-night-engineer.gif) · [Four views](../site/model-catalog/views/cast-meret_spall_night_engineer.webp) · [Face study](meret-spall-night-engineer-face.jpg)
+
+The handle turned the instant Meret started the dawn engine. She entered the restart half an hour late. Her relief crew had time to cross the brightening yard before the first shaft of daylight struck the dial.
+
+The lamps open one by one. Move sideways before the seventh lights. Contact falls on frame 49 at 24 fps.
+
+### Bessa Vein
+
+[Strike](animation/bessa-vein-weather-bailiff.gif) · [Four views](../site/model-catalog/views/cast-bessa_vein_weather_bailiff.webp) · [Face study](bessa-vein-weather-bailiff-face.jpg)
+
+Bessa held the new log against a rain gauge. A whole shower had fallen in the missing half hour. At the bottom of the glass she found the wet roof of her family home.
+
+When the vane folds, move against the copper streamers. Three squalls land in succession. Contact falls on frame 57 at 24 fps.
+
+### Nell Orrery
+
+[Strike](animation/nell-orrery-minute-widow.gif) · [Four views](../site/model-catalog/views/cast-nell_orrery_minute_widow.webp) · [Face study](nell-orrery-minute-widow-face.jpg)
+
+Nell found the house inside the last drop. A neighbor was still leaning out to catch it. Nell held the minute open until she could read the number on the door, then wrote it on the back of a hospice dressing.
+
+Nell lifts the little sun. Step past her brass cuff as the three rings cross. Contact falls on frame 51 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

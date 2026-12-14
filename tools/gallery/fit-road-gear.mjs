@@ -52,6 +52,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Seat the brow clip on the gilt upper rim, clear of both lenses.
+  meret_spall_night_engineer:{Head:[.228,.434,.329]},
   // Use the central brow mount instead of a thin spur of coral.
   lantern_gilled_raider:{Head:[-.0286,.1341,.380]},
   // Clear all four clay seals as the mirror folds against the cowl.

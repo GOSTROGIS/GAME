@@ -106,6 +106,10 @@ const pairedStrikes={
   king_ash_without_country:{frames:[53,57],share:.27},
 };
 const markedStrikes={
+  bessa_vein_weather_bailiff:{
+    frames:[39,48,57],shares:[.25,.30],radius:.53,
+    centers:[[.377,2.172],[0,2.172],[-.377,2.172]],
+  },
   pella_vein_keeper_of_last_failure:{
     frames:[36,43,50,57,64],shares:[.12,.14,.17,.21],radius:.495,
     centers:[[-.44,1.995],[-.22,1.995],[0,1.995],[.22,1.995],[.44,1.995]],
