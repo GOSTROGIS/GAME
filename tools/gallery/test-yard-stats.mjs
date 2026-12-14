@@ -54,6 +54,20 @@ test('Infirmary recruits spend the same ten ranks per challenge tier and share p
   checkOpponentPresets(recruits.map(actor=>actor.id));
 });
 
+test('the five letter-cart leaders keep their house assignments and separate training',()=>{
+  const leaders={mirla_seton:'ash_porters',stellan_kay:'glass_witnesses',
+    luthra_sift:'cinder_vigil',ursella_finch:'pale_assize'};
+  for(const [id,house] of Object.entries(leaders)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  assert.equal(legacyProfiles.sera_dusk.group,'cast');
+  checkOpponentPresets(['sera_dusk',...Object.keys(leaders)]);
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

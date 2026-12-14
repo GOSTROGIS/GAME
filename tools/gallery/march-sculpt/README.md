@@ -1301,3 +1301,13 @@ Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CA
 * [Della Quorum](../../../docs/animation/della-quorum-unseated-cost.gif) · `della.py` · Contact falls on frame 49 at 24 fps.
 * [Cail Orren](../../../docs/animation/cail-orren-executor-face-without-body.gif) · `cail.py` · Contact falls on frame 43 at 24 fps.
 * [Subcanon Liora](../../../docs/animation/subcanon-liora-seventh-apology.gif) · `liora.py` · Contact falls on frame 50 at 24 fps.
+
+### The paper ring
+
+For Sera Dusk compare the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with the original letter-cart painting. For the four new register leaders check the faction portrait and rear construction. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+
+* [Sera Dusk](../../../docs/animation/sera-dusk.gif) · `sera.py` · Contact falls on frame 44 at 24 fps.
+* [Mirla Seton](../../../docs/animation/mirla-seton.gif) · `mirla.py` · Contact falls on frame 48 at 24 fps.
+* [Luthra Sift](../../../docs/animation/luthra-sift.gif) · `luthra.py` · Contact falls on frame 49 at 24 fps.
+* [Stellan Kay](../../../docs/animation/stellan-kay.gif) · `stellan.py` · Contact falls on frame 55 at 24 fps.
+* [Ursella Finch](../../../docs/animation/ursella-finch.gif) · `ursella.py` · Contact falls on frame 49 at 24 fps.

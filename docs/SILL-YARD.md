@@ -1084,6 +1084,48 @@ Liora lifted her veil to apologise. The first six apologies cast six shadows thr
 
 The landscapes fold away, one pair at a time. Step aside as the glass opens and her palm rises. Contact falls on frame 50 at 24 fps.
 
+## The paper ring
+
+### Sera Dusk
+
+[Strike](animation/sera-dusk.gif) · [Four views](../site/model-catalog/views/cast-sera_dusk.webp) · [Face study](sera-dusk-face.jpg)
+
+Sera could still remember the size of the hand. She cut a strip from the letter in the shoe and made a paper ring before the last memory went. At Ember Gate she asked the first porter to try it on.
+
+She opens her palm. Step aside before the three summons arrive. Contact falls on frame 44 at 24 fps.
+
+### Mirla Seton
+
+[Strike](animation/mirla-seton.gif) · [Four views](../site/model-catalog/views/register-mirla_seton.webp) · [Face study](mirla-seton-face.jpg)
+
+The ring slipped over Mirla’s smallest finger. She dropped it into the empty basket beside the six sleeping workers. A voice, old enough to call her a child, asked her to take it to the bride.
+
+She drops the red shoulder, then drives straight ahead. Clear the pad as she rises. Contact falls on frame 48 at 24 fps.
+
+### Luthra Sift
+
+[Strike](animation/luthra-sift.gif) · [Four views](../site/model-catalog/views/register-luthra_sift.webp) · [Face study](luthra-sift-face.jpg)
+
+Luthra tucked the ring beneath the hem of her wedding quilt. The kiln recited the vows again. Between the promise and the reply she heard a distress call tapped against glass.
+
+The wedding thread rises between the hoop and bobbin. Sidestep as it snaps taut. Contact falls on frame 49 at 24 fps.
+
+### Stellan Kay
+
+[Strike](animation/stellan-kay.gif) · [Four views](../site/model-catalog/views/register-stellan_kay.webp) · [Face study](stellan-kay-face.jpg)
+
+The message came back along the crack in Stellan’s pane. His reflection had both hands flat against the glass. A third hand was tapping from the other side. Stellan dusted the pane with flour and sent the print to Ursella.
+
+The shutters close, then seven splinters rise over the glass. Move across the arc as they turn. Contact falls on frame 55 at 24 fps.
+
+### Ursella Finch
+
+[Strike](animation/ursella-finch.gif) · [Four views](../site/model-catalog/views/register-ursella_finch.webp) · [Face study](ursella-finch-face.jpg)
+
+Ursella recognised the baker by the old burn on his thumb. His bride had died at Ember Gate with a ring of paper on her finger. Before the judges arrived she put the print on the balance and opened the mouse’s box.
+
+Ursella raises the bitten loaf. Sidestep the golden paw print when the wax pan drops. Contact falls on frame 49 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

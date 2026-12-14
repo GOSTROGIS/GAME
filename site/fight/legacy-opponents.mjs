@@ -920,6 +920,36 @@ export const legacyProfiles={
     move:[46,1.24,0,2.11,'Five shutters light in sequence. Step clear as both shadows turn to face you.',.59],
     recovery:1.04
   },
+  sera_dusk:{
+    group:'cast',name:'Sera Dusk',region:'Graven March',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:2,resolve:3},
+    move:[44,2.878,0,2.103,'She opens her palm. Step aside before the three summons arrive.',{radius:.586,engage:2.292}],
+    recovery:1.0
+  },
+  mirla_seton:{
+    group:'register',catalog:'register',register:'ash_porters',name:'Mirla Seton',region:'Ember Gate',
+    opponentTraining:{vigor:3,endurance:3,strength:2,dexterity:1,resolve:1},
+    move:[48,2.26,0,2.16,'She drops the red shoulder, then drives straight ahead. Clear the pad as she rises.',.49],
+    recovery:1.07
+  },
+  luthra_sift:{
+    group:'register',catalog:'register',register:'cinder_vigil',name:'Luthra Sift',region:'Smothered Kiln',
+    opponentTraining:{vigor:2,endurance:1,dexterity:2,resolve:2,focus:3},
+    move:[49,2.049,0,2.22,'The wedding thread rises between the hoop and bobbin. Sidestep as it snaps taut.',.58],
+    recovery:1.05
+  },
+  stellan_kay:{
+    group:'register',catalog:'register',register:'glass_witnesses',name:'Stellan Kay',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:1,dexterity:3,resolve:2,focus:3},
+    move:[55,2.53,0,2.64,'The shutters close, then seven splinters rise over the glass. Move across the arc as they turn.',.57],
+    recovery:1.17
+  },
+  ursella_finch:{
+    group:'register',catalog:'register',register:'pale_assize',name:'Ursella Finch',region:'Pale Measure',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:4,focus:1},
+    move:[49,3.192,0,2.09,'Ursella raises the bitten loaf. Sidestep the golden paw print when the wax pan drops.',.54],
+    recovery:1.15
+  },
   della_quorum_unseated_cost:{
     group:'cast',name:'Della Quorum',region:'Hearthmere',
     opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:3,focus:2},

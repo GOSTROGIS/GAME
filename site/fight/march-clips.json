@@ -3343,6 +3343,17 @@
       "Yield": 74
     }
   },
+  "62dd0fa48b5edc9274ed28a1fc49be7b6d74622f96e78840c651219f5acdc8da": {
+    "key": "cast/sera_dusk",
+    "frames": {
+      "Idle": 112,
+      "Move": 40,
+      "Attack": 84,
+      "Hit": 24,
+      "Victory": 102,
+      "Yield": 78
+    }
+  },
   "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8": {
     "key": "cast/sera_tillow",
     "frames": {
@@ -4179,6 +4190,17 @@
       "Yield": 76
     }
   },
+  "6a64ae42c8218dc8530e5a0ddbdcdb7f49f385094fe4e0b8db30888861a59dac": {
+    "key": "register/luthra_sift",
+    "frames": {
+      "Idle": 132,
+      "Move": 46,
+      "Attack": 96,
+      "Hit": 30,
+      "Victory": 114,
+      "Yield": 90
+    }
+  },
   "88fd4e9dffece60a7807dba03ad8d1aba0c83b386de5ebf7fece915a4bf17950": {
     "key": "register/mardek_twice_paid",
     "frames": {
@@ -4209,6 +4231,17 @@
       "Attack": 82,
       "Hit": 22,
       "Victory": 94,
+      "Yield": 76
+    }
+  },
+  "14bfe9a43e05d2d72578cb669b880816bf91b8d75c46e6a8c3bc62e13c400e0c": {
+    "key": "register/mirla_seton",
+    "frames": {
+      "Idle": 118,
+      "Move": 46,
+      "Attack": 90,
+      "Hit": 26,
+      "Victory": 108,
       "Yield": 76
     }
   },
@@ -4421,6 +4454,17 @@
       "Yield": 81
     }
   },
+  "c0cc8a8ccc6bfb2ad3656a3d74f31a2b53172f4427425666e7210ff823a7777c": {
+    "key": "register/stellan_kay",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8": {
     "key": "register/sump_ox",
     "frames": {
@@ -4485,6 +4529,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 78
+    }
+  },
+  "7760118f910e31b96d6a4ca6a5d8982e42d6f39e96d2d5ac92ae18d5f468b9fc": {
+    "key": "register/ursella_finch",
+    "frames": {
+      "Idle": 114,
+      "Move": 48,
+      "Attack": 98,
+      "Hit": 26,
+      "Victory": 109,
+      "Yield": 86
     }
   },
   "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f": {

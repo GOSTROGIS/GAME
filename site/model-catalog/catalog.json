@@ -1,5 +1,5 @@
 {
-  "revision": "e69ffac4bf9e8d82a54ff6d10e46866fca828510",
+  "revision": "5f966a91895e9b36ea8f79cf22c024256d5512b6",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -486,14 +486,14 @@
       }
     },
     "cast/sera_dusk": {
-      "model": "work/actor-drafts/cast/sera_dusk/sera-dusk-cast-rig.glb",
-      "sha256": "bf8e8d29ee582726b68b8f08707eb560e4a5dc5ef6c323a9fb7b82d4cc6edc98",
-      "bytes": 3681152,
+      "model": "work/actor-drafts/cast/sera_dusk/courtyard/model.glb",
+      "sha256": "62dd0fa48b5edc9274ed28a1fc49be7b6d74622f96e78840c651219f5acdc8da",
+      "bytes": 13670784,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "5f966a91895e9b36ea8f79cf22c024256d5512b6",
+        "timestamp": 1797207242
       }
     },
     "cast/mott_vane": {
@@ -7721,6 +7721,50 @@
       "studio": {
         "commit": "ae81e25d0fc4fb276d0306540ba4d830c1c4aa4e",
         "timestamp": 1797205412
+      }
+    },
+    "register/mirla_seton": {
+      "model": "work/actor-drafts/register/mirla_seton/courtyard/model.glb",
+      "sha256": "14bfe9a43e05d2d72578cb669b880816bf91b8d75c46e6a8c3bc62e13c400e0c",
+      "bytes": 12917128,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "5f966a91895e9b36ea8f79cf22c024256d5512b6",
+        "timestamp": 1797207242
+      }
+    },
+    "register/stellan_kay": {
+      "model": "work/actor-drafts/register/stellan_kay/courtyard/model.glb",
+      "sha256": "c0cc8a8ccc6bfb2ad3656a3d74f31a2b53172f4427425666e7210ff823a7777c",
+      "bytes": 10568844,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "5f966a91895e9b36ea8f79cf22c024256d5512b6",
+        "timestamp": 1797207242
+      }
+    },
+    "register/luthra_sift": {
+      "model": "work/actor-drafts/register/luthra_sift/courtyard/model.glb",
+      "sha256": "6a64ae42c8218dc8530e5a0ddbdcdb7f49f385094fe4e0b8db30888861a59dac",
+      "bytes": 11724572,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "5f966a91895e9b36ea8f79cf22c024256d5512b6",
+        "timestamp": 1797207242
+      }
+    },
+    "register/ursella_finch": {
+      "model": "work/actor-drafts/register/ursella_finch/courtyard/model.glb",
+      "sha256": "7760118f910e31b96d6a4ca6a5d8982e42d6f39e96d2d5ac92ae18d5f468b9fc",
+      "bytes": 12433092,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "5f966a91895e9b36ea8f79cf22c024256d5512b6",
+        "timestamp": 1797207242
       }
     }
   }

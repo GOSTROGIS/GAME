@@ -204,7 +204,7 @@ P0 marks a broken silhouette, body, load-bearing contact or central identity cue
 
 ## Reviewed replacements
 
-Original findings 138 · Reviewed replacements 67 · Still open 71. Select a name for the current views or a hash for motion evidence.
+Original findings 138 · Reviewed replacements 68 · Still open 70. Select a name for the current views or a hash for motion evidence.
 
 | Model | Original priority | Replacement | Review notes |
 | --- | --- | --- | --- |
@@ -250,6 +250,7 @@ Original findings 138 · Reviewed replacements 67 · Still open 71. Select a nam
 | [cast/kora_path](../site/model-catalog/views/cast-kora_path.webp) | P1 | [`8932ff61ce`](animation/kora-path.gif) | The surveyor carries a long pointed staff beside the folded front panels of a grey coat. Rolled maps fan out above the leather pack. A striped measure hangs loose beside it. |
 | [cast/marn_upland](../site/model-catalog/views/cast-marn_upland.webp) | P1 | [`eb3b080782`](animation/marn-upland.gif) | Marn holds the warm stone palm up below a row of leather pouches. A brass carrying frame keeps the stones stacked above the satchel. |
 | [cast/iri_north](../site/model-catalog/views/cast-iri_north.webp) | P0 | [`05e7900ba2`](animation/iri-north.gif) | Iri holds the brass mirror by its ring, clear of the long crossed panels and the hard case. Gilt edging picks out a pair of eyes at the back vents beneath the blue shoulder cloth. |
+| [cast/sera_dusk](../site/model-catalog/views/cast-sera_dusk.webp) | P2 | [`62dd0fa48b`](animation/sera-dusk.gif) | Sera rests articulated gloved fingers beside the ledger satchel. Two brass scopes sit under a narrow crossbelt with a pair of brass death tags at its crossing. The black mantle rises to a lined standing collar. A diagonal strap crosses the shoulder and four worn coat panels move apart at the side and center vents. |
 | [cast/netta_aster](../site/model-catalog/views/cast-netta_aster.webp) | P0 | [`e9e8835640`](animation/netta-aster.gif) | Netta lifts her gaze above the red scarf and carries a latched case by its handle. A diagonal strap crosses the top of a rigid pack above a pair of worn riding boots. |
 | [cast/arch_lumen_seraphel_orr](../site/model-catalog/views/cast-arch_lumen_seraphel_orr.webp) | P0 | [`0b9e6c1221`](animation/arch-lumen-seraphel-orr.gif) | The white veil separates from the dark grille. A missing length of tracery breaks the upper arc of the gilded rose. Fine jointed gloves fall beside the greaves. The rose stands off the back of the hood in profile. Fluting at the toes, strips of gold edging and a pleated train remain visible from the side. |
 | [cast/canoness_vael_kindly_knife](../site/model-catalog/views/cast-canoness_vael_kindly_knife.webp) | P2 | [`5b3ee35f73`](animation/canoness-vael-kindly-knife.gif) | The closed nacre veil falls in scalloped pleats below the shoulders. Fine rows of gilt stitching lead into a fitted breastpiece. A long embroidered point hangs between the greaves above the ankles. Six lancet windows retain their staggered hinges and inset tracery. Both hip plates clear the turned edges of the stole across all 394 frames. The lifted glove gathers all six lights back into the palm. |
