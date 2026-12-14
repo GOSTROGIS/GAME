@@ -1609,3 +1609,13 @@ Match each keeper to the [original character entry](../../../packages/content/sr
 * [Iress Pike](../../../docs/animation/iress-pike-thaw-witness.gif) · `iresspike.py` · Contact falls on frame 49 at 24 fps.
 * [Mora Quay](../../../docs/animation/mora-quay-dry-berth-steward.gif) · `moraquay.py` · Contact falls on frame 48 at 24 fps.
 * [Brin Oss](../../../docs/animation/brin-oss-return-water-carrier.gif) · `brinoss.py` · Contact falls on frame 52 at 24 fps.
+
+### The farther bank
+
+This group completes the 68 P1 entries for the cast. The [roster test](../test-yard-stats.mjs) reads the [audit](../../../docs/NON-MARCH-CAST-AUDIT.md) through `audit-yard.mjs --csv` and verifies both the review status and the Yard link for each actor. Rin and Elo come from the Unwritten Roads paintings. Ilse, Garran and Orris come from Grave Tithe.
+
+* [Rin Waymark](../../../docs/animation/rin-waymark.gif) · `rinwaymark.py` · Contact falls on frame 49 at 24 fps.
+* [Elo Veer](../../../docs/animation/elo-veer.gif) · `eloveer.py` · Contact falls on frame 50 at 24 fps.
+* [Ilse Crow](../../../docs/animation/ilse-crow.gif) · `ilsecrow.py` · Contact falls on frame 44 at 24 fps.
+* [Garran Low](../../../docs/animation/garran-low.gif) · `garranlow.py` · Contact falls on frame 48 at 24 fps.
+* [Orris Pale](../../../docs/animation/orris-pale.gif) · `orrispale.py` · Contact falls on frame 50 at 24 fps.

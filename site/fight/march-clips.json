@@ -3189,6 +3189,17 @@
       "Yield": 55
     }
   },
+  "02417dee52ca1c77244c7cd4e523d6be0aea4b239eca1ac5178d5f3d7786df4d": {
+    "key": "cast/elo_veer",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "4b24b22acf1a2acc5ca42d0d8b8cd7df31209ea8fccc4d32826e14d60ad1e0ed": {
     "key": "cast/elva_lehr",
     "frames": {
@@ -3387,6 +3398,17 @@
       "Yield": 94
     }
   },
+  "4ee7873870ebf1382b3358d541b625d097b9978c2007621632f58eed93717c59": {
+    "key": "cast/garran_low",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "02b26c60c00f6814688bfd0dc7265351b35f10061956762afd42592744e30a68": {
     "key": "cast/gatewarden_nhal",
     "frames": {
@@ -3506,6 +3528,17 @@
       "Hit": 18,
       "Victory": 70,
       "Yield": 46
+    }
+  },
+  "196528f2027eb875e8191b8670b9c62f21fcd00c9685ec6b12ea29617db1b1e8": {
+    "key": "cast/ilse_crow",
+    "frames": {
+      "Idle": 112,
+      "Move": 42,
+      "Attack": 84,
+      "Hit": 26,
+      "Victory": 102,
+      "Yield": 78
     }
   },
   "13dd57d37b967610998bfe3ad907f39ac58be30aa3555ed524715fe1dd387861": {
@@ -4366,6 +4399,17 @@
       "Yield": 95
     }
   },
+  "6c0ee4c7be412ceb08b5c874ad2b58d72c0b273a3a37d47366cf81edcc8a94ef": {
+    "key": "cast/orris_pale",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24": {
     "key": "cast/orsa_glint",
     "frames": {
@@ -4617,6 +4661,17 @@
       "Hit": 20,
       "Victory": 81,
       "Yield": 63
+    }
+  },
+  "32453013f3adf02a103fe3f82c555c9b06fe6c2055abdf79e9a84c8b36751f95": {
+    "key": "cast/rin_waymark",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "ddd1e6bfd76e16f4f462caa7afd8b982c6a56eb703f9ce9b6ada7190cdf628ec": {

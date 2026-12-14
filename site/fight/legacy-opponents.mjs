@@ -1404,6 +1404,36 @@ export const legacyProfiles={
     move:[52,1.94,0,2.080,'The two weights fall together. Step to the side as Brin inclines the arch.',.82],
     recovery:1.06
   },
+  rin_waymark:{
+    group:'cast',name:'Rin Waymark',region:'Dunmire',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:2,focus:1},
+    move:[49,2.213,0,2.178,'Rin lays the short measure across the road. Step outside the long sweep.',.67],
+    recovery:1.15
+  },
+  elo_veer:{
+    group:'cast',name:'Elo Veer',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:1,resolve:2,focus:2},
+    move:[50,1.41,0,2.111,'Watch the cord tighten. Step out as the weight swings forward.',.411],
+    recovery:1.23
+  },
+  ilse_crow:{
+    group:'cast',name:'Ilse Crow',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[44,2.474,0,2.09,'When the wax opens, step aside as the folded crow takes flight.',.312],
+    recovery:1.14
+  },
+  garran_low:{
+    group:'cast',name:'Garran Low',region:'Graven March',
+    opponentTraining:{vigor:3,endurance:2,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[48,2.66,0,2.147,'Garran checks the needle. Leave the line of the dial as the lid flips upright.',.62],
+    recovery:1
+  },
+  orris_pale:{
+    group:'cast',name:'Orris Pale',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[50,1.69,0,2.072,'Orris lifts the vial to his eye. Slip past the bottle as the ash leaves the dish.',.84],
+    recovery:1.06
+  },
   king_ash_without_country:{
     group:'bosses',name:'The King of Ash Without a Country',
     training:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},

@@ -1,5 +1,5 @@
 {
-  "revision": "f93b41b25f0ae5dae279f0b799e55c77d5083431",
+  "revision": "297021376e76c5f566333ee73e9acb7171ecc3ae",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -464,25 +464,25 @@
       }
     },
     "cast/rin_waymark": {
-      "model": "work/actor-drafts/cast/rin_waymark/landmark-surface-rig.glb",
-      "sha256": "97a7d2cf7e79bcacfd44c2b84bff9841f807548204c1f63415c36ae579cb3089",
-      "bytes": 4770928,
+      "model": "work/actor-drafts/cast/rin_waymark/courtyard/model.glb",
+      "sha256": "32453013f3adf02a103fe3f82c555c9b06fe6c2055abdf79e9a84c8b36751f95",
+      "bytes": 13518828,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "297021376e76c5f566333ee73e9acb7171ecc3ae",
+        "timestamp": 1797221800
       }
     },
     "cast/elo_veer": {
-      "model": "work/actor-drafts/cast/elo_veer/landmark-distal-torso-inset-rig.glb",
-      "sha256": "6d3688f8624555f7f8fdf1795ea06c37e4138c04c51ea03cbdc8368b2a45765c",
-      "bytes": 4196840,
+      "model": "work/actor-drafts/cast/elo_veer/courtyard/model.glb",
+      "sha256": "02417dee52ca1c77244c7cd4e523d6be0aea4b239eca1ac5178d5f3d7786df4d",
+      "bytes": 12673300,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "297021376e76c5f566333ee73e9acb7171ecc3ae",
+        "timestamp": 1797221800
       }
     },
     "cast/sera_dusk": {
@@ -508,25 +508,25 @@
       }
     },
     "cast/ilse_crow": {
-      "model": "work/actor-drafts/cast/ilse_crow/ilse-crow-cast-rig.glb",
-      "sha256": "38ed77b2c663c443f0885f83309e621fb3746ceac418ecc1113563b19d0e69f6",
-      "bytes": 3834572,
+      "model": "work/actor-drafts/cast/ilse_crow/courtyard/model.glb",
+      "sha256": "196528f2027eb875e8191b8670b9c62f21fcd00c9685ec6b12ea29617db1b1e8",
+      "bytes": 11120708,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796954420,
-        "commit": "3d3384780821bdf7b2fe8ed5dc36a196d1f66e55"
+        "commit": "297021376e76c5f566333ee73e9acb7171ecc3ae",
+        "timestamp": 1797221800
       }
     },
     "cast/garran_low": {
-      "model": "work/actor-drafts/cast/garran_low/landmark-rig.glb",
-      "sha256": "ede37c0dc93219ada357be5d25f02a37b2b1942590f332c12fb76b485027ae9d",
-      "bytes": 3725524,
+      "model": "work/actor-drafts/cast/garran_low/courtyard/model.glb",
+      "sha256": "4ee7873870ebf1382b3358d541b625d097b9978c2007621632f58eed93717c59",
+      "bytes": 13551160,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948954,
-        "commit": "6e4f70f515ffe598dba06a590bffdec14337cb11"
+        "commit": "297021376e76c5f566333ee73e9acb7171ecc3ae",
+        "timestamp": 1797221800
       }
     },
     "cast/netta_aster": {
@@ -541,14 +541,14 @@
       }
     },
     "cast/orris_pale": {
-      "model": "work/actor-drafts/cast/orris_pale/landmark-distal-torso-inset-rig.glb",
-      "sha256": "134650526054c9a3d90f698e130ff35e27d5027aa805fb79e5e7f04d334e92b6",
-      "bytes": 3480108,
+      "model": "work/actor-drafts/cast/orris_pale/courtyard/model.glb",
+      "sha256": "6c0ee4c7be412ceb08b5c874ad2b58d72c0b273a3a37d47366cf81edcc8a94ef",
+      "bytes": 12021416,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796949175,
-        "commit": "2120090380e605a77a7cc91ebdf509e4356bce53"
+        "commit": "297021376e76c5f566333ee73e9acb7171ecc3ae",
+        "timestamp": 1797221800
       }
     },
     "cast/arch_lumen_seraphel_orr": {

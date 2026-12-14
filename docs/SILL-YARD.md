@@ -2434,6 +2434,48 @@ Brin drew a cup from each of the three supply loops. He tasted a spring that had
 
 The two weights fall together. Step to the side as Brin inclines the arch. Contact falls on frame 52 at 24 fps.
 
+## The farther bank
+
+### Rin Waymark
+
+[Strike](animation/rin-waymark.gif) · [Four views](../site/model-catalog/views/cast-rin_waymark.webp) · [Face study](rin-waymark-face.jpg)
+
+Rin marked the bank at dusk. By dawn every marker stood on the other side of the water. The footprints beside each stake were Rin’s own.
+
+Rin lays the short measure across the road. Step outside the long sweep. Contact falls on frame 49 at 24 fps.
+
+### Elo Veer
+
+[Strike](animation/elo-veer.gif) · [Four views](../site/model-catalog/views/cast-elo_veer.webp) · [Face study](elo-veer-face.jpg)
+
+Elo dropped a plumb line from the abbey window. The weight swung toward the farther bank and hung there. Elo traced the angle on a scrap of linen.
+
+Watch the cord tighten. Step out as the weight swings forward. Contact falls on frame 50 at 24 fps.
+
+### Ilse Crow
+
+[Strike](animation/ilse-crow.gif) · [Four views](../site/model-catalog/views/cast-ilse_crow.webp) · [Face study](ilse-crow-face.jpg)
+
+Ilse wrapped the linen around the last parcel of the morning. She knew the road to the recipient’s door by heart. Halfway there she found the door standing alone.
+
+When the wax opens, step aside as the folded crow takes flight. Contact falls on frame 44 at 24 fps.
+
+### Garran Low
+
+[Strike](animation/garran-low.gif) · [Four views](../site/model-catalog/views/cast-garran_low.webp) · [Face study](garran-low-face.jpg)
+
+Garran stepped through the doorway with his compass open. The needle settled on a little dish beyond the threshold. He held out a hand and felt rain.
+
+Garran checks the needle. Leave the line of the dial as the lid flips upright. Contact falls on frame 48 at 24 fps.
+
+### Orris Pale
+
+[Strike](animation/orris-pale.gif) · [Four views](../site/model-catalog/views/cast-orris_pale.webp) · [Face study](orris-pale-face.jpg)
+
+Orris filled a vial from the shallow dish and sealed it. In the last drop Rin could see the missing bank, its markers in place, and a traveler about to pull up the first stake.
+
+Orris lifts the vial to his eye. Slip past the bottle as the ash leaves the dish. Contact falls on frame 50 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

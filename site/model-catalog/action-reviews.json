@@ -5010,5 +5010,75 @@
       "combat": "90c8232dc8d3728224ec5d6980f45151eb52f012e0174c1ad84f68425f31b6a3"
     },
     "sheetSha256": "9a277c86dbefb0fe5fbab1a877d9b995b1b43230a474ead83d736e5b5118618e"
+  },
+  "cast/rin_waymark": {
+    "sha256": "32453013f3adf02a103fe3f82c555c9b06fe6c2055abdf79e9a84c8b36751f95",
+    "portrait": "assets/characters/npcs/unwritten-roads/rin-waymark-v1.png",
+    "portraitSha256": "76206d8ee81ce8fa42f696823761e5d4ebbcb0d70b6cde25831c1ca3ee109757",
+    "silhouette": "Low bound hair, loose temple curls. Separate curled fingers close around each ringed measure opposite a swaying lantern.",
+    "rear": "Five spaced dark staffs run through three narrow lash rails. An open-front oilskin reaches the boot tops.",
+    "views": {
+      "study": "1a16f1d83785140b14343e79b1e24e1d90acb9dfced53f5fa698c3b49bceb778",
+      "side": "7b8a7cf8f26d63d648329da37951b4c252c0c2f872c37b04001ec65c39e197d6",
+      "rear": "d390c07a3c988b916257cb2f663b6e7214d75dd9f9c58c90a7b514dcc41ee1e5",
+      "combat": "be1da81cc02165979507593076f72992c1cc038cc978a508627cf9d5b539896b"
+    },
+    "sheetSha256": "caa00da66469dc44ea2d25cf460c822d008219983788ca0b7c16a7e42b10bd1a"
+  },
+  "cast/elo_veer": {
+    "sha256": "02417dee52ca1c77244c7cd4e523d6be0aea4b239eca1ac5178d5f3d7786df4d",
+    "portrait": "assets/characters/npcs/unwritten-roads/elo-veer-v1.png",
+    "portraitSha256": "e249d77d4739faad8b4307cc528a1b5583884ed40bf80a5312b5bfd2e6fe7b4f",
+    "silhouette": "A loose curl breaks across an anxious brow. The cord runs through two measuring grips and falls to a brass plumb bob. Its first suspension curls over the right forefinger.",
+    "rear": "A brass-bound map case clears the turned collar. The two coat tails follow the legs below a separate key ring and lantern.",
+    "views": {
+      "study": "c1626cf684e9d2cb0b6fa5fece5d6ab48ccb54b26541821fa304a13cd6ba0e49",
+      "side": "6e2fea4ebd70ae1637ade1b365202a1e4480de8bd808f2885fa6b6bd74f67c5c",
+      "rear": "3009bf573f0c70b7debe6f6cb0a8de82991ff343f0a1d89238d6e5621651180e",
+      "combat": "fd762be6ac07d1f8ec36502c317510269a077ff2d4a4b0d0e36ce02ea0a29d1d"
+    },
+    "sheetSha256": "8b7bef07101bca824184c6145ad01352bac8aefb784c2f1b2e36427fc4e1fe39"
+  },
+  "cast/ilse_crow": {
+    "sha256": "196528f2027eb875e8191b8670b9c62f21fcd00c9685ec6b12ea29617db1b1e8",
+    "portrait": "assets/characters/npcs/grave-tithe/ilse-crow-v1.png",
+    "portraitSha256": "3ca8183cc73e1c82d0effcc37ef80252e28dceaf206483a5c638f5aa812be374",
+    "silhouette": "Her two gloved hands curl against separate loads. Three parcels each have their own twine, folded ends and knot. The sealed satchel holds a folded crow.",
+    "rear": "The high tied ponytail clears two crossing leather straps and a split wool overskirt. Red linen bands wrap both shins and upper arms.",
+    "views": {
+      "study": "1bd755b8aa8c904ad10212d7126b0aba8814dc8a4693411b4589112395952055",
+      "side": "6931f9053808115ffab205e213300b5c1c64c74117b45560b204be6a5f2a1e3b",
+      "rear": "049d480530eed9df1549373035592c4c23227f8937844e216f92e9bec6930649",
+      "combat": "5d0fc1d347081ebab563b4c03e47a796da3e8263ada05b265be1764fa70cbfed"
+    },
+    "sheetSha256": "d79f214f7bd7af4dd5db31fce39b9676ce2cadf2047a1d4e8e9e0294b9683d5a"
+  },
+  "cast/garran_low": {
+    "sha256": "4ee7873870ebf1382b3358d541b625d097b9978c2007621632f58eed93717c59",
+    "portrait": "assets/characters/npcs/grave-tithe/garran-low-v1.png",
+    "portraitSha256": "f3bad063fdaf0d071557e267577d5d08e63a2ab79dbb5264e6e09fefb3d9bbd8",
+    "silhouette": "Fingers fold around the lower compass rim. The needle and hinged lid turn independently as Garran sights a bearing. His outstretched palm clears the four map tubes and flap bag.",
+    "rear": "A strap crosses the sloping shoulder under a raised collar. Two curved lines of stitching cross a frayed coat that divides over the boots.",
+    "views": {
+      "study": "f32a25ffcd9ff32307f8f4003f74ca44366dd7e1101064effe4cac975f1f501e",
+      "side": "fc922ba744fa4d2ab6a66febba896d0d7d0569d0e6c88fc71455809a7f085e4c",
+      "rear": "88c820c890fe1449bea59ba766371446a79ac836cc0e228d985218cc5e8b6b99",
+      "combat": "1ee0e072ef04809b5012f1d268e449c0d673f9b98ab2afeb98bfc9c205a676a2"
+    },
+    "sheetSha256": "8b7fefe72b69c24bdcc6ca486a27e071e79310fddc2de0b90cb196298c9b7924"
+  },
+  "cast/orris_pale": {
+    "sha256": "6c0ee4c7be412ceb08b5c874ad2b58d72c0b273a3a37d47366cf81edcc8a94ef",
+    "portrait": "assets/characters/npcs/grave-tithe/orris-pale-v1.png",
+    "portraitSha256": "796d32c39a0098a9da25c0c4b17291040fc29c2aac526e5de0977023e3fda56e",
+    "silhouette": "Separate fingers curve around the glass bottle beneath a raised silver mouth. The dish rim and dark ash sit above the supporting glove.",
+    "rear": "A charcoal collar joins the falling coat behind the neck. The brown apron sits forward of the belt and off the boots.",
+    "views": {
+      "study": "3783ce70a398377dc3cf464c87efbc7a46add5e00146271ec9febefb4ea296c5",
+      "side": "cf280b76492ae56480a0e8c12c1838540962893fb0e6efc6f9c16596336180f0",
+      "rear": "d2351f2bf9b2c6d80cf10b4c57534a88b85c37527fd63478ed733f437d163fb3",
+      "combat": "d0ad2dbac0f7044909cd2f09443105f10cd6446bdfc068145b63c1b656e402ae"
+    },
+    "sheetSha256": "118f9b9461f2bac4fe04f804d3da7783c60e00f158a0e44fcf926b2145ca87b9"
   }
 }

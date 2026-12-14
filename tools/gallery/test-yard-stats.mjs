@@ -369,7 +369,7 @@ test('the roof birds can shoot while the oak choir can sing',()=>{
   assert.deepEqual(disciplines('pollen_skater'),['melee']);
 });
 
-test('all 170 original P0 sculpts have reviewed replacements in the Yard',()=>{
+test('all 170 original P0 sculpts and all 68 P1 cast members have reviewed replacements in the Yard',()=>{
   // Reuse the audit so bundled actors, archive pins and the original
   // review hashes are checked by the same rules as the studio ledger.
   const csv=execFileSync(process.execPath,['tools/assets/audit-yard.mjs','--csv'],{
@@ -384,7 +384,9 @@ test('all 170 original P0 sculpts have reviewed replacements in the Yard',()=>{
   const grade=field('Original grade'),status=field('Sculpt review'),yard=field('Yard');
   const critical=lines.filter(row=>row[grade]==='P0');
   assert.equal(critical.length,170);
-  for(const row of critical){
+  const cast=lines.filter(row=>row[0].startsWith('cast/') && row[grade]==='P1');
+  assert.equal(cast.length,68);
+  for(const row of [...critical,...cast]){
     assert.equal(row[status],'Reviewed replacement',row[0]);
     assert.equal(row[yard],'Yes',row[0]);
   }
@@ -480,6 +482,17 @@ test('the five witnesses of the dry berth keep the same growth rules across thei
   const regions=['Hearthmere', 'Warden Reed', 'Cairnmarket', 'Gloamharbor', 'Salt Watch'];
   for(const [i,id] of ids.entries()){
     assert.equal(legacyProfiles[id].name,EXPANSION_CHARACTERS.find(person=>person.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,regions[i]);
+  }
+  checkOpponentPresets(ids);
+});
+
+test('the five travelers at the farther bank keep the same growth rules across their different callings',()=>{
+  const ids=['rin_waymark', 'elo_veer', 'ilse_crow', 'garran_low', 'orris_pale'];
+  const regions=['Dunmire', 'Hollow Abbey', 'Hearthmere', 'Graven March', 'Cinderward'];
+  for(const [i,id] of ids.entries()){
+    assert.equal(legacyProfiles[id].name,id.split('_').map(part=>part[0].toUpperCase()+part.slice(1)).join(' '));
     assert.equal(legacyProfiles[id].group,'cast');
     assert.equal(legacyProfiles[id].region,regions[i]);
   }
