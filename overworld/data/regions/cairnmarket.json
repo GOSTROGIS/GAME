@@ -1,0 +1,69 @@
+{
+ "region": "cairnmarket",
+ "title": "Cairnmarket \u2014 Klondike confluence",
+ "bbox": [
+  63.95,
+  -139.65,
+  64.18,
+  -139.2
+ ],
+ "origin": {
+  "lat": 64.06,
+  "lon": -139.43
+ },
+ "settlements": [
+  {
+   "name": "Dawson City, YT",
+   "inworld": "Cairnmarket",
+   "lat": 64.06,
+   "lon": -139.43
+  },
+  {
+   "name": "West Dawson, YT",
+   "inworld": "Penny Ferry",
+   "lat": 64.07,
+   "lon": -139.47
+  },
+  {
+   "name": "Bear Creek, YT",
+   "inworld": "Mourners' Yard",
+   "lat": 64.04,
+   "lon": -139.33
+  }
+ ],
+ "respect": "Tr'ond\u00ebk Hw\u00ebch'in territory; confluence, goldfields geography and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 530,
+  "roads": 191,
+  "waterPolygons": 354,
+  "waterLines": 429,
+  "coastline": 0,
+  "forestPolygons": 22
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 310,
+  "max": 1149
+ },
+ "files": {
+  "data/regions/cairnmarket-skeleton.json": "ba4e43faf0d6e94cde34dcfb2842a60fefdb2466fe2e441ea44445ad4ecabbbc",
+  "data/regions/cairnmarket-heightmap.json": "3c5660a11f476ace6fb935fed85763fd3b7eb0eb992cfd4f90900b6af4685e3a"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

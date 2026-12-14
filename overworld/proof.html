@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof Region — Howe Sound Head · The Hollow March Overworld</title>
+<meta name="description" content="Britannia Beach to Squamish to Brackendale rendered in 3D from a real GIS skeleton: terrain, buildings, roads, water and forest from free/open data.">
+<link rel="stylesheet" href="css/atlas.css">
+<style>
+#scene{position:relative;height:78vh;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#0e1418}
+#scene canvas{display:block}
+.label{position:absolute;transform:translate(-50%,-130%);background:rgba(20,17,13,.85);color:var(--ink);
+ border:1px solid var(--accent);border-radius:999px;padding:.05rem .45rem;font-size:.68rem;pointer-events:none;white-space:nowrap}
+#hud{position:absolute;left:.5rem;top:.5rem;background:rgba(20,17,13,.78);border:1px solid var(--line);
+ border-radius:8px;padding:.4rem .55rem;font-size:.72rem;max-width:min(19rem,72vw)}
+#hud button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;
+ padding:.12rem .5rem;margin:.12rem .08rem 0 0;cursor:pointer;font:inherit;font-size:.72rem}
+#hud button:hover{border-color:var(--accent);color:var(--accent)}
+#sources{font-size:.68rem;opacity:.55;margin-top:.3rem}
+#sources a{color:inherit}
+</style>
+<script type="importmap">
+{"imports":{
+ "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+ "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+ "earcut":"https://cdn.jsdelivr.net/npm/earcut@2.2.4/+esm"}}
+</script>
+</head>
+<body>
+<header>
+  <h1>Proof Region <span>Howe Sound Head</span></h1>
+  <p class="tagline">Britannia Beach (<strong>Ember Gate</strong>) → Squamish (<strong>Hearthmere</strong>) →
+  Brackendale (<strong>Rootshade</strong>), connected through actual rainforest, river and fjord.
+  Terrain, building massing, roads, water and forest polygons are a real GIS skeleton from
+  free/open data; inhabitants and names are original. Drag to orbit, scroll to zoom.</p>
+  <nav>
+    <a href="index.html">Overworld atlas</a>
+    <a href="https://gostrogis.github.io/HOLLOW-MARCH/fight/">Sill Yard</a>
+    <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH-OVERWORLD">Repo</a>
+    <a href="data/regions/howe-sound.json">Region manifest</a>
+  </nav>
+</header>
+<main>
+  <div id="scene">
+    <div id="hud"><div id="stats">Surveying the march…</div>
+      <div id="fly"></div></div>
+  </div>
+  <p id="notes"></p>
+  <p id="sources">Skeleton data: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL) · elevation: Mapzen Terrain Tiles via AWS Open Data (CDEM/USGS/NOAA) · full provenance in the region manifest.</p>
+</main>
+<script>
+addEventListener('error', e => {
+  const el = document.getElementById('stats');
+  if (el && el.textContent.includes('Surveying'))
+    el.textContent = 'The survey failed: ' + (e.message || 'script error') + ' — please reload.';
+});
+</script>
+<script type="module" src="js/proof.js?v=15"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+ "region": "last-bed",
+ "title": "Last Bed Hospice \u2014 Harrison lake country",
+ "bbox": [
+  49.2,
+  -121.95,
+  49.45,
+  -121.35
+ ],
+ "origin": {
+  "lat": 49.3,
+  "lon": -121.79
+ },
+ "settlements": [
+  {
+   "name": "Harrison Hot Springs, BC",
+   "inworld": "Last Bed Hospice",
+   "lat": 49.3,
+   "lon": -121.79
+  },
+  {
+   "name": "Agassiz, BC",
+   "inworld": "Linen Fields",
+   "lat": 49.24,
+   "lon": -121.77
+  },
+  {
+   "name": "Hope, BC",
+   "inworld": "Canyon Gate",
+   "lat": 49.38,
+   "lon": -121.44
+  }
+ ],
+ "respect": "St\u00f3:l\u014d territory; lake, river and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 4578,
+  "roads": 3395,
+  "waterPolygons": 286,
+  "waterLines": 3752,
+  "coastline": 0,
+  "forestPolygons": 536
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 8,
+  "max": 2163
+ },
+ "files": {
+  "data/regions/last-bed-skeleton.json": "a8e92a6e8fc0bfe01a8dbd5d56dcca72bb70668e3c1e7110f8629b9260398f6c",
+  "data/regions/last-bed-heightmap.json": "11a4ad11e424da7943d224332fda2c4ba686c585d6df68006e5cec0d7a03b50c"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

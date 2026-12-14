@@ -1,0 +1,69 @@
+{
+ "region": "innermost-village",
+ "title": "Innermost Village \u2014 Forks rainforest coast",
+ "bbox": [
+  47.85,
+  -124.7,
+  48.1,
+  -124.25
+ ],
+ "origin": {
+  "lat": 47.95,
+  "lon": -124.385
+ },
+ "settlements": [
+  {
+   "name": "Forks, WA",
+   "inworld": "Innermost Village",
+   "lat": 47.95,
+   "lon": -124.385
+  },
+  {
+   "name": "La Push, WA",
+   "inworld": "Veil Landing",
+   "lat": 47.91,
+   "lon": -124.635
+  },
+  {
+   "name": "Beaver, WA",
+   "inworld": "Darkwater Crossing",
+   "lat": 48.055,
+   "lon": -124.345
+  }
+ ],
+ "respect": "Quileute and Hoh homeland; rainforest, river and coast built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 4115,
+  "roads": 1196,
+  "waterPolygons": 53,
+  "waterLines": 6301,
+  "coastline": 120,
+  "forestPolygons": 164
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -12,
+  "max": 566
+ },
+ "files": {
+  "data/regions/innermost-village-skeleton.json": "f7a2889f0e26dfc091847ac252f6ef3fd1d205ac538fc5537553e99ca63526ec",
+  "data/regions/innermost-village-heightmap.json": "ec8e727c61473774af6d022c2ba58cd6fcd3148d55635ea832288057cfa93542"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

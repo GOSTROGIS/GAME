@@ -1,0 +1,69 @@
+{
+ "region": "far-mile",
+ "title": "Far Mile Depot \u2014 Cache Creek benchland",
+ "bbox": [
+  50.65,
+  -121.75,
+  51.2,
+  -121.1
+ ],
+ "origin": {
+  "lat": 50.81,
+  "lon": -121.32
+ },
+ "settlements": [
+  {
+   "name": "Cache Creek, BC",
+   "inworld": "Far Mile Depot",
+   "lat": 50.81,
+   "lon": -121.32
+  },
+  {
+   "name": "Ashcroft, BC",
+   "inworld": "Surveyor's Bench",
+   "lat": 50.73,
+   "lon": -121.28
+  },
+  {
+   "name": "Clinton, BC",
+   "inworld": "Chainage End",
+   "lat": 51.09,
+   "lon": -121.59
+  }
+ ],
+ "respect": "Nlaka'pamux and Secw\u00e9pemc territory; benchland, river and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 1194,
+  "roads": 1078,
+  "waterPolygons": 438,
+  "waterLines": 8649,
+  "coastline": 0,
+  "forestPolygons": 142
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 272,
+  "max": 2220
+ },
+ "files": {
+  "data/regions/far-mile-skeleton.json": "c68ffa2d1ae0b4c3fd933a4fb415d0229c5e4b30bd25be4b0246c2b8a6bc0b53",
+  "data/regions/far-mile-heightmap.json": "c8c590416818192c68a464a037ce55093cbb950ab282d85098599242f2185615"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

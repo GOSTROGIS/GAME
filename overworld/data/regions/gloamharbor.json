@@ -1,0 +1,69 @@
+{
+ "region": "gloamharbor",
+ "title": "Gloamharbor \u2014 Columbia mouth",
+ "bbox": [
+  46.09,
+  -124.06,
+  46.32,
+  -123.69
+ ],
+ "origin": {
+  "lat": 46.1882007,
+  "lon": -123.8319802
+ },
+ "settlements": [
+  {
+   "name": "Astoria, Oregon",
+   "inworld": "Gloamharbor",
+   "lat": 46.1882007,
+   "lon": -123.8319802
+  },
+  {
+   "name": "Warrenton, Oregon",
+   "inworld": "Lowtide Warrens",
+   "lat": 46.165105,
+   "lon": -123.923756
+  },
+  {
+   "name": "Ilwaco, Washington",
+   "inworld": "North Jetty",
+   "lat": 46.309036,
+   "lon": -124.043664
+  }
+ ],
+ "respect": "Chinook and Clatsop homeland at the Columbia mouth; geography, climate and built form as skeleton only, original inhabitants, no caricature.",
+ "counts": {
+  "buildings": 6556,
+  "roads": 2885,
+  "waterPolygons": 145,
+  "waterLines": 4365,
+  "coastline": 103,
+  "forestPolygons": 129
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -3,
+  "max": 422
+ },
+ "files": {
+  "data/regions/gloamharbor-skeleton.json": "a5bcead75f4d607602a6f55857060f9654bbe44f070ad389c8433e0c0f36338d",
+  "data/regions/gloamharbor-heightmap.json": "70e183d48719510b7b37b7802109fe9504bcf5413a630073a699f27c5e09cd50"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

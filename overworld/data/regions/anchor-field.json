@@ -1,0 +1,69 @@
+{
+ "region": "anchor-field",
+ "title": "Anchor Field \u2014 Tacoma tideflats",
+ "bbox": [
+  47.2,
+  -122.55,
+  47.32,
+  -122.35
+ ],
+ "origin": {
+  "lat": 47.25,
+  "lon": -122.44
+ },
+ "settlements": [
+  {
+   "name": "Tacoma, WA",
+   "inworld": "Anchor Field",
+   "lat": 47.25,
+   "lon": -122.44
+  },
+  {
+   "name": "Fife, WA",
+   "inworld": "Chain Yards",
+   "lat": 47.24,
+   "lon": -122.36
+  },
+  {
+   "name": "Ruston, WA",
+   "inworld": "Smelter Steps",
+   "lat": 47.3,
+   "lon": -122.52
+  }
+ ],
+ "respect": "Puyallup territory; tideflats, port and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 100782,
+  "roads": 7101,
+  "waterPolygons": 166,
+  "waterLines": 97,
+  "coastline": 64,
+  "forestPolygons": 222
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -11,
+  "max": 169
+ },
+ "files": {
+  "data/regions/anchor-field-skeleton.json": "f4936fae842a213dd9a0bd21f47cbfb65511965fa60d4cf899b3e9e160e348d9",
+  "data/regions/anchor-field-heightmap.json": "c0047c120f89219c0c415aa3986f29ea0bdbe404bc97f5ac9f02727763fc6f42"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hollow March — Overworld Atlas</title>
+<meta name="description" content="The overworld of The Hollow March: every faction homed on a real place's skeleton, connected by real forests, rivers, coasts and roads. Every being original; no generic filler.">
+<link rel="stylesheet" href="css/atlas.css">
+</head>
+<body>
+<header>
+  <h1>The Hollow March <span>Overworld Atlas</span></h1>
+  <p class="tagline">Thirty-three peoples, each fifty-four strong, living on the bones of
+  real places — a mill town in the rain, a smelter drowned in a fjord, a court that walks
+  on four feet. Nobody here is filler. The Sill Yard is only where they prove it.</p>
+  <nav>
+    <a href="world.html"><strong>One world map</strong></a>
+    <a href="proof.html">3D proof: Howe Sound</a>
+    <a href="region.html?r=gloamharbor">3D region: Gloamharbor</a>
+    <a href="region.html?r=washhouse-row">3D region: Washhouse Row</a>
+    <a href="region.html?r=rushlight-fen">3D region: Rushlight Fen</a>
+    <a href="region.html?r=sluice-chapel">3D region: Sluice Chapel</a>
+    <a href="region.html?r=dunmire-ferry">3D region: Dunmire Ferry</a>
+    <a href="https://gostrogis.github.io/HOLLOW-MARCH/fight/">Sill Yard</a>
+    <a href="https://gostrogis.github.io/HOLLOW-MARCH/factions/">Faction registers</a>
+    <a href="https://gostrogis.github.io/HOLLOW-MARCH/models/">Model gallery</a>
+    <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH">Hollow March repo</a>
+    <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH-PEOPLE">People</a>
+    <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES">Enemies</a>
+    <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH-MUTANTS">Mutants</a>
+    <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH-OVERWORLD">This repo</a>
+   · <a href="region.html?r=smothered-kiln">Smothered Kiln</a> · <a href="region.html?r=mirror-salt">Mirror-Salt Court</a> · <a href="region.html?r=hollow-abbey">Hollow Abbey</a> · <a href="region.html?r=innermost-village">Innermost Village</a> · <a href="region.html?r=last-bed">Last Bed</a> · <a href="region.html?r=ninth-mile">Ninth Mile</a> · <a href="region.html?r=far-mile">Far Mile</a> · <a href="region.html?r=court-common">Court Common</a> · <a href="region.html?r=cinderward">Cinderward</a> · <a href="region.html?r=anchor-field">Anchor Field</a> · <a href="region.html?r=blind-serai">Blind Serai</a> · <a href="region.html?r=white-wells">White Wells</a> · <a href="region.html?r=salt-watch">Salt Watch Gate</a> · <a href="region.html?r=white-meridian">White Meridian</a> · <a href="region.html?r=unclaimed-fields">Unclaimed Fields</a> · <a href="region.html?r=cairnmarket">Cairnmarket</a> · <a href="region.html?r=rime-lantern">Rime Lantern Coast</a> · <a href="region.html?r=ebb-strand">Ebb Strand</a> · <a href="region.html?r=pale-measure">Pale Measure</a></nav>
+</header>
+
+<main>
+  <section id="map-section">
+    <h2>World graph</h2>
+    <p id="map-note">Settlements appear here as each faction is homed on a real place.
+    Routes follow real forest belts, rivers, coasts, passes and roads.</p>
+    <canvas id="map" width="1200" height="560" aria-label="Overworld map"></canvas>
+    <div id="detail" hidden></div>
+  </section>
+
+  <section id="factions-section">
+    <h2>Factions <span id="faction-count"></span></h2>
+    <p>Every faction is fifty-four named souls — 1,782 in all. They are ordered the way
+    you will meet them: the home country first, then the roads out, then the hard country,
+    then the places the road was always going. Three do not stay home: the Saints walk,
+    the Pelt Court circuits, the Blind Caravan follows its wells. The Saints and the Pit
+    are mirrors — twenty principals each, beast for beast.</p>
+    <input id="filter" type="search" placeholder="Filter factions, regions…" aria-label="Filter factions">
+    <div id="factions"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Built on SlipCurve GIS + Landbraid funnel data and free/open sources
+  (© OpenStreetMap contributors, ODbL, where used). Provenance and licences are
+  recorded per settlement in <a href="data/world.json">data/world.json</a>.</p>
+</footer>
+<script src="js/atlas.js?v=2"></script>
+</body>
+</html>

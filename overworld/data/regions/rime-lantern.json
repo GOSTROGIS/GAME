@@ -1,0 +1,69 @@
+{
+ "region": "rime-lantern",
+ "title": "Rime Lantern Coast \u2014 Juneau channel",
+ "bbox": [
+  58.2,
+  -134.85,
+  58.45,
+  -134.2
+ ],
+ "origin": {
+  "lat": 58.3,
+  "lon": -134.42
+ },
+ "settlements": [
+  {
+   "name": "Juneau, AK",
+   "inworld": "Rime Lantern Coast",
+   "lat": 58.3,
+   "lon": -134.42
+  },
+  {
+   "name": "Douglas, AK",
+   "inworld": "Lantern Steps",
+   "lat": 58.28,
+   "lon": -134.4
+  },
+  {
+   "name": "Auke Bay, AK",
+   "inworld": "Rime Anchorage",
+   "lat": 58.38,
+   "lon": -134.65
+  }
+ ],
+ "respect": "\u00c1ak'w Kw\u00e1an Tlingit territory; channel, coast and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 6637,
+  "roads": 1267,
+  "waterPolygons": 79,
+  "waterLines": 144,
+  "coastline": 228,
+  "forestPolygons": 47
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -12,
+  "max": 1817
+ },
+ "files": {
+  "data/regions/rime-lantern-skeleton.json": "9ba7b6e6885f14d4c096345b1fdaa403974c5a3529ee310d6c8f99ae210933bc",
+  "data/regions/rime-lantern-heightmap.json": "61b64b0a02d709bb291d11786df58a47591f67ab6ba1ab535e0f7a3b6d7df246"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

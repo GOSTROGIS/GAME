@@ -1,0 +1,34 @@
+{
+ "title": "Court Common \u2014 Cariboo plateau",
+ "bbox": [
+  51.45,
+  -121.85,
+  51.98,
+  -120.95
+ ],
+ "origin": [
+  51.64,
+  -121.29
+ ],
+ "settlements": [
+  {
+   "name": "100 Mile House, BC",
+   "inworld": "Court Common (circuit)",
+   "lat": 51.64,
+   "lon": -121.29
+  },
+  {
+   "name": "Lac la Hache, BC",
+   "inworld": "Pelt Landing",
+   "lat": 51.85,
+   "lon": -121.59
+  },
+  {
+   "name": "Forest Grove, BC",
+   "inworld": "Antler Grove",
+   "lat": 51.66,
+   "lon": -121.68
+  }
+ ],
+ "respect": "Secw\u00e9pemc and Tsq\u0313\u00e9scen\u0313 territory; plateau, lakes and built form are skeleton only, inhabitants and names original."
+}

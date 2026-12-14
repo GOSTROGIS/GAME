@@ -1,0 +1,34 @@
+{
+ "title": "Far Mile Depot \u2014 Cache Creek benchland",
+ "bbox": [
+  50.65,
+  -121.75,
+  51.2,
+  -121.1
+ ],
+ "origin": [
+  50.81,
+  -121.32
+ ],
+ "settlements": [
+  {
+   "name": "Cache Creek, BC",
+   "inworld": "Far Mile Depot",
+   "lat": 50.81,
+   "lon": -121.32
+  },
+  {
+   "name": "Ashcroft, BC",
+   "inworld": "Surveyor's Bench",
+   "lat": 50.73,
+   "lon": -121.28
+  },
+  {
+   "name": "Clinton, BC",
+   "inworld": "Chainage End",
+   "lat": 51.09,
+   "lon": -121.59
+  }
+ ],
+ "respect": "Nlaka'pamux and Secw\u00e9pemc territory; benchland, river and built form are skeleton only, inhabitants and names original."
+}

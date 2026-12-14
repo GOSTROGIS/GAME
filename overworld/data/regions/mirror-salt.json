@@ -1,0 +1,69 @@
+{
+ "region": "mirror-salt",
+ "title": "Mirror-Salt Court \u2014 Bonneville pan",
+ "bbox": [
+  40.6,
+  -114.2,
+  40.9,
+  -113.75
+ ],
+ "origin": {
+  "lat": 40.74,
+  "lon": -114.04
+ },
+ "settlements": [
+  {
+   "name": "Wendover, UT",
+   "inworld": "Mirror-Salt Court",
+   "lat": 40.74,
+   "lon": -114.04
+  },
+  {
+   "name": "West Wendover, NV",
+   "inworld": "Mirror-Salt Theatre",
+   "lat": 40.74,
+   "lon": -114.07
+  },
+  {
+   "name": "Bonneville Salt Flats, UT",
+   "inworld": "Glass Pan",
+   "lat": 40.76,
+   "lon": -113.9
+  }
+ ],
+ "respect": "Goshute territory; salt pan and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 1485,
+  "roads": 635,
+  "waterPolygons": 7,
+  "waterLines": 8,
+  "coastline": 0,
+  "forestPolygons": 0
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 1283,
+  "max": 2052
+ },
+ "files": {
+  "data/regions/mirror-salt-skeleton.json": "deeedf433b6bd9d8630099994b833108df42e8d760cc1426d06e137fc6e97b73",
+  "data/regions/mirror-salt-heightmap.json": "b3b0939420ad61e59afc49afb886ba4c818274c7df07f4d9e7b40cfb9e4faad1"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "White Wells \u2014 Amargosa valley",
+ "bbox": [
+  36.55,
+  -116.95,
+  37.05,
+  -116.3
+ ],
+ "origin": [
+  36.95,
+  -116.72
+ ],
+ "settlements": [
+  {
+   "name": "Beatty, NV",
+   "inworld": "White Wells",
+   "lat": 36.95,
+   "lon": -116.72
+  },
+  {
+   "name": "Rhyolite, NV",
+   "inworld": "Wellkeeper Ruins",
+   "lat": 36.9,
+   "lon": -116.83
+  },
+  {
+   "name": "Amargosa Valley, NV",
+   "inworld": "White Terraces",
+   "lat": 36.65,
+   "lon": -116.4
+  }
+ ],
+ "respect": "Western Shoshone and Southern Paiute territory; desert valley and built form are skeleton only, inhabitants and names original."
+}

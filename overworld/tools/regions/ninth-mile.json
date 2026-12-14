@@ -1,0 +1,34 @@
+{
+ "title": "Ninth Mile Inn \u2014 Fraser Canyon",
+ "bbox": [
+  49.45,
+  -121.65,
+  49.95,
+  -121.25
+ ],
+ "origin": [
+  49.56,
+  -121.43
+ ],
+ "settlements": [
+  {
+   "name": "Yale, BC",
+   "inworld": "Ninth Mile Inn",
+   "lat": 49.56,
+   "lon": -121.43
+  },
+  {
+   "name": "Boston Bar, BC",
+   "inworld": "Widow's Landing",
+   "lat": 49.87,
+   "lon": -121.44
+  },
+  {
+   "name": "Spuzzum, BC",
+   "inworld": "Milehouse Row",
+   "lat": 49.62,
+   "lon": -121.42
+  }
+ ],
+ "respect": "Nlaka'pamux and St\u00f3:l\u014d territory; canyon, river and built form are skeleton only, inhabitants and names original."
+}

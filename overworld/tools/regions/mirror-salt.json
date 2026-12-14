@@ -1,0 +1,34 @@
+{
+ "title": "Mirror-Salt Court \u2014 Bonneville pan",
+ "bbox": [
+  40.6,
+  -114.2,
+  40.9,
+  -113.75
+ ],
+ "origin": [
+  40.74,
+  -114.04
+ ],
+ "settlements": [
+  {
+   "name": "Wendover, UT",
+   "inworld": "Mirror-Salt Court",
+   "lat": 40.74,
+   "lon": -114.04
+  },
+  {
+   "name": "West Wendover, NV",
+   "inworld": "Mirror-Salt Theatre",
+   "lat": 40.74,
+   "lon": -114.07
+  },
+  {
+   "name": "Bonneville Salt Flats, UT",
+   "inworld": "Glass Pan",
+   "lat": 40.76,
+   "lon": -113.9
+  }
+ ],
+ "respect": "Goshute territory; salt pan and built form are skeleton only, inhabitants and names original."
+}

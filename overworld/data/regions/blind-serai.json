@@ -1,0 +1,69 @@
+{
+ "region": "blind-serai",
+ "title": "Blind Serai \u2014 Black Rock desert",
+ "bbox": [
+  40.45,
+  -119.55,
+  40.95,
+  -118.7
+ ],
+ "origin": {
+  "lat": 40.65,
+  "lon": -119.35
+ },
+ "settlements": [
+  {
+   "name": "Gerlach, NV",
+   "inworld": "Blind Serai (caravan route)",
+   "lat": 40.65,
+   "lon": -119.35
+  },
+  {
+   "name": "Empire, NV",
+   "inworld": "Caravan Wells",
+   "lat": 40.58,
+   "lon": -119.34
+  },
+  {
+   "name": "Sulphur, NV",
+   "inworld": "Blind Milehouse",
+   "lat": 40.85,
+   "lon": -118.83
+  }
+ ],
+ "respect": "Northern Paiute territory; playa, springs and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 655,
+  "roads": 1056,
+  "waterPolygons": 135,
+  "waterLines": 3335,
+  "coastline": 0,
+  "forestPolygons": 0
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 1172,
+  "max": 2735
+ },
+ "files": {
+  "data/regions/blind-serai-skeleton.json": "736ccad5552477aa6af7274e823a49efba7b86e29afd46ef59371f070e47f466",
+  "data/regions/blind-serai-heightmap.json": "330b18b6653fa8a2c89d04488afa6a0c2e45ac842803a1de373aa201d39b16f2"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

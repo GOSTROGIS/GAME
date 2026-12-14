@@ -1,0 +1,34 @@
+{
+ "title": "Unclaimed Fields \u2014 Bodie hills",
+ "bbox": [
+  37.85,
+  -119.35,
+  38.35,
+  -118.9
+ ],
+ "origin": [
+  38.21,
+  -119.01
+ ],
+ "settlements": [
+  {
+   "name": "Bodie, CA",
+   "inworld": "Unclaimed Fields",
+   "lat": 38.21,
+   "lon": -119.01
+  },
+  {
+   "name": "Bridgeport, CA",
+   "inworld": "Company Rows",
+   "lat": 38.26,
+   "lon": -119.23
+  },
+  {
+   "name": "Lee Vining, CA",
+   "inworld": "Unclaimed Shore",
+   "lat": 37.96,
+   "lon": -119.12
+  }
+ ],
+ "respect": "Mono Lake Kutzadika'a and Northern Paiute territory; historic-site geography only, inhabitants and names original."
+}

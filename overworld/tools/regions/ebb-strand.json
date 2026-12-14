@@ -1,0 +1,34 @@
+{
+ "title": "Ebb Strand \u2014 Kachemak Bay",
+ "bbox": [
+  59.55,
+  -152.0,
+  59.85,
+  -151.2
+ ],
+ "origin": [
+  59.64,
+  -151.55
+ ],
+ "settlements": [
+  {
+   "name": "Homer, AK",
+   "inworld": "Ebb Strand",
+   "lat": 59.64,
+   "lon": -151.55
+  },
+  {
+   "name": "Anchor Point, AK",
+   "inworld": "Mothers' Anchorage",
+   "lat": 59.77,
+   "lon": -151.83
+  },
+  {
+   "name": "Fritz Creek, AK",
+   "inworld": "Ebb Terraces",
+   "lat": 59.73,
+   "lon": -151.4
+  }
+ ],
+ "respect": "Dena'ina and Sugpiaq territory; bay, spit and built form are skeleton only, inhabitants and names original."
+}

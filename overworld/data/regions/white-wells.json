@@ -1,0 +1,69 @@
+{
+ "region": "white-wells",
+ "title": "White Wells \u2014 Amargosa valley",
+ "bbox": [
+  36.55,
+  -116.95,
+  37.05,
+  -116.3
+ ],
+ "origin": {
+  "lat": 36.95,
+  "lon": -116.72
+ },
+ "settlements": [
+  {
+   "name": "Beatty, NV",
+   "inworld": "White Wells",
+   "lat": 36.95,
+   "lon": -116.72
+  },
+  {
+   "name": "Rhyolite, NV",
+   "inworld": "Wellkeeper Ruins",
+   "lat": 36.9,
+   "lon": -116.83
+  },
+  {
+   "name": "Amargosa Valley, NV",
+   "inworld": "White Terraces",
+   "lat": 36.65,
+   "lon": -116.4
+  }
+ ],
+ "respect": "Western Shoshone and Southern Paiute territory; desert valley and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 1603,
+  "roads": 2128,
+  "waterPolygons": 23,
+  "waterLines": 1469,
+  "coastline": 0,
+  "forestPolygons": 12
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -12,
+  "max": 2201
+ },
+ "files": {
+  "data/regions/white-wells-skeleton.json": "711c4665b674f31cfd1ae1eaafccfef25432ef17b8517ccb82010417130a6dc0",
+  "data/regions/white-wells-heightmap.json": "b1a91d53e0c6461ed2a7de3fd07fd2607187c4e56f1bd70d3ab4f53f7cb8fd75"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

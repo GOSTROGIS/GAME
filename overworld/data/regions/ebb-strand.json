@@ -1,0 +1,69 @@
+{
+ "region": "ebb-strand",
+ "title": "Ebb Strand \u2014 Kachemak Bay",
+ "bbox": [
+  59.55,
+  -152.0,
+  59.85,
+  -151.2
+ ],
+ "origin": {
+  "lat": 59.64,
+  "lon": -151.55
+ },
+ "settlements": [
+  {
+   "name": "Homer, AK",
+   "inworld": "Ebb Strand",
+   "lat": 59.64,
+   "lon": -151.55
+  },
+  {
+   "name": "Anchor Point, AK",
+   "inworld": "Mothers' Anchorage",
+   "lat": 59.77,
+   "lon": -151.83
+  },
+  {
+   "name": "Fritz Creek, AK",
+   "inworld": "Ebb Terraces",
+   "lat": 59.73,
+   "lon": -151.4
+  }
+ ],
+ "respect": "Dena'ina and Sugpiaq territory; bay, spit and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 3015,
+  "roads": 1315,
+  "waterPolygons": 134,
+  "waterLines": 194,
+  "coastline": 64,
+  "forestPolygons": 273
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -12,
+  "max": 615
+ },
+ "files": {
+  "data/regions/ebb-strand-skeleton.json": "40a301ac3f283511768e3ce8a176496f3b20275701e8ef01d50c4528c52f7d9c",
+  "data/regions/ebb-strand-heightmap.json": "6d1f4da8b96d9b13cea9b13f71737d6c254a7d1f9770d4cc6c32caa9dcda73b9"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

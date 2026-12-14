@@ -1,0 +1,69 @@
+{
+ "region": "sluice-chapel",
+ "title": "Sluice Chapel \u2014 Ballard Locks corridor",
+ "bbox": [
+  47.625,
+  -122.455,
+  47.715,
+  -122.285
+ ],
+ "origin": {
+  "lat": 47.6655,
+  "lon": -122.397
+ },
+ "settlements": [
+  {
+   "name": "Ballard Locks, Seattle, WA",
+   "inworld": "Sluice Chapel",
+   "lat": 47.6655,
+   "lon": -122.397
+  },
+  {
+   "name": "Fremont, Seattle, WA",
+   "inworld": "Trollgate Steps",
+   "lat": 47.651,
+   "lon": -122.35
+  },
+  {
+   "name": "Magnolia, Seattle, WA",
+   "inworld": "Bluff Ward",
+   "lat": 47.64,
+   "lon": -122.405
+  }
+ ],
+ "respect": "Duwamish and Suquamish territory; the locks, canal and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 99992,
+  "roads": 9670,
+  "waterPolygons": 40,
+  "waterLines": 308,
+  "coastline": 49,
+  "forestPolygons": 337
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -12,
+  "max": 144
+ },
+ "files": {
+  "data/regions/sluice-chapel-skeleton.json": "becf66c4c049f0999d151038468af954a0b208a63ae5d7dd5c02633e29812791",
+  "data/regions/sluice-chapel-heightmap.json": "78ba94dc3111246fccfd8d5b5e3b2b14498ea2aa9f4cfed06caaf9161a0ac2ca"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "region": "pale-measure",
+ "title": "Pale Measure \u2014 Great Salt Lake valley",
+ "bbox": [
+  40.68,
+  -112.0,
+  40.84,
+  -111.78
+ ],
+ "origin": {
+  "lat": 40.76,
+  "lon": -111.89
+ },
+ "settlements": [
+  {
+   "name": "Salt Lake City, UT",
+   "inworld": "Pale Measure",
+   "lat": 40.76,
+   "lon": -111.89
+  },
+  {
+   "name": "South Salt Lake, UT",
+   "inworld": "Weigh House Rows",
+   "lat": 40.72,
+   "lon": -111.89
+  },
+  {
+   "name": "North Salt Lake, UT",
+   "inworld": "Cathedral Terraces",
+   "lat": 40.83,
+   "lon": -111.92
+  }
+ ],
+ "respect": "Shoshone and Ute territory; valley, lake shore and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 126079,
+  "roads": 13247,
+  "waterPolygons": 218,
+  "waterLines": 620,
+  "coastline": 0,
+  "forestPolygons": 744
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 1280,
+  "max": 2674
+ },
+ "files": {
+  "data/regions/pale-measure-skeleton.json": "7c4afa34a6941b4f4e83f96747f556eaf10a7c046b2b70e0c6f421302572c1cc",
+  "data/regions/pale-measure-heightmap.json": "11ae0fcd4142bb0dd3c8f231face78724ea4bf69236603f751eb264a8213a390"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

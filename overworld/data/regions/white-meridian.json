@@ -1,0 +1,69 @@
+{
+ "region": "white-meridian",
+ "title": "White Meridian \u2014 Tonopah basin",
+ "bbox": [
+  37.6,
+  -118.25,
+  38.5,
+  -117.05
+ ],
+ "origin": {
+  "lat": 38.07,
+  "lon": -117.23
+ },
+ "settlements": [
+  {
+   "name": "Tonopah, NV",
+   "inworld": "White Meridian",
+   "lat": 38.07,
+   "lon": -117.23
+  },
+  {
+   "name": "Goldfield, NV",
+   "inworld": "Noon Rows",
+   "lat": 37.71,
+   "lon": -117.23
+  },
+  {
+   "name": "Mina, NV",
+   "inworld": "Meridian Wells",
+   "lat": 38.39,
+   "lon": -118.11
+  }
+ ],
+ "respect": "Western Shoshone territory; basin, ranges and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 2701,
+  "roads": 5439,
+  "waterPolygons": 58,
+  "waterLines": 477,
+  "coastline": 0,
+  "forestPolygons": 23
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 1294,
+  "max": 4164
+ },
+ "files": {
+  "data/regions/white-meridian-skeleton.json": "0265aeebadd5c9ab451794dade4d288f072f6db053ea49900c37a199022c158f",
+  "data/regions/white-meridian-heightmap.json": "8d7ca1163fd4134190befae07fdc59bedfcf80bdd812ede7b863ce38678aa81b"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

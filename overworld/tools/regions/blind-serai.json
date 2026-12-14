@@ -1,0 +1,34 @@
+{
+ "title": "Blind Serai \u2014 Black Rock desert",
+ "bbox": [
+  40.45,
+  -119.55,
+  40.95,
+  -118.7
+ ],
+ "origin": [
+  40.65,
+  -119.35
+ ],
+ "settlements": [
+  {
+   "name": "Gerlach, NV",
+   "inworld": "Blind Serai (caravan route)",
+   "lat": 40.65,
+   "lon": -119.35
+  },
+  {
+   "name": "Empire, NV",
+   "inworld": "Caravan Wells",
+   "lat": 40.58,
+   "lon": -119.34
+  },
+  {
+   "name": "Sulphur, NV",
+   "inworld": "Blind Milehouse",
+   "lat": 40.85,
+   "lon": -118.83
+  }
+ ],
+ "respect": "Northern Paiute territory; playa, springs and built form are skeleton only, inhabitants and names original."
+}

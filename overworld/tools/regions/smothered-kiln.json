@@ -1,0 +1,34 @@
+{
+ "title": "Smothered Kiln \u2014 Anyox fjord",
+ "bbox": [
+  55.25,
+  -130.05,
+  55.65,
+  -129.3
+ ],
+ "origin": [
+  55.42,
+  -129.8
+ ],
+ "settlements": [
+  {
+   "name": "Anyox, BC",
+   "inworld": "Smothered Kiln",
+   "lat": 55.42,
+   "lon": -129.8
+  },
+  {
+   "name": "Kitsault, BC",
+   "inworld": "Cold Ash Landing",
+   "lat": 55.47,
+   "lon": -129.48
+  },
+  {
+   "name": "Alice Arm, BC",
+   "inworld": "Vigil Anchorage",
+   "lat": 55.47,
+   "lon": -129.6
+  }
+ ],
+ "respect": "Nisga'a territory; fjord, smelter ruins and built form are skeleton only, inhabitants and names original."
+}

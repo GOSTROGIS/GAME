@@ -1,0 +1,34 @@
+{
+ "title": "Innermost Village \u2014 Forks rainforest coast",
+ "bbox": [
+  47.85,
+  -124.7,
+  48.1,
+  -124.25
+ ],
+ "origin": [
+  47.95,
+  -124.385
+ ],
+ "settlements": [
+  {
+   "name": "Forks, WA",
+   "inworld": "Innermost Village",
+   "lat": 47.95,
+   "lon": -124.385
+  },
+  {
+   "name": "La Push, WA",
+   "inworld": "Veil Landing",
+   "lat": 47.91,
+   "lon": -124.635
+  },
+  {
+   "name": "Beaver, WA",
+   "inworld": "Darkwater Crossing",
+   "lat": 48.055,
+   "lon": -124.345
+  }
+ ],
+ "respect": "Quileute and Hoh homeland; rainforest, river and coast built form are skeleton only, inhabitants and names original."
+}

@@ -1,0 +1,963 @@
+{
+  "schemaVersion": 2,
+  "world": "The Hollow March \u2014 Overworld",
+  "principle": "Real places as skeleton, original inhabitants. Every character and enemy is original with depth; no generic filler anywhere. The Sill Yard is the actor proving ground, not the world.",
+  "continent": "Western North America skeleton: settlements keep real relative geography and connect through actual rainforest, river, coast, canyon, basin and salt-flat corridors, compressed to game scale.",
+  "connectedRepos": [
+    {
+      "repo": "GOSTROGIS/GAME",
+      "url": "https://github.com/GOSTROGIS/HOLLOW-MARCH",
+      "role": "Canon: Sill Yard, faction registers, bestiary, Sable Reach atlas"
+    },
+    {
+      "repo": "GOSTROGIS/GAME-factionless-studio",
+      "url": "https://github.com/GOSTROGIS/HOLLOW-MARCH-PEOPLE",
+      "role": "People model production/review (100)"
+    },
+    {
+      "repo": "GOSTROGIS/GAME-enemy-studio",
+      "url": "https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES",
+      "role": "Enemy model production/review (100 named beings)"
+    },
+    {
+      "repo": "GOSTROGIS/GAME-afterward-studio",
+      "url": "https://github.com/GOSTROGIS/HOLLOW-MARCH-MUTANTS",
+      "role": "Afterward mutants (20, Washhouse Kin cohort)"
+    },
+    {
+      "repo": "GOSTROGIS/SLIPCURVE",
+      "url": "https://github.com/GOSTROGIS/SLIPCURVE",
+      "role": "Private: GIS, digital twin, funnel reader (access restricted)"
+    },
+    {
+      "repo": "GOSTROGIS/slipcurve-samples",
+      "url": "https://github.com/GOSTROGIS/slipcurve-samples",
+      "role": "Published Landbraid funnel catalogue"
+    }
+  ],
+  "levelBands": {
+    "I": "Hearthmere/Underways/Dunmire/Warden Reed (start)",
+    "II": "road/march/harbor/abbey",
+    "III": "coast/salt/kiln frontier",
+    "IV": "Pale Measure/Smothered Kiln/White Meridian (endgame)"
+  },
+  "regions": [
+    "Anchor Field",
+    "Cairnmarket",
+    "Cinderward",
+    "Dunmire",
+    "Ember Gate",
+    "Gloamharbor",
+    "Graven March",
+    "Hearthmere",
+    "Hearthmere Underways",
+    "Hollow Abbey",
+    "Mirror-Salt Waste",
+    "Pale Measure",
+    "Salt Waste",
+    "Salt Waste Frontier",
+    "Salt Watch",
+    "Sluice Chapel",
+    "Smothered Kiln",
+    "The Graven Road",
+    "Veil Coast",
+    "Veil Coast Frontier",
+    "Warden Reed",
+    "White Meridian"
+  ],
+  "settlements": [
+    {
+      "id": "ember_ledger_home",
+      "factionId": "ember_ledger",
+      "inWorldName": "Hearthmere \u2014 Roll Quarter",
+      "realPlace": "Squamish, BC",
+      "lat": 49.6980743,
+      "lon": -123.155861,
+      "tier": 1,
+      "canonRegion": "Hearthmere",
+      "mobile": false,
+      "whyItFits": "Delta port town where river meets fjord: granary, mill and ration hall at a forest-walled harbour.",
+      "retained": [
+        "river delta",
+        "fjord shore",
+        "rainforest slopes",
+        "port/rail corridor"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Ration-and-record authority; a community survives while every name and debt is remembered \u2014 yet it quietly strikes names it cannot feed."
+    },
+    {
+      "id": "bell_wardens_home",
+      "factionId": "bell_wardens",
+      "inWorldName": "Hearthmere \u2014 Seven Towers",
+      "realPlace": "Squamish, BC",
+      "lat": 49.6980743,
+      "lon": -123.155861,
+      "tier": 1,
+      "canonRegion": "Hearthmere",
+      "mobile": false,
+      "whyItFits": "Same capital skeleton, distinct quarter: seven belfries on the delta rim pass one note at dusk over water and forest.",
+      "retained": [
+        "delta rim",
+        "fjord acoustics",
+        "ridge sightlines"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Seven towers pass one note at dusk; a bell rung on time is a wall no darkness can cross."
+    },
+    {
+      "id": "reed_sisters_home",
+      "factionId": "reed_sisters",
+      "inWorldName": "Dunmire Ferry",
+      "realPlace": "South Bend, Washington",
+      "lat": 46.6627902,
+      "lon": -123.8044371,
+      "tier": 1,
+      "canonRegion": "Dunmire",
+      "mobile": false,
+      "whyItFits": "Willapa Bay estuary town: reed beds, blackwater channels, ferry landings, fever-house on stilts.",
+      "retained": [
+        "estuary",
+        "reed beds",
+        "tidal channels",
+        "causeways"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Fever-house and ferry order; an extra place is set for whoever arrives by water."
+    },
+    {
+      "id": "cinder_compact_home",
+      "factionId": "cinder_compact",
+      "inWorldName": "Cinderward \u2014 Kiln Rows",
+      "realPlace": "Trail, BC",
+      "lat": 49.0945296,
+      "lon": -117.7097659,
+      "tier": 3,
+      "canonRegion": "Cinderward",
+      "mobile": false,
+      "whyItFits": "Columbia River smelter town terraced above the river: firebrick kiln rows, quench yards, slag terraces.",
+      "retained": [
+        "river gorge",
+        "smelter terraces",
+        "industrial yards"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Smiths accepted only after a season tending a cold furnace; reclaim craft without reopening the royal furnace."
+    },
+    {
+      "id": "exact_word_home",
+      "factionId": "exact_word",
+      "inWorldName": "Hollow Abbey",
+      "realPlace": "Mount Angel, Oregon",
+      "lat": 45.0678032,
+      "lon": -122.799682,
+      "tier": 2,
+      "canonRegion": "Hollow Abbey",
+      "mobile": false,
+      "whyItFits": "Abbey town on a Willamette Valley hill: walled precinct, scriptorium, shuttered cloister above farmland.",
+      "retained": [
+        "abbey hill",
+        "valley farmland",
+        "walled precinct"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Monks copy the binding sentence inside shutters; precise language may bind the hungry Last Bell."
+    },
+    {
+      "id": "unwritten_roads_home",
+      "factionId": "unwritten_roads",
+      "inWorldName": "Far Mile Depot",
+      "realPlace": "Cache Creek, BC",
+      "lat": 50.8131736,
+      "lon": -121.3242108,
+      "tier": 2,
+      "canonRegion": "Graven March",
+      "mobile": false,
+      "whyItFits": "Interior crossroads where canyon highway meets plateau road: milestone yards, survey depot, water caches.",
+      "retained": [
+        "highway crossroads",
+        "dry plateau",
+        "canyon mouth"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Two walkers per road \u2014 one records turns, one records who offered water; the master map decides which land remains."
+    },
+    {
+      "id": "grave_tithe_home",
+      "factionId": "grave_tithe",
+      "inWorldName": "The Unclaimed Fields",
+      "realPlace": "Bodie, California",
+      "lat": 38.2114891,
+      "lon": -119.0125867,
+      "tier": 2,
+      "canonRegion": "Graven March",
+      "mobile": false,
+      "whyItFits": "High-desert ghost mining town skeleton: cart sheds, shoe room, burial fields on a sagebrush plateau. Historic site; geography only.",
+      "retained": [
+        "high desert plateau",
+        "empty street grid",
+        "cemetery hill"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Battlefield recovery; carts carry the unclaimed dead and their unsent letters. The dead owe nothing."
+    },
+    {
+      "id": "lucent_synod_home",
+      "factionId": "lucent_synod",
+      "inWorldName": "Pale Measure \u2014 Cathedral Terraces",
+      "realPlace": "Salt Lake City, Utah",
+      "lat": 40.7596198,
+      "lon": -111.886797,
+      "tier": 4,
+      "canonRegion": "Pale Measure",
+      "mobile": false,
+      "whyItFits": "Cathedral city on a pale basin floor under Wasatch wall: glasshouse terraces, seed-test orchards, smoked-glass dawn shrine.",
+      "retained": [
+        "basin floor",
+        "mountain wall",
+        "cathedral grid",
+        "salt lake shore"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Keeps a sliver of dawn behind smoked glass; restoration liturgy burns adaptive shadow, memory and dissent."
+    },
+    {
+      "id": "charnel_night_home",
+      "factionId": "charnel_night",
+      "inWorldName": "The Innermost Village",
+      "realPlace": "Forks, Washington",
+      "lat": 47.950222,
+      "lon": -124.386165,
+      "tier": 1,
+      "canonRegion": "Dunmire",
+      "mobile": false,
+      "whyItFits": "Olympic rainforest river town: marsh-edge refuge under vast canopy, wet anatomy of moss and blackwater.",
+      "retained": [
+        "temperate rainforest",
+        "river marsh",
+        "canopy gloom"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Princes shelter villages under wing-folds; suffering is cultivated because dense shadow sustains them."
+    },
+    {
+      "id": "league_of_remaining_hands_home",
+      "factionId": "league_of_remaining_hands",
+      "inWorldName": "Hearthmere \u2014 Glove-Table Hall",
+      "realPlace": "Squamish, BC",
+      "lat": 49.6980743,
+      "lon": -123.155861,
+      "tier": 1,
+      "canonRegion": "Hearthmere",
+      "mobile": false,
+      "whyItFits": "Capital assembly quarter: delegate lodgings ring around a market hall where every settlement may send a hand.",
+      "retained": [
+        "delta capital",
+        "assembly hall",
+        "delegate ring"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "No god, angel, demon, crown or prophecy may spend a living settlement without its informed consent \u2014 yet it bargains away isolated villages."
+    },
+    {
+      "id": "order_of_the_last_bed_home",
+      "factionId": "order_of_the_last_bed",
+      "inWorldName": "Last Bed Hospice (procession)",
+      "realPlace": "Harrison Hot Springs, BC",
+      "lat": 49.2991748,
+      "lon": -121.7846077,
+      "tier": 2,
+      "canonRegion": "Hollow Abbey",
+      "mobile": true,
+      "whyItFits": "Lakeside sanatorium town: pearl wards, laundry courts, procession avenue; the hospice also travels as a moving camp.",
+      "retained": [
+        "lake shore",
+        "hot springs",
+        "sanatorium avenue"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Travelling pearl hospice; the patient leaves fever in the Saint's body. Only a god may discharge the last bed."
+    },
+    {
+      "id": "the_afterward_home",
+      "factionId": "the_afterward",
+      "inWorldName": "Washhouse Row",
+      "realPlace": "Ioco, Port Moody, BC",
+      "lat": 49.3026314,
+      "lon": -122.873425,
+      "tier": 1,
+      "canonRegion": "Hearthmere Underways",
+      "mobile": false,
+      "whyItFits": "Boarded townsite at an inlet marsh edge: washhouse block, supper door, drain exit to blackwater.",
+      "retained": [
+        "inlet shore",
+        "boarded street",
+        "marsh edge",
+        "undercroft drains"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Plague survivors; a name belongs to the person who still answers to it. Twenty mutants complete the 54."
+    },
+    {
+      "id": "ninth_hour_home",
+      "factionId": "ninth_hour",
+      "inWorldName": "Smothered Kiln \u2014 The Pit",
+      "realPlace": "Anyox, BC",
+      "lat": 55.416667,
+      "lon": -129.833333,
+      "tier": 4,
+      "canonRegion": "Smothered Kiln",
+      "mobile": false,
+      "whyItFits": "Remote fjord smelter ghost town: sunken ceremonial undercroft beneath a cold industrial kiln. Boss capital, not a town.",
+      "retained": [
+        "fjord shore",
+        "smelter ruins",
+        "kiln undercroft"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Twenty demons kneel beneath inverted iron halos; at the ninth stroke they sing a black mass in patients' voices."
+    },
+    {
+      "id": "pelt_court_home",
+      "factionId": "pelt_court",
+      "inWorldName": "Court Common (circuit)",
+      "realPlace": "100 Mile House, BC",
+      "lat": 51.6427866,
+      "lon": -121.2956943,
+      "tier": 2,
+      "canonRegion": "The Graven Road",
+      "mobile": true,
+      "whyItFits": "Cariboo roadside common: wagon ring and hearing circle, re-sited per circuit stop. All 54 members are animals, one delegate per biome.",
+      "retained": [
+        "plateau road",
+        "wagon common",
+        "forest edge"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Travelling court founded when a hind in a mourning coat set her hoof in wax \u2014 first seal for those unable to sign."
+    },
+    {
+      "id": "root_choir_home",
+      "factionId": "root_choir",
+      "inWorldName": "Rootshade",
+      "realPlace": "Brackendale, BC",
+      "lat": 49.766667,
+      "lon": -123.15,
+      "tier": 1,
+      "canonRegion": "Hearthmere Underways",
+      "mobile": false,
+      "whyItFits": "River-valley orchard village at the forest edge; hanging orchard and cellar vaults beneath the market rows.",
+      "retained": [
+        "river valley",
+        "orchard rows",
+        "forest wall",
+        "cellar vaults"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Upside-down garden; harvesters sing into hanging roots to find fruit ripened in the dark."
+    },
+    {
+      "id": "mile_widows_home",
+      "factionId": "mile_widows",
+      "inWorldName": "Ninth Mile Inn",
+      "realPlace": "Yale, BC",
+      "lat": 49.563655,
+      "lon": -121.432004,
+      "tier": 2,
+      "canonRegion": "The Graven Road",
+      "mobile": false,
+      "whyItFits": "Fraser Canyon coaching burg: milestone inn chain along a river gorge road, halfway dormitory, empty-table dining room.",
+      "retained": [
+        "river canyon",
+        "milestone road",
+        "inn burg"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Innkeepers serve the table kept for travellers who disappeared between milestones before paying guests."
+    },
+    {
+      "id": "drowned_pilots_home",
+      "factionId": "drowned_pilots",
+      "inWorldName": "Gloamharbor",
+      "realPlace": "Astoria, Oregon",
+      "lat": 46.1882007,
+      "lon": -123.8319802,
+      "tier": 2,
+      "canonRegion": "Gloamharbor",
+      "mobile": false,
+      "whyItFits": "Columbia bar pilot town: tidal harbour, mud berths, reef channel, low-tide bell.",
+      "retained": [
+        "river bar",
+        "tidal harbour",
+        "mud berths",
+        "reef channel"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Only a pilot who died in the harbour can take a ship past the black reef."
+    },
+    {
+      "id": "rime_watch_home",
+      "factionId": "rime_watch",
+      "inWorldName": "Rime Lantern Coast",
+      "realPlace": "Juneau, Alaska",
+      "lat": 58.3019613,
+      "lon": -134.4196751,
+      "tier": 3,
+      "canonRegion": "Veil Coast Frontier",
+      "mobile": false,
+      "whyItFits": "Subarctic fjord capital under icefield: cliff-ladder fishing station, drydock, lantern line over winter shelf.",
+      "retained": [
+        "fjord",
+        "icefield",
+        "cliff ladders",
+        "drydock"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Blue-ice lanterns fed with whale oil; ships keeping them in line cross the winter shelf."
+    },
+    {
+      "id": "white_wells_home",
+      "factionId": "white_wells",
+      "inWorldName": "White Wells",
+      "realPlace": "Beatty, Nevada",
+      "lat": 36.947782,
+      "lon": -116.7201565,
+      "tier": 2,
+      "canonRegion": "Salt Waste Frontier",
+      "mobile": false,
+      "whyItFits": "Desert well town at a valley spring line: cistern courts, ration-cup dispensary, fig orchards in dry quarter.",
+      "retained": [
+        "desert valley",
+        "spring line",
+        "cistern courts"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "White stones stand for a mouthful of water; keepers buy back a dead traveller's thirst."
+    },
+    {
+      "id": "tide_mothers_home",
+      "factionId": "tide_mothers",
+      "inWorldName": "Ebb Strand",
+      "realPlace": "Homer, Alaska",
+      "lat": 59.6454064,
+      "lon": -151.5445643,
+      "tier": 3,
+      "canonRegion": "Veil Coast",
+      "mobile": false,
+      "whyItFits": "Shingle-spit fishing town: tide stairs, sail lofts, harbour wall at the end of a long spit.",
+      "retained": [
+        "shingle spit",
+        "tide stairs",
+        "sail lofts"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Know a sailor by the birth-cord knot; keep a second knot for anyone the sea sends back."
+    },
+    {
+      "id": "brine_caravan_home",
+      "factionId": "brine_caravan",
+      "inWorldName": "Blind Serai (caravan route)",
+      "realPlace": "Gerlach, Nevada",
+      "lat": 40.651812,
+      "lon": -119.356261,
+      "tier": 2,
+      "canonRegion": "Salt Waste",
+      "mobile": true,
+      "whyItFits": "Black Rock playa edge serai: wagon yards, lens-smoking sheds, salt-flat legs navigated by sound.",
+      "retained": [
+        "playa",
+        "salt flats",
+        "wagon yards"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Glare blinds salt guides; hollow-gourd strings report ground changes under the lead animal."
+    },
+    {
+      "id": "glass_witnesses_home",
+      "factionId": "glass_witnesses",
+      "inWorldName": "Mirror-Salt Court",
+      "realPlace": "Wendover, Utah",
+      "lat": 40.7375965,
+      "lon": -114.0314197,
+      "tier": 3,
+      "canonRegion": "Mirror-Salt Waste",
+      "mobile": false,
+      "whyItFits": "Bonneville salt-pan court town: mirror arrays on white pan, glare courts, cracked pane theatre wall.",
+      "retained": [
+        "salt pan",
+        "mirror arrays",
+        "glare courts"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Polished salt panes around a disputed site; petitioners swear to a reflection."
+    },
+    {
+      "id": "fen_post_home",
+      "factionId": "fen_post",
+      "inWorldName": "Rushlight Fen",
+      "realPlace": "Ladner, Delta, BC",
+      "lat": 49.0975074,
+      "lon": -123.07851,
+      "tier": 1,
+      "canonRegion": "Warden Reed",
+      "mobile": false,
+      "whyItFits": "Fraser delta reed channels: stilt houses, duckboard causeways, stranded-mail collection points.",
+      "retained": [
+        "delta channels",
+        "reed beds",
+        "duckboards"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Messages rolled into rushlights; each word rises in smoke as the wick burns, leaving nothing to surrender."
+    },
+    {
+      "id": "penny_mourners_home",
+      "factionId": "penny_mourners",
+      "inWorldName": "Cairnmarket",
+      "realPlace": "Dawson City, Yukon",
+      "lat": 64.0606605,
+      "lon": -139.431695,
+      "tier": 2,
+      "canonRegion": "Cairnmarket",
+      "mobile": false,
+      "whyItFits": "Northern river market town: market steps, mourning guildhall, burial fields above the confluence.",
+      "retained": [
+        "river confluence",
+        "market steps",
+        "burial fields"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "A penny buys a mourner to the burial fields; a second buys the dead a travelling name."
+    },
+    {
+      "id": "bitter_guard_home",
+      "factionId": "bitter_guard",
+      "inWorldName": "Salt Watch Gate",
+      "realPlace": "Jackpot, Nevada",
+      "lat": 41.9838732,
+      "lon": -114.673186,
+      "tier": 3,
+      "canonRegion": "Salt Watch",
+      "mobile": false,
+      "whyItFits": "Border watchtower town on a salt road: tasting hall, winter kitchens, checkpoint gate.",
+      "retained": [
+        "border pass",
+        "salt road",
+        "watch gate"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Travellers open every sack; guards taste a pinch from each load before the winter kitchens."
+    },
+    {
+      "id": "ash_porters_home",
+      "factionId": "ash_porters",
+      "inWorldName": "Ember Gate",
+      "realPlace": "Britannia Beach, BC",
+      "lat": 49.626392,
+      "lon": -123.206005,
+      "tier": 3,
+      "canonRegion": "Ember Gate",
+      "mobile": false,
+      "whyItFits": "Shore mine-burg under a steep forested wall: terraced settlement, mine gate, ash terraces, porter hostels.",
+      "retained": [
+        "fjord shore",
+        "mine terraces",
+        "forest wall"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Carry injured workers through the gate in baskets of cool ash; fee is one story told on the way."
+    },
+    {
+      "id": "lock_brethren_home",
+      "factionId": "lock_brethren",
+      "inWorldName": "Sluice Chapel",
+      "realPlace": "Ballard Locks, Seattle, Washington",
+      "lat": 47.6660193,
+      "lon": -122.3977506,
+      "tier": 2,
+      "canonRegion": "Sluice Chapel",
+      "mobile": false,
+      "whyItFits": "Canal-lock staircase between salt water and lake: lock flights, barge basins, submerged verger's post.",
+      "retained": [
+        "lock staircase",
+        "canal",
+        "barge basins"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Open chapel sluices by singing down iron pipes; each gate takes a different note."
+    },
+    {
+      "id": "pale_assize_home",
+      "factionId": "pale_assize",
+      "inWorldName": "Pale Measure \u2014 Weigh House",
+      "realPlace": "Salt Lake City, Utah",
+      "lat": 40.7596198,
+      "lon": -111.886797,
+      "tier": 4,
+      "canonRegion": "Pale Measure",
+      "mobile": false,
+      "whyItFits": "Assize quarter of the pale capital: weigh house, standard-measure monuments, balance court.",
+      "retained": [
+        "basin capital",
+        "weigh house",
+        "market cross"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Brass balance takes testimony in one pan, the speaker's seal in the other."
+    },
+    {
+      "id": "chain_divers_home",
+      "factionId": "chain_divers",
+      "inWorldName": "Anchor Field",
+      "realPlace": "Tacoma, Washington",
+      "lat": 47.2455013,
+      "lon": -122.438329,
+      "tier": 3,
+      "canonRegion": "Anchor Field",
+      "mobile": false,
+      "whyItFits": "Anchorage salvage port: chain towers, silt flats, tideflat berths under a mountain view.",
+      "retained": [
+        "anchorage",
+        "silt flats",
+        "chain towers"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Walk down chains to bring lost cargo up through silt; sailcloth tied round the mouth before a dive."
+    },
+    {
+      "id": "cinder_vigil_home",
+      "factionId": "cinder_vigil",
+      "inWorldName": "Smothered Kiln \u2014 Vigil Dormitory",
+      "realPlace": "Anyox, BC",
+      "lat": 55.416667,
+      "lon": -129.833333,
+      "tier": 4,
+      "canonRegion": "Smothered Kiln",
+      "mobile": false,
+      "whyItFits": "Surface kiln-worker dormitory village over the Pit's site: low arches, bathhouse, ash carts.",
+      "retained": [
+        "fjord smelter",
+        "kiln dormitory",
+        "ash terraces"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Sleep in turns on the kiln floor; when bricks warm, wake and call for another cart of ash."
+    },
+    {
+      "id": "noon_exiles_home",
+      "factionId": "noon_exiles",
+      "inWorldName": "White Meridian",
+      "realPlace": "Tonopah, Nevada",
+      "lat": 38.100063,
+      "lon": -117.2250609,
+      "tier": 4,
+      "canonRegion": "White Meridian",
+      "mobile": false,
+      "whyItFits": "Desert meridian town: dial field, hour house, shadowless noon plaza under high basin sun.",
+      "retained": [
+        "high desert",
+        "dial field",
+        "noon plaza"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "At the meridian a shadow must stand beneath its owner at noon; those whose shadows stray live beyond the last dial."
+    },
+    {
+      "id": "brass_ward_home",
+      "factionId": "brass_ward",
+      "inWorldName": "Cinderward \u2014 Rivet Hospice",
+      "realPlace": "Trail, BC",
+      "lat": 49.0945296,
+      "lon": -117.7097659,
+      "tier": 3,
+      "canonRegion": "Cinderward",
+      "mobile": false,
+      "whyItFits": "Industrial hospice quarter of the foundry town: fitting shops, boiler house, cold ward.",
+      "retained": [
+        "foundry town",
+        "boiler house",
+        "fitting shops"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Six workers left the royal furnace with the same burn; fitters made each a different brass hand."
+    },
+    {
+      "id": "black_signal_home",
+      "factionId": "black_signal",
+      "inWorldName": "Mirror-Salt Theatre",
+      "realPlace": "Wendover, Utah",
+      "lat": 40.7375965,
+      "lon": -114.0314197,
+      "tier": 3,
+      "canonRegion": "Mirror-Salt Waste",
+      "mobile": false,
+      "whyItFits": "Salt-pan theatre behind the cracked pane: signal arrays, black stair, lower gallery. Technology kept in-world and original; mapped onto no real community.",
+      "retained": [
+        "salt pan",
+        "pane theatre",
+        "signal arrays"
+      ],
+      "provenance": "Coordinates: OpenStreetMap via Nominatim (ODbL). Skeleton = geography, climate, built form, infrastructure only; inhabitants and culture original.",
+      "summary": "Cyan ribbon brings the touch of a hundred distant hands; fuchsia ribbon carries the audience's commands back."
+    }
+  ],
+  "routes": [
+    {
+      "from": "ash_porters_home",
+      "to": "ember_ledger_home",
+      "corridor": "fjord shore road + rail",
+      "carries": "ash, baskets, stories"
+    },
+    {
+      "from": "ember_ledger_home",
+      "to": "root_choir_home",
+      "corridor": "river valley road through rainforest",
+      "carries": "grain, orchard fruit"
+    },
+    {
+      "from": "ember_ledger_home",
+      "to": "the_afterward_home",
+      "corridor": "inlet shore road",
+      "carries": "linen, names, census"
+    },
+    {
+      "from": "the_afterward_home",
+      "to": "fen_post_home",
+      "corridor": "delta channels",
+      "carries": "rushlight mail"
+    },
+    {
+      "from": "fen_post_home",
+      "to": "reed_sisters_home",
+      "corridor": "estuary coast",
+      "carries": "fever cases, ferry fares"
+    },
+    {
+      "from": "reed_sisters_home",
+      "to": "charnel_night_home",
+      "corridor": "rainforest river",
+      "carries": "refugees, reed paper"
+    },
+    {
+      "from": "charnel_night_home",
+      "to": "drowned_pilots_home",
+      "corridor": "coastal forest road",
+      "carries": "night escorts"
+    },
+    {
+      "from": "drowned_pilots_home",
+      "to": "lock_brethren_home",
+      "corridor": "sound coast + canal",
+      "carries": "ships, soul fares"
+    },
+    {
+      "from": "lock_brethren_home",
+      "to": "chain_divers_home",
+      "corridor": "sound shore",
+      "carries": "barges, salvage"
+    },
+    {
+      "from": "chain_divers_home",
+      "to": "tide_mothers_home",
+      "corridor": "north coast sea lane",
+      "carries": "cargo, milk teeth"
+    },
+    {
+      "from": "tide_mothers_home",
+      "to": "rime_watch_home",
+      "corridor": "fjord sea lane",
+      "carries": "birth cords, whale oil"
+    },
+    {
+      "from": "rime_watch_home",
+      "to": "cinder_vigil_home",
+      "corridor": "inside passage",
+      "carries": "ice charts, ash"
+    },
+    {
+      "from": "cinder_vigil_home",
+      "to": "penny_mourners_home",
+      "corridor": "northern river road",
+      "carries": "names, pennies"
+    },
+    {
+      "from": "penny_mourners_home",
+      "to": "pelt_court_home",
+      "corridor": "cariboo road",
+      "carries": "wax seals, mourning receipts"
+    },
+    {
+      "from": "pelt_court_home",
+      "to": "unwritten_roads_home",
+      "corridor": "plateau road",
+      "carries": "petitioners, maps"
+    },
+    {
+      "from": "unwritten_roads_home",
+      "to": "mile_widows_home",
+      "corridor": "canyon highway",
+      "carries": "milestones, water offers"
+    },
+    {
+      "from": "mile_widows_home",
+      "to": "order_of_the_last_bed_home",
+      "corridor": "canyon-to-lake road",
+      "carries": "patients, linen"
+    },
+    {
+      "from": "order_of_the_last_bed_home",
+      "to": "ember_ledger_home",
+      "corridor": "lake-to-fjord forest road",
+      "carries": "beds, discharge rolls"
+    },
+    {
+      "from": "unwritten_roads_home",
+      "to": "cinder_compact_home",
+      "corridor": "interior mountain road",
+      "carries": "chalk, ore"
+    },
+    {
+      "from": "cinder_compact_home",
+      "to": "brass_ward_home",
+      "corridor": "same town, kiln rows to hospice",
+      "carries": "casting moulds, brass hands"
+    },
+    {
+      "from": "cinder_compact_home",
+      "to": "ash_porters_home",
+      "corridor": "mountain-to-fjord road",
+      "carries": "hinges, chain, injured workers"
+    },
+    {
+      "from": "exact_word_home",
+      "to": "drowned_pilots_home",
+      "corridor": "valley-to-bar river",
+      "carries": "paper, spellings"
+    },
+    {
+      "from": "exact_word_home",
+      "to": "order_of_the_last_bed_home",
+      "corridor": "abbey-to-hospice road",
+      "carries": "vows, patients"
+    },
+    {
+      "from": "grave_tithe_home",
+      "to": "noon_exiles_home",
+      "corridor": "high desert road",
+      "carries": "letters, sheets"
+    },
+    {
+      "from": "noon_exiles_home",
+      "to": "white_wells_home",
+      "corridor": "desert valley road",
+      "carries": "shade, white stones"
+    },
+    {
+      "from": "white_wells_home",
+      "to": "brine_caravan_home",
+      "corridor": "playa legs, well to well",
+      "carries": "water, salt"
+    },
+    {
+      "from": "brine_caravan_home",
+      "to": "glass_witnesses_home",
+      "corridor": "salt road",
+      "carries": "salt loads, empty wagons"
+    },
+    {
+      "from": "glass_witnesses_home",
+      "to": "black_signal_home",
+      "corridor": "across one pane",
+      "carries": "reflections, commands"
+    },
+    {
+      "from": "glass_witnesses_home",
+      "to": "bitter_guard_home",
+      "corridor": "salt watch road",
+      "carries": "disputes, sacks"
+    },
+    {
+      "from": "bitter_guard_home",
+      "to": "lucent_synod_home",
+      "corridor": "basin road",
+      "carries": "tasted salt, barley"
+    },
+    {
+      "from": "lucent_synod_home",
+      "to": "pale_assize_home",
+      "corridor": "same capital, terraces to weigh house",
+      "carries": "seals, testimony"
+    },
+    {
+      "from": "lucent_synod_home",
+      "to": "noon_exiles_home",
+      "corridor": "meridian road",
+      "carries": "scratched years, shadows"
+    },
+    {
+      "from": "pale_assize_home",
+      "to": "league_of_remaining_hands_home",
+      "corridor": "basin-to-coast delegate road",
+      "carries": "elections, consent"
+    },
+    {
+      "from": "league_of_remaining_hands_home",
+      "to": "ember_ledger_home",
+      "corridor": "same capital, hall to roll quarter",
+      "carries": "oil, ration rolls"
+    },
+    {
+      "from": "bell_wardens_home",
+      "to": "ember_ledger_home",
+      "corridor": "same capital, towers to mill",
+      "carries": "dusk note, flour"
+    },
+    {
+      "from": "root_choir_home",
+      "to": "bell_wardens_home",
+      "corridor": "underways to towers",
+      "carries": "hanging fruit, keys"
+    },
+    {
+      "from": "ninth_hour_home",
+      "to": "cinder_vigil_home",
+      "corridor": "kiln crack, surface to undercroft",
+      "carries": "vows, ash carts"
+    },
+    {
+      "from": "ninth_hour_home",
+      "to": "order_of_the_last_bed_home",
+      "corridor": "procession road, mirror route",
+      "carries": "signatures, sleeping places"
+    },
+    {
+      "from": "black_signal_home",
+      "to": "brass_ward_home",
+      "corridor": "signal ribbon (in-world)",
+      "carries": "borrowed hands, writing"
+    },
+    {
+      "from": "grave_tithe_home",
+      "to": "penny_mourners_home",
+      "corridor": "letter-cart road",
+      "carries": "unclaimed dead, travelling names"
+    }
+  ],
+  "mobileFactions": [
+    "order_of_the_last_bed",
+    "pelt_court",
+    "brine_caravan"
+  ],
+  "proofRegion": {
+    "name": "Howe Sound head / Squamish corridor",
+    "page": "proof.html",
+    "data": "data/proof-howe-sound.json",
+    "heightmap": "data/proof-heightmap.json",
+    "settlements": [
+      "Britannia Beach (Ember Gate)",
+      "Squamish (Hearthmere)",
+      "Brackendale (Rootshade)"
+    ]
+  },
+  "provenancePolicy": "Every settlement records real place, coordinates, why it fits, geography retained, transformed in-world name, data source, licence, and attribution. Free/open data only; no purchases. Real communities are never caricatured; Indigenous territories are acknowledged as geography only, with original inhabitants."
+}

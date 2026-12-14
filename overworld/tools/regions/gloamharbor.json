@@ -1,0 +1,34 @@
+{
+ "title": "Gloamharbor \u2014 Columbia mouth",
+ "bbox": [
+  46.09,
+  -124.06,
+  46.32,
+  -123.69
+ ],
+ "origin": [
+  46.1882007,
+  -123.8319802
+ ],
+ "settlements": [
+  {
+   "name": "Astoria, Oregon",
+   "inworld": "Gloamharbor",
+   "lat": 46.1882007,
+   "lon": -123.8319802
+  },
+  {
+   "name": "Warrenton, Oregon",
+   "inworld": "Lowtide Warrens",
+   "lat": 46.165105,
+   "lon": -123.923756
+  },
+  {
+   "name": "Ilwaco, Washington",
+   "inworld": "North Jetty",
+   "lat": 46.309036,
+   "lon": -124.043664
+  }
+ ],
+ "respect": "Chinook and Clatsop homeland at the Columbia mouth; geography, climate and built form as skeleton only, original inhabitants, no caricature."
+}

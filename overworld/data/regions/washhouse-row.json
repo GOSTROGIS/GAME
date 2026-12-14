@@ -1,0 +1,69 @@
+{
+ "region": "washhouse-row",
+ "title": "Washhouse Row \u2014 Burrard Inlet east",
+ "bbox": [
+  49.255,
+  -122.96,
+  49.345,
+  -122.77
+ ],
+ "origin": {
+  "lat": 49.3026314,
+  "lon": -122.873425
+ },
+ "settlements": [
+  {
+   "name": "Ioco, Port Moody, BC",
+   "inworld": "Washhouse Row",
+   "lat": 49.3026314,
+   "lon": -122.873425
+  },
+  {
+   "name": "Port Moody, BC",
+   "inworld": "Inlet Foot",
+   "lat": 49.2821981,
+   "lon": -122.8293554
+  },
+  {
+   "name": "Belcarra, BC",
+   "inworld": "Cove of Bells",
+   "lat": 49.3137023,
+   "lon": -122.914882
+  }
+ ],
+ "respect": "Tsleil-Waututh and Kwikwetlem territory at the head of Burrard Inlet; geography, climate and built form as skeleton only, original inhabitants, no caricature.",
+ "counts": {
+  "buildings": 33167,
+  "roads": 8637,
+  "waterPolygons": 103,
+  "waterLines": 1559,
+  "coastline": 64,
+  "forestPolygons": 654
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -7,
+  "max": 1015
+ },
+ "files": {
+  "data/regions/washhouse-row-skeleton.json": "bc3d4f79cb86421058817a1d0f34ba2ba08da34ac0c04e6b37cd03e495610217",
+  "data/regions/washhouse-row-heightmap.json": "84ace4ed24475d16fe6e52ffb20c852ac09c800b244235b8c373e34c860a0831"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

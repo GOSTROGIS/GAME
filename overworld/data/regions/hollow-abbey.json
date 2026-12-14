@@ -1,0 +1,69 @@
+{
+ "region": "hollow-abbey",
+ "title": "Hollow Abbey \u2014 Mount Angel hill",
+ "bbox": [
+  44.98,
+  -122.9,
+  45.14,
+  -122.66
+ ],
+ "origin": {
+  "lat": 45.065,
+  "lon": -122.79
+ },
+ "settlements": [
+  {
+   "name": "Mount Angel, OR",
+   "inworld": "Hollow Abbey",
+   "lat": 45.065,
+   "lon": -122.79
+  },
+  {
+   "name": "Silverton, OR",
+   "inworld": "Clausefall",
+   "lat": 45.005,
+   "lon": -122.783
+  },
+  {
+   "name": "Woodburn, OR",
+   "inworld": "Signature Rows",
+   "lat": 45.143,
+   "lon": -122.855
+  }
+ ],
+ "respect": "Kalapuya homeland; abbey hill, valley farms and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 12418,
+  "roads": 1643,
+  "waterPolygons": 240,
+  "waterLines": 402,
+  "coastline": 0,
+  "forestPolygons": 97
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 21,
+  "max": 396
+ },
+ "files": {
+  "data/regions/hollow-abbey-skeleton.json": "cdf747a4c61c886eb44ac6e469a3601a36878b70764e1572e0b6501c4c4dd1dc",
+  "data/regions/hollow-abbey-heightmap.json": "9dccca766c62b3149c6bcf16075462ac93f1d23565df41fefc662f75d3935af9"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

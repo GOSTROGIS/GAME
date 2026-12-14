@@ -1,0 +1,69 @@
+{
+ "region": "rushlight-fen",
+ "title": "Rushlight Fen \u2014 Fraser delta",
+ "bbox": [
+  48.99,
+  -123.24,
+  49.17,
+  -122.98
+ ],
+ "origin": {
+  "lat": 49.0975074,
+  "lon": -123.07851
+ },
+ "settlements": [
+  {
+   "name": "Ladner, Delta, BC",
+   "inworld": "Rushlight Fen",
+   "lat": 49.0975074,
+   "lon": -123.07851
+  },
+  {
+   "name": "Tsawwassen, BC",
+   "inworld": "Causeway End",
+   "lat": 49.0242843,
+   "lon": -123.0762236
+  },
+  {
+   "name": "Steveston, BC",
+   "inworld": "Cannery Row",
+   "lat": 49.1337003,
+   "lon": -123.1814262
+  }
+ ],
+ "respect": "Musqueam, Tsawwassen and Kwantlen territory in the Fraser delta; geography, climate and built form as skeleton only, original inhabitants, no caricature.",
+ "counts": {
+  "buildings": 49272,
+  "roads": 5418,
+  "waterPolygons": 255,
+  "waterLines": 662,
+  "coastline": 65,
+  "forestPolygons": 410
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -12,
+  "max": 73
+ },
+ "files": {
+  "data/regions/rushlight-fen-skeleton.json": "bcc0b24ce1fba8107adf5683a448e88e4ed0e01486fad81c2f3cf069350b9444",
+  "data/regions/rushlight-fen-heightmap.json": "94b168b71f4ada456758bc220603c7b96216a1529439dd6d09794d1496b28013"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

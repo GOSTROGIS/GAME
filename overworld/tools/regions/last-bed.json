@@ -1,0 +1,34 @@
+{
+ "title": "Last Bed Hospice \u2014 Harrison lake country",
+ "bbox": [
+  49.2,
+  -121.95,
+  49.45,
+  -121.35
+ ],
+ "origin": [
+  49.3,
+  -121.79
+ ],
+ "settlements": [
+  {
+   "name": "Harrison Hot Springs, BC",
+   "inworld": "Last Bed Hospice",
+   "lat": 49.3,
+   "lon": -121.79
+  },
+  {
+   "name": "Agassiz, BC",
+   "inworld": "Linen Fields",
+   "lat": 49.24,
+   "lon": -121.77
+  },
+  {
+   "name": "Hope, BC",
+   "inworld": "Canyon Gate",
+   "lat": 49.38,
+   "lon": -121.44
+  }
+ ],
+ "respect": "St\u00f3:l\u014d territory; lake, river and built form are skeleton only, inhabitants and names original."
+}

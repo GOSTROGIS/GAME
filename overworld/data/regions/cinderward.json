@@ -1,0 +1,69 @@
+{
+ "region": "cinderward",
+ "title": "Cinderward \u2014 Columbia smelter valley",
+ "bbox": [
+  48.95,
+  -117.9,
+  49.42,
+  -117.45
+ ],
+ "origin": {
+  "lat": 49.1,
+  "lon": -117.7
+ },
+ "settlements": [
+  {
+   "name": "Trail, BC",
+   "inworld": "Cinderward",
+   "lat": 49.1,
+   "lon": -117.7
+  },
+  {
+   "name": "Rossland, BC",
+   "inworld": "Kiln Rows",
+   "lat": 49.08,
+   "lon": -117.8
+  },
+  {
+   "name": "Castlegar, BC",
+   "inworld": "Rivet Hospice",
+   "lat": 49.32,
+   "lon": -117.66
+  }
+ ],
+ "respect": "Sinixt and Ktunaxa territory; smelter valley, river and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 12724,
+  "roads": 4123,
+  "waterPolygons": 185,
+  "waterLines": 1938,
+  "coastline": 0,
+  "forestPolygons": 1811
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 393,
+  "max": 2307
+ },
+ "files": {
+  "data/regions/cinderward-skeleton.json": "dde10e12be60b4ae14e445c1c200cb0714c28765703980cc38d5081f488f218e",
+  "data/regions/cinderward-heightmap.json": "1fdd481cdf2564740d2471d85b3be7a1ed9d4fab27ab4832b557cd084415fb18"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

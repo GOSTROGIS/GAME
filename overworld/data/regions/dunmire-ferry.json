@@ -1,0 +1,69 @@
+{
+ "region": "dunmire-ferry",
+ "title": "Dunmire Ferry \u2014 Willapa estuary",
+ "bbox": [
+  46.55,
+  -124.1,
+  46.8,
+  -123.7
+ ],
+ "origin": {
+  "lat": 46.662,
+  "lon": -123.805
+ },
+ "settlements": [
+  {
+   "name": "South Bend, WA",
+   "inworld": "Dunmire Ferry",
+   "lat": 46.662,
+   "lon": -123.805
+  },
+  {
+   "name": "Raymond, WA",
+   "inworld": "Oyster Parish",
+   "lat": 46.687,
+   "lon": -123.732
+  },
+  {
+   "name": "Tokeland, WA",
+   "inworld": "Shoalwater Steps",
+   "lat": 46.709,
+   "lon": -123.985
+  }
+ ],
+ "respect": "Shoalwater Bay Tribe and Chinook homeland; estuary, oyster beds and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 5710,
+  "roads": 2002,
+  "waterPolygons": 124,
+  "waterLines": 24712,
+  "coastline": 63,
+  "forestPolygons": 15
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": -12,
+  "max": 567
+ },
+ "files": {
+  "data/regions/dunmire-ferry-skeleton.json": "018184021feca91f494bfcbde23d76b748799f8d20be3804599691dddd912231",
+  "data/regions/dunmire-ferry-heightmap.json": "ab2733f942ea02bd098d9ce7209138959f22b67732af107388d5c2d1377b67ec"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

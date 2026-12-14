@@ -1,0 +1,69 @@
+{
+ "region": "ninth-mile",
+ "title": "Ninth Mile Inn \u2014 Fraser Canyon",
+ "bbox": [
+  49.45,
+  -121.65,
+  49.95,
+  -121.25
+ ],
+ "origin": {
+  "lat": 49.56,
+  "lon": -121.43
+ },
+ "settlements": [
+  {
+   "name": "Yale, BC",
+   "inworld": "Ninth Mile Inn",
+   "lat": 49.56,
+   "lon": -121.43
+  },
+  {
+   "name": "Boston Bar, BC",
+   "inworld": "Widow's Landing",
+   "lat": 49.87,
+   "lon": -121.44
+  },
+  {
+   "name": "Spuzzum, BC",
+   "inworld": "Milehouse Row",
+   "lat": 49.62,
+   "lon": -121.42
+  }
+ ],
+ "respect": "Nlaka'pamux and St\u00f3:l\u014d territory; canyon, river and built form are skeleton only, inhabitants and names original.",
+ "counts": {
+  "buildings": 523,
+  "roads": 1159,
+  "waterPolygons": 294,
+  "waterLines": 4271,
+  "coastline": 0,
+  "forestPolygons": 188
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 36,
+  "max": 2289
+ },
+ "files": {
+  "data/regions/ninth-mile-skeleton.json": "b0cc871b17ca3614ff3942ff289a4599978c300b95d8da811c3f67dbb15a9f4f",
+  "data/regions/ninth-mile-heightmap.json": "5ebb814edbb1b51848c508ee01f9a4bd0b1836e6e26ddf952c91e90baa2e798f"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}

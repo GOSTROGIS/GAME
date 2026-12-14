@@ -1,0 +1,34 @@
+{
+ "title": "Cinderward \u2014 Columbia smelter valley",
+ "bbox": [
+  48.95,
+  -117.9,
+  49.42,
+  -117.45
+ ],
+ "origin": [
+  49.1,
+  -117.7
+ ],
+ "settlements": [
+  {
+   "name": "Trail, BC",
+   "inworld": "Cinderward",
+   "lat": 49.1,
+   "lon": -117.7
+  },
+  {
+   "name": "Rossland, BC",
+   "inworld": "Kiln Rows",
+   "lat": 49.08,
+   "lon": -117.8
+  },
+  {
+   "name": "Castlegar, BC",
+   "inworld": "Rivet Hospice",
+   "lat": 49.32,
+   "lon": -117.66
+  }
+ ],
+ "respect": "Sinixt and Ktunaxa territory; smelter valley, river and built form are skeleton only, inhabitants and names original."
+}

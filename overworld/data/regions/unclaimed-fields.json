@@ -1,0 +1,69 @@
+{
+ "region": "unclaimed-fields",
+ "title": "Unclaimed Fields \u2014 Bodie hills",
+ "bbox": [
+  37.85,
+  -119.35,
+  38.35,
+  -118.9
+ ],
+ "origin": {
+  "lat": 38.21,
+  "lon": -119.01
+ },
+ "settlements": [
+  {
+   "name": "Bodie, CA",
+   "inworld": "Unclaimed Fields",
+   "lat": 38.21,
+   "lon": -119.01
+  },
+  {
+   "name": "Bridgeport, CA",
+   "inworld": "Company Rows",
+   "lat": 38.26,
+   "lon": -119.23
+  },
+  {
+   "name": "Lee Vining, CA",
+   "inworld": "Unclaimed Shore",
+   "lat": 37.96,
+   "lon": -119.12
+  }
+ ],
+ "respect": "Mono Lake Kutzadika'a and Northern Paiute territory; historic-site geography only, inhabitants and names original.",
+ "counts": {
+  "buildings": 2065,
+  "roads": 2601,
+  "waterPolygons": 348,
+  "waterLines": 551,
+  "coastline": 0,
+  "forestPolygons": 85
+ },
+ "heightmap": {
+  "grid": 640,
+  "min": 1859,
+  "max": 3972
+ },
+ "files": {
+  "data/regions/unclaimed-fields-skeleton.json": "eeda556925364bb306e820eb2bd9a1f5b74c1d03cca288abe1758407c8fca165",
+  "data/regions/unclaimed-fields-heightmap.json": "4e7b1363bd14eae60351e128956db5521ed4fed15e8acc2dde6fda27cd17e4ed"
+ },
+ "layers": [
+  {
+   "name": "buildings/roads/water/forest skeleton",
+   "source": "OpenStreetMap via Overpass",
+   "licence": "ODbL 1.0",
+   "attribution": "(c) OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "OSM-derived files kept separate per ODbL share-alike; see data/ODBL-NOTICE.md. Building heights flagged levels/inferred, never silently guessed."
+  },
+  {
+   "name": "elevation heightmap",
+   "source": "AWS Terrain Tiles terrarium PNGs (Mapzen/Tilezen via AWS Open Data)",
+   "licence": "per-source open licences",
+   "attribution": "Terrain Tiles by Mapzen (Tilezen) via AWS Open Data - CDEM (c) Natural Resources Canada (Open Government Licence - Canada), USGS 3DEP/GMTED2010/SRTM, NOAA ETOPO1",
+   "url": "https://registry.opendata.aws/terrain-tiles/"
+  }
+ ]
+}
