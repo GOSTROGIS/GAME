@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "cinder_snout",
+    "name": "Cinder Snout",
+    "form": "boar",
+    "look": "soot crust and glowing ember nostrils",
+    "region": "Hearthmere",
+    "variant": 0,
+    "familyId": "ashbound",
+    "encounter": "Roots twice before rushing. Cross its path on the second scrape."
+  },
+  {
+    "id": "shutter_gnawer",
+    "name": "Shutter Gnawer",
+    "form": "rat",
+    "look": "broad brass incisors and shutter-slat dorsal armour",
+    "region": "Hearthmere",
+    "variant": 1,
+    "familyId": "ashbound",
+    "encounter": "Gnaws through a shutter and drops from the sill. Step out of the falling boards."
+  },
+  {
+    "id": "hearth_draft",
+    "name": "Hearth Draft",
+    "form": "wraith",
+    "look": "ragged smoke body trailing a cold iron grate",
+    "region": "Hearthmere",
+    "variant": 2,
+    "familyId": "ashbound",
+    "encounter": "Draws in loose ash before gusting across the room. Shelter behind the hearthstone."
+  },
+  {
+    "id": "bread_mite_swarm",
+    "name": "Bread Mite Swarm",
+    "form": "beetle",
+    "look": "flour-dusted carapace, serrated bread-crust horns",
+    "region": "Hearthmere",
+    "variant": 3,
+    "familyId": "ashbound",
+    "encounter": "Gathers on the warmest patch of floor. Move while the swarm is still clustering."
+  },
+  {
+    "id": "rooftile_lurker",
+    "name": "Rooftile Lurker",
+    "form": "lizard",
+    "look": "overlapping terracotta back tiles and a hooked tail",
+    "region": "Hearthmere",
+    "variant": 4,
+    "familyId": "ashbound",
+    "encounter": "Raises two tiles before sliding off a roof. The rattling edge marks its landing."
+  },
+  {
+    "id": "chimney_kite",
+    "name": "Chimney Kite",
+    "form": "bird",
+    "look": "blackened feathers and a forked smoke-grey tail",
+    "region": "Hearthmere",
+    "variant": 5,
+    "familyId": "ashbound",
+    "encounter": "Folds its forked tail before a steep dive. Move across the shadow."
+  },
+  {
+    "id": "tinder_prowler",
+    "name": "Tinder Prowler",
+    "form": "hound",
+    "look": "singed russet mane and a belly full of faint sparks",
+    "region": "Hearthmere",
+    "variant": 6,
+    "familyId": "ashbound",
+    "encounter": "Shakes embers from its mane when it wheels around. Leave room on the outside of the turn."
+  },
+  {
+    "id": "pump_leech",
+    "name": "Pump Leech",
+    "form": "leech",
+    "look": "water-pierced hide wrapped round a broken brass collar",
+    "region": "Hearthmere",
+    "variant": 7,
+    "familyId": "ashbound",
+    "encounter": "Swells against the pump collar before uncoiling. Back past the reach of its tether."
+  },
+  {
+    "id": "sootpot_brute",
+    "name": "Sootpot Brute",
+    "form": "golem",
+    "look": "round cracked stove chest and heavy clinker fists",
+    "region": "Hearthmere",
+    "variant": 8,
+    "familyId": "ashbound",
+    "encounter": "Rattles its grate once per raised fist. Move after the second rattle."
+  },
+  {
+    "id": "tallow_flutter",
+    "name": "Tallow Flutter",
+    "form": "moth",
+    "look": "wax-veined wings with four oily black eyespots",
+    "region": "Hearthmere",
+    "variant": 9,
+    "familyId": "ashbound",
+    "encounter": "Softens its wings over a lamp before shedding wax. Keep clear of the pool beneath it."
+  },
+  {
+    "id": "mound_knocker",
+    "name": "Mound Knocker",
+    "form": "hare",
+    "look": "gravestone-grey pelt and hammer-shaped forefeet",
+    "region": "Graven March",
+    "variant": 0,
+    "familyId": "cairn_beasts",
+    "encounter": "Stamps a hollow beat before its double kick. Wait for both heels to land."
+  },
+  {
+    "id": "barrow_breaker",
+    "name": "Barrow Breaker",
+    "form": "badger",
+    "look": "broad spade claws and a mossy ridge down its spine",
+    "region": "Graven March",
+    "variant": 1,
+    "familyId": "cairn_beasts",
+    "encounter": "Pushes a mound of gravel ahead of its claws. Move off the crest of the mound."
+  },
+  {
+    "id": "cairn_rack",
+    "name": "Cairn Rack",
+    "form": "stag",
+    "look": "stacked stone tines and pale mineral eyes",
+    "region": "Graven March",
+    "variant": 2,
+    "familyId": "cairn_beasts",
+    "encounter": "Its crown clicks as the stones settle into line. Pass on the side of the shorter tine."
+  },
+  {
+    "id": "rutted_ripper",
+    "name": "Rutted Ripper",
+    "form": "wolf",
+    "look": "iron-grey ribs showing beneath a split mud mantle",
+    "region": "Graven March",
+    "variant": 3,
+    "familyId": "cairn_beasts",
+    "encounter": "Follows the deepest cart rut on its first rush. Cross onto the raised ground."
+  },
+  {
+    "id": "shale_pincer",
+    "name": "Shale Pincer",
+    "form": "scorpion",
+    "look": "flattened slate pincers and a white gravel tail",
+    "region": "Graven March",
+    "variant": 4,
+    "familyId": "cairn_beasts",
+    "encounter": "Fans its slate tail over one pincer. Circle around the uncovered side."
+  },
+  {
+    "id": "fence_runner",
+    "name": "Fence Runner",
+    "form": "fox",
+    "look": "barbed wood quills and a ragged tawny brush",
+    "region": "Graven March",
+    "variant": 5,
+    "familyId": "cairn_beasts",
+    "encounter": "Bristles press flat before it slips between fence posts. Watch the gap beyond the fence."
+  },
+  {
+    "id": "wreath_sifter",
+    "name": "Wreath Sifter",
+    "form": "crow",
+    "look": "wreath-string nest around its crop and hooked beak",
+    "region": "Graven March",
+    "variant": 6,
+    "familyId": "cairn_beasts",
+    "encounter": "Shakes its wreath before stealing downward. Follow the loose ribbon to read its dive."
+  },
+  {
+    "id": "coffin_clicker",
+    "name": "Coffin Clicker",
+    "form": "beetle",
+    "look": "lacquered chestnut shell with pale coffin-nail studs",
+    "region": "Graven March",
+    "variant": 7,
+    "familyId": "cairn_beasts",
+    "encounter": "Clicks its shell shut before rolling downhill. Take the high side of the track."
+  },
+  {
+    "id": "ditchfold_creeper",
+    "name": "Ditchfold Creeper",
+    "form": "centipede",
+    "look": "mud curtains hanging between dozens of blue legs",
+    "region": "Graven March",
+    "variant": 8,
+    "familyId": "cairn_beasts",
+    "encounter": "Turns a section of ditch into a moving wall. Let the last pair of legs pass."
+  },
+  {
+    "id": "standing_stone_walker",
+    "name": "Standing Stone Walker",
+    "form": "golem",
+    "look": "lean leaning-stone torso bound by black roots",
+    "region": "Graven March",
+    "variant": 9,
+    "familyId": "cairn_beasts",
+    "encounter": "Tilts toward the heavier shoulder before it topples forward. Move against the lean."
+  },
+  {
+    "id": "reedjaw_skulker",
+    "name": "Reedjaw Skulker",
+    "form": "crocodile",
+    "look": "split straw jaw and green weed veil",
+    "region": "Dunmire",
+    "variant": 0,
+    "familyId": "drowned_parish",
+    "encounter": "Floats motionless until the straw above its jaw separates. Give the opening a wide berth."
+  },
+  {
+    "id": "bog_lantern_fly",
+    "name": "Bog Lantern Fly",
+    "form": "moth",
+    "look": "round amber lantern abdomen and four translucent wings",
+    "region": "Dunmire",
+    "variant": 1,
+    "familyId": "drowned_parish",
+    "encounter": "Dims its abdomen while climbing. The light returns just before the downward sweep."
+  },
+  {
+    "id": "mire_bucket_crab",
+    "name": "Mire Bucket Crab",
+    "form": "crab",
+    "look": "rusty bucket shell and a single paddle claw",
+    "region": "Dunmire",
+    "variant": 2,
+    "familyId": "drowned_parish",
+    "encounter": "Hides its paddle claw inside the bucket. The handle tips toward the impending swipe."
+  },
+  {
+    "id": "eelgrass_strangler",
+    "name": "Eelgrass Strangler",
+    "form": "eel",
+    "look": "knotted eelgrass frill and pearl-white snout",
+    "region": "Dunmire",
+    "variant": 3,
+    "familyId": "drowned_parish",
+    "encounter": "Tightens one reed loop before sliding into the next. Cross its trail behind the knot."
+  },
+  {
+    "id": "mudbell_toad",
+    "name": "Mudbell Toad",
+    "form": "toad",
+    "look": "inflated throat with dull bell-shaped warts",
+    "region": "Dunmire",
+    "variant": 4,
+    "familyId": "drowned_parish",
+    "encounter": "Inflates its throat until the lowest wart touches the water. Move before the ripple spreads."
+  },
+  {
+    "id": "rush_loom_spider",
+    "name": "Rush Loom Spider",
+    "form": "spider",
+    "look": "eight cane legs, sail of woven grass on its back",
+    "region": "Dunmire",
+    "variant": 5,
+    "familyId": "drowned_parish",
+    "encounter": "Pulls its woven sail taut across a gap. Watch which reed bends first."
+  },
+  {
+    "id": "sedge_hook_heron",
+    "name": "Sedge Hook Heron",
+    "form": "heron",
+    "look": "reed-green crest and curved black fishing-hook bill",
+    "region": "Dunmire",
+    "variant": 6,
+    "familyId": "drowned_parish",
+    "encounter": "Holds its bill just under the water. A narrow V points to the line of its thrust."
+  },
+  {
+    "id": "blackwater_slink",
+    "name": "Blackwater Slink",
+    "form": "otter",
+    "look": "glossy oil-black fur and a pale forked tail fin",
+    "region": "Dunmire",
+    "variant": 7,
+    "familyId": "drowned_parish",
+    "encounter": "Dips its forked fin before reversing course. Leave clear water on either side."
+  },
+  {
+    "id": "peatback_groundling",
+    "name": "Peatback Groundling",
+    "form": "tortoise",
+    "look": "peat-block shell with thin blue marsh flowers",
+    "region": "Dunmire",
+    "variant": 8,
+    "familyId": "drowned_parish",
+    "encounter": "Draws its head in and locks its shell against a trail. Use a drier path past it."
+  },
+  {
+    "id": "drownlight_drifter",
+    "name": "Drownlight Drifter",
+    "form": "jellyfish",
+    "look": "inverted water veil and rusty lantern tendrils",
+    "region": "Dunmire",
+    "variant": 9,
+    "familyId": "drowned_parish",
+    "encounter": "The lowest lamp goes dark before its tendrils sink. Cross beneath only after the lights rise."
+  },
+  {
+    "id": "scoria_mauler",
+    "name": "Scoria Mauler",
+    "form": "boar",
+    "look": "cracked black lava armour and copper tusks",
+    "region": "Cinderward",
+    "variant": 0,
+    "familyId": "kilnforged",
+    "encounter": "Steam escapes one nostril before it charges. Step toward the cooler side."
+  },
+  {
+    "id": "flue_siphon",
+    "name": "Flue Siphon",
+    "form": "bat",
+    "look": "chimney-pipe ears and folded red wing membranes",
+    "region": "Cinderward",
+    "variant": 1,
+    "familyId": "kilnforged",
+    "encounter": "Unfolds its ears before dropping from a vent. Move out of the rising dust."
+  },
+  {
+    "id": "slag_tapper",
+    "name": "Slag Tapper",
+    "form": "beetle",
+    "look": "obsidian shell and hammerhead antennae",
+    "region": "Cinderward",
+    "variant": 2,
+    "familyId": "kilnforged",
+    "encounter": "Tests the floor with alternating antenna blows. The third strike lands between the first two."
+  },
+  {
+    "id": "kilnwhistle_runner",
+    "name": "Kilnwhistle Runner",
+    "form": "hound",
+    "look": "porcelain rib flutes and ash-coloured hocks",
+    "region": "Cinderward",
+    "variant": 3,
+    "familyId": "kilnforged",
+    "encounter": "Its rib pipes whistle higher as it accelerates. Cross its line when the pitch peaks."
+  },
+  {
+    "id": "glaze_needle",
+    "name": "Glaze Needle",
+    "form": "wasp",
+    "look": "turquoise glazed abdomen and a black lacquer needle",
+    "region": "Cinderward",
+    "variant": 4,
+    "familyId": "kilnforged",
+    "encounter": "Tucks six legs tight before firing forward. Break the straight approach."
+  },
+  {
+    "id": "frit_skimmer",
+    "name": "Frit Skimmer",
+    "form": "lizard",
+    "look": "jagged sea-green glass fins and sandpaper feet",
+    "region": "Cinderward",
+    "variant": 5,
+    "familyId": "kilnforged",
+    "encounter": "Flashes green as it turns broadside. Wait until the glass ridge points away."
+  },
+  {
+    "id": "ash_ladle_golem",
+    "name": "Ash Ladle Golem",
+    "form": "golem",
+    "look": "charred timber shoulders with an iron scoop arm",
+    "region": "Cinderward",
+    "variant": 6,
+    "familyId": "kilnforged",
+    "encounter": "Digs its scoop into the floor before a wide sweep. Pass behind the anchored shoulder."
+  },
+  {
+    "id": "crucible_scuttler",
+    "name": "Crucible Scuttler",
+    "form": "crab",
+    "look": "fused ceramic bowl back and blackened iron legs",
+    "region": "Cinderward",
+    "variant": 7,
+    "familyId": "kilnforged",
+    "encounter": "Raps its bowl three times as it lifts both claws. Back out before the final tap."
+  },
+  {
+    "id": "cinder_sieve_worm",
+    "name": "Cinder Sieve Worm",
+    "form": "worm",
+    "look": "perforated lava segments and a bright heat-lined mouth",
+    "region": "Cinderward",
+    "variant": 8,
+    "familyId": "kilnforged",
+    "encounter": "Hot air escapes its first few holes before it breaches. Watch the line of vents."
+  },
+  {
+    "id": "ventwing_rook",
+    "name": "Ventwing Rook",
+    "form": "crow",
+    "look": "copper-tipped pinions and white ash mask",
+    "region": "Cinderward",
+    "variant": 9,
+    "familyId": "kilnforged",
+    "encounter": "Shields its eyes with one wing and drops on the other. Move toward the shaded side."
+  },
+  {
+    "id": "margin_nibbler",
+    "name": "Margin Nibbler",
+    "form": "rat",
+    "look": "ink-spattered muzzle and a fringe of folded paper",
+    "region": "Hollow Abbey",
+    "variant": 0,
+    "familyId": "echo_choir",
+    "encounter": "Travels under loose pages. A line of rising corners gives away the leap."
+  },
+  {
+    "id": "chapel_echo",
+    "name": "Chapel Echo",
+    "form": "wraith",
+    "look": "empty choir hood and concentric ribs of air",
+    "region": "Hollow Abbey",
+    "variant": 1,
+    "familyId": "echo_choir",
+    "encounter": "Repeats the last footfall a pace behind its source. Change direction between echoes."
+  },
+  {
+    "id": "organ_pipe_viper",
+    "name": "Organ Pipe Viper",
+    "form": "snake",
+    "look": "brass pipes of different lengths along its back",
+    "region": "Hollow Abbey",
+    "variant": 2,
+    "familyId": "echo_choir",
+    "encounter": "A low pipe note precedes its straight lunge. Sidestep on the higher answering note."
+  },
+  {
+    "id": "vault_waxwing",
+    "name": "Vault Waxwing",
+    "form": "bird",
+    "look": "wax seals hang from grey wing feathers",
+    "region": "Hollow Abbey",
+    "variant": 3,
+    "familyId": "echo_choir",
+    "encounter": "Wax seals knock together as it turns overhead. Leave the space beneath the noise."
+  },
+  {
+    "id": "vellum_spinner",
+    "name": "Vellum Spinner",
+    "form": "spider",
+    "look": "flat parchment abdomen and black quill feet",
+    "region": "Hollow Abbey",
+    "variant": 4,
+    "familyId": "echo_choir",
+    "encounter": "Lays a thread the colour of the page beneath it. A flickering ink line marks the snare."
+  },
+  {
+    "id": "cloister_burrower",
+    "name": "Cloister Burrower",
+    "form": "badger",
+    "look": "pale brow stripe, broken green tiles along its flank",
+    "region": "Hollow Abbey",
+    "variant": 5,
+    "familyId": "echo_choir",
+    "encounter": "Lifts a tile on its back and bursts through the floor beside it. Watch the grout."
+  },
+  {
+    "id": "bell_dust_bat",
+    "name": "Bell Dust Bat",
+    "form": "bat",
+    "look": "bell-shaped angular ears and silver dust wings",
+    "region": "Hollow Abbey",
+    "variant": 6,
+    "familyId": "echo_choir",
+    "encounter": "Dust gathers on its ears before a quick descent. Move against the dust drift."
+  },
+  {
+    "id": "folio_stalker",
+    "name": "Folio Stalker",
+    "form": "mantis",
+    "look": "folded page wings and long ink-black hooks",
+    "region": "Hollow Abbey",
+    "variant": 7,
+    "familyId": "echo_choir",
+    "encounter": "Looks like a closed book until the page edges separate. Step outside the hooked forelegs."
+  },
+  {
+    "id": "pew_rail_ram",
+    "name": "Pew Rail Ram",
+    "form": "ram",
+    "look": "polished wooden horns and crimson seatcloth fleece",
+    "region": "Hollow Abbey",
+    "variant": 8,
+    "familyId": "echo_choir",
+    "encounter": "Draws one hoof under its chest before shouldering along a bench. Cross the aisle."
+  },
+  {
+    "id": "chantry_threadworm",
+    "name": "Chantry Threadworm",
+    "form": "worm",
+    "look": "knotted red thread ridges and a hollow throat",
+    "region": "Hollow Abbey",
+    "variant": 9,
+    "familyId": "echo_choir",
+    "encounter": "Threads stretch across the choir steps before the body contracts. Step over the low strands."
+  },
+  {
+    "id": "crust_stepper",
+    "name": "Crust Stepper",
+    "form": "stag",
+    "look": "salt-caked ankles and crystalline brow tines",
+    "region": "Salt Waste Frontier",
+    "variant": 0,
+    "familyId": "salt_waste",
+    "encounter": "Each high step cracks the crust along a narrow path. Walk outside the fresh fractures."
+  },
+  {
+    "id": "dune_flask_beetle",
+    "name": "Dune Flask Beetle",
+    "form": "beetle",
+    "look": "deep blue glassy back storing brine",
+    "region": "Salt Waste Frontier",
+    "variant": 1,
+    "familyId": "salt_waste",
+    "encounter": "Tips its flask to one side before a heavy roll. The empty side lifts first."
+  },
+  {
+    "id": "whitepan_viper",
+    "name": "Whitepan Viper",
+    "form": "snake",
+    "look": "bone-white scales, arrowhead crown and clear fangs",
+    "region": "Salt Waste Frontier",
+    "variant": 2,
+    "familyId": "salt_waste",
+    "encounter": "Waits beneath a white crust until its crown appears. Move across the casting shadow."
+  },
+  {
+    "id": "sunsplit_glider",
+    "name": "Sunsplit Glider",
+    "form": "ray",
+    "look": "broad sand-coloured fins flecked with mica",
+    "region": "Salt Waste Frontier",
+    "variant": 3,
+    "familyId": "salt_waste",
+    "encounter": "Skims a dune face without flapping. Leave the sunlit slope as the mica begins to glitter."
+  },
+  {
+    "id": "drywell_skink",
+    "name": "Drywell Skink",
+    "form": "lizard",
+    "look": "cream brick scales and fan of dusty frill",
+    "region": "Salt Waste Frontier",
+    "variant": 4,
+    "familyId": "salt_waste",
+    "encounter": "Rattles its neck fan against a well rim. Back out before the fan opens fully."
+  },
+  {
+    "id": "rattle_husk",
+    "name": "Rattle Husk",
+    "form": "scorpion",
+    "look": "seedpod tail and hooked red limestone legs",
+    "region": "Salt Waste Frontier",
+    "variant": 5,
+    "familyId": "salt_waste",
+    "encounter": "The dry seedpod shakes while the pincers stay motionless. Leave the arc of the tail."
+  },
+  {
+    "id": "thirst_wicker",
+    "name": "Thirst Wicker",
+    "form": "golem",
+    "look": "walking cage of sun-dried stalks and cracked cups",
+    "region": "Salt Waste Frontier",
+    "variant": 6,
+    "familyId": "salt_waste",
+    "encounter": "Cups knock against one side of the cage when it leans. Circle the opposite shoulder."
+  },
+  {
+    "id": "gnomon_stalker",
+    "name": "Gnomon Stalker",
+    "form": "mantis",
+    "look": "a long shadow-casting spine rising from its thorax",
+    "region": "Salt Waste Frontier",
+    "variant": 7,
+    "familyId": "salt_waste",
+    "encounter": "Turns its spine toward the sun and lunges along its own shadow. Step across it."
+  },
+  {
+    "id": "salt_lather_jackal",
+    "name": "Salt Lather Jackal",
+    "form": "wolf",
+    "look": "stiff white foam mane, long rust-coloured ears",
+    "region": "Salt Waste Frontier",
+    "variant": 8,
+    "familyId": "salt_waste",
+    "encounter": "A white mane rises in a ridge before the jackal cuts back. Wait for the second turn."
+  },
+  {
+    "id": "oasis_blister",
+    "name": "Oasis Blister",
+    "form": "toad",
+    "look": "translucent blue water sacs and black sand feet",
+    "region": "Salt Waste Frontier",
+    "variant": 9,
+    "familyId": "salt_waste",
+    "encounter": "Drains one side sac and springs toward the heavier flank. Watch the darker blue sac."
+  },
+  {
+    "id": "spur_shell_hound",
+    "name": "Spur Shell Hound",
+    "form": "hound",
+    "look": "barnacled shoulders, one long shell spur per foreleg",
+    "region": "Veil Coast Frontier",
+    "variant": 0,
+    "familyId": "veil_coast",
+    "encounter": "Lowers one shell spur before raking outward. Circle toward the shoulder already raised."
+  },
+  {
+    "id": "tide_tassel",
+    "name": "Tide Tassel",
+    "form": "jellyfish",
+    "look": "black satin bell and long white tassel tentacles",
+    "region": "Veil Coast Frontier",
+    "variant": 1,
+    "familyId": "veil_coast",
+    "encounter": "Its white tassels bunch before they spread across the surf. Wait for the water to clear."
+  },
+  {
+    "id": "keel_cat",
+    "name": "Keel Cat",
+    "form": "cat",
+    "look": "driftwood dorsal fin and a long kelp tail",
+    "region": "Veil Coast Frontier",
+    "variant": 2,
+    "familyId": "veil_coast",
+    "encounter": "Submerges its dorsal fin before a low pounce. Watch the kelp tail for direction."
+  },
+  {
+    "id": "shoreline_auger",
+    "name": "Shoreline Auger",
+    "form": "worm",
+    "look": "spiral limestone teeth and wet sand bands",
+    "region": "Veil Coast Frontier",
+    "variant": 3,
+    "familyId": "veil_coast",
+    "encounter": "Leaves a spiral of bubbles moving under wet shingle. Cross behind the bubble trail."
+  },
+  {
+    "id": "paddlejaw_diver",
+    "name": "Paddlejaw Diver",
+    "form": "otter",
+    "look": "flattened shovel jaw, mottled grey fur",
+    "region": "Veil Coast Frontier",
+    "variant": 4,
+    "familyId": "veil_coast",
+    "encounter": "Strikes the surface with its tail to conceal a second dive. Keep the wake in sight."
+  },
+  {
+    "id": "kelp_cloak_crane",
+    "name": "Kelp Cloak Crane",
+    "form": "heron",
+    "look": "dark kelp mantle and a chalk-white spear bill",
+    "region": "Veil Coast Frontier",
+    "variant": 5,
+    "familyId": "veil_coast",
+    "encounter": "Its kelp mantle rises as the bill angles down. Pass on the inland side."
+  },
+  {
+    "id": "shingle_snatcher",
+    "name": "Shingle Snatcher",
+    "form": "crab",
+    "look": "pebble camouflage and long porcelain-tipped claws",
+    "region": "Veil Coast Frontier",
+    "variant": 6,
+    "familyId": "veil_coast",
+    "encounter": "One pebble slides uphill before a claw opens. Stop short of the moving shingle."
+  },
+  {
+    "id": "rip_current_eel",
+    "name": "Rip Current Eel",
+    "form": "eel",
+    "look": "translucent lateral fins with deep ink streaks",
+    "region": "Veil Coast Frontier",
+    "variant": 7,
+    "familyId": "veil_coast",
+    "encounter": "Its lateral fins vanish when it turns edge-on. Leave the dark streak in the current."
+  },
+  {
+    "id": "brineglass_limpet",
+    "name": "Brineglass Limpet",
+    "form": "snail",
+    "look": "ribbed bottle-green cone and orange feelers",
+    "region": "Veil Coast Frontier",
+    "variant": 8,
+    "familyId": "veil_coast",
+    "encounter": "Rocks its shell once before peeling free. Move outside its downhill slide."
+  },
+  {
+    "id": "surf_scraper",
+    "name": "Surf Scraper",
+    "form": "ray",
+    "look": "wing edges fringed with pale shell teeth",
+    "region": "Veil Coast Frontier",
+    "variant": 9,
+    "familyId": "veil_coast",
+    "encounter": "Fans sand from beneath both wings. Its first sweep follows the bare patch."
+  },
+  {
+    "id": "rope_rat_kinglet",
+    "name": "Rope Rat Kinglet",
+    "form": "rat",
+    "look": "splayed rope-fibre tail and leather ear tags",
+    "region": "Gloamharbor",
+    "variant": 0,
+    "familyId": "black_sluice",
+    "encounter": "Runs one tail along a mooring line before leaping. Stay off the line it has tensioned."
+  },
+  {
+    "id": "ballast_brawler",
+    "name": "Ballast Brawler",
+    "form": "golem",
+    "look": "stacked ballast stones held by rusty chain",
+    "region": "Gloamharbor",
+    "variant": 1,
+    "familyId": "black_sluice",
+    "encounter": "Draws the chain taut between its fists. Step back until the stones swing apart."
+  },
+  {
+    "id": "docklamp_mosquito",
+    "name": "Docklamp Mosquito",
+    "form": "wasp",
+    "look": "elongated copper abdomen and a wick-like proboscis",
+    "region": "Gloamharbor",
+    "variant": 2,
+    "familyId": "black_sluice",
+    "encounter": "Its abdomen brightens before it darts between dock lamps. Stand outside that line."
+  },
+  {
+    "id": "chainclaw_lobster",
+    "name": "Chainclaw Lobster",
+    "form": "crab",
+    "look": "chain-link pincers and dark blue tail plates",
+    "region": "Gloamharbor",
+    "variant": 3,
+    "familyId": "black_sluice",
+    "encounter": "The claws lock together before springing open. Back away from the chain loop."
+  },
+  {
+    "id": "coil_sail_adder",
+    "name": "Coil Sail Adder",
+    "form": "snake",
+    "look": "navy sailcloth hood and hemp-patterned scales",
+    "region": "Gloamharbor",
+    "variant": 4,
+    "familyId": "black_sluice",
+    "encounter": "Catches wind in its hood before launching. Move into the lee of a bollard."
+  },
+  {
+    "id": "bilge_glutton",
+    "name": "Bilge Glutton",
+    "form": "toad",
+    "look": "tar-spotted yellow belly and a bulging throat",
+    "region": "Gloamharbor",
+    "variant": 5,
+    "familyId": "black_sluice",
+    "encounter": "Tar bubbles appear on its throat before a forward hop. Back past the landing ripple."
+  },
+  {
+    "id": "slipway_gull",
+    "name": "Slipway Gull",
+    "form": "bird",
+    "look": "red hooked beak, one webbed foot twice the size",
+    "region": "Gloamharbor",
+    "variant": 6,
+    "familyId": "black_sluice",
+    "encounter": "Drags its broad foot across the plank before cutting sideways. Watch the narrow foot."
+  },
+  {
+    "id": "pulley_widow",
+    "name": "Pulley Widow",
+    "form": "spider",
+    "look": "wheel-shaped abdomen and taut rope-like legs",
+    "region": "Gloamharbor",
+    "variant": 7,
+    "familyId": "black_sluice",
+    "encounter": "Hangs beneath a rail until its pulley starts turning. Keep clear of the descending rope."
+  },
+  {
+    "id": "foghorn_wailer",
+    "name": "Foghorn Wailer",
+    "form": "wraith",
+    "look": "hood of dense fog and three flared throat openings",
+    "region": "Gloamharbor",
+    "variant": 8,
+    "familyId": "black_sluice",
+    "encounter": "A fog cone forms ahead of its throats. Cross the cone before the lowest note sounds."
+  },
+  {
+    "id": "hull_rasp",
+    "name": "Hull Rasp",
+    "form": "beetle",
+    "look": "flat iron-grey shell and red toothy mandibles",
+    "region": "Gloamharbor",
+    "variant": 9,
+    "familyId": "black_sluice",
+    "encounter": "Rasps one plank clean before sliding beneath the next. Avoid the pale stripe."
+  },
+  {
+    "id": "grate_shadow",
+    "name": "Grate Shadow",
+    "form": "cat",
+    "look": "bar-striped hide and very long whiskers",
+    "region": "Hearthmere Underways",
+    "variant": 0,
+    "familyId": "shuttered_ward",
+    "encounter": "Stands still while its shadow continues through the bars. Follow the whiskers to spot the pounce."
+  },
+  {
+    "id": "copper_pipe_crawler",
+    "name": "Copper Pipe Crawler",
+    "form": "centipede",
+    "look": "verdigris segments and polished copper feet",
+    "region": "Hearthmere Underways",
+    "variant": 1,
+    "familyId": "shuttered_ward",
+    "encounter": "Its segments tick against successive joints in a pipe. The final tick precedes the drop."
+  },
+  {
+    "id": "mortar_slug",
+    "name": "Mortar Slug",
+    "form": "snail",
+    "look": "small broken brick arch shell and a grey muscular foot",
+    "region": "Hearthmere Underways",
+    "variant": 2,
+    "familyId": "shuttered_ward",
+    "encounter": "Draws mortar underneath itself before sliding forward. Give the dark wet seam room."
+  },
+  {
+    "id": "sump_jaw",
+    "name": "Sump Jaw",
+    "form": "crocodile",
+    "look": "narrow body, pale jaw and black iron teeth",
+    "region": "Hearthmere Underways",
+    "variant": 3,
+    "familyId": "shuttered_ward",
+    "encounter": "Shuts its pale jaw against the floor before pivoting. Keep clear of its unpinned side."
+  },
+  {
+    "id": "mildew_lantern",
+    "name": "Mildew Lantern",
+    "form": "jellyfish",
+    "look": "mushroom-like green bell with glimmering feelers",
+    "region": "Hearthmere Underways",
+    "variant": 4,
+    "familyId": "shuttered_ward",
+    "encounter": "The green bell pulses in pairs. Move after the second pulse retracts the feelers."
+  },
+  {
+    "id": "threadbare_mouser",
+    "name": "Threadbare Mouser",
+    "form": "fox",
+    "look": "matted cord fur and two bright button-like eyes",
+    "region": "Hearthmere Underways",
+    "variant": 5,
+    "familyId": "shuttered_ward",
+    "encounter": "Drops its head until its button eyes vanish. Watch the tail twitch before the leap."
+  },
+  {
+    "id": "slate_vein_skitter",
+    "name": "Slate Vein Skitter",
+    "form": "lizard",
+    "look": "flattened slate hide and a pale branching throat",
+    "region": "Hearthmere Underways",
+    "variant": 6,
+    "familyId": "shuttered_ward",
+    "encounter": "The pale line on its throat brightens as it presses flat. Move off the slate it grips."
+  },
+  {
+    "id": "understep_flitter",
+    "name": "Understep Flitter",
+    "form": "bat",
+    "look": "almost blind face and oversized amber wing fingers",
+    "region": "Hearthmere Underways",
+    "variant": 7,
+    "familyId": "shuttered_ward",
+    "encounter": "Taps the stair soffit with one wing finger before dropping. Clear the next tread."
+  },
+  {
+    "id": "brick_dust_borer",
+    "name": "Brick Dust Borer",
+    "form": "worm",
+    "look": "corkscrew head encircled by brick-red plates",
+    "region": "Hearthmere Underways",
+    "variant": 8,
+    "familyId": "shuttered_ward",
+    "encounter": "Brick dust falls in a tight ring over its head. Leave the circle before it rises."
+  },
+  {
+    "id": "floodchain_haunt",
+    "name": "Floodchain Haunt",
+    "form": "wraith",
+    "look": "low human-shaped water silhouette threaded with chain",
+    "region": "Hearthmere Underways",
+    "variant": 9,
+    "familyId": "shuttered_ward",
+    "encounter": "Pulls a chain taut through its watery torso. Break away from the line between the links."
+  },
+  {
+    "id": "rut_antler",
+    "name": "Rut Antler",
+    "form": "stag",
+    "look": "single forked antler emerging sideways over one eye",
+    "region": "The Graven Road",
+    "variant": 0,
+    "familyId": "cairn_beasts",
+    "encounter": "Its sideways antler scrapes a bank before it turns. Give the long tine the outside lane."
+  },
+  {
+    "id": "wheelcap_weevil",
+    "name": "Wheelcap Weevil",
+    "form": "beetle",
+    "look": "iron hub on a ridged brown shell",
+    "region": "The Graven Road",
+    "variant": 1,
+    "familyId": "cairn_beasts",
+    "encounter": "A loose wheelcap spins before the weevil rolls in its wake. Step over the rut."
+  },
+  {
+    "id": "axle_crook",
+    "name": "Axle Crook",
+    "form": "wolf",
+    "look": "asymmetrical hips, hooked grey foreclaws and ochre ruff",
+    "region": "The Graven Road",
+    "variant": 2,
+    "familyId": "cairn_beasts",
+    "encounter": "Turns more sharply over its lower hip. Retreat toward its longer stride."
+  },
+  {
+    "id": "milepost_mimic",
+    "name": "Milepost Mimic",
+    "form": "golem",
+    "look": "chalk-numbered stone spine and timber limbs",
+    "region": "The Graven Road",
+    "variant": 3,
+    "familyId": "cairn_beasts",
+    "encounter": "Chalk flakes fall from the stone just before the timber legs unfold. Back off the marker."
+  },
+  {
+    "id": "thistle_charger",
+    "name": "Thistle Charger",
+    "form": "ram",
+    "look": "frayed thistle fleece and purple spiral horns",
+    "region": "The Graven Road",
+    "variant": 4,
+    "familyId": "cairn_beasts",
+    "encounter": "Purple burrs shiver a moment before it sets its horns. Step across the hoof prints."
+  },
+  {
+    "id": "road_ribbon_serpent",
+    "name": "Road Ribbon Serpent",
+    "form": "snake",
+    "look": "long cloth-like body patterned in yellow and black",
+    "region": "The Graven Road",
+    "variant": 5,
+    "familyId": "cairn_beasts",
+    "encounter": "Its ribbon edges draw together into a straight line. Move across before it springs."
+  },
+  {
+    "id": "cartshade_harrier",
+    "name": "Cartshade Harrier",
+    "form": "bird",
+    "look": "ragged awning-coloured wings and needle beak",
+    "region": "The Graven Road",
+    "variant": 6,
+    "familyId": "cairn_beasts",
+    "encounter": "Its ragged wings disappear against a wagon awning. Watch for the bright needle beak."
+  },
+  {
+    "id": "saddleburr_clinger",
+    "name": "Saddleburr Clinger",
+    "form": "spider",
+    "look": "round spiny abdomen and short tenacious feet",
+    "region": "The Graven Road",
+    "variant": 7,
+    "familyId": "cairn_beasts",
+    "encounter": "Waits beneath pack straps until its burrs begin to rock. Shake the strap clear of the body."
+  },
+  {
+    "id": "gravel_fan_moth",
+    "name": "Gravel Fan Moth",
+    "form": "moth",
+    "look": "triangular gravel-speckled wings and white antennae",
+    "region": "The Graven Road",
+    "variant": 8,
+    "familyId": "cairn_beasts",
+    "encounter": "Settles like a pile of gravel and lifts both pale antennae before takeoff. Skirt the pile."
+  },
+  {
+    "id": "wayside_shoveller",
+    "name": "Wayside Shoveller",
+    "form": "badger",
+    "look": "rusty keratin forepaws and black cheek patches",
+    "region": "The Graven Road",
+    "variant": 9,
+    "familyId": "cairn_beasts",
+    "encounter": "Plants one broad paw and shovels gravel with the other. Pass the planted side."
+  }
+]

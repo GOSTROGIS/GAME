@@ -1,0 +1,222 @@
+[
+  {
+    "id": "mavis_latch",
+    "name": "Mavis Latch",
+    "role": "The first host",
+    "form": "door",
+    "look": "A former doorkeeper whose ribs have become hinged wooden shutters. A small pale face watches from behind the slats.",
+    "story": "She still asks each visitor to knock, even in an open field.",
+    "region": "Hearthmere",
+    "variant": 0,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "harl_tench",
+    "name": "Harl Tench",
+    "role": "Flood listener",
+    "form": "eel",
+    "look": "His long curved neck carries blind ear-shaped fins, and his hands hang together like wet folded gloves.",
+    "story": "He listens for the fever in the town cistern before the sick hear it themselves.",
+    "region": "Dunmire",
+    "variant": 1,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "dorra_clack",
+    "name": "Dorra Clack",
+    "role": "Keeper of the count",
+    "form": "insect",
+    "look": "A folded woman balanced on six knuckled limbs. Tiny blank teeth sit where her fingernails should be.",
+    "story": "She puts a smooth stone aside for every missing neighbour.",
+    "region": "Hearthmere",
+    "variant": 2,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "nett_ower",
+    "name": "Nett Ower",
+    "role": "Sleepless watch",
+    "form": "tower",
+    "look": "Their shoulders rise far above their sunken head, bearing translucent eyelids that close one after another.",
+    "story": "Only the eyes they were born with ever sleep.",
+    "region": "Dunmire",
+    "variant": 3,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "ebin_yoke",
+    "name": "Ebin Yoke",
+    "role": "Litter bearer",
+    "form": "carrier",
+    "look": "A bowed porter whose fused shoulder blades form a deep cradle, rocking rhythmically with nobody inside.",
+    "story": "At dawn he leaves the empty cradle beside the house where he found his sister.",
+    "region": "Hearthmere",
+    "variant": 4,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "carris_vane",
+    "name": "Carris Vane",
+    "role": "Wind reader",
+    "form": "wing",
+    "look": "Stretched grey membranes join her elbows to needle-like hips. Her face has slipped sideways under the skin of her hood.",
+    "story": "A change in wind makes her speak the last weather forecast she remembers.",
+    "region": "Dunmire",
+    "variant": 5,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "owey_rasp",
+    "name": "Owey Rasp",
+    "role": "Mouth of the queue",
+    "form": "mouth",
+    "look": "The jaw of a short queue marshal has divided into nested vertical mouths. His original lips remain closed above them.",
+    "story": "He lets children through first and then forgets what lies beyond him.",
+    "region": "Hearthmere",
+    "variant": 6,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "illa_rung",
+    "name": "Illa Rung",
+    "role": "Stair witness",
+    "form": "ladder",
+    "look": "Her spine has doubled into two trembling rails crossed by parallel fingers, lifting a shrunken face above her coat.",
+    "story": "She refuses to climb, though her body grows another rung every winter.",
+    "region": "Dunmire",
+    "variant": 7,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "darr_woad",
+    "name": "Darr Woad",
+    "role": "Keeper of change",
+    "form": "purse",
+    "look": "His thin forearms end in broad sealed purses of mottled skin. Coin-shaped impressions travel beneath them.",
+    "story": "He lays out an invisible fare for the ferryman every night.",
+    "region": "Hearthmere",
+    "variant": 8,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "uma_sallow",
+    "name": "Uma Sallow",
+    "role": "Sheet listener",
+    "form": "sheet",
+    "look": "A wide veil of translucent skin hangs from a bent frame of shoulders. Several silhouettes press against it from within.",
+    "story": "She answers the silhouettes in the voices her neighbours used before the outbreak.",
+    "region": "Dunmire",
+    "variant": 9,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "jeth_bow",
+    "name": "Jeth Bow",
+    "role": "Kettle tender",
+    "form": "vessel",
+    "look": "His belly has grown into a lopsided black vessel with porcelain-like hairline cracks and a narrow breathing spout.",
+    "story": "He sets out two cups at dusk, though he cannot lift either one.",
+    "region": "Hearthmere",
+    "variant": 10,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "sera_tillow",
+    "name": "Sera Tillow",
+    "role": "Finger shepherd",
+    "form": "root",
+    "look": "A stooped woman walks on branched finger roots. The boots still hanging from her waist fit nobody in the ward.",
+    "story": "Her feet remember the way back to the orchard no matter where she sleeps.",
+    "region": "Dunmire",
+    "variant": 11,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "orven_tack",
+    "name": "Orven Tack",
+    "role": "Mute drummer",
+    "form": "drum",
+    "look": "Two stretched rib membranes flank a tiny central head. Long loose wrists beat silently against them.",
+    "story": "Others can feel his warnings through the soles of their feet.",
+    "region": "Hearthmere",
+    "variant": 12,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "mila_thrum",
+    "name": "Mila Thrum",
+    "role": "Thread keeper",
+    "form": "spindle",
+    "look": "The two halves of her narrow torso twist around an open spindle. Grey fibres stretch from jaw to elbows like a slack loom.",
+    "story": "She tries to mend the same torn sleeve each morning.",
+    "region": "Dunmire",
+    "variant": 13,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "hesta_moor",
+    "name": "Hesta Moor",
+    "role": "Second shadow",
+    "form": "twin",
+    "look": "Two unequal upper bodies lean out of one patched skirt, sharing a single long arm. Only the smaller head has a mouth.",
+    "story": "The two bodies disagree about which one learned to write.",
+    "region": "Hearthmere",
+    "variant": 14,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "bodil_knell",
+    "name": "Bodil Knell",
+    "role": "Hour caller",
+    "form": "bell",
+    "look": "Her head hangs upside down inside an arch of rigid shoulder bone; a dangling tongue of grey cartilage marks the hour.",
+    "story": "She always omits the hour at which the hospice locked its doors.",
+    "region": "Dunmire",
+    "variant": 15,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "davo_keel",
+    "name": "Davo Keel",
+    "role": "Salt warden",
+    "form": "shell",
+    "look": "A scaly cage closes over his face like a shuttered scallop. His broad feet have fused to a rippling grey mantle.",
+    "story": "He leaves a pinch of salt on every doorstep the brood passes.",
+    "region": "Hearthmere",
+    "variant": 16,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "fara_winn",
+    "name": "Fara Winn",
+    "role": "Blanket gatherer",
+    "form": "moth",
+    "look": "Wrapped in folded winglike sheets grown from her back, she has two long sensing filaments where her eyes once were.",
+    "story": "She finds the coldest room in an inhabited house and lies down outside it.",
+    "region": "Dunmire",
+    "variant": 17,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "irin_baleen",
+    "name": "Irin Baleen",
+    "role": "Filter bearer",
+    "form": "filter",
+    "look": "The lower face of a former water carrier hangs in long ivory combs over a trough-shaped chest.",
+    "story": "The water that drips from the combs is clear, but nobody will drink it.",
+    "region": "Hearthmere",
+    "variant": 18,
+    "factionId": "the_afterward"
+  },
+  {
+    "id": "cella_under",
+    "name": "Cella Under",
+    "role": "Last witness",
+    "form": "arch",
+    "look": "A low broad arch of fused knees and shoulder blades moves around the face of an old woman suspended beneath it.",
+    "story": "When asked whether anyone survived the fever, she counts herself twice.",
+    "region": "Dunmire",
+    "variant": 19,
+    "factionId": "the_afterward"
+  }
+]
