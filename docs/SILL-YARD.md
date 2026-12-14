@@ -3434,6 +3434,56 @@ The Centurion covered the gap with a plate from its own shell. Nobody saw who sl
 
 The chain slackens at the glowing knee. Leave the mark before the heavy stamp. Contact falls on frame 66 at 24 fps.
 
+## A cart of broken glass
+
+### Splinter Doe
+
+[Strike](animation/splinter-doe.gif) · [Four views](../site/model-catalog/views/bestiary-splinter_doe.webp) · [Face study](splinter-doe-face.jpg)
+
+A shard broke from the antlers and fell against the glass. In the pane the doe still carried both points.
+
+The ears flatten and the tail unravels. Roll through the fan of splinters as the doe bounds forward. Contact falls on frame 50 at 24 fps.
+
+### Reflection Finch
+
+[Strike](animation/reflection-finch.gif) · [Four views](../site/model-catalog/views/bestiary-reflection_finch.webp) · [Face study](reflection-finch-face.jpg)
+
+The finch struck its reflection. On the far side of the pane, a second bird flew free.
+
+The rim glints from quill to tip. Step aside when the last edge catches the light. Contact falls on frame 49 at 24 fps.
+
+### Cracked Acolyte
+
+[Strike](animation/cracked-acolyte.gif) · [Four views](../site/model-catalog/views/bestiary-cracked_acolyte.webp) · [Face study](cracked-acolyte-face.jpg)
+
+The acolyte picked up the broken glass with both hands. The crack in the bell was older than the one in his mask.
+
+Leave the gap before the two castings toll together. Contact falls on frame 51 at 24 fps.
+
+### Curtain Listener
+
+[Strike](animation/curtain-listener.gif) · [Four views](../site/model-catalog/views/bestiary-curtain_listener.webp) · [Face study](curtain-listener-face.jpg)
+
+At the bedside the curtain stirred. Through the gap someone had written down a whole night of breathing.
+
+Watch the largest ear turn to your voice. Contact falls on frame 50 at 24 fps.
+
+### Wheel Porter
+
+[Strike](animation/wheel-porter.gif) · [Four views](../site/model-catalog/views/bestiary-wheel_porter.webp) · [Face study](wheel-porter-face.jpg)
+
+A cart passed the ward at first light. Its manifest listed a single load of air.
+
+The latches jump as the wheel lists. Stay upslope until the spokes bind. Contact falls on frame 48 at 24 fps.
+
+### Exhale Rag
+
+[Strike](animation/exhale-rag.gif) · [Four views](../site/model-catalog/views/bestiary-exhale_rag.webp) · [Face study](exhale-rag-face.jpg)
+
+The rag filled once in the furnace draft and made the soft sound of someone turning over in bed.
+
+The weight swings straight out before the breath follows it. Break the line under the blue seams. Contact falls on frame 57 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

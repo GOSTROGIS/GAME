@@ -6690,5 +6690,89 @@
       "combat": "2d76052339f856829a365871dc175e0f7bdf43bda53227ae7795f0ec497dfd79"
     },
     "sheetSha256": "8ee5ea87dbc62662b23bbde5ca80d78d14309595471ef61b6c6a63dd72df1ff4"
+  },
+  "bestiary/splinter_doe": {
+    "sha256": "94dcbc2a19c73c436ec24cc6b03ae086641a3a9f317bee9dbd559012d194ad2c",
+    "portrait": "assets/bestiary/forms/glasswood/splinter-doe-v4.png",
+    "portraitSha256": "01342d05b22d1b6835742981153becf732be6041fd88c7d5c4973775dd3e8c58",
+    "silhouette": "Faceted amber eyes nest inside rings of split wood beneath the hinged ears. Separate front legs reach through the gaps in the floating bark.",
+    "rear": "Twelve clusters of splinters run along the shadow thread. Each leaves the tail and fans out through the charge.",
+    "views": {
+      "study": "44e2d07c21ed9d527473a6b6c394a95c3f776da7e94e4eb674cb96b7f1bb8d9d",
+      "side": "2b810686c38c1dbe4bd133b06e0e46b076b1b3209cbca646fb2ba4435173ff7f",
+      "rear": "89efb0dc8c63aa39cc2f9baa21cae730ea027ff772a47fc0119cd545018c3267",
+      "combat": "d0478f82f9d8fcc93f9d27bc07b6b1d650d01329bf1f0bf62298840e80ccb168"
+    },
+    "sheetSha256": "8c571f01a0adfbfe7c50127c7a9091c93b7eabe9f287ba8f7b23cd736fb42d54"
+  },
+  "bestiary/reflection_finch": {
+    "sha256": "af7f5c729630bae9af94ff6f1731981b52277090e0980c62d44291c37ea8e3c9",
+    "portrait": "assets/bestiary/forms/glasswood/reflection-finch-v3.png",
+    "portraitSha256": "fa5b55ca06a00b6c97e545294f1514ab96caac85ce4d8c3a633af7d29a2ffa0a",
+    "silhouette": "A single curved glass feather carries the reflected bird on both faces. A dark lifted shaft reaches from tip to tip.",
+    "rear": "A second gilt lip and a separate reverse reflection follow the curled rim. A gleam runs the length of the vane.",
+    "views": {
+      "study": "1d8de9e43c5522ccf1ae79a9f50fcee2d374fae5108d560e98e0f94f970a5641",
+      "side": "2cd7b76d33c7b9bc9c87d6566e1d868e6bbe6d799e5a7a1fa9409f8b2e20fe21",
+      "rear": "75005f2effb6d84b3adad0425761f81b9da84cf84caca2c532627401dce1db5a",
+      "combat": "3eeb11bc563d545e363c12a9d15ebc5d3acdf539d0aaba4b8850d3a9b229ffde"
+    },
+    "sheetSha256": "44f18733b7b6e99156ac69e929d9756752e55c2b9acd100dbc6678b8cfd0f8ae"
+  },
+  "bestiary/cracked_acolyte": {
+    "sha256": "1e4ad095c751881a2739169c989b77102caae3772dfc652a5167bed86764ae64",
+    "portrait": "assets/bestiary/forms/bell-revenants/cracked-acolyte-v2.png",
+    "portraitSha256": "60e943d1d55a7094dd31714cb7a55b88ed94c6ea2b5cb281176956d125f79ea7",
+    "silhouette": "The hood and breastplate are separate halves lined with incandescent fracture edges. The same fault continues down both greaves.",
+    "rear": "Dark patina follows the split bell flanks. An open space around each swinging hand bell separates it from the plate skirts.",
+    "views": {
+      "study": "2d24cb6124e623b49c1b8a7ddd4e4a6be167ccbe9d7c67713e3cebb384db721a",
+      "side": "648f58cb5b20497783a4d618b96ddf6df7612459c9b19dde8a25ca56fa986a3c",
+      "rear": "7f347ef0de38851032db7a92f157a3c454aac18a8475f361be28c0440d39b72b",
+      "combat": "6a07d0b1ed537a80d2c75899bd7117efabd326d82d3cacad2abbd18a59f35b13"
+    },
+    "sheetSha256": "0eff0cf3ec339232e44aade1e28e27a586b9e23b4def900281bee327645821ad"
+  },
+  "bestiary/curtain_listener": {
+    "sha256": "b304e400e03bce93a43c9bc595c11578898f5a5ca11a2e0fc3c0e11c2b483d21",
+    "portrait": "assets/bestiary/forms/shuttered-ward/curtain-listener-v1.png",
+    "portraitSha256": "bd72c14c193b78d9ad17f9d1be31e8da6e4d930951646e42c308d9659e7c1f43",
+    "silhouette": "A tall ward screen rolls on four castors. The large embroidered ear inclines toward a voice and the curtain snaps forward.",
+    "rear": "Four returning folds carry the stitches of each ear. Tall wheels on separate axle pairs and two ears fixed outside the frame leave the pleated linen free to move.",
+    "views": {
+      "study": "ad8ce7c0402639971c082f755a0475241dfee4357514a59d194f9acb124d502d",
+      "side": "f5854ef8b953f6746f94939f1f8bb3dff19c97d594fdf0ba87d97c78886b03b6",
+      "rear": "3b20b9dfb3c9b4ba775ec4c3501476def574a4626d5028e4a3a7e4d6b3adc38c",
+      "combat": "91dcc55a05180b59141948fc28024eab479375071b877969aa927c3444eaf511"
+    },
+    "sheetSha256": "9600d5f96ae4e0261732103de899005be52bec0692026012566387a9e3c74fbe"
+  },
+  "bestiary/wheel_porter": {
+    "sha256": "4f414ee6f2166fd55d2a1ef3750ab2b62ea2ea766d5be11326a33ccb52d4dc47",
+    "portrait": "assets/bestiary/forms/last-pest-cart/wheel-porter-v3.png",
+    "portraitSha256": "cd7f39e3a471c814e2ea32006077938e4afb5f25dad89e6da7b98013f21b7b19",
+    "silhouette": "An oblique wheel carries the vault above the camber. Three latches swing independently below the illustrated lid as the porter rolls.",
+    "rear": "Dark iron bands cross the shaded back of the case. The legs ride either side of the rotating wheel, beside the suspended toll.",
+    "views": {
+      "study": "53d849fd46074ca8075db563186fa6fb8e0901af584c3d4f2df19a8a3101e001",
+      "side": "b76dc4319ca61ef920ea91b865132a8673393d726a802dd11c10889570ce1194",
+      "rear": "b4393c3c8ff915745875d4e689127ad06f07ba8b8dc09a181ff582266336f5e4",
+      "combat": "0712a3b3d25fc8d22f24eb45475c8846cbf3d556643ff2ebad728eb786ab033b"
+    },
+    "sheetSha256": "a83fcddee239bc44e407c6fcee3edddb73ca2f76fcb8f23e26fcfc241f14a9ea"
+  },
+  "bestiary/exhale_rag": {
+    "sha256": "a1c306f238d9389b7375be8659a7b522401ba9555897b67233c113cc31f31038",
+    "portrait": "assets/bestiary/forms/breath-tithe/exhale-rag-v1.png",
+    "portraitSha256": "3cecb40c9491fc405ba398cac7ad8401d22219ff349001a4a7aba3b74aa2b273",
+    "silhouette": "Eight stitched gores form a swollen crescent with a deep black throat. A translucent spiral curls above the horn while a finer eddy tapers under the lower collar.",
+    "rear": "Double hoops bind the neck below the ring of clasp pins on the belly. Side currents twist along the outer seams and a spun brass plummet swings below the chain.",
+    "views": {
+      "study": "a49924ded44f23bac11642c43d28ff42d3b9446a333b58d5579c859182329de2",
+      "side": "c8fceb87827a10fe80095175a432f8c383a3c52a9f73979be75d7a2a4dbeb678",
+      "rear": "6adc6ffa17b89eebb00f2bc04da23e7ba3d191e8e6a71744655c848d7016e10d",
+      "combat": "5297c73fdb21f58de3733eea9657fa3ffe31e5a068c482def08b813832b7087a"
+    },
+    "sheetSha256": "69fa83a25e3f0f1dea90c1299d0b9649f9ed03009ccfc2402d58034ab84936fc"
   }
 }

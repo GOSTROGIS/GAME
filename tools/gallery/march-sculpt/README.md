@@ -1862,3 +1862,23 @@ These recipes use the original GLBs from archive revision `28bf54a041f7daa222397
 |---|---|---|
 | `flintpelt.py` | `actor-production/work/actor-drafts/bestiary/flint_pelt/flint-pelt-authored.glb` | `ae146db2a5453aeabac4242c794402135a0699fc76fc62e07e32b3ca49dc21ee` |
 | `drafttaster.py` | `actor-production/work/actor-drafts/bestiary/draft_taster/draft-taster-authored.glb` | `d0303ce6b04e7c567656f0be762bd2f2ac51c2331fd8e61e97e70eb8b4efec53` |
+
+### A cart of broken glass
+
+Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Splinter Doe](../../../docs/animation/splinter-doe.gif) · `splinterdoe.py` · Contact falls on frame 50 at 24 fps.
+* [Reflection Finch](../../../docs/animation/reflection-finch.gif) · `reflectionfinch.py` · Contact falls on frame 49 at 24 fps.
+* [Cracked Acolyte](../../../docs/animation/cracked-acolyte.gif) · `crackedacolyte.py` · Contact falls on frame 51 at 24 fps.
+* [Curtain Listener](../../../docs/animation/curtain-listener.gif) · `curtainlistener.py` · Contact falls on frame 50 at 24 fps.
+* [Wheel Porter](../../../docs/animation/wheel-porter.gif) · `wheelporter.py` · Contact falls on frame 48 at 24 fps.
+* [Exhale Rag](../../../docs/animation/exhale-rag.gif) · `exhalerag.py` · Contact falls on frame 57 at 24 fps.
+
+These recipes use the original GLBs from archive revision `28bf54a041f7daa2223973e466582b076bcd4e12`. Check out that revision in a separate archive checkout with Git LFS, verify the model bytes and pass the listed file as `ORIGINAL.glb`.
+
+| Recipe | Original archive path | SHA-256 of the model |
+|---|---|---|
+| `splinterdoe.py` | `actor-production/work/actor-drafts/bestiary/splinter_doe/splinter-doe-authored.glb` | `a79940855bf9b661ca25f03e395453f8b456e9f74f069d1c630309cc7e450434` |
+| `wheelporter.py` | `actor-production/work/actor-drafts/bestiary/wheel_porter/wheel-porter-authored.glb` | `9628f947a8eb7d8b631325598405309d8e0b987f184782dd2bb3bd3476e9849d` |
+
+Run `reflectionfinch.py` from the GAME root. Keep the original [portrait](../../../assets/bestiary/forms/glasswood/reflection-finch-v3.png) available as the source texture.

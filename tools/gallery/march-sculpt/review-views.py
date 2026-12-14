@@ -7567,6 +7567,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "splinter_doe":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.197, (0, -0.055, 1.376), 4.19),
+                    (1.566, 0.047, (0, 0.0, 1.376), 4.19),
+                    (3.14, 0.037, (0, -0.055, 1.376), 4.19),
+                    (1.21, 0.149, (0, -0.055, 1.376), 4.19),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "reflection_finch":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.043, 1.356), 2.764),
+                    (1.414, 0.166, (0, -0.043, 1.356), 2.764),
+                    (3.14, 0.037, (0, -0.043, 1.356), 2.764),
+                    (0.563, 0.177, (0, -0.043, 1.356), 2.764),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "cracked_acolyte":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.248, 0.112, (0, -0.041, 1.207), 2.966),
+                    (1.457, 0.064, (-0.08772, -0.81406, 1.19712), 2.78605),
+                    (3.14, 0.037, (0, -0.041, 1.207), 2.966),
+                    (-0.617, 0.141, (0, -0.041, 1.207), 2.966),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "curtain_listener":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.093, (0, 0, 1.246), 2.916),
+                    (1.396, 0.119, (0, 0, 1.246), 2.916),
+                    (3.261, 0.149, (0, 0, 1.246), 2.916),
+                    (0.764, 0.316, (0, 0, 1.246), 2.916),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "wheel_porter":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 0.913))
+        c.data.ortho_scale = 2.558
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "exhale_rag":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.492, 0.169, (0, -0.054, 1.217), 3.218),
+                    (1.497, 0.157, (0, -0.054, 1.217), 3.218),
+                    (3.378, 0.178, (0, -0.054, 1.217), 3.218),
+                    (-0.588, 0.339, (0, -0.054, 1.217), 3.218),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

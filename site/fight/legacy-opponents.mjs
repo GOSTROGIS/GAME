@@ -2396,6 +2396,37 @@ export const legacyProfiles={
     move:[66,2.846,0,2.028,'The chain slackens at the glowing knee. Leave the mark before the heavy stamp.',{radius:0.844,engage:2.002,centers:[[-0.187,2.002]]}],
     recovery:1.879
   },
+  splinter_doe:{
+    group:'bestiary',name:'Splinter Doe',region:'Cinderward',
+    move:[50,2.82,0,1.947,'The ears flatten and the tail unravels. Roll through the fan of splinters as the doe bounds forward.',.84],
+    recovery:1.19
+  },
+  reflection_finch:{
+    group:'bestiary',name:'Reflection Finch',region:'Cinderward',
+    move:[49,2.326,0,1.327,'The rim glints from quill to tip. Step aside when the last edge catches the light.',.58],
+    recovery:1.23
+  },
+  cracked_acolyte:{
+    group:'bestiary',name:'Cracked Acolyte',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[51,2.414,0,2.422,'Leave the gap before the two castings toll together.',{radius:0.503,engage:1.911}],
+    recovery:1.41
+  },
+  curtain_listener:{
+    group:'bestiary',name:'Curtain Listener',region:'Hearthmere',
+    move:[50,1.611,0,2.492,'Watch the largest ear turn to your voice.',.554],
+    recovery:1.16
+  },
+  wheel_porter:{
+    group:'bestiary',name:'Wheel Porter',region:'Hearthmere',
+    move:[48,2.43,0,1.832,'The latches jump as the wheel lists. Stay upslope until the spokes bind.',.55],
+    recovery:1.09
+  },
+  exhale_rag:{
+    group:'bestiary',name:'Exhale Rag',region:'Cinderward',
+    move:[57,2.633,0,2.422,'The weight swings straight out before the breath follows it. Break the line under the blue seams.',{radius:0.726,engage:1.907,centers:[[0.151,1.907]]}],
+    recovery:1.683
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

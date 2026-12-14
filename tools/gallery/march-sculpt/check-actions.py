@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "exhale_rag": (147, 48, 109, 35, 156, 111),
+    "wheel_porter": (120, 46, 88, 28, 112, 96),
+    "curtain_listener": (116, 48, 94, 26, 112, 76),
+    "cracked_acolyte": (119, 54, 94, 29, 111, 85),
+    "reflection_finch": (132, 54, 97, 28, 114, 91),
+    "splinter_doe": (114, 46, 100, 30, 116, 84),
     "crucible_centurion": (148, 54, 126, 39, 128, 106),
     "draft_taster": (120, 46, 88, 28, 112, 96),
     "charm_mite": (116, 48, 94, 26, 112, 76),
@@ -724,6 +730,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "exhale_rag",
+    "wheel_porter",
+    "curtain_listener",
+    "cracked_acolyte",
+    "reflection_finch",
+    "splinter_doe",
     "crucible_centurion",
     "draft_taster",
     "charm_mite",
@@ -1916,6 +1928,10 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
             assert low > 0.001, (name, frame, low)
+        elif actor == "reflection_finch":
+            assert low > 0.01, (name, frame, low)
+        elif actor == "splinter_doe":
+            assert low > -0.008, (name, frame, low)
         elif actor == "flint_pelt":
             assert low > -0.008, (name, frame, low)
         elif actor == "borrowed_spine":
@@ -1952,6 +1968,9 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "choirmaster_without_lungs":
             assert low > 0.01, (name, frame, low)
+        elif actor == "exhale_rag":
+            # Suspended cloth. The brass weight never touches the floor.
+            assert 0.015 < low < 0.99, (name, frame, low)
         elif actor == "river_remembers_backward":
             assert low > 0.01, (name, frame, low)
         elif actor == "marrow_factor":
@@ -2218,6 +2237,148 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "exhale_rag":
+
+        def gale(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        link = np.linalg.inv(gale("Chain")) @ gale("Weight")
+        assert np.ptp(link[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            assert np.ptp(gale("Weight")[:, 1, 3]) > 1.073
+            tip = (
+                gale("Vapor")
+                @ np.linalg.inv(np.array(rig.data.bones["Vapor"].matrix_local))
+                @ np.array([0, -0.585, 0.655, 1])
+            )
+            assert np.allclose(tip[57, :3], [0.151, -1.907, 1.256], atol=0.001)
+
+    if actor == "wheel_porter":
+
+        def fare(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Wheel",
+            "Toll",
+            "Camber",
+            "Wake",
+            "Buckle.0",
+            "Buckle.1",
+            "Buckle.2",
+        } <= moving
+        assert (
+            np.linalg.norm(
+                fare("Wheel")[:, :3, 3] - fare("Camber")[:, :3, 3], axis=1
+            ).max()
+            < 0.0001
+        )
+        if name == "Attack":
+            wake = fare("Wake")[:, :3, 3]
+            assert (
+                wake[:, 1].argmin() == 48
+                and np.linalg.norm(wake[48] - [0, -2.061, 0.591]) < 0.001
+            )
+    if actor == "curtain_listener":
+
+        def recital_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Ear.1",
+            "Ear.-1",
+            "Fold.0",
+            "Fold.1",
+            "Fold.2",
+            "Fold.3",
+        } <= moving
+        root = np.linalg.inv(recital_track("Root"))
+        for s in [-1, 1]:
+            item = root @ recital_track(f"Ear.{s}")
+            assert np.ptp(item[:, :3, 3], axis=0).max() < 0.0001
+            for i in range(2):
+                n = f"Wheel.{s}.{i}"
+                assert n in moving
+                wheel = root @ recital_track(n)
+                assert np.ptp(wheel[:, :3, 3], axis=0).max() < 0.0001
+                if name == "Move":
+                    assert np.ptp(wheel[:, :3, :3], axis=0).max() > 1.95
+        if name == "Attack":
+            assert np.argmin(recital_track("Root")[:, 1, 3]) == 50
+            assert (
+                np.ptp((root @ recital_track("Fold.3"))[:, :3, 3], axis=0).max() > 0.36
+            )
+
+    if actor == "cracked_acolyte":
+
+        def splitcast(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        def space(i):
+            return np.linalg.norm(
+                splitcast(i + ".1")[:, :3, 3] - splitcast(i + ".-1")[:, :3, 3], axis=1
+            )
+
+        for s in [-1, 1]:
+            assert (
+                np.ptp(
+                    np.linalg.inv(splitcast(f"Hand.{s}")) @ splitcast(f"Clapper.{s}"),
+                    axis=0,
+                ).max()
+                > 0.161
+            )
+            if name == "Move":
+                assert np.ptp(splitcast(f"Foot.{s}")[:, 2, 3]) > 0.141
+        if name == "Attack":
+            for i in ["Hood", "Half"]:
+                assert space(i)[32] > 0.71 and space(i)[51] < 0.193
+            assert (
+                np.linalg.norm(splitcast("Reunion")[51, :3, 3] - [0, -1.911, 0.051])
+                < 0.001
+            )
+            assert np.linalg.norm(splitcast("Reunion")[51, :3, 0]) > 0.999
+        else:
+            assert (
+                np.max(np.linalg.norm(splitcast("Reunion")[:, :3, 0], axis=1)) < 0.004
+            )
+
+    if actor == "reflection_finch":
+
+        def glass_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Tail",
+            "Head",
+            "Vane.1",
+            "Vane.-1",
+            "Shaft.1",
+            "Shaft.2",
+            "Shaft.4",
+        } <= moving
+        for i in range(9):
+            pulse = np.linalg.norm(glass_track(f"Shine.{i}")[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert pulse.argmax() == 9 + 5 * i and pulse.max() > 0.999
+            else:
+                assert pulse.max() < 0.001
+
+    if actor == "splinter_doe":
+
+        def track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(12):
+            assert f"Shard.{i}" in moving
+        assert {"Ear.1", "Ear.-1", "shadow.arc", "Head"} <= moving
+        if name == "Attack":
+            assert track("Root")[22, 2, 3] - track("Root")[0, 2, 3] > 0.221
+            assert track("Root")[50, 1, 3] < track("Root")[0, 1, 3] - 0.513
+        if name == "Move":
+            for j in ("near", "far"):
+                assert np.ptp(track(f"fore.{j}.hoof")[:, 2, 3]) > 0.133
     if actor == "crucible_centurion":
 
         def foundry(n):

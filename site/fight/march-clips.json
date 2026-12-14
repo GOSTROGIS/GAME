@@ -747,6 +747,17 @@
       "Yield": 96
     }
   },
+  "1e4ad095c751881a2739169c989b77102caae3772dfc652a5167bed86764ae64": {
+    "key": "bestiary/cracked_acolyte",
+    "frames": {
+      "Idle": 119,
+      "Move": 54,
+      "Attack": 94,
+      "Hit": 29,
+      "Victory": 111,
+      "Yield": 85
+    }
+  },
   "b6057685d6dbc5d07bebab72cb78e3c4c5ab75c4dacfd40dbec8f60424a6d38f": {
     "key": "bestiary/cradle_spider",
     "frames": {
@@ -804,6 +815,17 @@
   },
   "8b62f3c32402c93c690bf4792b1676148e54c5bf5d01444d5098355794fc22ed": {
     "key": "bestiary/culvert_bishop",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
+  "b304e400e03bce93a43c9bc595c11578898f5a5ca11a2e0fc3c0e11c2b483d21": {
+    "key": "bestiary/curtain_listener",
     "frames": {
       "Idle": 116,
       "Move": 48,
@@ -1042,6 +1064,17 @@
       "Hit": 31,
       "Victory": 116,
       "Yield": 94
+    }
+  },
+  "a1c306f238d9389b7375be8659a7b522401ba9555897b67233c113cc31f31038": {
+    "key": "bestiary/exhale_rag",
+    "frames": {
+      "Idle": 147,
+      "Move": 48,
+      "Attack": 109,
+      "Hit": 35,
+      "Victory": 156,
+      "Yield": 111
     }
   },
   "221f2dfff66e26d8c768d4b8b0c25d0ee833e7b8c2bbbe546f0d0e59672222cc": {
@@ -2507,6 +2540,17 @@
       "Yield": 88
     }
   },
+  "af7f5c729630bae9af94ff6f1731981b52277090e0980c62d44291c37ea8e3c9": {
+    "key": "bestiary/reflection_finch",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "a9abe16f57c4f0b68d493b7611f8d72b0cd29d82d3158a7588833fddb636abf8": {
     "key": "bestiary/reliquary_beetle",
     "frames": {
@@ -3044,6 +3088,17 @@
       "Hit": 19,
       "Victory": 60,
       "Yield": 52
+    }
+  },
+  "94dcbc2a19c73c436ec24cc6b03ae086641a3a9f317bee9dbd559012d194ad2c": {
+    "key": "bestiary/splinter_doe",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "386865eb6a76e3b09a978aea7b5b64a2b1d36d9ec83dcddf54f0b7bd89e5ae71": {
@@ -3609,6 +3664,17 @@
   },
   "a5496d79d9d7cde6dd183fef2db9b0c3de7fd05eafd55b9435f93989327db461": {
     "key": "bestiary/weir_mother",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
+  "4f414ee6f2166fd55d2a1ef3750ab2b62ea2ea766d5be11326a33ccb52d4dc47": {
+    "key": "bestiary/wheel_porter",
     "frames": {
       "Idle": 120,
       "Move": 46,

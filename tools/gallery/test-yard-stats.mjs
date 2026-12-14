@@ -874,6 +874,25 @@ test('the last march to the forge keeps all six forms grounded',()=>{
   assert.deepEqual(disciplines('crucible_centurion'),['melee']);
 });
 
+test('the glass road gives each reflected body its own abilities',()=>{
+  checkOpponentPresets(['cracked_acolyte']);
+  assert.equal(battleStats('splinter_doe').anatomy.form,'stag');
+  assert(hasBeastVariants('bestiary/splinter_doe'));
+  assert.deepEqual(disciplines('splinter_doe'),['melee', 'magic']);
+  assert.equal(battleStats('reflection_finch').anatomy.form,'bird');
+  assert(hasBeastVariants('bestiary/reflection_finch'));
+  assert.deepEqual(disciplines('reflection_finch'),['melee', 'ranged']);
+  assert.equal(battleStats('curtain_listener').anatomy.form,'wheel');
+  assert(hasBeastVariants('bestiary/curtain_listener'));
+  assert.deepEqual(disciplines('curtain_listener'),['melee']);
+  assert.equal(battleStats('wheel_porter').anatomy.form,'wheel');
+  assert(hasBeastVariants('bestiary/wheel_porter'));
+  assert.deepEqual(disciplines('wheel_porter'),['melee']);
+  assert.equal(battleStats('exhale_rag').anatomy.form,'wraith');
+  assert(hasBeastVariants('bestiary/exhale_rag'));
+  assert.deepEqual(disciplines('exhale_rag'),['melee', 'magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',
