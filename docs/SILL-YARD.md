@@ -3176,6 +3176,64 @@ Far away on the salt a shrew drew the other end of the strand through a loom. A 
 
 Watch the red threads tighten. Cross between the spindles before the turn. Contact falls on frame 46 at 24 fps.
 
+## A door on the far bank
+
+### Keelseed
+
+[Strike](animation/keelseed.gif) · [Four views](../site/model-catalog/views/bestiary-keelseed.webp) · [Face study](keelseed-face.jpg)
+
+A seed floated up from a sunken ship. On the shore it opened two valves and let a thread of salt water out.
+
+The seed draws in its leaves. Step across the root tracks before the two hulls snap shut. Contact falls on frame 50 at 24 fps.
+
+### Plummet Ray
+
+[Strike](animation/plummet-ray.gif) · [Four views](../site/model-catalog/views/bestiary-plummet_ray.webp) · [Face study](plummet-ray-face.jpg)
+
+The ray followed the thread down to a weight on the seabed. Beneath it lay a coil of rope.
+
+When the lead drops, cross above its swing before the pennant whips through. Contact falls on frame 50 at 24 fps.
+
+### Capstan Octopus
+
+[Strike](animation/capstan-octopus.gif) · [Four views](../site/model-catalog/views/bestiary-capstan_octopus.webp) · [Face study](capstan-octopus-face.jpg)
+
+Eight arms turned a capstan one spoke at a time until the rope stretched from the harbor to a pear tree on the march.
+
+Move between the uncoiling arms as the weight flies out. Contact falls on frame 54 at 24 fps.
+
+### Graft Fox
+
+[Strike](animation/graft-fox.gif) · [Four views](../site/model-catalog/views/bestiary-graft_fox.webp) · [Face study](graft-fox-face.jpg)
+
+The fox put one ear to the trunk. A single pear fell and rolled into the river.
+
+Keep to the bark-white flank when the graft reddens. Contact falls on frame 50 at 24 fps.
+
+### Counterpoise Frog
+
+[Strike](animation/counterpoise-frog.gif) · [Four views](../site/model-catalog/views/bestiary-counterpoise_frog.webp) · [Face study](counterpoise-frog-face.jpg)
+
+On the far bank a frog settled on a scale. The pear rose through the reeds on a second pan.
+
+The stone rises as the frog crouches. Step away from the shadow of the rope. Contact falls on frame 48 at 24 fps.
+
+### Marrow Mouse
+
+[Strike](animation/marrow-mouse.gif) · [Four views](../site/model-catalog/views/bestiary-marrow_mouse.webp) · [Face study](marrow-mouse-face.jpg)
+
+A mouse gnawed through the skin of the pear and found a little key in the core.
+
+The ivory key turns first. Follow the ear that stays upright to avoid the change of burrow. Contact falls on frame 55 at 24 fps.
+
+### Lintel Sow
+
+[Strike](animation/lintel-sow.gif) · [Four views](../site/model-catalog/views/bestiary-lintel_sow.webp) · [Face study](lintel-sow-face.jpg)
+
+A sow lifted the lintel on her shoulders. The key turned, and for the first time in years a family crossed the threshold together.
+
+The shoulder pins rise before the litter runs. Sidestep the tusks as the last piglet clears the arch. Contact falls on frame 50 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

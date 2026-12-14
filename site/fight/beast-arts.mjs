@@ -99,6 +99,13 @@ function bind(model,yaw,form,id){
     else if(id==='gloam_cricket'&&/^wing-?1$/.test(n))part='turngloamcricket';
     else if(id==='halo_mole'&&n==='halo')part='turnhalomole';
     else if(id==='warp_shrew'&&n==='spindle1')part='turnwarpshrew';
+    else if(id==='keelseed'&&/^valve-?1$/.test(n))part='turnkeelseed';
+    else if(id==='plummet_ray'&&n==='tail')part='turnplummetray';
+    else if(id==='capstan_octopus'&&n==='winch')part='turncapstanoctopus';
+    else if(id==='graft_fox'&&/^ear-?1$/.test(n))part='turngraftfox';
+    else if(id==='counterpoise_frog'&&n==='stone')part='turncounterpoisefrog';
+    else if(id==='marrow_mouse'&&n==='key')part='turnmarrowmouse';
+    else if(id==='lintel_sow'&&/^hinge-?1$/.test(n))part='turnlintelsow';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -347,6 +354,13 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turngloamcricket':return [0,0,name==='Guard'?s*4*breath:0];
     case 'turnhalomole':return [0,name==='Guard'?6*breath:0,0];
     case 'turnwarpshrew':return [name==='Guard'?5*breath:0,0,0];
+    case 'turnkeelseed':return [0,name==='Guard'?s*6*breath:0,0];
+    case 'turnplummetray':return [0,name==='Dart'?9*hit:0,0];
+    case 'turncapstanoctopus':return [0,name==='Dart'?8*hit:0,0];
+    case 'turngraftfox':return [0,name==='Guard'?s*7*breath:0,0];
+    case 'turncounterpoisefrog':return [0,name==='Dart'?5*hit:0,0];
+    case 'turnmarrowmouse':return [name==='Guard'?5*breath:0,0,0];
+    case 'turnlintelsow':return [0,name==='Guard'?s*6*breath:0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

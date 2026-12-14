@@ -369,7 +369,7 @@ test('the roof birds can shoot while the oak choir can sing',()=>{
   assert.deepEqual(disciplines('pollen_skater'),['melee']);
 });
 
-test('all 170 original P0 sculpts and all 68 P1 cast members have reviewed replacements in the Yard',()=>{
+test('all 344 original P0 and P1 sculpts have reviewed replacements in the Yard',()=>{
   // Reuse the audit so bundled actors, archive pins and the original
   // review hashes are checked by the same rules as the studio ledger.
   const csv=execFileSync(process.execPath,['tools/assets/audit-yard.mjs','--csv'],{
@@ -386,7 +386,9 @@ test('all 170 original P0 sculpts and all 68 P1 cast members have reviewed repla
   assert.equal(critical.length,170);
   const cast=lines.filter(row=>row[0].startsWith('cast/') && row[grade]==='P1');
   assert.equal(cast.length,68);
-  for(const row of [...critical,...cast]){
+  const priority=lines.filter(row=>row[grade]==='P1');
+  assert.equal(priority.length,174);
+  for(const row of [...critical,...priority]){
     assert.equal(row[status],'Reviewed replacement',row[0]);
     assert.equal(row[yard],'Yes',row[0]);
   }
@@ -763,6 +765,35 @@ test('the abbey clock and salt loom follow the records of their six families',()
   assert.equal(battleStats('warp_shrew').anatomy.form,'rat');
   assert(hasBeastVariants('bestiary/warp_shrew'));
   assert.deepEqual(disciplines('warp_shrew'),['melee']);
+});
+
+test('the last seven replacements come from the coast and inland crossings',()=>{
+  for(const id of ['keelseed', 'plummet_ray', 'capstan_octopus', 'graft_fox', 'counterpoise_frog', 'marrow_mouse', 'lintel_sow']){
+    const family=frontier.find(f=>f.forms.some(a=>a.id===id));
+    assert.equal(legacyProfiles[id].name,family.forms.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].region,family.region);
+  }
+  assert.equal(battleStats('keelseed').anatomy.form,'snail');
+  assert(hasBeastVariants('bestiary/keelseed'));
+  assert.deepEqual(disciplines('keelseed'),['melee']);
+  assert.equal(battleStats('plummet_ray').anatomy.form,'ray');
+  assert(hasBeastVariants('bestiary/plummet_ray'));
+  assert.deepEqual(disciplines('plummet_ray'),['melee', 'ranged']);
+  assert.equal(battleStats('capstan_octopus').anatomy.form,'octopus');
+  assert(hasBeastVariants('bestiary/capstan_octopus'));
+  assert.deepEqual(disciplines('capstan_octopus'),['melee', 'ranged']);
+  assert.equal(battleStats('graft_fox').anatomy.form,'fox');
+  assert(hasBeastVariants('bestiary/graft_fox'));
+  assert.deepEqual(disciplines('graft_fox'),['melee']);
+  assert.equal(battleStats('counterpoise_frog').anatomy.form,'toad');
+  assert(hasBeastVariants('bestiary/counterpoise_frog'));
+  assert.deepEqual(disciplines('counterpoise_frog'),['melee', 'ranged']);
+  assert.equal(battleStats('marrow_mouse').anatomy.form,'rat');
+  assert(hasBeastVariants('bestiary/marrow_mouse'));
+  assert.deepEqual(disciplines('marrow_mouse'),['melee']);
+  assert.equal(battleStats('lintel_sow').anatomy.form,'boar');
+  assert(hasBeastVariants('bestiary/lintel_sow'));
+  assert.deepEqual(disciplines('lintel_sow'),['melee']);
 });
 
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{

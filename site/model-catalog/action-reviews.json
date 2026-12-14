@@ -6256,5 +6256,103 @@
       "combat": "261ea0cf99065f765f1feef598debed98b7f92f4b3fe81383b0736493df8421c"
     },
     "sheetSha256": "b1f6c83c95eaa3fc7aff6c8163909eddb575b105e68716a685feef9e582de455"
+  },
+  "bestiary/keelseed": {
+    "sha256": "f9551c27348ebafc1250952a1e3f921cf3c98838c24dd5dbeaa24a0be87198ae",
+    "portrait": "assets/bestiary/forms/keel_orchard/keelseed-v1.png",
+    "portraitSha256": "0f53be27f5fec4e5bf959daf8111ee2f564183416609576eaf7c2071805a3571",
+    "silhouette": "A pearl-red sprout unfurls two veined leaves as the twin hulls open. Six stilt roots each end in a spreading fan of branching fibres.",
+    "rear": "Overlapping planks, iron nails and double lashings climb both hulls. Kelp trails from the rings above the hinge.",
+    "views": {
+      "study": "0a7d3455f50a824c37ad4cbf951996cb054e043d99ad054ec6448b1b764e2109",
+      "side": "35746fa2cf490d3db55ec0313469bac4b3d9f436af227b84faa84df96df88f6e",
+      "rear": "9a56ef2149752f64be51e43f9474033ba17a931b640082cf77875d63885d5bc2",
+      "combat": "daf6e5bc3ce794354bebe41635b95b3934b5a84542ae10fdf15a5dd728a79382"
+    },
+    "sheetSha256": "7885647fa2cf404045fc31c12be8bb703a3ff22d469a6906e9ff522155371590"
+  },
+  "bestiary/plummet_ray": {
+    "sha256": "052160f8a8d02357febff3db902e06c19c107ccffc23bd4afbcc63fd62958323",
+    "portrait": "assets/bestiary/forms/sounding_chains/plummet-ray-v1.png",
+    "portraitSha256": "3dd927b32d866232199b77312866ff763ee2098caef88b86f70a444350633595",
+    "silhouette": "Raised fins lead down to a pleated gill bed, heavy lips, two independent barbels and a deep sounding lead.",
+    "rear": "Ten linked tail sections carry brass bands and loose sounding rings. A red pennant extends past the last link.",
+    "views": {
+      "study": "99ebe6fc141e908a763de2a592066727fbe43aa3b3c254677f8f132ddf5672c0",
+      "side": "4ee6e23c1e7cbf9a3b7f350e978e8237bdbef38a42ce7dc37baf2f108f09d3b3",
+      "rear": "d9183b815a1b99974be0aa91e6cdd25d619f9a090a374ef08cfd9a52f0b24451",
+      "combat": "e61e318afa74a24957531992f14ed23ee67843a68415a1b733a62435ae8b9fae"
+    },
+    "sheetSha256": "5abd1cb334f016566afacc13a33782797f9d016efcf03f3782db41f5dfe830e0"
+  },
+  "bestiary/capstan_octopus": {
+    "sha256": "9c4cb1c56b4228720a255273318b114bdab7b1588966ee47eb76025785a30ea6",
+    "portrait": "assets/bestiary/forms/sounding_chains/capstan-octopus-v1.png",
+    "portraitSha256": "a345b9f561ea4db4a6d15dd341f900fc6d8103eab7499c90708bd3d2fc02766f",
+    "silhouette": "Two arms curl in opposite directions on the fluted capstan. Six more sweep outward under a broad mantle with raised amber eyes.",
+    "rear": "Salt crusts break the violet mantle. Paired rows of suckers follow the arms and a heavy sounding chain pays out from the spiral shell.",
+    "views": {
+      "study": "94802d49da531b16514a8582dcc40e8984f4eaa533ce910b0f65e5e0b9ae428b",
+      "side": "87adb5d31cbf71423ef2f8f55097e8889c30630efa5ccb0f862c76619410e8ef",
+      "rear": "4a246748c4b849061eab4c18adac5643cdd944475f988d35ccf0f63f206d08e9",
+      "combat": "0e258621f1f5ea200dc7977b519e33072e96d68a693933683ed022d0c03e7db5"
+    },
+    "sheetSha256": "16953426a7a4124de6232c2e71081c07744af380b2035bb15817543e3686010b"
+  },
+  "bestiary/graft_fox": {
+    "sha256": "686d9fc140952af9c98c0ce73caaf3ec6e32f50538a15fe2f12682019b2961e4",
+    "portrait": "assets/bestiary/forms/orchard_witnesses/graft-fox-v1.png",
+    "portraitSha256": "bc78115cf67cc4f9d57b337520de33e91882ee150db3bbe51fe2e097bb4428ee",
+    "silhouette": "Cut eyelids, a living pear twig and a single low brush frame a narrow pale fox. Its graft flowers red before the double back.",
+    "rear": "Locks of peeling bark sweep down each flank and around the haunches. The red seam forks over one shoulder only.",
+    "views": {
+      "study": "b9c6cf8e206b3635ce6ad52675b0a02f79e94587966c4d5096f4ae375075f7da",
+      "side": "60197fa01b7d4b5d931548d9ddcb02bb54ea350b9ca6ff28c03eea5f117ab018",
+      "rear": "527e0e94966be9b3a2f8757285e0e41819ce4cc2d411b3d7a6a0e1dd756fb6a3",
+      "combat": "bc82cdabec4b78d9b9ea88b3e673771bf7e07b0662d109966e39f6c0ae7929d2"
+    },
+    "sheetSha256": "f00138136f0c56f99582aa8c1a65ef3d6bd3d8c86c4502fbdd49cd8de526497c"
+  },
+  "bestiary/counterpoise_frog": {
+    "sha256": "fa2e8319ff479d545ad0a0bfef8657c7a65abb5b3156c340d70371b1dc5631f0",
+    "portrait": "assets/bestiary/forms/wellward_brood/counterpoise-frog-v1.png",
+    "portraitSha256": "6b9c383d61663c5295c9ab5bf8538861b4fa32c87130978b56a40de2538ed68f",
+    "silhouette": "Amber eyes rise above a pale mouth seam. A mottled stone with orange lichen swings out on the back bridle while all four webbed paws brace.",
+    "rear": "Two rows of raised ridges carry hemp over the hind legs. Four crossing cords hold the weight below its iron eye.",
+    "views": {
+      "study": "262db627929df75e437d0041fe7997dd8c03cce41936ae6967546e58fca0ad08",
+      "side": "6c796a1673ea6c408e82ee72639b537d0f066ff13241271818a79462c53fe591",
+      "rear": "a358de18396a1b84e7c2e400c9f785ee024cd66d4637a04aff32d854d26fa9c1",
+      "combat": "9774e8105ee629af99f02bc0c2b889bfd284d613f103ea78782fa3148190bf20"
+    },
+    "sheetSha256": "614e699cae37d35f36ae80e6037cb3aefaf8118fb947c6eddeeba0582fd73a5a"
+  },
+  "bestiary/marrow_mouse": {
+    "sha256": "06a36c5c5e50168a516a8de25ee2a1c1f278dd116d9e5a1278d587aba0d609e6",
+    "portrait": "assets/bestiary/forms/ribdoor_tenants/marrow-mouse-v1.png",
+    "portraitSha256": "958dd3d68c3d57d430d36ecb3a70fadf420410d7fb7ec82fbb376ab6a4209b6e",
+    "silhouette": "One ivory rib sweeps forward and turns into a trefoil key. Faded rose and ochre wallpaper curl around the shaped ears. The muzzle has raised whisker pads under recessed, glassy eyes.",
+    "rear": "Fine shoulder, flank and hip hairs follow the bend of the body in overlapping rows. A ringed tail returns around the right haunch in six jointed sections.",
+    "views": {
+      "study": "c07d4335985bff550e94a9dad09131e436fc6b49a0eb383a12637b44ffe6124b",
+      "side": "faa2b4cfc5d23ea8b4d30be066d5d2472ffcc12031d0a33bba392e544a65b3c6",
+      "rear": "7568e9e1cbddddb8889c22e9e68a1246801665228e17da2216ded29714d571c5",
+      "combat": "d5ecbd17bba7e55195951d6a09fba87a7b23dcebb7fd21b5536cf8859f618191"
+    },
+    "sheetSha256": "e7f6e60adf5faa2f0d1488457b171875f0d9bd360596922f34324667f9f20519"
+  },
+  "bestiary/lintel_sow": {
+    "sha256": "8a879f7261258771b7097959f7e06bb03bdd7c643de3ccb3a3b24bce04f15935",
+    "portrait": "assets/bestiary/forms/ribdoor_tenants/lintel-sow-v1.png",
+    "portraitSha256": "f3ebc955cbd6429a768405df8bbfe8ac023f72b5f03a97fc0bf961ad6097cb1a",
+    "silhouette": "The bristled sow lifts her gate pins over paired tusks and charges after three piglets, each with a separate trot.",
+    "rear": "Six irregular ivory arches cross the spine from flank to flank above the dark hoof clefts and swept tail.",
+    "views": {
+      "study": "600db5392fba147a4c6434a481d7f611231a5aa68d105f398a7cf1ff182e7994",
+      "side": "677b9b1684fac17d949b8ca7987e631a9b41e3b997560517048fa5e69ed490c7",
+      "rear": "58b4f2532724d290513d7d52c89769874f5a8f527cf68a3d6b5d7a6ae98be455",
+      "combat": "0ebb1c1f9c616f3e5f0ad6c988a59c7b7eef66bb392585a90850b7cdb603c10f"
+    },
+    "sheetSha256": "4ac9b3893bba59c3a5b3b6b4e31696fd749928cc9f716a561005ebabc4877033"
   }
 }

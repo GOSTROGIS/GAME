@@ -340,6 +340,17 @@
       "Yield": 96
     }
   },
+  "9c4cb1c56b4228720a255273318b114bdab7b1588966ee47eb76025785a30ea6": {
+    "key": "bestiary/capstan_octopus",
+    "frames": {
+      "Idle": 118,
+      "Move": 61,
+      "Attack": 104,
+      "Hit": 31,
+      "Victory": 116,
+      "Yield": 91
+    }
+  },
   "fbe1ae72c333323988d6e0577d79ff8f2fb87e6a46b14004581a001e1222c7a9": {
     "key": "bestiary/captain_ninth_blank",
     "frames": {
@@ -634,6 +645,17 @@
       "Attack": 116,
       "Hit": 34,
       "Victory": 124,
+      "Yield": 96
+    }
+  },
+  "fa2e8319ff479d545ad0a0bfef8657c7a65abb5b3156c340d70371b1dc5631f0": {
+    "key": "bestiary/counterpoise_frog",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
       "Yield": 96
     }
   },
@@ -1143,6 +1165,17 @@
       "Yield": 56
     }
   },
+  "686d9fc140952af9c98c0ce73caaf3ec6e32f50538a15fe2f12682019b2961e4": {
+    "key": "bestiary/graft_fox",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "1f42be7835c2ee7242b3940cf1823e9482ef42006341263080d6253e6d44d8c0": {
     "key": "bestiary/grainshell",
     "frames": {
@@ -1363,6 +1396,17 @@
       "Yield": 96
     }
   },
+  "f9551c27348ebafc1250952a1e3f921cf3c98838c24dd5dbeaa24a0be87198ae": {
+    "key": "bestiary/keelseed",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "e838af162aa1b1c1e1769ad4fd2b056a086301c305e7646255c9e1a758f60292": {
     "key": "bestiary/keeper_beneath_grate",
     "frames": {
@@ -1528,6 +1572,17 @@
       "Yield": 86
     }
   },
+  "8a879f7261258771b7097959f7e06bb03bdd7c643de3ccb3a3b24bce04f15935": {
+    "key": "bestiary/lintel_sow",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "bd97d270b1b69cf955fffff0db390091645ecafad78412b308b512292220255e": {
     "key": "bestiary/lung_tax_office",
     "frames": {
@@ -1559,6 +1614,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "06a36c5c5e50168a516a8de25ee2a1c1f278dd116d9e5a1278d587aba0d609e6": {
+    "key": "bestiary/marrow_mouse",
+    "frames": {
+      "Idle": 113,
+      "Move": 30,
+      "Attack": 98,
+      "Hit": 27,
+      "Victory": 118,
+      "Yield": 87
     }
   },
   "ba3c4207f9282dde6353098a928b7b4ac537a92de3b67a9573b704ee3abc41f7": {
@@ -2076,6 +2142,17 @@
       "Hit": 28,
       "Victory": 118,
       "Yield": 88
+    }
+  },
+  "052160f8a8d02357febff3db902e06c19c107ccffc23bd4afbcc63fd62958323": {
+    "key": "bestiary/plummet_ray",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "e8771af658cae3c9d77eae2af06d8255aaa9c5a398bcb9ef573fa6fab8f9c3e9": {

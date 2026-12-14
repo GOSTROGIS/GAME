@@ -1773,3 +1773,15 @@ Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast
 * [Gloam Cricket](../../../docs/animation/gloam-cricket.gif) · `gloamcricket.py` · Contact falls on frame 50 at 24 fps.
 * [Halo Mole](../../../docs/animation/halo-mole.gif) · `halomole.py` · Contact falls on frame 48 at 24 fps.
 * [Warp Shrew](../../../docs/animation/warp-shrew.gif) · `warpshrew.py` · Contact falls on frame 46 at 24 fps.
+
+### A door on the far bank
+
+Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Keelseed](../../../docs/animation/keelseed.gif) · `keelseed.py` · Contact falls on frame 50 at 24 fps.
+* [Plummet Ray](../../../docs/animation/plummet-ray.gif) · `plummetray.py` · Contact falls on frame 50 at 24 fps.
+* [Capstan Octopus](../../../docs/animation/capstan-octopus.gif) · `capstanoctopus.py` · Contact falls on frame 54 at 24 fps.
+* [Graft Fox](../../../docs/animation/graft-fox.gif) · `graftfox.py` · Contact falls on frame 50 at 24 fps.
+* [Counterpoise Frog](../../../docs/animation/counterpoise-frog.gif) · `counterpoisefrog.py` · Contact falls on frame 48 at 24 fps.
+* [Marrow Mouse](../../../docs/animation/marrow-mouse.gif) · `marrowmouse.py` · Contact falls on frame 55 at 24 fps.
+* [Lintel Sow](../../../docs/animation/lintel-sow.gif) · `lintelsow.py` · Contact falls on frame 50 at 24 fps.

@@ -2231,6 +2231,41 @@ export const legacyProfiles={
     move:[46,2.120,0,1.419,'Watch the red threads tighten. Cross between the spindles before the turn.',{radius:0.639,engage:1.481,centers:[[-0.104,1.481]]}],
     recovery:1.362
   },
+  keelseed:{
+    group:'bestiary',name:'Keelseed',region:'Veil Coast',
+    move:[50,1.89,0,1.337,'The seed draws in its leaves. Step across the root tracks before the two hulls snap shut.',.84],
+    recovery:1.07
+  },
+  plummet_ray:{
+    group:'bestiary',name:'Plummet Ray',region:'Veil Coast',
+    move:[50,2.539,0,1.472,'When the lead drops, cross above its swing before the pennant whips through.',.58],
+    recovery:1.23
+  },
+  capstan_octopus:{
+    group:'bestiary',name:'Capstan Octopus',region:'Veil Coast',
+    move:[54,2.689,0,1.573,'Move between the uncoiling arms as the weight flies out.',{radius:.267,engage:2.422}],
+    recovery:1.39
+  },
+  graft_fox:{
+    group:'bestiary',name:'Graft Fox',region:'Graven March',
+    move:[50,1.245,0,1.139,'Keep to the bark-white flank when the graft reddens.',.554],
+    recovery:1.16
+  },
+  counterpoise_frog:{
+    group:'bestiary',name:'Counterpoise Frog',region:'Dunmire',
+    move:[48,2.85,0,1.474,'The stone rises as the frog crouches. Step away from the shadow of the rope.',.65],
+    recovery:1.18
+  },
+  marrow_mouse:{
+    group:'bestiary',name:'Marrow Mouse',region:'Graven March',
+    move:[55,1.980,0,0.983,'The ivory key turns first. Follow the ear that stays upright to avoid the change of burrow.',{radius:0.598,engage:1.382,centers:[[-0.116,1.382]]}],
+    recovery:1.37
+  },
+  lintel_sow:{
+    group:'bestiary',name:'Lintel Sow',region:'Graven March',
+    move:[50,2.06,0,1.373,'The shoulder pins rise before the litter runs. Sidestep the tusks as the last piglet clears the arch.',.85],
+    recovery:1.18
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,
