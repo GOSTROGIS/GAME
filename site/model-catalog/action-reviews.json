@@ -3344,5 +3344,89 @@
       "combat": "6f9a805accddd363f279cac89f9050f9e5ae6efa59a414dac5e777b43401d679"
     },
     "sheetSha256": "5005dfda19b30d6b68c4c1309fac4f8ab55d6ca81f653a7c9991f31b8bdd3e8b"
+  },
+  "bestiary/reed_witch": {
+    "sha256": "e9ddbb781386407a205e3ffc5b96d109dd9fb7103e34ceb5dd8f41fb612c5e18",
+    "portrait": "assets/bestiary/forms/reed-coven/reed-witch-v1.png",
+    "portraitSha256": "98671719b49ee868f9ee8d5410fb9986a812d7ddb10d7544cf2f638472f637d1",
+    "silhouette": "She bends a split mask over a rounded mantle of drowned rushes. Seven roots fan out under each heel. Three reed circles sit clear of the chest, each linked to a smaller rim or a black clapper.",
+    "rear": "Two ragged skirts open independently around the uneven knees. Cord binds the hollow stalks into an arched neck. Loose pilgrim badges sway among the leaves and from her free hand.",
+    "views": {
+      "study": "09a5a0cffc5969b1b0f7b364f26cfb320fa83d837c23fa0badfcdb43f7c5680b",
+      "side": "61ec6b6b46d958fd5cb08d885d4931fa0e570a528139492ac2009d5dff3a9e5d",
+      "rear": "bd78dc3c81b9bf7587f8a78c7d67655532c76ed9ca9954ab2e400b1dcd4a2b28",
+      "combat": "927f4edacd498326785b7144cd383270a115ac475dc5d6629700cdb2499dcae9"
+    },
+    "sheetSha256": "d2c927f3a8b4ff7a6006f27a8f0d36e1ffbf8b8b6793b880312fb74d6bcf0c39"
+  },
+  "bestiary/bog_charm_tender": {
+    "sha256": "ca17863dbff65f30c1910da87a796315e99fa4600aa7ba4d92bba8585c43a112",
+    "portrait": "assets/bestiary/forms/reed-coven/bog-charm-tender-v3.png",
+    "portraitSha256": "27f9eaa9d18deca14cdc9dd95f09fc84b2261c68ea989b3f1af06fd0b37dc333",
+    "silhouette": "Bent willow rails carry forty-four pendants at different depths. Two green wicks show through the woven hood. In Charm Reversal each medal turns its engraved face away and presents dark glass.",
+    "rear": "The high rail curves behind the rush bundle and the low one bows forward. Their inner strings counterturn at the links. Two bound reed tassels trail beneath the yoke as it floats.",
+    "views": {
+      "study": "4175e00b64bf3547e1eac3fd9165174855765bc6cb4b79a0a57982b878d18b84",
+      "side": "f47c08fc3d39aa177d5b2eeb4286953df3618f2f42d70a0fc33584d066cbecf8",
+      "rear": "9b05a8463a2ac68bcc646593741134829d0dfdaa396efedd6c6b778a0d964103",
+      "combat": "4c7ae3fec35b946c2b0ed2bdddfdb62d3280ceecc3022c40a7868cab3c722bcc"
+    },
+    "sheetSha256": "8240497e5b232ae69d50d5cc0e848f0e6b467449c3e86f9b34dee437ec878d74"
+  },
+  "bestiary/pale_salt_diviner": {
+    "sha256": "d7d7b668b7935f757097e3883315fbc839ebc755559fff2dc8038489c5636676",
+    "portrait": "assets/bestiary/forms/reed-coven/pale-salt-diviner-v2.png",
+    "portraitSha256": "fedd18ab106c38ffeda5b8dc88263903e96a860e2db3c0c729059e161bf54f31",
+    "silhouette": "Salt veins meet at the ridge of the pointed reed mask. Eight lines leave the hands and face to suspend the double well forward of the bent elbows. A round rib basket sits above overlapping strips of peat gauze.",
+    "rear": "A broken halo rises above trailing hood fibers. Bronze ribs and jaundiced bindings draw the eye down to eleven split rush leaves and two thin woven heels.",
+    "views": {
+      "study": "c4c5a103ed432a7588889ed312eed47f240e8682666bac27381ee8c0f3b5ef34",
+      "side": "4572381a366f0573c3b920a2cc23966cbccceeb041bc74607f321e97b5df4c7d",
+      "rear": "03b43226f8973cdbf286be20da0fcdfbe872528a42f66daf6f03c14403cce8ab",
+      "combat": "7ebfc87c47afb4e1ac5e905430d5d848c0c7384bef5550b875eb6b6f61fe28c3"
+    },
+    "sheetSha256": "dffb2861f6b7a29ab9705113250d2085a6141884152b16f8f8d2be17864bd7ac"
+  },
+  "bestiary/chain_stoker": {
+    "sha256": "ba539bb8411e588c4348971447759a09c2f1e89c48197b8b49183fe85126e003",
+    "portrait": "assets/bestiary/forms/kilnforged/chain-stoker-v1.png",
+    "portraitSha256": "128ca3aa62da086940a848e944506287aafaf6f5e14958452aed84c009896a97",
+    "silhouette": "The shoulder block carries a chain of forty-five pin joints. Its weighted end describes a high arc over the lidded furnace. The upper body turns on a separate waist and the ash chamber swings between staggered feet.",
+    "rear": "Behind the full collar, a receiver catches the first link. Rear grates open into glowing fireboxes. A second, shorter loop returns from the lower drum.",
+    "views": {
+      "study": "b539587900d9de31c18f5d0ca1046b1c4c50e74340b2893ffb11fd9068947d91",
+      "side": "1fde9a5b7ffc382df264f0d63015715f8f9d5580cf06172864fdd16fdc82a057",
+      "rear": "4c95fe84b70310994ada91a03c5dfd1def3a1013372791abff573a9372065ea3",
+      "combat": "3ac368c98035118fb75761061b4d43a4d8ef7b246e801c6322adc6b384b9b0d6"
+    },
+    "sheetSha256": "50c68d674d303638dad6c3aa19eadea0452b424d453d92dbd4c19cf323adbf0d"
+  },
+  "bestiary/furnace_shield_guard": {
+    "sha256": "a6a4c10b3cd8d05af9c543d92cd97c9181c89906f9bcd126ae1840aa75f4f71c",
+    "portrait": "assets/bestiary/forms/kilnforged/furnace-shield-guard-v5.png",
+    "portraitSha256": "d33e5f7e8f2fa130cf14c240425bd3c004f22eec3897424796c38736556cfb5c",
+    "silhouette": "A narrow visor burns above three deep drums of iron and coals. Each door on the tower shield has a pivoting latch. Three separate embers leave the grates in sequence. Armoured kneecaps overlap a banded greave and two forged toes.",
+    "rear": "A gauntlet closes over the grip between two bracket plates. Rails and crossed iron braces stiffen the inner door. Two finned exhausts feed into the upper drum and short lengths of chain separate all three chambers.",
+    "views": {
+      "study": "1f57f930462db9d39184e31999eb990d6f3a0478c5b0e72bed984fc28ca02aae",
+      "side": "15b294c9304efa7e93bad63d19ace31c3df1d733ff7d116be50646ae787624a9",
+      "rear": "e65b788c8d9620d2aa88cc4edd5aa0cf20ff6358cc35cc66917c542755841985",
+      "combat": "df12ea65a8cefd4928e8ac46de1da2ba20aad1e8aa90d81e79991fe8b51bd49d"
+    },
+    "sheetSha256": "2ffeae64a60d63aa399d0485bb49ae25bb2bb0e8437a1f9d7339a0f1c8477715"
+  },
+  "bestiary/slag_foreman": {
+    "sha256": "cfa040b84ecf0b8e56e018e60f29cafc2e7ee6e47a3cd031d6523307897e07a1",
+    "portrait": "assets/bestiary/forms/kilnforged/slag-foreman-v1.png",
+    "portraitSha256": "e134abb8c8475395e282b530de76a7db087babc69fa5d9b62229ef8217ca77c3",
+    "silhouette": "One unlit plate interrupts eleven burning tiles. The cold plate turns above a vented iron face as the tongs open opposite a three-toed rake.",
+    "rear": "Dark backing plates show the chain links between the twelve castings. Under the conical collar, orange fissures shine through a cage of riveted hoops down to the heavy boots.",
+    "views": {
+      "study": "157f701bea751fc22e938d38db81b6aef9b135b433a90872a994f71a050c6f46",
+      "side": "5869fe48742bbc29560273c453432f4779aafb5f850b79ef6f3d512ebf9ff558",
+      "rear": "a44b843b0e169a228e3c66b2b24f3b746a07939becab35c56ba47388b10f4b71",
+      "combat": "5e2109a730780666e3cb8373e0aaf2e1f42ae1f74da5c69ef62f52ae43442d3e"
+    },
+    "sheetSha256": "0735ae7e1ef7691ba6dc8859c4a876375870b55cd349fcf326b129f83384f5ea"
   }
 }

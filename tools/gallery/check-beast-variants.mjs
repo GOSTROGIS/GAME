@@ -101,6 +101,7 @@ try {
         sapmirror_lynx:['Living amber','Candle eye','Sap pearl','Obsidian centre','Gold thread'],
         ironroot_auroch:['Furnace','Hot sap','Black glass','Furrow'],
         warm_cairn_ram:['Pilgrim road','Gold fault','Basalt kerb','Wayside ember','Amber iris','Eye glint','Obsidian','Eyeline'],
+        bog_charm_tender:['Bog glass','Burnished rim','Mire glint','Wick eyes','Sedge knot','Old brass'],
         brackish_mimic:['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
         ash_tenant:['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
         cairn_maggot:['Coal vein','Quartz','Beak','Crevice'],

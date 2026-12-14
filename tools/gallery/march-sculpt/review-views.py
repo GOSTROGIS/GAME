@@ -4204,6 +4204,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "reed_witch":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0.137, -0.123, 1.211), 2.977),
+                    (1.346, 0.074, (0.137, -0.123, 1.211), 2.977),
+                    (3.042, 0.056, (0.137, -0.123, 1.211), 2.977),
+                    (0.452, 0.168, (0.137, -0.123, 1.211), 2.977),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "bog_charm_tender":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.09, (0, 0.03, 1.253), 2.73),
+                    (1.571, 0.092, (0, -0.031, 1.274), 2.805),
+                    (3.142, 0.14, (0, 0.048, 1.253), 2.73),
+                    (0.658, 0.165, (0, -0.05, 1.251), 2.79),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pale_salt_diviner":
+        a = {"front": 0, "side": 1.365, "rear": 3.142, "combat": -0.39}[name]
+        p = Vector((0.11, -0.163, 1.183))
+        c.data.ortho_scale = 2.91
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "chain_stoker":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.247, 0.165, (0, -0.043, 1.286), 2.961),
+                    (1.454, 0.047, (0, -0.043, 1.286), 2.961),
+                    (3.14, 0.037, (0, -0.043, 1.286), 2.961),
+                    (-0.856, 0.194, (0, -0.043, 1.286), 2.961),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "furnace_shield_guard":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0.071, -0.163, 1.485), 3.584),
+                    (-1.461, 0.064, (0.071, -0.163, 1.485), 3.584),
+                    (3.14, 0.037, (0.071, -0.163, 1.485), 3.584),
+                    (0.57, 0.141, (0.071, -0.163, 1.485), 3.584),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "slag_foreman":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.249), 3.09),
+                    (1.454, 0.047, (0, -0.053, 1.249), 3.09),
+                    (3.14, 0.037, (0, -0.053, 1.249), 3.09),
+                    (0.548, 0.151, (0, -0.053, 1.249), 3.09),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

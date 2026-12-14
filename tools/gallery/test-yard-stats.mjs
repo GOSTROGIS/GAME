@@ -192,6 +192,19 @@ test('the winter levy keeps human skills and gear across regular, specialist and
   checkOpponentPresets(ids);
 });
 
+test('the reed coven and the foundry have five humanoids and a suspended relic',()=>{
+  const ids=['reed_witch','pale_salt_diviner','chain_stoker','furnace_shield_guard','slag_foreman'];
+  checkOpponentPresets(ids);
+  const relic='bog_charm_tender';
+  for(const id of [...ids,relic]){
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].group,'bestiary');
+    assert.equal(hasBeastVariants('bestiary/'+id),id===relic);
+  }
+  assert.deepEqual(disciplines(relic),['melee','magic']);
+  assert.equal(battleStats(relic).anatomy.form,'relic');
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

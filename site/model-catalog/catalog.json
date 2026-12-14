@@ -1,5 +1,5 @@
 {
-  "revision": "121fd2e43b1d0c2829e578cb622d7686997e1438",
+  "revision": "e5fd0fe20b91eeb682dc858efddaefa08b9eb0cf",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1630,25 +1630,25 @@
       }
     },
     "bestiary/reed_witch": {
-      "model": "work/actor-drafts/bestiary/reed_witch/reed-witch-authored.glb",
-      "sha256": "8391c02a450fa223e4c000962606809a2fd21630df30573f7d89ce9336039a1b",
-      "bytes": 5497524,
+      "model": "work/actor-drafts/bestiary/reed_witch/courtyard/model.glb",
+      "sha256": "e9ddbb781386407a205e3ffc5b96d109dd9fb7103e34ceb5dd8f41fb612c5e18",
+      "bytes": 12288344,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796970918,
-        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
+        "commit": "e5fd0fe20b91eeb682dc858efddaefa08b9eb0cf",
+        "timestamp": 1797211644
       }
     },
     "bestiary/bog_charm_tender": {
-      "model": "work/actor-drafts/bestiary/bog_charm_tender/bog-charm-tender-authored.glb",
-      "sha256": "ae42b27b6c1aa9f569565b320181ce203447bc723a2a804003b9e68566d23933",
-      "bytes": 4959972,
+      "model": "work/actor-drafts/bestiary/bog_charm_tender/courtyard/model.glb",
+      "sha256": "ca17863dbff65f30c1910da87a796315e99fa4600aa7ba4d92bba8585c43a112",
+      "bytes": 8485464,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "e5fd0fe20b91eeb682dc858efddaefa08b9eb0cf",
+        "timestamp": 1797211644
       }
     },
     "bestiary/marshlight_midwife": {
@@ -1663,14 +1663,14 @@
       }
     },
     "bestiary/pale_salt_diviner": {
-      "model": "work/actor-drafts/bestiary/pale_salt_diviner/pale-salt-diviner-authored.glb",
-      "sha256": "e7e40d4b784be7365649b33f1419e4fc6cf4445cddcbb36b564268482f16084f",
-      "bytes": 4879496,
+      "model": "work/actor-drafts/bestiary/pale_salt_diviner/courtyard/model.glb",
+      "sha256": "d7d7b668b7935f757097e3883315fbc839ebc755559fff2dc8038489c5636676",
+      "bytes": 10421348,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796970918,
-        "commit": "5bc7b0092758fa2d43779e7d08af45b495a077d5"
+        "commit": "e5fd0fe20b91eeb682dc858efddaefa08b9eb0cf",
+        "timestamp": 1797211644
       }
     },
     "bestiary/mother_of_reeds": {
@@ -1707,14 +1707,14 @@
       }
     },
     "bestiary/chain_stoker": {
-      "model": "work/actor-drafts/bestiary/chain_stoker/chain-stoker-authored.glb",
-      "sha256": "e60ba68066b4c7baf30a25264be3b71c0625cbaac0e221075765cf691072082d",
-      "bytes": 3745744,
+      "model": "work/actor-drafts/bestiary/chain_stoker/courtyard/model.glb",
+      "sha256": "ba539bb8411e588c4348971447759a09c2f1e89c48197b8b49183fe85126e003",
+      "bytes": 10490052,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973253,
-        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
+        "commit": "e5fd0fe20b91eeb682dc858efddaefa08b9eb0cf",
+        "timestamp": 1797211644
       }
     },
     "bestiary/quenchless_smith": {
@@ -1729,25 +1729,25 @@
       }
     },
     "bestiary/furnace_shield_guard": {
-      "model": "work/actor-drafts/bestiary/furnace_shield_guard/furnace-shield-guard-authored.glb",
-      "sha256": "b673d69fcba99b8149c96c111ea85c2421318790a541eae530fe8536d18ffbca",
-      "bytes": 2841044,
+      "model": "work/actor-drafts/bestiary/furnace_shield_guard/courtyard/model.glb",
+      "sha256": "a6a4c10b3cd8d05af9c543d92cd97c9181c89906f9bcd126ae1840aa75f4f71c",
+      "bytes": 11937312,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973253,
-        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
+        "commit": "e5fd0fe20b91eeb682dc858efddaefa08b9eb0cf",
+        "timestamp": 1797211644
       }
     },
     "bestiary/slag_foreman": {
-      "model": "work/actor-drafts/bestiary/slag_foreman/slag-foreman-authored.glb",
-      "sha256": "3d237095ce1c01e6a2679f882de21e464bca288bea1ec11cc743dafabff76ca3",
-      "bytes": 3701336,
+      "model": "work/actor-drafts/bestiary/slag_foreman/courtyard/model.glb",
+      "sha256": "cfa040b84ecf0b8e56e018e60f29cafc2e7ee6e47a3cd031d6523307897e07a1",
+      "bytes": 10534804,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973253,
-        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
+        "commit": "e5fd0fe20b91eeb682dc858efddaefa08b9eb0cf",
+        "timestamp": 1797211644
       }
     },
     "bestiary/kiln_knight_rusk": {

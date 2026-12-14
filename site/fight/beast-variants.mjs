@@ -206,6 +206,7 @@ const warningMaterials = {
   'Vitreous bark': ['Living amber','Candle eye','Sap pearl','Obsidian centre','Gold thread'],
   'Ironroot': ['Furnace','Hot sap','Black glass','Furrow'],
   'Pilgrim road': ['Pilgrim road','Gold fault','Basalt kerb','Wayside ember','Amber iris','Eye glint','Obsidian','Eyeline'],
+  'Charred willow': ['Bog glass','Burnished rim','Mire glint','Wick eyes','Sedge knot','Old brass'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],

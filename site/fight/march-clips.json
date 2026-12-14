@@ -142,6 +142,17 @@
       "Yield": 52
     }
   },
+  "ca17863dbff65f30c1910da87a796315e99fa4600aa7ba4d92bba8585c43a112": {
+    "key": "bestiary/bog_charm_tender",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "a8832c0f5aaba4d441bd7e100912a3b6df0a606339ae673d61a44c13a1bf9fda": {
     "key": "bestiary/bog_lantern_fly",
     "frames": {
@@ -261,6 +272,17 @@
       "Hit": 26,
       "Victory": 92,
       "Yield": 78
+    }
+  },
+  "ba539bb8411e588c4348971447759a09c2f1e89c48197b8b49183fe85126e003": {
+    "key": "bestiary/chain_stoker",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "f935ddf3264a23f071c55c0fe79677551222fbe2d49a741cbc62b53107d6e009": {
@@ -569,6 +591,17 @@
       "Hit": 19,
       "Victory": 74,
       "Yield": 56
+    }
+  },
+  "a6a4c10b3cd8d05af9c543d92cd97c9181c89906f9bcd126ae1840aa75f4f71c": {
+    "key": "bestiary/furnace_shield_guard",
+    "frames": {
+      "Idle": 118,
+      "Move": 52,
+      "Attack": 116,
+      "Hit": 34,
+      "Victory": 124,
+      "Yield": 96
     }
   },
   "07d032aceda76af7b3c95da00255c9b799b361ff6158f0768cfb8900c8d56534": {
@@ -956,6 +989,17 @@
       "Yield": 57
     }
   },
+  "d7d7b668b7935f757097e3883315fbc839ebc755559fff2dc8038489c5636676": {
+    "key": "bestiary/pale_salt_diviner",
+    "frames": {
+      "Idle": 124,
+      "Move": 50,
+      "Attack": 98,
+      "Hit": 29,
+      "Victory": 110,
+      "Yield": 91
+    }
+  },
   "572390d0bdd9ca30bec9e161a0ef9dc5b5f33df01e0500189730a8c0ab20c59d": {
     "key": "bestiary/pall_courser",
     "frames": {
@@ -1097,6 +1141,17 @@
       "Hit": 18,
       "Victory": 60,
       "Yield": 48
+    }
+  },
+  "e9ddbb781386407a205e3ffc5b96d109dd9fb7103e34ceb5dd8f41fb612c5e18": {
+    "key": "bestiary/reed_witch",
+    "frames": {
+      "Idle": 116,
+      "Move": 44,
+      "Attack": 96,
+      "Hit": 32,
+      "Victory": 119,
+      "Yield": 93
     }
   },
   "6fbb223082adc6e976e66f1025d8a3e82243345c5f5966bf3cf02eb26e08e63f": {
@@ -1317,6 +1372,17 @@
       "Hit": 12,
       "Victory": 36,
       "Yield": 30
+    }
+  },
+  "cfa040b84ecf0b8e56e018e60f29cafc2e7ee6e47a3cd031d6523307897e07a1": {
+    "key": "bestiary/slag_foreman",
+    "frames": {
+      "Idle": 128,
+      "Move": 58,
+      "Attack": 100,
+      "Hit": 32,
+      "Victory": 122,
+      "Yield": 94
     }
   },
   "161d80c278818e08bcda385b5eb49a8e314e76343ba9aa3678a16c63bfb67244": {

@@ -78,6 +78,12 @@ const pairedStrikes={
   gorath_of_the_glove:{frames:[41,54],share:.4},
   king_ash_without_country:{frames:[53,57],share:.27},
 };
+const tripleStrikes={
+  reed_witch:{frames:[28,43,61],shares:[.19,.28],centers:[[.398,1.114],[.314,1.318],[.277,1.396]],radius:.532},
+  avice_quoin:{frames:[42,50,58],shares:[.26,.33],gap:.396,depth:1.689,radius:.45},
+  wax_seal_archer:{frames:[37,50,63],shares:[.25,.30],gap:.375,depth:2.137,radius:.41},
+  furnace_shield_guard:{frames:[47,58,69],shares:[.25,.30],gap:.392,depth:2.171,radius:.48},
+};
 for(const id of roster){
   const move=marchOpponents[id];
   function opening(){
@@ -86,12 +92,10 @@ for(const id of roster){
     advance(w,1);assert.equal(w.enemy.clip,'Attack',id);
     return w;
   }
-  if(id==='avice_quoin'||id==='wax_seal_archer'){
+  if(tripleStrikes[id]){
     // All three marks lock at windup. Missing a circle never carries its
     // damage into the next one, even where their edges overlap.
-    const {frames,shares,gap,depth,radius}=id==='avice_quoin'
-      ? {frames:[42,50,58],shares:[.26,.33],gap:.396,depth:1.689,radius:.45}
-      : {frames:[37,50,63],shares:[.25,.30],gap:.375,depth:2.137,radius:.41};
+    const {frames,shares,gap,depth,centers,radius}=tripleStrikes[id];
     for(const controlled of [false,true])for(let mask=0;mask<8;mask++){
       const w=controlled?encounter(id,{playerId:id}):opening();
       const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
@@ -105,11 +109,13 @@ for(const id of roster){
       assert.deepEqual(a.strikes.map(s=>s.damage),[first,second,a.stats.damage-first-second]);
       let hp=b.hp;
       for(const [i,strike] of a.strikes.entries()){
-        const side=(i-1)*gap,hit=mask&(1<<i);
-        assert(Math.abs(a.landing.x-a.x-(controlled?depth:-side))<1e-6);
-        assert(Math.abs(a.landing.z-a.z-(controlled?-side:-depth))<1e-6);
+        const [side,forward]=centers?.[i]??[(i-1)*gap,depth],hit=mask&(1<<i);
+        assert(Math.abs(a.landing.x-a.x-(controlled?forward:-side))<1e-6);
+        assert(Math.abs(a.landing.z-a.z-(controlled?-side:-forward))<1e-6);
         assert.equal(a.landing.radius,radius);
-        b.x=a.landing.x+radius+(hit ? -.01 : .01);b.z=a.landing.z;
+        const edge=radius+(hit ? -.01 : .01);
+        b.x=a.landing.x+(controlled?edge:0);
+        b.z=a.landing.z-(controlled?0:edge);
         while(a.age+1/60<strike.time)advance(w,1);
         assert.equal(b.hp,hp);
         advance(w,1);
@@ -246,15 +252,24 @@ for(const id of roster){
       assert.equal(b.hp,hp,id+' duplicate tap');
     }
   }
-  if(id==='briar_ibex'){
-    assert.equal(move.splitOffset,.78);
-    assert.equal(move.halfWidth,.48);
-    assert.match(move.brief,/shoots/);
-    assert.doesNotMatch(move.brief,/candles/);
-    // Both shoots sweep toward the defender. The strip between them stays safe.
+  if(id==='briar_ibex'||id==='slag_foreman'){
+    const forge=id==='slag_foreman';
+    assert.equal(move.splitOffset,forge ? .662 : .78);
+    assert.equal(move.halfWidth,forge ? .356 : .48);
+    if(forge){
+      assert.equal(move.impact,54/24);
+      assert.match(move.brief,/cold tile/);
+    }else{
+      assert.match(move.brief,/shoots/);
+      assert.doesNotMatch(move.brief,/candles/);
+    }
+    // Opposite horns or tongs leave a strip of safe ground in the middle.
+    const forwardTest=forge?1.51:1.92;
+    const edges=forge?[.30,.31,.662,1.01,1.02]:[.29,.31,.78,1.25,1.27];
+    const probes=[0,...edges].map((x,i)=>[x,forwardTest,i>=2&&i<=4]);
+    probes.push([move.splitOffset,move.reach+.1,false]);
     for(const controlled of [false,true])for(const sign of [-1,1]){
-      for(const [side,forward,hit] of [[0,1.92,false],[.29,1.92,false],[.31,1.92,true],
-        [.78,1.92,true],[1.25,1.92,true],[1.27,1.92,false],[.78,move.reach+.1,false]]){
+      for(const [side,forward,hit] of probes){
         const w=controlled?encounter(id,{playerId:id}):opening();
         const a=controlled?w.player:w.enemy,b=controlled?w.enemy:w.player;
         if(controlled){

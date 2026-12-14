@@ -1442,6 +1442,56 @@ Vesk wore every dispatch that declared the road secure. Under the last seal was 
 
 Vesk covers the empty ribs with a seal. Move across the march as the shield opens. Contact falls on frame 52 at 24 fps.
 
+## The voice in the furnace
+
+### Reed Witch
+
+[Strike](animation/reed-witch.gif) · [Four views](../site/model-catalog/views/bestiary-reed_witch.webp) · [Face study](reed-witch-face.jpg)
+
+The witch cut a reed for each voice the choir had lost. On the day Vesk’s report reached the marsh, she cut another for a name nobody in the loft knew. The new reed whistled when she held it over a cold stove.
+
+Each rim spins shut in turn. Cross to her empty hand before the black bell tips. The rings strike on frames 28, 43 and 61 at 24 fps.
+
+### Bog-Charm Tender
+
+[Strike](animation/bog-charm-tender.gif) · [Four views](../site/model-catalog/views/bestiary-bog_charm_tender.webp) · [Face study](bog-charm-tender-face.jpg)
+
+The Tender turned every charm toward the old kiln road. In the last row of pendants hung a green ribbon and a chip of hot black glass. Each rang against the other in the rhythm of a shift bell.
+
+When the charms turn their black faces outward, leave the triangle between the willow arms. Contact falls on frame 50 at 24 fps.
+
+### Pale-Salt Diviner
+
+[Strike](animation/pale-salt-diviner.gif) · [Four views](../site/model-catalog/views/bestiary-pale_salt_diviner.webp) · [Face study](pale-salt-diviner-face.jpg)
+
+The Diviner pressed the chip into the salt on his mask. A line ran from his left eye to his chin. He sent the witch to stand at the far end of the causeway one heartbeat before the first chain came through.
+
+The salt double lifts its chin. Leave its outline before the threads draw tight. Contact falls on frame 52 at 24 fps.
+
+### Chain Stoker
+
+[Strike](animation/chain-stoker.gif) · [Four views](../site/model-catalog/views/bestiary-chain_stoker.webp) · [Face study](chain-stoker-face.jpg)
+
+The chain ran through the Stoker’s spine and into the marsh. Every pull fed a furnace a day’s walk away. When the reed whistled, the Stoker missed a pull and heard a human voice down the links.
+
+The chain rattles up the spine. Move across its path before the weight snaps down. Contact falls on frame 49 at 24 fps.
+
+### Furnace-Shield Guard
+
+[Strike](animation/furnace-shield-guard.gif) · [Four views](../site/model-catalog/views/bestiary-furnace_shield_guard.webp) · [Face study](furnace-shield-guard-face.jpg)
+
+The Guard opened the door of the shield to see who had stopped work. The voice came from a space no wider than a finger between two firebricks. It asked whether the Ninth had been paid.
+
+The latches lift in order. Circle past the hinge before the first ember clears the grate. The three embers land on frames 47, 58 and 69 at 24 fps.
+
+### Slag Foreman
+
+[Strike](animation/slag-foreman.gif) · [Four views](../site/model-catalog/views/bestiary-slag_foreman.webp) · [Face study](slag-foreman-face.jpg)
+
+The Foreman took the stranger’s measure from the whistle of one reed. He knew the pitch. Years ago he had cast the bell that called the Ninth to work. He opened the wage book at the day the regiment disappeared.
+
+The cold tile turns over the visor. Hold the centre between the two hot lanes. Contact falls on frame 54 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

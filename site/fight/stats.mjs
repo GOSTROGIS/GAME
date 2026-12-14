@@ -45,7 +45,7 @@ const fieldForms = {
   colony:'parish_that_walks crypt_assembler communion_walker orchard_below',
   creeper:'root_fingerling hawser_hand sleeve_crawler',
   wraith:'urn_whisper choirmaster_without_lungs breathless_note interval_thief aisle_floater puddle_face river_remembers_backward exhale_rag',
-  relic:'wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
+  relic:'bog_charm_tender wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
   bell:'bell_without_tower vesper_engine',
   carapace:'crucible_centurion pelvis_paladin saint_of_closed_mirrors',
   chain:'borrowed_spine marrow_factor empty_caravan',

@@ -1208,6 +1208,44 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  reed_witch:{
+    group:'bestiary',name:'Reed Witch',region:'Dunmire',
+    grazes:[[28,.19],[43,.28]],
+    opponentTraining:{vigor:1,endurance:2,dexterity:2,resolve:1,focus:4},
+    move:[61,1.928,0,2.574,'Each rim spins shut in turn. Cross to her empty hand before the black bell tips.',{radius:.532,engage:1.396,centers:[[.398,1.114],[.314,1.318],[.277,1.396]]}],
+    recovery:1.083
+  },
+  bog_charm_tender:{
+    group:'bestiary',name:'Bog-Charm Tender',region:'Dunmire',
+    move:[50,1.62,0,2.38,'When the charms turn their black faces outward, leave the triangle between the willow arms.',.68],
+    recovery:.96
+  },
+  pale_salt_diviner:{
+    group:'bestiary',name:'Pale-Salt Diviner',region:'Dunmire',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:4,resolve:1,focus:2},
+    move:[52,2.55,0,2.31,'The salt double lifts its chin. Leave its outline before the threads draw tight.',.54],
+    recovery:1.03
+  },
+  chain_stoker:{
+    group:'bestiary',name:'Chain Stoker',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:2,resolve:1},
+    move:[49,2.567,0,2.527,'The chain rattles up the spine. Move across its path before the weight snaps down.',.61],
+    recovery:1.11
+  },
+  furnace_shield_guard:{
+    group:'bestiary',name:'Furnace-Shield Guard',region:'Cinderward',
+    grazes:[[47,.25],[58,.30]],
+    opponentTraining:{vigor:3,endurance:3,strength:2,resolve:2},
+    move:[69,2.651,0,2.98,'The latches lift in order. Circle past the hinge before the first ember clears the grate.',{radius:.48,engage:2.171,centers:[[-.392,2.171],[0,2.171],[.392,2.171]]}],
+    recovery:1.13
+  },
+  slag_foreman:{
+    group:'bestiary',name:'Slag Foreman',region:'Cinderward',
+    splitOffset:.662,splitCue:'The cold plate stops above the visor. Keep to the unlit path.',
+    opponentTraining:{vigor:2,endurance:1,strength:3,resolve:3,focus:1},
+    move:[54,1.79,0,2.74,'The cold tile turns over the visor. Hold the centre between the two hot lanes.',.356],
+    recovery:1.21
+  },
   pyre_bailiff:{
     group:'bestiary',name:'Pyre Bailiff',region:'Hearthmere',
     opponentTraining:{vigor:3,endurance:2,strength:3,resolve:2},

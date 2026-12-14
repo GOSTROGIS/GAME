@@ -1388,3 +1388,14 @@ The [first](../../../docs/BEAST-AUDIT-A.md) and [second](../../../docs/BEAST-AUD
 * [Sealed Sapper](../../../docs/animation/sealed-sapper.gif) · `sealedsapper.py` · Contact falls on frame 49 at 24 fps.
 * [Captain of the Ninth Blank](../../../docs/animation/captain-ninth-blank.gif) · `captainninthblank.py` · Contact falls on frame 48 at 24 fps.
 * [Marshal Vesk, Unreported](../../../docs/animation/marshal-vesk-unreported.gif) · `marshalveskunreported.py` · Contact falls on frame 52 at 24 fps.
+
+### The voice in the furnace
+
+Check the five fitted wardrobes with `check-road-gear.mjs`. Run `check-beast-variants.mjs` on the Tender and inspect the glass, eyes and weighted chains in every region.
+
+* [Reed Witch](../../../docs/animation/reed-witch.gif) · `reedwitch.py` · The rings strike on frames 28, 43 and 61 at 24 fps.
+* [Bog-Charm Tender](../../../docs/animation/bog-charm-tender.gif) · `bogcharmtender.py` · Contact falls on frame 50 at 24 fps.
+* [Pale-Salt Diviner](../../../docs/animation/pale-salt-diviner.gif) · `palesaltdiviner.py` · Contact falls on frame 52 at 24 fps.
+* [Chain Stoker](../../../docs/animation/chain-stoker.gif) · `chainstoker.py` · Contact falls on frame 49 at 24 fps.
+* [Furnace-Shield Guard](../../../docs/animation/furnace-shield-guard.gif) · `furnace_shield_guard.py` · The three embers land on frames 47, 58 and 69 at 24 fps.
+* [Slag Foreman](../../../docs/animation/slag-foreman.gif) · `slagforeman.py` · Contact falls on frame 54 at 24 fps.
