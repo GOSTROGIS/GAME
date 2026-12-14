@@ -221,7 +221,8 @@ for(const id of roster){
       advance(w,15);assert.equal(b.hp,hp);
     }
   }
-  if(id==='slag_tapper'){
+  if(id==='slag_tapper'||id==='latitude_abductor'){
+    const lines=id==='latitude_abductor';
     // The enemy faces -Z, the player +X. A graze's local +X therefore
     // maps to world -X or -Z respectively. Check every hit/miss sequence.
     for(const controlled of [false,true])for(let mask=0;mask<8;mask++){
@@ -233,12 +234,19 @@ for(const id of roster){
         b.x=a.x+move.engage;b.z=a.z;
         advance(w,1,{...neutral,attack:true});
       }
-      assert.deepEqual(a.strikes.map(s=>s.time*24),[18,35,55]);
-      assert.deepEqual(a.strikes.map(s=>s.damage),[4,4,12]);
+      const timing=lines?[29,48,67]:[18,35,55];
+      const offsets=lines?[-.408,.402,-.035]:[-.52,.52,0];
+      assert.deepEqual(a.strikes.map(s=>s.time),timing.map(f=>f/24));
+      assert.deepEqual(a.strikes.map(s=>s.offset),offsets);
+      const first=Math.round(a.stats.damage*.23),second=Math.round(a.stats.damage*.29);
+      assert.deepEqual(a.strikes.map(s=>s.damage),lines?[first,second,a.stats.damage-first-second]:[4,4,12]);
       let hp=b.hp;
-      for(const [i,side] of [-1,1,0].entries()){
+      for(const [i,side] of offsets.entries()){
         const connects=mask&(1<<i);
-        const displacement=(connects?side:side===0?1:-side)*.78;
+        const outside=side+Math.sign(side||1)*(move.halfWidth+.1);
+        const displacement=lines
+          ? (connects ? side : outside)
+          : (connects ? side : side===0 ? .52 : -side)*1.5;
         if(controlled)b.z=a.z-displacement;
         else b.x=a.x-displacement;
         while(a.age+1/60<a.strikes[i].time){

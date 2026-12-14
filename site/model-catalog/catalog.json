@@ -1,5 +1,5 @@
 {
-  "revision": "3156547c18e83413f6a046203e1889be245d5087",
+  "revision": "56a9abe2cb6d2059bf6dc46f34f9a7ab818574ef",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2169,47 +2169,47 @@
       }
     },
     "bestiary/moonless_netling": {
-      "model": "work/actor-drafts/bestiary/moonless_netling/moonless-netling-authored.glb",
-      "sha256": "794d804e4e419b849ef75c94084b81f4e6a7cbb323a1625f1805aff06eb6fbdd",
-      "bytes": 3031700,
+      "model": "work/actor-drafts/bestiary/moonless_netling/courtyard/model.glb",
+      "sha256": "ada809b554e22ad80a1a0bedb2978199b386cc7557d69a4f1252e1f3a5189e41",
+      "bytes": 8835796,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "56a9abe2cb6d2059bf6dc46f34f9a7ab818574ef",
+        "timestamp": 1797213362
       }
     },
     "bestiary/lantern_gilled_raider": {
-      "model": "work/actor-drafts/bestiary/lantern_gilled_raider/lantern-gilled-raider-authored.glb",
-      "sha256": "d5e59ac4f13297f059f1b22feb1abde2e2b2c0b120f5e3008d7ae46c9cbabdad",
-      "bytes": 3489536,
+      "model": "work/actor-drafts/bestiary/lantern_gilled_raider/courtyard/model.glb",
+      "sha256": "df51f85ebd0684390c357e00044fd9a56ba8aaea45c31be64e60d0434958f4f2",
+      "bytes": 10566228,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "56a9abe2cb6d2059bf6dc46f34f9a7ab818574ef",
+        "timestamp": 1797213362
       }
     },
     "bestiary/undertow_harpooner": {
-      "model": "work/actor-drafts/bestiary/undertow_harpooner/undertow-harpooner-authored.glb",
-      "sha256": "0c41c1d47fb82b822c4471cd1bc2bc905bad3e53d8bc51fbd0932a23482fcfbd",
-      "bytes": 2109028,
+      "model": "work/actor-drafts/bestiary/undertow_harpooner/courtyard/model.glb",
+      "sha256": "a9571ba6369ffd603e542f7fbdc56197258f990bdfd10fa44987bf4c5eccbeea",
+      "bytes": 8767420,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "56a9abe2cb6d2059bf6dc46f34f9a7ab818574ef",
+        "timestamp": 1797213362
       }
     },
     "bestiary/reefwife_karra": {
-      "model": "work/actor-drafts/bestiary/reefwife_karra/reefwife-karra-authored.glb",
-      "sha256": "a735574da6ae03bb1bcbb6eb5601084706a5a10661655beaf5f4abda5145a292",
-      "bytes": 4783136,
+      "model": "work/actor-drafts/bestiary/reefwife_karra/courtyard/model.glb",
+      "sha256": "64d6e18717357300205660d4e7188c3abb08935b1d96316b1fa9bd55b49d15ab",
+      "bytes": 10639572,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "56a9abe2cb6d2059bf6dc46f34f9a7ab818574ef",
+        "timestamp": 1797213362
       }
     },
     "bestiary/admiral_of_the_inland_tide": {
@@ -2741,14 +2741,14 @@
       }
     },
     "bestiary/latitude_abductor": {
-      "model": "work/actor-drafts/bestiary/latitude_abductor/latitude-abductor-authored.glb",
-      "sha256": "8f3fc6175dbe6a7d7b18d08378d1aa80c8e44f6bee18f4aa3181989ceee817ac",
-      "bytes": 2944172,
+      "model": "work/actor-drafts/bestiary/latitude_abductor/courtyard/model.glb",
+      "sha256": "beef3318ca33915576848ff49a95d76b5b111599a092abc78c61f544b5e22563",
+      "bytes": 11169920,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "56a9abe2cb6d2059bf6dc46f34f9a7ab818574ef",
+        "timestamp": 1797213362
       }
     },
     "bestiary/pearl_lamprey": {
@@ -2785,14 +2785,14 @@
       }
     },
     "bestiary/coral_reeve": {
-      "model": "work/actor-drafts/bestiary/coral_reeve/coral-reeve-authored.glb",
-      "sha256": "ccabc7b7807cd84e7dae8397d61ec80e8aa04c7eb5e926477523c418b244c586",
-      "bytes": 8168932,
+      "model": "work/actor-drafts/bestiary/coral_reeve/courtyard/model.glb",
+      "sha256": "5c556479ee0c78e3d320b0f4234957433cdcc63bfa4fbe24294711028ea71cc9",
+      "bytes": 11513572,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "56a9abe2cb6d2059bf6dc46f34f9a7ab818574ef",
+        "timestamp": 1797213362
       }
     },
     "bestiary/sheet_orderly": {

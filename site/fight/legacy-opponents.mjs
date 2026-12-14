@@ -1208,6 +1208,41 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  latitude_abductor:{
+    group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
+    grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:3,resolve:2,focus:1},
+    move:[67,2.187,0,2.342,'Follow the surveying lines. Cross the last one as the bronze mirror moves forward.',.481],
+    recovery:1.208
+  },
+  moonless_netling:{
+    group:'bestiary',name:'Moonless Netling',region:'Veil Coast Frontier',
+    move:[49,3.366,0,1.770,'Watch the blue knot between its hands. Sidestep when the front row of knots rises.',.64],
+    recovery:1.16
+  },
+  lantern_gilled_raider:{
+    group:'bestiary',name:'Lantern-Gilled Raider',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:4,resolve:1},
+    move:[39,2.08,0,2.29,'The gills open in a blue ripple. Slip under the high hand before the breaker curls.',.57],
+    recovery:.88
+  },
+  undertow_harpooner:{
+    group:'bestiary',name:'Undertow Harpooner',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:2,resolve:1},
+    move:[50,2.53,0,2.795,'Follow the glass knot. Leave its path as the blue current turns forward.',.641],
+    recovery:1.07
+  },
+  reefwife_karra:{
+    group:'bestiary',name:'Reefwife Karra',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:2},
+    move:[54,1.91,0,3.15,'Karra fans the coral on her elbows. Pass either shoulder before her webbed fingers close.',.65],
+    recovery:1.04
+  },
+  coral_reeve:{
+    group:'bestiary',name:'Coral Reeve',region:'Veil Coast Frontier',
+    move:[68,2.986,0,3.243,'The reef votes clockwise. Move off the glowing mark when the last red mouth opens.',{radius:.61,engage:2.376}],
+    recovery:1.16
+  },
   salt_veil_strider:{
     group:'bestiary',name:'Salt-Veil Strider',region:'Salt Waste Frontier',
     opponentTraining:{vigor:1,endurance:3,strength:1,dexterity:3,resolve:1,focus:1},

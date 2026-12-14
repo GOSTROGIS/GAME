@@ -3596,5 +3596,89 @@
       "combat": "128a21bae0855c67e934716ea535762b0578684471d6d899d814cc148b42f0c1"
     },
     "sheetSha256": "594c93dba9e76f14d338266635f88f9ce1ce0c50a703cc16b8cf4a4a331a40f4"
+  },
+  "bestiary/latitude_abductor": {
+    "sha256": "beef3318ca33915576848ff49a95d76b5b111599a092abc78c61f544b5e22563",
+    "portrait": "assets/bestiary/forms/salt-waste/latitude-abductor-v3.png",
+    "portraitSha256": "6ff47c8321d81459fc6c63f8925fed70b77ad9c1602ae55e4b9e8103ac40d74e",
+    "silhouette": "The prisoner slides across four salt lines. A second blue mirror chained at the waist stays in both hands through the seizure. White crystals flare from each horizontal band.",
+    "rear": "A faceted hood and overlapping shoulder scales turn into fully rounded pleats. Each cut has a dark cap, concentric brass rules and a narrow lip. Air separates the skirt from the boots.",
+    "views": {
+      "study": "b76b52c1ff480b42aac9236a6a68d089dc1b43ab099f6121f915dd70d2fb5940",
+      "side": "03d9c81b59e2b2368f9ccd5dfafa631ad30fc652337bd09078a88ae9ac0e5e31",
+      "rear": "ec5dbf0413575d4d83905a09470a7fb4abe9b4bd20aaef54349d314bdee2533c",
+      "combat": "26237a52cb7205054b5ca866bef06f54f4fddf18b268eed9dc9f2c00f85c4abf"
+    },
+    "sheetSha256": "07e53c814aa2b61a775b007f4afe1c9b65c37c719f963d693fd8b2451aae59c5"
+  },
+  "bestiary/moonless_netling": {
+    "sha256": "ada809b554e22ad80a1a0bedb2978199b386cc7557d69a4f1252e1f3a5189e41",
+    "portrait": "assets/bestiary/forms/veil-coast/moonless-netling-v1.png",
+    "portraitSha256": "6f599a5c93b51233a37b699a27daf656c62fd673f85b4d7ece2662de60778978",
+    "silhouette": "A stocky amphibian crouches over a knotted casting net. Branching red spines reinforce the crown and ear fins. The blue lamp below the jaw swings free of the chest ribs.",
+    "rear": "Webbed feet spread under a curved back. Torn kelp drapes from the layered fins, and the knotted lower edge of the net trails forward over the floor.",
+    "views": {
+      "study": "2d5c35754d3f02461a0083d18734db28a9d9f8fbd8e6e1c50659b1ee1d70b0b5",
+      "side": "c620b93cd26f184208f5d219623b94b03d5a8d8ec9f3aa68fa8a25135c79761b",
+      "rear": "23e4b42072b1ed4fb5b361efe3905b5ed3873c1b7d51c7e6f098a5debd3dc12e",
+      "combat": "20fea92460de01d684e3bf5c82b1c03953c34a95f9c137db5a5906370f57de90"
+    },
+    "sheetSha256": "7c042535e8e177822ab2dc2ad810edef4b13f71c4a36feed5ea19e3086e732b6"
+  },
+  "bestiary/lantern_gilled_raider": {
+    "sha256": "df51f85ebd0684390c357e00044fd9a56ba8aaea45c31be64e60d0434958f4f2",
+    "portrait": "assets/bestiary/forms/veil-coast/lantern-gilled-raider-v1.png",
+    "portraitSha256": "11a9ddb3c2eaaae573869591d7e54830ecb3679ed37c72d4c1cea0f0786ec270",
+    "silhouette": "Three high fins and branches of russet coral rise above ten luminous gill covers. Five webbed toes fan out on either foot. Thin turquoise breakers curl over the hooked fingertips.",
+    "rear": "A chain of spines separates the rib plates. Arm fins lie above bronze wrappings. The pelvic plates and dark pennants part over two rows of calf fins.",
+    "views": {
+      "study": "1242735e883adfb39c2bd582a6f430f44a95450a8ef06f1c928ec06b05d94f74",
+      "side": "b3bb0b83a49976d7e12198884d25962179ec821d756a1696f8790678cf9af60d",
+      "rear": "32300a8bdd7a2825cd3717b01e793026880b52383d69df9abc539ae1bcd30e43",
+      "combat": "5a5ae0dfb1f727abe20ad3c31985a53281e099e22a9df49b6d503f696aeeb11a"
+    },
+    "sheetSha256": "2e18ed8732e187ee8e2af88d5f285a3ef5c7401549686daf9a6796f3d187feef"
+  },
+  "bestiary/undertow_harpooner": {
+    "sha256": "a9571ba6369ffd603e542f7fbdc56197258f990bdfd10fa44987bf4c5eccbeea",
+    "portrait": "assets/bestiary/forms/veil-coast/undertow-harpooner-v1.png",
+    "portraitSha256": "0558281028306808ef8365aed6ce02f91bce9f5606a9f0457b573864fcd80257",
+    "silhouette": "Two coral fans crown the plated mask. Seven blue lights pulse on its breast. Both webbed hands stay closed as the drifting line curls over the shoulder and the water turns forward.",
+    "rear": "Layered fins flank a ridged spine. Kelp strips drift behind the raised knee. High above them, fifteen translucent currents spread away from the glass knot.",
+    "views": {
+      "study": "9a56e66fd746416532941f85326e0dbea2a0b2892e7674f590e89a3ad5a59130",
+      "side": "6d8110127d304e60d22d8ca393a80fa654c19bd7643d0fd7e407bae064b2dbcc",
+      "rear": "c97a1414a83c3b0fd27e10a7eaef48130c61e466a73a8652a95416a67a0a63ed",
+      "combat": "aa0fef7e3b4b8f9cb98d5661173501c45dc750f106d9c7d57fd3da39d5444fab"
+    },
+    "sheetSha256": "63ae9f2ce83eeade0951199a57f5104f0e9b1f7c41a78c9ef0e592844e4e933a"
+  },
+  "bestiary/reefwife_karra": {
+    "sha256": "64d6e18717357300205660d4e7188c3abb08935b1d96316b1fa9bd55b49d15ab",
+    "portrait": "assets/bestiary/forms/veil-coast/reefwife-karra-v1.png",
+    "portraitSha256": "f4d281ea0156360a8267a4430fc1b99798c05c2aabe18b578a8240cceab93adc",
+    "silhouette": "Four bowed rows of living lights wrap from the breastplate around the shoulders. The long elbows spread into fins above a broad stance on webbed toes.",
+    "rear": "Coral branches frame a crested head. The blue lights continue along the sides of a raised spine and return along the skirt above the heels.",
+    "views": {
+      "study": "61b3253db6199c08391929137552c6ea227429b7007438b858e1bfd22474ba67",
+      "side": "69a78074b68c535f6a651944f2c77365776a202a8422206ea44530d621af50d9",
+      "rear": "513f1f92d349fd5157af6d5badb490275bfa38b65b7e57573a99ec87d84bbf6d",
+      "combat": "74c31508de7e8c80d87a9464a4f325ad9e10872d9b48de3467f8b1a29f88083f"
+    },
+    "sheetSha256": "1c3de490d69f737d028f90d422e1653ae4134f5c12174a6423d39ac02086b8e7"
+  },
+  "bestiary/coral_reeve": {
+    "sha256": "5c556479ee0c78e3d320b0f4234957433cdcc63bfa4fbe24294711028ea71cc9",
+    "portrait": "assets/bestiary/forms/veil-coast/coral-reeve-v1.png",
+    "portraitSha256": "8c6f0642d1bf851a16ce1a8c91971981b2ba2049789c567dc5b2055196685f59",
+    "silhouette": "A blue amphibious magistrate sits between thorned coral lancets. Twenty-eight valve petals open in clockwise order. The dissenting shell remains shut. Nine roots curl around the caged pearl whose core carries the verdict.",
+    "rear": "Eleven spines rise across the curved apse and join four ranked arches, branching side buttresses and dangling shell weights. Underneath the seat, eight independently articulated rootlets support the sloping ring of mouths.",
+    "views": {
+      "study": "cda26249de5c829e50a806c89429266473893371524b03854e0839122bebfda6",
+      "side": "096e351447529e4e05adeb3fe285466463a521080a7887de336ff39f859ad015",
+      "rear": "6df23a40998278075dc843e8b8d9cf4c4dc05c4bd250915757016f86a632167f",
+      "combat": "252da059cf1a18a18dc052b4721af4784918cb10ce627c9d3064d2837ca8ac73"
+    },
+    "sheetSha256": "a339b48f51cc6dae0e85902a19927869f4fae5a6e1e933c05fed56b4ce3c1220"
   }
 }

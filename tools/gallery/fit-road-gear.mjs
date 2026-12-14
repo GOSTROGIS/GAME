@@ -52,6 +52,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Use the central brow mount instead of a thin spur of coral.
+  lantern_gilled_raider:{Head:[-.0286,.1341,.380]},
   // Clear all four clay seals as the mirror folds against the cowl.
   sealed_mirror_bearer:{Head:[0,.5,.27]},
   // Mount above the helmet rim so both wax eye seals remain visible.

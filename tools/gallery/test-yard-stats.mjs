@@ -234,6 +234,21 @@ test('the salt road has five gear sets and a glass-bearing golem',()=>{
   assert.deepEqual(disciplines('antlered_cairn'),['melee']);
 });
 
+test('Karra and the coastal patrol outfit independently of the Netling and Reeve',()=>{
+  const crew=['latitude_abductor','lantern_gilled_raider','undertow_harpooner','reefwife_karra'];
+  checkOpponentPresets(crew);
+  const net='moonless_netling',reef='coral_reeve';
+  for(const id of [...crew,net,reef]){
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].region,id==='latitude_abductor'?'Salt Waste Frontier':'Veil Coast Frontier');
+    assert.equal(hasBeastVariants('bestiary/'+id),!crew.includes(id));
+  }
+  assert.equal(battleStats(net).anatomy.form,'amphibian');
+  assert.deepEqual(disciplines(net),['melee']);
+  assert.equal(battleStats(reef).anatomy.form,'relic');
+  assert.deepEqual(disciplines(reef),['melee','magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

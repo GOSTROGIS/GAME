@@ -106,6 +106,8 @@ try {
         crypt_assembler:['Ivory','Bone letter','Socket','Ossuary fire'],
         the_borrowed_saint:['Hollow socket','Flecks of brass','Missing names','Mourning cord','Candlelight'],
         saint_of_closed_mirrors:['Smoked glass','White glint','Tarnished mounts','Dark backing','Lost horizon'],
+        moonless_netling:['Shadow knot','Blue chest light','Fish glass','Pupil','Flax'],
+        coral_reeve:['Dissenter','Verdict','Ocean glass','Conch','Throat'],
         brackish_mimic:['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
         ash_tenant:['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
         cairn_maggot:['Coal vein','Quartz','Beak','Crevice'],

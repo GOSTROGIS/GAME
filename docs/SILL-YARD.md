@@ -1592,6 +1592,56 @@ To keep its pilgrims from meeting themselves on the road, the Saint drew every m
 
 Three shutters show the lost horizon. Cross the line of blue glass before the light comes through. Contact falls on frame 54 at 24 fps.
 
+## The toll at low water
+
+### Latitude Abductor
+
+[Strike](animation/latitude-abductor.gif) · [Four views](../site/model-catalog/views/bestiary-latitude_abductor.webp) · [Face study](latitude-abductor-face.jpg)
+
+The road ran out at the fourth line. The Abductor took the first three away and packed them into a mirror. When the porter opened it by the sea, all the roads led straight into the surf.
+
+Follow the surveying lines. Cross the last one as the bronze mirror moves forward. The three lines strike on frames 29, 48 and 67 at 24 fps.
+
+### Moonless Netling
+
+[Strike](animation/moonless-netling.gif) · [Four views](../site/model-catalog/views/bestiary-moonless_netling.webp) · [Face study](moonless-netling-face.jpg)
+
+On the ebb the Netling caught three roads in a single cast. It pulled until the knots cut into its hands. The one traveller clinging to the mesh had been under the salt since the abbey bell rang.
+
+Watch the blue knot between its hands. Sidestep when the front row of knots rises. Contact falls on frame 49 at 24 fps.
+
+### Lantern-Gilled Raider
+
+[Strike](animation/lantern-gilled-raider.gif) · [Four views](../site/model-catalog/views/bestiary-lantern_gilled_raider.webp) · [Face study](lantern-gilled-raider-face.jpg)
+
+The Raider read the stranger’s face by gill light. One cheek was scored with the same narrow lines that cut the road. A single flash called the Harpooner from the reef.
+
+The gills open in a blue ripple. Slip under the high hand before the breaker curls. Contact falls on frame 39 at 24 fps.
+
+### Undertow Harpooner
+
+[Strike](animation/undertow-harpooner.gif) · [Four views](../site/model-catalog/views/bestiary-undertow_harpooner.webp) · [Face study](undertow-harpooner-face.jpg)
+
+When the Harpooner touched the last line it drew taut along the seabed. He felt a double knock. At the third he let go and swam for Karra’s berth, trailing a thread of green fire.
+
+Follow the glass knot. Leave its path as the blue current turns forward. Contact falls on frame 50 at 24 fps.
+
+### Reefwife Karra
+
+[Strike](animation/reefwife-karra.gif) · [Four views](../site/model-catalog/views/bestiary-reefwife_karra.webp) · [Face study](reefwife-karra-face.jpg)
+
+Karra knew the warning. She had taught it to the keeper of the abbey crypt when the road still ran above the tide. She sent the stranger home on the back of the Netling and went to settle his debt.
+
+Karra fans the coral on her elbows. Pass either shoulder before her webbed fingers close. Contact falls on frame 54 at 24 fps.
+
+### Coral Reeve
+
+[Strike](animation/coral-reeve.gif) · [Four views](../site/model-catalog/views/bestiary-coral_reeve.webp) · [Face study](coral-reeve-face.jpg)
+
+The Reeve kept a separate mouth for every unpaid toll. When Karra rang the brass tag against its crown, the mouths answered in the voices of the missing regiment. She recognised the man who had cast the bell.
+
+The reef votes clockwise. Move off the glowing mark when the last red mouth opens. Contact falls on frame 68 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

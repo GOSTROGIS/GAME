@@ -1423,3 +1423,14 @@ Fit five wardrobes with `check-road-gear.mjs` and inspect the Saint’s salt cru
 * [The Caravan of One](../../../docs/animation/caravan-of-one.gif) · `caravanofone.py` · Contact falls on frame 49 at 24 fps.
 * [Eastward Witness](../../../docs/animation/eastward-witness.gif) · `eastward_witness.py` · Contact falls on frame 54 at 24 fps.
 * [Saint of Closed Mirrors](../../../docs/animation/saint-of-closed-mirrors.gif) · `saintofclosedmirrors.py` · Contact falls on frame 54 at 24 fps.
+
+### The toll at low water
+
+Fit four wardrobes with `check-road-gear.mjs`. On the Reeve and Netling, run `check-beast-variants.mjs` with WebGL and verify the colours of the exposed organs in each region.
+
+* [Latitude Abductor](../../../docs/animation/latitude-abductor.gif) · `latitudeabductor.py` · The three lines strike on frames 29, 48 and 67 at 24 fps.
+* [Moonless Netling](../../../docs/animation/moonless-netling.gif) · `moonlessnetling.py` · Contact falls on frame 49 at 24 fps.
+* [Lantern-Gilled Raider](../../../docs/animation/lantern-gilled-raider.gif) · `lanterngilledraider.py` · Contact falls on frame 39 at 24 fps.
+* [Undertow Harpooner](../../../docs/animation/undertow-harpooner.gif) · `undertowharpooner.py` · Contact falls on frame 50 at 24 fps.
+* [Reefwife Karra](../../../docs/animation/reefwife-karra.gif) · `reefwifekarra.py` · Contact falls on frame 54 at 24 fps.
+* [Coral Reeve](../../../docs/animation/coral-reeve.gif) · `coral_reeve.py` · Contact falls on frame 68 at 24 fps.

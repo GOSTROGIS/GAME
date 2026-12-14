@@ -46,6 +46,12 @@ function bind(model,yaw,form,id){
       (form==='moth'&&/^fan-?10$/.test(n))))part='wing';
     else if(claws.has(form)&&/^(hingearm|fararm|pincer|(palp|arm|palm)-?1)$/.test(n))part='claw';
     else if(casters.has(form)&&/^(arm|arm[01]0|(arm|shoulder)-?1)$/.test(n))part='arm';
+    else if(id==='coral_reeve'&&/^polyp[0-7]$/.test(n)){
+      part='polyp';
+      band=Number(n.at(-1));
+    }
+    else if(id==='coral_reeve'&&n==='lamp')part='focus';
+    else if(id==='moonless_netling'&&n==='net3')part='web';
     else if(id==='the_borrowed_saint'&&/^arm-?[1-4]$/.test(n)){
       part='votive';
       band=Number(n.at(-1));
@@ -141,6 +147,13 @@ function motion(name,body,t,{part,side:s,band}){
     case 'arm':return [-reach,s*turn,s*spread*.65];
     // A downbeat for the choir, a tipping balance in the crypt,
     // then the Saint lifts the eight burial tags in pairs.
+    case 'web':return name==='Guard'?[0,3*breath,0]:[0,0,0];
+    case 'polyp':{
+      if(name!=='Sigil')return [0,0,0];
+      // Draw each pair into the central sphere before the pulse.
+      const peak=(7+band)/24;
+      return [0,0,(band%2?-1:1)*11*wave(t,peak-.20,peak,peak+.20)];
+    }
     case 'baton':return [name==='Sigil'?28*wave(t,.18,.5,.72):0,0,0];
     case 'balance':return [0,0,name==='Sigil'?14*wave(t,.24,.5,.8):0];
     case 'votive':{

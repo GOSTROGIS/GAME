@@ -211,6 +211,8 @@ const warningMaterials = {
   'Aged brass': ['Ivory','Bone letter','Socket','Ossuary fire'],
   'Ossuary ivory': ['Hollow socket','Flecks of brass','Missing names','Mourning cord','Candlelight'],
   'Salt crust': ['Smoked glass','White glint','Tarnished mounts','Dark backing','Lost horizon'],
+  'Tide skin': ['Shadow knot','Blue chest light','Fish glass','Pupil','Flax'],
+  'Red reef': ['Dissenter','Verdict','Ocean glass','Conch','Throat'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],

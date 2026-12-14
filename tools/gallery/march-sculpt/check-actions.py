@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "coral_reeve": (118, 52, 116, 34, 124, 96),
+    "reefwife_karra": (112, 52, 100, 30, 118, 88),
+    "undertow_harpooner": (116, 48, 94, 26, 112, 76),
+    "lantern_gilled_raider": (96, 34, 78, 25, 97, 81),
+    "moonless_netling": (132, 54, 97, 28, 114, 91),
+    "latitude_abductor": (129, 48, 103, 36, 118, 112),
     "saint_of_closed_mirrors": (126, 68, 100, 32, 124, 96),
     "eastward_witness": (116, 48, 100, 28, 118, 88),
     "caravan_of_one": (132, 54, 97, 28, 114, 91),
@@ -503,6 +509,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "coral_reeve",
+    "reefwife_karra",
+    "lantern_gilled_raider",
+    "moonless_netling",
+    "latitude_abductor",
     "saint_of_closed_mirrors",
     "eastward_witness",
     "caravan_of_one",
@@ -948,6 +959,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "undertow_harpooner",
     "the_borrowed_saint",
     "bog_charm_tender",
     "maw_behind_mercy",
@@ -1328,6 +1340,7 @@ def sample(frame):
             "maw_behind_mercy",
             "the_borrowed_saint",
             "bog_charm_tender",
+            "undertow_harpooner",
             "foghorn_wailer",
             "mildew_lantern",
             "bell_dust_bat",
@@ -1703,6 +1716,189 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "coral_reeve":
+
+        def vote(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert "Valve.7.0" not in first
+        for j in range(7):
+            base = np.linalg.inv(vote(f"Polyp.{j}"))
+            for i in range(4):
+                petal = base @ vote(f"Valve.{j}.{i}")
+                assert np.ptp(petal[:, :3, 3], axis=0).max() < 0.0001
+                if name == "Attack":
+                    diff = np.linalg.norm(
+                        petal[:, :3, :3] - petal[0, :3, :3], axis=(1, 2)
+                    )
+                    assert np.max(diff) > 1.046
+                    assert 7 + 5 * j <= np.flatnonzero(diff > 0.634)[0] <= 10 + 5 * j
+        feet = np.array([vote(f"Foot.{i}") for i in range(8)])
+        if name == "Move":
+            assert np.min(np.ptp(feet[:, :, 2, 3], axis=1)) > 0.092
+            assert np.min((feet[:, :, 2, 3] < 0.061).sum(axis=0)) >= 4
+        if name == "Attack":
+            assert abs(feet - feet[:, 0:1]).max() < 0.0001
+            bolt = vote("Verdict")[:, :3, 3]
+            assert np.argmin(bolt[:, 1]) == 68
+            assert np.linalg.norm(bolt[68] - [0, -2.376, 1.091]) < 0.001
+
+    if actor == "reefwife_karra":
+        assert {"Heart", "Head", "Jaw"} <= moving
+
+        def reef_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            for n in [
+                f"Reef.{s}",
+                f"Fin.{s}",
+                f"Train.{s}",
+                f"Palm.{s}",
+                *[f"Finger.{s}.{j}" for j in range(5)],
+            ]:
+                assert n in moving
+                local = np.linalg.inv(
+                    reef_track(rig.data.bones[n].parent.name)
+                ) @ reef_track(n)
+                assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            fore = reef_track(f"Forearm.{s}")
+            hand = reef_track(f"Hand.{s}")
+            grip = (np.linalg.inv(fore) @ hand)[:, :3, 3]
+            assert abs(grip - grip[0]).max() < 0.0001
+            if name == "Attack":
+                foot = reef_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+                tip = (reef_track(f"Finger.{s}.2") @ np.array([0, 0.266, 0, 1]))[:, :3]
+                assert (
+                    tip[:, 1].argmin() == 54
+                    and tip[54, 1] < -1.22
+                    and 0.17 < s * tip[54, 0] < 0.31
+                )
+    if actor == "undertow_harpooner":
+
+        def tide_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Head",
+            "Bar",
+            "Lure",
+            "Shell",
+            "Keel",
+            "Knot.1",
+            "Knot.-1",
+            "Reef.1",
+            "Reef.-1",
+        } <= moving
+
+        def tide_lock(parent, child):
+            local = np.linalg.inv(tide_track(parent)) @ tide_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4, (name, parent, child)
+
+        for s in [-1, 1]:
+            tide_lock(f"Forearm.{s}", f"Hand.{s}")
+            tide_lock("Bar", f"Hand.{s}")
+            tide_lock("Bar", f"Knot.{s}")
+            tide_lock("Head", f"Reef.{s}")
+            tide_lock("Chest", f"Fin.{s}")
+            tide_lock(f"Shin.{s}", f"Foot.{s}")
+        for j in range(5):
+            tide_lock("Bar" if j == 0 else f"Current.{j-1}", f"Current.{j}")
+        tide_lock("Current.3", "Lure")
+        if name == "Attack":
+            tongue = tide_track("Current.3")[:, :3, 3]
+            assert tongue[:, 1].argmin() == 50 and abs(tongue[50, 0]) < 0.018
+            assert tongue[50, 1] < -2.162 and 1.66 < tongue[50, 2] < 1.689
+            assert tongue[31, 2] > 2.223
+
+    if actor == "lantern_gilled_raider":
+
+        def reef_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Jaw", "Sail", "Mantle.1", "Hand.1", "Ray.1.2", "Tip.-1.3"} <= moving
+        for s in (-1, 1):
+            for parent, child in [
+                (f"Forearm.{s}", f"Hand.{s}"),
+                ("Head", "Jaw"),
+                (f"Ray.{s}.2", f"Tip.{s}.2"),
+            ]:
+                local = np.linalg.inv(reef_track(parent)) @ reef_track(child)
+                assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            if name != "Move":
+                assert np.ptp(reef_track(f"Foot.{s}")[:, :3, 3], axis=0).max() < 0.0001
+            for i in range(5):
+                rib = np.linalg.inv(reef_track("Chest")) @ reef_track(f"Gill.{s}.{i}")
+                assert np.ptp(rib[:, :3, :3], axis=0).max() > 0.11
+        if name == "Attack":
+            foam = (np.linalg.inv(reef_track("Hand.1")) @ reef_track("Tide.1"))[
+                :, :3, 3
+            ]
+            assert np.linalg.norm(foam[39] - foam[0]) > 0.053
+            palm = reef_track("Hand.1")[39, :3, 3]
+            assert abs(palm[0]) < 0.04 and palm[1] < -1.24 and 1.04 < palm[2] < 1.1
+    if actor == "moonless_netling":
+        assert {
+            "Chest",
+            "Jaw",
+            "Tail",
+            "Lantern",
+            "Gill.1",
+            "Gill.-1",
+            "Kelp.1",
+            "Kelp.-1",
+            *(f"Net.{j}" for j in range(28)),
+        } <= moving
+
+        def tide_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            knot = tide_track("Net.0" if s < 0 else "Net.6")
+            grip = np.linalg.inv(tide_track(f"Hand.{s}")) @ knot
+            assert np.ptp(grip[:, :3, 3], axis=0).max() < 0.0001
+            forearm = np.linalg.inv(tide_track(f"Forearm.{s}")) @ tide_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = tide_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.144 and np.ptp(foot[:, 1, 3]) > 0.369
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        web = np.stack([tide_track(f"Net.{j}")[:, :3, 3] for j in range(28)]).reshape(
+            4, 7, -1, 3
+        )
+        assert np.diff(web[:, :, :, 0], axis=1).min() > 0.021
+        if name == "Attack":
+            tip = web[-1, :, :, 1].min(axis=0)
+            assert tip.argmin() == 49 and 3.244 < -tip[49] < 3.246
+
+    if actor == "latitude_abductor":
+
+        def latitude(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            grip = np.linalg.inv(latitude("Mirror")) @ latitude(f"Hand.{s}")
+            assert np.ptp(grip, axis=0).max() < 0.0001
+        if name == "Move":
+            left, right = [latitude(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.128
+            assert np.ptp(left[:, 1, 3]) > 0.362 and np.ptp(right[:, 1, 3]) > 0.362
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(latitude(f"Foot.{s}"), axis=0).max() < 0.0001
+            for band in ("Head", "Cape", "Chest", "Pleats"):
+                assert np.ptp(latitude(band)[:, 0, 3]) > 0.41
+            for band, frame, x in [
+                ("Head", 29, -0.408),
+                ("Cape", 48, 0.402),
+                ("Mirror", 67, -0.035),
+            ]:
+                assert abs(latitude(band)[frame, 0, 3] - x) < 0.001
+
     if actor == "saint_of_closed_mirrors":
         assert {
             "Head",
