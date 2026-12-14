@@ -1,0 +1,20 @@
+{
+  "sha256": "7f4b673f24b5ec16e4a549a95074e155b794482e2eec6c66a117cd6a0e4a909b",
+  "joint": "Pincer1",
+  "bones": 48,
+  "meshes": 9,
+  "animationClips": 6,
+  "sampledVertices": 39415,
+  "movedVertices": 374,
+  "peakTravelInModelDiagonals": 0.022105230875673173,
+  "changedPixels": 104,
+  "modelPixels": 5723,
+  "stats": {
+    "Attack": 6470,
+    "Hit": 6226,
+    "Idle": 5136,
+    "Move": 6179,
+    "Victory": 6447,
+    "Yield": 6643
+  }
+}
