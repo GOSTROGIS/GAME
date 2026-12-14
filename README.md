@@ -45,6 +45,16 @@ Open [the local Yard](http://127.0.0.1:4174/GAME/fight/) or [the local gallery](
 
 For documentation changes, run `node tools/assets/check-readmes.mjs` from the repository root. It checks local Markdown links against tracked paths, workspace scripts against `package.json`, and linked fighters and dungeons against the game registries. The Pages build runs this check before publishing.
 
+### Coordinate parallel actor reviews
+
+Give each artist a separate draft directory. Use one integrator for the shared manifests, combat profiles, catalog and release notes. Share the immutable actor ID, source art path and rig names early so equipment and creature coats can be fitted while the final views render.
+
+On a four-core host running software WebGL, queue the [playback checks](tools/gallery/march-sculpt/check-playback.mjs) and [coat checks](tools/gallery/check-beast-variants.mjs) together. Start with two browser jobs total, with the earliest release first. Leave CPU time for the live fight. If its frames stall, reduce simultaneous Blender renders before rerunning the browser checks.
+
+- **Joint checks** should move visible parts independently. A head that carries the entire model cannot prove local motion. On a floating relic, try its sliding carriage and one hinged arc.
+- **Contact checks** should measure the exported pose against the damage frame, including floor clearance during defeat and the full weapon or casting reach. Verify every animation again after changing a rig.
+- **Release checks** should use the same GLB hash for the playback receipts, final views and archive. Stage the new previews before running the README check. Record the deployed duel, starting and ending HP and any browser errors alongside the tested revision.
+
 ## Run the Hearthmere prototype
 
 
