@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['arthur_pennel', {
+    house: 'drowned_pilots',
+    alt: "Arthur Pennel braces a seven-ringed brass horn at the quay. His red watch cap and torn yellow cape catch the light of the harbour lamps.",
+  }],
+  ['minda_lap', {
+    house: 'rime_watch',
+    alt: "Ice pearls and tusk guards catch the glow of the beacon Minda Lap carries up the steps. A second pair of boots hangs from her left hand.",
+  }],
+  ['berm_collet', {
+    house: 'white_wells',
+    alt: "Berm Collet balances his long forked rod beside a salt well. A bandage binds his missing thumb and cedar splints fill his satchel.",
+  }],
+  ['willow_quay', {
+    house: 'tide_mothers',
+    alt: "Willow Quay holds a whalebone comb in the sea spray. Her hair floats up into a ladder of knotted kelp above her head.",
+  }],
+  ['polly_ven', {
+    house: 'brine_caravan',
+    alt: "Polly Ven holds a great brass tuning fork above her turban. A cobalt sash streams across the salt below her compass.",
+  }],
+  ['elsa_mink', {
+    house: 'glass_witnesses',
+    alt: "Elsa Mink raises two fingers before a gallery of mirrors. Tiny polished squares hang from her mouth and encircle both wrists.",
+  }],
   ['linny_ternock', {
     house: 'brass_ward',
     alt: "Linny Ternock holds an empty sleeve beside a copper thread spool. Seven carved chalk fingers hang across her apron beneath her mismatched lenses.",

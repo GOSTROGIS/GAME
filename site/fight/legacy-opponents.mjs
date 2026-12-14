@@ -788,6 +788,42 @@ export const legacyProfiles={
     move:[63,2.463,0,2.278,'The mouths open in chorus. Circle toward the high crozier as the blue censer swings out.',{radius:0.706,engage:1.757,centers:[[0.014,1.757]]}],
     recovery:1.799
   },
+  arthur_pennel:{
+    group:'register',catalog:'register',register:'drowned_pilots',name:'Arthur Pennel',region:'Gloamharbor',
+    opponentTraining:{vigor:1,endurance:3,strength:2,dexterity:2,resolve:2},
+    move:[49,2.81,0,1.651,'The first mate takes one breath. Step off the line of the bell before the call reaches you.',.817],
+    recovery:1.25
+  },
+  minda_lap:{
+    group:'register',catalog:'register',register:'rime_watch',name:'Minda Lap',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:3,endurance:2,strength:1,resolve:2,focus:2},
+    move:[49,2.204,0,2.124,'Her light rises as the boots swing out. Leave the beam before she turns it inland.',.58],
+    recovery:1.23
+  },
+  berm_collet:{
+    group:'register',catalog:'register',register:'white_wells',name:'Berm Collet',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:3,focus:4},
+    move:[45,2.438,0,2.188,'When he sights along the rod, step off the line.',{radius:0.341,engage:2.097}],
+    recovery:1.24
+  },
+  willow_quay:{
+    group:'register',catalog:'register',register:'tide_mothers',name:'Willow Quay',region:'Veil Coast',
+    opponentTraining:{vigor:1,endurance:2,dexterity:4,resolve:1,focus:2},
+    move:[50,1.529,0,2.393,'Watch the comb pull the wake forward.',.411],
+    recovery:1.23
+  },
+  polly_ven:{
+    group:'register',catalog:'register',register:'brine_caravan',name:'Polly Ven',region:'Salt Waste',
+    opponentTraining:{endurance:2,dexterity:2,resolve:3,focus:3},
+    move:[48,2.63,0,2.031,'Polly takes a breath and lifts her chin. Step across the bright note before it rings.',.53],
+    recovery:1.16
+  },
+  elsa_mink:{
+    group:'register',catalog:'register',register:'glass_witnesses',name:'Elsa Mink',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:2,strength:1,dexterity:1,resolve:4,focus:2},
+    move:[63,1.834,0,2.117,'Look for her thumb to lock over the last finger and slip past the open palm.',{radius:0.643,engage:1.191,centers:[[-0.189,1.191]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

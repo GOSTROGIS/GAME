@@ -1952,3 +1952,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#s
 * [Cyr Malvek](../../../docs/animation/cyr-malvek.gif) · `cyr.py` · Contact falls on frame 50 at 24 fps.
 * [Vira Axil](../../../docs/animation/vira-axil.gif) · `vira.py` · Contact falls on frame 48 at 24 fps.
 * [Iven Coil](../../../docs/animation/iven-coil.gif) · `ivencoil.py` · Contact falls on frame 63 at 24 fps.
+
+### Six ways to find the shore
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#six-ways-to-find-the-shore). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Arthur Pennel](../../../docs/animation/arthur-pennel.gif) · `arthur.py` · Contact falls on frame 49 at 24 fps.
+* [Minda Lap](../../../docs/animation/minda-lap.gif) · `minda.py` · Contact falls on frame 49 at 24 fps.
+* [Berm Collet](../../../docs/animation/berm-collet.gif) · `berm.py` · Contact falls on frame 45 at 24 fps.
+* [Willow Quay](../../../docs/animation/willow-quay.gif) · `willow.py` · Contact falls on frame 50 at 24 fps.
+* [Polly Ven](../../../docs/animation/polly-ven.gif) · `polly.py` · Contact falls on frame 48 at 24 fps.
+* [Elsa Mink](../../../docs/animation/elsa-mink.gif) · `elsa.py` · Contact falls on frame 63 at 24 fps.

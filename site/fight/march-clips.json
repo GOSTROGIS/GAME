@@ -6885,6 +6885,17 @@
       "Yield": 79
     }
   },
+  "8227cec555ca888cdb7378957306a6f3a1a5a411c19fc018a057f097deb5484d": {
+    "key": "register/arthur_pennel",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07": {
     "key": "register/avar_smoke",
     "frames": {
@@ -6949,6 +6960,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 90
+    }
+  },
+  "30c946c77f1ac7ba7ff0d206f3a703e1a0a30eefdfbe4a3cb043112648530c9f": {
+    "key": "register/berm_collet",
+    "frames": {
+      "Idle": 118,
+      "Move": 51,
+      "Attack": 86,
+      "Hit": 26,
+      "Victory": 101,
+      "Yield": 89
     }
   },
   "1c1e8c078a4af58b13df6e9a4593eb18f152577eaf1dca7d787e8b9b4fa82927": {
@@ -7092,6 +7114,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 56
+    }
+  },
+  "d3a3dac0ef6a0f9cd128d8130730313f14cafbf504f5dc4721e673ca2757e1f9": {
+    "key": "register/elsa_mink",
+    "frames": {
+      "Idle": 131,
+      "Move": 42,
+      "Attack": 109,
+      "Hit": 33,
+      "Victory": 172,
+      "Yield": 92
     }
   },
   "cfdaf1bb731373453824ef6525bbf920da7be4a8abce1a4a20b49d6883f754ed": {
@@ -7468,6 +7501,17 @@
       "Yield": 76
     }
   },
+  "8fb583378f9ed05af82becc8b73bbe84d98f537d7ba2183b92573d87a2d71f4a": {
+    "key": "register/minda_lap",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "14bfe9a43e05d2d72578cb669b880816bf91b8d75c46e6a8c3bc62e13c400e0c": {
     "key": "register/mirla_seton",
     "frames": {
@@ -7587,6 +7631,17 @@
       "Hit": 24,
       "Victory": 93,
       "Yield": 83
+    }
+  },
+  "470b2fb5a1176d1d2af9790e011c12098e38349b9fd9269b398adcf54fd09751": {
+    "key": "register/polly_ven",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe": {
@@ -7862,6 +7917,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "c51045e6459ec2173450f8161611fcdd88ab8f2bc803bc0e96c379420476a607": {
+    "key": "register/willow_quay",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4": {

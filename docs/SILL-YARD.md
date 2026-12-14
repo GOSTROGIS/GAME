@@ -3618,6 +3618,56 @@ At the wedding Iven spoke the miner’s last words into the bride’s ear. She l
 
 The mouths open in chorus. Circle toward the high crozier as the blue censer swings out. Contact falls on frame 63 at 24 fps.
 
+## Six ways to find the shore
+
+### Arthur Pennel
+
+[Strike](animation/arthur-pennel.gif) · [Four views](../site/model-catalog/views/register-arthur_pennel.webp) · [Face study](arthur-pennel-face.jpg)
+
+Arthur blew the return call and seven women turned to face him. His wife had taught him a second call for fog. He lowered the horn and kept the second call for himself.
+
+The first mate takes one breath. Step off the line of the bell before the call reaches you. Contact falls on frame 49 at 24 fps.
+
+### Minda Lap
+
+[Strike](animation/minda-lap.gif) · [Four views](../site/model-catalog/views/register-minda_lap.webp) · [Face study](minda-lap-face.jpg)
+
+Minda sets Harlowe’s boots at the foot of the watchtower. In the morning the left heel has worn through again. She takes the long way to the cobbler so the tower cannot follow.
+
+Her light rises as the boots swing out. Leave the beam before she turns it inland. Contact falls on frame 49 at 24 fps.
+
+### Berm Collet
+
+[Strike](animation/berm-collet.gif) · [Four views](../site/model-catalog/views/register-berm_collet.webp) · [Face study](berm-collet-face.jpg)
+
+Each market day Berm shaves a hair from the measuring rod. His customers boast that their wells have never been deeper. He saves the shavings in a jar under the bench.
+
+When he sights along the rod, step off the line. Contact falls on frame 45 at 24 fps.
+
+### Willow Quay
+
+[Strike](animation/willow-quay.gif) · [Four views](../site/model-catalog/views/register-willow_quay.webp) · [Face study](willow-quay-face.jpg)
+
+Willow tied a rung for each strand of kelp she cut loose. When the tide came in the ladder drew taut, and something below began to climb.
+
+Watch the comb pull the wake forward. Contact falls on frame 50 at 24 fps.
+
+### Polly Ven
+
+[Strike](animation/polly-ven.gif) · [Four views](../site/model-catalog/views/register-polly_ven.webp) · [Face study](polly-ven-face.jpg)
+
+The compass needle holds steady while Polly sings. Ask her about home and it tilts up through the roof of the wagon, pointing straight at a star she refuses to name.
+
+Polly takes a breath and lifts her chin. Step across the bright note before it rings. Contact falls on frame 48 at 24 fps.
+
+### Elsa Mink
+
+[Strike](animation/elsa-mink.gif) · [Four views](../site/model-catalog/views/register-elsa_mink.webp) · [Face study](elsa-mink-face.jpg)
+
+Three witnesses saw the prisoner raise a clenched fist. Elsa gave each a different confession. When the prisoner opened his hand, the room fell silent.
+
+Look for her thumb to lock over the last finger and slip past the open palm. Contact falls on frame 63 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

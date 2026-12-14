@@ -6998,5 +6998,89 @@
       "combat": "5c5939936bf211364e9d16d50e6e50e08df645ad1e2e312767c9f1f20acedc04"
     },
     "sheetSha256": "fba3db74ab22fd6832aff3f8e94ea419564b5a2a7b5c05e9c3d6748b3bb0eb20"
+  },
+  "register/arthur_pennel": {
+    "sha256": "8227cec555ca888cdb7378957306a6f3a1a5a411c19fc018a057f097deb5484d",
+    "portrait": "site/factions/drowned_pilots/arthur_pennel.png",
+    "portraitSha256": "96057985b889f9c63b226e097991bc640799a2bfca8cb635c1821b0149c0908d",
+    "silhouette": "Both hands brace the seven-ringed signal horn at the mouth. The bell swings up over the rope belt as the long note breaks.",
+    "rear": "A ragged oilskin cape rises behind the knitted watch cap and the salt-streaked whiskers. Twin hanging panels peel apart on the call.",
+    "views": {
+      "study": "4d2120cf5b8d9fb03031ccd02432142a339ea6b31c6722e51b92e63fdc8d2348",
+      "side": "e6747dcebe7e15edfdbff815d694837260374f154421fc110a5cdeab14972551",
+      "rear": "42a1dbcfa2dc45f5ca13f761507c31a13a418e6dd945d192775f12c29192b404",
+      "combat": "b31d6e6f5629de3c49b3d8c67d153918a79db06a2a139e47cbc9bc4b0dab6ac3"
+    },
+    "sheetSha256": "7dd52c7e16b3b9572bcc476c279575aa66313c1849be593414c8781564db65c7"
+  },
+  "register/minda_lap": {
+    "sha256": "8fb583378f9ed05af82becc8b73bbe84d98f537d7ba2183b92573d87a2d71f4a",
+    "portrait": "site/factions/rime_watch/minda_lap.png",
+    "portraitSha256": "de00d30746c74b06dab2ef656a9f3553c20df96ad5791a5d81f1a59f612c9f3e",
+    "silhouette": "Pearl-studded mourning veil, paired ivory clasps and a warm-ribbed tower lantern. The keeper’s worn boots swing from the free hand.",
+    "rear": "Six trailing ribbons of crêpe catch on four wind joints. Pearl drops edge the shoulder mantle and the hems overlap in three salt-dark layers.",
+    "views": {
+      "study": "2120ee99df4bebbc3ddff4d3c622361b6bcc48daec7a7eacf82948d4e6cf5c68",
+      "side": "00e7a8099de141479e6bab6a425478182dd0ba282858a98e84a6f65e1df865ac",
+      "rear": "fd7679246aee226e64e4142d4b470acb9f2041d30549a46aad4d7b4ad484fdb6",
+      "combat": "75a94da352af596293f2a25f85bab1bb5e31e603fb9eb8ee6f1677472e84cfd0"
+    },
+    "sheetSha256": "090dac142041910216418addb5a0bb22d9a5f693f86ac42335b17d8601ae6067"
+  },
+  "register/berm_collet": {
+    "sha256": "30c946c77f1ac7ba7ff0d206f3a703e1a0a30eefdfbe4a3cb043112648530c9f",
+    "portrait": "site/factions/white_wells/berm_collet.png",
+    "portraitSha256": "0af1137bdf4ad07e8ddb47c8419f90c2974cb9275cdbff3e25c791e711461a48",
+    "silhouette": "The carver grips his cedar rod with one hand, his other hand missing a thumb. A woven conical hat sits above the braided beard and tally plates.",
+    "rear": "A worn strap crosses the back and pulls taut above the satchel. A fan of twenty-seven cedar splints ends at uneven heights.",
+    "views": {
+      "study": "2b85a4373d487f4d44716d865d8478ec9c7dcf441577785a3d1715f7d29e66fc",
+      "side": "513c5b51110e1405f08b10eab60b4905573f7d3878bd7de65003578af11cc7f4",
+      "rear": "65adedc5d472ed666861af40a429a8ce1f6ba143e8a56d1efa44d90319d19737",
+      "combat": "f8f5a4e564e0850cd9cbd61e683afcb6aaa0950e80c99e88643aaf52f8863043"
+    },
+    "sheetSha256": "67ed54a3f0fcd8726d3552fce7e57a0ebe77ae25a8c4aba2f4ae0f6fb149cb4f"
+  },
+  "register/willow_quay": {
+    "sha256": "c51045e6459ec2173450f8161611fcdd88ab8f2bc803bc0e96c379420476a607",
+    "portrait": "site/factions/tide_mothers/willow_quay.png",
+    "portraitSha256": "340cafc3a464402174bb407a1bad9ee1feba22da7458abec112976dff31922f9",
+    "silhouette": "Floating hair knots into the nine rungs of her ladder. The loose ends toss behind her as the comb pulls a bright wake forward.",
+    "rear": "The sea cloak tears into separate fronds at the shoulders. Kelp strings, overlapping scale caps and the return braid move independently.",
+    "views": {
+      "study": "519c11fff9a3c092fb8e7bcf4927b134b75d25fcf0665ef388d46a907f237385",
+      "side": "6a516e7ece13cd94d07116938ecc62134d4a2cd72972a7087d33a19af39c7796",
+      "rear": "83fa566cd6f92d89772efe0561d6b7c5dbd708eb247fc646ae0e3645bd001cab",
+      "combat": "2cf7c5463f876c068156eaa31fccf104914fd7ac2f3ddad8df5b1080c0dd9213"
+    },
+    "sheetSha256": "fb23a2a24b7f8cbeb594f88b623696a6dcba123b6daead449c7f3754157060cc"
+  },
+  "register/polly_ven": {
+    "sha256": "470b2fb5a1176d1d2af9790e011c12098e38349b9fd9269b398adcf54fd09751",
+    "portrait": "site/factions/brine_caravan/polly_ven.png",
+    "portraitSha256": "65668ca7c5d0f6f224f54549d22ed3e8ee70d99b750a40ef6eac814d8929f58e",
+    "silhouette": "Polly lifts the brass fork above her turban and sings the star out of the compass. Her lower jaw opens beneath an uneven smile as she reaches the high note.",
+    "rear": "Twelve small forks crown the scarf. Two lengths of indigo sash turn separately behind the scale coat and its frayed borders.",
+    "views": {
+      "study": "11e0b9cb8470e47695c9633e1bd5338ef43cafac3dfb73cb6b8692bc114446b1",
+      "side": "6a0cf403318e696ed6b511abd07e44e8a2b6b3a16f0d73011f3606731835e23f",
+      "rear": "59f8b72d4ecd356ae71fc16a89f7669d45129da5ac3d7af29d1714329d1247ac",
+      "combat": "7053f2b18a97f34e601df352c6520846dc473bd34b3c29d47ff16d10c7363f5b"
+    },
+    "sheetSha256": "9f878c752713ee4016832678732958a952172f8938a3c1e628937c63c5d8864e"
+  },
+  "register/elsa_mink": {
+    "sha256": "d3a3dac0ef6a0f9cd128d8130730313f14cafbf504f5dc4721e673ca2757e1f9",
+    "portrait": "site/factions/glass_witnesses/elsa_mink.png",
+    "portraitSha256": "93a84e712100226bc2691b395f8bbee739e6c4921dda30dfaed3ef2a15bdf6d3",
+    "silhouette": "Pale waved bob and a fine chain of plaques across the lips. Three rows of square mirrors at each wrist frame the sign. The same right fist elicits three different responses from her left hand.",
+    "rear": "Overlapping lamellar silver rows wrap around to meet the segmented sleeves. Double brocade panels separate at the heels and over the front greave. A faceted witness prism falls from a chain at the belt.",
+    "views": {
+      "study": "54f92a4b9952f567c3e91834f9e71b261a8ef6ad530959c370dad752fb1b9ad2",
+      "side": "ebac9dba737b55f04adaa9fdb975a7ef97dd60548b5da926b223d6d715684f71",
+      "rear": "edb3742e8bd84e99adad926b5453fe7a21c36d048498faf97db1939625d2e199",
+      "combat": "d0a797e37210634108c45b41d11678e57eb75678f175bc4a3f2f8dd9e9896bbb"
+    },
+    "sheetSha256": "483a4dbeac0da3933e0107e13f966784971e01af29b445302c2c869eceaf3b35"
   }
 }

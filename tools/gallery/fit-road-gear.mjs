@@ -58,6 +58,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  willow_quay:{Head:[.0003,.0095,.3281]},
   // The cap sits between two silk pins that move above the brim.
   // Center the brooch on the hairline, above the goggles.
   // Use the bronze base of the forehead ornament.

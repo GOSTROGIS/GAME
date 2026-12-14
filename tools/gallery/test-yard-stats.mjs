@@ -118,6 +118,18 @@ test('six fighters in the six trades across the mirror train distinct builds at 
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in six ways to find the shore train distinct builds at equal cost',()=>{
+  const witnesses={"arthur_pennel": "drowned_pilots", "minda_lap": "rime_watch", "berm_collet": "white_wells", "willow_quay": "tide_mothers", "polly_ven": "brine_caravan", "elsa_mink": "glass_witnesses"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];
