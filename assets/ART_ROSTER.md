@@ -91,3 +91,12 @@ Original portraits generated with OpenAI image generation from the project’s B
 - [Anka Mire](../site/factions/lock_brethren/anka_mire.png) — Anka raises a tuning fork over a gilt hymnal beside the lock. Black organ pipes frame her braided hair. SHA-256 `b005b8584df67693702d3517709b6c2638e0efa79aa6101d5885bd235704e953`.
 - [Belda Strake](../site/factions/penny_mourners/belda_strake.png) — Six pennies rise from Belda’s black veil as she counts a funeral procession on a brass abacus. SHA-256 `375e35e403ace78236c1e4e344060002f48119ad6e52ff4e924c92c75d3f976c`.
 - [Lida Parry](../site/factions/noon_exiles/lida_parry.png) — Lida carries a living shadow in a lantern under an eclipsed sun. Her amber eyes shine beneath the arch of a sundial. SHA-256 `824dc16dbcdb2fcbe461a76d390b76c7820d7c8b4acdadb8f6485452de216bcf`.
+
+## Three hands and a stolen pulse
+
+Original portraits generated with OpenAI image generation from the project’s Blender studies. The figures and their motion are authored separately in Blender. Preserve the following details in the painted register.
+
+- [Avice Quoin](../site/factions/brass_ward/avice_quoin.png) — Avice Quoin raises three brass stamp palms above a belt of green admission tickets. A metal grille hinges below her mismatched goggles. SHA-256 `6c946c998f54ae45387cc0cf04881b2f91b8275fa7a4fb33881290070873bfee`.
+- [Hesk Runnel](../site/factions/brass_ward/hesk_runnel.png) — Hesk Runnel holds a pressure dial between twin smoking stacks. A pincer hangs beside his bloodstained apron. SHA-256 `10ca08577cdf28ac323abb3c8421d1f3645fb8237ee0097ce105592dc084f503`.
+- [Vexen Orris](../site/factions/black_signal/vexen_orris.png) — Seven glowing pink mouths ring the neck of Vexen Orris beneath his glass jaw. A tuning comb mirrors their arc. SHA-256 `528908e8dda8267783b53f50c9af5df896580bd9256efeebe7a6179c8e46a0f7`.
+- [Sethra Flux](../site/factions/black_signal/sethra_flux.png) — Sethra Flux holds a beating heart in a pink vial. Two cyan bands circle her empty ribs beneath a horned steel mask. SHA-256 `5f0fcef95d5a809b089ffa0b19ab02332949ffd44f19d9af5354bed07f8a33b6`.

@@ -1,5 +1,21 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['avice_quoin', {
+    house: 'brass_ward',
+    alt: 'Avice Quoin raises three brass stamp palms above a belt of green admission tickets. A metal grille hinges below her mismatched goggles.',
+  }],
+  ['hesk_runnel', {
+    house: 'brass_ward',
+    alt: 'Hesk Runnel holds a pressure dial between twin smoking stacks. A pincer hangs beside his bloodstained apron.',
+  }],
+  ['vexen_orris', {
+    house: 'black_signal',
+    alt: 'Seven glowing pink mouths ring the neck of Vexen Orris beneath his glass jaw. A tuning comb mirrors their arc.',
+  }],
+  ['sethra_flux', {
+    house: 'black_signal',
+    alt: 'Sethra Flux holds a beating heart in a pink vial. Two cyan bands circle her empty ribs beneath a horned steel mask.',
+  }],
   ['dorcas_wrenlow', {
     house: 'fen_post',
     alt: 'Dorcas clutches sealed letters against a blackberry coat. Ink runs down her cheek under a crown of tiny post lamps.',
