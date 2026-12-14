@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "recess_hound": (132, 54, 97, 28, 114, 91),
+    "knotjaw": (119, 44, 94, 28, 106, 87),
+    "satchel_jack": (116, 48, 94, 26, 112, 76),
+    "pikeflower": (108, 54, 92, 32, 114, 86),
+    "yardling": (116, 48, 114, 28, 118, 88),
+    "sleet_tusker": (124, 36, 97, 31, 112, 79),
     "shuttleback": (132, 54, 97, 28, 114, 91),
     "silhouette_press": (123, 52, 97, 28, 115, 93),
     "gantry_elk": (116, 48, 114, 28, 118, 88),
@@ -539,6 +545,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "recess_hound",
+    "knotjaw",
+    "satchel_jack",
+    "pikeflower",
+    "yardling",
+    "sleet_tusker",
     "shuttleback",
     "silhouette_press",
     "gantry_elk",
@@ -1781,6 +1793,182 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "recess_hound":
+        assert {
+            "Jaw",
+            "Neck",
+            "Whistle",
+            "Ribbon",
+            "Tail",
+            "Ear.1",
+            "Ear.-1",
+            "Dial.1",
+            "Dial.-1",
+            *(f"Tail.{i}" for i in range(1, 5)),
+        } <= moving
+
+        def clock_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for e in (-1, 1):
+            for s in (-1, 1):
+                foot = clock_track(f"Paw.{e}.{s}")
+                if name == "Move":
+                    assert (
+                        np.ptp(foot[:, 2, 3]) > 0.118 and np.ptp(foot[:, 1, 3]) > 0.399
+                    )
+                if name == "Attack":
+                    assert abs(foot - foot[0]).max() < 0.0001
+            rel = np.linalg.inv(clock_track("Chest")) @ clock_track(f"Dial.{e}")
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Attack":
+                assert abs(rel[38] - rel[49]).max() > 0.547
+        for n in ("Ribbon", "Whistle"):
+            buckle = np.linalg.inv(clock_track("Neck")) @ clock_track(n)
+            assert np.ptp(buckle[:, :3, 3], axis=0).max() < 0.0001
+        pulse = np.linalg.norm(clock_track("Chime")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert pulse.argmax() == 49 and pulse.max() > 0.999
+        else:
+            assert pulse.max() < 0.001
+
+    if actor == "knotjaw":
+
+        def knot_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Head.-1", "Head.1", "Tail.5", "Fin.1", "Fin.-1"} <= moving
+        for i in range(4):
+            local = np.linalg.inv(knot_track(f"Shank.{i}")) @ knot_track(f"Foot.{i}")
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            if name != "Move":
+                assert np.ptp(knot_track(f"Foot.{i}")[:, :3, 3], axis=0).max() < 0.0001
+        for i in (-1, 0, 1):
+            head_name = "Head" if not i else f"Head.{i}"
+            assert {f"Jaw.{i}", f"Neck.{i}.0", f"Neck.{i}.1", f"Neck.{i}.2"} <= moving
+            local = np.linalg.inv(knot_track(head_name)) @ knot_track(f"Jaw.{i}")
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(local[:, :3, :3], axis=0).max() > 0.021
+        if name == "Attack":
+            middle = knot_track("Head")[:, :3, 3]
+            assert (
+                middle[:, 1].argmin() == 47
+                and abs(middle[47, 0]) < 0.056
+                and middle[47, 1] < -1.496
+            )
+            assert all(f"Petal.{j}" in moving for j in range(12))
+    if actor == "satchel_jack":
+
+        def jack_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Cord", "Satchel.1", "Satchel.-1", "Neck", "Tail", "Jaw"} <= moving
+        for s in [-1, 1]:
+            for group in ["Fore", "Hind"]:
+                pad = jack_track(f"{group}.{s}.Foot")[:, :3, 3]
+                assert abs(pad[:, 2].min() - 0.067) < 0.0001
+                if name == "Move":
+                    assert 0.135 < np.ptp(pad[:, 2]) < 0.138
+                    assert (pad[:, 2] < 0.06701).sum() >= 19
+                elif group == "Hind":
+                    assert np.ptp(pad, axis=0).max() < 0.0001
+            satchel = np.linalg.inv(jack_track("Root")) @ jack_track(f"Satchel.{s}")
+            assert np.ptp(satchel[:, :3, 3], axis=0).max() < 0.0001
+        knot = np.linalg.inv(jack_track("Head")) @ jack_track("Cord")
+        assert np.ptp(knot[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            lead = jack_track("Fore.-1.Foot")[:, :3, 3]
+            assert (
+                lead[:, 1].argmin() == 50 and lead[50, 1] < -1.1 and lead[50, 2] > 0.47
+            )
+
+    if actor == "pikeflower":
+
+        def briar(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in (
+            "Head",
+            *[f"Bloom.{i}" for i in range(5)],
+            *[f"Petal.{i}.{j}" for i in range(5) for j in range(8)],
+        ):
+            assert n in moving, n
+        for j in range(3):
+            foot = briar(f"Leg.{j}.Foot")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.111
+            else:
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            thrust = briar("Bloom.0")[:, 1, 3]
+            print("Pollen contact", thrust.argmin(), thrust.min())
+            assert thrust.argmin() == 46 and thrust[46] < -1.09
+            front = np.linalg.inv(briar("Bloom.0"))
+            for j in range(8):
+                m = front @ briar(f"Petal.0.{j}")
+                change = np.max(abs(m[17] - m[0]))
+                assert change > 0.5 if j == 0 else change < 0.19, (j, change)
+    if actor == "yardling":
+
+        def mile(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        rel = np.linalg.inv(mile("Pin")) @ mile("Boss")
+        assert np.ptp(rel, axis=0).max() < 0.0001
+        assert np.ptp(mile("Knot"), axis=0).max() > 0.1
+        for i in range(7):
+            assert np.ptp(mile(f"Shell.{i}"), axis=0).max() > 0.024
+        if name == "Attack":
+            assert (
+                np.max(
+                    np.abs(
+                        mile("Boss")[[44, 52, 60], :2, 3]
+                        - [[-0.415, -2.089], [-0.004, -2.11], [0.414, -2.11]]
+                    )
+                )
+                < 0.001
+            )
+            assert mile("Head")[52, 2, 3] < mile("Root")[52, 2, 3]
+        if name == "Move":
+            for i in range(5):
+                k = f"Shin.{i}.1"
+                assert np.ptp(mile(k), axis=0).max() > 0.18
+
+    if actor == "sleet_tusker":
+
+        def tusker(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        steps = [tusker(f"{end}.{s}.Hoof") for s in (-1, 1) for end in ("Fore", "Hind")]
+        assert (
+            np.array([abs(foot[:, 2, 3] - 0.147) < 0.0001 for foot in steps])
+            .sum(axis=0)
+            .min()
+            >= 2
+        )
+        if name == "Move":
+            for foot in steps:
+                assert np.ptp(foot[:, 1, 3]) > 0.53 and np.ptp(foot[:, 2, 3]) > 0.132
+        if name == "Attack":
+            skull = tusker("Head")
+            for s, start, end in [(-1, 12, 32), (1, 42, 57)]:
+                still = np.linalg.inv(skull) @ tusker(f"Brine.{s}")
+                flow = np.linalg.inv(skull) @ tusker(f"Brine.{-s}")
+                assert np.ptp(still[start : end + 1], axis=0).max() < 0.0001
+                assert np.ptp(flow[start : end + 1], axis=0).max() > 0.072
+                tip = (
+                    skull
+                    @ np.linalg.inv(np.array(rig.data.bones["Head"].matrix_local))
+                    @ np.array([0.779 * s, -1.663, 1.812, 1])
+                )
+                assert np.allclose(
+                    tip[end, :3],
+                    [-0.042, -2.228, 1.335] if s < 0 else [0.185, -2.238, 1.953],
+                    atol=0.001,
+                )
+            for foot in steps:
+                assert np.ptp(foot[32:66, :3, 3], axis=0).max() < 0.0001
+
     if actor == "shuttleback":
         assert {
             "Jaw",

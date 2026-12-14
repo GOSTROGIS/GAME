@@ -1,5 +1,5 @@
 {
-  "revision": "6214aa47a50440112612edc0bde5f71ba8ae3f90",
+  "revision": "0a55c1e8eae22edb97464305cd6213b031db40c4",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -3456,14 +3456,14 @@
       }
     },
     "bestiary/satchel_jack": {
-      "model": "work/actor-drafts/bestiary/satchel_jack/satchel-jack-authored.glb",
-      "sha256": "12ecf4f6fcb167df453adddf77266edaa05ff48d7982e45d84b8e3a5c877425e",
-      "bytes": 4189640,
+      "model": "work/actor-drafts/bestiary/satchel_jack/courtyard/model.glb",
+      "sha256": "33230ad5c64802e8884c782253be0f55be7e54e7e1f99d33bcd6a162fa6ed341",
+      "bytes": 10191212,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796977739,
-        "commit": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608"
+        "commit": "0a55c1e8eae22edb97464305cd6213b031db40c4",
+        "timestamp": 1797216243
       }
     },
     "bestiary/clasp_burr": {
@@ -3500,25 +3500,25 @@
       }
     },
     "bestiary/sleet_tusker": {
-      "model": "work/actor-drafts/bestiary/sleet_tusker/sleet-tusker-authored.glb",
-      "sha256": "947af165bccb1340dca1b4d361b7903ca8c9652c4a113707d396c3d533e8683c",
-      "bytes": 6287752,
+      "model": "work/actor-drafts/bestiary/sleet_tusker/courtyard/model.glb",
+      "sha256": "7216417acb77ebd2651d034d46636a89482a84dc58510c5b1bb8b997c668d8a0",
+      "bytes": 9638040,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796977739,
-        "commit": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608"
+        "commit": "0a55c1e8eae22edb97464305cd6213b031db40c4",
+        "timestamp": 1797216243
       }
     },
     "bestiary/pikeflower": {
-      "model": "work/actor-drafts/bestiary/pikeflower/pikeflower-authored.glb",
-      "sha256": "ae181829365f73b018b109f8ff4716328e857162883dcb765a5e3d18e615eb0b",
-      "bytes": 7793376,
+      "model": "work/actor-drafts/bestiary/pikeflower/courtyard/model.glb",
+      "sha256": "09b6b557ac40286fd6390b9f72c9ba780020e00dcba61f6745639251800d8ef5",
+      "bytes": 4815516,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796977739,
-        "commit": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608"
+        "commit": "0a55c1e8eae22edb97464305cd6213b031db40c4",
+        "timestamp": 1797216243
       }
     },
     "bestiary/bootlace_leveret": {
@@ -3533,14 +3533,14 @@
       }
     },
     "bestiary/yardling": {
-      "model": "work/actor-drafts/bestiary/yardling/yardling-authored.glb",
-      "sha256": "e2ba45490288be52ba5dea2bd7d6b6768677705bd612749ea7ec1368dc5ff2e4",
-      "bytes": 5505932,
+      "model": "work/actor-drafts/bestiary/yardling/courtyard/model.glb",
+      "sha256": "4533a962a1c667b16aaf417b64415501bb1b1b228c5244d49cd960075dcdf421",
+      "bytes": 8589060,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796977739,
-        "commit": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608"
+        "commit": "0a55c1e8eae22edb97464305cd6213b031db40c4",
+        "timestamp": 1797216243
       }
     },
     "bestiary/vowel_eel": {
@@ -3555,14 +3555,14 @@
       }
     },
     "bestiary/knotjaw": {
-      "model": "work/actor-drafts/bestiary/knotjaw/knotjaw-authored.glb",
-      "sha256": "c58376d3b2193e54966752ce2624597b5105b50c091934c3537913873d7d7434",
-      "bytes": 3845568,
+      "model": "work/actor-drafts/bestiary/knotjaw/courtyard/model.glb",
+      "sha256": "bf6ad41809c6c686478e38425b68e983ab910072614876f188dd8f54df4d6956",
+      "bytes": 8536892,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796977739,
-        "commit": "1b90e07a62b6b9916c2108ace3db7c5ab4d54608"
+        "commit": "0a55c1e8eae22edb97464305cd6213b031db40c4",
+        "timestamp": 1797216243
       }
     },
     "bestiary/crucible_pear": {
@@ -3863,14 +3863,14 @@
       }
     },
     "bestiary/recess_hound": {
-      "model": "work/actor-drafts/bestiary/recess_hound/recess-hound-authored.glb",
-      "sha256": "2c374546c4332f8c8dd44c940c98af87770dcaaea896c0ea063bbd1872ac4251",
-      "bytes": 4022952,
+      "model": "work/actor-drafts/bestiary/recess_hound/courtyard/model.glb",
+      "sha256": "bf06953dfeda10ddad3b5c02cc53a9042981803a66e6857f3dd72be017fb141a",
+      "bytes": 5417164,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978812,
-        "commit": "d6020d0dd290c8ca9509d9941077cbd91b0626d2"
+        "commit": "0a55c1e8eae22edb97464305cd6213b031db40c4",
+        "timestamp": 1797216243
       }
     },
     "bestiary/plaster_finch": {

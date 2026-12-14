@@ -52,6 +52,12 @@ function bind(model,yaw,form,id){
     }
     else if((id==='coral_reeve'||id==='warehouse_one_body')&&n==='lamp')part='focus';
     else if(id==='moonless_netling'&&n==='net3')part='web';
+    else if(id==='knotjaw'&&/^head-?1$/.test(n)){
+      part='lateral';
+      side=n.endsWith('-1')?-1:1;
+    }
+    else if(id==='yardling'&&n==='pin')part='pin';
+    else if(id==='recess_hound'&&n==='whistle')part='whistle';
     else if(id==='gantry_elk'&&/^antler-?1$/.test(n))part='fork';
     else if(id==='silhouette_press'&&/^feeler-?1$/.test(n))part='feeler';
     else if(id==='shuttleback'&&n==='shuttle')part='spool';
@@ -189,6 +195,9 @@ function motion(name,body,t,{part,side:s,band}){
       if(name==='Guard')return [0,-s*(6+breath*2),0];
       return [0,s*(14*hit-5*wind-3*echo),0];
     }
+    case 'lateral':return [0,name==='Sigil'?s*8*hit:0,0];
+    case 'pin':return [0,0,name==='Guard'?2*breath:0];
+    case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the
     // feelers fold over the mouth. The shuttle rotates around its axle.

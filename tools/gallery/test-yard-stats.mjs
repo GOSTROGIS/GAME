@@ -324,6 +324,18 @@ test('the fleet carries a ranged boss, a walking captain and three coastal beast
   }
 });
 
+test('the six inland couriers retain their field anatomy, native habitat and disciplines',()=>{
+  const caravan=['sleet_tusker','yardling','pikeflower','satchel_jack','knotjaw','recess_hound'];
+  for(const id of caravan){
+    const family=frontier.find(f=>f.forms.some(a=>a.id===id));
+    assert.equal(legacyProfiles[id].name,family.forms.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].region,family.region);
+    assert(hasBeastVariants('bestiary/'+id));
+    assert.deepEqual(disciplines(id),id==='knotjaw'?['melee','magic']:['melee']);
+  }
+  assert.deepEqual(caravan.map(id=>battleStats(id).anatomy.form),['boar','beetle','golem','hare','eel','hound']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

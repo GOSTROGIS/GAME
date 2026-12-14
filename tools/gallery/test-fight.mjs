@@ -95,6 +95,7 @@ for(const [id,profile] of Object.entries(legacyProfiles)){
   if(marchOpponents[id])assert.equal(marchOpponents[id].key,key);
 }
 const pairedStrikes={
+  sleet_tusker:{frames:[32,57],share:.369,centers:[[-.042,2.228],[.185,2.238]],radius:.7},
   redaction_warden:{frames:[36,54],share:.32,offsets:[-.596,-.035]},
   wax_driver:{frames:[32,51],share:.29,offsets:[.391,-.16]},
   sister_orra:{frames:[39,59],share:.4},
@@ -103,6 +104,7 @@ const pairedStrikes={
   king_ash_without_country:{frames:[53,57],share:.27},
 };
 const tripleStrikes={
+  yardling:{frames:[44,52,60],shares:[.25,.30],centers:[[-.415,2.089],[-.004,2.11],[.414,2.11]],radius:.535},
   brine_oracle:{frames:[34,53,72],shares:[.23,.29],centers:[[-.529,1.762],[.529,1.762],[0,1.762]],radius:.601},
   reed_witch:{frames:[28,43,61],shares:[.19,.28],centers:[[.398,1.114],[.314,1.318],[.277,1.396]],radius:.532},
   avice_quoin:{frames:[42,50,58],shares:[.26,.33],gap:.396,depth:1.689,radius:.45},
@@ -421,7 +423,14 @@ for(const id of roster){
       assert.deepEqual(a.strikes.map(s=>[s.time*24,s.damage]),[[frames[0],first],[frames[1],a.stats.damage-first]]);
       for(const [i,strike] of a.strikes.entries()){
         const contact=mask&(1<<i);
-        if(pair.offsets){
+        if(pair.centers){
+          const [side,depth]=pair.centers[i];
+          assert(Math.abs(a.landing.x-a.x-(controlled?depth:-side))<1e-6);
+          assert(Math.abs(a.landing.z-a.z-(controlled?-side:-depth))<1e-6);
+          assert.equal(a.landing.radius,pair.radius);
+          b.x=a.landing.x;
+          b.z=a.landing.z+pair.radius+(contact?-.02:.02);
+        }else if(pair.offsets){
           // Move across the outer edge of each lane, then mirror the
           // crossing in the opposite stance. A miss forfeits that share.
           const offset=pair.offsets[i];

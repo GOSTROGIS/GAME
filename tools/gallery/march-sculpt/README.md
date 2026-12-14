@@ -1489,3 +1489,14 @@ Fit the Bosun with `check-road-gear.mjs`. Test all five creature coats in every 
 * [Gantry Elk](../../../docs/animation/gantry-elk.gif) · `gantry_elk.py` · Contact falls on frame 59 at 24 fps.
 * [Silhouette Press](../../../docs/animation/silhouette-press.gif) · `silhouettepress.py` · Contact falls on frame 51 at 24 fps.
 * [Shuttleback](../../../docs/animation/shuttleback.gif) · `shuttleback.py` · Contact falls on frame 49 at 24 fps.
+
+### The parcel of rushlights
+
+Test six creature coats and the moving attack cues with `check-beast-variants.mjs`. Keep the survey pin clear through the roll and check the courier’s tube at full stride.
+
+* [Sleet Tusker](../../../docs/animation/sleet-tusker.gif) · `sleettusker.py` · The two tusk tips strike at frames 32 and 57 at 24 fps.
+* [Yardling](../../../docs/animation/yardling.gif) · `yardling.py` · The survey pin strikes at frames 44, 52 and 60 at 24 fps.
+* [Pikeflower](../../../docs/animation/pikeflower.gif) · `pikeflower.py` · Contact falls on frame 46 at 24 fps.
+* [Satchel Jack](../../../docs/animation/satchel-jack.gif) · `satcheljack.py` · Contact falls on frame 50 at 24 fps.
+* [Knotjaw](../../../docs/animation/knotjaw.gif) · `knotjaw.py` · Contact falls on frame 47 at 24 fps.
+* [Recess Hound](../../../docs/animation/recess-hound.gif) · `recesshound.py` · Contact falls on frame 49 at 24 fps.

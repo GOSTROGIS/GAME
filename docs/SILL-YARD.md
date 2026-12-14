@@ -1892,6 +1892,56 @@ A Shuttleback offered to weave the print into the sail that had carried the miss
 
 The shuttle crosses its chest. Pass through the row it has just woven. Contact falls on frame 49 at 24 fps.
 
+## The parcel of rushlights
+
+### Sleet Tusker
+
+[Strike](animation/sleet-tusker.gif) · [Four views](../site/model-catalog/views/bestiary-sleet_tusker.webp) · [Face study](sleet-tusker-face.jpg)
+
+The ferry carried that beating cloth north. At the landing a tusker pressed its hollow ivory against the sail. Meltwater climbed the tusks in time with the pulse.
+
+Watch the water in each tusk. Step toward the flowing side, then cross again as the other channel freezes. The two tusk tips strike at frames 32 and 57 at 24 fps.
+
+### Yardling
+
+[Strike](animation/yardling.gif) · [Four views](../site/model-catalog/views/bestiary-yardling.webp) · [Face study](yardling-face.jpg)
+
+The surveyor set his brass pin at the high-water line. By morning the pin was a mile inland. He followed a neat row of round impressions to a creature tucked into the limestone.
+
+When the brass survey pin tilts, cut inside the turn before the last roll. The survey pin strikes at frames 44, 52 and 60 at 24 fps.
+
+### Pikeflower
+
+[Strike](animation/pikeflower.gif) · [Four views](../site/model-catalog/views/bestiary-pikeflower.webp) · [Face study](pikeflower-face.jpg)
+
+Three roots grew around the pin. By noon the first rusted petal had opened. In the evening a veteran of the Ninth recognized the stamp on its tip and asked to see the old dispatches.
+
+The longest petal lifts first. Circle under an outer bloom as the center opens. Contact falls on frame 46 at 24 fps.
+
+### Satchel Jack
+
+[Strike](animation/satchel-jack.gif) · [Four views](../site/model-catalog/views/bestiary-satchel_jack.webp) · [Face study](satchel-jack-face.jpg)
+
+A dispatch arrived with the seal intact and the message chewed away. The little courier had lined its tube with a warm strip of the printed sail. A single word remained on the lining.
+
+Follow the dispatch tube. Cross behind the forefeet when they lift. Contact falls on frame 50 at 24 fps.
+
+### Knotjaw
+
+[Strike](animation/knotjaw.gif) · [Four views](../site/model-catalog/views/bestiary-knotjaw.webp) · [Face study](knotjaw-face.jpg)
+
+Three throats tried the word at once. Only when all three jaws met did the marsh carry the sound as far as the kilns. The workers looked up from the clay.
+
+The side jaws open together. Step away from the pale ring as the middle neck uncoils. Contact falls on frame 47 at 24 fps.
+
+### Recess Hound
+
+[Strike](animation/recess-hound.gif) · [Four views](../site/model-catalog/views/bestiary-recess_hound.webp) · [Face study](recess-hound-face.jpg)
+
+The dial in the chest of the hound clicked back an hour. For the first time since the shift began it let a man walk out. He had a parcel of rushlights for Hearthmere.
+
+The pointer passes the empty mark. Cross behind the blank tooth before the whistle blows. Contact falls on frame 49 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

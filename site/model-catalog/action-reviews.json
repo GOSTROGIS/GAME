@@ -4100,5 +4100,89 @@
       "combat": "2d843fc398df3c2957e45a08fbdfc4e4fd3e8b9b390bfc4fe10810a45a36ace7"
     },
     "sheetSha256": "6f1d261f32c6921e0592b2be46d61edc7af19e87f3d2ba42d4d70803d9b1c1e2"
+  },
+  "bestiary/sleet_tusker": {
+    "sha256": "7216417acb77ebd2651d034d46636a89482a84dc58510c5b1bb8b997c668d8a0",
+    "portrait": "assets/bestiary/forms/winter_marrow/sleet-tusker-v1.png",
+    "portraitSha256": "b5bd515d3b91280cdc1cfeb13fc8e100999b980f8674fb474f717000fac024a8",
+    "silhouette": "A low projecting snout, inset eyes and two hollow tusks. The blue foam and drip in each channel move independently. One side goes still before each swing.",
+    "rear": "Two rows of frost and rowan twigs break across both flanks. Narrow split hooves sit below the feathered lower legs, the long brush swings clear of the hocks, and daylight shows below the belly.",
+    "views": {
+      "study": "80759a4106d7586b770bd91e61e151bd7ec9163bd715ff7beea12652014cef26",
+      "side": "ecab9bdede616a77491f60ee31f42b97a772cceb7d929fb53877238643d872d7",
+      "rear": "c8789ad5de4082462e0948c698f4e70342e4af3121eaa02a12773ebcd013f161",
+      "combat": "8573dc17844e5820d20763e3dfb517371f5d818dbf7d3fe378f2838cc4701f7b"
+    },
+    "sheetSha256": "5c2f250a29323cdfb372db3886536db8416c05b86362e10ac952d8421fcf2f68"
+  },
+  "bestiary/yardling": {
+    "sha256": "4533a962a1c667b16aaf417b64415501bb1b1b228c5244d49cd960075dcdf421",
+    "portrait": "assets/bestiary/forms/milestone_sleeper_colony/yardling-v1.png",
+    "portraitSha256": "180b4822d26bc932dbbaae2f047b0a282ac90403579aaec3d72ef2a4963bd3c5",
+    "silhouette": "Ten bearing legs below a stepped dome of limestone with a chipped lip on each plate, inset ammonites and patches of yellow lichen. Four grasping claws hold the brass survey pin under its mandibles beside the torn red knot.",
+    "rear": "Three terminal shields close the tail around the exposed point. The paired antennae frame the first high plates and the limestone fossils repeat on both flanks.",
+    "views": {
+      "study": "bec941ffe23986c743812f5f33bbb245c685b34c13127d92aa09d878ba8e8052",
+      "side": "ae01310c8d25a3ffc823dcec81f956971b875eace03932afb006e47d65ce45fb",
+      "rear": "366a4ace508d6a72ffa30d44fa5916ff1b26a143c1596c4d5e916065297e08fd",
+      "combat": "64f69c1effdf743bb86c86df5723c78bbdb6af2620f5e1b578f3b248dd27addb"
+    },
+    "sheetSha256": "4cfeaceed6a4301a47b6c0ccaacc75ca005e4a053774a75cce8d2ff251a00d4c"
+  },
+  "bestiary/pikeflower": {
+    "sha256": "09b6b557ac40286fd6390b9f72c9ba780020e00dcba61f6745639251800d8ef5",
+    "portrait": "assets/bestiary/forms/muster_thistles/pikeflower-v1.png",
+    "portraitSha256": "8895bde698169568999f7a4fde98780fa85517e8566259c61465890680366aba",
+    "silhouette": "A walking crown on three gnarled root legs. Five flowers with individually hinged, veined petals open around orange pollen.",
+    "rear": "An open braid of thornwood lines the crown. Divided root tips splay around each planted foot.",
+    "views": {
+      "study": "c9c8c039677a6582ac7a0c390376b32d93daefd104dbd0ee8ca6ec910ad4c016",
+      "side": "f5e4ca92c429d1d7dd1fac1035413b90b345d20773c4673cd6686c370260299a",
+      "rear": "2ca4ab11b888fdeb2129127bd964825527dbfaa91ea45f7329431ddd861f7f4a",
+      "combat": "387ae935dd6006345bb283cc38f218d68420e64123d975e86920efd7fd3fcfc3"
+    },
+    "sheetSha256": "e66301f6fc81cd8d39b588a2a8483e212d5deeed7055ef0fca8f97ddd6eed189"
+  },
+  "bestiary/satchel_jack": {
+    "sha256": "33230ad5c64802e8884c782253be0f55be7e54e7e1f99d33bcd6a162fa6ed341",
+    "portrait": "assets/bestiary/forms/furlough_hares/satchel-jack-v1.png",
+    "portraitSha256": "55d241a43ee2c9ff72e256df13484e9f436cd9821b7102adaf3de0dce7f54120",
+    "silhouette": "A rolled message rests across two long, open ears. A knot holds its trailing red ribbons to the tube as the hare turns its head, raises both forefeet and bounds ahead.",
+    "rear": "Two leather satchels with brass tongues ride on the girth. Faded wool crosses both hocks below the white scut. Four spreading toes finish each narrow running paw.",
+    "views": {
+      "study": "91da9e756da47c20bfbe392bb62a04e2ebf76f69bc38ac10aa33eff2ddcbe688",
+      "side": "02d61f2ab68de56d183199aab3e2132e29e33c95c76f8d5021b1fb1ee3ca3b2e",
+      "rear": "d429e8e6fdafcbf9255645f198b7f5d3c1ec84e4238e8332711e0c8d3f7b169f",
+      "combat": "ff426d31920ed6ef02c746679a35cdfda82a909695ff0e807270a7aa2cf27842"
+    },
+    "sheetSha256": "a55e64e9d15d69c4ffdd7ad27ac297ac8e14c41df3f01fff26e857c1503aabba"
+  },
+  "bestiary/knotjaw": {
+    "sha256": "bf6ad41809c6c686478e38425b68e983ab910072614876f188dd8f54df4d6956",
+    "portrait": "assets/bestiary/forms/namewater_eels/knotjaw-v1.png",
+    "portraitSha256": "e18d6b17a4803681710398da18efed0143a0a7e81de04eea29c75ae28ff9da7f",
+    "silhouette": "Two long jaws flank a taller mouth ringed with twelve hinged teeth. Three necks wind into one swimming braid. A web of reddish skin stretches over six slender toes on each foot.",
+    "rear": "Red fins mark the crossings in the braid. Three narrowing backs meet at the hooked end of the tail. The legs bend out from the trunk and carry their webbing all the way to the ankle.",
+    "views": {
+      "study": "9749b16c78ad553d927f93c55d00de6a2d48a7954c6e2e08791033dde7208d5c",
+      "side": "9c84c0a9a20d4936cb8e98a8cf9d6d78745e72ebf67d8f1ac6c3e1e439204319",
+      "rear": "5e4d433a9f039b915eea864e36bbc42de52ee1a9b6de5974c1787418bb483cf2",
+      "combat": "0c39d13fb3d7d8632b443123a4f5d1dd399d223037c0e5cfd61331dcb6a49487"
+    },
+    "sheetSha256": "ce5afa542c21dc248b20cbd817c05a2d4dd2c9db33e5194a056552346a2b3335"
+  },
+  "bestiary/recess_hound": {
+    "sha256": "bf06953dfeda10ddad3b5c02cc53a9042981803a66e6857f3dd72be017fb141a",
+    "portrait": "assets/bestiary/forms/ash_clockmakers/recess-hound-v1.png",
+    "portraitSha256": "5335361ce327bab7d14e2e12cf55c37abfdb2469f36b331c66c875dad0542f0c",
+    "silhouette": "A narrow, whiskered muzzle runs forward below folded ears. The greyhound has a tucked waist, deep chest and lean hocks. A forked red ribbon swings out ahead of the forelegs beside a hollow iron whistle.",
+    "rear": "Raised brass ribs hold clock faces on both flanks. The pointers cross a bare tooth together before the chime. Loose wisps trail the tail and the leather shoulder straps meet the collar.",
+    "views": {
+      "study": "1125958b6cf17b1c1277bdb4bc453056fdde4e00448e3c95ffe4766b14b05ca5",
+      "side": "f38ae2a655d61fa677346a66dd9b2a94fcfdf9f5a668bb76c47650a7a4d703d1",
+      "rear": "46db9a02c45ee12301352e63a2200c383736f17787d61a26494244e94ee88ac5",
+      "combat": "c8212d6fa967f4761988a274b6a9c09a371c2b62bb207eab39491caf138abf09"
+    },
+    "sheetSha256": "0023fe04d4cd884a8081b706521e05e246487cee12cb5c46c5fbd87edacdd1c2"
   }
 }

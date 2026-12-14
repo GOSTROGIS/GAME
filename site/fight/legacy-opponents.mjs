@@ -1208,6 +1208,38 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  sleet_tusker:{
+    group:'bestiary',name:'Sleet Tusker',region:'Graven March',
+    grazes:[[32,.369]],
+    move:[57,2.938,0,2.388,'Watch the water in each tusk. Step toward the flowing side, then cross again as the other channel freezes.',{radius:.7,engage:2.238,centers:[[-.042,2.228],[.185,2.238]]}],
+    recovery:1.421
+  },
+  yardling:{
+    group:'bestiary',name:'Yardling',region:'Graven March',
+    grazes:[[44,.25],[52,.30]],
+    move:[60,2.646,0,1.424,'When the brass survey pin tilts, cut inside the turn before the last roll.',{radius:.535,engage:2.11,centers:[[-.415,2.089],[-.004,2.11],[.414,2.11]]}],
+    recovery:1.13
+  },
+  pikeflower:{
+    group:'bestiary',name:'Pikeflower',region:'Graven March',
+    move:[46,2.19,0,1.907,'The longest petal lifts first. Circle under an outer bloom as the center opens.',.74],
+    recovery:1.01
+  },
+  satchel_jack:{
+    group:'bestiary',name:'Satchel Jack',region:'Graven March',
+    move:[50,1.28,0,1.685,'Follow the dispatch tube. Cross behind the forefeet when they lift.',.397],
+    recovery:1.11
+  },
+  knotjaw:{
+    group:'bestiary',name:'Knotjaw',region:'Dunmire',
+    move:[47,2.21,0,1.591,'The side jaws open together. Step away from the pale ring as the middle neck uncoils.',.54],
+    recovery:.93
+  },
+  recess_hound:{
+    group:'bestiary',name:'Recess Hound',region:'Cinderward',
+    move:[49,2.978,0,1.499,'The pointer passes the empty mark. Cross behind the blank tooth before the whistle blows.',.67],
+    recovery:1.15
+  },
   quarantine_bosun:{
     group:'bestiary',name:'Quarantine Bosun',region:'Veil Coast Frontier',
     opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:1,resolve:1,focus:1},

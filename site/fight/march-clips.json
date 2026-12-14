@@ -989,6 +989,17 @@
       "Yield": 64
     }
   },
+  "bf6ad41809c6c686478e38425b68e983ab910072614876f188dd8f54df4d6956": {
+    "key": "bestiary/knotjaw",
+    "frames": {
+      "Idle": 119,
+      "Move": 44,
+      "Attack": 94,
+      "Hit": 28,
+      "Victory": 106,
+      "Yield": 87
+    }
+  },
   "9787747bc1f470ccc0b0714bd020f2f3f1a9771a09fd5b42db43a2c55796568a": {
     "key": "bestiary/lacquer_centipede",
     "frames": {
@@ -1363,6 +1374,17 @@
       "Yield": 56
     }
   },
+  "09b6b557ac40286fd6390b9f72c9ba780020e00dcba61f6745639251800d8ef5": {
+    "key": "bestiary/pikeflower",
+    "frames": {
+      "Idle": 108,
+      "Move": 54,
+      "Attack": 92,
+      "Hit": 32,
+      "Victory": 114,
+      "Yield": 86
+    }
+  },
   "600b96ea7af92cf958f29f3c0966048ec312bc7e687a6d51d17554d8cdeb0583": {
     "key": "bestiary/plaster_finch",
     "frames": {
@@ -1471,6 +1493,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "bf06953dfeda10ddad3b5c02cc53a9042981803a66e6857f3dd72be017fb141a": {
+    "key": "bestiary/recess_hound",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "1f9115289e4a632ff6b208a72aae445a6187dfc69cbeaa9e1faabf8bc463f658": {
@@ -1682,6 +1715,17 @@
       "Yield": 80
     }
   },
+  "33230ad5c64802e8884c782253be0f55be7e54e7e1f99d33bcd6a162fa6ed341": {
+    "key": "bestiary/satchel_jack",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "8c4352e02b2ab62d2d00598976a15606d6ac51e42fa1b04e5e45217cac4c57ad": {
     "key": "bestiary/scoria_mauler",
     "frames": {
@@ -1845,6 +1889,17 @@
       "Hit": 18,
       "Victory": 70,
       "Yield": 50
+    }
+  },
+  "7216417acb77ebd2651d034d46636a89482a84dc58510c5b1bb8b997c668d8a0": {
+    "key": "bestiary/sleet_tusker",
+    "frames": {
+      "Idle": 124,
+      "Move": 36,
+      "Attack": 97,
+      "Hit": 31,
+      "Victory": 112,
+      "Yield": 79
     }
   },
   "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f": {
@@ -2263,6 +2318,17 @@
       "Hit": 24,
       "Victory": 86,
       "Yield": 76
+    }
+  },
+  "4533a962a1c667b16aaf417b64415501bb1b1b228c5244d49cd960075dcdf421": {
+    "key": "bestiary/yardling",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 114,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
     }
   },
   "ed907ab905d6ef013f5347babe322ab55ec671338364f411d6bfe85c8b8b259d": {
