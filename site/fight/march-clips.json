@@ -7039,6 +7039,17 @@
       "Yield": 78
     }
   },
+  "54f419cd1fbc23a5fe7bc779dd824d4c6a09f974e8c51f06d2b567f1c6df30c6": {
+    "key": "register/brenz_gloam",
+    "frames": {
+      "Idle": 186,
+      "Move": 47,
+      "Attack": 154,
+      "Hit": 35,
+      "Victory": 216,
+      "Yield": 107
+    }
+  },
   "f5d27688869810ea751eb567bc648e253e4ad0c46b4f70c39246d377de111b29": {
     "key": "register/briar_ibex",
     "frames": {
@@ -7413,6 +7424,17 @@
       "Yield": 84
     }
   },
+  "d774d25d6ea15c7f7bb6a2e62f3337d2e2b40ca18801d3e1ae9b25810a63af57": {
+    "key": "register/iskar_fettle",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "8962e208353ab042badfd4998136d9e1b9071f73cb18afbf163ac34b2d5741d8": {
     "key": "register/istel_hake",
     "frames": {
@@ -7776,6 +7798,17 @@
       "Yield": 81
     }
   },
+  "19d38b5c331ceace8c8482d8becf76d0dd357810a622cc836dc1875b5ed08653": {
+    "key": "register/orxa_null",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "e76adec33ea57993438be8511d92cb33e7cd99ec4e87412f1f2cdc8481b153ee": {
     "key": "register/osse_bellam",
     "frames": {
@@ -7906,6 +7939,17 @@
       "Hit": 26,
       "Victory": 79,
       "Yield": 68
+    }
+  },
+  "f96be2629740ecb65e7f289b754bb73146086a83bdc3eb506c6b86fcc5b7fbe0": {
+    "key": "register/sable_trine",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "39c01a115c7dc250a7692d1c378349dc099333ca83cab2716b26053171ba6dc7": {
@@ -8073,6 +8117,17 @@
       "Yield": 76
     }
   },
+  "c8c9935cfbd8e1b5f4a6b808993c03b0eb7716aa194636c0a6404316881d9d6e": {
+    "key": "register/tove_brail",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "c1df441ee92baf6a3140b5d986639103225725ff0eaa4fb84c5e5662058507dd": {
     "key": "register/ulla_spadeley",
     "frames": {
@@ -8082,6 +8137,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 78
+    }
+  },
+  "91095cf3c5a97a98fc4ef6ba0b6d4ebbb0ef086b68fd44e185ac24c77fd56ff8": {
+    "key": "register/una_tillot",
+    "frames": {
+      "Idle": 141,
+      "Move": 54,
+      "Attack": 107,
+      "Hit": 31,
+      "Victory": 117,
+      "Yield": 93
     }
   },
   "7760118f910e31b96d6a4ca6a5d8982e42d6f39e96d2d5ac92ae18d5f468b9fc": {

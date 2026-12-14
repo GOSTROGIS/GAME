@@ -178,6 +178,18 @@ test('six fighters in six places at the bench train distinct builds at equal cos
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the ninth stroke train distinct builds at equal cost',()=>{
+  const witnesses={"tove_brail": "brass_ward", "iskar_fettle": "brass_ward", "una_tillot": "brass_ward", "sable_trine": "black_signal", "orxa_null": "black_signal", "brenz_gloam": "black_signal"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

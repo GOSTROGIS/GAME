@@ -1,5 +1,5 @@
 {
-  "revision": "cbffe60020b1bcb43eaeb4c879ec57469db80fbe",
+  "revision": "65d894745b9d21b1345f087e9c1d21e7ec96ed04",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -8293,6 +8293,72 @@
       "studio": {
         "commit": "cbffe60020b1bcb43eaeb4c879ec57469db80fbe",
         "timestamp": 1797235313
+      }
+    },
+    "register/tove_brail": {
+      "model": "work/actor-drafts/register/tove_brail/courtyard/model.glb",
+      "sha256": "c8c9935cfbd8e1b5f4a6b808993c03b0eb7716aa194636c0a6404316881d9d6e",
+      "bytes": 11580328,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "65d894745b9d21b1345f087e9c1d21e7ec96ed04",
+        "timestamp": 1797235856
+      }
+    },
+    "register/iskar_fettle": {
+      "model": "work/actor-drafts/register/iskar_fettle/courtyard/model.glb",
+      "sha256": "d774d25d6ea15c7f7bb6a2e62f3337d2e2b40ca18801d3e1ae9b25810a63af57",
+      "bytes": 9052888,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "65d894745b9d21b1345f087e9c1d21e7ec96ed04",
+        "timestamp": 1797235856
+      }
+    },
+    "register/una_tillot": {
+      "model": "work/actor-drafts/register/una_tillot/courtyard/model.glb",
+      "sha256": "91095cf3c5a97a98fc4ef6ba0b6d4ebbb0ef086b68fd44e185ac24c77fd56ff8",
+      "bytes": 8741692,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "65d894745b9d21b1345f087e9c1d21e7ec96ed04",
+        "timestamp": 1797235856
+      }
+    },
+    "register/sable_trine": {
+      "model": "work/actor-drafts/register/sable_trine/courtyard/model.glb",
+      "sha256": "f96be2629740ecb65e7f289b754bb73146086a83bdc3eb506c6b86fcc5b7fbe0",
+      "bytes": 6573528,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "65d894745b9d21b1345f087e9c1d21e7ec96ed04",
+        "timestamp": 1797235856
+      }
+    },
+    "register/orxa_null": {
+      "model": "work/actor-drafts/register/orxa_null/courtyard/model.glb",
+      "sha256": "19d38b5c331ceace8c8482d8becf76d0dd357810a622cc836dc1875b5ed08653",
+      "bytes": 8948956,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "65d894745b9d21b1345f087e9c1d21e7ec96ed04",
+        "timestamp": 1797235856
+      }
+    },
+    "register/brenz_gloam": {
+      "model": "work/actor-drafts/register/brenz_gloam/courtyard/model.glb",
+      "sha256": "54f419cd1fbc23a5fe7bc779dd824d4c6a09f974e8c51f06d2b567f1c6df30c6",
+      "bytes": 10466684,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "65d894745b9d21b1345f087e9c1d21e7ec96ed04",
+        "timestamp": 1797235856
       }
     }
   }

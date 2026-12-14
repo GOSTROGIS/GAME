@@ -3742,7 +3742,7 @@ The tattooed hand closes as the card crosses his chest. Leave the line when his 
 
 Altan lets a shadow through the stripe for free if it can name its first tree. One morning his own shadow said beech and crossed before him.
 
-Step across the toll line before the last branch rises. Contact falls on frame 47 at 24 fps.
+Step across the toll line before the last branch rises. Contacts fall on frames 31, 39 and 47 at 24 fps.
 
 ### Jonquil Berrin
 
@@ -3776,7 +3776,7 @@ Count the four rows. When the last slides across, slip behind the hanging bell. 
 
 Petrel held the last note until the boy at the rail nodded. He had counted two fathoms under the keel and understood why she had left out the amen.
 
-The sounding line swings out and three notes travel down the shoal. Step across her line of sight on the first note. Contact falls on frame 46 at 24 fps.
+The sounding line swings out and three notes travel down the shoal. Step across her line of sight on the first note. Contact falls on frame 46 at 24 fps. The next two notes echo on frames 52 and 57.
 
 ### Ronnet Try
 
@@ -3792,7 +3792,7 @@ The bucket rocks away from the road. Dodge the white stone when the carter opens
 
 Osse asked the cooper next door to read the list out loud. He knew every name, but his new hands had forgotten how to shape the letters.
 
-When his scroll unrolls, slip past both open palms. Contact falls on frame 53 at 24 fps.
+When his scroll unrolls, slip past both open palms. Contacts fall on frames 41 and 53 at 24 fps.
 
 ### Yule Appen
 
@@ -3867,6 +3867,56 @@ The white mouse sits up. Cross behind Linnet before he sweeps the crumbs into th
 On her third dive Damra slipped into a dry cabin and took the sixth seat. She felt a tug on her line just as someone passed her the bread.
 
 When the ring swings behind her lantern, wait for the last link to straighten and step aside. Contact falls on frame 67 at 24 fps.
+
+## The ninth stroke
+
+### Tove Brail
+
+[Strike](animation/tove-brail.gif) · [Four views](../site/model-catalog/views/register-tove_brail.webp) · [Face study](tove-brail-face.jpg)
+
+Tove taps the saucer after the last breath. The man at the back of the darkroom loses his place and has to count them all again.
+
+Tove listens at the saucer. Dodge across the three furnace notes as the metal fingers uncurl. Contacts fall on frames 47, 52 and 57 at 24 fps.
+
+### Iskar Fettle
+
+[Strike](animation/iskar-fettle.gif) · [Four views](../site/model-catalog/views/register-iskar_fettle.webp) · [Face study](iskar-fettle-face.jpg)
+
+Iskar hung the wrench from a nail before he went upstairs. The cradle stopped rocking. Across the yard, a child drew breath.
+
+The little brass cradle tips back. Dodge sideways as the lower jaw swings up from the ground. Contact falls on frame 49 at 24 fps.
+
+### Una Tillot
+
+[Strike](animation/una-tillot.gif) · [Four views](../site/model-catalog/views/register-una_tillot.webp) · [Face study](una-tillot-face.jpg)
+
+Una kept the seventh cup buried to the rim in snow. When she lifted it out, steam had written a small clear circle on the frost above the bed.
+
+Leave the line of cold cups before the seventh boils. Contacts fall on frames 31, 38, 45, 52, 59, 66 and 73 at 24 fps.
+
+### Sable Trine
+
+[Strike](animation/sable-trine.gif) · [Four views](../site/model-catalog/views/register-sable_trine.webp) · [Face study](sable-trine-face.jpg)
+
+Sable could still taste the rain long after the last cistern ran dry. She closed her mouth at dusk and heard twelve patients ask for water.
+
+Step aside when the rain runs upward. Contact falls on frame 50 at 24 fps.
+
+### Orxa Null
+
+[Strike](animation/orxa-null.gif) · [Four views](../site/model-catalog/views/register-orxa_null.webp) · [Face study](orxa-null-face.jpg)
+
+Orxa asks each patient which road leads home. She likes to know how far they will walk before the first shepherd starts to sing.
+
+Orxa opens her mouth. Move sideways when the bead in the blue fork answers her. Contact falls on frame 48 at 24 fps.
+
+### Brenz Gloam
+
+[Strike](animation/brenz-gloam.gif) · [Four views](../site/model-catalog/views/register-brenz_gloam.webp) · [Face study](brenz-gloam-face.jpg)
+
+Brenz let the hammer fall a hair later than yesterday. On the far side of the glass his sister shaped the first sound of the last word.
+
+Let the eighth bell pass. When the blue wire slips, move behind the fork. Contact falls on frame 92 at 24 fps.
 
 ## Bring a reviewed fighter into the yard
 

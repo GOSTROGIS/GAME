@@ -970,6 +970,44 @@ export const legacyProfiles={
     move:[67,2.612,0,2.116,'When the ring swings behind her lantern, wait for the last link to straighten and step aside.',{radius:0.769,engage:1.843,centers:[[0.224,1.843]]}],
     recovery:1.677
   },
+  tove_brail:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Tove Brail',region:'Cinderward',
+    opponentTraining:{vigor:1,endurance:2,dexterity:1,resolve:3,focus:3},
+    move:[57,2.81,0,2.041,'Tove listens at the saucer. Dodge across the three furnace notes as the metal fingers uncurl.',.52],
+    grazes:[[47,.25],[52,.3]],
+    recovery:1.24
+  },
+  iskar_fettle:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Iskar Fettle',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:3,strength:4,dexterity:1},
+    move:[49,2.398,0,2.102,'The little brass cradle tips back. Dodge sideways as the lower jaw swings up from the ground.',.58],
+    recovery:1.23
+  },
+  una_tillot:{
+    group:'register',catalog:'register',register:'brass_ward',name:'Una Tillot',region:'Cinderward',
+    grazes:[[31,.08],[38,.09],[45,.10],[52,.11],[59,.12],[66,.13]],
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[73,2.532,0,2.105,'Leave the line of cold cups before the seventh boils.',{radius:0.439,engage:2.093,centers:[[-.39,2.093],[-.26,2.093],[-.13,2.093],[.13,2.093],[.26,2.093],[.39,2.093],[0,2.093]]}],
+    recovery:1.507
+  },
+  sable_trine:{
+    group:'register',catalog:'register',register:'black_signal',name:'Sable Trine',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[50,2.003,0,2.233,'Step aside when the rain runs upward.',.411],
+    recovery:1.23
+  },
+  orxa_null:{
+    group:'register',catalog:'register',register:'black_signal',name:'Orxa Null',region:'Mirror-Salt Waste',
+    opponentTraining:{endurance:1,dexterity:4,resolve:3,focus:2},
+    move:[48,2.72,0,2.200,'Orxa opens her mouth. Move sideways when the bead in the blue fork answers her.',.54],
+    recovery:1.28
+  },
+  brenz_gloam:{
+    group:'register',catalog:'register',register:'black_signal',name:'Brenz Gloam',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:1,focus:3},
+    move:[92,2.659,0,2.288,'Let the eighth bell pass. When the blue wire slips, move behind the fork.',{radius:0.736,engage:1.923,centers:[[0.183,1.923]]}],
+    recovery:2.016
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

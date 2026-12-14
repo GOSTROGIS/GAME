@@ -7418,5 +7418,89 @@
       "combat": "380d1c4d0a3b6bd93a86025689825a264c63d5cd3d36d7953f943976e09e7392"
     },
     "sheetSha256": "f615dad4a6d99cab21e322ad093e632eb4fb9346447cbc3c828dc3110d12338b"
+  },
+  "register/tove_brail": {
+    "sha256": "c8c9935cfbd8e1b5f4a6b808993c03b0eb7716aa194636c0a6404316881d9d6e",
+    "portrait": "site/factions/brass_ward/tove_brail.png",
+    "portraitSha256": "7a5517400ac829d174d29b1b904f5c720cf89e25f4518b020943d43eb78d74cd",
+    "silhouette": "An amber lens and a milk glass eye over a chipped blue saucer. The prosthetic reaches forward in five separate motions while three notes from the furnace escape the dish.",
+    "rear": "Brass hoops bind the folded hide of her bellows. A chimney bobs at one shoulder above a spring leg and an iron hoof split down the middle.",
+    "views": {
+      "study": "cc362ca59bd317df9f94ba78f42d4563f0f87f70b42dce10f401148c5a0ed625",
+      "side": "396a94a31044aa0df2dbd8264f8bdd2b16fe58d1d0827a99c846e572cfbcf1ae",
+      "rear": "f733d5fe53106e5386c9a8b021efd14a2c0c2a7d3663f54608c544c72d9ba0ed",
+      "combat": "70b678f8be65f434bff3ef7abdd59d7e48fa8a7171e6bd69e8be33e4759d1cfe"
+    },
+    "sheetSha256": "497d3bc3cfe21e91ba74e1d0fa6180df8239cded5b813b6491b545f4bd0b5389"
+  },
+  "register/iskar_fettle": {
+    "sha256": "d774d25d6ea15c7f7bb6a2e62f3337d2e2b40ca18801d3e1ae9b25810a63af57",
+    "portrait": "site/factions/brass_ward/iskar_fettle.png",
+    "portraitSha256": "30a7214f6908b7a31f8859b4b4ca0fd84ab719e7b700f8cb647243fbb31ab978",
+    "silhouette": "A gaunt fitter peers through two different watch glasses. A bare hand steadies Dravik’s wrench while the longer riveted arm hangs loose beside a brass shin.",
+    "rear": "A glossy red sling runs down the spine to a tool pouch. A corrugated line, soiled dressings and open cages expose the shoulder repairs.",
+    "views": {
+      "study": "7fd7f0c33ca232b1490d3894d159d79894a9dce45c867313e1d7f9b4decf071c",
+      "side": "4813fbf94ebe4e7081d69a9ceeff11451766ecb8ceb0b1134bc4853389a22549",
+      "rear": "9e46ffd249900f2fca8ef4d12ab33a6b5a276218694619dcefbf8628677dd2e0",
+      "combat": "dec3267db54223edb1a318ffc7db429818006005b8e01ad22cc01828ff5fd5fe"
+    },
+    "sheetSha256": "efdd039d96535728c34163fb436f98234b51b0a9719c2ef3a7214638b4970120"
+  },
+  "register/una_tillot": {
+    "sha256": "91095cf3c5a97a98fc4ef6ba0b6d4ebbb0ef086b68fd44e185ac24c77fd56ff8",
+    "portrait": "site/factions/brass_ward/una_tillot.png",
+    "portraitSha256": "7423e43300b1d1269e3e9ff5b9cf8d2eafedcfeda86e48f38d5ff8bbda2e5dc8",
+    "silhouette": "A silver thimble below uneven goggle eyes. The seventh beaker boils in her living hand as six frosted cups swing at her belt.",
+    "rear": "A frost-rimed wimple trails above old grey bandages. An iron arm and the opposite shin show rusted joints.",
+    "views": {
+      "study": "cade719a42917bd7f2e973be1984f1f2c473a30ee2c2d5554769c5401bed50d3",
+      "side": "5a2333b06733793ab33b19146e84460627720d5910eb9717d33eced40f05eee2",
+      "rear": "b0176e7d4af0e3c2a24842a44cb23229590e36e375cf6474bb170b6bf4c1a773",
+      "combat": "8ea2098b5fc8452d9b16a874d48c3b77eeef6b324fb0d0c0ff4d8489ed7f3f8c"
+    },
+    "sheetSha256": "0e968b1c57891ae6f28eb780ba3d7d4aaca77f17f951d4d9c840c1509c08465c"
+  },
+  "register/sable_trine": {
+    "sha256": "f96be2629740ecb65e7f289b754bb73146086a83bdc3eb506c6b86fcc5b7fbe0",
+    "portrait": "site/factions/black_signal/sable_trine.png",
+    "portraitSha256": "cd006d543087f28fcd102782a1401bc9734d57e9e63b4c7f257112ac5ac7ecf9",
+    "silhouette": "Three cyan arcs hang behind one fixed star pupil. The keeper draws rain into her open claw and sends a salt shard ahead.",
+    "rear": "Fluted spine plates shelter the living wires. Iridescent rags and a scatter of glass answer the turn of her head.",
+    "views": {
+      "study": "1255a38ee2b48edd126f382c34aa7ca1a8ee7acdac8c4f69f6abfd7be0ee4792",
+      "side": "be92b84a71300c799e61aafe8ad2aa2804dedb6ec14f4ca765b5e190504ea310",
+      "rear": "6260878cf8d63709f481dfc3241b2b4fae3a6eb9629a333b686913e1fc7c9a6b",
+      "combat": "adbfb48f88a4013b7e72953b9d4d28ea1cafb4f6ced237087c55e05b7b34066a"
+    },
+    "sheetSha256": "a9bc0fedc5c90093df2eae8068a198021f5972765d6d4df6dead1f02e7569e40"
+  },
+  "register/orxa_null": {
+    "sha256": "19d38b5c331ceace8c8482d8becf76d0dd357810a622cc836dc1875b5ed08653",
+    "portrait": "site/factions/black_signal/orxa_null.png",
+    "portraitSha256": "1742c8990a71f2e37afd972cb9b55a533a8ad5a6260fe62f2a9de72077c640b1",
+    "silhouette": "A luminous fork hangs above two ribbed horns. Orxa tips back her head, and the bead between the tines carries the note of her scream.",
+    "rear": "The collar stands in black and gold waves. Paired trains bear embroidered leaves and strings of loose bells.",
+    "views": {
+      "study": "df5329f68fbdeb1e488bef73ca14909413774d4c33b14bdf81074bbcd920c32f",
+      "side": "aea265a93134c3abc53797a424287de01dbe1781f91a67cc8281af2430b08ce9",
+      "rear": "329e0423cec1d214f6fd558a8f828707550dd2982aa3203d0e15bccd80c346dc",
+      "combat": "f440e7a2319c3e1c8a3f961cc4ea0650abfea80daf760fd3ee8c5cc7b142f79b"
+    },
+    "sheetSha256": "2d99981f365f457b26cbdd836b6a74ee1ae37a470663e6ace51cda93dfa7f490"
+  },
+  "register/brenz_gloam": {
+    "sha256": "54f419cd1fbc23a5fe7bc779dd824d4c6a09f974e8c51f06d2b567f1c6df30c6",
+    "portrait": "site/factions/black_signal/brenz_gloam.png",
+    "portraitSha256": "1d9686f31ded255ce73dfbb78bbb96992aa611bb82aa1ffd3a608e7bb1abab78",
+    "silhouette": "A crescent of smoked glass lodged behind a single pointed ear. The twin black tines carry glints of blue time. Eight bells at his waist sound in order and the ninth clapper waits until the held wire twists free.",
+    "rear": "Copper filaments bridge the segmented shoulders on top of a torn plum-lined mantle. The plaited locks lift to expose the silver tendons that draw the neck forward at the ninth stroke.",
+    "views": {
+      "study": "15d93b7a9a8acb4b06caa1940777b2d3e1f247d8ca4320dd1e7105d3fc571a0e",
+      "side": "b35535a9ab2881b4bbfa1dc6b73a003f51b8d603825de1eed7ac1cf36aeec3c2",
+      "rear": "f9e1129b94af80fe739cbe0d57ea0ee6fc1560b10cd03b1e58f6336ced1ea7ab",
+      "combat": "2cf82aaf1f66a0b6c6cea6a166cd2962aac539578a01c0960512445e17d38512"
+    },
+    "sheetSha256": "fe46de145c40171e4563822ccffc06625ecb83dd2c9dfd6e3766a5ad6cd592c9"
   }
 }

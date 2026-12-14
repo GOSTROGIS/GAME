@@ -58,6 +58,9 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  orxa_null:{Head:[.0963,.0756,.1935]},
+  sable_trine:{Head:[-.0078,.2943,.2592]},
+  iskar_fettle:{Head:[.001,.4723,.1489]},
   pavel_keat:{Head:[-.0443,.2647,.3609]},
   yule_appen:{Head:[.0153,.3708,.1379]},
   ronnet_try:{Head:[-.0022,.1546,.2834]},

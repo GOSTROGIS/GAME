@@ -1981,7 +1981,7 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 
 * [Burnie Vell](../../../docs/animation/burnie-vell.gif) · `burnievell.py` · Contact falls on frame 48 at 24 fps.
 * [Amon Pleat](../../../docs/animation/amon-pleat.gif) · `amonpleat.py` · Contact falls on frame 49 at 24 fps.
-* [Altan Beech](../../../docs/animation/altan-beech.gif) · `altanbeech.py` · Contact falls on frame 47 at 24 fps.
+* [Altan Beech](../../../docs/animation/altan-beech.gif) · `altanbeech.py` · Contacts fall on frames 31, 39 and 47 at 24 fps.
 * [Jonquil Berrin](../../../docs/animation/jonquil-berrin.gif) · `jonquilberrin.py` · Contact falls on frame 50 at 24 fps.
 * [Selda Ditch](../../../docs/animation/selda-ditch.gif) · `seldaditch.py` · Contact falls on frame 48 at 24 fps.
 * [Gwen Skerry](../../../docs/animation/gwen-skerry.gif) · `gwenskerry.py` · Contact falls on frame 69 at 24 fps.
@@ -1990,9 +1990,9 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 
 Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-song-across-the-shoals). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
 
-* [Petrel Wick](../../../docs/animation/petrel-wick.gif) · `petrelwick.py` · Contact falls on frame 46 at 24 fps.
+* [Petrel Wick](../../../docs/animation/petrel-wick.gif) · `petrelwick.py` · Contact falls on frame 46 at 24 fps. The next two notes echo on frames 52 and 57.
 * [Ronnet Try](../../../docs/animation/ronnet-try.gif) · `ronnettry.py` · Contact falls on frame 49 at 24 fps.
-* [Osse Bellam](../../../docs/animation/osse-bellam.gif) · `ossebellam.py` · Contact falls on frame 53 at 24 fps.
+* [Osse Bellam](../../../docs/animation/osse-bellam.gif) · `ossebellam.py` · Contacts fall on frames 41 and 53 at 24 fps.
 * [Yule Appen](../../../docs/animation/yule-appen.gif) · `yuleappen.py` · Contact falls on frame 50 at 24 fps.
 * [Pavel Keat](../../../docs/animation/pavel-keat.gif) · `pavelkeat.py` · Contact falls on frame 48 at 24 fps.
 * [Petra Doff](../../../docs/animation/petra-doff.gif) · `petradoff.py` · Contact falls on frame 72 at 24 fps.
@@ -2007,3 +2007,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#s
 * [Kiva Meade](../../../docs/animation/kiva-meade.gif) · `kivameade.py` · Contact falls on frame 50 at 24 fps.
 * [Linnet Gowe](../../../docs/animation/linnet-gowe.gif) · `linnetgowe.py` · Contact falls on frame 48 at 24 fps.
 * [Damra Kite](../../../docs/animation/damra-kite.gif) · `damrakite.py` · Contact falls on frame 67 at 24 fps.
+
+### The ninth stroke
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-ninth-stroke). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Tove Brail](../../../docs/animation/tove-brail.gif) · `tovebrail.py` · Contacts fall on frames 47, 52 and 57 at 24 fps.
+* [Iskar Fettle](../../../docs/animation/iskar-fettle.gif) · `iskarfettle.py` · Contact falls on frame 49 at 24 fps.
+* [Una Tillot](../../../docs/animation/una-tillot.gif) · `unatillot.py` · Contacts fall on frames 31, 38, 45, 52, 59, 66 and 73 at 24 fps.
+* [Sable Trine](../../../docs/animation/sable-trine.gif) · `sabletrine.py` · Contact falls on frame 50 at 24 fps.
+* [Orxa Null](../../../docs/animation/orxa-null.gif) · `orxanull.py` · Contact falls on frame 48 at 24 fps.
+* [Brenz Gloam](../../../docs/animation/brenz-gloam.gif) · `brenzgloam.py` · Contact falls on frame 92 at 24 fps.

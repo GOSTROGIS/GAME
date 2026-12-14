@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['tove_brail', {
+    house: 'brass_ward',
+    alt: "Tove raises her blue saucer to the voices, the bellows at her back trailing steam over an iron hand.",
+  }],
+  ['iskar_fettle', {
+    house: 'brass_ward',
+    alt: "Iskar Fettle grips a double-ended wrench beside a vacant cradle. A red leather sling crosses his patched apron beneath unequal glass eyes.",
+  }],
+  ['una_tillot', {
+    house: 'brass_ward',
+    alt: "A silver thimble rests at Una Tillot’s throat beneath two unequal brass lenses. Her seventh cup steams above six frosted cups.",
+  }],
+  ['sable_trine', {
+    house: 'black_signal',
+    alt: "Rain hangs over Sable Trine’s claw beneath three cyan arcs, a star pupil fixed on the audience beside her fuchsia scepter.",
+  }],
+  ['orxa_null', {
+    house: 'black_signal',
+    alt: "Orxa laughs below sweeping horns, a bright bead poised in the blue fork while her long, black fingers conduct an unheard song.",
+  }],
+  ['brenz_gloam', {
+    house: 'black_signal',
+    alt: "Brenz holds a ninth clapper still with a thread of blue light. A smoked glass crescent rises behind his ear opposite the suspended bell.",
+  }],
   ['sidra_weft', {
     house: 'penny_mourners',
     alt: "A face appears inside Sidra Weft’s caned chair seat as she lifts it above the candle lantern.",
