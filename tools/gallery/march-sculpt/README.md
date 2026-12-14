@@ -20,6 +20,8 @@ before deciding which part needs repair.
 3. **Combat and equipment.** Hand the integrator the GLB hash, named joints, measured contact frame, facing, reach and warning. Fit humanoid gear across poses. Check creature [variants](../../../docs/BEAST-VARIANTS.md) and [skill access](../../../docs/YARD-STATS.md) before adding regional encounters.
 4. **Review and publication.** Keep one writer for shared manifests during each promotion. Give that writer the recipe, pose checks, camera settings, model, review notes, four views, motion proof and both receipts from the same export. Recheck the hash after any geometry or animation change.
 
+For a GIF proof, give the rendered frames fixed-width names such as `010.webp`, `012.webp` and `100.webp`. Check the file order before encoding. With two-digit padding, a filename glob puts frame 100 between frames 10 and 12.
+
 ## Restored studio recipes
 
 | Actor | Studio | Script | Joint tested |
