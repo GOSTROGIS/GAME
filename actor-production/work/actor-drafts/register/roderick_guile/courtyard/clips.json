@@ -1,0 +1,20 @@
+{
+  "sha256": "105d43241159ab18ca05745237b3d20bb1dff15e71b044b8487292942cfec8d3",
+  "joint": "Skillet",
+  "bones": 31,
+  "meshes": 29,
+  "animationClips": 6,
+  "sampledVertices": 88862,
+  "movedVertices": 7947,
+  "peakTravelInModelDiagonals": 0.04761699857519792,
+  "changedPixels": 392,
+  "modelPixels": 4505,
+  "stats": {
+    "Attack": 4340,
+    "Hit": 3952,
+    "Idle": 2950,
+    "Move": 4044,
+    "Victory": 2928,
+    "Yield": 4110
+  }
+}
