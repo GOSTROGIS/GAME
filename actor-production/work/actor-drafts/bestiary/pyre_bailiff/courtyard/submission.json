@@ -1,0 +1,13 @@
+{
+  "sha256": "cd49a8a359eb4a92ba2f1bd906e45d3043c7deb640067eaa7cded22521fcbc91",
+  "portrait": "assets/bestiary/forms/ashbound/pyre-bailiff-v1.png",
+  "portraitSha256": "65fb9b25c9f7518de525bb6cbaf4823311121b58f90e2631344a4ea6895a32eb",
+  "silhouette": "A copper blank sits beneath a chimney cap. Three courses of shoulder plates shield a barrel chest, and a leather glove closes around the seal. Watch for its bright face to turn away before it strikes the ground.",
+  "rear": "Deep ash-grey wool folds over a cinched belt, then flares into a heavy skirt. The two front panels lift independently of the back as each boot advances. A hanging hook and three tax dies sway at the hips.",
+  "views": {
+    "study": "ab5c03ee8c0a590046415aa2ec44496240077c20c64a8af86a15560dbe1c983f",
+    "side": "746fd18ad282dbe24d21e038cdd0541d1f4f7546bde0789c6d23281ad1966df2",
+    "rear": "d828d78a2b265c02b32dff49f1848f95e7ab9434a63988e5b39785c8e8fafdfe",
+    "combat": "a0ad60a7f020761ec988de7de2820ab90964ff63b1f558b858d2a8d0368cda1b"
+  }
+}
