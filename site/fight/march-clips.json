@@ -1671,6 +1671,17 @@
       "Yield": 58
     }
   },
+  "dc5e5e89357a8aceeea584fa80e65d1f8e593935b11daca6f90f485e0f2a0572": {
+    "key": "cast/ansa_fan",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "0b9e6c122195b7be10659febc7d034746b80a61fc8dcbc683f8c5a95aa102c1a": {
     "key": "cast/arch_lumen_seraphel_orr",
     "frames": {
@@ -1933,6 +1944,17 @@
       "Hit": 19,
       "Victory": 78,
       "Yield": 54
+    }
+  },
+  "fb805e5dabd7754d423e4e4b278ca003b9fc56f0be32178b804a1c15ed130b98": {
+    "key": "cast/cyr_dial",
+    "frames": {
+      "Idle": 124,
+      "Move": 48,
+      "Attack": 108,
+      "Hit": 28,
+      "Victory": 122,
+      "Yield": 82
     }
   },
   "757e70d7a33b8ffdf5f1a2acb6163a51e124fc28cc80a7dc988b546454486c99": {
@@ -2749,6 +2771,17 @@
       "Yield": 56
     }
   },
+  "3d8f78a4592fa07848444a60d590d72862fb2e71df795e5b6c192cb3d3d5be4e": {
+    "key": "cast/linn_spoke",
+    "frames": {
+      "Idle": 128,
+      "Move": 48,
+      "Attack": 92,
+      "Hit": 32,
+      "Victory": 120,
+      "Yield": 92
+    }
+  },
   "b8d4a10c598a87adaeb0d2a5c1c953ad007d0668a79bc6849b2a642974f5f6fc": {
     "key": "cast/lissi_dell",
     "frames": {
@@ -3079,6 +3112,17 @@
       "Yield": 74
     }
   },
+  "8e763708f64574a3b557e8d52a6bed1ed4f9173a6c49994a184d323691e7a5cb": {
+    "key": "cast/orel_thorn",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "df0d5f5ea2cb779208623b1a726f7501d2bbc76c2471f633730c800be066f978": {
     "key": "cast/orik_senn",
     "frames": {
@@ -3198,6 +3242,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 57
+    }
+  },
+  "a8203071dca995115df2e8947fb7d9f43dcd534fa8e10a80afb29845d7e977da": {
+    "key": "cast/pella_salt",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 94,
+      "Hit": 27,
+      "Victory": 109,
+      "Yield": 83
     }
   },
   "8d6dbdeebf7fdd6849927957762efcc2c87cce4641fcd767c36500af77537274": {
@@ -3473,6 +3528,17 @@
       "Hit": 18,
       "Victory": 66,
       "Yield": 52
+    }
+  },
+  "d87f8b1356e6cc2de8eba2bb122c48ac33bd35b707eba7932ad328fa1a943e47": {
+    "key": "cast/sister_sile",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "c3a07f13d41b334e358cbef3a41bc56cab171130027a719c36a5a7938dbe187f": {

@@ -1357,3 +1357,14 @@ Check Iria’s eye through the glass, the suspended bell on Dane’s crook, Edda
 * [Dane Crook](../../../docs/animation/dane-crook.gif) · `danecrook.py` · Contact falls on frame 52 at 24 fps.
 * [Edda Key](../../../docs/animation/edda-key.gif) · `edda_key.py` · Contact falls on frame 37 at 24 fps.
 * [Aurel Seam](../../../docs/animation/aurel-seam.gif) · `aurelseam.py` · Contact falls on frame 47 at 24 fps.
+
+### The village at noon
+
+Check the balance arm, the dial, the bedstead wheel, the wrist graft and the folded leaves of Ansa’s fan against the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md).
+
+* [Pella Salt](../../../docs/animation/pella-salt.gif) · `pellasalt.py` · Contact falls on frame 54 at 24 fps.
+* [Cyr Dial](../../../docs/animation/cyr-dial.gif) · `cyrdial.py` · Contact falls on frame 54 at 24 fps.
+* [Linn Spoke](../../../docs/animation/linn-spoke.gif) · `linn_spoke.py` · Contact falls on frame 45 at 24 fps.
+* [Orel Thorn](../../../docs/animation/orel-thorn.gif) · `orelthorn.py` · Contact falls on frame 49 at 24 fps.
+* [Ansa Fan](../../../docs/animation/ansa-fan.gif) · `ansafan.py` · Contact falls on frame 47 at 24 fps.
+* [Sister Sile](../../../docs/animation/sister-sile.gif) · `sistersile.py` · Contact falls on frame 56 at 24 fps.

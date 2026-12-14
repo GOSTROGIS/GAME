@@ -1,7 +1,7 @@
 import {publishJournal} from './field-journal.mjs';
 import { currentFaction, currentFactionProse } from '../../packages/content/src/faction-names.js';
 import {publishRegisters,verifyRegisters,registerLink,registers,registerPath} from './factions.mjs';
-import { marchOpponents } from '../../site/fight/march-opponents.mjs';
+import { fighters } from '../../site/fight/encounter.mjs';
 import {marchModelCaption,verifyMarchReviewImages} from './march-model-review.mjs';
 import {after,marchCast,marchPeople,marchEnemies,marchMutants,marchArt,marchPath,marchGroup,publishMarch} from './march-roster.mjs';
 import {processionCast,saintBeasts,saintIds,saintBeastLink} from './procession.mjs';
@@ -79,18 +79,27 @@ const profile = (name, subtitle, img, body, meta, pair) => `<div class="shell pr
 
 await mkdir(out,{recursive:true});
 await Promise.all(['site.css','site.js'].map(x=>copyFile(resolve(root,'site',x),resolve(out,x))));
+// Bundled fighters predate catalog keys and use their original route names.
+const yardIds=new Map([
+  ['origins/bell_warden','bell-warden'],
+  ['bestiary/knucklelatch','knucklelatch'],
+  ['cast/vesper_cant','vesper-cant'],
+]);
+for(const [id,fighter] of Object.entries(fighters)){
+  if(fighter.key)yardIds.set(fighter.key,id);
+}
 function yardPath(key) {
-  if(key==='origins/bell_warden'||key==='bestiary/knucklelatch')return link('fight/');
-  if(key==='cast/vesper_cant')return link('fight/?opponent=vesper-cant');
-  const id=key.split('/')[1];
-  if(marchOpponents[id]?.key===key)return link('fight/?opponent='+encodeURIComponent(id));
-  return '';
+  const id=yardIds.get(key);
+  if(!id)return '';
+  return link('fight/?'+(id==='bell-warden'?'player':'opponent')+'='+encodeURIComponent(id));
 }
 function fightLink(key) {
-  const path=yardPath(key);
-  if(!path)return '';
-  const label=key==='cast/vesper_cant'?'Challenge Vesper in the Sill Yard':'Play the Sill Yard fight';
-  return '<p><a href="'+e(path)+'">'+label+' →</a></p>';
+  const id=yardIds.get(key);
+  if(!id)return '';
+  const name=e(fighters[id].name);
+  const play=e(link('fight/?player='+encodeURIComponent(id)));
+  const challenge=id==='bell-warden'?'':' · <a href="'+e(yardPath(key))+'">Challenge '+name+'</a>';
+  return '<p><a href="'+play+'">Play as '+name+'</a>'+challenge+'</p>';
 }
 const modelLink = key => fightLink(key)+'<p><a href="'+link('models/?entry='+encodeURIComponent(key))+'">Open 3D model study →</a></p>';
 const originCards=[];

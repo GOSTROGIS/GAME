@@ -1,3 +1,4 @@
+import {encounter} from '../../site/fight/encounter.mjs';
 import {legacyProfiles,ranksPerTier} from '../../site/fight/legacy-opponents.mjs';
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
@@ -132,6 +133,35 @@ test('The spare handspan keeps the Saints’ names and individual builds',()=>{
     assert.equal(legacyProfiles[id].region,'Hollow Abbey');
   }
   checkOpponentPresets(ids);
+});
+
+test('The village at noon keeps the Saints’ names and individual builds',()=>{
+  const people=[...order.saints,...INFIRMARY_CAST];
+  const ids=['pella_salt','cyr_dial','linn_spoke','orel_thorn','ansa_fan','sister_sile'];
+  for(const id of ids){
+    assert.equal(legacyProfiles[id].name,people.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+    assert.equal(legacyProfiles[id].region,'Hollow Abbey');
+  }
+  checkOpponentPresets(ids);
+});
+
+test('all twenty Saint keepers can be challenged and played with three independent skill ranks',()=>{
+  const keepers=[...order.saints,...INFIRMARY_CAST.filter(actor=>actor.factionId==='order_of_the_last_bed')];
+  const ids=new Set(keepers.map(actor=>actor.id));
+  assert.equal(ids.size,20);
+  assert.deepEqual(ids,new Set(order.beasts.map(beast=>beast.keeper)));
+  for(const {id,name} of keepers){
+    const fighter=id==='vesper_cant'?'vesper-cant':id;
+    const skills={melee:999,ranged:237,magic:61};
+    const duel=encounter(fighter,{playerId:fighter,skills});
+    assert.equal(duel.playerId,fighter);
+    assert.equal(duel.opponent,fighter);
+    assert.equal(duel.player.stats.name,name);
+    assert.equal(duel.enemy.stats.name,name);
+    assert.deepEqual(duel.player.skills,skills);
+    assert.equal(duel.player.stats.hp,duel.enemy.stats.hp);
+  }
 });
 
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{

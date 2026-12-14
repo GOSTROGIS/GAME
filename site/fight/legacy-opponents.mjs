@@ -1052,6 +1052,42 @@ export const legacyProfiles={
     move:[47,3.395,0,2.576,'Aurel raises the corner of a shroud. Move outside the golden doorway when the linen unfolds.',.53],
     recovery:1.11
   },
+  pella_salt:{
+    group:'cast',name:'Pella Salt',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:3,focus:1},
+    move:[54,2.707,0,2.314,'One pan rises as the staff tilts. Roll clear of the white disc.',{radius:.574,engage:2.133,centers:[[.098,2.133]]}],
+    recovery:1.125
+  },
+  cyr_dial:{
+    group:'cast',name:'Cyr Dial',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,dexterity:1,resolve:2,focus:4},
+    move:[54,2.57,0,2.37,'He looks toward the missing hour. Move past the falling sand as the long hand reverses.',.54],
+    recovery:1.11
+  },
+  linn_spoke:{
+    group:'cast',name:'Linn Spoke',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:3,strength:3,dexterity:1,resolve:1},
+    move:[45,1.812,0,2.302,'The beds turn backwards. Clear the rim as Linn tips the wheel towards you.',.64],
+    recovery:1.03
+  },
+  orel_thorn:{
+    group:'cast',name:'Orel Thorn',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:2,resolve:2,focus:1},
+    move:[49,3.429,0,2.593,'Orel raises his graft and shows the ring under his cuff. Step aside as the thorn halo opens.',.59],
+    recovery:1.14
+  },
+  ansa_fan:{
+    group:'cast',name:'Ansa Fan',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:1,focus:3},
+    move:[47,1.64,0,2.32,'The red eye folds shut. Back away from the sweep as her fan opens.',.76],
+    recovery:1.06
+  },
+  sister_sile:{
+    group:'cast',name:'Sister Sile',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,dexterity:1,resolve:3,focus:2},
+    move:[56,2.42,0,2.34,'Sile raises the basin. Cross the rising steam before five white drops fall.',.54],
+    recovery:1.24
+  },
   kell_argo_steward_shared_exhale:{
     group:'cast',name:'Kell Argo',region:'Ember Gate',
     opponentTraining:{vigor:2,endurance:3,strength:3,dexterity:1,resolve:1},

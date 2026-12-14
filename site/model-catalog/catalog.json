@@ -1,5 +1,5 @@
 {
-  "revision": "c2456a3f0d7031a266bf1bb5312bd0976f26a12e",
+  "revision": "c4c72cc4741953b752980f949736a18f19226dc6",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -4094,58 +4094,58 @@
       }
     },
     "cast/pella_salt": {
-      "model": "work/actor-drafts/cast/pella_salt/pella-salt.glb",
-      "sha256": "816dc73def9a98c4df9dd9c96ffee4366058eda30852e61d1b506287bd8d5708",
-      "bytes": 5442524,
+      "model": "work/actor-drafts/cast/pella_salt/courtyard/model.glb",
+      "sha256": "a8203071dca995115df2e8947fb7d9f43dcd534fa8e10a80afb29845d7e977da",
+      "bytes": 10525660,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c4c72cc4741953b752980f949736a18f19226dc6",
+        "timestamp": 1797210118
       }
     },
     "cast/cyr_dial": {
-      "model": "work/actor-drafts/cast/cyr_dial/cyr-dial.glb",
-      "sha256": "6f106ae72edb25551499bbe1aef9912be2f5dd2fdcb04ca81ae9e98c081f1bff",
-      "bytes": 5156176,
+      "model": "work/actor-drafts/cast/cyr_dial/courtyard/model.glb",
+      "sha256": "fb805e5dabd7754d423e4e4b278ca003b9fc56f0be32178b804a1c15ed130b98",
+      "bytes": 14611708,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c4c72cc4741953b752980f949736a18f19226dc6",
+        "timestamp": 1797210118
       }
     },
     "cast/linn_spoke": {
-      "model": "work/actor-drafts/cast/linn_spoke/linn-spoke.glb",
-      "sha256": "0472092d4749b655dded534bec967c5965deff841e549f7d72ac2e3fc9b5a4cf",
-      "bytes": 6355864,
+      "model": "work/actor-drafts/cast/linn_spoke/courtyard/model.glb",
+      "sha256": "3d8f78a4592fa07848444a60d590d72862fb2e71df795e5b6c192cb3d3d5be4e",
+      "bytes": 13525980,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c4c72cc4741953b752980f949736a18f19226dc6",
+        "timestamp": 1797210118
       }
     },
     "cast/orel_thorn": {
-      "model": "work/actor-drafts/cast/orel_thorn/orel-thorn.glb",
-      "sha256": "1d3191bd4d3e3f15d95757a5ae2ef7a183d7b16950d75c95e8bc5cf7b379e331",
-      "bytes": 5418912,
+      "model": "work/actor-drafts/cast/orel_thorn/courtyard/model.glb",
+      "sha256": "8e763708f64574a3b557e8d52a6bed1ed4f9173a6c49994a184d323691e7a5cb",
+      "bytes": 12877812,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c4c72cc4741953b752980f949736a18f19226dc6",
+        "timestamp": 1797210118
       }
     },
     "cast/ansa_fan": {
-      "model": "work/actor-drafts/cast/ansa_fan/ansa-fan.glb",
-      "sha256": "9b6959e1b0b41038a76e7c1d6adcc4f7a89d7d55d473f762658e7ed36934ddc5",
-      "bytes": 5164360,
+      "model": "work/actor-drafts/cast/ansa_fan/courtyard/model.glb",
+      "sha256": "dc5e5e89357a8aceeea584fa80e65d1f8e593935b11daca6f90f485e0f2a0572",
+      "bytes": 14351360,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c4c72cc4741953b752980f949736a18f19226dc6",
+        "timestamp": 1797210118
       }
     },
     "bestiary/pall_courser": {
@@ -4380,14 +4380,14 @@
       }
     },
     "cast/sister_sile": {
-      "model": "work/actor-drafts/cast/sister_sile/sister-sile.glb",
-      "sha256": "91bd63c3970e460f4e579acf9f3393a643cf4e5ba97873489b345ad7a4c2c7a8",
-      "bytes": 8706164,
+      "model": "work/actor-drafts/cast/sister_sile/courtyard/model.glb",
+      "sha256": "d87f8b1356e6cc2de8eba2bb122c48ac33bd35b707eba7932ad328fa1a943e47",
+      "bytes": 14526824,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "c4c72cc4741953b752980f949736a18f19226dc6",
+        "timestamp": 1797210118
       }
     },
     "cast/orrin_wake": {

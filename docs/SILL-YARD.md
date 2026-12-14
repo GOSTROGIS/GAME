@@ -12,6 +12,8 @@ A gold lane fixes its direction as soon as it appears. [Slag Tapper](https://gos
 
 Visit the [faction registers](https://gostrogis.github.io/GAME/factions/) to follow the testimony of all 33 leaders. In any leader’s account, **Play as** selects that fighter and **Challenge** puts them across the Yard from you. Try [Dorcas Wrenlow against Anka Mire](https://gostrogis.github.io/GAME/fight/?player=dorcas_wrenlow&opponent=anka_mire) to play through the dispute at the floodgate.
 
+Open an illustrated fighter’s profile for **Play as** and **Challenge**. You can take either side of every encounter, including all twenty keepers in the [Saint procession](https://gostrogis.github.io/GAME/factions/order_of_the_last_bed/). The Bell Warden has a player slot only. Try [Sister Sile against Orrin Wake](https://gostrogis.github.io/GAME/fight/?player=sister_sile&opponent=orrin_wake) with the two original wardens facing each other.
+
 [Combat skills and armour](YARD-STATS.md) cover melee, ranged and magic, with shared humanoid growth up to 999 and narrower beast skills. Use Q for Crush, E for Dart, R for Sigil and hold F to guard. Guard just before impact for a free counter. The [combat motion guide](YARD-EXPEDITIONS.md) covers the Blender gestures, linked grips and creature poses. Every faction register now opens with a leader whose account links to the other witnesses.
 
 Under **Stats · Growth**, choose **Practice** to set all six ranks immediately. Choose **Earned** and win to earn marks for the selected fighter. Open Growth between fights to compare both fighters, invest marks or refund ranks. Choose **Gear** and select either wearer. A [travelling outfit](TRAVELLING-GEAR.md) has 27 combinations of head, shoulder and wrist pieces. The preview shows how equipment changes health, damage and speed. **Equip** saves the choices for that fighter and side. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/GAME/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
@@ -1305,6 +1307,56 @@ The master key rises. Circle the shaft before she drives it home and turns the l
 Aurel found the missing name stitched a handspan inside the last hem. He unpicked it and sewed it into the blank line Ada kept beside her husband’s scar. The furnace at Ember Gate missed one breath.
 
 Aurel raises the corner of a shroud. Move outside the golden doorway when the linen unfolds. Contact falls on frame 47 at 24 fps.
+
+## The village at noon
+
+### Pella Salt
+
+[Strike](animation/pella-salt.gif) · [Four views](../site/model-catalog/views/cast-pella_salt.webp) · [Face study](pella-salt-face.jpg)
+
+Pella weighed the piece of linen Aurel had cut from the coat. For the first time in nineteen years one pan fell without a tooth in it. The row of numbers along the beam read twelve, twelve, twelve.
+
+One pan rises as the staff tilts. Roll clear of the white disc. Contact falls on frame 54 at 24 fps.
+
+### Cyr Dial
+
+[Strike](animation/cyr-dial.gif) · [Four views](../site/model-catalog/views/cast-cyr_dial.webp) · [Face study](cyr-dial-face.jpg)
+
+Cyr wound the linen round the missing stroke of noon. A girl in the ward opened her eyes. In her village someone took a breakfast bowl out of the cupboard and saw the blue pattern on it for the first time.
+
+He looks toward the missing hour. Move past the falling sand as the long hand reverses. Contact falls on frame 54 at 24 fps.
+
+### Linn Spoke
+
+[Strike](animation/linn-spoke.gif) · [Four views](../site/model-catalog/views/cast-linn_spoke.webp) · [Face study](linn-spoke-face.jpg)
+
+Linn heard a knock in the bedstead wheel and stopped the cart. In the gap between two spokes she could see the village at noon. The girl was standing there with a blue bowl in both hands.
+
+The beds turn backwards. Clear the rim as Linn tips the wheel towards you. Contact falls on frame 45 at 24 fps.
+
+### Orel Thorn
+
+[Strike](animation/orel-thorn.gif) · [Four views](../site/model-catalog/views/cast-orel_thorn.webp) · [Face study](orel-thorn-face.jpg)
+
+Orel fitted the cracked rim of the bowl to the graft under his cuff. The rim took root. For one sharp moment he could feel the girl’s pulse alongside his own. He sent Ansa to the gate.
+
+Orel raises his graft and shows the ring under his cuff. Step aside as the thorn halo opens. Contact falls on frame 49 at 24 fps.
+
+### Ansa Fan
+
+[Strike](animation/ansa-fan.gif) · [Four views](../site/model-catalog/views/cast-ansa_fan.webp) · [Face study](ansa-fan-face.jpg)
+
+Ansa opened the fan she had made for the girl. Out came the breath the furnace had missed. At Ember Gate, Kell heard the intake say a name and saw the clerk put a paid hour against it.
+
+The red eye folds shut. Back away from the sweep as her fan opens. Contact falls on frame 47 at 24 fps.
+
+### Sister Sile
+
+[Strike](animation/sister-sile.gif) · [Four views](../site/model-catalog/views/cast-sister_sile.webp) · [Face study](sister-sile-face.jpg)
+
+Sile washed the blue bowl in her basin. The girl was the only patient whose bath had left the water clear. Sile let Sella cut the handle from the cradle, laid the basin inside and took her hands away.
+
+Sile raises the basin. Cross the rising steam before five white drops fall. Contact falls on frame 56 at 24 fps.
 
 ## Bring a reviewed fighter into the yard
 

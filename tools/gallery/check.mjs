@@ -1,3 +1,4 @@
+import {fighters} from '../../site/fight/encounter.mjs';
 import actionReviews from '../../site/model-catalog/action-reviews.json' with {type:'json'};
 import {registerArt} from './register-art.mjs';
 import { currentFaction } from '../../packages/content/src/faction-names.js';
@@ -62,6 +63,7 @@ for(const name of sheets){
 }
 console.log('Decoded '+sheets.length+' linked four-view sheets');
 
+const playableProfiles = new Set();
 const visiblePairs = new Set();
 const creatureIllustrations = new Map();
 for (const match of modelPage.matchAll(/<article class="card model-card" data-model-card data-key="([^"]+)"[\s\S]*?<\/article>/g)) {
@@ -72,6 +74,15 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   const front = 'models/front/'+key.replace('/','-')+'.webp';
   if (sources.length!==2 || sources[0]===sources[1] || sources[1]!==base+front || !profilePath?.startsWith(base)) throw Error('Invalid art pair for '+key);
   const profileHtml = await readFile(resolve(out,profilePath.slice(base.length).split('#')[0],'index.html'),'utf8');
+  const fighterId=key==='origins/bell_warden'?'bell-warden':key==='cast/vesper_cant'?'vesper-cant':key.split('/')[1];
+  if(Object.hasOwn(fighters,fighterId)){
+    const id=encodeURIComponent(fighterId);
+    const play='href="'+base+'fight/?player='+id+'"';
+    const challenge='href="'+base+'fight/?opponent='+id+'"';
+    if(!profileHtml.includes(play)||(fighterId!=='bell-warden'&&!profileHtml.includes(challenge)))
+      throw Error('Missing playable profile link for '+key);
+    playableProfiles.add(fighterId);
+  }
   if (key.startsWith('cast/') && wardCast.some(x=>key==='cast/'+x.id) && !saintIds.includes(key.slice(5))) {
     const id=key.slice(5);
     if(actionReviews[key]?.portrait!=='site/infirmary/'+id+'.webp' ||
@@ -97,6 +108,10 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   }
   visiblePairs.add(key);
 }
+for(const id of Object.keys(fighters)){
+  if(!playableProfiles.has(id))throw Error('No catalog profile for fighter '+id);
+}
+console.log('Verified direct Yard links for '+playableProfiles.size+' playable profiles.');
 const expectedActors = [
   ...[...registerArt.keys()].filter(id=>actionReviews['register/'+id]).map(id=>'register/'+id),
   ...wardCast.filter(x=>!saintIds.includes(x.id)).map(x=>'cast/'+x.id),
