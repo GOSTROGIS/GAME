@@ -1,0 +1,20 @@
+{
+  "sha256": "84779f63cabc92266c92a56485415312c90b88a503c8991d1c047fd17e455dba",
+  "joint": "Debtor",
+  "bones": 26,
+  "meshes": 12,
+  "animationClips": 6,
+  "sampledVertices": 48690,
+  "movedVertices": 1211,
+  "peakTravelInModelDiagonals": 0.009932277299366821,
+  "changedPixels": 126,
+  "modelPixels": 5108,
+  "stats": {
+    "Attack": 4500,
+    "Hit": 3716,
+    "Idle": 2691,
+    "Move": 3764,
+    "Victory": 3147,
+    "Yield": 3238
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "1f9115289e4a632ff6b208a72aae445a6187dfc69cbeaa9e1faabf8bc463f658",
+  "portrait": "assets/bestiary/forms/ashbound/redaction-warden-v1.png",
+  "portraitSha256": "f1129a280cc24440bd887bf506ab1f95a11827993071c71cfdc6b7fb5cc9a9ef",
+  "silhouette": "A vertical gap divides the visor, collar and dark wool coat. The steel brackets widen with both halves of the helmet, then snap inward. A cylindrical archive seal tops the long staff.",
+  "rear": "Overlapping rounded pauldrons flank the split collar. Dark lining and ragged outer panels part around the boots. Three capped scrolls hang from the right hip.",
+  "views": {
+    "study": "eca09fd57a9e41b92e65b168897962e9f445e8b8492732739ed2feaea7f14175",
+    "side": "567f4d147b841f450839a05abb949648a34f84a7795fc10cde6e8cff563ae489",
+    "rear": "7d9ea640bbfb2dc4f825d3600afcd22ac955cf61a9376c9068c877c557c6bb9d",
+    "combat": "4e4dfd926abd83340df785eb4e131e4f297e87abea7b9869410f85108c5f5b61"
+  }
+}
