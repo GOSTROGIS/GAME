@@ -1,0 +1,13 @@
+{
+  "sha256": "358b16c2a95a1dc2093f7cd27ecafc21241d67dbc1dbfc32fa81094ad600c413",
+  "portrait": "site/factions/noon_exiles/altan_beech.png",
+  "portraitSha256": "c560ca19f2741df9555be7b6b941955242ed5cc1ab89c71977bc07f590babb61",
+  "silhouette": "Unblinking yellow eyes beneath a broad level brim. His shadow sprouts the first tree.",
+  "rear": "An exile’s missing road runs down the spine as a procession of noon marks.",
+  "views": {
+    "study": "7a25ba9492318134f1d0a6e1822d4b3d510f1a20b53ec9fda41ec6944e3b89ae",
+    "side": "d345b83ebbbe24edbdfd23f3129ad70b50e35c6355e99f3085f943b430719007",
+    "rear": "053f395d80b2959636b2a708529ae9a91af2a58cb5c89940b26bac2574de54f9",
+    "combat": "aa9431e99ee713e4dcc6d78da2caedc56a4d854f046d9ab397c35c303880dd7e"
+  }
+}

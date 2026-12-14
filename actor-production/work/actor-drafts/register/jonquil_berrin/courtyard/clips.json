@@ -1,0 +1,20 @@
+{
+  "sha256": "3f3c8c352e6a23858e9648612c1f58d5e09054e8b9f41f9bebae72a8bea23551",
+  "joint": "Pear",
+  "bones": 37,
+  "meshes": 21,
+  "animationClips": 6,
+  "sampledVertices": 56579,
+  "movedVertices": 1178,
+  "peakTravelInModelDiagonals": 0.011930130585823186,
+  "changedPixels": 34,
+  "modelPixels": 6360,
+  "stats": {
+    "Attack": 6536,
+    "Hit": 6916,
+    "Idle": 4671,
+    "Move": 7014,
+    "Victory": 5173,
+    "Yield": 6049
+  }
+}
