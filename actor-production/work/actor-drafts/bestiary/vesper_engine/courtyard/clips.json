@@ -1,0 +1,20 @@
+{
+  "sha256": "8acc9877ea1c508eb0b0d96e5953f26415649cc84a95d18c507ee340d8374d7d",
+  "joint": "Wheel",
+  "bones": 25,
+  "meshes": 6,
+  "animationClips": 6,
+  "sampledVertices": 29588,
+  "movedVertices": 3115,
+  "peakTravelInModelDiagonals": 0.054553487116444595,
+  "changedPixels": 480,
+  "modelPixels": 4814,
+  "stats": {
+    "Attack": 7473,
+    "Hit": 5677,
+    "Idle": 5322,
+    "Move": 7149,
+    "Victory": 5804,
+    "Yield": 6133
+  }
+}

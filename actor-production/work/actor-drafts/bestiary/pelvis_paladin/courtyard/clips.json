@@ -1,0 +1,20 @@
+{
+  "sha256": "87d5aa746f482388d30ad92ab34c8e5c3b1f96839734972b99769177cd177ab8",
+  "joint": "Girdle0",
+  "bones": 18,
+  "meshes": 5,
+  "animationClips": 6,
+  "sampledVertices": 20340,
+  "movedVertices": 5020,
+  "peakTravelInModelDiagonals": 0.14298154910649788,
+  "changedPixels": 5515,
+  "modelPixels": 8169,
+  "stats": {
+    "Attack": 10405,
+    "Hit": 10101,
+    "Idle": 9302,
+    "Move": 11403,
+    "Victory": 9612,
+    "Yield": 10066
+  }
+}
