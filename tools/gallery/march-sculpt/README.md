@@ -1963,3 +1963,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#s
 * [Willow Quay](../../../docs/animation/willow-quay.gif) · `willow.py` · Contact falls on frame 50 at 24 fps.
 * [Polly Ven](../../../docs/animation/polly-ven.gif) · `polly.py` · Contact falls on frame 48 at 24 fps.
 * [Elsa Mink](../../../docs/animation/elsa-mink.gif) · `elsa.py` · Contact falls on frame 63 at 24 fps.
+
+### The letter and the locked door
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-letter-and-the-locked-door). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Matty Wickes](../../../docs/animation/matty-wickes.gif) · `mattywickes.py` · Contact falls on frame 47 at 24 fps.
+* [Orlo Fenwick](../../../docs/animation/orlo-fenwick.gif) · `orlofenwick.py` · Contact falls on frame 49 at 24 fps.
+* [Bolette Venn](../../../docs/animation/bolette-venn.gif) · `bolettevenn.py` · Contact falls on frame 54 at 24 fps.
+* [Pello March](../../../docs/animation/pello-march.gif) · `pellomarch.py` · Contact falls on frame 50 at 24 fps.
+* [Len Hodges](../../../docs/animation/len-hodges.gif) · `lenhodges.py` · Contact falls on frame 48 at 24 fps.
+* [Bel Crowfoot](../../../docs/animation/bel-crowfoot.gif) · `belcrowfoot.py` · Contact falls on frame 67 at 24 fps.

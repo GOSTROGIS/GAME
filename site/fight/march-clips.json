@@ -6940,6 +6940,17 @@
       "Yield": 83
     }
   },
+  "2586dbe7082aa9d598bf5cb558799f057a946082c01f08e75385e78b63f45233": {
+    "key": "register/bel_crowfoot",
+    "frames": {
+      "Idle": 147,
+      "Move": 46,
+      "Attack": 116,
+      "Hit": 31,
+      "Victory": 152,
+      "Yield": 92
+    }
+  },
   "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487": {
     "key": "register/bel_surn",
     "frames": {
@@ -6982,6 +6993,17 @@
       "Hit": 25,
       "Victory": 102,
       "Yield": 84
+    }
+  },
+  "8a34196900ec84074c66cf355d336b5a92f74a8888cd3844e0be6eb0264cdcc2": {
+    "key": "register/bolette_venn",
+    "frames": {
+      "Idle": 112,
+      "Move": 49,
+      "Attack": 94,
+      "Hit": 29,
+      "Victory": 108,
+      "Yield": 87
     }
   },
   "7fc75e93fda5b6651819298091e954757b53b87044c29a50f2337fac7852eca6": {
@@ -7413,6 +7435,17 @@
       "Yield": 69
     }
   },
+  "1885e2dee84e0fa76b171dadaf7e6605f1ea4f0df0cb0bc3bcc334b5522d402f": {
+    "key": "register/len_hodges",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "381738f681d5b991f0d07545c4d0e67949371c858e0ea4eef250600e82e4d65e": {
     "key": "register/lida_parry",
     "frames": {
@@ -7476,6 +7509,17 @@
       "Attack": 94,
       "Hit": 28,
       "Victory": 104,
+      "Yield": 84
+    }
+  },
+  "94c0b8a202ae57a572daed64247bb2fa3e3a412c6083f84e1d3e57d49bbf4ce4": {
+    "key": "register/matty_wickes",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
       "Yield": 84
     }
   },
@@ -7600,6 +7644,17 @@
       "Yield": 64
     }
   },
+  "2882ace97c76b9a164f131b472e8dc72f012bbc0bf1f117bce9c1d9ab1d3f880": {
+    "key": "register/orlo_fenwick",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "2913299017a2ad0fa0134853cef646a083b3e5e76a7fd1235656083007a4bf48": {
     "key": "register/orrabas",
     "frames": {
@@ -7620,6 +7675,17 @@
       "Hit": 24,
       "Victory": 78,
       "Yield": 68
+    }
+  },
+  "e78df4b284836108c5d9d019a5acdadb2bf623450e3eed343141152cb65c3035": {
+    "key": "register/pello_march",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "2bd58ac1c0efbbfc0fd80f7a89b61d8eef017dcaca09a3455dfbde8de7e059dd": {

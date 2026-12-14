@@ -130,6 +130,18 @@ test('six fighters in six ways to find the shore train distinct builds at equal 
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the letter and the locked door train distinct builds at equal cost',()=>{
+  const witnesses={"matty_wickes": "fen_post", "orlo_fenwick": "penny_mourners", "bolette_venn": "bitter_guard", "pello_march": "ash_porters", "len_hodges": "lock_brethren", "bel_crowfoot": "pale_assize"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

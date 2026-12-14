@@ -3668,6 +3668,56 @@ Three witnesses saw the prisoner raise a clenched fist. Elsa gave each a differe
 
 Look for her thumb to lock over the last finger and slip past the open palm. Contact falls on frame 63 at 24 fps.
 
+## The letter and the locked door
+
+### Matty Wickes
+
+[Strike](animation/matty-wickes.gif) · [Four views](../site/model-catalog/views/register-matty_wickes.webp) · [Face study](matty-wickes-face.jpg)
+
+Matty pours the oil left in his funnel into a little blue cup. Three spoonfuls after the last delivery. Somebody along his route has fallen in love.
+
+Matty counts three drops into the cup. Step sideways as his wrist tips the first one out. Contact falls on frame 47 at 24 fps.
+
+### Orlo Fenwick
+
+[Strike](animation/orlo-fenwick.gif) · [Four views](../site/model-catalog/views/register-orlo_fenwick.webp) · [Face study](orlo-fenwick-face.jpg)
+
+Orlo locked the empty stool in the coal shed after the wake. A wet paw mark had appeared on its seat. By morning a second print waited on the inside of the door.
+
+The usher raises the empty seat. Dodge the wet paw mark when the candle bends. Contact falls on frame 49 at 24 fps.
+
+### Bolette Venn
+
+[Strike](animation/bolette-venn.gif) · [Four views](../site/model-catalog/views/register-bolette_venn.webp) · [Face study](bolette-venn-face.jpg)
+
+Bolette rubbed cloves over her nose and slid Calder’s sample under the table. The woman at the head of the queue had brought her tax in a thimble. Her eyes were still red.
+
+Follow the pale sample and leave its landing point. Contact falls on frame 54 at 24 fps.
+
+### Pello March
+
+[Strike](animation/pello-march.gif) · [Four views](../site/model-catalog/views/register-pello_march.webp) · [Face study](pello-march-face.jpg)
+
+Pello shook the ash out of the basket liner and a birthday card fell into his lap. There were sixty more tucked into the seam. The handwriting got smaller each year.
+
+Watch his eyes leave the birthday card. Contact falls on frame 50 at 24 fps.
+
+### Len Hodges
+
+[Strike](animation/len-hodges.gif) · [Four views](../site/model-catalog/views/register-len_hodges.webp) · [Face study](len-hodges-face.jpg)
+
+Len oils every hinge in the chapel on Saturday night except the one nearest the choir. On Sunday he opens the door a finger’s breadth and waits for the note.
+
+The hinges sing as the door turns. Slip past the open edge before the ring falls. Contact falls on frame 48 at 24 fps.
+
+### Bel Crowfoot
+
+[Strike](animation/bel-crowfoot.gif) · [Four views](../site/model-catalog/views/register-bel_crowfoot.webp) · [Face study](bel-crowfoot-face.jpg)
+
+The court counts every crumb against the baker’s family. Bel sweeps the table with the insides of her sleeves. Her brother knows to wait behind the mill with a paper bag.
+
+Slip past the swinging purse when the heel of the loaf rises above her shoulder. Contact falls on frame 67 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

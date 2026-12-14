@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['matty_wickes', {
+    house: 'fen_post',
+    alt: "Three drops hang above the blue cup Matty Wickes holds in the marsh. Letters fill his pockets below a basket of four burning lamps.",
+  }],
+  ['orlo_fenwick', {
+    house: 'penny_mourners',
+    alt: "Orlo Fenwick carries a stool marked by a wet paw print. A caged candle lights his coin sash and paper collar.",
+  }],
+  ['bolette_venn', {
+    house: 'bitter_guard',
+    alt: "Bolette Venn raises a flask over a row of graduated spoon bowls. Clove dust flecks her nose under a white hood pinned with thorns.",
+  }],
+  ['pello_march', {
+    house: 'ash_porters',
+    alt: "Pello March clutches a birthday card against his chest. More painted cards rise through the ash in his wicker basket.",
+  }],
+  ['len_hodges', {
+    house: 'lock_brethren',
+    alt: "Len Hodges carries an oilcan with a long curved spout. Brass bells hang at his waist beside a green chapel door with iron hinges.",
+  }],
+  ['bel_crowfoot', {
+    house: 'pale_assize',
+    alt: "Bel Crowfoot holds a scored loaf on an oven paddle. Crumbs spill from her sleeves under a headdress pinned with the scales of the court.",
+  }],
   ['arthur_pennel', {
     house: 'drowned_pilots',
     alt: "Arthur Pennel braces a seven-ringed brass horn at the quay. His red watch cap and torn yellow cape catch the light of the harbour lamps.",

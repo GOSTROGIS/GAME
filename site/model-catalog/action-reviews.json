@@ -7082,5 +7082,89 @@
       "combat": "d0a797e37210634108c45b41d11678e57eb75678f175bc4a3f2f8dd9e9896bbb"
     },
     "sheetSha256": "483a4dbeac0da3933e0107e13f966784971e01af29b445302c2c869eceaf3b35"
+  },
+  "register/matty_wickes": {
+    "sha256": "94c0b8a202ae57a572daed64247bb2fa3e3a412c6083f84e1d3e57d49bbf4ce4",
+    "portrait": "site/factions/fen_post/matty_wickes.png",
+    "portraitSha256": "f352a4605a5f2f83282e7b9842e84b98ffdcffb4df019ededbe0515855e48830",
+    "silhouette": "A chipped grin under white ringlets, tin funnel held high beside a coat covered with waxed letters. The little blue cup tips three burning drops in a fan.",
+    "rear": "A tall cage with curved ribs and a woven wicker base holds four lighted lamps. The flames stir individually as the basket rocks against his shoulders.",
+    "views": {
+      "study": "048297757a08bad61181b8c21a0f68e8428d6fbd6559d9c263bbc90ed74ec675",
+      "side": "44bc94e8c5e91d1b7e45f68428549e2717ff6b741c491dd29c45849608570658",
+      "rear": "ca3cb25c21724af47f05adc0f13ea747a93ab122f1334775c5ab45f6e23e7d78",
+      "combat": "414e4ed434788b10b980f2069e02638ea63e150fb577e7bd10f3da6570589d40"
+    },
+    "sheetSha256": "2040f94733f958f573b7d15ff502acbde7844ff406070f764b77a2ff0ad87326"
+  },
+  "register/orlo_fenwick": {
+    "sha256": "2882ace97c76b9a164f131b472e8dc72f012bbc0bf1f117bce9c1d9ab1d3f880",
+    "portrait": "site/factions/penny_mourners/orlo_fenwick.png",
+    "portraitSha256": "e226b0ffc7c273845466dabaca2b730ecc47d1379cfeddd9222dc90a83202e81",
+    "silhouette": "Narrow shoulders, a collar of folded service sheets and twenty linked pennies on claret velvet. Orlo carries a caged candle and a stool with a wet paw mark.",
+    "rear": "The long coat splits below the waist. The stool legs splay out from its seat and a wick flickers inside the iron cage.",
+    "views": {
+      "study": "47f87a40f45f043bb444c42431136b768571f8c257e0af9baa4d56c2a1cb1fbb",
+      "side": "33b1053569cc2ea2c00a386af443f13c20fd8cc8ef4f928ba004aa2af648b31f",
+      "rear": "f9c50212848db95f4740d9758f079a3c7132124e3bc4ddef4bc0abe3cd92eb7d",
+      "combat": "d5d5ace6e75bb51e9d169a0e48b367c69efd90e3d608e1d4821ac46c72e4047c"
+    },
+    "sheetSha256": "458b954a51a1b5798006a53c3a4d087f36b4229c9b6321df3f03bb6d385de598"
+  },
+  "register/bolette_venn": {
+    "sha256": "8a34196900ec84074c66cf355d336b5a92f74a8888cd3844e0be6eb0264cdcc2",
+    "portrait": "site/factions/bitter_guard/bolette_venn.png",
+    "portraitSha256": "a89a3d9947d546fcce425d6bfd6d60867679c3e6a72870d4f2f3606dd96141a9",
+    "silhouette": "A wide, flat nose dusted with cloves. The two samples pass each other above the hands and the pale one releases a shower of salt.",
+    "rear": "The tasting bandolier crosses the back. Service buckles hang between the shoulder blades.",
+    "views": {
+      "study": "73da5fda99191434fd7507fc7bfd7193b01ded6d17fb2cef4f4d27960a416a6e",
+      "side": "016e9dbdcd5c4ff6d7bdcdeca90118a395a743f0fba98fbf10bd19bf1f829bd7",
+      "rear": "6de713b94f22f58224cbf9e42a3d49754d4d2a8f38c4cd82f494aac035da5f46",
+      "combat": "1dc043f6c540738b6616240894056ec5a89c2f2386d1842a3ec3e226445e0c7c"
+    },
+    "sheetSha256": "55e0e5b89b9b412f4d77f71cda8d47d66a7aebf7a8e707de271970d979a21b03"
+  },
+  "register/pello_march": {
+    "sha256": "e78df4b284836108c5d9d019a5acdadb2bf623450e3eed343141152cb65c3035",
+    "portrait": "site/factions/ash_porters/pello_march.png",
+    "portraitSha256": "59501c12aced73d81a6e8343dbb145a9a7d37fe5f76bec3e946e7a8ab63df05f",
+    "silhouette": "A lined cap covers his ears. He turns a single card toward his eyes before bringing the long rake down.",
+    "rear": "Crossed canes bind the pannier. Seventeen birthday cards rise out of the upper ash layer, with separate hinges for each half.",
+    "views": {
+      "study": "8da1ee039f1a4da3727cb3d361d8437dc05e66137b901a0760467e108c33ef85",
+      "side": "89eb05a013b4e27c55938f5803566306e7d71ce5ce89d61c6d749a672fd940a9",
+      "rear": "df8d270e9edb242638e2e22fe6d4550e406b52c5b7815ec6acd3da5c1af9f08a",
+      "combat": "174f18e0be0f32275ac5e704d6998c83b21f627aa714b3db0c55ced921e49775"
+    },
+    "sheetSha256": "486291992359091ff061404dcc6dd8eb3be5a7a521d412c4342d3b8c228c0b20"
+  },
+  "register/len_hodges": {
+    "sha256": "1885e2dee84e0fa76b171dadaf7e6605f1ea4f0df0cb0bc3bcc334b5522d402f",
+    "portrait": "site/factions/lock_brethren/len_hodges.png",
+    "portraitSha256": "3bbc71cde7f1df04d1f7ca656b8a8be5c9e02604d65dc536976d9ebdbb861acb",
+    "silhouette": "An oil drop hangs off the end of Len's curved spout. He turns the five chapel boards edge on and the knocker falls with a single high note. Oily whiskers separate under the laugh.",
+    "rear": "The leather straps cross rows of open copper links. Worn battens and a ragged lower edge distinguish the inner face of the green door.",
+    "views": {
+      "study": "dbf3341fdb6fbcacfee2b2f28833400671d431e2ffc3ae85c596dda2f00b0737",
+      "side": "fa3f0c97dd375e54baa5354ded5058b44a17f493273987fbc1f30fd59f0c2143",
+      "rear": "6e7e6b3be90ee960e372a08a93d6f8090c7bb0f8bfbf6ceddafa5a65efeaf482",
+      "combat": "336de032718e0c3cf31f973829e4d7672b2516207f4d991b88212857f9d3d13c"
+    },
+    "sheetSha256": "68883ee6791a7c0726fe9145f8f9a4474ce374e60d23d1e1badea0686a7fcaaa"
+  },
+  "register/bel_crowfoot": {
+    "sha256": "2586dbe7082aa9d598bf5cb558799f057a946082c01f08e75385e78b63f45233",
+    "portrait": "site/factions/pale_assize/bel_crowfoot.png",
+    "portraitSha256": "b69262f595a961b697f1d9c5acad8e3fd57a6834a44190a47e2ae70fa2929cd2",
+    "silhouette": "Kohl on one lid, a pinned balance on a floury toque and broad knotted forearms. The oven peel swings over the baker’s shoulder, carrying a cross-scored crust. In Victory she slips a handful of crumbs into her sleeve.",
+    "rear": "Folded ties knot under the toque. Deep blue pleats part around worn boots beneath a quilted red belt and flour-stained apron with six pockets.",
+    "views": {
+      "study": "c0a95af1a3893cc597250b9f9fecbcd261b7533104f619bba8c2d29a37ada7c7",
+      "side": "00b48dbda1926a98080b913c9929edd4055bb4df0604630210b2a9da3de21a3b",
+      "rear": "16c6d83f9242d2526bedca3cb0aa14444559cc71a249e224c3fbbbd89fca8154",
+      "combat": "dcbebb17678fd2d57fb04e7caff300d1cc12abce83a58c1405b205297766b00f"
+    },
+    "sheetSha256": "c96ff6d8861dbaecf8b01d166799ead6fe269514a54758438284236dec6ddf41"
   }
 }

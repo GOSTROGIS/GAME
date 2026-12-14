@@ -824,6 +824,42 @@ export const legacyProfiles={
     move:[63,1.834,0,2.117,'Look for her thumb to lock over the last finger and slip past the open palm.',{radius:0.643,engage:1.191,centers:[[-0.189,1.191]]}],
     recovery:1.677
   },
+  matty_wickes:{
+    group:'register',catalog:'register',register:'fen_post',name:'Matty Wickes',region:'Warden Reed',
+    opponentTraining:{vigor:2,endurance:2,dexterity:2,resolve:1,focus:3},
+    move:[47,2.81,0,1.994,'Matty counts three drops into the cup. Step sideways as his wrist tips the first one out.',.7833],
+    recovery:1.22
+  },
+  orlo_fenwick:{
+    group:'register',catalog:'register',register:'penny_mourners',name:'Orlo Fenwick',region:'Cairnmarket',
+    opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:3,resolve:2},
+    move:[49,2.264,0,2.109,'The usher raises the empty seat. Dodge the wet paw mark when the candle bends.',.58],
+    recovery:1.23
+  },
+  bolette_venn:{
+    group:'register',catalog:'register',register:'bitter_guard',name:'Bolette Venn',region:'Salt Watch',
+    opponentTraining:{vigor:2,endurance:1,dexterity:1,resolve:4,focus:2},
+    move:[54,2.573,0,2.269,'Follow the pale sample and leave its landing point.',{radius:0.379,engage:2.194}],
+    recovery:1.19
+  },
+  pello_march:{
+    group:'register',catalog:'register',register:'ash_porters',name:'Pello March',region:'Ember Gate',
+    opponentTraining:{vigor:1,endurance:4,strength:3,dexterity:1,focus:1},
+    move:[50,2.096,0,2.421,'Watch his eyes leave the birthday card.',.411],
+    recovery:1.23
+  },
+  len_hodges:{
+    group:'register',catalog:'register',register:'lock_brethren',name:'Len Hodges',region:'Sluice Chapel',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:4,resolve:1,focus:1},
+    move:[48,2.55,0,1.974,'The hinges sing as the door turns. Slip past the open edge before the ring falls.',.55],
+    recovery:1.23
+  },
+  bel_crowfoot:{
+    group:'register',catalog:'register',register:'pale_assize',name:'Bel Crowfoot',region:'Pale Measure',
+    opponentTraining:{vigor:3,endurance:1,strength:4,resolve:2},
+    move:[67,2.418,0,2.396,'Slip past the swinging purse when the heel of the loaf rises above her shoulder.',{radius:0.702,engage:1.716,centers:[[-0.073,1.716]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

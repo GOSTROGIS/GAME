@@ -58,6 +58,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  len_hodges:{Head:[-.0091,.3619,.309]},
+  bolette_venn:{Head:[-.002,.2748,.245]},
   willow_quay:{Head:[.0003,.0095,.3281]},
   // The cap sits between two silk pins that move above the brim.
   // Center the brooch on the hairline, above the goggles.
