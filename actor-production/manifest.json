@@ -58561,6 +58561,222 @@
     "work/actor-drafts/bestiary/lintel_sow/courtyard/submission.json": {
       "bytes": 837,
       "sha256": "5401a284e4b25c317fce8608e6c35bcb7f380a76fd840837e11a719f0e3e4970"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/model.glb": {
+      "bytes": 3999252,
+      "sha256": "8de1b82b0cd19201e7cc269176bf83a0b0920544766562bb26a7441d6ed4f8f3"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/review.json": {
+      "bytes": 330,
+      "sha256": "5be90662e482c1002697e5547c292fefe69f48306d6577cb2e3531703a40f712"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/webgl.json": {
+      "bytes": 438,
+      "sha256": "20b810b41ab00eb9e11f1ddc286c972367c8ed52c3200ede11d91774e66f03c4"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/clips.json": {
+      "bytes": 438,
+      "sha256": "43072bc50aaa51fe62315426161411f8891046bdf9c80598e983141457204166"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/front.webp": {
+      "bytes": 50040,
+      "sha256": "9a3e51bd5e3eb4dcdb1f1045641dce9c42e1e2b771a7e3c6af3ad90a514d571a"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/side.webp": {
+      "bytes": 33986,
+      "sha256": "b2fd4c8606ab45815c3962fbad1582997f0672f8614432114db2051ecfe7d984"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/rear.webp": {
+      "bytes": 36126,
+      "sha256": "ffd4ce5547abbd88d48f386a95fa864ce10e5bf899bcd9d3f81e661c62fea12d"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/combat.webp": {
+      "bytes": 44178,
+      "sha256": "f4f698855640321fe2c641c0af1e5e1d10f7e144abbd95315e81f6b9a203c61c"
+    },
+    "work/actor-drafts/cast/mott_vane/courtyard/submission.json": {
+      "bytes": 811,
+      "sha256": "71e13c3b3768a1e392a14ffd58aa2297970c7bdb17680e683b2918d016ba9dcf"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/model.glb": {
+      "bytes": 10971292,
+      "sha256": "d319a7a71e66c3829e32b185b4ca30cb88889f4f1118009fae3368c8b3b7563c"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/review.json": {
+      "bytes": 411,
+      "sha256": "e6c746b05eb69edeee0a1d40f1c6b2fb235a066e435d9badcc601aad48722622"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/webgl.json": {
+      "bytes": 438,
+      "sha256": "fde841866a244f47beefa0a703d662ef3df0ebd691512285bbb7ea7c1f767db3"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/clips.json": {
+      "bytes": 438,
+      "sha256": "89527f403c59c2c689b51ea54c2e98c6c59287e1b67e98cb7b4be90c46460a5b"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/front.webp": {
+      "bytes": 52512,
+      "sha256": "af05a387ffdf10fc834a49891354ec53f325d521f83efc3692cb000eefed8389"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/side.webp": {
+      "bytes": 28986,
+      "sha256": "94220544ed6b59e6598739aa3eaf8545851ea947c07eb27c35331955a1d128c8"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/rear.webp": {
+      "bytes": 56170,
+      "sha256": "fd6ff23f4c8710d9e4adc98f6dbb4adc250783ad3f9c864aa4e8594881a64581"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/combat.webp": {
+      "bytes": 49742,
+      "sha256": "c7924613f8288b91e61d2e400982b0f16f8a54275d2d3146456a49f41013cd19"
+    },
+    "work/actor-drafts/cast/wound_scribe_keth/courtyard/submission.json": {
+      "bytes": 884,
+      "sha256": "e3a4f9906e7703182f1d8570f20da620f86d7ffc22de267a86dabca3961b6a68"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/model.glb": {
+      "bytes": 4179556,
+      "sha256": "105f2188f5ae845a2199fc9b777fa4d9b0ebb514fb6eb7eaee839bb8c8d1b51a"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/review.json": {
+      "bytes": 469,
+      "sha256": "907c2a34a26cde598b671ec6b64ea6531fd1fb76a74aaf317f488518ab37f11d"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/webgl.json": {
+      "bytes": 437,
+      "sha256": "165c60c2e4c59127a4c11871a2b5df694082d13552fb19933fadace13e3e14a2"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/clips.json": {
+      "bytes": 441,
+      "sha256": "513c119b54fbe6a3874b4bdc5084e2c5564f9d7c69b2f39658ad3cbc00d2a246"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/front.webp": {
+      "bytes": 33836,
+      "sha256": "ae2d54abe1f56097502bd2bd25715920a1ba0ff268fbe8106421a63dcdac5097"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/side.webp": {
+      "bytes": 21348,
+      "sha256": "f308bfbe1b4bdc4f7e7f3c0bbf10e1961781e2bf109ae43862df6508d9ea1b92"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/rear.webp": {
+      "bytes": 33256,
+      "sha256": "e14ecef011183d920b2b4e6e8720beca777cb1ddba241a2b8d66e59c8bbb0f19"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/combat.webp": {
+      "bytes": 33150,
+      "sha256": "bfe17a3d9997bfd7da3b341e9911e02bcab327f32000064a605be38514838c8f"
+    },
+    "work/actor-drafts/cast/ilar_rook_unhoused_shadow/courtyard/submission.json": {
+      "bytes": 934,
+      "sha256": "5d32db7dcf46fe79b1f9e03a1930fda7432c37d47a714dd1133a913a6547f20a"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/model.glb": {
+      "bytes": 9520108,
+      "sha256": "c07512e4cf64ef17da84f046f15513db77086af9ca3f8637763a23782bbb29c1"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/review.json": {
+      "bytes": 490,
+      "sha256": "19963897a41656751975a54223cb2093205eff3c5a886bfaca67f7be30282b4b"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/webgl.json": {
+      "bytes": 441,
+      "sha256": "1b4f9c1731663a6008b8c1c076386730287c931aef9e472860957d2a9bd6c27b"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/clips.json": {
+      "bytes": 439,
+      "sha256": "18971a667dfe0fa4950a37f9577555b7a432ffae3b333bcb849df1d090daf843"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/front.webp": {
+      "bytes": 45286,
+      "sha256": "66c608dd0334aa1b52bab5b00cf06afa2c19d4ab071ffe69f6a48df4964fdf1e"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/side.webp": {
+      "bytes": 32940,
+      "sha256": "c9a0370f05ad6f5b2a94c5cad1fdba79ed0ecc243af4297e75113e012aace567"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/rear.webp": {
+      "bytes": 45838,
+      "sha256": "b57150ea7308a10271bd12775d59ff77753d1b8ad8ebc02f4f7605a3132c373d"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/combat.webp": {
+      "bytes": 44240,
+      "sha256": "40c49619f54eaf1dc8d2976e25e72ebb232cffdac40627dd170a574ba59a84f6"
+    },
+    "work/actor-drafts/cast/davren_holt_widower_of_unrecorded_wife/courtyard/submission.json": {
+      "bytes": 942,
+      "sha256": "1035d6d33d0ab5f320e51ccd779248fb7275cee74bbace5b04039ef51978e228"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/model.glb": {
+      "bytes": 11006984,
+      "sha256": "e414853fe64746090ef584aeac8ca1aa8e39bd497378bb450b29f835c88585b7"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/review.json": {
+      "bytes": 454,
+      "sha256": "b7076e382bdacbef2352bc26fe28db434e7bccc76a5620f0d34e0bca1c2e87ba"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/webgl.json": {
+      "bytes": 440,
+      "sha256": "60fc1cdd50284327fe75fe45c23c7fad09f98af5648c95c81994e6d9d048478f"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/clips.json": {
+      "bytes": 441,
+      "sha256": "8cdbd0f5f04ab8d97956d5e904225cab44ee5fb0e14c540de8f13b27a47144aa"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/front.webp": {
+      "bytes": 53986,
+      "sha256": "7c4494f2b623f3be0d155d89c0e1f86a1814d5feedb170859f86eefa1353aa96"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/side.webp": {
+      "bytes": 40538,
+      "sha256": "ce239970238a09cdeca394a4c5053b8a8807721b760b9a9fdaa15f58244e087b"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/rear.webp": {
+      "bytes": 47862,
+      "sha256": "c8062c971f4e608412d37a718915b7bedf7360552712b8cefa9e5d78e838d97c"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/combat.webp": {
+      "bytes": 48672,
+      "sha256": "663d7a5e315a2fd35e915f45861b144034a1c49f0468765364c44f3691c669d9"
+    },
+    "work/actor-drafts/cast/mara_quoin_counter_deed/courtyard/submission.json": {
+      "bytes": 921,
+      "sha256": "658fbfb45def8e032b1a4d9e7b4f107464e68945514d5bd8d62c0cd2816e97b9"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/model.glb": {
+      "bytes": 7922552,
+      "sha256": "5c51ce6c9d7f636a37d3f959fdbef90e81838508abc4186d5377dc7fc3e12d06"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/review.json": {
+      "bytes": 556,
+      "sha256": "834759bb23bb5b8029b2d1ecefdae428aeb2cf424a3205566ba8190a30986778"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/webgl.json": {
+      "bytes": 441,
+      "sha256": "8da709a2fc6c091e688dd8b2f5f4b4891990ba7e0c9a78b429b907aa3614054b"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/clips.json": {
+      "bytes": 442,
+      "sha256": "cc831f484f9685696386da1764de4ca8d8b35505483ec35559ba7938bffb771d"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/front.webp": {
+      "bytes": 40188,
+      "sha256": "c235edef69ea5a5f074081fc7a486109341b2ef9bbe9189d6dd6e2c0e32685d1"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/side.webp": {
+      "bytes": 31434,
+      "sha256": "26c5683764f90f37ade5009ffe4d390255b61d67006a4442ec64733c3aeacc43"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/rear.webp": {
+      "bytes": 35436,
+      "sha256": "b6756fe1d4521d91c7f0af7e623ad9793ea54a2be96bc53a1de4152af6478d96"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/combat.webp": {
+      "bytes": 40126,
+      "sha256": "7a951127ddc4113bf737bd180be3b1bff772f0806e341a4cce39f0ca08de7ef2"
+    },
+    "work/actor-drafts/cast/jorem_mortality_bearer/courtyard/submission.json": {
+      "bytes": 1024,
+      "sha256": "766e522869d17e01b427efdeb6f8e338f4ecde5df350ca67e7586d700c0c353c"
     }
   }
 }

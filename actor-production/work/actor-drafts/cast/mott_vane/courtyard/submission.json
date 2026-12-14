@@ -1,0 +1,13 @@
+{
+  "sha256": "8de1b82b0cd19201e7cc269176bf83a0b0920544766562bb26a7441d6ed4f8f3",
+  "portrait": "assets/characters/npcs/grave-tithe/mott-vane-v1.png",
+  "portraitSha256": "f606f88d1605be7db09d8ec988af427718ff4af38a8d49b36272db0968a7e254",
+  "silhouette": "A hand-stitched case swings from a brass handle below four separated knuckles. Its catch lifts with the swing.",
+  "rear": "A stitched waist seam opens into twin coat tails with separate buttons and a dark vent.",
+  "views": {
+    "study": "9a3e51bd5e3eb4dcdb1f1045641dce9c42e1e2b771a7e3c6af3ad90a514d571a",
+    "side": "b2fd4c8606ab45815c3962fbad1582997f0672f8614432114db2051ecfe7d984",
+    "rear": "ffd4ce5547abbd88d48f386a95fa864ce10e5bf899bcd9d3f81e661c62fea12d",
+    "combat": "f4f698855640321fe2c641c0af1e5e1d10f7e144abbd95315e81f6b9a203c61c"
+  }
+}
