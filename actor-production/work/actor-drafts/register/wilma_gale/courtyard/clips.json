@@ -1,0 +1,20 @@
+{
+  "sha256": "75128c35ac70bb486d9df64b8693e93791d5ca9fc368ae0ec52b35ddceb5731a",
+  "joint": "Ladle",
+  "bones": 23,
+  "meshes": 28,
+  "animationClips": 6,
+  "sampledVertices": 63802,
+  "movedVertices": 1403,
+  "peakTravelInModelDiagonals": 0.010823246136016595,
+  "changedPixels": 91,
+  "modelPixels": 5142,
+  "stats": {
+    "Attack": 4986,
+    "Hit": 4474,
+    "Idle": 3040,
+    "Move": 4287,
+    "Victory": 3200,
+    "Yield": 4496
+  }
+}
