@@ -1,0 +1,20 @@
+{
+  "sha256": "3c911d5dc0564d61ec716e34baadff72c22c2264a2206e98c4d335eea09edf77",
+  "joint": "Fluke1",
+  "bones": 13,
+  "meshes": 6,
+  "animationClips": 6,
+  "sampledVertices": 23597,
+  "movedVertices": 1009,
+  "peakTravelInModelDiagonals": 0.03870386113300479,
+  "changedPixels": 455,
+  "modelPixels": 3825,
+  "stats": {
+    "Attack": 7094,
+    "Hit": 6684,
+    "Idle": 6600,
+    "Move": 6292,
+    "Victory": 6565,
+    "Yield": 6280
+  }
+}

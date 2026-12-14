@@ -1,0 +1,20 @@
+{
+  "sha256": "253ea3d86d2430031f680ae2f3c2c3784795f34d95fa8dd28c804873e784c671",
+  "joint": "Capstan",
+  "bones": 25,
+  "meshes": 12,
+  "animationClips": 6,
+  "sampledVertices": 49369,
+  "movedVertices": 9273,
+  "peakTravelInModelDiagonals": 0.0793707480837104,
+  "changedPixels": 1678,
+  "modelPixels": 6231,
+  "stats": {
+    "Attack": 7198,
+    "Hit": 7530,
+    "Idle": 5953,
+    "Move": 7266,
+    "Victory": 6808,
+    "Yield": 6850
+  }
+}
