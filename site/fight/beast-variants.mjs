@@ -214,6 +214,8 @@ const warningMaterials = {
   'Tide skin': ['Shadow knot','Blue chest light','Fish glass','Pupil','Flax'],
   'Red reef': ['Dissenter','Verdict','Ocean glass','Conch','Throat'],
   'Violet stoneware': ['Bronze wire','Soot depth','Milk glass','Trail light'],
+  'Pest hide': ['Night coat','Cannon smoke','Spent hoof','Chime brass','Bell wire','Time scale'],
+  'Fluted slate': ['Bronze threads','Deep liner','Amethyst arc','Live filaments'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],

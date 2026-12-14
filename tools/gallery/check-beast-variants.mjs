@@ -109,6 +109,8 @@ try {
         moonless_netling:['Shadow knot','Blue chest light','Fish glass','Pupil','Flax'],
         coral_reeve:['Dissenter','Verdict','Ocean glass','Conch','Throat'],
         urn_moth:['Bronze wire','Soot depth','Milk glass','Trail light'],
+        last_outrider:['Night coat','Cannon smoke','Spent hoof','Chime brass','Bell wire','Time scale'],
+        nave_resonator:['Bronze threads','Deep liner','Amethyst arc','Live filaments'],
         brackish_mimic:['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
         ash_tenant:['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
         cairn_maggot:['Coal vein','Quartz','Beak','Crevice'],

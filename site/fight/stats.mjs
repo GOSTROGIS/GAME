@@ -24,6 +24,9 @@ const fieldForms = {
   cicada:'choir_cicada',
   beetle:'yardling clasp_burr pew_auger shard_tick mirror_beetle furnace_louse charm_mite',
   ironroot:'ironroot_auroch', bison:'pace_ox lichen_back sump_ox', courser:'falsewater_camel',
+  // The riderless shadow gallops at the same pace as a courser, but
+  // the suspended bells carry its summons beyond the hoof strike.
+  spectralCourser:'last_outrider',
   golem:'pikeflower crucible_pear ladle_bough antlered_cairn',
   hare:'bootlace_leveret satchel_jack mist_hare',
   ray:'castfin plummet_ray', toad:'weir_mother counterpoise_frog',
@@ -125,7 +128,7 @@ rate('ironroot',5,3,0,6);
 rate('glassLynx',0,1,4,2);
 // Seven interlocked arms and a rigid shell make the Maw hard to stagger.
 rate('cocoon',4,3,-2,3);
-rate('stag courser',2,0,4,4);
+rate('stag courser spectralCourser',2,0,4,4);
 rate('badger',1,1,1,1);
 rate('hound wolf cat',0,0,4,2);
 rate('fox otter marten',-1,0,4,-1);

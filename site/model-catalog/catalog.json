@@ -1,5 +1,5 @@
 {
-  "revision": "9e3f51ea26be7cab7c2ccd4ddaeed99e0b2062fd",
+  "revision": "99bea349f81b90371f33193707cec2b11bd98037",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2609,14 +2609,14 @@
       }
     },
     "bestiary/nave_resonator": {
-      "model": "work/actor-drafts/bestiary/nave_resonator/nave-resonator-authored.glb",
-      "sha256": "87496e1fd64280f215040c335aca9380ce95844a1af169958284c6d6e022d87e",
-      "bytes": 4632052,
+      "model": "work/actor-drafts/bestiary/nave_resonator/courtyard/model.glb",
+      "sha256": "bcb31df04ec48f02a7af3edf4f53d167e27a8fae6b0ee2f94cbe108f5fadee86",
+      "bytes": 3951756,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796961088,
-        "commit": "d042f727dfaa8b8495ac84bf936e0cdaa793d660"
+        "commit": "99bea349f81b90371f33193707cec2b11bd98037",
+        "timestamp": 1797214438
       }
     },
     "bestiary/tooth_rook": {
@@ -2829,14 +2829,14 @@
       }
     },
     "bestiary/night_physician": {
-      "model": "work/actor-drafts/bestiary/night_physician/night-physician-authored.glb",
-      "sha256": "95d6d12ac9510725a559836a385263c5626bbb2cd9eca17e4bf06c83753657ea",
-      "bytes": 2810556,
+      "model": "work/actor-drafts/bestiary/night_physician/courtyard/model.glb",
+      "sha256": "4cc38f42aaac5091f18a6c26d28278adbe6def3540abc3ef91ec262a40dd1ed7",
+      "bytes": 9624024,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796962842,
-        "commit": "a5843bbf718909e3d1ffc5d54533933f9daacc8e"
+        "commit": "99bea349f81b90371f33193707cec2b11bd98037",
+        "timestamp": 1797214438
       }
     },
     "bestiary/matron_empty_beds": {
@@ -3005,36 +3005,36 @@
       }
     },
     "bestiary/wax_driver": {
-      "model": "work/actor-drafts/bestiary/wax_driver/wax-driver-authored.glb",
-      "sha256": "7e5a86f00389aa8a941ec6519e4ccbd02b3409fead021821d217c1c9807db6fb",
-      "bytes": 3715580,
+      "model": "work/actor-drafts/bestiary/wax_driver/courtyard/model.glb",
+      "sha256": "be40a3d18ae1f1ccffb6c3836f1a4c49516e31db254c25797e296d4961e25f7f",
+      "bytes": 11441556,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796968329,
-        "commit": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c"
+        "commit": "99bea349f81b90371f33193707cec2b11bd98037",
+        "timestamp": 1797214438
       }
     },
     "bestiary/route_surgeon": {
-      "model": "work/actor-drafts/bestiary/route_surgeon/route-surgeon-authored.glb",
-      "sha256": "e49807af3ff91f44425a6048863f3befc824ac9de3c5a57d88e308cfb0d8fad2",
-      "bytes": 4279736,
+      "model": "work/actor-drafts/bestiary/route_surgeon/courtyard/model.glb",
+      "sha256": "bf2a3a8f0b26478a4376bc0722046f95642a5185c31cc311d3b0d97dd4f69e16",
+      "bytes": 6618928,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796968329,
-        "commit": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c"
+        "commit": "99bea349f81b90371f33193707cec2b11bd98037",
+        "timestamp": 1797214438
       }
     },
     "bestiary/last_outrider": {
-      "model": "work/actor-drafts/bestiary/last_outrider/last-outrider-authored.glb",
-      "sha256": "39a940dd7aaf83cd973238a8009e603f3e6db33ac646fe298ff2b090f587d9c0",
-      "bytes": 5915488,
+      "model": "work/actor-drafts/bestiary/last_outrider/courtyard/model.glb",
+      "sha256": "dea873d384b0dc517d24847c4568ec13357e4138d52d38dde81f5db028c60e26",
+      "bytes": 8545904,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796968329,
-        "commit": "a0eae9606f34de3d5d426cee23e79e5ebccbb80c"
+        "commit": "99bea349f81b90371f33193707cec2b11bd98037",
+        "timestamp": 1797214438
       }
     },
     "bestiary/empty_caravan": {
@@ -3082,14 +3082,14 @@
       }
     },
     "bestiary/voice_assessor": {
-      "model": "work/actor-drafts/bestiary/voice_assessor/voice-assessor-authored.glb",
-      "sha256": "ce3c9e3ebc7f66437d557430e57ad821e7e2b65012a193aacf8f97698b38be33",
-      "bytes": 6001768,
+      "model": "work/actor-drafts/bestiary/voice_assessor/courtyard/model.glb",
+      "sha256": "5523277c14268f61f2c32297294becf47fc4f05e1d1302b6ddd528a3c41bb2f1",
+      "bytes": 12476640,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796967632,
-        "commit": "6279c6093ffe17ce54e2cc4d17de42dfa21dfe20"
+        "commit": "99bea349f81b90371f33193707cec2b11bd98037",
+        "timestamp": 1797214438
       }
     },
     "bestiary/hollow_smelter": {

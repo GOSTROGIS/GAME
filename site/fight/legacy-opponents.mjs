@@ -1208,6 +1208,41 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  night_physician:{
+    group:'bestiary',name:'Night Physician',region:'Hearthmere',
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:2},
+    move:[57,2.789,0,2.287,'Leave the marked room before the red examination line closes.',{radius:.742,engage:2.047}],
+    recovery:1.22
+  },
+  wax_driver:{
+    group:'bestiary',name:'Wax Driver',region:'Hearthmere',
+    grazes:[[32,.29,.391]],finalOffset:-.16,
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[51,2.431,0,2.277,'The sign rises on its chains. Change lanes as the yellow reins tighten.',.548],
+    recovery:1.291
+  },
+  route_surgeon:{
+    group:'bestiary',name:'Route Surgeon',region:'Hearthmere',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:2,resolve:2,focus:3},
+    move:[49,3.004,0,2.703,'The two landmarks drift apart. Get clear of the red thread before the shears close.',.67],
+    recovery:1.15
+  },
+  last_outrider:{
+    group:'bestiary',name:'Last Outrider',region:'Hearthmere',
+    move:[50,2.39,0,2.585,'Watch the four rings tighten. Step across the road before the raised hoof arrives.',.731],
+    recovery:1.22
+  },
+  voice_assessor:{
+    group:'bestiary',name:'Voice Assessor',region:'Cinderward',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,focus:3},
+    move:[48,2.72,0,2.464,'The six pipes draw apart. Step across the blue tip before the note breaks loose.',.48],
+    recovery:.93
+  },
+  nave_resonator:{
+    group:'bestiary',name:'Nave Resonator',region:'Hollow Abbey',
+    move:[52,3.48,0,2.49,'The bronze folds compress. Leave the center as the two side crescents turn inward.',.61],
+    recovery:1.07
+  },
   redaction_warden:{
     group:'bestiary',name:'Redaction Warden',region:'Hearthmere',
     grazes:[[36,.32,-.596]],finalOffset:-.035,

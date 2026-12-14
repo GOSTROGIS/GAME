@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "nave_resonator": (118, 50, 100, 32, 118, 94),
+    "voice_assessor": (118, 42, 96, 29, 107, 92),
+    "last_outrider": (116, 48, 94, 26, 112, 76),
+    "route_surgeon": (132, 54, 97, 28, 114, 91),
+    "wax_driver": (132, 44, 91, 31, 119, 92),
+    "night_physician": (116, 48, 100, 28, 118, 88),
     "urn_moth": (106, 38, 100, 26, 112, 80),
     "comma_blade": (111, 41, 83, 23, 106, 84),
     "dust_novice": (116, 48, 100, 28, 118, 88),
@@ -515,6 +521,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "voice_assessor",
+    "last_outrider",
+    "route_surgeon",
+    "wax_driver",
+    "night_physician",
     "comma_blade",
     "dust_novice",
     "fog_loaner",
@@ -970,6 +981,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "nave_resonator",
     "urn_moth",
     "undertow_harpooner",
     "the_borrowed_saint",
@@ -1350,6 +1362,7 @@ def sample(frame):
         if actor in (
             "hymn_eel",
             "maw_behind_mercy",
+            "nave_resonator",
             "urn_moth",
             "the_borrowed_saint",
             "bog_charm_tender",
@@ -1729,6 +1742,177 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "nave_resonator":
+
+        def chime(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ("Head", "Bell", "Arm.-1", "Arm.1"):
+            assert n in moving
+            local = np.linalg.inv(chime(rig.data.bones[n].parent.name)) @ chime(n)
+            if n == "Bell":
+                assert np.ptp(local[:, [0, 1], 3], axis=0).max() < 0.0001
+            else:
+                assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            thrust = chime("Bell")[:, 1, 3]
+            assert thrust.argmin() == 52 and thrust[52] < -1.78, (
+                thrust.argmin(),
+                thrust[52],
+            )
+    if actor == "voice_assessor":
+
+        def resonator(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Blue", "Fringe.-1", "Fringe.1", "Toll.1", "Panel.1"} <= moving
+        for s in (-1, 1):
+            for parent, child in [
+                (f"Forearm.{s}", f"Hand.{s}"),
+                (f"Hand.{s}", f"Fringe.{s}"),
+            ]:
+                local = np.linalg.inv(resonator(parent)) @ resonator(child)
+                assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            if name != "Move":
+                assert np.ptp(resonator(f"Foot.{s}")[:, :3, 3], axis=0).max() < 0.0001
+        for i in range(6):
+            for j in range(4):
+                assert f"Pipe.{i}.{j}" in moving
+                parent = "Head" if not j else f"Pipe.{i}.{j-1}"
+                local = np.linalg.inv(resonator(parent)) @ resonator(f"Pipe.{i}.{j}")
+                assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            pulse = resonator("Blue")[:, :3, 3]
+            assert (
+                pulse[:, 1].argmin() == 48
+                and pulse[48, 1] < -2.08
+                and abs(pulse[48, 0]) < 0.105
+            )
+    if actor == "last_outrider":
+
+        def outrider_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Bell",
+            "Saddle",
+            "Head",
+            "Tail",
+            "Veil.1",
+            "Veil.-1",
+            "Stirrup.1",
+            "Stirrup.-1",
+        } <= moving
+        for j in range(4):
+            disk = outrider_track(f"Clock.{j}")
+            assert abs(disk[:, :2, 1]).max() < 0.0001
+            assert np.ptp(disk[:, 2, 3]) < 0.0001
+            if name == "Attack":
+                r = np.linalg.norm(disk[:, :3, 0], axis=-1)
+                assert r[50] < 0.7 and r[0] > 0.97
+        for part in ("Fore", "Hind"):
+            for s in (-1, 1):
+                hoof = outrider_track(f"{part}.{s}.Foot")[:, :3, 3]
+                assert abs(hoof[:, 2].min() - 0.146) < 0.0001
+                if name == "Move":
+                    contact = hoof[:, 2] < 0.14601
+                    assert 23 <= contact.sum() <= 28
+                    travel = np.diff(hoof[:, 1])[contact[1:] & contact[:-1]]
+                    assert abs(travel - 0.556 / (0.52 * 48)).max() < 0.001
+                elif part == "Hind":
+                    assert np.ptp(hoof, axis=0).max() < 0.0001
+        if name == "Attack":
+            lead = outrider_track("Fore.-1.Foot")[:, :3, 3]
+            assert (
+                lead[:, 1].argmin() == 50
+                and abs(lead[50, 0]) < 0.06
+                and lead[50, 1] < -2.15
+            )
+
+    if actor == "route_surgeon":
+        assert {
+            "Index",
+            "Shank",
+            "Lantern",
+            "Skirt.1",
+            "Skirt.-1",
+            "Spur.1",
+            "Spur.-1",
+            *(f"Thread.{i}" for i in range(11)),
+        } <= moving
+
+        def route_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            forearm = np.linalg.inv(route_track(f"Forearm.{s}")) @ route_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = route_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.118 and np.ptp(foot[:, 1, 3]) > 0.406
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        handle = np.linalg.inv(route_track("Hand.-1")) @ route_track("Shears")
+        assert abs(handle - handle[0]).max() < 0.0001
+        hinge = np.linalg.inv(route_track("Shears")) @ route_track("Shank")
+        assert np.ptp(hinge[:, :3, 3], axis=0).max() < 0.0001
+        assert np.ptp(hinge[:, :3, :3], axis=0).max() > 0.042
+        if name == "Attack":
+            path = np.stack([route_track(f"Thread.{j}")[:, :3, 3] for j in range(11)])
+            assert path[0, :, 1].argmin() == 49
+            assert path[10, :, 1].argmin() == 49
+            assert abs(hinge[38] - hinge[49]).max() > 0.313
+            pivot = route_track("Shears")[49, :3, 3]
+            assert abs(np.linalg.norm(path[5, 49] - pivot) - 0.278) < 0.0001
+
+    if actor == "wax_driver":
+
+        def road(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        joint = np.linalg.inv(road("Yoke")) @ road("Board")
+        assert np.ptp(joint[:, :3, 3], axis=0).max() < 0.0001
+        assert np.ptp(joint[:, :3, :3], axis=0).max() > 0.11
+        if name == "Move":
+            left, right = [road(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.129
+            assert np.ptp(left[:, 1, 3]) > 0.392 and np.ptp(right[:, 1, 3]) > 0.392
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(road(f"Foot.{s}"), axis=0).max() < 0.0001
+            assert np.allclose(
+                road("Board")[[32, 51], :3, 3],
+                [[0.391, -1.513, 0.703], [-0.16, -2.347, 0.425]],
+                atol=0.001,
+            )
+
+    if actor == "night_physician":
+
+        def clinic(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            grip = clinic(f"Hand.{s}")[:, :3, 3]
+            rope = clinic(f"Cord.{0 if s<0 else 32}")[:, :3, 3]
+            assert abs(rope - grip).max() < 0.0001
+            if name == "Move":
+                assert np.ptp(clinic(f"Foot.{s}")[:, 2, 3]) > 0.07
+            if name == "Attack":
+                foot = clinic(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            ring = np.array([clinic(f"Cord.{j}")[:, :3, 3] for j in range(4, 29)])
+            assert abs(ring[0, 57] - ring[-1, 57]).max() < 0.0001
+            assert np.argmin(np.linalg.norm(ring[0] - ring[-1], axis=1)) == 57
+            assert abs(ring[:, 57, 2] - 0.052).max() < 0.0001
+            assert (
+                abs(np.linalg.norm(ring[:, 57, :2] - [0, -2.047], axis=1) - 0.742).max()
+                < 0.0001
+            )
+            assert abs(ring[:-1, 57, :2].mean(axis=0) - [0, -2.047]).max() < 0.0001
+
     if actor == "urn_moth":
 
         def urn_track(n):

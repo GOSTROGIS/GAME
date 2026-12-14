@@ -3764,5 +3764,89 @@
       "combat": "a058ddcf1a90c8f64cdb1f8e7f8c224299a472153dbbabdeea3a124b1fb5aa6a"
     },
     "sheetSha256": "69f672607fa9d5d1613f350c307595af1fb2ccf9151f2c271e8dd9afd55f9652"
+  },
+  "bestiary/night_physician": {
+    "sha256": "4cc38f42aaac5091f18a6c26d28278adbe6def3540abc3ef91ec262a40dd1ed7",
+    "portrait": "assets/bestiary/forms/shuttered-ward/night-physician-v3.png",
+    "portraitSha256": "f32aab072e61b65f93adebf4226fe1e69f5cebb61db7d899afb53fa7c7f9cc57",
+    "silhouette": "A cutaway collar opens into a dark lining. Reverse forearms reach back from the two outer cuffs. Curled fingers and opposed thumbs hold both ends of the red examination cord as it falls into a circle.",
+    "rear": "A pair of bronze balances, four swinging ward lamps, stitched shoulder braces and layered knife pleats wrap around the back. The two sides of the torn train sway separately as the empty garment steps backward.",
+    "views": {
+      "study": "fabf35ff853853cf5c62e09818c0463d9f51e1df3841c0b5739831858ae0a031",
+      "side": "94e91cdf7b581b61f25ff90a85147c49b616baddf0ff7ec03e79cb392bc1cddf",
+      "rear": "a7ebfee6e7f72f20f45db191332d47084ce23828cfd6495e991866c25b4f870a",
+      "combat": "4ceb7be2b845e8af4098e3a1eaa7b07099713178d1211f033df768787dc74152"
+    },
+    "sheetSha256": "7091ae52b94b9c93039d894ab8a421afc78c449dee7aa18b0d5995bc4e499ff2"
+  },
+  "bestiary/wax_driver": {
+    "sha256": "be40a3d18ae1f1ccffb6c3836f1a4c49516e31db254c25797e296d4961e25f7f",
+    "portrait": "assets/bestiary/forms/last-pest-cart/wax-driver-v2.png",
+    "portraitSha256": "d3d4138105dd2540eaad001eeca163d031161a058b600392fba22e73857d176b",
+    "silhouette": "Yellow wax covers the face and forms the reins. Tallow beads hang from empty sleeves above a swinging oak sign. Brass-rimmed blocks carry two chains, with the destination board pivoting below.",
+    "rear": "A short mantle wraps the shoulders and a line of hot wax runs down the neck. Layers of torn wool open around separate boots, spreading in uneven folds behind the heels.",
+    "views": {
+      "study": "a6799f56e54b64a32a63bdb7ef5124c868a02c7d53b31ae9fd7c187ec753432f",
+      "side": "08b95cd41fae966796ef7f84f2f58cdc67d273bb8cd50bc5cc33e6e3372f1058",
+      "rear": "0f7b199155ea3e7463a72d9b3064155bd61ff31f6f21f3bf16d5b84c186878be",
+      "combat": "f6bbe9b7582f4b6178e194f199a326f9bf08289fcbae5a109f029b0c27946af9"
+    },
+    "sheetSha256": "453c96319cd70a8744a47eac43607944339aaadf7773ef586c60ce22607eb761"
+  },
+  "bestiary/route_surgeon": {
+    "sha256": "bf2a3a8f0b26478a4376bc0722046f95642a5185c31cc311d3b0d97dd4f69e16",
+    "portrait": "assets/bestiary/forms/last-pest-cart/route-surgeon-v2.png",
+    "portraitSha256": "0ac22dfb4034e54dd9281e8e226f7780ba7c6f73a00ff71315facdcde6c0ef95",
+    "silhouette": "A hinged brass respirator swings beneath a hood of stitched road maps. Two floating landmarks pull a red thread across the open shears. An elongated mechanism under each heel ends in a steel point.",
+    "rear": "The bent spine carries an arched brass survey rod, forked like the detours sprouting at elbows, knees and ankles. Seamed tails fan from the belt below the instrument.",
+    "views": {
+      "study": "bdd74b228889da6c1e8e502d0a47ef3b3a66602a5d8ee377013e2d46b51b1e6d",
+      "side": "ed8b456d2c88694e806a0e15591eae36901065658262560de84a22aab2bc623c",
+      "rear": "1016d632cd4605df04c4fa40304066df1d7eb192aef534b17b346420c84b0f3a",
+      "combat": "6994490554fe95d1bc764d708b74de7386e38d26f01f0edd100e0150eee46631"
+    },
+    "sheetSha256": "f0f80d5411ef2c7b2499f67fd92e93aba230b4a7a4e6697d43d7e8f187cc655f"
+  },
+  "bestiary/last_outrider": {
+    "sha256": "dea873d384b0dc517d24847c4568ec13357e4138d52d38dde81f5db028c60e26",
+    "portrait": "assets/bestiary/forms/last-pest-cart/last-outrider-v1.png",
+    "portraitSha256": "8e8ff4eb4212a3de22d4af8a0b36f6a680a7563688db69cba719a013d0201fe9",
+    "silhouette": "Four staggered phantom legs carry a hollow leather saddle. Brass bells hang from the scrolls and two empty stirrups swing on riveted straps. The four road dials shrink just before the leading hoof reaches full extension.",
+    "rear": "The cantle arch frames open air above a deep seat. Beneath it the broad hind legs part on either side of the forelegs. A brass medallion marks each frayed flap, with smoky filaments curling down to the hooves.",
+    "views": {
+      "study": "ea19cb4bdc44123414c8862eb4f84fa6ce6e599fb297e7e9697564d1d58c7eeb",
+      "side": "68c920c605a70051f462e4135679b4df6431052f4538394bf43715a28bcc520f",
+      "rear": "3e7277b4e99885605bc8104b861b46292eb7251b037aedde69b84926e23644ef",
+      "combat": "6187f50a5d27269233a1c3575b428775766eed3d3893ee4242611ce3d0fc2e00"
+    },
+    "sheetSha256": "1925542bb89852f23ff4ba6c491cd4dadd3443396fede02e9d3af61d938ea581"
+  },
+  "bestiary/voice_assessor": {
+    "sha256": "5523277c14268f61f2c32297294becf47fc4f05e1d1302b6ddd528a3c41bb2f1",
+    "portrait": "assets/bestiary/forms/breath-tithe/voice-assessor-v2.png",
+    "portraitSha256": "009b1083f45b617aeb215b5e5b12773c3993e02b6fb362fbefe031b8bc19f642",
+    "silhouette": "Six bronze pipes flex above a hollow collar. Only the blue tip sings. Two empty cuffs open wide as the stolen note leaves the resonator.",
+    "rear": "The pipes splay at different depths above tiered mantle folds. A riveted bronze belt gathers the ragged skirts. Two pointed boots reveal their narrow heels beneath the moving strips.",
+    "views": {
+      "study": "cc42136c521577810eea91183b96e70330dd6f90cf5e6a7011f6ef148fcfef74",
+      "side": "2a71e4bcd8d231143ffb76c1b932d4577fb1b572f3fed479f675b2b92c83d4c4",
+      "rear": "e1dc26d4519f1044a1b591c686ad97929dfe51bd626ee4f7191baec63dbfdb8a",
+      "combat": "dc121a3d9a3906ebee028c2b0c1b2cbba9fd1174da2b88195679dea912df7c2e"
+    },
+    "sheetSha256": "ff52a176bdc5cf989ad1f0641c079513ffe8e8e1833fa9c236d57d52baaf6219"
+  },
+  "bestiary/nave_resonator": {
+    "sha256": "bcb31df04ec48f02a7af3edf4f53d167e27a8fae6b0ee2f94cbe108f5fadee86",
+    "portrait": "assets/bestiary/forms/echo-choir/nave-resonator-v1.png",
+    "portraitSha256": "2aa6ac3b4f9627e33ed37f70076c869a4b9adfa1e32d94670643a34d1578a003",
+    "silhouette": "Eight lozenge mouths with dark recessed liners around an open center. The lateral amethyst arcs fold forward as the bellows extend.",
+    "rear": "Bowed ribs meet bronze knuckles around eight separate capped conduits. Crown and lower crescent ride the same sliding carriage as the stone mouths.",
+    "views": {
+      "study": "2167f46662e50e6c141e92a71496c6f65efa1807b174a4e4962202db200ef3b5",
+      "side": "22aa604ed5878b54788fc1e45f6ffcadd2309d6386f3777c53881de8fd254451",
+      "rear": "07acf4695aebe1cedded06587788a9b13e45913ad4ed622fe7450e51fe897812",
+      "combat": "b44bd0ed0b98d86fa8571332165b9b4ef2082e6e9b88e0c103e601518c2f1569"
+    },
+    "sheetSha256": "cb0c82f18d87ffe79ea24d007052ffadb643bad1e9469d64212074bf102b9fe7"
   }
 }

@@ -1445,3 +1445,14 @@ Fit five wardrobes with `check-road-gear.mjs`. On the Urn Moth, run `check-beast
 * [Dust Novice](../../../docs/animation/dust-novice.gif) · `dust_novice.py` · Contact falls on frame 56 at 24 fps.
 * [Comma-Blade Ascetic](../../../docs/animation/comma-blade.gif) · `commablade.py` · Contact falls on frame 42 at 24 fps.
 * [Urn Moth](../../../docs/animation/urn-moth.gif) · `urnmoth.py` · Contact falls on frame 53 at 24 fps.
+
+### The last hour on the road
+
+Fit four wardrobes with `check-road-gear.mjs`. On the Outrider and Resonator, run `check-beast-variants.mjs` with WebGL and verify the colours of their brass chimes and suspended filaments in each region.
+
+* [Night Physician](../../../docs/animation/night-physician.gif) · `night_physician.py` · Contact falls on frame 57 at 24 fps.
+* [Wax Driver](../../../docs/animation/wax-driver.gif) · `waxdriver.py` · The sign grazes on frame 32 and returns on frame 51 at 24 fps.
+* [Route Surgeon](../../../docs/animation/route-surgeon.gif) · `routesurgeon.py` · Contact falls on frame 49 at 24 fps.
+* [Last Outrider](../../../docs/animation/last-outrider.gif) · `lastoutrider.py` · Contact falls on frame 50 at 24 fps.
+* [Voice Assessor](../../../docs/animation/voice-assessor.gif) · `voiceassessor.py` · Contact falls on frame 48 at 24 fps.
+* [Nave Resonator](../../../docs/animation/nave-resonator.gif) · `naveresonator.py` · Contact falls on frame 52 at 24 fps.

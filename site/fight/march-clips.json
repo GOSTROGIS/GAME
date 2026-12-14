@@ -923,6 +923,17 @@
       "Yield": 81
     }
   },
+  "dea873d384b0dc517d24847c4568ec13357e4138d52d38dde81f5db028c60e26": {
+    "key": "bestiary/last_outrider",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "beef3318ca33915576848ff49a95d76b5b111599a092abc78c61f544b5e22563": {
     "key": "bestiary/latitude_abductor",
     "frames": {
@@ -1075,6 +1086,28 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "bcb31df04ec48f02a7af3edf4f53d167e27a8fae6b0ee2f94cbe108f5fadee86": {
+    "key": "bestiary/nave_resonator",
+    "frames": {
+      "Idle": 118,
+      "Move": 50,
+      "Attack": 100,
+      "Hit": 32,
+      "Victory": 118,
+      "Yield": 94
+    }
+  },
+  "4cc38f42aaac5091f18a6c26d28278adbe6def3540abc3ef91ec262a40dd1ed7": {
+    "key": "bestiary/night_physician",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 100,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
     }
   },
   "ba4286e591000722063792bd54dd0cb85e767d7868822ea5c8df3ddcb070c72b": {
@@ -1416,6 +1449,17 @@
       "Hit": 18,
       "Victory": 76,
       "Yield": 58
+    }
+  },
+  "bf2a3a8f0b26478a4376bc0722046f95642a5185c31cc311d3b0d97dd4f69e16": {
+    "key": "bestiary/route_surgeon",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "9b02fad01040c0fb236c59049c07cc19902f7d2a17e09d10f50dc2ea9378b6a3": {
@@ -1913,6 +1957,17 @@
       "Yield": 49
     }
   },
+  "5523277c14268f61f2c32297294becf47fc4f05e1d1302b6ddd528a3c41bb2f1": {
+    "key": "bestiary/voice_assessor",
+    "frames": {
+      "Idle": 118,
+      "Move": 42,
+      "Attack": 96,
+      "Hit": 29,
+      "Victory": 107,
+      "Yield": 92
+    }
+  },
   "bea1cd143d8cb0809bbde06f3e10d13a50d676173dd71ab44f61f46a93074f3e": {
     "key": "bestiary/warm_cairn_ram",
     "frames": {
@@ -1922,6 +1977,17 @@
       "Hit": 24,
       "Victory": 91,
       "Yield": 68
+    }
+  },
+  "be40a3d18ae1f1ccffb6c3836f1a4c49516e31db254c25797e296d4961e25f7f": {
+    "key": "bestiary/wax_driver",
+    "frames": {
+      "Idle": 132,
+      "Move": 44,
+      "Attack": 91,
+      "Hit": 31,
+      "Victory": 119,
+      "Yield": 92
     }
   },
   "90e06083ff0e774e7e69af45ea1bf2bdc92559dfdafe64f4e133f8276596ea0d": {

@@ -260,6 +260,20 @@ test('the borrowed morning has five humanoid builds and a flying urn',()=>{
   assert.deepEqual(disciplines('urn_moth'),['melee','magic']);
 });
 
+test('the road party fits four wardrobes and the spectral courser rings a sigil',()=>{
+  const ward=['night_physician','wax_driver','route_surgeon','voice_assessor'];
+  checkOpponentPresets(ward);
+  const horse='last_outrider',vault='nave_resonator';
+  for(const id of [...ward,horse,vault]){
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(a=>a.id===id).name);
+    assert.equal(hasBeastVariants('bestiary/'+id),!ward.includes(id));
+  }
+  assert.equal(battleStats(horse).anatomy.form,'spectralCourser');
+  assert.equal(battleStats(vault).anatomy.form,'relic');
+  for(const id of [horse,vault])assert.deepEqual(disciplines(id),['melee','magic']);
+  assert.deepEqual(disciplines('falsewater_camel'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

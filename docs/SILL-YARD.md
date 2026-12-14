@@ -1692,6 +1692,56 @@ Every morning the moth passed between the two prints, tipping ash out of one urn
 
 The two urns tip back. Step outside the silver arcs when they fold together. Contact falls on frame 53 at 24 fps.
 
+## The last hour on the road
+
+### Night Physician
+
+[Strike](animation/night-physician.gif) · [Four views](../site/model-catalog/views/bestiary-night_physician.webp) · [Face study](night-physician-face.jpg)
+
+At the first line of the duty roll the Physician found the soldier’s pulse. The beat ran backwards beneath his cuffs. He drew a circle around the last unspent hour and sent for a cart.
+
+Leave the marked room before the red examination line closes. Contact falls on frame 57 at 24 fps.
+
+### Wax Driver
+
+[Strike](animation/wax-driver.gif) · [Four views](../site/model-catalog/views/bestiary-wax_driver.webp) · [Face study](wax-driver-face.jpg)
+
+The Driver kept the old toll seals in place of fingers. They softened at the touch of a living fare. When the soldier climbed aboard, one of the seals melted clean through the reins.
+
+The sign rises on its chains. Change lanes as the yellow reins tighten. The sign grazes on frame 32 and returns on frame 51 at 24 fps.
+
+### Route Surgeon
+
+[Strike](animation/route-surgeon.gif) · [Four views](../site/model-catalog/views/bestiary-route_surgeon.webp) · [Face study](route-surgeon-face.jpg)
+
+The Surgeon sewed the broken rein into his sleeve and drew the Abbey a mile nearer. Every stitch cost a turn in the road behind him. By the last stitch there was no way home.
+
+The two landmarks drift apart. Get clear of the red thread before the shears close. Contact falls on frame 49 at 24 fps.
+
+### Last Outrider
+
+[Strike](animation/last-outrider.gif) · [Four views](../site/model-catalog/views/bestiary-last_outrider.webp) · [Face study](last-outrider-face.jpg)
+
+The last rider stepped down years ago to mend a wheel. His shadow carried on in the saddle. It circles the cart once for every hour left to the passengers, ringing the hour they cannot keep.
+
+Watch the four rings tighten. Step across the road before the raised hoof arrives. Contact falls on frame 50 at 24 fps.
+
+### Voice Assessor
+
+[Strike](animation/voice-assessor.gif) · [Four views](../site/model-catalog/views/bestiary-voice_assessor.webp) · [Face study](voice-assessor-face.jpg)
+
+The Assessor held a copper tube to the last wheel and heard the soldier speaking with two voices. He taxed the first for the journey. He let the second pass on condition it went straight to the choir.
+
+The six pipes draw apart. Step across the blue tip before the note breaks loose. Contact falls on frame 48 at 24 fps.
+
+### Nave Resonator
+
+[Strike](animation/nave-resonator.gif) · [Four views](../site/model-catalog/views/bestiary-nave_resonator.webp) · [Face study](nave-resonator-face.jpg)
+
+There was a place in the rib vault for that second voice. The first note cracked the clay of the choir urns. The second rang in a furnace far away and gave the workers of the Ninth their first hour of rest.
+
+The bronze folds compress. Leave the center as the two side crescents turn inward. Contact falls on frame 52 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

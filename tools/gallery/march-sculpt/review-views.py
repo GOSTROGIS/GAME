@@ -4624,6 +4624,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "night_physician":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.058, 1.141), 2.761),
+                    (-1.461, 0.064, (0, -0.058, 1.141), 2.761),
+                    (3.14, 0.037, (0, -0.058, 1.141), 2.761),
+                    (0.57, 0.141, (0, -0.058, 1.141), 2.761),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "wax_driver":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.237, 0.043, (0, -0.452, 1.137), 2.962),
+                    (1.483, 0.074, (0, -0.452, 1.137), 2.962),
+                    (3.042, 0.056, (0, -0.452, 1.137), 2.962),
+                    (0.791, 0.145, (0, -0.452, 1.137), 2.962),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "route_surgeon":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.231, 0.077, (0, -0.172, 1.342), 3.039),
+                    (1.454, 0.047, (0, -0.172, 1.342), 3.039),
+                    (3.14, 0.037, (0, -0.172, 1.342), 3.039),
+                    (0.617, 0.141, (0, -0.172, 1.342), 3.039),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "last_outrider":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.104, (0, 0, 1.18), 3.71),
+                    (1.571, 0.125, (0, 0, 1.18), 3.71),
+                    (3.14, 0.14, (0, 0, 1.18), 3.71),
+                    (0.814, 0.211, (0, 0, 1.18), 3.71),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "voice_assessor":
+        a = {"front": 0, "side": 1.469, "rear": 3.142, "combat": -0.537}[name]
+        p = Vector((0, -0.056, 1.221))
+        c.data.ortho_scale = 2.857
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "nave_resonator":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.43), 3.16),
+                    (1.19, 0.047, (0, -0.053, 1.43), 3.16),
+                    (3.14, 0.037, (0, -0.053, 1.43), 3.16),
+                    (0.548, 0.151, (0, -0.053, 1.43), 3.16),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

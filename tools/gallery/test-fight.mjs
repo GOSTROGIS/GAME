@@ -73,6 +73,8 @@ for(const [id,profile] of Object.entries(legacyProfiles)){
   if(marchOpponents[id])assert.equal(marchOpponents[id].key,key);
 }
 const pairedStrikes={
+  redaction_warden:{frames:[36,54],share:.32,offsets:[-.596,-.035]},
+  wax_driver:{frames:[32,51],share:.29,offsets:[.391,-.16]},
   sister_orra:{frames:[39,59],share:.4},
   knell_crab:{frames:[34,52],share:.4},
   gorath_of_the_glove:{frames:[41,54],share:.4},
@@ -397,7 +399,15 @@ for(const id of roster){
       assert.deepEqual(a.strikes.map(s=>[s.time*24,s.damage]),[[frames[0],first],[frames[1],a.stats.damage-first]]);
       for(const [i,strike] of a.strikes.entries()){
         const contact=mask&(1<<i);
-        if(id==='knell_crab'){
+        if(pair.offsets){
+          // Move across the outer edge of each lane, then mirror the
+          // crossing in the opposite stance. A miss forfeits that share.
+          const offset=pair.offsets[i];
+          assert.equal(strike.offset,offset);
+          const side=offset+Math.sign(offset)*(move.halfWidth+(contact?-.02:.02));
+          if(controlled)b.z=a.z-side;
+          else b.x=a.x-side;
+        }else if(id==='knell_crab'){
           const [side,depth]=[[-.25,2.19],[.37,2.10]][i];
           assert(Math.abs(a.landing.x-a.x-(controlled?depth:-side))<1e-6);
           assert(Math.abs(a.landing.z-a.z-(controlled?-side:-depth))<1e-6);
