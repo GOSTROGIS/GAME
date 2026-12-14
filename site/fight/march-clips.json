@@ -670,6 +670,17 @@
       "Yield": 52
     }
   },
+  "9419b5d6cacc67041bb3093d4c9be76b41bd5a9759f5e822a3e0e2bd9d49c1df": {
+    "key": "bestiary/drawerling",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "4b4bf7446a45d866d7e8891c30e5e04fe2186a3891c57683839216a455b130c7": {
     "key": "bestiary/drowned_deacon",
     "frames": {
@@ -780,6 +791,17 @@
       "Yield": 55
     }
   },
+  "eefdcb14b45dd143eb0989be6128337c01d5eae5dde609f982919ab365f727e6": {
+    "key": "bestiary/empty_caravan",
+    "frames": {
+      "Idle": 154,
+      "Move": 52,
+      "Attack": 128,
+      "Hit": 43,
+      "Victory": 143,
+      "Yield": 122
+    }
+  },
   "55ccc3442dbae0e72fad64345992dd68147a4fa64ea49e59642f4e05746bee85": {
     "key": "bestiary/exact_word_adept",
     "frames": {
@@ -877,6 +899,17 @@
       "Hit": 22,
       "Victory": 88,
       "Yield": 68
+    }
+  },
+  "fa1d9bcb8ac947d0a7306d448673f1d75f9bc01f28133c7b3450d8eef8500734": {
+    "key": "bestiary/folded_registrar",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "02700dad6ba4f327c2c156e7522e3859d86f5c297fca2e5cf89b260e477a3cc7": {
@@ -1341,6 +1374,17 @@
       "Yield": 54
     }
   },
+  "88258869e8f0ac5396ca255373080b6e3bf2440319cd7c76620d1629e55cd71b": {
+    "key": "bestiary/master_cubit",
+    "frames": {
+      "Idle": 116,
+      "Move": 56,
+      "Attack": 106,
+      "Hit": 37,
+      "Victory": 115,
+      "Yield": 93
+    }
+  },
   "cb491f254cef85d94f12000cc85dc8c35f092384fb8e990d751d288df5003bb2": {
     "key": "bestiary/matron_empty_beds",
     "frames": {
@@ -1792,6 +1836,17 @@
       "Yield": 96
     }
   },
+  "e900e521f58eac675141b53a655560f806472dea9f16b718039d6739e7527391": {
+    "key": "bestiary/puddle_face",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a": {
     "key": "bestiary/pulley_widow",
     "frames": {
@@ -1999,6 +2054,17 @@
       "Hit": 22,
       "Victory": 80,
       "Yield": 58
+    }
+  },
+  "9c21b80e67a183aac90f4c8b122bf8559de45da9eba8d99b6a0efacc13c513c1": {
+    "key": "bestiary/river_remembers_backward",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "57dfe80fb56b610f58a10b52b8c139a020884e2e02ded68b52ce7952ae49c37d": {

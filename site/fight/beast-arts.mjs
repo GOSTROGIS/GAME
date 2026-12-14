@@ -13,6 +13,7 @@ const casters=new Set(['wraith','hexapod','font','reeds','rope','bastion','relic
 // Measured on low-slung skins. The jamb lizard’s tail alone spans
 // several body heights, so even a small turn at its base travels far.
 const clearance={
+  puddle_face:.51,
   jamb_lizard:.38,rip_current_eel:.28,razorwing_moth:.29,copper_pipe_crawler:.3,
   surf_scraper:.35,shale_pincer:.45,grainshell:.45,choir_cicada:.46,
   rattle_husk:.48,oathstone_boar:.5
@@ -65,6 +66,11 @@ function bind(model,yaw,form,id){
     else if(id==='keel_crawler'&&/^mandible-?1$/.test(n))part='turnkeelcrawler';
     else if(id==='sheet_orderly'&&n==='lamp0')part='turnsheetorderly';
     else if(id==='house_that_cares'&&n==='porch')part='turnhousethatcares';
+    else if(id==='drawerling'&&n==='pull')part='turndrawerling';
+    else if(id==='folded_registrar'&&n==='leaf3')part='turnfoldedregistrar';
+    else if(id==='puddle_face'&&/^eye-?1$/.test(n))part='turnpuddleface';
+    else if(id==='river_remembers_backward'&&/^ebb-?1$/.test(n))part='turnriverremembersbackward';
+    else if(id==='empty_caravan'&&n==='cart1')part='turnemptycaravan';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -280,6 +286,11 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turnkeelcrawler':return [0,name==='Guard'?s*7*breath:0,0];
     case 'turnsheetorderly':return [0,name==='Guard'?9*breath:0,0];
     case 'turnhousethatcares':return [name==='Sigil'?7*hit:0,0,0];
+    case 'turndrawerling':return [0,0,name==='Guard'?8*breath:0];
+    case 'turnfoldedregistrar':return [0,name==='Sigil'?(.24/rad)*hit:0,0];
+    case 'turnpuddleface':return [0,name==='Sigil'?s*5*hit:0,0];
+    case 'turnriverremembersbackward':return [0,name==='Sigil'?s*7*hit:0,0];
+    case 'turnemptycaravan':return [0,name==='Guard'?4*breath:0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the
@@ -346,7 +357,9 @@ export function beastArts(id,model,clips){
       const poses=[],sample=track.createInterpolant();
       for(const t of keys){
         const t0=crush?(t<=.5?t*2*contact:contact+(t-.5)*2*(attack.duration-contact)):0;
-        const [pitch,turn,roll]=motion(name,body,t,b);
+        let [pitch,turn,roll]=motion(name,body,t,b);
+        // The flat mask sweeps across the water without dipping through it.
+        if(id==='puddle_face'){turn+=pitch;pitch=roll=0;}
         q.setFromAxisAngle(up,turn*angle).multiply(axis.setFromAxisAngle(x,pitch*angle))
           .multiply(axis.setFromAxisAngle(z,roll*angle)).premultiply(b.basis).multiply(b.inverse)
           .multiply(crush?axis.fromArray(sample.evaluate(t0)):b.rest).normalize().toArray(poses,poses.length);

@@ -81,13 +81,13 @@ for(const [id,spec] of Object.entries(fighters)){
     if(clip.name==='Sigil'||clip.name==='Dart'){
       // Each turn is sampled at 24 Hz. The signals must remain staggered,
       // even when a native clip is retimed for its own impact.
-      const checkPeak=(joint,frame)=>{
+      const checkPeak=(joint,frame,minTurn=.1)=>{
         const wave=clip.tracks.find(track=>track.name===joint+'.quaternion');
         assert(wave,why+' missing '+joint);
         const pose=wave.createInterpolant(),at=t=>new T.Quaternion().fromArray(pose.evaluate(t));
         const rest=at(0);
         const distances=[...wave.times].map(t=>rest.angleTo(at(t)));
-        assert(Math.max(...distances)>.1,why+' static '+joint);
+        assert(Math.max(...distances)>minTurn,why+' static '+joint);
         assert.equal(distances.indexOf(Math.max(...distances)),frame,why+' timing '+joint);
       };
       if(id==='the_borrowed_saint')for(let i=1;i<=4;i++){
@@ -113,6 +113,9 @@ for(const [id,spec] of Object.entries(fighters)){
       if(id=='needle_pilgrim')for(const sign of [-1,1])checkPeak('Vane'+sign,12);
       if(id=='vesper_engine')checkPeak('Wheel',12);
       if(id=='house_that_cares')checkPeak('Porch',12);
+      if(id=='folded_registrar')checkPeak('Leaf3',12);
+      if(id=='puddle_face')for(const sign of [-1,1])checkPeak('Eye'+sign,12,2.5*Math.PI/180);
+      if(id=='river_remembers_backward')for(const sign of [-1,1])checkPeak('Ebb'+sign,12);
       if(id==='vigil_stag')for(let i=0;i<16;i++)checkPeak('Tag'+i,4+i);
       if(id==='suture_scorpion')for(const sign of [-1,1])checkPeak('Pincer'+sign,12);
       if(id==='wick_fox')for(const sign of [-1,1])checkPeak('Tail'+sign,12);

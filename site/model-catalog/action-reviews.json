@@ -5752,5 +5752,89 @@
       "combat": "ffafa33137d60ebb05e932a00e3e531328a0cc132455cbb924046ee387e5d0de"
     },
     "sheetSha256": "f473dab756998b6340f97f487ca00d97c6d9960129b27d060ce7a9472c16fe84"
+  },
+  "bestiary/drawerling": {
+    "sha256": "9419b5d6cacc67041bb3093d4c9be76b41bd5a9759f5e822a3e0e2bd9d49c1df",
+    "portrait": "assets/bestiary/forms/charnel-measures/drawerling-v1.png",
+    "portraitSha256": "17333b0d537be321914ae1d32e19d53f1aec50a9391b46465e23d0aec1fade16",
+    "silhouette": "A deep sliding drawer carries a projecting brass knob and five loose stacks of labels. Twenty jointed fingers wrap the rolling supports.",
+    "rear": "Ivory rails frame a scratched panel. Paired upper locks, brass rivets and cobalt corner seals continue behind each side.",
+    "views": {
+      "study": "f4e36179b7116f4349b0103f1c2d8303131c1f510ec60baf9979d9e296390923",
+      "side": "1392ab3246aa4a95366168980c582a88994a02ef2682d02b5f30a25a6f318e2a",
+      "rear": "c4b84ac56f0b754c6dcd80bdc0333e4b0a8d03dda61af3baa84a146567cb3131",
+      "combat": "c926651567b081283add65ad475f7e72a929df355deec96de2cdd513f68d8587"
+    },
+    "sheetSha256": "250c8eb7f04f13998084abee2895399fe5f099cadb0ddb6041bd0e24a0e39dc5"
+  },
+  "bestiary/folded_registrar": {
+    "sha256": "fa1d9bcb8ac947d0a7306d448673f1d75f9bc01f28133c7b3450d8eef8500734",
+    "portrait": "assets/bestiary/forms/charnel-measures/folded-registrar-v4.png",
+    "portraitSha256": "b02e0fb31113b88cdad7bf91a4bc747dfa0eac35fcf99fc5d3867537631a51e7",
+    "silhouette": "Six cast faces recite in sequence. Deep brows, hollow eyes and separate jaws emerge from the folding leaves.",
+    "rear": "Each raised frame surrounds a recessed field, two crossing straps and a different stamped number of lobes.",
+    "views": {
+      "study": "bad407223b01826a126b0da1820c85197fa5874040178bfa497fdcf1948ee958",
+      "side": "81fedc5e5db79d7e419eb5fb45d9455f307cdd47dc33f592a7217a284e437560",
+      "rear": "c894d348f8f271388175dd4e180508d29eed7529c633f709d8d6ba34ba28a6f7",
+      "combat": "8c52ba1eeada5aac18476c7123c613b7b8a176b756efcd90786a4937f7abd401"
+    },
+    "sheetSha256": "78b54320c9bab7c9b937dc978819c337d5b7b18d8fb37e4888e8f003c5bebe21"
+  },
+  "bestiary/master_cubit": {
+    "sha256": "88258869e8f0ac5396ca255373080b6e3bf2440319cd7c76620d1629e55cd71b",
+    "portrait": "assets/bestiary/forms/charnel-measures/master-cubit-v1.png",
+    "portraitSha256": "f73003518669bd680897d3c1a24f5f71938b0083319646a656d174998fa06e9d",
+    "silhouette": "A notched forearm with five articulated fingers swings under three blue glass towers. A brass bob hangs from the outer caliper.",
+    "rear": "Ladder rungs run between diagonally braced rails. The long legs turn about separate offset pivots and end in paired rolling drums.",
+    "views": {
+      "study": "8b4a05b3c0a8dd75e44adfffebbf0019d95292ce7edfaaa03ba59d3ad801f045",
+      "side": "6e9c7061829720ba1e5ca43b578164aed74de5c09cbf1073f8d0fc371c154483",
+      "rear": "b37e87ca6db99038d9adecaa6d7c8f62d45a8b46efb2b50f2e6921245bb6bd51",
+      "combat": "d142abaf69632076416172c7f87fe8ca271c6b82a9efecb702d3c0058d346ed0"
+    },
+    "sheetSha256": "944d8a6afd2bed3b5a54f773b679ef5c2e1fe7f92177150dbbdc0af2bf665a34"
+  },
+  "bestiary/puddle_face": {
+    "sha256": "e900e521f58eac675141b53a655560f806472dea9f16b718039d6739e7527391",
+    "portrait": "assets/bestiary/forms/black-sluice/puddle-face-v1.png",
+    "portraitSha256": "454ebd514ec89f60cd327b42d6d8423462d48e70b1f1d6dababde521cfd579cb",
+    "silhouette": "A nose, mouth and scattered eyes sit flat in separate slicks. Only the destination eye stays open as the face passes through the drains.",
+    "rear": "Concentric ridges catch light at different heights. Each irregular bank, salt bead and thread of connected water remains visible from either side.",
+    "views": {
+      "study": "d4fe8268f3e9de10c2021f1ce7852e110764845027e59c6c28066189894f2e72",
+      "side": "d8af430df3342cfa6ffbd8d8f56b4fb47c796171e432009792799ef8b0cd4d82",
+      "rear": "da008fe8ec4f3fc966b28eb8b073e7c48e78ac41cdb1825f4f5478413c7c17c4",
+      "combat": "ffb33ae79e46fc22128932ab9acc7e728b6f334846f4ecb831687e8ca57a471b"
+    },
+    "sheetSha256": "2182ac9ef5a201d6ee1e17aaffe850e0e9a0030ef3b4488d0bae5dcdd7f5eec0"
+  },
+  "bestiary/river_remembers_backward": {
+    "sha256": "9c21b80e67a183aac90f4c8b122bf8559de45da9eba8d99b6a0efacc13c513c1",
+    "portrait": "assets/bestiary/forms/black-sluice/river-remembers-backward-v2.png",
+    "portraitSha256": "00cfdba98c93a8b5e7b014b4e1400f2a21bc39203080914112566f887e891b92",
+    "silhouette": "Five silver faces form in a reversing current. Their eyes open by degrees between the estuary iris and the far bank. A surge travels back down the line before leaving the aperture.",
+    "rear": "Dark water doubles back under the bright stream. Each pair of curling eddies turns on its own axis and sheds beads of foam.",
+    "views": {
+      "study": "97dd55bb13bdee3d3daf45adc2bf958d4ff0d6407469ae6620aab7fcc7a87135",
+      "side": "8c2123c41042d453aecd2d6da47e4f2544bd85ba6b3ce4c9125da44a8b2309a2",
+      "rear": "145894e9609703c9fcfd15e26c616950ce1a08636b1e77406e11e85f913adef9",
+      "combat": "e3dcfae7b7bcce6a31485d4edf5f3dce8af80c4b40c6b53806705377447dd13c"
+    },
+    "sheetSha256": "589ffb4a9d3f0ac4d83c767da4e75b7b43f533642404cd253bfe05e712674e96"
+  },
+  "bestiary/empty_caravan": {
+    "sha256": "eefdcb14b45dd143eb0989be6128337c01d5eae5dde609f982919ab365f727e6",
+    "portrait": "assets/bestiary/forms/last-pest-cart/empty-caravan-v4.png",
+    "portraitSha256": "f00840a35b212bdea21d09135ee9befddd6894ed2954f63075284149c8ed6cc3",
+    "silhouette": "Six covered carts linked by paired drawbars. The guide wheel is held in a fork under the lamp by a brass through-axle. One canvas roof swells above a blank bench as the cancelled line feeds out.",
+    "rear": "Paired spokes and through-pins carry the load on both sides. Ribs follow each canvas arch and iron hooks connect the hanging charms to the front timber.",
+    "views": {
+      "study": "8f3b0c444925494f1fc6537786cd556f159bbb89601bbfb1a69525e5db5289cc",
+      "side": "b0e46567279a2f4f8e39a7f6f5d37d63826a6d130aeba7bbcbc5fc6d95199045",
+      "rear": "a9eee89ffa64e98fb416e23a72e030cefcf7bcc6733c56ad7f7f62a309d96e9e",
+      "combat": "00808a814bfc8b15787f6bc87fe4cabb688c6e39ac00c8975643c7111bd782a5"
+    },
+    "sheetSha256": "1f56bcf91fe6b07ff8e6985ac47b2febeaa9e229d992e758ba444aad4262e52d"
   }
 }

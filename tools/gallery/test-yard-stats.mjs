@@ -610,6 +610,29 @@ test('the crossing from salt to the hospital retains its ward bosses',()=>{
   assert.deepEqual(disciplines('house_that_cares'),['melee', 'magic']);
 });
 
+test('the measure of the river reaches the march',()=>{
+  const boss=legacyProfiles.river_remembers_backward;
+  assert.equal(boss.group,'bosses');
+  assert.equal(boss.catalog,'bestiary');
+  assert.equal(Object.values(boss.training).reduce((sum,n)=>sum+n,0),ranksPerTier);
+  checkOpponentPresets(['master_cubit']);
+  assert.equal(battleStats('drawerling').anatomy.form,'crawler');
+  assert(hasBeastVariants('bestiary/drawerling'));
+  assert.deepEqual(disciplines('drawerling'),['melee']);
+  assert.equal(battleStats('folded_registrar').anatomy.form,'relic');
+  assert(hasBeastVariants('bestiary/folded_registrar'));
+  assert.deepEqual(disciplines('folded_registrar'),['melee', 'magic']);
+  assert.equal(battleStats('puddle_face').anatomy.form,'wraith');
+  assert(hasBeastVariants('bestiary/puddle_face'));
+  assert.deepEqual(disciplines('puddle_face'),['melee', 'magic']);
+  assert.equal(battleStats('river_remembers_backward').anatomy.form,'wraith');
+  assert(hasBeastVariants('bestiary/river_remembers_backward'));
+  assert.deepEqual(disciplines('river_remembers_backward'),['melee', 'magic']);
+  assert.equal(battleStats('empty_caravan').anatomy.form,'chain');
+  assert(hasBeastVariants('bestiary/empty_caravan'));
+  assert.deepEqual(disciplines('empty_caravan'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

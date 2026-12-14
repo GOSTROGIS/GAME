@@ -2876,6 +2876,56 @@ When the tide turned the whole house rose to follow him. In every window the sai
 
 The lamps swing in sequence. Leave the line of the numbered door before the admission step rushes out. Contact falls on frame 78 at 24 fps.
 
+## The measure of a river
+
+### Drawerling
+
+[Strike](animation/drawerling.gif) · [Four views](../site/model-catalog/views/bestiary-drawerling.webp) · [Face study](drawerling-face.jpg)
+
+At the end of the ledger a drawer slid open. A little hand reached up to take the page away.
+
+Leave the chalk axes. Approach a corner after the drawer springs open. Contact falls on frame 49 at 24 fps.
+
+### Folded Registrar
+
+[Strike](animation/folded-registrar.gif) · [Four views](../site/model-catalog/views/bestiary-folded_registrar.webp) · [Face study](folded-registrar-face.jpg)
+
+The Registrar folded the page until only the sailor’s name showed. The last crease made a ridge as sharp as a blade.
+
+The six panels unfold. Step past the empty chalk square before the front leaves snap shut. Contact falls on frame 51 at 24 fps.
+
+### Master Cubit
+
+[Strike](animation/master-cubit.gif) · [Four views](../site/model-catalog/views/bestiary-master_cubit.webp) · [Face study](master-cubit-face.jpg)
+
+Master Cubit measured the ridge and tapped a mark into its far end. A bead of water formed in the dent.
+
+Leave the chalk scale as the blue towers dip. Contact falls on frame 55 at 24 fps.
+
+### Puddle Face
+
+[Strike](animation/puddle-face.gif) · [Four views](../site/model-catalog/views/bestiary-puddle_face.webp) · [Face study](puddle-face-face.jpg)
+
+A face broke the surface of the bead. The sailor recognized his own first mate as a boy.
+
+Move away from the last eye still open. Contact falls on frame 50 at 24 fps.
+
+### The River That Remembers Backward
+
+[Strike](animation/river-remembers-backward.gif) · [Four views](../site/model-catalog/views/bestiary-river_remembers_backward.webp) · [Face study](river-remembers-backward-face.jpg)
+
+The river returned the wreck in splinters. The last plank rolled over to show the first mark the shipwright had made.
+
+The foam pauses. Leave the path of the iris as the five faces turn upstream. Contact falls on frame 48 at 24 fps.
+
+### The Empty Caravan
+
+[Strike](animation/empty-caravan.gif) · [Four views](../site/model-catalog/views/bestiary-empty_caravan.webp) · [Face study](empty-caravan-face.jpg)
+
+At dawn a line of empty carts carried the sound of the water over the next hill.
+
+Watch for the red line under the rising canvas. Move clear of the lead wheel as the lantern swings. Contact falls on frame 69 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

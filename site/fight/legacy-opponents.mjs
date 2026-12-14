@@ -2045,6 +2045,38 @@ export const legacyProfiles={
     move:[78,4.005,0,3.294,'The lamps swing in sequence. Leave the line of the numbered door before the admission step rushes out.',{radius:1.173,engage:2.832,centers:[[-0.388,2.832]]}],
     recovery:2.167
   },
+  drawerling:{
+    group:'bestiary',name:'Drawerling',region:'Graven March',
+    move:[49,2.067,0,1.059,'Leave the chalk axes. Approach a corner after the drawer springs open.',.58],
+    recovery:1.23
+  },
+  folded_registrar:{
+    group:'bestiary',name:'Folded Registrar',region:'Graven March',
+    move:[51,2.03,0,2.897,'The six panels unfold. Step past the empty chalk square before the front leaves snap shut.',.83],
+    recovery:1.15
+  },
+  master_cubit:{
+    group:'bestiary',name:'Master Cubit',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:2,resolve:1,focus:1},
+    move:[55,2.764,0,3.478,'Leave the chalk scale as the blue towers dip.',{radius:.351,engage:2.413}],
+    recovery:1.37
+  },
+  puddle_face:{
+    group:'bestiary',name:'Puddle Face',region:'Dunmire',
+    move:[50,1.645,0,.167,'Move away from the last eye still open.',.554],
+    recovery:1.16
+  },
+  river_remembers_backward:{
+    group:'bosses',catalog:'bestiary',name:'The River That Remembers Backward',region:'Dunmire',
+    regionalCoats:true,training:{vigor:3,endurance:1,strength:2,resolve:2,focus:2},
+    move:[48,2.69,0,2.395,'The foam pauses. Leave the path of the iris as the five faces turn upstream.',.77],
+    recovery:1.17
+  },
+  empty_caravan:{
+    group:'bestiary',name:'The Empty Caravan',region:'Dunmire',
+    move:[69,3.450,0,1.182,'Watch for the red line under the rising canvas. Move clear of the lead wheel as the lantern swings.',{radius:0.924,engage:2.526,centers:[[0.267,2.526]]}],
+    recovery:1.932
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "empty_caravan": (154, 52, 128, 43, 143, 122),
+    "river_remembers_backward": (120, 46, 88, 28, 112, 96),
+    "puddle_face": (116, 48, 94, 26, 112, 76),
+    "master_cubit": (116, 56, 106, 37, 115, 93),
+    "folded_registrar": (114, 46, 100, 30, 116, 84),
+    "drawerling": (132, 54, 97, 28, 114, 91),
     "house_that_cares": (162, 56, 144, 39, 141, 117),
     "matron_empty_beds": (114, 46, 100, 30, 116, 84),
     "wax_nurse": (116, 48, 94, 26, 112, 76),
@@ -657,6 +663,11 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "empty_caravan",
+    "puddle_face",
+    "master_cubit",
+    "folded_registrar",
+    "drawerling",
     "house_that_cares",
     "matron_empty_beds",
     "wax_nurse",
@@ -1240,6 +1251,7 @@ grounded = actor in {
     "mavis_latch",
 }
 if grounded or actor in {
+    "river_remembers_backward",
     "needle_pilgrim",
     "marrow_factor",
     "interval_thief",
@@ -1776,6 +1788,8 @@ def sample(frame):
             assert low > 0.01, (name, frame, low)
         elif actor == "flue_lynx" and name == "Attack" and 25 <= frame <= 38:
             assert low > 0.001, (name, frame, low)
+        elif actor == "folded_registrar":
+            assert low > 0.01, (name, frame, low)
         elif actor == "rope_larva":
             assert low > 0.01, (name, frame, low)
         elif actor == "finger_mice":
@@ -1783,6 +1797,8 @@ def sample(frame):
         elif actor == "urn_whisper":
             assert low > 0.01, (name, frame, low)
         elif actor == "choirmaster_without_lungs":
+            assert low > 0.01, (name, frame, low)
+        elif actor == "river_remembers_backward":
             assert low > 0.01, (name, frame, low)
         elif actor == "marrow_factor":
             assert low > 0.01, (name, frame, low)
@@ -2042,6 +2058,146 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "empty_caravan":
+
+        def convoy(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(6):
+            hub = convoy(f"Hub.{i}")
+            assert np.max(abs(hub[:, 2, 3] - 0.279)) < 0.0001
+            assert np.max(abs(hub[:, :3, 3] - convoy(f"Cart.{i}")[:, :3, 3])) < 0.0001
+        assert (
+            np.ptp(
+                (np.linalg.inv(convoy("Head")) @ convoy("Guide"))[:, :3, 3], axis=0
+            ).max()
+            < 0.0001
+        )
+        if name == "Attack":
+            assert np.ptp(convoy("Bow.3")[:, 2, 3]) > 0.219
+            assert np.ptp(convoy("Manifest")[:, 2, 3]) > 0.201
+            tip = (
+                convoy("Guide")
+                @ np.linalg.inv(np.array(rig.data.bones["Guide"].matrix_local))
+                @ np.array([0, -1.674, 0.279, 1])
+            )
+            assert np.allclose(tip[69, :3], [0.267, -2.526, 0.279], atol=0.001)
+
+    if actor == "river_remembers_backward":
+
+        def river(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Spate", "Iris", "Ebb.1", "Ebb.-1"} | {
+            f"Curl.{s}.{j}" for s in (-1, 1) for j in range(1, 6)
+        } <= moving
+        if name == "Attack":
+            spate = river("Spate")[:, :3, 3]
+            assert (
+                spate[:, 1].argmin() == 48
+                and np.linalg.norm(spate[48] - [0, -2.317, 1.221]) < 0.001
+            )
+            pulses = []
+            for j in range(5, 0, -1):
+                rel = (np.linalg.inv(river("Root")) @ river(f"Echo.{j}"))[:, :3, 3]
+                pulses.append(
+                    int(
+                        np.where(np.linalg.norm(rel[:41] - rel[0], axis=1) > 0.185)[0][
+                            0
+                        ]
+                    )
+                )
+            assert np.all(np.diff(pulses) > 0)
+    if actor == "puddle_face":
+
+        def drain_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Mouth", "Eye.1", "Eye.-1", "Lip", "Wave.4"} <= moving
+        for i in range(9):
+            track = drain_track(f"Sight.{i}")
+            assert np.ptp(track[:, 2, 3]) < 0.0001
+            if name == "Attack":
+                scale = np.linalg.norm(track[31, :3, 0])
+                if i == 5:
+                    assert scale > 0.999
+                else:
+                    assert scale < 0.003
+        if name == "Attack":
+            assert (
+                np.linalg.norm(drain_track("Head")[50, :3, 3] - [0, -1.179, 0.042])
+                < 0.0001
+            )
+
+    if actor == "master_cubit":
+
+        def measure(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert (
+            np.linalg.norm(
+                measure("Plumb")[:, :3, 3] - measure("Hand.1")[:, :3, 3], axis=1
+            ).max()
+            < 0.0001
+        )
+        assert (
+            np.ptp(np.linalg.inv(measure("Hand.1")) @ measure("Plumb"), axis=0).max()
+            > 0.1
+        )
+        for s in [-1, 1]:
+            if name == "Move":
+                assert np.ptp(measure(f"Foot.{s}")[:, 2, 3]) > 0.161
+            if name == "Attack":
+                assert np.ptp(measure(f"Foot.{s}"), axis=0).max() < 0.0001
+        size = np.linalg.norm(measure("Unit")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert abs(measure("End")[55, 1, 3] + 2.413) < 0.001
+            assert (
+                np.linalg.norm(measure("Unit")[55, :3, 3] - [0, -2.413, 0.014]) < 0.001
+            )
+            assert size[55] > 0.999 and size[85] < 0.004
+        else:
+            assert size.max() < 0.004
+
+    if actor == "folded_registrar":
+
+        def margin(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in (
+            "Head",
+            *[f"Leaf.{i}" for i in range(1, 6)],
+            *[f"Voice.{i}" for i in range(6)],
+        ):
+            assert n in moving, n
+        for i in range(6):
+            size = np.linalg.norm(margin(f"Rule.{i}")[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert size.argmax() == 51 and size[51] > 0.999
+                assert margin(f"Rule.{i}")[51, 1, 3] < -1.74
+            else:
+                assert size.max() < 0.001
+    if actor == "drawerling":
+
+        def drawer_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Pull", "Chest", *(f"Label.{i}" for i in range(5))} <= moving
+        pull = np.linalg.inv(drawer_track("Head")) @ drawer_track("Pull")
+        assert np.ptp(pull[:, :3, 3], axis=0).max() < 0.0001
+        for s in [-1, 1]:
+            for e in [-1, 1]:
+                wheel = drawer_track(f"Wheel.{s}.{e}")
+                assert np.ptp(wheel[:, 2, 3]) < 0.0001
+                if name == "Move":
+                    assert np.ptp(wheel[:, :3, :3], axis=0).max() > 1.96
+                assert {f"Finger.{s}.{e}.{j}" for j in range(5)} <= moving
+                line = np.linalg.norm(drawer_track(f"Grid.{s}.{e}")[:, :3, 0], axis=1)
+                if name == "Attack":
+                    assert line[22] > 0.999 and line[49] > 0.999 and line[-1] < 0.001
+                else:
+                    assert line.max() < 0.001
+
     if actor == "house_that_cares":
 
         def ward(n):
