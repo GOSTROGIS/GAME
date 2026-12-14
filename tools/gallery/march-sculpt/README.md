@@ -1511,3 +1511,15 @@ Run `check-beast-variants.mjs` on the five frontier creatures and the Order beet
 * [Cantor in Oak](../../../docs/animation/cantor-in-oak.gif) · `cantorinoak.py` · Contact falls on frame 48 at 24 fps.
 * [Snuffcap](../../../docs/animation/snuffcap.gif) · `snuffcap.py` · Contact falls on frame 49 at 24 fps.
 * [Reliquary Beetle](../../../docs/animation/reliquary-beetle.gif) · `reliquary_beetle.py` · Contact falls on frame 51 at 24 fps.
+
+### The petition for an open gate
+
+Test each of the seven Order beasts in `check-beast-variants.mjs`. Match the keeper names against the procession register before publishing.
+
+* [Vigil Stag](../../../docs/animation/vigil-stag.gif) · `vigil_stag.py` · Contact falls on frame 64 at 24 fps.
+* [Votive Hound](../../../docs/animation/votive-hound.gif) · `votivehound.py` · Contact falls on frame 49 at 24 fps.
+* [Processional Ram](../../../docs/animation/processional-ram.gif) · `processionalram.py` · Contact falls on frame 54 at 24 fps.
+* [Testament Crane](../../../docs/animation/testament-crane.gif) · `testamentcrane.py` · Contact falls on frame 48 at 24 fps.
+* [Wick Fox](../../../docs/animation/wick-fox.gif) · `wickfox.py` · Contact falls on frame 50 at 24 fps.
+* [Suture Scorpion](../../../docs/animation/suture-scorpion.gif) · `suturescorpion.py` · Contact falls on frame 47 at 24 fps.
+* [Shrine Bison](../../../docs/animation/shrine-bison.gif) · `shrinebison.py` · Contact falls on frame 51 at 24 fps.

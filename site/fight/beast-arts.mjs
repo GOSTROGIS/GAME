@@ -45,6 +45,17 @@ function bind(model,yaw,form,id){
     else if(fliers.has(form)&&(/^(forewing|wing)(-?1[0]?|l|r)$/.test(n)||
       (form==='ray'&&/^shoulder-?1$/.test(n))||
       (form==='moth'&&/^fan-?10$/.test(n))))part='wing';
+    else if(id==='vigil_stag'&&/^tag([0-9]|1[0-5])$/.test(n)){
+      part='tag';
+      band=Number(n.slice(3));
+    }
+    else if(id==='processional_ram'&&/^mantle-?1$/.test(n))part='mantle';
+    else if(id==='votive_hound'&&n==='locket')part='locket';
+    else if(id==='suture_scorpion'&&/^pincer-?1$/.test(n))part='needle';
+    else if(id==='wick_fox'&&/^tail-?1$/.test(n)){
+      part='wick';
+      side=n.endsWith('-1')?-1:1;
+    }
     else if(claws.has(form)&&/^(hingearm|fararm|pincer|(palp|arm|palm)-?1)$/.test(n))part='claw';
     else if(casters.has(form)&&/^(arm|arm[01]0|(arm|shoulder)-?1)$/.test(n))part='arm';
     else if(id==='coral_reeve'&&/^polyp[0-7]$/.test(n)){
@@ -200,6 +211,15 @@ function motion(name,body,t,{part,side:s,band}){
       if(name==='Guard')return [0,-s*(6+breath*2),0];
       return [0,s*(14*hit-5*wind-3*echo),0];
     }
+    case 'tag':{
+      if(name!=='Sigil')return [0,0,0];
+      const peak=(4+band)/24;
+      return [0,0,8*wave(t,peak-.16,peak,peak+.16)];
+    }
+    case 'mantle':return [0,0,name==='Guard'?s*3.5*breath:0];
+    case 'locket':return [name==='Guard'?10*breath:0,0,0];
+    case 'needle':return [0,0,name==='Dart'?s*8*hit:0];
+    case 'wick':return name==='Sigil'?[8*hit,-s*12*hit,0]:[0,0,0];
     case 'choir':return [0,0,name==='Sigil'?s*8*hit:0];
     case 'hinge':return [0,0,name==='Guard'?s*5*breath:0];
     case 'snuffer':return [0,0,name==='Guard'?4*breath:0];

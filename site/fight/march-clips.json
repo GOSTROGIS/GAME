@@ -1429,6 +1429,17 @@
       "Yield": 72
     }
   },
+  "0c3f352b00028ac9f5f7798e7616c59cf1f63cea5799ca3b353ef0f6ac9ef154": {
+    "key": "bestiary/processional_ram",
+    "frames": {
+      "Idle": 138,
+      "Move": 44,
+      "Attack": 102,
+      "Hit": 34,
+      "Victory": 123,
+      "Yield": 96
+    }
+  },
   "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a": {
     "key": "bestiary/pulley_widow",
     "frames": {
@@ -1858,6 +1869,17 @@
       "Yield": 58
     }
   },
+  "19471c6cb7f3cfade9ee9d889f5c059ca83f160d87c15389aba773699d062ec4": {
+    "key": "bestiary/shrine_bison",
+    "frames": {
+      "Idle": 126,
+      "Move": 56,
+      "Attack": 102,
+      "Hit": 36,
+      "Victory": 128,
+      "Yield": 98
+    }
+  },
   "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983": {
     "key": "bestiary/shutter_gnawer",
     "frames": {
@@ -2045,6 +2067,17 @@
       "Yield": 54
     }
   },
+  "7f4b673f24b5ec16e4a549a95074e155b794482e2eec6c66a117cd6a0e4a909b": {
+    "key": "bestiary/suture_scorpion",
+    "frames": {
+      "Idle": 108,
+      "Move": 46,
+      "Attack": 89,
+      "Hit": 23,
+      "Victory": 101,
+      "Yield": 85
+    }
+  },
   "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9": {
     "key": "bestiary/tallow_flutter",
     "frames": {
@@ -2076,6 +2109,17 @@
       "Hit": 32,
       "Victory": 117,
       "Yield": 91
+    }
+  },
+  "fd337f178c207a945cd2a5e2d3973f9bb15b1e8ce5a062c7fcbdfecb147d6a0d": {
+    "key": "bestiary/testament_crane",
+    "frames": {
+      "Idle": 128,
+      "Move": 58,
+      "Attack": 96,
+      "Hit": 32,
+      "Victory": 130,
+      "Yield": 94
     }
   },
   "54603e2f092c2b674c1d62aae0ac753f547aa2c5b9547882809421f3e340cc62": {
@@ -2265,6 +2309,17 @@
       "Yield": 49
     }
   },
+  "24cf18027dc8f22931bda57a75ce77a9bc7f1d28290c6a7f33598936af841e8e": {
+    "key": "bestiary/vigil_stag",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 114,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
+    }
+  },
   "5523277c14268f61f2c32297294becf47fc4f05e1d1302b6ddd528a3c41bb2f1": {
     "key": "bestiary/voice_assessor",
     "frames": {
@@ -2274,6 +2329,17 @@
       "Hit": 29,
       "Victory": 107,
       "Yield": 92
+    }
+  },
+  "1cd43cffebf5b80f9abc0c5fe0630f8bb7f838aa78c7816fd8a90f9397773d9f": {
+    "key": "bestiary/votive_hound",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "a1e1454c6b12cde2cf84fdae4bf643d68113c6088c4f58015e088ec5cabf7607": {
@@ -2351,6 +2417,17 @@
       "Hit": 20,
       "Victory": 74,
       "Yield": 54
+    }
+  },
+  "e5b8ba02e4ccc69cc2d840644490ecc9f3d78c24bce875ecee4ade34aba87c46": {
+    "key": "bestiary/wick_fox",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "8da1de906f90c89ef3c9b22bd42f7a2ab439ab0cd9c5a6321afcf743e11c64a2": {

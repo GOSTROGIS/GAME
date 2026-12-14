@@ -1208,6 +1208,41 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  vigil_stag:{
+    group:'bestiary',name:'Vigil Stag',region:'Hollow Abbey',
+    move:[64,3.054,0,2.902,'When the tags stir, leave the ring before the last name sounds.',{radius:.673,engage:2.381}],
+    recovery:1.22
+  },
+  votive_hound:{
+    group:'bestiary',name:'Votive Hound',region:'Hearthmere',
+    move:[49,3.048,0,1.838,'Its candles wink out one by one. Step off the wax path before the last flame falls.',.67],
+    recovery:1.15
+  },
+  processional_ram:{
+    group:'bestiary',name:'Processional Ram',region:'Hollow Abbey',
+    move:[54,2.681,0,2.530,'The hospice bell sounds as the forehoof rises. Cross the lowered horns before the gate chimes back.',{radius:.733,engage:1.948,centers:[[-.096,1.948]]}],
+    recovery:1.655
+  },
+  testament_crane:{
+    group:'bestiary',name:'Testament Crane',region:'Hollow Abbey',
+    move:[48,2.46,0,2.683,'A loose testament flutters below the lifted foot. Pass the gold nib as the neck bows.',.83],
+    recovery:1.08
+  },
+  wick_fox:{
+    group:'bestiary',name:'Wick Fox',region:'Hollow Abbey',
+    move:[50,1.28,0,1.704,'Watch the stolen wick. Step across the muzzle as the three flames swell.',.418],
+    recovery:1.05
+  },
+  suture_scorpion:{
+    group:'bestiary',name:'Suture Scorpion',region:'Hollow Abbey',
+    move:[47,2.29,0,1.711,'The pincers part and the threads lift. Step wide before the two needles meet.',.49],
+    recovery:.93
+  },
+  shrine_bison:{
+    group:'bestiary',name:'Shrine Bison',region:'Hollow Abbey',
+    move:[51,2.35,0,2.445,'The sealed notes swing forward as the horns dip. Step across the charge before the pearl rolls.',.74],
+    recovery:1.27
+  },
   tallow_kid:{
     group:'bestiary',name:'Tallow Kid',region:'Hearthmere',
     move:[48,2.246,0,1.820,'Smoke draws inward from both wicks. Circle the trailing hoof before the flare.',{radius:.499,engage:1.747,centers:[[-.029,1.747]]}],

@@ -4268,5 +4268,103 @@
       "combat": "be635989275d7045f27d445a7842349d66ffc44367a3fa5937126bc5315571e9"
     },
     "sheetSha256": "62ce14b0672e123385091a20401121a2e12003e4a62c4ab017e5f24ca5467689"
+  },
+  "bestiary/vigil_stag": {
+    "sha256": "24cf18027dc8f22931bda57a75ce77a9bc7f1d28290c6a7f33598936af841e8e",
+    "portrait": "site/infirmary/procession/vigil_stag.webp",
+    "portraitSha256": "685cf69d1c3bad670e2f14b5f8c3720da755b4ba5a9f5062672af34206fdd782",
+    "silhouette": "Sixteen wrist tags hang from branching gilt wood above a blind upward muzzle. Fine cords in the throat ruff give way to a ragged split train, with a moving prayer bell between the cords.",
+    "rear": "Both sides of the chain emerge from the saddle, and a long torn linen hangs beside a loose tail. The patches of exposed tissue sit high on each haunch above the crooked hocks.",
+    "views": {
+      "study": "4e30db971d31f7a0b6bcd69b67cc2e403f829ea7891fb020d29c0fdc21816fa6",
+      "side": "729abf1614ad27652ea09d7a945994f7a745424b0e2e2f0850c0d2b7bf4b0637",
+      "rear": "5946d64de23a5215f19008afd3f0b18f00bfdc720b739195247906b0860b04b5",
+      "combat": "8b0de75399f443008ee46edde57e35940987d656c5bd114daa2abcbc23f78060"
+    },
+    "sheetSha256": "5d71673788fd94838915c95ae9eec8320f6eb28f6926a805f208c6aa842000dd"
+  },
+  "bestiary/votive_hound": {
+    "sha256": "1cd43cffebf5b80f9abc0c5fe0630f8bb7f838aa78c7816fd8a90f9397773d9f",
+    "portrait": "site/infirmary/procession/votive_hound.webp",
+    "portraitSha256": "481318ee46bb1a4be1b7b15319dceadfd77d29d211f0195110f51858c58d53ab",
+    "silhouette": "A lifted, howling muzzle and long pale feathering frame nine candles. A pearl locket carries a carved acorn for the child who paid Iolan Reed. When the hound finds a survivor, each flame leaves its wick to mark a drop of wax.",
+    "rear": "Two thorned gold strands cross the pearl panels on the ribs. Pale locks sweep from the shoulder and tail. A flexing hock leads into four dark claws with separate pink pads on each paw.",
+    "views": {
+      "study": "a63321803e8e109c9ccd139239ce3707573034b1310ad440a92e1d0412ebac5f",
+      "side": "d9d05d7b22c07a51d51a9b78a8309f77f4312f05e6747910f1165789f8a798c7",
+      "rear": "92c8bb4915a7a4e3689ba137255cc88f03905011bed7e18e1f25d25a91bcafc7",
+      "combat": "63cd3a7ecbafd79b766f2deb57b47afce6b2713737cf86129cb65cc54aed9618"
+    },
+    "sheetSha256": "5003ba76b083b09e336f600d939aee9291c0deb6fcae9a797d83e1be341cab16"
+  },
+  "bestiary/processional_ram": {
+    "sha256": "0c3f352b00028ac9f5f7798e7616c59cf1f63cea5799ca3b353ef0f6ac9ef154",
+    "portrait": "site/infirmary/procession/processional_ram.webp",
+    "portraitSha256": "bed2e6320947628a5c8dfb39cfb172c873c2377ef82f3655e4bc528e646fea33",
+    "silhouette": "A broad woolly ram with inward polished curls and tiny gate bars in the opening of each horn. The breast bell moves first and the clapper answers it on the rebound, recalling the last hospice gate that Dane Crook heard.",
+    "rear": "A mottled saddle follows the full haunches. Three torn lengths of cloth, gold vines and small bells hang on each flank. Cuffs sit above flared split hooves and locks spill over the rump.",
+    "views": {
+      "study": "ae7c73ae595f31dafc105ec1cb57968172609f27b95e92f39286ef7c3dfdb3d6",
+      "side": "49d8f5066894562e6c90b224fc63c5d7e6005a40dfdb824041559bcb0acd69dd",
+      "rear": "6cc820043c4f0f98d12c6bacc5fe2e0dbf5b11d5ecdf1d6f86493e9fea8844cb",
+      "combat": "235d00f62e8772943cec8480ccd39c1dee24117582803a0d866de228eae4940c"
+    },
+    "sheetSha256": "5971acb05b93059585c54c5eb4fbebfc1a239ee603442349a388e68e982c44e3"
+  },
+  "bestiary/testament_crane": {
+    "sha256": "fd337f178c207a945cd2a5e2d3973f9bb15b1e8ce5a062c7fcbdfecb147d6a0d",
+    "portrait": "site/infirmary/procession/testament_crane.webp",
+    "portraitSha256": "0fe71353a66e8ef1627c9ac58f4310e43efbb31609e8bea82c17a29d6ccdc574",
+    "silhouette": "An S-curved neck passes through a fine halo. Curled toes on one foot hold a loose letter with a red seal, lifting the paper when the foot plants.",
+    "rear": "Separate parchment leaves cover both shoulders. Eight curved quills end in tapered ink nibs behind the uneven wings.",
+    "views": {
+      "study": "d389435ea3133c161a6df28e4f7824615dede21324b8cfdab65a25c4d1fdd9c1",
+      "side": "55315d7d4a097bd145795fe01819aab6b40098e94bbee6ca66cd4ac703ef45f7",
+      "rear": "67a09b05d987db97f6d6f7011ee438493c4ca3703cc6c296cdd92b0521a99e8e",
+      "combat": "33cee08beb07590acdaf0bde5c09ec82885649551da6663969babfe97e004922"
+    },
+    "sheetSha256": "a714d641ca71e5ec362a1c76ae5d3cce86b872115c9ec28a35876cee5f6e984a"
+  },
+  "bestiary/wick_fox": {
+    "sha256": "e5b8ba02e4ccc69cc2d840644490ecc9f3d78c24bce875ecee4ade34aba87c46",
+    "portrait": "site/infirmary/procession/wick_fox.webp",
+    "portraitSha256": "ff0e93f999ba0fad0b67713d98e58cd4fc59076e9052131eb6f61fc183ea7f3c",
+    "silhouette": "The fox grips a torn oil wick beneath a long, dark nose. A pearl collar leads to a wheel clasp like the one carried by Linn Spoke, driver of the last cart. Two narrow ears turn forward below the tallest flame.",
+    "rear": "Each of the three curving brushes has its own gold winding, pearls and burning tip. The flames swell at different times while the fox crouches. Watch the forepaw nearest the ground before it leaves the den.",
+    "views": {
+      "study": "22d08a9d3ebdb2ce68d4ad4f84f4beabc811e7e174e684899bfdbf3a5ed133c2",
+      "side": "29b2c95a05240c34c20799c7a0d45513576bda37d42fec7c9d31651ff7cd6406",
+      "rear": "0bb93510ab49ff69693da58be5d6c96971cf09dd5c5b59baee3e53a9048eef05",
+      "combat": "a9dd2732bc3b80478972d816cdff9273ebf82a11e3fcaf5837d4d4cf574a095e"
+    },
+    "sheetSha256": "919db1307f96f3cc14e35da9996424b5a7fa9d6759c2014289c7aa632e5cecb9"
+  },
+  "bestiary/suture_scorpion": {
+    "sha256": "7f4b673f24b5ec16e4a549a95074e155b794482e2eec6c66a117cd6a0e4a909b",
+    "portrait": "site/infirmary/procession/suture_scorpion.webp",
+    "portraitSha256": "01123d8330a03dce050b696831799972177aaf0c2cbfb6316ae6b21a2449cf01",
+    "silhouette": "Eight splayed, jointed legs keep a broad pearl breast low to the floor. Six candle eyes watch over toothed pincers. A copy of Orel Thorn’s broken halo circles one wrist.",
+    "rear": "A line of crossed stitches runs along the overlapping pearl shell. Seven arched segments taper to two small needles, each carrying a separate strand of curtain thread.",
+    "views": {
+      "study": "cf6837f253c896c4538fd85ac318736304b3165d1f91349e9532505967461543",
+      "side": "7b5f2fd2aea50bc357cab7c5e3b87a64ca712a79a017f2455ceaf7fbcbeec492",
+      "rear": "bf0dffee0b57a1efc7f5052c3ba5161645b07164ed5ba10729912db8e16ed483",
+      "combat": "c8de11a3c39d26c56b841b97b0c05c15a8445d59690ed130badf7b9b9e395d2d"
+    },
+    "sheetSha256": "0d298765f1b7e42692cb58c103687c53a712470957f42ffe0ae4ddcc09c7b7b8"
+  },
+  "bestiary/shrine_bison": {
+    "sha256": "19471c6cb7f3cfade9ee9d889f5c059ca83f160d87c15389aba773699d062ec4",
+    "portrait": "site/infirmary/procession/shrine_bison.webp",
+    "portraitSha256": "1f4fdb947269fe5cb5703ff2ed24d045fbc58acac4519d11f29e70b869b69aa8",
+    "silhouette": "A parted woolly forelock and paired ringed horns frame the lowered muzzle. Separate cloven hooves carry the pearl.",
+    "rear": "Worn petitions wrap the sloping pearl hump and two red-sealed notes swing separately over the wool.",
+    "views": {
+      "study": "2976ce84167784c0594ae24eca895bca56695e272115a1166faf405ebf39f7a3",
+      "side": "21815b3265bf7c23d1f1108a911a5afbc71a1f4f30534206eb9c6e84d8327dcb",
+      "rear": "c719be4f834b5373cb3727dffd91c849d3154579e56b051bbb96a653ddb68f1c",
+      "combat": "facf587150e178fa20dafc745611a44981f6097cb667a09c146be18c8ec8f562"
+    },
+    "sheetSha256": "bfdf0a3e37cec78be3c5b4a46ba241f9fd4accba1daea5759927382f9f6bce94"
   }
 }

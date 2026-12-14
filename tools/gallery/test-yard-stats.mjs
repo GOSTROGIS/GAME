@@ -2,6 +2,7 @@ import {encounter} from '../../site/fight/encounter.mjs';
 import {legacyProfiles,ranksPerTier} from '../../site/fight/legacy-opponents.mjs';
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
+import {execFileSync} from 'node:child_process';
 import roster from '../../packages/content/src/march-roster.json' with {type:'json'};
 import order from '../../packages/content/src/saint-procession.json' with {type:'json'};
 import frontier from '../../packages/content/src/frontier-bestiary.json' with {type:'json'};
@@ -349,6 +350,48 @@ test('the roof birds can shoot while the oak choir can sing',()=>{
   }
   assert.deepEqual(forms.map(id=>battleStats(id).anatomy.form),['ram','bird','bird','choirMantis','badger','beetle']);
   assert.deepEqual(disciplines('pollen_skater'),['melee']);
+});
+
+test('all 170 original P0 sculpts have reviewed replacements in the Yard',()=>{
+  // Reuse the audit so bundled actors, archive pins and the original
+  // review hashes are checked by the same rules as the studio ledger.
+  const csv=execFileSync(process.execPath,['tools/assets/audit-yard.mjs','--csv'],{
+    cwd:new URL('../../',import.meta.url),encoding:'utf8',maxBuffer:4*1024*1024,
+  });
+  const [header,...lines]=csv.trimEnd().split('\n').map(line=>line.split(','));
+  const field=name=>{
+    const index=header.indexOf(name);
+    assert.notEqual(index,-1,name);
+    return index;
+  };
+  const grade=field('Original grade'),status=field('Sculpt review'),yard=field('Yard');
+  const critical=lines.filter(row=>row[grade]==='P0');
+  assert.equal(critical.length,170);
+  for(const row of critical){
+    assert.equal(row[status],'Reviewed replacement',row[0]);
+    assert.equal(row[yard],'Yes',row[0]);
+  }
+});
+
+test('the eight recovered Order beasts and their keepers can face each other from either side',()=>{
+  const ids=['vigil_stag','votive_hound','reliquary_beetle','processional_ram',
+    'testament_crane','wick_fox','suture_scorpion','shrine_bison'];
+  assert.deepEqual(disciplines('bestiary/wick_fox'),['melee','magic']);
+  assert.deepEqual(disciplines('graft_fox'),['melee']);
+  for(const id of ids){
+    const {name,keeper,form}=order.beasts.find(a=>a.id===id);
+    assert.equal(legacyProfiles[id].name,name);
+    assert.equal(legacyProfiles[id].region,legacyProfiles[keeper].region);
+    assert.equal(battleStats(id).anatomy.form,form);
+    assert(hasBeastVariants('bestiary/'+id));
+    for(const [playerId,enemy] of [[id,keeper],[keeper,id]]){
+      const duel=encounter(enemy,{playerId});
+      assert.equal(duel.playerId,playerId);
+      assert.equal(duel.opponent,enemy);
+      assert.equal(duel.player.stats.name,legacyProfiles[playerId].name);
+      assert.equal(duel.enemy.stats.name,legacyProfiles[enemy].name);
+    }
+  }
 });
 
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{

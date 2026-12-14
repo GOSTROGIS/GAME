@@ -181,7 +181,7 @@ rate('braced',4,2,-1,3);
 rate('ape',2,0,2,4);
 rate('rope',-2,0,3,1);
 
-function actorId(actor){
+export function actorId(actor){
   const key = typeof actor==='string' ? actor : actor?.id ?? actor?.key;
   if(typeof key !== 'string' || !key) throw TypeError('Expected an actor id or roster entry');
   return key.split('/').at(-1).replaceAll('-','_');

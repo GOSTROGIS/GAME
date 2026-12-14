@@ -1992,6 +1992,64 @@ Ada Quill recognized the chip in the crown. She had drawn it on the admission sl
 
 When the pearl case closes, sidestep the opening jaws. Contact falls on frame 51 at 24 fps.
 
+## The petition for an open gate
+
+### Vigil Stag
+
+[Strike](animation/vigil-stag.gif) · [Four views](../site/model-catalog/views/bestiary-vigil_stag.webp) · [Face study](vigil-stag-face.jpg)
+
+Sister Sile found the admission number on a tag caught high in the antlers. When she read the name aloud the stag knelt, and from the tag fell a bead of candle wax.
+
+When the tags stir, leave the ring before the last name sounds. Contact falls on frame 64 at 24 fps.
+
+### Votive Hound
+
+[Strike](animation/votive-hound.gif) · [Four views](../site/model-catalog/views/bestiary-votive_hound.webp) · [Face study](votive-hound-face.jpg)
+
+The wax softened in the collar of the hound. Iolan Reed followed the drops from the grave cart to a gate that the hospice had ordered sealed a winter earlier. Someone was breathing behind it.
+
+Its candles wink out one by one. Step off the wax path before the last flame falls. Contact falls on frame 49 at 24 fps.
+
+### Processional Ram
+
+[Strike](animation/processional-ram.gif) · [Four views](../site/model-catalog/views/bestiary-processional_ram.webp) · [Face study](processional-ram-face.jpg)
+
+Dane Crook held an ear to the curled horn. The sound inside belonged to the courtyard gate before the masons filled its arch. The ram lowered its head and gave back the old knock.
+
+The hospice bell sounds as the forehoof rises. Cross the lowered horns before the gate chimes back. Contact falls on frame 54 at 24 fps.
+
+### Testament Crane
+
+[Strike](animation/testament-crane.gif) · [Four views](../site/model-catalog/views/bestiary-testament_crane.webp) · [Face study](testament-crane-face.jpg)
+
+A patient stepped through with a discharge slip. Cyr Dial held the signature to the light. One feather of the crane had grown pale at the tip, yet the ink on the slip was still dark.
+
+A loose testament flutters below the lifted foot. Pass the gold nib as the neck bows. Contact falls on frame 48 at 24 fps.
+
+### Wick Fox
+
+[Strike](animation/wick-fox.gif) · [Four views](../site/model-catalog/views/bestiary-wick_fox.webp) · [Face study](wick-fox-face.jpg)
+
+Linn Spoke followed a thread of warm lamp smoke to a den beneath the last bed. Among the shoes lay the missing half of the discharge slip, rolled tight around a wick.
+
+Watch the stolen wick. Step across the muzzle as the three flames swell. Contact falls on frame 50 at 24 fps.
+
+### Suture Scorpion
+
+[Strike](animation/suture-scorpion.gif) · [Four views](../site/model-catalog/views/bestiary-suture_scorpion.webp) · [Face study](suture-scorpion-face.jpg)
+
+Orel Thorn had taught the scorpion to close curtains in pairs. That night the twin needles drew the halves of the paper together. A second line of writing appeared along the seam.
+
+The pincers part and the threads lift. Step wide before the two needles meet. Contact falls on frame 47 at 24 fps.
+
+### Shrine Bison
+
+[Strike](animation/shrine-bison.gif) · [Four views](../site/model-catalog/views/bestiary-shrine_bison.webp) · [Face study](shrine-bison-face.jpg)
+
+Ansa Fan tied the mended petition beneath the oldest ribbon on the great pearl hump. It asked the Order to keep a gate open for those who could walk home. The ink matched her own.
+
+The sealed notes swing forward as the horns dip. Step across the charge before the pearl rolls. Contact falls on frame 51 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

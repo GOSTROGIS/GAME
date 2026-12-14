@@ -5134,6 +5134,105 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "vigil_stag":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.207, 0.033, (0, -0.113, 1.37), 3.493),
+                    (-1.488, 0.084, (0, -0.113, 1.37), 3.493),
+                    (3.344, 0.182, (0, -0.113, 1.37), 3.493),
+                    (0.871, 0.187, (0, -0.113, 1.37), 3.493),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "votive_hound":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.173, 0.093, (0, -0.149, 0.938), 2.174),
+                    (1.444, 0.132, (0, 0.229, 0.917), 2.837),
+                    (3.028, 0.193, (0, 0.371, 0.949), 2.334),
+                    (0.891, 0.211, (0, 0.152, 0.947), 2.678),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "processional_ram":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.38, 0.044, (0, 0.035, 1.254), 3.329),
+                    (1.346, 0.074, (0, 0.035, 1.254), 3.329),
+                    (3.042, 0.056, (0, 0.035, 1.254), 3.329),
+                    (0.802, 0.163, (0, 0.035, 1.254), 3.329),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "testament_crane":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, 0.03, 1.383), 3.25),
+                    (1.37, 0.047, (0, 0.03, 1.383), 3.25),
+                    (3.14, 0.037, (0, 0.03, 1.383), 3.25),
+                    (0.548, 0.151, (0, 0.03, 1.383), 3.25),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "wick_fox":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.104, (0, 0, 0.802), 2.42),
+                    (1.571, 0.125, (0, 0, 0.802), 2.42),
+                    (3.14, 0.14, (0, 0, 0.802), 2.42),
+                    (0.771, 0.112, (0, 0, 0.802), 2.42),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "suture_scorpion":
+        a = {"front": 0.237, "side": 1.469, "rear": 3.142, "combat": -0.906}[name]
+        p = Vector((0, -0.044, 0.98))
+        c.data.ortho_scale = 2.931 if name in ("front", "rear") else 3.142
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "shrine_bison":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.103, 1.259), 3.882),
+                    (1.37, 0.047, (0, -0.103, 1.259), 3.882),
+                    (3.14, 0.037, (0, -0.103, 1.259), 3.882),
+                    (0.548, 0.151, (0, -0.103, 1.259), 3.882),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

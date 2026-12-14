@@ -8,6 +8,13 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "shrine_bison": (126, 56, 102, 36, 128, 98),
+    "suture_scorpion": (108, 46, 89, 23, 101, 85),
+    "wick_fox": (116, 48, 94, 26, 112, 76),
+    "testament_crane": (128, 58, 96, 32, 130, 94),
+    "processional_ram": (138, 44, 102, 34, 123, 96),
+    "votive_hound": (132, 54, 97, 28, 114, 91),
+    "vigil_stag": (116, 48, 114, 28, 118, 88),
     "reliquary_beetle": (116, 48, 114, 28, 118, 88),
     "snuffcap": (132, 54, 97, 28, 114, 91),
     "cantor_in_oak": (113, 42, 91, 25, 118, 92),
@@ -551,6 +558,13 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "shrine_bison",
+    "suture_scorpion",
+    "wick_fox",
+    "testament_crane",
+    "processional_ram",
+    "votive_hound",
+    "vigil_stag",
     "reliquary_beetle",
     "snuffcap",
     "cantor_in_oak",
@@ -1805,6 +1819,195 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "shrine_bison":
+
+        def herd(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ("Head", "Jaw", "Hump", "Tail", "Note.-1", "Note.1"):
+            assert n in moving, n
+            local = np.linalg.inv(herd(rig.data.bones[n].parent.name)) @ herd(n)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        for side in (-1, 1):
+            for part in ("Fore", "Hind"):
+                foot = herd(f"{part}.{side}.Foot")
+                if name == "Move":
+                    assert np.ptp(foot[:, 2, 3]) > 0.12
+                else:
+                    assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            nose = herd("Jaw")[:, 1, 3]
+            print("Bellow", nose.argmin(), nose.min())
+            assert nose.argmin() == 51 and nose[51] < -1.916
+    if actor == "suture_scorpion":
+
+        def stitch_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Head", "Pincer.1", "Pincer.-1", "Silk.1", "Silk.-1"} | {
+            f"Tail.{j}" for j in range(7)
+        } <= moving
+        for i in range(8):
+            foot = stitch_track(f"Foot.{i}")[:, :3, 3]
+            if name != "Move":
+                assert np.ptp(foot, axis=0).max() < 0.0001
+            else:
+                assert np.ptp(foot[:, 2]) > 0.12
+        for s in (-1, 1):
+            pin = stitch_track(f"Needle.{s}")
+            local = np.linalg.inv(pin) @ stitch_track(f"Silk.{s}")
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Attack":
+                tip = pin[:, :3, 3] + 0.442 * pin[:, :3, 1]
+                assert (
+                    tip[:, 1].argmin() == 47
+                    and abs(tip[47, 0]) < 0.044
+                    and tip[47, 1] < -1.933
+                    and abs(tip[47, 2] - 0.74) < 0.006
+                )
+    if actor == "wick_fox":
+
+        def fox_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Wick", "Lantern", "Ear.1", "Ear.-1", "Neck", "Head", "Jaw"} <= moving
+        for s in [-1, 1]:
+            for part in ["Fore", "Hind"]:
+                pads = fox_track(f"{part}.{s}.Foot")[:, :3, 3]
+                assert abs(pads[:, 2].min() - 0.058) < 0.0001
+                if name == "Move":
+                    assert 0.121 < np.ptp(pads[:, 2]) < 0.126
+                    assert (pads[:, 2] < 0.05801).sum() >= 23
+                elif part == "Hind":
+                    assert np.ptp(pads, axis=0).max() < 0.0001
+        for j in [-1, 0, 1]:
+            flame = fox_track(f"Fire.{j}")
+            tip = np.linalg.inv(fox_track(f"Brush.{j}")) @ flame
+            assert np.ptp(tip[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(np.linalg.norm(flame[:, :3, 1], axis=1)) > 0.223
+        wick = np.linalg.inv(fox_track("Jaw")) @ fox_track("Wick")
+        assert np.ptp(wick[:, :3, 3], axis=0).max() < 0.0001
+
+    if actor == "testament_crane":
+
+        def crane(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ("Head", "Jaw", "Script", "Tail", "Wing.1", "Wing.-1"):
+            assert n in moving, n
+            local = np.linalg.inv(crane(rig.data.bones[n].parent.name)) @ crane(n)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        foot = crane("Leg.1.Foot")
+        if name == "Move":
+            assert np.ptp(foot[:, 2, 3]) > 0.145
+            assert np.ptp(crane("Leg.-1.Foot")[:, 2, 3]) > 0.145
+        else:
+            assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            point = crane("Jaw")[:, 1, 3]
+            print("Quill", point.argmin(), point.min())
+            assert point.argmin() == 48 and point[48] < -1.371
+    if actor == "processional_ram":
+
+        def nightbell(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        steps = [
+            nightbell(f"{end}.{s}.Hoof") for s in (-1, 1) for end in ("Fore", "Hind")
+        ]
+        assert (
+            np.array([abs(foot[:, 2, 3] - 0.148) < 0.0001 for foot in steps])
+            .sum(axis=0)
+            .min()
+            >= 2
+        )
+        clapper = np.linalg.inv(nightbell("Bell")) @ nightbell("Clapper")
+        assert np.ptp(clapper[:, :3, 3], axis=0).max() < 0.0001
+        assert np.ptp(clapper[:, :3, :3], axis=0).max() > 0.21
+        if name == "Move":
+            for foot in steps:
+                assert np.ptp(foot[:, 1, 3]) > 0.48 and np.ptp(foot[:, 2, 3]) > 0.152
+        if name == "Attack":
+            for foot in steps:
+                assert np.ptp(foot[53:68, :3, 3], axis=0).max() < 0.0001
+            skull = nightbell("Head")
+            for s in (-1, 1):
+                mantle = np.linalg.inv(nightbell("Chest")) @ nightbell(f"Mantle.{s}")
+                assert np.ptp(mantle, axis=0).max() > 0.251
+                tip = (
+                    skull
+                    @ np.linalg.inv(np.array(rig.data.bones["Head"].matrix_local))
+                    @ np.array([0.293 * s, -0.96, 2.37, 1])
+                )
+                assert np.allclose(
+                    tip[54, :3],
+                    [-0.386, -1.905, 1.760] if s < 0 else [0.194, -1.992, 1.772],
+                    atol=0.001,
+                )
+
+    if actor == "votive_hound":
+        assert {
+            "Jaw",
+            "Neck",
+            "Locket",
+            "Drop",
+            "Tail",
+            "Ear.1",
+            "Ear.-1",
+            "Fringe.1",
+            "Fringe.-1",
+            *(f"Tail.{i}" for i in range(1, 5)),
+        } <= moving
+
+        def wick_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for e in (-1, 1):
+            for s in (-1, 1):
+                foot = wick_track(f"Paw.{e}.{s}")
+                if name == "Move":
+                    assert (
+                        np.ptp(foot[:, 2, 3]) > 0.118 and np.ptp(foot[:, 1, 3]) > 0.399
+                    )
+                if name == "Attack":
+                    assert abs(foot - foot[0]).max() < 0.0001
+        for child, parent in [("Locket", "Neck"), ("Drop", "Locket")]:
+            clasp = np.linalg.inv(wick_track(parent)) @ wick_track(child)
+            assert np.ptp(clasp[:, :3, 3], axis=0).max() < 0.0001
+        for i in range(9):
+            pulse = np.linalg.norm(wick_track(f"Trail.{i}")[:, :3, 0], axis=1)
+            fire = np.linalg.norm(wick_track(f"Flame.{i}")[:, :3, 0], axis=1)
+            if name == "Attack":
+                assert pulse.argmax() == 17 + 4 * i and pulse.max() > 0.999
+                assert fire[pulse.argmax()] < 0.002
+            else:
+                assert pulse.max() < 0.001 and fire.min() > 0.8
+
+    if actor == "vigil_stag":
+
+        def litany(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(16):
+            tag = np.linalg.inv(litany("Head")) @ litany(f"Tag.{i}")
+            assert np.ptp(tag[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(tag[:, :3, :3], axis=0).max() > 0.052
+        for s in [-1, 1]:
+            for side in ["fore", "hind"]:
+                hoof = litany(f"Hoof.{side}.{s}")
+                if name == "Move":
+                    assert np.ptp(hoof[:, 2, 3]) > 0.18
+                elif side == "hind" or name != "Yield":
+                    assert np.ptp(hoof, axis=0).max() < 0.0001
+        if name == "Attack":
+            marks = np.array([litany(f"Chime.{i}")[64, :2, 3] for i in range(16)])
+            assert np.linalg.norm(marks.mean(axis=0) - [0, -2.381]) < 0.0001
+            assert (
+                abs(np.linalg.norm(marks - [0, -2.381], axis=1) - 0.673).max() < 0.0001
+            )
+        if name == "Yield":
+            assert litany("Head")[-1, 2, 3] < 1.61
+
     if actor == "reliquary_beetle":
 
         def nacre(n):

@@ -1,4 +1,4 @@
-import { beastAnatomy } from './stats.mjs';
+import { actorId, beastAnatomy } from './stats.mjs';
 
 // Spitters, silk casters and quilled fliers can harry from a distance.
 // Resonant bodies and spirits can call a mark down on the ground.
@@ -8,6 +8,7 @@ export function disciplines(id){
   const body=beastAnatomy(id);
   if(!body)return ['melee','ranged','magic'];
   if(ranged.has(body.form))return ['melee','ranged'];
-  if(magic.has(body.form))return ['melee','magic'];
+  // The Wick Fox can draw a sign with its three flames while keeping a fox's gait.
+  if(magic.has(body.form)||actorId(id)==='wick_fox')return ['melee','magic'];
   return ['melee'];
 }

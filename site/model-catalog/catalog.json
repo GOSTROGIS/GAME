@@ -1,5 +1,5 @@
 {
-  "revision": "e260e75a329cb1a572f054933a29efcb9e5cf3cd",
+  "revision": "20e88433ecb4212a79151e9625a89a14d68402e5",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -4160,14 +4160,14 @@
       }
     },
     "bestiary/vigil_stag": {
-      "model": "work/actor-drafts/bestiary/vigil_stag/vigil-stag.glb",
-      "sha256": "9b044ea2985479a21621a648ff3ad20a238e4295a286558c895705100e8f00b4",
-      "bytes": 3965228,
+      "model": "work/actor-drafts/bestiary/vigil_stag/courtyard/model.glb",
+      "sha256": "24cf18027dc8f22931bda57a75ce77a9bc7f1d28290c6a7f33598936af841e8e",
+      "bytes": 7725944,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "20e88433ecb4212a79151e9625a89a14d68402e5",
+        "timestamp": 1797217364
       }
     },
     "bestiary/linen_moth": {
@@ -4193,14 +4193,14 @@
       }
     },
     "bestiary/votive_hound": {
-      "model": "work/actor-drafts/bestiary/votive_hound/votive-hound.glb",
-      "sha256": "42ceaa6cb7a6eddb51b6758a57615e5fdb56b89494bdf4e1cf2de8632c608f04",
-      "bytes": 2955404,
+      "model": "work/actor-drafts/bestiary/votive_hound/courtyard/model.glb",
+      "sha256": "1cd43cffebf5b80f9abc0c5fe0630f8bb7f838aa78c7816fd8a90f9397773d9f",
+      "bytes": 10014156,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "20e88433ecb4212a79151e9625a89a14d68402e5",
+        "timestamp": 1797217364
       }
     },
     "bestiary/reliquary_beetle": {
@@ -4281,14 +4281,14 @@
       }
     },
     "bestiary/processional_ram": {
-      "model": "work/actor-drafts/bestiary/processional_ram/processional-ram.glb",
-      "sha256": "b918fe75edce560446ba87503a5bf2782b66dc271f537a8d45d0f33b9ffaecda",
-      "bytes": 3600796,
+      "model": "work/actor-drafts/bestiary/processional_ram/courtyard/model.glb",
+      "sha256": "0c3f352b00028ac9f5f7798e7616c59cf1f63cea5799ca3b353ef0f6ac9ef154",
+      "bytes": 9892960,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "20e88433ecb4212a79151e9625a89a14d68402e5",
+        "timestamp": 1797217364
       }
     },
     "bestiary/lacquer_centipede": {
@@ -4325,47 +4325,47 @@
       }
     },
     "bestiary/testament_crane": {
-      "model": "work/actor-drafts/bestiary/testament_crane/testament-crane.glb",
-      "sha256": "8b96393951c9f6cf6d5b6f50da6817ad74d82180d1ba998a6bec57bfa49f1a49",
-      "bytes": 2905352,
+      "model": "work/actor-drafts/bestiary/testament_crane/courtyard/model.glb",
+      "sha256": "fd337f178c207a945cd2a5e2d3973f9bb15b1e8ce5a062c7fcbdfecb147d6a0d",
+      "bytes": 3596176,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "20e88433ecb4212a79151e9625a89a14d68402e5",
+        "timestamp": 1797217364
       }
     },
     "bestiary/wick_fox": {
-      "model": "work/actor-drafts/bestiary/wick_fox/wick-fox.glb",
-      "sha256": "4ca4eeb7a142c6d4f33320616ab30ca4a801bd9182faa0b0b790923e5f1bc45e",
-      "bytes": 2958028,
+      "model": "work/actor-drafts/bestiary/wick_fox/courtyard/model.glb",
+      "sha256": "e5b8ba02e4ccc69cc2d840644490ecc9f3d78c24bce875ecee4ade34aba87c46",
+      "bytes": 8426728,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "20e88433ecb4212a79151e9625a89a14d68402e5",
+        "timestamp": 1797217364
       }
     },
     "bestiary/suture_scorpion": {
-      "model": "work/actor-drafts/bestiary/suture_scorpion/suture-scorpion.glb",
-      "sha256": "cd2d6413f2528c6011cb071c397cde3ea7a91e1e6e7540c87947f7eb3b9fb751",
-      "bytes": 2698004,
+      "model": "work/actor-drafts/bestiary/suture_scorpion/courtyard/model.glb",
+      "sha256": "7f4b673f24b5ec16e4a549a95074e155b794482e2eec6c66a117cd6a0e4a909b",
+      "bytes": 7896676,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "20e88433ecb4212a79151e9625a89a14d68402e5",
+        "timestamp": 1797217364
       }
     },
     "bestiary/shrine_bison": {
-      "model": "work/actor-drafts/bestiary/shrine_bison/shrine-bison.glb",
-      "sha256": "350dc213e75db8eaf7cc7675b67ec9f42280a51db0e9783d1768e298b46df415",
-      "bytes": 4607048,
+      "model": "work/actor-drafts/bestiary/shrine_bison/courtyard/model.glb",
+      "sha256": "19471c6cb7f3cfade9ee9d889f5c059ca83f160d87c15389aba773699d062ec4",
+      "bytes": 5629444,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "20e88433ecb4212a79151e9625a89a14d68402e5",
+        "timestamp": 1797217364
       }
     },
     "cast/vesper_cant": {
