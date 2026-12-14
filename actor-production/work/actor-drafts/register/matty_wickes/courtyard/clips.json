@@ -1,0 +1,20 @@
+{
+  "sha256": "94c0b8a202ae57a572daed64247bb2fa3e3a412c6083f84e1d3e57d49bbf4ce4",
+  "joint": "Funnel",
+  "bones": 38,
+  "meshes": 24,
+  "animationClips": 6,
+  "sampledVertices": 49571,
+  "movedVertices": 1795,
+  "peakTravelInModelDiagonals": 0.028683993270256086,
+  "changedPixels": 65,
+  "modelPixels": 7903,
+  "stats": {
+    "Attack": 7913,
+    "Hit": 7482,
+    "Idle": 6084,
+    "Move": 7928,
+    "Victory": 6332,
+    "Yield": 8230
+  }
+}

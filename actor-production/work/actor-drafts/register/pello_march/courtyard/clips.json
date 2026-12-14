@@ -1,0 +1,20 @@
+{
+  "sha256": "e78df4b284836108c5d9d019a5acdadb2bf623450e3eed343141152cb65c3035",
+  "joint": "Basket",
+  "bones": 27,
+  "meshes": 21,
+  "animationClips": 6,
+  "sampledVertices": 61044,
+  "movedVertices": 12678,
+  "peakTravelInModelDiagonals": 0.07147439259388898,
+  "changedPixels": 2762,
+  "modelPixels": 7462,
+  "stats": {
+    "Attack": 7079,
+    "Hit": 8377,
+    "Idle": 5291,
+    "Move": 8255,
+    "Victory": 6311,
+    "Yield": 7350
+  }
+}
