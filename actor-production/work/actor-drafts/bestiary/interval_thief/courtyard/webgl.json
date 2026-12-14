@@ -1,0 +1,20 @@
+{
+  "sha256": "b39098be7f2862151647455e2cc97906854bd302b0c7d09a146348b9ff4a1834",
+  "joint": "Orbit-1",
+  "bones": 24,
+  "meshes": 9,
+  "animationClips": 6,
+  "sampledVertices": 31242,
+  "movedVertices": 7565,
+  "peakTravelInModelDiagonals": 0.06229217451730608,
+  "changedPixels": 1764,
+  "modelPixels": 4650,
+  "stats": {
+    "Attack": 7702,
+    "Hit": 8703,
+    "Idle": 6864,
+    "Move": 8441,
+    "Victory": 8871,
+    "Yield": 6901
+  }
+}
