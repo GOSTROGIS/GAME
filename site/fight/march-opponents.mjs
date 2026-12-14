@@ -304,7 +304,7 @@ export function yardEntry(row, group, model, review, ledger, revision) {
     viewRadius,grazes,finalOffset,splitOffset,response:series?.response,
     circle, cone, engage:circle?.engage??cone?.engage??reach*.82, attack:frames.Attack/24, impact:contact/24, hit:frames.Hit/24,
     frames, sha256:model.sha256,
-    url:'https://media.githubusercontent.com/media/GOSTROGIS/HOLLOW-MARCH-WEB/'+revision+'/actor-production/'+model.model
+    url:'https://media.githubusercontent.com/media/GOSTROGIS/HOLLOW-MARCH/'+revision+'/actor-production/'+model.model
   };
 }
 
