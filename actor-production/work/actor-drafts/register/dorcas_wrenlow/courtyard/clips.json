@@ -1,0 +1,20 @@
+{
+  "sha256": "c3eb07b2bb47703ef19691258fb94d165eade8d0bc09d190c50dbb5f5e039d6f",
+  "joint": "Rushlight",
+  "bones": 35,
+  "meshes": 29,
+  "animationClips": 6,
+  "sampledVertices": 84744,
+  "movedVertices": 2478,
+  "peakTravelInModelDiagonals": 0.014133200450349508,
+  "changedPixels": 205,
+  "modelPixels": 7968,
+  "stats": {
+    "Attack": 7747,
+    "Hit": 8225,
+    "Idle": 5677,
+    "Move": 8752,
+    "Victory": 6396,
+    "Yield": 8114
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "28fdd8975de6724e41e7c6c1576b573369a8db62f19c56c7c372443ce1cf9732",
+  "joint": "Cantor",
+  "bones": 35,
+  "meshes": 21,
+  "animationClips": 6,
+  "sampledVertices": 64068,
+  "movedVertices": 1390,
+  "peakTravelInModelDiagonals": 0.013311395667187975,
+  "changedPixels": 202,
+  "modelPixels": 8142,
+  "stats": {
+    "Attack": 9516,
+    "Hit": 8721,
+    "Idle": 6379,
+    "Move": 9192,
+    "Victory": 7154,
+    "Yield": 9553
+  }
+}
