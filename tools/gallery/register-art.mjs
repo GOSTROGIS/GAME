@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['missus_dread', {
+    house: 'ninth_hour',
+    alt: "The three-eyed keeper of court silk holds a screaming length of crimson cloth beneath a blue glass throat full of captive voices.",
+  }],
+  ['pith_adder', {
+    house: 'ninth_hour',
+    alt: "Pith Adder grins under a forked nose and an inverted iron halo. His errand bag bulges with scrolls above a lantern shaped like a cage.",
+  }],
+  ['garn_of_the_quench', {
+    house: 'ninth_hour',
+    alt: "Garn of the Quench carries a steaming bucket below a nail-studded iron halo. A white eye boils beside a black socket.",
+  }],
+  ['hewin_cot', {
+    house: 'order_of_the_last_bed',
+    alt: "Hewin Cot holds a tiny bunk bed beside his cone-laden pine beard. A glow shines through the lower bunk into his green glass eye.",
+  }],
+  ['talla_skep', {
+    house: 'order_of_the_last_bed',
+    alt: "Wool wraps Talla’s wind-burnt cheeks as she hurries through the arch with glowing bricks in iron baskets.",
+  }],
+  ['brig_malvern', {
+    house: 'order_of_the_last_bed',
+    alt: "Brig Malvern reads a stack of missing person notices by the steaming copper, his free hand resting on a slotted oak paddle.",
+  }],
   ['mott_sumner', {
     house: 'noon_exiles',
     alt: "Mott Sumner stares skyward as a wooden wheel turns around a burning hub between the folds of his indigo cloak.",

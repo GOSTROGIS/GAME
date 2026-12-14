@@ -4218,6 +4218,56 @@ At dawn Kessa put the Spadeleys’ key back in the lock. Their voices fell silen
 
 Let the first swing pass. When the roots tighten over the light, step behind her. Contact falls on frame 82 at 24 fps.
 
+## Names read aloud
+
+### Missus Dread
+
+[Strike](animation/missus-dread.gif) · [Four views](../site/model-catalog/views/register-missus_dread.webp) · [Face study](missus-dread-face.jpg)
+
+Missus Dread trimmed a tongue from the wrapping and set it beside her shears. When she unrolled the silk, every yard bore the same two words in blue thread.
+
+Watch the faces as she draws the silk tight. Keep moving through all three voices. Contacts fall on frames 44, 50 and 57 at 24 fps.
+
+### Pith Adder
+
+[Strike](animation/pith-adder.gif) · [Four views](../site/model-catalog/views/register-pith_adder.webp) · [Face study](pith-adder-face.jpg)
+
+Halfway to the cooling pit the tongue called Pith by his old name. He ran the rest of the way with one hand on his mouth to keep from answering.
+
+The lantern swings towards you as the tuning fork rises. Sidestep the fork as he draws the lantern back. Contact falls on frame 49 at 24 fps.
+
+### Garn of the Quench
+
+[Strike](animation/garn-of-the-quench.gif) · [Four views](../site/model-catalog/views/register-garn_of_the_quench.webp) · [Face study](garn-of-the-quench-face.jpg)
+
+Garn put the tongue into his mouth to spare Pith another hearing. For the rest of the shift he gave his orders by tapping the iron rail.
+
+Move off the boil as the bucket tips. Contact falls on frame 67 at 24 fps.
+
+### Hewin Cot
+
+[Strike](animation/hewin-cot.gif) · [Four views](../site/model-catalog/views/register-hewin_cot.webp) · [Face study](hewin-cot-face.jpg)
+
+Hewin fitted a second bed beneath the first and muffled its runners with felt. For a month the ward heard only one sleeper turn over.
+
+The pine boughs lift as Hewin draws the mallet back. Contact falls on frame 50 at 24 fps.
+
+### Talla Skep
+
+[Strike](animation/talla-skep.gif) · [Four views](../site/model-catalog/views/register-talla_skep.webp) · [Face study](talla-skep-face.jpg)
+
+Talla ran the first brick to the patient who paid for it. She left the second under the feet of the woman who sat up all night beside him.
+
+The second brick rises to her ear. Step across the aisle before the coals flare. Contact falls on frame 48 at 24 fps.
+
+### Brig Malvern
+
+[Strike](animation/brig-malvern.gif) · [Four views](../site/model-catalog/views/register-brig_malvern.webp) · [Face study](brig-malvern-face.jpg)
+
+Brig read the morning notices as the sheets went into the copper. A voice from behind the drying rack asked him to read the last name again.
+
+Watch him raise the notices. Step to the side as the paddle lifts from the stones. Contact falls on frame 84 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

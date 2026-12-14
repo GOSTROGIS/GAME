@@ -262,6 +262,18 @@ test('six fighters in a place to sleep train distinct builds at equal cost',()=>
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in names read aloud train distinct builds at equal cost',()=>{
+  const witnesses={"missus_dread": "ninth_hour", "pith_adder": "ninth_hour", "garn_of_the_quench": "ninth_hour", "hewin_cot": "order_of_the_last_bed", "talla_skep": "order_of_the_last_bed", "brig_malvern": "order_of_the_last_bed"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

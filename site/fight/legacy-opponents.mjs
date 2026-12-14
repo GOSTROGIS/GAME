@@ -1232,6 +1232,43 @@ export const legacyProfiles={
     move:[82,2.586,0,2.193,'Let the first swing pass. When the roots tighten over the light, step behind her.',{radius:0.774,engage:1.812,centers:[[0.03,1.812]]}],
     recovery:1.677
   },
+  missus_dread:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Missus Dread',region:'Smothered Kiln',
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:3,resolve:1,focus:2},
+    move:[57,2.872,0,2.467,'Watch the faces as she draws the silk tight. Keep moving through all three voices.',.52],
+    grazes:[[44,.24],[50,.30]],
+    recovery:1.38
+  },
+  pith_adder:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Pith Adder',region:'Smothered Kiln',
+    opponentTraining:{vigor:1,endurance:3,dexterity:4,resolve:2},
+    move:[49,1.412,0,2.195,'The lantern swings towards you as the tuning fork rises. Sidestep the fork as he draws the lantern back.',.58],
+    recovery:1.23
+  },
+  garn_of_the_quench:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Garn of the Quench',region:'Smothered Kiln',
+    opponentTraining:{vigor:3,endurance:1,strength:3,resolve:2,focus:1},
+    move:[67,2.886,0,2.564,'Move off the boil as the bucket tips.',{radius:0.622,engage:2.264}],
+    recovery:1.624
+  },
+  hewin_cot:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Hewin Cot',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:1,resolve:2},
+    move:[50,1.848,0,2.136,'The pine boughs lift as Hewin draws the mallet back.',.411],
+    recovery:1.23
+  },
+  talla_skep:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Talla Skep',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:3,dexterity:3,resolve:1,focus:1},
+    move:[48,2.28,0,1.977,'The second brick rises to her ear. Step across the aisle before the coals flare.',.46],
+    recovery:1.17
+  },
+  brig_malvern:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Brig Malvern',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:2,strength:3,resolve:3},
+    move:[84,3.684,0,2.188,'Watch him raise the notices. Step to the side as the paddle lifts from the stones.',{radius:0.711,engage:2.973,centers:[[0.211,2.973]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

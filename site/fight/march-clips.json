@@ -7083,6 +7083,17 @@
       "Yield": 73
     }
   },
+  "e04da63f6844bda56aeaf976ca5e81d069dba3647a1217c62bc245f705698f42": {
+    "key": "register/brig_malvern",
+    "frames": {
+      "Idle": 169,
+      "Move": 52,
+      "Attack": 142,
+      "Hit": 39,
+      "Victory": 213,
+      "Yield": 112
+    }
+  },
   "8f9ab313a5aba9bc63f8756349ac990f92114eed9bcf71d2506946e9effd8b41": {
     "key": "register/brine_camel",
     "frames": {
@@ -7369,6 +7380,17 @@
       "Yield": 108
     }
   },
+  "3d891bc50291a34a0c64c8be078ff07949ad1a107dae5629cd10db9187177f9d": {
+    "key": "register/garn_of_the_quench",
+    "frames": {
+      "Idle": 131,
+      "Move": 61,
+      "Attack": 116,
+      "Hit": 37,
+      "Victory": 135,
+      "Yield": 103
+    }
+  },
   "cfde79adee28c46ee5225e5497b9315cb4f639174e9e247a83d06a5e0d8e65e4": {
     "key": "register/garth_mora",
     "frames": {
@@ -7499,6 +7521,17 @@
       "Hit": 22,
       "Victory": 93,
       "Yield": 72
+    }
+  },
+  "2e9d5e2dcdc7e6c73fe38b8a599f353baa6420b6827981ca31133c1e2e45a3ca": {
+    "key": "register/hewin_cot",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "ec94b43ea7baeb38cf01307662bef6240890fe178daa71ee0689af72e8386b18": {
@@ -7875,6 +7908,17 @@
       "Yield": 76
     }
   },
+  "243f3863806d6c4135c061a3e69e8b33583af7b6d615698e034692caf5589c05": {
+    "key": "register/missus_dread",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "51266fefb141115067ddef877c0230db2e80c97b0cc6468e54737d6f8b8c737f": {
     "key": "register/mort_tagley",
     "frames": {
@@ -8150,6 +8194,17 @@
       "Yield": 84
     }
   },
+  "4c0e557c827a2bee54ac1c14fda4c5d0de0d84b26cc13577fc1409147abfcdb7": {
+    "key": "register/pith_adder",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "51820f6684d687a2404cd85884170e97d506081bb7a2b4a47bdb293cad0e032e": {
     "key": "register/polly_chimewell",
     "frames": {
@@ -8423,6 +8478,17 @@
       "Hit": 31,
       "Victory": 118,
       "Yield": 94
+    }
+  },
+  "20111b3a4f8c5376a284504baccccf0602d5c9bb7e7751da66cb8160bb28acac": {
+    "key": "register/talla_skep",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "683787e59e5b4840449dd59bd4f0fff0037b8c6829e539b8d79fc47148952244": {

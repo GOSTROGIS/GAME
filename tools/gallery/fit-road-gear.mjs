@@ -58,6 +58,7 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  garn_of_the_quench:{Head:[-.0002,.1615,.3287]},
   dissy_elder:{Head:[.0175,.4136,.3413],Forearm1:[-.047,-.144,.4861]},
   rozel_hook:{Head:[0,.3889,.2828]},
   clem_arbour:{Head:[.0023,.3416,.1253]},

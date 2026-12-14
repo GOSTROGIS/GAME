@@ -2084,3 +2084,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#a
 * [Gill Yander](../../../docs/animation/gill-yander.gif) · `gillyander.py` · Contact falls on frame 50 at 24 fps.
 * [Dissy Elder](../../../docs/animation/dissy-elder.gif) · `dissyelder.py` · Contact falls on frame 48 at 24 fps.
 * [Kessa Dulm](../../../docs/animation/kessa-dulm.gif) · `kessadulm.py` · Contact falls on frame 82 at 24 fps.
+
+### Names read aloud
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#names-read-aloud). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Missus Dread](../../../docs/animation/missus-dread.gif) · `missusdread.py` · Contacts fall on frames 44, 50 and 57 at 24 fps.
+* [Pith Adder](../../../docs/animation/pith-adder.gif) · `pithadder.py` · Contact falls on frame 49 at 24 fps.
+* [Garn of the Quench](../../../docs/animation/garn-of-the-quench.gif) · `garnofthequench.py` · Contact falls on frame 67 at 24 fps.
+* [Hewin Cot](../../../docs/animation/hewin-cot.gif) · `hewincot.py` · Contact falls on frame 50 at 24 fps.
+* [Talla Skep](../../../docs/animation/talla-skep.gif) · `tallaskep.py` · Contact falls on frame 48 at 24 fps.
+* [Brig Malvern](../../../docs/animation/brig-malvern.gif) · `brigmalvern.py` · Contact falls on frame 84 at 24 fps.
