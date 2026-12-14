@@ -3076,6 +3076,56 @@ Yellow dust drifted down from the barge. In the morning the ferryman could read 
 
 Stay level with the last open flower. Leave the prow when the paddles turn. Contact falls on frame 61 at 24 fps.
 
+## A voice in the glass
+
+### Vowel Eel
+
+[Strike](animation/vowel-eel.gif) · [Four views](../site/model-catalog/views/bestiary-vowel_eel.webp) · [Face study](vowel-eel-face.jpg)
+
+Beneath the ferry an eel sang a single vowel until the glass in the lamp began to hum.
+
+The silver bubbles dim in order. Cross behind the first dull pearl before the chain closes. Contact falls on frame 49 at 24 fps.
+
+### Ladle Bough
+
+[Strike](animation/ladle-bough.gif) · [Four views](../site/model-catalog/views/bestiary-ladle_bough.webp) · [Face study](ladle-bough-face.jpg)
+
+At the glassworks a branch dipped into a vat and lifted out a bead of molten light. The sound of the river was still inside it.
+
+Watch the cups pour in sequence. Step under the one that just emptied. Contact falls on frame 49 at 24 fps.
+
+### Mortar Lung
+
+[Strike](animation/mortar-lung.gif) · [Four views](../site/model-catalog/views/bestiary-mortar_lung.webp) · [Face study](mortar-lung-face.jpg)
+
+A little lizard took a breath from the mortar and blew the bead into a globe. The note dropped an octave.
+
+Leave the center when the lime ribs collapse. Contact falls on frame 48 at 24 fps.
+
+### Chimney Ram
+
+[Strike](animation/chimney-ram.gif) · [Four views](../site/model-catalog/views/bestiary-chimney_ram.webp) · [Face study](chimney-ram-face.jpg)
+
+The ram heard a challenge in the chimney and struck the base of the stack. A shower of soot marked the next beat.
+
+Pass the flue that draws the soot inward. Contact falls on frame 50 at 24 fps.
+
+### Quench Dancer
+
+[Strike](animation/quench-dancer.gif) · [Four views](../site/model-catalog/views/bestiary-quench_dancer.webp) · [Face study](quench-dancer-face.jpg)
+
+A moth swept low over the cooling trough. Every bead of spray held a different color.
+
+Cold blue veins stiffen. Dodge under the amber wing before the dancer dives. Contact falls on frame 48 at 24 fps.
+
+### Vitrifier
+
+[Strike](animation/vitrifier.gif) · [Four views](../site/model-catalog/views/bestiary-vitrifier.webp) · [Face study](vitrifier-face.jpg)
+
+The Vitrifier settled on the globe and drew up its wings. Inside the glass, a tiny ferry reached the opposite bank.
+
+Leave the line of the glass brood when the fourth clasp lifts away from the cradle. Contact falls on frame 64 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

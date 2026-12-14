@@ -472,6 +472,17 @@
       "Yield": 40
     }
   },
+  "695b45c9478cf24cf67638f0e1febc14550235676581362ef7809d3f2fba0d34": {
+    "key": "bestiary/chimney_ram",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "4f19644bf0f94cd880c29f61df846ec2af6a8d880d701444ca7106c1a0471e15": {
     "key": "bestiary/choirmaster_without_lungs",
     "frames": {
@@ -1396,6 +1407,17 @@
       "Yield": 62
     }
   },
+  "028a28efc78f9741c7f4fef5ea2b73fa282c85393a48ee093312a7a4f2983b3d": {
+    "key": "bestiary/ladle_bough",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "df51f85ebd0684390c357e00044fd9a56ba8aaea45c31be64e60d0434958f4f2": {
     "key": "bestiary/lantern_gilled_raider",
     "frames": {
@@ -1636,6 +1658,17 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "04f157c8e082846a4ed1910fc3f2f0c027e6f35d3ffa7d83913f7c48037128b6": {
+    "key": "bestiary/mortar_lung",
+    "frames": {
+      "Idle": 114,
+      "Move": 54,
+      "Attack": 96,
+      "Hit": 32,
+      "Victory": 106,
+      "Yield": 92
     }
   },
   "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca": {
@@ -2065,6 +2098,17 @@
       "Hit": 28,
       "Victory": 107,
       "Yield": 83
+    }
+  },
+  "2b87390cd7eefe1264237cf30cdb82606136c5625eacc801ae1e3f70d430561f": {
+    "key": "bestiary/quench_dancer",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "ee0bcb2be3a8b2e21681347ba2600e52b44cf1520154c55fd5f21ab645237da6": {
@@ -3101,6 +3145,17 @@
       "Yield": 88
     }
   },
+  "e8bd993a51db5d294290cd77202b13fbc7bb2cfbd108694c4b70b9b745c07cf4": {
+    "key": "bestiary/vitrifier",
+    "frames": {
+      "Idle": 128,
+      "Move": 42,
+      "Attack": 117,
+      "Hit": 34,
+      "Victory": 129,
+      "Yield": 106
+    }
+  },
   "5523277c14268f61f2c32297294becf47fc4f05e1d1302b6ddd528a3c41bb2f1": {
     "key": "bestiary/voice_assessor",
     "frames": {
@@ -3125,6 +3180,17 @@
   },
   "a7e04183aaff916fbb331ca2cfc4ab489371da4c4c3e47945e6b87b750ee57b6": {
     "key": "bestiary/vow_sweeper",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
+  "ed739bc2e1db8d006a972f06f24d4c576a8d3bdefb3917908157b63ddda71dc1": {
+    "key": "bestiary/vowel_eel",
     "frames": {
       "Idle": 114,
       "Move": 46,

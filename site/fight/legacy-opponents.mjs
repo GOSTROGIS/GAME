@@ -2171,6 +2171,36 @@ export const legacyProfiles={
     move:[61,2.811,0,1.632,'Stay level with the last open flower. Leave the prow when the paddles turn.',{radius:0.822,engage:1.989,centers:[[-0.057,1.989]]}],
     recovery:1.612
   },
+  vowel_eel:{
+    group:'bestiary',name:'Vowel Eel',region:'Dunmire',
+    move:[49,2.89,0,1.956,'The silver bubbles dim in order. Cross behind the first dull pearl before the chain closes.',.87],
+    recovery:1.19
+  },
+  ladle_bough:{
+    group:'bestiary',name:'Ladle Bough',region:'Cinderward',
+    move:[49,1.844,0,1.757,'Watch the cups pour in sequence. Step under the one that just emptied.',.58],
+    recovery:1.23
+  },
+  mortar_lung:{
+    group:'bestiary',name:'Mortar Lung',region:'Cinderward',
+    move:[48,2.527,0,1.067,'Leave the center when the lime ribs collapse.',.316],
+    recovery:1.21
+  },
+  chimney_ram:{
+    group:'bestiary',name:'Chimney Ram',region:'Cinderward',
+    move:[50,1.540,0,2.370,'Pass the flue that draws the soot inward.',.554],
+    recovery:1.16
+  },
+  quench_dancer:{
+    group:'bestiary',name:'Quench Dancer',region:'Cinderward',
+    move:[48,2.54,0,1.864,'Cold blue veins stiffen. Dodge under the amber wing before the dancer dives.',.49],
+    recovery:1.06
+  },
+  vitrifier:{
+    group:'bestiary',name:'Vitrifier',region:'Cinderward',
+    move:[64,2.088,0,2.184,'Leave the line of the glass brood when the fourth clasp lifts away from the cradle.',{radius:0.741,engage:1.347,centers:[[-0.052,1.347]]}],
+    recovery:1.823
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

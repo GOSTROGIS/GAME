@@ -6088,5 +6088,89 @@
       "combat": "09f7e4f5716e7e401e03070a9fcc40ec9b5e8e6d9edfce7751cec9642c77a9c4"
     },
     "sheetSha256": "5e2ba65e4a6e2c89f1a10d641b9562887b80310003575dce39b88ed76eb330f6"
+  },
+  "bestiary/vowel_eel": {
+    "sha256": "ed739bc2e1db8d006a972f06f24d4c576a8d3bdefb3917908157b63ddda71dc1",
+    "portrait": "assets/bestiary/forms/namewater_eels/vowel-eel-v1.png",
+    "portraitSha256": "5cb7f49831ea383a28fa2afa2c4ce14e8a8f2f08c8c4e57e37c650da6b5ce8e5",
+    "silhouette": "An ink-blue ribbon carries a pair of fluted fins, hooked whiskers and a pale jaw sac. Nineteen call bubbles fade in order before forming a ring.",
+    "rear": "Silver seam lines trace the undulating back. The fins follow fifteen separate sections to a fine tail.",
+    "views": {
+      "study": "238771f3e9a7774ee1f353b5483f8832298d7a93139d08856e331bb26d290bd4",
+      "side": "20e5afcfaa13fe2441d4472c933a5b23ca2714a0c900446bac5b5c2ee1f4d03d",
+      "rear": "d4f286a3f993c3a41b54d2eca86c8dd9575237a5cfa0595d84e28437323d1a9e",
+      "combat": "051cd708db6b327b9bbb27394ab5372e41b6b01dd4b84ac0121df343e9a7b1d2"
+    },
+    "sheetSha256": "5d0edbd2d3b61cadb079f4552d114db95cd8957723d8264d3f260ff664f5f676"
+  },
+  "bestiary/ladle_bough": {
+    "sha256": "028a28efc78f9741c7f4fef5ea2b73fa282c85393a48ee093312a7a4f2983b3d",
+    "portrait": "assets/bestiary/forms/dross_orchard/ladle-bough-v1.png",
+    "portraitSha256": "06f504b1d1e8fa30e031307fb68585a9231417dec2512b7ff8ee7a676333450f",
+    "silhouette": "Eight copper ladles hang on independent curved stems. Each pours on a separate beat while the heavy clawed feet brace.",
+    "rear": "Ragged bark, russet fruit and six-petalled blossoms fill the rear arch. The lower bowls spill bright drops beyond the trailing fringe.",
+    "views": {
+      "study": "57971bd3a4c9b9d4ff4236c40fdae150af81c54685ff6713b7508547a2090a6b",
+      "side": "163ad58adbc13e0c4c95e65bebcf23a62a9640738d0af2bd5818d4df6ee14d8d",
+      "rear": "5aa170cec3db0839d66af08c97b9ccfcf95b40bad823d4e580cbfc2cc4c7312b",
+      "combat": "47d60c1f5330bb6cd6734deb9d454db58a6e806270e731ea1fec805a66774551"
+    },
+    "sheetSha256": "85c093b7795a1dbbeb2e727636bce6b9e444e3756196fdef4b1961ed446ffd2c"
+  },
+  "bestiary/mortar_lung": {
+    "sha256": "04f157c8e082846a4ed1910fc3f2f0c027e6f35d3ffa7d83913f7c48037128b6",
+    "portrait": "assets/bestiary/forms/breathing_brick/mortar-lung-v1.png",
+    "portraitSha256": "a7f1ae1a3a3e887552b4523d522d0b460b863125dd891f303ff3060359bdc76d",
+    "silhouette": "Three pale mortar seams open between courses of red clay. Gold eyes have vertical pupils. Five toes spread beneath each planted foot.",
+    "rear": "Offset brick courses overlap the root of a five-joint curling tail. Chips and raised lime seams divide the courses all the way to the tip.",
+    "views": {
+      "study": "4723546ee7e7ef3e79d4d2680b64859fe2321ddb794956ee8fd47ff0caaf8a9a",
+      "side": "8afb9b436cda1ae46a35c6b5cf15d4fd185ad2d48355015d64465c458fecc857",
+      "rear": "74c2dbd174648704c1a233fac030b392e0d109cd1babcd3fdd851ff8344cc9dd",
+      "combat": "665a067c61e5f5d536f8f4c7d99a3b8ede5f5dcf5a980700c1b442e0965a8add"
+    },
+    "sheetSha256": "55cf39f05a1cf09d0cf59130b3c9656b234165d1f2ffc69bb567416c4a2a930c"
+  },
+  "bestiary/chimney_ram": {
+    "sha256": "695b45c9478cf24cf67638f0e1febc14550235676581362ef7809d3f2fba0d34",
+    "portrait": "assets/bestiary/forms/breathing_brick/chimney-ram-v1.png",
+    "portraitSha256": "c97d9bf893b90ec0bc2685b2c773a85892c9068152391efcde8e5f822ef9cc30",
+    "silhouette": "Two fractured flues take turns inhaling soot above a broad black ram. Both spirals curl behind the eyes.",
+    "rear": "Drifting cinders separate over open brick rims. Ash-clotted wool, split hooves and thick fetlocks continue around the rear legs.",
+    "views": {
+      "study": "5a2ba48026f4029613ec769bc8f0721d73f46ac2bfc68c95615dbe32188ca25d",
+      "side": "8fb2cbda45fca2d5ff289da8cb51d94e8b1997e3ba936364e1218557cdbfbc03",
+      "rear": "9f504e107161a31ed9abf2ebbb602126112cf0f3f5aa9ea7a70f2fe72842d4ef",
+      "combat": "778018ff18e7bd5237832d89c3697fbd2a990083bbd623750b6aa17500315960"
+    },
+    "sheetSha256": "fc827c7db91793c90cd6b4434906ca0a46c2f9fa4fb3156e8fb60c3ae7d8a467"
+  },
+  "bestiary/quench_dancer": {
+    "sha256": "2b87390cd7eefe1264237cf30cdb82606136c5625eacc801ae1e3f70d430561f",
+    "portrait": "assets/bestiary/forms/annealing_lacewings/quench-dancer-v1.png",
+    "portraitSha256": "8f5077ff167edf68ab264a1571e2a6545bdf61ba1d9a45f57b6e8a43ce60ecec",
+    "silhouette": "Four glass wings fan out above the plated abdomen. Warm and cold branching veins meet along the leading ridge. Feathery antennae arc over the dark compound eyes.",
+    "rear": "Eight overlapping plates trail the turn. Paired drops of amber follow the abdomen down to the last narrow segment.",
+    "views": {
+      "study": "fff0ddf6ae9aaf0df7fe3d63ae51bf66de08d56478bda2f49a715bbde6bf7ce5",
+      "side": "83ff301560f39eed51077500a1ba9ac5071883953da2f24e78b62b2e829f4684",
+      "rear": "de06e13503d94c9bbe6dfc5c0ec132abac9e43eb27b184b0e82f9480586fff44",
+      "combat": "4afd8696b8fc234380c67ae4ebd8c0a7f9957d644cf6604d50530e6f25e7abba"
+    },
+    "sheetSha256": "239d947a2932520d7b796c7989191e9c8d3167dbc974f423cbf5a8de0165b756"
+  },
+  "bestiary/vitrifier": {
+    "sha256": "e8bd993a51db5d294290cd77202b13fbc7bb2cfbd108694c4b70b9b745c07cf4",
+    "portrait": "assets/bestiary/forms/annealing_lacewings/vitrifier-v1.png",
+    "portraitSha256": "30bba5c83bafdb4b13a29f128dd4d47c07417eca695280cdf761e9cded160d67",
+    "silhouette": "A pair of combed antennae rise over two hot eyes and a coiled tongue. Six glass cocoons ride a suspended cradle. Four latches let go one at a time.",
+    "rear": "Jagged combs of silk hang from the trailing wing edges. Dark iron rods converge under the brood. The four planted legs end in two curled hooks apiece.",
+    "views": {
+      "study": "454729b5e34acbf26036fc674cd8088bc6c6915eb648de96c2d06304d40747cb",
+      "side": "8e251cab67b27bca2747530be84d8ea4df62ed1ab1c79781148264d4e5919300",
+      "rear": "f4c317930c65647cfb4d30d49b4291bfee8155af854c1ca59268901664323561",
+      "combat": "d767b52bead363a9f9edcbc8738e8f8b39373a94ff6ff0fa38e6e8fcd5993fe3"
+    },
+    "sheetSha256": "612ccb2de48bd5795d37f62ee9ad0118bb2998ffc25ca0537f7c00643e184141"
   }
 }

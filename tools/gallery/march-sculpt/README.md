@@ -1751,3 +1751,14 @@ Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast
 * [Castfin](../../../docs/animation/castfin.gif) · `castfin.py` · Contact falls on frame 50 at 24 fps.
 * [Weir Mother](../../../docs/animation/weir-mother.gif) · `weirmother.py` · Contact falls on frame 48 at 24 fps.
 * [Anther Barge](../../../docs/animation/anther-barge.gif) · `antherbarge.py` · Contact falls on frame 61 at 24 fps.
+
+### A voice in the glass
+
+Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Vowel Eel](../../../docs/animation/vowel-eel.gif) · `voweleel.py` · Contact falls on frame 49 at 24 fps.
+* [Ladle Bough](../../../docs/animation/ladle-bough.gif) · `ladlebough.py` · Contact falls on frame 49 at 24 fps.
+* [Mortar Lung](../../../docs/animation/mortar-lung.gif) · `mortarlung.py` · Contact falls on frame 48 at 24 fps.
+* [Chimney Ram](../../../docs/animation/chimney-ram.gif) · `chimneyram.py` · Contact falls on frame 50 at 24 fps.
+* [Quench Dancer](../../../docs/animation/quench-dancer.gif) · `quenchdancer.py` · Contact falls on frame 48 at 24 fps.
+* [Vitrifier](../../../docs/animation/vitrifier.gif) · `vitrifier.py` · Contact falls on frame 64 at 24 fps.

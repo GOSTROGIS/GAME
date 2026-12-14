@@ -713,6 +713,32 @@ test('the ferry road keeps its frontier names and regional coats',()=>{
   assert.deepEqual(disciplines('weir_mother'),['melee', 'ranged']);
 });
 
+test('the glassworks keep the river and furnace families distinct',()=>{
+  for(const id of ['vowel_eel', 'ladle_bough', 'mortar_lung', 'chimney_ram', 'quench_dancer', 'vitrifier']){
+    const family=frontier.find(f=>f.forms.some(a=>a.id===id));
+    assert.equal(legacyProfiles[id].name,family.forms.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].region,family.region);
+  }
+  assert.equal(battleStats('mortar_lung').anatomy.form,'lizard');
+  assert(hasBeastVariants('bestiary/mortar_lung'));
+  assert.deepEqual(disciplines('mortar_lung'),['melee', 'ranged']);
+  assert.equal(battleStats('chimney_ram').anatomy.form,'ram');
+  assert(hasBeastVariants('bestiary/chimney_ram'));
+  assert.deepEqual(disciplines('chimney_ram'),['melee']);
+  assert.equal(battleStats('ladle_bough').anatomy.form,'golem');
+  assert(hasBeastVariants('bestiary/ladle_bough'));
+  assert.deepEqual(disciplines('ladle_bough'),['melee']);
+  assert.equal(battleStats('vowel_eel').anatomy.form,'eel');
+  assert(hasBeastVariants('bestiary/vowel_eel'));
+  assert.deepEqual(disciplines('vowel_eel'),['melee', 'magic']);
+  assert.equal(battleStats('vitrifier').anatomy.form,'moth');
+  assert(hasBeastVariants('bestiary/vitrifier'));
+  assert.deepEqual(disciplines('vitrifier'),['melee', 'magic']);
+  assert.equal(battleStats('quench_dancer').anatomy.form,'moth');
+  assert(hasBeastVariants('bestiary/quench_dancer'));
+  assert.deepEqual(disciplines('quench_dancer'),['melee', 'magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',
