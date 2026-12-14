@@ -102,6 +102,16 @@ test('the five petitioners keep the same growth rules across their different cal
   checkOpponentPresets(ids);
 });
 
+test('the two clerks, the steward and the warden keep their canonical roles and growth',()=>{
+  const people=[...INFIRMARY_CAST,...EXPANSION_CHARACTERS];
+  const ids=['kell_argo_steward_shared_exhale','tava_orr_weight_clerk','tesk_marrow_ebb_counter','orrin_wake'];
+  for(const id of ids){
+    assert.equal(legacyProfiles[id].name,people.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].group,'cast');
+  }
+  checkOpponentPresets(ids);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

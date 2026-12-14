@@ -998,6 +998,30 @@ export const legacyProfiles={
     move:[49,3.192,0,2.09,'Ursella raises the bitten loaf. Sidestep the golden paw print when the wax pan drops.',.54],
     recovery:1.15
   },
+  kell_argo_steward_shared_exhale:{
+    group:'cast',name:'Kell Argo',region:'Ember Gate',
+    opponentTraining:{vigor:2,endurance:3,strength:3,dexterity:1,resolve:1},
+    move:[54,2.869,0,2.114,'Both dials spin. Step out before the rings meet.',{radius:.623,engage:2.246}],
+    recovery:1.125
+  },
+  tava_orr_weight_clerk:{
+    group:'cast',name:'Tava Orr',region:'Pale Measure',
+    opponentTraining:{vigor:1,endurance:2,dexterity:3,resolve:2,focus:2},
+    move:[50,2.48,0,2.11,'She lifts the frames to judge the distance. Pass the glass when the inner frame turns.',.54],
+    recovery:1.06
+  },
+  tesk_marrow_ebb_counter:{
+    group:'cast',name:'Tesk Marrow',region:'Anchor Field',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:3,focus:1},
+    move:[40,1.779,0,2.12,'The weights rise as Tesk draws back the beam. Step past the pans when the slings swing forward.',.59],
+    recovery:.96
+  },
+  orrin_wake:{
+    group:'cast',name:'Orrin Wake',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:1,dexterity:2,resolve:3,focus:2},
+    move:[53,3.184,0,2.313,'Orrin draws the little wings over the cot. Step outside the flight of moths as they open.',.83],
+    recovery:1.23
+  },
   della_quorum_unseated_cost:{
     group:'cast',name:'Della Quorum',region:'Hearthmere',
     opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:3,focus:2},

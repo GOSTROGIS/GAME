@@ -2562,6 +2562,17 @@
       "Yield": 61
     }
   },
+  "6639d6320f9250127f27167f1817ce1c699cc015b050807fcd324829834a2b84": {
+    "key": "cast/kell_argo_steward_shared_exhale",
+    "frames": {
+      "Idle": 114,
+      "Move": 44,
+      "Attack": 94,
+      "Hit": 27,
+      "Victory": 109,
+      "Yield": 83
+    }
+  },
   "fe0cd9b8f357f29a026678250940eac40844568e3438e1bc3f66f6821811136a": {
     "key": "cast/kell_oren",
     "frames": {
@@ -3013,6 +3024,17 @@
       "Yield": 60
     }
   },
+  "1a6dd684f3b319c4c5149272cb72fb4174c317e99eb69bccb3e432acf5b44033": {
+    "key": "cast/orrin_wake",
+    "frames": {
+      "Idle": 143,
+      "Move": 52,
+      "Attack": 109,
+      "Hit": 27,
+      "Victory": 129,
+      "Yield": 95
+    }
+  },
   "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24": {
     "key": "cast/orsa_glint",
     "frames": {
@@ -3442,6 +3464,17 @@
       "Yield": 81
     }
   },
+  "32b9cee2e1837c577f41d02bbce3bfb87ef0459dd11d64fc40218d6fea47da4d": {
+    "key": "cast/tava_orr_weight_clerk",
+    "frames": {
+      "Idle": 128,
+      "Move": 48,
+      "Attack": 98,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 78
+    }
+  },
   "1a041a05ba2299df5e21d66d6d00c201881cead93d2d5b695ccd8e5ef6ab55b3": {
     "key": "cast/tavi_spool",
     "frames": {
@@ -3451,6 +3484,17 @@
       "Hit": 28,
       "Victory": 92,
       "Yield": 76
+    }
+  },
+  "278a3b739cce08b5fa5a4aefa13cdd7759033601220c850f713ed59067a44b0a": {
+    "key": "cast/tesk_marrow_ebb_counter",
+    "frames": {
+      "Idle": 116,
+      "Move": 42,
+      "Attack": 86,
+      "Hit": 28,
+      "Victory": 104,
+      "Yield": 84
     }
   },
   "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4": {

@@ -2938,5 +2938,61 @@
       "combat": "05f607b735b95059bb43a897a3973ccd5ba86cbde621fa3e9bca2a1eae2afeff"
     },
     "sheetSha256": "33da5f9204a01374fab7a07486a7c890ff137c6adec2b9f23a240028ada3a9d2"
+  },
+  "cast/kell_argo_steward_shared_exhale": {
+    "sha256": "6639d6320f9250127f27167f1817ce1c699cc015b050807fcd324829834a2b84",
+    "portrait": "site/model-catalog/portraits/cast-kell_argo_steward_shared_exhale.webp",
+    "portraitSha256": "fe50ed0ef37aeb1111c69cd6316a6d4880f2142b6c98299db7108a3d0801506f",
+    "silhouette": "A narrow moustache and peppered chin rise above a slotted brass throat band. Kell wears a compass on each sleeve. The spare is suspended by its collar beneath a brass ring with two long red tails.",
+    "rear": "A padded brass yoke holds the second coat away from his elbow. The two hollow sleeves, skirt and ribbon sway separately. A leather harness crosses his navy shoulder.",
+    "views": {
+      "study": "233b8922258ebd463095a313050f156f90cfad5c51b6bd9fd95dddc4c0e14a4f",
+      "side": "90f0c1c509509175bbce5719a891bb903da0d31c3c95d06f5773584c10db26bc",
+      "rear": "27ee001e898f12a51d4f266e175005c50262ac00eb2880e8fbfef14f5b718230",
+      "combat": "f845e12c3b46f848f2e15896f5dd87dda41e3b07b2cdbe0c6843a477ad387294"
+    },
+    "sheetSha256": "0e8f5f9af9600c52813fdf23f6d0b2ae017032d3f60ca6b7e2a9e54d0223f2d2"
+  },
+  "cast/tava_orr_weight_clerk": {
+    "sha256": "32b9cee2e1837c577f41d02bbce3bfb87ef0459dd11d64fc40218d6fea47da4d",
+    "portrait": "site/model-catalog/portraits/cast-tava_orr_weight_clerk.webp",
+    "portraitSha256": "78c4ecf81ec9e245879d06e66f98b62cc40dde379ea764779803d67fc52423bd",
+    "silhouette": "A long jaw, heavy brow and iron-grey bun above fine brass spectacles. Three open graduated frames on her right turn against the swing of the pink glass counterweight on her left.",
+    "rear": "The coiled knot clears a high collar. A short double mantle lies over a split travelling dress. The weight ticket, gauge tubes and satchel hang separately.",
+    "views": {
+      "study": "e117f98f973a753230d71d033e1cfd9368a578b3708067682764c68a56f928da",
+      "side": "50e2a8b157ae2ff3b38240a07229fd31f442f1691bbb9bf8eef06bc1269b51ec",
+      "rear": "401b2835e60950b46f0698ede78b8ecda95fc78113b36302cbfc30051f153884",
+      "combat": "c9b6ad8565bec8f937df741e58558573af2c5664756aa66f9b8b913694f4e82c"
+    },
+    "sheetSha256": "9c5ae293a9b5d5ca0ab0830fbf2045a56b3f3e93200c30bce84962654c625993"
+  },
+  "cast/tesk_marrow_ebb_counter": {
+    "sha256": "278a3b739cce08b5fa5a4aefa13cdd7759033601220c850f713ed59067a44b0a",
+    "portrait": "site/model-catalog/portraits/cast-tesk_marrow_ebb_counter.webp",
+    "portraitSha256": "c017e117e922c9596850af9ef6a6b47496231a0360f214bf3da761f14fe3bd15",
+    "silhouette": "Salt-white braids clear four bands of wave tattoos. A quill and four leaves project from the ledger. Five incised tallies hang from the belt. Each shallow brass pan hangs from three full lengths of chain on a separately pivoted beam.",
+    "rear": "Knotted hemp crosses one shoulder. The leather sash returns over the vest to a tied counting purse. Staggered shirt tails fall over gathered breeches and laced boots.",
+    "views": {
+      "study": "60a77b055e7e7a915943952002ed395ff217d68a8127511c5401f8dbccd4213c",
+      "side": "369d89d2fa5224be824c4f9bdcc75f4b510557625d1f0198ee23d9d02b47813f",
+      "rear": "39186a18d3623139a358458d85dfa0489920878ae545cae34b50bcccbf8edbb1",
+      "combat": "d3d74d4be29ec883953027f68772ef0040c04254b12b39eab3cf42a5e2c1dd05"
+    },
+    "sheetSha256": "26f80bcd554133e4c730d1ad84ff101044c3fb91aa4af1cecd997ac7a58bd707"
+  },
+  "cast/orrin_wake": {
+    "sha256": "1a6dd684f3b319c4c5149272cb72fb4174c317e99eb69bccb3e432acf5b44033",
+    "portrait": "site/infirmary/orrin_wake.webp",
+    "portraitSha256": "052393b3219261e277552cd9c9e7f60c5d91bb611fca796961821145af8979e2",
+    "silhouette": "The warden tips his closed eyes upward. An open web of ivory spines sweeps back from his temples. Both hands support the deep brass cot, and two wings at his elbows turn inward over the empty mattress.",
+    "rear": "Curving feather shafts run down the two long wings. Pitted ivory bridges the nape and shoulder blades. Split sleeve falls frame a robe woven without the foreground hand in the painting.",
+    "views": {
+      "study": "ebab797942fecbc656561d0c65f16f8b29561d5e84792b22ed651ea1f88cd63d",
+      "side": "ea63425951672614fd336fc460eea0e618c612cf6fdfc45beb9fbae7a824a921",
+      "rear": "b64f8837ab32fb8d79f6f5a57a8fd282157f0ec249ecf5c1b49afebb57e070fd",
+      "combat": "f76c50608e5e11cd39b14eb0125f10a33549c0a9a65723cf36507c83c2c1523b"
+    },
+    "sheetSha256": "bf0ef7dce21cf5b301832ef972faba69f37b834d98d71ec5d18ec5e3a00a1c9a"
   }
 }

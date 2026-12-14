@@ -1196,6 +1196,40 @@ Lida turned the lantern away from the wall. For the first time her own shadow st
 
 Lida lifts the lantern above her eyes. Leave the golden road before the shadow arrives. Contact falls on frame 47 at 24 fps.
 
+## The empty coat
+
+### Kell Argo
+
+[Strike](animation/kell-argo-steward-shared-exhale.gif) · [Four views](../site/model-catalog/views/cast-kell_argo_steward_shared_exhale.webp) · [Face study](kell-argo-steward-shared-exhale-face.jpg)
+
+The furnace at Ember Gate called the roll before the shift. At his own name Kell held his breath. Beside him an empty coat drew air through both sleeves. He buttoned it up and walked it to court.
+
+Both dials spin. Step out before the rings meet. Contact falls on frame 54 at 24 fps.
+
+### Tava Orr
+
+[Strike](animation/tava-orr-weight-clerk.gif) · [Four views](../site/model-catalog/views/cast-tava_orr_weight_clerk.webp) · [Face study](tava-orr-weight-clerk-face.jpg)
+
+Tava balanced the empty coat on three points of glass. The frames agreed on its weight. Only the innermost one moved when she spoke Kell’s name. She asked for the stone she had kept out of the school wall.
+
+She lifts the frames to judge the distance. Pass the glass when the inner frame turns. Contact falls on frame 50 at 24 fps.
+
+### Tesk Marrow
+
+[Strike](animation/tesk-marrow-ebb-counter.gif) · [Four views](../site/model-catalog/views/cast-tesk_marrow_ebb_counter.webp) · [Face study](tesk-marrow-ebb-counter-face.jpg)
+
+Tesk had hidden a memorial beneath the ballast. When he set Tava’s stone beside it, the marks on both halves matched. He opened his book at the page for workers refused burial at sea. One line lay blank.
+
+The weights rise as Tesk draws back the beam. Step past the pans when the slings swing forward. Contact falls on frame 40 at 24 fps.
+
+### Orrin Wake
+
+[Strike](animation/orrin-wake.gif) · [Four views](../site/model-catalog/views/cast-orrin_wake.webp) · [Face study](orrin-wake-face.jpg)
+
+Orrin laid the coat over the empty cradle. The little wings inside his elbows folded at the cry of a child three beds away. A voice from one of the sleeves asked him to turn the page for Tesk.
+
+Orrin draws the little wings over the cot. Step outside the flight of moths as they open. Contact falls on frame 53 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

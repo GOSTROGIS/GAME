@@ -8,6 +8,10 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "orrin_wake": (143, 52, 109, 27, 129, 95),
+    "tesk_marrow_ebb_counter": (116, 42, 86, 28, 104, 84),
+    "tava_orr_weight_clerk": (128, 48, 98, 28, 114, 78),
+    "kell_argo_steward_shared_exhale": (114, 44, 94, 27, 109, 83),
     "lida_parry": (137, 46, 97, 25, 123, 87),
     "belda_strake": (116, 48, 92, 28, 112, 90),
     "anka_mire": (118, 48, 102, 26, 122, 88),
@@ -456,6 +460,10 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "orrin_wake",
+    "tesk_marrow_ebb_counter",
+    "tava_orr_weight_clerk",
+    "kell_argo_steward_shared_exhale",
     "lida_parry",
     "belda_strake",
     "anka_mire",
@@ -1605,6 +1613,175 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "orrin_wake":
+        assert {
+            "Crest",
+            "Cradle",
+            "Cloth",
+            "Cover.-1",
+            "Cover.1",
+            "Wing.1",
+            "Wing.-1",
+            "Vane.1",
+            "Vane.-1",
+            "Stole.1",
+            "Stole.-1",
+        } <= moving
+
+        def wake_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for parent, child in (
+            ("Hand.1", "Cradle"),
+            ("Hand.-1", "Cradle"),
+            ("Head", "Crest"),
+        ):
+            rel = np.linalg.inv(wake_track(parent)) @ wake_track(child)
+            assert abs(rel - rel[0]).max() < 0.0001
+        for s in (-1, 1):
+            forearm = np.linalg.inv(wake_track(f"Forearm.{s}")) @ wake_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = wake_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.116 and np.ptp(foot[:, 1, 3]) > 0.382
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+                guard = np.linalg.inv(wake_track("Cradle")) @ wake_track(f"Cover.{s}")
+                assert np.ptp(guard[:, :3, :3], axis=0).max() > 0.572
+        hush = np.linalg.norm(wake_track("Hush")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert hush.argmax() == 53 and hush[53] > 0.999
+        else:
+            assert hush.max() < 0.001
+
+    if actor == "tesk_marrow_ebb_counter":
+
+        def ebb(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [
+            ("Hand.1", "Handle"),
+            ("Slings.1", "Pan.1"),
+            ("Slings.-1", "Pan.-1"),
+        ]:
+            relative = np.linalg.inv(ebb(hand)) @ ebb(prop)
+            assert abs(relative - relative[0]).max() < 0.0001
+        for s in [-1, 1]:
+            sling = f"Slings.{s}"
+            assert {sling, f"Pan.{s}", f"Braid.{s}"} <= moving
+            pivot = np.linalg.inv(ebb("Beam")) @ ebb(sling)
+            assert abs(pivot[:, :3, 3] - pivot[0, :3, 3]).max() < 0.0001
+            if name == "Attack":
+                foot = ebb(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Move":
+            l, r = [ebb(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(l[:, 2, 3] - r[:, 2, 3]) > 0.075
+            assert np.min(l[:, 2, 3] - r[:, 2, 3]) < -0.075
+        # Both chain groups meet the ends of the entire 328 mm beam.
+        ends = [ebb(f"Slings.{s}")[:, :3, 3] for s in [-1, 1]]
+        pans = [ebb(f"Pan.{s}")[:, :3, 3] for s in [-1, 1]]
+        assert abs(np.linalg.norm(ends[0] - ends[1], axis=1) - 0.328).max() < 0.0001
+        assert np.linalg.norm(pans[0] - pans[1], axis=1).min() > 0.28
+        for a, b in zip(ends, pans):
+            assert abs(np.linalg.norm(a - b, axis=1) - 0.207).max() < 0.0001
+        for j in range(4):
+            finger = np.linalg.inv(ebb("Hand.-1")) @ ebb(f"Finger.{j}")
+            assert abs(finger[:, :3, 3] - finger[0, :3, 3]).max() < 0.0001
+        if name == "Attack":
+            assert np.argmin(pans[0][:, 1]) == 40 and pans[0][40, 1] < -1.53
+            assert np.argmin(pans[1][:, 1]) == 42 and pans[1][42, 1] < -1.44
+
+    if actor == "tava_orr_weight_clerk":
+
+        def balance_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Outer",
+            "Middle",
+            "Heart",
+            "Drop",
+            "Weight",
+            "Glass",
+            "Tip",
+            "Bag",
+            "Invoice",
+        } <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(balance_track(parent)) @ balance_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            pinned(f"Hand.{s}", "Outer" if s < 0 else "Weight")
+            foot = balance_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        for parent, child in [
+            ("Outer", "Middle"),
+            ("Middle", "Heart"),
+            ("Outer", "Drop"),
+            ("Weight", "Glass"),
+            ("Weight", "Tip"),
+        ]:
+            pinned(parent, child)
+        if name == "Attack":
+            tip = balance_track("Tip")[:, :3, 3]
+            assert tip[:, 1].argmin() == 50 and abs(tip[50, 0]) < 0.032
+            assert tip[50, 1] < -1.36 and 1.42 < tip[50, 2] < 1.45
+
+    if actor == "kell_argo_steward_shared_exhale":
+
+        def kell_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in (-1, 1):
+            arm = kell_track(f"Forearm.{s}")
+            dial = kell_track(f"Dial.{s}")
+            assert np.ptp((np.linalg.inv(arm) @ dial)[:, :3, 3], axis=0).max() < 0.0001
+            sleeve = kell_track(f"Empty.{s}")
+            assert (
+                np.ptp(
+                    (np.linalg.inv(kell_track("Spare")) @ sleeve)[:, :3, :3], axis=0
+                ).max()
+                > 0.04
+            )
+        assert (
+            np.ptp(
+                (np.linalg.inv(kell_track("Hanger")) @ kell_track("Spare"))[:, :3, :3],
+                axis=0,
+            ).max()
+            > 0.15
+        )
+        if name == "Move":
+            left, right = [kell_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.112
+            assert np.ptp(left[:, 1, 3]) > 0.34 and np.ptp(right[:, 1, 3]) > 0.34
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(kell_track(f"Foot.{s}"), axis=0).max() < 0.0001
+                assert (
+                    np.linalg.norm(
+                        kell_track(f"Breath.{s}")[54, :3, 3]
+                        - [0.146 * s, -2.246, 1.189]
+                    )
+                    < 0.001
+                )
+        # Working wrist stays clear of the inner cuff of the spare coat.
+        local = np.linalg.inv(np.array(rig.data.bones["Empty.1"].matrix_local))
+        cuff = kell_track("Empty.1") @ local @ np.array([-0.5045, 0.3565, 0.898, 1])
+        hand = kell_track("Hand.-1")[:, :3, 3]
+        assert np.linalg.norm(cuff[:, :3] - hand, axis=1).min() > 0.159
+
     if actor == "lida_parry":
         assert {
             "Dial",

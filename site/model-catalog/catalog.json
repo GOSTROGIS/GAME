@@ -1,5 +1,5 @@
 {
-  "revision": "1152cbf5da0bd4347aed91c9a73731de5c1811be",
+  "revision": "f178ee0ccb12eff0a047b6a6b5e296b30a58cc09",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1210,14 +1210,14 @@
       "candidatePortrait": true
     },
     "cast/kell_argo_steward_shared_exhale": {
-      "model": "work/actor-drafts/cast/kell_argo_steward_shared_exhale/landmark-distal-torso-inset-rig.glb",
-      "sha256": "485b8bd114ba7a27ba3b9db6c5e6e1195f657d8320adc7c7f8f6cc32523f53ae",
-      "bytes": 4895240,
+      "model": "work/actor-drafts/cast/kell_argo_steward_shared_exhale/courtyard/model.glb",
+      "sha256": "6639d6320f9250127f27167f1817ce1c699cc015b050807fcd324829834a2b84",
+      "bytes": 10004444,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "f178ee0ccb12eff0a047b6a6b5e296b30a58cc09",
+        "timestamp": 1797208522
       },
       "candidatePortrait": true
     },
@@ -1282,14 +1282,14 @@
       "candidatePortrait": true
     },
     "cast/tava_orr_weight_clerk": {
-      "model": "work/actor-drafts/cast/tava_orr_weight_clerk/landmark-distal-torso-inset-rig.glb",
-      "sha256": "cd12fce308296d8fb679de0fe27006280d62f5866e6793e0bcb4de27f2734a11",
-      "bytes": 4507848,
+      "model": "work/actor-drafts/cast/tava_orr_weight_clerk/courtyard/model.glb",
+      "sha256": "32b9cee2e1837c577f41d02bbce3bfb87ef0459dd11d64fc40218d6fea47da4d",
+      "bytes": 12132240,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "f178ee0ccb12eff0a047b6a6b5e296b30a58cc09",
+        "timestamp": 1797208522
       },
       "candidatePortrait": true
     },
@@ -1306,14 +1306,14 @@
       "candidatePortrait": true
     },
     "cast/tesk_marrow_ebb_counter": {
-      "model": "work/actor-drafts/cast/tesk_marrow_ebb_counter/landmark-distal-torso-inset-rig.glb",
-      "sha256": "4136a121bb34effd4e1e14d7d1409fca88f0ad298e29cbd865da5788ceea969f",
-      "bytes": 4523852,
+      "model": "work/actor-drafts/cast/tesk_marrow_ebb_counter/courtyard/model.glb",
+      "sha256": "278a3b739cce08b5fa5a4aefa13cdd7759033601220c850f713ed59067a44b0a",
+      "bytes": 11448016,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950108,
-        "commit": "501a1801ce118989fbec445c726ef7c03dab137d"
+        "commit": "f178ee0ccb12eff0a047b6a6b5e296b30a58cc09",
+        "timestamp": 1797208522
       },
       "candidatePortrait": true
     },
@@ -4391,14 +4391,14 @@
       }
     },
     "cast/orrin_wake": {
-      "model": "work/actor-drafts/cast/orrin_wake/orrin-wake.glb",
-      "sha256": "ed47c15636c820174be4b94dddf642232375d8bc9140044bd9a942adcdee654d",
-      "bytes": 8570328,
+      "model": "work/actor-drafts/cast/orrin_wake/courtyard/model.glb",
+      "sha256": "1a6dd684f3b319c4c5149272cb72fb4174c317e99eb69bccb3e432acf5b44033",
+      "bytes": 11189792,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "f178ee0ccb12eff0a047b6a6b5e296b30a58cc09",
+        "timestamp": 1797208522
       }
     },
     "cast/alma_tern": {

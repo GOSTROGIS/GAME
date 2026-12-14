@@ -1329,3 +1329,12 @@ Check the bellows of Anka’s pipes and the pages of the hymn book. Belda’s co
 * [Anka Mire](../../../docs/animation/anka-mire.gif) · `anka.py` · Contact falls on frame 49 at 24 fps.
 * [Belda Strake](../../../docs/animation/belda-strake.gif) · `belda.py` · Contact falls on frame 49 at 24 fps.
 * [Lida Parry](../../../docs/animation/lida-parry.gif) · `lida.py` · Contact falls on frame 47 at 24 fps.
+
+### The empty coat
+
+Compare each new study with the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md). Check the silhouette of Kell’s second coat from the rear and count Orrin’s hands from the combat camera. The wings at his elbows must fold independently.
+
+* [Kell Argo](../../../docs/animation/kell-argo-steward-shared-exhale.gif) · `kellargo.py` · Contact falls on frame 54 at 24 fps.
+* [Tava Orr](../../../docs/animation/tava-orr-weight-clerk.gif) · `tavaorr.py` · Contact falls on frame 50 at 24 fps.
+* [Tesk Marrow](../../../docs/animation/tesk-marrow-ebb-counter.gif) · `tesk_marrow.py` · Contact falls on frame 40 at 24 fps.
+* [Orrin Wake](../../../docs/animation/orrin-wake.gif) · `orrinwake.py` · Contact falls on frame 53 at 24 fps.
