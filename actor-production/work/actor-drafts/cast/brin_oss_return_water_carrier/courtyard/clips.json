@@ -1,0 +1,20 @@
+{
+  "sha256": "e6c82f39198ed2444aad8553521e8193e18832b7c544647b92da7f076e339401",
+  "joint": "Crook",
+  "bones": 25,
+  "meshes": 26,
+  "animationClips": 6,
+  "sampledVertices": 90511,
+  "movedVertices": 2237,
+  "peakTravelInModelDiagonals": 0.02949454675131105,
+  "changedPixels": 213,
+  "modelPixels": 7482,
+  "stats": {
+    "Attack": 7609,
+    "Hit": 6897,
+    "Idle": 4955,
+    "Move": 8265,
+    "Victory": 5861,
+    "Yield": 7930
+  }
+}
