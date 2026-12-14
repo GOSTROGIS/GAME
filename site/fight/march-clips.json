@@ -6874,6 +6874,17 @@
       "Yield": 91
     }
   },
+  "cedc11c1fe73c79796bd6c5294ff4a906cb4bcc63453f852748bebdd26c763e2": {
+    "key": "register/alwynn_rusk",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "752f080d92eed036b6781d62c48b1bee081258ee88488ab581b91cc0700dd8e6": {
     "key": "register/amon_pleat",
     "frames": {
@@ -7754,6 +7765,17 @@
       "Yield": 76
     }
   },
+  "51266fefb141115067ddef877c0230db2e80c97b0cc6468e54737d6f8b8c737f": {
+    "key": "register/mort_tagley",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "2eefb34efdb6162565dd4f695e002ad5c72f1735c992570fabe91d865167188d": {
     "key": "register/mother_ossua",
     "frames": {
@@ -7773,6 +7795,17 @@
       "Attack": 92,
       "Hit": 24,
       "Victory": 108,
+      "Yield": 76
+    }
+  },
+  "341169777a0d3042739c4755ec59b13b155a25a9deaadd333cee45e848c8528a": {
+    "key": "register/nel_hartwood",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
       "Yield": 76
     }
   },
@@ -7985,6 +8018,17 @@
       "Yield": 96
     }
   },
+  "0d63ae17f4936516293fb6387092c99df0df2b818205126fa2f2599249c24c43": {
+    "key": "register/prent_lowes",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe": {
     "key": "register/rasp_snail",
     "frames": {
@@ -7996,6 +8040,17 @@
       "Yield": 62
     }
   },
+  "8ab2c36215e7077ca5e584ebed9fe5a69e41b9f8dcffa3530a677b89cc631b16": {
+    "key": "register/renna_vale",
+    "frames": {
+      "Idle": 168,
+      "Move": 48,
+      "Attack": 124,
+      "Hit": 33,
+      "Victory": 181,
+      "Yield": 106
+    }
+  },
   "a3d6acfb8b9e7c804f2bfb0ef43a1d8f11cea1502b777b0d0daed78f7574e36b": {
     "key": "register/reva_sinter",
     "frames": {
@@ -8005,6 +8060,17 @@
       "Hit": 26,
       "Victory": 96,
       "Yield": 74
+    }
+  },
+  "105d43241159ab18ca05745237b3d20bb1dff15e71b044b8487292942cfec8d3": {
+    "key": "register/roderick_guile",
+    "frames": {
+      "Idle": 133,
+      "Move": 56,
+      "Attack": 98,
+      "Hit": 33,
+      "Victory": 128,
+      "Yield": 97
     }
   },
   "058a4d06c73419048e07b63b83b2cc5d1c3cba2b66f2056dfb5c53200b859f94": {

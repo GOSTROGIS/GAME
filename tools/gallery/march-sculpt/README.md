@@ -2040,3 +2040,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Eckel Tyne](../../../docs/animation/eckel-tyne.gif) · `eckeltyne.py` · Contact falls on frame 50 at 24 fps.
 * [Polly Chimewell](../../../docs/animation/polly-chimewell.gif) · `pollychimewell.py` · Contact falls on frame 48 at 24 fps.
 * [Venna Sallow](../../../docs/animation/venna-sallow.gif) · `vennasallow.py` · Contact falls on frame 84 at 24 fps.
+
+### Under the waterline
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#under-the-waterline). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Prent Lowes](../../../docs/animation/prent-lowes.gif) · `prentlowes.py` · Contacts fall on frames 46, 51 and 57 at 24 fps.
+* [Mort Tagley](../../../docs/animation/mort-tagley.gif) · `morttagley.py` · Contact falls on frame 49 at 24 fps.
+* [Roderick Guile](../../../docs/animation/roderick-guile.gif) · `roderickguile.py` · Contacts fall on frames 37 and 57 at 24 fps.
+* [Nel Hartwood](../../../docs/animation/nel-hartwood.gif) · `nelhartwood.py` · Contact falls on frame 50 at 24 fps.
+* [Alwynn Rusk](../../../docs/animation/alwynn-rusk.gif) · `alwynnrusk.py` · Contact falls on frame 48 at 24 fps.
+* [Renna Vale](../../../docs/animation/renna-vale.gif) · `rennavale.py` · Contact falls on frame 74 at 24 fps.

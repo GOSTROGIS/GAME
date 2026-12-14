@@ -1083,6 +1083,44 @@ export const legacyProfiles={
     move:[84,2.749,0,2.628,'Wait for her to weigh the boots. Dodge across the staff as the salt swings back.',{radius:0.816,engage:1.933,centers:[[-0.097,1.933]]}],
     recovery:1.677
   },
+  prent_lowes:{
+    group:'register',catalog:'register',register:'root_choir',name:'Prent Lowes',region:'Hearthmere Underways',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:2,resolve:1,focus:3},
+    move:[57,3.136,0,2.138,'The horn turns as he raises the pear. Leave the line of the first two notes before the third carries his name.',.53],
+    grazes:[[46,.26],[51,.3]],
+    recovery:1.31
+  },
+  mort_tagley:{
+    group:'register',catalog:'register',register:'mile_widows',name:'Mort Tagley',region:'The Graven Road',
+    opponentTraining:{vigor:1,endurance:2,strength:3,dexterity:3,focus:1},
+    move:[49,1.443,0,2.167,'He lifts the tally board as his fork goes back. Leave the centre before the fork drops.',.58],
+    recovery:1.23
+  },
+  roderick_guile:{
+    group:'register',catalog:'register',register:'drowned_pilots',name:'Roderick Guile',region:'Gloamharbor',
+    grazes:[[37,.31]],
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:2,focus:1},
+    move:[57,2.647,0,2.126,'Step off the salt before the hot sand follows.',{radius:0.496,engage:2.151}],
+    recovery:1.34
+  },
+  nel_hartwood:{
+    group:'register',catalog:'register',register:'rime_watch',name:'Nel Hartwood',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:3,resolve:1},
+    move:[50,1.739,0,2.156,'Step behind the lamp when the green flame rises.',.411],
+    recovery:1.23
+  },
+  alwynn_rusk:{
+    group:'register',catalog:'register',register:'white_wells',name:'Alwynn Rusk',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:1,resolve:3,focus:1},
+    move:[48,2.31,0,1.945,'Sap hangs in a long strand beneath the fig. Step out of its shadow before the seeds scatter.',.51],
+    recovery:1.12
+  },
+  renna_vale:{
+    group:'register',catalog:'register',register:'tide_mothers',name:'Renna Vale',region:'Veil Coast',
+    opponentTraining:{vigor:1,endurance:2,dexterity:2,resolve:3,focus:2},
+    move:[74,2.166,0,2.102,'Wait for the keys to vanish behind her shoulder. Step out under the raised hand.',{radius:0.682,engage:1.484,centers:[[0.184,1.484]]}],
+    recovery:1.677
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

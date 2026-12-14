@@ -4018,6 +4018,56 @@ Venna set the boots on the scales herself. When the clerk asked for the owner’
 
 Wait for her to weigh the boots. Dodge across the staff as the salt swings back. Contact falls on frame 84 at 24 fps.
 
+## Under the waterline
+
+### Prent Lowes
+
+[Strike](animation/prent-lowes.gif) · [Four views](../site/model-catalog/views/register-prent_lowes.webp) · [Face study](prent-lowes-face.jpg)
+
+Prent turned his brass cup to the fruit and waited. The pear began to recite his name. Across the stall Ulla folded his fingers back over his money.
+
+The horn turns as he raises the pear. Leave the line of the first two notes before the third carries his name. Contacts fall on frames 46, 51 and 57 at 24 fps.
+
+### Mort Tagley
+
+[Strike](animation/mort-tagley.gif) · [Four views](../site/model-catalog/views/register-mort_tagley.webp) · [Face study](mort-tagley-face.jpg)
+
+Mort traced the grain where his guests had sat. When he tried the knife again, the table flinched.
+
+He lifts the tally board as his fork goes back. Leave the centre before the fork drops. Contact falls on frame 49 at 24 fps.
+
+### Roderick Guile
+
+[Strike](animation/roderick-guile.gif) · [Four views](../site/model-catalog/views/register-roderick_guile.webp) · [Face study](roderick-guile-face.jpg)
+
+Roderick laid the salt on the table beside his pan of hot sand. When he cleared the plates, the passengers had taken every grain.
+
+Step off the salt before the hot sand follows. Contacts fall on frames 37 and 57 at 24 fps.
+
+### Nel Hartwood
+
+[Strike](animation/nel-hartwood.gif) · [Four views](../site/model-catalog/views/register-nel_hartwood.webp) · [Face study](nel-hartwood-face.jpg)
+
+Nel scraped a thumb through the soot on the upper lamp. In the reflection below the tide line, a second hand finished the circle.
+
+Step behind the lamp when the green flame rises. Contact falls on frame 50 at 24 fps.
+
+### Alwynn Rusk
+
+[Strike](animation/alwynn-rusk.gif) · [Four views](../site/model-catalog/views/register-alwynn_rusk.webp) · [Face study](alwynn-rusk-face.jpg)
+
+Alwynn counted the figs before he covered them with wet moss. At the council house there was one more, warm as the palm that signed for the crate.
+
+Sap hangs in a long strand beneath the fig. Step out of its shadow before the seeds scatter. Contact falls on frame 48 at 24 fps.
+
+### Renna Vale
+
+[Strike](animation/renna-vale.gif) · [Four views](../site/model-catalog/views/register-renna_vale.webp) · [Face study](renna-vale-face.jpg)
+
+All six men at the door called the cooper by the name his mother had used. Renna sent them back to the water and waited for the one who knew his new name.
+
+Wait for the keys to vanish behind her shoulder. Step out under the raised hand. Contact falls on frame 74 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

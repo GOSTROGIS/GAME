@@ -7670,5 +7670,89 @@
       "combat": "2c0d1d85c058d628c32149cfb109de1c938f2d38d85ed34e2c1b3f2936213102"
     },
     "sheetSha256": "841362401719997dced2516b1bd0380b27ee64bce775ba07bd4f70ff906a9da8"
+  },
+  "register/prent_lowes": {
+    "sha256": "0d63ae17f4936516293fb6387092c99df0df2b818205126fa2f2599249c24c43",
+    "portrait": "site/factions/root_choir/prent_lowes.png",
+    "portraitSha256": "dafc87399907cd408ae790a9da58adfb87fb25d1c3eb13752a3f0821c10e024e",
+    "silhouette": "A white beard and smoky spectacles beneath the bell of a brass ear trumpet. Three notes ring out above the singing pears as Prent lifts the candle.",
+    "rear": "Long vertical pleats in the embroidered green coat part above his boots. The wicker fruit basket and pan of coins counterbalance one another.",
+    "views": {
+      "study": "73dc551fbfdbc5fc3e6a4a6af49e4e64899eae3e0aa17fbd3e7931f142767cb1",
+      "side": "021ff906f4e042938777c2186e3e7439426ef60a07081dbee29c928546e224d8",
+      "rear": "361594b78583862b340b8de9638d3cf47bd4125462bfbe364dac43c608a7bcc3",
+      "combat": "d945d9354e968985da5a5d197f42eb874c17f196b85d4588b748a252ec62ef69"
+    },
+    "sheetSha256": "b086920edf5a907f89415b2029ebf3a40d7855508c6fe339ee040aef118136c6"
+  },
+  "register/mort_tagley": {
+    "sha256": "51266fefb141115067ddef877c0230db2e80c97b0cc6468e54737d6f8b8c737f",
+    "portrait": "site/factions/mile_widows/mort_tagley.png",
+    "portraitSha256": "1f16e60fadfaa49bccf5519a863d95456bde707429040bfb18b0978ae39bdba7",
+    "silhouette": "A long moustache trails below a dry smile. The carver holds a fork and a tally board that weeps amber sap onto the apron.",
+    "rear": "Chestnut waves fall below a wide black beret. One shoulder carries a frayed charcoal cloak over a teal and rust doublet.",
+    "views": {
+      "study": "e854df0e8abfbace4cad595294b125dd7d4c74bda9b697aada0d169da657f55e",
+      "side": "769e812ea4a67212c2c927cbcb379794ee9eca3a1ab84296e06e7109254299ff",
+      "rear": "e2aaa02706d9e3498d6129d9f4ecbc4d275941171946de5cca30e447d315072e",
+      "combat": "c7a89870a40c5ef53cd8fa64f15f2cbb06c215a6a1678fe8a0b049874b58588c"
+    },
+    "sheetSha256": "98ff2a24787130a6c39788425f57a48c69780ca81bd1fdacd61ec25851c3fb1e"
+  },
+  "register/roderick_guile": {
+    "sha256": "105d43241159ab18ca05745237b3d20bb1dff15e71b044b8487292942cfec8d3",
+    "portrait": "site/factions/drowned_pilots/roderick_guile.png",
+    "portraitSha256": "4a1196dd46dae08fae2bd498c0f69e92d9b273cd2c5ecd39bd0ef5f43cf84508",
+    "silhouette": "Pale grains fall from long freckled fingers beside the brazier glow of a pan of heated sand.",
+    "rear": "The ship’s cook wears a red kerchief over grizzled curls, a mustard sash and striped breeches below his worn sea coat.",
+    "views": {
+      "study": "8013ea847a5c442dc1f5c56dc1d3d96bea7629077cddeadd14fa254e3b1e7e51",
+      "side": "a18fc1ee7adf7087df6e75844c818c590501968251dfe5624a4068fadc0258b7",
+      "rear": "1dd65e3ad7bb59b631e68d785d208f6e733d30b6b656bbcde86fc19d4588f495",
+      "combat": "9b971680ca0cd8da6befb210940a11fdd99dac95046ff02fa3fc77fd4eb7c5c4"
+    },
+    "sheetSha256": "89e2770b4a1337ceb02a7d0a3a7e8f3df3f1c8b6d16fed3fc01ddd64c8b114c5"
+  },
+  "register/nel_hartwood": {
+    "sha256": "341169777a0d3042739c4755ec59b13b155a25a9deaadd333cee45e848c8528a",
+    "portrait": "site/factions/rime_watch/nel_hartwood.png",
+    "portraitSha256": "863a020b261d96c8280b04b1a83c2ee743a4cd1e6224b070942adfa3526d2613",
+    "silhouette": "The lamp plumber holds a whale-oil cage above an elbow of green copper. Lampblack marks both folds of her chin.",
+    "rear": "A broad loop of pipe feeds the shoulder reservoir. A loose scarf and two braids catch the winter wind.",
+    "views": {
+      "study": "0635514be1f74a34526c373d7bf83c5cae34b33e873f18e9d454f12401a8927e",
+      "side": "ab7a5ceb323e3ebeffe0dbcfccdded00ce308755268662977fc09380310bfade",
+      "rear": "6dd1d838541b9ca546926bc219b06837d7a70890fc8783b3ad157fafc73628d2",
+      "combat": "b796f85aaa0d0d9a9a88e792b8312bea619a671fb8be17df5a94b300f0365ed4"
+    },
+    "sheetSha256": "17c20d98929f973f0d71cf7ebaf366a4a348038af4229b4375e25dfb8884cda9"
+  },
+  "register/alwynn_rusk": {
+    "sha256": "cedc11c1fe73c79796bd6c5294ff4a906cb4bcc63453f852748bebdd26c763e2",
+    "portrait": "site/factions/white_wells/alwynn_rusk.png",
+    "portraitSha256": "59e94bf53bfa05b98943b4e3aa5405040c9710b54a05469f94c84263b06711cb",
+    "silhouette": "Curled white whiskers frame Alwynn’s weathered face. He lifts a split fig in one hand, resting a wicker basket against his side.",
+    "rear": "Embroidered fig leaves edge the brown overcoat above russet hose. Wet moss spills across the edge of the basket.",
+    "views": {
+      "study": "446b9b6af922a65e1d6d9d379b7f0bc8227775300309d0a257a567e4475f72ba",
+      "side": "64ce5349f48bb1cdf901dd1f60d5c500316725a8f7295e2feeb21ebd17137b76",
+      "rear": "46c633e096756a580e080c60b1ce19f70da678f65ed079d765cec36b21f1f896",
+      "combat": "146903cad53abab41a7403c5ba493293838b6802a283bc519c7a506ff95037fc"
+    },
+    "sheetSha256": "52fd184847f6118617045a5fe11998d3efb3cd19dab323d6b7f4bad7a653bfff"
+  },
+  "register/renna_vale": {
+    "sha256": "8ab2c36215e7077ca5e584ebed9fe5a69e41b9f8dcffa3530a677b89cc631b16",
+    "portrait": "site/factions/tide_mothers/renna_vale.png",
+    "portraitSha256": "29334257babbeedd977188be92bc6d89cf7e472b89e26d25b39de0008226fad3",
+    "silhouette": "White lace over sea green and tar. A scallop at her throat and a birth cord below her raised palm. Six keys describe separate arcs beneath the ring.",
+    "rear": "Low dark coils flecked with silver rest above three borders of floral lace. The left skirt panel falls open below the tilted leather belt.",
+    "views": {
+      "study": "51c987cdd8d92bef8422234cc7a3300eddcd39343020e6180397096a5797ae03",
+      "side": "9e3e3ba40464d3ad97feb39b558181708abbfa5a814e9d08c562e95bc2434f62",
+      "rear": "41ca3f043864a32563de4ec622b5868e9ab8b5a789ba9daaff911ef04605fe43",
+      "combat": "0ba8934e64d47118a462f3d651716003a68537d34d4ba58b5d0f8575f42ac57a"
+    },
+    "sheetSha256": "7726fc8453d87e22f620aa5d55cfc39d815733ddc4bdcbfa087c310723ffee49"
   }
 }

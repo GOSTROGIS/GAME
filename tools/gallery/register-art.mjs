@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['prent_lowes', {
+    house: 'root_choir',
+    alt: "Prent Lowes holds a candlelit pear beside his smoky spectacles, with a brass horn at his ear and a basket of singing fruit beneath his scales.",
+  }],
+  ['mort_tagley', {
+    house: 'mile_widows',
+    alt: "Mort Tagley holds his carving fork and a board dripping amber sap. His long moustache hangs over teal brocade beneath a milestone pin.",
+  }],
+  ['roderick_guile', {
+    house: 'drowned_pilots',
+    alt: "Roderick Guile sprinkles salt beside a pan of hot sand while his passengers wait in the moonlit fog.",
+  }],
+  ['nel_hartwood', {
+    house: 'rime_watch',
+    alt: "Nel Hartwood raises the ice lantern into a squall while a second flame shines green below her copper pipe.",
+  }],
+  ['alwynn_rusk', {
+    house: 'white_wells',
+    alt: "Alwynn, his white moustache curled into twin spirals, offers a split fig from a wicker basket thick with wet moss.",
+  }],
+  ['renna_vale', {
+    house: 'tide_mothers',
+    alt: "Renna Vale raises a hand bound in red cord. Below a cloak of three layers of lace she carries a ring of keys, turned away from a stormy sea.",
+  }],
   ['tavia_rindle', {
     house: 'pelt_court',
     alt: "A grey raccoon in a violet smock holds mismatched shoes in a tub of luminous water. A rag doll hangs beside a worn brush.",

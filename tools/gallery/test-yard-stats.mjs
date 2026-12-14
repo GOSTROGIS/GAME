@@ -214,6 +214,18 @@ test('six fighters in the last bowl train distinct builds at equal cost',()=>{
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in under the waterline train distinct builds at equal cost',()=>{
+  const witnesses={"prent_lowes": "root_choir", "mort_tagley": "mile_widows", "roderick_guile": "drowned_pilots", "nel_hartwood": "rime_watch", "alwynn_rusk": "white_wells", "renna_vale": "tide_mothers"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];
