@@ -857,6 +857,17 @@
       "Yield": 64
     }
   },
+  "a61c373510f8495a9f16405df6b05ee01f0fdc1830e473cd66766b66e3fb9db3": {
+    "key": "bestiary/glasswood_hart",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "40d0e7189506c0bd93031caa96c8256459caa7c0689afea61042d7a360df4764": {
     "key": "bestiary/glaze_needle",
     "frames": {
@@ -1031,6 +1042,17 @@
       "Hit": 20,
       "Victory": 80,
       "Yield": 58
+    }
+  },
+  "97aff6d327290da315099ec5eaf7ced44d3b39ac86a39083d9052f0350f06fcd": {
+    "key": "bestiary/kiln_knight_rusk",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 126,
+      "Hit": 34,
+      "Victory": 126,
+      "Yield": 92
     }
   },
   "3178e69ff5c50a5be5430eb1081fb828fabed8cb0ea919aabbccd23438e36598": {
@@ -1429,6 +1451,17 @@
       "Yield": 91
     }
   },
+  "0037bc0ad3ebe95e07d2ff8466d4c3d20ca3e529b6b23ec04539db599790606e": {
+    "key": "bestiary/parish_that_walks",
+    "frames": {
+      "Idle": 142,
+      "Move": 48,
+      "Attack": 126,
+      "Hit": 37,
+      "Victory": 147,
+      "Yield": 113
+    }
+  },
   "f896c45590c67c15722e95a9201924a32bde00967737a52c16f1087ddb7dd814": {
     "key": "bestiary/paten_tortoise",
     "frames": {
@@ -1581,6 +1614,17 @@
       "Hit": 28,
       "Victory": 107,
       "Yield": 83
+    }
+  },
+  "ee0bcb2be3a8b2e21681347ba2600e52b44cf1520154c55fd5f21ab645237da6": {
+    "key": "bestiary/quenchless_smith",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "d887dcc6a82531b534597390e3ba4c9ba4a8d1b4d3eb2ee9d5cf338a34003ce0": {
@@ -1924,6 +1968,17 @@
       "Yield": 54
     }
   },
+  "8ec9aa005500a5657c03944a4a50437b014e4f9ff4e907874f1054a16ea95447": {
+    "key": "bestiary/sexton_below",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "f827fc3c5af6f657145996c658fece88e99beb2bc42772a77dc798a14a21268c": {
     "key": "bestiary/shade_kite",
     "frames": {
@@ -1944,6 +1999,17 @@
       "Hit": 17,
       "Victory": 62,
       "Yield": 48
+    }
+  },
+  "e4f3e7d09e79879186aa28e677bfe409d333e7529727a06c10155b508aad5629": {
+    "key": "bestiary/shard_tick",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "f0e62c41091530ea3503dc684f2ffdf74062f5240f30942a954e041a459c4da7": {

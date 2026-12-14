@@ -5164,5 +5164,89 @@
       "combat": "2edb29f6672c0fa5625fe0cac2a8a4bfff4cbd546d934e0ed83c0d9f43bf1f45"
     },
     "sheetSha256": "4aa29e21af077bc2e179b4966db7b5f86e91be2b70a0798862305de3d9611afa"
+  },
+  "bestiary/sexton_below": {
+    "sha256": "8ec9aa005500a5657c03944a4a50437b014e4f9ff4e907874f1054a16ea95447",
+    "portrait": "assets/bestiary/forms/drowned-parish/sexton-below-v6.png",
+    "portraitSha256": "1be29cfafa9040df8415748abe0e7972a40cbad35d261525453de2da568bee22",
+    "silhouette": "Dry earth hangs behind the trailing wrist. Six hands close in pairs as the bier slides out beneath the silver veil.",
+    "rear": "Long suspended threads cross a triple halo. Torn trains expose the spine and the two cables between wrist and frame.",
+    "views": {
+      "study": "69cb9377d4f8ffcbb67b2225dadb33a164930c72760b9998f86db8bcd5bb644c",
+      "side": "0b61b2c086519f59207b1a97f536a55cd41fa5a425dacbbb2f1486f08324acba",
+      "rear": "6d3783e9840a88ee76a3d13883bea29a82fefa8521e4be8c5b6b6a8d94f123ae",
+      "combat": "6398e71cec9a7080cb9e35e2d8dd9da18ad1cb31c41783ae5e8d8114d663e9b4"
+    },
+    "sheetSha256": "d0dd9cc537b8c27b34a5d5e3ee25c01c088a714daadb441ca1dcc654d8dbc9ef"
+  },
+  "bestiary/parish_that_walks": {
+    "sha256": "0037bc0ad3ebe95e07d2ff8466d4c3d20ca3e529b6b23ec04539db599790606e",
+    "portrait": "assets/bestiary/forms/drowned-parish/parish-that-walks-v1.png",
+    "portraitSha256": "aca35f41614c5248db793c2f23f4a2ce5f9e9dea3a1ce6200be8c5fa20272d5f",
+    "silhouette": "Fourteen bare feet move in two ranks. A thorn halo catches falling water above seven open ribs and a deep, hollow vault. Twelve small hands hold the arch while two larger ones toll the warning bells.",
+    "rear": "Another set of gilt ribs wraps the apse behind the cathedral bell. Eight torn brocade wakes trail independently above staggered shroud hems.",
+    "views": {
+      "study": "337a814ce5f34ff18b029993bb3a72e029002569b7622731ff56514e5562bca6",
+      "side": "cba8bfb0d49b47690913c6b242c5da9da7d3af038a119779155f1f425b52ad98",
+      "rear": "856d77b985dfcfeb08212cb929e78b8024769d7d56d883031a6f2115185a3bcc",
+      "combat": "6ad8d9f1a2ea29f033577adfbd618decb10a004518d656283c8d42b3132c0f39"
+    },
+    "sheetSha256": "738e96e902295c60251dc8bfe5457608149c14eaa2c04aecc21d2d3da48ecc4f"
+  },
+  "bestiary/quenchless_smith": {
+    "sha256": "ee0bcb2be3a8b2e21681347ba2600e52b44cf1520154c55fd5f21ab645237da6",
+    "portrait": "assets/bestiary/forms/kilnforged/quenchless-smith-v5.png",
+    "portraitSha256": "f19b298720d48244244b7db5ae6d11e52bff6deb91f22316bfa2e02ab9c0032d",
+    "silhouette": "A glowing brow, alternating grates and hanging chains. Three hooked fingers reach across as the fused arm moves through its red, white and blue spectrum.",
+    "rear": "The rear of each cylindrical grate exposes its own inset ember bed. The segmented mantle clears the two arms and the split toes share a full broad tread.",
+    "views": {
+      "study": "f9e28e487aefbbc4b4953d0d7b21f6ae34abdab4bb936a1956c5dd1fe6d0d5f2",
+      "side": "fca7a3dfebed08771086d43bf790d0469557bbdceb857ed98b73dfdf64bbfe41",
+      "rear": "2fdf161695a94783a8bea12bd55f78eab09e7a87760d261afd7b4386a385e1f1",
+      "combat": "69426ad802362827feaca90ddbb4f10450558cbd7907b9db3477699dba2cfc51"
+    },
+    "sheetSha256": "88002b90e8e1714350d1087efc0ce52f6b4e65feb829c7b192f7dd67eceddd0b"
+  },
+  "bestiary/kiln_knight_rusk": {
+    "sha256": "97aff6d327290da315099ec5eaf7ced44d3b39ac86a39083d9052f0350f06fcd",
+    "portrait": "assets/bestiary/forms/kilnforged/kiln-knight-rusk-v2.png",
+    "portraitSha256": "1ccc4617ad60a550b5e996f2055c28b7e8caeb912871f28dcd18be8a5e4a9eb2",
+    "silhouette": "Two glass gauges and a red seal flank a furnace lit behind raised grates. Ribbed legs and staggered boots support a deep barrel torso.",
+    "rear": "A twelve-spoke wheel spins around a bronze bearing on the raised back plate. Twin rims bracket the teeth and chain links drape below the vents.",
+    "views": {
+      "study": "13f0aa96363294135443e007511529d2f443fb71574904c78f88dd48b407fcf8",
+      "side": "6ba6079be757f633cd6adafe72e2fefb1adde657c4c14708fd1a214652e2b044",
+      "rear": "251d32df518cf7d542eba4a5b6c522fe51d0e5630feec6689f0612ef844aa687",
+      "combat": "d290811131836c7f4167cf61998de777b830c46e3d3344f83b535cd698877534"
+    },
+    "sheetSha256": "8c4451a62eb88700b3b710d9a58a8b594fa1255d106768ad3850b91171d1fed9"
+  },
+  "bestiary/shard_tick": {
+    "sha256": "e4f3e7d09e79879186aa28e677bfe409d333e7529727a06c10155b508aad5629",
+    "portrait": "assets/bestiary/forms/glasswood/shard-tick-v1.png",
+    "portraitSha256": "78eaaa680e90d285231ec42ec3ab90f30300a746a6fc3a222c54c72f06790664",
+    "silhouette": "The hooked knees clear the amber sac. Eight eyes flank the beak. Before Shell Burst, beads of glowing sap run through the exposed side windows and the glass lifts.",
+    "rear": "Ten hinged plates overlap across the reverse of the sac, with a serrated lip on each outer edge.",
+    "views": {
+      "study": "8150eb3d457e4eb134471e8ed238958c93b6e3574270fbcc202e76a3967a02e3",
+      "side": "961d5bf6b02dbea75cca73c17e5d01be25cd9b5a458bed9b3992d2669f9681c6",
+      "rear": "09d182d07b31820d839f579a1d185b28f1ca09dbfd5036b6cca2ae5e3f2d33a5",
+      "combat": "3a6b4209b8b65f6c7781db6762b6634599598c408e14fdb5010fe806081f3f45"
+    },
+    "sheetSha256": "9f320aae77967afd5efc4119fd4eee83e2326cbfddc9d4b14e2933cb02224f6d"
+  },
+  "bestiary/glasswood_hart": {
+    "sha256": "a61c373510f8495a9f16405df6b05ee01f0fdc1830e473cd66766b66e3fb9db3",
+    "portrait": "assets/bestiary/forms/glasswood/glasswood-hart-v1.png",
+    "portraitSha256": "2e2a8306eda7dd0005419484ef3c6c13d69b57394c5e651bbcda10db16f0b037",
+    "silhouette": "Eight bowed branches open to either side of a split skull, with three hinged sap darts anchored to each crown.",
+    "rear": "Gaps in the hooked ribs reveal individual amber kernels that hang from a dark spine above the cloven glass feet.",
+    "views": {
+      "study": "5d0c0a0d1cdb8c533a4eabb53722c7901824e7a8e77bb3c237b47211f6e5682d",
+      "side": "0d52244b797d2f098ea55e10c0f580e7ca24424efc8788c190d759a7fdd8cdd3",
+      "rear": "a23dd1738ac96ffc71e2bb46d4a37c09c4482036d1fcb302b52791ff6f4a08e4",
+      "combat": "13bd67e66c83e4c1dd05f47deafecf4206738b711b6fe712c59da7c3049c2c8e"
+    },
+    "sheetSha256": "d831c540bab8afd5cd65ed6c883716225f0bc3296812828ee871ed63df8e90dc"
   }
 }

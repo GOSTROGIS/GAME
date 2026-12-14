@@ -1630,3 +1630,14 @@ Check the original [cairn and ash portraits](../../../docs/BEAST-AUDIT-A.md) and
 * [Cairn Hound](../../../docs/animation/cairn-hound.gif) · `cairnhound.py` · Contact falls on frame 49 at 24 fps.
 * [Mirebound Parishioner](../../../docs/animation/mirebound.gif) · `mirebound.py` · Contact falls on frame 48 at 24 fps.
 * [Vestry Drifter](../../../docs/animation/vestry-drifter.gif) · `vestrydrifter.py` · Contact falls on frame 51 at 24 fps.
+
+### A bell beyond the water
+
+Match the six new studies to the [first](../../../docs/BEAST-AUDIT-A.md) and [second](../../../docs/BEAST-AUDIT-B.md) bestiary audits. Check the Sexton, Smith and Rusk with `check-road-gear.mjs`. Test each regional coat. Confirm that the Parish and the Hart can cast Sigil, and that the Tick closes its guard without disturbing its feet.
+
+* [The Sexton Below](../../../docs/animation/sexton-below.gif) · `sextonbelow.py` · Contact falls on frame 51 at 24 fps.
+* [The Parish That Walks](../../../docs/animation/parish-that-walks.gif) · `parishthatwalks.py` · Contact falls on frame 68 at 24 fps.
+* [Quenchless Smith](../../../docs/animation/quenchless-smith.gif) · `quenchlesssmith.py` · Contact falls on frame 50 at 24 fps.
+* [Rusk, the Kiln Knight](../../../docs/animation/kiln-knight-rusk.gif) · `kilnknightrusk.py` · Contact falls on frame 61 at 24 fps.
+* [Shard Tick](../../../docs/animation/shard-tick.gif) · `shardtick.py` · Contact falls on frame 48 at 24 fps.
+* [Glasswood Hart](../../../docs/animation/glasswood-hart.gif) · `glasswoodhart.py` · Contact falls on frame 49 at 24 fps.

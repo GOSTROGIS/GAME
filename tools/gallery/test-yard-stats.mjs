@@ -512,6 +512,21 @@ test('the ledger and hound retain their own anatomy beside four equipped parish 
   }
 });
 
+test('the two bosses carry their ranks across the parish and Glasswood road',()=>{
+  checkOpponentPresets(['sexton_below','quenchless_smith']);
+  for(const id of ['parish_that_walks','kiln_knight_rusk']){
+    assert.equal(legacyProfiles[id].group,'bosses');
+    assert.equal(legacyProfiles[id].catalog,'bestiary');
+    assert.equal(Object.values(legacyProfiles[id].training).reduce((sum,n)=>sum+n,0),ranksPerTier);
+  }
+  assert.equal(battleStats('kiln_knight_rusk').anatomy,null);
+  for(const [id,form] of [['parish_that_walks','colony'],['shard_tick','beetle'],['glasswood_hart','stag']]){
+    assert.equal(battleStats(id).anatomy.form,form);
+    assert(hasBeastVariants('bestiary/'+id));
+    assert.deepEqual(disciplines(id),id==='shard_tick'?['melee']:['melee','magic']);
+  }
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

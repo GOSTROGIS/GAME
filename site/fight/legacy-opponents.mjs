@@ -1812,6 +1812,40 @@ export const legacyProfiles={
     move:[51,1.92,0,2.196,'Watch for the wake to fold inward. Step across the widening fork before it reaches you.',.84],
     recovery:1.10
   },
+  sexton_below:{
+    group:'bestiary',name:'The Sexton Below',region:'Dunmire',
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:1,focus:1},
+    move:[51,2.1,0,2.210,'The Sexton casts out a rectangle of grave soil. Leave the dry patch before the fingers close.',.92],
+    recovery:1.2
+  },
+  parish_that_walks:{
+    group:'bosses',catalog:'bestiary',name:'The Parish That Walks',region:'Dunmire',regionalCoats:true,
+    training:{vigor:3,endurance:2,strength:2,resolve:1,focus:2},
+    move:[68,3.051,0,3.615,'The two handbells answer in turn. Circle wide when the large bell tips back inside the ribs.',{radius:1.136,engage:1.915,centers:[[-0.047,1.915]]}],
+    recovery:1.823
+  },
+  quenchless_smith:{
+    group:'bestiary',name:'Quenchless Smith',region:'Cinderward',
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:1,resolve:1,focus:1},
+    move:[50,1.49,0,2.048,'Watch the furnace turn and the blue arm rise.',.411],
+    recovery:1.23
+  },
+  kiln_knight_rusk:{
+    group:'bosses',catalog:'bestiary',name:'Rusk, the Kiln Knight',region:'Cinderward',
+    training:{vigor:3,endurance:1,strength:3,resolve:3},
+    move:[61,2.961,0,4.078,'When the wheel reverses, step past the burning ring.',{radius:.78,engage:2.181}],
+    recovery:1.43
+  },
+  shard_tick:{
+    group:'bestiary',name:'Shard Tick',region:'Cinderward',
+    move:[48,2.48,0,1.184,'Gold bubbles race under the shell. Roll clear of the splinters before the glass opens.',.89],
+    recovery:.94
+  },
+  glasswood_hart:{
+    group:'bestiary',name:'Glasswood Hart',region:'Cinderward',
+    move:[49,2.210,0,2.546,'The two fans spread apart. Leave the centre before the crown folds forward.',.67],
+    recovery:1.15
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

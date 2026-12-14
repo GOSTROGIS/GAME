@@ -2526,6 +2526,56 @@ The Drifter came out of the vestry with a pocket of air caught in each sleeve. A
 
 Watch for the wake to fold inward. Step across the widening fork before it reaches you. Contact falls on frame 51 at 24 fps.
 
+## A bell beyond the water
+
+### The Sexton Below
+
+[Strike](animation/sexton-below.gif) · [Four views](../site/model-catalog/views/bestiary-sexton_below.webp) · [Face study](sexton-below-face.jpg)
+
+The Sexton read six names from the soaked page and took his measure of the road. Six hollows opened beneath the raised stones. Every one was empty.
+
+The Sexton casts out a rectangle of grave soil. Leave the dry patch before the fingers close. Contact falls on frame 51 at 24 fps.
+
+### The Parish That Walks
+
+[Strike](animation/parish-that-walks.gif) · [Four views](../site/model-catalog/views/bestiary-parish_that_walks.webp) · [Face study](parish-that-walks-face.jpg)
+
+Hands reached across the nave and took hold of neighboring sleeves. As the chapel bell cleared the water the whole parish took its first step.
+
+The two handbells answer in turn. Circle wide when the large bell tips back inside the ribs. Contact falls on frame 68 at 24 fps.
+
+### Quenchless Smith
+
+[Strike](animation/quenchless-smith.gif) · [Four views](../site/model-catalog/views/bestiary-quenchless_smith.webp) · [Face study](quenchless-smith-face.jpg)
+
+The Smith felt that step through the floor of the foundry. He plunged his arm into the trough. A single clear note rang through the hiss.
+
+Watch the furnace turn and the blue arm rise. Contact falls on frame 50 at 24 fps.
+
+### Rusk, the Kiln Knight
+
+[Strike](animation/kiln-knight-rusk.gif) · [Four views](../site/model-catalog/views/bestiary-kiln_knight_rusk.webp) · [Face study](kiln-knight-rusk-face.jpg)
+
+Rusk mistook the note for a summons. He folded the old Cinder Seal into his gauntlet and walked out through a gate that had been bricked up for years.
+
+When the wheel reverses, step past the burning ring. Contact falls on frame 61 at 24 fps.
+
+### Shard Tick
+
+[Strike](animation/shard-tick.gif) · [Four views](../site/model-catalog/views/bestiary-shard_tick.webp) · [Face study](shard-tick-face.jpg)
+
+A tick clung to a shard of glass in the mortar. The furnace light caught it from behind and cast its many feet across the road.
+
+Gold bubbles race under the shell. Roll clear of the splinters before the glass opens. Contact falls on frame 48 at 24 fps.
+
+### Glasswood Hart
+
+[Strike](animation/glasswood-hart.gif) · [Four views](../site/model-catalog/views/bestiary-glasswood_hart.webp) · [Face study](glasswood-hart-face.jpg)
+
+The Hart stepped into the light and rang its antlers against the branches. For the first time since the flood, the people in the chapel heard their own bell answered.
+
+The two fans spread apart. Leave the centre before the crown folds forward. Contact falls on frame 49 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

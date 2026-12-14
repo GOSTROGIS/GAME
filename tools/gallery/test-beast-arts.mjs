@@ -69,6 +69,15 @@ for(const [id,spec] of Object.entries(fighters)){
       const pose=t=>new T.Quaternion().fromArray(sample.evaluate(t));
       assert(Math.abs(pose(0).angleTo(pose(.5))-degrees*Math.PI/180)<.0001,why+' guard angle '+joint);
     }
+    if(clip.name==='Guard'&&id==='shard_tick'){
+      for(const sign of [-1,1]){
+        const track=clip.tracks.find(t=>t.name==='Hinges'+sign+'.quaternion');
+        assert(track,why+' missing palp '+sign);
+        const sample=track.createInterpolant();
+        const pose=t=>new T.Quaternion().fromArray(sample.evaluate(t));
+        assert(Math.abs(pose(0).angleTo(pose(.5))-5*Math.PI/180)<.0001,why+' hinge '+sign);
+      }
+    }
     if(clip.name==='Sigil'||clip.name==='Dart'){
       // Each turn is sampled at 24 Hz. The signals must remain staggered,
       // even when a native clip is retimed for its own impact.
@@ -91,6 +100,8 @@ for(const [id,spec] of Object.entries(fighters)){
       if(id==='urn_moth')for(const sign of [-1,1])checkPeak('Wake'+sign,12);
       if(id==='chalice_adder')checkPeak('Cup',12);
       if(id==='cradle_spider')checkPeak('Sac',12);
+      if(id==='parish_that_walks')checkPeak('Bell',12);
+      if(id==='glasswood_hart')for(const sign of [-1,1])checkPeak('Crown'+sign,12);
       if(id==='vigil_stag')for(let i=0;i<16;i++)checkPeak('Tag'+i,4+i);
       if(id==='suture_scorpion')for(const sign of [-1,1])checkPeak('Pincer'+sign,12);
       if(id==='wick_fox')for(const sign of [-1,1])checkPeak('Tail'+sign,12);

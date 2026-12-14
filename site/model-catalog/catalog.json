@@ -1,5 +1,5 @@
 {
-  "revision": "a05e499f7d3a072fa0e10fa80caa860d6ce9081c",
+  "revision": "9fe706986558da286a297716544dc8bf7e46f431",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1608,25 +1608,25 @@
       }
     },
     "bestiary/sexton_below": {
-      "model": "work/actor-drafts/bestiary/sexton_below/sexton-below-authored.glb",
-      "sha256": "fdfd061f224019e0a57a8e0e6a35cd7e3539748a71afb7ab0a44ac8d0c1373a0",
-      "bytes": 4220336,
+      "model": "work/actor-drafts/bestiary/sexton_below/courtyard/model.glb",
+      "sha256": "8ec9aa005500a5657c03944a4a50437b014e4f9ff4e907874f1054a16ea95447",
+      "bytes": 15261936,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796959556,
-        "commit": "21816e86edc4e343a557939b5ca93202a7d7ebfb"
+        "commit": "9fe706986558da286a297716544dc8bf7e46f431",
+        "timestamp": 1797222847
       }
     },
     "bestiary/parish_that_walks": {
-      "model": "work/actor-drafts/bestiary/parish_that_walks/parish-that-walks-authored.glb",
-      "sha256": "9bcffdda08ab3b2401dba8ac6937c45485c1c1a12f1c9823437a8d099e8fd5c0",
-      "bytes": 4515988,
+      "model": "work/actor-drafts/bestiary/parish_that_walks/courtyard/model.glb",
+      "sha256": "0037bc0ad3ebe95e07d2ff8466d4c3d20ca3e529b6b23ec04539db599790606e",
+      "bytes": 7117008,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796959556,
-        "commit": "21816e86edc4e343a557939b5ca93202a7d7ebfb"
+        "commit": "9fe706986558da286a297716544dc8bf7e46f431",
+        "timestamp": 1797222847
       }
     },
     "bestiary/reed_witch": {
@@ -1718,14 +1718,14 @@
       }
     },
     "bestiary/quenchless_smith": {
-      "model": "work/actor-drafts/bestiary/quenchless_smith/quenchless-smith-authored.glb",
-      "sha256": "b649f8d7b1933da01db2c141733e1f08414f34ef543675f44a2e387c483388e8",
-      "bytes": 4161040,
+      "model": "work/actor-drafts/bestiary/quenchless_smith/courtyard/model.glb",
+      "sha256": "ee0bcb2be3a8b2e21681347ba2600e52b44cf1520154c55fd5f21ab645237da6",
+      "bytes": 9044168,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973253,
-        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
+        "commit": "9fe706986558da286a297716544dc8bf7e46f431",
+        "timestamp": 1797222847
       }
     },
     "bestiary/furnace_shield_guard": {
@@ -1751,36 +1751,36 @@
       }
     },
     "bestiary/kiln_knight_rusk": {
-      "model": "work/actor-drafts/bestiary/kiln_knight_rusk/kiln-knight-rusk-authored.glb",
-      "sha256": "77512941094382e7718369c04226143807c225becc254c916dc49ef55a7f19c6",
-      "bytes": 3770008,
+      "model": "work/actor-drafts/bestiary/kiln_knight_rusk/courtyard/model.glb",
+      "sha256": "97aff6d327290da315099ec5eaf7ced44d3b39ac86a39083d9052f0350f06fcd",
+      "bytes": 7276344,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973253,
-        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
+        "commit": "9fe706986558da286a297716544dc8bf7e46f431",
+        "timestamp": 1797222847
       }
     },
     "bestiary/shard_tick": {
-      "model": "work/actor-drafts/bestiary/shard_tick/shard-tick-authored.glb",
-      "sha256": "26ea5797d8cbce5cbe49156bd938ca0f644cc17f878c9a99cb542e8be3019661",
-      "bytes": 7322224,
+      "model": "work/actor-drafts/bestiary/shard_tick/courtyard/model.glb",
+      "sha256": "e4f3e7d09e79879186aa28e677bfe409d333e7529727a06c10155b508aad5629",
+      "bytes": 6792508,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "9fe706986558da286a297716544dc8bf7e46f431",
+        "timestamp": 1797222847
       }
     },
     "bestiary/glasswood_hart": {
-      "model": "work/actor-drafts/bestiary/glasswood_hart/glasswood-hart-authored.glb",
-      "sha256": "169b323563f81faeee42347e1cb5c849dd3a15fb01c03b6d574a7d0fc637d50f",
-      "bytes": 6339280,
+      "model": "work/actor-drafts/bestiary/glasswood_hart/courtyard/model.glb",
+      "sha256": "a61c373510f8495a9f16405df6b05ee01f0fdc1830e473cd66766b66e3fb9db3",
+      "bytes": 11830596,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796956828,
-        "commit": "14d34f468406169e012288f57a959912328afeeb"
+        "commit": "9fe706986558da286a297716544dc8bf7e46f431",
+        "timestamp": 1797222847
       }
     },
     "bestiary/razorwing_moth": {

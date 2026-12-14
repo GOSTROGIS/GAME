@@ -40,6 +40,9 @@ function bind(model,yaw,form,id){
     if(id==='snuffcap'&&n==='head')part='muzzle';
     else if(id==='ledger_crawler'&&n==='ledger')part='ledger';
     else if(id==='cairn_hound'&&n==='ear1')part='cairnEar';
+    else if(id==='shard_tick'&&/^hinges-?1$/.test(n))part='palp';
+    else if(id==='glasswood_hart'&&/^crown-?1$/.test(n))part='prism';
+    else if(id==='parish_that_walks'&&n==='bell')part='parishBell';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -233,6 +236,9 @@ function motion(name,body,t,{part,side:s,band}){
     case 'pin':return [0,0,name==='Guard'?2*breath:0];
     case 'ledger':return [0,name==='Guard'?4*breath:0,0];
     case 'cairnEar':return [0,0,name==='Guard'?-s*6*breath:0];
+    case 'palp':return [0,name==='Guard'?s*5*breath:0,0];
+    case 'prism':return [0,0,name==='Sigil'?-s*8*hit:0];
+    case 'parishBell':return [name==='Sigil'?8*hit:0,0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the
