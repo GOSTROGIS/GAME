@@ -7483,6 +7483,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "flint_pelt":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.118, (0, -0.055, 0.937), 3.93),
+                    (1.454, 0.047, (0, 0.0, 0.937), 3.93),
+                    (3.14, 0.037, (0, -0.055, 0.937), 3.93),
+                    (1.013, 0.217, (0, -0.055, 0.937), 3.93),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "barrow_listener":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.078, 0.913), 3.714),
+                    (1.433, 0.166, (0, -0.078, 0.913), 4.041),
+                    (3.14, 0.037, (0, -0.078, 0.913), 3.714),
+                    (0.563, 0.177, (0, -0.078, 0.913), 3.714),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "command_leech":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.248, 0.112, (0, -0.073, 1.027), 3.021),
+                    (1.457, 0.064, (-0.04747, -0.52286, 0.9657), 3.85884),
+                    (3.14, 0.037, (0, -0.073, 1.027), 3.021),
+                    (-0.617, 0.141, (0, -0.073, 1.027), 3.021),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "charm_mite":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.093, (0, 0, 1.074), 2.452),
+                    (1.571, 0.119, (0, 0, 1.074), 2.452),
+                    (3.14, 0.137, (0, 0, 1.074), 2.452),
+                    (0.764, 0.316, (0, 0, 1.074), 2.452),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "draft_taster":
+        a = {"front": 0.353, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 0.527))
+        c.data.ortho_scale = 3.238
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.461 if name == "combat" else 0.212))
+            * 3
+        )
+    if path.name == "crucible_centurion":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.492, 0.169, (0, -0.054, 1.227), 4.103),
+                    (1.497, 0.157, (0, -0.054, 1.227), 4.103),
+                    (3.378, 0.178, (0, -0.054, 1.227), 4.103),
+                    (-0.588, 0.339, (0, -0.054, 1.227), 4.103),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

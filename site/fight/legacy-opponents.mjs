@@ -2366,6 +2366,36 @@ export const legacyProfiles={
     move:[59,2.723,0,2.714,'Watch the upper chest light disappear behind the raised fist. Pass the opposite shoulder.',{radius:0.811,engage:1.912,centers:[[-0.16,1.912]]}],
     recovery:1.774
   },
+  flint_pelt:{
+    group:'bestiary',name:'Flint-Pelt Prowler',region:'Graven March',
+    move:[49,2.76,0,1.726,'Sparks crawl up the spine. Roll sideways as the forepaws lift for the pounce.',.82],
+    recovery:1.18
+  },
+  barrow_listener:{
+    group:'bestiary',name:'Barrow Listener',region:'Graven March',
+    move:[49,2.432,0,1.711,'The funnel turns toward the nearest sound. Leave the centre of the dust rings.',.58],
+    recovery:1.23
+  },
+  command_leech:{
+    group:'bestiary',name:'Command Leech',region:'Graven March',
+    move:[43,2.544,0,2.006,'Move clear when the red thread draws tight.',{radius:0.332,engage:2.212}],
+    recovery:1.22
+  },
+  charm_mite:{
+    group:'bestiary',name:'Charm Mite',region:'Dunmire',
+    move:[50,1.397,0,2.140,'Turn a charm inward before the mask rises.',.554],
+    recovery:1.16
+  },
+  draft_taster:{
+    group:'bestiary',name:'Draft Taster',region:'Cinderward',
+    move:[48,2.76,0,1.106,'Three vents lift in sequence. Cross behind the open one before the tongue glows.',.51],
+    recovery:1.08
+  },
+  crucible_centurion:{
+    group:'bestiary',name:'Crucible Centurion',region:'Cinderward',
+    move:[66,2.846,0,2.028,'The chain slackens at the glowing knee. Leave the mark before the heavy stamp.',{radius:0.844,engage:2.002,centers:[[-0.187,2.002]]}],
+    recovery:1.879
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

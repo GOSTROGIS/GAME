@@ -1844,3 +1844,21 @@ These recipes use the original GLBs from archive revision `28bf54a041f7daa222397
 | `bellwithouttower.py` | `actor-production/work/actor-drafts/bestiary/bell_without_tower/bell-without-tower-authored.glb` | `c398bbe7838e200af68fd56aa653ea4ee1bcf7a1f0946255821907beecf9e0e5` |
 
 Run `clappersquire.py` from the GAME root. Keep the original [portrait](../../../assets/bestiary/forms/bell-revenants/clapper-squire-v1.png) available as the source texture.
+
+### What the fire left
+
+Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Flint-Pelt Prowler](../../../docs/animation/flint-pelt.gif) · `flintpelt.py` · Contact falls on frame 49 at 24 fps.
+* [Barrow Listener](../../../docs/animation/barrow-listener.gif) · `barrowlistener.py` · Contact falls on frame 49 at 24 fps.
+* [Command Leech](../../../docs/animation/command-leech.gif) · `commandleech.py` · Contact falls on frame 43 at 24 fps.
+* [Charm Mite](../../../docs/animation/charm-mite.gif) · `charmmite.py` · Contact falls on frame 50 at 24 fps.
+* [Draft Taster](../../../docs/animation/draft-taster.gif) · `drafttaster.py` · Contact falls on frame 48 at 24 fps.
+* [Crucible Centurion](../../../docs/animation/crucible-centurion.gif) · `cruciblecenturion.py` · Contact falls on frame 66 at 24 fps.
+
+These recipes use the original GLBs from archive revision `28bf54a041f7daa2223973e466582b076bcd4e12`. Check out that revision in a separate archive checkout with Git LFS, verify the model bytes and pass the listed file as `ORIGINAL.glb`.
+
+| Recipe | Original archive path | SHA-256 of the model |
+|---|---|---|
+| `flintpelt.py` | `actor-production/work/actor-drafts/bestiary/flint_pelt/flint-pelt-authored.glb` | `ae146db2a5453aeabac4242c794402135a0699fc76fc62e07e32b3ca49dc21ee` |
+| `drafttaster.py` | `actor-production/work/actor-drafts/bestiary/draft_taster/draft-taster-authored.glb` | `d0303ce6b04e7c567656f0be762bd2f2ac51c2331fd8e61e97e70eb8b4efec53` |

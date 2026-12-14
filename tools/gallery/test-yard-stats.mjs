@@ -853,6 +853,27 @@ test('the bell road keeps each pair of shoulders distinct from the suspended rop
   assert.deepEqual(disciplines('bell_without_tower'),['melee', 'magic']);
 });
 
+test('the last march to the forge keeps all six forms grounded',()=>{
+  assert.equal(battleStats('flint_pelt').anatomy.form,'hound');
+  assert(hasBeastVariants('bestiary/flint_pelt'));
+  assert.deepEqual(disciplines('flint_pelt'),['melee']);
+  assert.equal(battleStats('barrow_listener').anatomy.form,'fox');
+  assert(hasBeastVariants('bestiary/barrow_listener'));
+  assert.deepEqual(disciplines('barrow_listener'),['melee']);
+  assert.equal(battleStats('command_leech').anatomy.form,'crawler');
+  assert(hasBeastVariants('bestiary/command_leech'));
+  assert.deepEqual(disciplines('command_leech'),['melee']);
+  assert.equal(battleStats('charm_mite').anatomy.form,'beetle');
+  assert(hasBeastVariants('bestiary/charm_mite'));
+  assert.deepEqual(disciplines('charm_mite'),['melee']);
+  assert.equal(battleStats('draft_taster').anatomy.form,'centipede');
+  assert(hasBeastVariants('bestiary/draft_taster'));
+  assert.deepEqual(disciplines('draft_taster'),['melee']);
+  assert.equal(battleStats('crucible_centurion').anatomy.form,'carapace');
+  assert(hasBeastVariants('bestiary/crucible_centurion'));
+  assert.deepEqual(disciplines('crucible_centurion'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

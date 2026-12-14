@@ -6606,5 +6606,89 @@
       "combat": "d80d680a41496cfad92deff55df00dd1a1c083028d8d1594c9d45a59035d998e"
     },
     "sheetSha256": "36991e80d8e03cfa72b774076c180024dbfb86f3913f0b4f1597d45326f90967"
+  },
+  "bestiary/flint_pelt": {
+    "sha256": "5736998d89de8769d72127f079820b0d54d46139e577fe9984daef8718c721c3",
+    "portrait": "assets/bestiary/forms/cairn-beasts/flint-pelt-v1.png",
+    "portraitSha256": "5929968f5d2673e2ce684ab40f49259014a3729f4ce19c1e8e9113b3d98f0a58",
+    "silhouette": "The charcoal brow breaks upwards into a spray of glassy flint above each slitted amber eye. Hooked claws project from the spread front paws.",
+    "rear": "Embers pick out raised seams on the shoulder and along the painted tail. The pelvis sinks before the long leap.",
+    "views": {
+      "study": "ecfde03e870880d41b002fbf4fd230ee3642b11b095560b052b5171e01714724",
+      "side": "e7e98d12f030a0b66e7b85459f913878fdf2e47b471727c0170c85c666f10e22",
+      "rear": "e6032f0af5be99fe368eb1d870334925ae04522b0bcd089b8f03cd09ebf71ad0",
+      "combat": "1de859b0e6917f7d5b383cff54e7dce3d60b2e4c69a53651085ab25f5e37d6d0"
+    },
+    "sheetSha256": "2ac149fd2a592ac7904d39a362601a830262216981b2c041a5718d8cee07fa15"
+  },
+  "bestiary/barrow_listener": {
+    "sha256": "9fe7dd41047926d1f51a61fe92d75754096c0c928883ac9f31c0e07bee4c4b94",
+    "portrait": "assets/bestiary/forms/cairn-beasts/barrow-listener-v1.png",
+    "portraitSha256": "579a2f938dd74cc6fdc7779ab23ee9daa46db83b55eecad9ded83eb4f8e3b58e",
+    "silhouette": "A single flared ear curls into a deep hollow with thirteen inner rings. A smooth black snout lies beneath it.",
+    "rear": "Three spirals are set into each shoulder and flank. Overlapping shale and coarse fur continue down the curved tail.",
+    "views": {
+      "study": "87d300c0c71512983b890fe90d3a4363a1e8887ed19fc9b1049d6769a7410405",
+      "side": "7b42b6ac99d2f4bff1f5efcefb2a618367c26690bd991e925bdfe3c58fc1e742",
+      "rear": "83f0853a55e971f90d86ef530c888377df55d9341936428aafd9af8e07fa53b4",
+      "combat": "1890656317ac6005bf67cb0fe2ee3f9cee249fbe2f037940cf8b9ea41cbcd124"
+    },
+    "sheetSha256": "00c30bf2b196933825954895f905ec80ea43c758fd068628f4eac038ad259273"
+  },
+  "bestiary/command_leech": {
+    "sha256": "7312e932b5c6ceb4790bb962fcc4f46fb063a73df39449fea8d6a5e582d5f58f",
+    "portrait": "assets/bestiary/forms/march-deserters/command-leech-v1.png",
+    "portraitSha256": "0c54e32f16cb53eda846d053334fa10d2ea6c044dbd0c8b1460acbff9b1ce3cc",
+    "silhouette": "Six spiked clockwork limbs straddle the sealed jaw. A torn dispatch falls from the riveted iron dome above the feeding coil.",
+    "rear": "Two stained rear panels curl out and up, away from the hanging leech. A crossed wax cord holds the remaining orders against the crown.",
+    "views": {
+      "study": "280d0466e55836712c90cbca94e59d68584bb6e30133a7ba4d7749b6331bbb30",
+      "side": "c6a39dfca6c317e7d926b102d7651ed91b315b060616d0ad62007a4c30417967",
+      "rear": "cdf2f535706602ba00aca18d30919bfb30a1de3e9eae35627e1855f65aaa0b4f",
+      "combat": "750c5b5d19af45ca5eeb94dc8f52026a8ab8feb44c34f78909f04561ce743629"
+    },
+    "sheetSha256": "8f6bb7257e76b901d02d67db6b98b08ce3c712a7589ed7a23103082051056fb9"
+  },
+  "bestiary/charm_mite": {
+    "sha256": "165ac1db9f85ee11f76eb82f7166adf5e80b1955f7d407aea0388712afdaa048",
+    "portrait": "assets/bestiary/forms/reed-coven/charm-mite-v2.png",
+    "portraitSha256": "0f966154efa6e7489eb2463519cdcdfe9b22746ea6be569756d4181ab45f8ba1",
+    "silhouette": "Tiny seed carries the weight of a tall reed cage. The three stilt points remain planted as the six charms turn away and the mask comes down.",
+    "rear": "Thin spiral stakes cross under and over the return courses, with split reed ends, offset disks and small reverse engravings.",
+    "views": {
+      "study": "3aba1db52bacf110eaa0d3c0222554970f8c800e367167811e99b191348e029b",
+      "side": "77798f2138c8dd7faf7a9c66cbe053688177149972f64a12c758b1db97f63c26",
+      "rear": "13a9a6acb11164f7a4677e667059c2639115c23867369cbc6a82882668a18c9e",
+      "combat": "ec09b51c0db6ff19250fdd90220d973a0e17b10f22421b83c0e4a8a8aafae1f5"
+    },
+    "sheetSha256": "7db98d65c8cccf47fb6f4908131da96440f1d3a1ac6c20cc923e263cc8cfa84f"
+  },
+  "bestiary/draft_taster": {
+    "sha256": "d666584a0b2e77e5e86de4fda9b802f223fbb5960d5cd9abc40073f771da88bf",
+    "portrait": "assets/bestiary/forms/kilnforged/draft-taster-v1.png",
+    "portraitSha256": "ff1bee02dab5a9365af8e1a847715668632786658d5ecdd0df57fd04f95c936e",
+    "silhouette": "Paired shoes with rolled edges support four pairs of legs. The broad leading pads shift sideways under the vented furnace face.",
+    "rear": "The original copper tongue crosses all three cylindrical furnaces, ending above the crank. Each vent lifts in turn as the charge travels forward.",
+    "views": {
+      "study": "b476f4269b3f62070708ef397e7c55ffee2c0155197097b337ab170f5b1c4ff8",
+      "side": "24bb6f565b3b368fee7c436314cf7ac8c4a9d0120be96c549d1a7cc44b8181e9",
+      "rear": "350cd991ca1eb0beea5bc61c3e5a4c3782e1371a5f9ca2035fcb783ea99da870",
+      "combat": "a066e29846b36545b957fa9f9be5c857ee2aa9fad97d73377c9f11467cbe0d32"
+    },
+    "sheetSha256": "22850abf0a1e79b6e8a6090dcd14db707f66676e2b13e6d2c60fca1cb2f5dada"
+  },
+  "bestiary/crucible_centurion": {
+    "sha256": "9fb49b20cf82e02ad11c7d27d75c8cf16f03445c1f473d9aab61f70340106f54",
+    "portrait": "assets/bestiary/forms/kilnforged/crucible-centurion-v1.png",
+    "portraitSha256": "96b545b35a85f2da7a32c446ac6e7d4dc56b06484198b1c89ebbc55ec0a30441",
+    "silhouette": "A rolled iron mouth over a recessed pool of moving slag and bright refractory seams. The fissured left foreleg sweeps in before stamping on three square toes.",
+    "rear": "Layered staves encircle the furnace. Double chains connect the rim to the four knee posts and another pair swings at each shin.",
+    "views": {
+      "study": "c21b5d2ac517c2f7a138729dab34c949b43d2631dab1a5038fa0211fa0f1b42c",
+      "side": "8da68ba0b570073b0fc269183d3a6322849e07031123cb631f538a2d489e946d",
+      "rear": "79d5a8b0ec9b557252351bfd2e8dca34ece147ee761a65f9e1e6b58a0f9f6581",
+      "combat": "2d76052339f856829a365871dc175e0f7bdf43bda53227ae7795f0ec497dfd79"
+    },
+    "sheetSha256": "8ee5ea87dbc62662b23bbde5ca80d78d14309595471ef61b6c6a63dd72df1ff4"
   }
 }

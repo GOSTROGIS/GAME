@@ -1,5 +1,5 @@
 {
-  "revision": "3d04215d45b408625b4be22631a17ea7601f749d",
+  "revision": "aa9059d931ddf983b577ec493f8931124ab28ba2",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2279,25 +2279,25 @@
       }
     },
     "bestiary/flint_pelt": {
-      "model": "work/actor-drafts/bestiary/flint_pelt/flint-pelt-authored.glb",
-      "sha256": "ae146db2a5453aeabac4242c794402135a0699fc76fc62e07e32b3ca49dc21ee",
-      "bytes": 5055172,
+      "model": "work/actor-drafts/bestiary/flint_pelt/courtyard/model.glb",
+      "sha256": "5736998d89de8769d72127f079820b0d54d46139e577fe9984daef8718c721c3",
+      "bytes": 6031928,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "aa9059d931ddf983b577ec493f8931124ab28ba2",
+        "timestamp": 1797231480
       }
     },
     "bestiary/barrow_listener": {
-      "model": "work/actor-drafts/bestiary/barrow_listener/barrow-listener-authored.glb",
-      "sha256": "530136d813aae42770c72397d9252ca99238dee319542d454fa71a3310301281",
-      "bytes": 5508804,
+      "model": "work/actor-drafts/bestiary/barrow_listener/courtyard/model.glb",
+      "sha256": "9fe7dd41047926d1f51a61fe92d75754096c0c928883ac9f31c0e07bee4c4b94",
+      "bytes": 10383504,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "aa9059d931ddf983b577ec493f8931124ab28ba2",
+        "timestamp": 1797231480
       }
     },
     "bestiary/oathstone_boar": {
@@ -2334,14 +2334,14 @@
       }
     },
     "bestiary/command_leech": {
-      "model": "work/actor-drafts/bestiary/command_leech/command-leech-authored.glb",
-      "sha256": "e38a6df62b527a62176b0a2a44945966ffbcdc1bbd545434ed0911e96a85c762",
-      "bytes": 7218652,
+      "model": "work/actor-drafts/bestiary/command_leech/courtyard/model.glb",
+      "sha256": "7312e932b5c6ceb4790bb962fcc4f46fb063a73df39449fea8d6a5e582d5f58f",
+      "bytes": 5947268,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "aa9059d931ddf983b577ec493f8931124ab28ba2",
+        "timestamp": 1797231480
       }
     },
     "bestiary/armistice_giant": {
@@ -2400,14 +2400,14 @@
       }
     },
     "bestiary/charm_mite": {
-      "model": "work/actor-drafts/bestiary/charm_mite/charm-mite-authored.glb",
-      "sha256": "2eb31407ed8235005c05480ac4ff90077888158f16bb9a140443d15342d735c1",
-      "bytes": 3856792,
+      "model": "work/actor-drafts/bestiary/charm_mite/courtyard/model.glb",
+      "sha256": "165ac1db9f85ee11f76eb82f7166adf5e80b1955f7d407aea0388712afdaa048",
+      "bytes": 2901672,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "aa9059d931ddf983b577ec493f8931124ab28ba2",
+        "timestamp": 1797231480
       }
     },
     "bestiary/wicker_child": {
@@ -2466,25 +2466,25 @@
       }
     },
     "bestiary/draft_taster": {
-      "model": "work/actor-drafts/bestiary/draft_taster/draft-taster-authored.glb",
-      "sha256": "d0303ce6b04e7c567656f0be762bd2f2ac51c2331fd8e61e97e70eb8b4efec53",
-      "bytes": 4029200,
+      "model": "work/actor-drafts/bestiary/draft_taster/courtyard/model.glb",
+      "sha256": "d666584a0b2e77e5e86de4fda9b802f223fbb5960d5cd9abc40073f771da88bf",
+      "bytes": 5942900,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973253,
-        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
+        "commit": "aa9059d931ddf983b577ec493f8931124ab28ba2",
+        "timestamp": 1797231480
       }
     },
     "bestiary/crucible_centurion": {
-      "model": "work/actor-drafts/bestiary/crucible_centurion/crucible-centurion-authored.glb",
-      "sha256": "a4a4c714460e08856ff3b32b0b1a0019e89a0997a990dc01a921356370ee087a",
-      "bytes": 3583504,
+      "model": "work/actor-drafts/bestiary/crucible_centurion/courtyard/model.glb",
+      "sha256": "9fb49b20cf82e02ad11c7d27d75c8cf16f03445c1f473d9aab61f70340106f54",
+      "bytes": 6445716,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973253,
-        "commit": "3a239f582a8f128753897c2f2867600377f9b017"
+        "commit": "aa9059d931ddf983b577ec493f8931124ab28ba2",
+        "timestamp": 1797231480
       }
     },
     "bestiary/prism_larva": {

@@ -3384,6 +3384,56 @@ A sailor caught the sound in a coral fist. When the hand opened again, the harbo
 
 Watch the upper chest light disappear behind the raised fist. Pass the opposite shoulder. Contact falls on frame 59 at 24 fps.
 
+## What the fire left
+
+### Flint-Pelt Prowler
+
+[Strike](animation/flint-pelt.gif) · [Four views](../site/model-catalog/views/bestiary-flint_pelt.webp) · [Face study](flint-pelt-face.jpg)
+
+The prowler left bright chips of flint along the ditch. A patrol followed the sparks until its oil ran out.
+
+Sparks crawl up the spine. Roll sideways as the forepaws lift for the pounce. Contact falls on frame 49 at 24 fps.
+
+### Barrow Listener
+
+[Strike](animation/barrow-listener.gif) · [Four views](../site/model-catalog/views/bestiary-barrow_listener.webp) · [Face study](barrow-listener-face.jpg)
+
+Under the grass a fox heard a boot scrape the lid of the barrow from inside.
+
+The funnel turns toward the nearest sound. Leave the centre of the dust rings. Contact falls on frame 49 at 24 fps.
+
+### Command Leech
+
+[Strike](animation/command-leech.gif) · [Four views](../site/model-catalog/views/bestiary-command_leech.webp) · [Face study](command-leech-face.jpg)
+
+The last command took root under a soldier’s collar and kept marching long after the column broke.
+
+Move clear when the red thread draws tight. Contact falls on frame 43 at 24 fps.
+
+### Charm Mite
+
+[Strike](animation/charm-mite.gif) · [Four views](../site/model-catalog/views/bestiary-charm_mite.webp) · [Face study](charm-mite-face.jpg)
+
+The smallest charm in the basket put out a pair of legs. By morning the basket was empty.
+
+Turn a charm inward before the mask rises. Contact falls on frame 50 at 24 fps.
+
+### Draft Taster
+
+[Strike](animation/draft-taster.gif) · [Four views](../site/model-catalog/views/bestiary-draft_taster.webp) · [Face study](draft-taster-face.jpg)
+
+One cold thread of air ran along the furnace wall. The Taster followed it to a gap under the door.
+
+Three vents lift in sequence. Cross behind the open one before the tongue glows. Contact falls on frame 48 at 24 fps.
+
+### Crucible Centurion
+
+[Strike](animation/crucible-centurion.gif) · [Four views](../site/model-catalog/views/bestiary-crucible_centurion.webp) · [Face study](crucible-centurion-face.jpg)
+
+The Centurion covered the gap with a plate from its own shell. Nobody saw who slipped through first.
+
+The chain slackens at the glowing knee. Leave the mark before the heavy stamp. Contact falls on frame 66 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

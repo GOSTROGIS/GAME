@@ -142,6 +142,17 @@
       "Yield": 50
     }
   },
+  "9fe7dd41047926d1f51a61fe92d75754096c0c928883ac9f31c0e07bee4c4b94": {
+    "key": "bestiary/barrow_listener",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "43de9799cd6c120c7be6f31585879db7e04ad800b2df37f9d66ea70bd0c83cb8": {
     "key": "bestiary/basin_skate",
     "frames": {
@@ -516,6 +527,17 @@
       "Yield": 64
     }
   },
+  "165ac1db9f85ee11f76eb82f7166adf5e80b1955f7d407aea0388712afdaa048": {
+    "key": "bestiary/charm_mite",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f": {
     "key": "bestiary/chimney_kite",
     "frames": {
@@ -648,6 +670,17 @@
       "Yield": 84
     }
   },
+  "7312e932b5c6ceb4790bb962fcc4f46fb063a73df39449fea8d6a5e582d5f58f": {
+    "key": "bestiary/command_leech",
+    "frames": {
+      "Idle": 107,
+      "Move": 44,
+      "Attack": 88,
+      "Hit": 27,
+      "Victory": 94,
+      "Yield": 76
+    }
+  },
   "3f6d06d1fc52200855ef94218f3a68c5b1df9bc448e8edd153c497be1edc398b": {
     "key": "bestiary/communion_walker",
     "frames": {
@@ -723,6 +756,17 @@
       "Hit": 28,
       "Victory": 118,
       "Yield": 88
+    }
+  },
+  "9fb49b20cf82e02ad11c7d27d75c8cf16f03445c1f473d9aab61f70340106f54": {
+    "key": "bestiary/crucible_centurion",
+    "frames": {
+      "Idle": 148,
+      "Move": 54,
+      "Attack": 126,
+      "Hit": 39,
+      "Victory": 128,
+      "Yield": 106
     }
   },
   "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b": {
@@ -822,6 +866,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 52
+    }
+  },
+  "d666584a0b2e77e5e86de4fda9b802f223fbb5960d5cd9abc40073f771da88bf": {
+    "key": "bestiary/draft_taster",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "9419b5d6cacc67041bb3093d4c9be76b41bd5a9759f5e822a3e0e2bd9d49c1df": {
@@ -1031,6 +1086,17 @@
       "Hit": 38,
       "Victory": 126,
       "Yield": 94
+    }
+  },
+  "5736998d89de8769d72127f079820b0d54d46139e577fe9984daef8718c721c3": {
+    "key": "bestiary/flint_pelt",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "6801cc4776b7e7e6eb0f51691599d471dc15b701142794875e86f27fc57d8bd4": {
