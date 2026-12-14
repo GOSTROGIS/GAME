@@ -241,6 +241,17 @@
       "Yield": 30
     }
   },
+  "7f989edc782d65190d3b585c6587c63fa998d7dd7c1c15c57f1284ecb39d7a90": {
+    "key": "bestiary/cantor_in_oak",
+    "frames": {
+      "Idle": 113,
+      "Move": 42,
+      "Attack": 91,
+      "Hit": 25,
+      "Victory": 118,
+      "Yield": 92
+    }
+  },
   "fbe1ae72c333323988d6e0577d79ff8f2fb87e6a46b14004581a001e1222c7a9": {
     "key": "bestiary/captain_ninth_blank",
     "frames": {
@@ -1462,6 +1473,17 @@
       "Yield": 83
     }
   },
+  "d887dcc6a82531b534597390e3ba4c9ba4a8d1b4d3eb2ee9d5cf338a34003ce0": {
+    "key": "bestiary/rain_gable",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436": {
     "key": "bestiary/rattle_husk",
     "frames": {
@@ -1547,6 +1569,28 @@
       "Attack": 100,
       "Hit": 30,
       "Victory": 118,
+      "Yield": 88
+    }
+  },
+  "a9abe16f57c4f0b68d493b7611f8d72b0cd29d82d3158a7588833fddb636abf8": {
+    "key": "bestiary/reliquary_beetle",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 114,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
+    }
+  },
+  "725f57db9a66a75e635da3274ccc0285c49a7ec268be6b3c2117b488cd9aeb80": {
+    "key": "bestiary/ridgecock",
+    "frames": {
+      "Idle": 112,
+      "Move": 48,
+      "Attack": 92,
+      "Hit": 34,
+      "Victory": 116,
       "Yield": 88
     }
   },
@@ -1913,6 +1957,17 @@
       "Yield": 54
     }
   },
+  "7dbf33a048e65ff0eedda6a9de63f396fc5db6ea6c12f448f6fbe5e26ebc841b": {
+    "key": "bestiary/snuffcap",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "b1905bdebf6117252a633f22602aabe4432bb2913367567b94b299f407b1bf3e": {
     "key": "bestiary/sootpot_brute",
     "frames": {
@@ -1999,6 +2054,17 @@
       "Hit": 14,
       "Victory": 46,
       "Yield": 36
+    }
+  },
+  "381f735fe266b60be6ad804b7f64e5b54282ed1a281ac53097db80d6f670ba1e": {
+    "key": "bestiary/tallow_kid",
+    "frames": {
+      "Idle": 132,
+      "Move": 32,
+      "Attack": 86,
+      "Hit": 27,
+      "Victory": 103,
+      "Yield": 83
     }
   },
   "76d45946ed7ea0b3ea2ce7d4ab83184cac9961257c4fcb5d5145f60763e1d7e8": {

@@ -336,6 +336,21 @@ test('the six inland couriers retain their field anatomy, native habitat and dis
   assert.deepEqual(caravan.map(id=>battleStats(id).anatomy.form),['boar','beetle','golem','hare','eel','hound']);
 });
 
+test('the roof birds can shoot while the oak choir can sing',()=>{
+  const forms=['tallow_kid','rain_gable','ridgecock','cantor_in_oak','snuffcap','reliquary_beetle'];
+  for(const id of forms){
+    const family=frontier.find(f=>f.forms.some(a=>a.id===id));
+    const entry=family?.forms.find(a=>a.id===id)??order.beasts.find(a=>a.id===id);
+    assert.equal(legacyProfiles[id].name,entry.name);
+    assert.equal(legacyProfiles[id].region,family?.region??legacyProfiles[entry.keeper].region);
+    assert(hasBeastVariants('bestiary/'+id));
+    assert.deepEqual(disciplines(id),id==='cantor_in_oak'?['melee','magic']:
+      ['rain_gable','ridgecock'].includes(id)?['melee','ranged']:['melee']);
+  }
+  assert.deepEqual(forms.map(id=>battleStats(id).anatomy.form),['ram','bird','bird','choirMantis','badger','beetle']);
+  assert.deepEqual(disciplines('pollen_skater'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

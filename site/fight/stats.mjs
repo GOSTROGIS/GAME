@@ -15,7 +15,7 @@ const fieldForms = {
   stag:'lanternhind gantry_elk writ_stag glasswood_hart splinter_doe cathedral_stag',
   ram:'tallow_kid chimney_ram', cairnRam:'warm_cairn_ram',
   spider:'gutter_shuttle spoutback widow_in_the_glass',
-  bird:'noon_shrike gallows_peacock notchbill ridgecock tick_wren plaster_finch shade_kite reflection_finch ribcage_screecher tooth_rook',
+  bird:'noon_shrike gallows_peacock notchbill rain_gable ridgecock tick_wren plaster_finch shade_kite reflection_finch ribcage_screecher tooth_rook',
   heron:'folio_heron candlewake_crane',
   marten:'dripping_marten',
   pike:'ferry_pike',
@@ -30,7 +30,9 @@ const fieldForms = {
   golem:'pikeflower crucible_pear ladle_bough antlered_cairn',
   hare:'bootlace_leveret satchel_jack mist_hare',
   ray:'castfin plummet_ray', toad:'weir_mother counterpoise_frog',
-  mantis:'pollen_skater cantor_in_oak gloam_cricket', tortoise:'anther_barge vellum_tortoise pail_newt rain_gable',
+  mantis:'pollen_skater gloam_cricket', tortoise:'anther_barge vellum_tortoise pail_newt',
+  // The carved faces on the Cantor's wings sustain a second voice.
+  choirMantis:'cantor_in_oak',
   eel:'seam_eel vowel_eel knotjaw hymn_eel', lizard:'mortar_lung shuttleback',
   moth:'quench_dancer vitrifier razorwing_moth urn_moth',
   snail:'rasp_snail grainshell keelseed compass_slug', nautilus:'escapement_nautilus',
@@ -144,7 +146,7 @@ rate('rat hare',-3,0,5,-4);
 rate('bird crow bat',-3,0,4,-2);
 rate('heron crane',-1,0,3,1);
 rate('wasp moth',-4,0,4,-3);
-rate('spider mantis',-2,1,3,0);
+rate('spider mantis choirMantis',-2,1,3,0);
 rate('leech lamprey worm',-2,0,-1,-1);
 rate('snake adder eel pike',-2,0,3,2);
 // Thin glass rings protect the seven shadows, but their weight slows the crawl.

@@ -1,5 +1,5 @@
 {
-  "revision": "0a55c1e8eae22edb97464305cd6213b031db40c4",
+  "revision": "e260e75a329cb1a572f054933a29efcb9e5cf3cd",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -3346,14 +3346,14 @@
       }
     },
     "bestiary/tallow_kid": {
-      "model": "work/actor-drafts/bestiary/tallow_kid/tallow-kid-authored.glb",
-      "sha256": "8119a1eb0c2a18cd4b10cf2d1a18ccd2792326295fe6f01f7ec49da7cdf7734a",
-      "bytes": 3864252,
+      "model": "work/actor-drafts/bestiary/tallow_kid/courtyard/model.glb",
+      "sha256": "381f735fe266b60be6ad804b7f64e5b54282ed1a281ac53097db80d6f670ba1e",
+      "bytes": 10347112,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796976936,
-        "commit": "03b110ee44bd43bea59c234173cae406601609ab"
+        "commit": "e260e75a329cb1a572f054933a29efcb9e5cf3cd",
+        "timestamp": 1797216872
       }
     },
     "bestiary/lanternhind": {
@@ -3610,25 +3610,25 @@
       }
     },
     "bestiary/rain_gable": {
-      "model": "work/actor-drafts/bestiary/rain_gable/rain-gable-authored.glb",
-      "sha256": "5cd3a91bee9ce5bb9cad531c2a280da7cdd501ef0cbe632a8f85d4548034d626",
-      "bytes": 7531240,
+      "model": "work/actor-drafts/bestiary/rain_gable/courtyard/model.glb",
+      "sha256": "d887dcc6a82531b534597390e3ba4c9ba4a8d1b4d3eb2ee9d5cf338a34003ce0",
+      "bytes": 9356844,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978331,
-        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+        "commit": "e260e75a329cb1a572f054933a29efcb9e5cf3cd",
+        "timestamp": 1797216872
       }
     },
     "bestiary/ridgecock": {
-      "model": "work/actor-drafts/bestiary/ridgecock/ridgecock-authored.glb",
-      "sha256": "b2776102651ea5b96fd399044fd2f79654e9c38e5ee8d1e5780e7d6b89fa0b9b",
-      "bytes": 4941532,
+      "model": "work/actor-drafts/bestiary/ridgecock/courtyard/model.glb",
+      "sha256": "725f57db9a66a75e635da3274ccc0285c49a7ec268be6b3c2117b488cd9aeb80",
+      "bytes": 5443736,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796979259,
-        "commit": "53b76079f37c094d4de53d7ff35715b0d295a1f4"
+        "commit": "e260e75a329cb1a572f054933a29efcb9e5cf3cd",
+        "timestamp": 1797216872
       }
     },
     "bestiary/graft_fox": {
@@ -3665,14 +3665,14 @@
       }
     },
     "bestiary/cantor_in_oak": {
-      "model": "work/actor-drafts/bestiary/cantor_in_oak/cantor-in-oak-authored.glb",
-      "sha256": "821d242315b9d8dd69230749a2c98fbd8903b4ba268fbfbf4f3ed17135fb6bc8",
-      "bytes": 2997292,
+      "model": "work/actor-drafts/bestiary/cantor_in_oak/courtyard/model.glb",
+      "sha256": "7f989edc782d65190d3b585c6587c63fa998d7dd7c1c15c57f1284ecb39d7a90",
+      "bytes": 10382596,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978331,
-        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+        "commit": "e260e75a329cb1a572f054933a29efcb9e5cf3cd",
+        "timestamp": 1797216872
       }
     },
     "bestiary/grainshell": {
@@ -3698,14 +3698,14 @@
       }
     },
     "bestiary/snuffcap": {
-      "model": "work/actor-drafts/bestiary/snuffcap/snuffcap-authored.glb",
-      "sha256": "4024fbd761c6ad84ab0c2a783b49ababa23abf871dc9fe1ec97b0a72048dce0d",
-      "bytes": 3032956,
+      "model": "work/actor-drafts/bestiary/snuffcap/courtyard/model.glb",
+      "sha256": "7dbf33a048e65ff0eedda6a9de63f396fc5db6ea6c12f448f6fbe5e26ebc841b",
+      "bytes": 6481884,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796978331,
-        "commit": "0e8c05b3d90fa0c0db66342c1dad1550651805a6"
+        "commit": "e260e75a329cb1a572f054933a29efcb9e5cf3cd",
+        "timestamp": 1797216872
       }
     },
     "bestiary/candlewake_crane": {
@@ -4204,14 +4204,14 @@
       }
     },
     "bestiary/reliquary_beetle": {
-      "model": "work/actor-drafts/bestiary/reliquary_beetle/reliquary-beetle.glb",
-      "sha256": "9542716e6b9814c948d38b71ad5f77f86310879fc45e70f15d74bff0c7e715e9",
-      "bytes": 2029796,
+      "model": "work/actor-drafts/bestiary/reliquary_beetle/courtyard/model.glb",
+      "sha256": "a9abe16f57c4f0b68d493b7611f8d72b0cd29d82d3158a7588833fddb636abf8",
+      "bytes": 5946996,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1797001478,
-        "commit": "a571d10618a7e18e09e7d1413bec9dd183037ee8"
+        "commit": "e260e75a329cb1a572f054933a29efcb9e5cf3cd",
+        "timestamp": 1797216872
       }
     },
     "bestiary/mercy_heron": {

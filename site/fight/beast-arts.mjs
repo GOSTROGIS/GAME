@@ -8,7 +8,7 @@ import { disciplines } from './disciplines.mjs';
 const fliers=new Set(['bird','crow','heron','crane','moth','cicada','wasp','bat','ray']);
 const horns=new Set(['stag','ram','ibex','bellwether','cairnRam','ironroot','bison','boar']);
 const coils=new Set(['eel','prism','snake','adder','worm','lamprey','leech','centipede']);
-const claws=new Set(['crab','mantis','scorpion','spider']);
+const claws=new Set(['crab','mantis','choirMantis','scorpion','spider']);
 const casters=new Set(['wraith','hexapod','font','reeds','rope','bastion','relic','golem','paired']);
 // Measured on low-slung skins. The jamb lizard’s tail alone spans
 // several body heights, so even a small turn at its base travels far.
@@ -37,7 +37,8 @@ function bind(model,yaw,form,id){
     const pos=bone.getWorldPosition(new Vector3()).applyQuaternion(facing.clone().invert());
     let side=Math.sign(pos.x)||1;
     let part,band;
-    if(n==='head')part='head';
+    if(id==='snuffcap'&&n==='head')part='muzzle';
+    else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
     else if(/^(ear|fang|mandible|jaw|gill|hook)-?1$/.test(n))part='flap';
@@ -52,6 +53,9 @@ function bind(model,yaw,form,id){
     }
     else if((id==='coral_reeve'||id==='warehouse_one_body')&&n==='lamp')part='focus';
     else if(id==='moonless_netling'&&n==='net3')part='web';
+    else if(id==='cantor_in_oak'&&/^wing-?1$/.test(n))part='choir';
+    else if(id==='reliquary_beetle'&&/^wing-?1$/.test(n))part='hinge';
+    else if(id==='snuffcap'&&n==='bell')part='snuffer';
     else if(id==='knotjaw'&&/^head-?1$/.test(n)){
       part='lateral';
       side=n.endsWith('-1')?-1:1;
@@ -156,6 +160,7 @@ function motion(name,body,t,{part,side:s,band}){
     if(name==='Dart'){pitch-=hit*26;bite*=.6;}
   }
   switch(part){
+    case 'muzzle':return [Math.max(-5,Math.min(5,pitch)),turn*.4,0];
     case 'head':return [pitch,turn,turn*.24];
     case 'neck':return [pitch*.48,turn*.5,0];
     case 'jaw':return [bite,0,0];
@@ -195,6 +200,9 @@ function motion(name,body,t,{part,side:s,band}){
       if(name==='Guard')return [0,-s*(6+breath*2),0];
       return [0,s*(14*hit-5*wind-3*echo),0];
     }
+    case 'choir':return [0,0,name==='Sigil'?s*8*hit:0];
+    case 'hinge':return [0,0,name==='Guard'?s*5*breath:0];
+    case 'snuffer':return [0,0,name==='Guard'?4*breath:0];
     case 'lateral':return [0,name==='Sigil'?s*8*hit:0,0];
     case 'pin':return [0,0,name==='Guard'?2*breath:0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];

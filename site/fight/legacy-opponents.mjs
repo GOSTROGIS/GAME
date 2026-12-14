@@ -1208,6 +1208,36 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  tallow_kid:{
+    group:'bestiary',name:'Tallow Kid',region:'Hearthmere',
+    move:[48,2.246,0,1.820,'Smoke draws inward from both wicks. Circle the trailing hoof before the flare.',{radius:.499,engage:1.747,centers:[[-.029,1.747]]}],
+    recovery:1.291
+  },
+  rain_gable:{
+    group:'bestiary',name:'Rain Gable',region:'Hearthmere',
+    move:[50,1.41,0,1.721,'Step under the dry eave when the other side starts to drip.',.554],
+    recovery:1.16
+  },
+  ridgecock:{
+    group:'bestiary',name:'Ridgecock',region:'Hearthmere',
+    move:[46,1.72,0,1.832,'The tail arrow settles. Step against its bearing before the comb sparks.',.84],
+    recovery:.92
+  },
+  cantor_in_oak:{
+    group:'bestiary',name:'Cantor in Oak',region:'Hollow Abbey',
+    move:[48,3.05,0,2.318,'Watch the choir wings rise. Slip past the low arm as the other hook falls.',.62],
+    recovery:1.07
+  },
+  snuffcap:{
+    group:'bestiary',name:'Snuffcap',region:'Hollow Abbey',
+    move:[49,1.899,0,.991,'Watch which side of the rim lifts. Dodge toward the low edge.',.67],
+    recovery:1.15
+  },
+  reliquary_beetle:{
+    group:'bestiary',name:'Reliquary Beetle',region:'Hollow Abbey',
+    move:[51,1.953,0,1.674,'When the pearl case closes, sidestep the opening jaws.',.234],
+    recovery:1.18
+  },
   sleet_tusker:{
     group:'bestiary',name:'Sleet Tusker',region:'Graven March',
     grazes:[[32,.369]],

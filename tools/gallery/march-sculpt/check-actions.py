@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "reliquary_beetle": (116, 48, 114, 28, 118, 88),
+    "snuffcap": (132, 54, 97, 28, 114, 91),
+    "cantor_in_oak": (113, 42, 91, 25, 118, 92),
+    "ridgecock": (112, 48, 92, 34, 116, 88),
+    "rain_gable": (116, 48, 94, 26, 112, 76),
+    "tallow_kid": (132, 32, 86, 27, 103, 83),
     "recess_hound": (132, 54, 97, 28, 114, 91),
     "knotjaw": (119, 44, 94, 28, 106, 87),
     "satchel_jack": (116, 48, 94, 26, 112, 76),
@@ -545,6 +551,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "reliquary_beetle",
+    "snuffcap",
+    "cantor_in_oak",
+    "ridgecock",
+    "rain_gable",
+    "tallow_kid",
     "recess_hound",
     "knotjaw",
     "satchel_jack",
@@ -1793,6 +1805,176 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "reliquary_beetle":
+
+        def nacre(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for s in [-1, 1]:
+            rel = np.linalg.inv(nacre(f"Mandible.{s}")) @ nacre(f"Hook.{s}")
+            assert np.ptp(rel, axis=0).max() < 0.0001
+            assert np.ptp(nacre(f"Wing.{s}"), axis=0).max() > 0.033
+            for i in range(3):
+                foot = nacre(f"Claw.{i}.{s}")
+                if name == "Move":
+                    assert np.ptp(foot[:, 2, 3]) > 0.154
+                else:
+                    assert np.ptp(foot, axis=0).max() < 0.0001
+        if name == "Attack":
+            hooks = nacre("Hook.1")[:, :3, 3] - nacre("Hook.-1")[:, :3, 3]
+            assert hooks[:, 0].min() > 0.009
+            assert hooks[36, 0] > 0.596 and 0.012 < hooks[51, 0] < 0.058
+            assert (
+                np.linalg.norm(nacre("Hook.1")[51, :3, 3] - [0.035, -1.952, 0.294])
+                < 0.001
+            )
+
+    if actor == "snuffcap":
+        assert {
+            "Jaw",
+            "Nose",
+            "Bell",
+            "Ribbon",
+            "Fringe",
+            "Tail",
+            "Tail.1",
+            "Tail.2",
+            "Tail.3",
+            *(f"Claw.{s}.{i}" for s in (-1, 1) for i in range(4)),
+        } <= moving
+
+        def snuff_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for e in (-1, 1):
+            for s in (-1, 1):
+                foot = snuff_track(f"Paw.{e}.{s}")
+                if name == "Move":
+                    assert (
+                        np.ptp(foot[:, 2, 3]) > 0.072 and np.ptp(foot[:, 1, 3]) > 0.18
+                    )
+                if name == "Attack":
+                    assert (
+                        np.ptp(foot[:, 2, 3]) > 0.069 and np.ptp(foot[:, 1, 3]) > 1.16
+                    )
+        for base, child in [("Bell", "Ribbon"), ("Ribbon", "Fringe"), ("Head", "Bell")]:
+            knot = np.linalg.inv(snuff_track(base)) @ snuff_track(child)
+            assert np.ptp(knot[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            assert snuff_track("Root")[:, 1, 3].argmin() == 49
+            assert abs(knot[21] - knot[0]).max() > 0.31
+
+    if actor == "cantor_in_oak":
+
+        def choir_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Wing.1",
+            "Wing.-1",
+            "Antenna.-1",
+            "Antenna.1",
+            "Abdomen",
+            "Head",
+        } <= moving
+        for s in (-1, 1):
+            for parent, child in [
+                (f"Forearm.{s}", f"Hook.{s}"),
+                (f"Wing.{s}", f"Choir.{s}"),
+                ("Head", f"Antenna.{s}"),
+            ]:
+                local = np.linalg.inv(choir_track(parent)) @ choir_track(child)
+                assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        for i in range(4):
+            if name != "Move":
+                assert np.ptp(choir_track(f"Foot.{i}")[:, :3, 3], axis=0).max() < 0.0001
+        if name == "Attack":
+            hook = choir_track("Hook.1")
+            reach = hook[:, :3, 3] + hook[:, :3, 1] * 1.255
+            assert (
+                reach[:, 1].argmin() == 48
+                and reach[48, 1] < -2.597
+                and abs(reach[48, 0]) < 0.07
+            )
+    if actor == "ridgecock":
+
+        def rooster(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ("Head", "Jaw", "Comb", "Tail", "Vane", "Wing.1", "Wing.-1"):
+            assert n in moving, n
+            local = np.linalg.inv(rooster(rig.data.bones[n].parent.name)) @ rooster(n)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+        for s in (-1, 1):
+            foot = rooster(f"Leg.{s}.Foot")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.091
+            else:
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Attack":
+            thrust = rooster("Jaw")[:, 1, 3]
+            print("Beak", thrust.argmin(), thrust.min())
+            assert thrust.argmin() == 46 and thrust[46] < -0.932
+            for side in (-1, 1):
+                arc = np.linalg.inv(rooster("Comb")) @ rooster(f"Arc.{side}")
+                assert abs(arc[34, 0, 3] - arc[24, 0, 3]) > 0.009
+            vane = np.linalg.inv(rooster("Tail")) @ rooster("Vane")
+            assert abs(vane[24:47] - vane[24]).max() < 0.06
+    if actor == "rain_gable":
+
+        def rain_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Wing.1", "Hand.-1", "Jaw", "Neck", "Head", "Ridge", "Tail"} <= moving
+        for s in [-1, 1]:
+            claw = rain_track(f"Foot.{s}")[:, :3, 3]
+            assert abs(claw[:, 2].min() - 0.078) < 0.0001
+            if name == "Move":
+                assert abs(np.ptp(claw[:, 1]) - 0.308) < 0.001
+                assert abs(np.ptp(claw[:, 2]) - 0.119) < 0.001
+            else:
+                assert np.ptp(claw, axis=0).max() < 0.0001
+            for j in range(9):
+                drop = rain_track(f"Rain.{s}.{j}")
+                local = np.linalg.inv(rain_track("Ridge")) @ drop
+                if s < 0 or name != "Attack":
+                    assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+                elif j == 0:
+                    assert np.linalg.norm(drop[50, :3, 3] - [0, -1.407, 0.311]) < 0.0001
+                else:
+                    assert np.ptp(local[:, :3, 3], axis=0).max() > 0.391
+
+    if actor == "tallow_kid":
+
+        def wick(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        steps = [wick(f"{end}.{s}.Hoof") for s in (-1, 1) for end in ("Fore", "Hind")]
+        assert (
+            np.array([abs(foot[:, 2, 3] - 0.114) < 0.0001 for foot in steps])
+            .sum(axis=0)
+            .min()
+            >= 2
+        )
+        if name == "Move":
+            for foot in steps:
+                assert np.ptp(foot[:, 1, 3]) > 0.395 and np.ptp(foot[:, 2, 3]) > 0.106
+        if name == "Attack":
+            for foot in steps:
+                assert np.ptp(foot[47:58, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(wick("Hind.1.Hoof")[:29, 2, 3]) > 0.109
+            fork = np.linalg.inv(wick("Fork"))
+            for s in [-1, 1]:
+                flame = fork @ wick(f"Flare.{s}")
+                smoke = fork @ wick(f"Smoke.{s}")
+                assert np.ptp(flame[:, :3, 3], axis=0).max() > 0.047
+                assert np.ptp(smoke[:, :3, 3], axis=0).max() > 0.135
+                assert np.allclose(
+                    wick(f"Flare.{s}")[48, :3, 3],
+                    [-0.176, -1.704, 1.099] if s < 0 else [0.118, -1.79, 1.18],
+                    atol=0.001,
+                )
+
     if actor == "recess_hound":
         assert {
             "Jaw",

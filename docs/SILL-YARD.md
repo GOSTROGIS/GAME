@@ -1942,6 +1942,56 @@ The dial in the chest of the hound clicked back an hour. For the first time sinc
 
 The pointer passes the empty mark. Cross behind the blank tooth before the whistle blows. Contact falls on frame 49 at 24 fps.
 
+## The chipped crown
+
+### Tallow Kid
+
+[Strike](animation/tallow-kid.gif) · [Four views](../site/model-catalog/views/bestiary-tallow_kid.webp) · [Face study](tallow-kid-face.jpg)
+
+The parcel had teeth marks in it. A kid followed the lamplighter home and ate the pith of every rushlight he set out. Its forked horn still burned when rain came through the roof.
+
+Smoke draws inward from both wicks. Circle the trailing hoof before the flare. Contact falls on frame 48 at 24 fps.
+
+### Rain Gable
+
+[Strike](animation/rain-gable.gif) · [Four views](../site/model-catalog/views/bestiary-rain_gable.webp) · [Face study](rain-gable-face.jpg)
+
+The roof was walking away. A fledgling had grown up under the missing slates, gathering each drop of rain along the eaves of its back. The lamplighter held out a bowl.
+
+Step under the dry eave when the other side starts to drip. Contact falls on frame 50 at 24 fps.
+
+### Ridgecock
+
+[Strike](animation/ridgecock.gif) · [Four views](../site/model-catalog/views/bestiary-ridgecock.webp) · [Face study](ridgecock-face.jpg)
+
+Lightning struck the copper vane before he could fill it. The vane climbed down and shook its wings over the bowl. The ring of copper on china reached the choir stalls at the Abbey.
+
+The tail arrow settles. Step against its bearing before the comb sparks. Contact falls on frame 46 at 24 fps.
+
+### Cantor in Oak
+
+[Strike](animation/cantor-in-oak.gif) · [Four views](../site/model-catalog/views/bestiary-cantor_in_oak.webp) · [Face study](cantor-in-oak-face.jpg)
+
+A chisel arm rose on the first note. At the second, a tiny face in the canopy opened its mouth. By the third the whole stall was singing the names of the patients no one had come to collect.
+
+Watch the choir wings rise. Slip past the low arm as the other hook falls. Contact falls on frame 48 at 24 fps.
+
+### Snuffcap
+
+[Strike](animation/snuffcap.gif) · [Four views](../site/model-catalog/views/bestiary-snuffcap.webp) · [Face study](snuffcap-face.jpg)
+
+The mole knew those names by scent. It felt its way down the aisle beneath a battered snuffer and stopped at the gap between two stones. A tooth shone at the bottom.
+
+Watch which side of the rim lifts. Dodge toward the low edge. Contact falls on frame 49 at 24 fps.
+
+### Reliquary Beetle
+
+[Strike](animation/reliquary-beetle.gif) · [Four views](../site/model-catalog/views/bestiary-reliquary_beetle.webp) · [Face study](reliquary-beetle-face.jpg)
+
+Ada Quill recognized the chip in the crown. She had drawn it on the admission slip herself. The beetle closed its shell around the tooth before she could count the years since that patient had gone home.
+
+When the pearl case closes, sidestep the opening jaws. Contact falls on frame 51 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

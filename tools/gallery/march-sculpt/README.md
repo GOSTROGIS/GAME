@@ -1500,3 +1500,14 @@ Test six creature coats and the moving attack cues with `check-beast-variants.mj
 * [Satchel Jack](../../../docs/animation/satchel-jack.gif) · `satcheljack.py` · Contact falls on frame 50 at 24 fps.
 * [Knotjaw](../../../docs/animation/knotjaw.gif) · `knotjaw.py` · Contact falls on frame 47 at 24 fps.
 * [Recess Hound](../../../docs/animation/recess-hound.gif) · `recesshound.py` · Contact falls on frame 49 at 24 fps.
+
+### The chipped crown
+
+Run `check-beast-variants.mjs` on the five frontier creatures and the Order beetle. Verify each native coat and the separate brass, stone and pearl finishes.
+
+* [Tallow Kid](../../../docs/animation/tallow-kid.gif) · `tallowkid.py` · Contact falls on frame 48 at 24 fps.
+* [Rain Gable](../../../docs/animation/rain-gable.gif) · `raingable.py` · Contact falls on frame 50 at 24 fps.
+* [Ridgecock](../../../docs/animation/ridgecock.gif) · `ridgecock.py` · Contact falls on frame 46 at 24 fps.
+* [Cantor in Oak](../../../docs/animation/cantor-in-oak.gif) · `cantorinoak.py` · Contact falls on frame 48 at 24 fps.
+* [Snuffcap](../../../docs/animation/snuffcap.gif) · `snuffcap.py` · Contact falls on frame 49 at 24 fps.
+* [Reliquary Beetle](../../../docs/animation/reliquary-beetle.gif) · `reliquary_beetle.py` · Contact falls on frame 51 at 24 fps.

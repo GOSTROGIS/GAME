@@ -4184,5 +4184,89 @@
       "combat": "c8212d6fa967f4761988a274b6a9c09a371c2b62bb207eab39491caf138abf09"
     },
     "sheetSha256": "0023fe04d4cd884a8081b706521e05e246487cee12cb5c46c5fbd87edacdd1c2"
+  },
+  "bestiary/tallow_kid": {
+    "sha256": "381f735fe266b60be6ad804b7f64e5b54282ed1a281ac53097db80d6f670ba1e",
+    "portrait": "assets/bestiary/forms/rushlight_browsers/tallow-kid-v1.png",
+    "portraitSha256": "149bee72a964d792713cf0e0d165be39b17371943bca6c27283341372c3bd7a5",
+    "silhouette": "A single braided fork drips onto the forehead above two soft folded ears. A mouthful of rush pith swings as both wicks draw smoke inward, flare and lunge.",
+    "rear": "A raised brush and arched locks of soot-black fleece meet a heavy shoulder. Two pairs of narrow hocks widen into individual flared cloven hooves.",
+    "views": {
+      "study": "9688786a78a1e0ebae9471fcf243b768c745c961a225007783c2967e37cbf109",
+      "side": "4c5ef9608ad521670f71f49a40cd9e13f70e820857420d17acd11e4fc1dcc745",
+      "rear": "ea923b92f54390795a9d96e29c14cc612e26ace5c4243e861d843925ce7d0f9f",
+      "combat": "fcedf357054bd2c696a12bc25385691ee49a2c8a54e32bd42d80f382a865809b"
+    },
+    "sheetSha256": "a5f616e93fc66ca9a013565a496055701b217afc04d34bacc3aa83136686312d"
+  },
+  "bestiary/rain_gable": {
+    "sha256": "d887dcc6a82531b534597390e3ba4c9ba4a8d1b4d3eb2ee9d5cf338a34003ce0",
+    "portrait": "assets/bestiary/forms/roof_weather/rain-gable-v1.png",
+    "portraitSha256": "024a22d214c75250ed30e03ed844900f7352064127ca14698636a80485b2b3fa",
+    "silhouette": "Two amber eyes shine below a carved gable. The slate shell carries six courses on each side. Nine beads of water leave the raised edge one after another while the opposite edge stays still.",
+    "rear": "The finials mark either end of a separate ridge beam. Clumps of moss and ochre pick out the weathered shingles, with a fan of barred feathers and a pair of clawed feet below.",
+    "views": {
+      "study": "dd0907b8ed77e8cbc2ca732327aa2bc509868c5fe2dddf231cabd0286cff01b6",
+      "side": "9255f604ede2e35927f7fe3925d00906c5d30b867631a84a90c36d443116aa0a",
+      "rear": "24bf0d00ce0e5931d021b93291b622a343f283aa21459876dd8a8dc88b7c9877",
+      "combat": "33f5d0283fc8ed9e8bc5236508f144d4a4cc6356d158b24d902c9caf0625fa74"
+    },
+    "sheetSha256": "a1adb2ef704f8e28854e083cd8ddb869196e8569580e45dd9cfe1d7e9bd88111"
+  },
+  "bestiary/ridgecock": {
+    "sha256": "725f57db9a66a75e635da3274ccc0285c49a7ec268be6b3c2117b488cd9aeb80",
+    "portrait": "assets/bestiary/forms/roof_weather/ridgecock-v1.png",
+    "portraitSha256": "41e26cbc4771a4c56f04e2d84accffedb4f92c8999301a928f7932cf4bf56d10",
+    "silhouette": "An open curved beak and hot cracks along the comb above individually edged breast scales. The weather vane settles before the peck.",
+    "rear": "Tiered copper crescents and weathered flight feathers step down over two separate wings. Four claws spread beneath each folded hock.",
+    "views": {
+      "study": "0d4c9ceabdfaaa34c0b52fdcc879aa87ad1f6585a6c60aa825cad77e8b65a02a",
+      "side": "afa3c0aa4c83c01689c3229927151609d561ff8300ff50295a674934608c5b89",
+      "rear": "3f77284700e8eb4945c2955e8542929e8c0bb906c0f1fb4a39590ed18806ef5b",
+      "combat": "c9e04c5140cc4a5d425c00ddfd8c49a53ca9e9835b1a18b3a87c9033dadb7cc0"
+    },
+    "sheetSha256": "0a29a6d0ac92854d3b9417838ebeaece11132b6809cea15b737a1afa99ba4c6d"
+  },
+  "bestiary/cantor_in_oak": {
+    "sha256": "7f989edc782d65190d3b585c6587c63fa998d7dd7c1c15c57f1284ecb39d7a90",
+    "portrait": "assets/bestiary/forms/choirstall_carvers/cantor-in-oak-v1.png",
+    "portraitSha256": "5ef0406f1dd8f83d2f348cd2201b59ef97a461eaadfc9035fc429a71cd1fb7d6",
+    "silhouette": "A hooked face and forked crown hang between two gothic choirs. Twelve unfinished singers fill each wing. The two carved forearms turn their broad edges together above the four splayed feet.",
+    "rear": "Oak leaves overlap down the bowed back. Separate vaulted arches hold the rows of pale faces. Gold flowers wind down two torn strips of brocade.",
+    "views": {
+      "study": "b90ebdb402e074a53c8d6d2633bf70bba7e38780ab926660bf9c148fec937422",
+      "side": "4ded6880595455afdc1d620a49bc127fa0aeb28b464f80ac36b6f624e54a88df",
+      "rear": "424b96b235ee2830d1e74457142b19b77fb9d8b117e567764076da7629b51a36",
+      "combat": "dd996d9ee226d3640d785132880e5c6831524fa6d1c559f56d271a7ed7e88eb9"
+    },
+    "sheetSha256": "ab92dec8156780250bb2ddf229f9c789df0753462d5fb7f85823ed2f89636d65"
+  },
+  "bestiary/snuffcap": {
+    "sha256": "7dbf33a048e65ff0eedda6a9de63f396fc5db6ea6c12f448f6fbe5e26ebc841b",
+    "portrait": "assets/bestiary/forms/votive_snuffers/snuffcap-v1.png",
+    "portraitSha256": "08338077bcf45ff7d914ea6065d401a1ba05e31ffa9bdfa1e4a0863047c5325f",
+    "silhouette": "A small blind mole carries a dented copper snuffer. A pink muzzle twitches beneath six pierced foils. Fine whiskers reach past the bell, and the articulated digging claws curl as each broad paw lifts.",
+    "rear": "Hammer marks and green tarnish follow the raised rim to a curved handle. A split red ribbon trails from its ring. Beneath the ragged knot, a furred rump narrows to a pink segmented tail.",
+    "views": {
+      "study": "fed19918cc9b13deaef7ec27db5ac04e573eee45a20b6a939f0461efdeab51d1",
+      "side": "96ef224b6ff1965ac38879b5f346a7e16f48f00a06344635277f345664b51f09",
+      "rear": "2f30f126af92a09ee264ef4699096e288aae49b99d38e87d819c6efa50d33b9e",
+      "combat": "361f57ceec7c60e4974997c349e0119503dbb31a66f422bcecc839a83bbdd7f3"
+    },
+    "sheetSha256": "99004454698debfe7b249f2ff640919e0768f9b018c36c3489f22bb4c141b7b7"
+  },
+  "bestiary/reliquary_beetle": {
+    "sha256": "a9abe16f57c4f0b68d493b7611f8d72b0cd29d82d3158a7588833fddb636abf8",
+    "portrait": "site/infirmary/procession/reliquary_beetle.webp",
+    "portraitSha256": "f612e4f2e8f5255750dfce8d08003c10ea572a1de547822379c32fafe78bb032",
+    "silhouette": "The chipped tooth rises above a web of looped fibers between the two translucent valves. Six gold-bound legs support the shell behind a pair of curved, toothed mandibles.",
+    "rear": "Each half of the case has a pointed rear finial, gold wire ribs and pearl settings. A gap at the center reveals the nest and the roots below its broken crown.",
+    "views": {
+      "study": "4f1588394cd91963dd08e9d4e65c08465589c17eafd9a5b929f2fc5554d9ee68",
+      "side": "8341b43005c30c6234bba68e7c03b2c5caf394a38699f30e13b8bc07268c5f73",
+      "rear": "9b9a5407d91dac6d02247a2dad3ca1938584a747fbe16a8dc21355543618f13f",
+      "combat": "be635989275d7045f27d445a7842349d66ffc44367a3fa5937126bc5315571e9"
+    },
+    "sheetSha256": "62ce14b0672e123385091a20401121a2e12003e4a62c4ab017e5f24ca5467689"
   }
 }
