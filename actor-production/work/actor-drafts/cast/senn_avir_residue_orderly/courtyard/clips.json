@@ -1,0 +1,20 @@
+{
+  "sha256": "49bc0ccf5fb2d65aacd33476412b842d7b41ebc7060129fa426dd9a4c885562b",
+  "joint": "Apron",
+  "bones": 22,
+  "meshes": 24,
+  "animationClips": 6,
+  "sampledVertices": 72271,
+  "movedVertices": 7461,
+  "peakTravelInModelDiagonals": 0.08951500777530634,
+  "changedPixels": 1864,
+  "modelPixels": 7908,
+  "stats": {
+    "Attack": 6956,
+    "Hit": 6245,
+    "Idle": 4209,
+    "Move": 8287,
+    "Victory": 4851,
+    "Yield": 7401
+  }
+}

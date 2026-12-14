@@ -1,0 +1,20 @@
+{
+  "sha256": "468ca9bbd992610500d2fb14e9a28e26596c18aa6686528ffbc340c1400d1848",
+  "joint": "Vessel",
+  "bones": 37,
+  "meshes": 30,
+  "animationClips": 6,
+  "sampledVertices": 100859,
+  "movedVertices": 14020,
+  "peakTravelInModelDiagonals": 0.04145192546009249,
+  "changedPixels": 499,
+  "modelPixels": 7666,
+  "stats": {
+    "Attack": 8265,
+    "Hit": 8368,
+    "Idle": 5391,
+    "Move": 8833,
+    "Victory": 6501,
+    "Yield": 7729
+  }
+}
