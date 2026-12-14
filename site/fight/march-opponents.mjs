@@ -297,7 +297,7 @@ export function yardEntry(row, group, model, review, ledger, revision) {
   const splitOffset=legacy?.splitOffset;
   if(splitOffset!=null && !(Number.isFinite(splitOffset)&&halfWidth>0&&splitOffset>halfWidth&&splitOffset<reach*.82))
     throw Error('Split lanes must leave an open center for '+key);
-  const brief = cue+' '+(cone?'The dust spreads out from the hood.':splitOffset?(legacy.splitCue??'Both bands lock when the candles rise.'):grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each strike.' : halfWidth ? 'The gold lane locks when the attack begins.' :
+  const brief = cue+' '+(cone?(legacy.coneCue??'The dust spreads out from the hood.'):splitOffset?(legacy.splitCue??'Both bands lock when the candles rise.'):grazes?.some(hit=>hit.offset) ? 'Watch the gold lane shift after each strike.' : halfWidth ? 'The gold lane locks when the attack begins.' :
     circle?.centers ? 'A new circle marks each impact.' : circle?.lockAt ? 'When the ears fold, leave the circle before the leap lands.' : circle ? 'The amber circle locks when the attack begins.' : pool ? 'Move beyond the amber ring before impact.' : 'Close in during recovery.');
   return {
     key, group, recovery:legacy?.recovery, name:row.name, region:row.region, cue, brief, yaw, height, reach, halfWidth, pool,

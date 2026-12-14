@@ -1208,6 +1208,42 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  hush_monk:{
+    group:'bestiary',name:'Hush Monk',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:3,strength:2,dexterity:3,resolve:1},
+    move:[50,1.56,0,2.16,'The hands repeat two short beats. Step across the reaching palm on the third.',.46],
+    recovery:.98
+  },
+  exact_word_adept:{
+    group:'bestiary',name:'Exact-Word Adept',region:'Hollow Abbey',
+    cone:{start:.568,engage:1.847,halfWidth:.381},
+    coneCue:'The sound fans out from her tongue.',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:2,resolve:2,focus:3},
+    move:[46,2.41,0,2.45,'Her veil opens on one breath. Circle behind her before she speaks.',1.179],
+    recovery:1.292
+  },
+  inkless_lector:{
+    group:'bestiary',name:'Inkless Lector',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:3,resolve:1,focus:1},
+    move:[46,1.51,0,2.17,'Letters surface on the open palm. Step across to the blank hand before the final word.',.51],
+    recovery:.97
+  },
+  choirmaster_without_lungs:{
+    group:'bestiary',name:'Choirmaster Without Lungs',region:'Hollow Abbey',
+    move:[49,3.898,0,2.568,'Watch the baton rise. Slip aside on the downbeat, then strike as the choir falls silent.',.58],
+    recovery:1.23
+  },
+  crypt_assembler:{
+    group:'bestiary',name:'Crypt Assembler',region:'Hollow Abbey',
+    move:[59,2.871,0,2.08,'When the pans tip, leave the line of the skull rising from the lower basket.',{radius:.46,engage:2.411}],
+    recovery:1.21
+  },
+  the_borrowed_saint:{
+    group:'bosses',catalog:'bestiary',name:'The Borrowed Saint',region:'Hollow Abbey',
+    regionalCoats:true,training:{vigor:3,endurance:1,strength:3,resolve:1,focus:2},
+    move:[54,3.07,0,3.42,'The Saint lifts eight blank names. Cross the row when the top two turn edge on.',.72],
+    recovery:1.13
+  },
   reed_witch:{
     group:'bestiary',name:'Reed Witch',region:'Dunmire',
     grazes:[[28,.19],[43,.28]],

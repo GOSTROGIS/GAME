@@ -3428,5 +3428,89 @@
       "combat": "5e2109a730780666e3cb8373e0aaf2e1f42ae1f74da5c69ef62f52ae43442d3e"
     },
     "sheetSha256": "0735ae7e1ef7691ba6dc8859c4a876375870b55cd349fcf326b129f83384f5ea"
+  },
+  "bestiary/hush_monk": {
+    "sha256": "bbb0fa69286e1a314dac6b9d5b3bc55a5401c9e715c35c8032ece1f97b1bc05f",
+    "portrait": "assets/bestiary/forms/hush-order/hush-monk-v1.png",
+    "portraitSha256": "a2a6071d07b2dc56e6b0ef7a8b13f765ccfe04050b81678b1e9900cdbec8cd72",
+    "silhouette": "A hood woven around empty air frames three crescent ribs. The monk counts two short beats on individual fingers before meeting the third with an outstretched palm.",
+    "rear": "The cord turns behind the elbows, wraps both wrists, then descends behind two frayed stoles. Its last length trails between staggered bare feet without touching the ground.",
+    "views": {
+      "study": "6631fd7a4b9ed930e8de755e27056c2eca48f8ae06a6ad78755548a3121495ea",
+      "side": "e7e84793ee7ff243030f7ce620bff25bea39e9697c6b76e35de4bdc19ae857ff",
+      "rear": "4f257b842ec28b998563052413d5eff1509035725833d94d6644e0d80538c5e1",
+      "combat": "8b26c8b8e341f7f114b731e6f610cd08ad685ecb3efcc02d66a2efb30bcbba49"
+    },
+    "sheetSha256": "4bb578a67c3c5cef243a20c69c169af2895dfd851bd064e23396fed026963fb9"
+  },
+  "bestiary/exact_word_adept": {
+    "sha256": "55ccc3442dbae0e72fad64345992dd68147a4fa64ea49e59642f4e05746bee85",
+    "portrait": "assets/bestiary/forms/hush-order/exact-word-adept-v1.png",
+    "portraitSha256": "7c48fb5757116d03b8933fe2796c6e28f233b072a633a62d7074b57fcec39b29",
+    "silhouette": "Gold writing marks the only tongue in the open cowl. Three curved tablets carry kneeling supplicants in relief. The outer cords follow her raised hands as she opens the stitched veil.",
+    "rear": "The linen hood rolls around a recessed opening. A braided belt encircles the absence between her hands. The back of each tablet carries stitched lines. A second hem curves behind the heels.",
+    "views": {
+      "study": "b7102a37531f2f18720b42c6e0a56e0d5e4552cd71404f5a9975232dff0ef298",
+      "side": "8ec4db14eee95629ff388a9613b3722339465b2330791753acad5e552593a6d9",
+      "rear": "656e5946661d96a7fc0ff0a5ead72af923f5ff9d2e541f28c8c8dc8be2460735",
+      "combat": "827528748beb4e600e0bf2a9cb62b34328e7d3171717c23dfecdb162d3a16b91"
+    },
+    "sheetSha256": "927342862407e7c233b23437d439d9a5f749fa2335aff63b178ea3f16c114d41"
+  },
+  "bestiary/inkless_lector": {
+    "sha256": "91bc45fec518ea17a66217eedd95564a2a4064a1d76193080179de7e05cda75f",
+    "portrait": "assets/bestiary/forms/hush-order/inkless-lector-v1.png",
+    "portraitSha256": "cc8f74ebb31ee06834e44deda41a52eaf557a78561dbb9ba05752a79fea8cf22",
+    "silhouette": "Four plaited cords rise from a low loop between bare feet. The right palm reaches beyond the leading toes. Seven lines of luminous script surface in the palm before the long, loose sleeve settles.",
+    "rear": "Parallel seams run up the vaulted parchment hood. A knot cinches the edge above one shoulder. The two cuffs and their uneven hanging leaves frame a great empty space where the body should be.",
+    "views": {
+      "study": "8eadd4bf09e8c2f294bb89a58721d46d380650515454250e00278a5c3b70c9a2",
+      "side": "988873ec8052b7a554914a7bf876139ecadf2c96c20d7432719b85c5f83a231b",
+      "rear": "beb67e6c92db143713a5fde71a281fc60b80ece12e38e4ad9a886b6f19931d2b",
+      "combat": "5f453bb6db5ead2e48cd67b8c253cb010da11790db2318f2848812a9f9deddb4"
+    },
+    "sheetSha256": "ec776875cc9a7fd051abe6ee2e197a2e32eea869b978c4cae1d2c497e56143e4"
+  },
+  "bestiary/choirmaster_without_lungs": {
+    "sha256": "4f19644bf0f94cd880c29f61df846ec2af6a8d880d701444ca7106c1a0471e15",
+    "portrait": "assets/bestiary/forms/echo-choir/choirmaster-without-lungs-v1.png",
+    "portraitSha256": "f3435e5248f5c947e26a8bcfb64a3255f2ac2ffd8fd4eac7da27badbeb0c15b2",
+    "silhouette": "A conducting hand emerges from a spiral of violet smoke. Two bronze throats frame a void beneath the hood. The four smaller singers each carry a tiny open mouth.",
+    "rear": "The singer nearest the hood sweeps behind the shoulder. Two arcs fold under it toward the viewer. The body curls more than half a metre into the distance, past three overlapping silver shells.",
+    "views": {
+      "study": "7945fb8b3606741cfee0162bb7c2b1e40ff7ab96e13ee5964cfe2c1981f7d521",
+      "side": "c725325ba8903818cc324770e9027de4109a6a9c7b245068a903f5e9846ec843",
+      "rear": "9e32018bb3ebe1bef67d85ae6e81baa18db270ae249bf30f7976a2c75529af0b",
+      "combat": "eb1770ad6f9feb311e6e7361e99d00aaffad35611d6adc5f6c048f57ec4e7133"
+    },
+    "sheetSha256": "84d84bb1af820e5480c39619d1dd9b4f18f2ed39e1bed29c21dd9eea642aab0f"
+  },
+  "bestiary/crypt_assembler": {
+    "sha256": "7e6e1c26feb3d5170c0eb5d54603ecea95fc78013491144e03e6ca3987ee55b1",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/crypt-assembler-v1.png",
+    "portraitSha256": "cf57e4a383c777dc1755024168a39357ee1d131aadb55fd754086197eabf321e",
+    "silhouette": "Six long struts carry a colony of bronze-capped skulls. The balance pivots above the biting jaw. Four marked pans hold skulls, mandibles, loose bones and a mixed pile that rises into a second body.",
+    "rear": "Three stays connect each side basket to its arm. The crown rests on four braces and the low pan rides on two parallel rods. A ring of smaller skulls peers out around the pivot.",
+    "views": {
+      "study": "4da90091a14858a31af7a933a53e8a04f6a5ebe8b0ef2a25fafb058a6b6b038c",
+      "side": "6b26726cbdae6f5bdb88b0ecdb8713a153a006ef49021807a050b035b6a30137",
+      "rear": "0f25e14e434fd236be74e37b35e796baf581d8b6b74feab93a11bb55fb6f263b",
+      "combat": "ba8fbe3b7904a129064a0fda4b2b07c8be34ba7957a8791787fd017e14a02956"
+    },
+    "sheetSha256": "700315a945ee925b483925525e841836b902db345b4d53b03a1823a1110d512c"
+  },
+  "bestiary/the_borrowed_saint": {
+    "sha256": "54603e2f092c2b674c1d62aae0ac753f547aa2c5b9547882809421f3e340cc62",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/the-borrowed-saint-v1.png",
+    "portraitSha256": "aaa7d6ede8c20f95af4fedb476138363b3ca8de7c9864a251b413b5dfc21a8ec",
+    "silhouette": "Four pairs of jaws hang from the long ribbed spine. A beaked skull watches over an empty breast and eight swinging plates, each cut to a different outline.",
+    "rear": "Brass seams follow the curve of the skull. The chain of vertebrae comes to a suspended point between the lowest pair of identification plates.",
+    "views": {
+      "study": "435cc651f3ecb383d7c0da570a0b2c8715612ff3aa4e574df056882349eed2c4",
+      "side": "bec4a99eab170804ed8214c785faaa2a8c3a3fe62657914089cd711bf1d0a191",
+      "rear": "8588bb8e6bf8644c1a2f5c759acd810e73e1eab33822abcd5d13662c01c156f0",
+      "combat": "52d52a247bddc26d5498c48addcf3c47d0f2114f145102b61c9baa491b92b7b1"
+    },
+    "sheetSha256": "80d52fa6b248dde12e3b3cd4c58e86e9280f4ee27025e800965dcd580a6e9bd2"
   }
 }

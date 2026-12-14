@@ -73,6 +73,11 @@ for(const [id,spec] of Object.entries(fighters)){
         assert(Math.max(...distances)>.1,why+' static '+joint);
         assert.equal(distances.indexOf(Math.max(...distances)),frame,why+' timing '+joint);
       };
+      if(id==='the_borrowed_saint')for(let i=1;i<=4;i++){
+        for(const sign of [-1,1])checkPeak('Arm'+sign*i,7+2*i);
+      }
+      if(id==='crypt_assembler')for(const sign of [-1,1])checkPeak('Boom'+sign,12);
+      if(id==='choirmaster_without_lungs')checkPeak('Baton',12);
       if(id==='prism_larva')for(let i=0;i<7;i++)checkPeak('Shadow'+i,6+i*2);
       if(id==='maw_behind_mercy'){
         for(const side of [1,-1]){

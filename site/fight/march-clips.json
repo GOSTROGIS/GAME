@@ -329,6 +329,17 @@
       "Yield": 40
     }
   },
+  "4f19644bf0f94cd880c29f61df846ec2af6a8d880d701444ca7106c1a0471e15": {
+    "key": "bestiary/choirmaster_without_lungs",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "988936fe7f1ffe3b27de12e1afc4505259cc842a364c3ec7c0ab949ee98aaa5f": {
     "key": "bestiary/cinder_sieve_worm",
     "frames": {
@@ -417,6 +428,17 @@
       "Yield": 60
     }
   },
+  "7e6e1c26feb3d5170c0eb5d54603ecea95fc78013491144e03e6ca3987ee55b1": {
+    "key": "bestiary/crypt_assembler",
+    "frames": {
+      "Idle": 118,
+      "Move": 52,
+      "Attack": 116,
+      "Hit": 34,
+      "Victory": 124,
+      "Yield": 96
+    }
+  },
   "5203384b79f79421f300421e136fac2a05e7a45ea14057c49ced7556c131b382": {
     "key": "bestiary/ditchfold_creeper",
     "frames": {
@@ -503,6 +525,17 @@
       "Hit": 18,
       "Victory": 70,
       "Yield": 55
+    }
+  },
+  "55ccc3442dbae0e72fad64345992dd68147a4fa64ea49e59642f4e05746bee85": {
+    "key": "bestiary/exact_word_adept",
+    "frames": {
+      "Idle": 132,
+      "Move": 46,
+      "Attack": 93,
+      "Hit": 31,
+      "Victory": 116,
+      "Yield": 94
     }
   },
   "221f2dfff66e26d8c768d4b8b0c25d0ee833e7b8c2bbbe546f0d0e59672222cc": {
@@ -703,6 +736,17 @@
       "Yield": 50
     }
   },
+  "bbb0fa69286e1a314dac6b9d5b3bc55a5401c9e715c35c8032ece1f97b1bc05f": {
+    "key": "bestiary/hush_monk",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "567404f6bb097dc6a529421dab58e34b1f0cc4e2f7b02db051669fd416487dd2": {
     "key": "bestiary/hymn_eel",
     "frames": {
@@ -712,6 +756,17 @@
       "Hit": 24,
       "Victory": 96,
       "Yield": 78
+    }
+  },
+  "91bc45fec518ea17a66217eedd95564a2a4064a1d76193080179de7e05cda75f": {
+    "key": "bestiary/inkless_lector",
+    "frames": {
+      "Idle": 109,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 27,
+      "Victory": 109,
+      "Yield": 88
     }
   },
   "8a9d3f71eb9242e9671950582a416cee2efce9812eb2164b96448581b4c11666": {
@@ -1504,6 +1559,17 @@
       "Hit": 14,
       "Victory": 46,
       "Yield": 36
+    }
+  },
+  "54603e2f092c2b674c1d62aae0ac753f547aa2c5b9547882809421f3e340cc62": {
+    "key": "bestiary/the_borrowed_saint",
+    "frames": {
+      "Idle": 118,
+      "Move": 54,
+      "Attack": 100,
+      "Hit": 32,
+      "Victory": 120,
+      "Yield": 96
     }
   },
   "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5": {

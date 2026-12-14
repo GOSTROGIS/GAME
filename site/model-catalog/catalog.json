@@ -1,5 +1,5 @@
 {
-  "revision": "e5fd0fe20b91eeb682dc858efddaefa08b9eb0cf",
+  "revision": "7d381f5488ba6bea3c5cb9e010a928ee1da6cb2f",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1828,14 +1828,14 @@
       }
     },
     "bestiary/hush_monk": {
-      "model": "work/actor-drafts/bestiary/hush_monk/hush-monk-rope.glb",
-      "sha256": "c92ee6d5631b6a4f1a648695dc336638a99e2612332397640d717fa536d5236e",
-      "bytes": 2226348,
+      "model": "work/actor-drafts/bestiary/hush_monk/courtyard/model.glb",
+      "sha256": "bbb0fa69286e1a314dac6b9d5b3bc55a5401c9e715c35c8032ece1f97b1bc05f",
+      "bytes": 11493492,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "7d381f5488ba6bea3c5cb9e010a928ee1da6cb2f",
+        "timestamp": 1797211980
       }
     },
     "bestiary/vow_sweeper": {
@@ -1850,25 +1850,25 @@
       }
     },
     "bestiary/exact_word_adept": {
-      "model": "work/actor-drafts/bestiary/exact_word_adept/exact-word-adept-rope.glb",
-      "sha256": "e19362cccb7bac77678868378c0863bc6c8fef6bd25c67c008305f1a7623bb03",
-      "bytes": 2286412,
+      "model": "work/actor-drafts/bestiary/exact_word_adept/courtyard/model.glb",
+      "sha256": "55ccc3442dbae0e72fad64345992dd68147a4fa64ea49e59642f4e05746bee85",
+      "bytes": 11092616,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "7d381f5488ba6bea3c5cb9e010a928ee1da6cb2f",
+        "timestamp": 1797211980
       }
     },
     "bestiary/inkless_lector": {
-      "model": "work/actor-drafts/bestiary/inkless_lector/inkless-lector-rope.glb",
-      "sha256": "c2d0a2e92678ac4345d6afcdca06e2f76438721c7827b5f3438317d43bf8b094",
-      "bytes": 2113684,
+      "model": "work/actor-drafts/bestiary/inkless_lector/courtyard/model.glb",
+      "sha256": "91bc45fec518ea17a66217eedd95564a2a4064a1d76193080179de7e05cda75f",
+      "bytes": 9954456,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796951207,
-        "commit": "89386093898bdc5b2c84c8a6136c948ea76b7063"
+        "commit": "7d381f5488ba6bea3c5cb9e010a928ee1da6cb2f",
+        "timestamp": 1797211980
       }
     },
     "bestiary/prior_cord": {
@@ -1938,14 +1938,14 @@
       }
     },
     "bestiary/choirmaster_without_lungs": {
-      "model": "work/actor-drafts/bestiary/choirmaster_without_lungs/choirmaster-without-lungs-authored.glb",
-      "sha256": "cf7ba3488849ef4b281ba86ebceae3e426a975bebe75630e48d0efe8f4a56b9c",
-      "bytes": 3486540,
+      "model": "work/actor-drafts/bestiary/choirmaster_without_lungs/courtyard/model.glb",
+      "sha256": "4f19644bf0f94cd880c29f61df846ec2af6a8d880d701444ca7106c1a0471e15",
+      "bytes": 5866312,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "commit": "7d381f5488ba6bea3c5cb9e010a928ee1da6cb2f",
+        "timestamp": 1797211980
       }
     },
     "bestiary/cantor_oss": {
@@ -2004,25 +2004,25 @@
       }
     },
     "bestiary/crypt_assembler": {
-      "model": "work/actor-drafts/bestiary/crypt_assembler/crypt-assembler-authored.glb",
-      "sha256": "cd51d99fa1b8d84abafd4c53ae176ad4c2ea3fda6a20b5748f50db7dfdaa0944",
-      "bytes": 9988064,
+      "model": "work/actor-drafts/bestiary/crypt_assembler/courtyard/model.glb",
+      "sha256": "7e6e1c26feb3d5170c0eb5d54603ecea95fc78013491144e03e6ca3987ee55b1",
+      "bytes": 8531348,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "7d381f5488ba6bea3c5cb9e010a928ee1da6cb2f",
+        "timestamp": 1797211980
       }
     },
     "bestiary/the_borrowed_saint": {
-      "model": "work/actor-drafts/bestiary/the_borrowed_saint/the-borrowed-saint-authored.glb",
-      "sha256": "c3c77e230de600ddcf3c63397b56aca9510c37d82fe7b447912af0b55a836f41",
-      "bytes": 5724588,
+      "model": "work/actor-drafts/bestiary/the_borrowed_saint/courtyard/model.glb",
+      "sha256": "54603e2f092c2b674c1d62aae0ac753f547aa2c5b9547882809421f3e340cc62",
+      "bytes": 9541316,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "7d381f5488ba6bea3c5cb9e010a928ee1da6cb2f",
+        "timestamp": 1797211980
       }
     },
     "bestiary/ropewalker": {

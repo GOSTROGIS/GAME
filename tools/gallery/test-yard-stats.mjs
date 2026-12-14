@@ -205,6 +205,19 @@ test('the reed coven and the foundry have five humanoids and a suspended relic',
   assert.equal(battleStats(relic).anatomy.form,'relic');
 });
 
+test('the Hush Order can wear armour while the choir and ossuary cast in their own bodies',()=>{
+  const monks=['hush_monk','exact_word_adept','inkless_lector'];
+  checkOpponentPresets(monks);
+  for(const id of monks)assert.equal(hasBeastVariants('bestiary/'+id),false);
+  for(const id of ['choirmaster_without_lungs','crypt_assembler','the_borrowed_saint']){
+    assert.equal(legacyProfiles[id].group,id==='the_borrowed_saint'?'bosses':'bestiary');
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(a=>a.id===id).name);
+    assert.equal(hasBeastVariants('bestiary/'+id),true);
+    assert.deepEqual(disciplines(id),['melee','magic']);
+    assert.equal(battleStats(id).anatomy.form,id==='choirmaster_without_lungs'?'wraith':'colony');
+  }
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

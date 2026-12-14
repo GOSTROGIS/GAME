@@ -1399,3 +1399,14 @@ Check the five fitted wardrobes with `check-road-gear.mjs`. Run `check-beast-var
 * [Chain Stoker](../../../docs/animation/chain-stoker.gif) · `chainstoker.py` · Contact falls on frame 49 at 24 fps.
 * [Furnace-Shield Guard](../../../docs/animation/furnace-shield-guard.gif) · `furnace_shield_guard.py` · The three embers land on frames 47, 58 and 69 at 24 fps.
 * [Slag Foreman](../../../docs/animation/slag-foreman.gif) · `slagforeman.py` · Contact falls on frame 54 at 24 fps.
+
+### The service under the floor
+
+Fit three wardrobes with `check-road-gear.mjs` and inspect the three creatures in every region with `check-beast-variants.mjs`. Check the baton, pans and eight moving arms during magic casts.
+
+* [Hush Monk](../../../docs/animation/hush-monk.gif) · `hushmonk.py` · Contact falls on frame 50 at 24 fps.
+* [Exact-Word Adept](../../../docs/animation/exact-word-adept.gif) · `exactwordadept.py` · Contact falls on frame 46 at 24 fps.
+* [Inkless Lector](../../../docs/animation/inkless-lector.gif) · `inklesslector.py` · Contact falls on frame 46 at 24 fps.
+* [Choirmaster Without Lungs](../../../docs/animation/choirmaster-without-lungs.gif) · `choirmasterwithoutlungs.py` · Contact falls on frame 49 at 24 fps.
+* [Crypt Assembler](../../../docs/animation/crypt-assembler.gif) · `crypt_assembler.py` · Contact falls on frame 59 at 24 fps.
+* [The Borrowed Saint](../../../docs/animation/the-borrowed-saint.gif) · `theborrowedsaint.py` · Contact falls on frame 54 at 24 fps.

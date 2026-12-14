@@ -20,7 +20,7 @@ const clearance={
 const up=new Vector3(0,1,0);
 const rad=Math.PI/180;
 
-function bind(model,yaw,form){
+function bind(model,yaw,form,id){
   model.updateMatrixWorld(true);
   const facing=new Quaternion().setFromAxisAngle(up,yaw*rad);
   const bones=[], supports=new Set(), bindings=new Map();
@@ -46,6 +46,13 @@ function bind(model,yaw,form){
       (form==='moth'&&/^fan-?10$/.test(n))))part='wing';
     else if(claws.has(form)&&/^(hingearm|fararm|pincer|(palp|arm|palm)-?1)$/.test(n))part='claw';
     else if(casters.has(form)&&/^(arm|arm[01]0|(arm|shoulder)-?1)$/.test(n))part='arm';
+    else if(id==='the_borrowed_saint'&&/^arm-?[1-4]$/.test(n)){
+      part='votive';
+      band=Number(n.at(-1));
+      side=n.startsWith('arm-')?-1:1;
+    }
+    else if(id==='crypt_assembler'&&/^boom-?1$/.test(n))part='balance';
+    else if(id==='choirmaster_without_lungs'&&n==='baton')part='baton';
     else if(form==='prism'&&/^shadow[0-6]$/.test(n)){
       part='shadow';
       band=Number(n.at(-1));
@@ -128,6 +135,16 @@ function motion(name,body,t,{part,side:s,band}){
     case 'wing':return [pitch*.25,-s*spread*.5,s*(form==='ray'?Math.abs(spread):spread)];
     case 'claw':return [-reach*.7,-s*reach*.75,s*turn];
     case 'arm':return [-reach,s*turn,s*spread*.65];
+    // A downbeat for the choir, a tipping balance in the crypt,
+    // then the Saint lifts the eight burial tags in pairs.
+    case 'baton':return [name==='Sigil'?28*wave(t,.18,.5,.72):0,0,0];
+    case 'balance':return [0,0,name==='Sigil'?14*wave(t,.24,.5,.8):0];
+    case 'votive':{
+      if(name==='Guard')return [0,0,s*breath*2];
+      if(name==='Crush')return [0,0,0];
+      const peak=(7+band*2)/24;
+      return [0,0,s*12*wave(t,peak-.26,peak,peak+.26)];
+    }
     case 'clasp':{
       // The native attack closes the hands around the eclipse. The spell
       // opens each successive pair, leaving the seventh hand to let go last.
@@ -156,7 +173,7 @@ export function beastArts(id,model,clips){
   if(!body)return [];
   const spec=fighters[id];
   const idle=AnimationClip.findByName(clips,'Idle'),attack=AnimationClip.findByName(clips,'Attack');
-  const bindings=bind(model,spec.yaw??0,body.form);
+  const bindings=bind(model,spec.yaw??0,body.form,id);
   const skills=disciplines(id),names=['Crush','Guard'];
   if(skills.includes('ranged'))names.push('Dart');
   if(skills.includes('magic'))names.push('Sigil');

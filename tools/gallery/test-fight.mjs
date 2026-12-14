@@ -187,7 +187,7 @@ for(const id of roster){
       const close=encounter(id);
       close.phase='playing';close.enemy.x=x;close.enemy.z=z;
       close.player.x=x+dx;close.player.z=z+dz;
-      advance(close,1);assert.equal(close.enemy.clip,'Move');
+        advance(close,1);assert.equal(close.enemy.clip,'Move');
       advance(close,210);assert.equal(close.player.hp,100-close.enemy.stats.damage);
     }
   }
@@ -333,14 +333,22 @@ for(const id of roster){
       assert.equal(wick.hp,wick.stats.hp-reed.stats.damage);
     }
   }
-  if(id==='choir_cicada'){
-    assert.deepEqual(move.cone,{start:.93,halfWidth:.30,engage:2.21});
-    // Across each end and the sloping sides, with both facing directions.
-    for(const controlled of [false,true])for(const [forward,side,hit] of [
+  if(id==='choir_cicada'||id==='exact_word_adept'){
+    const adept=id==='exact_word_adept';
+    assert.deepEqual(move.cone,adept
+      ? {start:.568,engage:1.847,halfWidth:.381}
+      : {start:.93,halfWidth:.30,engage:2.21});
+    // Probe inside and outside the widening cone in both directions.
+    const samples=adept?[
+      [.95,.53,true],[.95,-.56,false],
+      [1.489,-.77,true],[1.489,.79,false],
+      [2.40,1.16,true],[2.40,-1.19,false],[2.42,0,false]
+    ]:[
       [.92,0,false],[.94,.29,true],[.94,-.32,false],
       [1.615,-.64,true],[1.615,.66,false],
       [2.29,.98,true],[2.29,-1.01,false],[2.31,0,false]
-    ]){
+    ];
+    for(const controlled of [false,true])for(const [forward,side,hit] of samples){
       const w=controlled?encounter(id,{playerId:id}):opening();
       const [a,b]=controlled?[w.player,w.enemy]:[w.enemy,w.player];
       if(controlled){
@@ -351,15 +359,18 @@ for(const id of roster){
       b.x=a.x+(controlled?forward:side);
       b.z=a.z+(controlled?side:-forward);
       const hp=b.hp;
-      advance(w,107);assert.equal(b.hp,hp);
+      while(a.age+1/60<move.impact)advance(w,1);
+      assert.equal(b.hp,hp);
       advance(w,1);assert.equal(b.hp,hp-(hit?a.stats.damage:0));
     }
-    const close=opening();
-    close.enemy.clip='Idle';close.enemy.z=.75;
-    advance(close,1);
-    assert.equal(close.enemy.clip,'Move');
-    assert(close.enemy.z>.75);
-    advance(close,180);assert(close.player.hp<100);
+    if(!adept){
+      const close=opening();
+      close.enemy.clip='Idle';close.enemy.z=.75;
+      advance(close,1);
+      assert.equal(close.enemy.clip,'Move');
+      assert(close.enemy.z>.75);
+      advance(close,180);assert(close.player.hp<100);
+    }
   }
   const pair=pairedStrikes[id];
   if(pair){
@@ -722,7 +733,8 @@ for(const [playerId,kit] of Object.entries(fighters)){
   const {player:p,enemy:e}=w;
   assert.equal(p.stats.attributes.vigor,60,playerId);
   assert.equal(p.stats.attributes.strength,10,playerId);
-  assert.equal(p.stats.tier,p.stats.anatomy&&kit.group!=='bosses'?3:1);
+  const regional=kit.group!=='bosses'||legacyProfiles[playerId]?.regionalCoats===true;
+  assert.equal(p.stats.tier,p.stats.anatomy&&regional?3:1,playerId);
   assert.equal(e.stats.tier,1);
   assert.notEqual(p.stats.attributes,e.stats.attributes);
   assert.equal(p.stats.name,kit.name);

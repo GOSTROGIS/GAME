@@ -1492,6 +1492,56 @@ The Foreman took the stranger’s measure from the whistle of one reed. He knew 
 
 The cold tile turns over the visor. Hold the centre between the two hot lanes. Contact falls on frame 54 at 24 fps.
 
+## The service under the floor
+
+### Hush Monk
+
+[Strike](animation/hush-monk.gif) · [Four views](../site/model-catalog/views/bestiary-hush_monk.webp) · [Face study](hush-monk-face.jpg)
+
+When they rang the kiln bell in the abbey, a monk replied with two sharp knocks on the floor. Beneath the flagstones someone copied both. He kept knocking until the fingers under the stone had learnt the whole service.
+
+The hands repeat two short beats. Step across the reaching palm on the third. Contact falls on frame 50 at 24 fps.
+
+### Exact-Word Adept
+
+[Strike](animation/exact-word-adept.gif) · [Four views](../site/model-catalog/views/bestiary-exact_word_adept.webp) · [Face study](exact-word-adept-face.jpg)
+
+The Adept carried a written copy of the knocks into the chapter house. The Abbot folded it twice and sealed the word that meant “again”. Without that word the thing below could attend a single service.
+
+Her veil opens on one breath. Circle behind her before she speaks. Contact falls on frame 46 at 24 fps.
+
+### Inkless Lector
+
+[Strike](animation/inkless-lector.gif) · [Four views](../site/model-catalog/views/bestiary-inkless_lector.webp) · [Face study](inkless-lector-face.jpg)
+
+A blank line in the service book was all the Lector needed. She laid a reed across it. Each time the bell sounded, its shadow wrote another invitation beside the Abbot’s seal.
+
+Letters surface on the open palm. Step across to the blank hand before the final word. Contact falls on frame 46 at 24 fps.
+
+### Choirmaster Without Lungs
+
+[Strike](animation/choirmaster-without-lungs.gif) · [Four views](../site/model-catalog/views/bestiary-choirmaster_without_lungs.webp) · [Face study](choirmaster-without-lungs-face.jpg)
+
+The Choirmaster drew one breath from each visitor who bent to read the book. He spent the first hundred teaching the echo to sing. He kept the last breath for a name he had once heard called across the marsh.
+
+Watch the baton rise. Slip aside on the downbeat, then strike as the choir falls silent. Contact falls on frame 49 at 24 fps.
+
+### Crypt Assembler
+
+[Strike](animation/crypt-assembler.gif) · [Four views](../site/model-catalog/views/bestiary-crypt_assembler.webp) · [Face study](crypt-assembler-face.jpg)
+
+The Assembler weighed eight burial tags against the service book. The brass pans settled level. Among the fallen bones it found hands that still remembered the rhythm from under the floor.
+
+When the pans tip, leave the line of the skull rising from the lower basket. Contact falls on frame 59 at 24 fps.
+
+### The Borrowed Saint
+
+[Strike](animation/the-borrowed-saint.gif) · [Four views](../site/model-catalog/views/bestiary-the_borrowed_saint.webp) · [Face study](the-borrowed-saint-face.jpg)
+
+At dawn the crypt sent a saint up the stairs with eight tags and no name. Each hand knocked a different part of the service. The monk lifted a slab. Below him an empty grave was answering again.
+
+The Saint lifts eight blank names. Cross the row when the top two turn edge on. Contact falls on frame 54 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

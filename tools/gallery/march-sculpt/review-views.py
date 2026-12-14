@@ -4288,6 +4288,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "hush_monk":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.061, 1.092), 2.446),
+                    (1.475, 0.071, (0, -0.061, 1.092), 2.446),
+                    (3.14, 0.037, (0, -0.061, 1.092), 2.446),
+                    (0.539, 0.174, (0, -0.061, 1.092), 2.446),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "exact_word_adept":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, 0.003, 1.211), 2.884),
+                    (1.346, 0.074, (0, 0.003, 1.211), 2.884),
+                    (3.042, 0.056, (0, 0.003, 1.211), 2.884),
+                    (0.452, 0.168, (0, 0.003, 1.211), 2.884),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "inkless_lector":
+        a = {"front": 0, "side": 1.469, "rear": 3.142, "combat": -0.537}[name]
+        p = Vector((0, -0.164, 1.101))
+        c.data.ortho_scale = 2.62
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "choirmaster_without_lungs":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.043, 1.509), 3.078),
+                    (1.454, 0.047, (0, -0.043, 1.509), 3.078),
+                    (3.14, 0.037, (0, -0.043, 1.509), 3.078),
+                    (-0.592, 0.171, (0, -0.043, 1.509), 3.078),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "crypt_assembler":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.454, (0, -0.073, 0.989), 3.819),
+                    (-1.493, 0.231, (0, -0.073, 0.989), 3.819),
+                    (3.14, 0.349, (0, -0.073, 0.989), 3.819),
+                    (0.62, 0.553, (0, -0.073, 0.989), 3.819),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "the_borrowed_saint":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.285), 3.06),
+                    (1.295, 0.047, (0, -0.053, 1.285), 3.06),
+                    (3.14, 0.037, (0, -0.053, 1.285), 3.06),
+                    (0.548, 0.151, (0, -0.053, 1.285), 3.06),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

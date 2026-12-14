@@ -42,7 +42,7 @@ const fieldForms = {
   // Webbed feet and a flexible spine favour turns over heavy impacts.
   amphibian:'moonless_netling brackish_mimic',
   crawler:'ledger_crawler sheet_orderly drawerling keel_crawler command_leech',
-  colony:'parish_that_walks crypt_assembler communion_walker orchard_below',
+  colony:'the_borrowed_saint parish_that_walks crypt_assembler communion_walker orchard_below',
   creeper:'root_fingerling hawser_hand sleeve_crawler',
   wraith:'urn_whisper choirmaster_without_lungs breathless_note interval_thief aisle_floater puddle_face river_remembers_backward exhale_rag',
   relic:'bog_charm_tender wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
@@ -184,7 +184,10 @@ export function beastAnatomy(actor){
 
 // Named bosses retain their anatomy but use training instead of beast tiers.
 export function hasBeastVariants(actor){
-  return !legacyProfiles[actorId(actor)]?.training && !!beastAnatomy(actor);
+  // The Borrowed Saint takes the bones of each region, even while its
+  // combat bonuses still come entirely from the boss training budget.
+  const profile=legacyProfiles[actorId(actor)];
+  return (!profile?.training||profile.regionalCoats===true) && !!beastAnatomy(actor);
 }
 
 // The first ten investments pay in full, the next twenty at half value,
