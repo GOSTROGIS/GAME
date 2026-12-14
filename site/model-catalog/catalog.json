@@ -1,5 +1,5 @@
 {
-  "revision": "848ab5a76703407bf5eb272f409933f205724640",
+  "revision": "b2f62105c2066c1a3c70258cd24da758cffa9a61",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -8821,6 +8821,72 @@
       "studio": {
         "commit": "848ab5a76703407bf5eb272f409933f205724640",
         "timestamp": 1797239598
+      }
+    },
+    "register/hira_talc": {
+      "model": "work/actor-drafts/register/hira_talc/courtyard/model.glb",
+      "sha256": "f838ef6af036602fee1bea3d3f71a6780e8d0b9d208d4194af757c1722307c9d",
+      "bytes": 15033308,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "b2f62105c2066c1a3c70258cd24da758cffa9a61",
+        "timestamp": 1797239901
+      }
+    },
+    "register/orren_rooke": {
+      "model": "work/actor-drafts/register/orren_rooke/courtyard/model.glb",
+      "sha256": "59c43a7ee89b63da28fed00cfe866835a4093717468b4529c9724c29df95fe9a",
+      "bytes": 6215944,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "b2f62105c2066c1a3c70258cd24da758cffa9a61",
+        "timestamp": 1797239901
+      }
+    },
+    "register/bera_driftwick": {
+      "model": "work/actor-drafts/register/bera_driftwick/courtyard/model.glb",
+      "sha256": "1a130cdac61476c9345664736dc7f21d64eabd299ad5998735d16c095d55ffd9",
+      "bytes": 6706704,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "b2f62105c2066c1a3c70258cd24da758cffa9a61",
+        "timestamp": 1797239901
+      }
+    },
+    "register/pippa_valeglass": {
+      "model": "work/actor-drafts/register/pippa_valeglass/courtyard/model.glb",
+      "sha256": "a65104e4c6a6a12127cda15e751c5b1afa94a3882c5d5220a2eda815533a7e57",
+      "bytes": 8234892,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "b2f62105c2066c1a3c70258cd24da758cffa9a61",
+        "timestamp": 1797239901
+      }
+    },
+    "register/gannet_olvey": {
+      "model": "work/actor-drafts/register/gannet_olvey/courtyard/model.glb",
+      "sha256": "8fed8bc6f5374c4b90a66934c4dda4c418b162f9041bed391b0be44be0e090e1",
+      "bytes": 9123208,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "b2f62105c2066c1a3c70258cd24da758cffa9a61",
+        "timestamp": 1797239901
+      }
+    },
+    "register/jannic_bore": {
+      "model": "work/actor-drafts/register/jannic_bore/courtyard/model.glb",
+      "sha256": "eba91a68a898cf1602abe3593eb6f0a246bd1c1c9d1136a22f7b357f519f6ee9",
+      "bytes": 8226952,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "b2f62105c2066c1a3c70258cd24da758cffa9a61",
+        "timestamp": 1797239901
       }
     }
   }

@@ -58,6 +58,9 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  pippa_valeglass:{Head:[.0272,.322,.0947]},
+  jannic_bore:{Head:[.0233,.3868,-.1045],Forearm1:[.0171,.2748,.4071],'Forearm-1':[-.1046,.2635,.396]},
+  gannet_olvey:{Head:[.0021,-.063,.3308],Arm1:[.1395,.1408,.2446],'Arm-1':[-.0943,.1544,.2805],Forearm1:[-.032,-.0793,.4548],'Forearm-1':[-.0638,.0998,.319]},
   garn_of_the_quench:{Head:[-.0002,.1615,.3287]},
   dissy_elder:{Head:[.0175,.4136,.3413],Forearm1:[-.047,-.144,.4861]},
   rozel_hook:{Head:[0,.3889,.2828]},

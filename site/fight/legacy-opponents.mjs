@@ -1269,6 +1269,44 @@ export const legacyProfiles={
     move:[84,3.684,0,2.188,'Watch him raise the notices. Step to the side as the paddle lifts from the stones.',{radius:0.711,engage:2.973,centers:[[0.211,2.973]]}],
     recovery:1.677
   },
+  hira_talc:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Hira Talc',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[56,3.033,0,1.868,'When the penny touches the glass, move across her gaze. The second step reaches farther.',.49],
+    grazes:[[44,.34]],
+    recovery:1.29
+  },
+  orren_rooke:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Orren Rooke',region:'Salt Waste',
+    opponentTraining:{vigor:2,endurance:1,dexterity:3,resolve:2,focus:2},
+    move:[49,1.530,0,2.139,'Two voices sound from the bill. Step clear of the rings when the wax seal swings back.',.58],
+    recovery:1.23
+  },
+  bera_driftwick:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Bera Driftwick',region:'Gloamharbor',
+    grazes:[[41,.39]],
+    opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:1,focus:1},
+    move:[61,2.641,0,2.091,'Back past the chain before the second vow.',{radius:0.477,engage:2.164}],
+    recovery:1.403
+  },
+  pippa_valeglass:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Pippa Valeglass',region:'Salt Waste Frontier',
+    opponentTraining:{endurance:2,dexterity:4,resolve:1,focus:3},
+    move:[50,2.285,0,2.783,'The blue wells turn inside the silk.',.411],
+    recovery:1.23
+  },
+  gannet_olvey:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Gannet Olvey',region:'Salt Waste',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:3,resolve:2},
+    move:[48,1.97,0,2.268,'Gannet checks the buckle against the boot. Slip aside as his ears fold back.',.43],
+    recovery:1.16
+  },
+  jannic_bore:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Jannic Bore',region:'Salt Watch',
+    opponentTraining:{vigor:3,endurance:3,strength:1,resolve:2,focus:1},
+    move:[84,3.543,0,2.335,'He opens his mouth before the lunge. Roll past the empty cup as the coin turns.',{radius:0.728,engage:2.815,centers:[[0.117,2.815]]}],
+    recovery:1.842
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

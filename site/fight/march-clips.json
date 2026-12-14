@@ -7017,6 +7017,17 @@
       "Yield": 90
     }
   },
+  "1a130cdac61476c9345664736dc7f21d64eabd299ad5998735d16c095d55ffd9": {
+    "key": "register/bera_driftwick",
+    "frames": {
+      "Idle": 141,
+      "Move": 57,
+      "Attack": 107,
+      "Hit": 33,
+      "Victory": 128,
+      "Yield": 99
+    }
+  },
   "30c946c77f1ac7ba7ff0d206f3a703e1a0a30eefdfbe4a3cb043112648530c9f": {
     "key": "register/berm_collet",
     "frames": {
@@ -7380,6 +7391,17 @@
       "Yield": 108
     }
   },
+  "8fed8bc6f5374c4b90a66934c4dda4c418b162f9041bed391b0be44be0e090e1": {
+    "key": "register/gannet_olvey",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "3d891bc50291a34a0c64c8be078ff07949ad1a107dae5629cd10db9187177f9d": {
     "key": "register/garn_of_the_quench",
     "frames": {
@@ -7534,6 +7556,17 @@
       "Yield": 76
     }
   },
+  "f838ef6af036602fee1bea3d3f71a6780e8d0b9d208d4194af757c1722307c9d": {
+    "key": "register/hira_talc",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "ec94b43ea7baeb38cf01307662bef6240890fe178daa71ee0689af72e8386b18": {
     "key": "register/hobb_yarroway",
     "frames": {
@@ -7642,6 +7675,17 @@
       "Hit": 19,
       "Victory": 81,
       "Yield": 69
+    }
+  },
+  "eba91a68a898cf1602abe3593eb6f0a246bd1c1c9d1136a22f7b357f519f6ee9": {
+    "key": "register/jannic_bore",
+    "frames": {
+      "Idle": 187,
+      "Move": 60,
+      "Attack": 152,
+      "Hit": 44,
+      "Victory": 197,
+      "Yield": 131
     }
   },
   "3f3c8c352e6a23858e9648612c1f58d5e09054e8b9f41f9bebae72a8bea23551": {
@@ -8095,6 +8139,17 @@
       "Yield": 81
     }
   },
+  "59c43a7ee89b63da28fed00cfe866835a4093717468b4529c9724c29df95fe9a": {
+    "key": "register/orren_rooke",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "99904cef5d06dac50b42ae0911e7c9a32b82217202862558833a7781e6b3979c": {
     "key": "register/orvis_cole",
     "frames": {
@@ -8192,6 +8247,17 @@
       "Hit": 30,
       "Victory": 116,
       "Yield": 84
+    }
+  },
+  "a65104e4c6a6a12127cda15e751c5b1afa94a3882c5d5220a2eda815533a7e57": {
+    "key": "register/pippa_valeglass",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "4c0e557c827a2bee54ac1c14fda4c5d0de0d84b26cc13577fc1409147abfcdb7": {

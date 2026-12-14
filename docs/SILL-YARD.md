@@ -4268,6 +4268,56 @@ Brig read the morning notices as the sheets went into the copper. A voice from b
 
 Watch him raise the notices. Step to the side as the paddle lifts from the stones. Contact falls on frame 84 at 24 fps.
 
+## The absent husband
+
+### Hira Talc
+
+[Strike](animation/hira-talc.gif) · [Four views](../site/model-catalog/views/register-hira_talc.webp) · [Face study](hira-talc-face.jpg)
+
+Hira charged the widow a penny to see the boots. As she bent over the mirror, the man inside knelt to lace them. Hira turned the glass away for free.
+
+When the penny touches the glass, move across her gaze. The second step reaches farther. Contacts fall on frames 44 and 56 at 24 fps.
+
+### Orren Rooke
+
+[Strike](animation/orren-rooke.gif) · [Four views](../site/model-catalog/views/register-orren_rooke.webp) · [Face study](orren-rooke-face.jpg)
+
+Orren repeated the question in the judge’s voice. Then he tried out a small, rough voice of his own and asked who would interpret for him.
+
+Two voices sound from the bill. Step clear of the rings when the wax seal swings back. Contact falls on frame 49 at 24 fps.
+
+### Bera Driftwick
+
+[Strike](animation/bera-driftwick.gif) · [Four views](../site/model-catalog/views/register-bera_driftwick.webp) · [Face study](bera-driftwick-face.jpg)
+
+Bera slipped the ring off the bride’s finger to read the name she had cut inside it. This time the letters were on the outside.
+
+Back past the chain before the second vow. Contacts fall on frames 41 and 61 at 24 fps.
+
+### Pippa Valeglass
+
+[Strike](animation/pippa-valeglass.gif) · [Four views](../site/model-catalog/views/register-pippa_valeglass.webp) · [Face study](pippa-valeglass-face.jpg)
+
+Pippa unpicked the last blue stitch before bed and left a basin on the floor. By morning there was enough water for the whole street.
+
+The blue wells turn inside the silk. Contact falls on frame 50 at 24 fps.
+
+### Gannet Olvey
+
+[Strike](animation/gannet-olvey.gif) · [Four views](../site/model-catalog/views/register-gannet_olvey.webp) · [Face study](gannet-olvey-face.jpg)
+
+Gannet took the buckle from the boot and held it to the light. He could still see the file marks where he had made room for a foot that turned in.
+
+Gannet checks the buckle against the boot. Slip aside as his ears fold back. Contact falls on frame 48 at 24 fps.
+
+### Jannic Bore
+
+[Strike](animation/jannic-bore.gif) · [Four views](../site/model-catalog/views/register-jannic_bore.webp) · [Face study](jannic-bore-face.jpg)
+
+Jannic paid each widow her share of the well. When a man on the list turned up to collect his own, the women made him wait at the back.
+
+He opens his mouth before the lunge. Roll past the empty cup as the coin turns. Contact falls on frame 84 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

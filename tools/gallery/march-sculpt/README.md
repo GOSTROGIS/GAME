@@ -2095,3 +2095,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#n
 * [Hewin Cot](../../../docs/animation/hewin-cot.gif) · `hewincot.py` · Contact falls on frame 50 at 24 fps.
 * [Talla Skep](../../../docs/animation/talla-skep.gif) · `tallaskep.py` · Contact falls on frame 48 at 24 fps.
 * [Brig Malvern](../../../docs/animation/brig-malvern.gif) · `brigmalvern.py` · Contact falls on frame 84 at 24 fps.
+
+### The absent husband
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-absent-husband). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Hira Talc](../../../docs/animation/hira-talc.gif) · `hiratalc.py` · Contacts fall on frames 44 and 56 at 24 fps.
+* [Orren Rooke](../../../docs/animation/orren-rooke.gif) · `orrenrooke.py` · Contact falls on frame 49 at 24 fps.
+* [Bera Driftwick](../../../docs/animation/bera-driftwick.gif) · `beradriftwick.py` · Contacts fall on frames 41 and 61 at 24 fps.
+* [Pippa Valeglass](../../../docs/animation/pippa-valeglass.gif) · `pippavaleglass.py` · Contact falls on frame 50 at 24 fps.
+* [Gannet Olvey](../../../docs/animation/gannet-olvey.gif) · `gannetolvey.py` · Contact falls on frame 48 at 24 fps.
+* [Jannic Bore](../../../docs/animation/jannic-bore.gif) · `jannicbore.py` · Contact falls on frame 84 at 24 fps.

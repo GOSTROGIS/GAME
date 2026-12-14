@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['hira_talc', {
+    house: 'pelt_court',
+    alt: "Hira holds up a penny above the pair of occupied boots in her breast mirror. A blue polishing cloth falls from her other paw.",
+  }],
+  ['orren_rooke', {
+    house: 'pelt_court',
+    alt: "Orren Rooke holds two entwined rings on his baton. Folded papers with red seals line the hood around the African grey parrot’s black bill.",
+  }],
+  ['bera_driftwick', {
+    house: 'pelt_court',
+    alt: "A spotted harbour seal holds a gold wedding band on a red cord above the quay. Six brass keys hang from her short navy jacket.",
+  }],
+  ['pippa_valeglass', {
+    house: 'pelt_court',
+    alt: "Pippa Valeglass, a pale fennec fox seamstress with a rose eye patch, carries a blue parasol embroidered with a map of the wells.",
+  }],
+  ['gannet_olvey', {
+    house: 'pelt_court',
+    alt: "A pale oryx in embroidered teal studies a tiny gilt buckle and the worn leather boot in his other hand.",
+  }],
+  ['jannic_bore', {
+    house: 'pelt_court',
+    alt: "Jannic Bore holds a pierced water share above his striped robe as widows queue at the well with their empty jars.",
+  }],
   ['missus_dread', {
     house: 'ninth_hour',
     alt: "The three-eyed keeper of court silk holds a screaming length of crimson cloth beneath a blue glass throat full of captive voices.",
