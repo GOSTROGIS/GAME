@@ -1,0 +1,20 @@
+{
+  "sha256": "ed34af4ee952e72f4dbe83c2ae5f4d8150839beafb39942ad04de3e495fb1e13",
+  "joint": "Tendril1",
+  "bones": 44,
+  "meshes": 8,
+  "animationClips": 6,
+  "sampledVertices": 29068,
+  "movedVertices": 809,
+  "peakTravelInModelDiagonals": 0.09005595098685859,
+  "changedPixels": 1352,
+  "modelPixels": 4826,
+  "stats": {
+    "Attack": 7085,
+    "Hit": 6296,
+    "Idle": 6224,
+    "Move": 6513,
+    "Victory": 6920,
+    "Yield": 6490
+  }
+}
