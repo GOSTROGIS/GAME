@@ -342,7 +342,7 @@ for (const r of loaded) { const [S,W,N,E] = r.bbox;
 // settlement markers, labels, fly-to (all regions, one map)
 const labels = [], markers = [];
 const APPROACH = { 'Last Bed Hospice': [-500, 2600, 3600], 'Hearthmere': [-1900, 2400, 3400], 'Ninth Mile Inn': [-600, 1700, 2500], 'Mirror-Salt Court': [-900, 2100, 1700, 1400], 'Smothered Kiln': [-900, 1100, 1700, 300] };
-const label = s => s.inworld ? `${s.inworld} · ${s.name}` : s.name;
+const label = s => s.inworld || s.name;
 for (const s of settlements) {
   const marker = new THREE.Mesh(new THREE.SphereGeometry(420, 12, 12),
     new THREE.MeshBasicMaterial({ color: skinFor(s).accent }));
@@ -420,13 +420,9 @@ for (let i = 0; i < 60; i++) {
 camera.position.set(cx, dist * 0.92, -cy + dist * 0.42);
 controls.target.set(cx, 0, -cy);
 document.getElementById('stats').innerHTML =
-  `<strong>The Hollow March — one world</strong><br>` +
-  `${loaded.length} regions stitched · ${settlements.length} faction areas · ` +
-  `${totalBuildings.toLocaleString()} buildings · detail streams in as you travel`;
+  `<strong>The Hollow March</strong>`;
 document.getElementById('notes').textContent =
-  'Every baked region on one map at real relative geography, anchored at Hearthmere. ' +
-  'Faction skins blend across region seams; terrain edges fade into the unbuilt world. ' +
-  'New regions stitch in by adding one entry to the region list.';
+  '';
 
 addEventListener('resize', () => {
   camera.aspect = box.clientWidth / box.clientHeight;

@@ -16,7 +16,7 @@
     const el = document.createElement('article');
     el.className = 'card';
     const home = f.settlement
-      ? `<p class="home">Home: <strong>${f.settlement.inWorldName}</strong> — skeleton of ${f.settlement.realPlace}</p><p>${f.settlement.whyItFits}</p><p>Leader: ${f.leader}</p>`
+      ? `<p class="home">Home: <strong>${f.settlement.inWorldName}</strong></p><p>${f.settlement.whyItFits}</p><p>Leader: ${f.leader}</p>`
       : '<p>Home: not yet assigned</p>';
     el.innerHTML = `<div class="meta">${f.canonRegion} · tier ${f.tier} · 54 members</div>
       <h3>${f.name}</h3>${f.formerly ? `<p>Formerly ${f.formerly}</p>` : ''}
@@ -84,7 +84,7 @@
     if (!hit) { d.hidden = true; return; }
     d.hidden = false;
     d.innerHTML = `<h3>${hit.inWorldName}</h3><p>${hit.summary || ''}</p>
-      <p>Skeleton: ${hit.realPlace} (${hit.lat.toFixed(4)}, ${hit.lon.toFixed(4)}) ·
+      <p>
       Faction: ${byId[hit.factionId]?.name || hit.factionId} · Tier: ${hit.tier}</p>
       <p>Retained: ${(hit.retained || []).join(', ')}</p>`;
   });

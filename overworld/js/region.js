@@ -190,15 +190,12 @@ lines(skel.coastline, 0xd8c9a3, 1.5);
   });
   if (trees.instanceColor) trees.instanceColor.needsUpdate = true;
   scene.add(trees);
-  document.getElementById('notes').textContent =
-    `${spots.length.toLocaleString()} instanced trees scattered inside ${skel.counts.forestPolygons} real forest polygons (slope/elevation masked). ` +
-    `Skeleton: ${skel.counts.buildings.toLocaleString()} buildings, ${skel.counts.roads.toLocaleString()} roads, ` +
-    `${skel.counts.waterLines.toLocaleString()} waterways, heightmap ${hm.min}…${hm.max} m.`;
+  document.getElementById('notes').textContent = '';
 }
 
 // --- settlement markers + fly-to ---
 const labels = [];
-const label = s => s.inworld ? `${s.inworld} · ${s.name}` : s.name;
+const label = s => s.inworld || s.name;
 for (const s of skel.settlements) {
   const h = Math.max(heightAt(s.x, s.y), 2);
   const marker = new THREE.Mesh(new THREE.SphereGeometry(55, 12, 12),
@@ -218,7 +215,7 @@ for (const s of skel.settlements) {
   document.getElementById('fly').appendChild(btn);
 }
 document.getElementById('stats').innerHTML =
-  `<strong>${skel.title}</strong> — real GIS skeleton, original world.<br>` +
+  `<strong>${skel.title}</strong>.<br>` +
   `${skel.counts.buildings.toLocaleString()} buildings · ${skel.counts.roads.toLocaleString()} roads · ` +
   `${skel.counts.forestPolygons} forest polygons`;
 

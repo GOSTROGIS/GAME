@@ -182,10 +182,7 @@ lines(skel.coastline, 0xd8c9a3, 1.5);
   });
   if (trees.instanceColor) trees.instanceColor.needsUpdate = true;
   scene.add(trees);
-  document.getElementById('notes').textContent =
-    `${spots.length.toLocaleString()} instanced trees scattered inside ${skel.counts.forestPolygons} real forest polygons (slope/elevation masked). ` +
-    `Skeleton: ${skel.counts.buildings.toLocaleString()} buildings, ${skel.counts.roads.toLocaleString()} roads, ` +
-    `${skel.counts.waterLines.toLocaleString()} waterways, heightmap ${hm.min}…${hm.max} m.`;
+  document.getElementById('notes').textContent = '';
 }
 
 // --- settlement markers + fly-to ---
@@ -210,7 +207,7 @@ for (const s of skel.settlements) {
   document.getElementById('fly').appendChild(btn);
 }
 document.getElementById('stats').innerHTML =
-  `<strong>Howe Sound head</strong> — real GIS skeleton, original world.<br>` +
+  `<strong>Howe Sound head</strong>.<br>` +
   `${skel.counts.buildings.toLocaleString()} buildings · ${skel.counts.roads.toLocaleString()} roads · ` +
   `${skel.counts.forestPolygons} forest polygons`;
 
