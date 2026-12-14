@@ -3871,6 +3871,17 @@
       "Yield": 74
     }
   },
+  "95f677734132aca23c8c80292abc86992f410f183e8acebf759dcce8a5a77a91": {
+    "key": "register/calder_vestry",
+    "frames": {
+      "Idle": 118,
+      "Move": 46,
+      "Attack": 96,
+      "Hit": 27,
+      "Victory": 108,
+      "Yield": 84
+    }
+  },
   "e7cd32be9c31692e16d1aed0955b42eea9ec0edb9970845edf61cd51bf571146": {
     "key": "register/choir_cicada",
     "frames": {
@@ -4003,6 +4014,17 @@
       "Yield": 76
     }
   },
+  "cfde79adee28c46ee5225e5497b9315cb4f639174e9e247a83d06a5e0d8e65e4": {
+    "key": "register/garth_mora",
+    "frames": {
+      "Idle": 112,
+      "Move": 44,
+      "Attack": 92,
+      "Hit": 24,
+      "Victory": 98,
+      "Yield": 82
+    }
+  },
   "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495": {
     "key": "register/gorath_of_the_glove",
     "frames": {
@@ -4122,6 +4144,17 @@
       "Hit": 24,
       "Victory": 101,
       "Yield": 84
+    }
+  },
+  "8962e208353ab042badfd4998136d9e1b9071f73cb18afbf163ac34b2d5741d8": {
+    "key": "register/istel_hake",
+    "frames": {
+      "Idle": 128,
+      "Move": 54,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 117,
+      "Yield": 89
     }
   },
   "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e": {
@@ -4584,6 +4617,17 @@
       "Hit": 24,
       "Victory": 90,
       "Yield": 78
+    }
+  },
+  "3429c9da4104f43dfff01241bfc1ee936c882090f491128f41e8815ba4fcfc3f": {
+    "key": "register/vesta_sill",
+    "frames": {
+      "Idle": 126,
+      "Move": 44,
+      "Attack": 88,
+      "Hit": 26,
+      "Victory": 108,
+      "Yield": 86
     }
   },
   "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4": {

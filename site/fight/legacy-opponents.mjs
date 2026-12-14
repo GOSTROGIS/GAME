@@ -920,6 +920,30 @@ export const legacyProfiles={
     move:[46,1.24,0,2.11,'Five shutters light in sequence. Step clear as both shadows turn to face you.',.59],
     recovery:1.04
   },
+  garth_mora:{
+    group:'register',catalog:'register',register:'brine_caravan',name:'Garth Mora',region:'Salt Waste',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:2,resolve:1},
+    move:[47,2.52,0,2.21,'He tilts his ear to the last gourd. Cross the train as the hook drops.',.53],
+    recovery:1.01
+  },
+  vesta_sill:{
+    group:'register',catalog:'register',register:'white_wells',name:'Vesta Sill',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:1,endurance:2,dexterity:1,resolve:3,focus:3},
+    move:[39,2.043,0,2.286,'The bucket rises as she draws back the measure. Step past the copper rim before it falls.',.58],
+    recovery:.99
+  },
+  calder_vestry:{
+    group:'register',catalog:'register',register:'bitter_guard',name:'Calder Vestry',region:'Salt Watch',
+    opponentTraining:{vigor:3,endurance:2,strength:3,resolve:2},
+    move:[55,2.972,0,2.290,'He tips the spoon. Leave the ring before the five salt clusters fall.',{radius:.627,engage:2.345}],
+    recovery:1.125
+  },
+  istel_hake:{
+    group:'register',catalog:'register',register:'chain_divers',name:'Istel Hake',region:'Anchor Field',
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:2,resolve:1},
+    move:[42,2.617,0,2.136,'Istel raises the salt pane. Step clear of the chain before the bell sounds.',.55],
+    recovery:1.07
+  },
   sera_dusk:{
     group:'cast',name:'Sera Dusk',region:'Graven March',
     opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:2,resolve:3},

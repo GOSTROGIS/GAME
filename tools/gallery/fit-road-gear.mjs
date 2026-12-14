@@ -82,7 +82,7 @@ const seams={
 const Y=new T.Vector3(0,1,0),round=x=>Number(x.toFixed(6));
 function measure(id,spec,scene){
  const [shoulders,wrists]=rigging[id]??arms('Arm#','Forearm#');
- const head=({eska_rill:'Visor','vesper-cant':'head',drowned_deacon:'Halo',veksa_nine_masks:'Mask8',halon_breck:'Ear1',vessa_spurway:'Ear1'})[id]??'Head';
+ const head=({istel_hake:'Hood',eska_rill:'Visor','vesper-cant':'head',drowned_deacon:'Halo',veksa_nine_masks:'Mask8',halon_breck:'Ear1',vessa_spurway:'Ear1'})[id]??'Head';
  const headings={head:[head],shoulders,wrists};
  const yaw=(spec.yaw??0)*Math.PI/180;
  let index=0;

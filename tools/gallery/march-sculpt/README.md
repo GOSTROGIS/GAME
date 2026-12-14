@@ -1284,7 +1284,7 @@ Export each leader with Blender and a destination GLB after `--`. Review both be
 
 ### The empty chair
 
-Compare the old studies in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+Use the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) to compare each study with its original portrait. The first chair in the King’s aisle deals 27% of the displayed damage. Test both votes separately, then step back into the aisle during recovery. The returning chairs should pass harmlessly.
 
 * [The King of Ash Without a Country](../../../docs/animation/king-ash-without-country.gif) · `king.py` · The chairs strike on frames 53 and 57 at 24 fps.
 * [Sava Quiet](../../../docs/animation/sava-quiet-thirteenth-auditor.gif) · `savaquiet.py` · Contact falls on frame 48 at 24 fps.
@@ -1294,7 +1294,7 @@ Compare the old studies in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.m
 
 ### The shadow at the hearing
 
-Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with each portrait. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+Check the five [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) findings against the new silhouettes. Track Arden’s spade tip against the off-centre mark 0.341 m left of the attack axis. Check Cail’s lowest vertex at frame 67 of Yield and confirm the hem stays above the floor.
 
 * [Arden Pike](../../../docs/animation/arden-pike-orchard-sexton.gif) · `arden.py` · Contact falls on frame 50 at 24 fps.
 * [Tesse Amble](../../../docs/animation/tesse-amble-shadow-midwife.gif) · `tesse.py` · Contact falls on frame 46 at 24 fps.
@@ -1304,10 +1304,19 @@ Compare the original review notes in the [cast audit](../../../docs/NON-MARCH-CA
 
 ### The paper ring
 
-For Sera Dusk compare the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md) with the original letter-cart painting. For the four new register leaders check the faction portrait and rear construction. Review the new silhouettes from the rear as well as from the combat camera, then check that the last frame of each warning agrees with the contact in the Yard.
+Compare Sera Dusk with the original letter-cart painting in the [cast audit](../../../docs/NON-MARCH-CAST-AUDIT.md). Confirm Stellan’s head gear sits above the brow. Check that Mirla’s basket follows the shoulder pad, Luthra holds both ends of the thread, and Ursella’s pan falls as the print appears.
 
 * [Sera Dusk](../../../docs/animation/sera-dusk.gif) · `sera.py` · Contact falls on frame 44 at 24 fps.
 * [Mirla Seton](../../../docs/animation/mirla-seton.gif) · `mirla.py` · Contact falls on frame 48 at 24 fps.
 * [Luthra Sift](../../../docs/animation/luthra-sift.gif) · `luthra.py` · Contact falls on frame 49 at 24 fps.
 * [Stellan Kay](../../../docs/animation/stellan-kay.gif) · `stellan.py` · Contact falls on frame 55 at 24 fps.
 * [Ursella Finch](../../../docs/animation/ursella-finch.gif) · `ursella.py` · Contact falls on frame 49 at 24 fps.
+
+### The axle under the well
+
+Check the bucket rim and spoon from the combat camera, then follow the last gourd from behind Garth. Istel’s head gear attaches to the copper shell on the `Hood` joint. Keep that joint on the upper flange when measuring sockets so the opening stays clear.
+
+* [Garth Mora](../../../docs/animation/garth-mora.gif) · `garth.py` · Contact falls on frame 47 at 24 fps.
+* [Vesta Sill](../../../docs/animation/vesta-sill.gif) · `vesta.py` · Contact falls on frame 39 at 24 fps.
+* [Calder Vestry](../../../docs/animation/calder-vestry.gif) · `calder.py` · Contact falls on frame 55 at 24 fps.
+* [Istel Hake](../../../docs/animation/istel-hake.gif) · `istel.py` · Contact falls on frame 42 at 24 fps.

@@ -8,6 +8,10 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "istel_hake": (128, 54, 88, 28, 117, 89),
+    "calder_vestry": (118, 46, 96, 27, 108, 84),
+    "vesta_sill": (126, 44, 88, 26, 108, 86),
+    "garth_mora": (112, 44, 92, 24, 98, 82),
     "ursella_finch": (114, 48, 98, 26, 109, 86),
     "luthra_sift": (132, 46, 96, 30, 114, 90),
     "stellan_kay": (114, 46, 100, 30, 116, 84),
@@ -448,6 +452,10 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "istel_hake",
+    "calder_vestry",
+    "vesta_sill",
+    "garth_mora",
     "ursella_finch",
     "luthra_sift",
     "stellan_kay",
@@ -1589,6 +1597,139 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "istel_hake":
+        assert {
+            "Hood",
+            "Rag",
+            "Bail",
+            "Tongue",
+            "Salt",
+            "Temple.1",
+            "Temple.-1",
+            "Pad.1",
+            "Pad.-1",
+            "Air.1",
+            "Air.-1",
+        } <= moving
+
+        def istel_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for parent, child in (
+            ("Hand.1", "Salt"),
+            ("Hand.-1", "Bail"),
+            ("Head", "Hood"),
+        ):
+            rel = np.linalg.inv(istel_track(parent)) @ istel_track(child)
+            assert abs(rel - rel[0]).max() < 0.0001
+        for s in (-1, 1):
+            forearm = np.linalg.inv(istel_track(f"Forearm.{s}")) @ istel_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = istel_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.111 and np.ptp(foot[:, 1, 3]) > 0.407
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        before = "Bail"
+        for link in [*(f"Cable.{i}" for i in range(7)), "Tongue"]:
+            pivot = np.linalg.inv(istel_track(before)) @ istel_track(link)
+            assert np.ptp(pivot[:, :3, 3], axis=0).max() < 0.0001
+            before = link
+        wave = np.linalg.norm(istel_track("Toll")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert wave.argmax() == 42 and wave[42] > 0.999
+            assert np.ptp(istel_track("Tongue")[:, 1, 3]) > 1.16
+        else:
+            assert wave.max() < 0.001
+
+    if actor == "calder_vestry":
+
+        def calder_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for hand, prop in [("Hand.-1", "Assay"), ("Hand.1", "Cellar")]:
+            hold = np.linalg.inv(calder_track(hand)) @ calder_track(prop)
+            assert abs(hold - hold[0]).max() < 0.0001
+        if name == "Attack":
+            for s in (-1, 1):
+                foot = calder_track(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+            assert (
+                np.linalg.norm(
+                    calder_track("Salt.2")[55, :3, 3]
+                    - [0, -2.345, 1.164 + 0.176 * np.sin(4.2)]
+                )
+                < 0.001
+            )
+        if name == "Move":
+            left, right = [calder_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.112
+            for ankle in [left, right]:
+                assert np.ptp(ankle[:, 1, 3]) > 0.338
+                assert np.ptp(ankle[:, 2, 3]) > 0.089
+
+    if actor == "vesta_sill":
+
+        def wells(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        for s, item in [(-1, "Handle"), (1, "Measure")]:
+            assert {item, f"Veil.{s}", f"Drop.{s}"} <= moving
+            hold = np.linalg.inv(wells(f"Hand.{s}")) @ wells(item)
+            assert abs(hold - hold[0]).max() < 0.0001
+            if name == "Attack":
+                foot = wells(f"Foot.{s}")
+                assert abs(foot - foot[0]).max() < 0.0001
+        if name == "Move":
+            l, r = [wells(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(l[:, 2, 3] - r[:, 2, 3]) > 0.075
+            assert np.min(l[:, 2, 3] - r[:, 2, 3]) < -0.075
+        if name == "Attack":
+            assert "Bucket" in moving and "Water" in moving
+            for parent, child in [("Handle", "Bucket"), ("Bucket", "Water")]:
+                relation = np.linalg.inv(wells(parent)) @ wells(child)
+                assert abs(relation[:, :3, 3] - relation[0, :3, 3]).max() < 0.0001
+            # Measure from the crown of the turquoise ring, in rig space.
+            local = rig.data.bones["Measure"].matrix_local
+            pos = np.array([0.418, -0.464, 2.275, 1])
+            tip = (wells("Measure") @ np.linalg.inv(np.array(local)) @ pos)[:, :3]
+            assert np.argmin(tip[:, 1]) == 39 and tip[39, 1] < -1.79
+            assert tip[39, 2] > 1 and tip[45, 2] < 0.72
+
+    if actor == "garth_mora":
+
+        def guide_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {"Crook", "Compass", "Beard", "Veil", "Cloth", "Lead"} <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(guide_track(parent)) @ guide_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            pinned(f"Hand.{s}", "Crook" if s < 0 else "Compass")
+            foot = guide_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:23] if s < 0 else foot[22:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+        pinned("Crook", "Lead")
+        for i in range(6):
+            label = f"Gourd{i}"
+            assert label in moving
+            pinned("Root", label)
+        if name == "Attack":
+            hook = guide_track("Lead")[:, :3, 3]
+            assert hook[:, 1].argmin() == 47 and abs(hook[47, 0]) < 0.046
+            assert hook[47, 1] < -1.51 and 1.41 < hook[47, 2] < 1.44
+
     if actor == "ursella_finch":
         assert {
             "Beam",

@@ -68,6 +68,18 @@ test('the five letter-cart leaders keep their house assignments and separate tra
   checkOpponentPresets(['sera_dusk',...Object.keys(leaders)]);
 });
 
+test('the the axle under the well leaders plan distinct builds at equal training cost',()=>{
+  const leaders={"garth_mora": "brine_caravan", "vesta_sill": "white_wells", "calder_vestry": "bitter_guard", "istel_hake": "chain_divers"};
+  for(const [id,house] of Object.entries(leaders)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(leaders));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

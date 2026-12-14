@@ -1,5 +1,5 @@
 {
-  "revision": "5f966a91895e9b36ea8f79cf22c024256d5512b6",
+  "revision": "6bc1f975eedf5e7b5bd4c32f30d391cce8c73255",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -7765,6 +7765,50 @@
       "studio": {
         "commit": "5f966a91895e9b36ea8f79cf22c024256d5512b6",
         "timestamp": 1797207242
+      }
+    },
+    "register/garth_mora": {
+      "model": "work/actor-drafts/register/garth_mora/courtyard/model.glb",
+      "sha256": "cfde79adee28c46ee5225e5497b9315cb4f639174e9e247a83d06a5e0d8e65e4",
+      "bytes": 12777744,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6bc1f975eedf5e7b5bd4c32f30d391cce8c73255",
+        "timestamp": 1797207688
+      }
+    },
+    "register/vesta_sill": {
+      "model": "work/actor-drafts/register/vesta_sill/courtyard/model.glb",
+      "sha256": "3429c9da4104f43dfff01241bfc1ee936c882090f491128f41e8815ba4fcfc3f",
+      "bytes": 12314664,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6bc1f975eedf5e7b5bd4c32f30d391cce8c73255",
+        "timestamp": 1797207688
+      }
+    },
+    "register/calder_vestry": {
+      "model": "work/actor-drafts/register/calder_vestry/courtyard/model.glb",
+      "sha256": "95f677734132aca23c8c80292abc86992f410f183e8acebf759dcce8a5a77a91",
+      "bytes": 9880400,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6bc1f975eedf5e7b5bd4c32f30d391cce8c73255",
+        "timestamp": 1797207688
+      }
+    },
+    "register/istel_hake": {
+      "model": "work/actor-drafts/register/istel_hake/courtyard/model.glb",
+      "sha256": "8962e208353ab042badfd4998136d9e1b9071f73cb18afbf163ac34b2d5741d8",
+      "bytes": 11237052,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "6bc1f975eedf5e7b5bd4c32f30d391cce8c73255",
+        "timestamp": 1797207688
       }
     }
   }

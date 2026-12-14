@@ -1126,6 +1126,40 @@ Ursella recognised the baker by the old burn on his thumb. His bride had died at
 
 Ursella raises the bitten loaf. Sidestep the golden paw print when the wax pan drops. Contact falls on frame 49 at 24 fps.
 
+## The axle under the well
+
+### Garth Mora
+
+[Strike](animation/garth-mora.gif) · [Four views](../site/model-catalog/views/register-garth_mora.webp) · [Face study](garth-mora-face.jpg)
+
+The seventh wagon’s axle squealed once between every turn of the windlass. Garth took the driver’s wife to hear it. She recognised the little skip her husband used to put in a waltz and asked Vesta to draw one last bucket.
+
+He tilts his ear to the last gourd. Cross the train as the hook drops. Contact falls on frame 47 at 24 fps.
+
+### Vesta Sill
+
+[Strike](animation/vesta-sill.gif) · [Four views](../site/model-catalog/views/register-vesta_sill.webp) · [Face study](vesta-sill-face.jpg)
+
+Vesta stopped the windlass. The axle kept turning. She let down her sounding rod until a kitchen spoon caught on the hook. In the hollow of the spoon lay a wet rushlight from the Fen Post.
+
+The bucket rises as she draws back the measure. Step past the copper rim before it falls. Contact falls on frame 39 at 24 fps.
+
+### Calder Vestry
+
+[Strike](animation/calder-vestry.gif) · [Four views](../site/model-catalog/views/register-calder_vestry.webp) · [Face study](calder-vestry-face.jpg)
+
+Calder knew the spoon by the bite marks along the handle. He had bitten down on it the night the gaoler pulled his tooth. He took the nursery key off his neck and walked to Anchor Field.
+
+He tips the spoon. Leave the ring before the five salt clusters fall. Contact falls on frame 55 at 24 fps.
+
+### Istel Hake
+
+[Strike](animation/istel-hake.gif) · [Four views](../site/model-catalog/views/register-istel_hake.webp) · [Face study](istel-hake-face.jpg)
+
+The key fitted a lock on Istel’s public chain. She opened it underwater. On the far side of the glass, a driver lay beating time against the pane. She held up the spoon so he could see the reflection of his wife.
+
+Istel raises the salt pane. Step clear of the chain before the bell sounds. Contact falls on frame 42 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

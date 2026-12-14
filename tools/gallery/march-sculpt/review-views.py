@@ -3655,6 +3655,66 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "garth_mora":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (-0.052, 0.019, 1.111), 2.556),
+                    (1.538, 0.047, (-0.052, 0.019, 1.111), 2.556),
+                    (3.14, 0.037, (-0.052, 0.019, 1.111), 2.556),
+                    (0.506, 0.174, (-0.052, 0.019, 1.111), 2.556),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "vesta_sill":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0.011, -0.124, 1.124), 2.649),
+                    (1.431, 0.064, (0.011, -0.124, 1.124), 2.649),
+                    (3.14, 0.037, (0.011, -0.124, 1.124), 2.649),
+                    (-0.617, 0.141, (0.011, -0.124, 1.124), 2.649),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "calder_vestry":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.197), 2.709),
+                    (1.454, 0.047, (0, -0.053, 1.197), 2.709),
+                    (3.14, 0.037, (0, -0.053, 1.197), 2.709),
+                    (0.548, 0.151, (0, -0.053, 1.197), 2.709),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "istel_hake":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.117, 1.105), 2.397),
+                    (1.454, 0.047, (0, -0.117, 1.105), 2.397),
+                    (3.14, 0.037, (0, -0.117, 1.105), 2.397),
+                    (-0.548, 0.151, (0, -0.117, 1.105), 2.397),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)
