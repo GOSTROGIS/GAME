@@ -56,6 +56,11 @@ function bind(model,yaw,form,id){
     else if(id==='breathless_note'&&n==='curl')part='turnbreathlessnote';
     else if(id==='interval_thief'&&/^iris-?1$/.test(n))part='turnintervalthief';
     else if(id==='tooth_rook'&&/^wing-?1$/.test(n))part='turntoothrook';
+    else if(id==='marrow_factor'&&/^jaw-?1$/.test(n))part='turnmarrowfactor';
+    else if(id==='pelvis_paladin'&&/^girdle[0-3]$/.test(n))part=/[02]$/.test(n)?'turnpelvispaladin':'innerRing';
+    else if(id==='needle_pilgrim'&&/^vane-?1$/.test(n))part='turnneedlepilgrim';
+    else if(id==='rope_larva'&&n==='tail')part='turnropelarva';
+    else if(id==='vesper_engine'&&n==='wheel')part='turnvesperengine';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -261,6 +266,12 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turnbreathlessnote':return [name==='Sigil'?8*hit:0,0,0];
     case 'turnintervalthief':return [0,name==='Sigil'?s*8*hit:0,0];
     case 'turntoothrook':return [0,0,name==='Dart'?s*8*hit:0];
+    case 'turnmarrowfactor':return [name==='Guard'?s*5*breath:0,0,0];
+    case 'innerRing':return [0,name==='Guard'?-6*breath:0,0];
+    case 'turnpelvispaladin':return [0,name==='Guard'?6*breath:0,0];
+    case 'turnneedlepilgrim':return [0,0,name==='Sigil'?s*8*hit:0];
+    case 'turnropelarva':return [0,name==='Guard'?8*breath:0,0];
+    case 'turnvesperengine':return [name==='Sigil'?8*hit:0,0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the

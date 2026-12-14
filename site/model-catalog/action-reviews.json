@@ -5584,5 +5584,89 @@
       "combat": "757ac65f13cb08830db7ca6f3b99b3d36f67e3f014ec45940cbd0cf2c8330180"
     },
     "sheetSha256": "221bdaa75f32b27115c20307dd0b1d6890ce7a6e05144fd8480819d66bc7c93d"
+  },
+  "bestiary/marrow_factor": {
+    "sha256": "cb2295b1929ff5fda44b426a895674f210029e73403fff9ca1b3b9c6609bf4a7",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/marrow-factor-v1.png",
+    "portraitSha256": "129491dcd6fbc23aba349f76e1bc47dea2cca6701c662424e0a74033834a4262",
+    "silhouette": "Two rounded skulls balance an abacus with fifteen marrow pearls. The beads cross in five short runs as the heavier jaw swings into the foreground.",
+    "rear": "Five offset rods disappear into vertebral sockets behind the jaw hinges. Fine cracks follow the domed crania and the exposed ends of the rods carry small bone caps.",
+    "views": {
+      "study": "4f96cb465b918a8222a95b42a9ee2624810fab9d040b62c4d22ec6b96e1781f8",
+      "side": "ca1c4c5f11ad7dc900e139b600bb9fb1523ffc7a01867c6058cd754db4a97e66",
+      "rear": "89ae5f013b7f4dab317f683b6e35f2fdefbdc2fbd25f6c1961aeba48bbbbe51f",
+      "combat": "d7a62023ed4037df31e8bbc7e7828069fdd9c52b6edff6d88fcf7cc529953783"
+    },
+    "sheetSha256": "19743bb395065dd2be2d53089e5fa9c9d1724da6eace7ff3d442733c0bd37ae2"
+  },
+  "bestiary/pelvis_paladin": {
+    "sha256": "87d5aa746f482388d30ad92ab34c8e5c3b1f96839734972b99769177cd177ab8",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/pelvis-paladin-v1.png",
+    "portraitSha256": "72d3e048f3ddcbcc1c3a1db9c1522dd84ce0b25cba17e3b65e017219241e428d",
+    "silhouette": "Four nested girdles rotate around an open core. Broad iliac crests fold around paired through-sockets and a separate eleven-link tail.",
+    "rear": "The largest arch rolls over its own edge. Cord bindings and transverse bridges leave open gaps between the recessed layers.",
+    "views": {
+      "study": "8803aad65de2f551a8de66c9409843eba1ef936fdb85d64e62dc4a00ffc6ac84",
+      "side": "78835ca4220a2c07c529164b0000202f3ed9e440681c30099a1ee98252e2a48f",
+      "rear": "31fdb9389e7c8fee6f035139ff393e0bc72c80942ac785c1aee83dfe83478958",
+      "combat": "7be050bc8a1c031be96c318112d354f8a192a226b9daa510b309d7348f9df524"
+    },
+    "sheetSha256": "85513c0f568b92831faa94cd8fb2a46db603edec0558f31eb13dd90672149b19"
+  },
+  "bestiary/rope_larva": {
+    "sha256": "2199ecff9a32ea61ff7ec6e091c346804601bd22dc15e2e9b44e84db16878c52",
+    "portrait": "assets/bestiary/forms/bell-revenants/rope-larva-v3.png",
+    "portraitSha256": "559626214daf340e94fcd6e49fd8ec619315a13f2942a24a63bceefbfb6c7ffe",
+    "silhouette": "A bell rope encloses a pewter skeleton with independent ribs and a swinging clapper. Two twisting ends disappear into individual strands.",
+    "rear": "All three courses pass behind the hollow centre. Four smaller cords spiral around each with narrow strands visible in each twisting valley.",
+    "views": {
+      "study": "9a71083fce9780d276df4a3414884f2990cb1d2454949eb06037bd174c3d4fa7",
+      "side": "fe03f20686885efc12cd3626b7b30769d78b78406c35d522e49f546162a953ca",
+      "rear": "9cf3b3d5dfad52335d1766bc1701e6ec5d32c4d04b494783f367afe843fa0cb3",
+      "combat": "796cd463c96c1694aa0ecd52a5db13de5fab8d4b8e46a5b0242fcb68f4d1722b"
+    },
+    "sheetSha256": "a39e757450e50be5afa336c57c9fbe286fdefcb242e9f00a17509aec22c1d687"
+  },
+  "bestiary/echo_sutler": {
+    "sha256": "296f89a0e82ba506e74090541077396b07f32686b403c6daa65664b9baabf821",
+    "portrait": "assets/bestiary/forms/bell-revenants/echo-sutler-v1.png",
+    "portraitSha256": "7efcdb02f54ab1a9cd1ad9c94e1d6166b8ec91d80f3173f102d856d9fd9945d3",
+    "silhouette": "Eight trade bells flank a miniature gate above three swinging prices. The doors part as an amber figure projects from the shelf.",
+    "rear": "The shelf fronts project beyond a narrow back yoke. The two harness straps cross on metal studs, with the longer price chains visible below.",
+    "views": {
+      "study": "82d4ff2eb65c50512b6d7517d974850e4d5aaf12a6e208289614bf32f0fc56d7",
+      "side": "11c6901e6cd7502dbc20207708986d56ada6c674283a30bdc1538f869ff6f8f1",
+      "rear": "551593ead15eaf5460ba95290286734794ec7d37e4a37d23d82d196eef15e879",
+      "combat": "28cadd01c2acee7a145d9912df675fb00ddee68efeb30c77b01d45b77b93d764"
+    },
+    "sheetSha256": "1ddc0225588e49ccb7e45f41f6d8c368cc221f862d16fb2a3ccb1b0572c0baea"
+  },
+  "bestiary/vesper_engine": {
+    "sha256": "8acc9877ea1c508eb0b0d96e5953f26415649cc84a95d18c507ee340d8374d7d",
+    "portrait": "assets/bestiary/forms/bell-revenants/vesper-engine-v2.png",
+    "portraitSha256": "98f4ff5ea4fc7e3bbb8b8f78a5a45e6910d68eba1252130e2b4ca8342c3c7c1d",
+    "silhouette": "An open keyhole framed by three counter-rotating housings. The dome shelters a bell above the wheel. Three tower weights mark the route before the handbell comes down.",
+    "rear": "An exposed rear keyway leads into the absent ringer. The cable triangle hangs at three different depths and pendant chains swing under the arms.",
+    "views": {
+      "study": "4c1715f7528d8e70c32aafa2e8d7bf2dddcf949d98784a0ba76e5b08710cdfbc",
+      "side": "3b50999baf5ccdb5dd895f73dd8e8358f5d6e2dc6cea1579e1ea8b8045a9c1c3",
+      "rear": "5af2f404ddfa59651bedf8091ea2378001393adb35d111261e76b9225adb011b",
+      "combat": "65d451754a273f18b65e88ce10d2c121cf210b86cd5baa02b4a70baffbb0bfdd"
+    },
+    "sheetSha256": "01281428d0d03d3360929dd326ebd6f18fc72d186b14600a6d56b901332a1d45"
+  },
+  "bestiary/needle_pilgrim": {
+    "sha256": "f0a793be5ea058e8682aba36fb3ee010e7376841cfab6ac61a84ede0dc91cea3",
+    "portrait": "assets/bestiary/forms/salt-waste/needle-pilgrim-v3.png",
+    "portraitSha256": "7cc5a89a4cfeb5d48e10992edc19a619755628e28720a2da90f97fd04ed53a35",
+    "silhouette": "An immense blue needle balances a cataract of windblown robes. Its eastern vane lifts ahead of the fall.",
+    "rear": "Twelve separately hinged folds carry a continuous worn weave, pierced hems and knotted threads across the back. Salt trails east from the wrapped collar.",
+    "views": {
+      "study": "3fdb66086bde9436185305a86ed8f6fe546f0becafa70ee23922797a2ddfc7eb",
+      "side": "7c234b1278dc159afbf76ed2bbd768440f7bd6a65c7ad0d04ceb8fab5ba8cf8e",
+      "rear": "00f4c601dba5c59097be94584262da243c692a3987a0dcd7800277b2bf0de89a",
+      "combat": "f3c1fe903c10dc7a82f9f1964f9bccd541d29f79730f10d338618dde4649124c"
+    },
+    "sheetSha256": "d4e8d1d867ee77bf30a29b4a3a15f138cbca02646ce7df132d222b3b26c6c7fe"
   }
 }

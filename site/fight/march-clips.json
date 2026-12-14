@@ -747,6 +747,17 @@
       "Yield": 88
     }
   },
+  "296f89a0e82ba506e74090541077396b07f32686b403c6daa65664b9baabf821": {
+    "key": "bestiary/echo_sutler",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324": {
     "key": "bestiary/eelgrass_strangler",
     "frames": {
@@ -1264,6 +1275,17 @@
       "Yield": 49
     }
   },
+  "cb2295b1929ff5fda44b426a895674f210029e73403fff9ca1b3b9c6609bf4a7": {
+    "key": "bestiary/marrow_factor",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "ba3c4207f9282dde6353098a928b7b4ac537a92de3b67a9573b704ee3abc41f7": {
     "key": "bestiary/marshal_vesk_unreported",
     "frames": {
@@ -1451,6 +1473,17 @@
       "Yield": 94
     }
   },
+  "f0a793be5ea058e8682aba36fb3ee010e7376841cfab6ac61a84ede0dc91cea3": {
+    "key": "bestiary/needle_pilgrim",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "4cc38f42aaac5091f18a6c26d28278adbe6def3540abc3ef91ec262a40dd1ed7": {
     "key": "bestiary/night_physician",
     "frames": {
@@ -1636,6 +1669,17 @@
       "Hit": 22,
       "Victory": 76,
       "Yield": 58
+    }
+  },
+  "87d5aa746f482388d30ad92ab34c8e5c3b1f96839734972b99769177cd177ab8": {
+    "key": "bestiary/pelvis_paladin",
+    "frames": {
+      "Idle": 128,
+      "Move": 58,
+      "Attack": 96,
+      "Hit": 36,
+      "Victory": 112,
+      "Yield": 92
     }
   },
   "c7674cda76b048d8495a1a6372dbe4bbc33c38e9b650a79098ea6e4d315c63ea": {
@@ -1943,6 +1987,17 @@
       "Attack": 89,
       "Hit": 27,
       "Victory": 111,
+      "Yield": 91
+    }
+  },
+  "2199ecff9a32ea61ff7ec6e091c346804601bd22dc15e2e9b44e84db16878c52": {
+    "key": "bestiary/rope_larva",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
       "Yield": 91
     }
   },
@@ -2703,6 +2758,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "8acc9877ea1c508eb0b0d96e5953f26415649cc84a95d18c507ee340d8374d7d": {
+    "key": "bestiary/vesper_engine",
+    "frames": {
+      "Idle": 152,
+      "Move": 54,
+      "Attack": 138,
+      "Hit": 41,
+      "Victory": 149,
+      "Yield": 113
     }
   },
   "8c0598fa04d4a4893eb68b55c58ec5de76131e4223f1947514e7e01413e738ed": {

@@ -1981,6 +1981,37 @@ export const legacyProfiles={
     move:[49,1.206,0,1.916,'Guard when the breast teeth part. Wait for the false bite to close.',.58],
     recovery:1.23
   },
+  marrow_factor:{
+    group:'bestiary',name:'Marrow Factor',region:'Hollow Abbey',
+    move:[48,2.66,0,.822,'Five rows click across the spine. Circle the empty end before the heavier skull swings in.',.58],
+    recovery:1.13
+  },
+  pelvis_paladin:{
+    group:'bestiary',name:'Pelvis Paladin',region:'Hollow Abbey',
+    move:[47,2.219,0,2.591,'Step aside when the four sockets line up.',.244],
+    recovery:1.22
+  },
+  rope_larva:{
+    group:'bestiary',name:'Rope Larva',region:'Hollow Abbey',
+    move:[49,2.444,0,2.457,'The clapper kicks forward. Pass under the rising rings before the last toll.',.58],
+    recovery:1.23
+  },
+  echo_sutler:{
+    group:'bestiary',name:'Echo Sutler',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[51,1.61,0,2.180,'A gate opens on the middle shelf. Evade the offered memory as the last price bell rings.',.82],
+    recovery:1.21
+  },
+  vesper_engine:{
+    group:'bestiary',name:'Vesper Engine',region:'Hollow Abbey',
+    move:[86,2.985,0,2.891,'The towers rise in order. Cross the third shadow before the great handbell swings down.',{radius:0.871,engage:2.114,centers:[[-0.067,2.114]]}],
+    recovery:1.677
+  },
+  needle_pilgrim:{
+    group:'bestiary',name:'Needle Pilgrim',region:'Salt Waste Frontier',
+    move:[50,1.604,0,2.165,'Step west when the eastern robe edge lifts.',.554],
+    recovery:1.16
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

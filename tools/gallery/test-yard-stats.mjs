@@ -571,6 +571,25 @@ test('the silent road opens to three voices at Hollow Abbey',()=>{
   assert.deepEqual(disciplines('tooth_rook'),['melee', 'ranged']);
 });
 
+test('the evening bells and salt road keep their distinct rites',()=>{
+  checkOpponentPresets(['echo_sutler']);
+  assert.equal(battleStats('marrow_factor').anatomy.form,'chain');
+  assert(hasBeastVariants('bestiary/marrow_factor'));
+  assert.deepEqual(disciplines('marrow_factor'),['melee']);
+  assert.equal(battleStats('pelvis_paladin').anatomy.form,'carapace');
+  assert(hasBeastVariants('bestiary/pelvis_paladin'));
+  assert.deepEqual(disciplines('pelvis_paladin'),['melee']);
+  assert.equal(battleStats('needle_pilgrim').anatomy.form,'wraith');
+  assert(hasBeastVariants('bestiary/needle_pilgrim'));
+  assert.deepEqual(disciplines('needle_pilgrim'),['melee', 'magic']);
+  assert.equal(battleStats('rope_larva').anatomy.form,'worm');
+  assert(hasBeastVariants('bestiary/rope_larva'));
+  assert.deepEqual(disciplines('rope_larva'),['melee']);
+  assert.equal(battleStats('vesper_engine').anatomy.form,'bell');
+  assert(hasBeastVariants('bestiary/vesper_engine'));
+  assert.deepEqual(disciplines('vesper_engine'),['melee', 'magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

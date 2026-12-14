@@ -1,5 +1,5 @@
 {
-  "revision": "28bf54a041f7daa2223973e466582b076bcd4e12",
+  "revision": "d9cc53cfbfdcd82c7db6c0e97fc4b760397952b8",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2642,36 +2642,36 @@
       }
     },
     "bestiary/marrow_factor": {
-      "model": "work/actor-drafts/bestiary/marrow_factor/marrow-factor-authored.glb",
-      "sha256": "d36532a173ee1a3c3e46d03d2db7954bec6ab5d97145c0820bb821bea7952be1",
-      "bytes": 9860928,
+      "model": "work/actor-drafts/bestiary/marrow_factor/courtyard/model.glb",
+      "sha256": "cb2295b1929ff5fda44b426a895674f210029e73403fff9ca1b3b9c6609bf4a7",
+      "bytes": 6622192,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796961753,
-        "commit": "9cfa43fd7c881bddb9a6cbfccb2ac30e10d8bd9c"
+        "commit": "d9cc53cfbfdcd82c7db6c0e97fc4b760397952b8",
+        "timestamp": 1797225261
       }
     },
     "bestiary/pelvis_paladin": {
-      "model": "work/actor-drafts/bestiary/pelvis_paladin/pelvis-paladin-authored.glb",
-      "sha256": "d314bb76461d58162450d4fef879b796300a6b68dd2454bd92326df8dfe31494",
-      "bytes": 14575116,
+      "model": "work/actor-drafts/bestiary/pelvis_paladin/courtyard/model.glb",
+      "sha256": "87d5aa746f482388d30ad92ab34c8e5c3b1f96839734972b99769177cd177ab8",
+      "bytes": 7852980,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796961753,
-        "commit": "9cfa43fd7c881bddb9a6cbfccb2ac30e10d8bd9c"
+        "commit": "d9cc53cfbfdcd82c7db6c0e97fc4b760397952b8",
+        "timestamp": 1797225261
       }
     },
     "bestiary/rope_larva": {
-      "model": "work/actor-drafts/bestiary/rope_larva/rope-larva-authored.glb",
-      "sha256": "2c618e2d85bc7182f67d7af71b86253d9ce0fa7e3c78fe45311688fb343f32d3",
-      "bytes": 3590960,
+      "model": "work/actor-drafts/bestiary/rope_larva/courtyard/model.glb",
+      "sha256": "2199ecff9a32ea61ff7ec6e091c346804601bd22dc15e2e9b44e84db16878c52",
+      "bytes": 8808980,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "commit": "d9cc53cfbfdcd82c7db6c0e97fc4b760397952b8",
+        "timestamp": 1797225261
       }
     },
     "bestiary/cracked_acolyte": {
@@ -2686,36 +2686,36 @@
       }
     },
     "bestiary/echo_sutler": {
-      "model": "work/actor-drafts/bestiary/echo_sutler/echo-sutler-authored.glb",
-      "sha256": "fd7ccb1b49f6ab795eed7e54afedc00d345cddde58881e0b2421f8423e371370",
-      "bytes": 5455592,
+      "model": "work/actor-drafts/bestiary/echo_sutler/courtyard/model.glb",
+      "sha256": "296f89a0e82ba506e74090541077396b07f32686b403c6daa65664b9baabf821",
+      "bytes": 11742176,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796958468,
-        "commit": "4bf809d68aba95aa58561130cd230cd97e01056e"
+        "commit": "d9cc53cfbfdcd82c7db6c0e97fc4b760397952b8",
+        "timestamp": 1797225261
       }
     },
     "bestiary/vesper_engine": {
-      "model": "work/actor-drafts/bestiary/vesper_engine/vesper-engine-authored.glb",
-      "sha256": "1b6e63a098f2a72ab00856d5e4bb6f9e7d2797d8477c8172ba15224de665e251",
-      "bytes": 5344832,
+      "model": "work/actor-drafts/bestiary/vesper_engine/courtyard/model.glb",
+      "sha256": "8acc9877ea1c508eb0b0d96e5953f26415649cc84a95d18c507ee340d8374d7d",
+      "bytes": 6552000,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796958468,
-        "commit": "4bf809d68aba95aa58561130cd230cd97e01056e"
+        "commit": "d9cc53cfbfdcd82c7db6c0e97fc4b760397952b8",
+        "timestamp": 1797225261
       }
     },
     "bestiary/needle_pilgrim": {
-      "model": "work/actor-drafts/bestiary/needle_pilgrim/needle-pilgrim-authored.glb",
-      "sha256": "13fbe4cbd0102e92fa849f225251102c6653b0f60f5be5daac7b6ae89e6c48e8",
-      "bytes": 2854344,
+      "model": "work/actor-drafts/bestiary/needle_pilgrim/courtyard/model.glb",
+      "sha256": "f0a793be5ea058e8682aba36fb3ee010e7376841cfab6ac61a84ede0dc91cea3",
+      "bytes": 7767980,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "d9cc53cfbfdcd82c7db6c0e97fc4b760397952b8",
+        "timestamp": 1797225261
       }
     },
     "bestiary/compass_slug": {

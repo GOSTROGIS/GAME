@@ -2776,6 +2776,56 @@ At dawn a rook picked the cold word from the Page’s visor and carried it to th
 
 Guard when the breast teeth part. Wait for the false bite to close. Contact falls on frame 49 at 24 fps.
 
+## The price of an echo
+
+### Marrow Factor
+
+[Strike](animation/marrow-factor.gif) · [Four views](../site/model-catalog/views/bestiary-marrow_factor.webp) · [Face study](marrow-factor-face.jpg)
+
+A clerk made of skulls pushed a bead along a spine. The value of the word had doubled on the flight across the roof.
+
+Five rows click across the spine. Circle the empty end before the heavier skull swings in. Contact falls on frame 48 at 24 fps.
+
+### Pelvis Paladin
+
+[Strike](animation/pelvis-paladin.gif) · [Four views](../site/model-catalog/views/bestiary-pelvis_paladin.webp) · [Face study](pelvis-paladin-face.jpg)
+
+The Paladin lifted a shield of nested bones. A bell rope wriggled free from underneath.
+
+Step aside when the four sockets line up. Contact falls on frame 47 at 24 fps.
+
+### Rope Larva
+
+[Strike](animation/rope-larva.gif) · [Four views](../site/model-catalog/views/bestiary-rope_larva.webp) · [Face study](rope-larva-face.jpg)
+
+Each time the keeper spoke, the larva climbed another inch up the sound of his voice. A clapper rattled inside it.
+
+The clapper kicks forward. Pass under the rising rings before the last toll. Contact falls on frame 49 at 24 fps.
+
+### Echo Sutler
+
+[Strike](animation/echo-sutler.gif) · [Four views](../site/model-catalog/views/bestiary-echo_sutler.webp) · [Face study](echo-sutler-face.jpg)
+
+The Sutler offered a whole row of bells for one memory of a mother calling her children indoors.
+
+A gate opens on the middle shelf. Evade the offered memory as the last price bell rings. Contact falls on frame 51 at 24 fps.
+
+### Vesper Engine
+
+[Strike](animation/vesper-engine.gif) · [Four views](../site/model-catalog/views/bestiary-vesper_engine.webp) · [Face study](vesper-engine-face.jpg)
+
+Three chests turned around an empty space and three bells answered. The last call came from somewhere east of the abbey.
+
+The towers rise in order. Cross the third shadow before the great handbell swings down. Contact falls on frame 86 at 24 fps.
+
+### Needle Pilgrim
+
+[Strike](animation/needle-pilgrim.gif) · [Four views](../site/model-catalog/views/bestiary-needle_pilgrim.webp) · [Face study](needle-pilgrim-face.jpg)
+
+On a plain of salt the Pilgrim leaned toward the call. When the echo died, a needle of shadow still pointed home.
+
+Step west when the eastern robe edge lifts. Contact falls on frame 50 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
