@@ -69,6 +69,17 @@ for(const [id,spec] of Object.entries(fighters)){
       const pose=t=>new T.Quaternion().fromArray(sample.evaluate(t));
       assert(Math.abs(pose(0).angleTo(pose(.5))-degrees*Math.PI/180)<.0001,why+' guard angle '+joint);
     }
+    if(clip.name==='Guard'&&id==='reliquary_millipede'){
+      const tail=clip.tracks.find(t=>t.name==='Tail.quaternion').createInterpolant();
+      const at=t=>new T.Quaternion().fromArray(tail.evaluate(t));
+      assert(Math.abs(at(0).angleTo(at(.5))-6*Math.PI/180)<.0001,why+' shell turn');
+      const guard=mixer.clipAction(clip).play();
+      for(let i=0;i<96;i++){
+        mixer.update(1/96);
+        footing().forEach((p,j)=>assert(p.distanceTo(atRest[j])<.0001,why+' drift '+feet[j].name));
+      }
+      guard.stop();
+    }
     if(clip.name==='Guard'&&id==='shard_tick'){
       for(const sign of [-1,1]){
         const track=clip.tracks.find(t=>t.name==='Hinges'+sign+'.quaternion');
@@ -139,6 +150,8 @@ for(const [id,spec] of Object.entries(fighters)){
       if(id=='lichen_back')checkPeak('Cap0',12,5.9*Math.PI/180);
       if(id=='widow_in_the_glass')for(const sign of [-1,1])checkPeak('Mirror'+sign,12,8.9*Math.PI/180);
       if(id=='ribcage_screecher')checkPeak('Resonance',12,4.9*Math.PI/180);
+      if(id=='ropewalker')checkPeak('Clapper',12,11.9*Math.PI/180);
+      if(id=='bell_without_tower')checkPeak('Crown',12,5.9*Math.PI/180);
       if(id==='vigil_stag')for(let i=0;i<16;i++)checkPeak('Tag'+i,4+i);
       if(id==='suture_scorpion')for(const sign of [-1,1])checkPeak('Pincer'+sign,12);
       if(id==='wick_fox')for(const sign of [-1,1])checkPeak('Tail'+sign,12);

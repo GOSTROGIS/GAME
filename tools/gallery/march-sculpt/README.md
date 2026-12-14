@@ -1824,3 +1824,23 @@ These recipes use the original GLBs from archive revision `28bf54a041f7daa222397
 | Recipe | Original archive path | SHA-256 of the model |
 |---|---|---|
 | `lichenback.py` | `actor-production/work/actor-drafts/bestiary/lichen_back/lichen-back-authored.glb` | `78bcfcdf09012ada51d751204e627963a16fe0464c50140060d9572d2af3ad0f` |
+
+### The bell at low tide
+
+Verify each human rig with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during each derived art, then compare each warning with the released strike.
+
+* [Borrowed Spine](../../../docs/animation/borrowed-spine.gif) · `borrowedspine.py` · Contact falls on frame 53 at 24 fps.
+* [Reliquary Millipede](../../../docs/animation/reliquary-millipede.gif) · `reliquarymillipede.py` · Contact falls on frame 49 at 24 fps.
+* [Ropewalker Revenant](../../../docs/animation/ropewalker.gif) · `ropewalker.py` · Contact falls on frame 46 at 24 fps.
+* [Clapper Squire](../../../docs/animation/clapper-squire.gif) · `clappersquire.py` · Contact falls on frame 50 at 24 fps.
+* [The Bell Without a Tower](../../../docs/animation/bell-without-tower.gif) · `bellwithouttower.py` · Contact falls on frame 48 at 24 fps.
+* [Coral Knuckle](../../../docs/animation/coral-knuckle.gif) · `coralknuckle.py` · Contact falls on frame 59 at 24 fps.
+
+These recipes use the original GLBs from archive revision `28bf54a041f7daa2223973e466582b076bcd4e12`. Check out that revision in a separate archive checkout with Git LFS, verify the model bytes and pass the listed file as `ORIGINAL.glb`.
+
+| Recipe | Original archive path | SHA-256 of the model |
+|---|---|---|
+| `borrowedspine.py` | `actor-production/work/actor-drafts/bestiary/borrowed_spine/borrowed-spine-authored.glb` | `4314ea15a2190954c19c1a9741c7bdb32994b084644e03e54acf40e5292217f8` |
+| `bellwithouttower.py` | `actor-production/work/actor-drafts/bestiary/bell_without_tower/bell-without-tower-authored.glb` | `c398bbe7838e200af68fd56aa653ea4ee1bcf7a1f0946255821907beecf9e0e5` |
+
+Run `clappersquire.py` from the GAME root. Keep the original [portrait](../../../assets/bestiary/forms/bell-revenants/clapper-squire-v1.png) available as the source texture.

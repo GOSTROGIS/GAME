@@ -1,4 +1,4 @@
-import { AnimationClip, Quaternion, QuaternionKeyframeTrack, Vector3 } from 'three';
+import { AnimationClip, Quaternion, QuaternionKeyframeTrack, VectorKeyframeTrack, Vector3 } from 'three';
 import { fighters } from './encounter.mjs';
 import { beastAnatomy } from './stats.mjs';
 import { disciplines } from './disciplines.mjs';
@@ -111,6 +111,9 @@ function bind(model,yaw,form,id){
     else if(id==='antlered_cairn'&&/^antler-?1$/.test(n))part='turnantleredcairn';
     else if(id==='widow_in_the_glass'&&/^mirror-?1$/.test(n))part='turnwidowintheglass';
     else if(id==='ribcage_screecher'&&n==='resonance')part='turnribcagescreecher';
+    else if(id==='borrowed_spine'&&n==='vertebra5')part='turnborrowedspine';
+    else if(id==='ropewalker'&&n==='clapper')part='turnropewalker';
+    else if(id==='bell_without_tower'&&n==='crown')part='turnbellwithouttower';
     else if(n==='head')part='head';
     else if(/^(neck|neck0|nape)$/.test(n))part='neck';
     else if(/^(jaw|lowerbeak|maw|mandible)$/.test(n))part='jaw';
@@ -371,6 +374,9 @@ function motion(name,body,t,{part,side:s,band}){
     case 'turnantleredcairn':return [name==='Guard'?s*5*breath:0,0,0];
     case 'turnwidowintheglass':return [0,name==='Dart'?s*9*hit:0,0];
     case 'turnribcagescreecher':return [name==='Dart'?5*hit:0,0,0];
+    case 'turnborrowedspine':return [0,name==='Guard'?5*breath:0,0];
+    case 'turnropewalker':return [0,0,name==='Sigil'?12*hit:0];
+    case 'turnbellwithouttower':return [0,name==='Sigil'?6*hit:0,0];
     case 'whistle':return [0,0,name==='Guard'?8*breath:0];
     case 'fork':return [0,0,name==='Sigil'?s*7*hit:0];
     // The four support arms and the two grips stay planted while the
@@ -403,6 +409,29 @@ function motion(name,body,t,{part,side:s,band}){
   }
 }
 
+// All 24 arches carry legs. As the rear reliquary swivels, undo that turn
+// at both hip sockets so the last pair of feet stays planted.
+function millipedeGuard(model){
+  const tail=model.getObjectByName('Tail');
+  const hips=tail.children.filter(b=>b.isBone);
+  const localUp=up.clone().applyQuaternion(tail.getWorldQuaternion(new Quaternion()).invert());
+  const times=Array.from({length:49},(_,i)=>i/48);
+  const turns=times.map(t=>new Quaternion().setFromAxisAngle(localUp,3*rad*(1-Math.cos(2*Math.PI*t))));
+  const rotations=turns.flatMap(q=>tail.quaternion.clone().multiply(q).toArray());
+  const tracks=[new QuaternionKeyframeTrack('Tail.quaternion',times,rotations)];
+  for(const hip of hips){
+    const positions=[],poses=[];
+    for(const turn of turns){
+      const undo=turn.clone().invert();
+      positions.push(...hip.position.clone().applyQuaternion(undo).toArray());
+      poses.push(...undo.multiply(hip.quaternion).toArray());
+    }
+    tracks.push(new VectorKeyframeTrack(hip.name+'.position',times,positions),
+      new QuaternionKeyframeTrack(hip.name+'.quaternion',times,poses));
+  }
+  return new AnimationClip('Guard',1,tracks);
+}
+
 export function beastArts(id,model,clips){
   const body=beastAnatomy(id);
   if(!body)return [];
@@ -415,6 +444,7 @@ export function beastArts(id,model,clips){
   const x=new Vector3(1,0,0),z=new Vector3(0,0,1);
   const q=new Quaternion(),axis=new Quaternion();
   return names.map(name=>{
+    if(id==='reliquary_millipede'&&name==='Guard')return millipedeGuard(model);
     const crush=name==='Crush',source=crush?attack:idle;
     const contact=spec.impact;
     const angle=rad*(clearance[id]??1);

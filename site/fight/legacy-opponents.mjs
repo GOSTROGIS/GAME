@@ -2333,6 +2333,39 @@ export const legacyProfiles={
     move:[53,2.822,0,1.765,'The long feathers part before the first pulse. Step past the hooked feet to escape the cone.',{radius:0.679,engage:2.143,centers:[[0.051,2.143]]}],
     recovery:1.582
   },
+  borrowed_spine:{
+    group:'bestiary',name:'Borrowed Spine',region:'Hollow Abbey',
+    move:[53,2.59,0,2.189,'The clicking runs from skull to skull. Dodge toward the first skull before the tail lashes forward.',.91],
+    recovery:1.24
+  },
+  reliquary_millipede:{
+    group:'bestiary',name:'Reliquary Millipede',region:'Hollow Abbey',
+    move:[49,2.290,0,1.410,'Gold feet lift in sequence. Back away when the middle of the arch rises.',.58],
+    recovery:1.23
+  },
+  ropewalker:{
+    group:'bestiary',name:'Ropewalker Revenant',region:'Hearthmere',
+    move:[46,2.482,0,3.197,'Cut across the swing when the ceiling rope draws tight.',{radius:0.406,engage:2.076}],
+    recovery:1.13
+  },
+  clapper_squire:{
+    group:'bestiary',name:'Clapper Squire',region:'Cinderward',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[50,1.568,0,2.202,'Wait for the second toll before closing the distance.',.411],
+    recovery:1.23
+  },
+  bell_without_tower:{
+    group:'bosses',catalog:'bestiary',name:'The Bell Without a Tower',region:'Hearthmere',
+    regionalCoats:true,training:{vigor:3,endurance:1,strength:2,resolve:2,focus:2},
+    move:[48,2.46,0,1.697,'The arch rises between the hands. Cross its threshold before the bell sinks.',.64],
+    recovery:1.31
+  },
+  coral_knuckle:{
+    group:'bestiary',name:'Coral Knuckle',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:1,resolve:2,focus:1},
+    move:[59,2.723,0,2.714,'Watch the upper chest light disappear behind the raised fist. Pass the opposite shoulder.',{radius:0.811,engage:1.912,centers:[[-0.16,1.912]]}],
+    recovery:1.774
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

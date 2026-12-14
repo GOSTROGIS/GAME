@@ -164,6 +164,17 @@
       "Yield": 52
     }
   },
+  "f570f3ae774a4136983311fe86305724aa86dfdf2f480bddea38e9a40781027a": {
+    "key": "bestiary/bell_without_tower",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "d5f92c1308516d855c003ad8993d3f6040405efd8caa904405e0635f76cce321": {
     "key": "bestiary/bilge_glutton",
     "frames": {
@@ -217,6 +228,17 @@
       "Hit": 29,
       "Victory": 98,
       "Yield": 79
+    }
+  },
+  "1851845b0493c62b94fbff0c82436d4e615334360eb4a158c19967dcf8d3de47": {
+    "key": "bestiary/borrowed_spine",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "337a1758afee3ce0cb5c498f9650408803e1057398dedc1710432b1c34eecf80": {
@@ -560,6 +582,17 @@
       "Yield": 38
     }
   },
+  "4fa2cfd50e7739d7e144a7751147e4fe9404054bed08556796feb3a02b5cb40e": {
+    "key": "bestiary/clapper_squire",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "aa9848780420de09fe3ff1100d43f42096b545731b3d4c2f6c6eb017faa4e550": {
     "key": "bestiary/clinker_page",
     "frames": {
@@ -646,6 +679,17 @@
       "Hit": 18,
       "Victory": 68,
       "Yield": 56
+    }
+  },
+  "3275b9bc89332912032f12751e8e499e138c743a7aa4c07eddeeb24e9a705f87": {
+    "key": "bestiary/coral_knuckle",
+    "frames": {
+      "Idle": 121,
+      "Move": 42,
+      "Attack": 111,
+      "Hit": 33,
+      "Victory": 137,
+      "Yield": 92
     }
   },
   "5c556479ee0c78e3d320b0f4234957433cdcc63bfa4fbe24294711028ea71cc9": {
@@ -2408,6 +2452,17 @@
       "Yield": 88
     }
   },
+  "f868f21e0037aec361be3f39de9f36088d6bc01fd170e5dd493d04ce1dd1b781": {
+    "key": "bestiary/reliquary_millipede",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "92acd22967f62372fec0ee2a98ac6b98ccae57a3b6832349bf0e9d4cee1a4485": {
     "key": "bestiary/resonance_beadle",
     "frames": {
@@ -2527,6 +2582,17 @@
       "Hit": 18,
       "Victory": 76,
       "Yield": 58
+    }
+  },
+  "fb5576c10c57ed32498ac0041de8df806653ce1f166eff7287a7e67c17bc992d": {
+    "key": "bestiary/ropewalker",
+    "frames": {
+      "Idle": 118,
+      "Move": 48,
+      "Attack": 86,
+      "Hit": 26,
+      "Victory": 96,
+      "Yield": 78
     }
   },
   "bf2a3a8f0b26478a4376bc0722046f95642a5185c31cc311d3b0d97dd4f69e16": {

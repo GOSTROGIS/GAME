@@ -7399,6 +7399,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "borrowed_spine":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.118, (0, -0.055, 1.287), 3.91),
+                    (1.454, 0.047, (0, 0.0, 1.287), 3.91),
+                    (3.14, 0.037, (0, -0.055, 1.287), 3.91),
+                    (0.67, 0.191, (0, -0.055, 1.287), 3.91),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "reliquary_millipede":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.566, 0.067, (0, -0.043, 0.71), 4.594),
+                    (1.483, 0.166, (0, -0.043, 0.71), 4.594),
+                    (3.598, 0.037, (0, -0.043, 0.71), 4.594),
+                    (1.067, 0.177, (0, -0.043, 0.71), 4.594),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "ropewalker":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.248, 0.112, (0, -0.031, 1.788), 3.976),
+                    (1.457, 0.064, (0, -0.031, 1.788), 3.976),
+                    (3.14, 0.037, (0, -0.031, 1.788), 3.976),
+                    (-0.617, 0.141, (0, -0.031, 1.788), 3.976),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "clapper_squire":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (0.056, 0, 1.061), 2.51),
+                    (1.571, 0.074, (0.056, 0, 1.061), 2.51),
+                    (3.14, 0.057, (0.056, 0, 1.061), 2.51),
+                    (-0.574, 0.115, (0.056, 0, 1.061), 2.51),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "bell_without_tower":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.672}[name]
+        p = Vector((0, -0.046, 0.827))
+        c.data.ortho_scale = 2.156
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "coral_knuckle":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.492, 0.169, (0, -0.054, 1.352), 3.254),
+                    (1.497, 0.157, (0, -0.054, 1.352), 3.254),
+                    (3.378, 0.178, (0, -0.054, 1.352), 3.254),
+                    (-0.588, 0.339, (0, -0.054, 1.352), 3.254),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

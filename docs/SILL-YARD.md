@@ -3334,6 +3334,56 @@ When the flock took wing, the empty ribs sang the missing part back to him.
 
 The long feathers part before the first pulse. Step past the hooked feet to escape the cone. Contact falls on frame 53 at 24 fps.
 
+## The bell at low tide
+
+### Borrowed Spine
+
+[Strike](animation/borrowed-spine.gif) · [Four views](../site/model-catalog/views/bestiary-borrowed_spine.webp) · [Face study](borrowed-spine-face.jpg)
+
+The spine had carried three different people to the abbey. On the fourth journey it found its own way down the steps.
+
+The clicking runs from skull to skull. Dodge toward the first skull before the tail lashes forward. Contact falls on frame 53 at 24 fps.
+
+### Reliquary Millipede
+
+[Strike](animation/reliquary-millipede.gif) · [Four views](../site/model-catalog/views/bestiary-reliquary_millipede.webp) · [Face study](reliquary-millipede-face.jpg)
+
+A little procession moved through the bone vault. Every pair of feet belonged to the same reliquary.
+
+Gold feet lift in sequence. Back away when the middle of the arch rises. Contact falls on frame 49 at 24 fps.
+
+### Ropewalker Revenant
+
+[Strike](animation/ropewalker.gif) · [Four views](../site/model-catalog/views/bestiary-ropewalker.webp) · [Face study](ropewalker-face.jpg)
+
+The revenant balanced on the toll rope, waiting for a hand below to pull it taut.
+
+Cut across the swing when the ceiling rope draws tight. Contact falls on frame 46 at 24 fps.
+
+### Clapper Squire
+
+[Strike](animation/clapper-squire.gif) · [Four views](../site/model-catalog/views/bestiary-clapper_squire.webp) · [Face study](clapper-squire-face.jpg)
+
+The Squire knew the signal for a fire. He had never learned the one that meant it was safe to come home.
+
+Wait for the second toll before closing the distance. Contact falls on frame 50 at 24 fps.
+
+### The Bell Without a Tower
+
+[Strike](animation/bell-without-tower.gif) · [Four views](../site/model-catalog/views/bestiary-bell_without_tower.webp) · [Face study](bell-without-tower-face.jpg)
+
+For years after the tower fell, the bell still rang once a day at the height of the old window.
+
+The arch rises between the hands. Cross its threshold before the bell sinks. Contact falls on frame 48 at 24 fps.
+
+### Coral Knuckle
+
+[Strike](animation/coral-knuckle.gif) · [Four views](../site/model-catalog/views/bestiary-coral_knuckle.webp) · [Face study](coral-knuckle-face.jpg)
+
+A sailor caught the sound in a coral fist. When the hand opened again, the harbor was empty.
+
+Watch the upper chest light disappear behind the raised fist. Pass the opposite shoulder. Contact falls on frame 59 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

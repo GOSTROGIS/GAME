@@ -837,6 +837,22 @@ test('the lichen road ties the old cairns to the abbey',()=>{
   assert.deepEqual(disciplines('ribcage_screecher'),['melee', 'ranged']);
 });
 
+test('the bell road keeps each pair of shoulders distinct from the suspended ropes',()=>{
+  checkOpponentPresets(['clapper_squire', 'coral_knuckle']);
+  assert.equal(battleStats('borrowed_spine').anatomy.form,'chain');
+  assert(hasBeastVariants('bestiary/borrowed_spine'));
+  assert.deepEqual(disciplines('borrowed_spine'),['melee']);
+  assert.equal(battleStats('reliquary_millipede').anatomy.form,'centipede');
+  assert(hasBeastVariants('bestiary/reliquary_millipede'));
+  assert.deepEqual(disciplines('reliquary_millipede'),['melee']);
+  assert.equal(battleStats('ropewalker').anatomy.form,'relic');
+  assert(hasBeastVariants('bestiary/ropewalker'));
+  assert.deepEqual(disciplines('ropewalker'),['melee', 'magic']);
+  assert.equal(battleStats('bell_without_tower').anatomy.form,'bell');
+  assert(hasBeastVariants('bestiary/bell_without_tower'));
+  assert.deepEqual(disciplines('bell_without_tower'),['melee', 'magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

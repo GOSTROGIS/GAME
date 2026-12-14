@@ -6522,5 +6522,89 @@
       "combat": "9fc489807451985ab3c08c1cc20a9519f5f24e2e76edac79f4fdffa19f900132"
     },
     "sheetSha256": "ef800defbf29b3f50e4eab7fc57d238422fa376319a38fb14b630d3fd83a285d"
+  },
+  "bestiary/borrowed_spine": {
+    "sha256": "1851845b0493c62b94fbff0c82436d4e615334360eb4a158c19967dcf8d3de47",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/borrowed-spine-v1.png",
+    "portraitSha256": "002ecabcd804505ae2dadaed4d0b04a27fc87c45421a259c9c9d9285ab0a2bb6",
+    "silhouette": "Twenty-two palates drum in order before a travelling ripple throws the tail forward. Open vertebral arches project beyond the skulls.",
+    "rear": "The original dark fossils are framed by tapering processes and a visible channel through each arch.",
+    "views": {
+      "study": "61ef8897ac0cdaf5d83cf79eebddee34b89fc3dd727dc52e16986c4a44177725",
+      "side": "d01b91b82874b37ad87d79283a46bdd52e67c3609939a2aadf0aa42a005671c4",
+      "rear": "77c88c0d0001627fea775c81d7d32c988a4fa863d958087f0d411736b36bb086",
+      "combat": "d7b12b4047354c3fcfa012ff9fa667fc677f294ed6346c03a5ca975028dcb93d"
+    },
+    "sheetSha256": "e9ed7466ace46264116151701a50c464c1b46f48b5374ff7ebc9f97e984e47a5"
+  },
+  "bestiary/reliquary_millipede": {
+    "sha256": "f868f21e0037aec361be3f39de9f36088d6bc01fd170e5dd493d04ce1dd1b781",
+    "portrait": "assets/bestiary/forms/ossuary-vermin/reliquary-millipede-v1.png",
+    "portraitSha256": "c58dad082ac744efbd617f795e1083c3ea84e3fd759d55c2bb4ae4d82ea7ef97",
+    "silhouette": "Ten plates with gold flanges protect an arch of ivory legs. A light step runs through all twenty-four pairs in sequence.",
+    "rear": "The shaded space beneath the arch stays open to the far side. Knuckle joints and moss-coloured ligaments meet each plate.",
+    "views": {
+      "study": "a795a6d6139b0ed651657011372f382f9b70c6cdb3d412e113a6684b78965d83",
+      "side": "e2df498e055e5066da8bcc92a8cf8dd166afc46cd9c4a113e9ada68a5ac1f821",
+      "rear": "04bcc3cc77c686f363aa9fc11dea19ca3ca9fee0627829038fafdd1d7ea6ac95",
+      "combat": "03768cf07cba6434d6fa2245f937d46e73ac4b0b046e2d9cf4ab51e6da93f6e5"
+    },
+    "sheetSha256": "3ab0311a68fff9038440ed961ae9983352b56626a739d33f91e695ea55ad8ca0"
+  },
+  "bestiary/ropewalker": {
+    "sha256": "fb5576c10c57ed32498ac0041de8df806653ce1f166eff7287a7e67c17bc992d",
+    "portrait": "assets/bestiary/forms/bell-revenants/ropewalker-v2.png",
+    "portraitSha256": "21250c6df64dc2882574bcbefdbc5fb94dc2937b3a37175ab89837d897b5ae26",
+    "silhouette": "A taut four-ply tether drops into a pair of weathered fists. The hollow bell has a bright bronze lip above the curve of the lower rope.",
+    "rear": "Three hanging weights swing free of the frayed hook. Knotted wrist bands and worn brass catches follow the coils around the back.",
+    "views": {
+      "study": "df4eed3a871b23f4bcae74db3250d97c13708df949e6c59c5928ccf3a5e094b5",
+      "side": "093487480d0de69fe4724ea1051c091f24c8b637eb8741890975c84cec74a914",
+      "rear": "5ba8c06eeaeee35e412d7adb5ae8d03a7d63144edc7799dab5024c3a12c28b16",
+      "combat": "b618d692e49d0f57915ee71db1fa1e21dd8a1009b0dbe57174dfe8958a3f78c3"
+    },
+    "sheetSha256": "51eabcf324c1a74d9025030b576c28b3f429171cd11dd9ac52ccf7a1d610e6e4"
+  },
+  "bestiary/clapper_squire": {
+    "sha256": "4fa2cfd50e7739d7e144a7751147e4fe9404054bed08556796feb3a02b5cb40e",
+    "portrait": "assets/bestiary/forms/bell-revenants/clapper-squire-v1.png",
+    "portraitSha256": "4ea885e87198860c3de4e82ca4c2ebb0ec0f397678f32764311d9a1fc1a014d5",
+    "silhouette": "Two narrow hands locked around the same spindle beneath an open brass yoke. A pressure ring follows the first downstroke.",
+    "rear": "Twelve true vents pierce the domed helm above a smooth lathed lip. Paired counterweight chains trail the hip sockets.",
+    "views": {
+      "study": "0caee89fbc941e7f4fa591410830a849ea38b880e2632ceccc2b60a6208729ef",
+      "side": "e052221d004c637ce97bb4409a6b215e068d6e58c21eac4152a4e27142eb522c",
+      "rear": "8cc38a86c1e6d684d17e7626c458ca9a16498b14bf57adca6c8f1832620bd60c",
+      "combat": "49a3ce0eb548113e6cba13031f259b763b724144a1bca865735fe2675ad32c0a"
+    },
+    "sheetSha256": "201568d63d7101bb342d74ca2027e1f87ded9d6859cdb8a7ab09d4457c3add05"
+  },
+  "bestiary/bell_without_tower": {
+    "sha256": "f570f3ae774a4136983311fe86305724aa86dfdf2f480bddea38e9a40781027a",
+    "portrait": "assets/bestiary/forms/bell-revenants/bell-without-tower-v1.png",
+    "portraitSha256": "212714c7cdf36ea84eac11eca9c458f274b97b64cf721ce76e8ad05a1df37d4c",
+    "silhouette": "Eight pairs of joints end in the spread hands of the ringers. Small bells still hang in the torn side. A luminous arch rises beneath the lip.",
+    "rear": "The worn casting returns around two open windows. A new pierced finial sits over the intact crown, and the far hands share the same ground as the front pair.",
+    "views": {
+      "study": "02895aaecc4fa49d06e42c4dfe941cf2eabbb1a534127c0eccc9776b0bc6e194",
+      "side": "77bce048b327d4c1c084dae3bc8f6a8222815225dd70761b4ad83d01215b6d52",
+      "rear": "eb445ede097b103cc6d17a6fd5d4cb5ab9601ed3cedd6ca9805bf7fc446ff174",
+      "combat": "a6ca13e4066221989afbf4805ccf6ee64bbbafe8c167b640dba24de943eebf8d"
+    },
+    "sheetSha256": "9183a874ef83beb3c0249a4e136d08811a206f535861a90d74b1f1eb486152bd"
+  },
+  "bestiary/coral_knuckle": {
+    "sha256": "3275b9bc89332912032f12751e8e499e138c743a7aa4c07eddeeb24e9a705f87",
+    "portrait": "assets/bestiary/forms/veil-coast/coral-knuckle-v1.png",
+    "portraitSha256": "59a6c49fd1e0e245ce413413c39930f35b23a2320f7ad7835007cd30f6f6a38e",
+    "silhouette": "A pointed tide helm above six round pearls, each enclosed in its own copper cage. Fluted coral fists under dense, open polyp wells. Four separate knuckled toes spread over three recessed webs on each foot.",
+    "rear": "Twinned sea fans branch from three layers of shoulder shell. Overlapping blue scales continue around the back and split into two skirts above the bound shins.",
+    "views": {
+      "study": "2fb39678d6719e2ecfc798da0e4be3843a22d8fdf667459db5a47b3967432915",
+      "side": "20ea7836c1b7ef54f73fd0f0885dd90d351dc81fc15ecb4d4503e49dd4826170",
+      "rear": "8a6e5d12ba1127a2ff42e062d97a7f9a00fb856cf75a6b22d0eaa143acbeb6e4",
+      "combat": "d80d680a41496cfad92deff55df00dd1a1c083028d8d1594c9d45a59035d998e"
+    },
+    "sheetSha256": "36991e80d8e03cfa72b774076c180024dbfb86f3913f0b4f1597d45326f90967"
   }
 }

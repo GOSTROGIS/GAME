@@ -1,5 +1,5 @@
 {
-  "revision": "ff85c30bcbb530d7a636070ba4ac70b58137eba5",
+  "revision": "3d04215d45b408625b4be22631a17ea7601f749d",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1982,25 +1982,25 @@
       }
     },
     "bestiary/borrowed_spine": {
-      "model": "work/actor-drafts/bestiary/borrowed_spine/borrowed-spine-authored.glb",
-      "sha256": "4314ea15a2190954c19c1a9741c7bdb32994b084644e03e54acf40e5292217f8",
-      "bytes": 3509180,
+      "model": "work/actor-drafts/bestiary/borrowed_spine/courtyard/model.glb",
+      "sha256": "1851845b0493c62b94fbff0c82436d4e615334360eb4a158c19967dcf8d3de47",
+      "bytes": 8746908,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948496,
-        "commit": "5b74e5624f208d0d6660700b7867312c26dc2469"
+        "commit": "3d04215d45b408625b4be22631a17ea7601f749d",
+        "timestamp": 1797230892
       }
     },
     "bestiary/reliquary_millipede": {
-      "model": "work/actor-drafts/bestiary/reliquary_millipede/reliquary-millipede-authored.glb",
-      "sha256": "b712ca1ac7586a61f68b101a4605fab6dbdd8620dcb273e44205d3a2d5cb0a46",
-      "bytes": 16459960,
+      "model": "work/actor-drafts/bestiary/reliquary_millipede/courtyard/model.glb",
+      "sha256": "f868f21e0037aec361be3f39de9f36088d6bc01fd170e5dd493d04ce1dd1b781",
+      "bytes": 7182992,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796958114,
-        "commit": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb"
+        "commit": "3d04215d45b408625b4be22631a17ea7601f749d",
+        "timestamp": 1797230892
       }
     },
     "bestiary/crypt_assembler": {
@@ -2026,25 +2026,25 @@
       }
     },
     "bestiary/ropewalker": {
-      "model": "work/actor-drafts/bestiary/ropewalker/ropewalker-authored.glb",
-      "sha256": "c4f14ebbbb4af3229639ff7e83e1a3a62b4d22aa0874d0f09410aa86f03b2bf4",
-      "bytes": 3054768,
+      "model": "work/actor-drafts/bestiary/ropewalker/courtyard/model.glb",
+      "sha256": "fb5576c10c57ed32498ac0041de8df806653ce1f166eff7287a7e67c17bc992d",
+      "bytes": 3748228,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796958114,
-        "commit": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb"
+        "commit": "3d04215d45b408625b4be22631a17ea7601f749d",
+        "timestamp": 1797230892
       }
     },
     "bestiary/clapper_squire": {
-      "model": "work/actor-drafts/bestiary/clapper_squire/clapper-squire-authored.glb",
-      "sha256": "8f8b37057065d75477f1709082a4b8f288951af4fcdf338819448840bc41cdb1",
-      "bytes": 3686716,
+      "model": "work/actor-drafts/bestiary/clapper_squire/courtyard/model.glb",
+      "sha256": "4fa2cfd50e7739d7e144a7751147e4fe9404054bed08556796feb3a02b5cb40e",
+      "bytes": 9601392,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796957716,
-        "commit": "e27b836261cd92ff5ded68d6d354aaec200c3d0c"
+        "commit": "3d04215d45b408625b4be22631a17ea7601f749d",
+        "timestamp": 1797230892
       }
     },
     "bestiary/verdigris_ringer": {
@@ -2081,14 +2081,14 @@
       }
     },
     "bestiary/bell_without_tower": {
-      "model": "work/actor-drafts/bestiary/bell_without_tower/bell-without-tower-authored.glb",
-      "sha256": "c398bbe7838e200af68fd56aa653ea4ee1bcf7a1f0946255821907beecf9e0e5",
-      "bytes": 6711284,
+      "model": "work/actor-drafts/bestiary/bell_without_tower/courtyard/model.glb",
+      "sha256": "f570f3ae774a4136983311fe86305724aa86dfdf2f480bddea38e9a40781027a",
+      "bytes": 8242156,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796958114,
-        "commit": "cec073c8f5c88edb5ea9a546aafaa445835dc4fb"
+        "commit": "3d04215d45b408625b4be22631a17ea7601f749d",
+        "timestamp": 1797230892
       }
     },
     "bestiary/salt_veil_strider": {
@@ -2158,14 +2158,14 @@
       }
     },
     "bestiary/coral_knuckle": {
-      "model": "work/actor-drafts/bestiary/coral_knuckle/landmark-traced-distal-torso-inset-rig.glb",
-      "sha256": "9c18478fa315cf229ebe960979ad0a0425b904614485e0f6b4ac599100914916",
-      "bytes": 4707084,
+      "model": "work/actor-drafts/bestiary/coral_knuckle/courtyard/model.glb",
+      "sha256": "3275b9bc89332912032f12751e8e499e138c743a7aa4c07eddeeb24e9a705f87",
+      "bytes": 10046620,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "3d04215d45b408625b4be22631a17ea7601f749d",
+        "timestamp": 1797230892
       }
     },
     "bestiary/moonless_netling": {
