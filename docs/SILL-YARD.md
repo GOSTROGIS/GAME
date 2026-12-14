@@ -1542,6 +1542,56 @@ At dawn the crypt sent a saint up the stairs with eight tags and no name. Each h
 
 The Saint lifts eight blank names. Cross the row when the top two turn edge on. Contact falls on frame 54 at 24 fps.
 
+## The toll on the salt road
+
+### Salt-Veil Strider
+
+[Strike](animation/salt-veil-strider.gif) · [Four views](../site/model-catalog/views/bestiary-salt_veil_strider.webp) · [Face study](salt-veil-strider-face.jpg)
+
+The Strider recognised the beat from the abbey floor. It came through the salt a step ahead of her own feet. At dusk she put two fingers to the road and felt a second traveller pass beneath it.
+
+The two folds climb before they level. Move inside the white line as the veil spreads. Contact falls on frame 50 at 24 fps.
+
+### Sealed Mirror-Bearer
+
+[Strike](animation/sealed-mirror-bearer.gif) · [Four views](../site/model-catalog/views/bestiary-sealed_mirror_bearer.webp) · [Face study](sealed-mirror-bearer-face.jpg)
+
+The Bearer pressed four seals over the glass. Through each seal a different road was visible. One ran back to the abbey. On that road the Strider was still kneeling.
+
+The clay seals lift one by one. Step aside as a third hand leaves the glass. Contact falls on frame 43 at 24 fps.
+
+### Brine Oracle
+
+[Strike](animation/brine-oracle.gif) · [Four views](../site/model-catalog/views/bestiary-brine_oracle.webp) · [Face study](brine-oracle-face.jpg)
+
+The Oracle poured brine into three footprints. Three figures rose in the salt and spoke at once. They agreed on the toll for crossing the flats. They disagreed on who had paid it.
+
+Watch the three salt futures take shape. Leave the middle clear for the third. The three futures strike on frames 34, 53 and 72 at 24 fps.
+
+### The Caravan of One
+
+[Strike](animation/caravan-of-one.gif) · [Four views](../site/model-catalog/views/bestiary-caravan_of_one.webp) · [Face study](caravan-of-one-face.jpg)
+
+The last porter brought the toll receipts sewn inside the sacks. Each bore a different signature and the same blistered thumbprint. A small brass tag at the bottom of one sack was warm from a hand in the crypt.
+
+The packs knock in order. Leave the path of the staff before the lost pilgrims appear. Contact falls on frame 49 at 24 fps.
+
+### Eastward Witness
+
+[Strike](animation/eastward-witness.gif) · [Four views](../site/model-catalog/views/bestiary-eastward_witness.webp) · [Face study](eastward-witness-face.jpg)
+
+The Witness turned every feature toward the rising sun and saw the porter walking in the opposite direction inside the glass. There was no blister on that hand. The reflection still carried the tag.
+
+Cross east as the mirror turns. The false eye will follow the old testimony. Contact falls on frame 54 at 24 fps.
+
+### Saint of Closed Mirrors
+
+[Strike](animation/saint-of-closed-mirrors.gif) · [Four views](../site/model-catalog/views/bestiary-saint_of_closed_mirrors.webp) · [Face study](saint-of-closed-mirrors-face.jpg)
+
+To keep its pilgrims from meeting themselves on the road, the Saint drew every mirror shut. When the porter came to claim the last receipt, one shutter caught on a brass tag. A thousand hands reached through the gap.
+
+Three shutters show the lost horizon. Cross the line of blue glass before the light comes through. Contact falls on frame 54 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

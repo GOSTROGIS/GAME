@@ -218,6 +218,22 @@ test('the Hush Order can wear armour while the choir and ossuary cast in their o
   }
 });
 
+test('the salt road has five gear sets and a glass-bearing golem',()=>{
+  const pilgrims=['salt_veil_strider','sealed_mirror_bearer','brine_oracle','caravan_of_one','eastward_witness'];
+  checkOpponentPresets(pilgrims);
+  const saint='saint_of_closed_mirrors';
+  for(const id of [...pilgrims,saint]){
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(a=>a.id===id).name);
+    assert.equal(legacyProfiles[id].region,'Salt Waste Frontier');
+    assert.equal(hasBeastVariants('bestiary/'+id),id===saint);
+  }
+  assert.equal(legacyProfiles[saint].group,'bosses');
+  assert.equal(battleStats(saint,{tier:4}).level,41);
+  assert.deepEqual(disciplines(saint),['melee','magic']);
+  assert.equal(battleStats(saint).anatomy.form,'mirrorGolem');
+  assert.deepEqual(disciplines('antlered_cairn'),['melee']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

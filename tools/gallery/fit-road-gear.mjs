@@ -52,6 +52,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  // Clear all four clay seals as the mirror folds against the cowl.
+  sealed_mirror_bearer:{Head:[0,.5,.27]},
   // Mount above the helmet rim so both wax eye seals remain visible.
   wax_seal_archer:{Head:[0,.5,-.05]},
   sethra_flux:{'Epaulette-1':[-.03,-.237,.476],Epaulette1:[.004,-.246,.446]},

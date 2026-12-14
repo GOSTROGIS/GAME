@@ -1412,3 +1412,14 @@ Fit three wardrobes with `check-road-gear.mjs` and inspect the three creatures i
 * [Choirmaster Without Lungs](../../../docs/animation/choirmaster-without-lungs.gif) · `choirmasterwithoutlungs.py` · Contact falls on frame 49 at 24 fps.
 * [Crypt Assembler](../../../docs/animation/crypt-assembler.gif) · `crypt_assembler.py` · Contact falls on frame 59 at 24 fps.
 * [The Borrowed Saint](../../../docs/animation/the-borrowed-saint.gif) · `theborrowedsaint.py` · Contact falls on frame 54 at 24 fps.
+
+### The toll on the salt road
+
+Fit five wardrobes with `check-road-gear.mjs` and inspect the Saint’s salt crust in every region with `check-beast-variants.mjs`. Confirm the moving side mirrors turn without shifting the planted legs.
+
+* [Salt-Veil Strider](../../../docs/animation/salt-veil-strider.gif) · `saltveilstrider.py` · Contact falls on frame 50 at 24 fps.
+* [Sealed Mirror-Bearer](../../../docs/animation/sealed-mirror-bearer.gif) · `sealedmirrorbearer.py` · Contact falls on frame 43 at 24 fps.
+* [Brine Oracle](../../../docs/animation/brine-oracle.gif) · `brineoracle.py` · The three futures strike on frames 34, 53 and 72 at 24 fps.
+* [The Caravan of One](../../../docs/animation/caravan-of-one.gif) · `caravanofone.py` · Contact falls on frame 49 at 24 fps.
+* [Eastward Witness](../../../docs/animation/eastward-witness.gif) · `eastward_witness.py` · Contact falls on frame 54 at 24 fps.
+* [Saint of Closed Mirrors](../../../docs/animation/saint-of-closed-mirrors.gif) · `saintofclosedmirrors.py` · Contact falls on frame 54 at 24 fps.

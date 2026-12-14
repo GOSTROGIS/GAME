@@ -79,6 +79,7 @@ const pairedStrikes={
   king_ash_without_country:{frames:[53,57],share:.27},
 };
 const tripleStrikes={
+  brine_oracle:{frames:[34,53,72],shares:[.23,.29],centers:[[-.529,1.762],[.529,1.762],[0,1.762]],radius:.601},
   reed_witch:{frames:[28,43,61],shares:[.19,.28],centers:[[.398,1.114],[.314,1.318],[.277,1.396]],radius:.532},
   avice_quoin:{frames:[42,50,58],shares:[.26,.33],gap:.396,depth:1.689,radius:.45},
   wax_seal_archer:{frames:[37,50,63],shares:[.25,.30],gap:.375,depth:2.137,radius:.41},

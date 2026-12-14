@@ -1,5 +1,5 @@
 {
-  "revision": "7d381f5488ba6bea3c5cb9e010a928ee1da6cb2f",
+  "revision": "3156547c18e83413f6a046203e1889be245d5087",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2092,14 +2092,14 @@
       }
     },
     "bestiary/salt_veil_strider": {
-      "model": "work/actor-drafts/bestiary/salt_veil_strider/salt-veil-strider-authored.glb",
-      "sha256": "874f0995c31d4ba54564d1801de265ed740631d8309fa123e040d0412ba8f70d",
-      "bytes": 4265052,
+      "model": "work/actor-drafts/bestiary/salt_veil_strider/courtyard/model.glb",
+      "sha256": "79798462f61dccf351f7373244cd836346b089800fd9303fe3d07a6b4ade006c",
+      "bytes": 9490132,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "3156547c18e83413f6a046203e1889be245d5087",
+        "timestamp": 1797212969
       }
     },
     "bestiary/mirror_beetle": {
@@ -2114,47 +2114,47 @@
       }
     },
     "bestiary/sealed_mirror_bearer": {
-      "model": "work/actor-drafts/bestiary/sealed_mirror_bearer/sealed-mirror-bearer-authored.glb",
-      "sha256": "21f8cc97f9d954875c8cc7d00185f5c5aeedf9fd2b3cbc1df2064a48b1992794",
-      "bytes": 4591544,
+      "model": "work/actor-drafts/bestiary/sealed_mirror_bearer/courtyard/model.glb",
+      "sha256": "a43fc0ea614390c612d0ce83b6126a764f39bcd7b753cb2719054d54554328a5",
+      "bytes": 10110348,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "3156547c18e83413f6a046203e1889be245d5087",
+        "timestamp": 1797212969
       }
     },
     "bestiary/brine_oracle": {
-      "model": "work/actor-drafts/bestiary/brine_oracle/brine-oracle-authored.glb",
-      "sha256": "83306f8d198b39920b4d7e3419e4512c8116ec7bd8abdba4b123ec9e7cd3998e",
-      "bytes": 4633364,
+      "model": "work/actor-drafts/bestiary/brine_oracle/courtyard/model.glb",
+      "sha256": "1bdc3eea16b29b3b9de6b8b5e53ecad98200cc4d4c851f3dd3b17ae3bbdba32c",
+      "bytes": 11933228,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "3156547c18e83413f6a046203e1889be245d5087",
+        "timestamp": 1797212969
       }
     },
     "bestiary/caravan_of_one": {
-      "model": "work/actor-drafts/bestiary/caravan_of_one/caravan-of-one-authored.glb",
-      "sha256": "e5a737d659440fbd8277792bb7dec8d367d0c0c19ec24ac5ffaf24fd240aa6bc",
-      "bytes": 4163412,
+      "model": "work/actor-drafts/bestiary/caravan_of_one/courtyard/model.glb",
+      "sha256": "130becedb699f2d851b18ff1b552dac3bd52b9f9338975ce53d90a368cd78d6b",
+      "bytes": 12733620,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "3156547c18e83413f6a046203e1889be245d5087",
+        "timestamp": 1797212969
       }
     },
     "bestiary/saint_of_closed_mirrors": {
-      "model": "work/actor-drafts/bestiary/saint_of_closed_mirrors/saint-of-closed-mirrors-authored.glb",
-      "sha256": "ee554a7d54eb44220d6dcd603c7cbc407b5ae4e921530a1f42b36a8d613a6ae4",
-      "bytes": 6619372,
+      "model": "work/actor-drafts/bestiary/saint_of_closed_mirrors/courtyard/model.glb",
+      "sha256": "8dbc80085d17affc38862640a53cfc4d6abd331002bb7828fd924f8edd503205",
+      "bytes": 14574640,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "3156547c18e83413f6a046203e1889be245d5087",
+        "timestamp": 1797212969
       }
     },
     "bestiary/coral_knuckle": {
@@ -2730,14 +2730,14 @@
       }
     },
     "bestiary/eastward_witness": {
-      "model": "work/actor-drafts/bestiary/eastward_witness/eastward-witness-authored.glb",
-      "sha256": "a3b4c41ace6229d614abbdccb7c7d9291704f10ff68f5c1f574435abcf3c056e",
-      "bytes": 3555024,
+      "model": "work/actor-drafts/bestiary/eastward_witness/courtyard/model.glb",
+      "sha256": "699ca237e4265c19bd88ed8b8b668d10286e09bb6c71184f0e85435de3da915f",
+      "bytes": 10223288,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796975749,
-        "commit": "efa3df0c3bbb3230b63271f9e0fb3371be892cef"
+        "commit": "3156547c18e83413f6a046203e1889be245d5087",
+        "timestamp": 1797212969
       }
     },
     "bestiary/latitude_abductor": {

@@ -197,6 +197,17 @@
       "Yield": 64
     }
   },
+  "1bdc3eea16b29b3b9de6b8b5e53ecad98200cc4d4c851f3dd3b17ae3bbdba32c": {
+    "key": "bestiary/brine_oracle",
+    "frames": {
+      "Idle": 142,
+      "Move": 43,
+      "Attack": 107,
+      "Hit": 33,
+      "Victory": 121,
+      "Yield": 106
+    }
+  },
   "bb88d949006673e8066a199cb2f8782bb7b9361debb996decde50bda21379670": {
     "key": "bestiary/brineglass_limpet",
     "frames": {
@@ -239,6 +250,17 @@
       "Hit": 28,
       "Victory": 104,
       "Yield": 86
+    }
+  },
+  "130becedb699f2d851b18ff1b552dac3bd52b9f9338975ce53d90a368cd78d6b": {
+    "key": "bestiary/caravan_of_one",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "afd85eaadc2b93d816c02e88226206e36009dc4ee89a7e308e368f320f67fa9e": {
@@ -514,6 +536,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 58
+    }
+  },
+  "699ca237e4265c19bd88ed8b8b668d10286e09bb6c71184f0e85435de3da915f": {
+    "key": "bestiary/eastward_witness",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 100,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
     }
   },
   "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324": {
@@ -1319,6 +1352,17 @@
       "Yield": 48
     }
   },
+  "8dbc80085d17affc38862640a53cfc4d6abd331002bb7828fd924f8edd503205": {
+    "key": "bestiary/saint_of_closed_mirrors",
+    "frames": {
+      "Idle": 126,
+      "Move": 68,
+      "Attack": 100,
+      "Hit": 32,
+      "Victory": 124,
+      "Yield": 96
+    }
+  },
   "af68b9526e9d0a697e7c5743116e24c903d41b0e8e32b5aac32f0cd5f1adffd1": {
     "key": "bestiary/salt_lather_jackal",
     "frames": {
@@ -1328,6 +1372,17 @@
       "Hit": 18,
       "Victory": 72,
       "Yield": 58
+    }
+  },
+  "79798462f61dccf351f7373244cd836346b089800fd9303fe3d07a6b4ade006c": {
+    "key": "bestiary/salt_veil_strider",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "8fa6a0659029f0cb065c51675065975ba0eafd8dbbb17a5272dc38507222813f": {
@@ -1350,6 +1405,17 @@
       "Hit": 23,
       "Victory": 84,
       "Yield": 62
+    }
+  },
+  "a43fc0ea614390c612d0ce83b6126a764f39bcd7b753cb2719054d54554328a5": {
+    "key": "bestiary/sealed_mirror_bearer",
+    "frames": {
+      "Idle": 104,
+      "Move": 38,
+      "Attack": 84,
+      "Hit": 26,
+      "Victory": 94,
+      "Yield": 85
     }
   },
   "f55190c44b53514afe0592ab000d9c2cc5a7dd4b4f7f9e94e36534b3251eda3a": {

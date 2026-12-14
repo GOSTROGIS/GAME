@@ -3512,5 +3512,89 @@
       "combat": "52d52a247bddc26d5498c48addcf3c47d0f2114f145102b61c9baa491b92b7b1"
     },
     "sheetSha256": "80d52fa6b248dde12e3b3cd4c58e86e9280f4ee27025e800965dcd580a6e9bd2"
+  },
+  "bestiary/salt_veil_strider": {
+    "sha256": "79798462f61dccf351f7373244cd836346b089800fd9303fe3d07a6b4ade006c",
+    "portrait": "assets/bestiary/forms/salt-waste/salt-veil-strider-v2.png",
+    "portraitSha256": "e1c5be8d2c62dc2e2fb62689ca59b750efd922105c8dc2140e01a2637b70b15b",
+    "silhouette": "Two gilt bands frame a single blue stone. Frost gathers in the scarf and runs down nine cords. The mantle lifts, then spreads its two edges level with one another in White Horizon.",
+    "rear": "Translucent veils drift behind stiff folds. Eight independently moving panels split into ragged tips, leaving the salt-crusted feet visible beneath the train.",
+    "views": {
+      "study": "be123dcf73d52feba62412d3d719e98347a230739ff23b64bfc01c7f1be5614f",
+      "side": "a8f2366dc7f725f6fb1edd6c9677005c1a0eb38c371392c1e016c3bd9cc623c2",
+      "rear": "d86483301bed6c80abae86cd889e7f5581f950112d7dce9bd699ced18b3114b2",
+      "combat": "9845b1568f38fc762c57ed55582f59ce375a90a613a12e0bc4cd586ceaf66bd5"
+    },
+    "sheetSha256": "ff4c06af3d7ecab2faa52c45d2bb17d0922deb42f1dfb5fe35c2f641decd0f7e"
+  },
+  "bestiary/sealed_mirror_bearer": {
+    "sha256": "a43fc0ea614390c612d0ce83b6126a764f39bcd7b753cb2719054d54554328a5",
+    "portrait": "assets/bestiary/forms/salt-waste/sealed-mirror-bearer-v3.png",
+    "portraitSha256": "65dad9e5b9faf205a87987a0c4bf2ec683a2af9e1a9acfbc87126a3590c0e32a",
+    "silhouette": "An indigo mirror is set forward of the cowl between four pale clay seals. Two open hands frame the glass. A third hand follows a moment later, cast in quicksilver.",
+    "rear": "Salt catches on the tips of overlapping hood leaves. Below the shoulders a triple chain gathers the long divided skirt. Two flaring sleeves trail separately from the cuffs.",
+    "views": {
+      "study": "ce3944aafce83fc8a4a08a53192a0d1ea4a5ac3d63b8554b715ea625f459232e",
+      "side": "4b5c0b10485e896498b52b882a9b87c474e81e4c5c9f60988a869f4dc93b3741",
+      "rear": "150750593b90d5c9fbc5d0867aab13afe311dbf2d5d48074c4201e47d2f0d7e9",
+      "combat": "26aa59c3473b0f37570f906228afceb2d305d874df7dea56ce2f215f7ee838c0"
+    },
+    "sheetSha256": "d18797ec96f3967dd33c7bacf3b6c0e0e2a9c01d981329a11557451f36b8827c"
+  },
+  "bestiary/brine_oracle": {
+    "sha256": "1bdc3eea16b29b3b9de6b8b5e53ecad98200cc4d4c851f3dd3b17ae3bbdba32c",
+    "portrait": "assets/bestiary/forms/salt-waste/brine-oracle-v2.png",
+    "portraitSha256": "849fa9da0e9f5474cb91b79c965b90798751e7a4a1e0674c5fcdd701d89af38f",
+    "silhouette": "At three different depths, salt fragments trace a traveler in flight, a figure with raised hands and a third reaching outward. The Oracle wears a blue faceted mirror inside a shadowed hood. Gold chains cross a bell-shaped skirt.",
+    "rear": "Shoulder crystals give way to an uneven split mantle. Cross-cut wool overlaps on the bias. Each separate tether bends as the traveler it carries rushes forward.",
+    "views": {
+      "study": "ea74b9907d366dcfc7bc82dee244ba2d65512cc3731d20e6d16b958cfe33058e",
+      "side": "10d50260c66d0fa1b73d5de0dae54dcb7d3f4fdd098d83c74ac0f84cf42bf9dc",
+      "rear": "a317d57e2a29810126a583ce70ae9d035a258f96d17223afe932de8f9e26edd2",
+      "combat": "86fe79b7051bf2050024222201d3905e74ad2e13b220da6dda5d12733f72ef3c"
+    },
+    "sheetSha256": "63fe5a161a206d3b93886db44746c87b9ead9d075f48f8ee5c6bdb7c857d6046"
+  },
+  "bestiary/caravan_of_one": {
+    "sha256": "130becedb699f2d851b18ff1b552dac3bd52b9f9338975ce53d90a368cd78d6b",
+    "portrait": "assets/bestiary/forms/salt-waste/caravan-of-one-v4.png",
+    "portraitSha256": "54e6abb5124a0d852f0f9b5e7c074fdd90d491fe4ece256efcf1be2732df0d43",
+    "silhouette": "A dark faceted lens under four layers of salt cloth repeats in the first load. The staff hand reaches ahead of the bent pilgrim. The cape splits over the legs in many uneven, crusted strips.",
+    "rear": "The bone frame projects from a broad shoulder yoke, carrying seven sacks at different depths. Each load swings from its own fixed attachment. Crossbars and lashings are visible between the sacks.",
+    "views": {
+      "study": "afe7a1db6f04a70976003d3de3c1470f4f24261e24a7d10691eaa9bd647b1685",
+      "side": "719d3d353e740b82366f72bcad2281dae135fd12c0667acdb9d72a593c121f5c",
+      "rear": "1b2fb39e3a0f719c13d6fc691a3dbe7b4019695e85eaed04fc95d9dcb767d242",
+      "combat": "7ddbbbf84fd771445b5be47cbcd184062842134340f8218592c572873b93251a"
+    },
+    "sheetSha256": "9dabaef2af83f144aca56d3cee276ad6e649380d5bc75fb09b8e10c18b8d8405"
+  },
+  "bestiary/eastward_witness": {
+    "sha256": "699ca237e4265c19bd88ed8b8b668d10286e09bb6c71184f0e85435de3da915f",
+    "portrait": "assets/bestiary/forms/salt-waste/eastward-witness-v4.png",
+    "portraitSha256": "e499b7e4647b99bb2e9257ae42359c2d08bbaaecd96b33bf02e55e36ca095b76",
+    "silhouette": "A silver mask recedes into a salt cowl. The two sockets, ears and mouth gather on one side beside a hinged lens. An iris detaches as the lens sweeps across the line of sight.",
+    "rear": "The rounded hood closes over eight twists of the stole. Three overlapping courses of salt fronds fan out across both shoulders and the back above twenty independently moving pleats.",
+    "views": {
+      "study": "93aeb34668d9dfad07f6c26222f7be1fad7e4e97cff3cf1d5689431e7f492cab",
+      "side": "8c0cc0734991fdd08bcaa0f8d8ec49ac95097ea8820fbe189d0ae281641ebbee",
+      "rear": "9067fab712ca9272330c7eed9d14fcafc00a25837710c9d9df7ca3df44acdd54",
+      "combat": "7b4be9dbc12a159b669eb25ccff1f6e8a84c484009be8b7b050c010a33635b3e"
+    },
+    "sheetSha256": "ce545a252b94c2bf7d7e1869183f674fd584686315dfb78edb47f10364fd3bd4"
+  },
+  "bestiary/saint_of_closed_mirrors": {
+    "sha256": "8dbc80085d17affc38862640a53cfc4d6abd331002bb7828fd924f8edd503205",
+    "portrait": "assets/bestiary/forms/salt-waste/saint-of-closed-mirrors-v1.png",
+    "portraitSha256": "658cd9222cf1333dc8a1a1a2c1ba604c539dc93d0d8c8e870a1ec77b4280ea04",
+    "silhouette": "A high oval of smoked glass stands on two broad feet crusted with salt. Three brass shutters swing out from the opening, each revealing a blue skyline on its reverse.",
+    "rear": "The tiled arch continues over the back. A broken rim of crystals rises above the two thick legs and an inner row of fourteen teeth hangs over the open centre.",
+    "views": {
+      "study": "d18869381f1b78ea31e43a9c54cdaa0a16357ef1327c31a08d17da558d8681ed",
+      "side": "37fc77a788b31505767b4bc452173a4d4e5daf7c880d8ec83f8e892d72e9b71a",
+      "rear": "31ca57c3d5a0bff5ee04d094037b993c7b31e9897a3977a42f4dfbdd36c59c07",
+      "combat": "128a21bae0855c67e934716ea535762b0578684471d6d899d814cc148b42f0c1"
+    },
+    "sheetSha256": "594c93dba9e76f14d338266635f88f9ce1ce0c50a703cc16b8cf4a4a331a40f4"
   }
 }

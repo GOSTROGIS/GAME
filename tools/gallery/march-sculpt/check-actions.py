@@ -8,6 +8,12 @@ from math import isfinite
 
 asset = Path(sys.argv[-1]).resolve()
 expected = {
+    "saint_of_closed_mirrors": (126, 68, 100, 32, 124, 96),
+    "eastward_witness": (116, 48, 100, 28, 118, 88),
+    "caravan_of_one": (132, 54, 97, 28, 114, 91),
+    "brine_oracle": (142, 43, 107, 33, 121, 106),
+    "sealed_mirror_bearer": (104, 38, 84, 26, 94, 85),
+    "salt_veil_strider": (116, 48, 94, 26, 112, 76),
     "the_borrowed_saint": (118, 54, 100, 32, 120, 96),
     "crypt_assembler": (118, 52, 116, 34, 124, 96),
     "choirmaster_without_lungs": (132, 54, 97, 28, 114, 91),
@@ -497,6 +503,12 @@ for track in rig.animation_data.nla_tracks:
 
 
 grounded = actor in {
+    "saint_of_closed_mirrors",
+    "eastward_witness",
+    "caravan_of_one",
+    "brine_oracle",
+    "sealed_mirror_bearer",
+    "salt_veil_strider",
     "crypt_assembler",
     "choirmaster_without_lungs",
     "inkless_lector",
@@ -1691,6 +1703,200 @@ for name, count in timings.items():
                 assert np.ptp(rel[:, :3, 3], axis=0).max() < 1e-4
     else:
         assert "Head" in moving, (name, moving)
+    if actor == "saint_of_closed_mirrors":
+        assert {
+            "Head",
+            "Halo",
+            "Jaw",
+            "Mirror.-1",
+            "Mirror.1",
+            "Ray.1",
+            "Ray.-1",
+        } <= moving
+
+        def glass_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for n in ("Halo", "Jaw", "Mirror.-1", "Mirror.1", "Ray.1", "Ray.-1"):
+            local = np.linalg.inv(glass_track("Head")) @ glass_track(n)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            if name == "Attack" and (n.startswith("Mirror") or n == "Jaw"):
+                turn = np.trace(local[0, :3, :3].T @ local[54, :3, :3])
+                assert turn < -0.1, (n, turn)
+        if name == "Attack":
+            for side in (-1, 1):
+                foot = glass_track(f"Foot.{side}")
+                assert abs(foot - foot[0]).max() < 0.0001
+    if actor == "eastward_witness":
+
+        def salt(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        hinge = np.linalg.inv(salt("Head")) @ salt("Mirror")
+        assert np.ptp(hinge[:, :3, 3], axis=0).max() < 0.0001
+        assert np.ptp(hinge[:, :3, :3], axis=0).max() > 0.13
+        iris = salt("Witness")
+        if name == "Attack":
+            assert np.argmin(iris[:, 1, 3]) == 54
+            assert np.linalg.norm(iris[54, :3, 3] - [0.42, -2.152, 1.174]) < 0.0001
+            assert np.linalg.norm(iris[54, :3, :3] - iris[0, :3, :3]) > 1
+        else:
+            assert np.max(np.abs(iris[:, :3, 3] - salt("Mirror")[:, :3, 3])) < 0.0001
+        if name == "Move":
+            for s in [-1, 1]:
+                assert np.ptp(salt(f"Foot.{s}")[:, 2, 3]) > 0.114
+
+    if actor == "caravan_of_one":
+        assert {
+            "Cowl",
+            "Staff",
+            "Yoke",
+            "Cape.1",
+            "Cape.-1",
+            "Skirt.-1",
+            "Skirt.1",
+            "Chain.1",
+            "Chain.-1",
+            *(f"Pack.{j}" for j in range(7)),
+        } <= moving
+
+        def waste_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        grip = np.linalg.inv(waste_track("Hand.-1")) @ waste_track("Staff")
+        assert abs(grip - grip[0]).max() < 0.0001
+        for s in (-1, 1):
+            forearm = np.linalg.inv(waste_track(f"Forearm.{s}")) @ waste_track(
+                f"Hand.{s}"
+            )
+            assert np.ptp(forearm[:, :3, 3], axis=0).max() < 0.0001
+            foot = waste_track(f"Foot.{s}")
+            if name == "Move":
+                assert np.ptp(foot[:, 2, 3]) > 0.118 and np.ptp(foot[:, 1, 3]) > 0.406
+            if name == "Attack":
+                assert abs(foot - foot[0]).max() < 0.0001
+        for i in range(7):
+            rel = np.linalg.inv(waste_track("Yoke")) @ waste_track(f"Pack.{i}")
+            assert np.ptp(rel[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(rel[:, :3, :3], axis=0).max() > 0.063
+        pulse = np.linalg.norm(waste_track("Manifest")[:, :3, 0], axis=1)
+        if name == "Attack":
+            assert pulse.argmax() == 49 and pulse[49] > 0.999
+        else:
+            assert pulse.max() < 0.001
+
+    if actor == "brine_oracle":
+
+        def oracle_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        for i in range(3):
+            track = np.linalg.inv(oracle_track(f"Ghost.{i}")) @ oracle_track(
+                f"Vision.{i}"
+            )
+            assert np.ptp(track[:, :3, 3], axis=0).max() < 0.0001
+            assert np.ptp(track[:, :3, :3], axis=0).max() > 0.21
+        if name == "Move":
+            left, right = [oracle_track(f"Foot.{s}") for s in (-1, 1)]
+            assert np.max(np.minimum(left[:, 2, 3], right[:, 2, 3])) < 0.129
+            assert np.ptp(left[:, 1, 3]) > 0.362 and np.ptp(right[:, 1, 3]) > 0.362
+        if name == "Attack":
+            for s in (-1, 1):
+                assert np.ptp(oracle_track(f"Foot.{s}"), axis=0).max() < 0.0001
+            for i, f in enumerate([34, 53, 72]):
+                assert np.allclose(
+                    oracle_track(f"Ghost.{i}")[f, :3, 3],
+                    [[-0.529, 0.529, 0][i], -1.762, 1.216],
+                    atol=0.001,
+                )
+
+    if actor == "sealed_mirror_bearer":
+
+        def mirror_track(n):
+            return np.array([f[n] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Mirror",
+            "Train.-1",
+            "Train.1",
+            "Hand.1",
+            "Ray.1.2",
+            "Tip.-1.3",
+        } <= moving
+        for s in (-1, 1):
+            for parent, child in [
+                (f"Forearm.{s}", f"Hand.{s}"),
+                (f"Forearm.{s}", f"Train.{s}"),
+                (f"Ray.{s}.2", f"Tip.{s}.2"),
+            ]:
+                local = np.linalg.inv(mirror_track(parent)) @ mirror_track(child)
+                assert np.ptp(local[:, :3, 3], axis=0).max() < 0.0001
+            if name != "Move":
+                assert (
+                    np.ptp(mirror_track(f"Foot.{s}")[:, :3, 3], axis=0).max() < 0.0001
+                )
+        if name == "Attack":
+            mirror = mirror_track("Mirror")
+            for j in (-1, 1):
+                for s in (-1, 1):
+                    seal = (np.linalg.inv(mirror) @ mirror_track(f"Seal.{s}.{j}"))[
+                        :, :3, 3
+                    ]
+                    assert np.linalg.norm(seal[33] - seal[0]) > 0.054
+                    assert np.linalg.norm(seal[67] - seal[0]) < 0.001
+            palm = mirror_track("Reflection")[:, :3, 3]
+            assert (
+                palm[:, 1].argmin() == 43
+                and abs(palm[43, 0]) < 0.081
+                and palm[43, 1] < -2.25
+            )
+    if actor == "salt_veil_strider":
+
+        def salt_track(bone):
+            return np.array([f[bone] for f in frames]).reshape(-1, 4, 4)
+
+        assert {
+            "Tip.-1",
+            "Tip.1",
+            "Salt.1",
+            "Salt.-1",
+            "Head",
+            "Scarf",
+            "Chain",
+            "Clasp.1",
+            "Clasp.-1",
+        } <= moving
+
+        def pinned(parent, child):
+            local = np.linalg.inv(salt_track(parent)) @ salt_track(child)
+            assert np.ptp(local[:, :3, 3], axis=0).max() < 1e-4
+
+        for s in [-1, 1]:
+            pinned(f"Forearm.{s}", f"Hand.{s}")
+            foot = salt_track(f"Foot.{s}")[:, :3, 3]
+            if name == "Move":
+                assert abs(np.ptp(foot[:, 1]) - 0.384) < 0.001
+                assert 0.078 < np.ptp(foot[:, 2]) < 0.08
+                stance = foot[:25] if s < 0 else foot[24:]
+                assert np.ptp(stance[:, 2]) < 1e-4
+            else:
+                assert np.ptp(foot, axis=0).max() < 1e-4
+            pinned(f"Hand.{s}", f"Tip.{s}")
+            pinned("Chest", f"Clasp.{s}")
+            pinned("Chest", f"Salt.{s}")
+            for j in range(4):
+                pinned(f"Train{j}.{s}", f"Torn{j}.{s}")
+        if name == "Attack":
+            left, right = (salt_track(f"Tip.{s}")[:, :3, 3] for s in [-1, 1])
+            assert left[:, 1].argmin() == right[:, 1].argmin() == 50
+            assert (
+                abs(left[50, 2] - right[50, 2]) < 0.0001
+                and abs(left[50, 0] + right[50, 0]) < 0.0001
+            )
+            assert (
+                left[50, 1] < -1.193 and left[50, 0] < -0.802 and right[50, 0] > 0.802
+            )
+
     if actor == "the_borrowed_saint":
 
         def saint_track(n):

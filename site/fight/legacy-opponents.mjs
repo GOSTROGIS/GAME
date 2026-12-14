@@ -1208,6 +1208,43 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  salt_veil_strider:{
+    group:'bestiary',name:'Salt-Veil Strider',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:1,endurance:3,strength:1,dexterity:3,resolve:1,focus:1},
+    move:[50,1.24,0,2.31,'The two folds climb before they level. Move inside the white line as the veil spreads.',.89],
+    recovery:.97
+  },
+  sealed_mirror_bearer:{
+    group:'bestiary',name:'Sealed Mirror-Bearer',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:2,resolve:2,focus:2},
+    move:[43,2.66,0,2.22,'The clay seals lift one by one. Step aside as a third hand leaves the glass.',.52],
+    recovery:.92
+  },
+  brine_oracle:{
+    group:'bestiary',name:'Brine Oracle',region:'Salt Waste Frontier',
+    grazes:[[34,.23],[53,.29]],
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
+    move:[72,2.363,0,2.316,'Watch the three salt futures take shape. Leave the middle clear for the third.',{radius:.601,engage:1.762,centers:[[-.529,1.762],[.529,1.762],[0,1.762]]}],
+    recovery:1.19
+  },
+  caravan_of_one:{
+    group:'bestiary',name:'The Caravan of One',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:3,endurance:3,strength:2,resolve:2},
+    move:[49,3.318,0,2.694,'The packs knock in order. Leave the path of the staff before the lost pilgrims appear.',.67],
+    recovery:1.18
+  },
+  eastward_witness:{
+    group:'bestiary',name:'Eastward Witness',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:1,endurance:2,strength:2,dexterity:4,resolve:1},
+    move:[54,2.721,0,2.271,'Cross east as the mirror turns. The false eye will follow the old testimony.',{radius:.50,engage:2.221,centers:[[.42,2.221]]}],
+    recovery:1.22
+  },
+  saint_of_closed_mirrors:{
+    group:'bosses',catalog:'bestiary',name:'Saint of Closed Mirrors',region:'Salt Waste Frontier',
+    regionalCoats:true,training:{vigor:2,endurance:2,strength:1,resolve:2,focus:3},
+    move:[54,4.37,0,3.74,'Three shutters show the lost horizon. Cross the line of blue glass before the light comes through.',.59],
+    recovery:1.27
+  },
   hush_monk:{
     group:'bestiary',name:'Hush Monk',region:'Hollow Abbey',
     opponentTraining:{vigor:1,endurance:3,strength:2,dexterity:3,resolve:1},

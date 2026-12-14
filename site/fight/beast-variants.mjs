@@ -210,6 +210,7 @@ const warningMaterials = {
   'Stolen Breath': ['Hood lining','Verger bronze','Clapper','Violet breath','Singing rim','Marrow chime'],
   'Aged brass': ['Ivory','Bone letter','Socket','Ossuary fire'],
   'Ossuary ivory': ['Hollow socket','Flecks of brass','Missing names','Mourning cord','Candlelight'],
+  'Salt crust': ['Smoked glass','White glint','Tarnished mounts','Dark backing','Lost horizon'],
   'Brackish scales': ['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
   'Ashbound clay': ['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
   'Cairn shale': ['Coal vein', 'Quartz', 'Beak', 'Crevice'],

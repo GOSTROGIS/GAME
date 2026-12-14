@@ -4372,6 +4372,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "salt_veil_strider":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, 0.036, 1.148), 2.64),
+                    (1.475, 0.071, (0, 0.036, 1.148), 2.64),
+                    (3.14, 0.037, (0, 0.036, 1.148), 2.64),
+                    (0.539, 0.174, (0, 0.036, 1.148), 2.64),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "sealed_mirror_bearer":
+        a = {"front": 0, "side": 1.469, "rear": 3.142, "combat": -0.537}[name]
+        p = Vector((0, -0.164, 1.101))
+        c.data.ortho_scale = 2.62
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "brine_oracle":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.081, 1.178), 2.932),
+                    (1.346, 0.074, (0, -0.081, 1.178), 2.932),
+                    (3.042, 0.056, (0, -0.081, 1.178), 2.932),
+                    (0.452, 0.168, (0, -0.081, 1.178), 2.932),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "caravan_of_one":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.117, 0.079, (0, -0.043, 1.323), 2.987),
+                    (1.454, 0.047, (0, -0.043, 1.323), 2.987),
+                    (3.14, 0.037, (0, -0.043, 1.323), 2.987),
+                    (-0.473, 0.239, (0, -0.043, 1.323), 2.987),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "eastward_witness":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0.024, -0.016, 1.103), 2.641),
+                    (-1.461, 0.064, (0.024, -0.016, 1.103), 2.641),
+                    (3.14, 0.037, (0.024, -0.016, 1.103), 2.641),
+                    (0.57, 0.141, (0.024, -0.016, 1.103), 2.641),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "saint_of_closed_mirrors":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.053, 1.301), 3.12),
+                    (1.26, 0.047, (0, -0.053, 1.301), 3.12),
+                    (3.14, 0.037, (0, -0.053, 1.301), 3.12),
+                    (0.548, 0.151, (0, -0.053, 1.301), 3.12),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

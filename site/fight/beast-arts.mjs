@@ -63,6 +63,10 @@ function bind(model,yaw,form,id){
       side=n.endsWith('-1')?-1:1;
       band=n.startsWith('arm')?1:({2:0,3:2,4:3})[n[5]];
     }
+    else if(form==='mirrorGolem'&&/^mirror-?1$/.test(n)){
+      part='shutter';
+      side=n.endsWith('-1')?-1:1;
+    }
     else if(form==='glassLynx'&&/^mirror-?1$/.test(n))part='mirror';
     else if(/^(halo|bell|chimes|grate|lantern|clapper|spindle|loom|sting|crown)$/.test(n))part='focus';
     else if(/^(tail|tail0|abdomen|gaster)$/.test(n))part='tail';
@@ -152,6 +156,12 @@ function motion(name,body,t,{part,side:s,band}){
       if(name==='Guard')return [0,-s*breath*3,0];
       const peak=(9+band*2)/24;
       return [0,s*10*wave(t,peak-.25,peak,peak+.25),0];
+    }
+    case 'shutter':{
+      if(name==='Crush')return [0,0,0];
+      // Fold across the opening to ward, then focus inwards to cast.
+      if(name==='Guard')return [0,-s*(6+breath*2),0];
+      return [0,s*(14*hit-5*wind-3*echo),0];
     }
     case 'mirror':return [0,0,name==='Sigil'?s*(9*hit-4*wind):0];
     case 'shadow':{
