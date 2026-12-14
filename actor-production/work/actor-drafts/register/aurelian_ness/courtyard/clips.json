@@ -1,0 +1,20 @@
+{
+  "sha256": "a6732ec215715b76ec33f750293ca13e1c904923fc64a64d1fe13021b5e668cf",
+  "joint": "Sun",
+  "bones": 27,
+  "meshes": 31,
+  "animationClips": 6,
+  "sampledVertices": 75383,
+  "movedVertices": 2355,
+  "peakTravelInModelDiagonals": 0.017461261977084117,
+  "changedPixels": 93,
+  "modelPixels": 10516,
+  "stats": {
+    "Attack": 10828,
+    "Hit": 10618,
+    "Idle": 8293,
+    "Move": 10250,
+    "Victory": 9466,
+    "Yield": 10250
+  }
+}
