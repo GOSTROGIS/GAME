@@ -1208,6 +1208,40 @@ export const legacyProfiles={
     move:[42,2.08,0,2.68,'The kiln hatch swings wide. Sidestep the closing hands.',.58],
     recovery:1.08
   },
+  tally_corpse:{
+    group:'bestiary',name:'Tally Corpse',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:1,strength:2,dexterity:4,resolve:1},
+    move:[76,2.451,0,2.383,'Count four marks on the breast. Slip sideways on the fifth as both points sweep forward.',{radius:.628,engage:1.823,centers:[[-.182,1.823]]}],
+    recovery:1.125
+  },
+  plumb_line_butcher:{
+    group:'bestiary',name:'Plumb-Line Butcher',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:1,resolve:1,focus:1},
+    move:[58,2.819,0,2.926,'Move against the rising cord before the weight finds the floor.',{radius:.584,engage:2.235,centers:[[.181,2.235]]}],
+    recovery:1.16
+  },
+  pallid_sexton:{
+    group:'bestiary',name:'Pallid Sexton',region:'Graven March',
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:2,focus:1},
+    move:[49,2.920,0,2.819,'Graves rise in age order. Interrupt the last ring or move out of its path.',.67],
+    recovery:1.15
+  },
+  root_fingerling:{
+    group:'bestiary',name:'Root Fingerling',region:'Graven March',
+    move:[46,2.47,0,1.835,'The long roots spread apart. Move sideways when the amber gaps in the seed begin to close.',.51],
+    recovery:.91
+  },
+  gutter_double:{
+    group:'bestiary',name:'Gutter Double',region:'Dunmire',
+    move:[50,1.65,0,2.311,'Watch the gutter pull uphill. Dodge the hand as the reflection swings out.',.482],
+    recovery:1.09
+  },
+  warehouse_one_body:{
+    group:'bosses',catalog:'bestiary',name:'Warehouse of One Body',region:'Graven March',
+    regionalCoats:true,training:{vigor:3,endurance:1,strength:2,resolve:2,focus:2},
+    move:[56,2.74,0,3.73,'Five drawers slide out in order. Dodge toward the staff before the chain snaps straight.',.78],
+    recovery:1.26
+  },
   night_physician:{
     group:'bestiary',name:'Night Physician',region:'Hearthmere',
     opponentTraining:{vigor:3,endurance:2,strength:2,dexterity:1,resolve:2},

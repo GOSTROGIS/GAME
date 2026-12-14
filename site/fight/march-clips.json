@@ -780,6 +780,17 @@
       "Yield": 54
     }
   },
+  "59242d7744cb72eb9824937c16a0f85921df86e1aff94a3387ad182c8e80ce42": {
+    "key": "bestiary/gutter_double",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e": {
     "key": "bestiary/hearth_draft",
     "frames": {
@@ -1209,6 +1220,17 @@
       "Yield": 82
     }
   },
+  "a6cee7e3d3cbc9062cd92116777723c8bdd9c3e4096e2f2246813e6030259637": {
+    "key": "bestiary/pallid_sexton",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "f896c45590c67c15722e95a9201924a32bde00967737a52c16f1087ddb7dd814": {
     "key": "bestiary/paten_tortoise",
     "frames": {
@@ -1273,6 +1295,17 @@
       "Hit": 18,
       "Victory": 66,
       "Yield": 56
+    }
+  },
+  "9a4d53718f2dc82e8e9c5846f114b291a3ed9a39ce1cad51c823d1f2eb52c4ad": {
+    "key": "bestiary/plumb_line_butcher",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 100,
+      "Hit": 28,
+      "Victory": 118,
+      "Yield": 88
     }
   },
   "e8771af658cae3c9d77eae2af06d8255aaa9c5a398bcb9ef573fa6fab8f9c3e9": {
@@ -1438,6 +1471,17 @@
       "Hit": 13,
       "Victory": 36,
       "Yield": 30
+    }
+  },
+  "21b85642c3a08b356e9c72836bf7ee3fa1a0e81ebc30f371e34d068046f2f2f8": {
+    "key": "bestiary/root_fingerling",
+    "frames": {
+      "Idle": 121,
+      "Move": 53,
+      "Attack": 89,
+      "Hit": 27,
+      "Victory": 111,
+      "Yield": 91
     }
   },
   "f697f4f1804bf46fe0d55c2cc430ba57083cd53ed353a64cdd64994efcec6ca0": {
@@ -1781,6 +1825,17 @@
       "Yield": 36
     }
   },
+  "76d45946ed7ea0b3ea2ce7d4ab83184cac9961257c4fcb5d5145f60763e1d7e8": {
+    "key": "bestiary/tally_corpse",
+    "frames": {
+      "Idle": 125,
+      "Move": 68,
+      "Attack": 109,
+      "Hit": 32,
+      "Victory": 117,
+      "Yield": 91
+    }
+  },
   "54603e2f092c2b674c1d62aae0ac753f547aa2c5b9547882809421f3e340cc62": {
     "key": "bestiary/the_borrowed_saint",
     "frames": {
@@ -1966,6 +2021,17 @@
       "Hit": 29,
       "Victory": 107,
       "Yield": 92
+    }
+  },
+  "a1e1454c6b12cde2cf84fdae4bf643d68113c6088c4f58015e088ec5cabf7607": {
+    "key": "bestiary/warehouse_one_body",
+    "frames": {
+      "Idle": 144,
+      "Move": 64,
+      "Attack": 112,
+      "Hit": 42,
+      "Victory": 132,
+      "Yield": 106
     }
   },
   "bea1cd143d8cb0809bbde06f3e10d13a50d676173dd71ab44f61f46a93074f3e": {

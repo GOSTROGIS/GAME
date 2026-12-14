@@ -3848,5 +3848,89 @@
       "combat": "b44bd0ed0b98d86fa8571332165b9b4ef2082e6e9b88e0c103e601518c2f1569"
     },
     "sheetSha256": "cb0c82f18d87ffe79ea24d007052ffadb643bad1e9469d64212074bf102b9fe7"
+  },
+  "bestiary/tally_corpse": {
+    "sha256": "76d45946ed7ea0b3ea2ce7d4ab83184cac9961257c4fcb5d5145f60763e1d7e8",
+    "portrait": "assets/bestiary/forms/charnel-measures/tally-corpse-v2.png",
+    "portraitSha256": "0871d8797a2a07b20a7109d380da3e922e05d81a801aa4521b264bf4f127ba22",
+    "silhouette": "Two thin spans run from the ledger head and shoulder to an exposed pulley. A separate arm hangs on four strands around a blue ampoule. The long bone point marks four counts on the breast before the two arms sweep forward.",
+    "rear": "Ruled ivory plates cover the reverse of the face, chest and tapered limbs. Pivot disks and brass pins show through at the hips, knees and ankles. The fifth stride outpaces the first four.",
+    "views": {
+      "study": "a8d6cdf178f2b0e6cee59d4ef5665e2f87942c049af2bc742ce4dc0f7f2b71d3",
+      "side": "36b9b33d074fa119b64bd28519f2b25a3a05667bf0a632d8018bb32408004a9b",
+      "rear": "997f838489d358f5fb53d58e2ccd3db918817be4d22351b04b3da99de6eb5356",
+      "combat": "177ffedd7965a29019fda78b37f28a667fa292180edc569641316ad805252de9"
+    },
+    "sheetSha256": "ed13af1191aac32665527622be595ce6712f380cc31ebaf9361a463b4bd5afdb"
+  },
+  "bestiary/plumb_line_butcher": {
+    "sha256": "9a4d53718f2dc82e8e9c5846f114b291a3ed9a39ce1cad51c823d1f2eb52c4ad",
+    "portrait": "assets/bestiary/forms/charnel-measures/plumb-line-butcher-v2.png",
+    "portraitSha256": "7d2708e2cef6934d18ab2b2fe525bd007c3665b9ec28ffbee6226f858fbce138",
+    "silhouette": "A split bone mask hangs between the two uprights of a measuring yoke. Twin ruler cabinets swing around a segmented brass spindle. The weight tips sideways and falls while the rest of the figure remains aloft.",
+    "rear": "The graduated leaves wrap around four dark glass columns on each side. A second set of inspection doors faces back. Staggered hinges and suspension wires separate both forearms and legs in profile.",
+    "views": {
+      "study": "f9fbfd98743cfbfceb35c5686289287b206c1208947e6256ce709b8c12298510",
+      "side": "27ca77c224a29e35764c7b7225f55bbd95d04d02e3e38867868827c22cd6cd20",
+      "rear": "715c0edeabc05851f3b25554ff5dbe5b3d3b560e716209958f87e944e5f37332",
+      "combat": "1d04ce2637331feedb911656718bc223d93a21909151ff9b61a3b41ed1da5b99"
+    },
+    "sheetSha256": "05272976297a3d6a1105b3ea96ad3c41173d492f6e9b24ec63f7af07465277c7"
+  },
+  "bestiary/pallid_sexton": {
+    "sha256": "a6cee7e3d3cbc9062cd92116777723c8bdd9c3e4096e2f2246813e6030259637",
+    "portrait": "assets/bestiary/forms/pallid-root-communion/pallid-sexton-v3.png",
+    "portraitSha256": "6b926c5c9dd8b11608229008204fc50b90ea540d9eae98f57ef29d734ddeb03b",
+    "silhouette": "A thorned wooden mask and a breast of splintered scales descend to the pointed blade of a shovel. The canopy bears pale gilled fungi. Four coffin roots fan behind two walking roots, each carved with a separate end grain.",
+    "rear": "A central bole branches into a heavy braided ring. Fronds hang from the undersides of the mushrooms. Four moving pods fork from the back, with smaller roots hanging beneath each joint.",
+    "views": {
+      "study": "d3b0954d83bca101d1461f70f3b4eb06c19db98001a9c4bd2491f722a21676f1",
+      "side": "b73aa74273a5e15e133ceb12e17252914e6d8b27c7ff01fcbda35a9f7848381d",
+      "rear": "7683fa7bfb0100b469009f264595977adaea7dd171460885af0c3ccc42609fe3",
+      "combat": "4044d7a4841aa70e5d24f3fbb9bcd09d469eb99e1a064e388690f8464a610b24"
+    },
+    "sheetSha256": "1be92d74fad3158a2bfe9e162cdcbd7c683ab59fc06b08c2bb6f6f3d853446f0"
+  },
+  "bestiary/root_fingerling": {
+    "sha256": "21b85642c3a08b356e9c72836bf7ee3fa1a0e81ebc30f371e34d068046f2f2f8",
+    "portrait": "assets/bestiary/forms/pallid-root-communion/root-fingerling-v4.png",
+    "portraitSha256": "7a8ba81d29d99c88b276b36edf2d5946aeeb4e65380e0662c691670e9a43847b",
+    "silhouette": "Five tapering roots curve down around a suspended seedpod. The seed coats split apart before the pod springs out. Fine roots trail each of the five tips.",
+    "rear": "A shelf of small mushrooms grows from the torn stump. An oval of pale wood sits above the lowest knuckles. Bands of amber resin interrupt the raised scales on every side of the seed.",
+    "views": {
+      "study": "b7897e707c48cc84bb1ac4a5805825ca4fd91535f0f3142eb95c7eecc8ca3cb1",
+      "side": "a0be0a95d3a73e6c0987db5f019a6e71af3c04dcd0606fd515a90df2dcd14fd1",
+      "rear": "ab94331c2fcaee2dbd49181baee01ccee4cd82372299596b5941da874d946ad8",
+      "combat": "44b32bc0ddb0c02d18df3f0fe68afde10940f96cee55ddace9aab57b681dca23"
+    },
+    "sheetSha256": "07e0e2f7599402b3340f2182c64383b01910d3d318a8b50ff23aff5a94ef3464"
+  },
+  "bestiary/gutter_double": {
+    "sha256": "59242d7744cb72eb9824937c16a0f85921df86e1aff94a3387ad182c8e80ce42",
+    "portrait": "assets/bestiary/forms/black-sluice/gutter-double-v3.png",
+    "portraitSha256": "f3fc785b7694c16a57338e2824706672a20c9001b9370b65c19aaaea57028962",
+    "silhouette": "A black reflection hangs from a shallow sheet of water around a wire-wrapped channel. Seven strings of beads climb back into the gutter. Watch the whirlpool in its chest turn and its splayed hand sweep outwards.",
+    "rear": "Two knees draw apart under the gutter. The shoulder and elbow of the nearer arm turn away from the retreating arm, leaving a clear view through the gap. Paired loops of drain water rise either side of the hips.",
+    "views": {
+      "study": "4d8977d071ed24a3e847a2de4a01d0e82a25e0a7c0edaad9436783962765e111",
+      "side": "a5ac82874b3a9b83a6f95b6cc17c3c4fefca718b74cdbe59cdeb138e9a90be2a",
+      "rear": "dd34502775ce82e7f730b0c070ad413c6a1e2d00ec9bf1fe0b9ee2c3ed9c6d07",
+      "combat": "38c0f3416cda2524383bc6e585f589d76d7a8d69542bd20f40cbc853179f9177"
+    },
+    "sheetSha256": "ceab7f8de73abe50d90471caa9ab2c67b017d24205d655e7f38dbcd7603cf8a1"
+  },
+  "bestiary/warehouse_one_body": {
+    "sha256": "a1e1454c6b12cde2cf84fdae4bf643d68113c6088c4f58015e088ec5cabf7607",
+    "portrait": "assets/bestiary/forms/charnel-measures/warehouse-one-body-v1.png",
+    "portraitSha256": "1bd64f0cf69deb9f2171b65d57c557d77fe9d5c6ce9f170f3d813135f3f658e7",
+    "silhouette": "A walking archive on plated limbs, with a swivel neck and five drawers sliding out in sequence. Four knuckled fingers hold a six-link lantern chain opposite the tall staff.",
+    "rear": "The back repeats the arched cabinet around tiered pulls and two side stacks. Rivets and ironwood rails frame each ivory greave.",
+    "views": {
+      "study": "19e7c7977b7f746735d7da5900fc96d989ae8a80b4460714393b73fa13efe5fe",
+      "side": "70c54e327d6fb289ea5507fcffb7c3b6af4cbd11a44badc2d384cdfd25138b36",
+      "rear": "d28c42494d5aec8f8232f54fa136f9e378250ff8dfe4a2fcd75ebcd17b8eda3c",
+      "combat": "0daca8ae269a4c335cb5b99005eb9f0ab2d64704500c5e39d7dbe6e72fcccd52"
+    },
+    "sheetSha256": "bae185736117b6bcbbcb7b3acffca9e686ba8bbf60dd01c2c9483eaa70845cee"
   }
 }

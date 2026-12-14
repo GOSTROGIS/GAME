@@ -1456,3 +1456,14 @@ Fit four wardrobes with `check-road-gear.mjs`. On the Outrider and Resonator, ru
 * [Last Outrider](../../../docs/animation/last-outrider.gif) · `lastoutrider.py` · Contact falls on frame 50 at 24 fps.
 * [Voice Assessor](../../../docs/animation/voice-assessor.gif) · `voiceassessor.py` · Contact falls on frame 48 at 24 fps.
 * [Nave Resonator](../../../docs/animation/nave-resonator.gif) · `naveresonator.py` · Contact falls on frame 52 at 24 fps.
+
+### The missing hand
+
+Fit three wardrobes with `check-road-gear.mjs`. On the three creatures, run `check-beast-variants.mjs` with WebGL and verify the colours of the roots, film and drawers in each region.
+
+* [Tally Corpse](../../../docs/animation/tally-corpse.gif) · `tallycorpse.py` · Contact falls on frame 76 at 24 fps.
+* [Plumb-Line Butcher](../../../docs/animation/plumb-line-butcher.gif) · `plumb_line_butcher.py` · Contact falls on frame 58 at 24 fps.
+* [Pallid Sexton](../../../docs/animation/pallid-sexton.gif) · `pallidsexton.py` · Contact falls on frame 49 at 24 fps.
+* [Root Fingerling](../../../docs/animation/root-fingerling.gif) · `rootfingerling.py` · Contact falls on frame 46 at 24 fps.
+* [Gutter Double](../../../docs/animation/gutter-double.gif) · `gutterdouble.py` · Contact falls on frame 50 at 24 fps.
+* [Warehouse of One Body](../../../docs/animation/warehouse-one-body.gif) · `warehouseonebody.py` · Contact falls on frame 56 at 24 fps.

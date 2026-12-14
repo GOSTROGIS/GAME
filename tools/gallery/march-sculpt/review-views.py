@@ -4708,6 +4708,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "tally_corpse":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0.118, -0.043, 1.186), 2.876),
+                    (1.206, 0.074, (0.118, -0.043, 1.186), 2.876),
+                    (3.042, 0.056, (0.118, -0.043, 1.186), 2.876),
+                    (0.593, 0.145, (0.118, -0.043, 1.186), 2.876),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "plumb_line_butcher":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.093, 1.568), 3.691),
+                    (-1.461, 0.064, (0, -0.093, 1.568), 3.691),
+                    (3.14, 0.037, (0, -0.093, 1.568), 3.691),
+                    (0.57, 0.141, (0, -0.093, 1.568), 3.691),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "pallid_sexton":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (-0.198, 0.059, (0, -0.122, 1.428), 3.255),
+                    (1.454, 0.047, (0, -0.122, 1.428), 3.255),
+                    (3.14, 0.037, (0, -0.122, 1.428), 3.255),
+                    (-0.601, 0.169, (0, -0.122, 1.428), 3.255),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "root_fingerling":
+        a = {"front": 0, "side": 1.469, "rear": 3.142, "combat": -0.537}[name]
+        p = Vector((0, -0.036, 1.015))
+        c.data.ortho_scale = 2.324
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "gutter_double":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.09, (0, 0.03, 1.253), 3.04),
+                    (-1.512, 0.083, (0, -0.031, 1.274), 3.03),
+                    (3.142, 0.14, (0, 0.048, 1.253), 3.04),
+                    (0.658, 0.165, (0, -0.05, 1.251), 3.091),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "warehouse_one_body":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.032, (0, -0.137, 1.862), 4.15),
+                    (1.19, 0.047, (0, -0.137, 1.862), 4.15),
+                    (3.14, 0.037, (0, -0.137, 1.862), 4.15),
+                    (0.548, 0.151, (0, -0.137, 1.862), 4.15),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

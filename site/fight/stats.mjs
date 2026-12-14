@@ -47,13 +47,15 @@ const fieldForms = {
   crawler:'ledger_crawler sheet_orderly drawerling keel_crawler command_leech',
   colony:'the_borrowed_saint parish_that_walks crypt_assembler communion_walker orchard_below',
   creeper:'root_fingerling hawser_hand sleeve_crawler',
-  wraith:'urn_whisper choirmaster_without_lungs breathless_note interval_thief aisle_floater puddle_face river_remembers_backward exhale_rag',
+  wraith:'gutter_double urn_whisper choirmaster_without_lungs breathless_note interval_thief aisle_floater puddle_face river_remembers_backward exhale_rag',
   relic:'bog_charm_tender wall_canticle stone_soprano cantor_oss resonance_beadle nave_resonator folded_registrar coral_reeve',
   bell:'bell_without_tower vesper_engine',
   carapace:'crucible_centurion pelvis_paladin',
   // The upright shell carries enough glass for a second reflective
   // surface on each shoulder. The paired mirrors focus the light.
   mirrorGolem:'saint_of_closed_mirrors',
+  // The prism array channels the names from the drawers through the lamp.
+  archiveGolem:'warehouse_one_body',
   chain:'borrowed_spine marrow_factor empty_caravan',
   // The Tenant carries a masonry kiln between its ribs. Bracing it slows the turn.
   bastion:'ash_tenant drowned_nave house_that_cares lung_tax_office destination_erased',
@@ -112,7 +114,7 @@ const ratings = new Map();
 function rate(names,mass,plating,agility,impact){
   for(const form of names.split(' ')) ratings.set(form,{form,mass,plating,agility,impact});
 }
-rate('golem mirrorGolem',5,3,-1,6);
+rate('golem mirrorGolem archiveGolem',5,3,-1,6);
 rate('tortoise snail nautilus',1,4,-2,-2);
 rate('crab',1,2,0,1);
 rate('beetle',-2,3,0,-3);

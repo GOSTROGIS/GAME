@@ -61,7 +61,7 @@ for(const [id,spec] of Object.entries(fighters)){
         assert(Math.abs(q(.5).length()-1)<.0001,why+' invalid contact rotation');
       }
     }
-    if(clip.name==='Sigil'){
+    if(clip.name==='Sigil'||(clip.name==='Dart'&&id==='root_fingerling')){
       // Each turn is sampled at 24 Hz. The signals must remain staggered,
       // even when a native clip is retimed for its own impact.
       const checkPeak=(joint,frame)=>{
@@ -81,6 +81,7 @@ for(const [id,spec] of Object.entries(fighters)){
       if(id==='saint_of_closed_mirrors')for(const sign of [-1,1])checkPeak('Mirror'+sign,12);
       if(id==='coral_reeve')for(let i=0;i<8;i++)checkPeak('Polyp'+i,7+i);
       if(id==='urn_moth')for(const sign of [-1,1])checkPeak('Wake'+sign,12);
+      if(id==='root_fingerling')for(let i=0;i<5;i++)checkPeak('Finger'+i,8+2*i);
       if(id==='prism_larva')for(let i=0;i<7;i++)checkPeak('Shadow'+i,6+i*2);
       if(id==='maw_behind_mercy'){
         for(const side of [1,-1]){

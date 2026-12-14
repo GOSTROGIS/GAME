@@ -274,6 +274,23 @@ test('the road party fits four wardrobes and the spectral courser rings a sigil'
   assert.deepEqual(disciplines('falsewater_camel'),['melee']);
 });
 
+test('the warehouse unlocks three gear sets, a reaching hand, a reflection and a golem',()=>{
+  const staff=['tally_corpse','plumb_line_butcher','pallid_sexton'];
+  checkOpponentPresets(staff);
+  const seed='root_fingerling',shade='gutter_double',store='warehouse_one_body';
+  for(const id of [...staff,seed,shade,store]){
+    assert.equal(legacyProfiles[id].name,BESTIARY.find(a=>a.id===id).name);
+    assert.equal(hasBeastVariants('bestiary/'+id),!staff.includes(id));
+  }
+  assert.equal(battleStats(seed).anatomy.form,'creeper');
+  assert.equal(battleStats(shade).anatomy.form,'wraith');
+  assert.equal(battleStats(store).anatomy.form,'archiveGolem');
+  assert.equal(legacyProfiles[store].group,'bosses');
+  assert.equal(battleStats(store,{tier:4}).level,41);
+  assert.deepEqual(disciplines(seed),['melee','ranged']);
+  for(const id of [shade,store])assert.deepEqual(disciplines(id),['melee','magic']);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

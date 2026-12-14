@@ -1,5 +1,5 @@
 {
-  "revision": "99bea349f81b90371f33193707cec2b11bd98037",
+  "revision": "eb0e365e1c83219de951728540f4f51000fdc084",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -2873,25 +2873,25 @@
       }
     },
     "bestiary/tally_corpse": {
-      "model": "work/actor-drafts/bestiary/tally_corpse/tally-corpse-authored.glb",
-      "sha256": "2207644e2de5fa932be3fa5060f0e81a1da8301be7f46f5ebfc36ad12711ee3b",
-      "bytes": 5104108,
+      "model": "work/actor-drafts/bestiary/tally_corpse/courtyard/model.glb",
+      "sha256": "76d45946ed7ea0b3ea2ce7d4ab83184cac9961257c4fcb5d5145f60763e1d7e8",
+      "bytes": 10282524,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952117,
-        "commit": "0084ae8a7fa12c33484cd9daf902a44850d5a23c"
+        "commit": "eb0e365e1c83219de951728540f4f51000fdc084",
+        "timestamp": 1797214682
       }
     },
     "bestiary/plumb_line_butcher": {
-      "model": "work/actor-drafts/bestiary/plumb_line_butcher/plumb-line-butcher-authored.glb",
-      "sha256": "cccd9da1316e83a8c18ba302bb601c3d4bdc4d02007540fc7d59a8ac79c2038f",
-      "bytes": 1987492,
+      "model": "work/actor-drafts/bestiary/plumb_line_butcher/courtyard/model.glb",
+      "sha256": "9a4d53718f2dc82e8e9c5846f114b291a3ed9a39ce1cad51c823d1f2eb52c4ad",
+      "bytes": 6529552,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796965769,
-        "commit": "dd012e0065070ee433314c41064f9bd073bcefa4"
+        "commit": "eb0e365e1c83219de951728540f4f51000fdc084",
+        "timestamp": 1797214682
       }
     },
     "bestiary/folded_registrar": {
@@ -2917,25 +2917,25 @@
       }
     },
     "bestiary/warehouse_one_body": {
-      "model": "work/actor-drafts/bestiary/warehouse_one_body/warehouse-one-body-authored.glb",
-      "sha256": "19509e70b989df62241e2f97d834bd5b115d9c9c44d9b991ab0627b2a09ca6b7",
-      "bytes": 3718868,
+      "model": "work/actor-drafts/bestiary/warehouse_one_body/courtyard/model.glb",
+      "sha256": "a1e1454c6b12cde2cf84fdae4bf643d68113c6088c4f58015e088ec5cabf7607",
+      "bytes": 4146988,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "commit": "eb0e365e1c83219de951728540f4f51000fdc084",
+        "timestamp": 1797214682
       }
     },
     "bestiary/gutter_double": {
-      "model": "work/actor-drafts/bestiary/gutter_double/gutter-double-authored.glb",
-      "sha256": "b54c3c0bb69aec2deacf97b81cf12f1ed6fe1abe38e7bd839926fb8434bc0e47",
-      "bytes": 2946280,
+      "model": "work/actor-drafts/bestiary/gutter_double/courtyard/model.glb",
+      "sha256": "59242d7744cb72eb9824937c16a0f85921df86e1aff94a3387ad182c8e80ce42",
+      "bytes": 4638524,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796952452,
-        "commit": "45abbbb34336813f0cbe4bcb0f4039d761c1fff6"
+        "commit": "eb0e365e1c83219de951728540f4f51000fdc084",
+        "timestamp": 1797214682
       }
     },
     "bestiary/puddle_face": {
@@ -3192,14 +3192,14 @@
       }
     },
     "bestiary/root_fingerling": {
-      "model": "work/actor-drafts/bestiary/root_fingerling/root-fingerling-authored.glb",
-      "sha256": "dc452cea72384e3235c3d38d6fa58c17220d5dfaea7043812c41191af15c68a1",
-      "bytes": 6563804,
+      "model": "work/actor-drafts/bestiary/root_fingerling/courtyard/model.glb",
+      "sha256": "21b85642c3a08b356e9c72836bf7ee3fa1a0e81ebc30f371e34d068046f2f2f8",
+      "bytes": 7556452,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796969246,
-        "commit": "3a4bf66d0cde84d5c127c958d6f80d42f5a80ede"
+        "commit": "eb0e365e1c83219de951728540f4f51000fdc084",
+        "timestamp": 1797214682
       }
     },
     "bestiary/grave_cap": {
@@ -3236,14 +3236,14 @@
       }
     },
     "bestiary/pallid_sexton": {
-      "model": "work/actor-drafts/bestiary/pallid_sexton/pallid-sexton-authored.glb",
-      "sha256": "8884257191633c0a50869b980118b3bb6227eb28fd165a0bf3566226a315f470",
-      "bytes": 4044520,
+      "model": "work/actor-drafts/bestiary/pallid_sexton/courtyard/model.glb",
+      "sha256": "a6cee7e3d3cbc9062cd92116777723c8bdd9c3e4096e2f2246813e6030259637",
+      "bytes": 11461028,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796970346,
-        "commit": "9e27c0b69d21d6b643c48e2edd6400f64ecb59d8"
+        "commit": "eb0e365e1c83219de951728540f4f51000fdc084",
+        "timestamp": 1797214682
       }
     },
     "bestiary/orchard_below": {

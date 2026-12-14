@@ -50,8 +50,12 @@ function bind(model,yaw,form,id){
       part='polyp';
       band=Number(n.at(-1));
     }
-    else if(id==='coral_reeve'&&n==='lamp')part='focus';
+    else if((id==='coral_reeve'||id==='warehouse_one_body')&&n==='lamp')part='focus';
     else if(id==='moonless_netling'&&n==='net3')part='web';
+    else if(id==='root_fingerling'&&/^finger[0-4]$/.test(n)){
+      part='digit';
+      band=Number(n.at(-1));
+    }
     else if(id==='urn_moth'&&/^wake-?1$/.test(n))part='plume';
     else if(id==='the_borrowed_saint'&&/^arm-?[1-4]$/.test(n)){
       part='votive';
@@ -177,6 +181,11 @@ function motion(name,body,t,{part,side:s,band}){
       // Fold across the opening to ward, then focus inwards to cast.
       if(name==='Guard')return [0,-s*(6+breath*2),0];
       return [0,s*(14*hit-5*wind-3*echo),0];
+    }
+    case 'digit':{
+      if(name!=='Dart')return [0,0,0];
+      const peak=(8+2*band)/24;
+      return [8*wave(t,peak-.25,peak,peak+.25),0,0];
     }
     case 'mirror':return [0,0,name==='Sigil'?s*(9*hit-4*wind):0];
     case 'shadow':{

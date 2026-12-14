@@ -1742,6 +1742,56 @@ There was a place in the rib vault for that second voice. The first note cracked
 
 The bronze folds compress. Leave the center as the two side crescents turn inward. Contact falls on frame 52 at 24 fps.
 
+## The missing hand
+
+### Tally Corpse
+
+[Strike](animation/tally-corpse.gif) · [Four views](../site/model-catalog/views/bestiary-tally_corpse.webp) · [Face study](tally-corpse-face.jpg)
+
+For every hour of rest the Ninth took, the clerk cut one mark in a wooden arm. On the fifth stroke the hand fell into the wage drawer. Four fingers kept counting in the dark.
+
+Count four marks on the breast. Slip sideways on the fifth as both points sweep forward. Contact falls on frame 76 at 24 fps.
+
+### Plumb-Line Butcher
+
+[Strike](animation/plumb-line-butcher.gif) · [Four views](../site/model-catalog/views/bestiary-plumb_line_butcher.webp) · [Face study](plumb-line-butcher-face.jpg)
+
+The Butcher measured the depth of the drawer. His weight struck water long before it struck wood. Through the gap between his ribs he saw the reflection of a man who still had both hands.
+
+Move against the rising cord before the weight finds the floor. Contact falls on frame 58 at 24 fps.
+
+### Pallid Sexton
+
+[Strike](animation/pallid-sexton.gif) · [Four views](../site/model-catalog/views/bestiary-pallid_sexton.webp) · [Face study](pallid-sexton-face.jpg)
+
+The Sexton planted the severed hand beneath a row of empty coffins. From the palm grew a pale root, from the root a long brass nail. Each morning a new name appeared on the nail.
+
+Graves rise in age order. Interrupt the last ring or move out of its path. Contact falls on frame 49 at 24 fps.
+
+### Root Fingerling
+
+[Strike](animation/root-fingerling.gif) · [Four views](../site/model-catalog/views/bestiary-root_fingerling.webp) · [Face study](root-fingerling-face.jpg)
+
+The Fingerling pushed through the earth with the list still inside its seed. Four roots crept toward the tally clerk. The fifth found the water below the warehouse and began to write.
+
+The long roots spread apart. Move sideways when the amber gaps in the seed begin to close. Contact falls on frame 46 at 24 fps.
+
+### Gutter Double
+
+[Strike](animation/gutter-double.gif) · [Four views](../site/model-catalog/views/bestiary-gutter_double.webp) · [Face study](gutter-double-face.jpg)
+
+The name was upside down when it reached the marsh. Beneath the film of water, the Double read every stroke. It stretched a hand through the surface and held the drawer open.
+
+Watch the gutter pull uphill. Dodge the hand as the reflection swings out. Contact falls on frame 50 at 24 fps.
+
+### Warehouse of One Body
+
+[Strike](animation/warehouse-one-body.gif) · [Four views](../site/model-catalog/views/bestiary-warehouse_one_body.webp) · [Face study](warehouse-one-body-face.jpg)
+
+The Warehouse woke with its inventory out by one. It opened drawer after drawer, searching for the soldier whose name had vanished into the marsh. At the back of the last one lay a receipt for a single borrowed morning.
+
+Five drawers slide out in order. Dodge toward the staff before the chain snaps straight. Contact falls on frame 56 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
