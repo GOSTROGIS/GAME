@@ -1,0 +1,20 @@
+{
+  "sha256": "b90bb4cf7b5efb178ac29a059bfbbc569ee2f788cc4c9f871cd4e8b981190b0b",
+  "joint": "Hinge1",
+  "bones": 12,
+  "meshes": 7,
+  "animationClips": 6,
+  "sampledVertices": 31808,
+  "movedVertices": 1647,
+  "peakTravelInModelDiagonals": 0.08959171993009354,
+  "changedPixels": 662,
+  "modelPixels": 4428,
+  "stats": {
+    "Attack": 7809,
+    "Hit": 6683,
+    "Idle": 5934,
+    "Move": 6336,
+    "Victory": 6849,
+    "Yield": 5799
+  }
+}
