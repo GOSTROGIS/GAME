@@ -10,6 +10,17 @@
       "Yield": 60
     }
   },
+  "8913638be716172c3a4a55951cbefc69b4cee13e38b4bf5d99972cef201d1c69": {
+    "key": "bestiary/admiral_of_the_inland_tide",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "0e2ff059274b90ed7e4025148b8d89dfa81ff1f70a6116fc285ef6714666a95d": {
     "key": "bestiary/aisle_floater",
     "frames": {
@@ -681,6 +692,17 @@
       "Yield": 58
     }
   },
+  "10e5deac87ca1ae6080b13dbde5629f68300bbf383b615df938314e27230ad5f": {
+    "key": "bestiary/dusk_toll_collector",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 32,
+      "Victory": 112,
+      "Yield": 97
+    }
+  },
   "144b97c5ff349bcd93407494d97593351c3ebd036a0659614f11689a15c44ac3": {
     "key": "bestiary/dust_novice",
     "frames": {
@@ -745,6 +767,17 @@
       "Hit": 16,
       "Victory": 62,
       "Yield": 48
+    }
+  },
+  "caf201019ca4681b9873703b517acff568629f93a1bbd60090801ccbec4d37d1": {
+    "key": "bestiary/finger_mice",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "3c911d5dc0564d61ec716e34baadff72c22c2264a2206e98c4d335eea09edf77": {
@@ -1196,6 +1229,17 @@
       "Hit": 19,
       "Victory": 72,
       "Yield": 54
+    }
+  },
+  "9cf3151cbfaaac298688884b149077dbdb05a01440122dd088bee2855c8eb4b9": {
+    "key": "bestiary/memory_carillonneur",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "9225f582983e984847edb96ada4bae653fb28dd499c3022bc543b536184ecf62": {
@@ -2529,6 +2573,17 @@
       "Yield": 49
     }
   },
+  "2ca08e23483e0373660841910930c72a975d339d17d3c1c3b65ee07fe49472e5": {
+    "key": "bestiary/verdigris_ringer",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "8c0598fa04d4a4893eb68b55c58ec5de76131e4223f1947514e7e01413e738ed": {
     "key": "bestiary/vestry_drifter",
     "frames": {
@@ -2681,6 +2736,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "b1d12b90d25b90d9e15d90fb71dcc1d16665bb7267150e6e45d2815f85fd02cd": {
+    "key": "bestiary/wicket_eater",
+    "frames": {
+      "Idle": 131,
+      "Move": 42,
+      "Attack": 97,
+      "Hit": 34,
+      "Victory": 128,
+      "Yield": 103
     }
   },
   "8da1de906f90c89ef3c9b22bd42f7a2ab439ab0cd9c5a6321afcf743e11c64a2": {

@@ -1878,6 +1878,41 @@ export const legacyProfiles={
     move:[48,2.61,0,2.532,'The urns answer clockwise. Dodge past the outside voice as the bell pitches forward.',1.02],
     recovery:1.11
   },
+  finger_mice:{
+    group:'bestiary',name:'Finger-Mice Colony',region:'Hollow Abbey',
+    move:[49,2.387,0,2.179,'Five trails draw back. Sidestep the closing fist before the knuckles meet.',.58],
+    recovery:1.23
+  },
+  verdigris_ringer:{
+    group:'bestiary',name:'Verdigris Ringer',region:'Dunmire',
+    opponentTraining:{vigor:3,endurance:3,strength:1,dexterity:1,resolve:2},
+    move:[50,1.56,0,2.148,'When the green flakes rise, interrupt the toll or step away.',.411],
+    recovery:1.23
+  },
+  memory_carillonneur:{
+    group:'bestiary',name:'Memory Carillonneur',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:2,focus:2},
+    move:[51,1.91,0,2.163,'Count the brass tongues from the top left. Sidestep the forked shadow as the last bell leans forward.',.86],
+    recovery:1.16
+  },
+  dusk_toll_collector:{
+    group:'bestiary',name:'Dusk-Toll Collector',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:3,resolve:1},
+    move:[47,2.535,0,3.24,'When the lit windows fade, step out of the bell’s path.',{radius:.417,engage:2.118}],
+    recovery:1.21
+  },
+  admiral_of_the_inland_tide:{
+    group:'bosses',catalog:'bestiary',name:'Admiral of the Inland Tide',region:'Veil Coast Frontier',
+    training:{vigor:3,endurance:1,strength:3,resolve:3},
+    move:[48,2.91,0,2.259,'A keel rises from dry ground. Step outside the bow as the hull swings across the current.',{radius:.79,engage:2.335}],
+    recovery:1.34
+  },
+  wicket_eater:{
+    group:'bestiary',name:'Wicket Eater',region:'Hearthmere',
+    opponentTraining:{vigor:2,endurance:1,strength:3,dexterity:2,resolve:2},
+    move:[54,2.261,0,2.426,'The shutter prints a number. Step behind the book before the empty glove reaches for you.',{radius:0.68,engage:1.581,centers:[[-0.068,1.581]]}],
+    recovery:1.386
+  },
   latitude_abductor:{
     group:'bestiary',name:'Latitude Abductor',region:'Salt Waste Frontier',
     grazes:[[29,.23,-.408],[48,.29,.402]],finalOffset:-.035,

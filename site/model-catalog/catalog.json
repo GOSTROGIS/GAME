@@ -1,5 +1,5 @@
 {
-  "revision": "fcdcb9e2bbb0dc3bb448401fe708fe7e85345ac1",
+  "revision": "e25783aaea12e4f1b4bd69a90ef46384c385e451",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -1960,14 +1960,14 @@
       }
     },
     "bestiary/finger_mice": {
-      "model": "work/actor-drafts/bestiary/finger_mice/finger-mice-authored.glb",
-      "sha256": "e88bf1065fdf051cadb9783d1bdb08e1a8a8c8cb6f8883d182c2205ccc7e4cd4",
-      "bytes": 2843724,
+      "model": "work/actor-drafts/bestiary/finger_mice/courtyard/model.glb",
+      "sha256": "caf201019ca4681b9873703b517acff568629f93a1bbd60090801ccbec4d37d1",
+      "bytes": 5368548,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796948496,
-        "commit": "5b74e5624f208d0d6660700b7867312c26dc2469"
+        "commit": "e25783aaea12e4f1b4bd69a90ef46384c385e451",
+        "timestamp": 1797223663
       }
     },
     "bestiary/ribcage_screecher": {
@@ -2048,36 +2048,36 @@
       }
     },
     "bestiary/verdigris_ringer": {
-      "model": "work/actor-drafts/bestiary/verdigris_ringer/verdigris-ringer-authored.glb",
-      "sha256": "ea5c257853c0de620d6a894663f747046a42d9532ce1e16146378ebcdf7939dc",
-      "bytes": 3887296,
+      "model": "work/actor-drafts/bestiary/verdigris_ringer/courtyard/model.glb",
+      "sha256": "2ca08e23483e0373660841910930c72a975d339d17d3c1c3b65ee07fe49472e5",
+      "bytes": 11454924,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "e25783aaea12e4f1b4bd69a90ef46384c385e451",
+        "timestamp": 1797223663
       }
     },
     "bestiary/memory_carillonneur": {
-      "model": "work/actor-drafts/bestiary/memory_carillonneur/landmark-traced-inset-rig.glb",
-      "sha256": "ebaa5f2a91f171ac4c66171f3670235ffaa3f4336baa0c9477f3e19a4a8a882a",
-      "bytes": 2949904,
+      "model": "work/actor-drafts/bestiary/memory_carillonneur/courtyard/model.glb",
+      "sha256": "9cf3151cbfaaac298688884b149077dbdb05a01440122dd088bee2855c8eb4b9",
+      "bytes": 7996528,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "e25783aaea12e4f1b4bd69a90ef46384c385e451",
+        "timestamp": 1797223663
       }
     },
     "bestiary/dusk_toll_collector": {
-      "model": "work/actor-drafts/bestiary/dusk_toll_collector/dusk-toll-collector-authored.glb",
-      "sha256": "8a3059ea759767f3e6b6eb2c9f1a724fcdbe400e121901b7c7149e17d4f8fec1",
-      "bytes": 5016744,
+      "model": "work/actor-drafts/bestiary/dusk_toll_collector/courtyard/model.glb",
+      "sha256": "10e5deac87ca1ae6080b13dbde5629f68300bbf383b615df938314e27230ad5f",
+      "bytes": 6215296,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796950821,
-        "commit": "a1a0e497848493735c45558857ca5088f3a63e23"
+        "commit": "e25783aaea12e4f1b4bd69a90ef46384c385e451",
+        "timestamp": 1797223663
       }
     },
     "bestiary/bell_without_tower": {
@@ -2213,14 +2213,14 @@
       }
     },
     "bestiary/admiral_of_the_inland_tide": {
-      "model": "work/actor-drafts/bestiary/admiral_of_the_inland_tide/admiral-of-the-inland-tide-authored.glb",
-      "sha256": "fcfb611c0c0bb08d581969e89885de36c14bce2e54b1c27964a033b11eb9b1b5",
-      "bytes": 4882960,
+      "model": "work/actor-drafts/bestiary/admiral_of_the_inland_tide/courtyard/model.glb",
+      "sha256": "8913638be716172c3a4a55951cbefc69b4cee13e38b4bf5d99972cef201d1c69",
+      "bytes": 14019056,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796973988,
-        "commit": "8288fed2df16d54606ded73725e29adf91b70928"
+        "commit": "e25783aaea12e4f1b4bd69a90ef46384c385e451",
+        "timestamp": 1797223663
       }
     },
     "bestiary/ash_tenant": {
@@ -2235,14 +2235,14 @@
       }
     },
     "bestiary/wicket_eater": {
-      "model": "work/actor-drafts/bestiary/wicket_eater/wicket-eater-authored.glb",
-      "sha256": "d6d12d679c8e9656fa2eeb7dfa022cf9960911546674773e43a99dc374506c36",
-      "bytes": 3343124,
+      "model": "work/actor-drafts/bestiary/wicket_eater/courtyard/model.glb",
+      "sha256": "b1d12b90d25b90d9e15d90fb71dcc1d16665bb7267150e6e45d2815f85fd02cd",
+      "bytes": 7643352,
       "view": "render",
       "webgl": true,
       "studio": {
-        "timestamp": 1796974956,
-        "commit": "ef6408ed8c08bbd81d653027cb155cc52f851a40"
+        "commit": "e25783aaea12e4f1b4bd69a90ef46384c385e451",
+        "timestamp": 1797223663
       }
     },
     "bestiary/smoke_notary": {

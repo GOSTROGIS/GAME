@@ -1652,3 +1652,14 @@ Fit the Vow Sweeper with `check-road-gear.mjs`. Check the five [Echo Choir model
 * [Resonance Beadle](../../../docs/animation/resonance-beadle.gif) · `resonancebeadle.py` · Contact falls on frame 50 at 24 fps.
 * [Stone Soprano](../../../docs/animation/stone-soprano.gif) · `stonesoprano.py` · Contact falls on frame 45 at 24 fps.
 * [Cantor Oss, Voice Beneath Stone](../../../docs/animation/cantor-oss.gif) · `cantoross.py` · Contact falls on frame 48 at 24 fps.
+
+### The toll at dusk
+
+Check all five humanoid fittings with `check-road-gear.mjs`. Check the [regional coats](../../../assets/bestiary/README.md) with `check-beast-variants.mjs`. Inspect the moving joints during Guard, then compare each warning with the released strike.
+
+* [Finger-Mice Colony](../../../docs/animation/finger-mice.gif) · `fingermice.py` · Contact falls on frame 49 at 24 fps.
+* [Verdigris Ringer](../../../docs/animation/verdigris-ringer.gif) · `verdigrisringer.py` · Contact falls on frame 50 at 24 fps.
+* [Memory Carillonneur](../../../docs/animation/memory-carillonneur.gif) · `memorycarillonneur.py` · Contact falls on frame 51 at 24 fps.
+* [Dusk-Toll Collector](../../../docs/animation/dusk-toll-collector.gif) · `dusktollcollector.py` · Contact falls on frame 47 at 24 fps.
+* [Admiral of the Inland Tide](../../../docs/animation/admiral-of-the-inland-tide.gif) · `inlandadmiral.py` · Contact falls on frame 48 at 24 fps.
+* [Wicket Eater](../../../docs/animation/wicket-eater.gif) · `wicketeater.py` · Contact falls on frame 54 at 24 fps.

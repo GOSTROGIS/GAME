@@ -540,6 +540,17 @@ test('the five voices of the Echo Choir have regional coats and a magic art',()=
   assert.equal(legacyProfiles.cantor_oss.group,'bosses');
 });
 
+test('the five mice and four toll keepers follow the inland tide',()=>{
+  checkOpponentPresets(['verdigris_ringer', 'memory_carillonneur', 'dusk_toll_collector', 'wicket_eater']);
+  assert.equal(battleStats('finger_mice').anatomy.form,'rat');
+  assert(hasBeastVariants('bestiary/finger_mice'));
+  assert.deepEqual(disciplines('finger_mice'),['melee']);
+  const admiral=legacyProfiles.admiral_of_the_inland_tide;
+  assert.equal(admiral.group,'bosses');
+  assert.equal(admiral.catalog,'bestiary');
+  assert.equal(Object.values(admiral.training).reduce((sum,n)=>sum+n,0),ranksPerTier);
+});
+
 test('the King of Ash and the four witnesses share player growth across challenge tiers',()=>{
   const king='king_ash_without_country';
   const witnesses=['eri_cinderglass_descendant_in_dispute','sava_quiet_thirteenth_auditor',

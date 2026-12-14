@@ -158,6 +158,7 @@ try {
         resonance_beadle:['Bronze bore','Votive gold','Sung silver','Waking note','Pitch'],
         stone_soprano:['Void','Moon brass','Pitch','Crazing'],
         cantor_oss:['Violet core','Choir flame','Litany','Ink'],
+        finger_mice:['Bone soot','Old ivory','Ossuary brass','Tarnish','Tooth tip','Silver down'],
         brackish_mimic:['False shore','Undertow','Spindrift','Black pearl','Tarnished coral','Beacon'],
         ash_tenant:['Hearth','Dying coal','Cinder bronze','Match','Fissure'],
         cairn_maggot:['Coal vein','Quartz','Beak','Crevice'],

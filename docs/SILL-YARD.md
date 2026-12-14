@@ -2626,6 +2626,56 @@ Beneath her feet Oss kept a list of names for the Last Bell. He recognized the l
 
 The urns answer clockwise. Dodge past the outside voice as the bell pitches forward. Contact falls on frame 48 at 24 fps.
 
+## The toll at dusk
+
+### Finger-Mice Colony
+
+[Strike](animation/finger-mice.gif) · [Four views](../site/model-catalog/views/bestiary-finger_mice.webp) · [Face study](finger-mice-face.jpg)
+
+Five mice ran up the bell rope. The sexton watched their tiny tails curl together into a fist.
+
+Five trails draw back. Sidestep the closing fist before the knuckles meet. Contact falls on frame 49 at 24 fps.
+
+### Verdigris Ringer
+
+[Strike](animation/verdigris-ringer.gif) · [Four views](../site/model-catalog/views/bestiary-verdigris_ringer.webp) · [Face study](verdigris-ringer-face.jpg)
+
+In the reed beds the Ringer felt a knock against its breastplate. Green scales flaked into the water.
+
+When the green flakes rise, interrupt the toll or step away. Contact falls on frame 50 at 24 fps.
+
+### Memory Carillonneur
+
+[Strike](animation/memory-carillonneur.gif) · [Four views](../site/model-catalog/views/bestiary-memory_carillonneur.webp) · [Face study](memory-carillonneur-face.jpg)
+
+One of the six bells remembered a lesson in footwork. The Carillonneur followed its lead across the flooded nave.
+
+Count the brass tongues from the top left. Sidestep the forked shadow as the last bell leans forward. Contact falls on frame 51 at 24 fps.
+
+### Dusk-Toll Collector
+
+[Strike](animation/dusk-toll-collector.gif) · [Four views](../site/model-catalog/views/bestiary-dusk_toll_collector.webp) · [Face study](dusk-toll-collector-face.jpg)
+
+The Collector had come for a missed stroke at dusk. An old woman paid with the memory of her son learning to dance.
+
+When the lit windows fade, step out of the bell’s path. Contact falls on frame 47 at 24 fps.
+
+### Admiral of the Inland Tide
+
+[Strike](animation/admiral-of-the-inland-tide.gif) · [Four views](../site/model-catalog/views/bestiary-admiral_of_the_inland_tide.webp) · [Face study](admiral-of-the-inland-tide-face.jpg)
+
+The Admiral heard the bells through the hull and turned inland. Behind the ship the road closed up like water.
+
+A keel rises from dry ground. Step outside the bow as the hull swings across the current. Contact falls on frame 48 at 24 fps.
+
+### Wicket Eater
+
+[Strike](animation/wicket-eater.gif) · [Four views](../site/model-catalog/views/bestiary-wicket_eater.webp) · [Face study](wicket-eater-face.jpg)
+
+By morning all that remained of the crossing was a torn ticket in the teeth of a clerk.
+
+The shutter prints a number. Step behind the book before the empty glove reaches for you. Contact falls on frame 54 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
