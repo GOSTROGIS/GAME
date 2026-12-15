@@ -9182,5 +9182,89 @@
       "combat": "a4f1c710c56613cc2fc3986d2571161a0fa1d543ef63f1b706b06ab5a51b40f0"
     },
     "sheetSha256": "7a5f68d76bac0500309c4d2f8ab69ea0291b0a5614d4b357902528551ee2ccb2"
+  },
+  "register/aster_coldbed": {
+    "sha256": "a487b97674af951fec7e72c6e19fd2d12e4a6cac9cc499f44f3dcb223307096e",
+    "portrait": "site/factions/mile_widows/aster_coldbed.png",
+    "portraitSha256": "52e37949f077ac3de0ab08ad012591894af4f093263a740dbe0d6294988749bb",
+    "silhouette": "The corners of her headdress frame a sleepless face. Broad hands dusted with lavender hold matching key rings full of tiny houses.",
+    "rear": "The plum veil separates into two long trains. A narrower woven border follows each fold of the hem.",
+    "views": {
+      "study": "1fed202a42b5ab9e128f7c22c1e6704721f7f782d0f231914519cc4f55753082",
+      "side": "957b2e18bcb210f8a2524871486e291f82fd7be2062814a9260877ec114f1c32",
+      "rear": "5dcd507dfb9479b47e5afa9e26acd07446b25bf7aa4a136fe08aa6a660009e8d",
+      "combat": "b5d84e3ddf3071d5dd2b510115fce9b1fd43bc2dd97ef9021ee4fca504fe9647"
+    },
+    "sheetSha256": "5bba0447d679cb32a62e537eaa97c4f44b3962e568d9b3aec603ca9b582518e7"
+  },
+  "register/brammel_bow": {
+    "sha256": "c4e89f51d8016cf777b15ce37b1f16f558f825351cf34a67bff98788ad0e2f8e",
+    "portrait": "site/factions/cinder_vigil/brammel_bow.png",
+    "portraitSha256": "e6da76ddadb3ab0859f221dbc04f514ce21a3524a305b1bd651d6f0d00bc4bf4",
+    "silhouette": "Bent nose and meeting brows under a soot ring. Brass tags swing from a leather handle opposite the folded blue blanket bearing three sleeping faces.",
+    "rear": "Dark curls emerge from the raised oxblood collar of a russet quilted gambeson. A broad belt wraps the barrel torso over carved wooden soles.",
+    "views": {
+      "study": "3568385361c383cc683f8ee1d20dfeea86b03391972772f26732196dcab32b64",
+      "side": "e263688ede5d40f0d0443952a95a723b878ae4aa6b0db94a1066eb400334e1c4",
+      "rear": "ac6942210c9734245dc5c100ec0c95782d6a29cecb99c7062b6d3be1cb7b1e3d",
+      "combat": "4af6ac8cbd91c429ee0d3001d44e4c431ec1730daba68f0fd9556e22068f76c6"
+    },
+    "sheetSha256": "71071941fb96fe2c51ea3dbae062e0f3a0d1046e260b86965b0c80b7c9a94ac2"
+  },
+  "register/corin_wyre": {
+    "sha256": "d740572fd9fdf7b9d5c7b316912f12b7e38ce2c7c35e23478ddaaa8059002898",
+    "portrait": "site/factions/noon_exiles/corin_wyre.png",
+    "portraitSha256": "552583e687b2ef385b4d3599d102f8fac7d86a341156199c1ae7f942cfe42b82",
+    "silhouette": "A streak of white curls leads to a slashed brow. One finger marks the hour, a black wedge inside the white shearling coat matches his obsidian gnomon.",
+    "rear": "Ragged lengths of soft wool trail the hour marks on his forearms.",
+    "views": {
+      "study": "f79d324ce0286ac99947b524c2cf0704e510224a413db7a5b27902a3a7f6144b",
+      "side": "ac4441b814bafe8b6ac409bbf4265ba5ea5ae5b7b8aea4503de43e761e76d02b",
+      "rear": "92038fcbb8ef030b3fedcffa755cc1f58087da6aab13bcdcc5bae496749e0cee",
+      "combat": "29b3ffe0ac7c12cc0728df293e00989b61cc59af15f63175465ecf93e486d6dc"
+    },
+    "sheetSha256": "c7bdf72fa454396dc090f90e71f40f1e2669fdd97f3996e9b9fc3b0b83c56112"
+  },
+  "register/porla_jenk": {
+    "sha256": "f4fb7321b295a128b86ed9ae106e6cb7b1d64324a8e1f1ff1ff52a8150a25552",
+    "portrait": "site/factions/root_choir/porla_jenk.png",
+    "portraitSha256": "387e876bd740b0e36a40849b4c8fe7504dff8e2646a700df47660277cd2bb6e2",
+    "silhouette": "A white slip of clay across the nose. Each earthenware bowl wears a listening ear. Blue voices rise from their lips.",
+    "rear": "A saffron tail hangs beneath the kerchief. A double rope holds red pots over the bronze hems.",
+    "views": {
+      "study": "e7f5c9c95b755bb5415140a3aaed76dec86e6f1abaa97923adde2acba723398c",
+      "side": "356639b14c286b920d0215d4bddf98b9792533817c9634e9356c814d6b9485a9",
+      "rear": "d57810dc6cb1a2956a6055921470f5a1963b438ff6bc06b933a0246f8079f07e",
+      "combat": "b7098cf82c8c1bf236c5f74d13cec23bb9314e0e2c16a80ec6e2e7b486751c25"
+    },
+    "sheetSha256": "8d70974dce8683ebe16cdfcee1c02d5daa7b741a18e2710ee7583d88c4788c6f"
+  },
+  "register/yvette_knot": {
+    "sha256": "d8d6a771c22b1f3391dde58cf310eed5286cf5225ca58d4422310878eaf9c4a1",
+    "portrait": "site/factions/mile_widows/yvette_knot.png",
+    "portraitSha256": "5b7c9bbf5c83921f658e8d3996dd0cfc46cab70d970b56fb7d89feedafa483ae",
+    "silhouette": "The bent widow holds her blanket by its gold ties. A pair of scissors hangs among the loops of thread between her hands.",
+    "rear": "The eyes of five silver needles crown a high bun. The shawl trails saffron fringe above her dark green dress.",
+    "views": {
+      "study": "347feae1e96725f4762d378150bba98d2755c18f13033c9995b2632cf3e86198",
+      "side": "f2be095f7dbb775668386a490f8c2556590f6739781d29498e5e10adcf99a088",
+      "rear": "4012d76125ac8052dcaba0922cfb370e01c21eb3072abfa83c8810419f72c584",
+      "combat": "b05aa21ab4eb93300b6af24eee405b31f32e01b8958c8385cc7b264e38924c52"
+    },
+    "sheetSha256": "bbaf323ac322f52832b7e97ca1a62e594e56e203c964dabc1d823186775ff9e4"
+  },
+  "register/paul_dornay": {
+    "sha256": "49e247d293c44b335c797444f6302a37bb8c0eac157b6549ed3d8814ad5e80bd",
+    "portrait": "site/factions/drowned_pilots/paul_dornay.png",
+    "portraitSha256": "7136851a19d997abc5860f916804cf0b979f38cb83e424429382371614a6c7ac",
+    "silhouette": "Silver breaks through the pilot’s rough bronze beard. White barnacles pit the bottom of a waterlogged oak clapper. A two-masted ship crosses the green bell at his left.",
+    "rear": "A high red collar rises from the broad shoulders. Wet dark scales part at a seam over two tails of tarred leather. Three net floats hang below his belt.",
+    "views": {
+      "study": "003bed5810ca52d266885947ab9f3b0b308ca351966ca5fb47a425c952530290",
+      "side": "dcd13e83d675e9dceebdce870e8e6acf1f1fde650447f8ef08a3504db7184413",
+      "rear": "c766926892c6e02fae59ab6a6220fcf9673be0fcb4a02433dd7cfe79bb2a699f",
+      "combat": "6bffc4e61ab224e5ba3c4b83f5da4ffbfb1c98407c4559785fef17a768bebac6"
+    },
+    "sheetSha256": "db54842b9a507efc1313055858fbb4769666338311241a11e6ebca2a1a91e52c"
   }
 }

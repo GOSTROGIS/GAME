@@ -6973,6 +6973,17 @@
       "Yield": 84
     }
   },
+  "a487b97674af951fec7e72c6e19fd2d12e4a6cac9cc499f44f3dcb223307096e": {
+    "key": "register/aster_coldbed",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "a6732ec215715b76ec33f750293ca13e1c904923fc64a64d1fe13021b5e668cf": {
     "key": "register/aurelian_ness",
     "frames": {
@@ -7127,6 +7138,17 @@
       "Yield": 87
     }
   },
+  "c4e89f51d8016cf777b15ce37b1f16f558f825351cf34a67bff98788ad0e2f8e": {
+    "key": "register/brammel_bow",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "7fc75e93fda5b6651819298091e954757b53b87044c29a50f2337fac7852eca6": {
     "key": "register/brant_glasswick",
     "frames": {
@@ -7279,6 +7301,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "d740572fd9fdf7b9d5c7b316912f12b7e38ce2c7c35e23478ddaaa8059002898": {
+    "key": "register/corin_wyre",
+    "frames": {
+      "Idle": 137,
+      "Move": 51,
+      "Attack": 96,
+      "Hit": 28,
+      "Victory": 126,
+      "Yield": 102
     }
   },
   "e7c114dd4ec755fd84d324480928c6633cc662f637bae26fb024772780008914": {
@@ -8744,6 +8777,17 @@
       "Yield": 68
     }
   },
+  "49e247d293c44b335c797444f6302a37bb8c0eac157b6549ed3d8814ad5e80bd": {
+    "key": "register/paul_dornay",
+    "frames": {
+      "Idle": 184,
+      "Move": 59,
+      "Attack": 118,
+      "Hit": 43,
+      "Victory": 216,
+      "Yield": 128
+    }
+  },
   "b6667f99041ef0ed7beca26e154e735c1b5be0cd4c7272a528e331b71aadf2e9": {
     "key": "register/pavel_keat",
     "frames": {
@@ -8852,6 +8896,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "f4fb7321b295a128b86ed9ae106e6cb7b1d64324a8e1f1ff1ff52a8150a25552": {
+    "key": "register/porla_jenk",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "0d63ae17f4936516293fb6387092c99df0df2b818205126fa2f2599249c24c43": {
@@ -9578,6 +9633,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "d8d6a771c22b1f3391dde58cf310eed5286cf5225ca58d4422310878eaf9c4a1": {
+    "key": "register/yvette_knot",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "55622cfed0eb7c7c6c57b759e08e1aaac9f636e08547049e92b2d6bfe2ed4f31": {

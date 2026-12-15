@@ -1,5 +1,5 @@
 {
-  "revision": "2766655b3e2ea383b044b4627435f5aba94eaec5",
+  "revision": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -9679,6 +9679,72 @@
       "studio": {
         "commit": "2766655b3e2ea383b044b4627435f5aba94eaec5",
         "timestamp": 1797354903
+      }
+    },
+    "register/aster_coldbed": {
+      "model": "work/actor-drafts/register/aster_coldbed/courtyard/model.glb",
+      "sha256": "a487b97674af951fec7e72c6e19fd2d12e4a6cac9cc499f44f3dcb223307096e",
+      "bytes": 11654604,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
+        "timestamp": 1797355379
+      }
+    },
+    "register/brammel_bow": {
+      "model": "work/actor-drafts/register/brammel_bow/courtyard/model.glb",
+      "sha256": "c4e89f51d8016cf777b15ce37b1f16f558f825351cf34a67bff98788ad0e2f8e",
+      "bytes": 12577732,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
+        "timestamp": 1797355379
+      }
+    },
+    "register/corin_wyre": {
+      "model": "work/actor-drafts/register/corin_wyre/courtyard/model.glb",
+      "sha256": "d740572fd9fdf7b9d5c7b316912f12b7e38ce2c7c35e23478ddaaa8059002898",
+      "bytes": 9482448,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
+        "timestamp": 1797355379
+      }
+    },
+    "register/porla_jenk": {
+      "model": "work/actor-drafts/register/porla_jenk/courtyard/model.glb",
+      "sha256": "f4fb7321b295a128b86ed9ae106e6cb7b1d64324a8e1f1ff1ff52a8150a25552",
+      "bytes": 8049800,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
+        "timestamp": 1797355379
+      }
+    },
+    "register/yvette_knot": {
+      "model": "work/actor-drafts/register/yvette_knot/courtyard/model.glb",
+      "sha256": "d8d6a771c22b1f3391dde58cf310eed5286cf5225ca58d4422310878eaf9c4a1",
+      "bytes": 9090364,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
+        "timestamp": 1797355379
+      }
+    },
+    "register/paul_dornay": {
+      "model": "work/actor-drafts/register/paul_dornay/courtyard/model.glb",
+      "sha256": "49e247d293c44b335c797444f6302a37bb8c0eac157b6549ed3d8814ad5e80bd",
+      "bytes": 10297860,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
+        "timestamp": 1797355379
       }
     }
   }

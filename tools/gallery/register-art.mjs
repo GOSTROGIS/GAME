@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['aster_coldbed', {
+    house: 'mile_widows',
+    alt: "Lavender dust covers the matron’s hands. Small porcelain houses hang among the long keys of the halfway dormitory.",
+  }],
+  ['brammel_bow', {
+    house: 'cinder_vigil',
+    alt: "Brammel Bow raises a cluster of brass tags above the falling ash. Three faces sleep in the folds of the embroidered blanket under his arm.",
+  }],
+  ['corin_wyre', {
+    house: 'noon_exiles',
+    alt: "Corin raises one finger in the shadow of the broken dial. His white wool coat frames a black wedge beneath his chin.",
+  }],
+  ['porla_jenk', {
+    house: 'root_choir',
+    alt: "White clay on her nose, Porla tilts an ear to one of two bowls connected by blue whispers beneath a canopy of roots.",
+  }],
+  ['yvette_knot', {
+    house: 'mile_widows',
+    alt: "A stooped widow holds the gold ties of a rolled blanket, five silver needle eyes above her grey bun.",
+  }],
+  ['paul_dornay', {
+    house: 'drowned_pilots',
+    alt: "The bronze-bearded pilot lifts his barnacled oak clapper above a green bell as the tide reaches a drowned city.",
+  }],
   ['ferris_noon', {
     house: 'ash_porters',
     alt: "Ferris brings a string of painted cards through the Ember Gate. A marigold survives in his iron tongs.",

@@ -1755,6 +1755,43 @@ export const legacyProfiles={
     move:[68,3.280,0,2.872,'She folds the night into a point. Move past the shirt before the last star vanishes.',{radius:0.571,engage:2.709,centers:[[-0.038,2.709]]}],
     recovery:1.417
   },
+  aster_coldbed:{
+    group:'register',catalog:'register',register:'mile_widows',name:'Aster Coldbed',region:'The Graven Road',
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:2,focus:1},
+    move:[60,2.942,0,1.983,'Watch the keys come together. Cross the violet trails before the third house arrives.',.49],
+    grazes:[[48,.266],[54,.31]],
+    recovery:1.257
+  },
+  brammel_bow:{
+    group:'register',catalog:'register',register:'cinder_vigil',name:'Brammel Bow',region:'Smothered Kiln',
+    opponentTraining:{vigor:2,endurance:3,strength:3,dexterity:1,resolve:1},
+    move:[49,1.804,0,2.093,'The sleeper bundle draws close to his cheek. Dodge the spray of brass tags.',.58],
+    recovery:1.23
+  },
+  corin_wyre:{
+    group:'register',catalog:'register',register:'noon_exiles',name:'Corin Wyre',region:'White Meridian',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:3,resolve:2,focus:1},
+    move:[52,2.682,0,2.14,'Leave the tip of his shadow when the dial strikes one.',{radius:0.552,engage:2.13}],
+    recovery:1.283
+  },
+  porla_jenk:{
+    group:'register',catalog:'register',register:'root_choir',name:'Porla Jenk',region:'Hearthmere Underways',
+    opponentTraining:{vigor:1,endurance:2,dexterity:2,resolve:2,focus:3},
+    move:[50,1.504,0,2.092,'The lower bowl falls silent. Porla hurls the answer.',.411],
+    recovery:1.23
+  },
+  yvette_knot:{
+    group:'register',catalog:'register',register:'mile_widows',name:'Yvette Knot',region:'The Graven Road',
+    opponentTraining:{vigor:2,endurance:1,dexterity:3,resolve:2,focus:2},
+    move:[48,2.20,0,1.979,'Yvette gathers the loose thread. Step wide as the gold knot flies home.',.43],
+    recovery:1.21
+  },
+  paul_dornay:{
+    group:'register',catalog:'register',register:'drowned_pilots',name:'Paul Dornay',region:'Gloamharbor',
+    opponentTraining:{vigor:2,endurance:3,strength:2,resolve:1,focus:2},
+    move:[70,3.130,0,2.142,'The bell rocks twice. Move past the bronze lip as the barnacles rise.',{radius:0.571,engage:2.559,centers:[[0.184,2.559]]}],
+    recovery:1.417
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

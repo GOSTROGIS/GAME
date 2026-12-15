@@ -4918,6 +4918,56 @@ Bree stood at the bend until every shape behind her had stopped shivering. When 
 
 She folds the night into a point. Move past the shirt before the last star vanishes. Contact falls on frame 68 at 24 fps.
 
+## Beds for the road
+
+### Aster Coldbed
+
+[Strike](animation/aster-coldbed.gif) · [Four views](../site/model-catalog/views/register-aster_coldbed.webp) · [Face study](aster-coldbed-face.jpg)
+
+Two travellers asked Aster for beds as far from the mill as possible. She put them side by side and rubbed lavender into the boards until neither could smell the flour.
+
+Watch the keys come together. Cross the violet trails before the third house arrives. Contacts fall on frames 48, 54 and 60 at 24 fps.
+
+### Brammel Bow
+
+[Strike](animation/brammel-bow.gif) · [Four views](../site/model-catalog/views/register-brammel_bow.webp) · [Face study](brammel-bow-face.jpg)
+
+Brammel heard snoring in the bin of rejected blankets. He marked the top one as moth-eaten and waited for the whole family to wake before he unfolded it.
+
+The sleeper bundle draws close to his cheek. Dodge the spray of brass tags. Contact falls on frame 49 at 24 fps.
+
+### Corin Wyre
+
+[Strike](animation/corin-wyre.gif) · [Four views](../site/model-catalog/views/register-corin_wyre.webp) · [Face study](corin-wyre-face.jpg)
+
+Corin stepped down from the sundial and crossed the square in his white coat. Behind him the keeper set out a chair for the hour that should have followed noon.
+
+Leave the tip of his shadow when the dial strikes one. Contact falls on frame 52 at 24 fps.
+
+### Porla Jenk
+
+[Strike](animation/porla-jenk.gif) · [Four views](../site/model-catalog/views/register-porla_jenk.webp) · [Face study](porla-jenk-face.jpg)
+
+Porla sets a row of bowls between two places at supper. Lift them in turn and you can hear a quarrel that lasted six years and ended with a request for more bread.
+
+The lower bowl falls silent. Porla hurls the answer. Contact falls on frame 50 at 24 fps.
+
+### Yvette Knot
+
+[Strike](animation/yvette-knot.gif) · [Four views](../site/model-catalog/views/register-yvette_knot.webp) · [Face study](yvette-knot-face.jpg)
+
+A sleeper dragged his cot all the way to the eastern gate before Yvette caught up. She took a penny, drew a needle from her bun and picked the road home out of his blanket.
+
+Yvette gathers the loose thread. Step wide as the gold knot flies home. Contact falls on frame 48 at 24 fps.
+
+### Paul Dornay
+
+[Strike](animation/paul-dornay.gif) · [Four views](../site/model-catalog/views/register-paul_dornay.webp) · [Face study](paul-dornay-face.jpg)
+
+Paul rang for the last cart on the mudflats. Long after the water rose over the wheel tracks, he could feel the answering bell through the soles of his boots.
+
+The bell rocks twice. Move past the bronze lip as the barnacles rise. Contact falls on frame 70 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

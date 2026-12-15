@@ -2238,3 +2238,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#b
 * [Tris Cleary](../../../docs/animation/tris-cleary.gif) · `triscleary.py` · Contact falls on frame 50 at 24 fps.
 * [Keir Tingle](../../../docs/animation/keir-tingle.gif) · `keirtingle.py` · Contact falls on frame 48 at 24 fps.
 * [Bree Aspen](../../../docs/animation/bree-aspen.gif) · `breeaspen.py` · Contact falls on frame 68 at 24 fps.
+
+### Beds for the road
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#beds-for-the-road). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Aster Coldbed](../../../docs/animation/aster-coldbed.gif) · `astercoldbed.py` · Contacts fall on frames 48, 54 and 60 at 24 fps.
+* [Brammel Bow](../../../docs/animation/brammel-bow.gif) · `brammelbow.py` · Contact falls on frame 49 at 24 fps.
+* [Corin Wyre](../../../docs/animation/corin-wyre.gif) · `corinwyre.py` · Contact falls on frame 52 at 24 fps.
+* [Porla Jenk](../../../docs/animation/porla-jenk.gif) · `porlajenk.py` · Contact falls on frame 50 at 24 fps.
+* [Yvette Knot](../../../docs/animation/yvette-knot.gif) · `yvetteknot.py` · Contact falls on frame 48 at 24 fps.
+* [Paul Dornay](../../../docs/animation/paul-dornay.gif) · `pauldornay.py` · Contact falls on frame 70 at 24 fps.
