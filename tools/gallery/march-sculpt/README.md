@@ -2249,3 +2249,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#b
 * [Porla Jenk](../../../docs/animation/porla-jenk.gif) · `porlajenk.py` · Contact falls on frame 50 at 24 fps.
 * [Yvette Knot](../../../docs/animation/yvette-knot.gif) · `yvetteknot.py` · Contact falls on frame 48 at 24 fps.
 * [Paul Dornay](../../../docs/animation/paul-dornay.gif) · `pauldornay.py` · Contact falls on frame 70 at 24 fps.
+
+### The missing rungs
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-missing-rungs). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Unna Rend](../../../docs/animation/unna-rend.gif) · `unnarend.py` · Contacts fall on frames 45, 56 and 63 at 24 fps.
+* [Merek Tin](../../../docs/animation/merek-tin.gif) · `merektin.py` · Contact falls on frame 49 at 24 fps.
+* [Elspie Mull](../../../docs/animation/elspie-mull.gif) · `elspiemull.py` · Contact falls on frame 63 at 24 fps.
+* [Dovet Clove](../../../docs/animation/dovet-clove.gif) · `dovetclove.py` · Contact falls on frame 50 at 24 fps.
+* [Suvi Brant](../../../docs/animation/suvi-brant.gif) · `suvibrant.py` · Contact falls on frame 48 at 24 fps.
+* [Bran Lowrush](../../../docs/animation/bran-lowrush.gif) · `branlowrush.py` · Contact falls on frame 48 at 24 fps.

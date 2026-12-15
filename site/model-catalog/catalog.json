@@ -1,5 +1,5 @@
 {
-  "revision": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
+  "revision": "c47a500350b735e8feeb7d7fae1100be8edf9097",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -9745,6 +9745,72 @@
       "studio": {
         "commit": "f7686a50f2ce13e9fb2e138039262277e5f4b875",
         "timestamp": 1797355379
+      }
+    },
+    "register/unna_rend": {
+      "model": "work/actor-drafts/register/unna_rend/courtyard/model.glb",
+      "sha256": "591c57ed2da33aa871cd329d06e3ff2143d9a1a6e3c05e9fef72b8daf87c8d0d",
+      "bytes": 15650548,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c47a500350b735e8feeb7d7fae1100be8edf9097",
+        "timestamp": 1797355695
+      }
+    },
+    "register/merek_tin": {
+      "model": "work/actor-drafts/register/merek_tin/courtyard/model.glb",
+      "sha256": "b0a071502dffcc03859ee1c40072d904d0672c13b48c802d47adfb8fc3bebc85",
+      "bytes": 10004476,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c47a500350b735e8feeb7d7fae1100be8edf9097",
+        "timestamp": 1797355695
+      }
+    },
+    "register/elspie_mull": {
+      "model": "work/actor-drafts/register/elspie_mull/courtyard/model.glb",
+      "sha256": "c6797c7de8e95d889291fce82f0e5eef5282d6aff043f31f0beced60d476ccc2",
+      "bytes": 9082824,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c47a500350b735e8feeb7d7fae1100be8edf9097",
+        "timestamp": 1797355695
+      }
+    },
+    "register/dovet_clove": {
+      "model": "work/actor-drafts/register/dovet_clove/courtyard/model.glb",
+      "sha256": "7b0a710c2c4ea1178877b5c58b56bc455f9a4fe88c4d260d2a138a98ef52902d",
+      "bytes": 10612808,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c47a500350b735e8feeb7d7fae1100be8edf9097",
+        "timestamp": 1797355695
+      }
+    },
+    "register/suvi_brant": {
+      "model": "work/actor-drafts/register/suvi_brant/courtyard/model.glb",
+      "sha256": "c21a1182774c81f1e342774647eaa90be45b3c57c7a4cb6e4d2d4a21ee90776e",
+      "bytes": 8896840,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c47a500350b735e8feeb7d7fae1100be8edf9097",
+        "timestamp": 1797355695
+      }
+    },
+    "register/bran_lowrush": {
+      "model": "work/actor-drafts/register/bran_lowrush/courtyard/model.glb",
+      "sha256": "f4e9da622725840987ae05c37df38fa8d780dbc0a9cd2b152b3d6185c27644ab",
+      "bytes": 7148532,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "c47a500350b735e8feeb7d7fae1100be8edf9097",
+        "timestamp": 1797355695
       }
     }
   }

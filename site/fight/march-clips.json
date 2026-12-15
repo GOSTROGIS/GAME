@@ -7149,6 +7149,17 @@
       "Yield": 91
     }
   },
+  "f4e9da622725840987ae05c37df38fa8d780dbc0a9cd2b152b3d6185c27644ab": {
+    "key": "register/bran_lowrush",
+    "frames": {
+      "Idle": 131,
+      "Move": 39,
+      "Attack": 87,
+      "Hit": 28,
+      "Victory": 181,
+      "Yield": 103
+    }
+  },
   "7fc75e93fda5b6651819298091e954757b53b87044c29a50f2337fac7852eca6": {
     "key": "register/brant_glasswick",
     "frames": {
@@ -7457,6 +7468,17 @@
       "Yield": 91
     }
   },
+  "7b0a710c2c4ea1178877b5c58b56bc455f9a4fe88c4d260d2a138a98ef52902d": {
+    "key": "register/dovet_clove",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "ad5f63665647a23ef1de603d8c54493bf188740843c31cc6be88f0e1f4afae0f": {
     "key": "register/dravik_soot",
     "frames": {
@@ -7532,6 +7554,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "c6797c7de8e95d889291fce82f0e5eef5282d6aff043f31f0beced60d476ccc2": {
+    "key": "register/elspie_mull",
+    "frames": {
+      "Idle": 124,
+      "Move": 61,
+      "Attack": 113,
+      "Hit": 34,
+      "Victory": 139,
+      "Yield": 103
     }
   },
   "a7977bf5433045e1d5ddba1e77ce5e29c45f5358a321780fb7ac5dc4c0eb5f81": {
@@ -8425,6 +8458,17 @@
       "Yield": 60
     }
   },
+  "b0a071502dffcc03859ee1c40072d904d0672c13b48c802d47adfb8fc3bebc85": {
+    "key": "register/merek_tin",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "ab80bf61512ea2a63c96701d4dc17c333023168af8e5836c51681c172ccb30c9": {
     "key": "register/merrick_gull",
     "frames": {
@@ -9217,6 +9261,17 @@
       "Yield": 76
     }
   },
+  "c21a1182774c81f1e342774647eaa90be45b3c57c7a4cb6e4d2d4a21ee90776e": {
+    "key": "register/suvi_brant",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "b42b22432225e7f1333a7f9f77aa525a0a60ef72bb5c6d47c97349d883f8f346": {
     "key": "register/sylva_churn",
     "frames": {
@@ -9424,6 +9479,17 @@
       "Hit": 31,
       "Victory": 117,
       "Yield": 93
+    }
+  },
+  "591c57ed2da33aa871cd329d06e3ff2143d9a1a6e3c05e9fef72b8daf87c8d0d": {
+    "key": "register/unna_rend",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "7760118f910e31b96d6a4ca6a5d8982e42d6f39e96d2d5ac92ae18d5f468b9fc": {

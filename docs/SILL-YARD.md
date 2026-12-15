@@ -4968,6 +4968,56 @@ Paul rang for the last cart on the mudflats. Long after the water rose over the 
 
 The bell rocks twice. Move past the bronze lip as the barnacles rise. Contact falls on frame 70 at 24 fps.
 
+## The missing rungs
+
+### Unna Rend
+
+[Strike](animation/unna-rend.gif) · [Four views](../site/model-catalog/views/register-unna_rend.webp) · [Face study](unna-rend-face.jpg)
+
+Unna takes six rungs out of the cliff ladder before the first snow. On the highest rung she can still see the red lantern through her fur cuffs.
+
+Move across the path of the blue rungs. The sixth burns red and travels furthest. Contacts fall on frames 45, 56 and 63 at 24 fps.
+
+### Merek Tin
+
+[Strike](animation/merek-tin.gif) · [Four views](../site/model-catalog/views/register-merek_tin.webp) · [Face study](merek-tin-face.jpg)
+
+Merek handed a ration cup to the inspector and watched him tap both bottoms. The water meant for the long walk home stayed in the handle.
+
+Watch the tassel flick up under his wrist. Sidestep the copper head as it descends. Contact falls on frame 49 at 24 fps.
+
+### Elspie Mull
+
+[Strike](animation/elspie-mull.gif) · [Four views](../site/model-catalog/views/register-elspie_mull.webp) · [Face study](elspie-mull-face.jpg)
+
+The sailor on the steps drew breath each time the waves drew back. Elspie kissed the tide out of him and waited until he could whistle against the wind.
+
+Leave the last breath behind before the bubble bursts. Contact falls on frame 63 at 24 fps.
+
+### Dovet Clove
+
+[Strike](animation/dovet-clove.gif) · [Four views](../site/model-catalog/views/register-dovet_clove.webp) · [Face study](dovet-clove-face.jpg)
+
+Dovet sold clear glass to the caravan at the edge of the flats. He was waiting on the far side with smoked lenses for every pair of scorched eyes.
+
+Watch for seven smoked lenses closing into one. Contact falls on frame 50 at 24 fps.
+
+### Suvi Brant
+
+[Strike](animation/suvi-brant.gif) · [Four views](../site/model-catalog/views/register-suvi_brant.webp) · [Face study](suvi-brant-face.jpg)
+
+Suvi recognised the groom by the way he straightened his collar in the wedding mirror. She drew a fourth line beneath his name and waited to see which face would answer.
+
+Suvi turns the glass inward. Step clear before the four bands leave the cushion. Contact falls on frame 48 at 24 fps.
+
+### Bran Lowrush
+
+[Strike](animation/bran-lowrush.gif) · [Four views](../site/model-catalog/views/register-bran_lowrush.webp) · [Face study](bran-lowrush-face.jpg)
+
+Bran held the floodgate order above his head as he crossed the north channel. By the time he reached the lock, the lamp showed a single word on the wet page. Open.
+
+Watch the reeds bow. Pass the torn order as he tips the staff into the wind. Contact falls on frame 48 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

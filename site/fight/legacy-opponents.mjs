@@ -1792,6 +1792,43 @@ export const legacyProfiles={
     move:[70,3.130,0,2.142,'The bell rocks twice. Move past the bronze lip as the barnacles rise.',{radius:0.571,engage:2.559,centers:[[0.184,2.559]]}],
     recovery:1.417
   },
+  unna_rend:{
+    group:'register',catalog:'register',register:'rime_watch',name:'Unna Rend',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:2,endurance:2,strength:2,dexterity:3,resolve:1},
+    move:[63,3.049,0,1.912,'Move across the path of the blue rungs. The sixth burns red and travels furthest.',.523],
+    grazes:[[45,.19],[56,.274]],
+    recovery:1.314
+  },
+  merek_tin:{
+    group:'register',catalog:'register',register:'white_wells',name:'Merek Tin',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:2,focus:1},
+    move:[49,1.29,0,2.236,'Watch the tassel flick up under his wrist. Sidestep the copper head as it descends.',.58],
+    recovery:1.23
+  },
+  elspie_mull:{
+    group:'register',catalog:'register',register:'tide_mothers',name:'Elspie Mull',region:'Veil Coast',
+    opponentTraining:{vigor:2,endurance:1,dexterity:2,resolve:2,focus:3},
+    move:[63,2.686,0,2.142,'Leave the last breath behind before the bubble bursts.',{radius:0.573,engage:2.113}],
+    recovery:1.485
+  },
+  dovet_clove:{
+    group:'register',catalog:'register',register:'brine_caravan',name:'Dovet Clove',region:'Salt Waste',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:3,resolve:1,focus:2},
+    move:[50,1.622,0,2.146,'Watch for seven smoked lenses closing into one.',.411],
+    recovery:1.23
+  },
+  suvi_brant:{
+    group:'register',catalog:'register',register:'glass_witnesses',name:'Suvi Brant',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:2,focus:3},
+    move:[48,2.24,0,2.163,'Suvi turns the glass inward. Step clear before the four bands leave the cushion.',.57],
+    recovery:1.27
+  },
+  bran_lowrush:{
+    group:'register',catalog:'register',register:'fen_post',name:'Bran Lowrush',region:'Warden Reed',
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:3,resolve:1},
+    move:[48,3.256,0,2.213,'Watch the reeds bow. Pass the torn order as he tips the staff into the wind.',{radius:0.571,engage:2.685,centers:[[0.304,2.685]]}],
+    recovery:1.069
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

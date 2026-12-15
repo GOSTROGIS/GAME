@@ -10141,6 +10141,90 @@ for name, a in [("front", 0), ("side", 1.57), ("rear", math.pi), ("combat", -0.7
         p = Vector(center)
         c.data.ortho_scale = w
         c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "unna_rend":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.023, (0, -0.03, 1.005), 2.207),
+                    (1.454, 0.047, (0, 0.0, 1.005), 2.207),
+                    (3.14, 0.041, (0, -0.03, 1.005), 2.207),
+                    (-0.481, 0.105, (0, -0.03, 1.005), 2.207),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "merek_tin":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.082, 0.067, (0, -0.083, 1.094), 2.684),
+                    (1.54, 0.166, (0, -0.083, 1.094), 2.684),
+                    (3.14, 0.037, (0, -0.083, 1.094), 2.684),
+                    (0.563, 0.177, (0, -0.083, 1.094), 2.684),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "elspie_mull":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.248, 0.112, (0.08233, -0.01767, 0.97066), 2.65124),
+                    (1.457, 0.064, (0, 0.087, 1.054), 2.524),
+                    (3.14, 0.037, (0, -0.026, 1.079), 2.547),
+                    (-0.617, 0.141, (0.15462, -0.15508, 0.96684), 2.66162),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "dovet_clove":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0, 0.031, (-0.235, 0.184, 1.081), 2.686),
+                    (1.571, 0.074, (-0.235, 0.184, 1.081), 2.686),
+                    (3.14, 0.057, (-0.235, 0.184, 1.081), 2.686),
+                    (-0.391, 0.234, (-0.235, 0.184, 1.081), 2.686),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
+    if path.name == "suvi_brant":
+        a = {"front": 0.064, "side": 1.469, "rear": 3.142, "combat": -0.546}[name]
+        p = Vector((0, -0.046, 1.076))
+        c.data.ortho_scale = 2.491
+        c.location = (
+            p
+            + Vector((math.sin(a), -math.cos(a), 0.119 if name == "combat" else 0.035))
+            * 3
+        )
+    if path.name == "bran_lowrush":
+        a, h, center, w = dict(
+            zip(
+                ("front", "side", "rear", "combat"),
+                [
+                    (0.146, 0.032, (0.01, -0.063, 1.129), 2.879),
+                    (1.346, 0.074, (0.01, -0.063, 1.129), 2.879),
+                    (3.042, 0.056, (0.01, -0.063, 1.129), 2.879),
+                    (0.452, 0.168, (0.01, -0.063, 1.129), 2.879),
+                ],
+            )
+        )[name]
+        p = Vector(center)
+        c.data.ortho_scale = w
+        c.location = p + Vector((math.sin(a), -math.cos(a), h)) * 3
     c.rotation_euler = (p - c.location).to_track_quat("-Z", "Y").to_euler()
     s.render.filepath = str(path / (name + ".webp"))
     bpy.ops.render.render(write_still=True)

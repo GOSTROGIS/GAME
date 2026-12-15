@@ -9266,5 +9266,89 @@
       "combat": "6bffc4e61ab224e5ba3c4b83f5da4ffbfb1c98407c4559785fef17a768bebac6"
     },
     "sheetSha256": "db54842b9a507efc1313055858fbb4769666338311241a11e6ebca2a1a91e52c"
+  },
+  "register/unna_rend": {
+    "sha256": "591c57ed2da33aa871cd329d06e3ff2143d9a1a6e3c05e9fef72b8daf87c8d0d",
+    "portrait": "site/factions/rime_watch/unna_rend.png",
+    "portraitSha256": "a5e30f5d8e55c4e9b7f9f85c6c2394b17e4fdb9d9c9595a76ccbabb654584d8b",
+    "silhouette": "Frost gathers on her fringe and white eyebrows. Her fur cuffs hide little curled hands and the ice lamp throws a red light.",
+    "rear": "Six broken rungs hang at her hip, apart from the folded cliff ladder bound in a coil behind her.",
+    "views": {
+      "study": "8f468f341a385b797d7e88973a0530548ef148fa4bbd0cb5a9993ab951edc6cd",
+      "side": "f95a3830c40dae98c1bd208bd0dff33c034d7187be54f554e2214312c1498078",
+      "rear": "417bb4447d6abd5057e88943e2e650ce9f099b0f7e841049be1fad5b54ae45aa",
+      "combat": "872e3c7688f5ad0ac29d9b9ba48ab0e83b1040d62ba82e719c267e97e7afd190"
+    },
+    "sheetSha256": "6f49664cb69b705bc2ea34065564183cb1b486bdb90a1039ef15d8d91b84e67a"
+  },
+  "register/merek_tin": {
+    "sha256": "b0a071502dffcc03859ee1c40072d904d0672c13b48c802d47adfb8fc3bebc85",
+    "portrait": "site/factions/white_wells/merek_tin.png",
+    "portraitSha256": "c5513585abbe0542ca73814658bf6079ad28f2423cf8a57daa99a0df72717c79",
+    "silhouette": "Flat nose, close-set cheek pits and a circlet of white pebbles. A long copper burnisher and a double-bottomed tankard with a hollow grip frame sleeves of narrow shell pleats.",
+    "rear": "Mother-of-pearl flowers on green lacquer. A heavy stone pouch and four graduated cups hang over a split, crusted coat.",
+    "views": {
+      "study": "ecc04e72b0cfbb01087d5015d227950b70635d7e58f6ba9a697d16e0b4629162",
+      "side": "91f3baaa240ccd6ed1153b0a28e63ab0d5da4bd0914e46d6e5d50f0531393c39",
+      "rear": "c1458c06bfcb0cee8e6e013480529e91ada57486463a7b98d43fca366ecb2f9e",
+      "combat": "c53ad6bdd52d111fcf7def9033b741855e08a223f95f35058f3f564c7f28946c"
+    },
+    "sheetSha256": "7f8ff96faf769d0b249454c6a6ad617833b036f9a0658c34416dc4b0e79b8bcd"
+  },
+  "register/elspie_mull": {
+    "sha256": "c6797c7de8e95d889291fce82f0e5eef5282d6aff043f31f0beced60d476ccc2",
+    "portrait": "site/factions/tide_mothers/elspie_mull.png",
+    "portraitSha256": "217d1a45fbeef96b37e7e594680e7943b6f3e92f3d637073fad14dd89d5cc983",
+    "silhouette": "A nurse with indigo dots about her pursed mouth steadies a conch. A single bubble hovers above her open palm.",
+    "rear": "The green hood opens onto a cape of wave embroidery, its scalloped hem hung with shells.",
+    "views": {
+      "study": "7ee485905d3843f1182a97d734724b4728ba5bf08a422c6387808024be4127d0",
+      "side": "75a8b0c5b6f4caefe3593b1a6f360f80e150a9120c87ad15c8ab02b1240f1283",
+      "rear": "9a8c1f74d8009e3e4cf94e9c796e463f62b85b39595f0f9db1ed6e9ab86bea5c",
+      "combat": "b4e7b5e0205b5a8482928595dd35b8ec2e9e290f325abcc81440a116f63d0a16"
+    },
+    "sheetSha256": "572086165d99e3b6707826a88b907de9178992315197095302a8105b76b576d9"
+  },
+  "register/dovet_clove": {
+    "sha256": "7b0a710c2c4ea1178877b5c58b56bc455f9a4fe88c4d260d2a138a98ef52902d",
+    "portrait": "site/factions/brine_caravan/dovet_clove.png",
+    "portraitSha256": "db8be837d124cee407254b74e0dfc84249bb626f539d3d02e4647abdaa3bfb99",
+    "silhouette": "Crescent burns below both eyes. Seven smoked glasses pivot on a fan opposite one clear lens on a tall brass stem.",
+    "rear": "Granular salt clusters on the seams of an ivory mantle blowing to one side. Gold stripes reappear below the coat.",
+    "views": {
+      "study": "b47c5a87ba0075235502f0f53c63de35c273d0361178cec963639785e7426b36",
+      "side": "72ba69f41300cedca34345f036b766d2c1b48e773a232426089bd36e81ac479d",
+      "rear": "648c6fa9501921379c5ae5475ee75805abd2e6095d46cdcaa3ef8f0d2548c71c",
+      "combat": "18c2489bd9d0d66f90904755cfdd9bf896d0ff82472cd192a4977abcd1ceaee7"
+    },
+    "sheetSha256": "094ff9d0ec9d3726e3baea7a47789abbe233e2dc6e4957431cc479c930e88a46"
+  },
+  "register/suvi_brant": {
+    "sha256": "c21a1182774c81f1e342774647eaa90be45b3c57c7a4cb6e4d2d4a21ee90776e",
+    "portrait": "site/factions/glass_witnesses/suvi_brant.png",
+    "portraitSha256": "b2d9e544d295bb5b21d29de14f503447b195564a7f7634cbc1fd88b5c79ea8a5",
+    "silhouette": "A veil of linked silver hangs beneath cracked panes of mirrored salt. Four eyes follow the four wedding rings on a velvet cushion.",
+    "rear": "An ivory train falls between plum sleeves. A scalloped fan of silver panels frames her head.",
+    "views": {
+      "study": "95a2a9e3e18cce5f1d2532882ecf77bd8543eee8b8906778a0a37d97adb37129",
+      "side": "5abe57412465e1d180f2348b661ac9dee34a7b121c439b091fab93e278d31425",
+      "rear": "27722eb96b4f8a24e796e2aeb1f856736dc8fd87e4c78f2141be681af8c0bdd5",
+      "combat": "1e4a18d97861f7de779ccfa2bffaa6f66d08aff8cb994625db93093e05ef69db"
+    },
+    "sheetSha256": "066dcc274ded966dec5671b293f80ed978f62221eeeefc4128a8c94057025232"
+  },
+  "register/bran_lowrush": {
+    "sha256": "f4e9da622725840987ae05c37df38fa8d780dbc0a9cd2b152b3d6185c27644ab",
+    "portrait": "site/factions/fen_post/bran_lowrush.png",
+    "portraitSha256": "bf36619cfee7ebd4984c2b37b197317af5fa4331172a5a0c777e41ddb08e597a",
+    "silhouette": "A live rushlight glows above the courier’s brow. Four sealed tubes cross his chest. A scrap bearing a red seal flickers opposite a reed-crowned running staff.",
+    "rear": "Two torn teal hood ribbons stream away from a folded olive cowl. The courier’s bag hangs at one hip beside a ragged ochre coat, cut short above his high boots.",
+    "views": {
+      "study": "b66521e1f93b468be5e5015a71b9389a783c2738238e96d63b9a3652f487ef20",
+      "side": "ab47ebed0c5494e3719c67cc581ffcdead56510053754f11fa92fe2891d9d524",
+      "rear": "300c62e18b63c44bf93f0a0fecf0c577a008c6ebae3dffe94e22287fb5c1ff2a",
+      "combat": "65122750bc5ae901593b231f6867ab085fd18080f36245b430e185f81662252d"
+    },
+    "sheetSha256": "bcda2321aac929b069bf8b6b23e29ff6464faaaa76559468d06d26d257dada9e"
   }
 }

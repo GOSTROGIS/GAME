@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['unna_rend', {
+    house: 'rime_watch',
+    alt: "Unna raises the one red lamp on the winter shelf. She carries a rope ladder above her bundle of broken rungs.",
+  }],
+  ['merek_tin', {
+    house: 'white_wells',
+    alt: "Merek Tin balances a double-bottomed ration cup on one palm and a burnishing hammer in the other hand. Stones spill from a belt pouch beneath his pleated sleeves.",
+  }],
+  ['elspie_mull', {
+    house: 'tide_mothers',
+    alt: "Blue dots encircle Elspie’s pursed lips as she cradles a pink conch. A single bubble hovers above her palm.",
+  }],
+  ['dovet_clove', {
+    house: 'brine_caravan',
+    alt: "A merchant in a salt-crusted mantle presents a fan of smoked lenses below the twin burns under his blue eyes.",
+  }],
+  ['suvi_brant', {
+    house: 'glass_witnesses',
+    alt: "Four eyes look out of the custodian’s mirror beneath a silver chain veil. She holds four wedding rings on a velvet cushion.",
+  }],
+  ['bran_lowrush', {
+    house: 'fen_post',
+    alt: "A rushlight above Bran’s brow catches the salt rain as he carries a lone paper scrap and a staff crowned with reeds.",
+  }],
   ['aster_coldbed', {
     house: 'mile_widows',
     alt: "Lavender dust covers the matron’s hands. Small porcelain houses hang among the long keys of the halfway dormitory.",
