@@ -1,0 +1,20 @@
+{
+  "sha256": "2b5c921d847e9a6b28a25195e70f48412a925bea91df9126ac004695a8f92cd3",
+  "joint": "Quill",
+  "bones": 27,
+  "meshes": 23,
+  "animationClips": 6,
+  "sampledVertices": 50705,
+  "movedVertices": 614,
+  "peakTravelInModelDiagonals": 0.021264206137321127,
+  "changedPixels": 85,
+  "modelPixels": 8160,
+  "stats": {
+    "Attack": 9065,
+    "Hit": 9717,
+    "Idle": 6058,
+    "Move": 9538,
+    "Victory": 8043,
+    "Yield": 8902
+  }
+}
