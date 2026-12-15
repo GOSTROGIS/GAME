@@ -4,6 +4,16 @@
 
 The Hollow March is an original dark fantasy action RPG. The **Sill Yard** on GitHub Pages is the playable combat roster. The separate **Hearthmere client** runs the shared-world prototype with a Colyseus server, WebGL2 renderer and a retained Canvas slice. The two builds have different controls, save stores and progression rules.
 
+## Where each change belongs
+
+| Repository | Responsibility |
+| --- | --- |
+| [HOLLOW-MARCH](https://github.com/GOSTROGIS/HOLLOW-MARCH) | Canon, game code, Blender recipes and review records on main. Approved models and pose evidence live on [actor-production](https://github.com/GOSTROGIS/HOLLOW-MARCH/tree/actor-production/actor-production). |
+| [HOLLOW-MARCH-WEB](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB) | Published pages. Keep the existing homepage, map, peoples, model and Yard routes. [The forms](tools/gallery/forms/README.md) pairs each illustration with the reviewed model. |
+| [HOLLOW-MARCH-PEOPLE](https://github.com/GOSTROGIS/HOLLOW-MARCH-PEOPLE) · [HOLLOW-MARCH-ENEMIES](https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES) · [HOLLOW-MARCH-MUTANTS](https://github.com/GOSTROGIS/HOLLOW-MARCH-MUTANTS) | Editable character studios. The source checkout includes the corresponding [people](people/README.md), [enemies](enemies/README.md) and [mutants](mutants/README.md) guides. |
+| [HOLLOW-MARCH-OVERWORLD](https://github.com/GOSTROGIS/HOLLOW-MARCH-OVERWORLD) | Atlas and world map. Preserve the current map client when updating fighters. |
+| [HOLLOW-MARCH-UTILITIES](https://github.com/GOSTROGIS/HOLLOW-MARCH-UTILITIES) | Regional networks and source licences, keyed by the atlas region slug. |
+
 ## Fight in the Yard
 
 Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another. Choose **Next unbeaten leader** in the [field journal](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/journal/) to find a duel. Wins in Earned mode count separately for each fighter.

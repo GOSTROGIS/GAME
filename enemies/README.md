@@ -34,6 +34,6 @@ Make two sibling checkouts of GOSTROGIS/HOLLOW-MARCH, one for main (`../HOLLOW-M
 
 1. Merge or check out the reviewed studio submission. Run `python3 promote.py stage cinder_snout ../HOLLOW-MARCH-production ../HOLLOW-MARCH`. Review the staged files in the production checkout, commit and push them to actor-production.
 2. Create a branch from up-to-date HOLLOW-MARCH main. Run `python3 promote.py integrate cinder_snout ../HOLLOW-MARCH-production ../HOLLOW-MARCH`. The command verifies the pushed archive revision and generates the concept, thumbnail, four-view sheet, art index, review ledger and model pin. Update the counts in `assets/ART_ROSTER.md` if this is a new public profile.
-3. In HOLLOW-MARCH run `pnpm build:gallery` and `pnpm test:gallery`. Commit the gallery changes and open a HOLLOW-MARCH pull request. After merge, verify the public profile, images and model. GitHub Pages deploys from HOLLOW-MARCH main. These studio repos do not deploy separate sites.
+3. In HOLLOW-MARCH run `pnpm build:gallery` and `pnpm test:gallery`. Commit the gallery changes and open a HOLLOW-MARCH pull request. After merge, publish the approved pairs using the [Forms guide](https://github.com/GOSTROGIS/HOLLOW-MARCH/blob/main/tools/gallery/forms/README.md). Public Pages serves [HOLLOW-MARCH-WEB main](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB).
 
 The complete historical source bundle is [archived on GitHub](https://github.com/GOSTROGIS/HOLLOW-MARCH/tree/019342f50121f48b47579ab2a8773a0ef85976b6/actor-production/work/march-handoff).

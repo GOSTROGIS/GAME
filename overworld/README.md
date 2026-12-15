@@ -42,6 +42,8 @@ skeleton of an actual real-world place.
 | Repo | Role |
 | --- | --- |
 | [GOSTROGIS/HOLLOW-MARCH](https://github.com/GOSTROGIS/HOLLOW-MARCH) | Canon: Sill Yard, faction registers, bestiary, Sable Reach atlas, gallery |
+| [HOLLOW-MARCH-WEB](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB) | Published map, Yard, peoples and gallery |
+| [HOLLOW-MARCH-UTILITIES](https://github.com/GOSTROGIS/HOLLOW-MARCH-UTILITIES) | Regional networks served from `data/<slug>.json` |
 | [GOSTROGIS/HOLLOW-MARCH-PEOPLE](https://github.com/GOSTROGIS/HOLLOW-MARCH-PEOPLE) | People model production/review |
 | [GOSTROGIS/HOLLOW-MARCH-ENEMIES](https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES) | Enemy model production/review |
 | [GOSTROGIS/HOLLOW-MARCH-MUTANTS](https://github.com/GOSTROGIS/HOLLOW-MARCH-MUTANTS) | Afterward mutant model production/review |
