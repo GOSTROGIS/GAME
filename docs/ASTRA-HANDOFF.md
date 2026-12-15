@@ -2,7 +2,7 @@
 
 ## Current production queue
 
-Check [the Yard](https://gostrogis.github.io/GAME/fight/) and [the public gallery](https://gostrogis.github.io/GAME/) against the coverage audit below. The original March assignment of 100 unaffiliated people, 100 generic enemies and 20 mutants is playable. Its studio workspaces and checkpoints below record earlier deliveries. New work covers the wider cast and faction registers.
+Check [the Yard](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/) and [the public gallery](https://gostrogis.github.io/HOLLOW-MARCH-WEB/) against the coverage audit below. The original March assignment of 100 unaffiliated people, 100 generic enemies and 20 mutants is playable. Its studio workspaces and checkpoints below record earlier deliveries. New work covers the wider cast and faction registers.
 
 The Rivet Hospice in Cinderward and the Black Signal in the Mirror-Salt Waste each have 54 members. Follow Dravik Soot and Nyx Vey through the seventh hand and the salt pane. Keep the colour language consistent. Cyan carries sensation from the Hospice and fuchsia transmits orders back.
 
@@ -12,17 +12,18 @@ Use [the Blender production notes](../tools/gallery/march-sculpt/README.md) for 
 
 | Workspace | Responsibility |
 | --- | --- |
-| [Factionless studio](https://github.com/GOSTROGIS/GAME-factionless-studio) | 100 unaffiliated individuals, portraits, editable game models and costume studies |
-| [Enemy studio](https://github.com/GOSTROGIS/GAME-enemy-studio) | 100 enemy types, distinct anatomy and rigs; Cinder Snout is a worked submission |
-| [Afterward studio](https://github.com/GOSTROGIS/GAME-afterward-studio) | 20 named plague mutants, custom anatomy, Mavis's reconstruction and Bodil Knell's worked submission |
-| [GAME main](https://github.com/GOSTROGIS/GAME) | Canon, playable game, gallery review ledger, Pages build and deployment |
-| [Production archive](https://github.com/GOSTROGIS/GAME/tree/019342f50121f48b47579ab2a8773a0ef85976b6/actor-production/work/march-handoff) | 220 portable per-actor packages, historical production scripts, artwork and intermediate sculpts |
+| [Factionless studio](https://github.com/GOSTROGIS/HOLLOW-MARCH-PEOPLE) | 100 unaffiliated individuals, portraits, editable game models and costume studies |
+| [Enemy studio](https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES) | 100 enemy types, distinct anatomy and rigs; Cinder Snout is a worked submission |
+| [Afterward studio](https://github.com/GOSTROGIS/HOLLOW-MARCH-MUTANTS) | 20 named plague mutants, custom anatomy, Mavis's reconstruction and Bodil Knell's worked submission |
+| [HOLLOW-MARCH main](https://github.com/GOSTROGIS/HOLLOW-MARCH) | Canon, playable game, gallery review ledger and preview build |
+| [Public site](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB) | Pages serves main from the repository root. Keep the existing world, Yard, peoples and forms routes. |
+| [Production archive](https://github.com/GOSTROGIS/HOLLOW-MARCH/tree/019342f50121f48b47579ab2a8773a0ef85976b6/actor-production/work/march-handoff) | 220 portable per-actor packages, historical production scripts, artwork and intermediate sculpts |
 
 ## Checkpoint
 
 At gallery commit `1e00181c`, Pages contained 436 paired profiles. Within the new March roster, 10 factionless people, 10 enemies and all 20 mutants had public profiles. Cinder Snout and Bodil Knell had individually reviewed replacement sculpts. The other 38 public March models carried the initial-blockout label. A further 180 actors had studio packages awaiting public release. Every one of the 220 candidates had an individual painting, four rendered angles, a skinned GLB, and a hash-matched runtime pose test. Visual approval remains an individual decision documented in [the review ledger](../site/march-roster/model-reviews.json).
 
-For a missing feature, inspect the actual meshes first. Prior review found that Hearth Draft lost its fire grate, Cairn Rack lost the branching antlers visible in its painting, and Tallow Flutter's wings fused in profile. For the plague mutants, check for a separate `afterward-studio/<id>/model.glb` in the restored package before reworking the earlier candidate. For newly published profiles update the art roster counts. GAME's Pages workflow uses `/GAME/` and its playable build has a separate entry point.
+For a missing feature, inspect the actual meshes first. Prior review found that Hearth Draft lost its fire grate, Cairn Rack lost the branching antlers visible in its painting, and Tallow Flutter's wings fused in profile. For the plague mutants, check for a separate `afterward-studio/<id>/model.glb` in the restored package before reworking the earlier candidate. For newly published profiles update the art roster counts. The public Yard runs under `/HOLLOW-MARCH-WEB/fight/`.
 
 ## December 12 courtyard checkpoint
 
@@ -32,7 +33,7 @@ The original 41 March studies have reviewed Blender replacements. All 180 people
 
 [Combat skills and armour](YARD-STATS.md) cover melee, ranged and magic, with shared humanoid growth up to 999 and narrower beast skills. Use Q for Crush, E for Dart, R for Sigil and hold F to guard. Guard just before impact for a free counter. The [combat motion guide](YARD-EXPEDITIONS.md) covers the Blender gestures, linked grips and creature poses. Every faction register now opens with a leader whose account links to the other witnesses.
 
-Choose **Play as** for any courtyard fighter. Open **Stats · Growth** and switch to **Practice** for free ranks. [Growth and anatomy](YARD-STATS.md) govern combat attributes. The [wardrobe](WARDEN-GEAR.md) fits Bell Warden, Alma Tern, Joss Ell, Perrin Lark, Kell Oren, Mavis Latch and Halric Penn. Other humanoids can equip [travelling regalia](TRAVELLING-GEAR.md). After indexing a new or revised model, run `node tools/gallery/fit-road-gear.mjs ../GAME-production/actor-production` to refresh its attachment points. Check the fit against the actual rig. [Regional coats](BEAST-VARIANTS.md) change in the viewer and in combat. The character profile opens the base encounter. The model dialog carries a selected region and tier into the yard. Keep separate materials for eyes and other details that should retain their original color.
+Choose **Play as** for any courtyard fighter. Open **Stats · Growth** and switch to **Practice** for free ranks. [Growth and anatomy](YARD-STATS.md) govern combat attributes. The [wardrobe](WARDEN-GEAR.md) fits Bell Warden, Alma Tern, Joss Ell, Perrin Lark, Kell Oren, Mavis Latch and Halric Penn. Other humanoids can equip [travelling regalia](TRAVELLING-GEAR.md). After indexing a new or revised model, run `node tools/gallery/fit-road-gear.mjs ../HOLLOW-MARCH-production/actor-production` to refresh its attachment points. Check the fit against the actual rig. [Regional coats](BEAST-VARIANTS.md) change in the viewer and in combat. The character profile opens the base encounter. The model dialog carries a selected region and tier into the yard. Keep separate materials for eyes and other details that should retain their original color.
 
 ## The stolen discharge roll
 
@@ -46,8 +47,8 @@ All 33 faction leaders can be played or challenged from their faction’s regist
 
 ## Reconcile the whole roster
 
-From the GAME root, run `node tools/assets/audit-yard.mjs` for totals or `node tools/assets/audit-yard.mjs --csv > yard-coverage.csv` for the actor queue. Count the three bundled fighters once. An indexed fighter must match the catalog digest and have six clip lengths and a Yard entry. A catalog record alone says nothing about animation quality.
+From the HOLLOW-MARCH root, run `node tools/assets/audit-yard.mjs` for totals or `node tools/assets/audit-yard.mjs --csv > yard-coverage.csv` for the actor queue. Count the three bundled fighters once. An indexed fighter must match the catalog digest and have six clip lengths and a Yard entry. A catalog record alone says nothing about animation quality.
 
 The Yard now has 840 of 2,266 actors playable. That includes 537 humanoids with three disciplines and 303 creatures with one or two. All 840 illustrated actors are playable, including all 262 named cast members. Reviewers cleared all 344 original P0 and P1 findings (170 P0 and 174 P1) and all 39 P2 findings. The remaining 1,426 actors need portraits and sculpts. Use the register art briefs to plan those models and inspect every candidate before promotion.
 
-Set `PRODUCTION` to the directory containing `work/actor-drafts` to inspect available off-roster GLBs. The audit checks size and SHA before reading actions. A sparse checkout can report zero verified drafts, which leaves their animation status unknown. To verify armour bindings separately, run `node tools/gallery/check-armour.mjs ../GAME-production/actor-production` with the production rigs present.
+Set `PRODUCTION` to the directory containing `work/actor-drafts` to inspect available off-roster GLBs. The audit checks size and SHA before reading actions. A sparse checkout can report zero verified drafts, which leaves their animation status unknown. To verify armour bindings separately, run `node tools/gallery/check-armour.mjs ../HOLLOW-MARCH-production/actor-production` with the production rigs present.

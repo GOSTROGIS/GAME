@@ -249,10 +249,10 @@ For a GIF proof, give the rendered frames fixed-width names such as `010.webp`, 
 
 For dane.py, bracken.py, vetch.py, oren.py, oat.py, lark.py, rusk.py, brace.py, under.py, thrum.py, tillow.py, bow.py, sallow.py, rung.py, ower.py, vane.py, rasp.py, clack.py, pike.py, tench.py, cress.py, trades.py, pump.py, seed_and_soot.py and market.py, also restore Alma Tern and run edit_actor.py on her original candidate to create alma_tern.blend alongside the target blend. The traders share the facial mesh topology and use their own painted landmarks and texture.
 
-Run from GAME with its dependencies installed and the Git LFS studio checkouts beside it. This example writes to a fresh local review directory. Tallow Flutter uses the rear painting relative to the restored blend.
+Run from HOLLOW-MARCH with its dependencies installed and the Git LFS studio checkouts beside it. This example writes to a fresh local review directory. Tallow Flutter uses the rear painting relative to the restored blend.
 
 ```sh
-studio=../GAME-enemy-studio
+studio=../HOLLOW-MARCH-ENEMIES
 actor=tallow_flutter
 script=tallow.py
 joint=Hindwing.1
@@ -554,7 +554,7 @@ Run seed_and_soot.py on the restored scene of [Mira Croft](../../../docs/animati
 Run hearthmere.py on each restored studio scene. It builds on alma.py and studio-heads.py. [Alma’s sweep](../../../docs/animation/alma-tern.gif) takes 38 frames. Inspect her cuff at the high point and the heel of the peel during recovery. [Joss’s brace](../../../docs/animation/joss-ell.gif) takes 32 frames. Check the grip along the sloping rail, the turned coat edge behind the window and the rear calf beneath the hem.
 
 
-[Una Dorr](https://gostrogis.github.io/GAME/models/?entry=cast%2Funa_dorr) carries the crescent peel in her hand. [Halric Penn](https://gostrogis.github.io/GAME/models/?entry=cast%2Fhalric_penn) carries a folded letter and a case that swings from a separate control. Select View in 3D and use the animation selector and scrubber to check the grips and follow-through. Both have Sill Yard encounters.
+[Una Dorr](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/?entry=cast%2Funa_dorr) carries the crescent peel in her hand. [Halric Penn](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/?entry=cast%2Fhalric_penn) carries a folded letter and a case that swings from a separate control. Select View in 3D and use the animation selector and scrubber to check the grips and follow-through. Both have Sill Yard encounters.
 
 ## Check exported actions
 
@@ -563,15 +563,15 @@ Run this on the studio submission directory for each animated actor, or pass the
 ```sh
 for actor in mavis_latch bodil_knell harl_tench ebin_yoke nett_ower illa_rung dorra_clack carris_vane owey_rasp mila_thrum jeth_bow darr_woad sera_tillow uma_sallow orven_tack hesta_moor irin_baleen davo_keel fara_winn cella_under; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
-    "../GAME-afterward-studio/submissions/$actor/model.glb" || exit 1
+    "../HOLLOW-MARCH-MUTANTS/submissions/$actor/model.glb" || exit 1
 done
 for actor in romi_hay galen_sedge yetta_crowl soren_rooke dilan_mire mera_glade tollin_fern asha_burr borin_dace clara_tuff lissi_dell rolm_thaw evan_truss neve_wren juna_hem fira_clove otto_lint damar_root pia_loam elior_thimble iris_jut viko_plank enna_hake solvi_reel faron_lusk wenna_slip gerrit_pool ludo_quay tess_drail sana_blot aden_gull marnie_bale kito_varn vaila_dray orrel_lash hetty_greyfin faye_lorn brina_shoal tomis_reef sae_dune pavo_silt yara_speargrass dov_hearn uma_serr esme_clast rik_vial nara_shale tarin_foss ola_kern brami_dove taney_bell rem_vell ysol_knot dara_quin gwena_moss pal_aster sel_ard dell_oriel runa_folden ivo_nesset zera_wicklow hett_sorn nima_cinder keir_cobb inder_clay anis_bask odo_spur eska_rill cor_rindle tova_lye pol_dew iona_ness jori_wale maud_weir deni_hush vera_hull las_marr etta_gorse lev_mote orsa_glint tilla_dane amos_bracken jana_vetch kell_oren iben_rusk rhea_oat noll_brace eris_holt perrin_lark siv_harrow cato_cress leda_pike noam_flint bess_arn mira_croft fenn_kiver alma_tern joss_ell una_dorr halric_penn; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
-    "../GAME-factionless-studio/submissions/$actor/model.glb" || exit 1
+    "../HOLLOW-MARCH-PEOPLE/submissions/$actor/model.glb" || exit 1
 done
 for actor in cartshade_harrier saddleburr_clinger gravel_fan_moth wayside_shoveller milepost_mimic thistle_charger road_ribbon_serpent rut_antler wheelcap_weevil axle_crook slate_vein_skitter understep_flitter brick_dust_borer floodchain_haunt sump_jaw mildew_lantern threadbare_mouser grate_shadow copper_pipe_crawler mortar_slug slipway_gull pulley_widow foghorn_wailer hull_rasp chainclaw_lobster coil_sail_adder bilge_glutton rope_rat_kinglet ballast_brawler docklamp_mosquito shingle_snatcher rip_current_eel brineglass_limpet surf_scraper shoreline_auger paddlejaw_diver kelp_cloak_crane spur_shell_hound tide_tassel keel_cat thirst_wicker gnomon_stalker salt_lather_jackal oasis_blister sunsplit_glider drywell_skink rattle_husk whitepan_viper crust_stepper dune_flask_beetle bell_dust_bat folio_stalker pew_rail_ram chantry_threadworm vault_waxwing vellum_spinner cloister_burrower margin_nibbler chapel_echo organ_pipe_viper ash_ladle_golem crucible_scuttler cinder_sieve_worm ventwing_rook kilnwhistle_runner glaze_needle frit_skimmer scoria_mauler flue_siphon slag_tapper sedge_hook_heron blackwater_slink peatback_groundling drownlight_drifter eelgrass_strangler mudbell_toad rush_loom_spider reedjaw_skulker bog_lantern_fly mire_bucket_crab coffin_clicker ditchfold_creeper standing_stone_walker fence_runner shale_pincer wreath_sifter mound_knocker barrow_breaker rutted_ripper tinder_prowler sootpot_brute pump_leech cinder_snout hearth_draft cairn_rack bread_mite_swarm shutter_gnawer rooftile_lurker chimney_kite tallow_flutter; do
   blender -b --python-exit-code 1 -P tools/gallery/march-sculpt/check-actions.py -- \
-    "../GAME-enemy-studio/submissions/$actor/model.glb" || exit 1
+    "../HOLLOW-MARCH-ENEMIES/submissions/$actor/model.glb" || exit 1
 done
 ```
 
@@ -579,13 +579,13 @@ For a WebGL check, run the game loader against the same exports. Each of the six
 
 ```sh
 ACTOR_REVIEW_BROWSER=$(command -v chromium) node tools/gallery/march-sculpt/check-playback.mjs \
-  ../GAME-enemy-studio/submissions/chimney_kite/model.glb \
-  ../GAME-factionless-studio/submissions/una_dorr/model.glb
+  ../HOLLOW-MARCH-ENEMIES/submissions/chimney_kite/model.glb \
+  ../HOLLOW-MARCH-PEOPLE/submissions/una_dorr/model.glb
 ```
 
 ## Add a reviewed opponent
 
-After promotion, run `node tools/gallery/pin-models.mjs ../GAME-production --index`
+After promotion, run `node tools/gallery/pin-models.mjs ../HOLLOW-MARCH-production --index`
 with the production checkout and matching LFS objects available. This reconciles
 archive revisions, refreshes the clip index and fits travelling gear. Review the
 resulting [clip ledger](../../../site/fight/march-clips.json), [sockets](../../../site/fight/road-sockets.json)
@@ -604,9 +604,9 @@ The default commands above still read every reviewed model. If you have a clean
 receipts for three costly checks. Start with a full run and hydrated GLBs.
 
 ```sh
-node tools/gallery/pin-models.mjs ../GAME-production --index --record-verified
-node tools/gallery/test-human-arts.mjs ../GAME-production/actor-production --record-verified
-node tools/gallery/test-beast-arts.mjs ../GAME-production/actor-production --record-verified
+node tools/gallery/pin-models.mjs ../HOLLOW-MARCH-production --index --record-verified
+node tools/gallery/test-human-arts.mjs ../HOLLOW-MARCH-production/actor-production --record-verified
+node tools/gallery/test-beast-arts.mjs ../HOLLOW-MARCH-production/actor-production --record-verified
 ```
 
 On a later promotion, pass `--changed-only` in place of `--record-verified`
@@ -650,10 +650,10 @@ The twelve restored originals are kept alongside their animated successors in th
 | [The Unentered](../../../docs/animation/the-unentered.gif) | unentered.py | tablet.2 | Seven tablets turn edge on at 31. Watch the ash at 44. |
 | [Teth Varo](../../../docs/animation/teth-varo.gif) | varo.py | lid | The gloved hands retain the case and staff as the seal expands at 36 and disappears by 56. |
 
-For example, use a sparse checkout of actor-production with the relevant draft and manifest in ../GAME-production. Restore the LFS files before opening them.
+For example, use a sparse checkout of actor-production with the relevant draft and manifest in ../HOLLOW-MARCH-production. Restore the LFS files before opening them.
 
 ```sh
-dir=../GAME-production/actor-production/work/actor-drafts/bestiary/aisle_floater
+dir=../HOLLOW-MARCH-production/actor-production/work/actor-drafts/bestiary/aisle_floater
 out=$(mktemp -d)/aisle_floater
 mkdir -p "$out"
 scripts=tools/gallery/march-sculpt
@@ -673,10 +673,10 @@ of at least 480 pixels per side. In the output directory, write `review.json`
 with `key`, `portrait`, `silhouette` and `rear` using the repository-relative
 portrait path and observations from this revision.
 
-For non-March actors, run the following from GAME after review.
+For non-March actors, run the following from HOLLOW-MARCH after review.
 
 ```sh
-python3 "$scripts/archive-action.py" stage ../GAME-production "$out"
+python3 "$scripts/archive-action.py" stage ../HOLLOW-MARCH-production "$out"
 ```
 
 Review the production diff, then commit and push the manifest and courtyard
@@ -684,7 +684,7 @@ directory on `actor-production`. The integration step checks the remote
 revision before it writes catalog data to the main workspace.
 
 ```sh
-python3 "$scripts/archive-action.py" integrate ../GAME-production "$out"
+python3 "$scripts/archive-action.py" integrate ../HOLLOW-MARCH-production "$out"
 ```
 
 Finish with [the opponent checks](#add-a-reviewed-opponent).
@@ -1869,7 +1869,7 @@ These recipes use the original GLBs from archive revision `28bf54a041f7daa222397
 | `borrowedspine.py` | `actor-production/work/actor-drafts/bestiary/borrowed_spine/borrowed-spine-authored.glb` | `4314ea15a2190954c19c1a9741c7bdb32994b084644e03e54acf40e5292217f8` |
 | `bellwithouttower.py` | `actor-production/work/actor-drafts/bestiary/bell_without_tower/bell-without-tower-authored.glb` | `c398bbe7838e200af68fd56aa653ea4ee1bcf7a1f0946255821907beecf9e0e5` |
 
-Run `clappersquire.py` from the GAME root. Keep the original [portrait](../../../assets/bestiary/forms/bell-revenants/clapper-squire-v1.png) available as the source texture.
+Run `clappersquire.py` from the HOLLOW-MARCH root. Keep the original [portrait](../../../assets/bestiary/forms/bell-revenants/clapper-squire-v1.png) available as the source texture.
 
 ### What the fire left
 
@@ -1907,7 +1907,7 @@ These recipes use the original GLBs from archive revision `28bf54a041f7daa222397
 | `splinterdoe.py` | `actor-production/work/actor-drafts/bestiary/splinter_doe/splinter-doe-authored.glb` | `a79940855bf9b661ca25f03e395453f8b456e9f74f069d1c630309cc7e450434` |
 | `wheelporter.py` | `actor-production/work/actor-drafts/bestiary/wheel_porter/wheel-porter-authored.glb` | `9628f947a8eb7d8b631325598405309d8e0b987f184782dd2bb3bd3476e9849d` |
 
-Run `reflectionfinch.py` from the GAME root. Keep the original [portrait](../../../assets/bestiary/forms/glasswood/reflection-finch-v3.png) available as the source texture.
+Run `reflectionfinch.py` from the HOLLOW-MARCH root. Keep the original [portrait](../../../assets/bestiary/forms/glasswood/reflection-finch-v3.png) available as the source texture.
 
 ### The road to the tide line
 

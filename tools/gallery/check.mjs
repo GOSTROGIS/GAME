@@ -32,8 +32,9 @@ let links=0;
 for(const path of paths){
   const html=await readFile(resolve(out,path),'utf8');
   if(!html.includes('<main>') || !html.includes('<h1>') || !html.includes('lang="en"')) throw Error(`Incomplete page: ${path}`);
-  for(const match of html.matchAll(/(?:href|src)="(\/GAME\/[^"#?]*)"/g)){
-    const relative=match[1].slice('/HOLLOW-MARCH-WEB/'.length);
+  for(const match of html.matchAll(/(?:href|src)="(\/(?!\/)[^"#?]*)[^"]*"/g)){
+    if(!match[1].startsWith(base)) throw Error(`Link outside ${base} in ${path}: ${match[1]}`);
+    const relative=match[1].slice(base.length);
     const target=resolve(out,relative.endsWith('/')?relative+'index.html':relative);
     try{await stat(target)}catch{throw Error(`Broken ${path} → ${match[1]}`)}
     links++;
@@ -52,7 +53,10 @@ for(const name of images){const m=await sharp(resolve(out,'images',name)).metada
 if(images.length!==manifest.images)throw Error(`Image count mismatch: ${images.length} vs ${manifest.images}`);
 console.log(`Gallery check passed: ${paths.length} pages, ${links} local links, ${images.length} verified images`);
 const modelPage=await readFile(resolve(out,'models/index.html'),'utf8');
-const sheetLinks=[...modelPage.matchAll(/href="\/GAME\/models\/views\/([a-z0-9_-]+\.webp)"/g)].map(match=>match[1]);
+const sheetPrefix=base+'models/views/';
+const sheetLinks=[...modelPage.matchAll(/href="([^"]+)"/g)]
+  .filter(match=>match[1].startsWith(sheetPrefix))
+  .map(match=>match[1].slice(sheetPrefix.length));
 const viewsRoot=resolve(out,'models/views');
 const sheets=await readdir(viewsRoot);
 const linkedSheets=new Set(sheetLinks);

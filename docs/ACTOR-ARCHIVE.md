@@ -1,8 +1,8 @@
 # Working with the actor archive
 
-[Current game](https://github.com/GOSTROGIS/GAME/tree/main) · [Playable Yard](https://gostrogis.github.io/GAME/fight/) · [Archive files](https://github.com/GOSTROGIS/GAME/tree/actor-production/actor-production) · [Release handoff](https://github.com/GOSTROGIS/GAME/blob/main/docs/ASTRA-HANDOFF.md)
+[Current game](https://github.com/GOSTROGIS/HOLLOW-MARCH/tree/main) · [Playable Yard](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/) · [Archive files](https://github.com/GOSTROGIS/HOLLOW-MARCH/tree/actor-production/actor-production) · [Release handoff](https://github.com/GOSTROGIS/HOLLOW-MARCH/blob/main/docs/ASTRA-HANDOFF.md)
 
-Use `main` for gameplay, Blender recipes, approved previews and the Pages deployment. The `actor-production` branch stores large files and their review evidence. Its older game sources and captured studio instructions describe the environment at acquisition. Follow the [current Blender guide](https://github.com/GOSTROGIS/GAME/blob/main/tools/gallery/march-sculpt/README.md) for new submissions.
+Use `main` for gameplay, Blender recipes, approved previews and the review build. The `actor-production` branch stores large files and their review evidence. Its older game sources and captured studio instructions describe the environment at acquisition. Follow the [current Blender guide](https://github.com/GOSTROGIS/HOLLOW-MARCH/blob/main/tools/gallery/march-sculpt/README.md) for new submissions.
 
 ## Find the version in a fight
 
@@ -29,6 +29,6 @@ A repaired catalog actor keeps the original study alongside a `courtyard/` direc
 1. Review the GLB and all its clips. Repeat the Blender and browser checks whenever the binary changes. Verify gear sockets or creature coats on the same export.
 2. For catalog repairs, run the Blender guide's `archive-action.py stage` step in a separate archive checkout. Review the manifest diff and commit the chosen directories and manifest together. Push the archive and verify the remote bytes.
 3. Run `archive-action.py integrate` against that published revision. Keep the archive checkout at that revision until integration finishes. Follow the guide for the Yard index, profile, contact frame, animation previews and gallery checks.
-4. Commit the game changes on `main`. Confirm both GitHub workflows, load the deployed duel and verify that the move connects. Record the revision, selected fighters and HP change.
+4. Commit the game changes on `main`. Confirm both GitHub workflows. Publish the tested changes to HOLLOW-MARCH-WEB main, load the deployed duel and verify that the move connects. Record the revision, selected fighters and HP change.
 
 For historical reconstruction, keep the snapshot's `work` and `outputs` directories under a common parent. The captured tools expected the game under `work/GAME`. Blender, Python environments and inference weights were managed separately.

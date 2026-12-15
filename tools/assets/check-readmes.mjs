@@ -42,13 +42,13 @@ for (const file of guides) {
       commands++;
     }
     for (const [, href] of line.matchAll(/\]\(([^)\s]+)\)/g)) {
-      if (href.startsWith('https://gostrogis.github.io/GAME/models/?')) {
+      if (href.startsWith('https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/?')) {
         for (const entry of new URL(href).searchParams.getAll('entry')) {
           if (!Object.hasOwn(actors, entry)) report('Unknown catalog entry ' + entry);
           entries++;
         }
       }
-      if (href.startsWith('https://gostrogis.github.io/GAME/fight/?')) {
+      if (href.startsWith('https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?')) {
         for (const [key, value] of new URL(href).searchParams) {
           if (key === 'dungeon' && !dungeons.some(route => route.id === value)) report('Unknown route ' + value);
           if (['player', 'opponent'].includes(key) && !Object.hasOwn(fighters, value)) report('Unknown fighter ' + value);

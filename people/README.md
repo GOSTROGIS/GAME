@@ -1,6 +1,6 @@
-# GAME-factionless-studio
+# HOLLOW-MARCH-PEOPLE
 
-A cloud Blender studio for 100 actors in [The Hollow March](https://gostrogis.github.io/GAME/). Each actor package contains its painted concept, baseline GLB, latest poseable candidate, four rendered views, sculpt inputs and pose evidence. Some packages also contain a separate custom Afterward sculpt. The roster records publication status at handoff. The live review ledger is in [GAME](https://github.com/GOSTROGIS/GAME/blob/main/site/march-roster/model-reviews.json).
+A cloud Blender studio for 100 actors in [The Hollow March](https://gostrogis.github.io/HOLLOW-MARCH-WEB/). Each actor package contains its painted concept, baseline GLB, latest poseable candidate, four rendered views, sculpt inputs and pose evidence. Some packages also contain a separate custom Afterward sculpt. The roster records publication status at handoff. The live review ledger is in [HOLLOW-MARCH](https://github.com/GOSTROGIS/HOLLOW-MARCH/blob/main/site/march-roster/model-reviews.json).
 
 ## Start on a cloud machine
 
@@ -18,22 +18,22 @@ Open the saved blend to continue sculpting. Compare the front, profile and rear 
 
 ## Submit a sculpt
 
-Use a branch or pull request here. Place the approved GLB and four distinct square WebP renders of at least 480 px in `submissions/<id>/`, named `model.glb`, `front.webp`, `side.webp`, `rear.webp` and `combat.webp`. Add a `review.json` containing `decision: "publish"`, the original `portraitSha256`, and specific `silhouette` and `rear` observations. Use the actual game loader to create the pose evidence. Clone GAME as a sibling, install its pinned pnpm dependencies and Chromium, then run this from the studio:
+Use a branch or pull request here. Place the approved GLB and four distinct square WebP renders of at least 480 px in `submissions/<id>/`, named `model.glb`, `front.webp`, `side.webp`, `rear.webp` and `combat.webp`. Add a `review.json` containing `decision: "publish"`, the original `portraitSha256`, and specific `silhouette` and `rear` observations. Use the actual game loader to create the pose evidence. Clone HOLLOW-MARCH as a sibling, install its pinned pnpm dependencies and Chromium, then run this from the studio:
 
 ```sh
-node pose-check.mjs ../GAME submissions/alma_tern/model.glb Head submissions/alma_tern/webgl.json
+node pose-check.mjs ../HOLLOW-MARCH submissions/alma_tern/model.glb Head submissions/alma_tern/webgl.json
 python3 studio.py submit alma_tern
 python3 studio.py verify
 ```
 
-Use a named joint from that actor's Blender rig. Set `ACTOR_REVIEW_BROWSER` if using an existing Chromium installation. An approved example is available in [the enemy studio](https://github.com/GOSTROGIS/GAME-enemy-studio/tree/main/submissions/cinder_snout).
+Use a named joint from that actor's Blender rig. Set `ACTOR_REVIEW_BROWSER` if using an existing Chromium installation. An approved example is available in [the enemy studio](https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES/tree/main/submissions/cinder_snout).
 
-## Promote to GAME
+## Promote to HOLLOW-MARCH
 
-Make two sibling checkouts of GOSTROGIS/GAME, one for main (`../GAME`) and one for actor-production (`../GAME-production`). Install Pillow for the integration step. Authenticate a GitHub account with write access when publishing. Credentials belong to the cloud session.
+Make two sibling checkouts of GOSTROGIS/HOLLOW-MARCH, one for main (`../HOLLOW-MARCH`) and one for actor-production (`../HOLLOW-MARCH-production`). Install Pillow for the integration step. Authenticate a GitHub account with write access when publishing. Credentials belong to the cloud session.
 
-1. Merge or check out the reviewed studio submission. Run `python3 promote.py stage alma_tern ../GAME-production ../GAME`. Review the staged files in the production checkout, commit and push them to actor-production.
-2. Create a branch from up-to-date GAME main. Run `python3 promote.py integrate alma_tern ../GAME-production ../GAME`. The command verifies the pushed archive revision and generates the concept, thumbnail, four-view sheet, art index, review ledger and model pin. Update the counts in `assets/ART_ROSTER.md` if this is a new public profile.
-3. In GAME run `pnpm build:gallery` and `pnpm test:gallery`. Commit the gallery changes and open a GAME pull request. After merge, verify the public profile, images and model. GitHub Pages deploys from GAME main. These studio repos do not deploy separate sites.
+1. Merge or check out the reviewed studio submission. Run `python3 promote.py stage alma_tern ../HOLLOW-MARCH-production ../HOLLOW-MARCH`. Review the staged files in the production checkout, commit and push them to actor-production.
+2. Create a branch from up-to-date HOLLOW-MARCH main. Run `python3 promote.py integrate alma_tern ../HOLLOW-MARCH-production ../HOLLOW-MARCH`. The command verifies the pushed archive revision and generates the concept, thumbnail, four-view sheet, art index, review ledger and model pin. Update the counts in `assets/ART_ROSTER.md` if this is a new public profile.
+3. In HOLLOW-MARCH run `pnpm build:gallery` and `pnpm test:gallery`. Commit the gallery changes and open a HOLLOW-MARCH pull request. After merge, verify the public profile, images and model. GitHub Pages deploys from HOLLOW-MARCH main. These studio repos do not deploy separate sites.
 
-The complete historical source bundle is [archived on GitHub](https://github.com/GOSTROGIS/GAME/tree/019342f50121f48b47579ab2a8773a0ef85976b6/actor-production/work/march-handoff).
+The complete historical source bundle is [archived on GitHub](https://github.com/GOSTROGIS/HOLLOW-MARCH/tree/019342f50121f48b47579ab2a8773a0ef85976b6/actor-production/work/march-handoff).

@@ -16,7 +16,7 @@ try{
     await page.locator('#model-review').selectOption('studio');
     assert.equal(await page.locator('[data-model-card]:visible').count(),await studio.count());
     assert.equal(new URL(page.url()).searchParams.get('review'),'studio');
-    assert.match(await studio.first().getByRole('link',{name:'Render commit'}).getAttribute('href'),/github\.com\/GOSTROGIS\/GAME\/commit\/[0-9a-f]{40}$/);
+    assert.match(await studio.first().getByRole('link',{name:'Render commit'}).getAttribute('href'),/github\.com\/GOSTROGIS\/HOLLOW-MARCH\/commit\/[0-9a-f]{40}$/);
     await page.locator('#model-review').selectOption('');
   }
   await page.locator('#model-family').selectOption('reed_coven');

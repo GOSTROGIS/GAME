@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'site/**'
+      - 'overworld/**'
       - 'tools/gallery/**'
       - 'assets/characters/**'
       - 'assets/bestiary/**'
@@ -19,8 +20,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: gallery-pages
@@ -46,16 +45,9 @@ jobs:
       - run: node tools/assets/check-readmes.mjs
       - run: pnpm build:gallery
       - run: pnpm test:gallery
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      # Public Pages serves HOLLOW-MARCH-WEB/main. This repository builds the review gallery.
+      - uses: actions/upload-artifact@v4
         with:
+          name: gallery-review
           path: dist/gallery
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          retention-days: 3

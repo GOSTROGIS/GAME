@@ -8,7 +8,7 @@ import {processionCast,saintBeasts,saintIds,saintBeastLink} from './procession.m
 import {publishFight} from './fight.mjs';
 import {wardCast,order,story,wardConnections,publishOrder} from './infirmary.mjs';
 import { buildFrontierGuide, frontierFamilies } from './frontier-guide.mjs';
-import { readFile, writeFile, mkdir, copyFile, stat } from 'node:fs/promises';
+import { cp, readFile, writeFile, mkdir, copyFile, stat } from 'node:fs/promises';
 import { resolve, dirname, extname } from 'node:path';
 import { createHash } from 'node:crypto';
 import {renderWebp,saveImageLedger} from './derived-webp.mjs';
@@ -78,6 +78,8 @@ function actorComparison(key, name, concept, label) {
 const profile = (name, subtitle, img, body, meta, pair) => `<div class="shell profile"><div>${pair || picture(img,`${name} concept art`,false)}${meta ? `<p class="meta">${e(meta)}</p>` : ''}</div><div class="profile-copy"><span class="eyebrow">The Hollow March archive</span><h1>${e(name)}</h1><p class="lead">${e(subtitle)}</p><div class="prose">${body}</div></div></div>`;
 
 await mkdir(out,{recursive:true});
+// The review build uses the same relative world routes as HOLLOW-MARCH-WEB.
+await cp(resolve(root,'overworld'),resolve(out,'overworld'),{recursive:true});
 await Promise.all(['site.css','site.js'].map(x=>copyFile(resolve(root,'site',x),resolve(out,x))));
 // Bundled fighters predate catalog keys and use their original route names.
 const yardIds=new Map([

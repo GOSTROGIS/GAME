@@ -46,7 +46,7 @@ export async function publishModelCatalog({root,out,base,yardPath,catalog,compar
   const cards=latestFirst.map(({key,name,family,familyName,profile,spoiler})=>{
     const item=catalog.actors[key],id=key.replace('/','-'),group=key.split('/')[0];
     if(item.studio && (!/^[0-9a-f]{40}$/.test(item.studio.commit) || !Number.isSafeInteger(item.studio.timestamp)))throw Error('Invalid render commit for '+key);
-    const history=item.studio?` <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB/commit/${item.studio.commit}">Render commit</a>`:'';
+    const history=item.studio?` <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH/commit/${item.studio.commit}">Render commit</a>`:'';
     if(family)families.set(family,familyName);
     const type=familyName||(group==='origins'?'Playable origin':'Character');
     const url='https://media.githubusercontent.com/media/GOSTROGIS/HOLLOW-MARCH/'+(item.archiveRevision??catalog.revision)+'/actor-production/'+item.model;

@@ -34,7 +34,7 @@ pnpm test:gallery
 pnpm preview:gallery
 ```
 
-Open [the local Yard](http://127.0.0.1:4174/HOLLOW-MARCH-WEB/fight/) or [the local gallery](http://127.0.0.1:4174/HOLLOW-MARCH-WEB/). Pages publishes `dist/gallery` from main. A gallery preview needs network access for remote actor downloads.
+Open [the local Yard](http://127.0.0.1:4174/HOLLOW-MARCH-WEB/fight/) or [the local gallery](http://127.0.0.1:4174/HOLLOW-MARCH-WEB/). The source workflow saves `dist/gallery` as a review artifact. Public Pages serves the root of [HOLLOW-MARCH-WEB main](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB/tree/main). Preserve its homepage, world, faction and Yard routes when publishing a gallery change. A gallery preview needs network access for remote actor downloads.
 
 ## Take an actor from the register to a fight
 
