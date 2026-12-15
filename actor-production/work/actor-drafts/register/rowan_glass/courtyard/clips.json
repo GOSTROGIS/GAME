@@ -1,0 +1,20 @@
+{
+  "sha256": "0ef881a9b58c036cfdd508b42a015e09e0eb63091eee1cafdca0f4a222229351",
+  "joint": "Needle",
+  "bones": 25,
+  "meshes": 23,
+  "animationClips": 6,
+  "sampledVertices": 67387,
+  "movedVertices": 224,
+  "peakTravelInModelDiagonals": 0.00978023147813209,
+  "changedPixels": 31,
+  "modelPixels": 4403,
+  "stats": {
+    "Attack": 3697,
+    "Hit": 3645,
+    "Idle": 2660,
+    "Move": 3566,
+    "Victory": 2694,
+    "Yield": 3795
+  }
+}

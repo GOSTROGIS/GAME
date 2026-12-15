@@ -1,0 +1,20 @@
+{
+  "sha256": "4e131a0183126b08f121b94314827f3556afafe86b271f8cfd1389fc742edd02",
+  "joint": "Door",
+  "bones": 32,
+  "meshes": 25,
+  "animationClips": 6,
+  "sampledVertices": 78316,
+  "movedVertices": 2628,
+  "peakTravelInModelDiagonals": 0.04591947701525878,
+  "changedPixels": 490,
+  "modelPixels": 9070,
+  "stats": {
+    "Attack": 8750,
+    "Hit": 8316,
+    "Idle": 6611,
+    "Move": 8583,
+    "Victory": 7106,
+    "Yield": 8454
+  }
+}
