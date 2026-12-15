@@ -418,6 +418,18 @@ test('six fighters in the ninth wagon train distinct builds at equal cost',()=>{
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in breakfast at low tide train distinct builds at equal cost',()=>{
+  const witnesses={"ferris_noon": "ash_porters", "derrick_bale": "lock_brethren", "odo_thresher": "pale_assize", "tris_cleary": "chain_divers", "keir_tingle": "cinder_vigil", "bree_aspen": "noon_exiles"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

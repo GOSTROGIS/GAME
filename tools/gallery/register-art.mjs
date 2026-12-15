@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['ferris_noon', {
+    house: 'ash_porters',
+    alt: "Ferris brings a string of painted cards through the Ember Gate. A marigold survives in his iron tongs.",
+  }],
+  ['derrick_bale', {
+    house: 'lock_brethren',
+    alt: "Derrick Bale grips a tarnished gate latch beneath his swollen checkered sleeve. A tiny oarless boat swings from his other hand under the sluice arch.",
+  }],
+  ['odo_thresher', {
+    house: 'pale_assize',
+    alt: "A brown mouse perches on Odo’s velvet shoulder as he raises a cinnamon-dusted sugar scoop above his judicial teapot.",
+  }],
+  ['tris_cleary', {
+    house: 'chain_divers',
+    alt: "Ghosts steam from a copper kettle in the hand of a ferryman in a diving helmet with frost on his black whiskers.",
+  }],
+  ['keir_tingle', {
+    house: 'cinder_vigil',
+    alt: "Keir whispers into a trumpet, a moon quilt over one arm and gold clasps running down his wool coat.",
+  }],
+  ['bree_aspen', {
+    house: 'noon_exiles',
+    alt: "Black lace replaces both cheeks of Bree Aspen under a starry parasol. She shelters a missing traveller’s neatly folded shirt.",
+  }],
   ['skalt_bolt', {
     house: 'tide_mothers',
     alt: "A sealskin shelters Skalt and a tower of bunks. Two birth cords trail from the shell at his chest.",

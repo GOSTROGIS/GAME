@@ -1717,6 +1717,44 @@ export const legacyProfiles={
     move:[66,3.284,0,2.129,'Watch the bloody spoke turn past the rim of her collar. Cross beside the gauge before the hook falls.',{radius:0.571,engage:2.713,centers:[[0.193,2.713]]}],
     recovery:1.296
   },
+  ferris_noon:{
+    group:'register',catalog:'register',register:'ash_porters',name:'Ferris Noon',region:'Ember Gate',
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:2,resolve:2},
+    move:[60,3.12,0,2.037,'Move as the flower opens. Keep clear until the last marigold has gone dark.',.552],
+    grazes:[[50,.267],[55,.322]],
+    recovery:1.23
+  },
+  derrick_bale:{
+    group:'register',catalog:'register',register:'lock_brethren',name:'Derrick Bale',region:'Sluice Chapel',
+    opponentTraining:{vigor:3,endurance:1,strength:3,resolve:2,focus:1},
+    move:[49,1.637,0,2.468,'The checkered arm hoists the latch. Move to the boat side before the bolt slams down.',.58],
+    recovery:1.23
+  },
+  odo_thresher:{
+    group:'register',catalog:'register',register:'pale_assize',name:'Odo Thresher',region:'Pale Measure',
+    grazes:[[41,.38]],
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:3,resolve:1,focus:3},
+    move:[66,2.706,0,2.137,'Evade the sugar and leave the kettle room to pour.',{radius:0.557,engage:2.149,centers:[[-.397,2.149],[.397,2.149]]}],
+    recovery:1.526
+  },
+  tris_cleary:{
+    group:'register',catalog:'register',register:'chain_divers',name:'Tris Cleary',region:'Anchor Field',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:1,focus:2},
+    move:[50,1.433,0,2.187,'A face climbs the steam as the ferryman draws back his oar.',.411],
+    recovery:1.23
+  },
+  keir_tingle:{
+    group:'register',catalog:'register',register:'cinder_vigil',name:'Keir Tingle',region:'Smothered Kiln',
+    opponentTraining:{endurance:2,strength:1,dexterity:3,resolve:2,focus:2},
+    move:[48,2.42,0,2.122,'Keir takes a breath and lifts the trumpet. Step clear before he corrects the vow.',.49],
+    recovery:1.28
+  },
+  bree_aspen:{
+    group:'register',catalog:'register',register:'noon_exiles',name:'Bree Aspen',region:'White Meridian',
+    opponentTraining:{vigor:2,endurance:1,dexterity:1,resolve:4,focus:2},
+    move:[68,3.280,0,2.872,'She folds the night into a point. Move past the shirt before the last star vanishes.',{radius:0.571,engage:2.709,centers:[[-0.038,2.709]]}],
+    recovery:1.417
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

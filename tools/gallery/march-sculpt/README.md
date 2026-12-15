@@ -2227,3 +2227,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Ross Farthing](../../../docs/animation/ross-farthing.gif) · `rossfarthing.py` · Contact falls on frame 50 at 24 fps.
 * [Marn Bodkin](../../../docs/animation/marn-bodkin.gif) · `marnbodkin.py` · Contact falls on frame 48 at 24 fps.
 * [Ilva Garth](../../../docs/animation/ilva-garth.gif) · `ilvagarth.py` · Contact falls on frame 66 at 24 fps.
+
+### Breakfast at low tide
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#breakfast-at-low-tide). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Ferris Noon](../../../docs/animation/ferris-noon.gif) · `ferrisnoon.py` · Contacts fall on frames 50, 55 and 60 at 24 fps.
+* [Derrick Bale](../../../docs/animation/derrick-bale.gif) · `derrickbale.py` · Contact falls on frame 49 at 24 fps.
+* [Odo Thresher](../../../docs/animation/odo-thresher.gif) · `odothresher.py` · Contacts fall on frames 41 and 66 at 24 fps.
+* [Tris Cleary](../../../docs/animation/tris-cleary.gif) · `triscleary.py` · Contact falls on frame 50 at 24 fps.
+* [Keir Tingle](../../../docs/animation/keir-tingle.gif) · `keirtingle.py` · Contact falls on frame 48 at 24 fps.
+* [Bree Aspen](../../../docs/animation/bree-aspen.gif) · `breeaspen.py` · Contact falls on frame 68 at 24 fps.

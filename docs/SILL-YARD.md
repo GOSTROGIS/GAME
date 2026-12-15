@@ -4868,6 +4868,56 @@ Ilva tied a grey thread to the stained spoke of the first wagon. By the ninth sh
 
 Watch the bloody spoke turn past the rim of her collar. Cross beside the gauge before the hook falls. Contact falls on frame 66 at 24 fps.
 
+## Breakfast at low tide
+
+### Ferris Noon
+
+[Strike](animation/ferris-noon.gif) · [Four views](../site/model-catalog/views/register-ferris_noon.webp) · [Face study](ferris-noon-face.jpg)
+
+Ferris shook the cinders from the birthday cards and sorted them by the number of candles. The smallest envelope was the last one he took through the gate.
+
+Move as the flower opens. Keep clear until the last marigold has gone dark. Contacts fall on frames 50, 55 and 60 at 24 fps.
+
+### Derrick Bale
+
+[Strike](animation/derrick-bale.gif) · [Four views](../site/model-catalog/views/register-derrick_bale.webp) · [Face study](derrick-bale-face.jpg)
+
+Derrick rested his swollen arm on the latch and counted six coughs. In the quiet before the seventh he could already hear the boat scrape the sill.
+
+The checkered arm hoists the latch. Move to the boat side before the bolt slams down. Contact falls on frame 49 at 24 fps.
+
+### Odo Thresher
+
+[Strike](animation/odo-thresher.gif) · [Four views](../site/model-catalog/views/register-odo_thresher.webp) · [Face study](odo-thresher-face.jpg)
+
+Odo laid a trail of cinnamon along the rim of the saucer. The smallest mouse followed it round to the judge’s thumb and stopped.
+
+Evade the sugar and leave the kettle room to pour. Contacts fall on frames 41 and 66 at 24 fps.
+
+### Tris Cleary
+
+[Strike](animation/tris-cleary.gif) · [Four views](../site/model-catalog/views/register-tris_cleary.webp) · [Face study](tris-cleary-face.jpg)
+
+Tris wrote the breakfast orders in the frost on his oar. By the time he reached the kitchen only the request for hot tea was still legible.
+
+A face climbs the steam as the ferryman draws back his oar. Contact falls on frame 50 at 24 fps.
+
+### Keir Tingle
+
+[Strike](animation/keir-tingle.gif) · [Four views](../site/model-catalog/views/register-keir_tingle.webp) · [Face study](keir-tingle-face.jpg)
+
+Keir put his ear to the boards and whispered the missing word. On the other side of the floor Luthra started the sentence again.
+
+Keir takes a breath and lifts the trumpet. Step clear before he corrects the vow. Contact falls on frame 48 at 24 fps.
+
+### Bree Aspen
+
+[Strike](animation/bree-aspen.gif) · [Four views](../site/model-catalog/views/register-bree_aspen.webp) · [Face study](bree-aspen-face.jpg)
+
+Bree stood at the bend until every shape behind her had stopped shivering. When she moved on, a line of warm footprints led away from the road.
+
+She folds the night into a point. Move past the shirt before the last star vanishes. Contact falls on frame 68 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

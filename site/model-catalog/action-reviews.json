@@ -9098,5 +9098,89 @@
       "combat": "5e782e6fa0283de72455589d1835491b486f343f1a45e34f468c5da6f5c06305"
     },
     "sheetSha256": "24bb0012501169520c96b7f5415e87bed50a9bd8a90ae999d9444a4c19855c60"
+  },
+  "register/ferris_noon": {
+    "sha256": "f966418eec103f413520690226645f55beb5ddd95e9a52a517fd3a09205fd575",
+    "portrait": "site/factions/ash_porters/ferris_noon.png",
+    "portraitSha256": "d734a4f7a4a7097e27536fcd7c8e98c2aa146bfc75aa1a6605c8ab880dc76cf2",
+    "silhouette": "Seven little cards hang from one hand. Ferris holds a living marigold in the tongs opposite his letters.",
+    "rear": "A wicker basket of cool ash rides high on his back. Tiny hot cinders burn holes through three gathered layers of red cloth.",
+    "views": {
+      "study": "b89f22cc771f2abaa4c77ad163094dbe37ef9d4c8d3b8af23665a435aa9a0b6d",
+      "side": "ed509dfe17c258644cc656c3048027285ae2e8a1291f0e16be264eb25b044d97",
+      "rear": "160d1f247a676128e1cd624c21f5ce852a9d0d606ba537cd938651d91db2a692",
+      "combat": "c6acef28eb55a456bca875bbb4abcc74d75b0724824a7403e4a7b599b9ce628c"
+    },
+    "sheetSha256": "3674f15c21f235021b683a9216ea5b1b978dab83812be5284ad48c26545d85a2"
+  },
+  "register/derrick_bale": {
+    "sha256": "d028b55a0d23e7d30edeca75394d30bce0bec95c5b3b927fbb8e17755c3f48eb",
+    "portrait": "site/factions/lock_brethren/derrick_bale.png",
+    "portraitSha256": "01e2d56b869fe0156d1b118d0a4f0552bd59ca2f66f32655b9a440b3576cffc1",
+    "silhouette": "A claret cap with seven badges above a hollow stare and a fork of whiskers. An immense checked arm hefts the west latch opposite a small empty boat.",
+    "rear": "The soft peak bends sideways above wet strands of hair, apron straps, paired purses and a skirt stained with weed.",
+    "views": {
+      "study": "55e127da9e233db7f9e4362f35e4972984888c210a7f17a1ae63625bb365d7e3",
+      "side": "5573bad7517768d2721f054de054e9e8b36f2ecbb532e574883d36afd09c280b",
+      "rear": "f68b209af1efd77673c91a4f45e74eb0ffbad166fc1b314d5b5a4463024c2a95",
+      "combat": "ce25c28f06a4e3e90486a78f0cb738f96afcc98fc2c8fe4de6e1d2e3726e7f27"
+    },
+    "sheetSha256": "5a6fdc19161c7a50b24f233eabddf33579304919556973a354d8728a2dafc529"
+  },
+  "register/odo_thresher": {
+    "sha256": "57a318cf7b6b87669f4b6e84a214b406cb178fc3c7858cfe25330df577cada00",
+    "portrait": "site/factions/pale_assize/odo_thresher.png",
+    "portraitSha256": "126b1d4e789ad48156c90112f0031069259d46dd6bbedf139631f10f0a588cac",
+    "silhouette": "A sleepy judge with silver whiskers carries a sugar scoop and a blue floral teapot. A mouse noses the cinnamon on his sleeve.",
+    "rear": "Gold braid encircles his crimson cap over the billows of plum velvet.",
+    "views": {
+      "study": "5a6c53534940b1d3ae5e3237bdd72cfb6bcbbf3eefe6c342d1cc3691ef79986b",
+      "side": "ec741224cd97afe823a8425cc7944d847592ae56182476fd97029b67398d3ec2",
+      "rear": "79e4112a61d8bb406eff73c36710b9172cc1524c219215961cc03bc9b12bd4bb",
+      "combat": "7ef9c052622532525cabfbcfe3003844f9ce3bb28a9879fda9239358f078d424"
+    },
+    "sheetSha256": "523d10688299107126f3598b255005fd3a8c9960048f3b7cfcc33aeca0700431"
+  },
+  "register/tris_cleary": {
+    "sha256": "301a5bb36db351d062c1085fa1939a02e6b646514fed6fef0664544d940e17b3",
+    "portrait": "site/factions/chain_divers/tris_cleary.png",
+    "portraitSha256": "4e3f589df2d4f1903b917e085c6816f9e65760497d7c7abdb7787b4a31931eb1",
+    "silhouette": "Black whiskers ringed with ice. The kettle swings beneath the floating face of a hungry passenger.",
+    "rear": "A wide shoulder chain crosses a split rust coat. The brass hatch hinges open to the side.",
+    "views": {
+      "study": "7f8d745b1f7d40beff818929afb31153a6082da2a93be4ab01d05d3bb2a6cc0a",
+      "side": "fddf2363eb2a409b4df8297b02fc159676ebc87bdac78478e80f49ceb4f04fe3",
+      "rear": "8feb5594da823c25d0b625f43e1e4f97fcf76bccb21a107e032b5daed405cb87",
+      "combat": "cce1d9c7cec15540875be18ff91b4f3598a703f24e47fe25646373b419cec7fc"
+    },
+    "sheetSha256": "71da7270f7df7722f644d3adf35878280a9a4b3ac87740e427c3786fe47d2efa"
+  },
+  "register/keir_tingle": {
+    "sha256": "b52d3dd768a1bf8d5503f9948b1d62778c2f9fbc6dbe489daad30061d48939b9",
+    "portrait": "site/factions/cinder_vigil/keir_tingle.png",
+    "portraitSha256": "0c89cfa74a65b7da06962a09590615fbbd8b6d083ced15dc972a239c9d929258",
+    "silhouette": "A ring of soot marks the groom’s brow. Keir whispers through a trumpet with the star quilt over his arm.",
+    "rear": "Pairs of gilt fasteners climb the spine of his wool coat, from the first line of red embroidery to the high collar.",
+    "views": {
+      "study": "3980dd5cabfc4c1125454c4d454dfd9c645340d833d32fae0e37e8dfaa653940",
+      "side": "794e9e22526fc1dcdabc865ad8365e78e4488500cbb4e27b5d0561cddc6c5482",
+      "rear": "476b2ec53ae6c2915e41bc9cb2a393c9c3ab54aad194a51afafdc500bbaf9d98",
+      "combat": "2047584633cad6a9ebd00170e0de818d97af51be24bd0d4e8b724dc1184de5b8"
+    },
+    "sheetSha256": "a31827acaa0d9181cb1c62db42a6b69a8464d79a11f9c809a3ccc761347d2a5c"
+  },
+  "register/bree_aspen": {
+    "sha256": "d206a14ea70d7b462d1337aaa80ff32ad0be2663c7d9e059aaa620ee47fdc926",
+    "portrait": "site/factions/noon_exiles/bree_aspen.png",
+    "portraitSha256": "1f4181966b33331ceebd7958c2c44fce7d30e8d6a652fa986abb5f71b19c4262",
+    "silhouette": "Lace rosettes form the widow’s cheeks. The gilt parasol turns around her shoulder and folds its ribs into a point, leaving a folded shirt clutched against her ribs.",
+    "rear": "A long ink veil streams behind a pearl-edged headdress. Two embroidered hems open over a wine-red cord and brass keys, each rib of the sunshade ending in a weighted bead.",
+    "views": {
+      "study": "c9505b576d5a15711952e3e46f9b1db1948ca52a41afa22f072e53edb5bc3beb",
+      "side": "6d2084d712e196460c443dfd84108aa952e016f6f33e06f84f002c80900bce80",
+      "rear": "58154da08a265be18a110d2c0ba8ed7d7c658be9dcad3ff3f1ea4c55b1836f05",
+      "combat": "a4f1c710c56613cc2fc3986d2571161a0fa1d543ef63f1b706b06ab5a51b40f0"
+    },
+    "sheetSha256": "7a5f68d76bac0500309c4d2f8ab69ea0291b0a5614d4b357902528551ee2ccb2"
   }
 }
