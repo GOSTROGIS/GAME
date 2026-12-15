@@ -1,0 +1,20 @@
+{
+  "sha256": "01c435b7beac34f49c356e5d2b595eb8e840fddd0864953f6593512eac7ac1a6",
+  "joint": "Graft",
+  "bones": 51,
+  "meshes": 35,
+  "animationClips": 6,
+  "sampledVertices": 64840,
+  "movedVertices": 1926,
+  "peakTravelInModelDiagonals": 0.015410149012827744,
+  "changedPixels": 454,
+  "modelPixels": 8769,
+  "stats": {
+    "Attack": 9554,
+    "Hit": 8207,
+    "Idle": 7273,
+    "Move": 9567,
+    "Victory": 8176,
+    "Yield": 8737
+  }
+}
