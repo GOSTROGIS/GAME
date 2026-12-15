@@ -8846,5 +8846,89 @@
       "combat": "e5fd2fb92fcffa51bfa8ed9009d94ba3b4ea584385a94be97dd2378127e34fca"
     },
     "sheetSha256": "0ab7b27ed4e889b74454788e438544e058be4a7aa73c385d38766c33cf590861"
+  },
+  "register/nim_tremain": {
+    "sha256": "ba8559fcb7dfe48c17ec1bc437d68e748a081c62fa83bbcbc75e99ae2a130831",
+    "portrait": "site/factions/pelt_court/nim_tremain.png",
+    "portraitSha256": "0c7de36f899cae7123113bf319f31fa7e7c8b39eec22fbf0a88cb6b2480c1ff8",
+    "silhouette": "Cobalt crescents sit over dark eyes above the amber and coral bill. The keeper holds twin name boards and a chipped red buoy with a moving lantern.",
+    "rear": "Black flight feathers fan past the elbows. A salt-bitten anchor is roped to the back of the double-breasted coat.",
+    "views": {
+      "study": "4c631d73ffa59d98fa3147a121c5cff5a478e2dc1a0c2bc647ef48b1473d252e",
+      "side": "2ff5896641052312bb4e4b7695f0e563d75e8ccdc5cef32ec96b69c89aa31c23",
+      "rear": "7b9f43db20555b9ce63fa553e1f9bf87ea3ec37a9fd8b1469f94412425db5a9e",
+      "combat": "8b9ea81bb072e0542e28051965871e66874072f6ef3862ec4a90d67460a3303b"
+    },
+    "sheetSha256": "5eb481a84b4f7920911e3fad9f71114b0a6f69c0d1688792b1312bba7a5b2385"
+  },
+  "register/ruth_sandlace": {
+    "sha256": "a4b3e9a6f756446544aebd963af193f19e48e8161067971d004a5232b2ade469",
+    "portrait": "site/factions/pelt_court/ruth_sandlace.png",
+    "portraitSha256": "41d67a47fb9511f116941fdc188ee27c9742070a781c6264cbb54e961543db45",
+    "silhouette": "An adult sea otter with a pale gold face and a shell in her white chin hair. A barnacled cap rests in her braided kelp sling. Five swinging shells oppose the nautilus staff.",
+    "rear": "Trailing kelp blades above sea wool, bare webbed feet and a broad four-joint tail curving back toward the shells.",
+    "views": {
+      "study": "57b31306be5867c9e6399c4fd61d991f1c2bcd4ba56ac6d43dcb0d779ba4939b",
+      "side": "f1c653624cc9756727f9dceb959ecd41660d00a4267fa326d8a38504430c7d27",
+      "rear": "bb8c3e738dc53985a30942e71cd842ff009ecf41f75a2b6c38c85dca0fff32ec",
+      "combat": "06e6bb6c9eba76dcba6b1b482cf7e303228c2113ca4cd7a8e14cd9469bd2141c"
+    },
+    "sheetSha256": "0990498b1e4d0fbb74958dbe388969ac3e0f027130ee648fa993bc781186a145"
+  },
+  "register/cormac_muirfin": {
+    "sha256": "e7c114dd4ec755fd84d324480928c6633cc662f637bae26fb024772780008914",
+    "portrait": "site/factions/pelt_court/cormac_muirfin.png",
+    "portraitSha256": "c8bf2820af3c67c3f8a3d43237cb351b4eb1b6516234e71a26610f73a4990d9a",
+    "silhouette": "An emerald-eyed cormorant carries one bright band above a coat sewn with more tarnished rings. A coil of diving line falls beside his webbed feet.",
+    "rear": "Swept feathers and a weighted diamond net over a dark coat belted with red.",
+    "views": {
+      "study": "b9d6ab6d2be4ecc71331a6577d00f32e226791e1d161de83b0329966b4f5aed0",
+      "side": "b44a10cf7e8b8b345dd9d450a43f0e1f81bb34c54ce7a98c46dde278ce8559ad",
+      "rear": "bd6a7a73c42a7226f5d35e2d0f389bdd36a1075fe4e83cbc77e5c5603f1d3179",
+      "combat": "aa6679f99303a759b2f27778a84928274ad5d692e0f8c2e7e7522a7bf769f5fd"
+    },
+    "sheetSha256": "d9d6cc68d9e5a33f1ca7de971a34582bd9e5b51185559578f4cb6964fecb4952"
+  },
+  "register/dessa_cawl": {
+    "sha256": "2b5c921d847e9a6b28a25195e70f48412a925bea91df9126ac004695a8f92cd3",
+    "portrait": "site/factions/pelt_court/dessa_cawl.png",
+    "portraitSha256": "2c563c0e641d718f61dc5d2b55ad389036cdbd1cf32d31ab2e6952b365d5e775",
+    "silhouette": "A reed pen sticks out of the tarred brim. A third hand writes in one of the red marriage books below the gull’s red-flecked bill.",
+    "rear": "White and slate feathers split along the black coat above two webbed feet.",
+    "views": {
+      "study": "bc4509b08ece4e288e9f5b91e699a3e584c549fc5ed3bfc831a83eb512c38156",
+      "side": "a416e5d330e4efec2fc875253e2abf3d62ce707c4eeb5dce26a01c6c2f0523b9",
+      "rear": "645399bd55066cf18f4364aa234446860429522a6fbe7d69165407526ea58fe6",
+      "combat": "59b4c626ed9cfa50e730d315eeb76588a427724134ac0f0eda58c1993c56fb90"
+    },
+    "sheetSha256": "131b9b5fb6fea5aa4577ba09fa925d0a40f633d5d11d1f189e65bf58308c2faf"
+  },
+  "register/balin_fluke": {
+    "sha256": "4ac1a808e0e87b0add9e9f8563a596dd3677a82b6086bcde83e2ecbb055dad37",
+    "portrait": "site/factions/pelt_court/balin_fluke.png",
+    "portraitSha256": "be0c31b14c7d61f1988181b78bfa8bbe6da7212f2f78dca8f719530b2595e4a5",
+    "silhouette": "A walrus with one broken tusk studies a wedding band. A padlocked toll box hangs above his belt and the chain pays out link by link.",
+    "rear": "Sea-green wool gathers above a long oxblood coat. Two hide straps hold the toll box up.",
+    "views": {
+      "study": "eec297aef58ba2e13080259cbc3e459ce56b31e69e8a919cd19782b1e8ff1f28",
+      "side": "11287f77078e7dd7920e1b814fcd639ffe0da8a5db447610dec45487c143df0b",
+      "rear": "e1d066e73647552a1ddcf217d840a87175091c51f831b9920a595414c4e48687",
+      "combat": "23791a9b289e083fab501d3d63d480072e54b8f3e7d17aeaf2e0f409097941ce"
+    },
+    "sheetSha256": "b68c542f086ede149e01b4a6330713b14e6bd53c5ac3f4fd3bff9ce7ceac02f1"
+  },
+  "register/elsin_cresset": {
+    "sha256": "9ed05a27355039766eb52597e4bf46d54d0b381359b058a00b4124bb53e6f37d",
+    "portrait": "site/factions/pelt_court/elsin_cresset.png",
+    "portraitSha256": "1ff5fc09aace83a934aa8a0186c25587fa6371c8bc8cb94e99d186ee73c1ccb3",
+    "silhouette": "A mottled rose nose and a crossed scar interrupt Elsin’s pale ruff. Three whalebone hooks rise above a pair of whale clasps. All twelve hot stones show through the swinging lantern.",
+    "rear": "A frost line rims each blue sealskin panel. Fallen ice and chain weights pull on a peaked hood, leaving a wedge of silver lamellar above the clawed heels.",
+    "views": {
+      "study": "45436bce09a7b9dc78055086ba43b60e60731f7fbe89b856ac304ee779167488",
+      "side": "09789f1019f4d4fe18ecb30b78c642316ab0dc82d690ce6f1808a3215eea8ae8",
+      "rear": "7039620eef6aaac2bde43bd01366a254d6050b11447c0614792fe502c156796d",
+      "combat": "db9bd9016699ef3f96049ebed613769dabc7b18e66805b7d147794ca17185dec"
+    },
+    "sheetSha256": "369199f2baf68444d15e1b2813db3805eabe0c09177ad00d15d2b290bd343dc8"
   }
 }

@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['nim_tremain', {
+    house: 'pelt_court',
+    alt: "Nim carries two matching name boards and a red bell buoy. Two tall ships sail by moonlight behind the puffin.",
+  }],
+  ['ruth_sandlace', {
+    house: 'pelt_court',
+    alt: "Ruth Sandlace, an upright golden-faced sea otter, wears a sailor’s cap in a braided kelp sling and a tiny pink shell in her chin hair beside a wreck.",
+  }],
+  ['cormac_muirfin', {
+    house: 'pelt_court',
+    alt: "Cormac Muirfin turns a gold wedding band in the dawn light. More bands hang from the netted coat of the cormorant diver.",
+  }],
+  ['dessa_cawl', {
+    house: 'pelt_court',
+    alt: "Dessa Cawl, a furious herring gull in a tarred hat, carries two red marriage books. A sea-green hand writes in the first.",
+  }],
+  ['balin_fluke', {
+    house: 'pelt_court',
+    alt: "Balin studies his wedding ring above a locked toll box, one long tusk resting against his sea-green scarf.",
+  }],
+  ['elsin_cresset', {
+    house: 'pelt_court',
+    alt: "A scarred ivory bear in a midnight sealskin mantle carries the coals of twelve lost homes under a triple-tined hearth rake.",
+  }],
   ['verret_the_slim', {
     house: 'ninth_hour',
     alt: "Verret stoops under a ruined tower full of glowing eyes. His horns pierce a white cap and his stone screams.",

@@ -4718,6 +4718,56 @@ Enid watched a thumbprint rise in the wax as she pulled the last knot tight. She
 
 The red cord tightens. Pass the packet as she turns her purple hand. Contact falls on frame 52 at 24 fps.
 
+## The third hand
+
+### Nim Tremain
+
+[Strike](animation/nim-tremain.gif) · [Four views](../site/model-catalog/views/register-nim_tremain.webp) · [Face study](nim-tremain-face.jpg)
+
+Nim wrote the ship’s name twice in his book and left the time blank. When the second pilot whistled he answered with the last two notes, just as his father had taught him.
+
+Cross the first ring of light and keep moving. The second ship always answers. Contacts fall on frames 52 and 64 at 24 fps.
+
+### Ruth Sandlace
+
+[Strike](animation/ruth-sandlace.gif) · [Four views](../site/model-catalog/views/register-ruth_sandlace.webp) · [Face study](ruth-sandlace-face.jpg)
+
+Ruth let out a seam in the sling to make room for the old sailor’s beard. He fell asleep with one fist closed around a piece of kelp.
+
+The shells rise as Ruth draws the nautilus back. Dodge the driftwood sweep. Contact falls on frame 49 at 24 fps.
+
+### Cormac Muirfin
+
+[Strike](animation/cormac-muirfin.gif) · [Four views](../site/model-catalog/views/register-cormac_muirfin.webp) · [Face study](cormac-muirfin-face.jpg)
+
+Cormac turned the ring over to read the date once more. At dawn he put on his best coat and went to find out whether his bond had been paid.
+
+Step back as the diver thrusts the bright ring forward. Contact falls on frame 56 at 24 fps.
+
+### Dessa Cawl
+
+[Strike](animation/dessa-cawl.gif) · [Four views](../site/model-catalog/views/register-dessa_cawl.webp) · [Face study](dessa-cawl-face.jpg)
+
+Dessa left the marriage book open to a clean page as the tide rose. By midnight a long column of names had appeared, each with a little wet thumbprint beside it.
+
+A third hand lifts the quill from the margin. Contact falls on frame 50 at 24 fps.
+
+### Balin Fluke
+
+[Strike](animation/balin-fluke.gif) · [Four views](../site/model-catalog/views/register-balin_fluke.webp) · [Face study](balin-fluke-face.jpg)
+
+Balin left his ring on the kitchen table beside a note asking for two eggs. At breakfast he found one egg, two spoons and a warm place on the bench.
+
+Balin turns the ring to the light. Step wide before the last link snaps taut. Contact falls on frame 48 at 24 fps.
+
+### Elsin Cresset
+
+[Strike](animation/elsin-cresset.gif) · [Four views](../site/model-catalog/views/register-elsin_cresset.webp) · [Face study](elsin-cresset-face.jpg)
+
+Elsin opened the lantern for the inspector and named each family as its coal glowed. The man counted twelve lit hearths and closed his book.
+
+When the coal lantern swings outward and the bear roars, cross under the three hooks. Contact falls on frame 78 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

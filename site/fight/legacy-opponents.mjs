@@ -1606,6 +1606,43 @@ export const legacyProfiles={
     move:[52,2.471,0,2.188,'The red cord tightens. Pass the packet as she turns her purple hand.',{radius:0.571,engage:1.9,centers:[[0.129,1.9]]}],
     recovery:1.157
   },
+  nim_tremain:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Nim Tremain',region:'Gloamharbor',
+    opponentTraining:{vigor:2,endurance:2,dexterity:3,resolve:1,focus:2},
+    move:[64,3.14,0,1.993,'Cross the first ring of light and keep moving. The second ship always answers.',.555],
+    grazes:[[52,.378]],
+    recovery:1.24
+  },
+  ruth_sandlace:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Ruth Sandlace',region:'Veil Coast',
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[49,1.644,0,2.04,'The shells rise as Ruth draws the nautilus back. Dodge the driftwood sweep.',.58],
+    recovery:1.23
+  },
+  cormac_muirfin:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Cormac Muirfin',region:'Anchor Field',
+    opponentTraining:{vigor:2,endurance:1,strength:3,dexterity:2,resolve:1,focus:1},
+    move:[56,2.639,0,2.297,'Step back as the diver thrusts the bright ring forward.',{radius:0.567,engage:2.072}],
+    recovery:1.379
+  },
+  dessa_cawl:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Dessa Cawl',region:'Gloamharbor',
+    opponentTraining:{endurance:1,strength:1,dexterity:3,resolve:2,focus:3},
+    move:[50,1.529,0,2.393,'A third hand lifts the quill from the margin.',.411],
+    recovery:1.23
+  },
+  balin_fluke:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Balin Fluke',region:'Anchor Field',
+    opponentTraining:{vigor:3,endurance:3,strength:2,resolve:1,focus:1},
+    move:[48,2.133,0,2.298,'Balin turns the ring to the light. Step wide before the last link snaps taut.',.49],
+    recovery:1.31
+  },
+  elsin_cresset:{
+    group:'register',catalog:'register',register:'pelt_court',name:'Elsin Cresset',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:2,focus:1},
+    move:[78,3.678,0,2.388,'When the coal lantern swings outward and the bear roars, cross under the three hooks.',{radius:0.718,engage:2.96,centers:[[0.073,2.96]]}],
+    recovery:1.659
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

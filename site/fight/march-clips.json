@@ -7017,6 +7017,17 @@
       "Yield": 83
     }
   },
+  "4ac1a808e0e87b0add9e9f8563a596dd3677a82b6086bcde83e2ecbb055dad37": {
+    "key": "register/balin_fluke",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "c5779cd7c7d529b888a1381a44d931d9ca5d597fca9c75f95da94412f3097920": {
     "key": "register/bardel_pith",
     "frames": {
@@ -7248,6 +7259,17 @@
       "Yield": 76
     }
   },
+  "e7c114dd4ec755fd84d324480928c6633cc662f637bae26fb024772780008914": {
+    "key": "register/cormac_muirfin",
+    "frames": {
+      "Idle": 135,
+      "Move": 61,
+      "Attack": 102,
+      "Hit": 31,
+      "Victory": 127,
+      "Yield": 96
+    }
+  },
   "7a735da8d0bf7cbd7606737b450078e7d38235e3e950014ed06e3473b3bfe839": {
     "key": "register/cyr_malvek",
     "frames": {
@@ -7279,6 +7301,17 @@
       "Hit": 28,
       "Victory": 112,
       "Yield": 96
+    }
+  },
+  "2b5c921d847e9a6b28a25195e70f48412a925bea91df9126ac004695a8f92cd3": {
+    "key": "register/dessa_cawl",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "d22f51f8aa9c3afdea0be4f9cf8058756d69ec429b847e0e0ec14ae6a22d9d46": {
@@ -7400,6 +7433,17 @@
       "Hit": 33,
       "Victory": 172,
       "Yield": 92
+    }
+  },
+  "9ed05a27355039766eb52597e4bf46d54d0b381359b058a00b4124bb53e6f37d": {
+    "key": "register/elsin_cresset",
+    "frames": {
+      "Idle": 191,
+      "Move": 65,
+      "Attack": 137,
+      "Hit": 46,
+      "Victory": 246,
+      "Yield": 142
     }
   },
   "721f64d73c858883d0e0f5a4838f10c1272e03bee8c768acfcd3ed404e970aed": {
@@ -8348,6 +8392,17 @@
       "Yield": 91
     }
   },
+  "ba8559fcb7dfe48c17ec1bc437d68e748a081c62fa83bbcbc75e99ae2a130831": {
+    "key": "register/nim_tremain",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "d0c6e389f8193975ad47e7815563300ff8da61b65bc50b14f3e480748a95263b": {
     "key": "register/noll_ducket",
     "frames": {
@@ -8753,6 +8808,17 @@
       "Hit": 26,
       "Victory": 79,
       "Yield": 68
+    }
+  },
+  "a4b3e9a6f756446544aebd963af193f19e48e8161067971d004a5232b2ade469": {
+    "key": "register/ruth_sandlace",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "f96be2629740ecb65e7f289b754bb73146086a83bdc3eb506c6b86fcc5b7fbe0": {

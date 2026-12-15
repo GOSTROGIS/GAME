@@ -2194,3 +2194,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#o
 * [Lys Buckle](../../../docs/animation/lys-buckle.gif) · `lysbuckle.py` · Contact falls on frame 50 at 24 fps.
 * [Cale Pinner](../../../docs/animation/cale-pinner.gif) · `calepinner.py` · Contact falls on frame 48 at 24 fps.
 * [Enid Cosh](../../../docs/animation/enid-cosh.gif) · `enidcosh.py` · Contact falls on frame 52 at 24 fps.
+
+### The third hand
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-third-hand). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Nim Tremain](../../../docs/animation/nim-tremain.gif) · `nimtremain.py` · Contacts fall on frames 52 and 64 at 24 fps.
+* [Ruth Sandlace](../../../docs/animation/ruth-sandlace.gif) · `ruthsandlace.py` · Contact falls on frame 49 at 24 fps.
+* [Cormac Muirfin](../../../docs/animation/cormac-muirfin.gif) · `cormacmuirfin.py` · Contact falls on frame 56 at 24 fps.
+* [Dessa Cawl](../../../docs/animation/dessa-cawl.gif) · `dessacawl.py` · Contact falls on frame 50 at 24 fps.
+* [Balin Fluke](../../../docs/animation/balin-fluke.gif) · `balinfluke.py` · Contact falls on frame 48 at 24 fps.
+* [Elsin Cresset](../../../docs/animation/elsin-cresset.gif) · `elsincresset.py` · Contact falls on frame 78 at 24 fps.
