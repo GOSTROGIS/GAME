@@ -1,0 +1,20 @@
+{
+  "sha256": "bc2ddcdf0318f988c32c97243817fa463a2ea6da5fe0d3c4c9274ea6e7b68d3c",
+  "joint": "Glass",
+  "bones": 27,
+  "meshes": 22,
+  "animationClips": 6,
+  "sampledVertices": 68514,
+  "movedVertices": 2708,
+  "peakTravelInModelDiagonals": 0.013511402272935966,
+  "changedPixels": 260,
+  "modelPixels": 6782,
+  "stats": {
+    "Attack": 5987,
+    "Hit": 5607,
+    "Idle": 4337,
+    "Move": 5414,
+    "Victory": 4618,
+    "Yield": 5529
+  }
+}

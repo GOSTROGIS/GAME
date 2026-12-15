@@ -1,0 +1,20 @@
+{
+  "sha256": "cf07117071f801a174cedaaf2c23a1d29748be4e36e8fe796ce6daf4895ff8fb",
+  "joint": "Gown",
+  "bones": 26,
+  "meshes": 23,
+  "animationClips": 6,
+  "sampledVertices": 54700,
+  "movedVertices": 2201,
+  "peakTravelInModelDiagonals": 0.04140779664548224,
+  "changedPixels": 1599,
+  "modelPixels": 7769,
+  "stats": {
+    "Attack": 8177,
+    "Hit": 8134,
+    "Idle": 5576,
+    "Move": 8765,
+    "Victory": 6447,
+    "Yield": 7766
+  }
+}

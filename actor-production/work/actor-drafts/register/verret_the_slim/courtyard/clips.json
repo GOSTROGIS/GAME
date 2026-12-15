@@ -1,0 +1,20 @@
+{
+  "sha256": "1545b4b7f675e0315893b1cb87f6e7fd8a09d5bd3796a791ee9275d0f9bac84d",
+  "joint": "Belfry",
+  "bones": 34,
+  "meshes": 20,
+  "animationClips": 6,
+  "sampledVertices": 76478,
+  "movedVertices": 11718,
+  "peakTravelInModelDiagonals": 0.06910199554500052,
+  "changedPixels": 1878,
+  "modelPixels": 7997,
+  "stats": {
+    "Attack": 8038,
+    "Hit": 7253,
+    "Idle": 6004,
+    "Move": 7431,
+    "Victory": 6394,
+    "Yield": 7512
+  }
+}
