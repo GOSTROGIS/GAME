@@ -1,0 +1,20 @@
+{
+  "sha256": "599e2c39246beb18bbd276553d716f3a8243a9ab6ea0939ffbc272902d5e650c",
+  "joint": "Siphon",
+  "bones": 24,
+  "meshes": 27,
+  "animationClips": 6,
+  "sampledVertices": 61210,
+  "movedVertices": 2441,
+  "peakTravelInModelDiagonals": 0.037282409069582655,
+  "changedPixels": 447,
+  "modelPixels": 7591,
+  "stats": {
+    "Attack": 7566,
+    "Hit": 8074,
+    "Idle": 5799,
+    "Move": 8471,
+    "Victory": 6490,
+    "Yield": 7845
+  }
+}
