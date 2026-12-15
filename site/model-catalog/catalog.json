@@ -1,5 +1,5 @@
 {
-  "revision": "e0bb99354dcb6656c468c177767b55ff60ce9c80",
+  "revision": "0e3d58af000bfeba0bd20d48a0d8f041714c00fe",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -9547,6 +9547,72 @@
       "studio": {
         "commit": "e0bb99354dcb6656c468c177767b55ff60ce9c80",
         "timestamp": 1797343845
+      }
+    },
+    "register/skalt_bolt": {
+      "model": "work/actor-drafts/register/skalt_bolt/courtyard/model.glb",
+      "sha256": "4345ba9aa7cf73a59dca9ece970340db1c58348fce42e6d408b4bd508bddf304",
+      "bytes": 15453324,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0e3d58af000bfeba0bd20d48a0d8f041714c00fe",
+        "timestamp": 1797354791
+      }
+    },
+    "register/coryn_flint": {
+      "model": "work/actor-drafts/register/coryn_flint/courtyard/model.glb",
+      "sha256": "625d0fde769f848fbd79389e5714a590b87e88942fbfab77a72b03a1a45dd8d0",
+      "bytes": 9945768,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0e3d58af000bfeba0bd20d48a0d8f041714c00fe",
+        "timestamp": 1797354791
+      }
+    },
+    "register/gailen_fitz": {
+      "model": "work/actor-drafts/register/gailen_fitz/courtyard/model.glb",
+      "sha256": "348866d2b67ef45f83ed92b9a2f5f59df1d828e7a2905309415acc68ff665ae5",
+      "bytes": 8277756,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0e3d58af000bfeba0bd20d48a0d8f041714c00fe",
+        "timestamp": 1797354791
+      }
+    },
+    "register/ross_farthing": {
+      "model": "work/actor-drafts/register/ross_farthing/courtyard/model.glb",
+      "sha256": "599e2c39246beb18bbd276553d716f3a8243a9ab6ea0939ffbc272902d5e650c",
+      "bytes": 7694524,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0e3d58af000bfeba0bd20d48a0d8f041714c00fe",
+        "timestamp": 1797354791
+      }
+    },
+    "register/marn_bodkin": {
+      "model": "work/actor-drafts/register/marn_bodkin/courtyard/model.glb",
+      "sha256": "4bc5bdd9c4a5596a893f8f01f67c7e5aa5082039ec92e37175843f29782fb4c6",
+      "bytes": 7739708,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0e3d58af000bfeba0bd20d48a0d8f041714c00fe",
+        "timestamp": 1797354791
+      }
+    },
+    "register/ilva_garth": {
+      "model": "work/actor-drafts/register/ilva_garth/courtyard/model.glb",
+      "sha256": "514e620b5b3274e675835063d8b60b5f0063a7193c3cf9dce4be030cbd4c9b17",
+      "bytes": 8589268,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "0e3d58af000bfeba0bd20d48a0d8f041714c00fe",
+        "timestamp": 1797354791
       }
     }
   }

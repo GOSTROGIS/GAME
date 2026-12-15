@@ -2216,3 +2216,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Trema Vail](../../../docs/animation/trema-vail.gif) · `tremavail.py` · Contact falls on frame 50 at 24 fps.
 * [Jackel Vint](../../../docs/animation/jackel-vint.gif) · `jackelvint.py` · Contact falls on frame 48 at 24 fps.
 * [Junie Hasp](../../../docs/animation/junie-hasp.gif) · `juniehasp.py` · Contact falls on frame 58 at 24 fps.
+
+### The ninth wagon
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-ninth-wagon). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Skalt Bolt](../../../docs/animation/skalt-bolt.gif) · `skaltbolt.py` · Contact falls on frame 53 at 24 fps.
+* [Coryn Flint](../../../docs/animation/coryn-flint.gif) · `corynflint.py` · Contact falls on frame 49 at 24 fps.
+* [Gailen Fitz](../../../docs/animation/gailen-fitz.gif) · `gailenfitz.py` · Contact falls on frame 54 at 24 fps.
+* [Ross Farthing](../../../docs/animation/ross-farthing.gif) · `rossfarthing.py` · Contact falls on frame 50 at 24 fps.
+* [Marn Bodkin](../../../docs/animation/marn-bodkin.gif) · `marnbodkin.py` · Contact falls on frame 48 at 24 fps.
+* [Ilva Garth](../../../docs/animation/ilva-garth.gif) · `ilvagarth.py` · Contact falls on frame 66 at 24 fps.

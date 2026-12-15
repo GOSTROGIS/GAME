@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['skalt_bolt', {
+    house: 'tide_mothers',
+    alt: "A sealskin shelters Skalt and a tower of bunks. Two birth cords trail from the shell at his chest.",
+  }],
+  ['coryn_flint', {
+    house: 'brine_caravan',
+    alt: "Coryn Flint pours a copper ewer into a cracked blue cup beneath her dripping blanket. A path of other cups recedes across the salt flats.",
+  }],
+  ['gailen_fitz', {
+    house: 'glass_witnesses',
+    alt: "Gailen raises a shackled hand against the light from the east pane. A square of bare glass rests over his striped tunic.",
+  }],
+  ['ross_farthing', {
+    house: 'fen_post',
+    alt: "A bald seller in a yellow ruff carries a long glass siphon and a flask with a cottage reflected in its glowing oil.",
+  }],
+  ['marn_bodkin', {
+    house: 'penny_mourners',
+    alt: "A man in a neat plum coat argues through blue lips with a penny raised and a stool under his arm.",
+  }],
+  ['ilva_garth', {
+    house: 'bitter_guard',
+    alt: "Ilva watches the salt caravan with a hooked pole in one hand and a bronze wheel with one blood-red spoke in the other.",
+  }],
   ['burt_flet', {
     house: 'the_afterward',
     alt: "Burt holds two china bowls and a lion knocker. A row of knuckles shadows his eyes above a drooping moustache.",

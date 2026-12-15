@@ -9014,5 +9014,89 @@
       "combat": "3904db1cd5d7379b332fa1a989b035273698fa2f4714a27cf32d8cbe86fa6384"
     },
     "sheetSha256": "260d038c491453c8cafccedb9f65a4aca8e7409a5db25caad622ceaa20668690"
+  },
+  "register/skalt_bolt": {
+    "sha256": "4345ba9aa7cf73a59dca9ece970340db1c58348fce42e6d408b4bd508bddf304",
+    "portrait": "site/factions/tide_mothers/skalt_bolt.png",
+    "portraitSha256": "cb90cbb05625f8fddc5d6bd58603a95af47c261e157c3ec6409a120570b4b6b0",
+    "silhouette": "A narrow carpenter under an immense dark pelt. Twin knotted cords hang from a pearl shell opposite his hand plane.",
+    "rear": "Seven bunks ride the carpenter’s harness. The top sheet lifts between the shoulders of the seal cape.",
+    "views": {
+      "study": "655aa21bed190e70b5fe82b47155a639fb0d4ce50e8c522cf17ee2b9583d94fb",
+      "side": "e8328b38782c43b0c19e1d151be2e383f9ecfde0a74f4a41c49330c1a532d219",
+      "rear": "d5edd35a9fc733053bdb725b60b91ef1f4165beac959b05e06185192e5979456",
+      "combat": "0f51b136e29c3de9ae745ea82bb27f6122b3ae408f3ad849dc78f50609f701d0"
+    },
+    "sheetSha256": "44632a31a88ee0dcbb53e9abdd1407d6adb2e847601e9c65c2caafb8722ac309"
+  },
+  "register/coryn_flint": {
+    "sha256": "625d0fde769f848fbd79389e5714a590b87e88942fbfab77a72b03a1a45dd8d0",
+    "portrait": "site/factions/brine_caravan/coryn_flint.png",
+    "portraitSha256": "a01f9eede7a5c8910a83708ba7348d4fcc7655d0c042a6d07a3ac6eeb21422f8",
+    "silhouette": "Round shoulders under a soaked striped blanket. White salt traces run from milky eyes past her gold nose ring. One hand holds an outsized hammered ewer while the other cups a cracked blue bowl.",
+    "rear": "Droplets fall from knotted fringes onto three layers of indigo wrap skirt. Hide canteens rock above patched boots.",
+    "views": {
+      "study": "37d2740df668e592a4fa60ec6465ffa43020f2ad7f5ea582c706028ec4cde80a",
+      "side": "308c20508dcba7dd212a9d80a625089ecbc6ece1baa4f8357383260bf2ae1592",
+      "rear": "16227514ab0c799575c67e53eee952d5bb382f380d2ebb5a1d31837a69281dea",
+      "combat": "09725809fde7354d1c7ba5825902d86c4a0f8431d118debdd6abcdf4ec42e8fd"
+    },
+    "sheetSha256": "203c6facdc19f2d01eca5cbe018f42ce5cf92f22316abfdb744b09c1a6e00c30"
+  },
+  "register/gailen_fitz": {
+    "sha256": "348866d2b67ef45f83ed92b9a2f5f59df1d828e7a2905309415acc68ff665ae5",
+    "portrait": "site/factions/glass_witnesses/gailen_fitz.png",
+    "portraitSha256": "b604c4f3a621b2ccbfaf57512d02fe0f2026b56f8106e587f26e91231b7f2d8d",
+    "silhouette": "A chipped glass square frames the prison stripes beneath Gailen’s collarbones. A palm raised to block the sunset pulls a broken chain aloft.",
+    "rear": "Wind draws the silver hair over his weathered black coat, its saffron lining in tatters.",
+    "views": {
+      "study": "d567cecb6fddb2c764a5d8a56cb206416b742562fd85d3adaf29a7504e4af911",
+      "side": "3a2db67fea59929d5b3da3f617d49b27bcc8cbae03726b24a2e19012f84c289e",
+      "rear": "84e0f6b1b5d4e7797ab5446abfecf411a0618e5a8123fb204351a1dcf252808a",
+      "combat": "4e2b8939e70f877d70ffba3c7b71b3cd70071bae1e0ed8cec6c6fbda6740074a"
+    },
+    "sheetSha256": "03a977927ea667e8573a134b7806e6d312f832559c4b8192cdff4d77f07a0e73"
+  },
+  "register/ross_farthing": {
+    "sha256": "599e2c39246beb18bbd276553d716f3a8243a9ab6ea0939ffbc272902d5e650c",
+    "portrait": "site/factions/fen_post/ross_farthing.png",
+    "portraitSha256": "b246f21674787009ce9ae2ba9d82f9a8d216b2f73abd5ed12d27028494971795",
+    "silhouette": "A lamplit home in the hospice flask. Black oil climbs the opposite glass tube on the upswing.",
+    "rear": "A pleated ruff stands clear of the bald scalp. A leather belt divides the burnished backplate from the flared green and gold brocade.",
+    "views": {
+      "study": "a73c2c3d582247bfc17814a166d303bb839600b0d8ab3de931f0d739bfc8d30d",
+      "side": "00fc7c8a96f73f643aa1ee8fd561d9dc1ff6205bb1703a86f61596a405309225",
+      "rear": "63f9ebcc9eb8d0a96b7fcfe5fa0c464674a0c069acff139f3f1c6b16addf33e8",
+      "combat": "996bde1f511e44713529ba60e362fd795fdabaed231ba67bc60e8cb2c416f354"
+    },
+    "sheetSha256": "80291efc001e71fbfe0be810b20157583e3cbae433ca1bb78c87ee6752eee725"
+  },
+  "register/marn_bodkin": {
+    "sha256": "4bc5bdd9c4a5596a893f8f01f67c7e5aa5082039ec92e37175843f29782fb4c6",
+    "portrait": "site/factions/penny_mourners/marn_bodkin.png",
+    "portraitSha256": "c0d94f5e9f5d471a9c0ec92be92f8d55666edf626fa7671621e52858edfddc60",
+    "silhouette": "Marn shouts through blue lips. He pinches a penny between his fingers and grips one leg of a stool under the other arm.",
+    "rear": "The pale piping and lace at his waist are spotless against a plum Sunday coat. Straw-coloured hair sweeps out over both ears.",
+    "views": {
+      "study": "32444a4ae2191e41c49da1a9b401c079ae85432566feb5c89f82de6326a8880d",
+      "side": "85df1b78ca4b519dec09fe8e387d5d8eaafe5035f1673100766a3648c41dcdc1",
+      "rear": "de843f7a6bed24f259a993e9ec8f1057dbe0d32094dc5686ba599e73ff163268",
+      "combat": "707c982a81d1100158d8382a3fc1184e044e3365e225f431e99122925b962fff"
+    },
+    "sheetSha256": "bcaa12d518d33538b4cadd4ada6dcb53e085efb05cfae0fcea09e73641569e5e"
+  },
+  "register/ilva_garth": {
+    "sha256": "514e620b5b3274e675835063d8b60b5f0063a7193c3cf9dce4be030cbd4c9b17",
+    "portrait": "site/factions/bitter_guard/ilva_garth.png",
+    "portraitSha256": "685ffedf0682dced718c72ce1c7c44097105d5a0370d7f63c4fb8cc3a6175ce4",
+    "silhouette": "The hook echoes the rim of the small wheel. A fresh crimson stain turns with one spoke while nine carnelian beads swing from the belt. The lifted visor collar frames clipped silver curls.",
+    "rear": "Quilted skirts part behind weathered boots. Flecks of gold pick out the frayed edge of the guard’s split green cloak.",
+    "views": {
+      "study": "68dcd9173f0836fe46eced5572dbd39343256d0e382231a8800b1d37334b3846",
+      "side": "f8f038a422b90146e67fde55061688439e4db3e26c36b55dbc290f69cd807489",
+      "rear": "e79f381313cc0effa797261156f0b606dd747574f84f2e80a061f9473779953b",
+      "combat": "5e782e6fa0283de72455589d1835491b486f343f1a45e34f468c5da6f5c06305"
+    },
+    "sheetSha256": "24bb0012501169520c96b7f5415e87bed50a9bd8a90ae999d9444a4c19855c60"
   }
 }

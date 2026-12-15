@@ -406,6 +406,18 @@ test('six fighters in the number in the spoon train distinct builds at equal cos
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in the ninth wagon train distinct builds at equal cost',()=>{
+  const witnesses={"skalt_bolt": "tide_mothers", "coryn_flint": "brine_caravan", "gailen_fitz": "glass_witnesses", "ross_farthing": "fen_post", "marn_bodkin": "penny_mourners", "ilva_garth": "bitter_guard"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

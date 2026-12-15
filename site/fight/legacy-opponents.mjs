@@ -1681,6 +1681,42 @@ export const legacyProfiles={
     move:[58,2.767,0,2.161,'Junie draws the pot to her hip. Step sideways as the white branch levels.',.512],
     recovery:1.347
   },
+  skalt_bolt:{
+    group:'register',catalog:'register',register:'tide_mothers',name:'Skalt Bolt',region:'Veil Coast',
+    opponentTraining:{vigor:2,endurance:2,strength:3,dexterity:1,resolve:2},
+    move:[53,2.725,0,2.287,'When the seventh bunk rises, cross the aisle before the white sheet drops.',.667],
+    recovery:1.41
+  },
+  coryn_flint:{
+    group:'register',catalog:'register',register:'brine_caravan',name:'Coryn Flint',region:'Salt Waste',
+    opponentTraining:{vigor:1,endurance:3,strength:1,dexterity:2,resolve:1,focus:2},
+    move:[49,2.224,0,2.032,'She lifts the heavy ewer clear of the cup. Sidestep as the spout sweeps down.',.58],
+    recovery:1.23
+  },
+  gailen_fitz:{
+    group:'register',catalog:'register',register:'glass_witnesses',name:'Gailen Fitz',region:'Mirror-Salt Waste',
+    opponentTraining:{vigor:2,endurance:1,dexterity:2,resolve:3,focus:2},
+    move:[54,2.717,0,2.12,'Leave the fracture when his open hand turns away.',{radius:0.601,engage:2.116}],
+    recovery:1.316
+  },
+  ross_farthing:{
+    group:'register',catalog:'register',register:'fen_post',name:'Ross Farthing',region:'Warden Reed',
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:4,focus:2},
+    move:[50,1.530,0,2.084,'Black oil climbs the glass before Ross swings the crook.',.411],
+    recovery:1.23
+  },
+  marn_bodkin:{
+    group:'register',catalog:'register',register:'penny_mourners',name:'Marn Bodkin',region:'Cairnmarket',
+    opponentTraining:{vigor:2,endurance:1,strength:1,dexterity:1,resolve:2,focus:3},
+    move:[48,2.161,0,2.025,'Marn holds up the penny from his wake. Duck aside when he turns the face away.',.41],
+    recovery:1.17
+  },
+  ilva_garth:{
+    group:'register',catalog:'register',register:'bitter_guard',name:'Ilva Garth',region:'Salt Watch',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:2,resolve:1},
+    move:[66,3.284,0,2.129,'Watch the bloody spoke turn past the rim of her collar. Cross beside the gauge before the hook falls.',{radius:0.571,engage:2.713,centers:[[0.193,2.713]]}],
+    recovery:1.296
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

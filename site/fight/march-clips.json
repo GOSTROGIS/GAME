@@ -7281,6 +7281,17 @@
       "Yield": 96
     }
   },
+  "625d0fde769f848fbd79389e5714a590b87e88942fbfab77a72b03a1a45dd8d0": {
+    "key": "register/coryn_flint",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "7a735da8d0bf7cbd7606737b450078e7d38235e3e950014ed06e3473b3bfe839": {
     "key": "register/cyr_malvek",
     "frames": {
@@ -7565,6 +7576,17 @@
       "Hit": 22,
       "Victory": 96,
       "Yield": 74
+    }
+  },
+  "348866d2b67ef45f83ed92b9a2f5f59df1d828e7a2905309415acc68ff665ae5": {
+    "key": "register/gailen_fitz",
+    "frames": {
+      "Idle": 131,
+      "Move": 63,
+      "Attack": 104,
+      "Hit": 29,
+      "Victory": 127,
+      "Yield": 94
     }
   },
   "8c8a2aec5087503f33b95555b48f8c4c0826e60f0cdf021f856a8bae3b84a656": {
@@ -7873,6 +7895,17 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "514e620b5b3274e675835063d8b60b5f0063a7193c3cf9dce4be030cbd4c9b17": {
+    "key": "register/ilva_garth",
+    "frames": {
+      "Idle": 176,
+      "Move": 57,
+      "Attack": 116,
+      "Hit": 33,
+      "Victory": 204,
+      "Yield": 115
     }
   },
   "0f67d37cc98bd30c75fe75662b71ca5545c9ba13c7611953b1314802fe967a39": {
@@ -8258,6 +8291,17 @@
       "Hit": 26,
       "Victory": 101,
       "Yield": 79
+    }
+  },
+  "4bc5bdd9c4a5596a893f8f01f67c7e5aa5082039ec92e37175843f29782fb4c6": {
+    "key": "register/marn_bodkin",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
     }
   },
   "273d9fb18abf5e8ddd25d920c4dfefdd139fefc55ea73c2e5b59de1e1a93af26": {
@@ -8832,6 +8876,17 @@
       "Yield": 91
     }
   },
+  "599e2c39246beb18bbd276553d716f3a8243a9ab6ea0939ffbc272902d5e650c": {
+    "key": "register/ross_farthing",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "0ef881a9b58c036cfdd508b42a015e09e0eb63091eee1cafdca0f4a222229351": {
     "key": "register/rowan_glass",
     "frames": {
@@ -8995,6 +9050,17 @@
       "Hit": 28,
       "Victory": 114,
       "Yield": 91
+    }
+  },
+  "4345ba9aa7cf73a59dca9ece970340db1c58348fce42e6d408b4bd508bddf304": {
+    "key": "register/skalt_bolt",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "f8dc38731dd79bd312c2363c7b583fb8e1057854deeeedb7175ae37311ba3dc3": {

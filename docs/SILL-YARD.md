@@ -4818,6 +4818,56 @@ Junie tied a thread to each of the six shoots and led them up the cistern wall. 
 
 Junie draws the pot to her hip. Step sideways as the white branch levels. Contact falls on frame 58 at 24 fps.
 
+## The ninth wagon
+
+### Skalt Bolt
+
+[Strike](animation/skalt-bolt.gif) · [Four views](../site/model-catalog/views/register-skalt_bolt.webp) · [Face study](skalt-bolt-face.jpg)
+
+Skalt measured the seventh bunk with the length of his wife’s old coat. At the foot he left room for the dog that still waited outside her door.
+
+When the seventh bunk rises, cross the aisle before the white sheet drops. Contact falls on frame 53 at 24 fps.
+
+### Coryn Flint
+
+[Strike](animation/coryn-flint.gif) · [Four views](../site/model-catalog/views/register-coryn_flint.webp) · [Face study](coryn-flint-face.jpg)
+
+Coryn followed the cups back to the spring at noon. Somebody had drunk from each one and put it back upside down to keep the sand out.
+
+She lifts the heavy ewer clear of the cup. Sidestep as the spout sweeps down. Contact falls on frame 49 at 24 fps.
+
+### Gailen Fitz
+
+[Strike](animation/gailen-fitz.gif) · [Four views](../site/model-catalog/views/register-gailen_fitz.webp) · [Face study](gailen-fitz-face.jpg)
+
+Gailen took the square of glass from his neck and handed it to the clerk. He kept his eyes shut until he heard the drawer slide home.
+
+Leave the fracture when his open hand turns away. Contact falls on frame 54 at 24 fps.
+
+### Ross Farthing
+
+[Strike](animation/ross-farthing.gif) · [Four views](../site/model-catalog/views/register-ross_farthing.webp) · [Face study](ross-farthing-face.jpg)
+
+Ross marked the oil cans with the names of the streets where he bought them. By winter the hospice could put two old neighbours side by side in the same dream.
+
+Black oil climbs the glass before Ross swings the crook. Contact falls on frame 50 at 24 fps.
+
+### Marn Bodkin
+
+[Strike](animation/marn-bodkin.gif) · [Four views](../site/model-catalog/views/register-marn_bodkin.webp) · [Face study](marn-bodkin-face.jpg)
+
+Marn wore his Sunday coat to ask for the money back. The clerk pointed to the empty stool beside the fire and offered to start the wake again.
+
+Marn holds up the penny from his wake. Duck aside when he turns the face away. Contact falls on frame 48 at 24 fps.
+
+### Ilva Garth
+
+[Strike](animation/ilva-garth.gif) · [Four views](../site/model-catalog/views/register-ilva_garth.webp) · [Face study](ilva-garth-face.jpg)
+
+Ilva tied a grey thread to the stained spoke of the first wagon. By the ninth she had enough thread wound round the hub to mend a coat.
+
+Watch the bloody spoke turn past the rim of her collar. Cross beside the gauge before the hook falls. Contact falls on frame 66 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.
