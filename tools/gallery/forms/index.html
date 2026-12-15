@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The forms — The Hollow March</title>
+<link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="forms.css">
+<script type="module" src="forms.js"></script>
+</head><body>
+<header class="top"><div class="shell"><a class="brand" href="../">THE HOLLOW MARCH</a></div></header>
+<main class="shell">
+<section class="filters"><h1>The forms</h1>
+<input id="find" type="search" placeholder="Name or faction" aria-label="Name or faction">
+<select aria-label="Roster" id="roster"><option value="">All forms</option><option value="origins">Origins</option><option value="cast">Cast</option><option value="bestiary">Bestiary</option><option value="register">Faction registers</option></select></section>
+<p hidden role="status" id="empty">No matching forms.</p>
+<div id="forms"><!-- forms --></div></main>
+<dialog id="model-dialog" aria-labelledby="title">
+<header><h2 id="title"></h2><button data-close>Close</button></header>
+<div class="study"><img alt=""><div class="model-stage"></div></div>
+<p role="status"></p>
+<div class="model-controls"><button data-camera="left">Rotate left</button><button data-camera="right">Rotate right</button><button data-camera="reset">Reset view</button><a data-yard-link>Fight in Sill Yard</a><a data-download>Download GLB</a></div>
+</dialog>
+</body></html>

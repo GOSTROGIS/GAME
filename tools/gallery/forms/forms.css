@@ -1,0 +1,31 @@
+.filters, #forms footer {display:flex;align-items:center;gap:1rem}
+.filters {padding:2.5rem 0 1.6rem;flex-wrap:wrap}
+.filters h1 {margin:0 auto 0 0;font-size:clamp(2rem,4vw,3.4rem)}
+.filters :is(input,select) {width:auto;min-width:0;color:var(--ink);background:var(--panel);font:inherit;border:1px solid var(--line);border-radius:4px;padding:.65rem .8rem}
+#forms {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:1.6rem;padding-bottom:4rem}
+#forms article {background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;content-visibility:auto;contain-intrinsic-size:auto 430px}
+.pair,.study {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:#574c3980}
+.pair :is(button,a) {display:grid;grid-template-rows:1fr auto;align-items:center;min-width:0;cursor:pointer;background:#13181b;color:var(--gold);text-decoration:none;font:inherit;border:none;padding:0}
+.pair img {width:100%;aspect-ratio:2/3;object-fit:contain;display:block}
+.pair span {background:#202526;text-align:center;font-size:.84rem;padding:.5rem}
+.pair :is(button,a):is(:hover,:focus-visible) span {background:#39352c;color:#ffe3a8}
+.pair :focus-visible {outline:2px solid var(--gold);outline-offset:-2px}
+#forms footer {text-align:left;margin:0;padding:1rem;flex-wrap:wrap;border:none}
+#forms footer div {margin-right:auto;flex:1 1 50%}
+#forms footer a {white-space:nowrap;font-size:.88rem;color:var(--gold)}
+#forms h2 {font-size:1.25rem;line-height:1.25;margin:.3rem 0;color:var(--ink)}
+#forms small {color:var(--muted)}
+#model-dialog {width:min(1100px,96vw)}
+.study {grid-template-columns:minmax(0,2fr) minmax(0,3fr);background:#111619}
+.study img {width:100%;height:100%;min-height:0;object-fit:contain;grid-row:1;contain:size}
+.study .model-stage {grid-column:2}
+.study :is(.model-playback,.model-variants) {grid-column:1/-1;background:#171b1d;z-index:1}
+@media(max-width:680px){
+  .filters {gap:.6rem;padding:1.5rem 0}
+  .filters h1 {width:100%}
+  .filters input {flex:1;width:40%}
+  #forms footer {gap:.6rem;padding:.8rem}
+  #model-dialog {padding:.6rem}
+  #model-dialog .study .model-stage {height:34dvh}
+  #model-dialog .model-controls {gap:.45rem;font-size:.8rem}
+}
