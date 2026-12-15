@@ -123,7 +123,7 @@ for (const name of ['NON-MARCH-CAST-AUDIT', 'BEAST-AUDIT-A', 'BEAST-AUDIT-B']) {
     findings.set(key, {
       grade,
       status,
-      source: 'https://github.com/GOSTROGIS/GAME/blob/main/docs/' + name + '.md#L' + (index + 1),
+      source: 'https://github.com/GOSTROGIS/HOLLOW-MARCH/blob/main/docs/' + name + '.md#L' + (index + 1),
     });
   }
 }
