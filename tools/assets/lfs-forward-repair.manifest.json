@@ -1,19 +1,20 @@
 {
   "schema": "LfsForwardRepairManifestV1",
-  "auditedOn": "2026-12-13",
+  "auditedOn": "2026-12-15",
   "scope": "current tracked historical LFS pointer claims and verified repair state",
   "summary": {
-    "pointerClaims": 221,
-    "exactPayloadsRecovered": 221,
+    "pointerClaims": 223,
+    "exactPayloadsRecovered": 223,
     "unresolved": 0,
-    "expectedBytes": 219625327,
+    "expectedBytes": 229887259,
     "byClass": {
       "bridge_runtime": 96,
       "bridge_seed": 24,
       "worldgen_source": 5,
       "fight_pilot": 2,
       "infirmary_cast": 3,
-      "fight_gear": 91
+      "fight_gear": 91,
+      "studio_submission": 2
     }
   },
   "sourceAudits": [
@@ -49,6 +50,12 @@
       "pointerClaimsChecked": 125,
       "exactMatches": 0,
       "evidence": "The preceding authenticated remote audit returned not-found responses for all current object claims."
+    },
+    {
+      "source": "Studio submission models fetched from the repository LFS store",
+      "pointerClaimsChecked": 2,
+      "exactMatches": 2,
+      "evidence": "The Cinder Snout and Bodil Knell GLBs matched both the byte counts and the SHA-256 digests of their tracked pointers."
     }
   ],
   "policy": {
@@ -1016,6 +1023,22 @@
       "assetClass": "bridge_seed",
       "status": "recovered_exact_payload",
       "forwardAction": "preserve the verified exact payload and require authenticated upload plus clean-clone checkout before release"
+    },
+    {
+      "path": "enemies/submissions/cinder_snout/model.glb",
+      "oidSha256": "a7bb33646af6c0eb95ee25f0a0137265f95da4455a272c37b30b7d8d65e2c192",
+      "bytes": 5346264,
+      "assetClass": "studio_submission",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the submitted studio model against its published Git LFS payload in acceptance."
+    },
+    {
+      "path": "mutants/submissions/bodil_knell/model.glb",
+      "oidSha256": "36186cad338b21ec27800f231b7d4e9ce81606891c6bd54783a4300d627be490",
+      "bytes": 4915668,
+      "assetClass": "studio_submission",
+      "status": "recovered_exact_payload",
+      "forwardAction": "Verify the submitted studio model against its published Git LFS payload in acceptance."
     },
     {
       "path": "site/fight/assets/alda-gear.glb",

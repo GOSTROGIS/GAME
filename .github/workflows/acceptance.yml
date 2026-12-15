@@ -33,7 +33,10 @@ jobs:
           git lfs fsck --pointers HEAD
           if ($LASTEXITCODE -ne 0) { throw "Git LFS pointer verification failed" }
 
-          git lfs pull --include="assets/3d/runtime/bridge/**,assets/3d/seeds/slipcurve/**,tools/worldgen/generated/source/**,site/fight/assets/*.glb" --exclude=""
+          $manifest = Get-Content -Raw -LiteralPath 'tools/assets/lfs-forward-repair.manifest.json' | ConvertFrom-Json
+          $historical = @($manifest.records | ForEach-Object { $_.path })
+          if ($historical.Count -eq 0) { throw "Empty LFS repair manifest" }
+          git lfs pull --include="$($historical -join ',')" --exclude=""
           if ($LASTEXITCODE -ne 0) { throw "Unable to fetch the repaired historical LFS payloads" }
 
           $acceptanceFixtures = @(
@@ -68,16 +71,10 @@ jobs:
 
           $lfsPaths = @(git lfs ls-files --name-only)
           if ($LASTEXITCODE -ne 0) { throw "Unable to enumerate Git LFS paths" }
-          $historical = @($lfsPaths | Where-Object {
-            $_ -like 'assets/3d/runtime/bridge/*' -or
-            $_ -like 'assets/3d/seeds/slipcurve/*' -or
-            $_ -like 'tools/worldgen/generated/source/*' -or
-            $_ -like 'site/fight/assets/*.glb'
-          })
           $changedLfs = @($changed | Where-Object { $lfsPaths -contains $_ })
-          $missingAcceptanceFixtures = @($acceptanceFixtures | Where-Object { $lfsPaths -notcontains $_ })
+          $missingAcceptanceFixtures = @($historical + $acceptanceFixtures | Where-Object { $lfsPaths -notcontains $_ })
           if ($missingAcceptanceFixtures.Count -ne 0) {
-            throw "Referenced or browser acceptance fixture is not tracked by Git LFS: $($missingAcceptanceFixtures -join ', ')"
+            throw "Required acceptance payload is not tracked by Git LFS: $($missingAcceptanceFixtures -join ', ')"
           }
           $required = @($historical + $acceptanceFixtures + $changedLfs | Sort-Object -Unique)
 
