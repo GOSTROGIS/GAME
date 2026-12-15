@@ -1,5 +1,5 @@
 {
-  "revision": "29214b072100162f665b858769497aab5b65594a",
+  "revision": "f888fbecf186d586be7799113dfda089f5bf78dd",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -9283,6 +9283,72 @@
       "studio": {
         "commit": "29214b072100162f665b858769497aab5b65594a",
         "timestamp": 1797242428
+      }
+    },
+    "register/alma_grieve": {
+      "model": "work/actor-drafts/register/alma_grieve/courtyard/model.glb",
+      "sha256": "4e131a0183126b08f121b94314827f3556afafe86b271f8cfd1389fc742edd02",
+      "bytes": 9349696,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f888fbecf186d586be7799113dfda089f5bf78dd",
+        "timestamp": 1797342524
+      }
+    },
+    "register/mateo_spelt": {
+      "model": "work/actor-drafts/register/mateo_spelt/courtyard/model.glb",
+      "sha256": "69cc84f61c9ffc937d6aa17e18956bef8e10b89e64c46bc63af74583ed441e9d",
+      "bytes": 10977028,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f888fbecf186d586be7799113dfda089f5bf78dd",
+        "timestamp": 1797342524
+      }
+    },
+    "register/rowan_glass": {
+      "model": "work/actor-drafts/register/rowan_glass/courtyard/model.glb",
+      "sha256": "0ef881a9b58c036cfdd508b42a015e09e0eb63091eee1cafdca0f4a222229351",
+      "bytes": 9306392,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f888fbecf186d586be7799113dfda089f5bf78dd",
+        "timestamp": 1797342524
+      }
+    },
+    "register/ansel_pry": {
+      "model": "work/actor-drafts/register/ansel_pry/courtyard/model.glb",
+      "sha256": "921a8d63452365e5b6eca9168be432e906c5b2c3aca722c8f3088f961a11fbc0",
+      "bytes": 6929360,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f888fbecf186d586be7799113dfda089f5bf78dd",
+        "timestamp": 1797342524
+      }
+    },
+    "register/lysanne_chip": {
+      "model": "work/actor-drafts/register/lysanne_chip/courtyard/model.glb",
+      "sha256": "020683b44eabb44499d088a00c792719d56b89858eca47d6ccc76a5c8603cc01",
+      "bytes": 11871212,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f888fbecf186d586be7799113dfda089f5bf78dd",
+        "timestamp": 1797342524
+      }
+    },
+    "register/harra_twelve": {
+      "model": "work/actor-drafts/register/harra_twelve/courtyard/model.glb",
+      "sha256": "55b89d75e07d73e060ab1e5e9a8d12249f2fedae2716efaf64bfa172c67207f8",
+      "bytes": 8373424,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "f888fbecf186d586be7799113dfda089f5bf78dd",
+        "timestamp": 1797342524
       }
     }
   }

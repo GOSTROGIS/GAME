@@ -8678,5 +8678,89 @@
       "combat": "296f519ea4851bb8dd0724fa8f9131c328a6095c722115bd4ed8830a864fdf4a"
     },
     "sheetSha256": "a8fa0d6b1153e7294fa39fd3237475a755f2d825eae5d9917123a5534962da86"
+  },
+  "register/alma_grieve": {
+    "sha256": "4e131a0183126b08f121b94314827f3556afafe86b271f8cfd1389fc742edd02",
+    "portrait": "site/factions/cinder_compact/alma_grieve.png",
+    "portraitSha256": "6cdf474b31be1bbc65e2c2b36e3097250c7d650b2134a2f2fd4aaca577a49ceb",
+    "silhouette": "A bent silver nose above twin dimples. The smith carries her lost home in one hand, a lit window and steps visible through the hinged door.",
+    "rear": "Two leather braces cross the washed blue shirt. A knot of midnight calico trails over the collar, and the skirt folds over reinforced shoes.",
+    "views": {
+      "study": "0e2f33f940ce84f7c49ab0b407661db0b35a2adfe9cac3ecd8fa54fdd207d0b7",
+      "side": "7147de8981b59819af8407e446ba6ec091eb10fd7b1c2ea0c77faaa3591f2fe9",
+      "rear": "b53a7028f9e2dc149503d45645f09aff92be7af6f64b6b55778a9963427274ae",
+      "combat": "67ea7aa9713ac5fd3dae4a82d417dcc511c6b40799edd9bf6a44ddcf4d368e2a"
+    },
+    "sheetSha256": "a76e279131d15a07bcb8bf66deaa7be79aaf6a3f1a5f90fc8b9be1aa6f8ba49c"
+  },
+  "register/mateo_spelt": {
+    "sha256": "69cc84f61c9ffc937d6aa17e18956bef8e10b89e64c46bc63af74583ed441e9d",
+    "portrait": "site/factions/exact_word/mateo_spelt.png",
+    "portraitSha256": "3347705bae5543aada5d5694936031239442ea646bc56fffe9a71c05f1020ba7",
+    "silhouette": "Three white plaits stained green at the tips, an iron-bound square mallet and a carved toad gargoyle shedding rain.",
+    "rear": "Gathered ochre hood above short slate sleeves and a dark habit. Chisels and a plumb weight hang from the mason’s belt.",
+    "views": {
+      "study": "6dd8982f2c929647463be391f379dd34313ba91af0dcff09c8dd40ec6ba550a6",
+      "side": "5ee35d08a6b336196c86046848eb79b6f2a67382101ee099e4b7607f4bc26d5f",
+      "rear": "48b1a962396d91ca9e80c70edb3b45e6c287be15f728c752cebe23b7b7e61a26",
+      "combat": "39fd06782acf2b9e03ab6f68863123e1e3adb6c37cf91c5f162b7d381becd92a"
+    },
+    "sheetSha256": "15a2b0f0528329a66f2d0dfb7d3c16b7e1194ead07f1e18dae0edaaf9f90f831"
+  },
+  "register/rowan_glass": {
+    "sha256": "0ef881a9b58c036cfdd508b42a015e09e0eb63091eee1cafdca0f4a222229351",
+    "portrait": "site/factions/unwritten_roads/rowan_glass.png",
+    "portraitSha256": "f1115cefcc6af5e192d3421d8b5f0ffd8f4077ce05b641b82ee8a9f1ae3cdde8",
+    "silhouette": "A forked hazel staff beside a hanging compass and its red and white needle. Two pupils share his left iris below a shock of silver hair.",
+    "rear": "A weather-beaten hood of deep teal over a split plum mantle. The long case hangs opposite a scroll.",
+    "views": {
+      "study": "4564f252fb271825307c91d08650a899efc6578014411d30a07e8c6b85dd1209",
+      "side": "82cfddf76b288b18c47523e2500391f7e6fb215c3c81aaea42f14f2713afff10",
+      "rear": "55645e84400753b6005a5d8af7c9c5bc733be077e56ac9b59e1ea824945c545d",
+      "combat": "8e11eb68f2e2c93cfce3fc6a9dc36447f70481c14e48421b7d0e1f80712af88b"
+    },
+    "sheetSha256": "e51da279b2e56f059c9fb2016be60840a8f845356f997a8bac4c72486176c71d"
+  },
+  "register/ansel_pry": {
+    "sha256": "921a8d63452365e5b6eca9168be432e906c5b2c3aca722c8f3088f961a11fbc0",
+    "portrait": "site/factions/grave_tithe/ansel_pry.png",
+    "portraitSha256": "6a728ff74bc337739588c90951a4b849f6b6d5f297f145d3eb0d1a6130e97f01",
+    "silhouette": "A red neck and kettle hat rise above the gleaner’s pole and seven dice. The ribboned slipper matching Lys Buckle’s and a black clog swing apart.",
+    "rear": "Rolled letters and sealed sheets rise from the open oak chest.",
+    "views": {
+      "study": "f80e483822d387cd6ec956aeb4c90dfd3f08c4dee40debf710bb9d04f1246ed3",
+      "side": "76cc2ed5e20493b9591a10ed6bc4f2c8c774c7f3767ce3ac9de6ed72df059138",
+      "rear": "7ad0d5aaac2483288151a857cc392d0d531a02103b5f53a9038a53c34a977c86",
+      "combat": "ec9360d8eedf24aea8797ddfc1194086071a42636c12d84e1ade6d6a4aa5431e"
+    },
+    "sheetSha256": "aa84c3136249e321035b2ce63bfbaa6262e5c486f8f9f2d343bf607e6f5c06d5"
+  },
+  "register/lysanne_chip": {
+    "sha256": "020683b44eabb44499d088a00c792719d56b89858eca47d6ccc76a5c8603cc01",
+    "portrait": "site/factions/lucent_synod/lysanne_chip.png",
+    "portraitSha256": "44d027ac731815769c04a9fcba91f026a883c9831c724ba66543d488823e6c76",
+    "silhouette": "A row of soot tallies sits above her eyes. Eleven beads shift on the abacus while brass rings turn about a bottled sun.",
+    "rear": "Her dark hair collects above the split mantle. A little sun swings on either side.",
+    "views": {
+      "study": "65aa214c70a07a80614760c320e335e556e3252c715b86f500c3ed4c0020d86c",
+      "side": "c86b27678b3017da0d8a887966065eed9b20aaa7e10354b3cbeba8124350c693",
+      "rear": "b4ca3614fe5bb788541ed95242828d68f3b342989e6ef82903740a0a6bd843e4",
+      "combat": "98ffb8a64d3a2f5f38b0de47abb328533dca21b39def152a68f1acc824f513a4"
+    },
+    "sheetSha256": "ea38dc63c2c9f8cca35870a969141f0dfb3ef4aec5aa961f4cd1f914eb93d5fe"
+  },
+  "register/harra_twelve": {
+    "sha256": "55b89d75e07d73e060ab1e5e9a8d12249f2fedae2716efaf64bfa172c67207f8",
+    "portrait": "site/factions/charnel_night/harra_twelve.png",
+    "portraitSha256": "34c44077901134e4c185b89291ca1c3479bca67787dfad253a5c6828a8424a52",
+    "silhouette": "Twelve knuckled fingers move along the old woman’s jaw. The dark wings flare behind her rack of tagged ivory hands. A tiny moth unfolds above the signing cane.",
+    "rear": "Bone stays and pearl spots pick out the folded wing membranes. A silver rope of hair runs over the high collar and a long plum robe breaks into six gathering pleats.",
+    "views": {
+      "study": "7546db860d84fe627b977717823689f342d9447c087e8d200c7a747b1d4cfa9f",
+      "side": "2fdfb3cf6d697d98032b91f01bd853f0eaccda07827a7e12c8eaffefdc2d6bd4",
+      "rear": "52808a4118eea3f8e24d69d783f75ec8671d5ee288adf7685400922e0cdd8404",
+      "combat": "ce1d418e829ab02bd5534bd8f63c11c32ce12464134514976cc3804c33aa8e19"
+    },
+    "sheetSha256": "07cac4dd771baeb9562c361920ac1b0c2c62b5c39eed0456754418781a904ce3"
   }
 }

@@ -4618,6 +4618,56 @@ Osa marked each bend of the river in chalk along the sill. By morning the old le
 
 The leech rears up first. Slip toward the jars when the rushes swing over her head. Contact falls on frame 72 at 24 fps.
 
+## The garden beyond the seal
+
+### Alma Grieve
+
+[Strike](animation/alma-grieve.gif) · [Four views](../site/model-catalog/views/register-alma_grieve.webp) · [Face study](alma-grieve-face.jpg)
+
+Alma fitted the hinges on the wrong side of the new door. She remembered the way her husband used to push it open with his elbow when his hands were full.
+
+When the little door shuts, move sideways. Keep moving until all six hinges land. Contacts fall on frames 52 and 55 at 24 fps.
+
+### Mateo Spelt
+
+[Strike](animation/mateo-spelt.gif) · [Four views](../site/model-catalog/views/register-mateo_spelt.webp) · [Face study](mateo-spelt-face.jpg)
+
+Mateo sent a handful of seeds down the drain with the first rain. By midsummer a vine had followed the water back up to the gate.
+
+The stone toad tips forward as he draws the mallet back. Sidestep its rising swing. Contact falls on frame 49 at 24 fps.
+
+### Rowan Glass
+
+[Strike](animation/rowan-glass.gif) · [Four views](../site/model-catalog/views/register-rowan_glass.webp) · [Face study](rowan-glass-face.jpg)
+
+Rowan paid the draftsman by the hour to sleep on a cot at the north wall. The day the man turned over, every road on the map bent a little to the west.
+
+Leave the star when the needle swings north. Contact falls on frame 54 at 24 fps.
+
+### Ansel Pry
+
+[Strike](animation/ansel-pry.gif) · [Four views](../site/model-catalog/views/register-ansel_pry.webp) · [Face study](ansel-pry-face.jpg)
+
+Ansel set seven empty pairs of boots beside the tavern door. Before he had finished his drink, all seven officers had climbed out through the kitchen window.
+
+The mismatched shoes swing apart. Contact falls on frame 50 at 24 fps.
+
+### Lysanne Chip
+
+[Strike](animation/lysanne-chip.gif) · [Four views](../site/model-catalog/views/register-lysanne_chip.webp) · [Face study](lysanne-chip-face.jpg)
+
+Lysanne rubbed the figures from her forehead with a damp cloth. On the fourth morning she had a clean face and three days of coal to account for.
+
+The beads fall still. Step wide as Lysanne raises the starving sun. Contact falls on frame 48 at 24 fps.
+
+### Harra Twelve
+
+[Strike](animation/harra-twelve.gif) · [Four views](../site/model-catalog/views/register-harra_twelve.webp) · [Face study](harra-twelve-face.jpg)
+
+Harra set an inkpad on the table and laid out the smallest hands first. The petition filled up with names the children could no longer spell.
+
+When the moth climbs and her wings open, circle the casket before the staff drops. Contact falls on frame 64 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

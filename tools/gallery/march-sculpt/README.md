@@ -2172,3 +2172,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Lewin Spall](../../../docs/animation/lewin-spall.gif) · `lewinspall.py` · Contact falls on frame 50 at 24 fps.
 * [Merrick Gull](../../../docs/animation/merrick-gull.gif) · `merrickgull.py` · Contact falls on frame 48 at 24 fps.
 * [Osa Kemp](../../../docs/animation/osa-kemp.gif) · `osakemp.py` · Contact falls on frame 72 at 24 fps.
+
+### The garden beyond the seal
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-garden-beyond-the-seal). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Alma Grieve](../../../docs/animation/alma-grieve.gif) · `almagrieve.py` · Contacts fall on frames 52 and 55 at 24 fps.
+* [Mateo Spelt](../../../docs/animation/mateo-spelt.gif) · `mateospelt.py` · Contact falls on frame 49 at 24 fps.
+* [Rowan Glass](../../../docs/animation/rowan-glass.gif) · `rowanglass.py` · Contact falls on frame 54 at 24 fps.
+* [Ansel Pry](../../../docs/animation/ansel-pry.gif) · `anselpry.py` · Contact falls on frame 50 at 24 fps.
+* [Lysanne Chip](../../../docs/animation/lysanne-chip.gif) · `lysannechip.py` · Contact falls on frame 48 at 24 fps.
+* [Harra Twelve](../../../docs/animation/harra-twelve.gif) · `harratwelve.py` · Contact falls on frame 64 at 24 fps.

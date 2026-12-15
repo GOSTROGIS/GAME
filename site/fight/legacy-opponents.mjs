@@ -1531,6 +1531,43 @@ export const legacyProfiles={
     move:[72,3.307,0,2.130,'The leech rears up first. Slip toward the jars when the rushes swing over her head.',{radius:0.631,engage:2.676,centers:[[0.362,2.676]]}],
     recovery:1.418
   },
+  alma_grieve:{
+    group:'register',catalog:'register',register:'cinder_compact',name:'Alma Grieve',region:'Cinderward',
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:3,resolve:1,focus:2},
+    move:[55,2.72,0,1.926,'When the little door shuts, move sideways. Keep moving until all six hinges land.',.593],
+    grazes:[[52,.26]],
+    recovery:1.25
+  },
+  mateo_spelt:{
+    group:'register',catalog:'register',register:'exact_word',name:'Mateo Spelt',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:3,strength:2,dexterity:1,resolve:2},
+    move:[49,1.552,0,2.102,'The stone toad tips forward as he draws the mallet back. Sidestep its rising swing.',.58],
+    recovery:1.23
+  },
+  rowan_glass:{
+    group:'register',catalog:'register',register:'unwritten_roads',name:'Rowan Glass',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:1,dexterity:2,resolve:2,focus:3},
+    move:[54,2.717,0,2.133,'Leave the star when the needle swings north.',{radius:0.601,engage:2.116}],
+    recovery:1.316
+  },
+  ansel_pry:{
+    group:'register',catalog:'register',register:'grave_tithe',name:'Ansel Pry',region:'Graven March',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:4,focus:1},
+    move:[50,1.635,0,2.254,'The mismatched shoes swing apart.',.411],
+    recovery:1.23
+  },
+  lysanne_chip:{
+    group:'register',catalog:'register',register:'lucent_synod',name:'Lysanne Chip',region:'Pale Measure',
+    opponentTraining:{endurance:1,strength:1,dexterity:2,resolve:3,focus:3},
+    move:[48,2.02,0,2.146,'The beads fall still. Step wide as Lysanne raises the starving sun.',.46],
+    recovery:1.19
+  },
+  harra_twelve:{
+    group:'register',catalog:'register',register:'charnel_night',name:'Harra Twelve',region:'Dunmire',
+    opponentTraining:{vigor:3,endurance:2,strength:1,dexterity:1,resolve:2,focus:1},
+    move:[64,3.140,0,2.299,'When the moth climbs and her wings open, circle the casket before the staff drops.',{radius:0.634,engage:2.506,centers:[[0.158,2.506]]}],
+    recovery:1.419
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

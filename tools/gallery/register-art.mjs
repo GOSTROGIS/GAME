@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['alma_grieve', {
+    house: 'cinder_compact',
+    alt: "Alma carries a jeweler’s hammer beside the brass door of a house lost inside the foundry. The little room is still lit.",
+  }],
+  ['mateo_spelt', {
+    house: 'exact_word',
+    alt: "Mateo Spelt wears a green-tipped white beard and a mason’s apron full of chisels. The stone toad in his arm lets water spill toward the lost garden.",
+  }],
+  ['rowan_glass', {
+    house: 'unwritten_roads',
+    alt: "Rowan holds a brass compass and a forked hazel stick in the dim northern light of the March. A long map case hangs beside his plum coat.",
+  }],
+  ['ansel_pry', {
+    house: 'grave_tithe',
+    alt: "Ansel Pry wears a string of dice. In the mist beyond the grave cart, a mismatched pair of shoes carries rolled-up letters.",
+  }],
+  ['lysanne_chip', {
+    house: 'lucent_synod',
+    alt: "Lysanne carries an abacus and the dying little sun in a brass cage. Black tally marks cover her high forehead.",
+  }],
+  ['harra_twelve', {
+    house: 'charnel_night',
+    alt: "Harra Twelve holds a casket of ivory hands beneath her folded wings. A moth rests on her staff while fingers curl beneath her jaw.",
+  }],
   ['numa_stile', {
     house: 'chain_divers',
     alt: "Numa wears a red glass lens and a heavy brass diving helmet on her back. Four baggage tags hang opposite the plumb line.",
