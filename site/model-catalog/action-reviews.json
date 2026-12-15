@@ -8930,5 +8930,89 @@
       "combat": "db9bd9016699ef3f96049ebed613769dabc7b18e66805b7d147794ca17185dec"
     },
     "sheetSha256": "369199f2baf68444d15e1b2813db3805eabe0c09177ad00d15d2b290bd343dc8"
+  },
+  "register/burt_flet": {
+    "sha256": "45f7718cceca5fb813bf33ca72af394b1f1152f279616931971afbe8657d78a8",
+    "portrait": "site/factions/the_afterward/burt_flet.png",
+    "portraitSha256": "25adcd4e19114fc62d94e15f927019c9999665b12c044991d432d0428299cf42",
+    "silhouette": "A row of knuckles hangs above his wary eyes. Two china bowls balance in one palm and the brass lion hangs from his other fist.",
+    "rear": "The bottle-green livery has a pair of studded seams high on the back. Its tails hang over damask stockings and worn velvet slippers.",
+    "views": {
+      "study": "48bfe90056df8755d79305b987727d971f31f1a94110c25224616a8c8d8731f9",
+      "side": "51043b5efce5dccd14b30d6e758d1812f6d5d0f64e1fef7df7e6d296d5d3db64",
+      "rear": "a0b608eb3ca4a6c154518c7a40679cc8608a8d20ae5617d222c088bd2347a5b8",
+      "combat": "b9723984d1fffbe1925763d36e9a6098820a9f43ad4bf8715c100084906aa9ee"
+    },
+    "sheetSha256": "207bdbc9fd22c3658c24468f4be33eae0e86bf85aa549902ad2a705fb3c555b4"
+  },
+  "register/hester_morrel": {
+    "sha256": "97add9c0cf98bffc45dc787cfffe09fc6e0cc4274e3d99ef817cb0d0965c59ef",
+    "portrait": "site/factions/root_choir/hester_morrel.png",
+    "portraitSha256": "af1c1755b1f13e803367fe27c57873f3c14aebb54c17e2e8a29e55273e294840",
+    "silhouette": "Coal lips and a headdress of roots hailing from the inverted orchard. A silver saw and a blood red apple with five seeds flank the tasting bench’s president.",
+    "rear": "Twisted branches, drooping apple clusters and rootlets fall over the black leaf collar above a broad green gown.",
+    "views": {
+      "study": "de26ad2ae2e9dc99bcfe092b0f744360d28321f01ea5678ace2fa6d8a40f9614",
+      "side": "ff210df622c23ebac5bf93ad173ccfa79a8db2099b9efeb1c5cef52e97d0b374",
+      "rear": "62822fb95c085826b8b381f78fa80e5f7503204ae5d9632990e79e8228f6089a",
+      "combat": "c4e83c3a28ad6e5634d428c022305b1e0396ef625d188026cf90a3d80fe21328"
+    },
+    "sheetSha256": "bea65644a3a78af290f2aa5d865c4e227044fd65205011baac23123308984b51"
+  },
+  "register/emmie_hobnail": {
+    "sha256": "a7977bf5433045e1d5ddba1e77ce5e29c45f5358a321780fb7ac5dc4c0eb5f81",
+    "portrait": "site/factions/mile_widows/emmie_hobnail.png",
+    "portraitSha256": "9c80593ab3f6ca8bd145ebe3a858afad01e1910475004c13f9f38dfb184f3e85",
+    "silhouette": "A silver spoon catches the light of a belt lantern and a single green iris. Straw binds the washer’s plum sleeves above a ring of three forks.",
+    "rear": "Windblown strawberry hair and a rust-red sash above the heavy green dress.",
+    "views": {
+      "study": "c772e8e404208c5fc7f53c9d65e1957d5f8a7e81dbf263c5653c18cba5f39e13",
+      "side": "38e1900a574c5f7b617911c2ef82793d6853f9d5175d0bc21161f74b6dd689f4",
+      "rear": "eff0a7a9dfcf19ec82aeaa772d629199b0b25a4124dc48e5dc4931fbfd589fc5",
+      "combat": "743ad0c37df849fd8accf791098eb3ff791d05e4e755a39401dd81300b4de533"
+    },
+    "sheetSha256": "7e57543f99cb6ea5779efd7623aedf5c34680de71896e11d9332a2d5849248df"
+  },
+  "register/trema_vail": {
+    "sha256": "c05b17de8cd1b824fbf1dce57c938ee819c2146b239950f40f95c3e8df97d1c3",
+    "portrait": "site/factions/drowned_pilots/trema_vail.png",
+    "portraitSha256": "74ca8dcadef477790aaac7637a6291efd08ef28cdf380039b3babb579ce9c6a7",
+    "silhouette": "Trema holds the channel pole above a bare foot. A turning wreck glows through the cage in her opposite hand.",
+    "rear": "Knotted hood ropes trail over the layered rags of the pilot’s canvas cape. One sea boot, one naked heel.",
+    "views": {
+      "study": "6b339109109399440d53babf43be0ae0e2cc360434fd46f2a22fc1b0fead9eea",
+      "side": "0583a5c63235ecc3ee7a71499dd9f6fb0d86e9e37815efc6591a7c9d4ba76563",
+      "rear": "047f0b141daba0146b6c8ea657f47ba2034d004e09fc20800f34f127e537ae66",
+      "combat": "6e708cd3795d484522e6f643607c1e5229e520cae784270d456250c8664e83c2"
+    },
+    "sheetSha256": "9c7c8bad1304d72b0dcf0cb9f7974e2a8f2f8119bfb86a2fdfca2a28fce03168"
+  },
+  "register/jackel_vint": {
+    "sha256": "e6364852845900499c8e987365ecf46ba11c3faa10675431b4f1b241a8e2fded",
+    "portrait": "site/factions/rime_watch/jackel_vint.png",
+    "portraitSha256": "b40f5da01b400b9f6b65fb7935b9f9689faf41712d7d771eb4d40d4c00537e2f",
+    "silhouette": "The harbour magistrate in high cork pattens weighs three golden hulls in his hand. They fly apart at the lantern signal.",
+    "rear": "Gilded links cross the otter collar and taper into a fur-lined midnight robe embroidered in gold.",
+    "views": {
+      "study": "44a5c0c492c88d019c977b24ea1f5a2367f5121622d1ef72e01350d07c1b2262",
+      "side": "b23c7d55a2f51839748781a1c5c38315e73df376d8d9f99032dd604e249b9c4d",
+      "rear": "b073869dcc58645ee8ddb1aa02a94c468807a903c2295fa4c1b3b1d23a2abc7e",
+      "combat": "235e82b01895c74bf59dc970cebe4ccdb782c3d6f6ef202905728dfc0e824464"
+    },
+    "sheetSha256": "7f7cc0c17fa08e4534c790fb891037398cb0fd3a2063043cb4272b174b037a93"
+  },
+  "register/junie_hasp": {
+    "sha256": "01c435b7beac34f49c356e5d2b595eb8e840fddd0864953f6593512eac7ac1a6",
+    "portrait": "site/factions/white_wells/junie_hasp.png",
+    "portraitSha256": "980342bf20b97a2f028e2640607e296451df2e2668d4cbb71da65b1e571b191b",
+    "silhouette": "One clouded eye, a clay-red painted mouth and a copper ring at the temple. The slashed black trellis gloves support a salt-cracked pot of six grafted figs.",
+    "rear": "A henna scarf loops over the close striped sleeves, falls into a row of knots and parts above the olive coat. A plumb bob brushes one side of a scuffed apron.",
+    "views": {
+      "study": "aad50fb2a640530de242c962aa44e557daca9c24a58e2e4f1ed97385d99e1229",
+      "side": "fcd2cc6dc2b8ed8ba405b5ffa23dbdaba3610f6ba8e19aebc560ebfb406903c4",
+      "rear": "051b5b9d1d8db1f32f8805affd8fd5208e7e46a1d2bf765f7c700ea5a3f7584a",
+      "combat": "3904db1cd5d7379b332fa1a989b035273698fa2f4714a27cf32d8cbe86fa6384"
+    },
+    "sheetSha256": "260d038c491453c8cafccedb9f65a4aca8e7409a5db25caad622ceaa20668690"
   }
 }

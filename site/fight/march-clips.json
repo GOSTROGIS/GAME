@@ -7193,6 +7193,17 @@
       "Yield": 84
     }
   },
+  "45f7718cceca5fb813bf33ca72af394b1f1152f279616931971afbe8657d78a8": {
+    "key": "register/burt_flet",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
+    }
+  },
   "95f677734132aca23c8c80292abc86992f410f183e8acebf759dcce8a5a77a91": {
     "key": "register/calder_vestry",
     "frames": {
@@ -7455,6 +7466,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "a7977bf5433045e1d5ddba1e77ce5e29c45f5358a321780fb7ac5dc4c0eb5f81": {
+    "key": "register/emmie_hobnail",
+    "frames": {
+      "Idle": 129,
+      "Move": 57,
+      "Attack": 106,
+      "Hit": 30,
+      "Victory": 124,
+      "Yield": 98
     }
   },
   "0d5026d76b61c7dcf88c1c0abaa25188e8b6e0fce056edb5d857b33f21adfb82": {
@@ -7732,6 +7754,17 @@
       "Yield": 76
     }
   },
+  "97add9c0cf98bffc45dc787cfffe09fc6e0cc4274e3d99ef817cb0d0965c59ef": {
+    "key": "register/hester_morrel",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
+    }
+  },
   "ac482d42393cec8a88507113739b44d18fb8270a3d0ba52b2fca1313c3e66791": {
     "key": "register/heth_ninefingers",
     "frames": {
@@ -7908,6 +7941,17 @@
       "Yield": 99
     }
   },
+  "e6364852845900499c8e987365ecf46ba11c3faa10675431b4f1b241a8e2fded": {
+    "key": "register/jackel_vint",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
   "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e": {
     "key": "register/jamb_lizard",
     "frames": {
@@ -7972,6 +8016,17 @@
       "Hit": 23,
       "Victory": 95,
       "Yield": 78
+    }
+  },
+  "01c435b7beac34f49c356e5d2b595eb8e840fddd0864953f6593512eac7ac1a6": {
+    "key": "register/junie_hasp",
+    "frames": {
+      "Idle": 166,
+      "Move": 49,
+      "Attack": 106,
+      "Hit": 38,
+      "Victory": 194,
+      "Yield": 119
     }
   },
   "5af780023ad9be2a3308783dd4ee79938545e91db517bc52e9bc7b1ca278a40d": {
@@ -9138,6 +9193,17 @@
       "Hit": 30,
       "Victory": 116,
       "Yield": 84
+    }
+  },
+  "c05b17de8cd1b824fbf1dce57c938ee819c2146b239950f40f95c3e8df97d1c3": {
+    "key": "register/trema_vail",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
     }
   },
   "9ba2b0648c3df113b4ddd76c0aa8ebac621c8c660516a5e2e5bc4ddab74653a2": {

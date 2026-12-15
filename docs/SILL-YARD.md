@@ -4768,6 +4768,56 @@ Elsin opened the lantern for the inspector and named each family as its coal glo
 
 When the coal lantern swings outward and the bear roars, cross under the three hooks. Contact falls on frame 78 at 24 fps.
 
+## The number in the spoon
+
+### Burt Flet
+
+[Strike](animation/burt-flet.gif) · [Four views](../site/model-catalog/views/register-burt_flet.webp) · [Face study](burt-flet-face.jpg)
+
+Burt laid a folded towel between his brow and the wall before bed. In the morning Elske found the outline of a door pressed into the cloth.
+
+The lion knocks twice. Step back again when the loose bowl tips. Contacts fall on frames 36 and 62 at 24 fps.
+
+### Hester Morrel
+
+[Strike](animation/hester-morrel.gif) · [Four views](../site/model-catalog/views/register-hester_morrel.webp) · [Face study](hester-morrel-face.jpg)
+
+Hester put half the apple to each ear. She listened until both halves agreed on the hour, then asked for the name of the orchard.
+
+She raises the fruit for judgment. Evade the silver saw as she pulls the apple back. Contact falls on frame 49 at 24 fps.
+
+### Emmie Hobnail
+
+[Strike](animation/emmie-hobnail.gif) · [Four views](../site/model-catalog/views/register-emmie_hobnail.webp) · [Face study](emmie-hobnail-face.jpg)
+
+Emmie followed the road until the number on the stone matched the number in the spoon. Someone had set a table for one in the ditch.
+
+Step away when the three forks begin to chime. Contacts fall on frames 44, 56 and 68 at 24 fps.
+
+### Trema Vail
+
+[Strike](animation/trema-vail.gif) · [Four views](../site/model-catalog/views/register-trema_vail.webp) · [Face study](trema-vail-face.jpg)
+
+Trema took off one boot and lowered her foot into the mud. The timber was still warm, so she turned the boat around and called for ropes.
+
+The wreck wheels inside the blue glass as Trema lifts her sounding pole. Contact falls on frame 50 at 24 fps.
+
+### Jackel Vint
+
+[Strike](animation/jackel-vint.gif) · [Four views](../site/model-catalog/views/register-jackel_vint.webp) · [Face study](jackel-vint-face.jpg)
+
+Jackel put a single mark in the ledger for all three hulls. By the time he reached the end of the quay he had collected three separate landing fees.
+
+Jackel counts the hulls by lantern light. Give the three bows a wide berth. Contact falls on frame 48 at 24 fps.
+
+### Junie Hasp
+
+[Strike](animation/junie-hasp.gif) · [Four views](../site/model-catalog/views/register-junie_hasp.webp) · [Face study](junie-hasp-face.jpg)
+
+Junie tied a thread to each of the six shoots and led them up the cistern wall. Every bucket drawn that summer brought up a green leaf.
+
+Junie draws the pot to her hip. Step sideways as the white branch levels. Contact falls on frame 58 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

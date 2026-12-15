@@ -58,6 +58,8 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  hester_morrel:{Head:[.0306,-.0363,.4874]},
+  emmie_hobnail:{Head:[.0452,.2213,.3378]},
   cormac_muirfin:{Head:[-.0082,.1546,.0231]},
   ruth_sandlace:{Head:[-.0009,.4445,.0131]},
   elsin_cresset:{Head:[.0057,.3073,.1192],Forearm1:[.1547,.1097,.3237],"Forearm-1":[-.0512,-.1141,.3464]},

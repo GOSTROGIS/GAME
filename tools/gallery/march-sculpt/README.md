@@ -2205,3 +2205,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Dessa Cawl](../../../docs/animation/dessa-cawl.gif) · `dessacawl.py` · Contact falls on frame 50 at 24 fps.
 * [Balin Fluke](../../../docs/animation/balin-fluke.gif) · `balinfluke.py` · Contact falls on frame 48 at 24 fps.
 * [Elsin Cresset](../../../docs/animation/elsin-cresset.gif) · `elsincresset.py` · Contact falls on frame 78 at 24 fps.
+
+### The number in the spoon
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#the-number-in-the-spoon). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Burt Flet](../../../docs/animation/burt-flet.gif) · `burtflet.py` · Contacts fall on frames 36 and 62 at 24 fps.
+* [Hester Morrel](../../../docs/animation/hester-morrel.gif) · `hestermorrel.py` · Contact falls on frame 49 at 24 fps.
+* [Emmie Hobnail](../../../docs/animation/emmie-hobnail.gif) · `emmiehobnail.py` · Contacts fall on frames 44, 56 and 68 at 24 fps.
+* [Trema Vail](../../../docs/animation/trema-vail.gif) · `tremavail.py` · Contact falls on frame 50 at 24 fps.
+* [Jackel Vint](../../../docs/animation/jackel-vint.gif) · `jackelvint.py` · Contact falls on frame 48 at 24 fps.
+* [Junie Hasp](../../../docs/animation/junie-hasp.gif) · `juniehasp.py` · Contact falls on frame 58 at 24 fps.

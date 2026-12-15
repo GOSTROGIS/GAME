@@ -1643,6 +1643,44 @@ export const legacyProfiles={
     move:[78,3.678,0,2.388,'When the coal lantern swings outward and the bear roars, cross under the three hooks.',{radius:0.718,engage:2.96,centers:[[0.073,2.96]]}],
     recovery:1.659
   },
+  burt_flet:{
+    group:'register',catalog:'register',register:'the_afterward',name:'Burt Flet',region:'Hearthmere Underways',
+    opponentTraining:{vigor:3,endurance:2,strength:2,resolve:2,focus:1},
+    move:[62,1.851,0,1.868,'The lion knocks twice. Step back again when the loose bowl tips.',.496],
+    grazes:[[36,.36]],
+    recovery:1.18
+  },
+  hester_morrel:{
+    group:'register',catalog:'register',register:'root_choir',name:'Hester Morrel',region:'Hearthmere Underways',
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:2,resolve:3,focus:1},
+    move:[49,1.181,0,2.395,'She raises the fruit for judgment. Evade the silver saw as she pulls the apple back.',.58],
+    recovery:1.23
+  },
+  emmie_hobnail:{
+    group:'register',catalog:'register',register:'mile_widows',name:'Emmie Hobnail',region:'The Graven Road',
+    grazes:[[44,.23],[56,.32]],
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:3,resolve:1},
+    move:[68,2.719,0,2.135,'Step away when the three forks begin to chime.',{radius:0.566,engage:2.153}],
+    recovery:1.388
+  },
+  trema_vail:{
+    group:'register',catalog:'register',register:'drowned_pilots',name:'Trema Vail',region:'Gloamharbor',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:2,resolve:1,focus:2},
+    move:[50,1.532,0,2.107,'The wreck wheels inside the blue glass as Trema lifts her sounding pole.',.411],
+    recovery:1.23
+  },
+  jackel_vint:{
+    group:'register',catalog:'register',register:'rime_watch',name:'Jackel Vint',region:'Veil Coast Frontier',
+    opponentTraining:{vigor:1,endurance:1,dexterity:2,resolve:3,focus:3},
+    move:[48,2.336,0,1.948,'Jackel counts the hulls by lantern light. Give the three bows a wide berth.',.59],
+    recovery:1.24
+  },
+  junie_hasp:{
+    group:'register',catalog:'register',register:'white_wells',name:'Junie Hasp',region:'Salt Waste Frontier',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:4,focus:2},
+    move:[58,2.767,0,2.161,'Junie draws the pot to her hip. Step sideways as the white branch levels.',.512],
+    recovery:1.347
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

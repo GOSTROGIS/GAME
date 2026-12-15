@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['burt_flet', {
+    house: 'the_afterward',
+    alt: "Burt holds two china bowls and a lion knocker. A row of knuckles shadows his eyes above a drooping moustache.",
+  }],
+  ['hester_morrel', {
+    house: 'root_choir',
+    alt: "Hester Morrel, crowned with apple roots, displays a scored apple beside a tiny silver saw. Black juice runs down her wrist beneath coal-dark lips.",
+  }],
+  ['emmie_hobnail', {
+    house: 'mile_widows',
+    alt: "Emmie lifts the silver spoon beneath a cloudy moon. Straw ties back her plum sleeves, and a ring of forks dangles below one fist.",
+  }],
+  ['trema_vail', {
+    house: 'drowned_pilots',
+    alt: "Trema Vail looks out from under her ochre hood. A tiny ship shines blue in her lantern as her bare foot tests the mud.",
+  }],
+  ['jackel_vint', {
+    house: 'rime_watch',
+    alt: "The magistrate in tall cork pattens raises three golden hulls on his palm, one white sail above them.",
+  }],
+  ['junie_hasp', {
+    house: 'white_wells',
+    alt: "Junie in black trellis gloves carries six fresh fig cuttings and a white grafting staff beneath a broken aqueduct.",
+  }],
   ['nim_tremain', {
     house: 'pelt_court',
     alt: "Nim carries two matching name boards and a red bell buoy. Two tall ships sail by moonlight behind the puffin.",
