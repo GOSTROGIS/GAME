@@ -92,21 +92,28 @@ test('readers can reach all leaders and follow every reference back', async () =
 test('each guided duel follows testimony and links an attack study', async () => {
   const {readFile, access} = await import('node:fs/promises');
   const guide = new URL('../../docs/LEADER-DUELS.md', import.meta.url);
-  const rows = (await readFile(guide, 'utf8')).split('\n').filter(row => row.includes('#leadership)'));
+  const text = await readFile(guide, 'utf8');
+  const rows = text.split('\n').filter(row => row.startsWith('| ') && row.includes('](#account-'));
   const leaders = readLeadership(registers, cast);
   const fighter = id => leaders.get(id).member.id.replaceAll('_', '-');
   const key = id => id === 'vesper_cant' ? 'vesper-cant' : id;
   assert.equal(rows.length, leaders.size);
   for (const house of registers) {
     const leader = leaders.get(house.id);
-    const row = rows.find(r => r.includes('/' + registerPath(house.id) + '#leadership)'));
+    const anchor = 'account-' + house.id;
+    const row = rows.find(r => r.includes('](#' + anchor + ')'));
+    const account = leader.parts.map((part, i) =>
+      i % 2 ? '[' + leaders.get(part).member.name + '](#account-' + part + ')' : part
+    ).join('');
+    assert(text.includes('<a id="' + anchor + '"></a>\n\n### ' + leader.member.name +
+      ' · ' + leader.office + '\n\n' + account), 'Missing or stale account for ' + house.id);
     assert(row?.startsWith('| ' + house.region + ' | [' + house.name + ']'), house.id);
     const gif = 'animation/' + fighter(house.id) + '.gif';
     assert(row.includes('](' + gif + ')'));
     await access(new URL(gif, guide));
     const playerId = key(leader.member.id);
     const witness = leader.parts.some((part, index) => index % 2 &&
-      row.includes('/fight/?player=' + playerId + '&opponent=' + key(leaders.get(part).member.id) + ')'));
+      row.includes('](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=' + playerId + '&opponent=' + key(leaders.get(part).member.id) + ')'));
     assert(witness, 'Missing duel with a named witness for ' + house.id);
   }
 });
