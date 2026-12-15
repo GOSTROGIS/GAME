@@ -8762,5 +8762,89 @@
       "combat": "ce1d418e829ab02bd5534bd8f63c11c32ce12464134514976cc3804c33aa8e19"
     },
     "sheetSha256": "07cac4dd771baeb9562c361920ac1b0c2c62b5c39eed0456754418781a904ce3"
+  },
+  "register/verret_the_slim": {
+    "sha256": "1545b4b7f675e0315893b1cb87f6e7fd8a09d5bd3796a791ee9275d0f9bac84d",
+    "portrait": "site/factions/ninth_hour/verret_the_slim.png",
+    "portraitSha256": "c4208171debce979bc6bab9cbb680c95785271b26eb97697d1bf6f8d9c545f70",
+    "silhouette": "Two horns hook through the mason’s cap. A face screams from his keystone under an angular chin and a pair of chipped teeth.",
+    "rear": "The widow’s tower leans over his shoulders. Eyes turn between the courses of chained stone under six high windows.",
+    "views": {
+      "study": "bb3a8687b027e0834054bb4a30c057b596d4a16644a32d5cf7d3093f843792b4",
+      "side": "03046a8fc59a2747f27b96bb59abe242f51a9883bcce624461faf0f74863acad",
+      "rear": "780a631fae325c205380fb210f2c994d521c9ecd2b4a12002807a59cf1bae4ce",
+      "combat": "59ca263df504e143f7fd00f984f4776a1fd2be0fe0c1174c726a75dc4514e7ee"
+    },
+    "sheetSha256": "be370f7fc020852b88f3315403182cf425569c14cb6c979ef9a92c92b7536997"
+  },
+  "register/malda_knock": {
+    "sha256": "c606cc276b388e1e041a2c52c70d0e45dde535efada399e4b3b63efc9bd18a49",
+    "portrait": "site/factions/ninth_hour/malda_knock.png",
+    "portraitSha256": "f10d454ebaa323ecd5c44853a7bb139e404bbb1a7b2347c0d7fdb14b159a9cfc",
+    "silhouette": "Black roses rooted in a cracked mouth, two horns and nine flames above downward iron spines. Chained keystone and black bouquet.",
+    "rear": "The bridal veil falls in separate panels behind the cathedral bodice. Skeletal pauldrons and trains of torn scarlet ribbon.",
+    "views": {
+      "study": "277e6f50cd2431b39f6b7f6d913dec8ea5194add556484c80b671b0b960d17e4",
+      "side": "50ee4010137f1209848b1082d2ed927bbcbd481cb3e5136387c33eb9e1155960",
+      "rear": "b6e0c000969ee8d3cea0f73dd02f54a4d8a9c091d0d5321a5f24556a294e5d9d",
+      "combat": "2c7f3d8d73e4fa4bea3ddc2d034151ef65b24f6217d65c7033f146dc8959596a"
+    },
+    "sheetSha256": "63c5653993f02003119a4d0cfa2f9d4fb3dea7d5217a787c405ffac920b3bad3"
+  },
+  "register/cantor_spite": {
+    "sha256": "bc2ddcdf0318f988c32c97243817fa463a2ea6da5fe0d3c4c9274ea6e7b68d3c",
+    "portrait": "site/factions/ninth_hour/cantor_spite.png",
+    "portraitSha256": "2ecebe4eee91a6f376bf1424a0cf9dd70e9970c3a2a82cb92106b6ca8770c500",
+    "silhouette": "A wired triple chin below four horns. The black wedding singer counts the refrain in falling embers and conducts with a bone.",
+    "rear": "Nine coals in an inverted iron halo above an oxblood choir robe, feather mantle and three torn tails.",
+    "views": {
+      "study": "00bb919646a61a87080a195faf4a4c6534fc23c734dc153b76e1fdbeeb543a27",
+      "side": "c83fc0805020c5b6373e69e3d675a2e10ca85a5c0556ce3e1a3bb7bf4eb6b008",
+      "rear": "2b20955de85ce48ff7a07c8ed77145becfb834d27b4c248af2d3cfd8429d4cd8",
+      "combat": "d4da5a6e05635b585374c54e6408b205a65dedc69b9e77af119bdf20b333e97e"
+    },
+    "sheetSha256": "cc7b1be00cedc8b8b18ffb42418388701ae583552d2ff39d538a49bcd6786899"
+  },
+  "register/lys_buckle": {
+    "sha256": "cf07117071f801a174cedaaf2c23a1d29748be4e36e8fe796ce6daf4895ff8fb",
+    "portrait": "site/factions/order_of_the_last_bed/lys_buckle.png",
+    "portraitSha256": "2567d8dd02dabb9020dcf7e36c792674ad35661ffc68d1e8a820e0be5f33f847",
+    "silhouette": "Pearl-ended copper pins ring a pale bun. Lys balances a white slipper matching Ansel Pry’s as the empty gown spreads its sleeves.",
+    "rear": "A dark, tightly pleated skirt below the chalk mantle carries chains of unmatched shoes.",
+    "views": {
+      "study": "aa41e12bb26009ab442625ea4b2d5dffa65167d67d3a9c3eb8dc6d307fe196d1",
+      "side": "a8291080d39dbcd9e2b517c60fa115be1b52a5def0de0a34eeda15eba193d38a",
+      "rear": "e496ba20b15188f0da750997a9451a87cefb2d40861bf890fb2efe5208adc5ac",
+      "combat": "d594c4ca1a240cc561dd6c2f692e6436aa4877b727333bf3a78bc452f0046871"
+    },
+    "sheetSha256": "e75150584851b6809b0833968292d0864cf83d3b3b9c4791f63a71b495073087"
+  },
+  "register/cale_pinner": {
+    "sha256": "581a356eeb552c15e74504091cef3b41b791c013db472b214612ea79553ce1cc",
+    "portrait": "site/factions/order_of_the_last_bed/cale_pinner.png",
+    "portraitSha256": "8ba1be002077ba6c834e1bb486bd849c2ae602a9938f7f1a163556d7a8dfd630",
+    "silhouette": "The hospice cobbler holds a shoe up to the light. The map of the wards is cut into its sole, down to the lamp at the heel.",
+    "rear": "Two leather straps cross behind the apron. A soft bonnet sits crooked above his sandy curls.",
+    "views": {
+      "study": "36f9c87080cf73636ad0a19ed5f5277c3ca1fe84db50196a18ac39e3a9bc1a93",
+      "side": "3ed423d05f64ff7364e28105ccdb5533fd5134167f47e396512d72ca204e913c",
+      "rear": "3bfcbfdca9b14806600482f047dcdbf037919bcca7c326418e27b5969bc5cfed",
+      "combat": "3eee1f541483655ba8687e0d5942a9ea994fb16caab114eded2c6ee4f4f3cbcb"
+    },
+    "sheetSha256": "068f86b4d3dc123df42d9acad8419ab20f3adbdcc9e69992d00e315dea7734c9"
+  },
+  "register/enid_cosh": {
+    "sha256": "0d5026d76b61c7dcf88c1c0abaa25188e8b6e0fce056edb5d857b33f21adfb82",
+    "portrait": "site/factions/order_of_the_last_bed/enid_cosh.png",
+    "portraitSha256": "23dca82e8c0864c8fd689cd2c055dfc6698efa2a5fbcc4308a821630399e5cab",
+    "silhouette": "A pointed widow’s cap interrupts the ring of pearls. Enid draws a scarlet cord from her spool to the handprint on her last parcel. The telltale purple stains run over her knuckles.",
+    "rear": "Her heavy red velvet sleeves open over the wine underdress. A dark veil separates into two tails behind a swept rope of grey hair. The smaller packets ride in a scuffed satchel.",
+    "views": {
+      "study": "ed8c8d54d815417f8fc21b5173c1485a99c9d816a2e8a25f4f03f37908a62cac",
+      "side": "c5a4091500baaff00089fa34db53f941467b4da8b57c68019e3d43d30662c85f",
+      "rear": "0388c313c7c55d55243190e705f679a08746fa31c2f0b30877b5559d681f8499",
+      "combat": "e5fd2fb92fcffa51bfa8ed9009d94ba3b4ea584385a94be97dd2378127e34fca"
+    },
+    "sheetSha256": "0ab7b27ed4e889b74454788e438544e058be4a7aa73c385d38766c33cf590861"
   }
 }

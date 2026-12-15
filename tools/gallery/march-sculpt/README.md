@@ -2183,3 +2183,14 @@ Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#t
 * [Ansel Pry](../../../docs/animation/ansel-pry.gif) · `anselpry.py` · Contact falls on frame 50 at 24 fps.
 * [Lysanne Chip](../../../docs/animation/lysanne-chip.gif) · `lysannechip.py` · Contact falls on frame 48 at 24 fps.
 * [Harra Twelve](../../../docs/animation/harra-twelve.gif) · `harratwelve.py` · Contact falls on frame 64 at 24 fps.
+
+### One shoe from every pair
+
+Match each model to the [six register portraits](../../../assets/ART_ROSTER.md#one-shoe-from-every-pair). Inspect the hands against both light and dark backgrounds. Keep the carried objects close to the palms as the arms turn.
+
+* [Verret the Slim](../../../docs/animation/verret-the-slim.gif) · `verrettheslim.py` · Contacts fall on frames 47, 55 and 64 at 24 fps.
+* [Malda Knock](../../../docs/animation/malda-knock.gif) · `maldaknock.py` · Contact falls on frame 49 at 24 fps.
+* [Cantor Spite](../../../docs/animation/cantor-spite.gif) · `cantorspite.py` · Contacts fall on frames 40, 55 and 70 at 24 fps.
+* [Lys Buckle](../../../docs/animation/lys-buckle.gif) · `lysbuckle.py` · Contact falls on frame 50 at 24 fps.
+* [Cale Pinner](../../../docs/animation/cale-pinner.gif) · `calepinner.py` · Contact falls on frame 48 at 24 fps.
+* [Enid Cosh](../../../docs/animation/enid-cosh.gif) · `enidcosh.py` · Contact falls on frame 52 at 24 fps.

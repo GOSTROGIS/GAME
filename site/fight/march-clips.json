@@ -7193,6 +7193,28 @@
       "Yield": 84
     }
   },
+  "581a356eeb552c15e74504091cef3b41b791c013db472b214612ea79553ce1cc": {
+    "key": "register/cale_pinner",
+    "frames": {
+      "Idle": 120,
+      "Move": 46,
+      "Attack": 88,
+      "Hit": 28,
+      "Victory": 112,
+      "Yield": 96
+    }
+  },
+  "bc2ddcdf0318f988c32c97243817fa463a2ea6da5fe0d3c4c9274ea6e7b68d3c": {
+    "key": "register/cantor_spite",
+    "frames": {
+      "Idle": 152,
+      "Move": 68,
+      "Attack": 112,
+      "Hit": 39,
+      "Victory": 126,
+      "Yield": 109
+    }
+  },
   "e7cd32be9c31692e16d1aed0955b42eea9ec0edb9970845edf61cd51bf571146": {
     "key": "register/choir_cicada",
     "frames": {
@@ -7389,6 +7411,17 @@
       "Hit": 26,
       "Victory": 112,
       "Yield": 76
+    }
+  },
+  "0d5026d76b61c7dcf88c1c0abaa25188e8b6e0fce056edb5d857b33f21adfb82": {
+    "key": "register/enid_cosh",
+    "frames": {
+      "Idle": 156,
+      "Move": 52,
+      "Attack": 98,
+      "Hit": 34,
+      "Victory": 177,
+      "Yield": 116
     }
   },
   "cfdaf1bb731373453824ef6525bbf920da7be4a8abce1a4a20b49d6883f754ed": {
@@ -8051,6 +8084,17 @@
       "Yield": 90
     }
   },
+  "cf07117071f801a174cedaaf2c23a1d29748be4e36e8fe796ce6daf4895ff8fb": {
+    "key": "register/lys_buckle",
+    "frames": {
+      "Idle": 116,
+      "Move": 48,
+      "Attack": 94,
+      "Hit": 26,
+      "Victory": 112,
+      "Yield": 76
+    }
+  },
   "6dd738e0a7c1bf7e5f4f66a4b131fa476d15208c13a11a0ea077c15c95383f84": {
     "key": "register/lysa_odd",
     "frames": {
@@ -8082,6 +8126,17 @@
       "Hit": 30,
       "Victory": 116,
       "Yield": 84
+    }
+  },
+  "c606cc276b388e1e041a2c52c70d0e45dde535efada399e4b3b63efc9bd18a49": {
+    "key": "register/malda_knock",
+    "frames": {
+      "Idle": 132,
+      "Move": 54,
+      "Attack": 97,
+      "Hit": 28,
+      "Victory": 114,
+      "Yield": 91
     }
   },
   "081c598e42a30f1ea7e2118bea80e3868b08087650209e638c72542ee5af0eb9": {
@@ -9105,6 +9160,17 @@
       "Hit": 37,
       "Victory": 203,
       "Yield": 111
+    }
+  },
+  "1545b4b7f675e0315893b1cb87f6e7fd8a09d5bd3796a791ee9275d0f9bac84d": {
+    "key": "register/verret_the_slim",
+    "frames": {
+      "Idle": 114,
+      "Move": 46,
+      "Attack": 100,
+      "Hit": 30,
+      "Victory": 116,
+      "Yield": 84
     }
   },
   "9808915d096b40ae30ed10f8b174e994c25fdd69789a5a3fc69912692bd24b38": {

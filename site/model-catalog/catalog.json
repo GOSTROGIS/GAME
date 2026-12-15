@@ -1,5 +1,5 @@
 {
-  "revision": "f888fbecf186d586be7799113dfda089f5bf78dd",
+  "revision": "d76c37f67f5397f88b8746eeda7c6298e6ca8c83",
   "actors": {
     "origins/gloamfarer": {
       "model": "work/actor-drafts/origins/gloamfarer/courtyard/model.glb",
@@ -9349,6 +9349,72 @@
       "studio": {
         "commit": "f888fbecf186d586be7799113dfda089f5bf78dd",
         "timestamp": 1797342524
+      }
+    },
+    "register/verret_the_slim": {
+      "model": "work/actor-drafts/register/verret_the_slim/courtyard/model.glb",
+      "sha256": "1545b4b7f675e0315893b1cb87f6e7fd8a09d5bd3796a791ee9275d0f9bac84d",
+      "bytes": 10903596,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "d76c37f67f5397f88b8746eeda7c6298e6ca8c83",
+        "timestamp": 1797342993
+      }
+    },
+    "register/malda_knock": {
+      "model": "work/actor-drafts/register/malda_knock/courtyard/model.glb",
+      "sha256": "c606cc276b388e1e041a2c52c70d0e45dde535efada399e4b3b63efc9bd18a49",
+      "bytes": 9822720,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "d76c37f67f5397f88b8746eeda7c6298e6ca8c83",
+        "timestamp": 1797342993
+      }
+    },
+    "register/cantor_spite": {
+      "model": "work/actor-drafts/register/cantor_spite/courtyard/model.glb",
+      "sha256": "bc2ddcdf0318f988c32c97243817fa463a2ea6da5fe0d3c4c9274ea6e7b68d3c",
+      "bytes": 7932600,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "d76c37f67f5397f88b8746eeda7c6298e6ca8c83",
+        "timestamp": 1797342993
+      }
+    },
+    "register/lys_buckle": {
+      "model": "work/actor-drafts/register/lys_buckle/courtyard/model.glb",
+      "sha256": "cf07117071f801a174cedaaf2c23a1d29748be4e36e8fe796ce6daf4895ff8fb",
+      "bytes": 8902120,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "d76c37f67f5397f88b8746eeda7c6298e6ca8c83",
+        "timestamp": 1797342993
+      }
+    },
+    "register/cale_pinner": {
+      "model": "work/actor-drafts/register/cale_pinner/courtyard/model.glb",
+      "sha256": "581a356eeb552c15e74504091cef3b41b791c013db472b214612ea79553ce1cc",
+      "bytes": 8572168,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "d76c37f67f5397f88b8746eeda7c6298e6ca8c83",
+        "timestamp": 1797342993
+      }
+    },
+    "register/enid_cosh": {
+      "model": "work/actor-drafts/register/enid_cosh/courtyard/model.glb",
+      "sha256": "0d5026d76b61c7dcf88c1c0abaa25188e8b6e0fce056edb5d857b33f21adfb82",
+      "bytes": 7223804,
+      "webgl": true,
+      "view": "render",
+      "studio": {
+        "commit": "d76c37f67f5397f88b8746eeda7c6298e6ca8c83",
+        "timestamp": 1797342993
       }
     }
   }

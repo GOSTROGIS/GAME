@@ -1568,6 +1568,44 @@ export const legacyProfiles={
     move:[64,3.140,0,2.299,'When the moth climbs and her wings open, circle the casket before the staff drops.',{radius:0.634,engage:2.506,centers:[[0.158,2.506]]}],
     recovery:1.419
   },
+  verret_the_slim:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Verret the Slim',region:'Smothered Kiln',
+    opponentTraining:{vigor:2,endurance:2,strength:1,dexterity:4,focus:1},
+    move:[64,2.936,0,2.148,'As the tower tips, move across the fall line. Count three stones before turning back.',.454],
+    grazes:[[47,.245],[55,.331]],
+    recovery:1.33
+  },
+  malda_knock:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Malda Knock',region:'Smothered Kiln',
+    opponentTraining:{vigor:1,endurance:2,strength:1,dexterity:2,resolve:3,focus:1},
+    move:[49,1.713,0,2.373,'The halo tips as the stone swings back. Dodge across the path of the falling arch.',.58],
+    recovery:1.23
+  },
+  cantor_spite:{
+    group:'register',catalog:'register',register:'ninth_hour',name:'Cantor Spite',region:'Smothered Kiln',
+    grazes:[[40,.25],[55,.31]],
+    opponentTraining:{vigor:3,endurance:2,dexterity:1,resolve:1,focus:3},
+    move:[70,2.763,0,2.561,'Pass the paired rings before the refrain starts again.',{radius:0.59,engage:2.173,centers:[[-.416,2.173],[.416,2.173],[0,2.173]]}],
+    recovery:1.272
+  },
+  lys_buckle:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Lys Buckle',region:'Hollow Abbey',
+    opponentTraining:{vigor:2,endurance:3,strength:1,dexterity:2,resolve:2},
+    move:[50,1.556,0,2.279,'The empty sleeves open under the hanger.',.411],
+    recovery:1.23
+  },
+  cale_pinner:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Cale Pinner',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:1,strength:2,dexterity:4,resolve:1,focus:1},
+    move:[48,2.25,0,1.891,'Cale reads the wards on the sole. Slip sideways before he turns the heel.',.46],
+    recovery:1.17
+  },
+  enid_cosh:{
+    group:'register',catalog:'register',register:'order_of_the_last_bed',name:'Enid Cosh',region:'Hollow Abbey',
+    opponentTraining:{vigor:1,endurance:1,strength:1,dexterity:1,resolve:3,focus:3},
+    move:[52,2.471,0,2.188,'The red cord tightens. Pass the packet as she turns her purple hand.',{radius:0.571,engage:1.9,centers:[[0.129,1.9]]}],
+    recovery:1.157
+  },
   dravik_soot:{
     group:'register',catalog:'register',register:'brass_ward',name:'Dravik Soot',region:'Cinderward',
     grazes:[[28,.31,.452]],finalOffset:-.245,

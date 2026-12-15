@@ -1,5 +1,29 @@
 // Keep the concept ledger independent of eligibility for the Yard.
 export const registerArt = new Map([
+  ['verret_the_slim', {
+    house: 'ninth_hour',
+    alt: "Verret stoops under a ruined tower full of glowing eyes. His horns pierce a white cap and his stone screams.",
+  }],
+  ['malda_knock', {
+    house: 'ninth_hour',
+    alt: "Nine candles burn on Malda Knock’s inverted halo. Black roses grow from the bridal usher’s mouth, and a stone swings in the broken arch of her staff.",
+  }],
+  ['cantor_spite', {
+    house: 'ninth_hour',
+    alt: "Copper wire binds the three chins of Cantor Spite. A bone baton and a burning hourglass flank his gold wedding rings.",
+  }],
+  ['lys_buckle', {
+    house: 'order_of_the_last_bed',
+    alt: "Copper pins circle the white bun of Lys Buckle, who carries an empty robe and a red-ribboned white slipper with a letter inside.",
+  }],
+  ['cale_pinner', {
+    house: 'order_of_the_last_bed',
+    alt: "Smiling under a white linen cap, Cale shows the little gold ward map he has cut in the sole of a shoe.",
+  }],
+  ['enid_cosh', {
+    house: 'order_of_the_last_bed',
+    alt: "Enid Cosh holds a linen parcel marked with a crimson hand print. Purple knuckles draw the red thread from her spool beneath a halo of pearls.",
+  }],
   ['alma_grieve', {
     house: 'cinder_compact',
     alt: "Alma carries a jeweler’s hammer beside the brass door of a house lost inside the foundry. The little room is still lit.",

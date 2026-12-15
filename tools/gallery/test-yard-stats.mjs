@@ -370,6 +370,18 @@ test('six fighters in the garden beyond the seal train distinct builds at equal 
   checkOpponentPresets(Object.keys(witnesses));
 });
 
+test('six fighters in one shoe from every pair train distinct builds at equal cost',()=>{
+  const witnesses={"verret_the_slim": "ninth_hour", "malda_knock": "ninth_hour", "cantor_spite": "ninth_hour", "lys_buckle": "order_of_the_last_bed", "cale_pinner": "order_of_the_last_bed", "enid_cosh": "order_of_the_last_bed"};
+  for(const [id,house] of Object.entries(witnesses)){
+    const {group,catalog,register}=legacyProfiles[id];
+    assert.equal(group,'register');
+    assert.equal(catalog,'register');
+    assert.equal(register,house);
+    assert(!hasBeastVariants('register/'+id));
+  }
+  checkOpponentPresets(Object.keys(witnesses));
+});
+
 test('the five petitioners keep the same growth rules across their different callings',()=>{
   const ids=['della_quorum_unseated_cost','subcanon_liora_seventh_apology','tesse_amble_shadow_midwife',
     'arden_pike_orchard_sexton','cail_orren_executor_face_without_body'];

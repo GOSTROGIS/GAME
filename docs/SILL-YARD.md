@@ -4668,6 +4668,56 @@ Harra set an inkpad on the table and laid out the smallest hands first. The peti
 
 When the moth climbs and her wings open, circle the casket before the staff drops. Contact falls on frame 64 at 24 fps.
 
+## One shoe from every pair
+
+### Verret the Slim
+
+[Strike](animation/verret-the-slim.gif) · [Four views](../site/model-catalog/views/register-verret_the_slim.webp) · [Face study](verret-the-slim-face.jpg)
+
+Verret knew each stone by the hollow it left in the dust. When the widow put the last one back, he found a small square of daylight where the tower should have been.
+
+As the tower tips, move across the fall line. Count three stones before turning back. Contacts fall on frames 47, 55 and 64 at 24 fps.
+
+### Malda Knock
+
+[Strike](animation/malda-knock.gif) · [Four views](../site/model-catalog/views/register-malda_knock.webp) · [Face study](malda-knock-face.jpg)
+
+Malda handed out black flowers to the groom’s family and showed them to their seats. One uncle looked up at the arch and elected to stand.
+
+The halo tips as the stone swings back. Dodge across the path of the falling arch. Contact falls on frame 49 at 24 fps.
+
+### Cantor Spite
+
+[Strike](animation/cantor-spite.gif) · [Four views](../site/model-catalog/views/register-cantor_spite.webp) · [Face study](cantor-spite-face.jpg)
+
+The couple had asked for seven verses. The cantor sang the refrain until the wire cut his chin and the clock gave them the same minute back.
+
+Pass the paired rings before the refrain starts again. Contacts fall on frames 40, 55 and 70 at 24 fps.
+
+### Lys Buckle
+
+[Strike](animation/lys-buckle.gif) · [Four views](../site/model-catalog/views/register-lys_buckle.webp) · [Face study](lys-buckle-face.jpg)
+
+Lys sent the left shoes to the grave cart on Monday and the right shoes on Tuesday. On Wednesday a patient came to the counter wearing a pair.
+
+The empty sleeves open under the hanger. Contact falls on frame 50 at 24 fps.
+
+### Cale Pinner
+
+[Strike](animation/cale-pinner.gif) · [Four views](../site/model-catalog/views/register-cale_pinner.webp) · [Face study](cale-pinner-face.jpg)
+
+Cale carved the ward backwards into the heel of a boot. In the first patch of mud outside the hospice the map came out the right way round.
+
+Cale reads the wards on the sole. Slip sideways before he turns the heel. Contact falls on frame 48 at 24 fps.
+
+### Enid Cosh
+
+[Strike](animation/enid-cosh.gif) · [Four views](../site/model-catalog/views/register-enid_cosh.webp) · [Face study](enid-cosh-face.jpg)
+
+Enid watched a thumbprint rise in the wax as she pulled the last knot tight. She wrapped the parcel a second time and waited to see who would sign for it.
+
+The red cord tightens. Pass the packet as she turns her purple hand. Contact falls on frame 52 at 24 fps.
+
 ## Bring a reviewed fighter into the yard
 
 1. Promote the studio model and verify its four views and runtime pose in the gallery. Use the same production checkout for the next step.

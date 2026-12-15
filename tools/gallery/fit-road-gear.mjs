@@ -58,6 +58,9 @@ const rigging={
   'vesper-cant':[['armL','armR'],['forearmL','forearmR']],
 };
 const seams={
+  cantor_spite:{Head:[-.0002,-.0262,.3037]},
+  enid_cosh:{Head:[-.025,.2666,.2114]},
+  verret_the_slim:{Head:[.0005,.3293,.089]},
   ansel_pry:{Head:[.0002,.2576,.4002]},
   rowan_glass:{Head:[-.0284,.3388,.2433]},
   janna_gooden:{Head:[.0051,.1444,.1505]},
