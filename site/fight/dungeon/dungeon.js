@@ -86,7 +86,9 @@ async function cached(url,expect){
 async function copyOf(sourceSha){
   const entry=sourceSha&&(await copies).rigs?.[sourceSha];
   if(!entry)return null;
-  try{return await cached(new URL('../rigs/'+entry.file,location.href).href,entry.sha256);}
+  // Catalog copies live in LFS and carry their own pinned url. The page's
+  // own copies sit next to the manifest.
+  try{return await cached(entry.url??new URL('../rigs/'+entry.file,location.href).href,entry.sha256);}
   catch(error){console.warn('Compressed rig unusable, loading the source: '+error.message);return null;}
 }
 async function rigBytes(id){

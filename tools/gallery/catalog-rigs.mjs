@@ -67,12 +67,14 @@ async function copy(f){
 }
 
 // Two at a time: one downloads while the other compresses.
-let next=0,made=0,stop=null;
+// A rig in hand counts toward LIMIT until it turns out to be skipped.
+let next=0,made=0,busy=0,stop=null;
 async function worker(){
-  while(!stop&&next<todo.length&&made<limit){
-    const f=todo[next++];
+  while(!stop&&next<todo.length&&made+busy<limit){
+    const f=todo[next++];busy++;
     try{if(await copy(f)==='wrote')made++;}
     catch(error){stop=error;}
+    busy--;
     await save();
   }
 }
