@@ -1,0 +1,41 @@
+{
+ "rigs": {
+  "908696d2dcb765c23aa87e4dda50a113795b24fb8fa97c3aa241c8936e8d492c": {
+   "file": "908696d2dcb765c23aa87e4dda50a113795b24fb8fa97c3aa241c8936e8d492c.glb",
+   "bytes": 5503692,
+   "sha256": "aee5734e87d7c22611e25d74a552db601e139567a9f1e97861c48cb5d95c949d",
+   "sourceBytes": 10672376,
+   "source": "cast/joss_ell"
+  },
+  "c83e3be0d11f90e46354fc4c979f5fd99647379aabc7341b83ef3878a5045f4e": {
+   "file": "c83e3be0d11f90e46354fc4c979f5fd99647379aabc7341b83ef3878a5045f4e.glb",
+   "bytes": 8532704,
+   "sha256": "da074c02da4cd076286b3e5676b186b54323c97e0c6a8dce4ab7489040040e16",
+   "sourceBytes": 21769672,
+   "source": "cast/alma_tern"
+  },
+  "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8": {
+   "file": "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8.glb",
+   "bytes": 4911492,
+   "sha256": "eda43fc9189e5d95a07375243df2347f232fec5a6721af41f7cb8af25b3c2fa2",
+   "sourceBytes": 8643344,
+   "source": "cast/mira_croft"
+  },
+  "e0ccfacf2f5e649fcc5ef16f3bb19d98f2a236c750377c5ca741c83568e56f8b": {
+   "file": "e0ccfacf2f5e649fcc5ef16f3bb19d98f2a236c750377c5ca741c83568e56f8b.glb",
+   "bytes": 5450492,
+   "sha256": "4a7d5d185cb463984088c0ebc309326a46a211a3fc3d94b418ace030db9cc376",
+   "sourceBytes": 10867716,
+   "source": "cast/fenn_kiver"
+  },
+  "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29": {
+   "file": "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29.glb",
+   "bytes": 4129232,
+   "sha256": "cc7f2f7bd658d4b422922d71514e198799ce9fda59d14dc1aa0e1296b3907333",
+   "sourceBytes": 7253960,
+   "source": "cast/una_dorr"
+  }
+ },
+ "skipped": {},
+ "note": "Lossless meshopt copies of catalog rigs, keyed by the SHA-256 of the source rig. Built by tools/gallery/catalog-rigs.mjs."
+}
