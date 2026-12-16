@@ -58,6 +58,8 @@ regionSelect.onchange=tierSelect.onchange=()=>{
 };
 const warden=await load('bell-warden',-1.6,.4,Math.PI/2,2.25);
 const latch=await load('knucklelatch',1.9,-.5,-Math.PI/2,2.15);
+// ?fighters=4 fills the room for the frame-time check: four fighters, as in a full party fight.
+if(Number(params.get('fighters'))>=4){await load('bell-warden',-3.4,2.3,Math.PI/3,2.25);await load('knucklelatch',3.7,2,-Math.PI/2.5,2.15);}
 warning.position.set(warden.position.x+.3,.03,warden.position.z);warningFill.position.copy(warning.position);
 playerRing.position.set(warden.position.x,.02,warden.position.z);
 
@@ -77,7 +79,16 @@ window.lab={
   // Render the frame at time t after warming the animation and settling.
   frame(t,{settle=1}={}){world.settle(settle);frame(t,1/60);return true;},
   setRegion(name){regionSelect.value=name;apply();},
-  setTier(name){governor=createGovernor({locked:name});apply();}
+  setTier(name){governor=createGovernor({locked:name});apply();},
+  // Milliseconds per frame over n frames, waiting for the GPU after each one.
+  bench(n=60){
+    const gl=renderer.getContext(),px=new Uint8Array(4);
+    frame(5,1/60);gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);
+    const times=[];
+    for(let i=0;i<n;i++){const a=performance.now();frame(5+i/60,1/60);gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,px);times.push(performance.now()-a);}
+    times.sort((x,y)=>x-y);return {median:times[n>>1],p90:times[Math.floor(n*.9)]};
+  },
+  world
 };
 if(!shot){
   const loop=now=>{

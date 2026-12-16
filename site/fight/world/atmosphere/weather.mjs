@@ -93,10 +93,55 @@ function layer(kind,capacity){
   return {mesh,uniforms,geometry:g,capacity};
 }
 
+// Rain splashes: flat rings on the ground, one per seed, each opening and
+// fading on its own short cycle. Like the drops they hold no state.
+const splashVertex=`
+attribute vec2 corner;attribute vec4 seed;
+uniform float time,ground;uniform vec3 focus,box;
+varying vec2 vCorner;varying float vAge,vFade;
+void main(){
+  float cycle=.45+.35*seed.z;
+  float age=fract(time/cycle+seed.w);
+  // Each cycle lands somewhere new in the box around the fight.
+  float n=floor(time/cycle+seed.w);
+  vec2 jitter=fract(vec2(sin(n*12.9898+seed.x*78.2),sin(n*39.346+seed.y*11.1))*43758.5453);
+  vec2 xz=focus.xz+(fract(seed.xy+jitter)-.5)*box.xz;
+  float r=.05+.16*age;
+  vec3 p=vec3(xz.x+corner.x*r*2.0,ground,xz.y+corner.y*r*2.0);
+  vCorner=corner;vAge=age;
+  vFade=smoothstep(2.0,5.0,distance(p,cameraPosition));
+  gl_Position=projectionMatrix*viewMatrix*vec4(p,1.0);
+}`;
+const splashFragment=`
+uniform float alpha;varying vec2 vCorner;varying float vAge,vFade;
+void main(){
+  float d=length(vCorner*2.0);
+  float ring=1.0-smoothstep(.0,.16,abs(d-.82));
+  float a=ring*(1.0-vAge)*(1.0-vAge)*alpha*vFade;
+  if(a<.004)discard;
+  gl_FragColor=vec4(vec3(.82,.88,.95),a);
+}`;
+export const splashShare=.22;
+function splashes(capacity){
+  const g=new T.InstancedBufferGeometry();
+  g.setAttribute('position',new T.Float32BufferAttribute(new Array(12).fill(0),3));
+  g.setAttribute('corner',new T.Float32BufferAttribute([-.5,-.5,.5,-.5,.5,.5,-.5,.5],2));
+  g.setIndex([0,1,2,0,2,3]);
+  g.setAttribute('seed',new T.InstancedBufferAttribute(seeds(capacity,4421),4));
+  g.instanceCount=0;
+  const uniforms={time:{value:0},ground:{value:.005},focus:{value:new T.Vector3()},box:{value:new T.Vector3(26,9,20)},alpha:{value:.5}};
+  const mesh=new T.Mesh(g,new T.ShaderMaterial({uniforms,vertexShader:splashVertex,fragmentShader:splashFragment,
+    transparent:true,depthWrite:false,fog:false}));
+  mesh.frustumCulled=false;mesh.renderOrder=4;
+  return {mesh,uniforms,geometry:g,capacity};
+}
+
 export function createWeather(maxParticles=60000){
   const layers=Object.fromEntries(Object.keys(kinds).map(k=>[k,layer(k,maxParticles)]));
+  const splash=splashes(Math.round(maxParticles*splashShare));
   const root=new T.Group();
   for(const l of Object.values(layers))root.add(l.mesh);
+  root.add(splash.mesh);
   return {
     root,layers,
     // Particle count for each kind = tier budget × share × intensity.
@@ -106,7 +151,10 @@ export function createWeather(maxParticles=60000){
         l.geometry.instanceCount=w?Math.min(l.capacity,Math.round(tier.particles*weatherShare[kind]*w.intensity)):0;
         l.mesh.visible=l.geometry.instanceCount>0;
       }
+      splash.geometry.instanceCount=Math.min(splash.capacity,Math.round(layers.rain.geometry.instanceCount*splashShare*4));
+      splash.mesh.visible=splash.geometry.instanceCount>0;
     },
+    splash,
     update(t,wind,focus){
       for(const l of Object.values(layers)){
         if(!l.mesh.visible)continue;
@@ -116,6 +164,7 @@ export function createWeather(maxParticles=60000){
         l.uniforms.gust.value=wind.gust;
         l.uniforms.focus.value.set(focus.x,4.2,focus.z);
       }
+      if(splash.mesh.visible){splash.uniforms.time.value=t;splash.uniforms.focus.value.set(focus.x,0,focus.z);}
     }
   };
 }

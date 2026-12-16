@@ -11,13 +11,19 @@ import { SMAAPass } from 'three/addons/postprocessing/SMAAPass.js';
 // darker in the shadows to keep the image punchy rather than washed out.
 const GradeShader={
   uniforms:{tDiffuse:{value:null},saturation:{value:1},contrast:{value:1},gamma:{value:1},
-    tint:{value:new T.Color(1,1,1)},shadow:{value:new T.Color(0x2a1830)},low:{value:new T.Color(0x4a1c1e)},vignette:{value:.32},grain:{value:.035},time:{value:0}},
+    heat:{value:0},tint:{value:new T.Color(1,1,1)},shadow:{value:new T.Color(0x2a1830)},low:{value:new T.Color(0x4a1c1e)},vignette:{value:.32},grain:{value:.035},time:{value:0}},
   vertexShader:`varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}`,
   fragmentShader:`
-uniform sampler2D tDiffuse;uniform float saturation,contrast,gamma,vignette,grain,time;uniform vec3 tint,shadow,low;varying vec2 vUv;
+uniform sampler2D tDiffuse;uniform float saturation,contrast,gamma,vignette,grain,time,heat;uniform vec3 tint,shadow,low;varying vec2 vUv;
 float hash(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
 void main(){
-  vec4 c=texture2D(tDiffuse,vUv);
+  // Heat shimmer over hot ground: a rising ripple, strongest low in the frame.
+  vec2 uv=vUv;
+  if(heat>0.0){
+    float lowFrame=1.0-smoothstep(.2,.85,vUv.y);
+    uv+=heat*lowFrame*vec2(sin(vUv.y*140.0-time*7.0)+.5*sin(vUv.x*61.0+time*3.1),cos(vUv.y*97.0-time*5.3))*.0016;
+  }
+  vec4 c=texture2D(tDiffuse,uv);
   vec3 col=c.rgb;
   float l=dot(col,vec3(.2126,.7152,.0722));
   col=mix(vec3(l),col,saturation);
@@ -35,7 +41,7 @@ void main(){
 }`
 };
 
-export function createPost(renderer,scene,camera){
+export function createPost(renderer,scene,camera,shafts){
   const size=renderer.getDrawingBufferSize(new T.Vector2());
   const target=new T.WebGLRenderTarget(size.x,size.y,{type:T.HalfFloatType,samples:4});
   const composer=new EffectComposer(renderer,target);
@@ -44,9 +50,12 @@ export function createPost(renderer,scene,camera){
   const output=new OutputPass();
   const grade=new ShaderPass(GradeShader);
   const smaa=new SMAAPass(size.x,size.y);
-  for(const pass of [render,bloom,output,grade,smaa])composer.addPass(pass);
+  // The march works on scene light before bloom, so lit air glows a little.
+  const march=new ShaderPass(shafts.MarchShader);
+  march.uniforms=shafts.uniforms;march.material.uniforms=shafts.uniforms;
+  for(const pass of [render,march,bloom,output,grade,smaa])composer.addPass(pass);
   return {
-    composer,bloom,grade,
+    composer,bloom,grade,march,
     apply(preset,tier){
       const g=preset.grade;
       grade.uniforms.saturation.value=g.saturation;
@@ -54,6 +63,7 @@ export function createPost(renderer,scene,camera){
       grade.uniforms.gamma.value=g.gamma;
       grade.uniforms.tint.value.set(g.tint);
       grade.uniforms.shadow.value.set(g.shadow);grade.uniforms.low.value.set(g.low);
+      grade.uniforms.heat.value=preset.features.lava;
       bloom.enabled=tier.bloom;
       smaa.enabled=tier.smaa;
       // Hardware multisampling on the scene target removes stair-stepping on

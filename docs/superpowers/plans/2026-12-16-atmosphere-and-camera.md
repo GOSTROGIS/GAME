@@ -57,19 +57,21 @@
 - [x] Lab page loads the Bell Warden, builds the coast room, follows it with the camera, runs the post stack and shows the chosen tier.
 - [x] Screenshot Ultra and Low. Check: no jagged edges, fog thins with height, warnings visible.
 - [x] Camera pitch decided: 40° gameplay, 32° reveals (owner delegated the choice).
-- [ ] Commit.
+- [x] Commit.
 
 ### Task 4: Weather and wind
-- [ ] Rain streaks with splashes, snow with accumulation, blizzard gust waves, embers with heat shimmer, salt dust and spores, all driven by the shared wind. Particle counts follow the tier table.
-- [ ] Screenshots per weather kind. Commit.
+- [x] Rain streaks with splashes, snow with accumulation, blizzard gust waves, embers with heat shimmer, salt dust and spores, all driven by the shared wind. Particle counts follow the tier table.
+- [x] Screenshots per weather kind. Commit.
 
 ### Task 5: Water and surfaces
-- [ ] Reflective water by tier, ripple rings from footsteps and impacts, foam at the shore, wetness, frost and ice.
-- [ ] Screenshots. Commit.
+- [x] Reflective water by tier, ripple rings from footsteps and impacts, foam at the shore, wetness, frost and ice.
+- [x] Screenshots. Commit.
 
 ### Task 6: Rooms, light shafts and ambient life for all six styles
-- [ ] Soft-edged shells and props per style, light shafts by tier, ambient life.
-- [ ] Screenshots of all six on Ultra and Low. Frame-time check: four fighters and heavy weather. Commit.
+- [x] Soft-edged shells and props per style, light shafts by tier, ambient life.
+- [x] Screenshots of all six on Ultra and Low. Frame-time check: four fighters and heavy weather. Commit.
+  Shafts: Ultra and High raymarch the sun's shadow map (48 and 20 steps) with a forward-scattering phase, lanterns add lit air; Medium draws beam meshes only for a sun above 25 degrees; Low has none.
+  Frame-time check (2026-12-16, `BENCH=20 node tools/gallery/shoot-lab.mjs`, four fighters, Dunmire rain and Veil Coast Frontier snow) ran on the headless software renderer, so only the ratios mean anything: Ultra costs about 7 times Low, High about 5 times, Medium about 3 times. Absolute frame times need a check on a real GPU; the governor steps down when the median passes 18.5 ms.
 
 ### Task 6b: Canon region atmospheres
 - [x] All 22 regions get a distinct look recorded in `docs/REGION-ATMOSPHERES.md`, which is canon.

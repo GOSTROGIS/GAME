@@ -8,6 +8,7 @@ import { applySurface, surfaceUniforms } from './atmosphere/surface.mjs';
 import { createPost } from './atmosphere/post.mjs';
 import { buildRoom, propUniforms } from './rooms.mjs';
 import { createLife } from './atmosphere/life.mjs';
+import { createShafts } from './atmosphere/shafts.mjs';
 import { windAt } from './wind.mjs';
 import { tiers } from './quality.mjs';
 
@@ -32,10 +33,11 @@ export function createAtmosphere(renderer){
   const weather=createWeather(tiers.ultra.particles);scene.add(weather.root);
   const water=createWater();scene.add(water.mesh);
   const life=createLife();scene.add(life.root);
+  const shafts=createShafts();scene.add(shafts.beams);
   let room=null,preset=null,tier=null;
   const state={settle:0};
   const api={
-    scene,sun,water,weather,
+    scene,sun,water,weather,shafts,life,
     get preset(){return preset;},get tier(){return tier;},get room(){return room;},
     apply(nextPreset,tierName,camera){
       const changed=nextPreset!==preset;
@@ -61,7 +63,9 @@ export function createAtmosphere(renderer){
       sun.shadow.map?.dispose();sun.shadow.map=null;
       renderer.shadowMap.type=tier.softShadows?T.PCFSoftShadowMap:T.PCFShadowMap;
       renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio??1,tier.pixelRatio));
-      if(!api.post)api.post=createPost(renderer,scene,camera);
+      shafts.apply(preset,tier,dir,room.lights.map(l=>l.position),room.halfSize);
+      for(const l of room.lights)l.userData.base??=l.intensity;
+      if(!api.post)api.post=createPost(renderer,scene,camera,shafts);
       api.post.apply(preset,tier);
       return api;
     },
@@ -77,11 +81,13 @@ export function createAtmosphere(renderer){
       water.update(t,wind);
       sun.target.position.set(focus.x,0,focus.z);
       sun.position.set(focus.x,0,focus.z).addScaledVector(sky.mesh.material.uniforms.sunDir.value,30);
-      for(const l of room.lights)l.intensity=6*(.85+.15*Math.sin(t*9+l.position.x*3)*Math.sin(t*5.3+l.position.z));
+      for(const l of room.lights)l.intensity=l.userData.base*(.85+.15*Math.sin(t*9+l.position.x*3)*Math.sin(t*5.3+l.position.z));
+      shafts.update(t);
       return wind;
     },
     render(t,camera){
       water.reflect(renderer,scene,camera);
+      api.post.march.enabled=shafts.prepare(renderer,scene,camera,sun,[weather.root,life.root,sky.mesh,shafts.beams,water.mesh]);
       api.post.render(t);
     },
     // Jump the snow and frost build-up, 0 to 1, for previews and screenshots.

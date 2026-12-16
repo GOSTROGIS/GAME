@@ -38,10 +38,17 @@ page.on('request',async r=>{
 page.on('pageerror',e=>console.error('page error:',e.message));
 page.on('console',m=>{if(m.type()==='error'||m.type()==='warning')console.error('console:',m.text());});
 for(const region of regionList.split(','))for(const tier of tierList.split(',')){
-  await page.goto(`http://127.0.0.1:${port}/fight/lab/?shot=1&region=${encodeURIComponent(region)}&tier=${tier}&pitch=${pitch}`);
+  await page.goto(`http://127.0.0.1:${port}/fight/lab/?shot=1&region=${encodeURIComponent(region)}&tier=${tier}&pitch=${pitch}${process.env.BENCH?'&fighters=4':''}`);
   await page.waitForFunction('window.lab?.ready',{timeout:240000});
+  // SHOT_EVAL runs in the page before the frames, for side-by-side diagnosis; SHOT_SUFFIX names the variant.
+  if(process.env.SHOT_EVAL)await page.evaluate(process.env.SHOT_EVAL);
+  // BENCH=n times n frames with four fighters instead of taking a screenshot.
+  if(process.env.BENCH){
+    const r=await page.evaluate(n=>window.lab.bench(n),Number(process.env.BENCH));
+    console.log(`bench ${region} ${tier}: median ${r.median.toFixed(1)} ms, p90 ${r.p90.toFixed(1)} ms`);continue;
+  }
   for(const t of [3.8,3.85,3.9,4])await page.evaluate(t=>window.lab.frame(t),t);
-  const name=`${region.replace(/\W+/g,'-').toLowerCase()}-${tier}${pitch==='40'?'':'-pitch'+pitch}.png`;
+  const name=`${region.replace(/\W+/g,'-').toLowerCase()}-${tier}${pitch==='40'?'':'-pitch'+pitch}${process.env.SHOT_SUFFIX??''}.png`;
   await page.screenshot({path:join(out,name)});
   console.log('wrote',name);
 }
