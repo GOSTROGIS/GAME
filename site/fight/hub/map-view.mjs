@@ -125,9 +125,16 @@ export function drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette
   for(const n of order){
     const p=toScreen(L,n),isOpen=open.has(n.id);
     const label=n.id+'  '+numerals[n.tier-1],tw=ctx.measureText(label).width,h=fs*1.1,gap=r*1.5;
-    const spots=[[p.x+gap,p.y,'left'],[p.x-gap,p.y,'right'],[p.x,p.y-gap-h*.2,'center'],[p.x,p.y+gap+h*.2,'center']];
+    const d=gap*.75;
+    const spots=[[p.x+gap,p.y,'left'],[p.x-gap,p.y,'right'],[p.x,p.y-gap-h*.2,'center'],[p.x,p.y+gap+h*.2,'center'],
+      [p.x+d,p.y-d-h*.3,'left'],[p.x+d,p.y+d+h*.3,'left'],[p.x-d,p.y-d-h*.3,'right'],[p.x-d,p.y+d+h*.3,'right']];
     const box=([x,y,align])=>{const x0=align==='left'?x:align==='right'?x-tw:x-tw/2;return {x0,y0:y-h/2,x1:x0+tw,y1:y+h/2};};
-    const spot=spots.find(s=>!hits(box(s)))??spots[0];
+    // A locked region with no clear spot drops its name: the node stays, and
+    // the panel names it when the walker reaches it. Open and selected regions
+    // always keep theirs.
+    const free=spots.find(s=>!hits(box(s)));
+    if(!free&&!isOpen&&n.id!==selected)continue;
+    const spot=free??spots[0];
     taken.push(box(spot));
     ctx.textAlign=spot[2];
     ctx.globalAlpha=isOpen?.85:.5;ctx.lineWidth=fs*.28;ctx.strokeStyle=P.well;
