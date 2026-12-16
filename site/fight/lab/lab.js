@@ -102,23 +102,33 @@ window.lab={
 // the pace a browser gives a hidden or covered window, restarts that tier's sample.
 const measure=params.has('measure')&&!shot;
 const report=document.createElement('div');report.id='measure';
-let mTier=0,mFrames=0,mTimes=[];const mOrder=['ultra','high','medium','low'],mResult={};
-function measureStart(){governor=createGovernor({locked:mOrder[mTier]});tierSelect.value=mOrder[mTier];apply();mFrames=0;mTimes=[];}
+let mTier=0,mFrames=0,mTimes=[];const mOrder=['ultra','high','medium','low','low-direct','low-70'],mResult={};
+// The last two runs are candidate fixes for Low: no post chain at all, and the post chain at 70% resolution.
+const mLabel={'low-direct':'LOW without post','low-70':'LOW post at 70%'};
+function measureStart(){
+  const name=mOrder[mTier],tier=name.startsWith('low')?'low':name;
+  world.direct=false;world.post?.setScale(1);
+  governor=createGovernor({locked:tier});tierSelect.value=tier;apply();
+  if(name==='low-direct')world.direct=true;
+  if(name==='low-70')world.post.setScale(.7);
+  mFrames=0;mTimes=[];
+}
 if(measure){document.body.append(report);measureStart();}
 function measureStep(dtMs){
   if(mTier>=mOrder.length)return;
   mFrames++;
   if(dtMs>900){mFrames=0;mTimes=[];}
   else if(mFrames>90)mTimes.push(dtMs);
-  report.textContent='Measuring '+mOrder[mTier].toUpperCase()+' · '+Math.min(100,Math.round(mTimes.length/2.4))+'% · keep this window in front';
+  report.textContent='Measuring '+(mLabel[mOrder[mTier]]??mOrder[mTier].toUpperCase())+' ('+(mTier+1)+' of '+mOrder.length+')'+' · '+Math.min(100,Math.round(mTimes.length/2.4))+'% · keep this window in front';
   if(mTimes.length<240)return;
   const t=mTimes.slice().sort((a,b)=>a-b);
   mResult[mOrder[mTier]]={fps:Math.round(1000/t[120]),medianMs:+t[120].toFixed(1),p90Ms:+t[216].toFixed(1)};
   if(++mTier<mOrder.length){measureStart();return;}
   const gl=renderer.getContext(),info=gl.getExtension('WEBGL_debug_renderer_info');
   const gpu=info?gl.getParameter(info.UNMASKED_RENDERER_WEBGL):'unknown GPU';
-  report.innerHTML='<b>'+regionSelect.value+' · '+innerWidth+'×'+innerHeight+' · '+gpu+'</b><br>'+mOrder.map(k=>k.toUpperCase()+' '+mResult[k].fps+' fps ('+mResult[k].medianMs+' ms, p90 '+mResult[k].p90Ms+')').join('<br>');
+  report.innerHTML='<b>'+regionSelect.value+' · '+innerWidth+'×'+innerHeight+' · '+gpu+'</b><br>'+mOrder.map(k=>(mLabel[k]??k.toUpperCase())+' '+mResult[k].fps+' fps ('+mResult[k].medianMs+' ms, p90 '+mResult[k].p90Ms+')').join('<br>');
   window.lab.measured={gpu,size:[innerWidth,innerHeight],dpr:devicePixelRatio,region:regionSelect.value,...mResult};
+  world.direct=false;world.post.setScale(1);
   governor=createGovernor({locked:null});tierSelect.value='auto';apply();
 }
 if(!shot){

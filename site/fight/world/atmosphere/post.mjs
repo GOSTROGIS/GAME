@@ -72,6 +72,8 @@ export function createPost(renderer,scene,camera,shafts){
       for(const rt of [composer.renderTarget1,composer.renderTarget2])if(rt.samples!==samples){rt.samples=samples;rt.dispose();}
     },
     setSize(w,h){composer.setSize(w,h);},
+    // Draw the post chain at a fraction of the canvas resolution; the last pass scales up to the screen.
+    setScale(scale){const w=renderer.getSize(new T.Vector2());composer.setPixelRatio(renderer.getPixelRatio()*scale);composer.setSize(w.x,w.y);},
     render(t){grade.uniforms.time.value=t;composer.render();}
   };
 }

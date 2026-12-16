@@ -37,7 +37,7 @@ export function createAtmosphere(renderer){
   let room=null,preset=null,tier=null;
   const state={settle:0};
   const api={
-    scene,sun,water,weather,shafts,life,
+    scene,sun,water,weather,shafts,life,direct:false,
     get preset(){return preset;},get tier(){return tier;},get room(){return room;},
     apply(nextPreset,tierName,camera){
       const changed=nextPreset!==preset;
@@ -88,7 +88,9 @@ export function createAtmosphere(renderer){
     render(t,camera){
       water.reflect(renderer,scene,camera);
       api.post.march.enabled=shafts.prepare(renderer,scene,camera,sun,[weather.root,life.root,sky.mesh,shafts.beams,water.mesh]);
-      api.post.render(t);
+      // direct: skip the post chain and let the renderer tone-map straight to the screen.
+      if(api.direct){renderer.setRenderTarget(null);renderer.render(scene,camera);}
+      else api.post.render(t);
     },
     // Jump the snow and frost build-up, 0 to 1, for previews and screenshots.
     settle(v){state.settle=v;},
