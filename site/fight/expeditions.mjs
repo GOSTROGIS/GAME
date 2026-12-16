@@ -1,3 +1,4 @@
+import { gameStorage } from './platform/storage.mjs';
 // Every floor is a full Yard encounter. Floor numbers double as mastery depths,
 // so preserve route IDs and order across content updates.
 function route(id,name,region,lore,hazard,stages){
@@ -80,7 +81,7 @@ export function createExpeditions(storage){
     if(!records.has(key)){
       let data,saved=true;
       try{
-        data=JSON.parse((storage??globalThis.localStorage).getItem(key));
+        data=JSON.parse((storage??gameStorage()).getItem(key));
       }catch{saved=false;}
       const depth=Number.isInteger(data?.depth)&&data.depth>=1&&data.depth<=dungeon.floors.length?data.depth:1;
       const clears=Number.isSafeInteger(data?.clears)&&data.clears>=0?data.clears:0;
@@ -123,7 +124,7 @@ export function createExpeditions(storage){
     const key=prefix+playerId+':'+id;
     let saved=true;
     try{
-      (storage??globalThis.localStorage).setItem(key,JSON.stringify(next));
+      (storage??gameStorage()).setItem(key,JSON.stringify(next));
     }catch{saved=false;}
     records.set(key,{...next,saved});
     const result=final?state.dungeon.name+' cleared ×'+next.clears:'Next · '+state.dungeon.floors[depth].name;

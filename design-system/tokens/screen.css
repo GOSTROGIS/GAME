@@ -1,0 +1,50 @@
+/* SCREEN
+   One interface that reads the same on a laptop, a Steam Deck at 1280 x 800
+   and a television across the room. Game surfaces load this sheet after the
+   four canonical ones. The production client does not import it.
+
+   The shell sets two values on the root element and nothing else:
+     --ui-scale    from the window height, 1 at 800 px tall, up to 2.25
+     --text-scale  the player's text-size option, 1, 1.25 or 1.5
+   Without a shell both stay 1 and every token below equals its desktop size.
+
+   Anything a player must read to proceed uses the --read-* type, which never
+   falls below 12 px at 1280 x 800 (Valve recommends 12 px, the hard floor is
+   9 px) and reaches about 26 px body text on a 1080p television at text size
+   1.25. The 8 px tracked labels stay decorative, as the foundations say. */
+
+:root {
+  --ui-scale: 1;
+  --text-scale: 1;
+  --read-scale: calc(var(--ui-scale) * var(--text-scale));
+
+  /* Title-safe inset. Televisions may crop the outer edge, so fixed overlays
+     keep 2.5 percent in from each side (48 x 27 px at 1080p), never less than
+     the desktop HUD gutters or the device's own safe area. */
+  --safe-x: max(var(--hud-gutter), 2.5vw, env(safe-area-inset-left, 0px));
+  --safe-y: max(var(--hud-top), 2.5vh, env(safe-area-inset-top, 0px));
+
+  /* Readable type. Same families and jobs as typography.css. */
+  --read-display: 400 calc(54px * var(--read-scale)) / 1.05 var(--display);
+  --read-heading: 400 calc(27px * var(--read-scale)) / 1.15 var(--display);
+  --read-title: 500 calc(20px * var(--read-scale)) / 1.2 var(--display);
+  --read-label: 500 calc(13px * var(--read-scale)) / 1.3 var(--display);
+  --read-button: 600 calc(15px * var(--read-scale)) var(--display);
+  --read-body: calc(17px * var(--read-scale)) / 1.45 var(--serif);
+  --read-caption: italic calc(16px * var(--read-scale)) / 1.4 var(--serif);
+  --read-key: 500 calc(13px * var(--read-scale)) var(--sans);
+  --read-count: 600 calc(13px * var(--read-scale)) var(--sans);
+  --read-meta: calc(12px * var(--read-scale)) / 1.35 var(--sans);
+
+  /* Scaled anchors for game overlays. */
+  --read-col: calc(var(--hud-col-side) * var(--ui-scale));
+  --read-control-h: calc(var(--touch-min) * var(--read-scale));
+  --read-slot: calc(var(--space-13) * var(--read-scale));
+  --read-gap: calc(var(--space-3) * var(--ui-scale));
+  --read-pad: calc(var(--space-9) * var(--ui-scale));
+
+  /* Focus. The foundations' 2 px gold ring at 3 px offset, thickened with the
+     screen so it stays visible from a couch. */
+  --focus-ring-w: max(2px, calc(2px * var(--ui-scale)));
+  --focus-ring-offset: 3px;
+}

@@ -1,6 +1,7 @@
 import { disciplines } from './disciplines.mjs';
 import { readMastery, levels, threshold, skillCap, victory } from './mastery.mjs';
 import { attributes, battleStats, baseRank, maxRank } from './stats.mjs';
+import { gameStorage } from './platform/storage.mjs';
 
 const saveKey='hollow-march:yard-growth:v1';
 const hints={
@@ -114,11 +115,11 @@ export function createGrowth({onChange}){
   let build,player,enemy,locked=false,summary='';
 
   function read(key){
-    try {return JSON.parse(localStorage.getItem(key));}
+    try {return JSON.parse(gameStorage().getItem(key));}
     catch {return null;}
   }
   function write(key,value){
-    try {localStorage.setItem(key,JSON.stringify(value));}
+    try {gameStorage().setItem(key,JSON.stringify(value));}
     catch {get('#unsaved').hidden=false;}
   }
   function select(id){

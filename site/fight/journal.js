@@ -1,8 +1,12 @@
+// Inlined into fight/journal/index.html as a module script, so these
+// imports resolve from that page.
+import '../platform/boot.mjs';
+import { gameStorage } from '../platform/storage.mjs';
 (() => {
   const byId=id=>document.getElementById(id);
   const select=byId('place'),pages=Array.from(document.querySelectorAll('article'));
   const params=new URLSearchParams(location.search);
-  const read=key=>{try{return localStorage.getItem(key);}catch{return null;}};
+  const read=key=>{try{return gameStorage()?.getItem(key)??null;}catch{return null;}};
   const id=params.get('player')||read('hollow-march:yard-player:v1')||'bell-warden';
   const key='hollow-march:yard-growth:v1'+(id==='bell-warden'?'':':'+id);
   let record;

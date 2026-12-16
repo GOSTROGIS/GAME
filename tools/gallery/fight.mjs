@@ -35,6 +35,11 @@ export async function publishFight(root,out){
     }
     await copyFile(resolve(src,name),resolve(dest,name));
   }
+  // The field journal loads the save store and shell as plain modules, so the
+  // platform layer is published beside the bundle as well as inside it.
+  await mkdir(resolve(dest,'platform'),{recursive:true});
+  for(const name of ['boot.mjs','storage.mjs','shell.mjs','input.mjs'])
+    await copyFile(resolve(src,'platform',name),resolve(dest,'platform',name));
   for(const file of new Set(Array.from(fittings.values(),f=>f.file))){
     const name='assets/'+file;
     const gear=await readFile(resolve(src,name));
@@ -50,5 +55,5 @@ export async function publishFight(root,out){
   await build({root,configFile:false,logLevel:'warn',resolve:{alias:[
     {find:/^three$/,replacement:resolve(three,'three.module.js')},
     {find:/^three\/addons\//,replacement:resolve(three,'../examples/jsm')+'/'}
-  ]},build:{outDir:dest,emptyOutDir:false,lib:{entry:resolve(src,'fight.js'),formats:['es'],fileName:()=>'fight.js'}}});
+  ]},build:{outDir:dest,emptyOutDir:false,target:'es2022',lib:{entry:resolve(src,'fight.js'),formats:['es'],fileName:()=>'fight.js'}}});
 }

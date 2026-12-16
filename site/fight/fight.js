@@ -1,3 +1,5 @@
+import { storage as gameSaves, shell } from './platform/boot.mjs';
+import { gameStorage } from './platform/storage.mjs';
 import { procession, dressShadows } from './procession.mjs';
 import { createExpeditions, dungeons } from './expeditions.mjs';
 import { createScenery } from './scenery.mjs';
@@ -35,7 +37,7 @@ for(const [id,label] of [['origins','Origins'],['people','Factionless'],['cast',
 }
 for(const node of chooser.children)player.append(node.cloneNode(true));
 let selected=params.get('player');
-try{selected??=localStorage.getItem(saveKey);}catch{}
+try{selected??=gameStorage().getItem(saveKey);}catch{}
 if(Object.hasOwn(fighters,selected))player.value=selected;
 if(Object.hasOwn(opponents,params.get('opponent')))chooser.value=params.get('opponent');
 // Older links can include an ignored beast tier on a person. Only
@@ -54,7 +56,7 @@ progression.select(player.value);
 // so a floor cleared in another tab shows up here. Without storage nothing
 // can be owned or saved, so the wardrobe stays free.
 let dungeonSave=null;
-try{dungeonSave=createStore(localStorage);}catch{}
+dungeonSave=createStore(gameSaves);
 const ownedGear=()=>{try{return dungeonSave?ownedSet(dungeonSave.load()):null;}catch{return null;}};
 const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth,getCustom:()=>progression.custom,getTier:()=>Number(tier.value),getOwned:ownedGear});
 const journeys=createExpeditions();
@@ -191,7 +193,7 @@ function refit(configuring=false){
 function configure(event){
   if(world.playerId!==player.value){
     progression.select(player.value);
-    try{localStorage.setItem(saveKey,player.value);}catch{}
+    try{gameStorage().setItem(saveKey,player.value);}catch{}
   }
   // Training ranks and beast markings have independent meanings.
   if(event?.target===chooser&&(!!challengerTraining(world.opponent)!==!!challengerTraining(chooser.value)||(world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses')))tier.selectedIndex=0;

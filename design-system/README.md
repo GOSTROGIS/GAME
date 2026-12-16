@@ -150,6 +150,15 @@ slots), and a shell minimum of 920&times;620. A new overlay reuses an existing
 anchor rather than inventing a position. One breakpoint at 1100px, where columns
 narrow and the hint strip is hidden entirely.
 
+**Screens and televisions.** Game surfaces (the Sill Yard, its dungeon and
+the March map) also load `tokens/screen.css`. The shell sets `--ui-scale` from
+the window height and `--text-scale` from the player's text-size option, and
+everything a player must read to proceed uses the `--read-*` type: never under
+12px at 1280&times;800, about 26px body text on a 1080p television at text size
+1.25. Fixed overlays sit inside `--safe-x` and `--safe-y`, the title-safe inset
+a television will not crop. The production client keeps the four canonical
+sheets only.
+
 **Accessibility floor.** 44px minimum on interactive controls. Two components
 sit deliberately below it — the 34px swatch and 28px stepper — and are dense
 desktop only. The 8px tracked labels are the system's signature and its main
@@ -205,6 +214,8 @@ title treatment is type: "The Hollow" in `--bone-bright` with "March" in
 | `tokens/typography.css` | Three families, composite scale, tracking |
 | `tokens/spacing.css` | Space scale, HUD/modal/dialogue anchors, touch floor |
 | `tokens/effects.css` | Fills, shadows, texture, grading, motion, keyframes |
+| `tokens/screen.css` | Game-surface layer: UI and text scale, title-safe inset, readable type, focus ring |
+| `tokens/fonts.css` | The three families from `assets/fonts/`, no font CDN |
 | `components/` | 60 reference primitives in 12 groups |
 | `guidelines/` | 20 foundation specimen cards |
 | `ui_kits/game-client/` | Interactive title, creator, HUD, panels, dialogue and defeat examples |
@@ -272,9 +283,11 @@ surfaces; encounter work uses the dedicated turn primitives above.
 
 ## Caveats
 
-- **Fonts are CDN-linked, not vendored.** Cinzel, IM Fell English and Inter are
-  loaded from Google Fonts by `styles.css`. The binaries are not committed
-  here, so this system needs network access on first paint. Check fallback metrics when the network is unavailable.
+- **Fonts are vendored outside this folder.** Cinzel, IM Fell English and Inter
+  are loaded by `tokens/fonts.css` from the repository's `assets/fonts/`, with
+  their OFL licences. The design system stays text-only. The root `styles.css`
+  still loads them from Google Fonts until the production client adopts the
+  font sheet.
 - **Runtime namespace assumed.** Card files mount from `window.HollowMarch`.
   If the compiler assigns a different namespace, that string is the only thing
   needing a find-and-replace.

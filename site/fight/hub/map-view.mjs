@@ -2,15 +2,20 @@
 // of the map data, the progress and the canvas size, so the page owns only
 // state and input.
 
-// The relief is scaled so every node sits inside the safe area, the inner
-// 90 percent of the screen a television may not crop.
-export function layoutFor(map,w,h){
+// The relief is scaled so every node and its label sit in the free area:
+// inside the title-safe inset and clear of the page's own overlays (the title
+// block above, the prompt bar below), given as insets in canvas pixels.
+export function layoutFor(map,w,h,inset={}){
   const [mw,mh]=map.size;
+  const {top=h*.05,bottom=h*.05,left=w*.05,right=w*.05,label=360}=inset;
   const xs=map.nodes.map(n=>n.x*mw),ys=map.nodes.map(n=>n.y*mh);
-  const pad=.05,cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2;
-  const spanX=Math.max(...xs)-Math.min(...xs)+360,spanY=Math.max(...ys)-Math.min(...ys)+140;
-  const scale=Math.min(w*(1-2*pad)/spanX,h*(1-2*pad)/spanY);
-  return {scale,ox:w/2-cx*scale,oy:h/2-cy*scale,w,h,mw,mh};
+  const minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);
+  // Labels run to the right of their node, so the right edge needs room for one.
+  const freeW=Math.max(1,w-left-right),freeH=Math.max(1,h-top-bottom);
+  const scale=Math.min((freeW-label)/Math.max(1,maxX-minX),freeH/Math.max(1,maxY-minY))*.94;
+  const ox=left+(freeW-label-(maxX-minX)*scale)/2-minX*scale;
+  const oy=top+(freeH-(maxY-minY)*scale)/2-minY*scale;
+  return {scale,ox,oy,w,h,mw,mh};
 }
 export const toScreen=(L,n)=>({x:L.ox+n.x*L.mw*L.scale,y:L.oy+n.y*L.mh*L.scale});
 
@@ -58,7 +63,7 @@ export function readPalette(style){
 }
 const numerals=['I','II','III','IV'];
 
-export function drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette:P,dpr=1}){
+export function drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette:P,dpr=1,readScale=1}){
   const {w,h}=L;
   const node=id=>map.nodes.find(n=>n.id===id);
   ctx.save();
@@ -79,7 +84,8 @@ export function drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette
     ctx.stroke();
   }
   ctx.setLineDash([]);ctx.shadowBlur=0;
-  const r=Math.max(9,L.scale*13);
+  // Node size and labels follow the reader's text scale, never below 13 px.
+  const r=Math.max(9*dpr*readScale,L.scale*13);
   for(const n of map.nodes){
     const p=toScreen(L,n),isOpen=open.has(n.id),done=cleared.has(n.id),sel=n.id===selected;
     ctx.globalAlpha=isOpen?1:.45;
@@ -104,14 +110,31 @@ export function drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette
       ctx.beginPath();ctx.arc(p.x,p.y,r*1.55+Math.sin(t*4)*r*.08,0,Math.PI*2);
       ctx.lineWidth=Math.max(2,r*.12);ctx.strokeStyle=P.select;ctx.stroke();
     }
-    const fs=Math.max(13,r*1.05);
-    ctx.font=`500 ${fs}px Cinzel, Georgia, serif`;
-    ctx.textBaseline='middle';ctx.lineJoin='round';
-    const label=n.id+'  '+numerals[n.tier-1];
-    ctx.globalAlpha=isOpen?.85:.5;ctx.lineWidth=fs*.28;ctx.strokeStyle=P.well;
-    ctx.strokeText(label,p.x+r*1.5,p.y);
-    ctx.globalAlpha=isOpen?1:.6;ctx.fillStyle=isOpen?P.label:P.labelLocked;ctx.fillText(label,p.x+r*1.5,p.y);
   }
+  // Labels go where they collide with nothing placed before them: right of
+  // the node, then left, above and below. Open regions are placed first, so
+  // when the core is crowded it is a locked name that gives way.
+  const fs=Math.max(13*dpr*readScale,r*1.05);
+  ctx.font=`500 ${fs}px Cinzel, Georgia, serif`;
+  ctx.textBaseline='middle';ctx.lineJoin='round';
+  const taken=map.nodes.map(n=>{const p=toScreen(L,n);return {x0:p.x-r,y0:p.y-r,x1:p.x+r,y1:p.y+r};});
+  // The walker's banner rises above its node and to the right.
+  if(walker){const p=toScreen(L,map.nodes.find(n=>n.id===walker.to));taken.push({x0:p.x-r*.4,y0:p.y-r*4,x1:p.x+r*2.3,y1:p.y});}
+  const hits=b=>taken.some(t=>b.x0<t.x1&&b.x1>t.x0&&b.y0<t.y1&&b.y1>t.y0);
+  const order=[...map.nodes].sort((a,b)=>(open.has(b.id)-open.has(a.id))||(b.id===selected)-(a.id===selected));
+  for(const n of order){
+    const p=toScreen(L,n),isOpen=open.has(n.id);
+    const label=n.id+'  '+numerals[n.tier-1],tw=ctx.measureText(label).width,h=fs*1.1,gap=r*1.5;
+    const spots=[[p.x+gap,p.y,'left'],[p.x-gap,p.y,'right'],[p.x,p.y-gap-h*.2,'center'],[p.x,p.y+gap+h*.2,'center']];
+    const box=([x,y,align])=>{const x0=align==='left'?x:align==='right'?x-tw:x-tw/2;return {x0,y0:y-h/2,x1:x0+tw,y1:y+h/2};};
+    const spot=spots.find(s=>!hits(box(s)))??spots[0];
+    taken.push(box(spot));
+    ctx.textAlign=spot[2];
+    ctx.globalAlpha=isOpen?.85:.5;ctx.lineWidth=fs*.28;ctx.strokeStyle=P.well;
+    ctx.strokeText(label,spot[0],spot[1]);
+    ctx.globalAlpha=isOpen?1:.6;ctx.fillStyle=isOpen?P.label:P.labelLocked;ctx.fillText(label,spot[0],spot[1]);
+  }
+  ctx.textAlign='left';
   ctx.globalAlpha=1;
   // The walker: a banner on a pole, standing on its node or hopping between two.
   if(walker){

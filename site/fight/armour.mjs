@@ -1,6 +1,7 @@
 import { fittings, loadout, bonuses, wardrobeKey, saveGear, readGear } from './gear.mjs';
 import { beastAnatomy } from './stats.mjs';
 import { disciplines } from './disciplines.mjs';
+import { gameStorage } from './platform/storage.mjs';
 
 // The underlying costume is the zero-cost option. All three disciplines
 // remain available in any armour, including the heaviest harness.
@@ -55,12 +56,12 @@ export function clampOwned(set,id,owned){
 
 export function readOutfit(id,role,owned){
   let armour;
-  try{armour=localStorage.getItem(storage(id,role));}catch{}
+  try{armour=gameStorage().getItem(storage(id,role));}catch{}
   const set=outfit({...readGear(id,role),armour},id);
   return owned?clampOwned(set,id,owned):set;
 }
 export function saveOutfit(id,input,role){
   const set=outfit(input,id);
   if(!saveGear(id,set,role))return false;
-  try{localStorage.setItem(storage(id,role),set.armour);return true;}catch{return false;}
+  try{gameStorage().setItem(storage(id,role),set.armour);return true;}catch{return false;}
 }

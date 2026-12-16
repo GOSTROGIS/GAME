@@ -111,17 +111,19 @@ if(mode==='diag'){
   // the belt and are saved at once, a found item stays in the pack.
   await page.evaluate(()=>{const e=dungeon.explorer;for(const id of ['tincture','tool:lantern:2','armour:mail'])dungeon.drop(id,e.x,e.z);});
   for(let i=0;i<5;i++)await page.evaluate(t=>dungeon.frame(t),20+i/60);
+  // Saves are batched: flush, then read what reached storage.
+  await page.evaluate(()=>dungeon.saves.flush());
   const loot=await page.evaluate(()=>({pack:dungeon.run.pack,belt:dungeon.run.belt,saved:JSON.parse(localStorage.getItem('hollow-march:dungeon:v1')).belt,
     ground:(dungeon.ground.get(dungeon.run.room)??[]).length,strip:document.querySelectorAll('#pack .slot').length}));
   // A fresh save carries the starting kit: three tinctures and a tin lantern.
   assert.deepEqual(loot.pack,[{id:'tincture',n:4,found:1},{id:'armour:mail',n:1,found:1}]);
   assert.deepEqual(loot.belt,{lantern:2});
-  assert.deepEqual(loot.saved,{lantern:2},'a tool is saved as soon as it is taken');
+  assert.deepEqual(loot.saved,{lantern:2},'a tool is saved as soon as it is taken, by the next flush');
   assert.equal(loot.ground,0);
   assert.equal(loot.strip,12);
   assert.equal(await page.evaluate(()=>dungeon.drink('tincture')),false,'nothing to mend outside a fight');
   // Experience was paid for the room cleared earlier.
-  assert(await page.evaluate(()=>JSON.parse(localStorage.getItem('hollow-march:yard-growth:v1'))?.earned>0),'no experience was saved');
+  assert(await page.evaluate(async()=>{await dungeon.saves.flush();return JSON.parse(localStorage.getItem('hollow-march:yard-growth:v1'))?.earned>0;}),'no experience was saved');
   // In a fight a tincture mends, and a death leaves the found mail on the stain.
   const fightRoom=await page.evaluate(()=>dungeon.floor.rooms.find(r=>r.foes?.length&&!dungeon.run.cleared.includes(r.id)&&r.kind==='room').id);
   await page.evaluate(id=>dungeon.goto(id),fightRoom);await draw(30);

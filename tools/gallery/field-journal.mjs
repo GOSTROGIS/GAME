@@ -73,5 +73,5 @@ export async function publishJournal({file,e,cast}){
     <div id="ledger"><span id="defeated"></span><button id="rival">Next unbeaten leader</button></div>
     ${pages.join('')}
     <footer id="traveller"></footer>
-    </main><script>${await asset('journal.js')}</script></body></html>`);
+    </main><script type="module">${await asset('journal.js')}</script></body></html>`);
 }

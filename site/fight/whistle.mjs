@@ -1,3 +1,4 @@
+import { gameStorage } from './platform/storage.mjs';
 // Follow the authored attack frames, so slow rendering cannot outrun the warning.
 // Each note gives its onset at 24 fps, pitch in Hz and duration in seconds.
 const warnings = new Map([
@@ -15,7 +16,7 @@ const preference = 'hollow-march:yard-whistle:v1';
 export function createWhistle(button, getWorld, Context=globalThis.AudioContext??globalThis.webkitAudioContext){
   let warning, context, enabled=false, version=-1, next=0;
   const voices=new Set();
-  try{enabled=localStorage.getItem(preference)==='on';}catch{}
+  try{enabled=gameStorage().getItem(preference)==='on';}catch{}
 
   function label(){
     button.disabled=!Context;
@@ -104,7 +105,7 @@ export function createWhistle(button, getWorld, Context=globalThis.AudioContext?
   label();
   button.onclick=()=>{
     enabled=!enabled;
-    try{localStorage.setItem(preference,enabled?'on':'off');}catch{}
+    try{gameStorage().setItem(preference,enabled?'on':'off');}catch{}
     label();
     start();
   };

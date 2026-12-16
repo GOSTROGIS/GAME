@@ -1,4 +1,5 @@
 import sockets from './road-sockets.json' with {type:'json'};
+import { gameStorage } from './platform/storage.mjs';
 // Gear is held separately from earned growth. Switching pieces never spends a level.
 export const slots = [
   {key:'head', label:'Head', items:[
@@ -1591,10 +1592,10 @@ export const originalRole=id=>id===wardenId?'player':'enemy';
 export const wardrobeKey=(id,role=originalRole(id))=>role===originalRole(id)?id:role+':'+id;
 const storageKey=(id,role)=>'hollow-march:wardrobe:v1:'+wardrobeKey(id,role);
 export function readGear(id,role){
-  try { return loadout(JSON.parse(localStorage.getItem(storageKey(id,role))),id); }
+  try { return loadout(JSON.parse(gameStorage().getItem(storageKey(id,role))),id); }
   catch { return loadout(null,id); }
 }
 export function saveGear(id,input,role){
-  try { localStorage.setItem(storageKey(id,role), JSON.stringify(loadout(input,id))); return true; }
+  try { gameStorage().setItem(storageKey(id,role), JSON.stringify(loadout(input,id))); return true; }
   catch { return false; }
 }

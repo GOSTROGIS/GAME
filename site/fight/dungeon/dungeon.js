@@ -1,3 +1,4 @@
+import { storage, shell } from '../platform/boot.mjs';
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as cloneRig } from 'three/addons/utils/SkeletonUtils.js';
@@ -39,11 +40,8 @@ const floor=params.has('route')
 // The save holds the stash, the pack carried in, the tool belt, the key
 // slot and the gear the player owns. Without storage the run still plays,
 // and nothing outlives the page.
-function memoryStorage(){
-  const m=new Map();
-  return {get length(){return m.size;},key:i=>[...m.keys()][i]??null,getItem:k=>m.has(k)?m.get(k):null,setItem:(k,v)=>{m.set(k,String(v));},removeItem:k=>{m.delete(k);}};
-}
-const storage=(()=>{try{localStorage.getItem('hollow-march');return localStorage;}catch{return memoryStorage();}})();
+// The save store from platform/boot.mjs: localStorage on the web, files on
+// desktop, memory when the browser refuses storage.
 const store=createStore(storage);
 const save=store.load();
 const kitGiven=grantKit(save,'bell-warden');
@@ -533,7 +531,7 @@ if(!shot&&params.get('provision')!=='0')provisions(floor.story?floor.story.name:
     packHud();
   });
 
-window.dungeon={recordMarch,
+window.dungeon={recordMarch,saves:storage,
   ready:false,run,floor,seen,
   get fight(){return fight;},
   explorer,ground,save,store,drop,drink,persist,provisions,
