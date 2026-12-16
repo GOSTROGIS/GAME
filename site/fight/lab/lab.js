@@ -97,11 +97,35 @@ window.lab={
   },
   world
 };
+// ?measure=1 times each tier on this device in turn and shows the result.
+// Frames only count while the page is really drawing: a pause near one second,
+// the pace a browser gives a hidden or covered window, restarts that tier's sample.
+const measure=params.has('measure')&&!shot;
+const report=document.createElement('div');report.id='measure';
+let mTier=0,mFrames=0,mTimes=[];const mOrder=['ultra','high','medium','low'],mResult={};
+function measureStart(){governor=createGovernor({locked:mOrder[mTier]});tierSelect.value=mOrder[mTier];apply();mFrames=0;mTimes=[];}
+if(measure){document.body.append(report);measureStart();}
+function measureStep(dtMs){
+  if(mTier>=mOrder.length)return;
+  mFrames++;
+  if(dtMs>900){mFrames=0;mTimes=[];}
+  else if(mFrames>90)mTimes.push(dtMs);
+  report.textContent='Measuring '+mOrder[mTier].toUpperCase()+' · '+Math.min(100,Math.round(mTimes.length/2.4))+'% · keep this window in front';
+  if(mTimes.length<240)return;
+  const t=mTimes.slice().sort((a,b)=>a-b);
+  mResult[mOrder[mTier]]={fps:Math.round(1000/t[120]),medianMs:+t[120].toFixed(1),p90Ms:+t[216].toFixed(1)};
+  if(++mTier<mOrder.length){measureStart();return;}
+  const gl=renderer.getContext(),info=gl.getExtension('WEBGL_debug_renderer_info');
+  const gpu=info?gl.getParameter(info.UNMASKED_RENDERER_WEBGL):'unknown GPU';
+  report.innerHTML='<b>'+regionSelect.value+' · '+innerWidth+'×'+innerHeight+' · '+gpu+'</b><br>'+mOrder.map(k=>k.toUpperCase()+' '+mResult[k].fps+' fps ('+mResult[k].medianMs+' ms, p90 '+mResult[k].p90Ms+')').join('<br>');
+  window.lab.measured={gpu,size:[innerWidth,innerHeight],dpr:devicePixelRatio,region:regionSelect.value,...mResult};
+  governor=createGovernor({locked:null});tierSelect.value='auto';apply();
+}
 if(!shot){
   const loop=now=>{
-    const dt=Math.min(.05,(now-frameStart)/1000);frameStart=now;last+=dt;
-    const before=governor.tier,tier=governor.sample(dt*1000,last);
-    if(tier!==before)apply();
+    const prev=frameStart;const dt=Math.min(.05,(now-frameStart)/1000);frameStart=now;last+=dt;
+    if(measure&&mTier<mOrder.length)measureStep((now-prev)||16);
+    else{const before=governor.tier,tier=governor.sample(dt*1000,last);if(tier!==before)apply();}
     fps.textContent=governor.tier.toUpperCase()+' · '+Math.round(1/Math.max(dt,1e-3))+' fps';
     frame(last,dt);requestAnimationFrame(loop);
   };
