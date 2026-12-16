@@ -71,16 +71,16 @@
   <div class="touch" aria-label="Fight controls">
     <div class="pad"><button data-dir="up" aria-label="Move forward">↑</button><button data-dir="left" aria-label="Move left">←</button><button data-dir="down" aria-label="Move back">↓</button><button data-dir="right" aria-label="Move right">→</button></div>
     <div class="arts">
-      <button data-act="attack"><kbd>Space</kbd> Strike<small>20 stamina</small></button>
-      <button data-act="melee" id="melee" data-school="melee" title="34 stamina · Break poise or counter after a timed guard"><kbd>Q</kbd> Crush<small></small></button>
-      <button data-act="ranged" data-school="ranged" title="16 stamina · Fire a dart along your line of sight"><kbd>E</kbd> Dart<small></small></button>
-      <button data-act="magic" data-school="magic" title="36 focus · Mark the ground beneath your foe"><kbd>R</kbd> Sigil<small></small></button>
-      <button data-dir="guard" id="guard"><kbd>F</kbd> Guard<small>hold</small></button>
-      <button data-act="dodge"><kbd>Shift</kbd> Evade<small>move + roll</small></button>
+      <button data-act="attack"><kbd data-action="attack">Space</kbd> Strike<small>20 stamina</small></button>
+      <button data-act="melee" id="melee" data-school="melee" title="34 stamina · Break poise or counter after a timed guard"><kbd data-action="melee">Q</kbd> Crush<small></small></button>
+      <button data-act="ranged" data-school="ranged" title="16 stamina · Fire a dart along your line of sight"><kbd data-action="ranged">E</kbd> Dart<small></small></button>
+      <button data-act="magic" data-school="magic" title="36 focus · Mark the ground beneath your foe"><kbd data-action="magic">R</kbd> Sigil<small></small></button>
+      <button data-dir="guard" id="guard"><kbd data-action="guard">F</kbd> Guard<small>hold</small></button>
+      <button data-act="dodge"><kbd data-action="dodge">Shift</kbd> Evade<small>move + roll</small></button>
     </div>
   </div>
   <div class="controls">
-    <p><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move &nbsp; <kbd>P</kbd> Pause &nbsp; Guard just before impact for a free Crush.</p>
+    <p><kbd data-action="move">WASD</kbd> / <kbd>Arrows</kbd> Move &nbsp; <kbd data-action="pause">P</kbd> Pause &nbsp; Guard just before impact for a free Crush.</p>
     <button id="reset" disabled>Restart fight</button>
   </div>
   <footer>

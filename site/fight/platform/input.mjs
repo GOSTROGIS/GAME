@@ -90,7 +90,61 @@ export function createInput({target=globalThis.window,keys=keyMap}={}){
 // reads "A" on a controller and "Tap" on a touch screen.
 const glyphs={
   keyboard:{confirm:'Enter',back:'Esc',menu:'Tab',move:'Arrows'},
-  gamepad:{confirm:'A',back:'B',menu:'Menu',move:'Stick'},
+  gamepad:{confirm:'A',back:'B',menu:'Menu',move:'Stick',
+    attack:'A',dodge:'B',melee:'X',ranged:'Y',magic:'LT',guard:'RB',interact:'A',pause:'Menu',
+    consume1:'D-pad left',consume2:'D-pad up',consume3:'D-pad right'},
   touch:{confirm:'Tap',back:'Back',menu:'Menu',move:'Tap'},
 };
 export const prompt=(device,action)=>(glyphs[device]??glyphs.keyboard)[action]??action;
+
+// In play. A standard-mapping gamepad (Xbox pads, the Steam Deck through Steam
+// Input, most PC pads) read once per animation frame. read() returns the
+// stick as x and z (z is forward-back, as the simulation uses), the actions
+// held, and the actions pressed since the last read.
+const playButtons={0:'attack',1:'dodge',2:'melee',3:'ranged',4:'tabPrev',5:'guard',6:'magic',7:'guard',8:'view',9:'menu',12:'up',13:'down',14:'left',15:'right'};
+export function createPlayPad({deadZone:dz=.25}={}){
+  let before=new Set(),connected=false;
+  return {
+    read(){
+      const pads=globalThis.navigator?.getGamepads?.()??[];
+      const held=new Set();let x=0,z=0;connected=false;
+      for(const pad of pads){
+        if(!pad?.connected)continue;
+        connected=true;
+        pad.buttons.forEach((b,i)=>{if((b.pressed||b.value>.5)&&playButtons[i])held.add(playButtons[i]);});
+        const [ax=0,ay=0]=pad.axes,m=Math.hypot(ax,ay);
+        // Rescale past the dead zone so the stick reaches full speed at its rim.
+        if(m>dz){const k=Math.min(1,(m-dz)/(1-dz))/m;x=ax*k;z=ay*k;}
+      }
+      const pressed=new Set([...held].filter(a=>!before.has(a)));
+      before=held;
+      return {x,z,held,pressed,connected};
+    },
+    get connected(){return connected;},
+    // A short rumble where the pad supports it, for a hit taken.
+    rumble(strength=.5,ms=120){
+      for(const pad of globalThis.navigator?.getGamepads?.()??[])
+        pad?.vibrationActuator?.playEffect?.('dual-rumble',{duration:ms,strongMagnitude:strength,weakMagnitude:strength*.6}).catch?.(()=>{});
+    },
+  };
+}
+
+// Marks the page with the input device in use, so hint text can show the
+// matching glyphs and hide keyboard keys while a pad is in hand.
+// Hints in a page are elements with data-action (the action) and data-key
+// (the keyboard text the page already shows). paintGlyphs writes the glyph
+// for the device in use into each of them.
+export function paintGlyphs(root,device){
+  for(const el of root?.querySelectorAll?.('[data-action]')??[]){
+    el.dataset.key??=el.textContent;
+    el.textContent=device==='gamepad'?prompt('gamepad',el.dataset.action):el.dataset.key;
+  }
+}
+export function trackDevice(pad,root=globalThis.document?.body){
+  let device='keyboard';
+  const set=d=>{if(d!==device){device=d;if(root){root.dataset.input=d;paintGlyphs(root,d);}}};
+  if(root)root.dataset.input=device;
+  globalThis.addEventListener?.('keydown',()=>set('keyboard'),{capture:true});
+  globalThis.addEventListener?.('pointerdown',e=>set(e.pointerType==='touch'?'touch':'keyboard'),{capture:true});
+  return {update(state){if(state.held.size||Math.hypot(state.x,state.z)>0)set('gamepad');},get device(){return device;}};
+}
