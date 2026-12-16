@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dungeon floor · The Sill Yard</title>
+  <link rel="stylesheet" href="../../site.css">
+  <link rel="stylesheet" href="dungeon.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <div id="stage"></div>
+  <header><h1 id="title"></h1><p id="subtitle"></p></header>
+  <div id="status"><div id="room"></div><div id="bar"><div id="health"></div></div><div id="keys"></div></div>
+  <canvas id="map" width="440" height="440" aria-label="Floor map"></canvas>
+  <div id="toast" role="status"></div>
+  <div id="help">WASD move · J strike · K dodge · L guard · E rest</div>
+  <script type="module" src="dungeon.js"></script>
+</body>
+</html>

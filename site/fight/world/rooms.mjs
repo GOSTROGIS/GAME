@@ -164,7 +164,7 @@ function wreck(scene,x,z,seed){
 }
 
 // Build the room for a style. Returns {root, lights, halfSize}.
-export function buildRoom(style,preset,half={x:8,z:5.5}){
+export function buildRoom(style,preset,half={x:8,z:5.5},openings=[]){
   const root=new T.Group(),lights=[];
   const tex=flagstones(preset.ground.color,{seed:style.length*31});
   const floorMat=weatherize(new T.MeshStandardMaterial({...tex,roughness:1,metalness:0,normalScale:new T.Vector2(1.1,1.1)}));
@@ -179,6 +179,8 @@ export function buildRoom(style,preset,half={x:8,z:5.5}){
     const a=i/34*Math.PI*2,ex=Math.cos(a),ez=Math.sin(a);
     const k=1/Math.max(Math.abs(ex)/(half.x+2.2),Math.abs(ez)/(half.z+2.2));
     if(ez>.3&&Math.abs(ex)<.8&&style==='coast')continue;
+    // Leave the doorways of a dungeon room clear of boulders.
+    if(openings.some(o=>Math.hypot(ex*k-o.x,ez*k-o.z)<3.2))continue;
     const rock=new T.Mesh(boulder(.45+r()*.9,i*13+style.length),rockMat);
     rock.position.set(ex*k+(r()-.5)*.8,-.1,ez*k+(r()-.5)*.8);rock.rotation.y=r()*6;
     rock.castShadow=rock.receiveShadow=true;root.add(rock);

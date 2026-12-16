@@ -34,17 +34,20 @@ export function createAtmosphere(renderer){
   const water=createWater();scene.add(water.mesh);
   const life=createLife();scene.add(life.root);
   const shafts=createShafts();scene.add(shafts.beams);
-  let room=null,preset=null,tier=null;
+  let room=null,preset=null,tier=null,roomShape='null';
   const state={settle:0};
   const api={
     scene,sun,water,weather,shafts,life,direct:false,
     get preset(){return preset;},get tier(){return tier;},get room(){return room;},
-    apply(nextPreset,tierName,camera){
-      const changed=nextPreset!==preset;
-      preset=nextPreset;tier=tiers[tierName];
+    // layout: {half, openings} for a dungeon room of another size, with gaps
+    // in the boulder ring where its doors are. The lab passes none.
+    apply(nextPreset,tierName,camera,layout){
+      const shape=JSON.stringify(layout??null);
+      const changed=nextPreset!==preset||shape!==roomShape;
+      preset=nextPreset;tier=tiers[tierName];roomShape=shape;
       if(changed){
         if(room)scene.remove(room.root);
-        room=buildRoom(preset.style,preset);
+        room=buildRoom(preset.style,preset,layout?.half,layout?.openings);
         scene.add(room.root);
         state.settle=0;
       }

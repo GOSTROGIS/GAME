@@ -89,23 +89,25 @@ Rules as built:
 
 ### Task 5: Playable floor page
 
-**Files:** Create `site/fight/dungeon/index.html`, `site/fight/dungeon/dungeon.js`, `site/fight/dungeon/minimap.mjs`. Modify `tools/gallery/shoot-lab.mjs` to accept a page path. Test `tools/gallery/test-dungeon-page.mjs` (headless, SwiftShader).
+**Files:** Create `site/fight/dungeon/index.html`, `site/fight/dungeon/dungeon.js`, `site/fight/dungeon/minimap.mjs`. Modify `site/fight/world/atmosphere.mjs` (`apply` takes a `{half, openings}` layout) and `site/fight/world/rooms.mjs` (no boulders in doorways). Test and screenshots: `tools/gallery/dungeon-page.mjs test|shots` (headless, SwiftShader). It serves `packages/` beside `site/` for the catalog rosters and caches catalog rigs with curl.
 
 **Consumes:** `createWorld`/atmosphere from `site/fight/world/` (same calls as `site/fight/lab/lab.js`), `createParty`/`stepParty`/`living` from `sim/party.mjs`, the GLB loader and hash check from `site/fight/fight.js` lines 395 to 431, everything from tasks 1 to 4.
 
-**URL:** `?region=Dunmire&tier=1&seed=1` or `?route=reed-tithe&floor=0&seed=1`, plus the lab's `tier` quality override and `measure`.
+**URL:** `?region=Dunmire&tier=1&seed=1` or `?route=reed-tithe&floor=0&seed=1`, plus `quality=ultra|high|medium|low`. Here `tier` is the floor tier, so the render tier moved to `quality`.
 
-- [ ] Page state: `run` from `createRun`, the current room's world from `createParty({party, foes:room.foes, size:room.size})` with the Bell Warden as `control:'player'`.
-- [ ] Room shell: the region atmosphere from `regions.json`, room walls at the `room[size]` half-extents, one door arch per link on the wall facing the neighbour (east, west, north, south from grid offsets). A locked arch shows its colour and shape and an iron bar. An open arch is a dark mouth.
-- [ ] Door use: walking into an open door while the room is clear calls `move`, rebuilds the party world at the opposite wall, and runs the 2.4 s `reveal()` camera shot from step 2.
-- [ ] Fight end: party hook `won` calls `clearRoom`. Hook `lost` calls `die` with the player's position.
-- [ ] Rest point: a lit brazier in rest rooms. Pressing E beside it calls `rest`.
-- [ ] Bloodstain: a dark red decal plus a faint glow at the stored room and position. Walking within `touchReach` recovers it.
-- [ ] Keys: the key mesh in a cleared key room, taken on clear, listed in the HUD by colour and shape.
-- [ ] Minimap: canvas in the corner, rooms as rounded squares, visited rooms lit, locks drawn in their colour, rest points and the bloodstain marked.
-- [ ] `window.dungeon` exposes `run`, `goto(roomId)`, `clear()` and `frame()` for screenshots and tests.
-- [ ] Headless test: page loads, the start room renders, `goto` into a fight and `clear` advance the run, the minimap draws, no console errors.
-- [ ] Ultra and Low screenshots of a Dunmire room and a Cinderward boss room, sent to Gabriel.
+- [x] Page state: `run` from `createRun`, the current room's world from `createParty({party, foes:room.foes, size:room.size})` with the Bell Warden as `control:'player'`.
+- [x] Room shell: the region atmosphere from `regions.json`, room walls at the `room[size]` half-extents, one door arch per link on the wall facing the neighbour (east, west, north, south from grid offsets). A locked arch shows its colour and shape and an iron bar. An open arch is a dark mouth.
+- [x] Door use: walking into an open door while the room is clear calls `move`, rebuilds the party world at the opposite wall, and runs the 2.4 s `reveal()` camera shot from step 2.
+- [x] Fight end: party hook `won` calls `clearRoom`. Hook `lost` calls `die` with the player's position.
+- [x] Rest point: a lit brazier in rest rooms. Pressing E beside it calls `rest`.
+- [x] Bloodstain: a dark red decal plus a faint glow at the stored room and position. Walking within `touchReach` recovers it.
+- [x] Keys: the key mesh in a cleared key room, taken on clear, listed in the HUD by colour and shape.
+- [x] Minimap: canvas in the corner, rooms as rounded squares, visited rooms lit, locks drawn in their colour, rest points and the bloodstain marked.
+- [x] `window.dungeon` exposes `run`, `goto(roomId)`, `clear()` and `frame()` for screenshots and tests.
+- [x] Headless test: page loads, the start room renders, `goto` into a fight and `clear` advance the run, the minimap draws, no console errors.
+- [x] Ultra and Low screenshots of a Dunmire room and a Cinderward boss room, sent to Gabriel.
+
+Notes from the build: a door on the near wall is a low threshold, not a full arch, because a full arch hid the fight from the 40° camera. The ui-tokenize hook blocks literal sizes in page CSS, and its catalog names variables that the Sill Yard pages do not define, so the page styles live in `dungeon.css` on the `site.css` palette, as the lab page does.
 
 ### Task 6: Publish
 
