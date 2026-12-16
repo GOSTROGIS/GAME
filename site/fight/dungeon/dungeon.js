@@ -16,7 +16,9 @@ import { createRng } from '../sim/rng.mjs';
 import { item, gradeNames, toolKinds, consumables } from '../sim/items.mjs';
 import { dropsFor, clearSpoils } from '../sim/loot.mjs';
 import { packSize, stashSize, stow } from '../sim/pack.mjs';
-import { createStore, bank, move as moveSlot, ownedSet, grantKit } from '../save.mjs';
+import { createStore, bank, move as moveSlot, ownedSet, grantKit, progressFor } from '../save.mjs';
+import { openNodes, openRoutes, clearNode, finishRoute } from '../sim/map.mjs';
+import { dungeons as storyRoutes } from '../expeditions.mjs';
 import { readOutfit, protection } from '../armour.mjs';
 import { awardVictory, readGrowth } from '../growth-store.mjs';
 import { arch, brazier, bloodstain, keyMesh, doorPoint, dropMesh, obstacle } from './props.mjs';
@@ -62,6 +64,35 @@ function persist(){
   store.write(save);
 }
 const walkSpeed=3.4,doorReach=1.4,restReach=2.6;
+// A floor entered from the March map reports back to it. A region floor at or
+// above the node's tier clears the node. A story route moves floor by floor,
+// and its last floor finishes the route and clears its home node.
+const fromMap=params.get('from')==='map';
+const marchMap=fetch('../data/map.json').then(r=>r.ok?r.json():null).catch(()=>null);
+const storyIndex=Number(params.get('floor')??0);
+const storyRoute=floor.story?storyRoutes.find(d=>d.id===floor.story.route):null;
+const lastStoryFloor=storyRoute?storyIndex>=storyRoute.floors.length-1:false;
+async function recordMarch(){
+  const map=await marchMap;
+  if(!map)return [];
+  const progress=progressFor(save,wearer),opened=[];
+  const clear=id=>{if(openNodes(map,progress).has(id))opened.push(...clearNode(map,progress,id));};
+  if(!storyRoute){
+    const node=map.nodes.find(n=>n.id===floor.region);
+    if(node&&floor.tier>=node.tier)clear(node.id);
+  }else if(lastStoryFloor){
+    const home=map.nodes.find(n=>n.routes.includes(storyRoute.id));
+    // A route walked before the map had opened it (by a typed address)
+    // counts for nothing until it is reached the proper way.
+    if(home&&openRoutes(map,progress,home.id).includes(storyRoute.id)){
+      finishRoute(map,progress,storyRoute.id);
+      clear(home.id);
+    }
+  }
+  store.write(save);
+  return opened;
+}
+const mapUrl=()=>'../hub/?'+new URLSearchParams({at:params.get('at')??floor.region,fighter:wearer}).toString();
 
 const $=id=>document.getElementById(id);
 $('title').textContent=floor.story?floor.story.name:floor.region;
@@ -313,10 +344,15 @@ const keys=new Set();
 addEventListener('keydown',e=>{
   if(paused)return;
   keys.add(e.code);
+  // Interacting and drinking happen once per press. A held key repeats, and
+  // would otherwise drink one tincture after another.
+  if(e.repeat)return;
   if(e.code==='KeyE')interact();
   const quick={Digit1:'tincture',Digit2:'salts',Digit3:'clarity'}[e.code];
   if(quick)drink(quick);
 });
+// A key released while the window is in the background never sends keyup.
+addEventListener('blur',()=>keys.clear());
 // A consumable mends the Warden in a fight. Outside one there is nothing to mend.
 function drink(id){
   const me=fight?.actors.find(a=>a.side==='party');
@@ -378,9 +414,20 @@ function finishFight(){
     if(run.phase==='complete'){
       toast('The guardian falls. The floor is yours.');
       bank(save,run);store.write(save);
-      setTimeout(()=>provisions('Floor cleared','What you found is yours now. Gear you found can be worn in the Sill Yard.'+(overflow?' The pack was full, so '+overflow+' went to the stash.':''),before,'Descend again',()=>{
-        location.search=new URLSearchParams({...Object.fromEntries(params),seed:String(seed+1)}).toString();
-      }),1800);
+      const recorded=recordMarch();
+      setTimeout(async()=>{
+        const opened=await recorded;
+        const note='What you found is yours now. Gear you found can be worn in the Sill Yard.'
+          +(overflow?' The pack was full, so '+overflow+' went to the stash.':'')
+          +(opened.length?' The way opens to '+opened.join(', ')+'.':'');
+        const next=storyRoute&&!lastStoryFloor;
+        const label=next?'Down to the next floor':fromMap?'Back to the map':'Descend again';
+        provisions('Floor cleared',note,before,label,()=>{
+          if(next)location.search=new URLSearchParams({...Object.fromEntries(params),floor:String(storyIndex+1),seed:String(seed+1)}).toString();
+          else if(fromMap)location.href=mapUrl();
+          else location.search=new URLSearchParams({...Object.fromEntries(params),seed:String(seed+1)}).toString();
+        });
+      },1800);
     }
     hud();packHud();
   }else if(fight.phase==='lost'){
@@ -486,7 +533,7 @@ if(!shot&&params.get('provision')!=='0')provisions(floor.story?floor.story.name:
     packHud();
   });
 
-window.dungeon={
+window.dungeon={recordMarch,
   ready:false,run,floor,seen,
   get fight(){return fight;},
   explorer,ground,save,store,drop,drink,persist,provisions,

@@ -61,3 +61,20 @@ test('progress is kept per fighter and checked with the save',()=>{
   save.map={nobody:{cleared:[],routes:[]}};
   assert.match(checkSave(save),/map/);
 });
+
+test('a direction press walks to the open neighbour that way, or nowhere',async()=>{
+  const {stepToward}=await import('../../site/fight/hub/map-view.mjs');
+  const p=fresh();clearNode(map,p,'Hearthmere');
+  const open=openNodes(map,p);
+  const here=map.nodes.find(n=>n.id==='Hearthmere');
+  for(const dir of ['up','down','left','right']){
+    const to=stepToward(map,open,'Hearthmere',dir);
+    if(!to)continue;
+    assert.ok(neighboursOf(map,'Hearthmere').includes(to),dir+' went off the paths');
+    const n=map.nodes.find(x=>x.id===to);
+    const dx=(n.x-here.x)*map.size[0],dy=(n.y-here.y)*map.size[1];
+    if(dir==='up')assert.ok(dy<0);if(dir==='down')assert.ok(dy>0);
+    if(dir==='left')assert.ok(dx<0);if(dir==='right')assert.ok(dx>0);
+  }
+  assert.equal(stepToward(map,new Set(['Hearthmere']),'Hearthmere','down'),null);
+});

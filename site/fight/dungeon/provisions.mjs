@@ -48,6 +48,9 @@ export function openProvisions(dialog,{save,title,note,found=[],doneLabel,onMove
     done.onclick=()=>{dialog.close();onDone();};
   }
   draw();
+  // The panel has one way out. Escape, or B on a controller, takes it too,
+  // instead of closing the dialog and leaving the floor paused behind it.
+  dialog.oncancel=e=>{e.preventDefault();dialog.close();onDone();};
   dialog.showModal();
   // Open at the top, with the floor's name and what was found in view.
   dialog.scrollTop=0;

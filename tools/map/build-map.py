@@ -206,7 +206,6 @@ sea = np.array([22, 32, 33], np.float32) * (1 - .25 * depth)[..., None]
 coast = cv2.GaussianBlur(land.astype(np.float32), (0, 0), 6)
 sea = sea + np.array([20, 26, 22], np.float32) * np.clip(coast * 1.6, 0, 1)[..., None]
 img = np.where(land[..., None], img, sea)
-img[outside] = (14, 18, 19)
 
 # Shoreline ink and paper grain, then contrast and a dark vignette.
 edge = cv2.morphologyEx(land.astype(np.uint8), cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8)).astype(np.float32)
@@ -219,6 +218,11 @@ yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 vig = 1 - .55 * np.clip(np.hypot((xx - W / 2) / (W * .62), (yy - H / 2) / (H * .62)) - .35, 0, 1)
 img *= vig[..., None]
 rgb = np.clip(img, 0, 255).astype(np.uint8)
+# The relief fades out at the edge of the heightmap's coverage, so it sits on
+# whatever colour the page uses without a visible rectangle.
+inside = cv2.GaussianBlur((~outside).astype(np.float32), (0, 0), 18)
+alpha = np.clip(inside * 1.4 - .2, 0, 1) * np.clip(vig * 1.6 - .25, 0, 1)
+bgra = np.dstack([cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR), (alpha * 255).astype(np.uint8)])
 (root / 'site/fight/hub').mkdir(parents=True, exist_ok=True)
-cv2.imwrite(str(root / 'site/fight/hub/relief.webp'), cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR), [cv2.IMWRITE_WEBP_QUALITY, 82])
+cv2.imwrite(str(root / 'site/fight/hub/relief.webp'), bgra, [cv2.IMWRITE_WEBP_QUALITY, 82])
 print('map:', len(nodes), 'nodes,', len(edges), 'paths, relief', W, 'x', H)

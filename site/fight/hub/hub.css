@@ -1,0 +1,27 @@
+/* The March map. Every value comes from the design-system tokens loaded
+   before this sheet. Overlays keep to the HUD gutters so they stay inside
+   the area a television shows. */
+html,body{height:100%;overflow:hidden;background:var(--surface-page);color:var(--text-body)}
+#relief-map{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+header{position:fixed;left:var(--hud-gutter);top:var(--hud-top);max-width:var(--panel-min-w);pointer-events:none}
+.kicker{margin:0;font:var(--type-eyebrow);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label)}
+header h1{margin:var(--space-2) 0 0;font:var(--type-death);letter-spacing:var(--track-name);color:var(--text-display);text-shadow:var(--shadow-text)}
+header p#subtitle{margin:var(--space-2) 0 0;font:var(--type-deck);color:var(--text-muted);text-shadow:var(--shadow-text)}
+#node{position:fixed;right:var(--hud-gutter);top:var(--panel-top);width:var(--hud-col-side);overflow:auto;
+  padding:var(--space-9);background:var(--modal-bg);border:thin solid var(--border-hairline);box-shadow:var(--shadow-modal)}
+#node h2{margin:var(--space-3) 0;font:var(--type-h2-modal);color:var(--text-display)}
+#node p{margin:var(--space-3) 0;font:var(--type-dialogue);color:var(--text-body)}
+#node p#node-mouth{font:var(--type-caption);color:var(--text-muted)}
+#node-actions{display:flex;flex-direction:column;gap:var(--space-4);margin-top:var(--space-9)}
+#node-actions button{min-height:var(--touch-min);padding:0 var(--space-7);text-align:left;cursor:pointer;
+  font:var(--type-h3-world);letter-spacing:var(--track-card);color:var(--text-body);
+  background:var(--option-bg);border:thin solid var(--border-hairline)}
+#node-actions button.primary{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge);box-shadow:var(--shadow-button)}
+#node-actions button:hover{background:var(--option-bg-hover)}
+#node-actions button.primary:hover{background:var(--gold-btn-bg)}
+#node-actions button:focus-visible{outline:medium solid var(--state-focus-ring);outline-offset:var(--radius-kbd)}
+#node-actions button[disabled]{cursor:default;color:var(--text-muted);background:var(--ghost-bg)}
+#prompts{position:fixed;left:var(--hud-gutter);right:var(--hud-gutter);bottom:var(--dialogue-bottom);display:flex;gap:var(--space-11);justify-content:center;flex-wrap:wrap;pointer-events:none;
+  font:var(--type-h3-world);color:var(--text-muted);text-shadow:var(--shadow-text)}
+#prompts kbd{display:inline-block;min-width:var(--space-10);margin-right:var(--space-3);padding:0 var(--space-3);text-align:center;
+  font:var(--type-h3-location);color:var(--text-body);background:var(--kbd-bg);border:thin solid var(--kbd-edge);box-shadow:var(--shadow-kbd)}

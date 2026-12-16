@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The March · The Sill Yard</title>
+  <link rel="stylesheet" href="../../site.css">
+  <link rel="stylesheet" href="../../design-system/colors.css">
+  <link rel="stylesheet" href="../../design-system/spacing.css">
+  <link rel="stylesheet" href="../../design-system/typography.css">
+  <link rel="stylesheet" href="../../design-system/effects.css">
+  <link rel="stylesheet" href="hub.css">
+</head>
+<body>
+  <canvas id="relief-map" aria-label="Map of the March. Use the arrow keys or stick to walk between open regions."></canvas>
+  <header><p class="kicker">The March</p><h1 id="title">Hearthmere</h1><p id="subtitle"></p></header>
+  <section id="node" hidden aria-labelledby="node-name">
+    <p class="kicker" id="node-tier"></p>
+    <h2 id="node-name"></h2>
+    <p id="node-places"></p>
+    <p id="node-mouth"></p>
+    <div id="node-actions"></div>
+  </section>
+  <footer id="prompts" aria-live="polite"></footer>
+  <script type="module" src="map.js"></script>
+</body>
+</html>
