@@ -54,8 +54,9 @@
 - [x] Commit.
 
 ### Task 3: Camera, sky, fog, post and the lab page
-- [ ] Lab page loads the Bell Warden, builds the coast room, follows it with the camera, runs the post stack and shows the chosen tier.
-- [ ] Screenshot Ultra and Low. Check: no jagged edges, fog thins with height, warnings visible.
+- [x] Lab page loads the Bell Warden, builds the coast room, follows it with the camera, runs the post stack and shows the chosen tier.
+- [x] Screenshot Ultra and Low. Check: no jagged edges, fog thins with height, warnings visible.
+- [ ] Camera pitch decision from the owner: 52° (spec) or a lower angle that shows more of the world.
 - [ ] Commit.
 
 ### Task 4: Weather and wind

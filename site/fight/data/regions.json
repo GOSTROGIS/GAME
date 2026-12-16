@@ -41,7 +41,7 @@
       "wind": {"direction": 20, "base": 1.2, "gust": 3.2, "gustPeriod": 8},
       "weather": [{"kind": "snow", "intensity": 0.85}],
       "water": {"present": true, "color": "#0c2330", "level": -0.03},
-      "ground": {"color": "#688898", "wetness": 0.55, "frost": 0.7, "snow": 0.5},
+      "ground": {"color": "#5d6f74", "wetness": 0.6, "frost": 0.45, "snow": 0.3},
       "grade": {"saturation": 0.78, "contrast": 1.2, "gamma": 0.93, "tint": "#bfe4ff"},
       "light": {"key": 2.0, "color": "#dff0ff", "lamp": "#9aefff"},
       "life": [{"kind": "crows", "count": 7}, {"kind": "wisps", "count": 8}]
