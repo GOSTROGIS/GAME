@@ -21,3 +21,32 @@ header p{margin:.2rem 0 0;color:var(--muted);font:italic 15px/1.4 "IM Fell Engli
 #help{position:fixed;right:22px;top:22px;font:10px Inter,system-ui,sans-serif;color:var(--muted);text-align:right;line-height:1.7}
 #nogl{position:fixed;inset:0;margin:auto;height:max-content;max-width:420px;text-align:center;padding:24px;border:1px solid var(--line);background:var(--panel)}
 body.shot #help{display:none}
+/* Pack strip, belt and the provisioning panel. Rarity edges follow the drop glints. */
+#carry{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);text-align:center;pointer-events:none}
+#pack{display:grid;grid-template-columns:repeat(12,54px);gap:4px}
+#pack .slot,#provisions .slot{position:relative;display:flex;align-items:center;justify-content:center;height:40px;padding:0 3px;
+  font:9px/1.15 Inter,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);overflow:hidden}
+#pack .slot.empty,#provisions .slot.empty{opacity:.45}
+#pack .slot b{position:absolute;right:3px;bottom:2px;font:600 10px Inter,system-ui,sans-serif;color:var(--gold)}
+#pack .slot.found::after{content:"";position:absolute;left:3px;top:3px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+#belt{margin-top:6px;font:10px Inter,system-ui,sans-serif;color:var(--muted);text-transform:capitalize;text-shadow:0 2px 10px #000}
+[data-rarity=uncommon]{border-color:#7fae6a!important}
+[data-rarity=rare]{border-color:#6fa8d8!important}
+[data-rarity=relic]{border-color:#f0c060!important;box-shadow:0 0 10px #f0c06055}
+#provisions{width:min(980px,92vw);max-height:88vh;overflow:auto;padding:26px 30px;color:var(--ink);background:var(--panel);border:1px solid var(--line)}
+#provisions::backdrop{background:#000000b0}
+#provisions .kicker{font:500 10px Cinzel,Georgia,serif;letter-spacing:.28em;color:var(--gold)}
+#provisions h2{margin:.3rem 0 .2rem;font:400 26px Cinzel,Georgia,serif}
+#provisions h3{font:500 12px Cinzel,Georgia,serif;letter-spacing:.12em;margin:1rem 0 .5rem;color:var(--gold)}
+#provisions h3 small{color:var(--muted);letter-spacing:0;font:10px Inter,system-ui,sans-serif}
+#provisions .note,#provisions .belt,#provisions .hint{font:14px/1.4 "IM Fell English",Georgia,serif;color:var(--muted);margin:.3rem 0}
+#provisions .found ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+#provisions .found li{padding:3px 8px;border:1px solid var(--line);font:11px Inter,system-ui,sans-serif}
+#provisions .sides{display:grid;grid-template-columns:1fr 1.6fr;gap:28px}
+#provisions .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:5px}
+#provisions .slot{flex-direction:column;cursor:pointer;height:54px}
+#provisions button.slot:hover{border-color:var(--gold)}
+#provisions .slot .kind{font-size:8px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+#provisions .slot .n{position:absolute;right:4px;bottom:3px;color:var(--gold);font-weight:600}
+#provisions .done{margin-top:16px;padding:10px 26px;font:600 11px Cinzel,Georgia,serif;letter-spacing:.12em;background:var(--gold);color:var(--bg);border:0;cursor:pointer}
+@media (max-width:1100px){#pack{grid-template-columns:repeat(6,48px)}#provisions .sides{grid-template-columns:1fr}}

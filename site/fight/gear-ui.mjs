@@ -1,9 +1,11 @@
-import { armourOptions, protection, outfit, readOutfit, saveOutfit } from './armour.mjs';
+import { armourOptions, protection, outfit, readOutfit, saveOutfit, clampOwned, ownedPiece, ownedLayer } from './armour.mjs';
 import { fittings, wardenId, originalRole, wardrobeKey } from './gear.mjs';
 import { fit, pieces, preview, turntable } from './gear-view.mjs';
 import { battleStats } from './stats.mjs';
 
-export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,getTier=()=>1}){
+// getOwned returns the set of gear the player owns, or null where everything
+// is free. Opponent wardrobes are always free.
+export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,getTier=()=>1,getOwned=()=>null}){
   const live=new Map(), saved=new Map();
   let selected='player',id,saveKey,draft,yaw,locked=false;
   let render=turntable();
@@ -58,10 +60,17 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
     const {slots,name}=fittings.get(id);
     wearer.value=optionValue(selected);
     canvas.setAttribute('aria-label',name+' wearing selected gear');
-    get('[name=armour]').replaceChildren(...armourOptions(id).map(a=>new Option(a.name,a.id)));
-    get('.gear-options').innerHTML=slots.map(({key,label,items})=>`
-          <label>${label}<select name="${key}">${items.map(item=>`<option value="${item.id}">${item.name}</option>`).join('')}</select></label>`).join('');
-    draft={...saved.get(saveKey)};
+    const owned=selected==='player'?getOwned():null;
+    const layers=armourOptions(id).map(a=>{
+      const option=new Option(a.name,a.id);
+      if(owned&&!ownedLayer(owned,a.id)){option.disabled=true;option.text+=' · found in dungeons';}
+      return option;
+    });
+    get('[name=armour]').replaceChildren(...layers);
+    const label=(key,item)=>owned&&!ownedPiece(owned,id,key,item.id)?' disabled>'+item.name+' · found in dungeons':'>'+item.name;
+    get('.gear-options').innerHTML=slots.map(({key,label:name,items})=>`
+          <label>${name}<select name="${key}">${items.map(item=>`<option value="${item.id}"${label(key,item)}</option>`).join('')}</select></label>`).join('');
+    draft=owned?clampOwned(saved.get(saveKey),id,owned):{...saved.get(saveKey)};
     yaw=-.27;
     show();
   }
@@ -114,7 +123,9 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
   };
   sheet.onchange=e=>{
     if(e.target===wearer)return choose(roles.find(role=>live.has(role)&&optionValue(role)===wearer.value));
+    const owned=selected==='player'?getOwned():null;
     draft=outfit({...draft,[e.target.name]:e.target.value},id);
+    if(owned)draft=clampOwned(draft,id,owned);
     show();
   };
   for(const button of sheet.querySelectorAll('[data-turn]')){
@@ -151,7 +162,7 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
         const parts=await pieces(fitting,key===wardenId?undefined:digest);
         if(signal?.aborted)return;
         const slot=wardrobeKey(key,role);
-        if(!saved.has(slot))saved.set(slot,readOutfit(key,role));
+        if(!saved.has(slot))saved.set(slot,readOutfit(key,role,role==='player'?getOwned():null));
         const portrait=preview(model,parts,fitting);
         const apply=fit(model,parts,fitting);
         apply(saved.get(slot));

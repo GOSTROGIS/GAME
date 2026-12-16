@@ -14,6 +14,7 @@ import { createWhistle } from './whistle.mjs';
 import { hasBeastVariants, challengerTraining } from './stats.mjs';
 import { legacyProfiles, ranksPerTier } from './legacy-opponents.mjs';
 import { createWardrobe } from './gear-ui.mjs';
+import { createStore, ownedSet } from './save.mjs';
 import { createGrowth } from './growth.mjs';
 import { beastRegions, beastTiers, applyBeastVariant } from './beast-variants.mjs';
 
@@ -49,7 +50,13 @@ for(const [select,options] of [[region,beastRegions],[tier,beastTiers],[playerRe
 }
 const progression=createGrowth({onChange:refit});
 progression.select(player.value);
-const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth,getCustom:()=>progression.custom,getTier:()=>Number(tier.value)});
+// The player wears only gear they own. It is read on every wardrobe change,
+// so a floor cleared in another tab shows up here. Without storage nothing
+// can be owned or saved, so the wardrobe stays free.
+let dungeonSave=null;
+try{dungeonSave=createStore(localStorage);}catch{}
+const ownedGear=()=>{try{return dungeonSave?ownedSet(dungeonSave.load()):null;}catch{return null;}};
+const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth,getCustom:()=>progression.custom,getTier:()=>Number(tier.value),getOwned:ownedGear});
 const journeys=createExpeditions();
 const routes=find('routes');
 let route=dungeons.find(d=>d.id===params.get('dungeon'))?.id??'';

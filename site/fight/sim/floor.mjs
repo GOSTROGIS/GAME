@@ -45,12 +45,15 @@ function reach(floor,start,canPass){
 const lockName=lock=>lock.colour+' '+lock.shape;
 
 // Walk the floor as a player would: open every door whose key is in hand,
-// pick up every key in reach, repeat until nothing changes.
-export function solve(floor){
+// pick up every key in reach, repeat until nothing changes. Without tools
+// the walk ignores skill doors. With a tools record, {pry:2} and so on,
+// a skill door opens only to its kind of tool at or above its grade.
+export function solve(floor,{tools}={}){
   const keys=new Set();
+  const skilled=l=>!tools||!l.obstacle||(tools[l.obstacle.kind]??0)>=l.obstacle.grade;
   let reached;
   for(;;){
-    reached=reach(floor,floor.start,l=>!l.lock||keys.has(lockName(l.lock)));
+    reached=reach(floor,floor.start,l=>(!l.lock||keys.has(lockName(l.lock)))&&skilled(l));
     const before=keys.size;
     for(const id of reached){
       const key=floor.rooms[id].key;
@@ -140,7 +143,7 @@ function build(rng,{seed,region,tier}){
   }
 
   const sizes=rng.split('sizes');
-  return {
+  const out={
     seed,region,tier,start:0,boss,width,
     rooms:rooms.map(r=>({
       id:r.id,x:r.x,y:r.y,depth:depth.get(r.id),
@@ -151,6 +154,30 @@ function build(rng,{seed,region,tier}){
     })),
     links:floor.links.map(({a,b,lock})=>({a,b,lock}))
   };
+  skillDoors(createRng(`floor:${seed}:${region}:${tier}:doors`),out,n-1);
+  return out;
+}
+
+// Skill doors block a loop or the way into a side room that holds no key,
+// no rest point and no boss, so every floor stays completable without any
+// tool. They come from their own stream after the layout is final, so the
+// rooms, links, locks and keys of a seed never move because of them.
+export const skillKinds=Object.freeze(['pry','cutters','lantern','spade']);
+function skillDoors(rng,floor,treeLinks){
+  const leaf=id=>neighbours(floor,id).length===1;
+  const quiet=id=>{const r=floor.rooms[id];return r.kind==='room'&&!r.key&&!r.rest;};
+  const candidates=floor.links.filter((l,i)=>!l.lock&&l.a&&l.b&&(
+    i>=treeLinks||(leaf(l.a)&&quiet(l.a))||(leaf(l.b)&&quiet(l.b))));
+  const want=Math.max(1,Math.round(floor.rooms.length/6));
+  const goal=solve(floor);
+  let placed=0;
+  for(const l of rng.shuffle(candidates)){
+    if(placed>=want)break;
+    l.obstacle={kind:rng.pick(skillKinds),grade:1+rng.int(floor.tier)};
+    const {reached,keys}=solve(floor,{tools:{}});
+    if(!reached.has(floor.boss)||keys.size!==goal.keys.size)delete l.obstacle;
+    else placed++;
+  }
 }
 
 export function generateFloor({seed,region,tier}){

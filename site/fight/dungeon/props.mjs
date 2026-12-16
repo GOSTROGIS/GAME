@@ -123,3 +123,70 @@ export function keyMesh(lock){
   g.userData.flicker=t=>{g.rotation.y=t*1.2;g.position.y=.6+.06*Math.sin(t*2);};
   return g;
 }
+
+// Loot on the floor: a small worn satchel with a glint in its rarity's colour.
+export const rarityColours=Object.freeze({common:0xd8d0bd,uncommon:0x7fae6a,rare:0x6fa8d8,relic:0xf0c060});
+const leather=shared(new T.MeshStandardMaterial({color:0x4a3626,roughness:.85,metalness:0}));
+export function dropMesh(rarity,phase=0){
+  const g=new T.Group(),colour=rarityColours[rarity]??rarityColours.common;
+  const bag=new T.Mesh(new T.SphereGeometry(.2,16,12),leather);
+  bag.scale.set(1,.68,.82);bag.position.y=.13;bag.castShadow=true;g.add(bag);
+  const knot=new T.Mesh(new T.TorusGeometry(.07,.025,8,18),leather);knot.position.y=.26;knot.rotation.x=Math.PI/2;g.add(knot);
+  const glint=new T.Mesh(new T.SphereGeometry(.045,10,8),glow(colour,1.6));glint.position.y=.4;g.add(glint);
+  const light=new T.PointLight(colour,.8,2.4,2);light.position.y=.5;g.add(light);
+  g.userData.isDrop=true;
+  g.userData.flicker=t=>{glint.scale.setScalar(1+.3*Math.sin(t*4+phase));glint.position.y=.4+.04*Math.sin(t*2+phase);light.intensity=.9+.3*Math.sin(t*3+phase);};
+  return g;
+}
+
+// A skill door: what blocks the way and, once the right tool is on the belt,
+// what is left of it. It stands in the arch's mouth, low on a near wall.
+const rust=shared(new T.MeshStandardMaterial({color:0x5a3220,roughness:.95,metalness:.35}));
+const wire=shared(new T.MeshStandardMaterial({color:0x1d1a18,roughness:.6,metalness:.7}));
+const silt=shared(new T.MeshStandardMaterial({color:0x3b3428,roughness:1,metalness:0}));
+const veil=shared(new T.MeshBasicMaterial({color:0x000000,transparent:true,opacity:.92,depthWrite:false}));
+export function obstacle(point,kind,cleared){
+  const g=new T.Group();
+  g.position.set(point.x,0,point.z);
+  g.rotation.y=Math.atan2(point.dx,point.dz);
+  const near=point.dz>0,height=near?.7:3,width=1.9;
+  if(kind==='pry'){
+    // A rusted grate. Pried, its bars hang bent to one side.
+    for(let i=0;i<7;i++){
+      const bar=new T.Mesh(new T.CylinderGeometry(.035,.04,height,8),rust);
+      const x=(i/6-.5)*width;
+      bar.position.set(x,height/2,.1);
+      if(cleared){bar.rotation.z=.5+i*.06;bar.position.x=-width/2-.2+i*.05;bar.position.y=height*.35;}
+      bar.castShadow=true;g.add(bar);
+    }
+    if(!cleared)for(const y of near?[.35]:[.6,1.6,2.5]){
+      const rail=new T.Mesh(new T.CylinderGeometry(.04,.04,width+.1,8),rust);
+      rail.rotation.z=Math.PI/2;rail.position.set(0,y,.1);g.add(rail);
+    }
+  }else if(kind==='cutters'){
+    // Thornwire coiled across the arch, cut and sagging once the cutters work.
+    const loops=cleared?2:near?3:5;
+    for(let i=0;i<loops;i++){
+      const coil=new T.Mesh(new T.TorusKnotGeometry(.32,.02,64,6,3,7),wire);
+      coil.scale.set(width/.9,1,1);
+      coil.position.set(cleared?(i?.8:-.8):0,cleared?.15:(i+.5)*height/loops,.12);
+      if(cleared)coil.rotation.x=Math.PI/2;
+      g.add(coil);
+    }
+  }else if(kind==='lantern'){
+    // An unlit passage swallows the light. A lantern on the belt shows the way.
+    if(cleared){
+      const light=new T.PointLight(0xffb060,2.2,5,1.8);light.position.set(0,1.2,-.6);g.add(light);
+    }else{
+      const shade=new T.Mesh(new T.PlaneGeometry(width+.2,height+.6),veil);
+      shade.position.set(0,(height+.6)/2-.05,.2);g.add(shade);
+    }
+  }else{
+    // A culvert choked with wet silt, dug aside once the spade works.
+    const mound=new T.Mesh(new T.SphereGeometry(1,24,12,0,Math.PI*2,0,Math.PI/2),silt);
+    if(cleared){mound.scale.set(.6,.35,.5);mound.position.set(-width*.75,0,.4);}
+    else{mound.scale.set(width*.62,near?.6:1.25,.8);mound.position.set(0,0,.25);}
+    mound.receiveShadow=mound.castShadow=true;g.add(mound);
+  }
+  return g;
+}

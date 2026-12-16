@@ -107,6 +107,43 @@ if(mode==='diag'){
   const memAfter=await memory();
   assert(memAfter.geometries<=memBefore.geometries,`geometries grew from ${memBefore.geometries} to ${memAfter.geometries} over 20 rooms`);
   assert(memAfter.textures<=memBefore.textures,`textures grew from ${memBefore.textures} to ${memAfter.textures} over 20 rooms`);
+  // Step 4: loot on the floor is picked up by walking over it, tools go on
+  // the belt and are saved at once, a found item stays in the pack.
+  await page.evaluate(()=>{const e=dungeon.explorer;for(const id of ['tincture','tool:lantern:2','armour:mail'])dungeon.drop(id,e.x,e.z);});
+  for(let i=0;i<5;i++)await page.evaluate(t=>dungeon.frame(t),20+i/60);
+  const loot=await page.evaluate(()=>({pack:dungeon.run.pack,belt:dungeon.run.belt,saved:JSON.parse(localStorage.getItem('hollow-march:dungeon:v1')).belt,
+    ground:(dungeon.ground.get(dungeon.run.room)??[]).length,strip:document.querySelectorAll('#pack .slot').length}));
+  assert.deepEqual(loot.pack,[{id:'tincture',n:1,found:1},{id:'armour:mail',n:1,found:1}]);
+  assert.deepEqual(loot.belt,{lantern:2});
+  assert.deepEqual(loot.saved,{lantern:2},'a tool is saved as soon as it is taken');
+  assert.equal(loot.ground,0);
+  assert.equal(loot.strip,12);
+  assert.equal(await page.evaluate(()=>dungeon.drink('tincture')),false,'nothing to mend outside a fight');
+  // Experience was paid for the room cleared earlier.
+  assert(await page.evaluate(()=>JSON.parse(localStorage.getItem('hollow-march:yard-growth:v1'))?.earned>0),'no experience was saved');
+  // In a fight a tincture mends, and a death leaves the found mail on the stain.
+  const fightRoom=await page.evaluate(()=>dungeon.floor.rooms.find(r=>r.foes?.length&&!dungeon.run.cleared.includes(r.id)&&r.kind==='room').id);
+  await page.evaluate(id=>dungeon.goto(id),fightRoom);await draw(30);
+  await page.evaluate(()=>{const me=dungeon.fight.actors[0];me.hp=me.stats.hp*.3;});
+  assert.equal(await page.evaluate(()=>dungeon.drink('tincture')),true);
+  const mended=await page.evaluate(()=>{const me=dungeon.fight.actors[0];return {hp:me.hp/me.stats.hp,pack:dungeon.run.pack};});
+  assert(Math.abs(mended.hp-.65)<.01,'a tincture restores 35% health');
+  assert.deepEqual(mended.pack,[{id:'armour:mail',n:1,found:1}]);
+  await page.evaluate(()=>{const me=dungeon.fight.actors[0];me.downed=true;me.hp=0;dungeon.fight.phase='lost';});
+  await draw(31);
+  const fell=await page.evaluate(()=>({stain:dungeon.run.bloodstain,pack:dungeon.run.pack,belt:dungeon.run.belt}));
+  assert.deepEqual(fell.stain.items,[{id:'armour:mail',n:1}]);
+  assert.deepEqual(fell.pack,[]);
+  assert.deepEqual(fell.belt,{lantern:2},'the belt is never lost');
+  // The provisioning panel moves a slot between pack and stash.
+  await page.evaluate(()=>{dungeon.save.stash.push({id:'salts',n:3});dungeon.provisions('Test','Note',[],'Done');});
+  const panel=await page.evaluate(()=>{const d=document.getElementById('provisions');return {open:d.open,slots:d.querySelectorAll('.slot').length};});
+  assert.deepEqual(panel,{open:true,slots:12+120});
+  await page.evaluate(()=>document.querySelector('#provisions .sides section:last-child button.slot').click());
+  assert.deepEqual(await page.evaluate(()=>dungeon.save.pack),[{id:'salts',n:3}]);
+  await page.evaluate(()=>document.querySelector('#provisions .done').click());
+  assert.equal(await page.evaluate(()=>document.getElementById('provisions').open),false);
+  console.log('Step 4: pickup, belt save, experience, tincture, bloodstain and provisions checked.');
   // With compressed copies published, the Warden comes from its copy.
   const copies=await readFile(join(root,'fight/rigs/manifest.json'),'utf8').then(JSON.parse).catch(()=>null);
   const usedCopy=fetched.some(u=>/\/fight\/rigs\/[0-9a-f]{64}\.glb$/.test(u));
@@ -124,7 +161,20 @@ if(mode==='diag'){
       await page.evaluate(id=>dungeon.goto(id),id);
     }],
     ['cinderward-boss','region=Cinderward&tier=3&seed=2',async()=>page.evaluate(()=>dungeon.goto(dungeon.floor.boss))],
-    ['dunmire-start','region=Dunmire&tier=4&seed=9',async()=>{}]
+    ['dunmire-start','region=Dunmire&tier=4&seed=9',async()=>{}],
+    // Step 4: a rusted grate and an unlit passage, the lantern on the belt,
+    // and loot lying where the foes fell.
+    ['skill-doors','region=Dunmire&tier=2&seed=4',async()=>{
+      await page.evaluate(async()=>{
+        dungeon.run.belt.lantern=1;
+        const l=dungeon.floor.links.find(l=>l.obstacle?.kind==='pry');
+        await dungeon.goto(l.a);
+        if(dungeon.fight)dungeon.clear();
+        dungeon.ground.get(dungeon.run.room)?.length;
+        const e=dungeon.explorer;
+        [['armour:plate',2.2,1.4],['gear:bell-warden:head:vigil',-2.4,1.8],['tool:pry:2',1.2,-2.2],['tincture',-1,-1.5]].forEach(([id,x,z])=>dungeon.drop(id,e.x+x,e.z+z));
+      });
+    }]
   ];
   for(const quality of qualities.split(','))for(const [name,query,setup] of scenes){
     await open(query+'&quality='+quality);

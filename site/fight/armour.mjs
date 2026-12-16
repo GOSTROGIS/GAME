@@ -38,10 +38,26 @@ export function protection(input,id){
 // Preserve existing accessory saves. Separation by role lets a mirror
 // encounter compare two sets on the same character.
 const storage=(id,role)=>'hollow-march:armour:v1:'+wardrobeKey(id,role);
-export function readOutfit(id,role){
+// The player wears only what they own (decided 2026-12-16). Starter pieces
+// and the original costume are always owned. An owned set holds item ids
+// such as gear:bell-warden:head:vigil and armour:mail.
+export const ownedPiece=(owned,id,slot,piece)=>{
+  const items=fittings.get(id)?.slots.find(s=>s.key===slot)?.items;
+  return !items||items[0].id===piece||owned.has('gear:'+id+':'+slot+':'+piece);
+};
+export const ownedLayer=(owned,layer)=>layer==='original'||owned.has('armour:'+layer);
+export function clampOwned(set,id,owned){
+  const next=outfit(set,id);
+  for(const {key,items} of fittings.get(id)?.slots??[])if(!ownedPiece(owned,id,key,next[key]))next[key]=items[0].id;
+  if(!ownedLayer(owned,next.armour))next.armour='original';
+  return next;
+}
+
+export function readOutfit(id,role,owned){
   let armour;
   try{armour=localStorage.getItem(storage(id,role));}catch{}
-  return outfit({...readGear(id,role),armour},id);
+  const set=outfit({...readGear(id,role),armour},id);
+  return owned?clampOwned(set,id,owned):set;
 }
 export function saveOutfit(id,input,role){
   const set=outfit(input,id);

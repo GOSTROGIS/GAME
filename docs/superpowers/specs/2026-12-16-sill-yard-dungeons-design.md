@@ -24,7 +24,7 @@ Turn the Sill Yard from a one-on-one combat study into a dungeon game that plays
 
 ## Non-negotiable constraints
 
-1. Free duels and the seven existing expeditions play exactly as before. `node tools/gallery/test-fight.mjs`, `node --test tools/gallery/test-expeditions.mjs` and `node --test tools/gallery/test-yard-stats.mjs` pass unchanged at every step.
+1. Free duels and the seven existing expeditions play exactly as before, except that from step 4 the player wears only gear they own (section 4, decided by Gabriel 2026-12-16). `node tools/gallery/test-fight.mjs`, `node --test tools/gallery/test-expeditions.mjs` and `node --test tools/gallery/test-yard-stats.mjs` pass unchanged at every step.
 2. No hand-maintained rosters. Spawn pools, companions and drop tables derive from `site/model-catalog/catalog.json`, the stats tables in `site/fight/stats.mjs` and the release state reported by `tools/assets/audit-yard.mjs`. A fighter that Codex publishes and that passes the existing audit appears automatically as an enemy in its home region, as a recruitable companion and with the default drop table.
 3. All simulation randomness comes from one seeded generator. `Math.random` is forbidden in `sim/`. Identical seed and inputs give identical results.
 4. Art direction: no PS1/PS2 look, no jagged edges or blocky 90° geometry, blended edges, withered textures, strong contrast and gamma, no floating bits in the sky, no opaque background haze.
@@ -136,7 +136,22 @@ Warnings, hit flashes and the player ring are never reduced.
 
 - **Keyring.** Door keys go on one keyring shared by the whole party. It holds every key of the floor and is emptied when the floor ends. Keys stay on the ring through death, as in Dungeoneering (decided by Gabriel, 2026-12-16).
 - **Key slot.** Quest and story items that a route or door needs go in a key slot of their own, outside the 12.
-- **Tool belt.** Tools work as in RuneScape 3: once a tool is on the belt it is always to hand and never takes a slot. A higher grade of the same tool replaces the lower one on the belt.
+- **Tool belt.** Tools work as in RuneScape 3: once a tool is on the belt it is always to hand and never takes a slot. A higher grade of the same tool replaces the lower one on the belt. The belt is kept between runs and is never lost on death.
+
+**Tools** (decided by Gabriel, 2026-12-16: they open skill doors and also give a small perk). Four kinds in four grades (tin, iron, steel, ashsteel):
+
+| Tool | Opens | Perk on the belt |
+| --- | --- | --- |
+| Pry bar | Rusted grates | Opens strongboxes: a cleared room rolls once more on its table |
+| Cutters | Thornwire snarls | Each foe defeated has a further 10% chance to drop |
+| Lantern | Unlit passages | The minimap shows what lies in the rooms next to a seen room (rest points, the boss, keys) and outlines the rooms beyond them |
+| Spade | Silted culverts | Clearing a room has a 15% chance to turn up a consumable |
+
+A skill door needs a tool of its kind at or above its grade. Skill doors only ever stand on loop links or on the way to side rooms that hold no key and no boss, so a floor stays completable without any tool. A floor's skill doors never exceed its tier in grade.
+
+**Consumables.** Wound tincture (restores 35% health), smelling salts (restores 50% stamina) and clarity drops (restores 40% focus). Each stacks to 5 and is used from the inventory during a fight.
+
+**Gear ownership** (decided by Gabriel, 2026-12-16: owned everywhere). The player wears only gear they own, in free duels as well as dungeons. The first piece of every slot and the original costume are owned from the start. Every piece a saved wardrobe already has on when this lands counts as owned, so no one loses the look they have. Gear found in a run is owned once the floor is cleared. Opponent wardrobes stay free, because they set the challenge rather than reward the player.
 
 **Stash.** At the hub, 120 slots, saved per browser under a versioned key. Items move between stash and inventory only at the hub.
 
@@ -150,6 +165,8 @@ Warnings, hit flashes and the player ring are never reduced.
 | Uncommon | 25 | 30 | 34 | 36 |
 | Rare | 5 | 11 | 17 | 23 |
 | Relic | 0 | 1 | 3 | 7 |
+
+A defeated foe drops something with a chance of 40% for beasts, 50% for people and 100% for bosses, and a boss rolls twice. Tools follow the rarity of their grade (tin common, iron uncommon, steel rare, ashsteel relic). Consumables are common. Gear pieces are uncommon for the second choice of a slot and rare for the third. Armour layers are uncommon (silk, leather), rare (mail) and relic (plate). Gear only drops in a form the player's own fighter can wear.
 
 Gear tables are keyed by fighter id so a character's own table replaces the default when Codex delivers its gear. Existing armour layers and travelling gear are the first entries in the default tables.
 

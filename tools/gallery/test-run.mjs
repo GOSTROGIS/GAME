@@ -4,7 +4,7 @@ import {fighters} from '../../site/fight/encounter.mjs';
 import {dungeons} from '../../site/fight/expeditions.mjs';
 import {generateFloor,solve,neighbours} from '../../site/fight/sim/floor.mjs';
 import {spawnPool,regionalBoss,populate,storyFloor,roomFoes,regionFighters} from '../../site/fight/sim/spawns.mjs';
-import {createRun,doors,move,clearRoom,rest,die,gather,touchBloodstain} from '../../site/fight/sim/run.mjs';
+import {createRun,doors,move,clearRoom,rest,die,gather,use,found,touchBloodstain} from '../../site/fight/sim/run.mjs';
 import {createRng} from '../../site/fight/sim/rng.mjs';
 import regions from '../../site/fight/data/regions.json' with {type:'json'};
 
@@ -78,16 +78,64 @@ function nextStep(run){
   throw Error('No uncleared room is reachable');
 }
 
-test('a full run clears every floor and hands gathered items to the inventory',()=>{
+test('a full run clears every floor without tools and keeps what was found',()=>{
   for(const tier of [1,2,3,4])for(let seed=1;seed<=300;seed++){
     const floor=populate(generateFloor({seed,region:'Cinderward',tier}));
-    const run=createRun({floor,party:['bell-warden','ally'],inventory:['ration']});
-    gather(run,'ash coin');
+    const run=createRun({floor,party:['bell-warden','ally'],pack:[{id:'tincture',n:2}]});
+    assert.equal(gather(run,'tincture'),'slot');
+    assert.equal(gather(run,'armour:mail'),'slot');
     playThrough(run);
     assert.equal(run.phase,'complete',`seed ${seed} tier ${tier}`);
-    assert.deepEqual(run.inventory,['ration','ash coin']);
-    assert.deepEqual(run.gathered,[]);
+    assert.deepEqual(run.pack,[{id:'tincture',n:3},{id:'armour:mail',n:1}]);
+    assert.deepEqual(found(run),[]);
   }
+});
+
+test('skill doors refuse the party until it carries the right tool',()=>{
+  let checked=0;
+  for(let seed=1;seed<=300;seed++){
+    const floor=populate(generateFloor({seed,region:'Dunmire',tier:3}));
+    for(const l of floor.links.filter(l=>l.obstacle)){
+      const {kind,grade}=l.obstacle;
+      const bare=createRun({floor,party:['a']});
+      assert.throws(()=>move({...bare,room:l.a},l.b),/needs a/);
+      if(grade>1)assert.throws(()=>move({...bare,room:l.a,belt:{[kind]:grade-1}},l.b),/needs a/);
+      assert.equal(move({...bare,room:l.a,belt:{[kind]:grade}},l.b).room,l.b);
+      checked++;
+    }
+  }
+  assert.ok(checked>300);
+});
+
+test('consumables are spent one at a time and the belt and key slot survive death',()=>{
+  const floor=populate(generateFloor({seed:5,region:'Dunmire',tier:2}));
+  const run=createRun({floor,party:['a'],pack:[{id:'tincture',n:1}],belt:{lantern:2},keyItems:['key:wax_seal']});
+  assert.deepEqual(use(run,'tincture'),{hp:.35});
+  assert.equal(use(run,'tincture'),null);
+  assert.equal(use(run,'armour:mail'),null);
+  move(run,doors(run).find(d=>d.open).to);
+  gather(run,'tool:pry:3');gather(run,'key:iron_tally');
+  die(run,{x:0,z:0});
+  assert.deepEqual(run.belt,{lantern:2,pry:3});
+  assert.deepEqual(run.keyItems,['key:wax_seal','key:iron_tally']);
+  assert.equal(run.bloodstain,null,'tools and key items never form a stain');
+});
+
+test('a stain larger than the free slots returns what fits and keeps the rest',()=>{
+  const floor=populate(generateFloor({seed:9,region:'Dunmire',tier:2}));
+  const run=createRun({floor,party:['a']});
+  const to=doors(run).find(d=>d.open).to;
+  move(run,to);
+  for(let i=0;i<4;i++)gather(run,'armour:silk');
+  die(run,{x:0,z:0});
+  for(let i=0;i<10;i++)assert.equal(gather(run,'armour:hide'),'slot');
+  move(run,to);
+  assert.equal(touchBloodstain(run,{x:0,z:0}),true);
+  assert.equal(run.pack.length,12);
+  assert.deepEqual(run.bloodstain.items,[{id:'armour:silk',n:2}]);
+  run.pack.splice(0,2);
+  touchBloodstain(run,{x:0,z:0});
+  assert.equal(run.bloodstain,null);
 });
 
 test('locked doors refuse the party until the key is found',()=>{
@@ -118,19 +166,19 @@ test('resting heals and wakes cleared rooms, and only works at a rest point',()=
   assert.equal(run.lastRest,floor.start);
 });
 
-test('the bloodstain holds gathered items, comes back on touch and is lost on a second death',()=>{
+test('the bloodstain holds found items, comes back on touch and is lost on a second death',()=>{
   const floor=populate(generateFloor({seed:8,region:'Hollow Abbey',tier:2}));
   const run=createRun({floor,party:['a']});
   const to=doors(run).find(d=>d.open).to;
-  move(run,to);gather(run,'wax seal');
+  move(run,to);gather(run,'armour:silk');
   die(run,{x:2.345,z:-99});
   assert.equal(run.room,floor.start);
-  assert.deepEqual(run.gathered,[]);
-  assert.deepEqual(run.bloodstain,{room:to,x:2.35,z:-floorHalf(floor,to).z,items:['wax seal']});
+  assert.deepEqual(run.pack,[]);
+  assert.deepEqual(run.bloodstain,{room:to,x:2.35,z:-floorHalf(floor,to).z,items:[{id:'armour:silk',n:1}]});
   assert.equal(touchBloodstain(run,{x:2.35,z:0}),false,'the stain is in another room');
   move(run,to);
   assert.equal(touchBloodstain(run,{x:2.3,z:-floorHalf(floor,to).z+.5}),true);
-  assert.deepEqual(run.gathered,['wax seal']);
+  assert.deepEqual(run.pack,[{id:'armour:silk',n:1,found:1}]);
   assert.equal(run.bloodstain,null);
   die(run,{x:0,z:0});
   die(run,{x:0,z:0});
@@ -145,7 +193,7 @@ test('the bloodstain lands in the same room and position after a save and rebuil
     const run=createRun({floor,party:['a']});
     const where=createRng('death:'+seed+':'+tier);
     move(run,where.pick(doors(run).filter(d=>d.open)).to);
-    gather(run,'item');
+    gather(run,'tincture');
     const x=(where.next()-.5)*40,z=(where.next()-.5)*40;
     die(run,{x,z});
     const saved=JSON.parse(JSON.stringify({...run,floor:{seed,region:'Veil Coast',tier}}));

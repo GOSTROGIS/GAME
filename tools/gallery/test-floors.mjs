@@ -43,7 +43,7 @@ test('the stream is pinned so saved runs replay after code changes',()=>{
 });
 const PIN=[925243,886691,289713];
 
-import {generateFloor,solve,roomCounts,lockCounts,restCounts,colours,shapes,neighbours} from '../../site/fight/sim/floor.mjs';
+import {generateFloor,solve,roomCounts,lockCounts,restCounts,colours,shapes,neighbours,skillKinds} from '../../site/fight/sim/floor.mjs';
 import regions from '../../site/fight/data/regions.json' with {type:'json'};
 
 const regionNames=Object.keys(regions.regions);
@@ -95,7 +95,8 @@ test('locks, keys and rest points follow the floor rules',()=>{
 });
 
 test('every floor for seeds 1 to 10,000 at every tier in every region is completable',()=>{
-  let floors=0;
+  let floors=0,skillDoors=0;
+  const allTools=Object.fromEntries(skillKinds.map(k=>[k,4]));
   for(const region of regionNames)for(const tier of [1,2,3,4])for(let seed=1;seed<=10000;seed++){
     const f=generateFloor({seed,region,tier});
     const {reached,keys}=solve(f);
@@ -107,7 +108,19 @@ test('every floor for seeds 1 to 10,000 at every tier in every region is complet
     for(const r of f.rooms)if(r.rest&&(r.id===f.boss||neighbours(f,f.boss).includes(r.id)))
       assert.fail(`${region} tier ${tier} seed ${seed}: a rest point touches the boss room`);
     if(boss.key)assert.fail(`${region} tier ${tier} seed ${seed}: a key sits in the boss room`);
+    // Skill doors never stand between the party and a key or the boss.
+    const bare=solve(f,{tools:{}}),full=solve(f,{tools:allTools});
+    if(!bare.reached.has(f.boss)||bare.keys.size!==keys.size)
+      assert.fail(`${region} tier ${tier} seed ${seed}: a skill door blocks a key or the boss`);
+    if(full.reached.size!==f.rooms.length)assert.fail(`${region} tier ${tier} seed ${seed}: a room is out of reach with every tool`);
+    for(const l of f.links)if(l.obstacle){
+      skillDoors++;
+      if(l.lock||!l.a||!l.b||!skillKinds.includes(l.obstacle.kind)||l.obstacle.grade<1||l.obstacle.grade>tier)
+        assert.fail(`${region} tier ${tier} seed ${seed}: bad skill door ${JSON.stringify(l)}`);
+    }
     floors++;
   }
   assert.equal(floors,regionNames.length*4*10000);
+  // Nearly every floor has at least one, at one per six rooms.
+  assert.ok(skillDoors>floors,'only '+skillDoors+' skill doors on '+floors+' floors');
 });

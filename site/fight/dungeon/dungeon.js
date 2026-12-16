@@ -9,11 +9,19 @@ import { presetFor } from '../world/presets.mjs';
 import { disposeTree } from '../world/dispose.mjs';
 import { fighters } from '../encounter.mjs';
 import { createParty, stepParty, room as roomSizes } from '../sim/party.mjs';
-import { generateFloor } from '../sim/floor.mjs';
+import { generateFloor, neighbours } from '../sim/floor.mjs';
 import { populate, storyFloor } from '../sim/spawns.mjs';
-import { createRun, doors, move, clearRoom, rest, die, touchBloodstain } from '../sim/run.mjs';
-import { arch, brazier, bloodstain, keyMesh, doorPoint } from './props.mjs';
+import { createRun, doors, move, clearRoom, rest, die, touchBloodstain, touchReach, gather, use, found } from '../sim/run.mjs';
+import { createRng } from '../sim/rng.mjs';
+import { item, gradeNames, toolKinds, consumables } from '../sim/items.mjs';
+import { dropsFor, clearSpoils } from '../sim/loot.mjs';
+import { packSize, stashSize, stow } from '../sim/pack.mjs';
+import { createStore, bank, move as moveSlot, ownedSet } from '../save.mjs';
+import { readOutfit, protection } from '../armour.mjs';
+import { awardVictory, readGrowth } from '../growth-store.mjs';
+import { arch, brazier, bloodstain, keyMesh, doorPoint, dropMesh, obstacle } from './props.mjs';
 import { drawMinimap } from './minimap.mjs';
+import { openProvisions, beltText } from './provisions.mjs';
 
 // One generated floor, played room by room.
 // ?region=Dunmire&tier=1&seed=1, or ?route=reed-tithe&floor=0&seed=1.
@@ -26,8 +34,31 @@ const seed=Number(params.get('seed')??1);
 const floor=params.has('route')
   ?storyFloor(params.get('route'),Number(params.get('floor')??0),seed)
   :populate(generateFloor({seed,region:params.get('region')??'Dunmire',tier:Number(params.get('tier')??1)}));
-const run=createRun({floor,party:['bell-warden']});
+// The save holds the stash, the pack carried in, the tool belt, the key
+// slot and the gear the player owns. Without storage the run still plays,
+// and nothing outlives the page.
+function memoryStorage(){
+  const m=new Map();
+  return {get length(){return m.size;},key:i=>[...m.keys()][i]??null,getItem:k=>m.has(k)?m.get(k):null,setItem:(k,v)=>{m.set(k,String(v));},removeItem:k=>{m.delete(k);}};
+}
+const storage=(()=>{try{localStorage.getItem('hollow-march');return localStorage;}catch{return memoryStorage();}})();
+const store=createStore(storage);
+const save=store.load();
+const run=createRun({floor,party:['bell-warden'],pack:save.pack,belt:save.belt,keyItems:save.keyItems});
 const seen=new Set([floor.start]);
+const wearer='bell-warden';
+const dungeonSlug=floor.story?'route:'+params.get('route'):'dungeon:'+floor.region+':'+floor.tier;
+const depth=floor.story?Number(params.get('floor')??0)+1:floor.tier;
+// What lies on the floor of each room, waiting to be picked up.
+const ground=new Map();
+let clears=0,paused=false,fullWarned=0;
+// The carried part of the pack, the belt and the key slot are saved as they
+// change, so a closed tab never refunds a used tincture or loses a tool.
+function persist(){
+  save.pack=run.pack.map(s=>({id:s.id,n:s.n-(s.found??0)})).filter(s=>s.n>0);
+  save.belt={...run.belt};save.keyItems=[...run.keyItems];
+  store.write(save);
+}
 const walkSpeed=3.4,doorReach=1.4,restReach=2.6;
 
 const $=id=>document.getElementById(id);
@@ -180,6 +211,54 @@ function hud(){
   $('room').textContent=loading?'The room stirs':run.phase==='complete'?'Floor cleared':here.kind==='boss'?'The guardian':here.rest&&!fight?'Rest point · press E':fight?'Hostiles':'Clear';
   drawMinimap($('map'),run,seen);
 }
+// The pack strip and the belt change only on pickups, use and death.
+function packHud(){
+  const slots=[];
+  for(let i=0;i<packSize;i++){
+    const s=run.pack[i],el=document.createElement('span');
+    el.className='slot'+(s?'':' empty');
+    if(s){
+      const it=item(s.id);el.dataset.rarity=it.rarity;el.title=it.name;
+      el.textContent=it.kind==='consumable'?it.name.split(' ').pop():it.kind==='armour'?'Armour':'Gear';
+      if(s.n>1){const n=document.createElement('b');n.textContent=s.n;el.append(n);}
+      if(s.found)el.classList.add('found');
+    }
+    slots.push(el);
+  }
+  $('pack').replaceChildren(...slots);
+  $('belt').textContent='Belt: '+beltText(run.belt)+(run.keyItems.length?' · Key slot: '+run.keyItems.map(id=>item(id).name).join(', '):'');
+}
+function placeDrop(g){
+  const m=dropMesh(item(g.id).rarity,g.x*3+g.z);
+  m.position.set(g.x,0,g.z);g.mesh=m;
+  dressing.add(m);flickers.push(m);
+}
+// Foes and room spoils fall where they stood, inside the room.
+function drop(id,x,z){
+  const here=floor.rooms[run.room],half=roomSizes[here.size];
+  const g={id,x:Math.max(-half.x+.6,Math.min(half.x-.6,x)),z:Math.max(-half.z+.6,Math.min(half.z-.6,z))};
+  if(!ground.has(here.id))ground.set(here.id,[]);
+  ground.get(here.id).push(g);
+  placeDrop(g);
+  return g;
+}
+function pickUp(){
+  const list=ground.get(run.room);
+  if(!list?.length)return;
+  for(const g of [...list]){
+    if(Math.hypot(g.x-explorer.x,g.z-explorer.z)>touchReach)continue;
+    const it=item(g.id),where=gather(run,g.id);
+    if(where==='full'){
+      if(performance.now()-fullWarned>4000){toast('Your pack is full. '+it.name+' stays where it lies.');fullWarned=performance.now();}
+      continue;
+    }
+    list.splice(list.indexOf(g),1);
+    dressing.remove(g.mesh);flickers.splice(flickers.indexOf(g.mesh),1);disposeTree(g.mesh);
+    toast(where==='belt'?'On your belt: '+it.name:where==='key'?'In the key slot: '+it.name:'Taken: '+it.name);
+    if(where==='belt'||where==='key')persist();
+    packHud();
+  }
+}
 
 // Build the current room: region world at its size, doors, rest brazier,
 // bloodstain, and the fight if its foes are awake.
@@ -191,7 +270,11 @@ async function enterRoom(fromRoom){
   applyWorld();
   for(const c of dressing.children)disposeTree(c);
   dressing.clear();flickers.length=0;
-  for(const d of exits)dressing.add(arch(d.point,d.lock,d.open));
+  for(const d of exits){
+    dressing.add(arch(d.point,d.lock,d.unlocked));
+    if(d.obstacle)dressing.add(obstacle(d.point,d.obstacle.kind,d.cleared));
+  }
+  for(const g of ground.get(here.id)??[])placeDrop(g);
   if(here.rest){const b=brazier();b.position.set(-half.x+2.4,0,-half.z+2);dressing.add(b);flickers.push(b);}
   if(run.bloodstain?.room===here.id){const s=bloodstain();s.position.set(run.bloodstain.x,0,run.bloodstain.z);dressing.add(s);flickers.push(s);}
   const entry=exits.find(d=>d.to===fromRoom)?.point;
@@ -206,7 +289,8 @@ async function enterRoom(fromRoom){
     const warden=await view('bell-warden');
     views.set('warden',warden);actorsRoot.add(warden.root);
     if(awake){
-      fight=createParty({party:[{id:'warden',fighterId:'bell-warden',control:'player'}],
+      const gear=protection(readOutfit(wearer,'player',ownedSet(save)),wearer);
+      fight=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)}],
         foes:here.foes.map((f,i)=>({id:'foe'+i,fighterId:f.fighterId,tier:f.tier})),size:here.size});
       const me=fight.actors[0];me.x=explorer.x;me.z=explorer.z;me.angle=explorer.angle;
       const foes=fight.actors.filter(a=>a.side==='foes');
@@ -224,9 +308,29 @@ async function enterRoom(fromRoom){
 }
 
 const keys=new Set();
-addEventListener('keydown',e=>{keys.add(e.code);if(e.code==='KeyE')interact();});
+addEventListener('keydown',e=>{
+  if(paused)return;
+  keys.add(e.code);
+  if(e.code==='KeyE')interact();
+  const quick={Digit1:'tincture',Digit2:'salts',Digit3:'clarity'}[e.code];
+  if(quick)drink(quick);
+});
+// A consumable mends the Warden in a fight. Outside one there is nothing to mend.
+function drink(id){
+  const me=fight?.actors.find(a=>a.side==='party');
+  const name=consumables.find(c=>c.id===id).name;
+  if(!me||me.downed||fight.phase!=='playing'){toast('Keep the '+name.toLowerCase()+' for a fight.');return false;}
+  const restore=use(run,id);
+  if(!restore){toast('No '+name.toLowerCase()+' in the pack.');return false;}
+  if(restore.hp)me.hp=Math.min(me.stats.hp,me.hp+me.stats.hp*restore.hp);
+  if(restore.stamina)me.stamina=Math.min(me.stats.stamina,me.stamina+me.stats.stamina*restore.stamina);
+  if(restore.focus)me.focus=Math.min(me.maxFocus,me.focus+me.maxFocus*restore.focus);
+  persist();packHud();
+  return true;
+}
 addEventListener('keyup',e=>keys.delete(e.code));
 function steer(){
+  if(paused)return {x:0,z:0,attack:false,dodge:false,guard:false};
   const x=(keys.has('KeyD')||keys.has('ArrowRight')?1:0)-(keys.has('KeyA')||keys.has('ArrowLeft')?1:0);
   const z=(keys.has('KeyS')||keys.has('ArrowDown')?1:0)-(keys.has('KeyW')||keys.has('ArrowUp')?1:0);
   return {x,z,attack:keys.has('KeyJ')||keys.has('Space'),dodge:keys.has('KeyK')||keys.has('ShiftLeft'),guard:keys.has('KeyL')};
@@ -242,14 +346,46 @@ function finishFight(){
   if(fight.phase==='won'){
     const here=floor.rooms[run.room];
     const me=fight.actors[0];explorer.x=me.x;explorer.z=me.z;explorer.angle=me.angle;
+    const won=fight,foes=won.actors.filter(a=>a.side==='foes');
+    const rng=createRng(`spoils:${seed}:${floor.region}:${floor.tier}:${here.id}:${clears++}`);
+    // Experience for every foe, on the same rules as a duel.
+    let marks=0,summary='';
+    for(const f of foes){
+      const r=awardVictory(storage,wearer,f.fighterId,{enemy:f.stats,usage:won.usage,region:floor.region,dungeon:dungeonSlug,depth});
+      marks+=r.gain;if(r.summary)summary=r.summary;
+    }
+    for(const f of foes)for(const id of dropsFor(rng.split('foe:'+f.id),{tier:floor.tier,foeId:f.fighterId,group:f.stats.group,wearer,belt:run.belt}))
+      drop(id,f.x,f.z);
+    const side=neighbours(floor,here.id).length===1&&floor.links.some(l=>l.obstacle&&(l.a===here.id||l.b===here.id));
+    clearSpoils(rng.split('room'),{tier:floor.tier,belt:run.belt,wearer,sideRoom:side}).forEach((id,i)=>drop(id,(i-.5)*1.2,-1));
+    // The guardian's room ends the floor, so its spoils go straight into the
+    // pack, and whatever does not fit goes to the stash.
+    let overflow=0;
+    if(here.kind==='boss')for(const g of [...(ground.get(here.id)??[])]){
+      if(gather(run,g.id)==='full'){
+        if(stow({slots:save.stash,belt:save.belt,keyItems:save.keyItems,limit:stashSize},g.id)==='full')continue;
+        overflow++;
+      }
+      ground.get(here.id).splice(ground.get(here.id).indexOf(g),1);
+      dressing.remove(g.mesh);flickers.splice(flickers.indexOf(g.mesh),1);disposeTree(g.mesh);
+    }
+    const before=found(run);
     clearRoom(run);fight=null;
     if(here.key){const k=keyMesh(here.key);k.position.x=explorer.x+1;k.position.z=explorer.z;dressing.add(k);flickers.push(k);toast('Taken: the '+here.key.colour+' '+here.key.shape+' key');}
-    if(run.phase==='complete')toast('The guardian falls. The floor is yours.');
-    hud();
+    else if(marks)toast('+'+marks+' marks'+(summary?' · '+summary:''));
+    if(run.phase==='complete'){
+      toast('The guardian falls. The floor is yours.');
+      bank(save,run);store.write(save);
+      setTimeout(()=>provisions('Floor cleared','What you found is yours now. Gear you found can be worn in the Sill Yard.'+(overflow?' The pack was full, so '+overflow+' went to the stash.':''),before,'Descend again',()=>{
+        location.search=new URLSearchParams({...Object.fromEntries(params),seed:String(seed+1)}).toString();
+      }),1800);
+    }
+    hud();packHud();
   }else if(fight.phase==='lost'){
     const me=fight.actors[0];
     die(run,{x:me.x,z:me.z});
-    toast(run.bloodstain?'You fall. What you carried stays where you fell.':'You fall.');
+    persist();packHud();
+    toast(run.bloodstain?'You fall. What you found stays where you fell.':'You fall.');
     enterRoom(null);
   }
 }
@@ -263,13 +399,23 @@ function explore(input,dt){
     explorer.z=Math.max(-half.z,Math.min(half.z,explorer.z+input.z/len*walkSpeed*dt));
     explorer.angle=Math.atan2(input.x,input.z);
   }
-  if(run.bloodstain&&touchBloodstain(run,explorer)){toast('You take back what you left.');removeStain();}
+  if(run.bloodstain&&touchBloodstain(run,explorer)){
+    toast(run.bloodstain?'Your pack is full. Some of it stays on the stain.':'You take back what you left.');
+    if(!run.bloodstain)removeStain();
+    packHud();
+  }
+  pickUp();
   if(!len||run.phase!=='exploring')return;
   for(const d of doors(run)){
     const p=doorPoint(here,floor.rooms[d.to],half);
     if(Math.hypot(explorer.x-p.x,explorer.z-p.z)>doorReach)continue;
     if(input.x*p.dx+input.z*p.dz<=0)continue;
-    if(!d.open){toast('Locked. It wants the '+d.lock.colour+' '+d.lock.shape+' key.');continue;}
+    if(!d.unlocked){toast('Locked. It wants the '+d.lock.colour+' '+d.lock.shape+' key.');continue;}
+    if(!d.cleared){
+      const tool=toolKinds.find(t=>t.kind===d.obstacle.kind);
+      toast('A '+tool.opens+'. It needs a '+gradeNames[d.obstacle.grade-1]+' '+tool.name+' or better.');
+      continue;
+    }
     const from=run.room;move(run,d.to);enterRoom(from);return;
   }
 }
@@ -319,12 +465,28 @@ function frame(t,dt){
   if(fight)hud();
 }
 
+function provisions(title,note,foundList,doneLabel,onDone){
+  paused=true;keys.clear();
+  openProvisions($('provisions'),{save,title,note,found:foundList,doneLabel,
+    onMove(from,to,i){if(moveSlot(save,from,to,i)){store.write(save);}else toast('No room there.');},
+    onDone(){paused=false;onDone?.();}});
+}
+
 resize();addEventListener('resize',resize);
 const firstRoom=enterRoom(null);
+packHud();
+// Before the first step: choose what to carry. The run takes the pack as it
+// leaves the panel. Screenshots and tests skip it.
+if(!shot&&params.get('provision')!=='0')provisions(floor.story?floor.story.name:floor.region,
+  'Twelve slots go down with you. Tools ride on the belt and never take a slot.',[],'Descend',()=>{
+    run.pack.splice(0,run.pack.length,...save.pack.map(({id,n})=>({id,n})));
+    packHud();
+  });
 
 window.dungeon={
   ready:false,run,floor,seen,
   get fight(){return fight;},
+  explorer,ground,save,store,drop,drink,persist,provisions,
   frame(t,{settle=1}={}){world.settle(settle);frame(t,1/60);return true;},
   // Step into a room as if through its door, for tests and screenshots.
   async goto(id){
