@@ -9,8 +9,8 @@ import {fittings} from './gear.mjs';
 // save that fails any check is set aside under its own key, never trusted
 // and never silently overwritten.
 export const saveKey='hollow-march:dungeon:v1';
-export const saveVersion=2;
-export const emptySave=()=>({version:saveVersion,stashes:{},pack:[],belt:{},keyItems:[],owned:[],kits:[],map:{}});
+export const saveVersion=3;
+export const emptySave=()=>({version:saveVersion,stashes:{},belts:{},pack:[],keyItems:[],owned:[],kits:[],map:{}});
 
 // Each character has its own stash, and a stash stacks every item it can
 // hold, so a stash never needs more slots than the items its character can
@@ -51,6 +51,11 @@ function checkSlots(list,limit,where,cap=it=>it.stack){
 export function checkSave(save){
   if(!save||typeof save!=='object'||Array.isArray(save))return 'not an object';
   if(save.version!==saveVersion)return 'unknown version '+String(save.version);
+  // A field the save does not know is refused, so a write to a renamed field
+  // fails loudly instead of being dropped on the next load.
+  const known=new Set(['version','stashes','belts','pack','keyItems','owned','kits','map','unclaimed','unclaimedBelt']);
+  const stray=Object.keys(save).find(k=>!known.has(k));
+  if(stray)return 'the save has an unknown field: '+stray;
   if(!save.stashes||typeof save.stashes!=='object'||Array.isArray(save.stashes))return 'the stashes are not an object';
   for(const [id,list] of Object.entries(save.stashes)){
     if(!fittings.has(id))return 'a stash belongs to an unknown character: '+id;
@@ -60,9 +65,18 @@ export function checkSave(save){
   if(save.unclaimed!==undefined){const bad=checkSlots(save.unclaimed,stashSize,'the unclaimed stash',()=>stashStack);if(bad)return bad;}
   const slots=checkSlots(save.pack,packSize,'the pack');
   if(slots)return slots;
-  if(!save.belt||typeof save.belt!=='object'||Array.isArray(save.belt))return 'the belt is not an object';
-  for(const [kind,grade] of Object.entries(save.belt))
-    if(!skillKinds.includes(kind)||!Number.isInteger(grade)||grade<1||grade>4)return 'the belt holds a bad tool: '+kind;
+  const badBelt=belt=>{
+    if(!belt||typeof belt!=='object'||Array.isArray(belt))return 'the belt is not an object';
+    for(const [kind,grade] of Object.entries(belt))
+      if(!skillKinds.includes(kind)||!Number.isInteger(grade)||grade<1||grade>4)return 'the belt holds a bad tool: '+kind;
+    return null;
+  };
+  if(!save.belts||typeof save.belts!=='object'||Array.isArray(save.belts))return 'the belts are not an object';
+  for(const [id,belt] of Object.entries(save.belts)){
+    if(!fittings.has(id))return 'a belt belongs to an unknown character: '+id;
+    const bad=badBelt(belt);if(bad)return bad;
+  }
+  if(save.unclaimedBelt!==undefined){const bad=badBelt(save.unclaimedBelt);if(bad)return bad;}
   const unique=list=>Array.isArray(list)&&new Set(list).size===list.length;
   if(!unique(save.keyItems)||save.keyItems.some(id=>item(id)?.kind!=='key'))return 'the key slot is malformed';
   if(!unique(save.owned)||save.owned.some(id=>!['gear','armour'].includes(item(id)?.kind)))return 'the owned list is malformed';
@@ -79,13 +93,32 @@ export function checkSave(save){
 // A version 1 save had one stash shared by every character. It is kept
 // whole as the unclaimed stash, and the first character to open a stash
 // takes it, so nothing is lost and nothing is copied.
+// Version 2 kept one tool belt for every character. The same way, it is
+// kept whole and the first character to open a belt takes it.
 export function migrate(save){
-  if(save&&typeof save==='object'&&save.version===1){
+  if(!save||typeof save!=='object')return save;
+  if(save.version===1){
     const {stash,...rest}=save;
-    save={...rest,version:saveVersion,stashes:{}};
+    save={...rest,version:2,stashes:{}};
     if(Array.isArray(stash)&&stash.length)save.unclaimed=stash;
   }
+  if(save.version===2){
+    const {belt,...rest}=save;
+    save={...rest,version:3,belts:{}};
+    if(belt&&typeof belt==='object'&&Object.keys(belt).length)save.unclaimedBelt=belt;
+  }
   return save;
+}
+
+// One character's tool belt, made on first use.
+export function beltOf(save,fighterId){
+  save.belts??={};
+  const belt=save.belts[fighterId]??={};
+  if(save.unclaimedBelt){
+    for(const [kind,grade] of Object.entries(save.unclaimedBelt))if(!(belt[kind]>=grade))belt[kind]=grade;
+    delete save.unclaimedBelt;
+  }
+  return belt;
 }
 
 // One character's stash, made on first use. The unclaimed stash from an
@@ -171,11 +204,13 @@ export function move(save,from,to,index,fighterId){
   return true;
 }
 
-// A finished floor hands its pack, belt and key slot back to the save, and
+// A finished floor hands its pack, its fighter's belt and the key slot back to the save, and
 // every piece of gear in the pack or stash becomes owned.
-export function bank(save,run){
+export function bank(save,run,fighterId){
   save.pack=run.pack.map(({id,n})=>({id,n}));
-  save.belt={...run.belt};
+  save.belts??={};
+  beltOf(save,fighterId);
+  save.belts[fighterId]={...run.belt};
   save.keyItems=[...run.keyItems];
   const owned=new Set(save.owned);
   for(const {id} of [...save.pack,...Object.values(save.stashes??{}).flat()])if(['gear','armour'].includes(item(id).kind))owned.add(id);
@@ -189,8 +224,8 @@ export function grantKit(save,fighterId){
   save.kits??=[];
   if(save.kits.includes(fighterId))return false;
   for(const id of startingKit)
-    if(stow({slots:save.pack,belt:save.belt,keyItems:save.keyItems},id)==='full')
-      stow({slots:stashOf(save,fighterId),belt:save.belt,keyItems:save.keyItems,limit:stashSize,stack:stashStack},id);
+    if(stow({slots:save.pack,belt:beltOf(save,fighterId),keyItems:save.keyItems},id)==='full')
+      stow({slots:stashOf(save,fighterId),belt:beltOf(save,fighterId),keyItems:save.keyItems,limit:stashSize,stack:stashStack},id);
   save.kits.push(fighterId);
   return true;
 }

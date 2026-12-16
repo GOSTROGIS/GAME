@@ -27,7 +27,7 @@ export function beltText(belt){
   return held.length?held.map(t=>gradeNames[belt[t.kind]-1]+' '+t.name).join(' · '):'Empty';
 }
 
-export function openProvisions(dialog,{save,stash:stashSlots,title,note,found=[],doneLabel,onMove,onDone}){
+export function openProvisions(dialog,{save,stash:stashSlots,belt,title,note,found=[],doneLabel,onMove,onDone}){
   function draw(){
     dialog.innerHTML=`<div class="kicker">THE SILL YARD</div><h2></h2><p class="note"></p>
       <section class="found" hidden><h3>Found on this floor</h3><ul></ul></section>
@@ -44,7 +44,7 @@ export function openProvisions(dialog,{save,stash:stashSlots,title,note,found=[]
     const [pack,stash]=dialog.querySelectorAll('.sides section');
     pack.append(grid(save.pack,packSize,i=>{onMove('pack','stash',i);draw();}));
     stash.append(grid(stashSlots,stashSize,i=>{onMove('stash','pack',i);draw();}));
-    dialog.querySelector('.belt').textContent='Tool belt: '+beltText(save.belt)+(save.keyItems.length?' · Key slot: '+save.keyItems.map(id=>item(id).name).join(', '):'');
+    dialog.querySelector('.belt').textContent='Tool belt: '+beltText(belt)+(save.keyItems.length?' · Key slot: '+save.keyItems.map(id=>item(id).name).join(', '):'');
     const done=dialog.querySelector('.done');
     done.textContent=doneLabel;
     done.onclick=()=>{dialog.close();onDone();};

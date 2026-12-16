@@ -18,7 +18,7 @@ import { createRng } from '../sim/rng.mjs';
 import { item, gradeNames, toolKinds, consumables } from '../sim/items.mjs';
 import { dropsFor, clearSpoils } from '../sim/loot.mjs';
 import { packSize, stashSize, stow } from '../sim/pack.mjs';
-import { createStore, bank, move as moveSlot, ownedSet, grantKit, progressFor, stashOf, stashStack } from '../save.mjs';
+import { createStore, bank, move as moveSlot, ownedSet, grantKit, progressFor, stashOf, stashStack, beltOf } from '../save.mjs';
 import { openNodes, openRoutes, clearNode, finishRoute } from '../sim/map.mjs';
 import { dungeons as storyRoutes } from '../expeditions.mjs';
 import { readOutfit, protection } from '../armour.mjs';
@@ -45,11 +45,11 @@ const floor=params.has('route')
 // desktop, memory when the browser refuses storage.
 const store=createStore(storage);
 const save=store.load();
-const kitGiven=grantKit(save,'bell-warden');
-if(kitGiven)store.write(save);
-const run=createRun({floor,party:['bell-warden'],pack:save.pack,belt:save.belt,keyItems:save.keyItems});
-const seen=new Set([floor.start]);
 const wearer='bell-warden';
+const kitGiven=grantKit(save,wearer);
+if(kitGiven)store.write(save);
+const run=createRun({floor,party:['bell-warden'],pack:save.pack,belt:beltOf(save,wearer),keyItems:save.keyItems});
+const seen=new Set([floor.start]);
 const dungeonSlug=floor.story?'route:'+params.get('route'):'dungeon:'+floor.region+':'+floor.tier;
 const depth=floor.story?Number(params.get('floor')??0)+1:floor.tier;
 // What lies on the floor of each room, waiting to be picked up.
@@ -59,7 +59,7 @@ let clears=0,paused=false,fullWarned=0;
 // change, so a closed tab never refunds a used tincture or loses a tool.
 function persist(){
   save.pack=run.pack.map(s=>({id:s.id,n:s.n-(s.found??0)})).filter(s=>s.n>0);
-  save.belt={...run.belt};save.keyItems=[...run.keyItems];
+  save.belts[wearer]={...run.belt};save.keyItems=[...run.keyItems];
   store.write(save);
 }
 const walkSpeed=3.4,doorReach=1.4,restReach=2.6;
@@ -423,7 +423,7 @@ function finishFight(){
     let overflow=0;
     if(here.kind==='boss')for(const g of [...(ground.get(here.id)??[])]){
       if(gather(run,g.id)==='full'){
-        if(stow({slots:stashOf(save,wearer),belt:save.belt,keyItems:save.keyItems,limit:stashSize,stack:stashStack},g.id)==='full')continue;
+        if(stow({slots:stashOf(save,wearer),belt:run.belt,keyItems:save.keyItems,limit:stashSize,stack:stashStack},g.id)==='full')continue;
         overflow++;
       }
       ground.get(here.id).splice(ground.get(here.id).indexOf(g),1);
@@ -435,7 +435,7 @@ function finishFight(){
     else if(marks)toast('+'+marks+' marks'+(summary?' · '+summary:''));
     if(run.phase==='complete'){
       toast('The guardian falls. The floor is yours.');
-      bank(save,run);store.write(save);
+      bank(save,run,wearer);store.write(save);
       const recorded=recordMarch();
       setTimeout(async()=>{
         const opened=await recorded;
@@ -539,7 +539,7 @@ function frame(t,dt){
 
 function provisions(title,note,foundList,doneLabel,onDone){
   paused=true;keys.clear();
-  openProvisions($('provisions'),{save,stash:stashOf(save,wearer),title,note,found:foundList,doneLabel,
+  openProvisions($('provisions'),{save,stash:stashOf(save,wearer),belt:beltOf(save,wearer),title,note,found:foundList,doneLabel,
     onMove(from,to,i){if(moveSlot(save,from,to,i,wearer)){store.write(save);}else toast('No room there.');},
     onDone(){paused=false;onDone?.();}});
 }

@@ -52,6 +52,23 @@
 
 ---
 
+### Task 0: Title screen
+
+**Files:**
+- Create: `site/fight/title/index.html`, `title.js`, `title.css`
+- Modify: `site/fight/hub/map.js`, `site/fight/index.html` (the header's first link is the title screen)
+- Test: `tools/gallery/title-page.mjs`
+
+**Interfaces:**
+- Consumes: `storage` and `shell` from `../platform/boot.mjs` (`shell.go(scene)`, `shell.quit()`, `shell.features`, `shell.setTextScale`), `trackDevice` and `createInput` from `../platform/input.mjs`, the token sheets in `../../design-system/tokens/`.
+- Produces: the entry page. Continue and a character choice go to `../courtyard/?fighter=<id>`.
+
+- [ ] **Step 1:** Build the page on the screen tokens: the game title in `--read-display`, a menu of buttons in `--read-button`, inside `--safe-x` and `--safe-y`, with a still of the Sill Yard behind it.
+- [ ] **Step 2:** Menu items: Continue (the last character played, read from the boot store), Choose character (the playable roster from `fighters`, never a hand-kept list), Settings (text size), Quit (only when `shell.features.quit` is true, as on the desktop build).
+- [ ] **Step 3:** The menu answers keyboard, mouse, touch and gamepad. Focus starts on Continue, or on Choose character for a fresh save.
+- [ ] **Step 4:** `title-page.mjs` checks a fresh save, a returning save, each menu item, pad focus, and takes screenshots at 1600 x 900, 1280 x 800 and 800 x 600.
+- [ ] **Step 5:** Commit: `git commit -m "Add the title screen"`. The courtyard link stays dark until Task 3 lands, so Task 0 ships together with Task 3.
+
 ### Task 1: Courtyard data and rules
 
 **Files:**
@@ -182,9 +199,11 @@ git commit -m "Add the Sill Yard courtyard stations as tested data"
 
 - **One stash per character.** Built in `save.mjs` as save version 2: `stashes` holds one stash per character id, `stashOf(save, fighterId)` opens it, and the stash chest in Task 3 calls `openStash` with the walking character's stash. A version 1 save's shared stash goes whole to the first character that opens a stash.
 - **Stash quantities run to the safe maximum.** A stash stack holds up to `stashStack` (2,147,483,587), the largest count that a whole pack can top up without passing a C# int (2,147,483,647) in the Unity port. Every item a character can own stacks, so a stash never needs more slots than its character has kinds of item, and the 120 slots stay a grid, not a limit a player reaches. The tests build the largest possible save (every character with fittings holding every item at the cap) and check it against `saveBudget`, one million characters, which is about 40% of the 5 MiB localStorage shared by gostrogis.github.io and far under the 16 MB an Xbox save update allows. When Codex adds characters, that test fails before a save could grow past it.
+- **One tool belt per character.** Built as save version 3: `belts` holds one belt per character, `beltOf(save, fighterId)` opens it, and the starting kit's lantern goes on that character's belt. A version 2 save's shared belt goes whole to the first character that opens a belt. The save now refuses any field it does not know, so a write to a renamed field fails loudly.
+- **Title screen first, then the courtyard.** The game opens on a title screen, and starting play loads the courtyard. Task 0 below builds the title screen.
 - **The party stands in the hub.** Task 3 adds the party: the AI companion follows the Warden through the courtyard, and other players appear there when co-op lands.
 - **Unity** is installed on Gabriel's computer (editor 6000.6.8f1 with Unity Hub) and is the route for the console port.
 
 ## Open questions for Gabriel
 
-1. Should the courtyard be the first screen of the game, with the current yard page kept only as the duel arena?
+1. What does the title screen offer besides starting play? The plan below assumes Continue, a character choice, Settings (text size, which `shell.setTextScale` already supports) and Quit on desktop builds only.
