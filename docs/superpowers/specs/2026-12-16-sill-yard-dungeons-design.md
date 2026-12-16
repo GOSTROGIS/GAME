@@ -86,7 +86,7 @@ Each step has its own implementation plan and ends with something playable on th
 
 ## 2. Atmosphere and camera
 
-**Camera.** Perspective, 42° field of view, pitched 52° down, following the party centre of mass with 0.18 s smoothing and framing every living party member plus engaged foes. Room transitions slide the camera through the doorway in 0.45 s while the new room's lighting fades in. Ground warnings are drawn with brightened edges and a slight lift so their footprint reads correctly under foreshortening.
+**Camera.** Perspective, 42° field of view, pitched 40° down for gameplay and 32° for room entrances and boss reveals (decided 2026-12-16 after comparing 52° and 32° in the lab), following the party centre of mass with 0.18 s smoothing and framing every living party member plus engaged foes. Room transitions slide the camera through the doorway in 0.45 s while the new room's lighting fades in. Ground warnings are drawn with brightened edges and a slight lift so their footprint reads correctly under foreshortening.
 
 **Rooms.** Standard 16 × 11 units, large 22 × 15, boss 26 × 18. The current arena is 9.2 × 5.6. Telegraph geometry is unchanged because it is measured from actors, not walls.
 

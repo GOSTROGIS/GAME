@@ -3,15 +3,22 @@ import * as T from 'three';
 // Perspective three-quarter follow camera. It eases towards the centre of the
 // fighters it is given and pulls back far enough to keep all of them in frame.
 export const fieldOfView=42;
-export const pitch=52;
+// Gameplay looks down at 40°: warnings stay readable and the horizon shows.
+// Room entrances and boss reveals swing down to 32° for a wider view.
+export const pitch=40;
+export const cinematicPitch=32;
+export const shotSeconds=2.4;
 export const smoothing=.18;
 
 export function createFollowCamera({near=1.5,minDistance=11,margin=1.25,tiltDegrees=pitch}={}){
+  let base=tiltDegrees,shot=0,shotLeft=0;
   const camera=new T.PerspectiveCamera(fieldOfView,1,.1,220);
   const focus=new T.Vector3();
   let distance=minDistance,first=true;
-  const tilt=T.MathUtils.degToRad(tiltDegrees);
   function place(){
+    const degrees=base+(cinematicPitch-base)*shot;
+    const tilt=T.MathUtils.degToRad(degrees);
+    focus.y=1.4-.6*Math.min(1,Math.max(0,(degrees-32)/20));
     camera.position.set(focus.x,focus.y+Math.sin(tilt)*distance,focus.z+Math.cos(tilt)*distance);
     camera.lookAt(focus);
   }
@@ -28,11 +35,18 @@ export function createFollowCamera({near=1.5,minDistance=11,margin=1.25,tiltDegr
       const fit=(spread+near)*margin/Math.tan(T.MathUtils.degToRad(fieldOfView/2))/Math.max(.6,Math.min(camera.aspect,1.8));
       const wantDistance=Math.max(minDistance,fit);
       const k=first?1:1-Math.exp(-dt/smoothing);
-      focus.x+=(x-focus.x)*k;focus.z+=(z-focus.z)*k;focus.y=tiltDegrees<45?1.4:.8;
+      focus.x+=(x-focus.x)*k;focus.z+=(z-focus.z)*k;
+      // A reveal eases down to the cinematic angle, holds, then eases back.
+      shotLeft=Math.max(0,shotLeft-dt);
+      const want=shotLeft>0?1:0;
+      shot+=(want-shot)*(first?1:1-Math.exp(-dt/.6));
       distance+=(wantDistance-distance)*k;
       first=false;
       place();
     },
+    // Play a room-entrance or boss-reveal shot.
+    reveal(seconds=shotSeconds){shotLeft=seconds;},
+    get pitch(){return base+(cinematicPitch-base)*shot;},
     resize(width,height){camera.aspect=width/Math.max(1,height);camera.updateProjectionMatrix();}
   };
 }

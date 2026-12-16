@@ -76,12 +76,27 @@ test('wind is deterministic, bounded and gusts once per period',()=>{
 test('every field-journal region resolves to a valid atmosphere',()=>{
   const journal=['Hearthmere','Hearthmere Underways','Graven March','The Graven Road','Dunmire','Gloamharbor','Cinderward','Hollow Abbey','Veil Coast Frontier','Salt Waste Frontier','Veil Coast','Salt Waste','Mirror-Salt Waste','Warden Reed','Cairnmarket','Salt Watch','Ember Gate','Sluice Chapel','Pale Measure','Anchor Field','Smothered Kiln','White Meridian'];
   assert.deepEqual([...regions].sort(),[...journal].sort());
-  assert.deepEqual([...styles].sort(),['abbey','bog','city','coast','kiln','salt']);
+  assert.deepEqual([...styles].sort(),['abbey','bog','city','coast','kiln','plateau','salt']);
   for(const name of [...journal,...styles])assert.deepEqual(problems(presetFor(name)),[],name);
-  assert.equal(presetFor('White Meridian').ground.snow,.9,'overrides merge into the style');
-  assert.equal(presetFor('White Meridian').ground.color,presetFor('coast').ground.color);
-  assert.deepEqual(presetFor('Gloamharbor').weather,[{kind:'rain',intensity:.6}],'lists replace');
+  assert.equal(presetFor('Veil Coast Frontier').ground.snow,.42,'overrides merge into the style');
+  assert.equal(presetFor('Veil Coast Frontier').ground.color,presetFor('coast').ground.color);
+  assert.deepEqual(presetFor('Gloamharbor').weather,[{kind:'rain',intensity:.45}],'lists replace');
   assert.throws(()=>presetFor('Narnia'),/Unknown/);
+});
+
+test('canon regions stand on their real skeletons',()=>{
+  for(const name of regions)assert.match(presetFor(name).source??'',/^[^:]+, [^:]+: /,name+' names its real place');
+  // Only the icefield fjord has a frozen sea; the temperate ports stay open water.
+  assert.deepEqual(regions.filter(r=>presetFor(r).features.floes),['Veil Coast Frontier']);
+  assert.equal(presetFor('Graven March').style,'plateau','Cache Creek and Bodie are dry plateau, not bog');
+  assert.ok(presetFor('Cairnmarket').weather.some(w=>w.kind==='snow'),'Dawson City is subarctic');
+  assert.ok(presetFor('White Meridian').sky.elevation>=75,'the noon plaza has a high sun');
+  assert.ok(presetFor('Smothered Kiln').features.lava<presetFor('Cinderward').features.lava,'the Smothered Kiln has gone cold');
+  for(const name of regions)assert.equal(presetFor(name).grade.shadow,'#2a1830','violet shadows everywhere');
+  // Dry country stays dry: the playas, the plateau and the frozen river town hold no open water.
+  for(const name of ['Graven March','The Graven Road','Salt Waste','Salt Waste Frontier','Salt Watch','Pale Measure','White Meridian','Cairnmarket'])
+    assert.equal(presetFor(name).water.present,false,name);
+  assert.equal(presetFor('Mirror-Salt Waste').water.present,true,'the flooded pan is the mirror');
 });
 
 test('a broken preset reports what is wrong',()=>{

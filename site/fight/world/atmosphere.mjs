@@ -6,7 +6,8 @@ import { createWeather } from './atmosphere/weather.mjs';
 import { createWater } from './atmosphere/water.mjs';
 import { applySurface, surfaceUniforms } from './atmosphere/surface.mjs';
 import { createPost } from './atmosphere/post.mjs';
-import { buildRoom } from './rooms.mjs';
+import { buildRoom, propUniforms } from './rooms.mjs';
+import { createLife } from './atmosphere/life.mjs';
 import { windAt } from './wind.mjs';
 import { tiers } from './quality.mjs';
 
@@ -30,6 +31,7 @@ export function createAtmosphere(renderer){
   const hemi=new T.HemisphereLight(0xffffff,0x333333,1);scene.add(hemi);
   const weather=createWeather(tiers.ultra.particles);scene.add(weather.root);
   const water=createWater();scene.add(water.mesh);
+  const life=createLife();scene.add(life.root);
   let room=null,preset=null,tier=null;
   const state={settle:0};
   const api={
@@ -54,6 +56,7 @@ export function createAtmosphere(renderer){
       applySurface(preset.ground);
       water.apply(preset,tier,room.halfSize);water.setSun(dir);
       weather.apply(preset.weather,tier);
+      life.apply(preset.life,tier,{lamps:room.lights.map(l=>l.position),half:room.halfSize});
       sun.shadow.mapSize.set(tier.shadowMap,tier.shadowMap);
       sun.shadow.map?.dispose();sun.shadow.map=null;
       renderer.shadowMap.type=tier.softShadows?T.PCFSoftShadowMap:T.PCFShadowMap;
@@ -62,8 +65,10 @@ export function createAtmosphere(renderer){
       api.post.apply(preset,tier);
       return api;
     },
-    update(t,dt,focus,camera){
+    update(t,dt,focus,camera,player){
       const wind=windAt(preset.wind,t);
+      propUniforms.windTime.value=t;propUniforms.windDir.value.set(wind.x,wind.z);propUniforms.windStrength.value=wind.strength;
+      life.update(t,player);
       // Snow settles over the first minute in a room.
       state.settle=Math.min(1,state.settle+dt/60);
       surfaceUniforms.settle.value=.35+.65*state.settle;

@@ -20,7 +20,7 @@ tierSelect.value=params.get('tier')??'auto';
 const renderer=new T.WebGLRenderer({antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:shot});
 document.getElementById('stage').append(renderer.domElement);
 const world=createAtmosphere(renderer);
-const follow=createFollowCamera({tiltDegrees:Number(params.get('pitch')??52)});
+const follow=createFollowCamera(params.has('pitch')?{tiltDegrees:Number(params.get('pitch'))}:{});
 let governor=createGovernor({locked:tierSelect.value==='auto'?null:tierSelect.value});
 const apply=()=>world.apply(presetFor(regionSelect.value),governor.tier,follow.camera);
 
@@ -67,7 +67,7 @@ function frame(t,dt){
   const pts=fighters.map(f=>f.root.position);
   follow.update(pts,dt);
   const focus={x:(pts[0].x+pts[1].x)/2,z:(pts[0].z+pts[1].z)/2};
-  world.update(t,dt,focus,follow.camera);
+  world.update(t,dt,focus,follow.camera,pts[0]);
   warningFill.material.opacity=.12+.2*(.5+.5*Math.sin(t*3));
   if(Math.floor(t*3)!==Math.floor((t-dt)*3)&&world.preset.water.present)world.water.ripple(-7+(t*1.7)%14,6.8,1);
   world.render(t,follow.camera);

@@ -16,7 +16,7 @@
 - Ground warnings render above weather and fog and are never reduced by quality tier. Hit flashes and the player ring are never reduced.
 - Tier steps down when median frame time exceeds 18.5 ms and up when it stays below 12 ms, decided over the first 4 seconds and re-evaluated every 10 seconds with a 2-second hysteresis band. A locked tier is saved.
 - Tier table: Ultra 60,000 particles, raymarched shafts, full-resolution planar reflection, 4096 two-cascade shadows, pixel ratio 2.0. High 25,000, reduced shafts, half-resolution reflection, 2048, 1.65. Medium 8,000, faked shafts, sky-only water, bloom and grade, 1024, 1.25. Low 2,000, no shafts, flat water tint, grade only, 1024 without soft filter, 1.0.
-- Camera: perspective, 42° field of view, pitched 52° down, 0.18 s follow smoothing.
+- Camera: perspective, 42° field of view, pitched 40° down for gameplay and 32° for entrances and boss reveals, 0.18 s follow smoothing.
 - Existing duel and expedition tests stay green. Commit directly to `main`.
 
 ## File map
@@ -56,7 +56,7 @@
 ### Task 3: Camera, sky, fog, post and the lab page
 - [x] Lab page loads the Bell Warden, builds the coast room, follows it with the camera, runs the post stack and shows the chosen tier.
 - [x] Screenshot Ultra and Low. Check: no jagged edges, fog thins with height, warnings visible.
-- [ ] Camera pitch decision from the owner: 52° (spec) or a lower angle that shows more of the world.
+- [x] Camera pitch decided: 40° gameplay, 32° reveals (owner delegated the choice).
 - [ ] Commit.
 
 ### Task 4: Weather and wind
@@ -70,6 +70,10 @@
 ### Task 6: Rooms, light shafts and ambient life for all six styles
 - [ ] Soft-edged shells and props per style, light shafts by tier, ambient life.
 - [ ] Screenshots of all six on Ultra and Low. Frame-time check: four fighters and heavy weather. Commit.
+
+### Task 6b: Canon region atmospheres
+- [x] All 22 regions get a distinct look recorded in `docs/REGION-ATMOSPHERES.md`, which is canon.
+- [x] Screenshot every region on Ultra and a sample on Low. Commit.
 
 ### Task 7: Publish
 - [ ] Publish the lab page with the gallery so it is live on Pages. Commit.

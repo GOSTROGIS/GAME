@@ -5,7 +5,7 @@ import data from '../data/regions.json' with {type:'json'};
 export const styles=Object.freeze(Object.keys(data.styles));
 export const regions=Object.freeze(Object.keys(data.regions));
 export const weatherKinds=Object.freeze(['rain','snow','embers','dust','spores']);
-export const lifeKinds=Object.freeze(['moths','wisps','spores','crows']);
+export const lifeKinds=Object.freeze(['moths','lanternflies','wisps','crows']);
 
 function merge(base,over){
   if(Array.isArray(over)||typeof over!=='object'||over===null)return structuredClone(over);
@@ -36,7 +36,8 @@ export function problems(p){
   need(Array.isArray(p.weather)&&p.weather.every(w=>weatherKinds.includes(w.kind)&&within(w.intensity,0,1)),'weather');
   need(typeof p.water?.present==='boolean'&&hex(p.water?.color)&&within(p.water?.level,-.5,.5),'water');
   need(hex(p.ground?.color)&&['wetness','frost','snow'].every(k=>within(p.ground?.[k],0,1)),'ground');
-  need(within(p.grade?.saturation,0,2)&&within(p.grade?.contrast,.5,2)&&within(p.grade?.gamma,.5,2)&&hex(p.grade?.tint),'grade');
+  need(within(p.grade?.saturation,0,2)&&within(p.grade?.contrast,.5,2)&&within(p.grade?.gamma,.5,2)&&hex(p.grade?.tint)&&hex(p.grade?.shadow)&&hex(p.grade?.low),'grade');
+  need(typeof p.features?.floes==='boolean'&&within(p.features?.lava,0,1)&&typeof p.features?.shrines==='boolean','features');
   need(within(p.light?.key,0,10)&&hex(p.light?.color)&&hex(p.light?.lamp),'light');
   need(Array.isArray(p.life)&&p.life.every(l=>lifeKinds.includes(l.kind)&&Number.isInteger(l.count)&&l.count>=0&&l.count<=500),'life');
   return out;

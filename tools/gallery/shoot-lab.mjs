@@ -7,7 +7,7 @@ import {readFile,mkdir} from 'node:fs/promises';
 import {extname,join,resolve} from 'node:path';
 import {createRequire} from 'node:module';
 
-const [out='lab-shots',regionList='coast',tierList='ultra,low',pitch='52']=process.argv.slice(2);
+const [out='lab-shots',regionList='coast',tierList='ultra,low',pitch='40']=process.argv.slice(2);
 const root=resolve(new URL('../../site',import.meta.url).pathname);
 const three=resolve(process.env.THREE_DIR??'node_modules/three');
 const puppeteer=(await import(process.env.PUPPETEER??'puppeteer-core')).default;
@@ -41,7 +41,7 @@ for(const region of regionList.split(','))for(const tier of tierList.split(','))
   await page.goto(`http://127.0.0.1:${port}/fight/lab/?shot=1&region=${encodeURIComponent(region)}&tier=${tier}&pitch=${pitch}`);
   await page.waitForFunction('window.lab?.ready',{timeout:240000});
   for(const t of [3.8,3.85,3.9,4])await page.evaluate(t=>window.lab.frame(t),t);
-  const name=`${region.replace(/\W+/g,'-').toLowerCase()}-${tier}${pitch==='52'?'':'-pitch'+pitch}.png`;
+  const name=`${region.replace(/\W+/g,'-').toLowerCase()}-${tier}${pitch==='40'?'':'-pitch'+pitch}.png`;
   await page.screenshot({path:join(out,name)});
   console.log('wrote',name);
 }

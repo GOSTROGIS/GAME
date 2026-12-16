@@ -1,96 +1,1144 @@
 {
   "schema": 1,
-  "note": "Atmosphere presets for the Sill Yard dungeons. Each region uses a style and may override any field. Geography comes from HOLLOW-MARCH-OVERWORLD/data/dungeons.json where a GIS skeleton exists; other regions follow their names until the overworld defines them.",
+  "note": "Canon atmospheres for the Sill Yard dungeons, one per region, set 2026-12-16. Each region stands on the real skeleton recorded in HOLLOW-MARCH-OVERWORLD/data/world.json (named in source) and follows the overworld design bible: violet shadows, old-blood low mids, a pale sky, nothing floating unless it glows. A region takes its style and overrides any field.",
   "styles": {
     "bog": {
-      "sky": {"zenith": "#1d2b2a", "horizon": "#6f7d63", "sun": "#e8d7a0", "elevation": 9, "azimuth": 220, "night": false},
-      "fog": {"color": "#4d5c4c", "density": 0.05, "height": 1.6},
-      "wind": {"direction": 200, "base": 0.6, "gust": 1.4, "gustPeriod": 11},
-      "weather": [{"kind": "rain", "intensity": 0.45}, {"kind": "spores", "intensity": 0.6}],
-      "water": {"present": true, "color": "#1f2a1d", "level": -0.02},
-      "ground": {"color": "#55624a", "wetness": 0.85, "frost": 0, "snow": 0},
-      "grade": {"saturation": 0.82, "contrast": 1.14, "gamma": 0.94, "tint": "#c7d6a5"},
-      "light": {"key": 2.2, "color": "#ffe2a8", "lamp": "#a9e4b3"},
-      "life": [{"kind": "spores", "count": 220}, {"kind": "moths", "count": 18}]
+      "sky": {
+        "zenith": "#1d2b2a",
+        "horizon": "#6f7d63",
+        "sun": "#e8d7a0",
+        "elevation": 9,
+        "azimuth": 220,
+        "night": false
+      },
+      "fog": {
+        "color": "#4d5c4c",
+        "density": 0.05,
+        "height": 1.6
+      },
+      "wind": {
+        "direction": 200,
+        "base": 0.6,
+        "gust": 1.4,
+        "gustPeriod": 11
+      },
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.45
+        },
+        {
+          "kind": "spores",
+          "intensity": 0.6
+        }
+      ],
+      "water": {
+        "present": true,
+        "color": "#1f2a1d",
+        "level": -0.02
+      },
+      "ground": {
+        "color": "#55624a",
+        "wetness": 0.85,
+        "frost": 0,
+        "snow": 0
+      },
+      "grade": {
+        "saturation": 0.82,
+        "contrast": 1.14,
+        "gamma": 0.94,
+        "tint": "#c7d6a5",
+        "shadow": "#2a1830",
+        "low": "#4a1c1e"
+      },
+      "light": {
+        "key": 2.2,
+        "color": "#ffe2a8",
+        "lamp": "#a9e4b3"
+      },
+      "life": [
+        {
+          "kind": "lanternflies",
+          "count": 60
+        },
+        {
+          "kind": "crows",
+          "count": 4
+        }
+      ],
+      "features": {
+        "floes": false,
+        "lava": 0,
+        "shrines": false
+      }
     },
     "abbey": {
-      "sky": {"zenith": "#141626", "horizon": "#5d5f78", "sun": "#cfd7ff", "elevation": 22, "azimuth": 140, "night": true},
-      "fog": {"color": "#3a3c52", "density": 0.035, "height": 1.2},
-      "wind": {"direction": 90, "base": 0.3, "gust": 0.8, "gustPeriod": 16},
-      "weather": [{"kind": "snow", "intensity": 0.35}],
-      "water": {"present": false, "color": "#1a1d29", "level": 0},
-      "ground": {"color": "#7d8193", "wetness": 0.2, "frost": 0.55, "snow": 0.25},
-      "grade": {"saturation": 0.7, "contrast": 1.18, "gamma": 0.92, "tint": "#c9ccff"},
-      "light": {"key": 1.6, "color": "#cfd7ff", "lamp": "#ffd58a"},
-      "life": [{"kind": "moths", "count": 26}, {"kind": "wisps", "count": 14}]
+      "sky": {
+        "zenith": "#141626",
+        "horizon": "#5d5f78",
+        "sun": "#cfd7ff",
+        "elevation": 22,
+        "azimuth": 140,
+        "night": true
+      },
+      "fog": {
+        "color": "#3a3c52",
+        "density": 0.035,
+        "height": 1.2
+      },
+      "wind": {
+        "direction": 90,
+        "base": 0.3,
+        "gust": 0.8,
+        "gustPeriod": 16
+      },
+      "weather": [
+        {
+          "kind": "snow",
+          "intensity": 0.35
+        }
+      ],
+      "water": {
+        "present": false,
+        "color": "#1a1d29",
+        "level": 0
+      },
+      "ground": {
+        "color": "#7d8193",
+        "wetness": 0.2,
+        "frost": 0.55,
+        "snow": 0.25
+      },
+      "grade": {
+        "saturation": 0.7,
+        "contrast": 1.18,
+        "gamma": 0.92,
+        "tint": "#c9ccff",
+        "shadow": "#2a1830",
+        "low": "#4a1c1e"
+      },
+      "light": {
+        "key": 1.6,
+        "color": "#cfd7ff",
+        "lamp": "#ffd58a"
+      },
+      "life": [
+        {
+          "kind": "moths",
+          "count": 35
+        },
+        {
+          "kind": "crows",
+          "count": 6
+        }
+      ],
+      "features": {
+        "floes": false,
+        "lava": 0,
+        "shrines": false
+      }
     },
     "kiln": {
-      "sky": {"zenith": "#1a0d0b", "horizon": "#7a3a22", "sun": "#ff9a5a", "elevation": 5, "azimuth": 250, "night": true},
-      "fog": {"color": "#3c2219", "density": 0.04, "height": 1.4},
-      "wind": {"direction": 300, "base": 0.5, "gust": 1.8, "gustPeriod": 9},
-      "weather": [{"kind": "embers", "intensity": 0.8}, {"kind": "snow", "intensity": 0.3}],
-      "water": {"present": false, "color": "#140c0a", "level": 0},
-      "ground": {"color": "#6b4a3d", "wetness": 0.1, "frost": 0.25, "snow": 0.15},
-      "grade": {"saturation": 0.9, "contrast": 1.22, "gamma": 0.9, "tint": "#ffc28f"},
-      "light": {"key": 1.2, "color": "#ff9a5a", "lamp": "#ff682a"},
-      "life": [{"kind": "wisps", "count": 10}]
+      "sky": {
+        "zenith": "#1a0d0b",
+        "horizon": "#7a3a22",
+        "sun": "#ff9a5a",
+        "elevation": 5,
+        "azimuth": 250,
+        "night": true
+      },
+      "fog": {
+        "color": "#3c2219",
+        "density": 0.04,
+        "height": 1.4
+      },
+      "wind": {
+        "direction": 300,
+        "base": 0.5,
+        "gust": 1.8,
+        "gustPeriod": 9
+      },
+      "weather": [
+        {
+          "kind": "embers",
+          "intensity": 0.8
+        },
+        {
+          "kind": "snow",
+          "intensity": 0.3
+        }
+      ],
+      "water": {
+        "present": false,
+        "color": "#140c0a",
+        "level": 0
+      },
+      "ground": {
+        "color": "#6b4a3d",
+        "wetness": 0.1,
+        "frost": 0.25,
+        "snow": 0.15
+      },
+      "grade": {
+        "saturation": 0.9,
+        "contrast": 1.22,
+        "gamma": 0.9,
+        "tint": "#ffc28f",
+        "shadow": "#2a1830",
+        "low": "#4a1c1e"
+      },
+      "light": {
+        "key": 1.2,
+        "color": "#ff9a5a",
+        "lamp": "#ff682a"
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 4
+        }
+      ],
+      "features": {
+        "floes": false,
+        "lava": 1,
+        "shrines": false
+      }
     },
     "coast": {
-      "sky": {"zenith": "#0f2231", "horizon": "#6c8b99", "sun": "#e4f2ff", "elevation": 12, "azimuth": 160, "night": false},
-      "fog": {"color": "#55707c", "density": 0.045, "height": 1.8},
-      "wind": {"direction": 20, "base": 1.2, "gust": 3.2, "gustPeriod": 8},
-      "weather": [{"kind": "snow", "intensity": 0.85}],
-      "water": {"present": true, "color": "#0c2330", "level": -0.03},
-      "ground": {"color": "#5d6f74", "wetness": 0.6, "frost": 0.45, "snow": 0.3},
-      "grade": {"saturation": 0.78, "contrast": 1.2, "gamma": 0.93, "tint": "#bfe4ff"},
-      "light": {"key": 2.0, "color": "#dff0ff", "lamp": "#9aefff"},
-      "life": [{"kind": "crows", "count": 7}, {"kind": "wisps", "count": 8}]
+      "sky": {
+        "zenith": "#0f2231",
+        "horizon": "#6c8b99",
+        "sun": "#e4f2ff",
+        "elevation": 12,
+        "azimuth": 160,
+        "night": false
+      },
+      "fog": {
+        "color": "#55707c",
+        "density": 0.045,
+        "height": 1.8
+      },
+      "wind": {
+        "direction": 20,
+        "base": 1.2,
+        "gust": 3.2,
+        "gustPeriod": 8
+      },
+      "weather": [
+        {
+          "kind": "snow",
+          "intensity": 0.85
+        }
+      ],
+      "water": {
+        "present": true,
+        "color": "#0c2330",
+        "level": -0.03
+      },
+      "ground": {
+        "color": "#5d6f74",
+        "wetness": 0.6,
+        "frost": 0.45,
+        "snow": 0.3
+      },
+      "grade": {
+        "saturation": 0.78,
+        "contrast": 1.2,
+        "gamma": 0.93,
+        "tint": "#bfe4ff",
+        "shadow": "#2a1830",
+        "low": "#4a1c1e"
+      },
+      "light": {
+        "key": 2.0,
+        "color": "#dff0ff",
+        "lamp": "#9aefff"
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 6
+        },
+        {
+          "kind": "wisps",
+          "count": 8
+        }
+      ],
+      "features": {
+        "floes": true,
+        "lava": 0,
+        "shrines": false
+      }
     },
     "salt": {
-      "sky": {"zenith": "#2f4f73", "horizon": "#e7dcc6", "sun": "#fff4dc", "elevation": 38, "azimuth": 200, "night": false},
-      "fog": {"color": "#d8cdb8", "density": 0.018, "height": 0.7},
-      "wind": {"direction": 170, "base": 0.9, "gust": 2.6, "gustPeriod": 10},
-      "weather": [{"kind": "dust", "intensity": 0.6}],
-      "water": {"present": true, "color": "#7e98a8", "level": -0.04},
-      "ground": {"color": "#e3dccd", "wetness": 0.15, "frost": 0, "snow": 0},
-      "grade": {"saturation": 0.88, "contrast": 1.16, "gamma": 0.96, "tint": "#fff1d8"},
-      "light": {"key": 3.2, "color": "#fff4dc", "lamp": "#ffe2a0"},
-      "life": [{"kind": "crows", "count": 4}]
+      "sky": {
+        "zenith": "#2f4f73",
+        "horizon": "#e7dcc6",
+        "sun": "#fff4dc",
+        "elevation": 38,
+        "azimuth": 200,
+        "night": false
+      },
+      "fog": {
+        "color": "#d8cdb8",
+        "density": 0.018,
+        "height": 0.7
+      },
+      "wind": {
+        "direction": 170,
+        "base": 0.9,
+        "gust": 2.6,
+        "gustPeriod": 10
+      },
+      "weather": [
+        {
+          "kind": "dust",
+          "intensity": 0.6
+        }
+      ],
+      "water": {
+        "present": false,
+        "color": "#7e98a8",
+        "level": -0.04
+      },
+      "ground": {
+        "color": "#b9ab92",
+        "wetness": 0.15,
+        "frost": 0,
+        "snow": 0
+      },
+      "grade": {
+        "saturation": 0.88,
+        "contrast": 1.24,
+        "gamma": 0.96,
+        "tint": "#fff1d8",
+        "shadow": "#2a1830",
+        "low": "#4a1c1e"
+      },
+      "light": {
+        "key": 2.3,
+        "color": "#fff4dc",
+        "lamp": "#ffe2a0"
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 3
+        }
+      ],
+      "features": {
+        "floes": false,
+        "lava": 0,
+        "shrines": false
+      }
     },
     "city": {
-      "sky": {"zenith": "#151a20", "horizon": "#5a5550", "sun": "#ffd9a0", "elevation": 14, "azimuth": 120, "night": false},
-      "fog": {"color": "#3e403f", "density": 0.04, "height": 1.3},
-      "wind": {"direction": 250, "base": 0.4, "gust": 1.2, "gustPeriod": 13},
-      "weather": [{"kind": "rain", "intensity": 0.7}],
-      "water": {"present": true, "color": "#16191b", "level": -0.025},
-      "ground": {"color": "#5a5b57", "wetness": 0.9, "frost": 0, "snow": 0},
-      "grade": {"saturation": 0.76, "contrast": 1.17, "gamma": 0.93, "tint": "#ffe4c0"},
-      "light": {"key": 1.8, "color": "#ffd9a0", "lamp": "#ffcf86"},
-      "life": [{"kind": "moths", "count": 20}, {"kind": "crows", "count": 3}]
+      "sky": {
+        "zenith": "#151a20",
+        "horizon": "#5a5550",
+        "sun": "#ffd9a0",
+        "elevation": 14,
+        "azimuth": 120,
+        "night": false
+      },
+      "fog": {
+        "color": "#3e403f",
+        "density": 0.04,
+        "height": 1.3
+      },
+      "wind": {
+        "direction": 250,
+        "base": 0.4,
+        "gust": 1.2,
+        "gustPeriod": 13
+      },
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.7
+        }
+      ],
+      "water": {
+        "present": true,
+        "color": "#16191b",
+        "level": -0.025
+      },
+      "ground": {
+        "color": "#5a5b57",
+        "wetness": 0.9,
+        "frost": 0,
+        "snow": 0
+      },
+      "grade": {
+        "saturation": 0.76,
+        "contrast": 1.17,
+        "gamma": 0.93,
+        "tint": "#ffe4c0",
+        "shadow": "#2a1830",
+        "low": "#4a1c1e"
+      },
+      "light": {
+        "key": 1.8,
+        "color": "#ffd9a0",
+        "lamp": "#ffcf86"
+      },
+      "life": [
+        {
+          "kind": "moths",
+          "count": 45
+        },
+        {
+          "kind": "crows",
+          "count": 5
+        }
+      ],
+      "features": {
+        "floes": false,
+        "lava": 0,
+        "shrines": true
+      }
+    },
+    "plateau": {
+      "sky": {
+        "zenith": "#3c4650",
+        "horizon": "#c7c3ab",
+        "sun": "#fff0d0",
+        "elevation": 22,
+        "azimuth": 230,
+        "night": false
+      },
+      "fog": {
+        "color": "#8c8a7a",
+        "density": 0.03,
+        "height": 1.6
+      },
+      "wind": {
+        "direction": 260,
+        "base": 1.6,
+        "gust": 4.2,
+        "gustPeriod": 7
+      },
+      "weather": [
+        {
+          "kind": "dust",
+          "intensity": 0.35
+        }
+      ],
+      "water": {
+        "present": false,
+        "color": "#7e98a8",
+        "level": -0.04
+      },
+      "ground": {
+        "color": "#857a62",
+        "wetness": 0.05,
+        "frost": 0.1,
+        "snow": 0
+      },
+      "grade": {
+        "saturation": 0.74,
+        "contrast": 1.2,
+        "gamma": 0.93,
+        "tint": "#efe4c8",
+        "shadow": "#2a1830",
+        "low": "#4a1c1e"
+      },
+      "light": {
+        "key": 2.5,
+        "color": "#fff0d6",
+        "lamp": "#ffc884"
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 7
+        }
+      ],
+      "features": {
+        "floes": false,
+        "lava": 0,
+        "shrines": true
+      }
     }
   },
   "regions": {
-    "Hearthmere": {"style": "city"},
-    "Hearthmere Underways": {"style": "city", "sky": {"night": true, "elevation": 3}, "weather": [{"kind": "spores", "intensity": 0.3}]},
-    "Graven March": {"style": "bog", "weather": [{"kind": "rain", "intensity": 0.2}]},
-    "The Graven Road": {"style": "city", "weather": [{"kind": "dust", "intensity": 0.3}]},
-    "Dunmire": {"style": "bog"},
-    "Gloamharbor": {"style": "coast", "sky": {"night": true}, "weather": [{"kind": "rain", "intensity": 0.6}]},
-    "Cinderward": {"style": "kiln", "weather": [{"kind": "embers", "intensity": 0.6}]},
-    "Hollow Abbey": {"style": "abbey"},
-    "Veil Coast Frontier": {"style": "coast", "weather": [{"kind": "rain", "intensity": 0.5}]},
-    "Salt Waste Frontier": {"style": "salt", "weather": [{"kind": "dust", "intensity": 0.4}]},
-    "Veil Coast": {"style": "coast", "weather": [{"kind": "rain", "intensity": 0.8}]},
-    "Salt Waste": {"style": "salt"},
-    "Mirror-Salt Waste": {"style": "salt", "water": {"present": true, "level": -0.01}, "weather": [{"kind": "dust", "intensity": 0.3}]},
-    "Warden Reed": {"style": "bog", "weather": [{"kind": "spores", "intensity": 0.8}]},
-    "Cairnmarket": {"style": "city", "weather": [{"kind": "rain", "intensity": 0.3}]},
-    "Salt Watch": {"style": "salt", "weather": [{"kind": "dust", "intensity": 0.8}]},
-    "Ember Gate": {"style": "kiln"},
-    "Sluice Chapel": {"style": "abbey", "weather": [{"kind": "rain", "intensity": 0.5}], "water": {"present": true}},
-    "Pale Measure": {"style": "salt", "weather": [{"kind": "snow", "intensity": 0.3}]},
-    "Anchor Field": {"style": "coast", "weather": [{"kind": "rain", "intensity": 0.4}]},
-    "Smothered Kiln": {"style": "kiln"},
-    "White Meridian": {"style": "coast", "weather": [{"kind": "snow", "intensity": 1}], "ground": {"snow": 0.9, "frost": 0.9}}
+    "Hearthmere": {
+      "style": "city",
+      "source": "Squamish, BC: river delta, fjord shore, rainforest slopes",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.35
+        }
+      ],
+      "sky": {
+        "zenith": "#283034",
+        "horizon": "#b9bba6",
+        "elevation": 16
+      },
+      "fog": {
+        "color": "#5d6866",
+        "density": 0.05,
+        "height": 2.2
+      },
+      "light": {
+        "lamp": "#ffc070"
+      },
+      "life": [
+        {
+          "kind": "moths",
+          "count": 40
+        },
+        {
+          "kind": "crows",
+          "count": 6
+        }
+      ]
+    },
+    "Hearthmere Underways": {
+      "style": "city",
+      "source": "Ioco and Brackendale, BC: washhouse drains to blackwater, cellar vaults",
+      "weather": [
+        {
+          "kind": "spores",
+          "intensity": 0.3
+        },
+        {
+          "kind": "rain",
+          "intensity": 0.15
+        }
+      ],
+      "sky": {
+        "night": true,
+        "elevation": 3
+      },
+      "fog": {
+        "color": "#1c2a22",
+        "density": 0.07,
+        "height": 1.2
+      },
+      "water": {
+        "present": true,
+        "color": "#0d1a14",
+        "level": -0.05
+      },
+      "ground": {
+        "wetness": 1
+      },
+      "light": {
+        "key": 0.9,
+        "lamp": "#9fe08a"
+      },
+      "grade": {
+        "tint": "#cfe5c0"
+      },
+      "life": [
+        {
+          "kind": "lanternflies",
+          "count": 40
+        }
+      ]
+    },
+    "Graven March": {
+      "style": "plateau",
+      "source": "Cache Creek, BC and Bodie, California: dry plateau, sagebrush, cemetery hill",
+      "weather": [
+        {
+          "kind": "dust",
+          "intensity": 0.35
+        }
+      ],
+      "wind": {
+        "gust": 5
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 9
+        }
+      ]
+    },
+    "The Graven Road": {
+      "style": "plateau",
+      "source": "Yale and 100 Mile House, BC: river canyon milestone road, plateau common",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.2
+        },
+        {
+          "kind": "dust",
+          "intensity": 0.12
+        }
+      ],
+      "fog": {
+        "color": "#7b7e76",
+        "density": 0.05,
+        "height": 2.5
+      },
+      "ground": {
+        "color": "#6d5a4c",
+        "wetness": 0.4
+      },
+      "life": [
+        {
+          "kind": "moths",
+          "count": 25
+        },
+        {
+          "kind": "crows",
+          "count": 4
+        }
+      ]
+    },
+    "Dunmire": {
+      "style": "bog",
+      "source": "South Bend and Forks, Washington: estuary reed beds, rainforest blackwater",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.5
+        },
+        {
+          "kind": "spores",
+          "intensity": 0.5
+        }
+      ],
+      "sky": {
+        "elevation": 8
+      },
+      "fog": {
+        "color": "#3e4a36",
+        "density": 0.065
+      },
+      "life": [
+        {
+          "kind": "lanternflies",
+          "count": 50
+        },
+        {
+          "kind": "crows",
+          "count": 3
+        }
+      ]
+    },
+    "Gloamharbor": {
+      "style": "coast",
+      "source": "Astoria, Oregon: river bar, tidal harbour, mud berths",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.45
+        }
+      ],
+      "sky": {
+        "night": true,
+        "elevation": 4
+      },
+      "fog": {
+        "color": "#4a5258",
+        "density": 0.085,
+        "height": 3
+      },
+      "ground": {
+        "wetness": 0.9,
+        "frost": 0,
+        "snow": 0
+      },
+      "light": {
+        "lamp": "#ff8f6e"
+      },
+      "features": {
+        "floes": false
+      },
+      "life": [
+        {
+          "kind": "wisps",
+          "count": 6
+        }
+      ]
+    },
+    "Cinderward": {
+      "style": "kiln",
+      "source": "Trail, BC: smelter terraces above a river gorge",
+      "weather": [
+        {
+          "kind": "embers",
+          "intensity": 0.7
+        }
+      ],
+      "life": [
+        {
+          "kind": "crows",
+          "count": 4
+        }
+      ]
+    },
+    "Hollow Abbey": {
+      "style": "abbey",
+      "source": "Mount Angel, Oregon: walled abbey hill above valley farmland",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.25
+        }
+      ],
+      "ground": {
+        "wetness": 0.6,
+        "frost": 0.2,
+        "snow": 0
+      },
+      "fog": {
+        "color": "#6f6f7a",
+        "density": 0.05
+      },
+      "sky": {
+        "horizon": "#b8b6a8"
+      },
+      "life": [
+        {
+          "kind": "moths",
+          "count": 35
+        },
+        {
+          "kind": "crows",
+          "count": 7
+        }
+      ]
+    },
+    "Veil Coast Frontier": {
+      "style": "coast",
+      "source": "Juneau, Alaska: fjord under an icefield, cliff ladders, lantern line",
+      "weather": [
+        {
+          "kind": "snow",
+          "intensity": 0.9
+        }
+      ],
+      "ground": {
+        "frost": 0.7,
+        "snow": 0.42
+      },
+      "sky": {
+        "elevation": 6,
+        "horizon": "#9fb2b8"
+      },
+      "light": {
+        "lamp": "#9aefff"
+      },
+      "life": [
+        {
+          "kind": "wisps",
+          "count": 10
+        }
+      ]
+    },
+    "Salt Waste Frontier": {
+      "style": "salt",
+      "source": "Beatty, Nevada: desert spring line, cistern courts",
+      "weather": [
+        {
+          "kind": "dust",
+          "intensity": 0.35
+        }
+      ],
+      "ground": {
+        "color": "#c2ac8c"
+      },
+      "light": {
+        "key": 2.8
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 3
+        }
+      ]
+    },
+    "Veil Coast": {
+      "style": "coast",
+      "source": "Homer, Alaska: shingle spit, tide stairs, sail lofts",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.5
+        },
+        {
+          "kind": "snow",
+          "intensity": 0.3
+        }
+      ],
+      "ground": {
+        "frost": 0.3,
+        "snow": 0.15,
+        "wetness": 0.8
+      },
+      "light": {
+        "lamp": "#7fb8ff"
+      },
+      "features": {
+        "floes": false
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 5
+        },
+        {
+          "kind": "wisps",
+          "count": 6
+        }
+      ]
+    },
+    "Salt Waste": {
+      "style": "salt",
+      "source": "Gerlach, Nevada: Black Rock playa, salt flats",
+      "weather": [
+        {
+          "kind": "dust",
+          "intensity": 0.55
+        }
+      ],
+      "ground": {
+        "color": "#d6d0c0"
+      },
+      "wind": {
+        "base": 2.2,
+        "gust": 5.5
+      },
+      "life": [],
+      "fog": {
+        "color": "#c9bfa8",
+        "density": 0.04,
+        "height": 1.4
+      }
+    },
+    "Mirror-Salt Waste": {
+      "style": "salt",
+      "source": "Wendover, Utah: Bonneville salt pan, mirror arrays, glare courts",
+      "weather": [
+        {
+          "kind": "dust",
+          "intensity": 0.15
+        }
+      ],
+      "water": {
+        "present": true,
+        "color": "#8fa3c0",
+        "level": -0.01
+      },
+      "light": {
+        "key": 2.2,
+        "color": "#ffe0bc"
+      },
+      "life": [
+        {
+          "kind": "wisps",
+          "count": 6
+        }
+      ],
+      "ground": {
+        "color": "#e4e2dc",
+        "wetness": 0.95
+      },
+      "sky": {
+        "zenith": "#1d2740",
+        "horizon": "#d9cdb8",
+        "elevation": 6,
+        "azimuth": 250
+      },
+      "grade": {
+        "tint": "#e6e2ff"
+      }
+    },
+    "Warden Reed": {
+      "style": "bog",
+      "source": "Ladner, BC: Fraser delta reed channels, stilt houses, duckboards",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.2
+        }
+      ],
+      "fog": {
+        "density": 0.05,
+        "height": 1
+      },
+      "water": {
+        "present": true
+      },
+      "light": {
+        "lamp": "#ffdc42"
+      },
+      "life": [
+        {
+          "kind": "lanternflies",
+          "count": 120
+        },
+        {
+          "kind": "moths",
+          "count": 15
+        }
+      ]
+    },
+    "Cairnmarket": {
+      "style": "city",
+      "source": "Dawson City, Yukon: river confluence, market steps, burial fields",
+      "weather": [
+        {
+          "kind": "snow",
+          "intensity": 0.55
+        }
+      ],
+      "ground": {
+        "snow": 0.3,
+        "frost": 0.6,
+        "wetness": 0.2
+      },
+      "sky": {
+        "elevation": 5,
+        "horizon": "#c4c2b2"
+      },
+      "light": {
+        "lamp": "#f0af61"
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 8
+        }
+      ],
+      "water": {
+        "present": false
+      }
+    },
+    "Salt Watch": {
+      "style": "salt",
+      "source": "Jackpot, Nevada: border pass on a salt road, watch gate",
+      "weather": [
+        {
+          "kind": "dust",
+          "intensity": 0.5
+        },
+        {
+          "kind": "snow",
+          "intensity": 0.15
+        }
+      ],
+      "ground": {
+        "color": "#cdc3b0",
+        "frost": 0.2
+      },
+      "light": {
+        "key": 2.4,
+        "color": "#f4f1ea"
+      },
+      "wind": {
+        "base": 2,
+        "gust": 5
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 3
+        }
+      ]
+    },
+    "Ember Gate": {
+      "style": "kiln",
+      "source": "Britannia Beach, BC: mine terraces under a forest wall, fjord shore",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.3
+        },
+        {
+          "kind": "embers",
+          "intensity": 0.35
+        }
+      ],
+      "fog": {
+        "color": "#4a3a38"
+      },
+      "ground": {
+        "wetness": 0.5
+      },
+      "features": {
+        "lava": 0.45
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 4
+        }
+      ]
+    },
+    "Sluice Chapel": {
+      "style": "abbey",
+      "source": "Ballard Locks, Seattle: lock staircase, barge basins",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.45
+        }
+      ],
+      "water": {
+        "present": true,
+        "color": "#13241f",
+        "level": -0.02
+      },
+      "ground": {
+        "wetness": 0.9,
+        "frost": 0,
+        "snow": 0
+      },
+      "light": {
+        "lamp": "#72cfb3"
+      },
+      "life": [
+        {
+          "kind": "wisps",
+          "count": 6
+        },
+        {
+          "kind": "crows",
+          "count": 4
+        }
+      ]
+    },
+    "Pale Measure": {
+      "style": "salt",
+      "source": "Salt Lake City, Utah: basin floor under a mountain wall, cathedral terraces",
+      "weather": [
+        {
+          "kind": "snow",
+          "intensity": 0.3
+        }
+      ],
+      "fog": {
+        "color": "#c9c4b8",
+        "density": 0.04,
+        "height": 2.2
+      },
+      "ground": {
+        "color": "#bdb2a4",
+        "snow": 0.25,
+        "frost": 0.4
+      },
+      "sky": {
+        "elevation": 10
+      },
+      "light": {
+        "key": 1.8
+      },
+      "grade": {
+        "saturation": 0.6
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 5
+        }
+      ]
+    },
+    "Anchor Field": {
+      "style": "coast",
+      "source": "Tacoma, Washington: tideflat berths, silt flats, chain towers",
+      "weather": [
+        {
+          "kind": "rain",
+          "intensity": 0.4
+        }
+      ],
+      "ground": {
+        "color": "#4f5552",
+        "wetness": 0.95,
+        "frost": 0,
+        "snow": 0
+      },
+      "fog": {
+        "color": "#59646a"
+      },
+      "features": {
+        "floes": false
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 6
+        }
+      ]
+    },
+    "Smothered Kiln": {
+      "style": "kiln",
+      "source": "Anyox, BC: fjord smelter ghost town, cold kiln, ash terraces",
+      "weather": [
+        {
+          "kind": "snow",
+          "intensity": 0.45
+        },
+        {
+          "kind": "embers",
+          "intensity": 0.08
+        }
+      ],
+      "ground": {
+        "snow": 0.22,
+        "frost": 0.5
+      },
+      "sky": {
+        "elevation": 7
+      },
+      "fog": {
+        "color": "#3b3c48"
+      },
+      "light": {
+        "lamp": "#bf3236"
+      },
+      "features": {
+        "lava": 0.15
+      },
+      "life": [
+        {
+          "kind": "wisps",
+          "count": 5
+        },
+        {
+          "kind": "crows",
+          "count": 3
+        }
+      ]
+    },
+    "White Meridian": {
+      "style": "salt",
+      "source": "Tonopah, Nevada: high desert dial field, noon plaza",
+      "weather": [
+        {
+          "kind": "dust",
+          "intensity": 0.15
+        }
+      ],
+      "sky": {
+        "elevation": 82,
+        "zenith": "#8f9aa3",
+        "horizon": "#ece6cf"
+      },
+      "light": {
+        "key": 3.4,
+        "color": "#fff2c8"
+      },
+      "grade": {
+        "tint": "#ffe9b0"
+      },
+      "life": [
+        {
+          "kind": "crows",
+          "count": 4
+        }
+      ],
+      "ground": {
+        "color": "#dccfa8"
+      }
+    }
   }
 }

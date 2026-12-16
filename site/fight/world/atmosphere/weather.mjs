@@ -7,13 +7,13 @@ import * as T from 'three';
 const kinds={
   // speed: fall speed, size: quad [width, length], drift: wind response,
   // flutter: sideways wobble, rise: upward motion instead of falling.
-  rain:{speed:13,size:[.018,.55],drift:.9,flutter:0,color:[.78,.86,.95],alpha:.42,streak:1,additive:0},
+  rain:{speed:13,size:[.011,.32],drift:.9,flutter:0,color:[.78,.86,.95],alpha:.24,streak:1,additive:0},
   snow:{speed:1.3,size:[.046,.046],drift:1.6,flutter:.55,color:[.92,.95,1],alpha:.75,streak:0,additive:0},
-  embers:{speed:-1.1,size:[.05,.05],drift:1.2,flutter:.8,color:[1,.55,.18],alpha:1,streak:0,additive:1},
+  embers:{speed:-1.1,size:[.034,.034],drift:1.2,flutter:.8,color:[1,.55,.18],alpha:1,streak:0,additive:1},
   dust:{speed:.18,size:[.035,.035],drift:3.2,flutter:1.4,color:[.98,.94,.86],alpha:.4,streak:0,additive:0},
   spores:{speed:-.12,size:[.04,.04],drift:.6,flutter:1.1,color:[.78,1,.62],alpha:.9,streak:0,additive:1}
 };
-export const weatherShare={rain:1,snow:.75,embers:.12,dust:.5,spores:.08};
+export const weatherShare={rain:.32,snow:.75,embers:.06,dust:.5,spores:.08};
 
 const vertex=`
 attribute vec2 corner;
