@@ -1,5 +1,5 @@
 import {item} from './sim/items.mjs';
-import {packSize,stashSize} from './sim/pack.mjs';
+import {packSize,stashSize,stow} from './sim/pack.mjs';
 import {skillKinds} from './sim/floor.mjs';
 import {fittings} from './gear.mjs';
 
@@ -9,7 +9,9 @@ import {fittings} from './gear.mjs';
 // save that fails any check is set aside under its own key, never trusted
 // and never silently overwritten.
 export const saveKey='hollow-march:dungeon:v1';
-export const emptySave=()=>({version:1,stash:[],pack:[],belt:{},keyItems:[],owned:[]});
+export const emptySave=()=>({version:1,stash:[],pack:[],belt:{},keyItems:[],owned:[],kits:[]});
+// A fighter's first trip into a dungeon comes with a starting kit, once.
+export const startingKit=Object.freeze(['tincture','tincture','tincture','tool:lantern:1']);
 
 function checkSlots(list,limit,where){
   if(!Array.isArray(list))return where+' is not a list';
@@ -34,6 +36,8 @@ export function checkSave(save){
   const unique=list=>Array.isArray(list)&&new Set(list).size===list.length;
   if(!unique(save.keyItems)||save.keyItems.some(id=>item(id)?.kind!=='key'))return 'the key slot is malformed';
   if(!unique(save.owned)||save.owned.some(id=>!['gear','armour'].includes(item(id)?.kind)))return 'the owned list is malformed';
+  // Saves from before kits existed have no list, which means no kit given yet.
+  if(save.kits!==undefined&&(!unique(save.kits)||save.kits.some(id=>!fittings.has(id))))return 'the kit list is malformed';
   return null;
 }
 
@@ -117,4 +121,16 @@ export function bank(save,run){
   for(const {id} of [...save.pack,...save.stash])if(['gear','armour'].includes(item(id).kind))owned.add(id);
   save.owned=[...owned].sort();
   return save;
+}
+
+// Give a fighter its starting kit if it has never had one. Consumables go to
+// the pack, or the stash when the pack is full. Tools go on the belt.
+export function grantKit(save,fighterId){
+  save.kits??=[];
+  if(save.kits.includes(fighterId))return false;
+  for(const id of startingKit)
+    if(stow({slots:save.pack,belt:save.belt,keyItems:save.keyItems},id)==='full')
+      stow({slots:save.stash,belt:save.belt,keyItems:save.keyItems,limit:stashSize},id);
+  save.kits.push(fighterId);
+  return true;
 }

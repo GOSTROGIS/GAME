@@ -25,7 +25,7 @@ export function take(slots,id){
   if(at<0)return null;
   const slot=slots[at];
   slot.n--;
-  if(slot.found>0)slot.found--;
+  if(slot.found>0&&!--slot.found)delete slot.found;
   if(!slot.n)slots.splice(at,1);
   return slot;
 }

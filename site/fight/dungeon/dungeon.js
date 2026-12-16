@@ -16,7 +16,7 @@ import { createRng } from '../sim/rng.mjs';
 import { item, gradeNames, toolKinds, consumables } from '../sim/items.mjs';
 import { dropsFor, clearSpoils } from '../sim/loot.mjs';
 import { packSize, stashSize, stow } from '../sim/pack.mjs';
-import { createStore, bank, move as moveSlot, ownedSet } from '../save.mjs';
+import { createStore, bank, move as moveSlot, ownedSet, grantKit } from '../save.mjs';
 import { readOutfit, protection } from '../armour.mjs';
 import { awardVictory, readGrowth } from '../growth-store.mjs';
 import { arch, brazier, bloodstain, keyMesh, doorPoint, dropMesh, obstacle } from './props.mjs';
@@ -44,6 +44,8 @@ function memoryStorage(){
 const storage=(()=>{try{localStorage.getItem('hollow-march');return localStorage;}catch{return memoryStorage();}})();
 const store=createStore(storage);
 const save=store.load();
+const kitGiven=grantKit(save,'bell-warden');
+if(kitGiven)store.write(save);
 const run=createRun({floor,party:['bell-warden'],pack:save.pack,belt:save.belt,keyItems:save.keyItems});
 const seen=new Set([floor.start]);
 const wearer='bell-warden';
@@ -478,6 +480,7 @@ packHud();
 // Before the first step: choose what to carry. The run takes the pack as it
 // leaves the panel. Screenshots and tests skip it.
 if(!shot&&params.get('provision')!=='0')provisions(floor.story?floor.story.name:floor.region,
+  (kitGiven?'A starting kit waits in your pack: three wound tinctures, and a tin lantern on your belt. ':'')+
   'Twelve slots go down with you. Tools ride on the belt and never take a slot.',[],'Descend',()=>{
     run.pack.splice(0,run.pack.length,...save.pack.map(({id,n})=>({id,n})));
     packHud();

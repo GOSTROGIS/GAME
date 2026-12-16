@@ -155,6 +155,8 @@ A skill door needs a tool of its kind at or above its grade. Skill doors only ev
 
 **Stash.** At the hub, 120 slots, saved per browser under a versioned key. Items move between stash and inventory only at the hub.
 
+**Starting kit** (decided by Gabriel, 2026-12-16). The first time a fighter goes into a dungeon it receives three wound tinctures and a tin lantern, once per fighter. The tinctures go to the pack, or the stash when the pack is full.
+
 **Experience.** Each defeated foe grants experience through the existing `mastery.mjs` rules, without any reduction for the player's growth. The floor's boss counts as a boss for first-clear and depth bonuses.
 
 **Drop tables.** Each foe rolls on its own table if one exists, otherwise on the default table for its group. Rarity weights by dungeon tier:

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {saveKey,emptySave,parseSave,createStore,grandfather,move,bank,ownedSet} from '../../site/fight/save.mjs';
+import {saveKey,emptySave,parseSave,createStore,grandfather,move,bank,ownedSet,grantKit} from '../../site/fight/save.mjs';
 
 // The Web Storage surface the store uses, kept in a Map.
 function memory(entries={}){
@@ -38,6 +38,8 @@ test('malformed saves are rejected with a reason',()=>{
     'key slot':{...good(),keyItems:['tincture']},
     'owned list':{...good(),owned:['tincture']},
     'owned list ':{...good(),owned:['armour:mail','armour:mail']},
+    'kit list':{...good(),kits:['nobody']},
+    'kit list ':{...good(),kits:['bell-warden','bell-warden']},
     'not an object':[]
   };
   for(const [want,save] of Object.entries(cases)){
@@ -92,4 +94,23 @@ test('banking a floor keeps the pack and makes its gear owned',()=>{
   assert.deepEqual(save.pack,[{id:'tincture',n:2},{id:'armour:plate',n:1},{id:'gear:bell-warden:head:reed',n:1}]);
   assert.deepEqual([...ownedSet(save)],['armour:plate','armour:silk','gear:bell-warden:head:reed']);
   assert.equal(parseSave(JSON.stringify(save)).ok,true);
+});
+
+test('each fighter gets its starting kit once, and older saves without a kit list still load',()=>{
+  const save=emptySave();
+  assert.equal(grantKit(save,'bell-warden'),true);
+  assert.deepEqual(save.pack,[{id:'tincture',n:3}]);
+  assert.deepEqual(save.belt,{lantern:1});
+  assert.equal(grantKit(save,'bell-warden'),false);
+  assert.deepEqual(save.pack,[{id:'tincture',n:3}]);
+  assert.equal(grantKit(save,'oathless_scion'),true);
+  assert.deepEqual(save.pack,[{id:'tincture',n:5},{id:'tincture',n:1}]);
+  assert.deepEqual(save.kits,['bell-warden','oathless_scion']);
+  assert.equal(parseSave(JSON.stringify(save)).ok,true);
+  const old={...good()};delete old.kits;
+  assert.equal(parseSave(JSON.stringify(old)).ok,true);
+  assert.equal(grantKit(old,'bell-warden'),true);
+  const full={...emptySave(),pack:Array.from({length:12},()=>({id:'armour:silk',n:1}))};
+  grantKit(full,'bell-warden');
+  assert.deepEqual(full.stash,[{id:'tincture',n:3}],'a full pack sends the kit to the stash');
 });

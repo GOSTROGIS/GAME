@@ -113,7 +113,8 @@ if(mode==='diag'){
   for(let i=0;i<5;i++)await page.evaluate(t=>dungeon.frame(t),20+i/60);
   const loot=await page.evaluate(()=>({pack:dungeon.run.pack,belt:dungeon.run.belt,saved:JSON.parse(localStorage.getItem('hollow-march:dungeon:v1')).belt,
     ground:(dungeon.ground.get(dungeon.run.room)??[]).length,strip:document.querySelectorAll('#pack .slot').length}));
-  assert.deepEqual(loot.pack,[{id:'tincture',n:1,found:1},{id:'armour:mail',n:1,found:1}]);
+  // A fresh save carries the starting kit: three tinctures and a tin lantern.
+  assert.deepEqual(loot.pack,[{id:'tincture',n:4,found:1},{id:'armour:mail',n:1,found:1}]);
   assert.deepEqual(loot.belt,{lantern:2});
   assert.deepEqual(loot.saved,{lantern:2},'a tool is saved as soon as it is taken');
   assert.equal(loot.ground,0);
@@ -128,19 +129,19 @@ if(mode==='diag'){
   assert.equal(await page.evaluate(()=>dungeon.drink('tincture')),true);
   const mended=await page.evaluate(()=>{const me=dungeon.fight.actors[0];return {hp:me.hp/me.stats.hp,pack:dungeon.run.pack};});
   assert(Math.abs(mended.hp-.65)<.01,'a tincture restores 35% health');
-  assert.deepEqual(mended.pack,[{id:'armour:mail',n:1,found:1}]);
+  assert.deepEqual(mended.pack,[{id:'tincture',n:3},{id:'armour:mail',n:1,found:1}]);
   await page.evaluate(()=>{const me=dungeon.fight.actors[0];me.downed=true;me.hp=0;dungeon.fight.phase='lost';});
   await draw(31);
   const fell=await page.evaluate(()=>({stain:dungeon.run.bloodstain,pack:dungeon.run.pack,belt:dungeon.run.belt}));
   assert.deepEqual(fell.stain.items,[{id:'armour:mail',n:1}]);
-  assert.deepEqual(fell.pack,[]);
+  assert.deepEqual(fell.pack,[{id:'tincture',n:3}]);
   assert.deepEqual(fell.belt,{lantern:2},'the belt is never lost');
   // The provisioning panel moves a slot between pack and stash.
   await page.evaluate(()=>{dungeon.save.stash.push({id:'salts',n:3});dungeon.provisions('Test','Note',[],'Done');});
   const panel=await page.evaluate(()=>{const d=document.getElementById('provisions');return {open:d.open,slots:d.querySelectorAll('.slot').length};});
   assert.deepEqual(panel,{open:true,slots:12+120});
   await page.evaluate(()=>document.querySelector('#provisions .sides section:last-child button.slot').click());
-  assert.deepEqual(await page.evaluate(()=>dungeon.save.pack),[{id:'salts',n:3}]);
+  assert.deepEqual(await page.evaluate(()=>dungeon.save.pack),[{id:'tincture',n:3},{id:'salts',n:3}]);
   await page.evaluate(()=>document.querySelector('#provisions .done').click());
   assert.equal(await page.evaluate(()=>document.getElementById('provisions').open),false);
   console.log('Step 4: pickup, belt save, experience, tincture, bloodstain and provisions checked.');
