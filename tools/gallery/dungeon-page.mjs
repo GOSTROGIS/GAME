@@ -139,7 +139,7 @@ if(mode==='diag'){
   assert.deepEqual(fell.pack,[{id:'tincture',n:3}]);
   assert.deepEqual(fell.belt,{lantern:2},'the belt is never lost');
   // The provisioning panel moves a slot between pack and stash.
-  await page.evaluate(()=>{dungeon.save.stash.push({id:'salts',n:3});dungeon.provisions('Test','Note',[],'Done');});
+  await page.evaluate(()=>{(dungeon.save.stashes['bell-warden']??=[]).push({id:'salts',n:3});dungeon.provisions('Test','Note',[],'Done');});
   const panel=await page.evaluate(()=>{const d=document.getElementById('provisions');return {open:d.open,slots:d.querySelectorAll('.slot').length};});
   assert.deepEqual(panel,{open:true,slots:12+120});
   await page.evaluate(()=>document.querySelector('#provisions .sides section:last-child button.slot').click());

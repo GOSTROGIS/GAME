@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createSaveStore,memoryBackend,localBackend,keys} from '../../site/fight/platform/storage.mjs';
-import {createStore} from '../../site/fight/save.mjs';
+import {createStore,stashOf} from '../../site/fight/save.mjs';
 
 test('the store hydrates from its backend and reads synchronously',async()=>{
   const backend=memoryBackend(new Map([[keys.player,'oathless_scion']]));
@@ -51,11 +51,11 @@ test('the dungeon save works on the store unchanged',async()=>{
   const store=await createSaveStore(memoryBackend(),{flushMs:0});
   const saves=createStore(store);
   const save=saves.load();
-  save.stash.push({id:'tincture',n:2});
+  stashOf(save,'bell-warden').push({id:'tincture',n:2});
   saves.write(save);
   await store.flush();
   const again=createStore(await createSaveStore(memoryBackend(new Map([[keys.dungeon,store.getItem(keys.dungeon)]])),{flushMs:0}));
-  assert.deepEqual(again.load().stash,[{id:'tincture',n:2}]);
+  assert.deepEqual(again.load().stashes['bell-warden'],[{id:'tincture',n:2}]);
 });
 
 test('the local backend reads only the game\'s own keys',async()=>{

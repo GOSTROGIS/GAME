@@ -178,8 +178,13 @@ git commit -m "Add the Sill Yard courtyard stations as tested data"
 - [ ] **Step 4:** Run `npm run test:gallery`, `map-page.mjs test`, `dungeon-page.mjs test` and `courtyard-page.mjs test`.
 - [ ] **Step 5:** Commit, then publish `fight/courtyard/`, `fight/world/rigs.mjs`, the moved dungeon files and the hub to HOLLOW-MARCH-WEB. Check the live pages and send screenshots.
 
+## Decided by Gabriel (16 December 2026)
+
+- **One stash per character.** Built in `save.mjs` as save version 2: `stashes` holds one stash per character id, `stashOf(save, fighterId)` opens it, and the stash chest in Task 3 calls `openStash` with the walking character's stash. A version 1 save's shared stash goes whole to the first character that opens a stash.
+- **Stash quantities run to the safe maximum.** A stash stack holds up to `stashStack` (2,147,483,587), the largest count that a whole pack can top up without passing a C# int (2,147,483,647) in the Unity port. Every item a character can own stacks, so a stash never needs more slots than its character has kinds of item, and the 120 slots stay a grid, not a limit a player reaches. The tests build the largest possible save (every character with fittings holding every item at the cap) and check it against `saveBudget`, one million characters, which is about 40% of the 5 MiB localStorage shared by gostrogis.github.io and far under the 16 MB an Xbox save update allows. When Codex adds characters, that test fails before a save could grow past it.
+- **The party stands in the hub.** Task 3 adds the party: the AI companion follows the Warden through the courtyard, and other players appear there when co-op lands.
+- **Unity** is installed on Gabriel's computer (editor 6000.6.8f1 with Unity Hub) and is the route for the console port.
+
 ## Open questions for Gabriel
 
 1. Should the courtyard be the first screen of the game, with the current yard page kept only as the duel arena?
-2. Should the party (your AI companion, and other players later) stand in the courtyard too?
-3. Is one stash shared by every character, or one per character? The save today keeps one stash per save file.

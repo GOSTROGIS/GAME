@@ -9,7 +9,23 @@ import {fittings} from './gear.mjs';
 // save that fails any check is set aside under its own key, never trusted
 // and never silently overwritten.
 export const saveKey='hollow-march:dungeon:v1';
-export const emptySave=()=>({version:1,stash:[],pack:[],belt:{},keyItems:[],owned:[],kits:[],map:{}});
+export const saveVersion=2;
+export const emptySave=()=>({version:saveVersion,stashes:{},pack:[],belt:{},keyItems:[],owned:[],kits:[],map:{}});
+
+// Each character has its own stash, and a stash stacks every item it can
+// hold, so a stash never needs more slots than the items its character can
+// own. The stack cap is the most that stays safe everywhere the save is read:
+// the Unity port reads counts as a C# int, whose largest value is
+// 2,147,483,647, and a whole pack topping up one stash stack must not pass
+// it. The size of a whole save is checked against saveBudget in the tests.
+export const int32Max=2147483647;
+const packTopUp=packSize*5;
+export const stashStack=int32Max-packTopUp;
+// The largest a serialised save may grow, in characters. localStorage gives
+// an origin 5 MiB, shared by every page on gostrogis.github.io and counted
+// in UTF-16, so a million characters keeps this save near 40% of it. An
+// Xbox save update allows 16 MB, so the console has far more room.
+export const saveBudget=1000000;
 
 // Map progress for one fighter, made on first use. Saves from before the map
 // existed have no map, which means nothing cleared yet.
@@ -20,22 +36,29 @@ export function progressFor(save,fighterId){
 // A fighter's first trip into a dungeon comes with a starting kit, once.
 export const startingKit=Object.freeze(['tincture','tincture','tincture','tool:lantern:1']);
 
-function checkSlots(list,limit,where){
+function checkSlots(list,limit,where,cap=it=>it.stack){
   if(!Array.isArray(list))return where+' is not a list';
   if(list.length>limit)return where+' holds more than '+limit+' slots';
   for(const slot of list){
     if(!slot||typeof slot!=='object'||Object.keys(slot).some(k=>k!=='id'&&k!=='n'))return where+' has a malformed slot';
     const it=item(slot.id);
     if(!it||!['consumable','gear','armour'].includes(it.kind))return where+' holds an unknown item: '+String(slot.id);
-    if(!Number.isInteger(slot.n)||slot.n<1||slot.n>it.stack)return where+' has a bad count for '+slot.id;
+    if(!Number.isInteger(slot.n)||slot.n<1||slot.n>cap(it))return where+' has a bad count for '+slot.id;
   }
   return null;
 }
 
 export function checkSave(save){
   if(!save||typeof save!=='object'||Array.isArray(save))return 'not an object';
-  if(save.version!==1)return 'unknown version '+String(save.version);
-  const slots=checkSlots(save.stash,stashSize,'the stash')??checkSlots(save.pack,packSize,'the pack');
+  if(save.version!==saveVersion)return 'unknown version '+String(save.version);
+  if(!save.stashes||typeof save.stashes!=='object'||Array.isArray(save.stashes))return 'the stashes are not an object';
+  for(const [id,list] of Object.entries(save.stashes)){
+    if(!fittings.has(id))return 'a stash belongs to an unknown character: '+id;
+    const bad=checkSlots(list,stashSize,'the stash of '+id,()=>stashStack);
+    if(bad)return bad;
+  }
+  if(save.unclaimed!==undefined){const bad=checkSlots(save.unclaimed,stashSize,'the unclaimed stash',()=>stashStack);if(bad)return bad;}
+  const slots=checkSlots(save.pack,packSize,'the pack');
   if(slots)return slots;
   if(!save.belt||typeof save.belt!=='object'||Array.isArray(save.belt))return 'the belt is not an object';
   for(const [kind,grade] of Object.entries(save.belt))
@@ -53,9 +76,33 @@ export function checkSave(save){
   return null;
 }
 
+// A version 1 save had one stash shared by every character. It is kept
+// whole as the unclaimed stash, and the first character to open a stash
+// takes it, so nothing is lost and nothing is copied.
+export function migrate(save){
+  if(save&&typeof save==='object'&&save.version===1){
+    const {stash,...rest}=save;
+    save={...rest,version:saveVersion,stashes:{}};
+    if(Array.isArray(stash)&&stash.length)save.unclaimed=stash;
+  }
+  return save;
+}
+
+// One character's stash, made on first use. The unclaimed stash from an
+// older save joins the first stash that is opened.
+export function stashOf(save,fighterId){
+  save.stashes??={};
+  const stash=save.stashes[fighterId]??=[];
+  if(save.unclaimed){
+    for(const {id,n} of save.unclaimed)for(let i=0;i<n;i++)stow({slots:stash,belt:{},keyItems:[],limit:stashSize,stack:stashStack},id);
+    delete save.unclaimed;
+  }
+  return stash;
+}
+
 export function parseSave(text){
   let save;
-  try{save=JSON.parse(text);}catch{return {ok:false,error:'not JSON'};}
+  try{save=migrate(JSON.parse(text));}catch{return {ok:false,error:'not JSON'};}
   const error=checkSave(save);
   return error?{ok:false,error}:{ok:true,save};
 }
@@ -110,11 +157,12 @@ export const ownedSet=save=>new Set(save.owned);
 
 // Move one slot between the stash and the pack. A stack tops up a stack of
 // the same item first. Returns false when there is no room.
-export function move(save,from,to,index){
-  const source=save[from],target=save[to],limit=to==='pack'?packSize:stashSize;
+export function move(save,from,to,index,fighterId){
+  const side=where=>where==='pack'?save.pack:where==='stash'&&fighterId?stashOf(save,fighterId):null;
+  const source=side(from),target=side(to),limit=to==='pack'?packSize:stashSize;
   const slot=source?.[index];
   if(!slot||!target||from===to)return false;
-  const stack=item(slot.id).stack,before=slot.n;
+  const stack=to==='stash'?stashStack:item(slot.id).stack,before=slot.n;
   let left=before;
   for(const s of target)if(s.id===slot.id&&s.n<stack){const add=Math.min(stack-s.n,left);s.n+=add;left-=add;}
   if(left&&target.length>=limit){slot.n=left;return left<before;}
@@ -130,7 +178,7 @@ export function bank(save,run){
   save.belt={...run.belt};
   save.keyItems=[...run.keyItems];
   const owned=new Set(save.owned);
-  for(const {id} of [...save.pack,...save.stash])if(['gear','armour'].includes(item(id).kind))owned.add(id);
+  for(const {id} of [...save.pack,...Object.values(save.stashes??{}).flat()])if(['gear','armour'].includes(item(id).kind))owned.add(id);
   save.owned=[...owned].sort();
   return save;
 }
@@ -142,7 +190,7 @@ export function grantKit(save,fighterId){
   if(save.kits.includes(fighterId))return false;
   for(const id of startingKit)
     if(stow({slots:save.pack,belt:save.belt,keyItems:save.keyItems},id)==='full')
-      stow({slots:save.stash,belt:save.belt,keyItems:save.keyItems,limit:stashSize},id);
+      stow({slots:stashOf(save,fighterId),belt:save.belt,keyItems:save.keyItems,limit:stashSize,stack:stashStack},id);
   save.kits.push(fighterId);
   return true;
 }

@@ -4,11 +4,13 @@ import {packSize,stashSize} from '../sim/pack.mjs';
 // The stand-in for the hub until step 5: the pack and the stash side by
 // side. Clicking a slot moves it across. Shown before a floor and after it.
 const short={consumable:'',gear:'Gear',armour:'Armour'};
+// A stash stack can run to two billion, so counts are shortened to fit a slot.
+const count=n=>n<10000?String(n):new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(n);
 function slotButton(slot,onClick){
   const it=item(slot.id),b=document.createElement('button');
   b.type='button';b.className='slot';b.dataset.rarity=it.rarity;
-  b.title=it.name+(it.restore?' · restores '+Object.entries(it.restore).map(([k,v])=>Math.round(v*100)+'% '+(k==='hp'?'health':k)).join(', '):'');
-  b.innerHTML=`<span class="kind">${short[it.kind]}</span><span class="name"></span>${slot.n>1?`<span class="n">${slot.n}</span>`:''}`;
+  b.title=it.name+(slot.n>1?' × '+slot.n.toLocaleString('en'):'')+(it.restore?' · restores '+Object.entries(it.restore).map(([k,v])=>Math.round(v*100)+'% '+(k==='hp'?'health':k)).join(', '):'');
+  b.innerHTML=`<span class="kind">${short[it.kind]}</span><span class="name"></span>${slot.n>1?`<span class="n">${count(slot.n)}</span>`:''}`;
   b.querySelector('.name').textContent=it.name;
   b.onclick=onClick;
   return b;
@@ -25,12 +27,12 @@ export function beltText(belt){
   return held.length?held.map(t=>gradeNames[belt[t.kind]-1]+' '+t.name).join(' · '):'Empty';
 }
 
-export function openProvisions(dialog,{save,title,note,found=[],doneLabel,onMove,onDone}){
+export function openProvisions(dialog,{save,stash:stashSlots,title,note,found=[],doneLabel,onMove,onDone}){
   function draw(){
     dialog.innerHTML=`<div class="kicker">THE SILL YARD</div><h2></h2><p class="note"></p>
       <section class="found" hidden><h3>Found on this floor</h3><ul></ul></section>
       <div class="sides"><section><h3>Pack <small>${save.pack.length} / ${packSize}</small></h3></section>
-      <section><h3>Stash <small>${save.stash.length} / ${stashSize}</small></h3></section></div>
+      <section><h3>Stash <small>${stashSlots.length} / ${stashSize}</small></h3></section></div>
       <p class="belt"></p><p class="hint">Click an item to move it between pack and stash.</p>
       <button type="button" class="done"></button>`;
     dialog.querySelector('h2').textContent=title;
@@ -41,7 +43,7 @@ export function openProvisions(dialog,{save,title,note,found=[],doneLabel,onMove
     }
     const [pack,stash]=dialog.querySelectorAll('.sides section');
     pack.append(grid(save.pack,packSize,i=>{onMove('pack','stash',i);draw();}));
-    stash.append(grid(save.stash,stashSize,i=>{onMove('stash','pack',i);draw();}));
+    stash.append(grid(stashSlots,stashSize,i=>{onMove('stash','pack',i);draw();}));
     dialog.querySelector('.belt').textContent='Tool belt: '+beltText(save.belt)+(save.keyItems.length?' · Key slot: '+save.keyItems.map(id=>item(id).name).join(', '):'');
     const done=dialog.querySelector('.done');
     done.textContent=doneLabel;

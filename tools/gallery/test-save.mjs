@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {saveKey,emptySave,parseSave,createStore,grandfather,move,bank,ownedSet,grantKit} from '../../site/fight/save.mjs';
+import {saveKey,emptySave,parseSave,createStore,grandfather,move,bank,ownedSet,grantKit,stashOf,stashStack,int32Max,saveBudget,migrate} from '../../site/fight/save.mjs';
+import {packSize,stashSize} from '../../site/fight/sim/pack.mjs';
+import {fittings} from '../../site/fight/gear.mjs';
+import {gearItems,consumables} from '../../site/fight/sim/items.mjs';
 
 // The Web Storage surface the store uses, kept in a Map.
 function memory(entries={}){
@@ -14,7 +17,7 @@ function memory(entries={}){
     map
   };
 }
-const good=()=>({...emptySave(),stash:[{id:'tincture',n:5},{id:'armour:mail',n:1}],pack:[{id:'salts',n:2}],
+const good=()=>({...emptySave(),stashes:{'bell-warden':[{id:'tincture',n:5},{id:'armour:mail',n:1}]},pack:[{id:'salts',n:2}],
   belt:{pry:2,lantern:1},keyItems:['key:wax_seal'],owned:['armour:mail','gear:bell-warden:head:vigil']});
 
 test('a save round-trips through storage',()=>{
@@ -26,8 +29,10 @@ test('a save round-trips through storage',()=>{
 test('malformed saves are rejected with a reason',()=>{
   const cases={
     'not JSON':'{',
-    'unknown version':{...good(),version:2},
-    'more than 120':{...good(),stash:Array.from({length:121},()=>({id:'armour:mail',n:1}))},
+    'unknown version':{...good(),version:9},
+    'more than 120':{...good(),stashes:{'bell-warden':Array.from({length:121},()=>({id:'armour:mail',n:1}))}},
+    'unknown character':{...good(),stashes:{nobody:[]}},
+    'bad count  ':{...good(),stashes:{'bell-warden':[{id:'tincture',n:stashStack+1}]}},
     'more than 12':{...good(),pack:Array.from({length:13},()=>({id:'armour:mail',n:1}))},
     'unknown item':{...good(),pack:[{id:'ash coin',n:1}]},
     'bad count':{...good(),pack:[{id:'tincture',n:6}]},
@@ -74,17 +79,19 @@ test('pieces the player already wears are owned from the start, opponents are no
 });
 
 test('moving between stash and pack respects stacks and limits',()=>{
-  const save={...emptySave(),stash:[{id:'tincture',n:4},{id:'armour:mail',n:1}],pack:[{id:'tincture',n:3}]};
-  assert.equal(move(save,'stash','pack',0),true);
+  const W='bell-warden';
+  const save={...emptySave(),stashes:{[W]:[{id:'tincture',n:4},{id:'armour:mail',n:1}]},pack:[{id:'tincture',n:3}]};
+  assert.equal(move(save,'stash','pack',0,W),true);
   assert.deepEqual(save.pack,[{id:'tincture',n:5},{id:'tincture',n:2}]);
   save.pack=Array.from({length:12},()=>({id:'armour:silk',n:1}));
-  assert.equal(move(save,'stash','pack',0),false);
-  assert.equal(move(save,'stash','pack',9),false);
-  assert.equal(move(save,'pack','pack',0),false);
+  assert.equal(move(save,'stash','pack',0,W),false);
+  assert.equal(move(save,'stash','pack',9,W),false);
+  assert.equal(move(save,'pack','pack',0,W),false);
+  assert.equal(move(save,'stash','pack',0),false,'a stash move needs its character');
   save.pack[11]={id:'tincture',n:3};
-  save.stash=[{id:'tincture',n:4}];
-  assert.equal(move(save,'stash','pack',0),true,'a partial top-up still counts');
-  assert.deepEqual(save.stash,[{id:'tincture',n:2}]);
+  save.stashes[W]=[{id:'tincture',n:4}];
+  assert.equal(move(save,'stash','pack',0,W),true,'a partial top-up still counts');
+  assert.deepEqual(save.stashes[W],[{id:'tincture',n:2}]);
   assert.deepEqual(save.pack[11],{id:'tincture',n:5});
 });
 
@@ -112,5 +119,53 @@ test('each fighter gets its starting kit once, and older saves without a kit lis
   assert.equal(grantKit(old,'bell-warden'),true);
   const full={...emptySave(),pack:Array.from({length:12},()=>({id:'armour:silk',n:1}))};
   grantKit(full,'bell-warden');
-  assert.deepEqual(full.stash,[{id:'tincture',n:3}],'a full pack sends the kit to the stash');
+  assert.deepEqual(full.stashes['bell-warden'],[{id:'tincture',n:3}],'a full pack sends the kit to that character\'s stash');
+});
+
+test('each character keeps its own stash, and stash stacks run to the safe cap',()=>{
+  const save=emptySave();
+  stashOf(save,'bell-warden').push({id:'tincture',n:stashStack});
+  assert.deepEqual(stashOf(save,'oathless_scion'),[],'another character starts with an empty stash');
+  assert.equal(parseSave(JSON.stringify(save)).ok,true);
+  // A whole pack of the same item still fits on top without passing a C# int.
+  assert.ok(stashStack+packSize*5<=int32Max);
+  save.pack=[{id:'tincture',n:5}];
+  stashOf(save,'bell-warden')[0].n=stashStack-5;
+  assert.equal(move(save,'pack','stash',0,'bell-warden'),true);
+  assert.deepEqual(stashOf(save,'bell-warden'),[{id:'tincture',n:stashStack}]);
+  save.pack=[{id:'tincture',n:1}];
+  assert.equal(move(save,'pack','stash',0,'bell-warden'),true,'a full stack starts a new one');
+  assert.deepEqual(stashOf(save,'bell-warden')[1],{id:'tincture',n:1});
+});
+
+test('an old shared stash goes whole to the first character that opens one',()=>{
+  const old={version:1,stash:[{id:'tincture',n:5},{id:'tincture',n:2},{id:'armour:mail',n:1}],pack:[],belt:{},keyItems:[],owned:[],kits:[],map:{}};
+  const parsed=parseSave(JSON.stringify(old));
+  assert.equal(parsed.ok,true);
+  const save=parsed.save;
+  assert.equal(save.version,2);
+  assert.deepEqual(stashOf(save,'oathless_scion'),[{id:'tincture',n:7},{id:'armour:mail',n:1}]);
+  assert.equal(save.unclaimed,undefined);
+  assert.deepEqual(stashOf(save,'bell-warden'),[],'nothing is copied to a second character');
+  assert.equal(migrate({version:2}).version,2);
+});
+
+test('the largest possible save stays inside the save budget',()=>{
+  // Every character with fittings holds every item it can own at the stack
+  // cap, the pack and belt are full and every map node is cleared.
+  const save=emptySave();
+  for(const id of fittings.keys()){
+    const ids=[...consumables.map(c=>c.id),...gearItems(id).map(i=>i.id)];
+    assert.ok(ids.length<=stashSize,id+' can own more kinds of item than a stash has slots');
+    save.stashes[id]=ids.map(x=>({id:x,n:stashStack}));
+    save.map[id]={cleared:Array.from({length:22},(_,i)=>'Region '+i),routes:Array.from({length:8},(_,i)=>'Route '+i)};
+  }
+  save.pack=Array.from({length:packSize},()=>({id:'tincture',n:5}));
+  save.belt={pry:4,cutters:4,lantern:4,spade:4};
+  save.kits=[...fittings.keys()];
+  save.owned=[...new Set([...fittings.keys()].flatMap(id=>gearItems(id).map(i=>i.id)))].sort();
+  assert.equal(parseSave(JSON.stringify(save)).ok,true);
+  const size=JSON.stringify(save).length;
+  assert.ok(size<=saveBudget,'the largest save is '+size+' characters, over the budget of '+saveBudget);
+  console.log('# largest possible save: '+size+' characters for '+fittings.size+' characters');
 });

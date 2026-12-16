@@ -11,7 +11,9 @@ export function stow(holder,id,{found=false}={}){
   if(!it)return 'unknown';
   if(it.kind==='tool'){addTool(holder.belt,id);return 'belt';}
   if(it.kind==='key'){if(!holder.keyItems.includes(id))holder.keyItems.push(id);return 'key';}
-  const slots=holder.slots,stack=slots.find(s=>s.id===id&&s.n<it.stack);
+  // A stash passes its own stack cap. A pack uses each item's.
+  const cap=holder.stack??it.stack;
+  const slots=holder.slots,stack=slots.find(s=>s.id===id&&s.n<cap);
   if(stack){stack.n++;if(found)stack.found=(stack.found??0)+1;return 'slot';}
   if(slots.length>=(holder.limit??packSize))return 'full';
   slots.push(found?{id,n:1,found:1}:{id,n:1});

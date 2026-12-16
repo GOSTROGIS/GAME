@@ -18,7 +18,7 @@ import { createRng } from '../sim/rng.mjs';
 import { item, gradeNames, toolKinds, consumables } from '../sim/items.mjs';
 import { dropsFor, clearSpoils } from '../sim/loot.mjs';
 import { packSize, stashSize, stow } from '../sim/pack.mjs';
-import { createStore, bank, move as moveSlot, ownedSet, grantKit, progressFor } from '../save.mjs';
+import { createStore, bank, move as moveSlot, ownedSet, grantKit, progressFor, stashOf, stashStack } from '../save.mjs';
 import { openNodes, openRoutes, clearNode, finishRoute } from '../sim/map.mjs';
 import { dungeons as storyRoutes } from '../expeditions.mjs';
 import { readOutfit, protection } from '../armour.mjs';
@@ -423,7 +423,7 @@ function finishFight(){
     let overflow=0;
     if(here.kind==='boss')for(const g of [...(ground.get(here.id)??[])]){
       if(gather(run,g.id)==='full'){
-        if(stow({slots:save.stash,belt:save.belt,keyItems:save.keyItems,limit:stashSize},g.id)==='full')continue;
+        if(stow({slots:stashOf(save,wearer),belt:save.belt,keyItems:save.keyItems,limit:stashSize,stack:stashStack},g.id)==='full')continue;
         overflow++;
       }
       ground.get(here.id).splice(ground.get(here.id).indexOf(g),1);
@@ -539,8 +539,8 @@ function frame(t,dt){
 
 function provisions(title,note,foundList,doneLabel,onDone){
   paused=true;keys.clear();
-  openProvisions($('provisions'),{save,title,note,found:foundList,doneLabel,
-    onMove(from,to,i){if(moveSlot(save,from,to,i)){store.write(save);}else toast('No room there.');},
+  openProvisions($('provisions'),{save,stash:stashOf(save,wearer),title,note,found:foundList,doneLabel,
+    onMove(from,to,i){if(moveSlot(save,from,to,i,wearer)){store.write(save);}else toast('No room there.');},
     onDone(){paused=false;onDone?.();}});
 }
 
