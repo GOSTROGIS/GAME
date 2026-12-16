@@ -11,9 +11,11 @@ export function doorPoint(here,there,half){
   return {x:dx*half.x,z:dz*half.z,dx,dz};
 }
 
-const stone=new T.MeshStandardMaterial({color:0x3a3430,roughness:.92,metalness:0});
-const iron=new T.MeshStandardMaterial({color:0x221d1c,roughness:.5,metalness:.85});
-const dark=new T.MeshBasicMaterial({color:0x020203});
+// Shared by every arch and brazier, so room teardown leaves them alone.
+const shared=m=>{m.userData.shared=true;return m;};
+const stone=shared(new T.MeshStandardMaterial({color:0x3a3430,roughness:.92,metalness:0}));
+const iron=shared(new T.MeshStandardMaterial({color:0x221d1c,roughness:.5,metalness:.85}));
+const dark=shared(new T.MeshBasicMaterial({color:0x020203}));
 const glow=(color,k=3.5)=>new T.MeshBasicMaterial({color:new T.Color(color).multiplyScalar(k),toneMapped:false});
 
 // The lock's shape, drawn as a small sigil that glows in its colour.

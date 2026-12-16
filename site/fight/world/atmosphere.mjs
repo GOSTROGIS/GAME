@@ -11,6 +11,7 @@ import { createLife } from './atmosphere/life.mjs';
 import { createShafts } from './atmosphere/shafts.mjs';
 import { windAt } from './wind.mjs';
 import { tiers } from './quality.mjs';
+import { disposeTree } from './dispose.mjs';
 
 installHeightFog();
 
@@ -46,7 +47,8 @@ export function createAtmosphere(renderer){
       const changed=nextPreset!==preset||shape!==roomShape;
       preset=nextPreset;tier=tiers[tierName];roomShape=shape;
       if(changed){
-        if(room)scene.remove(room.root);
+        // Rooms are rebuilt on every door in a dungeon, so free the old one.
+        if(room){scene.remove(room.root);disposeTree(room.root);}
         room=buildRoom(preset.style,preset,layout?.half,layout?.openings);
         scene.add(room.root);
         state.settle=0;

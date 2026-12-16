@@ -67,7 +67,10 @@ async function open(query){
 }
 async function draw(t=4){for(const s of [t-.2,t-.15,t-.1,t])await page.evaluate(s=>window.dungeon.frame(s),s);}
 
-if(mode==='test'){
+if(mode==='diag'){
+  await open('region=Dunmire&tier=1&seed=1&quality=low');await draw();
+  console.log(JSON.stringify(await (await import(process.argv[3])).default(page),null,1));
+}else if(mode==='test'){
   await open('region=Dunmire&tier=1&seed=1&quality=low');
   await draw();
   const start=await page.evaluate(()=>({room:dungeon.run.room,phase:dungeon.run.phase,rooms:dungeon.floor.rooms.length,title:document.getElementById('title').textContent}));
@@ -89,8 +92,20 @@ if(mode==='test'){
   // The map shows something: count lit pixels.
   const lit=await page.evaluate(()=>{const c=document.getElementById('map'),d=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let n=0;for(let i=3;i<d.length;i+=4)if(d[i])n++;return n;});
   assert(lit>500,'the minimap is empty');
+  // Walking back and forth between two cleared rooms must not grow GPU memory.
+  const memory=async()=>page.evaluate(()=>dungeon.memory);
+  await page.evaluate(()=>dungeon.goto(0));await draw(7);
+  await page.evaluate(id=>dungeon.goto(id),next);await draw(7.1);
+  const memBefore=await memory();
+  for(let i=0;i<10;i++){
+    await page.evaluate(()=>dungeon.goto(0));await draw(8+i);
+    await page.evaluate(id=>dungeon.goto(id),next);await draw(8.5+i);
+  }
+  const memAfter=await memory();
+  assert(memAfter.geometries<=memBefore.geometries,`geometries grew from ${memBefore.geometries} to ${memAfter.geometries} over 20 rooms`);
+  assert(memAfter.textures<=memBefore.textures,`textures grew from ${memBefore.textures} to ${memAfter.textures} over 20 rooms`);
   assert.deepEqual(errors,[]);
-  console.log('Dungeon page: start room, fight, clear and minimap passed.');
+  console.log(`Dungeon page: start room, fight, clear, minimap and 20 room changes passed (geometries ${memBefore.geometries} to ${memAfter.geometries}, textures ${memBefore.textures} to ${memAfter.textures}).`);
 }else{
   await mkdir(out,{recursive:true});
   const scenes=[

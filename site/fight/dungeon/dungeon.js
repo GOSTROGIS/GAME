@@ -5,6 +5,7 @@ import { createAtmosphere } from '../world/atmosphere.mjs';
 import { createFollowCamera } from '../world/camera.mjs';
 import { createGovernor } from '../world/quality.mjs';
 import { presetFor } from '../world/presets.mjs';
+import { disposeTree } from '../world/dispose.mjs';
 import { fighters } from '../encounter.mjs';
 import { createParty, stepParty, room as roomSizes } from '../sim/party.mjs';
 import { generateFloor } from '../sim/floor.mjs';
@@ -56,21 +57,45 @@ function resize(){
 const applyWorld=()=>world.apply(presetFor(floor.region),governor.tier,follow.camera,layout);
 
 // Rigs, loaded once per fighter and cloned for each actor that uses it.
-const loader=new GLTFLoader(),rigs=new Map();
+// Catalog rigs are large and slow to fetch, so their bytes are kept in the
+// browser's Cache Storage after the first visit. The SHA-256 check runs on
+// cached bytes too, so a stale or damaged copy is fetched again.
+const loader=new GLTFLoader(),rigs=new Map(),rigCache='hollow-march-rigs-v1';
+const sha=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+async function catalogBytes(spec){
+  const store=await globalThis.caches?.open(rigCache).catch(()=>null);
+  const hit=await store?.match(spec.url);
+  if(hit){
+    const bytes=await hit.arrayBuffer();
+    if(await sha(bytes)===spec.sha256)return bytes;
+    await store.delete(spec.url);
+  }
+  const response=await fetch(spec.url);
+  if(!response.ok)throw Error('Model download failed ('+response.status+')');
+  const bytes=await response.arrayBuffer();
+  if(await sha(bytes)!==spec.sha256)throw Error('Wrong revision for '+spec.name);
+  await store?.put(spec.url,new Response(bytes.slice(0),{headers:{'content-type':'model/gltf-binary'}})).catch(()=>{});
+  return bytes;
+}
 function rig(id){
   if(rigs.has(id))return rigs.get(id);
   const spec=fighters[id];
-  const job=(async()=>{
-    if(!spec?.key)return loader.loadAsync('../assets/'+id+'.glb');
-    const response=await fetch(spec.url);
-    if(!response.ok)throw Error('Model download failed ('+response.status+')');
-    const bytes=await response.arrayBuffer();
-    const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
-    if(digest!==spec.sha256)throw Error('Wrong revision for '+id);
-    return loader.parseAsync(bytes,'');
-  })();
+  const job=spec?.key?catalogBytes(spec).then(bytes=>loader.parseAsync(bytes,'')):loader.loadAsync('../assets/'+id+'.glb');
+  // A failed rig is forgotten so a later room can try it again.
+  job.catch(()=>rigs.delete(id));
   rigs.set(id,job);
   return job;
+}
+// The Knucklelatch ships with the page, so it stands in for a foe whose rig
+// cannot be fetched. The fight itself still uses the real foe's stats.
+const standIn='knucklelatch';
+async function viewOrStandIn(fighterId){
+  try{return await view(fighterId);}
+  catch(error){
+    console.warn('Rig for '+fighterId+' failed, standing in: '+error.message);
+    toast('A foe arrives in borrowed shape.');
+    return view(standIn);
+  }
 }
 async function view(fighterId){
   const g=await rig(fighterId),spec=fighters[fighterId];
@@ -84,6 +109,17 @@ async function view(fighterId){
   const mixer=new T.AnimationMixer(model),actions={};
   for(const clip of g.animations)actions[clip.name]=mixer.clipAction(clip);
   return {root,mixer,actions,current:null,clip:null,version:-1};
+}
+// A clone shares geometry and materials with its rig, which stay loaded for
+// the next room. Its skeletons and animation state are its own: each skinned
+// mesh keeps a bone texture on the GPU until its skeleton is disposed.
+function release(v){
+  actorsRoot.remove(v.root);
+  v.mixer.stopAllAction();
+  v.mixer.uncacheRoot(v.mixer.getRoot());
+  const skeletons=new Set();
+  v.root.traverse(n=>{if(n.skeleton)skeletons.add(n.skeleton);});
+  for(const s of skeletons)s.dispose();
 }
 function pose(v,a,dt){
   v.root.position.set(a.x,0,a.z);
@@ -130,6 +166,7 @@ async function enterRoom(fromRoom){
   const exits=doors(run).map(d=>({...d,point:doorPoint(here,floor.rooms[d.to],half)}));
   layout={half,openings:exits.map(d=>({x:d.point.x,z:d.point.z}))};
   applyWorld();
+  for(const c of dressing.children)disposeTree(c);
   dressing.clear();flickers.length=0;
   for(const d of exits)dressing.add(arch(d.point,d.lock,d.open));
   if(here.rest){const b=brazier();b.position.set(-half.x+2.4,0,-half.z+2);dressing.add(b);flickers.push(b);}
@@ -137,7 +174,7 @@ async function enterRoom(fromRoom){
   const entry=exits.find(d=>d.to===fromRoom)?.point;
   explorer.x=entry?entry.x-entry.dx*1.8:0;explorer.z=entry?entry.z-entry.dz*1.8:0;
   explorer.angle=entry?Math.atan2(-entry.dx,-entry.dz):Math.PI/2;
-  for(const v of views.values())actorsRoot.remove(v.root);
+  for(const v of views.values())release(v);
   views=new Map();fight=null;
   const awake=run.phase==='fighting';
   const job=(async()=>{
@@ -150,7 +187,7 @@ async function enterRoom(fromRoom){
         foes:here.foes.map((f,i)=>({id:'foe'+i,fighterId:f.fighterId,tier:f.tier})),size:here.size});
       const me=fight.actors[0];me.x=explorer.x;me.z=explorer.z;me.angle=explorer.angle;
       const foes=fight.actors.filter(a=>a.side==='foes');
-      const built=await Promise.all(foes.map(a=>view(a.fighterId)));
+      const built=await Promise.all(foes.map(a=>viewOrStandIn(a.fighterId)));
       foes.forEach((a,i)=>{views.set(a.id,built[i]);actorsRoot.add(built[i].root);});
       fight.phase='playing';
     }
@@ -222,12 +259,27 @@ function removeStain(){
   hud();
 }
 
-function frame(t,dt){
+// The fight simulation runs in fixed 1/60 s steps, as it was designed and
+// tested, whatever the display rate. A slow frame runs several steps, up to
+// a cap, so a stall slows the game down instead of jumping it ahead.
+const simStep=1/60,maxSteps=6;
+let simDebt=0;
+function simulate(dt){
   const input=steer();
-  if(!loading){
-    if(fight){stepParty(fight,{warden:input},dt);if(fight.phase!=='playing')finishFight();}
-    else explore(input,dt);
+  if(loading){simDebt=0;return;}
+  simDebt=Math.min(simDebt+dt,simStep*maxSteps);
+  while(simDebt>=simStep){
+    simDebt-=simStep;
+    if(fight){
+      stepParty(fight,{warden:input},simStep);
+      if(fight.phase!=='playing'){finishFight();simDebt=0;break;}
+    }else explore(input,simStep);
+    // A door or a death started loading the next room: stop stepping this one.
+    if(loading){simDebt=0;break;}
   }
+}
+function frame(t,dt){
+  simulate(dt);
   const points=[];
   for(const [id,v] of views){
     const a=fight?fight.actors.find(x=>x.id===id):id==='warden'?explorer:null;
@@ -245,10 +297,10 @@ function frame(t,dt){
 }
 
 resize();addEventListener('resize',resize);
-await enterRoom(null);
+const firstRoom=enterRoom(null);
 
 window.dungeon={
-  ready:true,run,floor,seen,
+  ready:false,run,floor,seen,
   get fight(){return fight;},
   frame(t,{settle=1}={}){world.settle(settle);frame(t,1/60);return true;},
   // Step into a room as if through its door, for tests and screenshots.
@@ -266,14 +318,26 @@ window.dungeon={
     fight.phase='won';finishFight();return true;
   },
   setQuality(name){governor=createGovernor({locked:name});applyWorld();},
+  // GPU memory in use, to catch leaks between rooms.
+  get memory(){return {...renderer.info.memory,programs:renderer.info.programs?.length??0};},
   world
 };
+// The room draws while the Warden's rig loads, instead of a black page.
+// A hidden tab stops the loop and the clock, so nothing piles up meanwhile.
 if(!shot){
-  let last=0,prev=performance.now();
+  let last=0,prev=performance.now(),handle=0;
   const loop=now=>{
-    const dt=Math.min(.05,(now-prev)/1000);prev=now;last+=dt;
-    const before=governor.tier,tier=governor.sample(dt*1000,last);if(tier!==before)applyWorld();
-    frame(last,dt);requestAnimationFrame(loop);
+    const dt=Math.min(.1,Math.max(0,(now-prev)/1000));prev=now;last+=dt;
+    // Rig parsing stalls the page while a room loads. Those frames say
+    // nothing about render cost, so the quality governor skips them.
+    if(!loading){const before=governor.tier,tier=governor.sample(dt*1000,last);if(tier!==before)applyWorld();}
+    frame(last,dt);handle=requestAnimationFrame(loop);
   };
-  requestAnimationFrame(loop);
+  handle=requestAnimationFrame(loop);
+  document.addEventListener('visibilitychange',()=>{
+    cancelAnimationFrame(handle);
+    if(!document.hidden){prev=performance.now();handle=requestAnimationFrame(loop);}
+  });
 }
+await firstRoom;
+window.dungeon.ready=true;

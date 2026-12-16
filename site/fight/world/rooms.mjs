@@ -66,7 +66,28 @@ function fbm(n,x,y,oct=5){let v=0,a=.5,f=1;for(let i=0;i<oct;i++){v+=a*n(x*f,y*f
 // Weathered flagstones: irregular stones from a tiling Voronoi pattern, with
 // rounded, worn tops, soft mortar joints, grime, cracks and per-stone tint.
 // Colour, roughness and a normal map all come from one height field.
-function flagstones(base,{seed=7,size=512,stones=7}={}){
+// Building the field costs about a hundred million distance tests, a second
+// or more on the main thread, and a dungeon floor rebuilds its room at every
+// door. Keep the last few sets and reuse them. Kept textures are marked
+// shared so room teardown does not free them. Older sets are freed here.
+const stoneSets=new Map(),keptSets=6;
+function flagstones(base,options={}){
+  const key=JSON.stringify([new T.Color(base).getHex(),options]);
+  let set=stoneSets.get(key);
+  if(set)stoneSets.delete(key);
+  else{
+    set=drawFlagstones(base,options);
+    for(const t of Object.values(set))t.userData.shared=true;
+  }
+  stoneSets.set(key,set);
+  while(stoneSets.size>keptSets){
+    const [oldest,old]=stoneSets.entries().next().value;
+    stoneSets.delete(oldest);
+    for(const t of Object.values(old))t.dispose();
+  }
+  return set;
+}
+function drawFlagstones(base,{seed=7,size=512,stones=7}={}){
   const n=valueNoise(seed),r=rng(seed+1);
   const pts=[];
   for(let j=0;j<stones;j++)for(let i=0;i<stones;i++)pts.push([(i+.15+r()*.7)/stones,(j+.15+r()*.7)/stones,.7+r()*.45,r()]);
