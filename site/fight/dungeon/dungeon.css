@@ -50,3 +50,6 @@ body.shot #help{display:none}
 #provisions .slot .n{position:absolute;right:4px;bottom:3px;color:var(--gold);font-weight:600}
 #provisions .done{margin-top:16px;padding:10px 26px;font:600 11px Cinzel,Georgia,serif;letter-spacing:.12em;background:var(--gold);color:var(--bg);border:0;cursor:pointer}
 @media (max-width:1100px){#pack{grid-template-columns:repeat(6,48px)}#provisions .sides{grid-template-columns:1fr}}
+/* The stash is ten wide and shallower, so 120 slots fit without a long scroll. */
+#provisions .sides section:last-child .grid{grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:4px}
+#provisions .sides section:last-child .slot{height:42px;font-size:8px}

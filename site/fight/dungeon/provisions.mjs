@@ -49,4 +49,7 @@ export function openProvisions(dialog,{save,title,note,found=[],doneLabel,onMove
   }
   draw();
   dialog.showModal();
+  // Open at the top, with the floor's name and what was found in view.
+  dialog.scrollTop=0;
+  dialog.querySelector('.done').focus({preventScroll:true});
 }
