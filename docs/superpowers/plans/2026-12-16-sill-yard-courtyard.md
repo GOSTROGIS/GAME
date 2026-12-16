@@ -64,7 +64,7 @@
 - Produces: the entry page. Continue and a character choice go to `../courtyard/?fighter=<id>`.
 
 - [ ] **Step 1:** Build the page on the screen tokens: the game title in `--read-display`, a menu of buttons in `--read-button`, inside `--safe-x` and `--safe-y`, with a still of the Sill Yard behind it.
-- [ ] **Step 2:** Menu items: Continue (the last character played, read from the boot store), Choose character (the playable roster from `fighters`, never a hand-kept list), Settings (text size), Quit (only when `shell.features.quit` is true, as on the desktop build).
+- [ ] **Step 2:** Menu items, as settled in `docs/superpowers/specs/2026-12-16-characters-and-saves-design.md`: Continue (the last save played), New character (the builder: pick a roster body from `fighters`, name it, and a new save slot is made), Load (every save slot with its character's name, body, playtime and last location), Settings (text size), Quit (only when `shell.features.quit` is true, as on the desktop build). The save slots need the save-slot layer from that spec first: one character per save, saves in IndexedDB on the web, and a slot cap per platform worked out from the largest possible save.
 - [ ] **Step 3:** The menu answers keyboard, mouse, touch and gamepad. Focus starts on Continue, or on Choose character for a fresh save.
 - [ ] **Step 4:** `title-page.mjs` checks a fresh save, a returning save, each menu item, pad focus, and takes screenshots at 1600 x 900, 1280 x 800 and 800 x 600.
 - [ ] **Step 5:** Commit: `git commit -m "Add the title screen"`. The courtyard link stays dark until Task 3 lands, so Task 0 ships together with Task 3.
@@ -204,6 +204,6 @@ git commit -m "Add the Sill Yard courtyard stations as tested data"
 - **The party stands in the hub.** Task 3 adds the party: the AI companion follows the Warden through the courtyard, and other players appear there when co-op lands.
 - **Unity** is installed on Gabriel's computer (editor 6000.6.8f1 with Unity Hub) and is the route for the console port.
 
-## Open questions for Gabriel
+## Characters and saves
 
-1. What does the title screen offer besides starting play? The plan below assumes Continue, a character choice, Settings (text size, which `shell.setTextScale` already supports) and Quit on desktop builds only.
+Settled on 16 December 2026 and written up in `docs/superpowers/specs/2026-12-16-characters-and-saves-design.md`: the game is not a roguelike or roguelite, the player builds a character from a roster body and develops it over time, one character per save with as many saves as the platform holds safely, and every named character is playable, recruitable, met as a hostile and kept as a duel opponent.
