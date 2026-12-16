@@ -132,7 +132,11 @@ Warnings, hit flashes and the player ring are never reduced.
 
 ## 4. Loot, inventory and stash
 
-**Inventory.** 12 slots carried into a run. Stackable consumables stack to 5.
+**Inventory.** 12 slots carried into a run. Stackable consumables stack to 5. Keys, key items and tools never take inventory slots:
+
+- **Keyring.** Door keys go on one keyring shared by the whole party. It holds every key of the floor and is emptied when the floor ends. Keys stay on the ring through death, as in Dungeoneering (decided by Gabriel, 2026-12-16).
+- **Key slot.** Quest and story items that a route or door needs go in a key slot of their own, outside the 12.
+- **Tool belt.** Tools work as in RuneScape 3: once a tool is on the belt it is always to hand and never takes a slot. A higher grade of the same tool replaces the lower one on the belt.
 
 **Stash.** At the hub, 120 slots, saved per browser under a versioned key. Items move between stash and inventory only at the hub.
 

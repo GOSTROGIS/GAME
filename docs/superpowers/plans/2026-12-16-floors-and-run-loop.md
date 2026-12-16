@@ -82,7 +82,7 @@ Rules as built:
 - Moving into an uncleared room starts a fight. Clearing it takes its key. Clearing the boss room moves gathered items into the inventory and completes the floor.
 - Resting needs a rest point, restores every vital and wakes every cleared room.
 - Death drops gathered items as a bloodstain clamped to the room and rounded to 0.01 (with `-0` stored as `0`, because JSON writes `-0` as `0`), returns the party to the last rest point, and erases any older stain.
-- Keys stay held after a death. The spec says gathered items form the bloodstain and does not name keys, so keys are kept as Dungeoneering does. Flagged to Gabriel.
+- Keys stay held after a death, as Gabriel confirmed on 2026-12-16. They live on a party keyring that never takes inventory space.
 
 - [x] Tests: full play-through of 1,200 floors ends complete with the inventory merged, locks refuse without a key and open with it, rest rules, bloodstain recover and loss, and the replay sweep: tiers I to IV × seeds 1 to 10,000 saved as JSON, rebuilt from the seed, stain in the same room and position.
 - [x] Pass. The sweep caught the `-0` bug.
