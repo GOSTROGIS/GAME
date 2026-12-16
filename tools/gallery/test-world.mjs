@@ -14,6 +14,9 @@ test('the tier table matches the spec',()=>{
   assert.deepEqual(tierOrder.map(t=>tiers[t].shafts),['raymarch','reduced','fake','off']);
   assert.deepEqual(tierOrder.map(t=>tiers[t].bloom),[true,true,true,false]);
   assert.deepEqual(tierOrder.map(t=>tiers[t].smaa),[true,true,false,false]);
+  // Measured 2026-12-16 on Intel UHD Graphics 730 at 1912x948: Low ran 30 fps with full-size
+  // post passes and 60 fps with them at 70%, the colour grade intact.
+  assert.deepEqual(tierOrder.map(t=>tiers[t].postScale),[1,1,1,.7]);
 });
 
 test('the first decision after four seconds follows median frame time',()=>{

@@ -1,11 +1,13 @@
 // Quality tiers and the governor that picks one from measured frame time.
 // Warnings, hit flashes and the player ring are never part of a tier.
+// postScale draws the post passes at a fraction of the canvas: on integrated
+// graphics (Intel UHD 730, 1912x948) Low went from 30 to 60 fps at 0.7.
 export const tierOrder=Object.freeze(['ultra','high','medium','low']);
 export const tiers=Object.freeze({
-  ultra:{particles:60000,shafts:'raymarch',shaftSteps:48,reflection:'full',bloom:true,grade:true,smaa:true,shadowMap:4096,cascades:2,softShadows:true,pixelRatio:2,life:1},
-  high:{particles:25000,shafts:'reduced',shaftSteps:20,reflection:'half',bloom:true,grade:true,smaa:true,shadowMap:2048,cascades:1,softShadows:true,pixelRatio:1.65,life:.7},
-  medium:{particles:8000,shafts:'fake',shaftSteps:0,reflection:'sky',bloom:true,grade:true,smaa:false,shadowMap:1024,cascades:1,softShadows:true,pixelRatio:1.25,life:.45},
-  low:{particles:2000,shafts:'off',shaftSteps:0,reflection:'tint',bloom:false,grade:true,smaa:false,shadowMap:1024,cascades:1,softShadows:false,pixelRatio:1,life:.25}
+  ultra:{postScale:1,particles:60000,shafts:'raymarch',shaftSteps:48,reflection:'full',bloom:true,grade:true,smaa:true,shadowMap:4096,cascades:2,softShadows:true,pixelRatio:2,life:1},
+  high:{postScale:1,particles:25000,shafts:'reduced',shaftSteps:20,reflection:'half',bloom:true,grade:true,smaa:true,shadowMap:2048,cascades:1,softShadows:true,pixelRatio:1.65,life:.7},
+  medium:{postScale:1,particles:8000,shafts:'fake',shaftSteps:0,reflection:'sky',bloom:true,grade:true,smaa:false,shadowMap:1024,cascades:1,softShadows:true,pixelRatio:1.25,life:.45},
+  low:{postScale:.7,particles:2000,shafts:'off',shaftSteps:0,reflection:'tint',bloom:false,grade:true,smaa:false,shadowMap:1024,cascades:1,softShadows:false,pixelRatio:1,life:.25}
 });
 export const probeSeconds=4;
 export const windowSeconds=10;

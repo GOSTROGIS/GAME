@@ -108,6 +108,9 @@ Each step has its own implementation plan and ends with something playable on th
 | Bloom, grade, temporal anti-aliasing | All | All | Bloom and grade | Grade |
 | Shadow map | 4096, two cascades | 2048 | 1024 | 1024, no soft filter |
 | Pixel ratio cap | 2.0 | 1.65 | 1.25 | 1.0 |
+| Post-processing resolution | Full | Full | Full | 70% |
+
+Low draws its post passes at 70% of the canvas. Measured 2026-12-16 on Intel UHD Graphics 730 at 1912 × 948 in Dunmire, Low ran at 30 fps with full-size post passes and at 60 fps at 70%, with the colour grade intact. Ultra measured 6 fps, High 9 and Medium 20 on that machine, so the governor settles there on Low.
 
 Warnings, hit flashes and the player ring are never reduced.
 

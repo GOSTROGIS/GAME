@@ -104,13 +104,14 @@ const measure=params.has('measure')&&!shot;
 const report=document.createElement('div');report.id='measure';
 let mTier=0,mFrames=0,mTimes=[];const mOrder=['ultra','high','medium','low','low-direct','low-70'],mResult={};
 // The last two runs are candidate fixes for Low: no post chain at all, and the post chain at 70% resolution.
-const mLabel={'low-direct':'LOW without post','low-70':'LOW post at 70%'};
+const mLabel={low:'LOW post at full size','low-direct':'LOW without post','low-70':'LOW (post at 70%, the shipped Low)'};
 function measureStart(){
   const name=mOrder[mTier],tier=name.startsWith('low')?'low':name;
-  world.direct=false;world.post?.setScale(1);
+  world.direct=false;
   governor=createGovernor({locked:tier});tierSelect.value=tier;apply();
   if(name==='low-direct')world.direct=true;
-  if(name==='low-70')world.post.setScale(.7);
+  if(name==='low-direct')world.post.setScale(1);
+  if(name==='low')world.post.setScale(1); // Low as it was, for comparison with low-70
   mFrames=0;mTimes=[];
 }
 if(measure){document.body.append(report);measureStart();}
@@ -128,7 +129,7 @@ function measureStep(dtMs){
   const gpu=info?gl.getParameter(info.UNMASKED_RENDERER_WEBGL):'unknown GPU';
   report.innerHTML='<b>'+regionSelect.value+' · '+innerWidth+'×'+innerHeight+' · '+gpu+'</b><br>'+mOrder.map(k=>(mLabel[k]??k.toUpperCase())+' '+mResult[k].fps+' fps ('+mResult[k].medianMs+' ms, p90 '+mResult[k].p90Ms+')').join('<br>');
   window.lab.measured={gpu,size:[innerWidth,innerHeight],dpr:devicePixelRatio,region:regionSelect.value,...mResult};
-  world.direct=false;world.post.setScale(1);
+  world.direct=false;
   governor=createGovernor({locked:null});tierSelect.value='auto';apply();
 }
 if(!shot){

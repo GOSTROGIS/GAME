@@ -64,6 +64,7 @@ export function createPost(renderer,scene,camera,shafts){
       grade.uniforms.tint.value.set(g.tint);
       grade.uniforms.shadow.value.set(g.shadow);grade.uniforms.low.value.set(g.low);
       grade.uniforms.heat.value=preset.features.lava;
+      this.setScale(tier.postScale);
       bloom.enabled=tier.bloom;
       smaa.enabled=tier.smaa;
       // Hardware multisampling on the scene target removes stair-stepping on
