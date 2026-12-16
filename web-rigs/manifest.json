@@ -5284,6 +5284,916 @@
    "sha256": "3fe9afcc75bf7a59612d09f9e35fb588c69f4a58a97279f50afbda25fe55fa94",
    "sourceBytes": 13687952,
    "source": "bestiary/tooth_rook"
+  },
+  "87d5aa746f482388d30ad92ab34c8e5c3b1f96839734972b99769177cd177ab8": {
+   "file": "87d5aa746f482388d30ad92ab34c8e5c3b1f96839734972b99769177cd177ab8.glb",
+   "bytes": 4826820,
+   "sha256": "5c18deae52590bd10f9bd590c59b4ba75928fa64ccc59860abee0990518ecedd",
+   "sourceBytes": 7852980,
+   "source": "bestiary/pelvis_paladin"
+  },
+  "cb2295b1929ff5fda44b426a895674f210029e73403fff9ca1b3b9c6609bf4a7": {
+   "file": "cb2295b1929ff5fda44b426a895674f210029e73403fff9ca1b3b9c6609bf4a7.glb",
+   "bytes": 4434220,
+   "sha256": "c11e7602d24ba99835781ec7d95bd896e69a802e99d66f387722936444d771a9",
+   "sourceBytes": 6622192,
+   "source": "bestiary/marrow_factor"
+  },
+  "2199ecff9a32ea61ff7ec6e091c346804601bd22dc15e2e9b44e84db16878c52": {
+   "file": "2199ecff9a32ea61ff7ec6e091c346804601bd22dc15e2e9b44e84db16878c52.glb",
+   "bytes": 4533360,
+   "sha256": "ca7efeb324e221fc1898e55276806075211442c950a4dda0fc923d389b46f276",
+   "sourceBytes": 8808980,
+   "source": "bestiary/rope_larva"
+  },
+  "296f89a0e82ba506e74090541077396b07f32686b403c6daa65664b9baabf821": {
+   "file": "296f89a0e82ba506e74090541077396b07f32686b403c6daa65664b9baabf821.glb",
+   "bytes": 5029984,
+   "sha256": "a473e3cb0a707478c04da9aa6691ee5c84bac5549c5b88ffe9301a850833b77d",
+   "sourceBytes": 11742176,
+   "source": "bestiary/echo_sutler"
+  },
+  "f0a793be5ea058e8682aba36fb3ee010e7376841cfab6ac61a84ede0dc91cea3": {
+   "file": "f0a793be5ea058e8682aba36fb3ee010e7376841cfab6ac61a84ede0dc91cea3.glb",
+   "bytes": 4189756,
+   "sha256": "7699cbe0fc8e7879ea283837efb16fc75de03baaf001b10ebee5a2da845aa701",
+   "sourceBytes": 7767980,
+   "source": "bestiary/needle_pilgrim"
+  },
+  "8acc9877ea1c508eb0b0d96e5953f26415649cc84a95d18c507ee340d8374d7d": {
+   "file": "8acc9877ea1c508eb0b0d96e5953f26415649cc84a95d18c507ee340d8374d7d.glb",
+   "bytes": 3825616,
+   "sha256": "00b8205cd80a54cedc9fa2329b02bc4ef7c49a6cc84867123f888a21703c3a60",
+   "sourceBytes": 6552000,
+   "source": "bestiary/vesper_engine"
+  },
+  "a76f7fb863bf96e2f69ca45e8e4b85865df5035236c7c97cac4674aa49077dc3": {
+   "file": "a76f7fb863bf96e2f69ca45e8e4b85865df5035236c7c97cac4674aa49077dc3.glb",
+   "bytes": 5625392,
+   "sha256": "10f2f485f0d7eef4069862a862f49c9a4be166030077497564bc1bb30e4f0729",
+   "sourceBytes": 8652412,
+   "source": "bestiary/keel_crawler"
+  },
+  "d06cdc2ed028c8ae834754732deaabdfb2c52e8c162ecc3d34bcb493a16f383a": {
+   "file": "d06cdc2ed028c8ae834754732deaabdfb2c52e8c162ecc3d34bcb493a16f383a.glb",
+   "bytes": 4405364,
+   "sha256": "2498c3c12447436043ffd18db2a99bae2256917b92db3d9bd9743cbb4208896b",
+   "sourceBytes": 8911608,
+   "source": "bestiary/compass_slug"
+  },
+  "44a201618fe10e0da0b313e49ecbb0a11270f3f456f3cdd99cf29daa40cdfefc": {
+   "file": "44a201618fe10e0da0b313e49ecbb0a11270f3f456f3cdd99cf29daa40cdfefc.glb",
+   "bytes": 3210696,
+   "sha256": "d35595105dcfb80f2ea9dddffc290cc49935246a8866737da9376b9491a38e31",
+   "sourceBytes": 5280028,
+   "source": "bestiary/sheet_orderly"
+  },
+  "03b9154c8ad06cf279946a8c89c6a1ad8e001fee84206943bb49226fa72228d2": {
+   "file": "03b9154c8ad06cf279946a8c89c6a1ad8e001fee84206943bb49226fa72228d2.glb",
+   "bytes": 4996204,
+   "sha256": "ce62f09ace6132480fa563342a8fa310d77ccb71432808d2423ad5e630a7103b",
+   "sourceBytes": 7689960,
+   "source": "bestiary/wax_nurse"
+  },
+  "cb491f254cef85d94f12000cc85dc8c35f092384fb8e990d751d288df5003bb2": {
+   "file": "cb491f254cef85d94f12000cc85dc8c35f092384fb8e990d751d288df5003bb2.glb",
+   "bytes": 4530784,
+   "sha256": "8414aab2d7cfe0630684a4a70507059b4f078dc0bf9b43a9d47a13c34c2819c5",
+   "sourceBytes": 9654932,
+   "source": "bestiary/matron_empty_beds"
+  },
+  "711b4374c7480e55d8eaee5ab5e23bdf56aee437a0a3d0ca2751534cdae896af": {
+   "file": "711b4374c7480e55d8eaee5ab5e23bdf56aee437a0a3d0ca2751534cdae896af.glb",
+   "bytes": 5644280,
+   "sha256": "41f60cf783c316872215d6a402bf81eadbb78bb45b9a9c9839c62aeff6b76d50",
+   "sourceBytes": 10708728,
+   "source": "bestiary/house_that_cares"
+  },
+  "9419b5d6cacc67041bb3093d4c9be76b41bd5a9759f5e822a3e0e2bd9d49c1df": {
+   "file": "9419b5d6cacc67041bb3093d4c9be76b41bd5a9759f5e822a3e0e2bd9d49c1df.glb",
+   "bytes": 2838956,
+   "sha256": "05dd579d0807d7d05becd6fd370e763959f12d151bb4704bd9645fae8ff4a0af",
+   "sourceBytes": 5840280,
+   "source": "bestiary/drawerling"
+  },
+  "fa1d9bcb8ac947d0a7306d448673f1d75f9bc01f28133c7b3450d8eef8500734": {
+   "file": "fa1d9bcb8ac947d0a7306d448673f1d75f9bc01f28133c7b3450d8eef8500734.glb",
+   "bytes": 2881384,
+   "sha256": "11c52442fa9e85439668cdec2992f179f5041e41c33459ec287f535ef8825a97",
+   "sourceBytes": 6727700,
+   "source": "bestiary/folded_registrar"
+  },
+  "e900e521f58eac675141b53a655560f806472dea9f16b718039d6739e7527391": {
+   "file": "e900e521f58eac675141b53a655560f806472dea9f16b718039d6739e7527391.glb",
+   "bytes": 3039068,
+   "sha256": "4b1626c15638fcf6f2e64de4ea9cab4d193a54e56289425d7f20d40c17bc8003",
+   "sourceBytes": 6161840,
+   "source": "bestiary/puddle_face"
+  },
+  "88258869e8f0ac5396ca255373080b6e3bf2440319cd7c76620d1629e55cd71b": {
+   "file": "88258869e8f0ac5396ca255373080b6e3bf2440319cd7c76620d1629e55cd71b.glb",
+   "bytes": 4359288,
+   "sha256": "8aaf3e6096228789ae2a5fa1ccd837c4c19e1a717f883499cdcd9b095700dc4e",
+   "sourceBytes": 8325748,
+   "source": "bestiary/master_cubit"
+  },
+  "eefdcb14b45dd143eb0989be6128337c01d5eae5dde609f982919ab365f727e6": {
+   "file": "eefdcb14b45dd143eb0989be6128337c01d5eae5dde609f982919ab365f727e6.glb",
+   "bytes": 3572508,
+   "sha256": "c9a9f0a035efaffbba3d55ecdaf521d5023d35276f9fffa8a94dc8c3779d6984",
+   "sourceBytes": 5900216,
+   "source": "bestiary/empty_caravan"
+  },
+  "9c21b80e67a183aac90f4c8b122bf8559de45da9eba8d99b6a0efacc13c513c1": {
+   "file": "9c21b80e67a183aac90f4c8b122bf8559de45da9eba8d99b6a0efacc13c513c1.glb",
+   "bytes": 5847228,
+   "sha256": "b6ec76dbf8a2fef75e4e284fc34be97523370ce658bfa867c1d921afe033ec1d",
+   "sourceBytes": 10889268,
+   "source": "bestiary/river_remembers_backward"
+  },
+  "43dbcf8a104dcabc31d2948c881689ead6ca7bb5dc6efe954f79c0037893293f": {
+   "file": "43dbcf8a104dcabc31d2948c881689ead6ca7bb5dc6efe954f79c0037893293f.glb",
+   "bytes": 2205972,
+   "sha256": "0f3080583f86db832724a9c952babdbece18e16ad53cf4aab87feb4e7ea73960",
+   "sourceBytes": 4834792,
+   "source": "bestiary/destination_erased"
+  },
+  "8533a3eeadabdb11f59c86c43a58619c315c9c348d10d4dd6e7c44d40247b3b0": {
+   "file": "8533a3eeadabdb11f59c86c43a58619c315c9c348d10d4dd6e7c44d40247b3b0.glb",
+   "bytes": 3701128,
+   "sha256": "553acb1a1c3520cb96f2a16c011e092e35e8338960ea9fb985cbef947482281c",
+   "sourceBytes": 6985252,
+   "source": "bestiary/sleeve_crawler"
+  },
+  "63e500b9d4d089938d13fd1fcdef493d9d2505000635a78df1a4963d1c28da49": {
+   "file": "63e500b9d4d089938d13fd1fcdef493d9d2505000635a78df1a4963d1c28da49.glb",
+   "bytes": 3872356,
+   "sha256": "aba8ad020537715b59ce916a3b4787de6eb0e8d78825d838cdf1dac805694375",
+   "sourceBytes": 7683016,
+   "source": "bestiary/ninth_breath_collector"
+  },
+  "e860c6ae563ac811ff75221018deaae02d9e1ab6cde6cda9ffc60cef194b518c": {
+   "file": "e860c6ae563ac811ff75221018deaae02d9e1ab6cde6cda9ffc60cef194b518c.glb",
+   "bytes": 3883808,
+   "sha256": "7200764a20c6fd1f3642736277c66458a3e397d3206df56e75f378dba2c3cfc2",
+   "sourceBytes": 6106724,
+   "source": "bestiary/hollow_smelter"
+  },
+  "406e5091c5f215f9bcaa8179c2f10bd31b84acb351d1a1e8953d91ef7a20d826": {
+   "file": "406e5091c5f215f9bcaa8179c2f10bd31b84acb351d1a1e8953d91ef7a20d826.glb",
+   "bytes": 3422996,
+   "sha256": "65b582646dba1d8192162ffdf15e244337bb61c89fea374e6f196e9dd4dac468",
+   "sourceBytes": 5900104,
+   "source": "bestiary/eastmost_penitent"
+  },
+  "bd97d270b1b69cf955fffff0db390091645ecafad78412b308b512292220255e": {
+   "file": "bd97d270b1b69cf955fffff0db390091645ecafad78412b308b512292220255e.glb",
+   "bytes": 4456684,
+   "sha256": "315b4fd38f6382822cde5ca457f7279b6caa121f7133010f50bfe8b11af6b392",
+   "sourceBytes": 6968488,
+   "source": "bestiary/lung_tax_office"
+  },
+  "eda4c9cc2186fe976e0031b7ea1557875dd61c77fc84761743ccd3775d480483": {
+   "file": "eda4c9cc2186fe976e0031b7ea1557875dd61c77fc84761743ccd3775d480483.glb",
+   "bytes": 2249712,
+   "sha256": "f6f5d630912f5ee3eba952e7ea48fe5b929164185d15d2bbae9874e039361aa0",
+   "sourceBytes": 4788144,
+   "source": "bestiary/grave_cap"
+  },
+  "3f6d06d1fc52200855ef94218f3a68c5b1df9bc448e8edd153c497be1edc398b": {
+   "file": "3f6d06d1fc52200855ef94218f3a68c5b1df9bc448e8edd153c497be1edc398b.glb",
+   "bytes": 4148160,
+   "sha256": "4294bfd99300bcb59061f8946cebaad2f5caadbbb33bf2423a340a934c8334d7",
+   "sourceBytes": 6807124,
+   "source": "bestiary/communion_walker"
+  },
+  "7adb098b16b07c194df4443d7e7e317400d153833eed4c6150a250f130dc9bda": {
+   "file": "7adb098b16b07c194df4443d7e7e317400d153833eed4c6150a250f130dc9bda.glb",
+   "bytes": 5052140,
+   "sha256": "277fa64ab8f3ea732fbce3d80a0736772614ae1c4d360551e41077b0f3a5abb0",
+   "sourceBytes": 10038284,
+   "source": "bestiary/nerve_gardener"
+  },
+  "6d43bba434881dde9b36e57ec0461f3fd63bea3d6406948d594e051dc186a51a": {
+   "file": "6d43bba434881dde9b36e57ec0461f3fd63bea3d6406948d594e051dc186a51a.glb",
+   "bytes": 3533528,
+   "sha256": "a3925e6f47033c0df042a450c9b3f77d160c9614930365a074db17ed2b5e4515",
+   "sourceBytes": 6883076,
+   "source": "bestiary/orchard_below"
+  },
+  "11e9d60c9e2250d1f7d3e9204266587abad2c50c5cd1c882b84ba7c6aa7aa4d5": {
+   "file": "11e9d60c9e2250d1f7d3e9204266587abad2c50c5cd1c882b84ba7c6aa7aa4d5.glb",
+   "bytes": 3709104,
+   "sha256": "a81901258b8d14d673ed5ae2c117ba4abb76d483f54db3fc9c39e919438f6560",
+   "sourceBytes": 5701724,
+   "source": "bestiary/hinge_widow"
+  },
+  "1154406d4d585a9e2deb32f27ee493904a33eec52ada187c68861333ea032716": {
+   "file": "1154406d4d585a9e2deb32f27ee493904a33eec52ada187c68861333ea032716.glb",
+   "bytes": 5008800,
+   "sha256": "1821f38693d7441d556633f13825b1b5b980bb3a715ee66849b3a8de892f928c",
+   "sourceBytes": 6821900,
+   "source": "bestiary/hawser_hand"
+  },
+  "646c8e62cd2d09562266bdda4f9cfc17d60cf16c1e367176f6833fdeb7a794d9": {
+   "file": "646c8e62cd2d09562266bdda4f9cfc17d60cf16c1e367176f6833fdeb7a794d9.glb",
+   "bytes": 5927104,
+   "sha256": "fe9356b212371b1e017e9a9c4b2f3b529ca3e65fb5481a3bfbd3e5f4a87e74f4",
+   "sourceBytes": 12778124,
+   "source": "bestiary/folio_heron"
+  },
+  "8499966d778ca434949ab5cba6d5a7758047cd2574ba80e197e1947998024715": {
+   "file": "8499966d778ca434949ab5cba6d5a7758047cd2574ba80e197e1947998024715.glb",
+   "bytes": 4067268,
+   "sha256": "9c3f59114967ae36aae408201572bcf091ed5caf22865964ade0b4648f391b10",
+   "sourceBytes": 6018792,
+   "source": "bestiary/bootlace_leveret"
+  },
+  "41b5250b07a3284dd2f3d760c9be2736dd736ae1faf62d38e2ac64b39addf874": {
+   "file": "41b5250b07a3284dd2f3d760c9be2736dd736ae1faf62d38e2ac64b39addf874.glb",
+   "bytes": 2771608,
+   "sha256": "a3a9749e01339d636484c8fe877207124731109c3664619c0b3feb2ac274b136",
+   "sourceBytes": 5881292,
+   "source": "bestiary/lanternhind"
+  },
+  "977a93763ab51a736f6cdeae5030963c42bb9d0e6323df541777ff576c2a4990": {
+   "file": "977a93763ab51a736f6cdeae5030963c42bb9d0e6323df541777ff576c2a4990.glb",
+   "bytes": 2844520,
+   "sha256": "57904bd3cada37e2e4695c7b490ba17b62ddd2546fc9231f257914f6bd332ad6",
+   "sourceBytes": 5206900,
+   "source": "bestiary/castfin"
+  },
+  "97b773f1e9b8778182d3f16f838c3074969186cf2ae37a7fa1967958550a16b0": {
+   "file": "97b773f1e9b8778182d3f16f838c3074969186cf2ae37a7fa1967958550a16b0.glb",
+   "bytes": 4055244,
+   "sha256": "143b7bc0cdcc981e932b2b4de0c290e0d54893287be3e150b2f724b039f89b61",
+   "sourceBytes": 6795836,
+   "source": "bestiary/anther_barge"
+  },
+  "a5496d79d9d7cde6dd183fef2db9b0c3de7fd05eafd55b9435f93989327db461": {
+   "file": "a5496d79d9d7cde6dd183fef2db9b0c3de7fd05eafd55b9435f93989327db461.glb",
+   "bytes": 4914796,
+   "sha256": "0ffec78f9fb6b47c2e5314719e8ead6a428097ae2210d7a3ec20a49b41941dd8",
+   "sourceBytes": 7124288,
+   "source": "bestiary/weir_mother"
+  },
+  "ed739bc2e1db8d006a972f06f24d4c576a8d3bdefb3917908157b63ddda71dc1": {
+   "file": "ed739bc2e1db8d006a972f06f24d4c576a8d3bdefb3917908157b63ddda71dc1.glb",
+   "bytes": 2046960,
+   "sha256": "a99b5d770461304d668d7770a0a5579439dfe79db72095979a9555558eb946f0",
+   "sourceBytes": 4069560,
+   "source": "bestiary/vowel_eel"
+  },
+  "04f157c8e082846a4ed1910fc3f2f0c027e6f35d3ffa7d83913f7c48037128b6": {
+   "file": "04f157c8e082846a4ed1910fc3f2f0c027e6f35d3ffa7d83913f7c48037128b6.glb",
+   "bytes": 3616624,
+   "sha256": "faf6d98020d8d21358dbca3acc396de5448d6f02b78cf0d6afeb214f405268ab",
+   "sourceBytes": 5064668,
+   "source": "bestiary/mortar_lung"
+  },
+  "028a28efc78f9741c7f4fef5ea2b73fa282c85393a48ee093312a7a4f2983b3d": {
+   "file": "028a28efc78f9741c7f4fef5ea2b73fa282c85393a48ee093312a7a4f2983b3d.glb",
+   "bytes": 4649712,
+   "sha256": "cd7bf0da14852f040386373ebb9b42ce6aa0cb0bf3504dfff08d919d48264e82",
+   "sourceBytes": 9153452,
+   "source": "bestiary/ladle_bough"
+  },
+  "695b45c9478cf24cf67638f0e1febc14550235676581362ef7809d3f2fba0d34": {
+   "file": "695b45c9478cf24cf67638f0e1febc14550235676581362ef7809d3f2fba0d34.glb",
+   "bytes": 3421436,
+   "sha256": "8f2b9beec1b031e5b077cdb22eb0de7a0b4a1a5a8d61d9fc78b960d336017264",
+   "sourceBytes": 6266116,
+   "source": "bestiary/chimney_ram"
+  },
+  "e8bd993a51db5d294290cd77202b13fbc7bb2cfbd108694c4b70b9b745c07cf4": {
+   "file": "e8bd993a51db5d294290cd77202b13fbc7bb2cfbd108694c4b70b9b745c07cf4.glb",
+   "bytes": 5264856,
+   "sha256": "6591d52c38d869dd289447a4c134677bcf18e0434447a31d08e51558aa059223",
+   "sourceBytes": 8444580,
+   "source": "bestiary/vitrifier"
+  },
+  "2b87390cd7eefe1264237cf30cdb82606136c5625eacc801ae1e3f70d430561f": {
+   "file": "2b87390cd7eefe1264237cf30cdb82606136c5625eacc801ae1e3f70d430561f.glb",
+   "bytes": 5386976,
+   "sha256": "b176776440c9ac92ebbb7789c59b741c9885656dbe97fc8254b47b73955f7266",
+   "sourceBytes": 8039592,
+   "source": "bestiary/quench_dancer"
+  },
+  "383bc0a333e56e95a998e6a5f24288338899ceec5c2c8ecc18df85ae25062a0e": {
+   "file": "383bc0a333e56e95a998e6a5f24288338899ceec5c2c8ecc18df85ae25062a0e.glb",
+   "bytes": 2125988,
+   "sha256": "36ce01192d1576d5635db6fd0b972efafca85a92a5e1cfac6be1505924f3bd5a",
+   "sourceBytes": 4597704,
+   "source": "bestiary/pew_auger"
+  },
+  "7f66035501122dfa47c5b687c952a6b5d041f3bcc3462adff5e843efb8bd8ede": {
+   "file": "7f66035501122dfa47c5b687c952a6b5d041f3bcc3462adff5e843efb8bd8ede.glb",
+   "bytes": 4159196,
+   "sha256": "a9312aa88aed1d389854caf55e5e5649aee3cb6daa20944a1d0bc95a01052c88",
+   "sourceBytes": 8241956,
+   "source": "bestiary/escapement_nautilus"
+  },
+  "a0f9a07db090eacac5724f4c11e72d868ea258a9221e5bbe59861bc9a3405072": {
+   "file": "a0f9a07db090eacac5724f4c11e72d868ea258a9221e5bbe59861bc9a3405072.glb",
+   "bytes": 3280260,
+   "sha256": "55ce91a0a5f332d7e58c909d9e1ba65217a7a416f51dd4260eebc69b02ca5377",
+   "sourceBytes": 4723048,
+   "source": "bestiary/candlewake_crane"
+  },
+  "3ef88851feb7dbb09732cdc117f2e9d4725e0a10484a9f31eaaa7dc691a6d3a9": {
+   "file": "3ef88851feb7dbb09732cdc117f2e9d4725e0a10484a9f31eaaa7dc691a6d3a9.glb",
+   "bytes": 1686836,
+   "sha256": "18e2d10a8bd2b8f3b0a9846dc701b153e52f7a1386ab9fc5c95b221089fcb467",
+   "sourceBytes": 3037240,
+   "source": "bestiary/gloam_cricket"
+  },
+  "57c489fb7c07dcb5a0529909340590afbc33d75a12211fdbc084f31c8a078267": {
+   "file": "57c489fb7c07dcb5a0529909340590afbc33d75a12211fdbc084f31c8a078267.glb",
+   "bytes": 5924936,
+   "sha256": "5c9ee9fd76bfb68a85e63d3e2c275760c1afcd261981c683ad9642b56060101a",
+   "sourceBytes": 9316264,
+   "source": "bestiary/halo_mole"
+  },
+  "f9551c27348ebafc1250952a1e3f921cf3c98838c24dd5dbeaa24a0be87198ae": {
+   "file": "f9551c27348ebafc1250952a1e3f921cf3c98838c24dd5dbeaa24a0be87198ae.glb",
+   "bytes": 2429180,
+   "sha256": "63df06e79383d86fa9db9befef2e277bc4987cee907c99ab0e34eeb6ade5b15d",
+   "sourceBytes": 5193432,
+   "source": "bestiary/keelseed"
+  },
+  "a3b788fcf0c5008cdef3c231b9fa5ee4218a1bac08ef0a5ff42ddddb41ef411a": {
+   "file": "a3b788fcf0c5008cdef3c231b9fa5ee4218a1bac08ef0a5ff42ddddb41ef411a.glb",
+   "bytes": 4197468,
+   "sha256": "c13a2dc3d6ab8d639670aa9a573516c8fcb6dda52a587434328d37e43f86b72e",
+   "sourceBytes": 6652668,
+   "source": "bestiary/warp_shrew"
+  },
+  "9c4cb1c56b4228720a255273318b114bdab7b1588966ee47eb76025785a30ea6": {
+   "file": "9c4cb1c56b4228720a255273318b114bdab7b1588966ee47eb76025785a30ea6.glb",
+   "bytes": 3805200,
+   "sha256": "25309117fc7068d9a42289d0606b5ef5786740371c1b971c2b8d6d4ff44c276a",
+   "sourceBytes": 5514392,
+   "source": "bestiary/capstan_octopus"
+  },
+  "052160f8a8d02357febff3db902e06c19c107ccffc23bd4afbcc63fd62958323": {
+   "file": "052160f8a8d02357febff3db902e06c19c107ccffc23bd4afbcc63fd62958323.glb",
+   "bytes": 2702004,
+   "sha256": "9a7d0cbab35a77f323d31311fb568f06a60cef670271460f2c113dde63e24a17",
+   "sourceBytes": 5110172,
+   "source": "bestiary/plummet_ray"
+  },
+  "686d9fc140952af9c98c0ce73caaf3ec6e32f50538a15fe2f12682019b2961e4": {
+   "file": "686d9fc140952af9c98c0ce73caaf3ec6e32f50538a15fe2f12682019b2961e4.glb",
+   "bytes": 3216752,
+   "sha256": "b8f2cd836b19050fa45551dd58093469b1f5316d3dcdbeb68a295ef68f5b45ee",
+   "sourceBytes": 6633944,
+   "source": "bestiary/graft_fox"
+  },
+  "fa2e8319ff479d545ad0a0bfef8657c7a65abb5b3156c340d70371b1dc5631f0": {
+   "file": "fa2e8319ff479d545ad0a0bfef8657c7a65abb5b3156c340d70371b1dc5631f0.glb",
+   "bytes": 5127900,
+   "sha256": "b150df6d29dff5395c1cd0db21a44a6698514e72e8b58334fb03e1120eac572b",
+   "sourceBytes": 7307284,
+   "source": "bestiary/counterpoise_frog"
+  },
+  "06a36c5c5e50168a516a8de25ee2a1c1f278dd116d9e5a1278d587aba0d609e6": {
+   "file": "06a36c5c5e50168a516a8de25ee2a1c1f278dd116d9e5a1278d587aba0d609e6.glb",
+   "bytes": 4059332,
+   "sha256": "a875319b82782221b29c86d67d00a285e5e9f71bbf7db7557e05dc6233755d58",
+   "sourceBytes": 6371376,
+   "source": "bestiary/marrow_mouse"
+  },
+  "8a879f7261258771b7097959f7e06bb03bdd7c643de3ccb3a3b24bce04f15935": {
+   "file": "8a879f7261258771b7097959f7e06bb03bdd7c643de3ccb3a3b24bce04f15935.glb",
+   "bytes": 3371284,
+   "sha256": "7f76a1cbbf97e5bc4ae89b78c974fd7d3a1e50f3f947c192d8eec9e26c1d903b",
+   "sourceBytes": 7325696,
+   "source": "bestiary/lintel_sow"
+  },
+  "98cd98fad109f5e86dae82781b288de98d308a32f3700a8de55d021a1a17d4ec": {
+   "file": "98cd98fad109f5e86dae82781b288de98d308a32f3700a8de55d021a1a17d4ec.glb",
+   "bytes": 5687028,
+   "sha256": "9a45a6bcf6703dfdaa12917f2ece614730225cc727c145d1812a908d0cb8397d",
+   "sourceBytes": 7755312,
+   "source": "bestiary/lichen_back"
+  },
+  "ba6c7ece9c7c6fedfe409f0abadde26fbbdd0f58706f85f6bfb64b0c3d914669": {
+   "file": "ba6c7ece9c7c6fedfe409f0abadde26fbbdd0f58706f85f6bfb64b0c3d914669.glb",
+   "bytes": 4913860,
+   "sha256": "8e203d171d905d4328a1dd699363360599240e06ad96846dcdf0dfc1fa2811ce",
+   "sourceBytes": 11789872,
+   "source": "bestiary/graveheat_matron"
+  },
+  "d3bd02e5c4bb34de07dc62f4115e7001cc01438ec3c8a75e0f02c56d9e722db4": {
+   "file": "d3bd02e5c4bb34de07dc62f4115e7001cc01438ec3c8a75e0f02c56d9e722db4.glb",
+   "bytes": 2988720,
+   "sha256": "18ff97937e1c05e7a70d6acf9b82f449e03b9885635529f428d17967ae3a8eeb",
+   "sourceBytes": 3787652,
+   "source": "bestiary/antlered_cairn"
+  },
+  "05a3544ae2d8faea1986560b0c8c5b2e64ef4f075e0c33a2e7e1dbdc6f2343f7": {
+   "file": "05a3544ae2d8faea1986560b0c8c5b2e64ef4f075e0c33a2e7e1dbdc6f2343f7.glb",
+   "bytes": 2438360,
+   "sha256": "9d56504a58080b3b501e9007e5c325e327277fb72d066bcb9bc2abb4eb7dd3d6",
+   "sourceBytes": 4753476,
+   "source": "bestiary/widow_in_the_glass"
+  },
+  "83ca973e7eeb6948d7ad532823c2ca9e48ad517c3f3763c993f18700da85c165": {
+   "file": "83ca973e7eeb6948d7ad532823c2ca9e48ad517c3f3763c993f18700da85c165.glb",
+   "bytes": 3292616,
+   "sha256": "e653ed3618298562f4d5c0434ecfde7b895c9ec30e69e93a5a9fb514552c5683",
+   "sourceBytes": 5565904,
+   "source": "bestiary/ribcage_screecher"
+  },
+  "1851845b0493c62b94fbff0c82436d4e615334360eb4a158c19967dcf8d3de47": {
+   "file": "1851845b0493c62b94fbff0c82436d4e615334360eb4a158c19967dcf8d3de47.glb",
+   "bytes": 5736412,
+   "sha256": "92e5006497aa9fe4cc94c0ba0c75b411b1c55a563fc022e3f8695f31aff808ad",
+   "sourceBytes": 8746908,
+   "source": "bestiary/borrowed_spine"
+  },
+  "f868f21e0037aec361be3f39de9f36088d6bc01fd170e5dd493d04ce1dd1b781": {
+   "file": "f868f21e0037aec361be3f39de9f36088d6bc01fd170e5dd493d04ce1dd1b781.glb",
+   "bytes": 4216136,
+   "sha256": "e4b1a871ed9ea6ad1b96d8ee4c1806ff66fbf3bc4ad0182705bbef0d28e8019b",
+   "sourceBytes": 7182992,
+   "source": "bestiary/reliquary_millipede"
+  },
+  "fb5576c10c57ed32498ac0041de8df806653ce1f166eff7287a7e67c17bc992d": {
+   "file": "fb5576c10c57ed32498ac0041de8df806653ce1f166eff7287a7e67c17bc992d.glb",
+   "bytes": 2214088,
+   "sha256": "6350a010bb94675ae2a3fa940ed62ea37032b5ceeb344360f8ef3f521dacdb8b",
+   "sourceBytes": 3748228,
+   "source": "bestiary/ropewalker"
+  },
+  "7bb94fcc9f31bebd69f7540d52a824cddf9654016fdf6ac716a925a96b076718": {
+   "file": "7bb94fcc9f31bebd69f7540d52a824cddf9654016fdf6ac716a925a96b076718.glb",
+   "bytes": 6324916,
+   "sha256": "7ed3ae3f1aefe45d53e14a9a8230124f952bd140255f0a15baec0b965bebfb0d",
+   "sourceBytes": 10885680,
+   "source": "bestiary/prior_cord"
+  },
+  "f570f3ae774a4136983311fe86305724aa86dfdf2f480bddea38e9a40781027a": {
+   "file": "f570f3ae774a4136983311fe86305724aa86dfdf2f480bddea38e9a40781027a.glb",
+   "bytes": 5442600,
+   "sha256": "7f14c81788fa3849fe3b403449e317491fbbbaa44cfd01b2729eead8a5d66a0f",
+   "sourceBytes": 8242156,
+   "source": "bestiary/bell_without_tower"
+  },
+  "4fa2cfd50e7739d7e144a7751147e4fe9404054bed08556796feb3a02b5cb40e": {
+   "file": "4fa2cfd50e7739d7e144a7751147e4fe9404054bed08556796feb3a02b5cb40e.glb",
+   "bytes": 5746400,
+   "sha256": "d2d2df22eb1a2a0cc5e2dbb5c530d80973e3941ef3a4ae842864ed438af142aa",
+   "sourceBytes": 9601392,
+   "source": "bestiary/clapper_squire"
+  },
+  "5736998d89de8769d72127f079820b0d54d46139e577fe9984daef8718c721c3": {
+   "file": "5736998d89de8769d72127f079820b0d54d46139e577fe9984daef8718c721c3.glb",
+   "bytes": 4851708,
+   "sha256": "df06d83d62004f3f517f7e6b0d27b5c6c51f4861f3af66958b05b062894509ac",
+   "sourceBytes": 6031928,
+   "source": "bestiary/flint_pelt"
+  },
+  "3275b9bc89332912032f12751e8e499e138c743a7aa4c07eddeeb24e9a705f87": {
+   "file": "3275b9bc89332912032f12751e8e499e138c743a7aa4c07eddeeb24e9a705f87.glb",
+   "bytes": 5604432,
+   "sha256": "372b0602869ca711e09189985cf0ac069963495d2bfef5dca7ab91efba1c60fc",
+   "sourceBytes": 10046620,
+   "source": "bestiary/coral_knuckle"
+  },
+  "7312e932b5c6ceb4790bb962fcc4f46fb063a73df39449fea8d6a5e582d5f58f": {
+   "file": "7312e932b5c6ceb4790bb962fcc4f46fb063a73df39449fea8d6a5e582d5f58f.glb",
+   "bytes": 3881916,
+   "sha256": "d37e2952612fbc02001cd0901566ff79fbc9cd5d4b4532f8b985a0c35b38514a",
+   "sourceBytes": 5947268,
+   "source": "bestiary/command_leech"
+  },
+  "9fe7dd41047926d1f51a61fe92d75754096c0c928883ac9f31c0e07bee4c4b94": {
+   "file": "9fe7dd41047926d1f51a61fe92d75754096c0c928883ac9f31c0e07bee4c4b94.glb",
+   "bytes": 4674652,
+   "sha256": "bb592b82f4489d39321c3e01963b49e665912ddfda18495798b4a168f670011a",
+   "sourceBytes": 10383504,
+   "source": "bestiary/barrow_listener"
+  },
+  "165ac1db9f85ee11f76eb82f7166adf5e80b1955f7d407aea0388712afdaa048": {
+   "file": "165ac1db9f85ee11f76eb82f7166adf5e80b1955f7d407aea0388712afdaa048.glb",
+   "bytes": 1637816,
+   "sha256": "87668af5aca2dbc1376d4c0c070f0053466df8b1bde5002e9def2119e4c57095",
+   "sourceBytes": 2901672,
+   "source": "bestiary/charm_mite"
+  },
+  "d666584a0b2e77e5e86de4fda9b802f223fbb5960d5cd9abc40073f771da88bf": {
+   "file": "d666584a0b2e77e5e86de4fda9b802f223fbb5960d5cd9abc40073f771da88bf.glb",
+   "bytes": 4019332,
+   "sha256": "998b754caef8ad4e98d740c86565184722758794761159d309ab38327cfa743c",
+   "sourceBytes": 5942900,
+   "source": "bestiary/draft_taster"
+  },
+  "94dcbc2a19c73c436ec24cc6b03ae086641a3a9f317bee9dbd559012d194ad2c": {
+   "file": "94dcbc2a19c73c436ec24cc6b03ae086641a3a9f317bee9dbd559012d194ad2c.glb",
+   "bytes": 4069232,
+   "sha256": "19d4e8aad04267714631a5e18a0fefe8a8f0a14b884e8b013f5397b4d465615b",
+   "sourceBytes": 10031948,
+   "source": "bestiary/splinter_doe"
+  },
+  "9fb49b20cf82e02ad11c7d27d75c8cf16f03445c1f473d9aab61f70340106f54": {
+   "file": "9fb49b20cf82e02ad11c7d27d75c8cf16f03445c1f473d9aab61f70340106f54.glb",
+   "bytes": 3240124,
+   "sha256": "e81699dc8e671d56e231ac3249ae1bb575361bcdf78586a3570cc628f148f789",
+   "sourceBytes": 6445716,
+   "source": "bestiary/crucible_centurion"
+  },
+  "af7f5c729630bae9af94ff6f1731981b52277090e0980c62d44291c37ea8e3c9": {
+   "file": "af7f5c729630bae9af94ff6f1731981b52277090e0980c62d44291c37ea8e3c9.glb",
+   "bytes": 2555044,
+   "sha256": "e2474f521873380c453c322dcdb302387e9ef26b3b3ce04a79499cdf1de015ed",
+   "sourceBytes": 3692504,
+   "source": "bestiary/reflection_finch"
+  },
+  "1e4ad095c751881a2739169c989b77102caae3772dfc652a5167bed86764ae64": {
+   "file": "1e4ad095c751881a2739169c989b77102caae3772dfc652a5167bed86764ae64.glb",
+   "bytes": 4119808,
+   "sha256": "9823f6d37d8b40776731ed79805383bb37cc4f95fab6e3102ad3218989f18a19",
+   "sourceBytes": 6537196,
+   "source": "bestiary/cracked_acolyte"
+  },
+  "b304e400e03bce93a43c9bc595c11578898f5a5ca11a2e0fc3c0e11c2b483d21": {
+   "file": "b304e400e03bce93a43c9bc595c11578898f5a5ca11a2e0fc3c0e11c2b483d21.glb",
+   "bytes": 2643240,
+   "sha256": "dca46c4b13bdd0612fb9761492f6e22231663a7f838193d9e64f8af4d61ceba7",
+   "sourceBytes": 5280244,
+   "source": "bestiary/curtain_listener"
+  },
+  "4f414ee6f2166fd55d2a1ef3750ab2b62ea2ea766d5be11326a33ccb52d4dc47": {
+   "file": "4f414ee6f2166fd55d2a1ef3750ab2b62ea2ea766d5be11326a33ccb52d4dc47.glb",
+   "bytes": 4385456,
+   "sha256": "dab4c1986e6a7ab5234c7af8b7e76db98d3d799bea73f6356885f568f5b90f93",
+   "sourceBytes": 6575560,
+   "source": "bestiary/wheel_porter"
+  },
+  "a1c306f238d9389b7375be8659a7b522401ba9555897b67233c113cc31f31038": {
+   "file": "a1c306f238d9389b7375be8659a7b522401ba9555897b67233c113cc31f31038.glb",
+   "bytes": 2235788,
+   "sha256": "3cf47e3adf25a92d6fdfa2361c850b3868212d0bbf0833b7a49603c6081ac89c",
+   "sourceBytes": 3894792,
+   "source": "bestiary/exhale_rag"
+  },
+  "3f1e5e5727555ce09bc73c57a343464f287fd9907316ef9b86843d27730432fc": {
+   "file": "3f1e5e5727555ce09bc73c57a343464f287fd9907316ef9b86843d27730432fc.glb",
+   "bytes": 2653028,
+   "sha256": "4656b9d0a8adf31d7f5339b1f8fb66ae9308ebe5ef3383c11bc28d39398338c7",
+   "sourceBytes": 4080012,
+   "source": "bestiary/salt_compass"
+  },
+  "dc91b2f109357cf37293561005d0fea951dd75d9e3f860f05854589e02714bd3": {
+   "file": "dc91b2f109357cf37293561005d0fea951dd75d9e3f860f05854589e02714bd3.glb",
+   "bytes": 2744188,
+   "sha256": "1cf068c1744939b0deab893d1cc74a339f4b0806893a5a8e28b2b1f047329136",
+   "sourceBytes": 4230836,
+   "source": "bestiary/meridian_widow"
+  },
+  "c688b1eaaa190a0830bbfaec041ffdd1e8307dbb9a550e02e126e8dc7888f773": {
+   "file": "c688b1eaaa190a0830bbfaec041ffdd1e8307dbb9a550e02e126e8dc7888f773.glb",
+   "bytes": 4073404,
+   "sha256": "83476297b0ae34e284494162e41ade65bc053a3d045ebb21b51bc4b31c0b558a",
+   "sourceBytes": 7794320,
+   "source": "bestiary/horizon_kneeler"
+  },
+  "e09cca5a878084fd411281529195f70dea30c1c4fe2cd27a604d87e105f14380": {
+   "file": "e09cca5a878084fd411281529195f70dea30c1c4fe2cd27a604d87e105f14380.glb",
+   "bytes": 1965280,
+   "sha256": "f4a4ef75cc6618fa6752ce232674df2550234d4c76fd0ddbb8ee6bd756e40488",
+   "sourceBytes": 3815660,
+   "source": "bestiary/buoy_corpse"
+  },
+  "e72f578f5501377602ba8f9bce77dbc3d0b4d0067a5d8d82ef9669ceb5f9f3a7": {
+   "file": "e72f578f5501377602ba8f9bce77dbc3d0b4d0067a5d8d82ef9669ceb5f9f3a7.glb",
+   "bytes": 4778572,
+   "sha256": "4a88f440dd2f7655b88ed07f32df317a11e16d5384ea7a8290916aee27c59c59",
+   "sourceBytes": 6403508,
+   "source": "bestiary/gutter_shuttle"
+  },
+  "cdfd05d57e7ed37dbb51506b1f70b00dff030b1c78f79a447c481aaa13b13477": {
+   "file": "cdfd05d57e7ed37dbb51506b1f70b00dff030b1c78f79a447c481aaa13b13477.glb",
+   "bytes": 3945464,
+   "sha256": "6f50c503fdf548dd3fc87dd856a3b79016e849b02c8b3225a30b1b3555a9fcac",
+   "sourceBytes": 7753008,
+   "source": "bestiary/notchbill"
+  },
+  "44b20f2197dd77e50cf58b2c18fac171edac1e64db3138af15c71803fe80ea06": {
+   "file": "44b20f2197dd77e50cf58b2c18fac171edac1e64db3138af15c71803fe80ea06.glb",
+   "bytes": 4404208,
+   "sha256": "a160f066d73680301822cf34c0b293b38dd54376cf809334c4d2c6819119c4a8",
+   "sourceBytes": 6401560,
+   "source": "bestiary/spoutback"
+  },
+  "e6022e3dce9d94d98ede821cc4e12d240fe81361a6f5395113f4136ceb2dd09c": {
+   "file": "e6022e3dce9d94d98ede821cc4e12d240fe81361a6f5395113f4136ceb2dd09c.glb",
+   "bytes": 3920360,
+   "sha256": "9fe15d2f6ce77b56d9710087d860d3ef914bb62eaa844faa800abcf0b5e1bab7",
+   "sourceBytes": 5500572,
+   "source": "bestiary/clasp_burr"
+  },
+  "605bbc8d3e8ac1df6eb4c785bf820d09d78446ebd432eeb9e58da5a42136feb1": {
+   "file": "605bbc8d3e8ac1df6eb4c785bf820d09d78446ebd432eeb9e58da5a42136feb1.glb",
+   "bytes": 1607328,
+   "sha256": "9df0e07e7d41487d82d3258f05e899c5e4d00a7ffeebe1122ca3a0fdb5e2c5b0",
+   "sourceBytes": 2918160,
+   "source": "bestiary/pollen_skater"
+  },
+  "fd3339a2e0a0935e3a7d20e703c696314b141bf2a599ef8da9b8d549ff429d82": {
+   "file": "fd3339a2e0a0935e3a7d20e703c696314b141bf2a599ef8da9b8d549ff429d82.glb",
+   "bytes": 4172500,
+   "sha256": "3a29a28eec40ded51c56315dcf36e9271924f785708038d614df80c36bc42ccb",
+   "sourceBytes": 6345784,
+   "source": "bestiary/crucible_pear"
+  },
+  "beef3318ca33915576848ff49a95d76b5b111599a092abc78c61f544b5e22563": {
+   "file": "beef3318ca33915576848ff49a95d76b5b111599a092abc78c61f544b5e22563.glb",
+   "bytes": 6161804,
+   "sha256": "c7db7ad4f0657229e2aa1b38112b46005486c977860d199fd18f621213060c90",
+   "sourceBytes": 11169920,
+   "source": "bestiary/latitude_abductor"
+  },
+  "df51f85ebd0684390c357e00044fd9a56ba8aaea45c31be64e60d0434958f4f2": {
+   "file": "df51f85ebd0684390c357e00044fd9a56ba8aaea45c31be64e60d0434958f4f2.glb",
+   "bytes": 5861916,
+   "sha256": "5d09ff7841ba3a923eeb84fce8ad01d72a1d5fe4c0e31bbb13e27c45469e9851",
+   "sourceBytes": 10566228,
+   "source": "bestiary/lantern_gilled_raider"
+  },
+  "ada809b554e22ad80a1a0bedb2978199b386cc7557d69a4f1252e1f3a5189e41": {
+   "file": "ada809b554e22ad80a1a0bedb2978199b386cc7557d69a4f1252e1f3a5189e41.glb",
+   "bytes": 4156352,
+   "sha256": "0ba7f8c6e5e3e8723aefd8163652bda2b26c5b72b3b9c8e6f843a0cec622ec81",
+   "sourceBytes": 8835796,
+   "source": "bestiary/moonless_netling"
+  },
+  "a9571ba6369ffd603e542f7fbdc56197258f990bdfd10fa44987bf4c5eccbeea": {
+   "file": "a9571ba6369ffd603e542f7fbdc56197258f990bdfd10fa44987bf4c5eccbeea.glb",
+   "bytes": 3748336,
+   "sha256": "81000b1c07ab7ed7b1e3c4a1c92ae476a0a3e9337552db18b6ddc889f4d03513",
+   "sourceBytes": 8767420,
+   "source": "bestiary/undertow_harpooner"
+  },
+  "64d6e18717357300205660d4e7188c3abb08935b1d96316b1fa9bd55b49d15ab": {
+   "file": "64d6e18717357300205660d4e7188c3abb08935b1d96316b1fa9bd55b49d15ab.glb",
+   "bytes": 4693424,
+   "sha256": "c3f4b25a6d3d77e2cfcc05746324ad5d92b2e7a45c635138f3c3946a3f3fb765",
+   "sourceBytes": 10639572,
+   "source": "bestiary/reefwife_karra"
+  },
+  "79798462f61dccf351f7373244cd836346b089800fd9303fe3d07a6b4ade006c": {
+   "file": "79798462f61dccf351f7373244cd836346b089800fd9303fe3d07a6b4ade006c.glb",
+   "bytes": 4321784,
+   "sha256": "d1a85334f49ee9be658c328d29f413b5850828e72b536073d0ed5fe302bc1bed",
+   "sourceBytes": 9490132,
+   "source": "bestiary/salt_veil_strider"
+  },
+  "5c556479ee0c78e3d320b0f4234957433cdcc63bfa4fbe24294711028ea71cc9": {
+   "file": "5c556479ee0c78e3d320b0f4234957433cdcc63bfa4fbe24294711028ea71cc9.glb",
+   "bytes": 6722236,
+   "sha256": "927486ea3b4700e9df954cff7817e45c446ea76e18d0b003589a62610ca3f060",
+   "sourceBytes": 11513572,
+   "source": "bestiary/coral_reeve"
+  },
+  "a43fc0ea614390c612d0ce83b6126a764f39bcd7b753cb2719054d54554328a5": {
+   "file": "a43fc0ea614390c612d0ce83b6126a764f39bcd7b753cb2719054d54554328a5.glb",
+   "bytes": 5754656,
+   "sha256": "0e066badb9195d96d318a00a31feb8b43a3716034cd2b8dd7e43078686b427da",
+   "sourceBytes": 10110348,
+   "source": "bestiary/sealed_mirror_bearer"
+  },
+  "1bdc3eea16b29b3b9de6b8b5e53ecad98200cc4d4c851f3dd3b17ae3bbdba32c": {
+   "file": "1bdc3eea16b29b3b9de6b8b5e53ecad98200cc4d4c851f3dd3b17ae3bbdba32c.glb",
+   "bytes": 6696628,
+   "sha256": "e1d9e46ab6839423cdcb937e2ec9b87187087bac4f04138aeadce67ea0a4d79b",
+   "sourceBytes": 11933228,
+   "source": "bestiary/brine_oracle"
+  },
+  "699ca237e4265c19bd88ed8b8b668d10286e09bb6c71184f0e85435de3da915f": {
+   "file": "699ca237e4265c19bd88ed8b8b668d10286e09bb6c71184f0e85435de3da915f.glb",
+   "bytes": 5708960,
+   "sha256": "2740ab41c4397fd01186e6ed877c3b159dc2e644bd8e1fe9e62d7b90d61b9064",
+   "sourceBytes": 10223288,
+   "source": "bestiary/eastward_witness"
+  },
+  "130becedb699f2d851b18ff1b552dac3bd52b9f9338975ce53d90a368cd78d6b": {
+   "file": "130becedb699f2d851b18ff1b552dac3bd52b9f9338975ce53d90a368cd78d6b.glb",
+   "bytes": 6048948,
+   "sha256": "55db383b5e6315c5d437cf5b6fd74361ea74d4eb14140ca469b5bfd1237af3eb",
+   "sourceBytes": 12733620,
+   "source": "bestiary/caravan_of_one"
+  },
+  "8dbc80085d17affc38862640a53cfc4d6abd331002bb7828fd924f8edd503205": {
+   "file": "8dbc80085d17affc38862640a53cfc4d6abd331002bb7828fd924f8edd503205.glb",
+   "bytes": 5862516,
+   "sha256": "f85fe45d3326eeb97c5710afe5dad9f5140a41aa4641207ecbb18c6263f8368e",
+   "sourceBytes": 14574640,
+   "source": "bestiary/saint_of_closed_mirrors"
+  },
+  "bbb0fa69286e1a314dac6b9d5b3bc55a5401c9e715c35c8032ece1f97b1bc05f": {
+   "file": "bbb0fa69286e1a314dac6b9d5b3bc55a5401c9e715c35c8032ece1f97b1bc05f.glb",
+   "bytes": 5441488,
+   "sha256": "84e8e6bbcb400304f17dd6671b01056a98839bd6bb763a9d2b68126f63ce7db1",
+   "sourceBytes": 11493492,
+   "source": "bestiary/hush_monk"
+  },
+  "91bc45fec518ea17a66217eedd95564a2a4064a1d76193080179de7e05cda75f": {
+   "file": "91bc45fec518ea17a66217eedd95564a2a4064a1d76193080179de7e05cda75f.glb",
+   "bytes": 5402252,
+   "sha256": "1aa68503ba9c3da34a85bf669170b1e4066f26cae546237e899581e1c47025bd",
+   "sourceBytes": 9954456,
+   "source": "bestiary/inkless_lector"
+  },
+  "4f19644bf0f94cd880c29f61df846ec2af6a8d880d701444ca7106c1a0471e15": {
+   "file": "4f19644bf0f94cd880c29f61df846ec2af6a8d880d701444ca7106c1a0471e15.glb",
+   "bytes": 2966824,
+   "sha256": "3a66d2a8abb4767f3dfc92259927c17375819e6dd0763fd6c7ea6ead85c66731",
+   "sourceBytes": 5866312,
+   "source": "bestiary/choirmaster_without_lungs"
+  },
+  "55ccc3442dbae0e72fad64345992dd68147a4fa64ea49e59642f4e05746bee85": {
+   "file": "55ccc3442dbae0e72fad64345992dd68147a4fa64ea49e59642f4e05746bee85.glb",
+   "bytes": 6659588,
+   "sha256": "1c6dca4565112f8a85fb2cfb52358d08cfe704ea165162ff7d67e4be353915fb",
+   "sourceBytes": 11092616,
+   "source": "bestiary/exact_word_adept"
+  },
+  "54603e2f092c2b674c1d62aae0ac753f547aa2c5b9547882809421f3e340cc62": {
+   "file": "54603e2f092c2b674c1d62aae0ac753f547aa2c5b9547882809421f3e340cc62.glb",
+   "bytes": 4394772,
+   "sha256": "831c8b67ecaac594305310ed12281bc4a6fbf817645e4eee9b82a8a529c7ea73",
+   "sourceBytes": 9541316,
+   "source": "bestiary/the_borrowed_saint"
+  },
+  "7e6e1c26feb3d5170c0eb5d54603ecea95fc78013491144e03e6ca3987ee55b1": {
+   "file": "7e6e1c26feb3d5170c0eb5d54603ecea95fc78013491144e03e6ca3987ee55b1.glb",
+   "bytes": 5314824,
+   "sha256": "f589d88868f6ccf01fe5e8c67d232c58b1c4e7caecc2ec1caafc851e2a7f8f14",
+   "sourceBytes": 8531348,
+   "source": "bestiary/crypt_assembler"
+  },
+  "ca17863dbff65f30c1910da87a796315e99fa4600aa7ba4d92bba8585c43a112": {
+   "file": "ca17863dbff65f30c1910da87a796315e99fa4600aa7ba4d92bba8585c43a112.glb",
+   "bytes": 4147104,
+   "sha256": "06a17bfc01577ada6d012c4078a42705aed224275741f81b341c007bf3a6c45b",
+   "sourceBytes": 8485464,
+   "source": "bestiary/bog_charm_tender"
+  },
+  "e9ddbb781386407a205e3ffc5b96d109dd9fb7103e34ceb5dd8f41fb612c5e18": {
+   "file": "e9ddbb781386407a205e3ffc5b96d109dd9fb7103e34ceb5dd8f41fb612c5e18.glb",
+   "bytes": 6632208,
+   "sha256": "3a44c872722ff0476208590cd1f862b51b56af3dbc85a12b8ae00560b26a272e",
+   "sourceBytes": 12288344,
+   "source": "bestiary/reed_witch"
+  },
+  "ba539bb8411e588c4348971447759a09c2f1e89c48197b8b49183fe85126e003": {
+   "file": "ba539bb8411e588c4348971447759a09c2f1e89c48197b8b49183fe85126e003.glb",
+   "bytes": 5115052,
+   "sha256": "6daa38140640719aa98fd4c0c0c42413f0935f4990138122a2a23419852fd75f",
+   "sourceBytes": 10490052,
+   "source": "bestiary/chain_stoker"
+  },
+  "d7d7b668b7935f757097e3883315fbc839ebc755559fff2dc8038489c5636676": {
+   "file": "d7d7b668b7935f757097e3883315fbc839ebc755559fff2dc8038489c5636676.glb",
+   "bytes": 5425076,
+   "sha256": "32c781f075cbcc6223525480522adfa3f529fb39905c7cf07bf11de8f6d30210",
+   "sourceBytes": 10421348,
+   "source": "bestiary/pale_salt_diviner"
+  },
+  "a6a4c10b3cd8d05af9c543d92cd97c9181c89906f9bcd126ae1840aa75f4f71c": {
+   "file": "a6a4c10b3cd8d05af9c543d92cd97c9181c89906f9bcd126ae1840aa75f4f71c.glb",
+   "bytes": 6482692,
+   "sha256": "3fea1a3b164f7a18c2b3d7c37d83953408ed751045bdd0d8e77b0e491fbb1b04",
+   "sourceBytes": 11937312,
+   "source": "bestiary/furnace_shield_guard"
+  },
+  "cfa040b84ecf0b8e56e018e60f29cafc2e7ee6e47a3cd031d6523307897e07a1": {
+   "file": "cfa040b84ecf0b8e56e018e60f29cafc2e7ee6e47a3cd031d6523307897e07a1.glb",
+   "bytes": 5193612,
+   "sha256": "d0460021bc9fd9355f1578a0a245edfee560e2cd9202ec42f25fdbb601e68100",
+   "sourceBytes": 10534804,
+   "source": "bestiary/slag_foreman"
+  },
+  "90e06083ff0e774e7e69af45ea1bf2bdc92559dfdafe64f4e133f8276596ea0d": {
+   "file": "90e06083ff0e774e7e69af45ea1bf2bdc92559dfdafe64f4e133f8276596ea0d.glb",
+   "bytes": 5703624,
+   "sha256": "c900a5817b75010fa08ddcd875ba4406988f9995818f707c3f5d631050a0facf",
+   "sourceBytes": 9886420,
+   "source": "bestiary/wax_seal_archer"
+  },
+  "cd49a8a359eb4a92ba2f1bd906e45d3043c7deb640067eaa7cded22521fcbc91": {
+   "file": "cd49a8a359eb4a92ba2f1bd906e45d3043c7deb640067eaa7cded22521fcbc91.glb",
+   "bytes": 5917036,
+   "sha256": "af26a3b64422e75ab6cc8eb5760a8dbd0ac1ca44905e14caf9a2e5173171436b",
+   "sourceBytes": 11418748,
+   "source": "bestiary/pyre_bailiff"
+  },
+  "f55190c44b53514afe0592ab000d9c2cc5a7dd4b4f7f9e94e36534b3251eda3a": {
+   "file": "f55190c44b53514afe0592ab000d9c2cc5a7dd4b4f7f9e94e36534b3251eda3a.glb",
+   "bytes": 4989048,
+   "sha256": "0c41d09515dae0c84251cef2ae643052a09200d5a41cfb7547c6722ccee055cc",
+   "sourceBytes": 10835244,
+   "source": "bestiary/sealed_sapper"
+  },
+  "3328440ba75fce2f9ef5c7b5c13bb12c7e13e9c3e8d6660e2a6de344e789d464": {
+   "file": "3328440ba75fce2f9ef5c7b5c13bb12c7e13e9c3e8d6660e2a6de344e789d464.glb",
+   "bytes": 4897864,
+   "sha256": "751cdb3970891d891c263ad317659fcee0c9413218ba568324c6925dcb809734",
+   "sourceBytes": 8230636,
+   "source": "bestiary/bannerless_scout"
+  },
+  "ba3c4207f9282dde6353098a928b7b4ac537a92de3b67a9573b704ee3abc41f7": {
+   "file": "ba3c4207f9282dde6353098a928b7b4ac537a92de3b67a9573b704ee3abc41f7.glb",
+   "bytes": 4109532,
+   "sha256": "621a9f48f3ee7d7d78442c65b76ea8b4cc06f7a7f8e11a5c43b06d0102ee7a62",
+   "sourceBytes": 8906496,
+   "source": "bestiary/marshal_vesk_unreported"
+  },
+  "fbe1ae72c333323988d6e0577d79ff8f2fb87e6a46b14004581a001e1222c7a9": {
+   "file": "fbe1ae72c333323988d6e0577d79ff8f2fb87e6a46b14004581a001e1222c7a9.glb",
+   "bytes": 4333704,
+   "sha256": "22c6acba5367f4777881e3ca3cc92ddf008e30e06e9f812bc8339ee9ba2dc934",
+   "sourceBytes": 7786260,
+   "source": "bestiary/captain_ninth_blank"
+  },
+  "9078ca8a635559e078e9ec56fa6f74c34aa99166b9f8d5391addc1146a0886aa": {
+   "file": "9078ca8a635559e078e9ec56fa6f74c34aa99166b9f8d5391addc1146a0886aa.glb",
+   "bytes": 8107912,
+   "sha256": "17c504714ce49dafbd78d1c13ccfaf8c92d3dd0b78b1ad9702c49122d927f509",
+   "sourceBytes": 12695208,
+   "source": "bestiary/razorwing_moth"
+  },
+  "e6ab438ff299baa6534adbceb17a5e3c163f8adb1843d935de20bf59e885006e": {
+   "file": "e6ab438ff299baa6534adbceb17a5e3c163f8adb1843d935de20bf59e885006e.glb",
+   "bytes": 6763452,
+   "sha256": "778236c59d4662939204d72100a0bb453891a8c460b49991c736726777396f13",
+   "sourceBytes": 12716436,
+   "source": "bestiary/ash_husk"
+  },
+  "ff5a7f948ae79ae947a31fdf3d00b85f84de2dfef4af18ada64a1b852694ed17": {
+   "file": "ff5a7f948ae79ae947a31fdf3d00b85f84de2dfef4af18ada64a1b852694ed17.glb",
+   "bytes": 7446828,
+   "sha256": "f65f5aceb87d1508c3c6f16cbbbb8df8f724ccc1701f30929420c1122a44c121",
+   "sourceBytes": 11510812,
+   "source": "bestiary/armistice_giant"
+  },
+  "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5": {
+   "file": "8938f152aaaba49b37d34cd1a0557cccf1584610061e59997117153f4bc247c5.glb",
+   "bytes": 6601380,
+   "sha256": "dbdb8433be5ad842fa302be3f73db98275b8a8233359e08b204cd09707f6a486",
+   "sourceBytes": 12793284,
+   "source": "bestiary/the_unentered"
+  },
+  "af827388e69a3f18882435dc9632e926d3bc6c4246df20e305289356e07a5621": {
+   "file": "af827388e69a3f18882435dc9632e926d3bc6c4246df20e305289356e07a5621.glb",
+   "bytes": 4543232,
+   "sha256": "e07fe593ea13e3004c2215d34a4cc33649c9f3d61b3df2d82025090ce76d4114",
+   "sourceBytes": 8461900,
+   "source": "cast/teth_varo"
+  },
+  "0ef2409772edd115bc269d77d4db8c49045d38a9d43aef1a9e78b5824d3cb611": {
+   "file": "0ef2409772edd115bc269d77d4db8c49045d38a9d43aef1a9e78b5824d3cb611.glb",
+   "bytes": 4519768,
+   "sha256": "a7d30094add404afb6e0db639359c1946e88fdf379ec6e24fbc40038d79e9234",
+   "sourceBytes": 8330660,
+   "source": "cast/deacon_halix_bell_of_noon"
+  },
+  "5b3ee35f73eb69111cf9f413f6d9a2f0c3fa983ba385b2d3e194656e83e38478": {
+   "file": "5b3ee35f73eb69111cf9f413f6d9a2f0c3fa983ba385b2d3e194656e83e38478.glb",
+   "bytes": 7251436,
+   "sha256": "0136ca4e03f2d18b40aa1eae0817d70f3728af392f18e0cc00197c0d506d269c",
+   "sourceBytes": 16893188,
+   "source": "cast/canoness_vael_kindly_knife"
+  },
+  "4650095dce85777505dcb6844c74dbdf04ebb899746cd04aaa541c6673e22e39": {
+   "file": "4650095dce85777505dcb6844c74dbdf04ebb899746cd04aaa541c6673e22e39.glb",
+   "bytes": 6368736,
+   "sha256": "c5c7b1d87844e9d6cef3273c1cd1e846ba18cd4114a5af138f774216f6230979",
+   "sourceBytes": 11816400,
+   "source": "cast/mother_nacre_open_rib"
+  },
+  "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9": {
+   "file": "3a5d02f9a0387491ff58dcff4a97b29852876d4540eb06e0c82a9cd4ae6064b9.glb",
+   "bytes": 1823864,
+   "sha256": "0c4080504bdb27ba53a41f56910f4d41011c3eda1d6882f35a438c7a72482c94",
+   "sourceBytes": 2597744,
+   "source": "bestiary/orderless_pikeman"
+  },
+  "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e": {
+   "file": "a1b5764f1b8217b77c9eb26fb76f159404efb1219f26642afb58ce5d1701015e.glb",
+   "bytes": 6771524,
+   "sha256": "99410ba8d8cbb966c7ac78b6bbe7be800f1d2c34bdddbac6f0dc28477e5d674c",
+   "sourceBytes": 12767572,
+   "source": "bestiary/cathedral_stag"
+  },
+  "0e2ff059274b90ed7e4025148b8d89dfa81ff1f70a6116fc285ef6714666a95d": {
+   "file": "0e2ff059274b90ed7e4025148b8d89dfa81ff1f70a6116fc285ef6714666a95d.glb",
+   "bytes": 5027048,
+   "sha256": "a2157821995215eb9525da3d9b1776f982778964cccf87f613fb004ac1dd267e",
+   "sourceBytes": 8975548,
+   "source": "bestiary/aisle_floater"
   }
  },
  "skipped": {},
