@@ -8,7 +8,8 @@ import {extname,join,resolve} from 'node:path';
 import {createRequire} from 'node:module';
 
 const [out='lab-shots',regionList='coast',tierList='ultra,low',pitch='40']=process.argv.slice(2);
-const root=resolve(new URL('../../site',import.meta.url).pathname);
+// SITE_ROOT points the lab at another tree, such as a WEB checkout, to verify a publish.
+const root=resolve(process.env.SITE_ROOT??new URL('../../site',import.meta.url).pathname);
 const three=resolve(process.env.THREE_DIR??'node_modules/three');
 const puppeteer=(await import(process.env.PUPPETEER??'puppeteer-core')).default;
 const types={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json','.glb':'model/gltf-binary','.webp':'image/webp','.png':'image/png'};

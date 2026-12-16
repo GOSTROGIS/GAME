@@ -17,7 +17,14 @@ for(const r of regions)regionSelect.append(new Option(r,r));
 regionSelect.value=params.get('region')??'coast';
 tierSelect.value=params.get('tier')??'auto';
 
-const renderer=new T.WebGLRenderer({antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:shot});
+let renderer;
+try{renderer=new T.WebGLRenderer({antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:shot});}
+catch(error){
+  // Say so plainly instead of leaving a black page, as the Yard does.
+  const note=document.createElement('p');note.id='nogl';
+  note.textContent='The atmosphere lab needs WebGL 2, which this browser did not provide. Try a current desktop browser with hardware acceleration on.';
+  document.getElementById('stage').append(note);throw error;
+}
 document.getElementById('stage').append(renderer.domElement);
 const world=createAtmosphere(renderer);
 const follow=createFollowCamera(params.has('pitch')?{tiltDegrees:Number(params.get('pitch'))}:{});
