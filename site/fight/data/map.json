@@ -53,8 +53,18 @@
    "routes": [
     "reed-tithe"
    ],
-   "mouth": "Dunmire Ferry",
-   "band": "I-II"
+   "mouths": [
+    {
+     "name": "Dunmire",
+     "mouth": "Dunmire Ferry",
+     "band": "I-II"
+    },
+    {
+     "name": "Innermost Village",
+     "mouth": "Innermost Village",
+     "band": "III"
+    }
+   ]
   },
   {
    "id": "Ember Gate",
@@ -123,8 +133,13 @@
     "silent-index",
     "wax-chart"
    ],
-   "mouth": "Hollow Abbey",
-   "band": "II-III"
+   "mouths": [
+    {
+     "name": "Hollow Abbey",
+     "mouth": "Hollow Abbey",
+     "band": "II-III"
+    }
+   ]
   },
   {
    "id": "Mirror-Salt Waste",
@@ -136,8 +151,13 @@
     "Mirror-Salt Theatre"
    ],
    "routes": [],
-   "mouth": "Mirror-Salt Court",
-   "band": "IV"
+   "mouths": [
+    {
+     "name": "Mirror-Salt Waste",
+     "mouth": "Mirror-Salt Court",
+     "band": "III-IV"
+    }
+   ]
   },
   {
    "id": "Pale Measure",
@@ -202,8 +222,13 @@
    "routes": [
     "second-fever"
    ],
-   "mouth": "Smothered Kiln",
-   "band": "IV"
+   "mouths": [
+    {
+     "name": "Smothered Kiln",
+     "mouth": "Smothered Kiln",
+     "band": "IV"
+    }
+   ]
   },
   {
    "id": "The Graven Road",
@@ -226,9 +251,7 @@
    ],
    "routes": [
     "third-knot"
-   ],
-   "mouth": "Innermost Village",
-   "band": "III"
+   ]
   },
   {
    "id": "Veil Coast Frontier",
@@ -297,10 +320,6 @@
   [
    "Dunmire",
    "Gloamharbor"
-  ],
-  [
-   "Dunmire",
-   "Veil Coast"
   ],
   [
    "Dunmire",

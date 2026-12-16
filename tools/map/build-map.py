@@ -114,20 +114,27 @@ for rt in world['routes']:
     if a['canonRegion'] != b['canonRegion']:
         edges.add(tuple(sorted((a['canonRegion'], b['canonRegion']))))
 
-# The five dungeon mouths name their approach in prose, such as "valley road
-# south from Sluice Chapel". The place after "from" is a region or a
-# settlement, and its region joins the mouth's region on the map.
+# The five dungeon mouths sit at a settlement and name their approach in
+# prose, such as "valley road south from Sluice Chapel". A place resolves to a
+# settlement (with or without a leading "The") or to a region. A mouth belongs
+# to the region its settlement is in, and its approach joins that region to the
+# region of the place after "from" when the two differ.
 by_name = {s['inWorldName']: s['canonRegion'] for s in world['settlements']}
 by_name.update({r: r for r in regions})
+
+def region_of(place, what):
+    for name in (place, 'The ' + place):
+        if name in by_name:
+            return by_name[name]
+    raise SystemExit('Unknown place in data/dungeons.json (%s): %s' % (what, place))
+
+mouths_at = defaultdict(list)
 for m in mouths:
-    if m['name'] not in by_name:
-        raise SystemExit('Dungeon mouth in no region: ' + m['name'])
-    origin = m['route'].rsplit(' from ', 1)[-1].strip()
-    if origin not in by_name:
-        raise SystemExit('Dungeon route from an unknown place: ' + m['route'])
-    a, b = by_name[origin], by_name[m['name']]
-    if a != b:
-        edges.add(tuple(sorted((a, b))))
+    home = region_of(m['mouth'], 'mouth of ' + m['name'])
+    mouths_at[home].append({'name': m['name'], 'mouth': m['mouth'], 'band': m['tier']})
+    origin = region_of(m['route'].rsplit(' from ', 1)[-1].strip(), 'approach to ' + m['name'])
+    if origin != home:
+        edges.add(tuple(sorted((origin, home))))
 
 # Every region must be reachable from Hearthmere along the paths.
 seen, todo = {'Hearthmere'}, ['Hearthmere']
@@ -150,9 +157,7 @@ for r in regions:
         'tier': min(s['tier'] for s in ss),
         'settlements': sorted(s['inWorldName'] for s in ss),
         'routes': [rid for rid, home in ROUTES if home == r],
-        **({'mouth': next(m['mouth'] for m in mouths if m['name'] == r),
-            'band': next(m['tier'] for m in mouths if m['name'] == r)}
-           if any(m['name'] == r for m in mouths) else {}),
+        **({'mouths': mouths_at[r]} if mouths_at[r] else {}),
     })
 out = {
     'schema': 1,

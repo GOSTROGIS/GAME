@@ -95,7 +95,7 @@ export function drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette
       ctx.fillStyle=P.lock;ctx.fillRect(p.x-r*.28,p.y-r*.12,r*.56,r*.42);
       ctx.beginPath();ctx.arc(p.x,p.y-r*.12,r*.2,Math.PI,0);ctx.lineWidth=r*.1;ctx.strokeStyle=P.lock;ctx.stroke();
     }
-    if(n.mouth){
+    if(n.mouths){
       ctx.beginPath();ctx.moveTo(p.x,p.y-r*1.65);ctx.lineTo(p.x+r*.38,p.y-r*1.12);ctx.lineTo(p.x-r*.38,p.y-r*1.12);ctx.closePath();
       ctx.fillStyle=P.mouth;ctx.fill();
     }

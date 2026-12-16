@@ -180,6 +180,8 @@ Gear tables are keyed by fighter id so a character's own table replaces the defa
 
 **Node map.** The 22 regions from the field journal are nodes: Hearthmere, Hearthmere Underways, Graven March, The Graven Road, Dunmire, Gloamharbor, Cinderward, Hollow Abbey, Veil Coast Frontier, Salt Waste Frontier, Veil Coast, Salt Waste, Mirror-Salt Waste, Warden Reed, Cairnmarket, Salt Watch, Ember Gate, Sluice Chapel, Pale Measure, Anchor Field, Smothered Kiln and White Meridian. Paths follow the overworld routes in `HOLLOW-MARCH-OVERWORLD/data/dungeons.json` where they exist. Node tiers follow the field journal's threat tiers and the overworld tier bands. Hearthmere is open from the start. Clearing a node opens the paths to its neighbours. Unlock state is saved per fighter.
 
+**Canon settled while building the map (December 2026).** A dungeon mouth belongs to the region of the settlement it opens from. The dungeon under the Innermost Village (Forks) was named Veil Coast, after the rain that veils that coast, which collided with the Veil Coast region in the north, home of the Tide Mothers and the Veil Coast bestiary. It is now named the Innermost Village, like Hollow Abbey and Smothered Kiln are named for their own mouths, and it sits in Dunmire beside the Dunmire Ferry mouth. Mirror-Salt Waste runs at tier III-IV, not IV: every other mouth's band starts at its region's tier, and the story floors set there are tier III and IV.
+
 **Acceptance.** A fresh save opens only Hearthmere. Clearing a node opens exactly its neighbours. The map and hub work with keyboard, touch and controller.
 
 ## 6. AI companions

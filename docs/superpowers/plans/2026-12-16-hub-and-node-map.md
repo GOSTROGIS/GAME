@@ -29,13 +29,13 @@
 - Create: `site/fight/hub/relief.webp` (built)
 
 **Interfaces:**
-- Produces: `map.json` with `{schema:1, size:[W,H], start:'Hearthmere', nodes:[{id, x, y, tier, settlements, routes, mouth?, band?}], paths:[[a,b]]}`. `x` and `y` are fractions of `size`.
+- Produces: `map.json` with `{schema:1, size:[W,H], start:'Hearthmere', nodes:[{id, x, y, tier, settlements, routes, mouths?:[{name, mouth, band}]}], paths:[[a,b]]}`. `x` and `y` are fractions of `size`.
 
 - [x] Node position is the mean of the region's settlements, drawn through a logarithmic fisheye centred on Hearthmere (`K = 0.9`), then relaxed so no two nodes sit closer than 104 px.
-- [x] Paths are settlement routes that cross regions, plus the approach each mouth in `dungeons.json` names after "from". An unknown name stops the build.
+- [x] Paths are settlement routes that cross regions, plus the approach each mouth in `dungeons.json` names after "from" when it leaves the mouth's region. A mouth belongs to the region of its settlement. An unknown name stops the build.
 - [x] The build stops if any region is unreachable from Hearthmere.
 - [x] The relief is the overworld heightmap warped through the same fisheye, hillshaded from the north west in the withered palette.
-- [x] Run: `python3 tools/map/build-map.py ../gostrogis/hollow-march-overworld`. Expected: `map: 22 nodes, 33 paths, relief 1920 x 1280`.
+- [x] Run: `python3 tools/map/build-map.py ../gostrogis/hollow-march-overworld`. Expected: `map: 22 nodes, 32 paths, relief 1920 x 1280`.
 
 ### Task 2: Unlock rules
 

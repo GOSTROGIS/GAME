@@ -47,7 +47,7 @@ const panelOpen=()=>!panel.hidden;
 function describe(id){
   const n=byId.get(id);
   $('title').textContent=n.id;
-  $('subtitle').textContent='Tier '+numerals[n.tier-1]+(cleared.has(id)?' · cleared':'')+(n.mouth?' · dungeon mouth':'');
+  $('subtitle').textContent='Tier '+numerals[n.tier-1]+(cleared.has(id)?' · cleared':'')+(n.mouths?' · '+(n.mouths.length>1?n.mouths.length+' dungeon mouths':'dungeon mouth'):'');
 }
 
 const runSeed=()=>Math.floor(Date.now()%1e6);
@@ -57,7 +57,7 @@ function openPanel(){
   $('node-tier').textContent='Tier '+numerals[n.tier-1]+(cleared.has(n.id)?' · cleared':'');
   $('node-name').textContent=n.id;
   $('node-places').textContent=n.settlements.join(' · ');
-  $('node-mouth').textContent=n.mouth?'The '+n.mouth+' mouth runs at '+n.band+'.':'';
+  $('node-mouth').textContent=(n.mouths??[]).map(m=>(m.name===m.mouth?'The '+m.name:'The '+m.name+' dungeon at '+m.mouth)+' runs at tier '+m.band+'.').join(' ');
   const actions=$('node-actions');actions.replaceChildren();
   const add=(label,fn,primary)=>{
     const b=document.createElement('button');b.type='button';b.textContent=label;
