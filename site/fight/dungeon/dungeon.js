@@ -1,6 +1,7 @@
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as cloneRig } from 'three/addons/utils/SkeletonUtils.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { createAtmosphere } from '../world/atmosphere.mjs';
 import { createFollowCamera } from '../world/camera.mjs';
 import { createGovernor } from '../world/quality.mjs';
@@ -60,27 +61,47 @@ const applyWorld=()=>world.apply(presetFor(floor.region),governor.tier,follow.ca
 // Catalog rigs are large and slow to fetch, so their bytes are kept in the
 // browser's Cache Storage after the first visit. The SHA-256 check runs on
 // cached bytes too, so a stale or damaged copy is fetched again.
-const loader=new GLTFLoader(),rigs=new Map(),rigCache='hollow-march-rigs-v1';
+const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder),rigs=new Map(),rigCache='hollow-march-rigs-v1';
 const sha=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
-async function catalogBytes(spec){
+// Lossless compressed copies, about half the size, built by
+// tools/gallery/web-rigs.mjs and listed by the hash of the rig they copy.
+// Without a manifest, or for a rig it does not list, the page loads the
+// source as before. A copy is used only if its own hash checks out.
+const copies=fetch('../rigs/manifest.json').then(r=>r.ok?r.json():{rigs:{}}).catch(()=>({rigs:{}}));
+async function cached(url,expect){
   const store=await globalThis.caches?.open(rigCache).catch(()=>null);
-  const hit=await store?.match(spec.url);
+  const hit=await store?.match(url);
   if(hit){
     const bytes=await hit.arrayBuffer();
-    if(await sha(bytes)===spec.sha256)return bytes;
-    await store.delete(spec.url);
+    if(await sha(bytes)===expect)return bytes;
+    await store.delete(url);
   }
-  const response=await fetch(spec.url);
+  const response=await fetch(url);
   if(!response.ok)throw Error('Model download failed ('+response.status+')');
   const bytes=await response.arrayBuffer();
-  if(await sha(bytes)!==spec.sha256)throw Error('Wrong revision for '+spec.name);
-  await store?.put(spec.url,new Response(bytes.slice(0),{headers:{'content-type':'model/gltf-binary'}})).catch(()=>{});
+  if(await sha(bytes)!==expect)throw Error('Wrong revision of '+url);
+  await store?.put(url,new Response(bytes.slice(0),{headers:{'content-type':'model/gltf-binary'}})).catch(()=>{});
   return bytes;
+}
+async function copyOf(sourceSha){
+  const entry=sourceSha&&(await copies).rigs?.[sourceSha];
+  if(!entry)return null;
+  try{return await cached(new URL('../rigs/'+entry.file,location.href).href,entry.sha256);}
+  catch(error){console.warn('Compressed rig unusable, loading the source: '+error.message);return null;}
+}
+async function rigBytes(id){
+  const spec=fighters[id];
+  if(spec?.key)return await copyOf(spec.sha256)??await cached(spec.url,spec.sha256);
+  const local=(await copies).local?.[id];
+  const copy=await copyOf(local);
+  if(copy)return copy;
+  const response=await fetch('../assets/'+id+'.glb');
+  if(!response.ok)throw Error('Model download failed ('+response.status+')');
+  return response.arrayBuffer();
 }
 function rig(id){
   if(rigs.has(id))return rigs.get(id);
-  const spec=fighters[id];
-  const job=spec?.key?catalogBytes(spec).then(bytes=>loader.parseAsync(bytes,'')):loader.loadAsync('../assets/'+id+'.glb');
+  const job=rigBytes(id).then(bytes=>loader.parseAsync(bytes,''));
   // A failed rig is forgotten so a later room can try it again.
   job.catch(()=>rigs.delete(id));
   rigs.set(id,job);

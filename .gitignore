@@ -15,3 +15,6 @@ tools/worldgen/.tmp/
 tools/worldgen/__pycache__/
 
 tools/gallery/march-sculpt/__pycache__/
+
+# Compressed rig copies are built at publish time (tools/gallery/web-rigs.mjs).
+site/fight/rigs/

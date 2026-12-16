@@ -48,16 +48,19 @@ const browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH??'/
 const page=await browser.newPage();
 await page.setViewport({width:1280,height:720,deviceScaleFactor:1});
 await page.setRequestInterception(true);
-const errors=[];
+const errors=[],fetched=[];
 page.on('request',async r=>{
   const u=r.url(),cdn='https://cdn.jsdelivr.net/npm/three@0.160.0/';
+  fetched.push(u);
   try{
     if(u.startsWith(cdn))return r.respond({status:200,contentType:'text/javascript',headers:{'access-control-allow-origin':'*'},body:await readFile(join(three,u.slice(cdn.length)))});
     if(u.startsWith('https://media.githubusercontent.com/'))return r.respond({status:200,contentType:'model/gltf-binary',headers:{'access-control-allow-origin':'*'},body:await media(u)});
     r.continue();
   }catch(e){errors.push('request '+u+': '+e.message);r.respond({status:404});}
 });
-page.on('response',r=>{if(r.status()>=400)console.error('HTTP',r.status(),r.url());});
+// A tree without built rig copies has no manifest: the page falls back, so that 404 is expected.
+let missingManifest=0;
+page.on('response',r=>{if(r.status()===404&&r.url().endsWith('/fight/rigs/manifest.json'))missingManifest++;else if(r.status()>=400)console.error('HTTP',r.status(),r.url());});
 page.on('pageerror',e=>{errors.push('page: '+e.message);console.error('page:',e.message);});
 page.on('console',m=>{if(m.type()==='error')errors.push('console: '+m.text());if(process.env.VERBOSE)console.error('console:',m.type(),m.text());});
 
@@ -104,7 +107,14 @@ if(mode==='diag'){
   const memAfter=await memory();
   assert(memAfter.geometries<=memBefore.geometries,`geometries grew from ${memBefore.geometries} to ${memAfter.geometries} over 20 rooms`);
   assert(memAfter.textures<=memBefore.textures,`textures grew from ${memBefore.textures} to ${memAfter.textures} over 20 rooms`);
-  assert.deepEqual(errors,[]);
+  // With compressed copies published, the Warden comes from its copy.
+  const copies=await readFile(join(root,'fight/rigs/manifest.json'),'utf8').then(JSON.parse).catch(()=>null);
+  const usedCopy=fetched.some(u=>/\/fight\/rigs\/[0-9a-f]{64}\.glb$/.test(u));
+  const usedSource=fetched.some(u=>u.endsWith('/fight/assets/bell-warden.glb'));
+  if(copies?.local?.['bell-warden'])assert(usedCopy&&!usedSource,'the Warden did not load from its compressed copy');
+  else assert(usedSource,'the Warden did not load from its source');
+  assert.deepEqual(errors.filter(e=>!(missingManifest&&/404/.test(e))),[]);
+  console.log(`Warden loaded from its ${usedCopy?'compressed copy':'source'}.`);
   console.log(`Dungeon page: start room, fight, clear, minimap and 20 room changes passed (geometries ${memBefore.geometries} to ${memAfter.geometries}, textures ${memBefore.textures} to ${memAfter.textures}).`);
 }else{
   await mkdir(out,{recursive:true});
