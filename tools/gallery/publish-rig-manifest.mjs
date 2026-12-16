@@ -23,7 +23,8 @@ const page=JSON.parse(await readFile(pagePath,'utf8').catch(()=>'{"rigs":{}}'));
 page.rigs??={};
 for(const [key,entry] of Object.entries(page.rigs))if(entry.url)delete page.rigs[key];
 const base='https://media.githubusercontent.com/media/GOSTROGIS/HOLLOW-MARCH/'+commit+'/web-rigs/';
-for(const [key,entry] of Object.entries(catalog.rigs))page.rigs[key]={...entry,url:base+entry.file};
+// Only what the page reads, since every visit fetches this list.
+for(const [key,{file,sha256}] of Object.entries(catalog.rigs))page.rigs[key]={file,sha256,url:base+file};
 page.note='Lossless meshopt copies of rigs, keyed by the SHA-256 of the source rig. "local" maps a page rig name to its source hash. Catalog copies carry a url into LFS. Built by tools/gallery/web-rigs.mjs and catalog-rigs.mjs, published by publish-rig-manifest.mjs.';
-await writeFile(pagePath,JSON.stringify(page,null,1)+'\n');
+await writeFile(pagePath,JSON.stringify(page)+'\n');
 console.log(Object.keys(catalog.rigs).length,'catalog copies pinned to',commit.slice(0,7));
