@@ -9,7 +9,14 @@ import {fittings} from './gear.mjs';
 // save that fails any check is set aside under its own key, never trusted
 // and never silently overwritten.
 export const saveKey='hollow-march:dungeon:v1';
-export const emptySave=()=>({version:1,stash:[],pack:[],belt:{},keyItems:[],owned:[],kits:[]});
+export const emptySave=()=>({version:1,stash:[],pack:[],belt:{},keyItems:[],owned:[],kits:[],map:{}});
+
+// Map progress for one fighter, made on first use. Saves from before the map
+// existed have no map, which means nothing cleared yet.
+export function progressFor(save,fighterId){
+  save.map??={};
+  return save.map[fighterId]??={cleared:[],routes:[]};
+}
 // A fighter's first trip into a dungeon comes with a starting kit, once.
 export const startingKit=Object.freeze(['tincture','tincture','tincture','tool:lantern:1']);
 
@@ -38,6 +45,11 @@ export function checkSave(save){
   if(!unique(save.owned)||save.owned.some(id=>!['gear','armour'].includes(item(id)?.kind)))return 'the owned list is malformed';
   // Saves from before kits existed have no list, which means no kit given yet.
   if(save.kits!==undefined&&(!unique(save.kits)||save.kits.some(id=>!fittings.has(id))))return 'the kit list is malformed';
+  if(save.map!==undefined){
+    if(!save.map||typeof save.map!=='object'||Array.isArray(save.map))return 'the map is not an object';
+    for(const [id,p] of Object.entries(save.map))
+      if(!fittings.has(id)||!p||!unique(p.cleared)||!unique(p.routes)||[...p.cleared,...p.routes].some(x=>typeof x!=='string'))return 'the map progress for '+id+' is malformed';
+  }
   return null;
 }
 

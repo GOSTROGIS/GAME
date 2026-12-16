@@ -1,0 +1,398 @@
+{
+ "schema": 1,
+ "note": "Built by tools/map/build-map.py from HOLLOW-MARCH-OVERWORLD data/world.json. Do not edit by hand. Nodes sit at the mean of their settlements under a fisheye centred on Hearthmere. Paths are routes that cross regions and the dungeon mouth approaches.",
+ "size": [
+  1920,
+  1280
+ ],
+ "start": "Hearthmere",
+ "nodes": [
+  {
+   "id": "Anchor Field",
+   "x": 0.5646,
+   "y": 0.6841,
+   "tier": 3,
+   "settlements": [
+    "Anchor Field"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Cairnmarket",
+   "x": 0.3676,
+   "y": 0.0841,
+   "tier": 2,
+   "settlements": [
+    "Cairnmarket"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Cinderward",
+   "x": 0.7291,
+   "y": 0.5288,
+   "tier": 3,
+   "settlements": [
+    "Cinderward — Kiln Rows",
+    "Cinderward — Rivet Hospice"
+   ],
+   "routes": [
+    "borrowed-pulse",
+    "missing-rest"
+   ]
+  },
+  {
+   "id": "Dunmire",
+   "x": 0.5117,
+   "y": 0.6661,
+   "tier": 1,
+   "settlements": [
+    "Dunmire Ferry",
+    "The Innermost Village"
+   ],
+   "routes": [
+    "reed-tithe"
+   ],
+   "mouth": "Dunmire Ferry",
+   "band": "I-II"
+  },
+  {
+   "id": "Ember Gate",
+   "x": 0.527,
+   "y": 0.5305,
+   "tier": 3,
+   "settlements": [
+    "Ember Gate"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Gloamharbor",
+   "x": 0.5428,
+   "y": 0.7584,
+   "tier": 2,
+   "settlements": [
+    "Gloamharbor"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Graven March",
+   "x": 0.6436,
+   "y": 0.7868,
+   "tier": 2,
+   "settlements": [
+    "Far Mile Depot",
+    "The Unclaimed Fields"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Hearthmere",
+   "x": 0.5671,
+   "y": 0.4346,
+   "tier": 1,
+   "settlements": [
+    "Hearthmere — Glove-Table Hall",
+    "Hearthmere — Roll Quarter",
+    "Hearthmere — Seven Towers"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Hearthmere Underways",
+   "x": 0.5946,
+   "y": 0.5046,
+   "tier": 1,
+   "settlements": [
+    "Rootshade",
+    "Washhouse Row"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Hollow Abbey",
+   "x": 0.6189,
+   "y": 0.7145,
+   "tier": 2,
+   "settlements": [
+    "Hollow Abbey",
+    "Last Bed Hospice (procession)"
+   ],
+   "routes": [
+    "silent-index",
+    "wax-chart"
+   ],
+   "mouth": "Hollow Abbey",
+   "band": "II-III"
+  },
+  {
+   "id": "Mirror-Salt Waste",
+   "x": 0.7061,
+   "y": 0.8572,
+   "tier": 3,
+   "settlements": [
+    "Mirror-Salt Court",
+    "Mirror-Salt Theatre"
+   ],
+   "routes": [],
+   "mouth": "Mirror-Salt Court",
+   "band": "IV"
+  },
+  {
+   "id": "Pale Measure",
+   "x": 0.7636,
+   "y": 0.8158,
+   "tier": 4,
+   "settlements": [
+    "Pale Measure — Cathedral Terraces",
+    "Pale Measure — Weigh House"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Salt Waste",
+   "x": 0.6052,
+   "y": 0.8449,
+   "tier": 2,
+   "settlements": [
+    "Blind Serai (caravan route)"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Salt Waste Frontier",
+   "x": 0.6709,
+   "y": 0.957,
+   "tier": 2,
+   "settlements": [
+    "White Wells"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Salt Watch",
+   "x": 0.7151,
+   "y": 0.7771,
+   "tier": 3,
+   "settlements": [
+    "Salt Watch Gate"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Sluice Chapel",
+   "x": 0.6099,
+   "y": 0.6344,
+   "tier": 2,
+   "settlements": [
+    "Sluice Chapel"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Smothered Kiln",
+   "x": 0.4247,
+   "y": 0.2082,
+   "tier": 4,
+   "settlements": [
+    "Smothered Kiln — The Pit",
+    "Smothered Kiln — Vigil Dormitory"
+   ],
+   "routes": [
+    "second-fever"
+   ],
+   "mouth": "Smothered Kiln",
+   "band": "IV"
+  },
+  {
+   "id": "The Graven Road",
+   "x": 0.6411,
+   "y": 0.3954,
+   "tier": 2,
+   "settlements": [
+    "Court Common (circuit)",
+    "Ninth Mile Inn"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Veil Coast",
+   "x": 0.2571,
+   "y": 0.2373,
+   "tier": 3,
+   "settlements": [
+    "Ebb Strand"
+   ],
+   "routes": [
+    "third-knot"
+   ],
+   "mouth": "Innermost Village",
+   "band": "III"
+  },
+  {
+   "id": "Veil Coast Frontier",
+   "x": 0.3795,
+   "y": 0.1634,
+   "tier": 3,
+   "settlements": [
+    "Rime Lantern Coast"
+   ],
+   "routes": []
+  },
+  {
+   "id": "Warden Reed",
+   "x": 0.571,
+   "y": 0.5778,
+   "tier": 1,
+   "settlements": [
+    "Rushlight Fen"
+   ],
+   "routes": []
+  },
+  {
+   "id": "White Meridian",
+   "x": 0.6541,
+   "y": 0.8798,
+   "tier": 4,
+   "settlements": [
+    "White Meridian"
+   ],
+   "routes": []
+  }
+ ],
+ "paths": [
+  [
+   "Anchor Field",
+   "Sluice Chapel"
+  ],
+  [
+   "Anchor Field",
+   "Veil Coast"
+  ],
+  [
+   "Cairnmarket",
+   "Graven March"
+  ],
+  [
+   "Cairnmarket",
+   "Smothered Kiln"
+  ],
+  [
+   "Cairnmarket",
+   "The Graven Road"
+  ],
+  [
+   "Cinderward",
+   "Ember Gate"
+  ],
+  [
+   "Cinderward",
+   "Graven March"
+  ],
+  [
+   "Cinderward",
+   "Mirror-Salt Waste"
+  ],
+  [
+   "Dunmire",
+   "Gloamharbor"
+  ],
+  [
+   "Dunmire",
+   "Veil Coast"
+  ],
+  [
+   "Dunmire",
+   "Warden Reed"
+  ],
+  [
+   "Ember Gate",
+   "Hearthmere"
+  ],
+  [
+   "Gloamharbor",
+   "Hollow Abbey"
+  ],
+  [
+   "Gloamharbor",
+   "Sluice Chapel"
+  ],
+  [
+   "Graven March",
+   "The Graven Road"
+  ],
+  [
+   "Graven March",
+   "White Meridian"
+  ],
+  [
+   "Hearthmere",
+   "Hearthmere Underways"
+  ],
+  [
+   "Hearthmere",
+   "Hollow Abbey"
+  ],
+  [
+   "Hearthmere",
+   "Pale Measure"
+  ],
+  [
+   "Hearthmere",
+   "Smothered Kiln"
+  ],
+  [
+   "Hearthmere Underways",
+   "Warden Reed"
+  ],
+  [
+   "Hollow Abbey",
+   "Sluice Chapel"
+  ],
+  [
+   "Hollow Abbey",
+   "Smothered Kiln"
+  ],
+  [
+   "Hollow Abbey",
+   "The Graven Road"
+  ],
+  [
+   "Mirror-Salt Waste",
+   "Pale Measure"
+  ],
+  [
+   "Mirror-Salt Waste",
+   "Salt Waste"
+  ],
+  [
+   "Mirror-Salt Waste",
+   "Salt Watch"
+  ],
+  [
+   "Pale Measure",
+   "Salt Watch"
+  ],
+  [
+   "Pale Measure",
+   "White Meridian"
+  ],
+  [
+   "Salt Waste",
+   "Salt Waste Frontier"
+  ],
+  [
+   "Salt Waste Frontier",
+   "White Meridian"
+  ],
+  [
+   "Smothered Kiln",
+   "Veil Coast Frontier"
+  ],
+  [
+   "Veil Coast",
+   "Veil Coast Frontier"
+  ]
+ ]
+}
