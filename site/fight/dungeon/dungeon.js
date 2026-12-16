@@ -104,12 +104,21 @@ function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
   clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('on'),2600);
 }
+// Fetch the rigs of the rooms next door while this one is played, so the
+// next door opens on a fight instead of a wait. One at a time.
+async function prefetch(){
+  for(const d of doors(run)){
+    if(run.cleared.includes(d.to))continue;
+    for(const f of floor.rooms[d.to].foes??[])try{await rig(f.fighterId);}catch{}
+  }
+}
+
 function hud(){
   $('keys').replaceChildren(...run.keys.map(k=>{const s=document.createElement('span');s.textContent=k;s.dataset.colour=k.split(' ')[0];return s;}));
   const me=fight?.actors.find(a=>a.side==='party');
   $('health').style.width=(me?Math.max(0,me.hp/me.stats.hp):run.vitals[0].hp)*100+'%';
   const here=floor.rooms[run.room];
-  $('room').textContent=run.phase==='complete'?'Floor cleared':here.kind==='boss'?'The guardian':here.rest&&!fight?'Rest point · press E':fight?'Hostiles':'Clear';
+  $('room').textContent=loading?'The room stirs':run.phase==='complete'?'Floor cleared':here.kind==='boss'?'The guardian':here.rest&&!fight?'Rest point · press E':fight?'Hostiles':'Clear';
   drawMinimap($('map'),run,seen);
 }
 
@@ -132,22 +141,26 @@ async function enterRoom(fromRoom){
   views=new Map();fight=null;
   const awake=run.phase==='fighting';
   const job=(async()=>{
-    const list=[{id:'warden',fighterId:'bell-warden'}];
+    // The Warden stands in the room at once. Foes join as their rigs arrive,
+    // and the fight waits for them.
+    const warden=await view('bell-warden');
+    views.set('warden',warden);actorsRoot.add(warden.root);
     if(awake){
       fight=createParty({party:[{id:'warden',fighterId:'bell-warden',control:'player'}],
         foes:here.foes.map((f,i)=>({id:'foe'+i,fighterId:f.fighterId,tier:f.tier})),size:here.size});
       const me=fight.actors[0];me.x=explorer.x;me.z=explorer.z;me.angle=explorer.angle;
-      list.push(...fight.actors.filter(a=>a.side==='foes'));
+      const foes=fight.actors.filter(a=>a.side==='foes');
+      const built=await Promise.all(foes.map(a=>view(a.fighterId)));
+      foes.forEach((a,i)=>{views.set(a.id,built[i]);actorsRoot.add(built[i].root);});
+      fight.phase='playing';
     }
-    const built=await Promise.all(list.map(a=>view(a.fighterId)));
-    list.forEach((a,i)=>{views.set(a.id,built[i]);actorsRoot.add(built[i].root);});
-    if(fight)fight.phase='playing';
+    prefetch();
   })();
   loading=job;
   follow.reveal();
   hud();
   await job;
-  if(loading===job)loading=null;
+  if(loading===job){loading=null;hud();}
 }
 
 const keys=new Set();
