@@ -13,6 +13,8 @@
   <link rel="stylesheet" href="../platform/touch.css">
   <link rel="stylesheet" href="../../site.css">
   <link rel="stylesheet" href="../dungeon/dungeon.css">
+  <link rel="stylesheet" href="../gear.css">
+  <link rel="stylesheet" href="../growth.css">
   <link rel="stylesheet" href="courtyard.css">
   <script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","three/addons/":"../vendor/three/examples/jsm/"}}</script>
 </head>
@@ -24,6 +26,8 @@
   <div id="toast" role="status"></div>
   <div id="help"><kbd data-action="move">WASD</kbd> walk · <kbd data-action="interact">E</kbd> use what you stand at · <kbd data-action="back">Esc</kbd> title</div>
   <dialog id="provisions" aria-label="Pack and stash"></dialog>
+  <!-- The yard's Gear and Stats · Growth panels hang their openers here. The stations open them. -->
+  <div id="wardrobe" hidden></div><button id="growth" type="button" hidden>Stats · Growth</button>
   <script type="module" src="courtyard.js"></script>
 </body>
 </html>

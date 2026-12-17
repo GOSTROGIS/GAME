@@ -15,6 +15,10 @@ import { createStore, move as moveSlot, stashOf, beltOf, grantKit } from '../sav
 import { arch, brazier } from '../dungeon/props.mjs';
 import { openProvisions } from '../dungeon/provisions.mjs';
 import { chest, duelRing, armourStand, lectern, stairDown } from './props.mjs';
+import { createWardrobe } from '../gear-ui.mjs';
+import { createGrowth } from '../growth.mjs';
+import { battleStats } from '../stats.mjs';
+import { ownedSet } from '../save.mjs';
 
 // The Sill Yard courtyard: the hub the game opens into. The character of the
 // save being played walks one room in the region's own weather and light, and
@@ -70,11 +74,30 @@ dressing.add(arch(gatePoint,null,true));
 const walkSpeed=3.4;
 const explorer={x:courtyard.start.x,z:courtyard.start.z,angle:Math.PI,clip:'Idle',version:0,stats:{yaw:fighters[wearer].yaw??0}};
 let me=null,paused=false;
-rigs.viewOrStandIn(wearer).then(v=>{me=v;actorsRoot.add(v.root);api.ready=true;}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
+rigs.viewOrStandIn(wearer).then(async v=>{me=v;actorsRoot.add(v.root);await dressUp(v);api.ready=true;}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
 
 const store=createStore(storage);
 const save=store.load();
 if(grantKit(save,wearer))store.write(save);
+
+// The Gear and Stats · Growth panels are the yard's own, opened here for the
+// character in the courtyard. The gear is fitted onto the walking model, so
+// what is equipped shows at once. Panels pause walking while open.
+const growth=createGrowth({onChange:restat});
+growth.select(wearer);
+const wardrobe=createWardrobe({onChange:restat,getGrowth:()=>growth.growth,getCustom:()=>growth.custom,
+  getOwned:()=>{try{return ownedSet(store.load());}catch{return null;}}});
+function restat(){
+  const stats={...battleStats(wearer,{growth:growth.growth,gear:wardrobe.bonuses(wearer,'player')??{},controlled:true,custom:growth.custom}),name:fighters[wearer].name};
+  growth.update(stats,null);
+}
+async function dressUp(v){
+  const model=v.root.children[0];
+  await wardrobe.attach(model,wearer,fighters[wearer].sha256,undefined,'player');
+  restat();
+}
+const gearOpener=()=>document.querySelector('#wardrobe button');
+for(const id of ['yard-gear','yard-growth'])document.getElementById(id)?.addEventListener('close',()=>{paused=false;});
 
 function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
@@ -97,8 +120,12 @@ const actions={
   dungeon(){go('../dungeon/?'+new URLSearchParams({region:'Hearthmere Underways',tier:'1',seed:String(1+Math.floor(Date.now()/86400000)%97),from:'courtyard'}));},
   gate(){go('../hub/?'+new URLSearchParams({at:'Hearthmere',fighter:wearer}));},
   duel(){go('../?'+back);},
-  gear(){go('../?'+new URLSearchParams({...Object.fromEntries(back),panel:'gear'}));},
-  growth(){go('../?'+new URLSearchParams({...Object.fromEntries(back),panel:'growth'}));},
+  gear(){
+    const opener=gearOpener();
+    if(!opener||opener.disabled){toast(fighters[wearer].name+' has no fitted gear to change.');return;}
+    paused=true;opener.click();
+  },
+  growth(){restat();paused=true;document.getElementById('growth').click();},
 };
 async function go(url){paused=true;await storage.flush();api.navigate(new URL(url,location.href).href);}
 function interact(){
@@ -156,7 +183,12 @@ let debt=0;
 function frame(t,dt){
   const pad=playPad.read();device.update(pad);
   const tap=touch.read();
-  if($('provisions').open){touch.reset();if(pad.pressed.has('dodge'))$('provisions').dispatchEvent(new Event('cancel',{cancelable:true}));}
+  const panel=document.querySelector('dialog[open]');
+  if(panel){
+    touch.reset();
+    // B on a pad leaves a panel the way Escape does.
+    if(pad.pressed.has('dodge')){if(panel.id==='provisions')panel.dispatchEvent(new Event('cancel',{cancelable:true}));else panel.close();}
+  }
   else{
     if(pad.pressed.has('attack')||tap.pressed.has('interact'))interact();
     if(pad.pressed.has('menu'))go('../title/');

@@ -34,7 +34,7 @@ export function pinPieces(templates,fitting,digest){
 
 export async function pieces(fitting,digest){
   const {file}=fitting;
-  const {scene}=await new GLTFLoader().loadAsync('assets/'+file);
+  const {scene}=await new GLTFLoader().loadAsync(new URL('assets/'+file,import.meta.url).href);
   // Vesper's bundled model is verified against the local bytes at build time.
   if(fitting.sockets)return pinPieces(scene.children,fitting,fitting.local&&digest===undefined?fitting.digest:digest);
   if(digest&&scene.children.some(piece=>piece.userData.fit!==digest)) throw Error('Gear needs refitting for this model');

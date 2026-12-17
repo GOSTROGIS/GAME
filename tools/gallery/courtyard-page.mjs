@@ -89,12 +89,23 @@ if(mode==='test'){
   assert.equal(await page.evaluate(()=>document.getElementById('provisions').open),true);
   await page.keyboard.press('Escape');
   assert.equal(await page.evaluate(()=>document.getElementById('provisions').open),false);
+  // The armour stand and the lectern open the yard's Gear and Growth panels
+  // here, for the character in the courtyard, and walking waits meanwhile.
+  await page.evaluate(()=>{courtyard.goto('growth');courtyard.actions.growth();});
+  const growthPanel=await page.evaluate(()=>({open:document.getElementById('yard-growth').open,actor:document.getElementById('growth-actor').textContent,level:document.getElementById('balance').textContent}));
+  assert.equal(growthPanel.open,true);
+  assert.equal(growthPanel.actor,'Bell Warden');
+  assert.match(growthPanel.level,/^Level \d+/);
+  await page.evaluate(()=>document.getElementById('yard-growth').close());
+  await page.evaluate(()=>{courtyard.goto('gear');courtyard.actions.gear();});
+  assert.equal(await page.evaluate(()=>document.getElementById('yard-gear').open),true,'the Warden\'s gear panel did not open');
+  await page.evaluate(()=>document.getElementById('yard-gear').close());
   // The brazier saves.
   await page.evaluate(()=>courtyard.actions.rest());
   // The exits lead to the map, the dungeon and the duel page.
   const exits={};
   await open();await draw();
-  for(const id of ['gate','dungeon','duel','gear']){
+  for(const id of ['gate','dungeon','duel']){
     await page.evaluate(()=>courtyard.paused=false);
     const href=await page.evaluate(id=>new Promise(done=>{courtyard.navigate=done;courtyard.actions[id]();}),id);
     exits[id]=new URL(href).pathname+new URL(href).search;
@@ -102,7 +113,6 @@ if(mode==='test'){
   assert.match(exits.gate,/\/fight\/hub\/\?at=Hearthmere&fighter=bell-warden$/);
   assert.match(exits.dungeon,/\/fight\/dungeon\/\?region=Hearthmere\+Underways&tier=1&seed=\d+&from=courtyard$/);
   assert.match(exits.duel,/\/fight\/\?from=courtyard&player=bell-warden$/);
-  assert.match(exits.gear,/panel=gear/);
   // A phone: the thumb stick walks, and the Use button shows only at a station.
   await open('',phone);await draw();
   const cdp=await page.target().createCDPSession();
@@ -117,7 +127,7 @@ if(mode==='test'){
   await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
   assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
   assert.deepEqual(errors.filter(e=>!(missingManifest&&/404/.test(e))),[]);
-  console.log(`Courtyard: seven stations named, stash opened and closed, rest saved, gate, stair, ring and gear lead out, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
+  console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, gate, stair and ring lead out, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
 }else{
   await mkdir(out,{recursive:true});
   for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash']]){
