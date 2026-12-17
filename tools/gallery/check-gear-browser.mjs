@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import { ownAllGear } from './browser-seed.mjs';
 
 const browser=await chromium.launch({
   executablePath:process.env.CHROME_PATH||undefined,
@@ -14,6 +15,7 @@ try{
     const errors=[];
     page.on('pageerror',error=>errors.push(error.message));
     page.setDefaultTimeout(90000);
+    await ownAllGear(page);
     await page.goto(new URL('fight/',process.argv[2]).href);
     const gear=page.getByRole('button',{name:'Gear',exact:true});
     const dialog=page.locator('#yard-gear');

@@ -27,12 +27,18 @@ try{
       await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:bounds.x+bounds.width/2,y:bounds.y+bounds.height/2}]});
       await page.waitForFunction(()=>document.querySelector('#stage').dataset.warden==='Move');
       await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
-      await page.getByRole('button',{name:/\bStrike\b/}).tap();
     }else{
       await page.keyboard.down('KeyD');await page.waitForFunction(()=>document.querySelector('#stage').dataset.warden==='Move');
-      await page.keyboard.up('KeyD');await page.keyboard.press('Space');
+      await page.keyboard.up('KeyD');
     }
-    await page.waitForFunction(()=>document.querySelector('#stage').dataset.warden==='Attack');
+    // A strike can be lost to a hit that lands first, so keep asking until
+    // the Warden swings, as a player would.
+    const strike=mobile?()=>page.getByRole('button',{name:/\bStrike\b/}).tap():()=>page.keyboard.press('Space');
+    const until=Date.now()+timeout;
+    while(await page.evaluate(()=>document.querySelector('#stage').dataset.warden)!=='Attack'){
+      assert(Date.now()<until,'the Warden never struck');
+      await strike();await page.waitForTimeout(250);
+    }
     if(process.env.GALLERY_SCREENSHOT_DIR)await page.screenshot({path:process.env.GALLERY_SCREENSHOT_DIR+'/sill-yard-'+(mobile?'mobile':'desktop')+'.png'});
     await page.getByRole('button',{name:'Pause',exact:true}).click();
     await page.getByRole('button',{name:'Resume fight'}).waitFor();

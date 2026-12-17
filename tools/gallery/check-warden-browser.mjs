@@ -5,6 +5,8 @@ import {mkdir,writeFile} from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {slots,bonuses} from '../../site/fight/gear.mjs';
 import {battleStats} from '../../site/fight/stats.mjs';
+import {protection} from '../../site/fight/armour.mjs';
+import {ownAllGear} from './browser-seed.mjs';
 
 const [url,images]=process.argv.slice(2);
 if(!url)throw Error('Pass gallery root URL and optionally a screenshot folder.');
@@ -18,6 +20,7 @@ try{
   page.setDefaultTimeout(120000);
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
+  await ownAllGear(page);
   await page.goto(new URL('fight/?player=bell-warden',url).href);
   const gear=page.getByRole('button',{name:'Gear',exact:true});
   const dialog=page.locator('#yard-gear');
@@ -29,15 +32,20 @@ try{
     const prefix=outfits;
     outfits=items.flatMap(({id},i)=>(i%2?[...prefix].reverse():prefix).map(o=>({...o,[key]:id})));
   }
-  let current=outfits[0];
+  // The panel opens on the saved outfit, so the first combination sets every slot.
+  let current={};
   for(const outfit of outfits){
     for(const {key} of slots){
       if(current[key]!==outfit[key])await dialog.locator('[name='+key+']').selectOption(outfit[key]);
     }
     current=outfit;
-    const expected=battleStats('bell-warden',{gear:bonuses(outfit)});
+    // The panel shows the eight stats the armour types change: the four
+    // fight numbers, then stamina, poise and both resists.
+    const gearBonus=protection(outfit,'bell-warden');
+    const expected=battleStats('bell-warden',{gear:gearBonus});
     const actual=await dialog.locator('.gear-stats span').allTextContents();
-    assert.deepEqual(actual,[expected.hp,expected.damage,expected.speed,expected.weight+' / '+expected.loadLimit].map(String));
+    assert.deepEqual(actual,[expected.hp,expected.damage,expected.speed,expected.weight+' / '+expected.loadLimit,
+      expected.stamina,expected.poise,Math.round(gearBonus.physicalResist*100)+'%',Math.round(gearBonus.magicResist*100)+'%'].map(String));
     const screenshot=await dialog.locator('canvas').screenshot();
     const name=Object.values(outfit).join('-');
     if(images)await writeFile(images+'/'+name+'.png',screenshot);

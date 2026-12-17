@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 const url=process.argv[2];
 if(!url)throw Error('Usage: node check-model-browser.mjs MODEL_GALLERY_URL');
-const browser=await chromium.launch({executablePath:process.env.ACTOR_REVIEW_BROWSER||undefined,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const browser=await chromium.launch({executablePath:process.env.ACTOR_REVIEW_BROWSER||process.env.CHROME_PATH||undefined,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
 try{
   const page=await browser.newPage({viewport:{width:390,height:820}});
   await page.goto(url,{waitUntil:'domcontentloaded'});

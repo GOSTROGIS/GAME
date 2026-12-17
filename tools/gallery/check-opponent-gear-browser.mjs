@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import { ownAllGear } from './browser-seed.mjs';
 import { opponents } from '../../site/fight/encounter.mjs';
 
 const browser=await chromium.launch({
@@ -31,6 +32,7 @@ try{
     page.on('pageerror',error=>errors.push(error.message));
     page.on('console',msg=>{if(msg.text().includes('Gear unavailable')||msg.text().includes('preview unavailable'))errors.push(msg.text());});
     page.setDefaultTimeout(120000);
+    await ownAllGear(page);
     await page.goto(new URL('fight/?opponent='+actor,process.argv[2]).href);
     const gear=page.getByRole('button',{name:'Gear',exact:true});
     const dialog=page.locator('#yard-gear');

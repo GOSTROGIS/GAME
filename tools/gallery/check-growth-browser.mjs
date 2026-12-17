@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {ownAllGear} from './browser-seed.mjs';
 
 // Run against a gallery preview. Use a fresh context with a heavy outfit and
 // no earned marks. A win should fund exactly one new rank.
@@ -12,6 +13,7 @@ try {
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
   page.setDefaultTimeout(120000);
+  await ownAllGear(page);
   await page.addInitScript(()=>localStorage.setItem('hollow-march:wardrobe:v1:bell-warden',
     JSON.stringify({head:'vigil',shoulders:'vestry',wrists:'tide'})));
   await page.goto(new URL('fight/',process.argv[2]).href);
@@ -47,6 +49,8 @@ try {
   assert(await page.locator('[data-up=strength]').isDisabled());
   assert(await page.locator('#yard-growth').evaluate(d=>d.scrollWidth<=d.clientWidth+1));
   await page.reload();
+  // Read the sheet once the yard has fitted the outfit, as on first load.
+  await page.getByRole('button',{name:'Enter the yard'}).waitFor();
   await growth.click();
   assert.equal(await hp.textContent(),'122 / 122');
   await page.locator('[data-down=vigor]').click();

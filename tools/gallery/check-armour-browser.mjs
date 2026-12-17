@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import { ownAllGear } from './browser-seed.mjs';
 
 const browser=await chromium.launch({
   executablePath:process.env.CHROME_PATH||undefined,
@@ -13,6 +14,7 @@ try{
   page.on('console',entry=>{
     if(/Shader Error|Gear unavailable|preview unavailable/.test(entry.text()))errors.push(entry.text());
   });
+  await ownAllGear(page);
   await page.goto(new URL('fight/',process.argv[2]).href);
   const open=()=>page.getByRole('button',{name:'Gear',exact:true}).click();
   const sheet=page.locator('#yard-gear');

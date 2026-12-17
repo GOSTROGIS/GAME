@@ -53,6 +53,52 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/gallery
+  # The older browser checks play the yard, its gear, growth, expeditions and
+  # the field journal against the site that was just built. They take longer
+  # than the page tests, so they run beside the deploy instead of holding it,
+  # and a failure shows on the commit.
+  browser-checks:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.19.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: /tmp/pages
+      - name: Serve the built site at /HOLLOW-MARCH/
+        run: |
+          mkdir -p /tmp/serve/HOLLOW-MARCH
+          tar -xf /tmp/pages/artifact.tar -C /tmp/serve/HOLLOW-MARCH
+          python3 -m http.server 8344 --directory /tmp/serve >/tmp/serve.log 2>&1 &
+          sleep 2
+      - name: Run every browser check
+        run: |
+          site=http://127.0.0.1:8344/HOLLOW-MARCH/
+          failed=''
+          for check in armour gear warden opponent-gear growth expeditions mastery journal fight; do
+            echo "::group::$check"
+            if node tools/gallery/check-$check-browser.mjs "$site"; then echo "$check passed"; else failed="$failed $check"; fi
+            echo "::endgroup::"
+          done
+          echo "::group::model"
+          node tools/gallery/check-model-browser.mjs "${site}models/" || failed="$failed model"
+          echo "::endgroup::"
+          if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+          YARD_TEST_TIMEOUT_MS: '300000'
   deploy:
     needs: build
     runs-on: ubuntu-latest
