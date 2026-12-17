@@ -6,6 +6,7 @@
 // Pure data with no DOM or storage, so the save checks and a server share it.
 import {item} from './sim/items.mjs';
 import {packSize,stashSize} from './sim/pack.mjs';
+import {skillKinds} from './sim/floor.mjs';
 
 export const followerSlots=3;
 export const recruitChance=0.01;
@@ -54,6 +55,37 @@ export function activeFollowers(save){
   return (save.followers?.slots??[]).map((s,slot)=>({slot,id:s.who})).filter(s=>s.id);
 }
 
+// A slot's tool belt, made on first use. Saves from before slot belts have
+// none, which means an empty belt.
+export function slotBelt(save,index){
+  const slot=followersOf(save).slots[index];
+  if(!slot)throw RangeError('No follower slot '+(index+1));
+  slot.belt??={};
+  return slot.belt;
+}
+
+// The best grade of each tool carried by the followers who come along. Doors
+// and obstacles below open to the party's best tool, whoever carries it.
+export function partyTools(save){
+  const best={};
+  for(const {slot} of activeFollowers(save))
+    for(const [kind,grade] of Object.entries(save.followers.slots[slot].belt??{}))best[kind]=Math.max(best[kind]??0,grade);
+  return best;
+}
+
+// Hand one tool from the player's belt to a slot's belt, or back. A tool
+// already on the other belt changes places, so no tool is ever lost.
+export function passTool(save,index,playerBelt,kind,toSlot){
+  if(!skillKinds.includes(kind))return false;
+  const belt=slotBelt(save,index);
+  const [from,to]=toSlot?[playerBelt,belt]:[belt,playerBelt];
+  if(!from[kind])return false;
+  const moving=from[kind],staying=to[kind];
+  to[kind]=moving;
+  if(staying)from[kind]=staying;else delete from[kind];
+  return true;
+}
+
 // Move one stack between a slot's pack and its stash. A stack tops up a stack
 // of the same item first. Returns false when there is no room.
 export function moveInSlot(save,index,from,to,at){
@@ -94,7 +126,12 @@ export function checkFollowers(f){
   const held=new Set();
   for(const [i,s] of slots.entries()){
     const where='follower slot '+(i+1);
-    if(!s||typeof s!=='object'||Object.keys(s).some(k=>!['who','pack','stash'].includes(k)))return where+' is malformed';
+    if(!s||typeof s!=='object'||Object.keys(s).some(k=>!['who','pack','stash','belt'].includes(k)))return where+' is malformed';
+    if(s.belt!==undefined){
+      if(!s.belt||typeof s.belt!=='object'||Array.isArray(s.belt))return where+"'s belt is malformed";
+      for(const [kind,grade] of Object.entries(s.belt))
+        if(!skillKinds.includes(kind)||!Number.isInteger(grade)||grade<1||grade>4)return where+"'s belt holds a bad tool: "+kind;
+    }
     if(s.who!==null&&(!recruited.includes(s.who)||held.has(s.who)))return where+' holds a follower it cannot';
     if(s.who)held.add(s.who);
     const bad=checkList(s.pack,packSize,where+"'s pack",it=>it.stack)??checkList(s.stash,stashSize,where+"'s stash",()=>followerStashStack);

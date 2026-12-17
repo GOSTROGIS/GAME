@@ -5,11 +5,12 @@
 import { fighters } from '../encounter.mjs';
 import { fittings } from '../gear.mjs';
 import { battleStats } from '../stats.mjs';
-import { followersOf, assign, moveInSlot, followerSlots } from '../followers.mjs';
+import { followersOf, assign, moveInSlot, followerSlots, slotBelt, passTool } from '../followers.mjs';
+import { toolKinds, gradeNames } from '../sim/items.mjs';
 import { buildRoster, paintPortrait } from '../roster.mjs';
 import { openProvisions } from '../dungeon/provisions.mjs';
 import { readGrowth } from '../growth-store.mjs';
-import { stashOf, stashStack } from '../save.mjs';
+import { stashOf, stashStack, beltOf } from '../save.mjs';
 import { stashSize } from '../sim/pack.mjs';
 
 export function createMuster({dialog,save,store,storage,wearer,toast,onChange,onGrowth,onGear=()=>{}}){
@@ -28,6 +29,7 @@ export function createMuster({dialog,save,store,storage,wearer,toast,onChange,on
       card.innerHTML=`<p class="kicker">Slot ${i+1}</p><div class="portrait" aria-hidden="true"></div><h3></h3><p class="meta"></p>
         <div class="actions"><button type="button" data-act="pick"></button><button type="button" data-act="items">Pack and stash</button>
         <button type="button" data-act="gear">Gear</button><button type="button" data-act="growth">Stats · Growth</button><button type="button" data-act="clear">Leave empty</button></div>`;
+      card.append(beltRow(i));
       card.querySelector('h3').textContent=who?who.name:'Empty';
       card.querySelector('.meta').textContent=(who?'Level '+level(s.who)+' · ':'')+s.pack.length+' in pack · '+s.stash.length+' in stash';
       card.querySelector('[data-act=pick]').textContent=i===chosen?'Choosing for this slot':'Choose for this slot';
@@ -42,6 +44,32 @@ export function createMuster({dialog,save,store,storage,wearer,toast,onChange,on
       card.querySelector('[data-act=growth]').onclick=()=>{dialog.close();onGrowth(s.who);};
       row.append(card);
     }
+  }
+  // The slot's tool belt beside the player's: each tool can be handed over or
+  // taken back. The party's best tool of a kind opens the way below.
+  function beltRow(i){
+    const row=document.createElement('div');row.className='muster-belt';
+    const mine=beltOf(save,wearer),theirs=slotBelt(save,i);
+    const label=document.createElement('p');label.className='meta';
+    const held=toolKinds.filter(t=>theirs[t.kind]).map(t=>gradeNames[theirs[t.kind]-1]+' '+t.name);
+    label.textContent='Belt: '+(held.length?held.join(' · '):'empty');
+    row.append(label);
+    for(const t of toolKinds){
+      if(!mine[t.kind]&&!theirs[t.kind])continue;
+      if(mine[t.kind]){
+        const give=document.createElement('button');give.type='button';give.dataset.act='give-'+t.kind;
+        give.textContent='Give '+gradeNames[mine[t.kind]-1]+' '+t.name;
+        give.onclick=()=>{if(passTool(save,i,mine,t.kind,true))commit();};
+        row.append(give);
+      }
+      if(theirs[t.kind]){
+        const take=document.createElement('button');take.type='button';take.dataset.act='take-'+t.kind;
+        take.textContent='Take back '+gradeNames[theirs[t.kind]-1]+' '+t.name;
+        take.onclick=()=>{if(passTool(save,i,mine,t.kind,false))commit();};
+        row.append(take);
+      }
+    }
+    return row;
   }
   function list(){
     const recruited=f().recruited.filter(id=>Object.hasOwn(fighters,id));

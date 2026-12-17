@@ -14,7 +14,9 @@ const round=v=>Math.round(v*100)/100||0;
 // The pack is the fighter's 12 slots. The belt and the key slot carry over
 // from run to run and are never lost. Door keys sit on run.keys, a ring
 // shared by the party, kept through death and emptied with the floor.
-export function createRun({floor,party,pack=[],belt={},keyItems=[]}){
+// partyBelt is the best of the followers' belts. It opens the way, and
+// nothing found goes onto it.
+export function createRun({floor,party,pack=[],belt={},keyItems=[],partyBelt={}}){
   if(!party?.length)throw Error('A run needs a party');
   if(pack.length>packSize)throw Error('A pack holds '+packSize+' slots');
   return {
@@ -26,6 +28,7 @@ export function createRun({floor,party,pack=[],belt={},keyItems=[]}){
     keys:[],
     pack:pack.map(({id,n})=>({id,n})),
     belt:{...belt},
+    partyBelt:{...partyBelt},
     keyItems:[...keyItems],
     bloodstain:null,
     deaths:0,
@@ -39,7 +42,7 @@ export function doors(run){
     .filter(l=>l.a===here||l.b===here)
     .map(l=>({to:l.a===here?l.b:l.a,lock:l.lock,obstacle:l.obstacle??null,
       unlocked:!l.lock||run.keys.includes(lockName(l.lock)),
-      cleared:!l.obstacle||toolGrade(run.belt,l.obstacle.kind)>=l.obstacle.grade}))
+      cleared:!l.obstacle||Math.max(toolGrade(run.belt,l.obstacle.kind),toolGrade(run.partyBelt,l.obstacle.kind))>=l.obstacle.grade}))
     .map(d=>({...d,open:d.unlocked&&d.cleared}));
 }
 

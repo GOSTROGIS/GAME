@@ -13,7 +13,7 @@ import { createRigs } from '../world/rigs.mjs';
 import { combatView } from '../combat-view.mjs';
 import { createFoeBars } from '../world/foe-bars.mjs';
 import { createEscort } from '../world/escort.mjs';
-import { activeFollowers, recruit } from '../followers.mjs';
+import { activeFollowers, recruit, partyTools } from '../followers.mjs';
 import { fighters } from '../encounter.mjs';
 import { createParty, stepParty, room as roomSizes } from '../sim/party.mjs';
 import { generateFloor, neighbours } from '../sim/floor.mjs';
@@ -68,7 +68,7 @@ const save=store.load();
 const wearer=character;
 const kitGiven=grantKit(save,wearer);
 if(kitGiven)store.write(save);
-const run=createRun({floor,party:[wearer],pack:save.pack,belt:beltOf(save,wearer),keyItems:save.keyItems});
+const run=createRun({floor,party:[wearer],pack:save.pack,belt:beltOf(save,wearer),keyItems:save.keyItems,partyBelt:partyTools(save)});
 const seen=new Set([floor.start]);
 const dungeonSlug=floor.story?'route:'+params.get('route'):'dungeon:'+floor.region+':'+floor.tier;
 // Mastery's depth: the story floor, or how far down the descent this is.

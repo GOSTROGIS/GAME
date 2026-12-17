@@ -139,3 +139,27 @@ test('a beast with no fitted gear can follow and fight',()=>{
   const world=createParty({party:[{id:'p',fighterId:'bell-warden'},{id:'f0',fighterId:beast,control:'ai',gear}],foes:[{id:'e',fighterId:'knucklelatch'}]});
   assert.equal(world.actors[1].fighterId,beast);
 });
+
+test('a slot keeps its own tool belt, tools pass both ways, and the party opens the way with its best',async()=>{
+  const {slotBelt,passTool,partyTools,followersOf,checkFollowers}=await import('../../site/fight/followers.mjs');
+  const {createRun,doors}=await import('../../site/fight/sim/run.mjs');
+  const save={version:3,stashes:{},belts:{},pack:[],keyItems:[],owned:[],kits:[],map:{}};
+  const f=followersOf(save);f.recruited.push('kell_oren');f.slots[0].who='kell_oren';
+  const mine={lantern:3,pry:1};
+  assert.equal(passTool(save,0,mine,'lantern',true),true);
+  assert.deepEqual([mine,slotBelt(save,0)],[{pry:1},{lantern:3}]);
+  mine.lantern=1;
+  assert.equal(passTool(save,0,mine,'lantern',false),true,'taking back swaps with the lesser lantern');
+  assert.deepEqual([mine.lantern,slotBelt(save,0).lantern],[3,1]);
+  assert.equal(passTool(save,0,mine,'spade',true),false,'no spade to give');
+  passTool(save,0,mine,'pry',true);
+  assert.deepEqual(partyTools(save),{lantern:1,pry:1});
+  assert.equal(checkFollowers(save.followers),null);
+  slotBelt(save,1).cutters=9;
+  assert.match(checkFollowers(save.followers),/bad tool/);
+  delete slotBelt(save,1).cutters;
+  // A floor whose way needs a grade 2 lantern opens when a follower carries one.
+  const floor={start:0,rooms:[{id:0},{id:1,foes:[]}],links:[{a:0,b:1,obstacle:{kind:'lantern',grade:2}}]};
+  assert.equal(doors(createRun({floor,party:['p'],belt:{}})).at(0).open,false);
+  assert.equal(doors(createRun({floor,party:['p'],belt:{},partyBelt:{lantern:2}})).at(0).open,true);
+});
