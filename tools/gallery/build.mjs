@@ -81,6 +81,9 @@ await mkdir(out,{recursive:true});
 // The review build uses the same relative world routes as HOLLOW-MARCH-WEB.
 await cp(resolve(root,'overworld'),resolve(out,'overworld'),{recursive:true});
 await Promise.all(['site.css','site.js'].map(x=>copyFile(resolve(root,'site',x),resolve(out,x))));
+// The token sheets and vendored fonts the game pages and site.css link to.
+await cp(resolve(root,'site/design-system'),resolve(out,'design-system'),{recursive:true});
+await cp(resolve(root,'site/assets'),resolve(out,'assets'),{recursive:true});
 // Bundled fighters predate catalog keys and use their original route names.
 const yardIds=new Map([
   ['origins/bell_warden','bell-warden'],

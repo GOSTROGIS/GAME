@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { fittings } from '../../site/fight/gear.mjs';
-import { copyFile,mkdir,readFile } from 'node:fs/promises';
+import { copyFile,cp,mkdir,readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { dirname,resolve } from 'node:path';
 import { build } from 'vite';
@@ -35,11 +35,11 @@ export async function publishFight(root,out){
     }
     await copyFile(resolve(src,name),resolve(dest,name));
   }
-  // The field journal loads the save store and shell as plain modules, so the
-  // platform layer is published beside the bundle as well as inside it.
-  await mkdir(resolve(dest,'platform'),{recursive:true});
-  for(const name of ['boot.mjs','storage.mjs','shell.mjs','input.mjs'])
-    await copyFile(resolve(src,'platform',name),resolve(dest,'platform',name));
+  // The dungeon, the March map, the lab and the field journal load their
+  // modules as plain files through import maps, so the whole game tree is
+  // published beside the yard's bundle. The bundle step below writes
+  // fight.js over the unbundled copy.
+  await cp(src,dest,{recursive:true,filter:path=>!path.endsWith('.md')});
   for(const file of new Set(Array.from(fittings.values(),f=>f.file))){
     const name='assets/'+file;
     const gear=await readFile(resolve(src,name));
