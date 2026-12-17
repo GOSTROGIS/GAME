@@ -42,7 +42,7 @@ jobs:
       # Catalog rigs are pinned by hash, so a rig downloaded once never
       # changes. Keeping them between runs spares each run the downloads
       # that timed out the courtyard page when the media host was slow.
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: /tmp/glb-cache
           key: page-test-rigs-${{ github.run_id }}
@@ -59,6 +59,12 @@ jobs:
           CHROME_PATH: /usr/bin/google-chrome
           PUPPETEER: /tmp/pptr/node_modules/puppeteer-core/lib/puppeteer/puppeteer-core.js
           THREE_DIR: apps/client/node_modules/three
+      # Saved even when a page fails, so the rigs it did fetch are kept.
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: /tmp/glb-cache
+          key: page-test-rigs-${{ github.run_id }}
       # Every push to main publishes the site to gostrogis.github.io/HOLLOW-MARCH/.
       - uses: actions/upload-pages-artifact@v3
         with:
