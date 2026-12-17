@@ -40,9 +40,14 @@ const params=new URLSearchParams(location.search);
 const shot=params.has('shot');
 if(shot)document.body.classList.add('shot');
 const seed=Number(params.get('seed')??1);
+// How far down the descent this floor is. Each floor deeper builds its foes
+// stronger, up to the foe cap.
+// A new floor's seed, so a descent never repeats a floor.
+const freshSeed=()=>1+Math.floor(Math.random()*2147483646);
+const descent=Math.max(1,Math.floor(Number(params.get('descent')??1))||1);
 const floor=params.has('route')
   ?storyFloor(params.get('route'),Number(params.get('floor')??0),seed)
-  :populate(generateFloor({seed,region:params.get('region')??'Dunmire',tier:Number(params.get('tier')??1)}));
+  :populate(generateFloor({seed,region:params.get('region')??'Dunmire',tier:Number(params.get('tier')??1)}),{descent});
 // The save holds the stash, the pack carried in, the tool belt, the key
 // slot and the gear the player owns. Without storage the run still plays,
 // and nothing outlives the page.
@@ -57,7 +62,8 @@ if(kitGiven)store.write(save);
 const run=createRun({floor,party:[wearer],pack:save.pack,belt:beltOf(save,wearer),keyItems:save.keyItems});
 const seen=new Set([floor.start]);
 const dungeonSlug=floor.story?'route:'+params.get('route'):'dungeon:'+floor.region+':'+floor.tier;
-const depth=floor.story?Number(params.get('floor')??0)+1:floor.tier;
+// Mastery's depth: the story floor, or how far down the descent this is.
+const depth=floor.story?Number(params.get('floor')??0)+1:Math.min(999,descent);
 // What lies on the floor of each room, waiting to be picked up.
 const ground=new Map();
 let clears=0,paused=false,fullWarned=0;
@@ -102,7 +108,7 @@ const mapUrl=()=>'../hub/?'+new URLSearchParams({at:params.get('at')??floor.regi
 
 const $=id=>document.getElementById(id);
 $('title').textContent=floor.story?floor.story.name:floor.region;
-$('subtitle').textContent=floor.story?floor.region+' · '+floor.story.lore:'Tier '+['I','II','III','IV'][floor.tier-1]+' · seed '+seed;
+$('subtitle').textContent=floor.story?floor.region+' · '+floor.story.lore:'Tier '+['I','II','III','IV'][floor.tier-1]+' · depth '+descent.toLocaleString();
 
 let renderer;
 try{renderer=new T.WebGLRenderer({antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:shot});}
@@ -255,7 +261,7 @@ async function enterRoom(fromRoom){
     if(awake){
       const gear=protection(readOutfit(wearer,'player',ownedSet(save)),wearer);
       fight=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
-        foes:here.foes.map((f,i)=>({id:'foe'+i,fighterId:f.fighterId,tier:f.tier})),size:here.size});
+        foes:here.foes.map((f,i)=>({id:'foe'+i,fighterId:f.fighterId,tier:f.tier,build:f.build,epithet:f.epithet})),size:here.size});
       const me=fight.actors[0];me.x=explorer.x;me.z=explorer.z;me.angle=explorer.angle;
       escort.enter(fight);
       const foes=fight.actors.filter(a=>a.side==='foes');
@@ -413,13 +419,15 @@ function finishFight(){
           +(overflow?' The pack was full, so '+overflow+' went to the stash.':'')
           +(opened.length?' The way opens to '+opened.join(', ')+'.':'');
         const next=storyRoute&&!lastStoryFloor;
-        const label=next?'Down to the next floor':fromMap?'Back to the map':fromCourtyard?'Back up to the Sill Yard':'Descend again';
+        // Below every cleared floor is a deeper one, built afresh. Going back
+        // up is the other way out.
+        const label=next?'Down to the next floor':'Descend to depth '+(descent+1).toLocaleString();
+        const back=next?null:fromMap?{label:'Back to the map',onClick:()=>{location.href=mapUrl();}}
+          :fromCourtyard?{label:'Back up to the Sill Yard',onClick:()=>{location.href='../courtyard/';}}:null;
         provisions('Floor cleared',note,before,label,()=>{
           if(next)location.search=new URLSearchParams({...Object.fromEntries(params),floor:String(storyIndex+1),seed:String(seed+1)}).toString();
-          else if(fromMap)location.href=mapUrl();
-          else if(fromCourtyard)location.href='../courtyard/';
-          else location.search=new URLSearchParams({...Object.fromEntries(params),seed:String(seed+1)}).toString();
-        });
+          else location.search=new URLSearchParams({...Object.fromEntries(params),seed:String(freshSeed()),descent:String(descent+1)}).toString();
+        },back);
       },1800);
     }
     hud();packHud();
@@ -516,9 +524,9 @@ function frame(t,dt){
   if(fight)hud();
 }
 
-function provisions(title,note,foundList,doneLabel,onDone){
+function provisions(title,note,foundList,doneLabel,onDone,extra=null){
   paused=true;keys.clear();
-  openProvisions($('provisions'),{save,stash:stashOf(save,wearer),belt:beltOf(save,wearer),title,note,found:foundList,doneLabel,
+  openProvisions($('provisions'),{save,stash:stashOf(save,wearer),belt:beltOf(save,wearer),title,note,found:foundList,doneLabel,extra,
     onMove(from,to,i){if(moveSlot(save,from,to,i,wearer)){store.write(save);}else toast('No room there.');},
     onDone(){paused=false;onDone?.();}});
 }

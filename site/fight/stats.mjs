@@ -6,6 +6,9 @@ import order from '../../packages/content/src/saint-procession.json' with {type:
 export const attributes = Object.freeze(['vigor', 'endurance', 'strength', 'dexterity', 'resolve', 'focus']);
 export const baseRank = 10;
 export const maxRank = 9999;
+// Dungeon foes deep in a descent reach twice the player's cap, so there is
+// always a fight left at the bottom.
+export const foeCap = 19998;
 const forms = new Map([...march.enemies, ...order.beasts].map(({id,form})=>[id,form]));
 
 // Earlier catalogs include animals in humanoid families, and humanoids in
@@ -223,7 +226,9 @@ export function challengerTraining(actor){
   return legacyProfiles[id]?.opponentTraining??standardTraining;
 }
 
-export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,custom=false,opponentPreset=false}={}){
+export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,custom=false,opponentPreset=false,descent=false}={}){
+  // A descent foe may be built past the player's cap, up to foeCap.
+  const cap=descent&&!controlled?foeCap:maxRank;
   const id=actorId(actor);
   const anatomy=beastAnatomy(actor);
   if(!Number.isInteger(tier)||tier<1||tier>4) throw RangeError('Tier must be 1–4');
@@ -238,7 +243,7 @@ export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,cus
     const initial=id==='vesper_cant' ? ({vigor:9,strength:9,resolve:1}[key]??0) : 0;
     const start=custom ? 0 : initial+(training?.[key]??0)*(preset?tier-1:tier);
     const spent=growth[key]??0;
-    if(!Number.isInteger(spent)||spent<0||spent+start>maxRank-baseRank) throw RangeError('Invalid investment in '+key);
+    if(!Number.isInteger(spent)||spent<0||spent+start>cap-baseRank) throw RangeError('Invalid investment in '+key);
     ranks[key]=baseRank+start+spent;
     points[key]=investment(start+spent);
     if(key==='dexterity')points.stride=stride(start+spent);

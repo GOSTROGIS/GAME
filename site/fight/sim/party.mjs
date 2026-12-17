@@ -4,7 +4,7 @@ import {
   actor, change, distance, face, walk, listen, reaches, connect, release, tick,
   pressure, checkWord, controlPlayer, controlEnemy, separate, fighters, opponents
 } from '../encounter.mjs';
-import { battleStats, hasBeastVariants, maxRank } from '../stats.mjs';
+import { battleStats, hasBeastVariants, maxRank, foeCap } from '../stats.mjs';
 import { disciplines } from '../disciplines.mjs';
 
 export const room=Object.freeze({standard:{x:8,z:5.5},large:{x:11,z:7.5},boss:{x:13,z:9}});
@@ -30,10 +30,17 @@ function member(spec,index,count,bounds){
     skills:levels,focus:100,maxFocus:100,guarding:false,guardLock:0,perfect:0,counter:0,
     targetId:null,downed:false,revive:0,revives:0};
 }
+// A build's ranks, trimmed so the foe's own training plus the build stays
+// within the foe cap in every attribute.
+function fit(fighterId,tier,build){
+  const base=battleStats(fighterId,{tier,opponentPreset:true}).attributes;
+  return Object.fromEntries(Object.entries(build).map(([k,v])=>[k,Math.max(0,Math.min(v,foeCap-base[k]))]));
+}
 function foe(spec,index,count,bounds){
-  const {id,fighterId,tier=1,gear}=spec;
+  const {id,fighterId,tier=1,gear,build,epithet}=spec;
   if(!Object.hasOwn(opponents,fighterId))throw Error('Unknown opponent '+fighterId);
-  const stats={...opponents[fighterId],...battleStats(fighterId,{tier,gear,opponentPreset:true})};
+  // A descent foe carries its own build, which may pass the player's cap.
+  const stats={...opponents[fighterId],...battleStats(fighterId,build?{tier,gear,opponentPreset:true,growth:fit(fighterId,tier,build),descent:true}:{tier,gear,opponentPreset:true}),...(epithet?{epithet}:{})};
   const boss=stats.group==='bosses'||fighterId==='vesper-cant';
   const z=(index-(count-1)/2)*1.6;
   const a={...actor('enemy',bounds.x*.55,z,stats),id,fighterId,side:'foes',control:'ai',bounds,

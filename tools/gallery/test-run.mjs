@@ -3,7 +3,9 @@ import assert from 'node:assert/strict';
 import {fighters} from '../../site/fight/encounter.mjs';
 import {dungeons} from '../../site/fight/expeditions.mjs';
 import {generateFloor,solve,neighbours} from '../../site/fight/sim/floor.mjs';
-import {spawnPool,regionalBoss,populate,storyFloor,roomFoes,regionFighters} from '../../site/fight/sim/spawns.mjs';
+import {spawnPool,regionalBoss,populate,storyFloor,roomFoes,regionFighters,descentRank} from '../../site/fight/sim/spawns.mjs';
+import {foeCap} from '../../site/fight/stats.mjs';
+import {createParty} from '../../site/fight/sim/party.mjs';
 import {createRun,doors,move,clearRoom,rest,die,gather,use,found,touchBloodstain} from '../../site/fight/sim/run.mjs';
 import {createRng} from '../../site/fight/sim/rng.mjs';
 import regions from '../../site/fight/data/regions.json' with {type:'json'};
@@ -32,7 +34,7 @@ test('populated rooms follow the room size, and only the boss room holds the bos
     const f=populate(generateFloor({seed,region:'Graven March',tier}));
     for(const r of f.rooms){
       if(r.kind==='start'){assert.equal(r.foes.length,0);continue;}
-      if(r.kind==='boss'){assert.deepEqual(r.foes,[{fighterId:f.guardian,tier}]);continue;}
+      if(r.kind==='boss'){assert.equal(r.foes.length,1);assert.equal(r.foes[0].fighterId,f.guardian);assert.equal(r.foes[0].tier,tier);continue;}
       const [low,high]=roomFoes[r.size];
       assert(r.foes.length>=low&&r.foes.length<=high);
       for(const foe of r.foes){assert.notEqual(foe.fighterId,f.guardian);assert.equal(foe.tier,tier);}
@@ -40,6 +42,23 @@ test('populated rooms follow the room size, and only the boss room holds the bos
   }
   const a=populate(generateFloor({seed:5,region:'Dunmire',tier:2}));
   assert.deepEqual(populate(generateFloor({seed:5,region:'Dunmire',tier:2})),a);
+});
+
+test('each floor deeper builds stronger foes, up to the foe cap, and no two alike',()=>{
+  assert.equal(descentRank(1),10);
+  let last=0;
+  for(const d of [1,2,10,50,100,200,252])assert(descentRank(d)>last),last=descentRank(d);
+  assert.equal(descentRank(10000),foeCap);
+  const deep=populate(generateFloor({seed:7,region:'Dunmire',tier:1}),{descent:120});
+  const foes=deep.rooms.flatMap(r=>r.foes);
+  const builds=new Set(foes.map(f=>JSON.stringify(f.build)));
+  assert.equal(builds.size,foes.length,'every foe has its own build');
+  for(const f of foes)assert(Math.max(...Object.values(f.build))===descentRank(120)-10&&f.epithet);
+  // Away fighters join the region's own.
+  const bodies=new Set(Array.from({length:40},(_,i)=>populate(generateFloor({seed:i+1,region:'Dunmire',tier:1})).rooms.flatMap(r=>r.foes.map(f=>f.fighterId))).flat());
+  assert(bodies.size>regionFighters('Dunmire').length,'foes come from beyond the region');
+  const party=createParty({party:[{id:'p',fighterId:'bell-warden'}],foes:[{id:'e',...populate(generateFloor({seed:7,region:'Dunmire',tier:1}),{descent:400}).rooms.find(r=>r.foes.length).foes[0]}]});
+  assert(party.actors[1].stats.hp>6223,'the deepest foes outlast a capped player');
 });
 
 test('story route floors keep their authored guardians, lore and hazards',()=>{

@@ -10,12 +10,13 @@ export function createFoeBars(){
   layer.className='foe-bars';layer.setAttribute('aria-hidden','true');
   document.body.append(layer);
   const bars=new Map(),at=new T.Vector3(),box=new T.Box3();
-  function bar(id,fighterId){
+  function bar(id,fighterId,epithet){
     let b=bars.get(id);
     if(b)return b;
     const el=document.createElement('div');el.className='foe-bar';
-    el.innerHTML='<span class="name"></span><div class="track"><i></i></div><span class="hp"></span>';
+    el.innerHTML='<span class="name"></span><span class="epithet"></span><div class="track"><i></i></div><span class="hp"></span>';
     el.querySelector('.name').textContent=fighters[fighterId]?.name??'';
+    el.querySelector('.epithet').textContent=epithet??'';
     layer.append(el);
     b={el,fill:el.querySelector('i'),hp:el.querySelector('.hp'),shown:-1};
     bars.set(id,b);
@@ -32,7 +33,7 @@ export function createFoeBars(){
         for(const a of world.actors){
           if(a.side!=='foes'||a.downed)continue;
           live.add(a.id);
-          const b=bar(a.id,a.fighterId);
+          const b=bar(a.id,a.fighterId,a.stats.epithet);
           if(b.top==null){const root=rootOf(a.id);if(root){box.setFromObject(root);if(!box.isEmpty())b.top=box.max.y+.25;}}
           at.set(a.x,b.top??2,a.z).project(camera);
           const off=at.z>1||at.x<-1.1||at.x>1.1||at.y<-1.1||at.y>1.1;
