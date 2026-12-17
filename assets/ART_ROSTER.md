@@ -72,14 +72,14 @@ Original portraits generated with OpenAI image generation from the project’s B
 - [Mirla Seton](../site/factions/ash_porters/mirla_seton.png) — Mirla shoulders an ash pannier at the burning gate. Her padded red shoulder and high twists stand out against the soot. SHA-256 `48ed80d296c91707cf7ad8ecf0842e6bf809e4b9d799573cf5c5b72b0a3af9c2`.
 - [Stellan Kay](../site/factions/glass_witnesses/stellan_kay.png) — Three cracked mirrors frame Stellan on the salt flats. Silver stitches mark his brow above a teal stole embroidered with gold eyes. SHA-256 `69056b671549012d77c8247a433c360a911b120c22dc0c824f2f4db70c991e83`.
 - [Luthra Sift](../site/factions/cinder_vigil/luthra_sift.png) — Luthra draws a glowing thread between a bronze hoop and bobbin. A soot ring marks her forehead above a quilt of wedding stars. SHA-256 `0c1a33506299c0d875f6002cb84acb0f92ebd9a7926779a15e741b026bbb8752`.
-- [Ursella Finch](../site/factions/pale_assize/ursella_finch.png) — Ursella weighs a mouse against a wax paw seal as she holds a bitten loaf. Gold wheat rises from her black court cap. SHA-256 `ba4b7640d904a964c51f1ffc898084aee3365e2d2cf58e108ebd62d68077fecd`.
+- [Ursella Finch](../site/factions/pale_assize/ursella_finch.png) — Ursella weighs a mouse against a wax paw seal as she holds a bitten loaf. Gold wheat rises from her black court cap. SHA-256 `e4b08139a01531ee29af070466de1656e1eaac5d05d3b7f637df225676ffbf83`.
 
 ## Salt and sounding lines
 
 Original portraits generated with OpenAI image generation from the project’s Blender studies. The figures and their motion are authored separately in Blender. Preserve the following details in the painted register.
 
 - [Garth Mora](../site/factions/brine_caravan/garth_mora.png) — Garth wears hammered brass over his eyes. A hollow gourd hangs from his crook above the salt flats. SHA-256 `9aa363da2b7174ed1bd433149b4c277ea8d44aaf49b89889711de29df18b1f68`.
-- [Vesta Sill](../site/factions/white_wells/vesta_sill.png) — Vesta carries a copper pail and graduated measuring rod beside a flooded cloister. River glass edges her veil. SHA-256 `0471c942c29c2351bd61515922d21843549c883a504ee9588c27608b6535a4ff`.
+- [Vesta Sill](../site/factions/white_wells/vesta_sill.png) — Vesta carries a copper pail and graduated measuring rod beside a flooded cloister. River glass edges her veil. SHA-256 `e6d6ab937101a1555a4d653c4e1255055377b1c145545e205fbaca8c4b6b1074`.
 - [Calder Vestry](../site/factions/bitter_guard/calder_vestry.png) — Calder measures salt under a bent felt peak. His scarred eye catches the light beneath the watchtower badge. SHA-256 `b6d36690ee043e053b2fb1dfdb063ac32de9d6fc91c6c7a3a5d5907c36ed28b2`.
 - [Istel Hake](../site/factions/chain_divers/istel_hake.png) — Istel lifts a luminous pane beside a drowned church. Corroded copper frames her face above a suit of green canvas. SHA-256 `853e0df71cb276b608e5e485df11bd17e0df2e16ad08763096bfd68fb144cca9`.
 
@@ -89,7 +89,7 @@ Original portraits generated with OpenAI image generation from the project’s B
 
 - [Dorcas Wrenlow](../site/factions/fen_post/dorcas_wrenlow.png) — Dorcas clutches sealed letters against a blackberry coat. Ink runs down her cheek under a crown of tiny post lamps. SHA-256 `d60d371a36ca45639bc3da3d84f0295cbf8b1e833bd659eb7b0253a2cfb33f35`.
 - [Anka Mire](../site/factions/lock_brethren/anka_mire.png) — Anka raises a tuning fork over a gilt hymnal beside the lock. Black organ pipes frame her braided hair. SHA-256 `19b11d6b120f3bed439913524a6705b0f73426f162cce1af6194298e4d7f4324`.
-- [Belda Strake](../site/factions/penny_mourners/belda_strake.png) — Six pennies rise from Belda’s black veil as she counts a funeral procession on a brass abacus. SHA-256 `375e35e403ace78236c1e4e344060002f48119ad6e52ff4e924c92c75d3f976c`.
+- [Belda Strake](../site/factions/penny_mourners/belda_strake.png) — Six pennies rise from Belda’s black veil as she counts a funeral procession on a brass abacus. SHA-256 `ec6924121eaf0646c040755591dd7184c2f263bae46a9cc1d4d537ae46d93d4c`.
 - [Lida Parry](../site/factions/noon_exiles/lida_parry.png) — Lida carries a living shadow in a lantern under an eclipsed sun. Her amber eyes shine beneath the arch of a sundial. SHA-256 `505fefe4a2e0126e9c9c0a0ce759ca7ffe9bc113b1199c8fc93f440cb06ddef2`.
 
 ## Three hands and a stolen pulse
@@ -117,9 +117,9 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six coastal and frontier registers. The Blender models and their motion are authored separately.
 
 - [Arthur Pennel](../site/factions/drowned_pilots/arthur_pennel.png) — Arthur Pennel braces a seven-ringed brass horn at the quay. His red watch cap and torn yellow cape catch the light of the harbour lamps. SHA-256 `31926c020847b24065037733b8ebdf7d69094b05e494e3b44919b85d677408fe`.
-- [Minda Lap](../site/factions/rime_watch/minda_lap.png) — Ice pearls and tusk guards catch the glow of the beacon Minda Lap carries up the steps. A second pair of boots hangs from her left hand. SHA-256 `de00d30746c74b06dab2ef656a9f3553c20df96ad5791a5d81f1a59f612c9f3e`.
-- [Berm Collet](../site/factions/white_wells/berm_collet.png) — Berm Collet balances his long forked rod beside a salt well. A bandage binds his missing thumb and cedar splints fill his satchel. SHA-256 `0af1137bdf4ad07e8ddb47c8419f90c2974cb9275cdbff3e25c791e711461a48`.
-- [Willow Quay](../site/factions/tide_mothers/willow_quay.png) — Willow Quay holds a whalebone comb in the sea spray. Her hair floats up into a ladder of knotted kelp above her head. SHA-256 `340cafc3a464402174bb407a1bad9ee1feba22da7458abec112976dff31922f9`.
+- [Minda Lap](../site/factions/rime_watch/minda_lap.png) — Ice pearls and tusk guards catch the glow of the beacon Minda Lap carries up the steps. A second pair of boots hangs from her left hand. SHA-256 `cbeabdbc0e4604fda62838aec45a30329842da58fecc17f74891a979159c6b57`.
+- [Berm Collet](../site/factions/white_wells/berm_collet.png) — Berm Collet balances his long forked rod beside a salt well. A bandage binds his missing thumb and cedar splints fill his satchel. SHA-256 `1ab516ece6b49767ef1b7eb710aebd0b4b7f958c84331da7a82dfbec8fb8f537`.
+- [Willow Quay](../site/factions/tide_mothers/willow_quay.png) — Willow Quay holds a whalebone comb in the sea spray. Her hair floats up into a ladder of knotted kelp above her head. SHA-256 `c58ad1b57d8412637bb52ef54c6f691954df6d563e5cdf84a63df78d16a25353`.
 - [Polly Ven](../site/factions/brine_caravan/polly_ven.png) — Polly Ven holds a great brass tuning fork above her turban. A cobalt sash streams across the salt below her compass. SHA-256 `1ab54f80fbc6bbe07a994a7f50433cf53f33cd0f3c384474038731a492286208`.
 - [Elsa Mink](../site/factions/glass_witnesses/elsa_mink.png) — Elsa Mink raises two fingers before a gallery of mirrors. Tiny polished squares hang from her mouth and encircle both wrists. SHA-256 `af90a302666856d7e10629f6e957455859c3410116ec0b39686921f8533a1666`.
 
@@ -128,11 +128,11 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six market and gate workers. The Blender models and their motion are authored separately.
 
 - [Matty Wickes](../site/factions/fen_post/matty_wickes.png) — Three drops hang above the blue cup Matty Wickes holds in the marsh. Letters fill his pockets below a basket of four burning lamps. SHA-256 `65b6bcdf2bbaae4e64d99eab65a65b75ba3f1c9262194cd52a66fa9b90d3db9a`.
-- [Orlo Fenwick](../site/factions/penny_mourners/orlo_fenwick.png) — Orlo Fenwick carries a stool marked by a wet paw print. A caged candle lights his coin sash and paper collar. SHA-256 `e226b0ffc7c273845466dabaca2b730ecc47d1379cfeddd9222dc90a83202e81`.
+- [Orlo Fenwick](../site/factions/penny_mourners/orlo_fenwick.png) — Orlo Fenwick carries a stool marked by a wet paw print. A caged candle lights his coin sash and paper collar. SHA-256 `de1deac5b8924085b042dd9ee5c8b9a092def57c0b6f970e5166e53f6d01da77`.
 - [Bolette Venn](../site/factions/bitter_guard/bolette_venn.png) — Bolette Venn raises a flask over a row of graduated spoon bowls. Clove dust flecks her nose under a white hood pinned with thorns. SHA-256 `8069dc6377aff9195b3d6a698e4d7b9ba0cc1feca12906d50e48d6cf39c8fc54`.
 - [Pello March](../site/factions/ash_porters/pello_march.png) — Pello March clutches a birthday card against his chest. More painted cards rise through the ash in his wicker basket. SHA-256 `9cbf9dc68989918108a5ed822830b8218f317276a44464c8567aad3397a022c5`.
 - [Len Hodges](../site/factions/lock_brethren/len_hodges.png) — Len Hodges carries an oilcan with a long curved spout. Brass bells hang at his waist beside a green chapel door with iron hinges. SHA-256 `1b49385919651874d674322402e710ababc2674aaf187c533975109762992f4c`.
-- [Bel Crowfoot](../site/factions/pale_assize/bel_crowfoot.png) — Bel Crowfoot holds a scored loaf on an oven paddle. Crumbs spill from her sleeves under a headdress pinned with the scales of the court. SHA-256 `b69262f595a961b697f1d9c5acad8e3fd57a6834a44190a47e2ae70fa2929cd2`.
+- [Bel Crowfoot](../site/factions/pale_assize/bel_crowfoot.png) — Bel Crowfoot holds a scored loaf on an oven paddle. Crumbs spill from her sleeves under a headdress pinned with the scales of the court. SHA-256 `d6d592b720b74398bf28369ed046d83db8f2e1f72459d3512e4b3a9a2510c0bb`.
 
 ## The last place at the table
 
@@ -141,7 +141,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 - [Burnie Vell](../site/factions/chain_divers/burnie_vell.png) — Burnie steadies his steaming copper pot in the anchor field, a long ladle held high over a patchwork apron. SHA-256 `d4f006fed512a98617481a6fde674d78b0053f28b1a3d0d96bb9ddd94c49e29d`.
 - [Amon Pleat](../site/factions/cinder_vigil/amon_pleat.png) — Amon Pleat raises a striped palm above a ram fleece and carries a carding brush full of grave wool. SHA-256 `309e38b9f745e4ff26ecf638243735041d86a5873d66d4c58753f7e35b1d5364`.
 - [Altan Beech](../site/factions/noon_exiles/altan_beech.png) — Altan raises a sundial on a striped pole, yellow eyes shining from beneath his immense flat hat. SHA-256 `8638f2b7c91feb96595f9806a74872d63f4b2270c339ad488ccd0b63575dc94c`.
-- [Jonquil Berrin](../site/factions/root_choir/jonquil_berrin.png) — Jonquil cradles a thorn tree bearing six golden singing pears beneath the vaults of Hearthmere. SHA-256 `e044a87128f964d6aaecb77b4a17ca4d3ade3c166b129d1a93c03c4b184025e3`.
+- [Jonquil Berrin](../site/factions/root_choir/jonquil_berrin.png) — Jonquil cradles a thorn tree bearing six golden singing pears beneath the vaults of Hearthmere. SHA-256 `790151ae3e422c5868e84486aa4372549774b27e6db9fc35ad061af3c1b8da95`.
 - [Selda Ditch](../site/factions/mile_widows/selda_ditch.png) — Selda Ditch carries a chipped blue and white tureen, ringing a bronze bell above her mourning skirts. SHA-256 `7000f85a5d2e1f6d381d7506ea57e8b5fea25045c3d77375184d44949a436b00`.
 - [Gwen Skerry](../site/factions/drowned_pilots/gwen_skerry.png) — Gwen Skerry holds a pearl aside from the counters at her waist as lanterns light the harbour behind her. SHA-256 `48babb9b22ee2b7e95e45ab4c3ca98e3226f731ad27e0a2fd539f464997067af`.
 
@@ -149,9 +149,9 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six witnesses on the coast and the salt roads. The Blender models and their motion are authored separately.
 
-- [Petrel Wick](../site/factions/rime_watch/petrel_wick.png) — Petrel Wick sings over a wreck, bracing a silver lyre against her sash as she lifts a knotted sounding line. SHA-256 `dd74f8d6628f99a15fcd897271f08779cfc3285f2ce8daedf2abbf86a2c6653a`.
-- [Ronnet Try](../site/factions/white_wells/ronnet_try.png) — Freckled Ronnet Try wears an inverted brass cup and offers a white stone as his empty cart settles into the salt orchard road. SHA-256 `e7b10b779f571da00ca50304da13ccaeb78b9c480e98217fa22c35eab84da0cc`.
-- [Osse Bellam](../site/factions/tide_mothers/osse_bellam.png) — Laughing in the surf, grey-bearded Osse lifts a pink palm and carries a list of callers beneath two blood-red knots. SHA-256 `a0f4eeb3100976a838bbee6ab02b1a666a084b5db58706096e9fedf3d9f7d64e`.
+- [Petrel Wick](../site/factions/rime_watch/petrel_wick.png) — Petrel Wick sings over a wreck, bracing a silver lyre against her sash as she lifts a knotted sounding line. SHA-256 `31d9dcf1bea4ea0e278737f020234fef49eff67f29116b56b3630f61154857c8`.
+- [Ronnet Try](../site/factions/white_wells/ronnet_try.png) — Freckled Ronnet Try wears an inverted brass cup and offers a white stone as his empty cart settles into the salt orchard road. SHA-256 `ba8796061731c9d5f8dd6853308b1a64825fad2f3e0b504330ba632fc3aabd8c`.
+- [Osse Bellam](../site/factions/tide_mothers/osse_bellam.png) — Laughing in the surf, grey-bearded Osse lifts a pink palm and carries a list of callers beneath two blood-red knots. SHA-256 `112b7d163e50e419fa4b25a1917651fbbf0f3533ee4ee2efbb131fbd86cbc29c`.
 - [Yule Appen](../site/factions/brine_caravan/yule_appen.png) — On the moonlit salt flats, Yule Appen raises one beater over his brass-bound drum, sunbursts of henna marking his arms. SHA-256 `21880d2cc07103e5bc82a1f7cf72b7347c0630b648bd50afae455563c0517d8f`.
 - [Pavel Keat](../site/factions/glass_witnesses/pavel_keat.png) — Pavel Keat watches a raised hand through a hinged lens. A striped quill rests behind his knee and tiny gestures fill an open ledger beside two slabs of salt. SHA-256 `08bb9ba4826cee32a6950436dc6d57f7f36c257c9fed9868fcc63a509a7d2d5b`.
 - [Petra Doff](../site/factions/fen_post/petra_doff.png) — Petra Doff watches a golden strand of oil fall from a copper sieve, one hand resting on her belly beneath a loop of braided reed. SHA-256 `58cfd32b9e9b5a91232feaf49dd407f88d07e37f61fa8c29595f8bbf18e3c2cc`.
@@ -160,11 +160,11 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for the six trades at the hearing. The Blender models and their motion are authored separately.
 
-- [Sidra Weft](../site/factions/penny_mourners/sidra_weft.png) — A face appears inside Sidra Weft’s caned chair seat as she lifts it above the candle lantern. SHA-256 `b2b6a5159b2e51c921dca0e77c9d6922cf273b4a33bcf47a2ea3c3ce23b190d8`.
+- [Sidra Weft](../site/factions/penny_mourners/sidra_weft.png) — A face appears inside Sidra Weft’s caned chair seat as she lifts it above the candle lantern. SHA-256 `1809896b5e4b3434d91362bba225853534e60ce3767afbeccc008ca479e67c30`.
 - [Neris Cade](../site/factions/bitter_guard/neris_cade.png) — Neris Cade raises her salt-crusted skimmer beside boiling vats. A copper braid, five silver spoons and a sealed appeal hang over her oxblood apron. SHA-256 `6730c7080d47d8d10f9781b1063d5103175e415a4b475f859151c529ff46183f`.
 - [Lysa Odd](../site/factions/ash_porters/lysa_odd.png) — Lysa Odd stands at Ember Gate in a spotless white apron, her dimples deepening as she holds up a tiny red bootie and leans on a walking stick. SHA-256 `7fb71cf980421b1299b029d65cf0f75f4b21001811e0c3ce78640962b1142d21`.
 - [Kiva Meade](../site/factions/lock_brethren/kiva_meade.png) — Kiva Meade holds three organ pipes above the flood and curls her plum-stained fingers toward the chapel door. SHA-256 `90d83b096416c3ad9339404bbc96e17d1d1d807d54e4088f154c6522722f0eb9`.
-- [Linnet Gowe](../site/factions/pale_assize/linnet_gowe.png) — Linnet Gowe raises his silver brush. Two brown mice peer over a crumb box and a white mouse rides his gold cape. SHA-256 `1617ef1700392adb4a713ea2550d2f166b0dd16b7fd5c58395460edbf5fd9f8e`.
+- [Linnet Gowe](../site/factions/pale_assize/linnet_gowe.png) — Linnet Gowe raises his silver brush. Two brown mice peer over a crumb box and a white mouse rides his gold cape. SHA-256 `44e85bc237656d85d8a3a0dc0e1975cbb0b7ee2b0a51e20a49559c12129171a1`.
 - [Damra Kite](../site/factions/chain_divers/damra_kite.png) — Damra grips the ring chain in one hand and holds the cabin’s dry bread in the other, a tarnished lantern hanging below her crossed harness. SHA-256 `1dc4544b707ad4414faea201df0f1fd2b0c3d0c0e59860b54fe928ee2c52f7d3`.
 
 ## The ninth stroke
@@ -182,7 +182,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for the orderlies and kiln porters. The Blender models and their motion are authored separately.
 
-- [Maisy Kepp](../site/factions/order_of_the_last_bed/maisy_kepp.png) — Maisy carries eleven white pillowcases through the empty ward, one glowing warmly beneath her broken halo. SHA-256 `17387ce01569c76734bfc3c80d441ab50394c839193774681b4f07d3af2729fe`.
+- [Maisy Kepp](../site/factions/order_of_the_last_bed/maisy_kepp.png) — Maisy carries eleven white pillowcases through the empty ward, one glowing warmly beneath her broken halo. SHA-256 `1e67edb745fe80619f0f87c36bd928452300715866519b45d9783045e5cb943e`.
 - [Fenn Docket](../site/factions/order_of_the_last_bed/fenn_docket.png) — Fenn Docket holds a quill and a violet ledger with two keys. His smiling violet moustache curls up beneath a thin gold halo. SHA-256 `57e52e9d3fe834efc291ce81de4bce91212e70c81e460cd97135b028b53abd69`.
 - [Avice Carrow](../site/factions/order_of_the_last_bed/avice_carrow.png) — Avice Carrow holds an amber lantern high and a blue one low between two beds in the pearl ward. SHA-256 `00cb8974699f8c71db9b30f2fa3dcb5b4c8fcce4e6677af8190055fd85af3851`.
 - [Sut the Underclerk](../site/factions/ninth_hour/sut_the_underclerk.png) — Black ink drips from the feather growing out of Sut’s chin as he presents three wax seals beneath nine iron spikes. SHA-256 `14acd2d5d26e7a93082116b05ec74ef04c3df6a01c1ce5542c1a0fff0bf0f8f5`.
@@ -193,23 +193,23 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for the Court of Hide and Horn. The Blender models and their motion are authored separately.
 
-- [Tavia Rindle](../site/factions/pelt_court/tavia_rindle.png) — A grey raccoon in a violet smock holds mismatched shoes in a tub of luminous water. A rag doll hangs beside a worn brush. SHA-256 `82de2139f0dccaf55bb9fa5e4c788d3ed6bf09c55bbf020e89dc2b974859fb35`.
-- [Dorn Crofter](../site/factions/pelt_court/dorn_crofter.png) — Dorn Crofter lifts a silver ladle above his extra green bowl. A knotted olive net holds back his white and brown hedgehog quills. SHA-256 `771fcbf724fe41a5c6c0d39a30269c57c3ce523c606172d4f240871a1f097df0`.
-- [Sylva Churn](../site/factions/pelt_court/sylva_churn.png) — A woodpecker in a leather apron turns from a loose headboard, holding a mallet and a nail. A boxwood ruler folds across her breast. SHA-256 `77ba12bce8969d13a10d057a7297e1741a1f2da85deb6ad98e7221c8927b9655`.
-- [Eckel Tyne](../site/factions/pelt_court/eckel_tyne.png) — Eckel Tyne opens his leathery wings in a stranger’s room, holding a tiny moth in balance against blue grains of sleep. SHA-256 `815910fc67b43e36adec6dffd74e62d0c69621567623258919f2d6573053c0b3`.
-- [Polly Chimewell](../site/factions/pelt_court/polly_chimewell.png) — White plumes crown a singing yellow canary with a cracked bill. A black songbook is chained to her scarlet stole. SHA-256 `0d51ccd11b5482be277c70e1a61265c95354144c0a40c08cac7043f26e5cf525`.
-- [Venna Sallow](../site/factions/pelt_court/venna_sallow.png) — Venna Sallow, a white-lashed Bactrian camel in a torn crimson veil, carries a pair of empty boots beside a bronze scale piled with salt. SHA-256 `f7a70439b9fae9c7bed818d9380212a12b3d7993d4438f2f3c1651accd605e67`.
+- [Tavia Rindle](../site/factions/pelt_court/tavia_rindle.png) — A grey raccoon in a violet smock holds mismatched shoes in a tub of luminous water. A rag doll hangs beside a worn brush. SHA-256 `9d00edcc59c4fef3f1189b8a89d9924ac658334de271c75dd37d20b9f1cce66f`.
+- [Dorn Crofter](../site/factions/pelt_court/dorn_crofter.png) — Dorn Crofter lifts a silver ladle above his extra green bowl. A knotted olive net holds back his white and brown hedgehog quills. SHA-256 `ef75c1f1577084db62b9d301a00ff56346558c88fcea6550798dc3f7beccd7b3`.
+- [Sylva Churn](../site/factions/pelt_court/sylva_churn.png) — A woodpecker in a leather apron turns from a loose headboard, holding a mallet and a nail. A boxwood ruler folds across her breast. SHA-256 `e2e3e2547c891a40de81257824496d9b27632ed20cafd5148c76246cfcd50d64`.
+- [Eckel Tyne](../site/factions/pelt_court/eckel_tyne.png) — Eckel Tyne opens his leathery wings in a stranger’s room, holding a tiny moth in balance against blue grains of sleep. SHA-256 `f4fddb6d69cf969917a16fc766b3f044c6b3a7a96380fd412e7c0caefec50418`.
+- [Polly Chimewell](../site/factions/pelt_court/polly_chimewell.png) — White plumes crown a singing yellow canary with a cracked bill. A black songbook is chained to her scarlet stole. SHA-256 `9d8aaaff08233a5a55e6fff947201118f80ec4f681da102ca58ad70aa352f262`.
+- [Venna Sallow](../site/factions/pelt_court/venna_sallow.png) — Venna Sallow, a white-lashed Bactrian camel in a torn crimson veil, carries a pair of empty boots beside a bronze scale piled with salt. SHA-256 `35cc6539699fae0164714e0310ce74bfd1f6749c6ae4bd1f9dbd8086c6268a9f`.
 
 ## Under the waterline
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for the fruit buyers and the callers. The Blender models and their motion are authored separately.
 
-- [Prent Lowes](../site/factions/root_choir/prent_lowes.png) — Prent Lowes holds a candlelit pear beside his smoky spectacles, with a brass horn at his ear and a basket of singing fruit beneath his scales. SHA-256 `dafc87399907cd408ae790a9da58adfb87fb25d1c3eb13752a3f0821c10e024e`.
+- [Prent Lowes](../site/factions/root_choir/prent_lowes.png) — Prent Lowes holds a candlelit pear beside his smoky spectacles, with a brass horn at his ear and a basket of singing fruit beneath his scales. SHA-256 `d492266f75d0e2dcd942a4d0347ce555a204fb33478beac0af72ffd0c4260ef2`.
 - [Mort Tagley](../site/factions/mile_widows/mort_tagley.png) — Mort Tagley holds his carving fork and a board dripping amber sap. His long moustache hangs over teal brocade beneath a milestone pin. SHA-256 `6de588b6e2499084ef98648baaf6a33d572050733244418324b52d899c11a311`.
 - [Roderick Guile](../site/factions/drowned_pilots/roderick_guile.png) — Roderick Guile sprinkles salt beside a pan of hot sand while his passengers wait in the moonlit fog. SHA-256 `cd08c8b75ecbd01f8c00e3484019fed608153583b3703d28b486a0858d9585dc`.
-- [Nel Hartwood](../site/factions/rime_watch/nel_hartwood.png) — Nel Hartwood raises the ice lantern into a squall while a second flame shines green below her copper pipe. SHA-256 `863a020b261d96c8280b04b1a83c2ee743a4cd1e6224b070942adfa3526d2613`.
-- [Alwynn Rusk](../site/factions/white_wells/alwynn_rusk.png) — Alwynn, his white moustache curled into twin spirals, offers a split fig from a wicker basket thick with wet moss. SHA-256 `59e94bf53bfa05b98943b4e3aa5405040c9710b54a05469f94c84263b06711cb`.
-- [Renna Vale](../site/factions/tide_mothers/renna_vale.png) — Renna Vale raises a hand bound in red cord. Below a cloak of three layers of lace she carries a ring of keys, turned away from a stormy sea. SHA-256 `29334257babbeedd977188be92bc6d89cf7e472b89e26d25b39de0008226fad3`.
+- [Nel Hartwood](../site/factions/rime_watch/nel_hartwood.png) — Nel Hartwood raises the ice lantern into a squall while a second flame shines green below her copper pipe. SHA-256 `d6ed54757c582cdbc1d209a9b9e572042e769749bfac6a1c4242f5777a82ce82`.
+- [Alwynn Rusk](../site/factions/white_wells/alwynn_rusk.png) — Alwynn, his white moustache curled into twin spirals, offers a split fig from a wicker basket thick with wet moss. SHA-256 `f74a5460d1fda86451346319b3d0b8d68f06814fc2897a00e073a55ca02c7fd2`.
+- [Renna Vale](../site/factions/tide_mothers/renna_vale.png) — Renna Vale raises a hand bound in red cord. Below a cloak of three layers of lace she carries a ring of keys, turned away from a stormy sea. SHA-256 `036afa305271886644cdde08d2282c9295422b0104424a0d8c7546bc322a0acf`.
 
 ## The seventh horizon
 
@@ -218,7 +218,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 - [Saela Ryne](../site/factions/brine_caravan/saela_ryne.png) — Saela Ryne holds six brass mule bells and a seventh crystal bell suspended inside a wagon wheel. Salt has cracked her blue goggles. SHA-256 `47485a0eb1c4c817d287e4755d96fd7f943342727e8ebaf23889bb0786665001`.
 - [Idra Keat](../site/factions/glass_witnesses/idra_keat.png) — Ivory-eyed Idra Keat smiles under her crystal-studded braids, holding a cracked silver mirror and reading beads of raised ink by touch. SHA-256 `0470e7efb0ce425ad17e64c25fdc488a9f3c10d99ba3a7fdbc0de0d086d0cd16`.
 - [Wendell Vick](../site/factions/fen_post/wendell_vick.png) — Wendell Vick inspects a fan of six letters by the chapel canal, red sealing wax still clinging to his fingernails. SHA-256 `a0373ccde12d72587745b5ddb1da50cdbdf8731233eec1123f4f6d22a68ef9f5`.
-- [Iva Suttle](../site/factions/penny_mourners/iva_suttle.png) — One cup of blue ice rests on Iva Suttle’s tray, five others at her waist. A green cord secures her cracked spectacles. SHA-256 `ec2db963300b72404b2d43dfe97381efab4c2b79ba8c3bece0fd44b93445c7bf`.
+- [Iva Suttle](../site/factions/penny_mourners/iva_suttle.png) — One cup of blue ice rests on Iva Suttle’s tray, five others at her waist. A green cord secures her cracked spectacles. SHA-256 `dde282875fd4654bae805296a22b2ab8762606d7a15ad0f3ff018857b386e8ad`.
 - [Olo Bestwick](../site/factions/bitter_guard/olo_bestwick.png) — Olo grips the shoulder strap of his sack of waxed petitions and raises one scroll over his bandaged feet. SHA-256 `fee93713dbfd2f2b8d0791757d104abd42c72473f08866328349146155325c12`.
 - [Orvis Cole](../site/factions/ash_porters/orvis_cole.png) — Orvis Cole looks up from a blank ledger through a wide slit in his slate visor. Ink hangs from the nib of his red quill. SHA-256 `55b775c7149e039955a3182b6235391ebcc66cd3e9f950dd593dce119f9be910`.
 
@@ -239,10 +239,10 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 - [Mott Sumner](../site/factions/noon_exiles/mott_sumner.png) — Mott Sumner stares skyward as a wooden wheel turns around a burning hub between the folds of his indigo cloak. SHA-256 `0bf2e15f090a88c137e70fd1092cad7efef3cf46a088f94e7d26282183fe3d0c`.
 - [Orin Wakefield](../site/factions/lock_brethren/orin_wakefield.png) — Orin Wakefield holds a long brass pipe and a lace handkerchief. His scarlet shoes show beneath his blue robe and gold wave trim. SHA-256 `b3447c6db513a9fe1082dc52362d1bdae4a873b142f688c8e1991cbe89bcd833`.
-- [Merrin Dale](../site/factions/pale_assize/merrin_dale.png) — Merrin Dale raises a brass flower between burnished fingers. Its pastry mould rests in her other hand beside a bundle of cinnamon. SHA-256 `33c263ae66e5593aeb2d93a48aa08ed6194ffffcf6ac3dace683d22a166d59d6`.
+- [Merrin Dale](../site/factions/pale_assize/merrin_dale.png) — Merrin Dale raises a brass flower between burnished fingers. Its pastry mould rests in her other hand beside a bundle of cinnamon. SHA-256 `d2f79080915b13d6055c4a24262a4e24549211665a965e1cca3f3f5a149486f4`.
 - [Gill Yander](../site/factions/chain_divers/gill_yander.png) — Gill Yander stands in the flooded hold, brass hoops around his ankles and the tiny blue cabin of the Fallow alight in his palm. SHA-256 `9654dbd0a2499d760d4af0ebff5ce2327c6686c2621ec1e7b3bd2ad0cb75843c`.
 - [Dissy Elder](../site/factions/cinder_vigil/dissy_elder.png) — Dissy carries three rejected blankets and a cross stamp. Pink cheeks and tear tracks show through a mask of soot. SHA-256 `6cf91beb28d62e15af0c353d624b4d0088056d4ae51c3c059737fb3c5496c033`.
-- [Kessa Dulm](../site/factions/root_choir/kessa_dulm.png) — Kessa Dulm raises her hand to listen in the cellar orchard. Rows of iron keys are sewn into her green skirt below a golden sash. SHA-256 `5694096af30c03cfaee489f4cf0843e549f4fe69d6bd252a9744517713c5c6ef`.
+- [Kessa Dulm](../site/factions/root_choir/kessa_dulm.png) — Kessa Dulm raises her hand to listen in the cellar orchard. Rows of iron keys are sewn into her green skirt below a golden sash. SHA-256 `0adc4c2113dbae2dfaea149506d1a42ef229af42f88e0eb49c8dc2cf78b8eac5`.
 
 ## Names read aloud
 
@@ -251,20 +251,20 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 - [Missus Dread](../site/factions/ninth_hour/missus_dread.png) — The three-eyed keeper of court silk holds a screaming length of crimson cloth beneath a blue glass throat full of captive voices. SHA-256 `8ab1a9b29cc2ff17804f47f7a5e47e31ecf6b03b9310b7329638adda24594de1`.
 - [Pith Adder](../site/factions/ninth_hour/pith_adder.png) — Pith Adder grins under a forked nose and an inverted iron halo. His errand bag bulges with scrolls above a lantern shaped like a cage. SHA-256 `9552e53648bfca70dec074a88c3992259e28ccf169ff5ef7de5c18994347cc94`.
 - [Garn of the Quench](../site/factions/ninth_hour/garn_of_the_quench.png) — Garn of the Quench carries a steaming bucket below a nail-studded iron halo. A white eye boils beside a black socket. SHA-256 `bb265a73e4199550a3c7840d5eb069889df38e38fee978567c2f19aefdcc0ce3`.
-- [Hewin Cot](../site/factions/order_of_the_last_bed/hewin_cot.png) — Hewin Cot holds a tiny bunk bed beside his cone-laden pine beard. A glow shines through the lower bunk into his green glass eye. SHA-256 `380ccf4c8407ed4032524b8eb844219155f0bdc663002cf3f1a60567699e2d96`.
-- [Talla Skep](../site/factions/order_of_the_last_bed/talla_skep.png) — Wool wraps Talla’s wind-burnt cheeks as she hurries through the arch with glowing bricks in iron baskets. SHA-256 `4e595b1c26beb0890591a6a44270e16e2ceafc2d8e337a06c4719d2718878a26`.
+- [Hewin Cot](../site/factions/order_of_the_last_bed/hewin_cot.png) — Hewin Cot holds a tiny bunk bed beside his cone-laden pine beard. A glow shines through the lower bunk into his green glass eye. SHA-256 `89cc3d991277c2dac6f7af199b5a42ab8bb7a10ac51fbb5de3d6bf956151ea92`.
+- [Talla Skep](../site/factions/order_of_the_last_bed/talla_skep.png) — Wool wraps Talla’s wind-burnt cheeks as she hurries through the arch with glowing bricks in iron baskets. SHA-256 `ab74d6792a867c5dbfe20a4dfc3f98db2784ac4a392e5b0c4a9395671e290720`.
 - [Brig Malvern](../site/factions/order_of_the_last_bed/brig_malvern.png) — Brig Malvern reads a stack of missing person notices by the steaming copper, his free hand resting on a slotted oak paddle. SHA-256 `0d3b8364e7e6298dbdfbc5b0a81071ad871a639c66c603688abd7c92720d1367`.
 
 ## The absent husband
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six witnesses to a wedding beyond the harbour chain. The Blender models and their motion are authored separately.
 
-- [Hira Talc](../site/factions/pelt_court/hira_talc.png) — Hira holds up a penny above the pair of occupied boots in her breast mirror. A blue polishing cloth falls from her other paw. SHA-256 `013cfad63db4eefba64f94e599cbfc1d59b1a9b24d95eb3920bb4749b380e141`.
-- [Orren Rooke](../site/factions/pelt_court/orren_rooke.png) — Orren Rooke holds two entwined rings on his baton. Folded papers with red seals line the hood around the African grey parrot’s black bill. SHA-256 `dd1ed28ea8280766d4cf78166475719ce9269ed35648c0db4d9d6a63d099fc5e`.
-- [Bera Driftwick](../site/factions/pelt_court/bera_driftwick.png) — A spotted harbour seal holds a gold wedding band on a red cord above the quay. Six brass keys hang from her short navy jacket. SHA-256 `4c252cd1d8a6937227e50374a1adb22029d94086685f61b6c36b448b83b29a8b`.
-- [Pippa Valeglass](../site/factions/pelt_court/pippa_valeglass.png) — Pippa Valeglass, a pale fennec fox seamstress with a rose eye patch, carries a blue parasol embroidered with a map of the wells. SHA-256 `1c072f49707420f2355aea7c28ae8ae51078f90b3f2df11fbcc3d6c768b8426a`.
-- [Gannet Olvey](../site/factions/pelt_court/gannet_olvey.png) — A pale oryx in embroidered teal studies a tiny gilt buckle and the worn leather boot in his other hand. SHA-256 `584dc30a84500606f2597a9b780454d7dc07ccadbe85d96276b9da8e09dca52c`.
-- [Jannic Bore](../site/factions/pelt_court/jannic_bore.png) — Jannic Bore holds a pierced water share above his striped robe as widows queue at the well with their empty jars. SHA-256 `17ec54b0d0d43b85efbdcbf28e44e839488b46813e8cf87f416f8f1ce80725d0`.
+- [Hira Talc](../site/factions/pelt_court/hira_talc.png) — Hira holds up a penny above the pair of occupied boots in her breast mirror. A blue polishing cloth falls from her other paw. SHA-256 `230893ed9919f2aedeead87d5a8f98a29cb87608b45ceadd721b695f819beb16`.
+- [Orren Rooke](../site/factions/pelt_court/orren_rooke.png) — Orren Rooke holds two entwined rings on his baton. Folded papers with red seals line the hood around the African grey parrot’s black bill. SHA-256 `072f81caaeb15959564efe031224e476c0431f8eb3618b6192b1e01a3a14743c`.
+- [Bera Driftwick](../site/factions/pelt_court/bera_driftwick.png) — A spotted harbour seal holds a gold wedding band on a red cord above the quay. Six brass keys hang from her short navy jacket. SHA-256 `0b54a90b975a35a8ca1c0895f3d23f3f9e5ac5ab2b79ecf2b028f38a67ac44d8`.
+- [Pippa Valeglass](../site/factions/pelt_court/pippa_valeglass.png) — Pippa Valeglass, a pale fennec fox seamstress with a rose eye patch, carries a blue parasol embroidered with a map of the wells. SHA-256 `b4d51587a3731efea5ce2a81d1efa46bb5cc33da8738a7af30a8b9587a6eac17`.
+- [Gannet Olvey](../site/factions/pelt_court/gannet_olvey.png) — A pale oryx in embroidered teal studies a tiny gilt buckle and the worn leather boot in his other hand. SHA-256 `c260c8007f2c3985b7e86b8e5bf1528439cb3c1ff8365443b863c856d75c99f2`.
+- [Jannic Bore](../site/factions/pelt_court/jannic_bore.png) — Jannic Bore holds a pierced water share above his striped robe as widows queue at the well with their empty jars. SHA-256 `a32fc596a2142cee67a25067f1cb7315e7795f988e39a783e9db330690de7382`.
 
 ## The measure of a day
 
@@ -272,10 +272,10 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 - [Marda Fennel](../site/factions/ember_ledger/marda_fennel.png) — Marda holds up a brass balance. A wedding band rests on one pan and a mound of flour fills the other. SHA-256 `f002c24a9657536654e1cdc4039d9abd30ea127c0d3965d1a8a18f9a2865193e`.
 - [Jora Linnet](../site/factions/bell_wardens/jora_linnet.png) — Jora Linnet balances a black rook above a brass sundial. A white streak crosses one brow, and red rope coils around her bell hammer. SHA-256 `0f3b6b3430d20275c7d9816d6bb14fa49920969828d6edafddce5b7117412c8e`.
-- [Hilde Briar](../site/factions/reed_sisters/hilde_briar.png) — Hilde wears a crown of nettles above purple lips and carries a single golden reed beside a seedling in a bowl of dry clay. SHA-256 `5a88cb8eed054c5f723d38b18526b1fee5db534903506688bdeba99687e909fa`.
+- [Hilde Briar](../site/factions/reed_sisters/hilde_briar.png) — Hilde wears a crown of nettles above purple lips and carries a single golden reed beside a seedling in a bowl of dry clay. SHA-256 `9e28d34d4822c942197d8e910ea9105f6415af9c68f311dba4ac3a338f27a36b`.
 - [Theron Clout](../site/factions/cinder_compact/theron_clout.png) — Theron Clout wears two rings on a cord and a coat of sealed commissions. A red quill trails a long floating order while flame licks at an open cupboard. SHA-256 `a39750b4002505662f1ff3f6d66eb8000bcc8a9a385386db90e04bc8abfa6f9d`.
 - [Rinna Cowl](../site/factions/exact_word/rinna_cowl.png) — Rinna listens to one suspended raindrop under a copper gutter while holding her book against an indigo robe. SHA-256 `6e331f703a512234452d100fb493c6da874b9a9b92e81c5d48704965d2f91cbf`.
-- [Tallis Grebe](../site/factions/unwritten_roads/tallis_grebe.png) — Tallis Grebe raises a small carved house in ink-stained fingers. Her other hand grips a silver ruler beside the long survey table. SHA-256 `cbae9123120d766544d7c8018d2f611cd709449ce9090c2313f619d995cf3e4c`.
+- [Tallis Grebe](../site/factions/unwritten_roads/tallis_grebe.png) — Tallis Grebe raises a small carved house in ink-stained fingers. Her other hand grips a silver ruler beside the long survey table. SHA-256 `be7ec983f83faaf8c9fdab3df4554fbb16780a0c2f6e96f4341d554fcf8d788e`.
 
 ## Forty suppers
 
@@ -284,8 +284,8 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 - [Vesta Shore](../site/factions/grave_tithe/vesta_shore.png) — Vesta balances a roll of shrouds on one shoulder and holds a fan of unsent letters. The company cart waits in the firelight. SHA-256 `b450042193ecf08529551b5b1c38027d201f17f21e4b0b1a2cc7a900eebfa25f`.
 - [Aurelian Ness](../site/factions/lucent_synod/aurelian_ness.png) — Aurelian Ness cradles a tiny sun before the Synod furnace. A gilt mask frames his blistered nose, and rows of smoked copper pipes rise above his mantle. SHA-256 `dfef522fadc8271eee621edd78c0b49d2f8872d0976b1dfe5d8cc33eb2e537db`.
 - [Vassu Pearl](../site/factions/charnel_night/vassu_pearl.png) — Vassu Pearl bears a village behind a doorway of wet black teeth and moonlit pearls. His other hand holds a mason’s trowel. SHA-256 `16192010ab8b10ab56994e38071040df8f5eb375395cdf77e7576ac4bddbe839`.
-- [Elske Fray](../site/factions/the_afterward/elske_fray.png) — Elske Fray cups her ear in the wet washhouse. A second hand presses out of a fan of pink pleats behind her. SHA-256 `09bd6222cfc700747ea8fa9dbd06d1297990302461f6b741949956327e078f37`.
-- [Davy Ettle](../site/factions/root_choir/davy_ettle.png) — Davy raises a finger to his split lip and offers a bitten pear with rows of teeth in its golden flesh. SHA-256 `a590b0e01b8b4fe0c224bfbb998409f37f618f1a7a57514fa67cc9a7a0ccace3`.
+- [Elske Fray](../site/factions/the_afterward/elske_fray.png) — Elske Fray cups her ear in the wet washhouse. A second hand presses out of a fan of pink pleats behind her. SHA-256 `641c9e8d897210d65a8544d516394ad22837285bea1452a6c81a274ef37975f2`.
+- [Davy Ettle](../site/factions/root_choir/davy_ettle.png) — Davy raises a finger to his split lip and offers a bitten pear with rows of teeth in its golden flesh. SHA-256 `6b6fbcde0281f24451469cc63b8ebf07d94b9beae7c8e9449edf6e4f5c9d5f3e`.
 - [Horace Gild](../site/factions/mile_widows/horace_gild.png) — Horace Gild holds a bowl of broth in his black riding coat, turning from his silver eagle cane to watch a woman in the rain. SHA-256 `07e1134366eab89fb474116ed63c22b061320190160856e1129fbb4f1421f73d`.
 
 ## The waterline
@@ -293,9 +293,9 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six witnesses on the coast and in the wastes. The Blender models and their motion are authored separately.
 
 - [Ida Swanne](../site/factions/drowned_pilots/ida_swanne.png) — Ida holds out empty hands in lace gloves while a gull balances on her wrist. Her traveling case hangs at her hip. SHA-256 `0940a701dc4d7be4955e2c239dee8ba85588aef46fed07755a95e92f7ced1163`.
-- [Sivert Coil](../site/factions/rime_watch/sivert_coil.png) — Sivert Coil bares a chipped tooth under a red wool cap, with a blue ice lamp and splintered oar held against his oversized ochre oilskins. SHA-256 `7d80576e4e83e50495b88228f24e49aa187a2e1cca0d4e82e4bb113f00e87204`.
-- [Kilda Merren](../site/factions/white_wells/kilda_merren.png) — Kilda peers over her mother’s round spectacles, chalk in hand, between the falling water marks and her cedar rod. SHA-256 `e0ff342ec2504633df883be1dee6f0d119f159e9a389229a3d5d01e04766fd18`.
-- [Tammie Bolt](../site/factions/tide_mothers/tammie_bolt.png) — Tammie Bolt of the Mothers of the Ebb wears fine gold rings and carries an ember iron as wet shadows creep across the white sheets. SHA-256 `3174dc9d199dd3c301ed58348ac76d40be047cf8ca8ae230435e9e508a968388`.
+- [Sivert Coil](../site/factions/rime_watch/sivert_coil.png) — Sivert Coil bares a chipped tooth under a red wool cap, with a blue ice lamp and splintered oar held against his oversized ochre oilskins. SHA-256 `b901d2eea208cc45c63f88dab8644fe5b956acf00c3bd852740678061dbf63fa`.
+- [Kilda Merren](../site/factions/white_wells/kilda_merren.png) — Kilda peers over her mother’s round spectacles, chalk in hand, between the falling water marks and her cedar rod. SHA-256 `a8d4dedaa0a3fe606fe65894dde20dd161a29f32989de39067fe12d7fcb9812a`.
+- [Tammie Bolt](../site/factions/tide_mothers/tammie_bolt.png) — Tammie Bolt of the Mothers of the Ebb wears fine gold rings and carries an ember iron as wet shadows creep across the white sheets. SHA-256 `70867e0c04225360f0c1f739d69e72337005a1c175eccb5207ce0697c2dad6ad`.
 - [Innis Dove](../site/factions/brine_caravan/innis_dove.png) — Innis bows under a broken wagon wheel, one hand gripping a turquoise bottle and the other a crook strung with gourds. SHA-256 `45f3c0d52969a40a21cd41bb04c02d54ae6823685e6429326d86b5b5cf804d5c`.
 - [Ulan Wroth](../site/factions/glass_witnesses/ulan_wroth.png) — Ulan Wroth lifts a cracked mirror between long gray fingers. A bell hangs in the glass above his rolled leather apron and salt-dusted shoulder. SHA-256 `c176bb9b3f77cf717cf0d2c444985e8c153ae701077823d1d23a175c77004d16`.
 
@@ -304,11 +304,11 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six keepers of letters and measures. The Blender models and their motion are authored separately.
 
 - [Cissy Creel](../site/factions/fen_post/cissy_creel.png) — Cissy grins between two lit rushes. A face rises from each flame and quarrels with its twin above her straw hood. SHA-256 `461fd3852af40159867988acdc21305256ff1c396f51bf0ee60761534b051721`.
-- [Ewan Prell](../site/factions/penny_mourners/ewan_prell.png) — Ewan Prell raises a bent penny in white gloves. A black tear crosses his cheek above a linen ruff, and his other hand steadies a seven-wire counting frame. SHA-256 `2afbe22b705d3ca2f3c42bc197845cfc7bea07757a72e15c3262b8d8cf3634e8`.
+- [Ewan Prell](../site/factions/penny_mourners/ewan_prell.png) — Ewan Prell raises a bent penny in white gloves. A black tear crosses his cheek above a linen ruff, and his other hand steadies a seven-wire counting frame. SHA-256 `05083e00618b9703b3780be9331b1368ffaf31178131e2d39bff356493091104`.
 - [Wilma Gale](../site/factions/bitter_guard/wilma_gale.png) — Wilma Gale raises a spotless ladle above bloodshot eyes while keeping the captain’s covered meal steady on her palm. SHA-256 `0082f9be31585b450b96b7a4c0e457cb82323412c135f8e712e88660ca9c3f74`.
 - [Githa Sway](../site/factions/ash_porters/githa_sway.png) — Githa Sway, the red-nosed cane lender, carries seven carved walking sticks on her back and cups a green cutting in a cracked pot. SHA-256 `3293feefcd139f38cb3c763eeb9d7308c3599134b36ec123bb437d2deadc4486`.
 - [Tella Pave](../site/factions/lock_brethren/tella_pave.png) — Wearing a yellow rain cloak and glass bangles, Tella smiles through the gap in her teeth and lifts a brass water clock. SHA-256 `8b9a25d44d6209272059bb76a43ef0fba30c5b48235f6a1240382fb3e933757d`.
-- [Taro Glen](../site/factions/pale_assize/taro_glen.png) — Taro Glen holds a tiny white mouse on his palm beside a gold assay weight. Two more mice peer from his many-pocketed coat. SHA-256 `e4234b765ec566d15f2a981311bb24453e6076c7c1a861addb81f1642c40b991`.
+- [Taro Glen](../site/factions/pale_assize/taro_glen.png) — Taro Glen holds a tiny white mouse on his palm beside a gold assay weight. Two more mice peer from his many-pocketed coat. SHA-256 `4a198bce4c583d959b6628010bf3ecee9e25ee2d8bdf6e4d6ccc027a4221a6f1`.
 
 ## The violet line
 
@@ -330,7 +330,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 - [Janna Gooden](../site/factions/noon_exiles/janna_gooden.png) — A shadow under the rush hat of Janna Gooden holds five bright red fingertips toward the sun. Her sign points away from the closed gate. SHA-256 `f58ea076290f66c51e767d117da2e4a19e83d57c6664c88875a9af91d3e239af`.
 - [Lewin Spall](../site/factions/ember_ledger/lewin_spall.png) — Lewin Spall, a wiry miller with long teeth and a drooping violet cap, hugs a tally wheel. A loaf hangs from his belt. SHA-256 `48590f4d459ca947359a63bcb4b95aa95423dd1fc14a9db13790147f031abdf8`.
 - [Merrick Gull](../site/factions/bell_wardens/merrick_gull.png) — A crowned rook feeder whistles over his pointed chin and flying yellow scarf as the black bird eats from his glove. SHA-256 `3e29a44cdf3ed2c6d3a93802a550c03ac368b59f39e9bceb026325b2cf1071aa`.
-- [Osa Kemp](../site/factions/reed_sisters/osa_kemp.png) — Osa Kemp raises a leech bearing a drowned tooth above the scalloped scars on her wrist. Two glass jars hang at her side. SHA-256 `3e082cadb6db653bd5dd1f1dc52b1d8e8ec2cf11efacf6af2d0c2d70177ec4a2`.
+- [Osa Kemp](../site/factions/reed_sisters/osa_kemp.png) — Osa Kemp raises a leech bearing a drowned tooth above the scalloped scars on her wrist. Two glass jars hang at her side. SHA-256 `7469c19d33defc418170ad5023abfc1bc686f0a707704a1edd223bf5096bf72c`.
 
 ## The garden beyond the seal
 
@@ -338,7 +338,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 - [Alma Grieve](../site/factions/cinder_compact/alma_grieve.png) — Alma carries a jeweler’s hammer beside the brass door of a house lost inside the foundry. The little room is still lit. SHA-256 `7ae29174e80bcdd50eadbb36803e1abb5297ab33fb0b86abf5bf53c05f0fd415`.
 - [Mateo Spelt](../site/factions/exact_word/mateo_spelt.png) — Mateo Spelt wears a green-tipped white beard and a mason’s apron full of chisels. The stone toad in his arm lets water spill toward the lost garden. SHA-256 `fe97e159172d48d82feab34fc891fcdab28f9e8526405830be24b9e615a0977b`.
-- [Rowan Glass](../site/factions/unwritten_roads/rowan_glass.png) — Rowan holds a brass compass and a forked hazel stick in the dim northern light of the March. A long map case hangs beside his plum coat. SHA-256 `f1115cefcc6af5e192d3421d8b5f0ffd8f4077ce05b641b82ee8a9f1ae3cdde8`.
+- [Rowan Glass](../site/factions/unwritten_roads/rowan_glass.png) — Rowan holds a brass compass and a forked hazel stick in the dim northern light of the March. A long map case hangs beside his plum coat. SHA-256 `dfcbd404f1b07f2af92321eb989a86559d45d9127c57a7f3154e215a6a0a95b4`.
 - [Ansel Pry](../site/factions/grave_tithe/ansel_pry.png) — Ansel Pry wears a string of dice. In the mist beyond the grave cart, a mismatched pair of shoes carries rolled-up letters. SHA-256 `f9276c40bf5ae6971ce1ad0b8c5e417bdee182d56b972bfa9fbe9549cc3ad50f`.
 - [Lysanne Chip](../site/factions/lucent_synod/lysanne_chip.png) — Lysanne carries an abacus and the dying little sun in a brass cage. Black tally marks cover her high forehead. SHA-256 `10cfde3d04d2a246ae97f7029068eee50c54e0f047e3be75cd2837fe2bf71c98`.
 - [Harra Twelve](../site/factions/charnel_night/harra_twelve.png) — Harra Twelve holds a casket of ivory hands beneath her folded wings. A moth rests on her staff while fingers curl beneath her jaw. SHA-256 `7fda3b9d35bef3c4d4c451e25267be850e2563a59c89f15c3de79d210ad4be7c`.
@@ -350,7 +350,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 - [Verret the Slim](../site/factions/ninth_hour/verret_the_slim.png) — Verret stoops under a ruined tower full of glowing eyes. His horns pierce a white cap and his stone screams. SHA-256 `d60b3cbbee39675b62863ebb4f13c29a65ebaebdcd48a5387e422e17bbe25329`.
 - [Malda Knock](../site/factions/ninth_hour/malda_knock.png) — Nine candles burn on Malda Knock’s inverted halo. Black roses grow from the bridal usher’s mouth, and a stone swings in the broken arch of her staff. SHA-256 `dd2c57d06083722fa20c6ea27529067a5629c7f563c983a5486750b20e8470ca`.
 - [Cantor Spite](../site/factions/ninth_hour/cantor_spite.png) — Copper wire binds the three chins of Cantor Spite. A bone baton and a burning hourglass flank his gold wedding rings. SHA-256 `93c4688ba8ecf7df5b6001eee529d0b837365dc53e2abf306974aa7a553db019`.
-- [Lys Buckle](../site/factions/order_of_the_last_bed/lys_buckle.png) — Copper pins circle the white bun of Lys Buckle, who carries an empty robe and a red-ribboned white slipper with a letter inside. SHA-256 `2567d8dd02dabb9020dcf7e36c792674ad35661ffc68d1e8a820e0be5f33f847`.
+- [Lys Buckle](../site/factions/order_of_the_last_bed/lys_buckle.png) — Copper pins circle the white bun of Lys Buckle, who carries an empty robe and a red-ribboned white slipper with a letter inside. SHA-256 `c20c8276e120581fa6846d724c751205315fe5e1f680c1becd721b6a568d6e2c`.
 - [Cale Pinner](../site/factions/order_of_the_last_bed/cale_pinner.png) — Smiling under a white linen cap, Cale shows the little gold ward map he has cut in the sole of a shoe. SHA-256 `0bb61088bcdbe1e1c1de729d340a68bb74ae89fe51da658a9b86f827db4443df`.
 - [Enid Cosh](../site/factions/order_of_the_last_bed/enid_cosh.png) — Enid Cosh holds a linen parcel marked with a crimson hand print. Purple knuckles draw the red thread from her spool beneath a halo of pearls. SHA-256 `554d9db878c7663c8a04e7dd65428819be6a1cf3a794bda775f49b9a2dd9080e`.
 
@@ -358,33 +358,33 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six members of the Court of Hide and Horn. The Blender models and their motion are authored separately.
 
-- [Nim Tremain](../site/factions/pelt_court/nim_tremain.png) — Nim carries two matching name boards and a red bell buoy. Two tall ships sail by moonlight behind the puffin. SHA-256 `0c7de36f899cae7123113bf319f31fa7e7c8b39eec22fbf0a88cb6b2480c1ff8`.
-- [Ruth Sandlace](../site/factions/pelt_court/ruth_sandlace.png) — Ruth Sandlace, an upright golden-faced sea otter, wears a sailor’s cap in a braided kelp sling and a tiny pink shell in her chin hair beside a wreck. SHA-256 `41d67a47fb9511f116941fdc188ee27c9742070a781c6264cbb54e961543db45`.
-- [Cormac Muirfin](../site/factions/pelt_court/cormac_muirfin.png) — Cormac Muirfin turns a gold wedding band in the dawn light. More bands hang from the netted coat of the cormorant diver. SHA-256 `c8bf2820af3c67c3f8a3d43237cb351b4eb1b6516234e71a26610f73a4990d9a`.
-- [Dessa Cawl](../site/factions/pelt_court/dessa_cawl.png) — Dessa Cawl, a furious herring gull in a tarred hat, carries two red marriage books. A sea-green hand writes in the first. SHA-256 `2c563c0e641d718f61dc5d2b55ad389036cdbd1cf32d31ab2e6952b365d5e775`.
-- [Balin Fluke](../site/factions/pelt_court/balin_fluke.png) — Balin studies his wedding ring above a locked toll box, one long tusk resting against his sea-green scarf. SHA-256 `be0c31b14c7d61f1988181b78bfa8bbe6da7212f2f78dca8f719530b2595e4a5`.
-- [Elsin Cresset](../site/factions/pelt_court/elsin_cresset.png) — A scarred ivory bear in a midnight sealskin mantle carries the coals of twelve lost homes under a triple-tined hearth rake. SHA-256 `1ff5fc09aace83a934aa8a0186c25587fa6371c8bc8cb94e99d186ee73c1ccb3`.
+- [Nim Tremain](../site/factions/pelt_court/nim_tremain.png) — Nim carries two matching name boards and a red bell buoy. Two tall ships sail by moonlight behind the puffin. SHA-256 `777bf307eb71ba57f4558bc2f063cff3332be81dbca43b9b127c4e83c542f667`.
+- [Ruth Sandlace](../site/factions/pelt_court/ruth_sandlace.png) — Ruth Sandlace, an upright golden-faced sea otter, wears a sailor’s cap in a braided kelp sling and a tiny pink shell in her chin hair beside a wreck. SHA-256 `2e765d6ff026a206c2d90fff005552c51fa408999c4a279a95727d4e442794a6`.
+- [Cormac Muirfin](../site/factions/pelt_court/cormac_muirfin.png) — Cormac Muirfin turns a gold wedding band in the dawn light. More bands hang from the netted coat of the cormorant diver. SHA-256 `cb1b02b2887c13f3bcfe3b06f1f48fa6aeb8d7cab372a2f8460335fbdbcb4735`.
+- [Dessa Cawl](../site/factions/pelt_court/dessa_cawl.png) — Dessa Cawl, a furious herring gull in a tarred hat, carries two red marriage books. A sea-green hand writes in the first. SHA-256 `c5aa76bf19e3f47a86c649cd94fc879213d2f2b1812be5464e3289a58ba88949`.
+- [Balin Fluke](../site/factions/pelt_court/balin_fluke.png) — Balin studies his wedding ring above a locked toll box, one long tusk resting against his sea-green scarf. SHA-256 `8699ac2143d1a4cc21ef10af96cb2ff33c47d5572aa7e2875d7cfd95ab90301c`.
+- [Elsin Cresset](../site/factions/pelt_court/elsin_cresset.png) — A scarred ivory bear in a midnight sealskin mantle carries the coals of twelve lost homes under a triple-tined hearth rake. SHA-256 `53dfb144d48fa1bb788c40444305397cfc4420db49c458f70036516c66da9ade`.
 
 ## The number in the spoon
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six keepers on the road from Hearthmere to the wells. The Blender models and their motion are authored separately.
 
-- [Burt Flet](../site/factions/the_afterward/burt_flet.png) — Burt holds two china bowls and a lion knocker. A row of knuckles shadows his eyes above a drooping moustache. SHA-256 `25adcd4e19114fc62d94e15f927019c9999665b12c044991d432d0428299cf42`.
-- [Hester Morrel](../site/factions/root_choir/hester_morrel.png) — Hester Morrel, crowned with apple roots, displays a scored apple beside a tiny silver saw. Black juice runs down her wrist beneath coal-dark lips. SHA-256 `af1c1755b1f13e803367fe27c57873f3c14aebb54c17e2e8a29e55273e294840`.
+- [Burt Flet](../site/factions/the_afterward/burt_flet.png) — Burt holds two china bowls and a lion knocker. A row of knuckles shadows his eyes above a drooping moustache. SHA-256 `74ce0ff1ddcbda3691e0c49e288ed2e74ead52d869b8476689eecc90ecb95c3e`.
+- [Hester Morrel](../site/factions/root_choir/hester_morrel.png) — Hester Morrel, crowned with apple roots, displays a scored apple beside a tiny silver saw. Black juice runs down her wrist beneath coal-dark lips. SHA-256 `890089b3d566c2d7600da7e4a1544ee298dc31a5beb4ed6bcae95529bf297efe`.
 - [Emmie Hobnail](../site/factions/mile_widows/emmie_hobnail.png) — Emmie lifts the silver spoon beneath a cloudy moon. Straw ties back her plum sleeves, and a ring of forks dangles below one fist. SHA-256 `3f70877f0bfef76fe9b3dba52c866b762a3adddf90f04249a46da9b8c8a5e1e2`.
 - [Trema Vail](../site/factions/drowned_pilots/trema_vail.png) — Trema Vail looks out from under her ochre hood. A tiny ship shines blue in her lantern as her bare foot tests the mud. SHA-256 `773f8597efc0616008c83d0a42a67a38cfff87b46205f91ea754917116999ba5`.
-- [Jackel Vint](../site/factions/rime_watch/jackel_vint.png) — The magistrate in tall cork pattens raises three golden hulls on his palm, one white sail above them. SHA-256 `b40f5da01b400b9f6b65fb7935b9f9689faf41712d7d771eb4d40d4c00537e2f`.
-- [Junie Hasp](../site/factions/white_wells/junie_hasp.png) — Junie in black trellis gloves carries six fresh fig cuttings and a white grafting staff beneath a broken aqueduct. SHA-256 `980342bf20b97a2f028e2640607e296451df2e2668d4cbb71da65b1e571b191b`.
+- [Jackel Vint](../site/factions/rime_watch/jackel_vint.png) — The magistrate in tall cork pattens raises three golden hulls on his palm, one white sail above them. SHA-256 `03b9eef5aa9fcacb28853b09b7569637d42b7825f75a574541cba116bf2ff2d5`.
+- [Junie Hasp](../site/factions/white_wells/junie_hasp.png) — Junie in black trellis gloves carries six fresh fig cuttings and a white grafting staff beneath a broken aqueduct. SHA-256 `a2bd1da0b72990fec9ed922e5ff9301e6b2c5d676e2dad2aa1e110c27463e134`.
 
 ## The ninth wagon
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six passengers between the coast and Salt Watch. The Blender models and their motion are authored separately.
 
-- [Skalt Bolt](../site/factions/tide_mothers/skalt_bolt.png) — A sealskin shelters Skalt and a tower of bunks. Two birth cords trail from the shell at his chest. SHA-256 `cb90cbb05625f8fddc5d6bd58603a95af47c261e157c3ec6409a120570b4b6b0`.
+- [Skalt Bolt](../site/factions/tide_mothers/skalt_bolt.png) — A sealskin shelters Skalt and a tower of bunks. Two birth cords trail from the shell at his chest. SHA-256 `974236aa373640eedcb50e1c59c8f0e368bf45a41fc1c12791eaeea9c9b7ed22`.
 - [Coryn Flint](../site/factions/brine_caravan/coryn_flint.png) — Coryn Flint pours a copper ewer into a cracked blue cup beneath her dripping blanket. A path of other cups recedes across the salt flats. SHA-256 `08d87a9dbb375bc1e9dc80c6599fdbef532be15e112141ade340d00d080ac9bf`.
 - [Gailen Fitz](../site/factions/glass_witnesses/gailen_fitz.png) — Gailen raises a shackled hand against the light from the east pane. A square of bare glass rests over his striped tunic. SHA-256 `6d2b5c5bac706b64d17787d9346cec037b919ddf117b220d76a45b967fa71834`.
 - [Ross Farthing](../site/factions/fen_post/ross_farthing.png) — A bald seller in a yellow ruff carries a long glass siphon and a flask with a cottage reflected in its glowing oil. SHA-256 `029027fe4c74e43dd19604245a6b6ff6c14ae514647cffdee70155014a54d296`.
-- [Marn Bodkin](../site/factions/penny_mourners/marn_bodkin.png) — A man in a neat plum coat argues through blue lips with a penny raised and a stool under his arm. SHA-256 `c0d94f5e9f5d471a9c0ec92be92f8d55666edf626fa7671621e52858edfddc60`.
+- [Marn Bodkin](../site/factions/penny_mourners/marn_bodkin.png) — A man in a neat plum coat argues through blue lips with a penny raised and a stool under his arm. SHA-256 `36a22d3af7579c38eccf9e29611406075047c1f53c59dbc728c90a4ae32bf1cf`.
 - [Ilva Garth](../site/factions/bitter_guard/ilva_garth.png) — Ilva watches the salt caravan with a hooked pole in one hand and a bronze wheel with one blood-red spoke in the other. SHA-256 `c09e2c4f9f532a0a9b3f05d2ef4e97dc8ed5ee5a4084b80a4f05527d67a13e3f`.
 
 ## Breakfast at low tide
@@ -393,7 +393,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 - [Ferris Noon](../site/factions/ash_porters/ferris_noon.png) — Ferris brings a string of painted cards through the Ember Gate. A marigold survives in his iron tongs. SHA-256 `5a0102ce1a5d8dedebd12997ac8be114cfe9373c1365f2b1bffaaee6cae9dcf7`.
 - [Derrick Bale](../site/factions/lock_brethren/derrick_bale.png) — Derrick Bale grips a tarnished gate latch beneath his swollen checkered sleeve. A tiny oarless boat swings from his other hand under the sluice arch. SHA-256 `b92c13d1e3775771827ac9e7cdb8d2c87b0f26cf0fce858dff908a03c42efe51`.
-- [Odo Thresher](../site/factions/pale_assize/odo_thresher.png) — A brown mouse perches on Odo’s velvet shoulder as he raises a cinnamon-dusted sugar scoop above his judicial teapot. SHA-256 `126b1d4e789ad48156c90112f0031069259d46dd6bbedf139631f10f0a588cac`.
+- [Odo Thresher](../site/factions/pale_assize/odo_thresher.png) — A brown mouse perches on Odo’s velvet shoulder as he raises a cinnamon-dusted sugar scoop above his judicial teapot. SHA-256 `696c7f9ed21c659c7eb6879729a333d2dc134d54c711bae0ca1780681c0dec9f`.
 - [Tris Cleary](../site/factions/chain_divers/tris_cleary.png) — Ghosts steam from a copper kettle in the hand of a ferryman in a diving helmet with frost on his black whiskers. SHA-256 `c46ce2b25a9c97b5a809086b54ddc63a0a84926c443b38cb8fb3c311b186e07a`.
 - [Keir Tingle](../site/factions/cinder_vigil/keir_tingle.png) — Keir whispers into a trumpet, a moon quilt over one arm and gold clasps running down his wool coat. SHA-256 `1363aac53061fe730f6630d9fcd365f03b57534514cb82ba7ff49d693bb6fe7a`.
 - [Bree Aspen](../site/factions/noon_exiles/bree_aspen.png) — Black lace replaces both cheeks of Bree Aspen under a starry parasol. She shelters a missing traveller’s neatly folded shirt. SHA-256 `23595f41042893c0ee2adc772cc8d84e212eff2fa10bbb49d124b214df74f700`.
@@ -405,7 +405,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 - [Aster Coldbed](../site/factions/mile_widows/aster_coldbed.png) — Lavender dust covers the matron’s hands. Small porcelain houses hang among the long keys of the halfway dormitory. SHA-256 `56f02102fc3bcb7d0eae8314d2fdcdad3e89c5f5e44959fcf1159b7723297d13`.
 - [Brammel Bow](../site/factions/cinder_vigil/brammel_bow.png) — Brammel Bow raises a cluster of brass tags above the falling ash. Three faces sleep in the folds of the embroidered blanket under his arm. SHA-256 `695317dd9c74e305348695bdc51697c2cfc459ddc1093c0d9afc17622ce433b8`.
 - [Corin Wyre](../site/factions/noon_exiles/corin_wyre.png) — Corin raises one finger in the shadow of the broken dial. His white wool coat frames a black wedge beneath his chin. SHA-256 `81f7adf6d3765c5203df601be1bfa833fc74cfd6c0542c860f963e1272924e8b`.
-- [Porla Jenk](../site/factions/root_choir/porla_jenk.png) — White clay on her nose, Porla tilts an ear to one of two bowls connected by blue whispers beneath a canopy of roots. SHA-256 `387e876bd740b0e36a40849b4c8fe7504dff8e2646a700df47660277cd2bb6e2`.
+- [Porla Jenk](../site/factions/root_choir/porla_jenk.png) — White clay on her nose, Porla tilts an ear to one of two bowls connected by blue whispers beneath a canopy of roots. SHA-256 `9612eac29c55fdbcb8c1bb625b1471cb80422e736d035cfea000083f2a98d94e`.
 - [Yvette Knot](../site/factions/mile_widows/yvette_knot.png) — A stooped widow holds the gold ties of a rolled blanket, five silver needle eyes above her grey bun. SHA-256 `8653b029029748581f0644192b8112ed4e23446020bd429371de0c794612bb20`.
 - [Paul Dornay](../site/factions/drowned_pilots/paul_dornay.png) — The bronze-bearded pilot lifts his barnacled oak clapper above a green bell as the tide reaches a drowned city. SHA-256 `f6e12752c2ec753002a810f08b86b44b0f19150699dd0c80e1258400a9d76e8d`.
 
@@ -413,9 +413,9 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six witnesses from the coast, salt and fen. The Blender models and their motion are authored separately.
 
-- [Unna Rend](../site/factions/rime_watch/unna_rend.png) — Unna raises the one red lamp on the winter shelf. She carries a rope ladder above her bundle of broken rungs. SHA-256 `a5e30f5d8e55c4e9b7f9f85c6c2394b17e4fdb9d9c9595a76ccbabb654584d8b`.
-- [Merek Tin](../site/factions/white_wells/merek_tin.png) — Merek Tin balances a double-bottomed ration cup on one palm and a burnishing hammer in the other hand. Stones spill from a belt pouch beneath his pleated sleeves. SHA-256 `c5513585abbe0542ca73814658bf6079ad28f2423cf8a57daa99a0df72717c79`.
-- [Elspie Mull](../site/factions/tide_mothers/elspie_mull.png) — Blue dots encircle Elspie’s pursed lips as she cradles a pink conch. A single bubble hovers above her palm. SHA-256 `217d1a45fbeef96b37e7e594680e7943b6f3e92f3d637073fad14dd89d5cc983`.
+- [Unna Rend](../site/factions/rime_watch/unna_rend.png) — Unna raises the one red lamp on the winter shelf. She carries a rope ladder above her bundle of broken rungs. SHA-256 `fa8958ce61be3be7e09ddb9423677ec25e8de1c88e92d5b41dbc364ab2e15faa`.
+- [Merek Tin](../site/factions/white_wells/merek_tin.png) — Merek Tin balances a double-bottomed ration cup on one palm and a burnishing hammer in the other hand. Stones spill from a belt pouch beneath his pleated sleeves. SHA-256 `c8f62759dc6dcff9bf6262bea6c386b5fedbd30d31b6970513c1801fa708460d`.
+- [Elspie Mull](../site/factions/tide_mothers/elspie_mull.png) — Blue dots encircle Elspie’s pursed lips as she cradles a pink conch. A single bubble hovers above her palm. SHA-256 `c28852707499d422e4c5c8e85b2df235026d5af524897524c514fdd2216a7cd5`.
 - [Dovet Clove](../site/factions/brine_caravan/dovet_clove.png) — A merchant in a salt-crusted mantle presents a fan of smoked lenses below the twin burns under his blue eyes. SHA-256 `edb165e5d0f3a44eebd9d9b8ccef500c8bfdb3fc2028151bf48a0cb7a2e46d8f`.
 - [Suvi Brant](../site/factions/glass_witnesses/suvi_brant.png) — Four eyes look out of the custodian’s mirror beneath a silver chain veil. She holds four wedding rings on a velvet cushion. SHA-256 `cc9a4c97a840efa20a6191a53b79abf028f79102ef720d16386601264c7da427`.
 - [Bran Lowrush](../site/factions/fen_post/bran_lowrush.png) — A rushlight above Bran’s brow catches the salt rain as he carries a lone paper scrap and a staff crowned with reeds. SHA-256 `95fdb5cafc1c52ecfbf5b4bdc8a8b16848fc078787aa564ea1d72c56109bbef4`.

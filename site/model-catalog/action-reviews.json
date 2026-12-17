@@ -226,7 +226,7 @@
   "register/maud_trefoil": {
     "sha256": "3eb6cb22d2ddf1e17480323a738f27bbdef5bb8a858228e16ffe83aecca2ad84",
     "portrait": "site/factions/pelt_court/maud_trefoil.png",
-    "portraitSha256": "c42df9923596fa8bf083fc9f009ce5a59c68227ec704f75a12943f72df16579f",
+    "portraitSha256": "a47a3cdb8c92ce4365a4b06ec355dd751388fdb1037fe28281c3a0fca7d0bf1f",
     "silhouette": "A long white blaze splits the black mask. The crimped ruff stands free of the velvet shoulder cape and leaves the fine whiskers visible. The writs and hanging wax pan read separately.",
     "rear": "The embroidered shoulder hem covers the back seam above a belt with clover studs. In profile the mantle drops into a short train. Both suspension chains remain visible in the three-quarter view.",
     "views": {
@@ -520,7 +520,7 @@
   "register/halon_breck": {
     "sha256": "bbcac0109acaf5eb54cd510a6e67f1564a163530e5cd0ba8045c3b37e4d32df7",
     "portrait": "site/factions/pelt_court/halon_breck.png",
-    "portraitSha256": "a48af94ccb88dd38b266bdefd947244f9e2d72cdf75a6aa1f0414f2a11f60c6a",
+    "portraitSha256": "090b11c1c3caa5ad4066a66d7f53d04e1542fe6b7354350adaa55a23da98be32",
     "silhouette": "The clerk holds a red wax print beside the dark eyes and grips a roll at his waist. Three copper thimbles hang from the folds of each turned sleeve.",
     "rear": "A long brush projects from the back of the green robe and curls forward above the stones. The profile separates the raised nose from the wax, with the parchment upright at the far wrist.",
     "views": {
@@ -534,7 +534,7 @@
   "register/vessa_spurway": {
     "sha256": "911c54598b59f44b9dfc694a0b12d9761a648fb5034eef03a96d805c3c64d619",
     "portrait": "site/factions/pelt_court/vessa_spurway.png",
-    "portraitSha256": "049722ecfc2b10b8c6fd505194543998165d6271e6eeeaaa8e8fd70c7277c34e",
+    "portraitSha256": "c31a2c995ee1417f918db9f63d8606e158273bffb12ae61abc78223e12af4d0b",
     "silhouette": "A mourning ribbon streams from the ear above the hand displaying a nail. A gloved hand closes on the trumpet and the flared bell clears the skirt.",
     "rear": "The nape rises between gold-edged folds of the cape. From the side the high collar encloses the neck and the folds of each sleeve settle over the glove.",
     "views": {
@@ -954,7 +954,7 @@
   "register/oris_clegg": {
     "sha256": "3546c0f8e8dfc46273547e0f25c685617f4a561b50571f785437ed54047ac6ef",
     "portrait": "site/factions/pelt_court/oris_clegg.png",
-    "portraitSha256": "629f001e3802ef6c96d3f20162ecc9bc283520b4e9455019b9675ca303df5dc8",
+    "portraitSha256": "bfc2f504be79cc6f4c7a62833b30e1dcf3a8703278e81abaa04fc6cc95a898ed",
     "silhouette": "Short pale tusks flank the snout. A slack loop runs from hand to hand below the brass buttons.",
     "rear": "Rope loops cross the right shoulder and hang clear of the curled tail. Split hooves support the forward lean.",
     "views": {
@@ -968,7 +968,7 @@
   "register/dilla_crimp": {
     "sha256": "d22f51f8aa9c3afdea0be4f9cf8058756d69ec429b847e0e0ec14ae6a22d9d46",
     "portrait": "site/factions/pelt_court/dilla_crimp.png",
-    "portraitSha256": "aedb84a4b348d677cac30d8643cce311a06e1749c1f44b42ebcd8a25f4387b24",
+    "portraitSha256": "5e0b3d19313791f851a1c7656f6a9795b871272435e9c5fcca60c72de39db7a6",
     "silhouette": "One quilted hand raises the wax close to her muzzle. The other holds the hinged tin clear of the apron.",
     "rear": "A broad red brush turns inward at its tip. The quilted coat and belt show under its arch.",
     "views": {
@@ -1766,7 +1766,7 @@
   "register/ferran_wheal": {
     "sha256": "890f948cfc9c6aa3f721a1d62390336c1b9cf6812b3b8be42cbae1e1287329ec",
     "portrait": "site/factions/pelt_court/ferran_wheal.png",
-    "portraitSha256": "8fdd00f823b1fbd124f13b8f4a6799e09583a1ce3aa3af4c1a567eeb8d3423f8",
+    "portraitSha256": "58d8f23f844c5ecae982e0df7b473c55064786bd15b7d1565670c682aca7688f",
     "silhouette": "Two ringed braids hang over the split apron beside a stoppered bottle.",
     "rear": "Long locks run down the spine between the horns and the cloven heels.",
     "views": {
@@ -1780,7 +1780,7 @@
   "register/nelle_latchford": {
     "sha256": "8cb3ed72947c39cbfd7eeb4c0067609ecae967a8c9ca2b4a131806d6a506fc28",
     "portrait": "site/factions/pelt_court/nelle_latchford.png",
-    "portraitSha256": "cb0d132107fb0a499d3a41ee29919d3fb39e26aa021fe849c4184ea889a36e24",
+    "portraitSha256": "39ed8e1a3bcecc4efd8a120d4f247c0d2c463ec8fe2bcafbbff502f2257fa8f0",
     "silhouette": "One long ear folds above the brown face. Both paws curl over the kettle handle.",
     "rear": "Long folds of the veil contrast with the ragged hem of the rose gown.",
     "views": {
@@ -1822,7 +1822,7 @@
   "register/batty_latchford": {
     "sha256": "3ba35d6a7395893a731bf9063293dd8e224e66e123451f9becc7e36c69c93fb5",
     "portrait": "site/factions/pelt_court/batty_latchford.png",
-    "portraitSha256": "1b8b6b8a800814cc34363bebfd4520167d578bb1c6655934a5157df3e50800d5",
+    "portraitSha256": "ea132e0190ad2b139e38e96987c03e5443ced2065650fd993315c015de1075ae",
     "silhouette": "A floury apron hangs below the blindfold. Batty balances two loaves beside the high wooden peel.",
     "rear": "The split hem of the vest falls over russet breeches and wrapped boots.",
     "views": {
@@ -1836,7 +1836,7 @@
   "register/winna_chett": {
     "sha256": "858a048e20f976fb3221fc81ca2f9a205c38ad012030426d80ac78e46e9eccc4",
     "portrait": "site/factions/pelt_court/winna_chett.png",
-    "portraitSha256": "d9cd81f8929c0335b03eb9a221d825d53aad361da7a74f589dd1c82ccc260127",
+    "portraitSha256": "b42bc188d8de07f852057b9eb06b9a08afb26d8f7a26701084bce8fd91fd7aaa",
     "silhouette": "A narrow strip of lace unravels over the stack of linen. Both eyes clear the veil.",
     "rear": "A scalloped veil hangs above the fluted blue skirt and its lace border.",
     "views": {
@@ -1850,7 +1850,7 @@
   "register/joric_loam": {
     "sha256": "27e69c15b3df422c2d945c59725e1b557e99f4179f5545fb190b57583d07da0b",
     "portrait": "site/factions/pelt_court/joric_loam.png",
-    "portraitSha256": "e946371492e754247bd493e0bf7a070e41360bb75be22a475542d42aa1091fbf",
+    "portraitSha256": "957d384f7e196fd993fd28f7f3f8d32332d9857235941b00861b16029a8c909e",
     "silhouette": "A pale eye shines under the hood. The two hands frame the knotted sash and folded brush.",
     "rear": "The slate feathers overlap the collar and part around the trailing coat.",
     "views": {
@@ -1864,7 +1864,7 @@
   "register/alma_fenning": {
     "sha256": "20b38844af3cc55f260a8d6b65ea79f5beb301b0180126b2ac518519f4dbacc2",
     "portrait": "site/factions/pelt_court/alma_fenning.png",
-    "portraitSha256": "6559bdfc33ca89b9812e74f5c702aeeccf6d5d1713cabcd98e933338b8c2d8b5",
+    "portraitSha256": "3fa9cef4ec328d155b386d6acf155c37c2d6cfd465e0be725ba9d4b09516aef5",
     "silhouette": "Alma clasps a gathered purse with two spoons crossed against its face.",
     "rear": "A hooked tail curves around the pleated rust skirt below a high green collar.",
     "views": {
@@ -1878,7 +1878,7 @@
   "register/griff_thatcham": {
     "sha256": "c730dd5ad235820a1eaad250ce40c576248a9b2c9ee5bb25d5facf2933cb5460",
     "portrait": "site/factions/pelt_court/griff_thatcham.png",
-    "portraitSha256": "a6c1c33145976105ce65a25cbb9f8850715e2485be4d06e2d9282d8f9d171733",
+    "portraitSha256": "530786f6837858e5f5eb2ceec3284338e4e98244dfc5deae12e672febdc72516",
     "silhouette": "A low brow and folded jowls rise above a knotted stock. Two brass pans hang beneath the beam.",
     "rear": "The paneled doublet opens into a scalloped peplum above the gathered breeches.",
     "views": {
@@ -1892,7 +1892,7 @@
   "register/arda_ducket": {
     "sha256": "87a0ccb2203e15ffc61e3d5c80d3f3c7bff0390382e6214cf2a7d30dda34ed10",
     "portrait": "site/factions/pelt_court/arda_ducket.png",
-    "portraitSha256": "8d2edc624b042a2a33e4e1aab05193cf5e04827263a43ab56c6e761f63b71969",
+    "portraitSha256": "397d36116e310bc74e62fc3d34cc411a9133f6e64215ff4f99ee845cfd60f011",
     "silhouette": "A brass mill rule rests between the forepaws above an apron tied with hemp.",
     "rear": "A crosshatched paddle tail breaks through the gathered folds of the moss-green gown.",
     "views": {
@@ -1906,7 +1906,7 @@
   "register/noll_ducket": {
     "sha256": "d0c6e389f8193975ad47e7815563300ff8da61b65bc50b14f3e480748a95263b",
     "portrait": "site/factions/pelt_court/noll_ducket.png",
-    "portraitSha256": "11a2f6a3ead48ebc69978107241d17ca0d2b4e24c0facd8d9ee39c42930184c1",
+    "portraitSha256": "4bad692f7a0454b3795e40a9cbd4febfae1aac9b9d0b80a5ae78d921a9331f46",
     "silhouette": "Curls catch on the brass spoke gauge. Noll braces the curved timber across his red straps.",
     "rear": "The paddle tail swings low below crossed braces and patched trousers.",
     "views": {
@@ -1920,7 +1920,7 @@
   "register/sarette_plash": {
     "sha256": "e2a026d1eefb450820c4d08f3ab7d10326d3d74c3447e549abdfb564699b4986",
     "portrait": "site/factions/pelt_court/sarette_plash.png",
-    "portraitSha256": "3a884edec01c7ae91d1160a5e3402746295686c0bf5ea52f9417db53254ab1c6",
+    "portraitSha256": "d07f65314c8e8ec3ccfa72c1d91666af10dd634f154c53ee3b21d93f6ca4fb37",
     "silhouette": "A small water vole clutches the wrapped tablet against an indigo coat. One eye clouds blue.",
     "rear": "A thin waist cord gathers the frayed coat over the reed sandals.",
     "views": {
@@ -1934,7 +1934,7 @@
   "register/hobb_yarroway": {
     "sha256": "ec94b43ea7baeb38cf01307662bef6240890fe178daa71ee0689af72e8386b18",
     "portrait": "site/factions/pelt_court/hobb_yarroway.png",
-    "portraitSha256": "f97eaa424577d16590e4800b1367c90105d35c31d06c9242b6df858c45321794",
+    "portraitSha256": "5a9495803f89083d110fda3ca2b31401127c09ffd1f5be3365f1ff54e63edfe9",
     "silhouette": "A double crest rises over red eyes and a white throat. Both hands grip the weighted hose.",
     "rear": "Split oilskin skirts and a diagonal leather strap sit above a short brush tail.",
     "views": {
@@ -1948,7 +1948,7 @@
   "register/isca_peat": {
     "sha256": "3ff8b261f52c76835ae5bd0a57d4c4e307e5de09c913baf7aab99d086e4177cb",
     "portrait": "site/factions/pelt_court/isca_peat.png",
-    "portraitSha256": "6a091a4fcdf04d4f9e5c173da4a2c72452b19d0071f369e0077efa7b6763431c",
+    "portraitSha256": "885f43e7de14693765146cdf7001917b0310791c5a89b909ec19caa6f6e96d58",
     "silhouette": "Knots mark the hanging cord between both paws. A pair of brass tubes rests against the split coat.",
     "rear": "A long otter tail emerges below the worked border of the mantle.",
     "views": {
@@ -1990,7 +1990,7 @@
   "register/perris_hake": {
     "sha256": "2bd58ac1c0efbbfc0fd80f7a89b61d8eef017dcaca09a3455dfbde8de7e059dd",
     "portrait": "site/factions/pelt_court/perris_hake.png",
-    "portraitSha256": "186e6f44cc19395d6a1af52684512764740d647f701e456c1a6ff6cd9cd381dd",
+    "portraitSha256": "53a5e9e3c4a95b7d46d551bc4b36ad367daec488b697eb22756ec6cdca589a2f",
     "silhouette": "A brass eyepiece frames the heron’s gaze above a heavy book and a ring of keys.",
     "rear": "Long crest feathers fall behind the crossed straps and split rust robe.",
     "views": {
@@ -2004,7 +2004,7 @@
   "register/etty_glasswick": {
     "sha256": "79a338d160b27728e7656ebf9384ee93f0a5ce8dbadb337d0cc3895e7f56b5bf",
     "portrait": "site/factions/pelt_court/etty_glasswick.png",
-    "portraitSha256": "ed3aded7b50181a0234ab126ad28daca4e34af10ecc37e21b96fe967130e8dd3",
+    "portraitSha256": "b75653b4f88a5f24deab11561e2e9a27173e3b9a49b408b30ac1ebc377044117",
     "silhouette": "A pale star marks the brow above a long copper blowpipe and a green flask.",
     "rear": "Apron straps cross the rust gown above the pale brush tip.",
     "views": {
@@ -2018,7 +2018,7 @@
   "register/brant_glasswick": {
     "sha256": "7fc75e93fda5b6651819298091e954757b53b87044c29a50f2337fac7852eca6",
     "portrait": "site/factions/pelt_court/brant_glasswick.png",
-    "portraitSha256": "f26a8cd5d3222c7b0dab81e5d3c4a9faac9e080868d750a02d25f759b0d2e1ca",
+    "portraitSha256": "2973c9e26a4786b9f7a49dc871eddb87d0a3f20d3af3cc0b8a9be3eca084222f",
     "silhouette": "A scar beneath one eye cuts through grey fur above the open case and polished wheel.",
     "rear": "Apron straps meet at a brass ring above the long brush tail.",
     "views": {
@@ -2032,7 +2032,7 @@
   "register/kaia_whet": {
     "sha256": "5af780023ad9be2a3308783dd4ee79938545e91db517bc52e9bc7b1ca278a40d",
     "portrait": "site/factions/pelt_court/kaia_whet.png",
-    "portraitSha256": "548502bde7540e5f1987f2a7ca0daec36478951eb232959c46b811295639773a",
+    "portraitSha256": "35c712fda83231ee7a6cb842d474d09a74136f19a1a500de1c1633706e484390",
     "silhouette": "Golden spots shine inside the hood above a pair of stone mitts.",
     "rear": "The smooth dark tail emerges below a ragged fall of cloth.",
     "views": {
@@ -2130,7 +2130,7 @@
   "register/gorse_waylan": {
     "sha256": "30768f620e7f55a9c24f47c1fd02523fad080538f13790cb57c574a617efdc02",
     "portrait": "site/factions/pelt_court/gorse_waylan.png",
-    "portraitSha256": "654212e1c22e4e1a67f9e99ea0d139772b456c7430e07a1803bf0e4f2971e1f7",
+    "portraitSha256": "0fa92185d9b9b63c9fb86d32a8040905ba715a94a1c4a04ca3d770b3ac173fc8",
     "silhouette": "The examiner carries thirteen stamped glass drops on a curved red cord. The broken curl frames a copper eye above his chalk moustache. The burnished apron falls over the knees.",
     "rear": "Layered locks of fleece cover his nape. Two straps descend to the round brass clasp at the back, over wrapped shins and split hooves.",
     "views": {
@@ -2144,7 +2144,7 @@
   "register/merrit_knoxall": {
     "sha256": "d15562a4957d7d89a7bdf2ce5a9ae1f90e796fa28493fca1674a7c03de391c04",
     "portrait": "site/factions/pelt_court/merrit_knoxall.png",
-    "portraitSha256": "a3551408498ff7407d5a36f7661228a43a464807bd0c95f5661f3d8ea1f71ae4",
+    "portraitSha256": "b08c56e63c554b539775702f670368bf16837a57edb2c4c5941d7433dc667e8e",
     "silhouette": "Bronze lids rise over a wide, ridged lip and an expanding blue throat. Webbed feet brace below the short pink waistcoat. The bellows open between his hands.",
     "rear": "A buckled sling crosses the mended pink back, passing the notched hem to the glass jar on the left hip. Rows of warts follow the ridge behind each eye.",
     "views": {
@@ -2158,7 +2158,7 @@
   "register/sime_brockden": {
     "sha256": "f8e84e7f92e1aed10ebd4c0f7422f89dcac2ebdd256e26f0884c081b039551b2",
     "portrait": "site/factions/pelt_court/sime_brockden.png",
-    "portraitSha256": "ca5869fc4f69a639147435b648bde74ec034367eff9dc2734eb7eabe5b60d83b",
+    "portraitSha256": "783aefdbe0f5828c3f94b4ca8d875e731a70884303f856bed3180afb71f380a9",
     "silhouette": "The ridged pink snout projects beyond a hooded pair of dark eyes. Ten curved digging claws close around a paper parcel. The loose edge lifts as the orderly drives the exposed brick forward.",
     "rear": "Apron straps cross behind the velvet nape. Two cord belts hold the gathered blue coat above bare five-toed feet. The paper is a continuous fold around the underside of the brick.",
     "views": {
@@ -2172,7 +2172,7 @@
   "register/reva_sinter": {
     "sha256": "a3d6acfb8b9e7c804f2bfb0ef43a1d8f11cea1502b777b0d0daed78f7574e36b",
     "portrait": "site/factions/pelt_court/reva_sinter.png",
-    "portraitSha256": "3dbc865d482622976bb4a155c81a1583f61220088bba4905012764539cc0553a",
+    "portraitSha256": "faf475ee5711082532ec1e45bb0a7664ff6677b5796629a2e016e258e84e1f42",
     "silhouette": "Dark markings frame Reva’s honey eyes beneath a cream mane. Both paws close around a blue clay feeding cup. A small wooden horse peeks out of the stitched apron.",
     "rear": "Lacing joins the straps across the gathered red dress. The white-banded tail curls to one side above the worn red hem.",
     "views": {
@@ -2200,7 +2200,7 @@
   "register/ulla_spadeley": {
     "sha256": "c1df441ee92baf6a3140b5d986639103225725ff0eaa4fb84c5e5662058507dd",
     "portrait": "site/factions/root_choir/ulla_spadeley.png",
-    "portraitSha256": "c69920be0b91fa238235b2abcef8af425f80dd2ac954e9d5af62eb5f9dff3c73",
+    "portraitSha256": "a68e01155ec7e41ce68621cb09e939bacea5e7626a8beb895fdedbcf4503d15c",
     "silhouette": "Silver plaits fall from an indigo kerchief. A leaf swings above the pear in her palm, opposite a long ash haft with a translucent brown horn blade. The apron carries seven pears on branching roots.",
     "rear": "A folded kerchief falls to the back of the gathered bodice. Two willow baskets hang from a leather belt above the three scalloped skirts and low boots.",
     "views": {
@@ -2228,7 +2228,7 @@
   "register/harlowe_nitt": {
     "sha256": "9339fb0ef301a03d193ae0aeb77229fbc033230f1a29ceda7314e69eb5a150b6",
     "portrait": "site/factions/rime_watch/harlowe_nitt.png",
-    "portraitSha256": "46d09126198f7f2a824b83f218ad2af99890c390aa47c60f94c5c2c0271dfc7b",
+    "portraitSha256": "8997172bd87c7bfc39439d1f5e94546e7767f900f8402ff27b5ab0bf2dab2bd7",
     "silhouette": "White lashes sit beneath his shading hand. The green mitten holds a brass bail and a single flame behind cracked blue ice. A whale-oil flask hangs beside his son’s twice-knotted cord.",
     "rear": "A storm yoke with brass rivets fits beneath the fur-lined hood. The quilted coat sweeps left above cross-bound boots, with herringbone stitching around the entire split hem.",
     "views": {
@@ -2242,7 +2242,7 @@
   "register/liria_whelp": {
     "sha256": "455d6379771550cc2d0a54859b8a64adec3230bb66968fbdae0e1df286c37acd",
     "portrait": "site/factions/tide_mothers/liria_whelp.png",
-    "portraitSha256": "cb804f5ad272ebb2ebe02e7019e3f1e905a71ce0d47f1aa84ed58526047cefc7",
+    "portraitSha256": "12b7d465a18580fd059a7f35ee324bd0a75adf283d5ea7bb50e1b21dd005beb0",
     "silhouette": "Two wet knots hang from the birth cord. Liria raises her chin, measures the slack and spreads both hands apart as the strand snaps straight. Scallops, amber beads and a battered tobacco tin swing below the red shawl.",
     "rear": "A coiled silver plait winds around the nape. Fishbone stitches and a torn fringe follow the fall of the shawl above a ragged skirt and boots.",
     "views": {
@@ -2816,7 +2816,7 @@
   "register/ursella_finch": {
     "sha256": "7760118f910e31b96d6a4ca6a5d8982e42d6f39e96d2d5ac92ae18d5f468b9fc",
     "portrait": "site/factions/pale_assize/ursella_finch.png",
-    "portraitSha256": "ba4b7640d904a964c51f1ffc898084aee3365e2d2cf58e108ebd62d68077fecd",
+    "portraitSha256": "e4b08139a01531ee29af070466de1656e1eaac5d05d3b7f637df225676ffbf83",
     "silhouette": "Ursella balances a field mouse against a paw print in yellow wax. A bite is missing from the loaf in her other hand. Her wide mouth and stiff pleated bib sit between two silver coils.",
     "rear": "The chains of office meet in a barley clasp on a sable cape. Gold piping divides the claret sleeves. Beneath the girdle, twin rows of braid follow the box pleats around the train.",
     "views": {
@@ -2844,7 +2844,7 @@
   "register/vesta_sill": {
     "sha256": "3429c9da4104f43dfff01241bfc1ee936c882090f491128f41e8815ba4fcfc3f",
     "portrait": "site/factions/white_wells/vesta_sill.png",
-    "portraitSha256": "0471c942c29c2351bd61515922d21843549c883a504ee9588c27608b6535a4ff",
+    "portraitSha256": "e6d6ab937101a1555a4d653c4e1255055377b1c145545e205fbaca8c4b6b1074",
     "silhouette": "A broad brow under a veil of coppercloth. River glass and white stones edge the stepped collar and fill two purses. The rod has hand marks and fractional divisions. The first bucket swings below the wrist and its water tilts separately.",
     "rear": "Twin fans of hammered cloth fall from a rolled copper crest to a weighted fringe. Verdigris skirts reveal a bleached linen underskirt below the asymmetrical hem.",
     "views": {
@@ -2914,7 +2914,7 @@
   "register/belda_strake": {
     "sha256": "fbb1d3629e2521811d0dd4bd4d8fd40f8d06e439106623603c1550675c79877f",
     "portrait": "site/factions/penny_mourners/belda_strake.png",
-    "portraitSha256": "375e35e403ace78236c1e4e344060002f48119ad6e52ff4e924c92c75d3f976c",
+    "portraitSha256": "ec6924121eaf0646c040755591dd7184c2f263bae46a9cc1d4d537ae46d93d4c",
     "silhouette": "A gold molar flashes under Belda’s tall, pearl-bound black veil. Six black keys swing above a six-row funeral abacus. A gilded penny crowns her staff.",
     "rear": "Six mourning pins form a fan above the scalloped veil. Plum skirts part to reveal black pleats and chains of pennies.",
     "views": {
@@ -7016,7 +7016,7 @@
   "register/minda_lap": {
     "sha256": "8fb583378f9ed05af82becc8b73bbe84d98f537d7ba2183b92573d87a2d71f4a",
     "portrait": "site/factions/rime_watch/minda_lap.png",
-    "portraitSha256": "de00d30746c74b06dab2ef656a9f3553c20df96ad5791a5d81f1a59f612c9f3e",
+    "portraitSha256": "cbeabdbc0e4604fda62838aec45a30329842da58fecc17f74891a979159c6b57",
     "silhouette": "Pearl-studded mourning veil, paired ivory clasps and a warm-ribbed tower lantern. The keeper’s worn boots swing from the free hand.",
     "rear": "Six trailing ribbons of crêpe catch on four wind joints. Pearl drops edge the shoulder mantle and the hems overlap in three salt-dark layers.",
     "views": {
@@ -7030,7 +7030,7 @@
   "register/berm_collet": {
     "sha256": "30c946c77f1ac7ba7ff0d206f3a703e1a0a30eefdfbe4a3cb043112648530c9f",
     "portrait": "site/factions/white_wells/berm_collet.png",
-    "portraitSha256": "0af1137bdf4ad07e8ddb47c8419f90c2974cb9275cdbff3e25c791e711461a48",
+    "portraitSha256": "1ab516ece6b49767ef1b7eb710aebd0b4b7f958c84331da7a82dfbec8fb8f537",
     "silhouette": "The carver grips his cedar rod with one hand, his other hand missing a thumb. A woven conical hat sits above the braided beard and tally plates.",
     "rear": "A worn strap crosses the back and pulls taut above the satchel. A fan of twenty-seven cedar splints ends at uneven heights.",
     "views": {
@@ -7044,7 +7044,7 @@
   "register/willow_quay": {
     "sha256": "c51045e6459ec2173450f8161611fcdd88ab8f2bc803bc0e96c379420476a607",
     "portrait": "site/factions/tide_mothers/willow_quay.png",
-    "portraitSha256": "340cafc3a464402174bb407a1bad9ee1feba22da7458abec112976dff31922f9",
+    "portraitSha256": "c58ad1b57d8412637bb52ef54c6f691954df6d563e5cdf84a63df78d16a25353",
     "silhouette": "Floating hair knots into the nine rungs of her ladder. The loose ends toss behind her as the comb pulls a bright wake forward.",
     "rear": "The sea cloak tears into separate fronds at the shoulders. Kelp strings, overlapping scale caps and the return braid move independently.",
     "views": {
@@ -7100,7 +7100,7 @@
   "register/orlo_fenwick": {
     "sha256": "2882ace97c76b9a164f131b472e8dc72f012bbc0bf1f117bce9c1d9ab1d3f880",
     "portrait": "site/factions/penny_mourners/orlo_fenwick.png",
-    "portraitSha256": "e226b0ffc7c273845466dabaca2b730ecc47d1379cfeddd9222dc90a83202e81",
+    "portraitSha256": "de1deac5b8924085b042dd9ee5c8b9a092def57c0b6f970e5166e53f6d01da77",
     "silhouette": "Narrow shoulders, a collar of folded service sheets and twenty linked pennies on claret velvet. Orlo carries a caged candle and a stool with a wet paw mark.",
     "rear": "The long coat splits below the waist. The stool legs splay out from its seat and a wick flickers inside the iron cage.",
     "views": {
@@ -7156,7 +7156,7 @@
   "register/bel_crowfoot": {
     "sha256": "2586dbe7082aa9d598bf5cb558799f057a946082c01f08e75385e78b63f45233",
     "portrait": "site/factions/pale_assize/bel_crowfoot.png",
-    "portraitSha256": "b69262f595a961b697f1d9c5acad8e3fd57a6834a44190a47e2ae70fa2929cd2",
+    "portraitSha256": "d6d592b720b74398bf28369ed046d83db8f2e1f72459d3512e4b3a9a2510c0bb",
     "silhouette": "Kohl on one lid, a pinned balance on a floury toque and broad knotted forearms. The oven peel swings over the baker’s shoulder, carrying a cross-scored crust. In Victory she slips a handful of crumbs into her sleeve.",
     "rear": "Folded ties knot under the toque. Deep blue pleats part around worn boots beneath a quilted red belt and flour-stained apron with six pockets.",
     "views": {
@@ -7212,7 +7212,7 @@
   "register/jonquil_berrin": {
     "sha256": "3f3c8c352e6a23858e9648612c1f58d5e09054e8b9f41f9bebae72a8bea23551",
     "portrait": "site/factions/root_choir/jonquil_berrin.png",
-    "portraitSha256": "e044a87128f964d6aaecb77b4a17ca4d3ade3c166b129d1a93c03c4b184025e3",
+    "portraitSha256": "790151ae3e422c5868e84486aa4372549774b27e6db9fc35ad061af3c1b8da95",
     "silhouette": "Both bound wrists support the root ball. Six mouths open in succession and sing together as the sapling bows forward.",
     "rear": "A tied kit of living grafts rests on the green overskirt. Separate walking panels clear both shoes, with a free embroidered apron and trailing linen ties.",
     "views": {
@@ -7254,7 +7254,7 @@
   "register/petrel_wick": {
     "sha256": "0a5c058a58a34373835712f9bba3b14f5707cdc8e700d046b61f06fd52347dca",
     "portrait": "site/factions/rime_watch/petrel_wick.png",
-    "portraitSha256": "dd74f8d6628f99a15fcd897271f08779cfc3285f2ce8daedf2abbf86a2c6653a",
+    "portraitSha256": "31d9dcf1bea4ea0e278737f020234fef49eff67f29116b56b3630f61154857c8",
     "silhouette": "Two ice-flecked braids and a wine stain on the cheek. The singer clutches a silver fish lyre and swings a six-section sounding line as three notes break over the water.",
     "rear": "A close blue hood rises from the guard hairs of the seal mantle. The fringe follows each sleeve and the borders of the layered skirts are embroidered with silver shoals.",
     "views": {
@@ -7268,7 +7268,7 @@
   "register/ronnet_try": {
     "sha256": "058a4d06c73419048e07b63b83b2cc5d1c3cba2b66f2056dfb5c53200b859f94",
     "portrait": "site/factions/white_wells/ronnet_try.png",
-    "portraitSha256": "e7b10b779f571da00ca50304da13ccaeb78b9c480e98217fa22c35eab84da0cc",
+    "portraitSha256": "ba8796061731c9d5f8dd6853308b1a64825fad2f3e0b504330ba632fc3aabd8c",
     "silhouette": "The upturned brass cup sits at a tilt on a freckled crown. His free hand offers a single white stone while the small bucket swings from a high crook.",
     "rear": "Embroidered teal and ochre wraps drape over salt-crusted gaiters. The bucket handle and three chain links clear the upper return of the hook.",
     "views": {
@@ -7282,7 +7282,7 @@
   "register/osse_bellam": {
     "sha256": "e76adec33ea57993438be8511d92cb33e7cd99ec4e87412f1f2cdc8481b153ee",
     "portrait": "site/factions/tide_mothers/osse_bellam.png",
-    "portraitSha256": "a0f4eeb3100976a838bbee6ab02b1a666a084b5db58706096e9fedf3d9f7d64e",
+    "portraitSha256": "112b7d163e50e419fa4b25a1917651fbbf0f3533ee4ee2efbb131fbd86cbc29c",
     "silhouette": "Grey beard above two knotted cords. A fresh pink palm greets the shore while his other hand offers up the names of the next two callers.",
     "rear": "Cracked staves, bent iron hoops and ribbons of kelp hang below the cooper’s shoulders.",
     "views": {
@@ -7338,7 +7338,7 @@
   "register/sidra_weft": {
     "sha256": "758d311e5daff5b9aa14f2672f27be3732af981ca72328497d4fa1e0ee1a043f",
     "portrait": "site/factions/penny_mourners/sidra_weft.png",
-    "portraitSha256": "b2b6a5159b2e51c921dca0e77c9d6922cf273b4a33bcf47a2ea3c3ce23b190d8",
+    "portraitSha256": "1809896b5e4b3434d91362bba225853534e60ce3767afbeccc008ca479e67c30",
     "silhouette": "Pale plaits studded with pennies above the woven chair seat. The lamp swings behind the lattice and the debtor’s confession takes the form of a face.",
     "rear": "The loose ends of a cane coil hang from the three leather ties on her back. Each purse and each penny earring swings separately.",
     "views": {
@@ -7394,7 +7394,7 @@
   "register/linnet_gowe": {
     "sha256": "9e89fd7386adc7e5d7fbce27e312bf1e9550ac462e7b9d07f07b57d5d8c52292",
     "portrait": "site/factions/pale_assize/linnet_gowe.png",
-    "portraitSha256": "1617ef1700392adb4a713ea2550d2f166b0dd16b7fd5c58395460edbf5fd9f8e",
+    "portraitSha256": "44e85bc237656d85d8a3a0dc0e1975cbb0b7ee2b0a51e20a49559c12129171a1",
     "silhouette": "Linnet turns his silver brush across the crumb box. Two brown mice rise over its rim while a third, white mouse sniffs over the edge of his mantle.",
     "rear": "A line of dark arches follows the uneven hem of the gold half cape. A curling tail catches the light over the right sleeve.",
     "views": {
@@ -7506,7 +7506,7 @@
   "register/maisy_kepp": {
     "sha256": "c97162530ba4a0d071fbbba448fe4857178c3e1f566b6651401726858bcc4b4e",
     "portrait": "site/factions/order_of_the_last_bed/maisy_kepp.png",
-    "portraitSha256": "17387ce01569c76734bfc3c80d441ab50394c839193774681b4f07d3af2729fe",
+    "portraitSha256": "1e67edb745fe80619f0f87c36bd928452300715866519b45d9783045e5cb943e",
     "silhouette": "Eleven folded pillowcases tucked under a freckled chin. At the first light the linen lifts in sequence and the last warmth leaves the ninth fold.",
     "rear": "Her red scarf tails stream past a broken brass sun on a leather support. Rope binding gathers the dark blue habit at the waist.",
     "views": {
@@ -7590,7 +7590,7 @@
   "register/tavia_rindle": {
     "sha256": "683787e59e5b4840449dd59bd4f0fff0037b8c6829e539b8d79fc47148952244",
     "portrait": "site/factions/pelt_court/tavia_rindle.png",
-    "portraitSha256": "82de2139f0dccaf55bb9fa5e4c788d3ed6bf09c55bbf020e89dc2b974859fb35",
+    "portraitSha256": "9d00edcc59c4fef3f1189b8a89d9924ac658334de271c75dd37d20b9f1cce66f",
     "silhouette": "The masked washer carries a brass-bound tub of mismatched shoes. A tear runs into her whiskers. The red shoe leaps with the others as six jets of water spill over the rim.",
     "rear": "Six joints carry the striped tail in a slow curl across the violet smock. Her brush and the little doll hang under the tub on separate ties.",
     "views": {
@@ -7604,7 +7604,7 @@
   "register/dorn_crofter": {
     "sha256": "a4f062a4db16c49b54ea62dabc0486e59696b684c58e8aa9ce2f168b1c967bef",
     "portrait": "site/factions/pelt_court/dorn_crofter.png",
-    "portraitSha256": "771fcbf724fe41a5c6c0d39a30269c57c3ce523c606172d4f240871a1f097df0",
+    "portraitSha256": "ef75c1f1577084db62b9d301a00ff56346558c88fcea6550798dc3f7beccd7b3",
     "silhouette": "A stooped hedgehog in russet velvet holds a silver ladle opposite a bowl of broth. Dark claws break the rim and spice pots hang against the striped apron.",
     "rear": "A green diamond net traps a winter coat of dark and pale quills above the cook’s hunched back.",
     "views": {
@@ -7618,7 +7618,7 @@
   "register/sylva_churn": {
     "sha256": "b42b22432225e7f1333a7f9f77aa525a0a60ef72bb5c6d47c97349d883f8f346",
     "portrait": "site/factions/pelt_court/sylva_churn.png",
-    "portraitSha256": "77ba12bce8969d13a10d057a7297e1741a1f2da85deb6ad98e7221c8927b9655",
+    "portraitSha256": "e2e3e2547c891a40de81257824496d9b27632ed20cafd5148c76246cfcd50d64",
     "silhouette": "A swept crimson crown, ivory chisel bill, and brass-jointed rule at the breast of a worn joiner’s apron.",
     "rear": "A black and green fan of barred tail feathers spreads below the crossed shoulder straps.",
     "views": {
@@ -7632,7 +7632,7 @@
   "register/eckel_tyne": {
     "sha256": "1423335affb65637e865209d0e084755dd3de67b302d2e5c17e3d1033e877ad3",
     "portrait": "site/factions/pelt_court/eckel_tyne.png",
-    "portraitSha256": "815910fc67b43e36adec6dffd74e62d0c69621567623258919f2d6573053c0b3",
+    "portraitSha256": "f4fddb6d69cf969917a16fc766b3f044c6b3a7a96380fd412e7c0caefec50418",
     "silhouette": "The night apothecary listens with tall folded ears. A moth lifts from one brass pan while the other holds a measure of blue sleep.",
     "rear": "Twin membranes fan through the shoulders of a long leather cape. Claws bend back above the darker wing fingers.",
     "views": {
@@ -7646,7 +7646,7 @@
   "register/polly_chimewell": {
     "sha256": "51820f6684d687a2404cd85884170e97d506081bb7a2b4a47bdb293cad0e032e",
     "portrait": "site/factions/pelt_court/polly_chimewell.png",
-    "portraitSha256": "0d51ccd11b5482be277c70e1a61265c95354144c0a40c08cac7043f26e5cf525",
+    "portraitSha256": "9d8aaaff08233a5a55e6fff947201118f80ec4f681da102ca58ad70aa352f262",
     "silhouette": "Polly fans her yellow wing and opens a cracked ivory bill. A gold chain runs from her scarlet stole to the songbook.",
     "rear": "White crest plumes rise from the nape. The braided belt lies above a folded olive tail and a heavy pleated train.",
     "views": {
@@ -7660,7 +7660,7 @@
   "register/venna_sallow": {
     "sha256": "4893c947c7dc2f1032fd6a1d9179bbe7946169c75d05889efb7ba4308cc0b444",
     "portrait": "site/factions/pelt_court/venna_sallow.png",
-    "portraitSha256": "f7a70439b9fae9c7bed818d9380212a12b3d7993d4438f2f3c1651accd605e67",
+    "portraitSha256": "35cc6539699fae0164714e0310ce74bfd1f6749c6ae4bd1f9dbd8086c6268a9f",
     "silhouette": "Split lips and long white lashes over tearful amber eyes. She weighs a pair of worn boots against the salt left in the last pan.",
     "rear": "A torn cochineal veil catches between two distinct silken humps. Salt stains edge the layered mourning dress above the broad padded camel feet.",
     "views": {
@@ -7674,7 +7674,7 @@
   "register/prent_lowes": {
     "sha256": "0d63ae17f4936516293fb6387092c99df0df2b818205126fa2f2599249c24c43",
     "portrait": "site/factions/root_choir/prent_lowes.png",
-    "portraitSha256": "dafc87399907cd408ae790a9da58adfb87fb25d1c3eb13752a3f0821c10e024e",
+    "portraitSha256": "d492266f75d0e2dcd942a4d0347ce555a204fb33478beac0af72ffd0c4260ef2",
     "silhouette": "A white beard and smoky spectacles beneath the bell of a brass ear trumpet. Three notes ring out above the singing pears as Prent lifts the candle.",
     "rear": "Long vertical pleats in the embroidered green coat part above his boots. The wicker fruit basket and pan of coins counterbalance one another.",
     "views": {
@@ -7716,7 +7716,7 @@
   "register/nel_hartwood": {
     "sha256": "341169777a0d3042739c4755ec59b13b155a25a9deaadd333cee45e848c8528a",
     "portrait": "site/factions/rime_watch/nel_hartwood.png",
-    "portraitSha256": "863a020b261d96c8280b04b1a83c2ee743a4cd1e6224b070942adfa3526d2613",
+    "portraitSha256": "d6ed54757c582cdbc1d209a9b9e572042e769749bfac6a1c4242f5777a82ce82",
     "silhouette": "The lamp plumber holds a whale-oil cage above an elbow of green copper. Lampblack marks both folds of her chin.",
     "rear": "A broad loop of pipe feeds the shoulder reservoir. A loose scarf and two braids catch the winter wind.",
     "views": {
@@ -7730,7 +7730,7 @@
   "register/alwynn_rusk": {
     "sha256": "cedc11c1fe73c79796bd6c5294ff4a906cb4bcc63453f852748bebdd26c763e2",
     "portrait": "site/factions/white_wells/alwynn_rusk.png",
-    "portraitSha256": "59e94bf53bfa05b98943b4e3aa5405040c9710b54a05469f94c84263b06711cb",
+    "portraitSha256": "f74a5460d1fda86451346319b3d0b8d68f06814fc2897a00e073a55ca02c7fd2",
     "silhouette": "Curled white whiskers frame Alwynn’s weathered face. He lifts a split fig in one hand, resting a wicker basket against his side.",
     "rear": "Embroidered fig leaves edge the brown overcoat above russet hose. Wet moss spills across the edge of the basket.",
     "views": {
@@ -7744,7 +7744,7 @@
   "register/renna_vale": {
     "sha256": "8ab2c36215e7077ca5e584ebed9fe5a69e41b9f8dcffa3530a677b89cc631b16",
     "portrait": "site/factions/tide_mothers/renna_vale.png",
-    "portraitSha256": "29334257babbeedd977188be92bc6d89cf7e472b89e26d25b39de0008226fad3",
+    "portraitSha256": "036afa305271886644cdde08d2282c9295422b0104424a0d8c7546bc322a0acf",
     "silhouette": "White lace over sea green and tar. A scallop at her throat and a birth cord below her raised palm. Six keys describe separate arcs beneath the ring.",
     "rear": "Low dark coils flecked with silver rest above three borders of floral lace. The left skirt panel falls open below the tilted leather belt.",
     "views": {
@@ -7800,7 +7800,7 @@
   "register/iva_suttle": {
     "sha256": "27d98ecb2b15643dd106458b90885b98f80171684e1b70d03a584227d80b6121",
     "portrait": "site/factions/penny_mourners/iva_suttle.png",
-    "portraitSha256": "ec2db963300b72404b2d43dfe97381efab4c2b79ba8c3bece0fd44b93445c7bf",
+    "portraitSha256": "dde282875fd4654bae805296a22b2ab8762606d7a15ad0f3ff018857b386e8ad",
     "silhouette": "Cracks split her round lenses behind twin green cords. A sixth cup rests on her tray, frozen before the copper kettle boils.",
     "rear": "A mantle of dark velvet swings beneath the hair sticks. Copper pennies edge the shawl and swing from each raised cuff.",
     "views": {
@@ -7954,7 +7954,7 @@
   "register/merrin_dale": {
     "sha256": "b53f4c8b43bbe42316cad6624937f952a370494594a7ede5786be366fe1c5a84",
     "portrait": "site/factions/pale_assize/merrin_dale.png",
-    "portraitSha256": "33c263ae66e5593aeb2d93a48aa08ed6194ffffcf6ac3dace683d22a166d59d6",
+    "portraitSha256": "d2f79080915b13d6055c4a24262a4e24549211665a965e1cca3f3f5a149486f4",
     "silhouette": "A rosette weight gleams between brass fingertips opposite the same impression in a wooden mould. A hollow darkens her left cheek.",
     "rear": "The two folded corners of a baker’s coif stand off grizzled curls, above cream apron ties and gathered kirtle pleats.",
     "views": {
@@ -7996,7 +7996,7 @@
   "register/kessa_dulm": {
     "sha256": "9371aa32bcb6f8a28b5978bfe4772c1f65130664fa6825461a28874593f6ebdd",
     "portrait": "site/factions/root_choir/kessa_dulm.png",
-    "portraitSha256": "5694096af30c03cfaee489f4cf0843e549f4fe69d6bd252a9744517713c5c6ef",
+    "portraitSha256": "0adc4c2113dbae2dfaea149506d1a42ef229af42f88e0eb49c8dc2cf78b8eac5",
     "silhouette": "Two pale roots meet in a knot below her jaw. One hand to her ear and a pear of spectral light offered in the other.",
     "rear": "Mushroom pins rise out of plaits above a golden sash. Sixty-four iron keys ride on individual red stitches around the skirt.",
     "views": {
@@ -8052,7 +8052,7 @@
   "register/hewin_cot": {
     "sha256": "2e9d5e2dcdc7e6c73fe38b8a599f353baa6420b6827981ca31133c1e2e45a3ca",
     "portrait": "site/factions/order_of_the_last_bed/hewin_cot.png",
-    "portraitSha256": "380ccf4c8407ed4032524b8eb844219155f0bdc663002cf3f1a60567699e2d96",
+    "portraitSha256": "89cc3d991277c2dac6f7af199b5a42ab8bb7a10ac51fbb5de3d6bf956151ea92",
     "silhouette": "Hewin braces the mallet and cradles a small bed under a beard of swaying cone-laden pine. A glass eye catches green light.",
     "rear": "A snapped arc of golden saw teeth rises from the cream mantles of the Order. Pearls edge the upper cape.",
     "views": {
@@ -8066,7 +8066,7 @@
   "register/talla_skep": {
     "sha256": "20111b3a4f8c5376a284504baccccf0602d5c9bb7e7751da66cb8160bb28acac",
     "portrait": "site/factions/order_of_the_last_bed/talla_skep.png",
-    "portraitSha256": "4e595b1c26beb0890591a6a44270e16e2ceafc2d8e337a06c4719d2718878a26",
+    "portraitSha256": "ab74d6792a867c5dbfe20a4dfc3f98db2784ac4a392e5b0c4a9395671e290720",
     "silhouette": "Two hot bricks wrapped in wire glow above quilted mittens. The wool sling holds back loose curls on a windburnt face.",
     "rear": "A pierced bed warmer glints between the ends of her stole. Five keys hang off a leather belt over the patched apron.",
     "views": {
@@ -8094,7 +8094,7 @@
   "register/hira_talc": {
     "sha256": "f838ef6af036602fee1bea3d3f71a6780e8d0b9d208d4194af757c1722307c9d",
     "portrait": "site/factions/pelt_court/hira_talc.png",
-    "portraitSha256": "013cfad63db4eefba64f94e599cbfc1d59b1a9b24d95eb3920bb4749b380e141",
+    "portraitSha256": "230893ed9919f2aedeead87d5a8f98a29cb87608b45ceadd721b695f819beb16",
     "silhouette": "Low tufted ears stretch beyond the slashed sleeves. Green eyes follow a penny above the pair of boots in the breast mirror.",
     "rear": "The striped tail sweeps below a scalloped silk jacket, opposite the hand offering the penny. The loose polishing scarf hangs in front of the tail.",
     "views": {
@@ -8108,7 +8108,7 @@
   "register/orren_rooke": {
     "sha256": "59c43a7ee89b63da28fed00cfe866835a4093717468b4529c9724c29df95fe9a",
     "portrait": "site/factions/pelt_court/orren_rooke.png",
-    "portraitSha256": "dd1ed28ea8280766d4cf78166475719ce9269ed35648c0db4d9d6a63d099fc5e",
+    "portraitSha256": "072f81caaeb15959564efe031224e476c0431f8eb3618b6192b1e01a3a14743c",
     "silhouette": "An African grey parrot frames a heavy black bill in a cobalt hood full of folded affidavits. Two intertwined rings cap the interpreter’s baton.",
     "rear": "A long rust-red fan spreads in three parts behind the gold-edged robe. Grey scaled toes curve above dark talons.",
     "views": {
@@ -8122,7 +8122,7 @@
   "register/bera_driftwick": {
     "sha256": "1a130cdac61476c9345664736dc7f21d64eabd299ad5998735d16c095d55ffd9",
     "portrait": "site/factions/pelt_court/bera_driftwick.png",
-    "portraitSha256": "4c252cd1d8a6937227e50374a1adb22029d94086685f61b6c36b448b83b29a8b",
+    "portraitSha256": "0b54a90b975a35a8ca1c0895f3d23f3f9e5ac5ab2b79ecf2b028f38a67ac44d8",
     "silhouette": "A gold band on a vermilion cord passes six brass keys. White whiskers fan over the spotted muzzle and high collar.",
     "rear": "The spotted nape rises from a cropped navy jacket above a plaited sash and the flared sea-green skirt.",
     "views": {
@@ -8136,7 +8136,7 @@
   "register/pippa_valeglass": {
     "sha256": "a65104e4c6a6a12127cda15e751c5b1afa94a3882c5d5220a2eda815533a7e57",
     "portrait": "site/factions/pelt_court/pippa_valeglass.png",
-    "portraitSha256": "1c072f49707420f2355aea7c28ae8ae51078f90b3f2df11fbcc3d6c768b8426a",
+    "portraitSha256": "b4d51587a3731efea5ce2a81d1efa46bb5cc33da8738a7af30a8b9587a6eac17",
     "silhouette": "Rosy light shows through immense ears over an embroidered eye patch. The parasol carries a map of blue wells.",
     "rear": "The black end of a tawny brush curls out of ragged indigo layers. Dotted gilt seams join the parasol panels.",
     "views": {
@@ -8150,7 +8150,7 @@
   "register/gannet_olvey": {
     "sha256": "8fed8bc6f5374c4b90a66934c4dda4c418b162f9041bed391b0be44be0e090e1",
     "portrait": "site/factions/pelt_court/gannet_olvey.png",
-    "portraitSha256": "584dc30a84500606f2597a9b780454d7dc07ccadbe85d96276b9da8e09dca52c",
+    "portraitSha256": "c260c8007f2c3985b7e86b8e5bf1528439cb3c1ff8365443b863c856d75c99f2",
     "silhouette": "Russet stripes cross his pale muzzle beneath two swept horns. One hand holds the odd boot and the other its tiny buckle.",
     "rear": "Two weighted ends of the red scarf drift over a gold fern coat. The satchel hangs beside the loose tack at his waist.",
     "views": {
@@ -8164,7 +8164,7 @@
   "register/jannic_bore": {
     "sha256": "eba91a68a898cf1602abe3593eb6f0a246bd1c1c9d1136a22f7b357f519f6ee9",
     "portrait": "site/factions/pelt_court/jannic_bore.png",
-    "portraitSha256": "17ec54b0d0d43b85efbdcbf28e44e839488b46813e8cf87f416f8f1ce80725d0",
+    "portraitSha256": "a32fc596a2142cee67a25067f1cb7315e7795f988e39a783e9db330690de7382",
     "silhouette": "An upright dromedary displays the perforated share beside a notched well staff. His split lip hangs above a knotted brass beard and four strands of coupons on a striped robe.",
     "rear": "One massive tawny hump with a crest of curling guard hairs breaks above the rust damask cloak. Side panels part above his divided camel feet.",
     "views": {
@@ -8206,7 +8206,7 @@
   "register/hilde_briar": {
     "sha256": "27570292cef33b932c167e6d1f835cabd14ff1240d202b1d22d25202c1af5c5d",
     "portrait": "site/factions/reed_sisters/hilde_briar.png",
-    "portraitSha256": "5a88cb8eed054c5f723d38b18526b1fee5db534903506688bdeba99687e909fa",
+    "portraitSha256": "9e28d34d4822c942197d8e910ea9105f6415af9c68f311dba4ac3a338f27a36b",
     "silhouette": "A tall reed in one hand and a fresh seedling raised on dry clay in the other. A garland of serrated nettles frames purple lips and a pleated linen bib.",
     "rear": "Looped nettle stems with drooping catkins crown a folded veil over a mud-green pleated gown and russet belt.",
     "views": {
@@ -8248,7 +8248,7 @@
   "register/tallis_grebe": {
     "sha256": "c8b1766302c328684d2a2e9bf3fa8d4663c7f8c1ce317a20dcc7486e72ceab86",
     "portrait": "site/factions/unwritten_roads/tallis_grebe.png",
-    "portraitSha256": "cbae9123120d766544d7c8018d2f611cd709449ce9090c2313f619d995cf3e4c",
+    "portraitSha256": "be7ec983f83faaf8c9fdab3df4554fbb16780a0c2f6e96f4341d554fcf8d788e",
     "silhouette": "The master of the long table grips an incised silver ruler in one ink-stained hand. Her other thumb shelters a model house. Survey lines break into compass roses on the flared navy coat.",
     "rear": "A pair of gilt pins holds the silvering rope braid above a raised collar. An ochre lining flashes between the skirts, and two phials hang opposite a long leather map case.",
     "views": {
@@ -8304,7 +8304,7 @@
   "register/elske_fray": {
     "sha256": "721f64d73c858883d0e0f5a4838f10c1272e03bee8c768acfcd3ed404e970aed",
     "portrait": "site/factions/the_afterward/elske_fray.png",
-    "portraitSha256": "09bd6222cfc700747ea8fa9dbd06d1297990302461f6b741949956327e078f37",
+    "portraitSha256": "641c9e8d897210d65a8544d516394ad22837285bea1452a6c81a274ef37975f2",
     "silhouette": "Elske lifts a hand to her ear. A second hand knocks twice from within the high pink pleats while she braces a laundry paddle.",
     "rear": "A wash of pleated pink cloth unfurls across the shoulders over the indigo work dress.",
     "views": {
@@ -8318,7 +8318,7 @@
   "register/davy_ettle": {
     "sha256": "ae2b6dc1e17b520c81d1dad7c87306e0d2de2f4259ef5ba64d42aa9978e7692a",
     "portrait": "site/factions/root_choir/davy_ettle.png",
-    "portraitSha256": "a590b0e01b8b4fe0c224bfbb998409f37f618f1a7a57514fa67cc9a7a0ccace3",
+    "portraitSha256": "6b6fbcde0281f24451469cc63b8ebf07d94b9beae7c8e9449edf6e4f5c9d5f3e",
     "silhouette": "A finger rises to a split lip and a grin with a gap. The bitten pear in his other hand has a full set of teeth.",
     "rear": "Ivy trails from a green cap. Twisted rope winds over his shoulder and patches hold the damson breeches together.",
     "views": {
@@ -8360,7 +8360,7 @@
   "register/sivert_coil": {
     "sha256": "249930964e5c1433d6c593fb7935dc326672cbbbe1aa9dbec2fa3d8d4788d2af",
     "portrait": "site/factions/rime_watch/sivert_coil.png",
-    "portraitSha256": "7d80576e4e83e50495b88228f24e49aa187a2e1cca0d4e82e4bb113f00e87204",
+    "portraitSha256": "b901d2eea208cc45c63f88dab8644fe5b956acf00c3bd852740678061dbf63fa",
     "silhouette": "Chipped front tooth, red cap, oversized oilskins, tilted blue ice lantern and a split paddle. The adult sailor still carries orders under his tongue.",
     "rear": "Five turns of the hawser over the left shoulder, a torn red streamer and the flared storm coat above striped sea wool.",
     "views": {
@@ -8374,7 +8374,7 @@
   "register/kilda_merren": {
     "sha256": "e50df74dbfe361e5125496f3ce3719dca610324b11c040bd09ec093dae2a2596",
     "portrait": "site/factions/white_wells/kilda_merren.png",
-    "portraitSha256": "e0ff342ec2504633df883be1dee6f0d119f159e9a389229a3d5d01e04766fd18",
+    "portraitSha256": "a8d4dedaa0a3fe606fe65894dde20dd161a29f32989de39067fe12d7fcb9812a",
     "silhouette": "Oversized gilt spectacles above two thin braids, a red sun mantle and a belt pouch brimming with white stones. Kilda marks each lost measure with chalk beside an upright cedar staff.",
     "rear": "A rumpled linen hood sits over the twin hems of an embroidered salt-stained cloak.",
     "views": {
@@ -8388,7 +8388,7 @@
   "register/tammie_bolt": {
     "sha256": "027deb5ba1f5b943857bc22fd50a5c4b25f728b906e9bfc53e3c836412b98c76",
     "portrait": "site/factions/tide_mothers/tammie_bolt.png",
-    "portraitSha256": "3174dc9d199dd3c301ed58348ac76d40be047cf8ca8ae230435e9e508a968388",
+    "portraitSha256": "70867e0c04225360f0c1f739d69e72337005a1c175eccb5207ce0697c2dad6ad",
     "silhouette": "A gold boat crests the braids above red eyes. Fine rings hold the iron and a leaning stack of sheets, six damp silhouettes visible.",
     "rear": "Sea green sleeves and knotwork surround the waterfall of pale linen.",
     "views": {
@@ -8444,7 +8444,7 @@
   "register/ewan_prell": {
     "sha256": "7d74615d0a2f311a8e070f16481922f743b139606a1b6d78310fecb20fdf22dd",
     "portrait": "site/factions/penny_mourners/ewan_prell.png",
-    "portraitSha256": "2afbe22b705d3ca2f3c42bc197845cfc7bea07757a72e15c3262b8d8cf3634e8",
+    "portraitSha256": "05083e00618b9703b3780be9331b1368ffaf31178131e2d39bff356493091104",
     "silhouette": "Three copper pennies and a curled black feather on a slanted cap. A white glove presents the bent coin while the opposite hand counts with seven sliding beads.",
     "rear": "Short pale curls above a three-tier linen ruff, velvet mantle with teal lining, puffed slashed sleeves and a purse on eight brass links.",
     "views": {
@@ -8500,7 +8500,7 @@
   "register/taro_glen": {
     "sha256": "c4dd6599643c670e8944a07deaae37a2de6809ed867a35265d0a3bfcaa500305",
     "portrait": "site/factions/pale_assize/taro_glen.png",
-    "portraitSha256": "e4234b765ec566d15f2a981311bb24453e6076c7c1a861addb81f1642c40b991",
+    "portraitSha256": "4a198bce4c583d959b6628010bf3ecee9e25ee2d8bdf6e4d6ccc027a4221a6f1",
     "silhouette": "A slight, freckled apprentice balances a white mouse on his open palm. Two more noses peer from bulky olive pockets beside a twisted stick capped with an assay weight.",
     "rear": "A ragged blue scarf trails over deep folds of corduroy beneath unruly tawny hair. Striped trousers gather into small riding boots.",
     "views": {
@@ -8668,7 +8668,7 @@
   "register/osa_kemp": {
     "sha256": "4c46928888d733e48af171559d7371cd25cf679877bcc02fcfe3a64b5853e439",
     "portrait": "site/factions/reed_sisters/osa_kemp.png",
-    "portraitSha256": "3e082cadb6db653bd5dd1f1dc52b1d8e8ec2cf11efacf6af2d0c2d70177ec4a2",
+    "portraitSha256": "7469c19d33defc418170ad5023abfc1bc686f0a707704a1edd223bf5096bf72c",
     "silhouette": "A tooth hangs from the black leech in Osa’s hand over a ring of pink scalloped scars. Two jars counterbalance the arch of a willow crook and its wet rushes.",
     "rear": "A fish fastens the green veil over damp russet curls. Two curtains of coarse moss wool separate around the pleated apron above broad boots.",
     "views": {
@@ -8710,7 +8710,7 @@
   "register/rowan_glass": {
     "sha256": "0ef881a9b58c036cfdd508b42a015e09e0eb63091eee1cafdca0f4a222229351",
     "portrait": "site/factions/unwritten_roads/rowan_glass.png",
-    "portraitSha256": "f1115cefcc6af5e192d3421d8b5f0ffd8f4077ce05b641b82ee8a9f1ae3cdde8",
+    "portraitSha256": "dfcbd404f1b07f2af92321eb989a86559d45d9127c57a7f3154e215a6a0a95b4",
     "silhouette": "A forked hazel staff beside a hanging compass and its red and white needle. Two pupils share his left iris below a shock of silver hair.",
     "rear": "A weather-beaten hood of deep teal over a split plum mantle. The long case hangs opposite a scroll.",
     "views": {
@@ -8808,7 +8808,7 @@
   "register/lys_buckle": {
     "sha256": "cf07117071f801a174cedaaf2c23a1d29748be4e36e8fe796ce6daf4895ff8fb",
     "portrait": "site/factions/order_of_the_last_bed/lys_buckle.png",
-    "portraitSha256": "2567d8dd02dabb9020dcf7e36c792674ad35661ffc68d1e8a820e0be5f33f847",
+    "portraitSha256": "c20c8276e120581fa6846d724c751205315fe5e1f680c1becd721b6a568d6e2c",
     "silhouette": "Pearl-ended copper pins ring a pale bun. Lys balances a white slipper matching Ansel Pry’s as the empty gown spreads its sleeves.",
     "rear": "A dark, tightly pleated skirt below the chalk mantle carries chains of unmatched shoes.",
     "views": {
@@ -8850,7 +8850,7 @@
   "register/nim_tremain": {
     "sha256": "ba8559fcb7dfe48c17ec1bc437d68e748a081c62fa83bbcbc75e99ae2a130831",
     "portrait": "site/factions/pelt_court/nim_tremain.png",
-    "portraitSha256": "0c7de36f899cae7123113bf319f31fa7e7c8b39eec22fbf0a88cb6b2480c1ff8",
+    "portraitSha256": "777bf307eb71ba57f4558bc2f063cff3332be81dbca43b9b127c4e83c542f667",
     "silhouette": "Cobalt crescents sit over dark eyes above the amber and coral bill. The keeper holds twin name boards and a chipped red buoy with a moving lantern.",
     "rear": "Black flight feathers fan past the elbows. A salt-bitten anchor is roped to the back of the double-breasted coat.",
     "views": {
@@ -8864,7 +8864,7 @@
   "register/ruth_sandlace": {
     "sha256": "a4b3e9a6f756446544aebd963af193f19e48e8161067971d004a5232b2ade469",
     "portrait": "site/factions/pelt_court/ruth_sandlace.png",
-    "portraitSha256": "41d67a47fb9511f116941fdc188ee27c9742070a781c6264cbb54e961543db45",
+    "portraitSha256": "2e765d6ff026a206c2d90fff005552c51fa408999c4a279a95727d4e442794a6",
     "silhouette": "An adult sea otter with a pale gold face and a shell in her white chin hair. A barnacled cap rests in her braided kelp sling. Five swinging shells oppose the nautilus staff.",
     "rear": "Trailing kelp blades above sea wool, bare webbed feet and a broad four-joint tail curving back toward the shells.",
     "views": {
@@ -8878,7 +8878,7 @@
   "register/cormac_muirfin": {
     "sha256": "e7c114dd4ec755fd84d324480928c6633cc662f637bae26fb024772780008914",
     "portrait": "site/factions/pelt_court/cormac_muirfin.png",
-    "portraitSha256": "c8bf2820af3c67c3f8a3d43237cb351b4eb1b6516234e71a26610f73a4990d9a",
+    "portraitSha256": "cb1b02b2887c13f3bcfe3b06f1f48fa6aeb8d7cab372a2f8460335fbdbcb4735",
     "silhouette": "An emerald-eyed cormorant carries one bright band above a coat sewn with more tarnished rings. A coil of diving line falls beside his webbed feet.",
     "rear": "Swept feathers and a weighted diamond net over a dark coat belted with red.",
     "views": {
@@ -8892,7 +8892,7 @@
   "register/dessa_cawl": {
     "sha256": "2b5c921d847e9a6b28a25195e70f48412a925bea91df9126ac004695a8f92cd3",
     "portrait": "site/factions/pelt_court/dessa_cawl.png",
-    "portraitSha256": "2c563c0e641d718f61dc5d2b55ad389036cdbd1cf32d31ab2e6952b365d5e775",
+    "portraitSha256": "c5aa76bf19e3f47a86c649cd94fc879213d2f2b1812be5464e3289a58ba88949",
     "silhouette": "A reed pen sticks out of the tarred brim. A third hand writes in one of the red marriage books below the gull’s red-flecked bill.",
     "rear": "White and slate feathers split along the black coat above two webbed feet.",
     "views": {
@@ -8906,7 +8906,7 @@
   "register/balin_fluke": {
     "sha256": "4ac1a808e0e87b0add9e9f8563a596dd3677a82b6086bcde83e2ecbb055dad37",
     "portrait": "site/factions/pelt_court/balin_fluke.png",
-    "portraitSha256": "be0c31b14c7d61f1988181b78bfa8bbe6da7212f2f78dca8f719530b2595e4a5",
+    "portraitSha256": "8699ac2143d1a4cc21ef10af96cb2ff33c47d5572aa7e2875d7cfd95ab90301c",
     "silhouette": "A walrus with one broken tusk studies a wedding band. A padlocked toll box hangs above his belt and the chain pays out link by link.",
     "rear": "Sea-green wool gathers above a long oxblood coat. Two hide straps hold the toll box up.",
     "views": {
@@ -8920,7 +8920,7 @@
   "register/elsin_cresset": {
     "sha256": "9ed05a27355039766eb52597e4bf46d54d0b381359b058a00b4124bb53e6f37d",
     "portrait": "site/factions/pelt_court/elsin_cresset.png",
-    "portraitSha256": "1ff5fc09aace83a934aa8a0186c25587fa6371c8bc8cb94e99d186ee73c1ccb3",
+    "portraitSha256": "53dfb144d48fa1bb788c40444305397cfc4420db49c458f70036516c66da9ade",
     "silhouette": "A mottled rose nose and a crossed scar interrupt Elsin’s pale ruff. Three whalebone hooks rise above a pair of whale clasps. All twelve hot stones show through the swinging lantern.",
     "rear": "A frost line rims each blue sealskin panel. Fallen ice and chain weights pull on a peaked hood, leaving a wedge of silver lamellar above the clawed heels.",
     "views": {
@@ -8934,7 +8934,7 @@
   "register/burt_flet": {
     "sha256": "45f7718cceca5fb813bf33ca72af394b1f1152f279616931971afbe8657d78a8",
     "portrait": "site/factions/the_afterward/burt_flet.png",
-    "portraitSha256": "25adcd4e19114fc62d94e15f927019c9999665b12c044991d432d0428299cf42",
+    "portraitSha256": "74ce0ff1ddcbda3691e0c49e288ed2e74ead52d869b8476689eecc90ecb95c3e",
     "silhouette": "A row of knuckles hangs above his wary eyes. Two china bowls balance in one palm and the brass lion hangs from his other fist.",
     "rear": "The bottle-green livery has a pair of studded seams high on the back. Its tails hang over damask stockings and worn velvet slippers.",
     "views": {
@@ -8948,7 +8948,7 @@
   "register/hester_morrel": {
     "sha256": "97add9c0cf98bffc45dc787cfffe09fc6e0cc4274e3d99ef817cb0d0965c59ef",
     "portrait": "site/factions/root_choir/hester_morrel.png",
-    "portraitSha256": "af1c1755b1f13e803367fe27c57873f3c14aebb54c17e2e8a29e55273e294840",
+    "portraitSha256": "890089b3d566c2d7600da7e4a1544ee298dc31a5beb4ed6bcae95529bf297efe",
     "silhouette": "Coal lips and a headdress of roots hailing from the inverted orchard. A silver saw and a blood red apple with five seeds flank the tasting bench’s president.",
     "rear": "Twisted branches, drooping apple clusters and rootlets fall over the black leaf collar above a broad green gown.",
     "views": {
@@ -8990,7 +8990,7 @@
   "register/jackel_vint": {
     "sha256": "e6364852845900499c8e987365ecf46ba11c3faa10675431b4f1b241a8e2fded",
     "portrait": "site/factions/rime_watch/jackel_vint.png",
-    "portraitSha256": "b40f5da01b400b9f6b65fb7935b9f9689faf41712d7d771eb4d40d4c00537e2f",
+    "portraitSha256": "03b9eef5aa9fcacb28853b09b7569637d42b7825f75a574541cba116bf2ff2d5",
     "silhouette": "The harbour magistrate in high cork pattens weighs three golden hulls in his hand. They fly apart at the lantern signal.",
     "rear": "Gilded links cross the otter collar and taper into a fur-lined midnight robe embroidered in gold.",
     "views": {
@@ -9004,7 +9004,7 @@
   "register/junie_hasp": {
     "sha256": "01c435b7beac34f49c356e5d2b595eb8e840fddd0864953f6593512eac7ac1a6",
     "portrait": "site/factions/white_wells/junie_hasp.png",
-    "portraitSha256": "980342bf20b97a2f028e2640607e296451df2e2668d4cbb71da65b1e571b191b",
+    "portraitSha256": "a2bd1da0b72990fec9ed922e5ff9301e6b2c5d676e2dad2aa1e110c27463e134",
     "silhouette": "One clouded eye, a clay-red painted mouth and a copper ring at the temple. The slashed black trellis gloves support a salt-cracked pot of six grafted figs.",
     "rear": "A henna scarf loops over the close striped sleeves, falls into a row of knots and parts above the olive coat. A plumb bob brushes one side of a scuffed apron.",
     "views": {
@@ -9018,7 +9018,7 @@
   "register/skalt_bolt": {
     "sha256": "4345ba9aa7cf73a59dca9ece970340db1c58348fce42e6d408b4bd508bddf304",
     "portrait": "site/factions/tide_mothers/skalt_bolt.png",
-    "portraitSha256": "cb90cbb05625f8fddc5d6bd58603a95af47c261e157c3ec6409a120570b4b6b0",
+    "portraitSha256": "974236aa373640eedcb50e1c59c8f0e368bf45a41fc1c12791eaeea9c9b7ed22",
     "silhouette": "A narrow carpenter under an immense dark pelt. Twin knotted cords hang from a pearl shell opposite his hand plane.",
     "rear": "Seven bunks ride the carpenter’s harness. The top sheet lifts between the shoulders of the seal cape.",
     "views": {
@@ -9074,7 +9074,7 @@
   "register/marn_bodkin": {
     "sha256": "4bc5bdd9c4a5596a893f8f01f67c7e5aa5082039ec92e37175843f29782fb4c6",
     "portrait": "site/factions/penny_mourners/marn_bodkin.png",
-    "portraitSha256": "c0d94f5e9f5d471a9c0ec92be92f8d55666edf626fa7671621e52858edfddc60",
+    "portraitSha256": "36a22d3af7579c38eccf9e29611406075047c1f53c59dbc728c90a4ae32bf1cf",
     "silhouette": "Marn shouts through blue lips. He pinches a penny between his fingers and grips one leg of a stool under the other arm.",
     "rear": "The pale piping and lace at his waist are spotless against a plum Sunday coat. Straw-coloured hair sweeps out over both ears.",
     "views": {
@@ -9130,7 +9130,7 @@
   "register/odo_thresher": {
     "sha256": "57a318cf7b6b87669f4b6e84a214b406cb178fc3c7858cfe25330df577cada00",
     "portrait": "site/factions/pale_assize/odo_thresher.png",
-    "portraitSha256": "126b1d4e789ad48156c90112f0031069259d46dd6bbedf139631f10f0a588cac",
+    "portraitSha256": "696c7f9ed21c659c7eb6879729a333d2dc134d54c711bae0ca1780681c0dec9f",
     "silhouette": "A sleepy judge with silver whiskers carries a sugar scoop and a blue floral teapot. A mouse noses the cinnamon on his sleeve.",
     "rear": "Gold braid encircles his crimson cap over the billows of plum velvet.",
     "views": {
@@ -9228,7 +9228,7 @@
   "register/porla_jenk": {
     "sha256": "f4fb7321b295a128b86ed9ae106e6cb7b1d64324a8e1f1ff1ff52a8150a25552",
     "portrait": "site/factions/root_choir/porla_jenk.png",
-    "portraitSha256": "387e876bd740b0e36a40849b4c8fe7504dff8e2646a700df47660277cd2bb6e2",
+    "portraitSha256": "9612eac29c55fdbcb8c1bb625b1471cb80422e736d035cfea000083f2a98d94e",
     "silhouette": "A white slip of clay across the nose. Each earthenware bowl wears a listening ear. Blue voices rise from their lips.",
     "rear": "A saffron tail hangs beneath the kerchief. A double rope holds red pots over the bronze hems.",
     "views": {
@@ -9270,7 +9270,7 @@
   "register/unna_rend": {
     "sha256": "591c57ed2da33aa871cd329d06e3ff2143d9a1a6e3c05e9fef72b8daf87c8d0d",
     "portrait": "site/factions/rime_watch/unna_rend.png",
-    "portraitSha256": "a5e30f5d8e55c4e9b7f9f85c6c2394b17e4fdb9d9c9595a76ccbabb654584d8b",
+    "portraitSha256": "fa8958ce61be3be7e09ddb9423677ec25e8de1c88e92d5b41dbc364ab2e15faa",
     "silhouette": "Frost gathers on her fringe and white eyebrows. Her fur cuffs hide little curled hands and the ice lamp throws a red light.",
     "rear": "Six broken rungs hang at her hip, apart from the folded cliff ladder bound in a coil behind her.",
     "views": {
@@ -9284,7 +9284,7 @@
   "register/merek_tin": {
     "sha256": "b0a071502dffcc03859ee1c40072d904d0672c13b48c802d47adfb8fc3bebc85",
     "portrait": "site/factions/white_wells/merek_tin.png",
-    "portraitSha256": "c5513585abbe0542ca73814658bf6079ad28f2423cf8a57daa99a0df72717c79",
+    "portraitSha256": "c8f62759dc6dcff9bf6262bea6c386b5fedbd30d31b6970513c1801fa708460d",
     "silhouette": "Flat nose, close-set cheek pits and a circlet of white pebbles. A long copper burnisher and a double-bottomed tankard with a hollow grip frame sleeves of narrow shell pleats.",
     "rear": "Mother-of-pearl flowers on green lacquer. A heavy stone pouch and four graduated cups hang over a split, crusted coat.",
     "views": {
@@ -9298,7 +9298,7 @@
   "register/elspie_mull": {
     "sha256": "c6797c7de8e95d889291fce82f0e5eef5282d6aff043f31f0beced60d476ccc2",
     "portrait": "site/factions/tide_mothers/elspie_mull.png",
-    "portraitSha256": "217d1a45fbeef96b37e7e594680e7943b6f3e92f3d637073fad14dd89d5cc983",
+    "portraitSha256": "c28852707499d422e4c5c8e85b2df235026d5af524897524c514fdd2216a7cd5",
     "silhouette": "A nurse with indigo dots about her pursed mouth steadies a conch. A single bubble hovers above her open palm.",
     "rear": "The green hood opens onto a cape of wave embroidery, its scalloped hem hung with shells.",
     "views": {
