@@ -1,9 +1,40 @@
 import { createHash } from 'node:crypto';
 import { fittings } from '../../site/fight/gear.mjs';
-import { copyFile,cp,mkdir,readFile } from 'node:fs/promises';
+import { copyFile,cp,mkdir,readdir,readFile,writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
-import { dirname,resolve } from 'node:path';
+import { dirname,relative,resolve,sep } from 'node:path';
 import { build } from 'vite';
+
+// Game modules import JSON from outside site/fight (the model catalog and the
+// March roster under packages/). The yard's bundle inlines those, but the
+// dungeon, map and lab load the copied modules as they are, so each such file
+// is published under fight/shared/ and the copied module is pointed at it.
+export async function publishSharedData(root,src,dest){
+  const walk=async dir=>(await readdir(dir,{withFileTypes:true})).flatMap(e=>e.isDirectory()?(e.name==='vendor'?[]:[walk(resolve(dir,e.name))]):[resolve(dir,e.name)]);
+  const files=async dir=>(await Promise.all(await walk(dir))).flat(Infinity);
+  for(const file of (await files(src)).filter(f=>/\.m?js$/.test(f))){
+    let text=await readFile(file,'utf8'),changed=false;
+    text=await replaceAsync(text,/(from\s*|import\s*\(\s*)(['"])(\.{1,2}\/[^'"]+\.json)\2/g,async(whole,lead,quote,spec)=>{
+      const target=resolve(dirname(file),spec);
+      if(target.startsWith(src+sep))return whole;
+      const place=resolve(dest,'shared',relative(root,target));
+      await mkdir(dirname(place),{recursive:true});
+      await copyFile(target,place);
+      const copied=resolve(dest,relative(src,file));
+      let path=relative(dirname(copied),place).split(sep).join('/');
+      if(!path.startsWith('.'))path='./'+path;
+      changed=true;
+      return lead+quote+path+quote;
+    });
+    if(changed)await writeFile(resolve(dest,relative(src,file)),text);
+  }
+}
+
+async function replaceAsync(text,pattern,fn){
+  const parts=[];let last=0;
+  for(const m of text.matchAll(pattern)){parts.push(text.slice(last,m.index),await fn(...m));last=m.index+m[0].length;}
+  return parts.join('')+text.slice(last);
+}
 
 export async function publishFight(root,out){
   const src=resolve(root,'site/fight'),dest=resolve(out,'fight');
@@ -40,6 +71,7 @@ export async function publishFight(root,out){
   // published beside the yard's bundle. The bundle step below writes
   // fight.js over the unbundled copy.
   await cp(src,dest,{recursive:true,filter:path=>!path.endsWith('.md')});
+  await publishSharedData(root,src,dest);
   for(const file of new Set(Array.from(fittings.values(),f=>f.file))){
     const name='assets/'+file;
     const gear=await readFile(resolve(src,name));
