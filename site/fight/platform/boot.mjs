@@ -19,5 +19,9 @@ slot.location=(globalThis.location?.pathname.match(/\/fight\/([a-z]+)\//)?.[1])?
 export const storage=await sharedStore(routedBackend(slots.settings,slot));
 useStorage(storage);
 export const shell=createShell({storage});
-// Hidden, closed or sent to the background: write everything first.
-shell.onSuspend(()=>{storage.flush();});
+// Hidden, closed or sent to the background: write everything first. The
+// summary is brought up to date on arrival, every minute and on leaving.
+const touch=()=>slot.touch().catch(()=>{});
+shell.onSuspend(()=>{storage.flush();touch();});
+touch();
+setInterval(()=>{if(!shell.suspended)touch();},60000);

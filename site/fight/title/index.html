@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The Hollow March</title>
+  <link rel="stylesheet" href="../../design-system/tokens/fonts.css">
+  <link rel="stylesheet" href="../../design-system/tokens/colors.css">
+  <link rel="stylesheet" href="../../design-system/tokens/typography.css">
+  <link rel="stylesheet" href="../../design-system/tokens/spacing.css">
+  <link rel="stylesheet" href="../../design-system/tokens/effects.css">
+  <link rel="stylesheet" href="../../design-system/tokens/screen.css">
+  <link rel="stylesheet" href="title.css">
+</head>
+<body>
+  <div id="backdrop" aria-hidden="true"></div>
+  <header>
+    <p class="kicker">The Sill Yard</p>
+    <h1>The Hollow March</h1>
+  </header>
+
+  <main>
+    <section id="menu" class="screen" aria-label="Title menu">
+      <nav class="choices">
+        <button id="continue" class="primary" data-go="continue"><span>Continue</span><small id="continue-note"></small></button>
+        <button data-go="new"><span>New character</span></button>
+        <button id="load" data-go="load"><span>Load</span><small id="load-note"></small></button>
+        <button data-go="settings"><span>Settings</span></button>
+        <button id="quit" data-go="quit" hidden><span>Quit</span></button>
+      </nav>
+    </section>
+
+    <section id="new" class="screen wide" hidden aria-labelledby="new-title">
+      <h2 id="new-title">New character</h2>
+      <p class="lede">Choose a body from the roster and name your character. Everything it earns stays with it.</p>
+      <div class="builder">
+        <div class="roster">
+          <label class="field">Search the roster<input id="search" type="search" autocomplete="off" placeholder="Name, people or region"></label>
+          <div id="bodies" role="listbox" aria-label="Roster bodies"></div>
+        </div>
+        <form id="make" class="chosen">
+          <div id="portrait" aria-hidden="true"></div>
+          <p class="kicker" id="body-group"></p>
+          <h3 id="body-name"></h3>
+          <p id="body-region"></p>
+          <label class="field">Name<input id="name" maxlength="32" autocomplete="off" spellcheck="false"></label>
+          <p id="make-error" role="alert"></p>
+          <button class="primary" type="submit"><span>Begin</span></button>
+          <button type="button" data-go="menu"><span>Back</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section id="saves" class="screen wide" hidden aria-labelledby="saves-title">
+      <h2 id="saves-title">Load</h2>
+      <p class="lede" id="saves-room"></p>
+      <ol id="slot-list"></ol>
+      <button data-go="menu"><span>Back</span></button>
+    </section>
+
+    <section id="settings" class="screen" hidden aria-labelledby="settings-title">
+      <h2 id="settings-title">Settings</h2>
+      <fieldset>
+        <legend>Text size</legend>
+        <div id="text-sizes" class="row"></div>
+      </fieldset>
+      <button id="fullscreen" hidden><span>Fullscreen</span><small id="fullscreen-note"></small></button>
+      <button data-go="menu"><span>Back</span></button>
+    </section>
+  </main>
+
+  <footer id="prompts" aria-live="polite"></footer>
+  <script type="module" src="title.js"></script>
+</body>
+</html>

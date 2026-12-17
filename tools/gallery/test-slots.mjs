@@ -154,3 +154,14 @@ test('a heavily played slot fits the budget with room to spare',()=>{
   assert.ok(everythingElse<slotBudget/2,'the shared part of a slot uses under half the budget');
   assert.ok(fit>=1);
 });
+
+test('a visit counts playtime and the last place even when nothing is saved',async()=>{
+  const db=memorySlots();
+  await db.write({id:'a',meta:{id:'a',body:'bell-warden',createdAt:1,updatedAt:1,playtimeMs:500,location:'yard',bytes:2},entries:{'hollow-march:x':'1'}});
+  const backend=slotBackend(db,'a',{played:()=>2500,now:clockAt(90)});
+  backend.location='dungeon';
+  await backend.touch();
+  const record=await db.read('a');
+  assert.deepEqual(record.entries,{'hollow-march:x':'1'});
+  assert.deepEqual([record.meta.playtimeMs,record.meta.location,record.meta.updatedAt],[3000,'dungeon',90]);
+});

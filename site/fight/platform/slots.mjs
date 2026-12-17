@@ -96,6 +96,15 @@ export function defaultSlotsDb() {
 export function slotBackend(db, id, { played = () => 0, now = () => Date.now() } = {}) {
   const backend = {
     name: 'slot:' + db.name, quota: db.quota, location: null,
+    // Brings the summary up to date without changing the slot's keys, so
+    // playtime and the last place count even when nothing else was saved.
+    async touch() {
+      const record = await db.read(id);
+      if (!record) return;
+      const meta = { ...record.meta, updatedAt: now(), playtimeMs: record.meta.playtimeMs + played() };
+      if (backend.location) meta.location = backend.location;
+      await db.write({ id, meta, entries: record.entries });
+    },
     async readAll() {
       const record = await db.read(id);
       if (!record) throw Error('No save slot ' + id);
