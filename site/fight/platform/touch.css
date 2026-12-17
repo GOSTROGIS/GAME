@@ -1,0 +1,20 @@
+/* Touch play: a thumb stick on the left half, action buttons on the right.
+   Hidden until the device has a coarse pointer or a finger touches the page.
+   Every value comes from the design-system tokens. */
+.touch-ui{display:none}
+.touch-ui.shown{display:block}
+.touch-zone{position:fixed;left:0;bottom:0;width:50vw;height:60vh;touch-action:none;user-select:none;-webkit-user-select:none}
+.touch-ring{position:absolute;left:calc(var(--safe-x) + var(--space-13));bottom:calc(var(--safe-y) + var(--space-13));top:auto;
+  width:calc(var(--space-13) * 2);height:calc(var(--space-13) * 2);transform:translate(-50%,-50%);border-radius:var(--radius-round);
+  border:thin solid var(--line);background:var(--ghost-bg);opacity:var(--world-card-opacity);pointer-events:none}
+.touch-ring.on{bottom:auto;opacity:1;border-color:var(--gold)}
+.touch-knob{position:absolute;left:50%;top:50%;width:calc(var(--space-13) * .8);height:calc(var(--space-13) * .8);margin:calc(var(--space-13) * -.4) 0 0 calc(var(--space-13) * -.4);
+  border-radius:var(--radius-round);background:var(--gold-btn-bg);box-shadow:var(--shadow-button)}
+.touch-buttons{position:fixed;right:var(--safe-x);bottom:var(--safe-y);display:grid;grid-template-columns:repeat(3,auto);gap:var(--space-4);align-items:end;justify-items:center;touch-action:none}
+.touch-button{width:calc(var(--touch-min) * 1.4);height:calc(var(--touch-min) * 1.4);padding:0;border-radius:var(--radius-round);
+  font:var(--type-button);letter-spacing:var(--track-card);text-transform:uppercase;color:var(--text-body);
+  background:var(--option-bg);border:thin solid var(--line);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.touch-button.big{width:calc(var(--touch-min) * 1.9);height:calc(var(--touch-min) * 1.9);color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge)}
+.touch-button.small{width:calc(var(--touch-min) * 1.15);height:calc(var(--touch-min) * 1.15);font:var(--type-meta)}
+.touch-button.on{border-color:var(--gold-bright);box-shadow:var(--shadow-dot-active)}
+.touch-button[hidden]{display:none}

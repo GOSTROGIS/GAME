@@ -53,3 +53,19 @@ body.shot #help{display:none}
 /* The stash is ten wide and shallower, so 120 slots fit without a long scroll. */
 #provisions .sides section:last-child .grid{grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:4px}
 #provisions .sides section:last-child .slot{height:42px;font-size:8px}
+/* Phones and tablets. The thumb stick and buttons take the foot of the
+   screen, so the room status, map and belt move to the top and the keyboard
+   help goes away. */
+@media (pointer:coarse),(max-width:760px){
+  #help{display:none}
+  header{left:var(--safe-x);top:var(--safe-y);max-width:55vw}
+  header h1{font:var(--read-title);letter-spacing:var(--track-name)}
+  header p{font:var(--read-meta)}
+  #status{left:var(--safe-x);right:auto;top:calc(var(--safe-y) + var(--space-13));bottom:auto;width:50vw}
+  #map{top:var(--safe-y);right:var(--safe-x);bottom:auto;width:calc(var(--space-13) * 1.7);height:calc(var(--space-13) * 1.7)}
+  #carry{left:var(--safe-x);right:var(--safe-x);top:calc(var(--safe-y) + var(--space-13) * 1.9);bottom:auto;transform:none;text-align:left}
+  #pack{display:none}
+  #belt{margin:0;font:var(--read-meta)}
+  #toast{top:30%;width:86vw;font:var(--read-caption)}
+  #provisions{width:94vw;max-height:92vh;padding:var(--space-7)}
+}

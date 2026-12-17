@@ -9,6 +9,7 @@ export const pitch=40;
 export const cinematicPitch=32;
 export const shotSeconds=2.4;
 export const smoothing=.18;
+export const portraitLimit=72;
 
 export function createFollowCamera({near=1.5,minDistance=11,margin=1.25,tiltDegrees=pitch}={}){
   let base=tiltDegrees,shot=0,shotLeft=0;
@@ -32,7 +33,7 @@ export function createFollowCamera({near=1.5,minDistance=11,margin=1.25,tiltDegr
       x/=points.length;z/=points.length;
       let spread=0;
       for(const p of points)spread=Math.max(spread,Math.hypot(p.x-x,p.z-z));
-      const fit=(spread+near)*margin/Math.tan(T.MathUtils.degToRad(fieldOfView/2))/Math.max(.6,Math.min(camera.aspect,1.8));
+      const fit=(spread+near)*margin/Math.tan(T.MathUtils.degToRad(camera.fov/2))/Math.max(.6,Math.min(camera.aspect,1.8));
       const wantDistance=Math.max(minDistance,fit);
       const k=first?1:1-Math.exp(-dt/smoothing);
       focus.x+=(x-focus.x)*k;focus.z+=(z-focus.z)*k;
@@ -47,6 +48,12 @@ export function createFollowCamera({near=1.5,minDistance=11,margin=1.25,tiltDegr
     // Play a room-entrance or boss-reveal shot.
     reveal(seconds=shotSeconds){shotLeft=seconds;},
     get pitch(){return base+(cinematicPitch-base)*shot;},
-    resize(width,height){camera.aspect=width/Math.max(1,height);camera.updateProjectionMatrix();}
+    // A tall screen (a phone held upright) keeps the side-to-side view of a
+    // square one, so the fighter and the room around it stay in frame.
+    resize(width,height){
+      camera.aspect=width/Math.max(1,height);
+      camera.fov=camera.aspect>=1?fieldOfView:Math.min(portraitLimit,2*T.MathUtils.radToDeg(Math.atan(Math.tan(T.MathUtils.degToRad(fieldOfView/2))/camera.aspect)));
+      camera.updateProjectionMatrix();
+    }
   };
 }

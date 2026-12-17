@@ -1,5 +1,6 @@
 import { storage, shell } from '../platform/boot.mjs';
 import { createPlayPad, trackDevice } from '../platform/input.mjs';
+import { createTouchControls } from '../platform/touch.mjs';
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as cloneRig } from 'three/addons/utils/SkeletonUtils.js';
@@ -240,7 +241,7 @@ function hud(){
   const me=fight?.actors.find(a=>a.side==='party');
   $('health').style.width=(me?Math.max(0,me.hp/me.stats.hp):run.vitals[0].hp)*100+'%';
   const here=floor.rooms[run.room];
-  $('room').textContent=loading?'The room stirs':run.phase==='complete'?'Floor cleared':here.kind==='boss'?'The guardian':here.rest&&!fight?'Rest point · press E':fight?'Hostiles':'Clear';
+  $('room').textContent=loading?'The room stirs':run.phase==='complete'?'Floor cleared':here.kind==='boss'?'The guardian':here.rest&&!fight?(document.querySelector('.touch-ui.shown')?'Rest point · walk to the brazier and tap Rest':device.device==='gamepad'?'Rest point · press A at the brazier':'Rest point · press E at the brazier'):fight?'Hostiles':'Clear';
   drawMinimap($('map'),run,seen);
 }
 // The pack strip and the belt change only on pickups, use and death.
@@ -369,15 +370,32 @@ addEventListener('keyup',e=>keys.delete(e.code));
 // A gamepad joins the keyboard: read once per frame in simulate().
 const playPad=createPlayPad(),device=trackDevice(playPad);
 let pad={x:0,z:0,held:new Set(),pressed:new Set(),connected:false};
+// Phones and tablets: a thumb stick and buttons, read with the pad each frame.
+const touch=createTouchControls({buttons:[
+  {action:'tincture',label:'Tinct',size:'small'},{action:'salts',label:'Salts',size:'small'},{action:'clarity',label:'Clar',size:'small'},
+  {action:'guard',label:'Guard'},{action:'dodge',label:'Dodge'},{action:'attack',label:'Strike',size:'big'},
+  {action:'interact',label:'Rest'},
+]});
+let tap={x:0,z:0,held:new Set(),pressed:new Set()};
+function nearRest(){
+  const here=floor.rooms[run.room],half=roomSizes[here.size];
+  return Boolean(!fight&&here.rest&&run.phase==='exploring'&&Math.hypot(explorer.x-(-half.x+2.4),explorer.z-(-half.z+2))<=restReach);
+}
+function touchButtons(){
+  for(const a of ['attack','dodge','guard','tincture','salts','clarity'])touch.showButton(a,Boolean(fight));
+  touch.showButton('interact',nearRest());
+}
 function steer(){
   if(paused)return {x:0,z:0,attack:false,dodge:false,guard:false};
   let x=(keys.has('KeyD')||keys.has('ArrowRight')?1:0)-(keys.has('KeyA')||keys.has('ArrowLeft')?1:0);
   let z=(keys.has('KeyS')||keys.has('ArrowDown')?1:0)-(keys.has('KeyW')||keys.has('ArrowUp')?1:0);
   // The stick moves. The d-pad moves too while exploring, and drinks in a fight.
   if(!x&&!z){x=pad.x;z=pad.z;}
+  if(!x&&!z){x=tap.x;z=tap.z;}
   if(!x&&!z&&!fight){x=(pad.held.has('right')?1:0)-(pad.held.has('left')?1:0);z=(pad.held.has('down')?1:0)-(pad.held.has('up')?1:0);}
-  return {x,z,attack:keys.has('KeyJ')||keys.has('Space')||pad.held.has('attack'),
-    dodge:keys.has('KeyK')||keys.has('ShiftLeft')||pad.held.has('dodge'),guard:keys.has('KeyL')||pad.held.has('guard')};
+  return {x,z,attack:keys.has('KeyJ')||keys.has('Space')||pad.held.has('attack')||tap.held.has('attack'),
+    dodge:keys.has('KeyK')||keys.has('ShiftLeft')||pad.held.has('dodge')||tap.held.has('dodge'),
+    guard:keys.has('KeyL')||pad.held.has('guard')||tap.held.has('guard')};
 }
 // One-shot pad actions: A interacts outside a fight, the d-pad drinks inside
 // one, and in an open panel A presses the focused button and B leaves it.
@@ -390,6 +408,8 @@ function padActions(){
   }
   if(paused)return;
   if(!fight&&pad.pressed.has('attack'))interact();
+  if(tap.pressed.has('interact'))interact();
+  for(const id of ['tincture','salts','clarity'])if(tap.pressed.has(id))drink(id);
   if(fight){
     const quick={left:'tincture',up:'salts',right:'clarity'};
     for(const [dir,id] of Object.entries(quick))if(pad.pressed.has(dir))drink(id);
@@ -505,7 +525,9 @@ function removeStain(){
 const simStep=1/60,maxSteps=6;
 let simDebt=0;
 function simulate(dt){
-  pad=playPad.read();device.update(pad);padActions();
+  pad=playPad.read();device.update(pad);tap=touch.read();
+  if(document.querySelector('dialog[open]')){touch.reset();tap={x:0,z:0,held:new Set(),pressed:new Set()};}
+  padActions();touchButtons();
   const input=steer();
   if(loading){simDebt=0;return;}
   simDebt=Math.min(simDebt+dt,simStep*maxSteps);

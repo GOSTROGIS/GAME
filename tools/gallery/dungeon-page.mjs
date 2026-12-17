@@ -113,7 +113,7 @@ if(mode==='diag'){
   for(let i=0;i<5;i++)await page.evaluate(t=>dungeon.frame(t),20+i/60);
   // Saves are batched: flush, then read what reached storage.
   await page.evaluate(()=>dungeon.saves.flush());
-  const loot=await page.evaluate(()=>({pack:dungeon.run.pack,belt:dungeon.run.belt,saved:JSON.parse(localStorage.getItem('hollow-march:dungeon:v1')).belts['bell-warden'],
+  const loot=await page.evaluate(()=>({pack:dungeon.run.pack,belt:dungeon.run.belt,saved:JSON.parse(dungeon.saves.getItem('hollow-march:dungeon:v1')).belts['bell-warden'],
     ground:(dungeon.ground.get(dungeon.run.room)??[]).length,strip:document.querySelectorAll('#pack .slot').length}));
   // A fresh save carries the starting kit: three tinctures and a tin lantern.
   assert.deepEqual(loot.pack,[{id:'tincture',n:4,found:1},{id:'armour:mail',n:1,found:1}]);
@@ -123,7 +123,7 @@ if(mode==='diag'){
   assert.equal(loot.strip,12);
   assert.equal(await page.evaluate(()=>dungeon.drink('tincture')),false,'nothing to mend outside a fight');
   // Experience was paid for the room cleared earlier.
-  assert(await page.evaluate(async()=>{await dungeon.saves.flush();return JSON.parse(localStorage.getItem('hollow-march:yard-growth:v1'))?.earned>0;}),'no experience was saved');
+  assert(await page.evaluate(async()=>{await dungeon.saves.flush();return JSON.parse(dungeon.saves.getItem('hollow-march:yard-growth:v1'))?.earned>0;}),'no experience was saved');
   // In a fight a tincture mends, and a death leaves the found mail on the stain.
   const fightRoom=await page.evaluate(()=>dungeon.floor.rooms.find(r=>r.foes?.length&&!dungeon.run.cleared.includes(r.id)&&r.kind==='room').id);
   await page.evaluate(id=>dungeon.goto(id),fightRoom);await draw(30);
@@ -155,6 +155,22 @@ if(mode==='diag'){
   else assert(usedSource,'the Warden did not load from its source');
   assert.deepEqual(errors.filter(e=>!(missingManifest&&/404/.test(e))),[]);
   console.log(`Warden loaded from its ${usedCopy?'compressed copy':'source'}.`);
+  // Phones: a thumb on the left half walks the Warden, the keyboard help is
+  // hidden, and the fight buttons show only in a fight.
+  await page.emulate({viewport:{width:412,height:915,deviceScaleFactor:1,isMobile:true,hasTouch:true},
+    userAgent:'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36'});
+  await open('region=Dunmire&tier=1&seed=1&quality=low&provision=0');await draw();
+  const cdp=await page.target().createCDPSession();
+  const finger=(type,y)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints:type==='touchEnd'?[]:[{x:100,y,id:1}]});
+  const phone=await page.evaluate(()=>({shown:document.querySelector('.touch-ui').classList.contains('shown'),
+    help:getComputedStyle(document.getElementById('help')).display,strike:document.querySelector('[data-touch=attack]').hidden,z:dungeon.explorer.z}));
+  assert.deepEqual(phone,{shown:true,help:'none',strike:true,z:0});
+  await finger('touchStart',760);for(let i=1;i<=8;i++)await finger('touchMove',760-i*8);
+  for(let i=0;i<60;i++)await page.evaluate(t=>dungeon.frame(t),40+i/60);
+  const walked=await page.evaluate(()=>dungeon.explorer.z);
+  await finger('touchEnd');
+  assert(walked<-2,'a thumb drag walked the Warden '+walked.toFixed(2)+' units, not forward');
+  console.log(`Phone: the thumb stick walked the Warden ${(-walked).toFixed(2)} units in one second, help hidden, fight buttons hidden outside a fight.`);
   console.log(`Dungeon page: start room, fight, clear, minimap and 20 room changes passed (geometries ${memBefore.geometries} to ${memAfter.geometries}, textures ${memBefore.textures} to ${memAfter.textures}).`);
 }else{
   await mkdir(out,{recursive:true});
