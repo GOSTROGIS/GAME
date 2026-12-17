@@ -24,7 +24,11 @@
   <nav id="menu"><a href="../title/">Title</a></nav>
   <div id="prompt" aria-live="polite" hidden><kbd data-action="interact">E</kbd><span></span></div>
   <div id="toast" role="status"></div>
-  <div id="help"><kbd data-action="move">WASD</kbd> walk · <kbd data-action="interact">E</kbd> use what you stand at · <kbd data-action="back">Esc</kbd> title</div>
+  <div id="duel-hud" hidden>
+    <div class="side"><span id="duel-me"></span><div class="bar"><div id="duel-me-hp"></div></div></div>
+    <div class="side foe"><span id="duel-foe"></span><div class="bar"><div id="duel-foe-hp"></div></div></div>
+  </div>
+  <div id="help"><kbd data-action="move">WASD</kbd> walk · <kbd data-action="interact">E</kbd> use what you stand at · <kbd data-action="back">Esc</kbd> title<br>In the ring: <kbd data-action="attack">Space</kbd> strike · <kbd data-action="melee">Q</kbd> crush · <kbd data-action="ranged">E</kbd> dart · <kbd data-action="magic">R</kbd> sigil · <kbd data-action="dodge">Shift</kbd> dodge · <kbd data-action="guard">F</kbd> guard · <kbd data-action="back">Esc</kbd> yield</div>
   <dialog id="provisions" aria-label="Pack and stash"></dialog>
   <dialog id="ring" aria-labelledby="ring-title">
     <p class="kicker">The duel ring</p>

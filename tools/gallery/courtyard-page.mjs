@@ -128,8 +128,9 @@ if(mode==='test'){
     const found=[...list.querySelectorAll('[role=option]:not([hidden])')].map(r=>r.dataset.body);
     courtyard.pickFoe('alma_tern');
     const name=document.getElementById('ring-name').textContent;
-    const href=await new Promise(done=>{courtyard.navigate=done;document.getElementById('ring-fight').click();});
-    return {rows,open,first,found,name,href,closed:!document.getElementById('ring').open};
+    let left=null;courtyard.navigate=href=>{left=href;};
+    document.getElementById('ring-fight').click();
+    return {rows,open,first,found,name,left,closed:!document.getElementById('ring').open};
   });
   const {opponents}=await import('../../site/fight/encounter.mjs');
   assert.equal(ring.open,true,'the duel ring panel did not open');
@@ -138,8 +139,37 @@ if(mode==='test'){
   assert.deepEqual(ring.found,['alma_tern']);
   assert.equal(ring.name,'Alma Tern');
   assert.equal(ring.closed,true);
-  exits.duel=new URL(ring.href).pathname+new URL(ring.href).search;
-  assert.match(exits.duel,/\/fight\/\?from=courtyard&player=bell-warden&opponent=alma_tern$/);
+  assert.equal(ring.left,null,'the ring keeps the duel in the courtyard');
+  // The duel is fought here on the dungeon's engine: the opponent arrives,
+  // the Warden strikes, a win pays marks, and Escape yields.
+  await page.waitForFunction(()=>courtyard.duel?.phase==='playing',{timeout:120000});
+  const marks=()=>page.evaluate(()=>JSON.parse(courtyard.saves.getItem('hollow-march:yard-growth:v1')??'null')?.earned??0);
+  const marksBefore=await marks();
+  const bout=await page.evaluate(async()=>{
+    const [mine,theirs]=courtyard.duel.actors;
+    const hud=!document.getElementById('duel-hud').hidden&&document.getElementById('duel-foe').textContent;
+    // Close the gap, then strike until the opponent falls.
+    theirs.x=mine.x;theirs.z=mine.z-1.2;theirs.hp=1;
+    let swung=false;
+    dispatchEvent(new KeyboardEvent('keydown',{code:'Space'}));
+    for(let i=0;i<600&&courtyard.duel;i++){courtyard.frame(10+i/60);if(mine.clip==='Attack')swung=true;}
+    dispatchEvent(new KeyboardEvent('keyup',{code:'Space'}));
+    return {hud,swung,over:!courtyard.duel,hudGone:document.getElementById('duel-hud').hidden,toast:document.getElementById('toast').textContent};
+  });
+  assert.equal(bout.hud,'Alma Tern');
+  assert(bout.swung,'the character struck in the ring');
+  assert(bout.over&&bout.hudGone,'the duel ended and the bars went away');
+  assert.match(bout.toast,/Alma Tern yields/);
+  assert((await marks())>marksBefore,'a win in the ring pays marks');
+  const yielded=await page.evaluate(async()=>{
+    courtyard.startDuel('alma_tern');
+    for(let i=0;i<600&&courtyard.duel?.phase!=='playing';i++)await new Promise(r=>setTimeout(r,50));
+    dispatchEvent(new KeyboardEvent('keydown',{code:'Escape'}));
+    return {over:!courtyard.duel,toast:document.getElementById('toast').textContent,stillHere:location.pathname};
+  });
+  assert.equal(yielded.over,true,'Escape yields the duel');
+  assert.match(yielded.stillHere,/\/fight\/courtyard\/$/);
+  exits.duel='courtyard';
   // A save plays the body it was made with, even when its stored player was
   // changed elsewhere, as the old duel page used to do.
   const made=await page.evaluate(async()=>{
@@ -161,15 +191,22 @@ if(mode==='test'){
   await finger('touchEnd');
   const after=await page.evaluate(()=>courtyard.explorer.z);
   assert(after<before.z-2,'the thumb stick walked '+(before.z-after).toFixed(2)+' units');
+  // In a duel the phone shows every art, and the Use button goes away.
+  await page.evaluate(()=>courtyard.startDuel('knucklelatch'));
+  await page.waitForFunction(()=>courtyard.duel?.phase==='playing',{timeout:120000});await draw(11);
+  const duelButtons=await page.evaluate(()=>['attack','melee','ranged','magic','dodge','guard','interact'].filter(a=>!document.querySelector(`[data-touch=${a}]`).hidden));
+  assert.deepEqual(duelButtons,['attack','melee','ranged','magic','dodge','guard'],'phone duel buttons');
+  await page.evaluate(()=>courtyard.endDuel());
   await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
   assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
   assert.deepEqual(expected404(errors),[]);
-  console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, a save played its own body, gate and stair lead out, the ring chose from ${ring.rows} opponents and led to the duel, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
+  console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, a save played its own body, gate and stair lead out, the ring chose from ${ring.rows} opponents and held a duel in the courtyard that was won and yielded, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
 }else{
   await mkdir(out,{recursive:true});
-  for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash'],['phone-ring',phone,'duel-open']]){
+  for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash'],['phone-ring',phone,'duel-open'],['phone-duel',phone,'duel-fight'],['desktop-duel',{width:1280,height:800,deviceScaleFactor:1},'duel-fight']]){
     await open('',viewport);
-    if(at)await page.evaluate(id=>{courtyard.goto(id.replace('-open',''));if(id.endsWith('-open'))courtyard.actions.duel();},at);
+    if(at)await page.evaluate(id=>{courtyard.goto(id.replace(/-(open|fight)$/,''));if(id.endsWith('-open'))courtyard.actions.duel();if(id.endsWith('-fight'))courtyard.startDuel('alma_tern');},at);
+    if(at?.endsWith('-fight'))await page.waitForFunction(()=>courtyard.duel?.phase==='playing',{timeout:120000});
     await draw(4);
     for(let i=0;i<30;i++)await page.evaluate(t=>courtyard.frame(t),4+i/60);
     await page.screenshot({path:join(out,name+'.png')});

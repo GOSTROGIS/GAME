@@ -9,7 +9,10 @@ import { presetFor } from '../world/presets.mjs';
 import { createRigs } from '../world/rigs.mjs';
 import { fighters, opponents } from '../encounter.mjs';
 import { buildRoster, paintPortrait, groupName } from '../roster.mjs';
-import { room as roomSizes } from '../sim/party.mjs';
+import { room as roomSizes, createParty, stepParty } from '../sim/party.mjs';
+import { fightButtons, fightActions, fightInput } from '../world/fight-controls.mjs';
+import { readOutfit, protection } from '../armour.mjs';
+import { awardVictory, readGrowth } from '../growth-store.mjs';
 import { courtyard, stationAt } from '../sim/courtyard.mjs';
 import { createStore, move as moveSlot, stashOf, beltOf, grantKit } from '../save.mjs';
 import { arch, brazier } from '../dungeon/props.mjs';
@@ -104,9 +107,8 @@ function toast(text){
   clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('on'),2600);
 }
 
-// Each station's action. The stash, brazier, gear and growth work here. The
-// duel ring picks an opponent here, then hands over to the yard's duel page,
-// which returns here.
+// Each station's action. Everything happens here in the courtyard: the
+// stash, the brazier, gear, growth, and duels in the ring.
 const actions={
   stash(){
     paused=true;
@@ -126,8 +128,7 @@ const actions={
   },
   growth(){restat();paused=true;document.getElementById('growth').click();},
 };
-// The duel ring's opponent panel: the same roster list as the title screen,
-// built from the opponents the duel page knows.
+// The duel ring's opponent panel: the same roster list as the title screen.
 let ringMark=null,foe=null;
 function pickFoe(key){
   foe=key;ringMark(key);
@@ -164,11 +165,46 @@ function stepFoe(by){
 function fightFoe(){
   if(!foe)return;
   $('ring').close();
-  go('../?'+new URLSearchParams({from:'courtyard',player:wearer,opponent:foe}));
+  startDuel(foe);
+}
+
+// A duel in the ring. It is the dungeon's fight: the same engine, the same
+// controls and the same rewards, with one opponent across the ring.
+let duel=null,foeView=null;
+async function startDuel(key){
+  const ring=courtyard.stations.find(x=>x.id==='duel');
+  const gear=protection(readOutfit(wearer,'player',ownedSet(store.load())),wearer);
+  duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)}],
+    foes:[{id:'foe0',fighterId:key,tier:1}],size:courtyard.size});
+  const [mine,theirs]=duel.actors;
+  // Side by side across the ring, facing each other, so the camera sees both.
+  Object.assign(mine,{x:ring.x-1.8,z:ring.z,angle:Math.PI/2});
+  Object.assign(theirs,{x:ring.x+1.8,z:ring.z,angle:-Math.PI/2});
+  duel.foeId=key;
+  paused=false;keys.clear();
+  $('duel-me').textContent=fighters[wearer].name;$('duel-foe').textContent=opponents[key].name;
+  $('duel-hud').hidden=false;document.body.classList.add('dueling');
+  toast(opponents[key].name+' steps into the ring.');
+  const view=await rigs.viewOrStandIn(key);
+  if(!duel||duel.foeId!==key){rigs.release(view);return;}
+  foeView=view;actorsRoot.add(view.root);
+  duel.phase='playing';
+}
+function endDuel(){
+  const [mine,theirs]=duel.actors;
+  if(duel.phase==='won'){
+    const r=awardVictory(storage,wearer,duel.foeId,{enemy:theirs.stats,usage:duel.usage,region:courtyard.region});
+    growth.select(wearer);
+    toast(opponents[duel.foeId].name+' yields.'+(r.gain?' +'+r.gain+' marks.':'')+(r.summary?' '+r.summary:''));
+  }else toast(duel.phase==='lost'?'You yield the ring. Nothing is lost.':'You step out of the ring.');
+  explorer.x=mine.x;explorer.z=mine.z;explorer.angle=mine.angle;explorer.clip='Idle';explorer.version++;
+  if(foeView){rigs.release(foeView);foeView=null;}
+  duel=null;$('duel-hud').hidden=true;document.body.classList.remove('dueling');
+  storage.flush();
 }
 async function go(url){paused=true;await storage.flush();api.navigate(new URL(url,location.href).href);}
 function interact(){
-  if(paused)return;
+  if(paused||duel)return;
   const s=stationAt(explorer.x,explorer.z);
   if(s)actions[s.action]();
 }
@@ -179,13 +215,14 @@ addEventListener('keydown',e=>{
   if(paused||e.target.closest?.('input,select,textarea'))return;
   keys.add(e.code);
   if(e.repeat)return;
+  if(duel){if(e.code==='Escape'){duel.phase='yielded';endDuel();}return;}
   if(e.code==='KeyE'||e.code==='Enter')interact();
   if(e.code==='Escape')go('../title/');
 });
 addEventListener('keyup',e=>keys.delete(e.code));
 addEventListener('blur',()=>keys.clear());
 const playPad=createPlayPad(),device=trackDevice(playPad);
-const touch=createTouchControls({buttons:[{action:'interact',label:'Use',size:'big'}]});
+const touch=createTouchControls({buttons:[...fightButtons,{action:'interact',label:'Use',size:'big'}]});
 function steer(pad,tap){
   if(paused)return {x:0,z:0};
   let x=(keys.has('KeyD')||keys.has('ArrowRight')?1:0)-(keys.has('KeyA')||keys.has('ArrowLeft')?1:0);
@@ -209,8 +246,9 @@ function walk(input,dt){
 // shows only then.
 let shown=null;
 function prompt(){
-  const s=paused?null:stationAt(explorer.x,explorer.z);
+  const s=paused||duel?null:stationAt(explorer.x,explorer.z);
   touch.showButton('interact',Boolean(s));
+  for(const a of fightActions)touch.showButton(a,Boolean(duel));
   if(s?.id===shown)return;
   shown=s?.id??null;
   $('prompt').hidden=!s;
@@ -232,16 +270,32 @@ function frame(t,dt){
       if(pad.pressed.has('attack'))fightFoe();
     }
   }
+  else if(duel){
+    if(pad.pressed.has('menu')){duel.phase='yielded';endDuel();}
+  }
   else{
     if(pad.pressed.has('attack')||tap.pressed.has('interact'))interact();
     if(pad.pressed.has('menu'))go('../title/');
   }
-  const input=steer(pad,tap);
+  const input={...steer(pad,tap),...fightInput(keys,pad,tap,Boolean(duel))};
   debt=Math.min(debt+dt,simStep*6);
-  while(debt>=simStep){debt-=simStep;walk(input,simStep);}
-  if(me)rigs.pose(me,explorer,dt);
-  follow.update([explorer],dt);
-  world.update(t,dt,{x:explorer.x,z:explorer.z},follow.camera,explorer);
+  while(debt>=simStep){
+    debt-=simStep;
+    if(duel){
+      if(duel.phase!=='playing')continue;
+      stepParty(duel,{warden:input},simStep);
+      if(duel.phase!=='playing'){endDuel();debt=0;break;}
+    }else walk(input,simStep);
+  }
+  const [mine,theirs]=duel?duel.actors:[explorer];
+  if(me)rigs.pose(me,mine,dt);
+  if(foeView&&theirs)rigs.pose(foeView,theirs,dt);
+  follow.update(duel?[mine,theirs]:[explorer],dt);
+  world.update(t,dt,{x:mine.x,z:mine.z},follow.camera,mine);
+  if(duel){
+    $('duel-me-hp').style.width=Math.max(0,mine.hp/mine.stats.hp)*100+'%';
+    $('duel-foe-hp').style.width=Math.max(0,theirs.hp/theirs.stats.hp)*100+'%';
+  }
   for(const f of flickers)f.userData.flicker(t);
   world.render(t,follow.camera);
   prompt();
@@ -264,7 +318,7 @@ if(!shot){
 shell.onSuspend(()=>storage.flush());
 
 const api=window.courtyard={
-  ready:false,explorer,wearer,slotId,stationAt,actions,pickFoe,get foe(){return foe;},
+  ready:false,explorer,wearer,slotId,stationAt,actions,pickFoe,get foe(){return foe;},get duel(){return duel;},startDuel,endDuel,saves:storage,
   // Leaving the courtyard. Tests swap this to read where a station leads.
   navigate(href){location.href=href;},
   // Tests and screenshots: walk to a station, then draw a frame.

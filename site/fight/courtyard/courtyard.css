@@ -51,3 +51,14 @@
   #ring .ring-chosen{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--read-gap)}
   #ring .ring-chosen .kicker,#ring .ring-chosen h3{grid-column:1/-1}
 }
+
+/* The duel's two health bars: yours on the left, the opponent's on the right. */
+#duel-hud{position:fixed;left:var(--safe-x);right:var(--safe-x);top:calc(var(--safe-y) + var(--space-13));display:flex;justify-content:space-between;gap:var(--read-pad);pointer-events:none}
+#duel-hud[hidden]{display:none}
+#duel-hud .side{display:flex;flex-direction:column;gap:var(--space-2);width:min(var(--hud-col-target),40vw);font:var(--read-label);letter-spacing:var(--track-card);color:var(--text-display);text-shadow:var(--shadow-text)}
+#duel-hud .foe{align-items:flex-end;text-align:right}
+#duel-hud .bar{width:100%;height:var(--meter-h-health);background:var(--meter-track);border:thin solid var(--meter-track-edge)}
+#duel-hud .bar div{height:100%;width:100%;background:var(--meter-health);transition:var(--ease-meter)}
+#duel-hud .foe .bar div{margin-left:auto;background:var(--meter-enemy)}
+/* In a duel the way to the title steps aside: Escape or the pad menu yields first. */
+body.dueling #menu{display:none}

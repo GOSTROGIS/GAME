@@ -1,6 +1,7 @@
 import { storage, shell, character } from '../platform/boot.mjs';
 import { createPlayPad, trackDevice } from '../platform/input.mjs';
 import { createTouchControls } from '../platform/touch.mjs';
+import { fightButtons, fightActions, fightInput } from '../world/fight-controls.mjs';
 import * as T from 'three';
 import { createAtmosphere } from '../world/atmosphere.mjs';
 import { createFollowCamera } from '../world/camera.mjs';
@@ -275,8 +276,7 @@ let pad={x:0,z:0,held:new Set(),pressed:new Set(),connected:false};
 // Phones and tablets: a thumb stick and buttons, read with the pad each frame.
 const touch=createTouchControls({buttons:[
   {action:'tincture',label:'Tinct',size:'small'},{action:'salts',label:'Salts',size:'small'},{action:'clarity',label:'Clar',size:'small'},
-  {action:'guard',label:'Guard'},{action:'dodge',label:'Dodge'},
-  {action:'magic',label:'Sigil'},{action:'ranged',label:'Dart'},{action:'melee',label:'Crush'},{action:'attack',label:'Strike',size:'big'},
+  ...fightButtons,
   {action:'interact',label:'Rest'},
 ]});
 let tap={x:0,z:0,held:new Set(),pressed:new Set()};
@@ -285,25 +285,18 @@ function nearRest(){
   return Boolean(!fight&&here.rest&&run.phase==='exploring'&&Math.hypot(explorer.x-(-half.x+2.4),explorer.z-(-half.z+2))<=restReach);
 }
 function touchButtons(){
-  for(const a of ['attack','melee','ranged','magic','dodge','guard','tincture','salts','clarity'])touch.showButton(a,Boolean(fight));
+  for(const a of [...fightActions,'tincture','salts','clarity'])touch.showButton(a,Boolean(fight));
   touch.showButton('interact',nearRest());
 }
 function steer(){
-  if(paused)return {x:0,z:0,attack:false,dodge:false,guard:false,melee:false,ranged:false,magic:false};
+  if(paused)return {x:0,z:0,...fightInput(keys,pad,tap,false)};
   let x=(keys.has('KeyD')||keys.has('ArrowRight')?1:0)-(keys.has('KeyA')||keys.has('ArrowLeft')?1:0);
   let z=(keys.has('KeyS')||keys.has('ArrowDown')?1:0)-(keys.has('KeyW')||keys.has('ArrowUp')?1:0);
   // The stick moves. The d-pad moves too while exploring, and drinks in a fight.
   if(!x&&!z){x=pad.x;z=pad.z;}
   if(!x&&!z){x=tap.x;z=tap.z;}
   if(!x&&!z&&!fight){x=(pad.held.has('right')?1:0)-(pad.held.has('left')?1:0);z=(pad.held.has('down')?1:0)-(pad.held.has('up')?1:0);}
-  return {x,z,attack:keys.has('KeyJ')||keys.has('Space')||pad.held.has('attack')||tap.held.has('attack'),
-    dodge:keys.has('KeyK')||keys.has('ShiftLeft')||pad.held.has('dodge')||tap.held.has('dodge'),
-    guard:keys.has('KeyL')||pad.held.has('guard')||tap.held.has('guard'),
-    // The yard's arts: Q crush, E dart and R sigil. E rests at a brazier
-    // instead, which only happens with no fight in the room.
-    melee:keys.has('KeyQ')||pad.held.has('melee')||tap.held.has('melee'),
-    ranged:(Boolean(fight)&&keys.has('KeyE'))||pad.held.has('ranged')||tap.held.has('ranged'),
-    magic:keys.has('KeyR')||pad.held.has('magic')||tap.held.has('magic')};
+  return {x,z,...fightInput(keys,pad,tap,Boolean(fight))};
 }
 // One-shot pad actions: A interacts outside a fight, the d-pad drinks inside
 // one, and in an open panel A presses the focused button and B leaves it.
