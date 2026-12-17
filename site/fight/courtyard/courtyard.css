@@ -113,7 +113,8 @@ body.dueling #menu{display:none}
 #reliquary .reliquary-bearers{display:flex;flex-wrap:wrap;gap:var(--read-gap);margin:0 0 var(--read-gap)}
 #reliquary .reliquary-bearers [aria-checked=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected);color:var(--text-display)}
 #reliquary .reliquary-worn{margin:0 0 var(--read-gap);font:var(--read-meta);color:var(--text-muted)}
-#reliquary .reliquary-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:var(--read-pad);flex:1;min-height:0}
+#reliquary .reliquary-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);grid-template-rows:minmax(0,1fr);gap:var(--read-pad);flex:1;min-height:0}
+#reliquary .reliquary-body>*{min-height:0;overflow:auto}
 #reliquary .reliquary-list{overflow:auto;border:thin solid var(--border-interior)}
 #reliquary [role=option]{display:flex;justify-content:space-between;gap:var(--read-gap);padding:var(--read-gap) var(--read-pad);cursor:pointer;font:var(--read-body);border-bottom:thin solid var(--border-interior)}
 #reliquary [role=option] span:last-child{font:var(--read-meta);color:var(--text-muted)}
@@ -143,7 +144,8 @@ body.dueling #menu{display:none}
 #shop h3{margin:var(--read-gap) 0;font:var(--read-title);color:var(--text-display)}
 #shop p{font:var(--read-body)}
 #shop .shop-day{margin:0 0 var(--read-gap);font:var(--read-meta);color:var(--text-muted)}
-#shop .reliquary-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:var(--read-pad);flex:1;min-height:0}
+#shop .reliquary-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);grid-template-rows:minmax(0,1fr);gap:var(--read-pad);flex:1;min-height:0}
+#shop .reliquary-body>*{min-height:0;overflow:auto}
 #shop .shop-list{overflow:auto;border:thin solid var(--border-interior)}
 #shop [role=option]{display:flex;justify-content:space-between;gap:var(--read-gap);padding:var(--read-gap) var(--read-pad);cursor:pointer;font:var(--read-body);border-bottom:thin solid var(--border-interior)}
 #shop [role=option] span:last-child{font:var(--read-meta);color:var(--text-muted)}
