@@ -63,3 +63,35 @@ export function wornRanks(save,fighterId){
 export function wornArtifacts(save,fighterId){
   return (save.artifacts?.[fighterId]?.equipped??[]).map(id=>artifact(numberOf(id)));
 }
+
+// Hand an artifact from one holder to another and put it on them. The player
+// finds every artifact; a follower only ever holds one the player gave. If the
+// new bearer has no free slot, nothing moves.
+export function passArtifact(save,from,to,artifactId){
+  if(from===to)return equip(save,to,artifactId);
+  const giver=artifactsOf(save,from),taker=artifactsOf(save,to);
+  if(!giver.owned.includes(artifactId))throw Error('Not owned: '+artifactId);
+  if(taker.equipped.length>=slots)throw RangeError('All '+slots+' artifact slots are full');
+  unequip(save,from,artifactId);
+  giver.owned.splice(giver.owned.indexOf(artifactId),1);
+  taker.owned.push(artifactId);
+  taker.equipped.push(artifactId);
+  return true;
+}
+
+// Every artifact the party holds, with who holds it and whether they wear it.
+export function partyArtifacts(save){
+  const out=[];
+  for(const [holder,a] of Object.entries(save.artifacts??{}))
+    for(const id of a.owned)out.push({id,holder,worn:a.equipped.includes(id)});
+  return out;
+}
+
+// Take an artifact off whoever holds it and give it back to the player.
+export function takeBack(save,holder,player,artifactId){
+  unequip(save,holder,artifactId);
+  if(holder===player)return;
+  const giver=artifactsOf(save,holder),taker=artifactsOf(save,player);
+  giver.owned.splice(giver.owned.indexOf(artifactId),1);
+  if(!taker.owned.includes(artifactId))taker.owned.push(artifactId);
+}

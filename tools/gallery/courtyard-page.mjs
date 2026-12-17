@@ -256,6 +256,26 @@ if(mode==='test'){
   assert.deepEqual(mustered.panel,{open:true,title:'Slot 1 · Kell Oren',sides:['Slot 1 pack','Slot 1 stash']});
   assert.deepEqual(mustered.walkers,['kell_oren','joss_ell']);
   assert(mustered.near.every(d=>d<3.5),'followers walk behind the character: '+mustered.near.map(d=>d.toFixed(2)));
+  // The reliquary hands an artifact to a follower, who wears it in fights,
+  // and takes it back again. Nothing is lost on the way.
+  const lent=await page.evaluate(async()=>{
+    courtyard.goto('relics');courtyard.actions.relics();
+    const d=document.getElementById('reliquary');
+    const bearers=[...d.querySelectorAll('.reliquary-bearers [role=radio]')].map(b=>b.dataset.bearer);
+    d.querySelector('.reliquary-bearers [data-bearer="kell_oren"]').click();
+    const give=d.querySelector('.reliquary-wear').textContent;
+    d.querySelector('.reliquary-wear').click();
+    const kell=JSON.parse(JSON.stringify(courtyard.save.artifacts.kell_oren));
+    const meta=d.querySelector('[role=option][aria-selected=true] span:last-child').textContent;
+    const auras=courtyard.auras.count;
+    d.querySelector('.reliquary-wear').click();
+    d.close();
+    return {bearers,give,kell,meta,auras,back:courtyard.save.artifacts.kell_oren.owned.length,mine:courtyard.save.artifacts[courtyard.wearer].owned.length};
+  });
+  assert.deepEqual(lent.bearers,['bell-warden','kell_oren','joss_ell']);
+  assert.equal(lent.give,'Give it to Kell Oren');
+  assert(lent.kell.equipped.length===1&&lent.meta.endsWith('worn by Kell Oren'),JSON.stringify(lent));
+  assert(lent.back===0&&lent.mine>=1,'the artifact came back: '+JSON.stringify(lent));
   // A follower's Gear on the muster board opens the wardrobe on that follower,
   // and what it equips is kept as that follower's own outfit.
   const dressed=await page.evaluate(async()=>{
@@ -324,7 +344,7 @@ if(mode==='test'){
   await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
   assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
   assert.deepEqual(expected404(errors),[]);
-  console.log(`Courtyard: ten stations named, an artifact worn from the reliquary, the stall showed its stock and sold nothing, followers mustered, walked and fought in the ring, a slot's pack and stash stayed with the slot, stash, gear and growth panels opened and closed, rest saved, a save played its own body, a journal challenge opened a duel, Play as opened New character with that body, gate and stair lead out, the ring chose from ${ring.rows} opponents and held a duel in the courtyard that was won and yielded, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
+  console.log(`Courtyard: ten stations named, an artifact worn from the reliquary and lent to a follower, the stall showed its stock and sold nothing, followers mustered, walked and fought in the ring, a slot's pack and stash stayed with the slot, stash, gear and growth panels opened and closed, rest saved, a save played its own body, a journal challenge opened a duel, Play as opened New character with that body, gate and stair lead out, the ring chose from ${ring.rows} opponents and held a duel in the courtyard that was won and yielded, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
 }else{
   await mkdir(out,{recursive:true});
   for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash'],['phone-ring',phone,'duel-open'],['phone-duel',phone,'duel-fight'],['desktop-duel',{width:1280,height:800,deviceScaleFactor:1},'duel-fight']]){

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {emptySave,checkSave} from '../../site/fight/save.mjs';
-import {awardRun,equip,unequip,wornRanks,artifactsOf,slots} from '../../site/fight/artifacts.mjs';
+import {awardRun,equip,unequip,wornRanks,artifactsOf,slots,passArtifact,takeBack,partyArtifacts,checkArtifacts} from '../../site/fight/artifacts.mjs';
 import {battleStats} from '../../site/fight/stats.mjs';
 
 test('a finished run gives its artifact once, and the save stays valid',()=>{
@@ -31,4 +31,24 @@ test('worn artifacts add ranks past the cap and the save refuses bad wear',()=>{
   assert.equal(artifactsOf(save,'bell-warden').equipped.length,slots-1);
   artifactsOf(save,'bell-warden').equipped.push('P9999999');
   assert.match(checkSave(save),/malformed/);
+});
+
+test('a follower can be handed an artifact, wear it and give it back', ()=>{
+  const save={};
+  const me='bell-warden',kell='kell_oren';
+  const ids=['P0000004','P0000001','P0000049','P0000002'];
+  for(const id of ids)artifactsOf(save,me).owned.push(id);
+  equip(save,me,ids[0]);
+  passArtifact(save,me,kell,ids[0]);
+  assert.deepEqual(artifactsOf(save,me).equipped,[]);
+  assert.deepEqual(artifactsOf(save,kell),{owned:[ids[0]],equipped:[ids[0]]});
+  assert.equal(checkArtifacts(save.artifacts,new Set([me,kell])),null);
+  assert.ok(wornRanks(save,kell)&&Object.values(wornRanks(save,kell)).some(r=>r>0));
+  for(const id of ids.slice(1,3))passArtifact(save,me,kell,id);
+  assert.throws(()=>passArtifact(save,me,kell,ids[3]),RangeError);
+  assert.ok(artifactsOf(save,me).owned.includes(ids[3]),'a refused hand-over moves nothing');
+  takeBack(save,kell,me,ids[0]);
+  assert.ok(artifactsOf(save,me).owned.includes(ids[0])&&!artifactsOf(save,kell).owned.includes(ids[0]));
+  assert.equal(partyArtifacts(save).length,4,'nothing is lost on the way');
+  assert.equal(checkArtifacts(save.artifacts,new Set([me,kell])),null);
 });

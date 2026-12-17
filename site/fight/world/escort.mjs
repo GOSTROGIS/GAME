@@ -44,8 +44,8 @@ export function createEscort({rigs,actorsRoot,list}){
       }
     },
     // The party specs for a fight, standing where each follower stands now.
-    specs({growthOf,gearOf}){
-      return walkers.map(w=>({id:w.key,fighterId:w.id,control:'ai',growth:growthOf(w.id),gear:gearOf(w.id)}));
+    specs({growthOf,gearOf,artifactsOf=()=>({})}){
+      return walkers.map(w=>({id:w.key,fighterId:w.id,control:'ai',growth:growthOf(w.id),gear:gearOf(w.id),artifacts:artifactsOf(w.id)}));
     },
     // Put fighters where their walkers stand, after createParty.
     enter(world){

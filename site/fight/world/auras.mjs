@@ -74,3 +74,18 @@ export function createAuras(worn){
     }
   };
 }
+
+// The auras of a whole party. bearers: [{key, worn}] where key names the
+// bearer, 'player' or a follower key. update(t, roots) takes {key: model root}.
+// Each bearer's partners are everyone else in the party.
+export function createPartyAuras(bearers){
+  const sets=bearers.map(b=>({key:b.key,auras:createAuras(b.worn)}));
+  return {
+    count:sets.reduce((n,s)=>n+s.auras.count,0),
+    clear(){for(const s of sets)s.auras.clear();},
+    update(t,roots){
+      for(const s of sets)s.auras.update(t,{self:roots[s.key]??null,
+        partners:Object.entries(roots).filter(([k])=>k!==s.key).map(([,r])=>r)});
+    },
+  };
+}

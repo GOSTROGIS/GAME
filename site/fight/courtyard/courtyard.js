@@ -27,7 +27,7 @@ import { chest, duelRing, armourStand, lectern, stairDown, musterBoard, reliquar
 import { createShop } from './shop.mjs';
 import { createReliquary } from './reliquary.mjs';
 import { wornRanks, wornArtifacts } from '../artifacts.mjs';
-import { createAuras } from '../world/auras.mjs';
+import { createPartyAuras } from '../world/auras.mjs';
 import { createWardrobe } from '../gear-ui.mjs';
 import { createGrowth } from '../growth.mjs';
 import { battleStats } from '../stats.mjs';
@@ -132,7 +132,7 @@ const wardrobe=createWardrobe({onChange:restat,getGrowth:id=>id===growthActor?gr
 let growthActor=wearer;
 function restat(){
   const id=growthActor;
-  const stats={...battleStats(id,{growth:growth.growth,gear:wardrobe.bonuses(id,'player')??{},controlled:true,custom:growth.custom,artifacts:id===wearer?wornRanks(save,wearer):{}}),name:fighters[id].name};
+  const stats={...battleStats(id,{growth:growth.growth,gear:wardrobe.bonuses(id,'player')??{},controlled:true,custom:growth.custom,artifacts:wornRanks(save,id)}),name:fighters[id].name};
   growth.update(stats,null);
 }
 async function dressUp(v){
@@ -145,13 +145,16 @@ for(const id of ['yard-gear','yard-growth'])document.getElementById(id)?.addEven
   paused=false;
   if(id==='yard-growth'&&growthActor!==wearer){growthActor=wearer;growth.select(wearer);restat();}
 });
-const board=createMuster({dialog:$('muster'),save,store,storage,wearer,toast,onChange:muster,
+const board=createMuster({dialog:$('muster'),save,store,storage,wearer,toast,onChange(){muster();auras.clear();auras=partyAuras();},
   onGrowth(id){growthActor=id;growth.select(id);restat();paused=true;document.getElementById('growth').click();},
   onGear(slot){if(wardrobe.openFor('f'+slot))paused=true;else toast('Gear for this follower is still loading.');}});
 $('muster').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
 // Worn artifacts show on the character and followers, and change with the reliquary.
-let auras=createAuras(wornArtifacts(save,wearer));
-const relics=createReliquary({dialog:$('reliquary'),save,store,wearer,toast,onChange(){restat();auras.clear();auras=createAuras(wornArtifacts(save,wearer));}});
+const partyAuras=()=>createPartyAuras([wearer,...activeFollowers(save).map(f=>f.id)].map(id=>({key:id,worn:wornArtifacts(save,id)})));
+let auras=partyAuras();
+const relics=createReliquary({dialog:$('reliquary'),save,store,wearer,toast,
+  party:()=>[wearer,...activeFollowers(save).map(f=>f.id)],
+  onChange(){restat();auras.clear();auras=partyAuras();}});
 $('reliquary').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
 const shop=createShop({dialog:$('shop'),save,wearer});
 $('shop').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
@@ -231,7 +234,7 @@ let duel=null,foeView=null;
 async function startDuel(key,tier=1){
   const ring=courtyard.stations.find(x=>x.id==='duel');
   const gear=protection(readOutfit(wearer,'player',ownedSet(store.load())),wearer);
-  duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer),artifacts:wornRanks(save,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
+  duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer),artifacts:wornRanks(save,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear,artifactsOf:id=>wornRanks(save,id)})],
     foes:[{id:'foe0',fighterId:key,tier}],size:courtyard.size});
   const mine=duel.actors[0],theirs=duel.actors.find(a=>a.side==='foes');
   // Side by side across the ring, facing each other, so the camera sees both.
@@ -359,7 +362,7 @@ function frame(t,dt){
   }
   const mine=duel?duel.actors[0]:explorer,theirs=duel?.actors.find(a=>a.side==='foes');
   escort.pose(duel,dt);
-  auras.update(performance.now()/1000,{self:me?.root,partners:escort.walkers.map(w=>w.view?.root??null)});
+  auras.update(performance.now()/1000,Object.fromEntries([[wearer,me?.root],...escort.walkers.map(w=>[w.id,w.view?.root??null])]));
   if(me)rigs.pose(me,mine,dt);
   if(foeView&&theirs)rigs.pose(foeView,theirs,dt);
   drawCombat(duel?{player:mine,enemy:theirs,phase:duel.phase,projectiles:duel.projectiles,sigils:duel.sigils}:{player:explorer,enemy:explorer,phase:'ready',projectiles:[],sigils:[]});
@@ -397,7 +400,7 @@ if(!shot){
 shell.onSuspend(()=>storage.flush());
 
 const api=window.courtyard={
-  ready:false,explorer,wearer,slotId,save,store,board,get escort(){return escort;},muster,stationAt,actions,pickFoe,get foe(){return foe;},get duel(){return duel;},startDuel,endDuel,saves:storage,
+  ready:false,explorer,wearer,slotId,save,store,board,get escort(){return escort;},muster,stationAt,actions,pickFoe,get foe(){return foe;},get auras(){return auras;},get duel(){return duel;},startDuel,endDuel,saves:storage,
   // Leaving the courtyard. Tests swap this to read where a station leads.
   navigate(href){location.href=href;},
   // Tests and screenshots: walk to a station, then draw a frame.

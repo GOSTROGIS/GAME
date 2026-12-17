@@ -29,7 +29,7 @@ import { dungeons as storyRoutes } from '../expeditions.mjs';
 import { readOutfit, protection } from '../armour.mjs';
 import { awardVictory, readGrowth } from '../growth-store.mjs';
 import { awardRun, wornRanks, wornArtifacts } from '../artifacts.mjs';
-import { createAuras } from '../world/auras.mjs';
+import { createPartyAuras } from '../world/auras.mjs';
 import { arch, brazier, bloodstain, keyMesh, doorPoint, dropMesh, obstacle } from './props.mjs';
 import { drawMinimap } from './minimap.mjs';
 import { openProvisions, beltText } from './provisions.mjs';
@@ -70,7 +70,7 @@ const wearer=character;
 const kitGiven=grantKit(save,wearer);
 if(kitGiven)store.write(save);
 // The glow, particles or shadow of what the character wears.
-const auras=createAuras(wornArtifacts(save,wearer));
+const auras=createPartyAuras([wearer,...activeFollowers(save).map(f=>f.id)].map(id=>({key:id,worn:wornArtifacts(save,id)})));
 const run=createRun({floor,party:[wearer],pack:save.pack,belt:beltOf(save,wearer),keyItems:save.keyItems,partyBelt:partyTools(save)});
 const seen=new Set([floor.start]);
 const dungeonSlug=floor.story?'route:'+params.get('route'):'dungeon:'+floor.region+':'+floor.tier;
@@ -272,7 +272,7 @@ async function enterRoom(fromRoom){
     escort.place(explorer,half);
     if(awake){
       const gear=protection(readOutfit(wearer,'player',ownedSet(save)),wearer);
-      fight=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer),artifacts:wornRanks(save,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
+      fight=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer),artifacts:wornRanks(save,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear,artifactsOf:id=>wornRanks(save,id)})],
         foes:here.foes.map((f,i)=>({id:'foe'+i,fighterId:f.fighterId,tier:f.tier,build:f.build,epithet:f.epithet})),size:here.size});
       const me=fight.actors[0];me.x=explorer.x;me.z=explorer.z;me.angle=explorer.angle;
       escort.enter(fight);
@@ -529,7 +529,7 @@ function frame(t,dt){
   }
   if(!points.length)points.push(explorer);
   escort.pose(fight,dt);
-  auras.update(performance.now()/1000,{self:views.get('warden')?.root,partners:escort.walkers.map(w=>w.view?.root??null)});
+  auras.update(performance.now()/1000,Object.fromEntries([[wearer,views.get('warden')?.root],...escort.walkers.map(w=>[w.id,w.view?.root??null])]));
   if(fight){const mine=fight.actors[0],foe=fight.actors.find(a=>a.side==='foes'&&!a.downed)??fight.actors.find(a=>a.side==='foes');
     drawCombat({player:mine,enemy:foe,phase:fight.phase,projectiles:fight.projectiles,sigils:fight.sigils});}
   else drawCombat({player:explorer,enemy:explorer,phase:'ready',projectiles:[],sigils:[]});

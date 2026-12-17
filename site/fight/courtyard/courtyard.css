@@ -110,6 +110,8 @@ body.dueling #menu{display:none}
 #reliquary h2{margin:var(--read-gap) 0;font:var(--read-heading);color:var(--text-display)}
 #reliquary h3{margin:var(--read-gap) 0;font:var(--read-title);color:var(--text-display)}
 #reliquary p{font:var(--read-body)}
+#reliquary .reliquary-bearers{display:flex;flex-wrap:wrap;gap:var(--read-gap);margin:0 0 var(--read-gap)}
+#reliquary .reliquary-bearers [aria-checked=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected);color:var(--text-display)}
 #reliquary .reliquary-worn{margin:0 0 var(--read-gap);font:var(--read-meta);color:var(--text-muted)}
 #reliquary .reliquary-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:var(--read-pad);flex:1;min-height:0}
 #reliquary .reliquary-list{overflow:auto;border:thin solid var(--border-interior)}
