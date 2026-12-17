@@ -73,7 +73,9 @@ page.on('console',m=>{if(m.type()==='error')errors.push('console: '+m.text());if
 
 async function open(query='',viewport={width:1280,height:800,deviceScaleFactor:1}){
   await page.emulate({viewport:{...viewport,isMobile:Boolean(viewport.hasTouch)},userAgent:viewport.hasTouch?'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36':await browser.userAgent()});
-  await page.goto(`http://127.0.0.1:${port}/fight/courtyard/?shot=1&quality=low&${query}`);
+  // Readiness is the courtyard's own flag below. The load event also waits
+  // for every model, which in CI, with the real rigs, can pass 30 seconds.
+  await page.goto(`http://127.0.0.1:${port}/fight/courtyard/?shot=1&quality=low&${query}`,{waitUntil:'domcontentloaded',timeout:120000});
   await page.waitForFunction('window.courtyard?.ready',{timeout:Number(process.env.READY_MS??300000)});
 }
 async function draw(t=4){for(const s of [t-.2,t-.15,t-.1,t])await page.evaluate(s=>window.courtyard.frame(s),s);}
@@ -107,7 +109,7 @@ if(mode==='test'){
   assert.equal(await page.evaluate(()=>document.getElementById('yard-gear').open),true,'the Warden\'s gear panel did not open');
   await page.evaluate(()=>document.getElementById('yard-gear').close());
   // An archive page's Play as link opens New character with that body chosen.
-  await page.goto(`http://127.0.0.1:${port}/fight/title/?body=alma_tern`);
+  await page.goto(`http://127.0.0.1:${port}/fight/title/?body=alma_tern`,{waitUntil:'domcontentloaded',timeout:120000});
   await page.waitForFunction(()=>document.body.dataset.screen==='new'&&document.getElementById('body-name').textContent==='Alma Tern',{timeout:60000});
   assert.equal(await page.evaluate(()=>document.getElementById('name').value),'Alma Tern');
   await open();
