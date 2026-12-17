@@ -54,6 +54,10 @@ Decided by Gabriel on 17 December 2026: a bought artifact follows the same rules
 
 Each visible effect reaches its bearer, the bearer's partners or the whole party. The glow colour comes from the material.
 
+## Followers
+
+The character finds every artifact. In the reliquary any of them can be given to a follower in an active slot, three to each bearer, and taken back. A follower's worn artifacts add their ranks in fights and on its growth panel, and its effects reach it, its partners or the party the same way as the character's. An artifact held by a follower who leaves the slots stays listed in the reliquary and can be taken back.
+
 ## Drops
 
 `dropFor(runKey)` picks the artifact for a finished run from the run's seed and depth. The same seed gives the same artifact. Two runs rarely share one.
