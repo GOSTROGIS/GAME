@@ -8,6 +8,7 @@ import { createFollowCamera } from '../world/camera.mjs';
 import { createGovernor } from '../world/quality.mjs';
 import { presetFor } from '../world/presets.mjs';
 import { combatView } from '../combat-view.mjs';
+import { createFoeBars } from '../world/foe-bars.mjs';
 import { createRigs } from '../world/rigs.mjs';
 import { createEscort } from '../world/escort.mjs';
 import { activeFollowers } from '../followers.mjs';
@@ -56,6 +57,7 @@ world.scene.add(dressing,actorsRoot);
 const rigs=createRigs({actorsRoot});
 // Darts, sigils and the guard ward, the same ornaments the duel page draws,
 // so a ranged or magic art reads as one and not as another swing.
+const foeBars=createFoeBars();
 const drawCombat=combatView(world.scene);
 const flickers=[];
 
@@ -354,6 +356,7 @@ function frame(t,dt){
   }
   for(const f of flickers)f.userData.flicker(t);
   world.render(t,follow.camera);
+  foeBars.update(duel,follow.camera,()=>foeView?.root);
   prompt();
 }
 

@@ -78,3 +78,11 @@ body.shot #help{display:none}
   #toast{top:30%;width:86vw;font:var(--read-caption)}
   #provisions{width:94vw;max-height:92vh;padding:var(--space-7)}
 }
+/* A health bar over each foe in a fight, in the yard ring and the dungeon. */
+.foe-bars{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.foe-bar{position:absolute;left:0;top:0;width:calc(var(--space-13) * 2.6);text-align:center;text-shadow:var(--shadow-text)}
+.foe-bar .name{display:block;font:var(--read-label);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--target-label);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foe-bar .track{height:var(--meter-h);margin-top:var(--space-1);background:var(--meter-track);border:thin solid var(--meter-track-edge)}
+.foe-bar .track i{display:block;height:100%;background:var(--meter-enemy);transition:var(--ease-meter)}
+.foe-bar .hp{display:block;margin-top:var(--space-1);font:var(--read-meta);font-variant-numeric:tabular-nums;color:var(--text-muted)}
+#hpnum{display:block;margin-top:var(--space-1);font:var(--read-meta);font-variant-numeric:tabular-nums;color:var(--text-muted)}

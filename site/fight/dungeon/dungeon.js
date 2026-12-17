@@ -11,6 +11,7 @@ import { presetFor } from '../world/presets.mjs';
 import { disposeTree } from '../world/dispose.mjs';
 import { createRigs } from '../world/rigs.mjs';
 import { combatView } from '../combat-view.mjs';
+import { createFoeBars } from '../world/foe-bars.mjs';
 import { createEscort } from '../world/escort.mjs';
 import { activeFollowers, recruit } from '../followers.mjs';
 import { fighters } from '../encounter.mjs';
@@ -130,6 +131,7 @@ const applyWorld=()=>world.apply(presetFor(floor.region),governor.tier,follow.ca
 const rigKit=createRigs({actorsRoot,onStandIn:()=>toast('A foe arrives in borrowed shape.')});
 const {rig,view,viewOrStandIn,release,pose}=rigKit;
 // Darts, sigils and the guard ward, so each art shows what it is.
+const foeBars=createFoeBars();
 const drawCombat=combatView(world.scene);
 // The followers in the save's three slots come down too, and fight beside
 // the player. They load once and walk from room to room.
@@ -156,6 +158,8 @@ function hud(){
   $('keys').replaceChildren(...run.keys.map(k=>{const s=document.createElement('span');s.textContent=k;s.dataset.colour=k.split(' ')[0];return s;}));
   const me=fight?.actors.find(a=>a.side==='party');
   $('health').style.width=(me?Math.max(0,me.hp/me.stats.hp):run.vitals[0].hp)*100+'%';
+  // The player's health as a number too, so gains from ranks and gear show.
+  $('hpnum').textContent=me?Math.max(0,Math.round(me.hp)).toLocaleString()+' / '+me.stats.hp.toLocaleString():'';
   // One thin bar per follower, under the player's.
   const rows=escort.walkers.map(w=>{
     const a=fight?.actors.find(x=>x.id===w.key),row=document.createElement('div');row.className='follower';
@@ -508,6 +512,7 @@ function frame(t,dt){
   world.update(t,dt,{x:me.x,z:me.z},follow.camera,me);
   for(const f of flickers)f.userData.flicker(t);
   world.render(t,follow.camera);
+  foeBars.update(fight,follow.camera,id=>views.get(id)?.root);
   if(fight)hud();
 }
 
