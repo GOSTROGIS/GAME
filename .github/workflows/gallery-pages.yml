@@ -42,8 +42,16 @@ jobs:
       - name: Play the dungeon and the courtyard in a browser
         run: |
           npm install --no-save --no-package-lock --prefix /tmp/pptr puppeteer-core@26.2.0
-          node tools/gallery/dungeon-page.mjs test
-          node tools/gallery/courtyard-page.mjs test
+          # The two pages play side by side, each on its own port and
+          # browser, so the slower one sets the time instead of the sum.
+          node tools/gallery/dungeon-page.mjs test > /tmp/dungeon.log 2>&1 & dungeon=$!
+          node tools/gallery/courtyard-page.mjs test > /tmp/courtyard.log 2>&1 & courtyard=$!
+          status=0
+          wait $dungeon || status=1
+          wait $courtyard || status=1
+          echo '::group::Dungeon page'; cat /tmp/dungeon.log; echo '::endgroup::'
+          echo '::group::Courtyard page'; cat /tmp/courtyard.log; echo '::endgroup::'
+          exit $status
         env:
           SITE_ROOT: dist/gallery
           CHROME_PATH: /usr/bin/google-chrome
