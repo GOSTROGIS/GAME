@@ -34,7 +34,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Git LFS pointer verification failed" }
 
           $manifest = Get-Content -Raw -LiteralPath 'tools/assets/lfs-forward-repair.manifest.json' | ConvertFrom-Json
-          $historical = @($manifest.records | ForEach-Object { $_.path })
+          $historical = @($manifest.records | Where-Object { $_.status -ne 'derived_rebuildable_copy' } | ForEach-Object { $_.path })
           if ($historical.Count -eq 0) { throw "Empty LFS repair manifest" }
           git lfs pull --include="$($historical -join ',')" --exclude=""
           if ($LASTEXITCODE -ne 0) { throw "Unable to fetch the repaired historical LFS payloads" }

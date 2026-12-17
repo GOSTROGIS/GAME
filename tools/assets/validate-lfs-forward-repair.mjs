@@ -77,6 +77,7 @@ export async function validateLfsForwardRepair({
   const records = new Map();
   let recovered = 0;
   let unresolved = 0;
+  let derived = 0;
   let expectedBytes = 0;
   for (const record of manifest.records ?? []) {
     if (!record?.path || records.has(record.path)) {
@@ -92,6 +93,26 @@ export async function validateLfsForwardRepair({
     }
     if (pointer.oidSha256 !== record.oidSha256 || pointer.bytes !== record.bytes) {
       issue(errors, "lfs_repair_claim_mismatch", record.path, "manifest OID or byte count disagrees with the tracked pointer");
+    }
+    // A derived copy is rebuilt from a named source rig by a named tool, so the
+    // release check does not fetch it. A local copy, when present, must still
+    // satisfy its pointer claim.
+    if (record.status === "derived_rebuildable_copy") {
+      derived += 1;
+      if (!/^[a-f0-9]{64}$/.test(record.rebuild?.sourceSha256 ?? "") || !record.rebuild?.source) {
+        issue(errors, "incomplete_lfs_repair_record", record.path, "a derived copy must name its source and the source SHA-256");
+      }
+      try {
+        await access(path.resolve(workspace, record.rebuild?.tool ?? ""));
+        if (!record.rebuild?.tool) throw new Error("no tool");
+      } catch {
+        issue(errors, "incomplete_lfs_repair_record", record.path, "a derived copy must name a rebuild tool that exists in the repository");
+      }
+      const derivedLocal = await inspectLocalObject(mediaDir, record.oidSha256);
+      if (derivedLocal.available && (derivedLocal.sha256 !== record.oidSha256 || derivedLocal.bytes !== record.bytes)) {
+        issue(errors, "invalid_local_lfs_object", record.path, "local media object does not satisfy the pointer claim");
+      }
+      continue;
     }
     if (!record.forwardAction || !["unresolved_exact_payload", "recovered_exact_payload"].includes(record.status)) {
       issue(errors, "incomplete_lfs_repair_record", record.path, "record needs a supported status and forward action");
@@ -112,10 +133,10 @@ export async function validateLfsForwardRepair({
     if (!records.has(pointerPath)) issue(errors, "missing_lfs_repair_record", pointerPath, "current historical pointer is absent from the repair manifest");
   }
 
-  if (manifest.summary?.pointerClaims !== pointers.size || manifest.summary?.unresolved !== unresolved || manifest.summary?.exactPayloadsRecovered !== recovered || manifest.summary?.expectedBytes !== expectedBytes) {
+  if (manifest.summary?.pointerClaims !== pointers.size || manifest.summary?.unresolved !== unresolved || manifest.summary?.exactPayloadsRecovered !== recovered || (manifest.summary?.derivedCopies ?? 0) !== derived || manifest.summary?.expectedBytes !== expectedBytes) {
     issue(errors, "lfs_repair_summary_mismatch", manifestPath, "summary does not match the verified pointer catalog and local-media state");
   }
-  return { valid: errors.length === 0, errors, summary: { pointerClaims: pointers.size, recovered, unresolved, expectedBytes } };
+  return { valid: errors.length === 0, errors, summary: { pointerClaims: pointers.size, recovered, unresolved, derived, expectedBytes } };
 }
 
 function parseArgs(argv) {
@@ -137,7 +158,7 @@ try {
   if (options.json) console.log(JSON.stringify(result, null, 2));
   else {
     console.log(`${result.valid ? "PASS" : "FAIL"} LFS forward-repair manifest`);
-    if (result.summary.pointerClaims !== undefined) console.log(`  ${result.summary.pointerClaims} claims · ${result.summary.recovered} recovered · ${result.summary.unresolved} unresolved · ${result.summary.expectedBytes} expected bytes`);
+    if (result.summary.pointerClaims !== undefined) console.log(`  ${result.summary.pointerClaims} claims · ${result.summary.recovered} recovered · ${result.summary.unresolved} unresolved · ${result.summary.derived} derived copies · ${result.summary.expectedBytes} expected bytes`);
     for (const error of result.errors) console.error(`ERROR [${error.code}] ${error.path}: ${error.message}`);
   }
   if (!result.valid) process.exitCode = 1;
