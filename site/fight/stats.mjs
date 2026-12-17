@@ -5,7 +5,7 @@ import order from '../../packages/content/src/saint-procession.json' with {type:
 
 export const attributes = Object.freeze(['vigor', 'endurance', 'strength', 'dexterity', 'resolve', 'focus']);
 export const baseRank = 10;
-export const maxRank = 999;
+export const maxRank = 9999;
 const forms = new Map([...march.enemies, ...order.beasts].map(({id,form})=>[id,form]));
 
 // Earlier catalogs include animals in humanoid families, and humanoids in
@@ -203,9 +203,14 @@ export function hasBeastVariants(actor){
 }
 
 // The first ten investments pay in full, the next twenty at half value,
-// then twenty at a quarter. Beyond rank 60, compress another 939 ranks
-// into roughly 44 effective points so movement stays inside the arena.
+// then twenty at a quarter. Beyond rank 50 each rank keeps paying on a power
+// curve, between straight and logarithmic, so the climb to 9,999 still shows:
+// every stat at 200 is worth 75 points, at 989 about 195, at 9,999 about 1,020.
 function investment(rank){
+  return Math.min(rank,10) + Math.min(20,Math.max(0,rank-10))*.5 + Math.min(20,Math.max(0,rank-30))*.25 + Math.max(0,rank-50)**.75;
+}
+// Movement keeps the old logarithmic squeeze so it stays inside the arena.
+function stride(rank){
   return Math.min(rank,10) + Math.min(20,Math.max(0,rank-10))*.5 + Math.min(20,Math.max(0,rank-30))*.25 + 15*Math.log1p(Math.max(0,rank-50)/60);
 }
 
@@ -236,6 +241,7 @@ export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,cus
     if(!Number.isInteger(spent)||spent<0||spent+start>maxRank-baseRank) throw RangeError('Invalid investment in '+key);
     ranks[key]=baseRank+start+spent;
     points[key]=investment(start+spent);
+    if(key==='dexterity')points.stride=stride(start+spent);
     level+=start+spent;
   }
   const {vigor,endurance,strength,dexterity,resolve,focus}=points;
@@ -260,7 +266,7 @@ export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,cus
     ...(anatomy?.form==='braced'?{turnRate:Math.PI}:{}),
     hp:positive((100+4*vigor+2*resolve+5*(mass+plating))*(1+.12*rank)+bonus('hp')),
     damage:positive((23+strength+.5*dexterity+.5*focus+impact)*(1+.08*rank)+bonus('damage')),
-    speed:Number(Math.max(.5,(pace+.03*dexterity+.1*(agility-mass)+bonus('speed'))*mobility).toFixed(2)),
+    speed:Number(Math.max(.5,(pace+.03*points.stride+.1*(agility-mass)+bonus('speed'))*mobility).toFixed(2)),
     stamina:positive(100+4*endurance+2*focus+3*agility+bonus('stamina')),
     poise:positive(20+resolve+mass+plating+rank*2+bonus('poise')),
   };

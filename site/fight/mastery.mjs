@@ -1,7 +1,7 @@
 // A track stores lifetime XP, never a second independently mutable earned level.
 // Level 2 costs 100. Each step adds 4 XP, plus a quadratic term at higher
 // levels. Binary search handles a first clear that grants several levels.
-export const skillCap=999;
+export const skillCap=9999;
 export function threshold(level){
   const n=level-1;
   return 100*n+2*n*(n-1)+Math.floor(n*n*n/300);

@@ -20,7 +20,7 @@ function freeze(w){
   assert.equal(JSON.stringify(w),snapshot);
   w.phase='playing';
 }
-assert.throws(()=>encounter('knucklelatch',{skills:{ranged:1000}}),RangeError);
+assert.throws(()=>encounter('knucklelatch',{skills:{ranged:10000}}),RangeError);
 for(const playerId of Object.keys(fighters)){
   for(const style of ['melee','ranged','magic']){
     const w=start({playerId});

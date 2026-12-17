@@ -1391,7 +1391,7 @@ test('every humanoid can buy an identical build, including a trained saint',()=>
     const stats=battleStats(actor,{growth,tier:4});
     // The Yard assigns pursuit and player movement different base speeds.
     assert.deepEqual({...stats,speed:final.speed},final);
-    assert.equal((stats.speed-initial.speed).toFixed(2),'2.02');
+    assert.equal((stats.speed-initial.speed).toFixed(2),'3.05');
     assert.throws(()=>battleStats(actor,{growth:{...growth,strength:growth.strength+1}}),RangeError);
   }
 });

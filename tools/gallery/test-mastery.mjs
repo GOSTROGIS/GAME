@@ -9,7 +9,7 @@ const base=readMastery(keys);
 const duel={opponent:'knucklelatch',region:'The Graven Road',enemy:{tier:1,level:1},usage:{melee:50,ranged:25,magic:25}};
 
 test('every level has a distinct, increasing cost and exact boundaries',()=>{
-  assert.equal(skillCap,999);
+  assert.equal(skillCap,9999);
   let previous=0;
   for(let i=2;i<=skillCap;i++){
     assert.equal(skillLevel(threshold(i)-1),i-1);
@@ -26,7 +26,7 @@ test('retain legacy marks and ranks and independently repair corrupt XP',()=>{
   assert.deepEqual(levels(readMastery(keys,legacy.mastery)),{melee:1,ranged:1,magic:1});
   const saved={xp:{melee:100,ranged:NaN,magic:-5,stealth:11},victories:-1,foes:['a','a',false]};
   assert.deepEqual(readMastery(keys,saved),{...base,xp:{melee:100,ranged:0,magic:0},foes:['a']});
-  assert.deepEqual(levels(base,{melee:999,ranged:1000,magic:0}),{melee:999,ranged:1,magic:1});
+  assert.deepEqual(levels(base,{melee:9999,ranged:10000,magic:0}),{melee:9999,ranged:1,magic:1});
 });
 
 test('one proportional pool per win, discovery bonuses once and no cross-skill overflow',()=>{
@@ -39,9 +39,9 @@ test('one proportional pool per win, discovery bonuses once and no cross-skill o
   assert.equal(repeat.next.victories,2);
   assert.match(repeat.summary,/Melee \+50 XP → 2/);
   assert(!repeat.summary.includes('First clear'));
-  const maxed=readMastery(keys,{xp:{melee:threshold(999)-1}});
+  const maxed=readMastery(keys,{xp:{melee:threshold(9999)-1}});
   const capped=victory(maxed,duel);
-  assert.deepEqual(capped.next.xp,{melee:threshold(999),ranged:44,magic:44});
+  assert.deepEqual(capped.next.xp,{melee:threshold(9999),ranged:44,magic:44});
   assert.deepEqual(base.xp,{melee:0,ranged:0,magic:0});
 });
 
@@ -49,7 +49,7 @@ test('anatomy limits XP and training, damage cannot inflate a pool',()=>{
   const crab=readMastery(disciplines('knucklelatch'));
   const win=victory(crab,{...duel,usage:{melee:1e100,ranged:4}});
   assert.deepEqual(win.next.xp,{melee:175});
-  assert.deepEqual(levels(win.next,{magic:999}),{melee:2});
+  assert.deepEqual(levels(win.next,{magic:9999}),{melee:2});
   assert.deepEqual(victory(crab,{...duel,usage:{melee:Infinity}}).next.xp,{melee:0});
 });
 
