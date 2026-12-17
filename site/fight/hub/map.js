@@ -59,7 +59,9 @@ function resize(){
   L=layoutFor(map,canvas.width,canvas.height,{
     top:(head.bottom+safe*.5)*dpr,bottom:(innerHeight-foot.top+safe*.5)*dpr,
     left:Math.max(safe,innerWidth*.025)*dpr,right:Math.max(safe,innerWidth*.025)*dpr,
-    label:230*readScale*dpr,
+    // Room for one name beside the map. On a phone that would take most of
+    // the width, so it is capped at two fifths and names turn inward instead.
+    label:Math.min(230*readScale,(innerWidth-2*Math.max(safe,innerWidth*.025))*.4)*dpr,
   });
 }
 addEventListener('resize',resize);

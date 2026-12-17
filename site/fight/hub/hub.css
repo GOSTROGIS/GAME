@@ -28,3 +28,5 @@ header p#company{margin:var(--read-gap) 0 0;font:var(--read-meta);color:var(--te
   font:var(--read-meta);color:var(--text-muted);text-shadow:var(--shadow-text)}
 #prompts kbd{display:inline-block;min-width:var(--read-control-h);margin-right:var(--read-gap);padding:0 var(--read-gap);text-align:center;
   font:var(--read-key);color:var(--text-body);background:var(--kbd-bg);border:thin solid var(--kbd-edge);border-radius:var(--radius-kbd);box-shadow:var(--shadow-kbd)}
+/* A phone is narrower than one long region name at the display size. */
+@media (max-width:600px){header h1{font-size:min(calc(54px * var(--read-scale)),9.5vw)}}

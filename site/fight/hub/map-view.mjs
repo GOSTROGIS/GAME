@@ -120,7 +120,9 @@ export function drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette
   const taken=map.nodes.map(n=>{const p=toScreen(L,n);return {x0:p.x-r,y0:p.y-r,x1:p.x+r,y1:p.y+r};});
   // The walker's banner rises above its node and to the right.
   if(walker){const p=toScreen(L,map.nodes.find(n=>n.id===walker.to));taken.push({x0:p.x-r*.4,y0:p.y-r*4,x1:p.x+r*2.3,y1:p.y});}
-  const hits=b=>taken.some(t=>b.x0<t.x1&&b.x1>t.x0&&b.y0<t.y1&&b.y1>t.y0);
+  // A spot that runs off the canvas counts as taken, so a name near the edge
+  // turns inward instead of being cut off.
+  const hits=b=>b.x0<0||b.x1>L.w||b.y0<0||b.y1>L.h||taken.some(t=>b.x0<t.x1&&b.x1>t.x0&&b.y0<t.y1&&b.y1>t.y0);
   const order=[...map.nodes].sort((a,b)=>(open.has(b.id)-open.has(a.id))||(b.id===selected)-(a.id===selected));
   for(const n of order){
     const p=toScreen(L,n),isOpen=open.has(n.id);
