@@ -9,7 +9,7 @@ import http from 'node:http';
 import assert from 'node:assert/strict';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
-import {readFile,mkdir,access} from 'node:fs/promises';
+import {readFile,mkdir,access,rename} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {extname,join,resolve} from 'node:path';
 
@@ -39,7 +39,14 @@ const port=server.address().port;
 
 async function media(url){
   const file=join(cache,createHash('sha256').update(url).digest('hex')+'.glb');
-  try{await access(file);}catch{await promisify(execFile)('curl',['-sfL','--max-time','180','-o',file,url]);}
+  // The dungeon and courtyard tests run side by side and share this cache, so
+  // a rig is written under a name of its own and renamed into place whole:
+  // neither test ever reads the other's half-written download.
+  try{await access(file);}catch{
+    const part=file+'.'+process.pid+'.part';
+    await promisify(execFile)('curl',['-sfL','--retry','3','--retry-all-errors','--max-time','180','-o',part,url]);
+    await rename(part,file);
+  }
   return readFile(file);
 }
 
