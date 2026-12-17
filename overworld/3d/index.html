@@ -27,6 +27,15 @@
     background: #090c0dd0; border: 1px solid var(--line); border-radius: 6px; padding: .4rem .9rem;
     color: var(--muted); font-size: .85rem; transition: opacity .6s; }
   .walk3d-hint.gone { opacity: 0; }
+  .walk3d-wait { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: .9rem; background: var(--bg); color: var(--ink); text-align: center; padding: 1rem;
+    transition: opacity .7s; }
+  .walk3d-wait.gone { opacity: 0; pointer-events: none; }
+  .walk3d-wait strong { font-size: 1.3rem; letter-spacing: .06em; color: var(--gold); }
+  .walk3d-wait span { color: var(--muted); font-style: italic; }
+  .walk3d-wait .bar { width: min(18rem, 70vw); height: 3px; background: var(--line); overflow: hidden; border-radius: 2px; }
+  .walk3d-wait .bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .4s; }
+  .walk3d-wait.failed .bar { display: none; }
   .footer { display: none; }
 </style>
 </head>
@@ -42,7 +51,8 @@
   </div>
   <div class="walk3d-stage" id="stage">
     <iframe id="world" title="The Hollow March in 3D" allow="fullscreen; gamepad; autoplay" allowfullscreen></iframe>
-    <div class="walk3d-hint" id="hint">Click the world to walk · WASD or arrows to move · mouse to look · Esc to let go</div>
+    <div class="walk3d-wait" id="wait" role="status" aria-live="polite"><strong id="wait-title">Opening the road</strong><span id="wait-note">The world is loading. Larger regions take up to half a minute.</span><div class="bar"><i id="wait-bar"></i></div></div>
+    <div class="walk3d-hint gone" id="hint">Click the world to walk · WASD or arrows to move · mouse to look · Esc to let go</div>
   </div>
 </main>
 <script type="module">
@@ -72,6 +82,53 @@ for (const r of Object.values(regions)) {
   select.append(o);
 }
 
+// Keep a loading screen over the world until the engine is ready and
+// the ground round the player has built, so a large region never shows
+// as an empty grey frame. If the walk reports an error, show it.
+const wait = document.getElementById('wait');
+const waitTitle = document.getElementById('wait-title');
+const waitNote = document.getElementById('wait-note');
+const waitBar = document.getElementById('wait-bar');
+let watching = 0;
+function watch(r) {
+  const run = ++watching;
+  const started = performance.now();
+  wait.classList.remove('gone', 'failed');
+  waitTitle.textContent = 'Opening the road to ' + r.title;
+  waitNote.textContent = 'The world is loading. Larger regions take up to half a minute.';
+  waitBar.style.width = '4%';
+  const tick = () => {
+    if (run !== watching) return;
+    const secs = (performance.now() - started) / 1000;
+    let hm = null;
+    try { hm = frame.contentWindow && frame.contentWindow.__hm; } catch {}
+    if (hm && hm.ready === false && hm.error) {
+      wait.classList.add('failed');
+      waitTitle.textContent = 'The road did not open';
+      waitNote.textContent = hm.error + ' Try another region, or reload the page.';
+      return;
+    }
+    let built = 0;
+    if (hm && hm.ready && hm.chunks && hm.player) {
+      for (const c of hm.chunks.values())
+        if (c.state !== 'unloaded' && Math.hypot(c.center[0] - hm.player.x, c.center[1] - hm.player.y) < 400) built++;
+    }
+    const near = hm && hm.ready ? Math.min(1, built / 6) : 0;
+    waitBar.style.width = Math.round(4 + (hm && hm.ready ? 56 : Math.min(50, secs * 4)) + near * 40) + '%';
+    if ((hm && hm.ready && built >= 6) || (hm && hm.ready && secs > 45)) {
+      wait.classList.add('gone');
+      hint.classList.remove('gone');
+      setTimeout(() => hint.classList.add('gone'), 6000);
+      return;
+    }
+    if (secs > 90 && !(hm && hm.ready)) {
+      waitNote.textContent = 'This is taking longer than usual. The connection may be slow; it will keep trying.';
+    }
+    setTimeout(tick, 400);
+  };
+  setTimeout(tick, 400);
+}
+
 function go(slug) {
   const r = regions[slug] || Object.values(regions)[0];
   select.value = r.slug;
@@ -79,6 +136,7 @@ function go(slug) {
   const url = WALK + '?r=' + encodeURIComponent(r.slug);
   alone.href = url;
   frame.src = url;
+  watch(r);
   history.replaceState(null, '', '?r=' + encodeURIComponent(r.slug));
   remember(r.slug);
 }
@@ -90,7 +148,6 @@ document.getElementById('full').addEventListener('click', () => {
   const el = document.getElementById('stage');
   (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el);
 });
-frame.addEventListener('load', () => setTimeout(() => hint.classList.add('gone'), 6000));
 window.addEventListener('blur', () => hint.classList.add('gone'));
 </script>
 </body>
