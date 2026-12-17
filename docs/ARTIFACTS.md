@@ -41,7 +41,7 @@ Rolls lean to the low end of each band, so the top of a band is rare.
 
 A perk adds ranks to one of the six attributes. Ranks from artifacts are the only ranks that pass the 9,999 cap. A bearer may equip 3 artifacts. Together they add at most 9,999 to any one attribute, so a fully kitted bearer reaches 19,998, the rank of the deepest descent foes.
 
-Assumed until Gabriel says otherwise: a bought artifact follows the same rules as a found one.
+Decided by Gabriel on 17 December 2026: a bought artifact follows the same rules as a found one, including ranks past the cap.
 
 ## Effects
 
