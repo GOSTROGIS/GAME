@@ -84,16 +84,39 @@ export function populate(floor,{guardian,descent=1}={}){
   return {...floor,guardian:boss,descent,rooms};
 }
 
+// The shallowest depth whose foes stand at a rank, so a scaled story floor
+// meets the player where they are.
+export function descentFor(rank){
+  let d=1;
+  while(descentRank(d)<rank&&descentRank(d)<foeCap)d++;
+  return d;
+}
+
+// A story floor is set: its layout and its people are the same on every
+// walk, chosen by the route and floor alone.
+export function storySeed(routeId,index){
+  return 1+createRng(`story:${routeId}:${index}`).int(2147483646);
+}
+
 // A story route's floor keeps its authored opponent as the guardian, with the
-// floor's name, lore and hazard, inside a generated layout of its home region.
-export function storyFloor(routeId,index,seed){
+// floor's name, lore and hazard, inside a set layout of its home region. With
+// a descent above 1 the same floor is scaled: same rooms, same faces, built
+// to that depth's rank.
+export function storyFloor(routeId,index,{descent=1}={}){
   const route=dungeons.find(d=>d.id===routeId);
   if(!route)throw Error('Unknown story route '+routeId);
   const stage=route.floors[index];
   if(!stage)throw RangeError(`${route.name} has no floor ${index+1}`);
-  const floor=generateFloor({seed,region:stage.region,tier:stage.tier});
+  const floor=generateFloor({seed:storySeed(route.id,index),region:stage.region,tier:stage.tier});
+  const set=populate(floor,{guardian:stage.opponent});
+  // Scaling keeps the set floor's foes and rebuilds each at the deeper rank.
+  const rng=createRng(`story-scale:${route.id}:${index}:${descent}`);
+  const rank=descentRank(descent);
+  const rooms=descent>1
+    ?set.rooms.map(room=>({...room,foes:room.foes.map(foe=>({...foe,build:foeBuild(rng,rank)}))}))
+    :set.rooms;
   return {
-    ...populate(floor,{guardian:stage.opponent}),
+    ...set,rooms,descent,scaled:descent>1,
     story:{route:route.id,name:stage.name,lore:stage.lore,hazard:stage.hazard}
   };
 }

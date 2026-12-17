@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {fighters} from '../../site/fight/encounter.mjs';
 import {dungeons} from '../../site/fight/expeditions.mjs';
 import {generateFloor,solve,neighbours} from '../../site/fight/sim/floor.mjs';
-import {spawnPool,regionalBoss,populate,storyFloor,roomFoes,regionFighters,descentRank} from '../../site/fight/sim/spawns.mjs';
+import {spawnPool,regionalBoss,populate,storyFloor,roomFoes,regionFighters,descentRank,descentFor} from '../../site/fight/sim/spawns.mjs';
 import {foeCap} from '../../site/fight/stats.mjs';
 import {createParty} from '../../site/fight/sim/party.mjs';
 import {createRun,doors,move,clearRoom,rest,die,gather,use,found,touchBloodstain} from '../../site/fight/sim/run.mjs';
@@ -63,7 +63,7 @@ test('each floor deeper builds stronger foes, up to the foe cap, and no two alik
 
 test('story route floors keep their authored guardians, lore and hazards',()=>{
   for(const route of dungeons)route.floors.forEach((stage,i)=>{
-    const f=storyFloor(route.id,i,11);
+    const f=storyFloor(route.id,i);
     assert.equal(f.guardian,stage.opponent);
     assert(fighters[f.guardian],stage.opponent+' is not playable');
     assert.equal(f.region,stage.region);
@@ -71,7 +71,20 @@ test('story route floors keep their authored guardians, lore and hazards',()=>{
     assert.deepEqual(f.story,{route:route.id,name:stage.name,lore:stage.lore,hazard:stage.hazard});
     assert.equal(f.rooms[f.boss].foes[0].fighterId,stage.opponent);
   });
-  assert.throws(()=>storyFloor('reed-tithe',4,1),/no floor 5/);
+  assert.throws(()=>storyFloor('reed-tithe',4),/no floor 5/);
+});
+
+test('story floors are set, and scale on request with the same rooms and faces',()=>{
+  const route=dungeons[0];
+  const a=storyFloor(route.id,0),b=storyFloor(route.id,0);
+  assert.deepEqual(a,b,'a story floor is the same on every walk');
+  assert.equal(a.scaled,false);
+  const depth=descentFor(800);
+  assert(descentRank(depth)>=800&&descentRank(depth-1)<800);
+  const s=storyFloor(route.id,0,{descent:depth});
+  assert.equal(s.scaled,true);
+  assert.deepEqual(s.rooms.map(r=>r.foes.map(f=>f.fighterId+f.epithet)),a.rooms.map(r=>r.foes.map(f=>f.fighterId+f.epithet)));
+  for(const f of s.rooms.flatMap(r=>r.foes))assert.equal(Math.max(...Object.values(f.build)),descentRank(depth)-10);
 });
 
 // Walk a whole floor the way a player would: head for the nearest room not

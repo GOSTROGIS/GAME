@@ -17,7 +17,7 @@ import { activeFollowers, recruit } from '../followers.mjs';
 import { fighters } from '../encounter.mjs';
 import { createParty, stepParty, room as roomSizes } from '../sim/party.mjs';
 import { generateFloor, neighbours } from '../sim/floor.mjs';
-import { populate, storyFloor } from '../sim/spawns.mjs';
+import { populate, storyFloor, descentFor } from '../sim/spawns.mjs';
 import { createRun, doors, move, clearRoom, rest, die, touchBloodstain, touchReach, gather, use, found } from '../sim/run.mjs';
 import { createRng } from '../sim/rng.mjs';
 import { item, gradeNames, toolKinds, consumables } from '../sim/items.mjs';
@@ -45,8 +45,16 @@ const seed=Number(params.get('seed')??1);
 // A new floor's seed, so a descent never repeats a floor.
 const freshSeed=()=>1+Math.floor(Math.random()*2147483646);
 const descent=Math.max(1,Math.floor(Number(params.get('descent')??1))||1);
+// A story floor is set. With scale=1 its foes are rebuilt to the player's
+// own rank: the mean of the six attributes the save has grown.
+const storyDescent=()=>{
+  if(params.get('scale')!=='1')return 1;
+  const grown=Object.values(readGrowth(storage,character)??{}).filter(Number.isFinite);
+  const mean=grown.length?grown.reduce((a,b)=>a+b,0)/6:0;
+  return descentFor(10+Math.round(mean));
+};
 const floor=params.has('route')
-  ?storyFloor(params.get('route'),Number(params.get('floor')??0),seed)
+  ?storyFloor(params.get('route'),Number(params.get('floor')??0),{descent:storyDescent()})
   :populate(generateFloor({seed,region:params.get('region')??'Dunmire',tier:Number(params.get('tier')??1)}),{descent});
 // The save holds the stash, the pack carried in, the tool belt, the key
 // slot and the gear the player owns. Without storage the run still plays,
@@ -108,7 +116,7 @@ const mapUrl=()=>'../hub/?'+new URLSearchParams({at:params.get('at')??floor.regi
 
 const $=id=>document.getElementById(id);
 $('title').textContent=floor.story?floor.story.name:floor.region;
-$('subtitle').textContent=floor.story?floor.region+' · '+floor.story.lore:'Tier '+['I','II','III','IV'][floor.tier-1]+' · depth '+descent.toLocaleString();
+$('subtitle').textContent=floor.story?floor.region+(floor.scaled?' · scaled to you':'')+' · '+floor.story.lore:'Tier '+['I','II','III','IV'][floor.tier-1]+' · depth '+descent.toLocaleString();
 
 let renderer;
 try{renderer=new T.WebGLRenderer({antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:shot});}

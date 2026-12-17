@@ -95,9 +95,15 @@ function openPanel(){
   const back=encodeURIComponent(n.id);
   add('Enter at tier '+numerals[n.tier-1],()=>go(`../dungeon/?region=${encodeURIComponent(n.id)}&tier=${n.tier}&seed=${runSeed()}&from=map&at=${back}&fighter=${fighter}`),true);
   const routes=openRoutes(map,progress,n.id);
-  for(const route of routes)
-    add((progress.routes.includes(route)?'Walk again: ':'Story: ')+route.replace(/-/g,' '),
-      ()=>go(`../dungeon/?route=${route}&floor=0&seed=${runSeed()}&from=map&at=${back}&fighter=${fighter}`));
+  // A story is set. The second button walks the same floors with every foe
+  // rebuilt to the player's own rank.
+  for(const route of routes){
+    const name=route.replace(/-/g,' ');
+    add((progress.routes.includes(route)?'Walk again: ':'Story: ')+name,
+      ()=>go(`../dungeon/?route=${route}&floor=0&from=map&at=${back}&fighter=${fighter}`));
+    add('Scaled to you: '+name,
+      ()=>go(`../dungeon/?route=${route}&floor=0&scale=1&from=map&at=${back}&fighter=${fighter}`));
+  }
   if(n.routes.length>routes.length)add('A sealed way. Finish '+routes.at(-1).replace(/-/g,' ')+' to find it.',()=>{}).disabled=true;
   add('Close',closePanel);
   panel.hidden=false;
