@@ -112,3 +112,15 @@ test('out of a fight a follower walks to its place behind the leader',()=>{
   assert.ok(step.z>0);
   assert.equal(followStep({x:0,z:-.2},{x:0,z:0}).x,0,'close enough stands still');
 });
+
+import {protection} from '../../site/fight/armour.mjs';
+import {fittings} from '../../site/fight/gear.mjs';
+
+test('a beast with no fitted gear can follow and fight',()=>{
+  const beast=Object.keys(fighters).find(id=>!fittings.has(id));
+  assert.ok(beast,'the roster has a fighter without fittings');
+  const gear=protection({},beast);
+  assert.deepEqual([gear.hp,gear.damage],[0,0]);
+  const world=createParty({party:[{id:'p',fighterId:'bell-warden'},{id:'f0',fighterId:beast,control:'ai',gear}],foes:[{id:'e',fighterId:'knucklelatch'}]});
+  assert.equal(world.actors[1].fighterId,beast);
+});

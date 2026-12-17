@@ -1576,6 +1576,8 @@ export function loadout(input,id=wardenId) {
 }
 
 export function bonuses(input,id=wardenId) {
+  // A fighter with no fitted gear, such as a beast, gains nothing from gear.
+  if(!fittings.has(id))return {hp:0,damage:0,speed:0,weight:0};
   const {slots}=fittings.get(id);
   const equipped=loadout(input,id), total={hp:0,damage:0,speed:0,weight:0};
   for(const {key,items} of slots){
