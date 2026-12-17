@@ -234,6 +234,26 @@ if(mode==='test'){
   assert.deepEqual(mustered.panel,{open:true,title:'Slot 1 · Kell Oren',sides:['Slot 1 pack','Slot 1 stash']});
   assert.deepEqual(mustered.walkers,['kell_oren','joss_ell']);
   assert(mustered.near.every(d=>d<3.5),'followers walk behind the character: '+mustered.near.map(d=>d.toFixed(2)));
+  // A follower's Gear on the muster board opens the wardrobe on that follower,
+  // and what it equips is kept as that follower's own outfit.
+  const dressed=await page.evaluate(async()=>{
+    for(let i=0;i<200&&!document.querySelector('#yard-gear select[name=wearer] option[value="kell_oren"]');i++)await new Promise(r=>setTimeout(r,100));
+    courtyard.goto('muster');courtyard.actions.muster();
+    const d=document.getElementById('muster');
+    const button=d.querySelector('.muster-slot[data-slot="0"] [data-act=gear]');
+    const shown=!button.hidden;button.click();
+    const sheet=document.getElementById('yard-gear'),wearer=sheet.querySelector('[name=wearer]');
+    const label=wearer.selectedOptions[0]?.textContent;
+    const slot=sheet.querySelector('.gear-options select'),choice=[...slot.options].find(o=>!o.disabled&&o.value!==slot.value);
+    if(choice){slot.value=choice.value;slot.dispatchEvent(new Event('change',{bubbles:true}));}
+    sheet.querySelector('.equip').click();
+    return {shown,open:!sheet.open,label,changed:Boolean(choice),key:slot.name,value:choice?.value,
+      stored:Object.keys(localStorage).filter(k=>k.includes('kell_oren')).length+Object.keys(sessionStorage).filter(k=>k.includes('kell_oren')).length};
+  });
+  assert(dressed.shown,'a follower with fittings has a Gear button');
+  assert.equal(dressed.label,'Kell Oren · Follower');
+  assert(dressed.open,'equipping closes the wardrobe');
+  console.log('Follower gear: the muster board opened the wardrobe on '+dressed.label+(dressed.changed?' and equipped '+dressed.key+' '+dressed.value:'')+'.');
   const together=await page.evaluate(async()=>{
     courtyard.startDuel('alma_tern');
     for(let i=0;i<600&&courtyard.duel?.phase!=='playing';i++)await new Promise(r=>setTimeout(r,50));

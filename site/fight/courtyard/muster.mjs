@@ -3,6 +3,7 @@
 // the list of fighters who have joined; whoever takes a slot carries what
 // the slot holds.
 import { fighters } from '../encounter.mjs';
+import { fittings } from '../gear.mjs';
 import { battleStats } from '../stats.mjs';
 import { followersOf, assign, moveInSlot, followerSlots } from '../followers.mjs';
 import { buildRoster, paintPortrait } from '../roster.mjs';
@@ -11,7 +12,7 @@ import { readGrowth } from '../growth-store.mjs';
 import { stashOf, stashStack } from '../save.mjs';
 import { stashSize } from '../sim/pack.mjs';
 
-export function createMuster({dialog,save,store,storage,wearer,toast,onChange,onGrowth}){
+export function createMuster({dialog,save,store,storage,wearer,toast,onChange,onGrowth,onGear=()=>{}}){
   let chosen=0,built=false,mark=()=>{};
   const f=()=>followersOf(save);
   const $=sel=>dialog.querySelector(sel);
@@ -26,16 +27,18 @@ export function createMuster({dialog,save,store,storage,wearer,toast,onChange,on
       const who=s.who&&fighters[s.who];
       card.innerHTML=`<p class="kicker">Slot ${i+1}</p><div class="portrait" aria-hidden="true"></div><h3></h3><p class="meta"></p>
         <div class="actions"><button type="button" data-act="pick"></button><button type="button" data-act="items">Pack and stash</button>
-        <button type="button" data-act="growth">Stats · Growth</button><button type="button" data-act="clear">Leave empty</button></div>`;
+        <button type="button" data-act="gear">Gear</button><button type="button" data-act="growth">Stats · Growth</button><button type="button" data-act="clear">Leave empty</button></div>`;
       card.querySelector('h3').textContent=who?who.name:'Empty';
       card.querySelector('.meta').textContent=(who?'Level '+level(s.who)+' · ':'')+s.pack.length+' in pack · '+s.stash.length+' in stash';
       card.querySelector('[data-act=pick]').textContent=i===chosen?'Choosing for this slot':'Choose for this slot';
       card.querySelector('[data-act=growth]').hidden=!who;
+      card.querySelector('[data-act=gear]').hidden=!who||!fittings.has(s.who);
       card.querySelector('[data-act=clear]').hidden=!who;
       if(who)paintPortrait(card.querySelector('.portrait'),s.who,who,()=>f().slots[i].who===s.who);
       card.querySelector('[data-act=pick]').onclick=()=>{chosen=i;draw();};
       card.querySelector('[data-act=clear]').onclick=()=>{assign(save,i,null);commit();};
       card.querySelector('[data-act=items]').onclick=()=>items(i);
+      card.querySelector('[data-act=gear]').onclick=()=>{dialog.close();onGear(i);};
       card.querySelector('[data-act=growth]').onclick=()=>{dialog.close();onGrowth(s.who);};
       row.append(card);
     }

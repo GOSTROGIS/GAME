@@ -96,10 +96,17 @@ if(grantKit(save,wearer))store.write(save);
 // fight beside it in the ring. The muster board changes who they are.
 let escort=null;
 function muster(){
+  for(const w of escort?.walkers??[])if(w.view)wardrobe.detach(w.id,w.view.root.children[0]);
   escort?.release();
   escort=createEscort({rigs,actorsRoot,list:activeFollowers(save)});
   const mine=escort;
-  mine.load().then(()=>{if(escort===mine)mine.place(explorer,half);});
+  // Each follower wears its own gear, fitted onto its walking model so the
+  // wardrobe can dress it in place.
+  mine.load().then(()=>{
+    if(escort!==mine)return;
+    mine.place(explorer,half);
+    for(const w of mine.walkers)if(w.view)wardrobe.attach(w.view.root.children[0],w.id,fighters[w.id].sha256,undefined,w.key);
+  });
 }
 muster();
 const followerGrowth=id=>readGrowth(storage,id);
@@ -110,7 +117,7 @@ const followerGear=id=>protection(readOutfit(id,'player',ownedSet(save)),id);
 // what is equipped shows at once. Panels pause walking while open.
 const growth=createGrowth({onChange:restat});
 growth.select(wearer);
-const wardrobe=createWardrobe({onChange:restat,getGrowth:()=>growth.growth,getCustom:()=>growth.custom,
+const wardrobe=createWardrobe({onChange:restat,getGrowth:id=>id===growthActor?growth.growth:readGrowth(storage,id),getCustom:()=>growth.custom,
   getOwned:()=>{try{return ownedSet(store.load());}catch{return null;}}});
 // Whose growth the lectern shows: the character, or a follower picked on the
 // muster board. Each keeps its own level and ranks.
@@ -131,7 +138,8 @@ for(const id of ['yard-gear','yard-growth'])document.getElementById(id)?.addEven
   if(id==='yard-growth'&&growthActor!==wearer){growthActor=wearer;growth.select(wearer);restat();}
 });
 const board=createMuster({dialog:$('muster'),save,store,storage,wearer,toast,onChange:muster,
-  onGrowth(id){growthActor=id;growth.select(id);restat();paused=true;document.getElementById('growth').click();}});
+  onGrowth(id){growthActor=id;growth.select(id);restat();paused=true;document.getElementById('growth').click();},
+  onGear(slot){if(wardrobe.openFor('f'+slot))paused=true;else toast('Gear for this follower is still loading.');}});
 $('muster').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
 
 function toast(text){

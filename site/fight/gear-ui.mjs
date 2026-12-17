@@ -5,8 +5,12 @@ import { battleStats } from './stats.mjs';
 
 // getOwned returns the set of gear the player owns, or null where everything
 // is free. Opponent wardrobes are always free.
+// Followers wear gear in roles f0, f1 and f2, one per muster slot. Their gear
+// is kept as their own player outfit, from the gear the player owns, and their
+// stats use their own growth: getGrowth(id, role).
 export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,getTier=()=>1,getOwned=()=>null}){
   const live=new Map(), saved=new Map();
+  const kept=role=>role==='enemy'?'enemy':'player';
   let selected='player',id,saveKey,draft,yaw,locked=false;
   let render=turntable();
   const opener=document.createElement('button');
@@ -56,11 +60,11 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
   function choose(next){
     selected=next;
     id=live.get(selected).key;
-    saveKey=wardrobeKey(id,selected);
+    saveKey=wardrobeKey(id,kept(selected));
     const {slots,name}=fittings.get(id);
     wearer.value=optionValue(selected);
     canvas.setAttribute('aria-label',name+' wearing selected gear');
-    const owned=selected==='player'?getOwned():null;
+    const owned=kept(selected)==='player'?getOwned():null;
     const layers=armourOptions(id).map(a=>{
       const option=new Option(a.name,a.id);
       if(owned&&!ownedLayer(owned,a.id)){option.disabled=true;option.text+=' · found in dungeons';}
@@ -79,11 +83,11 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
     for(const {key} of slots) get('[name='+key+']').value=draft[key];
     get('[name=armour]').value=draft.armour;
     get('#armour-description').textContent=armourOptions(id).find(a=>a.id===draft.armour).description;
-    const growth=selected==='player'?getGrowth():{};
+    const growth=kept(selected)==='player'?getGrowth(id,selected):{};
     const stats=set=>{
       const gear=protection(set,id);
-      return {...battleStats(id,{gear,growth,controlled:selected==='player',custom:selected==='player'&&getCustom(),
-          tier:selected==='player'?1:getTier(),opponentPreset:selected==='enemy'}),
+      return {...battleStats(id,{gear,growth,controlled:kept(selected)==='player',custom:selected==='player'&&getCustom(),
+          tier:kept(selected)==='player'?1:getTier(),opponentPreset:selected==='enemy'}),
         physical:Math.round(gear.physicalResist*100),magic:Math.round(gear.magicResist*100)};
     };
     const before=stats(saved.get(saveKey)),after=stats(draft);
@@ -98,7 +102,7 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
     get('.gear-bottom p').textContent=after.weight>after.loadLimit?'Over the load limit. Movement speed reduced.':'Changes apply to your next fight.';
     draw();
   }
-  const roles=['player','enemy'];
+  const roles=['player','f0','f1','f2','enemy'];
   function optionValue(role){
     const {key}=live.get(role);
     return live.get('player')?.key===live.get('enemy')?.key?role+':'+key:key;
@@ -110,7 +114,7 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
     for(const role of roles){
       if(!live.has(role))continue;
       const name=fittings.get(live.get(role).key).name;
-      wearer.append(new Option(name+(role==='player'?' · You':' · Opponent'),optionValue(role)));
+      wearer.append(new Option(name+(role==='player'?' · You':role==='enemy'?' · Opponent':' · Follower'),optionValue(role)));
     }
     wearer.disabled=live.size<2;
     if(sheet.open)wearer.value=optionValue(selected);
@@ -123,7 +127,7 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
   };
   sheet.onchange=e=>{
     if(e.target===wearer)return choose(roles.find(role=>live.has(role)&&optionValue(role)===wearer.value));
-    const owned=selected==='player'?getOwned():null;
+    const owned=kept(selected)==='player'?getOwned():null;
     draft=outfit({...draft,[e.target.name]:e.target.value},id);
     if(owned)draft=clampOwned(draft,id,owned);
     show();
@@ -136,14 +140,20 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
     if(locked || !sheet.open) return;
     saved.set(saveKey,draft);
     live.get(selected).apply(draft);
-    opener.textContent=saveOutfit(id,draft,selected)?'Gear':'Gear · session only';
+    opener.textContent=saveOutfit(id,draft,kept(selected))?'Gear':'Gear · session only';
     sheet.close();
     onChange();
   };
   return {
     get open(){return sheet.open;},
+    // Open the sheet on one wearer, such as a follower from the muster board.
+    openFor(role){
+      if(locked||!live.has(role))return false;
+      choose(role);sheet.showModal();draw();return true;
+    },
+    has(role){return live.has(role);},
     bonuses(key=wardenId,role=originalRole(key)){
-      if(live.get(role)?.key===key)return protection(saved.get(wardrobeKey(key,role)),key);
+      if(live.get(role)?.key===key)return protection(saved.get(wardrobeKey(key,kept(role))),key);
     },
     detach(key,model){
       const role=roles.find(role=>live.get(role)?.model===model&&live.get(role)?.key===key);
@@ -161,8 +171,8 @@ export function createWardrobe({onChange,getGrowth=()=>({}),getCustom=()=>false,
         // Load per model so releasing one mirror cannot dispose the other's meshes.
         const parts=await pieces(fitting,key===wardenId?undefined:digest);
         if(signal?.aborted)return;
-        const slot=wardrobeKey(key,role);
-        if(!saved.has(slot))saved.set(slot,readOutfit(key,role,role==='player'?getOwned():null));
+        const slot=wardrobeKey(key,kept(role));
+        if(!saved.has(slot))saved.set(slot,readOutfit(key,kept(role),kept(role)==='player'?getOwned():null));
         const portrait=preview(model,parts,fitting);
         const apply=fit(model,parts,fitting);
         apply(saved.get(slot));
