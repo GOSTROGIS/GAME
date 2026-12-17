@@ -6,6 +6,7 @@ import {marchModelCaption,verifyMarchReviewImages} from './march-model-review.mj
 import {after,marchCast,marchPeople,marchEnemies,marchMutants,marchArt,marchPath,marchGroup,publishMarch} from './march-roster.mjs';
 import {processionCast,saintBeasts,saintIds,saintBeastLink} from './procession.mjs';
 import {publishFight} from './fight.mjs';
+import {publishPeoples} from './peoples.mjs';
 import {wardCast,order,story,wardConnections,publishOrder} from './infirmary.mjs';
 import { buildFrontierGuide, frontierFamilies } from './frontier-guide.mjs';
 import { cp, readFile, writeFile, mkdir, copyFile, stat } from 'node:fs/promises';
@@ -21,7 +22,7 @@ import { EXPANSION_CHARACTERS, EXPANSION_QUESTS, WORLD_PREMISE, COSMIC_FACTIONS 
 
 const root = resolve(import.meta.dirname, '../..');
 const out = resolve(root, 'dist/gallery');
-const base = process.env.GALLERY_BASE || '/HOLLOW-MARCH-WEB/';
+const base = process.env.GALLERY_BASE || '/HOLLOW-MARCH/';
 if (!base.startsWith('/') || !base.endsWith('/')) throw Error('GALLERY_BASE must begin and end with /');
 const art = JSON.parse(await readFile(resolve(root, 'assets/art-index.json'), 'utf8'));
 const byId = (xs) => new Map(xs.map(x => [x.id, x]));
@@ -61,7 +62,7 @@ async function image(source, required = false) {
   return images.get(source);
 }
 const picture = (src, alt, lazy=true) => src ? `<img src="${e(src)}" alt="${e(alt)}" ${lazy?'loading="lazy"':''} width="1000">` : `<div class="art-absent" role="img" aria-label="No accepted portrait available">Portrait pending</div>`;
-const shell = (title, body, active='', description='The Hollow March.') => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a0d10"><meta name="description" content="${e(description)}"><title>${e(title)} · The Hollow March</title><link rel="stylesheet" href="${link('site.css')}"><script src="${link('site.js')}" defer></script></head><body><header class="top"><div class="shell"><a class="brand" href="${base}">THE HOLLOW MARCH</a><nav class="nav" aria-label="Main navigation">${[['characters/','Characters'],['bestiary/','Bestiary'],['storyboard/','Storyboard'],['factions/','Factions'],['models/','3D models'],['fight/','Play fight'],['overworld/','Overworld'],['overworld/world.html','World map']].map(([p,n])=>`<a href="${link(p)}" ${active===n?'aria-current="page"':''}>${n}</a>`).join('')}</nav></div></header><main>${body}</main><footer class="footer"><div class="shell">The Hollow March · A world living through an ending. <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH">Source repository</a></div></footer></body></html>`;
+const shell = (title, body, active='', description='The Hollow March.') => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a0d10"><meta name="description" content="${e(description)}"><title>${e(title)} · The Hollow March</title><link rel="stylesheet" href="${link('site.css')}"><script src="${link('site.js')}" defer></script></head><body><header class="top"><div class="shell"><a class="brand" href="${base}">THE HOLLOW MARCH</a><nav class="nav" aria-label="Main navigation">${[['characters/','Characters'],['bestiary/','Bestiary'],['storyboard/','Storyboard'],['factions/','Factions'],['peoples/','Peoples'],['models/','3D models'],['fight/','Play fight'],['overworld/','Overworld'],['overworld/world.html','World map']].map(([p,n])=>`<a href="${link(p)}" ${active===n?'aria-current="page"':''}>${n}</a>`).join('')}</nav></div></header><main>${body}</main><footer class="footer"><div class="shell">The Hollow March · A world living through an ending. <a href="https://github.com/GOSTROGIS/HOLLOW-MARCH">Source repository</a></div></footer></body></html>`;
 const card = ({name, path, img, sub, group, search}) => `<a class="card" data-card data-group="${e(group||'all')}" data-search="${e((search||name+' '+sub).toLocaleLowerCase())}" href="${link(path)}">${img?picture(img,name):'<div class="field-note"><span>Field notes</span></div>'}<div class="card-body"><span class="eyebrow">${e(group||'Archive')}</span><h3>${e(name)}</h3><p>${e(sub||'')}</p></div></a>`;
 const tools = (groups=[]) => `<div class="tools"><label><span class="sr-only">Search</span><input data-search type="search" placeholder="Search the archive…" aria-label="Search entries"></label>${groups.length?`<select data-filter aria-label="Filter entries"><option value="all">All</option>${groups.map(x=>`<option value="${e(x)}">${e(x)}</option>`).join('')}</select>`:''}<span data-result-count aria-live="polite"></span></div>`;
 const section = (heading, content, intro='') => `<section class="section shell"><div class="section-head"><div><span class="eyebrow">The archive</span><h2>${e(heading)}</h2></div>${intro?`<p>${e(intro)}</p>`:''}</div>${content}</section>`;
@@ -78,7 +79,7 @@ function actorComparison(key, name, concept, label) {
 const profile = (name, subtitle, img, body, meta, pair) => `<div class="shell profile"><div>${pair || picture(img,`${name} concept art`,false)}${meta ? `<p class="meta">${e(meta)}</p>` : ''}</div><div class="profile-copy"><span class="eyebrow">The Hollow March archive</span><h1>${e(name)}</h1><p class="lead">${e(subtitle)}</p><div class="prose">${body}</div></div></div>`;
 
 await mkdir(out,{recursive:true});
-// The review build uses the same relative world routes as HOLLOW-MARCH-WEB.
+// The review build uses the same relative world routes as the published site.
 await cp(resolve(root,'overworld'),resolve(out,'overworld'),{recursive:true});
 await Promise.all(['site.css','site.js'].map(x=>copyFile(resolve(root,'site',x),resolve(out,x))));
 // The token sheets and vendored fonts the game pages and site.css link to.
@@ -228,6 +229,8 @@ await publishModelCatalog({root,out,base,yardPath,catalog:modelCatalog,compariso
   ...registerModels,...frontier.models,...saintModels,...marchModels,
   ...BESTIARY.map(x=>({key:'bestiary/'+x.id,name:x.name,family:x.familyId,familyName:families.get(x.familyId)?.name,profile:'bestiary/forms/'+x.id+'/',spoiler:x.rank==='boss'}))
 ]});
+const peoples=await publishPeoples({root,out,base,comparisons});
+console.log(`Peoples page: ${peoples.portraits} paintings, ${peoples.links} links verified`);
 await file('.nojekyll','');
 const registeredMembers = cast.filter(person => person.factionId).length +
   registers.reduce((total, house) => total + house.members.length, 0);

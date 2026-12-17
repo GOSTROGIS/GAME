@@ -1,6 +1,6 @@
 # The Hollow March
 
-[Enter the Sill Yard](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/) · [Browse the models](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/) · [Read the faction registers](https://gostrogis.github.io/HOLLOW-MARCH-WEB/factions/) · [Open the gallery](https://gostrogis.github.io/HOLLOW-MARCH-WEB/)
+[Enter the Sill Yard](https://gostrogis.github.io/HOLLOW-MARCH/fight/) · [Browse the models](https://gostrogis.github.io/HOLLOW-MARCH/models/) · [Read the faction registers](https://gostrogis.github.io/HOLLOW-MARCH/factions/) · [Open the gallery](https://gostrogis.github.io/HOLLOW-MARCH/)
 
 The Hollow March is an original dark fantasy action RPG. The **Sill Yard** on GitHub Pages is the playable combat roster. The separate **Hearthmere client** runs the shared-world prototype with a Colyseus server, WebGL2 renderer and a retained Canvas slice. The two builds have different controls, save stores and progression rules.
 
@@ -9,14 +9,14 @@ The Hollow March is an original dark fantasy action RPG. The **Sill Yard** on Gi
 | Repository | Responsibility |
 | --- | --- |
 | [HOLLOW-MARCH](https://github.com/GOSTROGIS/HOLLOW-MARCH) | Canon, game code, Blender recipes and review records on main. Approved models and pose evidence live on [actor-production](https://github.com/GOSTROGIS/HOLLOW-MARCH/tree/actor-production/actor-production). |
-| [HOLLOW-MARCH-WEB](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB) | Published pages. Keep the existing homepage, map, peoples, model and Yard routes. [The forms](tools/gallery/forms/README.md) pairs each illustration with the reviewed model. |
+| [Public site](https://gostrogis.github.io/HOLLOW-MARCH/) | Every push to main builds and publishes the whole site here, including the homepage, map, peoples, model and Yard routes. [The forms](tools/gallery/forms/README.md) pairs each illustration with the reviewed model. |
 | [HOLLOW-MARCH-PEOPLE](https://github.com/GOSTROGIS/HOLLOW-MARCH-PEOPLE) · [HOLLOW-MARCH-ENEMIES](https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES) · [HOLLOW-MARCH-MUTANTS](https://github.com/GOSTROGIS/HOLLOW-MARCH-MUTANTS) | Editable character studios. The source checkout includes the corresponding [people](people/README.md), [enemies](enemies/README.md) and [mutants](mutants/README.md) guides. |
 | [HOLLOW-MARCH-OVERWORLD](https://github.com/GOSTROGIS/HOLLOW-MARCH-OVERWORLD) | Atlas and world map. Preserve the current map client when updating fighters. |
 | [HOLLOW-MARCH-UTILITIES](https://github.com/GOSTROGIS/HOLLOW-MARCH-UTILITIES) | Regional networks and source licences, keyed by the atlas region slug. |
 
 ## Fight in the Yard
 
-Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another. Choose **Next unbeaten leader** in the [field journal](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/journal/) to find a duel. Wins in Earned mode count separately for each fighter.
+Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another. Choose **Next unbeaten leader** in the [field journal](https://gostrogis.github.io/HOLLOW-MARCH/fight/journal/) to find a duel. Wins in Earned mode count separately for each fighter.
 
 | Input | Action |
 | --- | --- |
@@ -27,7 +27,7 @@ Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://g
 
 Humanoids share the same growth potential and can use all three disciplines. A creature's anatomy determines its available attacks. Equip gear on humanoids and select regional coats and tiers for creatures. Earned levels come from lifetime XP up to **999**. Practice overrides leave earned XP intact. A first victory over a guardian records progress for that floor. Keep route IDs and floor order stable when editing expeditions.
 
-- [All 33 leader duels](docs/LEADER-DUELS.md) · [Dravik versus Nyx](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=dravik_soot&opponent=nyx_vey) · [The Borrowed Pulse](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?dungeon=borrowed-pulse) · [The Wax Chart](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?dungeon=wax-chart) · [The Missing Rest](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?dungeon=missing-rest)
+- [All 33 leader duels](docs/LEADER-DUELS.md) · [Dravik versus Nyx](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=dravik_soot&opponent=nyx_vey) · [The Borrowed Pulse](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=borrowed-pulse) · [The Wax Chart](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=wax-chart) · [The Missing Rest](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=missing-rest)
 - [Combat and encounters](docs/SILL-YARD.md) · [Progression](docs/YARD-STATS.md) · [Equipment](docs/WARDEN-GEAR.md) · [Coats](docs/BEAST-VARIANTS.md)
 - [Fighter registry](site/fight/encounter.mjs) · [XP curve](site/fight/mastery.mjs) · [Dungeon routes](site/fight/expeditions.mjs) · [Leadership accounts](tools/gallery/leadership.mjs)
 
@@ -44,7 +44,7 @@ pnpm test:gallery
 pnpm preview:gallery
 ```
 
-Open [the local Yard](http://127.0.0.1:4174/HOLLOW-MARCH-WEB/fight/) or [the local gallery](http://127.0.0.1:4174/HOLLOW-MARCH-WEB/). The source workflow saves `dist/gallery` as a review artifact. Public Pages serves the root of [HOLLOW-MARCH-WEB main](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB/tree/main). Preserve its homepage, world, faction and Yard routes when publishing a gallery change. A gallery preview needs network access for remote actor downloads.
+Open [the local Yard](http://127.0.0.1:4174/HOLLOW-MARCH/fight/) or [the local gallery](http://127.0.0.1:4174/HOLLOW-MARCH/). The Gallery Pages workflow builds `dist/gallery` from every push to main and publishes it at [gostrogis.github.io/HOLLOW-MARCH](https://gostrogis.github.io/HOLLOW-MARCH/). A gallery preview needs network access for remote actor downloads.
 
 ## Take an actor from the register to a fight
 

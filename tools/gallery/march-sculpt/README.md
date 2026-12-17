@@ -554,7 +554,7 @@ Run seed_and_soot.py on the restored scene of [Mira Croft](../../../docs/animati
 Run hearthmere.py on each restored studio scene. It builds on alma.py and studio-heads.py. [Alma’s sweep](../../../docs/animation/alma-tern.gif) takes 38 frames. Inspect her cuff at the high point and the heel of the peel during recovery. [Joss’s brace](../../../docs/animation/joss-ell.gif) takes 32 frames. Check the grip along the sloping rail, the turned coat edge behind the window and the rear calf beneath the hem.
 
 
-[Una Dorr](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/?entry=cast%2Funa_dorr) carries the crescent peel in her hand. [Halric Penn](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/?entry=cast%2Fhalric_penn) carries a folded letter and a case that swings from a separate control. Select View in 3D and use the animation selector and scrubber to check the grips and follow-through. Both have Sill Yard encounters.
+[Una Dorr](https://gostrogis.github.io/HOLLOW-MARCH/models/?entry=cast%2Funa_dorr) carries the crescent peel in her hand. [Halric Penn](https://gostrogis.github.io/HOLLOW-MARCH/models/?entry=cast%2Fhalric_penn) carries a folded letter and a case that swings from a separate control. Select View in 3D and use the animation selector and scrubber to check the grips and follow-through. Both have Sill Yard encounters.
 
 ## Check exported actions
 

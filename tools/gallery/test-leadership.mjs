@@ -113,7 +113,7 @@ test('each guided duel follows testimony and links an attack study', async () =>
     await access(new URL(gif, guide));
     const playerId = key(leader.member.id);
     const witness = leader.parts.some((part, index) => index % 2 &&
-      row.includes('](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=' + playerId + '&opponent=' + key(leaders.get(part).member.id) + ')'));
+      row.includes('](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=' + playerId + '&opponent=' + key(leaders.get(part).member.id) + ')'));
     assert(witness, 'Missing duel with a named witness for ' + house.id);
   }
 });

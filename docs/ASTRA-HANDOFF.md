@@ -2,7 +2,7 @@
 
 ## Current production queue
 
-Check [the Yard](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/) and [the public gallery](https://gostrogis.github.io/HOLLOW-MARCH-WEB/) against the coverage audit below. The original March assignment of 100 unaffiliated people, 100 generic enemies and 20 mutants is playable. Its studio workspaces and checkpoints below record earlier deliveries. New work covers the wider cast and faction registers.
+Check [the Yard](https://gostrogis.github.io/HOLLOW-MARCH/fight/) and [the public gallery](https://gostrogis.github.io/HOLLOW-MARCH/) against the coverage audit below. The original March assignment of 100 unaffiliated people, 100 generic enemies and 20 mutants is playable. Its studio workspaces and checkpoints below record earlier deliveries. New work covers the wider cast and faction registers.
 
 The Rivet Hospice in Cinderward and the Black Signal in the Mirror-Salt Waste each have 54 members. Follow Dravik Soot and Nyx Vey through the seventh hand and the salt pane. Keep the colour language consistent. Cyan carries sensation from the Hospice and fuchsia transmits orders back.
 
@@ -16,14 +16,14 @@ Use [the Blender production notes](../tools/gallery/march-sculpt/README.md) for 
 | [Enemy studio](https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES) | 100 enemy types, distinct anatomy and rigs; Cinder Snout is a worked submission |
 | [Afterward studio](https://github.com/GOSTROGIS/HOLLOW-MARCH-MUTANTS) | 20 named plague mutants, custom anatomy, Mavis's reconstruction and Bodil Knell's worked submission |
 | [HOLLOW-MARCH main](https://github.com/GOSTROGIS/HOLLOW-MARCH) | Canon, playable game, gallery review ledger and preview build |
-| [Public site](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB) | Pages serves main from the repository root. Keep the existing world, Yard, peoples and forms routes. |
+| [Public site](https://gostrogis.github.io/HOLLOW-MARCH/) | Every push to main builds and deploys the site through GitHub Actions. Keep the existing world, Yard, peoples and forms routes. |
 | [Production archive](https://github.com/GOSTROGIS/HOLLOW-MARCH/tree/019342f50121f48b47579ab2a8773a0ef85976b6/actor-production/work/march-handoff) | 220 portable per-actor packages, historical production scripts, artwork and intermediate sculpts |
 
 ## Checkpoint
 
 At gallery commit `1e00181c`, Pages contained 436 paired profiles. Within the new March roster, 10 factionless people, 10 enemies and all 20 mutants had public profiles. Cinder Snout and Bodil Knell had individually reviewed replacement sculpts. The other 38 public March models carried the initial-blockout label. A further 180 actors had studio packages awaiting public release. Every one of the 220 candidates had an individual painting, four rendered angles, a skinned GLB, and a hash-matched runtime pose test. Visual approval remains an individual decision documented in [the review ledger](../site/march-roster/model-reviews.json).
 
-For a missing feature, inspect the actual meshes first. Prior review found that Hearth Draft lost its fire grate, Cairn Rack lost the branching antlers visible in its painting, and Tallow Flutter's wings fused in profile. For the plague mutants, check for a separate `afterward-studio/<id>/model.glb` in the restored package before reworking the earlier candidate. For newly published profiles update the art roster counts. The public Yard runs under `/HOLLOW-MARCH-WEB/fight/`.
+For a missing feature, inspect the actual meshes first. Prior review found that Hearth Draft lost its fire grate, Cairn Rack lost the branching antlers visible in its painting, and Tallow Flutter's wings fused in profile. For the plague mutants, check for a separate `afterward-studio/<id>/model.glb` in the restored package before reworking the earlier candidate. For newly published profiles update the art roster counts. The public Yard runs under `/HOLLOW-MARCH/fight/`.
 
 ## December 12 courtyard checkpoint
 

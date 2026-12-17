@@ -193,7 +193,7 @@ git commit -m "Add the Sill Yard courtyard stations as tested data"
 - [ ] **Step 2:** The yard page reads `from=courtyard` and, after a duel, its done button says "Back to the courtyard" and returns there.
 - [ ] **Step 3:** `fight.mjs` copies `courtyard/` and `world/rigs.mjs` into the build.
 - [ ] **Step 4:** Run `npm run test:gallery`, `map-page.mjs test`, `dungeon-page.mjs test` and `courtyard-page.mjs test`.
-- [ ] **Step 5:** Commit, then publish `fight/courtyard/`, `fight/world/rigs.mjs`, the moved dungeon files and the hub to HOLLOW-MARCH-WEB. Check the live pages and send screenshots.
+- [ ] **Step 5:** Commit, then publish `fight/courtyard/`, `fight/world/rigs.mjs`, the moved dungeon files and the hub by pushing to main, which publishes the site. Check the live pages and send screenshots.
 
 ## Decided by Gabriel (16 December 2026)
 

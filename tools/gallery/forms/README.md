@@ -1,31 +1,15 @@
 # The forms
 
-[Open the live gallery](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/). The left image opens the illustration. The right opens the orbitable model and its animation timeline beside the painting. Use a catalog key in the query string to share a specific entry, such as [Asta Splice](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/?entry=register/asta_splice).
+[Open the live gallery](https://gostrogis.github.io/HOLLOW-MARCH/models/). The left image opens the illustration. The right opens the orbitable model and its animation timeline beside the painting. Use a catalog key in the query string to share a specific entry, such as [Asta Splice](https://gostrogis.github.io/HOLLOW-MARCH/models/?entry=register/asta_splice).
 
-## Refresh the web repository
+## How the forms reach the site
 
-Start at the root of HOLLOW-MARCH with the [gallery dependencies and art](../../../README.md) installed. Use a clean sibling checkout of HOLLOW-MARCH-WEB on main. Update its catalog, thumbnail and view files first when adding new actors. Use Playwright Chromium or set CHROMIUM_PATH to an installed Chromium executable.
+Every push to main runs the Gallery Pages workflow, which builds the site and publishes it at [gostrogis.github.io/HOLLOW-MARCH](https://gostrogis.github.io/HOLLOW-MARCH/). The build publishes [the peoples page](https://gostrogis.github.io/HOLLOW-MARCH/peoples/) from `site/peoples/index.html` together with everything it links to: the March roster portraits, the catalog thumbnails and four-view sheets, `forms.css`, `forms.js` and the model viewer. It makes each painting thumbnail under `models/portraits` from the concept art the model gallery shows beside that model, fitted inside 280 by 420. The build fails if the page links to a file it did not publish, and it names every catalog actor the page does not yet show.
 
-```sh
-pnpm build:gallery
-node tools/gallery/forms/export.mjs
-cp -R dist/forms/models/. ../HOLLOW-MARCH-WEB/models/
-git -C ../HOLLOW-MARCH-WEB add models/
-node tools/gallery/forms/check.mjs ../HOLLOW-MARCH-WEB
-git -C ../HOLLOW-MARCH-WEB diff --cached --stat
-```
+After the workflow succeeds, open a portrait and its model, play an attack and follow the Yard link. Check a mobile viewport as well as desktop.
 
-The export takes names, art, roles, pinned models and Yard URLs from the gallery build. It reuses the March roster portraits and original cast paintings. Other illustrations become small WebP files under models/portraits alongside the existing thumbnails and four-view sheets. The check compares staged Git objects against the source artwork and generated files. Publish only the reviewed changes to the web repository. Its homepage, overworld, peoples and fight routes have separate owners.
+## Add new fighters
 
-After Pages succeeds, open a portrait and its model, play an attack and follow the Yard link. Check a mobile viewport as well as desktop.
+Add the fighters to the model catalog and the Yard records in this repository, then add each one's card to `site/peoples/index.html` under its faction. Push to main. The build publishes the new thumbnails, views and painting thumbnails with the page. Confirm the source archive pin, check the published site size and test a fight from the new batch before recording the release.
 
-## Publish a register expansion
-
-For a batch of new register fighters, build and test the source gallery, then run the exporter above. From the source root, stage the batch in a clean, current WEB checkout with the following commands.
-
-```sh
-node tools/gallery/forms/stage-roster.mjs ../HOLLOW-MARCH-WEB
-git -C ../HOLLOW-MARCH-WEB diff --cached --stat
-```
-
-This stages new portraits, thumbnails, view sheets, both catalog copies and the Yard’s opponent, clip and gear records. It preserves the web client’s local imports, navigation and world map. The script rejects replacements and removals so that a change to an existing model gets a separate review. Confirm the source archive pin, check the published site size and test a fight from the new batch before recording the release.
+`export.mjs` still writes the forms gallery on its own to `dist/forms/models` from a local gallery build, for review outside the site.

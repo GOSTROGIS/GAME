@@ -9,7 +9,7 @@ import assert from 'node:assert/strict';
 const root = resolve(import.meta.dirname, '../../..');
 const gallery = resolve(root, 'dist/gallery');
 const output = resolve(root, 'dist/forms/models');
-const base = '/HOLLOW-MARCH-WEB/';
+const base = '/HOLLOW-MARCH/';
 const catalog = JSON.parse(await readFile(resolve(root, 'site/model-catalog/catalog.json')));
 const html = await readFile(resolve(gallery, 'models/index.html'), 'utf8');
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });

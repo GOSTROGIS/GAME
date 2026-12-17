@@ -1,6 +1,6 @@
 import { chromium } from 'playwright';
 
-const base = process.env.GALLERY_URL || 'http://127.0.0.1:4174/HOLLOW-MARCH-WEB/';
+const base = process.env.GALLERY_URL || 'http://127.0.0.1:4174/HOLLOW-MARCH/';
 const executablePath = process.env.CHROME_PATH || (process.platform === 'win32' ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe' : undefined);
 const browser = await chromium.launch({headless:true,...(executablePath?{executablePath}:{})});
 try {

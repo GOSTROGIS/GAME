@@ -3,13 +3,13 @@
 The overworld design and atlas for **The Hollow March**, Gabriel's original
 dark-fantasy open-world action RPG (Dark Souls + RuneScape + WoW lineage).
 
-**Live atlas:** https://gostrogis.github.io/HOLLOW-MARCH-WEB/overworld/
+**Live atlas:** https://gostrogis.github.io/HOLLOW-MARCH/overworld/
 
 ## The rule that shapes everything
 
 Every character and enemy in the entire experience is original and has depth.
 There is no generic "man", "woman", "goblin", or equivalent filler anywhere.
-The [Sill Yard](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/) is merely the
+The [Sill Yard](https://gostrogis.github.io/HOLLOW-MARCH/fight/) is merely the
 playtesting area — the actor proving ground where a being earns its place in
 the world. This repo is where those beings get a world: regions, settlements,
 roads, forests, ports, strongholds, and dungeon mouths, each built on the
@@ -42,7 +42,7 @@ skeleton of an actual real-world place.
 | Repo | Role |
 | --- | --- |
 | [GOSTROGIS/HOLLOW-MARCH](https://github.com/GOSTROGIS/HOLLOW-MARCH) | Canon: Sill Yard, faction registers, bestiary, Sable Reach atlas, gallery |
-| [HOLLOW-MARCH-WEB](https://github.com/GOSTROGIS/HOLLOW-MARCH-WEB) | Published map, Yard, peoples and gallery |
+| [Public site](https://gostrogis.github.io/HOLLOW-MARCH/) | Published map, Yard, peoples and gallery, built from main on every push |
 | [HOLLOW-MARCH-UTILITIES](https://github.com/GOSTROGIS/HOLLOW-MARCH-UTILITIES) | Regional networks served from `data/<slug>.json` |
 | [GOSTROGIS/HOLLOW-MARCH-PEOPLE](https://github.com/GOSTROGIS/HOLLOW-MARCH-PEOPLE) | People model production/review |
 | [GOSTROGIS/HOLLOW-MARCH-ENEMIES](https://github.com/GOSTROGIS/HOLLOW-MARCH-ENEMIES) | Enemy model production/review |
@@ -51,10 +51,10 @@ skeleton of an actual real-world place.
 | GOSTROGIS/CONSULTING* *(private)* | Landbraid funnel data repos feeding SlipCurve GIS |
 | [GOSTROGIS/slipcurve-samples](https://github.com/GOSTROGIS/slipcurve-samples) | Published funnel catalogue (`catalog-map.json.gz`) |
 
-Live surfaces: [Sill Yard](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/) ·
-[Faction registers](https://gostrogis.github.io/HOLLOW-MARCH-WEB/factions/) ·
-[Model gallery](https://gostrogis.github.io/HOLLOW-MARCH-WEB/models/) ·
-[HOLLOW-MARCH gallery](https://gostrogis.github.io/HOLLOW-MARCH-WEB/)
+Live surfaces: [Sill Yard](https://gostrogis.github.io/HOLLOW-MARCH/fight/) ·
+[Faction registers](https://gostrogis.github.io/HOLLOW-MARCH/factions/) ·
+[Model gallery](https://gostrogis.github.io/HOLLOW-MARCH/models/) ·
+[HOLLOW-MARCH gallery](https://gostrogis.github.io/HOLLOW-MARCH/)
 
 ## Layout
 

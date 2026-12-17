@@ -1,22 +1,22 @@
 # The Sill Yard
 
-[Enter the yard](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/) and pick **Play as** and **Opponent** independently. Every released opponent can be played, including beasts, bosses and the Afterward. The [Bell Warden](BELL-WARDEN.md) is the initial player. The browser remembers your last choice. A player in a shared link takes precedence. Changing either fighter resets the bout.
+[Enter the yard](https://gostrogis.github.io/HOLLOW-MARCH/fight/) and pick **Play as** and **Opponent** independently. Every released opponent can be played, including beasts, bosses and the Afterward. The [Bell Warden](BELL-WARDEN.md) is the initial player. The browser remembers your last choice. A player in a shared link takes precedence. Changing either fighter resets the bout.
 
 Choose an [expedition](YARD-EXPEDITIONS.md) for a sequence of four fights with regional hazards and a final guardian. Choose **Free duel** to pick your own opponent again.
 
-Try [playing as The Unentered against Cinder Snout](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=the_unentered&opponent=cinder_snout) or [a pair of Reedjaw Skulkers](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=reedjaw_skulker&opponent=reedjaw_skulker&player-tier=2&tier=3). The two actors have separate gear, animation and regional appearance even when their models match. The pale ring marks your fighter. The player attacks with the selected fighter’s timing, reach, shape and damage. Shift or Evade plays the Warden’s Dodge or one accelerated movement cycle for six-action rigs.
+Try [playing as The Unentered against Cinder Snout](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=the_unentered&opponent=cinder_snout) or [a pair of Reedjaw Skulkers](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=reedjaw_skulker&opponent=reedjaw_skulker&player-tier=2&tier=3). The two actors have separate gear, animation and regional appearance even when their models match. The pale ring marks your fighter. The player attacks with the selected fighter’s timing, reach, shape and damage. Shift or Evade plays the Warden’s Dodge or one accelerated movement cycle for six-action rigs.
 
 March fighters stream individually from the same production revision as their gallery models. The two original fights are bundled with the page and remain available if a March download fails.
 
-A gold lane fixes its direction as soon as it appears. [Slag Tapper](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=slag_tapper&opponent=slag_tapper&player-region=Dunmire&region=Veil%20Coast%20Frontier&player-tier=4&tier=2) shifts the lane sideways between taps. Each early hit deals a fifth of the total damage before rounding. The double blow lands in the middle and deals the remaining share. A missed tap loses its share. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax or sparks will spread in all directions. Your fighter spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
+A gold lane fixes its direction as soon as it appears. [Slag Tapper](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=slag_tapper&opponent=slag_tapper&player-region=Dunmire&region=Veil%20Coast%20Frontier&player-tier=4&tier=2) shifts the lane sideways between taps. Each early hit deals a fifth of the total damage before rounding. The double blow lands in the middle and deals the remaining share. A missed tap loses its share. Move across it or evade at impact. Amber arcs show a sweep. A full circle warns that wax or sparks will spread in all directions. Your fighter spends 20 stamina to strike and 25 to evade. The gold bar recovers while resting or moving. A heavy hit can interrupt a fighter whose poise is too low. Vesper finishes her wing warning unless defeated.
 
-Read the [leaders’ accounts](LEADER-DUELS.md) and choose a witness from the last column to play the leader’s side of the duel. Try [Dorcas Wrenlow against Anka Mire](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=dorcas_wrenlow&opponent=anka_mire) to play through the dispute at the floodgate.
+Read the [leaders’ accounts](LEADER-DUELS.md) and choose a witness from the last column to play the leader’s side of the duel. Try [Dorcas Wrenlow against Anka Mire](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=dorcas_wrenlow&opponent=anka_mire) to play through the dispute at the floodgate.
 
-You can play or challenge all twenty keepers in the Saint procession. Read [the procession records](../packages/content/src/saint-procession.json) for their beasts and emblems. The Bell Warden has a player slot only. Try [Sister Sile against Orrin Wake](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=sister_sile&opponent=orrin_wake) with the two original wardens facing each other.
+You can play or challenge all twenty keepers in the Saint procession. Read [the procession records](../packages/content/src/saint-procession.json) for their beasts and emblems. The Bell Warden has a player slot only. Try [Sister Sile against Orrin Wake](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=sister_sile&opponent=orrin_wake) with the two original wardens facing each other.
 
 [Combat skills and armour](YARD-STATS.md) cover melee, ranged and magic, with shared humanoid growth up to 999 and narrower beast skills. Use Q for Crush, E for Dart, R for Sigil and hold F to guard. Guard just before impact for a free counter. The [combat motion guide](YARD-EXPEDITIONS.md) covers the Blender gestures, linked grips and creature poses.
 
-Under **Stats · Growth**, choose **Practice** to set all six ranks immediately. Choose **Earned** and win to earn marks for the selected fighter. Open Growth between fights to compare both fighters, invest marks or refund ranks. Choose **Gear** and select either wearer. A [travelling outfit](TRAVELLING-GEAR.md) has 27 combinations of head, shoulder and wrist pieces. The preview shows how equipment changes health, damage and speed. **Equip** saves the choices for that fighter and side. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
+Under **Stats · Growth**, choose **Practice** to set all six ranks immediately. Choose **Earned** and win to earn marks for the selected fighter. Open Growth between fights to compare both fighters, invest marks or refund ranks. Choose **Gear** and select either wearer. A [travelling outfit](TRAVELLING-GEAR.md) has 27 combinations of head, shoulder and wrist pieces. The preview shows how equipment changes health, damage and speed. **Equip** saves the choices for that fighter and side. Choose a region to change a beast’s coat and a tier to change its markings and strength. For example, [fight a silver Cinder Snout from Cinderward](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=cinder_snout&region=Cinderward&tier=3).
 
 ![Vesper Cant’s independent practice build with all six rank sliders](yard-practice.jpg)
 
@@ -26,157 +26,157 @@ Under **Stats · Growth**, choose **Practice** to set all six ranks immediately.
 
 ### Pipe warnings
 
-Choose [Kilnwhistle Runner as your opponent](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=anis_bask&opponent=kilnwhistle_runner). Watch the four pairs of ribs flare in sequence. Cross the lane on the fourth flash before the Runner lowers its head. The optional **Sound off** button enables a rising whistle with each flash. The yard remembers the setting in this browser. The warning stays visible with sound disabled.
+Choose [Kilnwhistle Runner as your opponent](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=anis_bask&opponent=kilnwhistle_runner). Watch the four pairs of ribs flare in sequence. Cross the lane on the fourth flash before the Runner lowers its head. The optional **Sound off** button enables a rising whistle with each flash. The yard remembers the setting in this browser. The warning stays visible with sound disabled.
 
-Against the [Organ Pipe Viper](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=ivo_nesset&opponent=organ_pipe_viper), the long brass pipe sounds a low G on frame 7. The short pipe answers a fifth higher on frame 20. Sidestep on that answer, before the straight lunge lands on frame 34. Both opponents share the same sound preference. [Compare the two warnings and the lunge](yard-viper.jpg).
+Against the [Organ Pipe Viper](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=ivo_nesset&opponent=organ_pipe_viper), the long brass pipe sounds a low G on frame 7. The short pipe answers a fifth higher on frame 20. Sidestep on that answer, before the straight lunge lands on frame 34. Both opponents share the same sound preference. [Compare the two warnings and the lunge](yard-viper.jpg).
 
 [Compare the Runner’s impact with five other Cinderward attacks](yard-kiln.jpg). Each image shows the frame that deals damage at 24 fps.
 
 ## Last fights in Cinderward
 
-[Play as the Ventwing Rook against the Crucible Scuttler](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=ventwing_rook&opponent=crucible_scuttler). Watch for three taps against the ceramic shell. The front claws rise higher with each tap and land together six frames after the third. Move across the lane before they descend.
+[Play as the Ventwing Rook against the Crucible Scuttler](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=ventwing_rook&opponent=crucible_scuttler). Watch for three taps against the ceramic shell. The front claws rise higher with each tap and land together six frames after the third. Move across the lane before they descend.
 
-[Play as Hett Sorn against the Cinder Sieve Worm](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=hett_sorn&opponent=cinder_sieve_worm). The worm rears up and the teeth close over the furnace. Watch the head as it drops. The curl of the tail stays close to the floor.
+[Play as Hett Sorn against the Cinder Sieve Worm](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=hett_sorn&opponent=cinder_sieve_worm). The worm rears up and the teeth close over the furnace. Watch the head as it drops. The curl of the tail stays close to the floor.
 
 [Compare all eight impacts](yard-furnace.jpg) with the [Blender action studies](../tools/gallery/march-sculpt/README.md).
 
 ## Hollow Abbey
 
-[Play the Margin Nibbler against Chapel Echo](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=margin_nibbler&opponent=chapel_echo). The first ripple touches down on frame 26 and the second on frame 45. The lane shifts after the first contact. Each ripple can miss independently. [Compare the two contacts](yard-echo.jpg).
+[Play the Margin Nibbler against Chapel Echo](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=margin_nibbler&opponent=chapel_echo). The first ripple touches down on frame 26 and the second on frame 45. The lane shifts after the first contact. Each ripple can miss independently. [Compare the two contacts](yard-echo.jpg).
 
 [Compare the six Abbey attacks](yard-abbey.jpg) at impact. For Chapel Echo the image shows the second ripple. The [motion studies](../tools/gallery/march-sculpt/README.md) include both.
 
-[Try Gwena Moss against the Cloister Burrower](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=gwena_moss&opponent=cloister_burrower). The green tile hinges upward as the forepaws scrape at the floor. Start moving across the lane while the tile is upright. The badger lands on frame 38.
+[Try Gwena Moss against the Cloister Burrower](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=gwena_moss&opponent=cloister_burrower). The green tile hinges upward as the forepaws scrape at the floor. Start moving across the lane while the tile is upright. The badger lands on frame 38.
 
-[Play as the Vellum Spinner against the Vault Waxwing](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=vellum_spinner&opponent=vault_waxwing). The thread reaches full extension 15 frames before the bird completes a dive from the same start. [Compare all six impact frames](yard-cloister.jpg).
+[Play as the Vellum Spinner against the Vault Waxwing](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=vellum_spinner&opponent=vault_waxwing). The thread reaches full extension 15 frames before the bird completes a dive from the same start. [Compare all six impact frames](yard-cloister.jpg).
 
 [See the same six fighters attacking from the player side](yard-cloister-players.jpg). Each panel shows the health bars immediately after contact.
 
 ### The last eight Abbey fights
 
-[Try Taney Bell against the Chantry Threadworm](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=taney_bell&opponent=chantry_threadworm). Taney draws her hand away from the embroidery hoop and snaps the thread forward on frame 36. The Threadworm pulls its line tight on the floor before its body contracts on frame 41.
+[Try Taney Bell against the Chantry Threadworm](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=taney_bell&opponent=chantry_threadworm). Taney draws her hand away from the embroidery hoop and snaps the thread forward on frame 36. The Threadworm pulls its line tight on the floor before its body contracts on frame 41.
 
-[Play as the Bell Dust Bat against the Pew Rail Ram](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=bell_dust_bat&opponent=pew_rail_ram). Both land on frame 34. The bat sheds silver dust on its descent. The ram raises one forehoof while the other three stay planted.
+[Play as the Bell Dust Bat against the Pew Rail Ram](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=bell_dust_bat&opponent=pew_rail_ram). Both land on frame 34. The bat sheds silver dust on its descent. The ram raises one forehoof while the other three stay planted.
 
 Compare [all eight attacks by the player](yard-choir-players.jpg) with [the same attacks by opponents](yard-choir.jpg). Each panel shows the game on the impact frame.
 
 ### Salt Waste Frontier
 
-[Play Tarin Foss against the Whitepan Viper](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=tarin_foss&opponent=whitepan_viper). Tarin raises a sample and swings the lantern on frame 30. The Viper sheds salt before it strikes on 38.
+[Play Tarin Foss against the Whitepan Viper](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=tarin_foss&opponent=whitepan_viper). Tarin raises a sample and swings the lantern on frame 30. The Viper sheds salt before it strikes on 38.
 
-[Roll into a fight with the Crust Stepper](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=dune_flask_beetle&opponent=crust_stepper). The waterline shifts in the Beetle’s shell. Its legs fold along the rim, then open for the landing on 42. Watch the Stepper’s forehoof for the crack that reaches you on 47.
+[Roll into a fight with the Crust Stepper](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=dune_flask_beetle&opponent=crust_stepper). The waterline shifts in the Beetle’s shell. Its legs fold along the rim, then open for the landing on 42. Watch the Stepper’s forehoof for the crack that reaches you on 47.
 
 Compare the six [player attacks](yard-salt-players.jpg) and [opponent attacks](yard-salt.jpg) at impact.
 
 ### Mirages on the flats
 
-[Play as Esme Clast against the Sunsplit Glider](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=esme_clast&opponent=sunsplit_glider). Both reach the lane on frame 39. Watch the pencil tip and the flashes that travel out along the fins.
+[Play as Esme Clast against the Sunsplit Glider](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=esme_clast&opponent=sunsplit_glider). Both reach the lane on frame 39. Watch the pencil tip and the flashes that travel out along the fins.
 
-[Face the Rattle Husk as the Drywell Skink](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=drywell_skink&opponent=rattle_husk). The Husk holds both pincers still while its seedpod shakes. The Skink has time to open its frill and lunge before the pod comes down.
+[Face the Rattle Husk as the Drywell Skink](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=drywell_skink&opponent=rattle_husk). The Husk holds both pincers still while its seedpod shakes. The Skink has time to open its frill and lunge before the pod comes down.
 
 See the six [player attacks](yard-mirage-players.jpg) and [opponent attacks](yard-mirage.jpg) at impact.
 
 ### At the last well
 
-[Play as Yara Speargrass against Thirst Wicker](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=yara_speargrass&opponent=thirst_wicker). Pollen spirals out of the flower on 37. The cups swing back just before the wicker fingers cross the lane on 39.
+[Play as Yara Speargrass against Thirst Wicker](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=yara_speargrass&opponent=thirst_wicker). Pollen spirals out of the flower on 37. The cups swing back just before the wicker fingers cross the lane on 39.
 
-[Play as the Salt Lather Jackal against Oasis Blister](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=salt_lather_jackal&opponent=oasis_blister). Watch which blue sac fills before the leap. The landing comes nine frames before the Jackal finishes its feint and bite.
+[Play as the Salt Lather Jackal against Oasis Blister](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=salt_lather_jackal&opponent=oasis_blister). Watch which blue sac fills before the leap. The landing comes nine frames before the Jackal finishes its feint and bite.
 
 See all eight [player attacks](yard-oasis-players.jpg) and [opponent attacks](yard-oasis.jpg) at impact.
 
 ### The shingle at low tide
 
-[Play as Sae Dune against Tide Tassel](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=sae_dune&opponent=tide_tassel). Both attacks arrive on frame 40. Watch for the ear trumpet to point down and the white frills to draw together.
+[Play as Sae Dune against Tide Tassel](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=sae_dune&opponent=tide_tassel). Both attacks arrive on frame 40. Watch for the ear trumpet to point down and the white frills to draw together.
 
-[Play as Keel Cat against the Spur Shell Hound](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=keel_cat&opponent=spur_shell_hound). The cat’s fins fold before its low pounce. The hound drops one shoulder before the sweep.
+[Play as Keel Cat against the Spur Shell Hound](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=keel_cat&opponent=spur_shell_hound). The cat’s fins fold before its low pounce. The hound drops one shoulder before the sweep.
 
 Compare the six [player strikes](yard-veil-players.jpg) and [opponent strikes](yard-veil.jpg).
 
 ### The net makers
 
-[Play as Orrel Lash against Faye Lorn](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=orrel_lash&opponent=faye_lorn). Both casts land on frame 38. Watch the seam open between Orrel’s hands and the angle of Faye’s charts.
+[Play as Orrel Lash against Faye Lorn](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=orrel_lash&opponent=faye_lorn). Both casts land on frame 38. Watch the seam open between Orrel’s hands and the angle of Faye’s charts.
 
-[Play as Paddlejaw Diver against Shoreline Auger](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=paddlejaw_diver&opponent=shoreline_auger). The first bubbles appear before the diver’s tail slap. The shell reaches the lane thirteen frames ahead of the bite.
+[Play as Paddlejaw Diver against Shoreline Auger](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=paddlejaw_diver&opponent=shoreline_auger). The first bubbles appear before the diver’s tail slap. The shell reaches the lane thirteen frames ahead of the bite.
 
 Compare the six [player strikes](yard-net-players.jpg) and [opponent strikes](yard-net.jpg).
 
 ### A falling tide
 
-[Play as Kito Varn against Marnie Bale](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=kito_varn&opponent=marnie_bale). The flask comes around in 26 frames. Marnie needs another thirteen to bring the float back across her body.
+[Play as Kito Varn against Marnie Bale](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=kito_varn&opponent=marnie_bale). The flask comes around in 26 frames. Marnie needs another thirteen to bring the float back across her body.
 
-[Play as Surf Scraper against Rip Current Eel](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=surf_scraper&opponent=rip_current_eel). Follow the sand thrown by the sweep and the ink streaks along the eel’s fins.
+[Play as Surf Scraper against Rip Current Eel](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=surf_scraper&opponent=rip_current_eel). Follow the sand thrown by the sweep and the ink streaks along the eel’s fins.
 
 Compare the eight [player strikes](yard-ebb-players.jpg) and [opponent strikes](yard-ebb.jpg).
 
 ### Gloamharbor at dusk
 
-[Play as Ludo Quay against Tess Drail](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=ludo_quay&opponent=tess_drail). The locker keeper’s letters reach farther than the mallet. Up close, the mallet lands four frames earlier.
+[Play as Ludo Quay against Tess Drail](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=ludo_quay&opponent=tess_drail). The locker keeper’s letters reach farther than the mallet. Up close, the mallet lands four frames earlier.
 
-[Play as Docklamp Mosquito against Rope Rat Kinglet](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=docklamp_mosquito&opponent=rope_rat_kinglet). Look for the flash between the copper ribs and the tug that pulls the mooring rope taut. Both creatures are airborne when their attacks land.
+[Play as Docklamp Mosquito against Rope Rat Kinglet](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=docklamp_mosquito&opponent=rope_rat_kinglet). Look for the flash between the copper ribs and the tug that pulls the mooring rope taut. Both creatures are airborne when their attacks land.
 
 Compare the six [player strikes](yard-dock-players.jpg) and [opponent strikes](yard-dock.jpg).
 
 ### Voices on the quay
 
-[Play as Faron Lusk against Gerrit Pool](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=faron_lusk&opponent=gerrit_pool). The first brass note carries the hit. Watch for the two smaller waves that follow.
+[Play as Faron Lusk against Gerrit Pool](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=faron_lusk&opponent=gerrit_pool). The first brass note carries the hit. Watch for the two smaller waves that follow.
 
-[Play as Chainclaw Lobster against Coil Sail Adder](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=chainclaw_lobster&opponent=coil_sail_adder). The adder reaches farther and moves six frames sooner. Close the gap as the sail folds.
+[Play as Chainclaw Lobster against Coil Sail Adder](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=chainclaw_lobster&opponent=coil_sail_adder). The adder reaches farther and moves six frames sooner. Close the gap as the sail folds.
 
 Compare the six [player strikes](yard-quay-players.jpg) and [opponent strikes](yard-quay.jpg).
 
 ### The last fog signal
 
-[Play as Slipway Gull against Foghorn Wailer](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=slipway_gull&opponent=foghorn_wailer). The three brass throats open one after another. The gull can finish its turn before the fog reaches full length.
+[Play as Slipway Gull against Foghorn Wailer](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=slipway_gull&opponent=foghorn_wailer). The three brass throats open one after another. The gull can finish its turn before the fog reaches full length.
 
-[Play as Iris Jut against Solvi Reel](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=iris_jut&opponent=solvi_reel). The charcoal anchor reaches the other side four frames before the brass loop when both start together.
+[Play as Iris Jut against Solvi Reel](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=iris_jut&opponent=solvi_reel). The charcoal anchor reaches the other side four frames before the brass loop when both start together.
 
 Compare the eight [player strikes](yard-fog-players.jpg) and [opponent strikes](yard-fog.jpg).
 
 ### Beneath the street grates
 
-[Play as Damar Root against Pia Loam](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=damar_root&opponent=pia_loam). Watch the gap between the first tile and the lift of the skillet lid.
+[Play as Damar Root against Pia Loam](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=damar_root&opponent=pia_loam). Watch the gap between the first tile and the lift of the skillet lid.
 
-[Play as Grate Shadow against Copper Pipe Crawler](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=grate_shadow&opponent=copper_pipe_crawler). Let the last copper plate rise before moving out of the lane. The cat can close the distance as the pipe folds.
+[Play as Grate Shadow against Copper Pipe Crawler](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=grate_shadow&opponent=copper_pipe_crawler). Let the last copper plate rise before moving out of the lane. The cat can close the distance as the pipe folds.
 
 Compare the [player strikes](yard-grate-players.jpg) and [opponent strikes](yard-grate.jpg).
 
 ### Flood marks
 
-[Play as Juna Hem against Fira Clove](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=juna_hem&opponent=fira_clove). The chalk line gives away the direction of the flood. Watch the cat beside the basket for the return.
+[Play as Juna Hem against Fira Clove](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=juna_hem&opponent=fira_clove). The chalk line gives away the direction of the flood. Watch the cat beside the basket for the return.
 
-[Play as Mildew Lantern against Sump Jaw](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=mildew_lantern&opponent=sump_jaw). Both attacks land on frame 44. Look for two green pulses in the air or the heavy jaw resting on the stone.
+[Play as Mildew Lantern against Sump Jaw](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=mildew_lantern&opponent=sump_jaw). Both attacks land on frame 44. Look for two green pulses in the air or the heavy jaw resting on the stone.
 
 Compare the [player strikes](yard-flood-players.jpg) and [opponent strikes](yard-flood.jpg).
 
 ### A ring of brick dust
 
-[Play as Floodchain Haunt against Brick Dust Borer](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=floodchain_haunt&opponent=brick_dust_borer). Step out of the marked circle as the grit falls. The spiral rises through its centre. Both closing in and backing away can take you outside the rim.
+[Play as Floodchain Haunt against Brick Dust Borer](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=floodchain_haunt&opponent=brick_dust_borer). Step out of the marked circle as the grit falls. The spiral rises through its centre. Both closing in and backing away can take you outside the rim.
 
-[Play as Lissi Dell against Slate Vein Skitter](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=lissi_dell&opponent=slate_vein_skitter). Look under its jaw as the head drops. The flash is visible on both sides.
+[Play as Lissi Dell against Slate Vein Skitter](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=lissi_dell&opponent=slate_vein_skitter). Look under its jaw as the head drops. The flash is visible on both sides.
 
 Compare the [player strikes](yard-brick-players.jpg) and [opponent strikes](yard-brick.jpg).
 
 ### The wheel rut
 
-[Play as Asha Burr against Rut Antler](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=asha_burr&opponent=rut_antler). The stag dips its head to one side. Step clear of the wide arc before the second hoof lands.
+[Play as Asha Burr against Rut Antler](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=asha_burr&opponent=rut_antler). The stag dips its head to one side. Step clear of the wide arc before the second hoof lands.
 
-[Play as Axle Crook against Wheelcap Weevil](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=axle_crook&opponent=wheelcap_weevil). Watch the wheel on its back. Cross the rut while it spins up.
+[Play as Axle Crook against Wheelcap Weevil](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=axle_crook&opponent=wheelcap_weevil). Watch the wheel on its back. Cross the rut while it spins up.
 
 Compare the [player strikes](yard-rut-players.jpg) and [opponent strikes](yard-rut.jpg).
 
 ### The false milestone
 
-[Play as Thistle Charger against Milepost Mimic](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=thistle_charger&opponent=milepost_mimic). Count the falling chips as the marker rises. There is time to retreat before its hand comes down.
+[Play as Thistle Charger against Milepost Mimic](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=thistle_charger&opponent=milepost_mimic). Count the falling chips as the marker rises. There is time to retreat before its hand comes down.
 
-[Play as Dilan Mire against Road Ribbon Serpent](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=dilan_mire&opponent=road_ribbon_serpent). The striped folds draw together before the spring. Move across the lane as they open.
+[Play as Dilan Mire against Road Ribbon Serpent](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=dilan_mire&opponent=road_ribbon_serpent). The striped folds draw together before the spring. Move across the lane as they open.
 
 Compare the [player strikes](yard-marker-players.jpg) and [opponent strikes](yard-marker.jpg).
 
 ### The last verge
 
-[Play as Saddleburr Clinger against Cartshade Harrier](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=saddleburr_clinger&opponent=cartshade_harrier). The tucked wings give away the reach of the beak.
+[Play as Saddleburr Clinger against Cartshade Harrier](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=saddleburr_clinger&opponent=cartshade_harrier). The tucked wings give away the reach of the beak.
 
-[Play as Romi Hay against Wayside Shoveller](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?player=romi_hay&opponent=wayside_shoveller). Watch the tracks the free paw leaves in the road. Move across them before the gravel flies.
+[Play as Romi Hay against Wayside Shoveller](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=romi_hay&opponent=wayside_shoveller). Watch the tracks the free paw leaves in the road. Move across them before the gravel flies.
 
 Compare the [player strikes](yard-verge-players.jpg) and [opponent strikes](yard-verge.jpg).
 
@@ -5030,9 +5030,9 @@ pnpm build:gallery
 pnpm test:gallery
 pnpm preview:gallery
 # In a second terminal, with Playwright Chromium installed
-node tools/gallery/check-yard-player.mjs http://127.0.0.1:4174/HOLLOW-MARCH-WEB/
-node tools/gallery/check-fight-browser.mjs http://127.0.0.1:4174/HOLLOW-MARCH-WEB/
-node tools/gallery/check-march-fights.mjs http://127.0.0.1:4174/HOLLOW-MARCH-WEB/ --all
+node tools/gallery/check-yard-player.mjs http://127.0.0.1:4174/HOLLOW-MARCH/
+node tools/gallery/check-fight-browser.mjs http://127.0.0.1:4174/HOLLOW-MARCH/
+node tools/gallery/check-march-fights.mjs http://127.0.0.1:4174/HOLLOW-MARCH/ --all
 ```
 
 Set `CHROME_PATH` to use a system browser. On software renderers, `YARD_TEST_SCALE=0.5` lowers only the test browser’s pixel density. For a heavily loaded machine, set `YARD_TEST_TIMEOUT_MS=300000` when running `check-fight-browser.mjs`. This extends the browser timeout without changing simulation speed. To test before deployment, set `ACTOR_PRODUCTION` to the local production checkout’s actor-production directory. Leave it unset to verify downloads from GitHub. The same SHA-256 and clip checks run in both cases.
@@ -5043,18 +5043,18 @@ The field guide and cast link to twelve encounters. The four bosses spend ten or
 
 | Fighter | Tell | Contact frame at 24 fps |
 | --- | --- | --- |
-| [Deacon Halix](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=deacon_halix_bell_of_noon) | The tines open before the pulse. | 36 |
-| [Canoness Vael](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=canoness_vael_kindly_knife) | The wing panels open and the palm lights up. | 41 |
-| [Mother Nacre](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=mother_nacre_open_rib) | Watch the lowest pair of hands. | 38 |
-| [Aisle Floater](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=aisle_floater) | Leave the aisle between the parallel ripples. | 36 |
-| [Cathedral Stag](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=cathedral_stag) | The head drops and the panes swing. | 28 |
-| [Orderless Pikeman](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=orderless_pikeman) | The banner tilts as the figure draws back. | 29 |
-| [Marshlight Midwife](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=marshlight_midwife) | Three lights emerge as the reed mask splits. | 40 |
-| [Ash Husk](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=ash_husk) | The arms spread before two grazes and a final blow. | 25, 32, 41 |
-| [Razorwing Moth](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=razorwing_moth) | The wings meet overhead before the glass scatters. | 37 |
-| [The Unentered](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=the_unentered) | The tablets turn edge-on. Step out of the ash lane. | 44 |
-| [Armistice Giant](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=armistice_giant) | The envoys swap places and a line spreads from the standard. | 46 |
-| [Teth Varo](https://gostrogis.github.io/HOLLOW-MARCH-WEB/fight/?opponent=teth_varo) | The writ case opens before the red seal appears. | 36 |
+| [Deacon Halix](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=deacon_halix_bell_of_noon) | The tines open before the pulse. | 36 |
+| [Canoness Vael](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=canoness_vael_kindly_knife) | The wing panels open and the palm lights up. | 41 |
+| [Mother Nacre](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=mother_nacre_open_rib) | Watch the lowest pair of hands. | 38 |
+| [Aisle Floater](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=aisle_floater) | Leave the aisle between the parallel ripples. | 36 |
+| [Cathedral Stag](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=cathedral_stag) | The head drops and the panes swing. | 28 |
+| [Orderless Pikeman](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=orderless_pikeman) | The banner tilts as the figure draws back. | 29 |
+| [Marshlight Midwife](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=marshlight_midwife) | Three lights emerge as the reed mask splits. | 40 |
+| [Ash Husk](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=ash_husk) | The arms spread before two grazes and a final blow. | 25, 32, 41 |
+| [Razorwing Moth](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=razorwing_moth) | The wings meet overhead before the glass scatters. | 37 |
+| [The Unentered](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=the_unentered) | The tablets turn edge-on. Step out of the ash lane. | 44 |
+| [Armistice Giant](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=armistice_giant) | The envoys swap places and a line spreads from the standard. | 46 |
+| [Teth Varo](https://gostrogis.github.io/HOLLOW-MARCH/fight/?opponent=teth_varo) | The writ case opens before the red seal appears. | 36 |
 
 ### Desperate Flurry
 
