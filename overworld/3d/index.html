@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0d10">
+<meta name="description" content="Walk the Hollow March in 3D.">
+<title>3D version · The Hollow March</title>
+<link rel="stylesheet" href="/HOLLOW-MARCH/site.css">
+<script src="/HOLLOW-MARCH/site.js" defer></script>
+<style>
+  html, body { height: 100%; }
+  body { display: flex; flex-direction: column; }
+  main.walk3d { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+  .walk3d-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem;
+    padding: .7rem clamp(1rem, 4vw, 4rem); border-bottom: 1px solid var(--line); background: var(--panel); }
+  .walk3d-bar h1 { font-size: 1.15rem; margin: 0; letter-spacing: .06em; }
+  .walk3d-bar label { color: var(--muted); font-size: .9rem; display: flex; align-items: center; gap: .5rem; }
+  .walk3d-bar select, .walk3d-bar button, .walk3d-bar a.alone {
+    font: inherit; font-size: .9rem; color: var(--ink); background: var(--panel2);
+    border: 1px solid var(--line); border-radius: 6px; padding: .35rem .7rem; cursor: pointer; text-decoration: none; }
+  .walk3d-bar button:hover, .walk3d-bar a.alone:hover, .walk3d-bar select:hover { border-color: var(--gold); color: #ffe2a1; }
+  .walk3d-tagline { color: var(--muted); font-style: italic; font-size: .9rem; flex: 1 1 18rem; margin: 0; }
+  .walk3d-stage { flex: 1; min-height: 70vh; position: relative; background: #000; }
+  .walk3d-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  .walk3d-hint { position: absolute; left: 50%; bottom: 1.2rem; transform: translateX(-50%); pointer-events: none;
+    background: #090c0dd0; border: 1px solid var(--line); border-radius: 6px; padding: .4rem .9rem;
+    color: var(--muted); font-size: .85rem; transition: opacity .6s; }
+  .walk3d-hint.gone { opacity: 0; }
+  .footer { display: none; }
+</style>
+</head>
+<body>
+<header class="top"><div class="shell"><a class="brand" href="/HOLLOW-MARCH/">THE HOLLOW MARCH</a><nav class="nav" aria-label="Main navigation"><a href="/HOLLOW-MARCH/characters/">Characters</a><a href="/HOLLOW-MARCH/bestiary/">Bestiary</a><a href="/HOLLOW-MARCH/storyboard/">Storyboard</a><a href="/HOLLOW-MARCH/factions/">Factions</a><a href="/HOLLOW-MARCH/peoples/">Peoples</a><a href="/HOLLOW-MARCH/models/">3D models</a><a href="/HOLLOW-MARCH/fight/title/">Play</a><a href="/HOLLOW-MARCH/overworld/">Overworld</a><a href="/HOLLOW-MARCH/overworld/world.html">World map</a><a href="/HOLLOW-MARCH/overworld/3d/" aria-current="page">3D version</a></nav></div></header>
+<main class="walk3d">
+  <div class="walk3d-bar">
+    <h1>The Hollow March in 3D</h1>
+    <label>Region <select id="region" aria-label="Region to walk"></select></label>
+    <button type="button" id="full">Full screen</button>
+    <a class="alone" id="alone" href="/HOLLOW-MARCH-OVERWORLD/walk.html" target="_blank" rel="noopener">Open on its own</a>
+    <p class="walk3d-tagline" id="tagline"></p>
+  </div>
+  <div class="walk3d-stage" id="stage">
+    <iframe id="world" title="The Hollow March in 3D" allow="fullscreen; gamepad; autoplay" allowfullscreen></iframe>
+    <div class="walk3d-hint" id="hint">Click the world to walk · WASD or arrows to move · mouse to look · Esc to let go</div>
+  </div>
+</main>
+<script type="module">
+// The 3D walk is published from the overworld repository at
+// /HOLLOW-MARCH-OVERWORLD/ on the same origin. This page plays it inside
+// the main site and takes its region list from the walk's own data module,
+// so a region added there shows up here without editing this page.
+const WALK = '/HOLLOW-MARCH-OVERWORLD/walk.html';
+const select = document.getElementById('region');
+const frame = document.getElementById('world');
+const tagline = document.getElementById('tagline');
+const alone = document.getElementById('alone');
+const hint = document.getElementById('hint');
+
+const remember = slug => { try { localStorage.setItem('hm3d.region', slug); } catch {} };
+const recall = () => { try { return localStorage.getItem('hm3d.region'); } catch { return null; } };
+
+let regions = {};
+try {
+  ({ REGIONS: regions } = await import('/HOLLOW-MARCH-OVERWORLD/js/world/data.js?v=7'));
+} catch {
+  regions = { cairnmarket: { slug: 'cairnmarket', title: 'Cairnmarket', tagline: '' } };
+}
+for (const r of Object.values(regions)) {
+  const o = document.createElement('option');
+  o.value = r.slug; o.textContent = r.title;
+  select.append(o);
+}
+
+function go(slug) {
+  const r = regions[slug] || Object.values(regions)[0];
+  select.value = r.slug;
+  tagline.textContent = r.tagline || '';
+  const url = WALK + '?r=' + encodeURIComponent(r.slug);
+  alone.href = url;
+  frame.src = url;
+  history.replaceState(null, '', '?r=' + encodeURIComponent(r.slug));
+  remember(r.slug);
+}
+
+const asked = new URLSearchParams(location.search).get('r');
+go(asked && regions[asked] ? asked : (regions[recall()] ? recall() : 'cairnmarket'));
+select.addEventListener('change', () => go(select.value));
+document.getElementById('full').addEventListener('click', () => {
+  const el = document.getElementById('stage');
+  (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el);
+});
+frame.addEventListener('load', () => setTimeout(() => hint.classList.add('gone'), 6000));
+window.addEventListener('blur', () => hint.classList.add('gone'));
+</script>
+</body>
+</html>
