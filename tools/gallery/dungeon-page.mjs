@@ -39,7 +39,7 @@ const port=server.address().port;
 
 async function media(url){
   const file=join(cache,createHash('sha256').update(url).digest('hex')+'.glb');
-  // The dungeon and courtyard tests run side by side and share this cache, so
+  // The dungeon and courtyard tests share this cache and may run at once, so
   // a rig is written under a name of its own and renamed into place whole:
   // neither test ever reads the other's half-written download.
   try{await access(file);}catch{

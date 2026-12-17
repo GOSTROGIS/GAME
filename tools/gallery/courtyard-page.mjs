@@ -37,9 +37,14 @@ const server=http.createServer(async(req,res)=>{
 }).listen(0);
 const port=server.address().port;
 
+const downloading=new Set();
 async function media(url){
+  downloading.add(url);
+  try{return await download(url);}finally{downloading.delete(url);}
+}
+async function download(url){
   const file=join(cache,createHash('sha256').update(url).digest('hex')+'.glb');
-  // The dungeon and courtyard tests run side by side and share this cache, so
+  // The dungeon and courtyard tests share this cache and may run at once, so
   // a rig is written under a name of its own and renamed into place whole:
   // neither test ever reads the other's half-written download.
   try{await access(file);}catch{
@@ -83,7 +88,8 @@ async function open(query='',viewport={width:1280,height:800,deviceScaleFactor:1
   // Readiness is the courtyard's own flag below. The load event also waits
   // for every model, which in CI, with the real rigs, can pass 30 seconds.
   await page.goto(`http://127.0.0.1:${port}/fight/courtyard/?shot=1&quality=low&${query}`,{waitUntil:'domcontentloaded',timeout:120000});
-  await page.waitForFunction('window.courtyard?.ready',{timeout:Number(process.env.READY_MS??300000)});
+  try{await page.waitForFunction('window.courtyard?.ready',{timeout:Number(process.env.READY_MS??300000)});}
+  catch(error){console.error('Courtyard not ready. Rig downloads still open: '+([...downloading].join(', ')||'none'));throw error;}
 }
 async function draw(t=4){for(const s of [t-.2,t-.15,t-.1,t])await page.evaluate(s=>window.courtyard.frame(s),s);}
 const phone={width:412,height:915,deviceScaleFactor:1,hasTouch:true};

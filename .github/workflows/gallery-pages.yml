@@ -39,6 +39,14 @@ jobs:
       # The game pages are played in a real browser against the built site,
       # at desktop and phone sizes, before anything is published. A page
       # that breaks here never reaches gostrogis.github.io.
+      # Catalog rigs are pinned by hash, so a rig downloaded once never
+      # changes. Keeping them between runs spares each run the downloads
+      # that timed out the courtyard page when the media host was slow.
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/glb-cache
+          key: page-test-rigs-${{ github.run_id }}
+          restore-keys: page-test-rigs-
       - name: Play the dungeon and the courtyard in a browser
         run: |
           npm install --no-save --no-package-lock --prefix /tmp/pptr puppeteer-core@26.2.0
