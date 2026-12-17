@@ -7,6 +7,7 @@ import { createSaveStore, keys } from '../platform/storage.mjs';
 import { createShell, textSizes } from '../platform/shell.mjs';
 import { createInput, prompt } from '../platform/input.mjs';
 import { fighters } from '../encounter.mjs';
+import { buildRoster as fillRoster, paintPortrait, groupName } from '../roster.mjs';
 
 const find=id=>document.getElementById(id);
 const slots=openSlots();
@@ -14,16 +15,8 @@ const settings=await createSaveStore(slots.settings,{flushMs:0});
 const shell=createShell({storage:settings});
 const input=createInput();
 
-const groups=[['origins','Origins'],['people','Factionless'],['cast','Cast'],['register','Registers'],['enemies','March beasts'],['mutants','The Washhouse Kin'],['bosses','Bosses'],['bestiary','Field guide']];
-const groupName=Object.fromEntries(groups);
 const places={yard:'The Sill Yard',dungeon:'Dungeon floor',hub:'March map',journal:'Field journal',lab:'Atmosphere lab'};
 const bodyName=id=>fighters[id]?.name??id;
-// A painting where the site has one: the archive's, then the roster's.
-const portraitsOf=id=>[
-  fighters[id]?.key&&`../../models/portraits/${fighters[id].key.replace('/','-')}.webp`,
-  `../../march-roster/portraits/${id}.webp`,
-].filter(Boolean);
-
 function playtime(ms){
   const minutes=Math.floor(ms/60000),hours=Math.floor(minutes/60);
   return hours?`${hours} h ${minutes%60} min`:`${minutes} min`;
@@ -108,48 +101,18 @@ function openBuilder(){
   find('make-error').textContent='';
   pick(chosen);
 }
-function buildRoster(){
-  const box=find('bodies');
-  const order=[['',''],...groups];
-  for(const [id,label] of order){
-    const members=Object.entries(fighters).filter(([,f])=>(f.group??'')===id);
-    if(!members.length)continue;
-    if(label){const h=document.createElement('h4');h.textContent=label;box.append(h);}
-    for(const [key,f] of members){
-      const row=document.createElement('div');
-      row.setAttribute('role','option');row.tabIndex=-1;row.dataset.body=key;
-      row.dataset.search=[f.name,f.region,groupName[f.group]].filter(Boolean).join(' ').toLowerCase();
-      row.innerHTML='<span></span><span></span>';
-      row.firstChild.textContent=f.name;row.lastChild.textContent=f.region??'';
-      row.addEventListener('click',()=>pick(key));
-      box.append(row);
-    }
-  }
-  find('search').addEventListener('input',e=>{
-    const q=e.target.value.trim().toLowerCase();
-    for(const row of box.querySelectorAll('[role=option]'))row.hidden=Boolean(q)&&!row.dataset.search.includes(q);
-    for(const h of box.querySelectorAll('h4')){
-      let n=h.nextElementSibling,any=false;
-      while(n&&n.tagName!=='H4'){if(!n.hidden)any=true;n=n.nextElementSibling;}
-      h.hidden=!any;
-    }
-  });
-}
+let mark=()=>{};
+function buildRoster(){mark=fillRoster(find('bodies'),find('search'),fighters,pick);}
 function pick(key){
   const named=find('name');
   if(!named.value||named.value===bodyName(chosen))named.value=bodyName(key);
   chosen=key;
-  for(const row of find('bodies').querySelectorAll('[role=option]'))row.setAttribute('aria-selected',String(row.dataset.body===key));
+  mark(key);
   const f=fighters[key];
   find('body-name').textContent=f.name;
   find('body-group').textContent=groupName[f.group]??'The Sill Yard';
   find('body-region').textContent=f.region??'';
-  const frame=find('portrait'),sources=portraitsOf(key);
-  frame.replaceChildren();frame.classList.add('empty');
-  const img=new Image();img.alt='';
-  img.onload=()=>{if(chosen===key)frame.classList.remove('empty');};
-  img.onerror=()=>{if(sources.length)img.src=sources.shift();};
-  img.src=sources.shift();frame.append(img);
+  paintPortrait(find('portrait'),key,f,()=>chosen===key);
 }
 find('make').addEventListener('submit',async e=>{
   e.preventDefault();

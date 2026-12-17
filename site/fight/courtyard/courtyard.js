@@ -8,7 +8,8 @@ import { createFollowCamera } from '../world/camera.mjs';
 import { createGovernor } from '../world/quality.mjs';
 import { presetFor } from '../world/presets.mjs';
 import { createRigs } from '../world/rigs.mjs';
-import { fighters } from '../encounter.mjs';
+import { fighters, opponents } from '../encounter.mjs';
+import { buildRoster, paintPortrait, groupName } from '../roster.mjs';
 import { room as roomSizes } from '../sim/party.mjs';
 import { courtyard, stationAt } from '../sim/courtyard.mjs';
 import { createStore, move as moveSlot, stashOf, beltOf, grantKit } from '../save.mjs';
@@ -104,10 +105,9 @@ function toast(text){
   clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('on'),2600);
 }
 
-// Each station's action. The stash and the brazier work here. The gear,
-// growth and duel stations open those panels on the yard's duel page, which
-// returns here.
-const back=new URLSearchParams({from:'courtyard',player:wearer});
+// Each station's action. The stash, brazier, gear and growth work here. The
+// duel ring picks an opponent here, then hands over to the yard's duel page,
+// which returns here.
 const actions={
   stash(){
     paused=true;
@@ -119,7 +119,7 @@ const actions={
   async rest(){toast('You rest by the brazier. Everything is saved.');await storage.flush();},
   dungeon(){go('../dungeon/?'+new URLSearchParams({region:'Hearthmere Underways',tier:'1',seed:String(1+Math.floor(Date.now()/86400000)%97),from:'courtyard'}));},
   gate(){go('../hub/?'+new URLSearchParams({at:'Hearthmere',fighter:wearer}));},
-  duel(){go('../?'+back);},
+  duel(){openRing();},
   gear(){
     const opener=gearOpener();
     if(!opener||opener.disabled){toast(fighters[wearer].name+' has no fitted gear to change.');return;}
@@ -127,6 +127,46 @@ const actions={
   },
   growth(){restat();paused=true;document.getElementById('growth').click();},
 };
+// The duel ring's opponent panel: the same roster list as the title screen,
+// built from the opponents the duel page knows.
+let ringMark=null,foe=null;
+function pickFoe(key){
+  foe=key;ringMark(key);
+  const f=opponents[key];
+  $('ring-name').textContent=f.name;
+  $('ring-group').textContent=groupName[f.group]??'The Sill Yard';
+  $('ring-region').textContent=f.region??'';
+  paintPortrait($('ring-portrait'),key,f,()=>foe===key);
+}
+function openRing(){
+  if(!ringMark){
+    ringMark=buildRoster($('ring-list'),$('ring-search'),opponents,pickFoe);
+    $('ring-fight').addEventListener('click',fightFoe);
+    $('ring-back').addEventListener('click',()=>$('ring').close());
+    $('ring').addEventListener('close',()=>{paused=false;});
+    $('ring-list').addEventListener('keydown',e=>{
+      if(e.code==='ArrowDown'||e.code==='ArrowUp'){e.preventDefault();stepFoe(e.code==='ArrowDown'?1:-1);}
+      if(e.code==='Enter'){e.preventDefault();fightFoe();}
+    });
+  }
+  paused=true;
+  $('ring').showModal();
+  const first=foe??$('ring-list').querySelector('[role=option]:not([hidden])')?.dataset.body;
+  if(first)pickFoe(first);
+  $('ring-list').querySelector('[aria-selected=true]')?.focus();
+}
+function stepFoe(by){
+  const rows=[...$('ring-list').querySelectorAll('[role=option]:not([hidden])')];
+  if(!rows.length)return;
+  const at=rows.findIndex(r=>r.dataset.body===foe);
+  const next=rows[(at+by+rows.length)%rows.length];
+  pickFoe(next.dataset.body);next.focus();next.scrollIntoView({block:'nearest'});
+}
+function fightFoe(){
+  if(!foe)return;
+  $('ring').close();
+  go('../?'+new URLSearchParams({from:'courtyard',player:wearer,opponent:foe}));
+}
 async function go(url){paused=true;await storage.flush();api.navigate(new URL(url,location.href).href);}
 function interact(){
   if(paused)return;
@@ -188,6 +228,10 @@ function frame(t,dt){
     touch.reset();
     // B on a pad leaves a panel the way Escape does.
     if(pad.pressed.has('dodge')){if(panel.id==='provisions')panel.dispatchEvent(new Event('cancel',{cancelable:true}));else panel.close();}
+    if(panel.id==='ring'){
+      if(pad.pressed.has('down')||pad.pressed.has('up'))stepFoe(pad.pressed.has('down')?1:-1);
+      if(pad.pressed.has('attack'))fightFoe();
+    }
   }
   else{
     if(pad.pressed.has('attack')||tap.pressed.has('interact'))interact();
@@ -221,7 +265,7 @@ if(!shot){
 shell.onSuspend(()=>storage.flush());
 
 const api=window.courtyard={
-  ready:false,explorer,wearer,slotId,stationAt,actions,
+  ready:false,explorer,wearer,slotId,stationAt,actions,pickFoe,get foe(){return foe;},
   // Leaving the courtyard. Tests swap this to read where a station leads.
   navigate(href){location.href=href;},
   // Tests and screenshots: walk to a station, then draw a frame.

@@ -15,3 +15,39 @@
   #prompt{bottom:auto;top:30%;font:var(--read-label)}
   #prompt kbd{display:none}
 }
+
+/* The duel ring's opponent panel. It is the title screen's roster list,
+   built by roster.mjs, in a panel over the yard. */
+#ring{display:none;flex-direction:column;width:min(var(--modal-max-w),92vw);height:88vh;padding:var(--read-pad);color:var(--text-body);
+  background:var(--modal-bg);border:thin solid var(--border-hairline);box-shadow:var(--shadow-modal)}
+#ring[open]{display:flex}
+#ring::backdrop{background:var(--ghost-bg)}
+#ring .kicker{margin:0;font:var(--read-label);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label)}
+#ring h2{margin:var(--read-gap) 0 var(--read-pad);font:var(--read-heading);color:var(--text-display)}
+#ring h3{margin:var(--read-gap) 0;font:var(--read-title);color:var(--text-display)}
+#ring .ring-body{display:grid;grid-template-columns:minmax(0,1fr) var(--read-col);gap:var(--read-pad);flex:1;min-height:0}
+#ring .roster{display:flex;flex-direction:column;min-height:0}
+#ring .field{display:flex;flex-direction:column;gap:var(--read-gap);font:var(--read-label);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--text-label)}
+#ring input{min-height:var(--read-control-h);padding:0 var(--read-pad);font:var(--read-body);color:var(--text-body);background:var(--surface-inset);border:thin solid var(--border-hairline)}
+#ring-list{flex:1;min-height:0;margin-top:var(--read-gap);overflow:auto;border:thin solid var(--border-interior)}
+#ring-list h4{position:sticky;top:0;margin:0;padding:var(--read-gap);font:var(--read-label);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label);background:var(--surface-shell)}
+#ring [role=option]{display:flex;justify-content:space-between;gap:var(--read-gap);padding:var(--read-gap) var(--read-pad);cursor:pointer;font:var(--read-body);border-bottom:thin solid var(--border-interior)}
+#ring [role=option] span:last-child{font:var(--read-meta);color:var(--text-muted)}
+#ring [role=option]:hover{background:var(--option-bg-hover)}
+#ring [role=option][aria-selected=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected)}
+#ring [hidden]{display:none!important}
+#ring-portrait{height:calc(var(--hud-col-side) * var(--ui-scale));background:var(--portrait-stage);border:thin solid var(--border-interior)}
+#ring-portrait img{display:block;width:100%;height:100%;object-fit:contain;filter:var(--grade-portrait-inset)}
+#ring-portrait.empty{display:none}
+#ring-region{margin:0 0 var(--read-pad);font:var(--read-caption);color:var(--text-muted)}
+#ring button{display:block;width:100%;min-height:var(--read-control-h);margin-top:var(--read-gap);padding:var(--read-gap) var(--read-pad);text-align:left;cursor:pointer;
+  font:var(--read-button);letter-spacing:var(--track-card);color:var(--text-body);background:var(--option-bg);border:thin solid var(--border-hairline)}
+#ring button.primary{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge);box-shadow:var(--shadow-button)}
+#ring button:focus-visible,#ring input:focus-visible,#ring [role=option]:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
+@media (pointer:coarse),(max-width:760px){
+  #ring{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:var(--safe-y) var(--safe-x)}
+  #ring .ring-body{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+  #ring-portrait,#ring-region{display:none}
+  #ring .ring-chosen{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--read-gap)}
+  #ring .ring-chosen .kicker,#ring .ring-chosen h3{grid-column:1/-1}
+}

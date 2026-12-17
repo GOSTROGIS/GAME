@@ -26,6 +26,24 @@
   <div id="toast" role="status"></div>
   <div id="help"><kbd data-action="move">WASD</kbd> walk · <kbd data-action="interact">E</kbd> use what you stand at · <kbd data-action="back">Esc</kbd> title</div>
   <dialog id="provisions" aria-label="Pack and stash"></dialog>
+  <dialog id="ring" aria-labelledby="ring-title">
+    <p class="kicker">The duel ring</p>
+    <h2 id="ring-title">Choose an opponent</h2>
+    <div class="ring-body">
+      <div class="roster">
+        <label class="field">Search the roster<input id="ring-search" type="search" autocomplete="off" placeholder="Name, people or region"></label>
+        <div id="ring-list" role="listbox" aria-label="Opponents"></div>
+      </div>
+      <div class="ring-chosen">
+        <div id="ring-portrait" aria-hidden="true"></div>
+        <p class="kicker" id="ring-group"></p>
+        <h3 id="ring-name"></h3>
+        <p id="ring-region"></p>
+        <button class="primary" id="ring-fight" type="button">Step into the ring</button>
+        <button id="ring-back" type="button">Back to the yard</button>
+      </div>
+    </div>
+  </dialog>
   <!-- The yard's Gear and Stats · Growth panels hang their openers here. The stations open them. -->
   <div id="wardrobe" hidden></div><button id="growth" type="button" hidden>Stats · Growth</button>
   <script type="module" src="courtyard.js"></script>

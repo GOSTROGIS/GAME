@@ -102,17 +102,38 @@ if(mode==='test'){
   await page.evaluate(()=>document.getElementById('yard-gear').close());
   // The brazier saves.
   await page.evaluate(()=>courtyard.actions.rest());
-  // The exits lead to the map, the dungeon and the duel page.
+  // The exits lead to the map and the dungeon. The ring opens its opponent panel first.
   const exits={};
   await open();await draw();
-  for(const id of ['gate','dungeon','duel']){
+  for(const id of ['gate','dungeon']){
     await page.evaluate(()=>courtyard.paused=false);
     const href=await page.evaluate(id=>new Promise(done=>{courtyard.navigate=done;courtyard.actions[id]();}),id);
     exits[id]=new URL(href).pathname+new URL(href).search;
   }
   assert.match(exits.gate,/\/fight\/hub\/\?at=Hearthmere&fighter=bell-warden$/);
   assert.match(exits.dungeon,/\/fight\/dungeon\/\?region=Hearthmere\+Underways&tier=1&seed=\d+&from=courtyard$/);
-  assert.match(exits.duel,/\/fight\/\?from=courtyard&player=bell-warden$/);
+  await page.evaluate(()=>courtyard.paused=false);
+  const ring=await page.evaluate(async()=>{
+    courtyard.actions.duel();
+    const list=document.getElementById('ring-list'),search=document.getElementById('ring-search');
+    const rows=list.querySelectorAll('[role=option]').length;
+    const open=document.getElementById('ring').open,first=courtyard.foe;
+    search.value='alma tern';search.dispatchEvent(new Event('input'));
+    const found=[...list.querySelectorAll('[role=option]:not([hidden])')].map(r=>r.dataset.body);
+    courtyard.pickFoe('alma_tern');
+    const name=document.getElementById('ring-name').textContent;
+    const href=await new Promise(done=>{courtyard.navigate=done;document.getElementById('ring-fight').click();});
+    return {rows,open,first,found,name,href,closed:!document.getElementById('ring').open};
+  });
+  const {opponents}=await import('../../site/fight/encounter.mjs');
+  assert.equal(ring.open,true,'the duel ring panel did not open');
+  assert.equal(ring.rows,Object.keys(opponents).length,'the ring lists every opponent');
+  assert(ring.first,'the ring starts with an opponent chosen');
+  assert.deepEqual(ring.found,['alma_tern']);
+  assert.equal(ring.name,'Alma Tern');
+  assert.equal(ring.closed,true);
+  exits.duel=new URL(ring.href).pathname+new URL(ring.href).search;
+  assert.match(exits.duel,/\/fight\/\?from=courtyard&player=bell-warden&opponent=alma_tern$/);
   // A phone: the thumb stick walks, and the Use button shows only at a station.
   await open('',phone);await draw();
   const cdp=await page.target().createCDPSession();
@@ -127,12 +148,12 @@ if(mode==='test'){
   await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
   assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
   assert.deepEqual(errors.filter(e=>!(missingManifest&&/404/.test(e))),[]);
-  console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, gate, stair and ring lead out, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
+  console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, gate and stair lead out, the ring chose from ${ring.rows} opponents and led to the duel, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
 }else{
   await mkdir(out,{recursive:true});
-  for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash']]){
+  for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash'],['phone-ring',phone,'duel-open']]){
     await open('',viewport);
-    if(at)await page.evaluate(id=>courtyard.goto(id),at);
+    if(at)await page.evaluate(id=>{courtyard.goto(id.replace('-open',''));if(id.endsWith('-open'))courtyard.actions.duel();},at);
     await draw(4);
     for(let i=0;i<30;i++)await page.evaluate(t=>courtyard.frame(t),4+i/60);
     await page.screenshot({path:join(out,name+'.png')});
