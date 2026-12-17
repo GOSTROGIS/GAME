@@ -1,0 +1,58 @@
+// The follower brain. It turns a follower's view of a party fight into the
+// same input record a player's keys or pad make, so followers fight under
+// exactly the rules the player does. Out of a fight it walks a follower to
+// its place behind the leader. It is deterministic: no clock and no random,
+// so a replay and a server get the same moves.
+import { distance } from '../encounter.mjs';
+import { living, partyTarget } from './party.mjs';
+
+const still=Object.freeze({x:0,z:0,guard:false,attack:false,dodge:false,melee:false,ranged:false,magic:false});
+
+// Where each slot stands behind the leader, in the leader's own frame:
+// back is behind, side is to the right.
+export const places=Object.freeze([{back:1.5,side:-1.1},{back:1.5,side:1.1},{back:2.7,side:0}]);
+
+// The spot a follower in slot walks to, behind a leader at (x, z) facing angle.
+export function placeBehind(leader,slot){
+  const {back,side}=places[slot%places.length];
+  const fx=Math.sin(leader.angle),fz=Math.cos(leader.angle);
+  return {x:leader.x-fx*back+fz*side,z:leader.z-fz*back-fx*side};
+}
+
+// A walking direction toward a place, or none once close enough. Far behind,
+// the follower hurries; the caller scales speed with run.
+export function followStep(from,to,near=.35){
+  const dx=to.x-from.x,dz=to.z-from.z,d=Math.hypot(dx,dz);
+  if(d<=near)return {x:0,z:0,run:false,gap:d};
+  return {x:dx/d,z:dz/d,run:d>3,gap:d};
+}
+
+// One tick of a follower in a party fight. It closes on its target, strikes
+// in reach, steps aside from a foe already swinging at it, and now and then
+// uses its ranged and magic arts the way a player would.
+export function followerInput(world,a){
+  if(a.downed||world.phase!=='playing')return still;
+  const target=partyTarget(world,a,{});
+  if(!target)return still;
+  const d=distance(a,target);
+  const reach=Math.max(.9,(a.stats.engage??a.stats.reach??1.6)*.9);
+  const dx=(target.x-a.x)/Math.max(.001,d),dz=(target.z-a.z)/Math.max(.001,d);
+  const swinging=living(world,'foes').some(e=>e.clip==='Attack'&&e.targetId===a.id&&distance(e,a)<(e.stats.reach??2)+.6&&e.age<.25);
+  // A counter that only moves when the follower acts, so the arts it uses
+  // follow from the fight itself.
+  a.brain=(a.brain??0)+1;
+  if(swinging&&a.stamina>=40&&!a.evadeCooldown)return {...still,x:-dz,z:dx,dodge:true};
+  const magic=a.skills?.magic&&a.focus>=60&&a.brain%9===0;
+  const ranged=a.skills?.ranged&&d>reach*1.6&&a.stamina>=50&&a.brain%5===0;
+  if(magic)return {...still,magic:true};
+  if(ranged)return {...still,ranged:true};
+  if(d>reach)return {...still,x:dx,z:dz};
+  return {...still,attack:a.stamina>=30,melee:a.skills?.melee&&a.brain%7===0&&a.stamina>=50};
+}
+
+// Inputs for every follower in a party world, keyed by actor id.
+export function followerInputs(world,ids){
+  const out={};
+  for(const a of world.actors)if(ids.includes(a.id))out[a.id]=followerInput(world,a);
+  return out;
+}

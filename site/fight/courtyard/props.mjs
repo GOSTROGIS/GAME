@@ -89,3 +89,23 @@ export function stairDown(){
   const ember=new T.PointLight(0x6a8aa0,1.6,5,1.6);ember.position.set(0,-.4,0);g.add(ember);
   return shadowed(g);
 }
+
+// The muster board: a timber frame with three hanging plaques, one for each
+// follower slot, and a lantern on the post.
+export function musterBoard(){
+  const g=new T.Group();
+  for(const x of [-.95,.95]){
+    const post=new T.Mesh(new T.CylinderGeometry(.07,.09,2.1,10),darkWood);post.position.set(x,1.05,0);g.add(post);
+    const foot=new T.Mesh(new T.CylinderGeometry(.18,.22,.12,12),stone);foot.position.set(x,.06,0);g.add(foot);
+  }
+  const beam=new T.Mesh(new T.CapsuleGeometry(.06,1.9,4,10),darkWood);beam.rotation.z=Math.PI/2;beam.position.y=2;g.add(beam);
+  const board=new T.Mesh(new RoundedBoxGeometry(1.75,.9,.08,3,.03),wood);board.position.set(0,1.35,0);g.add(board);
+  for(const x of [-.55,0,.55]){
+    const plaque=new T.Mesh(new RoundedBoxGeometry(.42,.55,.03,2,.01),vellum);plaque.position.set(x,1.35,.06);plaque.rotation.z=(x*.07);g.add(plaque);
+    const nail=new T.Mesh(new T.SphereGeometry(.03,8,6),brass);nail.position.set(x,1.6,.09);g.add(nail);
+  }
+  const lamp=new T.Mesh(new T.SphereGeometry(.07,12,8),glow(0xffb05a,3));lamp.position.set(.95,2.15,.12);g.add(lamp);
+  const light=new T.PointLight(0xffa050,2,4.5,1.8);light.position.set(.95,2.2,.4);g.add(light);
+  g.userData.flicker=t=>{light.intensity=1.8+.35*Math.sin(t*11)*Math.sin(t*3.9);};
+  return shadowed(g);
+}

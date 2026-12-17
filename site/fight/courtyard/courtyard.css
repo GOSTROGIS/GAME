@@ -62,3 +62,41 @@
 #duel-hud .foe .bar div{margin-left:auto;background:var(--meter-enemy)}
 /* In a duel the way to the title steps aside: Escape or the pad menu yields first. */
 body.dueling #menu{display:none}
+
+/* The muster board: three slots across the top, the recruits below. It
+   shares the ring panel's look. */
+#muster{display:none;flex-direction:column;width:min(var(--modal-max-w),92vw);height:88vh;padding:var(--read-pad);color:var(--text-body);
+  background:var(--modal-bg);border:thin solid var(--border-hairline);box-shadow:var(--shadow-modal)}
+#muster[open]{display:flex;overflow:auto}
+#muster::backdrop{background:var(--ghost-bg)}
+#muster .kicker{margin:0;font:var(--read-label);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label)}
+#muster h2{margin:var(--read-gap) 0 var(--read-pad);font:var(--read-heading);color:var(--text-display)}
+#muster h3{margin:var(--read-gap) 0 0;font:var(--read-title);color:var(--text-display)}
+#muster [hidden]{display:none!important}
+.muster-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--read-gap)}
+.muster-slot{display:flex;flex-direction:column;padding:var(--read-gap);background:var(--option-bg);border:thin solid var(--border-interior)}
+.muster-slot[aria-selected=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected);border-color:var(--border-accent)}
+.muster-slot .portrait{height:min(calc(var(--hud-col-target) * var(--ui-scale) * .6),20vh);background:var(--portrait-stage);border:thin solid var(--border-interior);margin-top:var(--read-gap)}
+.muster-slot .portrait img{display:block;width:100%;height:100%;object-fit:contain;filter:var(--grade-portrait-inset)}
+.muster-slot .meta{margin:var(--space-1) 0 0;font:var(--read-meta);color:var(--text-muted)}
+.muster-slot .actions{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2);margin-top:var(--read-gap)}
+.muster-empty{margin:var(--read-pad) 0;font:var(--read-caption);color:var(--text-muted)}
+.muster-roster{display:flex;flex-direction:column;flex:1 0 auto;min-height:max(30vh,calc(var(--read-control-h) * 5));margin-top:var(--read-pad)}
+#muster .field{display:flex;flex-direction:column;gap:var(--read-gap);font:var(--read-label);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--text-label)}
+#muster input{min-height:var(--read-control-h);padding:0 var(--read-pad);font:var(--read-body);color:var(--text-body);background:var(--surface-inset);border:thin solid var(--border-hairline)}
+#muster-list{flex:1;min-height:0;margin-top:var(--read-gap);overflow:auto;border:thin solid var(--border-interior)}
+#muster-list h4{position:sticky;top:0;margin:0;padding:var(--read-gap);font:var(--read-label);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label);background:var(--surface-shell)}
+#muster [role=option]{display:flex;justify-content:space-between;gap:var(--read-gap);padding:var(--read-gap) var(--read-pad);cursor:pointer;font:var(--read-body);border-bottom:thin solid var(--border-interior)}
+#muster [role=option] span:last-child{font:var(--read-meta);color:var(--text-muted)}
+#muster [role=option]:hover{background:var(--option-bg-hover)}
+#muster [role=option][aria-selected=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected)}
+#muster button{min-height:var(--read-control-h);padding:var(--space-2) var(--read-gap);text-align:left;cursor:pointer;
+  font:var(--read-button);letter-spacing:var(--track-card);color:var(--text-body);background:var(--option-bg);border:thin solid var(--border-hairline)}
+#muster .muster-done{align-self:flex-start;margin-top:var(--read-gap);color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge);box-shadow:var(--shadow-button)}
+#muster button:focus-visible,#muster input:focus-visible,#muster [role=option]:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
+@media (pointer:coarse),(max-width:760px){
+  #muster{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:var(--safe-y) var(--safe-x);overflow:auto}
+  .muster-slots{grid-template-columns:1fr}
+  .muster-slot .portrait{display:none}
+  .muster-roster{min-height:40vh}
+}

@@ -48,6 +48,17 @@
       </div>
     </div>
   </dialog>
+  <dialog id="muster" aria-labelledby="muster-title">
+    <p class="kicker">The muster board</p>
+    <h2 id="muster-title">Who follows you</h2>
+    <div class="muster-slots"></div>
+    <p class="muster-empty">No one has joined you yet. A fighter you beat in a dungeon has a one in a hundred chance to join you.</p>
+    <div class="muster-roster">
+      <label class="field">Your followers<input id="muster-search" type="search" autocomplete="off" placeholder="Name, people or region"></label>
+      <div id="muster-list" role="listbox" aria-label="Followers"></div>
+    </div>
+    <button class="muster-done" type="button">Back to the yard</button>
+  </dialog>
   <!-- The yard's Gear and Stats · Growth panels hang their openers here. The stations open them. -->
   <div id="wardrobe" hidden></div><button id="growth" type="button" hidden>Stats · Growth</button>
   <script type="module" src="courtyard.js"></script>

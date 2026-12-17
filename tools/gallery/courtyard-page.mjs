@@ -86,7 +86,7 @@ if(mode==='test'){
   const start=await page.evaluate(()=>({prompt:courtyard.prompt,wearer:courtyard.wearer,title:document.getElementById('title').textContent}));
   assert.deepEqual(start,{prompt:null,wearer:'bell-warden',title:'The Sill Yard'});
   // Every station names itself when the character stands at it.
-  for(const id of ['stash','rest','dungeon','gear','growth','duel','gate']){
+  for(const id of ['stash','rest','dungeon','gear','growth','duel','gate','muster']){
     await page.evaluate(id=>courtyard.goto(id),id);await draw(5);
     const got=await page.evaluate(()=>({prompt:courtyard.prompt,at:courtyard.stationAt(courtyard.explorer.x,courtyard.explorer.z)?.id}));
     assert.equal(got.at,id,'standing at '+id);
@@ -202,6 +202,51 @@ if(mode==='test'){
   assert.equal(yielded.over,true,'Escape yields the duel');
   assert.match(yielded.stillHere,/\/fight\/courtyard\/$/);
   exits.duel='courtyard';
+  // Followers: the muster board fills the three slots from the recruits, a
+  // slot's pack and stash stay with the slot, the followers walk behind the
+  // character and fight beside it in the ring.
+  const mustered=await page.evaluate(async()=>{
+    const s=courtyard.save;
+    s.followers={recruited:['alma_tern','joss_ell','kell_oren','perrin_lark'],slots:[{who:null,pack:[{id:'tincture',n:2}],stash:[{id:'salts',n:4}]},{who:null,pack:[],stash:[]},{who:null,pack:[],stash:[]}]};
+    courtyard.store.write(s);
+    courtyard.goto('muster');courtyard.actions.muster();
+    const d=document.getElementById('muster');
+    const pick=id=>d.querySelector(`#muster-list [data-body=${id}]`).click();
+    pick('alma_tern');
+    d.querySelector('.muster-slot[data-slot="1"] [data-act=pick]').click();pick('joss_ell');
+    d.querySelector('.muster-slot[data-slot="0"] [data-act=pick]').click();pick('kell_oren');
+    const slots=s.followers.slots.map(x=>x.who),kept=s.followers.slots[0].pack;
+    const cards=[...d.querySelectorAll('.muster-slot h3')].map(h=>h.textContent);
+    d.querySelector('.muster-slot[data-slot="0"] [data-act=items]').click();
+    const items=document.getElementById('provisions');
+    const panel={open:items.open,title:items.querySelector('h2').textContent,sides:[...items.querySelectorAll('.sides h3 span')].map(x=>x.textContent)};
+    items.querySelector('.done').click();
+    d.querySelector('.muster-done').click();
+    for(let i=0;i<200&&courtyard.escort.walkers.some(w=>!w.view);i++)await new Promise(r=>setTimeout(r,100));
+    courtyard.explorer.x=0;courtyard.explorer.z=0;
+    for(let i=0;i<120;i++)courtyard.frame(20+i/60);
+    const near=courtyard.escort.walkers.map(w=>Math.hypot(w.x-courtyard.explorer.x,w.z-courtyard.explorer.z));
+    return {slots,kept,cards,panel,walkers:courtyard.escort.walkers.map(w=>w.id),near,open:d.open};
+  });
+  assert.deepEqual(mustered.slots,['kell_oren','joss_ell',null],'Kell Oren took slot 1 from Alma Tern');
+  assert.deepEqual(mustered.kept,[{id:'tincture',n:2}],'slot 1 keeps its pack whoever holds it');
+  assert.deepEqual(mustered.cards,['Kell Oren','Joss Ell','Empty']);
+  assert.deepEqual(mustered.panel,{open:true,title:'Slot 1 · Kell Oren',sides:['Slot 1 pack','Slot 1 stash']});
+  assert.deepEqual(mustered.walkers,['kell_oren','joss_ell']);
+  assert(mustered.near.every(d=>d<3.5),'followers walk behind the character: '+mustered.near.map(d=>d.toFixed(2)));
+  const together=await page.evaluate(async()=>{
+    courtyard.startDuel('alma_tern');
+    for(let i=0;i<600&&courtyard.duel?.phase!=='playing';i++)await new Promise(r=>setTimeout(r,50));
+    const party=courtyard.duel.actors.filter(a=>a.side==='party').map(a=>a.id+':'+a.fighterId+':'+a.control);
+    const theirs=courtyard.duel.actors.find(a=>a.side==='foes'),before=theirs.hp;
+    for(let i=0;i<60*20&&courtyard.duel;i++)courtyard.frame(60+i/60);
+    const after=courtyard.duel?theirs.hp:0;
+    if(courtyard.duel){courtyard.duel.phase='yielded';courtyard.endDuel();}
+    return {party,before,after};
+  });
+  assert.deepEqual(together.party,['warden:bell-warden:player','f0:kell_oren:ai','f1:joss_ell:ai']);
+  assert(together.after<together.before,'the followers fought in the ring with the character standing idle');
+  await page.evaluate(()=>{courtyard.save.followers={recruited:[],slots:[0,1,2].map(()=>({who:null,pack:[],stash:[]}))};courtyard.store.write(courtyard.save);courtyard.muster();});
   // A save plays the body it was made with, even when its stored player was
   // changed elsewhere, as the old duel page used to do.
   const made=await page.evaluate(async()=>{
@@ -237,7 +282,7 @@ if(mode==='test'){
   await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
   assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
   assert.deepEqual(expected404(errors),[]);
-  console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, a save played its own body, a journal challenge opened a duel, Play as opened New character with that body, gate and stair lead out, the ring chose from ${ring.rows} opponents and held a duel in the courtyard that was won and yielded, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
+  console.log(`Courtyard: eight stations named, followers mustered, walked and fought in the ring, a slot's pack and stash stayed with the slot, stash, gear and growth panels opened and closed, rest saved, a save played its own body, a journal challenge opened a duel, Play as opened New character with that body, gate and stair lead out, the ring chose from ${ring.rows} opponents and held a duel in the courtyard that was won and yielded, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
 }else{
   await mkdir(out,{recursive:true});
   for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash'],['phone-ring',phone,'duel-open'],['phone-duel',phone,'duel-fight'],['desktop-duel',{width:1280,height:800,deviceScaleFactor:1},'duel-fight']]){

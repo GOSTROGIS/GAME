@@ -8,6 +8,9 @@ import { createGovernor } from '../world/quality.mjs';
 import { presetFor } from '../world/presets.mjs';
 import { combatView } from '../combat-view.mjs';
 import { createRigs } from '../world/rigs.mjs';
+import { createEscort } from '../world/escort.mjs';
+import { activeFollowers } from '../followers.mjs';
+import { createMuster } from './muster.mjs';
 import { fighters, opponents } from '../encounter.mjs';
 import { buildRoster, paintPortrait, groupName } from '../roster.mjs';
 import { room as roomSizes, createParty, stepParty } from '../sim/party.mjs';
@@ -18,7 +21,7 @@ import { courtyard, stationAt } from '../sim/courtyard.mjs';
 import { createStore, move as moveSlot, stashOf, beltOf, grantKit } from '../save.mjs';
 import { arch, brazier } from '../dungeon/props.mjs';
 import { openProvisions } from '../dungeon/provisions.mjs';
-import { chest, duelRing, armourStand, lectern, stairDown } from './props.mjs';
+import { chest, duelRing, armourStand, lectern, stairDown, musterBoard } from './props.mjs';
 import { createWardrobe } from '../gear-ui.mjs';
 import { createGrowth } from '../growth.mjs';
 import { battleStats } from '../stats.mjs';
@@ -75,6 +78,7 @@ place(stairDown(),'dungeon');
 place(armourStand(),'gear',Math.PI/2);
 place(lectern(),'growth',-Math.PI/2);
 place(duelRing(),'duel');
+place(musterBoard(),'muster',-Math.PI/2);
 dressing.add(arch(gatePoint,null,true));
 
 // The walker. The same speed and clamp as a dungeon room.
@@ -87,6 +91,19 @@ const store=createStore(storage);
 const save=store.load();
 if(grantKit(save,wearer))store.write(save);
 
+// The followers in the save's three slots walk behind the character and
+// fight beside it in the ring. The muster board changes who they are.
+let escort=null;
+function muster(){
+  escort?.release();
+  escort=createEscort({rigs,actorsRoot,list:activeFollowers(save)});
+  const mine=escort;
+  mine.load().then(()=>{if(escort===mine)mine.place(explorer,half);});
+}
+muster();
+const followerGrowth=id=>readGrowth(storage,id);
+const followerGear=id=>protection(readOutfit(id,'player',ownedSet(save)),id);
+
 // The Gear and Stats · Growth panels are the yard's own, opened here for the
 // character in the courtyard. The gear is fitted onto the walking model, so
 // what is equipped shows at once. Panels pause walking while open.
@@ -94,8 +111,12 @@ const growth=createGrowth({onChange:restat});
 growth.select(wearer);
 const wardrobe=createWardrobe({onChange:restat,getGrowth:()=>growth.growth,getCustom:()=>growth.custom,
   getOwned:()=>{try{return ownedSet(store.load());}catch{return null;}}});
+// Whose growth the lectern shows: the character, or a follower picked on the
+// muster board. Each keeps its own level and ranks.
+let growthActor=wearer;
 function restat(){
-  const stats={...battleStats(wearer,{growth:growth.growth,gear:wardrobe.bonuses(wearer,'player')??{},controlled:true,custom:growth.custom}),name:fighters[wearer].name};
+  const id=growthActor;
+  const stats={...battleStats(id,{growth:growth.growth,gear:wardrobe.bonuses(id,'player')??{},controlled:true,custom:growth.custom}),name:fighters[id].name};
   growth.update(stats,null);
 }
 async function dressUp(v){
@@ -104,7 +125,13 @@ async function dressUp(v){
   restat();
 }
 const gearOpener=()=>document.querySelector('#wardrobe button');
-for(const id of ['yard-gear','yard-growth'])document.getElementById(id)?.addEventListener('close',()=>{paused=false;});
+for(const id of ['yard-gear','yard-growth'])document.getElementById(id)?.addEventListener('close',()=>{
+  paused=false;
+  if(id==='yard-growth'&&growthActor!==wearer){growthActor=wearer;growth.select(wearer);restat();}
+});
+const board=createMuster({dialog:$('muster'),save,store,storage,wearer,toast,onChange:muster,
+  onGrowth(id){growthActor=id;growth.select(id);restat();paused=true;document.getElementById('growth').click();}});
+$('muster').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
 
 function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
@@ -131,6 +158,7 @@ const actions={
     paused=true;opener.click();
   },
   growth(){restat();paused=true;document.getElementById('growth').click();},
+  muster(){paused=true;board.open();},
 };
 // The duel ring's opponent panel: the same roster list as the title screen.
 let ringMark=null,foe=null;
@@ -178,12 +206,14 @@ let duel=null,foeView=null;
 async function startDuel(key,tier=1){
   const ring=courtyard.stations.find(x=>x.id==='duel');
   const gear=protection(readOutfit(wearer,'player',ownedSet(store.load())),wearer);
-  duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)}],
+  duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
     foes:[{id:'foe0',fighterId:key,tier}],size:courtyard.size});
-  const [mine,theirs]=duel.actors;
+  const mine=duel.actors[0],theirs=duel.actors.find(a=>a.side==='foes');
   // Side by side across the ring, facing each other, so the camera sees both.
+  // Followers stand behind the character.
   Object.assign(mine,{x:ring.x-1.8,z:ring.z,angle:Math.PI/2});
   Object.assign(theirs,{x:ring.x+1.8,z:ring.z,angle:-Math.PI/2});
+  escort.place(mine,half);escort.enter(duel);
   duel.foeId=key;
   paused=false;keys.clear();
   $('duel-me').textContent=fighters[wearer].name;$('duel-foe').textContent=opponents[key].name;
@@ -203,9 +233,12 @@ function challenge(){
   api.goto('duel');foe=key;startDuel(key,tier);
 }
 function endDuel(){
-  const [mine,theirs]=duel.actors;
+  const mine=duel.actors[0],theirs=duel.actors.find(a=>a.side==='foes');
+  escort.leave(duel);
   if(duel.phase==='won'){
     const r=awardVictory(storage,wearer,duel.foeId,{enemy:theirs.stats,usage:duel.usage,region:courtyard.region});
+    // Each follower in the ring grows on its own, on the same rules.
+    for(const w of escort.walkers)awardVictory(storage,w.id,duel.foeId,{enemy:theirs.stats,usage:duel.usage,region:courtyard.region});
     growth.select(wearer);
     toast(opponents[duel.foeId].name+' yields.'+(r.gain?' +'+r.gain+' marks.':'')+(r.summary?' '+r.summary:''));
   }else toast(duel.phase==='lost'?'You yield the ring. Nothing is lost.':'You step out of the ring.');
@@ -295,11 +328,12 @@ function frame(t,dt){
     debt-=simStep;
     if(duel){
       if(duel.phase!=='playing')continue;
-      stepParty(duel,{warden:input},simStep);
+      stepParty(duel,{warden:input,...escort.inputs(duel)},simStep);
       if(duel.phase!=='playing'){endDuel();debt=0;break;}
-    }else walk(input,simStep);
+    }else{walk(input,simStep);escort.step(explorer,simStep,half);}
   }
-  const [mine,theirs]=duel?duel.actors:[explorer];
+  const mine=duel?duel.actors[0]:explorer,theirs=duel?.actors.find(a=>a.side==='foes');
+  escort.pose(duel,dt);
   if(me)rigs.pose(me,mine,dt);
   if(foeView&&theirs)rigs.pose(foeView,theirs,dt);
   drawCombat(duel?{player:mine,enemy:theirs,phase:duel.phase,projectiles:duel.projectiles,sigils:duel.sigils}:{player:explorer,enemy:explorer,phase:'ready',projectiles:[],sigils:[]});
@@ -331,7 +365,7 @@ if(!shot){
 shell.onSuspend(()=>storage.flush());
 
 const api=window.courtyard={
-  ready:false,explorer,wearer,slotId,stationAt,actions,pickFoe,get foe(){return foe;},get duel(){return duel;},startDuel,endDuel,saves:storage,
+  ready:false,explorer,wearer,slotId,save,store,board,get escort(){return escort;},muster,stationAt,actions,pickFoe,get foe(){return foe;},get duel(){return duel;},startDuel,endDuel,saves:storage,
   // Leaving the courtyard. Tests swap this to read where a station leads.
   navigate(href){location.href=href;},
   // Tests and screenshots: walk to a station, then draw a frame.

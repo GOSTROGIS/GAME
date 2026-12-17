@@ -27,14 +27,20 @@ export function beltText(belt){
   return held.length?held.map(t=>gradeNames[belt[t.kind]-1]+' '+t.name).join(' · '):'Empty';
 }
 
-export function openProvisions(dialog,{save,stash:stashSlots,belt,title,note,found=[],doneLabel,onMove,onDone}){
+// labels names the two sides, packLimit sizes the left one, and extra adds
+// a second button, for panels that are not the player's own pack and stash.
+export function openProvisions(dialog,{save,stash:stashSlots,belt,title,note,found=[],doneLabel,onMove,onDone,labels=['Pack','Stash'],packLimit=packSize,extra=null}){
   function draw(){
     dialog.innerHTML=`<div class="kicker">THE SILL YARD</div><h2></h2><p class="note"></p>
       <section class="found" hidden><h3>Found on this floor</h3><ul></ul></section>
-      <div class="sides"><section><h3>Pack <small>${save.pack.length} / ${packSize}</small></h3></section>
-      <section><h3>Stash <small>${stashSlots.length} / ${stashSize}</small></h3></section></div>
-      <p class="belt"></p><p class="hint">Click an item to move it between pack and stash.</p>
-      <button type="button" class="done"></button>`;
+      <div class="sides"><section><h3><span></span> <small>${save.pack.length} / ${packLimit}</small></h3></section>
+      <section><h3><span></span> <small>${stashSlots.length} / ${stashSize}</small></h3></section></div>
+      <p class="belt"></p><p class="hint"></p>
+      <button type="button" class="extra" hidden></button><button type="button" class="done"></button>`;
+    const [left,right]=dialog.querySelectorAll('.sides h3 span');
+    left.textContent=labels[0];right.textContent=labels[1];
+    dialog.querySelector('.hint').textContent='Click an item to move it between '+labels[0].toLowerCase()+' and '+labels[1].toLowerCase()+'.';
+    if(extra){const b=dialog.querySelector('.extra');b.hidden=false;b.textContent=extra.label;b.onclick=extra.onClick;}
     dialog.querySelector('h2').textContent=title;
     dialog.querySelector('.note').textContent=note;
     if(found.length){
@@ -42,8 +48,10 @@ export function openProvisions(dialog,{save,stash:stashSlots,belt,title,note,fou
       dialog.querySelector('.found ul').append(...found.map(({id,n})=>{const li=document.createElement('li');li.textContent=item(id).name+(n>1?' × '+n:'');li.dataset.rarity=item(id).rarity;return li;}));
     }
     const [pack,stash]=dialog.querySelectorAll('.sides section');
-    pack.append(grid(save.pack,packSize,i=>{onMove('pack','stash',i);draw();}));
+    pack.append(grid(save.pack,packLimit,i=>{onMove('pack','stash',i);draw();}));
     stash.append(grid(stashSlots,stashSize,i=>{onMove('stash','pack',i);draw();}));
+    const belted=Object.keys(belt).length||labels[0]==='Pack';
+    dialog.querySelector('.belt').hidden=!belted;
     dialog.querySelector('.belt').textContent='Tool belt: '+beltText(belt)+(save.keyItems.length?' · Key slot: '+save.keyItems.map(id=>item(id).name).join(', '):'');
     const done=dialog.querySelector('.done');
     done.textContent=doneLabel;

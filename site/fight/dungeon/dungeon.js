@@ -10,6 +10,8 @@ import { presetFor } from '../world/presets.mjs';
 import { disposeTree } from '../world/dispose.mjs';
 import { createRigs } from '../world/rigs.mjs';
 import { combatView } from '../combat-view.mjs';
+import { createEscort } from '../world/escort.mjs';
+import { activeFollowers, recruit } from '../followers.mjs';
 import { fighters } from '../encounter.mjs';
 import { createParty, stepParty, room as roomSizes } from '../sim/party.mjs';
 import { generateFloor, neighbours } from '../sim/floor.mjs';
@@ -18,7 +20,7 @@ import { createRun, doors, move, clearRoom, rest, die, touchBloodstain, touchRea
 import { createRng } from '../sim/rng.mjs';
 import { item, gradeNames, toolKinds, consumables } from '../sim/items.mjs';
 import { dropsFor, clearSpoils } from '../sim/loot.mjs';
-import { packSize, stashSize, stow } from '../sim/pack.mjs';
+import { packSize, stashSize, stow, take } from '../sim/pack.mjs';
 import { createStore, bank, move as moveSlot, ownedSet, grantKit, progressFor, stashOf, stashStack, beltOf } from '../save.mjs';
 import { openNodes, openRoutes, clearNode, finishRoute } from '../sim/map.mjs';
 import { dungeons as storyRoutes } from '../expeditions.mjs';
@@ -128,6 +130,13 @@ const rigKit=createRigs({actorsRoot,onStandIn:()=>toast('A foe arrives in borrow
 const {rig,view,viewOrStandIn,release,pose}=rigKit;
 // Darts, sigils and the guard ward, so each art shows what it is.
 const drawCombat=combatView(world.scene);
+// The followers in the save's three slots come down too, and fight beside
+// the player. They load once and walk from room to room.
+const escort=createEscort({rigs:rigKit,actorsRoot,list:activeFollowers(save)});
+const followerGrowth=id=>readGrowth(storage,id);
+const followerGear=id=>protection(readOutfit(id,'player',ownedSet(save)),id);
+// A beaten fighter's one in a hundred chance to join. Tests swap the roll.
+let recruitRoll=()=>Math.random();
 
 function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
@@ -146,6 +155,15 @@ function hud(){
   $('keys').replaceChildren(...run.keys.map(k=>{const s=document.createElement('span');s.textContent=k;s.dataset.colour=k.split(' ')[0];return s;}));
   const me=fight?.actors.find(a=>a.side==='party');
   $('health').style.width=(me?Math.max(0,me.hp/me.stats.hp):run.vitals[0].hp)*100+'%';
+  // One thin bar per follower, under the player's.
+  const rows=escort.walkers.map(w=>{
+    const a=fight?.actors.find(x=>x.id===w.key),row=document.createElement('div');row.className='follower';
+    const name=document.createElement('span');name.textContent=w.name;
+    const bar=document.createElement('i');bar.style.width=(a?Math.max(0,a.hp/a.stats.hp):1)*100+'%';
+    if(a?.downed)row.classList.add('down');
+    row.append(name,bar);return row;
+  });
+  $('party').replaceChildren(...rows);
   const here=floor.rooms[run.room];
   $('room').textContent=loading?'The room stirs':run.phase==='complete'?'Floor cleared':here.kind==='boss'?'The guardian':here.rest&&!fight?(document.querySelector('.touch-ui.shown')?'Rest point · walk to the brazier and tap Rest':device.device==='gamepad'?'Rest point · press A at the brazier':'Rest point · press E at the brazier'):fight?'Hostiles':'Clear';
   drawMinimap($('map'),run,seen);
@@ -227,11 +245,14 @@ async function enterRoom(fromRoom){
     // and the fight waits for them.
     const warden=await viewOrStandIn(wearer,{arts:true});
     views.set('warden',warden);actorsRoot.add(warden.root);
+    await escort.load();
+    escort.place(explorer,half);
     if(awake){
       const gear=protection(readOutfit(wearer,'player',ownedSet(save)),wearer);
-      fight=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)}],
+      fight=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
         foes:here.foes.map((f,i)=>({id:'foe'+i,fighterId:f.fighterId,tier:f.tier})),size:here.size});
       const me=fight.actors[0];me.x=explorer.x;me.z=explorer.z;me.angle=explorer.angle;
+      escort.enter(fight);
       const foes=fight.actors.filter(a=>a.side==='foes');
       const built=await Promise.all(foes.map(a=>viewOrStandIn(a.fighterId)));
       foes.forEach((a,i)=>{views.set(a.id,built[i]);actorsRoot.add(built[i].root);});
@@ -260,6 +281,20 @@ addEventListener('keydown',e=>{
 // A key released while the window is in the background never sends keyup.
 addEventListener('blur',()=>keys.clear());
 // A consumable mends the Warden in a fight. Outside one there is nothing to mend.
+// A follower low on health drinks a tincture from its own slot's pack, at
+// most one every four seconds. What it drinks is gone from the slot.
+function followersDrink(){
+  for(const w of escort.walkers){
+    const a=fight.actors.find(x=>x.id===w.key),slot=save.followers?.slots[w.slot];
+    if(!a||a.downed||!slot||a.hp>a.stats.hp*.35||(a.drankAt??-9)>fight.clock-4)continue;
+    if(!take(slot.pack,'tincture'))continue;
+    a.hp=Math.min(a.stats.hp,a.hp+a.stats.hp*item('tincture').restore.hp);
+    a.drankAt=fight.clock;
+    store.write(save);
+    toast(w.name+' drinks a wound tincture.');
+  }
+  fight.clock=(fight.clock??0)+simStep;
+}
 function drink(id){
   const me=fight?.actors.find(a=>a.side==='party');
   const name=consumables.find(c=>c.id===id).name;
@@ -337,7 +372,13 @@ function finishFight(){
     for(const f of foes){
       const r=awardVictory(storage,wearer,f.fighterId,{enemy:f.stats,usage:won.usage,region:floor.region,dungeon:dungeonSlug,depth});
       marks+=r.gain;if(r.summary)summary=r.summary;
+      // Each follower grows on its own, on the same rules.
+      for(const w of escort.walkers)awardVictory(storage,w.id,f.fighterId,{enemy:f.stats,usage:won.usage,region:floor.region,dungeon:dungeonSlug,depth});
     }
+    escort.leave(won);
+    // Every beaten fighter has a one in a hundred chance to join for good.
+    const joined=foes.filter(f=>recruit(save,f.fighterId,{roll:recruitRoll(),playerId:wearer,known:id=>Object.hasOwn(fighters,id)})).map(f=>fighters[f.fighterId].name);
+    if(joined.length){store.write(save);setTimeout(()=>toast(joined.join(' and ')+(joined.length>1?' join':' joins')+' you. Choose who follows at the muster board in the Sill Yard.'),2700);}
     for(const f of foes)for(const id of dropsFor(rng.split('foe:'+f.id),{tier:floor.tier,foeId:f.fighterId,group:f.stats.group,wearer,belt:run.belt}))
       drop(id,f.x,f.z);
     const side=neighbours(floor,here.id).length===1&&floor.links.some(l=>l.obstacle&&(l.a===here.id||l.b===here.id));
@@ -439,9 +480,10 @@ function simulate(dt){
   while(simDebt>=simStep){
     simDebt-=simStep;
     if(fight){
-      stepParty(fight,{warden:input},simStep);
+      stepParty(fight,{warden:input,...escort.inputs(fight)},simStep);
+      followersDrink();
       if(fight.phase!=='playing'){finishFight();simDebt=0;break;}
-    }else explore(input,simStep);
+    }else{explore(input,simStep);escort.step(explorer,simStep,roomSizes[floor.rooms[run.room].size]);}
     // A door or a death started loading the next room: stop stepping this one.
     if(loading){simDebt=0;break;}
   }
@@ -456,6 +498,7 @@ function frame(t,dt){
     if(!a.downed)points.push(a);
   }
   if(!points.length)points.push(explorer);
+  escort.pose(fight,dt);
   if(fight){const mine=fight.actors[0],foe=fight.actors.find(a=>a.side==='foes'&&!a.downed)??fight.actors.find(a=>a.side==='foes');
     drawCombat({player:mine,enemy:foe,phase:fight.phase,projectiles:fight.projectiles,sigils:fight.sigils});}
   else drawCombat({player:explorer,enemy:explorer,phase:'ready',projectiles:[],sigils:[]});
@@ -488,7 +531,9 @@ if(!shot&&params.get('provision')!=='0')provisions(floor.story?floor.story.name:
 
 window.dungeon={recordMarch,saves:storage,
   ready:false,run,floor,seen,
-  get fight(){return fight;},
+  get fight(){return fight;},escort,
+  // Tests: the roll that decides whether a beaten fighter joins.
+  set recruitRoll(f){recruitRoll=f;},
   explorer,ground,save,store,drop,drink,persist,provisions,
   frame(t,{settle=1}={}){world.settle(settle);frame(t,1/60);return true;},
   // Step into a room as if through its door, for tests and screenshots.

@@ -4,6 +4,7 @@ import {saveKey,emptySave,parseSave,createStore,grandfather,move,bank,ownedSet,g
 import {packSize,stashSize} from '../../site/fight/sim/pack.mjs';
 import {fittings} from '../../site/fight/gear.mjs';
 import {gearItems,consumables} from '../../site/fight/sim/items.mjs';
+import {opponents} from '../../site/fight/encounter.mjs';
 
 // The Web Storage surface the store uses, kept in a Map.
 function memory(entries={}){
@@ -167,6 +168,11 @@ test('the largest possible save stays inside the save budget',()=>{
   for(const id of fittings.keys())save.belts[id]={pry:4,cutters:4,lantern:4,spade:4};
   save.kits=[...fittings.keys()];
   save.owned=[...new Set([...fittings.keys()].flatMap(id=>gearItems(id).map(i=>i.id)))].sort();
+  // Every opponent recruited, and each follower slot's pack and stash full
+  // of the longest item ids there are.
+  const longest=[...save.owned].sort((a,b)=>b.length-a.length).slice(0,stashSize);
+  save.followers={recruited:Object.keys(opponents),slots:Object.keys(opponents).slice(0,3).map(who=>({who,
+    pack:longest.slice(0,packSize).map(id=>({id,n:1})),stash:longest.map(id=>({id,n:stashStack}))}))};
   assert.equal(parseSave(JSON.stringify(save)).ok,true);
   const size=JSON.stringify(save).length;
   assert.ok(size<=saveBudget,'the largest save is '+size+' characters, over the budget of '+saveBudget);

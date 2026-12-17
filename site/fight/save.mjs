@@ -2,6 +2,7 @@ import {item} from './sim/items.mjs';
 import {packSize,stashSize,stow} from './sim/pack.mjs';
 import {skillKinds} from './sim/floor.mjs';
 import {fittings} from './gear.mjs';
+import {checkFollowers} from './followers.mjs';
 
 // The dungeon save: the stash, the pack carried into the next run, the tool
 // belt, the key slot and the gear the player owns. It goes through a storage
@@ -53,7 +54,7 @@ export function checkSave(save){
   if(save.version!==saveVersion)return 'unknown version '+String(save.version);
   // A field the save does not know is refused, so a write to a renamed field
   // fails loudly instead of being dropped on the next load.
-  const known=new Set(['version','stashes','belts','pack','keyItems','owned','kits','map','unclaimed','unclaimedBelt']);
+  const known=new Set(['version','stashes','belts','pack','keyItems','owned','kits','map','unclaimed','unclaimedBelt','followers']);
   const stray=Object.keys(save).find(k=>!known.has(k));
   if(stray)return 'the save has an unknown field: '+stray;
   if(!save.stashes||typeof save.stashes!=='object'||Array.isArray(save.stashes))return 'the stashes are not an object';
@@ -87,6 +88,8 @@ export function checkSave(save){
     for(const [id,p] of Object.entries(save.map))
       if(!fittings.has(id)||!p||!unique(p.cleared)||!unique(p.routes)||[...p.cleared,...p.routes].some(x=>typeof x!=='string'))return 'the map progress for '+id+' is malformed';
   }
+  // Saves from before followers existed have none, which means no recruits yet.
+  if(save.followers!==undefined){const bad=checkFollowers(save.followers);if(bad)return bad;}
   return null;
 }
 
@@ -213,7 +216,7 @@ export function bank(save,run,fighterId){
   save.belts[fighterId]={...run.belt};
   save.keyItems=[...run.keyItems];
   const owned=new Set(save.owned);
-  for(const {id} of [...save.pack,...Object.values(save.stashes??{}).flat()])if(['gear','armour'].includes(item(id).kind))owned.add(id);
+  for(const {id} of [...save.pack,...Object.values(save.stashes??{}).flat(),...(save.followers?.slots??[]).flatMap(s=>[...s.pack,...s.stash])])if(['gear','armour'].includes(item(id).kind))owned.add(id);
   save.owned=[...owned].sort();
   return save;
 }

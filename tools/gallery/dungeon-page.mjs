@@ -192,6 +192,43 @@ if(mode==='diag'){
   const shownArts=await page.evaluate(()=>['attack','melee','ranged','magic','dodge','guard'].filter(a=>!document.querySelector(`[data-touch=${a}]`).hidden));
   assert.deepEqual(shownArts,['attack','melee','ranged','magic','dodge','guard'],'phone fight buttons');
   console.log(`Phone: the thumb stick walked the Warden ${(-walked).toFixed(2)} units in one second, help hidden, and a fight shows strike, crush, dart, sigil, dodge and guard.`);
+  // Followers: the save's slots come down, walk behind out of a fight, fight
+  // beside the player on their own, grow on their own, and a beaten fighter
+  // joins on a lucky roll.
+  await page.emulate({viewport:{width:1280,height:800,deviceScaleFactor:1},userAgent:await browser.userAgent()});
+  await open('region=Dunmire&tier=1&seed=1&quality=low&provision=0');
+  await page.evaluate(()=>{const s=dungeon.save;s.followers={recruited:['alma_tern','joss_ell'],slots:[{who:'alma_tern',pack:[{id:'tincture',n:2}],stash:[]},{who:'joss_ell',pack:[],stash:[]},{who:null,pack:[],stash:[]}]};dungeon.store.write(s);return dungeon.saves.flush();});
+  await open('region=Dunmire&tier=1&seed=1&quality=low&provision=0');await draw();
+  const walkers=await page.evaluate(()=>dungeon.escort.walkers.map(w=>({id:w.id,loaded:Boolean(w.view)})));
+  assert.deepEqual(walkers,[{id:'alma_tern',loaded:true},{id:'joss_ell',loaded:true}]);
+  const trailed=await page.evaluate(()=>{dungeon.explorer.x=0;dungeon.explorer.z=0;for(let i=0;i<120;i++)dungeon.frame(60+i/60);
+    return dungeon.escort.walkers.map(w=>Math.hypot(w.x-dungeon.explorer.x,w.z-dungeon.explorer.z));});
+  assert(trailed.every(d=>d<3.5),'followers stand near the player out of a fight: '+trailed.map(d=>d.toFixed(2)));
+  assert.equal(await page.evaluate(()=>document.querySelectorAll('#party .follower').length),2,'each follower has a bar');
+  const followFight=await page.evaluate(()=>dungeon.floor.rooms.find(r=>r.foes?.length&&!dungeon.run.cleared.includes(r.id)&&r.kind==='room').id);
+  await page.evaluate(id=>dungeon.goto(id),followFight);
+  const fought=await page.evaluate(()=>{
+    const f=dungeon.fight;const party=f.actors.filter(a=>a.side==='party').map(a=>a.id+':'+a.control);
+    const foes=f.actors.filter(a=>a.side==='foes');const before=foes.reduce((n,a)=>n+a.hp,0);
+    for(const a of f.actors)if(a.side==='party'&&a.id==='warden'){a.hp=a.stats.hp*50;a.stats={...a.stats,hp:a.stats.hp*50};}
+    const alma=f.actors.find(a=>a.id==='f0');alma.hp=Math.round(alma.stats.hp*.2);const low=alma.hp;
+    dungeon.frame(69.9);
+    const drank={hp:alma.hp>low,left:dungeon.save.followers.slots[0].pack.find(x=>x.id==='tincture')?.n??0};
+    for(let i=0;i<60*40&&dungeon.fight;i++)dungeon.frame(70+i/60);
+    return {drank,party,before,after:dungeon.fight?dungeon.fight.actors.filter(a=>a.side==='foes').reduce((n,a)=>n+a.hp,0):0,over:!dungeon.fight};
+  });
+  assert.deepEqual(fought.party,['warden:player','f0:ai','f1:ai']);
+  assert.deepEqual(fought.drank,{hp:true,left:1},'a hurt follower drank a tincture from its slot pack');
+  assert(fought.after<fought.before,'the followers struck the foes with the player standing idle');
+  const grew=await page.evaluate(()=>JSON.parse(dungeon.saves.getItem('hollow-march:yard-growth:v1:alma_tern')??'null')?.earned??0);
+  if(fought.over)assert(grew>0,'a follower earns its own marks');
+  const recruitRoom=await page.evaluate(()=>dungeon.floor.rooms.find(r=>r.foes?.length&&!dungeon.run.cleared.includes(r.id)&&r.kind==='room')?.id);
+  if(recruitRoom!=null){
+    await page.evaluate(async id=>{dungeon.recruitRoll=()=>0;await dungeon.goto(id);dungeon.clear();},recruitRoom);
+    const recruited=await page.evaluate(()=>dungeon.save.followers.recruited);
+    assert(recruited.length>2,'a beaten fighter joined on a lucky roll: '+recruited.join(', '));
+  }
+  console.log('Followers: two came down, trailed the player, fought on their own'+(fought.over?', won the room and grew':'')+(recruitRoom!=null?', and a beaten fighter joined on a lucky roll.':'.'));
   console.log(`Dungeon page: start room, fight, clear, minimap and 20 room changes passed (geometries ${memBefore.geometries} to ${memAfter.geometries}, textures ${memBefore.textures} to ${memAfter.textures}).`);
 }else{
   await mkdir(out,{recursive:true});
