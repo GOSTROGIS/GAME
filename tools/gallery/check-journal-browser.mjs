@@ -17,7 +17,7 @@ try{
   const current=page.locator('article:visible');
   assert.equal(await current.locator('h1').textContent(),'Dunmire');
   assert.equal(await page.locator('#tally').textContent(),'1 / 22 visited');
-  assert.match(await page.locator('#back').getAttribute('href'),/dungeon=reed-tithe/);
+  assert.match(await page.locator('#back').getAttribute('href'),/^\.\.\/courtyard\/$/);
   await page.click('#unseen');
   assert.equal(await current.locator('h1').textContent(),'Gloamharbor');
   if(process.env.JOURNAL_PROOF)await page.screenshot({path:process.env.JOURNAL_PROOF,quality:94});
@@ -30,10 +30,10 @@ try{
     const img=current.locator('img');
     await img.scrollIntoViewIfNeeded();
     await img.evaluate(i=>i.decode());
-    const entry=new URL(await current.locator('.hunt').getAttribute('href'));
-    const foe=entry.searchParams.get('opponent');
-    assert.equal(entry.searchParams.get('player'),'alma_tern');
-    assert.equal(entry.searchParams.get('region'),id);
+    const entry=new URL(await current.locator('.hunt').evaluate(a=>a.href));
+    const foe=entry.searchParams.get('duel');
+    assert.match(entry.pathname,/\/fight\/courtyard\/$/);
+    assert(Number(entry.searchParams.get('tier'))>=1);
     assert(opponents[foe]&&hasBeastVariants(foe));
     targets.add(foe);
     const expected=new Set(registers.filter(h=>h.region===id).map(h=>
@@ -47,7 +47,8 @@ try{
     }
     assert.equal(expected.size,0,'Missing accounts in '+id+': '+[...expected].join(', '));
     for(const link of await current.locator('.paths a:not(.hunt)').all()){
-      routes.add(new URL(await link.getAttribute('href')).searchParams.get('dungeon'));
+      routes.add(await link.getAttribute('data-route'));
+      assert.match(await link.getAttribute('href'),/^\.\.\/hub\/\?at=/);
     }
   }
   assert.deepEqual([targets.size,leaders.size,routes.size],[22,registers.length,dungeons.length]);
@@ -62,11 +63,10 @@ try{
     await page.click('#rival');
     const rival=current.locator('.duel:focus');
     const key=await rival.getAttribute('data-foe');
-    const url=new URL(await rival.getAttribute('href'));
+    const url=new URL(await rival.evaluate(a=>a.href));
     assert(opponents[key]&&!seen.has(key));
-    assert.equal(url.searchParams.get('player'),'alma_tern');
-    assert.equal(url.searchParams.get('opponent'),key);
-    assert(!url.searchParams.has('dungeon'));
+    assert.match(url.pathname,/\/fight\/courtyard\/$/);
+    assert.equal(url.searchParams.get('duel'),key);
     seen.add(key);
   }
   await page.evaluate(foes=>localStorage.setItem('hollow-march:yard-growth:v1:alma_tern',

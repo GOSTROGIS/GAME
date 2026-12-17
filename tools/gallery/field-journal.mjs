@@ -46,7 +46,7 @@ export async function publishJournal({file,e,cast}){
       const leader=leaders.get(h.id);
       const {id:actor,name}=leader.member;
       const foe=Object.hasOwn(opponents,actor)?actor:actor.replaceAll('_','-');
-      const duel=opponents[foe]?`<a class="duel" data-foe="${e(foe)}" href="../?opponent=${e(foe)}" aria-label="Challenge ${e(name)}">Duel →</a>`:'';
+      const duel=opponents[foe]?`<a class="duel" data-foe="${e(foe)}" href="../courtyard/?duel=${e(foe)}" aria-label="Challenge ${e(name)} in the courtyard ring">Duel →</a>`:'';
       return `<div class="account"><a href="../../factions/${h.id}/register/#leadership"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="${e(h.mark)}"/></svg><span>${e(h.name)}<small>${e(leader.member.name)} · ${e(leader.office)}</small></span></a>${duel}</div>`;
     }).join('');
     options.push(`<option value="${e(id)}">${e(id)}</option>`);
@@ -56,8 +56,8 @@ export async function publishJournal({file,e,cast}){
       <div><small class="eyebrow">FIELD NOTE ${String(pages.length+1).padStart(2,'0')} / ${beastRegions.length-1}</small>
         <h1>${e(id)}</h1><p>${e(story)}</p>
         <small>Tier ${tier} · ${e(label.split(' · ')[1])}</small>
-        <div class="paths"><a class="hunt" href="../?opponent=${key}&amp;region=${encodeURIComponent(id)}&amp;tier=${tier}">Face ${e(animal.name)} →</a>
-        ${routes.map(d=>`<a href="../?dungeon=${d.id}">${e(d.name)} ↗</a>`).join('')}</div>
+        <div class="paths"><a class="hunt" href="../courtyard/?duel=${key}&amp;tier=${tier}">Face ${e(animal.name)} →</a>
+        ${routes.map(d=>`<a data-route="${d.id}" href="../hub/?at=${encodeURIComponent(id)}">${e(d.name)} ↗</a>`).join('')}</div>
         <h2>Local accounts</h2><div class="accounts">${links}</div>
       </div></article>`);
   }
@@ -66,7 +66,7 @@ export async function publishJournal({file,e,cast}){
   await file('fight/journal/index.html',`<!doctype html><html lang="en"><head><meta charset="utf-8">
     <title>Field journal · The Hollow March</title><meta name="viewport" content="width=device-width,initial-scale=1">
     <style>${await asset('journal.css')}</style></head><body><main>
-    <header><a id="back" href="../">← The Sill Yard</a><strong>Field journal</strong><span id="tally"></span></header>
+    <header><a id="back" href="../courtyard/">← The Sill Yard</a><strong>Field journal</strong><span id="tally"></span></header>
     <nav aria-label="Browse regions"><button id="prev" aria-label="Previous region">←</button>
       <select aria-label="Region" id="place">${options.join('')}</select><button id="next" aria-label="Next region">→</button>
       <button id="unseen">Next unvisited</button></nav>

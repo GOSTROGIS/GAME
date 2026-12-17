@@ -101,7 +101,7 @@ export function createShell({storage=null,root=globalThis.document?.documentElem
     },
     // Scene changes. On the web each scene is its own page, so this navigates.
     go(scene,params={}){
-      const pages={title:'fight/title/',courtyard:'fight/courtyard/',yard:'fight/',dungeon:'fight/dungeon/',map:'fight/hub/',journal:'fight/journal/'};
+      const pages={title:'fight/title/',courtyard:'fight/courtyard/',dungeon:'fight/dungeon/',map:'fight/hub/',journal:'fight/journal/'};
       if(!pages[scene])throw Error('Unknown scene '+scene);
       const base=new URL(pages[scene],siteRoot());
       for(const [k,v] of Object.entries(params))if(v!=null)base.searchParams.set(k,String(v));

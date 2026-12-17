@@ -165,3 +165,18 @@ test('a visit counts playtime and the last place even when nothing is saved',asy
   assert.deepEqual(record.entries,{'hollow-march:x':'1'});
   assert.deepEqual([record.meta.playtimeMs,record.meta.location,record.meta.updatedAt],[3000,'dungeon',90]);
 });
+
+test('the testing grounds keep their own slot out of the save list',async()=>{
+  const {openSlots,memorySlots,testingSlotId}=await import('../../site/fight/platform/slots.mjs');
+  const legacy=memoryBackend(new Map([[keys.player,'aden_gull'],['hollow-march:yard-growth:v1','{"earned":5}']]));
+  const slots=openSlots({db:memorySlots(),settings:memoryBackend()});
+  const mine=await slots.create({name:'Mine',body:'oathless_scion'});
+  await slots.choose(mine.id);
+  assert.equal(await slots.testing(legacy),testingSlotId);
+  const record=await slots.db.read(testingSlotId);
+  assert.equal(record.meta.body,'aden_gull');
+  assert.equal(record.entries['hollow-march:yard-growth:v1'],'{"earned":5}');
+  assert.deepEqual((await slots.list()).map(m=>m.id),[mine.id]);
+  assert.equal(await slots.last(),mine.id);
+  assert.equal(await slots.testing(legacy),testingSlotId,'the same slot is reused');
+});

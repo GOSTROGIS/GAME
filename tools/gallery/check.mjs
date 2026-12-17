@@ -81,8 +81,8 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   const fighterId=key==='origins/bell_warden'?'bell-warden':key==='cast/vesper_cant'?'vesper-cant':key.split('/')[1];
   if(Object.hasOwn(fighters,fighterId)){
     const id=encodeURIComponent(fighterId);
-    const play='href="'+base+'fight/?player='+id+'"';
-    const challenge='href="'+base+'fight/?opponent='+id+'"';
+    const play='href="'+base+'fight/title/?body='+id+'"';
+    const challenge='href="'+base+'fight/courtyard/?duel='+id+'"';
     if(!profileHtml.includes(play)||(fighterId!=='bell-warden'&&!profileHtml.includes(challenge)))
       throw Error('Missing playable profile link for '+key);
     playableProfiles.add(fighterId);
@@ -90,14 +90,14 @@ for (const match of modelPage.matchAll(/<article class="card model-card" data-mo
   if (key.startsWith('cast/') && wardCast.some(x=>key==='cast/'+x.id) && !saintIds.includes(key.slice(5))) {
     const id=key.slice(5);
     if(actionReviews[key]?.portrait!=='site/infirmary/'+id+'.webp' ||
-        !profileHtml.includes('fight/?opponent='+id) || !profileHtml.includes('models/?entry='+encodeURIComponent(key)))
+        !profileHtml.includes('fight/courtyard/?duel='+id) || !profileHtml.includes('models/?entry='+encodeURIComponent(key)))
       throw Error('Broken Infirmary model or Yard link for '+key);
   }
   if (key.startsWith('register/')) {
     const id = key.slice('register/'.length);
     const art = registerArt.get(id);
     if (!art || profilePath !== base+registerPath(art.house)+'#'+id ||
-        !profileHtml.includes('id="'+id+'"') || !profileHtml.includes('fight/?opponent='+id) ||
+        !profileHtml.includes('id="'+id+'"') || !profileHtml.includes('fight/courtyard/?duel='+id) ||
         !profileHtml.includes('models/?entry='+encodeURIComponent(key))) throw Error('Broken register links for '+key);
   }
   if (!profileHtml.includes(pair)) throw Error('Gallery and profile art differ for '+key);

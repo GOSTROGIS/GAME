@@ -18,12 +18,6 @@ import { gameStorage } from '../platform/storage.mjs';
     if(visited.has(option.value))option.textContent+=' ✓';
     else unvisited.push(i);
   }
-  for(const a of document.querySelectorAll('.paths a,.duel,#back')){
-    const url=new URL(a.href);
-    url.searchParams.set('player',id);
-    if(a.id==='back'&&params.has('dungeon'))url.searchParams.set('dungeon',params.get('dungeon'));
-    a.href=url;
-  }
   const wins=new Set(Array.isArray(record?.mastery?.foes)?record.mastery.foes:[]);
   const duels=Array.from(document.querySelectorAll('.duel'));
   const rivals=duels.filter(a=>!wins.has(a.dataset.foe));

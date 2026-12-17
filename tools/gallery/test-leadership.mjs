@@ -61,8 +61,8 @@ test('readers can reach all leaders and follow every reference back', async () =
     assert(index.includes(member.name + ' · ' + office));
     const fighter = member.id === 'vesper_cant' ? 'vesper-cant' : member.id;
     const chapter = html.split('id="leadership"')[1].split('</div>')[0];
-    const play = 'fight/?player=' + encodeURIComponent(fighter);
-    const challenge = 'fight/?opponent=' + encodeURIComponent(fighter);
+    const play = 'fight/title/?body=' + encodeURIComponent(fighter);
+    const challenge = 'fight/courtyard/?duel=' + encodeURIComponent(fighter);
     assert(chapter.includes('href="' + link(play) + '"'), id + ' player link');
     assert(chapter.includes('href="' + link(challenge) + '"'), id + ' challenge link');
     const duel = encounter(fighter, {playerId: fighter});

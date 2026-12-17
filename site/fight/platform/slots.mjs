@@ -145,6 +145,12 @@ export function routedBackend(settings, slot) {
   };
 }
 
+// Codex's testing grounds, the old duel page, keeps its own save. It never
+// shows in the save list, never counts as the last played and never touches
+// a player's character.
+export const testingSlotId = 'codex-testing';
+const visible = metas => metas.filter(m => !m.testing);
+
 function newId(now) {
   const random = globalThis.crypto?.randomUUID?.() ?? Math.random().toString(36).slice(2);
   return 'slot-' + now.toString(36) + '-' + random.slice(0, 8);
@@ -161,11 +167,11 @@ export function openSlots({ db = defaultSlotsDb(), settings = defaultSettings(),
       try { return (await globalThis.navigator?.storage?.estimate?.())?.quota ?? null; } catch { return null; }
     },
     async cap() { return slotCap({ platform, quota: await api.quota() }); },
-    async list() { return (await db.list()).sort((a, b) => b.updatedAt - a.updatedAt); },
+    async list() { return visible(await db.list()).sort((a, b) => b.updatedAt - a.updatedAt); },
     // A new slot for a character built from a roster body. Refused in plain
     // words when the platform has no room for another.
     async create({ name = null, body, entries = {} }) {
-      const existing = await db.list(), cap = await api.cap();
+      const existing = visible(await db.list()), cap = await api.cap();
       if (existing.length >= cap) {
         return { ok: false, reason: 'There is room for ' + cap + ' saves on this ' + (platform === 'web' ? 'browser' : 'system') + ', and all of them are in use. Delete a save to start a new character.' };
       }
@@ -187,10 +193,22 @@ export function openSlots({ db = defaultSlotsDb(), settings = defaultSettings(),
       return id && (await db.read(id)) ? id : null;
     },
     async choose(id) { await settings.writeMany(new Map([[lastSlotKey, id]])); },
+    // The testing grounds' own slot, made on first visit from any progress
+    // kept before slots existed, so a check can seed it the old way.
+    async testing(legacy) {
+      if (await db.read(testingSlotId)) return testingSlotId;
+      const entries = {};
+      if (legacy) for (const [k, v] of await legacy.readAll()) if (ours(k) && !settingsKeys.has(k)) entries[k] = v;
+      const t = now();
+      const meta = { id: testingSlotId, name: 'Codex testing grounds', body: entries[keys.player] ?? 'bell-warden', testing: true,
+        createdAt: t, updatedAt: t, playtimeMs: 0, location: 'testing', bytes: bytesOf(entries) };
+      await db.write({ id: testingSlotId, meta, entries });
+      return testingSlotId;
+    },
     // Before slots existed the game kept one set of keys in localStorage.
     // That progress becomes the first slot, and the old copy stays where it is.
     async adoptLegacy(legacy) {
-      if ((await db.list()).length) return null;
+      if ((await api.list()).length) return null;
       const entries = {};
       for (const [k, v] of await legacy.readAll()) if (ours(k) && !settingsKeys.has(k)) entries[k] = v;
       if (!Object.keys(entries).length) return null;

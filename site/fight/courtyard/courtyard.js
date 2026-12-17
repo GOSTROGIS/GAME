@@ -77,7 +77,7 @@ dressing.add(arch(gatePoint,null,true));
 const walkSpeed=3.4;
 const explorer={x:courtyard.start.x,z:courtyard.start.z,angle:Math.PI,clip:'Idle',version:0,stats:{yaw:fighters[wearer].yaw??0}};
 let me=null,paused=false;
-rigs.viewOrStandIn(wearer).then(async v=>{me=v;actorsRoot.add(v.root);await dressUp(v);api.ready=true;}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
+rigs.viewOrStandIn(wearer).then(async v=>{me=v;actorsRoot.add(v.root);await dressUp(v);api.ready=true;challenge();}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
 
 const store=createStore(storage);
 const save=store.load();
@@ -171,11 +171,11 @@ function fightFoe(){
 // A duel in the ring. It is the dungeon's fight: the same engine, the same
 // controls and the same rewards, with one opponent across the ring.
 let duel=null,foeView=null;
-async function startDuel(key){
+async function startDuel(key,tier=1){
   const ring=courtyard.stations.find(x=>x.id==='duel');
   const gear=protection(readOutfit(wearer,'player',ownedSet(store.load())),wearer);
   duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)}],
-    foes:[{id:'foe0',fighterId:key,tier:1}],size:courtyard.size});
+    foes:[{id:'foe0',fighterId:key,tier}],size:courtyard.size});
   const [mine,theirs]=duel.actors;
   // Side by side across the ring, facing each other, so the camera sees both.
   Object.assign(mine,{x:ring.x-1.8,z:ring.z,angle:Math.PI/2});
@@ -189,6 +189,14 @@ async function startDuel(key){
   if(!duel||duel.foeId!==key){rigs.release(view);return;}
   foeView=view;actorsRoot.add(view.root);
   duel.phase='playing';
+}
+// A challenge from the field journal: ?duel= names the opponent and ?tier=
+// its strength. The character walks to the ring and the duel begins.
+function challenge(){
+  const key=params.get('duel');
+  if(!key||!Object.hasOwn(opponents,key))return;
+  const tier=Math.max(1,Math.min(4,Number(params.get('tier'))||1));
+  api.goto('duel');foe=key;startDuel(key,tier);
 }
 function endDuel(){
   const [mine,theirs]=duel.actors;

@@ -3,16 +3,21 @@
 // shell. Importers wait for it: this module awaits at its top level.
 //
 // The slot is the one named by ?slot= in the address, else the last played,
-// else progress saved before slots existed, else a new Bell Warden.
+// else progress saved before slots existed, else a new Bell Warden. The
+// testing grounds always use their own slot.
 import { sharedStore, useStorage, localJournal, journalKey, keys } from './storage.mjs';
 import { fighters } from '../encounter.mjs';
 import { openSlots, slotBackend, routedBackend, visibleClock } from './slots.mjs';
 import { createShell } from './shell.mjs';
 
 export const slots=openSlots();
+// Codex's testing grounds, the old duel page, marks itself with a meta tag and
+// plays only its own save, never a player's.
+export const testing=Boolean(globalThis.document?.querySelector?.('meta[name="hollow-march-testing"]'));
 const asked=new URLSearchParams(globalThis.location?.search??'').get('slot');
-export const slotId=asked&&await slots.db.read(asked)?asked:await slots.current(slots.settings);
-if(asked===slotId)await slots.choose(slotId);
+export const slotId=testing?await slots.testing(slots.settings)
+  :asked&&await slots.db.read(asked)?asked:await slots.current(slots.settings);
+if(!testing&&asked===slotId)await slots.choose(slotId);
 const clock=visibleClock();
 const slot=slotBackend(slots.db,slotId,{played:()=>clock.take()});
 // Where the character was last: the page under fight/, or the yard itself.

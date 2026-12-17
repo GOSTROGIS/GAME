@@ -154,5 +154,9 @@ function frame(){
   if(pressed.has('back')&&screen!=='menu')show('menu');
   requestAnimationFrame(frame);
 }
-show('menu');
+// An archive page's Play as link names a body. It opens New character with
+// that body chosen, and nothing is saved until the player makes it.
+const asked=new URLSearchParams(location.search).get('body');
+if(asked&&Object.hasOwn(fighters,asked)){chosen=asked;show('new');}
+else show('menu');
 requestAnimationFrame(frame);

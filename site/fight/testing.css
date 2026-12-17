@@ -1,0 +1,3 @@
+/* The banner that marks the old duel page as Codex's testing grounds. */
+#testing-grounds{margin:0;padding:var(--space-3) var(--space-9);font:var(--type-body);color:var(--text-body);background:var(--surface-inset);border-bottom:thin solid var(--border-accent)}
+#testing-grounds a{color:var(--text-label)}

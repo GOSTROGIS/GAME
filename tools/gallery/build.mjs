@@ -97,13 +97,15 @@ for(const [id,fighter] of Object.entries(fighters)){
 function yardPath(key) {
   const id=yardIds.get(key);
   if(!id)return '';
-  return link('fight/?'+(id==='bell-warden'?'player':'opponent')+'='+encodeURIComponent(id));
+  // The Bell Warden is a body, never a ring opponent, so its yard link
+  // starts a new character instead of a duel.
+  return link(id==='bell-warden'?'fight/title/?body='+encodeURIComponent(id):'fight/courtyard/?duel='+encodeURIComponent(id));
 }
 function fightLink(key) {
   const id=yardIds.get(key);
   if(!id)return '';
   const name=e(fighters[id].name);
-  const play=e(link('fight/?player='+encodeURIComponent(id)));
+  const play=e(link('fight/title/?body='+encodeURIComponent(id)));
   const challenge=id==='bell-warden'?'':' · <a href="'+e(yardPath(key))+'">Challenge '+name+'</a>';
   return '<p><a href="'+play+'">Play as '+name+'</a>'+challenge+'</p>';
 }
