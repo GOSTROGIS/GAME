@@ -60,6 +60,23 @@
     </div>
     <button class="muster-done" type="button">Back to the yard</button>
   </dialog>
+  <dialog id="reliquary" aria-labelledby="reliquary-title">
+    <p class="kicker">The reliquary</p>
+    <h2 id="reliquary-title">Artifacts</h2>
+    <p class="reliquary-worn"></p>
+    <p class="reliquary-empty">No artifacts yet. Every floor you clear below gives one.</p>
+    <div class="reliquary-body">
+      <div class="reliquary-list" role="listbox" aria-label="Your artifacts"></div>
+      <section class="reliquary-detail" hidden>
+        <p class="kicker reliquary-rarity"></p>
+        <h3 class="reliquary-name"></h3>
+        <p class="reliquary-text"></p>
+        <p class="reliquary-perks"></p>
+        <button class="reliquary-wear primary" type="button">Wear it</button>
+      </section>
+    </div>
+    <button class="reliquary-done" type="button">Back to the yard</button>
+  </dialog>
   <!-- The yard's Gear and Stats · Growth panels hang their openers here. The stations open them. -->
   <div id="wardrobe" hidden></div><button id="growth" type="button" hidden>Stats · Growth</button>
   <script type="module" src="courtyard.js"></script>

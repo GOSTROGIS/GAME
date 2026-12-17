@@ -20,6 +20,7 @@ export const courtyard=Object.freeze({
     station('duel',    0,  -.12,'duel','Step into the duel ring'),
     station('gate',    0,   .82,'gate','Walk out to the March'),
     station('muster',  .75, .6, 'muster','Read the muster board'),
+    station('relics', -.75, .6, 'relics','Open the reliquary'),
   ]),
 });
 export const stationIds=Object.freeze(courtyard.stations.map(s=>s.id));

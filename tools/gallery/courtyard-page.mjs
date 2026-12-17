@@ -86,12 +86,26 @@ if(mode==='test'){
   const start=await page.evaluate(()=>({prompt:courtyard.prompt,wearer:courtyard.wearer,title:document.getElementById('title').textContent}));
   assert.deepEqual(start,{prompt:null,wearer:'bell-warden',title:'The Sill Yard'});
   // Every station names itself when the character stands at it.
-  for(const id of ['stash','rest','dungeon','gear','growth','duel','gate','muster']){
+  for(const id of ['stash','rest','dungeon','gear','growth','duel','gate','muster','relics']){
     await page.evaluate(id=>courtyard.goto(id),id);await draw(5);
     const got=await page.evaluate(()=>({prompt:courtyard.prompt,at:courtyard.stationAt(courtyard.explorer.x,courtyard.explorer.z)?.id}));
     assert.equal(got.at,id,'standing at '+id);
     assert(got.prompt,'no prompt at '+id);
   }
+  // The reliquary lists found artifacts, wears one and takes it off again.
+  const relic=await page.evaluate(async()=>{
+    const {awardRun}=await import('../artifacts.mjs');
+    const found=awardRun(courtyard.save,courtyard.wearer,'courtyard-test').artifact;
+    courtyard.goto('relics');courtyard.actions.relics();
+    const d=document.getElementById('reliquary');
+    const rows=d.querySelectorAll('[role=option]').length;
+    d.querySelector('.reliquary-wear').click();
+    const worn=d.querySelector('.reliquary-worn').textContent;
+    d.querySelector('.reliquary-wear').click();
+    d.close();
+    return {open:true,rows,worn,id:found.id,left:courtyard.save.artifacts[courtyard.wearer].equipped.length};
+  });
+  assert(relic.rows>=1&&/^1 of 3 worn/.test(relic.worn)&&relic.left===0,JSON.stringify(relic));
   // The stash opens the pack and stash panel, and Escape closes it.
   await page.evaluate(()=>{courtyard.goto('stash');courtyard.actions.stash();});
   assert.equal(await page.evaluate(()=>document.getElementById('provisions').open),true);
@@ -302,7 +316,7 @@ if(mode==='test'){
   await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
   assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
   assert.deepEqual(expected404(errors),[]);
-  console.log(`Courtyard: eight stations named, followers mustered, walked and fought in the ring, a slot's pack and stash stayed with the slot, stash, gear and growth panels opened and closed, rest saved, a save played its own body, a journal challenge opened a duel, Play as opened New character with that body, gate and stair lead out, the ring chose from ${ring.rows} opponents and held a duel in the courtyard that was won and yielded, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
+  console.log(`Courtyard: nine stations named, an artifact worn from the reliquary, followers mustered, walked and fought in the ring, a slot's pack and stash stayed with the slot, stash, gear and growth panels opened and closed, rest saved, a save played its own body, a journal challenge opened a duel, Play as opened New character with that body, gate and stair lead out, the ring chose from ${ring.rows} opponents and held a duel in the courtyard that was won and yielded, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
 }else{
   await mkdir(out,{recursive:true});
   for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash'],['phone-ring',phone,'duel-open'],['phone-duel',phone,'duel-fight'],['desktop-duel',{width:1280,height:800,deviceScaleFactor:1},'duel-fight']]){

@@ -23,7 +23,9 @@ import { courtyard, stationAt } from '../sim/courtyard.mjs';
 import { createStore, move as moveSlot, stashOf, beltOf, grantKit } from '../save.mjs';
 import { arch, brazier } from '../dungeon/props.mjs';
 import { openProvisions } from '../dungeon/provisions.mjs';
-import { chest, duelRing, armourStand, lectern, stairDown, musterBoard } from './props.mjs';
+import { chest, duelRing, armourStand, lectern, stairDown, musterBoard, reliquary as reliquaryCabinet } from './props.mjs';
+import { createReliquary } from './reliquary.mjs';
+import { wornRanks } from '../artifacts.mjs';
 import { createWardrobe } from '../gear-ui.mjs';
 import { createGrowth } from '../growth.mjs';
 import { battleStats } from '../stats.mjs';
@@ -82,6 +84,7 @@ place(armourStand(),'gear',Math.PI/2);
 place(lectern(),'growth',-Math.PI/2);
 place(duelRing(),'duel');
 place(musterBoard(),'muster',-Math.PI/2);
+place(reliquaryCabinet(),'relics',Math.PI/2);
 dressing.add(arch(gatePoint,null,true));
 
 // The walker. The same speed and clamp as a dungeon room.
@@ -126,7 +129,7 @@ const wardrobe=createWardrobe({onChange:restat,getGrowth:id=>id===growthActor?gr
 let growthActor=wearer;
 function restat(){
   const id=growthActor;
-  const stats={...battleStats(id,{growth:growth.growth,gear:wardrobe.bonuses(id,'player')??{},controlled:true,custom:growth.custom}),name:fighters[id].name};
+  const stats={...battleStats(id,{growth:growth.growth,gear:wardrobe.bonuses(id,'player')??{},controlled:true,custom:growth.custom,artifacts:id===wearer?wornRanks(save,wearer):{}}),name:fighters[id].name};
   growth.update(stats,null);
 }
 async function dressUp(v){
@@ -143,6 +146,8 @@ const board=createMuster({dialog:$('muster'),save,store,storage,wearer,toast,onC
   onGrowth(id){growthActor=id;growth.select(id);restat();paused=true;document.getElementById('growth').click();},
   onGear(slot){if(wardrobe.openFor('f'+slot))paused=true;else toast('Gear for this follower is still loading.');}});
 $('muster').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
+const relics=createReliquary({dialog:$('reliquary'),save,store,wearer,toast,onChange:restat});
+$('reliquary').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
 
 function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
@@ -170,6 +175,7 @@ const actions={
   },
   growth(){restat();paused=true;document.getElementById('growth').click();},
   muster(){paused=true;board.open();},
+  relics(){paused=true;relics.open();},
 };
 // The duel ring's opponent panel: the same roster list as the title screen.
 let ringMark=null,foe=null;
@@ -217,7 +223,7 @@ let duel=null,foeView=null;
 async function startDuel(key,tier=1){
   const ring=courtyard.stations.find(x=>x.id==='duel');
   const gear=protection(readOutfit(wearer,'player',ownedSet(store.load())),wearer);
-  duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
+  duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer),artifacts:wornRanks(save,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
     foes:[{id:'foe0',fighterId:key,tier}],size:courtyard.size});
   const mine=duel.actors[0],theirs=duel.actors.find(a=>a.side==='foes');
   // Side by side across the ring, facing each other, so the camera sees both.

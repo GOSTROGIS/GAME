@@ -92,6 +92,25 @@ export function stairDown(){
 
 // The muster board: a timber frame with three hanging plaques, one for each
 // follower slot, and a lantern on the post.
+// The reliquary: a glass-fronted cabinet on a stone foot, lit from inside,
+// where found artifacts are kept and chosen.
+export function reliquary(){
+  const g=new T.Group();
+  const foot=new T.Mesh(new RoundedBoxGeometry(1.2,.18,.7,3,.04),stone);foot.position.y=.09;g.add(foot);
+  const body=new T.Mesh(new RoundedBoxGeometry(1,1.5,.55,3,.04),darkWood);body.position.y=.93;g.add(body);
+  const pane=new T.Mesh(new RoundedBoxGeometry(.78,1.1,.02,2,.01),new T.MeshStandardMaterial({color:0x2a3432,roughness:.08,metalness:.2,transparent:true,opacity:.35}));
+  pane.position.set(0,.98,.28);g.add(pane);
+  for(const y of [.62,1.02,1.38]){
+    const shelf=new T.Mesh(new RoundedBoxGeometry(.8,.03,.4,2,.01),wood);shelf.position.set(0,y,.02);g.add(shelf);
+    const relic=new T.Mesh(new T.IcosahedronGeometry(.07,1),glow(0xe4c77e,1.6));relic.position.set((y*7%3-1)*.22,y+.09,.05);g.add(relic);
+  }
+  const cap=new T.Mesh(new T.ConeGeometry(.62,.32,4),darkWood);cap.rotation.y=Math.PI/4;cap.position.y=1.84;g.add(cap);
+  for(const x of [-.5,.5]){const hinge=new T.Mesh(new T.SphereGeometry(.035,8,6),brass);hinge.position.set(x,1.5,.29);g.add(hinge);}
+  const light=new T.PointLight(0xffd59a,1.4,3.5,1.8);light.position.set(0,1.1,.5);g.add(light);
+  g.userData.flicker=t=>{light.intensity=1.25+.2*Math.sin(t*5.3)*Math.sin(t*2.1);};
+  return shadowed(g);
+}
+
 export function musterBoard(){
   const g=new T.Group();
   for(const x of [-.95,.95]){

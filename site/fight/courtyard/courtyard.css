@@ -100,3 +100,32 @@ body.dueling #menu{display:none}
   .muster-slot .portrait{display:none}
   .muster-roster{min-height:40vh}
 }
+
+/* The reliquary: found artifacts, three worn. */
+#reliquary{display:none;flex-direction:column;width:min(var(--modal-max-w),92vw);height:88vh;padding:var(--read-pad);color:var(--text-body);background:var(--modal-bg);border:thin solid var(--border-hairline);box-shadow:var(--shadow-modal)}
+#reliquary[open]{display:flex;overflow:auto}
+#reliquary::backdrop{background:var(--ghost-bg)}
+#reliquary [hidden]{display:none!important}
+#reliquary .kicker{margin:0;font:var(--read-label);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label)}
+#reliquary h2{margin:var(--read-gap) 0;font:var(--read-heading);color:var(--text-display)}
+#reliquary h3{margin:var(--read-gap) 0;font:var(--read-title);color:var(--text-display)}
+#reliquary p{font:var(--read-body)}
+#reliquary .reliquary-worn{margin:0 0 var(--read-gap);font:var(--read-meta);color:var(--text-muted)}
+#reliquary .reliquary-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:var(--read-pad);flex:1;min-height:0}
+#reliquary .reliquary-list{overflow:auto;border:thin solid var(--border-interior)}
+#reliquary [role=option]{display:flex;justify-content:space-between;gap:var(--read-gap);padding:var(--read-gap) var(--read-pad);cursor:pointer;font:var(--read-body);border-bottom:thin solid var(--border-interior)}
+#reliquary [role=option] span:last-child{font:var(--read-meta);color:var(--text-muted)}
+#reliquary [role=option]:hover{background:var(--option-bg-hover)}
+#reliquary [role=option][aria-selected=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected)}
+#reliquary .rarity-mythic span:first-child,#reliquary .rarity-epic span:first-child{color:var(--gold-bright)}
+#reliquary .rarity-rare span:first-child{color:var(--focus-to)}
+#reliquary .reliquary-perks{color:var(--text-label)}
+#reliquary button{min-height:var(--read-control-h);padding:var(--space-2) var(--read-gap);cursor:pointer;font:var(--read-button);color:var(--text-body);background:var(--surface-inset);border:thin solid var(--border-hairline)}
+#reliquary button.primary,#reliquary .reliquary-done{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge);box-shadow:var(--shadow-button)}
+#reliquary button:disabled{opacity:.5;cursor:not-allowed}
+#reliquary .reliquary-done{align-self:flex-start;margin-top:var(--read-gap)}
+#reliquary button:focus-visible,#reliquary [role=option]:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
+@media (max-width:640px){
+  #reliquary{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:var(--safe-y) var(--safe-x)}
+  #reliquary .reliquary-body{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+}

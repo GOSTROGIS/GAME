@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { courtyard, stationAt, stationIds } from '../../site/fight/sim/courtyard.mjs';
 import { room } from '../../site/fight/sim/party.mjs';
 
-test('the courtyard has the eight stations',()=>{
-  assert.deepEqual([...stationIds].sort(),['duel','dungeon','gate','gear','growth','muster','rest','stash']);
+test('the courtyard has the nine stations',()=>{
+  assert.deepEqual([...stationIds].sort(),['duel','dungeon','gate','gear','growth','muster','relics','rest','stash']);
 });
 test('every station sits inside the room with clear walking space',()=>{
   const half=room[courtyard.size];
