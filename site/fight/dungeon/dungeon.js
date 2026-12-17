@@ -28,6 +28,7 @@ import { openNodes, openRoutes, clearNode, finishRoute } from '../sim/map.mjs';
 import { dungeons as storyRoutes } from '../expeditions.mjs';
 import { readOutfit, protection } from '../armour.mjs';
 import { awardVictory, readGrowth } from '../growth-store.mjs';
+import { awardRun, wornRanks } from '../artifacts.mjs';
 import { arch, brazier, bloodstain, keyMesh, doorPoint, dropMesh, obstacle } from './props.mjs';
 import { drawMinimap } from './minimap.mjs';
 import { openProvisions, beltText } from './provisions.mjs';
@@ -268,7 +269,7 @@ async function enterRoom(fromRoom){
     escort.place(explorer,half);
     if(awake){
       const gear=protection(readOutfit(wearer,'player',ownedSet(save)),wearer);
-      fight=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
+      fight=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer),artifacts:wornRanks(save,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear})],
         foes:here.foes.map((f,i)=>({id:'foe'+i,fighterId:f.fighterId,tier:f.tier,build:f.build,epithet:f.epithet})),size:here.size});
       const me=fight.actors[0];me.x=explorer.x;me.z=explorer.z;me.angle=explorer.angle;
       escort.enter(fight);
@@ -419,13 +420,18 @@ function finishFight(){
     else if(marks)toast('+'+marks+' marks'+(summary?' · '+summary:''));
     if(run.phase==='complete'){
       toast('The guardian falls. The floor is yours.');
-      bank(save,run,wearer);store.write(save);
+      bank(save,run,wearer);
+      // Every finished floor gives an artifact, chosen by the floor and its seed.
+      const runKey=floor.story?`story:${floor.story.route}:${storyIndex}:${floor.descent}`:`descent:${seed}:${floor.region}:${floor.tier}:${descent}`;
+      const found=shot?null:awardRun(save,wearer,runKey);
+      store.write(save);
       const recorded=recordMarch();
       setTimeout(async()=>{
         const opened=await recorded;
         const note='What you found is yours now. Gear you found can be worn in the Sill Yard.'
           +(overflow?' The pack was full, so '+overflow+' went to the stash.':'')
-          +(opened.length?' The way opens to '+opened.join(', ')+'.':'');
+          +(opened.length?' The way opens to '+opened.join(', ')+'.':'')
+          +(found?' Artifact: '+found.artifact.name+', '+found.artifact.rarity+(found.isNew?'.':' (already yours).')+' '+found.artifact.description:'');
         const next=storyRoute&&!lastStoryFloor;
         // Below every cleared floor is a deeper one, built afresh. Going back
         // up is the other way out.

@@ -3,6 +3,7 @@ import {packSize,stashSize,stow} from './sim/pack.mjs';
 import {skillKinds} from './sim/floor.mjs';
 import {fittings} from './gear.mjs';
 import {checkFollowers} from './followers.mjs';
+import { checkArtifacts } from './artifacts.mjs';
 
 // The dungeon save: the stash, the pack carried into the next run, the tool
 // belt, the key slot and the gear the player owns. It goes through a storage
@@ -54,7 +55,7 @@ export function checkSave(save){
   if(save.version!==saveVersion)return 'unknown version '+String(save.version);
   // A field the save does not know is refused, so a write to a renamed field
   // fails loudly instead of being dropped on the next load.
-  const known=new Set(['version','stashes','belts','pack','keyItems','owned','kits','map','unclaimed','unclaimedBelt','followers']);
+  const known=new Set(['version','stashes','belts','pack','keyItems','owned','kits','map','unclaimed','unclaimedBelt','followers','artifacts']);
   const stray=Object.keys(save).find(k=>!known.has(k));
   if(stray)return 'the save has an unknown field: '+stray;
   if(!save.stashes||typeof save.stashes!=='object'||Array.isArray(save.stashes))return 'the stashes are not an object';
@@ -90,6 +91,8 @@ export function checkSave(save){
   }
   // Saves from before followers existed have none, which means no recruits yet.
   if(save.followers!==undefined){const bad=checkFollowers(save.followers);if(bad)return bad;}
+  // Saves from before artifacts existed have none.
+  if(save.artifacts!==undefined){const bad=checkArtifacts(save.artifacts,fittings);if(bad)return bad;}
   return null;
 }
 

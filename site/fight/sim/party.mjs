@@ -16,9 +16,9 @@ export const revivesPerRoom=2;
 const idle=Object.freeze({x:0,z:0,guard:false,attack:false,dodge:false,melee:false,ranged:false,magic:false});
 
 function member(spec,index,count,bounds){
-  const {id,fighterId,control='local',tier=1,custom=false,skills={},growth,gear}=spec;
+  const {id,fighterId,control='local',tier=1,custom=false,skills={},growth,gear,artifacts}=spec;
   if(!Object.hasOwn(fighters,fighterId))throw Error('Unknown fighter '+fighterId);
-  const stats={...fighters[fighterId],...battleStats(fighterId,{growth,gear,tier:hasBeastVariants(fighterId)?tier:1,controlled:true,custom})};
+  const stats={...fighters[fighterId],...battleStats(fighterId,{growth,gear,tier:hasBeastVariants(fighterId)?tier:1,controlled:true,custom,artifacts})};
   const levels={};
   for(const skill of disciplines(fighterId)){
     const rank=skills[skill]??1;

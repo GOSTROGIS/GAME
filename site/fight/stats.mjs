@@ -226,7 +226,10 @@ export function challengerTraining(actor){
   return legacyProfiles[id]?.opponentTraining??standardTraining;
 }
 
-export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,custom=false,opponentPreset=false,descent=false}={}){
+// Worn artifacts add ranks after the cap is checked: they are the one way past
+// 9,999, and stop at artifactCap more.
+export const artifactCap=9999;
+export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,custom=false,opponentPreset=false,descent=false,artifacts={}}={}){
   // A descent foe may be built past the player's cap, up to foeCap.
   const cap=descent&&!controlled?foeCap:maxRank;
   const id=actorId(actor);
@@ -244,10 +247,13 @@ export function battleStats(actor,{growth={},gear={},tier=1,controlled=false,cus
     const start=custom ? 0 : initial+(training?.[key]??0)*(preset?tier-1:tier);
     const spent=growth[key]??0;
     if(!Number.isInteger(spent)||spent<0||spent+start>cap-baseRank) throw RangeError('Invalid investment in '+key);
-    ranks[key]=baseRank+start+spent;
-    points[key]=investment(start+spent);
-    if(key==='dexterity')points.stride=stride(start+spent);
-    level+=start+spent;
+    const worn=artifacts[key]??0;
+    if(!Number.isInteger(worn)||worn<0||worn>artifactCap) throw RangeError('Invalid artifact ranks in '+key);
+    const total=start+spent+worn;
+    ranks[key]=baseRank+total;
+    points[key]=investment(total);
+    if(key==='dexterity')points.stride=stride(total);
+    level+=total;
   }
   const {vigor,endurance,strength,dexterity,resolve,focus}=points;
   const {mass=0,plating=0,agility=0,impact=0}=anatomy??{};
