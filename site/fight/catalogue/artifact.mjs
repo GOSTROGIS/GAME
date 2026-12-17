@@ -73,6 +73,36 @@ export function scramble(n) {
   return x;
 }
 
+function feistelInverse(x) {
+  let left = x >>> halfBits, right = x & halfMask;
+  for (const key of [...keys].reverse()) [left, right] = [right ^ round(left, key), left];
+  return left * (halfMask + 1) + right;
+}
+// The inverse of scramble: the number whose look is x, inside or outside the
+// procedural catalogue.
+export function unscramble(x) {
+  if (!Number.isInteger(x) || x < 0 || x >= visualSpace) throw RangeError('No look ' + x);
+  do x = feistelInverse(x); while (x >= visualSpace);
+  return x;
+}
+
+function encode(parts) {
+  let x = 0;
+  for (let i = axes.length - 1; i >= 0; i--) x = x * axes[i] + parts[i];
+  return x;
+}
+
+// The procedural artifact that already wears this combination of parts, or
+// null when no procedural artifact does. A handmade artifact built from the
+// parts kit must not share a look with any of the million.
+export function procedureNumberOfParts({form, material, motif, wear: worn, effect}) {
+  const parts = [forms.findIndex(f => f.id === form), materials.findIndex(m => m.id === material),
+    motifs.findIndex(t => t.id === motif), wear.findIndex(w => w.id === worn), effects.findIndex(e => e.id === effect)];
+  if (parts.includes(-1)) throw RangeError('Unknown part in ' + JSON.stringify({form, material, motif, wear: worn, effect}));
+  const n = unscramble(encode(parts));
+  return n < catalogueSize ? n : null;
+}
+
 function decode(x) {
   const out = [];
   for (const size of axes) {

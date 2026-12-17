@@ -1,11 +1,17 @@
 // The artifacts a character owns and wears. The catalogue itself lives in catalogue/
 // and is rebuilt from ids, so a save holds ids only.
 import {artifact, numberOf, dropFor, artifactRanks, slots} from './catalogue/artifact.mjs';
+import {handmadeArtifact} from './catalogue/handmade.mjs';
+
+// Any artifact, procedural (P) or handmade (H), from its id.
+export function artifactById(id){
+  return typeof id==='string'&&id[0]==='H'?handmadeArtifact(id):artifact(numberOf(id));
+}
 
 export {artifact, slots};
 
 export function isArtifactId(id){
-  try{numberOf(id);return true;}catch{return false;}
+  try{artifactById(id);return true;}catch{return false;}
 }
 
 // One character's artifacts, made on first use. Saves from before artifacts
@@ -56,12 +62,12 @@ export function unequip(save,fighterId,artifactId){
 
 // The ranks a character's worn artifacts add, past the cap.
 export function wornRanks(save,fighterId){
-  return artifactRanks((save.artifacts?.[fighterId]?.equipped??[]).map(id=>artifact(numberOf(id))));
+  return artifactRanks((save.artifacts?.[fighterId]?.equipped??[]).map(artifactById));
 }
 
 // The artifacts a character wears, built from their ids.
 export function wornArtifacts(save,fighterId){
-  return (save.artifacts?.[fighterId]?.equipped??[]).map(id=>artifact(numberOf(id)));
+  return (save.artifacts?.[fighterId]?.equipped??[]).map(artifactById);
 }
 
 // Hand an artifact from one holder to another and put it on them. The player

@@ -103,6 +103,18 @@ The player still chooses the exact artifact before paying, so the shop stays dir
 - Prices, by artifact or by rarity.
 - Where the purchasing service runs, and how a save that holds bought artifacts is kept on the player's account rather than only in the browser.
 
+## Handmade artifacts
+
+Handmade artifacts live in `site/fight/catalogue/handmade-list.mjs`, one entry each: an `H` id, a name, a description, a rarity (Relic or any rolled rarity), perks within that rarity's band, an effect and what it reaches, and a look. A look is either four parts from the kit (form, material, motif, wear) or an authored model with the sha256 of its file.
+
+Every entry is checked before the game loads and in `tools/gallery/test-handmade.mjs`. Its id, name and description are its own. A kit-built look must not be one that any of the million procedural artifacts wears: the scramble is run backwards on the chosen parts, and if it lands on a number below 1,000,000 the look is taken. Two handmade artifacts cannot share a kit-built look either.
+
+Entries are made in the artifact kit, a local page that is never published:
+
+    node tools/artifact-kit/serve.mjs
+
+It shows the artifact in 3D as it is built, lists every problem with it, finds a free combination of parts on request, and adds the finished entry to the list.
+
 ## Repos
 
 | Repo | Holds |

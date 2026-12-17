@@ -1,8 +1,7 @@
 // The reliquary: every artifact the party holds, and who wears which. The
 // character finds them all and can hand any of them to a follower, three to
 // each bearer. Wearing one adds its ranks past the 9,999 cap.
-import { artifact, artifactsOf, equip, unequip, slots, wornRanks, passArtifact, partyArtifacts, takeBack } from '../artifacts.mjs';
-import { numberOf } from '../catalogue/artifact.mjs';
+import { artifactById, artifactsOf, equip, unequip, slots, wornRanks, passArtifact, partyArtifacts, takeBack } from '../artifacts.mjs';
 import { createArtifactViewer } from '../catalogue/render.mjs';
 import { fighters } from '../encounter.mjs';
 
@@ -15,7 +14,7 @@ const order=['mythic','epic','rare','uncommon','common'];
 export function createReliquary({dialog,save,store,wearer,toast,party=()=>[wearer],onChange=()=>{}}){
   const $=sel=>dialog.querySelector(sel);
   let chosen=null,viewer=null,bearer=wearer;
-  const load=id=>artifact(numberOf(id));
+  const load=artifactById;
   const nameOf=id=>id===wearer?'You':fighters[id]?.name??id;
   const held=()=>partyArtifacts(save);
   const entry=id=>held().find(h=>h.id===id);

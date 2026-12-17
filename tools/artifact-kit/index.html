@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Artifact kit · Hollow March</title>
+  <link rel="stylesheet" href="../../site/design-system/tokens/fonts.css">
+  <link rel="stylesheet" href="../../site/design-system/tokens/colors.css">
+  <link rel="stylesheet" href="../../site/design-system/tokens/typography.css">
+  <link rel="stylesheet" href="../../site/design-system/tokens/spacing.css">
+  <link rel="stylesheet" href="../../site/design-system/tokens/effects.css">
+  <link rel="stylesheet" href="../../site/design-system/tokens/screen.css">
+  <link rel="stylesheet" href="kit.css">
+  <script type="importmap">{"imports":{"three":"../../site/fight/vendor/three/build/three.module.js","three/addons/":"../../site/fight/vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+  <header>
+    <p class="kicker">Hollow March</p>
+    <h1>Artifact kit</h1>
+    <p class="count"></p>
+  </header>
+  <main>
+    <form id="entry" autocomplete="off">
+      <fieldset>
+        <legend>Who it is</legend>
+        <label>Id <input name="id" pattern="H\d{5}" required></label>
+        <label>Name <input name="name" required></label>
+        <label>Description <textarea name="description" rows="4" required></textarea></label>
+        <label>Maker <input name="maker"></label>
+        <label>Region <select name="region"></select></label>
+      </fieldset>
+      <fieldset>
+        <legend>What it is made of</legend>
+        <label>Form <select name="form"></select></label>
+        <label>Material <select name="material"></select></label>
+        <label>Motif <select name="motif"></select></label>
+        <label>Wear <select name="wear"></select></label>
+        <button type="button" id="free">Find a free look</button>
+      </fieldset>
+      <fieldset>
+        <legend>What it does</legend>
+        <label>Rarity <select name="rarity"></select></label>
+        <label>Effect <select name="effect"></select></label>
+        <label>Reaches <select name="target"></select></label>
+        <div id="perks"></div>
+      </fieldset>
+    </form>
+    <section id="preview">
+      <canvas class="artifact-view" aria-label="The artifact"></canvas>
+      <h2 class="name"></h2>
+      <p class="text"></p>
+      <ul id="problems" aria-live="polite"></ul>
+      <button type="button" id="add" class="primary">Add to the list</button>
+      <p id="saved" aria-live="polite"></p>
+    </section>
+  </main>
+  <script type="module" src="kit.mjs"></script>
+</body>
+</html>

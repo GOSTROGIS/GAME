@@ -1,0 +1,21 @@
+body{margin:0;min-height:100vh;color:var(--text-body);background:var(--surface-page);font:var(--type-body)}
+header{padding:var(--space-9) var(--space-9) var(--space-5)}
+.kicker{margin:0;font:var(--type-eyebrow);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label)}
+h1{margin:var(--space-3) 0;font:var(--type-h2-modal);color:var(--text-display)}
+.count{margin:0;color:var(--text-muted)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:var(--space-9);padding:0 var(--space-9) var(--space-9)}
+fieldset{margin:0 0 var(--space-7);padding:var(--space-7);border:thin solid var(--border-hairline)}
+legend{padding:0 var(--space-3);font:var(--type-eyebrow);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--text-label)}
+label{display:grid;gap:var(--space-2);margin-bottom:var(--space-5);font:var(--type-field-label);letter-spacing:var(--track-label);text-transform:uppercase;color:var(--text-muted)}
+input,select,textarea{min-height:var(--touch-min);padding:var(--space-2) var(--space-4);font:var(--type-body);color:var(--text-body);background:var(--surface-inset);border:thin solid var(--border-hairline)}
+.perk{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)}
+button{min-height:var(--touch-min);padding:var(--space-2) var(--space-7);cursor:pointer;font:var(--type-button);letter-spacing:var(--track-button);text-transform:uppercase;color:var(--text-body);background:var(--surface-inset);border:thin solid var(--border-hairline)}
+button.primary{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge)}
+button:disabled{opacity:.45;cursor:not-allowed}
+#preview{position:sticky;top:var(--space-9);align-self:start}
+.artifact-view{display:block;width:100%;height:min(48vh,calc(var(--hud-col-side) * 1.3));background:var(--portrait-stage)}
+h2{margin:var(--space-7) 0 var(--space-3);font:var(--type-h3-location);color:var(--text-display)}
+#problems{padding-left:var(--space-7);color:var(--death)}
+#problems li.ok{list-style:none;margin-left:calc(-1 * var(--space-7));color:var(--moss)}
+#saved{color:var(--text-label)}
+@media (max-width:1024px){main{grid-template-columns:1fr}#preview{position:static}}
