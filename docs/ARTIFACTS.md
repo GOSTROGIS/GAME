@@ -68,6 +68,37 @@ Decided by Gabriel on 17 December 2026: the catalogue totals 1,000,000 artifacts
 
 Direct purchase only. The shop lists named artifacts with a fixed price. The buyer sees the artifact, its look and its perks before paying, and receives exactly that artifact. This keeps the shop clear of loot box law (Belgium, the Netherlands) and of the odds disclosure rules on Steam, Xbox, Apple and Google. Payment runs through each platform's own store (Steam Microtransactions, the Xbox store). No payment code lives in this repo.
 
+## How a purchase will work
+
+Checked against the Steamworks and Microsoft Game Development Kit documentation on 17 December 2026. No payment code exists yet, and none runs on the web.
+
+Both stores need a purchasing service of ours, a small server that holds the store keys, records each order and writes the artifact into the buyer's save only after the store confirms payment. The game never grants a bought artifact by itself.
+
+### Steam
+
+Steam Microtransactions let our service name the item and price on each order, so one listing can cover any of the million artifacts.
+
+1. The player picks an artifact at the stall and presses Buy.
+2. The game sends our service the artifact id and the player's Steam ID.
+3. Our service calls ISteamMicroTxn/InitTxn with a new 64-bit order id, the artifact's id, description and price, using a Steamworks publisher key with Microtransaction permission.
+4. Steam shows the player its own approval overlay. The game receives MicroTxnAuthorizationResponse_t and tells our service.
+5. Our service calls ISteamMicroTxn/FinalizeTxn. Only a successful answer means the money is captured, and only then is the artifact added to the save. After a timeout it checks with QueryTxn before trying again.
+
+### Xbox and the Microsoft Store
+
+Microsoft Store add-ons are set up one by one in Partner Center, so a listing for each of a million artifacts is not workable. The plan is a single Store-managed consumable, an Artifact Writ, bought through XStoreShowPurchaseUIAsync.
+
+1. The player picks an artifact at the stall and presses Buy.
+2. If they hold no Writ, the Store purchase overlay sells one.
+3. Our service consumes one Writ through the Collections service, with a tracking id so a lost answer can be retried without charging twice, and then adds the chosen artifact to the save.
+
+The player still chooses the exact artifact before paying, so the shop stays direct purchase with no chance involved. Refunds of a used Writ arrive through the Clawback service, and the matching artifact is then taken back.
+
+### Still to decide
+
+- Prices, by artifact or by rarity.
+- Where the purchasing service runs, and how a save that holds bought artifacts is kept on the player's account rather than only in the browser.
+
 ## Repos
 
 | Repo | Holds |
