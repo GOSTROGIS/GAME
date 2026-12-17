@@ -69,7 +69,7 @@ Both portraits are original 1024 × 1536 PNGs generated with OpenAI image genera
 
 Original portraits generated with OpenAI image generation from the project’s Blender studies. The figures and their motion are authored separately in Blender. Preserve the following details in the painted register.
 
-- [Mirla Seton](../site/factions/ash_porters/mirla_seton.png) — Mirla shoulders an ash pannier at the burning gate. Her padded red shoulder and high twists stand out against the soot. SHA-256 `3c5aa2dcdd3bc0a08ce1530d8554414bd5faf2d781ce729d5fcf0a5e66418128`.
+- [Mirla Seton](../site/factions/ash_porters/mirla_seton.png) — Mirla shoulders an ash pannier at the burning gate. Her padded red shoulder and high twists stand out against the soot. SHA-256 `48ed80d296c91707cf7ad8ecf0842e6bf809e4b9d799573cf5c5b72b0a3af9c2`.
 - [Stellan Kay](../site/factions/glass_witnesses/stellan_kay.png) — Three cracked mirrors frame Stellan on the salt flats. Silver stitches mark his brow above a teal stole embroidered with gold eyes. SHA-256 `0354db19687fb0810d37ba9b4e30376b5b1f282d853cade7a830bb56ca114509`.
 - [Luthra Sift](../site/factions/cinder_vigil/luthra_sift.png) — Luthra draws a glowing thread between a bronze hoop and bobbin. A soot ring marks her forehead above a quilt of wedding stars. SHA-256 `14730cf3776598215ea059d06df329a2c2ed7d84372058f16b97376189e5ef13`.
 - [Ursella Finch](../site/factions/pale_assize/ursella_finch.png) — Ursella weighs a mouse against a wax paw seal as she holds a bitten loaf. Gold wheat rises from her black court cap. SHA-256 `ba4b7640d904a964c51f1ffc898084aee3365e2d2cf58e108ebd62d68077fecd`.
@@ -162,7 +162,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 - [Sidra Weft](../site/factions/penny_mourners/sidra_weft.png) — A face appears inside Sidra Weft’s caned chair seat as she lifts it above the candle lantern. SHA-256 `b2b6a5159b2e51c921dca0e77c9d6922cf273b4a33bcf47a2ea3c3ce23b190d8`.
 - [Neris Cade](../site/factions/bitter_guard/neris_cade.png) — Neris Cade raises her salt-crusted skimmer beside boiling vats. A copper braid, five silver spoons and a sealed appeal hang over her oxblood apron. SHA-256 `9f934ceb9713d87e0e2cbe19d8d57c9811633937d76463828010c19d8ee1a4e5`.
-- [Lysa Odd](../site/factions/ash_porters/lysa_odd.png) — Lysa Odd stands at Ember Gate in a spotless white apron, her dimples deepening as she holds up a tiny red bootie and leans on a walking stick. SHA-256 `2d0e00385a5c625be1df9343fa40661c44795d98ac4152325fd1e7bd5e9beb95`.
+- [Lysa Odd](../site/factions/ash_porters/lysa_odd.png) — Lysa Odd stands at Ember Gate in a spotless white apron, her dimples deepening as she holds up a tiny red bootie and leans on a walking stick. SHA-256 `7fb71cf980421b1299b029d65cf0f75f4b21001811e0c3ce78640962b1142d21`.
 - [Kiva Meade](../site/factions/lock_brethren/kiva_meade.png) — Kiva Meade holds three organ pipes above the flood and curls her plum-stained fingers toward the chapel door. SHA-256 `abbe8e0026c215da0ba0fa6350c33b8ffe909984d0e1b5a45ccf6b11570d25ff`.
 - [Linnet Gowe](../site/factions/pale_assize/linnet_gowe.png) — Linnet Gowe raises his silver brush. Two brown mice peer over a crumb box and a white mouse rides his gold cape. SHA-256 `1617ef1700392adb4a713ea2550d2f166b0dd16b7fd5c58395460edbf5fd9f8e`.
 - [Damra Kite](../site/factions/chain_divers/damra_kite.png) — Damra grips the ring chain in one hand and holds the cabin’s dry bread in the other, a tarnished lantern hanging below her crossed harness. SHA-256 `f5fe642c8488a17f30bfb8b50288d3ee99bbac4044d393d848e632c2f84e75f1`.
@@ -306,7 +306,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 - [Cissy Creel](../site/factions/fen_post/cissy_creel.png) — Cissy grins between two lit rushes. A face rises from each flame and quarrels with its twin above her straw hood. SHA-256 `15c3d72078ece66ccb5c12f73037c6793773826ff9f5c1e8c75b722b97ae226c`.
 - [Ewan Prell](../site/factions/penny_mourners/ewan_prell.png) — Ewan Prell raises a bent penny in white gloves. A black tear crosses his cheek above a linen ruff, and his other hand steadies a seven-wire counting frame. SHA-256 `2afbe22b705d3ca2f3c42bc197845cfc7bea07757a72e15c3262b8d8cf3634e8`.
 - [Wilma Gale](../site/factions/bitter_guard/wilma_gale.png) — Wilma Gale raises a spotless ladle above bloodshot eyes while keeping the captain’s covered meal steady on her palm. SHA-256 `aa1cdf6c9999f5ce6ea392c27fc52045c7c34c5c4ba1bb4015871fc119a5c1ca`.
-- [Githa Sway](../site/factions/ash_porters/githa_sway.png) — Githa Sway, the red-nosed cane lender, carries seven carved walking sticks on her back and cups a green cutting in a cracked pot. SHA-256 `eb0c4b0d997531dffe4ecf2cf08c2198d5ba1488875a479b98be91e9bb8622d3`.
+- [Githa Sway](../site/factions/ash_porters/githa_sway.png) — Githa Sway, the red-nosed cane lender, carries seven carved walking sticks on her back and cups a green cutting in a cracked pot. SHA-256 `3293feefcd139f38cb3c763eeb9d7308c3599134b36ec123bb437d2deadc4486`.
 - [Tella Pave](../site/factions/lock_brethren/tella_pave.png) — Wearing a yellow rain cloak and glass bangles, Tella smiles through the gap in her teeth and lifts a brass water clock. SHA-256 `9c5dfaf4839fb01cd77d2c8fbb9ef56262c60e614537fb3fe1e30db6040a65a1`.
 - [Taro Glen](../site/factions/pale_assize/taro_glen.png) — Taro Glen holds a tiny white mouse on his palm beside a gold assay weight. Two more mice peer from his many-pocketed coat. SHA-256 `e4234b765ec566d15f2a981311bb24453e6076c7c1a861addb81f1642c40b991`.
 
@@ -391,7 +391,7 @@ Original 1,024 × 1,536 portraits generated with OpenAI image generation from th
 
 Original 1,024 × 1,536 portraits generated with OpenAI image generation from the character briefs for six keepers of the crossings. The Blender models and their motion are authored separately.
 
-- [Ferris Noon](../site/factions/ash_porters/ferris_noon.png) — Ferris brings a string of painted cards through the Ember Gate. A marigold survives in his iron tongs. SHA-256 `d734a4f7a4a7097e27536fcd7c8e98c2aa146bfc75aa1a6605c8ab880dc76cf2`.
+- [Ferris Noon](../site/factions/ash_porters/ferris_noon.png) — Ferris brings a string of painted cards through the Ember Gate. A marigold survives in his iron tongs. SHA-256 `5a0102ce1a5d8dedebd12997ac8be114cfe9373c1365f2b1bffaaee6cae9dcf7`.
 - [Derrick Bale](../site/factions/lock_brethren/derrick_bale.png) — Derrick Bale grips a tarnished gate latch beneath his swollen checkered sleeve. A tiny oarless boat swings from his other hand under the sluice arch. SHA-256 `01e2d56b869fe0156d1b118d0a4f0552bd59ca2f66f32655b9a440b3576cffc1`.
 - [Odo Thresher](../site/factions/pale_assize/odo_thresher.png) — A brown mouse perches on Odo’s velvet shoulder as he raises a cinnamon-dusted sugar scoop above his judicial teapot. SHA-256 `126b1d4e789ad48156c90112f0031069259d46dd6bbedf139631f10f0a588cac`.
 - [Tris Cleary](../site/factions/chain_divers/tris_cleary.png) — Ghosts steam from a copper kettle in the hand of a ferryman in a diving helmet with frost on his black whiskers. SHA-256 `4e3f589df2d4f1903b917e085c6816f9e65760497d7c7abdb7787b4a31931eb1`.

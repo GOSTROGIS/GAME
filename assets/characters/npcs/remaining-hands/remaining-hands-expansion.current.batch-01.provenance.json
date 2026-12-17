@@ -3,20 +3,6 @@
   "batchId": "current-remaining-hands-expansion-batch-01",
   "recordedOn": "2026-08-29",
   "rightsDeclaration": "owner-authorized original project art; no third-party or franchise source imagery; concept reference and prototype billboard use",
-  "promptPackets": [
-    {
-      "path": "assets/characters/npcs/remaining-hands/remaining-hands-expansion.batch-01.prompt.json",
-      "sha256": "0d7dd12a6ae060ed64519429deca9fe1c1297b0c37c27acc3db9fcfbffcbc593"
-    },
-    {
-      "path": "assets/characters/npcs/remaining-hands/remaining-hands-expansion.batch-01.revisions-v2.json",
-      "sha256": "396cc1c523965aeb6b6f5dd9c63a6c067489a001bf1ea7a1926f4b364e8c623e"
-    },
-    {
-      "path": "assets/characters/npcs/remaining-hands/remaining-hands-expansion.batch-01.revisions-v3.json",
-      "sha256": "e7aba975284bf6480aae6c9e20223e19ada00bd3b32d837f986090fae05efee3"
-    }
-  ],
   "records": [
     {
       "id": "concept_master.enoch_last_lamplighter",
@@ -25,19 +11,18 @@
       "rank": "principal",
       "role": "concept_master",
       "path": "assets/characters/npcs/remaining-hands/enoch-last-lamplighter-v1.png",
-      "sha256": "45572e07f55896c259f1b1185e66c39227399f19c7c627398c595b510459cb1e",
-      "bytes": 1723413,
-      "dimensions": { "width": 1024, "height": 1536 },
+      "sha256": "1b53559bb45702aa077cb1f5dc0c9863618db839f8e7ee937263f244f69c61ab",
+      "bytes": 2311216,
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "canonical public direction hash retained; private execution context omitted",
-      "promptSha256": "51235a29d7b0ca6d94e5d199f6ded64b5423b6eb982ae9a2c75dd0d02b94c400",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": { "name": "built-in image generation" },
-        "mode": "generate",
-        "outputSha256": "45572e07f55896c259f1b1185e66c39227399f19c7c627398c595b510459cb1e"
+        "outputSha256": "1b53559bb45702aa077cb1f5dc0c9863618db839f8e7ee937263f244f69c61ab"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "authored_and_independently_reviewed",
         "prototype_billboard": false,
@@ -52,19 +37,18 @@
       "rank": "principal",
       "role": "concept_master",
       "path": "assets/characters/npcs/remaining-hands/sister-calve-unlit-hospice-v1.png",
-      "sha256": "fcd9f552c08716e6cd3322c81bfb9098264ac95d34c9f9d89f964211e45c0fc9",
-      "bytes": 2145602,
-      "dimensions": { "width": 1024, "height": 1536 },
+      "sha256": "d29dd738cedcc753829946b3e1328273e520615fdc41afca39d4c7f8a52cc803",
+      "bytes": 2365907,
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "canonical public direction hash retained; private execution context omitted",
-      "promptSha256": "ea3a2757a4da90adc372af02f4d9f421c49e381ad9a85986ae2d4a863e7ddca5",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": { "name": "built-in image generation" },
-        "mode": "reference edit",
-        "outputSha256": "fcd9f552c08716e6cd3322c81bfb9098264ac95d34c9f9d89f964211e45c0fc9"
+        "outputSha256": "d29dd738cedcc753829946b3e1328273e520615fdc41afca39d4c7f8a52cc803"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "authored_and_independently_reviewed",
         "prototype_billboard": false,
@@ -79,19 +63,18 @@
       "rank": "principal",
       "role": "concept_master",
       "path": "assets/characters/npcs/remaining-hands/tor-vannic-defector-of-dawn-v1.png",
-      "sha256": "a10fc2c3f402049437163eb6ce71713523f13d0f366da0973341eedf2b1d4da0",
-      "bytes": 1756888,
-      "dimensions": { "width": 1024, "height": 1536 },
+      "sha256": "ca2a1384069726e287acc69235411e4fb9b998b55abd86c56f55c1727f19f913",
+      "bytes": 2336470,
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "canonical public direction hash retained; private execution context omitted",
-      "promptSha256": "cc76e0f9b63942235f35e7880b9aa19b62c3223693bcc44cebd9ff022dbdfd66",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": { "name": "built-in image generation" },
-        "mode": "generate",
-        "outputSha256": "a10fc2c3f402049437163eb6ce71713523f13d0f366da0973341eedf2b1d4da0"
+        "outputSha256": "ca2a1384069726e287acc69235411e4fb9b998b55abd86c56f55c1727f19f913"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "authored_and_independently_reviewed",
         "prototype_billboard": false,
@@ -106,19 +89,18 @@
       "rank": "principal",
       "role": "concept_master",
       "path": "assets/characters/npcs/remaining-hands/king-ash-without-country-v1.png",
-      "sha256": "73396a77c4e01c009dc3e6155967fc36049f9a8e086a927fe121a65c8e19be05",
-      "bytes": 2006043,
-      "dimensions": { "width": 1024, "height": 1536 },
+      "sha256": "6a1ee79bf63922472ca7f496d49081c85573e2f5e12006b370c9c647431253aa",
+      "bytes": 2328320,
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "canonical public direction hash retained; private execution context omitted",
-      "promptSha256": "28efa27778fa41bd25761a506f47b9a32a9a120a6fca09acd0819828b3f9c26c",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": { "name": "built-in image generation" },
-        "mode": "generate",
-        "outputSha256": "73396a77c4e01c009dc3e6155967fc36049f9a8e086a927fe121a65c8e19be05"
+        "outputSha256": "6a1ee79bf63922472ca7f496d49081c85573e2f5e12006b370c9c647431253aa"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "authored_and_independently_reviewed",
         "prototype_billboard": false,
@@ -133,19 +115,18 @@
       "rank": "support",
       "role": "concept_master",
       "path": "assets/characters/npcs/remaining-hands/nima-sorn-keeper-of-one-shadow-v1.png",
-      "sha256": "db9056d7dba31776eb0e9d2e22588f73af0472610b7cb3635eb3e823d8ea1366",
-      "bytes": 1791218,
-      "dimensions": { "width": 1024, "height": 1536 },
+      "sha256": "fb3da22ec2a309ca4f624e1c15a439f66c699a643cb3269c8338cf14e26df5cb",
+      "bytes": 2137320,
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "canonical public direction hash retained; private execution context omitted",
-      "promptSha256": "ce2d58b8f858e89f28ea6e269e762f7db273f1d2d3f16e832effa43fa7650bce",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": { "name": "built-in image generation" },
-        "mode": "reference edit",
-        "outputSha256": "db9056d7dba31776eb0e9d2e22588f73af0472610b7cb3635eb3e823d8ea1366"
+        "outputSha256": "fb3da22ec2a309ca4f624e1c15a439f66c699a643cb3269c8338cf14e26df5cb"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "authored_and_independently_reviewed",
         "prototype_billboard": false,
@@ -160,19 +141,18 @@
       "rank": "support",
       "role": "concept_master",
       "path": "assets/characters/npcs/remaining-hands/oren-lusk-last-calendarer-v1.png",
-      "sha256": "2b9d9acd89f9a2781d3ca099ca097fa601098b59ca6cbd3b31a2b991988715e8",
-      "bytes": 2062400,
-      "dimensions": { "width": 1024, "height": 1536 },
+      "sha256": "39fe784be74a616e6b12c9f6afede678d8baccb4bc7c15aa3f1b353bfc2ddb44",
+      "bytes": 2537058,
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "canonical public direction hash retained; private execution context omitted",
-      "promptSha256": "20dca322cb8a0eb5e9a0776d1a42c3034c30006e837652d35646cb85284f0144",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": { "name": "built-in image generation" },
-        "mode": "generate",
-        "outputSha256": "2b9d9acd89f9a2781d3ca099ca097fa601098b59ca6cbd3b31a2b991988715e8"
+        "outputSha256": "39fe784be74a616e6b12c9f6afede678d8baccb4bc7c15aa3f1b353bfc2ddb44"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "authored_and_independently_reviewed",
         "prototype_billboard": false,

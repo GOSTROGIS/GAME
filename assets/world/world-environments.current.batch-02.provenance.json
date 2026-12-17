@@ -11,8 +11,8 @@
       "rank": "regional",
       "role": "environment_keyframe",
       "path": "assets/world/hearthmere-hold.png",
-      "sha256": "7f17a219ef090f7d3c20e22ab24275a9c39483c4d3c89a8297ef4ef006258b3c",
-      "bytes": 2635313,
+      "sha256": "4980dcf43be4d91fbaf484cc0476215108e698bfe27e21dd7ce3c07f14bb2c72",
+      "bytes": 2724219,
       "dimensions": {
         "width": 1672,
         "height": 941
@@ -27,7 +27,7 @@
           "name": "built-in image generation"
         },
         "mode": "new image",
-        "outputSha256": "7f17a219ef090f7d3c20e22ab24275a9c39483c4d3c89a8297ef4ef006258b3c"
+        "outputSha256": "4980dcf43be4d91fbaf484cc0476215108e698bfe27e21dd7ce3c07f14bb2c72"
       },
       "sourceReferences": [],
       "maturity": {
@@ -44,8 +44,8 @@
       "rank": "regional",
       "role": "environment_keyframe",
       "path": "assets/world/dunmire-causeway.png",
-      "sha256": "f5f7d5c22da1cb175bfc9da6777ba05c9092f60d6c813b92c4c46b6633f99702",
-      "bytes": 2502840,
+      "sha256": "0c86d8df5916448ee62016776a460259e8dff59eabf99a829eb352053298ee8c",
+      "bytes": 2708259,
       "dimensions": {
         "width": 1672,
         "height": 941
@@ -60,7 +60,7 @@
           "name": "built-in image generation"
         },
         "mode": "new image",
-        "outputSha256": "f5f7d5c22da1cb175bfc9da6777ba05c9092f60d6c813b92c4c46b6633f99702"
+        "outputSha256": "0c86d8df5916448ee62016776a460259e8dff59eabf99a829eb352053298ee8c"
       },
       "sourceReferences": [],
       "maturity": {
@@ -77,8 +77,8 @@
       "rank": "regional",
       "role": "environment_keyframe",
       "path": "assets/world/cinderward-foundry.png",
-      "sha256": "37de3ab742e5368998d6a215ebaa4b96fccfe1d15aeb73e02e5a8b4936c077fa",
-      "bytes": 2621620,
+      "sha256": "9220f010be471273f8ddc4cde9c0a9a51e3fc24c7a8774541e3ee521c06a8f07",
+      "bytes": 2725209,
       "dimensions": {
         "width": 1672,
         "height": 941
@@ -93,7 +93,7 @@
           "name": "built-in image generation"
         },
         "mode": "versioned reference edit",
-        "outputSha256": "37de3ab742e5368998d6a215ebaa4b96fccfe1d15aeb73e02e5a8b4936c077fa"
+        "outputSha256": "9220f010be471273f8ddc4cde9c0a9a51e3fc24c7a8774541e3ee521c06a8f07"
       },
       "sourceReferences": [],
       "maturity": {
@@ -110,8 +110,8 @@
       "rank": "regional",
       "role": "environment_keyframe",
       "path": "assets/world/hollow-abbey-nave.png",
-      "sha256": "d79488872142049443b55ef98532470d632dba9bd9ae5e90ba02bd8403e7bc3b",
-      "bytes": 2555875,
+      "sha256": "1c7f746009ba9ad15f067abcb9c9f419c61a128539d23798f52cfa1a9dea82aa",
+      "bytes": 2718898,
       "dimensions": {
         "width": 1672,
         "height": 941
@@ -126,7 +126,7 @@
           "name": "built-in image generation"
         },
         "mode": "new image",
-        "outputSha256": "d79488872142049443b55ef98532470d632dba9bd9ae5e90ba02bd8403e7bc3b"
+        "outputSha256": "1c7f746009ba9ad15f067abcb9c9f419c61a128539d23798f52cfa1a9dea82aa"
       },
       "sourceReferences": [],
       "maturity": {
@@ -167,7 +167,7 @@
       "sourceReferences": [
         {
           "path": "assets/world/dunmire-causeway.png",
-          "sha256": "f5f7d5c22da1cb175bfc9da6777ba05c9092f60d6c813b92c4c46b6633f99702",
+          "sha256": "0c86d8df5916448ee62016776a460259e8dff59eabf99a829eb352053298ee8c",
           "role": "same_world_material_reference_only"
         }
       ],
@@ -219,7 +219,7 @@
         },
         {
           "path": "assets/world/dunmire-causeway.png",
-          "sha256": "f5f7d5c22da1cb175bfc9da6777ba05c9092f60d6c813b92c4c46b6633f99702",
+          "sha256": "0c86d8df5916448ee62016776a460259e8dff59eabf99a829eb352053298ee8c",
           "role": "same_world_material_reference_only"
         }
       ],

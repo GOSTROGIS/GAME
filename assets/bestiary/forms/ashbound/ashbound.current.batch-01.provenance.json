@@ -19,16 +19,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "f7a45ecfe869092745de40b7288556b4a846a72ce014c9feb80e157e6b7b6175"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -51,18 +45,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "transparent",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "11c76c4cfbe56cb675a985da28be8e3a194b9b666d260d65fe0871af90e592d8",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "4c670e802ace5155805981cba88bebbdb25bd0b02bcb2e5236ee90d06bf5feed"
       },
-      "sourceReferences": [
-        "assets/bestiary/forms/ashbound/ash-tenant-v1.png"
-      ],
       "maturity": {
         "concept_master": false,
         "prototype_billboard": "alpha_validated_concept_reference",
@@ -85,16 +71,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "ccc4e4140841b4bfacc7e680deba592f9db3dfa90cda500e645ddbd79abf9fe5"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -117,16 +97,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "bb7687ab0d1352a496974cac99d88ba58b238a1cc416a5aa61e49e990aa5ef8a"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -149,16 +123,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "b60057fe8906e7689135ff60f87413a2a2a2efa6d9058eefb68b8ed3bfd8d860"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -181,16 +149,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "65fb9b25c9f7518de525bb6cbaf4823311121b58f90e2631344a4ea6895a32eb"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -213,16 +175,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "f1129a280cc24440bd887bf506ab1f95a11827993071c71cfdc6b7fb5cc9a9ef"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -245,16 +201,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "328a0319d9c7661497df6c5e7d1c2bc1546344c5ce88ae317c7522faf20d50cc"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -277,16 +227,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "a40fb4719df18b0e276813bc79e13c15908a9010f83171d160fd469ddd2bb2bc"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -309,16 +253,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "1783289a73dae9df2cf6c9486e6585fbcd770aaa979237010fbd6c4547f66f2c"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -341,16 +279,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "9d08dc62ba4851da58d410326adaae2b683b8ac4c54d9db6d5bbf08a3d560da0"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,

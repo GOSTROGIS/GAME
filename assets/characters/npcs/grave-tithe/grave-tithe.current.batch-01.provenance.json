@@ -18,18 +18,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "transparent",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "11c76c4cfbe56cb675a985da28be8e3a194b9b666d260d65fe0871af90e592d8",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "5ed242f6356eaf9ce9e401462cef6b43e022a93c13e0d78b3bbeff4a50091295"
       },
-      "sourceReferences": [
-        "assets/characters/npcs/grave-tithe/garran-low-v1.png"
-      ],
       "maturity": {
         "concept_master": false,
         "prototype_billboard": "alpha_validated_concept_reference",
@@ -51,16 +43,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "f3bad063fdaf0d071557e267577d5d08e63a2ab79dbb5264e6e09fefb3d9bbd8"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -82,18 +68,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "transparent",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "11c76c4cfbe56cb675a985da28be8e3a194b9b666d260d65fe0871af90e592d8",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "17ab43bf5079436f7d78da7ca31428cd8a7092f99f2cac8f61ad78122fd0385e"
       },
-      "sourceReferences": [
-        "assets/characters/npcs/grave-tithe/ilse-crow-v1.png"
-      ],
       "maturity": {
         "concept_master": false,
         "prototype_billboard": "alpha_validated_concept_reference",
@@ -115,16 +93,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "3ca8183cc73e1c82d0effcc37ef80252e28dceaf206483a5c638f5aa812be374"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -146,18 +118,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "transparent",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "11c76c4cfbe56cb675a985da28be8e3a194b9b666d260d65fe0871af90e592d8",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "78b5e26a84c3b3191a4cf722c04add5745c33f4626f7b00ab491e651fd75b9be"
       },
-      "sourceReferences": [
-        "assets/characters/npcs/grave-tithe/mott-vane-v1.png"
-      ],
       "maturity": {
         "concept_master": false,
         "prototype_billboard": "alpha_validated_concept_reference",
@@ -179,16 +143,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "f606f88d1605be7db09d8ec988af427718ff4af38a8d49b36272db0968a7e254"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -210,18 +168,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "transparent",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "11c76c4cfbe56cb675a985da28be8e3a194b9b666d260d65fe0871af90e592d8",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "9be8409bc155df3823a36e901af54eb65489a2ca56ff3c75ffa90ceba66900d6"
       },
-      "sourceReferences": [
-        "assets/characters/npcs/grave-tithe/netta-aster-v1.png"
-      ],
       "maturity": {
         "concept_master": false,
         "prototype_billboard": "alpha_validated_concept_reference",
@@ -243,16 +193,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "c009cbb50dde9ad9867727908bf7a03a312cf1779b9e46a861d7b6dbf500d897"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -274,18 +218,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "transparent",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "11c76c4cfbe56cb675a985da28be8e3a194b9b666d260d65fe0871af90e592d8",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "d98af250d8ef3c0058298875ce3c316a7d14a3d8fa033b5966d8985424e43e00"
       },
-      "sourceReferences": [
-        "assets/characters/npcs/grave-tithe/orris-pale-v1.png"
-      ],
       "maturity": {
         "concept_master": false,
         "prototype_billboard": "alpha_validated_concept_reference",
@@ -307,16 +243,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "796d32c39a0098a9da25c0c4b17291040fc29c2aac526e5de0977023e3fda56e"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,
@@ -338,18 +268,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "transparent",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "11c76c4cfbe56cb675a985da28be8e3a194b9b666d260d65fe0871af90e592d8",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "58855fae038aa319a3eea6c612a93a325b256dc0dbc895771b528218cb29cb8f"
       },
-      "sourceReferences": [
-        "assets/characters/npcs/grave-tithe/sera-dusk-v1.png"
-      ],
       "maturity": {
         "concept_master": false,
         "prototype_billboard": "alpha_validated_concept_reference",
@@ -371,16 +293,10 @@
       },
       "colorSpace": "sRGB",
       "alphaPolicy": "opaque",
-      "promptAvailability": "recovered owner-authorized project original; original prompt packet unavailable",
-      "promptSha256": "c765abd2250ae47c15c661517d8e1f6263dd5837c4141493d5f9b6179b5c03c1",
+      "promptAvailability": "withheld",
       "generation": {
-        "tool": {
-          "name": "project asset recovery"
-        },
-        "mode": "content-addressed project recovery",
         "outputSha256": "1105c2365afef821b895757c04c0b869ae6076e6c6fac72e65d40124940219ee"
       },
-      "sourceReferences": [],
       "maturity": {
         "concept_master": "recovered_and_independently_reviewed",
         "prototype_billboard": false,

@@ -49,7 +49,7 @@ Public art provenance is split by release scope: `world-environments.current.bat
 
 ### `hearthmere-hold.png`
 
-SHA-256 `7f17a219ef090f7d3c20e22ab24275a9c39483c4d3c89a8297ef4ef006258b3c`; 1672×941; approved regional direction.
+SHA-256 `4980dcf43be4d91fbaf484cc0476215108e698bfe27e21dd7ce3c07f14bb2c72`; 1672×941; approved regional direction.
 
 Stylized production environment reference for Hearthmere Hold: the last warm-spring refuge, wet slate streets, banked braziers, clay name tablets, a repaired palisade and bell tower, with layered routes readable for level design. Cold rainy blue dusk contrasted by ember warmth; 16:9; no text, labels, interface, or watermark.
 
@@ -61,19 +61,19 @@ Player-height inhabited baseline for `site.hearthmere`: exactly eight ordinary r
 
 ### `dunmire-causeway.png`
 
-SHA-256 `f5f7d5c22da1cb175bfc9da6777ba05c9092f60d6c813b92c4c46b6633f99702`; 1672×941; approved regional direction.
+SHA-256 `0c86d8df5916448ee62016776a460259e8dff59eabf99a829eb352053298ee8c`; 1672×941; approved regional direction.
 
 Stylized production environment reference for the Dunmire Causeway over a drowned parish: broken raised road, submerged rooftops and vestry, blackwater, reeds, salt shelves, guide lanterns, ambush pockets, gathering routes, and a clear distant landmark. Teal-gray marsh atmosphere; 16:9; no text, labels, interface, or watermark.
 
 ### `cinderward-foundry.png`
 
-SHA-256 `37de3ab742e5368998d6a215ebaa4b96fccfe1d15aeb73e02e5a8b4936c077fa`; 1672×941; approved regional direction.
+SHA-256 `9220f010be471273f8ddc4cde9c0a9a51e3fc24c7a8774541e3ee521c06a8f07`; 1672×941; approved regional direction.
 
 Stylized production environment reference for a breathing royal bell-metal foundry overtaken by glasswood: furnace arena, slag canals, chain lifts, gantries, cisterns, mining routes, and readable shortcut loops. Ash blue and furnace orange; 16:9; no text, labels, interface, or watermark. Final edit removed every overlay, inset diagram, label, arrow, border, and text while preserving the environment.
 
 ### `hollow-abbey-nave.png`
 
-SHA-256 `d79488872142049443b55ef98532470d632dba9bd9ae5e90ba02bd8403e7bc3b`; 1672×941; approved regional direction.
+SHA-256 `1c7f746009ba9ad15f067abcb9c9f419c61a128539d23798f52cfa1a9dea82aa`; 1672×941; approved regional direction.
 
 Stylized production environment reference for Hollow Abbey's Mute Nave: tongueless saint carvings, rain falling through the roof, resonant burial urns, side aisles, upper traversal, a crypt route, and eclipse light. Readable encounter lanes; 16:9; no text, labels, interface, or watermark.
 
