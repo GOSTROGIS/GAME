@@ -1,3 +1,4 @@
+import {existsSync} from 'node:fs';
 import {receipts} from './production-receipts.mjs';
 import { registerHooks } from 'node:module';
 import assert from 'node:assert/strict';
@@ -13,6 +14,12 @@ const hook=registerHooks({resolve(name,context,next){
 const {beastArts}=await import('../../site/fight/beast-arts.mjs');
 hook.deregister();
 const production=process.argv[2]??'../GAME-production/actor-production';
+// These checks read the separate actor-production checkout. Without it there
+// is nothing to check, so say so plainly and stop instead of failing on a path.
+if(!existsSync(production)){
+  console.log('test-beast-arts skipped: no actor-production checkout at '+production+'. Pass its path as the first argument.');
+  process.exit(0);
+}
 const checked=await receipts('test-beast-arts',production,[
   'socket-body.mjs','../../site/fight/beast-arts.mjs','../../site/fight/disciplines.mjs',
   '../../site/fight/stats.mjs','../../site/fight/warden-arts.json'
