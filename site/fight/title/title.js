@@ -18,7 +18,11 @@ const groups=[['origins','Origins'],['people','Factionless'],['cast','Cast'],['r
 const groupName=Object.fromEntries(groups);
 const places={yard:'The Sill Yard',dungeon:'Dungeon floor',hub:'March map',journal:'Field journal',lab:'Atmosphere lab'};
 const bodyName=id=>fighters[id]?.name??id;
-const portraitOf=id=>fighters[id]?.key?`../../models/portraits/${fighters[id].key.replace('/','-')}.webp`:null;
+// A painting where the site has one: the archive's, then the roster's.
+const portraitsOf=id=>[
+  fighters[id]?.key&&`../../models/portraits/${fighters[id].key.replace('/','-')}.webp`,
+  `../../march-roster/portraits/${id}.webp`,
+].filter(Boolean);
 
 function playtime(ms){
   const minutes=Math.floor(ms/60000),hours=Math.floor(minutes/60);
@@ -51,7 +55,7 @@ async function refreshMenu(){
   const list=await slots.list(),last=await slots.last();
   const lastMeta=list.find(m=>m.id===last)??list[0];
   find('continue').disabled=!lastMeta;
-  find('continue-note').textContent=lastMeta?`${lastMeta.name??bodyName(lastMeta.body)} · ${describe(lastMeta)}`:'No saves yet';
+  find('continue-note').textContent=lastMeta?(lastMeta.name&&lastMeta.name!==bodyName(lastMeta.body)?lastMeta.name+' · ':'')+describe(lastMeta):'No saves yet';
   find('load').disabled=!list.length;
   find('load-note').textContent=list.length?`${list.length} ${list.length===1?'save':'saves'}`:'';
   find('quit').hidden=!shell.features.quit;
@@ -140,9 +144,12 @@ function pick(key){
   find('body-name').textContent=f.name;
   find('body-group').textContent=groupName[f.group]??'The Sill Yard';
   find('body-region').textContent=f.region??'';
-  const frame=find('portrait'),src=portraitOf(key);
-  frame.replaceChildren();frame.classList.toggle('empty',!src);
-  if(src){const img=new Image();img.alt='';img.src=src;img.onerror=()=>frame.classList.add('empty');frame.append(img);}
+  const frame=find('portrait'),sources=portraitsOf(key);
+  frame.replaceChildren();frame.classList.add('empty');
+  const img=new Image();img.alt='';
+  img.onload=()=>{if(chosen===key)frame.classList.remove('empty');};
+  img.onerror=()=>{if(sources.length)img.src=sources.shift();};
+  img.src=sources.shift();frame.append(img);
 }
 find('make').addEventListener('submit',async e=>{
   e.preventDefault();
