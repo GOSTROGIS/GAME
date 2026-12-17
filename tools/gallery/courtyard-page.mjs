@@ -168,6 +168,31 @@ if(mode==='test'){
   assert(bout.over&&bout.hudGone,'the duel ended and the bars went away');
   assert.match(bout.toast,/Alma Tern yields/);
   assert((await marks())>marksBefore,'a win in the ring pays marks');
+  // Each art shows as itself: Crush, Dart and Sigil play their own clips, a
+  // dart flies and a sigil lands, instead of every art swinging like melee.
+  const arts=await page.evaluate(async()=>{
+    courtyard.startDuel('alma_tern');
+    for(let i=0;i<600&&courtyard.duel?.phase!=='playing';i++)await new Promise(r=>setTimeout(r,50));
+    const out={};
+    for(const [code,art] of [['KeyQ','Crush'],['KeyE','Dart'],['KeyR','Sigil']]){
+      const [mine,theirs]=courtyard.duel.actors;
+      Object.assign(theirs,{x:mine.x+3.5,z:mine.z,hp:theirs.stats.hp,cooldown:9,clip:'Idle'});
+      Object.assign(mine,{stamina:100,focus:100,cooldown:0,clip:'Idle',evade:0});
+      let clip=null,shots=0,marks=0;
+      dispatchEvent(new KeyboardEvent('keydown',{code}));
+      for(let i=0;i<40;i++){courtyard.frame(30+i/60);if(courtyard.poseClip===art)clip=art;shots=Math.max(shots,courtyard.duel.projectiles.length);marks=Math.max(marks,courtyard.duel.sigils.length);}
+      dispatchEvent(new KeyboardEvent('keyup',{code}));
+      for(let i=0;i<60;i++)courtyard.frame(31+i/60);
+      out[art]={clip,shots,marks};
+    }
+    courtyard.duel.phase='yielded';courtyard.endDuel();
+    return out;
+  });
+  assert.equal(arts.Crush.clip,'Crush','Crush plays its own clip');
+  assert.equal(arts.Dart.clip,'Dart','Dart plays its own clip');
+  assert(arts.Dart.shots>0,'a dart flies');
+  assert.equal(arts.Sigil.clip,'Sigil','Sigil plays its own clip');
+  assert(arts.Sigil.marks>0,'a sigil lands');
   const yielded=await page.evaluate(async()=>{
     courtyard.startDuel('alma_tern');
     for(let i=0;i<600&&courtyard.duel?.phase!=='playing';i++)await new Promise(r=>setTimeout(r,50));

@@ -6,6 +6,7 @@ import { createAtmosphere } from '../world/atmosphere.mjs';
 import { createFollowCamera } from '../world/camera.mjs';
 import { createGovernor } from '../world/quality.mjs';
 import { presetFor } from '../world/presets.mjs';
+import { combatView } from '../combat-view.mjs';
 import { createRigs } from '../world/rigs.mjs';
 import { fighters, opponents } from '../encounter.mjs';
 import { buildRoster, paintPortrait, groupName } from '../roster.mjs';
@@ -49,6 +50,9 @@ const governor=createGovernor({locked:params.get('quality')});
 const dressing=new T.Group(),actorsRoot=new T.Group();
 world.scene.add(dressing,actorsRoot);
 const rigs=createRigs({actorsRoot});
+// Darts, sigils and the guard ward, the same ornaments the duel page draws,
+// so a ranged or magic art reads as one and not as another swing.
+const drawCombat=combatView(world.scene);
 const flickers=[];
 
 // The gate to the March in the south wall and the stair down in the north.
@@ -77,7 +81,7 @@ dressing.add(arch(gatePoint,null,true));
 const walkSpeed=3.4;
 const explorer={x:courtyard.start.x,z:courtyard.start.z,angle:Math.PI,clip:'Idle',version:0,stats:{yaw:fighters[wearer].yaw??0}};
 let me=null,paused=false;
-rigs.viewOrStandIn(wearer).then(async v=>{me=v;actorsRoot.add(v.root);await dressUp(v);api.ready=true;challenge();}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
+rigs.viewOrStandIn(wearer,{arts:true}).then(async v=>{me=v;actorsRoot.add(v.root);await dressUp(v);api.ready=true;challenge();}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
 
 const store=createStore(storage);
 const save=store.load();
@@ -298,6 +302,7 @@ function frame(t,dt){
   const [mine,theirs]=duel?duel.actors:[explorer];
   if(me)rigs.pose(me,mine,dt);
   if(foeView&&theirs)rigs.pose(foeView,theirs,dt);
+  drawCombat(duel?{player:mine,enemy:theirs,phase:duel.phase,projectiles:duel.projectiles,sigils:duel.sigils}:{player:explorer,enemy:explorer,phase:'ready',projectiles:[],sigils:[]});
   follow.update(duel?[mine,theirs]:[explorer],dt);
   world.update(t,dt,{x:mine.x,z:mine.z},follow.camera,mine);
   if(duel){
@@ -332,5 +337,7 @@ const api=window.courtyard={
   // Tests and screenshots: walk to a station, then draw a frame.
   goto(id){const s=courtyard.stations.find(x=>x.id===id);explorer.x=s.x;explorer.z=s.z+(s.id==='gate'?-1:1);explorer.version++;},
   frame(t,dt=1/60){frame(t,dt);},
+  // The clip the character's model plays, for tests: an art plays its own.
+  get poseClip(){return me?.clip??null;},
   get prompt(){return $('prompt').hidden?null:$('prompt').querySelector('span').textContent;},
 };

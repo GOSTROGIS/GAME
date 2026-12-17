@@ -9,6 +9,7 @@ import { createGovernor } from '../world/quality.mjs';
 import { presetFor } from '../world/presets.mjs';
 import { disposeTree } from '../world/dispose.mjs';
 import { createRigs } from '../world/rigs.mjs';
+import { combatView } from '../combat-view.mjs';
 import { fighters } from '../encounter.mjs';
 import { createParty, stepParty, room as roomSizes } from '../sim/party.mjs';
 import { generateFloor, neighbours } from '../sim/floor.mjs';
@@ -125,6 +126,8 @@ const applyWorld=()=>world.apply(presetFor(floor.region),governor.tier,follow.ca
 // Rigs come from world/rigs.mjs, shared with the courtyard.
 const rigKit=createRigs({actorsRoot,onStandIn:()=>toast('A foe arrives in borrowed shape.')});
 const {rig,view,viewOrStandIn,release,pose}=rigKit;
+// Darts, sigils and the guard ward, so each art shows what it is.
+const drawCombat=combatView(world.scene);
 
 function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
@@ -222,7 +225,7 @@ async function enterRoom(fromRoom){
   const job=(async()=>{
     // The Warden stands in the room at once. Foes join as their rigs arrive,
     // and the fight waits for them.
-    const warden=await viewOrStandIn(wearer);
+    const warden=await viewOrStandIn(wearer,{arts:true});
     views.set('warden',warden);actorsRoot.add(warden.root);
     if(awake){
       const gear=protection(readOutfit(wearer,'player',ownedSet(save)),wearer);
@@ -453,6 +456,9 @@ function frame(t,dt){
     if(!a.downed)points.push(a);
   }
   if(!points.length)points.push(explorer);
+  if(fight){const mine=fight.actors[0],foe=fight.actors.find(a=>a.side==='foes'&&!a.downed)??fight.actors.find(a=>a.side==='foes');
+    drawCombat({player:mine,enemy:foe,phase:fight.phase,projectiles:fight.projectiles,sigils:fight.sigils});}
+  else drawCombat({player:explorer,enemy:explorer,phase:'ready',projectiles:[],sigils:[]});
   follow.update(points,dt);
   const me=points[0];
   world.update(t,dt,{x:me.x,z:me.z},follow.camera,me);

@@ -3,6 +3,13 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as cloneRig } from 'three/addons/utils/SkeletonUtils.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { fighters } from '../encounter.mjs';
+import { disciplines } from '../disciplines.mjs';
+import { humanArts } from '../human-arts.mjs';
+import { beastArts } from '../beast-arts.mjs';
+
+// The clip each art plays. Without these a Crush, a Dart and a Sigil all
+// played the plain Attack swing, so every art looked like melee.
+export const techniques=Object.freeze({melee:'Crush',ranged:'Dart',magic:'Sigil'});
 
 // Rigs, loaded once per fighter and cloned for each actor that uses it. The
 // dungeon and the courtyard share this. Catalog rigs are large and slow to
@@ -65,7 +72,9 @@ export function createRigs({actorsRoot,onStandIn}={}){
     rigs.set(id,job);
     return job;
   }
-  async function view(fighterId){
+  // arts: build the Crush, Dart and Sigil clips, for a fighter the player or
+  // a follower controls. Foes use their own authored attacks.
+  async function view(fighterId,{arts=false}={}){
     const g=await rig(fighterId),spec=fighters[fighterId];
     const model=cloneRig(g.scene),root=new T.Group();
     const box=new T.Box3().setFromObject(model),size=box.getSize(new T.Vector3()),c=box.getCenter(new T.Vector3());
@@ -76,14 +85,20 @@ export function createRigs({actorsRoot,onStandIn}={}){
     root.add(model);
     const mixer=new T.AnimationMixer(model),actions={};
     for(const clip of g.animations)actions[clip.name]=mixer.clipAction(clip);
+    if(arts){
+      try{
+        const extra=disciplines(fighterId).length===3?humanArts(fighterId,model,spec?.yaw,g.animations):beastArts(fighterId,model,g.animations);
+        for(const clip of extra)actions[clip.name]=mixer.clipAction(clip);
+      }catch(error){console.warn('No art clips for '+fighterId+': '+error.message);}
+    }
     return {root,mixer,actions,current:null,clip:null,version:-1};
   }
-  async function viewOrStandIn(fighterId){
-    try{return await view(fighterId);}
+  async function viewOrStandIn(fighterId,options){
+    try{return await view(fighterId,options);}
     catch(error){
       console.warn('Rig for '+fighterId+' failed, standing in: '+error.message);
       onStandIn?.(fighterId);
-      return view(standIn);
+      return view(standIn,options);
     }
   }
   // A clone shares geometry and materials with its rig, which stay loaded for
@@ -100,7 +115,9 @@ export function createRigs({actorsRoot,onStandIn}={}){
   function pose(v,a,dt){
     v.root.position.set(a.x,0,a.z);
     v.root.rotation.y=a.angle-(a.stats?.yaw??0)*Math.PI/180;
-    const clip=a.downed?'Yield':a.clip;
+    // An art plays its own clip when the rig has one.
+    const art=!a.downed&&a.clip==='Attack'&&techniques[a.style]&&v.actions[techniques[a.style]]?techniques[a.style]:null;
+    const clip=a.downed?'Yield':art??a.clip;
     if(v.clip!==clip||v.version!==a.version){
       const next=v.actions[clip]??v.actions.Idle;
       if(next){
@@ -111,6 +128,14 @@ export function createRigs({actorsRoot,onStandIn}={}){
         v.current=next;
       }
       v.clip=clip;v.version=a.version;
+    }
+    // An art clip runs at the art's own tempo, the way the duel page plays
+    // it: half the clip up to impact, the other half through recovery.
+    if(art&&v.current&&a.stats?.impact){
+      v.current.setEffectiveTimeScale(0);
+      const {impact,attack}=a.stats;
+      const fraction=a.age<impact?.5*a.age/impact:.5+.5*(a.age-impact)/Math.max(1/60,attack-impact);
+      v.current.time=Math.min(1,fraction)*v.current.getClip().duration;
     }
     v.mixer.update(dt);
   }
