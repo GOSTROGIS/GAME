@@ -127,7 +127,7 @@ function step(dt){
     else if(pressed.has('up'))buttons[(at-1+buttons.length)%buttons.length]?.focus();
     return;
   }
-  if(pressed.has('back')){go('../');return;}
+  if(pressed.has('back')){go('../courtyard/');return;}
   if(pressed.has('confirm')&&walker.k>=1){openPanel();return;}
   if(walker.k<1)return;
   for(const dir of ['left','right','up','down'])

@@ -1,0 +1,17 @@
+/* The courtyard reuses the dungeon's sheet for the stage, header, toast and
+   stash panel. These add the station prompt and the way back to the title. */
+#menu{position:fixed;right:var(--safe-x);top:var(--safe-y)}
+#menu a{display:inline-flex;align-items:center;min-height:var(--read-control-h);padding:0 var(--read-pad);font:var(--read-button);letter-spacing:var(--track-card);
+  color:var(--text-body);background:var(--option-bg);border:thin solid var(--border-hairline);text-decoration:none}
+#menu a:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
+#help{top:auto;bottom:var(--safe-y)}
+#prompt{position:fixed;left:50%;bottom:calc(var(--safe-y) + var(--read-slot));transform:translateX(-50%);display:flex;gap:var(--read-gap);align-items:center;
+  padding:var(--read-gap) var(--read-pad);font:var(--read-title);color:var(--text-display);background:var(--modal-bg);border:thin solid var(--border-accent);box-shadow:var(--shadow-modal);pointer-events:none}
+#prompt[hidden]{display:none}
+#prompt kbd{display:inline-block;min-width:var(--read-control-h);padding:0 var(--read-gap);text-align:center;font:var(--read-key);color:var(--text-body);
+  background:var(--kbd-bg);border:thin solid var(--kbd-edge);border-radius:var(--radius-kbd);box-shadow:var(--shadow-kbd)}
+@media (pointer:coarse),(max-width:760px){
+  #menu{top:calc(var(--safe-y) + var(--space-13))}
+  #prompt{bottom:auto;top:30%;font:var(--read-label)}
+  #prompt kbd{display:none}
+}

@@ -28,6 +28,12 @@ const chooser=find('opponent'),region=find('region'),tier=find('tier');
 const player=find('player'),playerRegion=find('player-region'),playerTier=find('player-tier');
 const saveKey='hollow-march:yard-player:v1';
 const params=new URLSearchParams(location.search);
+let openedPanel=false;
+// Sent here from the courtyard: the way back leads first in the header.
+if(params.get('from')==='courtyard'){
+  const back=document.createElement('a');back.href='courtyard/';back.textContent='Back to the courtyard';back.className='back-courtyard';
+  document.querySelector('header')?.prepend(back);
+}
 for(const [id,label] of [['origins','Origins'],['people','Factionless'],['cast','Cast'],['register','Registers'],['enemies','March beasts'],['mutants','The Washhouse Kin'],['bosses','Bosses'],['bestiary','Field guide']]){
   const group=document.createElement('optgroup');
   group.label=label;
@@ -543,6 +549,12 @@ async function boot(){
       arc.geometry.rotateZ(-Math.PI/2);arc.geometry.rotateX(-Math.PI/2);
       ready=true;start.disabled=reset.disabled=false;start.onclick=play;
       dialog('Hold the yard',stats.brief,'Enter the yard');
+      // A courtyard station sent the player here for one panel: open it.
+      const panel=params.get('panel');
+      if(panel&&!openedPanel){
+        openedPanel=true;
+        (panel==='gear'?document.querySelector('#wardrobe button'):panel==='growth'?document.getElementById('growth'):null)?.click();
+      }
     }catch(error){
       if(signal.aborted)return;
       controller.abort();

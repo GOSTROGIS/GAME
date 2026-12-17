@@ -2,14 +2,12 @@ import { storage, shell } from '../platform/boot.mjs';
 import { createPlayPad, trackDevice } from '../platform/input.mjs';
 import { createTouchControls } from '../platform/touch.mjs';
 import * as T from 'three';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { clone as cloneRig } from 'three/addons/utils/SkeletonUtils.js';
-import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { createAtmosphere } from '../world/atmosphere.mjs';
 import { createFollowCamera } from '../world/camera.mjs';
 import { createGovernor } from '../world/quality.mjs';
 import { presetFor } from '../world/presets.mjs';
 import { disposeTree } from '../world/dispose.mjs';
+import { createRigs } from '../world/rigs.mjs';
 import { fighters } from '../encounter.mjs';
 import { createParty, stepParty, room as roomSizes } from '../sim/party.mjs';
 import { generateFloor, neighbours } from '../sim/floor.mjs';
@@ -68,6 +66,7 @@ const walkSpeed=3.4,doorReach=1.4,restReach=2.6;
 // above the node's tier clears the node. A story route moves floor by floor,
 // and its last floor finishes the route and clears its home node.
 const fromMap=params.get('from')==='map';
+const fromCourtyard=params.get('from')==='courtyard';
 const marchMap=fetch('../data/map.json').then(r=>r.ok?r.json():null).catch(()=>null);
 const storyIndex=Number(params.get('floor')??0);
 const storyRoute=floor.story?storyRoutes.find(d=>d.id===floor.story.route):null;
@@ -121,107 +120,9 @@ function resize(){
 }
 const applyWorld=()=>world.apply(presetFor(floor.region),governor.tier,follow.camera,layout);
 
-// Rigs, loaded once per fighter and cloned for each actor that uses it.
-// Catalog rigs are large and slow to fetch, so their bytes are kept in the
-// browser's Cache Storage after the first visit. The SHA-256 check runs on
-// cached bytes too, so a stale or damaged copy is fetched again.
-const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder),rigs=new Map(),rigCache='hollow-march-rigs-v1';
-const sha=async bytes=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
-// Lossless compressed copies, about half the size, built by
-// tools/gallery/web-rigs.mjs and listed by the hash of the rig they copy.
-// Without a manifest, or for a rig it does not list, the page loads the
-// source as before. A copy is used only if its own hash checks out.
-const copies=fetch('../rigs/manifest.json').then(r=>r.ok?r.json():{rigs:{}}).catch(()=>({rigs:{}}));
-async function cached(url,expect){
-  const store=await globalThis.caches?.open(rigCache).catch(()=>null);
-  const hit=await store?.match(url);
-  if(hit){
-    const bytes=await hit.arrayBuffer();
-    if(await sha(bytes)===expect)return bytes;
-    await store.delete(url);
-  }
-  const response=await fetch(url);
-  if(!response.ok)throw Error('Model download failed ('+response.status+')');
-  const bytes=await response.arrayBuffer();
-  if(await sha(bytes)!==expect)throw Error('Wrong revision of '+url);
-  await store?.put(url,new Response(bytes.slice(0),{headers:{'content-type':'model/gltf-binary'}})).catch(()=>{});
-  return bytes;
-}
-async function copyOf(sourceSha){
-  const entry=sourceSha&&(await copies).rigs?.[sourceSha];
-  if(!entry)return null;
-  // Catalog copies live in LFS and carry their own pinned url. The page's
-  // own copies sit next to the manifest.
-  try{return await cached(entry.url??new URL('../rigs/'+entry.file,location.href).href,entry.sha256);}
-  catch(error){console.warn('Compressed rig unusable, loading the source: '+error.message);return null;}
-}
-async function rigBytes(id){
-  const spec=fighters[id];
-  if(spec?.key)return await copyOf(spec.sha256)??await cached(spec.url,spec.sha256);
-  const local=(await copies).local?.[id];
-  const copy=await copyOf(local);
-  if(copy)return copy;
-  const response=await fetch('../assets/'+id+'.glb');
-  if(!response.ok)throw Error('Model download failed ('+response.status+')');
-  return response.arrayBuffer();
-}
-function rig(id){
-  if(rigs.has(id))return rigs.get(id);
-  const job=rigBytes(id).then(bytes=>loader.parseAsync(bytes,''));
-  // A failed rig is forgotten so a later room can try it again.
-  job.catch(()=>rigs.delete(id));
-  rigs.set(id,job);
-  return job;
-}
-// The Knucklelatch ships with the page, so it stands in for a foe whose rig
-// cannot be fetched. The fight itself still uses the real foe's stats.
-const standIn='knucklelatch';
-async function viewOrStandIn(fighterId){
-  try{return await view(fighterId);}
-  catch(error){
-    console.warn('Rig for '+fighterId+' failed, standing in: '+error.message);
-    toast('A foe arrives in borrowed shape.');
-    return view(standIn);
-  }
-}
-async function view(fighterId){
-  const g=await rig(fighterId),spec=fighters[fighterId];
-  const model=cloneRig(g.scene),root=new T.Group();
-  const box=new T.Box3().setFromObject(model),size=box.getSize(new T.Vector3()),c=box.getCenter(new T.Vector3());
-  const scale=spec?.height?spec.height/size.y:fighterId==='bell-warden'?2.25/size.y:2.15/Math.max(size.x,size.z);
-  model.scale.multiplyScalar(scale);
-  if(!spec?.key)model.position.set(-c.x*scale,-box.min.y*scale,-c.z*scale);
-  model.traverse(n=>{if(n.isMesh){n.castShadow=true;n.receiveShadow=false;n.frustumCulled=false;}});
-  root.add(model);
-  const mixer=new T.AnimationMixer(model),actions={};
-  for(const clip of g.animations)actions[clip.name]=mixer.clipAction(clip);
-  return {root,mixer,actions,current:null,clip:null,version:-1};
-}
-// A clone shares geometry and materials with its rig, which stay loaded for
-// the next room. Its skeletons and animation state are its own: each skinned
-// mesh keeps a bone texture on the GPU until its skeleton is disposed.
-function release(v){
-  actorsRoot.remove(v.root);
-  v.mixer.stopAllAction();
-  v.mixer.uncacheRoot(v.mixer.getRoot());
-  const skeletons=new Set();
-  v.root.traverse(n=>{if(n.skeleton)skeletons.add(n.skeleton);});
-  for(const s of skeletons)s.dispose();
-}
-function pose(v,a,dt){
-  v.root.position.set(a.x,0,a.z);
-  v.root.rotation.y=a.angle-(a.stats?.yaw??0)*Math.PI/180;
-  const clip=a.downed?'Yield':a.clip;
-  if(v.clip!==clip||v.version!==a.version){
-    const next=v.actions[clip]??v.actions.Idle;
-    if(v.current!==next)v.current?.fadeOut(.1);
-    const once=clip!=='Idle'&&clip!=='Move';
-    next.reset().setLoop(once?T.LoopOnce:T.LoopRepeat,once?1:Infinity);
-    next.clampWhenFinished=once;next.fadeIn(.1).play();
-    v.current=next;v.clip=clip;v.version=a.version;
-  }
-  v.mixer.update(dt);
-}
+// Rigs come from world/rigs.mjs, shared with the courtyard.
+const rigKit=createRigs({actorsRoot,onStandIn:()=>toast('A foe arrives in borrowed shape.')});
+const {rig,view,viewOrStandIn,release,pose}=rigKit;
 
 function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
@@ -463,10 +364,11 @@ function finishFight(){
           +(overflow?' The pack was full, so '+overflow+' went to the stash.':'')
           +(opened.length?' The way opens to '+opened.join(', ')+'.':'');
         const next=storyRoute&&!lastStoryFloor;
-        const label=next?'Down to the next floor':fromMap?'Back to the map':'Descend again';
+        const label=next?'Down to the next floor':fromMap?'Back to the map':fromCourtyard?'Back up to the Sill Yard':'Descend again';
         provisions('Floor cleared',note,before,label,()=>{
           if(next)location.search=new URLSearchParams({...Object.fromEntries(params),floor:String(storyIndex+1),seed:String(seed+1)}).toString();
           else if(fromMap)location.href=mapUrl();
+          else if(fromCourtyard)location.href='../courtyard/';
           else location.search=new URLSearchParams({...Object.fromEntries(params),seed:String(seed+1)}).toString();
         });
       },1800);

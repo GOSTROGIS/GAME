@@ -36,6 +36,19 @@ jobs:
         env:
           GALLERY_BASE: /HOLLOW-MARCH/
       - run: pnpm test:gallery
+      # The game pages are played in a real browser against the built site,
+      # at desktop and phone sizes, before anything is published. A page
+      # that breaks here never reaches gostrogis.github.io.
+      - name: Play the dungeon and the courtyard in a browser
+        run: |
+          npm install --no-save --no-package-lock --prefix /tmp/pptr puppeteer-core@26.2.0
+          node tools/gallery/dungeon-page.mjs test
+          node tools/gallery/courtyard-page.mjs test
+        env:
+          SITE_ROOT: dist/gallery
+          CHROME_PATH: /usr/bin/google-chrome
+          PUPPETEER: /tmp/pptr/node_modules/puppeteer-core/lib/puppeteer/puppeteer-core.js
+          THREE_DIR: apps/client/node_modules/three
       # Every push to main publishes the site to gostrogis.github.io/HOLLOW-MARCH/.
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -1,0 +1,91 @@
+import * as T from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+// The courtyard's stations: the stash chest, the duel ring, the armour
+// stand, the growth lectern and the stair down. The brazier and the arches
+// come from the dungeon's props. Edges are rounded and surfaces worn, like
+// the dungeon's dressing: no hard boxes, nothing floating.
+const wood=new T.MeshStandardMaterial({color:0x3b2a1e,roughness:.86,metalness:0});
+const darkWood=new T.MeshStandardMaterial({color:0x281c14,roughness:.9,metalness:0});
+const iron=new T.MeshStandardMaterial({color:0x26211f,roughness:.48,metalness:.85});
+const brass=new T.MeshStandardMaterial({color:0x8a6a32,roughness:.38,metalness:.9});
+const stone=new T.MeshStandardMaterial({color:0x48413b,roughness:.94,metalness:0});
+const vellum=new T.MeshStandardMaterial({color:0xcbbf9e,roughness:.95,metalness:0});
+const shadowed=m=>{m.traverse(n=>{if(n.isMesh){n.castShadow=true;n.receiveShadow=true;}});return m;};
+const glow=(color,k=2.4)=>new T.MeshBasicMaterial({color:new T.Color(color).multiplyScalar(k),toneMapped:false});
+
+// An iron-bound chest on a low stone plinth.
+export function chest(){
+  const g=new T.Group();
+  const plinth=new T.Mesh(new RoundedBoxGeometry(1.9,.18,1.2,3,.07),stone);plinth.position.y=.09;g.add(plinth);
+  const body=new T.Mesh(new RoundedBoxGeometry(1.6,.7,.95,4,.08),wood);body.position.y=.18+.35;g.add(body);
+  const lid=new T.Mesh(new T.CylinderGeometry(.48,.48,1.6,20,1,false,0,Math.PI),darkWood);
+  lid.rotation.z=Math.PI/2;lid.position.y=.18+.7;g.add(lid);
+  for(const x of [-.55,0,.55]){
+    const band=new T.Mesh(new T.TorusGeometry(.49,.035,8,24,Math.PI),iron);band.rotation.y=Math.PI/2;band.position.set(x,.88,0);g.add(band);
+    const side=new T.Mesh(new RoundedBoxGeometry(.07,.72,.99,2,.02),iron);side.position.set(x,.53,0);g.add(side);
+  }
+  const lock=new T.Mesh(new RoundedBoxGeometry(.2,.24,.08,2,.03),brass);lock.position.set(0,.78,.5);g.add(lock);
+  return shadowed(g);
+}
+
+// A chalk ring worn into the stones, with four iron posts.
+export function duelRing(radius=1.5){
+  const g=new T.Group();
+  const chalk=new T.Mesh(new T.RingGeometry(radius-.09,radius,96),new T.MeshStandardMaterial({color:0xd8d0bd,roughness:1,transparent:true,opacity:.55,depthWrite:false}));
+  chalk.rotation.x=-Math.PI/2;chalk.position.y=.015;g.add(chalk);
+  const inner=new T.Mesh(new T.RingGeometry(radius*.55-.04,radius*.55,72),chalk.material);inner.rotation.x=-Math.PI/2;inner.position.y=.016;g.add(inner);
+  for(let i=0;i<4;i++){
+    const a=Math.PI/4+i*Math.PI/2;
+    const post=new T.Mesh(new T.CylinderGeometry(.06,.09,.9,10),iron);
+    post.position.set(Math.cos(a)*(radius+.35),.45,Math.sin(a)*(radius+.35));g.add(post);
+    const cap=new T.Mesh(new T.SphereGeometry(.1,12,8),brass);cap.position.set(post.position.x,.92,post.position.z);g.add(cap);
+  }
+  return shadowed(g);
+}
+
+// An armour stand: a cross of dark wood with a pauldron and a cloak.
+export function armourStand(){
+  const g=new T.Group();
+  const base=new T.Mesh(new T.CylinderGeometry(.45,.55,.14,18),stone);base.position.y=.07;g.add(base);
+  const pole=new T.Mesh(new T.CylinderGeometry(.06,.07,1.8,10),darkWood);pole.position.y=1.04;g.add(pole);
+  const bar=new T.Mesh(new T.CapsuleGeometry(.05,1,4,10),darkWood);bar.rotation.z=Math.PI/2;bar.position.y=1.7;g.add(bar);
+  const chestPlate=new T.Mesh(new T.SphereGeometry(.36,20,14,0,Math.PI*2,0,Math.PI*.62),iron);
+  chestPlate.scale.set(1,1.2,.62);chestPlate.position.set(0,1.38,.02);chestPlate.rotation.x=Math.PI;g.add(chestPlate);
+  for(const s of [-1,1]){
+    const pauldron=new T.Mesh(new T.SphereGeometry(.2,16,10,0,Math.PI*2,0,Math.PI/2),iron);
+    pauldron.position.set(s*.42,1.68,0);pauldron.rotation.z=-s*.5;g.add(pauldron);
+  }
+  const helm=new T.Mesh(new T.SphereGeometry(.17,16,12),iron);helm.scale.y=1.2;helm.position.y=1.98;g.add(helm);
+  return shadowed(g);
+}
+
+// A lectern holding the open growth ledger, lit by a small candle.
+export function lectern(){
+  const g=new T.Group();
+  const base=new T.Mesh(new T.CylinderGeometry(.32,.42,.12,16),stone);base.position.y=.06;g.add(base);
+  const stem=new T.Mesh(new T.CylinderGeometry(.09,.12,1.05,12),darkWood);stem.position.y=.62;g.add(stem);
+  const desk=new T.Mesh(new RoundedBoxGeometry(.85,.08,.6,3,.03),wood);desk.position.y=1.18;desk.rotation.x=-.42;g.add(desk);
+  for(const s of [-1,1]){
+    const page=new T.Mesh(new RoundedBoxGeometry(.36,.025,.48,2,.01),vellum);
+    page.position.set(s*.19,1.23,0);page.rotation.set(-.42,0,s*.06);g.add(page);
+  }
+  const candle=new T.Mesh(new T.CylinderGeometry(.035,.04,.18,10),vellum);candle.position.set(.38,1.3,.2);g.add(candle);
+  const flame=new T.Mesh(new T.SphereGeometry(.035,10,8),glow(0xffb05a,3));flame.scale.y=1.8;flame.position.set(.38,1.43,.2);g.add(flame);
+  const light=new T.PointLight(0xffa050,2.2,4,1.8);light.position.set(.38,1.6,.2);g.add(light);
+  g.userData.flicker=t=>{light.intensity=2+.4*Math.sin(t*12)*Math.sin(t*4.7);flame.scale.y=1.6+.3*Math.sin(t*15);};
+  return shadowed(g);
+}
+
+// The stair down: a dark well in the floor with a worn stone rim.
+export function stairDown(){
+  const g=new T.Group();
+  const rim=new T.Mesh(new T.TorusGeometry(1.05,.16,10,40),stone);rim.rotation.x=Math.PI/2;rim.position.y=.08;rim.scale.z=.6;g.add(rim);
+  const well=new T.Mesh(new T.CircleGeometry(1,40),new T.MeshBasicMaterial({color:0x020203}));well.rotation.x=-Math.PI/2;well.position.y=.03;g.add(well);
+  for(let i=0;i<5;i++){
+    const step=new T.Mesh(new RoundedBoxGeometry(1.1-i*.1,.08,.26,2,.03),stone);
+    step.position.set(0,-.02-i*.03,-.55+i*.24);g.add(step);
+  }
+  const ember=new T.PointLight(0x6a8aa0,1.6,5,1.6);ember.position.set(0,-.4,0);g.add(ember);
+  return shadowed(g);
+}

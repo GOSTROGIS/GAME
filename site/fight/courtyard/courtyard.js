@@ -1,0 +1,199 @@
+import { storage, shell, slotId } from '../platform/boot.mjs';
+import { keys as saveKeys } from '../platform/storage.mjs';
+import { createPlayPad, trackDevice } from '../platform/input.mjs';
+import { createTouchControls } from '../platform/touch.mjs';
+import * as T from 'three';
+import { createAtmosphere } from '../world/atmosphere.mjs';
+import { createFollowCamera } from '../world/camera.mjs';
+import { createGovernor } from '../world/quality.mjs';
+import { presetFor } from '../world/presets.mjs';
+import { createRigs } from '../world/rigs.mjs';
+import { fighters } from '../encounter.mjs';
+import { room as roomSizes } from '../sim/party.mjs';
+import { courtyard, stationAt } from '../sim/courtyard.mjs';
+import { createStore, move as moveSlot, stashOf, beltOf, grantKit } from '../save.mjs';
+import { arch, brazier } from '../dungeon/props.mjs';
+import { openProvisions } from '../dungeon/provisions.mjs';
+import { chest, duelRing, armourStand, lectern, stairDown } from './props.mjs';
+
+// The Sill Yard courtyard: the hub the game opens into. The character of the
+// save being played walks one room in the region's own weather and light, and
+// each station opens what it stands for. ?quality= locks the render tier,
+// shot=1 renders only when window.courtyard.frame(t) is called.
+const params=new URLSearchParams(location.search);
+const shot=params.has('shot');
+const $=id=>document.getElementById(id);
+const chosen=params.get('fighter')??storage.getItem(saveKeys.player);
+const wearer=Object.hasOwn(fighters,chosen)?chosen:'bell-warden';
+const half=roomSizes[courtyard.size];
+$('subtitle').textContent=fighters[wearer].name+' · Hearthmere';
+
+let renderer;
+try{renderer=new T.WebGLRenderer({antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:shot});}
+catch(error){
+  const note=document.createElement('p');note.id='nogl';
+  note.textContent='The Sill Yard needs WebGL 2, which this browser did not provide. Try a current browser with hardware acceleration on.';
+  document.body.append(note);throw error;
+}
+$('stage').append(renderer.domElement);
+const world=createAtmosphere(renderer);
+const follow=createFollowCamera();
+const governor=createGovernor({locked:params.get('quality')});
+const dressing=new T.Group(),actorsRoot=new T.Group();
+world.scene.add(dressing,actorsRoot);
+const rigs=createRigs({actorsRoot});
+const flickers=[];
+
+// The gate to the March in the south wall and the stair down in the north.
+const gatePoint={x:0,z:half.z,dx:0,dz:1};
+const layout={half,openings:[{x:gatePoint.x,z:gatePoint.z}]};
+const applyWorld=()=>world.apply(presetFor(courtyard.region),governor.tier,follow.camera,layout);
+function resize(){renderer.setSize(innerWidth,innerHeight,false);follow.resize(innerWidth,innerHeight);world.setSize(innerWidth,innerHeight);}
+resize();addEventListener('resize',resize);
+applyWorld();
+
+const place=(mesh,id,angle=0)=>{
+  const s=courtyard.stations.find(x=>x.id===id);
+  mesh.position.set(s.x,0,s.z);mesh.rotation.y=angle;dressing.add(mesh);
+  if(mesh.userData.flicker)flickers.push(mesh);
+  return mesh;
+};
+place(chest(),'stash',.2);
+place(brazier(),'rest');
+place(stairDown(),'dungeon');
+place(armourStand(),'gear',Math.PI/2);
+place(lectern(),'growth',-Math.PI/2);
+place(duelRing(),'duel');
+dressing.add(arch(gatePoint,null,true));
+
+// The walker. The same speed and clamp as a dungeon room.
+const walkSpeed=3.4;
+const explorer={x:courtyard.start.x,z:courtyard.start.z,angle:Math.PI,clip:'Idle',version:0,stats:{yaw:fighters[wearer].yaw??0}};
+let me=null,paused=false;
+rigs.viewOrStandIn(wearer).then(v=>{me=v;actorsRoot.add(v.root);api.ready=true;}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
+
+const store=createStore(storage);
+const save=store.load();
+if(grantKit(save,wearer))store.write(save);
+
+function toast(text){
+  const t=$('toast');t.textContent=text;t.classList.add('on');
+  clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('on'),2600);
+}
+
+// Each station's action. The stash and the brazier work here. The gear,
+// growth and duel stations open those panels on the yard's duel page, which
+// returns here.
+const back=new URLSearchParams({from:'courtyard',player:wearer});
+const actions={
+  stash(){
+    paused=true;
+    openProvisions($('provisions'),{save,stash:stashOf(save,wearer),belt:beltOf(save,wearer),title:'The stash',
+      note:'Everything '+fighters[wearer].name+' keeps in the Sill Yard. What sits in the pack goes down with you.',doneLabel:'Close',
+      onMove(from,to,i){if(moveSlot(save,from,to,i,wearer))store.write(save);else toast('No room there.');},
+      onDone(){paused=false;}});
+  },
+  async rest(){toast('You rest by the brazier. Everything is saved.');await storage.flush();},
+  dungeon(){go('../dungeon/?'+new URLSearchParams({region:'Hearthmere Underways',tier:'1',seed:String(1+Math.floor(Date.now()/86400000)%97),from:'courtyard'}));},
+  gate(){go('../hub/?'+new URLSearchParams({at:'Hearthmere',fighter:wearer}));},
+  duel(){go('../?'+back);},
+  gear(){go('../?'+new URLSearchParams({...Object.fromEntries(back),panel:'gear'}));},
+  growth(){go('../?'+new URLSearchParams({...Object.fromEntries(back),panel:'growth'}));},
+};
+async function go(url){paused=true;await storage.flush();api.navigate(new URL(url,location.href).href);}
+function interact(){
+  if(paused)return;
+  const s=stationAt(explorer.x,explorer.z);
+  if(s)actions[s.action]();
+}
+
+// Input: keyboard, a gamepad and touch all reach the same steering.
+const keys=new Set();
+addEventListener('keydown',e=>{
+  if(paused||e.target.closest?.('input,select,textarea'))return;
+  keys.add(e.code);
+  if(e.repeat)return;
+  if(e.code==='KeyE'||e.code==='Enter')interact();
+  if(e.code==='Escape')go('../title/');
+});
+addEventListener('keyup',e=>keys.delete(e.code));
+addEventListener('blur',()=>keys.clear());
+const playPad=createPlayPad(),device=trackDevice(playPad);
+const touch=createTouchControls({buttons:[{action:'interact',label:'Use',size:'big'}]});
+function steer(pad,tap){
+  if(paused)return {x:0,z:0};
+  let x=(keys.has('KeyD')||keys.has('ArrowRight')?1:0)-(keys.has('KeyA')||keys.has('ArrowLeft')?1:0);
+  let z=(keys.has('KeyS')||keys.has('ArrowDown')?1:0)-(keys.has('KeyW')||keys.has('ArrowUp')?1:0);
+  if(!x&&!z){x=pad.x;z=pad.z;}
+  if(!x&&!z){x=(pad.held.has('right')?1:0)-(pad.held.has('left')?1:0);z=(pad.held.has('down')?1:0)-(pad.held.has('up')?1:0);}
+  if(!x&&!z){x=tap.x;z=tap.z;}
+  return {x,z};
+}
+function walk(input,dt){
+  const len=Math.hypot(input.x,input.z);
+  const clip=len?'Move':'Idle';
+  if(clip!==explorer.clip){explorer.clip=clip;explorer.version++;}
+  if(!len)return;
+  explorer.x=Math.max(-half.x+.6,Math.min(half.x-.6,explorer.x+input.x/len*walkSpeed*dt));
+  explorer.z=Math.max(-half.z+.6,Math.min(half.z-.6,explorer.z+input.z/len*walkSpeed*dt));
+  explorer.angle=Math.atan2(input.x,input.z);
+}
+
+// The prompt names the station in reach. On a touch screen the Use button
+// shows only then.
+let shown=null;
+function prompt(){
+  const s=paused?null:stationAt(explorer.x,explorer.z);
+  touch.showButton('interact',Boolean(s));
+  if(s?.id===shown)return;
+  shown=s?.id??null;
+  $('prompt').hidden=!s;
+  if(s)$('prompt').querySelector('span').textContent=s.label;
+}
+
+const simStep=1/60;
+let debt=0;
+function frame(t,dt){
+  const pad=playPad.read();device.update(pad);
+  const tap=touch.read();
+  if($('provisions').open){touch.reset();if(pad.pressed.has('dodge'))$('provisions').dispatchEvent(new Event('cancel',{cancelable:true}));}
+  else{
+    if(pad.pressed.has('attack')||tap.pressed.has('interact'))interact();
+    if(pad.pressed.has('menu'))go('../title/');
+  }
+  const input=steer(pad,tap);
+  debt=Math.min(debt+dt,simStep*6);
+  while(debt>=simStep){debt-=simStep;walk(input,simStep);}
+  if(me)rigs.pose(me,explorer,dt);
+  follow.update([explorer],dt);
+  world.update(t,dt,{x:explorer.x,z:explorer.z},follow.camera,explorer);
+  for(const f of flickers)f.userData.flicker(t);
+  world.render(t,follow.camera);
+  prompt();
+}
+
+// A hidden tab stops the loop and the clock, as in the dungeon.
+if(!shot){
+  let clock=0,prev=performance.now(),handle=0;
+  const loop=now=>{
+    const dt=Math.min(.1,Math.max(0,(now-prev)/1000));prev=now;clock+=dt;
+    if(me){const before=governor.tier;if(governor.sample(dt*1000,clock)!==before)applyWorld();}
+    frame(clock,dt);handle=requestAnimationFrame(loop);
+  };
+  handle=requestAnimationFrame(loop);
+  document.addEventListener('visibilitychange',()=>{
+    cancelAnimationFrame(handle);
+    if(!document.hidden){prev=performance.now();handle=requestAnimationFrame(loop);}
+  });
+}
+shell.onSuspend(()=>storage.flush());
+
+const api=window.courtyard={
+  ready:false,explorer,wearer,slotId,stationAt,actions,
+  // Leaving the courtyard. Tests swap this to read where a station leads.
+  navigate(href){location.href=href;},
+  // Tests and screenshots: walk to a station, then draw a frame.
+  goto(id){const s=courtyard.stations.find(x=>x.id===id);explorer.x=s.x;explorer.z=s.z+(s.id==='gate'?-1:1);explorer.version++;},
+  frame(t,dt=1/60){frame(t,dt);},
+  get prompt(){return $('prompt').hidden?null:$('prompt').querySelector('span').textContent;},
+};

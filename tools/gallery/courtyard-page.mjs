@@ -1,0 +1,133 @@
+// Drives the Sill Yard courtyard page in headless Chrome.
+//   node tools/gallery/courtyard-page.mjs test
+//   node tools/gallery/courtyard-page.mjs shots OUT_DIR
+// CHROME_PATH sets the browser, THREE_DIR a local three@0.160.0 package for
+// the CDN import map, PUPPETEER the puppeteer-core module. Catalog rigs on
+// media.githubusercontent.com are fetched once with curl into GLB_CACHE and
+// served from there, since headless Chrome does not use the agent proxy.
+import http from 'node:http';
+import assert from 'node:assert/strict';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+import {readFile,mkdir,access} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {extname,join,resolve} from 'node:path';
+
+const [mode='test',out='courtyard-shots']=process.argv.slice(2);
+const root=resolve(process.env.SITE_ROOT??new URL('../../site',import.meta.url).pathname);
+const repo=resolve(new URL('../..',import.meta.url).pathname);
+const three=resolve(process.env.THREE_DIR??'node_modules/three');
+const cache=resolve(process.env.GLB_CACHE??'/tmp/glb-cache');
+const puppeteer=(await import(process.env.PUPPETEER??'puppeteer-core')).default;
+const types={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json','.glb':'model/gltf-binary','.css':'text/css','.webp':'image/webp','.png':'image/png'};
+await mkdir(cache,{recursive:true});
+
+const server=http.createServer(async(req,res)=>{
+  try{
+    const path=decodeURIComponent(new URL(req.url,'http://x').pathname);
+    if(path==='/favicon.ico'){res.writeHead(204);return res.end();}
+    // In the source tree the catalog reads its rosters from packages/, beside site/.
+    const base=path.startsWith('/packages/')?repo:root;
+    const file=join(base,path.endsWith('/')?path+'index.html':path);
+    if(!file.startsWith(base))throw Error('outside');
+    const body=await readFile(file);
+    res.writeHead(200,{'content-type':types[extname(file)]??'application/octet-stream'});
+    res.end(body);
+  }catch{res.writeHead(404);res.end();}
+}).listen(0);
+const port=server.address().port;
+
+async function media(url){
+  const file=join(cache,createHash('sha256').update(url).digest('hex')+'.glb');
+  try{await access(file);}catch{await promisify(execFile)('curl',['-sfL','--max-time','180','-o',file,url]);}
+  return readFile(file);
+}
+
+const browser=await puppeteer.launch({executablePath:process.env.CHROME_PATH??'/usr/bin/google-chrome',headless:'new',protocolTimeout:600000,
+  args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const page=await browser.newPage();
+await page.setViewport({width:1280,height:720,deviceScaleFactor:1});
+await page.setRequestInterception(true);
+const errors=[],fetched=[];
+page.on('request',async r=>{
+  const u=r.url(),cdn='https://cdn.jsdelivr.net/npm/three@0.160.0/';
+  fetched.push(u);
+  try{
+    if(u.startsWith(cdn))return r.respond({status:200,contentType:'text/javascript',headers:{'access-control-allow-origin':'*'},body:await readFile(join(three,u.slice(cdn.length)))});
+    if(u.startsWith('https://media.githubusercontent.com/'))return r.respond({status:200,contentType:'model/gltf-binary',headers:{'access-control-allow-origin':'*'},body:await media(u)});
+    r.continue();
+  }catch(e){errors.push('request '+u+': '+e.message);r.respond({status:404});}
+});
+// A tree without built rig copies has no manifest: the page falls back, so that 404 is expected.
+let missingManifest=0;
+page.on('response',r=>{if(r.status()===404&&r.url().endsWith('/fight/rigs/manifest.json'))missingManifest++;else if(r.status()>=400)console.error('HTTP',r.status(),r.url());});
+page.on('pageerror',e=>{errors.push('page: '+e.message);console.error('page:',e.message);});
+page.on('console',m=>{if(m.type()==='error')errors.push('console: '+m.text());if(process.env.VERBOSE)console.error('console:',m.type(),m.text());});
+
+
+async function open(query='',viewport={width:1280,height:800,deviceScaleFactor:1}){
+  await page.emulate({viewport:{...viewport,isMobile:Boolean(viewport.hasTouch)},userAgent:viewport.hasTouch?'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36':await browser.userAgent()});
+  await page.goto(`http://127.0.0.1:${port}/fight/courtyard/?shot=1&quality=low&${query}`);
+  await page.waitForFunction('window.courtyard?.ready',{timeout:Number(process.env.READY_MS??300000)});
+}
+async function draw(t=4){for(const s of [t-.2,t-.15,t-.1,t])await page.evaluate(s=>window.courtyard.frame(s),s);}
+const phone={width:412,height:915,deviceScaleFactor:1,hasTouch:true};
+
+if(mode==='test'){
+  await open();await draw();
+  const start=await page.evaluate(()=>({prompt:courtyard.prompt,wearer:courtyard.wearer,title:document.getElementById('title').textContent}));
+  assert.deepEqual(start,{prompt:null,wearer:'bell-warden',title:'The Sill Yard'});
+  // Every station names itself when the character stands at it.
+  for(const id of ['stash','rest','dungeon','gear','growth','duel','gate']){
+    await page.evaluate(id=>courtyard.goto(id),id);await draw(5);
+    const got=await page.evaluate(()=>({prompt:courtyard.prompt,at:courtyard.stationAt(courtyard.explorer.x,courtyard.explorer.z)?.id}));
+    assert.equal(got.at,id,'standing at '+id);
+    assert(got.prompt,'no prompt at '+id);
+  }
+  // The stash opens the pack and stash panel, and Escape closes it.
+  await page.evaluate(()=>{courtyard.goto('stash');courtyard.actions.stash();});
+  assert.equal(await page.evaluate(()=>document.getElementById('provisions').open),true);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.evaluate(()=>document.getElementById('provisions').open),false);
+  // The brazier saves.
+  await page.evaluate(()=>courtyard.actions.rest());
+  // The exits lead to the map, the dungeon and the duel page.
+  const exits={};
+  await open();await draw();
+  for(const id of ['gate','dungeon','duel','gear']){
+    await page.evaluate(()=>courtyard.paused=false);
+    const href=await page.evaluate(id=>new Promise(done=>{courtyard.navigate=done;courtyard.actions[id]();}),id);
+    exits[id]=new URL(href).pathname+new URL(href).search;
+  }
+  assert.match(exits.gate,/\/fight\/hub\/\?at=Hearthmere&fighter=bell-warden$/);
+  assert.match(exits.dungeon,/\/fight\/dungeon\/\?region=Hearthmere\+Underways&tier=1&seed=\d+&from=courtyard$/);
+  assert.match(exits.duel,/\/fight\/\?from=courtyard&player=bell-warden$/);
+  assert.match(exits.gear,/panel=gear/);
+  // A phone: the thumb stick walks, and the Use button shows only at a station.
+  await open('',phone);await draw();
+  const cdp=await page.target().createCDPSession();
+  const finger=(type,y)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints:type==='touchEnd'?[]:[{x:100,y,id:1}]});
+  const before=await page.evaluate(()=>({z:courtyard.explorer.z,shown:document.querySelector('.touch-ui').classList.contains('shown'),use:document.querySelector('[data-touch=interact]').hidden}));
+  assert.deepEqual({shown:before.shown,use:before.use},{shown:true,use:true});
+  await finger('touchStart',760);for(let i=1;i<=8;i++)await finger('touchMove',760-i*8);
+  for(let i=0;i<60;i++)await page.evaluate(t=>courtyard.frame(t),10+i/60);
+  await finger('touchEnd');
+  const after=await page.evaluate(()=>courtyard.explorer.z);
+  assert(after<before.z-2,'the thumb stick walked '+(before.z-after).toFixed(2)+' units');
+  await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
+  assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
+  assert.deepEqual(errors.filter(e=>!(missingManifest&&/404/.test(e))),[]);
+  console.log(`Courtyard: seven stations named, stash opened and closed, rest saved, gate, stair, ring and gear lead out, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
+}else{
+  await mkdir(out,{recursive:true});
+  for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash']]){
+    await open('',viewport);
+    if(at)await page.evaluate(id=>courtyard.goto(id),at);
+    await draw(4);
+    for(let i=0;i<30;i++)await page.evaluate(t=>courtyard.frame(t),4+i/60);
+    await page.screenshot({path:join(out,name+'.png')});
+    console.log('wrote',name);
+  }
+  if(errors.length)console.error(errors.join('\n'));
+}
+await browser.close();server.close();

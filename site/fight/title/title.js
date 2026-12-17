@@ -33,7 +33,7 @@ function describe(meta){
   const parts=[bodyName(meta.body),playtime(meta.playtimeMs),places[meta.location]??meta.location];
   return parts.join(' · ');
 }
-const play=id=>{slots.choose(id).then(()=>shell.go('yard',{slot:id}));};
+const play=id=>{slots.choose(id).then(()=>shell.go('courtyard',{slot:id}));};
 
 // One screen shows at a time. Focus moves to its first control, so a pad
 // or keyboard can drive every screen without a pointer.

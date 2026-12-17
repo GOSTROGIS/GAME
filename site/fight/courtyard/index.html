@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>The Sill Yard · The Hollow March</title>
+  <link rel="stylesheet" href="../../design-system/tokens/fonts.css">
+  <link rel="stylesheet" href="../../design-system/tokens/colors.css">
+  <link rel="stylesheet" href="../../design-system/tokens/typography.css">
+  <link rel="stylesheet" href="../../design-system/tokens/spacing.css">
+  <link rel="stylesheet" href="../../design-system/tokens/effects.css">
+  <link rel="stylesheet" href="../../design-system/tokens/screen.css">
+  <link rel="stylesheet" href="../platform/touch.css">
+  <link rel="stylesheet" href="../../site.css">
+  <link rel="stylesheet" href="../dungeon/dungeon.css">
+  <link rel="stylesheet" href="courtyard.css">
+  <script type="importmap">{"imports":{"three":"../vendor/three/build/three.module.js","three/addons/":"../vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+  <div id="stage"></div>
+  <header><h1 id="title">The Sill Yard</h1><p id="subtitle"></p></header>
+  <nav id="menu"><a href="../title/">Title</a></nav>
+  <div id="prompt" aria-live="polite" hidden><kbd data-action="interact">E</kbd><span></span></div>
+  <div id="toast" role="status"></div>
+  <div id="help"><kbd data-action="move">WASD</kbd> walk · <kbd data-action="interact">E</kbd> use what you stand at · <kbd data-action="back">Esc</kbd> title</div>
+  <dialog id="provisions" aria-label="Pack and stash"></dialog>
+  <script type="module" src="courtyard.js"></script>
+</body>
+</html>
