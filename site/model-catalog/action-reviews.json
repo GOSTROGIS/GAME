@@ -1472,7 +1472,7 @@
   "register/vesca_shortcloth": {
     "sha256": "9808915d096b40ae30ed10f8b174e994c25fdd69789a5a3fc69912692bd24b38",
     "portrait": "site/factions/ninth_hour/vesca_shortcloth.png",
-    "portraitSha256": "233b8822c8e23bc67d9c41fec173ceb9dc3f1ac3cbb03273db9afb8f999f04e6",
+    "portraitSha256": "7b2235e0359e4636bf4a623fb91da45d9f9f8d9a4bda0cbbddf46c699d71a466",
     "silhouette": "The hands crease the shroud below a three-tiered ruff. Two knees rise past the iron halo.",
     "rear": "The halo hangs above a strand of lace and a pale train between the black drapes.",
     "views": {
@@ -1696,7 +1696,7 @@
   "register/zaroth_the_gardener": {
     "sha256": "55622cfed0eb7c7c6c57b759e08e1aaac9f636e08547049e92b2d6bfe2ed4f31",
     "portrait": "site/factions/ninth_hour/zaroth_the_gardener.png",
-    "portraitSha256": "ef06ec23659ad72ff578cb7461a46d20ab1e212b46c8653f17b5aec1f18cebae",
+    "portraitSha256": "6980697232e3e11a7cc7750a4da2e40553164eaa21a00b5fef207a4ae8f481af",
     "silhouette": "A red flower opens above the roots caught in a metal ring.",
     "rear": "A narrow laced seam divides the high back beneath the twisted crown.",
     "views": {
@@ -1738,7 +1738,7 @@
   "register/vellum_wolf": {
     "sha256": "8ad62e3b19d417f4652bceb643f3e734fed5f6df7d35e19d9d7bc169f5769fc9",
     "portrait": "site/factions/ninth_hour/vellum_wolf.png",
-    "portraitSha256": "f99b20f8d3bcdb46ce778322a603c3b82b03b47e697fed90a3ecc44eed310367",
+    "portraitSha256": "6bd8e821f1cda6240b8079158fdbae9a7c30647b95c7c4bdeea8544f5e78975b",
     "silhouette": "A silk tongue falls over a throat of folded paper. Wax caps the toes.",
     "rear": "Layers of torn leaves open around the hip joints and taper into the tail.",
     "views": {
@@ -2928,7 +2928,7 @@
   "register/lida_parry": {
     "sha256": "381738f681d5b991f0d07545c4d0e67949371c858e0ea4eef250600e82e4d65e",
     "portrait": "site/factions/noon_exiles/lida_parry.png",
-    "portraitSha256": "824dc16dbcdb2fcbe461a76d390b76c7820d7c8b4acdadb8f6485452de216bcf",
+    "portraitSha256": "505fefe4a2e0126e9c9c0a0ce759ca7ffe9bc113b1199c8fc93f440cb06ddef2",
     "silhouette": "A broken dial follows the thin black profile. The lantern swings beneath her fist and a tiny silhouette turns inside it. Lida points the lost road with a brass gnomon and follows barefoot.",
     "rear": "Two sand-coloured silk falls separate under the dial. An ink braid banded in gold hangs between them. Behind the bright lantern face a blind disk shields the road from view.",
     "views": {
@@ -7198,7 +7198,7 @@
   "register/altan_beech": {
     "sha256": "358b16c2a95a1dc2093f7cd27ecafc21241d67dbc1dbfc32fa81094ad600c413",
     "portrait": "site/factions/noon_exiles/altan_beech.png",
-    "portraitSha256": "c560ca19f2741df9555be7b6b941955242ed5cc1ab89c71977bc07f590babb61",
+    "portraitSha256": "8638f2b7c91feb96595f9806a74872d63f4b2270c339ad488ccd0b63575dc94c",
     "silhouette": "Unblinking yellow eyes beneath a broad level brim. His shadow sprouts the first tree.",
     "rear": "An exile’s missing road runs down the spine as a procession of noon marks.",
     "views": {
@@ -7520,7 +7520,7 @@
   "register/fenn_docket": {
     "sha256": "02d5b81816635dea23f41ad2b93c0f9f283abd188340ae715a27981802195253",
     "portrait": "site/factions/order_of_the_last_bed/fenn_docket.png",
-    "portraitSha256": "065259ca1d0980773a19f9563dc4ce09295cb95d98e2f7668b030c6ca0027dc2",
+    "portraitSha256": "57e52e9d3fe834efc291ce81de4bce91212e70c81e460cd97135b028b53abd69",
     "silhouette": "Two brass keys dangle from a ledger opposite a towering quill. The clerk curls a violet moustache under his spectacles. Two embroidered strips of silk flank the damask buttons.",
     "rear": "A halo of soldered needles is visible between the high joints of the wings. Overlapping fans part to clear the embroidered hem.",
     "views": {
@@ -7534,7 +7534,7 @@
   "register/avice_carrow": {
     "sha256": "fa52f4f19463fbdcc414f8c212aeeb8892f8b0ecf1cf5829594bf266df68cd12",
     "portrait": "site/factions/order_of_the_last_bed/avice_carrow.png",
-    "portraitSha256": "76c65e6cf9896dab80807f8eb75d344c483b4438cd9441eee0b862d85819d61c",
+    "portraitSha256": "00cb8974699f8c71db9b30f2fa3dcb5b4c8fcce4e6677af8190055fd85af3851",
     "silhouette": "Gold and ice lanterns fall to different heights beside the pleated cape. A white scar divides her left brow.",
     "rear": "Three courses of stitched pearl linen flare over a plum gown. White pins hold the coiled hair above her nape.",
     "views": {
@@ -7926,7 +7926,7 @@
   "register/mott_sumner": {
     "sha256": "24657ce5784e0984a3adfcdb72c7612031dfb7da130213042ff6d23ded734122",
     "portrait": "site/factions/noon_exiles/mott_sumner.png",
-    "portraitSha256": "aee3f7c84a985ea37a1229070e9bc199e16ce85b141ae7fb978b4ee4936f3fba",
+    "portraitSha256": "0bf2e15f090a88c137e70fd1092cad7efef3cf46a088f94e7d26282183fe3d0c",
     "silhouette": "A hollow wheel turns between two striped sleeves, open to the sky on both sides. Light breaks free of the hub on the downstroke.",
     "rear": "The two halves of the indigo mantle fall either side of the axle. A strip of linen twists behind the turban and the loose reins swing from each handle.",
     "views": {
@@ -8080,7 +8080,7 @@
   "register/brig_malvern": {
     "sha256": "e04da63f6844bda56aeaf976ca5e81d069dba3647a1217c62bc245f705698f42",
     "portrait": "site/factions/order_of_the_last_bed/brig_malvern.png",
-    "portraitSha256": "cf5bac6bee39df8826c7a30e36e05f94727fa03342d4b9d918cdb061ffde71c3",
+    "portraitSha256": "0d3b8364e7e6298dbdfbc5b0a81071ad871a639c66c603688abd7c92720d1367",
     "silhouette": "A broad patchwork apron and spotted sleeves below a halo of pearls. The laundry captain holds three notices opposite a slotted laundry paddle.",
     "rear": "Swept side whiskers beneath a ring of short ginger curls. A linen skirt falls into deep folds behind the belt and drying pegs.",
     "views": {
@@ -8626,7 +8626,7 @@
   "register/janna_gooden": {
     "sha256": "fe1e730b98372ec453a03731cbcad9434e01a4883148fd417fa6b1d850ca6cab",
     "portrait": "site/factions/noon_exiles/janna_gooden.png",
-    "portraitSha256": "46d9aabbc8d5a45c08fc3f5a560a259d38d6da2b0de920b4942ef5ddba79596c",
+    "portraitSha256": "f58ea076290f66c51e767d117da2e4a19e83d57c6664c88875a9af91d3e239af",
     "silhouette": "Five painted fingertips, a split reed hat and a long brush frame the silhouette of a wandering shadow. A pigment pot hangs at her hip.",
     "rear": "A rough timber arrow sign rests against the golden cape above a long blue dress.",
     "views": {
@@ -8766,7 +8766,7 @@
   "register/verret_the_slim": {
     "sha256": "1545b4b7f675e0315893b1cb87f6e7fd8a09d5bd3796a791ee9275d0f9bac84d",
     "portrait": "site/factions/ninth_hour/verret_the_slim.png",
-    "portraitSha256": "c4208171debce979bc6bab9cbb680c95785271b26eb97697d1bf6f8d9c545f70",
+    "portraitSha256": "d60b3cbbee39675b62863ebb4f13c29a65ebaebdcd48a5387e422e17bbe25329",
     "silhouette": "Two horns hook through the mason’s cap. A face screams from his keystone under an angular chin and a pair of chipped teeth.",
     "rear": "The widow’s tower leans over his shoulders. Eyes turn between the courses of chained stone under six high windows.",
     "views": {
@@ -8822,7 +8822,7 @@
   "register/cale_pinner": {
     "sha256": "581a356eeb552c15e74504091cef3b41b791c013db472b214612ea79553ce1cc",
     "portrait": "site/factions/order_of_the_last_bed/cale_pinner.png",
-    "portraitSha256": "8ba1be002077ba6c834e1bb486bd849c2ae602a9938f7f1a163556d7a8dfd630",
+    "portraitSha256": "0bb61088bcdbe1e1c1de729d340a68bb74ae89fe51da658a9b86f827db4443df",
     "silhouette": "The hospice cobbler holds a shoe up to the light. The map of the wards is cut into its sole, down to the lamp at the heel.",
     "rear": "Two leather straps cross behind the apron. A soft bonnet sits crooked above his sandy curls.",
     "views": {
@@ -8836,7 +8836,7 @@
   "register/enid_cosh": {
     "sha256": "0d5026d76b61c7dcf88c1c0abaa25188e8b6e0fce056edb5d857b33f21adfb82",
     "portrait": "site/factions/order_of_the_last_bed/enid_cosh.png",
-    "portraitSha256": "23dca82e8c0864c8fd689cd2c055dfc6698efa2a5fbcc4308a821630399e5cab",
+    "portraitSha256": "554d9db878c7663c8a04e7dd65428819be6a1cf3a794bda775f49b9a2dd9080e",
     "silhouette": "A pointed widow’s cap interrupts the ring of pearls. Enid draws a scarlet cord from her spool to the handprint on her last parcel. The telltale purple stains run over her knuckles.",
     "rear": "Her heavy red velvet sleeves open over the wine underdress. A dark veil separates into two tails behind a swept rope of grey hair. The smaller packets ride in a scuffed satchel.",
     "views": {
@@ -9172,7 +9172,7 @@
   "register/bree_aspen": {
     "sha256": "d206a14ea70d7b462d1337aaa80ff32ad0be2663c7d9e059aaa620ee47fdc926",
     "portrait": "site/factions/noon_exiles/bree_aspen.png",
-    "portraitSha256": "1f4181966b33331ceebd7958c2c44fce7d30e8d6a652fa986abb5f71b19c4262",
+    "portraitSha256": "23595f41042893c0ee2adc772cc8d84e212eff2fa10bbb49d124b214df74f700",
     "silhouette": "Lace rosettes form the widow’s cheeks. The gilt parasol turns around her shoulder and folds its ribs into a point, leaving a folded shirt clutched against her ribs.",
     "rear": "A long ink veil streams behind a pearl-edged headdress. Two embroidered hems open over a wine-red cord and brass keys, each rib of the sunshade ending in a weighted bead.",
     "views": {
@@ -9214,7 +9214,7 @@
   "register/corin_wyre": {
     "sha256": "d740572fd9fdf7b9d5c7b316912f12b7e38ce2c7c35e23478ddaaa8059002898",
     "portrait": "site/factions/noon_exiles/corin_wyre.png",
-    "portraitSha256": "552583e687b2ef385b4d3599d102f8fac7d86a341156199c1ae7f942cfe42b82",
+    "portraitSha256": "81f7adf6d3765c5203df601be1bfa833fc74cfd6c0542c860f963e1272924e8b",
     "silhouette": "A streak of white curls leads to a slashed brow. One finger marks the hour, a black wedge inside the white shearling coat matches his obsidian gnomon.",
     "rear": "Ragged lengths of soft wool trail the hour marks on his forearms.",
     "views": {
