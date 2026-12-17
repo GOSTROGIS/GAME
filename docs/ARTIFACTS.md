@@ -109,6 +109,10 @@ Handmade artifacts live in `site/fight/catalogue/handmade-list.mjs`, one entry e
 
 Every entry is checked before the game loads and in `tools/gallery/test-handmade.mjs`. Its id, name and description are its own. A kit-built look must not be one that any of the million procedural artifacts wears: the scramble is run backwards on the chosen parts, and if it lands on a number below 1,000,000 the look is taken. Two handmade artifacts cannot share a kit-built look either.
 
+Each handmade artifact belongs to one region of the march and is found only on that region's floors. A finished floor gives one about once in twenty, and the last floor of a story route always gives one while the region still holds one the character lacks. Rarer ones turn up less often (weights: Common 40, Uncommon 26, Rare 16, Epic 9, Mythic 6, Relic 3), and a character never finds the same one twice. Ids are given in the order entries were written, so an entry is never moved or removed once shipped: saves hold its id.
+
+The first 141 are written: 37 relics and 104 smaller pieces, at least three in each of the 22 regions, each tied to a named maker, a place and an event.
+
 Entries are made in the artifact kit, a local page that is never published:
 
     node tools/artifact-kit/serve.mjs
