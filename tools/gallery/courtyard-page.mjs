@@ -140,6 +140,16 @@ if(mode==='test'){
   assert.equal(ring.closed,true);
   exits.duel=new URL(ring.href).pathname+new URL(ring.href).search;
   assert.match(exits.duel,/\/fight\/\?from=courtyard&player=bell-warden&opponent=alma_tern$/);
+  // A save plays the body it was made with, even when its stored player was
+  // changed elsewhere, as the old duel page used to do.
+  const made=await page.evaluate(async()=>{
+    const {openSlots}=await import('../platform/slots.mjs');
+    const r=await openSlots().create({name:'Scion',body:'oathless_scion',entries:{'hollow-march:yard-player:v1':'aden_gull'}});
+    return r.id;
+  });
+  await open('slot='+made);
+  const who=await page.evaluate(()=>({wearer:courtyard.wearer,title:document.getElementById('subtitle').textContent}));
+  assert.equal(who.wearer,'oathless_scion','the courtyard plays the save\'s own body');
   // A phone: the thumb stick walks, and the Use button shows only at a station.
   await open('',phone);await draw();
   const cdp=await page.target().createCDPSession();
@@ -154,7 +164,7 @@ if(mode==='test'){
   await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
   assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
   assert.deepEqual(expected404(errors),[]);
-  console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, gate and stair lead out, the ring chose from ${ring.rows} opponents and led to the duel, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
+  console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, a save played its own body, gate and stair lead out, the ring chose from ${ring.rows} opponents and led to the duel, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
 }else{
   await mkdir(out,{recursive:true});
   for(const [name,viewport,at] of [['desktop',{width:1280,height:800,deviceScaleFactor:1},null],['desktop-ring',{width:1280,height:800,deviceScaleFactor:1},'duel'],['phone',phone,null],['phone-stash',phone,'stash'],['phone-ring',phone,'duel-open']]){

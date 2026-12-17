@@ -1,5 +1,4 @@
-import { storage, shell, slotId } from '../platform/boot.mjs';
-import { keys as saveKeys } from '../platform/storage.mjs';
+import { storage, shell, slotId, character } from '../platform/boot.mjs';
 import { createPlayPad, trackDevice } from '../platform/input.mjs';
 import { createTouchControls } from '../platform/touch.mjs';
 import * as T from 'three';
@@ -28,8 +27,8 @@ import { ownedSet } from '../save.mjs';
 const params=new URLSearchParams(location.search);
 const shot=params.has('shot');
 const $=id=>document.getElementById(id);
-const chosen=params.get('fighter')??storage.getItem(saveKeys.player);
-const wearer=Object.hasOwn(fighters,chosen)?chosen:'bell-warden';
+// The save's own character, always. A link cannot swap it.
+const wearer=character;
 const half=roomSizes[courtyard.size];
 $('subtitle').textContent=fighters[wearer].name+' · Hearthmere';
 

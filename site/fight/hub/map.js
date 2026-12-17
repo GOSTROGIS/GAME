@@ -1,15 +1,15 @@
-import { storage, shell } from '../platform/boot.mjs';
+import { storage, shell, character } from '../platform/boot.mjs';
 import { createStore, progressFor } from '../save.mjs';
 import { openNodes, openRoutes } from '../sim/map.mjs';
 import { createInput, prompt } from '../platform/input.mjs';
 import { layoutFor, nodeAt, stepToward, drawMap, readPalette } from './map-view.mjs';
 
-// The March map. ?fighter= picks whose progress is shown (the Bell Warden by
-// default), ?at= puts the walker on a node, as when returning from a floor.
+// The March map shows the save's own character's progress. ?at= puts the
+// walker on a node, as when returning from a floor.
 // shot=1 draws only when window.march.frame(t) is called, for tests.
 const params=new URLSearchParams(location.search);
 const shot=params.has('shot');
-const fighter=params.get('fighter')??'bell-warden';
+const fighter=character;
 const $=id=>document.getElementById(id);
 
 // The save store from platform/boot.mjs: localStorage on the web, files on

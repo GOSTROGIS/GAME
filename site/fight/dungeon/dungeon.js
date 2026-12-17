@@ -1,4 +1,4 @@
-import { storage, shell } from '../platform/boot.mjs';
+import { storage, shell, character } from '../platform/boot.mjs';
 import { createPlayPad, trackDevice } from '../platform/input.mjs';
 import { createTouchControls } from '../platform/touch.mjs';
 import * as T from 'three';
@@ -44,10 +44,11 @@ const floor=params.has('route')
 // desktop, memory when the browser refuses storage.
 const store=createStore(storage);
 const save=store.load();
-const wearer='bell-warden';
+// The save's own character goes down, whoever it is.
+const wearer=character;
 const kitGiven=grantKit(save,wearer);
 if(kitGiven)store.write(save);
-const run=createRun({floor,party:['bell-warden'],pack:save.pack,belt:beltOf(save,wearer),keyItems:save.keyItems});
+const run=createRun({floor,party:[wearer],pack:save.pack,belt:beltOf(save,wearer),keyItems:save.keyItems});
 const seen=new Set([floor.start]);
 const dungeonSlug=floor.story?'route:'+params.get('route'):'dungeon:'+floor.region+':'+floor.tier;
 const depth=floor.story?Number(params.get('floor')??0)+1:floor.tier;
@@ -112,7 +113,7 @@ const dressing=new T.Group();world.scene.add(dressing);
 const actorsRoot=new T.Group();world.scene.add(actorsRoot);
 const flickers=[];
 let layout=null,fight=null,views=new Map(),loading=null;
-const explorer={x:0,z:0,angle:Math.PI/2,clip:'Idle',version:0,stats:{yaw:fighters['bell-warden'].yaw??0}};
+const explorer={x:0,z:0,angle:Math.PI/2,clip:'Idle',version:0,stats:{yaw:fighters[wearer].yaw??0}};
 
 function resize(){
   const w=innerWidth,h=innerHeight;
@@ -220,7 +221,7 @@ async function enterRoom(fromRoom){
   const job=(async()=>{
     // The Warden stands in the room at once. Foes join as their rigs arrive,
     // and the fight waits for them.
-    const warden=await view('bell-warden');
+    const warden=await viewOrStandIn(wearer);
     views.set('warden',warden);actorsRoot.add(warden.root);
     if(awake){
       const gear=protection(readOutfit(wearer,'player',ownedSet(save)),wearer);
@@ -274,7 +275,8 @@ let pad={x:0,z:0,held:new Set(),pressed:new Set(),connected:false};
 // Phones and tablets: a thumb stick and buttons, read with the pad each frame.
 const touch=createTouchControls({buttons:[
   {action:'tincture',label:'Tinct',size:'small'},{action:'salts',label:'Salts',size:'small'},{action:'clarity',label:'Clar',size:'small'},
-  {action:'guard',label:'Guard'},{action:'dodge',label:'Dodge'},{action:'attack',label:'Strike',size:'big'},
+  {action:'guard',label:'Guard'},{action:'dodge',label:'Dodge'},
+  {action:'magic',label:'Sigil'},{action:'ranged',label:'Dart'},{action:'melee',label:'Crush'},{action:'attack',label:'Strike',size:'big'},
   {action:'interact',label:'Rest'},
 ]});
 let tap={x:0,z:0,held:new Set(),pressed:new Set()};
@@ -283,11 +285,11 @@ function nearRest(){
   return Boolean(!fight&&here.rest&&run.phase==='exploring'&&Math.hypot(explorer.x-(-half.x+2.4),explorer.z-(-half.z+2))<=restReach);
 }
 function touchButtons(){
-  for(const a of ['attack','dodge','guard','tincture','salts','clarity'])touch.showButton(a,Boolean(fight));
+  for(const a of ['attack','melee','ranged','magic','dodge','guard','tincture','salts','clarity'])touch.showButton(a,Boolean(fight));
   touch.showButton('interact',nearRest());
 }
 function steer(){
-  if(paused)return {x:0,z:0,attack:false,dodge:false,guard:false};
+  if(paused)return {x:0,z:0,attack:false,dodge:false,guard:false,melee:false,ranged:false,magic:false};
   let x=(keys.has('KeyD')||keys.has('ArrowRight')?1:0)-(keys.has('KeyA')||keys.has('ArrowLeft')?1:0);
   let z=(keys.has('KeyS')||keys.has('ArrowDown')?1:0)-(keys.has('KeyW')||keys.has('ArrowUp')?1:0);
   // The stick moves. The d-pad moves too while exploring, and drinks in a fight.
@@ -296,7 +298,12 @@ function steer(){
   if(!x&&!z&&!fight){x=(pad.held.has('right')?1:0)-(pad.held.has('left')?1:0);z=(pad.held.has('down')?1:0)-(pad.held.has('up')?1:0);}
   return {x,z,attack:keys.has('KeyJ')||keys.has('Space')||pad.held.has('attack')||tap.held.has('attack'),
     dodge:keys.has('KeyK')||keys.has('ShiftLeft')||pad.held.has('dodge')||tap.held.has('dodge'),
-    guard:keys.has('KeyL')||pad.held.has('guard')||tap.held.has('guard')};
+    guard:keys.has('KeyL')||pad.held.has('guard')||tap.held.has('guard'),
+    // The yard's arts: Q crush, E dart and R sigil. E rests at a brazier
+    // instead, which only happens with no fight in the room.
+    melee:keys.has('KeyQ')||pad.held.has('melee')||tap.held.has('melee'),
+    ranged:(Boolean(fight)&&keys.has('KeyE'))||pad.held.has('ranged')||tap.held.has('ranged'),
+    magic:keys.has('KeyR')||pad.held.has('magic')||tap.held.has('magic')};
 }
 // One-shot pad actions: A interacts outside a fight, the d-pad drinks inside
 // one, and in an open panel A presses the focused button and B leaves it.

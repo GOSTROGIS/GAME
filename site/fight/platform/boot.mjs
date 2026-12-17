@@ -4,7 +4,8 @@
 //
 // The slot is the one named by ?slot= in the address, else the last played,
 // else progress saved before slots existed, else a new Bell Warden.
-import { sharedStore, useStorage, localJournal, journalKey } from './storage.mjs';
+import { sharedStore, useStorage, localJournal, journalKey, keys } from './storage.mjs';
+import { fighters } from '../encounter.mjs';
 import { openSlots, slotBackend, routedBackend, visibleClock } from './slots.mjs';
 import { createShell } from './shell.mjs';
 
@@ -18,6 +19,11 @@ const slot=slotBackend(slots.db,slotId,{played:()=>clock.take()});
 slot.location=(globalThis.location?.pathname.match(/\/fight\/([a-z]+)\//)?.[1])??'yard';
 export const storage=await sharedStore(routedBackend(slots.settings,slot),{journal:localJournal(journalKey(slotId))});
 useStorage(storage);
+// The character this save was made with. Every game page plays it. The body
+// chosen on the title screen is the truth, then the save's player entry from
+// before slots, then the Bell Warden.
+const record=await slots.db.read(slotId);
+export const character=[record?.meta?.body,storage.getItem(keys.player)].find(id=>id&&Object.hasOwn(fighters,id))??'bell-warden';
 export const shell=createShell({storage});
 // Hidden, closed or sent to the background: write everything first. The
 // summary is brought up to date on arrival, every minute and on leaving.

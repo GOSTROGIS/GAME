@@ -202,7 +202,7 @@ function refit(configuring=false){
 function configure(event){
   if(world.playerId!==player.value){
     progression.select(player.value);
-    try{gameStorage().setItem(saveKey,player.value);}catch{}
+    // Choosing a fighter here never changes whose save this is.
   }
   // Training ranks and beast markings have independent meanings.
   if(event?.target===chooser&&(!!challengerTraining(world.opponent)!==!!challengerTraining(chooser.value)||(world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses')))tier.selectedIndex=0;

@@ -88,6 +88,21 @@ if(mode==='diag'){
   assert.equal(fighting.fightPhase,'playing');
   // A few real frames of combat run without error.
   for(let i=0;i<30;i++)await page.evaluate(t=>dungeon.frame(t),5+i/60);
+  // The Warden keeps the yard's arts: Q crushes, E throws a dart, R casts a sigil.
+  const arts={};
+  for(const [key,style] of [['KeyQ','melee'],['KeyE','ranged'],['KeyR','magic']]){
+    await page.evaluate(()=>{const me=dungeon.fight.actors[0];Object.assign(me,{cooldown:0,stamina:me.stats.stamina,focus:me.maxFocus,hp:me.stats.hp});me.clip='Idle';});
+    await page.keyboard.down(key);
+    let seen=null;
+    for(let i=0;i<40&&!seen;i++){
+      await page.evaluate(t=>dungeon.frame(t),6+i/60);
+      seen=await page.evaluate(()=>{const me=dungeon.fight.actors[0];return me.clip==='Attack'?me.style:null;});
+    }
+    await page.keyboard.up(key);
+    arts[key]=seen;
+    for(let i=0;i<90;i++)await page.evaluate(t=>dungeon.frame(t),8+i/60);
+  }
+  assert.deepEqual(arts,{KeyQ:'melee',KeyE:'ranged',KeyR:'magic'},'the Warden\'s arts');
   assert(await page.evaluate(()=>dungeon.clear()));
   await draw(6);
   const after=await page.evaluate(id=>({phase:dungeon.run.phase,cleared:dungeon.run.cleared.includes(id)}),next);
@@ -170,7 +185,13 @@ if(mode==='diag'){
   const walked=await page.evaluate(()=>dungeon.explorer.z);
   await finger('touchEnd');
   assert(walked<-2,'a thumb drag walked the Warden '+walked.toFixed(2)+' units, not forward');
-  console.log(`Phone: the thumb stick walked the Warden ${(-walked).toFixed(2)} units in one second, help hidden, fight buttons hidden outside a fight.`);
+  // In a fight the phone shows every art beside the strike.
+  const phoneFight=await page.evaluate(()=>dungeon.floor.rooms.find(r=>r.foes?.length&&!dungeon.run.cleared.includes(r.id)&&r.kind==='room').id);
+  await page.evaluate(id=>dungeon.goto(id),phoneFight);
+  for(let i=0;i<10;i++)await page.evaluate(t=>dungeon.frame(t),50+i/60);
+  const shownArts=await page.evaluate(()=>['attack','melee','ranged','magic','dodge','guard'].filter(a=>!document.querySelector(`[data-touch=${a}]`).hidden));
+  assert.deepEqual(shownArts,['attack','melee','ranged','magic','dodge','guard'],'phone fight buttons');
+  console.log(`Phone: the thumb stick walked the Warden ${(-walked).toFixed(2)} units in one second, help hidden, and a fight shows strike, crush, dart, sigil, dodge and guard.`);
   console.log(`Dungeon page: start room, fight, clear, minimap and 20 room changes passed (geometries ${memBefore.geometries} to ${memAfter.geometries}, textures ${memBefore.textures} to ${memAfter.textures}).`);
 }else{
   await mkdir(out,{recursive:true});
