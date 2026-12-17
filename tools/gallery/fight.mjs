@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { fittings } from '../../site/fight/gear.mjs';
 import { copyFile,cp,mkdir,readdir,readFile,writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
+import { execFileSync } from 'node:child_process';
 import { dirname,relative,resolve,sep } from 'node:path';
 import { build } from 'vite';
 
@@ -10,9 +11,7 @@ import { build } from 'vite';
 // dungeon, map and lab load the copied modules as they are, so each such file
 // is published under fight/shared/ and the copied module is pointed at it.
 export async function publishSharedData(root,src,dest){
-  const walk=async dir=>(await readdir(dir,{withFileTypes:true})).flatMap(e=>e.isDirectory()?(e.name==='vendor'?[]:[walk(resolve(dir,e.name))]):[resolve(dir,e.name)]);
-  const files=async dir=>(await Promise.all(await walk(dir))).flat(Infinity);
-  for(const file of (await files(src)).filter(f=>/\.m?js$/.test(f))){
+  for(const file of (await gameFiles(src)).filter(f=>/\.m?js$/.test(f))){
     let text=await readFile(file,'utf8'),changed=false;
     text=await replaceAsync(text,/(from\s*|import\s*\(\s*)(['"])(\.{1,2}\/[^'"]+\.json)\2/g,async(whole,lead,quote,spec)=>{
       const target=resolve(dirname(file),spec);
@@ -28,6 +27,17 @@ export async function publishSharedData(root,src,dest){
     });
     if(changed)await writeFile(resolve(dest,relative(src,file)),text);
   }
+}
+
+// Every file under dir at any depth, except the vendored three.js.
+async function gameFiles(dir){
+  const out=[];
+  for(const e of await readdir(dir,{withFileTypes:true})){
+    const path=resolve(dir,e.name);
+    if(e.isDirectory()){if(e.name!=='vendor')out.push(...await gameFiles(path));}
+    else out.push(path);
+  }
+  return out;
 }
 
 async function replaceAsync(text,pattern,fn){
@@ -88,4 +98,38 @@ export async function publishFight(root,out){
     {find:/^three$/,replacement:resolve(three,'three.module.js')},
     {find:/^three\/addons\//,replacement:resolve(three,'../examples/jsm')+'/'}
   ]},build:{outDir:dest,emptyOutDir:false,target:'es2022',lib:{entry:resolve(src,'fight.js'),formats:['es'],fileName:()=>'fight.js'}}});
+  await stampVersions(dest,buildVersion());
+}
+
+// The version every published game file is stamped with: the commit when the
+// build runs in Actions or a checkout, else the build time.
+export function buildVersion(){
+  if(process.env.GITHUB_SHA)return process.env.GITHUB_SHA.slice(0,10);
+  try{return execFileSync('git',['rev-parse','--short=10','HEAD'],{encoding:'utf8'}).trim();}catch{return Date.now().toString(36);}
+}
+
+// Pages lets a browser keep any file for ten minutes. A page from a new deploy
+// that loads one of its modules from the old one breaks, so every page, script
+// and stylesheet the game loads by a relative path is stamped with the build's
+// version. Each deploy is then fetched whole. The vendored three.js is left
+// alone: it never changes between deploys.
+export async function stampVersions(dest,version){
+  const files=await gameFiles(dest);
+  const stamp=path=>path+'?v='+version;
+  let stamped=0;
+  for(const file of files){
+    let text;
+    if(file.endsWith('.html')){
+      text=await readFile(file,'utf8');
+      const next=text.replace(/(<script\b[^>]*\ssrc=|<link\b[^>]*\shref=)(["'])((?!https?:|\/\/|data:|#)[^"'?#]+\.(?:mjs|js|css))\2/g,
+        (whole,lead,quote,path)=>{stamped++;return lead+quote+stamp(path)+quote;});
+      if(next!==text)await writeFile(file,next);
+    }else if(/\.m?js$/.test(file)){
+      text=await readFile(file,'utf8');
+      const next=text.replace(/(\bfrom\s*|\bimport\s*\(\s*|\bimport\s+|\bfetch\s*\(\s*)(['"])(\.{1,2}\/[^'"?#]+\.(?:mjs|js|json))\2/g,
+        (whole,lead,quote,path)=>{stamped++;return lead+quote+stamp(path)+quote;});
+      if(next!==text)await writeFile(file,next);
+    }
+  }
+  return stamped;
 }
