@@ -155,7 +155,7 @@ export function buildArtifact(artifact){
   if(effect.kind==='glow'){
     body.emissiveIntensity=.6;
     const light=new T.PointLight(look.glow,2.2,3,1.6);root.add(light);
-    if(effect.id==='halo'){const h=new T.Mesh(new T.TorusGeometry(.5,.012,8,64),new T.MeshBasicMaterial({color:new T.Color(look.glow).multiplyScalar(2),toneMapped:false}));h.rotation.x=Math.PI/2;h.position.y=.7/root.scale.y;root.add(h);}
+    if(effect.id==='halo'){const h=new T.Mesh(new T.TorusGeometry(.5,.012,8,64),new T.MeshBasicMaterial({color:new T.Color(look.glow).multiplyScalar(2),toneMapped:false}));h.rotation.x=Math.PI/2;h.position.y=.64/root.scale.y;root.add(h);}
     ticks.push(t=>{light.intensity=1.8+.5*Math.sin(t*2.3);});
   }else if(effect.kind==='particles'){
     const p=particles(look,effect.id);p.scale.setScalar(1/root.scale.x);root.add(p);ticks.push(p.userData.tick);
@@ -175,7 +175,7 @@ export function createArtifactViewer(canvas){
   renderer.toneMapping=T.ACESFilmicToneMapping;
   renderer.toneMappingExposure=1.35;
   const scene=new T.Scene(),camera=new T.PerspectiveCamera(32,1,.1,20);
-  camera.position.set(0,.35,2.6);camera.lookAt(0,0,0);
+  camera.position.set(0,.35,2.95);camera.lookAt(0,0,0);
   scene.add(new T.HemisphereLight(0x8fa3b0,0x1a120c,.9));
   const key=new T.DirectionalLight(0xffe2b0,2.4);key.position.set(1.5,2,2);scene.add(key);
   const rim=new T.DirectionalLight(0x6e9aad,1.6);rim.position.set(-2,1,-1.5);scene.add(rim);
