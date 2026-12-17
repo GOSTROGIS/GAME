@@ -675,3 +675,12 @@ async function boot(){
   }requestAnimationFrame(frame);
 }
 boot().catch(err=>{console.error(err);find('title').textContent='The yard could not open';find('brief').textContent='This fight needs WebGL and both model downloads. Reload to try again.';start.textContent='Reload';start.disabled=false;start.onclick=()=>location.reload();});
+
+// The Places menu closes on Escape or a click outside it.
+{
+  const places=document.querySelector('.places');
+  if(places){
+    document.addEventListener('click',event=>{if(places.open&&!places.contains(event.target))places.open=false;});
+    places.addEventListener('keydown',event=>{if(event.key==='Escape'&&places.open){places.open=false;places.querySelector('summary').focus();}});
+  }
+}

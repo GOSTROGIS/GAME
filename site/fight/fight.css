@@ -122,3 +122,4 @@ body:not([data-route=""]) #stage[data-phase=ready]~#banner p{margin:0 0 7px;font
  body:not([data-route=""]) #stage[data-phase=ready]~#banner p{font-size:.8rem}
 }
 @media(max-width:560px){header{font-size:.63rem;letter-spacing:.04em;gap:.45rem}header svg{display:none}}
+.places{position:relative}.places summary{cursor:pointer;list-style:none;color:#dbca9f}.places summary::-webkit-details-marker{display:none}.places summary::after{content:" \25BE"}.places[open] summary{color:#ffe296}.places nav{position:absolute;right:0;top:calc(100% + 10px);z-index:20;display:grid;min-width:210px;padding:10px 0;background:#121817f0;border:1px solid #978663;box-shadow:0 8px 45px #0008}.places nav span{padding:8px 16px 2px;font-size:.6rem;letter-spacing:.18em;color:#cab786}.places nav a{padding:6px 16px;letter-spacing:.06em}.places nav a:hover,.places nav a:focus-visible{background:#252b29;text-decoration:none}
