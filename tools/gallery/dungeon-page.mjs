@@ -129,7 +129,8 @@ if(mode==='diag'){
   // Saves are batched: flush, then read what reached storage.
   await page.evaluate(()=>dungeon.saves.flush());
   const loot=await page.evaluate(()=>({pack:dungeon.run.pack,belt:dungeon.run.belt,saved:JSON.parse(dungeon.saves.getItem('hollow-march:dungeon:v1')).belts['bell-warden'],
-    ground:(dungeon.ground.get(dungeon.run.room)??[]).length,strip:document.querySelectorAll('#pack .slot').length}));
+    // Only the three dropped here: a foe cleared in this room may have left its own loot further off.
+    ground:(dungeon.ground.get(dungeon.run.room)??[]).filter(g=>['tincture','tool:lantern:2','armour:mail'].includes(g.id)).length,strip:document.querySelectorAll('#pack .slot').length}));
   // A fresh save carries the starting kit: three tinctures and a tin lantern.
   assert.deepEqual(loot.pack,[{id:'tincture',n:4,found:1},{id:'armour:mail',n:1,found:1}]);
   assert.deepEqual(loot.belt,{lantern:2});
