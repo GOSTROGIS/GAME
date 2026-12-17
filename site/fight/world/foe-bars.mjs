@@ -39,7 +39,7 @@ export function createFoeBars(){
           const off=at.z>1||at.x<-1.1||at.x>1.1||at.y<-1.1||at.y>1.1;
           b.el.hidden=off;
           if(off)continue;
-          b.el.style.transform=`translate(${Math.round((at.x+1)/2*w)}px,${Math.round((1-at.y)/2*h)}px) translate(-50%,-100%)`;
+          b.sx=(at.x+1)/2*w;b.sy=(1-at.y)/2*h;
           const hp=Math.max(0,Math.round(a.hp));
           if(hp!==b.shown){
             b.shown=hp;
@@ -49,6 +49,19 @@ export function createFoeBars(){
         }
       }
       for(const [id,b] of bars)if(!live.has(id)){b.el.remove();bars.delete(id);}
+      // Foes standing together would stack their bars on one another, so a
+      // bar that would cover one already placed moves up above it.
+      const placed=[];
+      for(const b of [...bars.values()].filter(b=>!b.el.hidden).sort((a,c)=>c.sy-a.sy)){
+        const bw=b.el.offsetWidth,bh=b.el.offsetHeight;
+        let y=b.sy;
+        for(let moved=true;moved;){
+          moved=false;
+          for(const p of placed)if(Math.abs(p.x-b.sx)<(bw+p.w)/2&&y>p.y-p.h-6&&y-bh<p.y+6){y=p.y-p.h-6;moved=true;}
+        }
+        placed.push({x:b.sx,y,w:bw,h:bh});
+        b.el.style.transform=`translate(${Math.round(b.sx)}px,${Math.round(y)}px) translate(-50%,-100%)`;
+      }
     },
     clear(){for(const b of bars.values())b.el.remove();bars.clear();},
   };
