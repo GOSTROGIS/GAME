@@ -32,8 +32,17 @@ const changed = git('diff', '--name-only', '--diff-filter=M', base, '--', '*.png
 const swaps = [];
 let left = 0;
 for (const path of changed) {
-  const before = git('show', base + ':' + path), now = await readFile(path);
-  if (now.subarray(0, 7).toString() === 'version' || before.subarray(0, 7).toString() === 'version') continue;
+  let before = git('show', base + ':' + path);
+  const now = await readFile(path);
+  if (now.subarray(0, 7).toString() === 'version') continue;
+  // An LFS file: fetch the base version's object and read it through LFS.
+  if (before.subarray(0, 7).toString() === 'version') {
+    try {
+      git('lfs', 'fetch', 'origin', base, '--include=' + path);
+      before = execFileSync('git', ['lfs', 'smudge', path], {input: before, maxBuffer: 256 * 1024 * 1024});
+    } catch { continue; }
+    if (before.subarray(0, 7).toString() === 'version') continue;
+  }
   const gap = await apart(before, now);
   if (gap < 3) swaps.push({path, from: sha(before), to: sha(now), fromBytes: before.length, toBytes: now.length});
   else { left++; console.log('needs a person ' + path + ' (' + gap.toFixed(2) + ' apart)'); }

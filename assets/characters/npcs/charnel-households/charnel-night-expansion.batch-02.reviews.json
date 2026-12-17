@@ -26,7 +26,7 @@
     {
       "id": "throat_orchard",
       "candidate": "throat-orchard-concept-master-v14.png",
-      "sha256": "cc06b0b9c9710c91341a08400cffde37f5d6aeef09c3687c1372948638bd93eb",
+      "sha256": "82d1868195b532f00ffa043e1a0b4b0fd3ea0d5efc9b24c806830d03b0550e44",
       "destination": "assets/bestiary/forms/charnel-households/throat-orchard-v1.png",
       "reviews": [
         { "reviewerRole": "coordinator-cyclic-topology", "decision": "PASS", "evidence": "Exactly eleven sealed cuffs plus one open ring; cyclic sequence starts at the tiny lower-right closed cuff and increases through the giant upper-right cuff without reversal." },
@@ -56,7 +56,7 @@
     {
       "id": "corridor_maw",
       "candidate": "corridor-maw-concept-master-v5.png",
-      "sha256": "7ecd116305601b0b3d10330168b3cd18fad3e73c826fadafaa4914f0a472c5d5",
+      "sha256": "e1630af208477e3fe49aed88f44cdabbb6a2072f6404a18a2396973786423e02",
       "destination": "assets/bestiary/forms/charnel-households/corridor-maw-v1.png",
       "reviews": [
         { "reviewerRole": "coordinator-canon-topology", "decision": "PASS", "evidence": "One living frame and one corridor; near cue is fused viewer-left and points up-left, while far cue is fused distant viewer-right and points down-right; exactly two cues." },

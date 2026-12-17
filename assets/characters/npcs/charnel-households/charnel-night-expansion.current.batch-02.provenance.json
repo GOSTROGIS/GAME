@@ -67,8 +67,8 @@
       "rank": "miniboss",
       "role": "concept_master",
       "path": "assets/bestiary/forms/charnel-households/throat-orchard-v1.png",
-      "sha256": "cc06b0b9c9710c91341a08400cffde37f5d6aeef09c3687c1372948638bd93eb",
-      "bytes": 1970331,
+      "sha256": "82d1868195b532f00ffa043e1a0b4b0fd3ea0d5efc9b24c806830d03b0550e44",
+      "bytes": 2337304,
       "dimensions": {
         "width": 1536,
         "height": 1024
@@ -77,7 +77,7 @@
       "alphaPolicy": "opaque",
       "promptAvailability": "withheld",
       "generation": {
-        "outputSha256": "cc06b0b9c9710c91341a08400cffde37f5d6aeef09c3687c1372948638bd93eb"
+        "outputSha256": "82d1868195b532f00ffa043e1a0b4b0fd3ea0d5efc9b24c806830d03b0550e44"
       },
       "maturity": {
         "concept_master": "authored_and_independently_reviewed",
@@ -145,8 +145,8 @@
       "rank": "boss",
       "role": "concept_master",
       "path": "assets/bestiary/forms/charnel-households/corridor-maw-v1.png",
-      "sha256": "7ecd116305601b0b3d10330168b3cd18fad3e73c826fadafaa4914f0a472c5d5",
-      "bytes": 1759810,
+      "sha256": "e1630af208477e3fe49aed88f44cdabbb6a2072f6404a18a2396973786423e02",
+      "bytes": 2228255,
       "dimensions": {
         "width": 1024,
         "height": 1536
@@ -155,7 +155,7 @@
       "alphaPolicy": "opaque",
       "promptAvailability": "withheld",
       "generation": {
-        "outputSha256": "7ecd116305601b0b3d10330168b3cd18fad3e73c826fadafaa4914f0a472c5d5"
+        "outputSha256": "e1630af208477e3fe49aed88f44cdabbb6a2072f6404a18a2396973786423e02"
       },
       "maturity": {
         "concept_master": "authored_and_independently_reviewed",
