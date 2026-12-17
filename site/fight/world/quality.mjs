@@ -26,6 +26,7 @@ function firstTier(ms){
   if(ms<mediumCeilingMs)return 'medium';
   return 'low';
 }
+const atMost=(tier,ceiling)=>tierOrder.indexOf(tier)<tierOrder.indexOf(ceiling)?ceiling:tier;
 const shift=(tier,by)=>tierOrder[Math.max(0,Math.min(tierOrder.length-1,tierOrder.indexOf(tier)+by))];
 
 // sample(ms, now) takes one frame time in milliseconds at time now in seconds
@@ -34,12 +35,20 @@ export function createGovernor({locked=null}={}){
   if(locked!=null&&!tierOrder.includes(locked))throw Error('Unknown tier '+locked);
   const gov={
     tier:locked??'high',locked,decided:!!locked,windowStart:0,lastChange:-Infinity,samples:[],
+    // The best tier allowed. A lost graphics context lowers it for the session.
+    ceiling:'ultra',
+    // One tier down, and never back above it. A locked tier stays locked.
+    lower(){
+      if(gov.locked)return gov.tier;
+      gov.ceiling=shift(gov.tier,1);gov.tier=gov.ceiling;gov.decided=true;gov.samples=[];
+      return gov.tier;
+    },
     sample(ms,now){
       if(gov.locked)return gov.tier;
       gov.samples.push(ms);
       if(!gov.decided){
         if(now<probeSeconds)return gov.tier;
-        gov.tier=firstTier(median(gov.samples));
+        gov.tier=atMost(firstTier(median(gov.samples)),gov.ceiling);
         gov.decided=true;gov.lastChange=now;gov.windowStart=now;gov.samples=[];
         return gov.tier;
       }
@@ -47,7 +56,7 @@ export function createGovernor({locked=null}={}){
       const typical=median(gov.samples);
       gov.samples=[];gov.windowStart=now;
       if(now-gov.lastChange<hysteresisSeconds)return gov.tier;
-      const next=typical>stepDownMs?shift(gov.tier,1):typical<stepUpMs?shift(gov.tier,-1):gov.tier;
+      const next=atMost(typical>stepDownMs?shift(gov.tier,1):typical<stepUpMs?shift(gov.tier,-1):gov.tier,gov.ceiling);
       if(next!==gov.tier){gov.tier=next;gov.lastChange=now;}
       return gov.tier;
     }

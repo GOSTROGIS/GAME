@@ -1,3 +1,4 @@
+import { keepDrawing } from '../platform/shell.mjs';
 import { storage, shell, slotId, character } from '../platform/boot.mjs';
 import { createPlayPad, trackDevice } from '../platform/input.mjs';
 import { createTouchControls } from '../platform/touch.mjs';
@@ -357,9 +358,14 @@ if(!shot){
     frame(clock,dt);handle=requestAnimationFrame(loop);
   };
   handle=requestAnimationFrame(loop);
+  const context=keepDrawing(renderer.domElement,{
+    stop(){cancelAnimationFrame(handle);},
+    start(){prev=performance.now();handle=requestAnimationFrame(loop);},
+    lower(){governor.lower();applyWorld();}
+  });
   document.addEventListener('visibilitychange',()=>{
     cancelAnimationFrame(handle);
-    if(!document.hidden){prev=performance.now();handle=requestAnimationFrame(loop);}
+    if(!document.hidden&&!context.lost){prev=performance.now();handle=requestAnimationFrame(loop);}
   });
 }
 shell.onSuspend(()=>storage.flush());

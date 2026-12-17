@@ -132,3 +132,21 @@ export function guardContext(canvas,{onLost,onRestored}){
   canvas.addEventListener('webglcontextrestored',restored);
   return()=>{canvas.removeEventListener('webglcontextlost',lost);canvas.removeEventListener('webglcontextrestored',restored);};
 }
+
+// Keep a page's draw loop through a lost WebGL context. A phone under memory
+// pressure or a driver reset takes the context away. The loop stops and a note
+// says why. When the context comes back the governor steps down a tier, so the
+// same load is less likely to lose it again, and the loop starts again.
+export function keepDrawing(canvas,{stop,start,lower}){
+  let note=null,lost=false;
+  const say=on=>{
+    note??=Object.assign(document.createElement('p'),{id:'nogl',role:'status',
+      textContent:'The graphics were reset. The picture returns in a moment.'});
+    if(on)document.body.append(note);else note.remove();
+  };
+  guardContext(canvas,{
+    onLost(){lost=true;stop();say(true);},
+    onRestored(){lost=false;lower();say(false);start();}
+  });
+  return {get lost(){return lost;}};
+}

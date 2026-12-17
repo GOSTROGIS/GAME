@@ -38,6 +38,17 @@ test('the governor steps one tier at a time on ten-second windows',()=>{
   assert.equal(feed(gov,15,34.2,60),'high','holds between 12 and 18.5 ms');
 });
 
+test('a lost graphics context lowers the tier and keeps it down',()=>{
+  const gov=createGovernor();
+  feed(gov,8,0,4.1);
+  assert.equal(gov.tier,'ultra');
+  assert.equal(gov.lower(),'high');
+  assert.equal(feed(gov,5,4.1,40),'high','fast frames do not climb back above the new ceiling');
+  assert.equal(gov.lower(),'medium');
+  const locked=createGovernor({locked:'low'});
+  assert.equal(locked.lower(),'low','a locked tier stays locked');
+});
+
 test('hysteresis blocks a second change within two seconds',()=>{
   const gov=createGovernor();
   feed(gov,8,0,4.1);
