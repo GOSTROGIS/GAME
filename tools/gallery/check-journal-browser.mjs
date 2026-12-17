@@ -69,13 +69,29 @@ try{
     assert.equal(url.searchParams.get('duel'),key);
     seen.add(key);
   }
-  await page.evaluate(foes=>localStorage.setItem('hollow-march:yard-growth:v1:alma_tern',
-    JSON.stringify({mastery:{foes:[...foes,foes[0],'unrelated']}})),foes);
-  await page.reload();
-  assert.equal(await page.locator('.duel.won').count(),foes.length);
+  // Growth lives in the save slot, so it is written into the slot record.
+  // This context has one save, the one the journal adopted on first boot.
+  // The write happens from the site's home page, which runs no game, so the
+  // journal cannot save its own copy over it on the way out.
+  const journalUrl=page.url();
+  await page.goto(new URL('.',process.argv[2]).href);
+  await page.evaluate(async foes=>{
+    const {openSlots}=await import(new URL('fight/platform/slots.mjs',location.href).href);
+    const {db}=openSlots();
+    for(const {id} of await db.list()){
+      const record=await db.read(id);
+      record.entries['hollow-march:yard-growth:v1:alma_tern']=JSON.stringify({mastery:{foes:[...foes,foes[0],'unrelated']}});
+      await db.write(record);
+    }
+  },foes);
+  await page.goto(journalUrl);
+  // The journal reads the save after boot opens it, which can finish after
+  // the load event, so the check waits for the marks instead of reading once.
+  await page.waitForFunction(n=>document.querySelectorAll('.duel.won').length===n,foes.length,{timeout:30000});
   assert(await page.isDisabled('#rival'));
   assert.equal(await page.locator('#defeated').textContent(),`${foes.length} / ${foes.length} leaders beaten`);
   await page.goto(new URL('fight/journal/?player=bell-warden',process.argv[2]).href);
+  await page.waitForFunction(n=>document.getElementById('defeated')?.textContent===`0 / ${n} leaders beaten`,foes.length,{timeout:30000});
   assert.equal(await page.locator('.duel.won').count(),0);
   assert.deepEqual(errors,[]);
   console.log(`Journal passed for all ${targets.size} regions, ${leaders.size} leaders and ${routes.size} dungeons on a 350px screen.`);

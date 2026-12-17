@@ -87,13 +87,14 @@ try{
   await tier.selectOption('4');
   assert(!(await canvas.screenshot()).equals(marsh),'Tier markings must be visible');
   const target=new URL(await yard.evaluate(el=>el.href));
-  assert.equal(target.searchParams.get('opponent'),'cairn_rack');
+  assert.equal(target.pathname.replace(/.*\/fight\//,'fight/'),'fight/courtyard/');
+  assert.equal(target.searchParams.get('duel'),'cairn_rack');
   assert.equal(target.searchParams.get('region'),'Dunmire');
   assert.equal(target.searchParams.get('tier'),'4');
   assert.equal(await slider.inputValue(),paused);
   await dialog.getByRole('button',{name:'Restore original appearance'}).click();
   assert((await canvas.screenshot()).equals(original),'Reset must restore the undyed model and pose');
-  assert.equal(new URL(await yard.evaluate(el=>el.href)).search,'?opponent=cairn_rack');
+  assert.equal(new URL(await yard.evaluate(el=>el.href)).search,'?duel=cairn_rack');
   assert(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Animation controls overflow');
   await page.keyboard.press('Escape');
   await clips.waitFor({state:'detached'});

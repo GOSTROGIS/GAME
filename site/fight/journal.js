@@ -1,12 +1,14 @@
 // Inlined into fight/journal/index.html as a module script, so these
 // imports resolve from that page.
-import { character } from '../platform/boot.mjs';
-import { gameStorage } from '../platform/storage.mjs';
+// The save comes from boot, never from storage.mjs directly: this inlined
+// script's imports are not version stamped, so a second copy of storage.mjs
+// would read the old localStorage keys instead of the current save.
+import { character, storage } from '../platform/boot.mjs';
 (() => {
   const byId=id=>document.getElementById(id);
   const select=byId('place'),pages=Array.from(document.querySelectorAll('article'));
   const params=new URLSearchParams(location.search);
-  const read=key=>{try{return gameStorage()?.getItem(key)??null;}catch{return null;}};
+  const read=key=>{try{return storage.getItem(key)??null;}catch{return null;}};
   const id=params.get('player')||character;
   const key='hollow-march:yard-growth:v1'+(id==='bell-warden'?'':':'+id);
   let record;
