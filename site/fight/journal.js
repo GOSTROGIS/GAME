@@ -4,6 +4,9 @@
 // script's imports are not version stamped, so a second copy of storage.mjs
 // would read the old localStorage keys instead of the current save.
 import { character, storage } from '../platform/boot.mjs';
+import { createStore } from '../save.mjs';
+import { activeFollowers } from '../followers.mjs';
+import { fighters } from '../encounter.mjs';
 (() => {
   const byId=id=>document.getElementById(id);
   const select=byId('place'),pages=Array.from(document.querySelectorAll('article'));
@@ -40,7 +43,12 @@ import { character, storage } from '../platform/boot.mjs';
     show(pages.indexOf(previous.closest('article')));
     previous.focus();
   };
+  // The followers who walk with this character, as the yard's muster board
+  // has them. Only the save's own character has a company.
+  let company=[];
+  try{if(id===character)company=activeFollowers(createStore(storage).load()).filter(f=>Object.hasOwn(fighters,f.id)).map(f=>fighters[f.id].name);}catch{}
   byId('traveller').textContent=id.replace(/[-_]/g,' ').replace(/\b\w/g,c=>c.toUpperCase())+
+    (company.length?' · With you: '+company.join(', '):'')+
     ' · Win in Earned mode to mark a region and collect its discovery bonus.';
   byId('tally').textContent=(pages.length-unvisited.length)+' / '+pages.length+' visited';
   byId('unseen').disabled=!unvisited.length;

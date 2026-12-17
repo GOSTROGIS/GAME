@@ -9,6 +9,7 @@ header{position:fixed;left:var(--safe-x);top:var(--safe-y);max-width:var(--read-
 .kicker{margin:0;font:var(--read-label);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label)}
 header h1{margin:var(--read-gap) 0 0;font:var(--read-display);letter-spacing:var(--track-name);color:var(--text-display);text-shadow:var(--shadow-text)}
 header p#subtitle{margin:var(--read-gap) 0 0;font:var(--read-caption);color:var(--text-muted);text-shadow:var(--shadow-text)}
+header p#company{margin:var(--read-gap) 0 0;font:var(--read-meta);color:var(--text-label);text-shadow:var(--shadow-text)}
 #node{position:fixed;right:var(--safe-x);top:50%;transform:translateY(-50%);width:var(--read-col);overflow:auto;
   padding:var(--read-pad);background:var(--modal-bg);border:thin solid var(--border-hairline);box-shadow:var(--shadow-modal)}
 #node h2{margin:var(--read-gap) 0;font:var(--read-heading);color:var(--text-display)}

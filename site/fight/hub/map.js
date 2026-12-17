@@ -3,6 +3,10 @@ import { createStore, progressFor } from '../save.mjs';
 import { openNodes, openRoutes } from '../sim/map.mjs';
 import { createInput, prompt } from '../platform/input.mjs';
 import { layoutFor, nodeAt, stepToward, drawMap, readPalette } from './map-view.mjs';
+import { activeFollowers } from '../followers.mjs';
+import { fighters } from '../encounter.mjs';
+import { battleStats } from '../stats.mjs';
+import { readGrowth } from '../growth-store.mjs';
 
 // The March map shows the save's own character's progress. ?at= puts the
 // walker on a node, as when returning from a floor.
@@ -17,6 +21,14 @@ const $=id=>document.getElementById(id);
 const store=createStore(storage);
 const save=store.load();
 const progress=progressFor(save,fighter);
+
+// The followers walking with this character, so the March tells the same
+// story as the yard and the dungeon. Set before the first layout, which
+// measures the header.
+const company=activeFollowers(save).filter(f=>Object.hasOwn(fighters,f.id)).map(f=>
+  fighters[f.id].name+' · level '+battleStats(f.id,{growth:readGrowth(storage,f.id),controlled:true}).level);
+$('company').textContent=company.length?'With you: '+company.join(', '):'';
+$('company').hidden=!company.length;
 
 const map=await fetch('../data/map.json').then(r=>r.json());
 const relief=new Image();relief.src='relief.webp';
