@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="var(--shell)"/>
+  <path d="M32 8 54 30 32 56 10 30Z" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M20 30 32 18 44 30 32 44Z" fill="var(--gold-bright)"/>
+  <path d="M27 30 32 25 37 30 32 36Z" fill="var(--shell)"/>
+</svg>

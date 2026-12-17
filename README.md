@@ -16,7 +16,7 @@ The Hollow March is an original dark fantasy action RPG. The **Sill Yard** on Gi
 
 ## Fight in the Yard
 
-Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=tavi_spool&opponent=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another. Choose **Next unbeaten leader** in the [field journal](https://gostrogis.github.io/HOLLOW-MARCH/fight/journal/) to find a duel. Wins in Earned mode count separately for each fighter.
+Challenge a fighter in the Sill Yard ring, or open [a duel with Bram Kettle](https://gostrogis.github.io/HOLLOW-MARCH/fight/courtyard/?duel=bram_kettle). Try a practice build before committing to a route. The field journal connects locations, their rulers and the evidence they give about one another. Choose **Next unbeaten leader** in the [field journal](https://gostrogis.github.io/HOLLOW-MARCH/fight/journal/) to find a duel. Wins in Earned mode count separately for each fighter.
 
 | Input | Action |
 | --- | --- |
@@ -27,7 +27,7 @@ Pick a player and an opponent, or open [Tavi Spool versus Bram Kettle](https://g
 
 Humanoids share the same growth potential and can use all three disciplines. A creature's anatomy determines its available attacks. Equip gear on humanoids and select regional coats and tiers for creatures. Earned levels come from lifetime XP up to **999**. Practice overrides leave earned XP intact. A first victory over a guardian records progress for that floor. Keep route IDs and floor order stable when editing expeditions.
 
-- [All 33 leader duels](docs/LEADER-DUELS.md) · [Dravik versus Nyx](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=dravik_soot&opponent=nyx_vey) · [The Borrowed Pulse](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=borrowed-pulse) · [The Wax Chart](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=wax-chart) · [The Missing Rest](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=missing-rest)
+- [All 33 leader duels](docs/LEADER-DUELS.md) · [A duel with Nyx Vey](https://gostrogis.github.io/HOLLOW-MARCH/fight/courtyard/?duel=nyx_vey) · [The Borrowed Pulse](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=borrowed-pulse) · [The Wax Chart](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=wax-chart) · [The Missing Rest](https://gostrogis.github.io/HOLLOW-MARCH/fight/?dungeon=missing-rest)
 - [Combat and encounters](docs/SILL-YARD.md) · [Progression](docs/YARD-STATS.md) · [Equipment](docs/WARDEN-GEAR.md) · [Coats](docs/BEAST-VARIANTS.md)
 - [Fighter registry](site/fight/encounter.mjs) · [XP curve](site/fight/mastery.mjs) · [Dungeon routes](site/fight/expeditions.mjs) · [Leadership accounts](tools/gallery/leadership.mjs)
 

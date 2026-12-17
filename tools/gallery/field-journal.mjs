@@ -64,6 +64,7 @@ export async function publishJournal({file,e,cast}){
   if(seen.size!==Object.keys(sightings).length)throw Error('Orphaned field note');
   const asset=name=>readFile(new URL('../../site/fight/'+name,import.meta.url),'utf8');
   await file('fight/journal/index.html',`<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="../../icon.svg">
     <title>Field journal · The Hollow March</title><meta name="viewport" content="width=device-width,initial-scale=1">
     <style>${await asset('journal.css')}</style></head><body><main>
     <header><a id="back" href="../courtyard/">← The Sill Yard</a><strong>Field journal</strong><span id="tally"></span></header>
