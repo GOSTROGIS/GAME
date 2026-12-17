@@ -26,7 +26,8 @@ import { openProvisions } from '../dungeon/provisions.mjs';
 import { chest, duelRing, armourStand, lectern, stairDown, musterBoard, reliquary as reliquaryCabinet, stall } from './props.mjs';
 import { createShop } from './shop.mjs';
 import { createReliquary } from './reliquary.mjs';
-import { wornRanks } from '../artifacts.mjs';
+import { wornRanks, wornArtifacts } from '../artifacts.mjs';
+import { createAuras } from '../world/auras.mjs';
 import { createWardrobe } from '../gear-ui.mjs';
 import { createGrowth } from '../growth.mjs';
 import { battleStats } from '../stats.mjs';
@@ -148,7 +149,9 @@ const board=createMuster({dialog:$('muster'),save,store,storage,wearer,toast,onC
   onGrowth(id){growthActor=id;growth.select(id);restat();paused=true;document.getElementById('growth').click();},
   onGear(slot){if(wardrobe.openFor('f'+slot))paused=true;else toast('Gear for this follower is still loading.');}});
 $('muster').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
-const relics=createReliquary({dialog:$('reliquary'),save,store,wearer,toast,onChange:restat});
+// Worn artifacts show on the character and followers, and change with the reliquary.
+let auras=createAuras(wornArtifacts(save,wearer));
+const relics=createReliquary({dialog:$('reliquary'),save,store,wearer,toast,onChange(){restat();auras.clear();auras=createAuras(wornArtifacts(save,wearer));}});
 $('reliquary').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
 const shop=createShop({dialog:$('shop'),save,wearer});
 $('shop').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
@@ -356,6 +359,7 @@ function frame(t,dt){
   }
   const mine=duel?duel.actors[0]:explorer,theirs=duel?.actors.find(a=>a.side==='foes');
   escort.pose(duel,dt);
+  auras.update(performance.now()/1000,{self:me?.root,partners:escort.walkers.map(w=>w.view?.root??null)});
   if(me)rigs.pose(me,mine,dt);
   if(foeView&&theirs)rigs.pose(foeView,theirs,dt);
   drawCombat(duel?{player:mine,enemy:theirs,phase:duel.phase,projectiles:duel.projectiles,sigils:duel.sigils}:{player:explorer,enemy:explorer,phase:'ready',projectiles:[],sigils:[]});

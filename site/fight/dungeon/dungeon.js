@@ -28,7 +28,8 @@ import { openNodes, openRoutes, clearNode, finishRoute } from '../sim/map.mjs';
 import { dungeons as storyRoutes } from '../expeditions.mjs';
 import { readOutfit, protection } from '../armour.mjs';
 import { awardVictory, readGrowth } from '../growth-store.mjs';
-import { awardRun, wornRanks } from '../artifacts.mjs';
+import { awardRun, wornRanks, wornArtifacts } from '../artifacts.mjs';
+import { createAuras } from '../world/auras.mjs';
 import { arch, brazier, bloodstain, keyMesh, doorPoint, dropMesh, obstacle } from './props.mjs';
 import { drawMinimap } from './minimap.mjs';
 import { openProvisions, beltText } from './provisions.mjs';
@@ -68,6 +69,8 @@ const save=store.load();
 const wearer=character;
 const kitGiven=grantKit(save,wearer);
 if(kitGiven)store.write(save);
+// The glow, particles or shadow of what the character wears.
+const auras=createAuras(wornArtifacts(save,wearer));
 const run=createRun({floor,party:[wearer],pack:save.pack,belt:beltOf(save,wearer),keyItems:save.keyItems,partyBelt:partyTools(save)});
 const seen=new Set([floor.start]);
 const dungeonSlug=floor.story?'route:'+params.get('route'):'dungeon:'+floor.region+':'+floor.tier;
@@ -526,6 +529,7 @@ function frame(t,dt){
   }
   if(!points.length)points.push(explorer);
   escort.pose(fight,dt);
+  auras.update(performance.now()/1000,{self:views.get('warden')?.root,partners:escort.walkers.map(w=>w.view?.root??null)});
   if(fight){const mine=fight.actors[0],foe=fight.actors.find(a=>a.side==='foes'&&!a.downed)??fight.actors.find(a=>a.side==='foes');
     drawCombat({player:mine,enemy:foe,phase:fight.phase,projectiles:fight.projectiles,sigils:fight.sigils});}
   else drawCombat({player:explorer,enemy:explorer,phase:'ready',projectiles:[],sigils:[]});

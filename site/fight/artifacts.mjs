@@ -58,3 +58,8 @@ export function unequip(save,fighterId,artifactId){
 export function wornRanks(save,fighterId){
   return artifactRanks((save.artifacts?.[fighterId]?.equipped??[]).map(id=>artifact(numberOf(id))));
 }
+
+// The artifacts a character wears, built from their ids.
+export function wornArtifacts(save,fighterId){
+  return (save.artifacts?.[fighterId]?.equipped??[]).map(id=>artifact(numberOf(id)));
+}
