@@ -4,7 +4,7 @@
 //
 // The slot is the one named by ?slot= in the address, else the last played,
 // else progress saved before slots existed, else a new Bell Warden.
-import { sharedStore, useStorage } from './storage.mjs';
+import { sharedStore, useStorage, localJournal, journalKey } from './storage.mjs';
 import { openSlots, slotBackend, routedBackend, visibleClock } from './slots.mjs';
 import { createShell } from './shell.mjs';
 
@@ -16,12 +16,12 @@ const clock=visibleClock();
 const slot=slotBackend(slots.db,slotId,{played:()=>clock.take()});
 // Where the character was last: the page under fight/, or the yard itself.
 slot.location=(globalThis.location?.pathname.match(/\/fight\/([a-z]+)\//)?.[1])??'yard';
-export const storage=await sharedStore(routedBackend(slots.settings,slot));
+export const storage=await sharedStore(routedBackend(slots.settings,slot),{journal:localJournal(journalKey(slotId))});
 useStorage(storage);
 export const shell=createShell({storage});
 // Hidden, closed or sent to the background: write everything first. The
 // summary is brought up to date on arrival, every minute and on leaving.
 const touch=()=>slot.touch().catch(()=>{});
-shell.onSuspend(()=>{storage.flush();touch();});
+shell.onSuspend(()=>{storage.stash();storage.flush();touch();});
 touch();
 setInterval(()=>{if(!shell.suspended)touch();},60000);

@@ -80,11 +80,25 @@ export function defaultBackend(){
   }catch{return memoryBackend();}
 }
 
-export async function createSaveStore(backend=defaultBackend(),{flushMs=2000}={}){
+// A synchronous copy of the changes a backend has not confirmed yet. An
+// asynchronous backend such as IndexedDB cannot finish a write once a page is
+// closing, so the store copies what is pending here when the page hides, and
+// the next store on the same journal replays it. The name has no hollow-march
+// prefix, so the journal is never mistaken for an old save.
+export const journalKey=slotId=>'hm-journal:v1:'+slotId;
+export function localJournal(name,ls=globalThis.localStorage){
+  return {
+    take(){try{const raw=ls?.getItem(name);return raw?new Map(JSON.parse(raw)):null;}catch{return null;}},
+    write(entries){try{ls?.setItem(name,JSON.stringify([...entries]));}catch{}},
+    clear(){try{ls?.removeItem(name);}catch{}},
+  };
+}
+
+export async function createSaveStore(backend=defaultBackend(),{flushMs=2000,journal=null}={}){
   const data=await backend.readAll();
   const dirty=new Map();
   const errorFns=new Set();
-  let timer=null,flushing=null;
+  let timer=null,flushing=null,inflight=null;
 
   function schedule(){
     if(timer||flushMs<=0)return;
@@ -109,6 +123,13 @@ export async function createSaveStore(backend=defaultBackend(),{flushMs=2000}={}
     },
     writeJSON(k,value){store.setItem(k,JSON.stringify(value));},
     get dirty(){return dirty.size>0;},
+    // Copies every change the backend has not confirmed into the journal,
+    // synchronously. Called when the page hides or closes.
+    stash(){
+      const pending=new Map(inflight??[]);
+      for(const [k,v] of dirty)pending.set(k,v);
+      if(pending.size)journal?.write(pending);
+    },
     onError(fn){errorFns.add(fn);return()=>errorFns.delete(fn);},
     // Writes every pending change now. A failed batch stays pending, unless a
     // newer change to the same key has arrived since, and is reported.
@@ -116,10 +137,11 @@ export async function createSaveStore(backend=defaultBackend(),{flushMs=2000}={}
       if(timer){clearTimeout(timer);timer=null;}
       if(flushing)await flushing;
       if(!dirty.size)return {ok:true};
-      const batch=new Map(dirty);dirty.clear();
+      const batch=new Map(dirty);dirty.clear();inflight=batch;
       flushing=(async()=>{
-        try{await backend.writeMany(batch);return {ok:true};}
+        try{await backend.writeMany(batch);inflight=null;if(!dirty.size)journal?.clear();return {ok:true};}
         catch(error){
+          inflight=null;
           for(const [k,v] of batch)if(!dirty.has(k))dirty.set(k,v);
           for(const fn of errorFns)fn(error);
           schedule();
@@ -130,16 +152,19 @@ export async function createSaveStore(backend=defaultBackend(),{flushMs=2000}={}
       return result;
     },
   };
+  // A page that closed with changes pending left them in the journal.
+  const recovered=journal?.take();
+  if(recovered)for(const [k,v] of recovered)change(k,v);
   return store;
 }
 
 // The store most pages share: created once per page and flushed when the
 // page is hidden or closed, so nothing is lost between flushes.
 let shared=null;
-export function sharedStore(backend){
+export function sharedStore(backend,{journal=null}={}){
   if(!shared){
-    shared=createSaveStore(backend).then(store=>{
-      const flush=()=>{store.flush();};
+    shared=createSaveStore(backend,{journal}).then(store=>{
+      const flush=()=>{store.stash();store.flush();};
       globalThis.document?.addEventListener('visibilitychange',()=>{if(document.hidden)flush();});
       globalThis.addEventListener?.('pagehide',flush);
       return store;

@@ -59,8 +59,14 @@ page.on('request',async r=>{
   }catch(e){errors.push('request '+u+': '+e.message);r.respond({status:404});}
 });
 // A tree without built rig copies has no manifest: the page falls back, so that 404 is expected.
-let missingManifest=0;
-page.on('response',r=>{if(r.status()===404&&r.url().endsWith('/fight/rigs/manifest.json'))missingManifest++;else if(r.status()>=400)console.error('HTTP',r.status(),r.url());});
+let missingManifest=0,missingPortraits=0;
+// A fighter without a painting is expected: the panel hides its portrait frame.
+page.on('response',r=>{
+  if(r.status()===404&&r.url().endsWith('/fight/rigs/manifest.json'))missingManifest++;
+  else if(r.status()===404&&/\/portraits\/[^/]+\.webp$/.test(new URL(r.url()).pathname))missingPortraits++;
+  else if(r.status()>=400)console.error('HTTP',r.status(),r.url());
+});
+const expected404=errors=>{let left=missingPortraits;return errors.filter(e=>{if(missingManifest&&/404/.test(e))return false;if(left>0&&/404/.test(e)){left--;return false;}return true;});};
 page.on('pageerror',e=>{errors.push('page: '+e.message);console.error('page:',e.message);});
 page.on('console',m=>{if(m.type()==='error')errors.push('console: '+m.text());if(process.env.VERBOSE)console.error('console:',m.type(),m.text());});
 
@@ -147,7 +153,7 @@ if(mode==='test'){
   assert(after<before.z-2,'the thumb stick walked '+(before.z-after).toFixed(2)+' units');
   await page.evaluate(()=>courtyard.goto('duel'));await draw(12);
   assert.equal(await page.evaluate(()=>document.querySelector('[data-touch=interact]').hidden),false);
-  assert.deepEqual(errors.filter(e=>!(missingManifest&&/404/.test(e))),[]);
+  assert.deepEqual(expected404(errors),[]);
   console.log(`Courtyard: seven stations named, stash, gear and growth panels opened and closed, rest saved, gate and stair lead out, the ring chose from ${ring.rows} opponents and led to the duel, and a thumb walked ${(before.z-after).toFixed(2)} units on a phone.`);
 }else{
   await mkdir(out,{recursive:true});

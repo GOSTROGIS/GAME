@@ -54,7 +54,7 @@ try{
   }
   await ready();
   assert.equal(await room.textContent(),'A Harbour in Miniature');
-  const record=await page.evaluate(()=>JSON.parse(localStorage.getItem('hollow-march:yard-growth:v1')).mastery);
+  const record=await page.evaluate(()=>JSON.parse(yard.saves.getItem('hollow-march:yard-growth:v1')).mastery);
   assert.deepEqual(record.foes,['ferry_pike',...coast]);
   assert.deepEqual(record.regions,['Dunmire','Veil Coast','Gloamharbor','Veil Coast Frontier']);
   assert.deepEqual(record.floors,['third-knot/4']);
@@ -77,7 +77,7 @@ try{
   }
   await ready();
   assert.equal(await room.textContent(),'Supper for Seven');
-  const after=await page.evaluate(()=>JSON.parse(localStorage.getItem('hollow-march:yard-growth:v1')).mastery);
+  const after=await page.evaluate(()=>JSON.parse(yard.saves.getItem('hollow-march:yard-growth:v1')).mastery);
   assert.deepEqual(after.foes,[...record.foes,...relay]);
   assert.deepEqual(after.floors,['third-knot/4','missing-rest/4']);
   assert.deepEqual(errors,[]);

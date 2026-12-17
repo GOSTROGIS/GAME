@@ -1,4 +1,4 @@
-import { storage as gameSaves, shell } from './platform/boot.mjs';
+import { storage as gameSaves, shell, slotId } from './platform/boot.mjs';
 import { gameStorage } from './platform/storage.mjs';
 import { createPlayPad, trackDevice } from './platform/input.mjs';
 import { procession, dressShadows } from './procession.mjs';
@@ -64,6 +64,8 @@ progression.select(player.value);
 // can be owned or saved, so the wardrobe stays free.
 let dungeonSave=null;
 dungeonSave=createStore(gameSaves);
+// Tests and tools read the open save through this, as the dungeon page's window.dungeon.saves.
+window.yard={saves:gameSaves,slotId};
 const ownedGear=()=>{try{return dungeonSave?ownedSet(dungeonSave.load()):null;}catch{return null;}};
 const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth,getCustom:()=>progression.custom,getTier:()=>Number(tier.value),getOwned:ownedGear});
 const journeys=createExpeditions();

@@ -6,7 +6,7 @@
 // A slot database stores one record per slot:
 //   {id, meta:{id,name,body,createdAt,updatedAt,playtimeMs,location,bytes}, entries:{key:value}}
 // IndexedDB on the web, files on desktop, a Map in tests.
-import { keys, localBackend, memoryBackend } from './storage.mjs';
+import { keys, localBackend, memoryBackend, localJournal, journalKey } from './storage.mjs';
 
 const MB = 1024 * 1024;
 // The most one slot may hold, as UTF-8 bytes of its entries. A write that
@@ -179,6 +179,7 @@ export function openSlots({ db = defaultSlotsDb(), settings = defaultSettings(),
     },
     async remove(id) {
       await db.remove(id);
+      localJournal(journalKey(id)).clear();
       if ((await readSettings()).get(lastSlotKey) === id) await settings.writeMany(new Map([[lastSlotKey, null]]));
     },
     async last() {
