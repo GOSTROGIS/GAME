@@ -2,6 +2,7 @@
 // wears. Wearing one adds its ranks past the 9,999 cap.
 import { artifact, artifactsOf, equip, unequip, slots, wornRanks } from '../artifacts.mjs';
 import { numberOf } from '../catalogue/artifact.mjs';
+import { createArtifactViewer } from '../catalogue/render.mjs';
 
 const rarityName={common:'Common',uncommon:'Uncommon',rare:'Rare',epic:'Epic',mythic:'Mythic'};
 const attributeName={vigor:'Vigor',endurance:'Endurance',strength:'Strength',dexterity:'Dexterity',resolve:'Resolve',focus:'Focus'};
@@ -10,7 +11,7 @@ const order=['mythic','epic','rare','uncommon','common'];
 
 export function createReliquary({dialog,save,store,wearer,toast,onChange=()=>{}}){
   const $=sel=>dialog.querySelector(sel);
-  let chosen=null;
+  let chosen=null,viewer=null;
   const mine=()=>artifactsOf(save,wearer);
   const load=id=>artifact(numberOf(id));
 
@@ -23,6 +24,7 @@ export function createReliquary({dialog,save,store,wearer,toast,onChange=()=>{}}
     const box=$('.reliquary-list');box.replaceChildren();
     const items=mine().owned.map(load).sort((a,b)=>order.indexOf(a.rarity)-order.indexOf(b.rarity)||a.name.localeCompare(b.name));
     $('.reliquary-empty').hidden=items.length>0;
+    box.hidden=!items.length;
     for(const a of items){
       const row=document.createElement('div');
       row.setAttribute('role','option');row.tabIndex=0;row.dataset.id=a.id;
@@ -42,6 +44,8 @@ export function createReliquary({dialog,save,store,wearer,toast,onChange=()=>{}}
     d.hidden=!chosen;
     if(!chosen)return;
     const a=load(chosen);
+    viewer??=createArtifactViewer($('.artifact-view'));
+    viewer.show(a);
     $('.reliquary-rarity').textContent=rarityName[a.rarity];
     $('.reliquary-name').textContent=a.name;
     $('.reliquary-text').textContent=a.description;
@@ -62,6 +66,7 @@ export function createReliquary({dialog,save,store,wearer,toast,onChange=()=>{}}
     store.write(save);draw();onChange();
   };
   $('.reliquary-done').onclick=()=>dialog.close();
+  dialog.addEventListener('close',()=>viewer?.stop());
   return {
     open(){
       if(chosen&&!mine().owned.includes(chosen))chosen=null;

@@ -129,3 +129,41 @@ body.dueling #menu{display:none}
   #reliquary{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:var(--safe-y) var(--safe-x)}
   #reliquary .reliquary-body{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
 }
+#reliquary .artifact-view,#shop .artifact-view{display:block;width:100%;height:min(calc(var(--hud-col-side) * var(--ui-scale)),32vh);background:var(--portrait-stage);border:thin solid var(--border-interior)}
+/* The pedlar's stall: the same layout as the reliquary. */
+#shop{display:none;flex-direction:column;width:min(var(--modal-max-w),92vw);height:88vh;padding:var(--read-pad);color:var(--text-body);background:var(--modal-bg);border:thin solid var(--border-hairline);box-shadow:var(--shadow-modal)}
+#shop[open]{display:flex;overflow:auto}
+#shop::backdrop{background:var(--ghost-bg)}
+#shop [hidden]{display:none!important}
+#shop .kicker{margin:0;font:var(--read-label);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label)}
+#shop h2{margin:var(--read-gap) 0;font:var(--read-heading);color:var(--text-display)}
+#shop h3{margin:var(--read-gap) 0;font:var(--read-title);color:var(--text-display)}
+#shop p{font:var(--read-body)}
+#shop .shop-day{margin:0 0 var(--read-gap);font:var(--read-meta);color:var(--text-muted)}
+#shop .reliquary-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:var(--read-pad);flex:1;min-height:0}
+#shop .shop-list{overflow:auto;border:thin solid var(--border-interior)}
+#shop [role=option]{display:flex;justify-content:space-between;gap:var(--read-gap);padding:var(--read-gap) var(--read-pad);cursor:pointer;font:var(--read-body);border-bottom:thin solid var(--border-interior)}
+#shop [role=option] span:last-child{font:var(--read-meta);color:var(--text-muted)}
+#shop [role=option]:hover{background:var(--option-bg-hover)}
+#shop [role=option][aria-selected=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected)}
+#shop .rarity-mythic span:first-child,#shop .rarity-epic span:first-child{color:var(--gold-bright)}
+#shop .rarity-rare span:first-child{color:var(--focus-to)}
+#shop .shop-perks{color:var(--text-label)}
+#shop button{min-height:var(--read-control-h);padding:var(--space-2) var(--read-gap);cursor:pointer;font:var(--read-button);color:var(--text-body);background:var(--surface-inset);border:thin solid var(--border-hairline)}
+#shop button.primary,#shop .shop-done{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge);box-shadow:var(--shadow-button)}
+#shop button:disabled{opacity:.5;cursor:not-allowed}
+#shop .shop-done{align-self:flex-start;margin-top:var(--read-gap)}
+#shop button:focus-visible,#shop [role=option]:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
+@media (max-width:640px){
+  #shop{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:var(--safe-y) var(--safe-x)}
+  #shop .reliquary-body{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+}
+#shop .shop-price{font:var(--read-title);color:var(--text-display)}
+#shop .shop-note{font:var(--read-meta);color:var(--text-muted)}
+/* On a phone both panels scroll as one column: the list first, then the
+   chosen artifact, then the way back. */
+@media (max-width:640px){
+  #reliquary .reliquary-body,#shop .reliquary-body{display:block;flex:none}
+  #reliquary .reliquary-list,#shop .shop-list{max-height:38vh;margin-bottom:var(--read-gap)}
+  #shop{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:var(--safe-y) var(--safe-x)}
+}

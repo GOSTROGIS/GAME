@@ -23,7 +23,8 @@ import { courtyard, stationAt } from '../sim/courtyard.mjs';
 import { createStore, move as moveSlot, stashOf, beltOf, grantKit } from '../save.mjs';
 import { arch, brazier } from '../dungeon/props.mjs';
 import { openProvisions } from '../dungeon/provisions.mjs';
-import { chest, duelRing, armourStand, lectern, stairDown, musterBoard, reliquary as reliquaryCabinet } from './props.mjs';
+import { chest, duelRing, armourStand, lectern, stairDown, musterBoard, reliquary as reliquaryCabinet, stall } from './props.mjs';
+import { createShop } from './shop.mjs';
 import { createReliquary } from './reliquary.mjs';
 import { wornRanks } from '../artifacts.mjs';
 import { createWardrobe } from '../gear-ui.mjs';
@@ -85,6 +86,7 @@ place(lectern(),'growth',-Math.PI/2);
 place(duelRing(),'duel');
 place(musterBoard(),'muster',-Math.PI/2);
 place(reliquaryCabinet(),'relics',Math.PI/2);
+place(stall(),'shop',0);
 dressing.add(arch(gatePoint,null,true));
 
 // The walker. The same speed and clamp as a dungeon room.
@@ -148,6 +150,8 @@ const board=createMuster({dialog:$('muster'),save,store,storage,wearer,toast,onC
 $('muster').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
 const relics=createReliquary({dialog:$('reliquary'),save,store,wearer,toast,onChange:restat});
 $('reliquary').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
+const shop=createShop({dialog:$('shop'),save,wearer});
+$('shop').addEventListener('close',()=>{if(!document.querySelector('dialog[open]'))paused=false;});
 
 function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
@@ -176,6 +180,7 @@ const actions={
   growth(){restat();paused=true;document.getElementById('growth').click();},
   muster(){paused=true;board.open();},
   relics(){paused=true;relics.open();},
+  shop(){paused=true;shop.open();},
 };
 // The duel ring's opponent panel: the same roster list as the title screen.
 let ringMark=null,foe=null;

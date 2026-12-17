@@ -68,6 +68,7 @@
     <div class="reliquary-body">
       <div class="reliquary-list" role="listbox" aria-label="Your artifacts"></div>
       <section class="reliquary-detail" hidden>
+        <canvas class="artifact-view" aria-hidden="true"></canvas>
         <p class="kicker reliquary-rarity"></p>
         <h3 class="reliquary-name"></h3>
         <p class="reliquary-text"></p>
@@ -76,6 +77,25 @@
       </section>
     </div>
     <button class="reliquary-done" type="button">Back to the yard</button>
+  </dialog>
+  <dialog id="shop" aria-labelledby="shop-title">
+    <p class="kicker">The pedlar's stall</p>
+    <h2 id="shop-title">Artifacts for sale</h2>
+    <p class="shop-day"></p>
+    <div class="reliquary-body">
+      <div class="shop-list" role="listbox" aria-label="Today's artifacts"></div>
+      <section class="shop-detail">
+        <canvas class="artifact-view" aria-hidden="true"></canvas>
+        <p class="kicker shop-rarity"></p>
+        <h3 class="shop-name"></h3>
+        <p class="shop-text"></p>
+        <p class="shop-perks"></p>
+        <p class="shop-price"></p>
+        <button class="shop-buy primary" type="button" disabled>Buy</button>
+        <p class="shop-note"></p>
+      </section>
+    </div>
+    <button class="shop-done" type="button">Back to the yard</button>
   </dialog>
   <!-- The yard's Gear and Stats · Growth panels hang their openers here. The stations open them. -->
   <div id="wardrobe" hidden></div><button id="growth" type="button" hidden>Stats · Growth</button>

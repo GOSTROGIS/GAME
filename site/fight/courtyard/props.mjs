@@ -111,6 +111,26 @@ export function reliquary(){
   return shadowed(g);
 }
 
+// The pedlar's stall: a canvas awning on four posts over a cloth-covered
+// counter, with the day's wares glinting on it.
+export function stall(){
+  const g=new T.Group();
+  const cloth=new T.MeshStandardMaterial({color:0x5a2a24,roughness:.92,metalness:0});
+  for(const [x,z] of [[-.8,-.35],[.8,-.35],[-.8,.35],[.8,.35]]){
+    const post=new T.Mesh(new T.CylinderGeometry(.05,.06,2.1,10),darkWood);post.position.set(x,1.05,z);g.add(post);
+  }
+  const counter=new T.Mesh(new RoundedBoxGeometry(1.7,.85,.7,3,.04),wood);counter.position.y=.43;g.add(counter);
+  const drape=new T.Mesh(new RoundedBoxGeometry(1.72,.5,.72,2,.02),cloth);drape.position.y=.62;g.add(drape);
+  const awning=new T.Mesh(new T.CylinderGeometry(.45,.45,1.9,24,1,true,0,Math.PI),cloth);awning.rotation.z=Math.PI/2;awning.position.y=2.05;awning.material.side=T.DoubleSide;g.add(awning);
+  for(let i=0;i<5;i++){
+    const ware=new T.Mesh(new T.IcosahedronGeometry(.05+.015*(i%2),1),glow([0xe4c77e,0x7ab4ff,0xff7a2a,0x9bd08a,0xff4b5c][i],1.4));
+    ware.position.set(-.6+i*.3,.92,0);g.add(ware);
+  }
+  const light=new T.PointLight(0xffc98a,1.6,4,1.8);light.position.set(0,1.6,.5);g.add(light);
+  g.userData.flicker=t=>{light.intensity=1.45+.25*Math.sin(t*6.1)*Math.sin(t*2.7);};
+  return shadowed(g);
+}
+
 export function musterBoard(){
   const g=new T.Group();
   for(const x of [-.95,.95]){

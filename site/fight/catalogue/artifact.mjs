@@ -165,3 +165,13 @@ export function dropFor(runKey) {
   const rng = createRng('drop:' + runKey);
   return artifact(rng.int(catalogueSize));
 }
+
+// The shop's stock for one day: the same artifacts for every player, chosen
+// by the date alone, so a buyer always sees exactly what they would get.
+export function dailyStock(day, count = 12) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) throw RangeError('A day is written YYYY-MM-DD');
+  const rng = createRng('stock:' + day);
+  const picked = new Set();
+  while (picked.size < count) picked.add(rng.int(catalogueSize));
+  return [...picked].map(artifact);
+}
