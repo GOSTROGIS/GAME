@@ -18,6 +18,7 @@ export const keys=Object.freeze({
   whistle:'hollow-march:yard-whistle:v1',
   textSize:'hollow-march:text-size:v1',
   dungeon:'hollow-march:dungeon:v1',
+  lastSlot:'hollow-march:last-slot:v1',
 });
 const ours=k=>k.startsWith('hollow-march:');
 function roleSlot(id,role){
@@ -135,9 +136,9 @@ export async function createSaveStore(backend=defaultBackend(),{flushMs=2000}={}
 // The store most pages share: created once per page and flushed when the
 // page is hidden or closed, so nothing is lost between flushes.
 let shared=null;
-export function sharedStore(){
+export function sharedStore(backend){
   if(!shared){
-    shared=createSaveStore().then(store=>{
+    shared=createSaveStore(backend).then(store=>{
       const flush=()=>{store.flush();};
       globalThis.document?.addEventListener('visibilitychange',()=>{if(document.hidden)flush();});
       globalThis.addEventListener?.('pagehide',flush);

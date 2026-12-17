@@ -1,10 +1,22 @@
-// The first import of every game page. It loads the save store and installs
-// it before any other module reads a save, and starts the shell. Importers
-// wait for it: this module awaits at its top level.
+// The first import of every game page. It opens the save slot being played,
+// installs its store before any other module reads a save, and starts the
+// shell. Importers wait for it: this module awaits at its top level.
+//
+// The slot is the one named by ?slot= in the address, else the last played,
+// else progress saved before slots existed, else a new Bell Warden.
 import { sharedStore, useStorage } from './storage.mjs';
+import { openSlots, slotBackend, routedBackend, visibleClock } from './slots.mjs';
 import { createShell } from './shell.mjs';
 
-export const storage=await sharedStore();
+export const slots=openSlots();
+const asked=new URLSearchParams(globalThis.location?.search??'').get('slot');
+export const slotId=asked&&await slots.db.read(asked)?asked:await slots.current(slots.settings);
+if(asked===slotId)await slots.choose(slotId);
+const clock=visibleClock();
+const slot=slotBackend(slots.db,slotId,{played:()=>clock.take()});
+// Where the character was last: the page under fight/, or the yard itself.
+slot.location=(globalThis.location?.pathname.match(/\/fight\/([a-z]+)\//)?.[1])??'yard';
+export const storage=await sharedStore(routedBackend(slots.settings,slot));
 useStorage(storage);
 export const shell=createShell({storage});
 // Hidden, closed or sent to the background: write everything first.
