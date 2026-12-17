@@ -212,7 +212,7 @@
   "register/hearthworm": {
     "sha256": "0a50f92c08f46411a0e57d1416522bb469e7404055455454b964e8220f0a4a3b",
     "portrait": "site/factions/ninth_hour/hearthworm.png",
-    "portraitSha256": "30cb053b818199b69e194181eee249721a70bcebc8d20df9a3869ef2c2753a25",
+    "portraitSha256": "ff1d98fd6086de2a8598a112c9bfb97ee7e72f166c9fe2bb28cdf3a71830e43e",
     "silhouette": "Soot-dark folds rise behind the slatted grate. Brass mandibles, a hot seam under the flank and six squat coal feet stay distinct against the tiled belly.",
     "rear": "The side view gives each plate a raised edge. The hot seams narrow towards an upturned dark tip, with open ground below the tail in the rear view.",
     "views": {
@@ -240,7 +240,7 @@
   "register/vathriel": {
     "sha256": "6d778f7f762a66e425260c71614b35120b3fa60298e35755f4c5a62dcd2b4f9f",
     "portrait": "site/factions/ninth_hour/vathriel.png",
-    "portraitSha256": "727a5648349a59351f6e30555a9ecfab9ca76a40561bac2ed0e73a46e07f3a53",
+    "portraitSha256": "0269bb2c563c83c1fc8a0fa4dff6864fa94dce1a55ca00f8b2acf92cc00399a2",
     "silhouette": "The smaller horned face sits inside the long open jaw. The outer brow, ring and teeth frame it above the stolen register. The six hooves spread below separate points of the cope.",
     "rear": "An embroidered panel descends between the shoulders to a tassel. The side view separates the book, tattered sleeves, upper jaw and long split fabric from the raised wrist.",
     "views": {
@@ -296,7 +296,7 @@
   "register/sump_ox": {
     "sha256": "2bfbd8e3500f1aaa95e7c43d1d4ac83ed6a3ee70a93622521f1019a31e979aa8",
     "portrait": "site/factions/ninth_hour/sump_ox.png",
-    "portraitSha256": "6dbdebcf9a2ab1e866b65e62662f9e96416c51240898e22f6a52d8dbd247be83",
+    "portraitSha256": "f6318fdc6f4fb7fc6f2d18c605dde2be10af7d9396876e5ad7c41908ad571be2",
     "silhouette": "The shoulders rise above the clouded eyes and glass horns. Dark liquid falls from the chest drain. A curled white sleeve sits inside the opposite chamber.",
     "rear": "From the rear, the water line follows the inner wall of the horn. The side shows the steep withers and low brisket, and both horn ends stay within the arena view.",
     "views": {
@@ -310,7 +310,7 @@
   "register/mother_ossua": {
     "sha256": "2eefb34efdb6162565dd4f695e002ad5c72f1735c992570fabe91d865167188d",
     "portrait": "site/factions/ninth_hour/mother_ossua.png",
-    "portraitSha256": "3f49c2c33f97cc420cac725f6003d1788fb74416e2cae9666811bc2754e652c6",
+    "portraitSha256": "ea9080dcb7ea6e06fa53f7e1ba167700271437e947035b62c21f630a6a93334c",
     "silhouette": "A wet braid hangs behind each carved niche. Separate fingers hook onto the rim as the other hand raises a white cloth. The lace follows the horns over the eyes.",
     "rear": "The continuous veil folds over the shoulder panels with a light hem. In profile the two sleeves curve past the projecting font and the long wet locks hang above the ground.",
     "views": {
@@ -436,7 +436,7 @@
   "register/hush_ape": {
     "sha256": "f022af4f1a510da30b9ff821d01591c18c602e2e98d10145535031b40a42c9ee",
     "portrait": "site/factions/ninth_hour/hush_ape.png",
-    "portraitSha256": "0a12344172c8a495066ba557256171c9a9b675d63c12c057006a203619b1c3bd",
+    "portraitSha256": "766c7c277654c5d8888387615551b7b410c5378bade49088275eb21351b8b3b3",
     "silhouette": "The two ears show against the flattened palms. Cream tufts frame the dark face and a latchkey dangles from the raised wrist.",
     "rear": "The layered mane breaks over the broad shoulder blades and narrows into the dark coat. The long arms clear the haunches and both heels carry weight in profile.",
     "views": {
@@ -450,7 +450,7 @@
   "register/the_long_father": {
     "sha256": "6df61b44fe7edf20a2306f62ed82c1dcec6ca555ba17639c51f3362ad713ad3a",
     "portrait": "site/factions/ninth_hour/the_long_father.png",
-    "portraitSha256": "0bcbf4b323a87b4c9cfe8b9bd2a8c93115a9654f85321df2054a61c808a369b0",
+    "portraitSha256": "c93e6be3aff78f67bc9ea2e992263ae0a5bb7910444d54f2148984c19072e353",
     "silhouette": "A face grins between the two halves of the muzzle. Twin horns curl above a scalloped stole. Thin cords hold the ring between two thorny supports.",
     "rear": "The dark chasuble gathers into folds below a broad embroidered collar. In profile the forward tilt of the supports carries the weight past the toes and the ring hangs clear.",
     "views": {
@@ -618,7 +618,7 @@
   "register/dripping_marten": {
     "sha256": "41def08cbd4431d56159d4fc9b395cb15866ef8cdeb0845032c067ab443f1c50",
     "portrait": "site/factions/ninth_hour/dripping_marten.png",
-    "portraitSha256": "dca46d0845cdf80d3027bb84b8058750cee8213e11f902592de803fbb34399b4",
+    "portraitSha256": "a0d342a2d307aab58e88f1420dd1e5e341f11b85da6946ac6a84abea24e4a094",
     "silhouette": "Honey coloured wax runs across the fur in irregular drops and spatters. One paw lifts beside the cream bib, well ahead of the hind feet.",
     "rear": "An arched brush ends in a blue flame with a white heart. Its silhouette clears the whiskers from the side. The haunches carry smaller islands of wax.",
     "views": {
@@ -632,7 +632,7 @@
   "register/bel_surn": {
     "sha256": "52e077844044dbea2c8532efe2db3c0b25355b3f088571657a7bfb7f8ce88487",
     "portrait": "site/factions/ninth_hour/bel_surn.png",
-    "portraitSha256": "7b33470de04fd93c9f3899d6b30886f1cc235cd5ef54c527bf36532ca8330a1b",
+    "portraitSha256": "ea808fbda0a1a8a3ad30f396f9c359e692cce911fdf4822c222b1200881a35fe",
     "silhouette": "A single eye peers through a fall of beeswax. One hand raises a little blue flame, the other cups a copper bowl full of white stubs. Braids hang between the bells.",
     "rear": "A long red scalp supports the row of candles clear of the iron collar. The taper remains visible over the shoulder above a wide mantle of charred silk.",
     "views": {
@@ -674,7 +674,7 @@
   "register/ferry_pike": {
     "sha256": "540db68c5282e5c4a7f9fd36ad398ce0602dfe2179d3d162ff7262c60eeb738f",
     "portrait": "site/factions/ninth_hour/ferry_pike.png",
-    "portraitSha256": "a6361e22f33688022d4cf75d797eb55ac533f2fed6061bf8f2df5f7177b13ce8",
+    "portraitSha256": "99a68520cd49e413af266d11fcf1fbbeca202c6cdf2f8f25356bb2a30196ce8b",
     "silhouette": "A row of brass coins runs back from a long jaw with two banks of teeth. Individual wooden blades spread above the rippling wake.",
     "rear": "The keel sits deep between the oar locks. Scales taper along the back to a forked tail. Air between the blades shows both pairs of fins.",
     "views": {
@@ -688,7 +688,7 @@
   "register/nabroth": {
     "sha256": "24ef855bab38f1613a8d0dee032445d103531446a5324ea14fc42ab8cbe6f65e",
     "portrait": "site/factions/ninth_hour/nabroth.png",
-    "portraitSha256": "00814397fb4200ebe9a6d6e3e22ef5090179d27b8328a590314058861c11d3c2",
+    "portraitSha256": "b4f2afb2fb0a3de98a67ffb66f90c42f38d19aea21214999dcb7a04dcc923005",
     "silhouette": "A coin-studded jaw frames the uneven wood teeth. A blue-green prow points toward the rope belt beneath the grin.",
     "rear": "The outstretched acorn hand clears the prow in profile. Crossed straps run beneath wet hair and the shredded hems fall in separate layers.",
     "views": {
@@ -786,7 +786,7 @@
   "register/rasp_snail": {
     "sha256": "5a0ac6220448e8d2fc66a83fbe93e385a096d54e828cc14c39e138c06d7292fe",
     "portrait": "site/factions/ninth_hour/rasp_snail.png",
-    "portraitSha256": "7c8937b7c1c718eb000616d83d182abfeb39696de21b7140269d81f9ca099407",
+    "portraitSha256": "7733dc1fa0cd12b03051bab70049bd51bc71115ccaca7fb2a16175aa01dfefe6",
     "silhouette": "Two eyes rise against the paper on the spool. A silver tongue extends past the ring of teeth and curves back toward the red wax.",
     "rear": "Gold studs frame a carved rosette on each end of the spindle. The red edge of the paper falls clear of the folded foot and reaches the ground.",
     "views": {
@@ -800,7 +800,7 @@
   "register/sahr_the_red": {
     "sha256": "39c01a115c7dc250a7692d1c378349dc099333ca83cab2716b26053171ba6dc7",
     "portrait": "site/factions/ninth_hour/sahr_the_red.png",
-    "portraitSha256": "98dd7af439ddfb3806c97db6d9cde69ca33b8445e53a855b3de1ec1bf3761db5",
+    "portraitSha256": "66572eff5324149f65447ea6094e6b412f1e73f6117eb08f98e01975b1bfa975",
     "silhouette": "Twin strips of parchment run from the lower lids to the floor. The top pair of arms offers a feather and a sealed writ while the lower palms open below them.",
     "rear": "The beak bears an iron ring clear of the robe in profile. The two sets of sleeves fall separately and the brocade runs down to a ragged train.",
     "views": {
@@ -870,7 +870,7 @@
   "register/choir_cicada": {
     "sha256": "e7cd32be9c31692e16d1aed0955b42eea9ec0edb9970845edf61cd51bf571146",
     "portrait": "site/factions/ninth_hour/choir_cicada.png",
-    "portraitSha256": "d3d28d498aea942cab8f4dffec3d97e30a3f119d37b81602a5a1bae06cfc73a4",
+    "portraitSha256": "a508361e58110aff76a5220c87cf17b1e983744499fb1dad3380488998df74b0",
     "silhouette": "Two red sacs flank the white mouth below the hem of a dark cloth hood. The eye highlights stand clear of the folds.",
     "rear": "Hinges carry two curved shutters with a separate layer of gold tracery. A gap between them reveals the segmented body.",
     "views": {
@@ -884,7 +884,7 @@
   "register/sister_orra": {
     "sha256": "e054705c032944f0303826a93088e81e7984178f79a1376bdbbc09dcef9fbd8c",
     "portrait": "site/factions/ninth_hour/sister_orra.png",
-    "portraitSha256": "ec86b54eadada09cdb7f7db10c26e1db351ec114d119f782a81fbf56651aa242",
+    "portraitSha256": "ea2a157ebaf5373bda53ad3f6ebf13aa8de88b8d6495b9312b6c62a2a230aca1",
     "silhouette": "The seam of teeth opens on the chest between two folded sleeves. Brass tips stand out on the fingers.",
     "rear": "Red bellows spread across the nimbus. The chains and lower ring clear the long train.",
     "views": {
@@ -982,7 +982,7 @@
   "register/knell_crab": {
     "sha256": "a3f8ef83ee5d9b7297af6a8f2fce9218600bb44326163deb2a12716ac3369ecd",
     "portrait": "site/factions/ninth_hour/knell_crab.png",
-    "portraitSha256": "2533a5980ed6ee31d75f7ddb9c47d44fd5537e749ea5881cff4ad3aaeb0b6f6e",
+    "portraitSha256": "7d68b2791d229464264d53d06a963c3b2178f54e3d36a908e9e18e196782addd",
     "silhouette": "The bell opens onto a swinging clapper. The soft pincer carries a gold cuff below the stalked eyes.",
     "rear": "Spines break the ridge of the shell over eight grounded legs. The open arches lead down to ember seams.",
     "views": {
@@ -996,7 +996,7 @@
   "register/gorath_of_the_glove": {
     "sha256": "8b7952809a5c357b1fc338552c62978dd7c31273201c00396b2337d6be425495",
     "portrait": "site/factions/ninth_hour/gorath_of_the_glove.png",
-    "portraitSha256": "d6e14f2cdfd0b3886bef492c80ce44f2971d964c0f38d379a346886f49fa4857",
+    "portraitSha256": "791bb81d8feccbb87604ae4df58ea7c16753d0f7b6b5551e8815607c6ab5190c",
     "silhouette": "A tiny face inside the glove looks through the iron halo below his knees. The crooked tower exposes a second bell.",
     "rear": "Split embroidered panels carry the broken edge of the mantle down to the floor. The rope coil rests below the belfry.",
     "views": {
@@ -1066,7 +1066,7 @@
   "register/tithe_sow": {
     "sha256": "795e144c1137fc53535e6447dfd72beaa373285bae65784ada7a0e7ba5294b75",
     "portrait": "site/factions/ninth_hour/tithe_sow.png",
-    "portraitSha256": "4e2ef06f3ee41a78feac982736af436b44c4741c740ca90a264d3d51d607d919",
+    "portraitSha256": "663859d2cc8c1f84c97b5345a5f0525ddf6a59745765f3f5a74ddbf31e87b91f",
     "silhouette": "Gold ear hoops above a coin tray tucked under the snout",
     "rear": "Hooked tail, scored hide and open mouths along both flanks",
     "views": {
@@ -1080,7 +1080,7 @@
   "register/grandmother_grell": {
     "sha256": "56fe2773eb7c8e6de90c2063da5abad2ab56cf3db10cd96144e6808c0a4de5b4",
     "portrait": "site/factions/ninth_hour/grandmother_grell.png",
-    "portraitSha256": "730ee949603114d19c3bc2faeca65707c2df638b86f5a3a5b36eb767a31819c6",
+    "portraitSha256": "49078a92ef50590fad01258e422a8c324ff0b6471e91fc7eda2fdb0aeac5ab7d",
     "silhouette": "Crown of spoons and a broad grin above a bowl held in both palms",
     "rear": "The iron ring sits level over the folds of the apron and the raised elbows",
     "views": {
@@ -1206,7 +1206,7 @@
   "register/seam_eel": {
     "sha256": "86b2dff50a72d714e8b9afe5644de36d1a165d5fff0a80cd3c7898e1150fd60c",
     "portrait": "site/factions/ninth_hour/seam_eel.png",
-    "portraitSha256": "de4715680de64c54eb4995706f9c5d4ae07c1464503590464a632b18886a1c7b",
+    "portraitSha256": "d21bcbd99a856554f542ef82ade73723bdf6af18072fc1529fc6844ff71f304f",
     "silhouette": "A red thread runs through the needle above a file of blinking eyes",
     "rear": "Fine herringbone stitches cross the dark ribbon between the fins",
     "views": {
@@ -1220,7 +1220,7 @@
   "register/heth_ninefingers": {
     "sha256": "ac482d42393cec8a88507113739b44d18fb8270a3d0ba52b2fca1313c3e66791",
     "portrait": "site/factions/ninth_hour/heth_ninefingers.png",
-    "portraitSha256": "9d518653f2de2503c2000314dd17df8a993782b731a26fa336a0f346c3a07ddb",
+    "portraitSha256": "00542d7d70bdf4c948730b6230f15a89cc6899d0dd2a75987c973be64afd4607",
     "silhouette": "The stooped tailor leans over his wheel with one hand on the crank",
     "rear": "Warp threads stretch from a row of spindles to the high rail of the loom",
     "views": {
@@ -1262,7 +1262,7 @@
   "register/flue_lynx": {
     "sha256": "393b78c37db59d4c5a128f70924acd92a4c35dea4dcc856cf8e9b295c5bf3a92",
     "portrait": "site/factions/ninth_hour/flue_lynx.png",
-    "portraitSha256": "33ec1f13103636f3cd6744d80971d581d727a90d3b8e83696815c965e6f3baaa",
+    "portraitSha256": "4ed3ac30453e642ef07973fd18f58763f6f943c578dd88f4fb204cff71b50791",
     "silhouette": "Square of clean fur between the forelegs under a pair of pale eyes",
     "rear": "Smoke trails from both ear tufts behind the ruff and exposed ember ribs",
     "views": {
@@ -1276,7 +1276,7 @@
   "register/avar_smoke": {
     "sha256": "429cb807659d654485ff093a126287b710370ba029e59fbac4fd3f6cee24ae07",
     "portrait": "site/factions/ninth_hour/avar_smoke.png",
-    "portraitSha256": "97461577b0add63d6476ab98d8ef3c66820f6caa499801ddd9260ad3a0cb58bf",
+    "portraitSha256": "289c4909e5c360848b892622dd7936b9358f8fa577735580f3529a977d467b1c",
     "silhouette": "A brass plumb bob dangles at his elbow below two smoking chimneys.",
     "rear": "The rim hangs at an angle over the striped tails of his coat.",
     "views": {
@@ -1318,7 +1318,7 @@
   "register/gallows_peacock": {
     "sha256": "8c8a2aec5087503f33b95555b48f8c4c0826e60f0cdf021f856a8bae3b84a656",
     "portrait": "site/factions/ninth_hour/gallows_peacock.png",
-    "portraitSha256": "939c4cf1cde5dd980d962b0cdf95e35cc402daa6048208799c3ab43ded740824",
+    "portraitSha256": "d0d855e96c0d414d9928ac404b62d79ca2acdd1ec7dde48c0add2c85d1f44106",
     "silhouette": "One mirror hangs under a rag amid twenty-three panes of glass. Watch for the beak inside them.",
     "rear": "Blue quills support the gold housings in two fans that fold around the neck.",
     "views": {
@@ -1332,7 +1332,7 @@
   "register/dol_veyra": {
     "sha256": "b586d75c139755c8062dd618a4a785c8981e70261ac35348da52f346c7d36b40",
     "portrait": "site/factions/ninth_hour/dol_veyra.png",
-    "portraitSha256": "f6bd0af472fd13875c141a8365c6d262bde47a97fbcfb99a6d59d398bf521c06",
+    "portraitSha256": "ae00714721037982e013b701c0dcfaf1028511145e8cbb308c78e0a346b30fe1",
     "silhouette": "Six open eyes look out over the blindfold. Both hands draw up a single loop of hemp.",
     "rear": "The curls gather between her horns. The parted train trails behind her heels.",
     "views": {
@@ -1374,7 +1374,7 @@
   "register/snow_bellwether": {
     "sha256": "f8dc38731dd79bd312c2363c7b583fb8e1057854deeeedb7175ae37311ba3dc3",
     "portrait": "site/factions/ninth_hour/snow_bellwether.png",
-    "portraitSha256": "b58b413c3726e805b8b5035a7f46e5981f742e21a4d26efcad4d85b8020eafd0",
+    "portraitSha256": "e6f0605dca7a95b2f8c59ab0079d517c66ce5bfb84610784a29d1189baa729ce",
     "silhouette": "A bronze bell hangs in a fringe of clear ice under the blind eyes.",
     "rear": "Faces emerge from both sides of the fleece above the three pairs of legs.",
     "views": {
@@ -1388,7 +1388,7 @@
   "register/orrabas": {
     "sha256": "2913299017a2ad0fa0134853cef646a083b3e5e76a7fd1235656083007a4bf48",
     "portrait": "site/factions/ninth_hour/orrabas.png",
-    "portraitSha256": "260e1e4d49f60384c93dcac327def2666238b3938a81a08bac12e23325292b2a",
+    "portraitSha256": "b9773e8d5941799b62f94edc6527e67259b62dcccec52af1e0aa5af227f74f7a",
     "silhouette": "The lower teeth and a mouthful of grass show through the ring between his horns.",
     "rear": "The fleece falls across his haunches in uneven clumps, leaving his knuckles clear.",
     "views": {
@@ -1430,7 +1430,7 @@
   "register/jamb_lizard": {
     "sha256": "7be2198f134513288c9aa8bd223316bb9bc2a1a1419c8238ba4bbd64a92a4a3e",
     "portrait": "site/factions/ninth_hour/jamb_lizard.png",
-    "portraitSha256": "18e0f3cbd825f098ea7dd6e5cc8a3ec6ebc96188202fd8ca919789e3af13cc3b",
+    "portraitSha256": "31b3ef4b359c50b1a7648707c9969ad270f10d074c35d2a320c0a929ce4ed28c",
     "silhouette": "Four hinged toes fan out beneath the low shoulders. The eyes have dark vertical pupils.",
     "rear": "Riveted nameplates follow the bends of the long tail all the way to the tip.",
     "views": {
@@ -1444,7 +1444,7 @@
   "register/the_lodger_in_brass": {
     "sha256": "3b4040dd2f2eb30b8166db8967fb08fbcbdbdaa48284430d53a3a0c8ba9f4818",
     "portrait": "site/factions/ninth_hour/the_lodger_in_brass.png",
-    "portraitSha256": "a8a6f8efcc211f9393b08dde664f5519fedba9a5298da57528b564c29f795517",
+    "portraitSha256": "517a919bafc4f9176444c3dae4c76b978dfd1a51237286547e4e5986a7b832e8",
     "silhouette": "The one bright eye faces out beside a tarnished brass knob. Fingers hold fast around both posts.",
     "rear": "The torn tails split around the key belt and the hinge plates ride just below the cuffs.",
     "views": {
@@ -1458,7 +1458,7 @@
   "register/pall_mole": {
     "sha256": "9295dc31b41b32d9c3322849e93da0aa1654b0c8d4e44297e7f59f1747860e8f",
     "portrait": "site/factions/ninth_hour/pall_mole.png",
-    "portraitSha256": "47d0393237bf707ca958996a8825514a5756c57e8bf54cfec77f3d9ff393c0c0",
+    "portraitSha256": "4273cfb3bfa9c1362e7bed9bf88d953c066276cb8fb5cb830f609312dfa14284",
     "silhouette": "The pink rays spread over a hole in the unravelling linen, between two rows of curved claws.",
     "rear": "Pale guard hairs break the outline of the rump and gather above the heels.",
     "views": {
@@ -1514,7 +1514,7 @@
   "register/brine_camel": {
     "sha256": "8f9ab313a5aba9bc63f8756349ac990f92114eed9bcf71d2506946e9effd8b41",
     "portrait": "site/factions/ninth_hour/brine_camel.png",
-    "portraitSha256": "6eeab13fd07e6dc42767a414883dd3ace3e1be134b0eecd5a53d6a21778cae97",
+    "portraitSha256": "ba4936053f8a21894db266859a640b716051842f414b3adaea0467f52ca8e5db",
     "silhouette": "A red cord hangs behind the tooth pouch and holds a stoppered bottle over the shaggy breast.",
     "rear": "The salt pillars rise at different heights above dark hanks of hair and a hanging tail.",
     "views": {
@@ -1528,7 +1528,7 @@
   "register/mardek_twice_paid": {
     "sha256": "88fd4e9dffece60a7807dba03ad8d1aba0c83b386de5ebf7fece915a4bf17950",
     "portrait": "site/factions/ninth_hour/mardek_twice_paid.png",
-    "portraitSha256": "665f3467495b63ba3edd311d59ba916ed44f0ff5ff7c64806ddf656e2996b3f7",
+    "portraitSha256": "edba6b3ab5bf417699efbaeb12dbe4d3eb57fec7de2ec4fa0a1380431044cc25",
     "silhouette": "The two brass pans hang beyond his sleeves, leaving the chipped grin visible between them.",
     "rear": "Strips of dark cloth part around long bent shins beneath the narrow arch.",
     "views": {
@@ -1570,7 +1570,7 @@
   "register/noon_shrike": {
     "sha256": "432fe594933330be61f55c75b04b8b98e72d7293b166e891795ef0061d9dd5d8",
     "portrait": "site/factions/ninth_hour/noon_shrike.png",
-    "portraitSha256": "bfe4bfc57c0523a45084ad32e65e65137a7f428c2a720c63d02871a1c97c5a57",
+    "portraitSha256": "3beb04b589b936872dbd25a2cc04bee948ce38c9acea0f07806de75cce66cd98",
     "silhouette": "A dark stripe crosses the eye and ends at the brass beak. The red shadow sits below both feet.",
     "rear": "The cinnamon tail spreads beneath the fanned tips of the flight feathers.",
     "views": {
@@ -1584,7 +1584,7 @@
   "register/the_lord_of_the_minute": {
     "sha256": "99432002ff09d46fd37dabd952ea163c0c74b7ba4b1e27d7ac457db079c76e51",
     "portrait": "site/factions/ninth_hour/the_lord_of_the_minute.png",
-    "portraitSha256": "a4d47e7dda1fb4b651a5acff0b2136c62f55d794e851eb829a6affceb1646757",
+    "portraitSha256": "659a9cb6c2d15a26ae117c82c109783ea27955045474fe3187c2a613826deb2d",
     "silhouette": "Two clock hands pivot above the upturned face and forked tongue, between the sharp curls of his fingers.",
     "rear": "The dial stands proud of the red hood above the empty hem of the gown.",
     "views": {
@@ -1626,7 +1626,7 @@
   "register/rut_hyena": {
     "sha256": "c4aa4c352d313720fcf569559edffe64ee73c18479f5b121f5a6c9d59ea764c7",
     "portrait": "site/factions/ninth_hour/rut_hyena.png",
-    "portraitSha256": "a1cc9f6c1d6444d6c1f3c123c8c9960998a5fc7be7c08c5d73038c24e7588e4e",
+    "portraitSha256": "cf0960c826225eca2d9ad61d95cffde6febd5dd525368f5f82c6907194443ddf",
     "silhouette": "Two iron-rimmed wheel ears stand above a broad muzzle and exposed teeth.",
     "rear": "A pale ridge breaks up the brindled coat along the arched spine.",
     "views": {
@@ -1640,7 +1640,7 @@
   "register/kethran": {
     "sha256": "0efaf4fa34fdf789468cb9645a37481754fdfc2c1f44ea33f66c6759a6c1f05d",
     "portrait": "site/factions/ninth_hour/kethran.png",
-    "portraitSha256": "74735d9a80b983f8d495624bff6d2d0cae15fa4c282b7abb08cbd075d3fd28d9",
+    "portraitSha256": "68384c51ac8944f9ee8b2b538074b04b59c6fe97aa0220aa0399ca12ed748dbc",
     "silhouette": "Four riders sit above the bowed head. Torn sleeves frame the iron wheel.",
     "rear": "The bindings cross a high pack beneath the yoke.",
     "views": {
@@ -1682,7 +1682,7 @@
   "register/briar_ibex": {
     "sha256": "f5d27688869810ea751eb567bc648e253e4ad0c46b4f70c39246d377de111b29",
     "portrait": "site/factions/ninth_hour/briar_ibex.png",
-    "portraitSha256": "b250bfa9eec5c21b8d531701321283ffc8374a09b5d72233f2f9f025f4903f9e",
+    "portraitSha256": "753d3a9322f159182bbd167416c2ae05de665c0902cc4bf175e56216df17b764",
     "silhouette": "Bells hang from the ends of two immense thorn-wound horns.",
     "rear": "Short flecks of guard hair break the dark coat behind the longer beard.",
     "views": {
@@ -1752,7 +1752,7 @@
   "register/esh_of_the_last_amen": {
     "sha256": "cfdaf1bb731373453824ef6525bbf920da7be4a8abce1a4a20b49d6883f754ed",
     "portrait": "site/factions/ninth_hour/esh_of_the_last_amen.png",
-    "portraitSha256": "8347d66fe2e8637200e503f9325d0851fb7ae191e8d8c3bfba5d9046e7fb9f12",
+    "portraitSha256": "1bf64910e937d3a680a76e2b1bc8439b195b0e475863bc1fb2d6d4ce50d56595",
     "silhouette": "Esh raises one finger to the lips beneath the bronze fan. A seal hangs from the scroll.",
     "rear": "Dark struts spread through the fan above layers of torn cloth.",
     "views": {
@@ -7548,7 +7548,7 @@
   "register/sut_the_underclerk": {
     "sha256": "29ce42c6841f7c85e15b0c73b57672c86b2383e212a403c47c0352f01ca8e1cb",
     "portrait": "site/factions/ninth_hour/sut_the_underclerk.png",
-    "portraitSha256": "e356931713081296e9a1a7f6a37e0897950b7f64e2d331148bc32b6285abeb7b",
+    "portraitSha256": "14acd2d5d26e7a93082116b05ec74ef04c3df6a01c1ce5542c1a0fff0bf0f8f5",
     "silhouette": "The Underclerk measures time in drops of ink from his living quill. He holds three sealed hospice rolls opposite the seal of office.",
     "rear": "A ring of nine inverted spikes floats above two ram horns. Tallied stoles, bells and oxblood cloth shift beneath his chapel armour.",
     "views": {
@@ -7562,7 +7562,7 @@
   "register/hobbis_wax": {
     "sha256": "102458db5234b217bcab728a517d4932692cffd1d7129ed2a35142a5f4fd72d4",
     "portrait": "site/factions/ninth_hour/hobbis_wax.png",
-    "portraitSha256": "44f4257f9c6d545034ee3a16576fa32a11e9720981a125bacf819e851225a634",
+    "portraitSha256": "80ec3a21d62128d58cba6b09e730cc355639506a58e23d991a4fc42a96e5a8d8",
     "silhouette": "Two eyes look out of a scarlet palm. A halo hangs below the witch’s blind mouth, suspended by the chains on her horns.",
     "rear": "Linen ribbons bearing old wax marks trail over a heavy mantle, its torn hem lined with red. The crooks of both horns turn inward.",
     "views": {
@@ -7576,7 +7576,7 @@
   "register/old_varkel": {
     "sha256": "11f8790671ba4595be6aa427f73b11c775866a2ffd4af4ede7cb9d4c7cc0c280",
     "portrait": "site/factions/ninth_hour/old_varkel.png",
-    "portraitSha256": "2da44e017df8f03b03bfbdf0a54e3f9d6a68e0230407c9d7f1dd79dadeee6a80",
+    "portraitSha256": "0fafa5ffdd4f1dbb0babc28f8b2c2210ab3566b17e4b1121d7d2abed647ab814",
     "silhouette": "Mismatched oxhide work boot and blue slipper swing on separate strings beneath his fist. A split carpet shoe exposes each cloven hoof.",
     "rear": "Lank plaits fall over a heavy steward coat under a crooked halo. Four borrowed shoes and a lantern pitch beneath the two rails.",
     "views": {
@@ -8010,7 +8010,7 @@
   "register/missus_dread": {
     "sha256": "243f3863806d6c4135c061a3e69e8b33583af7b6d615698e034692caf5589c05",
     "portrait": "site/factions/ninth_hour/missus_dread.png",
-    "portraitSha256": "e1c2ec9cc066177e6cedc47dd2aeb9fc1f59c2d9f3a06e541a250f22566c66c8",
+    "portraitSha256": "8ab1a9b29cc2ff17804f47f7a5e47e31ecf6b03b9310b7329638adda24594de1",
     "silhouette": "Ribbed horns frame three amber eyes. Pale voices climb the glass throat above a loop of red silk and five brass cages.",
     "rear": "A tattered veil divides the horns. Gold edging follows the folds of the bell skirt and the spiked shoulders stay clear of the veil.",
     "views": {
@@ -8024,7 +8024,7 @@
   "register/pith_adder": {
     "sha256": "4c0e557c827a2bee54ac1c14fda4c5d0de0d84b26cc13577fc1409147abfcdb7",
     "portrait": "site/factions/ninth_hour/pith_adder.png",
-    "portraitSha256": "dd10d693dd3beab80d4fc4256afdb45db661af739161fb47300bad0e40be7a6b",
+    "portraitSha256": "9552e53648bfca70dec074a88c3992259e28ccf169ff5ef7de5c18994347cc94",
     "silhouette": "A forked nose bends past the imp’s grin beneath an inverted halo. A caged whisper swings low opposite the snake-tongued fork.",
     "rear": "Recurved horns rise out of wiry hair. Six flexible joints sweep a spade tail around the scorched jacket and satchel.",
     "views": {
@@ -8038,7 +8038,7 @@
   "register/garn_of_the_quench": {
     "sha256": "3d891bc50291a34a0c64c8be078ff07949ad1a107dae5629cd10db9187177f9d",
     "portrait": "site/factions/ninth_hour/garn_of_the_quench.png",
-    "portraitSha256": "56f5dc700c888ad322da5e11473d633f24a47de5f2aa19004ac886f8ccd0055d",
+    "portraitSha256": "bb265a73e4199550a3c7840d5eb069889df38e38fee978567c2f19aefdcc0ce3",
     "silhouette": "A boiling eye and a long speaking tongue between curled iron horns. One claw conducts the steam from his bucket.",
     "rear": "Spikes point inward along a rusted halo over layered pauldrons and the cross-straps of a burning apron.",
     "views": {
@@ -8780,7 +8780,7 @@
   "register/malda_knock": {
     "sha256": "c606cc276b388e1e041a2c52c70d0e45dde535efada399e4b3b63efc9bd18a49",
     "portrait": "site/factions/ninth_hour/malda_knock.png",
-    "portraitSha256": "f10d454ebaa323ecd5c44853a7bb139e404bbb1a7b2347c0d7fdb14b159a9cfc",
+    "portraitSha256": "dd2c57d06083722fa20c6ea27529067a5629c7f563c983a5486750b20e8470ca",
     "silhouette": "Black roses rooted in a cracked mouth, two horns and nine flames above downward iron spines. Chained keystone and black bouquet.",
     "rear": "The bridal veil falls in separate panels behind the cathedral bodice. Skeletal pauldrons and trains of torn scarlet ribbon.",
     "views": {
@@ -8794,7 +8794,7 @@
   "register/cantor_spite": {
     "sha256": "bc2ddcdf0318f988c32c97243817fa463a2ea6da5fe0d3c4c9274ea6e7b68d3c",
     "portrait": "site/factions/ninth_hour/cantor_spite.png",
-    "portraitSha256": "2ecebe4eee91a6f376bf1424a0cf9dd70e9970c3a2a82cb92106b6ca8770c500",
+    "portraitSha256": "93c4688ba8ecf7df5b6001eee529d0b837365dc53e2abf306974aa7a553db019",
     "silhouette": "A wired triple chin below four horns. The black wedding singer counts the refrain in falling embers and conducts with a bone.",
     "rear": "Nine coals in an inverted iron halo above an oxblood choir robe, feather mantle and three torn tails.",
     "views": {
