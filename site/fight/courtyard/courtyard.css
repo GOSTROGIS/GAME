@@ -36,7 +36,7 @@
 #ring [role=option]:hover{background:var(--option-bg-hover)}
 #ring [role=option][aria-selected=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected)}
 #ring [hidden]{display:none!important}
-#ring-portrait{height:calc(var(--hud-col-side) * var(--ui-scale));background:var(--portrait-stage);border:thin solid var(--border-interior)}
+#ring-portrait{height:min(calc(var(--hud-col-side) * var(--ui-scale)),36vh);background:var(--portrait-stage);border:thin solid var(--border-interior)}
 #ring-portrait img{display:block;width:100%;height:100%;object-fit:contain;filter:var(--grade-portrait-inset)}
 #ring-portrait.empty{display:none}
 #ring-region{margin:0 0 var(--read-pad);font:var(--read-caption);color:var(--text-muted)}
