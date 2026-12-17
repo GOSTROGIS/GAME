@@ -57,10 +57,26 @@ jobs:
   # the field journal against the site that was just built. They take longer
   # than the page tests, so they run beside the deploy instead of holding it,
   # and a failure shows on the commit.
+  # Each check runs on its own runner, and the opponent gear check runs once per
+  # actor, so the slowest single check sets the time instead of the sum of all.
   browser-checks:
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        check: [armour, gear, warden, growth, expeditions, mastery, journal, fight, model]
+        actor: ['']
+        include:
+          - {check: opponent-gear, actor: alma_tern}
+          - {check: opponent-gear, actor: joss_ell}
+          - {check: opponent-gear, actor: perrin_lark}
+          - {check: opponent-gear, actor: kell_oren}
+          - {check: opponent-gear, actor: mavis_latch}
+          - {check: opponent-gear, actor: aden_gull}
+          - {check: opponent-gear, actor: halric_penn}
+    name: browser ${{ matrix.check }}${{ matrix.actor && format(' {0}', matrix.actor) || '' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -83,20 +99,14 @@ jobs:
           tar -xf /tmp/pages/artifact.tar -C /tmp/serve/HOLLOW-MARCH
           python3 -m http.server 8344 --directory /tmp/serve >/tmp/serve.log 2>&1 &
           sleep 2
-      - name: Run every browser check
+      - name: Run the browser check
         run: |
           site=http://127.0.0.1:8344/HOLLOW-MARCH/
-          failed=''
-          for check in armour gear warden opponent-gear growth expeditions mastery journal fight; do
-            echo "::group::$check"
-            if node tools/gallery/check-$check-browser.mjs "$site"; then echo "$check passed"; else failed="$failed $check"; fi
-            echo "::endgroup::"
-          done
-          echo "::group::model"
-          node tools/gallery/check-model-browser.mjs "${site}models/" || failed="$failed model"
-          echo "::endgroup::"
-          if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
+          if [ "$CHECK" = model ]; then node tools/gallery/check-model-browser.mjs "${site}models/"
+          else node tools/gallery/check-$CHECK-browser.mjs "$site"; fi
         env:
+          CHECK: ${{ matrix.check }}
+          YARD_TEST_ACTOR: ${{ matrix.actor }}
           CHROME_PATH: /usr/bin/google-chrome
           YARD_TEST_TIMEOUT_MS: '300000'
   deploy:
