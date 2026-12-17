@@ -3,7 +3,7 @@
 // fight each joins the party as a fighter its own brain drives, and when the
 // fight ends it stands where it finished.
 import { fighters } from '../encounter.mjs';
-import { placeBehind, followStep, followerInputs } from '../sim/follower-brain.mjs';
+import { placeFor, followStep, followerInputs } from '../sim/follower-brain.mjs';
 
 export const followerId=slot=>'f'+slot;
 const walkSpeed=3.4;
@@ -27,14 +27,14 @@ export function createEscort({rigs,actorsRoot,list}){
     // Stand each follower at its place behind the leader at once.
     place(leader,bounds){
       for(const w of walkers){
-        const p=placeBehind(leader,w.slot);
+        const p=placeFor(leader,w.slot,bounds);
         w.x=clamp(p.x,bounds?.x);w.z=clamp(p.z,bounds?.z);w.angle=leader.angle;w.clip='Idle';w.version++;
       }
     },
     // One step of walking toward each place. Far behind, a follower runs.
     step(leader,dt,bounds){
       for(const w of walkers){
-        const s=followStep(w,placeBehind(leader,w.slot));
+        const s=followStep(w,placeFor(leader,w.slot,bounds));
         const clip=s.x||s.z?'Move':'Idle';
         if(clip!==w.clip){w.clip=clip;w.version++;}
         if(!s.x&&!s.z){continue;}

@@ -9,14 +9,31 @@ import { living, partyTarget } from './party.mjs';
 const still=Object.freeze({x:0,z:0,guard:false,attack:false,dodge:false,melee:false,ranged:false,magic:false});
 
 // Where each slot stands behind the leader, in the leader's own frame:
-// back is behind, side is to the right.
-export const places=Object.freeze([{back:1.5,side:-1.1},{back:1.5,side:1.1},{back:2.7,side:0}]);
+// back is behind, side is to the right. The gaps fit the largest bodies
+// on the roster, so two big followers do not stand inside each other.
+export const places=Object.freeze([{back:1.6,side:-1.4},{back:1.6,side:1.4},{back:3,side:0}]);
+// Where each slot stands when its place behind would be outside the room,
+// as when the leader has just come through a door: beside, or ahead.
+export const flanks=Object.freeze([{back:0,side:-1.8},{back:0,side:1.8},{back:-1.8,side:0}]);
 
-// The spot a follower in slot walks to, behind a leader at (x, z) facing angle.
-export function placeBehind(leader,slot){
-  const {back,side}=places[slot%places.length];
+function at(leader,{back,side}){
   const fx=Math.sin(leader.angle),fz=Math.cos(leader.angle);
   return {x:leader.x-fx*back+fz*side,z:leader.z-fz*back-fx*side};
+}
+// Bounds are a room's half sizes, with the same .6 margin the walkers keep.
+const inside=(p,b)=>!b||(Math.abs(p.x)<=b.x-.6&&Math.abs(p.z)<=b.z-.6);
+
+// The spot a follower in slot walks to, behind a leader at (x, z) facing angle.
+export function placeBehind(leader,slot){return at(leader,places[slot%places.length]);}
+
+// The spot a follower in slot takes in a room of the given half sizes: its
+// place behind if that is inside, else its flank, else its place behind as is
+// (the caller clamps it to the room). Deterministic, like the rest.
+export function placeFor(leader,slot,bounds){
+  const behind=placeBehind(leader,slot);
+  if(inside(behind,bounds))return behind;
+  const flank=at(leader,flanks[slot%flanks.length]);
+  return inside(flank,bounds)?flank:behind;
 }
 
 // A walking direction toward a place, or none once close enough. Far behind,

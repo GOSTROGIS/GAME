@@ -82,7 +82,7 @@ test('gear in a follower slot becomes owned when a run is banked',()=>{
 });
 
 import {createParty,stepParty} from '../../site/fight/sim/party.mjs';
-import {followerInputs,placeBehind,followStep} from '../../site/fight/sim/follower-brain.mjs';
+import {followerInputs,placeBehind,placeFor,followStep} from '../../site/fight/sim/follower-brain.mjs';
 
 test('followers fight a room on their own and win it',()=>{
   const world=createParty({party:[{id:'p',fighterId:'bell-warden'},{id:'f1',fighterId:'alma_tern',control:'ai'},{id:'f2',fighterId:'joss_ell',control:'ai'}],
@@ -111,6 +111,21 @@ test('out of a fight a follower walks to its place behind the leader',()=>{
   assert.equal(step.run,true);
   assert.ok(step.z>0);
   assert.equal(followStep({x:0,z:-.2},{x:0,z:0}).x,0,'close enough stands still');
+});
+
+test('at a doorway followers stand beside the leader, not piled on the wall',()=>{
+  const room={x:6,z:6};
+  // The leader has just come in through the north door and faces south.
+  const leader={x:0,z:5,angle:Math.PI};
+  const spots=[0,1,2].map(slot=>placeFor(leader,slot,room));
+  for(const p of spots)assert.ok(Math.abs(p.x)<=5.4&&Math.abs(p.z)<=5.4,'every spot is inside the room: '+JSON.stringify(p));
+  for(let i=0;i<3;i++)for(let j=i+1;j<3;j++){
+    const d=Math.hypot(spots[i].x-spots[j].x,spots[i].z-spots[j].z);
+    assert.ok(d>=1.5,'slots '+i+' and '+j+' stand '+d.toFixed(2)+' apart');
+  }
+  // In the open the place behind is kept.
+  const open={x:0,z:0,angle:0};
+  assert.deepEqual(placeFor(open,2,room),placeBehind(open,2));
 });
 
 import {protection} from '../../site/fight/armour.mjs';
