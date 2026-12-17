@@ -6,7 +6,7 @@ import { dailyStock } from '../catalogue/artifact.mjs';
 import { createArtifactViewer } from '../catalogue/render.mjs';
 import { artifactsOf } from '../artifacts.mjs';
 
-const rarityName={common:'Common',uncommon:'Uncommon',rare:'Rare',epic:'Epic',mythic:'Mythic'};
+const rarityName={common:'Common',uncommon:'Uncommon',rare:'Rare',epic:'Epic',mythic:'Mythic',relic:'Relic'};
 const attributeName={vigor:'Vigor',endurance:'Endurance',strength:'Strength',dexterity:'Dexterity',resolve:'Resolve',focus:'Focus'};
 const reach={self:'its bearer',partners:'partners',party:'the party'};
 
@@ -47,7 +47,7 @@ export function createShop({dialog,save,wearer,today=()=>new Date().toISOString(
   }
   function draw(){list();detail();}
   $('.shop-done').onclick=()=>dialog.close();
-  dialog.addEventListener('close',()=>viewer?.stop());
+  dialog.addEventListener('close',()=>{if(!dialog.open)viewer?.stop();});
   return {
     open(){
       const day=today();

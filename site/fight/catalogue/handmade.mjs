@@ -4,6 +4,7 @@
 import {forms, materials, motifs, wear} from './parts.mjs';
 import {effects, rarities, relic, attributes, targets, procedureNumberOfParts, handmadePrefix} from './artifact.mjs';
 import list from './handmade-list.mjs';
+import {createRng} from './rng.mjs';
 
 export const handmadeId = /^H\d{5}$/;
 const bands = Object.fromEntries([...rarities, relic].map(r => [r.id, r]));
@@ -90,4 +91,28 @@ export function handmadeArtifact(id) {
   const entry = byId.get(id);
   if (!entry) throw RangeError('Not a handmade artifact id: ' + id);
   return fromEntry(entry);
+}
+
+// How handmade artifacts are found. Each belongs to a region and is found on
+// that region's floors: one finished floor in twenty gives one, and the last
+// floor of a story route always does while the region still holds one the
+// character lacks. Rarer ones turn up less often. A character never finds
+// the same handmade artifact twice.
+export const handmadeShare = 1 / 20;
+const findWeight = {common: 40, uncommon: 26, rare: 16, epic: 9, mythic: 6, relic: 3};
+
+export function handmadeFor(region) {
+  return list.filter(e => e.lore?.region === region).map(e => e.id);
+}
+
+export function handmadeDrop(runKey, region, owned = [], {guaranteed = false} = {}) {
+  const rng = createRng('handmade:' + runKey);
+  if (!guaranteed && rng.next() >= handmadeShare) return null;
+  const have = new Set(owned);
+  const left = list.filter(e => e.lore?.region === region && !have.has(e.id));
+  if (!left.length) return null;
+  const total = left.reduce((n, e) => n + findWeight[e.rarity], 0);
+  let roll = rng.next() * total;
+  for (const e of left) if ((roll -= findWeight[e.rarity]) < 0) return fromEntry(e);
+  return fromEntry(left[left.length - 1]);
 }

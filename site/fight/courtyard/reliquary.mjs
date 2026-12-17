@@ -5,10 +5,10 @@ import { artifactById, artifactsOf, equip, unequip, slots, wornRanks, passArtifa
 import { createArtifactViewer } from '../catalogue/render.mjs';
 import { fighters } from '../encounter.mjs';
 
-const rarityName={common:'Common',uncommon:'Uncommon',rare:'Rare',epic:'Epic',mythic:'Mythic'};
+const rarityName={common:'Common',uncommon:'Uncommon',rare:'Rare',epic:'Epic',mythic:'Mythic',relic:'Relic'};
 const attributeName={vigor:'Vigor',endurance:'Endurance',strength:'Strength',dexterity:'Dexterity',resolve:'Resolve',focus:'Focus'};
 const reach={self:'its bearer',partners:'partners',party:'the party'};
-const order=['mythic','epic','rare','uncommon','common'];
+const order=['relic','mythic','epic','rare','uncommon','common'];
 
 // party: the ids of the character and the active followers, character first.
 export function createReliquary({dialog,save,store,wearer,toast,party=()=>[wearer],onChange=()=>{}}){
@@ -66,7 +66,7 @@ export function createReliquary({dialog,save,store,wearer,toast,party=()=>[weare
     const a=load(chosen);
     viewer??=createArtifactViewer($('.artifact-view'));
     viewer.show(a);
-    $('.reliquary-rarity').textContent=rarityName[a.rarity];
+    $('.reliquary-rarity').textContent=rarityName[a.rarity]+(a.handmade&&a.lore?.region?' · '+a.lore.region:'');
     $('.reliquary-name').textContent=a.name;
     $('.reliquary-text').textContent=a.description;
     $('.reliquary-perks').textContent=a.perks.map(p=>attributeName[p.attribute]+' +'+p.ranks.toLocaleString()).join(' · ')
@@ -94,7 +94,7 @@ export function createReliquary({dialog,save,store,wearer,toast,party=()=>[weare
     store.write(save);draw();onChange();
   };
   $('.reliquary-done').onclick=()=>dialog.close();
-  dialog.addEventListener('close',()=>viewer?.stop());
+  dialog.addEventListener('close',()=>{if(!dialog.open)viewer?.stop();});
   return {
     open(){
       if(chosen&&!entry(chosen))chosen=null;

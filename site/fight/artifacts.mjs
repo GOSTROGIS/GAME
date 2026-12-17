@@ -1,7 +1,7 @@
 // The artifacts a character owns and wears. The catalogue itself lives in catalogue/
 // and is rebuilt from ids, so a save holds ids only.
 import {artifact, numberOf, dropFor, artifactRanks, slots} from './catalogue/artifact.mjs';
-import {handmadeArtifact} from './catalogue/handmade.mjs';
+import {handmadeArtifact,handmadeDrop} from './catalogue/handmade.mjs';
 
 // Any artifact, procedural (P) or handmade (H), from its id.
 export function artifactById(id){
@@ -35,8 +35,11 @@ export function checkArtifacts(all,known){
 
 // The artifact a finished run gives. A run key names the floor and its seed,
 // so the same run cannot be farmed twice for different drops.
-export function awardRun(save,fighterId,runKey){
-  const found=dropFor(runKey);
+// region: the floor's region, where its handmade artifacts are found.
+// guaranteed: the last floor of a story route, which always gives one.
+export function awardRun(save,fighterId,runKey,{region=null,guaranteed=false}={}){
+  const held=partyArtifacts(save).map(h=>h.id);
+  const found=(region&&handmadeDrop(runKey,region,held,{guaranteed}))||dropFor(runKey);
   const mine=artifactsOf(save,fighterId);
   const isNew=!mine.owned.includes(found.id);
   if(isNew)mine.owned.push(found.id);

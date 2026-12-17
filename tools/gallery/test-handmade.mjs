@@ -70,3 +70,22 @@ test('the shipped handmade list passes and every entry loads by id',()=>{
   assert.equal(isArtifactId('H99999'),false);
   assert.equal(artifactById('P0000005').id,'P0000005');
 });
+
+test('handmade artifacts are found in their own region, about one floor in twenty, never twice',async()=>{
+  const {handmadeDrop,handmadeFor,handmadeShare}=await import('../../site/fight/catalogue/handmade.mjs');
+  const {readFile}=await import('node:fs/promises');
+  const map=JSON.parse(await readFile(new URL('../../site/fight/data/map.json',import.meta.url)));
+  const nodes=new Set(map.nodes.map(n=>n.id));
+  for(const e of list)assert(nodes.has(e.lore?.region),e.id+' belongs to '+e.lore?.region+', which no floor is in');
+  if(!list.length)return;
+  const region=list[0].lore.region;
+  let hits=0;const runs=4000;
+  for(let i=0;i<runs;i++){const a=handmadeDrop('descent:'+i+':'+region+':1:1',region);if(a){hits++;assert.equal(a.lore.region,region);}}
+  assert(Math.abs(hits/runs-handmadeShare)<0.015,'share '+hits/runs);
+  const owned=[];
+  for(const id of handmadeFor(region)){
+    const a=handmadeDrop('story:end:'+owned.length,region,owned,{guaranteed:true});
+    assert(a&&!owned.includes(a.id));owned.push(a.id);
+  }
+  assert.equal(handmadeDrop('story:end:x',region,owned,{guaranteed:true}),null,'a region runs out');
+});

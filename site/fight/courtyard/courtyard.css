@@ -120,6 +120,7 @@ body.dueling #menu{display:none}
 #reliquary [role=option]:hover{background:var(--option-bg-hover)}
 #reliquary [role=option][aria-selected=true]{background:var(--selected-bg);box-shadow:var(--shadow-selected)}
 #reliquary .rarity-mythic span:first-child,#reliquary .rarity-epic span:first-child{color:var(--gold-bright)}
+#reliquary .rarity-relic span:first-child,#shop .rarity-relic span:first-child{color:var(--ember)}
 #reliquary .rarity-rare span:first-child{color:var(--focus-to)}
 #reliquary .reliquary-perks{color:var(--text-label)}
 #reliquary button{min-height:var(--read-control-h);padding:var(--space-2) var(--read-gap);cursor:pointer;font:var(--read-button);color:var(--text-body);background:var(--surface-inset);border:thin solid var(--border-hairline)}

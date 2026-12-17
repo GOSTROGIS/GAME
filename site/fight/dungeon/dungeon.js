@@ -426,7 +426,7 @@ function finishFight(){
       bank(save,run,wearer);
       // Every finished floor gives an artifact, chosen by the floor and its seed.
       const runKey=floor.story?`story:${floor.story.route}:${storyIndex}:${floor.descent}`:`descent:${seed}:${floor.region}:${floor.tier}:${descent}`;
-      const found=shot?null:awardRun(save,wearer,runKey);
+      const found=shot?null:awardRun(save,wearer,runKey,{region:floor.region,guaranteed:Boolean(storyRoute&&lastStoryFloor)});
       store.write(save);
       const recorded=recordMarch();
       setTimeout(async()=>{
