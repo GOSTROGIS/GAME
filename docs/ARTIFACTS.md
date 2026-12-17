@@ -64,7 +64,7 @@ Each visible effect reaches its bearer, the bearer's partners or the whole party
 
 ## Shop
 
-Decided by Gabriel on 17 December 2026: the catalogue totals 1,000,000 artifacts, each about 1 USD. The shop is in the game, reached from the Sill Yard. Armour, upgrades and weapons join it later.
+Decided by Gabriel on 17 December 2026: the catalogue totals 1,000,000 artifacts. Prices in USD are set later. The shop is in the game, reached from the Sill Yard. Armour, upgrades and weapons join it later.
 
 Direct purchase only. The shop lists named artifacts with a fixed price. The buyer sees the artifact, its look and its perks before paying, and receives exactly that artifact. This keeps the shop clear of loot box law (Belgium, the Netherlands) and of the odds disclosure rules on Steam, Xbox, Apple and Google. Payment runs through each platform's own store (Steam Microtransactions, the Xbox store). No payment code lives in this repo.
 
