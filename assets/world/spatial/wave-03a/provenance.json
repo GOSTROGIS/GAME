@@ -30,7 +30,7 @@
     },
     {
       "path": "assets/world/spatial/wave-03a/index.json",
-      "sha256": "00f2c3e6dcefd0c0ee0f34e7271e41e4777785ab7eb7bf90ea06c9effffc423f",
+      "sha256": "704bb99a69a07951f8925ba28a06f52c78d65842587316839a1808f5b22d38cf",
       "bytes": 1159,
       "role": "release_index",
       "rights": "original_project_owned_authorized_for_repository",
@@ -38,7 +38,7 @@
     },
     {
       "path": "assets/world/spatial/wave-03a/warden-reed.site.json",
-      "sha256": "04a4791e66f486c5ddd0bc05129086203bde2d7dbfe8ad7e2ffe2ac83360ca60",
+      "sha256": "db35dc57a4e5bf2bec5bb4624857cd19b72abb3811380c8973cf20b4437cbf12",
       "bytes": 76805,
       "role": "site_local_spatial_reference",
       "rights": "original_project_owned_authorized_for_repository",

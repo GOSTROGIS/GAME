@@ -95,7 +95,7 @@ const TOP_LEVEL_HASHES = Object.freeze({
   identity: "7d4450a93ee1a08e4222728ac1104903a0ddd06b3717dd9f27492da7e1ec1f10",
   authority: "943b2200626de37df1a7c704984a13c6925c51821dca425c958ffe8974f7ce84",
   claims: "d45423563599db19680af0ecd35759c6d6a696429d1eb10e795c6d2057b78e43",
-  sourceBindings: "2825229eeb0df2f5259c02205669a1f2aadba0851d56b7e04e90c71b7532728c",
+  sourceBindings: "5befce0620f1ebd6ab6ce3e84b5a1ba33a57e430322242cffe54a8bf10226374",
 });
 
 const SECTION_HASHES = Object.freeze({
@@ -132,7 +132,7 @@ const SOURCE_BINDING_CONTRACT = Object.freeze([
   ["source.spatial.hearthmere-typologies", WORLD_SPATIAL_PATH, "BUILDING_TYPOLOGIES[id in hearthmere_slate_tenant_house,hearthmere_unlit_hospice,hearthmere_bell_civic]", "selected_record_set", "authored_design_constraint", "40f4e19c0e17ec845725c9cf9ac7b5d5ec53e3344b98bfbee3e5e54b486be203"],
   ["source.spatial.streaming-lod", WORLD_SPATIAL_PATH, "WORLD_STREAMING_AND_LOD", "selected_record", "authored_design_constraint", "0d08374781f9707ba62baf4ba405687c97981f796608c47310a5679d1a9a06f3"],
   ["source.spatial.hearthmere-expansion-habitats", WORLD_SPATIAL_PATH, "EXPANSION_CREATURE_HABITAT_ENVELOPES[creatureId in deed_eater_wren,shadow_census_moth,lumen_tithe_burr,tenancy_aureole,sixth_shutter_forecast,contrition_oculus]", "selected_record_set", "authored_design_constraint", "65b9c15b29c503cfff86bdc5f3f1ac132aea52fc950352d025d6590f7f4e5ce7"],
-  ["source.art.hearthmere-accepted", WORLD_SPATIAL_PATH, "ENVIRONMENT_ART_DIRECTION.acceptedVisualReferences[id=concept_hearthmere_hold]", "selected_record", "accepted_art_direction", "49263736754c0173f9e0695dfb02d925535ae2fe653d7fe66a73adcceeff5474"],
+  ["source.art.hearthmere-accepted", WORLD_SPATIAL_PATH, "ENVIRONMENT_ART_DIRECTION.acceptedVisualReferences[id=concept_hearthmere_hold]", "selected_record", "accepted_art_direction", "f8f0e8a392c3668b583864910cbb5757c833285ba3592f93794939255fd13872"],
   ["source.characters.hearthmere-founding-ten", CHARACTERS_PATH, "CHARACTERS[id in maela_voss,avren_doss,bera_claymother,fenn_joryn,dessa_mirel,kett_sable,torren_vale,alda_rime,iva_pell,ilse_crow]", "selected_record_set", "canon", "b1f81b272700ada68ca05b9827650204f5d0f1d688c1e75a130fe3e673cdd535"],
   ["source.bestiary.hearthmere-families", BESTIARY_PATH, "BESTIARY[familyId in ashbound,march_deserters,bell_revenants,shuttered_ward,last_pest_cart]", "selected_record_set", "canon", "5c12204e96b471446cc50086207c9d0f95b1e3a3942a5753d0fc452ab52f71fa"],
   ["source.wave04.hearthmere-environments", WAVE_04_WORLD_PATH, "environmentPrograms[locationId in hearthmere_counterfactual_cistern,hearthmere_six_wing_aftercare]", "selected_record_set", "accepted_quest_contract", "595e98ef579e89de3d976bd1048b6d52e7bc96c2329a28e29407deec9dd43f36"],

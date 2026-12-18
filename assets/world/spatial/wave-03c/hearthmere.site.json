@@ -113,7 +113,7 @@
     {
       "id": "source.spatial.graven-march",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "REGION_SPATIAL_PROFILES[id=territory.graven-march]",
       "recordSha256": "aec88483fb4b0f63eea3a4fc91798c1c676cb143c589112cb9a3850a6d1dfa87",
@@ -124,7 +124,7 @@
     {
       "id": "source.spatial.hearthmere-envelope",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "SITE_SPATIAL_ENVELOPES[id=site.hearthmere]",
       "recordSha256": "ae611f21319dec61e415d69ac5e53f07edd9765205d45734b0b0872cd204b188",
@@ -135,7 +135,7 @@
     {
       "id": "source.spatial.hearthmere-activity",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "SITE_ACTIVITY_CYCLES[siteId=site.hearthmere]",
       "recordSha256": "5d0e38f49eece299a22e0f45ea768353abfbcb1f713f590b059975c2c82b6ab4",
@@ -146,7 +146,7 @@
     {
       "id": "source.spatial.hearthmere-typologies",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "BUILDING_TYPOLOGIES[id in hearthmere_slate_tenant_house,hearthmere_unlit_hospice,hearthmere_bell_civic]",
       "recordSha256": "40f4e19c0e17ec845725c9cf9ac7b5d5ec53e3344b98bfbee3e5e54b486be203",
@@ -157,7 +157,7 @@
     {
       "id": "source.spatial.streaming-lod",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "WORLD_STREAMING_AND_LOD",
       "recordSha256": "0d08374781f9707ba62baf4ba405687c97981f796608c47310a5679d1a9a06f3",
@@ -168,7 +168,7 @@
     {
       "id": "source.spatial.hearthmere-expansion-habitats",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "EXPANSION_CREATURE_HABITAT_ENVELOPES[creatureId in deed_eater_wren,shadow_census_moth,lumen_tithe_burr,tenancy_aureole,sixth_shutter_forecast,contrition_oculus]",
       "recordSha256": "65b9c15b29c503cfff86bdc5f3f1ac132aea52fc950352d025d6590f7f4e5ce7",
@@ -179,10 +179,10 @@
     {
       "id": "source.art.hearthmere-accepted",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "ENVIRONMENT_ART_DIRECTION.acceptedVisualReferences[id=concept_hearthmere_hold]",
-      "recordSha256": "49263736754c0173f9e0695dfb02d925535ae2fe653d7fe66a73adcceeff5474",
+      "recordSha256": "f8f0e8a392c3668b583864910cbb5757c833285ba3592f93794939255fd13872",
       "bindingKind": "selected_record",
       "authority": "accepted_art_direction",
       "purpose": "Accepted regional visual direction; never a geometry source."

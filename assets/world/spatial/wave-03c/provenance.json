@@ -22,15 +22,15 @@
   "reviewEvidence": {
     "reviewMode": "two_independent_read_only_frozen_artifact_reviews",
     "schemaSha256": "5373aae5aa4b69b34a0a17ae24f61cc6c3ff62a0d99feb36b2e6e039b863434a",
-    "indexSha256": "bdbe5fae526a37f62e9f5d495df3b12536f436146ff8d2089340f62e6e3aedf2",
-    "siteSha256": "b2d46282e15d7db4753eb64ab39221b8482503d7b6eebef5eec9b62b1633cfe1",
-    "siteCanonicalRecordSha256": "7c54089a9bd8a6001f830752ecaf99b3a4a1e306c08f16abadf3a057e99abde6",
-    "validatorSha256": "d914104be151ba9dfaacf337f95451b5cfb4a8f579ab4f44a7b0bc9ebf1be630",
+    "indexSha256": "c7f776a6bc38fc02f96ebec5a338d81613f2ffbb7aa5ffe38f5fbd06ca461599",
+    "siteSha256": "f66ee1c78fae9d7e51f71fff17abec731149d0e09a144bff99d2ef79a7a9e00f",
+    "siteCanonicalRecordSha256": "8ee36e4b6bf9341b6dcabcb7b39449b1e9947796aaecac6f3ffbf7456ecaee20",
+    "validatorSha256": "bd9cb11405f6b6117446f9e8a8682f143a02890556689b4fdc0b9f66654b8588",
     "testSha256": "83d0595b9ae7d1b0bbb8f9f5db2c7b476d4a54d2feac51865acca0c318ce65b2",
     "reviewAManifestPath": "assets/world/spatial/wave-03c/review-a.manifest.json",
-    "reviewAManifestSha256": "d59010e8db5d74397f15da3ff9e93698f40d86e136ba9c67a80df62349944717",
+    "reviewAManifestSha256": "bd32cf1fb44beaba3898120046c0a521967b41602eb279aa45c5e9add1eb5e8b",
     "reviewBManifestPath": "assets/world/spatial/wave-03c/review-b.manifest.json",
-    "reviewBManifestSha256": "6adaa1a9bf8cb93fac359003c24e70c74fc972e8f9c151d77f57de9d98dab525"
+    "reviewBManifestSha256": "b80c525de2ef962f172e6a44bba062ec5984f91ba4ddbff2e1320b074b823c29"
   },
   "records": [
     {
@@ -43,7 +43,7 @@
     },
     {
       "path": "assets/world/spatial/wave-03c/index.json",
-      "sha256": "bdbe5fae526a37f62e9f5d495df3b12536f436146ff8d2089340f62e6e3aedf2",
+      "sha256": "c7f776a6bc38fc02f96ebec5a338d81613f2ffbb7aa5ffe38f5fbd06ca461599",
       "bytes": 1987,
       "role": "release_index",
       "rights": "original_project_owned_authorized_for_repository",
@@ -51,7 +51,7 @@
     },
     {
       "path": "assets/world/spatial/wave-03c/hearthmere.site.json",
-      "sha256": "b2d46282e15d7db4753eb64ab39221b8482503d7b6eebef5eec9b62b1633cfe1",
+      "sha256": "f66ee1c78fae9d7e51f71fff17abec731149d0e09a144bff99d2ef79a7a9e00f",
       "bytes": 214988,
       "role": "site_local_spatial_reference",
       "rights": "original_project_owned_authorized_for_repository",
@@ -59,7 +59,7 @@
     },
     {
       "path": "tools/worldgen/validate-world-spatial-wave-03c.mjs",
-      "sha256": "d914104be151ba9dfaacf337f95451b5cfb4a8f579ab4f44a7b0bc9ebf1be630",
+      "sha256": "bd9cb11405f6b6117446f9e8a8682f143a02890556689b4fdc0b9f66654b8588",
       "bytes": 57155,
       "role": "release_validator",
       "rights": "original_project_owned_authorized_for_repository",
@@ -75,7 +75,7 @@
     },
     {
       "path": "assets/world/spatial/wave-03c/review-a.manifest.json",
-      "sha256": "d59010e8db5d74397f15da3ff9e93698f40d86e136ba9c67a80df62349944717",
+      "sha256": "bd32cf1fb44beaba3898120046c0a521967b41602eb279aa45c5e9add1eb5e8b",
       "bytes": 2227,
       "role": "independent_review_manifest",
       "rights": "original_project_owned_authorized_for_repository",
@@ -83,7 +83,7 @@
     },
     {
       "path": "assets/world/spatial/wave-03c/review-b.manifest.json",
-      "sha256": "6adaa1a9bf8cb93fac359003c24e70c74fc972e8f9c151d77f57de9d98dab525",
+      "sha256": "b80c525de2ef962f172e6a44bba062ec5984f91ba4ddbff2e1320b074b823c29",
       "bytes": 2256,
       "role": "independent_review_manifest",
       "rights": "original_project_owned_authorized_for_repository",

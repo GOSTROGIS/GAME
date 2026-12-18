@@ -36,10 +36,10 @@
     {
       "id": "source.reference.hollow-abbey-dossier",
       "path": "design-review/world-sites/HOLLOW-ABBEY-PRECINCT-BIBLE.md",
-      "sha256": "de23786ac3336cdea34405c77c5862f948054feb90ab71502339f1c8f3864e6a",
+      "sha256": "66cff3320fbfe81e3dfca6b9d03ec312443203605798cb4f9bc72b1f93ebc9cd",
       "bytes": 116132,
       "selector": "$file",
-      "recordSha256": "de23786ac3336cdea34405c77c5862f948054feb90ab71502339f1c8f3864e6a",
+      "recordSha256": "66cff3320fbfe81e3dfca6b9d03ec312443203605798cb4f9bc72b1f93ebc9cd",
       "bindingKind": "whole_file",
       "authority": "noncanonical_reference",
       "purpose": "Precinct topology labels, proposal geometry, architecture, routines, exclusions, and explicit open questions."
@@ -80,7 +80,7 @@
     {
       "id": "source.spatial.hollow-abbey-envelope",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "SITE_SPATIAL_ENVELOPES[id=site.hollow-abbey]",
       "recordSha256": "88ed93cb0895b1c6f0662e9bf0488b496b1a7da0ff17550bdd4e391175f87983",
@@ -91,7 +91,7 @@
     {
       "id": "source.spatial.hollow-abbey-activity",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "SITE_ACTIVITY_CYCLES[siteId=site.hollow-abbey]",
       "recordSha256": "84e32e47dbb9877a6a90a65a74f70c472ebe43e8e9c20c1601c629164e7b085a",
@@ -102,7 +102,7 @@
     {
       "id": "source.spatial.hollow-abbey-nave",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "BUILDING_TYPOLOGIES[id=hollow_abbey_nave]",
       "recordSha256": "63986c687f827aed9fef84584f238870d0f9ccea7f07d60a24fa7895e48de81f",
@@ -113,7 +113,7 @@
     {
       "id": "source.spatial.hollow-abbey-foundry",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "BUILDING_TYPOLOGIES[id=hollow_abbey_foundry]",
       "recordSha256": "aca363708811303fdd478fff627cb4fa8c215c9ba60c4681bf24b295ed4a1f34",
@@ -190,10 +190,10 @@
     {
       "id": "source.art.hollow-abbey-accepted",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "ENVIRONMENT_ART_DIRECTION.acceptedVisualReferences[id in concept_hollow_abbey_nave,concept_hollow_abbey_processional_west_arrival,concept_hollow_abbey_mute_nave_route_read,concept_hollow_abbey_rain_court_work_nexus]",
-      "recordSha256": "e65cd01077f067ac224a4a9a33f045416046fa1d7b4d45fc1fe91db889799c8d",
+      "recordSha256": "2aecee599e0174a07c8f72971b8cf0cb368270f59b7ef66bb49f13af223cfb3e",
       "bindingKind": "selected_record_set",
       "authority": "accepted_art_direction",
       "purpose": "Accepted regional, arrival, nave-route, and rain-court direction within their stated limitations."

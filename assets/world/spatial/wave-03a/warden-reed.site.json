@@ -55,7 +55,7 @@
     {
       "id": "source.world-spatial.warden-reed-envelope",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "SITE_SPATIAL_ENVELOPES[id=site.warden-reed]",
       "recordSha256": "795d8edfe50d9cf8b980fc48a5f78cb31f53e38245b86381aa250eae44111c9a",
@@ -64,7 +64,7 @@
     {
       "id": "source.world-spatial.warden-reed-activity",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "SITE_ACTIVITY_CYCLES[siteId=site.warden-reed]",
       "recordSha256": "74c904740d6dad228a90c59f082ed82aa579b15a165f35dd3c0558cc695d672f",
@@ -73,7 +73,7 @@
     {
       "id": "source.world-spatial.dunmire-stilt-house",
       "path": "packages/content/src/world-spatial.data.js",
-      "sha256": "d1f6fbc0025c5ea8cac0a6841847689dfa24ff37b91ee074de8e4085024fc55c",
+      "sha256": "776d522dc19e64225f74fad429db5e00c3eed39922a46087a9a40517bf969ccd",
       "bytes": 143333,
       "selector": "BUILDING_TYPOLOGIES[id=dunmire_stilt_house]",
       "recordSha256": "30a733fde057bc806a9fc712947bd8b554799f1af3fb2917ba8718fb040fa4ee",
