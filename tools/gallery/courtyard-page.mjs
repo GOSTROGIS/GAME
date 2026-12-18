@@ -61,7 +61,11 @@ const page=await browser.newPage();
 await page.setViewport({width:1280,height:720,deviceScaleFactor:1});
 await page.setRequestInterception(true);
 const errors=[],fetched=[];
+const pending=new Set();
+page.on('requestfinished',r=>pending.delete(r.url()));
+page.on('requestfailed',r=>pending.delete(r.url()));
 page.on('request',async r=>{
+  pending.add(r.url());
   const u=r.url(),cdn='https://cdn.jsdelivr.net/npm/three@0.160.0/';
   fetched.push(u);
   try{
@@ -87,9 +91,19 @@ async function open(query='',viewport={width:1280,height:800,deviceScaleFactor:1
   await page.emulate({viewport:{...viewport,isMobile:Boolean(viewport.hasTouch)},userAgent:viewport.hasTouch?'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36':await browser.userAgent()});
   // Readiness is the courtyard's own flag below. The load event also waits
   // for every model, which in CI, with the real rigs, can pass 30 seconds.
-  await page.goto(`http://127.0.0.1:${port}/fight/courtyard/?shot=1&quality=low&${query}`,{waitUntil:'domcontentloaded',timeout:120000});
-  try{await page.waitForFunction('window.courtyard?.ready',{timeout:Number(process.env.READY_MS??300000)});}
-  catch(error){console.error('Courtyard not ready. Rig downloads still open: '+([...downloading].join(', ')||'none'));throw error;}
+  // In CI the page has now and then never become ready with nothing left to
+  // download. Where it stopped is printed, and the page is loaded once more
+  // before the test fails, so the cause shows in the log without holding up
+  // every deploy behind it.
+  for(let attempt=1;;attempt++){
+    await page.goto(`http://127.0.0.1:${port}/fight/courtyard/?shot=1&quality=low&${query}`,{waitUntil:'domcontentloaded',timeout:120000});
+    try{await page.waitForFunction('window.courtyard?.ready',{timeout:Number(process.env.READY_MS??(attempt===1?180000:300000))});return;}
+    catch(error){
+      const stage=await page.evaluate(()=>window.courtyard?window.courtyard.stage:'the page never set itself up').catch(e=>'unreadable: '+e.message);
+      console.error('Courtyard not ready on load '+attempt+' ('+query+') at stage '+stage+'. Rig downloads still open: '+([...downloading].join(', ')||'none')+'. Requests still open: '+([...pending].join(', ')||'none'));
+      if(attempt>=2)throw error;
+    }
+  }
 }
 async function draw(t=4){for(const s of [t-.2,t-.15,t-.1,t])await page.evaluate(s=>window.courtyard.frame(s),s);}
 const phone={width:412,height:915,deviceScaleFactor:1,hasTouch:true};

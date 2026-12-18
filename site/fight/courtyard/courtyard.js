@@ -94,7 +94,9 @@ dressing.add(arch(gatePoint,null,true));
 const walkSpeed=3.4;
 const explorer={x:courtyard.start.x,z:courtyard.start.z,angle:Math.PI,clip:'Idle',version:0,stats:{yaw:fighters[wearer].yaw??0}};
 let me=null,paused=false;
-rigs.viewOrStandIn(wearer,{arts:true}).then(async v=>{me=v;actorsRoot.add(v.root);await dressUp(v);api.ready=true;challenge();}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
+// stage names how far loading has got, so a page that never gets ready says where it stopped.
+let stage='rig';
+rigs.viewOrStandIn(wearer,{arts:true}).then(async v=>{stage='dress';me=v;actorsRoot.add(v.root);await dressUp(v);stage='ready';api.ready=true;challenge();}).catch(error=>{toast('Your character could not be loaded: '+error.message);api.ready=true;});
 
 const store=createStore(storage);
 const save=store.load();
@@ -400,7 +402,7 @@ if(!shot){
 shell.onSuspend(()=>storage.flush());
 
 const api=window.courtyard={
-  ready:false,explorer,wearer,slotId,save,store,board,get escort(){return escort;},muster,stationAt,actions,pickFoe,get foe(){return foe;},get auras(){return auras;},get duel(){return duel;},startDuel,endDuel,saves:storage,
+  ready:false,get stage(){return stage;},explorer,wearer,slotId,save,store,board,get escort(){return escort;},muster,stationAt,actions,pickFoe,get foe(){return foe;},get auras(){return auras;},get duel(){return duel;},startDuel,endDuel,saves:storage,
   // Leaving the courtyard. Tests swap this to read where a station leads.
   navigate(href){location.href=href;},
   // Tests and screenshots: walk to a station, then draw a frame.
