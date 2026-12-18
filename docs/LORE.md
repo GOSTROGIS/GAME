@@ -31,4 +31,4 @@ The march has no single church. Its faiths are habits that people have given rea
 
 ## The great events
 
-The march remembers the war and the peace that ended it, the hungry winter that followed, the great flood, the great storm, the great spill, the long siege, the drought, the great frost and the smothering of the kiln. Most of the handmade artifacts carry a piece of one of these stories.
+The march remembers the war and the peace that ended it, the hungry winter that followed, the great flood, the great storm, the great spill, the long siege, the drought, the great frost and the smothering of the kiln. Most of the handmade artifacts carry a piece of one of these stories. The march counts its years from the peace: a story is set in the fourth year after the peace, or the tenth year before it.
