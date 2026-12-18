@@ -10,9 +10,12 @@ permissions:
   pages: write
   id-token: write
 
+# A push waits for the running build instead of cancelling it, so pushes
+# can come as often as work is ready and each build still reaches the site.
+# Only the newest waiting build runs next.
 concurrency:
   group: gallery-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
