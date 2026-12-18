@@ -111,7 +111,7 @@ Every entry is checked before the game loads and in `tools/gallery/test-handmade
 
 Each handmade artifact belongs to one region of the march and is found only on that region's floors. A finished floor gives one about once in twenty, and the last floor of a story route always gives one while the region still holds one the character lacks. Rarer ones turn up less often (weights: Common 40, Uncommon 26, Rare 16, Epic 9, Mythic 6, Relic 3), and a character never finds the same one twice. Ids are given in the order entries were written, so an entry is never moved or removed once shipped: saves hold its id.
 
-The first 7629 are written: 383 relics and 7246 smaller pieces, at least three in each of the 22 regions, each tied to a named maker, a place and an event.
+The first 7766 are written: 388 relics and 7378 smaller pieces, at least three in each of the 22 regions, each tied to a named maker, a place and an event.
 
 Entries are made in the artifact kit, a local page that is never published:
 
