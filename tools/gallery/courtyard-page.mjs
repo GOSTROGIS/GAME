@@ -35,6 +35,9 @@ const server=http.createServer(async(req,res)=>{
     res.end(body);
   }catch{res.writeHead(404);res.end();}
 }).listen(0);
+// Keep idle sockets open longer than Chromium does, so a reload never sends a
+// request down a socket the server is closing at that moment.
+server.keepAliveTimeout=120000;server.headersTimeout=121000;
 const port=server.address().port;
 
 const downloading=new Set();

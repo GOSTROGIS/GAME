@@ -29,8 +29,9 @@ export function createRigs({actorsRoot,onStandIn}={}){
   // Lossless compressed copies, about half the size, built by
   // tools/gallery/web-rigs.mjs and listed by the hash of the rig they copy.
   // Without a manifest, or for a rig it does not list, the page loads the
-  // source. A copy is used only if its own hash checks out.
-  const copies=fetch(new URL('rigs/manifest.json',gameRoot)).then(r=>r.ok?r.json():{rigs:{}}).catch(()=>({rigs:{}}));
+  // source. A copy is used only if its own hash checks out. A manifest that
+  // never answers counts as none, so a stalled request cannot hold the yard.
+  const copies=fetch(new URL('rigs/manifest.json',gameRoot),{signal:AbortSignal.timeout?.(20000)}).then(r=>r.ok?r.json():{rigs:{}}).catch(()=>({rigs:{}}));
   async function cached(url,expect){
     const store=await globalThis.caches?.open(rigCache).catch(()=>null);
     const hit=await store?.match(url);
