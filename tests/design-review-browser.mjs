@@ -609,6 +609,10 @@ try {
   await page.locator('.selrow[data-id="environment.bellwater-mobile-service-corridor-four-corner-transfer"]').click();
   const bellwaterConcept = page.locator('[data-environment-concept="site_quest_location_mobile_service_corridor"]');
   await bellwaterConcept.waitFor({ state: 'visible', timeout: 30_000 });
+  await page.waitForFunction(() => {
+    const image = document.querySelector('[data-environment-concept="site_quest_location_mobile_service_corridor"] img');
+    return Boolean(image?.complete && image.naturalWidth > 0);
+  }, null, { timeout: 30_000 });
   const bellwaterUi = await page.evaluate(() => {
     const concept = document.querySelector('[data-environment-concept="site_quest_location_mobile_service_corridor"]');
     const image = concept?.querySelector('img');
