@@ -343,6 +343,16 @@ export const puzzles=Object.freeze([
     rings:[{label:'Blank',faces:['the northern blank','the middle blank','the southern blank']},{label:'Filled with',faces:['a channel','a cove','a spring']}],
     clue:'The inland tide moved the reef nearest the low fields, in the south, and the mistake was a channel drawn across it.',
     answer:[2,0]},
+  {id:'weight-shelf',kind:'ledger',title:'Taro Glen’s Weight Shelf',region:'Pale Measure',
+    lore:'Taro Glen’s smallest mouse sat on a merchant’s weights and would not move. The Assize counted them out.',
+    rows:[{label:'Honest weights on the shelf',value:23},{label:'Weights carrying Merrin’s cinnamon',value:4},{label:'Weights the mouse sat on',value:null}],
+    total:{label:'Weights on the merchant’s shelf',value:35},unit:'weights',
+    clue:'Every weight on the shelf was honest, one of Merrin’s, or one the mouse sat on.',answer:8},
+  {id:'three-noons',kind:'dial',title:'Dov Hearn’s Three Noons',region:'White Meridian',
+    lore:'Dov Hearn carries one sun clock between three towns that each start noon at a different mark. Set the rings to the town whose noon begins earliest, and its mark.',
+    rings:[{label:'Town',faces:['the hill town','the well town','the river town']},{label:'Noon begins at',faces:['the first mark','the second mark','the third mark']}],
+    clue:'The well town lies furthest east, so its noon starts first, at the first mark.',
+    answer:[1,0]},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
