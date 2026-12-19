@@ -1,0 +1,88 @@
+// Side quests, batch nine: Cairnmarket. The Penny Mourners, where a penny
+// buys a mourner and a second penny buys a name for the dead to travel under.
+
+export default [
+  {id:'side:the-sixth-stool',title:'The Sixth Stool',region:'Cairnmarket',
+    giver:'belda_strake',requires:['story:penny-for-a-name'],
+    lore:'Belda Strake rents five mourners’ stools and keeps the sixth for a debtor who paid ahead. Since Edrin Sowle’s wake, three debtors have paid ahead for the same sixth stool.',
+    before:[['Belda Strake','One stool, kept for whoever paid ahead. Three people paid for it this month. A wake has one sixth stool. Somebody is going to be mourned standing up.']],
+    steps:[{do:'puzzle',puzzle:'six-stools'},{do:'win',count:3,opponent:'pallid_sexton'},{do:'choose'}],
+    choice:{prompt:'All three paid in good coin and all three are still alive.',
+      options:[
+        {id:'three-stools',label:'Make two more stools, and keep all three',
+          after:[['Belda Strake','Eight stools now, three of them kept. The Penny Mourners have never been so busy waiting.']]},
+        {id:'share-one',label:'Keep one stool, shared, and mourn the three together when the time comes',
+          after:[['Belda Strake','One stool for three. They met each other at my door and have taken to having tea. They argue about who goes first.']]}]},
+    after:[['Belda Strake','A seat kept for the dead fills up with the living who are afraid of being forgotten.']],
+    reward:{marks:350,artifact:'H00323'}},
+
+  {id:'side:a-refund-for-a-missed-wake',title:'A Refund for a Missed Wake',region:'Cairnmarket',
+    giver:'marn_bodkin',requires:['side:the-sixth-stool'],
+    lore:'Marn Bodkin paid for his own wake, missed it through illness, and wants the fee returned. The Penny Mourners say the wake was held and the mourners paid, so the money is spent.',
+    before:[['Marn Bodkin','They mourned me while I lay in bed with a fever. I recovered. I want my pennies back, or a second wake I can attend.']],
+    steps:[{do:'win',count:3,opponent:'wreath_sifter'},{do:'timed',seconds:60,opponent:'tally_corpse'},{do:'choose'}],
+    choice:{prompt:'The mourners who sat his wake remember him fondly and have no pennies left.',
+      options:[
+        {id:'second-wake',label:'Hold a second wake, with Marn in the room',
+          after:[['Marn Bodkin','I sat at my own wake. They said kind things to my face. It was the best evening of my life. I did not ask for the pennies again.']]},
+        {id:'refund-in-kind',label:'Refund him in kind: the mourners will sit with him when he is ill',
+          after:[['Marn Bodkin','Six mourners come when I have a cough. They knit and gossip. I have never been less ill.']]}]},
+    after:[['Marn Bodkin','A wake you miss is still paid for. Better to be there.']],
+    reward:{marks:350,artifact:'H00298'}},
+
+  {id:'side:a-sixth-cup-on-credit',title:'A Sixth Cup on Credit',region:'Cairnmarket',
+    giver:'iva_suttle',requires:['side:a-refund-for-a-missed-wake'],
+    lore:'Iva Suttle pours a sixth cup of tea on credit at every wake. In winter it freezes before the kettle boils. This winter something has been drinking it before it can freeze.',
+    before:[['Iva Suttle','The sixth cup is for whoever cannot pay. It freezes, always. Now it is empty by the time the kettle sings, and there is frost on the rim.']],
+    steps:[{do:'win',count:3,opponent:'rime_ferret'},{do:'win',count:2,opponent:'sleet_tusker'},{do:'choose'}],
+    choice:{prompt:'The drinker is a dead mourner who never had a penny for a name, travelling under nobody.',
+      options:[
+        {id:'give-a-name',label:'Pay a penny to give him a name to travel under',
+          after:[['Iva Suttle','We gave him a penny’s worth of name. The cup freezes again now. I think he has gone on.']]},
+        {id:'keep-pouring',label:'Keep pouring the sixth cup for him every wake',
+          after:[['Iva Suttle','He drinks it every wake. I put an extra spoon of honey in for the cold road. The mourners leave a chair out.']]}]},
+    after:[['Iva Suttle','A cup on credit is for whoever comes. Sometimes it is the dead.']],
+    reward:{marks:400,artifact:'H00275'}},
+
+  {id:'side:the-same-bent-coin',title:'The Same Bent Coin',region:'Cairnmarket',
+    giver:'ewan_prell',requires:['side:a-sixth-cup-on-credit'],
+    lore:'Ewan Prell collects the pennies, and each morning the same bent coin appears in his till, smelling of coal. Today there are two.',
+    before:[['Ewan Prell','One bent coin every morning for a year. Today two, both bent the same way, both smelling of the kiln. I am frightened of what three means.']],
+    steps:[{do:'win',count:3,opponent:'satchel_jack'},{do:'timed',seconds:55,opponent:'cairn_maggot'},{do:'choose'}],
+    choice:{prompt:'The coins come from a coal porter who died owing a penny and has started paying for his brother too.',
+      options:[
+        {id:'clear-the-debt',label:'Mark both debts paid in the Mourners’ book',
+          after:[['Ewan Prell','Both names are crossed through in red. No coins this morning. I miss the smell, a bit.']]},
+        {id:'give-them-a-wake',label:'Spend the coins on a wake for the two brothers',
+          after:[['Ewan Prell','Two pennies, two names, one wake. The Mourners sat for them. The till has been clean since.']]}]},
+    after:[['Ewan Prell','A debt the dead are still paying should be forgiven by the living. I will come with you and count your takings.']],
+    reward:{marks:400,artifact:'H00276',recruit:'ewan_prell'}},
+
+  {id:'side:a-confession-in-the-cane',title:'A Confession in the Cane',region:'Cairnmarket',
+    giver:'sidra_weft',requires:['side:the-same-bent-coin'],
+    lore:'Sidra Weft canes the mourners’ seats. She wove a debtor’s confession into the cane, readable only by holding the seat to a lamp. The debtor’s widow has bought the seat.',
+    before:[['Sidra Weft','He asked me to weave it so it would be said and never heard. His widow bought the stool at auction. If she holds it to the lamp, she will know.']],
+    steps:[{do:'escort',id:'ewan_prell',floors:2},{do:'win',count:3,opponent:'clasp_burr'},{do:'choose'}],
+    choice:{prompt:'The confession is that he left her nothing because he had given it all to their son’s creditors, to keep the son out of prison.',
+      options:[
+        {id:'tell-her',label:'Tell her about the cane',
+          after:[['Sidra Weft','She held it to the lamp and read it twice. She sat on it afterwards, and wept, and said he was a fool, and she loved him.']]},
+        {id:'reweave',label:'Reweave the seat plain, and keep the old cane',
+          after:[['Sidra Weft','Her stool is plain now. The confession is rolled in my box. If she ever asks, it is hers.']]}]},
+    after:[['Sidra Weft','What you weave into a seat, somebody ends up sitting on.']],
+    reward:{marks:450,artifact:'H00299'}},
+
+  {id:'side:a-wet-paw-on-the-empty-stool',title:'A Wet Paw on the Empty Stool',region:'Cairnmarket',
+    giver:'orlo_fenwick',requires:['side:a-confession-in-the-cane'],
+    lore:'Orlo Fenwick ushers the wakes. A visitor once left a wet paw mark on the empty stool, and Orlo locked it in the coal shed. The coal shed has started dripping.',
+    before:[['Orlo Fenwick','I locked the paw print in with the stool. That was a year ago. Now the shed drips, and the drip walks.']],
+    steps:[{do:'win',count:3,opponent:'stonejaw_vixen'},{do:'win',count:2,opponent:'bootlace_leveret'},{do:'choose'}],
+    choice:{prompt:'Inside the shed is a drowned fox, the pet of a child whose wake was held without it.',
+      options:[
+        {id:'open-the-shed',label:'Open the shed, and let it sit at the child’s grave',
+          after:[['Orlo Fenwick','It walked to the cairn by the market steps and lay down. The drip stopped. There is a wet patch on that cairn every morning.']]},
+        {id:'a-wake-for-it',label:'Hold a wake for the fox, on the empty stool',
+          after:[['Orlo Fenwick','A penny for a fox. The Mourners laughed, then mourned it properly. The stool is dry.']]}]},
+    after:[['Orlo Fenwick','Whoever comes to sit on the empty stool came for someone. Find out who.']],
+    reward:{marks:450,artifact:'H00322',title:'Usher of the Empty Stool'}},
+];
