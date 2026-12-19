@@ -12,5 +12,7 @@ import b010 from './b010.mjs';
 import b011 from './b011.mjs';
 import b012 from './b012.mjs';
 import b013 from './b013.mjs';
+import b014 from './b014.mjs';
+import b015 from './b015.mjs';
 
-export const batches=[b001,b002,b003,b004,b005,b006,b007,b008,b009,b010,b011,b012,b013];
+export const batches=[b001,b002,b003,b004,b005,b006,b007,b008,b009,b010,b011,b012,b013,b014,b015];
