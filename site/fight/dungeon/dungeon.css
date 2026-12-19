@@ -28,7 +28,7 @@ body.shot #help{display:none}
 #carry{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);text-align:center;pointer-events:none}
 #pack{display:grid;grid-template-columns:repeat(12,54px);gap:4px}
 #pack .slot,#provisions .slot{position:relative;display:flex;align-items:center;justify-content:center;height:40px;padding:0 3px;
-  font:9px/1.15 Inter,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);overflow:hidden}
+  font:10px/1.15 Inter,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);overflow:hidden}
 #pack .slot.empty,#provisions .slot.empty{opacity:.45}
 #pack .slot b{position:absolute;right:3px;bottom:2px;font:600 10px Inter,system-ui,sans-serif;color:var(--gold)}
 #pack .slot.found::after{content:"";position:absolute;left:3px;top:3px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
@@ -49,7 +49,7 @@ body.shot #help{display:none}
 #provisions .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:5px}
 #provisions .slot{flex-direction:column;cursor:pointer;height:54px}
 #provisions button.slot:hover{border-color:var(--gold)}
-#provisions .slot .kind{font-size:8px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+#provisions .slot .kind{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
 #provisions .slot .n{position:absolute;right:4px;bottom:3px;color:var(--gold);font-weight:600}
 #provisions .extra{margin:var(--space-7) var(--space-5) 0 0;padding:var(--space-4) var(--space-10);font:var(--type-button);letter-spacing:var(--track-button);background:transparent;color:var(--gold);border:thin solid var(--gold);cursor:pointer}
 #provisions .done{margin-top:16px;padding:10px 26px;font:600 11px Cinzel,Georgia,serif;letter-spacing:.12em;background:var(--gold);color:var(--bg);border:0;cursor:pointer}
@@ -59,7 +59,7 @@ body.shot #help{display:none}
 @media (max-width:1100px){#provisions .sides{grid-template-columns:1fr}}
 /* The stash is ten wide and shallower, so 120 slots fit without a long scroll. */
 #provisions .sides section:last-child .grid{grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:4px}
-#provisions .sides section:last-child .slot{height:42px;font-size:8px}
+#provisions .sides section:last-child .slot{height:42px;font-size:10px}
 /* Phones and tablets. The thumb stick and buttons take the foot of the
    screen, so the room status, map and belt move to the top and the keyboard
    help goes away. */

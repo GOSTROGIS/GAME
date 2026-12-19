@@ -49,7 +49,7 @@ let renderer;
 try{renderer=new T.WebGLRenderer({antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:shot});}
 catch(error){
   const note=document.createElement('p');note.id='nogl';
-  note.textContent='The Sill Yard needs WebGL 2, which this browser did not provide. Try a current browser with hardware acceleration on.';
+  note.textContent=globalThis.hollowMarchHost?'The Sill Yard could not start its graphics. Update your graphics driver, then restart the game.':'The Sill Yard needs WebGL 2, which this browser did not provide. Try a current browser with hardware acceleration on.';
   document.body.append(note);throw error;
 }
 $('stage').append(renderer.domElement);
