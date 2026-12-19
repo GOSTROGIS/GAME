@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b0908">
+<link rel="icon" href="data:,">
+<title>Hollow March Tactics</title>
+<link rel="stylesheet" href="style.css">
+<canvas id="field"></canvas>
+<div id="tags" aria-hidden="true"></div>
+<div id="hud" hidden>
+  <div id="order" aria-label="Who acts next"></div>
+  <section id="goal" class="panel"><button id="fold" aria-expanded="true"><h2></h2></button><p></p><b></b></section>
+  <nav id="tools"><button data-do="left" aria-label="Turn the view left">&#8634;</button><button data-do="right" aria-label="Turn the view right">&#8635;</button><button data-do="pace" aria-label="Speed">1&times;</button><button data-do="leave" aria-label="Leave the fight">&times;</button></nav>
+  <div id="foot"><section id="card" class="panel" hidden><img alt=""><div><h3></h3><i></i><span></span><div class="bar"><div></div></div><p></p></div></section>
+  <div id="right"><section id="note" class="panel" hidden></section><div id="menu" class="panel" role="menu" hidden></div></div></div>
+</div>
+<div id="banner" hidden aria-live="polite"><div class="panel"><h2></h2><p></p></div></div>
+<div id="say" class="panel" hidden><img alt=""><div><h3></h3><p></p></div><small>Press to go on</small></div>
+<main id="cover"><h1>Hollow March</h1><p id="status">Opening the roll&hellip;</p></main>
+<a id="home" href="../">The Hollow March</a>
+<script type="module" src="game.js"></script>
+</html>

@@ -1,0 +1,25 @@
+{
+  "mainAssemblyName": "rules",
+  "resources": {
+    "hash": "sha256-wSXyuMAP/RTy/kOnPj/cK2wui2PbUY64JkSA2YIc+Is=",
+    "jsModuleNative": {
+      "dotnet.native.8.0.34.du58nenku9.js": "sha256-zd++uYs/HwK5N/AMJNnDcrmenaOtd9QJN9H6Qn5DNkU="
+    },
+    "jsModuleRuntime": {
+      "dotnet.runtime.8.0.34.8s0kggyei6.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
+    },
+    "wasmNative": {
+      "dotnet.native.wasm": "sha256-PtCcejy9970Pkbf16VD2UghMc31qooE9R0nR44UDC1I="
+    },
+    "assembly": {
+      "rules.wasm": "sha256-OpslsddFa0LCBviJnhbio2dI1fb/W1EtP0ysyygQV8w=",
+      "System.Linq.wasm": "sha256-MjxUfLOPnefcw2Bw6FPAfdaeT0J1KDU1aeruOvFg/J8=",
+      "System.Private.CoreLib.wasm": "sha256-R3oNLtaCm7oVtr7lqzkj6tcmjK80WzDtplafe8iFjiM=",
+      "System.Runtime.InteropServices.JavaScript.wasm": "sha256-tmXsADziGx0RXjzJt/52W9VZNEn/CS5ewmQ9ddFGIqE="
+    }
+  },
+  "cacheBootResources": true,
+  "debugLevel": 0,
+  "linkerEnabled": true,
+  "globalizationMode": "invariant"
+}

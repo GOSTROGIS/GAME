@@ -1,0 +1,3 @@
+# Finished files, served exactly as they are. The models are small, so they stay in Git and need no LFS download to build the site.
+* -text
+*.glb -filter -diff -merge -text
