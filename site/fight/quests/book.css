@@ -12,6 +12,9 @@ h1{margin:var(--read-gap) 0 0;font:var(--read-display);letter-spacing:var(--trac
   display:inline-flex;align-items:center;background:var(--option-bg);border:thin solid var(--border-hairline)}
 #tabs button[aria-selected=true],#graph-filter button[aria-pressed=true]{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge)}
 #tabs a{margin-left:auto}
+#tabs a + a{margin-left:0}
+#detail a.solve{min-height:var(--read-control-h);padding:0 var(--read-pad);display:inline-flex;align-items:center;font:var(--read-button);letter-spacing:var(--track-card);text-decoration:none;color:var(--gold-btn-ink);background:var(--gold-btn-bg);border:thin solid var(--gold-btn-edge)}
+#detail a.solve:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
 button:focus-visible,a:focus-visible,.quest:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
 main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) var(--read-col);gap:var(--read-pad)}
 #list,#graph,#detail{min-height:0;overflow:auto;background:var(--panel);border:thin solid var(--border-hairline);padding:var(--read-pad)}
@@ -54,4 +57,14 @@ svg .node.locked text{fill:var(--text-muted)}
 svg .node{cursor:pointer}
 svg .node:focus-visible rect{stroke:var(--state-focus-ring)}
 svg .lane{font:var(--read-label);fill:var(--text-label);letter-spacing:var(--track-eyebrow)}
-@media (max-width:var(--breakpoint-narrow)){main{grid-template-columns:1fr}#detail{min-height:var(--hud-col-side)}}
+/* Media queries cannot read custom properties, so the narrow breakpoint is
+   written out here at the value of --breakpoint-narrow. On a narrow screen
+   the page scrolls as one column and the chosen quest comes first. */
+@media (max-width:1100px){
+  html,body{height:auto}
+  main{display:flex;flex-direction:column}
+  #list,#graph,#detail{overflow:visible}
+  #detail{order:-1;min-height:0}
+  #graph-scroll{overflow:auto;max-height:70vh}
+  #tabs a{margin-left:0}
+}

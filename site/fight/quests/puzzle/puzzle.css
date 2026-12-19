@@ -1,0 +1,38 @@
+/* The puzzle table. Built on the quest book's sheet and the design-system
+   tokens, so the table reads and scales like the book. */
+#detail h3{margin:var(--read-pad) 0 var(--read-gap);font:var(--read-title);color:var(--text-display)}
+#detail:focus{outline:none}
+/* The table needs room for the bells and rings, so the puzzle gets the wide
+   column and the list the narrow one. */
+main{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+.ring{flex:1 1 calc(var(--read-slot) * 4);min-width:0}
+.ring output{flex:1;min-width:0}
+#tabs a + a{margin-left:0}
+.clues{margin:var(--read-gap) 0;padding-left:var(--space-9);font:var(--read-body)}
+.clues li{margin:0 0 var(--space-2)}
+.bells,.rings{display:flex;flex-wrap:wrap;gap:var(--read-gap);margin:var(--read-gap) 0}
+.bells button,.ring button,#detail button.plain,#detail button.primary{min-height:var(--read-control-h);min-width:var(--read-control-h);
+  padding:0 var(--read-pad);cursor:pointer;font:var(--read-button);letter-spacing:var(--track-card);color:var(--text-body);
+  display:inline-flex;align-items:center;justify-content:center;gap:var(--read-gap);background:var(--option-bg);border:thin solid var(--border-hairline)}
+.bells button:hover,.ring button:hover,#detail button.plain:hover{background:var(--option-bg-hover)}
+#detail button.primary{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge);margin:var(--read-gap) 0}
+#detail button:disabled{opacity:.55;cursor:default}
+.bells kbd{font:var(--read-key);padding:0 var(--space-2);background:var(--kbd-bg);border:thin solid var(--kbd-edge);box-shadow:var(--shadow-kbd)}
+#detail .peal{display:flex;flex-wrap:wrap;gap:var(--read-gap);list-style:none;margin:var(--read-gap) 0;padding:0}
+.peal li{min-width:var(--read-slot);min-height:var(--read-control-h);display:flex;align-items:center;justify-content:center;padding:0 var(--read-gap);
+  font:var(--read-meta);color:var(--text-muted);background:var(--surface-inset);border:thin solid var(--border-hairline)}
+.peal li.rung{color:var(--text-label);border-color:var(--border-accent)}
+.ledger{border-collapse:collapse;margin:var(--read-gap) 0;width:100%;max-width:var(--panel-min-w)}
+.ledger th,.ledger td{padding:var(--read-gap) var(--read-pad);font:var(--read-body);text-align:left;border-bottom:thin solid var(--border-interior)}
+.ledger td{text-align:right;font:var(--read-count);color:var(--text-display)}
+.ledger tfoot th,.ledger tfoot td{color:var(--text-label);border-top:thin solid var(--border-accent);border-bottom:none}
+.ledger input{width:calc(var(--read-slot) * 1.5);min-height:var(--read-control-h);text-align:right;font:var(--read-count);
+  color:var(--text-display);background:var(--surface-inset);border:thin solid var(--border-accent);padding:0 var(--read-gap)}
+.ring{display:flex;flex-direction:column;gap:var(--space-2);padding:var(--read-gap);background:var(--surface-inset);border:thin solid var(--border-hairline)}
+.ring > div{display:flex;align-items:center;gap:var(--read-gap)}
+.ring output{min-width:calc(var(--read-slot) * 2);text-align:center;font:var(--read-title);color:var(--text-display)}
+.ring:focus-visible,.ledger input:focus-visible,#detail button:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
+.solved{margin:var(--read-pad) 0;padding:var(--read-gap) var(--read-pad);background:var(--learned-bg);border-left:thin solid var(--growth)}
+.solved a{font:var(--read-button);color:var(--text-label)}
+
+@media (max-width:1100px){main{display:flex}}

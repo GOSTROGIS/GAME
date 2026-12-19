@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="../../../icon.svg">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The puzzle table · The Sill Yard</title>
+  <link rel="stylesheet" href="../../../design-system/tokens/fonts.css">
+  <link rel="stylesheet" href="../../../design-system/tokens/colors.css">
+  <link rel="stylesheet" href="../../../design-system/tokens/typography.css">
+  <link rel="stylesheet" href="../../../design-system/tokens/spacing.css">
+  <link rel="stylesheet" href="../../../design-system/tokens/effects.css">
+  <link rel="stylesheet" href="../../../design-system/tokens/screen.css">
+  <link rel="stylesheet" href="../book.css">
+  <link rel="stylesheet" href="puzzle.css">
+</head>
+<body>
+  <header>
+    <p class="kicker">The quest book</p>
+    <h1>The puzzle table</h1>
+    <p id="tally"></p>
+    <nav id="tabs">
+      <a href="../" id="to-book">Back to the quest book</a>
+      <a href="../../courtyard/" id="back">Back to the yard</a>
+    </nav>
+  </header>
+  <main>
+    <section id="list" aria-label="Puzzles"></section>
+    <article id="detail" aria-live="polite"></article>
+  </main>
+  <script type="module" src="puzzle.js"></script>
+</body>
+</html>

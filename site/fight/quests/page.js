@@ -5,6 +5,7 @@ import { standing, stepOf, isDone, layers } from './engine.mjs';
 import { catalogue, loadRecord, saveRecord, syncWithMap, answer } from './book.mjs';
 import { acts, allRoutes, routeQuest } from './story.mjs';
 import { regionsOrder } from './side.mjs';
+import { puzzleById } from './puzzles.mjs';
 import { createMusic, scenes } from '../music.mjs';
 
 // The quest book for the save's own character. ?quest= opens one quest.
@@ -84,7 +85,7 @@ const stepText=s=>{
     case 'artifact':return `Find ${s.count} artifacts`;
     case 'escort':return `Clear ${s.floors} floors with ${nameOf(s.id)} walking with you`;
     case 'visit':return `Walk to ${s.region} on the March map`;
-    case 'puzzle':return 'Solve it in the quest book';
+    case 'puzzle':return `Solve ${puzzleById(s.puzzle)?.title??'the puzzle'} at the puzzle table`;
     case 'choose':return 'Decide';
   }
 };
@@ -111,6 +112,10 @@ function detail(){
       box.append(b);
     }
     d.append(box);
+  }
+  if(s==='open'&&at.step?.do==='puzzle'){
+    const a=el('a',{className:'solve',href:'puzzle/?'+new URLSearchParams({id:at.step.puzzle,quest:q.id}),textContent:'Go to the puzzle table'});
+    d.append(el('p',{},a));
   }
   if(s==='done'){
     const picked=q.choice?.options.find(o=>o.id===rec.choices[q.id]);
