@@ -80,6 +80,6 @@ export const routes=[
         {id:'carry-them-out',label:'Carry the patients out while their fevers climb',
           after:[['Sister Sile','The ward is empty. The hospice will follow their footprints now, wherever they go. Every one of them can say a cure was declared over a living body.']]}]},
     after:[['Vesper Cant','Her page never left the abbey. It went down with the stolen discharge roll, to the Smothered Kiln, the morning after the Ninth Dimming.'],
-      ['Ansa Fan','Esh of the Last Amen pleads every name on it before the Pit. I have found a loose fold in one of my fans. A living witness could breathe a different ending into it.'],
+      ['Ansa Fan','Esh of the Last Word pleads every name on it before the Pit. I have found a loose fold in one of my fans. A living witness could breathe a different ending into it.'],
       ['Vesper Cant','Then we need living witnesses. Four roads leave this abbey. Every one of them has somebody on the roll.']]},
 ];

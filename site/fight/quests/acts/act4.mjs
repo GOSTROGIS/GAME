@@ -3,7 +3,7 @@
 // misses a line of the song with no end, the kiln floor warms, and the march
 // learns that every Pit lord under the Smothered Kiln feeds on something a
 // saint of the procession left behind. Two strands of torments, either order,
-// meet at Esh of the Last Amen. Choices change the scenes that follow and
+// meet at Esh of the Last Word. Choices change the scenes that follow and
 // never what can be played.
 // Floors: [opponent, name, lore, region if not the route's own].
 
@@ -111,7 +111,7 @@ export const routes=[
         {id:'keep-the-stroke',label:'Keep the stroke, and give the baker his own hour back',
           after:[['Cyr Dial','I keep the stroke, as I promised her. The baker has his hour now, a whole one, with no rope at the end of it. He is naming the birds for his grandchildren.']]}]},
     after:[['Cyr Dial','A held hour is a debt. I will carry it myself from now on.'],
-      ['Ansa Fan','Every small mercy on this road is home. If the larger ones are home as well, come down to the Last Amen.']]},
+      ['Ansa Fan','Every small mercy on this road is home. If the larger ones are home as well, come down to the Last Word.']]},
 
   // Strand of the larger mercies.
   {id:'the-flayed-choir',name:'The Flayed Choir',region:'Hollow Abbey',requires:['the-listening-stone'],
@@ -166,10 +166,10 @@ export const routes=[
         {id:'ask-the-basin',label:'Ask the basin to say the name, once, to the woman alone',
           after:[['Sister Sile','The basin told her, and she smiled, and she has told nobody else. The Abbess will never know it. Neither will I.']]}]},
     after:[['Sister Sile','The font is empty. Every patient she kept has climbed out of that hour and gone home wet and laughing.'],
-      ['Ansa Fan','Every larger mercy on this road is home. If the smaller ones are home as well, come down to the Last Amen. Esh has my fan.']]},
+      ['Ansa Fan','Every larger mercy on this road is home. If the smaller ones are home as well, come down to the Last Word. Esh has my fan.']]},
 
-  {id:'the-last-amen',name:'The Last Amen',region:'Smothered Kiln',requires:['the-unstruck-noon','the-drowning-font'],
-    lore:'The stolen discharge roll reached Esh of the Last Amen in the Smothered Kiln the morning after the Ninth Dimming. He pleads each name before the Pit in the dying person’s own breath, and at every answering toll their worst hour begins again. Ansa Fan has found a loose fold in his fan.',
+  {id:'the-last-amen',name:'The Last Word',region:'Smothered Kiln',requires:['the-unstruck-noon','the-drowning-font'],
+    lore:'The stolen discharge roll reached Esh of the Last Word in the Smothered Kiln the morning after the Ninth Dimming. He pleads each name before the Pit in the dying person’s own breath, and at every answering toll their worst hour begins again. Ansa Fan has found a loose fold in his fan.',
     hazard:'The great paper fan opens and closes across the court. Move when it is shut.',
     before:[['Ansa Fan','I fold the last breath of each patient into a paper fan. Esh took the roll and made his own fan out of it. There is a loose fold. A living witness could breathe a different ending into it. The march has done it before, out on the roads.'],
       ['Hesta Lyle','The song is back on the kiln floor above you. We will keep singing while you are down here. Do not let him answer at the toll.']],
@@ -177,7 +177,7 @@ export const routes=[
       ['missus_dread','The Court Silk','Missus Dread keeps the court silk of the Pit and has a throat of blue glass. She cut a tongue from the wrapping of Esh’s parcel, and it is still speaking.'],
       ['pith_adder','The Errand Imp','Pith Adder heard the cut tongue say his old name and carried it straight to the cooling pit. He wants to know what his name was. He will not ask politely.'],
       ['garn_of_the_quench','The Speaking Tongue','Garn of the Quench is the kiln warden, one white eye boiling under a heavy lid. He put the speaking tongue in his own mouth, and now it pleads for him.'],
-      ['esh_of_the_last_amen','The Last Amen','Esh of the Last Amen is a spare, wingless devil in a black court gown, three lips pressed together under his thumb. His inverted halo spreads behind his shoulders into the ribs of a great paper fan made of the stolen discharge roll.']],
+      ['esh_of_the_last_amen','The Last Word','Esh of the Last Word is a spare, wingless devil in a black court gown, three lips pressed together under his thumb. His inverted halo spreads behind his shoulders into the ribs of a great paper fan made of the stolen discharge roll.']],
     choice:{prompt:'The fan lies open on the floor of the court. Every name on the stolen roll is in its folds.',
       options:[
         {id:'breathe-new-endings',label:'Breathe a new ending into every fold yourself',
@@ -186,6 +186,6 @@ export const routes=[
           after:[['Ansa Fan','They chose their own endings. Not all of them are kind, and not all of them are brave. All of them are theirs.']]},
         {id:'close-the-fan',label:'Fold the fan shut and give it back to Ansa to keep',
           after:[['Ansa Fan','The fan is mine again and it is closed. Nobody pleads in their own breath any more. I will open it only to fold in new breaths, the way it was meant.']]}]},
-    after:[['Esh of the Last Amen','You have taken every hour we were keeping. All but one. The Pit was named for it before any of us knelt here.'],
+    after:[['Esh of the Last Word','You have taken every hour we were keeping. All but one. The Pit was named for it before any of us knelt here.'],
       ['Ansa Fan','The ninth stroke. One bell, and nobody knows where it hangs. Every lord under the kiln has lost its hour except that one, and the Pit has started looking for the bell.']]},
 ];

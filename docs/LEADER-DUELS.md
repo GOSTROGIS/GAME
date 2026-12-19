@@ -198,7 +198,7 @@ Anka won the choir by teaching the youngest singer to close a gate with a single
 
 ### Vathriel · Celebrant of the inverted mass
 
-His first congregation came willingly. He let the bereaved sit up one more night with their dead. Then he shut the doors and made the dying choose which relative should be made to watch again. The other nineteen knelt when he made a mother beg to take her child’s place and granted her both places. He still needs [Vesper Cant](#account-order_of_the_last_bed) to answer the prayers. The only soul ever to leave the mass did so inside [Mother Nacre](#account-charnel_night).
+His first congregation came willingly. He let the bereaved sit up one more night with their dead. Then he shut the doors and made the dying choose which relative should be made to watch again. The other nineteen knelt when he made a mother beg to take her child’s place and granted her both places. He still needs [Vesper Cant](#account-order_of_the_last_bed) to answer the vigils. The only soul ever to leave the mass did so inside [Mother Nacre](#account-charnel_night).
 
 <a id="account-cinder_vigil"></a>
 

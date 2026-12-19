@@ -1044,7 +1044,7 @@ export const fittings=new Map([
       {id:'case',name:'Archive cases',hp:6,damage:6,speed:-0.135,weight:13}
     ]}
   ]}],
-  ['esh_of_the_last_amen',{name:'Esh of the Last Amen',file:'esh-gear.glb',center:[0,1.561,.122],span:2.134,slots:[
+  ['esh_of_the_last_amen',{name:'Esh of the Last Word',file:'esh-gear.glb',center:[0,1.561,.122],span:2.134,slots:[
     {key:'head',label:'Fan',items:[
       {id:'bare',name:'Court fan'},
       {id:'reed',name:'Reed tips',hp:4,speed:0.113,weight:3},

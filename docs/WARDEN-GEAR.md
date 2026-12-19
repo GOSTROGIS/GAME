@@ -436,11 +436,11 @@ Seln leaves a space at the end of the binding sentence. His home in Hearthmere w
 
 ![Seln Clause in both sets from the front and back, attacking and moving](seln-gear.jpg)
 
-### [Esh of the Last Amen](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=esh_of_the_last_amen&opponent=knucklelatch)
+### [Esh of the Last Word](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=esh_of_the_last_amen&opponent=knucklelatch)
 
 Ansa found a loose fold in the advocate’s fan. The seal on it still waits for the last word of a living witness. Tips, folds and buttons add 14 health and 4 damage at 14 load. Seals, fans and pleas weigh 46.
 
-![Esh of the Last Amen in both sets from the front and back, attacking and moving](esh-gear.jpg)
+![Esh of the Last Word in both sets from the front and back, attacking and moving](esh-gear.jpg)
 
 ### [Ferran Wheal](https://gostrogis.github.io/HOLLOW-MARCH/fight/?player=ferran_wheal&opponent=knucklelatch)
 

@@ -273,7 +273,7 @@
         "name": "Derren Skim",
         "role": "Bone broth seller",
         "look": "Stockpot lid tied over his hump",
-        "story": "He recognizes the knucklebones of a friend who visits every Friday."
+        "story": "He recognizes the knucklebones of a friend who visits every Ledgerday."
       },
       {
         "id": "alix_pace",
@@ -896,7 +896,7 @@
       },
       {
         "id": "sunday_flint",
-        "name": "Sunday Flint",
+        "name": "Rest day Flint",
         "role": "Sheet dryer",
         "look": "Tall child with windblown locks",
         "story": "On wet days the sheets tell her where the departing witnesses slept."
@@ -3840,7 +3840,7 @@
       },
       {
         "id": "esh_of_the_last_amen",
-        "name": "Esh of the Last Amen",
+        "name": "Esh of the Last Word",
         "role": "Advocate of Perpetual Suffering",
         "look": "A spare, wingless devil in a black court gown keeps three lips pressed together with his thumb. An inverted black iron halo spreads behind his shoulders into the ribs of a great paper fan.",
         "story": "The stolen discharge roll reached Esh in the Smothered Kiln the morning after the Ninth Dimming. He pleads each name before the Pit in the dying person’s own breath. At every answering toll their worst hour begins again. Ansa has found a loose fold in the fan. A living witness could breathe a different ending into it.",
@@ -6517,7 +6517,7 @@
         "name": "Neris Toll",
         "role": "Shrine washer",
         "look": "Wide set eyes, stained devotional sash",
-        "story": "She sells the gods’ nightly tears for the price of a prayer."
+        "story": "She sells the gods’ nightly tears for the price of a vigil word."
       },
       {
         "id": "hobry_lilt",
@@ -8139,7 +8139,7 @@
         "id": "marn_bodkin",
         "name": "Marn Bodkin",
         "role": "Stool debtor",
-        "look": "Blue lips and a clean Sunday coat",
+        "look": "Blue lips and a clean rest day coat",
         "story": "He paid for his own wake, missed it through illness and wants the fee returned."
       },
       {
@@ -8392,7 +8392,7 @@
         "name": "Tobin Clare",
         "role": "Seal peddler",
         "look": "Leathery cheeks and a fox on his shoulder",
-        "story": "He offered Min a whole month of Sundays for the wax. She wants Thursdays too."
+        "story": "He offered Min a whole month of rest days for the wax. She wants Saltdays too."
       },
       {
         "id": "jare_foxton",
@@ -9279,7 +9279,7 @@
         "name": "Len Hodges",
         "role": "Hinge oiler",
         "look": "Ragged whiskers dark with grease",
-        "story": "The door sings when he forgets to oil it. He forgets every Sunday."
+        "story": "The door sings when he forgets to oil it. He forgets every rest day."
       },
       {
         "id": "kiva_meade",
@@ -10127,7 +10127,7 @@
         "name": "Endel Mor",
         "role": "Retired chain master",
         "look": "Arms wrapped in striped wool",
-        "story": "His grandchildren climb the anchor on Sundays. He has taught them to knock before entering weather."
+        "story": "His grandchildren climb the anchor on rest days. He has taught them to knock before entering weather."
       },
       {
         "id": "merri_duce",
@@ -10351,7 +10351,7 @@
         "name": "Aret Shilling",
         "role": "Ship’s clerk",
         "look": "Tarred plait and spectacles without lenses",
-        "story": "He sold the same Thursday seven times before a bidder missed her wedding."
+        "story": "He sold the same Saltday seven times before a bidder missed her wedding."
       },
       {
         "id": "pip_talloway",
@@ -10405,7 +10405,7 @@
       {
         "id": "riali_cork",
         "name": "Riali Cork",
-        "role": "Sunday climber",
+        "role": "Rest day climber",
         "look": "Rows of tiny bells sewn to her gloves",
         "story": "She followed Tev’s rope until she saw the divers overhead looking down."
       },
@@ -11399,7 +11399,7 @@
         "name": "Roan Whitlock",
         "role": "Chapel attendant",
         "look": "A black veil wired clear of a turning cheek gear",
-        "story": "She asks the congregation to pray with their eyes open so that anyone moving against their will can be seen."
+        "story": "She asks the congregation to keep vigil with their eyes open so that anyone moving against their will can be seen."
       },
       {
         "id": "mina_plumb",
@@ -11662,7 +11662,7 @@
         "name": "Brenz Gloam",
         "role": "Late bell tuner",
         "look": "A crescent of smoked glass lodged behind one ear",
-        "story": "He delays the ninth stroke by the length of a prayer. His sister has been trying to reach the last word since winter."
+        "story": "He delays the ninth stroke by the length of a vigil word. His sister has been trying to reach the last word since winter."
       },
       {
         "id": "zella_krait",

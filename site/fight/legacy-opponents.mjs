@@ -607,7 +607,7 @@ export const legacyProfiles={
     recovery:.66
   },
   esh_of_the_last_amen:{
-    group:'bosses',catalog:'register',register:'ninth_hour',name:'Esh of the Last Amen',region:'Smothered Kiln',
+    group:'bosses',catalog:'register',register:'ninth_hour',name:'Esh of the Last Word',region:'Smothered Kiln',
     training:{vigor:1,endurance:1,dexterity:2,resolve:2,focus:4},
     move:[43, 2.44, 0, 3.22, 'Watch the scroll. Step aside as the paper unrolls toward you.', .56],
     recovery:1.08

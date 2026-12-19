@@ -145,7 +145,7 @@ export default [
     after:[['Verret the Slim','I kept people lifting stones so they would not stop grieving. I should have let them put them down.']],
     reward:{marks:450,artifact:'H00578',title:'Keeper Who Put the Stone Down'}},
 
-  // The Pit court, after the Last Amen.
+  // The Pit court, after the Last Word.
   {id:'side:signed-for-before-the-thief',title:'Signed for Before the Thief',region:'Smothered Kiln',
     giver:'sut_the_underclerk',requires:['story:the-last-amen'],
     lore:'Sut the Underclerk signed for Esh’s parcel before the thief reached the kiln. The parcel is gone and Esh’s fan is folded, but Sut’s receipt book still holds lines that belong to the living.',

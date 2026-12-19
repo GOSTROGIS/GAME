@@ -624,7 +624,7 @@ The [Mirror Beetle](animation/mirror-beetle.gif) gives its warning inside the gl
 
 [Vellum Wolf](animation/vellum-wolf.gif) · Leave the line of the silk tongue when the paper throat swells. The wolf exhales on frame 45.
 
-[Esh of the Last Amen](animation/esh-of-the-last-amen.gif) · The discharge roll unfurls on frame 43. Follow the edge of the paper.
+[Esh of the Last Word](animation/esh-of-the-last-amen.gif) · The discharge roll unfurls on frame 43. Follow the edge of the paper.
 
 [Impact frames](yard-vellum-wolf.jpg) · [Player views](yard-vellum-wolf-players.jpg)
 
@@ -888,7 +888,7 @@ Gold roads run out along both horns. Cross the lane as the second hoof lands. Co
 
 [Strike](animation/maw-behind-mercy.gif) · [Four views](../site/model-catalog/views/cast-maw_behind_mercy.webp)
 
-The Maw had kept a whole street in the dark half of the sun. Seven hands passed out a single unbroken loaf. One family offered a prayer. Kessa spoke over them, counting mouths until the hands withdrew. She kept the ticket. The signature was hers.
+The Maw had kept a whole street in the dark half of the sun. Seven hands passed out a single unbroken loaf. One family offered a vigil word. Kessa spoke over them, counting mouths until the hands withdrew. She kept the ticket. The signature was hers.
 
 The fingers part around a dark sun. Move sideways before the middle hands close. Contact falls on frame 51 at 24 fps.
 
@@ -3706,7 +3706,7 @@ Watch his eyes leave the birthday card. Contact falls on frame 50 at 24 fps.
 
 [Strike](animation/len-hodges.gif) · [Four views](../site/model-catalog/views/register-len_hodges.webp) · [Face study](len-hodges-face.jpg)
 
-Len oils every hinge in the chapel on Saturday night except the one nearest the choir. On Sunday he opens the door a finger’s breadth and waits for the note.
+Len oils every hinge in the chapel on Bellday night except the one nearest the choir. On rest day he opens the door a finger’s breadth and waits for the note.
 
 The hinges sing as the door turns. Slip past the open edge before the ring falls. Contact falls on frame 48 at 24 fps.
 
@@ -3774,7 +3774,7 @@ Count the four rows. When the last slides across, slip behind the hanging bell. 
 
 [Strike](animation/petrel-wick.gif) · [Four views](../site/model-catalog/views/register-petrel_wick.webp) · [Face study](petrel-wick-face.jpg)
 
-Petrel held the last note until the boy at the rail nodded. He had counted two fathoms under the keel and understood why she had left out the amen.
+Petrel held the last note until the boy at the rail nodded. He had counted two fathoms under the keel and understood why she had left out the closing word.
 
 The sounding line swings out and three notes travel down the shoal. Step across her line of sight on the first note. Contact falls on frame 46 at 24 fps. The next two notes echo on frames 52 and 57.
 
@@ -4698,7 +4698,7 @@ Pass the paired rings before the refrain starts again. Contacts fall on frames 4
 
 [Strike](animation/lys-buckle.gif) · [Four views](../site/model-catalog/views/register-lys_buckle.webp) · [Face study](lys-buckle-face.jpg)
 
-Lys sent the left shoes to the grave cart on Monday and the right shoes on Tuesday. On Wednesday a patient came to the counter wearing a pair.
+Lys sent the left shoes to the grave cart on Kindleday and the right shoes on Tideday. On Reedday a patient came to the counter wearing a pair.
 
 The empty sleeves open under the hanger. Contact falls on frame 50 at 24 fps.
 
@@ -4856,7 +4856,7 @@ Black oil climbs the glass before Ross swings the crook. Contact falls on frame 
 
 [Strike](animation/marn-bodkin.gif) · [Four views](../site/model-catalog/views/register-marn_bodkin.webp) · [Face study](marn-bodkin-face.jpg)
 
-Marn wore his Sunday coat to ask for the money back. The clerk pointed to the empty stool beside the fire and offered to start the wake again.
+Marn wore his rest day coat to ask for the money back. The clerk pointed to the empty stool beside the fire and offered to start the wake again.
 
 Marn holds up the penny from his wake. Duck aside when he turns the face away. Contact falls on frame 48 at 24 fps.
 

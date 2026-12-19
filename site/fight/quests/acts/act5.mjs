@@ -17,15 +17,15 @@ export const known={};
 
 export const routes=[
   {id:'the-ninth-stroke',name:'The Ninth Stroke',region:'Mirror-Salt Waste',requires:['the-last-amen'],
-    lore:'The Black Signal keeps its gallery on the Mirror-Salt Waste, where every sound comes back from the salt a little late. Brenz Gloam tunes the late bells there, and he delays the ninth stroke by the length of a prayer. If anyone knows where the stroke comes from, it is the man who holds it back.',
+    lore:'The Black Signal keeps its gallery on the Mirror-Salt Waste, where every sound comes back from the salt a little late. Brenz Gloam tunes the late bells there, and he delays the ninth stroke by the length of a vigil word. If anyone knows where the stroke comes from, it is the man who holds it back.',
     hazard:'The salt answers every footstep a moment late. Move on the echo, not the step.',
     before:[['Hesta Lyle','The song is whole again, and the Vigil is singing it on every kiln floor. But at the ninth hour the bricks still warm a little. The Pit is listening for the bell as hard as we are.'],
-      ['Ansa Fan','Esh said the Pit was named for it before any of them knelt there. Brenz Gloam holds the stroke back by a prayer’s length every night. Ask him what he is holding.']],
+      ['Ansa Fan','Esh said the Pit was named for it before any of them knelt there. Brenz Gloam holds the stroke back by a vigil word’s length every night. Ask him what he is holding.']],
     floors:[
       ['sable_trine','The Blue Return','Sable Trine can taste rain on a dozen tongues at once. She has tasted the ninth stroke on all of them at the same instant, and she will not say where it fell first.'],
       ['iven_coil','The Lower Gallery','Iven Coil keeps a mouthful of other people’s last words for weddings. One of them is a word somebody said as the ninth stroke rang, and it is the only clue he will not give away.'],
       ['drex_vanta','The Black Stair','Drex Vanta lets the captives count the stairs on the way out. He knows how many stairs there are between the gallery and the stroke, and the number changes every night.'],
-      ['brenz_gloam','The Late Bell Tuner','Brenz Gloam has a crescent of smoked glass lodged behind one ear. He delays the ninth stroke by the length of a prayer, and his sister has been trying to reach the last word since winter.']],
+      ['brenz_gloam','The Late Bell Tuner','Brenz Gloam has a crescent of smoked glass lodged behind one ear. He delays the ninth stroke by the length of a vigil word, and his sister has been trying to reach the last word since winter.']],
     after:[['Brenz Gloam','I hold the stroke back. I have never seen the bell. Everyone hears it at the same moment, so nobody can follow the sound. But the Pit lords each kept a piece of an hour, and every lost place on the march heard the bell before it was lost. Ask them where it was.'],
       ['Ansa Fan','Two roads, then. The Pit lords who still hold the last of the saints’ hours, and the great wanderers who carry the lost places. Take them in either order.']]},
 
@@ -245,7 +245,7 @@ export const routes=[
   {id:'where-it-hangs',name:'Where It Hangs',region:'White Meridian',requires:['the-second-fever-returns'],
     lore:'The great noon gnomon of the White Meridian once cast no shadow at all, and the dial-wardens pulled it out before anyone could ask why. Under the socket where it stood is a shaft, and at the bottom of the shaft the ninth stroke hangs: the last noon of the old sun, cast into a bell when the old world took its sun apart, so that somebody would always hear it.',
     hazard:'The noon light falls straight down the shaft. Stand in your own shadow.',
-    before:[['Brenz Gloam','I have held this stroke back by the length of a prayer every night of my life, and I have never once seen the bell. My sister has been trying to reach the last word since winter. It is down there.'],
+    before:[['Brenz Gloam','I have held this stroke back by the length of a vigil word every night of my life, and I have never once seen the bell. My sister has been trying to reach the last word since winter. It is down there.'],
       ['Hesta Lyle','The whole Vigil is singing on the kiln floor, every line. Whatever you find, we are listening.']],
     floors:[
       ['nara_shale','The Hollow Slab','Nara can hear a hollow in a salt slab big enough to shelter a lizard. She has heard a hollow under the dial field big enough to shelter a noon.'],
