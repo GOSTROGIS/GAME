@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "rules",
   "resources": {
-    "hash": "sha256-UV+HEWl5FdOIaMXuQInnCRM0kZVFHhuFCwUVvWXOkpE=",
+    "hash": "sha256-a7cxor4+r5rlfNhqDJYG4IdC4gyrqxgGqxpOpJ8KNpw=",
     "jsModuleNative": {
       "dotnet.native.8.0.34.du58nenku9.js": "sha256-zd++uYs/HwK5N/AMJNnDcrmenaOtd9QJN9H6Qn5DNkU="
     },
@@ -9,10 +9,10 @@
       "dotnet.runtime.8.0.34.8s0kggyei6.js": "sha256-yfeZF+44sm5Vmntzx5cJUWTQnreqOew1wNJPII7IWP4="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-+M7r7cKgLFhSMCWk58uYKmcCGbKsCvYGZvPDqFfMQEY="
+      "dotnet.native.wasm": "sha256-iUqJPTxxjbWcmjlF8iYEz6VWsDjHPDrscP+9Tn8XFv0="
     },
     "assembly": {
-      "rules.wasm": "sha256-CTBrJWYHP5cb9IVt5CS/Yc1ynYS5AzryW//+TcIRpn0=",
+      "rules.wasm": "sha256-9qFsknhRK4L1q1LcvIh2LJn6Nkctyfb1e8n4jnv51F8=",
       "System.Linq.wasm": "sha256-wQCeHlte2rC8NduB7gykFi6PMKtPVU4cIzxtuPEgkzc=",
       "System.Private.CoreLib.wasm": "sha256-GICNSGSWpRV7yN17dhPAnbt+Y5HouohHIVq2hUKmMys=",
       "System.Runtime.InteropServices.JavaScript.wasm": "sha256-t0/mB6DnXXD6V+qfPeXnoN38DOxL9HND1/DYutWsCno="
