@@ -433,6 +433,11 @@ export const puzzles=Object.freeze([
     rows:[{label:'Stones drawn for families’ cups',value:120},{label:'Stones drawn for the mules',value:45},{label:'Stones run to the fig roots',value:null}],
     total:{label:'Stones of water in the cistern each day',value:198},unit:'stones',
     clue:'Every stone of water the cistern gives goes one of three ways.',answer:33},
+  {id:'diggers-shares',kind:'ledger',title:'The Widows’ Well Book',region:'Salt Watch',
+    lore:'The widows who run the Salt Watch well count its water in cups. Each day’s draw goes to the queue at dusk, to the Watch kitchen, and the rest is poured for the diggers whose names are on the chamber wall.',
+    rows:[{label:'Cups drawn for the dusk queue',value:140},{label:'Cups sent to the Watch kitchen',value:36},{label:'Cups poured for the diggers',value:null}],
+    total:{label:'Cups the well gives each day',value:188},unit:'cups',
+    clue:'Every cup the well gives goes one of three ways.',answer:12},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
