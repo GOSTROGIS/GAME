@@ -5,12 +5,14 @@ import { standing, stepOf, isDone, layers } from './engine.mjs';
 import { catalogue, loadRecord, saveRecord, syncWithMap, answer } from './book.mjs';
 import { acts, allRoutes, routeQuest } from './story.mjs';
 import { regionsOrder } from './side.mjs';
+import { createMusic, scenes } from '../music.mjs';
 
 // The quest book for the save's own character. ?quest= opens one quest.
 const params=new URLSearchParams(location.search);
 const $=id=>document.getElementById(id);
 const store=createStore(storage);
 const save=store.load();
+createMusic({storage}).play(scenes.book);
 const fighter=character;
 const book=catalogue();
 let rec=loadRecord(storage,fighter);

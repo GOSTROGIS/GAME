@@ -33,6 +33,7 @@ import { createWardrobe } from '../gear-ui.mjs';
 import { createGrowth } from '../growth.mjs';
 import { battleStats } from '../stats.mjs';
 import { ownedSet } from '../save.mjs';
+import { createMusic, fightPiece, heatOf, scenes } from '../music.mjs';
 
 // The Sill Yard courtyard: the hub the game opens into. The character of the
 // save being played walks one room in the region's own weather and light, and
@@ -102,6 +103,9 @@ rigs.viewOrStandIn(wearer,{arts:true}).then(async v=>{stage='dress';me=v;actorsR
 
 const store=createStore(storage);
 const save=store.load();
+const music=createMusic({storage});
+music.play(scenes.yard);
+globalThis.yardMusic=music;
 if(grantKit(save,wearer))store.write(save);
 
 // The followers in the save's three slots walk behind the character and
@@ -250,6 +254,7 @@ async function startDuel(key,tier=1){
   Object.assign(theirs,{x:ring.x+1.8,z:ring.z,angle:-Math.PI/2});
   escort.place(mine,half);escort.enter(duel);
   duel.foeId=key;
+  fightPiece(key,opponents[key].region).then(p=>{if(duel?.foeId===key)music.play(p);});
   paused=false;keys.clear();
   $('duel-me').textContent=fighters[wearer].name;$('duel-foe').textContent=opponents[key].name;
   $('duel-hud').hidden=false;document.body.classList.add('dueling');
@@ -267,7 +272,7 @@ function challenge(){
   const tier=Math.max(1,Math.min(4,Number(params.get('tier'))||1));
   api.goto('duel');foe=key;startDuel(key,tier);
 }
-let duelStarted=0;
+let duelStarted=0,musicClock=0;
 function endDuel(){
   const mine=duel.actors[0],theirs=duel.actors.find(a=>a.side==='foes');
   escort.leave(duel);
@@ -285,6 +290,7 @@ function endDuel(){
   }else toast(duel.phase==='lost'?'You yield the ring. Nothing is lost.':'You step out of the ring.');
   explorer.x=mine.x;explorer.z=mine.z;explorer.angle=mine.angle;explorer.clip='Idle';explorer.version++;
   if(foeView){rigs.release(foeView);foeView=null;}
+  music.sting(duel.phase==='won'?scenes.floorDone:'taken_for_now');music.play(scenes.yard);
   duel=null;$('duel-hud').hidden=true;document.body.classList.remove('dueling');
   storage.flush();
 }
@@ -344,6 +350,7 @@ function prompt(){
 const simStep=1/60;
 let debt=0;
 function frame(t,dt){
+  if(duel&&(musicClock+=dt)>.4){musicClock=0;music.heat(heatOf(duel));}
   const pad=playPad.read();device.update(pad);
   const tap=touch.read();
   const panel=document.querySelector('dialog[open]');

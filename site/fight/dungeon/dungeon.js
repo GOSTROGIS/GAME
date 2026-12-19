@@ -34,6 +34,7 @@ import { awardRun, wornRanks, wornArtifacts } from '../artifacts.mjs';
 import { createPartyAuras } from '../world/auras.mjs';
 import { arch, brazier, bloodstain, keyMesh, doorPoint, dropMesh, obstacle } from './props.mjs';
 import { drawMinimap } from './minimap.mjs';
+import { createMusic, fightPiece, regionPiece, heatOf, scenes } from '../music.mjs';
 import { openProvisions, beltText } from './provisions.mjs';
 
 // One generated floor, played room by room.
@@ -71,6 +72,7 @@ const floor=params.has('route')
 // desktop, memory when the browser refuses storage.
 const store=createStore(storage);
 const save=store.load();
+const music=createMusic({storage});
 // The save's own character goes down, whoever it is.
 const wearer=character;
 const kitGiven=grantKit(save,wearer);
@@ -272,6 +274,9 @@ async function enterRoom(fromRoom){
   for(const v of views.values())release(v);
   views=new Map();fight=null;
   const awake=run.phase==='fighting';
+  // The music changes as the room is entered. The guardian brings its own
+  // piece; other rooms fight to the region's.
+  (awake?fightPiece(here.kind==='boss'?here.foes[0]?.fighterId:null,floor.region):regionPiece(floor.region)).then(p=>music.play(p));
   const job=(async()=>{
     // The Warden stands in the room at once. Foes join as their rigs arrive,
     // and the fight waits for them.
@@ -438,10 +443,12 @@ function finishFight(){
     }
     const before=found(run);
     clearRoom(run);fight=null;
+    if(run.phase!=='complete')regionPiece(floor.region).then(p=>{if(!fight)music.play(p);});
     if(here.key){const k=keyMesh(here.key);k.position.x=explorer.x+1;k.position.z=explorer.z;dressing.add(k);flickers.push(k);toast('Taken: the '+here.key.colour+' '+here.key.shape+' key');}
     else if(marks)toast('+'+marks+' marks'+(summary?' · '+summary:''));
     if(run.phase==='complete'){
       toast('The guardian falls. The floor is yours.');
+      music.sting(storyRoute&&lastStoryFloor?scenes.routeDone:scenes.floorDone);
       bank(save,run,wearer);
       // Every finished floor gives an artifact, chosen by the floor and its seed.
       const runKey=floor.story?`story:${floor.story.route}:${storyIndex}:${floor.descent}`:`descent:${seed}:${floor.region}:${floor.tier}:${descent}`;
@@ -480,6 +487,7 @@ function finishFight(){
     die(run,{x:me.x,z:me.z});
     persist();packHud();
     toast(run.bloodstain?'You fall. What you found stays where you fell.':'You fall.');
+    music.sting(scenes.fallen);
     enterRoom(null);
   }
 }
@@ -567,7 +575,10 @@ function frame(t,dt){
   world.render(t,follow.camera);
   foeBars.update(fight,follow.camera,id=>views.get(id)?.root);
   if(fight)hud();
+  // The music follows the fight, a few times a second.
+  if((musicClock+=dt)>.4){musicClock=0;music.heat(heatOf(fight,{boss:floor.rooms[run.room]?.kind==='boss'}));}
 }
+let musicClock=0;
 
 function provisions(title,note,foundList,doneLabel,onDone,extra=null){
   paused=true;keys.clear();
@@ -588,7 +599,7 @@ if(!shot&&params.get('provision')!=='0')provisions(floor.story?floor.story.name:
     packHud();
   });
 
-window.dungeon={recordMarch,saves:storage,
+window.dungeon={recordMarch,saves:storage,music,
   ready:false,run,floor,seen,
   get fight(){return fight;},escort,
   // Tests: the roll that decides whether a beaten fighter joins.

@@ -7,12 +7,16 @@ import { createSaveStore, keys } from '../platform/storage.mjs';
 import { createShell, textSizes } from '../platform/shell.mjs';
 import { createInput, prompt } from '../platform/input.mjs';
 import { fighters } from '../encounter.mjs';
+import { createMusic, scenes } from '../music.mjs';
 import { buildRoster as fillRoster, paintPortrait, groupName } from '../roster.mjs';
 
 const find=id=>document.getElementById(id);
 const slots=openSlots();
 const settings=await createSaveStore(slots.settings,{flushMs:0});
 const shell=createShell({storage:settings});
+const music=createMusic({storage:settings});
+music.play(scenes.title);
+const musicLevels=[[0,'Off'],[.4,'Quiet'],[.8,'Full']];
 const input=createInput();
 
 const places={yard:'The Sill Yard',dungeon:'Dungeon floor',hub:'March map',journal:'Field journal',lab:'Atmosphere lab'};
@@ -87,6 +91,11 @@ function refreshSettings(){
   for(const size of textSizes){
     const b=button(`${Math.round(size*100)}%`,()=>{shell.setTextScale(size);settings.flush();refreshSettings();});
     b.setAttribute('aria-pressed',String(shell.textScale===size));row.append(b);
+  }
+  const ml=find('music-levels');ml.replaceChildren();
+  for(const [level,label] of musicLevels){
+    const b=button(label,()=>{music.setVolume(level);settings.flush();refreshSettings();});
+    b.setAttribute('aria-pressed',String(Math.abs(music.volume-level)<.05));ml.append(b);
   }
   const fs=find('fullscreen');fs.hidden=!shell.features.fullscreen;
   find('fullscreen-note').textContent=shell.fullscreen?'On':'Off';

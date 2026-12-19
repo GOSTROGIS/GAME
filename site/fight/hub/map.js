@@ -8,6 +8,7 @@ import { fighters } from '../encounter.mjs';
 import { battleStats } from '../stats.mjs';
 import { readGrowth } from '../growth-store.mjs';
 import { withStory, routeById } from '../quests/story.mjs';
+import { createMusic, scenes } from '../music.mjs';
 import { loadRecord, saveRecord, syncWithMap, routeDone, report } from '../quests/book.mjs';
 
 // The March map shows the save's own character's progress. ?at= puts the
@@ -22,6 +23,7 @@ const $=id=>document.getElementById(id);
 // desktop, memory when the browser refuses storage.
 const store=createStore(storage);
 const save=store.load();
+createMusic({storage}).play(scenes.map);
 const progress=progressFor(save,fighter);
 
 // The followers walking with this character, so the March tells the same

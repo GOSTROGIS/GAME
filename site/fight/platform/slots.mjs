@@ -20,7 +20,7 @@ export const xboxFileLimit = 64 * MB;
 
 // Keys every slot shares. Everything else under hollow-march: belongs to the
 // slot being played.
-export const settingsKeys = new Set([keys.textSize, keys.whistle, 'hollow-march:last-slot:v1']);
+export const settingsKeys = new Set([keys.textSize, keys.whistle, keys.music, 'hollow-march:last-slot:v1']);
 const lastSlotKey = 'hollow-march:last-slot:v1';
 const ours = k => k.startsWith('hollow-march:');
 const bytesOf = entries => new TextEncoder().encode(JSON.stringify(entries)).length;
