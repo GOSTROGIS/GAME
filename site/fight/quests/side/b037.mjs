@@ -1,0 +1,148 @@
+// Side quests, batch thirty-seven: second pass, Cinderward, Mirror-Salt
+// Waste and Anchor Field. Each follows a first-pass quest without assuming
+// its choice.
+
+export default [
+  // Cinderward.
+  {id:'side:a-bird-for-the-next-roofer',title:'A Bird for the Next Roofer',region:'Cinderward',
+    giver:'anis_bask',requires:['side:birds-on-the-backs-of-tiles'],
+    lore:'Anis Bask paints small birds on the backs of roof tiles for the next roofer to find, and found one her grandmother painted before the foundry was sealed. Since then the roofers have started turning every old tile, and they keep finding birds.',
+    before:[['Anis Bask','Forty birds so far, in five hands. My grandmother’s crew all did it. Every roof in the old quarter is a nest. The roofers want to know whose birds are whose.']],
+    steps:[{do:'win',count:3,opponent:'chimney_ram'},{do:'win',count:2,opponent:'razorwing_moth'},{do:'choose'}],
+    choice:{prompt:'The five hands belong to the five roofers of the sealed crew. Their families still live in the old quarter.',
+      options:[
+        {id:'return-birds',label:'Show each family the birds their roofer painted',
+          after:[['Anis Bask','Five families on five roofs, turning tiles. One old man found eleven of his father’s. He painted one more beside them, badly, and laughed.']]},
+        {id:'leave-them',label:'Turn every tile back as it was, and map where each bird is',
+          after:[['Anis Bask','The birds face the rafters again, where they belong. The map hangs in the foundry. The next roofer will know where to look and leave them be.']]}]},
+    after:[['Anis Bask','A bird on the back of a tile is a hello to someone who has not been born yet.']],
+    reward:{marks:450,title:'Finder of the Sealed Crew’s Birds'}},
+
+  {id:'side:warm-enough-at-child-height',title:'Warm Enough at Child Height',region:'Cinderward',
+    giver:'nima_cinder',requires:['side:child-height'],
+    lore:'Nima Cinder takes the temperature of the cooling room twice, once at child height. Wherever the refugee children sleep now, Nima has started reading every room in the ward at child height, and most of them are too cold.',
+    before:[['Nima Cinder','Adults feel warm at shoulder height and never think about the floor. The children sleep on the floor. Half the ward is a cold room, if you are small.']],
+    steps:[{do:'win',count:3,opponent:'draft_taster'},{do:'timed',seconds:55,opponent:'flue_siphon'},{do:'choose'}],
+    choice:{prompt:'The ward can raise the children’s beds, or bring the heat down to the floor.',
+      options:[
+        {id:'raise-beds',label:'Raise every child’s bed to adult height',
+          after:[['Nima Cinder','Every small bed on blocks now. The readings match at both heights. The children climb into bed like sailors into bunks and think it is a game.']]},
+        {id:'floor-heat',label:'Run warm flue pipes along the floor of every ward',
+          after:[['Nima Cinder','Warm floors from the foundry flues. The children sleep wherever they like, and the old miners take their boots off and sigh.']]}]},
+    after:[['Nima Cinder','I read the room twice. The second reading is the one nobody else takes.']],
+    reward:{marks:450,title:'Warden of Warm Floors'}},
+
+  {id:'side:a-name-at-the-seventh-place',title:'A Name at the Seventh Place',region:'Cinderward',
+    giver:'una_tillot',requires:['side:the-seventh-cup-boils'],
+    lore:'Una Tillot chills the drinking cups in snow, and only the seventh place boils, for a miner the ward never counted. Whatever was done at the seventh place, Una has gone looking through the foundry rolls for his name.',
+    before:[['Una Tillot','The silver thimble at her throat catches the lamp. He died in the ward with no name on any bed. The foundry roll has a line scratched out the same month. I think it was him.']],
+    steps:[{do:'win',count:3,opponent:'clinker_page'},{do:'win',count:2,opponent:'mortar_lung'},{do:'choose'}],
+    choice:{prompt:'Under the scratch the name is still legible. The miner had a sister in the old quarter, still living.',
+      options:[
+        {id:'tell-sister',label:'Tell his sister, and bring her to the seventh place',
+          after:[['Una Tillot','She sat at the seventh place and drank from the cup. It was cool. She said his name, and nobody in the ward has heard it boil since.']]},
+        {id:'restore-roll',label:'Restore his name to the foundry roll',
+          after:[['Una Tillot','His name is back on the roll, in fresh ink beside the scratch. The seventh cup is cold now. I set the place anyway.']]}]},
+    after:[['Una Tillot','A ward that does not count a patient has not finished caring for him.']],
+    reward:{marks:450,title:'Sister of the Seventh Place'}},
+
+  {id:'side:a-comb-left-on-the-boiler',title:'A Comb Left on the Boiler',region:'Cinderward',
+    giver:'dravik_soot',requires:['side:a-tune-on-the-boiler'],
+    lore:'Dravik Soot’s wrench tapped out the tune his missing hand used to drum when his wife combed his hair. Whatever happened between the boiler and the ward that night, a comb has been left on the boiler’s ledge every morning since.',
+    before:[['Dravik Soot','Her comb. Tortoiseshell, with a tooth missing. It was buried with her. It is warm every morning and gone by noon. I want to keep it once, and I do not know if I am allowed.']],
+    steps:[{do:'win',count:3,opponent:'hollow_smelter'},{do:'win',count:2,opponent:'chain_stoker'},{do:'choose'}],
+    choice:{prompt:'If Dravik takes the comb, it stays. If he leaves it, it will come back each morning.',
+      options:[
+        {id:'keep-it',label:'Let Dravik keep the comb',
+          after:[['Dravik Soot','It is in my breast pocket. It stays warm. The boiler ledge is empty in the mornings now. I think she meant me to have it.']]},
+        {id:'leave-it',label:'Let Dravik leave it on the ledge each morning',
+          after:[['Dravik Soot','It comes every morning. I say good morning to it. My wrench taps the tune at night. Nobody in the yard minds.']]}]},
+    after:[['Dravik Soot','Nine years. A man can be married to a comb on a boiler for a long time.']],
+    reward:{marks:450,title:'Fitter Who Keeps the Comb'}},
+
+  {id:'side:nine-signatures-for-a-lullaby',title:'Nine Signatures for a Lullaby',region:'Cinderward',
+    giver:'reva_sinter',requires:['side:a-pantry-with-an-address'],
+    lore:'Reva Sinter fosters nine ash children, and the hospice once listed a pantry as their guardian. Whatever the register says now, a tenth child has turned up at Reva’s door, humming the same lullaby, whom Reva has never seen.',
+    before:[['Reva Sinter','The hyena tips back her white mane. She knows the lullaby. All of it. I made it up myself, for the nine. I never sang it outside these walls.']],
+    steps:[{do:'win',count:3,opponent:'recess_hound'},{do:'win',count:2,opponent:'splinter_doe'},{do:'choose'}],
+    choice:{prompt:'The nine taught it to her, through the pantry wall, on nights she slept in the alley behind it.',
+      options:[
+        {id:'take-her-in',label:'Have Reva take the tenth child in',
+          after:[['Reva Sinter','Ten now. The tenth sings the lullaby louder than the others. I wrote another verse, for her.']]},
+        {id:'nine-decide',label:'Let the nine decide whether she joins them',
+          after:[['Reva Sinter','They voted with their hands up and nobody against. They gave her the warm corner by the pantry wall, where they used to sing to her.']]}]},
+    after:[['Reva Sinter','A lullaby goes where it is needed. I did not know it could go through a wall.']],
+    reward:{marks:500,title:'Fosterer of the Tenth'}},
+
+  // Mirror-Salt Waste.
+  {id:'side:the-recipe-in-the-margin',title:'The Recipe in the Margin',region:'Mirror-Salt Waste',
+    giver:'idra_keat',requires:['side:a-recipe-for-burning-silver'],
+    lore:'Idra Keat reads raised ink with blank white eyes, and found the recipe for burning silver off mirrors. Whatever was said to Ulan Wroth or to the court, Idra has found the same recipe pressed into the margin of a dozen other court papers, in a different hand.',
+    before:[['Idra Keat','Twelve papers, one hand, not Ulan’s. Someone is teaching the recipe through the court’s own records. I can read it. Most of the clerks cannot. That is why it is safe there.']],
+    steps:[{do:'win',count:3,opponent:'sealed_mirror_bearer'},{do:'win',count:2,opponent:'mirror_beetle'},{do:'choose'}],
+    choice:{prompt:'The hand belongs to a court clerk who lost a brother behind a mirror and wants every mirror on the Waste stripped.',
+      options:[
+        {id:'speak-to-clerk',label:'Have Idra speak to the clerk alone',
+          after:[['Idra Keat','We talked a long time. He has stopped pressing the recipe. He reads to me now, in the evenings, from papers I cannot feel. His brother is in all of them.']]},
+        {id:'smooth-margins',label:'Have Idra smooth every raised recipe out of the margins',
+          after:[['Idra Keat','I pressed each one flat with a warm iron. The court records are quiet again. The clerk knows I found them. He has not started again.']]}]},
+    after:[['Idra Keat','A blind reader sees what is pressed. Some people forget the paper keeps it.']],
+    reward:{marks:450,title:'Reader of Pressed Margins'}},
+
+  {id:'side:a-pane-with-no-flaw',title:'A Pane with No Flaw',region:'Mirror-Salt Waste',
+    giver:'ulan_wroth',requires:['side:a-shade-easier-to-strip'],
+    lore:'Ulan Wroth made every replacement pane a shade easier to strip. Whatever he did with Cyr Malvek’s order, the court has asked Ulan to train an apprentice, and Ulan does not know whether to teach the shade.',
+    before:[['Ulan Wroth','If I teach it, the next silversmith carries my secret. If I do not, the next silversmith makes panes nobody can strip, and the people behind them stay behind them.']],
+    steps:[{do:'win',count:3,opponent:'needle_pilgrim'},{do:'timed',seconds:55,opponent:'salt_veil_strider'},{do:'choose'}],
+    choice:{prompt:'The apprentice already knows. She has watched Ulan for a year and asked why.',
+      options:[
+        {id:'teach-why',label:'Have Ulan teach her the shade and the reason for it',
+          after:[['Ulan Wroth','She knows the shade and the reason. She makes it a little better than I do. The secret is safer with two of us than with one.']]},
+        {id:'let-her-choose',label:'Have Ulan teach the craft, and let her decide about the shade herself',
+          after:[['Ulan Wroth','I taught her silvering and told her what I do, and why, and stopped there. Her first pane was a shade easier to strip. She did not ask permission.']]}]},
+    after:[['Ulan Wroth','A flaw on purpose is a door left on the latch. Someone should always know where the doors are.']],
+    reward:{marks:450,title:'Silversmith of the Latched Pane'}},
+
+  {id:'side:the-wagoner-tapped-back',title:'The Wagoner Tapped Back',region:'Mirror-Salt Waste',
+    giver:'yevra_glass',requires:['side:a-rhythm-sold-as-a-dance'],
+    lore:'Yevra Glass traced a wagoner’s rhythm for help and sold it as a dance to the Black Signal. Whatever was tapped or told, the wagoner behind the glass has started tapping a new rhythm, faster, from further east.',
+    before:[['Yevra Glass','The fracture across her eyes catches the light. He is walking east with the boots. He taps every night, further away. I think he is telling us where they are going.']],
+    steps:[{do:'win',count:3,opponent:'horizon_kneeler'},{do:'win',count:2,opponent:'caravan_of_one'},{do:'choose'}],
+    choice:{prompt:'The rhythm is a count of steps, east, with a pause at each well.',
+      options:[
+        {id:'map-it',label:'Have Yevra map the count as a route on the salt',
+          after:[['Yevra Glass','A route of wells, drawn from his tapping. It ends at a place on the Waste nobody has charted. The caravans have started to follow it.']]},
+        {id:'dance-it',label:'Teach the new rhythm to the dancers so the whole Signal can read it',
+          after:[['Yevra Glass','They dance it every night now, knowing what it means. Each step is his. When he stops, they will know where he arrived.']]}]},
+    after:[['Yevra Glass','I sold a cry for help as a dance. I am trying to make the dance help.']],
+    reward:{marks:450,title:'Witness of the Eastward Count'}},
+
+  // Anchor Field.
+  {id:'side:strongbox-soup-for-the-field',title:'Strongbox Soup for the Field',region:'Anchor Field',
+    giver:'burnie_vell',requires:['side:soup-bones-in-the-strongbox'],
+    lore:'Burnie Vell packed the crew’s soup bones in the captain’s strongbox before it was sunk. Whatever became of the deeds, the divers have started bringing up other sunk boxes and asking Burnie what is in them.',
+    before:[['Burnie Vell','Eleven boxes on my galley step, all locked, all from the old fleet. Some of them smell of soup. Some of them do not. I am a cook, not a locksmith.']],
+    steps:[{do:'win',count:3,opponent:'keel_crawler'},{do:'win',count:2,opponent:'hawser_hand'},{do:'choose'}],
+    choice:{prompt:'Inside are the other cooks’ soup bones, each with a recipe card, packed the same night as Burnie’s.',
+      options:[
+        {id:'cook-them',label:'Cook all eleven recipes for the whole field, one a night',
+          after:[['Burnie Vell','Eleven nights, eleven old fleet soups. The field ate every one. Some of the old divers cried at the fourth. I wrote the recipes on the galley wall.']]},
+        {id:'one-pot',label:'Make one great soup from all eleven boxes at once',
+          after:[['Burnie Vell','One pot, eleven fleets of bones. It tasted like a harbour. The whole field came, and nobody went home hungry.']]}]},
+    after:[['Burnie Vell','The captain sank deeds. The cooks sank supper. I know which I would rather bring up.']],
+    reward:{marks:450,title:'Cook of the Sunk Boxes'}},
+
+  {id:'side:a-ledger-for-the-crossing',title:'A Ledger for the Crossing',region:'Anchor Field',
+    giver:'tesk_marrow_ebb_counter',requires:['side:people-and-ballast'],
+    lore:'Tesk Marrow counts people and ballast in the same manifest and will not price them alike. However the council’s books were settled, the refuge has asked Tesk to count the next crossing, the largest yet.',
+    before:[['Tesk Marrow','Two hundred people and their ballast, on six barges. I count each name aloud as they board. If I miss one, they cross unrecorded, and the Field forgets them.']],
+    steps:[{do:'puzzle',puzzle:'crossing-manifest'},{do:'win',count:3,opponent:'undertow_harpooner'},{do:'choose'}],
+    choice:{prompt:'The count matches. Every barge is loaded. One family asks not to be written down at all.',
+      options:[
+        {id:'write-count',label:'Count them without names, as a number only',
+          after:[['Tesk Marrow','Four, with no names. The manifest balances. Nobody will forget they crossed. Nobody will know who they were. That was what they asked.']]},
+        {id:'ask-why',label:'Ask the family why, before deciding',
+          after:[['Tesk Marrow','They were struck off a Ledger once and do not want to be on another. I wrote them as passengers, uncounted by name. The Field remembers them as people.']]}]},
+    after:[['Tesk Marrow','A manifest is a promise that nobody was left on the quay.']],
+    reward:{marks:500,artifact:'H05182'}},
+];

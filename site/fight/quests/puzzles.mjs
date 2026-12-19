@@ -387,6 +387,11 @@ export const puzzles=Object.freeze([
     rows:[{label:'Cups given away to travellers',value:8},{label:'Cups scattered on the trains’ road',value:5},{label:'Cups still on the hidden path',value:null}],
     total:{label:'Cups Coryn set out',value:30},unit:'cups',
     clue:'Every cup she set out was given away, scattered, or is still on the path.',answer:17},
+  {id:'crossing-manifest',kind:'ledger',title:'Tesk Marrow’s Crossing Count',region:'Anchor Field',
+    lore:'Tesk Marrow counts every person aloud as they board the six barges. The council wants the last count before the tide turns.',
+    rows:[{label:'People boarded at the first quay',value:112},{label:'People boarded at the second quay',value:71},{label:'People boarded at the last moment',value:null}],
+    total:{label:'People on the manifest',value:200},unit:'people',
+    clue:'Everyone on the manifest boarded at one of the two quays or at the last moment.',answer:17},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
