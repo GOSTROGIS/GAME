@@ -173,4 +173,165 @@ const roll=[
       ['Ansa Fan','Then say it into the fan. Two witnesses from one road. Hearthmere has done its part.']]},
 ];
 
-export const routes=[...roll];
+
+// The Road of the Unclaimed: the Graven Road, Graven March, Cairnmarket and
+// Gloamharbor. The dead nobody claims, the letters they never sent, and a
+// drover the whole road buried while he was still walking it.
+const unclaimed=[
+  {id:'ninth-mile-table',name:'The Ninth Mile Table',region:'The Graven Road',requires:['the-last-bed'],road:'unclaimed',
+    lore:'Every Graven Road drover carries a silver coin in his collar, scratched with his mark and home, so the Ninth Mile Inn can name him. Edrin Sowle’s coin turned up in a widow’s tureen. His name is on the stolen roll, discharged alive, and the inn has already laid him a place among the dead.',
+    hazard:'Plates slide down the long table in a rush. Step aside from the stream of crockery.',
+    before:[['Ansa Fan','The second witness is a drover. The hospice sent him home, and the road says he never arrived. Start where the road keeps its missing.'],
+      ['Dolly Warmwell','I laid supper for my husband and thirty strangers took his seat. One of them left a collar coin in the stew. The mark on it is Edrin Sowle’s.']],
+    floors:[
+      ['selda_ditch','Empty Seats by Name','Selda calls the empty seats by name with her chipped tureen. One answered from under the floorboards with Edrin’s home and nothing else.'],
+      ['mort_tagley','Cuts That Healed','Mort carves a place for every guest in the table edge. Edrin’s cut healed over in a night, as if the table refused to keep him dead.'],
+      ['horace_gild','Forty Suppers','Horace has spent forty suppers waiting to recognise the woman at the door. He saw Edrin eat here, after the coin was found.'],
+      ['emmie_hobnail','The Spoon’s Milestone','Emmie found a milestone number stamped inside a silver spoon and walked there after closing. The number is the mile where Edrin’s carts went off the road.']],
+    after:[['Horace Gild','He ate. He paid in pennies, not silver. Then he asked the way to the Unclaimed Fields, and somebody else asked the way to the harbour in the same voice.'],
+      ['Dolly Warmwell','Two roads out of here, then. The Company carries the dead nobody claims, letters and all. The Drowned Pilots carry whatever goes by sea. Follow either. The other will wait.']]},
+
+  // Fork A: with the Company of Unclaimed Dead.
+  {id:'eleven-carts',name:'Eleven Carts',region:'Graven March',requires:['ninth-mile-table'],road:'unclaimed',fork:'company',
+    lore:'The Company of Unclaimed Dead carries the war’s unclaimed bodies and the letters they never sent. Eleven of their carts went off the road at Emmie’s milestone. The manifest says eleven bodies. The ditch held ten, and a pair of drover’s boots.',
+    hazard:'Burial carts roll downhill without their teams. Keep out of the ruts.',
+    before:[['Vesta Shore','I issued forty shrouds for a skirmish the court says cost seven. I am used to counts that do not agree. Eleven carts and ten dead is the first one that made me afraid.']],
+    floors:[
+      ['noll_brace','The Cracked Axle','Noll hears a cracked axle long before the wheel wobbles, and mends it while the mourners walk. He mended the eleventh cart with its passenger sitting up.'],
+      ['ansel_pry','Seven Officers at Dice','Ansel found seven officers the court called dead playing dice in the next village. He knows what a living man looks like on a dead man’s list.'],
+      ['vesta_shore','Forty Shrouds','Vesta keeps the white sheets. One of hers came back folded, unused, with a drover’s mark pinned to the hem.'],
+      ['tally_corpse','The Count That Became a Corpse','A mortuary clerk counted the same unnamed casualty until count and corpse were one. Tonight it is counting Edrin, and it will not stop at once.']],
+    after:[['Ansel Pry','He rode the eleventh cart as far as the orchard, wrapped in a shroud so the patrols would let him pass. A dead man is not stopped on the March.'],
+      ['Vesta Shore','And the letters in his cart were not his. He was carrying the Company’s post, every letter we could not deliver. He means to deliver them himself.']]},
+
+  {id:'orchard-below',name:'The Orchard Below',region:'Graven March',requires:['eleven-carts'],road:'unclaimed',fork:'company',
+    lore:'The first grave grove found that names decay slower when they are shared through roots. Under the Graven March the pallid roots feed the living and remember the dead, and the drover went down among them with a cart of letters.',
+    hazard:'Pale roots surface where the ground is warm. Keep moving or be held.',
+    before:[['Arden Pike','I gave my own legal name to the roots to keep the harvest going. If your drover asks them for a name, they will give him mine. Find him before he answers to it.']],
+    floors:[
+      ['arden_pike_orchard_sexton','The Orchard Sexton','Arden keeps the Pallid Root harvest beneath neglected graves, and cannot prove he is the man who accepted the job.','Graven March'],
+      ['nerve_gardener','Pruned by Signals','An abbey gardener grafted grave roots by touch until the signals began pruning him. He has grafted a letter onto a root, and the root is reading it.'],
+      ['communion_walker','The Hymn Uninterrupted','A funeral procession sheltered beneath one tree and was taken in without breaking the hymn. Edrin walked through it, and it sang him a verse.'],
+      ['orchard_below','The First Grave Grove','The Orchard Below rises, a grove that shares names through its roots so they decay slower. It has been sharing Edrin’s since the day he was buried in word only.']],
+    after:[['Arden Pike','The roots kept his name warm because nobody ever buried a body to go with it. They knew he was alive before the road did.'],
+      ['Ansa Fan','Then the roots are witnesses too. Follow him north. He was asking about a regiment nobody admits existed.']]},
+
+  {id:'unreported',name:'Unreported',region:'Graven March',requires:['orchard-below'],road:'unclaimed',fork:'company',
+    lore:'The Ninth Blank regiment was removed from history before it died. Its marshal stays alive because the state will not admit his defeat. Some of the letters in Edrin’s cart are addressed to men of the Ninth Blank.',
+    hazard:'Sealed dispatches flutter down the trench like blades. Step between the volleys.',
+    before:[['Garran Low','I wake deserters on purpose. Their testimony finds me more graves. Your drover woke a whole trench reading out letters to men who were never on the rolls.']],
+    floors:[
+      ['garran_low','Unreported Pits','Garran locates the battle pits nobody reported, and wants the Ninth Blank to have proof it existed. The letters are proof. He wants them.'],
+      ['captain_ninth_blank','The Empty Banner','The captain’s banner is empty because the regiment was removed before it died. He will not take a letter until it calls him by his rank.'],
+      ['command_leech','The Final Command','A field marshal sealed his last command with wax full of a camp parasite. It has crawled into the post bag looking for orders to rewrite.'],
+      ['marshal_vesk_unreported','Sealed Dispatches','Marshal Vesk stands in armour made of sealed dispatches, immortal while the state refuses to admit his defeat. One letter in the cart admits it.']],
+    after:[['Garran Low','He read the marshal his own defeat out loud, and the armour came apart like wet paper. The Ninth Blank exists now. It took a drover to say so.'],
+      ['Vesta Shore','He has gone to the muster. The veterans drink the rye from the Unclaimed Fields once a year, and he owes them the last of the post.']]},
+
+  {id:'muster-cask',name:'The Muster Cask',region:'Graven March',requires:['unreported'],road:'unclaimed',fork:'company',
+    lore:'Every autumn the rye of the Unclaimed Fields is brewed into one cask for the veterans’ muster, still brewed for the first muster of four hundred. What the veterans do not drink is poured back on the fields. This year somebody poured it before the muster sat down.',
+    hazard:'The cask tips and floods the yard with rye ale. Get to high ground before the second wave.',
+    before:[['Kell Oren','I have measured hay for forty years and I still check my own stack twice. I checked the cask twice. It was full at dawn and empty by noon, and the drover was the only one near it.']],
+    floors:[
+      ['kell_oren','Measured Twice','Kell will not let anyone near the muster yard until the cask is measured again. He suspects the drover. He wants to be wrong.'],
+      ['receipt_soldier','Every Denied Meal','A starving private demanded proof of every meal he was denied until the receipts replaced him. He wants a receipt for the poured rye.'],
+      ['trench_waif','Out of History','A camp follower hid in a drainage cut while the regiment marched out of history. She saw who poured the cask: four hundred men, for the first time in years.'],
+      ['armistice_giant','Two Truces','Two envoys signed truces that cannot both be true on either side of the same blank banner. The giant they became stands between the veterans and the empty cask.']],
+    after:[['Trench Waif','He gave them the letters, and they poured the cask for the men in them. Then he took the coin road west, to the inn, to sit down for once.'],
+      ['Kell Oren','He left a cart for the harbour too. Not every letter went by land.']]},
+
+  // Fork B: with the Drowned Pilots.
+  {id:'penny-for-a-name',name:'A Penny for a Name',region:'Cairnmarket',requires:['ninth-mile-table'],road:'unclaimed',fork:'pilots',
+    lore:'At Cairnmarket a penny buys a mourner, and a second penny buys a name for the dead to travel under. Edrin paid two pennies at the Penny Mourners’ door and asked them to mourn a living man, so he could take ship under another name.',
+    hazard:'Mourners’ stools are dragged across the floor in a ring. Step through the gaps.',
+    before:[['Belda Strake','I rent five seats and keep one for a debtor who paid ahead. Your drover paid ahead. He wants his own wake held while he is out of the room.']],
+    floors:[
+      ['belda_strake','The Sixth Stool','Belda keeps the sixth stool with a collar of black keys. The drover’s pennies are still warm on it.'],
+      ['marn_bodkin','A Wake Paid For','Marn paid for his own wake, missed it through illness and wants his fee back. He thinks the drover stole his wake.'],
+      ['ewan_prell','The Bent Penny','Every morning the same bent coin appears in Ewan’s till, smelling of coal. This morning there were two, and one smelled of the sea.'],
+      ['iva_suttle','The Sixth Cup','Iva pours a sixth cup on credit. In winter it freezes before the kettle boils. Tonight it is warm, and the drover’s new name is written in the steam.']],
+    after:[['Iva Suttle','He travels as Nobody Sowle. The mourners laughed, and then they mourned him properly, because a penny is a penny.'],
+      ['Belda Strake','He took the packet road to Gloamharbor. Only a dead pilot can take a ship past the black reef. He went to find one.']]},
+
+  {id:'black-reef',name:'The Black Reef',region:'Gloamharbor',requires:['penny-for-a-name'],road:'unclaimed',fork:'pilots',
+    lore:'Only a pilot who died in Gloamharbor’s harbour can take a ship past the black reef, and each keeps a living apprentice to bargain for the fare. Edrin has gone down to the mud to ask the dead what the fare is for a man who is only dead on paper.',
+    hazard:'The tide drains and returns across the flats. Stand on the ribs of the old wreck.',
+    before:[['Trema Vail','I sound the channel with my foot and know a new wreck by its temperature. Your drover is not a wreck. He is warm. The pilots do not know what to charge him.']],
+    floors:[
+      ['trema_vail','The Mud Channel','Trema walks the mud channel in a deep canvas hood. She will not take anyone down to the pilots who cannot keep their feet in the cold.'],
+      ['paul_dornay','The Low Tide Bell','Paul rings only when the mud is bare. Something below rings back through the flood, and tonight it rang a drover’s name.'],
+      ['roderick_guile','The Smell of Supper','Roderick serves the departed the smell of supper. His passengers have started asking for salt. The drover brought them some.'],
+      ['gwen_skerry','Pearls Overboard','Gwen counts souls aboard with a belt of pearl counters, and slips one overboard for children whose parents need another night. She counted Edrin twice.']],
+    after:[['Gwen Skerry','The fare is a letter. Every pilot past the reef carries one sealed letter the sea never delivered. He bought his passage with the Company’s post.'],
+      ['Trema Vail','He is out past the reef now, with purple sails on a boat that sank before I was born.']]},
+
+  {id:'purple-sails',name:'Purple Sails',region:'Gloamharbor',requires:['black-reef'],road:'unclaimed',fork:'pilots',
+    lore:'A ship with purple sails has been seen past the bar three nights running. Arthur Pennel sounded the return call for his wife from her deck, and seven other women turned around. The drover is aboard, sorting the post.',
+    hazard:'The deck rolls in the swell. Brace when the horn sounds.',
+    before:[['Arthur Pennel','I sounded the return call for my wife and seven others came home. I never sounded it for anyone who was still alive. Your drover asked me to.']],
+    floors:[
+      ['arthur_pennel','The Return Call','Arthur stands at the rail with his long brass horn. He will not sound the call again until he knows who it is for.'],
+      ['ida_swanne','Without a Token','Ida claims to be Arthur’s first wife. She travels without a token and wants the drover’s letters to prove herself.'],
+      ['nim_tremain','Two Ships Under One Name','Nim logged two ships passing under one name. The purple sails are the second ship, and the drover’s pennies paid her mooring.'],
+      ['dessa_cawl','Two Copies','Dessa made two copies of the harbour marriage book. At flood tide one of them comes aboard, and it lists the drover as a widower whose wife is not dead.']],
+    after:[['Dessa Cawl','His wife thinks he is dead. She married again under the second book. He does not want her back. He wants her to know he did not leave.'],
+      ['Arthur Pennel','I sounded the call. Not for him to go home. For his letter to.']]},
+
+  {id:'figurehead',name:'The Figurehead',region:'Gloamharbor',requires:['purple-sails'],road:'unclaimed',fork:'pilots',
+    lore:'The packet boat’s figurehead, a woman holding a sealed letter, washed into Gloamharbor three tides after the wreck. She stands on the harbour wall facing the bar, and Ludo Quay touches her hand before each drowned letter he delivers. Tonight her letter has come unsealed.',
+    hazard:'Waves break over the harbour wall. Move between the swells.',
+    before:[['Ludo Quay','I keep the key to a locker that washed out to sea, and its owner still sends letters. I touch her hand before every one I deliver. Tonight her hand was open.']],
+    floors:[
+      ['ludo_quay','The Locker at Sea','Ludo carries a bandolier of mismatched key tags. One tag fits the figurehead’s sealed hand.'],
+      ['sana_blot','The First Signal Flag','Sana will not wash the last faded stripe from a ship’s first signal flag. The packet boat’s flag spells a drover’s mark.'],
+      ['nerin_quay_diver_missing_toll','The Missing Toll','Nerin keeps the drowned bell floor. The last ringer abandoned the bell and lived, and Nerin knows what it is to be called a martyr by mistake.'],
+      ['mora_quay_dry_berth_steward','Forty Dry Notches','Mora keeps one forty-place emergency manifest, every place singular. The drover is on it twice, once alive and once drowned, and Mora will not allow it.']],
+    after:[['Ludo Quay','The letter in her hand was his, to his wife, from the year the packet sank. It says he was alive and coming home. It went down before it could say so.'],
+      ['Ansa Fan','He has gone back to the inn. Every letter the land and the sea kept from their people is on the table there.']]},
+
+  // The climax: either fork brings the post to the Ninth Mile Inn.
+  {id:'unsent-letters',name:'The Unsent Letters',region:'The Graven Road',any:['muster-cask','figurehead'],road:'unclaimed',climax:true,
+    lore:'Edrin Sowle has laid every undelivered letter of the Company, the pilots and the packet boat on the Ninth Mile table. He has to be alive to deliver them, and the road has spent years making sure he is dead.',
+    hazard:'Letters lift from the table in a gale. Keep low under the paper storm.',
+    before:[['Edrin Sowle','The hospice sent me home. My coin got there first, and they buried it. Every one of these is somebody’s coin. I am going to carry them all.'],
+      ['Dolly Warmwell','Then sit down first. You have walked past this table nine years without eating.']],
+    floors:[
+      ['yvette_knot','Bindings Cut for a Fee','Yvette’s blankets pull sleepers towards home. She cuts the bindings for a fee, and the drover never paid.'],
+      ['aster_coldbed','Paired by What They Forget','Aster pairs lost travellers by the places they are trying to forget. She paired Edrin with his own grave, and he has not forgiven her.'],
+      ['dilan_mire','Bells a Note Apart','Dilan casts pack bells a note apart so a separated mule can find its mate. The drover’s mule has been ringing at the inn door for nine years.'],
+      ['warehouse_one_body','Never Refuse Remains','The royal charnel house was ordered never to refuse remains and gave up its outside walls. It has come up the road to collect the body Edrin never left.','Graven March']],
+    choice:{prompt:'The letters lie on the table. Some will break hearts that have healed. Edrin asks you how they should go out.',
+      options:[
+        {id:'read-them-aloud',label:'Read them aloud at the inn, so the whole road hears who was alive',
+          after:[['Selda Ditch','He read every one, and I called the seats. Half the empty chairs answered. The road knows now how many it buried early.']]},
+        {id:'deliver-them-sealed',label:'Deliver them sealed, one door at a time, and let each family decide',
+          after:[['Edrin Sowle','Sealed, then. I know every door on this road. Some will open and some will not, and both are their right.']]}]},
+    after:[['Ansa Fan','He breathed into the fold: alive, and carrying the post. Another ending on the roll has changed. The Kiln is warmer tonight than it was.'],
+      ['Dolly Warmwell','He left one letter on the table, addressed to the hills. The cairns on the March have started walking, and somebody needs to tell them why.']]},
+
+  {id:'antlered-cairn',name:'The Antlered Cairn',region:'Graven March',requires:['unsent-letters'],road:'unclaimed',
+    lore:'The cairn herds of the Graven March sleep warm under their stones. Hunters took one walking hill of fused beasts for terrain and crowned it with their own grave markers. Since the letters went out, the hill has started walking towards the inn.',
+    hazard:'Warm stones shift underfoot as the herd turns. Step onto cold ground.',
+    before:[['Marn Upland','I read the warmth in the cairns. Every stone that moved was a stone somebody took from a grave. The letters told the families where their dead were really buried. The cairns are going home.']],
+    floors:[
+      ['marn_upland','Rearranged Cairns','Marn rearranges cairns to steer the beasts towards deserter camps. He would rather steer this one than stop it.'],
+      ['barrow_listener','The King’s Attendants','A vixen slept above a king whose attendants kept knocking after burial. She hears the letters being read in every house on the March.'],
+      ['graveheat_matron','A Winter Litter','The oldest hound carries enough warm stone to hatch a winter litter. She will not let a cold hand near her cairn.'],
+      ['antlered_cairn','A Walking Hill','The Antlered Cairn rises, beasts fused into a hill and crowned with the grave markers of the hunters who mistook it for land.']],
+    after:[['Marn Upland','It lay down on the Unclaimed Fields, where the rye grows, and the markers on its head turned to face the families. It will sleep there now.'],
+      ['Dolly Warmwell','One more thing on this road, and it is the oldest. The droving ended. Ask the last drover why.']]},
+
+  {id:'last-drove',name:'The Last Drove',region:'The Graven Road',requires:['antlered-cairn'],road:'unclaimed',
+    lore:'The last drove ended two hundred years of droving down the canyon. The drovers still have their boots resoled at the Ninth Mile Inn every hundred miles, and nail the worn soles to the rafters. Edrin Sowle has taken his soles down.',
+    hazard:'Old soles rain from the rafters when the beams shake. Keep to the walls.',
+    before:[['Edrin Sowle','The record is forty-one soles, held by a drover nobody living remembers. I want to walk the old canyon road once more, to the end, and put my soles beside his.']],
+    floors:[
+      ['clara_tuff','One Face Clean','Clara cleans only one face of certain milestones, because the moss on the other side shows the old road. She will show the drover which side to read.'],
+      ['tollin_fern','The Packhorse Tuft','Tollin keeps a tuft from a retired packhorse woven into his picking hook. He knows the last drove by its wool.'],
+      ['vela_shale_surveyor_owns_no_ground','Owns No Ground','Vela holds title to a handspan of ground at every crossing, enough to sue any outcome she dislikes. She owns a handspan at the canyon mouth.'],
+      ['oathstone_boar','Vows Under the Boar Trail','Deserters buried their vows under a boar trail, and the herd ate every stone but the consequences. The boar stands at the canyon mouth where the last drove turned back.','Graven March']],
+    after:[['Edrin Sowle','The forty-one soles were the last drover’s. He turned back at the canyon because the road was full of men walking home from the war, and there was no room for cattle. I nailed mine beside his.'],
+      ['Ansa Fan','Then the Graven Road has given what it had. Wherever the other roads stand, they still have names on the roll.']]},
+];
+
+export const routes=[...roll,...unclaimed];
