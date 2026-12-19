@@ -161,3 +161,27 @@ test('side quests are written in full: giver, region, words, real targets and re
   const titles=sideQuests().map(q=>q.title);
   assert.equal(new Set(titles).size,titles.length,'two side quests share a title');
 });
+
+// No missables: from an empty record, finishing whatever is open keeps
+// opening the rest until every quest is done, whichever option each choice
+// takes. Nothing asks for a particular character, and every follower a quest
+// asks for is a fighter that can be beaten and recruited by anyone.
+test('no missables: one character can finish every quest in one run, whatever they choose',()=>{
+  const choosers=[q=>q.choice.options[0].id,q=>q.choice.options.at(-1).id];
+  for(const pick of choosers){
+    const rec=emptyRecord();
+    for(let guard=0;guard<100000;guard++){
+      const open=openQuests(book,rec);
+      if(!open.length)break;
+      for(const id of open){const q=book.get(id);if(q.choice)rec.choices[id]=pick(q);rec.done[id]=0;}
+    }
+    const left=[...book.keys()].filter(id=>!Object.hasOwn(rec.done,id));
+    assert.deepEqual(left,[],'never opens: '+left.slice(0,5).join(', '));
+  }
+  for(const q of book.values()){
+    assert.ok(!('fighter' in q)&&!('character' in q),q.id+' is tied to one character');
+    for(const s of q.steps)if((s.do==='escort'||s.do==='recruit')&&s.id)
+      assert.ok(Object.hasOwn(marchOpponents,s.id),q.id+' asks for an unknown follower '+s.id);
+    if(q.choice)for(const o of q.choice.options)assert.ok(!o.requires&&!o.locks,q.id+' lets a choice lock content');
+  }
+});
