@@ -1,0 +1,133 @@
+// Side quests, batch thirteen: the Salt Waste. The Blind Caravan, the salt
+// house widow, and the road the physician walked.
+
+export default [
+  // The Blind Caravan, after the Blind Serai.
+  {id:'side:the-gourd-line',title:'The Gourd Line',region:'Salt Waste',
+    giver:'garth_mora',requires:['story:the-blind-serai'],
+    lore:'Garth Mora steered east for seven years after the sun took his sight. He steers by a line of hanging gourds that knock in the wind. Three gourds have gone silent.',
+    before:[['Garth Mora','The line knocks east to west. Three gaps now, three silent places. The train turned north at the first one and I felt it in my teeth.']],
+    steps:[{do:'win',count:3,opponent:'shade_kite'},{do:'timed',seconds:60,opponent:'warp_shrew'},{do:'choose'}],
+    choice:{prompt:'The silent gourds were filled with sand by muleteers who wanted the train to stop at the serai.',
+      options:[
+        {id:'empty-them',label:'Empty the gourds and hang them back',
+          after:[['Garth Mora','Knock, knock, knock, all the way east. The muleteers apologised. I made them walk the line blind.']]},
+        {id:'add-a-stop',label:'Hang a new gourd that knocks a stop at the serai',
+          after:[['Garth Mora','One gourd with a pebble in it, a different knock. The train stops at the serai now, once a crossing. The muleteers are happier and I am no worse off.']]}]},
+    after:[['Garth Mora','A blind man steers by what he hears. If you want him to turn, you only have to change the sound.']],
+    reward:{marks:350,artifact:'H00434'}},
+
+  {id:'side:north-an-octave-low',title:'North an Octave Low',region:'Salt Waste',
+    giver:'polly_ven',requires:['side:the-gourd-line'],
+    lore:'Polly Ven sings north an octave high whenever the captain asks about home. Since Tamsin left the serai, the captain has stopped asking, and Polly’s north has drifted.',
+    before:[['Polly Ven','Nobody asks, so I sing it to myself. It comes out an octave low now, and the needle follows it, and low north is not where home is.']],
+    steps:[{do:'puzzle',puzzle:'north-dial'},{do:'win',count:3,opponent:'falsewater_camel'},{do:'choose'}],
+    choice:{prompt:'Low north points at the exiles beyond the last dial, where Tamsin may have gone.',
+      options:[
+        {id:'sing-it-high',label:'Ask Garth to ask about home again, so Polly sings it high',
+          after:[['Polly Ven','He asked. I sang. North is north. He did not say whose home he meant.']]},
+        {id:'keep-it-low',label:'Keep it low, as a road to the exiles',
+          after:[['Polly Ven','Two norths now, high and low. Muleteers take whichever they need. Some of them do not come back. I sing for those too.']]}]},
+    after:[['Polly Ven','A compass is a song you agree to believe.']],
+    reward:{marks:400,artifact:'H00281'}},
+
+  {id:'side:the-eighth-horizon',title:'The Eighth Horizon',region:'Salt Waste',
+    giver:'saela_ryne',requires:['side:north-an-octave-low'],
+    lore:'Saela Ryne has seen the same abandoned wagon on seven horizons. On the seventh, Tamsin sat on its tongue. Now Saela has seen it on an eighth, and it is empty.',
+    before:[['Saela Ryne','Eight horizons. The wagon is empty and the shafts point back at the serai. I think it is waiting to be driven home.']],
+    steps:[{do:'win',count:3,opponent:'shuttleback'},{do:'win',count:2,opponent:'shade_kite'},{do:'choose'}],
+    choice:{prompt:'The wagon belonged to Tamsin’s family and was abandoned the year she lost her shadow.',
+      options:[
+        {id:'drive-it-home',label:'Drive the wagon back to the serai',
+          after:[['Saela Ryne','It rolls true, as if it knew the road. I have stopped seeing it on horizons. It sits in the yard and the mules like it.']]},
+        {id:'leave-it',label:'Leave the wagon on the eighth horizon',
+          after:[['Saela Ryne','It is there every crossing, empty and patient. If Tamsin comes back, she will know where to sit.']]}]},
+    after:[['Saela Ryne','I count horizons now. I used to be frightened of them.']],
+    reward:{marks:400,artifact:'H00355'}},
+
+  {id:'side:clear-glass-honest',title:'Clear Glass, Honest',region:'Salt Waste',
+    giver:'dovet_clove',requires:['side:the-eighth-horizon'],
+    lore:'Dovet Clove made his fortune declaring clear glass safe for the crossing. It was a lie that turned out true for Tamsin. Every buyer since has asked him which pair is hers.',
+    before:[['Dovet Clove','They all want the pair that saved Tamsin’s shadow. I sold her plain window glass. I am rich on a lie that worked once.']],
+    steps:[{do:'win',count:3,opponent:'warp_shrew'},{do:'timed',seconds:55,opponent:'falsewater_camel'},{do:'choose'}],
+    choice:{prompt:'Smoked lenses would protect the muleteers properly. They cost more to make.',
+      options:[
+        {id:'sell-smoked',label:'Have Dovet sell only smoked lenses from now on',
+          after:[['Dovet Clove','Smoked glass, honest price. My fortune is half what it was. My buyers can see the road.']]},
+        {id:'tell-the-truth',label:'Have Dovet tell every buyer the truth about the clear glass',
+          after:[['Dovet Clove','I told them. Half walked away. Half bought clear glass anyway, for luck. I put the truth on the label.']]}]},
+    after:[['Dovet Clove','A lie that works once is still a lie. It took me a fortune to learn it.']],
+    reward:{marks:450,artifact:'H00401',title:'Seller of Honest Glass'}},
+
+  // The salt house, after the Blind Serai.
+  {id:'side:freight-for-empty-boots',title:'Freight for Empty Boots',region:'Salt Waste',
+    giver:'venna_sallow',requires:['story:the-blind-serai'],
+    lore:'Venna Sallow came home with her husband’s empty boots. The salt house charged her freight for a full load. She has never paid it.',
+    before:[['Venna Sallow','A pair of boots weighs nothing. They charged me for a man. They say the boots were his freight, so the freight was him. I will not pay to bring home a pair of boots.']],
+    steps:[{do:'win',count:3,opponent:'falsewater_camel'},{do:'win',count:2,opponent:'shuttleback'},{do:'choose'}],
+    choice:{prompt:'The salt house ledger shows the freight was charged in his name, as a living passenger.',
+      options:[
+        {id:'claim-him-alive',label:'Ask the salt house where the living passenger is',
+          after:[['Venna Sallow','They could not say. They struck the charge rather than look. I keep the boots by the door anyway.']]},
+        {id:'pay-and-ask',label:'Pay the freight and demand the receipt',
+          after:[['Venna Sallow','The receipt says one man, delivered. To where, it does not say. I paid for a question. I mean to have it answered.']]}]},
+    after:[['Venna Sallow','A widow is a woman somebody has decided to stop charging. They have not decided yet with me.']],
+    reward:{marks:400,artifact:'H00335'}},
+
+  {id:'side:both-halves-of-a-vow',title:'Both Halves of a Vow',region:'Salt Waste',
+    giver:'orren_rooke',requires:['side:freight-for-empty-boots'],
+    lore:'Orren Rooke interpreted Venna’s wedding vow in the salt house, both halves, in perfect imitation. The judge decided the groom had never been there at all.',
+    before:[['Orren Rooke','I spoke his half in his voice because he had lost his. The judge took my voice for his absence. I have lied to no one, and I married her to nobody.']],
+    steps:[{do:'win',count:3,opponent:'shade_kite'},{do:'visit',region:'Salt Waste Frontier'},{do:'choose'}],
+    choice:{prompt:'The groom’s lost voice was taken by the salt, and the salt keeps everything.',
+      options:[
+        {id:'bring-his-voice',label:'Bring the voice back from the frontier salt for the judge',
+          after:[['Orren Rooke','The judge heard him say the vow himself, a little cracked. The marriage stands. Venna laughed for the first time in a year.']]},
+        {id:'swear-to-it',label:'Have Orren swear before the judge that he spoke only what the groom meant',
+          after:[['Orren Rooke','I swore in my own voice. The judge believed the interpreter. The marriage stands. The groom is still missing.']]}]},
+    after:[['Orren Rooke','An interpreter carries a voice. I never meant to carry it away.']],
+    reward:{marks:450,artifact:'H00356'}},
+
+  // The physician's road, after the Bitter Road.
+  {id:'side:the-drum-after-dark',title:'The Drum After Dark',region:'Salt Waste',
+    giver:'yule_appen',requires:['story:the-bitter-road'],
+    lore:'Yule Appen beats out the true direction for the muleteers after dark. Since the fever broke, his drum keeps beating towards the physician’s empty room.',
+    before:[['Yule Appen','The fever is gone and the drum still points at that room. Every muleteer turns towards it. Nobody is sick in there.']],
+    steps:[{do:'win',count:3,opponent:'warp_shrew'},{do:'timed',seconds:60,opponent:'shade_kite'},{do:'choose'}],
+    choice:{prompt:'The physician left her bag in the room. The drum follows whoever needs her next.',
+      options:[
+        {id:'carry-the-bag',label:'Carry the bag out on the road',
+          after:[['Yule Appen','The drum follows the bag now. Wherever it goes, somebody is sick. We get there first.']]},
+        {id:'leave-the-bag',label:'Leave it, and teach Yule a second beat for home',
+          after:[['Yule Appen','Two beats now. One for the room, one for home. The muleteers choose. Most choose home.']]}]},
+    after:[['Yule Appen','I have beaten the road long enough. Let me march with you. I keep time better than I keep still.']],
+    reward:{marks:400,artifact:'H00334',recruit:'yule_appen'}},
+
+  {id:'side:the-wreck-moved-again',title:'The Wreck Moved Again',region:'Salt Waste',
+    giver:'innis_dove',requires:['side:the-drum-after-dark'],
+    lore:'Innis Dove keeps moving a wreck to keep the trains away from his spring. Since the physician’s chest was opened, the wreck has started moving on its own, towards the spring.',
+    before:[['Innis Dove','Every morning it is closer to the water. I drag it back every night. My arms are done and it is not.']],
+    steps:[{do:'win',count:3,opponent:'shuttleback'},{do:'win',count:2,opponent:'falsewater_camel'},{do:'choose'}],
+    choice:{prompt:'The wreck is moving because the trains now follow Yule’s drum to the sick, and the sick are near the spring.',
+      options:[
+        {id:'let-it-come',label:'Let the wreck reach the spring, and the trains with it',
+          after:[['Innis Dove','The trains drink at my spring now. They are fewer than I feared and thirstier than I knew. I keep the cups clean.']]},
+        {id:'break-it-up',label:'Break the wreck for firewood',
+          after:[['Innis Dove','A wreck makes a fine fire. The spring is mine again. I left a sign pointing the trains to it anyway.']]}]},
+    after:[['Innis Dove','A man who hides water in a desert is not a good man. I am trying to be a better one.']],
+    reward:{marks:450,artifact:'H00377'}},
+
+  {id:'side:cups-on-the-hidden-path',title:'Cups on the Hidden Path',region:'Salt Waste',
+    giver:'coryn_flint',requires:['side:the-wreck-moved-again'],
+    lore:'Coryn Flint leaves cups along the hidden path for anyone who can smell water. Since the medicine left them, she cannot remember which cups are on the path and which she has given away.',
+    before:[['Coryn Flint','I count cups in my sleep. Some went out on the road with the physician’s cure and never came back. I need to know how many are still out there before the dry month.']],
+    steps:[{do:'puzzle',puzzle:'spring-cups'},{do:'escort',id:'yule_appen',floors:2},{do:'choose'}],
+    choice:{prompt:'The missing cups are scattered along the trains’ road, half buried.',
+      options:[
+        {id:'gather-them',label:'Gather the cups and set them back on the path',
+          after:[['Coryn Flint','Every cup on the path, rinsed and full. Yule drummed the way to each one. I will not lose count again.']]},
+        {id:'leave-them-out',label:'Leave them out on the road where the trains will find them',
+          after:[['Coryn Flint','A second path, then, along the road. Anyone thirsty can follow the cups. Somebody already has.']]}]},
+    after:[['Coryn Flint','Water should be found by anyone who can smell it. I only leave the cups.']],
+    reward:{marks:500,artifact:'H00400',title:'Minder of the Hidden Cups'}},
+];
