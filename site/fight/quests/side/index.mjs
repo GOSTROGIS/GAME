@@ -4,5 +4,7 @@ import b002 from './b002.mjs';
 import b003 from './b003.mjs';
 import b004 from './b004.mjs';
 import b005 from './b005.mjs';
+import b006 from './b006.mjs';
+import b007 from './b007.mjs';
 
-export const batches=[b001,b002,b003,b004,b005];
+export const batches=[b001,b002,b003,b004,b005,b006,b007];
