@@ -26,7 +26,20 @@
   let able = true;
   try { const c = document.createElement('canvas').getContext('webgl2'); able = !!c; c?.getExtension('WEBGL_lose_context')?.loseContext(); } catch { able = false; }
   if (!able) return tell('This game is drawn in 3D, and this browser has 3D graphics switched off or missing. Try another browser, or switch on "graphics acceleration" in its settings and load the page again.');
-  if (typeof WebAssembly !== 'object') return tell('This browser is too old to run the game. A current version of Chrome, Edge, Firefox or Safari will do.');
+  if (typeof WebAssembly !== 'object') return tell('This browser is too old to run the game, or its security setting blocks the part the rules run on. A current version of Chrome, Edge, Firefox or Safari will do.');
+  // A browser in a guarded mode runs the rules many times slower, and a fight seems to hang. Say so before loading anything.
+  const pace = () => {
+    const loop = new WebAssembly.Instance(new WebAssembly.Module(new Uint8Array([0,97,115,109,1,0,0,0,1,6,1,96,1,127,1,127,3,2,1,0,7,5,1,1,102,0,0,10,30,1,28,1,1,127,3,64,32,1,32,0,106,65,31,108,33,1,32,0,65,1,107,34,0,13,0,11,32,1,11])));
+    let best = 1e9; for (let i = 0; i < 4; i++) { const t = performance.now(); loop.exports.f(1e6); best = Math.min(best, performance.now() - t); } return best;
+  };
+  try {
+    const asked = new URLSearchParams(location.search).get('slow');
+    if (asked === '1' || (asked === null && pace() > 7)) globalThis.slow = new Promise(go => {
+      tell('This browser is holding the game back, so a fight would stop and start. Edge does this when "Enhance your security on the web" is on. Let this site through in that setting, or open the page in another browser, and it runs as it should.');
+      const b = document.createElement('button'); b.className = 'panel go'; b.textContent = 'Play anyway'; status.after(b);
+      b.onclick = () => { b.remove(); status.textContent = 'Opening the roll\u2026'; requestAnimationFrame(() => setTimeout(go, 50)); };
+    });
+  } catch { /* The measure is only advice. */ }
   const stopped = () => tell('The game could not start. Check the connection and load the page again.');
   addEventListener('error', e => { if (e instanceof ErrorEvent || e.target?.tagName === 'SCRIPT') stopped(); }, true); addEventListener('unhandledrejection', stopped);
 })();
