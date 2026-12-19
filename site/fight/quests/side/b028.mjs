@@ -15,7 +15,7 @@ export default [
         {id:'a-novice',label:'Teach a kitchen novice to taste for her',
           after:[['Mother Tallow','The girl has a better tongue than I ever did. I stand beside her and tell her what each patient likes. Together we are one good cook.']]}]},
     after:[['Mother Tallow','A cook who cannot taste must listen. I should have been listening all along.']],
-    reward:{marks:450,title:'Taster for the Whole Ward'}},
+    reward:{marks:450,artifact:'H00064',title:'Taster for the Whole Ward'}},
 
   {id:'side:a-spindle-of-old-thread',title:'A Spindle of Old Thread',region:'Hollow Abbey',
     giver:'cera_loom',requires:['story:the-flayed-choir'],
@@ -29,7 +29,7 @@ export default [
         {id:'stitch-it-back',label:'Stitch it back into her own throat',
           after:[['Cera Loom','It went back in slowly. My voice is low again, the way it was at twenty. I do not have to pull a thread to speak any more.']]}]},
     after:[['Cera Loom','Thread is only ever borrowed from somewhere. I would rather know where.']],
-    reward:{marks:450,title:'Spinner of the Spoken Thread'}},
+    reward:{marks:450,artifact:'H00065',title:'Spinner of the Spoken Thread'}},
 
   {id:'side:a-map-with-more-air',title:'A Map with More Air',region:'Cinderward',
     giver:'tomas_vane',requires:['story:the-sealed-chimney'],
@@ -43,7 +43,7 @@ export default [
         {id:'draw-two',label:'Draw only the two that are always clean',
           after:[['Tomas Vane','Two squares, drawn plainly. I will not map a breath that comes and goes. The third I tell people about, out loud, with the warning.']]}]},
     after:[['Tomas Vane','A map is a promise about the air. I keep mine small and true.']],
-    reward:{marks:500,title:'Cartographer of Clean Air'}},
+    reward:{marks:500,artifact:'H00071',title:'Cartographer of Clean Air'}},
 
   {id:'side:counting-the-heads',title:'Counting the Heads',region:'Graven March',
     giver:'dane_crook',requires:['story:the-fold-below'],
@@ -57,7 +57,7 @@ export default [
         {id:'let-them-be',label:'Let the voices be and count them as sheep',
           after:[['Dane Crook','Sixty four sheep. I said it out loud. The voices are part of the flock, and the flock is mine to keep.']]}]},
     after:[['Dane Crook','A shepherd who will not count is only standing in a field.']],
-    reward:{marks:450,title:'Shepherd Who Counts'}},
+    reward:{marks:450,artifact:'H00209',title:'Shepherd Who Counts'}},
 
   {id:'side:one-beat-for-sleep',title:'One Beat for Sleep',region:'Hollow Abbey',
     giver:'elian_toll',requires:['story:the-answer-beat'],
@@ -71,7 +71,7 @@ export default [
         {id:'own-round',label:'Ring the new ward its own quiet round',
           after:[['Elian Toll','A small bell for the new ward, rung an hour later. The patients there say it sounds like someone knocking gently before coming in.']]}]},
     after:[['Elian Toll','A bell should wake the town and let the sick sleep. Both are its work.']],
-    reward:{marks:450,title:'Ringer of the Quiet Rounds'}},
+    reward:{marks:450,artifact:'H00208',title:'Ringer of the Quiet Rounds'}},
 
   {id:'side:the-lens-that-was-cleaned',title:'The Lens That Was Cleaned',region:'Mirror-Salt Waste',
     giver:'iria_lens',requires:['story:the-witness-glass'],
@@ -85,5 +85,5 @@ export default [
         {id:'physicians-look',label:'Have the physicians look first, with the patient beside them',
           after:[['Iria Lens','They look together now, physician and patient, side by side at one lens. It is slow. It is the first honest examination the frontier has had.']]}]},
     after:[['Iria Lens','A lens is not cruel. It shows what is there. The cruelty was in who got to look.']],
-    reward:{marks:500,title:'Keeper of the Honest Lens'}},
+    reward:{marks:500,artifact:'H00215',title:'Keeper of the Honest Lens'}},
 ];
