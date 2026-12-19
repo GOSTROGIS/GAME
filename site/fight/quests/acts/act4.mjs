@@ -157,7 +157,7 @@ export const routes=[
     floors:[
       ['tella_pave','The Water Clock','Tella times coughs against the rise of the water and keeps the tally under her tongue. The clock has risen to the hour the sluice gave way and will not go past it.'],
       ['anka_mire','The First Note','Anka struck the forbidden hymn from the book but left its first note on the hinge. The hinge is singing the second note tonight, and the water is rising to meet it.'],
-      ['len_hodges','The Sunday Door','Len forgets to oil the door every Sunday so it can sing. Tonight every door in the chapel is singing, and every one of them opens onto the font.'],
+      ['len_hodges','The Rest Day Door','Len forgets to oil the door every rest day so it can sing. Tonight every door in the chapel is singing, and every one of them opens onto the font.'],
       ['mother_ossua','The Drowning Font','Mother Ossua is a squat horned nun with a baptismal font fused to her hips and frost along her sea-green gums. Nine wet braids pass through her inverted halo beneath the bowl.']],
     choice:{prompt:'The woman at the surface reaches for the towel. Ossua asks one last time for the name.',
       options:[
