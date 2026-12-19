@@ -1,0 +1,178 @@
+// Side quests, batch thirty-eight: second pass, Veil Coast Frontier, Pale
+// Measure, White Meridian and the Smothered Kiln. This finishes the first
+// round of follow-ups across every region. Each follows a first-pass quest
+// without assuming its choice.
+
+export default [
+  // Veil Coast Frontier.
+  {id:'side:twelve-houses-lit',title:'Twelve Houses Lit',region:'Veil Coast Frontier',
+    giver:'elsin_cresset',requires:['side:twelve-last-coals'],
+    lore:'Elsin Cresset kept the last coals of twelve families burning so their houses would never be unlit and revert to the hospice. However the houses are lit now, the hospice has filed a claim that one of the twelve went dark for an hour during the storm.',
+    before:[['Elsin Cresset','The ivory bear rubs the faded nose. One hour, it says, the night the wind took the shutters. The hospice says an hour is enough. The family says the coal was never out, only hidden.']],
+    steps:[{do:'win',count:3,opponent:'shingle_snatcher'},{do:'win',count:2,opponent:'rip_current_eel'},{do:'choose'}],
+    choice:{prompt:'A neighbour saw the coal glowing through the cracked shutter the whole storm.',
+      options:[
+        {id:'neighbour-swears',label:'Have the neighbour swear before the hospice',
+          after:[['Elsin Cresset','The neighbour swore. The claim was thrown out. The family put a little window in the shutter so anyone can see the coal from the street.']]},
+        {id:'change-law',label:'Petition to have the law changed so an hour of storm cannot take a house',
+          after:[['Elsin Cresset','The petition passed, narrowly. No house on the frontier can be taken for a dark hour now. I still carry the coals. Old habits.']]}]},
+    after:[['Elsin Cresset','A coal kept is a home kept. The law is slowly learning that.']],
+    reward:{marks:450,title:'Keeper of the Twelve Hearths'}},
+
+  {id:'side:a-voice-without-stitches',title:'A Voice Without Stitches',region:'Veil Coast Frontier',
+    giver:'sivert_coil',requires:['side:orders-under-the-tongue'],
+    lore:'Sivert Coil swam from the first wreck with the refusal orders sewn under his tongue. Whatever became of the stitches, the families of the wreck’s crew have asked him to read the names of the drowned at the lantern line, in whatever voice he has now.',
+    before:[['Sivert Coil','Forty names. I was the cabin boy. I knew every one. I am afraid I will lisp on the ones I loved best.']],
+    steps:[{do:'win',count:3,opponent:'lantern_gilled_raider'},{do:'timed',seconds:55,opponent:'moonless_netling'},{do:'choose'}],
+    choice:{prompt:'The families say they would rather hear the names in his voice, whatever it sounds like, than in a perfect one.',
+      options:[
+        {id:'read-them',label:'Have Sivert read all forty at dusk',
+          after:[['Sivert Coil','I read them. I lisped on three. Each family smiled on their own name. The lanterns burned all night.']]},
+        {id:'read-together',label:'Have the families read the names with him, each their own',
+          after:[['Sivert Coil','I read the first word of each name and the family finished it. Forty voices and mine. Nobody noticed the lisp at all.']]}]},
+    after:[['Sivert Coil','I carried the orders under my tongue. I can carry the names on it.']],
+    reward:{marks:450,title:'Reader at the Lantern Line'}},
+
+  {id:'side:the-old-coastline-fades',title:'The Old Coastline Fades',region:'Veil Coast Frontier',
+    giver:'kito_varn',requires:['side:one-side-fogged'],
+    lore:'Kito Varn kept one side of a mirror fogged, and the fog showed the old coastline before the fields flooded. The season has turned, and the fog is clearing as she said it would. The old farmers want one last look before it goes.',
+    before:[['Kito Varn','A week, maybe less. Twenty farmers want to see their old fields in the glass. I can only hold the mirror for one at a time.']],
+    steps:[{do:'win',count:3,opponent:'kelp_cloak_crane'},{do:'win',count:2,opponent:'coral_knuckle'},{do:'choose'}],
+    choice:{prompt:'Twenty farmers, a week of fog, and one mirror.',
+      options:[
+        {id:'one-at-a-time',label:'Hold the mirror for each farmer in turn, as long as the fog lasts',
+          after:[['Kito Varn','Twenty farmers in six days. Each found their own field. The last one found it just as the fog lifted. He said goodbye to it.']]},
+        {id:'on-the-hill',label:'Set the mirror on the hill so all twenty can look together',
+          after:[['Kito Varn','Twenty farmers round one mirror on the hill. They pointed out each other’s fields and argued about the old boundaries. When it cleared they were laughing.']]}]},
+    after:[['Kito Varn','The land remembered itself for a season. Now the people will have to.']],
+    reward:{marks:450,title:'Cleaner of the Old Coast'}},
+
+  {id:'side:a-sieve-of-her-own',title:'A Sieve of Her Own',region:'Veil Coast Frontier',
+    giver:'vaila_dray',requires:['side:green-glass-checked-after-dark'],
+    lore:'Vaila Dray checks the children’s glass sorting after dark, and found a girl who sorts by sound. Whatever the girl does now, the other children have started tapping their glass too, and the sorting floor has become very loud.',
+    before:[['Vaila Dray','Thirty children tapping beach glass. Half of them are guessing. The other half are getting good. I cannot tell which half is which until after dark.']],
+    steps:[{do:'win',count:3,opponent:'brineglass_limpet'},{do:'win',count:2,opponent:'surf_scraper'},{do:'choose'}],
+    choice:{prompt:'The girl can hear which children are guessing.',
+      options:[
+        {id:'girl-teaches',label:'Have the girl teach the tapping to the ones who are guessing',
+          after:[['Vaila Dray','She teaches in the mornings. The floor is still loud, but the piles are nearly perfect. I check them after dark out of habit.']]},
+        {id:'two-floors',label:'Give the tappers their own floor and keep the old floor quiet',
+          after:[['Vaila Dray','Two floors now, one loud and one quiet. Children move between them as they like. The glass comes out sorted either way.']]}]},
+    after:[['Vaila Dray','There is more than one way to grade glass. I am glad a child showed me.']],
+    reward:{marks:400,title:'Grader of the Tapping Floor'}},
+
+  // Pale Measure.
+  {id:'side:an-hour-of-her-own',title:'An Hour of Her Own',region:'Pale Measure',
+    giver:'eckel_tyne',requires:['side:an-hour-given-away'],
+    lore:'Eckel Tyne gave an hour of his own sleep to a court weigher who could not sleep for fear of a false ounce. Whatever she was told, Eckel is still waking inside her house at night, and he has decided it is time to take his hour back.',
+    before:[['Eckel Tyne','The bat folds its huge ears. I miss my hour. I have been tired for a season. I do not want to take it back if she still needs it.']],
+    steps:[{do:'win',count:3,opponent:'night_physician'},{do:'win',count:2,opponent:'shutter_gnawer'},{do:'choose'}],
+    choice:{prompt:'She sleeps well now on her own, and has not used his hour in weeks. She did not know it was still there.',
+      options:[
+        {id:'take-back',label:'Have Eckel weigh his hour back out of her house',
+          after:[['Eckel Tyne','One hour, weighed by the grain, back where it belongs. I slept a whole night. She sent a note thanking me for the loan.']]},
+        {id:'give-it-on',label:'Have Eckel give the hour on to someone else who needs it',
+          after:[['Eckel Tyne','There is a baker on the terraces who has not slept since his daughter fell ill. My hour is in his house now. I will take it back when she is well.']]}]},
+    after:[['Eckel Tyne','An hour of sleep is the most precious grain I weigh. I lend it carefully.']],
+    reward:{marks:450,artifact:'H03982'}},
+
+  {id:'side:a-mouse-for-every-scale',title:'A Mouse for Every Scale',region:'Pale Measure',
+    giver:'taro_glen',requires:['side:the-smallest-mouse'],
+    lore:'Taro Glen taught the smallest mouse to smell forged weights. Wherever the smallest mouse sits now, the Assize has heard about it, and has asked Taro whether he could train more.',
+    before:[['Taro Glen','Twelve mice in my pockets, and the smallest teaching them. The Assize wants one at every scale in Pale Measure. The merchants do not want any at all.']],
+    steps:[{do:'win',count:3,opponent:'threadbare_mouser'},{do:'timed',seconds:55,opponent:'ledger_crawler'},{do:'choose'}],
+    choice:{prompt:'Twelve mice are trained. The merchants say a mouse in a shop is a health hazard.',
+      options:[
+        {id:'assize-mice',label:'Have the Assize keep the mice and carry them on surprise inspections',
+          after:[['Taro Glen','The inspectors carry them in little brass boxes. Merchants never know which visit will have a mouse. The forged weights are vanishing from the Measure.']]},
+        {id:'merchants-mice',label:'Offer a mouse to every honest merchant to keep, as a sign on the door',
+          after:[['Taro Glen','A mouse in the window means honest weights. Customers look for them. The merchants who refused are losing trade, and asking for mice.']]}]},
+    after:[['Taro Glen','The smallest mouse taught the others. I only held the pockets open.']],
+    reward:{marks:450,title:'Trainer of the Assize Mice'}},
+
+  // White Meridian.
+  {id:'side:rest-at-the-first-bend',title:'Rest at the First Bend',region:'White Meridian',
+    giver:'bree_aspen',requires:['side:between-them-and-the-sky'],
+    lore:'Bree Aspen stood so long between the missing owners and the sky that she began to fade at the edges. However the bend is sheltered now, she has rested for the first time in years, and her edges have come back. She does not know what to do with her hands.',
+    before:[['Bree Aspen','I stood for nineteen years. Now I sit. My hands keep reaching for the sky. The exiles say I should learn something new. I do not remember what I liked before.']],
+    steps:[{do:'win',count:3,opponent:'crust_stepper'},{do:'win',count:2,opponent:'winding_hare'},{do:'choose'}],
+    choice:{prompt:'Before she was a widow at the bend, Bree mended sails. The exiles have a tent that needs mending.',
+      options:[
+        {id:'mend-tent',label:'Bring Bree the torn tent and a sail needle',
+          after:[['Bree Aspen','My hands knew it before I did. The tent is whole. I have started on the second. My edges are sharp as anything.']]},
+        {id:'teach-exiles',label:'Have Bree teach the exiles to stand watch in short turns, as she cannot',
+          after:[['Bree Aspen','They stand an hour each now, never longer. I sit beside whoever is standing. Nobody fades.']]}]},
+    after:[['Bree Aspen','I kept them warm by standing still. I can keep them warm another way.']],
+    reward:{marks:450,title:'Widow Who Sat Down'}},
+
+  {id:'side:a-clock-that-agrees',title:'A Clock That Agrees',region:'White Meridian',
+    giver:'dov_hearn',requires:['side:three-towns-one-noon'],
+    lore:'Dov Hearn carried a sun clock between three towns that could not agree when noon began. However noon is set now, the three towns have started arguing about when evening begins instead.',
+    before:[['Dov Hearn','Noon was the easy one. Evening is when the shops close and the lamps are lit and the children are called in. Every town has its own. I am tired of carrying the clock.']],
+    steps:[{do:'win',count:3,opponent:'gnomon_stalker'},{do:'timed',seconds:60,opponent:'sunsplit_glider'},{do:'choose'}],
+    choice:{prompt:'Dov could set a second dial on the clock, for evening, or give the clock to the towns and walk away.',
+      options:[
+        {id:'second-dial',label:'Fit a second dial for evening, set by the three towns together',
+          after:[['Dov Hearn','A second dial, set in a meeting that took all afternoon. They agreed at sunset, by accident. Evening begins when the meeting ended.']]},
+        {id:'give-it-up',label:'Leave the clock at the meeting point and let the towns argue round it',
+          after:[['Dov Hearn','The clock stands where the three roads meet. They argue round it every week. I walk past it on my way home and do not stop.']]}]},
+    after:[['Dov Hearn','A clock does not make people agree. It only gives them something to point at.']],
+    reward:{marks:400,title:'Carrier of the Second Dial'}},
+
+  {id:'side:the-tack-room-of-lost-caravans',title:'The Tack Room of Lost Caravans',region:'White Meridian',
+    giver:'gannet_olvey',requires:['side:a-harness-with-no-caravan'],
+    lore:'Gannet Olvey keeps the tack of lost caravans. Whatever became of the harness that lowered the bell, the tack room has filled with families asking after the harnesses of their own lost caravans.',
+    before:[['Gannet Olvey','Two hundred harnesses on the pegs. Each one a caravan that did not come back. The families never asked before. The bell being found made them hope.']],
+    steps:[{do:'win',count:3,opponent:'whitepan_viper'},{do:'win',count:2,opponent:'mirror_beetle'},{do:'choose'}],
+    choice:{prompt:'Most harnesses can be matched to a family. A few cannot.',
+      options:[
+        {id:'return-them',label:'Return every harness that can be matched',
+          after:[['Gannet Olvey','A hundred and sixty went home. The families hung them on their doors. Forty are still on my pegs. I oil them every season, for whoever comes.']]},
+        {id:'wall-of-tack',label:'Hang all two hundred on the meridian wall with the caravan names',
+          after:[['Gannet Olvey','A wall of harness on the white stone, each with a name. Families come and touch them. Some take theirs home. Most leave them with the others.']]}]},
+    after:[['Gannet Olvey','Tack outlives the animal and the driver. Somebody should keep it for the people who are left.']],
+    reward:{marks:450,title:'Keeper of the Lost Tack'}},
+
+  // The Smothered Kiln.
+  {id:'side:vows-for-two-stokers',title:'Vows for Two Stokers',region:'Smothered Kiln',
+    giver:'keir_tingle',requires:['side:corrections-through-the-boards'],
+    lore:'Keir Tingle whispers corrections to vows through the boards at dawn. Whatever was done for the two stokers who died before they could marry, Keir has been asked by a third couple, both living, who want their vows corrected before they say them.',
+    before:[['Keir Tingle','They wrote their own vows. They are terrible. They know it. They want me to correct them, and I have never corrected a living couple to their faces.']],
+    steps:[{do:'win',count:3,opponent:'hearthworm'},{do:'win',count:2,opponent:'dripping_marten'},{do:'choose'}],
+    choice:{prompt:'The vows are clumsy, and every word of them is true.',
+      options:[
+        {id:'correct-them',label:'Have Keir correct the grammar and nothing else',
+          after:[['Keir Tingle','Commas, a verb or two. They said every clumsy true word of it. I did not whisper anything through the boards that morning.']]},
+        {id:'leave-them',label:'Have Keir tell them to say it exactly as written',
+          after:[['Keir Tingle','They said it badly and perfectly. Luthra cried. I have stopped correcting vows. I listen to them now.']]}]},
+    after:[['Keir Tingle','A vow is only wrong if it is not meant.']],
+    reward:{marks:450,title:'Groom Who Stopped Correcting'}},
+
+  {id:'side:a-stone-from-before-the-pit',title:'A Stone from Before the Pit',region:'Smothered Kiln',
+    giver:'verret_the_slim',requires:['side:one-stone-each-time'],
+    lore:'Verret the Slim keeps the rubble of fallen towers, and his pile had one stone too many, the first one he ever swapped, from his own home. Wherever that stone is now, other keepers in the Pit have started asking Verret where their first stones came from.',
+    before:[['Verret the Slim','Everyone down here swapped a first stone once. None of us remember where from. I remembered mine. Now they all want to.']],
+    steps:[{do:'win',count:3,opponent:'sump_ox'},{do:'timed',seconds:55,opponent:'vellum_wolf'},{do:'choose'}],
+    choice:{prompt:'Each first stone still carries a trace of mortar from the house it came from.',
+      options:[
+        {id:'read-mortar',label:'Have Verret read the mortar for each keeper',
+          after:[['Verret the Slim','Lime from the coast, ash from the kilns, river clay. I told each of them where. Two of them wept. One went up the next day to look.']]},
+        {id:'shared-pile',label:'Gather every first stone into one pile at the Pit mouth',
+          after:[['Verret the Slim','A pile of first stones at the mouth of the Pit. Nobody knows whose is whose. Everyone touches it on the way up.']]}]},
+    after:[['Verret the Slim','A stone remembers the house even when the mason forgets.']],
+    reward:{marks:450,title:'Reader of First Mortar'}},
+
+  {id:'side:a-pair-that-walked-up',title:'A Pair That Walked Up',region:'Smothered Kiln',
+    giver:'old_varkel',requires:['side:the-wrong-pairs'],
+    lore:'Old Varkel keeps the wrong pairs together so their owners stay in the Pit, and kept one pair together for a couple who would rather stay down together than go up alone. Whatever was done with them, a different couple has come to Varkel asking to be sent up, together.',
+    before:[['Old Varkel','Separated shoes lead the owner up alone. Nobody has ever asked me to lead two up at once. I do not know whether the shoes allow it.']],
+    steps:[{do:'win',count:3,opponent:'hush_ape'},{do:'win',count:2,opponent:'hearthworm'},{do:'choose'}],
+    choice:{prompt:'Their shoes are a matched pair already, his left and her right.',
+      options:[
+        {id:'walk-up',label:'Have Varkel lead them up together, each wearing one',
+          after:[['Old Varkel','One shoe each, hand in hand, up the long stair. I watched them out of sight. I keep a matched pair on my shelf now, for luck.']]},
+        {id:'ask-the-pit',label:'Have Varkel ask the other porters if it has ever been done',
+          after:[['Old Varkel','It had, once, long ago. The oldest porter told me how. They went up the old way, singing. I do it the old way now when two ask together.']]}]},
+    after:[['Old Varkel','I keep wrong pairs together. It turns out some right pairs need help as well.']],
+    reward:{marks:450,title:'Porter of Matched Pairs'}},
+];
