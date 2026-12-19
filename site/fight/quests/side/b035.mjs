@@ -1,0 +1,148 @@
+// Side quests, batch thirty-five: second pass, Hollow Abbey first-pass
+// chain ends, then Gloamharbor and the Salt Waste. Each follows a first-pass
+// quest without assuming its choice.
+
+export default [
+  // Hollow Abbey.
+  {id:'side:a-bed-of-feverfew',title:'A Bed of Feverfew',region:'Hollow Abbey',
+    giver:'gwena_moss',requires:['side:feverfew-and-the-latch'],
+    lore:'Gwena Moss leaves the courtyard gate open while the feverfew flowers, so anyone with a fever may pick it. Whatever became of the latch, the courtyard bed has been picked bare, and the fevered keep coming.',
+    before:[['Gwena Moss','One bed, a whole town of fevers. The roots are tired. If I let them pick it to the ground this year, there will be nothing next year.']],
+    steps:[{do:'win',count:3,opponent:'cloister_burrower'},{do:'win',count:2,opponent:'grainshell'},{do:'choose'}],
+    choice:{prompt:'Gwena has seed enough to start a second bed, if there is ground for it.',
+      options:[
+        {id:'outside-gate',label:'Plant a second bed outside the gate, open to anyone',
+          after:[['Gwena Moss','A bed on the street side of the wall. The fevered pick there now, and the courtyard bed rests. The town weeds it without being asked.']]},
+        {id:'in-the-wards',label:'Plant feverfew in pots on every ward sill',
+          after:[['Gwena Moss','A pot on every sill. The patients pick their own. The old bed has come back thick, and I leave the gate open for the smell of it.']]}]},
+    after:[['Gwena Moss','Medicine that grows should be planted where the fever is.']],
+    reward:{marks:450,artifact:'H05424'}},
+
+  {id:'side:a-door-that-remembers',title:'A Door That Remembers',region:'Hollow Abbey',
+    giver:'elo_veer',requires:['side:the-corridor-that-forgot'],
+    lore:'Elo Veer finds routes out of rooms whose doors forget where they lead, and spent months lost in one corridor without noticing. Now he is out, he wants to teach one door in the Abbey to remember, so nobody else is lost the way he was.',
+    before:[['Elo Veer','Every forgetting door has one moment when it still knows. If someone stands in it at that moment and says where it goes, it remembers for good. I could not do it for myself.']],
+    steps:[{do:'win',count:3,opponent:'folio_stalker'},{do:'timed',seconds:60,opponent:'bell_dust_bat'},{do:'choose'}],
+    choice:{prompt:'The door that trapped Elo remembers for one breath at dawn. Someone must stand in it and name where it goes.',
+      options:[
+        {id:'elo-names',label:'Have Elo stand in it himself and name it',
+          after:[['Elo Veer','I stood where I was lost and said the courtyard. It opens on the courtyard every time now. I walk through it each morning to be sure.']]},
+        {id:'player-names',label:'Stand in it yourself while Elo holds the frame',
+          after:[['Elo Veer','You named it and I held on. It remembers now. I could not have stood in it again. I am grateful I did not have to.']]}]},
+    after:[['Elo Veer','A door that remembers is a door that can be trusted. There is one more in the Abbey now.']],
+    reward:{marks:450,title:'Teacher of Forgetting Doors'}},
+
+  {id:'side:a-pair-of-heels-that-matched',title:'A Pair of Heels That Matched',region:'Hollow Abbey',
+    giver:'cale_pinner',requires:['side:maps-in-the-heels'],
+    lore:'Cale Pinner cuts a map of the ward into the heel of every shoe left behind, so the next fugitive can find the way out by feel. Whatever was done with the half maps, one fugitive has come back through the ward wearing two heels whose maps disagree.',
+    before:[['Cale Pinner','Left heel says the laundry, right heel says the drain. He followed both and got nowhere. One of my maps is old, and I do not know which.']],
+    steps:[{do:'win',count:3,opponent:'chantry_threadworm'},{do:'win',count:2,opponent:'lacquer_centipede'},{do:'choose'}],
+    choice:{prompt:'The laundry route closed last winter. The drain route is new and nobody told Cale.',
+      options:[
+        {id:'recut-all',label:'Recut every heel in the ward with the new route',
+          after:[['Cale Pinner','Two hundred heels, recut by lamplight. I smiled the whole time. Every map agrees now.']]},
+        {id:'ask-the-ward',label:'Have the ward tell Cale whenever a route changes',
+          after:[['Cale Pinner','The laundry tells me, the drain men tell me, the porters tell me. My maps are never more than a day behind. I did not know so many people were helping.']]}]},
+    after:[['Cale Pinner','A map that lies is worse than none. A map that keeps up is a friend.']],
+    reward:{marks:450,title:'Cobbler of Honest Heels'}},
+
+  // Gloamharbor.
+  {id:'side:a-bench-in-the-bow',title:'A Bench in the Bow',region:'Gloamharbor',
+    giver:'bessie_surl',requires:['side:every-seventh-tide'],
+    lore:'Bessie Surl captains the Tender Agnes and brings one of the dead home every seventh tide. Whoever went home last time, the other one is still waiting past the chain, and others have started waiting with them.',
+    before:[['Bessie Surl','There is a queue now, past the chain. Old men, mothers, a boy with a kite. One seat every seventh tide. I cannot count that fast.']],
+    steps:[{do:'win',count:3,opponent:'coil_sail_adder'},{do:'win',count:2,opponent:'chainclaw_lobster'},{do:'choose'}],
+    choice:{prompt:'The Tender Agnes could carry more if a bench were built across the bow.',
+      options:[
+        {id:'build-bench',label:'Build a bench across the bow for three more',
+          after:[['Bessie Surl','Four home every seventh tide now. The queue moves. The boy with the kite went first. Nobody argued.']]},
+        {id:'ask-the-queue',label:'Let the queue decide its own order',
+          after:[['Bessie Surl','They sorted it themselves, out past the chain. Each tide the one at the front gets in without a word. They are more patient than the living.']]}]},
+    after:[['Bessie Surl','A ferry for the dead should never be the reason someone waits too long.']],
+    reward:{marks:450,title:'Captain of the Seventh Tide'}},
+
+  {id:'side:a-face-for-the-sister',title:'A Face for the Sister',region:'Gloamharbor',
+    giver:'bera_driftwick',requires:['side:the-bride-with-another-face'],
+    lore:'Bera Driftwick conducts weddings past the harbour chain. One bride came back with her drowned sister’s face. Whatever was decided about the marriage, the drowned sister has come to the quay asking for her own face to be remembered.',
+    before:[['Bera Driftwick','The seal smooths its whiskers. She stands at the end of the quay every night with no face at all. She does not want it back. She wants someone to remember it.']],
+    steps:[{do:'win',count:3,opponent:'slipway_gull'},{do:'win',count:2,opponent:'docklamp_mosquito'},{do:'choose'}],
+    choice:{prompt:'Iris Jut could take a rubbing of the bride’s face, which is the sister’s, to keep.',
+      options:[
+        {id:'take-rubbing',label:'Have Iris take a rubbing for the quay wall',
+          after:[['Bera Driftwick','A rubbing in chalk on the harbour wall. The sister stood in front of it for a whole night. In the morning she was gone, and the wall was dry.']]},
+        {id:'remember-aloud',label:'Have the bride tell the quay who her sister was',
+          after:[['Bera Driftwick','The bride stood beside her sister and told the quay about her. Every fisher there listened. Nobody on that quay will forget her now.']]}]},
+    after:[['Bera Driftwick','I marry people past the chain. Sometimes I have to stand witness to other things.']],
+    reward:{marks:450,title:'Witness at the Chain'}},
+
+  {id:'side:moorings-on-the-reef',title:'Moorings on the Reef',region:'Gloamharbor',
+    giver:'iris_jut',requires:['side:rubbings-before-the-paint'],
+    lore:'Iris Jut traces old anchor marks before the shipwright paints over them, and the new hulls carry the drowned pilots’ moorings. Wherever the prints went, Iris has noticed the moorings point to the same spot on the reef.',
+    before:[['Iris Jut','Every mark points to one place. Not a harbour, not a wreck. A flat on the reef where nothing is moored. I want to know what they are waiting for there.']],
+    steps:[{do:'win',count:3,opponent:'ballast_brawler'},{do:'timed',seconds:55,opponent:'pulley_widow'},{do:'choose'}],
+    choice:{prompt:'On the reef flat lies the drowned pilots’ old signal lamp, upright and dry, still trimmed.',
+      options:[
+        {id:'light-it',label:'Light the pilots’ lamp on the reef',
+          after:[['Iris Jut','It burned one whole night. The new fleet sailed past it home and every hull mark faded by morning. They were waiting to see a light.']]},
+        {id:'rub-it',label:'Take a rubbing of the lamp and leave it dark',
+          after:[['Iris Jut','A rubbing of a lamp, on my stall. The pilots’ marks stay on the hulls. The fishermen say the boats steer better for them.']]}]},
+    after:[['Iris Jut','A rubbing keeps the shape of a thing. Sometimes the thing still wants using.']],
+    reward:{marks:450,artifact:'H04833'}},
+
+  {id:'side:the-last-strand-saved',title:'The Last Strand Saved',region:'Gloamharbor',
+    giver:'solvi_reel',requires:['side:a-strand-from-every-cable'],
+    lore:'Solvi Reel keeps a strand from every lift cable that retired safely. Whatever became of the last old cable, she now has a hundred strands on her reel and the harbour children have started asking what they are for.',
+    before:[['Solvi Reel','A hundred strands, each from a cable that carried people safely and was let go before it failed. They are proof of something. I want the children to know what.']],
+    steps:[{do:'win',count:3,opponent:'rope_rat_kinglet'},{do:'win',count:2,opponent:'hull_rasp'},{do:'choose'}],
+    choice:{prompt:'The strands are long enough, woven together, to make a rope.',
+      options:[
+        {id:'weave-rope',label:'Weave the strands into one rope for the harbour lift gate',
+          after:[['Solvi Reel','A rope of a hundred safe cables, hung across the lift gate. The children touch it on the way in. It holds nothing up. It holds everything.']]},
+        {id:'give-strands',label:'Give one strand to each child who rides the lift',
+          after:[['Solvi Reel','They tie them round their wrists. A hundred children of the harbour, each with a safe strand. They ask about the cable it came from. I tell them.']]}]},
+    after:[['Solvi Reel','A cable that retires safely is a cable that did its work. I want that remembered.']],
+    reward:{marks:450,artifact:'H04608'}},
+
+  // The Salt Waste.
+  {id:'side:a-pair-for-the-muleteers',title:'A Pair for the Muleteers',region:'Salt Waste',
+    giver:'dovet_clove',requires:['side:clear-glass-honest'],
+    lore:'Dovet Clove made his fortune declaring clear glass safe for the crossing. Whatever he sells now, the muleteers who bought the old clear glass are coming back with the burns under their eyes that Dovet has under his own.',
+    before:[['Dovet Clove','I know those burns. I gave them to myself, and then I sold them to everyone else. I want to make it right with the ones who trusted me first.']],
+    steps:[{do:'win',count:3,opponent:'shade_kite'},{do:'win',count:2,opponent:'warp_shrew'},{do:'choose'}],
+    choice:{prompt:'Dovet can trade every old clear pair for a smoked one at his own cost.',
+      options:[
+        {id:'trade-all',label:'Trade every pair, at his own cost',
+          after:[['Dovet Clove','Two hundred pairs traded. I am poor again. The muleteers wave when they pass. That is a better fortune than the first one.']]},
+        {id:'teach-salve',label:'Have Dovet trade the pairs and teach the burn salve he uses on his own eyes',
+          after:[['Dovet Clove','Smoked glass and a jar of salve for every muleteer. The burns are fading. Mine too, a little.']]}]},
+    after:[['Dovet Clove','A lie that turns out true is still a lie. I am done selling it.']],
+    reward:{marks:450,title:'Trader of Smoked Glass'}},
+
+  {id:'side:a-voice-the-salt-kept',title:'A Voice the Salt Kept',region:'Salt Waste',
+    giver:'orren_rooke',requires:['side:both-halves-of-a-vow'],
+    lore:'Orren Rooke interprets in the salt house and spoke both halves of Venna’s vow. Whatever the judge finally ruled, the salt has started giving Orren other lost voices, and Orren does not know whose they are.',
+    before:[['Orren Rooke','The parrot clacks its heavy bill. Three voices came up from the salt this week, it says, in my own mouth. A child, a soldier, a woman singing. I speak them and nobody claims them.']],
+    steps:[{do:'win',count:3,opponent:'falsewater_camel'},{do:'win',count:2,opponent:'shuttleback'},{do:'choose'}],
+    choice:{prompt:'The voices belong to travellers lost on the crossing, whose families never knew what their last words were.',
+      options:[
+        {id:'find-families',label:'Carry the voices to the families along the caravan road',
+          after:[['Orren Rooke','Three families. I stood at each door and spoke in the voice they knew. One of them asked me to say it again. I did.']]},
+        {id:'register-them',label:'Have Orren record every voice in the salt house register',
+          after:[['Orren Rooke','A register of voices, written as they were spoken. Families come to the salt house to read it. Some of them find someone.']]}]},
+    after:[['Orren Rooke','The salt keeps everything. I am only learning to give it back.']],
+    reward:{marks:450,title:'Interpreter for the Salt'}},
+
+  {id:'side:every-cup-accounted-for',title:'Every Cup Accounted For',region:'Salt Waste',
+    giver:'coryn_flint',requires:['side:cups-on-the-hidden-path'],
+    lore:'Coryn Flint leaves cups along the hidden path for anyone who can smell water, and since the medicine left her she cannot remember which cups are where. Wherever the scattered cups ended, she wants a way to remember that does not rely on her.',
+    before:[['Coryn Flint','I lose track. A cup goes missing and someone goes thirsty. I need the path to keep its own count.']],
+    steps:[{do:'puzzle',puzzle:'path-cups'},{do:'win',count:3,opponent:'falsewater_camel'},{do:'choose'}],
+    choice:{prompt:'The count is right. The path needs a way to keep it.',
+      options:[
+        {id:'cairns',label:'Raise a small cairn beside every cup',
+          after:[['Coryn Flint','A cairn at every cup. If the cup is gone, the cairn stands alone and anyone passing knows. I do not have to remember. The path does.']]},
+        {id:'travellers-count',label:'Ask every traveller to call out the count at the spring',
+          after:[['Coryn Flint','Travellers shout the count when they reach the spring. I write it on the wall. The path has a hundred memories now instead of one.']]}]},
+    after:[['Coryn Flint','A cup of water on a hidden path is a promise. Promises need somebody keeping count.']],
+    reward:{marks:450,artifact:'H04893'}},
+];

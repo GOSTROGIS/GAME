@@ -382,6 +382,11 @@ export const puzzles=Object.freeze([
     rows:[{label:'Sheep lost in the snowdrift',value:9},{label:'Sheep sold at the market',value:7},{label:'Sheep still on the hill',value:null}],
     total:{label:'Sheep before the winter',value:80},unit:'sheep',
     clue:'Every sheep he had before the winter was lost, sold, or is still on the hill.',answer:64},
+  {id:'path-cups',kind:'ledger',title:'Coryn Flint’s Cups',region:'Salt Waste',
+    lore:'Coryn Flint set out cups along the hidden path for anyone who can smell water. Some she gave away, some the trains scattered, and the rest should still be on the path.',
+    rows:[{label:'Cups given away to travellers',value:8},{label:'Cups scattered on the trains’ road',value:5},{label:'Cups still on the hidden path',value:null}],
+    total:{label:'Cups Coryn set out',value:30},unit:'cups',
+    clue:'Every cup she set out was given away, scattered, or is still on the path.',answer:17},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
