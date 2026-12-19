@@ -24,5 +24,6 @@ import b022 from './b022.mjs';
 import b023 from './b023.mjs';
 import b024 from './b024.mjs';
 import b025 from './b025.mjs';
+import b026 from './b026.mjs';
 
-export const batches=[b001,b002,b003,b004,b005,b006,b007,b008,b009,b010,b011,b012,b013,b014,b015,b016,b017,b018,b019,b020,b021,b022,b023,b024,b025];
+export const batches=[b001,b002,b003,b004,b005,b006,b007,b008,b009,b010,b011,b012,b013,b014,b015,b016,b017,b018,b019,b020,b021,b022,b023,b024,b025,b026];

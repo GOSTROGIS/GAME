@@ -370,6 +370,13 @@ export const puzzles=Object.freeze([
     rows:[{label:'Parcels sent to families',value:14},{label:'Parcels sent to the grave cart',value:9},{label:'Parcels returned with the knot undone',value:null}],
     total:{label:'Parcels tied this month',value:27},unit:'parcels',
     clue:'Every parcel Enid tied went one of three ways.',answer:4},
+  {id:'rope-order',kind:'bells',title:'Ysol Knot’s Silent Test',region:'Hollow Abbey',
+    lore:'Ysol Knot tests the four tower ropes in silence, one pull and one listen each. Test them out of order and the tower answers on its own.',
+    bells:[{id:'treble',label:'The treble rope',pitch:523},{id:'middle',label:'The middle rope',pitch:392},{id:'tenor',label:'The tenor rope',pitch:294},{id:'great',label:'The great bell rope',pitch:196}],
+    clues:[{text:'The lightest rope is always tested first.',rule:['first','treble']},
+      {text:'The great bell rope is tested last, when the tower is already listening.',rule:['last','great']},
+      {text:'The tenor follows straight after the middle rope.',rule:['next','middle','tenor']}],
+    order:['treble','middle','tenor','great']},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
