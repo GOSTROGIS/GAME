@@ -99,7 +99,7 @@ export default [
         {id:'tell-families',label:'Tell each family what the paw marks mean before the wake starts',
           after:[['Orlo Fenwick','I tell them at the door. Nobody is frightened now. One widow brought a saucer of milk.']]}]},
     after:[['Orlo Fenwick','I usher the living to the dead. I never thought to usher anything the other way.']],
-    reward:{marks:450,artifact:'H00322'}},
+    reward:{marks:450,title:'Usher of Paw Marks'}},
 
   {id:'side:the-old-bank-of-the-river',title:'The Old Bank of the River',region:'Sluice Chapel',
     giver:'hobb_yarroway',requires:['side:the-first-boundary-stone'],
