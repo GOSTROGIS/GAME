@@ -423,6 +423,16 @@ export const puzzles=Object.freeze([
       {text:'The foot hinge sounds last, as the door settles.',rule:['last','foot']},
       {text:'The lower middle hinge answers straight after the top hinge.',rule:['next','top','lower']}],
     order:['top','lower','upper','foot']},
+  {id:'strand-count',kind:'ledger',title:'Solvi Reel’s Strand Ledger',region:'Gloamharbor',
+    lore:'Solvi Reel lays the hundred saved strands into the children’s swing rope. Each strand went to the outer lay, to the inner lay, or was kept back on her reel as too frail to carry weight.',
+    rows:[{label:'Strands laid on the outside',value:54},{label:'Strands laid on the inside',value:31},{label:'Strands kept back on the reel',value:null}],
+    total:{label:'Strands Solvi saved',value:100},unit:'strands',
+    clue:'Every strand Solvi saved went one of three ways.',answer:15},
+  {id:'well-shares',kind:'ledger',title:'The Fig Orchard Water Book',region:'Salt Waste Frontier',
+    lore:'The Keepers of the White Wells measure the water for Junie Hasp’s fig orchard in white stones. The day’s water goes to the families’ cups, to the mules, and the rest to the fig roots.',
+    rows:[{label:'Stones drawn for families’ cups',value:120},{label:'Stones drawn for the mules',value:45},{label:'Stones run to the fig roots',value:null}],
+    total:{label:'Stones of water in the cistern each day',value:198},unit:'stones',
+    clue:'Every stone of water the cistern gives goes one of three ways.',answer:33},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
