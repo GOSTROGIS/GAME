@@ -5,8 +5,9 @@
 import {dungeons} from '../expeditions.mjs';
 import * as act1 from './acts/act1.mjs';
 import * as act2 from './acts/act2.mjs';
+import * as act3 from './acts/act3.mjs';
 
-export const acts=[act1,act2];
+export const acts=[act1,act2,act3];
 
 function floorsOf(region,stages,hazard){
   return stages.map(([opponent,name,lore,place=region],i)=>({opponent,name,lore,region:place,tier:Math.min(4,i+1),hazard}));
