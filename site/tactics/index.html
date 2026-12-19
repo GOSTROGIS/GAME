@@ -19,5 +19,17 @@
 <div id="say" class="panel" hidden><img alt=""><div><h3></h3><p></p></div><small>Press to go on</small></div>
 <main id="cover"><h1>Hollow March</h1><p id="status">Opening the roll&hellip;</p></main>
 <a id="home" href="../">The Hollow March</a>
+<script>
+// Until the game is up, whatever stops it is told to the player in plain words.
+(() => {
+  const status = document.getElementById('status'), tell = text => { if (status.isConnected && status.textContent) status.textContent = text; };
+  let able = true;
+  try { const c = document.createElement('canvas').getContext('webgl2'); able = !!c; c?.getExtension('WEBGL_lose_context')?.loseContext(); } catch { able = false; }
+  if (!able) return tell('This game is drawn in 3D, and this browser has 3D graphics switched off or missing. Try another browser, or switch on "graphics acceleration" in its settings and load the page again.');
+  if (typeof WebAssembly !== 'object') return tell('This browser is too old to run the game. A current version of Chrome, Edge, Firefox or Safari will do.');
+  const stopped = () => tell('The game could not start. Check the connection and load the page again.');
+  addEventListener('error', e => { if (e instanceof ErrorEvent || e.target?.tagName === 'SCRIPT') stopped(); }, true); addEventListener('unhandledrejection', stopped);
+})();
+</script>
 <script type="module" src="game.js"></script>
 </html>
