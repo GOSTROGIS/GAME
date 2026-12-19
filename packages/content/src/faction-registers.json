@@ -2485,7 +2485,7 @@
         "name": "Brother Clove",
         "role": "Keeper of Halix’s roost",
         "look": "A black glass beak hides a broken jaw",
-        "story": "He releases one mechanical finch before every sermon."
+        "story": "He releases one mechanical finch before every teaching."
       },
       {
         "id": "una_shrill",
@@ -2506,14 +2506,14 @@
         "name": "Dessa Mill",
         "role": "Gatherer of birdsong",
         "look": "A brass funnel branches from each temple",
-        "story": "She heard the bird repeat a sermon nobody has given yet."
+        "story": "She heard the bird repeat a teaching nobody has given yet."
       },
       {
         "id": "tomer_lark",
         "name": "Tomer Lark",
         "role": "Junior homilist",
         "look": "Gold leaf peels from his sharp chin",
-        "story": "He bought the sermon for a winter’s wages."
+        "story": "He bought the teaching for a winter’s wages."
       },
       {
         "id": "sister_saffron",
@@ -8357,7 +8357,7 @@
         "name": "Avo Nim",
         "role": "Candle counter",
         "look": "Wax moustache curled at the tips",
-        "story": "He weighs spent tapers against the length of every sermon and fines the slow priests."
+        "story": "He weighs spent tapers against the length of every teaching and fines the slow priests."
       },
       {
         "id": "reva_gorr",
