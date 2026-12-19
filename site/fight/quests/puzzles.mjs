@@ -377,6 +377,11 @@ export const puzzles=Object.freeze([
       {text:'The great bell rope is tested last, when the tower is already listening.',rule:['last','great']},
       {text:'The tenor follows straight after the middle rope.',rule:['next','middle','tenor']}],
     order:['treble','middle','tenor','great']},
+  {id:'flock-count',kind:'ledger',title:'Dane Crook’s Count',region:'Graven March',
+    lore:'Dane Crook stopped counting his flock so he would not know who was missing. He has decided to count once more, properly, out loud.',
+    rows:[{label:'Sheep lost in the snowdrift',value:9},{label:'Sheep sold at the market',value:7},{label:'Sheep still on the hill',value:null}],
+    total:{label:'Sheep before the winter',value:80},unit:'sheep',
+    clue:'Every sheep he had before the winter was lost, sold, or is still on the hill.',answer:64},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
