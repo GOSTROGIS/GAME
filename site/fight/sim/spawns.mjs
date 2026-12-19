@@ -1,6 +1,7 @@
 import {fighters} from '../encounter.mjs';
 import {battleStats,attributes,baseRank,foeCap} from '../stats.mjs';
 import {dungeons} from '../expeditions.mjs';
+import {allRoutes} from '../quests/story.mjs';
 import {createRng} from './rng.mjs';
 import {generateFloor} from './floor.mjs';
 
@@ -103,7 +104,7 @@ export function storySeed(routeId,index){
 // a descent above 1 the same floor is scaled: same rooms, same faces, built
 // to that depth's rank.
 export function storyFloor(routeId,index,{descent=1}={}){
-  const route=dungeons.find(d=>d.id===routeId);
+  const route=allRoutes.find(d=>d.id===routeId);
   if(!route)throw Error('Unknown story route '+routeId);
   const stage=route.floors[index];
   if(!stage)throw RangeError(`${route.name} has no floor ${index+1}`);

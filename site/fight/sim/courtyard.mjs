@@ -22,6 +22,7 @@ export const courtyard=Object.freeze({
     station('muster',  .75, .6, 'muster','Read the muster board'),
     station('relics', -.75, .6, 'relics','Open the reliquary'),
     station('shop',   -.38, .82,'shop','Browse the pedlar\u2019s stall'),
+    station('quests',  .38, .82,'quests','Read the quest book'),
   ]),
 });
 export const stationIds=Object.freeze(courtyard.stations.map(s=>s.id));

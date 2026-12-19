@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="../../icon.svg">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The quest book · The Sill Yard</title>
+  <link rel="stylesheet" href="../../design-system/tokens/fonts.css">
+  <link rel="stylesheet" href="../../design-system/tokens/colors.css">
+  <link rel="stylesheet" href="../../design-system/tokens/typography.css">
+  <link rel="stylesheet" href="../../design-system/tokens/spacing.css">
+  <link rel="stylesheet" href="../../design-system/tokens/effects.css">
+  <link rel="stylesheet" href="../../design-system/tokens/screen.css">
+  <link rel="stylesheet" href="book.css">
+</head>
+<body>
+  <header>
+    <p class="kicker">The Sill Yard</p>
+    <h1>The quest book</h1>
+    <p id="tally"></p>
+    <nav id="tabs" role="tablist">
+      <button type="button" role="tab" data-tab="story" aria-selected="true">Story</button>
+      <button type="button" role="tab" data-tab="side" aria-selected="false">Side quests</button>
+      <button type="button" role="tab" data-tab="map" aria-selected="false">Quest map</button>
+      <a href="../courtyard/" id="back">Back to the yard</a>
+    </nav>
+  </header>
+  <main>
+    <section id="list" aria-label="Quests"></section>
+    <section id="graph" hidden aria-label="Quest map. Each quest is drawn after the quests that open it.">
+      <div id="graph-filter"></div>
+      <div id="graph-scroll"><svg id="graph-svg" role="img"></svg></div>
+    </section>
+    <article id="detail" aria-live="polite"></article>
+  </main>
+  <script type="module" src="page.js"></script>
+</body>
+</html>

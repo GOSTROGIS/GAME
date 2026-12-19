@@ -15,6 +15,7 @@ export const keys=Object.freeze({
   wardrobe:(id,role)=>'hollow-march:wardrobe:v1:'+roleSlot(id,role),
   armour:(id,role)=>'hollow-march:armour:v1:'+roleSlot(id,role),
   expedition:(player,route)=>`hollow-march:expeditions:v1:${player}:${route}`,
+  quests:player=>'hollow-march:quests:v1:'+player,
   whistle:'hollow-march:yard-whistle:v1',
   textSize:'hollow-march:text-size:v1',
   dungeon:'hollow-march:dungeon:v1',

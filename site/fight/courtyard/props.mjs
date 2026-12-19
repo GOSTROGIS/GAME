@@ -148,3 +148,28 @@ export function musterBoard(){
   g.userData.flicker=t=>{light.intensity=1.8+.35*Math.sin(t*11)*Math.sin(t*3.9);};
   return shadowed(g);
 }
+
+// The quest book on its own lectern under a lantern post: a chained book
+// open at a ribbon, and a spike of folded requests the march has left.
+export function questBook(){
+  const g=new T.Group();
+  const base=new T.Mesh(new T.CylinderGeometry(.26,.32,.14,14),stone);base.position.y=.07;g.add(base);
+  const stem=new T.Mesh(new T.CylinderGeometry(.08,.1,1.05,10),darkWood);stem.position.y=.6;g.add(stem);
+  const desk=new T.Mesh(new RoundedBoxGeometry(.78,.06,.52,3,.02),wood);desk.position.set(0,1.16,0);desk.rotation.x=-.42;g.add(desk);
+  for(const side of [-1,1]){
+    const page=new T.Mesh(new RoundedBoxGeometry(.34,.025,.44,2,.008),vellum);
+    page.position.set(side*.18,1.2,.01);page.rotation.x=-.42;page.rotation.z=side*.06;g.add(page);
+  }
+  const ribbon=new T.Mesh(new T.BoxGeometry(.03,.005,.3),new T.MeshStandardMaterial({color:0x6e2525,roughness:.8}));ribbon.position.set(0,1.215,.12);ribbon.rotation.x=-.42;g.add(ribbon);
+  const chain=new T.Mesh(new T.TorusGeometry(.12,.012,6,16,Math.PI),iron);chain.position.set(.38,1.05,.05);chain.rotation.y=Math.PI/2;g.add(chain);
+  const post=new T.Mesh(new T.CylinderGeometry(.05,.07,2.2,10),darkWood);post.position.set(-.62,1.1,-.1);g.add(post);
+  const spike=new T.Mesh(new T.ConeGeometry(.02,.34,6),iron);spike.position.set(-.62,1.55,.02);spike.rotation.x=Math.PI/2;g.add(spike);
+  for(let i=0;i<4;i++){
+    const note=new T.Mesh(new RoundedBoxGeometry(.16,.2,.01,1,.004),vellum);
+    note.position.set(-.62,1.55,.06+i*.03);note.rotation.z=(i-1.5)*.18;g.add(note);
+  }
+  const lamp=new T.Mesh(new T.SphereGeometry(.07,12,8),glow(0xffb05a,3));lamp.position.set(-.62,2.25,.05);g.add(lamp);
+  const light=new T.PointLight(0xffa050,1.8,4,1.8);light.position.set(-.55,2.2,.4);g.add(light);
+  g.userData.flicker=t=>{light.intensity=1.6+.3*Math.sin(t*9.7)*Math.sin(t*4.3);};
+  return shadowed(g);
+}

@@ -4,7 +4,7 @@ import { courtyard, stationAt, stationIds } from '../../site/fight/sim/courtyard
 import { room } from '../../site/fight/sim/party.mjs';
 
 test('the courtyard has the ten stations',()=>{
-  assert.deepEqual([...stationIds].sort(),['duel','dungeon','gate','gear','growth','muster','relics','rest','shop','stash']);
+  assert.deepEqual([...stationIds].sort(),['duel','dungeon','gate','gear','growth','muster','quests','relics','rest','shop','stash']);
 });
 test('every station sits inside the room with clear walking space',()=>{
   const half=room[courtyard.size];

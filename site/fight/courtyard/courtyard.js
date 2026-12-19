@@ -19,11 +19,12 @@ import { room as roomSizes, createParty, stepParty } from '../sim/party.mjs';
 import { fightButtons, fightActions, fightInput } from '../world/fight-controls.mjs';
 import { readOutfit, protection } from '../armour.mjs';
 import { awardVictory, readGrowth } from '../growth-store.mjs';
+import { report } from '../quests/book.mjs';
 import { courtyard, stationAt } from '../sim/courtyard.mjs';
 import { createStore, move as moveSlot, stashOf, beltOf, grantKit } from '../save.mjs';
 import { arch, brazier } from '../dungeon/props.mjs';
 import { openProvisions } from '../dungeon/provisions.mjs';
-import { chest, duelRing, armourStand, lectern, stairDown, musterBoard, reliquary as reliquaryCabinet, stall } from './props.mjs';
+import { chest, duelRing, armourStand, lectern, stairDown, musterBoard, reliquary as reliquaryCabinet, stall, questBook } from './props.mjs';
 import { createShop } from './shop.mjs';
 import { createReliquary } from './reliquary.mjs';
 import { wornRanks, wornArtifacts } from '../artifacts.mjs';
@@ -88,6 +89,7 @@ place(duelRing(),'duel');
 place(musterBoard(),'muster',-Math.PI/2);
 place(reliquaryCabinet(),'relics',Math.PI/2);
 place(stall(),'shop',0);
+place(questBook(),'quests',Math.PI);
 dressing.add(arch(gatePoint,null,true));
 
 // The walker. The same speed and clamp as a dungeon room.
@@ -190,6 +192,7 @@ const actions={
   muster(){paused=true;board.open();},
   relics(){paused=true;relics.open();},
   shop(){paused=true;shop.open();},
+  quests(){go('../quests/');},
 };
 // The duel ring's opponent panel: the same roster list as the title screen.
 let ringMark=null,foe=null;
@@ -239,6 +242,7 @@ async function startDuel(key,tier=1){
   const gear=protection(readOutfit(wearer,'player',ownedSet(store.load())),wearer);
   duel=createParty({party:[{id:'warden',fighterId:wearer,control:'player',gear,growth:readGrowth(storage,wearer),artifacts:wornRanks(save,wearer)},...escort.specs({growthOf:followerGrowth,gearOf:followerGear,artifactsOf:id=>wornRanks(save,id)})],
     foes:[{id:'foe0',fighterId:key,tier}],size:courtyard.size});
+  duelStarted=performance.now();
   const mine=duel.actors[0],theirs=duel.actors.find(a=>a.side==='foes');
   // Side by side across the ring, facing each other, so the camera sees both.
   // Followers stand behind the character.
@@ -263,6 +267,7 @@ function challenge(){
   const tier=Math.max(1,Math.min(4,Number(params.get('tier'))||1));
   api.goto('duel');foe=key;startDuel(key,tier);
 }
+let duelStarted=0;
 function endDuel(){
   const mine=duel.actors[0],theirs=duel.actors.find(a=>a.side==='foes');
   escort.leave(duel);
@@ -271,7 +276,12 @@ function endDuel(){
     // Each follower in the ring grows on its own, on the same rules.
     for(const w of escort.walkers)awardVictory(storage,w.id,duel.foeId,{enemy:theirs.stats,usage:duel.usage,region:courtyard.region});
     growth.select(wearer);
-    toast(opponents[duel.foeId].name+' yields.'+(r.gain?' +'+r.gain+' marks.':'')+(r.summary?' '+r.summary:''));
+    // Duels in the ring count for the quest book, but not as fights in any region.
+    const done=report(storage,wearer,{type:'win',opponent:duel.foeId,group:opponents[duel.foeId].group,region:null,
+      earned:!/^Practice/.test(r.summary??''),seconds:(performance.now()-duelStarted)/1000},{save,store})
+      .filter(d=>d.quest.kind==='side');
+    toast(opponents[duel.foeId].name+' yields.'+(r.gain?' +'+r.gain+' marks.':'')+(r.summary?' '+r.summary:'')
+      +(done.length?' Quest done: '+done.map(d=>d.quest.title).join('; ')+'.':''));
   }else toast(duel.phase==='lost'?'You yield the ring. Nothing is lost.':'You step out of the ring.');
   explorer.x=mine.x;explorer.z=mine.z;explorer.angle=mine.angle;explorer.clip='Idle';explorer.version++;
   if(foeView){rigs.release(foeView);foeView=null;}

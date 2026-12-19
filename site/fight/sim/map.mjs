@@ -34,14 +34,25 @@ export function clearNode(map,progress,id){
 
 // A region's story routes open one at a time. The first opens with the node,
 // each later one only when the route before it is finished: finishing a
-// route is the secret exit to the next.
-export function openRoutes(map,progress,id){
+// route is the secret exit to the next. A map given the story's route rules
+// (quests/story.mjs withStory) opens each route by its own requirements
+// instead: every route in requires finished, and need of any. done says
+// whether a route counts as finished; by default, finishing its last floor.
+export function openRoutes(map,progress,id,done=r=>progress.routes.includes(r)){
   const node=map.nodes.find(n=>n.id===id);
   if(!node||!openNodes(map,progress).has(id))return [];
+  if(map.routeRules){
+    return node.routes.filter(route=>{
+      const rule=map.routeRules[route];
+      if(!rule)return false;
+      // A route already walked stays open, whatever was added before it.
+      return done(route)||rule.requires.every(done)&&rule.any.filter(done).length>=rule.need;
+    });
+  }
   const open=[];
   for(const route of node.routes){
     open.push(route);
-    if(!progress.routes.includes(route))break;
+    if(!done(route))break;
   }
   return open;
 }

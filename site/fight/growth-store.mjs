@@ -31,3 +31,18 @@ export function awardVictory(storage,fighterId,opponent,{enemy,usage,region,dung
 export function readGrowth(storage,fighterId){
   return progression(read(storage,walletKey(fighterId))).growth;
 }
+
+// Pay marks straight into a fighter's wallet, as a quest reward. Same cap as
+// a victory. Practice builds earn nothing here either.
+export function grantMarks(storage,fighterId,marks){
+  if(!(marks>0))return 0;
+  const practice=read(storage,saveKey+':practice:'+fighterId);
+  if(practice?.active===true)return 0;
+  const saved=read(storage,walletKey(fighterId));
+  const wallet=progression(saved);
+  const base=battleStats(fighterId).attributes;
+  const cap=attributes.reduce((sum,key)=>sum+maxRank-base[key],0);
+  const gain=Math.max(0,Math.min(cost(cap)-wallet.earned,Math.floor(marks)));
+  try{storage.setItem(walletKey(fighterId),JSON.stringify({...(saved??{}),...wallet,earned:wallet.earned+gain}));}catch{return 0;}
+  return gain;
+}

@@ -7,6 +7,8 @@ import { activeFollowers } from '../followers.mjs';
 import { fighters } from '../encounter.mjs';
 import { battleStats } from '../stats.mjs';
 import { readGrowth } from '../growth-store.mjs';
+import { withStory, routeById } from '../quests/story.mjs';
+import { loadRecord, saveRecord, syncWithMap, routeDone, report } from '../quests/book.mjs';
 
 // The March map shows the save's own character's progress. ?at= puts the
 // walker on a node, as when returning from a floor.
@@ -30,7 +32,12 @@ const company=activeFollowers(save).filter(f=>Object.hasOwn(fighters,f.id)).map(
 $('company').textContent=company.length?'With you: '+company.join(', '):'';
 $('company').hidden=!company.length;
 
-const map=await fetch('../data/map.json').then(r=>r.json());
+const map=withStory(await fetch('../data/map.json').then(r=>r.json()));
+// The quest book decides which story routes count as finished: a route that
+// ends in a choice waits for it.
+const questRecord=loadRecord(storage,fighter);
+if(syncWithMap(questRecord,progress))saveRecord(storage,fighter,questRecord);
+const finished=routeDone(questRecord,progress);
 const relief=new Image();relief.src='relief.webp';
 const palette=readPalette(getComputedStyle(document.documentElement));
 const open=openNodes(map,progress),cleared=new Set(progress.cleared);
@@ -72,8 +79,13 @@ const input=createInput();
 const panel=$('node');
 const panelOpen=()=>!panel.hidden;
 
+// Standing on a node is a visit, for the quests that send you somewhere.
+const visited=new Set();
 function describe(id){
   const n=byId.get(id);
+  if(!visited.has(id)){visited.add(id);
+    const done=report(storage,fighter,{type:'visit',region:id},{save,store}).filter(d=>d.quest.kind==='side');
+    if(done.length)$('prompts').textContent='Quest done: '+done.map(d=>d.quest.title).join('; ');}
   $('title').textContent=n.id;
   $('subtitle').textContent='Tier '+numerals[n.tier-1]+(cleared.has(id)?' · cleared':'')+(n.mouths?' · '+(n.mouths.length>1?n.mouths.length+' dungeon mouths':'dungeon mouth'):'');
 }
@@ -94,17 +106,22 @@ function openPanel(){
   };
   const back=encodeURIComponent(n.id);
   add('Enter at tier '+numerals[n.tier-1],()=>go(`../dungeon/?region=${encodeURIComponent(n.id)}&tier=${n.tier}&seed=${runSeed()}&from=map&at=${back}&fighter=${fighter}`),true);
-  const routes=openRoutes(map,progress,n.id);
+  const routes=openRoutes(map,progress,n.id,finished);
   // A story is set. The second button walks the same floors with every foe
   // rebuilt to the player's own rank.
   for(const route of routes){
-    const name=route.replace(/-/g,' ');
+    const name=routeById(route)?.name??route.replace(/-/g,' ');
     add((progress.routes.includes(route)?'Walk again: ':'Story: ')+name,
       ()=>go(`../dungeon/?route=${route}&floor=0&from=map&at=${back}&fighter=${fighter}`));
     add('Scaled to you: '+name,
       ()=>go(`../dungeon/?route=${route}&floor=0&scale=1&from=map&at=${back}&fighter=${fighter}`));
   }
-  if(n.routes.length>routes.length)add('A sealed way. Finish '+routes.at(-1).replace(/-/g,' ')+' to find it.',()=>{}).disabled=true;
+  // Routes still sealed name what opens them.
+  for(const id of n.routes.filter(r=>!routes.includes(r))){
+    const r=routeById(id),wants=[...r.requires,...r.any].filter(x=>!finished(x)).map(x=>routeById(x).name);
+    add('A sealed way. '+(wants.length?'Finish '+wants.join(r.any.length&&!r.requires.length?' or ':', ')+' to find it.':'It opens from the quest book.'),()=>{}).disabled=true;
+  }
+  add('Open the quest book',()=>go('../quests/'));
   add('Close',closePanel);
   panel.hidden=false;
   actions.querySelector('button').focus();

@@ -1,0 +1,57 @@
+/* The quest book. Every value comes from the design-system tokens loaded
+   before this sheet, so the book scales with the rest of the Sill Yard. */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--surface-page);color:var(--text-body);color-scheme:dark}
+body{display:flex;flex-direction:column;padding:var(--safe-y) var(--safe-x);gap:var(--read-gap)}
+.kicker{margin:0;font:var(--read-label);letter-spacing:var(--track-eyebrow);text-transform:uppercase;color:var(--text-label)}
+h1{margin:var(--read-gap) 0 0;font:var(--read-display);letter-spacing:var(--track-name);color:var(--text-display)}
+#tally{margin:var(--read-gap) 0;font:var(--read-meta);color:var(--text-muted)}
+#tabs{display:flex;flex-wrap:wrap;gap:var(--read-gap);align-items:center}
+#tabs button,#tabs a,#graph-filter button,.choice button{min-height:var(--read-control-h);padding:0 var(--read-pad);cursor:pointer;
+  font:var(--read-button);letter-spacing:var(--track-card);color:var(--text-body);text-decoration:none;
+  display:inline-flex;align-items:center;background:var(--option-bg);border:thin solid var(--border-hairline)}
+#tabs button[aria-selected=true],#graph-filter button[aria-pressed=true]{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge)}
+#tabs a{margin-left:auto}
+button:focus-visible,a:focus-visible,.quest:focus-visible{outline:var(--focus-ring-w) solid var(--state-focus-ring);outline-offset:var(--focus-ring-offset)}
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) var(--read-col);gap:var(--read-pad)}
+#list,#graph,#detail{min-height:0;overflow:auto;background:var(--panel);border:thin solid var(--border-hairline);padding:var(--read-pad)}
+#graph{display:flex;flex-direction:column;gap:var(--read-gap)}
+#graph[hidden],#list[hidden]{display:none}
+#graph-filter{display:flex;flex-wrap:wrap;gap:var(--read-gap)}
+#graph-scroll{flex:1;min-height:0;overflow:auto}
+.group{margin:0 0 var(--read-pad)}
+.group h2{margin:0 0 var(--read-gap);font:var(--read-heading);color:var(--text-display)}
+.group > p{margin:0 0 var(--read-gap);font:var(--read-caption);color:var(--text-muted)}
+.quest{display:grid;grid-template-columns:auto 1fr auto;gap:var(--read-gap);align-items:center;width:100%;text-align:left;cursor:pointer;
+  padding:var(--read-gap) var(--read-pad);margin:0 0 var(--space-1);font:var(--read-body);color:var(--text-body);
+  background:var(--option-bg);border:thin solid var(--border-hairline)}
+.quest:hover{background:var(--option-bg-hover)}
+.quest[aria-current=true]{box-shadow:var(--shadow-selected)}
+.quest .mark{width:var(--space-8);text-align:center;color:var(--text-label)}
+.quest .where{font:var(--read-meta);color:var(--text-muted)}
+.quest.locked{color:var(--text-muted);cursor:default}
+.quest.done .mark{color:var(--growth)}
+#detail h2{margin:var(--read-gap) 0;font:var(--read-heading);color:var(--text-display)}
+#detail p{margin:var(--read-gap) 0;font:var(--read-body)}
+#detail .lore{font:var(--read-caption);color:var(--text-muted)}
+#detail ol{margin:var(--read-gap) 0;padding-left:var(--space-9);font:var(--read-body)}
+#detail li.now{color:var(--text-label)}
+#detail li.past{color:var(--text-muted);text-decoration:line-through}
+.scene{margin:var(--read-pad) 0;padding:var(--read-gap) var(--read-pad);background:var(--surface-inset);border-left:thin solid var(--border-accent)}
+.scene p{margin:var(--read-gap) 0}
+.scene b{font:var(--read-label);letter-spacing:var(--track-card);color:var(--text-label);display:block}
+.choice{display:flex;flex-direction:column;gap:var(--read-gap)}
+.choice button{text-align:left;padding:var(--read-gap) var(--read-pad);white-space:normal}
+.choice button.primary{color:var(--gold-btn-ink);background:var(--gold-btn-bg);border-color:var(--gold-btn-edge)}
+.reward{font:var(--read-meta);color:var(--text-label)}
+svg text{font:var(--read-meta);fill:var(--text-body)}
+svg .edge{stroke:var(--border-hairline);fill:none}
+svg .edge.lit{stroke:var(--border-accent)}
+svg .node rect{fill:var(--option-bg);stroke:var(--border-hairline)}
+svg .node.open rect{stroke:var(--accent);fill:var(--surface-inset)}
+svg .node.done rect{fill:var(--selected-bg);stroke:var(--growth)}
+svg .node.locked text{fill:var(--text-muted)}
+svg .node{cursor:pointer}
+svg .node:focus-visible rect{stroke:var(--state-focus-ring)}
+svg .lane{font:var(--read-label);fill:var(--text-label);letter-spacing:var(--track-eyebrow)}
+@media (max-width:var(--breakpoint-narrow)){main{grid-template-columns:1fr}#detail{min-height:var(--hud-col-side)}}

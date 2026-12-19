@@ -26,7 +26,8 @@ import { dropsFor, clearSpoils } from '../sim/loot.mjs';
 import { packSize, stashSize, stow, take } from '../sim/pack.mjs';
 import { createStore, bank, move as moveSlot, ownedSet, grantKit, progressFor, stashOf, stashStack, beltOf } from '../save.mjs';
 import { openNodes, openRoutes, clearNode, finishRoute } from '../sim/map.mjs';
-import { dungeons as storyRoutes } from '../expeditions.mjs';
+import { allRoutes as storyRoutes, withStory } from '../quests/story.mjs';
+import { report, loadRecord, routeDone } from '../quests/book.mjs';
 import { readOutfit, protection } from '../armour.mjs';
 import { awardVictory, readGrowth } from '../growth-store.mjs';
 import { awardRun, wornRanks, wornArtifacts } from '../artifacts.mjs';
@@ -97,7 +98,7 @@ const walkSpeed=3.4,doorReach=1.4,restReach=2.6;
 // and its last floor finishes the route and clears its home node.
 const fromMap=params.get('from')==='map';
 const fromCourtyard=params.get('from')==='courtyard';
-const marchMap=fetch('../data/map.json').then(r=>r.ok?r.json():null).catch(()=>null);
+const marchMap=fetch('../data/map.json').then(r=>r.ok?r.json():null).then(m=>m&&withStory(m)).catch(()=>null);
 const storyIndex=Number(params.get('floor')??0);
 const storyRoute=floor.story?storyRoutes.find(d=>d.id===floor.story.route):null;
 const lastStoryFloor=storyRoute?storyIndex>=storyRoute.floors.length-1:false;
@@ -113,7 +114,7 @@ async function recordMarch(){
     const home=map.nodes.find(n=>n.routes.includes(storyRoute.id));
     // A route walked before the map had opened it (by a typed address)
     // counts for nothing until it is reached the proper way.
-    if(home&&openRoutes(map,progress,home.id).includes(storyRoute.id)){
+    if(home&&openRoutes(map,progress,home.id,routeDone(loadRecord(storage,wearer),progress)).includes(storyRoute.id)){
       finishRoute(map,progress,storyRoute.id);
       clear(home.id);
     }
@@ -392,6 +393,12 @@ function interact(){
   rest(run);toast('You rest. The rooms behind you stir again.');hud();
 }
 
+// What the quest book finished, as one line for a toast or a note.
+function questNote(done){
+  const side=done.filter(d=>d.quest.kind==='side');
+  if(!side.length)return '';
+  return ' Quest done: '+side.map(d=>d.quest.title+(d.paid.length?' ('+d.paid.join(', ')+')':'')).join('; ')+'.';
+}
 function finishFight(){
   if(fight.phase==='won'){
     const here=floor.rooms[run.room];
@@ -400,15 +407,19 @@ function finishFight(){
     const rng=createRng(`spoils:${seed}:${floor.region}:${floor.tier}:${here.id}:${clears++}`);
     // Experience for every foe, on the same rules as a duel.
     let marks=0,summary='';
+    const questsDone=[];
     for(const f of foes){
       const r=awardVictory(storage,wearer,f.fighterId,{enemy:f.stats,usage:won.usage,region:floor.region,dungeon:dungeonSlug,depth});
       marks+=r.gain;if(r.summary)summary=r.summary;
+      questsDone.push(...report(storage,wearer,{type:'win',opponent:f.fighterId,group:f.stats.group,region:floor.region,
+        earned:!/^Practice/.test(r.summary??'')},{save,store}));
       // Each follower grows on its own, on the same rules.
       for(const w of escort.walkers)awardVictory(storage,w.id,f.fighterId,{enemy:f.stats,usage:won.usage,region:floor.region,dungeon:dungeonSlug,depth});
     }
     escort.leave(won);
     // Every beaten fighter has a one in a hundred chance to join for good.
     const joined=foes.filter(f=>recruit(save,f.fighterId,{roll:recruitRoll(),playerId:wearer,known:id=>Object.hasOwn(fighters,id)})).map(f=>fighters[f.fighterId].name);
+    for(const f of foes)if(joined.includes(fighters[f.fighterId].name))questsDone.push(...report(storage,wearer,{type:'recruit',id:f.fighterId},{save,store}));
     if(joined.length){store.write(save);setTimeout(()=>toast(joined.join(' and ')+(joined.length>1?' join':' joins')+' you. Choose who follows at the muster board in the Sill Yard.'),2700);}
     for(const f of foes)for(const id of dropsFor(rng.split('foe:'+f.id),{tier:floor.tier,foeId:f.fighterId,group:f.stats.group,wearer,belt:run.belt}))
       drop(id,f.x,f.z);
@@ -436,13 +447,20 @@ function finishFight(){
       const runKey=floor.story?`story:${floor.story.route}:${storyIndex}:${floor.descent}`:`descent:${seed}:${floor.region}:${floor.tier}:${descent}`;
       const found=shot?null:awardRun(save,wearer,runKey,{region:floor.region,guaranteed:Boolean(storyRoute&&lastStoryFloor)});
       store.write(save);
+      // The quest book hears of the floor, and of the route if this was its last.
+      questsDone.push(...report(storage,wearer,{type:'floor',route:floor.story?.route,floor:floor.story?storyIndex:undefined,
+        story:Boolean(floor.story),region:floor.region,depth:floor.story?0:descent,artifact:Boolean(found?.isNew),
+        followers:escort.walkers.map(w=>w.id)},{save,store}));
+      if(storyRoute&&lastStoryFloor)questsDone.push(...report(storage,wearer,{type:'route',route:storyRoute.id},{save,store}));
       const recorded=recordMarch();
       setTimeout(async()=>{
         const opened=await recorded;
         const note='What you found is yours now. Gear you found can be worn in the Sill Yard.'
           +(overflow?' The pack was full, so '+overflow+' went to the stash.':'')
           +(opened.length?' The way opens to '+opened.join(', ')+'.':'')
-          +(found?' Artifact: '+found.artifact.name+', '+found.artifact.rarity+(found.isNew?'.':' (already yours).')+' '+found.artifact.description:'');
+          +(found?' Artifact: '+found.artifact.name+', '+found.artifact.rarity+(found.isNew?'.':' (already yours).')+' '+found.artifact.description:'')
+          +questNote(questsDone)
+          +(storyRoute?.choice&&lastStoryFloor?' A choice waits for you in the quest book in the Sill Yard.':'');
         const next=storyRoute&&!lastStoryFloor;
         // Below every cleared floor is a deeper one, built afresh. Going back
         // up is the other way out.
@@ -455,6 +473,7 @@ function finishFight(){
         },back);
       },1800);
     }
+    if(questsDone.length&&run.phase!=='complete')setTimeout(()=>toast(questNote(questsDone).trim()),3600);
     hud();packHud();
   }else if(fight.phase==='lost'){
     const me=fight.actors[0];
