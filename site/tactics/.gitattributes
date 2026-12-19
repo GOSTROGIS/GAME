@@ -1,4 +1,5 @@
 # Finished files, served exactly as they are. The models are small, so they stay in Git and need no LFS download to build the site.
+# The two stars matter. Git reads *.glb at any depth, but git lfs fsck reads it in this folder only and then asks for pointers.
 * -text
-*.glb -filter -diff -merge -text
-*.mp3 -filter -diff -merge -text
+**/*.glb -filter -diff -merge -text
+**/*.mp3 -filter -diff -merge -text
