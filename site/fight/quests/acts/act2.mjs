@@ -495,4 +495,165 @@ const salt=[
       ['Ansa Fan','The salt road is done. Whatever the other roads have given, this one gave a shadow back.']]},
 ];
 
-export const routes=[...roll,...unclaimed,...salt];
+
+// The Road of Fire and Sea: Ember Gate, Cinderward, Anchor Field, the Veil
+// Coast and its Frontier. A light kept for someone not yet home, in the pits
+// and on the water.
+const fire=[
+  {id:'the-trappers-door',name:'The Trapper’s Door',region:'Ember Gate',requires:['the-last-bed'],road:'fire',
+    lore:'A trapper is the child who sits in the dark at an air door and opens it for every passing tub, so the seam can breathe. Tobiah Halloway kept the door on the fourth level the night the lava broke in. He is on the stolen roll, discharged alive, and the Porters of the Ember Gate say he came back through the gate older than he went down.',
+    hazard:'Ash falls from the gate arch in sheets. Step under the porters’ baskets when it comes.',
+    before:[['Ansa Fan','The fourth witness kept a door in the dark. The hospice sent him home, and the gate he came home through does not agree how old he is.'],
+      ['Mirla Seton','I carried a sleeping child through this gate once and set down an old woman. The fee is one story, told on the way. He paid me with half of one.']],
+    floors:[
+      ['mirla_seton','The First Basket','Mirla carries the first basket at Ember Gate with one massive shoulder under a red pad. She will not tell the rest of Tobiah’s story until you have carried a load through the ash.'],
+      ['orvis_cole','The Blank Age Column','Orvis has left the age column blank since his mother came through younger than he is. He wrote Tobiah’s age and crossed it out three times.'],
+      ['lysa_odd','The Old Woman’s Laugh','Lysa delivered a child last week and knew the old woman’s laugh in it. She knows the gate gives back what it is owed, and Tobiah is owed years.'],
+      ['ferris_noon','Birthday Cards Home','Ferris carries birthday cards back through the gate one year at a time. He has a stack for Tobiah, from the years he spent at the air door after it should have been shut.']],
+    after:[['Ferris Noon','He stayed at the door after the lava came, opening it for men who were still coming up. The gate counted every hour he held it. That is the age he came back with.'],
+      ['Mirla Seton','He finished the story two ways, depending who asked. To the colliers he said the fire. To the coast he said the light. Both are true. Pick a half and walk it.']]},
+
+  // Fork A: with the colliers.
+  {id:'lava-night',name:'Lava Night',region:'Ember Gate',requires:['the-trappers-door'],road:'fire',fork:'colliers',
+    lore:'The Ember Gate pit smith cuts a nick in his anvil for every pick he sharpens, and the stretch left smooth on the night the lava broke into the fourth level has never been struck since. Tobiah’s door was on that level. The colliers want to know who sent him down to keep it.',
+    hazard:'Molten seams glow through the floor in turn. Cross on the black rock.',
+    before:[['Githa Sway','One of my canes sprouted leaves in an old woman’s hand. I kept a cutting. I lent the boy a cane when he came up, and it burned in his grip like a fuse.']],
+    floors:[
+      ['githa_sway','The Leafing Cane','Githa lends walking sticks from a rack, and keeps a cutting from the one that leafed. She will not lend another until she knows why the boy’s burned.'],
+      ['pello_march','Cards in the Ash','Pello found a lifetime of birthday cards between two layers of ash. Some are Tobiah’s, written to him by a mother who thought he was dead.'],
+      ['kell_argo_steward_shared_exhale','The Shared Exhale','Kell keeps the district warm while every breath stays paid labour. His lung tissue became the furnace’s first intake, and it heard the trapper breathing behind the door.'],
+      ['etty_glasswick','The Glass Gauge','Etty breaks any lamp glass that slips through her gauge, because thin glass cracks in firedamp. The lamp sent down to the fourth level that night passed the gauge. She wants to know who swapped it.']],
+    after:[['Etty Glasswick','The thin glass went down on the Lung-Tax’s orders. They were charging the pit for every lamp, so the counting house sent cheap ones. The door held. The glass did not.'],
+      ['Kell Argo','The Lung-Tax Office is gone. Its office is not. Go and ask it what a boy’s breath was worth.']]},
+
+  {id:'the-lung-tax',name:'The Lung-Tax',region:'Cinderward',requires:['lava-night'],road:'fire',fork:'colliers',
+    lore:'Cinderward once made air royal property. When the Lung-Tax fell, the workers carried the assessor’s iron chair to the Rivet Hospice. The office itself outlived the kingdom that claimed it, and it still keeps an account in Tobiah’s name.',
+    hazard:'Exhaust vents breathe out in order down the counting hall. Hold your breath and move between them.',
+    before:[['Kell Argo','The office survived the kingdom. It still keeps accounts, and the boy owes it nine years of breathing at a door it never paid him to keep.']],
+    floors:[
+      ['voice_assessor','Songs by Length','A levy clerk taxed songs by their length until singers paid with their voices. He has assessed the trapper’s breathing as a song.'],
+      ['exhale_rag','A Final Warning','A signal caller breathed his last warning into the rag over his mouth. It still warns, and it warned Tobiah to leave the door.'],
+      ['ninth_breath_collector','Exempted Eight Times','The chief collector exempted his own household eight times, and the ninth account collected him. He holds Tobiah’s account open in his chest.'],
+      ['lung_tax_office','The Office That Outlived Its King','The Lung-Tax Office rises, a counting house that turned air into royal property and kept collecting after the kingdom died.']],
+    after:[['Kell Argo','The account is closed. A boy who held a door so other men could breathe does not owe the air anything.'],
+      ['Ansa Fan','He went on to the Kiln Rows. Nine pourers died in the great spill, and the boy wants to stand where they stood.']]},
+
+  {id:'the-great-spill',name:'The Great Spill',region:'Cinderward',requires:['the-lung-tax'],road:'fire',fork:'colliers',
+    lore:'In the great spill nine pourers died at Cinderward, and every pourer since has paid a coin a week to their families. Tobiah paid nine coins at the Kiln Rows on the day he came out of the hospice, and nobody there had ever seen him.',
+    hazard:'Molten metal runs down the pouring channels. Step over each channel before it fills.',
+    before:[['Theron Clout','I add one job each week to Orik’s commissions so he will never finish and leave. The boy left nine coins and a job for me to add: tell the families the trapper is alive.']],
+    floors:[
+      ['theron_clout','Dead Commissions','Theron keeps the dead commissions in a coat of order slips. He will not add the trapper’s job until someone proves it is real.'],
+      ['pella_lusk','Six Signets in the Ash','Pella found six signet impressions in the sifted ash. None of her bathers could afford a ring. One impression matches the boy’s mother’s.'],
+      ['yorn_brisk','Letters for Coal','Yorn trades the hottest coal for letters from the workers’ families, then burns the envelopes. He kept one unburned, addressed to a trapper.'],
+      ['slag_foreman','A Shift Beneath the Furnace','The foreman still measures every trespasser for a shift under the furnace. He measured Tobiah and found him already worked to the end.']],
+    after:[['Yorn Brisk','His father was the tenth pourer. He was on the shift and never counted, because he went down the gate road to look for his boy instead. The nine coins were for the nine who stayed.'],
+      ['Theron Clout','The job is added. The families know. One more thing in the Kiln Rows will not let the boy go: the knight who sealed the foundry.']]},
+
+  {id:'the-kiln-knight',name:'The Kiln Knight',region:'Cinderward',requires:['the-great-spill'],road:'fire',fork:'colliers',
+    lore:'The foundry’s last knight sealed himself inside furnace armour with the royal Cinder Seal. The order to seal Cinderward’s workers inside was obeyed by men who wear it still. Tobiah’s father is behind the seal.',
+    hazard:'Furnace doors slam open along the hall. Pass each one while it is shut.',
+    before:[['Dain Coal','I obeyed the sealing order because my own family had already got out. I would like to undo one thing in my life. Let it be this door.']],
+    floors:[
+      ['sava_quench','Every Death in the Blade','Sava hears every death a weapon caused when she quenches it. She quenched Rusk’s sword and heard a man calling for his son.'],
+      ['dain_coal','The Sealing Order','Dain atones at the furnace for sealing workers inside. He stands between the trapper and the seal, afraid of what the boy will find.'],
+      ['crucible_centurion','Bearer and Burden','Four guards carried the royal crucible until a command fused bearer and burden. They guard the corridor to the knight.'],
+      ['kiln_knight_rusk','The Cinder Seal','Rusk, the Kiln Knight, rises in furnace armour sealed with the royal Cinder Seal. Behind him the foundry door is warm, and something is knocking.']],
+    after:[['Dain Coal','The seal broke. His father was not there. Only his father’s boots, set side by side, pointing up the gate road, the way you leave them for someone coming home.'],
+      ['Ansa Fan','The boy has gone to the coast. Someone there keeps a light for those not yet home.']]},
+
+  // Fork B: with the kept light.
+  {id:'bryonys-stair',name:'Bryony’s Stair',region:'Anchor Field',requires:['the-trappers-door'],road:'fire',fork:'light',
+    lore:'In the great storm Anchor Field’s tower stair collapsed, and Bryony Hask, eleven, climbed the tower to relight the lamp with a rag doll buttoned inside her coat. The widow’s walk lamp has never been put out before dawn in a hundred years. Tobiah climbed Bryony’s stair the night he came out of the hospice, and the lamp went dim.',
+    hazard:'The storm drives rain through the broken stair. Hold the rail when the gust comes.',
+    before:[['Tesk Marrow','I count people and ballast in the same manifest and refuse to price them alike. The boy came up the stair and the lamp went down to an ember. That has never happened.']],
+    floors:[
+      ['tesk_marrow_ebb_counter','The Ebb Counter','Tesk keeps the refuge afloat one more season at a time. He holds the stair until he knows whether the boy is ballast or a passenger.'],
+      ['balin_fluke','The Chain Toll','Balin keeps the chain toll with a box locked round his middle. He charged the boy a wedding ring he did not have, and the boy paid in years.'],
+      ['cormac_muirfin','Rings Under the Water','Cormac finds rings under the water. He found one with the boy’s mother’s mark on it, at the foot of Bryony’s tower.'],
+      ['numa_stile','Listed as Cargo','Numa listed the drowned cabin guests as cargo, and one has since claimed her office. She lists the boy as cargo too, to keep him from climbing.']],
+    after:[['Tesk Marrow','The lamp dimmed because it was looking for someone. It found him on the stair and burned for him. It has never had to burn for someone who was already home.'],
+      ['Cormac Muirfin','The ring came from the drowned boat off the anchor chains. His mother went looking for him by sea.']]},
+
+  {id:'down-the-chains',name:'Down the Chains',region:'Anchor Field',requires:['bryonys-stair'],road:'fire',fork:'light',
+    lore:'The Chain Divers walk down the anchor chains with sailcloth tied over their mouths. The Fallow lies flooded below, kept from the insurance men by a boatwright’s son. Somebody laid six places in an airy cabin down there, and one is set for a trapper.',
+    hazard:'The chain swings with the tide. Move when it is still.',
+    before:[['Damra Kite','My third descent found an airy cabin with six places laid. I counted the plates the day the boy came up the stair. There were seven.']],
+    floors:[
+      ['damra_kite','Six Places Laid','Damra’s canvas harness is still wet from the cabin. She will not take anyone down until they can hold their breath through a fight.'],
+      ['gill_yander','The Flooded Fallow','Gill sleeps aboard the flooded Fallow to keep the insurance men from finding its new tenants. He knows who laid the seventh place.'],
+      ['tris_cleary','Breakfast Through the Window','At low tide Tris takes breakfast orders through the drowned cabin window. The seventh order was for a boy who likes his bread burnt.'],
+      ['istel_hake','The Scuttled Boat','Istel scuttled her own salvage boat to keep a sky anchor in public hands. She scuttled it over the cabin, so the tenants would be left in peace.']],
+    after:[['Istel Hake','The tenants are drowned families who would not stop waiting. His mother was one. She is not in the cabin now. She went ashore to the Mothers of the Ebb with the tide.'],
+      ['Gill Yander','The Mothers keep a register of everyone the sea gives back. Ask them for her line.']]},
+
+  {id:'the-drowned-register',name:'The Drowned Register',region:'Veil Coast',requires:['down-the-chains'],road:'fire',fork:'light',
+    lore:'The Mothers of the Ebb tie a second knot for anyone the sea sends back, and they keep a register of every caller who comes ashore. The tide brought Tobiah’s mother in last month. She came ashore asking for a son the register says is dead.',
+    hazard:'The ebb runs out fast across the strand. Keep above the wrack line.',
+    before:[['Renna Vale','I turned away six drowned men who knew the cooper’s childhood name. I let the woman in, because she did not know her son’s name any more. Only that he was keeping a door.']],
+    floors:[
+      ['renna_vale','Six Turned Away','Renna receives the callers under three layers of lace. She will not open the register to anyone who cannot get past her.'],
+      ['osse_bellam','Callers Expected','Osse came ashore laughing with a list of callers he expects tomorrow. The trapper’s name is at the top.'],
+      ['tammie_bolt','Wet Outlines','Tammie found six wet outlines on the upstairs bunks. The seventh is small, and warm, and has been there since the hospice let the boy go.'],
+      ['skalt_bolt','The Seventh Bunk','Skalt built a seventh bunk long enough for his missing wife. He has lent it to a mother waiting for her son.']],
+    after:[['Tammie Bolt','She is waiting at the Rime Lanterns. She says the boy will come in by the lights, because a trapper always walks towards the open door.'],
+      ['Renna Vale','Her line in the register says found. It does not say who found whom.']]},
+
+  {id:'rime-lanterns',name:'Rime Lanterns',region:'Veil Coast Frontier',requires:['the-drowned-register'],road:'fire',fork:'light',
+    lore:'The Rime Lanterns, cut from blue ice and fed with whale oil, keep ships in a line across the winter shelf. The keepers have cut the lanterns into a line that runs inland tonight, from the shelf to the ward door at Hollow Abbey.',
+    hazard:'Ice lanterns crack and flare along the cliff. Pass each one before it bursts.',
+    before:[['Minda Lap','I still set out Harlowe’s boots, and the tower wears them thin. Tonight I set out a second pair, small, by the inland lanterns. The boy’s mother asked me to.']],
+    floors:[
+      ['minda_lap','Harlowe’s Boots','Minda keeps the keeper’s widow’s watch in a veil studded with ice pearls. She guards the boots set out for the boy.'],
+      ['petrel_wick','Shoal Depths','Petrel sang the shoal depths at a funeral instead of the hymn. Only the cabin boy understood. She sings the inland route, and a trapper would understand that too.'],
+      ['nel_hartwood','A Burner Below the Waterline','Nel’s copper pipe feeds a second burner below the waterline. She lit it for the inland line, and the ice is melting into the road.'],
+      ['unna_rend','Six Rungs Cut','Unna cuts six rungs from the cliff ladder each winter so no visitor sees the red lantern. She has left them for once, and the red lantern is lit.']],
+    after:[['Minda Lap','He came down the line of lanterns with his eyes shut, the way you walk to an open door in the dark. His mother stood at the end and did not call out.'],
+      ['Ansa Fan','They are going to the widow’s walk at Anchor Field. The lamp there has never been put out before dawn. Tonight it is waiting for someone.']]},
+
+  // The climax: either fork brings the trapper to the widow's walk.
+  {id:'the-kept-light',name:'The Kept Light',region:'Anchor Field',any:['the-kiln-knight','rime-lanterns'],road:'fire',climax:true,
+    lore:'A light kept for someone not yet home is the oldest faith on the coast and in the pits. The widow’s walk lamp at Anchor Field has burned every night for a hundred years. Tobiah Halloway has come to it, and the light does not know whether to stay lit for a boy who is home.',
+    hazard:'The lamp swings its beam across the walk. Stay out of its glare and keep moving.',
+    before:[['Tobiah Halloway','I kept a door open in the dark for men who were coming up. Nobody kept one for me. The hospice opened it. I want to know if I am allowed to close mine now.'],
+      ['Ansa Fan','You are allowed to breathe first. Into the fan, while you are alive to do it.']],
+    floors:[
+      ['elspie_mull','Breathing Backwards','Elspie kisses sea air out of sailors who come ashore breathing backwards. The boy breathes like a door opening and shutting, and she wants to fix it.','Anchor Field'],
+      ['sorel_vane_pilot_dry_anchors','A Fleet That Never Landed','Sorel speaks for a fleet refused at every coast. He wants the kept light to stay lit for them, not for one boy who already landed.'],
+      ['willow_quay','A Ladder Back to the Sea','Willow knots severed kelp into a ladder back to the sea. She has tied one to the widow’s walk, for the dead who want to follow the light out.','Anchor Field'],
+      ['reefwife_karra','The Living Reef','Karra wears the living reef where her drowned village keeps building new rooms. She has climbed the widow’s walk to see who the light is for.','Anchor Field']],
+    choice:{prompt:'Dawn is coming. The widows ask Tobiah whether the lamp should burn past dawn tonight, for once, for the ones still coming, or go out at dawn as it always has, because he is home.',
+      options:[
+        {id:'burn-past-dawn',label:'Keep the lamp burning past dawn for everyone still not home',
+          after:[['Minda Lap','It burned into the morning for the first time in a hundred years. Nobody came up the road, and nobody minded. It was not for anyone in particular.']]},
+        {id:'out-at-dawn',label:'Let the lamp go out at dawn, because the boy is home',
+          after:[['Tobiah Halloway','It went out at dawn and I watched it. I had never seen a light go out because it had finished. Only because it was put out.']]}]},
+    after:[['Ansa Fan','He breathed into the fold. Another ending on the roll has changed, and this one came home through a door he held for others.'],
+      ['Tesk Marrow','The sea has started coming inland. A drowned admiral is sailing a current through the soil, looking for the bell that sent the sea away.']]},
+
+  {id:'the-inland-tide',name:'The Inland Tide',region:'Veil Coast Frontier',requires:['the-kept-light'],road:'fire',
+    lore:'A drowned admiral sails a ship-shaped current through the soil, looking for the bell that commanded the sea to retreat. The kept light showed him the way inland. The coast villages hear surf in their cellars.',
+    hazard:'The ground runs like a tide underfoot. Stand on the ridges as the wave passes.',
+    before:[['Sivert Coil','I swam from the first wreck with the orders sewn under my tongue. I know the admiral’s orders. He is not looking for land. He is looking for a bell.']],
+    floors:[
+      ['coral_reeve','Only Penalties','A drowned reeve’s law tablets became a reef that kept only the penalties. It sails ahead of the admiral, charging the fields for being dry.'],
+      ['undertow_harpooner','A Line Tied to a Current','A hunter whose line is tied to a current, not a boat. He has harpooned the inland tide and is being dragged with it.'],
+      ['captain_under_keel','Forbidden From Sinking','The captain chose to go down beneath a ship the harbour records forbade from sinking. He sails under the admiral’s keel.'],
+      ['admiral_of_the_inland_tide','The Admiral of the Inland Tide','The Admiral rises, a drowned commander sailing a current through soil, searching for the bell that ordered the sea back.']],
+    after:[['Sivert Coil','He did not find the bell. He found the lamp, and the lamp was enough to anchor by. The tide lies down in the low fields like a lake that always meant to be there.'],
+      ['Ansa Fan','A bell that commands the sea. Remember that. Every bell on this march will matter before the end.']]},
+
+  {id:'the-fleet-in-one-shadow',name:'The Fleet in One Shadow',region:'Veil Coast Frontier',requires:['the-inland-tide'],road:'fire',
+    lore:'The refused fleet lashed its anchor shadows together when no coastline would take its dead. It has lain off the Frontier in one shadow ever since. With the inland tide quiet, the shadow has started drifting towards the kept light.',
+    hazard:'Anchor shadows sweep across the ice. Keep to the sunlit gaps.',
+    before:[['Jackel Vint','I counted all three hulls as one for the inquiry. It was easier. Now the whole fleet is one shadow and it wants to come ashore, and I am the magistrate who said it was one ship.']],
+    floors:[
+      ['jackel_vint','Three Hulls as One','Jackel stands in lofty cork pattens on the ice. He will not let the shadow land until somebody makes him count the hulls again.'],
+      ['sivert_coil','Orders Under His Tongue','Sivert swam from the first wreck with the orders under his tongue. The orders refused the fleet. He wants them read before it lands.'],
+      ['quarantine_bosun','Anchors Raised','A bosun ordered the crew to raise anchor after every living hand had left the deck. He raises them now, one shadow at a time.'],
+      ['fleet_one_shadow','The Refused Fleet','The Fleet in One Shadow rises, a refused fleet lashed together by its anchor shadows, carrying the dead no coastline would accept.']],
+    after:[['Sorel Vane','The refusal signal was issued for political deserters before any plague was found. Read aloud on the ice, it came apart. The shadow is three shadows again, and each one has a harbour.'],
+      ['Ansa Fan','Whatever the other roads have given, this one has given what a light is for. Fire and sea are done.']]},
+];
+
+export const routes=[...roll,...unclaimed,...salt,...fire];
