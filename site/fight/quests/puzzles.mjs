@@ -416,6 +416,13 @@ export const puzzles=Object.freeze([
     rows:[{label:'Ounces baled for the sale',value:38},{label:'Ounces sent to the spinners',value:19},{label:'Ounces kept for felt',value:null}],
     total:{label:'Ounces shorn from the calf',value:83},unit:'ounces',
     clue:'Every ounce Rhea shore went one of three ways.',answer:26},
+  {id:'hinge-tuning',kind:'bells',title:'Len Hodges’s Ferry Door',region:'Sluice Chapel',
+    lore:'The ferry office door has four hinges, and each sings its own note when it swings. Set them sounding in the order that brings the door back into tune with the lock bell.',
+    bells:[{id:'top',label:'The top hinge',pitch:262},{id:'upper',label:'The upper middle hinge',pitch:311},{id:'lower',label:'The lower middle hinge',pitch:370},{id:'foot',label:'The foot hinge',pitch:415}],
+    clues:[{text:'A door always starts to swing from the top.',rule:['first','top']},
+      {text:'The foot hinge sounds last, as the door settles.',rule:['last','foot']},
+      {text:'The lower middle hinge answers straight after the top hinge.',rule:['next','top','lower']}],
+    order:['top','lower','upper','foot']},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;

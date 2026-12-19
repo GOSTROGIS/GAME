@@ -1,0 +1,111 @@
+// Side quests, batch forty-two: third pass, Cairnmarket, the Sluice Chapel
+// and Hollow Abbey. Each one follows a second-pass quest without assuming
+// its choice.
+
+export default [
+  {id:'side:the-stool-left-for-a-dog',title:'The Stool Left for a Dog',region:'Cairnmarket',
+    giver:'orlo_fenwick',requires:['side:a-wake-the-fox-attended'],
+    lore:'Orlo Fenwick finds paw marks on empty stools at Cairnmarket wakes every week. Now a widow has asked him for something no wake usher has done: a wake for her dog, with a stool left for the man who drowned beside it.',
+    before:[['Orlo Fenwick','The animals come to the people’s wakes. She wants to turn it round. I have never ushered a wake for a dog. I do not know where the mourners sit.']],
+    steps:[{do:'win',count:3,opponent:'wreath_sifter'},{do:'win',count:2,opponent:'stonejaw_vixen'},{do:'choose'}],
+    choice:{prompt:'The night of the wake, the man’s stool stays dry, and the dog’s mat is wet with river water.',
+      options:[
+        {id:'leave-both',label:'Leave both seats set until the candles burn down',
+          after:[['Orlo Fenwick','At the last candle the man’s stool was wet too. The widow touched both and went home. I set the stools away side by side.']]},
+        {id:'move-the-stool',label:'Move the man’s stool next to the dog’s mat',
+          after:[['Orlo Fenwick','Before midnight there were two wet marks, a boot and a paw, side by side. The widow laughed out loud at a wake. Nobody minded.']]}]},
+    after:[['Orlo Fenwick','I usher anyone who comes to grieve. It turns out that includes the grieved.']],
+    reward:{marks:470,title:'Usher of the Shared Wake'}},
+
+  {id:'side:the-drowned-orchard-bears',title:'The Drowned Orchard Bears',region:'Sluice Chapel',
+    giver:'hobb_yarroway',requires:['side:the-old-bank-of-the-river'],
+    lore:'Hobb Yarroway followed the old river bank down to a drowned orchard under the lock town. In the warm month the dead trees have flowered under the water, and the bargemen have seen fruit floating up through the locks.',
+    before:[['Hobb Yarroway','Nineteen barges saved and I have never seen anything like it. Pale apples, sound as the day they fell. The lock town is afraid to eat them.']],
+    steps:[{do:'win',count:3,opponent:'bilge_glutton'},{do:'timed',seconds:55,opponent:'hull_rasp'},{do:'choose'}],
+    choice:{prompt:'The orchard belonged to a village flooded to build the dam. Its last families live in the lock town.',
+      options:[
+        {id:'families-first',label:'Give the first apples to the flooded village’s families',
+          after:[['Hobb Yarroway','Old women tasted the orchard of their girlhood. One cried and said it was too sweet. The rest of the fruit goes to the families every year now.']]},
+        {id:'dive-for-cuttings',label:'Dive for cuttings and graft the orchard onto the dry bank',
+          after:[['Hobb Yarroway','I dove nine times. The grafts took on the new bank. In five years the lock town will have the old village’s apples on dry land.']]}]},
+    after:[['Hobb Yarroway','I greet every barge with a number. I will greet the orchard too.']],
+    reward:{marks:500,artifact:'H03968'}},
+
+  {id:'side:the-door-that-sings-flat',title:'The Door That Sings Flat',region:'Sluice Chapel',
+    giver:'len_hodges',requires:['side:a-door-for-every-voice'],
+    lore:'The lock town brings Len Hodges its doors to tune. The ferry office door sings flat no matter how Len sets its hinges, and the ferrymen say it has sung flat since the day the old ferrymaster died behind it.',
+    before:[['Len Hodges','I forget to oil a door so it can sing. This one sings and will not sing true. Every other door in the town is in tune with the lock bell. This one is a half note under.']],
+    steps:[{do:'win',count:3,opponent:'rope_rat_kinglet'},{do:'win',count:2,opponent:'foghorn_wailer'},{do:'puzzle',puzzle:'hinge-tuning'}],
+    after:[['Len Hodges','Tuned at last. When it swung true the ferrymen stopped talking. One of them said it was the first time the door had sounded like it was letting him in, not out.']],
+    reward:{marks:480,title:'Oiler of the Ferry Door'}},
+
+  {id:'side:a-year-for-the-river',title:'A Year for the River',region:'Sluice Chapel',
+    giver:'kiva_meade',requires:['side:years-handed-back'],
+    lore:'The old singers asked Kiva Meade if they might borrow a year from the river. Now the river has asked for something back. The water at the lock has dropped a full year’s rainfall below its mark, and the lock town knows where the years went.',
+    before:[['Kiva Meade','They borrowed years. The river is a creditor like any other. If it keeps falling, the barges ground before the harvest is out.']],
+    steps:[{do:'win',count:3,opponent:'reedjaw_skulker'},{do:'visit',region:'Dunmire'},{do:'win',count:2,opponent:'gilt_lamprey'},{do:'choose'}],
+    choice:{prompt:'The old singers offer to give their years back. Some of them are younger now than their grandchildren.',
+      options:[
+        {id:'give-them-back',label:'Let each singer return what they borrowed',
+          after:[['Kiva Meade','They grew old again on the lock steps, one by one. They sang the whole time. The river rose to its mark by morning. I seat them nearest the door again.']]},
+        {id:'sing-it-back',label:'Have the whole choir sing for the river instead',
+          after:[['Kiva Meade','Every voice in the lock town sang on the steps for a night. The river rose half its mark. The singers paid the rest in a year each, smaller debts.']]}]},
+    after:[['Kiva Meade','Nothing the river gives is a gift. It is all on loan.']],
+    reward:{marks:490,title:'Usher of the Repaid Years'}},
+
+  {id:'side:the-gate-and-the-garden',title:'The Gate and the Garden',region:'Hollow Abbey',
+    giver:'gatewarden_nhal',requires:['side:the-rain-inside-the-armour'],
+    lore:'However the channel was turned, the Abbey garden is greener than anyone can remember. Now the Abbey seal is to be recut for a new prior, and Nhal Without Shadow must obey the new seal exactly, whatever it says about the gate.',
+    before:[['Nhal Without Shadow','A new seal is a new word. If it forbids the garden, I will obey it. I would like you to stand beside me while the wording is chosen, so I am not the only one who reads it slowly.']],
+    steps:[{do:'win',count:3,opponent:'processional_ram'},{do:'win',count:2,opponent:'testament_crane'},{do:'choose'}],
+    choice:{prompt:'The new prior offers two wordings for the gate.',
+      options:[
+        {id:'keep-the-gate',label:'Keep the gate shut to all who have not been named',
+          after:[['Nhal Without Shadow','The gate is shut. But the garden is named in the seal, and the garden is fed by the rain, and the rain passes through me. I find I am named. I let myself through.']]},
+        {id:'open-to-the-sick',label:'Open the gate to any sick traveller at dusk',
+          after:[['Nhal Without Shadow','At dusk I stand aside. The sick come in out of the cold. Obeying exactly is easier when the word is kind.']]}]},
+    after:[['Nhal Without Shadow','I have read many seals. I have never helped write one before.']],
+    reward:{marks:520,title:'Witness at the Recut Seal'}},
+
+  {id:'side:feverfew-for-the-road',title:'Feverfew for the Road',region:'Hollow Abbey',
+    giver:'gwena_moss',requires:['side:a-bed-of-feverfew'],
+    lore:'Gwena Moss’s courtyard bed of feverfew is picked bare, and the fevered keep coming. She has dried seed enough for a hundred beds, if anyone will plant them along the pilgrims’ road.',
+    before:[['Gwena Moss','A herb by an open gate helps one courtyard. A herb by every milestone helps the whole road. I cannot walk the road at my age. My knees are older than the Abbey.']],
+    steps:[{do:'win',count:3,opponent:'linen_moth'},{do:'visit',region:'The Graven Road'},{do:'win',count:2,opponent:'gravel_fan_moth'},{do:'choose'}],
+    choice:{prompt:'Mera Glade’s pourers offer to tend a bed at every tea stall.',
+      options:[
+        {id:'beds-at-the-stalls',label:'Plant a bed at every tea stall on the road',
+          after:[['Gwena Moss','The aunts water it with the dregs of the cold tea. They say it grows sharper that way. The fevered sit, drink, pick a sprig, and walk on.']]},
+        {id:'beds-at-the-milestones',label:'Plant a bed at every milestone for anyone to pick',
+          after:[['Gwena Moss','The road is yellow with it in summer. Some beds get trampled. Most do not. The pilgrims call it Gwena’s road, which is embarrassing and kind.']]}]},
+    after:[['Gwena Moss','I leave the gate open when it flowers. Now the road has no gate at all.']],
+    reward:{marks:470,title:'Sower of the Pilgrims’ Feverfew'}},
+
+  {id:'side:the-door-that-remembered-too-much',title:'The Door That Remembered Too Much',region:'Hollow Abbey',
+    giver:'elo_veer',requires:['side:a-door-that-remembers'],
+    lore:'Elo Veer set out to teach one Abbey door to remember where it leads. It has learned. Now it remembers every room it ever led to, and opens onto a different one each time, including rooms the Abbey bricked up a century ago.',
+    before:[['Elo Veer','I wanted a door that would not lose people. This one finds them. Yesterday it opened onto a scriptorium that has not existed since the war, with a brother still in it, writing.']],
+    steps:[{do:'win',count:3,opponent:'folio_stalker'},{do:'timed',seconds:60,opponent:'margin_nibbler'},{do:'choose'}],
+    choice:{prompt:'The brother in the lost scriptorium looks up and asks what year it is.',
+      options:[
+        {id:'bring-him-out',label:'Tell him the year and lead him out through the door',
+          after:[['Elo Veer','He came out with ink on his fingers and sat in the cloister for a day. Then he went back to his old desk in the new scriptorium. He is still writing the same page.']]},
+        {id:'close-gently',label:'Tell him the year and leave him to finish his page',
+          after:[['Elo Veer','He nodded and went back to work. The door has not opened onto his room since. I think he finished.']]}]},
+    after:[['Elo Veer','A door that remembers is not the same as a door that is safe. I am learning the difference.']],
+    reward:{marks:500,title:'Finder Behind the Remembering Door'}},
+
+  {id:'side:the-map-in-a-child-shoe',title:'The Map in a Child’s Shoe',region:'Hollow Abbey',
+    giver:'cale_pinner',requires:['side:a-pair-of-heels-that-matched'],
+    lore:'Cale Pinner cuts ward maps into the heels of the shoes left behind. Now a pair of child’s shoes has come back to his bench with a map cut into them that Cale did not make, of a route out of the Abbey he has never found.',
+    before:[['Cale Pinner','A child cut this, with a nail. It is a better map than mine. It goes out through the laundry drains. I did not know there was a way.']],
+    steps:[{do:'win',count:3,opponent:'cloister_burrower'},{do:'win',count:2,opponent:'cradle_spider'},{do:'choose'}],
+    choice:{prompt:'The laundry route works. A child found it alone and left it for the next one.',
+      options:[
+        {id:'copy-it',label:'Copy the child’s map into every heel from now on',
+          after:[['Cale Pinner','Every heel I cut has two maps now, mine and hers. I do not know her name. I have started calling the route by the size of the shoe.']]},
+        {id:'find-the-child',label:'Find the child and ask her to teach Cale the way',
+          after:[['Cale Pinner','She is ten and works in the laundry. She walked me through it twice. She charges a boiled sweet per lesson. I owe her a jar.']]}]},
+    after:[['Cale Pinner','I cut maps so the next one can feel the way out. It is good to be the next one, for once.']],
+    reward:{marks:480,title:'Cobbler Who Learned the Laundry Road'}}
+];
