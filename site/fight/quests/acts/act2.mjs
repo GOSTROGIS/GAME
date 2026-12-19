@@ -334,4 +334,165 @@ const unclaimed=[
       ['Ansa Fan','Then the Graven Road has given what it had. Wherever the other roads stand, they still have names on the roll.']]},
 ];
 
-export const routes=[...roll,...unclaimed];
+
+// The Road of Salt: the Salt Waste and its Frontier, Salt Watch, the
+// Mirror-Salt Waste and the White Meridian. Salt does not lie, and neither
+// does a reflection. A shadow that strayed at noon has come back straight.
+const salt=[
+  {id:'the-blind-serai',name:'The Blind Serai',region:'Salt Waste',requires:['the-last-bed'],road:'salt',
+    lore:'Glare takes the guides’ eyes on the Salt Waste, and a string of hollow gourds leads the Blind Caravan instead. Tamsin Penhale crossed with them after the hospice discharged her. At noon on the Meridian her shadow strayed, and the dial-wardens sent her beyond the last dial.',
+    hazard:'The glare flares off the salt in waves. Turn your back to it when it whitens.',
+    before:[['Ansa Fan','The witness on the salt road was sent home cured, and her own shadow walked off her at noon. The dial-wardens exiled her for it. Begin where the blind keep the road.'],
+      ['Garth Mora','I steered east for seven years after the sun took my sight. She walked beside the mules and never once asked where we were. People who know where they are going do not ask.']],
+    floors:[
+      ['garth_mora','Seven Years East','Garth captains the noon train with skin flaking under a hammered eye shade. He will not let anyone ask about Tamsin until they have walked his gourd line blind.'],
+      ['polly_ven','North an Octave High','Polly sings north an octave high whenever the captain asks about home. She sang it for Tamsin, and Tamsin’s shadow turned towards the sound.'],
+      ['saela_ryne','Seven Horizons','Saela has seen the same abandoned wagon on seven different horizons. On the seventh, a woman sat on its tongue with her shadow lying the wrong way.'],
+      ['dovet_clove','Clear Glass Safe','Dovet made a fortune declaring clear glass safe for the crossing. He sold Tamsin a pair, and her eyes are why she can still see her shadow at all.']],
+    after:[['Polly Ven','She left the serai with two roads ahead of her. One to the Glass Witnesses, who swear by reflections. One back to the exiles beyond the last dial.'],
+      ['Garth Mora','The court would make her case. The exiles would make her welcome. Walk whichever you like. Salt keeps.']]},
+
+  // Fork A: with the Glass Witnesses.
+  {id:'the-bitter-guard',name:'The Bitter Guard',region:'Salt Watch',requires:['the-blind-serai'],road:'salt',fork:'witnesses',
+    lore:'The Bitter Guard taste a pinch from every sack before it goes to the winter kitchens. They say salt does not lie. Tamsin’s exile papers came through the Salt Watch gate in a sack of salt, and the examiner tasted something in them.',
+    hazard:'Brine vats boil over on the gate floor in turn. Stay clear of the one that hisses.',
+    before:[['Calder Vestry','I can taste a prisoner’s sweat in a bushel of white salt. Her papers taste of a woman who was telling the truth. Exile papers never do.']],
+    floors:[
+      ['calder_vestry','A Bushel of Salt','Calder holds the gate with one pale eye under a peaked hat. He wants the papers tasted by someone with less to lose.'],
+      ['bolette_venn','Swapped Samples','Bolette swaps Calder’s samples when a household pays its tax in tears. She swapped Tamsin’s, and wants to know if she was right to.'],
+      ['ilva_garth','The Bloodstained Spoke','The last nine wagons through the gate carried the same wheel with a fresh bloodstain on one spoke. One of them carried Tamsin’s papers.'],
+      ['olo_bestwick','The Captain’s Dinner','Olo times his appeals to spoil the captain’s dinner. He has Tamsin’s appeal in his sack and will not let it go to a full stomach.']],
+    after:[['Olo Bestwick','Her appeal says her shadow strayed because her fever was still in it. The hospice took the fever out of her body and forgot the shadow.'],
+      ['Calder Vestry','Then the dial-wardens exiled a fever, not a woman. Take it to the Glass Witnesses. They will want it sworn.']]},
+
+  {id:'the-twentieth-tower',name:'The Twentieth Tower',region:'Salt Watch',requires:['the-bitter-guard'],road:'salt',fork:'witnesses',
+    lore:'The Salt Watch became a line of towers over the brine pans. Each sweeps its stretch of wall walk, and the last tower standing also sweeps the cliff edge where the twentieth stood. Tamsin sheltered in the twentieth’s cellar, under the edge everyone sweeps.',
+    hazard:'Brine spray rises off the cliff in gusts. Keep to the inside of the wall walk.',
+    before:[['Vara Oss','I trade return routes for drinking water. I cannot remember my own route home, and by law I am part of the still that took it. She traded hers for one cup, at the twentieth.']],
+    floors:[
+      ['vara_oss_stiller_last_returns','The Still That Took It','Vara exchanges reachable return routes for water and keeps the travellers alive. She holds Tamsin’s route in a stoppered jar.'],
+      ['brin_oss_return_water_carrier','Rejected Brine','Brin walks the three source loops and returns rejected brine to its exact intake. His tongue says one source has vanished, the spring under the twentieth tower.'],
+      ['neris_cade','The Clear Vat','Neris’s strong vats boil clear only when a condemned person wins an appeal. One vat has been clear since Tamsin came down the cliff path.'],
+      ['wilma_gale','The Spoilt Dinner','Wilma saves every spoilt dinner for the prisoner who won it. She has been leaving them at the twentieth for a woman nobody has convicted.']],
+    after:[['Wilma Gale','She ate every one. She said a prisoner who has won should eat like it, even before anyone tells her so.'],
+      ['Vara Oss','Her route home is in the jar. She would not take it back until a court said she could. The Glass Witnesses sit at the Mirror-Salt Court.']]},
+
+  {id:'salt-does-not-lie',name:'Salt Does Not Lie',region:'Mirror-Salt Waste',requires:['the-twentieth-tower'],road:'salt',fork:'witnesses',
+    lore:'The Glass Witnesses stand salt panes around a disputed site. Each petitioner chooses a reflection and swears to what it saw. Tamsin chose the pane that shows her shadow, and the shadow has sworn against the dial-wardens.',
+    hazard:'Salt panes turn to catch the light. Step out of the reflected glare.',
+    before:[['Stellan Kay','My reflection took an oath of silence before I arrived at this court. Hers took an oath to speak. I have never heard a shadow testify.']],
+    floors:[
+      ['stellan_kay','The East Pane','Stellan keeps the east pane with silver thread sewn through one brow. He will not turn it towards a petitioner until it is fought for.'],
+      ['elsa_mink','Three Confessions','Elsa has translated the same clenched fist as three confessions. Tamsin’s shadow clenches its fist at noon, and Elsa is afraid of the translation.'],
+      ['pavel_keat','Margins for His Sister','Pavel records every finger movement in the margins for his blind sister. He has written the shadow’s whole testimony and cannot read it aloud.'],
+      ['idra_keat','Raised Ink','Idra reads raised ink with blank white eyes. She reads Pavel’s margins and smiles, because the shadow has a date in it.']],
+    after:[['Idra Keat','The shadow swears it strayed on the day the hospice discharged her, at the hour the fever left. It went looking for the fever, not away from her.'],
+      ['Stellan Kay','There is one witness the court trusts more than a shadow. The judge’s own brother, who knows what it is to be ruled against.']]},
+
+  {id:'sunnivas-brother',name:'Sunniva’s Brother',region:'Mirror-Salt Waste',requires:['salt-does-not-lie'],road:'salt',fork:'witnesses',
+    lore:'Justice Sunniva judged by noon light and ruled against her own brother on her first day. The Glass Witnesses keep that ruling as the proof that the court measures without favour. Tamsin’s case needs the man who was measured first.',
+    hazard:'Wedding mirrors swing on their chains in the gallery. Duck as each one passes.',
+    before:[['Gailen Fitz','I know what lies beyond the east pane and I refuse to look. I shared a cell with Sunniva’s brother. He looked. Ask him what the law is for.']],
+    floors:[
+      ['gailen_fitz','Bare Glass at His Neck','Gailen wears a square of bare glass at his neck and stands between the gallery and the east pane. He will not let a shadow’s case look past it.'],
+      ['suvi_brant','Four Reflections','Suvi has seen the same groom marry four reflections. Sunniva’s brother married one of them, and Suvi keeps the mirror.'],
+      ['ulan_wroth','A Shade Easier','Ulan makes every replacement pane a shade easier to strip. He made the one that held the brother’s conviction.'],
+      ['cyr_malvek','The Mirror Bailiff','Cyr makes the accused face a salt pane until their reflections confess, and takes the reflection home. He has the brother’s, and he brought it to the hearing.']],
+    after:[['Suvi Brant','The brother says: she ruled against me, and it was right, and she has never forgiven the law for making her do it. Ask her whether a law can forgive. Do not ask the law.'],
+      ['Ansa Fan','Then the case goes back to the Meridian. The dial-wardens will have to say it to her face.']]},
+
+  // Fork B: with the Exiles of Noon.
+  {id:'white-wells',name:'White Wells',region:'Salt Waste Frontier',requires:['the-blind-serai'],road:'salt',fork:'exiles',
+    lore:'White stones buy back the thirst of a traveller who dies on the road, and the Keepers of the White Wells measure every draw. The exiles water here at night, when nobody counts shadows. Tamsin drew from the first slab and paid in white stones she did not owe.',
+    hazard:'The measuring rod drops into the well on a slow beat. Stand clear of the rim when it falls.',
+    before:[['Vesta Sill','I let the council draw before the rod goes in. A woman with a crooked shadow drew after it, and the rod came up a hair longer than when it went down.']],
+    floors:[
+      ['vesta_sill','The First Bucket','Vesta keeps the first bucket under a draped copper veil. She will not let the exiles draw until the rod is explained.'],
+      ['kilda_merren','The Kitchen Door','Kilda has charted the falling waterline on her mother’s kitchen door. One mark rises instead of falling, the night Tamsin drank.'],
+      ['merek_tin','Two Bottoms','Merek’s newest cup has two bottoms and a hollow handle. He made it for Tamsin, so her shadow could drink too.'],
+      ['berm_collet','A Hair Shorter','Berm shortens the rod by a hair every market day. He shortened it by two the day after Tamsin, and nobody saw why.']],
+    after:[['Berm Collet','She paid stones for a dead traveller’s thirst. Her own, from the hospice fever. She thinks the fever died on the road and she walked on without it.'],
+      ['Vesta Sill','The exiles took her in. They are camped where the mirrors close, east of here.']]},
+
+  {id:'closed-mirrors',name:'Closed Mirrors',region:'Salt Waste Frontier',requires:['white-wells'],road:'salt',fork:'exiles',
+    lore:'At the centre of the waste, thousands of mirrors face inward around something venerated for never appearing. The Saint of Closed Mirrors keeps a fourth shutter closed for the horizon nobody has lost yet. The exiles hid Tamsin’s shadow behind it.',
+    hazard:'Mirrors open in a ring and throw light inward. Keep behind the closed backs.',
+    before:[['Elian Brine','I opened a mirror’s seal at its own request and called the birth an accident to protect it. I know a hiding place when I see one. The fourth shutter is not empty.']],
+    floors:[
+      ['sealed_mirror_bearer','Behind the Mirror','The bearer swore never to see what travels behind the mirror strapped to its face. Tamsin’s shadow travels there.'],
+      ['eastward_witness','One Side of a Face','A boundary witness changed his testimony so often that truth retreated to one side of his face. He tells the exiles one thing and the wardens another.'],
+      ['brine_oracle','Tears Willingly Given','She reads futures in salt crystals grown from travellers’ tears. Tamsin gave her tears freely, and the crystal shows her shadow straightening.'],
+      ['saint_of_closed_mirrors','The Fourth Shutter','The Saint of Closed Mirrors keeps a fourth shutter closed for a horizon nobody has lost yet. Tonight it opens, and a shadow steps out.']],
+    after:[['Elian Brine','The shadow came out standing straight under her. It had been waiting behind the shutter for the fever to finish dying in it.'],
+      ['Ansa Fan','An exile with a straight shadow. The dial-wardens will not know what to do with her. Take her to the last dial.']]},
+
+  {id:'beyond-the-last-dial',name:'Beyond the Last Dial',region:'White Meridian',requires:['closed-mirrors'],road:'salt',fork:'exiles',
+    lore:'At the White Meridian a shadow must stand directly beneath its owner at noon. Those whose shadows stray live beyond the last dial. The exiles there have their own toll and their own signs, and they want to know why one of them is coming back.',
+    hazard:'Noon falls in a line across the field. Stay on the shaded side of it.',
+    before:[['Altan Beech','I let a shadow pass free if it can name its first tree. Hers named a fig at White Wells. That is not her first tree. It is the shadow’s.']],
+    floors:[
+      ['altan_beech','The Toll Stripe','Altan keeps the toll stripe with yellow eyes under a flat hat. He will not let a shadow cross back towards the dial without a fight.'],
+      ['janna_gooden','Signs That Point Home','Every sign Janna paints points home at the hour the gates are shut. She painted one for Tamsin that points the other way.'],
+      ['mott_sumner','The Empty Cart','An empty cart follows Mott on the far side of the horizon. Tamsin’s shadow rode in it for a year.'],
+      ['bree_aspen','Between Them and the Sky','Bree keeps the missing owners warm by standing between them and the sky. She has been standing between Tamsin and the noon.']],
+    after:[['Bree Aspen','We are not sending her back. She is going because she wants the wardens to look at her. Let her.'],
+      ['Janna Gooden','The great gnomon once cast no shadow at all. The wardens pulled it out before anyone could ask why. Ask them now.']]},
+
+  {id:'gnomon-without-shadow',name:'The Gnomon Without a Shadow',region:'White Meridian',requires:['beyond-the-last-dial'],road:'salt',fork:'exiles',
+    lore:'The great noon gnomon once cast no shadow at all, and the dial-wardens pulled it out before anyone could ask why. It lies in the dial field under a sheet. Tamsin wants it put back, because a dial that once had no shadow cannot exile a woman for having the wrong one.',
+    hazard:'The sun-clocks swing their shadows round the field. Step across each line as it passes.',
+    before:[['Corin Wyre','I am the blade of the sundial. I left the dial at noon, and my keeper still stands there waiting for one. I know what it is to be the shadow that left.']],
+    floors:[
+      ['corin_wyre','Blade of the Sundial','Corin is a black wedge in a white wool coat. He will not let the gnomon go back into the dial unless he goes with it.'],
+      ['lida_parry','The Shortest Road','Lida left her owner asleep on the Meridian and walked off under the gate. She guards the sheet over the gnomon.'],
+      ['dov_hearn','Three Noons','Dov has carried the same clock between three towns that cannot agree when noon begins. He will not let anyone set the gnomon until they agree.','White Meridian'],
+      ['meridian_widow','Both Directions','A surveyor’s widow walked one meridian searching east and west for the same grave. She found the gnomon’s pit and lay down in it.']],
+    after:[['Corin Wyre','It went back in. At noon it cast no shadow, and neither did I. The wardens saw it and said nothing for an hour.'],
+      ['Ansa Fan','Then the law has to answer for itself. The wardens are waiting at the dial.']]},
+
+  // The climax: either fork brings Tamsin back under the noon.
+  {id:'the-returned-shadow',name:'The Returned Shadow',region:'White Meridian',any:['sunnivas-brother','gnomon-without-shadow'],road:'salt',climax:true,
+    lore:'Tamsin Penhale stands on the White Meridian at noon, and her shadow stands straight beneath her. The dial-wardens have to say whether the law forgives or only measures.',
+    hazard:'The still hour stretches and holds. Move before the dial’s hand comes round.',
+    before:[['Tamsin Penhale','My shadow went looking for the fever the hospice took out of me. It found it dead on the road and came home. I did nothing wrong, and I do not need to be forgiven. I need to be measured again.'],
+      ['Ansa Fan','And to be alive when they do it. Whatever they say, you breathe into my fan after.']],
+    floors:[
+      ['odinel_vossik','The Still Hour','Odinel holds an hour open for inspection with a pink hand circling the dial in his chest. He keeps people inside it to see who turns on the rest.','White Meridian'],
+      ['horizon_kneeler','The Only Direction','A penitent followed a promised shrine until kneeling became the only direction left. He kneels across the noon line and will not move.'],
+      ['eastmost_penitent','A Marker From His Hand','The oldest pilgrim reached the eastmost marker and found another growing from his hand. He has planted it on the Meridian.'],
+      ['caravan_of_one','The Caravan of One','A single bent pilgrim carries the luggage, bones and shadows of a whole vanished caravan. He has come to collect one more shadow, and finds it standing straight.']],
+    choice:{prompt:'The dial-wardens wait for the word. The law can forgive her for straying, or it can only measure her as she stands now.',
+      options:[
+        {id:'law-forgives',label:'Ask the wardens to forgive the exile and strike it from the dial book',
+          after:[['Tamsin Penhale','They forgave me for something I did not do. It is a strange kindness. I will take it, and so will every exile who comes back after me.']]},
+        {id:'law-measures',label:'Ask the wardens to measure her again and let the dial say it',
+          after:[['Corin Wyre','They measured her at noon and the shadow fell true. No pardon, no mercy, just the dial. The exiles beyond the last dial heard, and some of them are walking towards it.']]}]},
+    after:[['Ansa Fan','She breathed into the fold. Another ending on the roll has changed, and this one came home standing straight.'],
+      ['Tamsin Penhale','The Black Signal has been selling the light off the Mirror-Salt panes as a play. My shadow was in it. I want to see the last act.']]},
+
+  {id:'the-reflection-play',name:'The Reflection Play',region:'Mirror-Salt Waste',requires:['the-returned-shadow'],road:'salt',
+    lore:'At the Mirror-Salt Theatre, cyan light carries the touch of a hundred distant hands. The Black Signal has been staging reflections stolen from the court as a play. Tonight’s bill is a woman whose shadow walked off at noon.',
+    hazard:'Stage lights sweep the boards in cyan. Keep out of the lit circle.',
+    before:[['Tamsin Penhale','They sold my shadow to an audience while I was beyond the dial. I want it to take a bow and then never go on again.']],
+    floors:[
+      ['asta_splice','The False Dawn','Asta invited the widows to watch the sunrise in the glass, and each saw a different man walk home. She plays Tamsin’s noon the same way.'],
+      ['zella_krait','Dancer in the Wire','Zella rehearses on an empty stage while six injured workers stumble in time behind a locked door in Cinderward. She danced Tamsin’s shadow.'],
+      ['loxley_nix','Begging in Pairs','Loxley teaches the caged voices to beg in pairs so their families can afford to ransom only one. He has Tamsin’s voice and her shadow’s.'],
+      ['vira_axil','Borrowed Hands','Vira conducts a quartet with debtors’ hands, and every wrong note costs the players a memory. She conducts the last act, and the shadow is first violin.']],
+    after:[['Tamsin Penhale','It took its bow. The audience did not clap. They went home and checked their own shadows at noon.'],
+      ['Garth Mora','One more crossing, then. The pilgrims are still walking towards a city that was never there. Somebody should tell them where they are.']]},
+
+  {id:'destination-without-land',name:'Destination Without Land',region:'Salt Waste Frontier',requires:['the-reflection-play'],road:'salt',
+    lore:'Generations have crossed the waste towards a city copied from one dying cartographer’s memory. It has no land under it. The Blind Caravan never went there, because the blind ask no directions. Tamsin wants to walk them to the edge and show them the salt.',
+    hazard:'False horizons fold over the road. Walk towards the one that does not move.',
+    before:[['Saela Ryne','I have seen the same wagon on seven horizons. The pilgrims have seen the same city on all of them. Tell me how to stop them walking without stopping them hoping.']],
+    floors:[
+      ['direction_eater','Burned Signs','A crossroads keeper burned every sign in a salt storm and breathed in their destinations. He holds the city’s directions in his chest.'],
+      ['salt_compass','Four Guides','Four guides died pointing four ways around the same vanished caravan. They point at the city, and none of them agree where it is.'],
+      ['latitude_abductor','Every False Latitude','A royal survey split one prisoner across every latitude it falsely recorded. He stands on all of them at once, and the city sits on each.'],
+      ['destination_without_land','A City From Memory','Destination Without Land rises, the city copied from a dying cartographer’s memory, with no ground beneath it and a road that never ends.']],
+    after:[['Tamsin Penhale','They saw the salt where the city should be. Some turned back. Some kept walking, but now they know they are walking for the walk.'],
+      ['Ansa Fan','The salt road is done. Whatever the other roads have given, this one gave a shadow back.']]},
+];
+
+export const routes=[...roll,...unclaimed,...salt];
