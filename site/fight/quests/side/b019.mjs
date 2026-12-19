@@ -1,0 +1,133 @@
+// Side quests, batch nineteen: the Mirror-Salt Waste. The Glass Witnesses
+// of the Mirror-Salt Court, and the polishers who work the panes outside it.
+
+export default [
+  // The court, after Salt Does Not Lie.
+  {id:'side:the-reflections-oath',title:'The Reflection’s Oath',region:'Mirror-Salt Waste',
+    giver:'stellan_kay',requires:['story:salt-does-not-lie'],
+    lore:'Stellan Kay keeps the east pane. His reflection took an oath of silence before he arrived at the court. Since Tamsin’s shadow testified, his reflection has been trying to break it.',
+    before:[['Stellan Kay','It mouths at me in the pane. It swore before I ever came here. I do not know what it swore about, and it is desperate to tell me.']],
+    steps:[{do:'win',count:3,opponent:'horizon_kneeler'},{do:'win',count:2,opponent:'salt_veil_strider'},{do:'choose'}],
+    choice:{prompt:'The reflection swore to keep a secret that would have stopped Stellan taking the post.',
+      options:[
+        {id:'release-it',label:'Have the court release the reflection from its oath',
+          after:[['Stellan Kay','It told me. My father sat on this court and condemned a man wrongly. It wanted me to keep the pane anyway, better than he did. I will.']]},
+        {id:'keep-it',label:'Let the reflection keep its oath',
+          after:[['Stellan Kay','It stopped mouthing when I told it I did not want to know. We nod to each other now. It knows I trust it.']]}]},
+    after:[['Stellan Kay','A witness who keeps silence is still a witness. I keep the pane for both of us.']],
+    reward:{marks:400,artifact:'H00568'}},
+
+  {id:'side:one-fist-three-confessions',title:'One Fist, Three Confessions',region:'Mirror-Salt Waste',
+    giver:'elsa_mink',requires:['side:the-reflections-oath'],
+    lore:'Elsa Mink has translated the same clenched fist as three different confessions. The three accused have appealed, each saying the fist meant his.',
+    before:[['Elsa Mink','A fist is a fist. I read it three ways because three men needed it to mean three things. Now the court wants to know which I meant.']],
+    steps:[{do:'win',count:3,opponent:'meridian_widow'},{do:'timed',seconds:60,opponent:'mirror_beetle'},{do:'choose'}],
+    choice:{prompt:'The fist belonged to a fourth man, who held it closed over a key all three were accused of stealing.',
+      options:[
+        {id:'find-the-key',label:'Find the fourth man and open his hand',
+          after:[['Elsa Mink','The key, and the fourth man’s confession, in his own voice. The three are free. I translate open hands now, mostly.']]},
+        {id:'withdraw-all',label:'Have Elsa withdraw all three translations',
+          after:[['Elsa Mink','No translation stands. The court let the three go for want of meaning. A fist means nothing until it opens. I should have said that first.']]}]},
+    after:[['Elsa Mink','Gesture is a language with too many speakers. I try to listen to the one who made it.']],
+    reward:{marks:400,artifact:'H00255'}},
+
+  {id:'side:margins-for-a-blind-sister',title:'Margins for a Blind Sister',region:'Mirror-Salt Waste',
+    giver:'pavel_keat',requires:['side:one-fist-three-confessions'],
+    lore:'Pavel Keat records every finger movement in the margins of the court record for his blind sister Idra. The clerks say his margins make the record too long to bind.',
+    before:[['Pavel Keat','The clerks trim my margins to fit the binding. Idra reads the margins, not the record. Trimmed, she reads nothing.']],
+    steps:[{do:'puzzle',puzzle:'margin-strokes'},{do:'win',count:3,opponent:'needle_pilgrim'},{do:'choose'}],
+    choice:{prompt:'The margins can be bound in a second volume, or raised into the main record.',
+      options:[
+        {id:'second-volume',label:'Bind the margins in a second volume beside the record',
+          after:[['Pavel Keat','Two volumes now, the record and the margins. Lawyers read the margins as well. They say it is better than the record.']]},
+        {id:'raise-the-record',label:'Raise the whole record in Idra’s ink',
+          after:[['Pavel Keat','The whole court record, raised. Idra reads it all. So do the other blind petitioners. The clerks grumble and learn.']]}]},
+    after:[['Pavel Keat','What a hand does is a statement. I write it down for anyone who cannot see it.']],
+    reward:{marks:450,artifact:'H00283'}},
+
+  {id:'side:a-recipe-for-burning-silver',title:'A Recipe for Burning Silver',region:'Mirror-Salt Waste',
+    giver:'idra_keat',requires:['side:margins-for-a-blind-sister'],
+    lore:'Idra Keat reads raised ink with blank white eyes. She recognised a recipe for burning the silver off mirrors in a defendant’s papers. Someone in the court has been using it.',
+    before:[['Idra Keat','Panes with their silver burned thin, so a reflection slips through before it testifies. I read the recipe. Somebody followed it.']],
+    steps:[{do:'win',count:3,opponent:'caravan_of_one'},{do:'win',count:2,opponent:'compass_slug'},{do:'choose'}],
+    choice:{prompt:'The thin panes came from Ulan Wroth’s workshop, made a shade easier to strip.',
+      options:[
+        {id:'name-him',label:'Name Ulan to the court',
+          after:[['Idra Keat','He confessed before the bench. He said the panes let frightened reflections escape. The court took his tools and asked his reasons. Both are on record.']]},
+        {id:'ask-him-first',label:'Ask Ulan why before anyone else does',
+          after:[['Idra Keat','He thins them for reflections that should never have been taken. The court does not know. I have read his reasons and I am keeping them.']]}]},
+    after:[['Idra Keat','I read what others can only see. It is not the same, and it is often more.']],
+    reward:{marks:450,artifact:'H00387',title:'Reader of Raised Ink'}},
+
+  // The gallery, after Sunniva's Brother.
+  {id:'side:what-lies-past-the-east-pane',title:'What Lies Past the East Pane',region:'Mirror-Salt Waste',
+    giver:'gailen_fitz',requires:['story:sunnivas-brother'],
+    lore:'Gailen Fitz wears a square of bare glass at his neck. He knows what lies beyond the east pane and refuses to look. The court has asked him to testify about it.',
+    before:[['Gailen Fitz','I was a prisoner. I saw it once. I will not look again and I will not say it. They want my testimony, and I am not sure the court could bear it either.']],
+    steps:[{do:'win',count:3,opponent:'eastmost_penitent'},{do:'timed',seconds:55,opponent:'horizon_kneeler'},{do:'choose'}],
+    choice:{prompt:'Beyond the east pane is the court as it would be if every reflection it ever took were returned.',
+      options:[
+        {id:'testify',label:'Have Gailen testify with his back to the pane',
+          after:[['Gailen Fitz','I said it with my back to the glass. The bench went quiet. The next day they started returning reflections, one a week.']]},
+        {id:'let-him-be',label:'Ask the court to let Gailen keep his silence',
+          after:[['Gailen Fitz','The court let me be. Stellan looks for me now. He has not told me what he saw. We have tea.']]}]},
+    after:[['Gailen Fitz','Bare glass shows the truth plainly. I wear it to remember I can bear it, a little.']],
+    reward:{marks:400,artifact:'H00503'}},
+
+  {id:'side:four-reflections-one-groom',title:'Four Reflections, One Groom',region:'Mirror-Salt Waste',
+    giver:'suvi_brant',requires:['side:what-lies-past-the-east-pane'],
+    lore:'Suvi Brant keeps the wedding mirrors. She has witnessed the same groom marry four different reflections. The fifth wants to marry him too.',
+    before:[['Suvi Brant','Four reflections of four brides, and he loved every one. Now a fifth has come to the glass in a veil. I need to know which marriage holds before I let him say the vows again.']],
+    steps:[{do:'puzzle',puzzle:'four-reflections'},{do:'win',count:3,opponent:'meridian_widow'},{do:'choose'}],
+    choice:{prompt:'All five reflections are of one woman, his first wife, as she looked in each year he grieved her.',
+      options:[
+        {id:'tell-him',label:'Tell the groom they are all one woman',
+          after:[['Suvi Brant','He wept and laughed and married the fifth anyway, and said it was the same vow. I signed it. It is the same vow.']]},
+        {id:'let-them-go',label:'Ask the five reflections to let him go',
+          after:[['Suvi Brant','They agreed together. He stood at the glass and they waved him off. He walked out into the salt and did not look back.']]}]},
+    after:[['Suvi Brant','A wedding mirror sees what the groom brings to it. I only make sure the glass is clean.']],
+    reward:{marks:450,artifact:'H00566'}},
+
+  {id:'side:a-shade-easier-to-strip',title:'A Shade Easier to Strip',region:'Mirror-Salt Waste',
+    giver:'ulan_wroth',requires:['side:four-reflections-one-groom'],
+    lore:'Ulan Wroth makes every replacement pane a shade easier to strip. Cyr Malvek has found out, and wants a pane that cannot be stripped at all.',
+    before:[['Ulan Wroth','Cyr wants a pane that holds a reflection forever. I can make it. I would rather melt my hands. He says he will hire someone who will not ask why.']],
+    steps:[{do:'win',count:3,opponent:'salt_veil_strider'},{do:'win',count:2,opponent:'caravan_of_one'},{do:'choose'}],
+    choice:{prompt:'Ulan can make the pane Cyr asks for, with a flaw only Ulan knows.',
+      options:[
+        {id:'flawed-pane',label:'Have Ulan make the pane with his hidden flaw',
+          after:[['Ulan Wroth','A perfect pane with one weak grain. When the first reflection leans on it, it gives. Cyr has not noticed. He will.']]},
+        {id:'refuse',label:'Have Ulan refuse in open court',
+          after:[['Ulan Wroth','I refused before the bench. The Glass Witnesses barred Cyr from ordering panes. My hands are grey and still mine.']]}]},
+    after:[['Ulan Wroth','A good silversmith leaves a way out. Nobody pays me for it.']],
+    reward:{marks:500,artifact:'H00499',title:'Silversmith of the Way Out'}},
+
+  // The polishers, after the Witness Glass.
+  {id:'side:a-penny-to-look',title:'A Penny to Look',region:'Mirror-Salt Waste',
+    giver:'hira_talc',requires:['story:the-witness-glass'],
+    lore:'Hira Talc polishes mirrors on the Waste. In polished salt, the missing husband’s boots are full. Hira charges a penny to look and two to turn the mirror away. Venna Sallow has come with three pennies.',
+    before:[['Hira Talc','One to look, two to look away. She paid for both and wants to know what the third penny buys. I have never had a third.']],
+    steps:[{do:'win',count:3,opponent:'mirror_beetle'},{do:'timed',seconds:60,opponent:'needle_pilgrim'},{do:'choose'}],
+    choice:{prompt:'In the salt, the full boots are walking east, towards the White Meridian.',
+      options:[
+        {id:'follow',label:'Let the third penny buy the direction he walked',
+          after:[['Hira Talc','I told her east. She has gone after him with the empty pair over her shoulder. I kept the penny on a string. It is lucky now.']]},
+        {id:'give-it-back',label:'Give the third penny back and turn the mirror away',
+          after:[['Hira Talc','She saw him walk and asked me to turn it. She has the boots and a story. She says that is enough. I hope it is.']]}]},
+    after:[['Hira Talc','Salt shows what is true. It does not show what to do about it.']],
+    reward:{marks:450,artifact:'H00425'}},
+
+  {id:'side:a-rhythm-sold-as-a-dance',title:'A Rhythm Sold as a Dance',region:'Mirror-Salt Waste',
+    giver:'yevra_glass',requires:['side:a-penny-to-look'],
+    lore:'Yevra Glass heard a wagoner tapping for help from the other side of the glass. She traced the rhythm on her wrist and sold it to Nyx as a dance. The Black Signal dances it every night.',
+    before:[['Yevra Glass','I sold a cry for help as entertainment. The wagoner is still tapping. Every night they dance it and nobody comes.']],
+    steps:[{do:'win',count:3,opponent:'eastmost_penitent'},{do:'win',count:2,opponent:'compass_slug'},{do:'choose'}],
+    choice:{prompt:'The tapping comes from behind the pane Hira polishes, where the boots walk east.',
+      options:[
+        {id:'answer-it',label:'Tap the answering rhythm on the glass',
+          after:[['Yevra Glass','He tapped back and broke through on the third night, pale and laughing. He is Venna’s husband. He asked for his boots and went to find her.']]},
+        {id:'tell-the-dancers',label:'Tell the dancers what the dance means',
+          after:[['Yevra Glass','The dancers stopped mid-step and went to the glass and tapped together. Forty hands. He heard. He is out, and gone to find his wife.']]}]},
+    after:[['Yevra Glass','A fracture lets you hear both sides. I listened to the wrong one first.']],
+    reward:{marks:500,artifact:'H00501',title:'Witness of the Seam'}},
+];
