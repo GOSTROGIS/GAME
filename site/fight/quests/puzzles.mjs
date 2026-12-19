@@ -365,6 +365,11 @@ export const puzzles=Object.freeze([
       {text:'The lamp is lit last.',rule:['last','lamp']},
       {text:'The bread is broken straight after the ring is given.',rule:['next','ring','bread']}],
     order:['door','ring','bread','lamp']},
+  {id:'parcel-knots',kind:'ledger',title:'Enid Cosh’s Parcel Book',region:'Hollow Abbey',
+    lore:'Enid Cosh wraps what the dead leave behind and sends it on. Every parcel she tied this month went to a family, went to the grave cart, or came back with the knot undone.',
+    rows:[{label:'Parcels sent to families',value:14},{label:'Parcels sent to the grave cart',value:9},{label:'Parcels returned with the knot undone',value:null}],
+    total:{label:'Parcels tied this month',value:27},unit:'parcels',
+    clue:'Every parcel Enid tied went one of three ways.',answer:4},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
