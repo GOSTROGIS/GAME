@@ -88,6 +88,14 @@ if(mode==='diag'){
   await draw();
   const start=await page.evaluate(()=>({room:dungeon.run.room,phase:dungeon.run.phase,rooms:dungeon.floor.rooms.length,title:document.getElementById('title').textContent}));
   assert.deepEqual(start,{room:0,phase:'exploring',rooms:8,title:'Dunmire'});
+  // The descent from the Sill Yard crosses regions by depth: the Underways
+  // first, then the fire of Cinderward, then the snow of the frontier.
+  for(const [depth,region] of [[1,'Hearthmere Underways'],[4,'Cinderward'],[7,'Veil Coast Frontier']]){
+    await open(`from=courtyard&tier=1&seed=1&descent=${depth}&quality=low&provision=0`);
+    assert.equal(await page.evaluate(()=>document.getElementById('title').textContent),region,'descent depth '+depth);
+  }
+  await open('region=Dunmire&tier=1&seed=1&quality=low');
+  await draw();
   // Walk into the first open neighbour: its foes wake and the fight starts.
   const next=await page.evaluate(()=>dungeon.floor.links.find(l=>l.a===0&&!l.lock)?.b??dungeon.floor.links.find(l=>l.b===0&&!l.lock).a);
   await page.evaluate(id=>dungeon.goto(id),next);

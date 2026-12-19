@@ -177,7 +177,8 @@ const actions={
       onDone(){paused=false;}});
   },
   async rest(){toast('You rest by the brazier. Everything is saved.');await storage.flush();},
-  dungeon(){go('../dungeon/?'+new URLSearchParams({region:'Hearthmere Underways',tier:'1',seed:String(1+Math.floor(Math.random()*2147483646)),descent:'1',from:'courtyard'}));},
+  // The descent picks its own region by depth (sim/descent.mjs).
+  dungeon(){go('../dungeon/?'+new URLSearchParams({tier:'1',seed:String(1+Math.floor(Math.random()*2147483646)),descent:'1',from:'courtyard'}));},
   gate(){go('../hub/?'+new URLSearchParams({at:'Hearthmere',fighter:wearer}));},
   duel(){openRing();},
   gear(){

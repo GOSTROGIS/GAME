@@ -20,6 +20,7 @@ import { generateFloor, neighbours } from '../sim/floor.mjs';
 import { populate, storyFloor, descentFor } from '../sim/spawns.mjs';
 import { createRun, doors, move, clearRoom, rest, die, touchBloodstain, touchReach, gather, use, found } from '../sim/run.mjs';
 import { createRng } from '../sim/rng.mjs';
+import { regionForDescent } from '../sim/descent.mjs';
 import { item, gradeNames, toolKinds, consumables } from '../sim/items.mjs';
 import { dropsFor, clearSpoils } from '../sim/loot.mjs';
 import { packSize, stashSize, stow, take } from '../sim/pack.mjs';
@@ -55,9 +56,13 @@ const storyDescent=()=>{
   const mean=grown.length?grown.reduce((a,b)=>a+b,0)/6:0;
   return descentFor(10+Math.round(mean));
 };
+// The descent from the Sill Yard, or a floor opened with no region, crosses a
+// new region every few floors. A floor entered from the March map stays in
+// the region the map chose.
+const descending=params.get('from')==='courtyard'||!params.has('region');
 const floor=params.has('route')
   ?storyFloor(params.get('route'),Number(params.get('floor')??0),{descent:storyDescent()})
-  :populate(generateFloor({seed,region:params.get('region')??'Dunmire',tier:Number(params.get('tier')??1)}),{descent});
+  :populate(generateFloor({seed,region:descending?regionForDescent(descent):params.get('region'),tier:Number(params.get('tier')??1)}),{descent});
 // The save holds the stash, the pack carried in, the tool belt, the key
 // slot and the gear the player owns. Without storage the run still plays,
 // and nothing outlives the page.
@@ -163,6 +168,9 @@ function toast(text){
   const t=$('toast');t.textContent=text;t.classList.add('on');
   clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('on'),2600);
 }
+// The first floor of a new region on the descent says so.
+if(!floor.story&&descending&&descent>1&&regionForDescent(descent-1)!==floor.region)
+  setTimeout(()=>toast('The descent opens into '+floor.region+'.'),600);
 // Fetch the rigs of the rooms next door while this one is played, so the
 // next door opens on a fight instead of a wait. One at a time.
 async function prefetch(){
