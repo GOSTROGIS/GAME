@@ -36,8 +36,8 @@ export const routes=[
       ['keir_tingle','The Sleepless Groom','Keir whispers corrections to Luthra’s vows through the boards at dawn. He has heard a second voice correcting his corrections, and he will not let anyone near the stone until he knows whose it is.'],
       ['tolla_rusk','The Hottest Graves','Tolla marks the hottest graves with parsley and keeps her flock away from them. Tonight the parsley runs in a line straight to the dormitory door.'],
       ['amon_pleat','The Last Tenant','Amon cards wool from sheep that graze the grave terrace, and it smells of the last tenant. The wool he carded tonight smells of a stoker.'],
-      ['the_long_father','The Confessor of Empty Rooms','The Long Father rises out of the stone with his goat muzzle parted on a kindly old man’s smile. He was the kiln’s chief stoker, who stayed to bank the fires so the others could get out. He teaches wardens to sign full rooms empty, and he would like to teach you.']],
-    after:[['The Long Father','I banked the fires so the others could run. Nobody came back to say thank you. Down here we keep what the merciful leave behind, and we make it last.'],
+      ['old_varkel','The Porter of Shoes','Old Varkel comes up through the stone in split carpet slippers over black hooves. He keeps the wrong pairs of shoes together so nobody can walk out, and he has carried a message up for the watchers in a voice that is not his.']],
+    after:[['The Long Father','You hear me through the stone, as every watcher does before they sign. I was the kiln’s chief stoker. I banked the fires so the others could run, and nobody came back to say thank you. Down here we keep what the merciful leave behind, and we make it last.'],
       ['Ansa Fan','Two roads down, then. The Pit lords who hold the hospice’s small mercies, and the ones who hold its larger ones. Take them in either order. I will be at the bottom.']]},
 
   // Strand of the small mercies.
