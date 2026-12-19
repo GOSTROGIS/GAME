@@ -39,5 +39,6 @@ import b037 from './b037.mjs';
 import b038 from './b038.mjs';
 import b039 from './b039.mjs';
 import b040 from './b040.mjs';
+import b041 from './b041.mjs';
 
-export const batches=[b001,b002,b003,b004,b005,b006,b007,b008,b009,b010,b011,b012,b013,b014,b015,b016,b017,b018,b019,b020,b021,b022,b023,b024,b025,b026,b027,b028,b029,b030,b031,b032,b033,b034,b035,b036,b037,b038,b039,b040];
+export const batches=[b001,b002,b003,b004,b005,b006,b007,b008,b009,b010,b011,b012,b013,b014,b015,b016,b017,b018,b019,b020,b021,b022,b023,b024,b025,b026,b027,b028,b029,b030,b031,b032,b033,b034,b035,b036,b037,b038,b039,b040,b041];

@@ -411,6 +411,11 @@ export const puzzles=Object.freeze([
       {text:'The piper asked to go last, so he can play the others over.',rule:['last','piper']},
       {text:'The widow crosses at the moon straight after the netmaker, who was her husband.',rule:['next','net','widow']}],
     order:['boy','net','widow','piper']},
+  {id:'odd-fleece',kind:'ledger',title:'Rhea Oat’s Fleece Book',region:'Graven March',
+    lore:'Rhea Oat weighs every clip of the cairn calf’s coat before the summer sale. The clip went to the bale, to the spinners, or to the felt for Ruun Mallow’s coats.',
+    rows:[{label:'Ounces baled for the sale',value:38},{label:'Ounces sent to the spinners',value:19},{label:'Ounces kept for felt',value:null}],
+    total:{label:'Ounces shorn from the calf',value:83},unit:'ounces',
+    clue:'Every ounce Rhea shore went one of three ways.',answer:26},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
