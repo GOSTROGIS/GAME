@@ -333,6 +333,16 @@ export const puzzles=Object.freeze([
       {text:'The bride in the veil came last, as the grief grew quiet.',rule:['last','veil']},
       {text:'The bride in grey came straight after the bride in salt white.',rule:['next','salt','grey']}],
     order:['laughing','salt','grey','veil']},
+  {id:'refuge-manifest',kind:'ledger',title:'Tesk Marrow’s Manifest',region:'Anchor Field',
+    lore:'Tesk Marrow counts people and ballast on the same dry-anchor manifest, by weight, and prices them apart.',
+    rows:[{label:'Stone of ballast sand',value:140},{label:'Stone of stores and water',value:65},{label:'Stone of people aboard',value:null}],
+    total:{label:'Stone the dry anchor can carry',value:290},unit:'stone',
+    clue:'Every stone the anchor carries is ballast, stores, or people.',answer:85},
+  {id:'chart-blanks',kind:'dial',title:'Faye Lorn’s Three Blanks',region:'Veil Coast Frontier',
+    lore:'Faye Lorn sells shore charts with three blank spaces for the buyer’s own discoveries. Set the rings to the blank that was filled in wrong.',
+    rings:[{label:'Blank',faces:['the northern blank','the middle blank','the southern blank']},{label:'Filled with',faces:['a channel','a cove','a spring']}],
+    clue:'The inland tide moved the reef nearest the low fields, in the south, and the mistake was a channel drawn across it.',
+    answer:[2,0]},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;

@@ -18,5 +18,7 @@ import b016 from './b016.mjs';
 import b017 from './b017.mjs';
 import b018 from './b018.mjs';
 import b019 from './b019.mjs';
+import b020 from './b020.mjs';
+import b021 from './b021.mjs';
 
-export const batches=[b001,b002,b003,b004,b005,b006,b007,b008,b009,b010,b011,b012,b013,b014,b015,b016,b017,b018,b019];
+export const batches=[b001,b002,b003,b004,b005,b006,b007,b008,b009,b010,b011,b012,b013,b014,b015,b016,b017,b018,b019,b020,b021];
