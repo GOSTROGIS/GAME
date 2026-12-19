@@ -353,6 +353,18 @@ export const puzzles=Object.freeze([
     rings:[{label:'Town',faces:['the hill town','the well town','the river town']},{label:'Noon begins at',faces:['the first mark','the second mark','the third mark']}],
     clue:'The well town lies furthest east, so its noon starts first, at the first mark.',
     answer:[1,0]},
+  {id:'seal-thumbs',kind:'ledger',title:'Hobbis Wax’s Seal Tray',region:'Smothered Kiln',
+    lore:'Hobbis Wax tests every seal the Pit presses. Some carry only the wolf’s print. Some carry a human thumb beneath it.',
+    rows:[{label:'Seals with the wolf’s print alone',value:17},{label:'Seals cracked before testing',value:3},{label:'Seals with a thumb beneath the paw',value:null}],
+    total:{label:'Seals pressed this year',value:44},unit:'seals',
+    clue:'Every seal pressed this year carried the wolf alone, cracked, or carried a thumb.',answer:24},
+  {id:'wedding-verses',kind:'bells',title:'Cantor Spite’s Nine Verses',region:'Smothered Kiln',
+    lore:'The verses of the Pit’s wedding song are written inside the weakest arch. Sing the four that are still legible in the order the song runs.',
+    bells:[{id:'ring',label:'The verse of the ring',pitch:294},{id:'door',label:'The verse of the door',pitch:330},{id:'bread',label:'The verse of the bread',pitch:392},{id:'lamp',label:'The verse of the lamp',pitch:440}],
+    clues:[{text:'The song opens at the door, as every wedding does.',rule:['first','door']},
+      {text:'The lamp is lit last.',rule:['last','lamp']},
+      {text:'The bread is broken straight after the ring is given.',rule:['next','ring','bread']}],
+    order:['door','ring','bread','lamp']},
 ]);
 
 export const puzzleById=id=>puzzles.find(p=>p.id===id)??null;
